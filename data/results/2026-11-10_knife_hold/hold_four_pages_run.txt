@@ -1,0 +1,548 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+1135 words in 134 lines on f66r, f58r, f49v, f85r1; 685 word types, 1 with a sign off the wheel
+pieces of at least 1 sign(s); the disc that carries: one of 1, 2; nulls: 20 draws of the items' places, 20 of the words' order
+
+== discs 1|2|34, the sign under the mark: before; 24 parts, 378 programs between different pairs of discs, 252 write a word
+   best held of a program: 241; places null 224 to 254, 7 of 20 draws reach it; order null 231 to 255, 11 of 20 draws reach it
+   best lines of a program: 46; places null 40 to 50, 8 of 20 draws reach it; order null 33 to 45, 0 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 5 to 6, 4 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     241  237, 254  240, 255     46   43,  50   40,  45     5     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     226  229, 241  231, 253     39   41,  46   38,  43     5     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     199  196, 211  196, 214     29   29,  33   28,  35     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     199  196, 211  196, 214     29   29,  33   28,  35     5     357   before of ring 3 under a mark of disc 1  +  after of ring 3 under a mark of disc 0;  disc 2 carries
+     190  194, 208  188, 203     29   31,  39   27,  38     6     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     188  185, 201  186, 199     26   28,  39   27,  34     5     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 1;  disc 1 carries
+     136  121, 140  139, 149     19   17,  19   15,  22     5     233   before of ring 3 under a mark of disc 0  +  whole of ring 4 under a mark of disc 1;  disc 2 carries
+     136  121, 140  139, 149     19   17,  19   15,  22     5     233   before of ring 3 under a mark of disc 1  +  whole of ring 4 under a mark of disc 0;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries   (discs 1|2|34, before)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(o of otal | o of okal)  okedy(e of okeeod | sh of dshdy)  ~qokeedy  ~qokal  okedy(e of okeeod | sh of dshdy)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(ch of chedaiin | sh of dshdy)  chedy(d of chedaiin | e of otey)  ~qotedal  ~chcpheor  ~ykady  dar(d of deeodal | s of sar)  ~qotey  ~kolar
+   f66r.57   3 of 10:  ~tocpheey  dol(d of dal | f of ofol)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin | a of ar)  ~yko  das(a of daro | e of soefchees)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(a of daiin | a of qokar)  okeey(o of ofchey | o of okeey)  shdy(sh of shes | o of karody)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(a of daiin | a of saly)  ~daiin  ~dalshedy  chedy(d of chedaiin | t of yty)  ~lkarol  okedy(e of okeeod | o of karody)
+   f66r.62   3 of 9:  ol(o of okeeod | a of okal)  ~cheeky  daiir(i of daiin | e of sher)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(d of daiin | s of saiin)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(d of dkedar | e of shkeal)  ~shedy  ~qokor  al(a of aros | a of okal)  shes(e of shes | o of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(e of shes | o of karody)  shedy(e of shes | o of karody)  dair(i of daiin | a of qokar)
+   f66r.68   4 of 10:  ~sair  ol(o of okeeod | a of dal)  daiin(a of daiin | a of saiin)  daiin(a of daiin | a of saiin)  dal(d of daiin | k of okal)  ~dol  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.69   3 of 9:  ~tosheo  ~qokaldy  ~oky  ol(o of otey | o of ofol)  ~kcheeky  ~qoky  dary(r of daro | t of yty)  okees(e of okeeod | e of soefchees)  ~oly
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(ch of chedaiin | sh of dshdy)  ~keody  ~shedy  ~shekeefy  chdy(ch of chedaiin | sh of dshdy)  ~sheol  ~shol  ~kedy  daly(d of daro | s of saly)
+   f66r.71   3 of 10:  ~raiir  ~cheol  kal(k of kedar | d of ddal)  ~sheody  ~chcthedy  dal(a of dal | o of ofol)  ~shol  ~qokeody  chody(ch of chedaiin | r of karody)  ~kechody
+   f66r.75   3 of 11:  ~tcheo  ~sheor  oteody(e of otey | r of karody)  ~lpchees  ol(o of ofchey | a of dal)  ar(a of aros | a of sar)  ~alkey  ~otey  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(t of otey | k of qokar)  otar(t of otey | k of qokar)  ~char  ar(a of aros | i of daiir)  ~al  ~char  ar(a of aros | i of daiir)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(e of chety | t of otey)  ~yteodaiin  ~qoar  aiin(a of aros | a of opaiin)  ~arary  ~sheey  daiin(a of daiin | a of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(t of tchor | k of okal)  ar(a of aros | a of ar)  ~am  shar(sh of shes | s of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(a of aros | a of ar)  ~choldal  ~otalchal  dal(d of deeodal | e of shkeal)  ~choldy  ~okalys  ~airaldy  shar(sh of shes | s of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(e of chedaiin | d of ddal)  ~cheody  chal(ch of chedaiin | d of ddal)  ~chaiin  ol(o of okeeod | a of dal)  ~oly
+   f58r.15   3 of 6:  daiir(i of daiin | a of qokar)  ~shal  ~qopaim  ~cholaly  dy(d of dkedar | d of dshdy)  shedy(e of shes | o of karody)
+   f58r.18   3 of 10:  darar(r of daro | k of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(o of otal | o of okal)  otal(a of otal | a of okal)
+   f58r.19   3 of 10:  ~todal  ~qotey  ~chaly  dal(a of daro | o of ofol)  ~qokaldy  ~otary  ~okalal  shees(sh of shes | ch of soefchees)  chal(ch of chedaiin | k of okal)  ~ochaly
+   f58r.21   3 of 10:  tcheos(ch of tchor | o of soeos)  ~ycheor  ~sheain  ~okey  ~qotaily  ~daiin  chy(ch of chety | e of okey)  ~cholkor  ~olkeol  oty(o of okeeod | o of oty)
+   f58r.25   3 of 7:  oar(o of otal | k of qokar)  ~cheekey  ~oteeoaly  otar(t of otal | k of qokar)  ~alkar  or(o of otal | a of qokar)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(o of otal | y of yty)  ~chaltar  ~ar  ~sheeetchy  tal(t of tchor | d of dal)  ~al  chear(e of chety | k of qokar)  chear(e of chety | k of qokar)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(d of dkedar | s of saly)  ~cheom  ~chor  ar(a of aiin | i of daiir)  ~aldam  chal(ch of chedaiin | e of shkeal)  cheal(ch of chedaiin | k of shkeal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(ch of chedaiin | o of karody)  dair(i of daiin | a of ar)  chody(ch of chedaiin | r of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   4 of 11:  ~odshchol  ~taiin  okal(o of otey | o of okal)  ~or  chol(ch of chety | f of ofol)  ol(o of otey | a of okal)  ~ekar  ~otarchol  chol(ch of chety | f of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(ch of chedaiin | o of soeos)  otey(o of otey | o of otey)  ~ykar  ~ls  aiin(i of aiin | i of opaiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(a of dal | a of saiin)  dy(d of dkedar | e of otey)  daiin(a of dal | a of saiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  cho(ch of chety | f of defo)  ~dls  ~chariin  daiin(a of dal | a of saiin)  ~chain  dy(d of dkedar | e of otey)  ~chetcho  dy(d of dkedar | e of otey)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(e of shes | d of karody)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(e of shes | o of karody)  ~sodair  shey(e of shes | d of karody)
+   f85r1.2   3 of 12:  ~yoiin  ~cheey  ~qocthdy  otedy(e of otey | o of karody)  ~dol  ar(a of aros | a of sar)  ~aiin  ~okshd  ~okchedy  otedy(e of otey | o of karody)  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(e of otey | sh of dshdy)  ~opcheey  ~ykdair  chy(ch of chety | l of saly)  ~qotedy  ~qokchdy  otedy(e of otey | sh of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(i of daiin | i of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  ~otchy  ~qodal  daiin(i of daiin | i of opaiin)  dal(d of daiin | k of okal)  ~shdar  oram(o of otal | a of daram)
+   f85r1.11  3 of 12:  ~pdar  ol(o of okeeod | a of dal)  ~shdair  ~qopcheedy  dal(d of daro | e of shkeal)  chdal(ch of chedaiin | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(a of daiin | a of qokar)  ~shedaiin  ~oto  daiin(d of daiin | p of opaiin)  ~dlar  aim(i of aiin | a of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(k of kedar | k of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(o of okeeod | o of ofol)  ~s  aiin(i of aiin | i of opaiin)  ol(o of okeeod | o of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(r of daro | k of qokar)  ~sheedy  ~keody  oteody(e of otey | r of karody)  ~s  ar(a of aros | a of sar)  ~aiin  ~cheedy  ~otaiin  dar(a of daro | a of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  chey(e of chedaiin | e of okey)  ~okaiin  ~okal  al(a of aiin | a of okal)  dl(d of dal | a of shkeal)  ~sheokey  ~cheokaiin  ~ol  ~keeo  dal(d of dkedar | d of ddal)  ~olky
+   f85r1.21  3 of 11:  daiin(a of daro | a of saiin)  ~cheody  ~oraiin  ol(o of otey | a of shkeal)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(d of chedaiin | e of otey)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(a of aiin | a of saiin)  chol(ch of chety | f of ofol)  dy(d of dkedar | t of oty)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(o of okeeod | i of daiir)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(d of dkedar | s of sar)  ~s  ~ain  ~chcphdy  dar(d of dkedar | s of sar)  or(o of okeeod | i of daiir)  daiin(a of daiin | a of opaiin)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  ~otor  ~odor  ar(o of otal | a of qokar)  chedy(d of chedaiin | e of okey)  ~otechdy  dal(a of dal | a of shkeal)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(a of aros | a of opaiin)  ol(o of okeeod | a of okal)  ~keeody  or(o of otey | e of sher)  ~s  cheey(e of chety | t of otey)  ~qokchdy  ~qotol  ~okar  otar(a of otal | a of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(ch of chety | ch of soefchees)  or(o of otal | a of qokar)  ~eeodaiin  or(o of otal | a of qokar)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(e of shes | t of oty)  ~osaiin  otar(t of otal | k of qokar)  ~ytar  ~otedy  or(o of otal | a of qokar)  ~aiin  otar(t of otal | k of qokar)  ~olar  ~olkeedy
+
+== discs 1|2|34, the sign under the mark: after; 24 parts, 378 programs between different pairs of discs, 252 write a word
+   best held of a program: 236; places null 233 to 255, 14 of 20 draws reach it; order null 225 to 248, 7 of 20 draws reach it
+   best lines of a program: 44; places null 40 to 48, 11 of 20 draws reach it; order null 33 to 45, 6 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 5 to 6, 4 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     236  239, 251  234, 248     44   43,  48   40,  45     5     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     226  229, 251  226, 236     37   40,  47   34,  45     6     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     199  192, 212  192, 204     32   30,  37   27,  37     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     199  197, 227  192, 206     29   30,  38   27,  32     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     199  197, 225  193, 206     29   30,  38   27,  32     5     357   before of ring 3 under a mark of disc 1  +  after of ring 3 under a mark of disc 0;  disc 2 carries
+     187  188, 202  191, 204     26   30,  35   28,  33     5     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 1;  disc 1 carries
+     136  121, 136  134, 143     20   16,  20   15,  21     5     233   before of ring 3 under a mark of disc 0  +  whole of ring 4 under a mark of disc 1;  disc 2 carries
+     136  121, 136  134, 143     20   16,  20   15,  21     5     233   before of ring 3 under a mark of disc 1  +  whole of ring 4 under a mark of disc 0;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries   (discs 1|2|34, after)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey | k of okal)  okedy(e of okeeod | d of karody)  ~qokeedy  ~qokal  okedy(e of okeeod | d of karody)  ~qokshd
+   f66r.57   3 of 10:  ~tocpheey  dol(a of dal | o of ofol)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin | r of ar)  ~yko  das(r of daro | s of soefchees)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(a of daiin | a of qokar)  okeey(f of ofchey | k of okeey)  shdy(e of shes | d of karody)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin | l of saly)  ~daiin  ~dalshedy  chedy(a of chedaiin | y of yty)  ~lkarol  okedy(e of okeeod | d of karody)
+   f66r.62   3 of 9:  ~ol  ~cheeky  daiir(n of daiin | r of qokar)  ~chky  ~axor  akar(i of aiin | k of qokar)  ~sh  ~y  daiin(n of daiin | n of opaiin)
+   f66r.65   3 of 10:  ~dorshedy  okar(t of otey | k of qokar)  shedy(s of shes | d of karody)  ~kcheody  ~chxar  daly(a of dal | a of saly)  ~fchdar  ~cheor  ~aly  ~ry
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar | a of shkeal)  ~shedy  ~qokor  al(r of aros | l of okal)  shes(s of shes | s of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes | d of karody)  shedy(s of shes | d of karody)  dair(i of daiin | r of qokar)
+   f66r.68   4 of 10:  ~sair  ol(k of okeeod | l of dal)  daiin(i of daiin | i of saiin)  daiin(i of daiin | i of saiin)  dal(a of daiin | a of okal)  ~dol  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(e of chety | d of dshdy)  ~keody  ~shedy  ~shekeefy  chdy(e of chety | d of dshdy)  ~sheol  ~shol  ~kedy  daly(a of daiin | a of saly)
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal | l of okal)  ~ld  ~lshedy  ~chokeey  chekey(t of chety | k of okey)  chey(e of chety | e of okey)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey | o of karody)  ~lpchees  ol(f of ofchey | l of dal)  ar(r of aros | r of sar)  ~alkey  otey(y of otey | y of karody)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(e of otey | a of qokar)  otar(e of otey | a of qokar)  ~char  ar(r of aros | r of daiir)  ~al  ~char  ar(r of aros | r of daiir)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety | e of otey)  ~yteodaiin  ~qoar  aiin(r of aros | i of opaiin)  ~arary  ~sheey  daiin(i of daiin | i of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor | a of okal)  ar(r of aros | r of ar)  ~am  shar(e of shes | a of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros | r of ar)  ~choldal  ~otalchal  dal(e of deeodal | a of shkeal)  ~choldy  ~okalys  ~airaldy  shar(e of shes | a of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(d of chedaiin | a of ddal)  ~cheody  chal(e of chedaiin | a of ddal)  ~chaiin  ol(k of okeeod | l of dal)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin | r of qokar)  ~shal  ~qopaim  ~cholaly  dy(k of dkedar | y of dshdy)  shedy(s of shes | d of karody)
+   f58r.18   3 of 10:  darar(o of daro | a of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal | k of okal)  otal(l of otal | l of okal)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(e of okeeod | y of pchchy)  ~qotaily  daiin(l of dal | i of saiin)  ~chy  ~cholkor  ~olkeol  oty(e of otey | y of okeey)
+   f58r.25   3 of 7:  oar(t of otal | a of qokar)  ~cheekey  ~oteeoaly  otar(a of otal | a of qokar)  ~alkar  or(t of otal | r of qokar)  ~aldar
+   f58r.27   5 of 11:  ~yteor  oty(a of otal | y of yty)  ~chaltar  ar(i of aiin | r of daiir)  ~sheeetchy  tal(ch of tchor | a of dal)  ~al  chear(t of chety | a of qokar)  chear(t of chety | a of qokar)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(k of dkedar | a of saly)  ~cheom  ~chor  ar(i of aiin | r of daiir)  ~aldam  chal(e of chety | a of okal)  cheal(e of chedaiin | e of shkeal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety | d of karody)  dair(i of daiin | r of sar)  chody(e of chety | o of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey | k of okal)  or(f of ofchey | r of qokar)  chol(e of chety | o of ofol)  ol(t of otey | l of okal)  ~ekar  ~otarchol  chol(e of chety | o of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(d of chedaiin | o of soeos)  otey(t of otey | t of otey)  ~ykar  ~ls  aiin(n of aiin | n of opaiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(l of dal | i of saiin)  dy(k of dkedar | y of otey)  daiin(l of dal | i of saiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  ~cho  dls(a of daro | l of dkals)  ~chariin  daiin(i of daiin | i of opaiin)  ~chain  dy(a of dal | y of karody)  ~chetcho  dy(a of dal | y of karody)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes | y of karody)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes | d of karody)  ~sodair  shey(s of shes | y of karody)
+   f85r1.2   3 of 12:  ~yoiin  cheey(d of chedaiin | e of okey)  ~qocthdy  ~otedy  ~dol  ar(i of aiin | r of qokar)  ~aiin  ~okshd  ~okchedy  ~otedy  ~chckhdy  otam(a of otal | a of daram)
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey | d of dshdy)  ~opcheey  ~ykdair  chy(e of chety | y of saly)  ~qotedy  ~qokchdy  otedy(y of otey | d of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(n of daiin | n of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  ~otchy  ~qodal  daiin(n of daiin | n of opaiin)  dal(a of daiin | a of dal)  ~shdar  oram(t of otal | r of daram)
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey | l of okal)  ~shdair  ~qopcheedy  dal(a of daiin | a of shkeal)  chdal(e of chety | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin | r of qokar)  ~shedaiin  ~oto  daiin(a of daiin | a of opaiin)  ~dlar  aim(i of aiin | m of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar | a of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod | l of ofol)  ~s  aiin(n of aiin | n of opaiin)  ol(k of okeeod | l of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro | a of qokar)  ~sheedy  ~keody  oteody(y of otey | o of karody)  ~s  ar(r of aros | r of sar)  ~aiin  ~cheedy  ~otaiin  dar(r of daro | r of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  ~chey  ~okaiin  okal(t of otal | k of okal)  ~al  dl(a of daiin | l of shkeal)  ~sheokey  ~cheokaiin  ol(f of ofchey | l of dal)  ~keeo  dal(i of daiin | l of shkeal)  ~olky
+   f85r1.21  3 of 11:  daiin(r of daro | i of saiin)  ~cheody  ~oraiin  ol(t of otey | l of shkeal)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(a of chedaiin | y of otey)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(i of aiin | i of saiin)  chol(e of chety | o of ofol)  dy(k of dkedar | y of oty)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod | r of daiir)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(i of daiin | r of qokar)  ~s  ~ain  ~chcphdy  dar(i of daiin | r of qokar)  or(k of okeeod | r of daiir)  daiin(a of daiin | a of opaiin)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  otor(a of otal | a of qokar)  ~odor  ar(t of otal | r of qokar)  chedy(a of chedaiin | y of okey)  ~otechdy  ~dal  ~cphedy
+   f85r1.29  5 of 13:  oees(t of otal | e of okees)  ~aiin  ol(k of okeeod | l of okal)  ~keeody  or(t of otey | r of sher)  ~s  cheey(t of chety | e of otey)  ~qokchdy  ~qotol  ~okar  otar(l of otal | r of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(e of chety | e of okees)  or(k of okeeod | r of daiir)  ~eeodaiin  or(k of okeeod | r of daiir)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes | y of oty)  ~osaiin  otar(a of otal | a of qokar)  ~ytar  ~otedy  or(t of otal | r of qokar)  ~aiin  otar(a of otal | a of qokar)  ~olar  ~olkeedy
+
+== discs 1|2|34, the sign under the mark: skip; 24 parts, 378 programs between different pairs of discs, 252 write a word
+   best held of a program: 237; places null 227 to 246, 9 of 20 draws reach it; order null 224 to 254, 9 of 20 draws reach it
+   best lines of a program: 43; places null 38 to 48, 11 of 20 draws reach it; order null 33 to 44, 2 of 20 draws reach it
+   best most of a program: 6; places null 6 to 8, 20 of 20 draws reach it; order null 4 to 8, 3 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     237  234, 245  234, 254     43   42,  48   38,  44     5     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     223  228, 246  225, 242     37   40,  46   36,  41     5     419   before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     194  198, 214  188, 201     28   29,  33   24,  30     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     194  197, 211  189, 202     28   29,  33   24,  30     5     357   before of ring 3 under a mark of disc 1  +  after of ring 3 under a mark of disc 0;  disc 2 carries
+     187  192, 204  186, 197     28   31,  35   27,  34     6     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 1;  disc 2 carries
+     185  190, 203  185, 203     25   30,  34   26,  32     5     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 1;  disc 1 carries
+     136  126, 140  136, 148     20   17,  22   14,  19     5     233   before of ring 3 under a mark of disc 0  +  whole of ring 4 under a mark of disc 1;  disc 2 carries
+     136  126, 140  135, 148     20   17,  22   14,  19     5     233   before of ring 3 under a mark of disc 1  +  whole of ring 4 under a mark of disc 0;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 1  +  after of ring 1 under a mark of disc 2;  disc 2 carries   (discs 1|2|34, skip)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey | o of okal)  okedy(e of okeeod | o of karody)  ~qokeedy  ~qokal  okedy(e of okeeod | o of karody)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(e of chedaiin | o of karody)  chedy(d of chedaiin | o of karody)  ~qotedal  ~chcpheor  ~ykady  dar(a of dal | s of sar)  ~qotey  ~kolar
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(i of daiin | a of qokar)  okeey(f of ofchey | o of okeey)  shdy(e of shes | o of karody)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin | a of saly)  ~daiin  ~dalshedy  chedy(a of chedaiin | t of yty)  ~lkarol  okedy(e of okeeod | o of karody)
+   f66r.62   3 of 9:  ol(t of otey | a of shkeal)  ~cheeky  daiir(n of daiin | a of ar)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(r of daro | a of saiin)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar | e of shkeal)  ~shedy  ~qokor  al(r of aros | a of okal)  shes(s of shes | o of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes | o of karody)  shedy(s of shes | o of karody)  dair(i of daiin | a of qokar)
+   f66r.68   4 of 10:  ~sair  ol(k of okeeod | a of dal)  daiin(i of daiin | i of saiin)  daiin(i of daiin | i of saiin)  dal(a of daiin | k of okal)  ~dol  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(e of chedaiin | sh of dshdy)  ~keody  ~shedy  ~shekeefy  chdy(e of chedaiin | sh of dshdy)  ~sheol  ~shol  ~kedy  daly(a of daro | s of saly)
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal | a of okal)  ~ld  ~lshedy  ~chokeey  chekey(t of chety | o of okey)  chey(e of chety | k of okey)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey | r of karody)  ~lpchees  ol(f of ofchey | a of dal)  ar(r of aros | a of sar)  ~alkey  otey(y of otey | d of karody)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(e of otey | k of qokar)  otar(e of otey | k of qokar)  ~char  ar(r of aros | i of daiir)  ~al  ~char  ar(r of aros | i of daiir)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety | t of otey)  ~yteodaiin  ~qoar  aiin(r of aros | a of opaiin)  ~arary  ~sheey  daiin(n of daiin | i of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor | k of okal)  ar(r of aros | a of ar)  ~am  shar(e of shes | s of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros | a of ar)  ~choldal  ~otalchal  dal(e of deeodal | e of shkeal)  ~choldy  ~okalys  ~airaldy  shar(e of shes | s of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(d of chedaiin | d of ddal)  ~cheody  chal(e of chedaiin | d of ddal)  ~chaiin  ol(k of okeeod | a of dal)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin | a of qokar)  ~shal  ~qopaim  ~cholaly  dy(k of dkedar | d of dshdy)  shedy(s of shes | o of karody)
+   f58r.18   3 of 10:  darar(o of daro | k of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal | o of okal)  otal(l of otal | a of okal)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(e of okeeod | ch of pchchy)  ~qotaily  daiin(l of dal | a of saiin)  ~chy  ~cholkor  ~olkeol  oty(e of otey | e of okeey)
+   f58r.25   3 of 7:  oar(t of otal | k of qokar)  ~cheekey  ~oteeoaly  otar(a of otal | k of qokar)  ~alkar  or(t of otal | a of qokar)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(t of otal | y of yty)  ~chaltar  ~ar  ~sheeetchy  tal(ch of tchor | d of dal)  ~al  chear(t of chety | k of qokar)  chear(t of chety | k of qokar)  ~chor  ~aram
+   f58r.29   3 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(l of dal | a of saly)  ~cheom  ~chor  ~ar  ~aldam  chal(e of chedaiin | d of ddal)  cheal(d of chedaiin | d of ddal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety | o of karody)  dair(i of daiin | a of sar)  chody(e of chety | r of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey | o of okal)  or(f of ofchey | a of qokar)  chol(e of chety | f of ofol)  ol(t of otey | a of okal)  ~ekar  ~otarchol  chol(e of chety | f of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  ~cheos  otey(t of otal | o of otey)  ~ykar  ls(k of lkeeol | e of okees)  aiin(r of aros | a of saiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(l of dal | a of saiin)  dy(k of dkedar | e of otey)  daiin(l of dal | a of saiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  cho(e of chety | f of defo)  ~dls  ~chariin  daiin(l of dal | a of saiin)  ~chain  dy(k of dkedar | e of otey)  ~chetcho  dy(k of dkedar | e of otey)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes | d of karody)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes | o of karody)  ~sodair  shey(s of shes | d of karody)
+   f85r1.2   3 of 12:  ~yoiin  ~cheey  ~qocthdy  otedy(y of otey | o of karody)  ~dol  ar(r of aros | a of sar)  ~aiin  ~okshd  ~okchedy  otedy(y of otey | o of karody)  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey | sh of dshdy)  ~opcheey  ~ykdair  chy(e of chety | l of saly)  ~qotedy  ~qokchdy  otedy(y of otey | sh of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(n of daiin | i of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  ~otchy  ~qodal  daiin(n of daiin | i of opaiin)  dal(a of daiin | d of dal)  ~shdar  oram(t of otal | a of daram)
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey | a of okal)  ~shdair  ~qopcheedy  dal(a of daiin | e of shkeal)  chdal(e of chety | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin | a of qokar)  ~shedaiin  ~oto  daiin(a of daiin | p of opaiin)  ~dlar  aim(i of aiin | a of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar | k of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod | o of ofol)  ~s  aiin(n of aiin | i of opaiin)  ol(k of okeeod | o of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro | k of qokar)  ~sheedy  ~keody  oteody(y of otey | r of karody)  ~s  ar(r of aros | a of sar)  ~aiin  ~cheedy  ~otaiin  dar(r of daro | a of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  ~chey  ~okaiin  okal(t of otal | o of okal)  ~al  dl(a of daiin | a of shkeal)  ~sheokey  ~cheokaiin  ol(f of ofchey | a of dal)  ~keeo  dal(i of daiin | a of shkeal)  ~olky
+   f85r1.21  3 of 11:  daiin(r of daro | a of saiin)  ~cheody  ~oraiin  ol(t of otey | a of shkeal)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(a of chedaiin | e of otey)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(i of aiin | a of saiin)  chol(e of chety | f of ofol)  dy(k of dkedar | t of oty)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod | i of daiir)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(k of dkedar | s of sar)  ~s  ~ain  ~chcphdy  dar(k of dkedar | s of sar)  or(k of okeeod | i of daiir)  daiin(i of daiin | a of opaiin)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  ~otor  ~odor  ar(t of otal | a of qokar)  chedy(a of chedaiin | e of okey)  ~otechdy  dal(l of dal | a of shkeal)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(r of aros | a of opaiin)  ol(k of okeeod | a of okal)  ~keeody  or(t of otey | e of sher)  ~s  cheey(t of chety | t of otey)  ~qokchdy  ~qotol  ~okar  otar(l of otal | a of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(e of chety | k of okees)  or(k of okeeod | i of daiir)  ~eeodaiin  or(k of okeeod | i of daiir)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes | t of oty)  ~osaiin  otar(a of otal | k of qokar)  ~ytar  ~otedy  or(t of otal | a of qokar)  ~aiin  otar(a of otal | k of qokar)  ~olar  ~olkeedy
+
+== discs 1|23|4, the sign under the mark: before; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 241; places null 224 to 260, 10 of 20 draws reach it; order null 225 to 252, 11 of 20 draws reach it
+   best lines of a program: 46; places null 41 to 53, 6 of 20 draws reach it; order null 35 to 48, 2 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 4 to 6, 3 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     241  239, 260  240, 252     46   45,  53   42,  48     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     226  230, 241  232, 248     39   42,  48   38,  41     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     199  202, 216  194, 208     29   31,  36   26,  36     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  202, 216  194, 208     29   31,  36   26,  36     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     189  190, 204  190, 200     28   30,  33   28,  35     6     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     189  190, 213  187, 201     27   30,  37   27,  37     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     130  130, 141  131, 145     19   18,  25   15,  19     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     130  127, 144  115, 126     14   16,  24    8,  12     5     300   before of ring 1 under a mark of disc 2  +  after of ring 4 under a mark of disc 1;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 1|23|4, before)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(o of otal / t q4 | o of okal)  okedy(e of okeeod / gap | sh of dshdy)  ~qokeedy  ~qokal  okedy(e of okeeod / gap | sh of dshdy)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(ch of chedaiin / @170; q2 | o of karody)  chedy(e of chedaiin / @170; q2 | o of karody)  ~qotedal  ~chcpheor  ~ykady  dar(d of dal / gap | s of sar)  ~qotey  ~kolar
+   f66r.57   3 of 10:  ~tocpheey  dol(d of dal / d q4 | f of ofol)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin / gap | a of ar)  ~yko  das(a of daro / @171; q4 | e of soefchees)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(d of daiin / k q4 | k of qokar)  okeey(e of okeeod / gap | t of yty)  shdy(sh of shes / m q1 | sh of dshdy)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(a of daiin / gap | a of saly)  ~daiin  ~dalshedy  chedy(d of chedaiin / @170; q2 | t of yty)  ~lkarol  okedy(e of okeeod / gap | o of karody)
+   f66r.62   3 of 9:  ol(o of otal / t q4 | a of ddal)  ~cheeky  daiir(d of daiin / k q4 | d of daiir)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(d of dkedar / l q2 | s of saiin)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(d of dkedar / l q2 | e of shkeal)  ~shedy  ~qokor  al(a of aros / m q2 | a of okal)  shes(e of shes / f q1 | o of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(e of shes / f q1 | sh of dshdy)  shedy(e of shes / f q1 | sh of dshdy)  dair(i of daiin / m q4 | a of qokar)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(d of deeodal / v q3 | p of opaiin)  daiin(d of deeodal / v q3 | p of opaiin)  dal(d of daiin / gap | d of ddal)  ~dol  cheody(e of chety / o q3 | r of karody)  ~dairaly  ~dairal  ~dolarshydor
+   f66r.69   3 of 9:  ~tosheo  ~qokaldy  ~oky  ol(o of otey / gap | o of ofol)  ~kcheeky  ~qoky  dary(r of daro / @171; q4 | t of yty)  okees(e of okeeod / gap | e of soefchees)  ~oly
+   f66r.70   3 of 11:  ~todeeey  keody(e of kedar / e q3 | r of karody)  ~chdy  keody(e of kedar / e q3 | r of karody)  ~shedy  ~shekeefy  ~chdy  ~sheol  ~shol  kedy(e of kedar / gap | o of karody)  ~daly
+   f66r.71   3 of 10:  ~raiir  ~cheol  kal(k of kedar / gap | d of ddal)  ~sheody  ~chcthedy  dal(a of dal / d q4 | o of ofol)  ~shol  ~qokeody  chody(ch of chedaiin / @170; q2 | r of karody)  ~kechody
+   f66r.75   3 of 11:  ~tcheo  ~sheor  oteody(e of otey / gap | r of karody)  ~lpchees  ol(o of ofchey / gap | a of dal)  ar(a of aros / m q2 | a of sar)  ~alkey  ~otey  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  ~otar  ~otar  char(ch of chedaiin / @170; q2 | k of qokar)  ar(a of aiin / p q4 | a of sar)  ~al  char(ch of chedaiin / @170; q2 | k of qokar)  ar(a of aiin / p q4 | a of sar)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(e of chety / gap | t of otey)  ~yteodaiin  ~qoar  aiin(a of aros / m q2 | a of opaiin)  ~arary  ~sheey  daiin(a of daiin / o q1 | a of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(t of tchor / @169;v q3 | k of okal)  ar(a of aros / m q2 | a of ar)  ~am  shar(sh of shes / gap | s of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(a of aros / m q2 | a of ar)  ~choldal  ~otalchal  dal(d of deeodal / v q3 | e of shkeal)  ~choldy  ~okalys  ~airaldy  shar(sh of shes / gap | s of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(e of chedaiin / @170; q2 | d of dal)  ~cheody  chal(ch of chedaiin / @170; q2 | d of dal)  ~chaiin  ~ol  oly(o of ofchey / v q1 | a of saly)
+   f58r.15   3 of 6:  daiir(i of daiin / m q4 | a of qokar)  ~shal  ~qopaim  ~cholaly  dy(d of deeodal / gap | l of saly)  shedy(e of shes / f q1 | sh of dshdy)
+   f58r.18   3 of 10:  darar(r of daro / @171; q4 | k of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(o of otal / gap | o of okal)  otal(a of otal / s q4 | a of okal)
+   f58r.19   3 of 10:  ~todal  ~qotey  ~chaly  dal(a of daro / @171; q4 | o of ofol)  ~qokaldy  ~otary  ~okalal  shees(sh of shes / m q1 | ch of soefchees)  chal(ch of chedaiin / @170; q2 | k of okal)  ~ochaly
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(o of okeeod / gap | o of okey)  ~qotaily  daiin(d of dal / l q4 | p of opaiin)  ~chy  ~cholkor  ~olkeol  oty(t of otal / s q4 | e of otey)
+   f58r.25   3 of 7:  oar(o of otal / gap | s of sar)  ~cheekey  ~oteeoaly  otar(t of otal / gap | s of sar)  ~alkar  or(o of otal / t q4 | a of sar)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(o of otal / gap | y of yty)  ~chaltar  ~ar  ~sheeetchy  tal(t of tchor / @169;v q3 | d of dal)  ~al  chear(e of chety / gap | k of qokar)  chear(e of chety / gap | k of qokar)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(d of dkedar / l q2 | s of saly)  ~cheom  ~chor  ar(a of aiin / p q4 | i of daiir)  ~aldam  chal(ch of chedaiin / gap | e of shkeal)  cheal(ch of chedaiin / gap | k of shkeal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(ch of chedaiin / gap | o of karody)  dair(i of daiin / gap | a of ar)  chody(ch of chedaiin / gap | r of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   4 of 11:  ~odshchol  ~taiin  okal(o of otey / d q1 | o of okal)  ~or  chol(ch of chety / @172; q2 | f of ofol)  ol(o of otey / gap | a of okal)  ~ekar  ~otarchol  chol(ch of chety / @172; q2 | f of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(ch of chedaiin / @170; q2 | o of soeos)  otey(o of otey / gap | o of otey)  ~ykar  ~ls  aiin(i of aiin / @169;v q4 | i of opaiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(d of dkedar / gap | s of saiin)  dy(d of deeodal / gap | d of karody)  daiin(d of dkedar / gap | s of saiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  ~cho  dls(d of daro / gap | a of dkals)  ~chariin  daiin(a of daiin / gap | a of opaiin)  ~chain  dy(d of dal / d q4 | d of karody)  ~chetcho  dy(d of dal / d q4 | d of karody)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(e of shes / f q1 | d of dshdy)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(e of shes / f q1 | sh of dshdy)  ~sodair  shey(e of shes / f q1 | d of dshdy)
+   f85r1.2   3 of 12:  ~yoiin  cheey(ch of chedaiin / gap | k of okeey)  ~qocthdy  ~otedy  dol(d of daiin / k q4 | f of ofol)  ar(a of aros / m q2 | a of qokar)  ~aiin  ~okshd  ~okchedy  ~otedy  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(e of otey / gap | sh of dshdy)  ~opcheey  ~ykdair  chy(ch of chety / @172; q2 | l of saly)  ~qotedy  ~qokchdy  otedy(e of otey / gap | sh of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(i of daiin / m q4 | i of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(t of otal / gap | ch of pchchy)  ~qodal  daiin(i of daiin / m q4 | i of opaiin)  dal(d of daiin / k q4 | d of dal)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(o of okeeod / gap | a of dal)  ~shdair  ~qopcheedy  dal(d of daro / @171; q4 | e of shkeal)  chdal(ch of chedaiin / @170; q2 | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(a of daiin / gap | a of qokar)  ~shedaiin  ~oto  daiin(d of daiin / gap | p of opaiin)  ~dlar  aim(i of aiin / @169;v q4 | a of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(k of kedar / y q3 | k of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(o of okeeod / gap | o of ofol)  ~s  aiin(i of aiin / @169;v q4 | i of opaiin)  ol(o of okeeod / gap | o of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(r of daro / @171; q4 | k of qokar)  ~sheedy  ~keody  oteody(e of otey / gap | r of karody)  ~s  ar(a of aros / m q2 | a of sar)  ~aiin  ~cheedy  ~otaiin  dar(a of daro / @171; q4 | a of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  chey(ch of chedaiin / @170; q2 | e of okeey)  okaiin(k of okeeod / s q1 | s of saiin)  ~okal  ~al  dl(d of daiin / k q4 | o of ofol)  ~sheokey  ~cheokaiin  ~ol  ~keeo  dal(a of dal / d q4 | a of ddal)  ~olky
+   f85r1.21  3 of 11:  daiin(d of deeodal / v q3 | p of opaiin)  cheody(e of chety / o q3 | r of karody)  ~oraiin  ~ol  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(e of chety / gap | o of karody)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(a of aiin / p q4 | a of saiin)  chol(ch of chety / gap | f of ofol)  dy(d of dkedar / l q2 | t of oty)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(o of otal / gap | i of daiir)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(d of deeodal / v q3 | k of qokar)  ~s  ain(a of aros / m q2 | i of saiin)  ~chcphdy  dar(d of deeodal / v q3 | k of qokar)  or(o of otal / gap | i of daiir)  ~daiin
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  ~otor  ~odor  ar(o of otey / gap | a of ar)  chedy(e of chedaiin / @170; q2 | o of karody)  ~otechdy  dal(d of dkedar / l q2 | k of okal)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(a of aros / m q2 | a of opaiin)  ol(o of okeeod / gap | a of okal)  ~keeody  or(o of otey / d q1 | e of sher)  ~s  cheey(e of chety / gap | t of otey)  ~qokchdy  ~qotol  ~okar  otar(a of otal / s q4 | a of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  ~chees  or(o of otal / gap | a of sar)  ~eeodaiin  or(o of otal / gap | a of sar)  aral(r of aros / m q2 | e of shkeal)  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(e of shes / f q1 | t of oty)  ~osaiin  otar(t of otal / gap | k of qokar)  ~ytar  ~otedy  or(o of otal / t q4 | a of qokar)  ~aiin  otar(t of otal / gap | k of qokar)  ~olar  ~olkeedy
+
+== discs 1|23|4, the sign under the mark: after; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 236; places null 227 to 248, 7 of 20 draws reach it; order null 226 to 248, 13 of 20 draws reach it
+   best lines of a program: 44; places null 40 to 49, 9 of 20 draws reach it; order null 33 to 48, 1 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 4 to 6, 4 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     236  231, 248  237, 248     44   43,  46   38,  48     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     226  225, 247  224, 240     37   40,  49   34,  42     6     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     199  194, 201  191, 202     32   31,  35   28,  33     5     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  201, 211  196, 207     29   30,  35   27,  31     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  201, 211  196, 207     29   30,  35   27,  31     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     187  191, 200  190, 202     26   30,  33   27,  31     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     134  129, 139  133, 146     20   19,  22   16,  20     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     129  169, 222  104, 127     16   23,  39    6,  12     4     419   before of ring 3 under a mark of disc 0  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 1|23|4, after)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey / gap | k of okal)  okedy(e of okeeod / gap | d of karody)  ~qokeedy  ~qokal  okedy(e of okeeod / gap | d of karody)  ~qokshd
+   f66r.57   3 of 10:  ~tocpheey  dol(a of dal / d q4 | o of ofol)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin / gap | r of ar)  ~yko  das(r of daro / @171; q4 | s of soefchees)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(i of daiin / m q4 | r of qokar)  okeey(t of otal / s q4 | k of okeey)  shdy(e of shes / f q1 | d of dshdy)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin / m q4 | l of saly)  ~daiin  ~dalshedy  chedy(a of chedaiin / @171; q2 | y of yty)  ~lkarol  okedy(e of okeeod / gap | d of karody)
+   f66r.62   3 of 9:  ol(t of otal / gap | l of ddal)  ~cheeky  daiir(a of daiin / gap | a of daiir)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(k of dkedar / gap | a of saiin)
+   f66r.65   3 of 10:  ~dorshedy  okar(t of otey / d q1 | k of qokar)  shedy(s of shes / gap | d of karody)  ~kcheody  ~chxar  daly(a of dal / gap | a of saly)  ~fchdar  ~cheor  ~aly  ~ry
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar / gap | a of shkeal)  ~shedy  ~qokor  al(r of aros / m q2 | l of okal)  shes(s of shes / f q1 | s of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes / f q1 | d of dshdy)  shedy(s of shes / f q1 | d of dshdy)  dair(i of daiin / m q4 | r of qokar)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(e of deeodal / gap | a of opaiin)  daiin(e of deeodal / gap | a of opaiin)  dal(a of daiin / gap | a of ddal)  ~dol  cheody(t of chety / l q3 | o of karody)  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  keody(d of kedar / e q3 | o of karody)  ~chdy  keody(d of kedar / e q3 | o of karody)  ~shedy  ~shekeefy  ~chdy  ~sheol  ~shol  kedy(d of kedar / e q3 | d of karody)  ~daly
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal / s q4 | l of okal)  ~ld  ~lshedy  ~chokeey  chekey(t of chety / o q3 | k of okey)  chey(e of chety / gap | e of okey)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey / gap | o of karody)  ~lpchees  ol(f of ofchey / x q1 | l of dal)  ar(r of aros / m q2 | r of sar)  ~alkey  otey(y of otey / gap | y of karody)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  ~otar  ~otar  char(e of chedaiin / @170; q2 | a of qokar)  ar(i of aiin / @169;v q4 | r of sar)  ~al  char(e of chedaiin / @170; q2 | a of qokar)  ar(i of aiin / @169;v q4 | r of sar)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety / o q3 | e of otey)  ~yteodaiin  ~qoar  aiin(r of aros / f q2 | i of opaiin)  ~arary  ~sheey  daiin(i of daiin / gap | i of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor / t q3 | a of okal)  ar(r of aros / m q2 | r of ar)  ~am  shar(e of shes / f q1 | a of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros / f q2 | r of ar)  ~choldal  ~otalchal  dal(e of deeodal / gap | a of shkeal)  ~choldy  ~okalys  ~airaldy  shar(e of shes / f q1 | a of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(e of chety / o q3 | e of shkeal)  ~cheody  chal(e of chety / gap | a of shkeal)  ~chaiin  ol(f of ofchey / gap | l of ofol)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin / m q4 | r of qokar)  ~shal  ~qopaim  ~cholaly  dy(e of deeodal / gap | y of saly)  shedy(s of shes / f q1 | d of dshdy)
+   f58r.18   3 of 10:  darar(o of daro / gap | a of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal / gap | k of okal)  otal(l of otal / gap | l of okal)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(e of okeeod / gap | y of okey)  ~qotaily  daiin(l of dal / r q4 | i of opaiin)  ~chy  ~cholkor  ~olkeol  oty(a of otal / s q4 | y of dshdy)
+   f58r.25   3 of 7:  oar(t of otal / s q4 | a of sar)  ~cheekey  ~oteeoaly  otar(a of otal / s q4 | a of sar)  ~alkar  or(t of otal / gap | r of sar)  ~aldar
+   f58r.27   5 of 11:  ~yteor  oty(a of otal / s q4 | y of yty)  ~chaltar  ar(i of aiin / @169;v q4 | r of daiir)  ~sheeetchy  tal(ch of tchor / s q3 | a of dal)  ~al  chear(t of chety / l q3 | a of qokar)  chear(t of chety / l q3 | a of qokar)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(k of dkedar / gap | a of saly)  ~cheom  ~chor  ar(i of aiin / @169;v q4 | r of daiir)  ~aldam  chal(e of chety / gap | a of okal)  cheal(e of chedaiin / @170; q2 | e of shkeal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety / gap | d of karody)  dair(i of daiin / m q4 | r of sar)  chody(e of chety / gap | o of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey / d q1 | k of okal)  or(f of ofchey / gap | r of qokar)  chol(e of chety / o q3 | o of ofol)  ol(t of otey / gap | l of okal)  ~ekar  ~otarchol  chol(e of chety / o q3 | o of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(d of chedaiin / @170; q2 | o of soeos)  otey(t of otey / d q1 | t of otey)  ~ykar  ~ls  aiin(n of aiin / @169;v q4 | n of opaiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(k of dkedar / gap | a of saiin)  dy(a of dal / d q4 | y of dshdy)  daiin(k of dkedar / gap | a of saiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  ~cho  dls(a of daro / @171; q4 | l of dkals)  ~chariin  daiin(i of daiin / m q4 | i of opaiin)  ~chain  dy(a of dal / gap | y of karody)  ~chetcho  dy(a of dal / gap | y of karody)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes / f q1 | y of dshdy)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes / f q1 | d of dshdy)  ~sodair  shey(s of shes / f q1 | y of dshdy)
+   f85r1.2   3 of 12:  ~yoiin  cheey(e of chedaiin / @170; q2 | e of okeey)  ~qocthdy  ~otedy  dol(a of daiin / gap | o of ofol)  ar(r of aros / gap | r of qokar)  ~aiin  ~okshd  ~okchedy  ~otedy  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey / r q1 | d of dshdy)  ~opcheey  ~ykdair  chy(e of chety / gap | y of saly)  ~qotedy  ~qokchdy  otedy(y of otey / r q1 | d of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(n of daiin / p q4 | n of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(a of otal / s q4 | ch of pchchy)  ~qodal  daiin(n of daiin / p q4 | n of opaiin)  dal(a of daiin / gap | a of dal)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey / x q1 | l of okal)  ~shdair  ~qopcheedy  dal(a of daiin / gap | a of shkeal)  chdal(e of chety / gap | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin / m q4 | r of qokar)  ~shedaiin  ~oto  daiin(a of daiin / o q1 | a of opaiin)  ~dlar  aim(i of aiin / @169;v q4 | m of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar / e q3 | a of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod / s q1 | l of ofol)  ~s  aiin(n of aiin / gap | n of opaiin)  ol(k of okeeod / s q1 | l of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro / gap | a of qokar)  ~sheedy  ~keody  oteody(y of otey / r q1 | o of karody)  ~s  ar(r of aros / m q2 | r of sar)  ~aiin  ~cheedy  ~otaiin  dar(r of daro / @171; q4 | r of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  chey(e of chedaiin / @170; q2 | e of okeey)  okaiin(e of okeeod / gap | a of saiin)  ~okal  ~al  dl(a of daiin / gap | l of ofol)  ~sheokey  ~cheokaiin  ~ol  ~keeo  dal(i of daiin / m q4 | l of ofol)  ~olky
+   f85r1.21  3 of 11:  daiin(e of deeodal / gap | a of opaiin)  cheody(t of chety / l q3 | o of karody)  ~oraiin  ~ol  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(t of chety / gap | d of karody)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ches(d of chedaiin / @170; q2 | s of dydas)  aiin(r of aros / f q2 | i of saiin)  ~chol  dy(a of dal / gap | y of pchchy)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod / gap | r of ar)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(a of daro / @171; q4 | a of sar)  ~s  ~ain  ~chcphdy  dar(a of daro / @171; q4 | a of sar)  or(k of okeeod / gap | r of ar)  daiin(k of dkedar / gap | a of saiin)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  otor(l of otal / @170; q4 | r of sar)  ~odor  ar(k of okeeod / s q1 | r of ar)  ~chedy  ~otechdy  dal(r of daro / @171; q4 | l of ofol)  ~cphedy
+   f85r1.29  5 of 13:  oees(t of otal / gap | e of okees)  ~aiin  ol(k of okeeod / s q1 | l of okal)  ~keeody  or(t of otey / gap | r of sher)  ~s  cheey(t of chety / gap | e of otey)  ~qokchdy  ~qotol  ~okar  otar(l of otal / @170; q4 | r of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  ~chees  or(k of okeeod / s q1 | r of ar)  ~eeodaiin  or(k of okeeod / s q1 | r of ar)  aral(o of aros / f q2 | a of shkeal)  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes / gap | y of oty)  ~osaiin  otar(a of otal / s q4 | a of qokar)  ~ytar  ~otedy  or(t of otal / gap | r of qokar)  ~aiin  otar(a of otal / s q4 | a of qokar)  ~olar  ~olkeedy
+
+== discs 1|23|4, the sign under the mark: skip; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 237; places null 224 to 247, 11 of 20 draws reach it; order null 228 to 247, 10 of 20 draws reach it
+   best lines of a program: 43; places null 40 to 47, 15 of 20 draws reach it; order null 34 to 49, 3 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 4 to 7, 2 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     237  236, 247  236, 247     43   44,  47   39,  49     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     223  230, 246  226, 246     37   42,  47   36,  45     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     194  196, 208  188, 203     28   29,  35   23,  32     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     194  196, 208  188, 203     28   28,  35   23,  32     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     187  193, 210  186, 196     28   31,  36   27,  33     6     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     186  188, 202  186, 202     26   29,  33   27,  31     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     134  131, 141  131, 144     20   20,  23   17,  21     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     134  127, 141  111, 129     14   17,  23    7,  13     5     300   before of ring 1 under a mark of disc 2  +  after of ring 4 under a mark of disc 1;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 1|23|4, skip)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey / gap | o of okal)  okedy(e of okeeod / gap | o of karody)  ~qokeedy  ~qokal  okedy(e of okeeod / gap | o of karody)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(e of chedaiin / @170; q2 | o of karody)  chedy(d of chedaiin / @170; q2 | o of karody)  ~qotedal  ~chcpheor  ~ykady  dar(a of dal / d q4 | s of sar)  ~qotey  ~kolar
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(i of daiin / m q4 | a of qokar)  okeey(t of otal / gap | o of okeey)  shdy(e of shes / f q1 | sh of dshdy)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin / m q4 | a of saly)  ~daiin  ~dalshedy  chedy(a of chedaiin / @171; q2 | t of yty)  ~lkarol  okedy(e of okeeod / gap | o of karody)
+   f66r.62   3 of 9:  ol(t of otal / gap | a of ddal)  ~cheeky  daiir(a of daiin / gap | d of daiir)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(k of dkedar / gap | s of saiin)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar / gap | e of shkeal)  ~shedy  ~qokor  al(r of aros / m q2 | a of okal)  shes(s of shes / f q1 | o of soeos)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes / f q1 | sh of dshdy)  shedy(s of shes / f q1 | sh of dshdy)  dair(i of daiin / m q4 | a of qokar)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(e of deeodal / gap | p of opaiin)  daiin(e of deeodal / gap | p of opaiin)  dal(a of daiin / gap | d of ddal)  ~dol  cheody(t of chety / l q3 | r of karody)  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  keody(d of kedar / e q3 | r of karody)  ~chdy  keody(d of kedar / e q3 | r of karody)  ~shedy  ~shekeefy  ~chdy  ~sheol  ~shol  kedy(d of kedar / e q3 | o of karody)  ~daly
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal / s q4 | a of okal)  ~ld  ~lshedy  ~chokeey  chekey(t of chety / o q3 | o of okey)  chey(e of chety / gap | k of okey)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey / gap | r of karody)  ~lpchees  ol(f of ofchey / x q1 | a of dal)  ar(r of aros / m q2 | a of sar)  ~alkey  otey(y of otey / gap | d of karody)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  ~otar  ~otar  char(e of chedaiin / @170; q2 | k of qokar)  ar(i of aiin / @169;v q4 | a of sar)  ~al  char(e of chedaiin / @170; q2 | k of qokar)  ar(i of aiin / @169;v q4 | a of sar)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety / o q3 | t of otey)  ~yteodaiin  ~qoar  aiin(r of aros / f q2 | a of opaiin)  ~arary  ~sheey  daiin(n of daiin / gap | i of saiin)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor / t q3 | k of okal)  ar(r of aros / gap | a of ar)  ~am  shar(e of shes / f q1 | s of sar)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros / f q2 | a of ar)  ~choldal  ~otalchal  dal(e of deeodal / gap | e of shkeal)  ~choldy  ~okalys  ~airaldy  shar(e of shes / f q1 | s of sar)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(e of chety / o q3 | k of shkeal)  ~cheody  chal(e of chety / gap | e of shkeal)  ~chaiin  ol(f of ofchey / gap | o of ofol)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin / m q4 | a of qokar)  ~shal  ~qopaim  ~cholaly  dy(a of daro / @171; q4 | d of karody)  shedy(s of shes / f q1 | sh of dshdy)
+   f58r.18   3 of 10:  darar(o of daro / gap | k of qokar)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal / gap | o of okal)  otal(l of otal / gap | a of okal)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(k of okeeod / gap | o of okey)  ~qotaily  daiin(a of dal / d q4 | p of opaiin)  ~chy  ~cholkor  ~olkeol  oty(a of otal / gap | e of otey)
+   f58r.25   3 of 7:  oar(t of otal / gap | s of sar)  ~cheekey  ~oteeoaly  otar(a of otal / s q4 | s of sar)  ~alkar  or(t of otal / gap | a of sar)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(t of otal / s q4 | y of yty)  ~chaltar  ~ar  ~sheeetchy  tal(ch of tchor / t q3 | d of dal)  ~al  chear(t of chety / gap | k of qokar)  chear(t of chety / gap | k of qokar)  ~chor  ~aram
+   f58r.29   3 of 13:  ~odalar  ~cheor  ~sar  ~alol  ~daly  ~cheom  ~chor  ar(r of aros / f q2 | a of qokar)  ~aldam  chal(e of chety / gap | d of dal)  cheal(t of chety / o q3 | d of dal)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety / gap | o of karody)  dair(i of daiin / m q4 | a of sar)  chody(e of chety / gap | r of karody)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey / d q1 | o of okal)  or(f of ofchey / gap | a of qokar)  chol(e of chety / o q3 | f of ofol)  ol(t of otey / gap | a of okal)  ~ekar  ~otarchol  chol(e of chety / o q3 | f of ofol)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  ~cheos  otey(t of otal / gap | o of otey)  ~ykar  ls(k of lkeeol / e q1 | e of okees)  aiin(r of aros / f q2 | a of saiin)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(a of dal / d q4 | p of opaiin)  dy(a of daiin / m q4 | t of oty)  daiin(a of dal / d q4 | p of opaiin)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  ~cho  dls(a of daro / @171; q4 | a of dkals)  ~chariin  daiin(i of daiin / m q4 | a of opaiin)  ~chain  dy(a of dal / gap | d of karody)  ~chetcho  dy(a of dal / gap | d of karody)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes / f q1 | d of dshdy)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes / gap | sh of dshdy)  ~sodair  shey(s of shes / f q1 | d of dshdy)
+   f85r1.2   3 of 12:  ~yoiin  cheey(e of chedaiin / @170; q2 | k of okeey)  ~qocthdy  ~otedy  dol(a of daiin / gap | f of ofol)  ar(r of aros / f q2 | a of qokar)  ~aiin  ~okshd  ~okchedy  ~otedy  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey / r q1 | sh of dshdy)  ~opcheey  ~ykdair  chy(e of chety / gap | l of saly)  ~qotedy  ~qokchdy  otedy(y of otey / r q1 | sh of dshdy)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(n of daiin / p q4 | i of opaiin)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(a of otal / s q4 | ch of pchchy)  ~qodal  daiin(n of daiin / p q4 | i of opaiin)  dal(a of daiin / gap | d of dal)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey / x q1 | a of okal)  ~shdair  ~qopcheedy  dal(a of daiin / gap | e of shkeal)  chdal(e of chety / gap | d of ddal)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin / m q4 | a of qokar)  ~shedaiin  ~oto  daiin(a of daiin / o q1 | p of opaiin)  ~dlar  aim(i of aiin / @169;v q4 | a of daram)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar / e q3 | k of qokar)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod / s q1 | o of ofol)  ~s  aiin(n of aiin / gap | i of opaiin)  ol(k of okeeod / s q1 | o of ofol)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro / gap | k of qokar)  ~sheedy  ~keody  oteody(y of otey / r q1 | r of karody)  ~s  ar(r of aros / m q2 | a of sar)  ~aiin  ~cheedy  ~otaiin  dar(r of daro / @171; q4 | a of qokar)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  chey(e of chedaiin / @170; q2 | e of okeey)  okaiin(e of okeeod / gap | s of saiin)  ~okal  ~al  dl(a of daiin / gap | o of ofol)  ~sheokey  ~cheokaiin  ~ol  ~keeo  dal(i of daiin / m q4 | o of ofol)  ~olky
+   f85r1.21  3 of 11:  daiin(e of deeodal / gap | p of opaiin)  cheody(t of chety / l q3 | r of karody)  ~oraiin  ~ol  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(t of chety / gap | o of karody)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ches(d of chedaiin / @170; q2 | a of dydas)  aiin(r of aros / f q2 | a of saiin)  ~chol  dy(a of dal / gap | ch of pchchy)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod / gap | a of ar)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(a of daro / @171; q4 | s of sar)  ~s  ~ain  ~chcphdy  dar(a of daro / @171; q4 | s of sar)  or(k of okeeod / gap | a of ar)  daiin(k of dkedar / gap | s of saiin)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  otor(l of otal / @170; q4 | a of sar)  ~odor  ar(k of okeeod / s q1 | a of ar)  ~chedy  ~otechdy  dal(r of daro / @171; q4 | o of ofol)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(r of aros / f q2 | a of opaiin)  ol(k of okeeod / s q1 | a of okal)  ~keeody  or(t of otey / gap | e of sher)  ~s  cheey(t of chety / gap | t of otey)  ~qokchdy  ~qotol  ~okar  otar(l of otal / gap | a of ar)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  ~chees  or(k of okeeod / s q1 | a of ar)  ~eeodaiin  or(k of okeeod / s q1 | a of ar)  aral(o of aros / f q2 | e of shkeal)  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes / gap | t of oty)  ~osaiin  otar(a of otal / s q4 | k of qokar)  ~ytar  ~otedy  or(t of otal / gap | a of qokar)  ~aiin  otar(a of otal / s q4 | k of qokar)  ~olar  ~olkeedy
+
+== discs 12|3|4, the sign under the mark: before; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 241; places null 229 to 253, 10 of 20 draws reach it; order null 226 to 257, 11 of 20 draws reach it
+   best lines of a program: 46; places null 40 to 51, 5 of 20 draws reach it; order null 36 to 46, 1 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 5 to 6, 3 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     241  238, 253  240, 257     46   43,  51   40,  46     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     226  229, 253  232, 244     39   41,  50   37,  42     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     199  197, 220  195, 204     29   31,  39   27,  33     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  198, 220  195, 204     29   31,  39   27,  33     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     190  190, 201  191, 204     29   30,  36   26,  36     6     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     189  189, 201  184, 198     27   30,  37   27,  33     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     130  133, 141  129, 147     19   20,  22   15,  19     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     130  126, 136  110, 118     14   16,  23    7,  11     5     300   before of ring 1 under a mark of disc 2  +  after of ring 4 under a mark of disc 1;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 12|3|4, before)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(o of otal | o of okal / gap)  okedy(e of okeeod | sh of dshdy / e q2)  ~qokeedy  ~qokal  okedy(e of okeeod | sh of dshdy / e q2)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(ch of chedaiin | sh of dshdy / gap)  chedy(d of chedaiin | e of otey / gap)  ~qotedal  ~chcpheor  ~ykady  dar(d of deeodal | s of sar / x q2)  ~qotey  ~kolar
+   f66r.57   3 of 10:  ~tocpheey  dol(d of dal | f of ofol / gap)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin | a of ar / gap)  ~yko  das(a of daro | e of soefchees / gap)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(d of daiin | k of qokar / d q4)  okeey(e of okeeod | t of yty / t q2)  shdy(sh of shes | sh of dshdy / gap)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(a of daiin | a of saly / gap)  ~daiin  ~dalshedy  chedy(d of chedaiin | t of yty / gap)  ~lkarol  okedy(e of okeeod | o of karody / t q3)
+   f66r.62   3 of 9:  ol(o of okeeod | a of okal / v q4)  ~cheeky  daiir(i of daiin | e of sher / e q4)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(d of daiin | s of saiin / @172; q4)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(d of dkedar | e of shkeal / gap)  ~shedy  ~qokor  al(a of aros | a of okal / gap)  shes(e of shes | o of soeos / gap)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(e of shes | sh of dshdy / e q2)  shedy(e of shes | sh of dshdy / e q2)  dair(i of daiin | a of qokar / d q4)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(d of daiin | p of opaiin / gap)  daiin(d of daiin | p of opaiin / gap)  dal(a of dal | a of okal / k q4)  dol(d of dkedar | f of ofol / gap)  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.69   3 of 9:  ~tosheo  ~qokaldy  ~oky  ol(o of otey | o of ofol / v q2)  ~kcheeky  ~qoky  dary(r of daro | t of yty / t q2)  okees(e of okeeod | e of soefchees / gap)  ~oly
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(ch of chedaiin | sh of dshdy / e q2)  ~keody  ~shedy  ~shekeefy  chdy(ch of chedaiin | sh of dshdy / e q2)  ~sheol  ~shol  ~kedy  daly(d of daro | s of saly / gap)
+   f66r.71   3 of 10:  ~raiir  ~cheol  kal(k of kedar | d of ddal / gap)  ~sheody  ~chcthedy  dal(a of dal | o of ofol / v q2)  ~shol  ~qokeody  chody(ch of chedaiin | r of karody / t q3)  ~kechody
+   f66r.75   3 of 11:  ~tcheo  ~sheor  oteody(e of otey | r of karody / t q3)  ~lpchees  ol(o of ofchey | a of dal / @169;v q3)  ar(a of aros | a of sar / x q2)  ~alkey  ~otey  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(t of otey | k of qokar / d q4)  otar(t of otey | k of qokar / d q4)  ~char  ar(a of aros | i of daiir / @170; q2)  ~al  ~char  ar(a of aros | i of daiir / @170; q2)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(e of chety | t of otey / @171; q2)  ~yteodaiin  ~qoar  aiin(a of aros | a of opaiin / m q3)  ~arary  ~sheey  daiin(a of daiin | a of saiin / gap)  ~e  ~alam
+   f58r.10   3 of 11:  tal(t of tchor | k of okal / v q4)  ar(a of aros | a of ar / gap)  ~am  shar(sh of shes | s of sar / x q2)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(a of aros | a of ar / gap)  ~choldal  ~otalchal  dal(d of deeodal | e of shkeal / gap)  ~choldy  ~okalys  ~airaldy  shar(sh of shes | s of sar / x q2)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(e of chedaiin | d of ddal / m q2)  ~cheody  chal(ch of chedaiin | d of ddal / m q2)  ~chaiin  ol(o of okeeod | a of dal / @169;v q3)  ~oly
+   f58r.15   3 of 6:  daiir(i of daiin | a of qokar / d q4)  ~shal  ~qopaim  ~cholaly  dy(d of deeodal | l of saly / d q1)  shedy(e of shes | sh of dshdy / e q2)
+   f58r.18   3 of 10:  darar(r of daro | k of qokar / gap)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(o of otal | o of okal / gap)  otal(a of otal | a of okal / gap)
+   f58r.19   3 of 10:  ~todal  ~qotey  ~chaly  dal(a of daro | o of ofol / v q2)  ~qokaldy  ~otary  ~okalal  shees(sh of shes | ch of soefchees / t q1)  chal(ch of chedaiin | k of okal / gap)  ~ochaly
+   f58r.21   3 of 10:  tcheos(ch of tchor | o of soeos / gap)  ~ycheor  ~sheain  ~okey  ~qotaily  ~daiin  chy(ch of chety | e of okey / @171; q1)  ~cholkor  ~olkeol  oty(o of okeeod | o of oty / gap)
+   f58r.25   3 of 7:  oar(o of otal | k of qokar / d q4)  ~cheekey  ~oteeoaly  otar(t of otal | k of qokar / gap)  ~alkar  or(o of otal | a of qokar / d q4)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(o of otal | y of yty / @169;v q2)  ~chaltar  ~ar  ~sheeetchy  tal(t of tchor | d of dal / p q3)  ~al  chear(e of chety | k of qokar / d q4)  chear(e of chety | k of qokar / d q4)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(d of dkedar | s of saly / l q1)  ~cheom  ~chor  ar(a of aiin | i of daiir / @170; q2)  ~aldam  chal(ch of chedaiin | e of shkeal / gap)  cheal(ch of chedaiin | k of shkeal / @169;v q4)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(ch of chedaiin | o of karody / t q3)  dair(i of daiin | a of ar / gap)  chody(ch of chedaiin | r of karody / t q3)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   4 of 11:  ~odshchol  ~taiin  okal(o of otey | o of okal / v q4)  ~or  chol(ch of chety | f of ofol / gap)  ol(o of otey | a of okal / v q4)  ~ekar  ~otarchol  chol(ch of chety | f of ofol / gap)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(ch of chedaiin | o of soeos / gap)  otey(o of otey | o of otey / @171; q2)  ~ykar  ~ls  aiin(i of aiin | i of opaiin / m q3)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(d of daiin | p of opaiin / m q3)  dy(d of deeodal | l of saly / gap)  daiin(d of daiin | p of opaiin / m q3)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  cho(ch of chety | f of defo / e q1)  ~dls  ~chariin  daiin(a of dal | a of saiin / gap)  ~chain  dy(d of dkedar | e of otey / @171; q2)  ~chetcho  dy(d of dkedar | e of otey / @171; q2)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(e of shes | d of dshdy / gap)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(e of shes | sh of dshdy / e q2)  ~sodair  shey(e of shes | d of dshdy / gap)
+   f85r1.2   3 of 12:  ~yoiin  ~cheey  ~qocthdy  otedy(e of otey | o of karody / t q3)  ~dol  ar(a of aros | a of sar / gap)  ~aiin  ~okshd  ~okchedy  otedy(e of otey | o of karody / t q3)  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(e of otey | sh of dshdy / e q2)  ~opcheey  ~ykdair  chy(ch of chety | l of saly / gap)  ~qotedy  ~qokchdy  otedy(e of otey | sh of dshdy / e q2)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(d of daiin | p of opaiin / gap)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(t of otey | ch of pchchy / r q3)  ~qodal  daiin(d of daiin | p of opaiin / gap)  dal(a of dal | a of okal / k q4)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(o of okeeod | a of dal / gap)  ~shdair  ~qopcheedy  dal(d of daro | e of shkeal / gap)  chdal(ch of chedaiin | d of ddal / m q2)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(a of daiin | a of qokar / gap)  ~shedaiin  ~oto  daiin(d of daiin | p of opaiin / m q3)  ~dlar  aim(i of aiin | a of daram / @172; q3)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(k of kedar | k of qokar / gap)  ~okaiin  ~ykeeeody  ~qotal  ol(o of okeeod | o of ofol / v q2)  ~s  aiin(i of aiin | i of opaiin / gap)  ol(o of okeeod | o of ofol / v q2)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(r of daro | k of qokar / gap)  ~sheedy  ~keody  oteody(e of otey | r of karody / t q3)  ~s  ar(a of aros | a of sar / x q2)  ~aiin  ~cheedy  ~otaiin  dar(a of daro | a of qokar / d q4)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  chey(e of chedaiin | e of okey / @171; q1)  ~okaiin  ~okal  al(a of aiin | a of okal / v q4)  dl(d of dal | a of shkeal / t q4)  ~sheokey  ~cheokaiin  ~ol  ~keeo  dal(d of dkedar | d of ddal / m q2)  ~olky
+   f85r1.21  3 of 11:  daiin(a of daro | a of saiin / gap)  ~cheody  ~oraiin  ol(o of otey | a of shkeal / t q4)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(d of chedaiin | e of otey / @171; q2)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(a of aiin | a of saiin / gap)  chol(ch of chety | f of ofol / gap)  dy(d of dkedar | t of oty / d q3)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(o of okeeod | i of daiir / @170; q2)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(a of daiin | a of qokar / gap)  ~s  ~ain  ~chcphdy  dar(a of daiin | a of qokar / gap)  or(o of okeeod | i of daiir / @170; q2)  daiin(a of daiin | a of opaiin / m q3)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  ~otor  ~odor  ar(o of otal | a of qokar / d q4)  chedy(d of chedaiin | e of okey / @171; q1)  ~otechdy  dal(a of dal | a of shkeal / t q4)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(a of aros | a of opaiin / m q3)  ol(o of okeeod | a of okal / k q4)  ~keeody  or(o of otey | e of sher / gap)  ~s  cheey(e of chety | t of otey / @171; q2)  ~qokchdy  ~qotol  ~okar  otar(a of otal | a of ar / gap)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(ch of chety | k of okees / m q1)  or(o of okeeod | i of daiir / @170; q2)  ~eeodaiin  or(o of okeeod | i of daiir / @170; q2)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(e of shes | t of oty / d q3)  ~osaiin  otar(t of otal | k of qokar / gap)  ~ytar  ~otedy  or(o of otal | a of qokar / d q4)  ~aiin  otar(t of otal | k of qokar / gap)  ~olar  ~olkeedy
+
+== discs 12|3|4, the sign under the mark: after; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 236; places null 232 to 249, 13 of 20 draws reach it; order null 224 to 247, 13 of 20 draws reach it
+   best lines of a program: 44; places null 41 to 49, 11 of 20 draws reach it; order null 34 to 47, 3 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 4 to 7, 3 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     236  236, 249  237, 247     44   43,  49   39,  47     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     226  229, 247  227, 236     37   41,  46   36,  42     6     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     199  195, 208  190, 200     32   32,  35   27,  34     5     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  195, 208  196, 210     29   28,  35   26,  30     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     199  195, 208  195, 210     29   28,  35   26,  30     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     187  191, 202  187, 198     26   31,  35   26,  31     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     134  128, 136  137, 141     20   18,  23   15,  21     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     129  168, 192  101, 121     16   22,  28    7,  10     4     419   before of ring 3 under a mark of disc 0  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 12|3|4, after)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey | k of okal / k q4)  okedy(e of okeeod | d of karody / s q3)  ~qokeedy  ~qokal  okedy(e of okeeod | d of karody / s q3)  ~qokshd
+   f66r.57   3 of 10:  ~tocpheey  dol(a of dal | o of ofol / v q2)  ~kaody  ~qokeody  ~qokshy  ~qopaiin  dair(i of daiin | r of ar / k q1)  ~yko  das(r of daro | s of soefchees / gap)  ~okyd
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(i of daiin | r of qokar / gap)  okeey(t of otal | k of okeey / gap)  shdy(e of shes | d of dshdy / gap)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin | l of saly / gap)  ~daiin  ~dalshedy  chedy(a of chedaiin | y of yty / t q2)  ~lkarol  okedy(e of okeeod | d of karody / s q3)
+   f66r.62   3 of 9:  ~ol  ~cheeky  daiir(n of daiin | r of qokar / r q4)  ~chky  ~axor  akar(i of aiin | k of qokar / gap)  ~sh  ~y  daiin(n of daiin | n of opaiin / gap)
+   f66r.65   3 of 10:  ~dorshedy  okar(t of otey | k of qokar / gap)  shedy(s of shes | d of karody / s q3)  ~kcheody  ~chxar  daly(a of dal | a of saly / gap)  ~fchdar  ~cheor  ~aly  ~ry
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar | a of shkeal / t q4)  ~shedy  ~qokor  al(r of aros | l of okal / x q4)  shes(s of shes | s of soeos / v q1)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes | d of dshdy / gap)  shedy(s of shes | d of dshdy / gap)  dair(i of daiin | r of qokar / r q4)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(a of daiin | a of opaiin / m q3)  daiin(a of daiin | a of opaiin / m q3)  dal(l of dal | l of okal / gap)  dol(k of dkedar | o of ofol / v q2)  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(e of chety | d of dshdy / gap)  ~keody  ~shedy  ~shekeefy  chdy(e of chety | d of dshdy / gap)  ~sheol  ~shol  ~kedy  daly(a of daiin | a of saly / l q1)
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal | l of okal / gap)  ~ld  ~lshedy  ~chokeey  chekey(t of chety | k of okey / @171; q1)  chey(e of chety | e of okey / @171; q1)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey | o of karody / gap)  ~lpchees  ol(f of ofchey | l of dal / @169;v q3)  ar(r of aros | r of sar / gap)  ~alkey  otey(y of otey | y of karody / s q3)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(e of otey | a of qokar / gap)  otar(e of otey | a of qokar / gap)  ~char  ar(r of aros | r of daiir / gap)  ~al  ~char  ar(r of aros | r of daiir / gap)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety | e of otey / @171; q2)  ~yteodaiin  ~qoar  aiin(r of aros | i of opaiin / m q3)  ~arary  ~sheey  daiin(i of daiin | i of saiin / gap)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor | a of okal / gap)  ar(r of aros | r of ar / k q1)  ~am  shar(e of shes | a of sar / gap)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros | r of ar / k q1)  ~choldal  ~otalchal  dal(e of deeodal | a of shkeal / t q4)  ~choldy  ~okalys  ~airaldy  shar(e of shes | a of sar / gap)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(d of chedaiin | a of ddal / f q2)  ~cheody  chal(e of chedaiin | a of ddal / f q2)  ~chaiin  ol(k of okeeod | l of dal / @169;v q3)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin | r of qokar / gap)  ~shal  ~qopaim  ~cholaly  dy(e of deeodal | y of saly / gap)  shedy(s of shes | d of dshdy / gap)
+   f58r.18   3 of 10:  darar(o of daro | a of qokar / d q4)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal | k of okal / k q4)  otal(l of otal | l of okal / x q4)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(e of okeeod | y of pchchy / v q3)  ~qotaily  daiin(l of dal | i of saiin / gap)  ~chy  ~cholkor  ~olkeol  oty(e of otey | y of okeey / gap)
+   f58r.25   3 of 7:  oar(t of otal | a of qokar / gap)  ~cheekey  ~oteeoaly  otar(a of otal | a of qokar / d q4)  ~alkar  or(t of otal | r of qokar / gap)  ~aldar
+   f58r.27   5 of 11:  ~yteor  oty(a of otal | y of yty / t q2)  ~chaltar  ar(i of aiin | r of daiir / gap)  ~sheeetchy  tal(ch of tchor | a of dal / @169;v q3)  ~al  chear(t of chety | a of qokar / gap)  chear(t of chety | a of qokar / gap)  ~chor  ~aram
+   f58r.29   4 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(k of dkedar | a of saly / gap)  ~cheom  ~chor  ar(i of aiin | r of daiir / gap)  ~aldam  chal(e of chety | a of okal / v q4)  cheal(e of chedaiin | e of shkeal / @169;v q4)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety | d of karody / gap)  dair(i of daiin | r of sar / gap)  chody(e of chety | o of karody / t q3)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey | k of okal / gap)  or(f of ofchey | r of qokar / gap)  chol(e of chety | o of ofol / v q2)  ol(t of otey | l of okal / x q4)  ~ekar  ~otarchol  chol(e of chety | o of ofol / v q2)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  cheos(d of chedaiin | o of soeos / gap)  otey(t of otey | t of otey / @171; q2)  ~ykar  ~ls  aiin(n of aiin | n of opaiin / p q3)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(a of daiin | a of opaiin / m q3)  dy(e of deeodal | y of saly / d q1)  daiin(a of daiin | a of opaiin / m q3)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  ~cho  dls(a of daro | l of dkals / gap)  ~chariin  daiin(i of daiin | i of opaiin / m q3)  ~chain  dy(a of dal | y of karody / gap)  ~chetcho  dy(a of dal | y of karody / gap)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes | y of dshdy / gap)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes | d of dshdy / gap)  ~sodair  shey(s of shes | y of dshdy / gap)
+   f85r1.2   3 of 12:  ~yoiin  cheey(d of chedaiin | e of okey / @171; q1)  ~qocthdy  ~otedy  ~dol  ar(i of aiin | r of qokar / r q4)  ~aiin  ~okshd  ~okchedy  ~otedy  ~chckhdy  otam(a of otal | a of daram / @172; q3)
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey | d of dshdy / gap)  ~opcheey  ~ykdair  chy(e of chety | y of saly / d q1)  ~qotedy  ~qokchdy  otedy(y of otey | d of dshdy / gap)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(a of daiin | a of opaiin / m q3)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(e of otey | ch of pchchy / v q3)  ~qodal  daiin(a of daiin | a of opaiin / m q3)  dal(l of dal | l of okal / gap)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey | l of okal / x q4)  ~shdair  ~qopcheedy  dal(a of daiin | a of shkeal / t q4)  chdal(e of chety | d of ddal / m q2)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin | r of qokar / r q4)  ~shedaiin  ~oto  daiin(a of daiin | a of opaiin / m q3)  ~dlar  aim(i of aiin | m of daram / gap)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar | a of qokar / d q4)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod | l of ofol / gap)  ~s  aiin(n of aiin | n of opaiin / p q3)  ol(k of okeeod | l of ofol / gap)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro | a of qokar / d q4)  ~sheedy  ~keody  oteody(y of otey | o of karody / gap)  ~s  ar(r of aros | r of sar / gap)  ~aiin  ~cheedy  ~otaiin  dar(r of daro | r of qokar / gap)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  ~chey  ~okaiin  okal(t of otal | k of okal / gap)  ~al  dl(a of daiin | l of shkeal / t q4)  ~sheokey  ~cheokaiin  ol(f of ofchey | l of dal / @169;v q3)  ~keeo  dal(i of daiin | l of shkeal / t q4)  ~olky
+   f85r1.21  3 of 11:  daiin(r of daro | i of saiin / gap)  ~cheody  ~oraiin  ol(t of otey | l of shkeal / t q4)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(a of chedaiin | y of otey / gap)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(i of aiin | i of saiin / gap)  chol(e of chety | o of ofol / v q2)  dy(k of dkedar | y of oty / gap)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod | r of daiir / gap)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(i of daiin | r of qokar / r q4)  ~s  ~ain  ~chcphdy  dar(i of daiin | r of qokar / r q4)  or(k of okeeod | r of daiir / gap)  daiin(a of daiin | a of opaiin / m q3)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  otor(a of otal | a of qokar / d q4)  ~odor  ar(t of otal | r of qokar / gap)  chedy(a of chedaiin | y of okey / gap)  ~otechdy  ~dal  ~cphedy
+   f85r1.29  5 of 13:  oees(t of otal | e of okees / m q1)  ~aiin  ol(k of okeeod | l of okal / k q4)  ~keeody  or(t of otey | r of sher / e q4)  ~s  cheey(t of chety | e of otey / gap)  ~qokchdy  ~qotol  ~okar  otar(l of otal | r of ar / k q1)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(e of chety | e of okees / m q1)  or(k of okeeod | r of daiir / gap)  ~eeodaiin  or(k of okeeod | r of daiir / gap)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes | y of oty / gap)  ~osaiin  otar(a of otal | a of qokar / d q4)  ~ytar  ~otedy  or(t of otal | r of qokar / gap)  ~aiin  otar(a of otal | a of qokar / d q4)  ~olar  ~olkeedy
+
+== discs 12|3|4, the sign under the mark: skip; 24 parts, 378 programs between different pairs of discs, 264 write a word
+   best held of a program: 237; places null 224 to 249, 16 of 20 draws reach it; order null 228 to 251, 11 of 20 draws reach it
+   best lines of a program: 43; places null 40 to 51, 16 of 20 draws reach it; order null 38 to 47, 6 of 20 draws reach it
+   best most of a program: 6; places null 6 to 7, 20 of 20 draws reach it; order null 4 to 7, 4 of 20 draws reach it
+    held    places     order  lines    places     order  most written   program (own nulls: median, highest)
+     237  240, 249  237, 251     43   44,  51   40,  47     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries
+     223  224, 234  224, 242     37   39,  44   36,  47     5     419   before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 2;  disc 2 carries
+     194  196, 218  188, 203     28   28,  35   24,  30     5     357   before of ring 3 under a mark of disc 0  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     194  196, 218  188, 203     28   29,  34   24,  30     5     357   before of ring 3 under a mark of disc 2  +  after of ring 3 under a mark of disc 0;  disc 1 carries
+     187  191, 207  187, 204     28   31,  37   26,  34     6     328   before of ring 1 under a mark of disc 1  +  after of ring 3 under a mark of disc 2;  disc 1 carries
+     186  188, 201  183, 200     26   30,  33   24,  32     5     328   before of ring 1 under a mark of disc 2  +  after of ring 3 under a mark of disc 2;  disc 2 carries
+     134  128, 145  132, 148     20   18,  24   16,  20     5     233   before of ring 1 under a mark of disc 1  +  whole of ring 4 under a mark of disc 1;  disc 1 carries
+     134  126, 144  112, 124     14   18,  23    8,  16     5     300   before of ring 1 under a mark of disc 2  +  after of ring 4 under a mark of disc 1;  disc 2 carries
+
+-- before of ring 3 under a mark of disc 2  +  after of ring 1 under a mark of disc 1;  disc 1 carries   (discs 12|3|4, skip)
+   f66r.51   3 of 9:  ~sair  ~shekey  ~qokeedar  okal(t of otey | o of okal / gap)  okedy(e of okeeod | o of karody / t q3)  ~qokeedy  ~qokal  okedy(e of okeeod | o of karody / t q3)  ~qokshd
+   f66r.53   3 of 10:  ~shdy  ~qotedy  chdy(e of chedaiin | o of karody / gap)  chedy(d of chedaiin | o of karody / t q3)  ~qotedal  ~chcpheor  ~ykady  dar(a of dal | s of sar / gap)  ~qotey  ~kolar
+   f66r.58   3 of 10:  ~dsholdaiir  ~dalky  ~shky  ~qoky  ~shekair  ~choty  dar(i of daiin | a of qokar / d q4)  okeey(t of otal | o of okeey / @171; q3)  shdy(e of shes | sh of dshdy / e q2)  ~ykol
+   f66r.61   3 of 9:  ~qokchey  ~qokaiir  ~cheky  daly(i of daiin | a of saly / gap)  ~daiin  ~dalshedy  chedy(a of chedaiin | t of yty / @169;v q2)  ~lkarol  okedy(e of okeeod | o of karody / t q3)
+   f66r.62   3 of 9:  ol(t of otey | a of shkeal / t q4)  ~cheeky  daiir(n of daiin | a of ar / gap)  ~chky  ~axor  ~akar  ~sh  ~y  daiin(r of daro | a of saiin / gap)
+   f66r.66   3 of 7:  ~shor  ~shckheody  dal(k of dkedar | e of shkeal / t q4)  ~shedy  ~qokor  al(r of aros | a of okal / gap)  shes(s of shes | o of soeos / gap)
+   f66r.67   3 of 9:  ~psheody  ~cfhol  ~shofol  ~okeody  ~qokaldy  ~ytarody  shedy(s of shes | sh of dshdy / e q2)  shedy(s of shes | sh of dshdy / e q2)  dair(i of daiin | a of qokar / d q4)
+   f66r.68   4 of 10:  ~sair  ~ol  daiin(a of daiin | p of opaiin / m q3)  daiin(a of daiin | p of opaiin / m q3)  dal(l of dal | a of okal / k q4)  dol(k of dkedar | f of ofol / gap)  ~cheody  ~dairaly  ~dairal  ~dolarshydor
+   f66r.70   3 of 11:  ~todeeey  ~keody  chdy(e of chedaiin | sh of dshdy / e q2)  ~keody  ~shedy  ~shekeefy  chdy(e of chedaiin | sh of dshdy / e q2)  ~sheol  ~shol  ~kedy  daly(a of daro | s of saly / gap)
+   f66r.72   3 of 10:  ~sshedy  ~oteedy  ~ykeeody  ~sheocthy  ol(t of otal | a of okal / k q4)  ~ld  ~lshedy  ~chokeey  chekey(t of chety | o of okey / @171; q1)  chey(e of chety | k of okey / @171; q1)
+   f66r.75   4 of 11:  ~tcheo  ~sheor  oteody(y of otey | r of karody / t q3)  ~lpchees  ol(f of ofchey | a of dal / @169;v q3)  ar(r of aros | a of sar / x q2)  ~alkey  otey(y of otey | d of karody / gap)  ~ltsholy  ~shecthy  ~rol
+   f58r.5    4 of 12:  ~qor  ~dchairam  otar(e of otey | k of qokar / d q4)  otar(e of otey | k of qokar / d q4)  ~char  ar(r of aros | i of daiir / @170; q2)  ~al  ~char  ar(r of aros | i of daiir / @170; q2)  ~ary  ~ytalar  ~cham
+   f58r.9    3 of 10:  ~sholaiin  cheey(t of chety | t of otey / @171; q2)  ~yteodaiin  ~qoar  aiin(r of aros | a of opaiin / m q3)  ~arary  ~sheey  daiin(n of daiin | i of saiin / gap)  ~e  ~alam
+   f58r.10   3 of 11:  tal(ch of tchor | k of okal / v q4)  ar(r of aros | a of ar / gap)  ~am  shar(e of shes | s of sar / x q2)  ~chepchey  ~otar  ~aldy  ~otalcheam  ~qokaiin  ~ote  ~sy
+   f58r.12   3 of 9:  ~shoar  ar(r of aros | a of ar / gap)  ~choldal  ~otalchal  dal(e of deeodal | e of shkeal / gap)  ~choldy  ~okalys  ~airaldy  shar(e of shes | s of sar / x q2)
+   f58r.13   3 of 10:  ~ytar  ~sheear  ~cheoldy  ~ykeol  cheal(d of chedaiin | d of ddal / m q2)  ~cheody  chal(e of chedaiin | d of ddal / m q2)  ~chaiin  ol(k of okeeod | a of dal / gap)  ~oly
+   f58r.15   3 of 6:  daiir(n of daiin | a of qokar / d q4)  ~shal  ~qopaim  ~cholaly  dy(a of daro | d of karody / s q3)  shedy(s of shes | sh of dshdy / e q2)
+   f58r.18   3 of 10:  darar(o of daro | k of qokar / gap)  ~shol  ~cholraly  ~cholaiin  ~odaiin  ~chaly  ~dalar  ~aiin  okal(t of otal | o of okal / gap)  otal(l of otal | a of okal / gap)
+   f58r.21   3 of 10:  ~tcheos  ~ycheor  ~sheain  okey(e of okeeod | ch of pchchy / v q3)  ~qotaily  daiin(l of dal | a of saiin / gap)  ~chy  ~cholkor  ~olkeol  oty(e of otey | e of okeey / y q3)
+   f58r.25   3 of 7:  oar(t of otal | k of qokar / d q4)  ~cheekey  ~oteeoaly  otar(a of otal | k of qokar / gap)  ~alkar  or(t of otal | a of qokar / d q4)  ~aldar
+   f58r.27   4 of 11:  ~yteor  oty(t of otal | y of yty / @169;v q2)  ~chaltar  ~ar  ~sheeetchy  tal(ch of tchor | d of dal / p q3)  ~al  chear(t of chety | k of qokar / d q4)  chear(t of chety | k of qokar / d q4)  ~chor  ~aram
+   f58r.29   3 of 13:  ~odalar  ~cheor  ~sar  ~alol  daly(l of dal | a of saly / gap)  ~cheom  ~chor  ~ar  ~aldam  chal(e of chedaiin | d of ddal / m q2)  cheal(d of chedaiin | d of ddal / m q2)  ~r  ~omy
+   f58r.30   3 of 10:  ~ytor  ~ar  ~alom  ~qokalor  chdy(e of chety | o of karody / t q3)  dair(i of daiin | a of sar / gap)  chody(e of chety | r of karody / t q3)  ~cheol  ~okolchy  ~otaldy
+   f58r.31   5 of 11:  ~odshchol  ~taiin  okal(t of otey | o of okal / x q4)  or(f of ofchey | a of qokar / d q4)  chol(e of chety | f of ofol / v q2)  ol(t of otey | a of okal / gap)  ~ekar  ~otarchol  chol(e of chety | f of ofol / v q2)  ~kam  ~qokal
+   f58r.38   3 of 10:  ~s  ~ysheos  ~okaly  ~cheos  otey(t of otal | o of otey / @171; q2)  ~ykar  ls(k of lkeeol | e of okees / gap)  aiin(r of aros | a of saiin / gap)  ~okaiin  ~ytolkal
+   f49v.38   3 of 9:  ~chokeo  ~sho  ~cheor  ~cheokchet  ~chor  daiin(a of daiin | p of opaiin / m q3)  dy(a of daro | d of karody / s q3)  daiin(a of daiin | p of opaiin / m q3)  ~qokm
+   f49v.44   4 of 9:  ~chokaiin  cho(e of chety | f of defo / e q1)  ~dls  ~chariin  daiin(l of dal | a of saiin / gap)  ~chain  dy(k of dkedar | e of otey / @171; q2)  ~chetcho  dy(k of dkedar | e of otey / @171; q2)
+   f85r1.1   3 of 11:  ~pdsheody  ~shdol  shey(s of shes | d of dshdy / gap)  ~otchdy  ~dshedy  ~soeeedy  ~dchefoey  ~sair  shedy(s of shes | sh of dshdy / e q2)  ~sodair  shey(s of shes | d of dshdy / gap)
+   f85r1.2   3 of 12:  ~yoiin  ~cheey  ~qocthdy  otedy(y of otey | o of karody / t q3)  ~dol  ar(r of aros | a of sar / gap)  ~aiin  ~okshd  ~okchedy  otedy(y of otey | o of karody / t q3)  ~chckhdy  ~otam
+   f85r1.3   3 of 11:  ~tarar  otedy(y of otey | sh of dshdy / e q2)  ~opcheey  ~ykdair  chy(e of chety | l of saly / gap)  ~qotedy  ~qokchdy  otedy(y of otey | sh of dshdy / e q2)  ~cheol  ~saiin  ~otedam
+   f85r1.8   4 of 11:  daiin(a of daiin | p of opaiin / m q3)  ~chckhdy  ~qotchdy  ~opchsd  ~qokchdy  otchy(e of otey | ch of pchchy / r q3)  ~qodal  daiin(a of daiin | p of opaiin / m q3)  dal(l of dal | a of okal / k q4)  ~shdar  ~oram
+   f85r1.11  3 of 12:  ~pdar  ol(f of ofchey | a of okal / gap)  ~shdair  ~qopcheedy  dal(a of daiin | e of shkeal / gap)  chdal(e of chety | d of ddal / m q2)  ~chor  ~shefshoro  ~raiin  ~dolor  ~aiin  ~opakam
+   f85r1.12  3 of 11:  ~tdain  ~okeody  ~lchdy  ~lkor  ~oeeseary  dar(i of daiin | a of qokar / gap)  ~shedaiin  ~oto  daiin(a of daiin | p of opaiin / m q3)  ~dlar  aim(i of aiin | a of daram / @172; q3)
+   f85r1.13  4 of 12:  ~rsheodar  ~qocthy  kar(e of kedar | k of qokar / d q4)  ~okaiin  ~ykeeeody  ~qotal  ol(k of okeeod | o of ofol / v q2)  ~s  aiin(n of aiin | i of opaiin / m q3)  ol(k of okeeod | o of ofol / v q2)  ~daldy  ~shody
+   f85r1.14  4 of 12:  darar(o of daro | k of qokar / gap)  ~sheedy  ~keody  oteody(y of otey | r of karody / t q3)  ~s  ar(r of aros | a of sar / x q2)  ~aiin  ~cheedy  ~otaiin  dar(r of daro | a of qokar / d q4)  ~al  ~odaiiin
+   f85r1.15  4 of 12:  ~qokeeodain  ~chey  ~okaiin  okal(t of otal | o of okal / gap)  ~al  dl(a of daiin | a of shkeal / t q4)  ~sheokey  ~cheokaiin  ol(f of ofchey | a of dal / @169;v q3)  ~keeo  dal(i of daiin | a of shkeal / t q4)  ~olky
+   f85r1.21  3 of 11:  daiin(r of daro | a of saiin / gap)  ~cheody  ~oraiin  ol(t of otey | a of shkeal / t q4)  ~okaiin  ~cheocthey  ~olor  ~otedy  ~qotaiin  ~chor  chedy(a of chedaiin | e of otey / gap)
+   f85r1.23  3 of 11:  ~pchdaiin  ~shodaiin  ~shofshedy  ~yteody  ~ypar  ~ches  aiin(i of aiin | a of saiin / gap)  chol(e of chety | f of ofol / gap)  dy(k of dkedar | t of oty / d q3)  ~qopar  ~shetam
+   f85r1.26  5 of 13:  ~pchdair  or(k of okeeod | i of daiir / gap)  ~shshdar  ~qopchedy  ~opchdy  ~qofchdy  dar(k of dkedar | s of sar / x q2)  ~s  ~ain  ~chcphdy  dar(k of dkedar | s of sar / x q2)  or(k of okeeod | i of daiir / gap)  daiin(i of daiin | a of opaiin / m q3)
+   f85r1.28  3 of 11:  ~kchedar  ~yteol  ~okchdy  ~qekedy  ~otor  ~odor  ar(t of otal | a of qokar / d q4)  chedy(a of chedaiin | e of okey / @171; q1)  ~otechdy  dal(l of dal | a of shkeal / t q4)  ~cphedy
+   f85r1.29  5 of 13:  ~oees  aiin(r of aros | a of opaiin / m q3)  ol(k of okeeod | a of okal / k q4)  ~keeody  or(t of otey | e of sher / gap)  ~s  cheey(t of chety | t of otey / @171; q2)  ~qokchdy  ~qotol  ~okar  otar(l of otal | a of ar / gap)  ~otchy  ~okam
+   f85r1.32  3 of 11:  ~ytor  ~chol  ~shdytody  ~qotchdy  ~otchol  chees(e of chety | k of okees / m q1)  or(k of okeeod | i of daiir / @170; q2)  ~eeodaiin  or(k of okeeod | i of daiir / @170; q2)  ~aral  ~olkam
+   f85r1.33  4 of 11:  ~raraiiin  shey(s of shes | t of oty / d q3)  ~osaiin  otar(a of otal | k of qokar / gap)  ~ytar  ~otedy  or(t of otal | a of qokar / d q4)  ~aiin  otar(a of otal | k of qokar / gap)  ~olar  ~olkeedy
+
+875 s
