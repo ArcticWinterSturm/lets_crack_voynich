@@ -86,7 +86,27 @@ Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před l
 - Přišpendlené úseky jsou i tam krátké, nejvýš čtyři slova: `shedy qol shedy qokain` (f80r.35), `okchey qoky chedy qokain` (f80r.29). Tam ale žádné slovo nemá jediný způsob samo od sebe; určí je až škrtání.
 - Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 jako zdroj `q`, `qo`, `qok`, `qoka` (řez na `o`, `k`, `a`, `r`), `she` z `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` / `che` z `chety` a `chedaiin` prstence 3.
 
+## Slova bez způsobu: co jim chybí (šest stránek, zapojení 1,2,2,0)
+
+f66r, f80r, f85r1, f85r2, f58r, f49v: 338 slov a úseků nenapíše žádný způsob ze tří kusů. U každého zkoušeno: o kus víc, jeden znak vypuštěný, dva sousední znaky prohozené.
+
+- 76 pomůže čtvrtý kus, 48 nepomůže nic z toho.
+- Většině pomůže vypustit jeden znak, ale často kterýkoli z několika, což nic neurčuje. Právě jedna úprava pomůže 57 slovům:
+
+| co pomůže | kolikrát |
+|---|---|
+| vypustit `ch` uvnitř slova | 17 |
+| vypustit první `q` | 9 |
+| vypustit první `ch` | 5 |
+| vypustit `e` uvnitř | 4 |
+| ostatní (po 1 až 3) | 22 |
+
+- `q` a `ch` jsou znaky, které má kolo jen na pár místech (`q` jen v `qokar`, `ch` v šesti položkách). Slovo jako `qotchdy` (třikrát na třech stránkách) chce `q` z `qokar` a zároveň jiný kus z téhož prstence; jedna značka nemůže řezat prstenec na dvou místech najednou, takže při jedné poloze kola nevyjde.
+- Čte se to jako mez tvaru „všechny kusy slova při jedné poloze“: u `q` a `ch` na začátku by šlo o zvláštní krok s vlastní polohou.
+
 ## Soubory
+
+- `misses_six_pages_run.txt`: každé slovo bez způsobu s tím, co by ho napsalo.
 
 - `read_f80r_wiring_1220_run.txt`, `read_f85r1_wiring_1220_run.txt`, `read_f85r2_wiring_1220_run.txt`: další stránky řádek po řádku.
 

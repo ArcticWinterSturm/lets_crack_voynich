@@ -1,0 +1,349 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; 199 lines
+338 members no way of at most 3 pieces writes; what would write them (a member counts once for each kind of help):
+    268  without an inner
+    211  without the first
+    136  without the last
+     76  one piece more
+     75  changed over
+     48  nothing
+   the sign left out: an inner e 109x, an inner ch 82x, the last y 74x, an inner d 63x, an inner o 62x, the first q 58x, the first ch 47x, an inner k 40x, an inner l 38x, the first o 24x, an inner t 24x, an inner sh 23x, an inner i 23x, the first sh 19x, an inner a 17x, the last l 17x, an inner p 14x, the last r 14x, the first k 14x, the first y 13x, the first d 8x, the first t 8x, the last m 8x, an inner r 7x
+
+   f66r.50   opchedy          without the first o; without an inner p; without an inner d; without the last y
+   f66r.50   chap             without the first ch; without an inner a; without the last p
+   f66r.50   chefchy          without an inner f; without an inner ch
+   f66r.50   cholpchd         nothing of these
+   f66r.51   qokeedar         without the first q; without an inner e; k and e changed over
+   f66r.51   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f66r.51   qokshd           without the first q; without an inner sh; without the last d
+   f66r.52   ykshedy          without the first y; without an inner k; without an inner sh; without an inner e
+   f66r.52   okchody          without an inner k; without an inner ch
+   f66r.53   qotedy           without the first q; without an inner d; without the last y
+   f66r.53   qotedal          without the first q; without an inner e; without an inner d
+   f66r.53   ykady            one piece more; without the first y; without an inner k; without an inner a; without an inner d; without the last y
+   f66r.55   choekeey         without an inner o; without an inner e; o and e changed over
+   f66r.55   chekeody         without the first ch; without an inner k
+   f66r.57   qokshy           without the first q; without an inner sh; without the last y; k and sh changed over; sh and y changed over
+   f66r.57   qopaiin          without the first q; without an inner p
+   f66r.58   dsholdaiir       without an inner sh; without the first d; without an inner o; without an inner l
+   f66r.58   shekair          without an inner k; without an inner a; without an inner i; without the last r
+   f66r.59   qocheky          one piece more; without the first q; without an inner ch; without an inner k; without the last y
+   f66r.59   shokaiir         without the first sh; without an inner k
+   f66r.60   qokchedy         without the first q; without an inner ch; without an inner d; without the last y
+   f66r.61   dalshedy         one piece more; without an inner l; without an inner e; without an inner d; without the last y
+   f66r.63   sholfosdaiin     nothing of these
+   f66r.63   fchedys          without the first f; without an inner d; without an inner y; without the last s; d and y changed over
+   f66r.64   dalcheeeky       nothing of these
+   f66r.64   chekchy          without the first ch; without an inner k; without an inner ch; ch and y changed over
+   f66r.64   ykesho           without an inner sh; without the last o
+   f66r.65   dorshedy         nothing of these
+   f66r.65   kcheody          without the first k; without an inner ch; without an inner o
+   f66r.65   fchdar           without the first f; without an inner ch
+   f66r.68   dairaly          one piece more; without the first d; without an inner i; without an inner r; without the last y
+   f66r.68   dolarshydor      nothing of these
+   f66r.69   tosheo           one piece more; without the first t; without an inner o; without the last o; t and o changed over
+   f66r.69   kcheeky          without the first k; without an inner ch; without an inner k; e and k changed over
+   f66r.70   todeeey          one piece more; without the first t; without an inner o
+   f66r.70   shekeefy         without an inner f
+   f66r.71   kechody          without an inner ch
+   f66r.73   qotol            without the first q; without an inner t; without an inner o; without the last l; t and o changed over
+   f66r.73   dcheol           one piece more; without the first d; without an inner ch; without an inner o; without the last l
+   f66r.74   tolchedy         without the first t
+   f66r.74   lsheody          without the first l; without an inner sh; without an inner o; without the last y
+   f66r.75   ltsholy          nothing of these
+   f66r.77   ykchdy           without an inner ch; without an inner d
+   f66r.78   cheedy           one piece more; without the first ch; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f66r.79   qotchedy         without the first q; without the last y
+   f66r.80   qoteoly          without the first q
+   f66r.80   sheedy           without the first sh; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f80r.11   pdol             without the first p; without an inner d; without an inner o; without the last l
+   f80r.11   fshedy           without the first f; without an inner e; without an inner d; without the last y
+   f80r.11   okchdy           without an inner k; without an inner ch; without an inner d
+   f80r.11   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.11   qopcheol         without the first q
+   f80r.11   olkoiin          without an inner l; without an inner k; k and o changed over
+   f80r.12   dykshy           without an inner k; without an inner sh; without the last y; k and sh changed over; sh and y changed over
+   f80r.12   qotain           without the first q; without an inner t
+   f80r.12   qotain           without the first q; without an inner t
+   f80r.13   qotair           without the first q; without an inner i
+   f80r.13   cheety           one piece more; without the first ch; without an inner e; without an inner t; ch and e changed over; e and t changed over; t and y changed over
+   f80r.14   solkain          nothing of these
+   f80r.14   qotchy           without the first q; without an inner ch; without the last y; t and ch changed over; ch and y changed over
+   f80r.15   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.15   cheoltain        nothing of these
+   f80r.16   solchedy         without the first s; without an inner l
+   f80r.16   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.16   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.16   saltar           without an inner l; without an inner t; without an inner a
+   f80r.16   chkain           one piece more; without the first ch; without an inner k; without the last n
+   f80r.18   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.18   qotol            without the first q; without an inner t; without an inner o; without the last l; t and o changed over
+   f80r.19   dcheol           one piece more; without the first d; without an inner ch; without an inner o; without the last l
+   f80r.19   qokeel           one piece more; without the first q; without an inner e; without the last l
+   f80r.21   oltain           without an inner l; without an inner t; o and l changed over
+   f80r.22   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.22   olkain           one piece more; without the first o; without an inner l; without an inner k; without the last n; o and l changed over
+   f80r.23   keedy            one piece more; without the first k; without an inner e; without an inner d; k and e changed over; e and d changed over; d and y changed over
+   f80r.24   chedyor          without an inner d; without an inner y; without an inner o; without the last r
+   f80r.26   olcheedy         without an inner e
+   f80r.26   opcheeky         without an inner p
+   f80r.26   qotchy           without the first q; without an inner ch; without the last y; t and ch changed over; ch and y changed over
+   f80r.27   olkain           one piece more; without the first o; without an inner l; without an inner k; without the last n; o and l changed over
+   f80r.28   pcheolkal        without an inner k
+   f80r.28   korchy           without the first k; without an inner o; without an inner ch
+   f80r.28   olkolshedy       nothing of these
+   f80r.31   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.32   solchey          one piece more; without the first s; without an inner o; without an inner l; without an inner ch; without the last y
+   f80r.32   cheykain         without an inner k
+   f80r.33   solchey          one piece more; without the first s; without an inner o; without an inner l; without an inner ch; without the last y
+   f80r.34   rcheky           one piece more; without the first r; without an inner ch; without an inner k; without the last y; k and y changed over
+   f80r.34   shepchedy        without an inner p; without an inner e; without the last y
+   f80r.34   koroiin          without the first k; without an inner o
+   f80r.36   qolshey          without the first q; without an inner l; without an inner sh
+   f80r.37   ltalor           one piece more; without the first l; without an inner t; without an inner o; without the last r
+   f80r.38   opchedy          without the first o; without an inner p; without an inner d; without the last y
+   f80r.39   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f80r.39   qokail           without the first q; without an inner i; without the last l
+   f80r.40   torolshsdy       nothing of these
+   f80r.40   qotain           without the first q; without an inner t
+   f80r.41   tolkain          without an inner l
+   f80r.42   cheeytal         without the first ch; without an inner e
+   f80r.44   qokolkain        nothing of these
+   f80r.45   qotain           without the first q; without an inner t
+   f80r.45   lolom            one piece more; without the first l; without an inner o; without the last m
+   f80r.46   olkain           one piece more; without the first o; without an inner l; without an inner k; without the last n; o and l changed over
+   f80r.47   efaloir          nothing of these
+   f80r.50   okaiiin          without an inner k; without an inner i
+   f80r.51   talkl            without the first t; without an inner a; without an inner k; without the last l; k and l changed over
+   f80r.52   qoklcheey        without an inner e
+   f85r1.1   pdsheody         without the first p; without an inner d
+   f85r1.1   soeeedy          nothing of these
+   f85r1.1   dchefoey         without an inner ch
+   f85r1.1   sodair           one piece more; without the first s; without an inner o; without an inner a; without an inner i; without the last r; s and o changed over
+   f85r1.3   opcheey          without an inner p; without an inner ch; without an inner e; without the last y
+   f85r1.3   ykdair           one piece more; without the first y; without an inner k; without an inner i; without the last r; y and k changed over
+   f85r1.3   qotedy           without the first q; without an inner d; without the last y
+   f85r1.3   qokchdy          without an inner ch
+   f85r1.4   qokechy          without the first q; without an inner ch; without the last y; e and ch changed over
+   f85r1.4   chekchy          without the first ch; without an inner k; without an inner ch; ch and y changed over
+   f85r1.4   qokeedy          without the first q; without an inner e; without an inner d; without the last y
+   f85r1.4   doltshdy         nothing of these
+   f85r1.5   olkeedy          without the first o; without an inner l; without an inner d; without the last y; o and l changed over; d and y changed over
+   f85r1.7   shefchdy         without an inner d
+   f85r1.7   sheedy           without the first sh; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f85r1.7   qotchedy         without the first q; without the last y
+   f85r1.7   kchdar           one piece more; without the first k; without an inner ch; without an inner d; without the last r; without the last s
+   f85r1.7   ypchdyldo        nothing of these
+   f85r1.8   qotchdy          without the first q
+   f85r1.8   opchsd           without the first o; without an inner ch; without an inner s; without the last d
+   f85r1.8   qokchdy          without an inner ch
+   f85r1.9   tsheed           without the first t; without an inner e; sh and e changed over
+   f85r1.9   qokeshy          without the first q; without an inner sh; e and sh changed over
+   f85r1.9   chofchdy         without the first ch
+   f85r1.9   qotdety          nothing of these
+   f85r1.10  chotaiin         one piece more; without the first ch; without an inner o; without an inner t
+   f85r1.10  cheolkeedy       nothing of these
+   f85r1.11  qopcheedy        nothing of these
+   f85r1.11  shefshoro        nothing of these
+   f85r1.11  opakam           without an inner k; without the last m
+   f85r1.12  oeeseary         nothing of these
+   f85r1.13  ykeeeody         without the first y; without an inner e
+   f85r1.14  sheedy           without the first sh; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f85r1.14  cheedy           one piece more; without the first ch; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f85r1.15  qokeeodain       without the first q
+   f85r1.17  polky            without the first p; without an inner l; without an inner k; without the last y
+   f85r1.17  olkedaiin        one piece more; without the first o; without an inner l; without an inner k; without an inner e; without an inner d; without the last n; o and l changed over; l and k changed over
+   f85r1.19  okchdy           without an inner k; without an inner ch; without an inner d
+   f85r1.20  qofol            without the first q; without an inner f; without an inner o; without the last l; f and o changed over
+   f85r1.20  shdaldy          one piece more; without the first sh; without an inner d; without the last y
+   f85r1.20  cheeteey         without an inner e
+   f85r1.20  qokchdy          without an inner ch
+   f85r1.23  shofshedy        without the first sh
+   f85r1.23  shetam           without an inner e; without an inner t; without the last m
+   f85r1.24  ykeedy           without an inner e; without an inner d; d and y changed over
+   f85r1.24  cheedy           one piece more; without the first ch; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f85r1.24  sheekeey         without the first sh; without an inner e
+   f85r1.25  ykchedy          one piece more; without the first y; without an inner k; without an inner ch; without an inner d; without the last y
+   f85r1.26  pchdair          without the first p; without an inner ch; without an inner i; without the last r
+   f85r1.26  qopchedy         nothing of these
+   f85r1.26  opchdy           one piece more; without the first o; without an inner p; without an inner ch; without an inner d; without the last y
+   f85r1.26  qofchdy          without the first q; without an inner d
+   f85r1.27  shetshdy         without an inner t
+   f85r1.27  odeeem           one piece more; without the first o; without an inner e; without the last m
+   f85r1.28  okchdy           without an inner k; without an inner ch; without an inner d
+   f85r1.28  qekedy           without the first q; without an inner e; without the last y
+   f85r1.28  otechdy          without an inner e; without an inner ch; without an inner d; e and ch changed over
+   f85r1.29  qokchdy          without an inner ch
+   f85r1.29  qotol            without the first q; without an inner t; without an inner o; without the last l; t and o changed over
+   f85r1.30  dorchdy          without an inner ch
+   f85r1.31  qopol            without the first q; without an inner p; without the last l
+   f85r1.31  cholairy         nothing of these
+   f85r1.32  shdytody         without the first sh; without an inner t
+   f85r1.32  qotchdy          without the first q
+   f85r1.33  raraiiin         without an inner i
+   f85r1.33  olkeedy          without the first o; without an inner l; without an inner d; without the last y; o and l changed over; d and y changed over
+   f85r1.34  ysheedy          without an inner e; without an inner d
+   f85r1.34  ksheey           one piece more; without the first k; without an inner sh; without an inner e; without the last y; k and sh changed over; sh and e changed over
+   f85r1.34  lkchedy          one piece more; without the first l; without an inner k; without an inner ch; without the last y
+   f85r1.35  olpchdy          without an inner d
+   f85r2.2   opchdy           one piece more; without the first o; without an inner p; without an inner ch; without an inner d; without the last y
+   f85r2.3   sheedy           without the first sh; without an inner e; without an inner d; without the last y; e and d changed over; d and y changed over
+   f85r2.3   olfar            without the first o; without an inner l; without an inner f; without an inner a; without the last r; o and l changed over; l and f changed over
+   f85r2.5   shoral           one piece more; without the first sh; without an inner o; without an inner r; without an inner a; without the last l; o and r changed over
+   f85r2.6   roseer           one piece more; without an inner e; without the last r
+   f85r2.7   pchedeey         without the first p; without an inner e
+   f85r2.7   fcheey           without the first f; without an inner ch; without an inner e; e and y changed over
+   f85r2.8   oloqorain        nothing of these
+   f85r2.9   qotchdy          without the first q
+   f85r2.10  ytchedy          one piece more; without the first y; without an inner t; without an inner ch; without an inner d; without the last y; y and t changed over
+   f85r2.10  qotchd           without the first q; without an inner ch; without the last d
+   f85r2.10  qotom            without the first q; without an inner t; without the last m
+   f85r2.11  soiis            without an inner i
+   f85r2.11  chokcom          without the first ch; without an inner o
+   f85r2.12  shedor           without the first sh; without an inner e; without an inner d; without an inner o; without the last r; d and o changed over; o and r changed over
+   f85r2.12  sorain           one piece more; without the first s; without an inner r; without an inner a; without the last n; r and a changed over
+   f85r2.13  sodaiiin         without the first s; without an inner o; without an inner i
+   f85r2.15  ypshedy          without the first y; without an inner p
+   f85r2.19  qokshedy         without an inner sh; without an inner d
+   f85r2.19  ykeedy           without an inner e; without an inner d; d and y changed over
+   f85r2.21  qoekedy          without an inner e; without the last y
+   f58r.1    cholfy           without the first ch
+   f58r.1    otoralchy        without an inner r
+   f58r.1    chofchol         without the first ch; without an inner ch
+   f58r.2    olchear          without the first o; without an inner l; without an inner ch
+   f58r.2    olchokal         one piece more; without the first o; without an inner l; without an inner ch
+   f58r.3    ykechod          without an inner ch
+   f58r.4    sholar           without the first sh; without an inner o; without an inner l; without an inner a
+   f58r.4    shalom           one piece more; without the first sh; without an inner o; without the last m
+   f58r.4    sholalaim        nothing of these
+   f58r.5    dchairam         without an inner ch
+   f58r.6    torchey          one piece more; without the first t; without an inner o; without an inner r; without an inner ch; without an inner e
+   f58r.6    choltam          nothing of these
+   f58r.7    cholkeey         without the first ch; without an inner l; o and l changed over
+   f58r.7    sholteol         without the first sh
+   f58r.7    ytalody          without the first y
+   f58r.8    toleeshal        nothing of these
+   f58r.8    oleeam           nothing of these
+   f58r.8    oteodchy         without the first o; without an inner e; without an inner d; without an inner ch; ch and y changed over
+   f58r.8    yteochy          without the first y; without an inner o; without an inner ch
+   f58r.8    oteykaldy        one piece more; without an inner k; without an inner l; without an inner d; without the last y
+   f58r.10   chepchey         one piece more; without an inner p; without an inner e; without the last y
+   f58r.10   otalcheam        nothing of these
+   f58r.11   qokalam          without the first q; without an inner a
+   f58r.11   chairal          without the first ch; without an inner i
+   f58r.11   qoetaiin         without an inner e
+   f58r.12   choldal          one piece more; without the first ch; without an inner o; without an inner l; o and l changed over
+   f58r.12   otalchal         without an inner ch
+   f58r.12   choldy           without the first ch; without an inner o; without an inner l; o and l changed over
+   f58r.12   airaldy          without an inner i; without an inner r; without an inner d
+   f58r.13   sheear           one piece more; without the first sh; without an inner e; without an inner a
+   f58r.13   cheoldy          without the first ch; without an inner l; without an inner d; o and l changed over
+   f58r.14   ytchaly          one piece more; without the first y; without an inner ch; without the last y; y and t changed over
+   f58r.15   qopaim           without the first q
+   f58r.15   cholaly          without the first ch; without an inner o
+   f58r.16   typchey          without the first t; without an inner p; without an inner e
+   f58r.16   ytashy           without an inner a; without an inner sh
+   f58r.16   qotyshey         without the first q
+   f58r.16   pydaly           one piece more; without the first p; without an inner y; without the last y
+   f58r.17   sholshy          one piece more; without the first sh; without an inner sh; without the last y
+   f58r.17   qotoly           without the first q; without an inner l
+   f58r.17   dalchdy          without an inner ch; without an inner d; without the last y; ch and d changed over; d and y changed over
+   f58r.17   olaraly          one piece more; without the first o; without an inner l; without the last y
+   f58r.18   cholraly         without an inner l
+   f58r.18   cholaiin         one piece more; without the first ch; without an inner o; without an inner l
+   f58r.19   ochaly           one piece more; without the first o; without an inner ch; without the last y
+   f58r.20   oleesey          without the first o; without an inner l
+   f58r.20   arodaom          without an inner o; without the last m
+   f58r.21   ycheor           one piece more; without the first y; without an inner ch; without an inner e; without an inner o; without the last r; ch and e changed over
+   f58r.21   qotaily          without an inner i
+   f58r.21   cholkor          nothing of these
+   f58r.22   dcholy           without an inner ch
+   f58r.22   chalolky         nothing of these
+   f58r.22   chotam           without the first ch; without an inner a
+   f58r.22   olseem           nothing of these
+   f58r.23   aleedy           one piece more; without an inner e; without an inner d; d and y changed over
+   f58r.23   chotar           without the first ch; without an inner o; without an inner t
+   f58r.23   qokalchar        without an inner ch
+   f58r.24   takain           without the first t; without an inner e; without an inner o
+   f58r.24   cheoekar         without an inner o; without an inner e; o and e changed over; e and k changed over
+   f58r.25   cheekey          without the first ch; without an inner e; without an inner k; e and k changed over
+   f58r.26   opcheear         nothing of these
+   f58r.26   ofadain          one piece more; without an inner a; without the last n
+   f58r.26   opsheolaiin      nothing of these
+   f58r.26   opydaiin         without the first o; without an inner p; without an inner y
+   f58r.26   podaiir          without the first p; without an inner o; without the last r
+   f58r.27   chaltar          without an inner t
+   f58r.27   sheeetchy        nothing of these
+   f58r.28   yshealkair       nothing of these
+   f58r.28   olaldy           one piece more; without the first o; without an inner l; without an inner d; without the last y
+   f58r.30   qokalor          one piece more; without the first q; without an inner l; without an inner o; without the last r
+   f58r.30   okolchy          without an inner ch
+   f58r.31   odshchol         nothing of these
+   f58r.31   otarchol         without an inner ch
+   f58r.32   oqotaly          without the first o; without an inner q; without the last y; o and q changed over
+   f58r.32   chtaldy          without the first ch
+   f58r.33   qokalos          without the first q; without an inner l; without an inner o; without the last s; l and o changed over
+   f58r.33   oekeody          without the first o; without an inner e; without an inner k; e and k changed over
+   f58r.34   yssheol          without the first y; without an inner s; without an inner sh
+   f58r.34   shokalol         one piece more; without the first sh; without an inner o; without the last l
+   f58r.34   ytaipom          nothing of these
+   f58r.36   ykeeshy          without an inner sh; sh and y changed over
+   f58r.36   shoekar          without the first sh; without an inner o; without an inner e; o and e changed over
+   f58r.37   opolkeor         nothing of these
+   f58r.37   chykaldy         nothing of these
+   f58r.37   cholols          without the first ch; without the last s
+   f58r.37   olfcham          without an inner l
+   f58r.38   ytolkal          without the first y; without an inner l
+   f58r.39   dtshol           without the first d; without an inner t; without an inner sh
+   f58r.40   yroleeey         nothing of these
+   f49v.2    kshor            one piece more; without the first k; without an inner sh; without an inner o; without the last r; k and sh changed over
+   f49v.2    cphokchol:okchol one piece more; without an inner k; without an inner ch; without an inner o; without the last l
+   f49v.4    qokchy           without the first q; without an inner ch; without the last y
+   f49v.4    qokchod          without an inner ch
+   f49v.6    chotchy          one piece more; without the first ch; without an inner o; without an inner t; without an inner ch; without the last y; ch and y changed over
+   f49v.6    koddy            one piece more; without the first k; without an inner o; without an inner d; without the last y; k and o changed over
+   f49v.8    okeodsho         one piece more; without an inner sh; without the last o
+   f49v.8    chotshol         without an inner sh
+   f49v.12   qotchy           without the first q; without an inner ch; without the last y; t and ch changed over; ch and y changed over
+   f49v.12   chokchy          one piece more; without the first ch; without an inner k; without an inner ch; without the last y
+   f49v.14   chotchy          one piece more; without the first ch; without an inner o; without an inner t; without an inner ch; without the last y; ch and y changed over
+   f49v.16   qoteees          without the first q
+   f49v.18   ksheodl          without the first k; without an inner sh; k and sh changed over
+   f49v.20   qsakshodaiin     nothing of these
+   f49v.22   dchol            one piece more; without the first d; without an inner ch; without an inner o; without the last l
+   f49v.24   chokam           without the first ch; without an inner o; without an inner a; without the last m
+   f49v.26   chokeeody        without the first ch; without an inner k
+   f49v.26   kchos            without the first k; without an inner ch; without an inner o; without the last s
+   f49v.28   fchochor         without an inner ch
+   f49v.28   opcheodal        without the first o; without an inner p; without an inner ch; without an inner e
+   f49v.28   dchsy            one piece more; without the first d; without an inner ch; without an inner s; without the last y; ch and s changed over; s and y changed over
+   f49v.28   chotchy          one piece more; without the first ch; without an inner o; without an inner t; without an inner ch; without the last y; ch and y changed over
+   f49v.30   dchodchol        nothing of these
+   f49v.30   chokchodaiin     nothing of these
+   f49v.30   chokchy          one piece more; without the first ch; without an inner k; without an inner ch; without the last y
+   f49v.30   okchokol         without an inner ch
+   f49v.32   tchotchey        one piece more; without an inner o; without an inner ch
+   f49v.32   chokeeodol       without the first ch
+   f49v.32   dchodchom        nothing of these
+   f49v.34   shocho           one piece more; without the first sh; without an inner o; without an inner ch; without the last o
+   f49v.36   chols            one piece more; without the first ch; without an inner o; without an inner l; without the last s; o and l changed over; l and s changed over
+   f49v.36   dcheol           one piece more; without the first d; without an inner ch; without an inner o; without the last l
+   f49v.36   chotchody        without the first ch
+   f49v.38   chokeo           without the first ch; without an inner e; without the last o
+   f49v.38   cheokchet        without the last t
+   f49v.40   kshardy          without the first k; without an inner sh; k and sh changed over; o and r changed over
+   f49v.40   chokchy          one piece more; without the first ch; without an inner k; without an inner ch; without the last y
+   f49v.42   qokeaiin         without the first q; without an inner e
+   f49v.42   cheochor         nothing of these
+   f49v.42   choteey          one piece more; without the first ch; without an inner o; without an inner t; without an inner e; without the last y
+   f49v.42   kcheol           without the first k; without an inner ch; without an inner o; without the last l
+   f49v.44   chokaiin         without the first ch; without an inner o; without an inner k
+   f49v.44   chariin          without the first ch; without an inner r
+   f49v.44   chetcho          without the first ch; without an inner ch
+   f49v.46   rchseesy         without an inner s
+   f49v.48   qotcheol         nothing of these
+   f49v.48   chaiind          without the first ch; without an inner a; without the last d
+   f49v.50   chkalchy         one piece more; without the first ch; without an inner ch; without the last y
+   f49v.50   chokeeoky        without the first ch; without an inner k
+   f49v.50   chokoran         nothing of these
+   f49v.52   ykchokeo         nothing of these

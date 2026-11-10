@@ -57,3 +57,13 @@ def test_set_anew_breaks_the_row_and_unbinds_the_neighbours(wired):
     assert breaks == [True, False, False] and broken == [True, True, False]
     assert sum(stand is not None for stand in bound[1]) < sum(stand is not None for stand in free[1]) + 1
     assert all(stand is not None for stand in free[0])
+
+
+def test_misses_say_what_would_write_a_word_no_way_writes(wired):
+    line = line_ways.read(wired, Text.of(["f66r"], benches=True), "f66r.50", 3, TURNING)
+    shown = line_ways.describe_misses(wired, [line], 3)
+
+    assert shown.startswith("4 members no way of at most 3 pieces writes")
+    assert "chefchy          without an inner f; without an inner ch" in shown
+    assert "cholpchd         nothing of these" in shown
+    assert "pdaiin" not in shown, "a word a way writes is no miss"

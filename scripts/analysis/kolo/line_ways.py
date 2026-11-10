@@ -14,6 +14,8 @@ Measure   wirings: per wiring (the disc whose mark cuts each of rings 1 to 4) th
           before and after, `//` where the row breaks in front of it, `~word` no way writes; the ways left of a word
           with at most --show of them, each with what lies under its cuts at one standing left.
           benches: every bench with a gallows of the pages, with the ways left in front of it and behind it.
+          misses: every member no way writes, with what would make it written: one piece more, one sign of it left
+          out (the first, the last, one inside), two neighbouring signs changed over. Counted by what helps.
 Bench     a bench with a gallows (ckh, cth, cph, cfh) is not on the wheel. RemoteFox 10 Nov 2026: "mozna je to
           oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni
           prstencu nekam jinam". It is taken as an order, not as a piece: the word is written by what stands in front
@@ -33,6 +35,7 @@ from __future__ import annotations
 
 import sys
 import argparse
+import collections
 from dataclasses import dataclass
 
 from box import sources
@@ -44,6 +47,9 @@ from analysis.kolo.knife_sieve import BENCHES
 
 LAYOUT = "12|3|4"
 SHOW = 3
+FIRST = "the first"
+LAST = "the last"
+INSIDE = "an inner"
 
 
 def main() -> None:
@@ -59,6 +65,9 @@ def main() -> None:
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
             print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning) for name in names]))
+    if args.command == "misses":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        print(describe_misses(wired, [read(wired, text, name, args.most, turning) for name in names], args.most))
     if args.command in ("read", "benches"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece)
@@ -73,7 +82,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -98,13 +107,14 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
     if name not in text.names:
         raise ValueError(f"no line {name}: the text has {text.names[0]} to {text.names[-1]}")
 
-    shown, rows, benches = [], [], []
+    shown, rows, benches, spelled = [], [], [], []
     for token in text.lines[text.names.index(name)]:
         spellings = text.types[text.type_of[token]]
         if not spellings:
             shown.append(text.words[token])
             rows.append([])
             benches.append("")
+            spelled.append(())
             continue
 
         cut_up = {tuple(sign for sign in spelling if sign in BENCHES) for spelling in spellings}
@@ -120,13 +130,15 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
             shown.append(text.words[token] if len(stretches[0]) == 1 else f"{text.words[token]}:{''.join(stretches[0][at])}")
             rows.append([way for found in stretches for way in wired.ways(found[at], most)])
             benches.append(waiting)
+            spelled.append(tuple(found[at] for found in stretches))
             waiting = ""
         if waiting:
             shown.append(f"{text.words[token]}:")
             rows.append([])
             benches.append(waiting)
+            spelled.append(())
     kept, breaks = ways.left(rows, turning, frozenset(index for index, bench in enumerate(benches) if bench))
-    return Line(name, shown, rows, kept, breaks, benches)
+    return Line(name, shown, rows, kept, breaks, benches, spelled)
 
 
 def stretched(spelling: knife.Letters) -> list[knife.Letters]:
@@ -183,6 +195,47 @@ def describe_benches(wired: ways.Wired, line: Line, show: int) -> str:
     return "\n".join(out)
 
 
+def describe_misses(wired: ways.Wired, lines: list[Line], most: int) -> str:
+    """Every member of the rows that no way writes with what would make it written, and the count of each help."""
+    known: dict[tuple[knife.Letters, int], bool] = {}
+
+    def written(letters: knife.Letters, pieces: int = most) -> bool:
+        if (letters, pieces) not in known:
+            known[(letters, pieces)] = bool(letters) and bool(wired.ways(letters, pieces))
+        return known[(letters, pieces)]
+
+    out = []
+    helps: collections.Counter = collections.Counter()
+    left_out: collections.Counter = collections.Counter()
+    missed = 0
+    for line in lines:
+        for word, row, spellings in zip(line.words, line.rows, line.spelled):
+            if row or not spellings:
+                continue
+
+            missed += 1
+            found = []
+            if any(written(spelling, most + 1) for spelling in spellings):
+                found.append("one piece more")
+            for spelling in spellings:
+                for at, sign in enumerate(spelling):
+                    if written(spelling[:at] + spelling[at + 1 :]):
+                        where = FIRST if at == 0 else LAST if at + 1 == len(spelling) else INSIDE
+                        found.append(f"without {where} {sign}")
+                        left_out[(where, sign)] += 1
+                for at in range(len(spelling) - 1):
+                    if spelling[at] != spelling[at + 1] and written(spelling[:at] + (spelling[at + 1], spelling[at]) + spelling[at + 2 :]):
+                        found.append(f"{spelling[at]} and {spelling[at + 1]} changed over")
+            found = list(dict.fromkeys(found))
+            kinds = {"one piece more" if one == "one piece more" else "changed over" if one.endswith("changed over") else " ".join(one.split(" ")[:3]) for one in found}
+            helps.update(kinds or {"nothing"})
+            out.append(f"   {line.name:9s} {word:16s} {'; '.join(found) or 'nothing of these'}")
+    head = [f"{missed} members no way of at most {most} pieces writes; what would write them (a member counts once for each kind of help):"]
+    head += [f"   {count:4d}  {kind}" for kind, count in helps.most_common()]
+    head.append("   the sign left out: " + ", ".join(f"{where} {sign} {count}x" for (where, sign), count in left_out.most_common(24)))
+    return "\n".join([*head, "", *out])
+
+
 def member(line: Line, index: int) -> str:
     alive = sum(stand is not None for stand in line.kept[index])
     return f"~{line.words[index]}" if not line.rows[index] else f"{line.words[index]} {len(line.rows[index])}>{alive}"
@@ -192,7 +245,8 @@ def member(line: Line, index: int) -> str:
 class Line:
     """
     A line as a row of ways: its members (a word, or a stretch of a word between benches as word:stretch), the ways
-    of each, what is left of each way (None when struck), the breaks, the bench in front of each ("" when none).
+    of each, what is left of each way (None when struck), the breaks, the bench in front of each ("" when none), the
+    spellings of each in the signs of the wheel (none for a word with a sign off the wheel, or nothing beside a bench).
     """
 
     name: str
@@ -201,6 +255,7 @@ class Line:
     kept: list[list[knife.Stand | None]]
     breaks: list[bool]
     benches: list[str]
+    spelled: list[tuple[knife.Letters, ...]]
 
 
 if __name__ == "__main__":
