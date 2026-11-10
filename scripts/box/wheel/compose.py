@@ -21,15 +21,16 @@ from collections import defaultdict
 from dataclasses import replace
 from dataclasses import dataclass
 
+from box.wheel import cut
+from box.wheel import arcs
 from box.wheel.disc import BACK
 from box.wheel.disc import FRONT
-from box.wheel.disc import Cut
 from box.wheel.disc import Wheel
-from box.wheel.disc import covers
-from box.wheel.disc import cut_through
 from box.sources.wheel import RING_LABELS
 
 Letters = tuple[str, ...]
+RULE = cut.Rule(cut.UNIT, cut.BOTH)
+PARTS = {cut.WHOLE: "whole", cut.BEFORE: "before", cut.AFTER: "after", cut.ON: "on the line"}
 
 
 @dataclass(frozen=True)
@@ -79,67 +80,31 @@ class Placement:
         return f"{spelled}  [{'; '.join(where)}]"
 
 
-def pieces(wheel: Wheel, sides: tuple[str, ...] = (FRONT, BACK)) -> list[Piece]:
+def pieces(wheel: Wheel, sides: tuple[str, ...] = (FRONT, BACK), rule: cut.Rule = RULE) -> list[Piece]:
     """
-    Every piece any line can cut out of the wheel, with the arcs of psi where it does. sides (FRONT, BACK) for a
-    ruler, (FRONT,) for a thread.
+    Every piece any line can cut out of the wheel, with the arcs of psi where it does (box.wheel.cut.where). sides
+    (FRONT, BACK) for a ruler, (FRONT,) for a thread. The rule says where the unit under the line goes; RULE, both
+    ways, is what this module has always done.
+
+    Raises:
+        ValueError: A rule that does not cut by units: a piece carries the readings of its units.
     """
-    found: dict[tuple, list[tuple[float, float]]] = defaultdict(list)
-    shown: dict[tuple, tuple] = {}
-    for disc, rings in enumerate(wheel.groups):
-        for side in sides:
-            offset = 180.0 if side == BACK else 0.0
-            for ring in rings:
-                items = wheel.items(ring)
-                events = sorted({(edge - offset) % 360 for item in items for unit in item.units for edge in (unit.start, unit.end)})
-                for lo, hi in zip(events, events[1:] + [events[0] + 360]):
-                    base = ((lo + hi) / 2 + offset) % 360
-                    for item in items:
-                        if not covers(item, base):
-                            continue
-                        cut = cut_through(item, base, base, 0.0, side)
-                        for part, (first, last) in parts_of(cut):
-                            key = (disc, ring, side, item.place, first, last)
-                            found[key].append((lo, hi))
-                            shown[key] = (item, part)
+    if rule.atom != cut.UNIT:
+        raise ValueError(f"compose spells words by units of the canon, the rule cuts by {rule.atom}")
 
     out = []
-    for key, arcs in found.items():
-        disc, ring, side, place, first, last = key
-        item, part = shown[key]
-        units = item.units[first:last]
-        readings = tuple(tuple(itertools.chain.from_iterable(choice)) for choice in itertools.product(*(unit.readings for unit in units)))
-        out.append(Piece(ring, side, place, item.text, part, (first, last), "".join(unit.eva for unit in units), readings, disc, merged(arcs)))
+    for disc, rings in enumerate(wheel.groups):
+        for ring in rings:
+            items = cut.items(ring, wheel.alphabet)
+            for (place, first, last), found in cut.where(ring, rule, wheel.alphabet).items():
+                item = items[place]
+                units = item.units[first:last]
+                part = PARTS[cut.kind_of(first, last, len(item.units))]
+                readings = tuple(tuple(itertools.chain.from_iterable(choice)) for choice in itertools.product(*(unit.readings for unit in units)))
+                for side in sides:
+                    where = found if side == FRONT else arcs.merged([arcs.shifted(one, -180.0) for one in found])
+                    out.append(Piece(ring, side, place, item.text, part, (first, last), "".join(unit.eva for unit in units), readings, disc, where))
     return out
-
-
-def parts_of(cut: Cut) -> list[tuple[str, tuple[int, int]]]:
-    """The pieces a cut gives, each by the units it keeps: the whole item, the halves both ways, on a ray what lies on the line."""
-    count = len(cut.item.units)
-    out = {(0, count): "whole"}
-    for before, after in cut.halves():
-        if before:
-            out.setdefault((0, len(before)), "before")
-        if after:
-            out.setdefault((count - len(after), count), "after")
-    if cut.item.layout == "ray":
-        out.setdefault((cut.on[0].index, cut.on[-1].index + 1), "on the line")
-    return [(part, units) for units, part in out.items()]
-
-
-def merged(arcs: list[tuple[float, float]]) -> tuple[tuple[float, float], ...]:
-    """Arcs [lo, hi) joined where they touch, across 360 too."""
-    arcs = sorted(arcs)
-    out = [list(arcs[0])]
-    for lo, hi in arcs[1:]:
-        if abs(lo - out[-1][1]) < 1e-9:
-            out[-1][1] = hi
-        else:
-            out.append([lo, hi])
-    if len(out) > 1 and abs(out[-1][1] - 360 - out[0][0]) < 1e-9:
-        out[0][0] = out[-1][0] - 360
-        out.pop()
-    return tuple((lo, hi) for lo, hi in out)
 
 
 def placements(readings: tuple[Letters, ...], available: list[Piece], most: int = 2) -> list[Placement]:

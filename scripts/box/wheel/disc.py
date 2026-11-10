@@ -26,7 +26,7 @@ from dataclasses import field
 from dataclasses import replace
 from dataclasses import dataclass
 
-from box.sources import wheel as data
+from box.wheel import cut
 from box.sources.wheel import Unit
 from box.sources.alphabet import CANON
 from box.sources.wheel import GlyphItem
@@ -39,8 +39,8 @@ LAYOUTS = ("1234", "1|234", "12|34", "123|4", "1|2|34", "1|23|4", "12|3|4", "1|2
 DEFAULT_LAYOUT = "12|34"
 RINGS_OUTSIDE_IN = (OUTSIDE_RING, 1, 2, 3, 4, CENTRE_RING)
 GAPPED_RINGS = (1, 2, 3, 4)
-FRONT = "front"
-BACK = "back"
+FRONT = cut.FRONT
+BACK = cut.BACK
 
 
 @dataclass(frozen=True)
@@ -96,7 +96,14 @@ class Wheel:
         return (sum(self.turns[: disc + 1]) if self.stacked else self.turns[disc]) % 360
 
     def items(self, ring: int) -> list[GlyphItem]:
-        return data.glyphs(ring, self.alphabet)
+        return list(cut.items(ring, self.alphabet))
+
+    def frame(self, ring: int, theta: float, side: str = FRONT) -> float:
+        """
+        A line at theta on the wheel as it stands, in the drawn frame of a ring: the angle box.wheel.cut takes. With
+        side BACK it is the far side of a ruler laid at theta.
+        """
+        return cut.frame(theta, self.turn(ring), side)
 
     def at(self, theta: float, side: str = FRONT) -> tuple[Cut, ...]:
         """
@@ -106,7 +113,7 @@ class Wheel:
         """
         out = []
         for ring in RINGS_OUTSIDE_IN:
-            out.extend(cuts_on_ring(self.items(ring), ring, theta % 360, self.turn(ring), side))
+            out.extend(cuts_on_ring(ring, theta % 360, self.turn(ring), side, self.alphabet))
         return tuple(out)
 
     def thread(self, theta: float) -> Ruler:
@@ -128,35 +135,24 @@ def disc_rings(layout: str) -> tuple[tuple[int, ...], ...]:
     return tuple(groups)
 
 
-def cuts_on_ring(items: list[GlyphItem], ring: int, theta: float, turn: float, side: str) -> list[Cut]:
-    base = (theta - turn) % 360
-    hits = [cut_through(item, base, theta, turn, side) for item in items if covers(item, base)]
-    if hits or ring not in GAPPED_RINGS:
-        return sorted(hits, key=lambda cut: -max(glyph.outer for glyph in cut.item.glyphs))
-
-    before = min(items, key=lambda item: (base - item.end) % 360)
-    after = min(items, key=lambda item: (item.start - base) % 360)
-    return [Cut(ring, side, theta, turn, None, (), (), (), (before, after))]
-
-
-def covers(item: GlyphItem, base: float) -> bool:
-    if item.layout == "ray":
-        return any(within(unit.start, unit.end, base) for unit in item.units)
-    return within(item.start, item.end, base)
-
-
-def within(start: float, end: float, angle: float) -> bool:
-    return (angle - start) % 360 < (end - start) % 360
-
-
-def cut_through(item: GlyphItem, base: float, theta: float, turn: float, side: str) -> Cut:
+def cuts_on_ring(ring: int, theta: float, turn: float, side: str, alphabet: Alphabet) -> list[Cut]:
     """
-    The units of an item before the line, on it and after it, in the order of reading: along a ring or an arc the
-    one unit whose arc holds the line; along a ray every unit the line crosses (the ray runs along the line).
+    The cuts of a line at theta on one ring whose disc is turned by `turn`, by units of the canon (box.wheel.cut
+    says what the line crosses; theta is where the line crosses this side, so the back of a ruler comes with
+    theta + 180).
     """
-    on = [unit.index for unit in item.units if within(unit.start, unit.end, base)]
-    first, last = min(on), max(on)
-    return Cut(item.ring, side, theta, turn, item, item.units[:first], item.units[first : last + 1], item.units[last + 1 :])
+    out = []
+    for crossing in cut.cross(ring, cut.frame(theta, turn), cut.UNIT, alphabet):
+        if crossing.item is None:
+            of_ring = cut.items(ring, alphabet)
+            before, after = crossing.neighbours
+            out.append(Cut(ring, side, theta, turn, None, (), (), (), (of_ring[before], of_ring[after])))
+            continue
+
+        first, last = crossing.on
+        units = crossing.item.units
+        out.append(Cut(ring, side, theta, turn, crossing.item, units[:first], units[first:last], units[last:]))
+    return out
 
 
 @dataclass(frozen=True)
