@@ -17,7 +17,21 @@ Lead      how far the disc of the cut ring stands turned ahead of the marker's d
           under the line is treated is box.wheel.cut (cut.where under a cut.Rule); nothing is computed here again.
 Program   the parts of a word in order, each a knife and the kind of piece it takes (whole, before or after the
           line). writes() gives the turns of the inner disc at which a wheel of two discs writes a word by them.
-          A wheel of three discs has two free turns and is not solved here yet.
+Stand     where a wheel of three discs may stand (RemoteFox 10 Nov 2026: "ta ilustrace dole na 66 naznacuje ze disky
+          jsou 3; jeden staticky, a dva na tom"). Three leads, one for every pair of discs, the inner disc of the pair
+          ahead of the outer; leads[d] belongs to the pair without disc d and is what stays when disc d alone turns.
+          They are tied: leads[1] = leads[0] + leads[2]. A Stand is a set of arcs for each of the three; stands()
+          gives the standings at which a program writes a word, standing() one of them as turns of the discs.
+Chain     words written one after another with at most one disc turned between two neighbours: held() is what
+          each disc that may turn keeps over a set of standings, turned() the standings of the next word the wheel
+          can come to, chains() the length of the row from every word on. Exact, by arcs; a wheel of four discs
+          keeps two leads at a turn and is not solved here.
+Setting   one disc carries the words and the two others stand over a row as they were set (RemoteFox 10 Nov 2026:
+          "co kdyz proste nastavis neco ... na pismeno co chces zasifrovat ... pak nejake dalsi zobacky a rotace
+          dalsich disku rikaji co mas uriznout z ktereho slova"): most_held() is the setting at which most words
+          of the row are written, stood() the wheel at it.
+Markers   with the two parts of a program between different pairs of discs, moving a marker along its disc turns
+          the whole picture and changes no chain: only the rings cut and the discs that turn matter there.
 """
 
 from __future__ import annotations
@@ -30,11 +44,17 @@ from box.wheel import cut
 from box.wheel import disc
 from box.wheel import arcs
 from box.wheel.arcs import Arc
+from box.wheel.arcs import Arcs
 
 SPECIAL = ("v", "x", "@169;v", "@170;", "@171;", "@1171;", "@172;")
 KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER)
 MIDDLE = 0.5
+DISCS = 3
+TURNING = (1, 2)
 Letters = tuple[str, ...]
+Stand = tuple[Arcs, Arcs, Arcs]
+Held = dict[int, Arcs]
+ANYWHERE: Stand = (arcs.WHOLE, arcs.WHOLE, arcs.WHOLE)
 
 
 def markers(texts: tuple[str, ...] | None = SPECIAL, rings: tuple[int, ...] = cut.ROUND_RINGS, point: float = MIDDLE) -> tuple[Marker, ...]:
@@ -81,13 +101,22 @@ def lead(wheel: disc.Wheel, knife: Knife) -> float:
 
 
 @functools.cache
-def reach(knife: Knife, rule: cut.Rule) -> dict[tuple[Letters, str], tuple[Arc, ...]]:
+def reach(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[tuple[Letters, str], Arcs]:
     """
     For every piece the knife can cut out of its ring (its atoms' texts and its kind: whole, before, after), the
     arcs of the lead at which it does. The line lies on the ring at the drawn angle marker.angle - lead, so an arc
     [low, high) of the line (cut.where) is the arc (marker.angle - high, marker.angle - low] of the lead.
+
+    `moved` is for a null: the items of the ring each moved clockwise by so many degrees, one number a place (the
+    same items standing elsewhere; they may then lie over one another).
+
+    Raises:
+        ValueError: `moved` of another length than the ring has items.
     """
     atoms = cut.ring_atoms(knife.ring, rule.atom)
+    if moved and len(moved) != len(atoms):
+        raise ValueError(f"ring {knife.ring} has {len(atoms)} items, moved has {len(moved)} numbers")
+
     found: dict[tuple[Letters, str], list[Arc]] = {}
     for (place, first, last), lines in cut.where(knife.ring, rule).items():
         letters = tuple(atom.text for atom in atoms[place][first:last])
@@ -95,7 +124,8 @@ def reach(knife: Knife, rule: cut.Rule) -> dict[tuple[Letters, str], tuple[Arc, 
         if kind not in KINDS:
             continue
 
-        found.setdefault((letters, kind), []).extend(arcs.arc(knife.marker.angle - high, knife.marker.angle - low) for low, high in lines)
+        angle = knife.marker.angle - (moved[place] if moved else 0.0)
+        found.setdefault((letters, kind), []).extend(arcs.arc(angle - high, angle - low) for low, high in lines)
     return {key: arcs.merged(lines) for key, lines in found.items()}
 
 
@@ -125,17 +155,151 @@ def writes(layout: str, program: tuple[Part, ...], word: Letters, rule: cut.Rule
     cut the word's pieces at one standing of the wheel. Every part takes at least `least` letters.
     """
     found: list[Arc] = []
-    for bounds in itertools.combinations(range(1, len(word)), len(program) - 1):
-        edges = (0, *bounds, len(word))
-        if any(end - start < least for start, end in zip(edges, edges[1:])):
-            continue
-
-        common = list(turns(layout, program[0], word[: edges[1]], rule))
-        for part, start, end in zip(program[1:], edges[1:], edges[2:]):
-            here = turns(layout, part, word[start:end], rule)
-            common = [both for one in common for other in here if (both := arcs.meet(one, other)) is not None]
+    for pieces in split(word, len(program), least):
+        common = arcs.WHOLE
+        for part, letters in zip(program, pieces):
+            common = arcs.common(common, turns(layout, part, letters, rule))
         found += common
     return arcs.merged(found)
+
+
+def split(word: Letters, parts: int, least: int = 1) -> list[tuple[Letters, ...]]:
+    """Every way to split a word into so many pieces in a row, each of at least `least` letters."""
+    out = []
+    for bounds in itertools.combinations(range(1, len(word)), parts - 1):
+        edges = (0, *bounds, len(word))
+        if all(end - start >= least for start, end in itertools.pairwise(edges)):
+            out.append(tuple(word[start:end] for start, end in itertools.pairwise(edges)))
+    return out
+
+
+def stands(layout: str, program: tuple[Part, ...], word: Letters, rule: cut.Rule, least: int = 1) -> tuple[Stand, ...]:
+    """
+    The standings of a wheel of three discs at which the program writes the word, one Stand for every way of
+    splitting the word that some standing cuts.
+    """
+    found = []
+    for pieces in split(word, len(program), least):
+        here = [stand_of(layout, part, letters, rule) for part, letters in zip(program, pieces)]
+        if any(one is None for one in here):
+            continue
+
+        stand = functools.reduce(met, here, ANYWHERE)
+        if shadow(stand, 0):
+            found.append(stand)
+    return tuple(found)
+
+
+def stand_of(layout: str, part: Part, letters: Letters, rule: cut.Rule, moved: tuple[float, ...] = ()) -> Stand | None:
+    """
+    The standings of a wheel of three discs at which the part cuts out the letters: arcs of the lead of the knife's
+    two discs, the third disc anywhere. None when the knife cuts no such piece. `moved` as in reach().
+
+    Raises:
+        ValueError: A layout of another number of discs, or a knife whose marker and ring share a disc.
+    """
+    of = disc_of(layout)
+    if len(set(of.values())) != DISCS:
+        raise ValueError(f"{layout!r}: a Stand is of a wheel of three discs")
+    marked, cutting = of[part.knife.marker.ring], of[part.knife.ring]
+    if marked == cutting:
+        raise ValueError(f"under {layout!r} the marker {part.knife.marker.describe()} and ring {part.knife.ring} are on one disc")
+
+    leads = reach(part.knife, rule, moved).get((letters, part.kind), ())
+    if not leads:
+        return None
+
+    stand = [arcs.WHOLE, arcs.WHOLE, arcs.WHOLE]
+    stand[DISCS - marked - cutting] = leads if cutting > marked else arcs.mirrored(leads)
+    return tuple(stand)
+
+
+def met(one: Stand, other: Stand) -> Stand:
+    """The standings of both."""
+    return tuple(arcs.common(a, b) for a, b in zip(one, other))
+
+
+def shadow(stand: Stand, turner: int) -> Arcs:
+    """The leads[turner] of the standings of a Stand: what it leaves of that lead once the other two are tied in."""
+    outer, across, inner = stand
+    if not (outer and across and inner):
+        return ()
+    if turner == 1:
+        return arcs.common(across, arcs.added(outer, inner))
+    if turner == 0:
+        return arcs.common(outer, arcs.added(across, arcs.mirrored(inner)))
+    return arcs.common(inner, arcs.added(across, arcs.mirrored(outer)))
+
+
+def standing(stand: Stand) -> tuple[float, float, float] | None:
+    """One standing of a Stand as the turns of the three discs (disc 0 at 0), None when it has none."""
+    first = shadow(stand, 2)
+    if not first:
+        return None
+
+    middle = arcs.middle(first[0])
+    second = arcs.common(stand[1], tuple(arcs.shifted(one, middle) for one in stand[0]))
+    return (0.0, middle, arcs.middle(second[0]))
+
+
+def held(found: tuple[Stand, ...], turning: tuple[int, ...] = TURNING) -> Held:
+    """For every disc that may turn, the lead it keeps (leads[disc]) over all the standings."""
+    return {turner: arcs.merged([one for stand in found for one in shadow(stand, turner)]) for turner in turning}
+
+
+def turned(before: Held, found: tuple[Stand, ...]) -> Held:
+    """
+    The wheel stood somewhere in `before` and one of its discs turned (or none): what is held of the standings of
+    `found` it can have come to. Empty arcs everywhere when it can come to none.
+    """
+    out: dict[int, list[Arc]] = {turner: [] for turner in before}
+    for stand in found:
+        for kept, leads in before.items():
+            narrowed = (*stand[:kept], arcs.common(stand[kept], leads), *stand[kept + 1 :])
+            for turner in before:
+                out[turner] += shadow(narrowed, turner)
+    return {turner: arcs.merged(lines) for turner, lines in out.items()}
+
+
+def chains(words: list[tuple[Stand, ...]], turning: tuple[int, ...] = TURNING) -> list[int]:
+    """
+    For every word of a row (given by its standings, none when the program does not write it) how many words from
+    it on are written one after another with at most one of the `turning` discs turned between two neighbours.
+    """
+    out = []
+    for start, found in enumerate(words):
+        length = 0
+        before = held(found, turning)
+        while any(before.values()):
+            length += 1
+            if start + length == len(words):
+                break
+            before = turned(before, words[start + length])
+        out.append(length)
+    return out
+
+
+def most_held(words: list[tuple[Stand, ...]], turner: int) -> tuple[float | None, list[bool]]:
+    """
+    One disc alone turns over a row of words, the two others stand as they were set: the leads[turner] (what the
+    standing discs keep) at which most of the words are written, and which words those are. None when no word is
+    written at all.
+    """
+    shadows = [arcs.merged([one for stand in found for one in shadow(stand, turner)]) for found in words]
+    edges = sorted({edge % 360 for found in shadows for one in found for edge in one})
+    if not edges:
+        return None, [False] * len(words)
+
+    middles = [(lo + ((hi - lo) % 360 or 360.0) / 2) % 360 for lo, hi in zip(edges, edges[1:] + edges[:1])]
+    written = lambda lead: [any(arcs.holds(one, lead) for one in found) for found in shadows]
+    best = max(middles, key=lambda lead: sum(written(lead)))
+    return best, written(best)
+
+
+def stood(stand: Stand, turner: int, lead: float) -> tuple[float, float, float] | None:
+    """One standing of a Stand with leads[turner] at `lead`, as the turns of the three discs; None when it has none."""
+    at = arcs.common(stand[turner], (arcs.arc(lead - arcs.JOIN, lead + arcs.JOIN),))
+    return standing((*stand[:turner], at, *stand[turner + 1 :]))
 
 
 @functools.cache

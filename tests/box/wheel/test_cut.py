@@ -72,6 +72,20 @@ def test_arcs_are_merged_where_they_touch_and_across_the_top():
     assert arcs.merged([(350, 360), (0, 10), (100, 110)]) == ((100, 110), (350, 370))
     assert arcs.merged([(0, 180), (180, 360)]) == ((0, 360),)
     assert arcs.merged([]) == ()
+    assert arcs.merged([(5, 8), (12, 15), (350, 380)]) == ((350, 380),), "an arc across the top takes every arc it covers"
+
+
+def test_sets_of_arcs_common_added_and_mirrored():
+    assert arcs.common(((0, 200),), ((150, 370),)) == ((0, 10), (150, 200)), "two long arcs meet twice"
+    assert arcs.common(arcs.WHOLE, ((350, 370),)) == ((350, 370),)
+    assert arcs.common(((0, 10),), ((10, 20),)) == ()
+    assert arcs.common(((0, 10), (100, 110)), ((5, 105),)) == ((5, 10), (100, 105))
+    assert arcs.added(((350, 355),), ((10, 20),)) == ((0, 15),)
+    assert arcs.added(((0, 10), (100, 110)), ((0, 5),)) == ((0, 15), (100, 115))
+    assert arcs.added(((0, 200),), ((0, 160),)) == arcs.WHOLE
+    assert arcs.added(arcs.WHOLE, ((3, 4),)) == arcs.WHOLE and arcs.added((), ((3, 4),)) == ()
+    assert arcs.mirrored(((10, 20), (350, 355))) == ((5, 10), (340, 350))
+    assert arcs.mirrored(arcs.WHOLE) == arcs.WHOLE
 
 
 def test_made_up_spans_a_line_inside_an_atom():

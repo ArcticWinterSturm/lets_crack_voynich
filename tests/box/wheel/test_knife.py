@@ -2,10 +2,14 @@
 box.wheel.knife against the wheel: a mark on one disc as the line that cuts a ring on another. What reach() promises
 (this piece at these mutual turns of the two discs) is tried the other way round: the discs are turned there, the
 line of the mark is laid over the ring and box.wheel.cut says what it cuts. Line 5 of f66r (I290) without a thread:
-the beak vo of ring 3 on the a of qokar and the beak v of ring 1 on oteeody, at one turn.
+the beak vo of ring 3 on the a of qokar and the beak v of ring 1 on oteeody, at one turn. A wheel of three discs:
+the discs stood where stands() says cut the word, turned() against every standing of a grid, and the same line 5 with
+only the innermost disc turning between the words.
 """
 
 import random
+import itertools
+from dataclasses import replace
 
 import pytest
 
@@ -17,6 +21,7 @@ from box.wheel import knife
 RULES = tuple(cut.Rule(cut.SIGN, under) for under in (cut.BEFORE, cut.AFTER, cut.SKIP))
 TURNING = tuple(layout for layout in disc.LAYOUTS if "|" in layout)
 TWO_DISCS = tuple(layout for layout in TURNING if layout.count("|") == 1)
+THREE_DISCS = tuple(layout for layout in TURNING if layout.count("|") == 2)
 
 
 def marker(text: str, ring: int, place: int) -> knife.Marker:
@@ -141,3 +146,136 @@ def test_a_word_is_written_where_both_its_parts_are_cut(layout):
             assert any(a + b == "".join(head + tail) for a in texts[0] for b in texts[1])
             tried += 1
     assert tried > 20
+
+
+@pytest.mark.parametrize("layout", THREE_DISCS)
+def test_three_discs_stood_where_stands_says_cut_the_word(layout):
+    """Drawn programs of two parts: at standing() of every Stand both pieces lie under their marks on the real wheel."""
+    rule = cut.Rule(cut.SIGN, cut.SKIP)
+    rng = random.Random(1013)
+    blades = knife.knives(layout, knife.markers())
+    tried = 0
+    for _ in range(600):
+        first, second = rng.choice(blades), rng.choice(blades)
+        (head, kind_a), (tail, kind_b) = rng.choice(list(knife.reach(first, rule))), rng.choice(list(knife.reach(second, rule)))
+        program = (knife.Part(first, kind_a), knife.Part(second, kind_b))
+        for stand in knife.stands(layout, program, head + tail, rule):
+            wheel = disc.Wheel(layout, turns=knife.standing(stand))
+            texts = [{piece.text for piece in cut.pieces(knife.under(wheel, part.knife, cut.SIGN), rule) if piece.kind == part.kind} for part in program]
+            assert any(a + b == "".join(head + tail) for a in texts[0] for b in texts[1]), f"{program[0].describe()} + {program[1].describe()} at {wheel.describe()}"
+            tried += 1
+    assert tried > 300
+
+
+def test_a_stand_is_of_three_discs_and_two_different_discs():
+    rule = RULES[0]
+    with pytest.raises(ValueError, match="three discs"):
+        knife.stand_of("12|34", knife.Part(knife.Knife(marker("v", 1, 0), 4), cut.AFTER), ("y",), rule)
+    with pytest.raises(ValueError, match="one disc"):
+        knife.stand_of("1|2|34", knife.Part(knife.Knife(marker("v", 3, 20), 4), cut.AFTER), ("y",), rule)
+    with pytest.raises(ValueError, match="items"):
+        knife.reach(knife.Knife(marker("v", 1, 0), 4), rule, (1.0, 2.0))
+    assert knife.stand_of("1|2|34", knife.Part(knife.Knife(marker("v", 1, 0), 4), cut.AFTER), ("q", "q"), rule) is None
+
+
+def drawn_stand(rng: random.Random) -> knife.Stand:
+    """A Stand whose arcs end on multiples of four degrees: one or two of the three leads tied, the rest free."""
+    drawn = lambda: arcs.merged([(low, low + rng.choice((4, 8, 12, 40))) for low in rng.sample(range(0, 360, 4), rng.choice((1, 2, 3)))])
+    tied = rng.sample(range(3), rng.choice((1, 2, 2, 3)))
+    return tuple(drawn() if index in tied else arcs.WHOLE for index in range(3))
+
+
+def holds(stand: knife.Stand, first: float, second: float) -> bool:
+    """Whether the wheel with discs 1 and 2 turned by `first` and `second` stands in the Stand."""
+    leads = (second - first, second, first)
+    return all(any(arcs.holds(one, lead % 360) for one in found) for found, lead in zip(stand, leads))
+
+
+@pytest.mark.parametrize("turning", ((1, 2), (0, 1, 2), (2,)))
+def test_turned_against_every_standing_of_a_grid(turning):
+    """
+    Rows of three drawn words. The arcs end on multiples of 4, so the standings are whole cells (a square of 4 by 4
+    degrees cut along its diagonal) and each holds a point of the grid (disc 1 at odd degrees, disc 2 at even + 0.5):
+    by cells of 4 degrees of the kept lead the grid is exact. What turned() holds is what the grid reaches with at
+    most one disc turned between two words, and chains() counts the row.
+    """
+    rng = random.Random(1014)
+    grid = [(first, second) for first in range(1, 360, 2) for second in [0.5 + step for step in range(0, 360, 2)]]
+    kept = {0: lambda point: int((point[1] - point[0]) % 360 // 4), 1: lambda point: int(point[1] // 4), 2: lambda point: int(point[0] // 4)}
+    cells = lambda found: {cell for cell in range(90) if any(arcs.holds(one, 4 * cell + 2) for one in found)}
+    followed = 0
+    for _ in range(25):
+        words = [tuple(drawn_stand(rng) for _ in range(rng.choice((1, 2)))) for _ in range(3)]
+        here = {point for point in grid if any(holds(stand, *point) for stand in words[0])}
+        before = knife.held(words[0], turning)
+        length = 0
+        for found in words[1:]:
+            if not here:
+                break
+            length += 1
+            for turner in turning:
+                assert {kept[turner](point) for point in here} == cells(before[turner])
+            reached = {turner: {kept[turner](point) for point in here} for turner in turning}
+            here = {point for point in grid if any(holds(stand, *point) for stand in found) and any(kept[turner](point) in reached[turner] for turner in turning)}
+            before = knife.turned(before, found)
+            assert bool(here) == any(before.values())
+        length += bool(here)
+        followed += length == 3
+        assert knife.chains(words, turning)[0] == length
+    assert 3 < followed < 25
+
+
+LINE_5 = ("qokeeody", "qokeody", "qokeody", "qokar", "sheky", "qokeeody", "okedy", "kodary")
+
+
+def test_line_5_on_three_discs_only_the_innermost_disc_turns():
+    """
+    12|3|4, the sign under the mark left out: vo of ring 3 stays on the a of qokar (ring 1) and ring 4 turns under
+    the beak v of ring 1: qokeeody, qokeody, qokeody (t, e of oteeody under the beak) and qokar (d of teodar), four
+    words of the line in a row with one disc turned between them. With the innermost disc held they do not follow.
+    """
+    rule = cut.Rule(cut.SIGN, cut.SKIP)
+    program = (knife.Part(knife.Knife(marker("v", 3, 20), 1), cut.BEFORE), knife.Part(knife.Knife(marker("v", 1, 0), 4), cut.AFTER))
+    words = [knife.stands("12|3|4", program, ("sh", *word[2:]) if word.startswith("sh") else tuple(word), rule) for word in LINE_5]
+
+    assert [bool(found) for found in words] == [True] * 7 + [False], "two free turns write most words; only the row tells"
+    assert knife.chains(words) == [4, 3, 2, 1, 1, 1, 1, 0]
+    assert knife.chains(words, turning=(2,)) == [4, 3, 2, 1, 1, 1, 1, 0], "disc 2 alone turns: the lead of discs 0 and 1 is kept"
+    assert knife.chains(words, turning=(1,)) == [1, 2, 1, 1, 1, 1, 1, 0], "disc 1 alone turns: the beak of ring 1 stays on one sign of ring 4"
+
+    lead, written = knife.most_held(words, 2)
+    assert written == [True, True, True, True, False, True, False, False], "ring 3 set once: five words of the line"
+    assert knife.most_held(words, 1)[1].count(True) == 2 and knife.most_held([(), ()], 2) == (None, [False, False])
+
+    under = []
+    for found in words[:4]:
+        wheel = disc.Wheel("12|3|4", turns=knife.stood(found[0], 2, lead))
+        assert wheel.turns[1] == pytest.approx(lead, abs=1e-3), "discs 0 and 1 stand as set: ring 3 is turned by that lead"
+        under.append([(crossing.item.text, crossing.through[0].text) for crossing in (knife.under(wheel, part.knife, cut.SIGN) for part in program)])
+    assert [first for first, _ in under] == [("qokar", "a")] * 4
+    assert [second for _, second in under] == [("oteeody", "t"), ("oteeody", "e"), ("oteeody", "e"), ("teodar", "d")]
+
+
+@pytest.mark.parametrize("layout", THREE_DISCS)
+def test_between_different_pairs_of_discs_the_place_of_a_marker_changes_no_chain(layout):
+    """
+    Two parts between different pairs of discs: moving either marker along its disc turns every standing by the
+    same amount, so the words written and the chains are the same as before. Between one pair they are not.
+    """
+    rule = cut.Rule(cut.SIGN, cut.AFTER)
+    rng = random.Random(1015)
+    of = knife.disc_of(layout)
+    blades = knife.knives(layout, knife.markers())
+    pair = lambda blade: frozenset((of[blade.ring], of[blade.marker.ring]))
+    apart = [(first, second) for first, second in itertools.product(blades[::5], blades[::7]) if pair(first) != pair(second)]
+    compared = 0
+    for first, second in rng.sample(apart, 12):
+        (_, kind_a), (_, kind_b) = rng.choice(list(knife.reach(first, rule))), rng.choice(list(knife.reach(second, rule)))
+        heads, tails = [letters for letters, kind in knife.reach(first, rule) if kind == kind_a], [letters for letters, kind in knife.reach(second, rule) if kind == kind_b]
+        row = [rng.choice(heads) + rng.choice(tails) for _ in range(40)]
+        program = (knife.Part(first, kind_a), knife.Part(second, kind_b))
+        elsewhere = tuple(knife.Part(knife.Knife(replace(part.knife.marker, angle=rng.uniform(0, 360)), part.knife.ring), part.kind) for part in program)
+        real = knife.chains([knife.stands(layout, program, word, rule) for word in row])
+        assert real == knife.chains([knife.stands(layout, elsewhere, word, rule) for word in row])
+        compared += max(real) > 1
+    assert compared > 3
