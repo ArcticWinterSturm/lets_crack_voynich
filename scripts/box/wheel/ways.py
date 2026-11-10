@@ -96,19 +96,20 @@ class Wired:
         return "  +  ".join(said)
 
 
-def left(rows: list[list[Way]], turning: tuple[int, ...] = knife.TURNING) -> tuple[list[list[Stand | None]], list[bool]]:
+def left(rows: list[list[Way]], turning: tuple[int, ...] = knife.TURNING, anew: frozenset[int] = frozenset()) -> tuple[list[list[Stand | None]], list[bool]]:
     """
     For every way of every word of a row what is left of its standings (None when the way is struck): those the
     wheel can have come to from the words before and can go on from to the words after, with at most one of the
     `turning` discs turned between two neighbours. Also, per word, whether the row breaks in front of it: the word
     before has no way, or no way of this word can be come to; behind a break the row starts anew and the words on
-    its two sides do not bind one another.
+    its two sides do not bind one another. `anew`: the words in front of which the wheel is set anew whatever
+    stood before (a sign of the text taken as an order, not as a piece of the wheel); the row breaks there too.
     """
     stands = [tuple(way.stand for way in ways) for ways in rows]
     forward: list[Held] = []
     breaks = []
     for index, found in enumerate(stands):
-        came = knife.turned(forward[index - 1], found) if index and any(forward[index - 1].values()) else {}
+        came = knife.turned(forward[index - 1], found) if index and index not in anew and any(forward[index - 1].values()) else {}
         breaks.append(not any(came.values()))
         forward.append(came if any(came.values()) else knife.held(found, turning))
     backward: list[Held] = [{} for _ in stands]

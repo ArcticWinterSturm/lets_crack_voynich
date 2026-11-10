@@ -58,7 +58,22 @@ f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeod
 - Počty závisí na pravidle pro znak pod značkou (tady vynechat), na nejvyšším počtu kusů a na tom, že kratší složení nemá přednost.
 - Žádná nula: není to tvrzení, že kolo píše víc než jiné kolo.
 
+## Lavice jako pokyn (doplněno večer)
+
+RemoteFox 10. 11. 2026: „o lavici mame nekolik teorii; mozna je to oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni prstencu nekam jinam“. Lavice s vysokým znakem na kole není; čtení ji teď bere jako pokyn: slovo se píše z úseku před lavicí a z úseku za ní, každý při své poloze, a kolo se u lavice nastavuje znovu (`[cth]` ve výpisu). `--no-benches` čte postaru.
+
+Čtyři stránky (f66r, f58r, f49v, f85r1), 53 lavic (`cth` 18, `ckh` 13, `cph` 10, `cfh` 3), zapojení 1,2,2,0:
+
+- **Před lavicí** stojí `ch` 16×, `sh` 7×, `qo` 6×, konec předchozího slova nebo začátek řádku 11×, jinak delší kmeny (`sheo`, `cho`, …).
+- `ch` před lavicí má jediný způsob: kus před značkou z prstence 3, značka na `e` hned za `ch` (položka `chety`, kde za tím `e` následuje `t`; stejná písmena dává i `chedaiin`). `qo` má jediný způsob: `qokar` prstence 1, značka na `k`.
+- **Za lavicí** stojí `y` 18×, pak `dy`, `ey`, `edy`. To jsou konce se spoustou způsobů, takže poloha za lavicí skoro nikdy není určená.
+- Dvě slova s lavicí jsou přesně položky kola, když se lavice přečte jako `e` + vysoký znak: `ch cth y` = `chety` (3×), `sh ckh y` = `sheky` (1×). `sh cth y` (3×) tak nevyjde.
+
+Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před lavicí i za ní, a ta za ní určená není. Co je vidět: lavice přichází po kmeni, který jde na kole jen z jednoho místa, a to místo má vysoký znak pod značkou nebo hned za ní.
+
 ## Soubory
+
+- `benches_four_pages_run.txt`: každá lavice čtyř stránek s tím, co zbylo před ní a za ní.
 
 - `wirings_f66r_run.txt`, `wirings_f66r_most2_run.txt`: šestnáct zapojení, tři a dva kusy.
 - `read_f66r_wiring_1220_run.txt`: celá stránka řádek po řádku.

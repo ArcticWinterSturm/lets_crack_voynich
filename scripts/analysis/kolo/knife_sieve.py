@@ -408,6 +408,7 @@ Carried = tuple[Program, int]
 NOTHING = Row(0, 0, 0, 0)
 ROW = 2
 ROW_SIGNS = 17
+BENCHES = ("ckh", "cth", "cph", "cfh")
 
 
 @dataclass
@@ -415,6 +416,7 @@ class Text:
     """
     The words of some pages by line: the words as written, the name of every line and its words, and per word its
     type: the spellings of the word in the signs of the wheel (empty when a sign of it stands nowhere on the wheel).
+    With benches=True a bench with a gallows (BENCHES), which the wheel does not have, is kept in the spellings.
     """
 
     words: list[str]
@@ -424,9 +426,9 @@ class Text:
     type_of: list[int]
 
     @classmethod
-    def of(cls, pages: list[str]) -> Text:
+    def of(cls, pages: list[str], benches: bool = False) -> Text:
         lay = segments.layout(pages, segments.Spec("line"))
-        on_wheel = {atom.text for ring in cut.ROUND_RINGS for atoms in cut.ring_atoms(ring, cut.SIGN) for atom in atoms}
+        on_wheel = {atom.text for ring in cut.ROUND_RINGS for atoms in cut.ring_atoms(ring, cut.SIGN) for atom in atoms} | (set(BENCHES) if benches else set())
         types: dict[tuple[knife.Letters, ...], int] = {}
         type_of = []
         lines: list[list[int]] = [[] for _ in lay.lines]

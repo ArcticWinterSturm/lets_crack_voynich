@@ -1,0 +1,145 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; 134 lines
+wiring 1,2,2,0: 1175 members of the rows, 257 no way writes; ways 17779 -> 10035; with one way 92 -> 187; breaks inside lines 454; benches 53
+
+f66r.52  [cth]  chady 1>1   |   cthdy:dy 46>6
+      before chady          ch = before r3 chedaiin[e]  +  a = before r4 as[s]  +  dy = after r1 dshdy[sh]
+f66r.52  [ckh]  chckhy:ch 1>1   |   chckhy:y 9>9
+      before chckhy:ch      ch = before r3 chety[e]
+
+f66r.53  [cph]  chcpheor:ch 1>1   |   chcpheor:eor 15>15
+      before chcpheor:ch    ch = before r3 chety[e]
+
+f66r.55  [cth]  chctho:ch 1>1   |   chctho:o 9>9
+      before chctho:ch      ch = before r3 chety[e]
+
+f66r.57  [cph]  tocpheey:to 26>26   |   tocpheey:eey 17>4
+
+f66r.59  [cth]  shcthy:sh 5>5   |   shcthy:y 9>9
+f66r.59  [ckh]  chckhey:ch 1>1   |   chckhey:ey 14>14
+      before chckhey:ch     ch = before r3 chety[e]
+
+f66r.66  [ckh]  shckheody:sh 5>5   |   shckheody:eody 14>7
+
+f66r.67  [cfh]  psheody 1>1   |   cfhol:ol 52>24
+      before psheody        p = before r1 pchchy[ch]  +  she = before r3 shes[s]  +  ody = after r4 oteeody[e]
+
+f66r.71  [cth]  chcthedy:ch 1>1   |   chcthedy:edy 9>9
+      before chcthedy:ch    ch = before r3 chety[e]
+
+f66r.72  [cth]  sheocthy:sheo 22>18   |   sheocthy:y 9>9
+
+f66r.73  [ckh]  chckhedy:ch 1>1   |   chckhedy:edy 9>9
+      before chckhedy:ch    ch = before r3 chety[e]
+
+f66r.75  [cth]  shecthy:she 11>11   |   shecthy:y 9>9
+
+f66r.76  [cth]  qocthedy:qo 7>3   |   qocthedy:edy 9>9
+      before qocthedy:qo    qo = before r1 qokar[k]
+      before qocthedy:qo    q = before r1 qokar[o]  +  o = whole r2 o[o]
+      before qocthedy:qo    q = before r1 qokar[o]  +  o = whole r4 o[o]
+f66r.76  [cth]  shcthy:sh 5>5   |   shcthy:y 9>9
+
+f66r.79  [cph]  ~qotchedy   |   cphedy:edy 9>9
+
+f66r.80  [cth]  shcthy:sh 5>5   |   shcthy:y 9>9
+
+f66r.81  [ckh]  shckhar:sh 5>5   |   shckhar:ar 24>24
+
+f58r.2  [ckh]  or 43>16   |   ckhy:y 9>9
+
+f58r.11  [cph]  qocphody:qo 7>7   |   qocphody:ody 88>88
+
+f58r.20  [ckh]  ysheockhy:ysheo 18>18   |   ysheockhy:y 9>9
+
+f58r.33  [cth]  schocthey:scho 6>6   |   schocthey:ey 14>3
+      behind schocthey:ey   ey = after r1 okeey[e]
+      behind schocthey:ey   ey = after r3 ofchey[ch]
+      behind schocthey:ey   e = whole r2 e[e]  +  y = after r3 chety[t]
+
+f58r.35  [ckh]  sharal 1>1   |   ckhol:ol 52>51
+      before sharal         sh = whole r1 sh[sh]  +  ar = after r4 teodar[d]  +  al = after r3 deeodal[d]
+f58r.35  [cth]  sheoctham:sheo 22>22   |   sheoctham:am 11>11
+
+f58r.36  [ckh]  chockhy:cho 6>2   |   chockhy:y 9>9
+      before chockhy:cho    ch = before r3 chedaiin[e]  +  o = before r1 otey[t]
+      before chockhy:cho    ch = before r3 chety[e]  +  o = whole r2 o[o]
+f58r.36  [cth]  chcthy:ch 1>1   |   chcthy:y 9>9
+      before chcthy:ch      ch = before r3 chety[e]
+
+f58r.37  [cfh]  olchocfhy:olcho 3>3   |   olchocfhy:y 9>9
+      before olchocfhy:olcho ol = after r1 ofol[f]  +  ch = before r3 chedaiin[e]  +  o = before r1 ofol[f]
+      before olchocfhy:olcho ol = after r1 ofol[f]  +  ch = before r3 chety[e]  +  o = whole r2 o[o]
+      before olchocfhy:olcho ol = after r1 ofol[f]  +  ch = before r3 chety[e]  +  o = before r4 otodal[t]
+f58r.37  [cph]  olchocfhy:y 9>9   |   cphol:ol 52>52
+
+f58r.39  [ckh]  qockhy:qo 7>3   |   qockhy:y 9>9
+      before qockhy:qo      qo = before r1 qokar[k]
+      before qockhy:qo      q = before r1 qokar[o]  +  o = whole r2 o[o]
+      before qockhy:qo      q = before r1 qokar[o]  +  o = whole r4 o[o]
+
+f49v.2  [cph]  shol 35>35   |   ~cphokchol:okchol
+f49v.2  [cfh]  chcfhey:ch 1>1   |   chcfhey:ey 14>14
+      before chcfhey:ch     ch = before r3 chety[e]
+
+f49v.4  [ckh]  sho 30>30   |   ckhy:y 9>9
+
+f49v.6  [cth]  chcthy:ch 1>1   |   chcthy:y 9>9
+      before chcthy:ch      ch = before r3 chety[e]
+f49v.6  [cth]  chcthy:y 9>9   |   cthy:y 9>9
+
+f49v.20  [ckh]  shckhy:sh 5>5   |   shckhy:y 9>9
+
+f49v.22  [cth]  ~dchol   |   cthol:ol 52>51
+
+f49v.24  [ckh]  ochokeey 1>1   |   ckhey:ey 14>14
+      before ochokeey       o = before r1 okeey[k]  +  ch = before r3 chedaiin[e]  +  okeey = whole r1 okeey[k]
+
+f49v.36  [cth]  chochcthey:choch 6>6   |   chochcthey:ey 14>14
+
+f49v.46  [cth]  chctho:ch 1>1   |   chctho:o 9>9
+      before chctho:ch      ch = before r3 chedaiin[e]
+
+f85r1.2  [cth]  qocthdy:qo 7>2   |   qocthdy:dy 46>40
+      before qocthdy:qo     qo = before r1 qokar[k]
+      before qocthdy:qo     q = before r1 qokar[o]  +  o = whole r3 o[o]
+f85r1.2  [ckh]  chckhdy:ch 1>1   |   chckhdy:dy 46>38
+      before chckhdy:ch     ch = before r3 chety[e]
+
+f85r1.8  [ckh]  chckhdy:ch 1>1   |   chckhdy:dy 46>46
+      before chckhdy:ch     ch = before r3 chety[e]
+
+f85r1.13  [cth]  qocthy:qo 21>3   |   qocthy:y 22>22
+      before qocthy:qo      qo = before r1 qokar[k]
+      before qocthy:qo      qo = before r1 qokar[k]
+      before qocthy:qo      qo = before r1 qokar[k]
+
+f85r1.17  [cph]  shor 19>19   |   cphedy:edy 9>9
+f85r1.17  [cph]  shcphey:sh 5>5   |   shcphey:ey 14>4
+
+f85r1.18  [cth]  chcthchy:ch 2>2   |   chcthchy:chy 15>15
+      before chcthchy:ch    ch = before r3 chety[e]
+      before chcthchy:ch    ch = before r3 chety[e]
+f85r1.18  [cph]  checphey:che 3>3   |   checphey:ey 14>7
+      before checphey:che   che = before r3 chety[t]
+      before checphey:che   ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      before checphey:che   ch = before r3 chety[e]  +  e = whole r4 e[e]
+
+f85r1.20  [cph]  qocphdy:qo 7>1   |   qocphdy:dy 46>46
+      before qocphdy:qo     qo = before r1 qokar[k]
+
+f85r1.21  [cth]  cheocthey:cheo 8>6   |   cheocthey:ey 14>3
+      behind cheocthey:ey   ey = after r1 okeey[e]
+      behind cheocthey:ey   ey = after r3 ofchey[ch]
+      behind cheocthey:ey   e = whole r2 e[e]  +  y = whole r3 y[y]
+
+f85r1.25  [cth]  chcthdy:ch 1>1   |   chcthdy:dy 46>26
+      before chcthdy:ch     ch = before r3 chety[e]
+
+f85r1.26  [cph]  chcphdy:ch 1>1   |   chcphdy:dy 46>46
+      before chcphdy:ch     ch = before r3 chety[e]
+
+f85r1.28  [cph]  dal 49>49   |   cphedy:edy 9>9
+
+f85r1.30  [cth]  chcthy:ch 1>1   |   chcthy:y 9>9
+      before chcthy:ch      ch = before r3 chety[e]

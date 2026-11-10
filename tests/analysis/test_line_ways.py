@@ -1,0 +1,59 @@
+"""
+analysis.kolo.line_ways: a line of f66r as a row of ways. A bench with a gallows is an order, not a piece: the word is
+its stretches in front of the bench and behind it, and the wheel is set anew at the bench.
+"""
+
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+
+from box.wheel import cut
+from box.wheel import ways
+from analysis.kolo import line_ways
+from analysis.kolo.knife_sieve import Text
+
+TURNING = (1, 2)
+
+
+@pytest.fixture(scope="module")
+def wired() -> ways.Wired:
+    return ways.Wired(line_ways.LAYOUT, (1, 2, 2, 0), cut.Rule(cut.SIGN, cut.SKIP))
+
+
+def test_a_word_with_a_bench_is_its_stretches_and_the_wheel_is_set_anew_there(wired):
+    line = line_ways.read(wired, Text.of(["f66r"], benches=True), "f66r.52", 3, TURNING)
+
+    assert line.words[-2:] == ["chckhy:ch", "chckhy:y"] and line.benches[-2:] == ["", "ckh"]
+    assert "cthdy:dy" in line.words and line.benches[line.words.index("cthdy:dy")] == "cth", "a bench at the start of a word: nothing in front of it"
+    assert line.breaks[-1] and all(line.rows[index] for index in (-2, -1))
+    shown = line_ways.describe_line(wired, line, 3)
+    assert "[ckh] chckhy:y" in shown and "chckhy:ch  ch = before r3 chety[e]" in shown
+    assert "f66r.52  [ckh]  chckhy:ch 1>1   |   chckhy:y" in line_ways.describe_benches(wired, line, 3)
+
+
+def test_without_benches_a_word_with_one_has_no_way(wired):
+    line = line_ways.read(wired, Text.of(["f66r"]), "f66r.52", 3, TURNING)
+
+    assert "chckhy" in line.words and line.rows[line.words.index("chckhy")] == [] and not any(line.benches)
+
+
+def test_line_5_reads_the_same_with_benches_as_orders(wired):
+    line = line_ways.read(wired, Text.of(["f66r"], benches=True), "f66r.54", 3, TURNING)
+
+    assert [sum(stand is not None for stand in kept) for kept in line.kept[:6]] == [1, 1, 1, 7, 1, 1]
+    assert line_ways.stretched(("ch", "ckh", "y")) == [("ch",), ("y",)] and line_ways.stretched(("cth", "d", "y")) == [(), ("d", "y")]
+    with pytest.raises(ValueError, match="no line"):
+        line_ways.read(wired, Text.of(["f66r"]), "f66r.999", 3, TURNING)
+
+
+def test_set_anew_breaks_the_row_and_unbinds_the_neighbours(wired):
+    rows = [wired.ways(tuple(word)) for word in ("qokeody", "qokar", "qokeeody")]
+    bound, breaks = ways.left(rows)
+    free, broken = ways.left(rows, anew=frozenset({1}))
+
+    assert breaks == [True, False, False] and broken == [True, True, False]
+    assert sum(stand is not None for stand in bound[1]) < sum(stand is not None for stand in free[1]) + 1
+    assert all(stand is not None for stand in free[0])
