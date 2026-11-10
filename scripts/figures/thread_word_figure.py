@@ -22,7 +22,7 @@ Input   a setting (Setting, the TOML body of a ```kolo``` block, keys in Czech a
           barvy_kusu   optional, a colour per piece ("letters = r<ring> <item> <cut>" = colour), over its word's;
           lokus        optional, where the word stands (only written into the title);
           popisek      optional, the caption under the picture on the page.
-        Nothing about the thread is typed in: the solver (thread.advance) finds the fewest positions of the thread
+        Nothing about the thread is typed in: the solver (readers.advance) finds the fewest positions of the thread
         that spell the word at the turns, with the pieces under each and the arc of the thread that holds them.
 Picture left the wheel from above: the four rings, the centre and dairal as the arcs of their glyphs at the turns of
         their discs (the scale of radii as on the scan), the zero line (beak) of every turned disc and its drawn
@@ -67,6 +67,7 @@ from matplotlib.patches import FancyArrowPatch
 from matplotlib.patches import ConnectionPatch
 
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 from box.sources import wheel as data
 from box.wheel.disc import disc_rings
@@ -256,7 +257,7 @@ class Solution:
 
 def solve(setting: Setting) -> Solution:
     """
-    The fewest positions of the thread that spell the words in order at the setting's turns (thread.advance; the
+    The fewest positions of the thread that spell the words in order at the setting's turns (readers.advance; the
     thread may stay across a word boundary), restricted to the setting's pieces when it names them; the first
     solution is drawn, the others are listed. Turns "auto" are computed first (turns_for).
     """
@@ -268,9 +269,9 @@ def solve(setting: Setting) -> Solution:
         return (envelope.render(variant.letters[start:end]), spot.label()) in wanted
 
     variants = [envelope.decompose_spellings((word,), rings=thread.RINGS) for word in setting.words]
-    states = thread.start_states()
+    states = readers.start_states()
     for k, word in enumerate(setting.words):
-        states = thread.advance(states, variants[k], setting.grouping, setting.turns, thread.VARIANTS[setting.cuts], word=k, keep_path=True, only=only if wanted else None, same=setting.same)
+        states = readers.advance(states, variants[k], setting.grouping, setting.turns, thread.VARIANTS[setting.cuts], word=k, keep_path=True, only=only if wanted else None, same=setting.same)
         if not states.states:
             raise ValueError(f"{word} ({setting.text}) cannot be spelled at {setting.grouping} {list(setting.turns)} with cuts {setting.cuts} and pieces {setting.pieces or 'any'}")
 
@@ -312,7 +313,7 @@ def solution_of(setting: Setting, variants: list[tuple[envelope.Variant, ...]], 
         position = sum(new for _, new in path[: len(pieces) + 1]) - 1
         pieces.append(Piece(word, envelope.render(letters[start:end]), spot, position))
 
-    threads = tuple(position["theta"] for position in thread.positions(path, setting.grouping, setting.turns))
+    threads = tuple(position["theta"] for position in readers.positions(path, setting.grouping, setting.turns))
     return Solution(setting, tuple(spelled[k] for k in sorted(spelled)), tuple(pieces), threads)
 
 

@@ -52,6 +52,7 @@ from box import report
 from box import sources
 from box.wheel import moves
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 from analysis.kolo import four_discs as fd
 
@@ -121,13 +122,13 @@ class Reader:
         self.cut_cache: dict[tuple[str, str], frozenset[tuple[str, ...]]] = {}
 
     def found(self, variants: tuple[envelope.Variant, ...], side: str, ties: str) -> list[thread.Composition]:
-        return thread.greedy(variants, side, grouping=self.grouping, ties=ties)
+        return readers.greedy(variants, side, grouping=self.grouping, ties=ties)
 
     def of_text(self, text: str, side: str, ties: str) -> list[thread.Composition]:
         key = (text, side, ties)
         if key not in self.cache:
-            if ties == thread.ROW_SINGLES:
-                self.cache[key] = [c for c in self.of_text(text, side, thread.LAZY) if thread.singles_from_row(c)]
+            if ties == readers.ROW_SINGLES:
+                self.cache[key] = [c for c in self.of_text(text, side, readers.LAZY) if readers.singles_from_row(c)]
             else:
                 self.cache[key] = self.found(envelope.decompose_spellings((text,), rings=thread.RINGS), side, ties)
         return self.cache[key]
@@ -142,8 +143,8 @@ class Reader:
     def of_word(self, word: sources.Word, side: str, ties: str) -> list[thread.Composition]:
         key = (f"@{word.locus}:{word.written}", side, ties)
         if key not in self.cache:
-            if ties == thread.ROW_SINGLES:
-                self.cache[key] = [c for c in self.of_word(word, side, thread.LAZY) if thread.singles_from_row(c)]
+            if ties == readers.ROW_SINGLES:
+                self.cache[key] = [c for c in self.of_word(word, side, readers.LAZY) if readers.singles_from_row(c)]
             else:
                 self.cache[key] = self.found(envelope.decompose(word).variants, side, ties)
         return self.cache[key]
@@ -164,9 +165,9 @@ def line_holds(compositions: list[list[thread.Composition]], pointer: moves.Poin
 
 def measures_of(pointer: moves.Pointer, grouping: str) -> dict[str, tuple[str, ...]]:
     """Measure -> its rules of ties (fixed before the run): under 12|3|4 the strict measure under lazy only (Fable 19:55)."""
-    out = {STRICT: (thread.LAZY,) if grouping == PRIMARY else thread.TIE_RULES}
+    out = {STRICT: (readers.LAZY,) if grouping == PRIMARY else readers.TIE_RULES}
     if pointer.beak is not None:
-        out[MOVING] = thread.TIE_RULES
+        out[MOVING] = readers.TIE_RULES
     return out
 
 
@@ -231,7 +232,7 @@ def write_plant(pointer: moves.Pointer, grouping: str, ties: str, mode: str, lin
     def accept(text: str, chosen: tuple) -> bool:
         plant.tries += 1
         ok = reader.splits(text, ties) == {tuple(envelope.render(spot.letters) for spot in chosen)}
-        if ties == thread.ROW_SINGLES:
+        if ties == readers.ROW_SINGLES:
             ok = ok and all((len(s.letters) == 1) == (s.ring == 2) for s in chosen)
         plant.accepted += ok
         if ok:
@@ -255,7 +256,7 @@ def write_plant(pointer: moves.Pointer, grouping: str, ties: str, mode: str, lin
 
 def tests_of(plant: Plant, pointer: moves.Pointer, grouping: str, ties: str, measure: str, targets: dict, concerned: list[int], draws: int, rng: np.random.Generator, reader: Reader) -> dict[str, dict]:
     out = {}
-    for side in thread.GREEDY_SIDES:
+    for side in readers.GREEDY_SIDES:
         table = {line: line_holds([reader.of_text(w, side, ties) for w in plant.lines[line]], pointer, grouping, measure) for line in concerned}
         out[side] = fd.column_test(table, targets, draws, rng)
     return out
@@ -285,7 +286,7 @@ def plant(args: argparse.Namespace) -> None:
         concerned = [line for line, own in targets.items() if own]
         chosen = measures_of(pointer, grouping)
         modes = (P_HOLD, P_FREE, P_HOLD_THREAD, P_FREE_THREAD) if pointer.beak is not None else (P_HOLD, P_FREE)
-        for t, ties in enumerate(thread.TIE_RULES):
+        for t, ties in enumerate(readers.TIE_RULES):
             here = [m for m, rules in chosen.items() if ties in rules]
             if not here:
                 continue
@@ -305,7 +306,7 @@ def plant(args: argparse.Namespace) -> None:
                     if mode == P_FREE and measure == MOVING or mode == P_FREE_THREAD and measure == STRICT:
                         continue
                     results[mode, measure] = tests_of(planted, pointer, grouping, ties, measure, targets, concerned, args.draws, rng, reader)
-                    for side in thread.GREEDY_SIDES:
+                    for side in readers.GREEDY_SIDES:
                         print(fd.test_row(pointer, ties, side, results[mode, measure][side], f"  [{mode}; {measure}]"))
                 if MOVING in here and mode != P_FREE:
                     found = common_angle([[reader.of_text(w, thread.LEFT, ties) for w in planted.lines[line]] for line in concerned], pointer, grouping, ANGLE_DRAWS, rng)
@@ -368,7 +369,7 @@ def power(args: argparse.Namespace) -> None:
             rng = np.random.default_rng(POWER_SEED + seed)
             planted = write_plant(pointer, grouping, ties, mode, lines, targets, concerned, rng, reader)
             r = tests_of(planted, pointer, grouping, ties, measure, targets, concerned, args.draws, rng, reader)
-            for side in thread.GREEDY_SIDES:
+            for side in readers.GREEDY_SIDES:
                 print(fd.test_row(pointer, ties, side, r[side], f"  [seed {POWER_SEED + seed}]"))
             found.append((r[thread.LEFT]["p"], passes(r)))
             print(f"   [seed {POWER_SEED + seed}] {planted.said()}; {'passes' if passes(r) else 'fails'}; {time.time() - started:.0f} s", flush=True)
@@ -396,9 +397,9 @@ def crack_reason(word: sources.Word, grouping: str, ties: str, reader: Reader) -
     off = envelope.off_wheel(variants)
     if off:
         return f"a sign off the wheel: {' '.join(off)}"
-    if not reader.of_word(word, thread.LEFT, thread.LAZY):
+    if not reader.of_word(word, thread.LEFT, readers.LAZY):
         return f"no composition from one position under {grouping}"
-    return "A3: no tie takes its single letters from the row" if ties == thread.ROW_SINGLES else "?"
+    return "A3: no tie takes its single letters from the row" if ties == readers.ROW_SINGLES else "?"
 
 
 def manuscript(args: argparse.Namespace) -> None:
@@ -416,7 +417,7 @@ def manuscript(args: argparse.Namespace) -> None:
     print(f"# {PREDICTION}")
     print("# fixed before the run (as (a)): targets are cells; c = e (line 21), @169; = 169v (9), @172; = 172 (22), @195; = 172 (25); sh (4, 13), air (11) not on the row; lines 28, 30 no sign; two signs (18, 24, 26, 29): the first by order")
     print(f"# verdicts: positive only at p < 0.01 from the left with the mirror the same way and whole <= 0.7 here; a negative is 'no' / 'weak' / 'without power' by the power of the plant (>= 0.8 / 0.5-0.8 / < 0.5); combinations whose gate passed, with their power: {', '.join(f'{k}={v:.1f}' for k, v in given.items()) or 'none given'}")
-    for ties in thread.TIE_RULES:
+    for ties in readers.TIE_RULES:
         cracks = [f"{k + 1}:{w.written} ({crack_reason(w, grouping, ties, reader)})" for k, line in enumerate(lines) for w in line if not reader.of_word(w, thread.LEFT, ties)]
         print(f"# cracks from the left under {grouping}, ties {ties} ({len(cracks)}): {', '.join(cracks)}")
     tables, angles = {}, []
@@ -424,7 +425,7 @@ def manuscript(args: argparse.Namespace) -> None:
     for pointer in pointers:
         for measure, rules in measures_of(pointer, grouping).items():
             for ties in rules:
-                for side in thread.GREEDY_SIDES:
+                for side in readers.GREEDY_SIDES:
                     tables[pointer.name, ties, measure, side] = {k + 1: line_holds([reader.of_word(w, side, ties) for w in line], pointer, grouping, measure) for k, line in enumerate(lines)}
                 if measure == MOVING:
                     angles.append((pointer, ties, common_angle([[reader.of_word(w, thread.LEFT, ties) for w in line] for line in lines], pointer, grouping, ANGLE_DRAWS, rng)))
@@ -441,8 +442,8 @@ def manuscript(args: argparse.Namespace) -> None:
         for measure, rules in measures_of(pointer, grouping).items():
             for ties in rules:
                 combo = f"{k}:{ties}:{measure}"
-                r = {side: fd.column_test(tables[pointer.name, ties, measure, side], targets, args.draws, rng) for side in thread.GREEDY_SIDES}
-                for side in thread.GREEDY_SIDES:
+                r = {side: fd.column_test(tables[pointer.name, ties, measure, side], targets, args.draws, rng) for side in readers.GREEDY_SIDES}
+                for side in readers.GREEDY_SIDES:
                     print(fd.test_row(pointer, ties, side, r[side], f"  [{measure}]") + (f"  {combo}: {verdict_of(r, given.get(combo))}" if side == thread.LEFT else ""))
     print("\n## line by line (greedy from the left): where the column aims, how many words the setting holds and what breaks it, the longest target beside it")
     for number, line in enumerate(lines, 1):

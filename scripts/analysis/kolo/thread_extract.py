@@ -58,6 +58,7 @@ from box import sources
 from box.sources import f66r
 from box.sources import wheel as data
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 
 GROUPING = "12|34"
@@ -182,7 +183,7 @@ def solve(line: Line, cuts: frozenset[str]) -> tuple[list[tuple[float, int, int]
     longest run of best degrees)."""
     rows = []
     for delta in TURNS:
-        walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts)
+        walk = readers.line_walk(line.variants, GROUPING, (delta,), cuts)
         rows.append((delta, walk.positions, len(walk.skipped)))
     least = min((skipped, positions) for _, positions, skipped in rows)
     best = [delta for delta, positions, skipped in rows if (skipped, positions) == least]
@@ -204,9 +205,9 @@ def runs_of(degrees: list[float]) -> list[tuple[float, float]]:
 
 def holds_everywhere(line: Line, delta: float, cuts: frozenset[str]) -> list[dict]:
     """For every word, at delta: the splits, the (ring, cut) of each piece and the sharing with the word before that
-    occur in some simplest solution of the line (thread.optimum_with)."""
+    occur in some simplest solution of the line (readers.optimum_with)."""
     turns = (delta,)
-    states = thread.forward(line.variants, GROUPING, turns, cuts)
+    states = readers.forward(line.variants, GROUPING, turns, cuts)
     best = states[-1].count
     out = []
     for at, variants in enumerate(line.variants):
@@ -218,33 +219,33 @@ def holds_everywhere(line: Line, delta: float, cuts: frozenset[str]) -> list[dic
         for variant in variants:
             for bounds in variant.walk(0, (0,)):
                 spans = frozenset(zip(bounds, bounds[1:]))
-                got = thread.advance(thread.start_states(), (variant,), GROUPING, turns, cuts, only=lambda v, s, e, spot, spans=spans: (s, e) in spans)
+                got = readers.advance(readers.start_states(), (variant,), GROUPING, turns, cuts, only=lambda v, s, e, spot, spans=spans: (s, e) in spans)
                 if got.states:
                     alone[(variant.number, bounds)] = (variant, got.count)
         least = min(count for _, count in alone.values()) if alone else 0
         for (number, bounds), (variant, count) in alone.items():
             if count <= least + 2:
                 spans = set(zip(bounds, bounds[1:]))
-                got = thread.optimum_with(line.variants, states, at, GROUPING, turns, cuts, only=lambda v, s, e, spot, n=variant.number, spans=spans: v.number == n and (s, e) in spans)
+                got = readers.optimum_with(line.variants, states, at, GROUPING, turns, cuts, only=lambda v, s, e, spot, n=variant.number, spans=spans: v.number == n and (s, e) in spans)
                 if got == best:
                     splits[(variant.number, bounds)] = variant
         pieces = collections.defaultdict(set)
         for (number, bounds), variant in splits.items():
             for k, (s, e) in enumerate(zip(bounds, bounds[1:])):
                 for ring, cut in {(spot.ring, spot.cut) for spot in thread.spots(variant.letters[s:e], cuts)}:
-                    got = thread.optimum_with(line.variants, states, at, GROUPING, turns, cuts, only=lambda v, s2, e2, sp, n=number, sb=(s, e), keep=(ring, cut), spans=set(zip(bounds, bounds[1:])): v.number == n and (s2, e2) in spans and ((s2, e2) != sb or (sp.ring, sp.cut) == keep))
+                    got = readers.optimum_with(line.variants, states, at, GROUPING, turns, cuts, only=lambda v, s2, e2, sp, n=number, sb=(s, e), keep=(ring, cut), spans=set(zip(bounds, bounds[1:])): v.number == n and (s2, e2) in spans and ((s2, e2) != sb or (sp.ring, sp.cut) == keep))
                     if got == best:
                         pieces[(number, bounds, k)].add((ring, cut))
         share = {}
         if at > 0:
             for stay in (True, False):
-                share[stay] = thread.optimum_with(line.variants, states, at, GROUPING, turns, cuts, stay=stay) == best
+                share[stay] = readers.optimum_with(line.variants, states, at, GROUPING, turns, cuts, stay=stay) == best
         out.append({"splits": splits, "pieces": pieces, "share": share})
     return out
 
 
 def advance_ok(state, variants, turns, cuts, at) -> bool:
-    return bool(thread.advance(state, variants, GROUPING, turns, cuts, at).states)
+    return bool(readers.advance(state, variants, GROUPING, turns, cuts, at).states)
 
 
 def ring_name(ring: int) -> str:
@@ -257,12 +258,12 @@ def show_line(line: Line, cuts: frozenset[str], name: str, rows, best: list[floa
     delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180) if at is None else at
     positions = next(p for d, p, _ in rows if d == delta)
     skipped = next(s for d, _, s in rows if d == delta)
-    walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
+    walk = readers.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
     print(f"\n== line {line.number} ({line.locus}, paragraph {line.paragraph + 1}), {name}: {' '.join(line.written)}")
     print(f"   fewest positions {positions} for {len(line.written) - skipped} words ({positions / max(1, len(line.written) - skipped):.2f} a word) at delta {', '.join(f'{a:+.0f}..{b:+.0f}' for a, b in runs[:8])}{' ...' if len(runs) > 8 else ''}; shown at {delta:+.0f} (beak on {thread.beak(delta)})")
     one = [w for w, (_, _, arcs) in zip(line.written, sets) if thread.holds_at(arcs, delta)]
     print(f"   from one thread at {delta:+.0f}: {len(one)} ({' '.join(one) or '-'})")
-    found = thread.positions(walk.path, GROUPING, (delta,))
+    found = readers.positions(walk.path, GROUPING, (delta,))
     by_word = collections.defaultdict(list)
     for k, position in enumerate(found):
         for word, variant, start, end, spot in position["pieces"]:
@@ -526,8 +527,8 @@ def column_check(lines: list[Line], result: dict) -> None:
         runs = runs_of(best)
         longest = max(runs, key=lambda r: r[1] - r[0])
         delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180)
-        walk = thread.line_walk(line.variants, GROUPING, (delta,), thread.PROTOTYPE_CUTS, keep_path=True)
-        first = thread.positions(walk.path, GROUPING, (delta,))
+        walk = readers.line_walk(line.variants, GROUPING, (delta,), thread.PROTOTYPE_CUTS, keep_path=True)
+        first = readers.positions(walk.path, GROUPING, (delta,))
         print(f"   line {line.number:2d}: column {signs[line.number]!r}; beak at {delta:+.0f} on {thread.beak(delta)}; first thread on {'/'.join(first[0]['row']) if first else '-'}")
 
 
@@ -626,8 +627,8 @@ def best_delta(rows: list) -> float:
 
 def walked(line: Line, rows: list, cuts: frozenset[str]):
     delta = best_delta(rows)
-    walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
-    return delta, thread.positions(walk.path, GROUPING, (delta,))
+    walk = readers.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
+    return delta, readers.positions(walk.path, GROUPING, (delta,))
 
 
 def inner_wildcard(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:

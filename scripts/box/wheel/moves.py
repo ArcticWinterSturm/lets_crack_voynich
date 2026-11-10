@@ -1,4 +1,9 @@
 """
+NOT A FACT ABOUT THE WHEEL: solvers, readers and plants for hypotheses about how the discs move between the words of
+a line (fewest moves, a step that prescribes them, a setting that holds, the lazy reader). What a line crosses and
+cuts is box.wheel.cut, which pieces one thread spells is box.wheel.thread; a verdict reached with this module holds
+under its choices only (box.wheel.readers says the same of the greedy reader and the walks).
+
 Moves of the discs of the wheel of f57v between the words of a line, the thread standing and the discs turning
 (RemoteFox 8 Nov 2026: "no, tak holt budeme muset predpokladat ze se toci vsechny 4. nebo tri."; "resic to nemuze
 random stridat ze ... musis zformovat hypotezu i o podvrstve; ze treba pokud je tady v tomhle kruhu u zobacku neco,
@@ -45,7 +50,7 @@ Hold      (zadani_sloupec_zobacek 9 Nov 2026, point 2) a setting at the start of
           (pos_e - pos_b in X - tip_b, BEAK_ANCHORS), or the thread on the row alone (pos_row in X). hold(): how many
           words from the start of the line can be written while the bound discs stand and the others turn freely
           (their moves are not counted). Exact on intervals: the state is the interval of each bound disc so far
-          (None before a word uses it); every composition a word keeps (thread.greedy, ties included) narrows it,
+          (None before a word uses it); every composition a word keeps (readers.greedy, ties included) narrows it,
           after every word the beak's arc J_e - J_b must meet X - tip_b; a state whose intervals lie inside
           another's is dropped. A word with no composition (a crack) passes and binds nothing. Where it breaks: the
           word, the disc whose interval it misses (or the beak) and the least turn in places of the row; bind, the
@@ -1381,7 +1386,7 @@ class Reading:
 
 def readings(found: list[thread.Composition], grouping: str) -> list[Reading]:
     """
-    The ties of a word (thread.greedy) as the boxes they need under a grouping, one composition kept per box; a box
+    The ties of a word (readers.greedy) as the boxes they need under a grouping, one composition kept per box; a box
     inside another's is dropped (whatever it reads, the wider reads too, and the position it gives lies inside).
     """
     boxes: dict[Box, thread.Composition] = {}

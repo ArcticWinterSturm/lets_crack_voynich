@@ -47,6 +47,7 @@ from box import report
 from box import sources
 from box.sources import f66r
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 
 KINDS = ("P", "L", "C", "R")
@@ -151,7 +152,7 @@ class Types:
         for name in LINE_VARIANTS:
             cuts = thread.VARIANTS[name]
             one = thread.turn_arcs(pairs[name])
-            steps = (1 if thread.holds_at(one, delta) else thread.fewest_positions(variants, turns=(delta,), cuts=cuts) for delta in STEP_TURNS)
+            steps = (1 if thread.holds_at(one, delta) else readers.fewest_positions(variants, turns=(delta,), cuts=cuts) for delta in STEP_TURNS)
             record["steps12"][name] = "".join("-" if s is None else digit(s) for s in steps)
         rasters = {}
         for grouping in TWO_TURNS:

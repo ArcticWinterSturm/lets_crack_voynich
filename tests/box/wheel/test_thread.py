@@ -4,6 +4,7 @@ import pytest
 from box.sources import f66r
 from box.sources import wheel as data
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 
 PROTOTYPE_RINGS = (1, 3, 4)
@@ -90,7 +91,7 @@ def test_i290_four_words_from_one_thread(paper) -> None:
 
 def test_i290_line_walks_in_few_positions(paper) -> None:
     line = [envelope.decompose(w).variants for w in paper[4][:4]]
-    walk = thread.line_walk(line, turns=(-30.0,), cuts=thread.PROTOTYPE_CUTS)
+    walk = readers.line_walk(line, turns=(-30.0,), cuts=thread.PROTOTYPE_CUTS)
     assert walk.positions == 1 and walk.skipped == ()
 
 
@@ -101,7 +102,7 @@ def test_i290_line_walks_in_few_positions(paper) -> None:
 def test_agrees_with_the_prototype_at_minus_24(paper, line, clicks, one) -> None:
     words = paper[line]
     variants = [envelope.decompose(w, rings=PROTOTYPE_RINGS).variants for w in words]
-    cost, skipped, _ = thread.movement_walk(variants, -24.0, rings=PROTOTYPE_RINGS)
+    cost, skipped, _ = readers.movement_walk(variants, -24.0, rings=PROTOTYPE_RINGS)
     assert round(cost / thread.CLICK, 1) == clicks and skipped == ()
 
     found = []
@@ -225,24 +226,24 @@ def signature(composition: thread.Composition) -> tuple:
     return (composition.variant, composition.bounds, tuple(spot.key for spot in composition.spots))
 
 
-@pytest.mark.parametrize("side", thread.GREEDY_SIDES)
+@pytest.mark.parametrize("side", readers.GREEDY_SIDES)
 @pytest.mark.parametrize("word", ["qokeeody", "kodary", "okedy", "sheky"])
 def test_greedy_keeps_exactly_the_compositions_of_the_greatest_key(paper, word, side) -> None:
     found = next(w for line in paper for w in line if w.written == word)
     variants = envelope.decompose(found).variants
     every = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=(thread.BASIC,))]
-    best = max(thread.greedy_key(c, side) for c in every)
+    best = max(readers.greedy_key(c, side) for c in every)
 
-    kept = thread.greedy(variants, side)
+    kept = readers.greedy(variants, side)
 
-    assert {signature(c) for c in kept} == {signature(c) for c in every if thread.greedy_key(c, side) == best}
+    assert {signature(c) for c in kept} == {signature(c) for c in every if readers.greedy_key(c, side) == best}
 
 
 def test_greedy_from_the_left_gives_i290(paper) -> None:
     qokeeody = next(w for w in paper[4] if w.written == "qokeeody")
     variants = envelope.decompose(qokeeody).variants
 
-    [kept] = thread.greedy(variants, thread.LEFT)
+    [kept] = readers.greedy(variants, thread.LEFT)
 
     assert [spot.label() for spot in kept.spots] == ["r1 qokar left", "r4 oteeody right"]
     assert [envelope.render(spot.letters) for spot in kept.spots] == ["qok", "eeody"]
@@ -252,11 +253,11 @@ def test_greedy_from_the_left_gives_i290(paper) -> None:
 def test_row_singles_keep_the_greedy_ties_whose_single_letters_are_row_signs(paper, word) -> None:
     found = next(w for line in paper for w in line if w.written == word)
     variants = envelope.decompose(found).variants
-    lazy = thread.greedy(variants, thread.LEFT)
+    lazy = readers.greedy(variants, thread.LEFT)
 
-    kept = thread.greedy(variants, thread.LEFT, ties=thread.ROW_SINGLES)
+    kept = readers.greedy(variants, thread.LEFT, ties=readers.ROW_SINGLES)
 
-    assert {signature(c) for c in kept} == {signature(c) for c in lazy if thread.singles_from_row(c)}
+    assert {signature(c) for c in kept} == {signature(c) for c in lazy if readers.singles_from_row(c)}
     assert all(spot.ring == 2 for c in kept for spot in c.spots if len(spot.letters) == 1)
     assert all(spot.ring != 2 for c in kept for spot in c.spots if len(spot.letters) > 1)
 
@@ -264,7 +265,7 @@ def test_row_singles_keep_the_greedy_ties_whose_single_letters_are_row_signs(pap
 def test_row_singles_pin_the_row_in_qokeedy_and_crack_kodary(paper) -> None:
     def kept(word: str) -> list[thread.Composition]:
         found = next(w for line in paper for w in line if w.written == word)
-        return thread.greedy(envelope.decompose(found).variants, thread.LEFT, ties=thread.ROW_SINGLES)
+        return readers.greedy(envelope.decompose(found).variants, thread.LEFT, ties=readers.ROW_SINGLES)
 
     assert kept("qokeedy") and all(c.basic[1] is not None for c in kept("qokeedy"))
     assert kept("kodary") == []

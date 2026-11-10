@@ -216,5 +216,5 @@ class Ruler:
     def describe(self) -> str:
         lines = [f"theta {self.theta:.2f}" + (f", other side {(self.theta + 180) % 360:.2f}" if self.back else " (thread)")]
         lines.append(f"{'ring':<8}{'side':<6}{'angle':>7}  {'item':<12}{'arc':^14}  {'before':>12} | {'on':^6} | after")
-        lines += [cut.describe() for cut in self.cuts()]
+        lines += [found.describe() for found in self.cuts()]
         return "\n".join(lines)

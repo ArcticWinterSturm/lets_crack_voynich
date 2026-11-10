@@ -3,6 +3,7 @@ import pytest
 from box.sources import f66r
 from box.wheel import moves
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 
 BASIC = thread.BASIC
@@ -141,7 +142,7 @@ def test_plant_in_the_layout_of_f66r(paper) -> None:
 
 
 def greedy_line(line) -> list[list[thread.Composition]]:
-    return [thread.greedy(envelope.decompose(word).variants, thread.LEFT) for word in line]
+    return [readers.greedy(envelope.decompose(word).variants, thread.LEFT) for word in line]
 
 
 def test_the_i290_setting_holds_line_5_at_least_four_words(paper) -> None:
@@ -251,7 +252,7 @@ def test_a_line_written_with_no_turn_is_read_without_a_turn() -> None:
 
     def greedy(text: str) -> list:
         if text not in found:
-            found[text] = thread.greedy(envelope.decompose_spellings((text,), rings=thread.RINGS), grouping=grouping)
+            found[text] = readers.greedy(envelope.decompose_spellings((text,), rings=thread.RINGS), grouping=grouping)
         return found[text]
 
     still = moves.Step("nothing", lambda k: (0.0, 0.0, 0.0))

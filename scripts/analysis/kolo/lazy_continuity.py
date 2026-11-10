@@ -42,6 +42,7 @@ import numpy as np
 from box import report
 from box.wheel import moves
 from box.wheel import thread
+from box.wheel import readers
 from box.wheel import envelope
 from analysis.kolo import four_discs as fd
 
@@ -81,13 +82,13 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
     power_parser = commands.add_parser("power", help="P-step plants in the layout of f66r, seeds")
-    power_parser.add_argument("--rule", default=thread.LAZY, choices=thread.TIE_RULES)
+    power_parser.add_argument("--rule", default=readers.LAZY, choices=readers.TIE_RULES)
     power_parser.add_argument("--first-seed", type=int, default=0)
     power_parser.add_argument("--seeds", type=int, default=POWER_SEEDS)
     power_parser.add_argument("--draws", type=int, default=DRAWS)
     page_parser = commands.add_parser("page", help="the pages in his reading")
     page_parser.add_argument("--page", action="append", help="default f66r, f58r")
-    page_parser.add_argument("--rule", default=thread.LAZY, choices=thread.TIE_RULES)
+    page_parser.add_argument("--rule", default=readers.LAZY, choices=readers.TIE_RULES)
     page_parser.add_argument("--draws", type=int, default=DRAWS)
     page_parser.add_argument("--seed", type=int, default=fd.LAZY_SEED)
     return parser.parse_args()
@@ -246,7 +247,7 @@ def crack_reason(book: fd.TieBook, spellings: tuple[str, ...], grouping: str) ->
     off = envelope.off_wheel(book.variants(spellings))
     if off:
         return f"a sign off the wheel: {' '.join(off)}"
-    if not book.found(spellings, grouping, thread.LEFT, thread.LAZY):
+    if not book.found(spellings, grouping, thread.LEFT, readers.LAZY):
         return f"no composition from one position under {grouping}"
     return "A3: no tie takes its single letters from the row"
 
