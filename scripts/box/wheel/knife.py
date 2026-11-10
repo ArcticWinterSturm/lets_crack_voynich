@@ -30,6 +30,8 @@ Setting   one disc carries the words and the two others stand over a row as they
           "co kdyz proste nastavis neco ... na pismeno co chces zasifrovat ... pak nejake dalsi zobacky a rotace
           dalsich disku rikaji co mas uriznout z ktereho slova"): most_held() is the setting at which most words
           of the row are written, stood() the wheel at it.
+Dial      a marker set on a sign (RemoteFox 10 Nov 2026: "urcite se nenastavuji na uhel, ale na znak"): lying()
+          gives the leads at which a knife's marker lies on a sign with a given text, stand_from() the standings.
 Markers   with the two parts of a program between different pairs of discs, moving a marker along its disc turns
           the whole picture and changes no chain: only the rings cut and the discs that turn matter there.
 """
@@ -198,20 +200,41 @@ def stand_of(layout: str, part: Part, letters: Letters, rule: cut.Rule, moved: t
     Raises:
         ValueError: A layout of another number of discs, or a knife whose marker and ring share a disc.
     """
-    of = disc_of(layout)
-    if len(set(of.values())) != DISCS:
-        raise ValueError(f"{layout!r}: a Stand is of a wheel of three discs")
-    marked, cutting = of[part.knife.marker.ring], of[part.knife.ring]
-    if marked == cutting:
-        raise ValueError(f"under {layout!r} the marker {part.knife.marker.describe()} and ring {part.knife.ring} are on one disc")
-
     leads = reach(part.knife, rule, moved).get((letters, part.kind), ())
     if not leads:
+        between(layout, part.knife)
         return None
+    return stand_from(layout, part.knife, leads)
 
+
+def stand_from(layout: str, knife: Knife, leads: Arcs) -> Stand:
+    """The standings of a wheel of three discs at which the knife's lead lies in `leads`, the third disc anywhere."""
+    marked, cutting = between(layout, knife)
     stand = [arcs.WHOLE, arcs.WHOLE, arcs.WHOLE]
     stand[DISCS - marked - cutting] = leads if cutting > marked else arcs.mirrored(leads)
     return tuple(stand)
+
+
+def between(layout: str, knife: Knife) -> tuple[int, int]:
+    """
+    The disc of the knife's marker and the disc of its ring on a wheel of three discs.
+
+    Raises:
+        ValueError: A layout of another number of discs, or a knife whose marker and ring share a disc.
+    """
+    of = disc_of(layout)
+    if len(set(of.values())) != DISCS:
+        raise ValueError(f"{layout!r}: a Stand is of a wheel of three discs")
+    marked, cutting = of[knife.marker.ring], of[knife.ring]
+    if marked == cutting:
+        raise ValueError(f"under {layout!r} the marker {knife.marker.describe()} and ring {knife.ring} are on one disc")
+    return marked, cutting
+
+
+def lying(knife: Knife, text: str, atom: str = cut.SIGN) -> Arcs:
+    """The leads at which the knife's marker lies on an atom of its ring with this text (on any of them)."""
+    found = [arcs.arc(knife.marker.angle - one.end, knife.marker.angle - one.start) for atoms in cut.ring_atoms(knife.ring, atom) for one in atoms if one.text == text]
+    return arcs.merged(found)
 
 
 def met(one: Stand, other: Stand) -> Stand:

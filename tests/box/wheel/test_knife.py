@@ -279,3 +279,24 @@ def test_between_different_pairs_of_discs_the_place_of_a_marker_changes_no_chain
         assert real == knife.chains([knife.stands(layout, elsewhere, word, rule) for word in row])
         compared += max(real) > 1
     assert compared > 3
+
+
+def test_a_marker_lies_on_a_sign_where_lying_says():
+    """12|3|4: the beak vo of ring 3 set on d of the row (any of its four) and on the a of qokar, checked on the wheel."""
+    beak = marker("v", 3, 20)
+    on_row = knife.Knife(beak, 2)
+    leads = knife.lying(on_row, "d")
+
+    assert len(leads) == 4
+    for one in leads:
+        wheel = disc.Wheel("12|3|4").rotate(1, -arcs.middle(one))
+        crossing = knife.under(wheel, on_row, cut.SIGN)
+        assert [atom.text for atom in crossing.through] == ["d"]
+    stand = knife.stand_from("12|3|4", on_row, leads)
+    assert stand[0] == arcs.WHOLE and stand[1] == arcs.WHOLE and len(stand[2]) == 4
+    assert knife.lying(on_row, "q") == ()
+
+    rule = cut.Rule(cut.SIGN, cut.SKIP)
+    program = (knife.Part(knife.Knife(beak, 1), cut.BEFORE), knife.Part(knife.Knife(marker("v", 1, 0), 4), cut.AFTER))
+    (qokeody,) = knife.stands("12|3|4", program, tuple("qokeody"), rule)
+    assert knife.shadow(knife.met(qokeody, stand), 0), "vo on d of the fourth quarter is where it lies on the a of qokar"
