@@ -22,6 +22,11 @@ state of the wheel was after a word nobody can explain is not known, so nothing 
 core's slip (the word read as hidden letters that carry the state on) is off by default, since under a program
 with a state it mostly cannot pass and then takes the whole section with it.
 
+A new start is a gift to the program: the state 0 may be a standing of the wheel the scribe would never be in
+there, or a free alignment. So the count of written words is not "the program holds over the line": what holds
+is the run of words written without a break (longest_run), every word says which start of its section wrote it
+(WordRead.start), and read(restart=False) stops a section at its first break.
+
 read() returns that per word, in places of the wheel; describe() prints it for people.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 outer --file ../scripts/vm2/examples/two_pieces.vm2 --pages f66r --lines f66r.54 --holes P=53,T=228,A=r1.before.without,B=r4.after.with,C=r4.after.without
@@ -77,7 +82,7 @@ def main(args: argparse.Namespace) -> None:
     print(sources.banner(*[sources.page(name) for name in pages]))
     print(m.compiled.describe())
     print("holes: " + ", ".join(f"{name}={value}" + (f" ({world.names[value]})" if name in view_holes(m) else "") for name, value in zip(m.compiled.holes, holes)))
-    print(describe(read(m, built, text), [lay.words[k].written for k in keep], lay.lines, row))
+    print(describe(read(m, built, text, restart=not args.no_restart), [lay.words[k].written for k in keep], lay.lines, row))
 
 
 def holes_of(m: core.Machine, world: core.World, given: str) -> list[int]:
@@ -139,26 +144,42 @@ def lattice(words: list, world: core.World, pieces: str = "world", slip_cost: fl
     return lattices.build(words, world, pieces=pieces, slip_cost=slip_cost, model=NoLetters, **weights)
 
 
-def read(m: core.Machine, built: lattices.Built, text: core.Text) -> list[WordRead]:
+def read(m: core.Machine, built: lattices.Built, text: core.Text, restart: bool = True) -> list[WordRead]:
     """
     Every section of the text read by the program as far as it has a path (the best one, core.sections), word by
-    word: the pieces it copied and where on the wheel each was read. The word where the path ends is not written;
-    the reading starts again behind it as at the start of a section.
+    word: the pieces it copied and where on the wheel each was read. The word where the path ends is not written.
+    restart True: the reading starts again behind it as at the start of a section (WordRead.start counts the
+    starts); False: the rest of the section is not read (WordRead.start None).
     """
     count = len(built.lattice.word_type)
     starts = sorted(set(np.flatnonzero(np.asarray(text.seg_start[:count], dtype=bool)).tolist()) | {0, count})
     sections = np.cumsum(np.asarray(text.seg_start[:count], dtype=bool)) - 1
     out: list[WordRead] = []
     for first, last in zip(starts, starts[1:]):
-        at = first
+        at, start = first, 0
         while at < last:
             end = readable(m, built, text, at, last)
             if end > at:
-                out += run(m, built, text, at, end, sections)
+                out += run(m, built, text, at, end, sections, start)
             if end < last:
-                out.append(WordRead(end, int(text.line_of_word[end]), int(sections[end]), False, (), None, None))
-            at = end + 1
+                out.append(WordRead(end, int(text.line_of_word[end]), int(sections[end]), False, (), None, None, start))
+            if not restart:
+                out += [WordRead(word, int(text.line_of_word[word]), int(sections[word]), False, (), None, None, None) for word in range(end + 1, last)]
+                break
+            at, start = end + 1, start + 1
     return out
+
+
+def longest_run(reads: list[WordRead]) -> int:
+    """The most words in a row the program wrote without a break, inside one section and one start."""
+    best = length = 0
+    before = None
+    for one in reads:
+        here = (one.section, one.start)
+        length = length + 1 if one.written and here == before else int(one.written)
+        before = here
+        best = max(best, length)
+    return best
 
 
 def readable(m: core.Machine, built: lattices.Built, text: core.Text, first: int, last: int) -> int:
@@ -177,8 +198,8 @@ def readable(m: core.Machine, built: lattices.Built, text: core.Text, first: int
     return low
 
 
-def run(m: core.Machine, built: lattices.Built, text: core.Text, first: int, end: int, sections: np.ndarray) -> list[WordRead]:
-    """The words [first, end) the program has a path over, each with the pieces of the best path."""
+def run(m: core.Machine, built: lattices.Built, text: core.Text, first: int, end: int, sections: np.ndarray, start: int) -> list[WordRead]:
+    """The words [first, end) the program has a path over, each with the pieces of the best path; `start` is which start of the section this is."""
     lattice, part = piece_of_text(built, text, first, end)
     got = core.sections(m, lattice, part, "best")
     out: list[WordRead] = []
@@ -194,7 +215,7 @@ def run(m: core.Machine, built: lattices.Built, text: core.Text, first: int, end
 
         word = record["word"] + first
         written = record["read"] is not None
-        out.append(WordRead(word, int(text.line_of_word[word]), int(sections[word]), written, tuple(pieces) if written else (), record["state_before"], record["state_after"]))
+        out.append(WordRead(word, int(text.line_of_word[word]), int(sections[word]), written, tuple(pieces) if written else (), record["state_before"], record["state_after"], start))
         pieces = []
     return out
 
@@ -210,14 +231,23 @@ def piece_of_text(built: lattices.Built, text: core.Text, first: int, end: int) 
 
 def describe(reads: list[WordRead], words: list[str], lines: list[str], row: list[str] | None = None) -> str:
     """
-    Line by line, every word as the pieces the program copied (`piece(view place)`, + between them), or `~word` where
-    the program does not write it. words: the words as written; lines: the name of every line; row: the signs of the
-    row by place, to name the place the pointer stood on.
+    Line by line, every word as the pieces the program copied (`piece(view place)`, + between them), `~word` where
+    the program does not write it, `//` where the reading starts again behind a break, `-word` a word not read
+    (read(restart=False)). words: the words as written; lines: the name of every line; row: the signs of the row by
+    place, to name the place the pointer stood on. The last line: the words written, the longest run of them
+    without a break, and how many of them only a new start wrote.
     """
     out = []
     for line in sorted({one.line for one in reads}):
         shown = []
+        start = 0
         for one in (one for one in reads if one.line == line):
+            if one.start is None:
+                shown.append(f"-{words[one.word]}")
+                continue
+            if one.start != start and one.start:
+                shown.append("//")
+            start = one.start
             if not one.written:
                 shown.append(f"~{words[one.word]}")
                 continue
@@ -225,7 +255,8 @@ def describe(reads: list[WordRead], words: list[str], lines: list[str], row: lis
             shown.append(f"{words[one.word]} = {parts}")
         out.append(f"{lines[line]:9s} " + "   ".join(shown))
     count = sum(one.written for one in reads)
-    out.append(f"written {count} of {len(reads)} words")
+    after = sum(one.written and bool(one.start) for one in reads)
+    out.append(f"written {count} of {len(reads)} words; longest run without a break {longest_run(reads)}; {after} written only after a new start")
     return "\n".join(out)
 
 
@@ -263,7 +294,10 @@ class PieceRead:
 
 @dataclass(frozen=True)
 class WordRead:
-    """A word of the text under the program: written (its pieces) or not, the state at its start and after it."""
+    """
+    A word of the text under the program: written (its pieces) or not, the state at its start and after it, and
+    which start of its section read it (0 from the section's start, k after k breaks, None not read at all).
+    """
 
     word: int
     line: int
@@ -272,3 +306,4 @@ class WordRead:
     pieces: tuple[PieceRead, ...]
     before: dict[str, int] | None
     after: dict[str, int] | None
+    start: int | None

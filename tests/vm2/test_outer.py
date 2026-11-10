@@ -197,7 +197,16 @@ def test_line_5_at_one_standing_of_the_wheel_the_sign_under_the_thread_taken_or_
         assert reads[5].before == {"K": 0}, "the reading starts again behind a word it could not write"
         shown = outer.describe(reads, [word.written for word in line], [LINE], row)
         assert "qokeeody = qok(r1.before.without r2:53 d) + eeody(r4.after.with r2:53 d" in shown and "~qokar" in shown
-        assert shown.endswith("written 4 of 8 words")
+        assert [one.start for one in reads] == [0, 0, 0, 0, 1, 2, 2, 3]
+        assert outer.longest_run(reads) == 3
+        assert "~qokar   //   ~sheky   //   qokeeody = " in shown
+        assert shown.endswith("written 4 of 8 words; longest run without a break 3; 1 written only after a new start")
+
+        held = outer.read(m, built, text_of(len(line), holes), restart=False)
+        assert [one.written for one in held] == [True, True, True, False, False, False, False, False]
+        assert [one.start for one in held] == [0, 0, 0, 0, None, None, None, None]
+        assert outer.longest_run(held) == 3
+        assert outer.describe(held, [word.written for word in line], [LINE], row).splitlines()[0].endswith("~qokar   -sheky   -qokeeody   -okedy   -kodary")
 
 
 def test_a_branch_of_the_program_may_ask_the_wheel(wheel, line):

@@ -13,7 +13,7 @@ VM2 from the command line (README.md beside this file).
            [--first-sign] [--search] [--trace FILE] [--no-ops]
                                 Program 0 (layers 3 and 4) on his reading: every section's best path and sum, the
                                 null of the same code on the words shuffled inside every section, the reading
-  outer --file P --holes NAME=value,... [--pages f66r] [--lines f66r.54,...] [--layout 12|34] [--sections SPEC]
+  outer --file P --holes NAME=value,... [--pages f66r] [--lines f66r.54,...] [--layout 12|34] [--sections SPEC] [--no-restart]
                                 a program of steps without a letter (vm2.outer, the outer layer): which words it
                                 writes from which pieces at which places of the wheel, and where it breaks
 
@@ -96,6 +96,7 @@ def parse_args() -> argparse.Namespace:
     steps.add_argument("--holes", default=None, help="the program's holes, NAME=value,...; a value is a number or the name of a view")
     steps.add_argument("--lines", default=None, help="only these lines (loci, comma-separated); default every line of the pages")
     steps.add_argument("--layout", default="12|34", help="the discs (box.wheel.disc.LAYOUTS)")
+    steps.add_argument("--no-restart", action="store_true", help="stop a section at the first word the program does not write, instead of starting again behind it")
     return p.parse_args()
 
 
