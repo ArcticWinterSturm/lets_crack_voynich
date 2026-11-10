@@ -71,7 +71,24 @@ RemoteFox 10. 11. 2026: „o lavici mame nekolik teorii; mozna je to oznaceni sk
 
 Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před lavicí i za ní, a ta za ní určená není. Co je vidět: lavice přichází po kmeni, který jde na kole jen z jednoho místa, a to místo má vysoký znak pod značkou nebo hned za ní.
 
+## Další stránky (f80r, f85r1, f85r2; zapojení 1,2,2,0, tři kusy, lavice jako pokyn)
+
+| stránka | slov a úseků | bez způsobu | přetržení uvnitř řádků | s jediným způsobem, před → po | nejdelší řada bez přetržení |
+|---|---|---|---|---|---|
+| f66r | 287 | 65 | 128 z 255 | 26 → 58 | 7 |
+| f80r | 473 | 63 | 173 z 430 | 32 → 80 | 11 |
+| f85r1 | 355 | 70 | 146 z 320 | 36 → 64 | 11 |
+| f85r2 | 112 | 23 | 39 z 90 | 8 → 13 | 6 |
+
+(f66r je tu bez lavic jako pokynu, jak běžela první; s nimi má 4 lavice navíc jako místa nového nastavení.)
+
+- f80r se drží nejlíp: bez způsobu 13 % a řada se trhá na 40 % míst (f66r 22 % a 50 %).
+- Přišpendlené úseky jsou i tam krátké, nejvýš čtyři slova: `shedy qol shedy qokain` (f80r.35), `okchey qoky chedy qokain` (f80r.29). Tam ale žádné slovo nemá jediný způsob samo od sebe; určí je až škrtání.
+- Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 jako zdroj `q`, `qo`, `qok`, `qoka` (řez na `o`, `k`, `a`, `r`), `she` z `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` / `che` z `chety` a `chedaiin` prstence 3.
+
 ## Soubory
+
+- `read_f80r_wiring_1220_run.txt`, `read_f85r1_wiring_1220_run.txt`, `read_f85r2_wiring_1220_run.txt`: další stránky řádek po řádku.
 
 - `benches_four_pages_run.txt`: každá lavice čtyř stránek s tím, co zbylo před ní a za ní.
 

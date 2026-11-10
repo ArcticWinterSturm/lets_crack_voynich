@@ -1,0 +1,370 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; 43 lines
+wiring 1,2,2,0: 473 members of the rows, 63 no way writes; ways 7569 -> 4180; with one way 32 -> 80; breaks inside lines 136; benches 37
+
+f80r.11  ~pdol  // ~fshedy  // ~q?polkain  // octhor:o 9>9  [cth] octhor:or 43>43  // ~okchdy  // ~qokeedy  // ~qopcheol  // ~olkoiin  // y 9>9  darshey 7>7
+
+f80r.12  ~dykshy  // ol 52>14  otchedy 1>1  // qokain 6>6  // ~qotain  // chckhey:ch 1>1  [ckh] chckhey:ey 14>8  qokain 6>6  okal 42>6  // ~qotain  // okedy 23>23  qo 7>4  l 8>8  r 7>7
+      otchedy    ot = before r1 otey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 otey[e]
+      chckhey:ch ch = before r3 chety[e]
+
+f80r.13  tchedy 1>1  // ~qotair  // cheol 7>5  qokal 8>8  qokal 8>8  // ~cheety  // qokaiin 6>6  qokar 22>12  qokain 6>2  chedy 19>2  // qokam 2>2
+      tchedy     t = whole r2 t[t]  +  che = before r3 chety[t]  +  dy = before r1 dydas[d]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      qokain     qok = before r1 qokar[a]  +  ai = before r3 aiin[i]  +  n = after r3 aiin[i]
+      chedy      ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      chedy      che = before r3 chety[t]  +  d = whole r1 d[d]  +  y = after r3 chety[t]
+      qokam      qoka = before r1 qokar[r]  +  m = whole r2 m[m]
+      qokam      qoka = before r1 qokar[r]  +  m = whole r4 m[m]
+
+f80r.14  ~solkain  // shl 27>21  lky 33>30  chcthy:ch 1>1  [cth] chcthy:y 9>9  qokain 6>6  // ~qotchy  // qotal 3>3  dy 46>16  chckhy:ch 1>1  [ckh] chckhy:y 9>9  lchey 16>5  qotar 5>5  otal 44>26
+      chcthy:ch  ch = before r3 chety[e]
+      qotal      q = before r1 qokar[o]  +  otal = whole r3 otal[a]
+      qotal      qo = before r1 qokar[k]  +  tal = after r3 otal[o]
+      qotal      q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  al = after r4 otodal[d]
+      chckhy:ch  ch = before r3 chety[e]
+
+f80r.15  qokedy 1>1  // ~qokeedy  // checkhy:che 3>3  [ckh] checkhy:y 9>9  olchedy 1>1  // qokain 6>4  chey 9>2  qokechckhy:qokech 1>1  [ckh] qokechckhy:y 9>9  otar 39>39  // ~cheoltain  // sy 49>49
+      qokedy     qo = before r1 qokar[k]  +  ked = before r3 kedar[a]  +  y = whole r2 y[y]
+      checkhy:che che = before r3 chety[t]
+      checkhy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      checkhy:che ch = before r3 chety[e]  +  e = whole r4 e[e]
+      olchedy    ol = after r1 ofol[f]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      chey       chey = after r3 ofchey[f]
+      chey       che = before r3 chety[t]  +  y = after r3 chety[t]
+      qokechckhy:qokech qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ch = before r3 chety[e]
+
+f80r.16  ~solchedy  // ~qokeedy  // qokar 22>4  ol 52>7  chedy 19>2  qokain 6>2  shecthy:she 11>3  [cth] shecthy:y 9>9  // ~qokeedy  // ~saltar  // ~chkain  // oty 67>67
+      chedy      ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      chedy      che = before r3 chety[t]  +  d = whole r1 d[d]  +  y = after r3 chety[t]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      qokain     qok = before r1 qokar[a]  +  ai = before r3 aiin[i]  +  n = after r3 aiin[i]
+      shecthy:she she = before r1 sher[r]
+      shecthy:she she = before r3 shes[s]
+      shecthy:she she = before r4 sheky[k]
+
+f80r.17  solky 1>1  sheckhy:she 11>3  [ckh] sheckhy:y 9>9  sheky 23>5  shkeol 13>1  qokar 22>1  sheky 23>1  chetain 3>3  ol 52>2  olkar 14>2  okain 10>1  sheky 23>1  // qokal 8>8  // ~da?
+      solky      so = before r1 soefchees[e]  +  l = after r3 deeodal[a]  +  ky = after r4 sheky[e]
+      sheckhy:she she = before r1 sher[r]
+      sheckhy:she she = before r3 shes[s]
+      sheckhy:she she = before r4 sheky[k]
+      shkeol     shke = before r1 shkeal[a]  +  o = before r3 otal[t]  +  l = after r1 shkeal[a]
+      qokar      qokar = whole r1 qokar[a]
+      sheky      sheky = whole r4 sheky[sh]
+      chetain    chet = before r3 chety[y]  +  a = before r4 ar[r]  +  in = after r1 opaiin[i]
+      chetain    chet = before r3 chety[y]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+      chetain    chet = before r3 chety[y]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+      ol         ol = after r1 ofol[f]
+      ol         ol = after r3 lkeeol[e]
+      olkar      ol = after r1 ofol[f]  +  k = whole r2 k[k]  +  ar = whole r4 ar[r]
+      olkar      ol = after r3 lkeeol[e]  +  k = whole r2 k[k]  +  ar = whole r4 ar[r]
+      okain      ok = before r3 okeeod[e]  +  a = before r4 ar[r]  +  in = after r1 saiin[i]
+      sheky      sheky = whole r4 sheky[e]
+
+f80r.18  paiin 8>1  sheol 18>1  qokain 6>1  chety 15>2  // ~qokeedy  // qokar 22>22  shcthy:sh 5>5  [cth] shcthy:y 9>9  // ~qotol  // shecthy:she 11>11  [cth] shecthy:y 9>9  qokain 6>6  // olkam 1>1
+      paiin      paiin = after r1 opaiin[o]
+      sheol      she = before r3 shes[s]  +  o = whole r1 o[o]  +  l = whole r4 l[l]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 chedaiin[i]
+      chety      chety = whole r3 chety[t]
+      chety      chet = before r3 chety[y]  +  y = whole r4 y[y]
+      olkam      ol = after r3 lkeeol[e]  +  ka = before r1 karody[r]  +  m = whole r2 m[m]
+
+f80r.19  ~dcheol  // shedy 19>19  // ~qokeel  // qotaiin 3>3  // chtal 1>1  // schcthy:sch 6>6  [cth] schcthy:y 9>9  qokal 8>8  chcthy:ch 1>1  [cth] chcthy:y 9>9  qokain 6>3  okain 10>5  oloky 3>1
+      qotaiin    qo = before r1 qokar[k]  +  t = whole r2 t[t]  +  aiin = after r3 chedaiin[d]
+      qotaiin    qo = before r1 qokar[k]  +  t = whole r2 t[t]  +  aiin = whole r4 aiin[n]
+      qotaiin    qo = before r1 qokar[k]  +  t = before r3 tchor[ch]  +  aiin = whole r4 aiin[n]
+      chtal      ch = before r3 chedaiin[e]  +  t = whole r4 t[t]  +  al = after r1 dal[d]
+      chcthy:ch  ch = before r3 chety[e]
+      qokain     qoka = before r1 qokar[r]  +  in = after r4 aiin[i]
+      qokain     qok = before r1 qokar[a]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+      qokain     qok = before r1 qokar[a]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+      oloky      ol = after r3 lkeeol[e]  +  ok = before r1 okey[e]  +  y = after r1 okey[e]
+
+f80r.20  qoteedy 1>1  keey 11>1  // qokain 6>6  chckhy:ch 1>1  [ckh] chckhy:y 9>9  qoty 3>1  dalched 8>1  // otain 11>10  shedy 19>9  // qokair 2>2  shey 31>1  // dalom 6>6
+      qoteedy    q = before r1 qokar[o]  +  otee = before r4 oteeody[o]  +  dy = after r4 oteeody[o]
+      keey       keey = after r1 okeey[o]
+      chckhy:ch  ch = before r3 chety[e]
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  y = after r3 otey[e]
+      dalched    dal = after r1 ddal[d]  +  ched = before r3 chedaiin[a]
+      qokair     qok = before r1 qokar[a]  +  ai = before r3 aiin[i]  +  r = after r1 qokar[a]
+      qokair     qok = before r1 qokar[a]  +  ai = before r4 aiin[i]  +  r = after r1 qokar[a]
+      shey       she = before r4 sheky[k]  +  y = after r4 sheky[k]
+
+f80r.21  shedy 19>19  // qokey 1>1  shckhey:sh 5>5  [ckh] shckhey:ey 14>3  qotar 5>5  chckhy:ch 1>1  [ckh] chckhy:y 9>9  otol 45>17  teol 12>6  sheol 18>12  // qotal 3>3  // ~oltain  // chcthy:ch 1>1  [cth] chcthy:y 9>9
+      qokey      qok = before r1 qokar[a]  +  ey = after r3 otey[t]
+      shckhey:ey ey = after r1 okeey[e]
+      shckhey:ey ey = after r3 ofchey[ch]
+      shckhey:ey e = whole r2 e[e]  +  y = after r3 chety[t]
+      chckhy:ch  ch = before r3 chedaiin[e]
+      qotal      q = before r1 qokar[o]  +  otal = whole r3 otal[a]
+      qotal      qo = before r1 qokar[k]  +  tal = after r3 otal[o]
+      qotal      q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  al = after r4 otodal[d]
+      chcthy:ch  ch = before r3 chety[e]
+
+f80r.22  ~qokeedy  // qol 11>11  shecthy:she 11>7  [cth] shecthy:y 9>9  qokalkeol 2>2  qoky 9>1  qokal 8>1  shedy 19>2  sal 35>3  // ~olkain  // shey 31>17  qokl 7>7
+      qokalkeol  qoka = before r1 qokar[r]  +  lk = before r3 lkeeol[e]  +  eol = after r3 lkeeol[e]
+      qokalkeol  qoka = before r1 qokar[r]  +  lke = before r3 lkeeol[e]  +  ol = after r3 lkeeol[e]
+      qoky       qok = before r1 qokar[a]  +  y = whole r2 y[y]
+      qokal      qok = before r1 qokar[a]  +  al = after r3 otal[t]
+      shedy      she = before r1 sher[r]  +  dy = after r4 oteeody[o]
+      shedy      she = before r3 shes[s]  +  dy = after r4 oteeody[o]
+      sal        sal = before r1 saly[y]
+      sal        s = after r1 dydas[a]  +  al = after r3 dal[d]
+      sal        s = whole r2 s[s]  +  al = after r3 dal[d]
+
+f80r.23  yshey 53>53  l 8>8  shey 31>23  kaiin 23>15  lor 48>8  aiiin 8>8  shcthy:sh 5>5  [cth] shcthy:y 9>9  pchey 9>9  ty 26>19  ol 52>48  // ~keedy  // tar 23>21  oky 50>35  lar 44>44
+
+f80r.24  lol 131>116  chey 9>7  rchy 8>8  r 7>7  ol 52>45  dain 30>11  oty 67>6  qoty 3>1  otalor 10>1  sheckhy:she 11>3  [ckh] sheckhy:y 9>9  olkeey 12>12  ral 26>10  // ~chedyor
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otal[a]  +  y = after r4 oteeody[d]
+      otalor     otal = whole r3 otal[t]  +  o = before r3 otal[t]  +  r = after r1 qokar[a]
+      sheckhy:she she = before r1 sher[r]
+      sheckhy:she she = before r3 shes[s]
+      sheckhy:she she = before r4 sheky[k]
+
+f80r.25  dar 54>9  sheal 14>2  cheeky 1>1  // okain 10>9  sol 79>22  // lshedy 3>3  dol 77>12  checthy:che 3>2  [cth] checthy:y 9>9  orol 20>2  eeesal 1>1  olo 155>7  teol 12>6  ory 59>20
+      sheal      sh = before r1 shkeal[k]  +  eal = after r1 shkeal[k]
+      sheal      she = before r3 shes[s]  +  al = after r1 dal[d]
+      cheeky     che = before r3 chety[t]  +  eky = after r4 sheky[sh]
+      lshedy     l = before r3 lkeeol[k]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+      lshedy     l = after r3 lkeeol[o]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+      lshedy     l = whole r4 l[l]  +  she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+      checthy:che che = before r3 chety[t]
+      checthy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      orol       o = before r1 ofol[f]  +  r = after r3 kedar[a]  +  ol = after r1 ofol[f]
+      orol       o = whole r1 o[o]  +  ro = after r3 daro[a]  +  l = whole r4 l[l]
+      eeesal     e = whole r2 e[e]  +  ees = after r1 soefchees[ch]  +  al = after r3 otal[t]
+
+f80r.26  lchol 1>1  dar 54>4  shecthy:she 11>7  [cth] shecthy:y 9>9  otedy 15>3  qol 11>2  // ~olcheedy  // ~opcheeky  // ~qotchy  // qokaiin 6>6  // otair 4>4  // olky 15>15
+      lchol      l = whole r2 l[l]  +  ch = before r3 chety[e]  +  ol = after r1 ofol[f]
+      otedy      ote = before r1 otey[y]  +  dy = after r4 oteeody[o]
+      otedy      ote = before r3 otey[y]  +  dy = after r1 dshdy[sh]
+      otedy      ote = before r3 otey[y]  +  dy = after r4 oteeody[o]
+      qol        qo = before r1 qokar[k]  +  l = after r3 dal[a]
+      qol        qo = before r1 qokar[k]  +  l = whole r4 l[l]
+
+f80r.27  lol 131>17  shar 26>3  otaiin 36>5  olkaiin 2>2  ol 52>19  // ~olkain  // oraiin 28>19  olor 14>14  checthy:che 3>2  [cth] checthy:y 9>9  olor 14>14
+      shar       sh = whole r3 sh[sh]  +  ar = whole r4 ar[a]
+      shar       sh = before r3 shes[e]  +  ar = after r1 sar[s]
+      shar       sh = before r1 sher[e]  +  a = before r3 aiin[i]  +  r = after r1 sher[e]
+      olkaiin    o = before r1 opaiin[p]  +  lk = before r3 lkeeol[e]  +  aiin = after r1 opaiin[p]
+      olkaiin    o = before r1 okey[k]  +  lk = before r3 lkeeol[e]  +  aiin = whole r4 aiin[i]
+      checthy:che che = before r3 chety[t]
+      checthy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+
+f80r.28  ~pcheolkal  // dal 49>49  // ~korchy  // qotey 2>2  qoty 3>3  // rchedy 6>6  // qokal 8>8  // ~olkolshedy  // chty 5>5
+      qotey      q = before r1 qokar[o]  +  otey = whole r3 otey[e]
+      qotey      qo = before r1 qokar[k]  +  tey = after r3 otey[o]
+      qoty       qo = before r1 qokar[k]  +  ty = after r3 chety[e]
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  y = after r3 otey[e]
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otal[a]  +  y = after r4 oteeody[d]
+
+f80r.29  okchey 13>1  qoky 9>1  chedy 19>1  qokain 6>1  shedy 19>2  // qol 11>4  sheey 12>3  qokal 8>3  dar 54>7  ary 48>22
+      okchey     ok = before r1 okeey[e]  +  chey = after r3 ofchey[f]
+      qoky       qok = before r1 qokar[a]  +  y = whole r2 y[y]
+      chedy      ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      shedy      she = before r3 shes[s]  +  dy = after r1 karody[o]
+      shedy      she = before r1 sher[r]  +  d = before r3 daiin[a]  +  y = whole r2 y[y]
+      sheey      she = before r1 sher[r]  +  ey = after r3 ofchey[ch]
+      sheey      she = before r3 shes[s]  +  ey = after r1 okeey[e]
+      sheey      she = before r1 sher[r]  +  e = whole r2 e[e]  +  y = after r3 ofchey[e]
+      qokal      qoka = before r1 qokar[r]  +  l = whole r2 l[l]
+      qokal      qoka = before r1 qokar[r]  +  l = before r3 lkeeol[k]
+      qokal      qoka = before r1 qokar[r]  +  l = whole r4 l[l]
+
+f80r.30  dshedy 2>1  qokal 8>1  chcthy:ch 1>1  [cth] chcthy:y 9>9  qokain 6>1  shedy 19>1  okaiin 21>2  shey 31>2  // dainol 2>2
+      dshedy     d = before r1 dshdy[sh]  +  she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+      qokal      qoka = before r1 qokar[r]  +  l = whole r4 l[l]
+      chcthy:ch  ch = before r3 chety[e]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      shedy      she = before r3 shes[s]  +  dy = after r1 karody[o]
+      okaiin     ok = before r1 okal[a]  +  aiin = after r3 daiin[d]
+      okaiin     ok = before r3 okeeod[e]  +  aiin = after r1 opaiin[p]
+      shey       she = before r3 shes[s]  +  y = after r1 karody[d]
+      shey       she = before r4 sheky[k]  +  y = after r4 sheky[k]
+      dainol     da = before r3 daiin[i]  +  in = after r3 daiin[i]  +  ol = after r1 ofol[f]
+      dainol     dai = before r3 daiin[i]  +  n = after r3 daiin[i]  +  ol = after r1 ofol[f]
+
+f80r.31  qokal 8>8  checthy:che 3>3  [cth] checthy:y 9>9  sol 79>79  chey 9>9  okalol 23>23  okaly 23>18  // ~qokeedy  // oly 94>94
+      checthy:che che = before r3 chedaiin[d]
+      checthy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      checthy:che ch = before r3 chety[e]  +  e = whole r4 e[e]
+
+f80r.32  ~solchey  // qoky 9>9  r 7>7  // ~cheykain  // sheckhy:she 11>11  [ckh] sheckhy:y 9>9  qokain 6>5  okain 10>6  ol 52>23
+
+f80r.33  ~solchey  // qokeey 1>1  // lkar 35>19  otal 44>11  olkeey 12>4  okain 10>6  shecthy:she 11>5  [cth] shecthy:y 9>9  ol 52>52
+      qokeey     qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+
+f80r.34  ~c?hc?hey  // ~rcheky  // ~shepchedy  // qokar 22>22  ol 52>52  qockhey:qo 7>7  [ckh] qockhey:ey 14>3  olchey 13>1  qokedy 1>1  // ~koroiin  // y 9>9
+      qockhey:ey ey = after r1 okeey[e]
+      qockhey:ey ey = after r3 ofchey[ch]
+      qockhey:ey e = whole r2 e[e]  +  y = after r3 chety[t]
+      olchey     o = before r3 ofchey[f]  +  l = whole r2 l[l]  +  chey = after r3 ofchey[f]
+      qokedy     qo = before r1 qokar[k]  +  ked = before r3 kedar[a]  +  y = whole r2 y[y]
+
+f80r.35  olkeey 12>12  l 8>8  sheol 18>18  // qokeey 1>1  // shedy 19>1  qol 11>1  shedy 19>1  qokain 6>1  shey 31>2  // qoty 3>3  // qokain 6>2  qokady 3>3
+      qokeey     qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+      shedy      she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+      qol        qo = before r1 qokar[k]  +  l = whole r4 l[l]
+      shedy      she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      shey       she = before r3 shes[s]  +  y = after r1 dshdy[d]
+      shey       she = before r4 sheky[k]  +  y = after r4 sheky[k]
+      qoty       qo = before r1 qokar[k]  +  ty = after r3 chety[e]
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  y = after r3 otey[e]
+      qoty       q = before r1 qokar[o]  +  ot = before r3 otal[a]  +  y = after r4 oteeody[d]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      qokain     qoka = before r1 qokar[r]  +  in = after r4 aiin[i]
+      qokady     qoka = before r1 qokar[r]  +  dy = after r4 oteeody[o]
+      qokady     qoka = before r1 qokar[r]  +  d = whole r2 d[d]  +  y = whole r4 y[y]
+      qokady     qoka = before r1 qokar[r]  +  d = before r3 daiin[a]  +  y = whole r2 y[y]
+
+f80r.36  qokeey 1>1  rchey 18>3  // tain 9>7  oteey 25>10  // qokain 6>3  shekaiin 5>1  sheckhy:she 11>3  [ckh] sheckhy:y 9>9  // ~qolshey  // qokain 6>6  ol 52>17  lom 26>23
+      qokeey     qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+      rchey      r = after r1 qokar[a]  +  chey = after r3 ofchey[f]
+      rchey      r = before r1 rkedam[k]  +  che = before r3 chety[t]  +  y = after r3 chety[t]
+      rchey      r = after r1 qokar[a]  +  che = before r3 chety[t]  +  y = after r3 chety[t]
+      qokain     qoka = before r1 qokar[r]  +  in = after r4 aiin[i]
+      qokain     qok = before r1 qokar[a]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+      qokain     qok = before r1 qokar[a]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+      shekaiin   she = before r1 sher[r]  +  k = whole r3 k[k]  +  aiin = whole r4 aiin[i]
+      sheckhy:she she = before r1 sher[r]
+      sheckhy:she she = before r3 shes[s]
+      sheckhy:she she = before r4 sheky[k]
+
+f80r.37  sol 79>6  olkeeey 2>1  otar 39>1  orchey 9>1  // qokeey 1>1  // ~ltalor  // olor 14>4  qokaiin 6>2  ol 52>10  shey 31>12  // qotor 2>2  alom 14>1
+      olkeeey    o = before r1 okey[k]  +  lkee = before r3 lkeeol[o]  +  ey = after r1 okey[k]
+      otar       ota = before r3 otal[l]  +  r = whole r2 r[r]
+      orchey     o = before r3 ofchey[f]  +  r = whole r2 r[r]  +  chey = after r3 ofchey[f]
+      qokeey     qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+      qokaiin    qok = before r1 qokar[a]  +  aiin = whole r3 aiin[a]
+      qokaiin    qok = before r1 qokar[a]  +  aiin = after r3 daiin[d]
+      qotor      qo = before r1 qokar[k]  +  t = whole r2 t[t]  +  or = after r3 tchor[ch]
+      qotor      qo = before r1 qokar[k]  +  t = before r3 tchor[ch]  +  or = after r3 tchor[ch]
+      alom       al = after r3 otal[t]  +  o = before r3 otal[t]  +  m = whole r2 m[m]
+
+f80r.38  sor 62>1  olky 15>1  qoty 3>1  ty 26>2  tor 38>5  // sheyky 2>2  t 4>4  otol 45>24  // ~opchedy  // qokain 6>6  sheky 23>2  qokain 6>6  ol 52>21
+      sor        s = before r1 sar[a]  +  o = after r3 daro[r]  +  r = after r1 sar[a]
+      olky       ol = after r3 lkeeol[e]  +  k = whole r4 k[k]  +  y = after r1 saly[l]
+      qoty       qo = before r1 qokar[k]  +  ty = after r3 chety[e]
+      ty         ty = after r1 yty[y]
+      ty         ty = after r3 chety[e]
+      sheyky     sh = before r4 sheky[e]  +  ey = after r1 okeey[e]  +  ky = after r4 sheky[e]
+      sheyky     sh = before r4 sheky[e]  +  ey = after r3 ofchey[ch]  +  ky = after r4 sheky[e]
+      sheky      sheky = whole r4 sheky[e]
+      sheky      she = before r3 shes[s]  +  k = before r1 karody[a]  +  y = whole r2 y[y]
+
+f80r.39  ~qokeedy  // ~qokail  // oteey 25>2  otain 11>4  shedy 19>3  ykeey 7>2  rar 48>2  alshees 4>2
+      oteey      ot = before r4 oteeody[e]  +  eey = after r1 okeey[k]
+      oteey      otee = before r4 oteeody[o]  +  y = after r1 oty[t]
+      shedy      she = before r4 sheky[k]  +  d = whole r1 d[d]  +  y = after r4 sheky[k]
+      shedy      she = before r4 sheky[k]  +  d = after r3 okeeod[o]  +  y = after r1 oty[t]
+      shedy      she = before r4 sheky[k]  +  d = after r3 okeeod[o]  +  y = after r4 sheky[k]
+      ykeey      y = after r3 otey[e]  +  keey = after r1 okeey[o]
+      ykeey      y = after r4 sheky[k]  +  keey = after r1 okeey[o]
+      rar        r = after r1 ar[a]  +  ar = whole r1 ar[a]
+      rar        r = after r1 daiir[i]  +  ar = after r3 dkedar[d]
+      alshees    al = after r1 dal[d]  +  she = before r4 sheky[k]  +  es = after r3 shes[sh]
+      alshees    al = after r3 deeodal[d]  +  she = before r4 sheky[k]  +  es = after r1 soefchees[e]
+
+f80r.40  ~torolshsdy  // opchey 7>3  shepchy 5>5  // ~qotain  // shcthy:sh 5>5  [cth] shcthy:y 9>9  qokedy 1>1  daly 71>6
+      opchey     op = before r1 opaiin[a]  +  chey = after r3 ofchey[f]
+      opchey     o = before r3 ofchey[f]  +  p = before r1 pchchy[ch]  +  chey = after r3 ofchey[f]
+      opchey     o = before r3 otey[t]  +  pch = before r1 pchchy[ch]  +  ey = after r3 otey[t]
+      qokedy     qo = before r1 qokar[k]  +  ked = before r3 kedar[a]  +  y = whole r2 y[y]
+
+f80r.41  ~tolkain  // otal 44>42  chedy 19>19  qokar 22>17  ol 52>25  shedy 19>19  checkhy:che 3>1  [ckh] checkhy:y 9>9  or 43>43  oly 94>94
+      checkhy:che che = before r3 chedaiin[d]
+
+f80r.42  y 9>9  // ~cheeytal  // checthy:che 3>3  [cth] checthy:y 9>9  qokain 6>6  qokain 6>6  checthy:che 3>2  [cth] checthy:y 9>9  qokain 6>6  ol 52>21
+      checthy:che che = before r3 chety[t]
+      checthy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      checthy:che ch = before r3 chety[e]  +  e = whole r4 e[e]
+      checthy:che che = before r3 chety[t]
+      checthy:che ch = before r3 chety[e]  +  e = whole r2 e[e]
+
+f80r.43  sor 62>62  sheckhy:she 11>11  [ckh] sheckhy:y 9>9  qokar 22>22  checkhy:che 3>3  [ckh] checkhy:y 9>9  okain 10>10  sheckhy:she 11>8  [ckh] sheckhy:y 9>9  qokeey 1>1  ly 50>7
+      checkhy:che che = before r3 chety[t]
+      checkhy:che ch = before r3 chedaiin[e]  +  e = whole r2 e[e]
+      checkhy:che ch = before r3 chety[e]  +  e = whole r4 e[e]
+      qokeey     qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+
+f80r.44  qokain 6>6  shckhy:sh 5>5  [ckh] shckhy:y 9>9  // ~qokolkain  // chedy 19>2  qokain 6>2  checthy:che 3>1  [cth] checthy:y 9>9  lor 48>48
+      chedy      ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      chedy      che = before r3 chety[t]  +  d = whole r1 d[d]  +  y = after r3 chety[t]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      qokain     qok = before r1 qokar[a]  +  ai = before r3 aiin[i]  +  n = after r3 aiin[i]
+      checthy:che che = before r3 chety[t]
+
+f80r.45  okain 10>6  shedy 19>5  // qokan 2>1  chedy 19>1  // ~qotain  // cheky 9>9  // lteey 3>3  // ~lolom
+      qokan      qoka = before r1 qokar[r]  +  n = after r3 aiin[i]
+      chedy      che = before r3 chety[t]  +  d = whole r1 d[d]  +  y = after r3 chety[t]
+      lteey      l = before r3 lkeeol[k]  +  t = whole r2 t[t]  +  eey = after r1 okeey[k]
+      lteey      l = after r3 lkeeol[o]  +  t = whole r2 t[t]  +  eey = after r1 okeey[k]
+      lteey      l = after r1 okal[a]  +  te = before r4 teodar[o]  +  ey = after r3 ofchey[ch]
+
+f80r.46  qokain 6>1  cheey 4>2  // ~olkain  // shedy 19>1  qokain 6>1  orol 20>1  s 8>8
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 chedaiin[i]
+      cheey      che = before r3 chety[t]  +  ey = after r1 okeey[e]
+      cheey      che = before r3 chety[t]  +  e = whole r2 e[e]  +  y = after r3 chety[t]
+      shedy      she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+      qokain     qoka = before r1 qokar[r]  +  in = after r3 daiin[i]
+      orol       o = before r1 ofol[f]  +  r = after r3 dkedar[a]  +  ol = after r1 ofol[f]
+
+f80r.47  polchy 1>1  // ~efaloir  // okain 10>9  okaiin 21>8  cheey 4>2  kaiin 23>3  ylor 7>5  // olkeey 12>6  qokal 8>4
+      polchy     p = before r1 pchchy[ch]  +  ol = after r3 lkeeol[e]  +  chy = after r1 pchchy[ch]
+      cheey      che = before r3 chedaiin[d]  +  ey = after r1 okeey[e]
+      cheey      che = before r3 chety[t]  +  e = whole r2 e[e]  +  y = after r3 chety[t]
+      kaiin      k = before r1 karody[a]  +  aiin = after r3 daiin[d]
+      kaiin      k = whole r4 k[k]  +  aiin = whole r3 aiin[n]
+      kaiin      k = whole r2 k[k]  +  a = before r4 ar[r]  +  iin = after r3 daiin[a]
+
+f80r.48  sal 35>12  shy 30>7  loiin 23>9  cheey 4>4  // qotl 2>2  shety 9>2  // sheoky 7>7  // qokaiin 6>4  cheey 4>3  ram 10>2
+      qotl       q = before r1 qokar[o]  +  ot = before r3 otal[a]  +  l = after r3 otal[a]
+      qotl       q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  l = after r4 otodal[a]
+      shety      sh = whole r1 sh[sh]  +  ety = after r3 chety[ch]
+      shety      she = before r3 shes[s]  +  ty = after r1 oty[o]
+      cheey      ch = before r3 chety[e]  +  eey = after r1 okeey[k]
+      cheey      che = before r3 chety[t]  +  ey = after r1 okeey[e]
+      cheey      che = before r3 chety[t]  +  e = whole r2 e[e]  +  y = after r3 chety[t]
+      ram        ram = after r1 daram[a]
+      ram        r = whole r4 r[r]  +  am = after r1 daram[r]
+
+f80r.49  tiiin 8>8  chey 9>7  ral 26>26  kar 42>37  chey 9>9  lkl 51>36  ol 52>18  shees 10>2  okaiin 21>1  olky 15>1  oklor 1>1
+      shees      sh = whole r3 sh[sh]  +  ees = after r1 okees[k]
+      shees      sh = before r3 shes[e]  +  ees = after r1 soefchees[ch]
+      okaiin     ok = before r1 okal[a]  +  aiin = after r3 daiin[d]
+      olky       o = after r3 daro[r]  +  l = after r1 okal[a]  +  ky = after r4 sheky[e]
+      oklor      ok = before r1 okal[a]  +  l = after r1 okal[a]  +  or = after r3 tchor[ch]
+
+f80r.50  lol 131>131  chey 9>9  saiin 46>33  shety 9>9  // ~okaiiin  // sheor 7>3  tchey 11>2  lkaiin 7>2  // okainy 1>1
+      sheor      she = before r1 sher[r]  +  o = before r4 oteeody[t]  +  r = after r3 kedar[a]
+      sheor      she = before r3 shes[s]  +  o = before r1 okees[k]  +  r = whole r4 r[r]
+      sheor      she = before r3 shes[s]  +  o = before r4 oteeody[t]  +  r = whole r1 r[r]
+      tchey      t = whole r2 t[t]  +  chey = after r3 ofchey[f]
+      tchey      t = whole r2 t[t]  +  che = before r3 chety[t]  +  y = after r3 chety[t]
+      lkaiin     lk = before r3 lkeeol[e]  +  aiin = after r1 saiin[s]
+      lkaiin     lk = before r3 lkeeol[e]  +  aiin = whole r4 aiin[n]
+      okainy     oka = before r1 okal[l]  +  in = after r3 aiin[i]  +  y = after r4 oteeody[d]
+
+f80r.51  ~talkl  // ol 52>52  s 8>8  al 25>7  cheoly 1>1  daiin 41>2  otaly 31>5  otain 11>5  chey 9>3  lkain 2>2  // olom 5>5
+      cheoly     che = before r3 chety[t]  +  ol = after r1 ofol[f]  +  y = after r3 chety[t]
+      daiin      daiin = whole r3 daiin[i]
+      daiin      d = whole r3 d[d]  +  aiin = whole r4 aiin[a]
+      chey       chey = after r3 ofchey[f]
+      chey       che = before r3 chedaiin[d]  +  y = after r1 saly[l]
+      chey       che = before r3 chety[t]  +  y = after r3 chety[t]
+      lkain      lk = before r3 lkeeol[e]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+      lkain      lk = before r3 lkeeol[e]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+
+f80r.52  sol 79>76  tl 20>18  shey 31>29  // ~qoklcheey  // lkaiin 7>7  ol 52>35  olor 14>14  aiin 20>8  y 9>9  daiin 41>9  cheol 7>2  kain 21>2
+      cheol      che = before r3 chety[t]  +  o = whole r2 o[o]  +  l = whole r4 l[l]
+      cheol      che = before r3 chety[t]  +  o = whole r4 o[o]  +  l = whole r2 l[l]
+      kain       k = whole r2 k[k]  +  a = before r3 aiin[i]  +  in = after r3 aiin[i]
+      kain       k = whole r2 k[k]  +  ai = before r3 aiin[i]  +  n = after r3 aiin[i]
+
+f80r.53  lol 131>131  eey 17>17  lchey 16>16  qokal 8>8  cheol 7>5  lchor 5>2  // otlol 2>2
+      lchor      l = whole r2 l[l]  +  chor = after r3 tchor[t]
+      lchor      l = whole r4 l[l]  +  chor = after r3 tchor[t]
+      otlol      ot = before r1 oty[y]  +  l = after r4 otodal[a]  +  ol = after r3 lkeeol[e]
+      otlol      ot = before r3 otal[a]  +  l = after r3 otal[a]  +  ol = after r1 ofol[f]
