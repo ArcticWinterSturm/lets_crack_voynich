@@ -1,0 +1,13 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 1 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: no; 134 lines
+chain: a word of two to 3 stretches of at most 1 piece(s), every stretch behind the first with the mark of one ring on the sign it begins with
+1082 words without a bench; 256 no way of 3 pieces writes at one standing, 826 some way writes
+ring: written of those no way writes | the key changed by a drawn permutation (mean, range) | the key drawn as often as the keys come | the best sign held || the same of the others
+   ring 1:  125 of 256 |  100.5 (73-115) |  112.1 (109-117) |  123 (ch) ||  788 of 826 |  763.1 (673-794) |  790.0 (789-791) |  792 (s)
+        qokchdy 4x, cheedy 3x, sheedy 3x, chotchy 3x, chokchy 3x, qokeedy 2x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, okchdy 2x, opchedy
+   ring 2:   71 of 256 |   74.0 (36-122) |   81.5 (72-98) |  141 (m) ||  592 of 826 |  583.3 (444-756) |  622.9 (604-642) |  801 (k)
+        cheedy 3x, sheedy 3x, qokeedy 2x, qotedy 2x, qotol 2x, olkeedy 2x, qotchdy 2x, qokeedar, qotedal, ykady, chekeody, qopaiin, dsholdaiir, chofchol
+   ring 3:   92 of 256 |   71.0 (34-100) |  101.5 (95-106) |  130 (e) ||  747 of 826 |  647.9 (452-756) |  750.5 (743-756) |  779 (e)
+        cheedy 3x, sheedy 3x, chotchy 3x, chokchy 3x, qokeedy 2x, qotedy 2x, chekchy 2x, qotol 2x, chefchy, qokeedar, qokshd, qotedal, ykady, chekeody
+   ring 4:   90 of 256 |  102.9 (40-137) |  125.5 (122-131) |  145 (e) ||  762 of 826 |  709.5 (561-784) |  769.3 (760-776) |  802 (e)
+        cheedy 3x, sheedy 3x, qokeedy 2x, qotedy 2x, qotol 2x, olkeedy 2x, qotchdy 2x, qokeedar, qokshd, qotedal, ykady, chekeody, qokshy, qopaiin

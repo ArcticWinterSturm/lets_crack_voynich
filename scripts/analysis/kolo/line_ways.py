@@ -73,6 +73,24 @@ Taken     taken --signs ch,sh,k,t,e,o,d: the sign is copied from the wheel like 
 Between   --between: a ring also gives what stands between the marks of its two other discs, a piece out of the
           middle of an item (box.wheel.ways, Between). For wirings, read, dealt, misses, taken, left_out and
           the other commands of one wiring; layouts and never read without it.
+Chain     chain --key last --stretches 3 --most 1: an autokey inside the word. A word is two to --stretches
+          stretches, each of at most --most pieces at one standing; the first stands anywhere, every next is
+          written with the mark of one ring on a sign with the text of the sign written last (--key first: of
+          the sign the stretch begins with, RemoteFox 10 Nov 2026: "zobacek ... nastavis na pismeno co chces
+          zasifrovat"). Per ring the words so written, apart for the words no way writes at one standing and
+          for the others. --key under: of the sign that lay under the mark when the piece before was cut
+          and was left out (one piece a stretch). Nulls by the same code: the key changed word by word to a
+          sign drawn as often as the keys themselves come (this one keeps how many places a key has), and the key sign changed by a permutation of the signs drawn
+          anew (--draws), so the key is still a function of the sign but not the sign itself; beside it the
+          best single sign held for every stretch.
+Turns     turns: the words no way writes at one standing as two stretches with one disc turned between them, cut
+          anywhere: per disc how many words each turn of a grid of half a degree writes, and where the turns a
+          man would make stand among all turns (one to four signs of the row either way, a quarter, a half;
+          RemoteFox: "po ctvrtkach a pulkach, nebo po znacich"). The other turns are the null for those; for the best turn the null is its like over --draws deals, the second
+          stretch of every word taken from another word of as many signs. Turns nearer to none than four
+          degrees are left out of the best: the words were chosen as not written at one standing, the deals not.
+On        --on: the sign the mark of a ring lies on is a piece by itself (box.wheel.ways, On); for the same commands
+          as --between.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -126,6 +144,11 @@ KEYS = {"last": -1, "first": 0}
 LAYOUTS = "1|2|34,1|23|4,12|3|4"
 GRID = 0.5
 APART = 4.0
+WHOLE_MOST = 3
+UNDER = "under"
+CHAIN_KEYS = {"last": "written last", "first": "it begins with", UNDER: "left under the mark of the piece before"}
+ROW = 68
+HUMAN = {**{f"{count:+d} signs of the row": count * 360 / ROW for count in (1, 2, 3, 4, -1, -2, -3, -4)}, "a quarter": 90.0, "a quarter back": -90.0, "a half": 180.0}
 TAKEN = ("at one standing", "turned in front of the sign", "turned behind the sign")
 
 
@@ -139,50 +162,57 @@ def main() -> None:
     rule = cut.Rule(cut.SIGN, args.under)
     print(sources.banner(*[sources.page(name) for name in pages]))
     print(
-        f"discs {args.layouts if args.command in ('layouts', 'never') else args.layout}, the sign under the mark: {args.unders if args.command in ('layouts', 'never') else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; pieces between two marks: {'yes' if args.between else 'no'}; {len(names)} lines"
+        f"discs {args.layouts if args.command in ('layouts', 'never') else args.layout}, the sign under the mark: {args.unders if args.command in ('layouts', 'never') else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; pieces between two marks: {'yes' if args.between else 'no'}; the sign under the mark as a piece: {'yes' if args.on else 'no'}; {len(names)} lines"
     )
 
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
-            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece, args.between), text, name, args.most, turning, heads) for name in names]))
+            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on), text, name, args.most, turning, heads) for name in names]))
     if args.command == "layouts":
         for shown in layouts_of(text, names, args.layouts.split(","), args.unders.split(","), args.most, turning, heads, args.min_piece):
             print(shown, flush=True)
     if args.command == "stepped":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         rngs = [streams.rng(SEED, "line_ways", "stepped", args.pages, args.signs, args.keep_sign, draw) for draw in range(args.draws)]
         print(describe_stepped(wired, text, tuple(sign.strip() for sign in args.signs.split(",")), args.keep_sign, args.most, rngs, args.show))
+    if args.command == "chain":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        rngs = [streams.rng(SEED, "line_ways", "chain", args.pages, args.key, draw) for draw in range(args.draws)]
+        print(describe_chain(wired, text, args.key, args.most, args.stretches, rngs))
+    if args.command == "turns":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        print(describe_turns(wired, text, args.most, args.show, [streams.rng(SEED, "line_ways", "turns", args.pages, draw) for draw in range(args.draws)]))
     if args.command == "taken":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         print(describe_taken(wired, text, [sign.strip() for sign in args.signs.split(",")], args.most, args.show))
     if args.command == "left_out":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         print(describe_left_out(wired, text, [sign.strip() for sign in args.signs.split(",")], [tuple(one.strip().split("+")) for one in args.read_as.split(",") if one.strip()], args.most, args.show))
     if args.command == "never":
         print(describe_never(text, names, args.layouts.split(","), args.unders.split(","), args.most, args.min_piece))
     if args.command == "autokey":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         rngs = [streams.rng(SEED, "line_ways", "autokey", args.pages, args.order, args.key, draw) for draw in range(args.draws)]
         print(describe_autokey(wired, text, args.order, args.key, args.most, rngs))
     if args.command == "orders":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         print(describe_orders(wired, text, args.order, args.most, [streams.rng(SEED, "line_ways", "orders", args.pages, args.order, draw) for draw in range(args.draws)], args.show))
     if args.command == "moved":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         print(describe_moved(wired, text, [row for name in args.table.split(",") for row in pairs_of(Path(name).read_text().splitlines())], args.most, turning))
     if args.command == "dealt":
         wiring = tuple(int(one) for one in args.wiring.split(","))
-        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on)
         print("text      " + describe_wiring(wiring, [read(wired, text, name, args.most, turning, heads) for name in names]))
         for draw in range(args.draws):
             mixed = dealt(text, streams.rng(SEED, "line_ways", "dealt", args.pages, draw))
             print(f"dealt {draw:3d} " + describe_wiring(wiring, [read(wired, mixed, name, args.most, turning, heads) for name in names]))
     if args.command == "misses":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
         print(describe_misses(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.most))
     if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
-        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between)
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on)
         found = [read(wired, text, name, args.most, turning, heads) for name in names]
         print(describe_wiring(wiring, found))
         describe = {"read": describe_line, "benches": describe_benches, "heads": describe_heads}[args.command]
@@ -195,7 +225,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -207,7 +237,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
     parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
     parser.add_argument("--order", default="q", help="orders: the sign at the start of a word taken as an order")
-    parser.add_argument("--key", default="last", choices=sorted(KEYS), help="autokey: which sign of the word before is the key")
+    parser.add_argument("--key", default="last", choices=(*sorted(KEYS), UNDER), help="autokey: which sign of the word before is the key; chain: also under, the sign left under the mark")
     parser.add_argument("--layouts", default=LAYOUTS, help="layouts: the layouts of three discs, comma-separated")
     parser.add_argument("--unders", default=",".join(cut.UNDERS), help="layouts: the rules for the sign under the mark, comma-separated")
     parser.add_argument("--signs", default="ch,sh", help="stepped: the signs inside a word at which the wheel steps")
@@ -215,6 +245,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--keep-sign", action="store_true", help="stepped: the sign begins the second stretch instead of standing off the wheel")
     parser.add_argument("--table", default="", help="moved: the tables of pairs of neighbouring words, comma-separated")
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
+    parser.add_argument("--stretches", type=int, default=3, help="chain: the most stretches a word may have")
+    parser.add_argument("--on", action="store_true", help="the sign the mark of a ring lies on is a piece too, by itself")
     parser.add_argument("--between", action="store_true", help="a ring also gives the pieces between the marks of its two other discs (out of the middle of an item)")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
     return parser.parse_args()
@@ -738,6 +770,179 @@ def describe_left_out(wired: ways.Wired, text: Text, signs: list[str], read_as: 
         out.append(said)
         only = collections.Counter(f"{''.join(one.front[0])}[{sign}]{''.join(one.back[0])}" for one, was, now in zip(words, whole, joined) if now and not was)
         out.append("        written only without it: " + (", ".join(f"{word} {count}x" if count > 1 else word for word, count in only.most_common(max(show, 1) * 8)) or "-"))
+    return "\n".join(out)
+
+
+def unbenched(text: Text) -> list[tuple[str, tuple[knife.Letters, ...]]]:
+    """The words of the text that have spellings and no bench, each with its spellings."""
+    out = []
+    for line in text.lines:
+        for token in line:
+            spellings = text.types[text.type_of[token]]
+            if spellings and not any(sign in BENCHES for spelling in spellings for sign in spelling):
+                out.append((text.words[token], spellings))
+    return out
+
+
+def chained(wired: ways.Wired, letters: knife.Letters, ring: int, turn: dict[str, str], key: str, most: int, stretches: int) -> bool:
+    """Whether the letters are two to `stretches` stretches, the first anywhere, every next with the mark of the ring on the sign `turn` gives for its key sign."""
+
+    if key == UNDER:
+        return chained_under(wired, letters, ring, turn, stretches)
+
+    @functools.cache
+    def rest(start: int, left: int) -> bool:
+        if start == len(letters):
+            return True
+        if not left:
+            return False
+
+        dial = wired.dial_of(ring, turn[letters[start + KEYS[key]]])
+        return dial is not None and any(ways.set_at(wired.ways(letters[start:end], most), dial) and rest(end, left - 1) for end in range(start + 1, len(letters) + 1))
+
+    return any(wired.ways(letters[:end], most) and rest(end, stretches - 1) for end in range(1, len(letters)))
+
+
+def chained_under(wired: ways.Wired, letters: knife.Letters, ring: int, turn: dict[str, str], stretches: int) -> bool:
+    """
+    Whether the letters are two to `stretches` pieces, the first cut anywhere, every next cut with the mark of the
+    ring on the sign `turn` gives for the sign that lay under the mark when the piece before was cut.
+    """
+
+    @functools.cache
+    def rest(start: int, left: int, key: str) -> bool:
+        if start == len(letters):
+            return True
+        dial = wired.dial_of(ring, turn[key]) if left else None
+        if dial is None:
+            return False
+
+        for end in range(start + 1, len(letters) + 1):
+            for way in ways.set_at(wired.ways(letters[start:end], 1), dial):
+                here = dataclasses.replace(way, stand=knife.met(way.stand, dial))
+                if end == len(letters) or any(rest(end, left - 1, sign) for sign in skipped(wired, here)):
+                    return True
+        return False
+
+    return any(rest(end, stretches - 1, sign) for end in range(1, len(letters)) for way in wired.ways(letters[:end], 1) for sign in skipped(wired, way))
+
+
+def skipped(wired: ways.Wired, way: ways.Way) -> frozenset[str]:
+    """
+    The signs that lie under the mark when it cuts the one piece of a way and are left out: the sign of the item
+    right behind a start, right in front of an end; none for a whole item or a piece between two marks.
+
+    Raises:
+        ValueError: A way of more pieces than one, or a rule that does not leave the sign under the mark out.
+    """
+    if len(way.parts) != 1 or wired.rule.under != cut.SKIP:
+        raise ValueError("the sign left under the mark is of one piece under the rule skip")
+
+    part = wired.parts[way.parts[0]]
+    atoms = cut.ring_atoms(part.knife.ring, wired.rule.atom)
+    at = {cut.BEFORE: len(way.pieces[0]), cut.AFTER: -len(way.pieces[0]) - 1}.get(part.kind)
+    return frozenset(atoms[place][at].text for place in wired.sources(way)[0]) if at is not None else frozenset()
+
+
+def describe_chain(wired: ways.Wired, text: Text, key: str, most: int, stretches: int, rngs: list[random.Random]) -> str:
+    """
+    Per ring the words written as a chain of stretches keyed by a sign (written last, begun with, left under the
+    mark), beside two nulls by the same code and the best sign held: the key changed by a drawn permutation of the
+    signs, and the key changed word by word to a sign drawn as often as the keys themselves come.
+    """
+    words = unbenched(text)
+    whole = [any(wired.ways(letters, WHOLE_MOST) for letters in spellings) for _, spellings in words]
+    on_wheel = [atom.text for ring in cut.ROUND_RINGS for atoms in cut.ring_atoms(ring, wired.rule.atom) for atom in atoms]
+    pool = on_wheel if key == UNDER else [sign for _, spellings in words for sign in (spellings[0][:-1] if key == "last" else spellings[0][1:])]
+    signs = sorted({sign for _, spellings in words for letters in spellings for sign in letters} | set(on_wheel if key == UNDER else ()))
+    same = [{sign: sign for sign in signs}] * len(words)
+    mixed = [[dict(zip(signs, rng.sample(signs, len(signs))))] * len(words) for rng in rngs]
+    dealt_keys = [[{sign: rng.choice(pool) for sign in signs} for _ in words] for rng in rngs]
+    held = [[{sign: one for sign in signs}] * len(words) for one in signs]
+
+    @functools.cache
+    def written(index: int, ring: int, turn: tuple[tuple[str, str], ...]) -> bool:
+        return any(chained(wired, letters, ring, dict(turn), key, most, stretches) for letters in words[index][1])
+
+    def count(ring: int, members: list[int], turns: list[dict[str, str]]) -> int:
+        return sum(written(index, ring, tuple(sorted(turns[index].items()))) for index in members)
+
+    def spread(counts: list[int]) -> str:
+        return f"{sum(counts) / len(counts):6.1f} ({min(counts)}-{max(counts)})" if counts else "-"
+
+    out = [
+        f"chain: a word of two to {stretches} stretches of at most {most} piece(s), every stretch behind the first with the mark of one ring on the sign {CHAIN_KEYS[key]}",
+        f"{len(words)} words without a bench; {whole.count(False)} no way of {WHOLE_MOST} pieces writes at one standing, {whole.count(True)} some way writes",
+        "ring: written of those no way writes | the key changed by a drawn permutation (mean, range) | the key drawn as often as the keys come | the best sign held || the same of the others",
+    ]
+    for ring in cut.ROUND_RINGS:
+        said = f"   ring {ring}:"
+        for group in (False, True):
+            members = [index for index, one in enumerate(whole) if one == group]
+            best = max(((count(ring, members, turns), turns[0][signs[0]]) for turns in held), default=(0, "-"))
+            said += (
+                f" {count(ring, members, same):4d} of {len(members)} | {spread([count(ring, members, turns) for turns in mixed])} | {spread([count(ring, members, turns) for turns in dealt_keys])} | {best[0]:4d} ({best[1]})"
+                + (" ||" if not group else "")
+            )
+        out.append(said)
+        shown = collections.Counter(word for index, (word, _) in enumerate(words) if not whole[index] and count(ring, [index], same))
+        out.append("        " + (", ".join(f"{word} {times}x" if times > 1 else word for word, times in shown.most_common(14)) or "-"))
+    return "\n".join(out)
+
+
+def describe_turns(wired: ways.Wired, text: Text, most: int, show: int, rngs: list[random.Random]) -> str:
+    """
+    Per disc the words no way writes at one standing that two stretches with that disc turned write, by the turn;
+    the turns a man would make among all turns; beside the best turn, the best turn of every deal, in which the
+    second stretch of a word is that of another word of as many signs, cut at the same place.
+    """
+    words = [(word, spellings) for word, spellings in unbenched(text) if not any(wired.ways(letters, most) for letters in spellings)]
+    grid = [(index + 0.5) * GRID for index in range(round(360 / GRID))]
+    known: dict[tuple[knife.Letters, knife.Letters, int], frozenset[int]] = {}
+    far = frozenset(index for index, angle in enumerate(grid) if APART <= angle <= 360 - APART)
+    by_length: dict[int, list[int]] = collections.defaultdict(list)
+    for index, (_, spellings) in enumerate(words):
+        by_length[len(spellings[0])].append(index)
+    deals = []
+    for rng in rngs:
+        partner = list(range(len(words)))
+        for group in by_length.values():
+            for index, other in zip(group, rng.sample(group, len(group))):
+                partner[index] = other
+        deals.append(partner)
+
+    def turns(front: knife.Letters, back: knife.Letters, turner: int) -> frozenset[int]:
+        if (front, back, turner) not in known:
+            found = ways.steps(wired.ways(front, most), wired.ways(back, most), turner)
+            known[(front, back, turner)] = frozenset(index for index, angle in enumerate(grid) if any(arcs.holds(one, angle) for one in found))
+        return known[(front, back, turner)]
+
+    def written(partner: list[int], turner: int) -> list[frozenset[int]]:
+        out = []
+        for index, (_, spellings) in enumerate(words):
+            pairs = [(letters, other) for letters in spellings for other in words[partner[index]][1] if len(other) == len(letters)]
+            out.append(frozenset().union(*(turns(letters[:end], other[end:], turner) for letters, other in pairs for end in range(1, len(letters)))))
+        return out
+
+    out = [f"turns: {len(words)} words no way of {most} pieces writes at one standing, as two stretches cut anywhere with one disc turned between them"]
+    for turner in range(knife.DISCS):
+        own = written(list(range(len(words))), turner)
+        counts = collections.Counter(at for one in own for at in one)
+        ranked = sorted((counts[index] for index in far), reverse=True)
+        best = [max((count for at, count in collections.Counter(at for one in written(partner, turner) for at in one).items() if at in far), default=0) for partner in deals]
+        out += [
+            "",
+            f"   disc {turner} turns: the best turn writes {ranked[0]}, the median turn {ranked[len(ranked) // 2]}, the worst {ranked[-1]}"
+            + (f" | the best turn of each deal {sum(best) / len(best):.1f} ({min(best)}-{max(best)})" if best else ""),
+            "      the turn: words written | the share of all turns that write as many or more",
+        ]
+        for name, angle in HUMAN.items():
+            here = counts[int((angle % 360) / GRID) % len(grid)]
+            out.append(f"      {name:22s} {angle:+7.1f}  {here:4d} | {100 * sum(one >= here for one in ranked) / len(ranked):5.1f} %")
+        tops = sorted(far, key=lambda index: (-counts[index], index))[: max(show, 1) * 2]
+        out.append("      the best turns: " + ", ".join(f"{(grid[index] + 180) % 360 - 180:+.2f} ({counts[index]})" for index in tops))
+        shown = collections.Counter(word for (word, _), one in zip(words, own) if tops and tops[0] in one)
+        out.append("      at the best turn: " + (", ".join(f"{word} {count}x" if count > 1 else word for word, count in shown.most_common(max(show, 1) * 8)) or "-"))
     return "\n".join(out)
 
 

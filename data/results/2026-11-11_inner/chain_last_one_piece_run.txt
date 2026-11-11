@@ -1,0 +1,13 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 1 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: no; 134 lines
+chain: a word of two to 3 stretches of at most 1 piece(s), every stretch behind the first with the mark of one ring on the sign written last
+1082 words without a bench; 256 no way of 3 pieces writes at one standing, 826 some way writes
+ring: written of those no way writes | the key changed by a drawn permutation (mean, range) | the key drawn as often as the keys come | the best sign held || the same of the others
+   ring 1:  109 of 256 |  105.8 (68-117) |  113.0 (110-120) |  123 (ch) ||  788 of 826 |  761.1 (693-790) |  789.6 (786-792) |  792 (s)
+        qokchdy 4x, cheedy 3x, sheedy 3x, qokeedy 2x, qotedy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, okchdy 2x, opchedy, chap, qokeedar, qokshd
+   ring 2:   67 of 256 |   70.0 (32-115) |   65.3 (59-72) |  141 (m) ||  588 of 826 |  594.0 (490-721) |  561.9 (535-585) |  801 (k)
+        cheedy 3x, sheedy 3x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, opchedy, chefchy, qokeedar, chekeody, qopaiin, qokchedy, dalshedy, kcheody
+   ring 3:   97 of 256 |   74.0 (37-109) |   99.8 (94-106) |  130 (e) ||  758 of 826 |  658.5 (552-755) |  739.2 (730-755) |  779 (e)
+        cheedy 3x, sheedy 3x, chotchy 3x, chokchy 3x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, chap, chefchy, qokshd, qotedal
+   ring 4:   77 of 256 |   91.3 (44-133) |  108.9 (101-117) |  145 (e) ||  700 of 826 |  691.0 (623-782) |  726.5 (713-748) |  802 (e)
+        cheedy 3x, sheedy 3x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, chefchy, qokeedar, qokshd, qotedal, ykady, chekeody, qokshy

@@ -36,6 +36,8 @@ Between   a piece out of the middle of an item: a ring of a wheel of three discs
           other discs, and what stands between the two lines is cut by them together (RemoteFox 10 Nov 2026:
           "dalsi zobacky a rotace dalsich disku rikaji co mas uriznout z ktereho slova"). middles() gives every
           such piece with its standings; both leads of the ring are held, so the wheel stands in one place.
+On        the sign the line of a knife lies on, taken as a piece by itself (lying() by place: lain()). Under the
+          rule skip that sign belongs to no piece in front of the line or behind it.
 Markers   with the two parts of a program between different pairs of discs, moving a marker along its disc turns
           the whole picture and changes no chain: only the rings cut and the discs that turn matter there.
 """
@@ -290,6 +292,16 @@ def lying(knife: Knife, text: str, atom: str = cut.SIGN) -> Arcs:
     return arcs.merged(found)
 
 
+def lain(knife: Knife, text: str, atom: str = cut.SIGN) -> dict[int, Arcs]:
+    """lying() by the place of the ring whose atom the marker lies on."""
+    found: dict[int, list[Arc]] = {}
+    for place, atoms in enumerate(cut.ring_atoms(knife.ring, atom)):
+        for one in atoms:
+            if one.text == text:
+                found.setdefault(place, []).append(arcs.arc(knife.marker.angle - one.end, knife.marker.angle - one.start))
+    return {place: arcs.merged(lines) for place, lines in found.items()}
+
+
 def met(one: Stand, other: Stand) -> Stand:
     """The standings of both."""
     return tuple(arcs.common(a, b) for a, b in zip(one, other))
@@ -420,6 +432,17 @@ class Part:
     def __post_init__(self) -> None:
         if self.kind not in KINDS:
             raise ValueError(f"a part takes the piece {', '.join(KINDS)}, not {self.kind!r}")
+
+    def describe(self) -> str:
+        return f"{self.kind} {self.knife.describe()}"
+
+
+@dataclass(frozen=True)
+class On:
+    """One piece of a word: the sign the knife's line lies on, by itself."""
+
+    knife: Knife
+    kind: str = cut.ON
 
     def describe(self) -> str:
         return f"{self.kind} {self.knife.describe()}"

@@ -1,0 +1,13 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 1 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; 134 lines
+chain: a word of two to 3 stretches of at most 1 piece(s), every stretch behind the first with the mark of one ring on the sign left under the mark of the piece before
+1082 words without a bench; 256 no way of 3 pieces writes at one standing, 826 some way writes
+ring: written of those no way writes | the key changed by a drawn permutation (mean, range) | the key drawn as often as the keys come | the best sign held || the same of the others
+   ring 1:   98 of 256 |   80.1 (41-109) |   94.0 (87-103) |  114 (ch) ||  784 of 826 |  744.9 (628-783) |  771.2 (761-779) |  784 (ch)
+        qokchdy 4x, qokeedy 2x, qotedy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, okchdy 2x, opchedy, chap, qokeedar, qokshd, okchody, qotedal
+   ring 2:  102 of 256 |  100.6 (54-128) |  105.6 (99-112) |  131 (@171;) ||  762 of 826 |  751.5 (608-792) |  760.0 (747-769) |  793 (k)
+        chotchy 3x, chokchy 3x, qokeedy 2x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, okchdy 2x, chap, chefchy, qokeedar, okchody
+   ring 3:  105 of 256 |   64.8 (27-89) |   92.0 (85-98) |  116 (e) ||  770 of 826 |  698.8 (594-753) |  754.6 (748-763) |  769 (d)
+        chotchy 3x, chokchy 3x, qokeedy 2x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, okchdy 2x, opchedy, chap, qokeedar, qokshd, okchody, qotedal
+   ring 4:  118 of 256 |   97.7 (54-129) |  121.2 (116-126) |  131 (e) ||  775 of 826 |  751.6 (669-791) |  784.1 (779-790) |  793 (e)
+        qokchdy 4x, chotchy 3x, chokchy 3x, qokeedy 2x, qotedy 2x, chekchy 2x, qotol 2x, dcheol 2x, olkeedy 2x, qotchdy 2x, okchdy 2x, opchedy, chap, chefchy

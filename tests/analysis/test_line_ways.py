@@ -190,3 +190,34 @@ def test_taken_says_where_the_wheel_turned_in_a_word_and_what_the_sign_is_copied
     assert shown[2].endswith(": -") and "in 1 of 1 words the sign comes only by itself" in shown[3] and "ch = before r3 chety 1" in shown[3] and "ch = before r3 chedaiin 1" in shown[3]
     assert shown[5].strip() == "ok|chdy" and shown[8].strip() == "okch|dy"
     assert shown[9].startswith("   e       1 words:    1 (100 %)")
+
+
+def test_a_chain_is_stretches_each_keyed_by_the_sign_written_before_it(wired):
+    spelled = [("o", "k", "ch", "d", "y"), ("o", "k", "e", "d", "y"), ("ch", "o", "l"), ("o", "ckh", "y")]
+    text = Text(["okchdy", "okedy", "chol", "ockhy"], ["x.1"], [[0, 1, 2, 3]], [(one,) for one in spelled], [0, 1, 2, 3])
+    signs = sorted({sign for letters in spelled[:3] for sign in letters})
+    same = {sign: sign for sign in signs}
+    rngs = [random.Random(draw) for draw in range(3)]
+    shown = line_ways.describe_chain(wired, text, "last", 1, 3, rngs).splitlines()
+
+    assert [word for word, _ in line_ways.unbenched(text)] == ["okchdy", "okedy", "chol"], "a word with a bench is left out"
+    assert not line_ways.chained(wired, spelled[1], 2, {sign: "q" for sign in signs}, "last", 1, 3), "the row has no q to set the mark on"
+    assert line_ways.chained(wired, spelled[1], 2, same, "last", 1, 3) == any(
+        wired.ways(spelled[1][:first], 1)
+        and ways.set_at(wired.ways(spelled[1][first:second], 1), wired.dial_of(2, spelled[1][first - 1]))
+        and (second == 5 or ways.set_at(wired.ways(spelled[1][second:], 1), wired.dial_of(2, spelled[1][second - 1])))
+        for first in range(1, 5)
+        for second in range(first + 1, 6)
+    )
+    assert shown[1] == "3 words without a bench; 1 no way of 3 pieces writes at one standing, 2 some way writes"
+    assert len(shown) == 3 + 2 * 4 and shown[3].startswith("   ring 1:") and " of 1 | " in shown[3] and " of 2 | " in shown[3]
+
+
+def test_turns_count_the_words_two_stretches_write_at_every_turn_of_a_disc(wired):
+    spelled = [("o", "k", "ch", "d", "y"), ("o", "k", "e", "d", "y")]
+    text = Text(["okchdy", "okedy"], ["x.1"], [[0, 1]], [(one,) for one in spelled], [0, 1])
+    shown = line_ways.describe_turns(wired, text, 3, 3, [random.Random(1)]).splitlines()
+
+    assert shown[0].startswith("turns: 1 words no way of 3 pieces writes at one standing")
+    assert sum(line.startswith("   disc ") for line in shown) == 3 and sum("signs of the row" in line for line in shown) == 3 * 8
+    assert all("the best turn writes 1" in line for line in shown if line.startswith("   disc ")), "okchdy is ok + chdy with any one disc turned"

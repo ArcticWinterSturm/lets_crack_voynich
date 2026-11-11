@@ -151,3 +151,20 @@ def test_a_piece_between_two_marks_lies_between_their_lines_and_holds_the_wheel(
                     checked += 1
     assert checked > 20
     assert {wheel.item(way.parts[0], place) for way in wheel.ways(("ch",), 1) for place in wheel.sources(way)[0]} >= {"r3 tchor", "r1 pchchy", "r3 ofchey", "r1 soefchees"}
+
+
+def test_the_sign_under_a_mark_is_a_piece_by_itself_when_asked_for():
+    wheel = ways.Wired(LAYOUT, (1, 2, 2, 0), RULE, on=True)
+    plain = ways.Wired(LAYOUT, (1, 2, 2, 0), RULE)
+    lying = [way for way in wheel.ways(("ch",), 1) if wheel.parts[way.parts[0]].kind == cut.ON]
+    checked = 0
+    for word in (("ch",), ("e",), tuple("qokar"), ("o", "k", "ch", "d", "y")):
+        assert set(plain.ways(word)) <= set(wheel.ways(word))
+        for way in random.Random(1111).sample(found := wheel.ways(word), min(len(found), 20)):
+            stood = disc.Wheel(LAYOUT, turns=knife.standing(way.stand))
+            for index, letters in zip(way.parts, way.pieces):
+                if wheel.parts[index].kind == cut.ON:
+                    assert tuple(atom.text for atom in knife.under(stood, wheel.parts[index].knife, cut.SIGN).through) == letters, wheel.describe(way)
+                    checked += 1
+    assert checked > 10
+    assert {wheel.item(way.parts[0], place) for way in lying for place in wheel.sources(way)[0]} == {"r1 soefchees", "r1 pchchy", "r3 ofchey", "r3 chedaiin", "r3 chety", "r3 tchor"}
