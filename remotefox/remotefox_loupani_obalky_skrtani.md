@@ -180,6 +180,22 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 - Hypotéza dál (agentka kola): pětina slov bez způsobu je pod každým rozvržením skoro stejně velká. Jestli jsou to tatáž slova, je to seznam míst, kde písař dělá něco jiného.
 - Podrobně: [rozvržení](../data/results/2026-11-11_layouts/README.md).
 
+## Dopsáno 11. 11.: slova, která nejdou napsat nikdy, a `ch` uvnitř slova
+
+> !! (RemoteFox, 11. 11. ~15:20) „cilem je nejak rozbalit tu obalku, pripominam. pokud slova nejdou napsat nikdy, neco nechapeme na zpusobu jak se to kolo pouziva a musime se nejak dostat k tomu jak to ma fungovat“
+
+- **Seznam:** 161 slov z 1 175 nenapíše žádná z 240 kombinací rozvržení, pravidla a zapojení. Skoro všechna jsou v textu jen jednou.
+- **Co mají společného:** `ch` nebo `sh` uvnitř slova má 58 % z nich, z ostatních slov 14 %. Nejčastější jediná úprava, která slovo napíše, je vypustit vnitřní `ch`.
+- **Kolo `ch` skoro nenabízí.** V textu čtyř stránek je to sedmý nejčastější znak (382 z 5 348), na kole stojí na 7 místech z 386 (`soefchees`, `pchchy`, `ofchey`, `chedaiin`, `chety`, `tchor`). Řada sedmnácti nemá `ch`, `sh` ani `q` vůbec.
+- **Bez `ch` je zbytek obyčejné slovo kola.** Ze 164 slov s `ch` uvnitř se celých napíše 40 %, bez `ch` 75 %. U ostatních znaků vynechání skoro nepomůže: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %. Drží to bez f66r, s jiným zapojením i pod jiným rozvržením.
+- **Staré čtení `ch` = `ee` to nevysvětlí:** s ním se napíše nejmíň slov (29 %).
+- Na slovech: `qok[ch]dy` 4×, `chot[ch]y` 3×, `chok[ch]y` 3×, `ok[ch]dy`, `ok[ch]ody`, `otal[ch]al`, `d[ch]ol`, `qot[ch]y`. Zbytek (`qokdy`, `okdy`, `okody`, `otalal`, `dol`, `qoty`) kolo píše běžně.
+- Čtu to tak (agentka kola), že `ch` uvnitř slova není kus opsaný z kola s okolím, ale něco přidaného k obyčejnému slovu, tak jako lavice. Co to je, z toho neplyne. Pevný krok jednoho disku na místě `ch` se neukázal, ale ten tvar ho ani neměl jak ukázat.
+
+> ?? Hypotéza k vyzkoušení (agentka kola): text má sedm glyfů, které kolo jako jednotlivé znaky nedá (`q`, `ch`, `sh`, čtyři lavice), a řada má šest zvláštních znaků, které text nepíše nikdy (`v`, `x`, 169v, 170, 171, 172). Písař možná zvláštní znak pod značkou nepíše jeho tvarem, ale jako `ch`, `sh` nebo `q`.
+
+- Podrobně: [seznam slov](../data/results/2026-11-11_never/README.md), [`ch` vynechané](../data/results/2026-11-11_left_out/README.md), [pevný krok](../data/results/2026-11-11_stepped/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
