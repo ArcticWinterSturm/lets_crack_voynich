@@ -239,6 +239,24 @@ Zkoušeno na 256 slovech, která kolo při jedné poloze nenapíše.
 
 - Podrobně: [čtyři nápady](../data/results/2026-11-11_inner/README.md).
 
+## Dopsáno 11. 11.: druhá hodina, na čem leží značky
+
+> !! (RemoteFox, 11. 11. 18:46) „ok, mas dalsi hodinu“
+
+- **Výpis, na čem leží která značka** (`line_ways.py marks`). Ř. 5 f66r: přes šest slov `qokeeody qokeody qokeody qokar sheky qokeeody` leží značka disku prstence 3 pořád na `d` řady a na `a` v `qokar`; hýbe se jen disk prstence 4, o jeden znak tam a zpět (`t`, 169v, 169v, …, `t`; v řadě sousedé).
+- **`q`-slova přišpendlí disk prstence 3:** `q` je na kole jen v `qokar`. Jenže 48 ze 112 `q`-slov kolo při jedné poloze nenapíše, a jsou to ta nejběžnější (`qokeedy`, `qotedy`, `qokchdy`).
+- **Který disk se mezi slovy točí, z toho nepoznám:** vypadá to na prostřední, ale slova rozdaná náhodně po stránce dávají stejná čísla. Vlastnost solveru.
+- **`-eedy` na kole není.** Kolo má `-eody` (`oteeody`), ne `-eedy` ani `-edy`. Vložit `o` nebo `e` dovnitř kusu napíše 32 slov (`chee[o]dy`, `shee[o]dy`, `qokee[o]dy`, `olkee[o]dy`).
+- **Přeskočený znak pod druhou značkou: ne.** Při poloze, která slovo s vloženým znakem píše, na tom znaku žádný zvláštní znak soustavně neleží (nejvýš u 4 z 38 slov).
+- **Všechny zvláštní znaky disku jako značky naráz: ne.** Napíšou 122 z 256 zbylých slov, stejný počet značek na náhodných znacích 121,8 (110–130).
+
+- **Jedno pootočení pro rodinu `-eedy`: ne.** 31 slov rozdělených před `dy`: nejlepší pootočení napíše 22, `dy` za náhodnými jinými začátky 21,1 (16–26).
+- **Vložit `o` nebo `e`** dovnitř kusu pomůže 18 a 14 slovům (v odrážce výš sečteno jako 32; slovo může být v obou).
+
+> ?? Čtu to tak (agentka kola): krátké kusy (`dy`, `y`, `o`) leží na kole všude. Každý tvar, který je dovolí při druhé poloze, napíše skoro cokoli; každý, který je nedovolí, nenapíše pětinu slov. Další tvar naslepo nemá smysl; stojí za to projít se skenem v ruce místa, kde se text od kola liší nejmíň: `-eedy` proti `-eody` a `ch` uvnitř slova.
+
+- Podrobně: [na čem leží značky](../data/results/2026-11-11_marks/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).

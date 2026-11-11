@@ -8,7 +8,7 @@ otazka = "Čím je svázaný pohyb kola uvnitř slova, když volné pootočení 
 mira = "Počet slov napsaných daným tvarem vedle nuly týmž kódem (klíč tažený z téhož rozdělení; přeházená abeceda; ostatní úhly; ostatní znaky)."
 nula = "Řetěz: klíč změněný slovo od slova na znak tažený tak často, jak klíče přicházejí (20 losů), vedle toho přeházená abeceda a nejlepší jeden držený znak. Pootočení: ostatní úhly mřížky; nula se slepenými slovy je vychýlená a nečte se. Znak pod značkou: ostatní znaky týmž kódem."
 kontrola = "Zasazený text ne. `tests/analysis/test_line_ways.py` (řetěz proti ručnímu rozpisu), `tests/box/wheel/test_ways.py` (znak pod značkou proti skutečnému kolu)."
-skript = "scripts/analysis/kolo/line_ways.py chain|turns, přepínač --on; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
+skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on a --on-signs; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
 commit = "322a50dd"
 verdikt = "autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. Řetěz, 256 slov, podle prstence: klíč znak právě napsaný 109 / 67 / 97 / 77 proti 113,0 / 65,3 / 99,8 / 108,9. Pootočení o 1–4 znaky řady, čtvrtku, půlku nevyčnívá nad ostatní úhly. Znak pod značkou jako kus: slova s `ch` uvnitř celá 40 → 51 %, ostatní znaky +4 až +6 bodů; u 11 z 18 nově napsaných je tím kusem `ch`, u `sh` 4 ze 4, u sedmi dalších znaků 3 ze 110."
@@ -59,13 +59,13 @@ Solver znak, na kterém leží značka, zahazuje. Tady je to samostatný kus o j
 
 - Na stránkách (`wirings --on`, 1,2,2,0): členů bez způsobu 257 → 209, přetržení 454 → 371. Způsobů je ale čtyřikrát víc (17 779 → 69 487) a slov s jediným způsobem míň (92 → 27): je to volnější solver.
 - Rozdíl mezi `ch`/`sh` a ostatními je v posledním sloupci. Střízlivý výklad: `k`, `t`, `e`, `o`, `d`, `l`, `a` stojí na kole i jako samostatné položky, takže je nový kus nepotřebuje; `ch` a `sh` samostatně skoro nestojí. Kus z prostředka mezi dvěma značkami dal holé `ch` také a přidal jen dvě slova; tenhle přidal osmnáct, protože drží jednu vzájemnou polohu místo dvou.
-- Počty jsou malé a běh `taken --on` nedoběhl v limitu; čísla jsou ze sondy (`on_whole_probe_run.txt`), příkaz v repu zatím není.
+- Počty jsou malé. Čísla jsou z `line_ways.py gain --on` (`gain_on_four_pages_run.txt`); `taken --on` v limitu nedoběhl.
 
-## 5. Pod značkou se píše jen `ch` a `sh`: slabé (sonda)
+## 5. Pod značkou se píše jen `ch` a `sh`: slabé
 
-Užší podoba bodu 4 (`ways.Wired(on=True, on_signs={ch, sh})`). Členů bez způsobu 257 → 230, přetržení 454 → 420, způsobů jen o osminu víc (17 779 → 19 933). Slova s `ch` uvnitř celá 40 → 46 %, se `sh` 40 → 45 %; ale i `k` 66 → 69 % a `t` 67 → 71 %, takže rozdíl proti ostatním znakům je malý. `qokchdy` a `okchdy` se nenapíšou dál.
+Užší podoba bodu 4 (`line_ways.py gain --on --on-signs ch,sh`). U `ch` je novým kusem samo `ch` v 5 z 11 nově napsaných slov, u `sh` ve 3 ze 3, u ostatních znaků v žádném. Členů bez způsobu 257 → 230, přetržení 454 → 420, způsobů jen o osminu víc (17 779 → 19 933). Slova s `ch` uvnitř celá 40 → 46 %, se `sh` 40 → 45 %; ale i `k` 66 → 69 % a `t` 67 → 71 %, takže rozdíl proti ostatním znakům je malý. `qokchdy` a `okchdy` se nenapíšou dál.
 
-Na slovech: `chotchy` a `chokchy` (po 3×) jdou napsat při jedné poloze jako `ch` pod značkou na `pchchy` + `ot` / `ok` z prstence 3 + `chy`, konec téhož `pchchy` od téže značky. Výpis `on_ch_sh_probe_run.txt`.
+Na slovech: `chotchy` a `chokchy` (po 3×) jdou napsat při jedné poloze jako `ch` pod značkou na `pchchy` + `ot` / `ok` z prstence 3 + `chy`, konec téhož `pchchy` od téže značky. Výpis `gain_on_ch_sh_four_pages_run.txt`.
 
 ## Hypotéza dál (agentka kola)
 
@@ -75,4 +75,4 @@ Pravidlo „znak pod značkou se vynechá“ nemusí platit vždy. Jeho věta z 
 
 - `chain_last_one_piece_run.txt`, `chain_first_one_piece_run.txt`, `chain_under_run.txt`
 - `turns_four_pages_run.txt`
-- `wirings_on_four_pages_run.txt`, `on_whole_probe_run.txt`, `on_ch_sh_probe_run.txt`
+- `wirings_on_four_pages_run.txt`, `gain_on_four_pages_run.txt`, `gain_on_ch_sh_four_pages_run.txt`
