@@ -46,6 +46,23 @@ Autokey   autokey --order q --key last: the dial changes from word to word (Remo
 Layouts   layouts: the same row of ways under every layout of three discs (--layouts), every rule for the sign
           under the mark (--unders) and every wiring: which of them write the lines given at all. The
           layout 12|3|4 and the wiring are assumptions of the solver, not RemoteFox's word.
+Never     never: the members no way writes under any layout, rule and wiring (--layouts, --unders), each with
+          what would write it and under how many of the combinations: one piece more, one sign left out, two
+          neighbouring signs changed over. RemoteFox 11 Nov 2026: "pokud slova nejdou napsat nikdy, neco
+          nechapeme na zpusobu jak se to kolo pouziva". A list of places to look at, not a verdict.
+Stepped   stepped --signs ch,sh: a word with one of these signs inside is two stretches, what stands in front
+          of the sign and what stands behind it (the sign itself not written from the wheel, as a bench; with
+          --keep-sign the sign begins the second stretch), each written at its own standing, and between the
+          two one disc turns by a step that is the same for all the words. Per disc: how many words are
+          written at each turn (a grid of half a degree), the turns that write most. Null by the same code:
+          the second stretches dealt anew among the words, each deal with its own best turn. A fixed step
+          shows as one turn that writes more words than the best turn of the deals.
+Left out  left_out --signs ch,sh,k,e,o,d,l --read-as e,o,k,y: for every sign by itself the words that have it
+          inside: how many a way writes whole, how many with the sign left out and the rest read as one
+          word, how many as two stretches at one standing, how many with the sign read as each of --read-as
+          (`e+e` is two signs). A sign the wheel copies like the others loses little when left out; a sign
+          that is not copied from the wheel leaves an ordinary word behind. The same code for every sign,
+          so the other signs are the measure for the one asked about; a shorter word is easier to write.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -71,11 +88,13 @@ import sys
 import random
 from pathlib import Path
 import argparse
+import functools
 import itertools
 import collections
 import dataclasses
 from dataclasses import dataclass
 from collections.abc import Iterator
+from collections.abc import Callable
 
 from box import sources
 from box.wheel import cut
@@ -95,6 +114,8 @@ INSIDE = "an inner"
 ANYWHERE = -1
 KEYS = {"last": -1, "first": 0}
 LAYOUTS = "1|2|34,1|23|4,12|3|4"
+GRID = 0.5
+APART = 4.0
 
 
 def main() -> None:
@@ -107,7 +128,7 @@ def main() -> None:
     rule = cut.Rule(cut.SIGN, args.under)
     print(sources.banner(*[sources.page(name) for name in pages]))
     print(
-        f"discs {args.layouts if args.command == 'layouts' else args.layout}, the sign under the mark: {args.unders if args.command == 'layouts' else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; {len(names)} lines"
+        f"discs {args.layouts if args.command in ('layouts', 'never') else args.layout}, the sign under the mark: {args.unders if args.command in ('layouts', 'never') else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; {len(names)} lines"
     )
 
     if args.command == "wirings":
@@ -116,6 +137,15 @@ def main() -> None:
     if args.command == "layouts":
         for shown in layouts_of(text, names, args.layouts.split(","), args.unders.split(","), args.most, turning, heads, args.min_piece):
             print(shown, flush=True)
+    if args.command == "stepped":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        rngs = [streams.rng(SEED, "line_ways", "stepped", args.pages, args.signs, args.keep_sign, draw) for draw in range(args.draws)]
+        print(describe_stepped(wired, text, tuple(sign.strip() for sign in args.signs.split(",")), args.keep_sign, args.most, rngs, args.show))
+    if args.command == "left_out":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        print(describe_left_out(wired, text, [sign.strip() for sign in args.signs.split(",")], [tuple(one.strip().split("+")) for one in args.read_as.split(",") if one.strip()], args.most, args.show))
+    if args.command == "never":
+        print(describe_never(text, names, args.layouts.split(","), args.unders.split(","), args.most, args.min_piece))
     if args.command == "autokey":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         rngs = [streams.rng(SEED, "line_ways", "autokey", args.pages, args.order, args.key, draw) for draw in range(args.draws)]
@@ -151,7 +181,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -166,6 +196,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--key", default="last", choices=sorted(KEYS), help="autokey: which sign of the word before is the key")
     parser.add_argument("--layouts", default=LAYOUTS, help="layouts: the layouts of three discs, comma-separated")
     parser.add_argument("--unders", default=",".join(cut.UNDERS), help="layouts: the rules for the sign under the mark, comma-separated")
+    parser.add_argument("--signs", default="ch,sh", help="stepped: the signs inside a word at which the wheel steps")
+    parser.add_argument("--read-as", default="", help="left_out: what the sign is read as instead, comma-separated; e+e is two signs")
+    parser.add_argument("--keep-sign", action="store_true", help="stepped: the sign begins the second stretch instead of standing off the wheel")
     parser.add_argument("--table", default="", help="moved: the tables of pairs of neighbouring words, comma-separated")
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
@@ -569,18 +602,11 @@ def describe_misses(wired: ways.Wired, lines: list[Line], most: int) -> str:
                 continue
 
             missed += 1
-            found = []
-            if any(written(spelling, most + 1) for spelling in spellings):
-                found.append("one piece more")
-            for spelling in spellings:
-                for at, sign in enumerate(spelling):
-                    if written(spelling[:at] + spelling[at + 1 :]):
-                        where = FIRST if at == 0 else LAST if at + 1 == len(spelling) else INSIDE
-                        found.append(f"without {where} {sign}")
-                        left_out[(where, sign)] += 1
-                for at in range(len(spelling) - 1):
-                    if spelling[at] != spelling[at + 1] and written(spelling[:at] + (spelling[at + 1], spelling[at]) + spelling[at + 2 :]):
-                        found.append(f"{spelling[at]} and {spelling[at + 1]} changed over")
+            found = helps_of(spellings, written, most)
+            for one in found:
+                if one.startswith("without "):
+                    where, sign = one.removeprefix("without ").rsplit(" ", 1)
+                    left_out[(where, sign)] += 1
             found = list(dict.fromkeys(found))
             kinds = {"one piece more" if one == "one piece more" else "changed over" if one.endswith("changed over") else " ".join(one.split(" ")[:3]) for one in found}
             helps.update(kinds or {"nothing"})
@@ -589,6 +615,198 @@ def describe_misses(wired: ways.Wired, lines: list[Line], most: int) -> str:
     head += [f"   {count:4d}  {kind}" for kind, count in helps.most_common()]
     head.append("   the sign left out: " + ", ".join(f"{where} {sign} {count}x" for (where, sign), count in left_out.most_common(24)))
     return "\n".join([*head, "", *out])
+
+
+def helps_of(spellings: tuple[knife.Letters, ...], written: Callable[[knife.Letters, int], bool], most: int) -> list[str]:
+    """
+    What would make a member written, once for every spelling it holds for: one piece more, one sign of it left
+    out (the first, the last, an inner one), two neighbouring signs changed over.
+    """
+    found = []
+    if any(written(spelling, most + 1) for spelling in spellings):
+        found.append("one piece more")
+    for spelling in spellings:
+        for at, sign in enumerate(spelling):
+            if written(spelling[:at] + spelling[at + 1 :], most):
+                where = FIRST if at == 0 else LAST if at + 1 == len(spelling) else INSIDE
+                found.append(f"without {where} {sign}")
+        for at in range(len(spelling) - 1):
+            if spelling[at] != spelling[at + 1] and written(spelling[:at] + (spelling[at + 1], spelling[at]) + spelling[at + 2 :], most):
+                found.append(f"{spelling[at]} and {spelling[at + 1]} changed over")
+    return found
+
+
+def describe_stepped(wired: ways.Wired, text: Text, signs: tuple[str, ...], keep: bool, most: int, rngs: list[random.Random], show: int) -> str:
+    """
+    The words with one of the signs inside as two stretches with one disc turned between them: per disc the count of
+    words written at each turn of a grid, beside the second stretches dealt anew among the words.
+    """
+    words = parted(text, signs, keep)
+    grid = [(index + 0.5) * GRID for index in range(round(360 / GRID))]
+    known: dict[tuple[tuple[knife.Letters, ...], tuple[knife.Letters, ...], int], frozenset[int]] = {}
+
+    def found(spellings: tuple[knife.Letters, ...]) -> list[ways.Way]:
+        return [way for letters in spellings for way in wired.ways(letters, most)]
+
+    def turns(front: tuple[knife.Letters, ...], back: tuple[knife.Letters, ...], turner: int) -> frozenset[int]:
+        if (front, back, turner) not in known:
+            arcs_of = ways.steps(found(front), found(back), turner)
+            known[(front, back, turner)] = frozenset(at for at, angle in enumerate(grid) if any(arcs.holds(one, angle) for one in arcs_of))
+        return known[(front, back, turner)]
+
+    def counted(backs: list[tuple[knife.Letters, ...]], turner: int) -> collections.Counter:
+        return collections.Counter(at for one, back in zip(words, backs) for at in turns(one.front, back, turner))
+
+    own = [one.back for one in words]
+    deals = [rng.sample(own, len(own)) for rng in rngs]
+    both = sum(bool(found(one.front)) and bool(found(one.back)) for one in words)
+
+    def at_one(backs: list[tuple[knife.Letters, ...]]) -> int:
+        return sum(any(ways.set_at(found(back), way.stand) for way in found(one.front)) for one, back in zip(words, backs))
+
+    still = [at_one(backs) for backs in deals]
+    out = [
+        f"stepped at {', '.join(signs)} inside a word ({'the sign begins the second stretch' if keep else 'the sign is not written from the wheel'}): {len(words)} words; both stretches written, each at some standing: {both}; "
+        f"both at one standing (no turn): {at_one(own)}" + (f" | dealt {sum(still) / len(still):.1f} ({min(still)}-{max(still)})" if still else "")
+    ]
+    for turner in range(knife.DISCS):
+        counts = counted(own, turner)
+        some = sum(bool(turns(one.front, one.back, turner)) for one in words)
+        drawn = [counted(backs, turner) for backs in deals]
+        peaks: list[int] = []
+        for at in sorted(counts, key=lambda at: (-counts[at], at)):
+            if all(min((at - other) % len(grid), (other - at) % len(grid)) * GRID >= APART for other in peaks):
+                peaks.append(at)
+            if len(peaks) == max(show, 1) * 2:
+                break
+        best = [max(one.values(), default=0) for one in drawn]
+        out += [
+            "",
+            f"   disc {turner} turns: written at some turn {some}; at the best turn {counts[peaks[0]] if peaks else 0}"
+            + (f" | the best turn of each deal {sum(best) / len(best):.1f} ({min(best)}-{max(best)})" if drawn else ""),
+            "      turn: words written | the same turn over the deals",
+        ]
+        for at in peaks:
+            same = [one[at] for one in drawn]
+            written = collections.Counter(one.word for one in words if at in turns(one.front, one.back, turner))
+            out.append(
+                f"      {(grid[at] + 180) % 360 - 180:+7.1f}  {counts[at]:4d}"
+                + (f" | {sum(same) / len(same):5.1f} {min(same):3d}-{max(same):<3d}" if same else "")
+                + "  "
+                + ", ".join(word for word, _ in written.most_common(10))
+            )
+    return "\n".join(out)
+
+
+def describe_left_out(wired: ways.Wired, text: Text, signs: list[str], read_as: list[knife.Letters], most: int, show: int) -> str:
+    """
+    For every sign the words that have it inside: written whole, with the sign left out, as two stretches at one
+    standing, with the sign read as something else; and the words written only once the sign is left out.
+    """
+    spelled = {text.words[token]: text.types[text.type_of[token]] for line in text.lines for token in line}
+
+    def written(spellings: list[knife.Letters]) -> bool:
+        return any(wired.ways(letters, most) for letters in spellings)
+
+    def share(count: int, of: int) -> str:
+        return f"{count:4d} ({100 * count / of:3.0f} %)" if of else "   0"
+
+    out = ["the words with a sign inside (not first, not last, no bench): written whole | the sign left out, the rest one word | two stretches at one standing" + "".join(f" | read as {'+'.join(one)}" for one in read_as)]
+    for sign in signs:
+        words = parted(text, (sign,), False)
+        whole = [written(list(spelled[one.word])) for one in words]
+        joined = [written([front + back for front in one.front for back in one.back]) for one in words]
+        at_one = sum(any(ways.set_at([way for letters in one.back for way in wired.ways(letters, most)], way.stand) for letters in one.front for way in wired.ways(letters, most)) for one in words)
+        said = f"   {sign:4s} {len(words):4d} words: {share(sum(whole), len(words))} | {share(sum(joined), len(words))} | {share(at_one, len(words))}"
+        for other in read_as:
+            said += f" | {share(sum(written([front + other + back for front in one.front for back in one.back]) for one in words), len(words))}"
+        out.append(said)
+        only = collections.Counter(f"{''.join(one.front[0])}[{sign}]{''.join(one.back[0])}" for one, was, now in zip(words, whole, joined) if now and not was)
+        out.append("        written only without it: " + (", ".join(f"{word} {count}x" if count > 1 else word for word, count in only.most_common(max(show, 1) * 8)) or "-"))
+    return "\n".join(out)
+
+
+def parted(text: Text, signs: tuple[str, ...], keep: bool) -> list[Parted]:
+    """
+    The words without a bench that have one of the signs behind their first sign, every spelling at the same place,
+    with something on both sides: the stretch in front of the first such sign and the stretch behind it (from the
+    sign on when `keep`).
+    """
+    out = []
+    for name, line in zip(text.names, text.lines):
+        for token in line:
+            spellings = text.types[text.type_of[token]]
+            if not spellings or any(sign in BENCHES for spelling in spellings for sign in spelling):
+                continue
+
+            places = {next((at for at, sign in enumerate(spelling) if at and sign in signs), 0) for spelling in spellings}
+            (place,) = places if len(places) == 1 else (0,)
+            if place and all(len(spelling) > place + (0 if keep else 1) for spelling in spellings):
+                front = tuple(dict.fromkeys(spelling[:place] for spelling in spellings))
+                back = tuple(dict.fromkeys(spelling[place if keep else place + 1 :] for spelling in spellings))
+                out.append(Parted(name, text.words[token], spellings[0][place], front, back))
+    return out
+
+
+def written_by(wired: ways.Wired, letters: knife.Letters, pieces: int) -> bool:
+    """Whether some way of at most so many pieces writes the letters (nothing is not written)."""
+    return bool(letters) and bool(wired.ways(letters, pieces))
+
+
+def describe_never(text: Text, names: list[str], layouts: list[str], unders: list[str], most: int, least: int) -> str:
+    """
+    The members of the rows by the count of combinations (layout, rule, wiring) under which no way writes them;
+    those no combination writes, each with what would write it and under how many of the combinations.
+    """
+    probe = ways.Wired(layouts[0], ways.wirings(layouts[0])[0], cut.Rule(cut.SIGN, unders[0]), least)
+    members: collections.Counter = collections.Counter()
+    lines_of: dict[tuple[str, tuple[knife.Letters, ...]], list[str]] = collections.defaultdict(list)
+    for name in names:
+        line = read(probe, text, name, 1, knife.TURNING)
+        for word, spellings in zip(line.words, line.spelled):
+            if spellings:
+                members[(word, spellings)] += 1
+                lines_of[(word, spellings)].append(name)
+
+    missed: collections.Counter = collections.Counter()
+    helps: dict[tuple[str, tuple[knife.Letters, ...]], collections.Counter] = collections.defaultdict(collections.Counter)
+    combinations = 0
+    for layout in layouts:
+        for under in unders:
+            for wiring in ways.wirings(layout):
+                wired = ways.Wired(layout, wiring, cut.Rule(cut.SIGN, under), least)
+                combinations += 1
+
+                written = functools.partial(written_by, wired)
+                for one in members:
+                    if not any(written(spelling, most) for spelling in one[1]):
+                        missed[one] += 1
+                        helps[one].update(set(helps_of(one[1], written, most)))
+
+    never = sorted((one for one in members if missed[one] == combinations), key=lambda one: (-members[one], one[0]))
+    half = combinations / 2
+    shares = [
+        ("under none", lambda count: count == 0),
+        ("under less than half", lambda count: 0 < count < half),
+        ("under half or more", lambda count: half <= count < combinations),
+        ("under all", lambda count: count == combinations),
+    ]
+    out = [f"{combinations} combinations of layout, rule and wiring; {sum(members.values())} members of the rows, {len(members)} different; no way of at most {most} pieces writes them:"]
+    out += [f"   {name:22s} {sum(members[one] for one in members if holds(missed[one])):5d} members, {sum(holds(missed[one]) for one in members):4d} different" for name, holds in shares]
+    kinds: collections.Counter = collections.Counter()
+    tokens: collections.Counter = collections.Counter()
+    for one in never:
+        strong = {kind for kind, count in helps[one].items() if count >= half} or {"nothing in half of the combinations"}
+        for kind in {"changed over" if kind.endswith("changed over") else kind for kind in strong}:
+            kinds[kind] += 1
+            tokens[kind] += members[one]
+    out += ["", "what would write those no combination writes, in at least half of the combinations (different members, members; a member counts once for each kind):"]
+    out += [f"   {count:4d} {tokens[kind]:4d}  {kind}" for kind, count in kinds.most_common()]
+    out += ["", "the members no combination writes (how often, where first; what would write them, in how many combinations):"]
+    for one in never:
+        said = ", ".join(f"{kind} {count}" for kind, count in helps[one].most_common(4)) or "nothing of these"
+        out.append(f"   {one[0]:18s} {members[one]:2d}x {lines_of[one][0]:9s} {said}")
+    return "\n".join(out)
 
 
 def member(line: Line, index: int) -> str:
@@ -613,6 +831,17 @@ class Line:
     benches: list[str]
     spelled: list[tuple[knife.Letters, ...]]
     parted: list[bool]
+
+
+@dataclass(frozen=True)
+class Parted:
+    """A word parted at a sign inside it: the line, the word, the sign, the spellings of the stretch in front of the sign and of the stretch behind it."""
+
+    line: str
+    word: str
+    sign: str
+    front: tuple[knife.Letters, ...]
+    back: tuple[knife.Letters, ...]
 
 
 @dataclass(frozen=True)

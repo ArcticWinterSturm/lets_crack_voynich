@@ -20,6 +20,12 @@ Dial      a sign of a ring as a place the wheel is set at (RemoteFox 10 Nov 2026
           ale na znak"): the standings at which the mark that cuts the ring lies on that sign. set_at() gives the
           ways written with the wheel so set; one lead is fixed, the two others are tied to one another.
           dial_of() is the mark of a ring on any sign of one text: a key that names a sign, not a place.
+Step      steps(): the turns of one disc that bring the wheel from a standing of one word (or stretch of a
+          word) to a standing of another, the two other discs standing. For a step that is the same
+          everywhere (RemoteFox 10 Nov 2026: "po kazdem slove otocim tenhle disk o pismeno a tenhle o dva").
+          By arcs; the lead the turning disc keeps is met first and the turn must fit both leads that
+          change. Each lead is fitted by itself, so a little more is let through than is exact; one
+          standing for both (no turn at all) is asked of knife.met, not of steps().
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
           choices of who calls; a word no way writes breaks the row.
 """
@@ -39,6 +45,7 @@ from box.wheel.knife import Stand
 from box.wheel.knife import Letters
 
 Wiring = tuple[int, int, int, int]
+STEP_LEADS = {0: ((1, -1), (2, -1)), 1: ((2, 1), (0, -1)), 2: ((0, 1), (1, 1))}
 
 
 def wirings(layout: str) -> list[Wiring]:
@@ -153,6 +160,28 @@ def left(rows: list[list[Way]], turning: tuple[int, ...] = knife.TURNING, anew: 
 def set_at(found: list[Way], stand: Stand) -> list[Way]:
     """The ways that are written with the wheel standing somewhere in `stand`."""
     return [way for way in found if knife.shadow(knife.met(way.stand, stand), 0)]
+
+
+def steps(before: list[Way], after: list[Way], turner: int) -> arcs.Arcs:
+    """
+    The turns of disc `turner` (clockwise, degrees) by which the wheel comes from some standing of a way of `before`
+    to some standing of a way of `after`, the other discs standing. A turn of 0 is among them when one standing
+    writes both.
+    """
+    found: list[arcs.Arc] = []
+    for start in {way.stand for way in before}:
+        for end in {way.stand for way in after}:
+            kept = arcs.common(knife.shadow(start, turner), knife.shadow(end, turner))
+            if not kept:
+                continue
+
+            came, went = (*start[:turner], kept, *start[turner + 1 :]), (*end[:turner], kept, *end[turner + 1 :])
+            turns = arcs.WHOLE
+            for other, sign in STEP_LEADS[turner]:
+                by = arcs.added(knife.shadow(went, other), arcs.mirrored(knife.shadow(came, other)))
+                turns = arcs.common(turns, by if sign > 0 else arcs.mirrored(by))
+            found += turns
+    return arcs.merged(found)
 
 
 def narrowed(stand: Stand, before: Held | None, after: Held | None) -> Stand | None:

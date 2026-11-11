@@ -1,0 +1,30 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 2 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+stepped at ch, sh inside a word (the sign is not written from the wheel): 221 words; both stretches written, each at some standing: 203; both at one standing (no turn): 149 | dealt 149.3 (141-158)
+
+   disc 0 turns: written at some turn 198; at the best turn 175 | the best turn of each deal 167.2 (161-173)
+      turn: words written | the same turn over the deals
+       +140.2   175 | 163.6 158-173  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        +97.2   173 | 161.4 153-169  otchedy, otchdy, qokchdy, lchey, otchy, chokchy, chekchy, lshedy, dcheol, qotchedy
+       -106.2   173 | 156.7 147-164  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        -37.2   173 | 160.6 156-169  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       +162.2   172 | 157.0 149-164  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       -171.8   172 | 159.6 150-167  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+
+   disc 1 turns: written at some turn 198; at the best turn 174 | the best turn of each deal 164.8 (156-169)
+      turn: words written | the same turn over the deals
+        +36.8   174 | 161.2 155-166  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        -37.8   172 | 160.2 150-167  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        +90.8   171 | 158.1 150-166  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       -143.2   171 | 157.3 151-165  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       -127.8   171 | 158.2 152-163  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        -80.2   171 | 158.8 154-168  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+
+   disc 2 turns: written at some turn 195; at the best turn 176 | the best turn of each deal 167.0 (163-172)
+      turn: words written | the same turn over the deals
+       +171.8   176 | 160.6 152-166  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        -42.2   176 | 160.0 152-167  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       -143.8   175 | 160.8 155-168  otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol, pchedy
+       -139.8   175 | 164.3 157-169  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+        +87.8   174 | 155.9 149-163  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol
+       +144.8   174 | 159.1 150-169  otchedy, otchdy, qokchdy, lchey, otchy, chotchy, chokchy, chekchy, lshedy, dcheol

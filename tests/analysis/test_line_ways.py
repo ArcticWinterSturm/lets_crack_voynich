@@ -140,3 +140,42 @@ def test_layouts_reads_the_lines_under_every_wiring_of_every_layout_and_rule(wir
 
     assert len(shown) == 32
     assert "12|3|4 skip    " + line_ways.describe_wiring((1, 2, 2, 0), [line]) in shown
+
+
+def test_never_lists_the_members_no_combination_writes_with_what_would_write_them(wired):
+    text = Text.of(["f66r"], benches=True)
+    shown = line_ways.describe_never(text, ["f66r.54", "f66r.61"], ["12|3|4"], [cut.SKIP, cut.BOTH], 3, 1)
+    lines = [line_ways.read(wired, text, name, 3, TURNING) for name in ("f66r.54", "f66r.61")]
+    missed = [word for line in lines for word, row, spellings in zip(line.words, line.rows, line.spelled) if spellings and not row]
+
+    assert shown.startswith("32 combinations of layout, rule and wiring; ")
+    assert "qokeeody" not in shown.split("the members no combination writes")[1], "line 5 is written"
+    listed = [row.split()[0] for row in shown.split("the members no combination writes")[1].splitlines()[1:]]
+    assert set(listed) <= set(missed), "what no combination writes, the one wiring of the fixture does not write either"
+    assert line_ways.helps_of((("q", "o"),), lambda letters, pieces: letters == ("o",), 3) == ["without the first q"]
+
+
+def test_a_word_is_parted_at_the_first_such_sign_behind_its_start(wired):
+    spelled = [("o", "k", "ch", "d", "y"), ("ch", "o", "l"), ("ch", "o", "k", "ch", "y"), ("o", "ckh", "ch", "y"), ("o", "l", "sh")]
+    text = Text(["okchdy", "chol", "chokchy", "ockhchy", "olsh"], ["x.1"], [[0, 1, 2, 3, 4]], [(one,) for one in spelled], [0, 1, 2, 3, 4])
+    rngs = lambda: [random.Random(1), random.Random(2)]
+    shown = line_ways.describe_stepped(wired, text, ("ch", "sh"), False, 3, rngs(), 3)
+
+    assert line_ways.parted(text, ("ch", "sh"), False) == [
+        line_ways.Parted("x.1", "okchdy", "ch", (("o", "k"),), (("d", "y"),)),
+        line_ways.Parted("x.1", "chokchy", "ch", (("ch", "o", "k"),), (("y",),)),
+    ], "a sign at the start does not part; a word with a bench or with nothing behind the sign is left out"
+    assert [one.back for one in line_ways.parted(text, ("ch", "sh"), True)] == [(("ch", "d", "y"),), (("ch", "y"),), (("sh",),)]
+    assert shown.startswith("stepped at ch, sh inside a word (the sign is not written from the wheel): 2 words; both stretches written, each at some standing: 2")
+    assert shown.count("disc ") == 3 and shown == line_ways.describe_stepped(wired, text, ("ch", "sh"), False, 3, rngs(), 3)
+
+
+def test_left_out_counts_the_words_a_way_writes_once_a_sign_inside_is_gone(wired):
+    spelled = [("o", "k", "ch", "d", "y"), ("o", "k", "e", "d", "y"), ("ch", "o", "l")]
+    text = Text(["okchdy", "okedy", "chol"], ["x.1"], [[0, 1, 2]], [(one,) for one in spelled], [0, 1, 2])
+    shown = line_ways.describe_left_out(wired, text, ["ch", "e"], [("e", "e")], 3, 3).splitlines()
+
+    assert shown[0].endswith("| read as e+e")
+    assert shown[1].startswith("   ch      1 words:    0 (  0 %) |    1 (100 %)"), "okchdy has no way, okdy has"
+    assert shown[2] == "        written only without it: ok[ch]dy"
+    assert shown[3].startswith("   e       1 words:    1 (100 %)") and shown[4].endswith(": -")

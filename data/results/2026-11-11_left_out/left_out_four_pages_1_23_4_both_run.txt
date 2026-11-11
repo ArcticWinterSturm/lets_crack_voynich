@@ -1,0 +1,25 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 1|23|4, the sign under the mark: both; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+the words with a sign inside (not first, not last, no bench): written whole | the sign left out, the rest one word | two stretches at one standing | read as e+e | read as e | read as o | read as k | read as y
+   ch    164 words:   80 ( 49 %) |  129 ( 79 %) |  133 ( 81 %) |   56 ( 34 %) |   94 ( 57 %) |   70 ( 43 %) |   83 ( 51 %) |   78 ( 48 %)
+        written only without it: qok[ch]dy 4x, chot[ch]y 3x, chok[ch]y 3x, ok[ch]dy 2x, chef[ch]y, ok[ch]ody, k[ch]eeky, ke[ch]ody, yk[ch]dy, otoral[ch]y, chof[ch]ol, ol[ch]okal, yke[ch]od, d[ch]airam, tor[ch]ey, oteod[ch]y, otal[ch]al, yt[ch]aly, y[ch]eor, d[ch]oly, qokal[ch]ar, okol[ch]y, odsh[ch]ol, otar[ch]ol
+   sh     58 words:   25 ( 43 %) |   41 ( 71 %) |   51 ( 88 %) |   14 ( 24 %) |   31 ( 53 %) |   23 ( 40 %) |   34 ( 59 %) |   27 ( 47 %)
+        written only without it: yk[sh]edy, d[sh]oldaiir, yke[sh]o, p[sh]eody, yta[sh]y, shol[sh]y, op[sh]eolaiin, ys[sh]eol, ykee[sh]y, dt[sh]ol, t[sh]aly, okeod[sh]o, chot[sh]ol, k[sh]eodl, k[sh]ardy, qoke[sh]y
+   k     237 words:  162 ( 68 %) |  171 ( 72 %) |  194 ( 82 %) |   36 ( 15 %) |  103 ( 43 %) |   96 ( 41 %) |  162 ( 68 %) |   98 ( 41 %)
+        written only without it: cho[k]chy 3x, o[k]chdy 2x, y[k]shedy, che[k]eody, she[k]air, sho[k]aiir, y[k]chdy, oe[k]eody, chy[k]aldy, ch[k]aiin, cho[k]eeody, cho[k]aiin, y[k]dair, opa[k]am, pol[k]y, ol[k]edaiin, y[k]chedy, l[k]chedy
+   t     162 words:  114 ( 70 %) |  121 ( 75 %) |  138 ( 85 %) |   25 ( 15 %) |   76 ( 47 %) |   64 ( 40 %) |  110 ( 68 %) |   69 ( 43 %)
+        written only without it: cho[t]chy 3x, qo[t]ol 2x, qo[t]chedy 2x, y[t]arody, shol[t]eol, o[t]eodchy, qoe[t]aiin, chal[t]ar, d[t]shol, che[t]cho, dol[t]shdy, chee[t]eey, she[t]shdy, shdy[t]ody, qo[t]ody
+   e     355 words:  253 ( 71 %) |  272 ( 77 %) |  283 ( 80 %) |  153 ( 43 %) |  253 ( 71 %) |  170 ( 48 %) |  157 ( 44 %) |  196 ( 55 %)
+        written only without it: qok[e]dy 4x, ch[e]edy 3x, olsh[e]dy 2x, opch[e]dy, yksh[e]dy, qot[e]dal, cho[e]keey, dorsh[e]dy, k[e]chody, torch[e]y, ot[e]odchy, qo[e]taiin, ych[e]or, al[e]edy, o[e]keody, sho[e]kar, opch[e]odal, kch[e]ol, opch[e]ey, tsh[e]ed, qok[e]shy, ch[e]eteey, yk[e]edy, sh[e]tshdy
+   o     420 words:  270 ( 64 %) |  263 ( 63 %) |  293 ( 70 %) |   84 ( 20 %) |  208 ( 50 %) |  270 ( 64 %) |  154 ( 37 %) |  213 ( 51 %)
+        written only without it: q[o]kedy 4x, ch[o]kchy 3x, ch[o]ekeey, dsh[o]ldaiir, sh[o]ldy, t[o]sheo, sh[o]lar, shal[o]m, t[o]rchey, sh[o]laiin, ch[o]ldal, ch[o]ldy, che[o]ldy, ch[o]laly, ch[o]laiin, yche[o]r, dch[o]ly, ok[o]lchy, sh[o]kalol, sh[o]ekar, dch[o]l, ch[o]kam, kch[o]s, sh[o]cho
+   d     289 words:  190 ( 66 %) |  216 ( 75 %) |  237 ( 82 %) |  101 ( 35 %) |  168 ( 58 %) |   86 ( 30 %) |  170 ( 59 %) |  121 ( 42 %)
+        written only without it: qokal[d]y 4x, qoke[d]y 4x, chee[d]y 3x, qokee[d]y 2x, qote[d]y 2x, olshe[d]y 2x, okch[d]y 2x, opche[d]y, cha[d]y, shol[d]y, fche[d]ys, ytaro[d]y, tolche[d]y, ykch[d]y, oteo[d]chy, oteykal[d]y, chol[d]y, cheol[d]y, alee[d]y, olal[d]y, soeee[d]y, so[d]air, kch[d]ar, olke[d]aiin
+   l     174 words:   95 ( 55 %) |  126 ( 72 %) |  141 ( 81 %) |   30 ( 17 %) |   64 ( 37 %) |   68 ( 39 %) |   76 ( 44 %) |   54 ( 31 %)
+        written only without it: qoka[l]dy 4x, o[l]shedy 2x, dsho[l]daiir, sho[l]dy, cho[l]fy, o[l]chear, o[l]chokal, sho[l]ar, cho[l]keey, sho[l]teol, sho[l]aiin, cho[l]dal, cho[l]dy, cheo[l]dy, cho[l]aly, o[l]araly, cho[l]raly, cho[l]aiin, o[l]eesey, qoka[l]char, o[l]aldy, qoka[l]or, oko[l]chy, qoka[l]os
+   y      14 words:    6 ( 43 %) |    8 ( 57 %) |    9 ( 64 %) |    4 ( 29 %) |    6 ( 43 %) |    6 ( 43 %) |    5 ( 36 %) |    6 ( 43 %)
+        written only without it: fched[y]s, p[y]daly
+   a     441 words:  357 ( 81 %) |  332 ( 75 %) |  376 ( 85 %) |  176 ( 40 %) |  268 ( 61 %) |  260 ( 59 %) |  213 ( 48 %) |  273 ( 62 %)
+        written only without it: ch[a]p, ch[a]dy, shek[a]ir, shol[a]r, ytch[a]ly, yt[a]shy, chot[a]m, t[a]kain, of[a]dain, ol[a]ldy, chok[a]m, ch[a]rin, qokeeod[a]in
+   r      55 words:   34 ( 62 %) |   38 ( 69 %) |   43 ( 78 %) |    8 ( 15 %) |   24 ( 44 %) |   23 ( 42 %) |   27 ( 49 %) |   23 ( 42 %)
+        written only without it: oto[r]alchy, to[r]chey, ai[r]aly, ksha[r]dy, cha[r]in, ra[r]aiiin

@@ -1,0 +1,30 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 1 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+stepped at ch, sh inside a word (the sign is not written from the wheel): 221 words; both stretches written, each at some standing: 89; both at one standing (no turn): 87 | dealt 95.8 (90-102)
+
+   disc 0 turns: written at some turn 89; at the best turn 88 | the best turn of each deal 96.6 (91-103)
+      turn: words written | the same turn over the deals
+       +140.2    88 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        -35.2    88 |  95.9  90-103  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +0.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +4.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +8.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        +12.2    87 |  95.9  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+
+   disc 1 turns: written at some turn 89; at the best turn 88 | the best turn of each deal 96.8 (91-103)
+      turn: words written | the same turn over the deals
+        +32.8    88 |  95.9  90-103  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+       -142.8    88 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +0.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +4.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +8.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        +12.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+
+   disc 2 turns: written at some turn 87; at the best turn 87 | the best turn of each deal 96.2 (90-102)
+      turn: words written | the same turn over the deals
+         +0.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +4.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+         +8.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        +12.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        +16.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody
+        +20.2    87 |  95.8  90-102  otchdy, qokchdy, lchey, otchy, dcheol, tchol, okchy, okchdy, qokshd, okchody

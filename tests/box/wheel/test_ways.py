@@ -10,6 +10,7 @@ import itertools
 import pytest
 
 from box.wheel import cut
+from box.wheel import arcs
 from box.wheel import disc
 from box.wheel import ways
 from box.wheel import knife
@@ -109,3 +110,14 @@ def test_the_dial_of_a_text_is_the_mark_on_any_sign_of_that_text(wired):
     assert wired.dial_of(1, "q") == alone.stand, "ring 1 has q in qokar only"
     assert len(on_o) > 1 and all(knife.met(everywhere, dial.stand) == dial.stand for dial in on_o)
     assert wired.dial_of(1, "no such sign") is None
+
+
+def test_steps_are_the_turns_of_one_disc_between_two_words(wired):
+    first, second = wired.ways(tuple("qokeeody")), wired.ways(tuple("qokeody"))
+    holds = lambda turns, angle: any(arcs.holds(one, angle) for one in turns)
+
+    assert all(holds(ways.steps(first, first, turner), 0.0) for turner in range(knife.DISCS)), "no turn brings a word to itself"
+    assert ways.steps(first, second, 1) == (), "the mark stays on the a of qokar, so disc 1 cannot be what turned"
+    turns = ways.steps(first, second, 2)
+    assert turns and holds(turns, 357.0) and not holds(turns, 3.0), "line 5 of f66r: ring 4 on under its mark from one e to the next, one way round only"
+    assert all((high - low) % 360 < 7 for low, high in turns), "a turn of at most two signs"

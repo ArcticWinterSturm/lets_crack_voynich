@@ -1,0 +1,199 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 1|2|34,1|23|4,12|3|4, the sign under the mark: before,after,nearer,both,skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+240 combinations of layout, rule and wiring; 1175 members of the rows, 762 different; no way of at most 3 pieces writes them:
+   under none               559 members,  270 different
+   under less than half     310 members,  215 different
+   under half or more       145 members,  124 different
+   under all                161 members,  153 different
+
+what would write those no combination writes, in at least half of the combinations (different members, members; a member counts once for each kind):
+     52   52  nothing in half of the combinations
+     29   35  without an inner ch
+     19   21  without the first ch
+     15   15  without an inner e
+     14   14  changed over
+     14   14  without an inner sh
+     12   14  without the first q
+      9   11  one piece more
+      9   11  without the last y
+      9   11  without an inner d
+      9    9  without an inner o
+      8    8  without an inner l
+      7    8  without an inner k
+      7    7  without the first sh
+      4    4  without an inner s
+      4    4  without the first y
+      3    3  without an inner p
+      3    3  without an inner i
+      3    3  without an inner t
+      3    3  without the first t
+      2    2  without the last s
+      2    2  without an inner y
+      2    2  without the last m
+      2    2  without the first o
+      2    2  without an inner f
+      2    2  without an inner a
+      2    2  without the last o
+      2    2  without the last r
+      1    1  without the first d
+      1    1  without the first f
+      1    1  without the first l
+      1    1  without the last d
+      1    1  without an inner q
+      1    1  without the first p
+      1    1  without an inner r
+
+the members no combination writes (how often, where first; what would write them, in how many combinations):
+   qokchdy             4x f85r1.3   without an inner ch 215, without the last y 46, without an inner d 28, one piece more 6
+   chokchy             3x f49v.12   without the first ch 200, without the last y 180, without an inner ch 173, one piece more 135
+   okchdy              2x f85r1.19  without an inner ch 240, without an inner d 200, without an inner k 141, without the last y 59
+   qotchedy            2x f66r.79   without the first q 191, without the last y 64, without an inner t 61, without an inner d 34
+   qotedy              2x f66r.53   without the first q 240, without an inner d 180, d and y changed over 76, without the last y 73
+   airaldy             1x f58r.12   without an inner i 106, without an inner r 88, without an inner d 65, one piece more 15
+   aleedy              1x f58r.23   without an inner d 238, without an inner e 175, one piece more 175, d and y changed over 167
+   arodaom             1x f58r.20   without an inner o 200, without the last m 72, o and m changed over 62, one piece more 29
+   chairal             1x f58r.11   without the first ch 146, without an inner i 60
+   chalolky            1x f58r.22   without the first ch 24
+   chaltar             1x f58r.27   without the first ch 207, without an inner t 60
+   cheeteey            1x f85r1.20  without an inner e 180, without an inner t 18, ch and e changed over 18, e and t changed over 18
+   cheochor            1x f49v.42   without the first ch 156
+   cheoekar            1x f58r.24   without an inner e 180, e and k changed over 40, without an inner o 16, o and e changed over 10
+   cheoldy             1x f58r.13   without the first ch 230, without an inner l 230, without an inner d 136, without an inner o 113
+   cheolkeedy          1x f85r1.10  without an inner l 34, without an inner d 6
+   chepchey            1x f58r.10   without an inner p 240, without the last y 220, one piece more 152, without an inner e 90
+   chetcho             1x f49v.44   without an inner ch 240, without the first ch 224, without an inner t 48, without the last o 44
+   chkalchy            1x f49v.50   without the last y 180, without the first ch 115, without an inner ch 76, one piece more 61
+   choekeey            1x f66r.55   without the first ch 209, o and e changed over 204, without an inner e 180, without an inner o 180
+   chofchdy            1x f85r1.9   without the first ch 238
+   chofchol            1x f58r.1    without the first ch 202, without an inner ch 180, one piece more 144
+   chokaiin            1x f49v.44   without the first ch 240, without an inner k 155, without an inner o 92, one piece more 21
+   chokchodaiin        1x f49v.30   nothing of these
+   chokeeodol          1x f49v.32   without the first ch 240
+   chokeeoky           1x f49v.50   without the first ch 236, without an inner k 86, without an inner o 34, without the last y 18
+   chokoran            1x f49v.50   nothing of these
+   cholairy            1x f85r1.31  nothing of these
+   cholaly             1x f58r.15   without the first ch 216, without an inner o 56, without an inner l 52, one piece more 9
+   choldy              1x f58r.12   without the first ch 240, without an inner l 230, without an inner o 104, without an inner d 86
+   cholfy              1x f58r.1    without the first ch 183, without an inner f 86, without the last y 32, without an inner l 28
+   cholkeey            1x f58r.7    without the first ch 238, without an inner l 180, o and l changed over 36, without an inner o 2
+   cholkor             1x f58r.21   without the first ch 10
+   cholols             1x f58r.37   without the first ch 240, without the last s 180, one piece more 58
+   cholpchd            1x f66r.50   without the first ch 10
+   cholraly            1x f58r.18   without an inner l 192, without the first ch 40, l and r changed over 30
+   choltam             1x f58r.6    without an inner l 28
+   chotchody           1x f49v.36   without the first ch 140, without an inner ch 36, one piece more 22
+   chotshol            1x f49v.8    without the first ch 90, without an inner sh 79
+   chtaldy             1x f58r.32   without the first ch 238, ch and t changed over 40, without an inner d 24, without an inner t 16
+   chykaldy            1x f58r.37   without the first ch 56, without an inner k 8, one piece more 4
+   cphokchol:okchol    1x f49v.2    without an inner ch 235, without an inner o 118, without the last l 110, without an inner k 97
+   dalcheeeky          1x f66r.64   without an inner k 8, without an inner e 8
+   dchairam            1x f58r.5    without an inner ch 207, without an inner i 146
+   dchefoey            1x f85r1.1   without an inner ch 218
+   dchodchol           1x f49v.30   nothing of these
+   dchodchom           1x f49v.32   nothing of these
+   dcholy              1x f58r.22   without an inner ch 225, without the first d 86, without an inner o 54, without the last y 42
+   dchsy               1x f49v.28   without an inner ch 240, without an inner s 240, without the first d 225, without the last y 198
+   dolarshydor         1x f66r.68   nothing of these
+   doltshdy            1x f85r1.4   without an inner l 188, without an inner t 148, without the first d 12, one piece more 8
+   dorchdy             1x f85r1.30  without an inner ch 144
+   dorshedy            1x f66r.65   without an inner e 144, without the first d 24, one piece more 6
+   dsholdaiir          1x f66r.58   without an inner sh 180, without an inner o 138, without an inner l 115, one piece more 43
+   dtshol              1x f58r.39   without an inner t 220, without an inner sh 168, without the first d 95, one piece more 23
+   fchedys             1x f66r.63   without an inner d 240, without the first f 236, without an inner y 186, d and y changed over 177
+   fchochor            1x f49v.28   without an inner ch 185
+   kechody             1x f66r.71   without an inner ch 240, without the first k 30, e and ch changed over 30, without an inner e 14
+   kshardy             1x f49v.40   without an inner sh 237, o and r changed over 123, k and sh changed over 116, without an inner r 93
+   ksheodl             1x f49v.18   without an inner sh 150, without the first k 107, k and sh changed over 106, without an inner d 89
+   lkchedy             1x f85r1.34  without an inner ch 238, without an inner k 188, without the first l 162, without the last y 126
+   ltsholy             1x f66r.75   nothing of these
+   odeeem              1x f85r1.27  without an inner e 143, without the last m 134, without the first o 44, one piece more 9
+   odshchol            1x f58r.31   without an inner ch 14
+   oeeseary            1x f85r1.12  nothing of these
+   oekeody             1x f58r.33   e and k changed over 240, without an inner k 240, without an inner e 234, o and e changed over 104
+   ofadain             1x f58r.26   without an inner a 76, without the last n 24, one piece more 10
+   okchody             1x f66r.52   without an inner ch 238, without an inner k 94, without the first o 14
+   okchokol            1x f49v.30   without an inner ch 188
+   okeodsho            1x f49v.8    without an inner sh 120, without the last o 108, one piece more 34
+   okolchy             1x f58r.30   without an inner ch 148, without an inner l 45, without an inner k 30, without an inner o 28
+   olaraly             1x f58r.17   without the first o 113, without an inner l 97, without the last y 68, one piece more 46
+   olchokal            1x f58r.2    without an inner ch 240, without an inner l 180, without the first o 180, one piece more 94
+   oleeam              1x f58r.8    nothing of these
+   oleesey             1x f58r.20   without an inner l 116, without the first o 69, without an inner e 47, without the last y 32
+   olfcham             1x f58r.37   without an inner l 189, o and l changed over 79
+   olpchdy             1x f85r1.35  without an inner d 98, without an inner ch 24, without an inner l 20, without the first o 12
+   olseem              1x f58r.22   nothing of these
+   opakam              1x f85r1.11  without an inner k 116, without an inner a 80, without the last m 66, one piece more 10
+   opcheear            1x f58r.26   without an inner e 52, one piece more 5
+   opcheey             1x f85r1.3   without an inner e 212, without an inner ch 134, without an inner p 122, without the first o 52
+   opchsd              1x f85r1.8   without an inner s 199, without the last d 194, without the first o 181, without an inner ch 138
+   opolkeor            1x f58r.37   nothing of these
+   opsheolaiin         1x f58r.26   without an inner sh 144, one piece more 16
+   oqotaly             1x f58r.32   without an inner q 240, without the last y 180, o and q changed over 106, without the first o 106
+   otalchal            1x f58r.12   without an inner ch 240, one piece more 38
+   otalcheam           1x f58r.10   without an inner ch 70
+   otarchol            1x f58r.31   without an inner ch 156
+   otoralchy           1x f58r.1    without an inner ch 101, without an inner r 76, one piece more 52
+   pydaly              1x f58r.16   without the first p 240, without an inner y 210, one piece more 194, without the last y 193
+   qekedy              1x f85r1.28  without the first q 185, without an inner e 68, without the last y 50, one piece more 23
+   qoetaiin            1x f58r.11   without an inner e 132, without an inner t 52, e and t changed over 44, one piece more 10
+   qofchdy             1x f85r1.26  without the first q 238, without an inner d 99, without the last y 32, one piece more 14
+   qofol               1x f85r1.20  without the first q 240, without an inner f 201, without an inner o 115, without the last l 113
+   qokalam             1x f58r.11   without an inner a 167, without the last m 88, without the first q 63, l and a changed over 57
+   qokalchar           1x f58r.23   without an inner ch 208, without an inner l 42, one piece more 21
+   qokchod             1x f49v.4    without an inner ch 212, without an inner o 46, without the last d 33
+   qokechy             1x f85r1.4   without an inner ch 200, e and ch changed over 180, without the first q 180, without an inner e 28
+   qokeeodain          1x f85r1.15  without the first q 94, without the last n 16, without an inner a 16, one piece more 8
+   qokeshy             1x f85r1.9   without the first q 230, without an inner sh 200, e and sh changed over 120, without an inner e 81
+   qopaim              1x f58r.15   without the first q 240, without the last m 14, without an inner p 10
+   qopchedy            1x f85r1.26  without an inner p 61, without the first q 44, without an inner d 8
+   qopcheedy           1x f85r1.11  nothing of these
+   qopol               1x f85r1.31  without the first q 227, without an inner p 201, without the last l 100, without an inner o 45
+   qotaily             1x f58r.21   without an inner i 106, without the first q 22
+   qotcheol            1x f49v.48   without an inner ch 22, without the first q 12
+   qotdety             1x f85r1.9   without the first q 118, without an inner t 40
+   qoteoly             1x f66r.80   without the first q 205, without an inner t 53, without the last y 22, without an inner l 20
+   qotoly              1x f58r.17   without the first q 238, without an inner t 56, without the last y 34, without an inner l 12
+   qotyshey            1x f58r.16   without the first q 230
+   qsakshodaiin        1x f49v.20   nothing of these
+   raraiiin            1x f85r1.33  without an inner i 234, without the first r 112, one piece more 94, without an inner r 44
+   rchseesy            1x f49v.46   without an inner s 160
+   shalom              1x f58r.4    without the first sh 228, without the last m 215, without an inner o 200, one piece more 93
+   shdytody            1x f85r1.32  without an inner t 192, without the first sh 140, without an inner o 52, t and o changed over 46
+   sheeetchy           1x f58r.27   without the first sh 73, without an inner ch 73, without the last y 12
+   shefchdy            1x f85r1.7   without an inner ch 78, without an inner d 48
+   shefshoro           1x f85r1.11  nothing of these
+   shekeefy            1x f66r.70   without an inner f 230, f and y changed over 50
+   shocho              1x f49v.34   without an inner ch 240, without the first sh 240, without the last o 141, one piece more 141
+   shoekar             1x f58r.36   o and e changed over 238, without an inner e 238, without an inner o 236, without the first sh 157
+   shofshedy           1x f85r1.23  without the first sh 28, without an inner e 18, one piece more 10
+   shokaiir            1x f66r.59   without the first sh 222, without an inner k 96, without an inner o 92, without the last r 32
+   sholalaim           1x f58r.4    nothing of these
+   sholfosdaiin        1x f66r.63   nothing of these
+   sholshy             1x f58r.17   without the last y 240, without an inner sh 197, without the first sh 145, one piece more 145
+   sholteol            1x f58r.7    without the first sh 232, without an inner l 90, without an inner t 52, one piece more 40
+   soeeedy             1x f85r1.1   without an inner d 19, without an inner e 8, one piece more 8
+   takain              1x f58r.24   without the first t 108, without an inner a 101, without an inner e 64, without an inner o 64
+   todeeey             1x f66r.70   t and o changed over 160, without the first t 96, without an inner o 51, one piece more 26
+   tolchedy            1x f66r.74   without the first t 30, without an inner d 24, without the last y 12, one piece more 8
+   toleeshal           1x f58r.8    nothing of these
+   torchey             1x f58r.6    without the first t 193, without an inner r 162, without an inner o 120, without an inner ch 96
+   tosheo              1x f66r.69   without the first t 240, without an inner o 199, one piece more 199, without the last o 199
+   tsheed              1x f85r1.9   without an inner e 211, without the first t 206, without an inner sh 142, without the last d 93
+   ycheor              1x f58r.21   without an inner e 240, without an inner o 207, without the last r 201, without the first y 192
+   ykchdy              1x f66r.77   without an inner ch 193, without an inner d 149, without an inner k 100, without the first y 55
+   ykchedy             1x f85r1.25  without an inner ch 240, without an inner k 240, without the first y 162, one piece more 149
+   ykchokeo            1x f49v.52   nothing of these
+   ykdair              1x f85r1.3   without an inner k 225, without an inner i 223, without the first y 210, without the last r 203
+   ykechod             1x f58r.3    without an inner ch 103
+   ykeedy              1x f85r1.24  without an inner d 240, without an inner e 240, d and y changed over 137, without the first y 102
+   ykeeshy             1x f58r.36   without an inner sh 240, sh and y changed over 60
+   ykesho              1x f66r.64   without an inner sh 172, without the first y 82, without the last o 74, one piece more 7
+   ykshedy             1x f66r.52   without an inner sh 240, y and k changed over 144, without an inner e 132, without an inner k 130
+   ypchdyldo           1x f85r1.7   nothing of these
+   yroleeey            1x f58r.40   nothing of these
+   yshealkair          1x f58r.28   nothing of these
+   ysheedy             1x f85r1.34  without an inner d 175, without an inner e 130, without the first y 92, one piece more 38
+   yssheol             1x f58r.34   without the first y 194, without an inner sh 189, without an inner s 172, one piece more 45
+   ytaipom             1x f58r.34   nothing of these
+   ytashy              1x f58r.16   without an inner sh 199, without an inner a 188, one piece more 42, without the last y 42
+   ytolkal             1x f58r.38   without an inner l 152, without an inner t 30, without the first y 30
