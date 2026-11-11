@@ -61,6 +61,12 @@ Solver znak, na kterém leží značka, zahazuje. Tady je to samostatný kus o j
 - Rozdíl mezi `ch`/`sh` a ostatními je v posledním sloupci. Střízlivý výklad: `k`, `t`, `e`, `o`, `d`, `l`, `a` stojí na kole i jako samostatné položky, takže je nový kus nepotřebuje; `ch` a `sh` samostatně skoro nestojí. Kus z prostředka mezi dvěma značkami dal holé `ch` také a přidal jen dvě slova; tenhle přidal osmnáct, protože drží jednu vzájemnou polohu místo dvou.
 - Počty jsou malé a běh `taken --on` nedoběhl v limitu; čísla jsou ze sondy (`on_whole_probe_run.txt`), příkaz v repu zatím není.
 
+## 5. Pod značkou se píše jen `ch` a `sh`: slabé (sonda)
+
+Užší podoba bodu 4 (`ways.Wired(on=True, on_signs={ch, sh})`). Členů bez způsobu 257 → 230, přetržení 454 → 420, způsobů jen o osminu víc (17 779 → 19 933). Slova s `ch` uvnitř celá 40 → 46 %, se `sh` 40 → 45 %; ale i `k` 66 → 69 % a `t` 67 → 71 %, takže rozdíl proti ostatním znakům je malý. `qokchdy` a `okchdy` se nenapíšou dál.
+
+Na slovech: `chotchy` a `chokchy` (po 3×) jdou napsat při jedné poloze jako `ch` pod značkou na `pchchy` + `ot` / `ok` z prstence 3 + `chy`, konec téhož `pchchy` od téže značky. Výpis `on_ch_sh_probe_run.txt`.
+
 ## Hypotéza dál (agentka kola)
 
 Pravidlo „znak pod značkou se vynechá“ nemusí platit vždy. Jeho věta z 8. 11. („pokud je tady v tomhle kruhu u zobacku neco, tak beres jednotlivy znaky. pokud ne, tak opisujes pravou cast. pokud jo, tak vynechas znak“) říká, že co se stane se znakem u značky, závisí na tom, co tam leží. K vyzkoušení: znak pod značkou se píše, jen když je to `ch` nebo `sh` (nebo jen na prstenci 3), jinak se vynechá. To je užší než `--on` a dá se měřit proti týmž slovům.
@@ -69,4 +75,4 @@ Pravidlo „znak pod značkou se vynechá“ nemusí platit vždy. Jeho věta z 
 
 - `chain_last_one_piece_run.txt`, `chain_first_one_piece_run.txt`, `chain_under_run.txt`
 - `turns_four_pages_run.txt`
-- `wirings_on_four_pages_run.txt`, `on_whole_probe_run.txt`
+- `wirings_on_four_pages_run.txt`, `on_whole_probe_run.txt`, `on_ch_sh_probe_run.txt`

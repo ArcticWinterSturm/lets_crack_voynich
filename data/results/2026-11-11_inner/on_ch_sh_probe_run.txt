@@ -1,0 +1,26 @@
+f66r, f58r, f49v, f85r1 in his reading; discs 12|3|4, wiring 1,2,2,0, the sign under the mark: skip; a word of at most 3 pieces
+a probe, not a command of the repository yet: ways.Wired(on=True, on_signs={ch, sh}) beside ways.Wired(), line_ways.read(), line_ways.parted()
+the sign under a mark is a piece only when it is ch or sh
+   plain                wiring 1,2,2,0: 1175 members of the rows, 257 no way writes; ways 17779 -> 10035; with one way 92 -> 187; breaks inside lines 454; benches 53
+   ch, sh under a mark  wiring 1,2,2,0: 1175 members of the rows, 230 no way writes; ways 19933 -> 11656; with one way 73 -> 142; breaks inside lines 420; benches 53
+the words with a sign inside: written whole at one standing | with ch, sh under a mark as a piece
+   ch   164 words:   65 ( 40 %) |   76 ( 46 %)
+   sh    58 words:   23 ( 40 %) |   26 ( 45 %)
+   k    237 words:  156 ( 66 %) |  163 ( 69 %)
+   t    162 words:  108 ( 67 %) |  115 ( 71 %)
+   e    355 words:  233 ( 66 %) |  237 ( 67 %)
+   o    420 words:  260 ( 62 %) |  279 ( 66 %)
+   d    289 words:  184 ( 64 %) |  191 ( 66 %)
+   l    174 words:   97 ( 56 %) |  101 ( 58 %)
+   a    441 words:  349 ( 79 %) |  361 ( 82 %)
+newly written, one way of each:
+   3x chotchy: ch = on r1 pchchy[ch]  +  ot = before r3 otey[e]  +  chy = after r1 pchchy[ch]
+   3x chokchy: ch = on r1 pchchy[ch]  +  ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+   1x fchdar: f = whole r1 f[f]  +  ch = on r3 tchor[ch]  +  dar = after r4 teodar[o]
+   1x otalchal: otal = whole r3 otal[t]  +  ch = on r1 pchchy[ch]  +  al = after r3 otal[t]
+   1x kchos: k = whole r4 k[k]  +  ch = on r3 ofchey[ch]  +  os = after r1 sos[s]
+   1x kchdar: k = before r3 kedar[e]  +  ch = on r1 pchchy[ch]  +  dar = after r3 kedar[e]
+   1x opchdy: op = before r1 opaiin[a]  +  ch = on r3 ofchey[ch]  +  dy = after r4 oteeody[o]
+   1x qokshd: qok = before r1 qokar[a]  +  sh = on r4 sheky[sh]  +  d = before r3 daiin[a]
+   1x lsheody: l = whole r3 l[l]  +  sh = on r1 dshdy[sh]  +  eody = after r4 oteeody[e]
+   1x kshor: k = whole r2 k[k]  +  sh = on r1 dshdy[sh]  +  or = after r3 tchor[ch]
