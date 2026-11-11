@@ -150,6 +150,16 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 
 > !! (RemoteFox, 11. 11. ~06:20) „hele bacha taky na to ze q66 je hodne specialni stranka co asi meni nastaveni po kazdym radku - je dobra na rychly detekce, ale muze byt blba naopak ptze mozna mixuje nastaveni ani moc“
 
+- **Blízcí sousedé:** 73 sousedních dvojic slov, která se liší málo (`qokeeody`→`qokeody`), proti 20 rozdáním. Jedním kusem kola se liší 32 dvojic textu, v rozdáních 28,2 (18 až 38). Záměna `k`↔`t` nepadá na jeden prstenec. Nic nad nulou; dvojic je málo.
+
+## Dopsáno 11. 11.: `q` jako pokyn na pevné místo
+
+- Zkoušený tvar: `q` není kus slova, ale pokyn. Postaví značku jednoho prstence na jeden znak kola a zbytek slova se napíše při tom nastavení. Jako cíl jsem zkusila každý znak kola (386).
+- **Ne pro tenhle tvar.** Na f66r, f58r, f49v a f85r1 začíná `q` 127 slov. Nejlepší cíl napíše 78 zbytků; nejlepší cíl stejně dlouhých obyčejných slov se stejným prvním znakem 78,7 (68 až 86). Bez f66r 47 proti 50,4. Pro `ch` totéž (143 proti 144,3).
+- **Cíl na `qokar`** napíše nejvýš 51 zbytků ze 127, podle znaku a zapojení 18 až 51. Skok na `qokar`, po kterém se zbytek napíše z téhož nastavení, text nepíše.
+- Neříká to nic o cíli, který se mění slovo od slova (poslední znak předchozího slova, znak otevřeného textu). To je další věc k vyzkoušení.
+- Podrobně: [`q` jako pokyn](../data/results/2026-11-11_orders/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).

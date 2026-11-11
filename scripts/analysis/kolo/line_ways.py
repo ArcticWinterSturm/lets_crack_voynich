@@ -27,6 +27,14 @@ Heads     --heads q,ch: a member no way writes that begins with one of these sig
           to `qokar`. heads: every such word with the discs that can have turned between its head and the rest.
           A head alone holds one lead of the wheel only, so by itself the joint binds little: what counts is what
           the row around it leaves.
+Orders    orders --order q: the sign at the start of a word taken as an order, not as a piece (RemoteFox 28 Oct
+          2026: `q` is a jump to `qokar`; 10 Nov 2026: "urcite se nenastavuji na uhel, ale na znak"): it sets the
+          mark of one ring on one sign of the wheel (a dial, box.wheel.ways), and what stands behind it, up to the
+          first bench, is written with the wheel so set. Every sign of every ring is tried as the dial: how many
+          of the words are written at it. Null by the same code: for every rest another word of as many signs
+          that begins as the rest does (of as many signs alone when there is none; a short word is written at
+          most dials), drawn --draws times, each draw with its own best dial. An order to one place gives the rests one dial
+          that other words do not have; a best dial no better than theirs says the rests share no place.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -71,6 +79,7 @@ SHOW = 3
 FIRST = "the first"
 LAST = "the last"
 INSIDE = "an inner"
+ANYWHERE = -1
 
 
 def main() -> None:
@@ -89,6 +98,9 @@ def main() -> None:
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
             print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning, heads) for name in names]))
+    if args.command == "orders":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        print(describe_orders(wired, text, args.order, args.most, [streams.rng(SEED, "line_ways", "orders", args.pages, args.order, draw) for draw in range(args.draws)], args.show))
     if args.command == "moved":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         print(describe_moved(wired, text, [row for name in args.table.split(",") for row in pairs_of(Path(name).read_text().splitlines())], args.most, turning))
@@ -117,7 +129,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -128,6 +140,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--turning", default=",".join(map(str, knife.TURNING)), help="the discs that may turn between two words")
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
     parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
+    parser.add_argument("--order", default="q", help="orders: the sign at the start of a word taken as an order")
     parser.add_argument("--table", default="", help="moved: the tables of pairs of neighbouring words, comma-separated")
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
@@ -185,6 +198,83 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
             add(f"{text.words[token]}:", [], waiting, ())
     kept, breaks = ways.left(rows, turning, frozenset(index for index, bench in enumerate(benches) if bench))
     return Line(name, shown, rows, kept, breaks, benches, spelled, parted)
+
+
+def describe_orders(wired: ways.Wired, text: Text, order: str, most: int, rngs: list[random.Random], show: int) -> str:
+    """
+    The words that begin with the order sign, their rests written with the mark set on one dial: the count per dial,
+    beside the best dial of as many other words that begin as the rests do (one draw for every rng).
+    """
+    dials = wired.dials()
+    rests, others = behind(text, order)
+    alike: dict[tuple[str, int], list[tuple[knife.Letters, ...]]] = collections.defaultdict(list)
+    as_long: dict[int, list[tuple[knife.Letters, ...]]] = collections.defaultdict(list)
+    for stretch in others:
+        alike[(stretch[0][0], len(stretch[0]))].append(stretch)
+        as_long[len(stretch[0])].append(stretch)
+    known: dict[tuple[knife.Letters, ...], frozenset[int]] = {}
+
+    def set_on(spellings: tuple[knife.Letters, ...]) -> frozenset[int]:
+        if spellings not in known:
+            found = [way for letters in spellings for way in wired.ways(letters, most)]
+            known[spellings] = frozenset([ANYWHERE] if found else []) | frozenset(at for at, dial in enumerate(dials) if ways.set_at(found, dial.stand))
+        return known[spellings]
+
+    def counted(group: list[tuple[knife.Letters, ...]]) -> collections.Counter:
+        return collections.Counter(at for spellings in group for at in set_on(spellings))
+
+    def beside(at: int) -> str:
+        found = [one[at] for one in drawn]
+        return f"{counts[at]:5d}" + (f" | {sum(found) / len(found):5.1f} {min(found):3d}-{max(found):<3d}" if found else "") + f"  {dials[at].describe()}"
+
+    counts = counted([rest for _, rest in rests])
+    ranked = sorted((at for at in counts if at != ANYWHERE), key=lambda at: (-counts[at], at))
+    drawn = [counted([rng.choice(alike.get((rest[0][0], len(rest[0]))) or as_long.get(len(rest[0])) or others) for _, rest in rests]) for rng in rngs]
+    matched = sum((rest[0][0], len(rest[0])) in alike for _, rest in rests)
+    out = [f"order {order}: {len(rests)} words begin with it and go on; the rest is written at some standing {counts[ANYWHERE]}; {len(dials)} dials"]
+    if ranked:
+        middle = sorted(counts[at] for at in range(len(dials)))[len(dials) // 2]
+        out.append(f"   the rests written with the mark set on one dial: the best {counts[ranked[0]]} ({dials[ranked[0]].describe()}), the middle dial {middle}")
+    if drawn:
+        free = [one[ANYWHERE] for one in drawn]
+        best = [max((count for at, count in one.items() if at != ANYWHERE), default=0) for one in drawn]
+        out.append(
+            f"   as many other words, each of as many signs as its rest and beginning as it does ({matched} of {len(rests)}; else of as many signs), {len(drawn)} draws: written at some standing {sum(free) / len(free):.1f} ({min(free)}-{max(free)}); "
+            f"their best dial {sum(best) / len(best):.1f} ({min(best)}-{max(best)})"
+        )
+    out += ["", "   the dials that write most rests (the rests | the same dial over the draws, mean and range):"]
+    out += [f"   {beside(at)}" for at in ranked[: max(show, 1) * 5]]
+    home = [at for at, dial in enumerate(dials) if order in dial.item]
+    if home:
+        out += ["", f"   the dials on the items that have {order}:"]
+        out += [f"   {beside(at)}" for at in home]
+    if ranked:
+        written = collections.Counter(text.words[token] for token, rest in rests if ranked[0] in set_on(rest))
+        missed = collections.Counter(text.words[token] for token, rest in rests if ranked[0] not in set_on(rest))
+        said = lambda found: ", ".join(f"{word} {count}x" if count > 1 else word for word, count in found.most_common()) or "-"
+        out += ["", f"   at the best dial written: {said(written)}", f"   at the best dial not written: {said(missed)}"]
+    return "\n".join(out)
+
+
+def behind(text: Text, order: str) -> tuple[list[tuple[int, tuple[knife.Letters, ...]]], list[tuple[knife.Letters, ...]]]:
+    """
+    The words that begin with the order sign, each as its token and the spellings of what stands behind the sign up
+    to the first bench; and the other words, each as its spellings up to its first bench.
+    """
+    rests = []
+    others = []
+    for token in (token for line in text.lines for token in line):
+        stretch = tuple(dict.fromkeys(stretched(spelling)[0] for spelling in text.types[text.type_of[token]]))
+        if not stretch or not all(stretch):
+            continue
+
+        begins = {letters[0] for letters in stretch}
+        rest = tuple(dict.fromkeys(letters[1:] for letters in stretch if len(letters) > 1))
+        if begins == {order} and rest:
+            rests.append((token, rest))
+        if order not in begins:
+            others.append(stretch)
+    return rests, others
 
 
 def moved(wired: ways.Wired, first: tuple[knife.Letters, ...], second: tuple[knife.Letters, ...], most: int, turning: tuple[int, ...]) -> set[tuple[int, bool]]:

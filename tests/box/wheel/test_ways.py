@@ -86,3 +86,15 @@ def test_line_5_three_words_of_one_way_pin_sheky_to_the_whole_item_of_ring_4(wir
     assert wired.describe(*alive[4][0]) == "sheky = whole r4 sheky[e]"
     assert wired.describe(*alive[0][0]) == "qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]"
     assert any(wired.describe(way, stand) == "qok = before r1 qokar[a]  +  ar = after r4 teodar[d]" for way, stand in alive[3])
+
+
+def test_a_dial_is_one_sign_of_a_ring_under_the_mark_that_cuts_it(wired):
+    dials = wired.dials()
+    (way,) = wired.ways(tuple("qokeody"))
+    on = {dial.text: dial for dial in dials if dial.ring == 1 and dial.item == "qokar"}
+
+    assert len(dials) == sum(len(atoms) for ring in cut.ROUND_RINGS for atoms in cut.ring_atoms(ring, cut.SIGN))
+    assert all(sum(lead != knife.ANYWHERE[0] for lead in dial.stand) == 1 for dial in dials), "a dial fixes one lead, the third disc stands anywhere"
+    assert ways.set_at([way], on["a"].stand) == [way], "qok of qokar is cut with the mark on its a"
+    assert ways.set_at([way], on["q"].stand) == [] and ways.set_at([way], knife.ANYWHERE) == [way]
+    assert on["a"].describe() == "r1:39 qokar[3]=a"

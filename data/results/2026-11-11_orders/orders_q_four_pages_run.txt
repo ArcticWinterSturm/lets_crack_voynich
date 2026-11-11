@@ -1,0 +1,32 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+order q: 127 words begin with it and go on; the rest is written at some standing 114; 386 dials
+   the rests written with the mark set on one dial: the best 78 (r4:29 teodar[1]=e), the middle dial 51
+   as many other words, each of as many signs as its rest and beginning as it does (125 of 127; else of as many signs), 20 draws: written at some standing 109.8 (105-115); their best dial 78.7 (68-86)
+
+   the dials that write most rests (the rests | the same dial over the draws, mean and range):
+      78 |  70.0  62-79   r4:29 teodar[1]=e
+      77 |  70.9  60-81   r2:23 k[0]=k
+      77 |  70.3  63-75   r2:29 @170;[0]=@170;
+      76 |  75.9  68-83   r2:9 @169;v[0]=@169;v
+      75 |  67.5  58-75   r4:13 k[0]=k
+      74 |  57.6  49-64   r2:53 d[0]=d
+      74 |  66.3  56-71   r4:26 y[0]=y
+      72 |  51.5  44-56   r1:40 okal[2]=a
+      72 |  57.4  50-65   r4:11 y[0]=y
+      71 |  60.6  54-70   r1:12 okey[2]=e
+      71 |  67.8  60-75   r2:65 y[0]=y
+      71 |  64.5  53-72   r4:4 m[0]=m
+      71 |  62.2  53-71   r4:33 x[0]=x
+      69 |  56.5  50-64   r1:41 okal[2]=a
+      69 |  57.8  52-67   r2:7 m[0]=m
+
+   the dials on the items that have q:
+      26 |  33.9  26-43   r1:39 qokar[0]=q
+      23 |  30.5  26-39   r1:39 qokar[1]=o
+      31 |  44.2  38-55   r1:39 qokar[2]=k
+      22 |  40.5  31-49   r1:39 qokar[3]=a
+      25 |  39.6  31-48   r1:39 qokar[4]=r
+
+   at the best dial written: qoky 8x, qokar 5x, qokal 4x, qokeody 4x, qokedy 4x, qokaly 4x, qokor 3x, qokaiin 3x, qokeedy 2x, qotey 2x, qokeeody 2x, qokeey 2x, qotar 2x, qotol 2x, qotal 2x, qodaiin 2x, qopar 2x, qokees, qokshy, qopaiin, qopchy, qoty, qokchey, qoteeod, qocthedy, qokey, qokol, qor, qoar, qocphody, qokalos, qockhy, qotchy, qotcho, qokm, qocthdy, qodal, qo, qocthy, qocphdy, qofol, qotaiin
+   at the best dial not written: qokaldy 4x, qokchdy 4x, qotedy 2x, qotchedy 2x, qotchdy 2x, qokeedar, qokshd, qotedal, qocheky, qokchedy, qokaiir, qoteoly, qokalam, qoetaiin, qopaim, qotyshey, qotoly, qotaily, qoaiir, qokalchar, qokalor, qokchy, qokchod, qotchar, qoteees, qsakshodaiin, qokeol, qokeaiin, qotcheol, qokechy, qokeshy, qotdety, qopcheedy, qokeeodain, qokshey, qopchedy, qofchdy, qekedy, qopol, qotody

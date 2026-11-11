@@ -1,0 +1,59 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+order ch: 191 words begin with it and go on; the rest is written at some standing 170; 386 dials
+   the rests written with the mark set on one dial: the best 143 (r4:13 k[0]=k), the middle dial 101
+   as many other words, each of as many signs as its rest and beginning as it does (132 of 191; else of as many signs), 20 draws: written at some standing 178.2 (172-185); their best dial 144.3 (134-149)
+
+   the dials that write most rests (the rests | the same dial over the draws, mean and range):
+     143 | 136.6 125-147  r4:13 k[0]=k
+     141 | 130.0 123-138  r4:8 e[0]=e
+     139 | 125.7 116-134  r2:57 k[0]=k
+     138 | 140.6 130-149  r4:3 r[0]=r
+     137 | 127.4 117-137  r2:49 e[0]=e
+     134 | 132.6 126-142  r2:32 e[0]=e
+     134 | 131.1 122-140  r4:23 l[0]=l
+     133 | 130.2 123-137  r2:66 e[0]=e
+     132 | 121.2 111-128  r2:58 m[0]=m
+     131 | 137.5 129-148  r3:1 otey[1]=t
+     129 | 139.4 128-148  r1:28 oty[1]=t
+     129 | 141.9 134-148  r3:4 o[0]=o
+     128 | 126.3 118-135  r2:15 e[0]=e
+     128 | 141.1 134-146  r3:20 vo[0]=v
+     128 | 127.4 118-138  r4:30 otodal[5]=l
+
+   the dials on the items that have ch:
+      98 | 103.9  97-110  r1:8 soefchees[0]=s
+     103 | 105.8  99-112  r1:8 soefchees[1]=o
+     102 |  96.8  90-105  r1:8 soefchees[2]=e
+      98 |  98.0  91-104  r1:8 soefchees[3]=f
+      94 |  95.2  89-102  r1:8 soefchees[4]=ch
+      91 |  96.6  89-103  r1:8 soefchees[5]=e
+      97 |  97.8  92-105  r1:8 soefchees[6]=e
+      92 |  96.6  91-103  r1:8 soefchees[7]=s
+      94 | 113.5 103-122  r1:29 pchchy[0]=p
+     103 | 118.2 101-129  r1:29 pchchy[1]=ch
+     112 | 113.5 102-124  r1:29 pchchy[2]=ch
+      93 |  95.7  87-102  r1:29 pchchy[3]=y
+     101 | 110.4 104-118  r3:2 ofchey[0]=o
+     115 | 119.8 114-127  r3:2 ofchey[1]=f
+     102 | 104.7  99-111  r3:2 ofchey[2]=ch
+     115 | 108.3  99-114  r3:2 ofchey[3]=e
+     100 | 105.1  98-114  r3:2 ofchey[4]=y
+     105 | 114.3 109-120  r3:15 chedaiin[0]=ch
+     109 | 110.8 103-118  r3:15 chedaiin[1]=e
+     107 | 111.6 102-118  r3:15 chedaiin[2]=d
+     109 | 111.6 105-121  r3:15 chedaiin[3]=a
+     100 | 103.7  96-113  r3:15 chedaiin[4]=i
+     101 | 106.5  99-113  r3:15 chedaiin[5]=i
+     119 | 112.0 106-118  r3:15 chedaiin[6]=n
+     110 | 125.9 117-134  r3:17 chety[0]=ch
+     103 | 122.3 110-134  r3:17 chety[1]=e
+     109 | 128.8 119-138  r3:17 chety[2]=t
+      96 | 104.8  97-113  r3:17 chety[3]=y
+      98 | 106.8  98-115  r3:21 tchor[0]=t
+     113 | 121.2 114-127  r3:21 tchor[1]=ch
+     111 | 110.9 100-120  r3:21 tchor[2]=o
+     111 | 111.5 105-117  r3:21 tchor[3]=r
+
+   at the best dial written: chol 10x, chedy 8x, chor 8x, chdy 6x, chy 5x, cheey 5x, chal 5x, cheky 4x, cheor 4x, cheol 4x, choky 4x, choty 3x, cheal 3x, cheody 3x, chody 3x, chey 3x, cheedy 3x, char 3x, cho 3x, chees 2x, chekchy 2x, cheo 2x, chaiin 2x, chaly 2x, chear 2x, ches 2x, chady, cheeo, chekeey, chedaiir, chky, chokeey, chekey, cheoky, chety, cham, chary, cheoly, choldal, chekaiin, chotar, cheekey, chokey, chockhy, cholols, chkaiin, cheos, chokal, chodaiin, chokeeody, chols, chochcthey, chokeo, chokaiin, chariin, chain, chetcho, chokaly, chaiind, chokeeoky, chotaiin, cheod, chdal, cheokaiin, checphey, cheocthey, chod, chedar
+   at the best dial not written: chotchy 3x, chokchy 3x, chap, chefchy, cholpchd, choekeey, chekeody, chetar, cheeky, chxar, cholfy, chofchol, choltam, cholkeey, chepchey, chairal, choldy, cheoldy, cholaly, cholraly, cholaiin, cholkor, chalolky, chotam, cheoekar, chaltar, cheom, chtaldy, chykaldy, chotshol, chokam, chokchodaiin, chokeeodol, chotchody, cheokchet, cheochor, choteey, chordal, chkalchy, chokoran, chofchdy, cheolkeedy, cheeteey, cholairy

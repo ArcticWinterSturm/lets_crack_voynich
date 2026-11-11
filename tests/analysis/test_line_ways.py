@@ -102,3 +102,16 @@ def test_moved_names_the_ring_of_the_one_piece_two_neighbours_differ_in(wired):
     assert line_ways.moved(wired, spelled("qokeeody"), spelled("qokeody"), 3, TURNING) == {(4, True)}, "line 5 of f66r: the mark one sign on along oteeody of ring 4"
     assert line_ways.moved(wired, spelled("qokeody"), spelled("qokeody"), 3, TURNING) == set(), "the same word differs in no piece"
     assert line_ways.pairs_of(["# source", "first\tsecond", "dal\tdol"]) == [{"first": "dal", "second": "dol"}]
+
+
+def test_an_order_sign_leaves_the_rest_of_its_word_up_to_the_first_bench(wired):
+    spelled = [("q", "o", "k", "a", "l"), ("o", "k", "a", "r"), ("q",), ("q", "o", "ckh", "y"), ("d", "a", "l")]
+    text = Text(["qokal", "okar", "q", "qockhy", "dal"], ["x.1"], [[0, 1, 2, 3, 4]], [(one,) for one in spelled], [0, 1, 2, 3, 4])
+    rests, others = line_ways.behind(text, "q")
+    shown = line_ways.describe_orders(wired, text, "q", 3, [random.Random(1), random.Random(2)], 3)
+
+    assert rests == [(0, (("o", "k", "a", "l"),)), (3, (("o",),))], "a bare q has no rest; behind a bench the wheel is set anew"
+    assert others == [(("o", "k", "a", "r"),), (("d", "a", "l"),)]
+    assert shown.startswith("order q: 2 words begin with it and go on; the rest is written at some standing 2; 386 dials")
+    assert "the dials on the items that have q:" in shown and "qokar[0]=q" in shown
+    assert shown == line_ways.describe_orders(wired, text, "q", 3, [random.Random(1), random.Random(2)], 3)

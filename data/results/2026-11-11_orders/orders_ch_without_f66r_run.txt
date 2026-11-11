@@ -1,0 +1,59 @@
+box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 102 lines
+order ch: 153 words begin with it and go on; the rest is written at some standing 137; 386 dials
+   the rests written with the mark set on one dial: the best 113 (r4:13 k[0]=k), the middle dial 85
+   as many other words, each of as many signs as its rest and beginning as it does (113 of 153; else of as many signs), 20 draws: written at some standing 141.4 (136-145); their best dial 111.9 (106-118)
+
+   the dials that write most rests (the rests | the same dial over the draws, mean and range):
+     113 | 108.5 101-113  r4:13 k[0]=k
+     111 | 101.8  94-109  r4:8 e[0]=e
+     110 |  99.3  93-110  r2:57 k[0]=k
+     110 | 108.8 100-115  r4:3 r[0]=r
+     107 | 100.3  94-107  r2:49 e[0]=e
+     105 | 102.8  95-111  r2:32 e[0]=e
+     105 |  95.4  89-102  r2:58 m[0]=m
+     105 | 101.1  93-112  r2:66 e[0]=e
+     105 | 105.0  99-112  r3:1 otey[1]=t
+     105 | 107.9  99-115  r3:4 o[0]=o
+     105 | 102.0  97-113  r4:23 l[0]=l
+     104 | 107.1  95-115  r1:28 oty[1]=t
+     104 | 109.2 104-117  r3:20 vo[0]=v
+     103 |  97.3  92-104  r2:15 e[0]=e
+     103 |  98.1  92-105  r4:30 otodal[5]=l
+
+   the dials on the items that have ch:
+      81 |  84.3  78-92   r1:8 soefchees[0]=s
+      85 |  86.7  80-93   r1:8 soefchees[1]=o
+      83 |  79.0  72-86   r1:8 soefchees[2]=e
+      81 |  80.1  74-87   r1:8 soefchees[3]=f
+      76 |  78.3  72-83   r1:8 soefchees[4]=ch
+      73 |  79.7  72-87   r1:8 soefchees[5]=e
+      79 |  81.4  74-88   r1:8 soefchees[6]=e
+      74 |  80.3  73-87   r1:8 soefchees[7]=s
+      79 |  88.7  83-97   r1:29 pchchy[0]=p
+      86 |  90.5  84-100  r1:29 pchchy[1]=ch
+      92 |  88.8  80-99   r1:29 pchchy[2]=ch
+      75 |  78.5  73-88   r1:29 pchchy[3]=y
+      82 |  92.3  86-100  r3:2 ofchey[0]=o
+      93 |  96.9  92-105  r3:2 ofchey[1]=f
+      82 |  86.3  80-97   r3:2 ofchey[2]=ch
+      90 |  89.7  78-98   r3:2 ofchey[3]=e
+      79 |  86.8  81-96   r3:2 ofchey[4]=y
+      86 |  93.3  87-100  r3:15 chedaiin[0]=ch
+      90 |  91.3  82-99   r3:15 chedaiin[1]=e
+      88 |  93.0  86-102  r3:15 chedaiin[2]=d
+      90 |  93.0  85-101  r3:15 chedaiin[3]=a
+      83 |  85.8  79-96   r3:15 chedaiin[4]=i
+      84 |  86.8  78-96   r3:15 chedaiin[5]=i
+      96 |  91.5  82-100  r3:15 chedaiin[6]=n
+      91 |  98.8  93-107  r3:17 chety[0]=ch
+      87 |  95.3  87-104  r3:17 chety[1]=e
+      87 | 102.2  96-111  r3:17 chety[2]=t
+      79 |  86.2  78-96   r3:17 chety[3]=y
+      81 |  88.3  82-95   r3:21 tchor[0]=t
+      91 |  99.5  95-105  r3:21 tchor[1]=ch
+      91 |  90.5  87-100  r3:21 tchor[2]=o
+      92 |  93.3  87-103  r3:21 tchor[3]=r
+
+   at the best dial written: chol 10x, chor 8x, chy 5x, cheey 5x, chal 5x, choky 4x, chedy 4x, char 3x, cheor 3x, chdy 3x, cheol 3x, cho 3x, choty 2x, cheal 2x, cheody 2x, chaiin 2x, chaly 2x, cheky 2x, chear 2x, chey 2x, ches 2x, cheedy 2x, cham, chary, cheoly, choldal, chekaiin, chotar, cheekey, chody, chokey, chockhy, cholols, chkaiin, cheos, chokal, chodaiin, cheo, chokeeody, chols, chochcthey, chokeo, chokaiin, chariin, chain, chetcho, chokaly, chaiind, chokeeoky, chekchy, chotaiin, cheod, chdal, cheokaiin, checphey, cheocthey, chees, chod, chedar
+   at the best dial not written: chotchy 3x, chokchy 3x, cholfy, chofchol, choltam, cholkeey, chepchey, chairal, choldy, cheoldy, cholaly, cholraly, cholaiin, cholkor, chalolky, chotam, cheoekar, chaltar, cheom, chtaldy, chykaldy, chotshol, chokam, chokchodaiin, chokeeodol, chotchody, cheokchet, cheochor, choteey, chordal, chkalchy, chokoran, chofchdy, cheolkeedy, cheeteey, cholairy

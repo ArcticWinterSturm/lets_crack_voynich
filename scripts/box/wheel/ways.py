@@ -16,6 +16,9 @@ Left      a row of words, each with its ways. A way is left when some standing o
           the word before and can go on to a way of the word after, one of the `turning` discs turned at most
           between two words (the others stand). Exact, by arcs: the standings come to from the left and from the
           right are followed with knife.turned and met in the way.
+Dial      a sign of a ring as a place the wheel is set at (RemoteFox 10 Nov 2026: "urcite se nenastavuji na uhel,
+          ale na znak"): the standings at which the mark that cuts the ring lies on that sign. set_at() gives the
+          ways written with the wheel so set; one lead is fixed, the two others are tied to one another.
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
           choices of who calls; a word no way writes breaks the row.
 """
@@ -87,6 +90,18 @@ class Wired:
                 out += self.joined(pieces, (*taken, index), both)
         return out
 
+    def dials(self) -> list[Dial]:
+        """Every sign of every ring with the standings at which the mark that cuts the ring lies on it."""
+        out = []
+        for part in self.parts[:: len(knife.KINDS)]:
+            angle = part.knife.marker.angle
+            for place, atoms in enumerate(cut.ring_atoms(part.knife.ring, self.rule.atom)):
+                item = "".join(atom.text for atom in atoms)
+                for index, atom in enumerate(atoms):
+                    leads = arcs.merged([arcs.arc(angle - atom.end, angle - atom.start)])
+                    out.append(Dial(part.knife.ring, place, index, atom.text, item, knife.stand_from(self.layout, part.knife, leads)))
+        return out
+
     def describe(self, way: Way, stand: Stand | None = None) -> str:
         """The way as its pieces with what lies under each cut at one standing of it (of `stand` when given)."""
         stood = disc.Wheel(self.layout, turns=knife.standing(stand or way.stand))
@@ -128,6 +143,11 @@ def left(rows: list[list[Way]], turning: tuple[int, ...] = knife.TURNING, anew: 
     return out, breaks
 
 
+def set_at(found: list[Way], stand: Stand) -> list[Way]:
+    """The ways that are written with the wheel standing somewhere in `stand`."""
+    return [way for way in found if knife.shadow(knife.met(way.stand, stand), 0)]
+
+
 def narrowed(stand: Stand, before: Held | None, after: Held | None) -> Stand | None:
     """
     Some standings of a Stand that share a kept lead with what is held before it and with what is held after it
@@ -150,3 +170,18 @@ class Way:
     parts: tuple[int, ...]
     pieces: tuple[Letters, ...]
     stand: Stand
+
+
+@dataclass(frozen=True)
+class Dial:
+    """A sign of an item of a ring as a place the wheel is set at: the ring and place of the item, which of its signs, the sign, the item, the standings."""
+
+    ring: int
+    place: int
+    sign: int
+    text: str
+    item: str
+    stand: Stand
+
+    def describe(self) -> str:
+        return f"r{self.ring}:{self.place} {self.item}[{self.sign}]={self.text}"
