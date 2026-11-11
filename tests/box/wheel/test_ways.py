@@ -131,3 +131,23 @@ def test_the_sources_of_a_way_are_the_items_its_pieces_are_copied_from(wired):
     assert bare == {"r3 chedaiin", "r3 chety"}, "a piece is a whole item, its start or its end: ch alone is only the start of an item that begins with it"
     for key, places in knife.cuts(wired.parts[0].knife, wired.rule).items():
         assert arcs.merged([one for lines in places.values() for one in lines]) == knife.reach(wired.parts[0].knife, wired.rule)[key]
+
+
+def test_a_piece_between_two_marks_lies_between_their_lines_and_holds_the_wheel():
+    wheel = ways.Wired(LAYOUT, (1, 2, 2, 0), RULE, between=True)
+    plain = ways.Wired(LAYOUT, (1, 2, 2, 0), RULE)
+    checked = 0
+    for word in (("ch",), ("e", "e"), ("o", "d"), ("a",), tuple("qokar"), tuple("okedy")):
+        found = wheel.ways(word)
+        assert set(plain.ways(word)) <= set(found), "the pieces of the wiring stay as they were"
+        for way in random.Random(1111).sample(middle := [way for way in found if set(way.parts) & set(wheel.middles)], min(len(middle), 12)):
+            stood = disc.Wheel(LAYOUT, turns=knife.standing(way.stand))
+            for index, letters in zip(way.parts, way.pieces):
+                if index in wheel.middles:
+                    part = wheel.parts[index]
+                    first, second = knife.under(stood, part.knife, cut.SIGN), knife.under(stood, part.other, cut.SIGN)
+                    assert first.place == second.place and tuple(atom.text for atom in first.atoms[first.on[1] : second.on[0]]) == letters, wheel.describe(way)
+                    assert all(sum((high - low) % 360 for low, high in knife.shadow(way.stand, turner)) < 20 for turner in range(knife.DISCS)), "both leads of the ring are held, so every lead is"
+                    checked += 1
+    assert checked > 20
+    assert {wheel.item(way.parts[0], place) for way in wheel.ways(("ch",), 1) for place in wheel.sources(way)[0]} >= {"r3 tchor", "r1 pchchy", "r3 ofchey", "r1 soefchees"}

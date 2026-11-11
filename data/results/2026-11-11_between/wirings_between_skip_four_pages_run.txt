@@ -1,0 +1,18 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: yes; 134 lines
+wiring 1,1,0,0: 1175 members of the rows, 345 no way writes; ways 12486 -> 7139; with one way 71 -> 144; breaks inside lines 560; benches 53
+wiring 1,1,0,1: 1175 members of the rows, 352 no way writes; ways 12352 -> 7854; with one way 78 -> 136; breaks inside lines 550; benches 53
+wiring 1,1,2,0: 1175 members of the rows, 254 no way writes; ways 20448 -> 11553; with one way 69 -> 152; breaks inside lines 453; benches 53
+wiring 1,1,2,1: 1175 members of the rows, 290 no way writes; ways 15012 -> 9554; with one way 83 -> 154; breaks inside lines 484; benches 53
+wiring 1,2,0,0: 1175 members of the rows, 352 no way writes; ways 13872 -> 8140; with one way 61 -> 124; breaks inside lines 566; benches 53
+wiring 1,2,0,1: 1175 members of the rows, 319 no way writes; ways 15651 -> 9172; with one way 80 -> 149; breaks inside lines 511; benches 53
+wiring 1,2,2,0: 1175 members of the rows, 252 no way writes; ways 21009 -> 11437; with one way 78 -> 169; breaks inside lines 447; benches 53
+wiring 1,2,2,1: 1175 members of the rows, 278 no way writes; ways 17486 -> 10843; with one way 78 -> 142; breaks inside lines 477; benches 53
+wiring 2,1,0,0: 1175 members of the rows, 299 no way writes; ways 15144 -> 8441; with one way 84 -> 157; breaks inside lines 534; benches 53
+wiring 2,1,0,1: 1175 members of the rows, 256 no way writes; ways 20187 -> 10794; with one way 76 -> 140; breaks inside lines 477; benches 53
+wiring 2,1,2,0: 1175 members of the rows, 275 no way writes; ways 17595 -> 10213; with one way 71 -> 142; breaks inside lines 477; benches 53
+wiring 2,1,2,1: 1175 members of the rows, 274 no way writes; ways 17336 -> 10507; with one way 82 -> 155; breaks inside lines 477; benches 53
+wiring 2,2,0,0: 1175 members of the rows, 304 no way writes; ways 14802 -> 8327; with one way 61 -> 133; breaks inside lines 539; benches 53
+wiring 2,2,0,1: 1175 members of the rows, 253 no way writes; ways 20511 -> 11054; with one way 68 -> 142; breaks inside lines 469; benches 53
+wiring 2,2,2,0: 1175 members of the rows, 306 no way writes; ways 14397 -> 9169; with one way 56 -> 131; breaks inside lines 497; benches 53
+wiring 2,2,2,1: 1175 members of the rows, 290 no way writes; ways 14804 -> 9365; with one way 95 -> 167; breaks inside lines 481; benches 53

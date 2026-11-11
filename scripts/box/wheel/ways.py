@@ -26,6 +26,9 @@ Step      steps(): the turns of one disc that bring the wheel from a standing of
           By arcs; the lead the turning disc keeps is met first and the turn must fit both leads that
           change. Each lead is fitted by itself, so a little more is let through than is exact; one
           standing for both (no turn at all) is asked of knife.met, not of steps().
+Between   Wired(between=True): beside the wiring every ring also gives the pieces that stand between the marks
+          of its two other discs (knife.middles), in both orders of the two marks. Such a piece holds the
+          whole standing of the wheel.
 Source    sources(): for every piece of a way the places of its ring that give it at a standing of the way, so
           a piece can be named by the item it is copied from (item()), not by its ring alone.
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
@@ -65,19 +68,29 @@ class Wired:
         ValueError: A layout of another number of discs, or a ring wired to its own disc.
     """
 
-    def __init__(self, layout: str, wiring: Wiring, rule: cut.Rule, least: int = 1) -> None:
+    def __init__(self, layout: str, wiring: Wiring, rule: cut.Rule, least: int = 1, between: bool = False) -> None:
         self.layout = layout
         self.wiring = wiring
         self.rule = rule
         of = knife.disc_of(layout)
         marks = {of[mark.ring]: mark for mark in reversed(knife.markers())}
-        self.parts = [knife.Part(knife.Knife(marks[marked], ring), kind) for ring, marked in zip(cut.ROUND_RINGS, wiring) for kind in knife.KINDS]
+        self.parts: list[knife.Part | knife.Between] = [knife.Part(knife.Knife(marks[marked], ring), kind) for ring, marked in zip(cut.ROUND_RINGS, wiring) for kind in knife.KINDS]
+        self.wired = len(self.parts)
+        self.middles: dict[int, dict[Letters, list[tuple[int, Stand]]]] = {}
         self.holders: dict[Letters, list[tuple[int, Stand]]] = collections.defaultdict(list)
         self.known: dict[tuple[Letters, int], tuple[Way, ...]] = {}
         for index, part in enumerate(self.parts):
             for letters, kind in knife.reach(part.knife, rule):
                 if kind == part.kind and len(letters) >= least:
                     self.holders[letters].append((index, knife.stand_of(layout, part, letters, rule)))
+        for ring in cut.ROUND_RINGS if between else ():
+            for first, second in itertools.permutations([marks[marked] for marked in range(knife.DISCS) if marked != of[ring]]):
+                part = knife.Between(knife.Knife(first, ring), knife.Knife(second, ring))
+                self.middles[len(self.parts)] = knife.middles(layout, part, rule)
+                for letters, found in self.middles[len(self.parts)].items():
+                    if len(letters) >= least:
+                        self.holders[letters] += [(len(self.parts), stand) for _, stand in found]
+                self.parts.append(part)
 
     def ways(self, word: Letters, most: int = 3) -> list[Way]:
         """Every way of writing the word as one to `most` pieces cut at one standing of the wheel."""
@@ -103,7 +116,7 @@ class Wired:
     def dials(self) -> list[Dial]:
         """Every sign of every ring with the standings at which the mark that cuts the ring lies on it."""
         out = []
-        for part in self.parts[:: len(knife.KINDS)]:
+        for part in self.parts[: self.wired : len(knife.KINDS)]:
             angle = part.knife.marker.angle
             for place, atoms in enumerate(cut.ring_atoms(part.knife.ring, self.rule.atom)):
                 item = "".join(atom.text for atom in atoms)
@@ -123,8 +136,11 @@ class Wired:
         out = []
         for index, letters in zip(way.parts, way.pieces):
             part = self.parts[index]
-            places = knife.cuts(part.knife, self.rule)[(letters, part.kind)]
-            out.append(tuple(place for place, leads in places.items() if knife.shadow(knife.met(way.stand, knife.stand_from(self.layout, part.knife, leads)), 0)))
+            if index in self.middles:
+                found = self.middles[index][letters]
+            else:
+                found = [(place, knife.stand_from(self.layout, part.knife, leads)) for place, leads in knife.cuts(part.knife, self.rule)[(letters, part.kind)].items()]
+            out.append(tuple(dict.fromkeys(place for place, stand in found if knife.shadow(knife.met(way.stand, stand), 0))))
         return tuple(out)
 
     def item(self, index: int, place: int) -> str:
@@ -139,7 +155,8 @@ class Wired:
         for index, letters in zip(way.parts, way.pieces):
             part = self.parts[index]
             crossing = knife.under(stood, part.knife, cut.SIGN)
-            on = "".join(atom.text for atom in crossing.through) or "-"
+            lines = [crossing] + ([knife.under(stood, part.other, cut.SIGN)] if index in self.middles else [])
+            on = "|".join("".join(atom.text for atom in one.through) or "-" for one in lines)
             said.append(f"{''.join(letters)} = {part.kind} r{part.knife.ring} {crossing.item.text if crossing.item else 'gap'}[{on}]")
         return "  +  ".join(said)
 

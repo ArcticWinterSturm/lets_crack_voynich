@@ -32,6 +32,10 @@ Setting   one disc carries the words and the two others stand over a row as they
           of the row are written, stood() the wheel at it.
 Dial      a marker set on a sign (RemoteFox 10 Nov 2026: "urcite se nenastavuji na uhel, ale na znak"): lying()
           gives the leads at which a knife's marker lies on a sign with a given text, stand_from() the standings.
+Between   a piece out of the middle of an item: a ring of a wheel of three discs lies under the marks of both
+          other discs, and what stands between the two lines is cut by them together (RemoteFox 10 Nov 2026:
+          "dalsi zobacky a rotace dalsich disku rikaji co mas uriznout z ktereho slova"). middles() gives every
+          such piece with its standings; both leads of the ring are held, so the wheel stands in one place.
 Markers   with the two parts of a program between different pairs of discs, moving a marker along its disc turns
           the whole picture and changes no chain: only the rings cut and the discs that turn matter there.
 """
@@ -50,6 +54,7 @@ from box.wheel.arcs import Arcs
 
 SPECIAL = ("v", "x", "@169;v", "@170;", "@171;", "@1171;", "@172;")
 KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER)
+BETWEEN = "between"
 MIDDLE = 0.5
 DISCS = 3
 TURNING = (1, 2)
@@ -121,24 +126,62 @@ def cuts(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[tu
 
     `moved` is for a null: the items of the ring each moved clockwise by so many degrees, one number a place (the
     same items standing elsewhere; they may then lie over one another).
+    """
+    atoms = cut.ring_atoms(knife.ring, rule.atom)
+    found: dict[tuple[Letters, str], dict[int, list[Arc]]] = {}
+    for (place, first, last), leads in spans(knife, rule, moved).items():
+        kind = cut.kind_of(first, last, len(atoms[place]))
+        if kind in KINDS:
+            found.setdefault((tuple(atom.text for atom in atoms[place][first:last]), kind), {}).setdefault(place, []).extend(leads)
+    return {key: {place: arcs.merged(lines) for place, lines in places.items()} for key, places in found.items()}
+
+
+@functools.cache
+def spans(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[tuple[int, int, int], Arcs]:
+    """
+    For every piece the knife's line cuts out of its ring, as (place, first atom, last atom + 1), the arcs of the
+    lead at which it does (cut.where turned from the line to the lead). `moved` as in cuts().
 
     Raises:
         ValueError: `moved` of another length than the ring has items.
     """
-    atoms = cut.ring_atoms(knife.ring, rule.atom)
-    if moved and len(moved) != len(atoms):
-        raise ValueError(f"ring {knife.ring} has {len(atoms)} items, moved has {len(moved)} numbers")
+    count = len(cut.ring_atoms(knife.ring, rule.atom))
+    if moved and len(moved) != count:
+        raise ValueError(f"ring {knife.ring} has {count} items, moved has {len(moved)} numbers")
 
-    found: dict[tuple[Letters, str], dict[int, list[Arc]]] = {}
+    found = {}
     for (place, first, last), lines in cut.where(knife.ring, rule).items():
-        letters = tuple(atom.text for atom in atoms[place][first:last])
-        kind = cut.kind_of(first, last, len(atoms[place]))
-        if kind not in KINDS:
+        angle = knife.marker.angle - (moved[place] if moved else 0.0)
+        found[(place, first, last)] = arcs.merged([arcs.arc(angle - high, angle - low) for low, high in lines])
+    return found
+
+
+def middles(layout: str, part: Between, rule: cut.Rule) -> dict[Letters, list[tuple[int, Stand]]]:
+    """
+    Every piece the two lines of a Between cut out of the middle of an item together: what the first line leaves
+    behind it that the second line leaves in front of it. For each piece the places of the ring that give it, each
+    with the standings of a wheel of three discs at which they do (both leads of the ring held).
+
+    Raises:
+        ValueError: A layout of another number of discs, or a marker on the disc of the ring.
+    """
+    atoms = cut.ring_atoms(part.knife.ring, rule.atom)
+    ends: dict[int, list[tuple[int, Arcs]]] = {}
+    for (place, first, last), leads in spans(part.other, rule).items():
+        if cut.kind_of(first, last, len(atoms[place])) == cut.BEFORE:
+            ends.setdefault(place, []).append((last, leads))
+
+    found: dict[Letters, list[tuple[int, Stand]]] = {}
+    for (place, first, last), leads in spans(part.knife, rule).items():
+        if cut.kind_of(first, last, len(atoms[place])) != cut.AFTER:
             continue
 
-        angle = knife.marker.angle - (moved[place] if moved else 0.0)
-        found.setdefault((letters, kind), {}).setdefault(place, []).extend(arcs.arc(angle - high, angle - low) for low, high in lines)
-    return {key: {place: arcs.merged(lines) for place, lines in places.items()} for key, places in found.items()}
+        start = stand_from(layout, part.knife, leads)
+        for end, back in ends.get(place, ()):
+            stand = met(start, stand_from(layout, part.other, back))
+            if first < end and shadow(stand, 0):
+                found.setdefault(tuple(atom.text for atom in atoms[place][first:end]), []).append((place, stand))
+    return found
 
 
 def turns(layout: str, part: Part, letters: Letters, rule: cut.Rule) -> tuple[Arc, ...]:
@@ -380,3 +423,19 @@ class Part:
 
     def describe(self) -> str:
         return f"{self.kind} {self.knife.describe()}"
+
+
+@dataclass(frozen=True)
+class Between:
+    """A piece out of the middle of an item: from behind the line of `knife` to in front of the line of `other`, both on one ring."""
+
+    knife: Knife
+    other: Knife
+    kind: str = BETWEEN
+
+    def __post_init__(self) -> None:
+        if self.knife.ring != self.other.ring or self.kind != BETWEEN:
+            raise ValueError(f"a piece between two lines is of one ring, not of rings {self.knife.ring} and {self.other.ring}")
+
+    def describe(self) -> str:
+        return f"{self.kind} {self.knife.marker.describe()} and {self.other.marker.describe()} on ring {self.knife.ring}"
