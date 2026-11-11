@@ -63,6 +63,13 @@ Left out  left_out --signs ch,sh,k,e,o,d,l --read-as e,o,k,y: for every sign by 
           (`e+e` is two signs). A sign the wheel copies like the others loses little when left out; a sign
           that is not copied from the wheel leaves an ordinary word behind. The same code for every sign,
           so the other signs are the measure for the one asked about; a shorter word is easier to write.
+Taken     taken --signs ch,sh,k,t,e,o,d: the sign is copied from the wheel like any other (RemoteFox 11 Nov 2026:
+          "jsou na kole, tak proste imho se z kola berou ne?"). For every sign by itself the words that have
+          it inside: written whole at one standing; else as two stretches, each at its own standing, the
+          wheel turned right in front of the sign or right behind it. For each of the three the items of the
+          wheel the piece with the sign is copied from, and the discs that alone make the turn. The same code
+          for every sign, so the other signs are the measure. A reading: two stretches of --most pieces each
+          write most words, what counts is the side the sign goes with and the items that give it.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -116,6 +123,7 @@ KEYS = {"last": -1, "first": 0}
 LAYOUTS = "1|2|34,1|23|4,12|3|4"
 GRID = 0.5
 APART = 4.0
+TAKEN = ("at one standing", "turned in front of the sign", "turned behind the sign")
 
 
 def main() -> None:
@@ -141,6 +149,9 @@ def main() -> None:
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         rngs = [streams.rng(SEED, "line_ways", "stepped", args.pages, args.signs, args.keep_sign, draw) for draw in range(args.draws)]
         print(describe_stepped(wired, text, tuple(sign.strip() for sign in args.signs.split(",")), args.keep_sign, args.most, rngs, args.show))
+    if args.command == "taken":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        print(describe_taken(wired, text, [sign.strip() for sign in args.signs.split(",")], args.most, args.show))
     if args.command == "left_out":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         print(describe_left_out(wired, text, [sign.strip() for sign in args.signs.split(",")], [tuple(one.strip().split("+")) for one in args.read_as.split(",") if one.strip()], args.most, args.show))
@@ -181,7 +192,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -723,6 +734,70 @@ def describe_left_out(wired: ways.Wired, text: Text, signs: list[str], read_as: 
         out.append(said)
         only = collections.Counter(f"{''.join(one.front[0])}[{sign}]{''.join(one.back[0])}" for one, was, now in zip(words, whole, joined) if now and not was)
         out.append("        written only without it: " + (", ".join(f"{word} {count}x" if count > 1 else word for word, count in only.most_common(max(show, 1) * 8)) or "-"))
+    return "\n".join(out)
+
+
+def describe_taken(wired: ways.Wired, text: Text, signs: list[str], most: int, show: int) -> str:
+    """
+    For every sign the words that have it inside: written at one standing, or as two stretches with the wheel turned
+    in front of the sign or behind it; the items the piece with the sign is copied from and the discs that turn.
+    """
+
+    def found(spellings: list[knife.Letters]) -> list[ways.Way]:
+        return [way for letters in spellings for way in wired.ways(letters, most)]
+
+    def givers(held: list[ways.Way], at: int) -> set[str]:
+        out = set()
+        for way in held:
+            ends = list(itertools.accumulate(len(piece) for piece in way.pieces))
+            piece = next(index for index, end in enumerate(ends) if end > at % ends[-1])
+            out |= {f"{''.join(way.pieces[piece])} = {wired.parts[way.parts[piece]].kind} {wired.item(way.parts[piece], place)}" for place in wired.sources(way)[piece]}
+        return out
+
+    def share(count: int, of: int) -> str:
+        return f"{count:4d} ({100 * count / of:3.0f} %)" if of else "   0"
+
+    out = ["the words with a sign inside (not first, not last, no bench): written at one standing | else in two stretches, the wheel turned: in front of the sign only | behind it only | either | neither"]
+    for sign in signs:
+        words = parted(text, (sign,), False)
+        kinds: collections.Counter = collections.Counter()
+        gave: dict[str, collections.Counter] = {kind: collections.Counter() for kind in TAKEN}
+        discs: dict[str, collections.Counter] = {kind: collections.Counter() for kind in TAKEN[1:]}
+        shown: dict[str, collections.Counter] = {kind: collections.Counter() for kind in TAKEN[1:]}
+        held_by: list[tuple[str, set[str]]] = []
+        for one in words:
+            place = len(one.front[0])
+            whole = found([front + (sign,) + back for front in one.front for back in one.back])
+            if whole:
+                kinds[TAKEN[0]] += 1
+                held_by.append((TAKEN[0], givers(whole, place)))
+                continue
+
+            stretches = {
+                TAKEN[1]: (found(list(one.front)), found([(sign,) + back for back in one.back]), 0),
+                TAKEN[2]: (found([front + (sign,) for front in one.front]), found(list(one.back)), -1),
+            }
+            turned = [kind for kind, (first, second, _) in stretches.items() if first and second]
+            kinds[" and ".join(turned) or "neither"] += 1
+            for kind in turned:
+                first, second, at = stretches[kind]
+                held_by.append((kind, givers(first if at else second, at)))
+                discs[kind].update(turner for turner in range(knife.DISCS) if ways.steps(first, second, turner))
+                shown[kind][f"{''.join(one.front[0])}{sign if at else ''}|{'' if at else sign}{''.join(one.back[0])}"] += 1
+        for kind, names in held_by:
+            gave[kind].update(names)
+        took = collections.Counter(kind for kind, _ in held_by)
+        alone = collections.Counter(kind for kind, names in held_by if all(name.startswith(f"{sign} = ") for name in names))
+        either = " and ".join(TAKEN[1:])
+        out.append(
+            f"   {sign:4s} {len(words):4d} words: {share(kinds[TAKEN[0]], len(words))} | {share(kinds[TAKEN[1]], len(words))} | {share(kinds[TAKEN[2]], len(words))} | {share(kinds[either], len(words))} | {share(kinds['neither'], len(words))}"
+        )
+        for kind in TAKEN:
+            said = ", ".join(f"{giver} {count}" for giver, count in gave[kind].most_common(max(show, 1) * 4)) or "-"
+            out.append(f"        {kind}: in {alone[kind]} of {took[kind]} words the sign comes only by itself; it is copied as (words; a word counts once for each): {said}")
+            if kind in discs:
+                out.append(f"           discs that alone make the turn (words): {', '.join(f'disc {turner} {discs[kind][turner]}' for turner in range(knife.DISCS))}")
+                out.append(f"           {', '.join(f'{word} {count}x' if count > 1 else word for word, count in shown[kind].most_common(max(show, 1) * 6)) or '-'}")
     return "\n".join(out)
 
 

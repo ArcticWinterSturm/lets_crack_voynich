@@ -121,3 +121,13 @@ def test_steps_are_the_turns_of_one_disc_between_two_words(wired):
     turns = ways.steps(first, second, 2)
     assert turns and holds(turns, 357.0) and not holds(turns, 3.0), "line 5 of f66r: ring 4 on under its mark from one e to the next, one way round only"
     assert all((high - low) % 360 < 7 for low, high in turns), "a turn of at most two signs"
+
+
+def test_the_sources_of_a_way_are_the_items_its_pieces_are_copied_from(wired):
+    (whole,) = [way for way in wired.ways(("t", "ch"), 1)]
+    bare = {wired.item(way.parts[0], place) for way in wired.ways(("ch",), 1) for place in wired.sources(way)[0]}
+
+    assert [wired.item(whole.parts[0], place) for place in wired.sources(whole)[0]] == ["r3 tchor"]
+    assert bare == {"r3 chedaiin", "r3 chety"}, "a piece is a whole item, its start or its end: ch alone is only the start of an item that begins with it"
+    for key, places in knife.cuts(wired.parts[0].knife, wired.rule).items():
+        assert arcs.merged([one for lines in places.values() for one in lines]) == knife.reach(wired.parts[0].knife, wired.rule)[key]

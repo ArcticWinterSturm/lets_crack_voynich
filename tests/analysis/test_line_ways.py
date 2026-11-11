@@ -179,3 +179,14 @@ def test_left_out_counts_the_words_a_way_writes_once_a_sign_inside_is_gone(wired
     assert shown[1].startswith("   ch      1 words:    0 (  0 %) |    1 (100 %)"), "okchdy has no way, okdy has"
     assert shown[2] == "        written only without it: ok[ch]dy"
     assert shown[3].startswith("   e       1 words:    1 (100 %)") and shown[4].endswith(": -")
+
+
+def test_taken_says_where_the_wheel_turned_in_a_word_and_what_the_sign_is_copied_from(wired):
+    spelled = [("o", "k", "ch", "d", "y"), ("o", "k", "e", "d", "y"), ("ch", "o", "l")]
+    text = Text(["okchdy", "okedy", "chol"], ["x.1"], [[0, 1, 2]], [(one,) for one in spelled], [0, 1, 2])
+    shown = line_ways.describe_taken(wired, text, ["ch", "e"], 3, 3).splitlines()
+
+    assert shown[1].startswith("   ch      1 words:    0 (  0 %) |    0 (  0 %) |    0 (  0 %) |    1 (100 %)"), "okchdy is ok + chdy and okch + dy"
+    assert shown[2].endswith(": -") and "in 1 of 1 words the sign comes only by itself" in shown[3] and "ch = before r3 chety 1" in shown[3] and "ch = before r3 chedaiin 1" in shown[3]
+    assert shown[5].strip() == "ok|chdy" and shown[8].strip() == "okch|dy"
+    assert shown[9].startswith("   e       1 words:    1 (100 %)")

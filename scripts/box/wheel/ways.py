@@ -26,6 +26,8 @@ Step      steps(): the turns of one disc that bring the wheel from a standing of
           By arcs; the lead the turning disc keeps is met first and the turn must fit both leads that
           change. Each lead is fitted by itself, so a little more is let through than is exact; one
           standing for both (no turn at all) is asked of knife.met, not of steps().
+Source    sources(): for every piece of a way the places of its ring that give it at a standing of the way, so
+          a piece can be named by the item it is copied from (item()), not by its ring alone.
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
           choices of who calls; a word no way writes breaks the row.
 """
@@ -115,6 +117,20 @@ class Wired:
         part = self.parts[cut.ROUND_RINGS.index(ring) * len(knife.KINDS)]
         leads = knife.lying(part.knife, text, self.rule.atom)
         return knife.stand_from(self.layout, part.knife, leads) if leads else None
+
+    def sources(self, way: Way) -> tuple[tuple[int, ...], ...]:
+        """For every piece of the way the places of its ring that give it at some standing of the way."""
+        out = []
+        for index, letters in zip(way.parts, way.pieces):
+            part = self.parts[index]
+            places = knife.cuts(part.knife, self.rule)[(letters, part.kind)]
+            out.append(tuple(place for place, leads in places.items() if knife.shadow(knife.met(way.stand, knife.stand_from(self.layout, part.knife, leads)), 0)))
+        return tuple(out)
+
+    def item(self, index: int, place: int) -> str:
+        """The item at a place of the ring of a part, as its ring and text."""
+        ring = self.parts[index].knife.ring
+        return f"r{ring} {''.join(atom.text for atom in cut.ring_atoms(ring, self.rule.atom)[place])}"
 
     def describe(self, way: Way, stand: Stand | None = None) -> str:
         """The way as its pieces with what lies under each cut at one standing of it (of `stand` when given)."""

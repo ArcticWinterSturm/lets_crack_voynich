@@ -106,8 +106,18 @@ def lead(wheel: disc.Wheel, knife: Knife) -> float:
 def reach(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[tuple[Letters, str], Arcs]:
     """
     For every piece the knife can cut out of its ring (its atoms' texts and its kind: whole, before, after), the
-    arcs of the lead at which it does. The line lies on the ring at the drawn angle marker.angle - lead, so an arc
-    [low, high) of the line (cut.where) is the arc (marker.angle - high, marker.angle - low] of the lead.
+    arcs of the lead at which it does, whatever place of the ring gives it: cuts() over the places.
+    """
+    return {key: arcs.merged([one for lines in places.values() for one in lines]) for key, places in cuts(knife, rule, moved).items()}
+
+
+@functools.cache
+def cuts(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[tuple[Letters, str], dict[int, Arcs]]:
+    """
+    For every piece the knife can cut out of its ring (its atoms' texts and its kind: whole, before, after) and
+    every place of the ring that gives it, the arcs of the lead at which the knife cuts it there. The line lies on
+    the ring at the drawn angle marker.angle - lead, so an arc [low, high) of the line (cut.where) is the arc
+    (marker.angle - high, marker.angle - low] of the lead.
 
     `moved` is for a null: the items of the ring each moved clockwise by so many degrees, one number a place (the
     same items standing elsewhere; they may then lie over one another).
@@ -119,7 +129,7 @@ def reach(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[t
     if moved and len(moved) != len(atoms):
         raise ValueError(f"ring {knife.ring} has {len(atoms)} items, moved has {len(moved)} numbers")
 
-    found: dict[tuple[Letters, str], list[Arc]] = {}
+    found: dict[tuple[Letters, str], dict[int, list[Arc]]] = {}
     for (place, first, last), lines in cut.where(knife.ring, rule).items():
         letters = tuple(atom.text for atom in atoms[place][first:last])
         kind = cut.kind_of(first, last, len(atoms[place]))
@@ -127,8 +137,8 @@ def reach(knife: Knife, rule: cut.Rule, moved: tuple[float, ...] = ()) -> dict[t
             continue
 
         angle = knife.marker.angle - (moved[place] if moved else 0.0)
-        found.setdefault((letters, kind), []).extend(arcs.arc(angle - high, angle - low) for low, high in lines)
-    return {key: arcs.merged(lines) for key, lines in found.items()}
+        found.setdefault((letters, kind), {}).setdefault(place, []).extend(arcs.arc(angle - high, angle - low) for low, high in lines)
+    return {key: {place: arcs.merged(lines) for place, lines in places.items()} for key, places in found.items()}
 
 
 def turns(layout: str, part: Part, letters: Letters, rule: cut.Rule) -> tuple[Arc, ...]:
