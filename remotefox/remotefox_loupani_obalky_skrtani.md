@@ -224,6 +224,21 @@ Výklad „`ch` uvnitř slova je přidané“ z oddílu výš je jen jedno ze dv
 
 - Podrobně: [kus mezi značkami](../data/results/2026-11-11_between/README.md).
 
+## Dopsáno 11. 11.: hodina nápadů, jak se kolo hýbe uvnitř slova
+
+> !! (RemoteFox, 11. 11. 17:54) „zkus proste X napadu, mas time budget ~ hodinu a pak mi dej nejaky shrnuti“
+
+Zkoušeno na 256 slovech, která kolo při jedné poloze nenapíše.
+
+- **Autoklíč uvnitř slova: ne.** Další kus se značkou na znaku právě napsaném: podle prstence 109 / 67 / 97 / 77 slov proti 113,0 / 65,3 / 99,8 / 108,9 u klíče taženého náhodně z téhož rozdělení. Stejně u „znak, kterým kus začíná“ a „znak, který ležel pod značkou“.
+- **Pevné pootočení o znak, čtvrtku, půlku: ne.** Žádné z nich nenapíše víc slov než běžný úhel.
+- **`kch`, `tch` jako rozepsaná lavice: ne.** `ch` za vysokým znakem se chová stejně jako `ch` jinde.
+- **Znak pod značkou jako samostatný kus: slabá stopa.** Slova s `ch` uvnitř se napíšou v 51 % místo 40 % (ostatní znaky +4 až +6 bodů). U 11 z 18 nově napsaných je tím kusem právě `ch`, u `sh` 4 ze 4, u `k`, `t`, `e`, `o`, `d`, `l`, `a` dohromady 3 ze 110. Solver je tím ale volnější (způsobů čtyřikrát víc) a počty jsou malé.
+
+> ?? Hypotéza k vyzkoušení (agentka kola): pravidlo „znak pod značkou se vynechá“ neplatí vždy. Když pod značkou leží `ch` nebo `sh`, písař ho napíše; jinak vynechá. Sedí to k jeho větě z 8. 11., že co se stane u zobáčku, závisí na tom, co tam leží.
+
+- Podrobně: [čtyři nápady](../data/results/2026-11-11_inner/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
