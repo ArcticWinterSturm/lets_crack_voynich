@@ -1,5 +1,22 @@
 # `q` jako pokyn na pevné místo kola (11. 11. 2026)
 
+```toml
+jmeno = "orders"
+datum = 2026-11-11
+co = "Znak na začátku slova (`q`, `ch`) jako pokyn, ne kus: postaví značku jednoho prstence na jeden znak kola `12|3|4` a zbytek slova po první lavici se musí napsat při tom nastavení (jeden až tři kusy, znak pod značkou se vynechá). Jako cíl se zkouší každý znak každého prstence (386)."
+otazka = "Mají zbytky slov za `q` společné místo kola, které jiná slova nemají? Je to `qokar`?"
+mira = "Pro každý cíl počet slov, jejichž zbytek se při něm napíše; nejlepší cíl a cíle na `qokar`."
+nula = "Stejným kódem: za každý zbytek jiné slovo stránek se stejným prvním znakem a stejnou délkou, 20 losů, každý los se svým nejlepším cílem."
+kontrola = "Zasazený text ne. `tests/box/wheel/test_ways.py` (cíl proti skutečnému kolu), `tests/analysis/test_line_ways.py`."
+skript = "scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/ways.py"
+commit = "3aa0fae6"
+verdikt = "ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov)"
+vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení: `q` začíná 127 slov, nejlepší cíl napíše 78 zbytků, nejlepší cíl losů 78,7 (68 až 86); bez f66r 47 proti 50,4 (46 až 56). `ch`: 143 proti 144,3 (134 až 149). Cíl na `qokar` napíše 18 až 51 zbytků ze 127 podle znaku a zapojení."
+fakta = []
+data_v_gitu = true
+vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+```
+
 Skript `scripts/analysis/kolo/line_ways.py orders`, nad `box.wheel.ways` (`Wired.dials`, `set_at`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
 
 ## Otázka
