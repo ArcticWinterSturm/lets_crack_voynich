@@ -91,6 +91,23 @@ Turns     turns: the words no way writes at one standing as two stretches with o
           degrees are left out of the best: the words were chosen as not written at one standing, the deals not.
 On        --on: the sign the mark of a ring lies on is a piece by itself (box.wheel.ways, On); for the same commands
           as --between.
+Marks     marks: what the marks lie on while a word is written. For every member of a line with ways left, the mark
+          of every disc on every ring of another disc: the sign it lies on, when every standing left agrees
+          on one sign (`d1>r2:d` is the mark of disc 1 on d of ring 2). Then per mark and ring how many
+          members are so read, the signs read by how often, and how often two neighbours in a line read the
+          same sign. What is left of the ways already asks that neighbours differ by one disc at most,
+          so the share of neighbours reading the same sign stands beside the same share over --draws texts
+          dealt anew (dealt): which disc turns between two words is a thing of the text only above those.
+Gain      gain --on [--on-signs ch,sh] | --between --signs ch,sh,k,t,e: what the further kinds of piece add. The
+          lines read without them and with them; then for every sign by itself the words that have it inside:
+          written whole at one standing without and with, and in how many of the newly written the new kind of
+          piece is that sign itself; some of the newly written, each with one way. The same code for every
+          sign, so the other signs are the measure.
+Beaks     beaks --mark-discs 1,2: every special sign of these discs is a mark at once (knife.SPECIAL), standing
+          apart as drawn, so a ring is cut at several places together. How many words are written at one
+          standing with one mark a disc and with all of them, apart for the words one mark does not write.
+          Null by the same code: as many marks on signs of the same disc drawn among its other signs
+          (--draws). Marks that are drawn where they are for the cutting write more than marks anywhere.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -160,59 +177,74 @@ def main() -> None:
     heads = frozenset(sign.strip() for sign in args.heads.split(",") if sign.strip())
     turning = tuple(int(one) for one in args.turning.split(","))
     rule = cut.Rule(cut.SIGN, args.under)
+    on_signs = frozenset(sign.strip() for sign in args.on_signs.split(",")) if args.on_signs else None
     print(sources.banner(*[sources.page(name) for name in pages]))
     print(
-        f"discs {args.layouts if args.command in ('layouts', 'never') else args.layout}, the sign under the mark: {args.unders if args.command in ('layouts', 'never') else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; pieces between two marks: {'yes' if args.between else 'no'}; the sign under the mark as a piece: {'yes' if args.on else 'no'}; {len(names)} lines"
+        f"discs {args.layouts if args.command in ('layouts', 'never') else args.layout}, the sign under the mark: {args.unders if args.command in ('layouts', 'never') else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; pieces between two marks: {'yes' if args.between else 'no'}; the sign under the mark as a piece: {(args.on_signs or 'yes') if args.on else 'no'}; {len(names)} lines"
     )
 
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
-            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on), text, name, args.most, turning, heads) for name in names]))
+            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs), text, name, args.most, turning, heads) for name in names]))
     if args.command == "layouts":
         for shown in layouts_of(text, names, args.layouts.split(","), args.unders.split(","), args.most, turning, heads, args.min_piece):
             print(shown, flush=True)
     if args.command == "stepped":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         rngs = [streams.rng(SEED, "line_ways", "stepped", args.pages, args.signs, args.keep_sign, draw) for draw in range(args.draws)]
         print(describe_stepped(wired, text, tuple(sign.strip() for sign in args.signs.split(",")), args.keep_sign, args.most, rngs, args.show))
     if args.command == "chain":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         rngs = [streams.rng(SEED, "line_ways", "chain", args.pages, args.key, draw) for draw in range(args.draws)]
         print(describe_chain(wired, text, args.key, args.most, args.stretches, rngs))
     if args.command == "turns":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_turns(wired, text, args.most, args.show, [streams.rng(SEED, "line_ways", "turns", args.pages, draw) for draw in range(args.draws)]))
     if args.command == "taken":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_taken(wired, text, [sign.strip() for sign in args.signs.split(",")], args.most, args.show))
     if args.command == "left_out":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_left_out(wired, text, [sign.strip() for sign in args.signs.split(",")], [tuple(one.strip().split("+")) for one in args.read_as.split(",") if one.strip()], args.most, args.show))
     if args.command == "never":
         print(describe_never(text, names, args.layouts.split(","), args.unders.split(","), args.most, args.min_piece))
     if args.command == "autokey":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         rngs = [streams.rng(SEED, "line_ways", "autokey", args.pages, args.order, args.key, draw) for draw in range(args.draws)]
         print(describe_autokey(wired, text, args.order, args.key, args.most, rngs))
     if args.command == "orders":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_orders(wired, text, args.order, args.most, [streams.rng(SEED, "line_ways", "orders", args.pages, args.order, draw) for draw in range(args.draws)], args.show))
     if args.command == "moved":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_moved(wired, text, [row for name in args.table.split(",") for row in pairs_of(Path(name).read_text().splitlines())], args.most, turning))
     if args.command == "dealt":
         wiring = tuple(int(one) for one in args.wiring.split(","))
-        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
         print("text      " + describe_wiring(wiring, [read(wired, text, name, args.most, turning, heads) for name in names]))
         for draw in range(args.draws):
             mixed = dealt(text, streams.rng(SEED, "line_ways", "dealt", args.pages, draw))
             print(f"dealt {draw:3d} " + describe_wiring(wiring, [read(wired, mixed, name, args.most, turning, heads) for name in names]))
     if args.command == "misses":
-        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         print(describe_misses(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.most))
+    if args.command == "beaks":
+        rngs = [streams.rng(SEED, "line_ways", "beaks", args.pages, args.mark_discs, draw) for draw in range(args.draws)]
+        print(describe_beaks(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, text, tuple(int(one) for one in args.mark_discs.split(",")), args.most, rngs))
+    if args.command == "gain":
+        wiring = tuple(int(one) for one in args.wiring.split(","))
+        plain = ways.Wired(args.layout, wiring, rule, args.min_piece)
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
+        for name, one in (("without", plain), ("with   ", wired)):
+            print(f"{name} " + describe_wiring(wiring, [read(one, text, line, args.most, turning, heads) for line in names]), flush=True)
+        print(describe_gain(plain, wired, text, [sign.strip() for sign in args.signs.split(",")], args.most, args.show))
+    if args.command == "marks":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
+        mixed = [dealt(text, streams.rng(SEED, "line_ways", "marks", args.pages, draw)) for draw in range(args.draws)]
+        print(describe_marks(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.show, [[read(wired, one, name, args.most, turning, heads) for name in names] for one in mixed]))
     if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
-        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on)
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
         found = [read(wired, text, name, args.most, turning, heads) for name in names]
         print(describe_wiring(wiring, found))
         describe = {"read": describe_line, "benches": describe_benches, "heads": describe_heads}[args.command]
@@ -225,7 +257,9 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns"))
+    parser.add_argument(
+        "command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks")
+    )
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -247,6 +281,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--stretches", type=int, default=3, help="chain: the most stretches a word may have")
     parser.add_argument("--on", action="store_true", help="the sign the mark of a ring lies on is a piece too, by itself")
+    parser.add_argument("--on-signs", default="", help="with --on: only these signs are a piece when a mark lies on them (ch,sh); every sign when empty")
+    parser.add_argument("--mark-discs", default="1,2", help="beaks: the discs whose special signs are all marks at once")
     parser.add_argument("--between", action="store_true", help="a ring also gives the pieces between the marks of its two other discs (out of the middle of an item)")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
     return parser.parse_args()
@@ -771,6 +807,100 @@ def describe_left_out(wired: ways.Wired, text: Text, signs: list[str], read_as: 
         only = collections.Counter(f"{''.join(one.front[0])}[{sign}]{''.join(one.back[0])}" for one, was, now in zip(words, whole, joined) if now and not was)
         out.append("        written only without it: " + (", ".join(f"{word} {count}x" if count > 1 else word for word, count in only.most_common(max(show, 1) * 8)) or "-"))
     return "\n".join(out)
+
+
+def describe_beaks(layout: str, wiring: ways.Wiring, rule: cut.Rule, text: Text, discs: tuple[int, ...], most: int, rngs: list[random.Random]) -> str:
+    """The words written with one mark a disc, with every special sign of the given discs as a mark, and with as many marks drawn among the other signs of those discs."""
+    of = knife.disc_of(layout)
+    special = {marked: tuple(mark for mark in knife.markers() if of[mark.ring] == marked) for marked in discs}
+    others = {marked: [mark for mark in knife.markers(None) if of[mark.ring] == marked and mark.text not in knife.SPECIAL] for marked in discs}
+    plain = ways.Wired(layout, wiring, rule)
+    words = collections.Counter(spellings for _, spellings in unbenched(text))
+    missed = {spellings for spellings in words if not any(plain.writes(letters, most) for letters in spellings)}
+
+    def written(wired: ways.Wired) -> int:
+        return sum(count for spellings, count in words.items() if spellings in missed and any(wired.writes(letters, most) for letters in spellings))
+
+    own = written(ways.Wired(layout, wiring, rule, more=special))
+    drawn = [written(ways.Wired(layout, wiring, rule, more={marked: (plain.marks[marked], *rng.sample(others[marked], len(special[marked]) - 1)) for marked in discs})) for rng in rngs]
+    total = sum(words[spellings] for spellings in missed)
+    out = [
+        f"beaks: every special sign of discs {', '.join(map(str, discs))} a mark at once ({', '.join(f'disc {marked}: {len(marks)}' for marked, marks in special.items())}); {sum(words.values())} words without a bench",
+        f"   one mark a disc writes {sum(words.values()) - total}; of the {total} it does not write, all the special signs as marks write {own}"
+        + (f" | as many marks on other signs of the same discs {sum(drawn) / len(drawn):.1f} ({min(drawn)}-{max(drawn)})" if drawn else ""),
+    ]
+    return "\n".join(out)
+
+
+def describe_gain(plain: ways.Wired, wired: ways.Wired, text: Text, signs: list[str], most: int, show: int) -> str:
+    """Per sign the words with it inside written whole without and with the further kinds of piece, the newly written whose new piece is the sign itself, and some of them."""
+    out = ["the words with a sign inside (not first, not last, no bench): written whole at one standing without | with | of those newly written, the new kind of piece is the sign itself"]
+    for sign in signs:
+        words = parted(text, (sign,), False)
+        was = now = 0
+        itself = 0
+        shown: collections.Counter = collections.Counter()
+        for one in words:
+            whole = [front + (sign,) + back for front in one.front for back in one.back]
+            found = [way for letters in whole for way in wired.ways(letters, most)]
+            written = any(plain.ways(letters, most) for letters in whole)
+            was += written
+            now += bool(found)
+            if found and not written:
+                place = len(one.front[0])
+                own = [way for way in found if any(index >= plain.wired and sum(map(len, way.pieces[:at])) == place and way.pieces[at] == (sign,) for at, index in enumerate(way.parts))]
+                itself += bool(own)
+                shown[f"{one.word}: {wired.describe((own or found)[0])}"] += 1
+        out.append(f"   {sign:4s} {len(words):4d} words: {was:4d} ({100 * was / len(words) if words else 0:3.0f} %) | {now:4d} ({100 * now / len(words) if words else 0:3.0f} %) | {itself} of {now - was}")
+        out += [f"        {count}x {said}" for said, count in shown.most_common(max(show, 1))]
+    return "\n".join(out)
+
+
+def describe_marks(wired: ways.Wired, lines: list[Line], show: int, dealt_lines: list[list[Line]]) -> str:
+    """
+    Every member with ways left as the signs the marks lie on where the standings left agree; per mark and ring the
+    members read, the neighbours that read the same sign (beside the same over the texts dealt anew) and the signs read.
+    """
+    rows, members, read_as, pairs, signs = marks_of(wired, lines)
+    deals = [marks_of(wired, dealt)[3] for dealt in dealt_lines]
+    out = rows + [
+        "",
+        f"{members} members with ways left; per mark of a disc on a ring: members read to one sign | neighbours in a line both read, the same sign"
+        + (" | the same share over the deals (mean, range)" if deals else "")
+        + " | the signs read",
+    ]
+    for aimed in sorted(wired.lies):
+        both = sum(pairs[aimed].values())
+        shares = [100 * deal[aimed]["same"] / sum(deal[aimed].values()) for deal in deals if sum(deal[aimed].values())]
+        said = f"   d{aimed[0]}>r{aimed[1]}: {read_as[aimed]:4d} | {pairs[aimed]['same']:3d} of {both:3d} ({100 * pairs[aimed]['same'] / both if both else 0:3.0f} %)"
+        said += f" | {sum(shares) / len(shares):3.0f} % ({min(shares):.0f}-{max(shares):.0f})" if shares else ""
+        out.append(said + " | " + ", ".join(f"{text} {count}" for text, count in signs[aimed].most_common(max(show, 1) * 6)))
+    return "\n".join(out)
+
+
+def marks_of(wired: ways.Wired, lines: list[Line]) -> tuple[list[str], int, collections.Counter, dict[tuple[int, int], collections.Counter], dict[tuple[int, int], collections.Counter]]:
+    """The lines as what the marks lie on, the count of members with ways left, and per mark and ring: the members read, the neighbours reading the same or another sign, the signs read."""
+    read_as: collections.Counter = collections.Counter()
+    signs: dict[tuple[int, int], collections.Counter] = collections.defaultdict(collections.Counter)
+    pairs: dict[tuple[int, int], collections.Counter] = collections.defaultdict(collections.Counter)
+    out = []
+    members = 0
+    for line in lines:
+        said = []
+        before: dict[tuple[int, int], str] = {}
+        for index, word in enumerate(line.words):
+            left = [stand for stand in line.kept[index] if stand is not None]
+            here = {aimed: next(iter(texts)) for aimed, texts in wired.pointing(left).items() if len(texts) == 1} if left else {}
+            members += bool(left)
+            for aimed, text in here.items():
+                read_as[aimed] += 1
+                signs[aimed][text] += 1
+                if aimed in before and not line.breaks[index]:
+                    pairs[aimed]["same" if before[aimed] == text else "other"] += 1
+            before = here
+            said.append(f"{'// ' if line.breaks[index] and index else ''}{word}: " + (" ".join(f"d{marked}>r{ring}:{text}" for (marked, ring), text in sorted(here.items())) or ("?" if left else "-")))
+        out.append(f"{line.name}  " + "  |  ".join(said))
+    return out, members, read_as, pairs, signs
 
 
 def unbenched(text: Text) -> list[tuple[str, tuple[knife.Letters, ...]]]:

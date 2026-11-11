@@ -221,3 +221,36 @@ def test_turns_count_the_words_two_stretches_write_at_every_turn_of_a_disc(wired
     assert shown[0].startswith("turns: 1 words no way of 3 pieces writes at one standing")
     assert sum(line.startswith("   disc ") for line in shown) == 3 and sum("signs of the row" in line for line in shown) == 3 * 8
     assert all("the best turn writes 1" in line for line in shown if line.startswith("   disc ")), "okchdy is ok + chdy with any one disc turned"
+
+
+def test_marks_say_what_every_mark_lies_on_when_the_standings_left_agree(wired):
+    text = Text.of(["f66r"])
+    lines = [line_ways.read(wired, text, "f66r.54", 3, TURNING)]
+    shown = line_ways.describe_marks(wired, lines, 3, []).splitlines()
+    (way,) = wired.ways(tuple("qokeeody"))
+
+    assert wired.pointing([way.stand])[(1, 1)] == {"a"} and wired.pointing([way.stand])[(1, 2)] == {"d"} and wired.pointing([way.stand])[(0, 4)] == {"t"}
+    assert shown[0].startswith("f66r.54  qokeeody: d0>r3:l d0>r4:t d1>r1:a d1>r2:d d2>r2:t  |  qokeody: d0>r3:l d0>r4:e d1>r1:a d1>r2:d")
+    assert "// okedy: ?" in shown[0], "a member with ways left that agree on no sign"
+    assert sum(line.startswith("   d") for line in shown) == 8, "three marks, each on the rings of the two other discs"
+    assert next(line for line in shown if line.startswith("   d1>r2:")).split("|")[1].strip().startswith("5 of   5")
+
+
+def test_gain_counts_the_words_a_further_kind_of_piece_writes(wired):
+    spelled = [("ch", "o", "t", "ch", "y"), ("o", "k", "e", "d", "y")]
+    text = Text(["chotchy", "okedy"], ["x.1"], [[0, 1]], [(one,) for one in spelled], [0, 1])
+    on = ways.Wired(line_ways.LAYOUT, (1, 2, 2, 0), cut.Rule(cut.SIGN, cut.SKIP), on=True, on_signs=frozenset({"ch"}))
+    shown = line_ways.describe_gain(wired, on, text, ["t", "e"], 3, 3).splitlines()
+
+    assert shown[1].startswith("   t       1 words:    0 (  0 %) |    1 (100 %) | 0 of 1"), "chotchy is written once ch under a mark is a piece; the new piece is not the t"
+    assert shown[2].strip().startswith("1x chotchy: ch = on r1 pchchy[ch]")
+    assert shown[3].startswith("   e       1 words:    1 (100 %) |    1 (100 %) | 0 of 0")
+
+
+def test_beaks_count_the_words_all_the_special_signs_of_a_disc_write_as_marks():
+    spelled = [("o", "k", "ch", "d", "y"), ("o", "k", "e", "d", "y")]
+    text = Text(["okchdy", "okedy", "okedy"], ["x.1"], [[0, 1, 2]], [(one,) for one in spelled], [0, 1, 1])
+    shown = line_ways.describe_beaks(line_ways.LAYOUT, (1, 2, 2, 0), cut.Rule(cut.SIGN, cut.SKIP), text, (1, 2), 3, [random.Random(1), random.Random(2)]).splitlines()
+
+    assert shown[0].startswith("beaks: every special sign of discs 1, 2 a mark at once (disc 1: 4, disc 2: 5); 3 words without a bench")
+    assert shown[1].startswith("   one mark a disc writes 2; of the 1 it does not write, all the special signs as marks write ") and "| as many marks on other signs of the same discs " in shown[1]

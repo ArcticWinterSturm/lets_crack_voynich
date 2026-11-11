@@ -1,0 +1,32 @@
+f66r, f58r, f49v, f85r1 in his reading; discs 12|3|4, wiring 1,2,2,0, the sign under the mark: skip; a word of at most 3 pieces
+probes, not commands of the repository yet: ways.Wired, line_ways.unbenched, knife.markers
+
+1. one sign put into a word no way writes
+256 words no way writes; one sign put in makes them written: 96
+by the sign put in (a word counts once for each sign): y 31, o 29, t 22, e 20, d 18, r 17, k 11, p 10, ch 9, sh 7, a 6, s 6, i 5, f 2, l 2, m 1
+the same, the sign standing inside a piece: o 18, e 14, i 5, k 3, t 3, d 2, ch 1, f 1, r 1, sh 1
+words that only one sign helps: t 9, o 8, y 7, e 7, r 4, k 2, i 2, f 1, sh 1
+chee[o]dy 3x, shee[o]dy 3x, qokee[o]dy 2x, qot[e]edy 2x, olkee[o]dy 2x, okch[e]dy 2x, opche[o]dy, qokee[o]dar, sheka[i]ir, da[i]iraly, t[e]osheo, lsh[k]eody, ot[e]eodchy, chepche[t]y, shee[d]ar, typche[t]y, dalch[e]dy, o[f]chaly, aroda[r]om, al[k]eedy, ofada[i]in, o[t]ekeody, qokch[e]y, kod[sh]dy, ok[e]eodsho, opche[e]odal, chok[e]eo
+
+2. does another mark lie on the sign put in, at the standing that writes the word with it?
+the mark of the third disc as the solver has it (v r1:0, x r3:18, v r4:1): on the sign put in in 0 of 46 words; it lies on no sign of that item at all
+every special sign of the third disc as the mark (27 on disc 0, 4 on disc 1, 5 on disc 2); 145 ways with a sign put inside a piece, 38 different words
+mark: words where it lies on the sign put in | words where it lies on another sign of that piece
+   disc 0 @169;v r2:9      4 | 3
+   disc 0 @171; r2:13      4 | 4
+   disc 0 @169;v r2:43     3 | 6
+   disc 0 x r2:39          2 | 5
+   disc 0 @170; r2:12      2 | 4
+   disc 0 @169;v r2:60     2 | 2
+   disc 1 @172; r3:25      2 | 3
+words where some special sign lies on the sign put in: 14 of 38
+
+3. the q-words by the place of ring 4 under the mark of disc 0
+112 q-words: 48 no way writes (qokchdy 4, qokeedy 2, qotedy 2, qotol 2, qotchedy 2, qotchdy 2, ...); 41 leave more than 3 places of ring 4 (qoky 8, qokar 5, qokal 4, qokaly 4, ...)
+the others, by the angle of the place: 35.2 l qokchey | 67.3 r qotaiin | 74.3 171' qopar 2x | 135.3 s qokeol | 165.2 as[a] qokees | 202.7 otodal[o] qokchey, qopchy | 213.2-219.1 otodal[d,a,l] qotey 2x, qotody, qokeey 2x | 237.4 sheky[k] qokshey | 251.3 oteeody[t] qokeeody 2x | 256.1 oteeody[e] qokeody 4x | 259.8 oteeody[o] qokaldy 4x | 266.9 oteeody[y] qoteeod | 272.1 x qokaiir | 321.1-326.0 r, m qokedy 4x | 341.7-343.2 aiin[i,n] qotcho, qoaiir, qokaiir, qotaiin, qotchar | 359.6 170 qopar 2x
+
+4. one turn for the words that end with edy / eedy, cut in front of dy
+256 words no way writes; 31 end with edy / eedy: cheedy 3, sheedy 3, qokeedy 2, qotedy 2, qotchedy 2, olkeedy 2, opchedy, ykshedy, qokchedy, dalshedy, dorshedy, tolchedy, ...
+disc 0: the front is written and some turn brings dy: 24 of 31; the best turns +98.75 (22), +97.25 (22), +97.75 (22) | the best turn of other fronts with dy: 21.1 (16-26)
+disc 1: the front is written and some turn brings dy: 24 of 31; the best turns -100.25 (19), -99.75 (19), -99.25 (19) | the best turn of other fronts with dy: 20.3 (16-25)
+disc 2: the front is written and some turn brings dy: 24 of 31; the best turns -37.25 (19), +109.75 (19), +110.25 (19) | the best turn of other fronts with dy: 20.8 (16-24)

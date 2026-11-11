@@ -168,3 +168,20 @@ def test_the_sign_under_a_mark_is_a_piece_by_itself_when_asked_for():
                     checked += 1
     assert checked > 10
     assert {wheel.item(way.parts[0], place) for way in lying for place in wheel.sources(way)[0]} == {"r1 soefchees", "r1 pchchy", "r3 ofchey", "r3 chedaiin", "r3 chety", "r3 tchor"}
+
+
+def test_further_marks_of_a_disc_cut_a_ring_at_several_places_at_once(wired):
+    of = knife.disc_of(LAYOUT)
+    special = {marked: tuple(mark for mark in knife.markers() if of[mark.ring] == marked) for marked in (1, 2)}
+    wheel = ways.Wired(LAYOUT, (1, 2, 2, 0), RULE, more=special)
+
+    assert len(wheel.parts) == wheel.wired + 3 * (len(special[1]) - 1) + 2 * 3 * (len(special[2]) - 1), "ring 1 under the marks of disc 1, rings 2 and 3 under those of disc 2"
+    for word in LINE_5 + ("qokchdy", "chotchy", "okedy"):
+        assert wired.writes(spelled(word)) == bool(wired.ways(spelled(word))), word
+        assert wheel.writes(spelled(word)) == bool(wheel.ways(spelled(word))), word
+        assert set(wired.ways(spelled(word))) <= set(wheel.ways(spelled(word)))
+    for way in wheel.ways(spelled("okedy"))[:40]:
+        stood = disc.Wheel(LAYOUT, turns=knife.standing(way.stand))
+        for index, letters in zip(way.parts, way.pieces):
+            part = wheel.parts[index]
+            assert "".join(letters) in {piece.text for piece in cut.pieces(knife.under(stood, part.knife, cut.SIGN), RULE) if piece.kind == part.kind}, wheel.describe(way)

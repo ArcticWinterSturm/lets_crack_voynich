@@ -1,0 +1,41 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: yes; 134 lines
+without wiring 1,2,2,0: 1175 members of the rows, 257 no way writes; ways 17779 -> 10035; with one way 92 -> 187; breaks inside lines 454; benches 53
+with    wiring 1,2,2,0: 1175 members of the rows, 230 no way writes; ways 19933 -> 11656; with one way 73 -> 142; breaks inside lines 420; benches 53
+the words with a sign inside (not first, not last, no bench): written whole at one standing without | with | of those newly written, the new kind of piece is the sign itself
+   ch    164 words:   65 ( 40 %) |   76 ( 46 %) | 5 of 11
+        3x chotchy: ch = on r1 pchchy[ch]  +  ot = before r3 otey[e]  +  chy = after r1 pchchy[ch]
+        3x chokchy: ch = on r1 pchchy[ch]  +  ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+        1x fchdar: f = whole r1 f[f]  +  ch = on r3 tchor[ch]  +  dar = after r4 teodar[o]
+   sh     58 words:   23 ( 40 %) |   26 ( 45 %) | 3 of 3
+        1x qokshd: qok = before r1 qokar[a]  +  sh = on r4 sheky[sh]  +  d = before r3 daiin[a]
+        1x lsheody: l = whole r3 l[l]  +  sh = on r1 dshdy[sh]  +  eody = after r4 oteeody[e]
+        1x kshor: k = whole r2 k[k]  +  sh = on r1 dshdy[sh]  +  or = after r3 tchor[ch]
+   k     237 words:  156 ( 66 %) |  163 ( 69 %) | 0 of 7
+        3x chokchy: ch = on r1 pchchy[ch]  +  ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+        1x qokshd: qok = before r1 qokar[a]  +  sh = on r4 sheky[sh]  +  d = before r3 daiin[a]
+        1x chokam: ch = on r3 tchor[ch]  +  oka = before r1 okal[l]  +  m = whole r4 m[m]
+   t     162 words:  108 ( 67 %) |  115 ( 71 %) | 0 of 7
+        3x chotchy: ch = on r1 pchchy[ch]  +  ot = before r3 otey[e]  +  chy = after r1 pchchy[ch]
+        1x otalchal: otal = whole r3 otal[t]  +  ch = on r1 pchchy[ch]  +  al = after r3 otal[t]
+        1x chotam: ch = on r3 ofchey[ch]  +  ot = before r4 otodal[o]  +  am = after r1 daram[r]
+   e     355 words:  233 ( 66 %) |  237 ( 67 %) | 0 of 4
+        1x lsheody: l = whole r3 l[l]  +  sh = on r1 dshdy[sh]  +  eody = after r4 oteeody[e]
+        1x chokeeody: ch = on r1 pchchy[ch]  +  okeeod = whole r3 okeeod[e]  +  y = after r1 pchchy[ch]
+        1x choteey: ch = on r3 ofchey[ch]  +  ote = before r1 otey[y]  +  ey = after r3 ofchey[ch]
+   o     420 words:  260 ( 62 %) |  279 ( 66 %) | 0 of 19
+        3x chotchy: ch = on r1 pchchy[ch]  +  ot = before r3 otey[e]  +  chy = after r1 pchchy[ch]
+        3x chokchy: ch = on r1 pchchy[ch]  +  ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+        1x qokshd: qok = before r1 qokar[a]  +  sh = on r4 sheky[sh]  +  d = before r3 daiin[a]
+   d     289 words:  184 ( 64 %) |  191 ( 66 %) | 0 of 7
+        1x fchdar: f = whole r1 f[f]  +  ch = on r3 tchor[ch]  +  dar = after r4 teodar[o]
+        1x lsheody: l = whole r3 l[l]  +  sh = on r1 dshdy[sh]  +  eody = after r4 oteeody[e]
+        1x choldal: ch = on r1 pchchy[ch]  +  ol = after r3 lkeeol[e]  +  dal = after r4 otodal[o]
+   l     174 words:   97 ( 56 %) |  101 ( 58 %) | 0 of 4
+        1x choldal: ch = on r1 pchchy[ch]  +  ol = after r3 lkeeol[e]  +  dal = after r4 otodal[o]
+        1x otalchal: otal = whole r3 otal[t]  +  ch = on r1 pchchy[ch]  +  al = after r3 otal[t]
+        1x chols: ch = on r3 tchor[ch]  +  ol = after r1 ofol[f]  +  s = whole r2 s[s]
+   a     441 words:  349 ( 79 %) |  361 ( 82 %) | 0 of 12
+        1x chap: ch = on r1 pchchy[ch]  +  a = before r3 aros[r]  +  p = before r1 pchchy[ch]
+        1x fchdar: f = whole r1 f[f]  +  ch = on r3 tchor[ch]  +  dar = after r4 teodar[o]
+        1x choldal: ch = on r1 pchchy[ch]  +  ol = after r3 lkeeol[e]  +  dal = after r4 otodal[o]

@@ -1,0 +1,4 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: no; 134 lines
+beaks: every special sign of discs 0, 1, 2 a mark at once (disc 0: 27, disc 1: 4, disc 2: 5); 1082 words without a bench
+   one mark a disc writes 826; of the 256 it does not write, all the special signs as marks write 131 | as many marks on other signs of the same discs 129.2 (123-135)

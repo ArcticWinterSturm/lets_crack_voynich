@@ -31,6 +31,14 @@ Between   Wired(between=True): beside the wiring every ring also gives the piece
           whole standing of the wheel.
 On        Wired(on=True): the sign the mark of a ring lies on is a piece too, by itself (knife.On); with
           on_signs only when it is one of those signs.
+Marks     Wired(more={disc: markers}): further marks of a disc beside its one. For one piece of a ring it does
+          not matter where the mark stands on its disc; for two pieces of one ring in one word it does, the
+          marks of a disc stand apart as they are drawn. writes() says whether a word is written at all
+          without listing the ways.
+Pointing  pointing(): for the mark of every disc and every ring of another disc, the signs the mark can lie on
+          over a set of standings. A word whose ways all leave one sign there says where that mark stood
+          (RemoteFox 10 Nov 2026: "zobacek ... nastavis na pismeno co chces zasifrovat": a reader has to
+          get that sign back from the word).
 Source    sources(): for every piece of a way the places of its ring that give it at a standing of the way, so
           a piece can be named by the item it is copied from (item()), not by its ring alone.
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
@@ -40,6 +48,7 @@ Limits    the rule for the sign under the mark, the most pieces a word may have 
 from __future__ import annotations
 
 import itertools
+import functools
 import collections
 from dataclasses import dataclass
 
@@ -70,7 +79,9 @@ class Wired:
         ValueError: A layout of another number of discs, or a ring wired to its own disc.
     """
 
-    def __init__(self, layout: str, wiring: Wiring, rule: cut.Rule, least: int = 1, between: bool = False, on: bool = False, on_signs: frozenset[str] | None = None) -> None:
+    def __init__(
+        self, layout: str, wiring: Wiring, rule: cut.Rule, least: int = 1, between: bool = False, on: bool = False, on_signs: frozenset[str] | None = None, more: dict[int, tuple[knife.Marker, ...]] | None = None
+    ) -> None:
         self.layout = layout
         self.wiring = wiring
         self.rule = rule
@@ -78,6 +89,7 @@ class Wired:
         marks = {of[mark.ring]: mark for mark in reversed(knife.markers())}
         self.parts: list[knife.Part | knife.Between | knife.On] = [knife.Part(knife.Knife(marks[marked], ring), kind) for ring, marked in zip(cut.ROUND_RINGS, wiring) for kind in knife.KINDS]
         self.wired = len(self.parts)
+        self.marks = marks
         self.middles: dict[int, dict[Letters, list[tuple[int, Stand]]]] = {}
         self.holders: dict[Letters, list[tuple[int, Stand]]] = collections.defaultdict(list)
         self.known: dict[tuple[Letters, int], tuple[Way, ...]] = {}
@@ -85,6 +97,14 @@ class Wired:
             for letters, kind in knife.reach(part.knife, rule):
                 if kind == part.kind and len(letters) >= least:
                     self.holders[letters].append((index, knife.stand_of(layout, part, letters, rule)))
+        for ring, marked in zip(cut.ROUND_RINGS, wiring):
+            for marker in (more or {}).get(marked, ()):
+                for kind in knife.KINDS if marker != marks[marked] else ():
+                    part = knife.Part(knife.Knife(marker, ring), kind)
+                    for letters, cut_as in knife.reach(part.knife, rule):
+                        if cut_as == kind and len(letters) >= least:
+                            self.holders[letters].append((len(self.parts), knife.stand_of(layout, part, letters, rule)))
+                    self.parts.append(part)
         for part in [knife.On(part.knife) for part in self.parts[: self.wired : len(knife.KINDS)]] if on and least <= 1 else ():
             for text in {atom.text for atoms in cut.ring_atoms(part.knife.ring, rule.atom) for atom in atoms if on_signs is None or atom.text in on_signs}:
                 self.holders[(text,)].append((len(self.parts), knife.stand_from(layout, part.knife, knife.lying(part.knife, text, rule.atom))))
@@ -107,6 +127,15 @@ class Wired:
                     out += self.joined(pieces, (), knife.ANYWHERE)
             self.known[(word, most)] = tuple(out)
         return list(self.known[(word, most)])
+
+    def writes(self, word: Letters, most: int = 3) -> bool:
+        """Whether some way of one to `most` pieces writes the word (ways() without listing them)."""
+        return any(self.meets(pieces, 0, knife.ANYWHERE) for count in range(1, most + 1) for pieces in knife.split(word, count))
+
+    def meets(self, pieces: tuple[Letters, ...], at: int, stand: Stand) -> bool:
+        if at == len(pieces):
+            return True
+        return any(knife.shadow(both := knife.met(stand, here), 0) and self.meets(pieces, at + 1, both) for _, here in self.holders.get(pieces[at], ()))
 
     def joined(self, pieces: tuple[Letters, ...], taken: tuple[int, ...], stand: Stand) -> list[Way]:
         if len(taken) == len(pieces):
@@ -136,6 +165,23 @@ class Wired:
         part = self.parts[cut.ROUND_RINGS.index(ring) * len(knife.KINDS)]
         leads = knife.lying(part.knife, text, self.rule.atom)
         return knife.stand_from(self.layout, part.knife, leads) if leads else None
+
+    @functools.cached_property
+    def lies(self) -> dict[tuple[int, int], dict[str, Stand]]:
+        """For the mark of every disc and every ring of another disc, by sign text, the standings at which the mark lies on such a sign."""
+        of = knife.disc_of(self.layout)
+        out = {}
+        for marked, mark in sorted(self.marks.items()):
+            for ring in cut.ROUND_RINGS:
+                if of[ring] != marked:
+                    aimed = knife.Knife(mark, ring)
+                    texts = {atom.text for atoms in cut.ring_atoms(ring, self.rule.atom) for atom in atoms}
+                    out[(marked, ring)] = {text: knife.stand_from(self.layout, aimed, knife.lying(aimed, text, self.rule.atom)) for text in sorted(texts)}
+        return out
+
+    def pointing(self, stands: list[Stand]) -> dict[tuple[int, int], frozenset[str]]:
+        """For the mark of every disc and every ring of another disc, the signs the mark lies on at some of the standings (a mark in a gap lies on none)."""
+        return {aimed: frozenset(text for text, lain in by_text.items() if any(knife.shadow(knife.met(stand, lain), 0) for stand in stands)) for aimed, by_text in self.lies.items()}
 
     def sources(self, way: Way) -> tuple[tuple[int, ...], ...]:
         """For every piece of the way the places of its ring that give it at some standing of the way."""
