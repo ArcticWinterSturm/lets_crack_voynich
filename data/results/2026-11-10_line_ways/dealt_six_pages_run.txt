@@ -1,0 +1,23 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 199 lines
+text      wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15417; with one way 132 -> 280; breaks inside lines 624; benches 95
+dealt   0 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15551; with one way 132 -> 293; breaks inside lines 669; benches 95
+dealt   1 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15731; with one way 132 -> 274; breaks inside lines 668; benches 95
+dealt   2 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15493; with one way 132 -> 256; breaks inside lines 670; benches 95
+dealt   3 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15180; with one way 132 -> 271; breaks inside lines 673; benches 95
+dealt   4 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 14500; with one way 132 -> 301; breaks inside lines 665; benches 95
+dealt   5 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15225; with one way 132 -> 274; breaks inside lines 671; benches 95
+dealt   6 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15442; with one way 132 -> 277; breaks inside lines 677; benches 95
+dealt   7 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15273; with one way 132 -> 274; breaks inside lines 667; benches 95
+dealt   8 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 14928; with one way 132 -> 293; breaks inside lines 653; benches 95
+dealt   9 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15485; with one way 132 -> 253; breaks inside lines 662; benches 95
+dealt  10 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 16208; with one way 132 -> 258; breaks inside lines 689; benches 95
+dealt  11 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15011; with one way 132 -> 288; breaks inside lines 660; benches 95
+dealt  12 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15585; with one way 132 -> 275; breaks inside lines 672; benches 95
+dealt  13 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15723; with one way 132 -> 292; breaks inside lines 662; benches 95
+dealt  14 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15261; with one way 132 -> 296; breaks inside lines 672; benches 95
+dealt  15 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 14655; with one way 132 -> 288; breaks inside lines 666; benches 95
+dealt  16 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15766; with one way 132 -> 289; breaks inside lines 670; benches 95
+dealt  17 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 16327; with one way 132 -> 271; breaks inside lines 700; benches 95
+dealt  18 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 16064; with one way 132 -> 275; breaks inside lines 677; benches 95
+dealt  19 wiring 1,2,2,0: 1760 members of the rows, 343 no way writes; ways 27128 -> 15921; with one way 132 -> 268; breaks inside lines 671; benches 95

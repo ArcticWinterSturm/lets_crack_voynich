@@ -27,7 +27,10 @@ Heads     --heads q,ch: a member no way writes that begins with one of these sig
           to `qokar`. heads: every such word with the discs that can have turned between its head and the rest.
           A head alone holds one lead of the wheel only, so by itself the joint binds little: what counts is what
           the row around it leaves.
-Null      none here: this is a reading, not a verdict. The count of ways depends on --most and on the rule.
+Null      dealt: the words of every page dealt anew over the places of that page, the lines keeping their lengths
+          (box.control.streams, --draws), read by the same code; the same counts beside those of the text. It says
+          whether the breaks and the pinned words come from the order of the words or from the words alone. The
+          other commands are readings, not verdicts. The count of ways depends on --most and on the rule.
 Limits    the fewest pieces are not preferred: a word of two pieces is also tried as three. A word the wheel does not
           write breaks the row and unbinds its neighbours. The ways are by ring and kind of piece; a piece that
           stands at several places of a ring is one way with several standings.
@@ -40,8 +43,10 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/anal
 from __future__ import annotations
 
 import sys
+import random
 import argparse
 import collections
+import dataclasses
 from dataclasses import dataclass
 
 from box import sources
@@ -49,7 +54,9 @@ from box.wheel import cut
 from box.wheel import arcs
 from box.wheel import ways
 from box.wheel import knife
+from box.control import streams
 from analysis.kolo.knife_sieve import Text
+from analysis.kolo.knife_sieve import SEED
 from analysis.kolo.knife_sieve import BENCHES
 
 LAYOUT = "12|3|4"
@@ -75,6 +82,13 @@ def main() -> None:
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
             print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning, heads) for name in names]))
+    if args.command == "dealt":
+        wiring = tuple(int(one) for one in args.wiring.split(","))
+        wired = ways.Wired(args.layout, wiring, rule, args.min_piece)
+        print("text      " + describe_wiring(wiring, [read(wired, text, name, args.most, turning, heads) for name in names]))
+        for draw in range(args.draws):
+            mixed = dealt(text, streams.rng(SEED, "line_ways", "dealt", args.pages, draw))
+            print(f"dealt {draw:3d} " + describe_wiring(wiring, [read(wired, mixed, name, args.most, turning, heads) for name in names]))
     if args.command == "misses":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         print(describe_misses(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.most))
@@ -93,7 +107,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -104,6 +118,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--turning", default=",".join(map(str, knife.TURNING)), help="the discs that may turn between two words")
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
     parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
+    parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
     return parser.parse_args()
 
@@ -159,6 +174,21 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
             add(f"{text.words[token]}:", [], waiting, ())
     kept, breaks = ways.left(rows, turning, frozenset(index for index, bench in enumerate(benches) if bench))
     return Line(name, shown, rows, kept, breaks, benches, spelled, parted)
+
+
+def dealt(text: Text, rng: random.Random) -> Text:
+    """The same text with the words of every page dealt anew over the places of that page; the lines keep their lengths."""
+    pages: dict[str, list[int]] = collections.defaultdict(list)
+    for name, line in zip(text.names, text.lines):
+        pages[name.split(".")[0]] += line
+    for tokens in pages.values():
+        rng.shuffle(tokens)
+    lines = []
+    for name, line in zip(text.names, text.lines):
+        tokens = pages[name.split(".")[0]]
+        lines.append(tokens[: len(line)])
+        del tokens[: len(line)]
+    return dataclasses.replace(text, lines=lines)
 
 
 def headed(spellings: tuple[knife.Letters, ...], heads: frozenset[str]) -> str:

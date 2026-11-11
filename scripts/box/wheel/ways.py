@@ -60,6 +60,7 @@ class Wired:
         marks = {of[mark.ring]: mark for mark in reversed(knife.markers())}
         self.parts = [knife.Part(knife.Knife(marks[marked], ring), kind) for ring, marked in zip(cut.ROUND_RINGS, wiring) for kind in knife.KINDS]
         self.holders: dict[Letters, list[tuple[int, Stand]]] = collections.defaultdict(list)
+        self.known: dict[tuple[Letters, int], tuple[Way, ...]] = {}
         for index, part in enumerate(self.parts):
             for letters, kind in knife.reach(part.knife, rule):
                 if kind == part.kind and len(letters) >= least:
@@ -67,11 +68,13 @@ class Wired:
 
     def ways(self, word: Letters, most: int = 3) -> list[Way]:
         """Every way of writing the word as one to `most` pieces cut at one standing of the wheel."""
-        out = []
-        for count in range(1, most + 1):
-            for pieces in knife.split(word, count):
-                out += self.joined(pieces, (), knife.ANYWHERE)
-        return out
+        if (word, most) not in self.known:
+            out = []
+            for count in range(1, most + 1):
+                for pieces in knife.split(word, count):
+                    out += self.joined(pieces, (), knife.ANYWHERE)
+            self.known[(word, most)] = tuple(out)
+        return list(self.known[(word, most)])
 
     def joined(self, pieces: tuple[Letters, ...], taken: tuple[int, ...], stand: Stand) -> list[Way]:
         if len(taken) == len(pieces):

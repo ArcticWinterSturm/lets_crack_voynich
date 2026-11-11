@@ -73,6 +73,8 @@ Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před l
 
 ## Další stránky (f80r, f85r1, f85r2; zapojení 1,2,2,0, tři kusy, lavice jako pokyn)
 
+Zdroj: f85r1 je jeho čtení; f80r a f85r2 jeho čtení vyplněné nemají a jdou z přepisu ZL (hlavička výpisů: `not filled yet (= ZL)`). Co se o f80r říká níž, platí nad ZL.
+
 | stránka | slov a úseků | bez způsobu | přetržení uvnitř řádků | s jediným způsobem, před → po | nejdelší řada bez přetržení |
 |---|---|---|---|---|---|
 | f66r | 287 | 65 | 128 z 255 | 26 → 58 | 7 |
@@ -118,8 +120,25 @@ Co to říká: `q` jako kus uříznutý z `qokar` při vlastní poloze kola slov
 
 Výpis: `heads_six_pages_run.txt`.
 
+## Nula: slova stránky rozdaná znovu (11. 11., šest stránek, zapojení 1,2,2,0, 20 losů)
+
+Na podnět druhého vlákna. Slova každé stránky se rozdají znovu po místech té stránky, řádky drží délku, a čte je tentýž kód (`line_ways.py dealt`).
+
+| | text | rozdané stránky (20 losů) |
+|---|---|---|
+| slova s jediným zbylým způsobem | 280 | 253 až 301 |
+| způsoby po škrtání | 15 417 | 14 500 až 16 327 |
+| přetržení uvnitř řádků | 624 | 653 až 700 |
+
+- **Přišpendlená slova pořadí nenese.** Rozdaná stránka jich má stejně. Určené úseky tedy vybírá tvar solveru a slovník stránky, ne to, co stojí vedle čeho. Platí to i pro ř. 5 f66r jako „pevný bod“: tři slova s jediným způsobem mají jediný způsob kdekoli.
+- **Přetržení je v textu míň než v kterémkoli losu**, asi o 7 %. Sousední slova se k sobě jedním diskem dostanou o něco častěji než náhodná. Nejlevnější vysvětlení je známé: sousedé jsou si podobní častěji než náhodná dvojice (stejné slovo, slovo lišící se znakem), a podobná slova mají společné způsoby. Že jde o krok kola, z toho neplyne.
+- Mez: jedno zapojení, jedno pravidlo pro znak pod značkou, tři kusy; dvacet losů.
+
+Výpis: `dealt_six_pages_run.txt`.
+
 ## Soubory
 
+- `dealt_six_pages_run.txt`: text a dvacet rozdání slov po stránkách, tytéž počty.
 - `heads_six_pages_run.txt`: každé slovo čtené jako hlava a zbytek, s diskem, který se mezi nimi otočil.
 - `misses_six_pages_run.txt`: každé slovo bez způsobu s tím, co by ho napsalo.
 

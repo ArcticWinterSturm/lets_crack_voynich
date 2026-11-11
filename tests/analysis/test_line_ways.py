@@ -4,6 +4,7 @@ its stretches in front of the bench and behind it, and the wheel is set anew at 
 """
 
 import sys
+import random
 from pathlib import Path
 
 import pytest
@@ -81,3 +82,14 @@ def test_a_head_stands_at_its_own_standing_and_is_bound_to_the_rest_like_a_word(
     assert "qotchdy:q 1>1   |   qotchdy:otchdy 1>1   disc that turned: 1" in line_ways.describe_heads(wired, headed, 3)
     assert line_ways.headed((("q", "o"), ("q", "a")), frozenset({"q"})) == "q" and line_ways.headed((("q",),), frozenset({"q"})) == ""
     assert len(headed.words) - len(plain.words) == sum(headed.parted), "a word a way writes is not parted"
+
+
+def test_dealt_keeps_the_words_of_a_page_and_the_lengths_of_its_lines():
+    text = Text.of(["f66r", "f58r"], benches=True)
+    mixed = line_ways.dealt(text, random.Random(7))
+
+    assert [len(line) for line in mixed.lines] == [len(line) for line in text.lines] and mixed.lines != text.lines
+    for page in ("f66r", "f58r"):
+        there = [index for index, name in enumerate(text.names) if name.startswith(page + ".")]
+        assert sorted(token for index in there for token in mixed.lines[index]) == sorted(token for index in there for token in text.lines[index])
+    assert text.lines == Text.of(["f66r", "f58r"], benches=True).lines, "the text itself is not touched"

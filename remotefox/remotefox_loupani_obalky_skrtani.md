@@ -146,6 +146,8 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 - Zkusila jsem jedno uvolnění: `q` nebo `ch` na začátku slova smí mít vlastní polohu kola a ke zbytku slova se smí otočit jeden disk. Napíše to 86 ze 143 takových slov, ale nic to neurčí: po `q` se vždy musí pohnout disk 1 a skáče pokaždé jinam (`okal`, `oty`, `otey`, `opaiin`, `dydas`, `dal`, `saiin`).
 - Zbytek za `q` je skoro vždy obyčejné slovo prstence 1 začínající `o`. Hypotéza k vyzkoušení (agentka kola): `q` není kus opsaný z `qokar`, ale pokyn jako lavice.
 
+- **Nula (na podnět druhého vlákna):** když se slova každé stránky rozdají znovu po jejích místech, určených slov je stejně (text 280, rozdané stránky 253 až 301). Určené úseky tedy pořadí slov nenese. Přetržení má text o něco míň (624 proti 653 až 700), což odpovídá tomu, že sousední slova si jsou podobná častěji než náhodná.
+
 > !! (RemoteFox, 11. 11. ~06:20) „hele bacha taky na to ze q66 je hodne specialni stranka co asi meni nastaveni po kazdym radku - je dobra na rychly detekce, ale muze byt blba naopak ptze mozna mixuje nastaveni ani moc“
 
 ## Kde to je
