@@ -211,6 +211,19 @@ Výklad „`ch` uvnitř slova je přidané“ z oddílu výš je jen jedno ze dv
 
 - Podrobně: [odkud je `ch`](../data/results/2026-11-11_taken/README.md).
 
+## Dopsáno 11. 11.: kus z prostředka mezi dvěma značkami
+
+> !! (RemoteFox, 11. 11. ~17:30) „no tak updatuj solver ne?“
+
+- Solver dostal čtvrtý druh kusu: co na prstenci leží mezi značkami obou jiných disků. Holé `ch` tak jde vzít z 11 míst místo jednoho (i z `tchor`, `pchchy`, `ofchey`, `soefchees`).
+- **Nepomohlo to.** Slova s `ch` uvnitř napsaná při jedné poloze kola: 65 → 67 ze 164. Členové řad bez způsobu: 257 → 252 z 1 175, přetržení 454 → 447. `qokchdy`, `okchdy`, `chotchy` se nenapíšou dál.
+- Proč: dva řezy na jedné položce určí kolo celé a `qok` z `qokar` ani `dy` z `oteeody` pak pod svými značkami neleží.
+- Tvar „všechny kusy slova při jedné poloze kola“ má dno kolem pětiny slov. Nepohnulo s ním rozvržení, pravidlo, zapojení ani kus z prostředka.
+
+> ?? Hypotéza k vyzkoušení (agentka kola): slovo se nepíše při jedné poloze, kolo se uvnitř slova pohne („cekal bych spis 2-4“). Volné pootočení napíše všechno, takže pohyb musí být svázaný: po opsání kusu se značka přesune na znak, který písař právě napsal, a z té polohy se opíše další kus. Autoklíč uvnitř slova, ne mezi slovy.
+
+- Podrobně: [kus mezi značkami](../data/results/2026-11-11_between/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
