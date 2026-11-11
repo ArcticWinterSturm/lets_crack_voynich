@@ -160,6 +160,26 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 - Neříká to nic o cíli, který se mění slovo od slova (poslední znak předchozího slova, znak otevřeného textu). To je další věc k vyzkoušení.
 - Podrobně: [`q` jako pokyn](../data/results/2026-11-11_orders/README.md).
 
+## Dopsáno 11. 11.: autoklíč
+
+> ?? (RemoteFox, 10. 11. ~18:50) „ty patterny můžou být asi složitější, speciálně pokud se tam používá nějaký autokey ala nastavím disk na poslední písmeno předchozího slova, nebo tak něco.“
+
+- Zkoušený tvar: značka jednoho prstence leží na znaku, kterým končí slovo před (na kterémkoli jeho výskytu na prstenci), a slovo se napíše při tom nastavení. Pro zbytek za `q`, za `ch` i pro celá slova, každý prstenec zvlášť.
+- Nula: tytéž klíče přeházené mezi tatáž slova.
+- **Ne pro tenhle tvar.** `q` na čtyřech stránkách: 67 / 71 / 61 / 81 slov ze 112 podle prstence, přeházené klíče 64,0 / 71,5 / 63,4 / 79,4. Celá slova: 489 / 473 / 437 / 565 z 988 proti 488,9 / 457,4 / 424,4 / 550,6 (200 losů, vše uvnitř rozsahu). Bez f66r stejně, s klíčem „první znak“ taky.
+- Jeden znak držený pro všechna slova napíše vždy víc než klíč.
+- Slabina: před `q` končí slovo v 80 případech ze 112 na `y`, takže přeházené klíče jsou skoro tytéž jako pravé. Test by viděl jen silnou vazbu.
+- Podrobně: [autoklíč](../data/results/2026-11-11_autokey/README.md).
+
+## Dopsáno 11. 11.: stojí to na rozvržení kola?
+
+- Všechna záporná měření počítala s kolem `12|3|4` (prstence 1 a 2 spolu) a jedním zapojením značek. To je předpoklad solveru. Pustila jsem proto tentýž solver pod všemi třemi rozvrženími o třech discích, pěti pravidly pro znak pod značkou a 16 zapojeními: 240 kombinací.
+- **Na rozvržení to nestojí.** Nejlepší kombinace každého rozvržení nechá na čtyřech stránkách bez způsobu 223 (`1|2|34`), 230 (`1|23|4`) a 233 (`12|3|4`) slov z 1 175 a řada se trhá na 393 až 414 místech.
+- **Ř. 5 f66r rozvržení nevybírá.** Celý řádek bez přetržení napíše 6 kombinací z 240, pět z nich `1|23|4`. Čtyři z těch šesti jsou ale na stránkách mezi nejhoršími; dvě nejlepší jsou z různých rozvržení a obě s nejvolnějším pravidlem.
+- Rozdíly dělá volnost pravidla, ne to, které prstence drží spolu. Mez je v tvaru „všechny kusy slova při jedné poloze“.
+- Hypotéza dál (agentka kola): pětina slov bez způsobu je pod každým rozvržením skoro stejně velká. Jestli jsou to tatáž slova, je to seznam míst, kde písař dělá něco jiného.
+- Podrobně: [rozvržení](../data/results/2026-11-11_layouts/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
