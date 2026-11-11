@@ -1,0 +1,89 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 199 lines
+1305 rows, 20 deals; per kind of change: pairs, one piece, one sign, r1, r2, r3, r4 (text | mean of the deals, least to most)
+   all            73|61.6 46-76   32|28.2 18-38   8|6.5 3-11   22|18.2 9-23   5|5.1 2-10   17|18.2 8-29   16|12.6 8-19
+   add end        4|1.9 0-4   1|0.6 0-2   0|0.0 0-0   1|0.6 0-2   0|0.0 0-0   0|0.1 0-1   0|0.0 0-0
+   add front      7|9.1 5-15   1|4.0 1-8   0|1.2 0-3   1|2.9 1-7   0|0.0 0-0   0|2.0 0-4   0|0.8 0-2
+   add inside     9|5.5 3-10   5|3.0 1-7   4|2.0 0-5   4|1.6 0-5   0|0.0 0-0   4|2.2 0-5   2|1.7 0-6
+   drop end       2|2.1 0-5   0|0.7 0-2   0|0.1 0-1   0|0.6 0-2   0|0.0 0-0   0|0.2 0-2   0|0.0 0-0
+   drop front     13|8.2 4-13   6|3.6 1-10   1|1.1 0-3   4|2.5 0-7   0|0.0 0-0   1|1.8 0-5   1|0.8 0-2
+   drop inside    6|6.1 2-13   5|3.5 1-8   3|2.2 0-6   3|2.1 0-5   0|0.0 0-0   3|2.5 0-8   3|1.9 0-4
+   far -          0|1.8 0-5   0|1.6 0-5   0|0.0 0-0   0|0.8 0-3   0|0.0 0-0   0|0.2 0-1   0|0.7 0-2
+   same -         9|8.0 3-14   0|0.1 0-1   0|0.0 0-0   0|0.1 0-1   0|0.0 0-0   0|0.1 0-1   0|0.1 0-1
+   swap end       4|4.2 1-7   3|3.4 0-7   0|0.0 0-0   2|2.6 0-5   2|2.4 0-5   2|2.1 0-5   3|2.9 0-6
+   swap front     10|7.7 3-12   7|5.8 2-11   0|0.0 0-0   4|3.2 1-6   2|2.4 0-6   4|5.5 1-10   4|3.1 0-6
+   swap inside    9|7.2 2-14   4|2.0 0-4   0|0.0 0-0   3|1.3 0-4   1|0.3 0-2   3|1.6 0-4   3|0.6 0-3
+
+   f66r.53   chdy         chedy        add inside    one piece of r3; by one sign on r3
+   f66r.54   qokeeody     qokeody      drop inside   one piece of r4; by one sign on r4
+   f66r.54   qokeody      qokeody      same -        -
+   f66r.62   sh           y            swap front    one piece of r1, r3
+   f66r.64   l            lor          add end       -
+   f66r.67   shedy        shedy        same -        -
+   f66r.68   daiin        daiin        same -        -
+   f66r.68   dal          dol          swap inside   one piece of r1, r3, r4
+   f66r.68   dairaly      dairal       drop end      -
+   f66r.70   sheol        shol         drop inside   one piece of r1, r3, r4; by one sign on r1, r3, r4
+   f66r.71   chody        kechody      add front     -
+   f66r.72   chekey       chey         drop inside   one piece of r1
+   f66r.76   qocthedy     qokedy       swap inside   -
+   f66r.78   lshedy       lchedy       swap inside   -
+   f80r.12   qokain       qotain       swap inside   -
+   f80r.12   l            r            swap front    one piece of r1, r2, r3, r4
+   f80r.13   qokal        qokal        same -        -
+   f80r.15   qokedy       qokeedy      add inside    -
+   f80r.17   sheckhy      sheky        swap inside   -
+   f80r.19   qokain       okain        drop front    one piece of r1
+   f80r.21   teol         sheol        swap front    one piece of r4
+   f80r.24   rchy         r            drop end      -
+   f80r.24   oty          qoty         add front     -
+   f80r.28   qotey        qoty         drop inside   one piece of r3
+   f80r.32   qokain       okain        drop front    one piece of r1
+   f80r.38   qoty         ty           drop front    -
+   f80r.42   qokain       qokain       same -        -
+   f80r.47   okain        okaiin       add inside    one piece of r1, r3, r4; by one sign on r1, r3, r4
+   f80r.52   ol           olor         add end       -
+   f85r1.5   tchedy       kchedy       swap front    -
+   f85r1.5   kedy         tedy         swap front    -
+   f85r1.11  dal          chdal        add front     -
+   f85r1.15  okal         al           drop front    one piece of r1
+   f85r1.15  al           dl           swap front    one piece of r1, r3
+   f85r1.16  qokar        okar         drop front    one piece of r1
+   f85r1.19  okchy        okchdy       add inside    -
+   f85r1.19  dam          lam          swap front    one piece of r2, r3, r4
+   f85r1.28  otor         odor         swap inside   -
+   f85r1.28  odor         ar           drop front    one piece of r4
+   f85r1.29  okar         otar         swap inside   one piece of r1, r3
+   f85r1.30  chdy         chdy         same -        -
+   f85r1.33  otar         ytar         swap front    one piece of r1
+   f85r1.33  otar         olar         swap inside   one piece of r4
+   f85r2.2   or           or           same -        -
+   f85r2.10  qodar        qotedar      add inside    -
+   f85r2.13  shedy        tedy         swap front    one piece of r4
+   f85r2.23  chol         ol           drop front    -
+   f58r.2    tal          ytal         add front     -
+   f58r.2    ytal         ytar         swap end      one piece of r3, r4
+   f58r.5    otar         otar         same -        -
+   f58r.5    char         ar           drop front    -
+   f58r.5    ar           al           swap end      one piece of r1, r2, r3, r4
+   f58r.5    char         ar           drop front    -
+   f58r.5    ar           ary          add end       -
+   f58r.10   ar           am           swap end      one piece of r1, r2, r4
+   f58r.12   shoar        ar           drop front    -
+   f58r.13   ol           oly          add end       one piece of r1
+   f58r.15   dy           shedy        add front     -
+   f58r.16   ar           air          add inside    one piece of r1, r3, r4; by one sign on r1, r3, r4
+   f58r.18   okal         otal         swap inside   one piece of r1, r2, r3, r4
+   f58r.20   olchey       oleesey      add inside    -
+   f58r.27   tal          al           drop front    one piece of r3; by one sign on r3
+   f58r.27   chear        chear        same -        -
+   f58r.28   s            ais          add front     -
+   f58r.29   chal         cheal        add inside    one piece of r1, r3; by one sign on r1, r3
+   f58r.31   chol         ol           drop front    -
+   f58r.35   ckhol        shol         swap front    -
+   f58r.38   aiin         okaiin       add front     one piece of r1
+   f58r.41   chol         chokal       add inside    one piece of r1
+   f49v.6    chcthy       cthy         drop front    -
+   f49v.12   chokchy      choky        drop inside   -
+   f49v.24   daiin        dain         drop inside   one piece of r1, r3, r4; by one sign on r1, r3, r4
+   f49v.50   chol         chor         swap end      -

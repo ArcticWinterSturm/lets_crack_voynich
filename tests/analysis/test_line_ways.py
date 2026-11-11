@@ -93,3 +93,12 @@ def test_dealt_keeps_the_words_of_a_page_and_the_lengths_of_its_lines():
         there = [index for index, name in enumerate(text.names) if name.startswith(page + ".")]
         assert sorted(token for index in there for token in mixed.lines[index]) == sorted(token for index in there for token in text.lines[index])
     assert text.lines == Text.of(["f66r", "f58r"], benches=True).lines, "the text itself is not touched"
+
+
+def test_moved_names_the_ring_of_the_one_piece_two_neighbours_differ_in(wired):
+    def spelled(word: str) -> tuple[tuple[str, ...], ...]:
+        return (tuple(word),)
+
+    assert line_ways.moved(wired, spelled("qokeeody"), spelled("qokeody"), 3, TURNING) == {(4, True)}, "line 5 of f66r: the mark one sign on along oteeody of ring 4"
+    assert line_ways.moved(wired, spelled("qokeody"), spelled("qokeody"), 3, TURNING) == set(), "the same word differs in no piece"
+    assert line_ways.pairs_of(["# source", "first\tsecond", "dal\tdol"]) == [{"first": "dal", "second": "dol"}]

@@ -27,6 +27,12 @@ Heads     --heads q,ch: a member no way writes that begins with one of these sig
           to `qokar`. heads: every such word with the discs that can have turned between its head and the rest.
           A head alone holds one lead of the wheel only, so by itself the joint binds little: what counts is what
           the row around it leaves.
+Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
+          with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
+          writes it. For every pair: is there a way of the first word and a way of the second of the same parts
+          that differ in one piece only, the wheel coming from the one to the other with one disc turned at most?
+          Counted by kind of change and by the ring of the piece that changed; `one sign` when the two pieces
+          differ by a single sign at the cut. Per deal the same, as mean and range.
 Null      dealt: the words of every page dealt anew over the places of that page, the lines keeping their lengths
           (box.control.streams, --draws), read by the same code; the same counts beside those of the text. It says
           whether the breaks and the pinned words come from the order of the words or from the words alone. The
@@ -44,6 +50,7 @@ from __future__ import annotations
 
 import sys
 import random
+from pathlib import Path
 import argparse
 import collections
 import dataclasses
@@ -82,6 +89,9 @@ def main() -> None:
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
             print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning, heads) for name in names]))
+    if args.command == "moved":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        print(describe_moved(wired, text, [row for name in args.table.split(",") for row in pairs_of(Path(name).read_text().splitlines())], args.most, turning))
     if args.command == "dealt":
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece)
@@ -107,7 +117,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -118,6 +128,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--turning", default=",".join(map(str, knife.TURNING)), help="the discs that may turn between two words")
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
     parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
+    parser.add_argument("--table", default="", help="moved: the tables of pairs of neighbouring words, comma-separated")
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
     return parser.parse_args()
@@ -174,6 +185,74 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
             add(f"{text.words[token]}:", [], waiting, ())
     kept, breaks = ways.left(rows, turning, frozenset(index for index, bench in enumerate(benches) if bench))
     return Line(name, shown, rows, kept, breaks, benches, spelled, parted)
+
+
+def moved(wired: ways.Wired, first: tuple[knife.Letters, ...], second: tuple[knife.Letters, ...], most: int, turning: tuple[int, ...]) -> set[tuple[int, bool]]:
+    """
+    Every (ring, by one sign) such that a way of the first word and a way of the second have the same parts and
+    differ in the one piece of that ring only, and the wheel comes from the one to the other with one disc turned
+    at most. By one sign: the two pieces differ by a single sign at the end where the mark cuts.
+    """
+    out = set()
+    after = [way for letters in second for way in wired.ways(letters, most)]
+    for before in (way for letters in first for way in wired.ways(letters, most)):
+        for way in after:
+            differ = [at for at, (one, other) in enumerate(zip(before.pieces, way.pieces)) if one != other]
+            if before.parts != way.parts or len(differ) != 1 or not any(knife.turned(knife.held((before.stand,), turning), (way.stand,)).values()):
+                continue
+
+            part = wired.parts[before.parts[differ[0]]]
+            short, long = sorted((before.pieces[differ[0]], way.pieces[differ[0]]), key=len)
+            by_sign = len(long) == len(short) + 1 and (long[:-1] == short if part.kind == cut.BEFORE else long[1:] == short if part.kind == cut.AFTER else False)
+            out.add((part.knife.ring, by_sign))
+    return out
+
+
+def pairs_of(table: list[str]) -> list[dict[str, str]]:
+    """The rows of a table of pairs by the names of its columns (lines with # skipped)."""
+    rows = [line.split("\t") for line in table if line and not line.startswith("#")]
+    return [dict(zip(rows[0], row)) for row in rows[1:]]
+
+
+def describe_moved(wired: ways.Wired, text: Text, rows: list[dict[str, str]], most: int, turning: tuple[int, ...]) -> str:
+    """The pairs of a table counted by kind of change and by what of the wheel makes them, the text beside the deals."""
+    spelled = {text.words[token]: text.types[text.type_of[token]] for line in text.lines for token in line}
+    known: dict[tuple[str, str], set[tuple[int, bool]]] = {}
+    counts: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    shown = []
+    for named in rows:
+        pair = (named["first"], named["second"])
+        if pair not in known:
+            known[pair] = moved(wired, spelled.get(pair[0], ()), spelled.get(pair[1], ()), most, turning)
+        change = f"{named['kind']} {named['where']}"
+        deal = named.get("deal", "text")
+        rings = sorted({ring for ring, _ in known[pair]})
+        signs = sorted({ring for ring, by_sign in known[pair] if by_sign})
+        for key in (change, "all"):
+            counts[deal][(key, "pairs")] += 1
+            counts[deal][(key, "one piece")] += bool(rings)
+            counts[deal][(key, "one sign")] += bool(signs)
+            for ring in rings:
+                counts[deal][(key, f"r{ring}")] += 1
+        if deal == "text":
+            shown.append(
+                f"   {named.get('line', ''):9s} {pair[0]:12s} {pair[1]:12s} {change:13s} "
+                + (f"one piece of r{', r'.join(map(str, rings))}" + (f"; by one sign on r{', r'.join(map(str, signs))}" if signs else "") if rings else "-")
+            )
+    deals = [deal for deal in counts if deal != "text"]
+    keys = sorted({key for found in counts.values() for key, _ in found}, key=lambda key: (key != "all", key))
+    columns = ("pairs", "one piece", "one sign", "r1", "r2", "r3", "r4")
+    out = [f"{len(rows)} rows, {len(deals)} deals; per kind of change: " + ", ".join(columns) + (" (text | mean of the deals, least to most)" if deals else "")]
+    for key in keys:
+        said = []
+        for column in columns:
+            one = str(counts["text"][(key, column)]) if "text" in counts else ""
+            if deals:
+                found = [counts[deal][(key, column)] for deal in deals]
+                one += f"|{sum(found) / len(found):.1f} {min(found)}-{max(found)}"
+            said.append(one)
+        out.append(f"   {key:14s} " + "   ".join(said))
+    return "\n".join([*out, "", *shown])
 
 
 def dealt(text: Text, rng: random.Random) -> Text:

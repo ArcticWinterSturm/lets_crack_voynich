@@ -136,8 +136,27 @@ Na podnět druhého vlákna. Slova každé stránky se rozdají znovu po místec
 
 Výpis: `dealt_six_pages_run.txt`.
 
+## Blízcí sousedé: udělá změnu jeden kus kola? (11. 11., šest stránek, zapojení 1,2,2,0)
+
+Dvojice sousedních slov, která se liší nejvýš jedním znakem, vybralo druhé vlákno bez kola (`analysis.kolo.small_steps`, větev `kroky`; 73 dvojic textu a tytéž tabulky pro dvacet rozdání slov po stránkách). Tady se u každé dvojice ptám (`line_ways.py moved`): existuje způsob prvního slova a způsob druhého z týchž částí kola, které se liší jediným kusem, a dostane se kolo od jednoho k druhému otočením nejvýš jednoho disku? A je ten rozdíl řez posunutý o jeden znak?
+
+| | text | rozdání (průměr, rozsah) |
+|---|---|---|
+| dvojic | 73 | 61,6 (46 až 76) |
+| liší se jedním kusem | 32 | 28,2 (18 až 38) |
+| z toho řez posunutý o jeden znak | 8 | 6,5 (3 až 11) |
+| změněný kus na prstenci 1 / 2 / 3 / 4 | 22 / 5 / 17 / 16 | 18,2 / 5,1 / 18,2 / 12,6 |
+
+- **Nic nad nulou.** Blízké sousedy kolo udělá jedním kusem stejně často v textu jako na rozdaných stránkách, a žádný druh změny nepadá na jeden prstenec. Záměna `k`↔`t` uvnitř: 4 z 9 dvojic, na prstencích 1, 3 i 4 (rozdání 2,0 ze 7,2).
+- Řez posunutý o jeden znak v textu: `chdy`→`chedy`, `qokeeody`→`qokeody` (ř. 5, jen prstenec 4), `sheol`→`shol`, `okain`→`okaiin`, `ar`→`air`, `tal`→`al`, `chal`→`cheal`, `daiin`→`dain`. Většina jde na třech prstencích zároveň, takže prstenec neurčí.
+- `qokedy`→`qokeedy`, `qokain`→`qotain`, `oty`→`qoty` nevyjdou vůbec: slova s `q` nemají v tomhle tvaru způsob nebo mají jediný.
+- Mez: 73 dvojic je málo a rozdání jich dá skoro stejně; jedno zapojení, tři kusy. Je to „slabé“, ne „vyloučeno“.
+
+Výpis: `moved_six_pages_run.txt` (tabulky dvojic leží ve větvi `kroky`, `data/results/2026-11-10_small_steps/near_pairs_six_pages*.tsv`).
+
 ## Soubory
 
+- `moved_six_pages_run.txt`: blízké dvojice sousedů a kus kola, kterým se liší, text proti dvaceti rozdáním.
 - `dealt_six_pages_run.txt`: text a dvacet rozdání slov po stránkách, tytéž počty.
 - `heads_six_pages_run.txt`: každé slovo čtené jako hlava a zbytek, s diskem, který se mezi nimi otočil.
 - `misses_six_pages_run.txt`: každé slovo bez způsobu s tím, co by ho napsalo.
