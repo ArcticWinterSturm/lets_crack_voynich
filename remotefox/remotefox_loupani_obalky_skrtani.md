@@ -196,6 +196,21 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 
 - Podrobně: [seznam slov](../data/results/2026-11-11_never/README.md), [`ch` vynechané](../data/results/2026-11-11_left_out/README.md), [pevný krok](../data/results/2026-11-11_stepped/README.md).
 
+## Dopsáno 11. 11.: `ch` braný z kola
+
+> !! (RemoteFox, 11. 11. 17:13) „mno, ja nevim, jsou na kole, tak proste imho se z kola berou ne?“
+
+Výklad „`ch` uvnitř slova je přidané“ z oddílu výš je jen jedno ze dvou čtení téhož čísla. Druhé: `ch` je z kola, ale z jiné polohy než zbytek slova. Hypotézu se zvláštními znaky řady proto odkládám a zkoušela jsem tohle.
+
+- Kolo má `ch` na sedmi místech šesti položek: `soefchees`, `pchchy` (prstenec 1), `ofchey`, `chedaiin`, `chety`, `tchor` (prstenec 3).
+- **Kde se slovo napíše při jedné poloze kola (65 ze 164), jde `ch` v 60 slovech opsat i se sousedem:** `tch` z `tchor`, `pch` a `chy` z `pchchy`, `che` a `ched` z `chety` a `chedaiin`, `chey` z `ofchey`. To sedí s tím, že se z kola bere.
+- **Jedno otočení kola uvnitř slova napíše 93 z 99 zbylých slov.** Jenže totéž udělá u `k` (73 z 81), `t` (49 z 54) i `e` (106 ze 122). Dva úseky jsou volný tvar, napíšou skoro všechno, a mezi oběma výklady nerozhodnou.
+- U zbylých slov vychází `ch` skoro vždy jako holé `ch` ze začátku `chety` nebo `chedaiin`. To je mez solveru, ne nález: umí z položky jen celek, začátek po značku a konec od značky.
+
+> ?? Hypotéza k vyzkoušení (agentka kola): slovům jako `qokchdy`, `okchdy`, `chotchy` chybí kus z prostředka položky. Kolo o třech discích ho umí samo: každý prstenec leží mezi značkami dvou jiných disků, a co je mezi dvěma značkami, je kus z prostředka (`ch` z `tchor` mezi značkou na `t` a značkou na `o`). Poloha kola by tím byla určená celá, takže by se škrtalo víc.
+
+- Podrobně: [odkud je `ch`](../data/results/2026-11-11_taken/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
