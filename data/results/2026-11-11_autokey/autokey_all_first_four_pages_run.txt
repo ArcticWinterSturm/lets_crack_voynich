@@ -1,0 +1,95 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+autokey: order none (the whole word), key the first sign of the word before: 988 words with a word before them in the line; written at some standing 778
+
+   the mark of disc 1 on ring 1: written 475 | the keys dealt anew 477.8 (458-494); one sign held for all: 621 (k); the key is not on the ring 10
+      key: words with it, of them written; of all the words the mark on it writes
+      a          61   37    620
+      cfh         1    0      0   not on the ring
+      ch        185   85    408
+      ckh         3    0      0   not on the ring
+      cph         3    0      0   not on the ring
+      cth         3    0      0   not on the ring
+      d         119   67    541
+      e           3    1    592
+      f           3    2    457
+      k          30   17    621
+      l          20    7    520
+      o         191  103    577
+      p          15    6    399
+      q         121   44    284
+      r          12    9    527
+      s          27   20    513
+      sh        112   45    495
+      t          27   10    450
+      y          59   26    487
+      written: ar>aiin 3x, daiin>dal 2x, char>ar 2x, dar>al 2x, s>aiin 2x, aiin>ol 2x, s>ar 2x, pdaiin>oteedy, sair>shekey, okal>okedy, okchody>chekeey, chekeey>chedy, chedy>chckhy, chdy>chedy, qotedal>chcpheor, ykady>dar, qokeody>qokar, qokar>sheky, choekeey>okeody, dyky>chctho, dsheol>okaiin, okaiin>sheodaiin, tocpheey>dol, qopaiin>dair
+
+   the mark of disc 2 on ring 2: written 243 | the keys dealt anew 255.2 (240-277); one sign held for all: 543 (y); the key is not on the ring 485
+      key: words with it, of them written; of all the words the mark on it writes
+      a          61    0      0   not on the ring
+      cfh         1    0      0   not on the ring
+      ch        185    0      0   not on the ring
+      ckh         3    0      0   not on the ring
+      cph         3    0      0   not on the ring
+      cth         3    0      0   not on the ring
+      d         119   58    489
+      e           3    2    516
+      f           3    1    453
+      k          30   13    538
+      l          20   12    514
+      o         191   94    503
+      p          15    5    409
+      q         121    0      0   not on the ring
+      r          12    7    481
+      s          27   14    434
+      sh        112    0      0   not on the ring
+      t          27   13    507
+      y          59   26    543
+      written: daiin>dal 2x, dar>al 2x, s>aiin 2x, s>ar 2x, okal>okedy, ykady>dar, dyky>chctho, dsheol>okaiin, tocpheey>dol, dol>kaody, yko>das, das>okyd, dalky>shky, dar>okeey, okeey>shdy, dalal>shedy, daly>daiin, dalshedy>chedy, lkarol>okedy, y>daiin, fchedys>chedy, dar>odair, ykesho>l, l>lor
+
+   the mark of disc 2 on ring 3: written 407 | the keys dealt anew 399.6 (383-410); one sign held for all: 634 (e); the key is not on the ring 146
+      key: words with it, of them written; of all the words the mark on it writes
+      a          61   34    529
+      cfh         1    0      0   not on the ring
+      ch        185   82    432
+      ckh         3    0      0   not on the ring
+      cph         3    0      0   not on the ring
+      cth         3    0      0   not on the ring
+      d         119   70    554
+      e           3    1    634
+      f           3    0    389
+      k          30   16    450
+      l          20    7    450
+      o         191  101    512
+      p          15    0      0   not on the ring
+      q         121    0      0   not on the ring
+      r          12    6    446
+      s          27   15    358
+      sh        112   37    392
+      t          27   17    527
+      y          59   24    419
+      written: ar>aiin 3x, daiin>dal 2x, char>ar 2x, dar>al 2x, s>aiin 2x, aiin>ol 2x, s>ar 2x, shddy>ypches, sair>shekey, okal>okedy, ykady>dar, okedy>kodary, dsheol>okaiin, tocpheey>dol, dol>kaody, dair>yko, yko>das, das>okyd, dsholdaiir>dalky, dalky>shky, choty>dar, dar>okeey, okeey>shdy, shcthy>dalal
+
+   the mark of disc 0 on ring 4: written 350 | the keys dealt anew 353.7 (335-365); one sign held for all: 597 (o); the key is not on the ring 331
+      key: words with it, of them written; of all the words the mark on it writes
+      a          61   41    526
+      cfh         1    0      0   not on the ring
+      ch        185    0      0   not on the ring
+      ckh         3    0      0   not on the ring
+      cph         3    0      0   not on the ring
+      cth         3    0      0   not on the ring
+      d         119   66    556
+      e           3    1    583
+      f           3    1    383
+      k          30   12    516
+      l          20   13    585
+      o         191  110    597
+      p          15    0      0   not on the ring
+      q         121    0      0   not on the ring
+      r          12    9    550
+      s          27   16    527
+      sh        112   36    370
+      t          27   13    527
+      y          59   36    582
+      written: ar>aiin 3x, daiin>dal 2x, dar>al 2x, s>aiin 2x, aiin>ol 2x, s>ar 2x, okal>okedy, ykady>dar, dar>qotey, dyky>chctho, dsheol>okaiin, tocpheey>dol, dol>kaody, yko>das, das>okyd, dalky>shky, shekair>choty, dar>okeey, okeey>shdy, shcthy>dalal, dalal>shedy, shokaiir>chckhey, daly>daiin, dalshedy>chedy

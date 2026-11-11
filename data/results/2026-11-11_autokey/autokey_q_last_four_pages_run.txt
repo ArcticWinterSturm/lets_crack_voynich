@@ -1,0 +1,51 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+autokey: order q, key the last sign of the word before: 112 words with a word before them in the line; written at some standing 101
+
+   the mark of disc 1 on ring 1: written 67 | the keys dealt anew 64.0 (57-69); one sign held for all: 84 (o); the key is not on the ring 0
+      key: words with it, of them written; of all the words the mark on it writes
+      d           3    2     68
+      l          14    9     70
+      m           3    2     29
+      n           6    4     41
+      o           1    1     84
+      r           4    2     58
+      s           1    0     67
+      y          80   47     64
+      written: shekey>qokeedar, okedy>qokeedy, qokeedy>qokal, cthdy>qokees, shdy>qotedy, chedy>qotedal, dar>qotey, qokeeody>qokeody, qokeody>qokeody, qokeody>qokar, sheky>qokeeody, chekeody>qokeey, kaody>qokeody, shky>qoky, qokchedy>qopchy, qopchy>qoty, sholfosdaiin>qotar, tosheo>qokaldy, kcheeky>qoky, shol>qokeody, ysheeod>qoteeod, qoteeod>qotol, qotol>qoky, lsheody>qoky
+
+   the mark of disc 2 on ring 2: written 71 | the keys dealt anew 71.5 (66-76); one sign held for all: 81 (m); the key is not on the ring 6
+      key: words with it, of them written; of all the words the mark on it writes
+      d           3    0     74
+      l          14   11     73
+      m           3    3     81
+      n           6    0      0   not on the ring
+      o           1    0     69
+      r           4    2     73
+      s           1    1     67
+      y          80   54     77
+      written: shekey>qokeedar, okedy>qokeedy, qokeedy>qokal, cthdy>qokees, shdy>qotedy, dar>qotey, qokeeody>qokeody, qokeody>qokeody, qokeody>qokar, sheky>qokeeody, chekeody>qokeey, kaody>qokeody, qokeody>qokshy, qokshy>qopaiin, shky>qoky, sholdy>qokchedy, qokchedy>qopchy, qopchy>qoty, shedy>qokor, kcheeky>qoky, shol>qokeody, qotol>qoky, lsheody>qoky, sheol>qocthedy
+
+   the mark of disc 2 on ring 3: written 61 | the keys dealt anew 63.4 (58-67); one sign held for all: 88 (o); the key is not on the ring 3
+      key: words with it, of them written; of all the words the mark on it writes
+      d           3    2     80
+      l          14    9     70
+      m           3    0      0   not on the ring
+      n           6    4     70
+      o           1    1     88
+      r           4    2     61
+      s           1    1     51
+      y          80   42     64
+      written: qokeedy>qokal, cthdy>qokees, shdy>qotedy, chedy>qotedal, dar>qotey, qokeody>qokar, sheky>qokeeody, chekeody>qokeey, qokshy>qopaiin, shky>qoky, qopchy>qoty, sholfosdaiin>qotar, okeody>qokaldy, tosheo>qokaldy, kcheeky>qoky, ysheeod>qoteeod, qoteeod>qotol, qotol>qoky, lsheody>qoky, sheol>qocthedy, lchey>qokaly, shcthy>qotal, olkeol>qokal, sheody>qoky
+
+   the mark of disc 0 on ring 4: written 81 | the keys dealt anew 79.4 (76-83); one sign held for all: 85 (o); the key is not on the ring 0
+      key: words with it, of them written; of all the words the mark on it writes
+      d           3    2     82
+      l          14   11     76
+      m           3    2     65
+      n           6    3     57
+      o           1    1     85
+      r           4    2     77
+      s           1    1     73
+      y          80   59     82
+      written: shekey>qokeedar, okedy>qokeedy, qokeedy>qokal, okedy>qokshd, cthdy>qokees, shdy>qotedy, dar>qotey, qokeeody>qokeody, qokeody>qokeody, qokeody>qokar, sheky>qokeeody, chekeody>qokeey, kaody>qokeody, qokeody>qokshy, qokshy>qopaiin, shky>qoky, sholdy>qokchedy, qokchedy>qopchy, qopchy>qoty, sholfosdaiin>qotar, okeody>qokaldy, tosheo>qokaldy, kcheeky>qoky, shol>qokeody

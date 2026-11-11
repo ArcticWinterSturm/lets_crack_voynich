@@ -35,6 +35,17 @@ Orders    orders --order q: the sign at the start of a word taken as an order, n
           that begins as the rest does (of as many signs alone when there is none; a short word is written at
           most dials), drawn --draws times, each draw with its own best dial. An order to one place gives the rests one dial
           that other words do not have; a best dial no better than theirs says the rests share no place.
+Autokey   autokey --order q --key last: the dial changes from word to word (RemoteFox 10 Nov 2026: "autokey ala
+          nastavim disk na posledni pismeno predchoziho slova"): the mark of one ring lies on a sign of the text
+          the word before ends with (--key first: begins with), on any such sign of the ring, and the rest of
+          the word behind the order sign, up to the first bench, is written with the wheel so set (--order "":
+          every word, the whole of it). Per ring: how many words are so written. Null by the same code: the
+          same keys dealt anew among the same words (--draws), so the words and the count of every key stay
+          and only who stands before whom is lost. Beside it the best single sign set for all the words: a
+          key that does no better than one sign held says nothing. The first word of a line has no key.
+Layouts   layouts: the same row of ways under every layout of three discs (--layouts), every rule for the sign
+          under the mark (--unders) and every wiring: which of them write the lines given at all. The
+          layout 12|3|4 and the wiring are assumptions of the solver, not RemoteFox's word.
 Moved     moved --table: a table of pairs of neighbouring words (tab-separated, columns first, second, kind, where,
           with a column deal when the words were dealt anew; lines with # skipped), as analysis.kolo.small_steps
           writes it. For every pair: is there a way of the first word and a way of the second of the same parts
@@ -60,9 +71,11 @@ import sys
 import random
 from pathlib import Path
 import argparse
+import itertools
 import collections
 import dataclasses
 from dataclasses import dataclass
+from collections.abc import Iterator
 
 from box import sources
 from box.wheel import cut
@@ -80,6 +93,8 @@ FIRST = "the first"
 LAST = "the last"
 INSIDE = "an inner"
 ANYWHERE = -1
+KEYS = {"last": -1, "first": 0}
+LAYOUTS = "1|2|34,1|23|4,12|3|4"
 
 
 def main() -> None:
@@ -92,12 +107,19 @@ def main() -> None:
     rule = cut.Rule(cut.SIGN, args.under)
     print(sources.banner(*[sources.page(name) for name in pages]))
     print(
-        f"discs {args.layout}, the sign under the mark: {args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; {len(names)} lines"
+        f"discs {args.layouts if args.command == 'layouts' else args.layout}, the sign under the mark: {args.unders if args.command == 'layouts' else args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; {len(names)} lines"
     )
 
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
             print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning, heads) for name in names]))
+    if args.command == "layouts":
+        for shown in layouts_of(text, names, args.layouts.split(","), args.unders.split(","), args.most, turning, heads, args.min_piece):
+            print(shown, flush=True)
+    if args.command == "autokey":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
+        rngs = [streams.rng(SEED, "line_ways", "autokey", args.pages, args.order, args.key, draw) for draw in range(args.draws)]
+        print(describe_autokey(wired, text, args.order, args.key, args.most, rngs))
     if args.command == "orders":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
         print(describe_orders(wired, text, args.order, args.most, [streams.rng(SEED, "line_ways", "orders", args.pages, args.order, draw) for draw in range(args.draws)], args.show))
@@ -129,7 +151,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -141,6 +163,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
     parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
     parser.add_argument("--order", default="q", help="orders: the sign at the start of a word taken as an order")
+    parser.add_argument("--key", default="last", choices=sorted(KEYS), help="autokey: which sign of the word before is the key")
+    parser.add_argument("--layouts", default=LAYOUTS, help="layouts: the layouts of three discs, comma-separated")
+    parser.add_argument("--unders", default=",".join(cut.UNDERS), help="layouts: the rules for the sign under the mark, comma-separated")
     parser.add_argument("--table", default="", help="moved: the tables of pairs of neighbouring words, comma-separated")
     parser.add_argument("--draws", type=int, default=20, help="dealt: how many times the words are dealt anew")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
@@ -275,6 +300,82 @@ def behind(text: Text, order: str) -> tuple[list[tuple[int, tuple[knife.Letters,
         if order not in begins:
             others.append(stretch)
     return rests, others
+
+
+def describe_autokey(wired: ways.Wired, text: Text, order: str, key: str, most: int, rngs: list[random.Random]) -> str:
+    """
+    The words written with the mark of a ring on the key sign of the word before, per ring, beside the same keys
+    dealt anew among the words (one deal for every rng) and beside the best single sign held for all the words.
+    """
+    pairs = keyed(text, order, key)
+    signs = sorted({sign for pair in pairs for sign in pair.keys})
+    dials = {(ring, sign): wired.dial_of(ring, sign) for ring in cut.ROUND_RINGS for sign in signs}
+    known: dict[tuple[tuple[knife.Letters, ...], int], frozenset[str]] = {}
+
+    def written_on(rest: tuple[knife.Letters, ...], ring: int) -> frozenset[str]:
+        if (rest, ring) not in known:
+            found = [way for letters in rest for way in wired.ways(letters, most)]
+            known[(rest, ring)] = frozenset(sign for sign in signs if dials[(ring, sign)] and ways.set_at(found, dials[(ring, sign)]))
+        return known[(rest, ring)]
+
+    def hits(ring: int, keys: list[frozenset[str]]) -> int:
+        return sum(bool(one & written_on(pair.rest, ring)) for pair, one in zip(pairs, keys))
+
+    own = [pair.keys for pair in pairs]
+    deals = [rng.sample(own, len(own)) for rng in rngs]
+    free = sum(any(wired.ways(letters, most) for letters in pair.rest) for pair in pairs)
+    out = [f"autokey: order {order or 'none (the whole word)'}, key the {key} sign of the word before: {len(pairs)} words with a word before them in the line; written at some standing {free}"]
+    for ring, marked in zip(cut.ROUND_RINGS, wired.wiring):
+        found = [hits(ring, keys) for keys in deals]
+        held = {sign: sum(sign in written_on(pair.rest, ring) for pair in pairs) for sign in signs}
+        best = max(signs, key=lambda sign: (held[sign], sign), default="")
+        off = sum(not any(dials[(ring, sign)] for sign in pair.keys) for pair in pairs)
+        out += [
+            "",
+            f"   the mark of disc {marked} on ring {ring}: written {hits(ring, own)}"
+            + (f" | the keys dealt anew {sum(found) / len(found):.1f} ({min(found)}-{max(found)})" if found else "")
+            + (f"; one sign held for all: {held[best]} ({best})" if best else "")
+            + f"; the key is not on the ring {off}",
+            "      key: words with it, of them written; of all the words the mark on it writes",
+        ]
+        for sign in signs:
+            with_key = [pair for pair in pairs if sign in pair.keys]
+            out.append(f"      {sign:8s} {len(with_key):4d} {sum(sign in written_on(pair.rest, ring) for pair in with_key):4d}   {held[sign]:4d}" + ("" if dials[(ring, sign)] else "   not on the ring"))
+        shown = collections.Counter(f"{pair.before}>{pair.word}" for pair in pairs if pair.keys & written_on(pair.rest, ring))
+        out.append("      written: " + (", ".join(f"{one} {count}x" if count > 1 else one for one, count in shown.most_common(24)) or "-"))
+    return "\n".join(out)
+
+
+def keyed(text: Text, order: str, key: str) -> list[Keyed]:
+    """
+    Every word with a word before it in its line: the key signs of the word before (one for every spelling) and the
+    spellings of what is to be written, up to the first bench: behind the order sign for the words that begin with
+    it, the whole stretch of every word when `order` is empty.
+    """
+    out = []
+    for name, line in zip(text.names, text.lines):
+        for before, token in itertools.pairwise(line):
+            keys = frozenset(spelling[KEYS[key]] for spelling in text.types[text.type_of[before]] if spelling)
+            rest = tuple(dict.fromkeys(stretched(spelling)[0] for spelling in text.types[text.type_of[token]]))
+            if not keys or not rest or not all(rest):
+                continue
+
+            if order:
+                if {letters[0] for letters in rest} != {order}:
+                    continue
+                rest = tuple(dict.fromkeys(letters[1:] for letters in rest if len(letters) > 1))
+            if rest:
+                out.append(Keyed(name, text.words[before], text.words[token], keys, rest))
+    return out
+
+
+def layouts_of(text: Text, names: list[str], layouts: list[str], unders: list[str], most: int, turning: tuple[int, ...], heads: frozenset[str], least: int) -> Iterator[str]:
+    """The lines read under every layout, every rule for the sign under the mark and every wiring, one line of counts for each."""
+    for layout in layouts:
+        for under in unders:
+            for wiring in ways.wirings(layout):
+                wired = ways.Wired(layout, wiring, cut.Rule(cut.SIGN, under), least)
+                yield f"{layout} {under:7s} " + describe_wiring(wiring, [read(wired, text, name, most, turning, heads) for name in names])
 
 
 def moved(wired: ways.Wired, first: tuple[knife.Letters, ...], second: tuple[knife.Letters, ...], most: int, turning: tuple[int, ...]) -> set[tuple[int, bool]]:
@@ -512,6 +613,17 @@ class Line:
     benches: list[str]
     spelled: list[tuple[knife.Letters, ...]]
     parted: list[bool]
+
+
+@dataclass(frozen=True)
+class Keyed:
+    """A word with the word before it: the line, the two words, the key signs of the word before, the spellings of what is to be written."""
+
+    line: str
+    before: str
+    word: str
+    keys: frozenset[str]
+    rest: tuple[knife.Letters, ...]
 
 
 if __name__ == "__main__":

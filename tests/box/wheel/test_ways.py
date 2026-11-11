@@ -98,3 +98,14 @@ def test_a_dial_is_one_sign_of_a_ring_under_the_mark_that_cuts_it(wired):
     assert ways.set_at([way], on["a"].stand) == [way], "qok of qokar is cut with the mark on its a"
     assert ways.set_at([way], on["q"].stand) == [] and ways.set_at([way], knife.ANYWHERE) == [way]
     assert on["a"].describe() == "r1:39 qokar[3]=a"
+
+
+def test_the_dial_of_a_text_is_the_mark_on_any_sign_of_that_text(wired):
+    dials = wired.dials()
+    (alone,) = [dial for dial in dials if dial.ring == 1 and dial.text == "q"]
+    on_o = [dial for dial in dials if dial.ring == 1 and dial.text == "o"]
+    everywhere = wired.dial_of(1, "o")
+
+    assert wired.dial_of(1, "q") == alone.stand, "ring 1 has q in qokar only"
+    assert len(on_o) > 1 and all(knife.met(everywhere, dial.stand) == dial.stand for dial in on_o)
+    assert wired.dial_of(1, "no such sign") is None

@@ -19,6 +19,7 @@ Left      a row of words, each with its ways. A way is left when some standing o
 Dial      a sign of a ring as a place the wheel is set at (RemoteFox 10 Nov 2026: "urcite se nenastavuji na uhel,
           ale na znak"): the standings at which the mark that cuts the ring lies on that sign. set_at() gives the
           ways written with the wheel so set; one lead is fixed, the two others are tied to one another.
+          dial_of() is the mark of a ring on any sign of one text: a key that names a sign, not a place.
 Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
           choices of who calls; a word no way writes breaks the row.
 """
@@ -101,6 +102,12 @@ class Wired:
                     leads = arcs.merged([arcs.arc(angle - atom.end, angle - atom.start)])
                     out.append(Dial(part.knife.ring, place, index, atom.text, item, knife.stand_from(self.layout, part.knife, leads)))
         return out
+
+    def dial_of(self, ring: int, text: str) -> Stand | None:
+        """The standings at which the mark that cuts the ring lies on a sign of this text, on any of them; None when the ring has none."""
+        part = self.parts[cut.ROUND_RINGS.index(ring) * len(knife.KINDS)]
+        leads = knife.lying(part.knife, text, self.rule.atom)
+        return knife.stand_from(self.layout, part.knife, leads) if leads else None
 
     def describe(self, way: Way, stand: Stand | None = None) -> str:
         """The way as its pieces with what lies under each cut at one standing of it (of `stand` when given)."""

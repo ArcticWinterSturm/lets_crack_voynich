@@ -1,0 +1,59 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+autokey: order ch, key the last sign of the word before: 186 words with a word before them in the line; written at some standing 165
+
+   the mark of disc 1 on ring 1: written 128 | the keys dealt anew 130.9 (124-137); one sign held for all: 149 (o); the key is not on the ring 0
+      key: words with it, of them written; of all the words the mark on it writes
+      d           2    1    147
+      l          33   24    139
+      m           6    4    105
+      n          26   18    112
+      o           4    3    149
+      p           1    0    114
+      r          45   32    133
+      s          12    9    134
+      t           1    1    134
+      y          56   36    131
+      written: opchedy>chap, ykshedy>chady, qokees>cheeo, qotedy>chdy, shekair>choty, qoty>chedaiir, chedaiir>chees, qokaiir>cheky, daiir>chky, sheor>cheal, kcheody>chxar, fchdar>cheor, dol>cheody, keody>chdy, shekeefy>chdy, raiir>cheol, qokeody>chody, lshedy>chokeey, chokeey>chekey, chekey>chey, dcheol>cheky, cheky>cheo, ykchdy>chody, lkeedy>chety
+
+   the mark of disc 2 on ring 2: written 94 | the keys dealt anew 95.0 (91-99); one sign held for all: 144 (m); the key is not on the ring 26
+      key: words with it, of them written; of all the words the mark on it writes
+      d           2    1    108
+      l          33   24    114
+      m           6    4    144
+      n          26    0      0   not on the ring
+      o           4    2    107
+      p           1    0    102
+      r          45   25    106
+      s          12    6    111
+      t           1    1    110
+      y          56   31    113
+      written: ykshedy>chady, qotedy>chdy, shekair>choty, chedaiir>chees, daiir>chky, sheor>cheal, dol>cheody, keody>chdy, shekeefy>chdy, raiir>cheol, qokeody>chody, lshedy>chokeey, chekey>chey, ykchdy>chody, lkeedy>chety, olchear>char, ytam>choty, otar>char, al>char, ytalar>cham, otey>cheoly, dalor>chy, dal>choldy, ykeol>cheal
+
+   the mark of disc 2 on ring 3: written 129 | the keys dealt anew 128.8 (125-138); one sign held for all: 151 (d); the key is not on the ring 7
+      key: words with it, of them written; of all the words the mark on it writes
+      d           2    1    151
+      l          33   26    136
+      m           6    0      0   not on the ring
+      n          26   21    133
+      o           4    3    149
+      p           1    0      0   not on the ring
+      r          45   37    142
+      s          12    9    125
+      t           1    1    135
+      y          56   31    126
+      written: opchedy>chap, ykshedy>chady, qokees>cheeo, okchody>chekeey, chekeey>chedy, qotedy>chdy, chdy>chedy, shekair>choty, qoty>chedaiir, chedaiir>chees, qokaiir>cheky, dalshedy>chedy, daiir>chky, fchedys>chedy, sheor>cheal, kcheody>chxar, fchdar>cheor, dol>cheody, keody>chdy, shekeefy>chdy, raiir>cheol, qokeody>chody, lshedy>chokeey, chekey>chey
+
+   the mark of disc 0 on ring 4: written 130 | the keys dealt anew 128.0 (123-132); one sign held for all: 150 (l); the key is not on the ring 1
+      key: words with it, of them written; of all the words the mark on it writes
+      d           2    1    115
+      l          33   26    150
+      m           6    4    104
+      n          26   16    100
+      o           4    2    119
+      p           1    0      0   not on the ring
+      r          45   40    149
+      s          12    6    108
+      t           1    1    111
+      y          56   34    121
+      written: ykshedy>chady, qotedy>chdy, shekair>choty, chedaiir>chees, qokaiir>cheky, daiir>chky, sheor>cheal, kcheody>chxar, fchdar>cheor, dol>cheody, keody>chdy, shekeefy>chdy, raiir>cheol, qokeody>chody, lshedy>chokeey, chekey>chey, dcheol>cheky, qokal>cheoky, ykchdy>chody, lkeedy>chety, kor>cholfy, otoralchy>chofchol, olchear>char, ytam>choty

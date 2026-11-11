@@ -115,3 +115,28 @@ def test_an_order_sign_leaves_the_rest_of_its_word_up_to_the_first_bench(wired):
     assert shown.startswith("order q: 2 words begin with it and go on; the rest is written at some standing 2; 386 dials")
     assert "the dials on the items that have q:" in shown and "qokar[0]=q" in shown
     assert shown == line_ways.describe_orders(wired, text, "q", 3, [random.Random(1), random.Random(2)], 3)
+
+
+def test_the_key_of_a_word_is_a_sign_of_the_word_before_it_in_the_line(wired):
+    spelled = [("d", "a", "l"), ("q", "o", "k", "a", "l"), ("o", "k", "a", "r"), ("q", "o", "ckh", "y"), ("q", "o", "l")]
+    text = Text(["dal", "qokal", "okar", "qockhy", "qol"], ["x.1", "x.2"], [[0, 1, 2, 3], [4]], [(one,) for one in spelled], [0, 1, 2, 3, 4])
+    rngs = lambda: [random.Random(1), random.Random(2)]
+    shown = line_ways.describe_autokey(wired, text, "q", "last", 3, rngs())
+
+    assert line_ways.keyed(text, "q", "last") == [
+        line_ways.Keyed("x.1", "dal", "qokal", frozenset({"l"}), (("o", "k", "a", "l"),)),
+        line_ways.Keyed("x.1", "okar", "qockhy", frozenset({"r"}), (("o",),)),
+    ], "the first word of a line has no key; behind a bench the wheel is set anew"
+    assert [pair.keys for pair in line_ways.keyed(text, "q", "first")] == [frozenset({"d"}), frozenset({"o"})]
+    assert [pair.word for pair in line_ways.keyed(text, "", "last")] == ["qokal", "okar", "qockhy"] and line_ways.keyed(text, "", "last")[0].rest == (("q", "o", "k", "a", "l"),)
+    assert shown.startswith("autokey: order q, key the last sign of the word before: 2 words with a word before them in the line; written at some standing 2")
+    assert shown.count("the mark of disc") == 4 and shown == line_ways.describe_autokey(wired, text, "q", "last", 3, rngs())
+
+
+def test_layouts_reads_the_lines_under_every_wiring_of_every_layout_and_rule(wired):
+    text = Text.of(["f66r"], benches=True)
+    shown = list(line_ways.layouts_of(text, ["f66r.54"], ["12|3|4", "1|23|4"], [cut.SKIP], 3, TURNING, frozenset(), 1))
+    line = line_ways.read(wired, text, "f66r.54", 3, TURNING)
+
+    assert len(shown) == 32
+    assert "12|3|4 skip    " + line_ways.describe_wiring((1, 2, 2, 0), [line]) in shown

@@ -1,0 +1,71 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; 134 lines
+autokey: order q, key the first sign of the word before: 112 words with a word before them in the line; written at some standing 101
+
+   the mark of disc 1 on ring 1: written 57 | the keys dealt anew 56.2 (46-62); one sign held for all: 85 (a); the key is not on the ring 1
+      key: words with it, of them written; of all the words the mark on it writes
+      a           1    1     85
+      ch         12    4     50
+      cth         1    0      0   not on the ring
+      d           7    4     68
+      k           7    6     77
+      l           5    3     70
+      o          19   12     84
+      p           1    1     58
+      q          22    6     24
+      r           1    1     58
+      sh         28   14     52
+      t           3    1     63
+      y           5    4     64
+      written: okedy>qokeedy, shdy>qotedy, dar>qotey, qokeody>qokar, sheky>qokeeody, chekeody>qokeey, kaody>qokeody, shky>qoky, qokchedy>qopchy, qopchy>qoty, sholfosdaiin>qotar, okeody>qokaldy, kcheeky>qoky, shol>qokeody, ysheeod>qoteeod, lsheody>qoky, sheol>qocthedy, lchey>qokaly, shcthy>qotal, olkeol>qokal, sheody>qoky, yteodaiin>qoar, otalcheam>qokaiin, ytashy>qotyshey
+
+   the mark of disc 2 on ring 2: written 31 | the keys dealt anew 31.2 (27-35); one sign held for all: 79 (k); the key is not on the ring 64
+      key: words with it, of them written; of all the words the mark on it writes
+      a           1    0      0   not on the ring
+      ch         12    0      0   not on the ring
+      cth         1    0      0   not on the ring
+      d           7    5     74
+      k           7    7     79
+      l           5    4     73
+      o          19   10     69
+      p           1    1     61
+      q          22    0      0   not on the ring
+      r           1    1     73
+      sh         28    0      0   not on the ring
+      t           3    1     75
+      y           5    2     77
+      written: dar>qotey, kaody>qokeody, kcheeky>qoky, lsheody>qoky, lchey>qokaly, olkeol>qokal, kody>qotchedy, lkeol>qokol, yteodaiin>qoar, otalcheam>qokaiin, dalchdy>qoky, todal>qotey, dal>qokaldy, dal>qoaiir, kam>qokal, oqotaly>qokaiin, oekeody>qokaly, daiin>qokm, kchedy>qodaiin, pchey>qokeey, otchy>qodal, rsheodar>qocthy, ykeeeody>qotal, otchey>qokedy
+
+   the mark of disc 2 on ring 3: written 55 | the keys dealt anew 54.6 (49-61); one sign held for all: 89 (a); the key is not on the ring 24
+      key: words with it, of them written; of all the words the mark on it writes
+      a           1    1     89
+      ch         12    6     61
+      cth         1    0      0   not on the ring
+      d           7    7     80
+      k           7    5     76
+      l           5    4     70
+      o          19   12     88
+      p           1    0      0   not on the ring
+      q          22    0      0   not on the ring
+      r           1    1     61
+      sh         28   12     58
+      t           3    3     71
+      y           5    4     64
+      written: okedy>qokeedy, dar>qotey, chekeody>qokeey, kaody>qokeody, shky>qoky, sholfosdaiin>qotar, okeody>qokaldy, tosheo>qokaldy, kcheeky>qoky, ysheeod>qoteeod, lsheody>qoky, sheol>qocthedy, lchey>qokaly, shcthy>qotal, olkeol>qokal, sheody>qoky, lkeol>qokol, yteodaiin>qoar, otalcheam>qokaiin, dalchdy>qoky, todal>qotey, dal>qokaldy, dal>qoaiir, alom>qokalor
+
+   the mark of disc 0 on ring 4: written 46 | the keys dealt anew 47.5 (40-52); one sign held for all: 85 (o); the key is not on the ring 36
+      key: words with it, of them written; of all the words the mark on it writes
+      a           1    1     67
+      ch         12    0      0   not on the ring
+      cth         1    0      0   not on the ring
+      d           7    4     82
+      k           7    6     79
+      l           5    3     76
+      o          19   13     85
+      p           1    0      0   not on the ring
+      q          22    0      0   not on the ring
+      r           1    1     77
+      sh         28   13     52
+      t           3    1     74
+      y           5    4     82
+      written: okedy>qokeedy, dar>qotey, sheky>qokeeody, kaody>qokeody, shky>qoky, sholfosdaiin>qotar, shedy>qokor, okeody>qokaldy, kcheeky>qoky, shol>qokeody, ysheeod>qoteeod, lsheody>qoky, sheol>qocthedy, lchey>qokaly, shcthy>qotal, olkeol>qokal, sheody>qoky, lkeol>qokol, yteodaiin>qoar, otalcheam>qokaiin, ytashy>qotyshey, dalchdy>qoky, todal>qotey, alom>qokalor
