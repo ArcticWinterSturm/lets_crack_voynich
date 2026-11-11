@@ -11,7 +11,7 @@ kontrola = "`tests/box/wheel/test_ways.py`: způsob proti skutečnému kolu, šk
 skript = "scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py"
 commit = "da67f830"
 verdikt = "nerozhodnuto"
-vysledek = "f66r, 287 slov: se třemi kusy 64 až 93 slov nenapíše žádný způsob, škrtání ubere zhruba polovinu způsobů (zapojení 1,2,2,0: 4 324 na 1 991), slov s jediným způsobem je 26 a po škrtání 58. Řada se uvnitř řádků trhá na 128 až 167 z 255 míst. Ř. 5 je jediný řádek, kde je šest slov za sebou přišpendlených na jediný způsob."
+vysledek = "f66r, 287 slov: se třemi kusy 64 až 93 slov nenapíše žádný způsob, škrtání ubere zhruba polovinu způsobů (zapojení 1,2,2,0: 4 324 na 1 991), slov s jediným způsobem je 26 a po škrtání 58. Řada se uvnitř řádků trhá na 128 až 167 z 255 míst. Na ř. 5 je v řadě šesti slov bez přetržení pět přišpendlených na jediný způsob (`qokar` uprostřed má sedm); souvislý přišpendlený úsek jsou tam tři slova, nejdelší na stránce je pět slov na ř. 11 (`qopchy qoty chedaiir chees kardy`)."
 fakta = []
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 10. 11. 2026; do FAKTA nezapsáno)"
@@ -37,7 +37,7 @@ f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeod
 - `qokeeody` a `qokeody` mají na celém kole jediný způsob; nikdo ho nevybral.
 - `sheky` má 23 způsobů a po škrtání jediný: celá položka `sheky` prstence 4, která na kole stojí mezi `teodar` a `oteeody`.
 - `qokar` zbyde sedm způsobů, mezi nimi `qok` z `qokar` + `ar` z `teodar`.
-- Značka na prstenci 1 se šest slov nehne (stojí na `a` v `qokar`); pod druhou značkou se točí prstenec 4 přes sousední položky `oteeody`, `teodar`, `sheky`.
+- Značka na prstenci 1 se u pěti určených slov nehne (stojí na `a` v `qokar`; ze sedmi způsobů `qokar` ji nechá stát `qok` + `ar` z `teodar`); pod druhou značkou se točí prstenec 4 přes sousední položky `oteeody`, `teodar`, `sheky`.
 - Před `okedy` se řada trhá.
 
 ## Celá stránka
@@ -53,7 +53,7 @@ f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeod
 
 ## Co to říká a neříká
 
-- Ř. 5 je na stránce výjimka: jediné místo, kde kotvy a škrtání určí polohu kola šest slov za sebou.
+- Ř. 5 je zvláštní tím, že tři slova tam mají jediný způsob sama od sebe, bez sousedů. Nejdelší určený úsek to není: tři slova za sebou, pak `qokar` se sedmi způsoby, pak další dvě. Pět určených slov za sebou má ř. 11 (f66r.60), tam je ale určí až škrtání.
 - Jinde se řada trhá zhruba na každém druhém místě a čtvrtinu až třetinu slov nenapíše žádný způsob. Tvar „slovo = až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
 - Počty závisí na pravidle pro znak pod značkou (tady vynechat), na nejvyšším počtu kusů a na tom, že kratší složení nemá přednost.
 - Žádná nula: není to tvrzení, že kolo píše víc než jiné kolo.
@@ -83,7 +83,7 @@ Tři teorie se z toho rozlišit nedají: k tomu je potřeba znát polohu před l
 (f66r je tu bez lavic jako pokynu, jak běžela první; s nimi má 4 lavice navíc jako místa nového nastavení.)
 
 - f80r se drží nejlíp: bez způsobu 13 % a řada se trhá na 40 % míst (f66r 22 % a 50 %).
-- Přišpendlené úseky jsou i tam krátké, nejvýš čtyři slova: `shedy qol shedy qokain` (f80r.35), `okchey qoky chedy qokain` (f80r.29). Tam ale žádné slovo nemá jediný způsob samo od sebe; určí je až škrtání.
+- Přišpendlené úseky jsou i tam krátké: čtyři slova na f80r (`shedy qol shedy qokain`, f80r.35; `okchey qoky chedy qokain`, f80r.29), pět na f85r1 ř. 23 (`yteody ypar ches aiin chol`), nejvýš dvě na f85r2. Tam ale žádné slovo nemá jediný způsob samo od sebe; určí je až škrtání.
 - Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 jako zdroj `q`, `qo`, `qok`, `qoka` (řez na `o`, `k`, `a`, `r`), `she` z `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` / `che` z `chety` a `chedaiin` prstence 3.
 
 ## Slova bez způsobu: co jim chybí (šest stránek, zapojení 1,2,2,0)
@@ -104,8 +104,23 @@ f66r, f80r, f85r1, f85r2, f58r, f49v: 338 slov a úseků nenapíše žádný zp�
 - `q` a `ch` jsou znaky, které má kolo jen na pár místech (`q` jen v `qokar`, `ch` v šesti položkách). Slovo jako `qotchdy` (třikrát na třech stránkách) chce `q` z `qokar` a zároveň jiný kus z téhož prstence; jedna značka nemůže řezat prstenec na dvou místech najednou, takže při jedné poloze kola nevyjde.
 - Čte se to jako mez tvaru „všechny kusy slova při jedné poloze“: u `q` a `ch` na začátku by šlo o zvláštní krok s vlastní polohou.
 
+## `q` a `ch` na začátku slova s vlastní polohou (11. 11., šest stránek, zapojení 1,2,2,0)
+
+Jedno uvolnění (`--heads q,ch`): slovo bez způsobu, které začíná `q` nebo `ch`, se čte jako dva členy řady, hlava a zbytek, každý při své poloze, a mezi nimi se smí otočit nejvýš jeden disk, stejně jako mezi dvěma slovy. Nic dalšího se neuvolnilo.
+
+- Takových slov je 143. U 104 jde napsat hlava i zbytek, u 86 se kolo od hlavy ke zbytku dostane jedním diskem (44 s `q`, 42 s `ch`). Slov bez způsobu ubylo z 343 na 239 členů řady.
+- **Spoj za `q` sám nic neurčuje.** U všech 44 slov se otočí disk 1, a to plyne z geometrie: `q` drží značku disku 1 na `o` v `qokar`, zbytek slova potřebuje jiný kus prstence 1 (jinak by slovo mělo způsob už bez uvolnění), takže se disk 1 pohnout musí. Ostatní dvě vzájemná otočení `q` nechává volná.
+- **Kam disk 1 z `qokar` skočí, vzor nemá.** Zbytek se bere z `okal` (`qokalam`, `qokalor`, `qokail`), `oty` (`qokeedy`, `qotchy`), `otey` (`qotedy`, `qoteoly`), `opaiin` (`qopaiin`, `qopaim`), `dydas` (`qotchdy`), `dal` (`qotedal`), `saiin` (`qokeeodain`): pokaždé jinam.
+- U 18 slov spoj nedrží, protože ho váže slovo před hlavou: `qotchdy` vyjde na f85r1 ř. 8 a ř. 32, na f85r2 ř. 9 ne.
+- Počty „s jediným způsobem“ (132 → 286 před škrtáním) tímhle uvolněním rostou mechanicky: samotné `q` i samotné `ch` má vždy jediný způsob. Přišpendlené úseky se tím neprodlužují o nic, co by neurčila už hlava sama.
+
+Co to říká: `q` jako kus uříznutý z `qokar` při vlastní poloze kola slova napíše, ale je to volnost, ne pravidlo; skok za ním nic nepředpovídá. Co to neříká: že `q` není zvláštní krok. Zbytek za `q` začíná skoro vždy `o` a je to obyčejné slovo prstence 1 (`okal`, `opaiin`, `otey`, `oty`); `qo` je i nejčastější věc před lavicí. Hypotéza k vyzkoušení (moje): `q` není kus, ale pokyn jako lavice, a to, co za ním stojí, by pak mělo jít číst bez něj z téže polohy jako sousední slova.
+
+Výpis: `heads_six_pages_run.txt`.
+
 ## Soubory
 
+- `heads_six_pages_run.txt`: každé slovo čtené jako hlava a zbytek, s diskem, který se mezi nimi otočil.
 - `misses_six_pages_run.txt`: každé slovo bez způsobu s tím, co by ho napsalo.
 
 - `read_f80r_wiring_1220_run.txt`, `read_f85r1_wiring_1220_run.txt`, `read_f85r2_wiring_1220_run.txt`: další stránky řádek po řádku.

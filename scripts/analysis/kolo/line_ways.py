@@ -21,6 +21,12 @@ Bench     a bench with a gallows (ckh, cth, cph, cfh) is not on the wheel. Remot
           prstencu nekam jinam". It is taken as an order, not as a piece: the word is written by what stands in front
           of the bench and what stands behind it, each at its own standing, and the wheel is set anew at the bench
           (`[cth]` in the reading). --no-benches reads the old way: a word with a bench has no way.
+Heads     --heads q,ch: a member no way writes that begins with one of these signs is two members of the row, the
+          head and what stands behind it, each at its own standing, with at most one disc turned between them as
+          between two words (`word:q word:otchdy`). Nothing else is loosened. RemoteFox 28 Oct 2026: `q` is a jump
+          to `qokar`. heads: every such word with the discs that can have turned between its head and the rest.
+          A head alone holds one lead of the wheel only, so by itself the joint binds little: what counts is what
+          the row around it leaves.
 Null      none here: this is a reading, not a verdict. The count of ways depends on --most and on the rule.
 Limits    the fewest pieces are not preferred: a word of two pieces is also tried as three. A word the wheel does not
           write breaks the row and unbinds its neighbours. The ways are by ring and kind of piece; a piece that
@@ -40,6 +46,7 @@ from dataclasses import dataclass
 
 from box import sources
 from box.wheel import cut
+from box.wheel import arcs
 from box.wheel import ways
 from box.wheel import knife
 from analysis.kolo.knife_sieve import Text
@@ -57,24 +64,28 @@ def main() -> None:
     pages = [name.strip() for name in args.pages.split(",") if name.strip()]
     text = Text.of(pages, benches=not args.no_benches)
     names = [name.strip() for name in args.lines.split(",") if name.strip()] or text.names
+    heads = frozenset(sign.strip() for sign in args.heads.split(",") if sign.strip())
     turning = tuple(int(one) for one in args.turning.split(","))
     rule = cut.Rule(cut.SIGN, args.under)
     print(sources.banner(*[sources.page(name) for name in pages]))
-    print(f"discs {args.layout}, the sign under the mark: {args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; {len(names)} lines")
+    print(
+        f"discs {args.layout}, the sign under the mark: {args.under}; a word of at most {args.most} pieces of at least {args.min_piece} sign(s); discs that turn: {', '.join(map(str, turning))}; heads: {', '.join(sorted(heads)) or 'none'}; {len(names)} lines"
+    )
 
     if args.command == "wirings":
         for wiring in ways.wirings(args.layout):
-            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning) for name in names]))
+            print(describe_wiring(wiring, [read(ways.Wired(args.layout, wiring, rule, args.min_piece), text, name, args.most, turning, heads) for name in names]))
     if args.command == "misses":
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece)
-        print(describe_misses(wired, [read(wired, text, name, args.most, turning) for name in names], args.most))
-    if args.command in ("read", "benches"):
+        print(describe_misses(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.most))
+    if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece)
-        found = [read(wired, text, name, args.most, turning) for name in names]
+        found = [read(wired, text, name, args.most, turning, heads) for name in names]
         print(describe_wiring(wiring, found))
+        describe = {"read": describe_line, "benches": describe_benches, "heads": describe_heads}[args.command]
         for line in found:
-            shown = describe_line(wired, line, args.show) if args.command == "read" else describe_benches(wired, line, args.show)
+            shown = describe(wired, line, args.show)
             if shown:
                 print()
                 print(shown)
@@ -82,7 +93,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -92,14 +103,16 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--min-piece", type=int, default=1, help="the fewest signs a piece may have")
     parser.add_argument("--turning", default=",".join(map(str, knife.TURNING)), help="the discs that may turn between two words")
     parser.add_argument("--show", type=int, default=SHOW, help="read: the ways left of a word are shown when there are at most so many")
+    parser.add_argument("--heads", default="", help="signs that may stand at the start of a word at a standing of their own (q,ch)")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
     return parser.parse_args()
 
 
-def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int, ...]) -> Line:
+def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int, ...], heads: frozenset[str] = frozenset()) -> Line:
     """
     One line of the text as a row of ways with what is left of them. A word with benches is as many members of the
-    row as it has stretches between them, the wheel set anew at every bench.
+    row as it has stretches between them, the wheel set anew at every bench. A member no way writes that begins
+    with one of `heads` is two members, the head and the rest, bound like two words.
 
     Raises:
         ValueError: A line the text does not have, or spellings of a word that disagree on its benches.
@@ -107,14 +120,19 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
     if name not in text.names:
         raise ValueError(f"no line {name}: the text has {text.names[0]} to {text.names[-1]}")
 
-    shown, rows, benches, spelled = [], [], [], []
+    shown, rows, benches, spelled, parted = [], [], [], [], []
+
+    def add(label: str, found: list[ways.Way], bench: str, spellings: tuple[knife.Letters, ...], behind_head: bool = False) -> None:
+        shown.append(label)
+        rows.append(found)
+        benches.append(bench)
+        spelled.append(spellings)
+        parted.append(behind_head)
+
     for token in text.lines[text.names.index(name)]:
         spellings = text.types[text.type_of[token]]
         if not spellings:
-            shown.append(text.words[token])
-            rows.append([])
-            benches.append("")
-            spelled.append(())
+            add(text.words[token], [], "", ())
             continue
 
         cut_up = {tuple(sign for sign in spelling if sign in BENCHES) for spelling in spellings}
@@ -127,18 +145,26 @@ def read(wired: ways.Wired, text: Text, name: str, most: int, turning: tuple[int
                 waiting = next(iter(cut_up))[at - 1]
             if not stretches[0][at]:
                 continue
-            shown.append(text.words[token] if len(stretches[0]) == 1 else f"{text.words[token]}:{''.join(stretches[0][at])}")
-            rows.append([way for found in stretches for way in wired.ways(found[at], most)])
-            benches.append(waiting)
-            spelled.append(tuple(found[at] for found in stretches))
+            here = tuple(found[at] for found in stretches)
+            found = [way for letters in here for way in wired.ways(letters, most)]
+            head = "" if found else headed(here, heads)
+            if head:
+                rest = tuple(letters[1:] for letters in here)
+                add(f"{text.words[token]}:{head}", wired.ways((head,), most), waiting, ((head,),))
+                add(f"{text.words[token]}:{''.join(rest[0])}", [way for letters in rest for way in wired.ways(letters, most)], "", rest, True)
+            else:
+                add(text.words[token] if len(stretches[0]) == 1 else f"{text.words[token]}:{''.join(here[0])}", found, waiting, here)
             waiting = ""
         if waiting:
-            shown.append(f"{text.words[token]}:")
-            rows.append([])
-            benches.append(waiting)
-            spelled.append(())
+            add(f"{text.words[token]}:", [], waiting, ())
     kept, breaks = ways.left(rows, turning, frozenset(index for index, bench in enumerate(benches) if bench))
-    return Line(name, shown, rows, kept, breaks, benches, spelled)
+    return Line(name, shown, rows, kept, breaks, benches, spelled, parted)
+
+
+def headed(spellings: tuple[knife.Letters, ...], heads: frozenset[str]) -> str:
+    """The head every spelling begins with and goes on behind ("" when there is none such)."""
+    first = {letters[0] for letters in spellings if len(letters) > 1}
+    return next(iter(first)) if len(first) == 1 and first <= heads and all(len(letters) > 1 for letters in spellings) else ""
 
 
 def stretched(spelling: knife.Letters) -> list[knife.Letters]:
@@ -161,7 +187,13 @@ def describe_wiring(wiring: ways.Wiring, lines: list[Line]) -> str:
     pinned = sum(sum(one is not None for one in kept) == 1 for line in lines for kept in line.kept)
     broken = sum(broke and not bench for line in lines for broke, bench in list(zip(line.breaks, line.benches))[1:])
     benches = sum(bool(bench) for line in lines for bench in line.benches)
-    return f"wiring {','.join(map(str, wiring))}: {words} members of the rows, {none} no way writes; ways {before} -> {after}; with one way {single} -> {pinned}; breaks inside lines {broken}; benches {benches}"
+    said = f"wiring {','.join(map(str, wiring))}: {words} members of the rows, {none} no way writes; ways {before} -> {after}; with one way {single} -> {pinned}; breaks inside lines {broken}; benches {benches}"
+    heads = [(line, at) for line in lines for at, behind in enumerate(line.parted) if behind]
+    if heads:
+        both = sum(bool(line.rows[at - 1]) and bool(line.rows[at]) for line, at in heads)
+        joined = sum(bool(line.rows[at - 1]) and bool(line.rows[at]) and not line.breaks[at] for line, at in heads)
+        said += f"; words with a head {len(heads)}: head and rest both written {both}, and the wheel comes from the one to the other {joined}"
+    return said
 
 
 def describe_line(wired: ways.Wired, line: Line, show: int) -> str:
@@ -192,6 +224,29 @@ def describe_benches(wired: ways.Wired, line: Line, show: int) -> str:
             alive = [(way, stand) for way, stand in zip(line.rows[index], line.kept[index]) if stand is not None] if index >= 0 else []
             if 0 < len(alive) <= show:
                 out += [f"      {'before' if index < at else 'behind'} {line.words[index]:14s} {wired.describe(way, stand)}" for way, stand in alive]
+    return "\n".join(out)
+
+
+def describe_heads(wired: ways.Wired, line: Line, show: int) -> str:
+    """Every word of the line read as a head and a rest: the ways left of both, and the discs that can have turned between them."""
+    out = []
+    for at, behind in enumerate(line.parted):
+        if not behind:
+            continue
+
+        alive = [[(way, stand) for way, stand in zip(line.rows[index], line.kept[index]) if stand is not None] for index in (at - 1, at)]
+        if not all(alive):
+            out.append(f"{line.name}  {member(line, at - 1)}   |   {member(line, at)}   not written")
+            continue
+
+        held = [knife.held(tuple(stand for _, stand in one)) for one in alive]
+        turners = [str(turner) for turner in held[0] if arcs.common(held[0][turner], held[1][turner])]
+        out.append(
+            f"{line.name}  {member(line, at - 1)}   |   {member(line, at)}   " + (f"disc that turned: {' or '.join(turners)}" if turners and not line.breaks[at] else "the wheel does not come from the head to the rest")
+        )
+        for one, index in zip(alive, (at - 1, at)):
+            if len(one) <= show:
+                out += [f"      {line.words[index]:16s} {wired.describe(way, stand)}" for way, stand in one]
     return "\n".join(out)
 
 
@@ -246,7 +301,8 @@ class Line:
     """
     A line as a row of ways: its members (a word, or a stretch of a word between benches as word:stretch), the ways
     of each, what is left of each way (None when struck), the breaks, the bench in front of each ("" when none), the
-    spellings of each in the signs of the wheel (none for a word with a sign off the wheel, or nothing beside a bench).
+    spellings of each in the signs of the wheel (none for a word with a sign off the wheel, or nothing beside a bench),
+    and whether the member is the rest of a word behind its head.
     """
 
     name: str
@@ -256,6 +312,7 @@ class Line:
     breaks: list[bool]
     benches: list[str]
     spelled: list[tuple[knife.Letters, ...]]
+    parted: list[bool]
 
 
 if __name__ == "__main__":

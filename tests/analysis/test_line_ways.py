@@ -67,3 +67,17 @@ def test_misses_say_what_would_write_a_word_no_way_writes(wired):
     assert "chefchy          without an inner f; without an inner ch" in shown
     assert "cholpchd         nothing of these" in shown
     assert "pdaiin" not in shown, "a word a way writes is no miss"
+
+
+def test_a_head_stands_at_its_own_standing_and_is_bound_to_the_rest_like_a_word(wired):
+    text = Text.of(["f85r1"], benches=True)
+    plain = line_ways.read(wired, text, "f85r1.8", 3, TURNING)
+    headed = line_ways.read(wired, text, "f85r1.8", 3, TURNING, frozenset({"q", "ch"}))
+    rest = headed.words.index("qotchdy:otchdy")
+
+    assert plain.rows[plain.words.index("qotchdy")] == [] and not any(plain.parted)
+    assert headed.words[rest - 1] == "qotchdy:q" and headed.parted[rest] and not headed.parted[rest - 1]
+    assert len(headed.rows[rest - 1]) == 1 and headed.rows[rest] and not headed.breaks[rest]
+    assert "qotchdy:q 1>1   |   qotchdy:otchdy 1>1   disc that turned: 1" in line_ways.describe_heads(wired, headed, 3)
+    assert line_ways.headed((("q", "o"), ("q", "a")), frozenset({"q"})) == "q" and line_ways.headed((("q",),), frozenset({"q"})) == ""
+    assert len(headed.words) - len(plain.words) == sum(headed.parted), "a word a way writes is not parted"

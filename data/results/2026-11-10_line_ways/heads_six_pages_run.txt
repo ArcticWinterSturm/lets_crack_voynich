@@ -1,0 +1,435 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: ch, q; 199 lines
+wiring 1,2,2,0: 1903 members of the rows, 239 no way writes; ways 28607 -> 15056; with one way 286 -> 473; breaks inside lines 524; benches 95; words with a head 143: head and rest both written 104, and the wheel comes from the one to the other 86
+
+f66r.50  chap:ch 1>1   |   chap:ap 5>5   disc that turned: 1 or 2
+      chap:ch          ch = before r3 chety[e]
+f66r.50  chefchy:ch 1>1   |   ~chefchy:efchy   not written
+f66r.50  cholpchd:ch 1>1   |   ~cholpchd:olpchd   not written
+
+f66r.51  qokeedar:q 1>1   |   qokeedar:okeedar 18>4   the wheel does not come from the head to the rest
+      qokeedar:q       q = before r1 qokar[o]
+f66r.51  qokeedy:q 1>1   |   qokeedy:okeedy 18>11   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+f66r.51  qokshd:q 1>1   |   qokshd:okshd 3>3   the wheel does not come from the head to the rest
+      qokshd:q         q = before r1 qokar[o]
+      qokshd:okshd     ok = before r1 okeey[e]  +  sh = whole r3 sh[sh]  +  d = whole r4 d[d]
+      qokshd:okshd     ok = before r1 okey[e]  +  sh = before r3 shes[e]  +  d = whole r2 d[d]
+      qokshd:okshd     ok = before r1 okal[a]  +  sh = before r4 sheky[e]  +  d = before r3 daro[a]
+
+f66r.53  qotedy:q 1>1   |   qotedy:otedy 15>3   disc that turned: 1
+      qotedy:q         q = before r1 qokar[o]
+      qotedy:otedy     ote = before r1 otey[y]  +  dy = after r4 oteeody[o]
+      qotedy:otedy     ote = before r3 otey[y]  +  dy = after r4 oteeody[o]
+      qotedy:otedy     ote = before r3 otey[y]  +  d = before r1 defo[e]  +  y = whole r2 y[y]
+f66r.53  qotedal:q 1>1   |   qotedal:otedal 17>1   disc that turned: 1
+      qotedal:q        q = before r1 qokar[o]
+      qotedal:otedal   ote = before r3 otey[y]  +  dal = whole r1 dal[a]
+
+f66r.55  choekeey:ch 1>1   |   ~choekeey:oekeey   not written
+f66r.55  chekeody:ch 1>1   |   chekeody:ekeody 1>1   disc that turned: 1
+      chekeody:ch      ch = before r3 chety[e]
+      chekeody:ekeody  e = whole r4 e[e]  +  ke = before r3 kedar[d]  +  ody = after r1 karody[r]
+
+f66r.57  qokshy:q 1>1   |   qokshy:okshy 7>2   the wheel does not come from the head to the rest
+      qokshy:q         q = before r1 qokar[o]
+      qokshy:okshy     ok = before r1 okey[e]  +  sh = whole r3 sh[sh]  +  y = after r1 okey[e]
+      qokshy:okshy     ok = before r1 okal[a]  +  sh = whole r3 sh[sh]  +  y = whole r2 y[y]
+f66r.57  qopaiin:q 1>1   |   qopaiin:opaiin 24>2   disc that turned: 1
+      qopaiin:q        q = before r1 qokar[o]
+      qopaiin:opaiin   opaiin = whole r1 opaiin[a]
+      qopaiin:opaiin   o = before r3 otal[t]  +  paiin = after r1 opaiin[o]
+
+f66r.59  qocheky:q 1>1   |   qocheky:ocheky 5>5   disc that turned: 1
+      qocheky:q        q = before r1 qokar[o]
+
+f66r.60  qokchedy:q 1>1   |   qokchedy:okchedy 3>3   the wheel does not come from the head to the rest
+      qokchedy:q       q = before r1 qokar[o]
+      qokchedy:okchedy ok = before r1 okey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 okey[e]
+      qokchedy:okchedy ok = before r1 okal[a]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+      qokchedy:okchedy ok = before r1 okey[e]  +  ched = before r3 chedaiin[a]  +  y = after r4 oteeody[d]
+
+f66r.64  chekchy:ch 1>1   |   chekchy:ekchy 4>4   the wheel does not come from the head to the rest
+      chekchy:ch       ch = before r3 chety[e]
+
+f66r.73  qotol:q 1>1   |   qotol:otol 45>19   disc that turned: 1
+      qotol:q          q = before r1 qokar[o]
+
+f66r.78  cheedy:ch 1>1   |   cheedy:eedy 4>1   disc that turned: 1
+      cheedy:ch        ch = before r3 chety[e]
+      cheedy:eedy      e = whole r4 e[e]  +  e = whole r4 e[e]  +  dy = after r1 dshdy[sh]
+
+f66r.79  qotchedy:q 1>1   |   qotchedy:otchedy 1>1   the wheel does not come from the head to the rest
+      qotchedy:q       q = before r1 qokar[o]
+      qotchedy:otchedy ot = before r1 otey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 otey[e]
+
+f66r.80  qoteoly:q 1>1   |   qoteoly:oteoly 2>2   disc that turned: 1
+      qoteoly:q        q = before r1 qokar[o]
+      qoteoly:oteoly   ot = before r1 otey[e]  +  eol = after r3 lkeeol[e]  +  y = after r1 otey[e]
+      qoteoly:oteoly   ot = before r4 otodal[o]  +  eol = after r3 lkeeol[e]  +  y = after r1 pchchy[ch]
+
+f80r.11  qokeedy:q 1>1   |   qokeedy:okeedy 18>18   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+f80r.11  qopcheol:q 1>1   |   qopcheol:opcheol 1>1   the wheel does not come from the head to the rest
+      qopcheol:q       q = before r1 qokar[o]
+      qopcheol:opcheol o = before r4 otodal[t]  +  pch = before r1 pchchy[ch]  +  eol = after r3 lkeeol[e]
+
+f80r.12  qotain:q 1>1   |   qotain:otain 11>5   disc that turned: 1
+      qotain:q         q = before r1 qokar[o]
+f80r.12  qotain:q 1>1   |   qotain:otain 11>2   disc that turned: 1
+      qotain:q         q = before r1 qokar[o]
+      qotain:otain     ota = before r3 otal[l]  +  in = after r4 aiin[i]
+      qotain:otain     ot = before r3 otal[a]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+
+f80r.13  qotair:q 1>1   |   qotair:otair 4>4   the wheel does not come from the head to the rest
+      qotair:q         q = before r1 qokar[o]
+f80r.13  cheety:ch 1>1   |   cheety:eety 6>2   disc that turned: 2
+      cheety:ch        ch = before r3 chety[e]
+      cheety:eety      e = whole r2 e[e]  +  ety = after r3 chety[ch]
+      cheety:eety      e = whole r2 e[e]  +  e = whole r2 e[e]  +  ty = after r3 chety[e]
+
+f80r.14  qotchy:q 1>1   |   qotchy:otchy 11>1   disc that turned: 1
+      qotchy:q         q = before r1 qokar[o]
+      qotchy:otchy     ot = before r3 otal[a]  +  chy = after r1 pchchy[ch]
+
+f80r.15  qokeedy:q 1>1   |   qokeedy:okeedy 18>1   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+      qokeedy:okeedy   okee = before r3 okeeod[o]  +  d = after r3 okeeod[o]  +  y = whole r2 y[y]
+f80r.15  cheoltain:ch 1>1   |   ~cheoltain:eoltain   not written
+
+f80r.16  qokeedy:q 1>1   |   qokeedy:okeedy 18>5   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+f80r.16  qokeedy:q 1>1   |   qokeedy:okeedy 18>18   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+f80r.16  chkain:ch 1>1   |   chkain:kain 21>21   disc that turned: 1 or 2
+      chkain:ch        ch = before r3 chety[e]
+
+f80r.18  qokeedy:q 1>1   |   qokeedy:okeedy 18>2   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+      qokeedy:okeedy   okee = before r3 okeeod[o]  +  d = whole r1 d[d]  +  y = whole r4 y[y]
+      qokeedy:okeedy   okee = before r3 okeeod[o]  +  d = after r3 okeeod[o]  +  y = whole r4 y[y]
+f80r.18  qotol:q 1>1   |   qotol:otol 45>45   disc that turned: 1
+      qotol:q          q = before r1 qokar[o]
+
+f80r.19  qokeel:q 1>1   |   qokeel:okeel 13>5   disc that turned: 1
+      qokeel:q         q = before r1 qokar[o]
+
+f80r.22  qokeedy:q 1>1   |   qokeedy:okeedy 18>11   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+
+f80r.24  chedyor:ch 1>1   |   ~chedyor:edyor   not written
+
+f80r.26  qotchy:q 1>1   |   qotchy:otchy 11>3   disc that turned: 1
+      qotchy:q         q = before r1 qokar[o]
+      qotchy:otchy     ot = before r3 otey[e]  +  chy = after r1 pchchy[ch]
+      qotchy:otchy     o = before r1 oty[t]  +  tch = before r3 tchor[o]  +  y = after r1 oty[t]
+      qotchy:otchy     o = before r1 okees[k]  +  tch = before r3 tchor[o]  +  y = whole r2 y[y]
+
+f80r.31  qokeedy:q 1>1   |   qokeedy:okeedy 18>13   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+
+f80r.32  cheykain:ch 1>1   |   ~cheykain:eykain   not written
+
+f80r.36  qolshey:q 1>1   |   qolshey:olshey 3>3   disc that turned: 1
+      qolshey:q        q = before r1 qokar[o]
+      qolshey:olshey   ol = after r1 ofol[f]  +  she = before r4 sheky[k]  +  y = after r4 sheky[k]
+      qolshey:olshey   ol = after r3 lkeeol[e]  +  she = before r4 sheky[k]  +  y = after r1 dshdy[d]
+      qolshey:olshey   ol = after r3 lkeeol[e]  +  she = before r4 sheky[k]  +  y = after r4 sheky[k]
+
+f80r.39  qokeedy:q 1>1   |   qokeedy:okeedy 18>4   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+f80r.39  qokail:q 1>1   |   qokail:okail 3>1   disc that turned: 1
+      qokail:q         q = before r1 qokar[o]
+      qokail:okail     ok = before r1 okal[a]  +  ai = before r3 aiin[i]  +  l = after r1 okal[a]
+
+f80r.40  qotain:q 1>1   |   qotain:otain 11>2   disc that turned: 1
+      qotain:q         q = before r1 qokar[o]
+      qotain:otain     ot = before r4 oteeody[e]  +  a = before r3 aiin[i]  +  in = after r3 aiin[i]
+      qotain:otain     ot = before r4 oteeody[e]  +  ai = before r3 aiin[i]  +  n = after r3 aiin[i]
+
+f80r.42  cheeytal:ch 1>1   |   cheeytal:eeytal 1>1   disc that turned: 1
+      cheeytal:ch      ch = before r3 chety[e]
+      cheeytal:eeytal  eey = after r1 okeey[k]  +  tal = after r3 otal[o]
+
+f80r.44  qokolkain:q 1>1   |   ~qokolkain:okolkain   not written
+
+f80r.45  qotain:q 1>1   |   qotain:otain 11>10   the wheel does not come from the head to the rest
+      qotain:q         q = before r1 qokar[o]
+
+f80r.52  qoklcheey:q 1>1   |   ~qoklcheey:oklcheey   not written
+
+f85r1.3  qotedy:q 1>1   |   qotedy:otedy 15>15   disc that turned: 1
+      qotedy:q         q = before r1 qokar[o]
+f85r1.3  qokchdy:q 1>1   |   ~qokchdy:okchdy   not written
+
+f85r1.4  qokechy:q 1>1   |   qokechy:okechy 2>1   the wheel does not come from the head to the rest
+      qokechy:q        q = before r1 qokar[o]
+      qokechy:okechy   oke = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+f85r1.4  chekchy:ch 1>1   |   chekchy:ekchy 4>4   disc that turned: 1
+      chekchy:ch       ch = before r3 chety[e]
+f85r1.4  qokeedy:q 1>1   |   qokeedy:okeedy 18>2   disc that turned: 1
+      qokeedy:q        q = before r1 qokar[o]
+      qokeedy:okeedy   okee = before r3 okeeod[o]  +  d = after r3 okeeod[o]  +  y = after r1 oty[t]
+      qokeedy:okeedy   okee = before r3 okeeod[o]  +  d = after r3 okeeod[o]  +  y = after r4 sheky[k]
+
+f85r1.7  qotchedy:q 1>1   |   qotchedy:otchedy 1>1   the wheel does not come from the head to the rest
+      qotchedy:q       q = before r1 qokar[o]
+      qotchedy:otchedy ot = before r1 otey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 otey[e]
+
+f85r1.8  qotchdy:q 1>1   |   qotchdy:otchdy 1>1   disc that turned: 1
+      qotchdy:q        q = before r1 qokar[o]
+      qotchdy:otchdy   o = whole r4 o[o]  +  tch = before r3 tchor[o]  +  dy = before r1 dydas[d]
+f85r1.8  qokchdy:q 1>1   |   ~qokchdy:okchdy   not written
+
+f85r1.9  qokeshy:q 1>1   |   qokeshy:okeshy 6>6   disc that turned: 1
+      qokeshy:q        q = before r1 qokar[o]
+f85r1.9  chofchdy:ch 1>1   |   chofchdy:ofchdy 10>10   disc that turned: 1 or 2
+      chofchdy:ch      ch = before r3 chedaiin[e]
+f85r1.9  qotdety:q 1>1   |   ~qotdety:otdety   not written
+
+f85r1.10  chotaiin:ch 1>1   |   chotaiin:otaiin 36>10   disc that turned: 1 or 2
+      chotaiin:ch      ch = before r3 chety[e]
+f85r1.10  cheolkeedy:ch 1>1   |   ~cheolkeedy:eolkeedy   not written
+
+f85r1.11  qopcheedy:q 1>1   |   ~qopcheedy:opcheedy   not written
+
+f85r1.14  cheedy:ch 1>1   |   cheedy:eedy 4>4   disc that turned: 1
+      cheedy:ch        ch = before r3 chety[e]
+
+f85r1.15  qokeeodain:q 1>1   |   qokeeodain:okeeodain 3>3   disc that turned: 1
+      qokeeodain:q     q = before r1 qokar[o]
+      qokeeodain:okeeodain okeeod = whole r3 okeeod[k]  +  a = before r4 ar[r]  +  in = after r1 saiin[i]
+      qokeeodain:okeeodain okeeod = whole r3 okeeod[e]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+      qokeeodain:okeeodain okeeod = whole r3 okeeod[e]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+
+f85r1.20  qofol:q 1>1   |   qofol:ofol 45>45   disc that turned: 1
+      qofol:q          q = before r1 qokar[o]
+f85r1.20  cheeteey:ch 1>1   |   ~cheeteey:eeteey   not written
+f85r1.20  qokchdy:q 1>1   |   ~qokchdy:okchdy   not written
+
+f85r1.24  cheedy:ch 1>1   |   cheedy:eedy 4>2   disc that turned: 1
+      cheedy:ch        ch = before r3 chedaiin[e]
+      cheedy:eedy      e = whole r2 e[e]  +  e = whole r2 e[e]  +  dy = before r1 dydas[d]
+      cheedy:eedy      e = whole r2 e[e]  +  e = whole r2 e[e]  +  dy = after r1 karody[o]
+
+f85r1.26  qopchedy:q 1>1   |   ~qopchedy:opchedy   not written
+f85r1.26  qofchdy:q 1>1   |   qofchdy:ofchdy 10>10   disc that turned: 1
+      qofchdy:q        q = before r1 qokar[o]
+
+f85r1.28  qekedy:q 1>1   |   qekedy:ekedy 1>1   disc that turned: 1
+      qekedy:q         q = before r1 qokar[o]
+      qekedy:ekedy     e = whole r2 e[e]  +  ked = before r3 kedar[a]  +  y = after r1 oty[t]
+
+f85r1.29  qokchdy:q 1>1   |   ~qokchdy:okchdy   not written
+f85r1.29  qotol:q 1>1   |   qotol:otol 45>31   disc that turned: 1
+      qotol:q          q = before r1 qokar[o]
+
+f85r1.31  qopol:q 1>1   |   qopol:opol 9>2   the wheel does not come from the head to the rest
+      qopol:q          q = before r1 qokar[o]
+      qopol:opol       op = before r1 opaiin[a]  +  o = whole r2 o[o]  +  l = whole r4 l[l]
+      qopol:opol       op = before r1 opaiin[a]  +  o = after r3 vo[v]  +  l = whole r4 l[l]
+f85r1.31  cholairy:ch 1>1   |   ~cholairy:olairy   not written
+
+f85r1.32  qotchdy:q 1>1   |   qotchdy:otchdy 1>1   disc that turned: 1
+      qotchdy:q        q = before r1 qokar[o]
+      qotchdy:otchdy   o = whole r4 o[o]  +  tch = before r3 tchor[o]  +  dy = before r1 dydas[d]
+
+f85r2.9  qotchdy:q 1>1   |   qotchdy:otchdy 1>1   the wheel does not come from the head to the rest
+      qotchdy:q        q = before r1 qokar[o]
+      qotchdy:otchdy   o = whole r4 o[o]  +  tch = before r3 tchor[o]  +  dy = before r1 dydas[d]
+
+f85r2.10  qotchd:q 1>1   |   qotchd:otchd 2>2   disc that turned: 1
+      qotchd:q         q = before r1 qokar[o]
+      qotchd:otchd     o = whole r2 o[o]  +  tch = before r3 tchor[o]  +  d = before r1 dal[a]
+      qotchd:otchd     o = whole r4 o[o]  +  tch = before r3 tchor[o]  +  d = before r1 dydas[y]
+f85r2.10  qotom:q 1>1   |   qotom:otom 11>11   the wheel does not come from the head to the rest
+      qotom:q          q = before r1 qokar[o]
+
+f85r2.11  chokcom:ch 1>1   |   chokcom:okeom 4>3   disc that turned: 1
+      chokcom:ch       ch = before r3 chety[e]
+      chokcom:okeom    oke = before r1 okees[e]  +  o = before r3 ofchey[f]  +  m = whole r2 m[m]
+      chokcom:okeom    oke = before r3 okeeod[e]  +  o = before r1 okey[k]  +  m = whole r2 m[m]
+      chokcom:okeom    oke = before r3 okeeod[e]  +  o = before r1 ofol[f]  +  m = whole r4 m[m]
+
+f85r2.19  qokshedy:q 1>1   |   ~qokshedy:okshedy   not written
+
+f85r2.21  qoekedy:q 1>1   |   ~qoekedy:oekedy   not written
+
+f58r.1  cholfy:ch 1>1   |   cholfy:olfy 7>1   disc that turned: 1
+      cholfy:ch        ch = before r3 chedaiin[e]
+      cholfy:olfy      ol = after r3 lkeeol[e]  +  f = whole r2 f[f]  +  y = after r1 karody[d]
+f58r.1  chofchol:ch 1>1   |   chofchol:ofchol 4>4   disc that turned: 1
+      chofchol:ch      ch = before r3 chety[e]
+
+f58r.6  choltam:ch 1>1   |   ~choltam:oltam   not written
+
+f58r.7  cholkeey:ch 1>1   |   cholkeey:olkeey 12>11   disc that turned: 1 or 2
+      cholkeey:ch      ch = before r3 chety[e]
+
+f58r.10  chepchey:ch 1>1   |   ~chepchey:epchey   not written
+
+f58r.11  qokalam:q 1>1   |   qokalam:okalam 1>1   disc that turned: 1
+      qokalam:q        q = before r1 qokar[o]
+      qokalam:okalam   okal = whole r1 okal[a]  +  a = before r3 aiin[i]  +  m = whole r2 m[m]
+f58r.11  chairal:ch 1>1   |   chairal:airal 2>2   the wheel does not come from the head to the rest
+      chairal:ch       ch = before r3 chety[e]
+      chairal:airal    a = before r3 aros[r]  +  ir = after r1 daiir[i]  +  al = after r4 otodal[d]
+      chairal:airal    ai = before r4 aiin[i]  +  r = whole r1 r[r]  +  al = after r3 dal[d]
+f58r.11  qoetaiin:q 1>1   |   ~qoetaiin:oetaiin   not written
+
+f58r.12  choldal:ch 1>1   |   choldal:oldal 46>46   disc that turned: 1 or 2
+      choldal:ch       ch = before r3 chety[e]
+f58r.12  choldy:ch 1>1   |   choldy:oldy 29>29   disc that turned: 1 or 2
+      choldy:ch        ch = before r3 chety[e]
+
+f58r.13  cheoldy:ch 1>1   |   cheoldy:eoldy 6>6   disc that turned: 1
+      cheoldy:ch       ch = before r3 chety[e]
+
+f58r.15  qopaim:q 1>1   |   qopaim:opaim 3>3   disc that turned: 1
+      qopaim:q         q = before r1 qokar[o]
+      qopaim:opaim     opai = before r1 opaiin[i]  +  m = whole r2 m[m]
+      qopaim:opaim     opai = before r1 opaiin[i]  +  m = whole r4 m[m]
+      qopaim:opaim     op = before r1 opaiin[a]  +  ai = before r3 aiin[i]  +  m = whole r4 m[m]
+f58r.15  cholaly:ch 1>1   |   cholaly:olaly 8>8   the wheel does not come from the head to the rest
+      cholaly:ch       ch = before r3 chety[e]
+
+f58r.16  qotyshey:q 1>1   |   qotyshey:otyshey 4>4   disc that turned: 1
+      qotyshey:q       q = before r1 qokar[o]
+
+f58r.17  qotoly:q 1>1   |   qotoly:otoly 6>6   disc that turned: 1
+      qotoly:q         q = before r1 qokar[o]
+
+f58r.18  cholraly:ch 1>1   |   ~cholraly:olraly   not written
+f58r.18  cholaiin:ch 1>1   |   cholaiin:olaiin 40>16   disc that turned: 1 or 2
+      cholaiin:ch      ch = before r3 chety[e]
+
+f58r.21  qotaily:q 1>1   |   ~qotaily:otaily   not written
+f58r.21  cholkor:ch 1>1   |   ~cholkor:olkor   not written
+
+f58r.22  chalolky:ch 1>1   |   ~chalolky:alolky   not written
+f58r.22  chotam:ch 1>1   |   chotam:otam 14>3   disc that turned: 1
+      chotam:ch        ch = before r3 chedaiin[e]
+      chotam:otam      ot = before r3 otey[e]  +  am = after r1 rkedam[d]
+      chotam:otam      ota = before r3 otal[l]  +  m = whole r2 m[m]
+      chotam:otam      o = whole r2 o[o]  +  t = whole r4 t[t]  +  am = after r1 daram[r]
+
+f58r.23  chotar:ch 1>1   |   chotar:otar 39>2   disc that turned: 1
+      chotar:ch        ch = before r3 chety[e]
+      chotar:otar      o = before r1 opaiin[p]  +  t = before r4 teodar[e]  +  ar = after r3 dkedar[d]
+      chotar:otar      o = whole r3 o[o]  +  t = before r4 teodar[e]  +  ar = after r1 qokar[k]
+f58r.23  qokalchar:q 1>1   |   ~qokalchar:okalchar   not written
+
+f58r.24  cheoekar:ch 1>1   |   ~cheoekar:eoekar   not written
+
+f58r.25  cheekey:ch 1>1   |   cheekey:eekey 2>2   disc that turned: 1
+      cheekey:ch       ch = before r3 chedaiin[e]
+      cheekey:eekey    e = whole r2 e[e]  +  e = whole r2 e[e]  +  key = after r1 okey[o]
+      cheekey:eekey    e = whole r4 e[e]  +  e = whole r4 e[e]  +  key = after r1 okey[o]
+
+f58r.27  chaltar:ch 1>1   |   ~chaltar:altar   not written
+
+f58r.30  qokalor:q 1>1   |   qokalor:okalor 9>1   disc that turned: 1
+      qokalor:q        q = before r1 qokar[o]
+      qokalor:okalor   okal = whole r1 okal[k]  +  o = before r1 okal[k]  +  r = after r3 dkedar[a]
+
+f58r.32  chtaldy:ch 1>1   |   chtaldy:taldy 8>2   disc that turned: 2
+      chtaldy:ch       ch = before r3 chedaiin[e]
+      chtaldy:taldy    tal = after r3 otal[o]  +  dy = after r4 oteeody[o]
+      chtaldy:taldy    tal = after r3 otal[o]  +  d = whole r2 d[d]  +  y = after r1 okey[e]
+
+f58r.33  qokalos:q 1>1   |   qokalos:okalos 10>8   the wheel does not come from the head to the rest
+      qokalos:q        q = before r1 qokar[o]
+
+f58r.37  chykaldy:ch 1>1   |   ~chykaldy:ykaldy   not written
+f58r.37  cholols:ch 1>1   |   cholols:olols 11>4   disc that turned: 1
+      cholols:ch       ch = before r3 chety[e]
+
+f49v.4  qokchy:q 1>1   |   qokchy:okchy 3>3   disc that turned: 1
+      qokchy:q         q = before r1 qokar[o]
+      qokchy:okchy     ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+      qokchy:okchy     ok = before r1 okey[e]  +  ch = before r3 chedaiin[e]  +  y = after r1 okey[e]
+      qokchy:okchy     ok = before r1 okal[a]  +  ch = before r3 chety[e]  +  y = whole r4 y[y]
+f49v.4  qokchod:q 1>1   |   ~qokchod:okchod   not written
+
+f49v.6  chotchy:ch 1>1   |   chotchy:otchy 11>11   disc that turned: 1 or 2
+      chotchy:ch       ch = before r3 chedaiin[e]
+
+f49v.8  chotshol:ch 1>1   |   ~chotshol:otshol   not written
+
+f49v.12  qotchy:q 1>1   |   qotchy:otchy 11>6   disc that turned: 1
+      qotchy:q         q = before r1 qokar[o]
+f49v.12  chokchy:ch 1>1   |   chokchy:okchy 3>1   disc that turned: 2
+      chokchy:ch       ch = before r3 chety[e]
+      chokchy:okchy    ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+
+f49v.14  chotchy:ch 1>1   |   chotchy:otchy 11>3   disc that turned: 1 or 2
+      chotchy:ch       ch = before r3 chety[e]
+      chotchy:otchy    o = before r1 oty[t]  +  tch = before r3 tchor[o]  +  y = after r1 oty[t]
+      chotchy:otchy    ot = before r1 otey[e]  +  ch = before r3 chety[e]  +  y = after r1 otey[e]
+      chotchy:otchy    ot = before r1 otey[e]  +  ch = before r3 chety[e]  +  y = whole r4 y[y]
+
+f49v.16  qoteees:q 1>1   |   qoteees:oteees 6>6   disc that turned: 1
+      qoteees:q        q = before r1 qokar[o]
+
+f49v.20  qsakshodaiin:q 1>1   |   ~qsakshodaiin:sakshodaiin   not written
+
+f49v.24  chokam:ch 1>1   |   chokam:okam 8>8   disc that turned: 1
+      chokam:ch        ch = before r3 chety[e]
+
+f49v.26  chokeeody:ch 1>1   |   chokeeody:okeeody 36>5   disc that turned: 2
+      chokeeody:ch     ch = before r3 chedaiin[e]
+
+f49v.28  chotchy:ch 1>1   |   chotchy:otchy 11>11   disc that turned: 1 or 2
+      chotchy:ch       ch = before r3 chedaiin[e]
+
+f49v.30  chokchodaiin:ch 1>1   |   ~chokchodaiin:okchodaiin   not written
+f49v.30  chokchy:ch 1>1   |   chokchy:okchy 3>2   disc that turned: 1 or 2
+      chokchy:ch       ch = before r3 chety[e]
+      chokchy:okchy    ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+      chokchy:okchy    ok = before r1 okal[a]  +  ch = before r3 chety[e]  +  y = whole r4 y[y]
+
+f49v.32  chokeeodol:ch 1>1   |   chokeeodol:okeeodol 16>16   disc that turned: 1 or 2
+      chokeeodol:ch    ch = before r3 chedaiin[e]
+
+f49v.36  chols:ch 1>1   |   chols:ols 79>59   disc that turned: 1 or 2
+      chols:ch         ch = before r3 chety[e]
+f49v.36  chotchody:ch 1>1   |   chotchody:otchody 1>1   disc that turned: 1
+      chotchody:ch     ch = before r3 chety[e]
+      chotchody:otchody o = whole r4 o[o]  +  tcho = before r3 tchor[r]  +  dy = before r1 dydas[d]
+
+f49v.38  chokeo:ch 1>1   |   chokeo:okeo 32>15   disc that turned: 1 or 2
+      chokeo:ch        ch = before r3 chedaiin[e]
+f49v.38  cheokchet:ch 1>1   |   ~cheokchet:eokchet   not written
+
+f49v.40  chokchy:ch 1>1   |   chokchy:okchy 3>3   disc that turned: 1 or 2
+      chokchy:ch       ch = before r3 chety[e]
+      chokchy:okchy    ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+      chokchy:okchy    ok = before r1 okey[e]  +  ch = before r3 chedaiin[e]  +  y = after r1 okey[e]
+      chokchy:okchy    ok = before r1 okal[a]  +  ch = before r3 chety[e]  +  y = whole r4 y[y]
+
+f49v.42  qokeaiin:q 1>1   |   qokeaiin:okeaiin 13>13   disc that turned: 1
+      qokeaiin:q       q = before r1 qokar[o]
+f49v.42  cheochor:ch 1>1   |   ~cheochor:eochor   not written
+f49v.42  choteey:ch 1>1   |   choteey:oteey 25>25   disc that turned: 1 or 2
+      choteey:ch       ch = before r3 chedaiin[e]
+
+f49v.44  chokaiin:ch 1>1   |   chokaiin:okaiin 21>14   disc that turned: 1 or 2
+      chokaiin:ch      ch = before r3 chety[e]
+f49v.44  chariin:ch 1>1   |   chariin:arin 24>20   disc that turned: 1 or 2
+      chariin:ch       ch = before r3 chety[e]
+f49v.44  chetcho:ch 1>1   |   chetcho:etcho 5>4   disc that turned: 1
+      chetcho:ch       ch = before r3 chety[e]
+
+f49v.48  qotcheol:q 1>1   |   ~qotcheol:otcheol   not written
+f49v.48  chaiind:ch 1>1   |   chaiind:aiind 27>19   disc that turned: 1 or 2
+      chaiind:ch       ch = before r3 chedaiin[e]
+
+f49v.50  chkalchy:ch 1>1   |   chkalchy:kalchy 2>1   the wheel does not come from the head to the rest
+      chkalchy:ch      ch = before r3 chety[e]
+      chkalchy:kalchy  k = whole r2 k[k]  +  al = after r3 deeodal[d]  +  chy = after r1 pchchy[ch]
+f49v.50  chokeeoky:ch 1>1   |   chokeeoky:okeeoky 12>3   disc that turned: 2
+      chokeeoky:ch     ch = before r3 chedaiin[e]
+      chokeeoky:okeeoky okeeo = before r3 okeeod[d]  +  ky = after r4 sheky[e]
+      chokeeoky:okeeoky okee = before r1 okeey[y]  +  o = before r3 otey[t]  +  ky = after r4 sheky[e]
+      chokeeoky:okeeoky okeeo = before r3 okeeod[d]  +  k = whole r2 k[k]  +  y = after r1 okeey[e]
+f49v.50  chokoran:ch 1>1   |   ~chokoran:okoran   not written

@@ -51,7 +51,7 @@ Z toho postup, který nepotřebuje předem vědět, jak se kolo mezi slovy toč�
 
 - `qokeeody` a `qokeody` mají na celém kole jediný způsob. Nikdo ho nevybral, jiný není.
 - Z nich škrtání určí `sheky`: z 23 způsobů zbyde ten, kde se bere celá položka `sheky`. Ta stojí na prstenci 4 mezi `teodar` a `oteeody`.
-- Značka na prstenci 1 se šest slov nehne (stojí na `a` v `qokar`; na témž paprsku je `d` čtvrté čtvrtiny řady). Pod druhou značkou chodí prstenec 4 po sousedních položkách `oteeody`, `teodar`, `sheky`.
+- Značka na prstenci 1 se u pěti určených slov nehne (`qokar` uprostřed má sedm způsobů, jeden z nich ji nechá stát; stojí na `a` v `qokar`; na témž paprsku je `d` čtvrté čtvrtiny řady). Pod druhou značkou chodí prstenec 4 po sousedních položkách `oteeody`, `teodar`, `sheky`.
 - Znaky pod druhou značkou jdou po slovech `t`, `e`, `e`, `d`, (`sheky` celé), `t`. Pevný krok to není.
 
 > !! (RemoteFox, ~18:50) „ř 5 nebude náhoda, je to specifické chování … naopak to chce najít nastavení rotací takové, kdy ti to bude vycházet i u dalších řádků.“
@@ -72,7 +72,7 @@ Zapojení 1,2,2,0, slovo nejvýš ze tří kusů, lavice jako pokyn (níž).
 (f66r v tabulce běžela ještě se slovy s lavicí jako nenapsatelnými.)
 
 - Škrtání ubere zhruba polovinu způsobů (f66r: 4 324 na 1 991).
-- Ř. 5 f66r je jediné místo, kde je šest slov za sebou určených na jediný způsob. Jinde jsou takové úseky nejvýš čtyři slova, třeba `shedy qol shedy qokain` na f80r ř. 35; tam ale žádné slovo nemá jediný způsob samo od sebe, určí je až sousedé.
+- Ř. 5 f66r je zvláštní tím, že tři slova tam mají jediný způsob sama od sebe. Nejdelší určený úsek to není: tři slova za sebou, pak `qokar` se sedmi způsoby, pak další dvě. Pět určených slov za sebou má f66r ř. 11 (`qopchy qoty chedaiir chees kardy`) a f85r1 ř. 23 (`yteody ypar ches aiin chol`), čtyři f80r ř. 35 (`shedy qol shedy qokain`); tam je ale určí až sousedé.
 - Čtvrtinu až pětinu slov nenapíše žádný způsob a řada se trhá na 40 až 50 % míst. Tvar „až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
 - Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 dává `q`, `qo`, `qok`, `qoka` podle toho, jestli značka stojí na `o`, `k`, `a` nebo `r`; `she` jde ze `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` a `che` z `chety` a `chedaiin` prstence 3.
 
@@ -139,6 +139,14 @@ Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba 
 - Jeho představa k vyzkoušení na určené stopě:
 
 > !! (RemoteFox, ~19:00) „co když prostě nastavíš něco (budu říkat zobáček, ale třeba to není zobáček, já si myslím že je, protože se nevyskytuje v textu, jen na kole, myslím písmeno "v") na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na "o" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš uříznout z kterého slova, prostě to jen opíšeš z těch prstenců a tak.“
+
+## Dopsáno 11. 11.: slova bez způsobu a `q`
+
+- Na šesti stránkách (f66r, f80r, f85r1, f85r2, f58r, f49v) nemá způsob 338 slov a úseků. Právě jedna úprava pomůže 57 z nich: vypustit `ch` uvnitř slova 17×, první `q` 9× (`qotchdy` třikrát na třech stránkách), první `ch` 5×.
+- Zkusila jsem jedno uvolnění: `q` nebo `ch` na začátku slova smí mít vlastní polohu kola a ke zbytku slova se smí otočit jeden disk. Napíše to 86 ze 143 takových slov, ale nic to neurčí: po `q` se vždy musí pohnout disk 1 a skáče pokaždé jinam (`okal`, `oty`, `otey`, `opaiin`, `dydas`, `dal`, `saiin`).
+- Zbytek za `q` je skoro vždy obyčejné slovo prstence 1 začínající `o`. Hypotéza k vyzkoušení (agentka kola): `q` není kus opsaný z `qokar`, ale pokyn jako lavice.
+
+> !! (RemoteFox, 11. 11. ~06:20) „hele bacha taky na to ze q66 je hodne specialni stranka co asi meni nastaveni po kazdym radku - je dobra na rychly detekce, ale muze byt blba naopak ptze mozna mixuje nastaveni ani moc“
 
 ## Kde to je
 
