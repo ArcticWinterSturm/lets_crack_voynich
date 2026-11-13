@@ -43,6 +43,7 @@ import json
 import time
 import hashlib
 import argparse
+import resource
 import functools
 import itertools
 import collections
@@ -216,6 +217,10 @@ def run(args: argparse.Namespace, text: Text) -> None:
     record["finished"] = True
     progress.finish()
     checkpoint()
+    print(
+        f"{len(mine)} procedures of the part, {time.time() - started:.0f} s here; peak {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB",
+        flush=True,
+    )
 
 
 def listed_procedures(text: Text, args: argparse.Namespace) -> list[str]:
