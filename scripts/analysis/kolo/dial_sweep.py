@@ -89,6 +89,9 @@ def main() -> None:
             else:
                 print(f"{JOB}: run --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_{part:04d}")
         return
+    if args.command == "against":
+        print(describe_against([Path(name) for name in args.files]))
+        return
     if args.command == "seeds":
         seeds = choose_seeds([Path(name) for name in args.files], args.words, args.apart)
         Path(args.out).write_text(json.dumps({"words": args.words, "apart": args.apart, "seeds": seeds}, separators=(",", ":")))
@@ -145,6 +148,8 @@ def parse_args() -> argparse.Namespace:
     summary.add_argument(
         "--deals", type=int, default=0, help="per procedure shown, the same count with the words of every page dealt anew over its lines, so many times"
     )
+    judge = commands.add_parser("against", help="the wheel as it is against the nulls of the marks: procedures per words in rows and letters told apart")
+    judge.add_argument("files", nargs="+", help="checkpoints of `run`, with and without --marks-draw")
     taker = commands.add_parser("without", help="what procedures write when one sign is taken out of every word: which sign the pieces cannot supply")
     taker.add_argument("--keys", required=True, help="procedures, comma separated")
     taker.add_argument("--signs", default=WITHOUT, help="the signs taken out one at a time, comma separated")
@@ -627,6 +632,39 @@ def describe_without(text: Text, procedures: list[tuple[str, Grown]], signs: lis
                 f"  {sign:7s}   {got:7d}   {got / len(words):.3f}   {got - base:+5d}   {with_it:19d}   {with_it_got:5d} ({with_it_got / max(1, with_it):.2f})"
             )
         out.append("")
+    return "\n".join(out)
+
+
+def describe_against(files: list[Path]) -> str:
+    """
+    The procedures that write the anchor, counted by the words in rows and the letters with a piece of their own
+    (`apart`, counted alike in every run), for the wheel as it is and for every draw of the marks beside it. A cell
+    where the wheel has more than every draw is where the special signs as marks give what marks anywhere do not.
+    """
+    runs: dict[int, dict[str, dict]] = {}
+    tried: dict[int, int] = {}
+    for path in files:
+        record = json.loads(path.read_bytes())
+        draw = record.get("marks_draw", 0)
+        runs.setdefault(draw, {}).update(record["procedures"])
+        tried[draw] = tried.get(draw, 0) + record["tried"]
+    draws = sorted(runs)
+    out = ["marks: " + ", ".join("the wheel as it is" if draw == 0 else f"draw {draw}" for draw in draws)]
+    out.append("procedures tried:        " + "".join(f"{tried[draw]:10d}" for draw in draws))
+    out.append("write the anchor:        " + "".join(f"{len(runs[draw]):10d}" for draw in draws))
+    shares = {
+        draw: (np.array([got["in_rows"] / got["open"] for got in runs[draw].values()]), np.array([got["apart"] for got in runs[draw].values()]))
+        for draw in draws
+    }
+    out.append("\nwords in rows at least, letters with a piece of their own at least:")
+    for words in ROWS_STEPS:
+        for apart in APART_STEPS:
+            counts = [int(((shares[draw][0] >= words) & (shares[draw][1] >= apart)).sum()) for draw in draws]
+            out.append(f"  words {words:.1f} apart {apart:.1f}  " + "".join(f"{count:10d}" for count in counts))
+    out.append("\nthe most of both at once: " + "".join(f"{np.minimum(*shares[draw]).max():10.3f}" for draw in draws))
+    out.append("the most apart:           " + "".join(f"{shares[draw][1].max():10.3f}" for draw in draws))
+    for words in (0.3, 0.5):
+        out.append(f"most apart, words >= {words}: " + "".join(f"{shares[draw][1][shares[draw][0] >= words].max(initial=0):10.3f}" for draw in draws))
     return "\n".join(out)
 
 

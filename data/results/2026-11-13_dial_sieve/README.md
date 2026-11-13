@@ -10,7 +10,7 @@ nula = "Žádná: je to výčet toho, co tvar napíše. Počet přes stránky be
 kontrola = "tests/analysis/test_dial_sweep.py, tests/box/wheel/test_dialing.py (tabulka proti kolu otočenému rukou; `qok` z `qokar` se zobáčkem r3 na `d` q4; `eeody` se značkou 171' r4 na `o`, `eody` na sousedním `172`), tests/analysis/test_dial_sieve.py."
 skript = "scripts/analysis/kolo/dial_sweep.py (run, jobs, summary, read); scripts/analysis/kolo/dial_sieve.py (line, read, list, run, jobs, summary); scripts/box/wheel/dialing.py"
 commit = "viz git log"
-verdikt = "ne pro tvar „dva disky, jeden nůž a jeden druh kusu na disk“: z 4 198 400 postupů nemá žádný zároveň aspoň 0,7 slov stránek a aspoň 0,5 rozeznatelných písmen; čitelné abecedy napíšou polovinu slov a nepíšou hlavně slova s `ch`. První várka `dial_sieve.py run` (čtvrtina řady pevná pro disk na celý řádek) nejela, běžel jen její zkušební díl: není to výsledek"
+verdikt = "ne, i s nulou: značky na vylosovaných úhlech dají přes celý tvar totéž co zvláštní znaky jako značky (5 losů), takže čitelné abecedy nejsou nález o značkách; zlom na `ch` na značkách nestojí a platí. Dříve: ne pro tvar „dva disky, jeden nůž a jeden druh kusu na disk“: z 4 198 400 postupů nemá žádný zároveň aspoň 0,7 slov stránek a aspoň 0,5 rozeznatelných písmen; čitelné abecedy napíšou polovinu slov a nepíšou hlavně slova s `ch`. První várka `dial_sieve.py run` (čtvrtina řady pevná pro disk na celý řádek) nejela, běžel jen její zkušební díl: není to výsledek"
 vysledek = "Z 67 174 400 programů tvaru napíše první čtyři slova ř. 5 za sebou 284 se značkou na středu znaku a 28 702 se značkou kdekoli na znaku (17 321 postupů bez ohledu na čtvrtiny; 10 040 programů napíše celý řádek). Program se dvěma kusy (`qok` nožem r3 na r1, druhý kus pevným zobáčkem r1 na r4) napíše `qokeeody qokeody qokeody`, `qokar` ne, a na čtyřech stránkách 206 z 1 082 slov bez lavice (0,19). Programy po jednom znaku napíšou až 0,76 slov, ale čtenář u nich písmeno rozezná na méně než polovině poloh."
 fakta = ["I314", "I315", "I316"]
 soubory = ["dial_sweep_run.txt", "dial_sweep_without_run.txt", "dial_sweep_read_line5_program_run.txt", "dial_sweep_read_readable_run.txt", "dial_sweep_read_most_of_both_run.txt", "dial_sieve_line_f66r54_run.txt", "dial_sieve_line_f66r54_sign_run.txt", "dial_sieve_list_run.txt", "dial_sieve_read_line5_program_run.txt", "dial_sieve_read_one_sign_program_run.txt", "probe_run.txt"]
@@ -112,3 +112,22 @@ Nejvíc obojího naráz 0,724 (před růstem touž přísnější mírou 0,505).
 Po růstu `ch` zlomem není (vyjmutí `ch` +14, `e` +55, `d` +20, `k` +17). Nenapsaných 299 slov vede `cheky`, `otchedy`, `otchdy`, `qokchdy` (po 4), `cheedy`, `sheedy`, `otchy`, `chokchy` (po 3), `oteedy`, `qokeedy`, `qotedy`: `ch` uprostřed slova za jiným začátkem a konce `-edy` / `-eedy`, které kolo jako konec položky nemá (má `-eody`; totéž 11. 11., I310).
 
 **Co růst je a co není.** Rostlý postup je „začátek slova kola + konec slova kola“ s písmeny přiřazenými znakům řady. Že tak jde složit většina slov knihy, je stará zeď (kolo se chová jako vzorek slov knihy, I295); nové je jen to, že při tom zůstává čitelnost. Jestli ta čitelnost stojí na zvláštních znacích jako značkách, řekne nula značek; do té doby další generace růstu nepouštím, každá jen přibližuje volný tvar.
+
+**Nula značek přes celý tvar, výsledek** (pool, 5 losů × 200 dílů, `data/checkpoints/dial_sweep_null{1..5}_*.json`; `dial_sweep.py against checkpoints/dial_sweep_0*.json checkpoints/dial_sweep_null*_*.json > …/dial_sweep_against_run.txt`). Každý los je celý tvar znovu (4 198 400 postupů) se všemi značkami na úhlech vylosovaných rovnoměrně po prstenci; obě strany měřené písmeny s vlastním kusem.
+
+| | kolo, jak je | los 1 | los 2 | los 3 | los 4 | los 5 |
+|---|---|---|---|---|---|---|
+| napíšou začátek ř. 5 | 107 753 | 111 708 | 103 068 | 100 753 | 106 483 | 105 796 |
+| slov ≥ 0,3, rozeznatelných ≥ 0,9 | 681 | 1 088 | 1 298 | 1 102 | 1 755 | 1 001 |
+| slov ≥ 0,5, rozeznatelných ≥ 0,5 | 14 717 | 15 994 | 15 457 | 14 663 | 17 107 | 13 834 |
+| slov ≥ 0,5, rozeznatelných ≥ 0,7 | 2 267 | 2 825 | 4 550 | 1 942 | 4 195 | 2 344 |
+| slov ≥ 0,5, rozeznatelných ≥ 0,9 | 15 | 13 | 52 | 5 | 60 | 7 |
+| slov ≥ 0,7, rozeznatelných ≥ 0,5 | 0 | 0 | 2 | 8 | 11 | 0 |
+| nejvíc obojího naráz | 0,658 | 0,658 | 0,658 | 0,658 | 0,658 | 0,658 |
+| nejvíc rozeznatelných při slovech ≥ 0,5 | 0,941 | 0,912 | 0,971 | 0,941 | 0,941 | 0,912 |
+
+Skutečné kolo neleží v žádném řádku nad losy; ve většině řádků je uvnitř jejich rozsahu nebo pod ním. Zvláštní znaky kola (zobáčky, `x`, 169v, 170, 171, 171', 172) jako značky nastavení a nože tedy v tomhle tvaru nedávají nic, co by nedala značka kdekoli na disku. „Čitelná abeceda píše polovinu knihy“ je vlastnost obsahu prstenců a řady (kolo jako vzorek slov knihy, I295), ne značek. Totéž platí pro růst: stojí na týchž abecedách.
+
+**Co po nule platí.** (1) Tvar „dva otočné disky, značka každého na znaku písmene (kterákoli kopie), jeden nůž a jeden druh kusu na disk“ nepíše stránky a jeho čitelné abecedy nejsou dané značkami: ne, s nulou. (2) Zlom na `ch`: kusy řezané z prstenců 1, 3, 4 na místech daných znaky řady `ch` nedodají, ať značky leží kdekoli (30 z 30 losů); začátky položek prstence 3 ho dodají na začátku slova, uprostřed slova ne. (3) Konce `-edy` / `-eedy` kolo jako konec položky nemá. (4) Poloha z předchozího slova v tomhle tvaru nic neomezuje.
+
+**Meze nuly.** Pět losů; losují se jen úhly značek, obsah prstenců a řada zůstávají; měřeno písmeny s vlastním kusem (`apart`), protože první várka skutečného kola vznikla před přísnějším číslem `sure`.

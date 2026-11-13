@@ -1,0 +1,30 @@
+marks: the wheel as it is, draw 1, draw 2, draw 3, draw 4, draw 5
+procedures tried:           4198400   4198400   4198400   4198400   4198400   4198400
+write the anchor:            107753    111708    103068    100753    106483    105796
+
+words in rows at least, letters with a piece of their own at least:
+  words 0.3 apart 0.3       92367     96733     91588     88496     92404     92333
+  words 0.3 apart 0.5       82005     86481     82865     79918     82811     81020
+  words 0.3 apart 0.7       53548     58006     60356     55267     60002     55652
+  words 0.3 apart 0.9         681      1088      1298      1102      1755      1001
+  words 0.5 apart 0.3       23944     25440     23572     22451     26172     24195
+  words 0.5 apart 0.5       14717     15994     15457     14663     17107     13834
+  words 0.5 apart 0.7        2267      2825      4550      1942      4195      2344
+  words 0.5 apart 0.9          15        13        52         5        60         7
+  words 0.7 apart 0.3        1367      1676      1260      1061      1842      1689
+  words 0.7 apart 0.5           0         0         2         8        11         0
+  words 0.7 apart 0.7           0         0         0         0         0         0
+  words 0.7 apart 0.9           0         0         0         0         0         0
+  words 0.8 apart 0.3        1359      1667      1253      1044      1821      1660
+  words 0.8 apart 0.5           0         0         2         8        11         0
+  words 0.8 apart 0.7           0         0         0         0         0         0
+  words 0.8 apart 0.9           0         0         0         0         0         0
+  words 0.9 apart 0.3         465       801       742       463       654       525
+  words 0.9 apart 0.5           0         0         2         0         2         0
+  words 0.9 apart 0.7           0         0         0         0         0         0
+  words 0.9 apart 0.9           0         0         0         0         0         0
+
+the most of both at once:      0.658     0.658     0.658     0.658     0.658     0.658
+the most apart:                0.971     1.000     1.000     1.000     1.000     0.971
+most apart, words >= 0.3:      0.971     1.000     1.000     1.000     1.000     0.971
+most apart, words >= 0.5:      0.941     0.912     0.971     0.941     0.941     0.912
