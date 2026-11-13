@@ -55,6 +55,9 @@ def test_job_name_families():
     assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "pageline", "--lang", "ofr", "--sample", "6"]) == "teorie_o2_v13_pageline_s6_ofr"
     assert queue.job_name(["hruba:", "--shard", "3", "--shards", "8", "--lang", "italianmed"]) == "hruba_3of8_italianmed"
     assert queue.job_name(["thread_envelope:", "run", "--part", "7", "--parts", "40", "--job", "thread_envelope_0007"]) == "thread_envelope_0007"
+    assert queue.job_name(["dial_sieve:", "run", "--anchor", "f66r.54", "--part", "3", "--parts", "600", "--job", "dial_sieve_0003"]) == "dial_sieve_0003"
+    assert queue.SCRIPTS["dial_sieve:"] == "analysis/kolo/dial_sieve.py"
+    assert (queue.CODE_DIR / queue.SCRIPTS["dial_sieve:"]).is_file()
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
     assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
     assert "verdict:" not in queue.SCRIPTS
