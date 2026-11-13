@@ -1,0 +1,141 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+
+f66r.50    pdaiin -oteedy -opchedy -chap -chefchy shddy -ypches -cholpchd okedals
+f66r.51    sair -shekey -qokeedar okal okedy -qokeedy qokal okedy -qokshd
+f66r.52    -ykshedy -chady [cthdy] -qokees -cheeo -okchody -chekeey -chedy [chckhy]
+f66r.53    shdy -qotedy -chdy -chedy -qotedal [chcpheor] -ykady dar qotey kolar
+f66r.54    qokeeody qokeody qokeody qokar -sheky qokeeody okedy kodary
+f66r.55    ykeeody -choekeey okeody -chekeody -qokeey dyky [chctho] -rotaiin
+f66r.56    dsheol okaiin sheodaiin
+f66r.57    [tocpheey] dol kaody qokeody -qokshy qopaiin dair -yko das okyd
+f66r.58    dsholdaiir dalky shky qoky -shekair -choty dar okeey shdy -ykol
+f66r.59    -qocheky [shcthy] dalal shedy -chetar sheod -shokaiir [chckhey] dard
+f66r.60    shor sheodal sholdy -qokchedy qopchy qoty -chedaiir -chees kardy
+f66r.61    qokchey -qokaiir -cheky daly daiin dalshedy -chedy -lkarol okedy
+f66r.62    ol -cheeky daiir -chky -axor -akar sh y daiin
+f66r.63    -pchof -sholfosdaiin -qotar otalor -fchedys -chedy dar -odair -ofaram
+f66r.64    -dalcheeeky sheol dairody -chekchy shed -ykesho -l -lor sheor -cheal
+f66r.65    dorshedy okar shedy -kcheody -chxar daly -fchdar -cheor aly ry
+f66r.66    shor [shckheody] dal shedy qokor al shes
+f66r.67    -psheody [cfhol] -shofol okeody qokaldy ytarody shedy shedy dair
+f66r.68    sair ol daiin daiin dal dol -cheody dairaly dairal dolarshydor
+f66r.69    -tosheo qokaldy oky ol -kcheeky qoky dary okees oly
+f66r.70    -todeeey keody -chdy keody shedy -shekeefy -chdy sheol shol -kedy daly
+f66r.71    raiir -cheol kal sheody [chcthedy] dal shol qokeody -chody -kechody
+f66r.72    -sshedy -oteedy ykeeody [sheocthy] ol -ld -lshedy -chokeey -chekey -chey
+f66r.73    -ysheeod -qoteeod -qotol qoky [chckhedy] shey -dcheol -cheky -cheo dor
+f66r.74    ydaiin shedy -otchedy -oteochey -tolchedy -lsheody qoky daiin -otam
+f66r.75    -tcheo sheor oteody -lpchees ol ar alkey otey -ltsholy [shecthy] rol
+f66r.76    daiin sheol [qocthedy] -qokedy -lchey qokaly [shcthy] qotal -otchdy
+f66r.77    qokey ar olkeol qokal -cheoky -ykchdy -chody sheody qoky -ldy
+f66r.78    dor aiin sheeol -lshedy -lchedy -cheedy -shekol dalol -lodaiin
+f66r.79    sheol oteey -ldaiin -okalchedy -pchedy kody -qotchedy [cphedy]
+f66r.80    daiin shey -qoteoly raiin -sheedy [shcthy] -lkeol qokol dkar
+f66r.81    -lchey -lkeedy -chety -shekaly [shckhar]
+f58r.1     kor -cholfy -shofchy -otoralchy -chofchol sholy otaly dal -m
+f58r.2     dshodal or [ckhy] -olchear -char -tal ytal ytar -olchokal
+f58r.3     -ykechod -dalaldam -ytam -choty -otchy otaly -shoty s
+f58r.4     dshor sholar aiin -shalom shaly -dalchy -oteom dal -sholalaim
+f58r.5     qor -dchairam otar otar -char ar al -char ar ary ytalar -cham
+f58r.6     -torchey otaiin -chary oteory otal -dalchor -ykeey -choltam
+f58r.7     saiin -cholkeey dal -shom -sholteol ytalody otey -cheoly o -tchy
+f58r.8     -toleeshal -oleeam dalor -chy -oteodchy -yteochy oteykaldy -alam
+f58r.9     sholaiin -cheey yteodaiin qoar aiin arary sheey daiin -e -alam
+f58r.10    -tal ar -am shar -chepchey otar aldy -otalcheam qokaiin ote sy
+f58r.11    [qocphody] -qokalam -chairal -qoetaiin otalal dalor orar
+f58r.12    shoar ar -choldal -otalchal dal -choldy okalys -airaldy shar
+f58r.13    ytar -sheear -cheoldy -ykeol -cheal -cheody -chal -chaiin ol oly
+f58r.14    -sharam -okair -chekaiin -ytchaly -dalchal -ykal okalal oly -chal
+f58r.15    daiir shal -qopaim -cholaly dy shedy
+f58r.16    -typchey ar -air -ytashy qotyshey pchdy dshaly pydaly -choky opy
+f58r.17    y sholshy -qotoly daiin -ykal -dalchdy qoky dal -ytchody s olaraly
+f58r.18    darar shol -cholraly -cholaiin odaiin -chaly dalar aiin okal otal
+f58r.19    -todal qotey -chaly dal qokaldy otary okalal shees -chal -ochaly
+f58r.20    [ysheockhy] -olchey -oleesey alaiin -olkeal daldy otalar ar -arodaom
+f58r.21    -tcheos -ycheor -sheain okey -qotaily daiin -chy -cholkor olkeol oty
+f58r.22    -dcholy ytar -chol dal -qoaiir -chalolky osal -chotam -chal -olseem
+f58r.23    shol -aleedy -chotar okeal sheody -qokalchar otal -choky sar
+f58r.24    -takain -oteeos okeal ar otalor -cheoekar -cheky -otakar
+f58r.25    oar -cheekey -oteeoaly otar alkar or aldar
+f58r.26    -kshar shoky -opcheear ofadain -opsheolaiin opydaiin podaiir
+f58r.27    -yteor oty -chaltar ar -sheeetchy -tal al -chear -chear -chor -aram
+f58r.28    -yshealkair odalaly dalal -chy s -ais shokar olaldy okalody
+f58r.29    odalar -cheor sar alol daly -cheom -chor ar -aldam -chal -cheal r omy
+f58r.30    ytor ar -alom qokalor -chdy dair -chody -cheol -okolchy otaldy
+f58r.31    -odshchol -taiin okal or -chol ol -ekar -otarchol -chol -kam qokal
+f58r.32    -oqotaly qokaiin -chtaldy qoky dar al -chol -taly qokaldy
+f58r.33    [schocthey] dalols qokalos -cheor -oekeody qokaly qokar dy
+f58r.34    yssheol -chokey dalol shokalol qokaly kaldy -ytaipom
+f58r.35    -dtos sheol qokor sharal [ckhol] shol ar aiin [sheoctham]
+f58r.36    -skaiin shokal [chockhy] qoky [chcthy] -ykeeshy -shoekar
+f58r.37    -opolkeor [olchocfhy] [cphol] -chykaldy -cholols -chkaiin -olfcham
+f58r.38    s -ysheos okaly -cheos otey -ykar -ls aiin okaiin ytolkal
+f58r.39    -dtshol -dytal okar olol sheol [qockhy] qokaly salol -dalam
+f58r.40    -yroleeey ar -airaly pchody -tshaly alols -ykaly kar -aram
+f58r.41    d -chol -chokal s aiin dal okals -alchey
+f49v.2     -kshor shol [cphokchol] [chcfhey]
+f49v.4     -qokchy -qokchod sho [ckhy]
+f49v.6     -chotchy [chcthy] [cthy] koddy
+f49v.8     okeodsho -chotshol -dam
+f49v.10    shol shodaiin -qotchar
+f49v.12    -qotchy -chokchy -choky
+f49v.14    -chotchy -chodaiin dan
+f49v.16    -qoteees -cheo daiin dol
+f49v.18    ochor sheeod -ksheodl
+f49v.20    -qsakshodaiin [shckhy] dar
+f49v.22    -dchol [cthol] daiin -choky
+f49v.24    -ochokeey [ckhey] daiin dain -chokam
+f49v.26    qokeol -chokeeody otol -kchos -chol daiin
+f49v.28    -fchochor shol -tchol -opcheodal -dchsy -chotchy
+f49v.30    -dchodchol -chokchodaiin -chokchy -tchol -okchokol
+f49v.32    -tchotchey -chokeeodol -rcheey -otchodar -dchodchom
+f49v.34    -shocho oaiin sheo -choty
+f49v.36    -qotcho -cheol -chols [chochcthey] -dcheol -chotchody
+f49v.38    -chokeo sho -cheor -cheokchet -chor daiin dy daiin qokm
+f49v.40    oaiin -chy daiin -chol -chaiin -kshardy -chokchy
+f49v.42    -qokeaiin -cheochor -choteey -kcheol dain -cho -dairin
+f49v.44    -chokaiin -cho dls -chariin daiin -chain dy -chetcho dy
+f49v.46    oaiin -cheky r -cho -rchseesy kchor sol [chctho] s
+f49v.48    -qotcheol -chey -chor -chokaly -chordal -chaiind
+f49v.50    -chol -chor -ches -chkalchy -chokeeoky -chokoran
+f49v.52    -ykchokeo r -cheey daiin
+f85r1.1    pdsheody shdol shey -otchdy -dshedy -soeeedy -dchefoey sair shedy sodair shey
+f85r1.2    -yoiin -cheey [qocthdy] otedy dol ar aiin -okshd -okchedy otedy [chckhdy] -otam
+f85r1.3    -tarar otedy -opcheey -ykdair -chy -qotedy -qokchdy otedy -cheol saiin -otedam
+f85r1.4    -odeedaiin -qokechy daiin -chekchy olshedy -qokeedy -doltshdy otar -otchdy ols
+f85r1.5    -tchedy -kchedy qodaiin -olkeedy oraiin olshedy -okchy -kedy -tedy -tdam
+f85r1.6    roraiin shey pchey -qokeey -chor ol shedy
+f85r1.7    -pchedy oraiin -shefchdy qopar -sheedy -qokedy -qotchedy -kchdar -ypchdyldo
+f85r1.8    daiin [chckhdy] -qotchdy -opchsd -qokchdy -otchy qodal daiin dal shdar -oram
+f85r1.9    -tsheed -lchey -qokeshy dair shedar sheol qo ar -chofchdy -qotdety ofar
+f85r1.10   dair -chotaiin -cheod -cheolkeedy
+f85r1.11   pdar ol -shdair -qopcheedy dal -chdal -chor shefshoro raiin dolor aiin -opakam
+f85r1.12   -tdain okeody -lchdy -lkor -oeeseary dar shedaiin oto daiin dlar -aim
+f85r1.13   -rsheodar [qocthy] kar okaiin -ykeeeody qotal ol s aiin ol daldy shody
+f85r1.14   darar -sheedy keody oteody s ar aiin -cheedy otaiin dar al -odaiiin
+f85r1.15   qokeeodain -chey okaiin okal al dl sheokey -cheokaiin ol -keeo dal olky
+f85r1.16   -shoiin qokar okar y -cheey
+f85r1.17   polky shey olkedaiin shor [cphedy] dair [shcphey] opchey -shtor -aiinsham
+f85r1.18   -olkeey otchey -qokedy qodaiin [chcthchy] [checphey] -otshey -qokshey -schdy -dam
+f85r1.19   -okchy -okchdy -otchedy -dam -lam
+f85r1.20   -pcheo y -kshedy [qocphdy] qofol shdaldy dairar -cheeteey -otchedy -qokchdy dy
+f85r1.21   daiin -cheody oraiin ol okaiin [cheocthey] olor otedy -qotaiin -chor -chedy
+f85r1.22   -ydair -tar -chedy oraiin -ychedy okedy
+f85r1.23   pchdaiin shodaiin -shofshedy yteody -ypar -ches aiin -chol dy qopar -shetam
+f85r1.24   -tedair -ykeedy dain -cheedy qokar -chedy okar -sheekeey -qokedy -olchedy
+f85r1.25   -schedaiir oteody [chcthdy] qokaiin -ykchedy
+f85r1.26   -pchdair or -shshdar -qopchedy -opchdy -qofchdy dar s ain [chcphdy] dar or daiin
+f85r1.27   -ychedy -shetshdy -qotar okedy qokal saiin ol karar -odeeem
+f85r1.28   -kchedar yteol -okchdy -qekedy otor odor ar -chedy -otechdy dal [cphedy]
+f85r1.29   -oees aiin ol keeody or s -cheey -qokchdy -qotol okar otar -otchy -okam
+f85r1.30   -dorchdy oraiin -okeder [chcthy] okedy -chdy -chdy otal -otchdy -otalom
+f85r1.31   podaiin shdar -ypchdar dar -ypchdy qopol dar -keshar -dchdal -cholairy
+f85r1.32   ytor -chol shdytody -qotchdy -otchol -chees or -eeodaiin or aral -olkam
+f85r1.33   -raraiiin shey osaiin otar ytar otedy or aiin otar olar -olkeedy
+f85r1.34   -ysheedy -ksheey qokor or -chod -lkchedy -qotody qokar shty otarar
+f85r1.35   s ar -chedar olpchdy otol -otchedy
+
+not written, 536 words of 414 kinds: chol 10, chedy 8, chor 8, chdy 6, chy 5, cheey 5, chal 5, cheky 4, cheor 4, cheol 4, otchedy 4, qokedy 4, otchdy 4, choky 4, qokchdy 4, choty 3, cheal 3, cheody 3, chody 3, chey 3, lchey 3, cheedy 3, sheedy 3, char 3, tal 3, otchy 3, chotchy 3, dam 3, chokchy 3, cho 3, oteedy 2, qokeedy 2, qotedy 2, qokeey 2, chees 2, qotar 2, chekchy 2, kedy 2, lshedy 2, qotol 2, dcheol 2, cheo 2, otam 2, pchedy 2, qotchedy 2, alam 2, chaiin 2, ykal 2, chaly 2, chear 2, aram 2, tchol 2, ches 2, olkeedy 2, okchy 2, qotchdy 2, okchdy 2, ychedy 2, opchedy 1, chap 1, chefchy 1, ypches 1, cholpchd 1, shekey 1, qokeedar 1, qokshd 1, ykshedy 1, chady 1, qokees 1, cheeo 1, okchody 1, chekeey 1, qotedal 1, ykady 1, sheky 1, choekeey 1, chekeody 1, rotaiin 1, qokshy 1, yko 1

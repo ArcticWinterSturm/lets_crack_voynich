@@ -10,10 +10,10 @@ nula = "Žádná: je to výčet toho, co tvar napíše. Počet přes stránky be
 kontrola = "tests/box/wheel/test_dialing.py (tabulka proti kolu otočenému rukou; `qok` z `qokar` se zobáčkem r3 na `d` q4; `eeody` se značkou 171' r4 na `o`, `eody` na sousedním `172`), tests/analysis/test_dial_sieve.py."
 skript = "scripts/analysis/kolo/dial_sieve.py (line, read, list, run, jobs, summary); scripts/box/wheel/dialing.py"
 commit = "viz git log"
-verdikt = "ukázka zápisu ř. 5 ano; jako pravidlo o řádek níž ne (jeden nůž na disk); várka přes všechny postupy běží v poolu"
+verdikt = "ne pro tvar „dva disky, jeden nůž a jeden druh kusu na disk“: z 4 198 400 postupů nemá žádný zároveň aspoň 0,7 slov stránek a aspoň 0,5 rozeznatelných písmen; čitelné abecedy napíšou polovinu slov a nepíšou hlavně slova s `ch`"
 vysledek = "Z 67 174 400 programů tvaru napíše první čtyři slova ř. 5 za sebou 284 se značkou na středu znaku a 28 702 se značkou kdekoli na znaku (17 321 postupů bez ohledu na čtvrtiny; 10 040 programů napíše celý řádek). Program se dvěma kusy (`qok` nožem r3 na r1, druhý kus pevným zobáčkem r1 na r4) napíše `qokeeody qokeody qokeody`, `qokar` ne, a na čtyřech stránkách 206 z 1 082 slov bez lavice (0,19). Programy po jednom znaku napíšou až 0,76 slov, ale čtenář u nich písmeno rozezná na méně než polovině poloh."
 fakta = []
-soubory = ["dial_sieve_line_f66r54_run.txt", "dial_sieve_line_f66r54_sign_run.txt", "dial_sieve_list_run.txt", "dial_sieve_read_line5_program_run.txt", "dial_sieve_read_one_sign_program_run.txt", "probe_run.txt"]
+soubory = ["dial_sweep_run.txt", "dial_sweep_read_readable_run.txt", "dial_sweep_read_most_of_both_run.txt", "dial_sieve_line_f66r54_run.txt", "dial_sieve_line_f66r54_sign_run.txt", "dial_sieve_list_run.txt", "dial_sieve_read_line5_program_run.txt", "dial_sieve_read_one_sign_program_run.txt", "probe_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 13. 11. 2026)"
 ```
@@ -36,5 +36,37 @@ Na f66r napíše `qokeeody qokeody qokeody` (ř. 5), `okal`, `qokal`, `okeody`, 
 **Hledání přes celý tvar.** Se značkou na středu (`dial_sieve_line_f66r54_run.txt`, 13,5 min): 284 programů; třicet nejlepších píše jeden znak na písmeno a napíše v řadě nejvýš 447 z 1 082 slov (0,41). Se značkou kdekoli na znaku (`dial_sieve_line_f66r54_sign_run.txt`, 31 min): 28 702 programů, z nich po řádku dál 4 slova 12 827, 6 slov 4 806, 7 slov 1 029, celý řádek 10 040. Nejlepší program po jednom znaku (`dial_sieve_read_one_sign_program_run.txt`, klíč `91.4.9.65`) napíše s tolerancí 0,76 slov stránek, ale písmeno čtenář rozezná jen na 0,45 poloh; nepíše `ch`, `aiin`, `p`.
 
 **Várka pro pool.** `scripts/dial_sieve_anchor.json`: 17 321 postupů (značky, pořadí disků, části; čtvrtiny volné), jejichž některý program napíše první čtyři slova ř. 5. `dial_sieve.py run` spočítá každý přes čtyři stránky: po řádku nejlepší čtvrtiny, slova v řadě, začátky řádků, a kapacitu (se značkami na středech: na kolika polohách písmeno něco napíše a na kolika ho čtenář rozezná). Ověřovací běh `probe_run.txt`: 6 postupů 185 s, 114 MB. Job soubor `data/dial_sieve_jobs.txt`, 600 dílů.
+
+**Celý tvar, písmeno na kterékoli kopii znaku** (`dial_sweep.py`, pool, 200 dílů, ~11 jádro-hodin; `dial_sweep_run.txt`). První várka (`dial_sieve.py run`, čtvrtina řady pevná pro disk na celý řádek) byla volba agentky proti kanonu (bod 5, RemoteFox 20. 10.: „jedno písmeno má 4 položky na kruhu 2“) a nejela; běžel jen její zkušební díl. Ve druhé smí písař u každého písmene postavit značku na kteroukoli ze čtyř kopií znaku; polohy jsou matice 68 × 68 míst. Z 4 198 400 postupů napíše první čtyři slova ř. 5 za sebou 107 753; ty mají skóre přes čtyři stránky (1 082 slov bez lavice) a kapacitu se značkami na středech znaků.
+
+| slov stránek aspoň \ rozeznatelných písmen aspoň | 0 | 0,3 | 0,5 | 0,7 | 0,9 |
+|---|---|---|---|---|---|
+| 0,3 | 99 451 | 92 367 | 82 005 | 53 548 | 681 |
+| 0,5 | 31 028 | 23 944 | 14 717 | 2 267 | 15 |
+| 0,7 | 7 120 | 1 367 | 0 | 0 | 0 |
+| 0,8 | 7 072 | 1 359 | 0 | 0 | 0 |
+| 0,9 | 4 256 | 465 | 0 | 0 | 0 |
+
+Nejvíc slov 0,998, nejvíc rozeznatelných písmen 0,971, nejvíc obojího naráz (menší z obou podílů) 0,658. Co napíše přes 0,7 slov, čtenář rozezná pod 0,5; je to jeden znak na písmeno. Postupy s nejvíc obojím (`17.4.252.1`: 0,658 slov, rozezná se 0,71) berou po písmenu prstence 4 jeden znak prstence 1 pod značkou prstence 4 a po písmenu prstence 3 začátek položky prstence 3 pod pevnou značkou řady.
+
+**Čitelná abeceda, která napíše polovinu knihy** (`dial_sweep_read_readable_run.txt`, klíč `15.4.183.66`; patnáct postupů má slov ≥ 0,5 a rozeznatelných písmen ≥ 0,9). Slovo začíná prstencem 4: po jeho písmenu se opíše začátek položky prstence 1 před značkou `x` r4:33 včetně znaku pod ní (30 kusů: `a d da daii dar dda def dka dshd dyda ka karo o of oke okee op ote p pchch q qoka r rk s sal sh she shk soef`), po písmenu prstence 3 konec položky prstence 3 za pevnou značkou `172` řady (28 kusů: `aiin ar chey chor d dar edaiin edar eeod eodal es ety f iin in keeol l n o ol or r ro ros s tal tey y`). Každé ze 17 písmen jde napsat (1,00), čtenář jich rozezná 0,94, slov napíše 546 z 1 082 (0,505): `pdaiin`, `okal okedy qokal okedy`, `qokeeody qokeody qokeody qokar`, `dsheol okaiin sheodaiin`, `dol kaody qokeody qopaiin dair das okyd`, `dsholdaiir dalky shky qoky`. Nenapíše 536 slov a nahoře jsou samá slova s `ch`: `chol` 10, `chedy` 8, `chor` 8, `chdy` 6, `chy` 5, `cheey` 5, `chal` 5, `cheky`, `cheor`, `cheol`, `otchedy`, `otchdy`, `choky`, `qokchdy` po 4.
+
+**Zlom je `ch`** (zkouška s kontrolou: týž postup, ze slov vyjmutý jeden znak; zisk proti 546):
+
+| vyjmutý znak | čitelná abeceda `15.4.183.66` | program z ř. 5 `5.3.19.86` (základ 356) |
+|---|---|---|
+| `ch` | +165 (0,657) | +103 (0,424) |
+| `e` | +50 | +37 |
+| `q` | +22 | +26 |
+| `t` | +19 | +5 |
+| `k` | +2 | −15 |
+| `sh` | −32 | −7 |
+| `d`, `y`, `l`, `r`, `s` | −8 až −27 | −59 až +23 |
+| `a` | −73 | −109 |
+| `o` | −158 | −63 |
+
+U obou čitelných abeced je `ch` jediný znak, jehož vyjmutí výrazně pomůže; `sh` ne. U postupu po jednom znaku (`17.4.252.1`) pomůže jinak `e` (+156) a `r` (+92), `ch` +15. Sedí to s I306, I308 a I312 z 11. 11. (slova, která nenapíše žádné rozvržení, mají hlavně `ch` uvnitř; kolo má `ch` na 6 místech, text 382×).
+
+**Pořadí slov nehraje roli.** U žádného ze 107 753 postupů není slovo, které by šlo napsat jen z nové polohy: slovo o dvou a více kusech si oba disky nastaví znovu, takže poloha z předchozího slova nic neomezuje. Vazba „druhý disk zůstal, kde ho nechalo písmeno předtím“ působí jen uvnitř slova. Nula rozdaných řádků (`summary --deals 20`) proto dává u všech vypsaných postupů přesně počet textu a nic neměří; nula, která by tu něco řekla, je rozdané kolo, a ta spočítaná není.
 
 **Meze.** Slov s lavicí je na čtyřech stránkách 53 z 1 135. Slovo začíná vždy týmž diskem a každý disk má jeden nůž: to jsou volby agentky, ne jeho slova. Značka kdekoli na znaku nechává v buňce tabulky víc kusů, takže čtení tam není jednoznačné; je to širší strana nutné podmínky. Kotva je jeden řádek; postup, který ř. 5 nenapíše, ve várce není.
