@@ -83,6 +83,30 @@ def test_the_chained_triples_are_those_whose_first_piece_hangs_on_both_discs():
     assert hang
 
 
+def test_a_word_has_a_reading_just_when_it_is_written(line_5):
+    procedure = sweep.grown_of("5.3.19.86")
+    pieces = sweep.pieces_of(procedure, ds.MIDDLE)
+    text = ds.Text.of(["f66r"], benches=True)
+
+    some = [spellings for spellings in text.types if spellings and not ds.benched(spellings)][:60]
+    for spellings in some:
+        found = sweep.readings(spellings, (procedure.first,), pieces)
+        assert bool(found) == bool(sweep.ends(spellings, procedure.first, pieces, sweep.ANYWHERE).any())
+        assert all(letter.split(":")[0] in ("3", "4") and 0 <= int(letter.split(":")[1]) < sweep.SIGNS for run in found for letter in run)
+        assert all(run[0].startswith("3:") for run in found)
+    assert any(sweep.readings(spellings, (procedure.first,), pieces) for spellings in some)
+
+
+def test_the_forbidden_neighbours_are_the_words_scored_alone():
+    procedure = sweep.grown_of("12.4.264.27")
+    text = ds.Text.of(ds.PAGES.split(","), benches=True)
+
+    found = sweep.forbidden(procedure, text)
+
+    assert len(found) == sweep.scored(procedure, text).alone > 0
+    assert sweep.neighbours(text, "y", "q") > 0
+
+
 def test_a_grown_procedure_copies_what_each_of_its_parts_copies():
     seed = sweep.grown_of("15.4.183.66")
     more = sweep.grown_of("15.4.183+40.66")

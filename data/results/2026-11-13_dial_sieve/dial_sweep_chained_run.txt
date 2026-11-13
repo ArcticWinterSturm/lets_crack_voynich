@@ -101,3 +101,11 @@ the 12 procedures with the text most above its deals:
   dials v r3:30 and v r4:1; a word begins with ring 4
     after a letter of ring 3: before v r2:4 on ring 3, without the sign under it
     after a letter of ring 4: after x r4:33 on ring 3, without the sign under it
+
+over the 40 procedures with the text most under its deals, the neighbours the standing forbids (299, of them the same word twice 0):
+  dalal | shedy ×35, dal | shedy ×35, olol | sheol ×21, shdol | shey ×21, ol | shedy ×21, dl | sheokey ×21, sheodal | sholdy ×20, al | shes ×20, dal | shol ×20, dal | shdar ×20, okeal | sheody ×15, kal | sheody ×14, otaly | shoty ×6, dalky | shky ×5, okeey | shdy ×5, airaldy | shar ×5, daldy | shody ×5, okal | okedy ×3, dytal | okar ×2, chdy | keody ×1
+their kinds, and such neighbours in the text beside its deals:
+  -l | sh-: 264 of the forbidden; in the text 22; dealt mean 15.8, 9 to 24; deals with as many or more 2 of 40
+  -y | sh-: 26 of the forbidden; in the text 26; dealt mean 42.7, 27 to 53; deals with as many or more 40 of 40
+  -l | o-: 5 of the forbidden; in the text 33; dealt mean 31.4, 18 to 46; deals with as many or more 13 of 40
+  -y | d-: 2 of the forbidden; in the text 49; dealt mean 45.6, 35 to 54; deals with as many or more 13 of 40

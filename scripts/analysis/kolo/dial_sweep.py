@@ -55,6 +55,7 @@ import argparse
 import resource
 import functools
 import itertools
+import collections
 import dataclasses
 from pathlib import Path
 
@@ -77,6 +78,8 @@ SEEDS = "dial_sweep_seeds.json"
 WITHOUT = "ch,sh,e,o,d,k,y,l,a,t,q,r,s,i,n"
 CHAIN_WORDS = 0.2
 CHAIN_DEALS = 5
+READINGS_CAP = 5000
+KINDS_SHOWN = 4
 FORMAT = "dial_sweep/1"
 PLACES = dialing.PLACES
 SIGNS = dialing.QUARTER
@@ -126,7 +129,9 @@ def main() -> None:
         print(describe_runs(text, [Path(name) for name in args.files], args.show, rngs))
     if args.command == "chained":
         rngs = [streams.rng(SEED, "dial_sweep", "chain", "more", draw) for draw in range(args.deals)]
-        print(describe_chained(text, [Path(name) for name in args.files], args.show, rngs))
+        print(describe_chained(text, [Path(name) for name in args.files], args.show, rngs, args.forbidden))
+    if args.command == "readings":
+        print(describe_readings(text, [(key, grown_of(key)) for key in args.keys.split(",")], args.on, args.either))
     if args.command == "without":
         print(describe_without(text, [(key, grown_of(key)) for key in args.keys.split(",")], args.signs.split(",")))
     if args.command == "read":
@@ -174,6 +179,13 @@ def parse_args() -> argparse.Namespace:
     chain.add_argument("files", nargs="+")
     chain.add_argument("--show", type=int, default=SHOWN)
     chain.add_argument("--deals", type=int, default=0, help="per procedure shown, so many more deals than the jobs counted")
+    chain.add_argument(
+        "--forbidden", type=int, default=0, help="over so many procedures with the text most under its deals: the neighbours the standing forbids"
+    )
+    teller = commands.add_parser("readings", help="in how many ways a reader with the wheel reads a word a procedure writes")
+    teller.add_argument("--keys", required=True, help="procedures, comma separated")
+    teller.add_argument("--on", default=ds.MIDDLE, choices=(ds.SIGN, ds.MIDDLE), help="where a dial lies on the sign of its letter")
+    teller.add_argument("--either", action="store_true", help="a word may begin with either disc, not only with the procedure's first")
     judge = commands.add_parser("against", help="the wheel as it is against the nulls of the marks: procedures per words in rows and letters told apart")
     judge.add_argument("files", nargs="+", help="checkpoints of `run`, with and without --marks-draw")
     taker = commands.add_parser("without", help="what procedures write when one sign is taken out of every word: which sign the pieces cannot supply")
@@ -182,7 +194,7 @@ def parse_args() -> argparse.Namespace:
     reader = commands.add_parser("read", help="what one procedure writes, line by line, and the words it does not")
     reader.add_argument("--key", required=True, help="the procedure as `summary` prints it: dials.first.part of 3.part of 4")
     reader.add_argument("--only", default="", help="only the lines whose name begins so, as f66r")
-    for command in (runner, grower, jobs, summary, chain, reader, taker):
+    for command in (runner, grower, jobs, summary, chain, teller, reader, taker):
         command.add_argument("--pages", default=ds.PAGES)
     return parser.parse_args()
 
@@ -657,7 +669,7 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
     return "\n".join(out)
 
 
-def describe_chained(text: Text, files: list[Path], show: int, rngs: list[random.Random]) -> str:
+def describe_chained(text: Text, files: list[Path], show: int, rngs: list[random.Random], worst: int = 0) -> str:
     """
     Over the jobs of `run --chained`: does the text hold in rows better than its own words dealt anew over the lines.
     Of the deals a job counted, a text that is one more deal stands above all of them at one procedure in
@@ -725,7 +737,136 @@ def describe_chained(text: Text, files: list[Path], show: int, rngs: list[random
                 f"    again: mean {sum(again) / len(again):.1f}, {min(again)} to {max(again)}; deals with as many words in rows as the text or more: {sum(1 for one in again if one >= rows[at])} of {len(again)}"
             )
         out.append(f"  {procedure.describe()}")
+    if worst:
+        out.append("")
+        out.append(describe_forbidden(text, [keys[at] for at in np.argsort(over, kind="stable")[:worst]], mixed))
     return "\n".join(out)
+
+
+def describe_forbidden(text: Text, keys: list[str], mixed: list[Text]) -> str:
+    """
+    Over the procedures with the text most under its deals: the neighbours the standing forbids (the second word is
+    written, but not from where the first ended), and for their commonest kinds (last sign | first sign) how often
+    the text has such neighbours beside its deals. A kind the text has more often than its deals is the seam of
+    the text; a procedure that forbids it goes against the seam.
+    """
+    pairs: collections.Counter = collections.Counter()
+    for key in keys:
+        pairs.update((before, after) for _, before, after in forbidden(grown_of(key), text))
+    kinds: collections.Counter = collections.Counter()
+    for (before, after), count in pairs.items():
+        kinds[before[-1], after[0]] += count
+    out = [
+        f"over the {len(keys)} procedures with the text most under its deals, the neighbours the standing forbids ({sum(pairs.values())}, of them the same word twice {sum(count for (before, after), count in pairs.items() if before == after)}):"
+    ]
+    out.append("  " + ", ".join(f"{''.join(before)} | {''.join(after)} ×{count}" for (before, after), count in pairs.most_common(20)))
+    out.append("their kinds, and such neighbours in the text beside its deals:")
+    for (last, first), count in kinds.most_common(KINDS_SHOWN):
+        line = f"  -{last} | {first}-: {count} of the forbidden; in the text {neighbours(text, last, first)}"
+        if mixed:
+            drawn = [neighbours(one, last, first) for one in mixed]
+            line += f"; dealt mean {sum(drawn) / len(drawn):.1f}, {min(drawn)} to {max(drawn)}; deals with as many or more {sum(1 for one in drawn if one >= neighbours(text, last, first))} of {len(drawn)}"
+        out.append(line)
+    return "\n".join(out)
+
+
+def forbidden(procedure: ds.Procedure | Grown, text: Text) -> list[tuple[str, knife.Letters, knife.Letters]]:
+    """The neighbours (line, word, the word after) where the second word is written from a free standing and not from where the first ended; as many as `scored` counts alone."""
+    pieces = pieces_of(procedure, ds.SIGN)
+    anew: dict[Word, np.ndarray] = {}
+    out = []
+    for name, line in zip(text.names, text.lines):
+        standings = ANYWHERE
+        before: Word | None = None
+        for spellings in (text.types[text.type_of[token]] for token in line):
+            if not spellings or ds.benched(spellings):
+                standings, before = ANYWHERE, None
+                continue
+
+            alone = from_anywhere(spellings, procedure.first, pieces, anew)
+            got = alone if standings is ANYWHERE else ends(spellings, procedure.first, pieces, standings)
+            if not got.any() and alone.any():
+                out.append((name, before[0], spellings[0]))
+            standings = got if got.any() else alone if alone.any() else ANYWHERE
+            before = spellings
+    return out
+
+
+def neighbours(text: Text, last: str, first: str) -> int:
+    """The words without a bench that end with one sign and stand before a word without a bench that begins with the other."""
+    count = 0
+    for line in text.lines:
+        words = [text.types[text.type_of[token]] for token in line]
+        for before, after in zip(words, words[1:]):
+            if before and after and not ds.benched(before) and not ds.benched(after):
+                count += before[0][-1] == last and after[0][0] == first
+    return count
+
+
+def describe_readings(text: Text, procedures: list[tuple[str, Grown]], lies_on: str, either: bool) -> str:
+    """
+    Per procedure, of the words it writes each by itself from a free standing: in how many ways a reader with the
+    wheel reads the word (`readings`). One reading a word is what a cipher needs (RemoteFox 22 Oct 2026: five
+    scribes wrote and read the book); `capacity` asks less, that a letter has somewhere a piece of its own.
+    """
+    words = collections.Counter(text.types[kind] for kind in text.type_of if text.types[kind] and not ds.benched(text.types[kind]))
+    out = []
+    for key, procedure in procedures:
+        pieces = pieces_of(procedure, lies_on)
+        firsts = ds.DISCS if either else (procedure.first,)
+        counts = {word: len(readings(word, firsts, pieces)) for word in words}
+        written = [word for word in words if counts[word]]
+        spread = np.array([counts[word] for word in written for _ in range(words[word])])
+        out.append(f"key {key}; the dials on the {lies_on} of a sign; a word begins with {'either disc' if either else f'ring {procedure.first}'}")
+        out.append(procedure.describe())
+        out.append(f"  words written: {len(spread)} of {sum(words.values())} without a bench ({len(spread) / sum(words.values()):.3f})")
+        if not len(spread):
+            out.append("")
+            continue
+
+        out.append(
+            f"  readings a word: one {int((spread == 1).sum())} ({(spread == 1).mean():.3f}), two to four {int(((spread > 1) & (spread <= 4)).sum())}, five to twenty {int(((spread > 4) & (spread <= 20)).sum())}, more {int((spread > 20).sum())}; median {int(np.median(spread))}, mean of log2 {np.log2(spread).mean():.2f} bits"
+        )
+        shown = sorted(written, key=lambda word: -words[word])[:14]
+        out.append("  the most frequent, with their readings: " + ", ".join(f"{''.join(word[0])} ×{words[word]}: {counts[word]}" for word in shown))
+        for word in [one for one in shown if counts[one] == 1][:4]:
+            out.append(f"    {''.join(word[0])} = {' '.join(next(iter(readings(word, firsts, pieces))))}")
+        out.append("")
+    return "\n".join(out)
+
+
+def readings(spellings: Word, firsts: tuple[int, ...], pieces: Pieces) -> set[tuple[str, ...]]:
+    """
+    The runs of letters by which a word is written from a free standing, the discs in turn: per piece the disc set
+    and the sign of the row under its dial (`3:5`), whichever of the four copies of the sign. Cut off a little
+    above READINGS_CAP.
+    """
+    out: set[tuple[str, ...]] = set()
+    for word in spellings:
+
+        @functools.cache
+        def rest(at: int, ring: int, left: int) -> frozenset[tuple[str, ...]]:
+            """From sign `at` on, the next letter on disc `ring`, the other disc left at place `left` (-1: anywhere)."""
+            found: set[tuple[str, ...]] = set()
+            for piece, where in pieces[ring]:
+                if word[at : at + len(piece)] != piece:
+                    continue
+
+                table = where if ring == 3 else where.T
+                for place in np.nonzero(table.any(axis=1) if left < 0 else table[:, left])[0]:
+                    letter = f"{ring}:{int(place) % SIGNS}"
+                    if at + len(piece) == len(word):
+                        found.add((letter,))
+                        continue
+
+                    found.update((letter, *tail) for tail in rest(at + len(piece), other(ring), int(place)))
+                    if len(found) > READINGS_CAP:
+                        return frozenset(found)
+            return frozenset(found)
+
+        for first in firsts:
+            out |= rest(0, first, -1)
+    return out
 
 
 def describe_without(text: Text, procedures: list[tuple[str, Grown]], signs: list[str]) -> str:
