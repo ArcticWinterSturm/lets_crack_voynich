@@ -45,6 +45,7 @@ import argparse
 import resource
 import functools
 import itertools
+import dataclasses
 from pathlib import Path
 
 import numpy as np
@@ -62,6 +63,8 @@ from analysis.kolo.line_ways import dealt
 from analysis.kolo.knife_sieve import Text
 
 JOB = "dial_sweep"
+SEEDS = "dial_sweep_seeds.json"
+WITHOUT = "ch,sh,e,o,d,k,y,l,a,t,q,r,s,i,n"
 FORMAT = "dial_sweep/1"
 PLACES = dialing.PLACES
 SIGNS = dialing.QUARTER
@@ -77,7 +80,15 @@ def main() -> None:
     args = parse_args()
     if args.command == "jobs":
         for part in range(args.parts):
-            print(f"{JOB}: run --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_{part:04d}")
+            if args.of == "grow":
+                print(f"{JOB}: grow --part {part} --parts {args.parts} --job {JOB}_grow_{part:04d}")
+            else:
+                print(f"{JOB}: run --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_{part:04d}")
+        return
+    if args.command == "seeds":
+        seeds = choose_seeds([Path(name) for name in args.files], args.words, args.apart)
+        Path(args.out).write_text(json.dumps({"words": args.words, "apart": args.apart, "seeds": seeds}, separators=(",", ":")))
+        print(f"{len(seeds)} seeds with at least {args.words} of the words in rows and {args.apart} of the letters told apart; kept in {args.out}")
         return
 
     pages = [name.strip() for name in args.pages.split(",") if name.strip()]
@@ -85,11 +96,15 @@ def main() -> None:
     print(sources.banner(*[sources.page(name) for name in pages]))
     if args.command == "run":
         run(args, text)
+    if args.command == "grow":
+        grow(args, text)
     if args.command == "summary":
         rngs = [streams.rng(SEED, "dial_sweep", "dealt", args.pages, draw) for draw in range(args.deals)]
         print(describe_runs(text, [Path(name) for name in args.files], args.show, rngs))
+    if args.command == "without":
+        print(describe_without(text, [(key, grown_of(key)) for key in args.keys.split(",")], args.signs.split(",")))
     if args.command == "read":
-        print(describe_read(text, ds.procedure_of(args.key), args.only))
+        print(describe_read(text, grown_of(args.key), args.only))
 
 
 def parse_args() -> argparse.Namespace:
@@ -102,19 +117,32 @@ def parse_args() -> argparse.Namespace:
         command.add_argument("--words", type=int, default=ds.ANCHOR_WORDS, help="how many words from the start of the anchor line")
         command.add_argument("--part", type=int, default=0)
         command.add_argument("--parts", type=int, default=1)
-    runner.add_argument("--limit", type=int, default=0, help="only the first triples of the part (a probe of the time)")
-    runner.add_argument("--checkpoint")
-    runner.add_argument("--job")
+    jobs.add_argument("--of", choices=("run", "grow"), default="run")
+    grower = commands.add_parser("grow", help="a job of the pool: its seeds, each with one more part on either disc")
+    grower.add_argument("--part", type=int, default=0)
+    grower.add_argument("--parts", type=int, default=1)
+    for command in (runner, grower):
+        command.add_argument("--limit", type=int, default=0, help="only the first triples or seeds of the part (a probe of the time)")
+        command.add_argument("--checkpoint")
+        command.add_argument("--job")
+    seeder = commands.add_parser("seeds", help="out of finished jobs the procedures to grow, kept as the file the jobs read (scripts/" + SEEDS + ")")
+    seeder.add_argument("files", nargs="+")
+    seeder.add_argument("--words", type=float, default=0.5)
+    seeder.add_argument("--apart", type=float, default=0.7)
+    seeder.add_argument("--out", required=True)
     summary = commands.add_parser("summary", help="over the checkpoints of finished jobs: words in rows against letters told apart")
     summary.add_argument("files", nargs="+")
     summary.add_argument("--show", type=int, default=SHOWN)
     summary.add_argument(
         "--deals", type=int, default=0, help="per procedure shown, the same count with the words of every page dealt anew over its lines, so many times"
     )
+    taker = commands.add_parser("without", help="what procedures write when one sign is taken out of every word: which sign the pieces cannot supply")
+    taker.add_argument("--keys", required=True, help="procedures, comma separated")
+    taker.add_argument("--signs", default=WITHOUT, help="the signs taken out one at a time, comma separated")
     reader = commands.add_parser("read", help="what one procedure writes, line by line, and the words it does not")
     reader.add_argument("--key", required=True, help="the procedure as `summary` prints it: dials.first.part of 3.part of 4")
     reader.add_argument("--only", default="", help="only the lines whose name begins so, as f66r")
-    for command in (runner, jobs, summary, reader):
+    for command in (runner, grower, jobs, summary, reader, taker):
         command.add_argument("--pages", default=ds.PAGES)
     return parser.parse_args()
 
@@ -273,8 +301,8 @@ def scored(procedure: ds.Procedure, text: Text) -> ds.Score:
                 standings = got if got.any() else ANYWHERE
             longest = max(longest, run_length)
             starts += at == ds.START_WORDS - 1 and unbroken
-    written, apart = capacity(procedure)
-    return ds.Score(len(text.lines), open_words, in_rows, alone, starts, longest, written, apart)
+    written, apart, sure = capacity(procedure)
+    return ds.Score(len(text.lines), open_words, in_rows, alone, starts, longest, written, apart, sure)
 
 
 def from_anywhere(spellings: Word, first: int, pieces: Pieces, known: dict[Word, np.ndarray]) -> np.ndarray:
@@ -311,14 +339,17 @@ def ends(spellings: Word, first: int, pieces: Pieces, standings: np.ndarray) -> 
     return out
 
 
-def capacity(procedure: ds.Procedure) -> tuple[float, float]:
+def capacity(procedure: ds.Procedure | Grown) -> tuple[float, float, float]:
     """
     With the dials on the middles of the signs: of the 17 letters of a disc at each standing of the other disc, the
-    share that writes a piece on some copy of its sign, and the share that has there a piece no other letter writes.
-    Both discs together.
+    share that writes a piece on some copy of its sign; the share that has there a piece no other letter writes (a
+    reader tells it apart); and of all the pieces the letters write there, the share that are one letter's alone (a
+    disc with more parts gives a letter more pieces, and one of its own is not enough to read every word). Both
+    discs together.
     """
     pieces = pieces_of(procedure, ds.MIDDLE)
     written = apart = 0.0
+    pairs = own = 0
     for ring in ds.DISCS:
         if not pieces[ring]:
             continue
@@ -328,11 +359,151 @@ def capacity(procedure: ds.Procedure) -> tuple[float, float]:
         alone_there = by_sign & (by_sign.sum(axis=1) == 1)[:, None, :]
         written += float(by_sign.any(axis=0).mean())
         apart += float(alone_there.any(axis=0).mean())
-    return round(written / len(ds.DISCS), 4), round(apart / len(ds.DISCS), 4)
+        pairs += int(by_sign.sum())
+        own += int(alone_there.sum())
+    return round(written / len(ds.DISCS), 4), round(apart / len(ds.DISCS), 4), round(own / pairs, 4) if pairs else 0.0
 
 
-def pieces_of(procedure: ds.Procedure, lies_on: str) -> Pieces:
-    return {3: matrices(procedure.part_3, procedure.dials, lies_on), 4: matrices(procedure.part_4, procedure.dials, lies_on)}
+def pieces_of(procedure: ds.Procedure | Grown, lies_on: str) -> Pieces:
+    """Per disc the pieces copied after its letters; of a disc with more parts, a piece where any of them copies it."""
+    out: Pieces = {}
+    for ring in ds.DISCS:
+        found: dict[knife.Letters, np.ndarray] = {}
+        for part in parts(procedure, ring):
+            for piece, where in matrices(part, procedure.dials, lies_on):
+                found[piece] = found[piece] | where if piece in found else where
+        out[ring] = list(found.items())
+    return out
+
+
+def parts(procedure: ds.Procedure | Grown, ring: int) -> tuple[ds.Part, ...]:
+    if isinstance(procedure, Grown):
+        return procedure.parts_3 if ring == 3 else procedure.parts_4
+    return (procedure.part_3 if ring == 3 else procedure.part_4,)
+
+
+@dataclasses.dataclass(frozen=True)
+class Grown:
+    """A procedure whose disc may copy more than one part after a letter (RemoteFox 8 Nov 2026: the steps of copying "bude jich urcite vic"); which of them is taken is left open here, the pieces say it to the reader."""
+
+    dials: tuple[knife.Marker, knife.Marker]
+    first: int
+    parts_3: tuple[ds.Part, ...]
+    parts_4: tuple[ds.Part, ...]
+
+    def describe(self) -> str:
+        lines = [f"dials {self.dials[0].describe()} and {self.dials[1].describe()}; a word begins with ring {self.first}"]
+        for ring, found in zip(ds.DISCS, (self.parts_3, self.parts_4)):
+            lines += [f"    after a letter of ring {ring}: {part.describe()}" for part in found]
+        return "\n".join(lines)
+
+    @property
+    def key(self) -> str:
+        own = ["+".join(str(ds.parts_of(ring).index(part)) for part in found) for ring, found in zip(ds.DISCS, (self.parts_3, self.parts_4))]
+        return f"{ds.dial_pairs().index(self.dials)}.{self.first}.{own[0]}.{own[1]}"
+
+
+def grown_of(key: str) -> Grown:
+    """A procedure of a key `dials.first.parts of 3.parts of 4`, the parts of a disc joined by `+`."""
+    dials, first, of_3, of_4 = key.split(".")
+    return Grown(
+        ds.dial_pairs()[int(dials)],
+        int(first),
+        tuple(ds.parts_of(3)[int(one)] for one in of_3.split("+")),
+        tuple(ds.parts_of(4)[int(one)] for one in of_4.split("+")),
+    )
+
+
+def choose_seeds(files: list[Path], words: float, apart: float) -> list[str]:
+    """Out of finished jobs: the procedures with at least so many words in rows and letters told apart, one of every set with the same score."""
+    found: dict[str, dict] = {}
+    for path in files:
+        found |= json.loads(path.read_bytes())["procedures"]
+    kept: dict[tuple, str] = {}
+    for key in sorted(found):
+        got = found[key]
+        if got["in_rows"] / got["open"] >= words and got["apart"] >= apart:
+            kept.setdefault((got["in_rows"], got["starts"], got["longest"], got["written"], got["apart"], key.split(".")[1]), key)
+    return sorted(kept.values())
+
+
+def grow(args: argparse.Namespace, text: Text) -> None:
+    """A job of the pool: each of its seeds with one more part on either disc; kept when it writes more words than the seed."""
+    reg = registration()
+    listing = json.loads(job.bundle_file(SEEDS).read_text())
+    mine = listing["seeds"][args.part :: args.parts]
+    if args.limit:
+        mine = mine[: args.limit]
+    print(f"{JOB} {FORMAT} registration {reg[:16]}; grow: part {args.part}/{args.parts}: {len(mine)} of {len(listing['seeds'])} seeds", flush=True)
+    path = Path(args.checkpoint) if args.checkpoint else None
+    record = load(path, reg, args.job) or {
+        "registration": reg,
+        "format": FORMAT,
+        "anchor": f"grown from {SEEDS}",
+        "words": 0,
+        "part": args.part,
+        "parts": args.parts,
+        "seeds": {},
+        "tried": 0,
+        "procedures": {},
+        "finished": False,
+    }
+
+    def checkpoint() -> None:
+        if path is None:
+            return
+
+        data = json.dumps(record, separators=(",", ":")).encode()
+        path.write_bytes(data)
+        if args.job is not None:
+            job.push_checkpoint_bytes(report.job_name(path), data, force=True)
+
+    progress = report.Progress(
+        report.job_name(path) if path else report.job_name(),
+        total=len(mine),
+        part="seeds",
+        unit="seed",
+        done=sum(1 for key in mine if key in record["seeds"]),
+        checkpoint=checkpoint,
+    )
+    started = time.time()
+    for key in mine:
+        if key in record["seeds"]:
+            continue
+
+        seed = grown_of(key)
+        base = scored(seed, text)
+        better = 0
+        for ring in ds.DISCS:
+            for part in ds.parts_of(ring):
+                if part in parts(seed, ring):
+                    continue
+
+                more = dataclasses.replace(seed, **{f"parts_{ring}": parts(seed, ring) + (part,)})
+                record["tried"] += 1
+                if not spells_more(more, seed, ring, part):
+                    continue
+
+                score = scored(more, text)
+                if score.in_rows > base.in_rows:
+                    record["procedures"][more.key] = score.as_record()
+                    better += 1
+        record["seeds"][key] = base.as_record()
+        progress.advance(1, key)
+        print(f"{key}: {base.in_rows} words in rows, apart {base.apart}; {better} of the grown write more; {time.time() - started:.0f} s", flush=True)
+    record["finished"] = True
+    progress.finish()
+    checkpoint()
+    print(
+        f"{len(mine)} seeds of the part, {record['tried']} grown tried, {len(record['procedures'])} write more; {time.time() - started:.0f} s here; peak {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB",
+        flush=True,
+    )
+
+
+def spells_more(more: Grown, seed: Grown, ring: int, part: ds.Part) -> bool:
+    """The new part copies a piece the disc did not copy before (else the grown procedure writes what the seed writes)."""
+    before = {piece for one in parts(seed, ring) for piece, _ in matrices(one, seed.dials, ds.SIGN)}
+    return any(piece not in before for piece, _ in matrices(part, more.dials, ds.SIGN))
 
 
 @functools.lru_cache(maxsize=500)
@@ -371,8 +542,12 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
         return "\n".join(out)
 
     rows = np.array([got["in_rows"] / got["open"] for got in found.values()])
-    apart = np.array([got["apart"] for got in found.values()])
-    out.append("\nprocedures by the words of the pages written in rows (down) and the letters a reader tells apart (across), at least:")
+    sure = np.array([got.get("sure") or got["apart"] for got in found.values()])
+    apart = np.minimum(np.array([got["apart"] for got in found.values()]), sure)
+    out.append("\nprocedures by the words of the pages written in rows (down) and the letters a reader tells apart (across), at least")
+    out.append(
+        "(told apart: the smaller of the share of letters with a piece of their own and, where it is counted, the share of all pieces that are one letter's alone):"
+    )
     out.append("  words \\ apart " + "".join(f"{step:9.1f}" for step in (0.0, *APART_STEPS)))
     for words in ROWS_STEPS:
         out.append(f"  {words:13.1f} " + "".join(f"{int(((rows >= words) & (apart >= step)).sum()):9d}" for step in (0.0, *APART_STEPS)))
@@ -388,7 +563,7 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
             f"(dealt: the words in rows with the words of every page dealt anew over its lines, {len(mixed)} deals; what the order of the text adds is the difference)"
         )
     for at in np.argsort(-both)[:show]:
-        procedure = ds.procedure_of(keys[at])
+        procedure = grown_of(keys[at])
         out.append(f"\n  key {keys[at]}: {ds.Score(**found[keys[at]]).describe()}")
         if mixed:
             drawn = [scored(procedure, one).in_rows for one in mixed]
@@ -399,11 +574,51 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
     return "\n".join(out)
 
 
+def describe_without(text: Text, procedures: list[tuple[str, Grown]], signs: list[str]) -> str:
+    """
+    Per procedure the words it writes as they stand, and with one sign taken out of every word (a word left with no
+    sign counts as written). A sign whose removal adds many words is one the procedure's pieces do not supply; the
+    other signs are the control, taking a sign out makes a word shorter whatever the sign. Each word by itself, from
+    a free standing.
+    """
+    out = []
+    for key, procedure in procedures:
+        pieces = pieces_of(procedure, ds.SIGN)
+        known: dict[Word, bool] = {}
+
+        def written(spellings: Word) -> bool:
+            if spellings not in known:
+                known[spellings] = bool(ends(spellings, procedure.first, pieces, ANYWHERE).any())
+            return known[spellings]
+
+        words = [text.types[kind] for kind in text.type_of if text.types[kind] and not ds.benched(text.types[kind])]
+        base = sum(1 for spellings in words if written(spellings))
+        out.append(f"key {key}: {scored(procedure, text).describe()}")
+        out.append(f"{procedure.describe()}")
+        out.append(f"  as the words stand: {base} of {len(words)} ({base / len(words):.3f})")
+        out.append("  without   written   share    gain   words with the sign   of them written without it")
+        for sign in signs:
+            got = with_it = with_it_got = 0
+            for spellings in words:
+                left = tuple(dict.fromkeys(tuple(one for one in spelling if one != sign) for spelling in spellings))
+                left = tuple(word for word in left if word)
+                fine = not left or written(left)
+                has = any(sign in spelling for spelling in spellings)
+                got += fine
+                with_it += has
+                with_it_got += has and fine
+            out.append(
+                f"  {sign:7s}   {got:7d}   {got / len(words):.3f}   {got - base:+5d}   {with_it:19d}   {with_it_got:5d} ({with_it_got / max(1, with_it):.2f})"
+            )
+        out.append("")
+    return "\n".join(out)
+
+
 def describe_read(text: Text, procedure: ds.Procedure, only: str) -> str:
     """The lines as the procedure writes them, marked as dial_sieve.describe_read marks them, and the words it does not write."""
     pieces = pieces_of(procedure, ds.SIGN)
     anew: dict[Word, np.ndarray] = {}
-    out = [procedure.describe(), ""]
+    out = [procedure.describe(), scored(procedure, text).describe(), ""]
     missed: dict[str, int] = {}
     for name, line in zip(text.names, text.lines):
         if not name.startswith(only):

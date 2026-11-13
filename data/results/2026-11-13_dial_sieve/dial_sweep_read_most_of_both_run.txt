@@ -2,6 +2,7 @@ box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/
 dials v r3:30 and x r4:14; a word begins with ring 4
     after a letter of ring 3: before @169;v r2:60 on ring 3, the sign under it where more of it lies
     after a letter of ring 4: on v r4:1 on ring 1
+written in rows 712 of 1082 words without a bench (0.658), 0 more only from a new standing; the first 3 words of 35 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 1.00 of the standings and is told apart at 0.71; of its pieces 0.42 are no other letter's
 
 f66r.50    pdaiin -oteedy -opchedy chap -chefchy shddy -ypches -cholpchd okedals
 f66r.51    sair -shekey qokeedar okal okedy qokeedy qokal okedy qokshd

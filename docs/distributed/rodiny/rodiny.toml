@@ -1899,7 +1899,7 @@ agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny
 
 [[family]]
 id = "dial_sweep"
-pattern = '^dial_sweep_\d{4}$'
+pattern = '^dial_sweep_(grow_)?\d{4}$'
 title = "dial sweep · two discs · any copy"
 description = "two discs set by letters on the wheel 12|3|4, a letter on any of the four copies of its sign: every procedure of the shape (a dial per turning disc, the discs in turn, one knife and kind of piece per disc) that writes the start of the anchor line f66r.54, scored over his four pages: the words written in rows, and with the dials on the middles of the signs the letters written and the letters a reader tells apart; no key is searched"
 writeup = ""

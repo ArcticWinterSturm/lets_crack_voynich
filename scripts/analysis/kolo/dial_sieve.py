@@ -759,6 +759,7 @@ class Score:
     longest: int
     written: float
     apart: float
+    sure: float = 0.0
 
     def as_record(self) -> dict[str, int | float]:
         return dataclasses.asdict(self)
@@ -768,6 +769,7 @@ class Score:
             f"written in rows {self.in_rows} of {self.open} words without a bench ({self.in_rows / self.open:.3f}), {self.alone} more only from a new standing; "
             f"the first {START_WORDS} words of {self.starts} of {self.lines} lines; longest row {self.longest}; "
             f"with the dials on the middles a letter writes a piece at {self.written:.2f} of the standings and is told apart at {self.apart:.2f}"
+            + (f"; of its pieces {self.sure:.2f} are no other letter's" if self.sure else "")
         )
 
 

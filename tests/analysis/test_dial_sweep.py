@@ -58,12 +58,26 @@ def test_the_capacity_counts_a_letter_once_over_the_copies_of_its_sign():
     beak_3, beak_4, beak_1 = marker(3, 20), marker(4, 1), marker(1, 0)
     procedure = ds.Procedure((beak_3, beak_4), 3, ds.Part(knife.Knife(beak_3, 1), cut.BEFORE, cut.SKIP), ds.Part(knife.Knife(beak_1, 4), cut.AFTER, cut.SKIP))
 
-    written, apart = sweep.capacity(procedure)
+    written, apart, sure = sweep.capacity(procedure)
     one_quarter = ds.capacity(ds.Program(ds.Setting((beak_3, beak_4), (3, 0)), 3, procedure.part_3, procedure.part_4))
 
     assert 0 < apart <= written <= 1
+    assert 0 < sure <= 1
     assert written >= one_quarter[0]
 
 
 def test_the_shape_is_cut_into_triples_that_cover_it():
     assert len(sweep.triples()) * len(ds.parts_of(4)) * len(ds.QUARTERS) == ds.program_count()
+
+
+def test_a_grown_procedure_copies_what_each_of_its_parts_copies():
+    seed = sweep.grown_of("15.4.183.66")
+    more = sweep.grown_of("15.4.183+40.66")
+
+    assert sweep.grown_of(more.key) == more
+    assert len(more.parts_3) == 2 and more.parts_4 == seed.parts_4
+    seed_pieces = {piece for piece, _ in sweep.pieces_of(seed, ds.SIGN)[3]}
+    more_pieces = {piece for piece, _ in sweep.pieces_of(more, ds.SIGN)[3]}
+    assert seed_pieces <= more_pieces
+    assert {piece for piece, _ in sweep.matrices(ds.parts_of(3)[40], more.dials, ds.SIGN)} <= more_pieces
+    assert sweep.capacity(more)[0] >= sweep.capacity(seed)[0]
