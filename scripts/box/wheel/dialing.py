@@ -12,7 +12,8 @@ Dial      a marker (box.wheel.knife) of a turning disc. The disc is set on a pla
 Table     for a knife, a kind of piece and a rule: per place of the dial of the marker's disc and per place of the dial
           of the ring's disc, the piece the knife cuts (table). A disc without a dial stands as drawn and has one row
           or column. What is cut is box.wheel.cut; nothing is computed here again.
-Kinds     whole, before and after the line (cut.pieces under the rule) and `on`: the sign the line lies on, by itself.
+Kinds     whole, before and after the line (cut.pieces under the rule), `on`: the sign the line lies on, by itself,
+          and `around`: the item without that sign (RemoteFox 8 Nov 2026: "pokud jo, tak vynechas znak").
           The rule `both` leaves the reader a choice and is refused: what is cut must follow from the wheel.
 """
 
@@ -29,7 +30,8 @@ ROW = 2
 PLACES = 68
 QUARTER = 17
 LAYOUT = "12|3|4"
-KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON)
+AROUND = "around"
+KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON, AROUND)
 Letters = knife.Letters
 Table = list[list[Letters | None]]
 Reach = list[list[frozenset[Letters]]]
@@ -154,6 +156,10 @@ def cut_piece(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | No
     if kind == cut.ON:
         first, last = crossing.on
         return tuple(atom.text for atom in crossing.atoms[first:last]) or None
+    if kind == AROUND:
+        first, last = crossing.on
+        left = tuple(atom.text for atom in crossing.atoms[:first] + crossing.atoms[last:])
+        return left if first < last and left else None
 
     for piece in cut.pieces(crossing, rule):
         if piece.kind == kind:
