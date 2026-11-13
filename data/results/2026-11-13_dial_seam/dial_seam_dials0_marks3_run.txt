@@ -1,0 +1,43 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+dials x r3:18 and v r4:1, anywhere on the sign; marks at drawn angles, draw 3
+576 parts, 331776 pairs (end, start); the pieces of 53568 stand at fewer than 40 neighbours of the text; every two pieces of 128084 meet at some standing; counted 150124
+neighbours in the text 910, beside 20 deals; 973 s
+
+the share at one setting, the text less its deals, as z; pairs at least so far above, and so far under:
+
+  all the pairs (150124):
+                         2       3       4       5       6           -2      -3      -4      -5      -6
+  the wheel          11632    4527    1719     961     438         6735    1996     265       2       0
+  turned 1           11733    4565    1884     901     415         7047    1775     211      24       4
+
+  both parts under one knife (3864):
+                         2       3       4       5       6           -2      -3      -4      -5      -6
+  the wheel            715     344     154     117      44           97      12       0       0       0
+  turned 1             406     151      68      26      14          238      64       2       0       0
+
+  the parts under two knives (146260):
+                         2       3       4       5       6           -2      -3      -4      -5      -6
+  the wheel          10917    4183    1565     844     394         6638    1984     265       2       0
+  turned 1           11327    4414    1816     875     401         6809    1711     209      24       4
+
+  the wheel: median +0.00, most +8.19, least -5.11; turned: median +0.00, most +8.71, least -6.30
+
+the 3 pairs of the wheel with the text most above its deals (again: 200 deals they were not chosen by):
+
+  z +8.19: at one setting 52 of 269 neighbours with the pieces (0.193); dealt 0.063
+    again: dealt mean 0.065, 0.034 to 0.120; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before v r4:1 on ring 1, the sign under it where more of it lies
+    the next begins with: before @172; r2:33 on ring 4, without the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1, dor | aiin ×1
+
+  z +8.03: at one setting 100 of 425 neighbours with the pieces (0.235); dealt 0.108
+    again: dealt mean 0.113, 0.079 to 0.143; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before x r4:14 on ring 1, the sign under it where more of it lies
+    the next begins with: on v r2:38 on ring 4
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cheeo | okchody ×1, qotey | kolar ×1, okedy | kodary ×1, yko | das ×1, chedy | lkarol ×1
+
+  z +7.62: at one setting 96 of 424 neighbours with the pieces (0.226); dealt 0.107
+    again: dealt mean 0.111, 0.076 to 0.138; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before x r4:14 on ring 1, with the sign under it
+    the next begins with: on v r2:38 on ring 4
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cheeo | okchody ×1, qotey | kolar ×1, okedy | kodary ×1, yko | das ×1, chedy | lkarol ×1

@@ -1,0 +1,84 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+dials @172; r3:25 and @1171; r4:17, anywhere on the sign; the wheel as it is
+576 parts, 331776 pairs (end, start); the pieces of 53568 stand at fewer than 40 neighbours of the text; every two pieces of 127746 meet at some standing; counted 150462
+neighbours in the text 910, beside 20 deals; 952 s
+
+the share at one setting, the text less its deals, as z; pairs at least so far above, and so far under:
+                         2       3       4       5       6           -2      -3      -4      -5      -6
+  the wheel          11923    4700    1898     963     431         6632    1842     261      10       0
+  turned             11591    4385    1724     817     368         7136    1829     265      14       1
+  the wheel: median +0.00, most +8.05, least -5.76; turned: median +0.00, most +8.35, least -6.33
+
+the 12 pairs of the wheel with the text most above its deals (again: 200 deals they were not chosen by):
+
+  z +8.05: at one setting 53 of 269 neighbours with the pieces (0.197); dealt 0.066
+    again: dealt mean 0.069, 0.034 to 0.120; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before v r4:1 on ring 1, with the sign under it
+    the next begins with: before @169;v r2:43 on ring 4, with the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1, dor | aiin ×1
+
+  z +7.66: at one setting 59 of 391 neighbours with the pieces (0.151); dealt 0.056
+    again: dealt mean 0.060, 0.037 to 0.097; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: on @170; r2:63 on ring 4
+    the next begins with: before @170; r2:63 on ring 4, the sign under it where more of it lies
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cheeo | okchody ×1, qoky | shekair ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1
+
+  z +7.59: at one setting 54 of 269 neighbours with the pieces (0.201); dealt 0.073
+    again: dealt mean 0.076, 0.043 to 0.131; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before @170; r4:7 on ring 1, with the sign under it
+    the next begins with: before @172; r2:33 on ring 4, with the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cheeo | okchody ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.58: at one setting 8 of 374 neighbours with the pieces (0.021); dealt 0.001
+    again: dealt mean 0.002, 0.000 to 0.009; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: after @172; r2:67 on ring 4, with the sign under it
+    the next begins with: before @171; r2:30 on ring 4, the sign under it where more of it lies
+    s | aiin ×2, okalys | airaldy ×1, s | ais ×1, ls | aiin ×1, ches | aiin ×1, s | ain ×1, oees | aiin ×1
+
+  z +7.58: at one setting 8 of 374 neighbours with the pieces (0.021); dealt 0.001
+    again: dealt mean 0.002, 0.000 to 0.009; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: after @171; r2:64 on ring 4, without the sign under it
+    the next begins with: before @170; r2:29 on ring 4, the sign under it where more of it lies
+    s | aiin ×2, okalys | airaldy ×1, s | ais ×1, ls | aiin ×1, ches | aiin ×1, s | ain ×1, oees | aiin ×1
+
+  z +7.58: at one setting 8 of 374 neighbours with the pieces (0.021); dealt 0.001
+    again: dealt mean 0.002, 0.000 to 0.009; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: after v r2:21 on ring 4, with the sign under it
+    the next begins with: before x r2:56 on ring 4, the sign under it where more of it lies
+    s | aiin ×2, okalys | airaldy ×1, s | ais ×1, ls | aiin ×1, ches | aiin ×1, s | ain ×1, oees | aiin ×1
+
+  z +7.57: at one setting 61 of 269 neighbours with the pieces (0.227); dealt 0.088
+    again: dealt mean 0.090, 0.043 to 0.146; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before @1171; r4:17 on ring 1, without the sign under it
+    the next begins with: before v r1:0 on ring 4, the sign under it where more of it lies
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cholpchd | okedals ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.53: at one setting 54 of 269 neighbours with the pieces (0.201); dealt 0.073
+    again: dealt mean 0.074, 0.035 to 0.135; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before x r4:14 on ring 1, the sign under it where more of it lies
+    the next begins with: before v r1:3 (of vs) on ring 4, the sign under it where more of it lies
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cholpchd | okedals ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.53: at one setting 54 of 269 neighbours with the pieces (0.201); dealt 0.073
+    again: dealt mean 0.074, 0.035 to 0.135; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before x r4:14 on ring 1, without the sign under it
+    the next begins with: before v r1:3 (of vs) on ring 4, the sign under it where more of it lies
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cholpchd | okedals ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.52: at one setting 54 of 391 neighbours with the pieces (0.138); dealt 0.050
+    again: dealt mean 0.053, 0.029 to 0.094; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: on v r1:0 on ring 4
+    the next begins with: before v r1:0 on ring 4, with the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cheeo | okchody ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.51: at one setting 54 of 269 neighbours with the pieces (0.201); dealt 0.073
+    again: dealt mean 0.074, 0.035 to 0.135; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: before @1171; r4:17 on ring 1, the sign under it where more of it lies
+    the next begins with: before v r1:0 on ring 4, without the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, cholpchd | okedals ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, ar | alkey ×1
+
+  z +7.51: at one setting 60 of 380 neighbours with the pieces (0.158); dealt 0.060
+    again: dealt mean 0.064, 0.031 to 0.106; deals with as large a share as the text or larger: 0 of 200
+    a word ends with: on v r2:21 on ring 4
+    the next begins with: before @172; r2:16 on ring 4, with the sign under it
+    ar | aiin ×3, char | ar ×2, dar | al ×2, s | aiin ×2, s | ar ×2, qoky | shekair ×1, axor | akar ×1, cheor | aly ×1, qokor | al ×1, shedy | shekeefy ×1
