@@ -1,0 +1,87 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+anchor grown from dial_sweep_seeds.json, its first 0 words; jobs 100 of 100; procedures tried 748714, written the anchor and scored 682940
+
+procedures by the words of the pages written in rows (down) and the letters a reader tells apart (across), at least
+(told apart: the smaller of the share of letters with a piece of their own and, where it is counted, the share of all pieces that are one letter's alone):
+  words \ apart       0.0      0.3      0.5      0.7      0.9
+            0.3    682940   681751   479114    66899        0
+            0.5    682940   681751   479114    66899        0
+            0.7     43189    42686    40101      767        0
+            0.8      1145      799       21        0        0
+            0.9       352        6        0        0        0
+
+the most of both at once (the smaller of the two shares): 0.724; the most words 0.998, the most apart 0.851
+
+the 12 procedures with most of both:
+
+  key 1.4.110.35+60: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.94; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+
+  key 1.4.110.35+59: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.94; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, without the sign under it
+
+  key 1.4.110.35+58: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.93; of its pieces 0.72 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, with the sign under it
+
+  key 1.4.110.35+44: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.94; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 3, the sign under it where more of it lies
+
+  key 1.4.110.35+12: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.93; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before v r4:1 on ring 3, the sign under it where more of it lies
+
+  key 1.4.110.35+43: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.94; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 3, without the sign under it
+
+  key 1.4.110.35+10: written in rows 783 of 1082 words without a bench (0.724), 0 more only from a new standing; the first 3 words of 48 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.94; of its pieces 0.73 are no other letter's
+  dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before v r4:1 on ring 3, with the sign under it
+
+  key 2.3.3+100.30: written in rows 782 of 1082 words without a bench (0.723), 0 more only from a new standing; the first 3 words of 46 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.94 of the standings and is told apart at 0.84; of its pieces 0.73 are no other letter's
+  dials x r3:18 and x r4:14; a word begins with ring 3
+    after a letter of ring 3: before x r3:18 on ring 1, without the sign under it
+    after a letter of ring 3: before x r2:5 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: after @170; r4:7 on ring 3, without the sign under it
+
+  key 8.3.19+68.46: written in rows 782 of 1082 words without a bench (0.723), 0 more only from a new standing; the first 3 words of 46 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.85; of its pieces 0.74 are no other letter's
+  dials v r3:20 (of vo) and @1171; r4:17; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 3: before v r1:0 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: after x r4:14 on ring 3, without the sign under it
+
+  key 7.3.19+68.14: written in rows 782 of 1082 words without a bench (0.723), 0 more only from a new standing; the first 3 words of 46 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.84; of its pieces 0.74 are no other letter's
+  dials v r3:20 (of vo) and x r4:14; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 3: before v r1:0 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: after v r4:1 on ring 3, without the sign under it
+
+  key 5.3.19+68.47: written in rows 782 of 1082 words without a bench (0.723), 0 more only from a new standing; the first 3 words of 46 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.84; of its pieces 0.73 are no other letter's
+  dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 3: before v r1:0 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: after x r4:14 on ring 3, the sign under it where more of it lies
+
+  key 6.3.19+68.15: written in rows 782 of 1082 words without a bench (0.723), 0 more only from a new standing; the first 3 words of 46 of 134 lines; longest row 10; with the dials on the middles a letter writes a piece at 0.96 of the standings and is told apart at 0.85; of its pieces 0.74 are no other letter's
+  dials v r3:20 (of vo) and @170; r4:7; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 3: before v r1:0 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: after v r4:1 on ring 3, the sign under it where more of it lies

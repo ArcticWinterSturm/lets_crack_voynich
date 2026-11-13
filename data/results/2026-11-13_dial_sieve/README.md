@@ -97,3 +97,18 @@ U obou čitelných abeced je `ch` jediný znak, jehož vyjmutí výrazně pomů�
 U programu z ř. 5 nejsou zobáčky jako značky ničím zvláštní. Čitelná abeceda losy přebíjí, ale byla vybraná jako nejlepší ze 107 753, a výběr to dělá sám; poctivá nula vybírá stejně mezi losovanými značkami (pool). Do té doby je „čitelná abeceda píše polovinu knihy“ popis, ne nález o kole.
 
 **Zlom `ch` na značkách nestojí** (týž výpočet jako `without`, značky na 30 vylosovaných místech): u čitelné abecedy i u programu z ř. 5 je `ch` znakem s největším ziskem ve všech 30 losech; čitelná abeceda `ch` +148 v průměru (+109 až +170), další `e` +44 (+6 až +94), `q` +22, `t` +18; program z ř. 5 `ch` +125 (+96 až +134), `e` +52. Kusy řezané z prstenců 1, 3 a 4 na místech daných znaky řady tedy `ch` nedodají, ať značky leží kdekoli: je to vlastnost obsahu prstenců proti textu (kolo má `ch` na 6 místech, text 382×). Výpočet je zatím jen v chatu agentky kola (sonda nad `dial_sweep.py`), bez příkazu v repu.
+
+**Růst o jeden krok, výsledek** (pool, 100 dílů, `data/checkpoints/dial_sweep_grow_*.json`; `dial_sweep_grow_run.txt`, `dial_sweep_read_grown_run.txt`, `dial_sweep_without_grown_run.txt`). Z 1 159 semínek vzniklo 748 714 postupů s jednou další částí, 682 940 píše víc slov než jejich semínko. „Rozezná se“ je tu menší z obou čísel (písmena s vlastním kusem, podíl vlastních kusů).
+
+| slov stránek aspoň \ rozezná se aspoň | 0 | 0,3 | 0,5 | 0,7 | 0,9 |
+|---|---|---|---|---|---|
+| 0,5 | 682 940 | 681 751 | 479 114 | 66 899 | 0 |
+| 0,7 | 43 189 | 42 686 | 40 101 | 767 | 0 |
+| 0,8 | 1 145 | 799 | 21 | 0 | 0 |
+| 0,9 | 352 | 6 | 0 | 0 | 0 |
+
+Nejvíc obojího naráz 0,724 (před růstem touž přísnější mírou 0,505). Nejlepší postup `1.4.110.35+60`: 783 z 1 082 slov, písmeno jde napsat na 0,96 poloh, vlastní kus má 0,94 písmen, vlastních kusů je 0,73. Slovo začíná písmenem prstence 4 a po něm se opíše buď začátek položky prstence 1 před značkou `x` r4:14 (25 kusů: `d daii dara dd de dka dshd dy dyd k karo o ok okee opaii ot pch qok rked s sal sh shk soe soefche`), nebo začátek položky prstence 3 před značkou `171'` r4:17 (53 kusů, mezi nimi `ch che ched cheda chet`, `dk dke dked dkeda`, `lk lke lkee lkeeo`, `of ofch ofche`, `ok oke okee okeeo`, `ot ota ote`, `sh she`, `t tch tcho`); po písmenu prstence 3 konec položky prstence 3 za pevnou značkou `169v` řady (28 kusů: `aiin ar aro dal dar edaiin eeodal eod es ey f fchey iin in kedar keeod l o ol or os r ro s tal tey ty y`). Přidaný krok je u všech nejlepších téhož druhu: začátky položek prstence 3, a ty nesou `ch`.
+
+Po růstu `ch` zlomem není (vyjmutí `ch` +14, `e` +55, `d` +20, `k` +17). Nenapsaných 299 slov vede `cheky`, `otchedy`, `otchdy`, `qokchdy` (po 4), `cheedy`, `sheedy`, `otchy`, `chokchy` (po 3), `oteedy`, `qokeedy`, `qotedy`: `ch` uprostřed slova za jiným začátkem a konce `-edy` / `-eedy`, které kolo jako konec položky nemá (má `-eody`; totéž 11. 11., I310).
+
+**Co růst je a co není.** Rostlý postup je „začátek slova kola + konec slova kola“ s písmeny přiřazenými znakům řady. Že tak jde složit většina slov knihy, je stará zeď (kolo se chová jako vzorek slov knihy, I295); nové je jen to, že při tom zůstává čitelnost. Jestli ta čitelnost stojí na zvláštních znacích jako značkách, řekne nula značek; do té doby další generace růstu nepouštím, každá jen přibližuje volný tvar.
