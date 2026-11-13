@@ -90,6 +90,8 @@ MIDDLE = "middle"
 # The mode of a whole run, set once in main.
 DIAL_LIES_ON = SIGN
 Cells = tuple[tuple[frozenset[knife.Letters], ...], ...]
+# A table over 68 by 68 places holds a few hundred different cells: each kept once (a job of the pool stays small).
+SAME_PIECES: dict[frozenset[knife.Letters], frozenset[knife.Letters]] = {}
 Standings = frozenset[tuple[int, int]]
 Run = tuple[tuple[int, int], list[tuple[int, int, knife.Letters]]]
 
@@ -648,6 +650,9 @@ class Program:
 
     def written(self, spellings: tuple[knife.Letters, ...], standings: Standings) -> Standings:
         """The standings a word (any of its spellings) can end on from `standings`."""
+        if standings is EVERYWHERE:
+            return written_anew(self, spellings)
+
         return frozenset(self.runs(spellings, standings))
 
     def runs(self, spellings: tuple[knife.Letters, ...], standings: Standings) -> dict[tuple[int, int], Run]:
@@ -690,6 +695,12 @@ def walked(word: knife.Letters, first: int, cells: dict[int, Cells], standings: 
     return ends
 
 
+@functools.lru_cache(maxsize=40_000)
+def written_anew(program: Program, spellings: tuple[knife.Letters, ...]) -> Standings:
+    """Program.written from a free standing: asked at every start of a line and after every word not written, so kept."""
+    return frozenset(program.runs(spellings, EVERYWHERE))
+
+
 @functools.lru_cache(maxsize=2000)
 def cells_of(part: Part, setting: Setting) -> Cells:
     return part.cells(setting)
@@ -700,10 +711,10 @@ def whole_table(part: Part, marker_dial: knife.Marker | None, ring_dial: knife.M
     """[places of the marker's disc][places of the ring's disc] the pieces of the part, by where a dial lies on its sign."""
     rule = cut.Rule(cut.SIGN, part.under)
     if lies_on == SIGN:
-        return tuple(tuple(row) for row in dialing.reach(part.blade, part.kind, rule, marker_dial, ring_dial))
+        return tuple(tuple(SAME_PIECES.setdefault(cell, cell) for cell in row) for row in dialing.reach(part.blade, part.kind, rule, marker_dial, ring_dial))
 
     exact = dialing.table(part.blade, part.kind, rule, marker_dial, ring_dial)
-    return tuple(tuple(frozenset([piece] if piece else []) for piece in row) for row in exact)
+    return tuple(tuple(SAME_PIECES.setdefault(cell, cell) for cell in (frozenset([piece] if piece else []) for piece in row)) for row in exact)
 
 
 @functools.cache

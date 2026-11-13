@@ -86,6 +86,7 @@ def test_a_line_counts_its_words_in_a_row_and_frees_the_standing_at_a_bench(monk
     ring_3 = cells_of({**{(2, sign_4): QOK for sign_4 in range(ds.SIGNS)}, (4, 9): ("d",)})
     ring_4 = cells_of({(2, 5): EODY, (2, 6): EEODY, (4, 9): ("y",)})
     monkeypatch.setattr(ds, "cells_of", lambda part, setting: {"three": ring_3, "four": ring_4}[part])
+    ds.written_anew.cache_clear()
     program = ds.Program(None, 3, "three", "four")
     written, other, bench = (QOK + EODY,), (QOK + EEODY,), (("o", "ckh", "y"),)
     only_anew = (("d", "y"),)
