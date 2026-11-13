@@ -84,3 +84,16 @@ def test_a_plant_under_the_place_is_read_and_covered_whole(world, f58r):
     assert got[wr.AIM_PLACE][0] == 1.0
     ctx = wr.Context.of(universe, made.sections, f58r.lines)
     assert wr.read(ctx, bound, rules).words_read == 1.0
+
+
+@pytest.mark.parametrize("rule", ["plain.q1", "plain.same"])
+def test_a_plant_under_the_plain_letter_is_read_and_covered_whole(world, f58r, rule):
+    _, universe, bound = world
+    plain = [int(x) for x in pl.latin_letters(4000)]
+    rules = wr.Rules(aim=rule)
+    _, made = sa.write_plant(universe, bound, rules, f58r, plain, 0.0, 11)
+    planted = sa.PageWords.of_sections(universe, "f58r", made.sections, f58r.lines)
+    got = planted.coverage(universe, [bound.books], (rule, "bare"))
+    assert got[rule][0] == 1.0
+    ctx = wr.Context.of(universe, made.sections, f58r.lines)
+    assert wr.read(ctx, bound, rules).words_read == 1.0

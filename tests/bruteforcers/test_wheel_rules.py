@@ -40,7 +40,9 @@ def test_every_rule_off_reads_as_reading_does(world, f58r, program):
         old = rd.read(universe, rd.trimmed(np.ascontiguousarray(book[wr.family_slice(family)]), prog.choices), page)
         values, got, _ = wr.read_family(ctx, bound, wr.Rules(), family)
         assert values == old.values
-        words = [None if got.letters[t] is None or got.way[t] == -2 else got.letters[t] for t in range(len(got.letters))]
+        words = [
+            None if got.letters[t] is None or got.way[t] == -2 else got.letters[t] for t in range(len(got.letters))
+        ]
         assert words == [w for s in old.reading.sections for w in s]
 
 
@@ -88,7 +90,18 @@ def write_plant(world, bound, rules, sections, lines, columns=None, seed=3, fami
 
 @pytest.mark.parametrize(
     "kind",
-    ["turn word", "turn line", "autokey letter", "autokey piece", "q aim", "ops", "aim ahead", "aim same"],
+    [
+        "turn word",
+        "turn line",
+        "autokey letter",
+        "autokey piece",
+        "q aim",
+        "ops",
+        "aim ahead",
+        "aim same",
+        "plain q2",
+        "plain same",
+    ],
 )
 def test_a_plant_written_under_a_rule_reads_back_under_it(world, f58r, kind):
     _, composer, universe = world
@@ -105,6 +118,8 @@ def test_a_plant_written_under_a_rule_reads_back_under_it(world, f58r, kind):
         "ops": wr.Rules(sign_ops=(1, 2, 3, 4, 5)),
         "aim ahead": wr.Rules(aim="last.ahead"),
         "aim same": wr.Rules(aim="lastrow.same"),
+        "plain q2": wr.Rules(aim="plain.q2"),
+        "plain same": wr.Rules(aim="plain.same"),
     }[kind]
     family = 3 if rules.aim else FAMILY
     made = write_plant(world, bound, rules, sections, lines, family=family)
@@ -143,6 +158,15 @@ def test_the_row_holds_every_sign_four_times_and_f_p_twice():
     assert places["o"] == (0, 17, 34, 51)
     assert places["f"] == (8, 25) and places["p"] == (42, 59)
     assert places["e"] == (15, 32, 49, 66)
+
+
+def test_the_beak_turns_to_the_sign_of_the_plain_letter():
+    third = wr.plain_places("plain.q3")
+    assert third.shape == (68, 17)
+    assert third[5, 0] == 34 and third[60, 16] == 50
+    same = wr.plain_places("plain.same")
+    assert same[5, 3] == 3 and same[40, 3] == 37
+    assert wr.rules_named(wr.Rules(aim="plain.q3").name) == wr.Rules(aim="plain.q3")
 
 
 def test_the_beak_turns_to_the_sign_just_written():

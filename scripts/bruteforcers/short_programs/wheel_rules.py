@@ -44,6 +44,12 @@ Rules (who said what: RemoteFox = his words; agent = an axis the agent added):
            transitions a program with a state has to repeat): the beak is aimed by a table, one entry per unit a piece
            can end on (table_keys: every unit, the a family's a, i, n and ch, sh, q, 171' alike), the entry one of
            the 68 places of the row or KEEP (the turn stays). The table is the search's (seam_shape.py).
+           `plain.q1` .. `plain.q4`, `plain.same` (RemoteFox 10 Nov 2026: "co když prostě nastavíš něco (budu říkat
+           zobáček ...) na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na "o" ve 2"; the wheel agent, 13 Nov:
+           the disc then stays there for the letter after it): after every letter written the beak is aimed at the sign
+           of that plain letter on the row, its copy in quarter 1 .. 4 or in the quarter the beak stands in (`same`).
+           The piece of a letter is what its thread meets with the disc where the letter before left it, so it depends
+           on two letters and a doubled letter always writes the same piece. plain_places() is the one table.
   q        RemoteFox 28 Oct (I242): "q = skok na qokar"; his 2-4 letters a word, so `qok` is no letter. q_prefix: the
            prefix of a word that is not letters (`q`, `qo`, `qok` = qo + a gallows when there is one; agent's axis);
            q_aim: at such a word the beak is aimed under `qokar` (r1, 222 deg): one of the row's places under it
@@ -95,6 +101,7 @@ AIMS = tuple(f"{pick}.{way}" for pick in AIM_PICKS for way in AIM_WAYS)
 AIM_RANDOM = "random"
 AIM_PLACE = "place"
 AIM_TABLE = "table"
+AIM_PLAINS = ("plain.q1", "plain.q2", "plain.q3", "plain.q4", "plain.same")
 KEEP = FAMILY
 AIM_RANDOM_SEED = 7007
 Q_PREFIXES = ("q", "qo", "qok")
@@ -134,7 +141,11 @@ class Rules:
     def __post_init__(self) -> None:
         if self.column not in (None, *COLUMNS):
             raise ValueError(f"column is None or one of {COLUMNS}, not {self.column!r}")
-        if (self.column == "step") != bool(self.column_steps) or self.column_steps and len(self.column_steps) != QUARTER:
+        if (
+            (self.column == "step") != bool(self.column_steps)
+            or self.column_steps
+            and len(self.column_steps) != QUARTER
+        ):
             raise ValueError("column `step` takes a step per place of the row (17), no other column takes steps")
         if self.turn not in (None, *TURNS):
             raise ValueError(f"turn is None or one of {TURNS}, not {self.turn!r}")
@@ -144,8 +155,10 @@ class Rules:
             raise ValueError(f"autokey is None or one of {AUTOKEYS}, not {self.autokey!r}")
         if bool(self.autokey) != bool(self.moves) or any(not 0 <= m < FAMILY for m in self.moves):
             raise ValueError("an autokey takes its moves (0..67 per key), no moves without an autokey")
-        if self.aim not in (None, AIM_RANDOM, AIM_PLACE, AIM_TABLE, *AIMS):
-            raise ValueError(f"aim is None, {AIM_RANDOM}, {AIM_PLACE}, {AIM_TABLE} or one of {AIMS}, not {self.aim!r}")
+        if self.aim not in (None, AIM_RANDOM, AIM_PLACE, AIM_TABLE, *AIMS, *AIM_PLAINS):
+            raise ValueError(
+                f"aim is None, {AIM_RANDOM}, {AIM_PLACE}, {AIM_TABLE} or one of {AIMS + AIM_PLAINS}, not {self.aim!r}"
+            )
         if (self.aim == AIM_TABLE) != bool(self.aim_table) or any(not 0 <= v <= KEEP for v in self.aim_table):
             raise ValueError(f"aim `table` takes its table (0..{KEEP} per key, {KEEP} keeps the turn), no other aim")
         if self.aim and self.autokey:
@@ -154,7 +167,9 @@ class Rules:
             raise ValueError(f"q_prefix is None or one of {Q_PREFIXES}, not {self.q_prefix!r}")
         if self.q_aim and not self.q_prefix:
             raise ValueError("q_aim needs a q_prefix (the word that jumps)")
-        if self.sign_ops and (len(self.sign_ops) != len(p0.OP_SIGNS) or any(not 0 <= o < len(OPS) for o in self.sign_ops)):
+        if self.sign_ops and (
+            len(self.sign_ops) != len(p0.OP_SIGNS) or any(not 0 <= o < len(OPS) for o in self.sign_ops)
+        ):
             raise ValueError(f"sign_ops: one of {len(OPS)} operations per sign of {p0.OP_SIGNS}")
 
     @property
@@ -166,7 +181,9 @@ class Rules:
         """A compact name (rules_named reads it back): `off`, or parts joined by `,`."""
         parts = []
         if self.column:
-            parts.append(f"col:{self.column}" + (":" + ".".join(map(str, self.column_steps)) if self.column_steps else ""))
+            parts.append(
+                f"col:{self.column}" + (":" + ".".join(map(str, self.column_steps)) if self.column_steps else "")
+            )
         if self.turn:
             parts.append(f"turn:{self.turn}:{self.turn_step}")
         if self.autokey:
@@ -396,9 +413,21 @@ def aim_moves(bound: Bound, family: int, aim: str, table: tuple[int, ...] = ()) 
         target = choice_places(bound, family)
         target = np.where((book >= 0) & (target >= 0), target, turn)
         return ((target - turn) % FAMILY).reshape(-1)
+    if aim in AIM_PLAINS:
+        target = np.where(book >= 0, plain_places(aim)[:, :, None], turn)
+        return ((target - turn) % FAMILY).reshape(-1)
     targets = aim_targets(bound.pieces, aim, table)
     target = np.where(book >= 0, targets[np.maximum(book, 0), turn], turn)
     return ((target - turn) % FAMILY).reshape(-1)
+
+
+@functools.cache
+def plain_places(aim: str) -> np.ndarray:
+    """[68, 17] the place of the row the beak is aimed at after a letter written at a turn, under a rule of AIM_PLAINS."""
+    where = aim.split(".")[1]
+    turn = np.arange(FAMILY, dtype=np.int64)[:, None]
+    quarter = turn // QUARTER if where == "same" else np.full_like(turn, int(where[1]) - 1)
+    return quarter * QUARTER + np.arange(QUARTER, dtype=np.int64)[None, :]
 
 
 def finish_disc(composer: st.Composer, inp: str, ring: int) -> np.ndarray:
@@ -407,7 +436,9 @@ def finish_disc(composer: st.Composer, inp: str, ring: int) -> np.ndarray:
     wheel.require_one_point("wheel_rules")
     pos = composer.position(inp, (f"thread{ring}",))
     texts = wheel.rings[ring].texts
-    out = np.array([texts[i] if alive and i >= 0 else GAP_KEY for i, alive in zip(pos.item.tolist(), pos.alive.tolist())])
+    out = np.array(
+        [texts[i] if alive and i >= 0 else GAP_KEY for i, alive in zip(pos.item.tolist(), pos.alive.tolist())]
+    )
     return out.reshape(len(wheel.settings), st.NP, -1)
 
 
@@ -466,7 +497,12 @@ def program_text(rules: Rules, choices: int, mode: str) -> str:
             line += [choose_z, "  ADD i, z, COL, #4, 0", "  TAB ok, QOK, i", "  BR ok != #0, cgo", "  FAIL", "cgo:"]
             line += ["  TAB s, PLACE, COL", f"  ADD T, s, z, #{QUARTER}, {FAMILY}"]
         else:
-            line += ["  BR COL != #0, cstep", choose_z, f"  ADD T, ZERO, z, #{QUARTER}, {FAMILY}", "  BR ZERO == #0, cdone"]
+            line += [
+                "  BR COL != #0, cstep",
+                choose_z,
+                f"  ADD T, ZERO, z, #{QUARTER}, {FAMILY}",
+                "  BR ZERO == #0, cdone",
+            ]
             line += ["cstep:", "  TAB s, CSTEP, COL", f"  ADD T, T, s, #1, {FAMILY}"]
         line.append("cdone:")
     if line:
@@ -535,7 +571,9 @@ def q_prefix_length(chain: lattices.Chain, prefix: str) -> int:
     return n if n < len(units) else 0
 
 
-def strip_q(sections: list[list[list[lattices.Chain]]], prefix: str | None) -> tuple[list, list[list[int]], list[list[tuple]]]:
+def strip_q(
+    sections: list[list[list[lattices.Chain]]], prefix: str | None
+) -> tuple[list, list[list[int]], list[list[tuple]]]:
     """
     The words without their q prefix (a word whose every spelling starts with it), per word the flag and the units cut.
     """
@@ -617,7 +655,9 @@ class Reading:
         return sum(w is not None for s in self.words for w in s) / max(1, total)
 
 
-def read_family(ctx: Context, bound: Bound, rules: Rules, family: int) -> tuple[list[float], core.Decoded, asm.Compiled]:
+def read_family(
+    ctx: Context, bound: Bound, rules: Rules, family: int
+) -> tuple[list[float], core.Decoded, asm.Compiled]:
     c = compiled(rules, bound, family, "read")
     machine = core.Machine(c, ctx.universe.world(bound.books[family]))
     got = core.sections(machine, ctx.page.built.lattice, ctx.text(c), "best")
@@ -706,7 +746,9 @@ def write(
     if rules.column:
         _, ok = column_tables()
         holes[:, c.holes.index("COL")] = columns
-        holes[:, c.holes.index("QZ")] = [rng.choice([z for z in range(4) if ok[code * 4 + z]] or [0]) for code in columns]
+        holes[:, c.holes.index("QZ")] = [
+            rng.choice([z for z in range(4) if ok[code * 4 + z]] or [0]) for code in columns
+        ]
     flags = [f for section in (q_cut or [[()] * len(s) for s in shape]) for f in section]
     w0 = None
     if rules.q_aim:
@@ -740,9 +782,7 @@ def write(
             t += 1
         sections.append(row)
         truth.append(plains)
-    return Written(
-        [[[lattices.chain_of_units(w)] for w in row] for row in sections], truth, left_out, at, list(starts)
-    )
+    return Written([[[lattices.chain_of_units(w)] for w in row] for row in sections], truth, left_out, at, list(starts))
 
 
 def search_table(

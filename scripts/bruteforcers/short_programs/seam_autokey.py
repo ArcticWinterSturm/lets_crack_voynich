@@ -15,6 +15,9 @@ coverage  Step 0, the filter. Can the short programs under the rule write the wo
             semantics, there over two states, here over the 68 turns). Beside it, by the same code: `bare` the turn
             fixed per paragraph (the program without the step) and `ceiling` any turn for every piece (the most any
             rule that turns the disc between pieces could write).
+            `plain.q1` .. `plain.q4`, `plain.same` (PLAIN_RULES; RemoteFox 10 Nov 2026: "zobáček na 3 nastavíš na "o"
+            ve 2"; the forward sieve of 13 Nov 2026): the turn after a piece is the place of the plain letter that wrote
+            it (wheel_rules.plain_places), so a piece depends on its letter and on the letter before.
   Programs  q1..q4, 1 to MAX_STEPS steps, P-A, bench2 only last (steps.programs), positions deduplicated; outputs
             `item`, `sign` and the 34 fixed cuts; programs that write the plain text left out; books deduplicated by
             fingerprint over the four families.
@@ -71,7 +74,8 @@ PAGES = ("f58r", "f66r")
 OUTPUTS = ("item", "sign", *st.FIXED_CUTS)
 RULES = (*wr.AIMS, "bare", "ceiling")
 PLACE_RULES = (wr.AIM_PLACE, "bare")
-STEP_RULES = (*wr.AIMS, wr.AIM_PLACE)
+PLAIN_RULES = (*wr.AIM_PLAINS, "bare", "ceiling")
+STEP_RULES = (*wr.AIMS, wr.AIM_PLACE, *wr.AIM_PLAINS)
 GAP = "none"
 BATCH = 128
 SHOWN = 3
@@ -115,7 +119,9 @@ def parse_args() -> argparse.Namespace:
     cov.add_argument("--parts", type=int, default=1)
     cov.add_argument("--limit", type=int, default=0, help="only the first n positions of the part (a timing probe)")
     cov.add_argument("--rows", required=True, help="jsonl: one row per distinct book")
-    cov.add_argument("--rules", type=lambda s: s.split(","), default=list(RULES), help=f"of RULES or {PLACE_RULES}")
+    cov.add_argument(
+        "--rules", type=lambda s: s.split(","), default=list(RULES), help=f"of RULES, {PLACE_RULES} or {PLAIN_RULES}"
+    )
     summ = sub.add_parser("summarise")
     summ.add_argument("files", nargs="+")
     sea = sub.add_parser("seam")
@@ -256,6 +262,9 @@ class PageWords:
                 moves = None
             elif rule == wr.AIM_PLACE:
                 moves = transitions(books, places, needed, len(universe.pieces))
+            elif rule in wr.AIM_PLAINS:
+                after = [[wr.plain_places(rule)] * len(families) for families in books]
+                moves = transitions(books, after, needed, len(universe.pieces))
             else:
                 moves = moves_of(universe, needed, rule, table)
             per = self.written(has, alive, index, rule, moves)
