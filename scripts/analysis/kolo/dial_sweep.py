@@ -39,6 +39,7 @@ from __future__ import annotations
 import sys
 import json
 import time
+import random
 import hashlib
 import argparse
 import resource
@@ -54,7 +55,10 @@ from box import sources
 from box.wheel import cut
 from box.wheel import knife
 from box.wheel import dialing
+from box.control import streams
 from analysis.kolo import dial_sieve as ds
+from analysis.kolo.line_ways import SEED
+from analysis.kolo.line_ways import dealt
 from analysis.kolo.knife_sieve import Text
 
 JOB = "dial_sweep"
@@ -82,7 +86,8 @@ def main() -> None:
     if args.command == "run":
         run(args, text)
     if args.command == "summary":
-        print(describe_runs([Path(name) for name in args.files], args.show))
+        rngs = [streams.rng(SEED, "dial_sweep", "dealt", args.pages, draw) for draw in range(args.deals)]
+        print(describe_runs(text, [Path(name) for name in args.files], args.show, rngs))
     if args.command == "read":
         print(describe_read(text, ds.procedure_of(args.key), args.only))
 
@@ -103,6 +108,9 @@ def parse_args() -> argparse.Namespace:
     summary = commands.add_parser("summary", help="over the checkpoints of finished jobs: words in rows against letters told apart")
     summary.add_argument("files", nargs="+")
     summary.add_argument("--show", type=int, default=SHOWN)
+    summary.add_argument(
+        "--deals", type=int, default=0, help="per procedure shown, the same count with the words of every page dealt anew over its lines, so many times"
+    )
     reader = commands.add_parser("read", help="what one procedure writes, line by line, and the words it does not")
     reader.add_argument("--key", required=True, help="the procedure as `summary` prints it: dials.first.part of 3.part of 4")
     reader.add_argument("--only", default="", help="only the lines whose name begins so, as f66r")
@@ -349,7 +357,7 @@ def other(ring: int) -> int:
     return ds.DISCS[1 - ds.DISCS.index(ring)]
 
 
-def describe_runs(files: list[Path], show: int) -> str:
+def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Random]) -> str:
     """Over finished jobs: how the procedures lie between writing the words and being told apart, and the best by both."""
     records = [json.loads(path.read_bytes()) for path in files]
     found: dict[str, dict] = {}
@@ -373,10 +381,21 @@ def describe_runs(files: list[Path], show: int) -> str:
         f"\nthe most of both at once (the smaller of the two shares): {both.max():.3f}; the most words {rows.max():.3f}, the most apart {apart.max():.3f}"
     )
     keys = list(found)
+    mixed = [dealt(text, rng) for rng in rngs]
     out.append(f"\nthe {show} procedures with most of both:")
+    if mixed:
+        out.append(
+            f"(dealt: the words in rows with the words of every page dealt anew over its lines, {len(mixed)} deals; what the order of the text adds is the difference)"
+        )
     for at in np.argsort(-both)[:show]:
+        procedure = ds.procedure_of(keys[at])
         out.append(f"\n  key {keys[at]}: {ds.Score(**found[keys[at]]).describe()}")
-        out.append(f"  {ds.procedure_of(keys[at]).describe()}")
+        if mixed:
+            drawn = [scored(procedure, one).in_rows for one in mixed]
+            out.append(
+                f"    dealt: mean {sum(drawn) / len(drawn):.1f}, {min(drawn)} to {max(drawn)}; deals with as many words in rows as the text or more: {sum(1 for one in drawn if one >= found[keys[at]]['in_rows'])} of {len(drawn)}"
+            )
+        out.append(f"  {procedure.describe()}")
     return "\n".join(out)
 
 
