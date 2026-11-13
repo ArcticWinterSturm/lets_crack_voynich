@@ -96,3 +96,14 @@ def test_a_line_counts_its_words_in_a_row_and_frees_the_standing_at_a_bench(monk
     assert ds.line_cover(program, [written, bench, other, written]) == (3, 0, 2)
     assert ds.row_length(program, [written, other, (("x",),), written]) == 2
     assert ds.row_length(program, [written, only_anew]) == 1
+
+
+def test_capacity_counts_the_letters_written_and_those_told_apart(monkeypatch):
+    ring_3 = cells_of({(sign_3, sign_4): piece for sign_4 in range(ds.SIGNS) for sign_3, piece in ((0, QOK), (1, QOK), (2, EODY))})
+    ring_4 = cells_of({})
+    monkeypatch.setattr(ds, "exact_cells", lambda part, setting: {"three": ring_3, "four": ring_4}[part])
+
+    written, apart = ds.capacity(ds.Program(None, 3, "three", "four"))
+
+    assert written == round(3 / 34, 4)
+    assert apart == round(1 / 34, 4)

@@ -45,6 +45,8 @@ import hashlib
 import argparse
 import functools
 import itertools
+import collections
+import dataclasses
 from typing import Iterator
 from pathlib import Path
 from dataclasses import dataclass
@@ -107,6 +109,8 @@ def main() -> None:
     print(f"a disc is set on a letter when its dial lies {'anywhere on the sign' if args.on == SIGN else 'on the middle of the sign'}")
     if args.command == "line":
         print(describe_line(text, args.name, args.words, args.show))
+    if args.command == "read":
+        print(describe_read(text, program_of(args.key), args.only))
     if args.command == "list":
         listing = {
             "listing": listing_registration(args),
@@ -130,6 +134,9 @@ def parse_args() -> argparse.Namespace:
     line.add_argument("--name", required=True, help="the line, as f66r.54")
     line.add_argument("--words", type=int, default=4, help="how many words from the start of the line a program must write")
     line.add_argument("--show", type=int, default=SHOWN)
+    reader = commands.add_parser("read", help="what one program writes, line by line, and the words it does not")
+    reader.add_argument("--key", required=True, help="the program as `line` prints it: setting.first.part of 3.part of 4")
+    reader.add_argument("--only", default="", help="only the lines whose name begins so, as f66r")
     runner = commands.add_parser("run", help="a job of the pool: the procedures that write the anchor line's start, each over all the pages")
     jobs = commands.add_parser("jobs", help="the lines of the job file")
     lister = commands.add_parser("list", help="the procedures the anchor lists, kept as the file the jobs read (scripts/" + LISTED + ")")
@@ -148,7 +155,7 @@ def parse_args() -> argparse.Namespace:
     summary = commands.add_parser("summary", help="over the checkpoints of finished jobs: the procedures by what they write over the pages")
     summary.add_argument("files", nargs="+")
     summary.add_argument("--show", type=int, default=SHOWN)
-    for command in (line, runner, jobs, lister, summary):
+    for command in (line, reader, runner, jobs, lister, summary):
         command.add_argument("--pages", default=PAGES)
         command.add_argument("--on", choices=(SIGN, MIDDLE), default=SIGN, help="the dial lies anywhere on the letter's sign, or on its middle")
     return parser.parse_args()
@@ -261,7 +268,31 @@ def scored(procedure: Procedure, text: Text) -> Score:
         alone += best[1]
         longest = max(longest, best[2])
         starts += len(words) >= START_WORDS and any(row_length(program, words[:START_WORDS]) == START_WORDS for program in programs)
-    return Score(len(text.lines), open_words, in_rows, alone, starts, longest)
+    written, apart = max((capacity(program) for program in programs), key=lambda one: (one[1], one[0]))
+    return Score(len(text.lines), open_words, in_rows, alone, starts, longest, written, apart)
+
+
+def capacity(program: Program) -> tuple[float, float]:
+    """
+    With the dials on the middles of the signs (one piece per standing): of the 17 letters of a disc at each standing
+    of the other disc, the share that writes a piece, and the share whose piece no other letter of the disc writes
+    there (a reader with the wheel tells those apart). Both discs together.
+    """
+    of_3 = exact_cells(program.part_3, program.setting)
+    of_4 = exact_cells(program.part_4, program.setting)
+    rows = [[of_3[sign][other] for sign in range(SIGNS)] for other in range(SIGNS)] + [list(row) for row in of_4]
+    written = apart = 0
+    for row in rows:
+        pieces = [next(iter(cell)) for cell in row if cell]
+        written += len(pieces)
+        apart += sum(1 for piece in pieces if pieces.count(piece) == 1)
+    return round(written / (len(rows) * SIGNS), 4), round(apart / (len(rows) * SIGNS), 4)
+
+
+def exact_cells(part: Part, setting: Setting) -> Cells:
+    """Part.cells with the dials on the middles of the signs, whatever the run's mode."""
+    full = whole_table(part, setting.dial(part.blade.marker.ring), setting.dial(part.blade.ring), MIDDLE)
+    return sliced(full, part, setting)
 
 
 def line_cover(program: Program, words: list[tuple[knife.Letters, ...]]) -> tuple[int, int, int]:
@@ -353,6 +384,56 @@ def describe_runs(text: Text, files: list[Path], show: int) -> str:
     return "\n".join(out)
 
 
+def program_key(program: Program) -> str:
+    """A program as places in the lists of this code: setting.first.part of 3.part of 4."""
+    return f"{settings().index(program.setting)}.{program.first}.{parts_of(3).index(program.part_3)}.{parts_of(4).index(program.part_4)}"
+
+
+def program_of(key: str) -> Program:
+    setting, first, part_3, part_4 = (int(one) for one in key.split("."))
+    return Program(settings()[setting], first, parts_of(3)[part_3], parts_of(4)[part_4])
+
+
+def describe_read(text: Text, program: Program, only: str) -> str:
+    """
+    The lines as the program writes them: a word as it stands when it is written from a standing the word before
+    ended on, `//` in front of a word written only from a new standing, `-` in front of a word not written, a word
+    with a bench or with a sign off the wheel in brackets. Then the words not written, the most frequent first.
+    """
+    out = [program.describe(), ""]
+    missed: collections.Counter[str] = collections.Counter()
+    for name, line in zip(text.names, text.lines):
+        if not name.startswith(only):
+            continue
+
+        shown = []
+        standings = EVERYWHERE
+        for token in line:
+            spellings = text.types[text.type_of[token]]
+            word = text.words[token]
+            if not spellings or benched(spellings):
+                shown.append(f"[{word}]")
+                standings = EVERYWHERE
+                continue
+
+            ends = program.written(spellings, standings)
+            if ends:
+                shown.append(word)
+                standings = ends
+                continue
+
+            anew = program.written(spellings, EVERYWHERE)
+            shown.append(f"// {word}" if anew else f"-{word}")
+            missed[word] += not anew
+            standings = anew or EVERYWHERE
+        out.append(f"{name:10s} {' '.join(shown)}")
+    out.append("")
+    out.append(
+        f"not written, {sum(missed.values())} words of {len(missed)} kinds: " + ", ".join(f"{word} {count}" for word, count in missed.most_common(80) if count)
+    )
+    return "\n".join(out)
+
+
 def describe_line(text: Text, name: str, count: int, show: int) -> str:
     if name not in text.names:
         raise ValueError(f"no line {name} in the pages read")
@@ -379,7 +460,7 @@ def describe_line(text: Text, name: str, count: int, show: int) -> str:
     out.append("(a word is written from a standing the word before ended on; the standing is free at a line's start and after a word not written):")
     for cover, reached, program in scored:
         out.append(f"\n  the line: {reached} of {len(whole)} words in a row; the pages: {cover.describe()}")
-        out.append(f"  {program.describe()}")
+        out.append(f"  key {program_key(program)}: {program.describe()}")
         out.append(f"    {name}: " + " | ".join(spelled(program, whole[: max(reached, count)])))
     return "\n".join(out)
 
@@ -539,15 +620,20 @@ class Part:
     def cells(self, setting: Setting) -> Cells:
         """[sign of ring 3's letter][sign of ring 4's letter] the pieces that can be copied at that standing (one, with the dials on the middles)."""
         full = whole_table(self, setting.dial(self.blade.marker.ring), setting.dial(self.blade.ring), DIAL_LIES_ON)
-        rows = []
-        for sign_3 in range(SIGNS):
-            at = {3: setting.place(3, sign_3)}
-            row = []
-            for sign_4 in range(SIGNS):
-                at[4] = setting.place(4, sign_4)
-                row.append(full[at.get(self.blade.marker.ring, 0)][at.get(self.blade.ring, 0)])
-            rows.append(tuple(row))
-        return tuple(rows)
+        return sliced(full, self, setting)
+
+
+def sliced(full: Cells, part: Part, setting: Setting) -> Cells:
+    """Out of a table over the 68 places of each disc, the 17 by 17 standings of the setting's quarters."""
+    rows = []
+    for sign_3 in range(SIGNS):
+        at = {3: setting.place(3, sign_3)}
+        row = []
+        for sign_4 in range(SIGNS):
+            at[4] = setting.place(4, sign_4)
+            row.append(full[at.get(part.blade.marker.ring, 0)][at.get(part.blade.ring, 0)])
+        rows.append(tuple(row))
+    return tuple(rows)
 
 
 @dataclass(frozen=True)
@@ -643,7 +729,11 @@ class Procedure:
 
 @dataclass(frozen=True)
 class Score:
-    """A procedure over the pages, the quarters free per line: lines, words without a bench, words in rows, words only from a new standing, lines whose start is written, the longest row."""
+    """
+    A procedure over the pages, the quarters free per line: lines, words without a bench, words in rows, words only
+    from a new standing, lines whose start is written, the longest row; and under its best quarters the share of
+    standings at which a letter writes a piece and at which a reader tells it apart (capacity).
+    """
 
     lines: int
     open: int
@@ -651,14 +741,17 @@ class Score:
     alone: int
     starts: int
     longest: int
+    written: float
+    apart: float
 
-    def as_record(self) -> dict[str, int]:
-        return {"lines": self.lines, "open": self.open, "in_rows": self.in_rows, "alone": self.alone, "starts": self.starts, "longest": self.longest}
+    def as_record(self) -> dict[str, int | float]:
+        return dataclasses.asdict(self)
 
     def describe(self) -> str:
         return (
             f"written in rows {self.in_rows} of {self.open} words without a bench ({self.in_rows / self.open:.3f}), {self.alone} more only from a new standing; "
-            f"the first {START_WORDS} words of {self.starts} of {self.lines} lines; longest row {self.longest}"
+            f"the first {START_WORDS} words of {self.starts} of {self.lines} lines; longest row {self.longest}; "
+            f"with the dials on the middles a letter writes a piece at {self.written:.2f} of the standings and is told apart at {self.apart:.2f}"
         )
 
 
