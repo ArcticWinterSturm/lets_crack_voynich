@@ -1,5 +1,23 @@
 # 2026-11-13 dial_seam
 
+```toml
+jmeno = "dial_seam"
+datum = 2026-11-13
+co = "Šev z jednoho nastavení dvou otočných disků (kolo `12|3|4`, hypotéza agentky kola po I314 až I319): při jedné poloze disků jedna část kola opíše kus, kterým slovo končí, a jiná kus, kterým začíná další."
+otazka = "Dává jedno nastavení dvou otočných disků konec jednoho slova i začátek dalšího?"
+mira = "Pro každou dvojici z 576 částí `dial_sieve.parts_of` (část pro konec, část pro začátek; 331 776 dvojic, počítáno 149 782): ze sousedství v řádku, kde první slovo končí kusem první části a druhé začíná kusem druhé, podíl těch, kde oba kusy leží pod noži při jedné poloze disků; text minus 20 rozdání řádků jako z."
+nula = "Táž dvojice s polohami části pro začátek pootočenými proti části pro konec o vylosovaný krok na každém disku (5 losů); všechny značky na vylosovaných úhlech (`--marks-draw`, 3 losy); rozdané řádky uvnitř míry."
+kontrola = "tests/analysis/test_dial_seam.py; zasazený text ne"
+skript = "scripts/analysis/kolo/dial_seam.py"
+commit = "viz git log"
+verdikt = "ne: kolo, jak je, nedrží sousedství textu líp než značky na vylosovaných úhlech; jediný přebytek nad pootočenými (oba kusy pod jedním nožem) je stejný i se značkami kdekoli"
+vysledek = "Dvojic se z ≥ 5: kolo 960, pootočené 782 až 871, značky na vylosovaných úhlech 933 až 1 085. Pod jedním nožem kolo 112 proti pootočeným 18 až 35, ale se značkami kdekoli 111 až 117: podobnost sousedních slov viděná přes položky kola, ne krok písaře."
+fakta = ["I320"]
+soubory = ["dial_seam_dials0_run.txt", "dial_seam_dials0_marks1_run.txt", "dial_seam_dials0_marks2_run.txt", "dial_seam_dials0_marks3_run.txt", "dial_seam_dials13_run.txt"]
+data_v_gitu = true
+vyplneno = "ručně (zápis, 14. 11. 2026)"
+```
+
 **Otázka.** Dává jedno nastavení dvou otočných disků konec jednoho slova i začátek dalšího? Hypotéza agentky kola z 13. 11. 2026 po várkách `dial_sweep` (I314 až I319): tam má každý kus vlastní písmeno a to je bez klíče volné, takže žádný postup nedrží text nad jeho rozdanými řádky; šev by udělal krok, kde hranice slova leží uvnitř toho, co dá jedno nastavení. RemoteFox k rozběhnuté zkoušce (13. 11. ~23:25): „no, to je .. k cemu?“; dopočítána a zapsána, dál se na ní nestaví.
 
 **Verdikt: ne.** Kolo, jak je, nedrží sousedství textu líp než kola se značkami na vylosovaných úhlech. Nad týmiž kusy pootočenými proti sobě vyčnívá jen jedna třída dvojic (oba kusy pod jedním nožem, tedy dvě půlky téže položky) a ta vyčnívá stejně při značkách kdekoli: je to podobnost sousedních slov viděná přes položky kola, které vypadají jako slova knihy, ne krok písaře.

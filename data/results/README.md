@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-768 běhů, 45 obalů rodin; výsledek zapsaný u 460, „nezapsáno“ u 308.
+769 běhů, 45 obalů rodin; výsledek zapsaný u 461, „nezapsáno“ u 308.
 
 ## 2026-11-13
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [dial_seam](2026-11-13_dial_seam/README.md) | — | ne: kolo, jak je, nedrží sousedství textu líp než značky na vylosovaných úhlech; jediný přebytek nad pootočenými (oba kusy pod jedním nožem) je stejný i se značkami kdekoli | I320 | `scripts/analysis/kolo/dial_seam.py` |
 | [dial_sieve](2026-11-13_dial_sieve/README.md) | — | ne, i s nulou: značky na vylosovaných úhlech dají přes celý tvar totéž co zvláštní znaky jako značky (5 losů), takže čitelné abecedy nejsou nález o značkách; zlom na `ch` na značkách nestojí a platí. Dříve: ne pro tvar „dva disky, jeden nůž a jeden druh kusu na disk“: z 4 198 400 postupů nemá žádný zároveň aspoň 0,7 slov stránek a aspoň 0,5 rozeznatelných písmen; čitelné abecedy napíšou polovinu slov a nepíšou hlavně slova s `ch`. První várka `dial_sieve.py run` (čtvrtina řady pevná pro disk na celý řádek) nejela, běžel jen její zkušební díl: není to výsledek | I314, I315, I316, I317, I318, I319 | `scripts/analysis/kolo/dial_sweep.py (run, jobs, summary, read); scripts/analysis/kolo/dial_sieve.py (line, read, list, run, jobs, summary); scripts/box/wheel/dialing.py` |
 | [forward_sieve](2026-11-13_forward_sieve/README.md) | — | ne pro pevnou tabulku; ne pro roh se stavem (jeden otočný díl, jeden výstupní prstenec) | I299, I300 | `scripts/bruteforcers/short_programs/forward_sieve.py; scripts/bruteforcers/short_programs/seam_autokey.py (pravidlo plain.* ve wheel_rules.py)` |
 | [practical_today](2026-11-13_practical_today/README.md) | — | beze změny proti 3. 11. | — | `scripts/bruteforcers/short_programs/practical.py` |
