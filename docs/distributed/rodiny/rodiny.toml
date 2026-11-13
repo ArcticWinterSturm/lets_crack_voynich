@@ -1898,6 +1898,17 @@ remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadra
 agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
 
 [[family]]
+id = "dial_sieve"
+pattern = '^dial_sieve_\d{4}$'
+title = "dial sieve · two discs · line starts"
+description = "two discs set by letters on the wheel 12|3|4: per line of his pages the programs (a dial per turning disc and its quarter of the row, the discs in turn, one knife and kind of piece per disc) that write the line's first words one after another, and how far along the line they go; no key is searched, a necessary condition without filler"
+writeup = ""
+status = "reads"
+note = "scripts/analysis/kolo/dial_sieve.py (run / jobs / summary / line), module scripts/box/wheel/dialing.py; jobs data/dial_sieve_jobs.txt, names dial_sieve_NNNN. Read out by dial_sieve.py summary over the checkpoints."
+remotefox = "„co když prostě nastavíš něco (budu říkat zobáček, ale třeba to není zobáček …) na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na \"o\" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš uříznout z kterého slova“ (10. 11. 2026); „určitě se nenastavují na uhel, ale na znak“ (10. 11.); „souhlasim s navrhem“ (13. 11., k návrhu agentky kola: druhý disk zůstane, kde ho nechalo písmeno předtím, značka jednoho disku řeže prstenec druhého); „jak to chapu to chceme dostat do poolu“ (13. 11.)."
+agent = "Kolo 12|3|4, řada stojí; značka nastavení = zvláštní znak prstence (knife.SPECIAL); písmena jednoho disku v jedné čtvrtině řady; disky se střídají a slovo začíná vždy týmž diskem; jeden nůž a jeden druh kusu na disk; značka leží kdekoli na znaku písmene (--on sign), přesný střed je přepínač; lavice s vysokým znakem a nenapsané slovo uvolní polohu; začátek řádku = první 3 slova (agentka kola 13. 11. 2026)."
+
+[[family]]
 id = "thread_envelope"
 pattern = '^thread_envelope_\d{4}$'
 title = "thread envelope · last layer · 12|34+"
