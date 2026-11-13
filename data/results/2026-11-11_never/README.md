@@ -25,6 +25,8 @@ RemoteFox 11. 11. ~15:20: „pokud slova nejdou napsat nikdy, neco nechapeme na 
 
 ## Co mají společného
 
+Tabulka je po slovech textu (1 135: 160 nikdy nenapsaných a 975 ostatních), ne po členech řad (1 175, z toho 161 nikdy); spočítaná 11. 11. mimo výpis.
+
 | | nikdy nenapsaná (160) | ostatní (975) |
 |---|---|---|
 | `ch` nebo `sh` jinde než na začátku | 58 % | 14 % |
