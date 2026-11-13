@@ -1,0 +1,6 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+{"positions": 1176, "part": 0, "parts": 2, "positions_here": 588}
+{"books": 10660, "dropped_plain_text_programs": 6841}
