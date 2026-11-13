@@ -1,0 +1,9 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+a disc is set on a letter when its dial lies anywhere on the sign
+dial_sieve dial_sieve/1 registration d385ae461c2047f9; anchor f66r.54, its first 4 words: 17321 procedures; part 0/2887: 6
+0.3.1.1: in rows 864 of 1082, starts 61 of 134; 29 s
+11.3.20.4: in rows 154 of 1082, starts 1 of 134; 51 s
+14.4.196.65: in rows 369 of 1082, starts 2 of 134; 82 s
+17.4.81.1: in rows 862 of 1082, starts 70 of 134; 114 s
+3.3.33.57: in rows 854 of 1082, starts 58 of 134; 151 s
+6.4.209.65: in rows 793 of 1082, starts 52 of 134; 184 s

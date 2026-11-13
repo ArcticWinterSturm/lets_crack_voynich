@@ -1,0 +1,3 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+a disc is set on a letter when its dial lies anywhere on the sign
+17321 procedures write the first 4 words of f66r.54; kept in ../scripts/dial_sieve_anchor.json

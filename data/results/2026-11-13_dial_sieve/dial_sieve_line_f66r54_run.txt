@@ -1,0 +1,185 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+line f66r.54, the first 4 words: qokeeody qokeody qokeody qokar
+programs of the shape 67174400; programs that write these words one after another: 284
+
+by the words of the pages written in rows (a word written from a standing the word before ended on; free at a line's start and after a word not written):
+
+  written in rows 447 of 1082 words without a bench (0.41), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r3:18 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on @170; q3) + e (r4 on x q4) + o (r3 on m q3) + d (r4 on k q4) + y (r3 on y q3) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on @170; q3) + o (r4 on @171; q4) + d (r3 on s q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on @170; q3) + o (r4 on @171; q4) + d (r3 on s q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + a (r3 on @169;v q3) + r (r4 on r q4)
+
+  written in rows 434 of 1082 words without a bench (0.40), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @169;v r2:60 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on o q2) + k (r4 on e q4) + e (r3 on r q2) + e (r4 on x q4) + o (r3 on o q2) + d (r4 on k q4) + y (r3 on t q2) | q (r4 on p q4) + o (r3 on o q2) + k (r4 on e q4) + e (r3 on r q2) + o (r4 on o q4) + d (r3 on d q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on o q2) + k (r4 on e q4) + e (r3 on r q2) + o (r4 on o q4) + d (r3 on d q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on o q2) + k (r4 on e q4) + a (r3 on e q2) + r (r4 on r q4)
+
+  written in rows 433 of 1082 words without a bench (0.40), 0 more only from a new standing; longest row 7; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r4:33 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on l q1) + k (r4 on e q4) + e (r3 on @171; q1) + e (r4 on x q4) + o (r3 on k q1) + d (r4 on k q4) + y (r3 on d q1) | q (r4 on p q4) + o (r3 on l q1) + k (r4 on e q4) + e (r3 on @171; q1) + o (r4 on @171; q4) + d (r3 on @170; q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on l q1) + k (r4 on e q4) + e (r3 on @171; q1) + o (r4 on @171; q4) + d (r3 on @170; q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on l q1) + k (r4 on e q4) + a (r3 on r q1) + r (r4 on r q4)
+
+  written in rows 417 of 1082 words without a bench (0.39), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @170; r2:29 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on t q2) + e (r4 on x q4) + o (r3 on k q2) + d (r4 on k q4) + y (r3 on @171; q2) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on t q2) + o (r4 on o q4) + d (r3 on s q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on t q2) + o (r4 on o q4) + d (r3 on s q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + a (r3 on @169;v q2) + r (r4 on r q4)
+
+  written in rows 413 of 1082 words without a bench (0.38), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:56 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on f q1) + e (r4 on x q4) + o (r3 on m q1) + d (r4 on k q4) + y (r3 on d q1) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on f q1) + o (r4 on o q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on f q1) + o (r4 on o q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + a (r3 on o q1) + r (r4 on r q4)
+
+  written in rows 413 of 1082 words without a bench (0.38), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r2:4 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on m q2) + e (r4 on x q4) + o (r3 on k q2) + d (r4 on k q4) + y (r3 on l q2) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on m q2) + o (r4 on o q4) + d (r3 on s q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on m q2) + o (r4 on o q4) + d (r3 on s q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + a (r3 on r q2) + r (r4 on r q4)
+
+  written in rows 411 of 1082 words without a bench (0.38), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @171; r2:13 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on x q3) + e (r4 on x q4) + o (r3 on m q3) + d (r4 on k q4) + y (r3 on @172; q3) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on x q3) + o (r4 on o q4) + d (r3 on @170; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on x q3) + o (r4 on o q4) + d (r3 on @170; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + a (r3 on l q3) + r (r4 on r q4)
+
+  written in rows 402 of 1082 words without a bench (0.37), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:56 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on @170; q2) + k (r4 on e q4) + e (r3 on k q2) + e (r4 on x q4) + o (r3 on @170; q2) + d (r4 on k q4) + y (r3 on o q2) | q (r4 on p q4) + o (r3 on @170; q2) + k (r4 on e q4) + e (r3 on k q2) + o (r4 on o q4) + d (r3 on t q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q2) + k (r4 on e q4) + e (r3 on k q2) + o (r4 on o q4) + d (r3 on t q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q2) + k (r4 on e q4) + a (r3 on d q2) + r (r4 on r q4)
+
+  written in rows 400 of 1082 words without a bench (0.37), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r2:21 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on r q2) + k (r4 on e q4) + e (r3 on @170; q2) + e (r4 on x q4) + o (r3 on r q2) + d (r4 on k q4) + y (r3 on s q2) | q (r4 on p q4) + o (r3 on r q2) + k (r4 on e q4) + e (r3 on @170; q2) + o (r4 on o q4) + d (r3 on @172; q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q2) + k (r4 on e q4) + e (r3 on @170; q2) + o (r4 on o q4) + d (r3 on @172; q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q2) + k (r4 on e q4) + a (r3 on k q2) + r (r4 on r q4)
+
+  written in rows 396 of 1082 words without a bench (0.37), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @171; r2:30 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on k q1) + k (r4 on e q4) + e (r3 on o q1) + e (r4 on x q4) + o (r3 on k q1) + d (r4 on k q4) + y (r3 on @171; q1) | q (r4 on p q4) + o (r3 on k q1) + k (r4 on e q4) + e (r3 on o q1) + o (r4 on o q4) + d (r3 on v q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q1) + k (r4 on e q4) + e (r3 on o q1) + o (r4 on o q4) + d (r3 on v q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q1) + k (r4 on e q4) + a (r3 on @172; q1) + r (r4 on r q4)
+
+  written in rows 391 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 6; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r3:30 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on @171; q1) + e (r4 on x q4) + o (r3 on v q1) + d (r4 on k q4) + y (r3 on e q1) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on @171; q1) + o (r4 on s q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + e (r3 on @171; q1) + o (r4 on s q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q1) + k (r4 on e q4) + a (r3 on s q1) + r (r4 on r q4)
+
+  written in rows 386 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:5 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + e (r4 on x q4) + o (r3 on t q2) + d (r4 on k q4) + y (r3 on d q2) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + o (r4 on o q4) + d (r3 on y q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + o (r4 on o q4) + d (r3 on y q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + a (r3 on v q2) + r (r4 on r q4)
+
+  written in rows 386 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 4, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:39 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on t q4) + k (r4 on e q4) + e (r3 on p q4) + e (r4 on x q4) + o (r3 on t q4) + d (r4 on k q4) + y (r3 on x q4) | q (r4 on p q4) + o (r3 on t q4) + k (r4 on e q4) + e (r3 on p q4) + o (r4 on o q4) + d (r3 on y q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q4) + k (r4 on e q4) + e (r3 on p q4) + o (r4 on o q4) + d (r3 on y q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q4) + k (r4 on e q4) + a (r3 on r q4) + r (r4 on r q4)
+
+  written in rows 386 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r1:0 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + e (r4 on x q4) + o (r3 on t q2) + d (r4 on k q4) + y (r3 on d q2) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + o (r4 on o q4) + d (r3 on y q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + e (r3 on f q2) + o (r4 on o q4) + d (r3 on y q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q2) + k (r4 on e q4) + a (r3 on v q2) + r (r4 on r q4)
+
+  written in rows 386 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 4, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @172; r2:33 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + e (r4 on x q4) + o (r3 on @170; q4) + d (r4 on k q4) + y (r3 on x q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + o (r4 on o q4) + d (r3 on p q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + o (r4 on o q4) + d (r3 on p q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + a (r3 on d q4) + r (r4 on r q4)
+
+  written in rows 386 of 1082 words without a bench (0.36), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 4, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:22 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + e (r4 on x q4) + o (r3 on @170; q4) + d (r4 on k q4) + y (r3 on x q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + o (r4 on o q4) + d (r3 on p q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + e (r3 on t q4) + o (r4 on o q4) + d (r3 on p q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @170; q4) + k (r4 on e q4) + a (r3 on d q4) + r (r4 on r q4)
+
+  written in rows 384 of 1082 words without a bench (0.35), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 4, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @171; r2:30 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on @169;v q4) + k (r4 on e q4) + e (r3 on v q4) + e (r4 on x q4) + o (r3 on @169;v q4) + d (r4 on k q4) + y (r3 on o q4) | q (r4 on p q4) + o (r3 on @169;v q4) + k (r4 on e q4) + e (r3 on v q4) + o (r4 on o q4) + d (r3 on x q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @169;v q4) + k (r4 on e q4) + e (r3 on v q4) + o (r4 on o q4) + d (r3 on x q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @169;v q4) + k (r4 on e q4) + a (r3 on r q4) + r (r4 on r q4)
+
+  written in rows 377 of 1082 words without a bench (0.35), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r2:21 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on x q3) + e (r4 on x q4) + o (r3 on t q3) + d (r4 on k q4) + y (r3 on d q3) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on x q3) + o (r4 on o q4) + d (r3 on @170; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + e (r3 on x q3) + o (r4 on o q4) + d (r3 on @170; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on t q3) + k (r4 on e q4) + a (r3 on o q3) + r (r4 on r q4)
+
+  written in rows 377 of 1082 words without a bench (0.35), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:22 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on k q3) + e (r4 on x q4) + o (r3 on s q3) + d (r4 on k q4) + y (r3 on r q3) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on k q3) + o (r4 on o q4) + d (r3 on m q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on k q3) + o (r4 on o q4) + d (r3 on m q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + a (r3 on l q3) + r (r4 on r q4)
+
+  written in rows 377 of 1082 words without a bench (0.35), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:30 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @170; r2:46 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on y q2) + k (r4 on e q4) + e (r3 on @169;v q2) + e (r4 on x q4) + o (r3 on y q2) + d (r4 on k q4) + y (r3 on r q2) | q (r4 on p q4) + o (r3 on y q2) + k (r4 on e q4) + e (r3 on @169;v q2) + o (r4 on o q4) + d (r3 on e q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on y q2) + k (r4 on e q4) + e (r3 on @169;v q2) + o (r4 on o q4) + d (r3 on e q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on y q2) + k (r4 on e q4) + a (r3 on l q2) + r (r4 on r q4)
+
+  written in rows 377 of 1082 words without a bench (0.35), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:30 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @171; r2:64 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on @169;v q3) + e (r4 on x q4) + o (r3 on s q3) + d (r4 on k q4) + y (r3 on r q3) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on @169;v q3) + o (r4 on o q4) + d (r3 on @171; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + e (r3 on @169;v q3) + o (r4 on o q4) + d (r3 on @171; q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on s q3) + k (r4 on e q4) + a (r3 on l q3) + r (r4 on r q4)
+
+  written in rows 367 of 1082 words without a bench (0.34), 0 more only from a new standing; longest row 6; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r3:30 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on r q3) + k (r4 on e q4) + e (r3 on k q3) + e (r4 on x q4) + o (r3 on o q3) + d (r4 on k q4) + y (r3 on d q3) | q (r4 on p q4) + o (r3 on r q3) + k (r4 on e q4) + e (r3 on k q3) + o (r4 on v q4) + d (r3 on o q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q3) + k (r4 on e q4) + e (r3 on k q3) + o (r4 on v q4) + d (r3 on o q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q3) + k (r4 on e q4) + a (r3 on d q3) + r (r4 on r q4)
+
+  written in rows 361 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on x r2:39 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + e (r4 on x q4) + o (r3 on p q3) + d (r4 on k q4) + y (r3 on @170; q3) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + o (r4 on o q4) + d (r3 on @169;v q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + o (r4 on o q4) + d (r3 on @169;v q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + a (r3 on m q3) + r (r4 on r q4)
+
+  written in rows 361 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:30 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @172; r2:16 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + e (r4 on x q4) + o (r3 on p q3) + d (r4 on k q4) + y (r3 on @170; q3) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + o (r4 on o q4) + d (r3 on @169;v q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + e (r3 on @171; q3) + o (r4 on o q4) + d (r3 on @169;v q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on p q3) + k (r4 on e q4) + a (r3 on m q3) + r (r4 on r q4)
+
+  written in rows 359 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r4:1 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on d q1) + k (r4 on e q4) + e (r3 on o q1) + e (r4 on x q4) + o (r3 on m q1) + d (r4 on k q4) + y (r3 on r q1) | q (r4 on p q4) + o (r3 on d q1) + k (r4 on e q4) + e (r3 on o q1) + o (r4 on s q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on d q1) + k (r4 on e q4) + e (r3 on o q1) + o (r4 on s q4) + d (r3 on s q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on d q1) + k (r4 on e q4) + a (r3 on t q1) + r (r4 on r q4)
+
+  written in rows 359 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 1, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r1:35 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on v q1) + k (r4 on e q4) + e (r3 on @169;v q1) + e (r4 on x q4) + o (r3 on v q1) + d (r4 on k q4) + y (r3 on y q1) | q (r4 on p q4) + o (r3 on v q1) + k (r4 on e q4) + e (r3 on @169;v q1) + o (r4 on o q4) + d (r3 on d q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on v q1) + k (r4 on e q4) + e (r3 on @169;v q1) + o (r4 on o q4) + d (r3 on d q1) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on v q1) + k (r4 on e q4) + a (r3 on l q1) + r (r4 on r q4)
+
+  written in rows 359 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 6; with a bench 53, with a sign off the wheel 0
+  ring 3 set by v r3:20 (of vo) on quarter 4, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @1171; r4:17 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on r q4) + k (r4 on e q4) + e (r3 on d q4) + e (r4 on x q4) + o (r3 on @170; q4) + d (r4 on k q4) + y (r3 on d q4) | q (r4 on p q4) + o (r3 on r q4) + k (r4 on e q4) + e (r3 on d q4) + o (r4 on o q4) + d (r3 on @171; q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q4) + k (r4 on e q4) + e (r3 on d q4) + o (r4 on o q4) + d (r3 on @171; q4) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on r q4) + k (r4 on e q4) + a (r3 on e q4) + r (r4 on r q4)
+
+  written in rows 358 of 1082 words without a bench (0.33), 0 more only from a new standing; longest row 6; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @171; r2:64 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on @170; q2) + e (r4 on x q4) + o (r3 on k q2) + d (r4 on k q4) + y (r3 on @169;v q2) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on @170; q2) + o (r4 on o q4) + d (r3 on l q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + e (r3 on @170; q2) + o (r4 on o q4) + d (r3 on l q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on k q2) + k (r4 on e q4) + a (r3 on o q2) + r (r4 on r q4)
+
+  written in rows 349 of 1082 words without a bench (0.32), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by @172; r3:25 on quarter 2, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on v r4:1 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on @171; q2) + k (r4 on e q4) + e (r3 on @172; q2) + e (r4 on x q4) + o (r3 on @170; q2) + d (r4 on k q4) + y (r3 on l q2) | q (r4 on p q4) + o (r3 on @171; q2) + k (r4 on e q4) + e (r3 on @172; q2) + o (r4 on v q4) + d (r3 on r q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @171; q2) + k (r4 on e q4) + e (r3 on @172; q2) + o (r4 on v q4) + d (r3 on r q2) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on @171; q2) + k (r4 on e q4) + a (r3 on d q2) + r (r4 on r q4)
+
+  written in rows 347 of 1082 words without a bench (0.32), 0 more only from a new standing; longest row 8; with a bench 53, with a sign off the wheel 0
+  ring 3 set by x r3:18 on quarter 3, ring 4 set by v r4:1 on quarter 4; a word begins with ring 4
+    after a letter of ring 3: on @170; r2:12 on ring 3
+    after a letter of ring 4: on x r4:33 on ring 1
+    f66r.54: q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on r q3) + e (r4 on x q4) + o (r3 on m q3) + d (r4 on k q4) + y (r3 on @171; q3) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on r q3) + o (r4 on o q4) + d (r3 on d q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + e (r3 on r q3) + o (r4 on o q4) + d (r3 on d q3) + y (r4 on l q4) | q (r4 on p q4) + o (r3 on m q3) + k (r4 on e q4) + a (r3 on @172; q3) + r (r4 on r q4)
