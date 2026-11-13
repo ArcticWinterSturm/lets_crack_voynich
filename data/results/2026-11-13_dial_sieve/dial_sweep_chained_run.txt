@@ -1,0 +1,103 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+chained procedures, no anchor; jobs 120 of 120; procedures tried 933120
+  write under 0.2 of the words at all: 397867
+  write more, and no word is forbidden by the standing the word before left: 524182
+  write more, and the standing forbids a word (kept, each beside 5 deals): 11071
+
+words the standing forbids (written, but not from where the word before ended), per procedure kept:
+  median 1, nine in ten at most 3, most 12 of 1082 words
+
+words in rows, the text less the mean of its deals:
+  median -0.8, one in ten under -1.6, one in ten over +0.2, least -6.0, most +2.0
+  the text above every deal: 46 procedures; under every deal: 3840; either by chance about 1845
+
+the same among the procedures whose standing forbids at least so many words:
+     5:     253 procedures; median -2.0, most +0.8; above every deal 0, under every deal 180, by chance about 42
+    10:       7 procedures; median -6.0, most -2.8; above every deal 0, under every deal 6, by chance about 1
+
+the 12 procedures with the text most above its deals:
+(again: the words in rows over 40 deals the jobs did not count)
+
+  key 7.4.72.27: written in rows 450 of 1082 words without a bench (0.416), 2 more only from a new standing; the first 3 words of 5 of 134 lines; longest row 7; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.65; of its pieces 0.38 are no other letter's
+    dealt in the job: [450, 446, 449, 448, 447]; the text less their mean +2.0
+    again: mean 447.9, 444 to 451; deals with as many words in rows as the text or more: 7 of 40
+  dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+    after a letter of ring 3: whole v r1:3 (of vs) on ring 3
+    after a letter of ring 4: before @170; r4:7 on ring 3, without the sign under it
+
+  key 7.4.96.27: written in rows 450 of 1082 words without a bench (0.416), 2 more only from a new standing; the first 3 words of 5 of 134 lines; longest row 7; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.68; of its pieces 0.42 are no other letter's
+    dealt in the job: [450, 446, 449, 448, 447]; the text less their mean +2.0
+    again: mean 447.9, 444 to 451; deals with as many words in rows as the text or more: 7 of 40
+  dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+    after a letter of ring 3: whole x r2:5 on ring 3
+    after a letter of ring 4: before @170; r4:7 on ring 3, without the sign under it
+
+  key 16.4.272.75: written in rows 450 of 1082 words without a bench (0.416), 2 more only from a new standing; the first 3 words of 5 of 134 lines; longest row 7; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.70; of its pieces 0.42 are no other letter's
+    dealt in the job: [450, 446, 449, 448, 447]; the text less their mean +2.0
+    again: mean 447.9, 444 to 451; deals with as many words in rows as the text or more: 7 of 40
+  dials v r3:30 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: whole @172; r2:67 on ring 3
+    after a letter of ring 4: before x r4:33 on ring 3, without the sign under it
+
+  key 2.4.90.28: written in rows 514 of 1082 words without a bench (0.475), 3 more only from a new standing; the first 3 words of 7 of 134 lines; longest row 9; with the dials on the middles a letter writes a piece at 0.90 of the standings and is told apart at 0.86; of its pieces 0.80 are no other letter's
+    dealt in the job: [511, 511, 512, 513, 513]; the text less their mean +2.0
+    again: mean 511.9, 506 to 516; deals with as many words in rows as the text or more: 9 of 40
+  dials x r3:18 and x r4:14; a word begins with ring 4
+    after a letter of ring 3: before v r2:4 on ring 3, with the sign under it
+    after a letter of ring 4: before @170; r4:7 on ring 3, the sign under it where more of it lies
+
+  key 0.3.291.2: written in rows 340 of 1082 words without a bench (0.314), 1 more only from a new standing; the first 3 words of 2 of 134 lines; longest row 4; with the dials on the middles a letter writes a piece at 0.92 of the standings and is told apart at 0.82; of its pieces 0.70 are no other letter's
+    dealt in the job: [336, 337, 339, 339, 339]; the text less their mean +2.0
+    again: mean 338.1, 335 to 341; deals with as many words in rows as the text or more: 11 of 40
+  dials x r3:18 and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before @170; r4:7 on ring 3, without the sign under it
+    after a letter of ring 4: before v r4:1 on ring 1, with the sign under it
+
+  key 14.3.315.2: written in rows 339 of 1082 words without a bench (0.313), 1 more only from a new standing; the first 3 words of 2 of 134 lines; longest row 4; with the dials on the middles a letter writes a piece at 0.92 of the standings and is told apart at 0.79; of its pieces 0.74 are no other letter's
+    dealt in the job: [335, 336, 338, 338, 338]; the text less their mean +2.0
+    again: mean 337.3, 334 to 340; deals with as many words in rows as the text or more: 11 of 40
+  dials @172; r3:25 and x r4:33; a word begins with ring 3
+    after a letter of ring 3: before x r4:33 on ring 3, without the sign under it
+    after a letter of ring 4: before v r4:1 on ring 1, with the sign under it
+
+  key 8.4.106.74: written in rows 539 of 1082 words without a bench (0.498), 1 more only from a new standing; the first 3 words of 7 of 134 lines; longest row 9; with the dials on the middles a letter writes a piece at 0.92 of the standings and is told apart at 0.80; of its pieces 0.73 are no other letter's
+    dealt in the job: [539, 537, 534, 537, 538]; the text less their mean +2.0
+    again: mean 538.2, 535 to 540; deals with as many words in rows as the text or more: 18 of 40
+  dials v r3:20 (of vo) and @1171; r4:17; a word begins with ring 4
+    after a letter of ring 3: before @169;v r2:9 on ring 3, with the sign under it
+    after a letter of ring 4: before x r4:33 on ring 3, with the sign under it
+
+  key 8.4.106.76: written in rows 539 of 1082 words without a bench (0.498), 1 more only from a new standing; the first 3 words of 7 of 134 lines; longest row 9; with the dials on the middles a letter writes a piece at 0.93 of the standings and is told apart at 0.83; of its pieces 0.76 are no other letter's
+    dealt in the job: [539, 537, 534, 537, 538]; the text less their mean +2.0
+    again: mean 538.2, 535 to 540; deals with as many words in rows as the text or more: 18 of 40
+  dials v r3:20 (of vo) and @1171; r4:17; a word begins with ring 4
+    after a letter of ring 3: before @169;v r2:9 on ring 3, with the sign under it
+    after a letter of ring 4: before x r4:33 on ring 3, the sign under it where more of it lies
+
+  key 10.3.315.2: written in rows 340 of 1082 words without a bench (0.314), 1 more only from a new standing; the first 3 words of 2 of 134 lines; longest row 4; with the dials on the middles a letter writes a piece at 0.92 of the standings and is told apart at 0.82; of its pieces 0.70 are no other letter's
+    dealt in the job: [336, 337, 339, 339, 339]; the text less their mean +2.0
+    again: mean 338.1, 335 to 341; deals with as many words in rows as the text or more: 11 of 40
+  dials @172; r3:25 and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before x r4:33 on ring 3, without the sign under it
+    after a letter of ring 4: before v r4:1 on ring 1, with the sign under it
+
+  key 1.3.300.18: written in rows 340 of 1082 words without a bench (0.314), 1 more only from a new standing; the first 3 words of 2 of 134 lines; longest row 4; with the dials on the middles a letter writes a piece at 0.92 of the standings and is told apart at 0.82; of its pieces 0.71 are no other letter's
+    dealt in the job: [336, 337, 339, 339, 339]; the text less their mean +2.0
+    again: mean 338.1, 335 to 341; deals with as many words in rows as the text or more: 11 of 40
+  dials x r3:18 and @170; r4:7; a word begins with ring 3
+    after a letter of ring 3: before x r4:14 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before @170; r4:7 on ring 1, with the sign under it
+
+  key 4.4.92.60: written in rows 542 of 1082 words without a bench (0.501), 1 more only from a new standing; the first 3 words of 7 of 134 lines; longest row 9; with the dials on the middles a letter writes a piece at 0.89 of the standings and is told apart at 0.82; of its pieces 0.81 are no other letter's
+    dealt in the job: [542, 539, 538, 539, 542]; the text less their mean +2.0
+    again: mean 540.9, 537 to 543; deals with as many words in rows as the text or more: 15 of 40
+  dials x r3:18 and x r4:33; a word begins with ring 4
+    after a letter of ring 3: before v r2:4 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+
+  key 15.4.91.78: written in rows 411 of 1082 words without a bench (0.380), 1 more only from a new standing; the first 3 words of 1 of 134 lines; longest row 6; with the dials on the middles a letter writes a piece at 0.95 of the standings and is told apart at 0.78; of its pieces 0.71 are no other letter's
+    dealt in the job: [408, 409, 409, 410, 409]; the text less their mean +2.0
+    again: mean 409.7, 406 to 412; deals with as many words in rows as the text or more: 14 of 40
+  dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: before v r2:4 on ring 3, without the sign under it
+    after a letter of ring 4: after x r4:33 on ring 3, without the sign under it
