@@ -68,9 +68,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Plán kola 7: šev jako otisk autoklíče"
 remotefox = true
 co = "(RemoteFox 4. 11.: „otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik mám otočit, takže proměnlivý step“; „zobáček na to, co jsem napsala“.) Krok = funkce posledního napsaného kusu (`wheel_rules`, `autokey=piece`); s plantem bez výplně porovnat tabulku švu plantu s rukopisem (I145). Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "poslední ve frontě plánu; nikdo zatím nezačal."
-fakta = ["I90", "I145", "I281"]
+pohled = "13. 11."
+stav = "spočítáno: zobáček po každém písmenu na napsaný kus ne (I288, 6. 11.); roh se stavem, zobáček otočného dílu na znak právě zašifrovaného písmene (`plain.q1` až `plain.q4`, `plain.same`), ne (I300, 13. 11.): nejlepší program nejvýš 0,71 slov stránky, bez kroku 0,55 až 0,64, plant 1,00. Roh má jeden otočný díl a jeden výstupní prstenec; kus pod pevnou značkou, slovo ze dvou prstenců, jiné značky a dva střídající se disky v něm nejsou."
+fakta = ["I90", "I145", "I281", "I288", "I300"]
 
 [[ukol]]
 id = "T148"
