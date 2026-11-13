@@ -1,0 +1,101 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+key 1.4.110.35+60; the dials on the middle of a sign; a word begins with either disc
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  words written: 607 of 1082 without a bench (0.561)
+  readings a word: one 60 (0.099), two to four 36, five to twenty 227, more 284; median 18, mean of log2 4.34 bits
+  the most frequent, with their readings: daiin ×25: 62, ar ×18: 33, ol ×15: 52, dal ×15: 52, aiin ×14: 42, dar ×10: 51, or ×10: 18, s ×10: 3, chol ×10: 16, chedy ×8: 16, qoky ×8: 1, shol ×8: 17, chor ×8: 16, sheol ×7: 15
+    qoky = 4:8 3:6
+
+key 15.4.183.66; the dials on the middle of a sign; a word begins with either disc
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  words written: 412 of 1082 without a bench (0.381)
+  readings a word: one 100 (0.243), two to four 164, five to twenty 132, more 16; median 4, mean of log2 1.75 bits
+  the most frequent, with their readings: daiin ×25: 6, ar ×18: 3, ol ×15: 9, dal ×15: 4, aiin ×14: 2, dar ×10: 7, or ×10: 10, s ×10: 4, shol ×8: 1, chor ×8: 1, sheol ×7: 1, shey ×7: 1, dy ×7: 1, al ×6: 2
+    shol = 4:14 3:13
+    chor = 3:5
+    sheol = 4:3 3:13
+    shey = 4:3 3:8
+
+key 5.3.19.86; the dials on the middle of a sign; a word begins with either disc
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+  words written: 205 of 1082 without a bench (0.189)
+  readings a word: one 57 (0.278), two to four 105, five to twenty 40, more 3; median 2, mean of log2 1.23 bits
+  the most frequent, with their readings: ar ×18: 2, dal ×15: 3, aiin ×14: 1, dar ×10: 2, or ×10: 8, s ×10: 2, qoky ×8: 2, shey ×7: 2, dy ×7: 6, al ×6: 1, qokar ×5: 2, okal ×4: 1, qokal ×4: 1, y ×4: 2
+    aiin = 3:6 4:12
+    al = 4:16
+    okal = 3:6 4:16
+    qokal = 3:2 4:16
+
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+key 1.4.110.35+60; the dials on the middle of a sign; a word begins with ring 4
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  words written: 546 of 1082 without a bench (0.505)
+  readings a word: one 29 (0.053), two to four 19, five to twenty 218, more 280; median 28, mean of log2 4.66 bits
+  the most frequent, with their readings: daiin ×25: 62, ar ×18: 32, ol ×15: 51, dal ×15: 51, aiin ×14: 41, dar ×10: 50, or ×10: 17, s ×10: 2, chol ×10: 16, chedy ×8: 16, qoky ×8: 1, shol ×8: 17, chor ×8: 16, sheol ×7: 15
+    qoky = 4:8 3:6
+
+key 15.4.183.66; the dials on the middle of a sign; a word begins with ring 4
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  words written: 350 of 1082 without a bench (0.323)
+  readings a word: one 102 (0.291), two to four 146, five to twenty 92, more 10; median 2, mean of log2 1.49 bits
+  the most frequent, with their readings: daiin ×25: 5, ar ×18: 2, ol ×15: 8, dal ×15: 2, aiin ×14: 1, dar ×10: 4, or ×10: 8, s ×10: 3, shol ×8: 1, sheol ×7: 1, shey ×7: 1, dy ×7: 1, al ×6: 2, qokar ×5: 4
+    aiin = 4:11 3:1
+    shol = 4:14 3:13
+    sheol = 4:3 3:13
+    shey = 4:3 3:8
+
+key 5.3.19.86; the dials on the middle of a sign; a word begins with ring 3
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+  words written: 173 of 1082 without a bench (0.160)
+  readings a word: one 66 (0.382), two to four 69, five to twenty 35, more 3; median 2, mean of log2 1.16 bits
+  the most frequent, with their readings: ar ×18: 2, dal ×15: 3, aiin ×14: 1, dar ×10: 1, or ×10: 8, s ×10: 1, qoky ×8: 2, shey ×7: 2, dy ×7: 6, qokar ×5: 2, okal ×4: 1, qokal ×4: 1, qokaldy ×4: 6, oraiin ×4: 8
+    aiin = 3:6 4:12
+    dar = 3:16
+    s = 3:1
+    okal = 3:6 4:16
+
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+key 1.4.110.35+60; the dials on the sign of a sign; a word begins with either disc
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  words written: 850 of 1082 without a bench (0.786)
+  readings a word: one 0 (0.000), two to four 3, five to twenty 80, more 767; median 104, mean of log2 7.19 bits
+  the most frequent, with their readings: daiin ×25: 167, ar ×18: 104, ol ×15: 57, dal ×15: 118, aiin ×14: 139, dar ×10: 131, shedy ×10: 34, or ×10: 89, s ×10: 6, chol ×10: 102, chedy ×8: 119, qoky ×8: 35, shol ×8: 102, chor ×8: 68
+
+key 15.4.183.66; the dials on the sign of a sign; a word begins with either disc
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  words written: 607 of 1082 without a bench (0.561)
+  readings a word: one 45 (0.074), two to four 83, five to twenty 182, more 297; median 19, mean of log2 4.14 bits
+  the most frequent, with their readings: daiin ×25: 38, ar ×18: 7, ol ×15: 36, dal ×15: 40, aiin ×14: 9, dar ×10: 33, shedy ×10: 1, or ×10: 41, s ×10: 6, qoky ×8: 12, shol ×8: 3, chor ×8: 1, okedy ×7: 2, sheol ×7: 3
+    shedy = 4:3 3:0 4:14
+    chor = 3:5
+
+key 5.3.19.86; the dials on the sign of a sign; a word begins with either disc
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+  words written: 386 of 1082 without a bench (0.357)
+  readings a word: one 74 (0.192), two to four 142, five to twenty 136, more 34; median 4, mean of log2 2.10 bits
+  the most frequent, with their readings: daiin ×25: 4, ar ×18: 5, dal ×15: 7, aiin ×14: 1, dar ×10: 21, shedy ×10: 1, or ×10: 15, s ×10: 5, qoky ×8: 3, okedy ×7: 3, shey ×7: 2, otar ×7: 4, dy ×7: 14, al ×6: 1
+    aiin = 3:6 4:12
+    shedy = 3:15 4:9
+    al = 4:16
+
