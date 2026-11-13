@@ -1,0 +1,162 @@
+"""
+Discs set on signs of the row: what a knife cuts when a disc is turned until its mark lies on a sign of ring 2.
+
+RemoteFox 10 Nov 2026: "co když prostě nastavíš něco (budu říkat zobáček, ale třeba to není zobáček ...) na písmeno co
+chceš zašifrovat. ala zobáček na 3 nastavíš na "o" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš
+uříznout z kterého slova, prostě to jen opíšeš z těch prstenců"; "určitě se nenastavují na uhel, ale na znak".
+
+Place     one of the 68 signs of the row, counted from the `o` on the line of the beginning (place 0), clockwise;
+          place // 17 is its quarter, place % 17 the sign of the row.
+Dial      a marker (box.wheel.knife) of a turning disc. The disc is set on a place when the dial's line lies on the
+          middle of that sign of the row; the row stands on the disc that does not turn (LAYOUT: rings 1 and 2).
+Table     for a knife, a kind of piece and a rule: per place of the dial of the marker's disc and per place of the dial
+          of the ring's disc, the piece the knife cuts (table). A disc without a dial stands as drawn and has one row
+          or column. What is cut is box.wheel.cut; nothing is computed here again.
+Kinds     whole, before and after the line (cut.pieces under the rule) and `on`: the sign the line lies on, by itself.
+          The rule `both` leaves the reader a choice and is refused: what is cut must follow from the wheel.
+"""
+
+from __future__ import annotations
+
+import functools
+
+import numpy as np
+
+from box.wheel import cut
+from box.wheel import knife
+
+ROW = 2
+PLACES = 68
+QUARTER = 17
+LAYOUT = "12|3|4"
+KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON)
+Letters = knife.Letters
+Table = list[list[Letters | None]]
+Reach = list[list[frozenset[Letters]]]
+# What a line cuts out of an item depends on the item and the atoms the line lies on alone: cut once, kept.
+KNOWN_PIECES: dict[tuple, Letters | None] = {}
+
+
+@functools.cache
+def place_angles() -> np.ndarray:
+    """[68] the drawn angle of the middle of every sign of the row, place 0 first."""
+    row = [atom for atoms in cut.ring_atoms(ROW, cut.SIGN) for atom in atoms]
+    return np.array([(atom.start + ((atom.end - atom.start) % 360) / 2) % 360 for atom in row])
+
+
+def turns(dial: knife.Marker | None) -> np.ndarray:
+    """[68] the turn of the disc whose dial lies on each place of the row; [1] zero for a disc without a dial."""
+    if dial is None:
+        return np.zeros(1)
+
+    return (place_angles() - dial.angle) % 360
+
+
+def table(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> Table:
+    """
+    [places of the marker's disc][places of the ring's disc] the piece of `kind` the knife cuts, None where the line
+    falls into a gap or cuts no such piece. marker_dial is the dial of the disc that carries the knife's marker,
+    ring_dial the dial of the disc of the ring it cuts; None for a disc that stands as drawn.
+
+    Raises:
+        ValueError: An unknown kind, the rule `both`, a dial on another disc than the one it is to set, or a dial
+            for the disc that carries the row.
+    """
+    checked(blade, kind, rule, marker_dial, ring_dial)
+    return [[piece_of(crossing, kind, rule) for crossing in row] for row in crossed(blade, marker_dial, ring_dial, rule.atom)]
+
+
+def checked(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> None:
+    if kind not in KINDS:
+        raise ValueError(f"a piece is one of {', '.join(KINDS)}, not {kind!r}")
+    if rule.under == cut.BOTH:
+        raise ValueError("the rule `both` leaves the choice to the reader: a table takes one piece per standing")
+
+    of = knife.disc_of(LAYOUT)
+    for dial, ring in ((marker_dial, blade.marker.ring), (ring_dial, blade.ring)):
+        if dial is not None and (of[dial.ring] != of[ring] or of[dial.ring] == of[ROW]):
+            raise ValueError(f"the dial {dial.describe()} does not set the disc of ring {ring}")
+
+
+@functools.lru_cache(maxsize=None)
+def crossed(blade: knife.Knife, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None, atom: str) -> tuple[tuple[cut.Crossing, ...], ...]:
+    """[places of the marker's disc][places of the ring's disc] what the knife's line crosses on its ring (the fact, kept)."""
+    lines = (blade.marker.angle + turns(marker_dial)[:, None] - turns(ring_dial)[None, :]) % 360
+    found = cut.crossings(blade.ring, lines.ravel(), atom)
+    width = lines.shape[1]
+    return tuple(tuple(found[at : at + width]) for at in range(0, len(found), width))
+
+
+def reach(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> Reach:
+    """
+    table() with the dials lying anywhere on their signs, not on the middle alone: per pair of places every piece of
+    `kind` the knife cuts while each dial stays on its sign. The signs of ring 4 are 1.2 to 2.5 degrees wide and a
+    dial sits on a sign of the row within a degree or so of its middle, so the middle alone is sharper than a hand
+    or the scan; this is the wider side, and a cell with more than one piece leaves that choice open.
+
+    Raises:
+        ValueError: As table().
+    """
+    checked(blade, kind, rule, marker_dial, ring_dial)
+    return [
+        [frozenset(piece for crossing in cell if (piece := piece_of(crossing, kind, rule))) for cell in row]
+        for row in crossed_within(blade, marker_dial, ring_dial, rule.atom)
+    ]
+
+
+@functools.lru_cache(maxsize=None)
+def crossed_within(
+    blade: knife.Knife, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None, atom: str
+) -> tuple[tuple[tuple[cut.Crossing, ...], ...], ...]:
+    """[places of the marker's disc][places of the ring's disc] everything the knife's line crosses while both dials stay on their signs."""
+    starts, ends, found = stretches(blade.ring, atom)
+    marker_from, marker_width = turn_arcs(marker_dial)
+    ring_from, ring_width = turn_arcs(ring_dial)
+    rows = []
+    for at, wide in zip(marker_from, marker_width):
+        row = []
+        for other, other_wide in zip(ring_from, ring_width):
+            first = (blade.marker.angle + at - other - other_wide) % 360
+            inside = ((starts - first) % 360 <= wide + other_wide) | ((first - starts) % 360 < ends - starts)
+            row.append(tuple(found[k] for k in np.flatnonzero(inside)))
+        rows.append(tuple(row))
+    return tuple(rows)
+
+
+@functools.cache
+def stretches(ring: int, atom: str) -> tuple[np.ndarray, np.ndarray, tuple[cut.Crossing, ...]]:
+    """The ring as stretches inside which a line crosses the same thing (cut.walked): their starts, ends and crossings."""
+    found = cut.walked(ring, atom, cut.CANON)
+    return np.array([lo for lo, _, _ in found]), np.array([hi for _, hi, _ in found]), tuple(crossing for _, _, crossing in found)
+
+
+def turn_arcs(dial: knife.Marker | None) -> tuple[np.ndarray, np.ndarray]:
+    """[68] from which turn and over how many degrees the disc's dial lies on each sign of the row; one arc of no width for a disc without a dial."""
+    if dial is None:
+        return np.zeros(1), np.zeros(1)
+
+    row = [atom for atoms in cut.ring_atoms(ROW, cut.SIGN) for atom in atoms]
+    return np.array([(atom.start - dial.angle) % 360 for atom in row]), np.array([(atom.end - atom.start) % 360 for atom in row])
+
+
+def piece_of(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | None:
+    """The piece of `kind` out of what the line crosses, as the texts of its atoms."""
+    if crossing.item is None:
+        return None
+
+    key = (crossing.ring, crossing.place, crossing.on, crossing.nearer, kind, rule)
+    if key not in KNOWN_PIECES:
+        KNOWN_PIECES[key] = cut_piece(crossing, kind, rule)
+    return KNOWN_PIECES[key]
+
+
+def cut_piece(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | None:
+    if kind == cut.ON:
+        first, last = crossing.on
+        return tuple(atom.text for atom in crossing.atoms[first:last]) or None
+
+    for piece in cut.pieces(crossing, rule):
+        if piece.kind == kind:
+            first, last = piece.atoms
+            return tuple(atom.text for atom in crossing.atoms[first:last])
+    return None
