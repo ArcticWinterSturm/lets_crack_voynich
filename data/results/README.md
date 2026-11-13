@@ -15,24 +15,24 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [autokey](2026-11-11_autokey/README.md) | — | ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`) | — | `scripts/analysis/kolo/line_ways.py autokey, modul scripts/box/wheel/ways.py` |
-| [between](2026-11-11_between/README.md) | — | ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá | — | `scripts/analysis/kolo/line_ways.py wirings|taken --between, moduly scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)` |
-| [inner](2026-11-11_inner/README.md) | — | autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu) | — | `scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on a --on-signs; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)` |
-| [layouts](2026-11-11_layouts/README.md) | — | rozvržení ani zapojení záporné výsledky nezpůsobuje; ř. 5 rozvržení nevybírá (čtení, bez nuly) | — | `scripts/analysis/kolo/line_ways.py layouts` |
-| [left_out](2026-11-11_left_out/README.md) | — | `ch` a `sh` uvnitř slova se nechovají jako opsaný znak: bez nich je zbytek obyčejné slovo kola (čtení se srovnáním, bez losované nuly a bez zasazené kontroly) | — | `scripts/analysis/kolo/line_ways.py left_out` |
-| [marks](2026-11-11_marks/README.md) | — | který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování) | — | `scripts/analysis/kolo/line_ways.py marks|beaks, modul scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); sondy v `put_in_probe_run.txt` příkaz nemají` |
-| [never](2026-11-11_never/README.md) | — | seznam: 161 členů z 1 175 nenapíše žádná kombinace; společné mají hlavně `ch` nebo `sh` uvnitř slova (čtení) | — | `scripts/analysis/kolo/line_ways.py never` |
-| [orders](2026-11-11_orders/README.md) | — | ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov) | — | `scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/ways.py` |
-| [stepped](2026-11-11_stepped/README.md) | — | nerozhodnuto: tenhle tvar pevný krok nevidí (křivka je plochá, skoro každé otočení napíše skoro totéž) | — | `scripts/analysis/kolo/line_ways.py stepped` |
-| [taken](2026-11-11_taken/README.md) | — | nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař | — | `scripts/analysis/kolo/line_ways.py taken, moduly scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)` |
+| [autokey](2026-11-11_autokey/README.md) | — | ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`) | I306 | `scripts/analysis/kolo/line_ways.py autokey, modul scripts/box/wheel/ways.py` |
+| [between](2026-11-11_between/README.md) | — | ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá | I310 | `scripts/analysis/kolo/line_ways.py wirings|taken --between, moduly scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)` |
+| [inner](2026-11-11_inner/README.md) | — | autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu) | I311, I312 | `scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on a --on-signs; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)` |
+| [layouts](2026-11-11_layouts/README.md) | — | rozvržení ani zapojení záporné výsledky nezpůsobuje; ř. 5 rozvržení nevybírá (čtení, bez nuly) | I307 | `scripts/analysis/kolo/line_ways.py layouts` |
+| [left_out](2026-11-11_left_out/README.md) | — | `ch` a `sh` uvnitř slova se nechovají jako opsaný znak: bez nich je zbytek obyčejné slovo kola (čtení se srovnáním, bez losované nuly a bez zasazené kontroly) | I308 | `scripts/analysis/kolo/line_ways.py left_out` |
+| [marks](2026-11-11_marks/README.md) | — | který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování) | I313 | `scripts/analysis/kolo/line_ways.py marks|beaks, modul scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); sondy v `put_in_probe_run.txt` příkaz nemají` |
+| [never](2026-11-11_never/README.md) | — | seznam: 161 členů z 1 175 nenapíše žádná kombinace; společné mají hlavně `ch` nebo `sh` uvnitř slova (čtení) | I307 | `scripts/analysis/kolo/line_ways.py never` |
+| [orders](2026-11-11_orders/README.md) | — | ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov) | I305 | `scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/ways.py` |
+| [stepped](2026-11-11_stepped/README.md) | — | nerozhodnuto: tenhle tvar pevný krok nevidí (křivka je plochá, skoro každé otočení napíše skoro totéž) | I309 | `scripts/analysis/kolo/line_ways.py stepped` |
+| [taken](2026-11-11_taken/README.md) | — | nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař | I308 | `scripts/analysis/kolo/line_ways.py taken, moduly scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)` |
 
 ## 2026-11-10
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [knife_hold](2026-11-10_knife_hold/README.md) | — | ne | — | `scripts/analysis/kolo/knife_sieve.py hold, modul scripts/box/wheel/knife.py` |
-| [knife_sieve](2026-11-10_knife_sieve/README.md) | — | ne | — | `scripts/analysis/kolo/knife_sieve.py sieve, modul scripts/box/wheel/knife.py` |
-| [line_ways](2026-11-10_line_ways/README.md) | — | nerozhodnuto | — | `scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py` |
+| [knife_hold](2026-11-10_knife_hold/README.md) | — | ne | I302 | `scripts/analysis/kolo/knife_sieve.py hold, modul scripts/box/wheel/knife.py` |
+| [knife_sieve](2026-11-10_knife_sieve/README.md) | — | ne | I301 | `scripts/analysis/kolo/knife_sieve.py sieve, modul scripts/box/wheel/knife.py` |
+| [line_ways](2026-11-10_line_ways/README.md) | — | nerozhodnuto | I303, I304 | `scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py` |
 
 ## 2026-11-09
 

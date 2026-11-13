@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/way
 commit = "3aa0fae6"
 verdikt = "ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení: `q` začíná 127 slov, nejlepší cíl napíše 78 zbytků, nejlepší cíl losů 78,7 (68 až 86); bez f66r 47 proti 50,4 (46 až 56). `ch`: 143 proti 144,3 (134 až 149). Cíl na `qokar` napíše 18 až 51 zbytků ze 127 podle znaku a zapojení."
-fakta = []
+fakta = ["I305"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Skript `scripts/analysis/kolo/line_ways.py orders`, nad `box.wheel.ways` (`Wired.dials`, `set_at`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

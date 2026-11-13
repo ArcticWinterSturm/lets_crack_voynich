@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py stepped"
 commit = "4e17b3f2"
 verdikt = "nerozhodnuto: tenhle tvar pevný krok nevidí (křivka je plochá, skoro každé otočení napíše skoro totéž)"
 vysledek = "221 slov na čtyřech stránkách. Nejvýš dva kusy na úsek: nejlepší otočení napíše 175 slov, nejlepší otočení losů 167,2 (161 až 173); šest nejlepších otočení 172 až 175 a leží kdekoli po kruhu. Jeden kus na úsek: 87 až 88 slov při každém otočení, losy 96."
-fakta = []
+fakta = ["I309"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

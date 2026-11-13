@@ -69,8 +69,8 @@ nazev = "Plán kola 7: šev jako otisk autoklíče"
 remotefox = true
 co = "(RemoteFox 4. 11.: „otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik mám otočit, takže proměnlivý step“; „zobáček na to, co jsem napsala“.) Krok = funkce posledního napsaného kusu (`wheel_rules`, `autokey=piece`); s plantem bez výplně porovnat tabulku švu plantu s rukopisem (I145). Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
 pohled = "13. 11."
-stav = "spočítáno: zobáček po každém písmenu na napsaný kus ne (I288, 6. 11.); roh se stavem, zobáček otočného dílu na znak právě zašifrovaného písmene (`plain.q1` až `plain.q4`, `plain.same`), ne (I300, 13. 11.): nejlepší program nejvýš 0,71 slov stránky, bez kroku 0,55 až 0,64, plant 1,00. Roh má jeden otočný díl a jeden výstupní prstenec; kus pod pevnou značkou, slovo ze dvou prstenců, jiné značky a dva střídající se disky v něm nejsou."
-fakta = ["I90", "I145", "I281", "I288", "I300"]
+stav = "spočítáno: zobáček po každém písmenu na napsaný kus ne (I288, 6. 11.); roh se stavem, zobáček otočného dílu na znak právě zašifrovaného písmene (`plain.q1` až `plain.q4`, `plain.same`), ne (I300, 13. 11.): nejlepší program nejvýš 0,71 slov stránky, bez kroku 0,55 až 0,64, plant 1,00. Roh má jeden otočný díl a jeden výstupní prstenec; kus pod pevnou značkou, slovo ze dvou prstenců, jiné značky a dva střídající se disky v něm nejsou. Autoklíč nad solverem způsobů (značka jednoho prstence na znaku, kolo `12|3|4`, kusy při jedné poloze): mezi slovy na posledním nebo prvním znaku slova před ne pro tenhle tvar, slabé (I306, 11. 11.); uvnitř slova na znaku právě napsaném, začátku úseku nebo znaku pod předchozí značkou ne pro tyhle tři klíče, slabé (I311, 11. 11.); obojí bez plantu."
+fakta = ["I90", "I145", "I281", "I288", "I300", "I306", "I311"]
 
 [[ukol]]
 id = "T148"
@@ -189,9 +189,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Divná slova: jak by je kolo složilo"
 remotefox = true
 co = "(RemoteFox 31. 10.: „ytaipom je fakt extremně divné slovo, přidej ho na seznam slov kde je dobré se podívat na to jak by je kolo složilo“.) Seznam `data/words_to_compose_on_wheel.tsv` (zatím `ytaipom`, f58r.34, v ZL jen jednou, `aip` pětkrát v knize). Pro každé slovo: složit ho z kroků kola podle kanonu (alternativy po výskytu), ukázat na položkách kola, kolik cest a kolik kroků to stojí, proti běžným slovům stejné délky."
-pohled = "1. 11."
-stav = "seznam založen; rozklady slov z f49v, f58r, f85r1 dá katalog obálky (T138), ostatní slova seznamu čekají na něj."
-fakta = []
+pohled = "13. 11."
+stav = "seznam založen; rozklady slov z f49v, f58r, f85r1 dá katalog obálky (T138), ostatní slova seznamu čekají na něj. Seznam 153 slov, která tvar solveru (kusy při jedné poloze) nenapíše pod žádnou z 240 kombinací rozvržení, pravidla a zapojení, s tím, co by je napsalo: `data/results/2026-11-11_never/` (I307)."
+fakta = ["I307"]
 
 [[ukol]]
 id = "T136"
@@ -267,9 +267,9 @@ nazev = "f66r ř. 5 a paprsek `qokar`"
 remotefox = true
 uvod = "Pravidlo jeho [stránky teorie](remotefox/remotefox_teorie.md#jak-se-to-ma-vyzkouset): teorie `postup_kolo_2026_10_26` je vyloučená až po všech hodnotách všech os s prošlou kontrolou, když nic nepřečte nad maximum tří nul; „ne“ u osy jen z testu, který postup vidí (čtení zpět, nula přeházené kolo se svázaným klíčem)."
 co = "([celé pozorování](docs/pozorovani/f66r_radek5_qokar.md); RemoteFox 28. 10.: „tohle chce dát celý na todo … abys to na mě mohla vybalit“): řádek `y qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` celý z výseče 183–269° prstenců 1 a 4 přes hranici čtvrtin 3/4, `sheky` napříč od `qokar`, nápis `ocfhor okear` míří na `qokar`. Gramatika tahů na 8 q-řádcích slabé ([I242](docs/archiv/EXPERIMENTY_do_2026-10-29.md#gramatika-tahu-na-q-radcich-f66r-i242); z +1,9, síla 0,17), „napříč = nit“ kandidát. Další krok (jeho očekávání): „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak“ → otočení disku podle znaku u řádku; úsek začíná za zobáčkem 195° (`v r okeey daram qokar`, RemoteFox: „velmi podezřelé“), jeho hypotéza: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova“ (1. `okeey`, 2. `daram`, 3. `qokar` → `q`). · 28. 10. večer: otočení disku podle znaku u řádku změřeno (`scripts/analysis/f66r/line_sign_turn.py`, `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`): slabé, v praxi ne — kontrola prošla (plant 10/10, negativ 0/10), f66r z −0,23; čtyři řádky se znakem `y` nemají společné otočení (δ 49 / 64 / 58 / 0); řádek 5 sedí nejlíp při −21° (artefakt skórování: `oteeody` pod `qokar`). Mapa „stejný znak → stejné δ“ bez modelu na jedné stránce nemá sílu; chce víc stránek se znaky u řádků. Zapsáno ([I245](docs/archiv/EXPERIMENTY_do_2026-10-29.md#otoceni-disku-podle-znaku-u-radku-f66r-i245)). Další krok (RemoteFox 29. 10.: „čtyři řádky se znakem y chtějí čtyři různá otočení; tohle jsou data … velmi zajímavý je, co jsou ty slova na 66 před těma znakama“): slovo sloupce jako nastavení bloku — čtyři řádky s `y` leží ve čtyřech blocích (`qor`, `rary`, `salf`, `fary`); natočení uvnitř bloku blíž než náhodně jen náznakem (průměrná vzdálenost 10,9 vs 12,8 ± 2,0 míst, z −0,95, controller z `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`); souhlasí bloky `qokal`, `qolsa`, `raral`, `fary`, `dary`, `saiin`, `doly`; míra je stažená k δ 60–67 (oteeody pod qokar) → test s mírou bez toho artefaktu. A (RemoteFox 29. 10.): „pozor, máme taky víc prstenců. pořád je možný, že jeden nastavuje řádek a druhej stránku“ → T122 otáčel jen vnitřní disk; osa: který disk nese klíč řádku a který klíč stránky (rozdělení disků z vlny 2: 1|2|34, 12|34, 1|23|4, 123|4 …; viz `voynich-provoz/predavky/model_stavu_tri_urovne_2026-10-26.md`), na f66r stránková část konstantní."
-pohled = "6. 11."
-stav = "otočení disku podle znaku zapsáno (I245); sloupec f66r jako operace (H3/H4) ne (I277); jedno natočení vnitřního disku na řádek f58r nepřečte nad nulami (`line_turn`, `data/results/2026-11-06_ring1_splice/`, kontrola prošla). Slovo sloupce jako nastavení bloku a osa „který disk nese klíč řádku a který stránky“ nikdo na tom nedělá."
-fakta = ["I242", "I245"]
+pohled = "13. 11."
+stav = "otočení disku podle znaku zapsáno (I245); sloupec f66r jako operace (H3/H4) ne (I277); jedno natočení vnitřního disku na řádek f58r nepřečte nad nulami (`line_turn`, `data/results/2026-11-06_ring1_splice/`, kontrola prošla). Slovo sloupce jako nastavení bloku a osa „který disk nese klíč řádku a který stránky“ nikdo na tom nedělá. Ř. 5 pod solverem způsobů (10. a 11. 11.): `qokeeody` a `qokeody` mají na kole jediný způsob, značka disku prstence 3 stojí šest slov na `d` řady a točí se prstenec 4 o znak (I303, I313); jako pevný bod nic nevybírá: pět slov při jednom nastavení napodobí kolo s přeházenými položkami (I302), slova s jediným způsobem ho mají i na rozdané stránce (I303), rozvržení disků ř. 5 nevybírá (I307)."
+fakta = ["I242", "I245", "I302", "I303", "I307", "I313"]
 
 [[ukol]]
 id = "T003"
@@ -278,9 +278,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
 co = "(26. 10.: „tohle prostě potřebujeme ověřit … má jít do todo a na testování“; „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“). Hotovo: T1 (pravopis padá, `ch` proti `ee` po stránkách je kresba pod kanonem), T1b nerozlišitelné (I216), T2 slabé, skok kolem lavice není (I217), T3 a T4 ✔ (I215: lavice = tvar běhu `e` za vysokým znakem; `sh` je táž lavice), lavice proti rozepsanému `e` slabě po stránkách (I218), předponu volí místo lavicového tahu (I218), lavice jako značka přechodu mezi kruhy ne (I241: na přepnutí prstence nestojí častěji než nula, ani varianta 2/4; kanon `e X e` slabé). Otevřené: proč lavice na začátku slova."
-pohled = "6. 11."
-stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá; lavice s vysokým znakem jako pokyn je v plánu (T146)."
-fakta = ["I216", "I217", "I215", "I218", "I241"]
+pohled = "13. 11."
+stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá; lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311)."
+fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311"]
 
 [[ukol]]
 id = "T005"
@@ -344,9 +344,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Co se kdy opisuje a proč"
 remotefox = true
 co = "(RemoteFox 28. 10.: „já právě nevím, jak rozhodnout, co se kdy opisuje a proč, to chce další výzkum“): kdy písař opíše celou položku, kus, jeden znak, nebo jen `q` (okrajový případ: kus, který je jen `q`; „buď opíše q, nebo opíše kus“ → osa `qonly` q / piece, prázdné slovo zrušeno). Dnes je to osa strojů (tvar, kus, verbose / letter), ne pravidlo; hledat, co volbu řídí (stav, písmeno, poloha čáry). K `q` (RemoteFox 28. 10.): „nechápu pořádně, proč se opisuje q. nevím ani jistě, že se opisuje q, prostě jen pozoruji, že kolo nějak generuje slova na q … resp. ne kolo, ale písař, co zapisuje ciphertext; třeba se tam dostávají úplně jinak“ → kotva q (úkon „vyber qokar“, I238) je pracovní volba, ne zjištění; porovnat mechanismy proti sobě: q opsané z kusu qokar / q jako úkon / q jako značka písaře (začátek slova latinky, číslo, pravidlo po -y) / qokar na kole jen ukázka."
-pohled = "6. 11."
-stav = "jde přes plán (T142 kus mezi nitěmi, T143 kus do zobáčku, T148 skladba slova po krocích): co se opisuje, je operace VM bez výplně; osa `qonly` vln 2 a 3 přežitá (I281); kotva `q` dál pracovní volba."
-fakta = ["I238", "I244"]
+pohled = "13. 11."
+stav = "jde přes plán (T142 kus mezi nitěmi, T143 kus do zobáčku, T148 skladba slova po krocích): co se opisuje, je operace VM bez výplně; osa `qonly` vln 2 a 3 přežitá (I281); kotva `q` dál pracovní volba. `q` jako pokyn na pevné místo kola (i na `qokar`), po kterém se zbytek napíše z téhož nastavení, ne pro tvar solveru, slabé (I305); `q` jako kus s vlastní polohou je volnost, ne pravidlo (I303)."
+fakta = ["I238", "I244", "I303", "I305"]
 
 [[ukol]]
 id = "T108"
@@ -471,6 +471,6 @@ oddil = "Od RemoteFoxe"
 nazev = "Slova o dvou polohách niti: jaké pravidlo pohybu niti zkoušet"
 remotefox = "8. 11.: „kdyz navrhnes algoritmus ze to nejak otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni layer“"
 co = "(8. 11., I296): u slov o dvou polohách niti (`qo-` = `qo` nebo `qok` z `qokar` + zbytek jinde) nejde natočení disku z dat vyčíst, dokud druhou polohu neváže na první nějaké pravidlo (plant s natočením na odstavec a dvěma polohami na slovo: pravé natočení na 5 z 32 řádků). Jaké pravidlo pohybu niti zkoušet, je otázka pro RemoteFoxe, ne náš nový směr."
-stav = "čeká na RemoteFoxe."
-pohled = "8. 11."
-fakta = ["I296"]
+stav = "čeká na RemoteFoxe. Nad solverem způsobů (10. a 11. 11., kolo `12|3|4`, slovo jako dva úseky, každý z kusů při jedné poloze) zkoušeno: volné otočení ve slově napíše skoro všechno (I308); pevný krok na `ch` tvar nevidí, nerozhodnuto (I309); autoklíč uvnitř slova a pevné lidské pootočení ne (I311); jedno pootočení pro `-eedy` ne (I313)."
+pohled = "13. 11."
+fakta = ["I296", "I308", "I309", "I311", "I313"]

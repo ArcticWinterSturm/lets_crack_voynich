@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py"
 commit = "da67f830"
 verdikt = "nerozhodnuto"
 vysledek = "f66r, 287 slov: se třemi kusy 64 až 93 slov nenapíše žádný způsob, škrtání ubere zhruba polovinu způsobů (zapojení 1,2,2,0: 4 324 na 1 991), slov s jediným způsobem je 26 a po škrtání 58. Řada se uvnitř řádků trhá na 128 až 167 z 255 míst. Na ř. 5 je v řadě šesti slov bez přetržení pět přišpendlených na jediný způsob (`qokar` uprostřed má sedm); souvislý přišpendlený úsek jsou tam tři slova, nejdelší na stránce je pět slov na ř. 11 (`qopchy qoty chedaiir chees kardy`)."
-fakta = []
+fakta = ["I303", "I304"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 10. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 10. 11. 2026)"
 ```
 
 ## Co se zkoušelo

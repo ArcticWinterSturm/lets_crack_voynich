@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py never"
 commit = "4e17b3f2"
 verdikt = "seznam: 161 členů z 1 175 nenapíše žádná kombinace; společné mají hlavně `ch` nebo `sh` uvnitř slova (čtení)"
 vysledek = "Z 1 175 členů řad: 559 napíše každá kombinace, 310 většina, 145 menšina, 161 žádná (153 různých, skoro všechna jednou v textu). Z těch 161 má `ch` nebo `sh` jinde než na začátku 58 % (ostatní slova 14 %), 7 a víc znaků 48 % (ostatní 9 %). Nejčastější jediná úprava, která pomůže: vypustit `ch` uvnitř (29 slov), `ch` na začátku (19), `e` uvnitř (15), `sh` uvnitř (14), `q` na začátku (12)."
-fakta = []
+fakta = ["I307"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

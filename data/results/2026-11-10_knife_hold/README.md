@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/knife_sieve.py hold, modul scripts/box/wheel/kni
 commit = "34dff025"
 verdikt = "ne"
 vysledek = "Nejlepší program drží na jednom nastavení řádku 236 až 241 slov z 1 135 (f66r, f58r, f49v, f85r1); tentýž program na kole s přeházenými položkami 231 až 260 (mediány 234 až 240), se slovy v náhodném pořadí 234 až 257. V žádném z devíti běhů skutečné kolo nulu nepřevyšuje. Nejlepší řádek 6 slov, na přeházeném kole 6 až 8."
-fakta = []
+fakta = ["I302"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 10. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 10. 11. 2026)"
 ```
 
 ## Co se zkoušelo

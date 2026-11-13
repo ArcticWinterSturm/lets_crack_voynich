@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py marks|beaks, modul scripts/box/whee
 commit = "2211032a"
 verdikt = "který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení, 918 členů se způsobem. Jednu značku na jednom prstenci přečte na jeden znak 75 až 228 členů. Sousedé čtoucí týž znak: text 8 až 91 % podle značky, rozdaná slova totéž (např. 78 % proti 78 %, rozsah 72–86). Vložený znak napíše 96 z 256 nenapsaných slov; uvnitř kusu je to `o` (18 slov) a `e` (14), hlavně `-ee[o]dy`. Žádný zvláštní znak třetího disku na vloženém znaku soustavně neleží (nejvýš 4 z 38 slov). Všechny zvláštní znaky disků jako značky naráz: 122 z 256 proti 121,8 (110–130) u značek kdekoli."
-fakta = []
+fakta = ["I313"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 RemoteFox 11. 11. 18:46: „ok, mas dalsi hodinu“. Navazuje na `../2026-11-11_inner/`.

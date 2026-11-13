@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py left_out"
 commit = "4e17b3f2"
 verdikt = "`ch` a `sh` uvnitř slova se nechovají jako opsaný znak: bez nich je zbytek obyčejné slovo kola (čtení se srovnáním, bez losované nuly a bez zasazené kontroly)"
 vysledek = "Čtyři stránky, `12|3|4`, zapojení 1,2,2,0: ze 164 slov s `ch` uvnitř se celých napíše 65 (40 %), bez `ch` 123 (75 %). `sh`: 23 z 58 (40 %) a 39 (67 %). Ostatní znaky: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %, `l` 56 → 67 %, `a` 79 → 72 %. `ch` přečtené jako `ee` napíše 29 %, jako `e` 59 %. Stejný obraz bez f66r, se zapojením 2,2,2,0 a pod `1|23|4`."
-fakta = []
+fakta = ["I308"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py autokey, modul scripts/box/wheel/wa
 commit = "e8cc66cb"
 verdikt = "ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. `q`, klíč poslední znak: podle prstence 67 / 71 / 61 / 81 slov ze 112, klíče rozdané znovu 64,0 / 71,5 / 63,4 / 79,4. Celá slova: 489 / 473 / 437 / 565 z 988 proti 488,9 / 457,4 / 424,4 / 550,6 (200 losů, vše uvnitř rozsahu). Jeden znak držený pro všechna slova napíše vždy víc než klíč."
-fakta = []
+fakta = ["I306"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Skript `scripts/analysis/kolo/line_ways.py autokey`, nad `box.wheel.ways` (`Wired.dial_of`, `set_at`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

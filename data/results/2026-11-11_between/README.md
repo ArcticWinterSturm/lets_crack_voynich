@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py wirings|taken --between, moduly scr
 commit = "06804647"
 verdikt = "ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení, 1 175 členů řad. Zapojení 1,2,2,0: bez způsobu 257 → 252, přetržení 454 → 447. Slova s `ch` uvnitř napsaná při jedné poloze: 65 → 67 ze 164. Holé `ch` jde vzít z 11 míst místo jednoho, ale kus mezi dvěma značkami drží kolo celé a zbytek slova se k té poloze nevejde."
-fakta = []
+fakta = ["I310"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Skript `scripts/analysis/kolo/line_ways.py` s přepínačem `--between`. Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

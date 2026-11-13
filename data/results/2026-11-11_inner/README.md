@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on
 commit = "322a50dd"
 verdikt = "autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. Řetěz, 256 slov, podle prstence: klíč znak právě napsaný 109 / 67 / 97 / 77 proti 113,0 / 65,3 / 99,8 / 108,9. Pootočení o 1–4 znaky řady, čtvrtku, půlku nevyčnívá nad ostatní úhly. Znak pod značkou jako kus: slova s `ch` uvnitř celá 40 → 51 %, ostatní znaky +4 až +6 bodů; u 11 z 18 nově napsaných je tím kusem `ch`, u `sh` 4 ze 4, u sedmi dalších znaků 3 ze 110."
-fakta = []
+fakta = ["I311", "I312"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 RemoteFox 11. 11. 17:54: „zkus proste X napadu, mas time budget ~ hodinu a pak mi dej nejaky shrnuti“. Východisko: tvar „všechny kusy slova při jedné poloze kola“ má dno kolem pětiny slov (`../2026-11-11_between/`), volné pootočení uvnitř slova napíše všechno (`../2026-11-11_taken/`).

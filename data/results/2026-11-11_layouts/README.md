@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py layouts"
 commit = "e8cc66cb"
 verdikt = "rozvržení ani zapojení záporné výsledky nezpůsobuje; ř. 5 rozvržení nevybírá (čtení, bez nuly)"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení, 1 175 členů řad. Nejlepší kombinace každého rozvržení nechá bez způsobu 223 (`1|2|34`), 230 (`1|23|4`) a 233 (`12|3|4`) členů a řada se trhá na 393 až 414 místech. Celý ř. 5 f66r napíše bez přetržení 6 kombinací z 240; čtyři z nich jsou na stránkách mezi nejhoršími."
-fakta = []
+fakta = ["I307"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Skript `scripts/analysis/kolo/line_ways.py layouts`. Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.

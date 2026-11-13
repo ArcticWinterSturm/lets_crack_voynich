@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/knife_sieve.py sieve, modul scripts/box/wheel/kn
 commit = "dcd3a813"
 verdikt = "ne"
 vysledek = "Nejlepší dvojice zvláštních znaků napíše 90 až 114 z 1 135 slov (f66r, f58r, f49v, f85r1), nejlepší dvojice značek na náhodných úhlech 77 až 116 (mediány 88 až 113); v žádném z devíti běhů skutečné značky náhodné nepřevyšují. S kusy o dvou a více znacích 43 až 52 proti 37 až 52. Nejdelší řada v řádku 3 až 4 slova, sousední napsaná slova sdílejí otočení ve 2 z 10."
-fakta = []
+fakta = ["I301"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 10. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 10. 11. 2026)"
 ```
 
 ## Co se zkoušelo

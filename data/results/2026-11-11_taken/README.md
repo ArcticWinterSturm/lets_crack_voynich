@@ -12,9 +12,9 @@ skript = "scripts/analysis/kolo/line_ways.py taken, moduly scripts/box/wheel/way
 commit = "ce507757"
 verdikt = "nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař"
 vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. `ch` uvnitř: 164 slov, při jedné poloze 65 (40 %), s jedním otočením ve slově dalších 93, nic 6. Stejně u měřítek: `k` 73 z 81 zbylých, `t` 49 z 54, `e` 106 ze 122. Kde se slovo píše při jedné poloze, jde `ch` v 60 z 65 slov opsat i se sousedem (`tch` z `tchor`, `pch` a `chy` z `pchchy`, `che`/`ched` z `chety` a `chedaiin`, `chey` z `ofchey`)."
-fakta = []
+fakta = ["I308"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026; do FAKTA nezapsáno)"
+vyplneno = "ručně (agentka kola, 11. 11. 2026)"
 ```
 
 Skript `scripts/analysis/kolo/line_ways.py taken`, nad `box.wheel.ways` (`Wired.sources`, `Wired.item`, `steps`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
