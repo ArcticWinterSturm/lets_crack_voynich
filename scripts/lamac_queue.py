@@ -272,6 +272,7 @@ SCRIPTS = {
     "short_programs_wordgrammar:": "bruteforcers/short_programs/short_programs_wordgrammar.py",
     "thread_envelope:": "bruteforcers/thread_envelope/thread_envelope.py",
     "dial_sieve:": "analysis/kolo/dial_sieve.py",
+    "dial_sweep:": "analysis/kolo/dial_sweep.py",
 }
 PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
@@ -1811,7 +1812,7 @@ def job_name(job: list[str]) -> str:
         return values["--job"]
     if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:", "f58r_blind:", "short_programs:", "short_programs_ei:", "short_programs_eiclock:", "short_programs_f66rcol:"):
         return values["--job"]
-    if job and job[0] in ("short_programs_statecut:", "short_programs_tworot:", "short_programs_wordgrammar:", "thread_envelope:", "dial_sieve:"):
+    if job and job[0] in ("short_programs_statecut:", "short_programs_tworot:", "short_programs_wordgrammar:", "thread_envelope:", "dial_sieve:", "dial_sweep:"):
         return values["--job"]
     if job and job[0] == "seam_constraints:":
         langs = job[job.index("--languages") + 1 : next((i for i in range(job.index("--languages") + 1, len(job)) if job[i].startswith("--")), len(job))] if "--languages" in job else ["all"]

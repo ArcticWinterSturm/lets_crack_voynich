@@ -58,6 +58,9 @@ def test_job_name_families():
     assert queue.job_name(["dial_sieve:", "run", "--anchor", "f66r.54", "--part", "3", "--parts", "600", "--job", "dial_sieve_0003"]) == "dial_sieve_0003"
     assert queue.SCRIPTS["dial_sieve:"] == "analysis/kolo/dial_sieve.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["dial_sieve:"]).is_file()
+    assert queue.job_name(["dial_sweep:", "run", "--anchor", "f66r.54", "--part", "3", "--parts", "200", "--job", "dial_sweep_0003"]) == "dial_sweep_0003"
+    assert queue.SCRIPTS["dial_sweep:"] == "analysis/kolo/dial_sweep.py"
+    assert (queue.CODE_DIR / queue.SCRIPTS["dial_sweep:"]).is_file()
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
     assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
     assert "verdict:" not in queue.SCRIPTS

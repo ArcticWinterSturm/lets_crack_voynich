@@ -1,0 +1,69 @@
+"""dial_sweep: the matrices against dial_sieve's walk on one pair of quarters, the capacity, line 5 of f66r."""
+
+from __future__ import annotations
+
+import numpy as np
+import pytest
+
+from box.wheel import cut
+from box.wheel import knife
+from analysis.kolo import dial_sieve as ds
+from analysis.kolo import dial_sweep as sweep
+
+PROGRAMS = ["92.3.19.86", "91.4.9.65"]
+
+
+def marker(ring: int, place: int, text: str = "v") -> knife.Marker:
+    (found,) = [one for one in knife.markers(rings=(ring,)) if one.place == place and one.text == text]
+    return found
+
+
+@pytest.fixture(scope="module")
+def line_5() -> list[sweep.Word]:
+    text = ds.Text.of(["f66r"], benches=True)
+    return [text.types[text.type_of[token]] for token in text.lines[text.names.index("f66r.54")]]
+
+
+def quartered(pieces: sweep.Pieces, quarters: tuple[int, int]) -> tuple[sweep.Pieces, np.ndarray]:
+    """The pieces and the free standing of a wheel whose dials stay in one quarter each."""
+    block = np.zeros((sweep.PLACES, sweep.PLACES), dtype=bool)
+    block[quarters[0] * sweep.SIGNS : (quarters[0] + 1) * sweep.SIGNS, quarters[1] * sweep.SIGNS : (quarters[1] + 1) * sweep.SIGNS] = True
+    return {ring: [(piece, where & block) for piece, where in found] for ring, found in pieces.items()}, block
+
+
+@pytest.mark.parametrize("key", PROGRAMS)
+def test_one_pair_of_quarters_is_the_walk_of_dial_sieve(key, line_5):
+    program = ds.program_of(key)
+    procedure = ds.Procedure(program.setting.dials, program.first, program.part_3, program.part_4)
+    pieces, block = quartered(sweep.pieces_of(procedure, ds.SIGN), program.setting.quarters)
+    low_3, low_4 = (quarter * sweep.SIGNS for quarter in program.setting.quarters)
+
+    standings, walked = block, ds.EVERYWHERE
+    for spellings in line_5:
+        got = sweep.ends(spellings, procedure.first, pieces, standings)
+        awaited = program.written(spellings, walked)
+        assert {(int(a) - low_3, int(b) - low_4) for a, b in zip(*np.nonzero(got))} == set(awaited)
+        standings, walked = (got, awaited) if awaited else (block, ds.EVERYWHERE)
+
+
+def test_any_copy_of_the_sign_writes_at_least_what_one_quarter_writes(line_5):
+    program = ds.program_of("92.3.19.86")
+    procedure = ds.Procedure(program.setting.dials, program.first, program.part_3, program.part_4)
+
+    assert sweep.writes_in_a_row(procedure, line_5[:3])
+    assert not sweep.spelled_by((("x", "x", "x"),), 3, sweep.pieces_of(procedure, ds.SIGN))
+
+
+def test_the_capacity_counts_a_letter_once_over_the_copies_of_its_sign():
+    beak_3, beak_4, beak_1 = marker(3, 20), marker(4, 1), marker(1, 0)
+    procedure = ds.Procedure((beak_3, beak_4), 3, ds.Part(knife.Knife(beak_3, 1), cut.BEFORE, cut.SKIP), ds.Part(knife.Knife(beak_1, 4), cut.AFTER, cut.SKIP))
+
+    written, apart = sweep.capacity(procedure)
+    one_quarter = ds.capacity(ds.Program(ds.Setting((beak_3, beak_4), (3, 0)), 3, procedure.part_3, procedure.part_4))
+
+    assert 0 < apart <= written <= 1
+    assert written >= one_quarter[0]
+
+
+def test_the_shape_is_cut_into_triples_that_cover_it():
+    assert len(sweep.triples()) * len(ds.parts_of(4)) * len(ds.QUARTERS) == ds.program_count()
