@@ -1,0 +1,105 @@
+box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: short_programs_practical
+registered 2026-11-13T15:00:55Z before any measurement; rule sha256 4c718af9be35abb9a5068e5a96bc5303670a2933498b48d8908106124a46b235
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_label",
+ "measure sha256": "86b3e39e95e5e4a52667c8121f7862037799adc0456bc11e88c65136d306bc91",
+ "name": "short_programs_practical",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_not_readable <= 0",
+  "power": null,
+  "prediction": "Fixed quarter, whole items: favourable draws readable within the first few of the screen; valid draws as the unit test, some fail\n  on the wheel's collisions; with slips the ceiling itself is under the threshold on many plants.\nWalks: reads as well or better than fixed on what the text allows: a wrong walk cannot write the words at all, so false programs\n  should be fewer; on bases with many gaps a walk loses more letters, and the draw decides.\nCuts: the reading through thread cuts reads many more words for every program, so more false programs before the truth.\nAny: not recognised (its numbers are inflated).",
+  "show": []
+ },
+ "script": "practical.py",
+ "script sha256": "3e2add406827b8be68c60c2d3329f5818d0ab757481da2e97b67ca059cd9d5e4",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Fixed quarter, whole items: favourable draws readable within the first few of the screen; valid draws as the unit test, some fail
+    on the wheel's collisions; with slips the ceiling itself is under the threshold on many plants.
+  Walks: reads as well or better than fixed on what the text allows: a wrong walk cannot write the words at all, so false programs
+    should be fewer; on bases with many gaps a walk loses more letters, and the draw decides.
+  Cuts: the reading through thread cuts reads many more words for every program, so more false programs before the truth.
+  Any: not recognised (its numbers are inflated).
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+plants: 4; spaces: fixed, walks, any
+walk val            11 next.letter+find4+item         left 0.107 pieces [19, 20, 20] written 974 | true key 1.000/0.949 program given 1.000/0.949 (of the words read 1.000, read 1.00) | fixed: first readable None, true at None | walks: first readable 1, true at 1 | any 0.929/0.88 | 1062 s
+    truth esh om iness eunt urom lesi ones su a snatu r al it er
+    read  esh om iness eunt urom lesi ones su a snatu r al it er
+      fixed #1 q1+opposite+next2+find4+item       V   -7977.8 back 0.381/0.348 words 0.53
+      fixed #2 q3+opposite+prev2+find4+item       V   -8060.3 back 0.421/0.378 words 0.53
+      fixed #3 q1+opposite+opposite2+find4+item   V   -8088.3 back 0.385/0.353 words 0.52
+      fixed #4 q1+opposite+prev2+find4+item       V   -8088.3 back 0.385/0.353 words 0.52
+      fixed asked {'coverage': 888, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 10.7, 'flat': 24.6, 'quick': 124.2, 'full': 71.9}; true program: coverage out/888, flat out/60
+      walks #1 next.letter+find4+item             V   -3321.2 back 1.000/0.949 words 1.00
+      walks #2 next.letter+opposite+find4+item    V   -3321.2 back 1.000/0.949 words 1.00
+      walks #3 para+thread4+bench2+sign           V   -8680.7 back 0.386/0.348 words 0.78
+      walks #4 para+thread4+sign                  V   -9103.0 back 0.349/0.315 words 0.74
+      walks asked {'coverage': 327, 'screen': 1476, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 5.3, 'screen': 286.5, 'flat': 43.3, 'quick': 221.6, 'full': 160.5}; true program: coverage 3/327, screen 1/1476, flat 1/20
+fixed fav            1 q1+next2+thread4+item          left 0.170 pieces [10, 11, 10] written 1255 | true key 1.000/0.927 program given 1.000/0.927 (of the words read 1.000, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable 1, true at None | any 0.335/0.328 | 1163 s
+    truth to etple salii depecet popte cod alic ad e hocl io o loci sd
+    read  to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      fixed #1 q2+thread4+item                    V   -4460.0 back 1.000/0.927 words 1.00
+      fixed #2 q2+thread4+bench2+item             V   -4473.4 back 0.990/0.924 words 1.00
+      fixed #3 q2+opposite+thread4+bench2+item    V   -5579.1 back 0.698/0.665 words 0.88
+      fixed #4 q1+opposite+thread4+item           V   -5595.5 back 0.516/0.508 words 0.91
+      fixed asked {'coverage': 888, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.2, 'flat': 28.4, 'quick': 210.5, 'full': 134.4}; true program: coverage out/888, flat out/60
+      walks #1 para+thread4+item                  V   -4460.0 back 1.000/0.927 words 1.00
+      walks #2 para+thread4+bench2+item           V   -4476.7 back 0.960/0.892 words 1.00
+      walks #3 gallowsplace.driven+thread4+bench2+item V   -5317.7 back 0.369/0.358 words 0.86
+      walks #4 gallowsplace.driven+thread4+item   V   -5365.1 back 0.331/0.321 words 0.87
+      walks asked {'coverage': 327, 'screen': 1476, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 3.8, 'screen': 271.3, 'flat': 41.2, 'quick': 214.3, 'full': 156.3}; true program: coverage out/327, screen out/1476, flat out/20
+cut thread fav       1 q1+next2+thread4+item          left 0.095 pieces [14, 13, 12] written 683 | true key 0.791/0.791 program given 0.224/0.224 (of the words read 0.224, read 1.00) | fixed: first readable None, true at 23 | walks: first readable None, true at None | any None/None | 829 s
+    truth to re tlu resa lii eec er u n tr o t er c
+    read  ta ci tam uiti duu ial ic i s qu a t ic a
+      fixed #1 q1+thread4+bench2+run              V   -2080.8 back 0.152/0.152 words 1.00
+      fixed #2 q1+opposite+thread4+bench2+run     V   -2091.8 back 0.198/0.198 words 1.00
+      fixed #3 q2+thread4+bench2+run              V   -2107.1 back 0.239/0.239 words 1.00
+      fixed #4 q4+thread4+run                     V   -2114.1 back 0.250/0.250 words 1.00
+      fixed asked {'coverage': 888, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 9.3, 'flat': 63.8, 'quick': 434.7, 'full': 209.1}; true program: coverage out/888, flat out/60
+      walks asked {} seconds {}; true program: not run
+fixed fav+slips     41 q1+next2+thread4+item          left 0.166 pieces [10, 11, 10] written 1180 | true key 0.753/0.701 program given 0.700/0.653 (of the words read 0.924, read 0.76) | fixed: first readable None, true at 2 | walks: first readable None, true at None | any 0.277/0.231 | 999 s
+    truth isa sets icea citepo sstid icae deal te a cio is co pom ip
+    read  isa sets idscea - - - deal te a ciu is - mum im
+      fixed #1 q2+thread4+bench2+item             V   -6670.3 back 0.722/0.678 words 0.78
+      fixed #2 q2+thread4+item                    V   -6678.5 back 0.700/0.653 words 0.78
+      fixed #3 q2+thread4+bench2+sign             V   -7532.9 back 0.226/0.208 words 0.76
+      fixed #4 q2+opposite+thread4+bench2+item    V   -7543.6 back 0.138/0.119 words 0.69
+      fixed asked {'coverage': 888, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.0, 'flat': 27.7, 'quick': 163.4, 'full': 103.5}; true program: coverage out/888, flat out/60
+      walks #1 para+thread4+sign                  V   -7566.7 back 0.203/0.189 words 0.76
+      walks #2 para+thread4+bench2+sign           V   -7604.9 back 0.186/0.164 words 0.76
+      walks #3 gallows.driven+thread4+sign        V   -8149.0 back 0.136/0.114 words 0.54
+      walks #4 para+opposite+thread4+sign         V   -8194.8 back 0.169/0.144 words 0.69
+      walks asked {'coverage': 327, 'screen': 1476, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 3.8, 'screen': 257.6, 'flat': 45.5, 'quick': 187.3, 'full': 129.3}; true program: coverage out/327, screen out/1476, flat out/20
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7; own space of the plant:
+  cut thread fav     screen 0/1 places [] | full reading readable 0/1 places [] | true key readable 0/1 | of words read 0.224, words' letters read 1.00 | no draw 0
+  fixed fav          screen 1/1 places [1] | full reading readable 1/1 places [1] | true key readable 1/1 | of words read 1.000, words' letters read 1.00 | no draw 0
+  fixed fav+slips    screen 0/1 places [] | full reading readable 0/1 places [] | true key readable 0/1 | of words read 0.924, words' letters read 0.76 | no draw 0
+  walk val           screen 1/1 places [1] | full reading readable 1/1 places [1] | true key readable 1/1 | of words read 1.000, words' letters read 1.00 | no draw 0
