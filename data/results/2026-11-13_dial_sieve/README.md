@@ -80,3 +80,20 @@ U obou čitelných abeced je `ch` jediný znak, jehož vyjmutí výrazně pomů�
 **Přísnější čitelnost** (od 19:50, `dial_sweep.capacity`, třetí číslo `sure`): ze všech dvojic písmeno–kus podíl těch, kde kus nepíše žádné jiné písmeno. „Rozezná se“ (`apart`) žádá jen jeden vlastní kus na písmeno, což u postupu s více částmi na disk nestačí. Čitelná abeceda `15.4.183.66`: napsatelná 1,00, rozeznatelná 0,94, vlastních kusů 0,79. Program z ř. 5 `5.3.19.86`: 0,85 / 0,76 / 0,77. Postup po jednom znaku `17.4.252.1`: 1,00 / 0,71 / 0,42. Checkpointy `dial_sweep_0*.json` třetí číslo nemají (vznikly před ním); souhrn u nich bere `apart`.
 
 **Růst** (`dial_sweep.py seeds`, `grow`; `scripts/dial_sweep_seeds.json`, `data/dial_sweep_grow_jobs.txt`). Semínka: postupy se slovy ≥ 0,5 a rozeznatelnými písmeny ≥ 0,7, ze shodných skóre jeden zástupce, 1 159. Ke každému se zkusí přidat jedna další část na jeden z disků (RemoteFox 8. 11.: kroků opisu „bude jich urcite vic“); která část se u písmene vezme, zůstává otevřené a čtenáři to říká kus. Zkouška na jednom semínku (`0.3.3.29`, 543 slov): 628 ze 646 rostlých postupů píše víc, nejvíc 782 slov (0,723) s rozeznatelnými 0,81 a vlastními kusy 0,69.
+
+**Nula značek** (19:55 až 20:10; jednotlivé postupy lokálně, 200 losů; celý tvar jde do poolu jako `dial_sweep.py run --marks-draw N`, `data/dial_sweep_null_jobs.txt`, 5 losů). Každá značka postupu (značky nastavení i nože) na úhlu vylosovaném rovnoměrně po svém prstenci, jinak týž postup:
+
+| postup | kolo, jak je | značky kdekoli: průměr (rozsah) | stejně nebo víc z 200 |
+|---|---|---|---|
+| program z ř. 5 `5.3.19.86`, slova | 356 | 396 (275 až 416) | 175 |
+| program z ř. 5, rozeznatelná písmena | 0,76 | 0,74 (0,59 až 0,85) | 91 |
+| čitelná abeceda `15.4.183.66`, slova | 546 | 499 (374 až 547) | 9 |
+| čitelná abeceda, rozeznatelná písmena | 0,94 | 0,75 (0,56 až 0,91) | 0 |
+| čitelná abeceda, vlastní kusy | 0,79 | 0,65 (0,47 až 0,83) | 4 |
+| nejvíc obojího `17.4.252.1`, slova | 712 | 677 (508 až 712) | 38 |
+| rostlý `0.3.3+100.29`, slova | 782 | 767 (674 až 782) | 43 |
+| rostlý, vlastní kusy | 0,69 | 0,64 (0,57 až 0,71) | 5 |
+
+U programu z ř. 5 nejsou zobáčky jako značky ničím zvláštní. Čitelná abeceda losy přebíjí, ale byla vybraná jako nejlepší ze 107 753, a výběr to dělá sám; poctivá nula vybírá stejně mezi losovanými značkami (pool). Do té doby je „čitelná abeceda píše polovinu knihy“ popis, ne nález o kole.
+
+**Zlom `ch` na značkách nestojí** (týž výpočet jako `without`, značky na 30 vylosovaných místech): u čitelné abecedy i u programu z ř. 5 je `ch` znakem s největším ziskem ve všech 30 losech; čitelná abeceda `ch` +148 v průměru (+109 až +170), další `e` +44 (+6 až +94), `q` +22, `t` +18; program z ř. 5 `ch` +125 (+96 až +134), `e` +52. Kusy řezané z prstenců 1, 3 a 4 na místech daných znaky řady tedy `ch` nedodají, ať značky leží kdekoli: je to vlastnost obsahu prstenců proti textu (kolo má `ch` na 6 místech, text 382×). Výpočet je zatím jen v chatu agentky kola (sonda nad `dial_sweep.py`), bez příkazu v repu.
