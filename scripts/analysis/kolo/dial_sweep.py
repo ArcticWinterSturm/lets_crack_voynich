@@ -82,6 +82,10 @@ def main() -> None:
         for part in range(args.parts):
             if args.of == "grow":
                 print(f"{JOB}: grow --part {part} --parts {args.parts} --job {JOB}_grow_{part:04d}")
+            elif args.marks_draw:
+                print(
+                    f"{JOB}: run --marks-draw {args.marks_draw} --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_null{args.marks_draw}_{part:04d}"
+                )
             else:
                 print(f"{JOB}: run --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_{part:04d}")
         return
@@ -95,6 +99,8 @@ def main() -> None:
     text = Text.of(pages, benches=True)
     print(sources.banner(*[sources.page(name) for name in pages]))
     if args.command == "run":
+        if args.marks_draw:
+            ds.move_marks(streams.rng(SEED, "dial_sweep", "marks", args.marks_draw))
         run(args, text)
     if args.command == "grow":
         grow(args, text)
@@ -117,6 +123,9 @@ def parse_args() -> argparse.Namespace:
         command.add_argument("--words", type=int, default=ds.ANCHOR_WORDS, help="how many words from the start of the anchor line")
         command.add_argument("--part", type=int, default=0)
         command.add_argument("--parts", type=int, default=1)
+        command.add_argument(
+            "--marks-draw", type=int, default=0, help="a null: every mark at an angle drawn evenly on its ring, the draw of this number (0: the wheel as it is)"
+        )
     jobs.add_argument("--of", choices=("run", "grow"), default="run")
     grower = commands.add_parser("grow", help="a job of the pool: its seeds, each with one more part on either disc")
     grower.add_argument("--part", type=int, default=0)
@@ -166,6 +175,7 @@ def run(args: argparse.Namespace, text: Text) -> None:
         "format": FORMAT,
         "anchor": args.anchor,
         "words": args.words,
+        "marks_draw": args.marks_draw,
         "part": args.part,
         "parts": args.parts,
         "triples": [],
@@ -555,6 +565,12 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
     out.append(
         f"\nthe most of both at once (the smaller of the two shares): {both.max():.3f}; the most words {rows.max():.3f}, the most apart {apart.max():.3f}"
     )
+    if records[0].get("marks_draw"):
+        out.append(
+            f"\na null: every mark at an angle drawn evenly on its ring (draw {records[0]['marks_draw']}); the procedures are not listed, their keys name the marks of the wheel as it is"
+        )
+        return "\n".join(out)
+
     keys = list(found)
     mixed = [dealt(text, rng) for rng in rngs]
     out.append(f"\nthe {show} procedures with most of both:")

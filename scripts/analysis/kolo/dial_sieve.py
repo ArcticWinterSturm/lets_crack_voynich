@@ -41,6 +41,7 @@ from __future__ import annotations
 import sys
 import json
 import time
+import random
 import hashlib
 import argparse
 import resource
@@ -90,6 +91,8 @@ MIDDLE = "middle"
 # Where a dial lies when a disc is set on a letter: anywhere on the sign (dialing.reach) or on its middle (dialing.table).
 # The mode of a whole run, set once in main.
 DIAL_LIES_ON = SIGN
+# A null of the marks: every special sign moved to a drawn angle (move_marks); None is the wheel as it is.
+MOVED_MARKS: dict[knife.Marker, knife.Marker] | None = None
 Cells = tuple[tuple[frozenset[knife.Letters], ...], ...]
 # A table over 68 by 68 places holds a few hundred different cells: each kept once (a job of the pool stays small).
 SAME_PIECES: dict[frozenset[knife.Letters], frozenset[knife.Letters]] = {}
@@ -510,10 +513,24 @@ def program_count() -> int:
     return len(settings()) * len(DISCS) * len(parts_of(3)) * len(parts_of(4))
 
 
+def marks(rings: tuple[int, ...]) -> tuple[knife.Marker, ...]:
+    """The marks of the rings: the special signs of the wheel, or for a null the same marks at drawn angles (MOVED_MARKS)."""
+    found = knife.markers(rings=rings)
+    if MOVED_MARKS is None:
+        return found
+    return tuple(MOVED_MARKS[mark] for mark in found)
+
+
+def move_marks(rng: random.Random) -> None:
+    """For a null: every special sign as a mark at an angle drawn evenly on its ring, for the whole run. Before any list of parts or dials is asked for."""
+    global MOVED_MARKS
+    MOVED_MARKS = {mark: dataclasses.replace(mark, angle=rng.uniform(0, 360)) for mark in knife.markers()}
+
+
 @functools.cache
 def dial_pairs() -> tuple[tuple[knife.Marker, knife.Marker], ...]:
     """Every pair of a dial of ring 3 and a dial of ring 4 (the special signs of the rings)."""
-    return tuple(itertools.product(knife.markers(rings=(3,)), knife.markers(rings=(4,))))
+    return tuple(itertools.product(marks((3,)), marks((4,))))
 
 
 @functools.cache
@@ -525,9 +542,9 @@ def settings() -> tuple[Setting, ...]:
 def parts_of(ring: int) -> tuple[Part, ...]:
     """The parts a letter of the disc of `ring` can be followed by: knives with that disc on one side."""
     other = DISCS[1 - DISCS.index(ring)]
-    own = knife.markers(rings=(ring,))
+    own = marks((ring,))
     blades = [knife.Knife(mark, target) for mark in own for target in (1, other)]
-    blades += [knife.Knife(mark, ring) for mark in knife.markers(rings=STANDING_RINGS + (other,))]
+    blades += [knife.Knife(mark, ring) for mark in marks(STANDING_RINGS + (other,))]
     return tuple(Part(blade, kind, under) for blade in blades for kind, under in PIECES)
 
 
