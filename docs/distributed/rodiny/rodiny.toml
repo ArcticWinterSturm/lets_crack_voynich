@@ -1899,12 +1899,12 @@ agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny
 
 [[family]]
 id = "dial_sweep"
-pattern = '^dial_sweep_(grow_|null\d+_)?\d{4}$'
+pattern = '^dial_sweep_(grow_|chain_|null\d+_)?\d{4}$'
 title = "dial sweep · two discs · any copy"
 description = "two discs set by letters on the wheel 12|3|4, a letter on any of the four copies of its sign: every procedure of the shape (a dial per turning disc, the discs in turn, one knife and kind of piece per disc) that writes the start of the anchor line f66r.54, scored over his four pages: the words written in rows, and with the dials on the middles of the signs the letters written and the letters a reader tells apart; no key is searched"
 writeup = ""
 status = "reads"
-note = "scripts/analysis/kolo/dial_sweep.py (run / jobs / summary / read) over scripts/analysis/kolo/dial_sieve.py and scripts/box/wheel/dialing.py; jobs data/dial_sweep_jobs.txt, names dial_sweep_NNNN, a job takes its triples (dials, first disc, part of ring 3) with every part of ring 4. Read out by dial_sweep.py summary over the checkpoints. Replaces dial_sieve (one quarter per disc for a whole line), which is its narrower form."
+note = "scripts/analysis/kolo/dial_sweep.py (run / jobs / summary / read) over scripts/analysis/kolo/dial_sieve.py and scripts/box/wheel/dialing.py; jobs data/dial_sweep_jobs.txt, names dial_sweep_NNNN, a job takes its triples (dials, first disc, part of ring 3) with every part of ring 4. Read out by dial_sweep.py summary over the checkpoints. Names dial_sweep_chain_NNNN (data/dial_sweep_chain_jobs.txt): run --chained, the procedures whose first piece of a word is cut by a knife between the two turning discs, without the anchor, each beside dealt lines; read out by dial_sweep.py chained. Replaces dial_sieve (one quarter per disc for a whole line), which is its narrower form."
 remotefox = "„jedno písmeno má 4 položky na kruhu 2“ (20. 10. 2026, kanon bod 5: buňka klíče je znak, ne položka); „co když prostě nastavíš něco … na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na \"o\" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš uříznout z kterého slova“ (10. 11.); „ř 5 nebude náhoda“ (10. 11.); „souhlasim s navrhem“ (13. 11.); „jak to chapu to chceme dostat do poolu“ (13. 11.)."
 agent = "Kolo 12|3|4, řada stojí; značka nastavení = zvláštní znak prstence; disky se střídají a slovo začíná vždy týmž diskem; jeden nůž a jeden druh kusu na disk; značka kdekoli na znaku pro slova, na středu pro kapacitu; kotva = první 4 slova f66r.54; lavice s vysokým znakem a nenapsané slovo uvolní polohu (agentka kola 13. 11. 2026)."
 

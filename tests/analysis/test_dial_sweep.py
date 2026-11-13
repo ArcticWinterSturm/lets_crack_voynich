@@ -70,6 +70,19 @@ def test_the_shape_is_cut_into_triples_that_cover_it():
     assert len(sweep.triples()) * len(ds.parts_of(4)) * len(ds.QUARTERS) == ds.program_count()
 
 
+def test_the_chained_triples_are_those_whose_first_piece_hangs_on_both_discs():
+    chained = sweep.chained_triples()
+
+    assert len(chained) == 2880
+    assert set(chained) <= {(dials, first, own) for dials in range(len(ds.dial_pairs())) for first in ds.DISCS for own in range(len(ds.parts_of(first)))}
+    hang = 0
+    for dials, first, own in chained[:: len(chained) // 12]:
+        for _, where in sweep.matrices(ds.parts_of(first)[own], ds.dial_pairs()[dials], ds.SIGN):
+            assert not where.all()
+            hang += bool((where != where[:1, :]).any() and (where != where[:, :1]).any())
+    assert hang
+
+
 def test_a_grown_procedure_copies_what_each_of_its_parts_copies():
     seed = sweep.grown_of("15.4.183.66")
     more = sweep.grown_of("15.4.183+40.66")

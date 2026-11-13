@@ -25,6 +25,14 @@ Anchor    only procedures that write the first words of the anchor line one afte
           náhoda"): f66r.54, `qokeeody qokeody qokeody qokar`.
 Null      none here; the counts are what the shape can write. The order of the procedures needs dealt lines before
           a place in it means anything.
+Chained   `run --chained`: the part of the shape the anchor leaves out. `q` stands on ring 1 only and ring 1 does not
+          turn, so no procedure that writes f66r.54 cuts the first piece of a word by a knife between the two turning
+          discs; only with such a knife does the standing the word before left reach into the next word. Without the
+          anchor (the agent's choice, with it nothing is left), every such part of the disc a word begins with, with
+          every part of the other disc. Kept: procedures that write at least CHAIN_WORDS of the words at all and have
+          a word the standing forbids (written from a free standing, not from where the word before ended); each
+          with its words in rows over CHAIN_DEALS texts whose words are dealt anew over the lines of their page.
+          The text above its dealt lines is the order of the words seen by the wheel; `chained` reads it out.
 Text      his readings (box.sources), the signs of the wheel (knife_sieve.Text); the dials lie anywhere on the
           letter's sign for the words (dialing.reach), on its middle for the capacity (dialing.table).
 
@@ -32,6 +40,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_sweep.py run --part 0 --parts 400 --limit 4 --checkpoint results/<dir>/probe.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_sweep.py jobs --parts 400 > dial_sweep_jobs.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_sweep.py summary checkpoints/dial_sweep_*.json > results/<dir>/dial_sweep_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_sweep.py jobs --chained --parts 120 > dial_sweep_chain_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_sweep.py chained checkpoints/dial_sweep_chain_*.json --deals 40 > results/<dir>/dial_sweep_chained_run.txt
 """
 
 from __future__ import annotations
@@ -65,6 +75,8 @@ from analysis.kolo.knife_sieve import Text
 JOB = "dial_sweep"
 SEEDS = "dial_sweep_seeds.json"
 WITHOUT = "ch,sh,e,o,d,k,y,l,a,t,q,r,s,i,n"
+CHAIN_WORDS = 0.2
+CHAIN_DEALS = 5
 FORMAT = "dial_sweep/1"
 PLACES = dialing.PLACES
 SIGNS = dialing.QUARTER
@@ -82,6 +94,8 @@ def main() -> None:
         for part in range(args.parts):
             if args.of == "grow":
                 print(f"{JOB}: grow --part {part} --parts {args.parts} --job {JOB}_grow_{part:04d}")
+            elif args.chained:
+                print(f"{JOB}: run --chained --part {part} --parts {args.parts} --job {JOB}_chain_{part:04d}")
             elif args.marks_draw:
                 print(
                     f"{JOB}: run --marks-draw {args.marks_draw} --anchor {args.anchor} --words {args.words} --part {part} --parts {args.parts} --job {JOB}_null{args.marks_draw}_{part:04d}"
@@ -110,6 +124,9 @@ def main() -> None:
     if args.command == "summary":
         rngs = [streams.rng(SEED, "dial_sweep", "dealt", args.pages, draw) for draw in range(args.deals)]
         print(describe_runs(text, [Path(name) for name in args.files], args.show, rngs))
+    if args.command == "chained":
+        rngs = [streams.rng(SEED, "dial_sweep", "chain", "more", draw) for draw in range(args.deals)]
+        print(describe_chained(text, [Path(name) for name in args.files], args.show, rngs))
     if args.command == "without":
         print(describe_without(text, [(key, grown_of(key)) for key in args.keys.split(",")], args.signs.split(",")))
     if args.command == "read":
@@ -126,6 +143,11 @@ def parse_args() -> argparse.Namespace:
         command.add_argument("--words", type=int, default=ds.ANCHOR_WORDS, help="how many words from the start of the anchor line")
         command.add_argument("--part", type=int, default=0)
         command.add_argument("--parts", type=int, default=1)
+        command.add_argument(
+            "--chained",
+            action="store_true",
+            help="the procedures whose first piece of a word depends on the standing the word before left, without the anchor, each beside dealt lines",
+        )
         command.add_argument(
             "--marks-draw", type=int, default=0, help="a null: every mark at an angle drawn evenly on its ring, the draw of this number (0: the wheel as it is)"
         )
@@ -148,6 +170,10 @@ def parse_args() -> argparse.Namespace:
     summary.add_argument(
         "--deals", type=int, default=0, help="per procedure shown, the same count with the words of every page dealt anew over its lines, so many times"
     )
+    chain = commands.add_parser("chained", help="over the checkpoints of `run --chained`: the words in rows of the text against its dealt lines")
+    chain.add_argument("files", nargs="+")
+    chain.add_argument("--show", type=int, default=SHOWN)
+    chain.add_argument("--deals", type=int, default=0, help="per procedure shown, so many more deals than the jobs counted")
     judge = commands.add_parser("against", help="the wheel as it is against the nulls of the marks: procedures per words in rows and letters told apart")
     judge.add_argument("files", nargs="+", help="checkpoints of `run`, with and without --marks-draw")
     taker = commands.add_parser("without", help="what procedures write when one sign is taken out of every word: which sign the pieces cannot supply")
@@ -156,7 +182,7 @@ def parse_args() -> argparse.Namespace:
     reader = commands.add_parser("read", help="what one procedure writes, line by line, and the words it does not")
     reader.add_argument("--key", required=True, help="the procedure as `summary` prints it: dials.first.part of 3.part of 4")
     reader.add_argument("--only", default="", help="only the lines whose name begins so, as f66r")
-    for command in (runner, grower, jobs, summary, reader, taker):
+    for command in (runner, grower, jobs, summary, chain, reader, taker):
         command.add_argument("--pages", default=ds.PAGES)
     return parser.parse_args()
 
@@ -167,11 +193,13 @@ def run(args: argparse.Namespace, text: Text) -> None:
         raise ValueError(f"no line {args.anchor} in the pages read")
 
     anchor = [text.types[text.type_of[token]] for token in text.lines[text.names.index(args.anchor)][: args.words]]
-    mine = triples()[args.part :: args.parts]
+    shape = chained_triples() if args.chained else triples()
+    mine = shape[args.part :: args.parts]
+    mixed = [dealt(text, streams.rng(SEED, "dial_sweep", "chain", draw)) for draw in range(CHAIN_DEALS)] if args.chained else []
     if args.limit:
         mine = mine[: args.limit]
     print(
-        f"{JOB} {FORMAT} registration {reg[:16]}; anchor {args.anchor}, its first {args.words} words; part {args.part}/{args.parts}: {len(mine)} of {len(triples())} triples",
+        f"{JOB} {FORMAT} registration {reg[:16]}; {'chained, no anchor' if args.chained else f'anchor {args.anchor}, its first {args.words} words'}; part {args.part}/{args.parts}: {len(mine)} of {len(shape)} triples",
         flush=True,
     )
     path = Path(args.checkpoint) if args.checkpoint else None
@@ -186,6 +214,9 @@ def run(args: argparse.Namespace, text: Text) -> None:
         "triples": [],
         "tried": 0,
         "procedures": {},
+        "dealt": {},
+        "free": 0,
+        "chained": args.chained,
         "finished": False,
     }
 
@@ -207,19 +238,33 @@ def run(args: argparse.Namespace, text: Text) -> None:
         if triple in done:
             continue
 
-        dials, first, part_3 = triple
+        dials, first, own = triple
         found = 0
-        for part_4 in range(len(ds.parts_of(4))):
+        for beside in range(len(ds.parts_of(other(first) if args.chained else 4))):
+            part_3, part_4 = (beside, own) if args.chained and first == 4 else (own, beside)
             procedure = ds.Procedure(ds.dial_pairs()[dials], first, ds.parts_of(3)[part_3], ds.parts_of(4)[part_4])
+            key = f"{dials}.{first}.{part_3}.{part_4}"
             record["tried"] += 1
+            if args.chained:
+                score = scored(procedure, text)
+                if (score.in_rows + score.alone) / score.open < CHAIN_WORDS:
+                    continue
+                if not score.alone:
+                    record["free"] += 1
+                    continue
+
+                record["procedures"][key] = score.as_record()
+                record["dealt"][key] = [scored(procedure, one).in_rows for one in mixed]
+                found += 1
+                continue
             if not writes_in_a_row(procedure, anchor):
                 continue
 
-            record["procedures"][f"{dials}.{first}.{part_3}.{part_4}"] = scored(procedure, text).as_record()
+            record["procedures"][key] = scored(procedure, text).as_record()
             found += 1
         record["triples"].append(list(triple))
-        progress.advance(1, f"{dials}.{first}.{part_3}")
-        print(f"{dials}.{first}.{part_3}: {found} of {len(ds.parts_of(4))} procedures write the anchor; {time.time() - started:.0f} s", flush=True)
+        progress.advance(1, f"{dials}.{first}.{own}")
+        print(f"{dials}.{first}.{own}: {found} procedures kept; {time.time() - started:.0f} s", flush=True)
     record["finished"] = True
     progress.finish()
     checkpoint()
@@ -227,6 +272,23 @@ def run(args: argparse.Namespace, text: Text) -> None:
         f"{len(mine)} triples of the part, {record['tried']} procedures tried, {len(record['procedures'])} scored; {time.time() - started:.0f} s here; peak {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB",
         flush=True,
     )
+
+
+@functools.cache
+def chained_triples() -> list[tuple[int, int, int]]:
+    """
+    The procedures whose first piece of a word is cut by a knife between the two turning discs, cut for the jobs: a
+    pair of dials, the disc a word begins with, such a part of that disc; a job takes each with every part of the
+    other disc. Only there does the standing the word before left reach into the next word.
+    """
+    between = set(ds.DISCS)
+    return [
+        (dials, first, own)
+        for dials in range(len(ds.dial_pairs()))
+        for first in ds.DISCS
+        for own, part in enumerate(ds.parts_of(first))
+        if {part.blade.marker.ring, part.blade.ring} == between
+    ]
 
 
 @functools.cache
@@ -590,6 +652,77 @@ def describe_runs(text: Text, files: list[Path], show: int, rngs: list[random.Ra
             drawn = [scored(procedure, one).in_rows for one in mixed]
             out.append(
                 f"    dealt: mean {sum(drawn) / len(drawn):.1f}, {min(drawn)} to {max(drawn)}; deals with as many words in rows as the text or more: {sum(1 for one in drawn if one >= found[keys[at]]['in_rows'])} of {len(drawn)}"
+            )
+        out.append(f"  {procedure.describe()}")
+    return "\n".join(out)
+
+
+def describe_chained(text: Text, files: list[Path], show: int, rngs: list[random.Random]) -> str:
+    """
+    Over the jobs of `run --chained`: does the text hold in rows better than its own words dealt anew over the lines.
+    Of the deals a job counted, a text that is one more deal stands above all of them at one procedure in
+    (deals + 1); the share of procedures where it does, beside that, is the reading. The procedures share pieces, so
+    the count is not a test of each; the ones shown are counted again on deals the jobs did not see.
+    """
+    records = [json.loads(path.read_bytes()) for path in files]
+    found: dict[str, dict] = {}
+    drawn: dict[str, list[int]] = {}
+    for record in records:
+        if not record.get("chained"):
+            raise ValueError(f"a checkpoint of a run without --chained among {len(files)} files")
+
+        found |= record["procedures"]
+        drawn |= record["dealt"]
+    tried = sum(record["tried"] for record in records)
+    free = sum(record["free"] for record in records)
+    out = [
+        f"chained procedures, no anchor; jobs {len(records)} of {records[0]['parts']}; procedures tried {tried}",
+        f"  write under {CHAIN_WORDS} of the words at all: {tried - free - len(found)}",
+        f"  write more, and no word is forbidden by the standing the word before left: {free}",
+        f"  write more, and the standing forbids a word (kept, each beside {CHAIN_DEALS} deals): {len(found)}",
+    ]
+    if not found:
+        return "\n".join(out)
+
+    keys = list(found)
+    rows = np.array([found[key]["in_rows"] for key in keys])
+    alone = np.array([found[key]["alone"] for key in keys])
+    deals = np.array([drawn[key] for key in keys])
+    over = rows - deals.mean(axis=1)
+    out.append("\nwords the standing forbids (written, but not from where the word before ended), per procedure kept:")
+    out.append(
+        f"  median {int(np.median(alone))}, nine in ten at most {int(np.quantile(alone, 0.9))}, most {int(alone.max())} of {found[keys[0]]['open']} words"
+    )
+    out.append("\nwords in rows, the text less the mean of its deals:")
+    out.append(
+        f"  median {np.median(over):+.1f}, one in ten under {np.quantile(over, 0.1):+.1f}, one in ten over {np.quantile(over, 0.9):+.1f}, least {over.min():+.1f}, most {over.max():+.1f}"
+    )
+    above = int((rows[:, None] > deals).all(axis=1).sum())
+    below = int((rows[:, None] < deals).all(axis=1).sum())
+    chance = len(keys) / (deals.shape[1] + 1)
+    out.append(f"  the text above every deal: {above} procedures; under every deal: {below}; either by chance about {chance:.0f}")
+    out.append("\nthe same among the procedures whose standing forbids at least so many words:")
+    for least in (5, 10, 20, 50, 100):
+        some = alone >= least
+        if not some.any():
+            break
+
+        out.append(
+            f"  {least:4d}: {int(some.sum()):7d} procedures; median {np.median(over[some]):+.1f}, most {over[some].max():+.1f}; above every deal {int((rows[some][:, None] > deals[some]).all(axis=1).sum())}, under every deal {int((rows[some][:, None] < deals[some]).all(axis=1).sum())}, by chance about {some.sum() / (deals.shape[1] + 1):.0f}"
+        )
+
+    mixed = [dealt(text, rng) for rng in rngs]
+    out.append(f"\nthe {show} procedures with the text most above its deals:")
+    if mixed:
+        out.append(f"(again: the words in rows over {len(mixed)} deals the jobs did not count)")
+    for at in np.argsort(-over, kind="stable")[:show]:
+        procedure = grown_of(keys[at])
+        out.append(f"\n  key {keys[at]}: {ds.Score(**found[keys[at]]).describe()}")
+        out.append(f"    dealt in the job: {drawn[keys[at]]}; the text less their mean {over[at]:+.1f}")
+        if mixed:
+            again = [scored(procedure, one).in_rows for one in mixed]
+            out.append(
+                f"    again: mean {sum(again) / len(again):.1f}, {min(again)} to {max(again)}; deals with as many words in rows as the text or more: {sum(1 for one in again if one >= rows[at])} of {len(again)}"
             )
         out.append(f"  {procedure.describe()}")
     return "\n".join(out)
