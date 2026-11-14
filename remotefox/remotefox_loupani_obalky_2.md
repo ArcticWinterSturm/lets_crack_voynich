@@ -106,6 +106,16 @@ Natočení jde zpátky číst solverem z 10. 11. ([způsoby a škrtání](remote
 
 Slabé ne, ne vyloučení: solver smí mezi slovy otočit jeden disk o cokoli, takže drží snadno; lavic je 53 a zasazený text k tomu není.
 
+### Jak daleko se kolo mezi sousedy otočí
+
+Totéž s velikostí kroku: nejmenší otočení jednoho disku, kterým kolo přejde od psaní jednoho slova k psaní souseda (jednotka je znak řady).
+
+- **Přes všechny dvojice to nic nerozliší.** Slovo s mnoha způsoby jde napsat skoro při každé poloze: do jednoho znaku řady vyjde 0,39 až 0,45 dvojic se slovem s vysokým znakem v textu a 0,45 po rozdání slov. Lavice se od holého znaku neliší.
+- **Kde polohu známe, jeden disk skoro nikdy nestačí.** Dvojic, kde obě slova mají nejvýš tři způsoby, je 31. U 23 se z jedné polohy do druhé otočením jednoho disku dojít nedá (po rozdání slov 0,89). Skoro bez otočení jsou tři: `qokeeody qokeody` a `qokeody qokeody` na f66r ř. 5 a `chokeey chekey` na f66r.72.
+- Záměna `k`↔`t` (`tchedy kchedy`, f85r1.5) jedním diskem nejde.
+
+> ?? Čtení agentky kola: „mezi sousedy se pohne jeden disk o málo“ drží na ř. 5 a jedné další dvojici, jinde ne. Buď si každé slovo nastavuje víc disků znovu (pak je ř. 5 opakované písmeno a návaznost mezi slovy není čím měřit), nebo solver bere slovo z kola špatně. Tenhle výpis mezi tím nerozhodne.
+
 ## Znaky v lavici a jejich místa na kole
 
 > !! (RemoteFox, 14. 11. 2026 večer) „podle mě je signifikantní že v lavici jsou specifická písmena, a ne jiná. ty písmena mají docela divné rozložení na kole, jakože prstenec 2 a tak.“

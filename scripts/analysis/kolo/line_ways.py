@@ -128,6 +128,17 @@ Through   through --bench-as bare,e+sign: the bench read through instead of as a
           which keeps the words and loses who stands beside whom. Then every word with a bench with its
           neighbours, `==` where the row holds, `//` where it breaks, `~word` no way writes, and the ways
           left of it. A listing to read the turns back from, not a verdict.
+Steps     steps --bench-as bare --pinned 3: how far the wheel turns between two neighbours. RemoteFox 10 Nov 2026:
+          "kolo nebo neco se mezitim pohlo, ale jen malinko"; 14 Nov 2026: "v textu by melo byt videt zvatlani po
+          jinych slovech ... ale mel by to byt stejny mechanismus". The benches read through as for `through`.
+          For every pair of neighbours both written the smallest turn of one of the --turning discs, the others
+          standing, that takes the wheel from a standing that writes the first to one that writes the second
+          (ways.steps; 0 when one standing writes both, `none` when no single disc does it). Per kind of pair
+          the share of pairs within 0, 1, 2 and 4 signs of the row (360 / 68 degrees), the text beside the
+          pages dealt anew (--draws). The same for the pairs whose two words have at most --pinned ways each,
+          where the standing is known and not chosen, and those pairs of the text one by one with the disc
+          and the turn. A word of many ways is written at most standings, so over all pairs the measure is
+          full; what can tell is the pinned pairs, and they are few.
 Limits    the fewest pieces are not preferred: a word of two pieces is also tried as three. A word the wheel does not
           write breaks the row and unbinds its neighbours. The ways are by ring and kind of piece; a piece that
           stands at several places of a ring is one way with several standings.
@@ -184,6 +195,9 @@ BENCH = "bench"
 BARE = "bare gallows"
 OTHER = "other"
 OFF = "off the wheel"
+ROW_SIGN = 360 / ROW
+WITHIN = (0, 1, 2, 4)
+NO_TURN = 999.0
 
 
 def main() -> None:
@@ -265,6 +279,12 @@ def main() -> None:
             rngs = [streams.rng(SEED, "line_ways", "through", args.pages, how, draw) for draw in range(args.draws)]
             print()
             print(describe_through(wired, Text.of(pages, benches=True), names, how, args.most, turning, rngs, args.show), flush=True)
+    if args.command == "steps":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
+        for how in (one.strip() for one in args.bench_as.split(",")):
+            rngs = [streams.rng(SEED, "line_ways", "steps", args.pages, how, draw) for draw in range(args.draws)]
+            print()
+            print(describe_steps(wired, Text.of(pages, benches=True), names, how, args.most, turning, args.pinned, rngs), flush=True)
     if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
@@ -280,7 +300,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks", "through"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks", "through", "steps"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -306,6 +326,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--mark-discs", default="1,2", help="beaks: the discs whose special signs are all marks at once")
     parser.add_argument("--between", action="store_true", help="a ring also gives the pieces between the marks of its two other discs (out of the middle of an item)")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
+    parser.add_argument("--pinned", type=int, default=3, help="steps: a word is pinned when it has at most so many ways")
     parser.add_argument("--bench-as", default="bare,e+sign", help=f"through: what a bench is read as, comma-separated ({', '.join(BENCH_AS)})")
     return parser.parse_args()
 
@@ -773,6 +794,85 @@ def high_sign_from(wired: ways.Wired, text: Text, names: list[str], lines: list[
                     given[ring] += weight
                     given["row alone"] += weight * (ring == 2 and len(letters) == 1)
     return given
+
+
+def describe_steps(wired: ways.Wired, text: Text, names: list[str], how: str, most: int, turning: tuple[int, ...], pinned: int, rngs: list[random.Random]) -> str:
+    """
+    The smallest turn of one disc between every two neighbours both written, the benches read through as `how`:
+    per kind of pair the shares within some signs of the row, the text beside the pages dealt anew, over all pairs
+    and over the pairs of two pinned words; then the pinned pairs of the text one by one.
+    """
+    plain = read_through(text, how)
+    kinds = [kind_of(text.types[index]) for index in text.type_of]
+    known: dict[tuple[int, int], tuple[float, int] | None] = {}
+    own = steps_of(wired, plain, names, kinds, most, turning, known)
+    deals = [steps_of(wired, dealt(plain, rng), names, kinds, most, turning, known) for rng in rngs]
+
+    def shares(found: list[Step], kind: str, only_pinned: bool) -> list[float] | None:
+        turns = [abs(step.turn) for step in found if step.kind == kind and (not only_pinned or max(step.ways) <= pinned)]
+        if not turns:
+            return None
+        return [len(turns), *(sum(turn <= within * ROW_SIGN + arcs.EPSILON for turn in turns) / len(turns) for within in WITHIN), sum(turn == NO_TURN for turn in turns) / len(turns)]
+
+    out = [f"bench read as {how}; the smallest turn of one disc between two neighbours both written; {len(rngs)} deals"]
+    for only_pinned in (False, True):
+        out.append("")
+        out.append(f"   {'pairs of two words of at most ' + str(pinned) + ' ways each' if only_pinned else 'all pairs'}: pairs | within " + ", ".join(map(str, WITHIN)) + " signs of the row | no single disc; under each the deals, mean (least to most)")
+        for kind in (BENCH, BARE, OTHER):
+            mine = shares(own, kind, only_pinned)
+            theirs = [found for found in (shares(deal, kind, only_pinned) for deal in deals) if found]
+            if not mine:
+                out.append(f"   {kind:13s} none")
+                continue
+
+            out.append(f"   {kind:13s} {mine[0]:4d} | " + "  ".join(f"{share:.3f}" for share in mine[1:-1]) + f" | {mine[-1]:.3f}")
+            if theirs:
+                columns = list(zip(*theirs))
+                out.append(f"   {'':13s} {sum(columns[0]) / len(theirs):4.0f} | " + "  ".join(f"{sum(column) / len(column):.3f} ({min(column):.2f}-{max(column):.2f})" for column in columns[1:]))
+    out += ["", f"   the pairs of the text whose two words have at most {pinned} ways each: the words with their ways, the disc and the turn (clockwise, in signs of the row)"]
+    for step in own:
+        if max(step.ways) <= pinned:
+            turn = "no single disc" if step.turn == NO_TURN else "no turn to speak of (the standings meet)" if not step.turn else f"disc {step.turner} by {step.turn / ROW_SIGN:+.1f} signs ({step.turn:+.1f} deg)"
+            out.append(f"   {step.line:9s} {step.first} ({step.ways[0]})  {step.second} ({step.ways[1]})  {step.kind:13s} {turn}")
+    return "\n".join(out)
+
+
+def steps_of(wired: ways.Wired, text: Text, names: list[str], kinds: list[str], most: int, turning: tuple[int, ...], known: dict[tuple[int, int], tuple[float, int] | None]) -> list[Step]:
+    """Every pair of neighbours of the lines both written, with the smallest turn between them; `known` is filled by type."""
+    out = []
+    for name in names:
+        tokens = text.lines[text.names.index(name)]
+        for first, second in zip(tokens, tokens[1:]):
+            pair = (text.type_of[first], text.type_of[second])
+            if pair not in known:
+                known[pair] = smallest_turn(wired, text.types[pair[0]], text.types[pair[1]], most, turning)
+            if known[pair] is None:
+                continue
+
+            both = {kinds[first], kinds[second]}
+            counts = tuple(sum(len(wired.ways(letters, most)) for letters in text.types[index]) for index in pair)
+            out.append(Step(name, text.words[first], text.words[second], BENCH if BENCH in both else BARE if BARE in both else OTHER, *known[pair], counts))
+    return out
+
+
+def smallest_turn(wired: ways.Wired, first: tuple[knife.Letters, ...], second: tuple[knife.Letters, ...], most: int, turning: tuple[int, ...]) -> tuple[float, int] | None:
+    """
+    The turn nearest to none (degrees clockwise, signed) of one of the `turning` discs that takes the wheel from
+    some standing of a way of the first word to some standing of a way of the second, with that disc; (NO_TURN, -1)
+    when no single disc does it, None when a word has no way.
+    """
+    before = [way for letters in first for way in wired.ways(letters, most)]
+    after = [way for letters in second for way in wired.ways(letters, most)]
+    if not before or not after:
+        return None
+
+    best = (NO_TURN, -1)
+    for turner in turning:
+        for low, high in ways.steps(before, after, turner):
+            near = 0.0 if arcs.holds((low, high), 0.0) else low if low <= 360 - high else high - 360
+            if abs(near) < abs(best[0]):
+                best = (near, turner)
+    return best
 
 
 def through_line(wired: ways.Wired, line: Line, kinds: list[str], show: int) -> list[str]:
@@ -1402,6 +1502,19 @@ class Line:
     benches: list[str]
     spelled: list[tuple[knife.Letters, ...]]
     parted: list[bool]
+
+
+@dataclass(frozen=True)
+class Step:
+    """Two neighbours both written: the line, the words, the kind of pair, the smallest turn between them (degrees, signed; NO_TURN when no single disc), the disc that makes it, the ways of each word."""
+
+    line: str
+    first: str
+    second: str
+    kind: str
+    turn: float
+    turner: int
+    ways: tuple[int, int]
 
 
 @dataclass(frozen=True)

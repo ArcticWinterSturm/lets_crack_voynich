@@ -273,3 +273,13 @@ def test_a_bench_read_through_is_one_member_written_whole_from_the_wheel(wired):
     assert counted[(line_ways.BENCH, "words")] == 2 and counted[(line_ways.BENCH, "broken")] <= counted[(line_ways.BENCH, "pairs")]
     given = line_ways.high_sign_from(wired, plain, ["f66r.52"], [line], kinds, line_ways.BENCH)
     assert given["words"] == 2 and abs(sum(given[ring] for ring in (1, 2, 3, 4)) - 2) < 1e-9
+
+
+def test_the_smallest_turn_between_the_babbling_words_of_line_5_is_under_one_sign(wired):
+    first = (("q", "o", "k", "e", "e", "o", "d", "y"),)
+    second = (("q", "o", "k", "e", "o", "d", "y"),)
+
+    turn, turner = line_ways.smallest_turn(wired, first, second, 3, TURNING)
+    assert abs(turn) < line_ways.ROW_SIGN and turner in TURNING
+    assert line_ways.smallest_turn(wired, first, first, 3, TURNING)[0] == 0
+    assert line_ways.smallest_turn(wired, first, (("x", "x", "x", "x", "x"),), 3, TURNING) is None, "a word no way writes"

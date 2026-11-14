@@ -1,0 +1,52 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: no; 134 lines
+
+bench read as bare; the smallest turn of one disc between two neighbours both written; 20 deals
+
+   all pairs: pairs | within 0, 1, 2, 4 signs of the row | no single disc; under each the deals, mean (least to most)
+   bench           46 | 0.348  0.391  0.543  0.609 | 0.130
+                   41 | 0.344 (0.28-0.44)  0.446 (0.35-0.53)  0.524 (0.39-0.67)  0.588 (0.44-0.74)  0.178 (0.11-0.29)
+   bare gallows   332 | 0.358  0.452  0.518  0.569 | 0.154
+                  349 | 0.339 (0.30-0.39)  0.448 (0.41-0.52)  0.528 (0.48-0.59)  0.601 (0.53-0.64)  0.162 (0.13-0.20)
+   other          220 | 0.655  0.755  0.827  0.859 | 0.041
+                  190 | 0.596 (0.51-0.65)  0.695 (0.61-0.75)  0.755 (0.68-0.81)  0.806 (0.74-0.86)  0.058 (0.02-0.08)
+
+   pairs of two words of at most 3 ways each: pairs | within 0, 1, 2, 4 signs of the row | no single disc; under each the deals, mean (least to most)
+   bench            2 | 0.000  0.000  0.000  0.000 | 1.000
+                    2 | 0.069 (0.00-1.00)  0.083 (0.00-1.00)  0.083 (0.00-1.00)  0.102 (0.00-1.00)  0.866 (0.00-1.00)
+   bare gallows    29 | 0.103  0.103  0.103  0.138 | 0.724
+                   15 | 0.026 (0.00-0.18)  0.029 (0.00-0.18)  0.032 (0.00-0.18)  0.046 (0.00-0.18)  0.893 (0.74-1.00)
+   other         none
+
+   the pairs of the text whose two words have at most 3 ways each: the words with their ways, the disc and the turn (clockwise, in signs of the row)
+   f66r.50   shddy (3)  ypches (2)  bare gallows  no single disc
+   f66r.52   qokees (1)  cheeo (3)  bare gallows  no single disc
+   f66r.54   qokeeody (1)  qokeody (1)  bare gallows  no turn to speak of (the standings meet)
+   f66r.54   qokeody (1)  qokeody (1)  bare gallows  no turn to speak of (the standings meet)
+   f66r.60   qopchy (1)  qoty (3)  bare gallows  disc 2 by -2.6 signs (-14.0 deg)
+   f66r.61   qokchey (2)  qokaiir (3)  bare gallows  disc 2 by +9.0 signs (+47.6 deg)
+   f66r.67   qokaldy (2)  ytarody (2)  bare gallows  no single disc
+   f66r.71   qokeody (1)  chody (3)  bare gallows  no single disc
+   f66r.72   lshedy (3)  chokeey (1)  bare gallows  no single disc
+   f66r.72   chokeey (1)  chekey (2)  bare gallows  no turn to speak of (the standings meet)
+   f66r.73   ysheeod (3)  qoteeod (1)  bare gallows  no single disc
+   f66r.76   qotal (3)  otchdy (1)  bare gallows  no single disc
+   f66r.79   okalchedy (1)  pchedy (1)  bare gallows  no single disc
+   f58r.3    dalaldam (1)  ytam (1)  bare gallows  no single disc
+   f58r.5    ytalar (2)  cham (1)  bare gallows  no single disc
+   f58r.6    chary (2)  oteory (1)  bare gallows  no single disc
+   f58r.14   sharam (3)  okair (2)  bare gallows  no single disc
+   f58r.19   qotey (2)  chaly (3)  bare gallows  no single disc
+   f58r.33   schocthey (1)  dalols (1)  bench         no single disc
+   f58r.40   tshaly (1)  alols (2)  bare gallows  no single disc
+   f49v.32   rcheey (2)  otchodar (3)  bare gallows  no single disc
+   f85r1.1   otchdy (1)  dshedy (2)  bare gallows  no single disc
+   f85r1.2   okshd (3)  okchedy (3)  bare gallows  disc 2 by +22.4 signs (+118.8 deg)
+   f85r1.5   tchedy (1)  kchedy (3)  bare gallows  no single disc
+   f85r1.5   kchedy (3)  qodaiin (3)  bare gallows  no single disc
+   f85r1.5   olshedy (1)  okchy (3)  bare gallows  disc 1 by +4.6 signs (+24.1 deg)
+   f85r1.18  qokedy (1)  qodaiin (3)  bare gallows  disc 2 by +5.0 signs (+26.3 deg)
+   f85r1.18  qodaiin (3)  chcthchy (1)  bench         no single disc
+   f85r1.18  qokshey (1)  schdy (2)  bare gallows  no single disc
+   f85r1.24  qokedy (1)  olchedy (1)  bare gallows  no single disc
+   f85r1.31  keshar (3)  dchdal (1)  bare gallows  no single disc

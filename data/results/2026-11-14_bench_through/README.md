@@ -13,7 +13,7 @@ commit = "viz git log"
 verdikt = "slabé ne pro oba dotazy v tomhle tvaru solveru; bez zasazeného textu, 53 lavic"
 vysledek = "Lavice jako holý znak: napsat jde 32 slov s lavicí z 53; řada se trhá u 9 ze 46 dvojic s lavicí (0,196), rozdané stránky 0,233 (0,132 až 0,342); dvojice s holým vysokým znakem 70 z 332 (0,211), rozdané 0,219; ostatní 10 z 220 (0,045), rozdané 0,094 (0,052 až 0,129). Kus s vysokým znakem jako samotný znak řady: lavice 0,241 (32 slov), holý znak 0,148 (333 slov)."
 fakta = []
-soubory = ["through_four_pages_run.txt"]
+soubory = ["through_four_pages_run.txt", "steps_four_pages_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 14. 11. 2026)"
 ```
@@ -41,6 +41,29 @@ RemoteFox 14. 11. 2026 (chat agentky kola), k tomu, že `okal` je položka prste
 - Čtení lavice jako holého znaku napíše nejvíc slov s lavicí (32 z 53); `e` + znak 27, `e` + znak + `e` 19. Slova s holým vysokým znakem jdou napsat v 333 z 526 (0,63), tedy stejně jako slova s lavicí čtenou jako holý znak (0,60).
 
 Co je vidět na slovech (výpis v `through_four_pages_run.txt`, `==` řada drží, `//` trhá se, `~slovo` žádný způsob): kde je slovo s lavicí přišpendlené na jeden způsob, začíná většinou `ch` nebo `sh` jako kus před značkou na `e` (`chety`, `chedaiin`, `shes`, `sher`), a vysoký znak za ním jde pokaždé odjinud (znak řady, `teodar`, `kedar`, `okey`, `oty`). Tohle už říkal výpis z 10. 11.
+
+## Jak daleko se kolo mezi sousedy otočí (`steps`, doplněno týž večer)
+
+RemoteFox 10. 11. 2026: „kolo nebo neco se mezitim pohlo, ale jen malinko“; 14. 11. 2026: „v textu by melo byt videt zvatlani po jinych slovech, ktery clovek nepozna jako zvatlani … ale mel by to byt stejny mechanismus“.
+
+Pro každou sousední dvojici slov, která obě jdou napsat, nejmenší otočení jednoho disku (ostatní stojí), kterým kolo přejde z polohy, která píše první slovo, do polohy, která píše druhé. Lavice jako holý znak. Jednotka je znak řady (360 / 68 stupně). Výpis `steps_four_pages_run.txt`.
+
+**Přes všechny dvojice míra nic nerozliší.** Slovo s mnoha způsoby jde napsat skoro při každé poloze, takže malé otočení se najde vždycky:
+
+| dvojice | počet | bez otočení | do 1 znaku | do 4 znaků | jeden disk nestačí |
+|---|---|---|---|---|---|
+| s lavicí, text | 46 | 0,348 | 0,391 | 0,609 | 0,130 |
+| s lavicí, rozdané | 41 | 0,344 | 0,446 | 0,588 | 0,178 |
+| s holým vysokým znakem, text | 332 | 0,358 | 0,452 | 0,569 | 0,154 |
+| s holým vysokým znakem, rozdané | 349 | 0,339 | 0,448 | 0,601 | 0,162 |
+| ostatní, text | 220 | 0,655 | 0,755 | 0,859 | 0,041 |
+| ostatní, rozdané | 190 | 0,596 | 0,695 | 0,806 | 0,058 |
+
+Lavice se od holého vysokého znaku neliší ani tady.
+
+**Kde polohu známe, jeden disk skoro nikdy nestačí.** Dvojic, kde obě slova mají nejvýš tři způsoby, je v textu 31. U 23 z nich se z jedné polohy do druhé nedá dojít otočením jednoho disku (0,74; rozdané stránky 0,89, 15 dvojic na rozdání). Skoro bez otočení jsou tři: `qokeeody qokeody` a `qokeody qokeody` na f66r.54 (ř. 5) a `chokeey chekey` na f66r.72. Zbylých pět chce 2,6 až 22 znaků řady. Dvojice `tchedy kchedy` (f85r1.5), tedy záměna `k`↔`t` z [výpisu sousedů](../2026-11-14_neighbour_look/README.md), jedním diskem nejde.
+
+Co to říká: představa „mezi sousedními slovy se pohne jeden disk o málo“ drží na ř. 5 a jedné další dvojici, jinde ne. Dvě čtení, mezi kterými tohle nerozhodne: (a) každé slovo si nastavuje víc disků znovu (sedí s jeho „slovo nese 2–4 písmena“ a s tím, že skoky nastavení jsou otevřený text; ř. 5 by pak bylo opakované písmeno), nebo (b) solver má špatně, jak se slovo z kola bere. Je to 31 dvojic a slova s málo způsoby jsou vybraná (dlouhá, s `q`, `ch`), takže to není počet k opírání, ale výpis míst.
 
 ## Meze
 
