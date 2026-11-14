@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-772 běhů, 45 obalů rodin; výsledek zapsaný u 464, „nezapsáno“ u 308.
+773 běhů, 45 obalů rodin; výsledek zapsaný u 465, „nezapsáno“ u 308.
 
 ## 2026-11-14
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [bench_letter](2026-11-14_bench_letter/README.md) | — | slabé ne: znaky z lavic nejsou u žádného postupu a disku mezi nejlepším procentem přiřazení; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. | I323 | `scripts/analysis/kolo/bench_letter.py` |
+| [dial_plant](2026-11-14_dial_plant/README.md) | — | síta fungují: pravý postup najdou podle pokrytí, stav čtvrtiny i písmeno v lavici vidí; podmínka „čtenář čte jedním způsobem“ při volné kopii znaku splnit nejde ani pravým postupem | I324 | `scripts/analysis/kolo/dial_plant.py` |
 | [dial_quarters](2026-11-14_dial_quarters/README.md) | — | slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů | I322 | `scripts/analysis/kolo/dial_quarters.py` |
 | [paragraph_start](2026-11-14_paragraph_start/README.md) | — | ne, obráceně: první řádek odstavce je vůči kolu nejdrobnější; celá slova kola na něm nepřevažují ani s vloženým znakem | I321 | `scripts/analysis/kolo/paragraph_start.py` |
 
