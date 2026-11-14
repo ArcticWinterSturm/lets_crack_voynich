@@ -2,7 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-769 běhů, 45 obalů rodin; výsledek zapsaný u 461, „nezapsáno“ u 308.
+771 běhů, 45 obalů rodin; výsledek zapsaný u 463, „nezapsáno“ u 308.
+
+## 2026-11-14
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [dial_quarters](2026-11-14_dial_quarters/README.md) | — | slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů | I322 | `scripts/analysis/kolo/dial_quarters.py` |
+| [paragraph_start](2026-11-14_paragraph_start/README.md) | — | ne, obráceně: první řádek odstavce je vůči kolu nejdrobnější; celá slova kola na něm nepřevažují ani s vloženým znakem | I321 | `scripts/analysis/kolo/paragraph_start.py` |
 
 ## 2026-11-13
 

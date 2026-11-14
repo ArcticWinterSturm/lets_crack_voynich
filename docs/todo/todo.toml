@@ -278,9 +278,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
 co = "(26. 10.: „tohle prostě potřebujeme ověřit … má jít do todo a na testování“; „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“). Hotovo: T1 (pravopis padá, `ch` proti `ee` po stránkách je kresba pod kanonem), T1b nerozlišitelné (I216), T2 slabé, skok kolem lavice není (I217), T3 a T4 ✔ (I215: lavice = tvar běhu `e` za vysokým znakem; `sh` je táž lavice), lavice proti rozepsanému `e` slabě po stránkách (I218), předponu volí místo lavicového tahu (I218), lavice jako značka přechodu mezi kruhy ne (I241: na přepnutí prstence nestojí častěji než nula, ani varianta 2/4; kanon `e X e` slabé). Otevřené: proč lavice na začátku slova."
-pohled = "13. 11."
-stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá; lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311)."
-fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311"]
+pohled = "14. 11."
+stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá; lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322)."
+fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322"]
 
 [[ukol]]
 id = "T005"
