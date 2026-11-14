@@ -1,0 +1,24 @@
+the dials on the middle of a sign; the marks as drawn on the wheel
+two parts a disc, joined as `fallback`; the letters with an output of their own in the best pair of quarters
+
+ring 3: 2048000 ordered pairs of parts and dials; a part by itself for comparison (6400 parts and dials)
+  pairs:  at least 1.00: 310, at least 0.95: 310, at least 0.90: 4645, at least 0.80: 135169, at least 0.70: 849595, at least 0.50: 1772806
+  alone:  at least 1.00: 0, at least 0.95: 0, at least 0.90: 0, at least 0.80: 0, at least 0.70: 5, at least 0.50: 1983
+  1.000  dials v r3:30 and x r4:33: after @172; r2:67 on ring 3, the sign under it where more of it lies; then after x r3:18 on ring 1, with the sign under it
+  1.000  dials v r3:30 and x r4:33: after @171; r2:64 on ring 3, without the sign under it; then whole @170; r2:12 on ring 3
+  1.000  dials v r3:30 and x r4:33: after @169;v r2:60 on ring 3, the sign under it where more of it lies; then on @169;v r2:43 on ring 3
+  1.000  dials v r3:30 and x r4:33: after @169;v r2:60 on ring 3, without the sign under it; then whole v r2:4 on ring 3
+  1.000  dials v r3:30 and x r4:33: before @169;v r2:60 on ring 3, without the sign under it; then whole @170; r2:12 on ring 3
+  1.000  dials v r3:30 and x r4:33: after @172; r2:50 on ring 3, the sign under it where more of it lies; then whole @171; r2:13 on ring 3
+
+ring 4: 2151680 ordered pairs of parts and dials; a part by itself for comparison (6560 parts and dials)
+  pairs:  at least 1.00: 264, at least 0.95: 264, at least 0.90: 3636, at least 0.80: 71168, at least 0.70: 507195, at least 0.50: 1793978
+  alone:  at least 1.00: 0, at least 0.95: 0, at least 0.90: 0, at least 0.80: 0, at least 0.70: 72, at least 0.50: 1953
+  1.000  dials v r3:30 and x r4:33: after @172; r2:67 on ring 4, the sign under it where more of it lies; then before v r1:0 on ring 4, the sign under it where more of it lies
+  1.000  dials v r3:30 and x r4:33: after @172; r2:67 on ring 4, with the sign under it; then before v r1:0 on ring 4, without the sign under it
+  1.000  dials v r3:30 and x r4:33: after v r1:0 on ring 4, the sign under it where more of it lies; then before @172; r2:67 on ring 4, with the sign under it
+  1.000  dials v r3:30 and x r4:33: after v r1:0 on ring 4, with the sign under it; then before @172; r2:67 on ring 4, without the sign under it
+  1.000  dials v r3:30 and x r4:33: before v r1:0 on ring 4, the sign under it where more of it lies; then after @172; r2:67 on ring 4, the sign under it where more of it lies
+  1.000  dials v r3:30 and x r4:33: before x r4:14 on ring 1, without the sign under it; then whole @172; r2:50 on ring 4
+
+574 pairs with every letter an output of its own kept in results/2026-11-14_dial_alphabets/dial_alphabets_pairs_whole.json: ring, pair of dials, first part, second part, the pairs of quarters (4 x quarter of ring 3's dial + quarter of ring 4's)

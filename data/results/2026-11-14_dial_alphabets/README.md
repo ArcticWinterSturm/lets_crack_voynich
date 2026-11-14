@@ -13,7 +13,7 @@ commit = "viz git log"
 verdikt = "ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi)"
 vysledek = "Z 2 099 200 postupů má podíl písmen s vlastním kusem (menší z obou disků, nejlepší dvojice čtvrtin) aspoň 0,8 žádný, aspoň 0,7 jich má 18 (nejvíc 0,706 = 12 ze 17), aspoň 0,5 jich má 180 877. Po discích: prstenec 3 nejvýš 0,706 (5 částí a značek z 6 400 má ≥ 0,7), prstenec 4 nejvýš 0,706 (72 z 6 560). Značky na vylosovaných úhlech: ≥ 0,8 žádný, ≥ 0,7 má 84, 87 a 21, ≥ 0,5 má 185 044, 179 170 a 179 745; nejvíc 0,765, 0,706 a 0,765."
 fakta = ["I325"]
-soubory = ["dial_alphabets_run.txt", "dial_alphabets_marks1_run.txt", "dial_alphabets_marks2_run.txt", "dial_alphabets_marks3_run.txt"]
+soubory = ["dial_alphabets_run.txt", "dial_alphabets_marks1_run.txt", "dial_alphabets_marks2_run.txt", "dial_alphabets_marks3_run.txt", "dial_alphabets_pairs_run.txt", "dial_alphabets_pairs_marks1_run.txt", "dial_alphabets_pairs_marks2_run.txt", "dial_alphabets_pairs_marks3_run.txt", "dial_alphabets_pairs_whole.json", "dial_alphabets_pairs_whole_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (zápis, 14. 11. 2026)"
 ```
@@ -35,6 +35,17 @@ Po discích, kolo jak je: prstenec 3 (6 400 částí a dvojic značek) ≥ 0,7 m
 
 **Na písmenech** (výpočet v chatu agentky kola, příkaz nemá): která písmena vlastní kus nemají, se liší část od části (`o d x k 171`; `o l r k 169v e`; `d r k m 170`; `r v m f 170`) a jsou mezi nimi běžná písmena textu. Nejsou to zvláštní znaky řady, takže z toho neplyne, že by abeceda byla menší než 17.
 
-**Meze.** Jeden nůž na disk (tvar 4,2 milionu postupů z 13. 11.; pořadí disků ve slově tu nehraje roli, proto 2,1 milionu). Postupy s víc částmi na disk (růst) počítané nejsou: víc částí dá písmenu víc kusů, ale i víc shod. Značka na středu znaku; podoba se značkou kdekoli na znaku (`--on sign`) puštěná není. Podmínka je nutná pro čitelnou šifru téhle rodiny, o jiných rodinách neříká nic.
+**Dva nože na disk, druhý jako náhrada** (`pairs`, doplněno 14. 11. 2026 večer; `dial_alphabets_pairs_run.txt`, tři losy nuly `dial_alphabets_pairs_marksN_run.txt`). RemoteFox 8. 11. 2026 10:42:51: „pokud je tady v tomhle kruhu u zobacku neco, tak beres jednotlivy znaky. pokud ne, tak opisujes pravou cast. pokud jo, tak vynechas znak“; 14. 11. 2026: „pokud chces tak to muzes testovat“. V nejprostší podobě: písmeno dá kus první části, a když ta při dané poloze nic neuřízne, kus druhé. Pro každou uspořádanou dvojici částí disku a dvojici značek (2 048 000 pro prstenec 3, 2 151 680 pro prstenec 4) podíl písmen s vlastním výstupem v nejlepší dvojici čtvrtin:
+
+| | prstenec 3: 17 ze 17 | ≥ 0,90 | prstenec 4: 17 ze 17 | ≥ 0,90 |
+|---|---|---|---|---|
+| kolo, jak je | 310 | 4 645 | 264 | 3 636 |
+| značky na vylosovaných úhlech, los 1 | 455 | 4 680 | 676 | 4 622 |
+| los 2 | 330 | 5 005 | 684 | 4 483 |
+| los 3 | 315 | 4 830 | 880 | 5 260 |
+
+Úplné abecedy tedy s druhým nožem existují (s jedním žádná), ale kolo jich nemá víc než značky na vylosovaných úhlech; na disku prstence 4 jich má míň než každý los. A všech 574 úplných dvojic je bez nože mezi oběma otočnými disky (`dial_alphabets.py whole`, `dial_alphabets_pairs_whole_run.txt`): kus u nich závisí na poloze jediného disku, je to pevná tabulka písmeno → kus pro každý disk, tedy tvar, který vylučuje I299 a jeho pravidlo z 26. 10. proti statickému kódovníku. Části s nožem mezi disky, jediné, u kterých kus závisí na obou discích (72 z 320 a 72 z 328 částí), úplnou abecedu nedají ani s náhradou. Z úplných dvojic jde složit 4 092 postupů (dvojice pro každý disk pod týmiž značkami, úplné v téže dvojici čtvrtin, `dial_alphabets_pairs_whole.json`); na textu zkoušené nejsou. Spojení `--join both` (oba kusy za sebou) puštěné není.
+
+**Meze.** Jeden nůž na disk (tvar 4,2 milionu postupů z 13. 11.; pořadí disků ve slově tu nehraje roli, proto 2,1 milionu). Z postupů s víc částmi na disk je počítaná jen náhrada (oddíl výš); volná volba mezi částmi (růst z 13. 11.) ne. Značka na středu znaku; podoba se značkou kdekoli na znaku (`--on sign`) puštěná není. Podmínka je nutná pro čitelnou šifru téhle rodiny, o jiných rodinách neříká nic.
 
 **Příkazy** (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_alphabets.py run > results/2026-11-14_dial_alphabets/dial_alphabets_run.txt`; s `--marks-draw N` pro N = 1, 2, 3 do `dial_alphabets_marksN_run.txt`.

@@ -1,0 +1,6 @@
+574 pairs of parts with every letter an output of its own
+  ring 3: 310 with no part cut between the two turning discs, 0 with one
+    of the 320 parts of ring 3, 72 are cut between the two turning discs
+  ring 4: 264 with no part cut between the two turning discs, 0 with one
+    of the 328 parts of ring 4, 72 are cut between the two turning discs
+  dials and pairs of quarters where each disc has one: 210; procedures (a pair for each disc): 4092
