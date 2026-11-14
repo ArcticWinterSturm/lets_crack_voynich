@@ -1,0 +1,266 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+1137 words, 20 paragraphs; output rings (1, 3, 4); 51 whole items of 3+ glyphs
+
+by the line of the paragraph (0 = its first line)
+    place  words  spelt  per glyph  one piece  whole item   item  item + 1  item + 2  one place
+        0    188   0.95      0.508       0.13        0.06   0.04      0.07      0.10       0.38
+        1    198   0.95      0.460       0.27        0.14   0.10      0.09      0.07       0.42
+        2    161   0.94      0.472       0.18        0.09   0.06      0.12      0.10       0.41
+      3-5    296   0.98      0.465       0.24        0.14   0.08      0.06      0.13       0.43
+       6-    294   0.94      0.466       0.20        0.13   0.09      0.05      0.10       0.41
+
+by the place of the word from the start of its paragraph
+    place  words  spelt  per glyph  one piece  whole item   item  item + 1  item + 2  one place
+      1-3     60   0.95      0.507       0.07        0.04   0.00      0.07      0.08       0.35
+      4-6     60   0.93      0.505       0.05        0.02   0.02      0.08      0.15       0.53
+      7-9     60   0.97      0.531       0.21        0.10   0.07      0.07      0.08       0.32
+    10-18    180   0.94      0.455       0.29        0.15   0.12      0.10      0.07       0.35
+    19-36    292   0.95      0.477       0.19        0.09   0.06      0.09      0.09       0.42
+      37-    485   0.96      0.461       0.23        0.15   0.09      0.05      0.12       0.43
+
+without the words with f or p, by the line of the paragraph
+    place  words  spelt  per glyph  one piece  whole item   item  item + 1  item + 2  one place
+        0    125   0.99      0.505       0.19        0.09   0.05      0.06      0.10       0.33
+        1    196   0.96      0.458       0.27        0.14   0.10      0.09      0.07       0.42
+        2    157   0.94      0.472       0.18        0.09   0.06      0.11      0.10       0.41
+      3-5    291   0.98      0.464       0.25        0.14   0.09      0.06      0.13       0.42
+       6-    283   0.95      0.464       0.20        0.14   0.09      0.05      0.11       0.41
+
+the first lines less the other lines, against 2000 draws of as many lines of every page
+                 measure     text    drawn      ±      z  draws as far
+               per_glyph   +0.042   -0.003  0.012  +3.74        0 of 2000
+               one_piece   -0.089   +0.001  0.037  -2.45       31 of 2000
+                   whole   -0.067   -0.009  0.026  -2.27       45 of 2000
+                    held   -0.048   +0.011  0.036  -1.63      210 of 2000
+                  single   -0.034   +0.003  0.042  -0.89      785 of 2000
+  paragraphs whose first line takes more pieces per glyph than their other lines: 17 of 20
+
+the first lines word by word: the pieces, and the item held with the signs more
+
+  f66r.50
+    pdaiin         p+daiin                  daiin + p
+    oteedy         otee+dy                  otey + e d
+    opchedy        op+ched+y                ofchey + d
+    chap           ch+a+p                   
+    chefchy        ch+efch+y                
+    shddy          shd+dy                   
+    ypches         y+pch+es                 
+    cholpchd       cho+l+pch+d              
+    okedals        oke+dal+s                
+
+  f66r.57
+    tocpheey       -- not spelt             
+    dol            d+ol                     
+    kaody          ka+ody                   
+    qokeody        qok+eody                 
+    qokshy         qok+sh+y                 
+    qopaiin        q+opaiin                 opaiin + q
+    dair           dai+r                    
+    yko            y+k+o                    
+    das            das                      
+    okyd           ok+yd                    
+
+  f66r.63
+    pchof          pch+of                   
+    sholfosdaiin   sh+ol+f+os+daiin         
+    qotar          qo+t+ar                  
+    otalor         otal+or                  otal + o r
+    fchedys        fche+dy+s                
+    chedy          ched+y                   
+    dar            dar                      
+    odair          oda+ir                   
+    ofaram         of+aram                  
+
+  f66r.67
+    psheody        p+sh+eody                
+    cfhol          -- not spelt             
+    shofol         sh+ofol                  ofol + sh
+    okeody         ok+eody                  okey + o d
+    qokaldy        q+okal+dy                
+    ytarody        yt+arody                 
+    shedy          she+dy                   
+    shedy          she+dy                   
+    dair           dai+r                    
+
+  f66r.70
+    todeeey        tod+e+eey                
+    keody          k+eody                   
+    chdy           ch+dy                    
+    keody          k+eody                   
+    shedy          she+dy                   
+    shekeefy       she+kee+f+y              
+    chdy           ch+dy                    
+    sheol          sh+eol                   
+    shol           sh+ol                    
+    kedy           ked+y                    
+    daly           dal+y                    dal + y
+
+  f58r.1
+    kor            k+or                     
+    cholfy         cho+l+f+y                
+    shofchy        sh+ofch+y                
+    otoralchy      oto+r+al+chy             
+    chofchol       ch+ofch+ol               ofol + ch ch
+    sholy          sh+ol+y                  
+    otaly          otal+y                   otal + y
+    dal            dal                      dal + nothing
+    m              m                        
+
+  f58r.16
+    typchey        ty+p+chey                
+    ar             ar                       
+    air            a+ir                     
+    ytashy         yt+a+sh+y                yty + a sh
+    qotyshey       q+oty+sh+ey              
+    pchdy          pch+dy                   
+    dshaly         dsh+aly                  dal + sh y
+    pydaly         p+yd+aly                 
+    choky          cho+ky                   
+    opy            op+y                     
+
+  f58r.26
+    kshar          k+sh+ar                  
+    shoky          sh+o+ky                  
+    opcheear       op+chee+ar               
+    ofadain        of+a+da+in               
+    opsheolaiin    op+sh+eol+aiin           
+    opydaiin       op+y+daiin               opaiin + y d
+    podaiir        p+o+daiir                daiir + p o
+
+  f49v.2
+    kshor          k+sh+or                  
+    shol           sh+ol                    
+    cphokchol      -- not spelt             
+    chcfhey        -- not spelt             
+
+  f49v.28
+    fchochor       f+cho+chor               
+    shol           sh+ol                    
+    tchol          tcho+l                   
+    opcheodal      o+pch+eodal              
+    dchsy          d+ch+s+y                 
+    chotchy        cho+t+chy                oty + ch ch
+
+  f49v.36
+    qotcho         qo+tcho                  
+    cheol          ch+eol                   
+    chols          cho+ls                   
+    chochcthey     -- not spelt             
+    dcheol         d+ch+eol                 
+    chotchody      cho+tch+ody              
+
+  f85r1.1
+    pdsheody       p+dsh+eody               
+    shdol          shd+ol                   
+    shey           sh+ey                    
+    otchdy         o+tch+dy                 oty + ch d
+    dshedy         d+she+dy                 dshdy + e
+    soeeedy        soe+ee+dy                
+    dchefoey       d+ch+efo+ey              
+    sair           sai+r                    sar + i
+    shedy          she+dy                   
+    sodair         so+dai+r                 
+    shey           sh+ey                    
+
+  f85r1.7
+    pchedy         p+ched+y                 
+    oraiin         or+aiin                  aiin + o r
+    shefchdy       sh+efch+dy               
+    qopar          q+op+ar                  
+    sheedy         sh+ee+dy                 
+    qokedy         qo+ked+y                 okey + q d
+    qotchedy       qo+t+ched+y              
+    kchdar         k+ch+dar                 
+    ypchdyldo      y+pch+dy+l+d+o           
+
+  f85r1.11
+    pdar           p+dar                    
+    ol             ol                       
+    shdair         sh+dai+r                 
+    qopcheedy      q+op+chee+dy             
+    dal            dal                      dal + nothing
+    chdal          ch+dal                   dal + ch
+    chor           chor                     
+    shefshoro      sh+ef+sh+or+o            
+    raiin          r+aiin                   aiin + r
+    dolor          dal+or                   dal + o r
+    aiin           aiin                     aiin + nothing
+    opakam         opa+k+am                 
+
+  f85r1.17
+    polky          p+ol+ky                  
+    shey           sh+ey                    
+    olkedaiin      o+lke+daiin              
+    shor           sh+or                    
+    cphedy         -- not spelt             
+    dair           dai+r                    
+    shcphey        -- not spelt             
+    opchey         op+chey                  ofchey + nothing
+    shtor          sh+t+or                  
+    aiinsham       aiin+sh+am               
+
+  f85r1.20
+    pcheo          pch+eo                   
+    y              y                        
+    kshedy         k+she+dy                 
+    qocphdy        -- not spelt             
+    qofol          q+ofol                   ofol + q
+    shdaldy        sh+dal+dy                
+    dairar         dai+r+ar                 
+    cheeteey       chee+t+eey               
+    otchedy        ot+ched+y                otey + ch d
+    qokchdy        qok+ch+dy                
+    dy             dy                       
+
+  f85r1.23
+    pchdaiin       pch+daiin                daiin + p ch
+    shodaiin       sh+o+daiin               daiin + sh o
+    shofshedy      sh+of+she+dy             
+    yteody         yt+eody                  
+    ypar           y+p+ar                   
+    ches           ch+sh                    
+    aiin           aiin                     aiin + nothing
+    chol           cho+l                    
+    dy             dy                       
+    qopar          q+op+ar                  
+    shetam         sh+et+am                 
+
+  f85r1.26
+    pchdair        pch+dai+r                
+    or             or                       
+    shshdar        sh+sh+dar                
+    qopchedy       q+op+ched+y              ofchey + q d
+    opchdy         o+pch+dy                 
+    qofchdy        q+ofch+dy                
+    dar            dar                      
+    s              s                        
+    ain            a+in                     
+    chcphdy        -- not spelt             
+    dar            dar                      
+    or             or                       
+    daiin          daiin                    daiin + nothing
+
+  f85r1.28
+    kchedar        k+ched+ar                kedar + ch
+    yteol          yt+eol                   
+    okchdy         ok+ch+dy                 
+    qekedy         q+e+ked+y                
+    otor           oto+r                    
+    odor           odar                     
+    ar             ar                       
+    chedy          ched+y                   
+    otechdy        ote+ch+dy                otey + ch d
+    dal            dal                      dal + nothing
+    cphedy         -- not spelt             
+
+  f85r1.31
+    podaiin        p+o+daiin                daiin + p o
+    shdar          sh+dar                   
+    ypchdar        y+pch+dar                
+    dar            dar                      
+    ypchdy         y+pch+dy                 
+    qopol          q+op+ol                  ofol + q
+    dar            dar                      
+    keshar         ke+sh+ar                 
+    dchdal         d+ch+dal                 ddal + ch
+    cholairy       cho+l+a+ir+y             

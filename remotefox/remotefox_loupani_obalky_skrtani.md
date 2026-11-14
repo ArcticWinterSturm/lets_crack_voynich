@@ -257,6 +257,21 @@ Zkoušeno na 256 slovech, která kolo při jedné poloze nenapíše.
 
 - Podrobně: [na čem leží značky](../data/results/2026-11-11_marks/README.md).
 
+## Dopsáno 14. 11.: první řádek odstavce a lavice
+
+> !! (RemoteFox, 14. 11. ~01:45) „mozna zobacky ze zacatku ukazuji na cely slova? a teprve po par krocich vznikne nejaka fragmentace?“
+
+> !! (RemoteFox, 14. 11. ~04:00) „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“
+
+- **Celá slova na začátku odstavce a drobení potom: obráceně.** První řádek odstavce je z kola složený nejdrobněji: 0,508 kusu na znak proti 0,460 až 0,472 na dalších řádcích, slov z jednoho kusu 13 % proti 18 až 27 %. Drží v 17 odstavcích z 20 a proti 2 000 losům „stejný počet řádků stránky jako první řádky“ (z +3,7). Je to schod na konci prvního řádku, ne drobení krok za krokem.
+- **První řádky nejsou opis úseku prstence.** Sedí jen první tři slova f66r.50 (`daiin` + `p`, `otey` + `e d`, `ofchey` + `d`) a f86v5.7. „Položka kola a nejvýš dva znaky navíc“ je na prvním řádku 21 % slov, na dalších 24 až 27 %.
+- **Lavice** (53 na čtyřech stránkách): `k` proti `t` v lavici nemění, co ve slově následuje; `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38. Vysoký znak v lavici je tentýž znak jako mimo ni, lavice je příznak navíc.
+- **Lavice jako místo, kde se mění čtvrtina nebo disk: v rodině dvou otočných disků ne** (1 159 postupů z 13. 11., slova s lavicí se počítají, proti stejnému počtu změn na vylosovaných slovech). O čtvrtinu dál na lavici: medián z −0,38. Čtvrtiny nastavené znovu: −1,34, lavice jsou mezi nejhoršími dvěma procenty rozmístění. Disk přehozený na lavici: +1,41, vysvětlí to rozmístění lavic. Žádná změna stavu napíše víc slov než kterákoli vynucená. Bez zasazeného textu, slabé.
+
+> ?? Čtu to tak (agentka kola): zbývají dvě praskliny. První řádek odstavce je jiný režim: vysoký znak tam bere místo 9 řady (`p`/`f`, osa čtvrtiny) místo 7 a 11 (`k`, `t`), i uvnitř lavice, a slova jsou vůči kolu nejdrobnější. A úseky mezi lavicemi drží jednu čtvrtinu hůř než úseky mezi vylosovanými místy; shluknutí lavic z toho vysvětlí asi třetinu.
+
+- Podrobně: [první řádek odstavce a výpis lavic](../data/results/2026-11-14_paragraph_start/README.md), [lavice v rodině dvou disků](../data/results/2026-11-14_dial_quarters/README.md); běhy z 13. 11.: [dva disky nastavené písmeny](../data/results/2026-11-13_dial_sieve/README.md), [šev z jednoho nastavení](../data/results/2026-11-13_dial_seam/README.md).
+
 ## Kde to je
 
 - Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).

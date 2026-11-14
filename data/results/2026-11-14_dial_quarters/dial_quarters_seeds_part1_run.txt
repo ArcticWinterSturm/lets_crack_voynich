@@ -1,0 +1,1828 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f66r 287 words, 18 benches, 32 lines, 5 paragraphs; f58r 373 words, 11 benches, 41 lines, 3 paragraphs; f49v 132 words, 10 benches, 26 lines, 3 paragraphs; f85r1 343 words, 14 benches, 35 lines, 9 paragraphs
+a bench read as: gallows; 200 draws of as many changes per page at drawn words
+words written: ceiling (quarters free at every word); per reading of a change: still (no change), a change at every paragraph, at every line, at the benches; drawn: mean ± deviation (most)
+the state: quarters
+0.3.3.14           ceiling  466 of 1135
+    next  still  213 paragraphs  211 lines  195 benches  202 drawn  202.0 ±  3.7 ( 211) z +0.01 placebo -0.26
+    set   still  213 paragraphs  242 lines  330 benches  268 drawn  270.1 ±  4.0 ( 283) z -0.54 placebo -0.29
+0.3.3.29           ceiling  464 of 1135
+    next  still  205 paragraphs  196 lines  195 benches  199 drawn  197.8 ±  3.9 ( 210) z +0.32 placebo +0.06
+    set   still  205 paragraphs  234 lines  319 benches  260 drawn  261.8 ±  4.4 ( 274) z -0.41 placebo +0.27
+0.3.3.31           ceiling  464 of 1135
+    next  still  204 paragraphs  195 lines  194 benches  195 drawn  196.6 ±  3.9 ( 208) z -0.42 placebo -0.16
+    set   still  204 paragraphs  233 lines  317 benches  258 drawn  259.7 ±  4.5 ( 271) z -0.38 placebo +0.29
+0.3.3.62           ceiling  461 of 1135
+    next  still  208 paragraphs  206 lines  199 benches  200 drawn  202.2 ±  3.6 ( 213) z -0.62 placebo -0.62
+    set   still  208 paragraphs  234 lines  321 benches  263 drawn  263.6 ±  4.2 ( 274) z -0.14 placebo +0.09
+0.3.3.77           ceiling  465 of 1135
+    next  still  222 paragraphs  204 lines  205 benches  204 drawn  205.0 ±  3.5 ( 215) z -0.28 placebo -1.15
+    set   still  222 paragraphs  241 lines  324 benches  263 drawn  267.9 ±  4.4 ( 279) z -1.12 placebo +0.49
+0.3.3.79           ceiling  465 of 1135
+    next  still  222 paragraphs  204 lines  203 benches  204 drawn  204.6 ±  3.5 ( 215) z -0.17 placebo -1.04
+    set   still  222 paragraphs  241 lines  324 benches  263 drawn  267.8 ±  4.4 ( 279) z -1.10 placebo +0.50
+0.4.101.52         ceiling  473 of 1135
+    next  still  226 paragraphs  203 lines  195 benches  195 drawn  197.2 ±  4.8 ( 214) z -0.45 placebo -1.92
+    set   still  226 paragraphs  239 lines  323 benches  258 drawn  263.6 ±  3.6 ( 274) z -1.53 placebo +0.96
+0.4.102.50         ceiling  473 of 1135
+    next  still  241 paragraphs  210 lines  200 benches  203 drawn  205.0 ±  5.8 ( 223) z -0.35 placebo -1.76
+    set   still  241 paragraphs  253 lines  325 benches  270 drawn  273.5 ±  3.7 ( 282) z -0.95 placebo +0.69
+0.4.102.66         ceiling  457 of 1135
+    next  still  186 paragraphs  180 lines  175 benches  179 drawn  177.1 ±  4.1 ( 189) z +0.47 placebo +0.71
+    set   still  186 paragraphs  211 lines  296 benches  227 drawn  235.2 ±  3.8 ( 245) z -2.17 placebo +1.02
+0.4.109.52         ceiling  475 of 1135
+    next  still  241 paragraphs  215 lines  217 benches  205 drawn  209.6 ±  5.6 ( 226) z -0.82 placebo -0.82
+    set   still  241 paragraphs  256 lines  338 benches  272 drawn  279.1 ±  3.8 ( 289) z -1.85 placebo +0.51
+0.4.110.52         ceiling  471 of 1135
+    next  still  243 paragraphs  217 lines  217 benches  207 drawn  213.1 ±  5.4 ( 231) z -1.13 placebo -0.39
+    set   still  243 paragraphs  262 lines  338 benches  274 drawn  284.9 ±  4.1 ( 295) z -2.67 placebo +1.24
+0.4.111.50         ceiling  474 of 1135
+    next  still  255 paragraphs  224 lines  211 benches  212 drawn  218.0 ±  5.4 ( 236) z -1.13 placebo +0.74
+    set   still  255 paragraphs  272 lines  342 benches  285 drawn  291.4 ±  3.6 ( 303) z -1.76 placebo +0.73
+0.4.111.66         ceiling  455 of 1135
+    next  still  203 paragraphs  196 lines  197 benches  188 drawn  191.9 ±  4.6 ( 208) z -0.84 placebo +0.67
+    set   still  203 paragraphs  228 lines  309 benches  240 drawn  251.9 ±  4.2 ( 264) z -2.85 placebo +1.71
+0.4.118.52         ceiling  466 of 1135
+    next  still  204 paragraphs  193 lines  194 benches  194 drawn  189.2 ±  4.9 ( 206) z +0.98 placebo +0.17
+    set   still  204 paragraphs  224 lines  317 benches  249 drawn  252.7 ±  4.3 ( 267) z -0.87 placebo -0.16
+0.4.119.50         ceiling  475 of 1135
+    next  still  226 paragraphs  205 lines  207 benches  199 drawn  203.6 ±  4.7 ( 221) z -0.97 placebo +0.51
+    set   still  226 paragraphs  242 lines  332 benches  271 drawn  272.6 ±  4.4 ( 284) z -0.35 placebo +0.10
+0.4.119.66         ceiling  460 of 1135
+    next  still  183 paragraphs  184 lines  191 benches  183 drawn  180.8 ±  4.3 ( 194) z +0.51 placebo +0.04
+    set   still  183 paragraphs  212 lines  303 benches  229 drawn  239.7 ±  4.2 ( 251) z -2.56 placebo +0.30
+0.4.133.52         ceiling  475 of 1135
+    next  still  200 paragraphs  189 lines  182 benches  188 drawn  184.6 ±  4.9 ( 201) z +0.70 placebo +0.91
+    set   still  200 paragraphs  230 lines  315 benches  247 drawn  256.4 ±  4.4 ( 271) z -2.12 placebo +1.04
+0.4.134.52         ceiling  473 of 1135
+    next  still  201 paragraphs  186 lines  180 benches  183 drawn  182.6 ±  4.8 ( 200) z +0.09 placebo +0.72
+    set   still  201 paragraphs  228 lines  314 benches  246 drawn  256.1 ±  4.3 ( 271) z -2.37 placebo +1.16
+0.4.135.52         ceiling  467 of 1135
+    next  still  198 paragraphs  186 lines  177 benches  181 drawn  182.0 ±  4.8 ( 200) z -0.20 placebo +0.42
+    set   still  198 paragraphs  227 lines  312 benches  241 drawn  252.7 ±  4.2 ( 266) z -2.76 placebo +1.52
+0.4.141.52         ceiling  473 of 1135
+    next  still  222 paragraphs  205 lines  196 benches  197 drawn  199.1 ±  4.8 ( 215) z -0.44 placebo -2.13
+    set   still  222 paragraphs  242 lines  324 benches  259 drawn  265.6 ±  4.0 ( 276) z -1.67 placebo +0.86
+0.4.142.52         ceiling  468 of 1135
+    next  still  211 paragraphs  204 lines  199 benches  194 drawn  194.6 ±  4.4 ( 210) z -0.14 placebo -2.44
+    set   still  211 paragraphs  238 lines  323 benches  255 drawn  261.7 ±  3.9 ( 272) z -1.74 placebo +1.12
+0.4.149.50         ceiling  476 of 1135
+    next  still  234 paragraphs  209 lines  194 benches  197 drawn  200.4 ±  5.9 ( 225) z -0.58 placebo -0.75
+    set   still  234 paragraphs  253 lines  329 benches  271 drawn  273.9 ±  3.8 ( 285) z -0.77 placebo +0.30
+0.4.149.66         ceiling  460 of 1135
+    next  still  190 paragraphs  179 lines  173 benches  179 drawn  176.1 ±  4.3 ( 190) z +0.68 placebo +0.44
+    set   still  190 paragraphs  212 lines  296 benches  230 drawn  237.1 ±  4.0 ( 247) z -1.80 placebo +1.49
+0.4.150.52         ceiling  473 of 1135
+    next  still  218 paragraphs  205 lines  205 benches  200 drawn  198.3 ±  5.0 ( 218) z +0.33 placebo -1.26
+    set   still  218 paragraphs  242 lines  328 benches  260 drawn  264.9 ±  3.7 ( 275) z -1.34 placebo +1.10
+0.4.158.50         ceiling  475 of 1135
+    next  still  258 paragraphs  224 lines  215 benches  211 drawn  218.9 ±  5.8 ( 242) z -1.37 placebo +0.54
+    set   still  258 paragraphs  276 lines  341 benches  287 drawn  293.9 ±  4.1 ( 303) z -1.71 placebo +0.51
+0.4.159.50         ceiling  475 of 1135
+    next  still  255 paragraphs  224 lines  214 benches  209 drawn  217.1 ±  5.5 ( 237) z -1.47 placebo +0.91
+    set   still  255 paragraphs  273 lines  339 benches  284 drawn  290.6 ±  3.8 ( 301) z -1.73 placebo +0.61
+0.4.159.66         ceiling  460 of 1135
+    next  still  203 paragraphs  197 lines  201 benches  189 drawn  193.4 ±  4.7 ( 210) z -0.93 placebo +0.56
+    set   still  203 paragraphs  229 lines  311 benches  241 drawn  253.7 ±  4.4 ( 266) z -2.87 placebo +1.44
+0.4.165.52         ceiling  467 of 1135
+    next  still  230 paragraphs  204 lines  201 benches  198 drawn  198.9 ±  5.3 ( 215) z -0.16 placebo -0.35
+    set   still  230 paragraphs  245 lines  321 benches  265 drawn  267.5 ±  4.2 ( 280) z -0.59 placebo +0.36
+0.4.166.50         ceiling  472 of 1135
+    next  still  244 paragraphs  214 lines  201 benches  201 drawn  206.0 ±  6.1 ( 227) z -0.82 placebo +0.33
+    set   still  244 paragraphs  261 lines  334 benches  283 drawn  282.6 ±  4.0 ( 293) z +0.10 placebo +0.10
+0.4.173.52         ceiling  469 of 1135
+    next  still  220 paragraphs  198 lines  200 benches  195 drawn  197.1 ±  4.8 ( 212) z -0.45 placebo -0.87
+    set   still  220 paragraphs  237 lines  319 benches  255 drawn  263.1 ±  4.1 ( 274) z -2.00 placebo +0.22
+0.4.174.66         ceiling  455 of 1135
+    next  still  172 paragraphs  171 lines  174 benches  167 drawn  168.3 ±  4.4 ( 182) z -0.29 placebo +0.38
+    set   still  172 paragraphs  203 lines  286 benches  218 drawn  227.1 ±  4.2 ( 239) z -2.18 placebo +0.47
+0.4.175.66         ceiling  457 of 1135
+    next  still  181 paragraphs  178 lines  185 benches  176 drawn  176.2 ±  4.4 ( 190) z -0.05 placebo +0.41
+    set   still  181 paragraphs  206 lines  293 benches  226 drawn  233.8 ±  3.9 ( 245) z -1.97 placebo +0.57
+0.4.183.66         ceiling  448 of 1135
+    next  still  167 paragraphs  170 lines  174 benches  166 drawn  166.5 ±  4.0 ( 176) z -0.12 placebo +0.13
+    set   still  167 paragraphs  197 lines  285 benches  218 drawn  227.4 ±  4.2 ( 243) z -2.24 placebo +1.32
+0.4.190.66         ceiling  458 of 1135
+    next  still  185 paragraphs  182 lines  178 benches  178 drawn  177.1 ±  4.2 ( 189) z +0.22 placebo +0.46
+    set   still  185 paragraphs  213 lines  300 benches  231 drawn  237.9 ±  4.0 ( 249) z -1.71 placebo +1.03
+0.4.198.66         ceiling  454 of 1135
+    next  still  188 paragraphs  185 lines  181 benches  183 drawn  180.9 ±  3.9 ( 191) z +0.54 placebo +0.28
+    set   still  188 paragraphs  215 lines  301 benches  233 drawn  239.7 ±  3.9 ( 249) z -1.73 placebo +1.37
+0.4.199.66         ceiling  454 of 1135
+    next  still  187 paragraphs  185 lines  181 benches  183 drawn  179.7 ±  4.0 ( 190) z +0.82 placebo +0.57
+    set   still  187 paragraphs  213 lines  298 benches  232 drawn  237.6 ±  3.7 ( 246) z -1.51 placebo +1.21
+0.4.205.52         ceiling  463 of 1135
+    next  still  237 paragraphs  213 lines  207 benches  201 drawn  209.6 ±  4.9 ( 222) z -1.74 placebo +0.08
+    set   still  237 paragraphs  254 lines  327 benches  269 drawn  275.9 ±  4.0 ( 286) z -1.70 placebo +0.78
+0.4.206.50         ceiling  472 of 1135
+    next  still  251 paragraphs  220 lines  200 benches  207 drawn  210.9 ±  6.0 ( 227) z -0.65 placebo +0.18
+    set   still  251 paragraphs  261 lines  332 benches  278 drawn  280.8 ±  3.4 ( 291) z -0.81 placebo -0.52
+0.4.206.66         ceiling  458 of 1135
+    next  still  193 paragraphs  183 lines  182 benches  178 drawn  179.7 ±  3.9 ( 194) z -0.42 placebo +1.37
+    set   still  193 paragraphs  215 lines  301 benches  235 drawn  241.6 ±  3.9 ( 253) z -1.67 placebo +0.87
+0.4.222.52         ceiling  469 of 1135
+    next  still  227 paragraphs  204 lines  199 benches  203 drawn  202.8 ±  4.9 ( 217) z +0.04 placebo +0.04
+    set   still  227 paragraphs  249 lines  332 benches  263 drawn  272.1 ±  4.2 ( 286) z -2.18 placebo +0.22
+0.4.223.50         ceiling  468 of 1135
+    next  still  232 paragraphs  207 lines  196 benches  208 drawn  203.6 ±  5.0 ( 221) z +0.86 placebo +1.07
+    set   still  232 paragraphs  248 lines  330 benches  266 drawn  275.0 ±  4.2 ( 287) z -2.16 placebo -0.48
+0.4.223.66         ceiling  454 of 1135
+    next  still  184 paragraphs  183 lines  184 benches  181 drawn  179.2 ±  4.6 ( 193) z +0.39 placebo -0.25
+    set   still  184 paragraphs  212 lines  305 benches  227 drawn  239.5 ±  4.1 ( 252) z -3.05 placebo +0.87
+0.4.229.52         ceiling  463 of 1135
+    next  still  199 paragraphs  182 lines  175 benches  175 drawn  172.7 ±  4.7 ( 194) z +0.48 placebo -0.59
+    set   still  199 paragraphs  219 lines  299 benches  239 drawn  244.4 ±  3.9 ( 256) z -1.41 placebo -0.37
+0.4.230.66         ceiling  442 of 1135
+    next  still  170 paragraphs  169 lines  174 benches  166 drawn  166.2 ±  4.1 ( 177) z -0.06 placebo +0.19
+    set   still  170 paragraphs  197 lines  287 benches  218 drawn  226.1 ±  4.4 ( 241) z -1.85 placebo +0.43
+0.4.231.52         ceiling  452 of 1135
+    next  still  186 paragraphs  170 lines  170 benches  168 drawn  164.8 ±  4.7 ( 186) z +0.67 placebo +0.25
+    set   still  186 paragraphs  209 lines  292 benches  227 drawn  234.5 ±  4.1 ( 248) z -1.84 placebo -0.62
+0.4.237.52         ceiling  466 of 1135
+    next  still  231 paragraphs  208 lines  199 benches  197 drawn  201.8 ±  4.9 ( 225) z -0.97 placebo -0.77
+    set   still  231 paragraphs  245 lines  328 benches  265 drawn  271.1 ±  3.9 ( 285) z -1.54 placebo -0.02
+0.4.254.50         ceiling  459 of 1135
+    next  still  247 paragraphs  202 lines  185 benches  189 drawn  191.3 ±  6.2 ( 213) z -0.38 placebo +0.43
+    set   still  247 paragraphs  254 lines  313 benches  268 drawn  271.5 ±  3.2 ( 280) z -1.12 placebo +0.78
+0.4.254.66         ceiling  442 of 1135
+    next  still  190 paragraphs  174 lines  170 benches  171 drawn  172.3 ±  4.6 ( 191) z -0.28 placebo +0.81
+    set   still  190 paragraphs  210 lines  287 benches  224 drawn  232.1 ±  4.1 ( 247) z -1.96 placebo +1.70
+0.4.255.66         ceiling  449 of 1135
+    next  still  192 paragraphs  184 lines  178 benches  181 drawn  181.0 ±  4.1 ( 196) z -0.01 placebo +1.70
+    set   still  192 paragraphs  215 lines  298 benches  231 drawn  239.1 ±  3.8 ( 251) z -2.14 placebo +1.57
+0.4.261.66         ceiling  461 of 1135
+    next  still  189 paragraphs  186 lines  186 benches  181 drawn  182.2 ±  4.0 ( 195) z -0.30 placebo +1.23
+    set   still  189 paragraphs  215 lines  308 benches  236 drawn  244.3 ±  4.4 ( 256) z -1.90 placebo +0.86
+0.4.263.66         ceiling  460 of 1135
+    next  still  188 paragraphs  187 lines  186 benches  181 drawn  182.2 ±  3.9 ( 197) z -0.32 placebo +1.24
+    set   still  188 paragraphs  216 lines  308 benches  237 drawn  244.3 ±  4.4 ( 255) z -1.68 placebo +0.85
+0.4.277.66         ceiling  436 of 1135
+    next  still  164 paragraphs  163 lines  166 benches  157 drawn  158.7 ±  3.8 ( 171) z -0.46 placebo +0.07
+    set   still  164 paragraphs  192 lines  279 benches  206 drawn  218.2 ±  3.7 ( 228) z -3.28 placebo +2.11
+0.4.279.52         ceiling  466 of 1135
+    next  still  212 paragraphs  193 lines  193 benches  192 drawn  189.4 ±  4.7 ( 205) z +0.55 placebo +1.19
+    set   still  212 paragraphs  233 lines  311 benches  246 drawn  257.4 ±  4.1 ( 269) z -2.79 placebo +0.62
+0.4.285.52         ceiling  477 of 1135
+    next  still  203 paragraphs  198 lines  194 benches  195 drawn  193.2 ±  3.7 ( 204) z +0.49 placebo -1.14
+    set   still  203 paragraphs  237 lines  320 benches  253 drawn  262.3 ±  4.5 ( 275) z -2.05 placebo +0.82
+0.4.286.50         ceiling  478 of 1135
+    next  still  212 paragraphs  209 lines  195 benches  199 drawn  197.9 ±  3.9 ( 210) z +0.29 placebo -1.01
+    set   still  212 paragraphs  243 lines  325 benches  258 drawn  268.3 ±  4.5 ( 281) z -2.27 placebo +1.04
+0.4.286.66         ceiling  467 of 1135
+    next  still  203 paragraphs  192 lines  189 benches  186 drawn  186.9 ±  3.7 ( 199) z -0.25 placebo -0.52
+    set   still  203 paragraphs  225 lines  314 benches  245 drawn  254.4 ±  4.7 ( 270) z -2.02 placebo +0.77
+0.4.287.52         ceiling  478 of 1135
+    next  still  206 paragraphs  202 lines  194 benches  195 drawn  194.6 ±  3.7 ( 205) z +0.11 placebo -1.51
+    set   still  206 paragraphs  236 lines  321 benches  256 drawn  264.7 ±  4.5 ( 277) z -1.93 placebo +0.50
+0.4.293.50         ceiling  479 of 1135
+    next  still  235 paragraphs  217 lines  210 benches  216 drawn  217.3 ±  4.3 ( 230) z -0.31 placebo +0.87
+    set   still  235 paragraphs  265 lines  343 benches  282 drawn  284.9 ±  4.4 ( 295) z -0.66 placebo +1.65
+0.4.293.66         ceiling  464 of 1135
+    next  still  203 paragraphs  194 lines  193 benches  191 drawn  191.6 ±  4.6 ( 208) z -0.13 placebo +1.39
+    set   still  203 paragraphs  230 lines  311 benches  252 drawn  256.5 ±  3.9 ( 265) z -1.15 placebo +0.92
+0.4.294.52         ceiling  480 of 1135
+    next  still  226 paragraphs  205 lines  205 benches  204 drawn  205.4 ±  4.4 ( 218) z -0.32 placebo +0.81
+    set   still  226 paragraphs  248 lines  340 benches  265 drawn  273.3 ±  4.5 ( 284) z -1.85 placebo +1.75
+0.4.301.50         ceiling  479 of 1135
+    next  still  229 paragraphs  212 lines  210 benches  216 drawn  210.3 ±  3.8 ( 221) z +1.50 placebo -1.14
+    set   still  229 paragraphs  249 lines  333 benches  272 drawn  277.2 ±  4.3 ( 288) z -1.22 placebo +0.41
+0.4.301.66         ceiling  468 of 1135
+    next  still  199 paragraphs  185 lines  181 benches  186 drawn  186.3 ±  3.8 ( 206) z -0.08 placebo -1.42
+    set   still  199 paragraphs  223 lines  305 benches  241 drawn  251.8 ±  4.4 ( 263) z -2.45 placebo -0.40
+0.4.302.52         ceiling  474 of 1135
+    next  still  221 paragraphs  208 lines  211 benches  213 drawn  209.6 ±  3.6 ( 222) z +0.96 placebo -0.17
+    set   still  221 paragraphs  241 lines  332 benches  265 drawn  271.1 ±  4.1 ( 285) z -1.46 placebo +0.96
+0.4.303.50         ceiling  474 of 1135
+    next  still  228 paragraphs  212 lines  210 benches  217 drawn  209.1 ±  3.8 ( 218) z +2.09 placebo -0.84
+    set   still  228 paragraphs  249 lines  332 benches  271 drawn  276.4 ±  4.2 ( 287) z -1.28 placebo +0.61
+0.4.303.66         ceiling  469 of 1135
+    next  still  198 paragraphs  184 lines  180 benches  186 drawn  185.3 ±  3.6 ( 203) z +0.19 placebo -1.21
+    set   still  198 paragraphs  222 lines  304 benches  239 drawn  250.2 ±  4.2 ( 262) z -2.65 placebo -0.30
+0.4.309.52         ceiling  477 of 1135
+    next  still  239 paragraphs  210 lines  209 benches  211 drawn  213.3 ±  3.7 ( 226) z -0.63 placebo -0.63
+    set   still  239 paragraphs  255 lines  331 benches  272 drawn  278.3 ±  4.0 ( 290) z -1.55 placebo +1.17
+0.4.310.50         ceiling  474 of 1135
+    next  still  240 paragraphs  209 lines  208 benches  214 drawn  213.8 ±  4.1 ( 226) z +0.05 placebo -0.68
+    set   still  240 paragraphs  261 lines  332 benches  277 drawn  280.1 ±  3.9 ( 294) z -0.79 placebo -0.02
+0.4.310.66         ceiling  462 of 1135
+    next  still  191 paragraphs  191 lines  195 benches  185 drawn  187.0 ±  4.2 ( 201) z -0.47 placebo +0.97
+    set   still  191 paragraphs  224 lines  307 benches  238 drawn  248.8 ±  4.3 ( 260) z -2.54 placebo -0.42
+0.4.311.52         ceiling  476 of 1135
+    next  still  237 paragraphs  208 lines  208 benches  210 drawn  211.4 ±  3.9 ( 226) z -0.37 placebo -1.14
+    set   still  237 paragraphs  254 lines  330 benches  271 drawn  277.1 ±  4.1 ( 289) z -1.50 placebo +0.96
+0.4.317.50         ceiling  480 of 1135
+    next  still  233 paragraphs  209 lines  206 benches  207 drawn  211.8 ±  4.8 ( 227) z -0.99 placebo +0.25
+    set   still  233 paragraphs  260 lines  340 benches  281 drawn  282.0 ±  4.5 ( 295) z -0.22 placebo +1.13
+0.4.317.66         ceiling  464 of 1135
+    next  still  200 paragraphs  192 lines  199 benches  184 drawn  189.0 ±  4.8 ( 208) z -1.04 placebo +1.26
+    set   still  200 paragraphs  223 lines  305 benches  247 drawn  250.9 ±  4.0 ( 260) z -0.98 placebo +0.28
+0.4.318.52         ceiling  481 of 1135
+    next  still  231 paragraphs  209 lines  208 benches  200 drawn  208.1 ±  5.1 ( 228) z -1.58 placebo -1.20
+    set   still  231 paragraphs  258 lines  340 benches  275 drawn  278.9 ±  4.4 ( 290) z -0.90 placebo +0.93
+0.4.319.50         ceiling  480 of 1135
+    next  still  243 paragraphs  215 lines  209 benches  211 drawn  217.3 ±  5.3 ( 236) z -1.19 placebo -0.25
+    set   still  243 paragraphs  269 lines  345 benches  288 drawn  288.3 ±  4.3 ( 303) z -0.06 placebo +0.64
+0.4.319.66         ceiling  464 of 1135
+    next  still  200 paragraphs  192 lines  195 benches  184 drawn  187.8 ±  4.8 ( 206) z -0.79 placebo +1.52
+    set   still  200 paragraphs  222 lines  305 benches  247 drawn  250.1 ±  4.0 ( 260) z -0.78 placebo +0.22
+0.4.70.66          ceiling  459 of 1135
+    next  still  176 paragraphs  164 lines  164 benches  163 drawn  162.9 ±  3.9 ( 175) z +0.02 placebo +0.53
+    set   still  176 paragraphs  208 lines  293 benches  222 drawn  233.8 ±  4.2 ( 246) z -2.81 placebo +1.25
+0.4.77.50          ceiling  468 of 1135
+    next  still  235 paragraphs  208 lines  206 benches  207 drawn  207.9 ±  4.8 ( 223) z -0.18 placebo -1.22
+    set   still  235 paragraphs  248 lines  328 benches  268 drawn  270.7 ±  3.5 ( 281) z -0.77 placebo +0.95
+0.4.77.66          ceiling  451 of 1135
+    next  still  180 paragraphs  176 lines  169 benches  175 drawn  174.3 ±  3.7 ( 185) z +0.19 placebo -0.08
+    set   still  180 paragraphs  207 lines  296 benches  225 drawn  233.5 ±  3.7 ( 245) z -2.31 placebo +1.22
+0.4.94.52          ceiling  474 of 1135
+    next  still  225 paragraphs  204 lines  194 benches  195 drawn  197.1 ±  4.9 ( 213) z -0.42 placebo -1.87
+    set   still  225 paragraphs  240 lines  322 benches  257 drawn  262.8 ±  3.8 ( 273) z -1.53 placebo +0.59
+1.3.3.13           ceiling  462 of 1135
+    next  still  205 paragraphs  204 lines  201 benches  201 drawn  201.6 ±  3.3 ( 211) z -0.18 placebo -0.18
+    set   still  205 paragraphs  238 lines  324 benches  266 drawn  265.2 ±  3.9 ( 274) z +0.21 placebo -0.05
+1.3.3.15           ceiling  462 of 1135
+    next  still  203 paragraphs  202 lines  196 benches  205 drawn  199.8 ±  3.5 ( 213) z +1.48 placebo -0.22
+    set   still  203 paragraphs  235 lines  323 benches  266 drawn  264.9 ±  3.9 ( 274) z +0.29 placebo +0.55
+1.3.3.46           ceiling  464 of 1135
+    next  still  204 paragraphs  195 lines  196 benches  197 drawn  197.1 ±  3.9 ( 210) z -0.03 placebo +0.22
+    set   still  204 paragraphs  233 lines  320 benches  259 drawn  261.1 ±  4.5 ( 274) z -0.47 placebo +0.42
+1.3.3.61           ceiling  463 of 1135
+    next  still  202 paragraphs  200 lines  191 benches  195 drawn  196.6 ±  3.6 ( 208) z -0.43 placebo -0.43
+    set   still  202 paragraphs  226 lines  317 benches  257 drawn  258.4 ±  4.3 ( 269) z -0.32 placebo +0.38
+1.3.3.63           ceiling  464 of 1135
+    next  still  202 paragraphs  201 lines  192 benches  195 drawn  197.1 ±  3.7 ( 208) z -0.56 placebo -0.29
+    set   still  202 paragraphs  226 lines  317 benches  258 drawn  259.2 ±  4.3 ( 270) z -0.28 placebo +0.41
+1.3.3.78           ceiling  465 of 1135
+    next  still  203 paragraphs  207 lines  197 benches  191 drawn  197.7 ±  4.2 ( 211) z -1.61 placebo +1.27
+    set   still  203 paragraphs  234 lines  327 benches  262 drawn  264.7 ±  4.3 ( 276) z -0.63 placebo +0.30
+1.4.109.35         ceiling  471 of 1135
+    next  still  250 paragraphs  212 lines  208 benches  207 drawn  212.3 ±  5.4 ( 233) z -0.99 placebo +0.13
+    set   still  250 paragraphs  267 lines  333 benches  279 drawn  283.0 ±  3.6 ( 295) z -1.10 placebo -1.11
+1.4.135.35         ceiling  463 of 1135
+    next  still  205 paragraphs  192 lines  181 benches  188 drawn  186.4 ±  5.1 ( 207) z +0.31 placebo +0.51
+    set   still  205 paragraphs  231 lines  309 benches  250 drawn  253.1 ±  3.9 ( 263) z -0.80 placebo +0.48
+1.4.165.35         ceiling  464 of 1135
+    next  still  241 paragraphs  214 lines  198 benches  199 drawn  203.0 ±  6.0 ( 220) z -0.68 placebo +0.33
+    set   still  241 paragraphs  256 lines  321 benches  274 drawn  275.2 ±  3.7 ( 288) z -0.32 placebo -0.86
+1.4.175.35         ceiling  468 of 1135
+    next  still  224 paragraphs  196 lines  198 benches  196 drawn  196.9 ±  4.9 ( 216) z -0.19 placebo -0.19
+    set   still  224 paragraphs  236 lines  316 benches  260 drawn  261.7 ±  3.6 ( 270) z -0.46 placebo -0.74
+1.4.221.35         ceiling  462 of 1135
+    next  still  245 paragraphs  204 lines  202 benches  210 drawn  208.2 ±  5.7 ( 232) z +0.31 placebo +1.19
+    set   still  245 paragraphs  261 lines  328 benches  273 drawn  280.2 ±  3.5 ( 290) z -2.07 placebo -1.51
+1.4.223.35         ceiling  464 of 1135
+    next  still  227 paragraphs  199 lines  197 benches  206 drawn  203.1 ±  5.2 ( 221) z +0.56 placebo +0.75
+    set   still  227 paragraphs  247 lines  328 benches  264 drawn  270.8 ±  3.7 ( 279) z -1.83 placebo -0.76
+1.4.237.35         ceiling  463 of 1135
+    next  still  241 paragraphs  212 lines  200 benches  202 drawn  207.3 ±  5.4 ( 229) z -0.98 placebo -0.05
+    set   still  241 paragraphs  253 lines  325 benches  272 drawn  274.6 ±  3.6 ( 286) z -0.72 placebo -1.00
+1.4.254.35         ceiling  453 of 1135
+    next  still  244 paragraphs  191 lines  182 benches  189 drawn  192.0 ±  5.7 ( 211) z -0.52 placebo +0.71
+    set   still  244 paragraphs  254 lines  309 benches  266 drawn  269.2 ±  3.3 ( 280) z -0.97 placebo -0.36
+1.4.263.35         ceiling  470 of 1135
+    next  still  246 paragraphs  225 lines  209 benches  211 drawn  214.4 ±  5.8 ( 230) z -0.59 placebo -0.25
+    set   still  246 paragraphs  263 lines  333 benches  281 drawn  282.7 ±  3.8 ( 297) z -0.45 placebo -1.25
+1.4.279.35         ceiling  460 of 1135
+    next  still  221 paragraphs  192 lines  191 benches  189 drawn  189.9 ±  4.8 ( 208) z -0.20 placebo +2.77
+    set   still  221 paragraphs  234 lines  311 benches  252 drawn  257.3 ±  3.8 ( 268) z -1.42 placebo -0.09
+1.4.286.35         ceiling  473 of 1135
+    next  still  226 paragraphs  206 lines  211 benches  212 drawn  212.2 ±  4.4 ( 227) z -0.04 placebo -0.04
+    set   still  226 paragraphs  249 lines  324 benches  263 drawn  271.3 ±  4.1 ( 282) z -2.02 placebo -0.08
+1.4.293.35         ceiling  478 of 1135
+    next  still  235 paragraphs  210 lines  212 benches  206 drawn  208.4 ±  4.3 ( 224) z -0.55 placebo -0.79
+    set   still  235 paragraphs  254 lines  334 benches  273 drawn  275.6 ±  4.4 ( 287) z -0.60 placebo -0.15
+1.4.295.35         ceiling  478 of 1135
+    next  still  235 paragraphs  210 lines  212 benches  205 drawn  208.2 ±  4.3 ( 222) z -0.75 placebo -0.75
+    set   still  235 paragraphs  254 lines  333 benches  273 drawn  275.4 ±  4.3 ( 287) z -0.55 placebo -0.09
+1.4.302.35         ceiling  474 of 1135
+    next  still  236 paragraphs  212 lines  215 benches  207 drawn  208.3 ±  5.3 ( 235) z -0.25 placebo +1.66
+    set   still  236 paragraphs  253 lines  333 benches  270 drawn  273.7 ±  3.9 ( 285) z -0.94 placebo +0.60
+1.4.309.35         ceiling  476 of 1135
+    next  still  238 paragraphs  215 lines  210 benches  210 drawn  214.6 ±  5.0 ( 230) z -0.93 placebo -0.53
+    set   still  238 paragraphs  261 lines  342 benches  283 drawn  280.9 ±  4.2 ( 291) z +0.51 placebo -0.68
+1.4.311.35         ceiling  476 of 1135
+    next  still  229 paragraphs  208 lines  204 benches  205 drawn  207.4 ±  4.5 ( 220) z -0.54 placebo -0.54
+    set   still  229 paragraphs  251 lines  337 benches  275 drawn  273.8 ±  4.5 ( 285) z +0.27 placebo -0.39
+1.4.318.35         ceiling  478 of 1135
+    next  still  218 paragraphs  202 lines  205 benches  207 drawn  206.3 ±  4.2 ( 223) z +0.18 placebo -1.03
+    set   still  218 paragraphs  247 lines  330 benches  269 drawn  270.1 ±  4.1 ( 280) z -0.26 placebo -0.51
+1.4.70.35          ceiling  471 of 1135
+    next  still  212 paragraphs  195 lines  188 benches  196 drawn  190.2 ±  5.3 ( 208) z +1.09 placebo +0.71
+    set   still  212 paragraphs  237 lines  314 benches  254 drawn  258.6 ±  3.9 ( 269) z -1.18 placebo +0.09
+10.4.101.52        ceiling  456 of 1135
+    next  still  211 paragraphs  200 lines  188 benches  190 drawn  192.8 ±  4.4 ( 204) z -0.65 placebo -2.53
+    set   still  211 paragraphs  230 lines  316 benches  252 drawn  259.2 ±  4.0 ( 272) z -1.78 placebo +0.94
+10.4.102.52        ceiling  473 of 1135
+    next  still  228 paragraphs  203 lines  200 benches  197 drawn  199.9 ±  5.1 ( 216) z -0.56 placebo -2.18
+    set   still  228 paragraphs  242 lines  325 benches  261 drawn  267.8 ±  3.9 ( 278) z -1.76 placebo +0.56
+10.4.109.50        ceiling  470 of 1135
+    next  still  247 paragraphs  213 lines  198 benches  201 drawn  203.9 ±  6.0 ( 231) z -0.49 placebo -0.15
+    set   still  247 paragraphs  258 lines  329 benches  275 drawn  277.3 ±  3.3 ( 286) z -0.72 placebo +0.82
+10.4.118.52        ceiling  465 of 1135
+    next  still  235 paragraphs  205 lines  203 benches  200 drawn  200.1 ±  5.8 ( 221) z -0.03 placebo -0.54
+    set   still  235 paragraphs  247 lines  326 benches  266 drawn  271.2 ±  4.2 ( 284) z -1.23 placebo +0.44
+10.4.125.50        ceiling  463 of 1135
+    next  still  240 paragraphs  217 lines  199 benches  202 drawn  207.6 ±  5.9 ( 226) z -0.95 placebo +0.25
+    set   still  240 paragraphs  257 lines  328 benches  277 drawn  278.0 ±  3.7 ( 288) z -0.26 placebo +0.55
+10.4.133.50        ceiling  469 of 1135
+    next  still  213 paragraphs  194 lines  187 benches  189 drawn  191.8 ±  5.0 ( 207) z -0.57 placebo +0.24
+    set   still  213 paragraphs  237 lines  320 benches  257 drawn  262.9 ±  4.3 ( 277) z -1.36 placebo +0.03
+10.4.134.66        ceiling  458 of 1135
+    next  still  180 paragraphs  177 lines  177 benches  174 drawn  173.3 ±  4.0 ( 183) z +0.18 placebo +0.18
+    set   still  180 paragraphs  206 lines  296 benches  225 drawn  238.1 ±  3.9 ( 255) z -3.38 placebo +0.49
+10.4.141.52        ceiling  463 of 1135
+    next  still  221 paragraphs  204 lines  189 benches  192 drawn  194.6 ±  5.1 ( 211) z -0.50 placebo -1.49
+    set   still  221 paragraphs  239 lines  319 benches  258 drawn  263.5 ±  4.0 ( 276) z -1.38 placebo +0.61
+10.4.142.50        ceiling  461 of 1135
+    next  still  217 paragraphs  204 lines  199 benches  204 drawn  201.6 ±  4.7 ( 217) z +0.50 placebo -1.62
+    set   still  217 paragraphs  240 lines  321 benches  262 drawn  264.7 ±  3.8 ( 275) z -0.71 placebo +1.15
+10.4.142.66        ceiling  443 of 1135
+    next  still  178 paragraphs  171 lines  171 benches  175 drawn  172.3 ±  3.8 ( 186) z +0.72 placebo +0.19
+    set   still  178 paragraphs  208 lines  285 benches  222 drawn  230.8 ±  3.8 ( 242) z -2.29 placebo +1.38
+10.4.149.66        ceiling  456 of 1135
+    next  still  187 paragraphs  185 lines  181 benches  183 drawn  180.2 ±  3.8 ( 191) z +0.74 placebo +0.48
+    set   still  187 paragraphs  216 lines  300 benches  232 drawn  239.3 ±  3.8 ( 249) z -1.93 placebo +1.23
+10.4.173.66        ceiling  450 of 1135
+    next  still  188 paragraphs  183 lines  185 benches  180 drawn  179.6 ±  4.8 ( 195) z +0.08 placebo +0.08
+    set   still  188 paragraphs  210 lines  297 benches  226 drawn  238.1 ±  4.1 ( 248) z -2.94 placebo +1.43
+10.4.175.52        ceiling  467 of 1135
+    next  still  224 paragraphs  205 lines  200 benches  200 drawn  199.1 ±  5.1 ( 216) z +0.17 placebo +0.37
+    set   still  224 paragraphs  241 lines  326 benches  259 drawn  269.3 ±  4.1 ( 282) z -2.48 placebo +0.18
+10.4.183.66        ceiling  440 of 1135
+    next  still  160 paragraphs  156 lines  162 benches  158 drawn  154.4 ±  4.1 ( 167) z +0.89 placebo +1.14
+    set   still  160 paragraphs  189 lines  279 benches  208 drawn  217.4 ±  4.6 ( 230) z -2.05 placebo +0.79
+10.4.207.52        ceiling  474 of 1135
+    next  still  229 paragraphs  201 lines  199 benches  193 drawn  197.0 ±  5.2 ( 214) z -0.77 placebo -0.19
+    set   still  229 paragraphs  241 lines  328 benches  259 drawn  266.8 ±  3.9 ( 279) z -2.00 placebo +0.04
+10.4.222.52        ceiling  468 of 1135
+    next  still  212 paragraphs  201 lines  201 benches  194 drawn  196.4 ±  4.7 ( 210) z -0.50 placebo -0.08
+    set   still  212 paragraphs  233 lines  320 benches  257 drawn  260.9 ±  4.3 ( 273) z -0.91 placebo +0.74
+10.4.229.52        ceiling  453 of 1135
+    next  still  191 paragraphs  172 lines  169 benches  168 drawn  165.9 ±  4.6 ( 185) z +0.45 placebo -1.29
+    set   still  191 paragraphs  218 lines  294 benches  233 drawn  239.4 ±  4.2 ( 254) z -1.51 placebo +0.38
+10.4.245.50        ceiling  476 of 1135
+    next  still  243 paragraphs  215 lines  200 benches  206 drawn  209.8 ±  5.6 ( 237) z -0.68 placebo -0.69
+    set   still  243 paragraphs  256 lines  336 benches  282 drawn  283.6 ±  3.9 ( 294) z -0.42 placebo +0.10
+10.4.245.66        ceiling  461 of 1135
+    next  still  185 paragraphs  188 lines  186 benches  186 drawn  182.1 ±  4.2 ( 197) z +0.93 placebo +0.21
+    set   still  185 paragraphs  214 lines  305 benches  237 drawn  244.0 ±  4.0 ( 257) z -1.74 placebo +1.01
+10.4.285.52        ceiling  480 of 1135
+    next  still  225 paragraphs  217 lines  213 benches  196 drawn  204.0 ±  5.1 ( 218) z -1.58 placebo -1.19
+    set   still  225 paragraphs  252 lines  329 benches  268 drawn  275.7 ±  4.2 ( 287) z -1.83 placebo +1.28
+10.4.286.50        ceiling  479 of 1135
+    next  still  233 paragraphs  226 lines  210 benches  201 drawn  208.8 ±  4.9 ( 224) z -1.60 placebo -0.36
+    set   still  233 paragraphs  259 lines  332 benches  274 drawn  281.4 ±  4.4 ( 294) z -1.69 placebo +1.51
+10.4.286.66        ceiling  466 of 1135
+    next  still  198 paragraphs  188 lines  189 benches  187 drawn  188.5 ±  3.6 ( 198) z -0.41 placebo -1.25
+    set   still  198 paragraphs  226 lines  315 benches  247 drawn  253.4 ±  4.4 ( 266) z -1.47 placebo +0.59
+10.4.287.52        ceiling  480 of 1135
+    next  still  225 paragraphs  216 lines  213 benches  198 drawn  204.2 ±  4.9 ( 218) z -1.28 placebo -1.28
+    set   still  225 paragraphs  252 lines  329 benches  268 drawn  275.5 ±  4.2 ( 287) z -1.77 placebo +1.57
+10.4.293.50        ceiling  479 of 1135
+    next  still  240 paragraphs  215 lines  208 benches  210 drawn  216.0 ±  4.5 ( 229) z -1.32 placebo +1.79
+    set   still  240 paragraphs  267 lines  334 benches  281 drawn  283.2 ±  4.2 ( 295) z -0.52 placebo +1.64
+10.4.293.66        ceiling  460 of 1135
+    next  still  186 paragraphs  193 lines  195 benches  184 drawn  187.6 ±  4.3 ( 202) z -0.83 placebo +1.03
+    set   still  186 paragraphs  221 lines  305 benches  237 drawn  246.6 ±  4.0 ( 256) z -2.41 placebo -0.16
+10.4.294.66        ceiling  459 of 1135
+    next  still  192 paragraphs  194 lines  197 benches  184 drawn  188.8 ±  4.3 ( 202) z -1.10 placebo +0.97
+    set   still  192 paragraphs  224 lines  304 benches  242 drawn  248.3 ±  4.1 ( 259) z -1.52 placebo +0.66
+10.4.295.66        ceiling  460 of 1135
+    next  still  186 paragraphs  194 lines  195 benches  183 drawn  187.8 ±  4.6 ( 202) z -1.06 placebo +1.14
+    set   still  186 paragraphs  220 lines  305 benches  237 drawn  246.5 ±  4.1 ( 256) z -2.33 placebo +0.13
+10.4.301.66        ceiling  470 of 1135
+    next  still  196 paragraphs  187 lines  182 benches  184 drawn  186.4 ±  3.9 ( 204) z -0.62 placebo -0.10
+    set   still  196 paragraphs  223 lines  309 benches  240 drawn  251.2 ±  4.3 ( 263) z -2.59 placebo +0.41
+10.4.302.52        ceiling  480 of 1135
+    next  still  212 paragraphs  202 lines  204 benches  206 drawn  202.8 ±  3.6 ( 214) z +0.89 placebo -0.21
+    set   still  212 paragraphs  235 lines  326 benches  259 drawn  265.9 ±  4.4 ( 277) z -1.55 placebo +1.16
+10.4.303.50        ceiling  480 of 1135
+    next  still  226 paragraphs  211 lines  207 benches  216 drawn  209.9 ±  4.2 ( 221) z +1.47 placebo +0.02
+    set   still  226 paragraphs  249 lines  331 benches  269 drawn  275.3 ±  4.6 ( 286) z -1.39 placebo +1.03
+10.4.303.66        ceiling  469 of 1135
+    next  still  193 paragraphs  182 lines  179 benches  181 drawn  183.7 ±  4.0 ( 202) z -0.66 placebo +0.33
+    set   still  193 paragraphs  219 lines  307 benches  236 drawn  248.0 ±  4.3 ( 261) z -2.76 placebo +0.47
+10.4.309.66        ceiling  459 of 1135
+    next  still  192 paragraphs  182 lines  184 benches  185 drawn  182.3 ±  3.5 ( 194) z +0.78 placebo +0.21
+    set   still  192 paragraphs  217 lines  300 benches  233 drawn  243.4 ±  4.3 ( 254) z -2.42 placebo -0.10
+10.4.310.52        ceiling  477 of 1135
+    next  still  250 paragraphs  204 lines  201 benches  203 drawn  207.1 ±  4.9 ( 227) z -0.83 placebo -0.43
+    set   still  250 paragraphs  263 lines  334 benches  283 drawn  285.6 ±  3.7 ( 296) z -0.70 placebo +1.72
+10.4.311.50        ceiling  477 of 1135
+    next  still  263 paragraphs  210 lines  205 benches  211 drawn  212.8 ±  5.4 ( 235) z -0.34 placebo +0.22
+    set   still  263 paragraphs  272 lines  341 benches  291 drawn  293.1 ±  3.7 ( 306) z -0.56 placebo +0.52
+10.4.311.66        ceiling  459 of 1135
+    next  still  179 paragraphs  181 lines  183 benches  180 drawn  179.8 ±  3.6 ( 193) z +0.05 placebo +0.05
+    set   still  179 paragraphs  209 lines  298 benches  227 drawn  238.8 ±  4.3 ( 250) z -2.76 placebo -0.18
+10.4.317.52        ceiling  481 of 1135
+    next  still  229 paragraphs  210 lines  207 benches  206 drawn  210.5 ±  4.0 ( 221) z -1.12 placebo +0.89
+    set   still  229 paragraphs  256 lines  341 benches  272 drawn  278.9 ±  4.4 ( 289) z -1.58 placebo +2.13
+10.4.318.50        ceiling  477 of 1135
+    next  still  233 paragraphs  213 lines  204 benches  212 drawn  213.2 ±  4.5 ( 227) z -0.25 placebo +0.85
+    set   still  233 paragraphs  263 lines  341 benches  281 drawn  281.9 ±  4.4 ( 292) z -0.21 placebo +1.40
+10.4.318.66        ceiling  464 of 1135
+    next  still  202 paragraphs  193 lines  192 benches  187 drawn  190.0 ±  4.7 ( 208) z -0.63 placebo +1.50
+    set   still  202 paragraphs  228 lines  311 benches  250 drawn  255.4 ±  4.0 ( 265) z -1.33 placebo +0.90
+10.4.319.52        ceiling  481 of 1135
+    next  still  227 paragraphs  209 lines  205 benches  206 drawn  209.5 ±  4.0 ( 220) z -0.88 placebo +0.87
+    set   still  227 paragraphs  253 lines  339 benches  271 drawn  276.8 ±  4.4 ( 287) z -1.33 placebo +1.89
+10.4.85.66         ceiling  454 of 1135
+    next  still  187 paragraphs  178 lines  184 benches  177 drawn  178.0 ±  3.8 ( 191) z -0.27 placebo +0.78
+    set   still  187 paragraphs  207 lines  305 benches  231 drawn  238.5 ±  4.4 ( 250) z -1.72 placebo +1.27
+10.4.93.66         ceiling  441 of 1135
+    next  still  179 paragraphs  172 lines  168 benches  171 drawn  169.8 ±  3.9 ( 181) z +0.30 placebo +1.08
+    set   still  179 paragraphs  205 lines  288 benches  219 drawn  229.3 ±  3.8 ( 240) z -2.73 placebo +0.73
+11.4.141.35        ceiling  458 of 1135
+    next  still  227 paragraphs  204 lines  190 benches  197 drawn  198.5 ±  5.2 ( 218) z -0.29 placebo -0.87
+    set   still  227 paragraphs  244 lines  320 benches  261 drawn  262.7 ±  3.6 ( 272) z -0.48 placebo -0.76
+11.4.173.35        ceiling  460 of 1135
+    next  still  231 paragraphs  200 lines  200 benches  205 drawn  201.3 ±  5.3 ( 224) z +0.69 placebo +0.31
+    set   still  231 paragraphs  249 lines  316 benches  261 drawn  267.9 ±  3.7 ( 278) z -1.89 placebo -1.63
+11.4.183.35        ceiling  453 of 1135
+    next  still  204 paragraphs  174 lines  180 benches  173 drawn  175.2 ±  4.9 ( 194) z -0.45 placebo +0.16
+    set   still  204 paragraphs  223 lines  302 benches  242 drawn  244.3 ±  3.8 ( 256) z -0.60 placebo -0.61
+11.4.285.35        ceiling  476 of 1135
+    next  still  235 paragraphs  213 lines  217 benches  219 drawn  216.2 ±  3.7 ( 229) z +0.76 placebo -0.32
+    set   still  235 paragraphs  249 lines  330 benches  269 drawn  274.3 ±  4.2 ( 287) z -1.26 placebo -1.03
+11.4.287.35        ceiling  476 of 1135
+    next  still  236 paragraphs  214 lines  217 benches  220 drawn  217.6 ±  3.8 ( 228) z +0.64 placebo -0.42
+    set   still  236 paragraphs  250 lines  330 benches  270 drawn  274.6 ±  4.0 ( 286) z -1.14 placebo -1.15
+11.4.294.35        ceiling  478 of 1135
+    next  still  230 paragraphs  212 lines  204 benches  207 drawn  207.5 ±  4.2 ( 217) z -0.11 placebo -1.54
+    set   still  230 paragraphs  256 lines  338 benches  277 drawn  276.7 ±  4.4 ( 287) z +0.07 placebo -0.15
+11.4.301.35        ceiling  474 of 1135
+    next  still  249 paragraphs  213 lines  211 benches  210 drawn  212.7 ±  6.0 ( 239) z -0.44 placebo +0.73
+    set   still  249 paragraphs  266 lines  330 benches  282 drawn  284.1 ±  3.5 ( 294) z -0.61 placebo +1.10
+11.4.303.35        ceiling  474 of 1135
+    next  still  248 paragraphs  210 lines  212 benches  207 drawn  211.8 ±  6.1 ( 239) z -0.78 placebo +0.87
+    set   still  248 paragraphs  266 lines  330 benches  280 drawn  283.5 ±  3.5 ( 294) z -1.00 placebo +1.30
+11.4.310.35        ceiling  474 of 1135
+    next  still  243 paragraphs  212 lines  207 benches  211 drawn  215.9 ±  5.2 ( 231) z -0.93 placebo -0.74
+    set   still  243 paragraphs  268 lines  340 benches  284 drawn  284.7 ±  4.2 ( 295) z -0.16 placebo -0.64
+11.4.317.35        ceiling  477 of 1135
+    next  still  239 paragraphs  213 lines  215 benches  208 drawn  210.1 ±  4.3 ( 223) z -0.50 placebo -1.44
+    set   still  239 paragraphs  258 lines  337 benches  278 drawn  278.4 ±  4.4 ( 290) z -0.10 placebo -0.10
+11.4.319.35        ceiling  478 of 1135
+    next  still  235 paragraphs  210 lines  212 benches  206 drawn  208.6 ±  4.3 ( 224) z -0.59 placebo -0.83
+    set   still  235 paragraphs  254 lines  334 benches  273 drawn  275.6 ±  4.4 ( 287) z -0.60 placebo -0.15
+12.3.20.63         ceiling  458 of 1135
+    next  still  201 paragraphs  177 lines  183 benches  183 drawn  184.0 ±  3.4 ( 195) z -0.29 placebo +0.60
+    set   still  201 paragraphs  228 lines  304 benches  242 drawn  249.7 ±  4.2 ( 261) z -1.83 placebo +0.78
+12.4.101.19        ceiling  438 of 1135
+    next  still  176 paragraphs  182 lines  177 benches  171 drawn  174.2 ±  4.0 ( 191) z -0.81 placebo -1.59
+    set   still  176 paragraphs  208 lines  292 benches  235 drawn  235.6 ±  4.4 ( 249) z -0.13 placebo +0.33
+12.4.103.50        ceiling  467 of 1135
+    next  still  219 paragraphs  195 lines  187 benches  185 drawn  192.9 ±  5.3 ( 210) z -1.50 placebo +0.41
+    set   still  219 paragraphs  245 lines  314 benches  260 drawn  263.7 ±  3.9 ( 275) z -0.95 placebo +1.11
+12.4.117.19        ceiling  447 of 1135
+    next  still  180 paragraphs  185 lines  184 benches  171 drawn  180.7 ±  4.4 ( 194) z -2.21 placebo -0.39
+    set   still  180 paragraphs  208 lines  293 benches  233 drawn  237.0 ±  4.6 ( 251) z -0.87 placebo +1.11
+12.4.119.50        ceiling  463 of 1135
+    next  still  220 paragraphs  195 lines  186 benches  189 drawn  192.7 ±  5.1 ( 209) z -0.73 placebo +2.03
+    set   still  220 paragraphs  235 lines  316 benches  256 drawn  259.6 ±  3.7 ( 272) z -0.97 placebo +0.90
+12.4.125.3         ceiling  443 of 1135
+    next  still  187 paragraphs  178 lines  182 benches  182 drawn  178.8 ±  3.9 ( 192) z +0.83 placebo +0.06
+    set   still  187 paragraphs  212 lines  293 benches  236 drawn  241.2 ±  4.2 ( 252) z -1.22 placebo +1.63
+12.4.127.19        ceiling  448 of 1135
+    next  still  175 paragraphs  178 lines  184 benches  176 drawn  179.8 ±  4.5 ( 194) z -0.86 placebo +0.49
+    set   still  175 paragraphs  210 lines  295 benches  231 drawn  237.7 ±  4.8 ( 254) z -1.39 placebo +0.48
+12.4.142.50        ceiling  454 of 1135
+    next  still  194 paragraphs  186 lines  179 benches  181 drawn  184.0 ±  4.3 ( 197) z -0.70 placebo +0.95
+    set   still  194 paragraphs  229 lines  302 benches  244 drawn  250.4 ±  3.8 ( 261) z -1.69 placebo +1.20
+12.4.150.50        ceiling  468 of 1135
+    next  still  220 paragraphs  196 lines  189 benches  186 drawn  194.2 ±  5.4 ( 214) z -1.52 placebo +0.88
+    set   still  220 paragraphs  244 lines  314 benches  259 drawn  261.8 ±  3.8 ( 272) z -0.74 placebo +1.09
+12.4.151.50        ceiling  467 of 1135
+    next  still  221 paragraphs  197 lines  190 benches  187 drawn  195.5 ±  5.2 ( 215) z -1.65 placebo +0.67
+    set   still  221 paragraphs  247 lines  317 benches  262 drawn  265.6 ±  3.9 ( 277) z -0.91 placebo +0.89
+12.4.175.50        ceiling  459 of 1135
+    next  still  204 paragraphs  187 lines  183 benches  182 drawn  188.6 ±  5.0 ( 201) z -1.31 placebo +1.87
+    set   still  204 paragraphs  229 lines  312 benches  252 drawn  256.9 ±  4.0 ( 268) z -1.20 placebo +0.78
+12.4.199.19        ceiling  455 of 1135
+    next  still  184 paragraphs  191 lines  186 benches  180 drawn  181.5 ±  4.3 ( 195) z -0.34 placebo -1.99
+    set   still  184 paragraphs  220 lines  302 benches  242 drawn  242.7 ±  4.2 ( 255) z -0.16 placebo +0.08
+12.4.206.3         ceiling  448 of 1135
+    next  still  192 paragraphs  181 lines  174 benches  182 drawn  177.3 ±  4.5 ( 191) z +1.04 placebo +0.60
+    set   still  192 paragraphs  213 lines  301 benches  232 drawn  241.8 ±  4.4 ( 252) z -2.24 placebo +0.96
+12.4.207.3         ceiling  451 of 1135
+    next  still  189 paragraphs  178 lines  174 benches  183 drawn  177.5 ±  4.4 ( 189) z +1.26 placebo +0.11
+    set   still  189 paragraphs  211 lines  300 benches  233 drawn  240.6 ±  4.3 ( 250) z -1.77 placebo +1.03
+12.4.239.50        ceiling  468 of 1135
+    next  still  218 paragraphs  193 lines  189 benches  182 drawn  191.7 ±  5.3 ( 210) z -1.85 placebo +1.39
+    set   still  218 paragraphs  243 lines  318 benches  262 drawn  264.7 ±  4.1 ( 275) z -0.65 placebo +1.80
+12.4.255.19        ceiling  439 of 1135
+    next  still  177 paragraphs  181 lines  178 benches  173 drawn  174.1 ±  4.3 ( 188) z -0.25 placebo -0.48
+    set   still  177 paragraphs  210 lines  287 benches  230 drawn  231.7 ±  4.1 ( 243) z -0.40 placebo +1.31
+12.4.285.19        ceiling  455 of 1135
+    next  still  182 paragraphs  189 lines  186 benches  183 drawn  186.5 ±  3.4 ( 197) z -1.05 placebo -1.36
+    set   still  182 paragraphs  216 lines  310 benches  240 drawn  247.7 ±  4.6 ( 262) z -1.66 placebo +1.61
+12.4.285.50        ceiling  474 of 1135
+    next  still  228 paragraphs  209 lines  201 benches  206 drawn  204.4 ±  4.6 ( 218) z +0.35 placebo +0.36
+    set   still  228 paragraphs  252 lines  327 benches  272 drawn  274.8 ±  4.0 ( 290) z -0.69 placebo +0.82
+12.4.286.3         ceiling  456 of 1135
+    next  still  200 paragraphs  192 lines  198 benches  191 drawn  193.6 ±  3.4 ( 202) z -0.76 placebo +1.59
+    set   still  200 paragraphs  226 lines  310 benches  254 drawn  257.3 ±  4.0 ( 267) z -0.83 placebo +2.17
+12.4.287.19        ceiling  455 of 1135
+    next  still  181 paragraphs  188 lines  188 benches  182 drawn  187.0 ±  3.5 ( 199) z -1.42 placebo -1.14
+    set   still  181 paragraphs  216 lines  312 benches  240 drawn  247.6 ±  4.7 ( 262) z -1.63 placebo +1.59
+12.4.287.50        ceiling  474 of 1135
+    next  still  226 paragraphs  207 lines  201 benches  204 drawn  203.6 ±  4.4 ( 217) z +0.10 placebo +0.10
+    set   still  226 paragraphs  250 lines  327 benches  270 drawn  273.4 ±  4.0 ( 288) z -0.85 placebo +0.90
+12.4.293.3         ceiling  457 of 1135
+    next  still  197 paragraphs  187 lines  190 benches  197 drawn  190.4 ±  3.6 ( 200) z +1.82 placebo +1.56
+    set   still  197 paragraphs  222 lines  306 benches  247 drawn  252.9 ±  4.3 ( 264) z -1.36 placebo +0.96
+12.4.294.3         ceiling  458 of 1135
+    next  still  193 paragraphs  187 lines  188 benches  193 drawn  189.0 ±  3.5 ( 199) z +1.15 placebo +2.05
+    set   still  193 paragraphs  220 lines  304 benches  246 drawn  250.7 ±  4.3 ( 262) z -1.08 placebo +0.54
+12.4.295.3         ceiling  458 of 1135
+    next  still  193 paragraphs  189 lines  188 benches  195 drawn  189.9 ±  3.5 ( 199) z +1.44 placebo +1.74
+    set   still  193 paragraphs  220 lines  306 benches  248 drawn  252.9 ±  4.5 ( 265) z -1.08 placebo +0.47
+12.4.302.19        ceiling  460 of 1135
+    next  still  189 paragraphs  190 lines  187 benches  181 drawn  187.8 ±  4.6 ( 202) z -1.48 placebo -0.40
+    set   still  189 paragraphs  222 lines  307 benches  245 drawn  250.5 ±  4.3 ( 265) z -1.30 placebo +0.34
+12.4.302.50        ceiling  471 of 1135
+    next  still  213 paragraphs  197 lines  196 benches  195 drawn  199.6 ±  4.0 ( 212) z -1.15 placebo -0.65
+    set   still  213 paragraphs  242 lines  323 benches  265 drawn  267.6 ±  4.3 ( 283) z -0.61 placebo +0.33
+12.4.303.3         ceiling  456 of 1135
+    next  still  206 paragraphs  197 lines  196 benches  200 drawn  198.1 ±  3.3 ( 207) z +0.58 placebo -0.33
+    set   still  206 paragraphs  229 lines  313 benches  252 drawn  258.4 ±  4.3 ( 269) z -1.49 placebo +0.62
+12.4.309.3         ceiling  457 of 1135
+    next  still  201 paragraphs  199 lines  190 benches  197 drawn  196.0 ±  3.3 ( 205) z +0.29 placebo -0.01
+    set   still  201 paragraphs  230 lines  311 benches  247 drawn  253.7 ±  4.4 ( 264) z -1.54 placebo +1.68
+12.4.310.3         ceiling  458 of 1135
+    next  still  200 paragraphs  196 lines  187 benches  198 drawn  195.5 ±  3.3 ( 204) z +0.77 placebo -0.45
+    set   still  200 paragraphs  228 lines  309 benches  247 drawn  253.4 ±  4.4 ( 264) z -1.46 placebo +1.72
+12.4.311.19        ceiling  458 of 1135
+    next  still  195 paragraphs  195 lines  198 benches  189 drawn  194.2 ±  4.9 ( 213) z -1.07 placebo -0.66
+    set   still  195 paragraphs  224 lines  315 benches  247 drawn  256.7 ±  4.7 ( 273) z -2.07 placebo +0.07
+12.4.311.50        ceiling  470 of 1135
+    next  still  225 paragraphs  207 lines  209 benches  203 drawn  205.6 ±  3.8 ( 216) z -0.68 placebo -1.21
+    set   still  225 paragraphs  246 lines  330 benches  265 drawn  272.1 ±  4.1 ( 286) z -1.71 placebo +1.93
+12.4.318.50        ceiling  471 of 1135
+    next  still  235 paragraphs  209 lines  205 benches  204 drawn  209.2 ±  4.9 ( 228) z -1.06 placebo +0.36
+    set   still  235 paragraphs  258 lines  330 benches  274 drawn  280.0 ±  4.3 ( 291) z -1.40 placebo +0.95
+12.4.319.50        ceiling  471 of 1135
+    next  still  234 paragraphs  211 lines  208 benches  204 drawn  209.2 ±  4.8 ( 227) z -1.08 placebo +0.39
+    set   still  234 paragraphs  258 lines  331 benches  274 drawn  279.8 ±  4.2 ( 291) z -1.38 placebo +0.76
+13.3.20.47         ceiling  455 of 1135
+    next  still  194 paragraphs  182 lines  178 benches  178 drawn  179.7 ±  3.5 ( 190) z -0.47 placebo -0.47
+    set   still  194 paragraphs  225 lines  303 benches  242 drawn  247.7 ±  4.0 ( 258) z -1.45 placebo +1.59
+13.4.110.3         ceiling  468 of 1135
+    next  still  209 paragraphs  194 lines  180 benches  186 drawn  184.6 ±  5.1 ( 202) z +0.27 placebo +0.27
+    set   still  209 paragraphs  237 lines  321 benches  254 drawn  259.9 ±  4.3 ( 271) z -1.37 placebo +1.68
+13.4.119.3         ceiling  466 of 1135
+    next  still  206 paragraphs  198 lines  192 benches  186 drawn  188.3 ±  4.8 ( 207) z -0.49 placebo +0.77
+    set   still  206 paragraphs  229 lines  320 benches  252 drawn  258.2 ±  4.7 ( 269) z -1.33 placebo +0.60
+13.4.126.3         ceiling  464 of 1135
+    next  still  197 paragraphs  188 lines  194 benches  184 drawn  186.4 ±  4.9 ( 202) z -0.49 placebo -0.08
+    set   still  197 paragraphs  222 lines  312 benches  247 drawn  251.3 ±  4.6 ( 262) z -0.94 placebo +0.81
+13.4.133.3         ceiling  464 of 1135
+    next  still  191 paragraphs  182 lines  176 benches  175 drawn  178.6 ±  4.3 ( 190) z -0.85 placebo +0.32
+    set   still  191 paragraphs  227 lines  313 benches  245 drawn  255.2 ±  4.6 ( 268) z -2.21 placebo +0.82
+13.4.141.3         ceiling  457 of 1135
+    next  still  201 paragraphs  192 lines  176 benches  185 drawn  182.6 ±  4.4 ( 197) z +0.55 placebo -1.50
+    set   still  201 paragraphs  229 lines  315 benches  252 drawn  256.9 ±  4.3 ( 266) z -1.15 placebo +1.69
+13.4.199.3         ceiling  471 of 1135
+    next  still  205 paragraphs  201 lines  190 benches  194 drawn  192.9 ±  4.6 ( 210) z +0.25 placebo -0.63
+    set   still  205 paragraphs  238 lines  324 benches  255 drawn  262.3 ±  4.3 ( 271) z -1.69 placebo +1.82
+13.4.207.3         ceiling  470 of 1135
+    next  still  203 paragraphs  192 lines  181 benches  183 drawn  184.3 ±  4.6 ( 201) z -0.29 placebo +1.47
+    set   still  203 paragraphs  227 lines  321 benches  247 drawn  255.0 ±  4.4 ( 265) z -1.82 placebo +1.13
+13.4.245.3         ceiling  472 of 1135
+    next  still  202 paragraphs  199 lines  189 benches  190 drawn  190.0 ±  4.4 ( 212) z +0.01 placebo -0.90
+    set   still  202 paragraphs  236 lines  328 benches  259 drawn  264.3 ±  4.5 ( 276) z -1.17 placebo +1.28
+13.4.285.3         ceiling  472 of 1135
+    next  still  226 paragraphs  198 lines  195 benches  196 drawn  197.7 ±  4.3 ( 214) z -0.39 placebo +0.08
+    set   still  226 paragraphs  246 lines  330 benches  266 drawn  273.1 ±  4.6 ( 289) z -1.54 placebo +1.28
+13.4.287.3         ceiling  472 of 1135
+    next  still  225 paragraphs  197 lines  194 benches  195 drawn  196.3 ±  4.3 ( 214) z -0.31 placebo +0.16
+    set   still  225 paragraphs  244 lines  330 benches  266 drawn  272.7 ±  4.5 ( 288) z -1.47 placebo +1.18
+13.4.294.3         ceiling  476 of 1135
+    next  still  205 paragraphs  195 lines  187 benches  194 drawn  191.8 ±  3.9 ( 203) z +0.57 placebo -1.24
+    set   still  205 paragraphs  242 lines  322 benches  259 drawn  266.4 ±  4.8 ( 279) z -1.53 placebo +1.37
+13.4.301.3         ceiling  472 of 1135
+    next  still  216 paragraphs  201 lines  194 benches  201 drawn  199.7 ±  4.2 ( 214) z +0.31 placebo -0.16
+    set   still  216 paragraphs  247 lines  331 benches  263 drawn  270.1 ±  4.4 ( 284) z -1.59 placebo +0.67
+13.4.309.3         ceiling  476 of 1135
+    next  still  215 paragraphs  200 lines  193 benches  199 drawn  194.2 ±  4.3 ( 211) z +1.13 placebo +0.19
+    set   still  215 paragraphs  240 lines  327 benches  259 drawn  264.8 ±  4.3 ( 276) z -1.36 placebo +0.98
+13.4.311.3         ceiling  478 of 1135
+    next  still  215 paragraphs  200 lines  193 benches  202 drawn  197.6 ±  4.0 ( 212) z +1.09 placebo -0.66
+    set   still  215 paragraphs  244 lines  330 benches  265 drawn  269.9 ±  4.4 ( 280) z -1.11 placebo +1.16
+13.4.318.3         ceiling  476 of 1135
+    next  still  207 paragraphs  197 lines  198 benches  197 drawn  196.1 ±  3.7 ( 206) z +0.25 placebo -0.83
+    set   still  207 paragraphs  244 lines  320 benches  256 drawn  266.3 ±  4.9 ( 279) z -2.10 placebo +1.18
+13.4.93.3          ceiling  453 of 1135
+    next  still  192 paragraphs  188 lines  170 benches  175 drawn  177.5 ±  4.5 ( 189) z -0.56 placebo -1.24
+    set   still  192 paragraphs  227 lines  311 benches  245 drawn  252.3 ±  4.1 ( 261) z -1.81 placebo +1.41
+14.3.20.46         ceiling  456 of 1135
+    next  still  193 paragraphs  183 lines  183 benches  190 drawn  184.8 ±  3.2 ( 199) z +1.63 placebo -0.90
+    set   still  193 paragraphs  227 lines  305 benches  243 drawn  248.7 ±  4.0 ( 262) z -1.44 placebo +1.09
+14.4.103.18        ceiling  457 of 1135
+    next  still  198 paragraphs  195 lines  179 benches  178 drawn  185.5 ±  4.0 ( 197) z -1.87 placebo -0.88
+    set   still  198 paragraphs  224 lines  304 benches  246 drawn  252.0 ±  3.8 ( 262) z -1.57 placebo +0.53
+14.4.117.18        ceiling  450 of 1135
+    next  still  201 paragraphs  199 lines  187 benches  182 drawn  188.3 ±  4.4 ( 200) z -1.43 placebo +0.63
+    set   still  201 paragraphs  223 lines  303 benches  244 drawn  250.9 ±  4.0 ( 263) z -1.71 placebo +1.29
+14.4.125.18        ceiling  447 of 1135
+    next  still  200 paragraphs  195 lines  184 benches  179 drawn  185.1 ±  4.3 ( 198) z -1.42 placebo +0.67
+    set   still  200 paragraphs  221 lines  297 benches  241 drawn  245.9 ±  3.9 ( 255) z -1.26 placebo +1.60
+14.4.127.18        ceiling  450 of 1135
+    next  still  204 paragraphs  195 lines  180 benches  176 drawn  182.2 ±  4.9 ( 200) z -1.26 placebo +0.16
+    set   still  204 paragraphs  222 lines  299 benches  239 drawn  244.9 ±  4.0 ( 255) z -1.47 placebo +0.28
+14.4.141.18        ceiling  447 of 1135
+    next  still  189 paragraphs  187 lines  173 benches  169 drawn  177.6 ±  3.9 ( 191) z -2.20 placebo -1.19
+    set   still  189 paragraphs  214 lines  298 benches  239 drawn  242.6 ±  4.0 ( 254) z -0.90 placebo +0.36
+14.4.150.18        ceiling  458 of 1135
+    next  still  201 paragraphs  197 lines  183 benches  182 drawn  185.7 ±  4.3 ( 198) z -0.87 placebo -0.87
+    set   still  201 paragraphs  224 lines  303 benches  245 drawn  251.0 ±  3.9 ( 263) z -1.56 placebo +0.78
+14.4.191.18        ceiling  452 of 1135
+    next  still  200 paragraphs  188 lines  184 benches  181 drawn  187.2 ±  4.1 ( 199) z -1.52 placebo -0.30
+    set   still  200 paragraphs  226 lines  300 benches  242 drawn  250.6 ±  3.7 ( 259) z -2.33 placebo +0.39
+14.4.206.18        ceiling  451 of 1135
+    next  still  195 paragraphs  194 lines  177 benches  176 drawn  180.5 ±  4.1 ( 192) z -1.09 placebo +0.12
+    set   still  195 paragraphs  217 lines  305 benches  239 drawn  245.6 ±  4.1 ( 257) z -1.59 placebo +0.83
+14.4.215.18        ceiling  446 of 1135
+    next  still  190 paragraphs  190 lines  173 benches  173 drawn  178.3 ±  4.1 ( 190) z -1.29 placebo +0.89
+    set   still  190 paragraphs  213 lines  297 benches  238 drawn  241.0 ±  4.3 ( 252) z -0.71 placebo +1.17
+14.4.245.18        ceiling  459 of 1135
+    next  still  200 paragraphs  197 lines  186 benches  185 drawn  188.5 ±  3.8 ( 199) z -0.92 placebo -0.66
+    set   still  200 paragraphs  226 lines  308 benches  250 drawn  255.0 ±  4.0 ( 265) z -1.25 placebo +0.26
+14.4.286.18        ceiling  461 of 1135
+    next  still  204 paragraphs  203 lines  198 benches  194 drawn  197.4 ±  3.6 ( 210) z -0.95 placebo +0.71
+    set   still  204 paragraphs  233 lines  313 benches  253 drawn  256.8 ±  4.4 ( 268) z -0.86 placebo +0.51
+14.4.293.18        ceiling  460 of 1135
+    next  still  207 paragraphs  198 lines  192 benches  187 drawn  193.1 ±  3.4 ( 202) z -1.78 placebo -0.61
+    set   still  207 paragraphs  232 lines  314 benches  255 drawn  258.3 ±  4.1 ( 271) z -0.80 placebo +0.17
+14.4.295.18        ceiling  460 of 1135
+    next  still  209 paragraphs  199 lines  193 benches  190 drawn  194.0 ±  3.3 ( 203) z -1.22 placebo -0.62
+    set   still  209 paragraphs  234 lines  314 benches  257 drawn  259.9 ±  4.1 ( 273) z -0.71 placebo +0.02
+14.4.302.18        ceiling  460 of 1135
+    next  still  201 paragraphs  191 lines  189 benches  190 drawn  190.6 ±  3.5 ( 201) z -0.17 placebo +0.12
+    set   still  201 paragraphs  229 lines  316 benches  250 drawn  255.8 ±  4.1 ( 265) z -1.43 placebo +0.55
+14.4.309.18        ceiling  459 of 1135
+    next  still  204 paragraphs  201 lines  192 benches  196 drawn  193.9 ±  4.2 ( 212) z +0.50 placebo -0.22
+    set   still  204 paragraphs  233 lines  319 benches  255 drawn  259.4 ±  4.2 ( 270) z -1.04 placebo +0.37
+14.4.311.18        ceiling  459 of 1135
+    next  still  204 paragraphs  200 lines  192 benches  195 drawn  193.4 ±  4.1 ( 210) z +0.38 placebo -0.35
+    set   still  204 paragraphs  232 lines  318 benches  254 drawn  258.2 ±  4.2 ( 268) z -0.99 placebo +0.43
+14.4.318.18        ceiling  458 of 1135
+    next  still  208 paragraphs  199 lines  189 benches  194 drawn  192.9 ±  3.7 ( 204) z +0.31 placebo -1.07
+    set   still  208 paragraphs  230 lines  310 benches  252 drawn  256.8 ±  4.1 ( 268) z -1.17 placebo +0.29
+14.4.93.18         ceiling  443 of 1135
+    next  still  198 paragraphs  185 lines  174 benches  169 drawn  178.3 ±  4.2 ( 190) z -2.18 placebo -0.53
+    set   still  198 paragraphs  222 lines  296 benches  237 drawn  246.5 ±  3.7 ( 256) z -2.56 placebo +0.96
+15.3.3.14          ceiling  474 of 1135
+    next  still  229 paragraphs  224 lines  205 benches  216 drawn  212.0 ±  4.8 ( 228) z +0.84 placebo -0.21
+    set   still  229 paragraphs  249 lines  336 benches  276 drawn  279.6 ±  4.5 ( 291) z -0.79 placebo +0.09
+15.3.3.29          ceiling  477 of 1135
+    next  still  233 paragraphs  209 lines  204 benches  200 drawn  207.9 ±  5.3 ( 226) z -1.49 placebo +0.21
+    set   still  233 paragraphs  252 lines  333 benches  266 drawn  278.0 ±  4.5 ( 293) z -2.65 placebo +0.68
+15.3.3.31          ceiling  476 of 1135
+    next  still  230 paragraphs  208 lines  203 benches  200 drawn  206.5 ±  5.4 ( 223) z -1.21 placebo -0.09
+    set   still  230 paragraphs  249 lines  329 benches  264 drawn  275.1 ±  4.3 ( 289) z -2.56 placebo +0.45
+15.3.3.46          ceiling  471 of 1135
+    next  still  218 paragraphs  215 lines  202 benches  209 drawn  205.5 ±  4.4 ( 222) z +0.79 placebo -0.12
+    set   still  218 paragraphs  248 lines  331 benches  270 drawn  274.2 ±  4.1 ( 287) z -1.02 placebo -0.05
+15.3.3.61          ceiling  469 of 1135
+    next  still  211 paragraphs  205 lines  205 benches  199 drawn  199.3 ±  3.5 ( 209) z -0.09 placebo -0.66
+    set   still  211 paragraphs  236 lines  327 benches  261 drawn  266.6 ±  4.7 ( 282) z -1.18 placebo +0.09
+15.3.3.63          ceiling  469 of 1135
+    next  still  213 paragraphs  207 lines  205 benches  202 drawn  202.2 ±  3.9 ( 215) z -0.05 placebo -1.35
+    set   still  213 paragraphs  244 lines  330 benches  265 drawn  271.2 ±  4.7 ( 287) z -1.31 placebo +0.38
+15.3.3.78          ceiling  476 of 1135
+    next  still  234 paragraphs  213 lines  213 benches  209 drawn  214.7 ±  3.9 ( 226) z -1.47 placebo +1.11
+    set   still  234 paragraphs  252 lines  335 benches  273 drawn  280.3 ±  4.6 ( 294) z -1.59 placebo -0.06
+15.3.34.13         ceiling  469 of 1135
+    next  still  228 paragraphs  209 lines  211 benches  210 drawn  210.6 ±  4.5 ( 226) z -0.13 placebo -0.81
+    set   still  228 paragraphs  239 lines  326 benches  262 drawn  272.2 ±  4.3 ( 288) z -2.40 placebo +0.42
+15.3.34.15         ceiling  468 of 1135
+    next  still  225 paragraphs  208 lines  209 benches  208 drawn  209.1 ±  4.3 ( 224) z -0.25 placebo -0.72
+    set   still  225 paragraphs  237 lines  326 benches  261 drawn  271.0 ±  4.3 ( 288) z -2.31 placebo +0.47
+15.3.34.30         ceiling  471 of 1135
+    next  still  216 paragraphs  203 lines  197 benches  195 drawn  200.7 ±  3.9 ( 215) z -1.44 placebo -0.17
+    set   still  216 paragraphs  238 lines  323 benches  258 drawn  267.4 ±  4.9 ( 283) z -1.93 placebo +0.75
+15.3.34.45         ceiling  468 of 1135
+    next  still  215 paragraphs  208 lines  198 benches  195 drawn  198.4 ±  3.9 ( 209) z -0.89 placebo +0.14
+    set   still  215 paragraphs  238 lines  323 benches  256 drawn  265.8 ±  3.9 ( 276) z -2.51 placebo +1.61
+15.3.34.47         ceiling  468 of 1135
+    next  still  210 paragraphs  207 lines  193 benches  195 drawn  196.3 ±  4.2 ( 207) z -0.32 placebo +0.63
+    set   still  210 paragraphs  235 lines  321 benches  254 drawn  262.4 ±  3.9 ( 273) z -2.16 placebo +0.93
+15.3.34.62         ceiling  472 of 1135
+    next  still  223 paragraphs  207 lines  199 benches  199 drawn  202.4 ±  4.5 ( 217) z -0.76 placebo +0.14
+    set   still  223 paragraphs  240 lines  328 benches  256 drawn  269.1 ±  4.6 ( 285) z -2.83 placebo +0.63
+15.3.34.77         ceiling  471 of 1135
+    next  still  217 paragraphs  201 lines  197 benches  193 drawn  200.2 ±  4.8 ( 215) z -1.51 placebo -0.46
+    set   still  217 paragraphs  239 lines  323 benches  253 drawn  266.4 ±  4.6 ( 281) z -2.88 placebo +0.57
+15.3.34.79         ceiling  471 of 1135
+    next  still  215 paragraphs  199 lines  193 benches  188 drawn  198.0 ±  4.6 ( 213) z -2.17 placebo -0.44
+    set   still  215 paragraphs  237 lines  322 benches  254 drawn  264.7 ±  4.6 ( 281) z -2.32 placebo +0.92
+15.3.4.14          ceiling  475 of 1135
+    next  still  222 paragraphs  210 lines  198 benches  209 drawn  203.1 ±  4.6 ( 221) z +1.27 placebo -0.02
+    set   still  222 paragraphs  238 lines  327 benches  268 drawn  269.8 ±  4.2 ( 283) z -0.44 placebo +0.04
+15.3.4.29          ceiling  479 of 1135
+    next  still  236 paragraphs  208 lines  204 benches  202 drawn  207.8 ±  5.4 ( 228) z -1.06 placebo +0.42
+    set   still  236 paragraphs  252 lines  334 benches  267 drawn  278.5 ±  4.6 ( 293) z -2.52 placebo +0.54
+15.3.4.31          ceiling  478 of 1135
+    next  still  233 paragraphs  208 lines  203 benches  202 drawn  206.3 ±  5.5 ( 225) z -0.78 placebo +0.12
+    set   still  233 paragraphs  250 lines  329 benches  265 drawn  275.8 ±  4.4 ( 290) z -2.47 placebo +0.50
+15.3.4.46          ceiling  473 of 1135
+    next  still  209 paragraphs  205 lines  197 benches  203 drawn  198.9 ±  4.0 ( 215) z +1.04 placebo -0.48
+    set   still  209 paragraphs  238 lines  323 benches  260 drawn  264.4 ±  4.0 ( 277) z -1.12 placebo +0.14
+15.3.4.61          ceiling  466 of 1135
+    next  still  202 paragraphs  200 lines  197 benches  195 drawn  194.1 ±  3.3 ( 202) z +0.27 placebo -1.26
+    set   still  202 paragraphs  230 lines  321 benches  255 drawn  260.6 ±  4.5 ( 276) z -1.25 placebo +0.52
+15.3.4.63          ceiling  465 of 1135
+    next  still  204 paragraphs  201 lines  196 benches  196 drawn  196.2 ±  3.5 ( 206) z -0.07 placebo -1.49
+    set   still  204 paragraphs  238 lines  322 benches  259 drawn  264.6 ±  4.5 ( 280) z -1.24 placebo +0.53
+15.3.4.78          ceiling  478 of 1135
+    next  still  229 paragraphs  207 lines  209 benches  204 drawn  210.3 ±  3.9 ( 222) z -1.62 placebo +0.95
+    set   still  229 paragraphs  248 lines  334 benches  269 drawn  276.2 ±  4.5 ( 290) z -1.62 placebo -0.28
+15.4.101.50        ceiling  462 of 1135
+    next  still  208 paragraphs  183 lines  174 benches  180 drawn  179.2 ±  5.6 ( 201) z +0.15 placebo -0.21
+    set   still  208 paragraphs  231 lines  309 benches  255 drawn  254.8 ±  4.1 ( 265) z +0.05 placebo -0.43
+15.4.119.50        ceiling  476 of 1135
+    next  still  244 paragraphs  215 lines  210 benches  210 drawn  214.1 ±  5.3 ( 231) z -0.77 placebo -1.73
+    set   still  244 paragraphs  256 lines  334 benches  276 drawn  280.2 ±  3.9 ( 292) z -1.06 placebo -0.04
+15.4.150.66        ceiling  442 of 1135
+    next  still  172 paragraphs  170 lines  175 benches  167 drawn  166.9 ±  4.1 ( 178) z +0.03 placebo +0.28
+    set   still  172 paragraphs  197 lines  285 benches  216 drawn  224.7 ±  4.4 ( 238) z -1.99 placebo +0.54
+15.4.183.50        ceiling  475 of 1135
+    next  still  249 paragraphs  220 lines  206 benches  211 drawn  215.0 ±  5.8 ( 232) z -0.68 placebo +0.01
+    set   still  249 paragraphs  263 lines  340 benches  284 drawn  286.2 ±  4.0 ( 297) z -0.54 placebo -0.55
+15.4.214.52        ceiling  473 of 1135
+    next  still  236 paragraphs  208 lines  201 benches  197 drawn  201.3 ±  5.5 ( 222) z -0.79 placebo -1.16
+    set   still  236 paragraphs  248 lines  324 benches  263 drawn  268.9 ±  3.7 ( 279) z -1.61 placebo +1.11
+15.4.221.66        ceiling  444 of 1135
+    next  still  190 paragraphs  182 lines  178 benches  180 drawn  178.5 ±  4.2 ( 192) z +0.35 placebo +1.57
+    set   still  190 paragraphs  214 lines  300 benches  231 drawn  237.9 ±  4.0 ( 250) z -1.74 placebo +1.53
+15.4.237.66        ceiling  445 of 1135
+    next  still  177 paragraphs  178 lines  185 benches  175 drawn  175.1 ±  3.9 ( 189) z -0.03 placebo +0.23
+    set   still  177 paragraphs  203 lines  291 benches  221 drawn  229.5 ±  3.9 ( 240) z -2.18 placebo +0.91
+15.4.246.66        ceiling  449 of 1135
+    next  still  178 paragraphs  170 lines  180 benches  166 drawn  170.0 ±  3.8 ( 183) z -1.04 placebo +0.00
+    set   still  178 paragraphs  196 lines  290 benches  220 drawn  226.3 ±  3.8 ( 235) z -1.66 placebo +0.45
+15.4.253.66        ceiling  450 of 1135
+    next  still  179 paragraphs  173 lines  170 benches  173 drawn  170.6 ±  4.0 ( 182) z +0.61 placebo +0.87
+    set   still  179 paragraphs  204 lines  289 benches  220 drawn  230.5 ±  3.8 ( 241) z -2.76 placebo +1.19
+15.4.285.52        ceiling  479 of 1135
+    next  still  236 paragraphs  212 lines  208 benches  208 drawn  213.7 ±  4.6 ( 228) z -1.23 placebo +1.38
+    set   still  236 paragraphs  263 lines  336 benches  276 drawn  281.6 ±  4.2 ( 295) z -1.34 placebo +1.78
+15.4.286.50        ceiling  479 of 1135
+    next  still  247 paragraphs  219 lines  214 benches  222 drawn  225.1 ±  5.1 ( 242) z -0.61 placebo +0.37
+    set   still  247 paragraphs  276 lines  346 benches  290 drawn  291.4 ±  3.9 ( 305) z -0.36 placebo +0.66
+15.4.286.66        ceiling  462 of 1135
+    next  still  194 paragraphs  192 lines  198 benches  182 drawn  186.8 ±  4.5 ( 205) z -1.05 placebo +0.94
+    set   still  194 paragraphs  219 lines  306 benches  237 drawn  246.2 ±  4.0 ( 258) z -2.30 placebo +0.72
+15.4.287.66        ceiling  460 of 1135
+    next  still  194 paragraphs  192 lines  198 benches  182 drawn  187.3 ±  4.4 ( 205) z -1.19 placebo +1.07
+    set   still  194 paragraphs  221 lines  306 benches  237 drawn  246.9 ±  4.0 ( 258) z -2.51 placebo +1.28
+15.4.293.52        ceiling  480 of 1135
+    next  still  232 paragraphs  209 lines  206 benches  214 drawn  210.7 ±  3.9 ( 222) z +0.83 placebo -0.45
+    set   still  232 paragraphs  248 lines  333 benches  267 drawn  275.6 ±  4.2 ( 287) z -2.08 placebo +0.81
+15.4.294.52        ceiling  474 of 1135
+    next  still  234 paragraphs  209 lines  205 benches  211 drawn  208.8 ±  4.2 ( 220) z +0.54 placebo -0.42
+    set   still  234 paragraphs  248 lines  327 benches  264 drawn  273.8 ±  4.0 ( 287) z -2.43 placebo +0.55
+15.4.295.50        ceiling  475 of 1135
+    next  still  245 paragraphs  218 lines  207 benches  219 drawn  213.7 ±  4.7 ( 230) z +1.14 placebo +0.50
+    set   still  245 paragraphs  258 lines  333 benches  275 drawn  282.6 ±  4.1 ( 294) z -1.85 placebo +0.85
+15.4.295.66        ceiling  465 of 1135
+    next  still  194 paragraphs  183 lines  181 benches  181 drawn  183.6 ±  4.3 ( 204) z -0.60 placebo +1.04
+    set   still  194 paragraphs  221 lines  301 benches  235 drawn  246.0 ±  4.2 ( 258) z -2.63 placebo +0.25
+15.4.301.52        ceiling  478 of 1135
+    next  still  235 paragraphs  213 lines  202 benches  203 drawn  207.7 ±  5.0 ( 225) z -0.94 placebo -1.55
+    set   still  235 paragraphs  260 lines  338 benches  277 drawn  281.4 ±  4.1 ( 292) z -1.07 placebo +0.86
+15.4.302.50        ceiling  479 of 1135
+    next  still  246 paragraphs  214 lines  206 benches  209 drawn  213.7 ±  5.3 ( 232) z -0.88 placebo -1.07
+    set   still  246 paragraphs  264 lines  338 benches  282 drawn  284.8 ±  4.0 ( 295) z -0.70 placebo -0.20
+15.4.302.66        ceiling  465 of 1135
+    next  still  193 paragraphs  184 lines  187 benches  180 drawn  181.9 ±  3.8 ( 195) z -0.50 placebo +1.10
+    set   still  193 paragraphs  216 lines  307 benches  238 drawn  245.0 ±  4.2 ( 258) z -1.64 placebo +0.72
+15.4.303.52        ceiling  481 of 1135
+    next  still  235 paragraphs  211 lines  201 benches  202 drawn  207.3 ±  5.0 ( 225) z -1.06 placebo -1.67
+    set   still  235 paragraphs  258 lines  337 benches  276 drawn  281.1 ±  4.0 ( 291) z -1.27 placebo +0.98
+15.4.309.50        ceiling  479 of 1135
+    next  still  221 paragraphs  213 lines  200 benches  204 drawn  202.3 ±  4.0 ( 213) z +0.42 placebo -1.57
+    set   still  221 paragraphs  248 lines  327 benches  266 drawn  273.5 ±  4.7 ( 285) z -1.60 placebo +1.39
+15.4.309.66        ceiling  469 of 1135
+    next  still  209 paragraphs  197 lines  195 benches  187 drawn  193.0 ±  4.5 ( 207) z -1.34 placebo -0.22
+    set   still  209 paragraphs  235 lines  316 benches  250 drawn  259.2 ±  4.4 ( 272) z -2.09 placebo +0.19
+15.4.310.52        ceiling  479 of 1135
+    next  still  209 paragraphs  201 lines  194 benches  197 drawn  195.8 ±  3.7 ( 207) z +0.32 placebo +0.32
+    set   still  209 paragraphs  234 lines  321 benches  258 drawn  264.2 ±  4.5 ( 275) z -1.40 placebo +1.53
+15.4.311.50        ceiling  478 of 1135
+    next  still  215 paragraphs  208 lines  197 benches  205 drawn  200.9 ±  3.9 ( 215) z +1.06 placebo -1.52
+    set   still  215 paragraphs  243 lines  327 benches  263 drawn  270.3 ±  4.7 ( 283) z -1.54 placebo +1.20
+15.4.311.66        ceiling  470 of 1135
+    next  still  204 paragraphs  198 lines  192 benches  184 drawn  190.2 ±  4.3 ( 206) z -1.43 placebo -0.50
+    set   still  204 paragraphs  231 lines  314 benches  246 drawn  254.9 ±  4.3 ( 267) z -2.08 placebo +0.25
+15.4.317.52        ceiling  477 of 1135
+    next  still  233 paragraphs  209 lines  209 benches  212 drawn  209.0 ±  3.7 ( 220) z +0.79 placebo -0.55
+    set   still  233 paragraphs  249 lines  336 benches  269 drawn  275.3 ±  4.4 ( 288) z -1.43 placebo -0.07
+15.4.318.50        ceiling  475 of 1135
+    next  still  245 paragraphs  217 lines  217 benches  222 drawn  218.5 ±  4.1 ( 229) z +0.85 placebo -0.61
+    set   still  245 paragraphs  259 lines  341 benches  278 drawn  283.2 ±  4.3 ( 297) z -1.21 placebo +0.19
+15.4.318.66        ceiling  460 of 1135
+    next  still  196 paragraphs  185 lines  181 benches  182 drawn  183.4 ±  4.2 ( 204) z -0.34 placebo +0.14
+    set   still  196 paragraphs  222 lines  302 benches  236 drawn  247.3 ±  4.1 ( 259) z -2.72 placebo +0.66
+15.4.319.52        ceiling  477 of 1135
+    next  still  233 paragraphs  211 lines  210 benches  218 drawn  212.2 ±  3.7 ( 223) z +1.56 placebo -0.60
+    set   still  233 paragraphs  249 lines  337 benches  272 drawn  276.7 ±  4.3 ( 288) z -1.11 placebo +0.53
+15.4.93.52         ceiling  453 of 1135
+    next  still  213 paragraphs  181 lines  181 benches  181 drawn  181.9 ±  5.2 ( 201) z -0.18 placebo +0.60
+    set   still  213 paragraphs  225 lines  302 benches  244 drawn  249.8 ±  3.9 ( 261) z -1.49 placebo +0.55
+16.3.3.13          ceiling  474 of 1135
+    next  still  219 paragraphs  209 lines  206 benches  199 drawn  202.5 ±  4.4 ( 220) z -0.80 placebo -0.57
+    set   still  219 paragraphs  235 lines  328 benches  262 drawn  268.0 ±  4.4 ( 283) z -1.35 placebo +0.00
+16.3.3.15          ceiling  474 of 1135
+    next  still  234 paragraphs  215 lines  209 benches  206 drawn  209.8 ±  5.1 ( 228) z -0.76 placebo -0.96
+    set   still  234 paragraphs  248 lines  332 benches  269 drawn  276.5 ±  4.4 ( 290) z -1.70 placebo -0.11
+16.3.3.46          ceiling  477 of 1135
+    next  still  230 paragraphs  208 lines  203 benches  200 drawn  206.8 ±  5.3 ( 223) z -1.29 placebo -0.16
+    set   still  230 paragraphs  251 lines  332 benches  265 drawn  276.4 ±  4.5 ( 291) z -2.54 placebo +0.36
+16.3.3.61          ceiling  474 of 1135
+    next  still  236 paragraphs  211 lines  207 benches  212 drawn  212.2 ±  4.4 ( 229) z -0.06 placebo -0.06
+    set   still  236 paragraphs  249 lines  333 benches  276 drawn  280.6 ±  4.3 ( 293) z -1.07 placebo +0.31
+16.3.3.63          ceiling  474 of 1135
+    next  still  236 paragraphs  210 lines  207 benches  212 drawn  212.4 ±  4.5 ( 227) z -0.08 placebo -0.53
+    set   still  236 paragraphs  249 lines  333 benches  275 drawn  280.4 ±  4.4 ( 293) z -1.24 placebo +0.14
+16.3.3.78          ceiling  472 of 1135
+    next  still  232 paragraphs  218 lines  214 benches  218 drawn  214.5 ±  4.6 ( 226) z +0.76 placebo -0.11
+    set   still  232 paragraphs  253 lines  336 benches  278 drawn  281.1 ±  4.1 ( 292) z -0.76 placebo -0.04
+16.3.34.13         ceiling  471 of 1135
+    next  still  231 paragraphs  215 lines  201 benches  203 drawn  205.4 ±  5.3 ( 225) z -0.46 placebo -0.65
+    set   still  231 paragraphs  246 lines  326 benches  261 drawn  270.2 ±  4.3 ( 287) z -2.14 placebo -1.22
+16.3.34.15         ceiling  471 of 1135
+    next  still  222 paragraphs  208 lines  199 benches  196 drawn  202.2 ±  4.8 ( 218) z -1.29 placebo -0.67
+    set   still  222 paragraphs  239 lines  325 benches  258 drawn  267.6 ±  4.7 ( 285) z -2.05 placebo -0.55
+16.3.34.46         ceiling  469 of 1135
+    next  still  215 paragraphs  203 lines  196 benches  193 drawn  199.5 ±  4.1 ( 214) z -1.59 placebo -0.37
+    set   still  215 paragraphs  238 lines  321 benches  255 drawn  266.7 ±  4.8 ( 282) z -2.43 placebo +0.48
+16.3.34.61         ceiling  468 of 1135
+    next  still  222 paragraphs  206 lines  203 benches  210 drawn  206.3 ±  3.9 ( 217) z +0.96 placebo -0.07
+    set   still  222 paragraphs  235 lines  322 benches  261 drawn  268.8 ±  4.4 ( 282) z -1.78 placebo +0.05
+16.3.34.63         ceiling  467 of 1135
+    next  still  224 paragraphs  207 lines  205 benches  209 drawn  208.5 ±  4.1 ( 221) z +0.12 placebo -0.37
+    set   still  224 paragraphs  237 lines  321 benches  260 drawn  269.0 ±  4.3 ( 280) z -2.09 placebo +0.46
+16.3.34.78         ceiling  469 of 1135
+    next  still  221 paragraphs  212 lines  201 benches  208 drawn  204.4 ±  4.4 ( 219) z +0.83 placebo -0.31
+    set   still  221 paragraphs  239 lines  326 benches  259 drawn  269.2 ±  4.5 ( 284) z -2.25 placebo +0.85
+16.3.4.13          ceiling  478 of 1135
+    next  still  212 paragraphs  197 lines  199 benches  195 drawn  197.5 ±  4.1 ( 214) z -0.59 placebo -0.60
+    set   still  212 paragraphs  232 lines  322 benches  257 drawn  263.1 ±  4.4 ( 277) z -1.40 placebo +0.43
+16.3.4.15          ceiling  478 of 1135
+    next  still  221 paragraphs  204 lines  203 benches  200 drawn  202.3 ±  4.2 ( 220) z -0.54 placebo -0.54
+    set   still  221 paragraphs  239 lines  326 benches  263 drawn  268.7 ±  4.2 ( 281) z -1.34 placebo +0.79
+16.3.4.46          ceiling  479 of 1135
+    next  still  233 paragraphs  208 lines  203 benches  202 drawn  206.4 ±  5.4 ( 225) z -0.82 placebo +0.10
+    set   still  233 paragraphs  251 lines  333 benches  266 drawn  276.9 ±  4.5 ( 291) z -2.43 placebo +0.46
+16.3.4.61          ceiling  474 of 1135
+    next  still  233 paragraphs  206 lines  202 benches  205 drawn  205.8 ±  4.8 ( 226) z -0.17 placebo -0.58
+    set   still  233 paragraphs  247 lines  329 benches  271 drawn  276.3 ±  4.0 ( 288) z -1.31 placebo -0.32
+16.3.4.63          ceiling  474 of 1135
+    next  still  235 paragraphs  205 lines  202 benches  205 drawn  206.0 ±  5.0 ( 223) z -0.20 placebo -1.41
+    set   still  235 paragraphs  247 lines  329 benches  272 drawn  277.3 ±  4.0 ( 289) z -1.32 placebo -0.58
+16.3.4.78          ceiling  473 of 1135
+    next  still  226 paragraphs  212 lines  206 benches  212 drawn  209.5 ±  4.9 ( 222) z +0.51 placebo -0.92
+    set   still  226 paragraphs  247 lines  329 benches  270 drawn  275.0 ±  3.9 ( 287) z -1.27 placebo +0.53
+16.4.119.35        ceiling  471 of 1135
+    next  still  244 paragraphs  212 lines  209 benches  209 drawn  214.1 ±  5.0 ( 230) z -1.02 placebo -1.64
+    set   still  244 paragraphs  255 lines  327 benches  274 drawn  275.6 ±  3.6 ( 285) z -0.45 placebo -1.01
+16.4.174.35        ceiling  462 of 1135
+    next  still  248 paragraphs  207 lines  200 benches  203 drawn  210.3 ±  5.4 ( 229) z -1.34 placebo +0.50
+    set   still  248 paragraphs  262 lines  323 benches  276 drawn  277.7 ±  3.2 ( 286) z -0.54 placebo +0.09
+16.4.221.35        ceiling  459 of 1135
+    next  still  245 paragraphs  204 lines  198 benches  202 drawn  207.2 ±  5.4 ( 226) z -0.96 placebo -0.78
+    set   still  245 paragraphs  257 lines  324 benches  272 drawn  275.2 ±  3.5 ( 284) z -0.92 placebo -0.05
+16.4.246.35        ceiling  460 of 1135
+    next  still  212 paragraphs  191 lines  195 benches  186 drawn  187.3 ±  4.5 ( 204) z -0.29 placebo +0.81
+    set   still  212 paragraphs  226 lines  313 benches  254 drawn  254.0 ±  3.9 ( 265) z +0.00 placebo +0.00
+16.4.285.35        ceiling  478 of 1135
+    next  still  225 paragraphs  209 lines  204 benches  203 drawn  205.3 ±  4.1 ( 216) z -0.56 placebo -1.30
+    set   still  225 paragraphs  251 lines  332 benches  270 drawn  272.6 ±  4.2 ( 282) z -0.61 placebo -0.37
+16.4.287.35        ceiling  475 of 1135
+    next  still  209 paragraphs  202 lines  200 benches  202 drawn  200.4 ±  4.0 ( 214) z +0.40 placebo -0.35
+    set   still  209 paragraphs  237 lines  324 benches  262 drawn  265.4 ±  4.4 ( 277) z -0.79 placebo -0.10
+16.4.294.35        ceiling  476 of 1135
+    next  still  237 paragraphs  206 lines  211 benches  203 drawn  206.7 ±  5.5 ( 235) z -0.67 placebo +0.06
+    set   still  237 paragraphs  257 lines  333 benches  274 drawn  276.3 ±  4.0 ( 286) z -0.57 placebo +1.19
+16.4.301.35        ceiling  470 of 1135
+    next  still  212 paragraphs  201 lines  200 benches  204 drawn  199.9 ±  3.8 ( 218) z +1.07 placebo +0.03
+    set   still  212 paragraphs  235 lines  316 benches  253 drawn  259.7 ±  4.1 ( 273) z -1.63 placebo +0.08
+16.4.303.35        ceiling  469 of 1135
+    next  still  212 paragraphs  201 lines  201 benches  205 drawn  199.9 ±  3.8 ( 218) z +1.32 placebo +0.02
+    set   still  212 paragraphs  235 lines  315 benches  253 drawn  259.5 ±  4.0 ( 272) z -1.62 placebo +0.12
+16.4.310.35        ceiling  470 of 1135
+    next  still  230 paragraphs  210 lines  209 benches  205 drawn  209.2 ±  4.3 ( 224) z -0.96 placebo -0.04
+    set   still  230 paragraphs  249 lines  322 benches  264 drawn  271.4 ±  3.9 ( 281) z -1.89 placebo -0.61
+16.4.317.35        ceiling  475 of 1135
+    next  still  233 paragraphs  215 lines  214 benches  205 drawn  210.5 ±  4.9 ( 229) z -1.12 placebo +1.34
+    set   still  233 paragraphs  255 lines  333 benches  271 drawn  273.2 ±  4.1 ( 284) z -0.54 placebo +0.93
+16.4.319.35        ceiling  476 of 1135
+    next  still  232 paragraphs  216 lines  214 benches  205 drawn  210.7 ±  4.8 ( 229) z -1.19 placebo +1.12
+    set   still  232 paragraphs  255 lines  332 benches  270 drawn  273.5 ±  4.3 ( 285) z -0.83 placebo +1.05
+16.4.93.35         ceiling  448 of 1135
+    next  still  222 paragraphs  185 lines  188 benches  188 drawn  187.3 ±  5.6 ( 205) z +0.12 placebo +0.84
+    set   still  222 paragraphs  231 lines  305 benches  250 drawn  252.5 ±  3.6 ( 263) z -0.69 placebo -0.41
+17.3.3.14          ceiling  478 of 1135
+    next  still  239 paragraphs  225 lines  222 benches  225 drawn  222.3 ±  4.3 ( 232) z +0.64 placebo -0.30
+    set   still  239 paragraphs  255 lines  342 benches  279 drawn  286.0 ±  4.5 ( 299) z -1.55 placebo -0.45
+17.3.3.29          ceiling  475 of 1135
+    next  still  235 paragraphs  216 lines  209 benches  206 drawn  210.1 ±  5.1 ( 228) z -0.82 placebo -0.82
+    set   still  235 paragraphs  248 lines  331 benches  268 drawn  276.4 ±  4.4 ( 290) z -1.93 placebo -0.33
+17.3.3.31          ceiling  475 of 1135
+    next  still  239 paragraphs  220 lines  212 benches  209 drawn  211.9 ±  5.6 ( 232) z -0.52 placebo -0.35
+    set   still  239 paragraphs  252 lines  332 benches  271 drawn  279.0 ±  4.4 ( 291) z -1.80 placebo -0.22
+17.3.3.62          ceiling  474 of 1135
+    next  still  220 paragraphs  212 lines  200 benches  211 drawn  204.6 ±  4.7 ( 222) z +1.35 placebo -0.75
+    set   still  220 paragraphs  247 lines  333 benches  269 drawn  273.0 ±  4.2 ( 284) z -0.95 placebo -0.00
+17.3.3.78          ceiling  477 of 1135
+    next  still  239 paragraphs  215 lines  205 benches  206 drawn  210.2 ±  5.2 ( 228) z -0.81 placebo +0.35
+    set   still  239 paragraphs  253 lines  336 benches  273 drawn  279.9 ±  4.6 ( 293) z -1.51 placebo +0.23
+17.3.34.13         ceiling  469 of 1135
+    next  still  224 paragraphs  210 lines  198 benches  201 drawn  203.3 ±  4.4 ( 217) z -0.53 placebo +0.39
+    set   still  224 paragraphs  237 lines  323 benches  260 drawn  269.6 ±  4.4 ( 283) z -2.19 placebo +0.31
+17.3.34.15         ceiling  469 of 1135
+    next  still  223 paragraphs  210 lines  198 benches  198 drawn  203.0 ±  4.2 ( 216) z -1.21 placebo -0.00
+    set   still  223 paragraphs  237 lines  324 benches  261 drawn  269.8 ±  4.5 ( 283) z -1.95 placebo +0.05
+17.3.34.30         ceiling  472 of 1135
+    next  still  225 paragraphs  213 lines  202 benches  201 drawn  206.6 ±  4.8 ( 219) z -1.17 placebo -0.34
+    set   still  225 paragraphs  240 lines  326 benches  261 drawn  270.3 ±  4.6 ( 288) z -2.01 placebo +0.15
+17.3.34.61         ceiling  470 of 1135
+    next  still  206 paragraphs  203 lines  196 benches  196 drawn  196.2 ±  4.2 ( 211) z -0.05 placebo -0.53
+    set   still  206 paragraphs  235 lines  322 benches  251 drawn  261.5 ±  4.3 ( 276) z -2.42 placebo +1.06
+17.3.34.63         ceiling  470 of 1135
+    next  still  206 paragraphs  203 lines  195 benches  196 drawn  196.0 ±  4.2 ( 209) z +0.00 placebo -0.24
+    set   still  206 paragraphs  234 lines  322 benches  250 drawn  261.3 ±  4.3 ( 275) z -2.62 placebo +1.09
+17.3.34.78         ceiling  472 of 1135
+    next  still  222 paragraphs  205 lines  199 benches  198 drawn  203.3 ±  4.5 ( 217) z -1.20 placebo -0.08
+    set   still  222 paragraphs  239 lines  327 benches  256 drawn  268.4 ±  4.7 ( 285) z -2.61 placebo +0.56
+17.3.4.13          ceiling  478 of 1135
+    next  still  237 paragraphs  218 lines  217 benches  219 drawn  216.1 ±  4.2 ( 228) z +0.69 placebo -0.75
+    set   still  237 paragraphs  251 lines  336 benches  278 drawn  280.6 ±  4.3 ( 293) z -0.59 placebo -0.83
+17.3.4.15          ceiling  478 of 1135
+    next  still  236 paragraphs  218 lines  217 benches  218 drawn  216.0 ±  4.2 ( 228) z +0.48 placebo -0.72
+    set   still  236 paragraphs  251 lines  336 benches  278 drawn  280.6 ±  4.3 ( 292) z -0.59 placebo -0.83
+17.3.4.30          ceiling  478 of 1135
+    next  still  226 paragraphs  200 lines  194 benches  196 drawn  199.0 ±  4.9 ( 218) z -0.61 placebo +0.84
+    set   still  226 paragraphs  239 lines  323 benches  262 drawn  267.7 ±  4.3 ( 280) z -1.33 placebo +1.23
+17.3.4.61          ceiling  477 of 1135
+    next  still  222 paragraphs  204 lines  201 benches  203 drawn  201.2 ±  3.8 ( 217) z +0.48 placebo -0.31
+    set   still  222 paragraphs  241 lines  329 benches  263 drawn  269.6 ±  4.0 ( 281) z -1.67 placebo +0.09
+17.3.4.63          ceiling  477 of 1135
+    next  still  212 paragraphs  203 lines  196 benches  203 drawn  197.4 ±  4.0 ( 213) z +1.37 placebo -1.11
+    set   still  212 paragraphs  238 lines  325 benches  260 drawn  264.6 ±  4.1 ( 276) z -1.12 placebo +0.35
+17.3.4.79          ceiling  474 of 1135
+    next  still  222 paragraphs  206 lines  197 benches  201 drawn  201.5 ±  4.4 ( 218) z -0.11 placebo +0.12
+    set   still  222 paragraphs  241 lines  329 benches  260 drawn  268.2 ±  4.2 ( 281) z -1.96 placebo +1.15
+17.4.101.3         ceiling  444 of 1135
+    next  still  173 paragraphs  157 lines  156 benches  158 drawn  157.7 ±  4.3 ( 173) z +0.08 placebo +0.08
+    set   still  173 paragraphs  197 lines  286 benches  226 drawn  226.5 ±  4.2 ( 237) z -0.13 placebo +1.08
+17.4.142.3         ceiling  447 of 1135
+    next  still  171 paragraphs  166 lines  158 benches  160 drawn  159.9 ±  4.2 ( 175) z +0.03 placebo +1.46
+    set   still  171 paragraphs  195 lines  285 benches  219 drawn  225.4 ±  4.4 ( 238) z -1.44 placebo +0.81
+17.4.159.19        ceiling  452 of 1135
+    next  still  183 paragraphs  187 lines  186 benches  178 drawn  179.6 ±  4.4 ( 194) z -0.36 placebo -1.74
+    set   still  183 paragraphs  214 lines  296 benches  236 drawn  238.4 ±  4.2 ( 252) z -0.57 placebo +0.15
+17.4.214.19        ceiling  451 of 1135
+    next  still  182 paragraphs  188 lines  183 benches  180 drawn  180.2 ±  4.4 ( 194) z -0.05 placebo -1.19
+    set   still  182 paragraphs  213 lines  298 benches  237 drawn  237.0 ±  4.2 ( 251) z -0.01 placebo +1.42
+17.4.237.19        ceiling  439 of 1135
+    next  still  169 paragraphs  174 lines  180 benches  168 drawn  175.1 ±  4.1 ( 189) z -1.73 placebo +0.70
+    set   still  169 paragraphs  204 lines  292 benches  225 drawn  230.8 ±  4.7 ( 245) z -1.23 placebo +1.13
+17.4.253.3         ceiling  446 of 1135
+    next  still  182 paragraphs  173 lines  168 benches  172 drawn  171.3 ±  3.6 ( 183) z +0.19 placebo -0.64
+    set   still  182 paragraphs  208 lines  290 benches  231 drawn  236.0 ±  3.7 ( 245) z -1.37 placebo +0.81
+17.4.279.19        ceiling  450 of 1135
+    next  still  177 paragraphs  180 lines  180 benches  179 drawn  176.2 ±  4.5 ( 190) z +0.62 placebo -1.39
+    set   still  177 paragraphs  213 lines  295 benches  232 drawn  234.7 ±  4.0 ( 245) z -0.68 placebo +1.08
+17.4.285.3         ceiling  458 of 1135
+    next  still  192 paragraphs  187 lines  189 benches  191 drawn  188.4 ±  3.5 ( 200) z +0.74 placebo +1.90
+    set   still  192 paragraphs  219 lines  304 benches  247 drawn  250.4 ±  4.2 ( 260) z -0.82 placebo +1.08
+17.4.286.19        ceiling  458 of 1135
+    next  still  192 paragraphs  191 lines  196 benches  186 drawn  190.9 ±  4.1 ( 208) z -1.19 placebo +0.02
+    set   still  192 paragraphs  225 lines  316 benches  245 drawn  254.7 ±  4.7 ( 271) z -2.07 placebo +0.27
+17.4.286.50        ceiling  471 of 1135
+    next  still  234 paragraphs  215 lines  208 benches  215 drawn  214.5 ±  4.4 ( 226) z +0.11 placebo -0.12
+    set   still  234 paragraphs  256 lines  332 benches  275 drawn  281.1 ±  4.2 ( 293) z -1.47 placebo +0.69
+17.4.287.3         ceiling  459 of 1135
+    next  still  197 paragraphs  187 lines  189 benches  196 drawn  191.1 ±  3.5 ( 201) z +1.40 placebo +1.70
+    set   still  197 paragraphs  220 lines  305 benches  247 drawn  251.8 ±  4.1 ( 261) z -1.17 placebo +1.05
+17.4.293.19        ceiling  459 of 1135
+    next  still  189 paragraphs  188 lines  187 benches  182 drawn  187.6 ±  4.6 ( 202) z -1.21 placebo -0.78
+    set   still  189 paragraphs  222 lines  306 benches  245 drawn  250.1 ±  4.1 ( 266) z -1.22 placebo +0.23
+17.4.294.19        ceiling  460 of 1135
+    next  still  192 paragraphs  189 lines  187 benches  184 drawn  188.7 ±  4.7 ( 203) z -1.00 placebo -0.79
+    set   still  192 paragraphs  223 lines  306 benches  247 drawn  252.0 ±  4.2 ( 267) z -1.21 placebo +0.71
+17.4.295.19        ceiling  461 of 1135
+    next  still  190 paragraphs  188 lines  188 benches  182 drawn  187.8 ±  4.8 ( 202) z -1.23 placebo -0.81
+    set   still  190 paragraphs  222 lines  307 benches  245 drawn  250.9 ±  4.2 ( 266) z -1.39 placebo +0.50
+17.4.295.50        ceiling  470 of 1135
+    next  still  229 paragraphs  203 lines  209 benches  205 drawn  208.2 ±  3.9 ( 222) z -0.82 placebo -0.56
+    set   still  229 paragraphs  251 lines  326 benches  271 drawn  274.1 ±  4.2 ( 287) z -0.74 placebo -0.26
+17.4.302.19        ceiling  459 of 1135
+    next  still  198 paragraphs  202 lines  202 benches  189 drawn  195.3 ±  4.4 ( 216) z -1.42 placebo -0.51
+    set   still  198 paragraphs  231 lines  320 benches  249 drawn  260.3 ±  4.6 ( 277) z -2.42 placebo +1.03
+17.4.302.50        ceiling  473 of 1135
+    next  still  231 paragraphs  216 lines  210 benches  214 drawn  212.8 ±  4.0 ( 226) z +0.29 placebo -1.22
+    set   still  231 paragraphs  255 lines  332 benches  273 drawn  280.9 ±  4.3 ( 295) z -1.84 placebo +0.95
+17.4.303.3         ceiling  456 of 1135
+    next  still  196 paragraphs  190 lines  186 benches  195 drawn  189.4 ±  3.9 ( 206) z +1.42 placebo -0.36
+    set   still  196 paragraphs  220 lines  310 benches  244 drawn  249.5 ±  4.1 ( 259) z -1.34 placebo +1.10
+17.4.309.3         ceiling  458 of 1135
+    next  still  204 paragraphs  199 lines  203 benches  196 drawn  197.9 ±  3.5 ( 209) z -0.56 placebo +0.59
+    set   still  204 paragraphs  231 lines  313 benches  253 drawn  260.1 ±  4.5 ( 273) z -1.58 placebo +0.88
+17.4.310.3         ceiling  457 of 1135
+    next  still  204 paragraphs  200 lines  199 benches  195 drawn  196.2 ±  3.5 ( 206) z -0.35 placebo -0.92
+    set   still  204 paragraphs  229 lines  310 benches  251 drawn  257.6 ±  4.3 ( 269) z -1.52 placebo +0.55
+17.4.311.19        ceiling  459 of 1135
+    next  still  184 paragraphs  182 lines  184 benches  180 drawn  183.8 ±  4.2 ( 198) z -0.89 placebo -0.90
+    set   still  184 paragraphs  217 lines  308 benches  241 drawn  246.5 ±  4.4 ( 260) z -1.26 placebo +1.25
+17.4.311.50        ceiling  473 of 1135
+    next  still  211 paragraphs  195 lines  192 benches  193 drawn  197.2 ±  3.7 ( 209) z -1.13 placebo -0.06
+    set   still  211 paragraphs  240 lines  322 benches  264 drawn  267.3 ±  4.0 ( 277) z -0.83 placebo +0.94
+17.4.318.19        ceiling  458 of 1135
+    next  still  192 paragraphs  189 lines  186 benches  185 drawn  188.8 ±  4.7 ( 207) z -0.81 placebo -0.81
+    set   still  192 paragraphs  221 lines  310 benches  250 drawn  252.0 ±  4.4 ( 268) z -0.46 placebo +0.46
+17.4.318.50        ceiling  469 of 1135
+    next  still  222 paragraphs  198 lines  202 benches  206 drawn  205.2 ±  3.8 ( 219) z +0.22 placebo -0.05
+    set   still  222 paragraphs  243 lines  328 benches  266 drawn  270.2 ±  4.4 ( 283) z -0.97 placebo +1.09
+17.4.319.3         ceiling  457 of 1135
+    next  still  208 paragraphs  202 lines  197 benches  201 drawn  201.6 ±  3.1 ( 213) z -0.20 placebo -0.20
+    set   still  208 paragraphs  229 lines  314 benches  254 drawn  257.8 ±  4.3 ( 269) z -0.89 placebo +1.44
+17.4.86.19         ceiling  451 of 1135
+    next  still  182 paragraphs  188 lines  183 benches  180 drawn  180.3 ±  4.3 ( 194) z -0.08 placebo -1.25
+    set   still  182 paragraphs  217 lines  302 benches  239 drawn  239.7 ±  4.1 ( 253) z -0.17 placebo +1.05
+17.4.93.19         ceiling  427 of 1135
+    next  still  156 paragraphs  159 lines  163 benches  150 drawn  156.2 ±  4.0 ( 169) z -1.58 placebo -0.57
+    set   still  156 paragraphs  186 lines  277 benches  214 drawn  215.5 ±  4.5 ( 228) z -0.34 placebo +1.92
+18.3.3.14          ceiling  477 of 1135
+    next  still  233 paragraphs  218 lines  218 benches  211 drawn  214.7 ±  3.8 ( 228) z -0.98 placebo +0.07
+    set   still  233 paragraphs  250 lines  333 benches  271 drawn  277.6 ±  4.6 ( 292) z -1.42 placebo -0.13
+18.3.3.29          ceiling  472 of 1135
+    next  still  234 paragraphs  216 lines  210 benches  211 drawn  211.8 ±  4.6 ( 226) z -0.17 placebo +0.04
+    set   still  234 paragraphs  256 lines  336 benches  277 drawn  283.5 ±  4.0 ( 293) z -1.65 placebo -0.38
+18.3.3.31          ceiling  473 of 1135
+    next  still  234 paragraphs  216 lines  209 benches  211 drawn  211.5 ±  4.6 ( 226) z -0.10 placebo -0.10
+    set   still  234 paragraphs  257 lines  337 benches  277 drawn  283.7 ±  3.9 ( 293) z -1.69 placebo -0.68
+18.3.3.47          ceiling  477 of 1135
+    next  still  241 paragraphs  215 lines  213 benches  214 drawn  216.1 ±  4.3 ( 236) z -0.49 placebo +0.44
+    set   still  241 paragraphs  256 lines  338 benches  279 drawn  283.7 ±  4.5 ( 299) z -1.04 placebo -0.15
+18.3.3.78          ceiling  471 of 1135
+    next  still  228 paragraphs  217 lines  206 benches  209 drawn  208.2 ±  4.2 ( 222) z +0.18 placebo -1.00
+    set   still  228 paragraphs  252 lines  334 benches  273 drawn  278.1 ±  4.0 ( 290) z -1.25 placebo +0.24
+18.3.34.13         ceiling  472 of 1135
+    next  still  219 paragraphs  200 lines  197 benches  192 drawn  200.0 ±  4.3 ( 213) z -1.86 placebo -0.24
+    set   still  219 paragraphs  236 lines  325 benches  253 drawn  266.1 ±  4.8 ( 282) z -2.74 placebo -0.02
+18.3.34.15         ceiling  472 of 1135
+    next  still  216 paragraphs  200 lines  195 benches  192 drawn  199.2 ±  4.1 ( 210) z -1.73 placebo -0.52
+    set   still  216 paragraphs  235 lines  325 benches  252 drawn  264.8 ±  4.8 ( 282) z -2.67 placebo +0.05
+18.3.34.30         ceiling  466 of 1135
+    next  still  221 paragraphs  211 lines  197 benches  199 drawn  199.3 ±  4.6 ( 214) z -0.06 placebo +0.37
+    set   still  221 paragraphs  240 lines  324 benches  258 drawn  268.3 ±  4.1 ( 283) z -2.48 placebo +0.17
+18.3.34.45         ceiling  472 of 1135
+    next  still  218 paragraphs  200 lines  199 benches  196 drawn  200.1 ±  4.2 ( 212) z -0.96 placebo +0.22
+    set   still  218 paragraphs  239 lines  324 benches  259 drawn  267.5 ±  4.3 ( 282) z -1.98 placebo +1.06
+18.3.34.77         ceiling  466 of 1135
+    next  still  223 paragraphs  207 lines  194 benches  195 drawn  199.2 ±  4.4 ( 215) z -0.94 placebo +0.42
+    set   still  223 paragraphs  243 lines  324 benches  259 drawn  270.8 ±  4.0 ( 283) z -2.94 placebo +0.31
+18.3.34.79         ceiling  466 of 1135
+    next  still  223 paragraphs  209 lines  194 benches  195 drawn  199.5 ±  4.4 ( 216) z -1.02 placebo +0.57
+    set   still  223 paragraphs  243 lines  324 benches  259 drawn  270.7 ±  4.0 ( 283) z -2.93 placebo +0.31
+18.3.4.14          ceiling  479 of 1135
+    next  still  232 paragraphs  214 lines  215 benches  212 drawn  212.2 ±  3.8 ( 226) z -0.05 placebo -0.05
+    set   still  232 paragraphs  249 lines  335 benches  272 drawn  277.0 ±  4.5 ( 291) z -1.11 placebo +0.00
+18.3.4.29          ceiling  473 of 1135
+    next  still  230 paragraphs  207 lines  203 benches  206 drawn  206.8 ±  4.9 ( 220) z -0.16 placebo -0.57
+    set   still  230 paragraphs  250 lines  329 benches  272 drawn  277.6 ±  3.8 ( 288) z -1.49 placebo -0.16
+18.3.4.31          ceiling  474 of 1135
+    next  still  230 paragraphs  207 lines  203 benches  206 drawn  206.6 ±  4.9 ( 220) z -0.11 placebo -0.53
+    set   still  230 paragraphs  251 lines  330 benches  272 drawn  277.8 ±  3.7 ( 288) z -1.56 placebo -0.21
+18.3.4.47          ceiling  477 of 1135
+    next  still  237 paragraphs  207 lines  207 benches  202 drawn  208.4 ±  4.6 ( 230) z -1.40 placebo +0.13
+    set   still  237 paragraphs  251 lines  334 benches  275 drawn  279.3 ±  4.3 ( 295) z -0.99 placebo -0.76
+18.3.4.78          ceiling  473 of 1135
+    next  still  220 paragraphs  204 lines  198 benches  200 drawn  201.5 ±  4.1 ( 215) z -0.38 placebo -1.37
+    set   still  220 paragraphs  243 lines  325 benches  263 drawn  268.8 ±  3.8 ( 279) z -1.55 placebo +0.31
+18.4.101.3         ceiling  462 of 1135
+    next  still  178 paragraphs  168 lines  163 benches  161 drawn  162.3 ±  4.8 ( 179) z -0.27 placebo -0.90
+    set   still  178 paragraphs  210 lines  294 benches  234 drawn  238.8 ±  4.8 ( 253) z -1.00 placebo +0.66
+18.4.183.3         ceiling  470 of 1135
+    next  still  209 paragraphs  199 lines  191 benches  189 drawn  191.3 ±  4.4 ( 207) z -0.52 placebo +0.39
+    set   still  209 paragraphs  231 lines  325 benches  254 drawn  261.4 ±  4.7 ( 274) z -1.57 placebo +0.56
+18.4.221.3         ceiling  457 of 1135
+    next  still  208 paragraphs  195 lines  182 benches  187 drawn  187.4 ±  4.5 ( 202) z -0.09 placebo -0.54
+    set   still  208 paragraphs  233 lines  319 benches  253 drawn  257.6 ±  4.0 ( 267) z -1.14 placebo +1.86
+18.4.237.3         ceiling  453 of 1135
+    next  still  189 paragraphs  184 lines  188 benches  176 drawn  181.1 ±  4.4 ( 195) z -1.16 placebo -0.02
+    set   still  189 paragraphs  220 lines  303 benches  239 drawn  245.0 ±  4.4 ( 256) z -1.36 placebo +1.36
+18.4.253.3         ceiling  465 of 1135
+    next  still  192 paragraphs  186 lines  178 benches  175 drawn  177.7 ±  4.1 ( 192) z -0.65 placebo -1.39
+    set   still  192 paragraphs  225 lines  309 benches  245 drawn  253.4 ±  4.4 ( 264) z -1.93 placebo +0.83
+18.4.279.3         ceiling  464 of 1135
+    next  still  197 paragraphs  190 lines  178 benches  183 drawn  180.6 ±  4.9 ( 196) z +0.48 placebo +0.07
+    set   still  197 paragraphs  229 lines  317 benches  248 drawn  253.2 ±  4.2 ( 262) z -1.24 placebo +2.12
+18.4.286.3         ceiling  475 of 1135
+    next  still  199 paragraphs  198 lines  186 benches  192 drawn  190.6 ±  3.8 ( 203) z +0.36 placebo +0.10
+    set   still  199 paragraphs  236 lines  321 benches  255 drawn  262.6 ±  5.0 ( 275) z -1.53 placebo +1.08
+18.4.293.3         ceiling  477 of 1135
+    next  still  216 paragraphs  202 lines  199 benches  200 drawn  201.7 ±  4.0 ( 212) z -0.42 placebo -0.92
+    set   still  216 paragraphs  245 lines  333 benches  265 drawn  271.3 ±  4.4 ( 285) z -1.41 placebo +0.39
+18.4.295.3         ceiling  475 of 1135
+    next  still  215 paragraphs  201 lines  197 benches  198 drawn  198.0 ±  4.2 ( 211) z +0.01 placebo -0.71
+    set   still  215 paragraphs  242 lines  330 benches  260 drawn  267.9 ±  4.4 ( 280) z -1.79 placebo +0.71
+18.4.302.3         ceiling  469 of 1135
+    next  still  208 paragraphs  203 lines  198 benches  203 drawn  199.7 ±  4.0 ( 216) z +0.81 placebo +1.32
+    set   still  208 paragraphs  240 lines  324 benches  260 drawn  266.6 ±  5.0 ( 280) z -1.34 placebo +1.08
+18.4.309.3         ceiling  470 of 1135
+    next  still  220 paragraphs  208 lines  200 benches  203 drawn  201.0 ±  4.0 ( 214) z +0.51 placebo +0.51
+    set   still  220 paragraphs  247 lines  335 benches  265 drawn  271.3 ±  4.6 ( 286) z -1.38 placebo +0.59
+18.4.311.3         ceiling  470 of 1135
+    next  still  219 paragraphs  205 lines  191 benches  198 drawn  197.6 ±  4.1 ( 210) z +0.09 placebo +0.09
+    set   still  219 paragraphs  247 lines  333 benches  263 drawn  270.2 ±  4.5 ( 286) z -1.59 placebo +0.61
+18.4.318.3         ceiling  477 of 1135
+    next  still  216 paragraphs  205 lines  199 benches  199 drawn  203.0 ±  4.3 ( 215) z -0.94 placebo -0.70
+    set   still  216 paragraphs  247 lines  333 benches  268 drawn  272.9 ±  4.6 ( 286) z -1.09 placebo +0.67
+18.4.94.3          ceiling  461 of 1135
+    next  still  185 paragraphs  180 lines  178 benches  176 drawn  176.4 ±  5.2 ( 192) z -0.08 placebo +1.09
+    set   still  185 paragraphs  218 lines  301 benches  243 drawn  246.4 ±  4.4 ( 260) z -0.77 placebo +0.14
+19.3.3.14          ceiling  476 of 1135
+    next  still  219 paragraphs  210 lines  213 benches  203 drawn  204.0 ±  4.5 ( 220) z -0.22 placebo -1.79
+    set   still  219 paragraphs  240 lines  330 benches  265 drawn  269.5 ±  4.6 ( 285) z -0.96 placebo -0.53
+19.3.3.29          ceiling  477 of 1135
+    next  still  243 paragraphs  227 lines  225 benches  231 drawn  229.5 ±  4.4 ( 245) z +0.34 placebo +0.11
+    set   still  243 paragraphs  258 lines  348 benches  282 drawn  289.8 ±  4.3 ( 301) z -1.82 placebo +0.76
+19.3.3.31          ceiling  476 of 1135
+    next  still  244 paragraphs  226 lines  226 benches  231 drawn  229.4 ±  4.6 ( 245) z +0.34 placebo +0.13
+    set   still  244 paragraphs  259 lines  347 benches  282 drawn  290.3 ±  4.4 ( 302) z -1.88 placebo +0.61
+19.3.3.46          ceiling  477 of 1135
+    next  still  235 paragraphs  213 lines  208 benches  205 drawn  211.2 ±  4.4 ( 226) z -1.40 placebo +0.65
+    set   still  235 paragraphs  255 lines  335 benches  270 drawn  281.0 ±  4.6 ( 298) z -2.40 placebo -0.22
+19.3.3.61          ceiling  476 of 1135
+    next  still  230 paragraphs  220 lines  215 benches  222 drawn  217.5 ±  3.8 ( 227) z +1.17 placebo -0.67
+    set   still  230 paragraphs  251 lines  336 benches  276 drawn  282.0 ±  4.6 ( 295) z -1.31 placebo -0.23
+19.3.3.63          ceiling  476 of 1135
+    next  still  230 paragraphs  222 lines  215 benches  223 drawn  217.3 ±  3.8 ( 227) z +1.48 placebo -0.09
+    set   still  230 paragraphs  252 lines  338 benches  276 drawn  282.4 ±  4.5 ( 294) z -1.42 placebo -0.32
+19.3.34.14         ceiling  471 of 1135
+    next  still  203 paragraphs  201 lines  190 benches  192 drawn  193.5 ±  3.9 ( 208) z -0.38 placebo -0.38
+    set   still  203 paragraphs  232 lines  324 benches  250 drawn  260.2 ±  4.6 ( 276) z -2.25 placebo +0.83
+19.3.34.29         ceiling  469 of 1135
+    next  still  227 paragraphs  207 lines  210 benches  214 drawn  211.4 ±  4.2 ( 224) z +0.61 placebo -0.81
+    set   still  227 paragraphs  240 lines  326 benches  262 drawn  271.9 ±  4.3 ( 285) z -2.32 placebo +0.97
+19.3.34.31         ceiling  469 of 1135
+    next  still  227 paragraphs  207 lines  210 benches  214 drawn  212.4 ±  4.3 ( 223) z +0.38 placebo -0.80
+    set   still  227 paragraphs  241 lines  327 benches  263 drawn  272.8 ±  4.4 ( 286) z -2.25 placebo +0.74
+19.3.34.46         ceiling  472 of 1135
+    next  still  216 paragraphs  206 lines  198 benches  197 drawn  201.7 ±  3.8 ( 213) z -1.22 placebo +0.08
+    set   still  216 paragraphs  237 lines  325 benches  255 drawn  266.1 ±  4.8 ( 282) z -2.30 placebo +0.60
+19.3.34.61         ceiling  470 of 1135
+    next  still  225 paragraphs  211 lines  209 benches  211 drawn  212.8 ±  4.1 ( 226) z -0.43 placebo +0.30
+    set   still  225 paragraphs  242 lines  326 benches  265 drawn  272.4 ±  4.7 ( 286) z -1.58 placebo -0.09
+19.3.34.63         ceiling  470 of 1135
+    next  still  225 paragraphs  218 lines  209 benches  211 drawn  212.9 ±  4.1 ( 226) z -0.46 placebo +0.28
+    set   still  225 paragraphs  241 lines  327 benches  265 drawn  272.5 ±  4.5 ( 286) z -1.65 placebo -0.33
+19.3.4.14          ceiling  478 of 1135
+    next  still  209 paragraphs  199 lines  206 benches  198 drawn  196.9 ±  3.9 ( 210) z +0.28 placebo -1.26
+    set   still  209 paragraphs  235 lines  326 benches  257 drawn  263.4 ±  4.6 ( 280) z -1.40 placebo -0.08
+19.3.4.29          ceiling  478 of 1135
+    next  still  241 paragraphs  222 lines  216 benches  227 drawn  223.6 ±  4.4 ( 238) z +0.77 placebo -0.14
+    set   still  241 paragraphs  253 lines  337 benches  276 drawn  283.3 ±  3.9 ( 296) z -1.87 placebo +0.19
+19.3.4.31          ceiling  476 of 1135
+    next  still  242 paragraphs  221 lines  217 benches  227 drawn  223.5 ±  4.6 ( 238) z +0.76 placebo -0.11
+    set   still  242 paragraphs  254 lines  337 benches  277 drawn  283.7 ±  4.0 ( 296) z -1.65 placebo +0.33
+19.3.4.46          ceiling  474 of 1135
+    next  still  223 paragraphs  204 lines  203 benches  200 drawn  204.7 ±  3.9 ( 219) z -1.19 placebo +0.85
+    set   still  223 paragraphs  245 lines  331 benches  262 drawn  272.9 ±  4.4 ( 287) z -2.45 placebo +0.92
+19.3.4.61          ceiling  475 of 1135
+    next  still  226 paragraphs  212 lines  210 benches  215 drawn  210.8 ±  3.9 ( 221) z +1.09 placebo -0.46
+    set   still  226 paragraphs  241 lines  327 benches  266 drawn  272.5 ±  4.3 ( 285) z -1.52 placebo -0.59
+19.3.4.63          ceiling  475 of 1135
+    next  still  227 paragraphs  212 lines  210 benches  216 drawn  210.5 ±  3.9 ( 222) z +1.40 placebo +0.38
+    set   still  227 paragraphs  243 lines  330 benches  268 drawn  274.0 ±  4.3 ( 287) z -1.41 placebo -0.95
+19.4.102.18        ceiling  448 of 1135
+    next  still  194 paragraphs  178 lines  166 benches  164 drawn  169.9 ±  4.7 ( 182) z -1.26 placebo -0.19
+    set   still  194 paragraphs  207 lines  290 benches  230 drawn  235.9 ±  4.3 ( 248) z -1.38 placebo +0.48
+19.4.142.18        ceiling  454 of 1135
+    next  still  175 paragraphs  165 lines  158 benches  156 drawn  159.1 ±  3.9 ( 172) z -0.80 placebo -0.03
+    set   still  175 paragraphs  200 lines  282 benches  222 drawn  226.7 ±  4.1 ( 237) z -1.16 placebo -0.17
+19.4.159.18        ceiling  455 of 1135
+    next  still  200 paragraphs  196 lines  183 benches  182 drawn  185.4 ±  4.2 ( 198) z -0.82 placebo -0.82
+    set   still  200 paragraphs  224 lines  301 benches  244 drawn  250.0 ±  3.8 ( 260) z -1.59 placebo +0.78
+19.4.221.18        ceiling  447 of 1135
+    next  still  193 paragraphs  194 lines  181 benches  179 drawn  182.7 ±  3.7 ( 194) z -1.00 placebo -0.18
+    set   still  193 paragraphs  219 lines  301 benches  239 drawn  244.3 ±  3.9 ( 255) z -1.34 placebo +1.73
+19.4.237.18        ceiling  442 of 1135
+    next  still  198 paragraphs  192 lines  177 benches  174 drawn  178.7 ±  4.8 ( 196) z -0.99 placebo +0.27
+    set   still  198 paragraphs  215 lines  292 benches  235 drawn  238.3 ±  3.7 ( 248) z -0.89 placebo +0.99
+19.4.286.18        ceiling  460 of 1135
+    next  still  207 paragraphs  200 lines  197 benches  194 drawn  196.6 ±  3.3 ( 205) z -0.80 placebo -0.50
+    set   still  207 paragraphs  235 lines  314 benches  256 drawn  259.4 ±  4.1 ( 271) z -0.82 placebo +0.15
+19.4.293.18        ceiling  461 of 1135
+    next  still  201 paragraphs  198 lines  191 benches  191 drawn  192.4 ±  3.7 ( 205) z -0.38 placebo +0.97
+    set   still  201 paragraphs  231 lines  318 benches  250 drawn  257.2 ±  4.1 ( 267) z -1.75 placebo +0.91
+19.4.295.18        ceiling  462 of 1135
+    next  still  200 paragraphs  197 lines  191 benches  193 drawn  193.2 ±  3.7 ( 205) z -0.05 placebo +0.22
+    set   still  200 paragraphs  230 lines  318 benches  250 drawn  257.4 ±  4.4 ( 268) z -1.70 placebo +0.58
+19.4.302.18        ceiling  459 of 1135
+    next  still  213 paragraphs  203 lines  200 benches  198 drawn  200.7 ±  3.5 ( 213) z -0.76 placebo +1.52
+    set   still  213 paragraphs  239 lines  321 benches  258 drawn  264.5 ±  4.4 ( 277) z -1.48 placebo +0.81
+19.4.309.18        ceiling  461 of 1135
+    next  still  197 paragraphs  197 lines  193 benches  193 drawn  193.8 ±  3.4 ( 206) z -0.24 placebo +0.96
+    set   still  197 paragraphs  231 lines  320 benches  251 drawn  256.9 ±  4.5 ( 271) z -1.34 placebo +1.14
+19.4.311.18        ceiling  462 of 1135
+    next  still  199 paragraphs  194 lines  193 benches  194 drawn  192.8 ±  3.3 ( 202) z +0.36 placebo +1.28
+    set   still  199 paragraphs  230 lines  321 benches  251 drawn  257.6 ±  4.4 ( 272) z -1.50 placebo +1.01
+19.4.86.18         ceiling  456 of 1135
+    next  still  195 paragraphs  200 lines  183 benches  182 drawn  186.8 ±  4.0 ( 199) z -1.22 placebo -0.72
+    set   still  195 paragraphs  224 lines  304 benches  247 drawn  249.8 ±  3.6 ( 259) z -0.77 placebo +0.61
+2.3.3.13           ceiling  464 of 1135
+    next  still  206 paragraphs  199 lines  194 benches  197 drawn  198.7 ±  3.5 ( 209) z -0.49 placebo -0.78
+    set   still  206 paragraphs  229 lines  322 benches  259 drawn  261.9 ±  4.4 ( 272) z -0.66 placebo -0.44
+2.3.3.15           ceiling  464 of 1135
+    next  still  207 paragraphs  200 lines  194 benches  197 drawn  198.4 ±  3.7 ( 211) z -0.39 placebo -0.67
+    set   still  207 paragraphs  230 lines  322 benches  260 drawn  262.5 ±  4.4 ( 272) z -0.58 placebo -0.35
+2.3.3.30           ceiling  462 of 1135
+    next  still  202 paragraphs  197 lines  196 benches  203 drawn  199.4 ±  3.9 ( 214) z +0.91 placebo +0.41
+    set   still  202 paragraphs  231 lines  321 benches  263 drawn  262.8 ±  4.1 ( 272) z +0.04 placebo +0.53
+2.3.3.61           ceiling  465 of 1135
+    next  still  204 paragraphs  203 lines  193 benches  204 drawn  199.3 ±  3.4 ( 208) z +1.35 placebo +0.19
+    set   still  204 paragraphs  234 lines  322 benches  263 drawn  265.1 ±  3.8 ( 274) z -0.54 placebo +0.51
+2.3.3.63           ceiling  465 of 1135
+    next  still  207 paragraphs  204 lines  195 benches  205 drawn  199.6 ±  3.5 ( 209) z +1.55 placebo +0.39
+    set   still  207 paragraphs  235 lines  322 benches  261 drawn  264.8 ±  3.9 ( 275) z -0.98 placebo +0.32
+2.4.135.19         ceiling  448 of 1135
+    next  still  159 paragraphs  167 lines  159 benches  159 drawn  159.2 ±  4.2 ( 174) z -0.04 placebo -0.75
+    set   still  159 paragraphs  202 lines  289 benches  223 drawn  228.1 ±  4.6 ( 240) z -1.13 placebo +0.85
+2.4.165.19         ceiling  448 of 1135
+    next  still  178 paragraphs  181 lines  181 benches  170 drawn  176.6 ±  4.3 ( 190) z -1.53 placebo +0.10
+    set   still  178 paragraphs  207 lines  293 benches  229 drawn  234.7 ±  4.6 ( 251) z -1.23 placebo +0.71
+2.4.183.19         ceiling  443 of 1135
+    next  still  167 paragraphs  164 lines  168 benches  158 drawn  161.8 ±  4.0 ( 174) z -0.94 placebo +0.05
+    set   still  167 paragraphs  197 lines  291 benches  222 drawn  227.1 ±  4.7 ( 244) z -1.08 placebo +1.04
+2.4.285.19         ceiling  458 of 1135
+    next  still  186 paragraphs  195 lines  198 benches  183 drawn  190.4 ±  4.4 ( 209) z -1.67 placebo -1.00
+    set   still  186 paragraphs  222 lines  313 benches  245 drawn  251.6 ±  4.9 ( 269) z -1.35 placebo +1.51
+2.4.285.50         ceiling  474 of 1135
+    next  still  211 paragraphs  203 lines  201 benches  198 drawn  199.7 ±  3.6 ( 210) z -0.45 placebo -0.18
+    set   still  211 paragraphs  240 lines  323 benches  263 drawn  267.4 ±  4.1 ( 279) z -1.07 placebo +1.13
+2.4.286.3          ceiling  456 of 1135
+    next  still  203 paragraphs  195 lines  198 benches  196 drawn  193.6 ±  3.7 ( 205) z +0.66 placebo -0.96
+    set   still  203 paragraphs  226 lines  309 benches  250 drawn  254.5 ±  4.1 ( 265) z -1.08 placebo +1.60
+2.4.287.19         ceiling  458 of 1135
+    next  still  187 paragraphs  194 lines  197 benches  183 drawn  190.4 ±  4.6 ( 209) z -1.61 placebo -1.62
+    set   still  187 paragraphs  221 lines  313 benches  244 drawn  251.3 ±  4.9 ( 268) z -1.50 placebo +1.37
+2.4.287.50         ceiling  474 of 1135
+    next  still  209 paragraphs  200 lines  194 benches  193 drawn  196.9 ±  3.8 ( 208) z -1.03 placebo +0.29
+    set   still  209 paragraphs  241 lines  322 benches  263 drawn  267.1 ±  4.0 ( 277) z -1.03 placebo +0.71
+2.4.294.50         ceiling  470 of 1135
+    next  still  235 paragraphs  213 lines  206 benches  212 drawn  212.2 ±  4.3 ( 227) z -0.05 placebo -0.98
+    set   still  235 paragraphs  257 lines  332 benches  274 drawn  280.3 ±  4.3 ( 292) z -1.49 placebo +0.63
+2.4.295.50         ceiling  471 of 1135
+    next  still  234 paragraphs  209 lines  206 benches  204 drawn  208.8 ±  4.8 ( 227) z -0.99 placebo +0.46
+    set   still  234 paragraphs  257 lines  330 benches  273 drawn  279.0 ±  4.2 ( 290) z -1.42 placebo +0.94
+2.4.302.19         ceiling  463 of 1135
+    next  still  189 paragraphs  189 lines  192 benches  190 drawn  192.3 ±  4.7 ( 212) z -0.49 placebo -0.28
+    set   still  189 paragraphs  223 lines  313 benches  248 drawn  254.2 ±  4.5 ( 271) z -1.37 placebo +0.63
+2.4.302.50         ceiling  469 of 1135
+    next  still  217 paragraphs  197 lines  206 benches  201 drawn  202.6 ±  3.9 ( 214) z -0.40 placebo -1.18
+    set   still  217 paragraphs  245 lines  328 benches  266 drawn  270.1 ±  4.0 ( 286) z -1.01 placebo +1.49
+2.4.303.3          ceiling  456 of 1135
+    next  still  209 paragraphs  198 lines  204 benches  202 drawn  202.6 ±  3.1 ( 214) z -0.20 placebo -0.20
+    set   still  209 paragraphs  230 lines  315 benches  254 drawn  259.1 ±  4.3 ( 270) z -1.20 placebo +1.15
+2.4.309.3          ceiling  457 of 1135
+    next  still  206 paragraphs  197 lines  189 benches  199 drawn  195.5 ±  3.6 ( 206) z +0.97 placebo +0.41
+    set   still  206 paragraphs  229 lines  311 benches  248 drawn  255.6 ±  4.4 ( 265) z -1.71 placebo +1.46
+2.4.310.3          ceiling  457 of 1135
+    next  still  202 paragraphs  197 lines  188 benches  198 drawn  194.6 ±  3.6 ( 205) z +0.93 placebo +0.10
+    set   still  202 paragraphs  228 lines  309 benches  250 drawn  255.2 ±  4.6 ( 265) z -1.14 placebo +1.26
+2.4.311.19         ceiling  455 of 1135
+    next  still  195 paragraphs  200 lines  197 benches  192 drawn  198.3 ±  4.8 ( 222) z -1.32 placebo +0.56
+    set   still  195 paragraphs  225 lines  313 benches  247 drawn  257.5 ±  4.6 ( 271) z -2.28 placebo -0.33
+2.4.311.50         ceiling  468 of 1135
+    next  still  222 paragraphs  211 lines  211 benches  204 drawn  206.5 ±  3.8 ( 218) z -0.65 placebo -0.66
+    set   still  222 paragraphs  248 lines  325 benches  268 drawn  271.9 ±  4.2 ( 284) z -0.94 placebo +1.45
+2.4.318.19         ceiling  462 of 1135
+    next  still  195 paragraphs  194 lines  199 benches  188 drawn  195.5 ±  4.7 ( 222) z -1.60 placebo +0.54
+    set   still  195 paragraphs  226 lines  317 benches  248 drawn  258.2 ±  4.9 ( 277) z -2.09 placebo +0.78
+2.4.95.19          ceiling  449 of 1135
+    next  still  179 paragraphs  188 lines  180 benches  176 drawn  177.0 ±  4.3 ( 190) z -0.24 placebo -1.90
+    set   still  179 paragraphs  217 lines  300 benches  235 drawn  237.9 ±  3.9 ( 251) z -0.74 placebo +0.03
+3.3.3.14           ceiling  464 of 1135
+    next  still  206 paragraphs  202 lines  204 benches  201 drawn  203.7 ±  3.1 ( 212) z -0.85 placebo -0.21
+    set   still  206 paragraphs  237 lines  322 benches  264 drawn  264.2 ±  4.3 ( 274) z -0.04 placebo +0.65
+3.3.3.29           ceiling  464 of 1135
+    next  still  200 paragraphs  203 lines  191 benches  194 drawn  197.2 ±  3.7 ( 209) z -0.85 placebo -0.05
+    set   still  200 paragraphs  239 lines  324 benches  259 drawn  265.3 ±  4.3 ( 276) z -1.48 placebo +0.17
+3.3.3.31           ceiling  462 of 1135
+    next  still  200 paragraphs  200 lines  190 benches  194 drawn  196.7 ±  3.5 ( 207) z -0.76 placebo +0.65
+    set   still  200 paragraphs  237 lines  323 benches  257 drawn  263.4 ±  4.2 ( 275) z -1.53 placebo +0.13
+3.3.3.46           ceiling  462 of 1135
+    next  still  214 paragraphs  201 lines  194 benches  202 drawn  199.8 ±  4.0 ( 211) z +0.54 placebo +0.29
+    set   still  214 paragraphs  235 lines  320 benches  260 drawn  262.5 ±  4.1 ( 273) z -0.60 placebo -0.36
+3.3.3.77           ceiling  463 of 1135
+    next  still  201 paragraphs  199 lines  190 benches  196 drawn  193.9 ±  3.8 ( 204) z +0.55 placebo +0.55
+    set   still  201 paragraphs  234 lines  322 benches  257 drawn  262.1 ±  4.1 ( 273) z -1.23 placebo +0.71
+3.3.3.79           ceiling  463 of 1135
+    next  still  201 paragraphs  199 lines  190 benches  196 drawn  193.8 ±  3.8 ( 204) z +0.57 placebo +0.31
+    set   still  201 paragraphs  234 lines  320 benches  257 drawn  262.0 ±  4.1 ( 273) z -1.21 placebo +0.73
+3.4.173.3          ceiling  464 of 1135
+    next  still  197 paragraphs  188 lines  188 benches  184 drawn  183.7 ±  4.8 ( 199) z +0.07 placebo +0.07
+    set   still  197 paragraphs  223 lines  307 benches  244 drawn  250.2 ±  4.2 ( 262) z -1.46 placebo -0.04
+3.4.285.3          ceiling  466 of 1135
+    next  still  224 paragraphs  201 lines  199 benches  201 drawn  198.4 ±  3.8 ( 217) z +0.67 placebo +0.15
+    set   still  224 paragraphs  248 lines  326 benches  265 drawn  270.8 ±  4.6 ( 284) z -1.28 placebo +0.48
+3.4.287.3          ceiling  466 of 1135
+    next  still  222 paragraphs  201 lines  199 benches  199 drawn  198.1 ±  3.7 ( 216) z +0.24 placebo +0.50
+    set   still  222 paragraphs  247 lines  324 benches  262 drawn  269.2 ±  4.5 ( 281) z -1.60 placebo +0.63
+3.4.294.3          ceiling  476 of 1135
+    next  still  207 paragraphs  197 lines  198 benches  197 drawn  195.8 ±  3.7 ( 206) z +0.31 placebo -0.76
+    set   still  207 paragraphs  243 lines  320 benches  256 drawn  266.0 ±  4.9 ( 278) z -2.03 placebo +1.23
+3.4.301.3          ceiling  472 of 1135
+    next  still  214 paragraphs  200 lines  193 benches  196 drawn  197.3 ±  4.0 ( 210) z -0.32 placebo +0.94
+    set   still  214 paragraphs  244 lines  326 benches  261 drawn  267.9 ±  4.5 ( 280) z -1.54 placebo -0.19
+3.4.303.3          ceiling  472 of 1135
+    next  still  214 paragraphs  200 lines  194 benches  196 drawn  197.4 ±  4.0 ( 212) z -0.34 placebo +0.92
+    set   still  214 paragraphs  244 lines  327 benches  261 drawn  268.0 ±  4.4 ( 280) z -1.57 placebo -0.22
+3.4.310.3          ceiling  477 of 1135
+    next  still  227 paragraphs  216 lines  203 benches  206 drawn  202.4 ±  4.0 ( 215) z +0.90 placebo -0.84
+    set   still  227 paragraphs  250 lines  337 benches  272 drawn  277.7 ±  4.5 ( 287) z -1.26 placebo +0.96
+3.4.317.3          ceiling  476 of 1135
+    next  still  212 paragraphs  199 lines  196 benches  200 drawn  197.8 ±  3.7 ( 209) z +0.59 placebo +0.05
+    set   still  212 paragraphs  246 lines  322 benches  259 drawn  269.4 ±  4.8 ( 282) z -2.14 placebo +1.17
+3.4.319.3          ceiling  475 of 1135
+    next  still  209 paragraphs  199 lines  196 benches  198 drawn  195.7 ±  3.8 ( 206) z +0.61 placebo +0.08
+    set   still  209 paragraphs  246 lines  322 benches  258 drawn  268.5 ±  4.9 ( 282) z -2.15 placebo +1.12
+4.3.3.14           ceiling  464 of 1135
+    next  still  210 paragraphs  203 lines  191 benches  198 drawn  198.2 ±  3.5 ( 210) z -0.06 placebo +0.50
+    set   still  210 paragraphs  235 lines  323 benches  263 drawn  264.1 ±  4.0 ( 273) z -0.28 placebo -0.02
+4.3.3.29           ceiling  466 of 1135
+    next  still  201 paragraphs  205 lines  193 benches  197 drawn  199.0 ±  3.6 ( 209) z -0.56 placebo +0.56
+    set   still  201 paragraphs  227 lines  324 benches  259 drawn  260.0 ±  4.0 ( 269) z -0.24 placebo +0.25
+4.3.3.45           ceiling  464 of 1135
+    next  still  206 paragraphs  205 lines  205 benches  201 drawn  204.1 ±  3.2 ( 212) z -0.96 placebo +0.62
+    set   still  206 paragraphs  234 lines  319 benches  263 drawn  263.0 ±  4.3 ( 275) z +0.00 placebo -0.23
+4.3.3.47           ceiling  464 of 1135
+    next  still  206 paragraphs  203 lines  204 benches  199 drawn  202.3 ±  3.4 ( 211) z -0.97 placebo +0.51
+    set   still  206 paragraphs  235 lines  319 benches  262 drawn  262.7 ±  4.4 ( 274) z -0.15 placebo +0.07
+4.3.3.62           ceiling  464 of 1135
+    next  still  206 paragraphs  201 lines  195 benches  197 drawn  199.5 ±  3.5 ( 209) z -0.72 placebo -0.43
+    set   still  206 paragraphs  230 lines  322 benches  260 drawn  262.5 ±  4.2 ( 271) z -0.60 placebo +0.11
+4.4.110.18         ceiling  453 of 1135
+    next  still  208 paragraphs  206 lines  190 benches  185 drawn  193.5 ±  4.1 ( 204) z -2.07 placebo +0.12
+    set   still  208 paragraphs  234 lines  310 benches  251 drawn  258.6 ±  4.0 ( 268) z -1.91 placebo +0.86
+4.4.150.18         ceiling  454 of 1135
+    next  still  204 paragraphs  192 lines  182 benches  183 drawn  185.7 ±  4.2 ( 196) z -0.64 placebo -0.17
+    set   still  204 paragraphs  231 lines  303 benches  247 drawn  252.9 ±  3.8 ( 262) z -1.55 placebo +0.02
+4.4.173.18         ceiling  453 of 1135
+    next  still  201 paragraphs  191 lines  178 benches  173 drawn  179.9 ±  4.6 ( 193) z -1.50 placebo +0.02
+    set   still  201 paragraphs  221 lines  302 benches  239 drawn  244.8 ±  4.2 ( 254) z -1.41 placebo +0.52
+4.4.183.18         ceiling  453 of 1135
+    next  still  182 paragraphs  174 lines  164 benches  164 drawn  166.4 ±  3.9 ( 176) z -0.62 placebo +1.18
+    set   still  182 paragraphs  208 lines  289 benches  228 drawn  232.1 ±  4.2 ( 244) z -0.97 placebo +0.23
+4.4.263.18         ceiling  456 of 1135
+    next  still  201 paragraphs  199 lines  187 benches  182 drawn  187.8 ±  4.2 ( 200) z -1.38 placebo +0.78
+    set   still  201 paragraphs  225 lines  308 benches  244 drawn  252.2 ±  4.3 ( 265) z -1.93 placebo +0.66
+4.4.285.18         ceiling  462 of 1135
+    next  still  206 paragraphs  197 lines  196 benches  195 drawn  195.9 ±  3.5 ( 207) z -0.26 placebo +0.90
+    set   still  206 paragraphs  232 lines  318 benches  254 drawn  259.5 ±  4.5 ( 272) z -1.20 placebo +1.00
+4.4.287.18         ceiling  461 of 1135
+    next  still  207 paragraphs  195 lines  194 benches  191 drawn  194.6 ±  3.5 ( 206) z -1.04 placebo +0.98
+    set   still  207 paragraphs  233 lines  317 benches  254 drawn  258.8 ±  4.5 ( 271) z -1.07 placebo +1.16
+4.4.294.18         ceiling  458 of 1135
+    next  still  209 paragraphs  201 lines  189 benches  194 drawn  193.2 ±  3.7 ( 205) z +0.21 placebo -1.16
+    set   still  209 paragraphs  231 lines  310 benches  253 drawn  257.9 ±  4.1 ( 269) z -1.20 placebo +0.26
+4.4.301.18         ceiling  459 of 1135
+    next  still  199 paragraphs  203 lines  194 benches  193 drawn  195.1 ±  3.4 ( 209) z -0.62 placebo +0.57
+    set   still  199 paragraphs  227 lines  319 benches  251 drawn  256.3 ±  4.1 ( 267) z -1.28 placebo +0.67
+4.4.303.18         ceiling  461 of 1135
+    next  still  199 paragraphs  204 lines  195 benches  191 drawn  194.0 ±  3.6 ( 209) z -0.81 placebo +0.84
+    set   still  199 paragraphs  228 lines  319 benches  250 drawn  256.4 ±  4.1 ( 267) z -1.56 placebo +0.63
+4.4.311.18         ceiling  461 of 1135
+    next  still  197 paragraphs  201 lines  192 benches  194 drawn  193.9 ±  3.9 ( 206) z +0.01 placebo -0.24
+    set   still  197 paragraphs  229 lines  317 benches  252 drawn  256.8 ±  4.1 ( 268) z -1.16 placebo +0.54
+4.4.318.18         ceiling  462 of 1135
+    next  still  210 paragraphs  201 lines  195 benches  190 drawn  197.8 ±  3.9 ( 210) z -2.03 placebo -0.21
+    set   still  210 paragraphs  236 lines  319 benches  260 drawn  263.0 ±  4.1 ( 274) z -0.73 placebo -0.00
+5.3.19.13          ceiling  465 of 1135
+    next  still  208 paragraphs  204 lines  195 benches  206 drawn  200.3 ±  3.5 ( 210) z +1.65 placebo +0.21
+    set   still  208 paragraphs  235 lines  322 benches  262 drawn  265.7 ±  3.8 ( 275) z -0.97 placebo +0.35
+5.3.19.15          ceiling  465 of 1135
+    next  still  209 paragraphs  205 lines  197 benches  208 drawn  201.4 ±  3.6 ( 212) z +1.84 placebo +0.16
+    set   still  209 paragraphs  236 lines  322 benches  262 drawn  266.4 ±  3.9 ( 275) z -1.13 placebo +0.15
+5.3.19.30          ceiling  466 of 1135
+    next  still  203 paragraphs  201 lines  190 benches  192 drawn  196.8 ±  3.7 ( 209) z -1.29 placebo +0.58
+    set   still  203 paragraphs  228 lines  324 benches  259 drawn  260.0 ±  4.1 ( 270) z -0.25 placebo +0.24
+5.3.19.45          ceiling  462 of 1135
+    next  still  208 paragraphs  205 lines  201 benches  200 drawn  202.9 ±  3.5 ( 215) z -0.82 placebo -0.54
+    set   still  208 paragraphs  235 lines  321 benches  262 drawn  263.2 ±  4.2 ( 273) z -0.29 placebo -0.05
+5.3.19.47          ceiling  463 of 1135
+    next  still  208 paragraphs  206 lines  199 benches  200 drawn  202.2 ±  3.6 ( 213) z -0.62 placebo -0.62
+    set   still  208 paragraphs  234 lines  321 benches  263 drawn  263.6 ±  4.2 ( 275) z -0.15 placebo +0.09
+5.3.19.62          ceiling  465 of 1135
+    next  still  209 paragraphs  199 lines  193 benches  194 drawn  198.8 ±  3.8 ( 208) z -1.27 placebo -1.28
+    set   still  209 paragraphs  232 lines  317 benches  257 drawn  259.9 ±  4.1 ( 269) z -0.70 placebo +0.76
+5.3.19.77          ceiling  466 of 1135
+    next  still  205 paragraphs  204 lines  195 benches  199 drawn  198.8 ±  3.6 ( 211) z +0.04 placebo +0.04
+    set   still  205 paragraphs  231 lines  325 benches  260 drawn  263.8 ±  4.2 ( 273) z -0.89 placebo +0.53
+5.3.19.79          ceiling  465 of 1135
+    next  still  207 paragraphs  203 lines  200 benches  203 drawn  199.8 ±  3.9 ( 212) z +0.82 placebo +0.56
+    set   still  207 paragraphs  235 lines  325 benches  262 drawn  265.9 ±  4.2 ( 277) z -0.94 placebo +0.26
+5.4.101.66         ceiling  459 of 1135
+    next  still  203 paragraphs  197 lines  200 benches  191 drawn  193.7 ±  4.6 ( 209) z -0.58 placebo +0.50
+    set   still  203 paragraphs  228 lines  311 benches  241 drawn  253.3 ±  4.3 ( 264) z -2.83 placebo +1.33
+5.4.109.66         ceiling  459 of 1135
+    next  still  184 paragraphs  184 lines  192 benches  183 drawn  180.9 ±  4.3 ( 195) z +0.49 placebo +0.26
+    set   still  184 paragraphs  209 lines  298 benches  227 drawn  237.3 ±  4.2 ( 248) z -2.47 placebo +0.41
+5.4.189.50         ceiling  477 of 1135
+    next  still  255 paragraphs  224 lines  212 benches  214 drawn  221.1 ±  5.5 ( 236) z -1.29 placebo +0.72
+    set   still  255 paragraphs  274 lines  342 benches  288 drawn  292.7 ±  3.8 ( 303) z -1.24 placebo -0.19
+5.4.189.66         ceiling  461 of 1135
+    next  still  202 paragraphs  196 lines  196 benches  189 drawn  191.8 ±  4.4 ( 207) z -0.62 placebo +0.74
+    set   still  202 paragraphs  228 lines  312 benches  240 drawn  254.3 ±  4.4 ( 266) z -3.24 placebo +1.53
+5.4.199.52         ceiling  475 of 1135
+    next  still  236 paragraphs  215 lines  207 benches  203 drawn  209.0 ±  5.1 ( 224) z -1.17 placebo -0.39
+    set   still  236 paragraphs  251 lines  335 benches  271 drawn  276.6 ±  4.2 ( 288) z -1.33 placebo +0.33
+5.4.207.66         ceiling  450 of 1135
+    next  still  175 paragraphs  173 lines  179 benches  170 drawn  170.2 ±  4.6 ( 183) z -0.05 placebo +0.17
+    set   still  175 paragraphs  203 lines  292 benches  221 drawn  228.3 ±  4.4 ( 241) z -1.67 placebo +0.62
+5.4.230.52         ceiling  472 of 1135
+    next  still  230 paragraphs  206 lines  201 benches  196 drawn  200.1 ±  5.1 ( 220) z -0.81 placebo -2.01
+    set   still  230 paragraphs  242 lines  325 benches  262 drawn  267.8 ±  3.9 ( 278) z -1.49 placebo +0.55
+5.4.237.52         ceiling  466 of 1135
+    next  still  237 paragraphs  209 lines  200 benches  200 drawn  203.4 ±  5.2 ( 220) z -0.66 placebo -0.66
+    set   still  237 paragraphs  249 lines  327 benches  263 drawn  270.7 ±  3.6 ( 283) z -2.17 placebo +1.21
+5.4.238.66         ceiling  448 of 1135
+    next  still  195 paragraphs  185 lines  179 benches  179 drawn  181.9 ±  4.3 ( 195) z -0.66 placebo +1.20
+    set   still  195 paragraphs  219 lines  301 benches  235 drawn  245.2 ±  4.2 ( 261) z -2.42 placebo +1.16
+5.4.285.66         ceiling  465 of 1135
+    next  still  192 paragraphs  180 lines  183 benches  179 drawn  182.3 ±  3.7 ( 195) z -0.88 placebo -0.08
+    set   still  192 paragraphs  218 lines  300 benches  232 drawn  242.7 ±  4.2 ( 254) z -2.53 placebo +0.30
+5.4.286.52         ceiling  475 of 1135
+    next  still  229 paragraphs  208 lines  212 benches  215 drawn  213.6 ±  3.4 ( 226) z +0.41 placebo -0.76
+    set   still  229 paragraphs  246 lines  330 benches  269 drawn  275.1 ±  4.1 ( 287) z -1.49 placebo +0.72
+5.4.287.50         ceiling  473 of 1135
+    next  still  241 paragraphs  214 lines  217 benches  223 drawn  217.5 ±  4.2 ( 229) z +1.30 placebo -0.60
+    set   still  241 paragraphs  257 lines  335 benches  277 drawn  281.0 ±  4.4 ( 293) z -0.91 placebo +0.45
+5.4.287.66         ceiling  465 of 1135
+    next  still  192 paragraphs  182 lines  183 benches  180 drawn  182.7 ±  3.8 ( 197) z -0.71 placebo +0.09
+    set   still  192 paragraphs  219 lines  301 benches  232 drawn  243.2 ±  4.2 ( 255) z -2.67 placebo +0.19
+5.4.293.52         ceiling  482 of 1135
+    next  still  228 paragraphs  215 lines  212 benches  201 drawn  204.5 ±  4.1 ( 216) z -0.86 placebo -1.36
+    set   still  228 paragraphs  254 lines  333 benches  271 drawn  277.9 ±  4.1 ( 292) z -1.67 placebo +0.75
+5.4.294.50         ceiling  478 of 1135
+    next  still  233 paragraphs  221 lines  208 benches  201 drawn  206.4 ±  4.9 ( 221) z -1.10 placebo -0.69
+    set   still  233 paragraphs  257 lines  331 benches  275 drawn  280.0 ±  4.4 ( 294) z -1.14 placebo +0.90
+5.4.294.66         ceiling  465 of 1135
+    next  still  196 paragraphs  185 lines  188 benches  185 drawn  186.7 ±  3.7 ( 199) z -0.47 placebo +0.07
+    set   still  196 paragraphs  221 lines  312 benches  244 drawn  250.6 ±  4.5 ( 262) z -1.47 placebo +1.42
+5.4.295.52         ceiling  482 of 1135
+    next  still  229 paragraphs  216 lines  213 benches  199 drawn  204.3 ±  4.3 ( 217) z -1.22 placebo -1.00
+    set   still  229 paragraphs  253 lines  332 benches  272 drawn  277.5 ±  4.1 ( 290) z -1.35 placebo +0.87
+5.4.301.50         ceiling  473 of 1135
+    next  still  249 paragraphs  210 lines  210 benches  218 drawn  216.6 ±  4.2 ( 230) z +0.33 placebo -0.63
+    set   still  249 paragraphs  263 lines  334 benches  280 drawn  284.1 ±  3.9 ( 296) z -1.07 placebo -0.30
+5.4.301.66         ceiling  462 of 1135
+    next  still  191 paragraphs  191 lines  195 benches  186 drawn  186.4 ±  4.4 ( 201) z -0.10 placebo +0.82
+    set   still  191 paragraphs  225 lines  307 benches  238 drawn  248.8 ±  4.3 ( 260) z -2.48 placebo -0.17
+5.4.302.52         ceiling  475 of 1135
+    next  still  228 paragraphs  207 lines  204 benches  204 drawn  207.8 ±  4.0 ( 219) z -0.95 placebo -0.45
+    set   still  228 paragraphs  252 lines  331 benches  268 drawn  274.2 ±  4.1 ( 288) z -1.52 placebo +1.43
+5.4.303.50         ceiling  474 of 1135
+    next  still  238 paragraphs  210 lines  208 benches  213 drawn  213.7 ±  4.2 ( 227) z -0.16 placebo -0.40
+    set   still  238 paragraphs  260 lines  332 benches  276 drawn  278.9 ±  3.8 ( 292) z -0.75 placebo -0.23
+5.4.303.66         ceiling  462 of 1135
+    next  still  192 paragraphs  191 lines  196 benches  185 drawn  187.1 ±  4.2 ( 201) z -0.49 placebo +0.94
+    set   still  192 paragraphs  224 lines  307 benches  238 drawn  248.8 ±  4.2 ( 260) z -2.55 placebo -0.43
+5.4.309.52         ceiling  483 of 1135
+    next  still  232 paragraphs  213 lines  211 benches  209 drawn  214.1 ±  4.6 ( 229) z -1.10 placebo -0.67
+    set   still  232 paragraphs  260 lines  346 benches  279 drawn  284.7 ±  4.4 ( 297) z -1.29 placebo +0.74
+5.4.310.50         ceiling  481 of 1135
+    next  still  239 paragraphs  225 lines  219 benches  222 drawn  221.3 ±  4.8 ( 237) z +0.15 placebo -1.32
+    set   still  239 paragraphs  265 lines  347 benches  284 drawn  288.3 ±  4.4 ( 302) z -0.96 placebo +0.39
+5.4.310.66         ceiling  464 of 1135
+    next  still  198 paragraphs  189 lines  190 benches  183 drawn  185.1 ±  4.1 ( 204) z -0.52 placebo +1.44
+    set   still  198 paragraphs  222 lines  310 benches  245 drawn  250.0 ±  4.1 ( 261) z -1.22 placebo +1.00
+5.4.311.52         ceiling  481 of 1135
+    next  still  231 paragraphs  209 lines  210 benches  204 drawn  208.9 ±  4.7 ( 225) z -1.05 placebo -0.41
+    set   still  231 paragraphs  257 lines  342 benches  273 drawn  279.8 ±  4.4 ( 291) z -1.56 placebo +0.72
+5.4.317.50         ceiling  481 of 1135
+    next  still  243 paragraphs  216 lines  205 benches  211 drawn  212.8 ±  4.9 ( 227) z -0.36 placebo -0.78
+    set   still  243 paragraphs  265 lines  341 benches  285 drawn  285.9 ±  4.0 ( 295) z -0.22 placebo +0.78
+5.4.317.66         ceiling  467 of 1135
+    next  still  194 paragraphs  186 lines  189 benches  187 drawn  186.4 ±  3.6 ( 199) z +0.17 placebo -0.39
+    set   still  194 paragraphs  219 lines  314 benches  241 drawn  249.2 ±  4.6 ( 260) z -1.78 placebo +1.28
+5.4.318.52         ceiling  482 of 1135
+    next  still  224 paragraphs  208 lines  203 benches  207 drawn  204.9 ±  4.0 ( 218) z +0.53 placebo -0.72
+    set   still  224 paragraphs  252 lines  332 benches  268 drawn  274.2 ±  3.8 ( 285) z -1.63 placebo +1.52
+5.4.319.50         ceiling  482 of 1135
+    next  still  231 paragraphs  214 lines  203 benches  209 drawn  209.6 ±  4.3 ( 225) z -0.13 placebo -1.31
+    set   still  231 paragraphs  259 lines  337 benches  278 drawn  280.9 ±  4.1 ( 291) z -0.70 placebo +1.77
+5.4.319.66         ceiling  466 of 1135
+    next  still  194 paragraphs  185 lines  187 benches  188 drawn  186.8 ±  3.7 ( 200) z +0.33 placebo -0.76
+    set   still  194 paragraphs  220 lines  313 benches  243 drawn  249.7 ±  4.6 ( 260) z -1.46 placebo +1.16
+6.3.19.14          ceiling  464 of 1135
+    next  still  222 paragraphs  203 lines  196 benches  201 drawn  201.7 ±  4.2 ( 215) z -0.17 placebo -0.89
+    set   still  222 paragraphs  238 lines  321 benches  263 drawn  264.7 ±  4.4 ( 276) z -0.40 placebo +0.06
+6.3.19.45          ceiling  463 of 1135
+    next  still  202 paragraphs  200 lines  192 benches  195 drawn  197.3 ±  3.4 ( 209) z -0.68 placebo -0.68
+    set   still  202 paragraphs  228 lines  320 benches  258 drawn  259.3 ±  4.2 ( 269) z -0.31 placebo +0.16
+6.3.19.47          ceiling  465 of 1135
+    next  still  204 paragraphs  202 lines  191 benches  194 drawn  197.6 ±  3.7 ( 211) z -0.97 placebo -0.17
+    set   still  204 paragraphs  229 lines  322 benches  260 drawn  261.3 ±  4.2 ( 270) z -0.31 placebo -0.07
+6.3.19.62          ceiling  464 of 1135
+    next  still  203 paragraphs  201 lines  196 benches  201 drawn  197.6 ±  3.4 ( 206) z +0.99 placebo +0.71
+    set   still  203 paragraphs  235 lines  324 benches  262 drawn  264.4 ±  4.2 ( 274) z -0.59 placebo +0.37
+6.3.19.77          ceiling  465 of 1135
+    next  still  206 paragraphs  204 lines  203 benches  205 drawn  203.8 ±  3.4 ( 214) z +0.34 placebo +0.34
+    set   still  206 paragraphs  238 lines  325 benches  267 drawn  269.1 ±  3.9 ( 278) z -0.53 placebo -0.28
+6.3.19.79          ceiling  465 of 1135
+    next  still  206 paragraphs  204 lines  202 benches  201 drawn  201.8 ±  3.5 ( 212) z -0.24 placebo -0.24
+    set   still  206 paragraphs  238 lines  324 benches  266 drawn  267.8 ±  3.9 ( 277) z -0.46 placebo -0.21
+6.4.189.35         ceiling  472 of 1135
+    next  still  250 paragraphs  222 lines  211 benches  211 drawn  219.4 ±  5.5 ( 234) z -1.52 placebo +0.29
+    set   still  250 paragraphs  271 lines  333 benches  284 drawn  288.1 ±  3.7 ( 298) z -1.12 placebo -0.85
+6.4.207.35         ceiling  460 of 1135
+    next  still  211 paragraphs  190 lines  196 benches  191 drawn  188.7 ±  4.8 ( 212) z +0.48 placebo +1.11
+    set   still  211 paragraphs  233 lines  311 benches  253 drawn  254.5 ±  3.8 ( 264) z -0.38 placebo +0.14
+6.4.237.35         ceiling  462 of 1135
+    next  still  247 paragraphs  207 lines  198 benches  202 drawn  209.6 ±  5.4 ( 228) z -1.40 placebo +0.08
+    set   still  247 paragraphs  263 lines  326 benches  274 drawn  278.1 ±  3.4 ( 286) z -1.21 placebo -0.33
+6.4.286.35         ceiling  475 of 1135
+    next  still  237 paragraphs  207 lines  206 benches  206 drawn  207.4 ±  5.0 ( 226) z -0.27 placebo +0.32
+    set   still  237 paragraphs  256 lines  334 benches  274 drawn  274.3 ±  4.2 ( 286) z -0.07 placebo +0.17
+6.4.293.35         ceiling  472 of 1135
+    next  still  219 paragraphs  202 lines  207 benches  210 drawn  203.6 ±  4.1 ( 217) z +1.57 placebo +0.59
+    set   still  219 paragraphs  237 lines  322 benches  258 drawn  263.3 ±  4.1 ( 275) z -1.29 placebo -0.31
+6.4.295.35         ceiling  472 of 1135
+    next  still  217 paragraphs  201 lines  209 benches  209 drawn  203.3 ±  4.0 ( 217) z +1.42 placebo +0.68
+    set   still  217 paragraphs  235 lines  321 benches  257 drawn  262.3 ±  4.1 ( 276) z -1.31 placebo -0.57
+6.4.302.35         ceiling  477 of 1135
+    next  still  228 paragraphs  218 lines  210 benches  210 drawn  211.8 ±  4.4 ( 225) z -0.42 placebo -1.11
+    set   still  228 paragraphs  252 lines  339 benches  277 drawn  276.1 ±  4.7 ( 291) z +0.19 placebo -0.67
+6.4.309.35         ceiling  477 of 1135
+    next  still  216 paragraphs  205 lines  207 benches  207 drawn  206.3 ±  3.7 ( 224) z +0.20 placebo -0.34
+    set   still  216 paragraphs  241 lines  322 benches  262 drawn  267.3 ±  4.0 ( 278) z -1.33 placebo -0.57
+6.4.311.35         ceiling  477 of 1135
+    next  still  216 paragraphs  206 lines  206 benches  207 drawn  206.3 ±  3.8 ( 225) z +0.17 placebo -0.09
+    set   still  216 paragraphs  241 lines  324 benches  262 drawn  267.0 ±  4.1 ( 278) z -1.22 placebo -0.73
+6.4.318.35         ceiling  471 of 1135
+    next  still  214 paragraphs  205 lines  213 benches  209 drawn  206.9 ±  3.5 ( 217) z +0.58 placebo +0.30
+    set   still  214 paragraphs  233 lines  319 benches  255 drawn  263.2 ±  3.9 ( 275) z -2.10 placebo -0.56
+7.3.19.13          ceiling  464 of 1135
+    next  still  205 paragraphs  202 lines  192 benches  195 drawn  198.2 ±  3.8 ( 210) z -0.85 placebo -0.05
+    set   still  205 paragraphs  235 lines  325 benches  261 drawn  264.5 ±  4.1 ( 275) z -0.84 placebo +0.37
+7.3.19.15          ceiling  464 of 1135
+    next  still  207 paragraphs  202 lines  194 benches  196 drawn  199.0 ±  3.8 ( 211) z -0.81 placebo -0.01
+    set   still  207 paragraphs  237 lines  326 benches  262 drawn  266.8 ±  4.1 ( 276) z -1.16 placebo -0.19
+7.3.19.30          ceiling  463 of 1135
+    next  still  222 paragraphs  203 lines  196 benches  201 drawn  201.2 ±  4.2 ( 214) z -0.05 placebo -0.52
+    set   still  222 paragraphs  237 lines  320 benches  262 drawn  264.6 ±  4.3 ( 275) z -0.60 placebo -0.14
+7.3.19.61          ceiling  464 of 1135
+    next  still  204 paragraphs  207 lines  199 benches  202 drawn  202.0 ±  3.4 ( 213) z +0.00 placebo +0.00
+    set   still  204 paragraphs  236 lines  319 benches  261 drawn  262.8 ±  4.1 ( 274) z -0.43 placebo +0.54
+7.3.19.77          ceiling  465 of 1135
+    next  still  210 paragraphs  202 lines  195 benches  199 drawn  200.7 ±  3.7 ( 211) z -0.47 placebo -1.02
+    set   still  210 paragraphs  235 lines  320 benches  261 drawn  263.2 ±  4.0 ( 272) z -0.54 placebo -0.04
+7.3.19.79          ceiling  463 of 1135
+    next  still  210 paragraphs  200 lines  195 benches  197 drawn  199.3 ±  3.6 ( 209) z -0.63 placebo -0.63
+    set   still  210 paragraphs  232 lines  318 benches  259 drawn  261.7 ±  4.1 ( 272) z -0.66 placebo -0.17
+7.4.107.1          ceiling  473 of 1135
+    next  still  241 paragraphs  201 lines  191 benches  192 drawn  194.4 ±  5.8 ( 213) z -0.42 placebo +0.44
+    set   still  241 paragraphs  251 lines  317 benches  277 drawn  273.5 ±  3.9 ( 282) z +0.90 placebo +1.69
+7.4.155.1          ceiling  503 of 1135
+    next  still  259 paragraphs  217 lines  201 benches  201 drawn  208.9 ±  6.1 ( 228) z -1.29 placebo +0.35
+    set   still  259 paragraphs  272 lines  334 benches  297 drawn  290.9 ±  4.1 ( 300) z +1.51 placebo +0.53
+7.4.199.3          ceiling  454 of 1135
+    next  still  196 paragraphs  183 lines  185 benches  188 drawn  185.5 ±  3.7 ( 196) z +0.66 placebo -0.15
+    set   still  196 paragraphs  221 lines  305 benches  242 drawn  250.2 ±  4.4 ( 262) z -1.88 placebo +1.11
+7.4.285.19         ceiling  459 of 1135
+    next  still  189 paragraphs  190 lines  192 benches  189 drawn  191.7 ±  4.6 ( 209) z -0.57 placebo -0.14
+    set   still  189 paragraphs  225 lines  313 benches  248 drawn  253.9 ±  4.4 ( 270) z -1.33 placebo +0.02
+7.4.285.50         ceiling  468 of 1135
+    next  still  214 paragraphs  196 lines  199 benches  201 drawn  201.7 ±  3.8 ( 216) z -0.18 placebo -0.72
+    set   still  214 paragraphs  242 lines  324 benches  264 drawn  268.3 ±  4.2 ( 281) z -1.03 placebo +1.14
+7.4.286.3          ceiling  458 of 1135
+    next  still  201 paragraphs  201 lines  194 benches  200 drawn  199.7 ±  3.1 ( 209) z +0.10 placebo -0.23
+    set   still  201 paragraphs  229 lines  311 benches  252 drawn  255.1 ±  4.6 ( 268) z -0.68 placebo +0.85
+7.4.287.19         ceiling  459 of 1135
+    next  still  190 paragraphs  190 lines  192 benches  189 drawn  191.8 ±  4.6 ( 209) z -0.60 placebo -0.17
+    set   still  190 paragraphs  225 lines  314 benches  248 drawn  254.1 ±  4.4 ( 270) z -1.36 placebo +0.21
+7.4.287.50         ceiling  468 of 1135
+    next  still  229 paragraphs  197 lines  201 benches  201 drawn  203.5 ±  4.5 ( 216) z -0.56 placebo +0.33
+    set   still  229 paragraphs  248 lines  327 benches  270 drawn  272.6 ±  4.5 ( 285) z -0.57 placebo +0.55
+7.4.293.3          ceiling  455 of 1135
+    next  still  191 paragraphs  186 lines  187 benches  188 drawn  188.5 ±  3.3 ( 199) z -0.14 placebo +0.16
+    set   still  191 paragraphs  220 lines  306 benches  243 drawn  249.1 ±  4.2 ( 260) z -1.46 placebo +1.16
+7.4.295.19         ceiling  457 of 1135
+    next  still  190 paragraphs  194 lines  193 benches  187 drawn  190.9 ±  3.4 ( 201) z -1.16 placebo -0.87
+    set   still  190 paragraphs  221 lines  317 benches  245 drawn  254.8 ±  4.8 ( 271) z -2.02 placebo +1.29
+7.4.295.50         ceiling  474 of 1135
+    next  still  228 paragraphs  212 lines  207 benches  213 drawn  211.6 ±  4.1 ( 223) z +0.34 placebo -1.38
+    set   still  228 paragraphs  249 lines  329 benches  270 drawn  275.9 ±  4.4 ( 293) z -1.35 placebo +0.92
+7.4.302.19         ceiling  456 of 1135
+    next  still  195 paragraphs  198 lines  200 benches  190 drawn  195.3 ±  4.7 ( 214) z -1.13 placebo +0.14
+    set   still  195 paragraphs  224 lines  316 benches  247 drawn  258.2 ±  4.8 ( 273) z -2.34 placebo -0.46
+7.4.302.50         ceiling  468 of 1135
+    next  still  222 paragraphs  208 lines  207 benches  201 drawn  204.3 ±  3.7 ( 215) z -0.88 placebo -0.34
+    set   still  222 paragraphs  247 lines  327 benches  266 drawn  271.4 ±  4.2 ( 284) z -1.29 placebo +1.60
+7.4.303.3          ceiling  457 of 1135
+    next  still  203 paragraphs  197 lines  188 benches  198 drawn  194.8 ±  3.6 ( 205) z +0.88 placebo +0.33
+    set   still  203 paragraphs  228 lines  309 benches  250 drawn  255.3 ±  4.6 ( 266) z -1.15 placebo +1.25
+7.4.309.3          ceiling  455 of 1135
+    next  still  192 paragraphs  188 lines  187 benches  194 drawn  188.0 ±  3.3 ( 200) z +1.81 placebo +0.61
+    set   still  192 paragraphs  221 lines  309 benches  243 drawn  248.1 ±  3.8 ( 256) z -1.35 placebo +1.02
+7.4.310.3          ceiling  455 of 1135
+    next  still  199 paragraphs  192 lines  192 benches  197 drawn  192.1 ±  3.9 ( 208) z +1.25 placebo -0.29
+    set   still  199 paragraphs  226 lines  314 benches  247 drawn  252.1 ±  4.0 ( 262) z -1.26 placebo +0.99
+7.4.311.19         ceiling  460 of 1135
+    next  still  199 paragraphs  203 lines  201 benches  192 drawn  199.1 ±  4.7 ( 221) z -1.50 placebo +0.40
+    set   still  199 paragraphs  230 lines  319 benches  250 drawn  259.9 ±  4.5 ( 278) z -2.20 placebo +0.92
+7.4.311.50         ceiling  472 of 1135
+    next  still  233 paragraphs  213 lines  205 benches  208 drawn  213.3 ±  4.4 ( 226) z -1.20 placebo -0.06
+    set   still  233 paragraphs  257 lines  335 benches  277 drawn  281.6 ±  4.2 ( 293) z -1.09 placebo +0.58
+7.4.318.19         ceiling  458 of 1135
+    next  still  189 paragraphs  194 lines  193 benches  185 drawn  189.8 ±  4.1 ( 209) z -1.18 placebo -1.44
+    set   still  189 paragraphs  222 lines  313 benches  247 drawn  251.4 ±  4.9 ( 268) z -0.91 placebo +1.36
+7.4.318.50         ceiling  474 of 1135
+    next  still  214 paragraphs  207 lines  203 benches  204 drawn  204.6 ±  3.6 ( 214) z -0.16 placebo -1.29
+    set   still  214 paragraphs  238 lines  325 benches  264 drawn  270.5 ±  4.5 ( 284) z -1.44 placebo +1.22
+7.4.319.3          ceiling  456 of 1135
+    next  still  200 paragraphs  194 lines  196 benches  194 drawn  194.7 ±  3.4 ( 204) z -0.21 placebo +0.98
+    set   still  200 paragraphs  227 lines  309 benches  254 drawn  256.2 ±  4.0 ( 266) z -0.56 placebo +1.70
+8.3.19.13          ceiling  464 of 1135
+    next  still  208 paragraphs  200 lines  194 benches  197 drawn  199.3 ±  3.6 ( 211) z -0.64 placebo -0.93
+    set   still  208 paragraphs  230 lines  322 benches  260 drawn  262.7 ±  4.3 ( 272) z -0.62 placebo -0.39
+8.3.19.15          ceiling  464 of 1135
+    next  still  208 paragraphs  201 lines  195 benches  197 drawn  199.2 ±  3.6 ( 211) z -0.62 placebo -0.90
+    set   still  208 paragraphs  230 lines  322 benches  260 drawn  263.6 ±  4.4 ( 274) z -0.81 placebo -0.36
+8.3.19.30          ceiling  462 of 1135
+    next  still  202 paragraphs  197 lines  195 benches  202 drawn  198.9 ±  3.8 ( 212) z +0.81 placebo +0.54
+    set   still  202 paragraphs  230 lines  320 benches  264 drawn  262.2 ±  4.1 ( 272) z +0.43 placebo +0.44
+8.3.19.45          ceiling  467 of 1135
+    next  still  210 paragraphs  208 lines  195 benches  202 drawn  201.6 ±  3.6 ( 211) z +0.12 placebo -0.16
+    set   still  210 paragraphs  240 lines  330 benches  266 drawn  268.8 ±  4.1 ( 282) z -0.69 placebo -0.21
+8.3.19.47          ceiling  466 of 1135
+    next  still  213 paragraphs  208 lines  193 benches  199 drawn  200.7 ±  3.7 ( 210) z -0.46 placebo -0.19
+    set   still  213 paragraphs  242 lines  330 benches  267 drawn  269.7 ±  4.0 ( 283) z -0.66 placebo -0.42
+8.4.101.3          ceiling  472 of 1135
+    next  still  222 paragraphs  211 lines  205 benches  199 drawn  201.3 ±  5.3 ( 220) z -0.43 placebo +1.46
+    set   still  222 paragraphs  248 lines  334 benches  264 drawn  273.7 ±  4.5 ( 284) z -2.14 placebo +0.96
+8.4.189.3          ceiling  471 of 1135
+    next  still  220 paragraphs  210 lines  201 benches  197 drawn  200.7 ±  4.7 ( 217) z -0.78 placebo +1.57
+    set   still  220 paragraphs  246 lines  329 benches  262 drawn  272.5 ±  4.6 ( 284) z -2.30 placebo +1.22
+8.4.285.3          ceiling  476 of 1135
+    next  still  214 paragraphs  204 lines  195 benches  195 drawn  197.4 ±  4.2 ( 209) z -0.58 placebo -1.29
+    set   still  214 paragraphs  244 lines  333 benches  259 drawn  267.7 ±  4.5 ( 281) z -1.93 placebo +0.50
+8.4.287.3          ceiling  476 of 1135
+    next  still  215 paragraphs  203 lines  195 benches  195 drawn  198.5 ±  4.3 ( 211) z -0.82 placebo -0.82
+    set   still  215 paragraphs  243 lines  333 benches  259 drawn  268.1 ±  4.5 ( 281) z -2.00 placebo +0.64
+8.4.294.3          ceiling  470 of 1135
+    next  still  215 paragraphs  199 lines  193 benches  195 drawn  197.2 ±  3.5 ( 212) z -0.63 placebo -0.35
+    set   still  215 paragraphs  240 lines  327 benches  261 drawn  267.1 ±  4.7 ( 281) z -1.30 placebo +1.46
+8.4.301.3          ceiling  477 of 1135
+    next  still  227 paragraphs  216 lines  202 benches  206 drawn  203.2 ±  4.0 ( 215) z +0.71 placebo -1.05
+    set   still  227 paragraphs  250 lines  337 benches  272 drawn  278.3 ±  4.6 ( 288) z -1.39 placebo +1.03
+8.4.303.3          ceiling  477 of 1135
+    next  still  227 paragraphs  216 lines  203 benches  206 drawn  202.4 ±  4.0 ( 215) z +0.88 placebo -0.86
+    set   still  227 paragraphs  250 lines  337 benches  272 drawn  277.7 ±  4.5 ( 287) z -1.26 placebo +0.96
+8.4.310.3          ceiling  472 of 1135
+    next  still  212 paragraphs  205 lines  193 benches  200 drawn  198.0 ±  4.8 ( 215) z +0.42 placebo +1.05
+    set   still  212 paragraphs  243 lines  324 benches  262 drawn  269.5 ±  4.8 ( 281) z -1.55 placebo +1.57
+8.4.317.3          ceiling  471 of 1135
+    next  still  205 paragraphs  199 lines  198 benches  198 drawn  198.1 ±  3.8 ( 214) z -0.03 placebo +2.10
+    set   still  205 paragraphs  234 lines  319 benches  258 drawn  264.9 ±  4.9 ( 278) z -1.43 placebo +2.10
+8.4.319.3          ceiling  471 of 1135
+    next  still  215 paragraphs  199 lines  199 benches  202 drawn  199.4 ±  3.3 ( 215) z +0.78 placebo +0.79
+    set   still  215 paragraphs  243 lines  323 benches  260 drawn  269.4 ±  4.9 ( 282) z -1.94 placebo +1.99
+9.3.19.13          ceiling  465 of 1135
+    next  still  205 paragraphs  199 lines  198 benches  197 drawn  199.0 ±  3.6 ( 209) z -0.54 placebo -0.54
+    set   still  205 paragraphs  233 lines  318 benches  258 drawn  260.6 ±  4.6 ( 272) z -0.57 placebo +0.30
+9.3.19.15          ceiling  465 of 1135
+    next  still  205 paragraphs  195 lines  195 benches  197 drawn  197.6 ±  3.9 ( 209) z -0.14 placebo -0.66
+    set   still  205 paragraphs  232 lines  317 benches  258 drawn  259.8 ±  4.5 ( 271) z -0.40 placebo +0.26
+9.3.19.30          ceiling  465 of 1135
+    next  still  206 paragraphs  205 lines  199 benches  207 drawn  201.2 ±  3.8 ( 214) z +1.54 placebo +0.21
+    set   still  206 paragraphs  237 lines  325 benches  266 drawn  268.1 ±  4.0 ( 277) z -0.52 placebo +0.49
+9.3.19.45          ceiling  463 of 1135
+    next  still  206 paragraphs  202 lines  195 benches  198 drawn  199.6 ±  3.4 ( 209) z -0.46 placebo -0.16
+    set   still  206 paragraphs  229 lines  321 benches  261 drawn  261.9 ±  4.2 ( 272) z -0.22 placebo -0.22
+9.3.19.47          ceiling  464 of 1135
+    next  still  206 paragraphs  201 lines  195 benches  197 drawn  200.0 ±  3.4 ( 210) z -0.89 placebo -0.30
+    set   still  206 paragraphs  230 lines  322 benches  260 drawn  262.6 ±  4.2 ( 271) z -0.61 placebo +0.10
+9.3.19.62          ceiling  464 of 1135
+    next  still  201 paragraphs  203 lines  191 benches  198 drawn  195.8 ±  3.8 ( 207) z +0.57 placebo +0.57
+    set   still  201 paragraphs  234 lines  321 benches  259 drawn  263.8 ±  4.1 ( 273) z -1.17 placebo +0.28
+9.4.101.18         ceiling  458 of 1135
+    next  still  210 paragraphs  207 lines  192 benches  189 drawn  195.7 ±  4.3 ( 206) z -1.58 placebo +0.07
+    set   still  210 paragraphs  236 lines  312 benches  251 drawn  260.3 ±  4.1 ( 270) z -2.27 placebo +0.41
+9.4.125.18         ceiling  443 of 1135
+    next  still  187 paragraphs  185 lines  172 benches  169 drawn  175.0 ±  4.0 ( 189) z -1.48 placebo +0.50
+    set   still  187 paragraphs  214 lines  292 benches  240 drawn  241.6 ±  3.8 ( 251) z -0.42 placebo +0.37
+9.4.215.18         ceiling  456 of 1135
+    next  still  186 paragraphs  179 lines  174 benches  171 drawn  172.7 ±  4.2 ( 184) z -0.42 placebo +0.30
+    set   still  186 paragraphs  212 lines  298 benches  232 drawn  241.6 ±  4.5 ( 253) z -2.14 placebo -0.14
+9.4.286.18         ceiling  460 of 1135
+    next  still  196 paragraphs  194 lines  186 benches  195 drawn  191.9 ±  3.8 ( 201) z +0.82 placebo +0.56
+    set   still  196 paragraphs  231 lines  320 benches  249 drawn  255.9 ±  4.4 ( 267) z -1.55 placebo +0.03
+9.4.293.18         ceiling  461 of 1135
+    next  still  211 paragraphs  207 lines  204 benches  203 drawn  203.7 ±  3.9 ( 215) z -0.18 placebo -0.96
+    set   still  211 paragraphs  240 lines  323 benches  261 drawn  265.9 ±  4.2 ( 278) z -1.15 placebo +1.21
+9.4.295.18         ceiling  462 of 1135
+    next  still  210 paragraphs  207 lines  203 benches  202 drawn  203.4 ±  3.9 ( 214) z -0.35 placebo -0.86
+    set   still  210 paragraphs  240 lines  323 benches  261 drawn  265.7 ±  4.2 ( 277) z -1.10 placebo +0.79
+9.4.309.18         ceiling  460 of 1135
+    next  still  208 paragraphs  205 lines  199 benches  201 drawn  200.8 ±  3.6 ( 211) z +0.06 placebo +1.19
+    set   still  208 paragraphs  235 lines  323 benches  258 drawn  265.1 ±  4.4 ( 277) z -1.63 placebo +0.66
+9.4.311.18         ceiling  460 of 1135
+    next  still  207 paragraphs  204 lines  199 benches  201 drawn  200.3 ±  3.3 ( 211) z +0.22 placebo +1.44
+    set   still  207 paragraphs  235 lines  323 benches  258 drawn  264.0 ±  4.4 ( 276) z -1.36 placebo +0.69
+9.4.318.18         ceiling  461 of 1135
+    next  still  207 paragraphs  196 lines  194 benches  195 drawn  196.3 ±  3.8 ( 208) z -0.35 placebo +0.72
+    set   still  207 paragraphs  234 lines  319 benches  258 drawn  260.8 ±  4.4 ( 273) z -0.64 placebo +0.72
+
+579 procedures; z of the changes at the benches against changes at drawn words, and of the first draw against the other draws (placebo)
+
+a change read as `next`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0       38       52              -1.0      111       78
+         2.0        1        4              -2.0        6        5
+         3.0        0        0              -3.0        0        0
+         4.0        0        0              -4.0        0        0
+  median z -0.36, placebo -0.07
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -1.21 to +1.95; 47 of 200 at or below the benches' -0.36, 153 at or above
+  the 8 best by z
+  0.4.303.50         ceiling  474 still  228 paragraphs  212 lines  210 benches  217 drawn  209.1 ±  3.8 ( 218) z +2.09 placebo -0.84
+      dials x r3:18 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after x r4:14 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before @1171; r4:17 on ring 1, with the sign under it
+  5.3.19.15          ceiling  465 still  209 paragraphs  205 lines  197 benches  208 drawn  201.4 ±  3.6 ( 212) z +1.84 placebo +0.16
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after v r4:1 on ring 3, the sign under it where more of it lies
+  12.4.293.3         ceiling  457 still  197 paragraphs  187 lines  190 benches  197 drawn  190.4 ±  3.6 ( 200) z +1.82 placebo +1.56
+      dials @172; r3:25 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after @170; r4:7 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  7.4.309.3          ceiling  455 still  192 paragraphs  188 lines  187 benches  194 drawn  188.0 ±  3.3 ( 200) z +1.81 placebo +0.61
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after @1171; r4:17 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  5.3.19.13          ceiling  465 still  208 paragraphs  204 lines  195 benches  206 drawn  200.3 ±  3.5 ( 210) z +1.65 placebo +0.21
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after v r4:1 on ring 3, with the sign under it
+  14.3.20.46         ceiling  456 still  193 paragraphs  183 lines  183 benches  190 drawn  184.8 ±  3.2 ( 199) z +1.63 placebo -0.90
+      dials @172; r3:25 and x r4:33; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, the sign under it where more of it lies
+          after a letter of ring 4: after x r4:14 on ring 3, without the sign under it
+  6.4.293.35         ceiling  472 still  219 paragraphs  202 lines  207 benches  210 drawn  203.6 ±  4.1 ( 217) z +1.57 placebo +0.59
+      dials v r3:20 (of vo) and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @170; r4:7 on ring 3, with the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+  15.4.319.52        ceiling  477 still  233 paragraphs  211 lines  210 benches  218 drawn  212.2 ±  3.7 ( 223) z +1.56 placebo -0.60
+      dials v r3:30 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after x r4:33 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before @1171; r4:17 on ring 1, the sign under it where more of it lies
+
+a change read as `set`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0        1      153              -1.0      408        9
+         2.0        0        5              -2.0      115        0
+         3.0        0        0              -3.0        4        0
+         4.0        0        0              -4.0        0        0
+  median z -1.36, placebo +0.55
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -2.01 to +2.25; 2 of 200 at or below the benches' -1.36, 198 at or above
+  the 8 best by z
+  7.4.155.1          ceiling  503 still  259 paragraphs  272 lines  334 benches  297 drawn  290.9 ±  4.1 ( 300) z +1.51 placebo +0.53
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @169;v r2:26 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  7.4.107.1          ceiling  473 still  241 paragraphs  251 lines  317 benches  277 drawn  273.5 ±  3.9 ( 282) z +0.90 placebo +1.69
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @169;v r2:9 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  1.4.309.35         ceiling  476 still  238 paragraphs  261 lines  342 benches  283 drawn  280.9 ±  4.2 ( 291) z +0.51 placebo -0.68
+      dials x r3:18 and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @1171; r4:17 on ring 3, with the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+  8.3.19.30          ceiling  462 still  202 paragraphs  230 lines  320 benches  264 drawn  262.2 ±  4.1 ( 272) z +0.43 placebo +0.44
+      dials v r3:20 (of vo) and @1171; r4:17; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after @170; r4:7 on ring 3, without the sign under it
+  1.3.3.15           ceiling  462 still  203 paragraphs  235 lines  323 benches  266 drawn  264.9 ±  3.9 ( 274) z +0.29 placebo +0.55
+      dials x r3:18 and @170; r4:7; a word begins with ring 3
+          after a letter of ring 3: before x r3:18 on ring 1, without the sign under it
+          after a letter of ring 4: after v r4:1 on ring 3, the sign under it where more of it lies
+  1.4.311.35         ceiling  476 still  229 paragraphs  251 lines  337 benches  275 drawn  273.8 ±  4.5 ( 285) z +0.27 placebo -0.39
+      dials x r3:18 and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @1171; r4:17 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+  1.3.3.13           ceiling  462 still  205 paragraphs  238 lines  324 benches  266 drawn  265.2 ±  3.9 ( 274) z +0.21 placebo -0.05
+      dials x r3:18 and @170; r4:7; a word begins with ring 3
+          after a letter of ring 3: before x r3:18 on ring 1, without the sign under it
+          after a letter of ring 4: after v r4:1 on ring 3, with the sign under it
+  6.4.302.35         ceiling  477 still  228 paragraphs  252 lines  339 benches  277 drawn  276.1 ±  4.7 ( 291) z +0.19 placebo -0.67
+      dials v r3:20 (of vo) and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after x r4:14 on ring 3, without the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it

@@ -401,8 +401,8 @@ def from_anywhere(spellings: Word, first: int, pieces: Pieces, known: dict[Word,
 
 
 def ends(spellings: Word, first: int, pieces: Pieces, standings: np.ndarray) -> np.ndarray:
-    """[place of ring 3's dial][place of ring 4's dial] the standings a word (any of its spellings) can end on from `standings`."""
-    out = np.zeros((PLACES, PLACES), dtype=bool)
+    """[place of ring 3's dial][place of ring 4's dial] the standings a word (any of its spellings) can end on from `standings` (of its shape: all the places, or a block of them with the pieces cut to it)."""
+    out = np.zeros(standings.shape, dtype=bool)
     for word in spellings:
         reach: dict[tuple[int, int], np.ndarray] = {(0, first): standings}
         for at in range(len(word)):

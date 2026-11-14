@@ -1,0 +1,73 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f66r 287 words, 18 benches, 32 lines, 5 paragraphs; f58r 373 words, 11 benches, 41 lines, 3 paragraphs; f49v 132 words, 10 benches, 26 lines, 3 paragraphs; f85r1 343 words, 14 benches, 35 lines, 9 paragraphs
+a bench read as: gallows; 200 draws of as many changes per page at drawn words
+words written: ceiling (quarters free at every word); per reading of a change: still (no change), a change at every paragraph, at every line, at the benches; drawn: mean ± deviation (most)
+the state: quarters
+5.3.19.86          ceiling  327 of 1135
+    next  still  128 paragraphs  117 lines  110 benches  101 drawn  110.9 ±  4.0 ( 125) z -2.49 placebo -0.73
+    set   still  128 paragraphs  149 lines  209 benches  164 drawn  166.3 ±  3.3 ( 175) z -0.71 placebo -1.01
+15.4.183.66        ceiling  460 of 1135
+    next  still  189 paragraphs  186 lines  185 benches  181 drawn  181.9 ±  4.0 ( 195) z -0.22 placebo +1.29
+    set   still  189 paragraphs  215 lines  307 benches  236 drawn  243.9 ±  4.3 ( 255) z -1.84 placebo +0.95
+1.4.110.35+60      ceiling  722 of 1135
+    next  still  437 paragraphs  394 lines  389 benches  385 drawn  391.1 ±  7.2 ( 411) z -0.85 placebo +0.27
+    set   still  437 paragraphs  457 lines  546 benches  471 drawn  480.1 ±  4.6 ( 492) z -1.98 placebo -0.46
+5.4.9.65           ceiling  951 of 1135
+    next  still  792 paragraphs  713 lines  692 benches  690 drawn  701.6 ±  8.8 ( 730) z -1.32 placebo +1.43
+    set   still  792 paragraphs  801 lines  864 benches  826 drawn  818.2 ±  3.7 ( 831) z +2.10 placebo +0.48
+
+4 procedures; z of the changes at the benches against changes at drawn words, and of the first draw against the other draws (placebo)
+
+a change read as `next`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0        0        2              -1.0        2        0
+         2.0        0        0              -2.0        1        0
+         3.0        0        0              -3.0        0        0
+         4.0        0        0              -4.0        0        0
+  median z -1.08, placebo +0.78
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -1.67 to +1.99; 6 of 200 at or below the benches' -1.08, 194 at or above
+  the 4 best by z
+  15.4.183.66        ceiling  460 still  189 paragraphs  186 lines  185 benches  181 drawn  181.9 ±  4.0 ( 195) z -0.22 placebo +1.29
+      dials v r3:30 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  1.4.110.35+60      ceiling  722 still  437 paragraphs  394 lines  389 benches  385 drawn  391.1 ±  7.2 ( 411) z -0.85 placebo +0.27
+      dials x r3:18 and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+          after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  5.4.9.65           ceiling  951 still  792 paragraphs  713 lines  692 benches  690 drawn  701.6 ±  8.8 ( 730) z -1.32 placebo +1.43
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+          after a letter of ring 3: on x r3:18 on ring 4
+          after a letter of ring 4: on x r4:33 on ring 1
+  5.3.19.86          ceiling  327 still  128 paragraphs  117 lines  110 benches  101 drawn  110.9 ±  4.0 ( 125) z -2.49 placebo -0.73
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+
+a change read as `set`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0        1        0              -1.0        2        1
+         2.0        1        0              -2.0        0        0
+         3.0        0        0              -3.0        0        0
+         4.0        0        0              -4.0        0        0
+  median z -1.28, placebo +0.01
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -1.71 to +1.44; 4 of 200 at or below the benches' -1.28, 196 at or above
+  the 4 best by z
+  5.4.9.65           ceiling  951 still  792 paragraphs  801 lines  864 benches  826 drawn  818.2 ±  3.7 ( 831) z +2.10 placebo +0.48
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+          after a letter of ring 3: on x r3:18 on ring 4
+          after a letter of ring 4: on x r4:33 on ring 1
+  5.3.19.86          ceiling  327 still  128 paragraphs  149 lines  209 benches  164 drawn  166.3 ±  3.3 ( 175) z -0.71 placebo -1.01
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+  15.4.183.66        ceiling  460 still  189 paragraphs  215 lines  307 benches  236 drawn  243.9 ±  4.3 ( 255) z -1.84 placebo +0.95
+      dials v r3:30 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  1.4.110.35+60      ceiling  722 still  437 paragraphs  457 lines  546 benches  471 drawn  480.1 ±  4.6 ( 492) z -1.98 placebo -0.46
+      dials x r3:18 and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+          after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies

@@ -1,0 +1,4 @@
+1159 procedures, the state: quarters, a change read as `set`; how uneven the stretches between the changes are
+  the benches 0.154; the draws 0.131, from 0.102 to 0.211; 19 of 200 draws at least as much
+  over the draws it goes with the median z of the draw read as the text: correlation -0.405
+  a draw lying as the benches would have a median z of -0.39 by that line; the benches have -1.34

@@ -1,0 +1,71 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+53 benches in 1137 words; 188 words (0.165) stand on the first line of a paragraph
+
+ckh: 15, on the first line of a paragraph 0
+  f66r.52    word  9/ 9 line  2          chedy |     ch [ckh] y       | |
+  f66r.59    word  8/ 9 line  2       shokaiir |     ch [ckh] ey      | dard
+  f66r.66    word  2/ 7 line  3           shor |     sh [ckh] eody    | dal
+  f66r.73    word  5/10 line  3           qoky |     ch [ckh] edy     | shey
+  f66r.81    word  5/ 5 line 11        shekaly |     sh [ckh] ar      | |
+  f58r.2     word  3/ 9 line  1             or |        [ckh] y       | olchear
+  f58r.20    word  1/ 9 line  4              | |  ysheo [ckh] y       | olchey
+  f58r.35    word  5/ 9 line  9         sharal |        [ckh] ol      | shol
+  f58r.36    word  3/ 7 line 10         shokal |    cho [ckh] y       | qoky
+  f58r.39    word  6/ 9 line 13          sheol |     qo [ckh] y       | qokaly
+  f49v.4     word  4/ 4 line  1            sho |        [ckh] y       | |
+  f49v.20    word  2/ 3 line  9   qsakshodaiin |     sh [ckh] y       | dar
+  f49v.24    word  2/ 5 line 11       ochokeey |        [ckh] ey      | daiin
+  f85r1.2    word 11/12 line  1          otedy |     ch [ckh] dy      | otam
+  f85r1.8    word  2/11 line  1          daiin |     ch [ckh] dy      | qotchdy
+  before it in the word: ch 5, nothing 4, sh 3, ysheo 1, cho 1, qo 1
+  after it in the word:  y 7, ey 2, dy 2, eody 1, edy 1, ar 1, ol 1
+
+cth: 23, on the first line of a paragraph 1
+  f66r.52    word  3/ 9 line  2          chady |        [cth] dy      | qokees
+  f66r.55    word  7/ 8 line  5           dyky |     ch [cth] o       | rotaiin
+  f66r.59    word  2/ 9 line  2        qocheky |     sh [cth] y       | dalal
+  f66r.71    word  5/10 line  1         sheody |     ch [cth] edy     | dal
+  f66r.72    word  4/10 line  2        ykeeody |   sheo [cth] y       | ol
+  f66r.75    word 10/11 line  5        ltsholy |    she [cth] y       | rol
+  f66r.76    word  3/ 9 line  6          sheol |     qo [cth] edy     | qokedy
+  f66r.76    word  7/ 9 line  6         qokaly |     sh [cth] y       | qotal
+  f66r.80    word  6/ 9 line 10         sheedy |     sh [cth] y       | lkeol
+  f58r.33    word  1/ 8 line  7              | |   scho [cth] ey      | dalols
+  f58r.35    word  9/ 9 line  9           aiin |   sheo [cth] am      | |
+  f58r.36    word  5/ 7 line 10           qoky |     ch [cth] y       | ykeeshy
+  f49v.6     word  2/ 4 line  2        chotchy |     ch [cth] y       | cthy
+  f49v.6     word  3/ 4 line  2         chcthy |        [cth] y       | koddy
+  f49v.22    word  2/ 4 line 10          dchol |        [cth] ol      | daiin
+  f49v.36    word  4/ 6 line  0          chols |  choch [cth] ey      | dcheol
+  f49v.46    word  8/ 9 line  5            sol |     ch [cth] o       | s
+  f85r1.2    word  3/12 line  1          cheey |     qo [cth] dy      | otedy
+  f85r1.13   word  2/12 line  2       rsheodar |     qo [cth] y       | kar
+  f85r1.18   word  5/10 line  1        qodaiin |     ch [cth] chy     | checphey
+  f85r1.21   word  6/11 line  1         okaiin |   cheo [cth] ey      | olor
+  f85r1.25   word  3/ 5 line  2         oteody |     ch [cth] dy      | qokaiin
+  f85r1.30   word  4/10 line  2         okeder |     ch [cth] y       | okedy
+  before it in the word: ch 8, nothing 3, sh 3, qo 3, sheo 2, she 1, scho 1, choch 1, cheo 1
+  after it in the word:  y 10, dy 3, ey 3, o 2, edy 2, am 1, ol 1, chy 1
+
+cph: 12, on the first line of a paragraph 7
+  f66r.53    word  6/10 line  3        qotedal |     ch [cph] eor     | ykady
+  f66r.57    word  1/10 line  0              | |     to [cph] eey     | dol
+  f66r.79    word  8/ 8 line  9       qotchedy |        [cph] edy     | |
+  f58r.11    word  1/ 7 line 10              | |     qo [cph] ody     | qokalam
+  f58r.37    word  3/ 7 line 11      olchocfhy |        [cph] ol      | chykaldy
+  f49v.2     word  3/ 4 line  0           shol |        [cph] okchol  | chcfhey
+  f85r1.17   word  5/10 line  0           shor |        [cph] edy     | dair
+  f85r1.17   word  7/10 line  0           dair |     sh [cph] ey      | opchey
+  f85r1.18   word  6/10 line  1       chcthchy |    che [cph] ey      | otshey
+  f85r1.20   word  4/11 line  0         kshedy |     qo [cph] dy      | qofol
+  f85r1.26   word 10/13 line  0            ain |     ch [cph] dy      | dar
+  f85r1.28   word 11/11 line  0            dal |        [cph] edy     | |
+  before it in the word: nothing 5, ch 2, qo 2, to 1, sh 1, che 1
+  after it in the word:  edy 3, ey 2, dy 2, eor 1, eey 1, ody 1, ol 1, okchol 1
+
+cfh: 3, on the first line of a paragraph 2
+  f66r.67    word  2/ 9 line  0        psheody |        [cfh] ol      | shofol
+  f58r.37    word  2/ 7 line 11       opolkeor |  olcho [cfh] y       | cphol
+  f49v.2     word  4/ 4 line  0      cphokchol |     ch [cfh] ey      | |
+  before it in the word: nothing 1, olcho 1, ch 1
+  after it in the word:  ol 1, y 1, ey 1

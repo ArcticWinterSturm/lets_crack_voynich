@@ -1,0 +1,86 @@
+
+1159 procedures; z of the changes at the benches against changes at drawn words, and of the first draw against the other draws (placebo)
+
+a change read as `next`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0       77      105              -1.0      243      143
+         2.0        2        6              -2.0        9       10
+         3.0        0        0              -3.0        0        0
+         4.0        0        0              -4.0        0        0
+  median z -0.38, placebo -0.13
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -1.20 to +1.96; 47 of 200 at or below the benches' -0.38, 153 at or above
+  the 8 best by z
+  0.4.303.50         ceiling  474 still  228 paragraphs  212 lines  210 benches  217 drawn  209.1 ±  3.8 ( 218) z +2.09 placebo -0.84
+      dials x r3:18 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after x r4:14 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: before @1171; r4:17 on ring 1, with the sign under it
+  0.4.302.50         ceiling  474 still  226 paragraphs  211 lines  215 benches  221 drawn  213.3 ±  3.7 ( 226) z +2.08 placebo -0.89
+      dials x r3:18 and v r4:1; a word begins with ring 4
+          after a letter of ring 3: after x r4:14 on ring 3, without the sign under it
+          after a letter of ring 4: before @1171; r4:17 on ring 1, with the sign under it
+  2.4.317.3          ceiling  455 still  197 paragraphs  186 lines  190 benches  199 drawn  192.1 ±  3.5 ( 203) z +1.96 placebo -0.04
+      dials x r3:18 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after x r4:33 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  5.3.19.15          ceiling  465 still  209 paragraphs  205 lines  197 benches  208 drawn  201.4 ±  3.6 ( 212) z +1.84 placebo +0.16
+      dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after v r4:1 on ring 3, the sign under it where more of it lies
+  17.4.301.3         ceiling  456 still  192 paragraphs  188 lines  185 benches  195 drawn  188.1 ±  3.7 ( 204) z +1.84 placebo -0.03
+      dials v r3:30 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after x r4:14 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  12.4.293.3         ceiling  457 still  197 paragraphs  187 lines  190 benches  197 drawn  190.4 ±  3.6 ( 200) z +1.82 placebo +1.56
+      dials @172; r3:25 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after @170; r4:7 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  7.4.309.3          ceiling  455 still  192 paragraphs  188 lines  187 benches  194 drawn  188.0 ±  3.3 ( 200) z +1.81 placebo +0.61
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: after @1171; r4:17 on ring 3, with the sign under it
+          after a letter of ring 4: before v r4:1 on ring 1, without the sign under it
+  9.3.19.29          ceiling  465 still  202 paragraphs  204 lines  196 benches  206 drawn  199.4 ±  3.7 ( 211) z +1.81 placebo +0.44
+      dials v r3:20 (of vo) and x r4:33; a word begins with ring 3
+          after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+          after a letter of ring 4: after @170; r4:7 on ring 3, with the sign under it
+
+a change read as `set`
+  z at least  benches  placebo         z at most  benches  placebo
+         1.0        4      313              -1.0      795       14
+         2.0        0       11              -2.0      229        0
+         3.0        0        0              -3.0       16        0
+         4.0        0        0              -4.0        0        0
+  median z -1.34, placebo +0.57
+  one placing of the changes moves all the procedures at once: every draw read as the text has its median z from -2.00 to +2.25; 4 of 200 at or below the benches' -1.34, 196 at or above
+  the 8 best by z
+  7.4.155.1          ceiling  503 still  259 paragraphs  272 lines  334 benches  297 drawn  290.9 ±  4.1 ( 300) z +1.51 placebo +0.53
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @169;v r2:26 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  17.4.92.1          ceiling  513 still  255 paragraphs  266 lines  340 benches  296 drawn  291.1 ±  4.2 ( 301) z +1.15 placebo +1.40
+      dials v r3:30 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before v r2:4 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: on v r4:1 on ring 1
+  17.4.251.1         ceiling  541 still  259 paragraphs  274 lines  347 benches  304 drawn  298.6 ±  4.7 ( 310) z +1.14 placebo +0.29
+      dials v r3:30 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @169;v r2:60 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  17.4.100.1         ceiling  519 still  259 paragraphs  269 lines  340 benches  297 drawn  292.4 ±  4.4 ( 304) z +1.05 placebo +0.83
+      dials v r3:30 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before x r2:5 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: on v r4:1 on ring 1
+  12.4.276.1         ceiling  495 still  199 paragraphs  237 lines  306 benches  260 drawn  256.0 ±  4.3 ( 266) z +0.92 placebo -0.01
+      dials @172; r3:25 and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @172; r2:67 on ring 3, the sign under it where more of it lies
+          after a letter of ring 4: on v r4:1 on ring 1
+  7.4.107.1          ceiling  473 still  241 paragraphs  251 lines  317 benches  277 drawn  273.5 ±  3.9 ( 282) z +0.90 placebo +1.69
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before @169;v r2:9 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  7.4.139.1          ceiling  524 still  299 paragraphs  304 lines  368 benches  327 drawn  324.2 ±  4.0 ( 335) z +0.72 placebo -0.29
+      dials v r3:20 (of vo) and x r4:14; a word begins with ring 4
+          after a letter of ring 3: before v r2:21 on ring 3, without the sign under it
+          after a letter of ring 4: on v r4:1 on ring 1
+  1.4.309.35         ceiling  476 still  238 paragraphs  261 lines  342 benches  283 drawn  280.9 ±  4.2 ( 291) z +0.51 placebo -0.68
+      dials x r3:18 and @170; r4:7; a word begins with ring 4
+          after a letter of ring 3: after @1171; r4:17 on ring 3, with the sign under it
+          after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
