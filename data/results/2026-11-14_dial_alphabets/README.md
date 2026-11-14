@@ -12,7 +12,7 @@ skript = "scripts/analysis/kolo/dial_alphabets.py"
 commit = "viz git log"
 verdikt = "ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi)"
 vysledek = "Z 2 099 200 postupů má podíl písmen s vlastním kusem (menší z obou disků, nejlepší dvojice čtvrtin) aspoň 0,8 žádný, aspoň 0,7 jich má 18 (nejvíc 0,706 = 12 ze 17), aspoň 0,5 jich má 180 877. Po discích: prstenec 3 nejvýš 0,706 (5 částí a značek z 6 400 má ≥ 0,7), prstenec 4 nejvýš 0,706 (72 z 6 560). Značky na vylosovaných úhlech: ≥ 0,8 žádný, ≥ 0,7 má 84, 87 a 21, ≥ 0,5 má 185 044, 179 170 a 179 745; nejvíc 0,765, 0,706 a 0,765."
-fakta = ["I325"]
+fakta = ["I325", "I326"]
 soubory = ["dial_alphabets_run.txt", "dial_alphabets_marks1_run.txt", "dial_alphabets_marks2_run.txt", "dial_alphabets_marks3_run.txt", "dial_alphabets_pairs_run.txt", "dial_alphabets_pairs_marks1_run.txt", "dial_alphabets_pairs_marks2_run.txt", "dial_alphabets_pairs_marks3_run.txt", "dial_alphabets_pairs_whole.json", "dial_alphabets_pairs_whole_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (zápis, 14. 11. 2026)"
