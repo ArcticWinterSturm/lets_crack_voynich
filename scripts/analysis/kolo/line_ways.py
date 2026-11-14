@@ -118,6 +118,16 @@ Null      dealt: the words of every page dealt anew over the places of that page
           (box.control.streams, --draws), read by the same code; the same counts beside those of the text. It says
           whether the breaks and the pinned words come from the order of the words or from the words alone. The
           other commands are readings, not verdicts. The count of ways depends on --most and on the rule.
+Through   through --bench-as bare,e+sign: the bench read through instead of as an order. RemoteFox 14 Nov 2026:
+          "tohle jsem myslel jestli nedelaj teda ty lavice, ze najednou vezmes okal"; "doslova z toho muzes zpetne
+          precist natoceni prstencu". The word with a bench is one member of the row, written whole from the
+          wheel: the bench as its gallows alone (bare: ckh is k) or as e and the gallows (e+sign: ckh is e k),
+          so the wheel is not set anew there and the row says what it did. Every pair of neighbours both
+          written, by kind (one of them has a bench; else one has a bare gallows; else other): does the row
+          hold between them or break. Null by the same code: the words of every page dealt anew (--draws),
+          which keeps the words and loses who stands beside whom. Then every word with a bench with its
+          neighbours, `==` where the row holds, `//` where it breaks, `~word` no way writes, and the ways
+          left of it. A listing to read the turns back from, not a verdict.
 Limits    the fewest pieces are not preferred: a word of two pieces is also tried as three. A word the wheel does not
           write breaks the row and unbinds its neighbours. The ways are by ring and kind of piece; a piece that
           stands at several places of a ring is one way with several standings.
@@ -125,6 +135,7 @@ Limits    the fewest pieces are not preferred: a word of two pieces is also trie
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py wirings --pages f66r > results/2026-11-10_line_ways/wirings_f66r_run.txt
                 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py read --pages f66r --wiring 1,2,2,0 --lines f66r.53,f66r.54,f66r.55
                 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py benches --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0 > results/2026-11-10_line_ways/benches_four_pages_run.txt
+                PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py through --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0 > results/2026-11-14_bench_through/through_four_pages_run.txt
 """
 
 from __future__ import annotations
@@ -167,6 +178,12 @@ CHAIN_KEYS = {"last": "written last", "first": "it begins with", UNDER: "left un
 ROW = 68
 HUMAN = {**{f"{count:+d} signs of the row": count * 360 / ROW for count in (1, 2, 3, 4, -1, -2, -3, -4)}, "a quarter": 90.0, "a quarter back": -90.0, "a half": 180.0}
 TAKEN = ("at one standing", "turned in front of the sign", "turned behind the sign")
+GALLOWS = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
+BENCH_AS = {"bare": ("{}",), "e+sign": ("e", "{}"), "e+sign+e": ("e", "{}", "e")}
+BENCH = "bench"
+BARE = "bare gallows"
+OTHER = "other"
+OFF = "off the wheel"
 
 
 def main() -> None:
@@ -242,6 +259,12 @@ def main() -> None:
         wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
         mixed = [dealt(text, streams.rng(SEED, "line_ways", "marks", args.pages, draw)) for draw in range(args.draws)]
         print(describe_marks(wired, [read(wired, text, name, args.most, turning, heads) for name in names], args.show, [[read(wired, one, name, args.most, turning, heads) for name in names] for one in mixed]))
+    if args.command == "through":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
+        for how in (one.strip() for one in args.bench_as.split(",")):
+            rngs = [streams.rng(SEED, "line_ways", "through", args.pages, how, draw) for draw in range(args.draws)]
+            print()
+            print(describe_through(wired, Text.of(pages, benches=True), names, how, args.most, turning, rngs, args.show), flush=True)
     if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
@@ -257,9 +280,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument(
-        "command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks")
-    )
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks", "through"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -285,6 +306,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--mark-discs", default="1,2", help="beaks: the discs whose special signs are all marks at once")
     parser.add_argument("--between", action="store_true", help="a ring also gives the pieces between the marks of its two other discs (out of the middle of an item)")
     parser.add_argument("--no-benches", action="store_true", help="a word with a bench has no way (the reading before benches were orders)")
+    parser.add_argument("--bench-as", default="bare,e+sign", help=f"through: what a bench is read as, comma-separated ({', '.join(BENCH_AS)})")
     return parser.parse_args()
 
 
@@ -641,6 +663,141 @@ def describe_benches(wired: ways.Wired, line: Line, show: int) -> str:
             if 0 < len(alive) <= show:
                 out += [f"      {'before' if index < at else 'behind'} {line.words[index]:14s} {wired.describe(way, stand)}" for way, stand in alive]
     return "\n".join(out)
+
+
+def describe_through(wired: ways.Wired, text: Text, names: list[str], how: str, most: int, turning: tuple[int, ...], rngs: list[random.Random], show: int) -> str:
+    """
+    The rows with every bench read through as `how`: per kind of pair of neighbours how often the row breaks, the
+    text beside the pages dealt anew, and every word with a bench with its neighbours and the ways left of it.
+
+    Args:
+        text: The text with the benches kept in its spellings (Text.of with benches=True).
+        how: A key of BENCH_AS.
+    """
+    plain = read_through(text, how)
+    kinds = [kind_of(text.types[index]) for index in text.type_of]
+    found = [read(wired, plain, name, most, turning) for name in names]
+    counted = pairs_by_kind(plain, names, found, kinds)
+    deals = []
+    for rng in rngs:
+        mixed = dealt(plain, rng)
+        deals.append(pairs_by_kind(mixed, names, [read(wired, mixed, name, most, turning) for name in names], kinds))
+
+    out = [
+        f"bench read as {how} ({' '.join(BENCH_AS[how]).format('X')}); {len(rngs)} deals",
+        "   kind of word: words, written | kind of pair, both written: pairs, the row breaks, share | dealt: share mean (least to most)",
+    ]
+    for kind in (BENCH, BARE, OTHER):
+        pairs = counted[(kind, "pairs")]
+        shares = [deal[(kind, "broken")] / deal[(kind, "pairs")] for deal in deals if deal[(kind, "pairs")]]
+        said = f"{sum(shares) / len(shares):.3f} ({min(shares):.3f} to {max(shares):.3f})" if shares else "-"
+        out.append(f"   {kind:13s} {counted[(kind, 'words')]:4d} {counted[(kind, 'written')]:4d} | {pairs:4d} {counted[(kind, 'broken')]:4d} " f"{counted[(kind, 'broken')] / pairs if pairs else 0:.3f} | {said}")
+    out.append(f"   {OFF:13s} {counted[(OFF, 'words')]:4d}")
+    out.append("   the piece with the high sign, over the ways left (a word counts once, shared among its ways): words | r1 r2 r3 r4 | the high sign alone, a whole sign of the row")
+    for kind in (BENCH, BARE):
+        given = high_sign_from(wired, plain, names, found, kinds, kind)
+        total = given["words"] or 1
+        out.append(f"   {kind:13s} {given['words']:4.0f} | " + " ".join(f"{given[ring] / total:.3f}" for ring in cut.ROUND_RINGS) + f" | {given['row alone'] / total:.3f}")
+    out.append("")
+    for name, line in zip(names, found):
+        out += through_line(wired, line, [kinds[token] for token in plain.lines[plain.names.index(name)]], show)
+    return "\n".join(out)
+
+
+def read_through(text: Text, how: str) -> Text:
+    """The same text with every bench in its spellings read as signs of the wheel: BENCH_AS[how] around its gallows."""
+
+    def through(spelling: knife.Letters) -> knife.Letters:
+        out: list[str] = []
+        for sign in spelling:
+            out += [one.format(GALLOWS[sign]) for one in BENCH_AS[how]] if sign in GALLOWS else [sign]
+        return tuple(out)
+
+    return dataclasses.replace(text, types=[tuple(through(spelling) for spelling in spellings) for spellings in text.types])
+
+
+def kind_of(spellings: tuple[knife.Letters, ...]) -> str:
+    """A word by its high signs: it has a bench, else a bare gallows, else neither; or a sign off the wheel."""
+    if not spellings:
+        return OFF
+    if any(sign in GALLOWS for spelling in spellings for sign in spelling):
+        return BENCH
+    if any(sign in GALLOWS.values() for spelling in spellings for sign in spelling):
+        return BARE
+    return OTHER
+
+
+def pairs_by_kind(text: Text, names: list[str], lines: list[Line], kinds: list[str]) -> collections.Counter:
+    """
+    Per kind of word the words and those some way writes; per kind of pair of neighbours both written (a bench in
+    either, else a bare gallows in either, else other) the pairs and those the row breaks between.
+    """
+    counted: collections.Counter = collections.Counter()
+    for name, line in zip(names, lines):
+        tokens = text.lines[text.names.index(name)]
+        if len(tokens) != len(line.rows):
+            raise ValueError(f"{name}: {len(line.rows)} members of the row for {len(tokens)} words")
+
+        for at, token in enumerate(tokens):
+            counted[(kinds[token], "words")] += 1
+            counted[(kinds[token], "written")] += bool(line.rows[at])
+            if not at or not line.rows[at] or not line.rows[at - 1]:
+                continue
+
+            pair = {kinds[token], kinds[tokens[at - 1]]}
+            kind = BENCH if BENCH in pair else BARE if BARE in pair else OTHER
+            counted[(kind, "pairs")] += 1
+            counted[(kind, "broken")] += line.breaks[at]
+    return counted
+
+
+def high_sign_from(wired: ways.Wired, text: Text, names: list[str], lines: list[Line], kinds: list[str], kind: str) -> collections.Counter:
+    """
+    For the words of one kind with a way left: the ring that gives the piece with a high sign, and how often that
+    piece is the high sign alone taken as a whole sign of the row. Every word weighs one, shared evenly among its
+    ways left and, inside a way, among its pieces with a high sign.
+    """
+    high = set(GALLOWS.values())
+    given: collections.Counter = collections.Counter()
+    for name, line in zip(names, lines):
+        for at, token in enumerate(text.lines[text.names.index(name)]):
+            alive = [way for way, stand in zip(line.rows[at], line.kept[at]) if stand is not None]
+            if kinds[token] != kind or not alive:
+                continue
+
+            given["words"] += 1
+            for way in alive:
+                pieces = [(wired.parts[index].knife.ring, letters) for index, letters in zip(way.parts, way.pieces) if high & set(letters)]
+                for ring, letters in pieces:
+                    weight = 1 / len(alive) / len(pieces)
+                    given[ring] += weight
+                    given["row alone"] += weight * (ring == 2 and len(letters) == 1)
+    return given
+
+
+def through_line(wired: ways.Wired, line: Line, kinds: list[str], show: int) -> list[str]:
+    """Every word with a bench of the line between its neighbours: == the row holds, // it breaks, ~ no way writes."""
+
+    def member(index: int) -> str:
+        if not line.rows[index]:
+            return f"~{line.words[index]}"
+        return f"{line.words[index]} {len(line.rows[index])}>{sum(stand is not None for stand in line.kept[index])}"
+
+    def joint(index: int) -> str:
+        return "//" if line.breaks[index] else "=="
+
+    out = []
+    for at, kind in enumerate(kinds):
+        if kind != BENCH:
+            continue
+
+        front = f"{member(at - 1)} {joint(at)} " if at else "| "
+        back = f" {joint(at + 1)} {member(at + 1)}" if at + 1 < len(kinds) else " |"
+        out.append(f"{line.name}  {front}[{member(at)}]{back}")
+        alive = [(way, stand) for way, stand in zip(line.rows[at], line.kept[at]) if stand is not None]
+        if len(alive) <= show:
+            out += [f"      {wired.describe(way, stand)}" for way, stand in alive]
+    return out
 
 
 def describe_heads(wired: ways.Wired, line: Line, show: int) -> str:

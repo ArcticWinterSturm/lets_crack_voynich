@@ -254,3 +254,22 @@ def test_beaks_count_the_words_all_the_special_signs_of_a_disc_write_as_marks():
 
     assert shown[0].startswith("beaks: every special sign of discs 1, 2 a mark at once (disc 1: 4, disc 2: 5); 3 words without a bench")
     assert shown[1].startswith("   one mark a disc writes 2; of the 1 it does not write, all the special signs as marks write ") and "| as many marks on other signs of the same discs " in shown[1]
+
+
+def test_a_bench_read_through_is_one_member_written_whole_from_the_wheel(wired):
+    text = Text.of(["f66r"], benches=True)
+    plain = line_ways.read_through(text, "bare")
+    line = line_ways.read(wired, plain, "f66r.52", 3, TURNING)
+
+    assert line.words[-1] == "chckhy" and not any(line.benches) and line.rows[-1], "no stretches, no wheel set anew, and a way writes it"
+    assert ("ch", "e", "k", "y") in {spelling for spellings in line_ways.read_through(text, "e+sign").types for spelling in spellings}
+    assert line_ways.kind_of((("ch", "ckh", "y"),)) == line_ways.BENCH
+    assert line_ways.kind_of((("o", "k", "a", "l"),)) == line_ways.BARE
+    assert line_ways.kind_of((("d", "a", "i", "i", "n"),)) == line_ways.OTHER
+    assert line_ways.kind_of(()) == line_ways.OFF
+
+    kinds = [line_ways.kind_of(text.types[index]) for index in text.type_of]
+    counted = line_ways.pairs_by_kind(plain, ["f66r.52"], [line], kinds)
+    assert counted[(line_ways.BENCH, "words")] == 2 and counted[(line_ways.BENCH, "broken")] <= counted[(line_ways.BENCH, "pairs")]
+    given = line_ways.high_sign_from(wired, plain, ["f66r.52"], [line], kinds, line_ways.BENCH)
+    assert given["words"] == 2 and abs(sum(given[ring] for ring in (1, 2, 3, 4)) - 2) < 1e-9

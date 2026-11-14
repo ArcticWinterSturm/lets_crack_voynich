@@ -78,7 +78,33 @@ Jak to čte agentka kola:
 
 > ?? Hypotéza (agentka kola): malý krok mezi sousedy má dva druhy. `l`↔`r` a `q` jsou posun po prstenci. `k`↔`t` posun po prstenci není: je to stejné slovo se značkou na druhém ze dvou vysokých míst řady. Vysoký znak ve slově by pak nebyl kus opsaný z disku, ale opis toho, na čem v řadě stojí značka.
 
-Prstenec 2 jako zdroj výstupu se nikdy nezkoušel a VM ho neumí (`scripts/vm2/README.md`, „Co chybí“). I323 zkoušel jen znak uvnitř lavice.
+Prstenec 2 jako zdroj výstupu neumí VM (`scripts/vm2/README.md`, „Co chybí“); solver z 10. 11. z něj celé znaky bere. I323 zkoušel jen znak uvnitř lavice.
+
+**Staženo téhož večera.** Na f66r ř. 5 (`qokeeody qokeody qokeody qokar`) jde `k` z položky `qokar` i s `qo`, ne z řady; opis z řady by tam musel platit zároveň a nemůže. On k tomu:
+
+> !! (RemoteFox, 14. 11. 2026 večer) „also ten ř 5 je co? to jsem myslel ze dava smysl jen s natocenim prstencu ze, doslova z toho muzes zpetne precist natoceni prstencu“
+
+Dvojici `okal`→`otal` jde číst i bez řady: `okal` je položka prstence 1, `otal` položka prstence 3. Ostatní dvojice `k`↔`t` z výpisu (`kedy`/`tedy`, `tchedy`/`kchedy`, `okar`/`otar`, `qokain`/`qotain`) takové dvojče na kole nemají.
+
+## Lavice čtená skrz
+
+> !! (RemoteFox, 14. 11. 2026 večer, k tomu, že `okal` a `otal` jsou položky dvou různých prstenců) „mno, ok. tohle jsem myslel jestli nedelaj teda ty lavice, ze najednou vezmes okal.“
+
+Natočení jde zpátky číst solverem z 10. 11. ([způsoby a škrtání](remotefox_loupani_obalky_skrtani.md)). Ten ale u lavice kolo nastavoval volně znovu, takže neříkal, jestli se tam něco pohnulo. Nově se slovo s lavicí čte celé z kola (lavice jako holý vysoký znak, nebo `e` + znak) a řada říká sama, kde drží a kde se trhá ([výsledek](../data/results/2026-11-14_bench_through/README.md); čtyři stránky v jeho čtení, 53 lavic, nula 20 rozdání týchž stránek):
+
+| co | text | rozdané stránky |
+|---|---|---|
+| řada se trhá mezi slovem s lavicí a sousedem | 9 ze 46 (0,196) | 0,233 (0,132 až 0,342) |
+| řada se trhá mezi slovem s holým vysokým znakem a sousedem | 70 z 332 (0,211) | 0,219 (0,175 až 0,258) |
+| řada se trhá mezi slovy bez vysokého znaku | 10 z 220 (0,045) | 0,094 (0,052 až 0,129) |
+| vysoký znak jako samotný znak řady: slova s lavicí | 0,241 (32 slov) | |
+| vysoký znak jako samotný znak řady: slova s holým znakem | 0,148 (333 slov) | |
+
+- **Na lavicích se řada netrhá víc než jinde**, ani víc než po rozdání slov. Lavice jako místo, kde se mění nastavení, v tomhle solveru vidět není.
+- **Vysoký znak z lavice nejde z jiného prstence než holý.** Rozdíl u řady jsou asi tři slova.
+- Slova s vysokým znakem (s lavicí i bez) se trhají čtyřikrát až pětkrát častěji než slova bez něj, v textu i po rozdání: je to vlastnost těch slov.
+
+Slabé ne, ne vyloučení: solver smí mezi slovy otočit jeden disk o cokoli, takže drží snadno; lavic je 53 a zasazený text k tomu není.
 
 ## Znaky v lavici a jejich místa na kole
 
@@ -143,7 +169,7 @@ Agentka kola přečetla jeho větu o `q` („zvatlani s q nam rika ze se pouziva
 ## Otevřené
 
 - Co vybírá kopii řady a co dělá lavice (možná jedna otázka).
-- Vysoký znak jako opis řady, ne kus z disku.
+- Vysoký znak jako opis řady: staženo (ř. 5). Proč se při záměně `k`↔`t` nemění zbytek slova, zůstává bez vysvětlení.
 - `ch` vpředu slova: přidané nebo ubrané, na kole pro to místo není.
 - Programy pro hrubou sílu na tohle zatím nejsou; diskuse trvá.
 
