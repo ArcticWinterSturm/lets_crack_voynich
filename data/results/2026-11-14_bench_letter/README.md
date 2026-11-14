@@ -48,7 +48,7 @@ Kus jako celý zbytek slova (`bench_letter_whole_run.txt`):
 
 769 dvojic nenapíše žádnou lavici (podíl 1). Nejmenší podíl 0,022 (`0.4.111.50`, prstenec 3: 22 lavic z 53, nejvíc při jakémkoli přiřazení 27; `t` → `y` 10×, `k` → `y` 7×, `t` → `ey` 3×, `k` → `ey` 2×; s rozdanými znaky 0,031).
 
-**Na slovech.** Nejlepší postupy píšou po `k` i po `t` tentýž kus `y` (a `ey`, `dy`): `chckhy`, `chcthy`, `shcthy`, `qocthy`. To je to, co říká výpis lavic (`data/results/2026-11-14_paragraph_start/`): co ve slově následuje, nezávisí na tom, je-li v lavici `k`, nebo `t`. Značka na místě 7 a značka na místě 11 by musely dávat tytéž kusy; na kole je dávají i jiné dvojice míst, proto vlastní čtení nevyčnívá.
+**Na slovech.** Nejlepší postupy píšou po `k` i po `t` tentýž kus `y` (a `ey`, `dy`); slova, kterých se to týká, jsou `chckhy`, `chcthy`, `shcthy`, `qocthy` (z výpisu lavic `data/results/2026-11-14_paragraph_start/paragraph_start_benches_run.txt`; výpisy téhle zkoušky jmenují jen kusy, ne slova). To je to, co říká výpis lavic (`data/results/2026-11-14_paragraph_start/`): co ve slově následuje, nezávisí na tom, je-li v lavici `k`, nebo `t`. Značka na místě 7 a značka na místě 11 by musely dávat tytéž kusy; na kole je dávají i jiné dvojice míst, proto vlastní čtení nevyčnívá.
 
 **Meze.** Zasazený text ne. Rodina dvou disků s jedním až dvěma noži na disk, semínka z 13. 11.; druhý disk je volný, takže zkouška neříká nic o postupu, kde kus po lavici určuje poloha obou disků naráz. `p` a `f` čtené jako jedno místo řady (9), kterákoli kopie. Účinek lavice na další slovo zkoušený není (v téhle rodině poloha po slově další slovo neomezuje, I316).
 
