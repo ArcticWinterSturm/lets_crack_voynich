@@ -10,8 +10,8 @@ nula = "Všechny zvláštní znaky jako značky na vylosovaných úhlech (`--mar
 kontrola = "tests/analysis/test_dial_alphabets.py; text žádný, počítá se kolo"
 skript = "scripts/analysis/kolo/dial_alphabets.py"
 commit = "viz git log"
-verdikt = "ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají totéž"
-vysledek = "Z 2 099 200 postupů má podíl písmen s vlastním kusem (menší z obou disků, nejlepší dvojice čtvrtin) aspoň 0,8 žádný, aspoň 0,7 jich má 18 (nejvíc 0,706 = 12 ze 17), aspoň 0,5 jich má 180 877. Po discích: prstenec 3 nejvýš 0,706 (5 částí a značek z 6 400 má ≥ 0,7), prstenec 4 nejvýš 0,706 (72 z 6 560). Značky na vylosovaných úhlech: ≥ 0,8 žádný, ≥ 0,7 má 84, 87 a 21, ≥ 0,5 má 185 044, 179 170 a 179 745."
+verdikt = "ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi)"
+vysledek = "Z 2 099 200 postupů má podíl písmen s vlastním kusem (menší z obou disků, nejlepší dvojice čtvrtin) aspoň 0,8 žádný, aspoň 0,7 jich má 18 (nejvíc 0,706 = 12 ze 17), aspoň 0,5 jich má 180 877. Po discích: prstenec 3 nejvýš 0,706 (5 částí a značek z 6 400 má ≥ 0,7), prstenec 4 nejvýš 0,706 (72 z 6 560). Značky na vylosovaných úhlech: ≥ 0,8 žádný, ≥ 0,7 má 84, 87 a 21, ≥ 0,5 má 185 044, 179 170 a 179 745; nejvíc 0,765, 0,706 a 0,765."
 fakta = ["I325"]
 soubory = ["dial_alphabets_run.txt", "dial_alphabets_marks1_run.txt", "dial_alphabets_marks2_run.txt", "dial_alphabets_marks3_run.txt"]
 data_v_gitu = true
@@ -20,7 +20,7 @@ vyplneno = "ručně (zápis, 14. 11. 2026)"
 
 **Otázka.** Zasazený text (`data/results/2026-11-14_dial_plant/`) ukázal, že rodina „písmeno staví značku svého disku na znak řady, značka řeže kus“ je pro vlastního čtenáře čitelná jen tehdy, když je čtvrtina, ve které značka stojí, stav, který čtenář zná, a pak 40 až 60 % písmen nemá v dané čtvrtině žádný kus. RemoteFox 22. 10. 2026: knihu psalo a četlo pět písařů; 2. 11. 2026: „pokud je pod tím mezera, můžeme to celé zahodit“. Šifra téhle rodiny tedy potřebuje, aby ve čtvrtinách, ve kterých pracuje, každé písmeno opsalo kus a žádná dvě písmena tentýž. To je podmínka na kole samém, bez textu, a jde spočítat přes celý tvar z 13. 11. přesně, protože disky se v ní nepotkávají.
 
-**Verdikt: ne.** Žádný z 2 099 200 postupů (jeden nůž na disk) nedá každému ze 17 písmen vlastní kus, ani ve své nejlepší dvojici čtvrtin. Nejlepší dají vlastní kus 12 písmenům ze 17 (0,706); nad 0,8 není žádný. Kolo se značkami na vylosovaných úhlech dá totéž, takže zvláštní znaky kola nejsou rozmístěné tak, aby tahle rodina měla úplnou abecedu. Je to „ne“ z konstrukce, nezávislé na textu: jako šifra, kterou čtenář se stejným kolem přečte jedním způsobem, tenhle tvar nefunguje.
+**Verdikt: ne.** Žádný z 2 099 200 postupů (jeden nůž na disk) nedá každému ze 17 písmen vlastní kus, ani ve své nejlepší dvojici čtvrtin. Nejlepší dají vlastní kus 12 písmenům ze 17 (0,706); nad 0,8 není žádný. Kolo se značkami na vylosovaných úhlech dá aspoň tolik (nejvíc 0,765 = 13 ze 17 ve dvou losech ze tří, a nad 0,7 má 84, 87 a 21 postupů proti 18 u kola): kolo, jak je nakreslené, není nad losy v žádném řádku, takže zvláštní znaky nejsou rozmístěné tak, aby tahle rodina měla úplnou abecedu. Je to „ne“ z konstrukce, nezávislé na textu: jako šifra, kterou čtenář se stejným kolem přečte jedním způsobem, tenhle tvar nefunguje.
 
 **Čísla** (`dial_alphabets_run.txt`; značky na středech znaků). Podíl písmen s vlastním kusem, postupů aspoň s tolika:
 
@@ -35,6 +35,6 @@ Po discích, kolo jak je: prstenec 3 (6 400 částí a dvojic značek) ≥ 0,7 m
 
 **Na písmenech** (výpočet v chatu agentky kola, příkaz nemá): která písmena vlastní kus nemají, se liší část od části (`o d x k 171`; `o l r k 169v e`; `d r k m 170`; `r v m f 170`) a jsou mezi nimi běžná písmena textu. Nejsou to zvláštní znaky řady, takže z toho neplyne, že by abeceda byla menší než 17.
 
-**Meze.** Jeden nůž na disk (tvar 4,2 milionu postupů z 13. 11.; pořadí disků ve slově tu nehraje roli, proto 2,1 milionu). Postupy s víc částmi na disk (růst) počítané nejsou: víc částí dá písmenu víc kusů, ale i víc shod. Značka na středu znaku; se značkou kdekoli na znaku je shod víc, ne míň (`--on sign`, nepuštěno). Podmínka je nutná pro čitelnou šifru téhle rodiny, o jiných rodinách neříká nic.
+**Meze.** Jeden nůž na disk (tvar 4,2 milionu postupů z 13. 11.; pořadí disků ve slově tu nehraje roli, proto 2,1 milionu). Postupy s víc částmi na disk (růst) počítané nejsou: víc částí dá písmenu víc kusů, ale i víc shod. Značka na středu znaku; podoba se značkou kdekoli na znaku (`--on sign`) puštěná není. Podmínka je nutná pro čitelnou šifru téhle rodiny, o jiných rodinách neříká nic.
 
 **Příkazy** (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_alphabets.py run > results/2026-11-14_dial_alphabets/dial_alphabets_run.txt`; s `--marks-draw N` pro N = 1, 2, 3 do `dial_alphabets_marksN_run.txt`.
