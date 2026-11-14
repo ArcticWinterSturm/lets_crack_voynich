@@ -17,6 +17,7 @@ Agenti: do těchhle souborů píše jen relace, kterou vede RemoteFox, a jen na 
 | [`remotefox_analyza_obalka.md`](remotefox/remotefox_analyza_obalka.md) | obálka: token jako vnější vrstva z kusů kola, dešifrování obráceně (od 1. 11. 2026) |
 | [`loupani_obalky.md`](remotefox/loupani_obalky.md) | loupání obálky: teorie posledního layeru, kde stojíme, co dál, s obrázky kola na konkrétních slovech (8. 11. 2026; vygenerovaná z `loupani_obalky_teorie.toml` a `loupani_obalky_todo.toml`) |
 | [`remotefox_loupani_obalky_skrtani.md`](remotefox/remotefox_loupani_obalky_skrtani.md) | loupání obálky, způsoby a škrtání: kolo o třech discích bez programu, každé slovo všechny způsoby a co zbyde mezi sousedy; ř. 5 f66r jako pevný bod, lavice jako pokyn, okraj f66r (10. 11. 2026) |
+| [`remotefox_loupani_obalky_2.md`](remotefox/remotefox_loupani_obalky_2.md) | loupání obálky 2, zápis diskuse: žvatlání jako obecný mechanismus (malé kroky mezi sousedními slovy položené na kolo), znaky v lavici a jejich místa v řadě, kvadranty, lavice jako kvadrant nebo otočení (14. 11. 2026) |
 | [`remotefox_analyza_spojeni_dokumentu.md`](remotefox/remotefox_analyza_spojeni_dokumentu.md) | zápisy pokusů o spojení kola a listu f66r |
 | [`remotefox_f66r_alt_prepis.md`](remotefox/remotefox_f66r_alt_prepis.md) | list f66r, jak ho RemoteFox přečetl z papíru |
 | [`docs/distributed/bruteforcer.md`](docs/distributed/bruteforcer.md) | lamač: co měří (síto, lamač kola, jádra), kontroly a co vyšlo |

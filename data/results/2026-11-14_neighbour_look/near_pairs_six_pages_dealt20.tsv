@@ -1,0 +1,1235 @@
+# box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+# the pages dealt anew 20 times, seed 1011; the first column is the deal
+deal	line	place	first	second	kind	where	dropped	added	single_shift
+0	f66r.51	4	okeody	qokeody	add	front	-	q	-
+0	f66r.59	4	qokedy	okedy	drop	front	q	-	-
+0	f66r.72	8	daiin	daiin	same	-	-	-	-
+0	f66r.80	5	chody	kaody	add	front	-	k	-
+0	f80r.13	5	qokaiin	qokain	drop	inside	i	-	-
+0	f80r.14	7	shl	ol	swap	front	sh	o	-
+0	f80r.17	5	okain	okain	same	-	-	-	-
+0	f80r.18	1	chckhy	chey	swap	inside	ckh	e	-
+0	f80r.18	4	qokain	qokain	same	-	-	-	-
+0	f80r.19	7	qotal	qotar	swap	end	l	r	-
+0	f80r.23	3	sheky	shey	drop	inside	k	-	-
+0	f80r.23	7	ol	sheol	add	front	-	sh e	-
+0	f80r.24	5	sheckhy	shedy	swap	inside	ckh	d	-
+0	f80r.24	9	dar	kar	swap	front	d	k	-
+0	f80r.24	11	qokal	okal	drop	front	q	-	-
+0	f80r.26	7	qokain	qokain	same	-	-	-	-
+0	f80r.34	0	olkain	okain	drop	inside	l	-	-
+0	f80r.34	6	y	l	swap	front	y	l	-
+0	f80r.35	3	chety	chedy	swap	inside	t	d	-
+0	f80r.35	7	qokain	qokain	same	-	-	-	-
+0	f80r.36	9	s	sol	add	end	-	o l	-
+0	f80r.38	6	qokan	qokain	add	inside	-	i	-
+0	f80r.39	1	qokain	okain	drop	front	q	-	-
+0	f80r.46	0	dal	ral	swap	front	d	r	-
+0	f80r.46	2	qokar	r	far	-	-	-	r1 qokar tail q o k a
+0	f80r.49	3	qokain	kain	drop	front	q o	-	-
+0	f80r.50	7	qol	ol	drop	front	q	-	-
+0	f85r1.2	8	chedy	chcphdy	swap	inside	e	cph	-
+0	f85r1.3	8	checphey	cheey	drop	inside	cph	-	-
+0	f85r1.13	9	kchdar	dar	drop	front	k ch	-	-
+0	f85r1.20	9	dy	kedy	add	front	-	k e	-
+0	f85r1.21	1	raiin	roraiin	add	front	-	r o	-
+0	f85r1.22	2	qokar	ar	far	-	-	-	r1 qokar tail q o k
+0	f85r1.29	2	otshey	shey	drop	front	o t	-	-
+0	f85r1.29	10	shedy	shetshdy	add	inside	-	t sh	-
+0	f85r1.33	8	okar	ar	drop	front	o k	-	r1 qokar tail o k
+0	f85r1.34	7	okaiin	aiin	drop	front	o k	-	-
+0	f85r2.8	2	daiin	qodaiin	add	front	-	q o	-
+0	f85r2.16	0	ol	ol	same	-	-	-	-
+0	f58r.13	2	ar	ar	same	-	-	-	-
+0	f58r.13	6	kar	ekar	add	front	-	e	-
+0	f58r.13	8	cheal	chal	drop	inside	e	-	-
+0	f58r.16	8	chaiin	daiin	swap	front	ch	d	-
+0	f58r.18	0	chor	s	drop	front	ch o	-	r3 tchor tail ch o
+0	f58r.23	3	todal	dal	drop	front	t o	-	r4 otodal tail t o
+0	f58r.23	4	dal	dalor	add	end	-	o r	-
+0	f58r.25	1	ar	qokar	far	-	-	-	r1 qokar tail q o k
+0	f58r.26	2	ykar	ytar	swap	inside	k	t	-
+0	f58r.27	1	qotyshey	qotey	drop	inside	y sh	-	-
+0	f58r.32	5	or	or	same	-	-	-	-
+0	f58r.32	6	or	chor	add	front	-	ch	r3 tchor tail ch
+0	f58r.33	1	or	otar	add	inside	-	t a	r3 otal head t a
+0	f58r.33	2	otar	ar	drop	front	o t	-	-
+0	f58r.38	5	dal	al	drop	front	d	-	-
+0	f49v.12	0	qotchy	chotchy	swap	front	q	ch	-
+0	f49v.42	5	chey	chcfhey	add	inside	-	cfh	-
+1	f66r.50	3	keody	keody	same	-	-	-	-
+1	f66r.53	4	cheky	qocheky	add	front	-	q o	-
+1	f66r.58	0	qokedy	qokeody	add	inside	-	o	-
+1	f66r.60	4	ldaiin	ydaiin	swap	front	l	y	-
+1	f66r.62	0	cheol	ol	drop	front	ch e	-	-
+1	f66r.65	6	lshedy	shedy	drop	front	l	-	-
+1	f66r.81	3	qoky	qokeey	add	inside	-	e e	r1 okeey tail e e
+1	f80r.12	2	chcthy	y	drop	front	ch cth	-	-
+1	f80r.12	3	y	chety	far	-	-	-	r3 chety tail ch e t
+1	f80r.12	4	chety	ty	drop	front	ch e	-	r3 chety tail ch e
+1	f80r.12	7	qokain	qokain	same	-	-	-	-
+1	f80r.17	3	qokaiin	okaiin	drop	front	q	-	-
+1	f80r.17	6	r	t	swap	front	r	t	-
+1	f80r.20	3	sheol	ol	drop	front	sh e	-	-
+1	f80r.21	7	pchey	chey	drop	front	p	-	-
+1	f80r.23	9	chey	eey	swap	front	ch	e	-
+1	f80r.24	6	lol	l	drop	front	l o	-	-
+1	f80r.25	4	ol	otol	add	front	-	o t	r4 otodal head t o
+1	f80r.29	6	shecthy	sheey	swap	inside	cth	e	-
+1	f80r.30	1	sheckhy	checkhy	swap	front	sh	ch	-
+1	f80r.30	2	checkhy	checthy	swap	inside	ckh	cth	-
+1	f80r.31	3	shedy	shedy	same	-	-	-	-
+1	f80r.33	0	lol	ol	drop	front	l	-	-
+1	f80r.33	3	chedy	checkhy	swap	inside	d	ckh	-
+1	f80r.34	7	qokair	qokain	swap	end	r	n	-
+1	f80r.36	0	qokain	kain	drop	front	q o	-	-
+1	f80r.36	8	qokain	qotain	swap	inside	k	t	-
+1	f80r.37	7	qokain	okain	drop	front	q	-	-
+1	f80r.39	4	qokain	qotain	swap	inside	k	t	-
+1	f80r.42	4	ol	sol	add	front	-	s	-
+1	f80r.43	5	chey	cheky	add	inside	-	k	r4 sheky tail k
+1	f80r.44	0	tor	lor	swap	front	t	l	-
+1	f80r.46	4	shcthy	shcthy	same	-	-	-	-
+1	f80r.48	3	chedy	chedy	same	-	-	-	-
+1	f85r1.1	8	dy	chdy	add	front	-	ch	-
+1	f85r1.2	2	okedy	okchdy	swap	inside	e	ch	-
+1	f85r1.2	7	aiin	oraiin	add	front	-	o r	-
+1	f85r1.11	8	otchdy	otechdy	add	inside	-	e	-
+1	f85r1.12	1	dchdal	dal	drop	front	d ch	-	-
+1	f85r1.17	3	chcthdy	chedy	swap	inside	cth	e	-
+1	f85r1.21	1	otar	otarar	add	end	-	a r	-
+1	f85r1.29	2	ar	olar	add	front	-	o l	-
+1	f85r1.29	5	daiin	qodaiin	add	front	-	q o	-
+1	f85r1.30	7	ychedy	ychedy	same	-	-	-	-
+1	f85r1.32	5	okchedy	okchy	drop	inside	e d	-	-
+1	f85r2.10	3	aiin	daiin	add	front	-	d	-
+1	f58r.5	2	ar	okar	add	front	-	o k	r1 qokar tail o k
+1	f58r.7	4	dalar	odalar	add	front	-	o	-
+1	f58r.9	2	ar	or	swap	front	a	o	-
+1	f58r.12	2	alaiin	aiin	drop	front	a l	-	-
+1	f58r.12	7	ar	otar	add	front	-	o t	-
+1	f58r.41	4	char	char	same	-	-	-	-
+1	f49v.20	1	chariin	chaiin	swap	inside	r	i	-
+1	f49v.26	2	daiin	daiin	same	-	-	-	-
+1	f49v.44	2	daiin	dan	drop	inside	i i	-	-
+1	f49v.44	7	qokchy	chokchy	swap	front	q	ch	-
+1	f49v.46	7	oaiin	oaiin	same	-	-	-	-
+2	f66r.54	6	shey	sheocthy	add	inside	-	o cth	-
+2	f66r.57	5	sheody	lsheody	add	front	-	l	-
+2	f66r.59	0	shol	sheol	add	inside	-	e	-
+2	f66r.67	0	chckhy	chdy	swap	inside	ckh	d	-
+2	f66r.67	4	qoky	qokeeody	far	-	-	-	r4 oteeody tail e e o d
+2	f66r.68	6	kaody	okchody	add	front	-	o	-
+2	f66r.72	5	lshedy	shedy	drop	front	l	-	-
+2	f66r.73	0	chedy	chody	swap	inside	e	o	-
+2	f66r.74	5	daiin	daiin	same	-	-	-	-
+2	f80r.11	3	ol	qol	add	front	-	q	-
+2	f80r.13	9	ol	sheol	add	front	-	sh e	-
+2	f80r.14	1	ol	ol	same	-	-	-	-
+2	f80r.15	3	shey	sheckhy	add	inside	-	ckh	-
+2	f80r.20	9	qotain	qokain	swap	inside	t	k	-
+2	f80r.21	6	checkhy	checthy	swap	inside	ckh	cth	-
+2	f80r.23	1	dar	lar	swap	front	d	l	-
+2	f80r.24	1	shy	y	drop	front	sh	-	-
+2	f80r.25	5	shar	r	drop	front	sh a	-	-
+2	f80r.43	5	chey	chey	same	-	-	-	-
+2	f80r.45	4	ol	cheol	add	front	-	ch e	-
+2	f80r.51	1	qokain	qotain	swap	inside	k	t	-
+2	f85r1.1	8	qekedy	qokedy	swap	inside	e	o	-
+2	f85r1.5	6	qokedy	qokchdy	swap	inside	e	ch	-
+2	f85r1.7	7	pdar	ar	drop	front	p d	-	-
+2	f85r1.11	8	dl	al	swap	front	d	a	-
+2	f85r1.13	5	ol	or	swap	end	l	r	-
+2	f85r1.14	6	y	s	swap	front	y	s	-
+2	f85r1.22	4	otechdy	oteody	swap	inside	ch	o	-
+2	f85r1.24	6	daiin	dair	drop	inside	i	-	-
+2	f85r1.26	4	otchdy	otchdy	same	-	-	-	-
+2	f85r1.29	7	shdar	dar	drop	front	sh	-	-
+2	f85r1.30	0	otar	otar	same	-	-	-	-
+2	f85r1.32	2	ar	dar	add	front	-	d	-
+2	f85r2.12	0	chedy	chey	drop	inside	d	-	-
+2	f85r2.17	0	qokedy	qoekedy	add	inside	-	e	-
+2	f85r2.21	1	ol	og	swap	end	l	m	-
+2	f85r2.21	2	og	or	swap	end	m	r	-
+2	f58r.10	4	chal	cham	swap	end	l	m	-
+2	f58r.12	2	y	s	swap	front	y	s	-
+2	f58r.12	3	s	sar	add	end	-	a r	r1 sar head a r
+2	f58r.14	6	ol	chol	add	front	-	ch	-
+2	f58r.16	8	ar	ar	same	-	-	-	-
+2	f58r.19	8	r	ar	add	front	-	a	-
+2	f58r.25	3	okar	ar	drop	front	o k	-	r1 qokar tail o k
+2	f58r.28	3	shol	shal	swap	inside	o	a	-
+2	f58r.28	5	chor	cheor	add	inside	-	e	-
+2	f58r.29	8	oteom	ote	drop	end	o m	-	-
+2	f58r.30	8	otalor	otalar	swap	inside	o	a	-
+2	f58r.34	5	aiin	taiin	add	front	-	t	-
+2	f49v.20	0	chotchy	chotchy	same	-	-	-	-
+2	f49v.48	4	chol	shol	swap	front	ch	sh	-
+2	f49v.50	0	chcthy	cthy	drop	front	ch	-	-
+3	f66r.50	2	ol	shol	add	front	-	sh	-
+3	f66r.54	6	shedy	lshedy	add	front	-	l	-
+3	f66r.55	1	okaiin	aiin	drop	front	o k	-	-
+3	f66r.56	0	chey	cheedy	add	inside	-	e d	-
+3	f66r.58	5	cphedy	shedy	swap	front	cph	sh	-
+3	f66r.58	6	shedy	shecthy	swap	inside	d	cth	-
+3	f66r.68	3	ar	dkar	add	front	-	d k	-
+3	f66r.72	8	chokeey	okeey	drop	front	ch	-	-
+3	f66r.76	1	keody	kaody	swap	inside	e	a	-
+3	f66r.76	3	qokeody	qoky	far	-	-	-	r4 oteeody tail e o d
+3	f80r.13	1	okain	qokain	add	front	-	q	-
+3	f80r.14	0	otol	otal	swap	inside	o	a	-
+3	f80r.14	1	otal	otaly	add	end	-	y	-
+3	f80r.14	3	cheky	cheey	swap	inside	k	e	-
+3	f80r.14	6	qoty	qoty	same	-	-	-	-
+3	f80r.15	6	qokain	qokain	same	-	-	-	-
+3	f80r.17	9	qokaiin	qokain	drop	inside	i	-	-
+3	f80r.17	11	ol	sol	add	front	-	s	-
+3	f80r.18	4	shckhey	shey	drop	inside	ckh	-	-
+3	f80r.18	5	shey	sheckhy	add	inside	-	ckh	-
+3	f80r.19	7	shedy	chedy	swap	front	sh	ch	-
+3	f80r.28	2	chedy	checthy	swap	inside	d	cth	-
+3	f80r.30	4	chey	chedy	add	inside	-	d	-
+3	f80r.31	1	t	l	swap	front	t	l	-
+3	f80r.36	7	qotar	qotal	swap	end	r	l	-
+3	f80r.39	4	qokain	okain	drop	front	q	-	-
+3	f80r.39	5	okain	qokain	add	front	-	q	-
+3	f80r.39	6	qokain	qokain	same	-	-	-	-
+3	f80r.40	2	shckhy	sheckhy	add	inside	-	e	-
+3	f80r.41	3	okal	qokal	add	front	-	q	-
+3	f80r.44	1	shedy	shedy	same	-	-	-	-
+3	f80r.45	0	ol	otal	add	inside	-	t a	-
+3	f80r.46	1	shkeol	sheol	drop	inside	k	-	r1 shkeal head k
+3	f80r.47	0	oly	y	drop	front	o l	-	-
+3	f80r.47	2	ol	olor	add	end	-	o r	-
+3	f80r.47	6	qokal	qokal	same	-	-	-	-
+3	f80r.49	3	checthy	chey	drop	inside	cth	-	-
+3	f80r.49	6	shedy	shecthy	swap	inside	d	cth	-
+3	f80r.51	3	qokain	qokain	same	-	-	-	-
+3	f80r.53	0	ol	qol	add	front	-	q	-
+3	f85r1.5	3	aiin	daiin	add	front	-	d	-
+3	f85r1.6	1	chol	ol	drop	front	ch	-	-
+3	f85r1.7	3	chedar	dar	drop	front	ch e	-	-
+3	f85r1.10	0	sheedy	shedy	drop	inside	e	-	-
+3	f85r1.12	1	okar	otor	swap	inside	k	t	-
+3	f85r1.12	5	otar	okar	swap	inside	t	k	-
+3	f85r1.13	7	oraiin	oraiin	same	-	-	-	-
+3	f85r1.17	7	chedy	chckhdy	swap	inside	e	ckh	-
+3	f85r1.21	5	daiin	pchdaiin	add	front	-	p ch	-
+3	f85r1.28	2	otal	otar	swap	end	l	r	-
+3	f85r1.28	6	dal	al	drop	front	d	-	-
+3	f85r1.33	1	y	shey	add	front	-	sh e	-
+3	f58r.8	4	alom	shalom	add	front	-	sh	-
+3	f58r.10	8	qokal	qokaly	add	end	-	y	-
+3	f58r.12	3	oty	o	drop	end	t y	-	r1 oty head t y
+3	f58r.14	4	sheey	cheey	swap	front	sh	ch	-
+3	f58r.24	1	aiin	otaiin	add	front	-	o t	-
+3	f58r.27	9	ar	or	swap	front	a	o	-
+3	f58r.32	1	okar	otakar	add	inside	-	t a	r3 otal head t a
+3	f58r.36	2	shal	shol	swap	inside	a	o	-
+3	f58r.38	0	chaly	chy	drop	inside	a l	-	r1 saly tail a l
+3	f49v.38	6	ckhy	dy	swap	front	ckh	d	-
+3	f49v.44	3	daiin	oaiin	swap	front	d	o	-
+4	f66r.53	0	shedy	shedy	same	-	-	-	-
+4	f66r.57	6	chey	chedy	add	inside	-	d	-
+4	f66r.60	2	okedy	oky	drop	inside	e d	-	-
+4	f66r.60	3	oky	okeody	far	-	-	-	r4 oteeody tail e o d
+4	f66r.64	8	shor	dor	swap	front	sh	d	-
+4	f66r.71	3	qoky	qokeody	far	-	-	-	r4 oteeody tail e o d
+4	f66r.75	5	daiin	daiin	same	-	-	-	-
+4	f66r.75	7	cheky	cheeky	add	inside	-	e	-
+4	f66r.77	1	shed	shey	swap	end	d	y	-
+4	f66r.77	7	dol	shol	swap	front	d	sh	-
+4	f80r.12	4	l	ol	add	front	-	o	-
+4	f80r.12	8	qotaiin	qokaiin	swap	inside	t	k	-
+4	f80r.13	1	chey	chey	same	-	-	-	-
+4	f80r.15	1	y	ty	add	front	-	t	-
+4	f80r.19	3	qokain	okain	drop	front	q	-	-
+4	f80r.22	2	olor	olo	drop	end	r	-	-
+4	f80r.22	3	olo	ol	drop	end	o	-	-
+4	f80r.25	2	shedy	sheckhy	swap	inside	d	ckh	-
+4	f80r.25	7	olkain	okain	drop	inside	l	-	-
+4	f80r.27	0	chey	chety	add	inside	-	t	-
+4	f80r.27	1	chety	y	far	-	-	-	r3 chety tail ch e t
+4	f80r.27	6	chtal	otal	swap	front	ch	o	-
+4	f80r.30	1	sheckhy	shedy	swap	inside	ckh	d	-
+4	f80r.33	5	ol	lol	add	front	-	l	-
+4	f80r.34	1	qotain	qotain	same	-	-	-	-
+4	f80r.34	4	ol	otal	add	inside	-	t a	-
+4	f80r.38	4	chckhy	chckhy	same	-	-	-	-
+4	f80r.42	1	ol	ol	same	-	-	-	-
+4	f80r.44	5	sheoky	shey	drop	inside	o k	-	-
+4	f80r.49	5	qokaiin	qokain	drop	inside	i	-	-
+4	f80r.50	4	chedy	shedy	swap	front	ch	sh	-
+4	f80r.51	2	sheckhy	shecthy	swap	inside	ckh	cth	-
+4	f85r1.1	1	otedy	otedy	same	-	-	-	-
+4	f85r1.12	1	cheey	chedy	swap	inside	e	d	-
+4	f85r1.14	0	shedy	cphedy	swap	front	sh	cph	-
+4	f85r1.16	1	s	saiin	far	-	-	-	r1 saiin head a i i n
+4	f85r1.16	2	saiin	aiin	drop	front	s	-	r1 saiin tail s
+4	f85r1.17	2	chckhdy	chedy	swap	inside	ckh	e	-
+4	f85r1.17	7	chey	cheody	add	inside	-	o d	-
+4	f85r1.19	1	okchy	otchy	swap	inside	k	t	-
+4	f85r1.20	3	or	ol	swap	end	r	l	-
+4	f85r1.21	1	shtor	or	drop	front	sh t	-	-
+4	f85r1.25	2	shey	shey	same	-	-	-	-
+4	f85r1.27	7	cheey	checphey	add	inside	-	cph	-
+4	f85r1.28	1	ar	ofar	add	front	-	o f	-
+4	f85r1.28	9	otar	or	drop	inside	t a	-	r3 otal head t a
+4	f85r1.33	5	chees	s	far	-	-	-	r1 soefchees tail ch e e
+4	f85r1.33	6	s	dar	add	front	-	d a	r1 dydas tail d a
+4	f85r2.2	0	ol	or	swap	end	l	r	-
+4	f85r2.5	0	or	or	same	-	-	-	-
+4	f85r2.7	3	qodaiin	qodaiin	same	-	-	-	-
+4	f85r2.22	5	qokedy	qoekedy	add	inside	-	e	-
+4	f58r.9	8	okalys	okals	drop	inside	y	-	-
+4	f58r.10	0	chol	shol	swap	front	ch	sh	-
+4	f58r.10	8	ary	chary	add	front	-	ch	-
+4	f58r.14	3	ytal	dytal	add	front	-	d	-
+4	f58r.14	5	ol	al	swap	front	o	a	-
+4	f58r.17	2	ytar	ykar	swap	inside	t	k	-
+4	f58r.19	3	shoar	ar	drop	front	sh o	-	-
+4	f58r.20	2	qokal	qokalor	add	end	-	o r	-
+4	f58r.22	6	s	or	add	front	-	o	r3 tchor tail o
+4	f58r.32	6	chal	dal	swap	front	ch	d	-
+4	f58r.35	1	al	ar	swap	end	l	r	-
+4	f58r.35	7	ar	char	add	front	-	ch	-
+4	f49v.40	4	shodaiin	chodaiin	swap	front	sh	ch	-
+4	f49v.40	5	chodaiin	chokaiin	swap	inside	d	k	-
+4	f49v.48	1	chol	cthol	swap	front	ch	cth	-
+5	f66r.54	2	cheol	sheol	swap	front	ch	sh	-
+5	f66r.67	2	oky	oly	swap	inside	k	l	-
+5	f66r.71	4	shedy	shedy	same	-	-	-	-
+5	f66r.73	3	shdy	chdy	swap	front	sh	ch	-
+5	f66r.78	4	ar	okar	add	front	-	o k	r1 qokar tail o k
+5	f66r.80	0	shcthy	shcthy	same	-	-	-	-
+5	f80r.11	1	checkhy	checthy	swap	inside	ckh	cth	-
+5	f80r.12	1	qokl	qol	drop	inside	k	-	r1 qokar head k
+5	f80r.13	0	qokaiin	qokain	drop	inside	i	-	-
+5	f80r.15	6	qokain	qokain	same	-	-	-	-
+5	f80r.16	8	lol	lkl	swap	inside	o	k	-
+5	f80r.18	1	y	chcthy	add	front	-	ch cth	-
+5	f80r.19	4	oty	oteey	add	inside	-	e e	-
+5	f80r.20	6	qokeedy	qoteedy	swap	inside	k	t	-
+5	f80r.22	4	qokar	qokair	add	inside	-	i	r1 daiir tail i
+5	f80r.26	6	qokain	qotain	swap	inside	k	t	-
+5	f80r.27	4	checkhy	chckhy	drop	inside	e	-	-
+5	f80r.33	4	qokain	kain	drop	front	q o	-	-
+5	f80r.35	3	ol	oly	add	end	-	y	-
+5	f80r.35	4	oly	olky	add	inside	-	k	-
+5	f80r.36	1	shedy	shedy	same	-	-	-	-
+5	f80r.37	4	qokar	qo	far	-	-	-	r1 qokar head k a r
+5	f80r.38	6	shedy	shy	drop	inside	e d	-	-
+5	f80r.39	5	qol	qokal	add	inside	-	k a	-
+5	f80r.43	4	lar	dar	swap	front	l	d	-
+5	f80r.47	3	chey	chey	same	-	-	-	-
+5	f80r.49	7	ol	qol	add	front	-	q	-
+5	f80r.49	8	qol	lol	swap	front	q	l	-
+5	f80r.53	3	qokaiin	qokain	drop	inside	i	-	-
+5	f85r1.9	0	or	ar	swap	front	o	a	-
+5	f85r1.9	1	ar	ypar	add	front	-	y p	-
+5	f85r1.9	2	ypar	ar	drop	front	y p	-	-
+5	f85r1.16	1	daiin	shedaiin	add	front	-	sh e	-
+5	f85r1.17	0	otar	okar	swap	inside	t	k	-
+5	f85r1.17	8	shedy	kedy	swap	front	sh	k	-
+5	f85r1.18	1	otchy	otchdy	add	inside	-	d	-
+5	f85r1.25	0	or	lkor	add	front	-	l k	-
+5	f85r1.26	11	otedy	tedy	drop	front	o	-	-
+5	f85r1.28	0	otchdy	opchdy	swap	inside	t	p	-
+5	f85r1.28	8	qotchedy	qopchedy	swap	inside	t	p	-
+5	f85r1.29	5	oram	or	drop	end	a m	-	-
+5	f85r1.31	1	ar	otar	add	front	-	o t	r3 otal head t a
+5	f85r1.31	2	otar	or	drop	inside	t a	-	r3 otal head t a
+5	f85r1.33	5	dol	dal	swap	inside	o	a	-
+5	f85r1.35	2	dar	dair	add	inside	-	i	-
+5	f85r2.4	0	or	ol	swap	end	r	l	-
+5	f85r2.4	3	qoekedy	qokedy	drop	inside	e	-	-
+5	f85r2.8	1	dar	dair	add	inside	-	i	-
+5	f85r2.9	3	am	ar	swap	end	m	r	-
+5	f85r2.10	3	shedy	shedy	same	-	-	-	-
+5	f85r2.14	1	chotey	chey	drop	inside	o t	-	-
+5	f85r2.20	2	ain	aiin	add	inside	-	i	-
+5	f58r.1	3	dtshol	shol	drop	front	d t	-	-
+5	f58r.3	4	qokaldy	qokaly	drop	inside	d	-	-
+5	f58r.4	3	chol	chol	same	-	-	-	-
+5	f58r.4	6	dal	al	drop	front	d	-	-
+5	f58r.10	7	al	chal	add	front	-	ch	-
+5	f58r.23	6	dy	ckhy	swap	front	d	ckh	-
+5	f58r.26	4	s	y	swap	front	s	y	-
+5	f58r.32	7	dalal	dalchal	add	inside	-	ch	-
+5	f49v.2	1	ochor	kchor	swap	front	o	k	-
+5	f49v.36	3	cheo	cho	drop	inside	e	-	-
+5	f49v.46	1	sho	shol	add	end	-	l	-
+6	f66r.59	7	ol	rol	add	front	-	r	-
+6	f66r.63	5	dar	dar	same	-	-	-	-
+6	f66r.66	2	chedy	chody	swap	inside	e	o	-
+6	f66r.70	1	shdy	shedy	add	inside	-	e	-
+6	f66r.75	5	yko	ykesho	add	inside	-	e sh	-
+6	f66r.78	2	cheor	sheor	swap	front	ch	sh	-
+6	f80r.14	7	chey	checthy	add	inside	-	cth	-
+6	f80r.16	2	sheky	sheky	same	-	-	-	-
+6	f80r.18	9	l	y	swap	front	l	y	-
+6	f80r.26	0	shedy	shedy	same	-	-	-	-
+6	f80r.26	6	chey	chey	same	-	-	-	-
+6	f80r.27	1	sheey	shedy	swap	inside	e	d	-
+6	f80r.28	3	ol	ol	same	-	-	-	-
+6	f80r.29	5	oty	chty	swap	front	o	ch	-
+6	f80r.34	8	sheckhy	shedy	swap	inside	ckh	d	-
+6	f80r.35	5	lol	dol	swap	front	l	d	-
+6	f80r.38	9	qokain	qokain	same	-	-	-	-
+6	f80r.38	10	qokain	qokan	drop	inside	i	-	-
+6	f80r.40	3	sheal	shl	drop	inside	e a	-	r1 shkeal tail e a
+6	f80r.42	1	qokaiin	qokain	drop	inside	i	-	-
+6	f80r.45	3	ol	olo	add	end	-	o	-
+6	f80r.47	6	sheckhy	sheckhy	same	-	-	-	-
+6	f80r.50	6	oteey	eey	drop	front	o t	-	-
+6	f80r.52	10	sheky	sheckhy	swap	inside	k	ckh	-
+6	f85r1.6	4	lkchedy	kchedy	drop	front	l	-	-
+6	f85r1.7	7	dair	sodair	add	front	-	s o	-
+6	f85r1.11	3	ol	ar	swap	end	l	r	-
+6	f85r1.14	5	okeody	keody	drop	front	o	-	-
+6	f85r1.14	8	s	saiin	far	-	-	-	r1 saiin head a i i n
+6	f85r1.18	6	dal	dl	drop	inside	a	-	-
+6	f85r1.19	3	chcthchy	chey	drop	inside	cth a	-	-
+6	f85r1.20	3	ol	ol	same	-	-	-	-
+6	f85r1.26	5	otar	qotar	add	front	-	q	-
+6	f85r1.28	4	chy	chedy	add	inside	-	e d	r3 chedaiin head e d
+6	f85r1.29	8	dal	dar	swap	end	l	r	-
+6	f85r1.30	5	or	otor	add	front	-	o t	-
+6	f85r1.32	6	chor	or	drop	front	ch	-	r3 tchor tail ch
+6	f85r2.14	2	or	or	same	-	-	-	-
+6	f58r.8	3	otaly	otal	drop	end	y	-	-
+6	f58r.10	7	qokalos	qokalor	swap	end	s	r	-
+6	f58r.16	3	ar	qoar	add	front	-	q o	-
+6	f58r.22	6	s	saiin	far	-	-	-	r1 saiin head a i i n
+6	f58r.23	2	osal	okal	swap	inside	s	k	-
+6	f58r.29	7	ar	dar	add	front	-	d	-
+6	f58r.32	0	aiin	daiin	add	front	-	d	-
+6	f58r.33	2	am	aram	add	front	-	a r	r1 daram tail a r
+6	f58r.33	3	aram	ar	drop	end	a m	-	-
+6	f58r.34	2	shoky	shoty	swap	inside	k	t	-
+6	f49v.20	1	oaiin	daiin	swap	front	o	d	-
+6	f49v.40	4	chol	cthol	swap	front	ch	cth	-
+6	f49v.46	0	daiin	daiin	same	-	-	-	-
+6	f49v.46	1	daiin	shodaiin	add	front	-	sh o	-
+7	f66r.53	7	pdaiin	aiin	drop	front	p d	-	-
+7	f66r.59	0	kaody	kcheody	add	inside	-	e	-
+7	f66r.61	1	lshedy	lchedy	swap	inside	sh	ch	-
+7	f66r.63	3	dol	dal	swap	inside	o	a	-
+7	f66r.64	3	qokeody	qoky	far	-	-	-	r4 oteeody tail e o d
+7	f66r.66	0	y	l	swap	front	y	l	-
+7	f66r.67	5	dal	dalky	add	end	-	k y	-
+7	f66r.68	7	shedy	shecthy	swap	inside	d	cth	-
+7	f66r.71	5	shdy	shey	swap	inside	d	e	-
+7	f66r.71	6	shey	shcthy	swap	inside	e	cth	-
+7	f66r.80	6	sheody	keody	swap	front	sh	k	-
+7	f80r.11	3	sheey	sheky	swap	inside	e	k	-
+7	f80r.12	4	okain	qokain	add	front	-	q	-
+7	f80r.13	7	shecthy	shcthy	drop	inside	e	-	-
+7	f80r.14	6	qotol	qol	drop	inside	t o	-	-
+7	f80r.14	7	qol	ol	drop	front	q	-	-
+7	f80r.14	8	ol	l	drop	front	o	-	-
+7	f80r.18	8	ol	shl	swap	front	o	sh	-
+7	f80r.18	9	shl	al	swap	front	sh	a	-
+7	f80r.19	9	qokain	qokaiin	add	inside	-	i	-
+7	f80r.20	6	y	s	swap	front	y	s	-
+7	f80r.23	9	qokal	qokan	swap	end	l	n	-
+7	f80r.23	12	s	sal	add	end	-	a l	r1 saly head a l
+7	f80r.24	2	shecthy	shedy	swap	inside	cth	d	-
+7	f80r.25	11	shey	shety	add	inside	-	t	-
+7	f80r.30	1	qokam	qokal	swap	end	m	l	-
+7	f80r.32	4	sheckhy	shedy	swap	inside	ckh	d	-
+7	f80r.35	1	tchey	chey	drop	front	t	-	-
+7	f80r.37	4	qokal	qol	drop	inside	k a	-	-
+7	f80r.37	9	shedy	shedy	same	-	-	-	-
+7	f80r.39	4	otaiin	aiin	drop	front	o t	-	-
+7	f80r.47	7	chckhy	chcthy	swap	inside	ckh	cth	-
+7	f80r.48	0	qokar	qokar	same	-	-	-	-
+7	f80r.51	8	lom	lor	swap	end	m	r	-
+7	f80r.52	10	qokain	qokail	swap	end	n	l	-
+7	f80r.53	0	qokain	qokain	same	-	-	-	-
+7	f85r1.1	0	or	oram	add	end	-	a m	-
+7	f85r1.11	8	qokchdy	qotchdy	swap	inside	k	t	-
+7	f85r1.12	1	qotody	qotedy	swap	inside	o	e	-
+7	f85r1.14	10	olky	ol	drop	end	k y	-	-
+7	f85r1.17	4	otchdy	otedy	swap	inside	ch	e	-
+7	f85r1.18	4	dy	chy	swap	front	d	ch	-
+7	f85r1.19	3	otchy	otchdy	add	inside	-	d	-
+7	f85r1.24	3	ar	okar	add	front	-	o k	r1 qokar tail o k
+7	f85r1.24	6	qokchdy	qotchdy	swap	inside	k	t	-
+7	f85r1.26	11	okchdy	qokchdy	add	front	-	q	-
+7	f85r1.28	4	daiin	aiin	drop	front	d	-	-
+7	f85r1.33	4	lam	dam	swap	front	l	d	-
+7	f85r1.35	4	otchedy	chedy	drop	front	o t	-	-
+7	f85r2.8	3	shedy	tedy	swap	front	sh	t	-
+7	f85r2.14	2	shedy	chedy	swap	front	sh	ch	-
+7	f85r2.17	0	or	ol	swap	end	r	l	-
+7	f85r2.22	4	og	ol	swap	end	m	l	-
+7	f85r2.23	3	olchey	olkey	swap	inside	ch	k	-
+7	f58r.3	4	saiin	s	far	-	-	-	r1 saiin head a i i n
+7	f58r.9	7	sholy	shol	drop	end	y	-	-
+7	f58r.11	5	sheol	cheol	swap	front	sh	ch	-
+7	f58r.13	2	okeal	okal	drop	inside	e	-	-
+7	f58r.24	0	or	dtos	add	front	-	d t	-
+7	f58r.38	7	otal	otar	swap	end	l	r	-
+7	f58r.40	5	dal	chal	swap	front	d	ch	-
+7	f49v.26	4	cho	shocho	add	front	-	sh o	-
+7	f49v.42	1	chor	r	drop	front	ch o	-	r3 tchor tail ch o
+7	f49v.50	3	shol	shol	same	-	-	-	-
+8	f66r.57	6	y	shcthy	add	front	-	sh cth	-
+8	f66r.70	8	dol	shol	swap	front	d	sh	-
+8	f66r.76	4	cheoky	cheky	drop	inside	o	-	-
+8	f80r.11	3	l	ol	add	front	-	o	-
+8	f80r.18	4	shey	eey	swap	front	sh	e	-
+8	f80r.18	9	olkar	kar	drop	front	o l	-	-
+8	f80r.20	1	shey	shcthy	swap	inside	e	cth	-
+8	f80r.22	2	r	ram	add	end	-	a m	-
+8	f80r.23	4	ol	ol	same	-	-	-	-
+8	f80r.24	1	sor	sol	swap	end	r	l	-
+8	f80r.25	2	qokain	okain	drop	front	q	-	-
+8	f80r.25	3	okain	qokain	add	front	-	q	-
+8	f80r.25	4	qokain	qokain	same	-	-	-	-
+8	f80r.28	5	checthy	chey	drop	inside	cth	-	-
+8	f80r.36	3	qokain	qotain	swap	inside	k	t	-
+8	f80r.36	8	or	orol	add	end	-	o l	-
+8	f80r.37	6	shar	tar	swap	front	sh	t	-
+8	f80r.43	0	cheoly	chey	drop	inside	o l	-	-
+8	f80r.47	4	qokaiin	qokaiin	same	-	-	-	-
+8	f80r.47	6	shedy	shedy	same	-	-	-	-
+8	f80r.48	6	shy	shedy	add	inside	-	e d	-
+8	f80r.50	2	qokain	qokain	same	-	-	-	-
+8	f85r1.10	2	odor	olar	swap	inside	d	l	-
+8	f85r1.13	7	sheedy	ysheedy	add	front	-	y	-
+8	f85r1.14	1	ol	al	swap	front	o	a	-
+8	f85r1.23	2	oraiin	raiin	drop	front	o	-	-
+8	f85r1.30	0	ol	chol	add	front	-	ch	-
+8	f85r1.33	8	otchy	otchdy	add	inside	-	d	-
+8	f85r2.9	1	chedy	chey	drop	inside	d	-	-
+8	f85r2.18	2	orar	or	drop	end	a r	-	-
+8	f85r2.20	3	aiin	ain	drop	inside	i	-	-
+8	f85r2.23	3	arody	ary	drop	inside	o d	-	-
+8	f58r.2	7	kshar	ar	drop	front	k sh	-	-
+8	f58r.5	0	tal	tal	same	-	-	-	-
+8	f58r.7	8	otar	orar	swap	inside	t	r	-
+8	f58r.10	0	sar	ar	drop	front	s	-	r1 sar tail s
+8	f58r.10	4	chor	kor	swap	front	ch	k	-
+8	f58r.19	0	shar	sharam	add	end	-	a m	-
+8	f58r.23	2	am	ar	swap	end	m	r	-
+8	f58r.26	1	alam	al	drop	end	a m	-	-
+8	f49v.22	1	dy	chy	swap	front	d	ch	-
+8	f49v.30	0	daiin	daiin	same	-	-	-	-
+8	f49v.32	2	chokaly	choky	drop	inside	a l	-	-
+8	f49v.46	3	chols	chol	drop	end	s	-	-
+8	f49v.46	7	chol	chol	same	-	-	-	-
+8	f49v.50	4	chey	cheey	add	inside	-	e	-
+9	f66r.52	4	akar	ar	drop	front	a k	-	r1 qokar tail k a
+9	f66r.59	7	okeody	oteody	swap	inside	k	t	-
+9	f66r.60	4	chody	chody	same	-	-	-	-
+9	f66r.61	1	ol	ol	same	-	-	-	-
+9	f66r.62	0	sheor	sheol	swap	end	r	l	-
+9	f66r.65	8	keody	qokeody	add	front	-	q o	-
+9	f66r.68	2	otchedy	oteedy	swap	inside	ch	e	-
+9	f66r.70	7	chckhedy	cheedy	swap	inside	ckh	e	-
+9	f66r.75	5	qoky	qokeody	far	-	-	-	r4 oteeody tail e o d
+9	f66r.76	7	sheol	shekol	add	inside	-	k	r4 sheky head k
+9	f66r.78	0	dair	dar	drop	inside	i	-	-
+9	f66r.78	1	dar	dair	add	inside	-	i	-
+9	f66r.81	0	lchedy	chedy	drop	front	l	-	-
+9	f80r.12	11	chey	checthy	add	inside	-	cth	-
+9	f80r.13	2	qokain	qokain	same	-	-	-	-
+9	f80r.15	1	otar	tar	drop	front	o	-	-
+9	f80r.16	3	r	s	swap	front	r	s	-
+9	f80r.17	6	ol	ol	same	-	-	-	-
+9	f80r.18	3	otlol	lol	drop	front	o t	-	-
+9	f80r.18	6	olkeey	olkeeey	add	inside	-	e	-
+9	f80r.23	2	shar	dar	swap	front	sh	d	-
+9	f80r.23	10	chey	cheey	add	inside	-	e	-
+9	f80r.25	9	sheckhy	checkhy	swap	front	sh	ch	-
+9	f80r.30	0	shedy	shedy	same	-	-	-	-
+9	f80r.31	6	ol	l	drop	front	o	-	-
+9	f80r.32	1	sheckhy	checkhy	swap	front	sh	ch	-
+9	f80r.35	2	shedy	shedy	same	-	-	-	-
+9	f80r.35	6	shey	shey	same	-	-	-	-
+9	f80r.36	8	okain	qokain	add	front	-	q	-
+9	f80r.37	1	sol	ol	drop	front	s	-	-
+9	f80r.39	1	qol	qokal	add	inside	-	k a	-
+9	f80r.42	5	shcthy	shey	swap	inside	cth	e	-
+9	f80r.43	4	sheckhy	shecthy	swap	inside	ckh	cth	-
+9	f80r.44	2	cheey	sheey	swap	front	ch	sh	-
+9	f80r.45	4	otar	otal	swap	end	r	l	-
+9	f80r.45	5	otal	qotal	add	front	-	q	-
+9	f80r.53	5	teol	ol	drop	front	t e	-	-
+9	f85r1.1	4	ol	shdol	add	front	-	sh d	-
+9	f85r1.2	6	s	s	same	-	-	-	-
+9	f85r1.2	10	qokedy	qekedy	swap	inside	o	e	-
+9	f85r1.6	5	shedy	sheedy	add	inside	-	e	-
+9	f85r1.15	1	kedy	tedy	swap	front	k	t	-
+9	f85r1.18	4	otor	otar	same	-	-	-	-
+9	f85r1.19	0	al	dl	swap	front	a	d	-
+9	f85r1.21	6	shey	otshey	add	front	-	o t	-
+9	f85r1.22	1	sheedy	shey	drop	inside	e d	-	-
+9	f85r1.23	0	ar	dlar	add	front	-	d l	-
+9	f85r1.24	3	s	dar	add	front	-	d a	r1 dydas tail d a
+9	f85r1.24	6	pchdair	dair	drop	front	p ch	-	-
+9	f85r1.25	2	ol	or	swap	end	l	r	-
+9	f85r1.32	5	ain	dain	add	front	-	d	-
+9	f85r1.33	7	ol	ar	swap	end	l	r	-
+9	f85r2.7	2	oldar	olfar	swap	inside	d	f	-
+9	f85r2.13	3	chol	ol	drop	front	ch	-	-
+9	f85r2.16	3	qokar	qokal	swap	end	r	l	-
+9	f85r2.23	1	or	or	same	-	-	-	-
+9	f58r.5	8	aiin	aiin	same	-	-	-	-
+9	f58r.7	8	chol	shol	swap	front	ch	sh	-
+9	f58r.9	2	oly	cheoly	add	front	-	ch e	-
+9	f58r.12	4	daldy	dal	drop	end	d y	-	-
+9	f58r.14	5	chor	r	drop	front	ch o	-	r3 tchor tail ch o
+9	f58r.17	5	chal	dal	swap	front	ch	d	-
+9	f58r.19	2	ar	qokar	far	-	-	-	r1 qokar tail q o k
+9	f58r.19	7	or	okar	add	inside	-	k a	-
+9	f58r.21	7	cheal	chear	swap	end	l	r	-
+9	f58r.22	0	dal	dal	same	-	-	-	-
+9	f58r.29	2	daiin	aiin	drop	front	d	-	-
+9	f58r.38	2	otey	ote	drop	end	y	-	-
+9	f58r.41	3	s	qor	add	front	-	q o	-
+9	f49v.14	0	chaiin	chodaiin	add	inside	-	o d	-
+9	f49v.36	1	chol	cheol	add	inside	-	e	-
+9	f49v.38	5	chor	chor	same	-	-	-	-
+9	f49v.42	4	chy	cho	swap	end	y	o	-
+9	f49v.44	3	oaiin	daiin	swap	front	o	d	-
+9	f49v.46	0	chol	tchol	add	front	-	t	-
+9	f49v.50	2	ochor	cheochor	add	front	-	ch e	-
+10	f66r.50	7	yko	ykesho	add	inside	-	e sh	-
+10	f66r.53	7	chedy	chedy	same	-	-	-	-
+10	f66r.63	5	daly	dal	drop	end	y	-	-
+10	f66r.66	5	chdy	ykchdy	add	front	-	y k	-
+10	f66r.67	4	chckhedy	chedy	drop	inside	ckh	-	-
+10	f66r.69	0	lodaiin	daiin	drop	front	l o	-	-
+10	f66r.72	7	daiin	daiin	same	-	-	-	-
+10	f66r.72	8	daiin	daiir	swap	end	n	r	-
+10	f66r.77	6	chekeey	chekey	drop	inside	e	-	-
+10	f80r.12	2	qoteedy	qotey	drop	inside	e d	-	-
+10	f80r.13	5	oloky	olo	drop	end	k y	-	-
+10	f80r.21	2	qokar	qokar	same	-	-	-	-
+10	f80r.23	10	shedy	shedy	same	-	-	-	-
+10	f80r.25	6	olom	ol	drop	end	o m	-	-
+10	f80r.25	10	da?	dal	swap	end	?	l	-
+10	f80r.25	11	dal	dalom	add	end	-	o m	-
+10	f80r.26	8	ol	lol	add	front	-	l	-
+10	f80r.28	2	shey	shedy	add	inside	-	d	-
+10	f80r.28	3	shedy	shy	drop	inside	e d	-	-
+10	f80r.31	2	qokain	okain	drop	front	q	-	-
+10	f80r.34	3	shcthy	shecthy	add	inside	-	e	-
+10	f80r.34	4	shecthy	checthy	swap	front	sh	ch	-
+10	f80r.35	6	qokain	qokain	same	-	-	-	-
+10	f80r.37	0	r	l	swap	front	r	l	-
+10	f80r.37	10	qokain	qokain	same	-	-	-	-
+10	f80r.38	5	qokail	qokain	swap	end	l	n	-
+10	f80r.41	3	olkain	olkain	same	-	-	-	-
+10	f80r.43	5	qol	qotal	add	inside	-	t a	r3 otal tail t a
+10	f80r.46	0	chey	tchey	add	front	-	t	-
+10	f80r.46	2	shcthy	shecthy	add	inside	-	e	-
+10	f80r.47	4	qokain	okain	drop	front	q	-	-
+10	f80r.48	0	chey	chey	same	-	-	-	-
+10	f80r.51	5	shecthy	shcthy	drop	inside	e	-	-
+10	f80r.53	2	qokain	qokair	swap	end	n	r	-
+10	f85r1.2	2	oteody	otedy	drop	inside	o	-	-
+10	f85r1.2	3	otedy	okedy	swap	inside	t	k	-
+10	f85r1.4	8	s	saiin	far	-	-	-	r1 saiin head a i i n
+10	f85r1.15	7	ofar	otar	swap	inside	f	t	-
+10	f85r1.19	0	or	ol	swap	end	r	l	-
+10	f85r1.21	2	ol	olky	add	end	-	k y	-
+10	f85r1.21	4	oraiin	aiin	drop	front	o r	-	-
+10	f85r1.21	5	aiin	raiin	add	front	-	r	-
+10	f85r1.24	2	dair	tedair	add	front	-	t e	-
+10	f85r1.25	2	aiin	daiin	add	front	-	d	-
+10	f85r1.32	6	ol	ols	add	end	-	s	-
+10	f85r1.33	7	dy	chedy	add	front	-	ch e	-
+10	f85r2.9	3	or	or	same	-	-	-	-
+10	f85r2.12	0	shedy	shedy	same	-	-	-	-
+10	f85r2.12	2	og	ol	swap	end	m	l	-
+10	f85r2.13	0	chy	chdy	add	inside	-	d	-
+10	f85r2.19	3	daiin	qodaiin	add	front	-	q o	-
+10	f58r.3	4	al	ar	swap	end	l	r	-
+10	f58r.5	0	chy	choky	add	inside	-	o k	-
+10	f58r.6	5	oly	olchey	add	inside	-	ch e	-
+10	f58r.12	1	chokal	chol	drop	inside	k a	-	-
+10	f58r.12	7	s	s	same	-	-	-	-
+10	f58r.13	0	ar	kar	add	front	-	k	r1 qokar tail k
+10	f58r.13	7	tal	otal	add	front	-	o	r3 otal tail o
+10	f58r.14	5	dalor	dal	drop	end	o r	-	-
+10	f58r.17	8	y	opy	add	front	-	o p	-
+10	f58r.19	2	chol	cheol	add	inside	-	e	-
+10	f58r.19	7	chcthy	chy	drop	inside	cth	-	-
+10	f58r.21	0	chal	dal	swap	front	ch	d	-
+10	f58r.22	2	dal	chal	swap	front	d	ch	-
+10	f58r.29	11	ar	chear	add	front	-	ch e	-
+10	f58r.38	0	ar	qoar	add	front	-	q o	-
+10	f49v.14	0	tchol	chol	drop	front	t	-	-
+10	f49v.26	0	shol	sho	drop	end	l	-	-
+10	f49v.34	0	chaiin	daiin	swap	front	ch	d	-
+10	f49v.52	1	chotchy	chotchy	same	-	-	-	-
+11	f66r.55	1	qoky	qokeody	far	-	-	-	r4 oteeody tail e o d
+11	f66r.57	5	cheedy	sheedy	swap	front	ch	sh	-
+11	f66r.69	2	shedy	shed	drop	end	y	-	-
+11	f66r.75	4	qokeody	okeody	drop	front	q	-	-
+11	f66r.79	6	daiin	daiir	swap	end	n	r	-
+11	f80r.11	4	checthy	checthy	same	-	-	-	-
+11	f80r.14	4	qokain	qokail	swap	end	n	l	-
+11	f80r.15	0	shey	sheckhy	add	inside	-	ckh	-
+11	f80r.16	4	ol	ol	same	-	-	-	-
+11	f80r.16	5	ol	oly	add	end	-	y	-
+11	f80r.16	6	oly	olky	add	inside	-	k	-
+11	f80r.19	6	ol	sol	add	front	-	s	-
+11	f80r.21	6	qokain	qokain	same	-	-	-	-
+11	f80r.22	5	solkain	tolkain	swap	front	s	t	-
+11	f80r.23	10	shecthy	shecthy	same	-	-	-	-
+11	f80r.25	1	sheky	shety	swap	inside	k	t	-
+11	f80r.28	4	teol	ol	drop	front	t e	-	-
+11	f80r.30	6	cheey	cheeky	add	inside	-	k	-
+11	f80r.32	0	ol	ol	same	-	-	-	-
+11	f80r.33	5	cheol	dcheol	add	front	-	d	-
+11	f80r.35	2	okain	qokain	add	front	-	q	-
+11	f80r.37	6	qokar	qokar	same	-	-	-	-
+11	f80r.38	0	shedy	shey	drop	inside	d	-	-
+11	f80r.41	2	r	qokar	far	-	-	-	r1 qokar tail q o k a
+11	f80r.41	6	y	s	swap	front	y	s	-
+11	f80r.42	0	ol	qol	add	front	-	q	-
+11	f80r.42	1	qol	ol	drop	front	q	-	-
+11	f80r.46	2	qokaiin	qokain	drop	inside	i	-	-
+11	f80r.48	0	qoty	qotey	add	inside	-	e	-
+11	f80r.48	3	chey	checthy	add	inside	-	cth	-
+11	f80r.51	5	ol	l	drop	front	o	-	-
+11	f80r.53	1	dar	shar	swap	front	d	sh	-
+11	f85r1.1	4	olor	ol	drop	end	o r	-	-
+11	f85r1.1	5	ol	chol	add	front	-	ch	-
+11	f85r1.3	5	al	dal	add	front	-	d	-
+11	f85r1.3	7	ypar	ytor	swap	inside	p	t	-
+11	f85r1.11	0	chckhdy	chdy	drop	inside	ckh	-	-
+11	f85r1.15	10	ychedy	ychedy	same	-	-	-	-
+11	f85r1.17	1	chy	chdy	add	inside	-	d	-
+11	f85r1.18	5	sodair	dair	drop	front	s o	-	-
+11	f85r1.26	6	otedy	otedy	same	-	-	-	-
+11	f85r1.29	11	otchedy	otedy	drop	inside	ch	-	-
+11	f85r1.33	2	otedy	okedy	swap	inside	t	k	-
+11	f85r2.16	2	daiin	qodaiin	add	front	-	q o	-
+11	f85r2.22	1	shedy	shedy	same	-	-	-	-
+11	f58r.3	6	ar	qokar	far	-	-	-	r1 qokar tail q o k
+11	f58r.4	1	otal	o	far	-	-	-	r3 otal head t a l
+11	f58r.4	6	ytar	ytam	swap	end	r	m	-
+11	f58r.5	10	shedy	sheody	add	inside	-	o	-
+11	f58r.22	7	ar	al	swap	end	r	l	-
+11	f58r.27	5	dal	chal	swap	front	d	ch	-
+11	f58r.29	11	otaly	taly	drop	front	o	-	-
+11	f58r.31	8	chear	cheal	swap	end	r	l	-
+11	f58r.40	0	s	ar	add	front	-	a	-
+11	f58r.41	5	dalor	dal	drop	end	o r	-	-
+11	f49v.22	2	chodaiin	daiin	drop	front	ch o	-	-
+11	f49v.38	4	chokaiin	chaiin	drop	inside	o k	-	-
+11	f49v.44	5	dain	dan	drop	inside	i	-	-
+12	f66r.53	4	l	ol	add	front	-	o	-
+12	f66r.61	7	daiin	aiin	drop	front	d	-	-
+12	f66r.64	7	otchdy	chdy	drop	front	o t	-	-
+12	f66r.66	3	chekey	cheky	drop	inside	e	-	-
+12	f66r.66	4	cheky	chedy	swap	inside	k	d	-
+12	f66r.67	6	chedy	chady	swap	inside	e	a	-
+12	f66r.73	7	qokeedy	qokchedy	swap	inside	e	ch	-
+12	f66r.80	7	qokeody	qoky	far	-	-	-	r4 oteeody tail e o d
+12	f80r.13	6	shey	eey	swap	front	sh	e	-
+12	f80r.14	7	qokaiin	qokain	drop	inside	i	-	-
+12	f80r.19	4	ol	ol	same	-	-	-	-
+12	f80r.19	8	s	y	swap	front	s	y	-
+12	f80r.23	12	oly	olky	add	inside	-	k	-
+12	f80r.31	3	okain	qokain	add	front	-	q	-
+12	f80r.34	8	pchey	lchey	swap	front	p	l	-
+12	f80r.35	0	qokain	qokain	same	-	-	-	-
+12	f80r.35	8	lchol	ol	drop	front	l ch	-	-
+12	f80r.35	9	ol	otal	add	inside	-	t a	-
+12	f80r.39	3	qokain	qokaiin	add	inside	-	i	-
+12	f80r.41	6	sheky	y	far	-	-	-	r4 sheky tail sh e k
+12	f80r.41	7	y	ary	add	front	-	a r	-
+12	f80r.42	0	sheol	ol	drop	front	sh e	-	-
+12	f80r.44	4	qokal	qokar	swap	end	l	r	-
+12	f80r.46	1	sheckhy	shety	swap	inside	ckh	t	-
+12	f80r.47	4	cheol	ol	drop	front	ch e	-	-
+12	f80r.49	9	qokain	qokain	same	-	-	-	-
+12	f80r.50	7	okain	okaiin	add	inside	-	i	-
+12	f80r.51	5	chedy	checthy	swap	inside	d	cth	-
+12	f80r.51	6	checthy	checkhy	swap	inside	cth	ckh	-
+12	f80r.52	0	chedy	shedy	swap	front	ch	sh	-
+12	f80r.52	9	qokain	qokain	same	-	-	-	-
+12	f80r.53	0	kaiin	qokaiin	add	front	-	q o	-
+12	f80r.53	3	okain	otain	swap	inside	k	t	-
+12	f85r1.2	8	aim	ain	swap	end	m	n	-
+12	f85r1.4	5	shey	shey	same	-	-	-	-
+12	f85r1.7	5	aiin	osaiin	add	front	-	o s	-
+12	f85r1.9	0	dair	sair	swap	front	d	s	-
+12	f85r1.13	10	qodaiin	qotaiin	swap	inside	d	t	-
+12	f85r1.15	0	y	shey	add	front	-	sh e	-
+12	f85r1.15	7	otchedy	otchdy	drop	inside	e	-	-
+12	f85r1.20	1	y	s	swap	front	y	s	-
+12	f85r1.21	6	qotar	otar	drop	front	q	-	-
+12	f85r1.22	3	dar	dam	swap	end	r	m	-
+12	f85r1.22	4	dam	dar	swap	end	m	r	-
+12	f85r1.23	6	ychedy	chedy	drop	front	y	-	-
+12	f85r1.23	7	chedy	okchedy	add	front	-	o k	-
+12	f85r1.30	6	ar	ol	swap	end	r	l	-
+12	f85r1.34	3	oram	or	drop	end	a m	-	-
+12	f85r2.14	1	chey	chckhy	swap	inside	e	ckh	-
+12	f85r2.21	1	aiin	ain	drop	inside	i	-	-
+12	f58r.3	0	ar	char	add	front	-	ch	-
+12	f58r.11	1	okal	al	drop	front	o k	-	-
+12	f58r.13	2	qokaiin	qokaiin	same	-	-	-	-
+12	f58r.13	8	qokal	qokalos	add	end	-	o s	-
+12	f58r.17	0	dal	chal	swap	front	d	ch	-
+12	f58r.18	3	oar	qoar	add	front	-	q	-
+12	f58r.27	7	d	daiir	far	-	-	-	r1 daiir head a i i r
+12	f58r.28	3	ar	chear	add	front	-	ch e	-
+12	f58r.29	5	saiin	daiin	swap	front	s	d	-
+12	f58r.33	6	chaiin	chkaiin	add	inside	-	k	-
+12	f58r.35	4	chol	chol	same	-	-	-	-
+12	f49v.34	1	daiin	oaiin	swap	front	d	o	-
+12	f49v.44	2	chy	cho	swap	end	y	o	-
+12	f49v.50	1	daiin	shodaiin	add	front	-	sh o	-
+13	f66r.54	2	lchey	lchedy	add	inside	-	d	-
+13	f66r.54	4	shey	sheody	add	inside	-	o d	-
+13	f66r.58	4	sheol	sheol	same	-	-	-	-
+13	f66r.62	6	chctho	cheo	swap	inside	cth	e	-
+13	f66r.67	6	shedy	chedy	swap	front	sh	ch	-
+13	f80r.14	5	chety	y	far	-	-	-	r3 chety tail ch e t
+13	f80r.16	8	teol	ol	drop	front	t e	-	-
+13	f80r.19	1	qokar	qokar	same	-	-	-	-
+13	f80r.19	8	qotain	qokain	swap	inside	t	k	-
+13	f80r.20	6	ol	sol	add	front	-	s	-
+13	f80r.23	6	dol	sol	swap	front	d	s	-
+13	f80r.24	6	qokain	qotain	swap	inside	k	t	-
+13	f80r.25	0	ol	sheol	add	front	-	sh e	-
+13	f80r.26	9	okchey	chey	drop	front	o k	-	-
+13	f80r.27	1	qokeel	qokeey	swap	end	l	y	-
+13	f80r.28	6	qokain	qokain	same	-	-	-	-
+13	f80r.32	0	ol	ol	same	-	-	-	-
+13	f80r.32	5	chedy	checthy	swap	inside	d	cth	-
+13	f80r.33	1	sheey	sheckhy	swap	inside	e	ckh	-
+13	f80r.33	5	qokain	okain	drop	front	q	-	-
+13	f80r.36	9	ram	rar	swap	end	m	r	-
+13	f80r.38	7	chey	shey	swap	front	ch	sh	-
+13	f80r.43	2	qokeedy	qokey	drop	inside	e d	-	-
+13	f80r.45	3	tl	ol	swap	front	t	o	-
+13	f80r.49	0	l	ol	add	front	-	o	-
+13	f80r.52	2	qokar	r	far	-	-	-	r1 qokar tail q o k a
+13	f80r.53	1	sheckhy	shety	swap	inside	ckh	t	-
+13	f85r1.1	7	oram	or	drop	end	a m	-	-
+13	f85r1.3	3	saiin	aiin	drop	front	s	-	r1 saiin tail s
+13	f85r1.4	1	ar	shdar	add	front	-	sh d	-
+13	f85r1.6	4	olar	ar	drop	front	o l	-	-
+13	f85r1.8	3	dal	dl	drop	inside	a	-	-
+13	f85r1.13	0	okar	otar	swap	inside	k	t	-
+13	f85r1.15	5	dar	dal	swap	end	r	l	-
+13	f85r1.20	5	dair	ydair	add	front	-	y	-
+13	f85r1.25	0	shtor	or	drop	front	sh t	-	-
+13	f85r1.25	1	or	ar	swap	front	o	a	-
+13	f85r1.26	1	okedy	otedy	swap	inside	k	t	-
+13	f85r1.26	10	osaiin	aiin	drop	front	o s	-	-
+13	f85r1.28	4	chedy	cheody	add	inside	-	o	-
+13	f85r2.8	1	or	or	same	-	-	-	-
+13	f85r2.13	0	qotaiin	qodaiin	swap	inside	t	d	-
+13	f85r2.15	2	qokar	qodar	swap	inside	k	d	-
+13	f85r2.17	0	or	og	swap	end	r	m	-
+13	f58r.4	2	aiin	otaiin	add	front	-	o t	-
+13	f58r.5	0	ol	al	swap	front	o	a	-
+13	f58r.5	10	s	sy	add	end	-	y	-
+13	f58r.9	5	daiin	daiir	swap	end	n	r	-
+13	f58r.12	7	r	ar	add	front	-	a	-
+13	f58r.13	1	okal	ykal	swap	front	o	y	-
+13	f58r.18	3	todal	al	far	-	-	-	r4 otodal tail t o d
+13	f58r.19	8	s	sar	add	end	-	a r	r1 sar head a r
+13	f58r.20	6	ytal	ytar	swap	end	l	r	-
+13	f58r.22	7	chy	choty	add	inside	-	o t	r1 oty tail o t
+13	f58r.33	5	ar	otar	add	front	-	o t	-
+13	f58r.37	1	otal	tal	drop	front	o	-	r3 otal tail o
+13	f58r.40	4	chal	chal	same	-	-	-	-
+13	f49v.16	0	chokaly	choky	drop	inside	a l	-	-
+13	f49v.44	6	qokchy	chokchy	swap	front	q	ch	-
+13	f49v.46	1	kchor	chor	drop	front	k	-	-
+14	f66r.50	3	cheky	cheky	same	-	-	-	-
+14	f66r.66	0	qokeody	okeody	drop	front	q	-	-
+14	f66r.77	7	shedy	chedy	swap	front	sh	ch	-
+14	f66r.79	4	opchedy	chedy	drop	front	o p	-	-
+14	f66r.79	6	shey	shcthy	swap	inside	e	cth	-
+14	f66r.80	0	shddy	shedy	swap	inside	d	e	-
+14	f80r.12	3	qol	qokal	add	inside	-	k a	-
+14	f80r.12	10	sheky	shecthy	swap	inside	k	cth	-
+14	f80r.15	4	qotaiin	qokaiin	swap	inside	t	k	-
+14	f80r.15	8	or	ol	swap	end	r	l	-
+14	f80r.18	5	qokal	qol	drop	inside	k a	-	-
+14	f80r.18	6	qol	qol	same	-	-	-	-
+14	f80r.22	1	sheky	y	far	-	-	-	r4 sheky tail sh e k
+14	f80r.24	1	cheey	chey	drop	inside	e	-	-
+14	f80r.27	2	cheol	dcheol	add	front	-	d	-
+14	f80r.29	1	otol	orol	swap	inside	t	r	-
+14	f80r.31	2	qoky	qokeey	add	inside	-	e e	r1 okeey tail e e
+14	f80r.31	6	olky	ol	drop	end	k y	-	-
+14	f80r.33	2	qokain	qokail	swap	end	n	l	-
+14	f80r.37	7	shecthy	shety	swap	inside	cth	t	-
+14	f80r.39	6	chckhy	shckhy	swap	front	ch	sh	-
+14	f80r.42	5	olor	ol	drop	end	o r	-	-
+14	f80r.42	6	ol	teol	add	front	-	t e	-
+14	f80r.44	0	sheckhy	shecthy	swap	inside	ckh	cth	-
+14	f80r.45	6	checthy	chedy	swap	inside	cth	d	-
+14	f80r.49	3	oty	qoty	add	front	-	q	-
+14	f80r.51	9	qokar	kar	drop	front	q o	-	r1 qokar tail q o
+14	f85r1.1	4	olky	ol	drop	end	k y	-	-
+14	f85r1.2	2	dam	dar	swap	end	m	r	-
+14	f85r1.3	8	daiin	daiin	same	-	-	-	-
+14	f85r1.3	9	daiin	aiin	drop	front	d	-	-
+14	f85r1.7	7	okaiin	okaiin	same	-	-	-	-
+14	f85r1.8	2	odor	otar	swap	inside	d	t	-
+14	f85r1.11	5	dar	ar	drop	front	d	-	-
+14	f85r1.13	10	otor	ofar	swap	inside	t	f	-
+14	f85r1.14	5	daiin	aiin	drop	front	d	-	-
+14	f85r1.16	0	sheedy	shey	drop	inside	e d	-	-
+14	f85r1.18	8	dol	ol	drop	front	d	-	-
+14	f85r1.26	1	okchy	okchdy	add	inside	-	d	-
+14	f85r1.29	0	lkchedy	chedy	drop	front	l k	-	-
+14	f85r1.32	9	aiin	saiin	add	front	-	s	r1 saiin tail s
+14	f85r2.2	0	an	am	swap	end	n	m	-
+14	f85r2.2	2	aiin	aiin	same	-	-	-	-
+14	f85r2.4	3	qokar	qokal	swap	end	r	l	-
+14	f85r2.8	3	or	or	same	-	-	-	-
+14	f85r2.13	0	ol	or	swap	end	l	r	-
+14	f85r2.19	2	olchey	chey	drop	front	o l	-	-
+14	f85r2.21	3	chol	ol	drop	front	ch	-	-
+14	f85r2.23	3	sheedy	shedy	drop	inside	e	-	-
+14	f58r.1	1	qokal	qokaldy	add	end	-	d y	-
+14	f58r.6	1	sheey	shedy	swap	inside	e	d	-
+14	f58r.7	4	aiin	chkaiin	add	front	-	ch k	-
+14	f58r.9	1	oqotaly	otaly	drop	front	o q	-	-
+14	f58r.10	6	alaiin	aiin	drop	front	a l	-	-
+14	f58r.17	7	alom	alam	swap	inside	o	a	-
+14	f58r.33	4	al	cheal	add	front	-	ch e	-
+14	f58r.35	6	todal	tal	drop	inside	o d	-	-
+14	f58r.38	1	otalar	otar	drop	inside	l a	-	r3 otal head a l
+14	f58r.41	0	cheal	al	drop	front	ch e	-	-
+14	f49v.16	0	chol	chols	add	end	-	s	-
+14	f49v.40	1	cheor	cheol	swap	end	r	l	-
+14	f49v.46	5	cho	choky	add	end	-	k y	-
+14	f49v.46	6	choky	chokaly	add	inside	-	a l	-
+14	f49v.50	3	chy	dy	swap	front	ch	d	-
+15	f66r.54	6	shedy	shedy	same	-	-	-	-
+15	f66r.59	7	kcheody	cheody	drop	front	k	-	-
+15	f66r.60	4	shecthy	shedy	swap	inside	cth	d	-
+15	f66r.61	4	dol	ol	drop	front	d	-	-
+15	f66r.63	1	sheody	shey	drop	inside	o d	-	-
+15	f66r.66	5	sheol	dsheol	add	front	-	d	-
+15	f66r.69	0	ol	sheol	add	front	-	sh e	-
+15	f66r.71	3	ldy	shdy	swap	front	l	sh	-
+15	f66r.80	3	dairal	dairaly	add	end	-	y	-
+15	f80r.11	3	chckhy	chcthy	swap	inside	ckh	cth	-
+15	f80r.16	2	lolom	lol	drop	end	o m	-	-
+15	f80r.20	5	qokeey	qokeedy	add	inside	-	d	-
+15	f80r.21	5	qol	qo	drop	end	l	-	-
+15	f80r.22	6	chety	chedy	swap	inside	t	d	-
+15	f80r.23	9	shedy	shey	drop	inside	d	-	-
+15	f80r.24	9	sheky	sheey	swap	inside	k	e	-
+15	f80r.24	10	sheey	shy	drop	inside	e e	-	r1 okeey tail e e
+15	f80r.29	6	shar	rar	swap	front	sh	r	-
+15	f80r.35	9	qokain	qokain	same	-	-	-	-
+15	f80r.39	1	chey	chedy	add	inside	-	d	-
+15	f80r.40	0	olky	ol	drop	end	k y	-	-
+15	f80r.50	1	shedy	chedy	swap	front	sh	ch	-
+15	f80r.50	2	chedy	chey	drop	inside	d	-	-
+15	f80r.50	4	shecthy	sheckhy	swap	inside	cth	ckh	-
+15	f80r.51	8	kar	dar	swap	front	k	d	-
+15	f85r1.3	1	otar	or	drop	inside	t a	-	r3 otal head t a
+15	f85r1.6	4	y	shey	add	front	-	sh e	-
+15	f85r1.20	2	or	chor	add	front	-	ch	r3 tchor tail ch
+15	f85r1.21	8	chotaiin	qotaiin	swap	front	ch	q	-
+15	f85r1.24	3	qotar	qotal	swap	end	r	l	-
+15	f85r1.27	0	chol	ol	drop	front	ch	-	-
+15	f85r1.30	0	dam	dar	swap	end	m	r	-
+15	f85r1.31	5	ol	dol	add	front	-	d	-
+15	f85r1.33	8	otechdy	otchdy	drop	inside	e	-	-
+15	f85r1.34	2	darar	dar	drop	end	a r	-	-
+15	f85r2.13	2	shedy	shedy	same	-	-	-	-
+15	f85r2.14	2	or	ol	swap	end	r	l	-
+15	f85r2.23	2	qodar	qotedar	add	inside	-	t e	-
+15	f58r.3	0	s	y	swap	front	s	y	-
+15	f58r.3	1	y	chy	add	front	-	ch	r1 pchchy tail ch
+15	f58r.6	0	aiin	okaiin	add	front	-	o k	-
+15	f58r.12	2	aram	aram	same	-	-	-	-
+15	f58r.20	2	or	ar	swap	front	o	a	-
+15	f58r.21	8	tal	al	drop	front	t	-	r3 otal tail t
+15	f58r.27	2	al	ar	swap	end	l	r	-
+15	f49v.4	0	oaiin	daiin	swap	front	o	d	-
+15	f49v.6	2	cho	choty	add	end	-	t y	-
+15	f49v.36	0	chcfhey	chy	drop	inside	cfh e	-	-
+15	f49v.42	5	oaiin	oaiin	same	-	-	-	-
+16	f66r.50	0	kaody	kardy	swap	inside	o	r	-
+16	f66r.55	4	lshedy	lchedy	swap	inside	sh	ch	-
+16	f66r.62	5	dkar	dar	drop	inside	k	-	-
+16	f66r.62	6	dar	fchdar	add	front	-	f ch	-
+16	f66r.63	0	qokedy	qokeody	add	inside	-	o	-
+16	f66r.65	3	shedy	shedy	same	-	-	-	-
+16	f66r.67	2	shddy	shdy	drop	inside	d	-	-
+16	f66r.69	0	shdy	chdy	swap	front	sh	ch	-
+16	f66r.69	5	kedy	keody	add	inside	-	o	-
+16	f66r.71	7	sheody	shedy	drop	inside	o	-	-
+16	f66r.72	5	cheedy	chedy	drop	inside	e	-	-
+16	f66r.72	6	chedy	chety	swap	inside	d	t	-
+16	f66r.73	5	dal	dal	same	-	-	-	-
+16	f66r.79	2	keody	okeody	add	front	-	o	-
+16	f66r.79	3	okeody	qokeody	add	front	-	q	-
+16	f66r.79	4	qokeody	qoky	far	-	-	-	r4 oteeody tail e o d
+16	f66r.80	2	cheol	ol	drop	front	ch e	-	-
+16	f80r.13	2	chedy	opchedy	add	front	-	o p	-
+16	f80r.15	7	shcthy	shecthy	add	inside	-	e	-
+16	f80r.19	2	okain	qokain	add	front	-	q	-
+16	f80r.20	3	sheckhy	sheky	swap	inside	ckh	k	-
+16	f80r.20	4	sheky	y	far	-	-	-	r4 sheky tail sh e k
+16	f80r.24	0	qotain	qokain	swap	inside	t	k	-
+16	f80r.25	8	t	l	swap	front	t	l	-
+16	f80r.27	2	qotl	qoty	swap	end	l	y	-
+16	f80r.30	2	fshedy	shedy	drop	front	f	-	-
+16	f80r.33	0	chey	checkhy	add	inside	-	ckh	-
+16	f80r.34	0	sheckhy	sheckhy	same	-	-	-	-
+16	f80r.35	3	chcthy	y	drop	front	ch cth	-	-
+16	f80r.36	5	chey	orchey	add	front	-	o r	-
+16	f80r.42	2	opchey	chey	drop	front	o p	-	-
+16	f80r.42	3	chey	cheey	add	inside	-	e	-
+16	f80r.46	2	olor	ol	drop	end	o r	-	-
+16	f80r.49	4	qokar	qokal	swap	end	r	l	-
+16	f80r.50	4	ol	ol	same	-	-	-	-
+16	f80r.50	5	ol	sheol	add	front	-	sh e	-
+16	f85r1.1	5	okchdy	chdy	drop	front	o k	-	-
+16	f85r1.1	6	chdy	chckhdy	add	inside	-	ckh	-
+16	f85r1.6	4	ykchedy	ychedy	drop	inside	k	-	-
+16	f85r1.11	2	tedy	otedy	add	front	-	o	-
+16	f85r1.13	9	dal	dam	swap	end	l	m	-
+16	f85r1.14	7	aiin	oraiin	add	front	-	o r	-
+16	f85r1.17	2	dair	sodair	add	front	-	s o	-
+16	f85r1.17	6	or	shtor	add	front	-	sh t	-
+16	f85r1.18	2	chor	chol	swap	end	r	l	-
+16	f85r1.19	0	otol	ol	drop	front	o t	-	r4 otodal head t o
+16	f85r1.20	0	okar	ar	drop	front	o k	-	r1 qokar tail o k
+16	f85r1.23	2	otchedy	otchey	drop	inside	d	-	-
+16	f85r1.24	5	otar	or	drop	inside	t a	-	r3 otal head t a
+16	f85r1.27	3	chol	ol	drop	front	ch	-	-
+16	f85r1.27	5	otar	otar	same	-	-	-	-
+16	f85r1.31	6	s	y	swap	front	s	y	-
+16	f85r1.32	8	okchedy	okchy	drop	inside	e d	-	-
+16	f85r1.33	5	kar	dar	swap	front	k	d	-
+16	f85r2.8	2	aiin	ain	drop	inside	i	-	-
+16	f85r2.17	1	tedy	shedy	swap	front	t	sh	-
+16	f85r2.18	1	chckhy	chy	drop	inside	ckh	-	-
+16	f85r2.19	0	aiin	olaiin	add	front	-	o l	-
+16	f85r2.23	1	chol	ol	drop	front	ch	-	-
+16	f58r.13	8	ar	qoar	add	front	-	q o	-
+16	f58r.15	4	dal	dalchy	add	end	-	ch y	-
+16	f58r.18	3	aldy	al	drop	end	d y	-	-
+16	f58r.21	2	dal	al	drop	front	d	-	-
+16	f58r.23	1	aiin	okaiin	add	front	-	o k	-
+16	f58r.35	6	qokaly	qoky	drop	inside	a l	-	r1 saly tail a l
+16	f49v.14	1	daiin	daiin	same	-	-	-	-
+16	f49v.20	0	sol	chol	swap	front	s	ch	-
+16	f49v.32	0	r	dar	add	front	-	d a	-
+16	f49v.38	5	sheo	cheo	swap	front	sh	ch	-
+16	f49v.42	3	daiin	chaiin	swap	front	d	ch	-
+16	f49v.42	4	chaiin	chaiind	add	end	-	d	-
+16	f49v.46	3	cheey	chey	drop	inside	e	-	-
+16	f49v.48	2	daiin	dain	drop	inside	i	-	-
+17	f66r.50	4	keody	qokeody	add	front	-	q o	-
+17	f66r.51	4	sheol	cheol	swap	front	sh	ch	-
+17	f66r.53	4	chey	chckhy	swap	inside	e	ckh	-
+17	f66r.58	1	chedy	chety	swap	inside	d	t	-
+17	f66r.61	3	chedy	shedy	swap	front	ch	sh	-
+17	f66r.67	4	dor	dol	swap	end	r	l	-
+17	f66r.67	5	dol	ol	drop	front	d	-	-
+17	f66r.67	7	ar	dar	add	front	-	d	-
+17	f66r.72	5	qokeey	qoky	drop	inside	e e	-	r1 okeey tail e e
+17	f80r.11	7	qokain	qokain	same	-	-	-	-
+17	f80r.14	5	qokain	qokain	same	-	-	-	-
+17	f80r.16	4	qokain	qokaiin	add	inside	-	i	-
+17	f80r.17	9	chey	chety	add	inside	-	t	-
+17	f80r.18	3	y	y	same	-	-	-	-
+17	f80r.18	5	qokain	qokain	same	-	-	-	-
+17	f80r.19	7	otol	otal	swap	inside	o	a	-
+17	f80r.20	3	teol	cheol	swap	front	t	ch	-
+17	f80r.22	5	qokar	qo	far	-	-	-	r1 qokar head k a r
+17	f80r.22	6	qo	qokar	far	-	-	-	r1 qokar head k a r
+17	f80r.22	7	qokar	qokal	swap	end	r	l	-
+17	f80r.27	3	sol	lol	swap	front	s	l	-
+17	f80r.27	4	lol	ol	drop	front	l	-	-
+17	f80r.27	5	ol	olky	add	end	-	k y	-
+17	f80r.32	0	sheckhy	shecthy	swap	inside	ckh	cth	-
+17	f80r.35	7	okain	okainy	add	end	-	y	-
+17	f80r.40	5	chey	cheety	add	inside	-	e t	r3 chety tail e t
+17	f80r.42	0	chey	y	drop	front	ch e	-	r3 ofchey tail ch e
+17	f80r.43	1	qokeedy	keedy	drop	front	q o	-	-
+17	f80r.44	3	okain	otain	swap	inside	k	t	-
+17	f80r.47	3	saiin	kaiin	swap	front	s	k	-
+17	f80r.50	4	olky	oky	drop	inside	l	-	-
+17	f80r.52	5	lol	ol	drop	front	l	-	-
+17	f80r.52	7	qokar	qokair	add	inside	-	i	r1 daiir tail i
+17	f80r.52	8	qokair	qokain	swap	end	r	n	-
+17	f80r.52	10	oty	oty	same	-	-	-	-
+17	f85r1.2	5	keeody	keeo	drop	end	d y	-	-
+17	f85r1.4	8	or	chor	add	front	-	ch	r3 tchor tail ch
+17	f85r1.5	6	olkeey	olky	drop	inside	e e	-	-
+17	f85r1.6	4	or	ar	same	-	-	-	-
+17	f85r1.7	1	saiin	daiin	swap	front	s	d	-
+17	f85r1.11	0	roraiin	oraiin	drop	front	r	-	-
+17	f85r1.13	4	qokedy	qokchdy	swap	inside	e	ch	-
+17	f85r1.14	0	ychedy	chedy	drop	front	y	-	-
+17	f85r1.25	0	otar	or	drop	inside	t a	-	r3 otal head t a
+17	f85r1.29	2	chedy	otchedy	add	front	-	o t	-
+17	f85r1.29	8	dy	dy	same	-	-	-	-
+17	f85r1.32	5	otshey	shey	drop	front	o t	-	-
+17	f85r2.3	1	ain	sain	add	front	-	s	-
+17	f85r2.10	4	aiin	olaiin	add	front	-	o l	-
+17	f85r2.20	3	chedy	shedy	swap	front	ch	sh	-
+17	f85r2.21	1	ol	or	swap	end	l	r	-
+17	f85r2.21	2	or	or	same	-	-	-	-
+17	f85r2.23	1	aiin	aiin	same	-	-	-	-
+17	f58r.3	3	shol	shokal	add	inside	-	k a	-
+17	f58r.7	1	okal	ykal	swap	front	o	y	-
+17	f58r.13	8	or	ol	swap	end	r	l	-
+17	f58r.17	5	aiin	aiin	same	-	-	-	-
+17	f58r.20	7	y	s	swap	front	y	s	-
+17	f58r.26	0	ytar	ar	drop	front	y t	-	-
+17	f58r.27	0	okalys	okals	drop	inside	y	-	-
+17	f58r.27	2	ar	ar	same	-	-	-	-
+17	f58r.27	5	am	ar	swap	end	m	r	-
+17	f58r.28	4	char	char	same	-	-	-	-
+17	f58r.31	8	ar	qoar	add	front	-	q o	-
+17	f58r.32	4	alol	al	drop	end	o l	-	-
+17	f49v.2	2	chokchy	chokchy	same	-	-	-	-
+17	f49v.26	3	dchsy	dy	drop	inside	ch s	-	-
+17	f49v.28	2	daiin	oaiin	swap	front	d	o	-
+17	f49v.28	4	chotchy	chotchy	same	-	-	-	-
+17	f49v.32	1	daiin	dain	drop	inside	i	-	-
+17	f49v.34	0	cheey	chey	drop	inside	e	-	-
+17	f49v.36	2	chol	shol	swap	front	ch	sh	-
+18	f66r.69	7	okyd	oky	drop	end	d	-	-
+18	f66r.70	7	lchey	chey	drop	front	l	-	-
+18	f66r.74	6	kcheody	kaody	drop	inside	e	-	-
+18	f66r.78	0	qokees	okees	drop	front	q	-	-
+18	f66r.80	4	shdy	sh	drop	end	d y	-	-
+18	f66r.81	3	lshedy	dalshedy	add	front	-	d a	-
+18	f80r.13	7	qokain	qokain	same	-	-	-	-
+18	f80r.17	8	okaiin	qokaiin	add	front	-	q	-
+18	f80r.19	7	sheckhy	sheckhy	same	-	-	-	-
+18	f80r.20	1	ol	cheol	add	front	-	ch e	-
+18	f80r.21	6	qokain	qokair	swap	end	n	r	-
+18	f80r.21	9	sheckhy	shey	drop	inside	ckh	-	-
+18	f80r.23	9	opchedy	chedy	drop	front	o p	-	-
+18	f80r.25	4	otain	oltain	add	inside	-	l	-
+18	f80r.30	1	chey	checkhy	add	inside	-	ckh	-
+18	f80r.34	3	qokar	qokal	swap	end	r	l	-
+18	f80r.34	5	lol	qol	swap	front	l	q	-
+18	f80r.35	6	otal	ol	drop	inside	t a	-	-
+18	f80r.35	9	shl	l	drop	front	sh	-	-
+18	f80r.38	0	okain	chkain	swap	front	o	ch	-
+18	f80r.38	1	chkain	okain	swap	front	ch	o	-
+18	f80r.38	9	ol	olo	add	end	-	o	-
+18	f80r.38	11	sheky	shy	drop	inside	e k	-	-
+18	f80r.40	3	sol	solky	add	end	-	k y	-
+18	f80r.42	0	shedy	chedy	swap	front	sh	ch	-
+18	f80r.45	6	qokain	qokain	same	-	-	-	-
+18	f80r.46	4	qokal	qokail	add	inside	-	i	-
+18	f80r.48	5	dal	dol	swap	inside	a	o	-
+18	f80r.51	1	olky	ol	drop	end	k y	-	-
+18	f80r.51	6	okainy	okain	drop	end	y	-	-
+18	f80r.52	6	qotal	qol	drop	inside	t a	-	r3 otal tail t a
+18	f80r.53	2	shedy	shecthy	swap	inside	d	cth	-
+18	f85r1.1	4	olshedy	shedy	drop	front	o l	-	-
+18	f85r1.5	0	qokchdy	qokchdy	same	-	-	-	-
+18	f85r1.15	10	dam	dam	same	-	-	-	-
+18	f85r1.16	1	dal	daldy	add	end	-	d y	-
+18	f85r1.17	0	chor	or	drop	front	ch	-	r3 tchor tail ch
+18	f85r1.21	1	raiin	aiin	drop	front	r	-	-
+18	f85r1.21	9	dl	dal	add	inside	-	a	-
+18	f85r1.26	0	daiin	aiin	drop	front	d	-	-
+18	f85r1.26	4	or	shtor	add	front	-	sh t	-
+18	f85r1.31	1	chedy	pchedy	add	front	-	p	-
+18	f85r1.34	2	okchdy	okedy	swap	inside	ch	e	-
+18	f85r2.3	0	ar	or	swap	front	a	o	-
+18	f85r2.4	0	qokedy	qoekedy	add	inside	-	e	-
+18	f85r2.14	0	shedy	shedy	same	-	-	-	-
+18	f85r2.23	3	aiin	aiin	same	-	-	-	-
+18	f58r.2	1	or	chor	add	front	-	ch	r3 tchor tail ch
+18	f58r.8	3	ar	otar	add	front	-	o t	-
+18	f58r.8	4	otar	chotar	add	front	-	ch	-
+18	f58r.9	7	dal	dalol	add	end	-	o l	-
+18	f58r.9	8	dalol	alol	drop	front	d	-	-
+18	f58r.11	5	daly	dal	drop	end	y	-	-
+18	f58r.12	1	orar	ar	drop	front	o r	-	-
+18	f58r.18	7	dal	dal	same	-	-	-	-
+18	f58r.24	2	s	ais	add	front	-	a i	-
+18	f58r.24	3	ais	ar	drop	inside	i	-	-
+18	f58r.31	8	oly	otaly	add	inside	-	t a	r3 otal head t a
+18	f58r.33	0	am	al	swap	end	m	l	-
+18	f49v.14	0	qokchy	chokchy	swap	front	q	ch	-
+18	f49v.26	2	dchsy	dy	drop	inside	ch s	-	-
+18	f49v.26	3	dy	chy	swap	front	d	ch	-
+18	f49v.44	3	daiin	shodaiin	add	front	-	sh o	-
+18	f49v.46	7	daiin	dain	drop	inside	i	-	-
+19	f66r.50	3	dar	daiir	add	inside	-	i i	-
+19	f66r.50	4	daiir	dar	drop	inside	i i	-	-
+19	f66r.54	4	qoty	qotey	add	inside	-	e	-
+19	f66r.59	4	chedy	shedy	swap	front	ch	sh	-
+19	f66r.65	4	dal	dalol	add	end	-	o l	-
+19	f66r.65	6	kody	kodary	add	inside	-	a r	-
+19	f66r.66	0	chedy	cheky	swap	inside	d	k	-
+19	f66r.72	1	ol	al	swap	front	o	a	-
+19	f66r.79	4	qokeody	okeody	drop	front	q	-	-
+19	f80r.12	11	qokal	qol	drop	inside	k a	-	-
+19	f80r.15	2	qokain	qokain	same	-	-	-	-
+19	f80r.15	5	qokeedy	qokeey	drop	inside	d	-	-
+19	f80r.16	4	ol	cheol	add	front	-	ch e	-
+19	f80r.18	8	shckhey	shey	drop	inside	ckh	-	-
+19	f80r.19	9	cheky	chey	drop	inside	k	-	r4 sheky tail k
+19	f80r.20	6	ol	cheol	add	front	-	ch e	-
+19	f80r.21	5	qol	lol	swap	front	q	l	-
+19	f80r.24	10	ylor	olor	swap	front	y	o	-
+19	f80r.26	6	shy	y	drop	front	sh	-	-
+19	f80r.34	7	ol	or	swap	end	l	r	-
+19	f80r.36	6	sheky	sheckhy	swap	inside	k	ckh	-
+19	f80r.45	2	tl	ol	swap	front	t	o	-
+19	f80r.47	4	ral	l	drop	front	r a	-	-
+19	f80r.50	6	lkain	olkain	add	front	-	o	-
+19	f80r.51	6	qoty	qo	drop	end	t y	-	-
+19	f80r.52	4	qokain	qotain	swap	inside	k	t	-
+19	f80r.52	5	qotain	qokain	swap	inside	t	k	-
+19	f85r1.8	5	shdar	dar	drop	front	sh	-	-
+19	f85r1.11	2	qokar	qokor	swap	inside	a	o	-
+19	f85r1.11	9	ar	qokar	far	-	-	-	r1 qokar tail q o k
+19	f85r1.12	3	ol	dl	swap	front	o	d	-
+19	f85r1.13	1	daiin	daiin	same	-	-	-	-
+19	f85r1.14	6	shdar	ar	drop	front	sh d	-	-
+19	f85r1.15	1	aiin	saiin	add	front	-	s	r1 saiin tail s
+19	f85r1.20	3	otar	okar	swap	inside	t	k	-
+19	f85r1.23	2	shedy	shey	drop	inside	d	-	-
+19	f85r1.24	5	daiin	aiin	drop	front	d	-	-
+19	f85r1.32	6	osaiin	aiin	drop	front	o s	-	-
+19	f85r1.34	0	ykchedy	chedy	drop	front	y k	-	-
+19	f85r2.5	1	ary	arody	add	inside	-	o d	-
+19	f85r2.12	0	qokar	qokal	swap	end	r	l	-
+19	f85r2.13	0	ol	or	swap	end	l	r	-
+19	f58r.5	8	chol	cphol	swap	front	ch	cph	-
+19	f58r.10	1	sholshy	sholy	drop	inside	sh	-	-
+19	f58r.12	4	aiin	aiin	same	-	-	-	-
+19	f58r.14	7	okalys	okals	drop	inside	y	-	-
+19	f58r.15	4	ar	char	add	front	-	ch	-
+19	f58r.16	1	shaly	dshaly	add	front	-	d	-
+19	f58r.18	5	chokal	olchokal	add	front	-	o l	-
+19	f58r.19	5	qoky	choky	swap	front	q	ch	-
+19	f58r.20	3	ytal	al	drop	front	y t	-	-
+19	f58r.21	8	dal	tal	swap	front	d	t	-
+19	f58r.23	0	dtshol	shol	drop	front	d t	-	-
+19	f58r.24	6	dar	ar	drop	front	d	-	-
+19	f58r.26	2	otar	oar	drop	inside	t	-	-
+19	f58r.27	0	daiin	saiin	swap	front	d	s	-
+19	f58r.30	2	choldy	chol	drop	end	d y	-	-
+19	f58r.34	4	dal	dalor	add	end	-	o r	-
+19	f58r.39	0	dal	chal	swap	front	d	ch	-
+19	f49v.6	0	chotchy	chotchody	add	inside	-	o d	-
+19	f49v.36	1	shodaiin	daiin	drop	front	sh o	-	-
+19	f49v.46	7	daiin	oaiin	swap	front	d	o	-

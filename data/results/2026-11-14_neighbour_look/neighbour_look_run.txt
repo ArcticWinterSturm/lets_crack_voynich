@@ -1,0 +1,87 @@
+== text ==
+f66r.53        chdy -> chedy     add  inside ring run ch e d at r3:15 (inside)
+f66r.54    qokeeody -> qokeody   drop inside ring run k e e at r1:5 (inside), r1:37 (inside), r3:6 (inside), r3:9 (inside)
+f66r.62          sh -> y         swap front  ring neighbours r3:2 y sh (border)
+f66r.64           l -> lor       add  end    no run l o r
+f66r.68         dal -> dol       swap inside not neighbours
+f66r.68     dairaly -> dairal    drop end    ring run l y at r1:1 (inside), r1:20 (border)
+f66r.70       sheol -> shol      drop inside no run sh e o
+f66r.71       chody -> kechody   add  front  no run k e ch
+f66r.72      chekey -> chey      drop inside no run e k e y
+f66r.76    qocthedy -> qokedy    swap inside not neighbours
+f66r.78      lshedy -> lchedy    swap inside not neighbours
+f80r.12      qokain -> qotain    swap inside not neighbours row 7>11 (ZL)
+f80r.12           l -> r         swap front  ring neighbours r4:2 l r (border), r4:15 l r (border) row 2>4 (ZL)
+f80r.15      qokedy -> qokeedy   add  inside ring run k e e at r1:5 (inside), r1:37 (inside), r3:6 (inside), r3:9 (inside) (ZL)
+f80r.17     sheckhy -> sheky     swap inside not neighbours (ZL)
+f80r.19      qokain -> okain     drop front  ring run q o at r1:39 (inside) (ZL)
+f80r.21        teol -> sheol     swap front  not neighbours (ZL)
+f80r.24        rchy -> r         drop end    no run r ch y (ZL)
+f80r.24         oty -> qoty      add  front  ring run q o at r1:39 (inside) (ZL)
+f80r.28       qotey -> qoty      drop inside ring run t e y at r1:25 (inside), r3:1 (inside) (ZL)
+f80r.32      qokain -> okain     drop front  ring run q o at r1:39 (inside) (ZL)
+f80r.38        qoty -> ty        drop front  no run q o t (ZL)
+f80r.47       okain -> okaiin    add  inside ring run a i i at r1:24 (inside), r1:32 (inside), r1:50 (inside), r3:0 (inside), r3:15 (inside), r3:26 (inside), r3:27 (inside), r4:5 (inside) (ZL)
+f80r.52          ol -> olor      add  end    no run l o r (ZL)
+f85r1.5      tchedy -> kchedy    swap front  not neighbours row 11>7
+f85r1.5        kedy -> tedy      swap front  not neighbours row 7>11
+f85r1.11        dal -> chdal     add  front  no run ch d
+f85r1.15       okal -> al        drop front  ring run o k a at r1:39 (inside), r1:40 (inside), r1:41 (inside)
+f85r1.15         al -> dl        swap front  ring neighbours r1:16 d a (inside), r1:20 d a (inside), r1:24 d a (inside), r1:33 d a (inside), r1:38 d a (inside), r1:46 d a (inside), r3:0 d a (inside), r3:10 d a (inside), r3:15 d a (inside), r3:19 d a (inside), r3:23 d a (inside), r3:24 d a (inside), r3:26 d a (inside), r3:29 d a (inside), r4:27 d a (border), r4:29 d a (inside), r4:30 d a (inside)
+f85r1.16      qokar -> okar      drop front  ring run q o at r1:39 (inside)
+f85r1.19      okchy -> okchdy    add  inside no run ch d y
+f85r1.19        dam -> lam       swap front  ring neighbours r1:41 l d (border), r1:45 l d (border), r2:1 l d (border), r2:18 l d (border), r2:35 l d (border), r2:52 l d (border), r3:6 d l (border), r3:9 l d (border), r3:28 l d (border) row 3>2
+f85r1.28       otor -> odor      swap inside not neighbours row 11>3
+f85r1.28       odor -> ar        drop front  ring run o d o at r3:4 (border)
+f85r1.29       okar -> otar      swap inside not neighbours row 7>11
+f85r1.33       otar -> ytar      swap front  ring neighbours r3:1 y o (border), r4:31 y o (border) row 1>15
+f85r1.33       otar -> olar      swap inside ring neighbours r4:22 t l (border) row 11>2
+f85r2.10      qodar -> qotedar   add  inside no run o t e d (ZL)
+f85r2.13      shedy -> tedy      swap front  not neighbours (ZL)
+f85r2.23       chol -> ol        drop front  ring run ch o at r3:21 (inside) (ZL)
+f58r.2          tal -> ytal      add  front  ring run y t at r1:21 (inside), r4:21 (border)
+f58r.2         ytal -> ytar      swap end    ring neighbours r4:2 l r (border), r4:15 l r (border) row 2>4
+f58r.5         char -> ar        drop front  no run ch a
+f58r.5           ar -> al        swap end    ring neighbours r4:2 l r (border), r4:15 l r (border) row 4>2
+f58r.5         char -> ar        drop front  no run ch a
+f58r.5           ar -> ary       add  end    ring run r y at r3:10 (border)
+f58r.10          ar -> am        swap end    ring neighbours r4:3 r m (border) row 4>8
+f58r.12       shoar -> ar        drop front  no run sh o a
+f58r.13          ol -> oly       add  end    ring run l y at r1:1 (inside), r1:20 (border)
+f58r.15          dy -> shedy     add  front  no run sh e d
+f58r.16          ar -> air       add  inside no run a i r
+f58r.18        okal -> otal      swap inside not neighbours row 7>11
+f58r.20      olchey -> oleesey   add  inside no run e s e
+f58r.27         tal -> al        drop front  ring run t a at r3:28 (inside)
+f58r.28           s -> ais       add  front  no run a i s
+f58r.29        chal -> cheal     add  inside no run ch e a
+f58r.31        chol -> ol        drop front  ring run ch o at r3:21 (inside)
+f58r.35       ckhol -> shol      swap front  not neighbours
+f58r.38        aiin -> okaiin    add  front  ring run o k a at r1:39 (inside), r1:40 (inside), r1:41 (inside)
+f58r.41        chol -> chokal    add  inside ring run o k a l at r1:40 (inside), r1:41 (inside)
+f49v.6       chcthy -> cthy      drop front  no run ch cth
+f49v.12     chokchy -> choky     drop inside no run k ch y
+f49v.24       daiin -> dain      drop inside ring run a i i at r1:24 (inside), r1:32 (inside), r1:50 (inside), r3:0 (inside), r3:15 (inside), r3:26 (inside), r3:27 (inside), r4:5 (inside)
+f49v.50        chol -> chor      swap end    ring neighbours r4:2 l r (border), r4:15 l r (border) row 2>4
+swaps 23: border 10, inside only 0 | runs 41: border 5, inside only 16
+== dealt, per deal ==
+0 swaps 12: border 4, inside only 1 | runs 36: border 3, inside only 19
+1 swaps 16: border 2, inside only 3 | runs 32: border 6, inside only 12
+2 swaps 19: border 8, inside only 4 | runs 26: border 6, inside only 7
+3 swaps 19: border 4, inside only 2 | runs 37: border 8, inside only 15
+4 swaps 23: border 4, inside only 5 | runs 34: border 10, inside only 11
+5 swaps 20: border 8, inside only 0 | runs 36: border 5, inside only 10
+6 swaps 15: border 6, inside only 3 | runs 27: border 8, inside only 8
+7 swaps 32: border 11, inside only 4 | runs 28: border 5, inside only 14
+8 swaps 12: border 4, inside only 2 | runs 26: border 6, inside only 8
+9 swaps 24: border 10, inside only 3 | runs 39: border 7, inside only 14
+10 swaps 14: border 4, inside only 0 | runs 44: border 6, inside only 10
+11 swaps 13: border 5, inside only 1 | runs 36: border 10, inside only 11
+12 swaps 24: border 10, inside only 4 | runs 33: border 5, inside only 14
+13 swaps 24: border 8, inside only 1 | runs 30: border 9, inside only 11
+14 swaps 22: border 5, inside only 2 | runs 36: border 7, inside only 11
+15 swaps 17: border 8, inside only 2 | runs 27: border 5, inside only 8
+16 swaps 17: border 7, inside only 1 | runs 50: border 6, inside only 19
+17 swaps 23: border 10, inside only 2 | runs 35: border 11, inside only 14
+18 swaps 13: border 2, inside only 3 | runs 43: border 8, inside only 16
+19 swaps 21: border 8, inside only 1 | runs 38: border 9, inside only 11

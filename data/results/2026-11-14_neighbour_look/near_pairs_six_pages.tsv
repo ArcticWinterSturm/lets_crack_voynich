@@ -1,0 +1,75 @@
+# box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+line	place	first	second	kind	where	dropped	added	single_shift
+f66r.53	2	chdy	chedy	add	inside	-	e	-
+f66r.54	0	qokeeody	qokeody	drop	inside	e	-	r4 oteeody tail e
+f66r.54	1	qokeody	qokeody	same	-	-	-	-
+f66r.62	6	sh	y	swap	front	sh	y	-
+f66r.64	6	l	lor	add	end	-	o r	-
+f66r.67	6	shedy	shedy	same	-	-	-	-
+f66r.68	2	daiin	daiin	same	-	-	-	-
+f66r.68	4	dal	dol	swap	inside	a	o	-
+f66r.68	7	dairaly	dairal	drop	end	y	-	-
+f66r.70	7	sheol	shol	drop	inside	e	-	-
+f66r.71	8	chody	kechody	add	front	-	k e	-
+f66r.72	8	chekey	chey	drop	inside	k e	-	r1 okey tail k e
+f66r.76	2	qocthedy	qokedy	swap	inside	cth	k	-
+f66r.78	3	lshedy	lchedy	swap	inside	sh	ch	-
+f80r.12	3	qokain	qotain	swap	inside	k	t	-
+f80r.12	11	l	r	swap	front	l	r	-
+f80r.13	3	qokal	qokal	same	-	-	-	-
+f80r.15	0	qokedy	qokeedy	add	inside	-	e	-
+f80r.17	1	sheckhy	sheky	swap	inside	ckh	k	-
+f80r.19	8	qokain	okain	drop	front	q	-	-
+f80r.21	6	teol	sheol	swap	front	t	sh	-
+f80r.24	2	rchy	r	drop	end	ch y	-	-
+f80r.24	6	oty	qoty	add	front	-	q	-
+f80r.28	3	qotey	qoty	drop	inside	e	-	-
+f80r.32	5	qokain	okain	drop	front	q	-	-
+f80r.38	2	qoty	ty	drop	front	q o	-	-
+f80r.42	3	qokain	qokain	same	-	-	-	-
+f80r.47	2	okain	okaiin	add	inside	-	i	-
+f80r.52	5	ol	olor	add	end	-	o r	-
+f85r1.5	0	tchedy	kchedy	swap	front	t	k	-
+f85r1.5	7	kedy	tedy	swap	front	k	t	-
+f85r1.11	4	dal	chdal	add	front	-	ch	-
+f85r1.15	3	okal	al	drop	front	o k	-	-
+f85r1.15	4	al	dl	swap	front	a	d	-
+f85r1.16	1	qokar	okar	drop	front	q	-	r1 qokar tail q
+f85r1.19	0	okchy	okchdy	add	inside	-	d	-
+f85r1.19	3	dam	lam	swap	front	d	l	-
+f85r1.28	4	otor	odor	swap	inside	t	d	-
+f85r1.28	5	odor	ar	drop	front	o d	-	-
+f85r1.29	9	okar	otar	swap	inside	k	t	-
+f85r1.30	5	chdy	chdy	same	-	-	-	-
+f85r1.33	3	otar	ytar	swap	front	o	y	-
+f85r1.33	8	otar	olar	swap	inside	t	l	-
+f85r2.2	1	or	or	same	-	-	-	-
+f85r2.10	1	qodar	qotedar	add	inside	-	t e	-
+f85r2.13	1	shedy	tedy	swap	front	sh	t	-
+f85r2.23	2	chol	ol	drop	front	ch	-	-
+f58r.2	5	tal	ytal	add	front	-	y	-
+f58r.2	6	ytal	ytar	swap	end	l	r	-
+f58r.5	2	otar	otar	same	-	-	-	-
+f58r.5	4	char	ar	drop	front	ch	-	-
+f58r.5	5	ar	al	swap	end	r	l	-
+f58r.5	7	char	ar	drop	front	ch	-	-
+f58r.5	8	ar	ary	add	end	-	y	-
+f58r.10	1	ar	am	swap	end	r	m	-
+f58r.12	0	shoar	ar	drop	front	sh o	-	-
+f58r.13	8	ol	oly	add	end	-	y	-
+f58r.15	4	dy	shedy	add	front	-	sh e	-
+f58r.16	1	ar	air	add	inside	-	i	-
+f58r.18	8	okal	otal	swap	inside	k	t	-
+f58r.20	1	olchey	oleesey	add	inside	-	s	-
+f58r.27	5	tal	al	drop	front	t	-	r3 otal tail t
+f58r.27	7	chear	chear	same	-	-	-	-
+f58r.28	4	s	ais	add	front	-	a i	-
+f58r.29	9	chal	cheal	add	inside	-	e	-
+f58r.31	4	chol	ol	drop	front	ch	-	-
+f58r.35	4	ckhol	shol	swap	front	ckh	sh	-
+f58r.38	7	aiin	okaiin	add	front	-	o k	-
+f58r.41	1	chol	chokal	add	inside	-	k a	-
+f49v.6	1	chcthy	cthy	drop	front	ch	-	-
+f49v.12	1	chokchy	choky	drop	inside	ch	-	-
+f49v.24	2	daiin	dain	drop	inside	i	-	-
+f49v.50	0	chol	chor	swap	end	l	r	-
