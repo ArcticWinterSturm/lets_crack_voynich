@@ -1,0 +1,47 @@
+the dials on the middle of a sign; the marks at drawn angles, draw 1
+
+ring 3: 6400 parts and dials; the letters with a piece of their own in the best pair of quarters
+  at least 1.00: 0, at least 0.95: 0, at least 0.90: 0, at least 0.80: 0, at least 0.70: 20, at least 0.50: 2048
+  own 0.765, written 0.765: dials @172; r3:25 and v r4:1; on @169;v r2:43 on ring 3
+  own 0.765, written 0.765: dials @172; r3:25 and @170; r4:7; on @169;v r2:43 on ring 3
+  own 0.765, written 0.765: dials @172; r3:25 and x r4:14; on @169;v r2:43 on ring 3
+  own 0.765, written 0.765: dials @172; r3:25 and @1171; r4:17; on @169;v r2:43 on ring 3
+  own 0.765, written 0.765: dials @172; r3:25 and x r4:33; on @169;v r2:43 on ring 3
+  own 0.765, written 0.765: dials v r3:30 and v r4:1; on v r1:0 on ring 3
+
+ring 4: 6560 parts and dials; the letters with a piece of their own in the best pair of quarters
+  at least 1.00: 0, at least 0.95: 0, at least 0.90: 0, at least 0.80: 0, at least 0.70: 84, at least 0.50: 1924
+  own 0.765, written 0.765: dials x r3:18 and v r4:1; after @170; r2:12 on ring 4, with the sign under it
+  own 0.765, written 0.765: dials x r3:18 and x r4:33; after v r2:38 on ring 4, the sign under it where more of it lies
+  own 0.765, written 0.765: dials v r3:20 (of vo) and v r4:1; after @170; r2:12 on ring 4, with the sign under it
+  own 0.765, written 0.765: dials v r3:20 (of vo) and x r4:33; after v r2:38 on ring 4, the sign under it where more of it lies
+  own 0.765, written 0.765: dials @172; r3:25 and v r4:1; after @170; r2:12 on ring 4, with the sign under it
+  own 0.765, written 0.765: dials @172; r3:25 and x r4:33; after v r2:38 on ring 4, the sign under it where more of it lies
+
+2099200 procedures (pairs of parts, per pair of dials); the lesser share of letters with a piece of their own of the two discs, in the procedure's best pair of quarters
+  at least 1.00: 0, at least 0.95: 0, at least 0.90: 0, at least 0.80: 0, at least 0.70: 84, at least 0.50: 185044
+  the best:
+  0.765  19.*.65.207
+      dials v r3:30 and x r4:33; a word begins with ring 3
+          after a letter of ring 3: on v r1:0 on ring 3
+          after a letter of ring 4: after v r2:38 on ring 4, the sign under it where more of it lies
+  0.765  15.*.65.133
+      dials v r3:30 and v r4:1; a word begins with ring 3
+          after a letter of ring 3: on v r1:0 on ring 3
+          after a letter of ring 4: after @170; r2:12 on ring 4, with the sign under it
+  0.765  14.*.201.207
+      dials @172; r3:25 and x r4:33; a word begins with ring 3
+          after a letter of ring 3: on @169;v r2:43 on ring 3
+          after a letter of ring 4: after v r2:38 on ring 4, the sign under it where more of it lies
+  0.765  10.*.201.133
+      dials @172; r3:25 and v r4:1; a word begins with ring 3
+          after a letter of ring 3: on @169;v r2:43 on ring 3
+          after a letter of ring 4: after @170; r2:12 on ring 4, with the sign under it
+  0.706  9.*.185.207
+      dials v r3:20 (of vo) and x r4:33; a word begins with ring 3
+          after a letter of ring 3: on v r2:38 on ring 3
+          after a letter of ring 4: after v r2:38 on ring 4, the sign under it where more of it lies
+  0.706  9.*.185.205
+      dials v r3:20 (of vo) and x r4:33; a word begins with ring 3
+          after a letter of ring 3: on v r2:38 on ring 3
+          after a letter of ring 4: after v r2:38 on ring 4, with the sign under it
