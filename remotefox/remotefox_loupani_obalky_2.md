@@ -70,9 +70,9 @@ Na 64 dvojicích test sílu nemá a slovník stránky dá totéž. Zajímavá js
 
 Jak to čte agentka kola:
 
-- **`l`↔`r` na konci slova:** oba znaky jsou sousedé na prstenci 4, v řadě stojí na místech 2 a 4.
+- **`l`↔`r`:** třikrát na konci slova, jednou jako celé jednoznakové slovo. Oba znaky jsou sousedé na prstenci 4, v řadě stojí na místech 2 a 4.
 - **`k`↔`t`:** `k` a `t` nesousedí nikde na kole. V řadě stojí na místech 7 a 11, oba jsou znaky z lavic a leží souměrně kolem středu čtvrtiny. Zbytek slova se nemění.
-- **Lavice proti holému znaku:** `qocthedy`→`qokedy`, `sheckhy`→`sheky`, `ckhol`→`shol`.
+- **Lavice proti holému vysokému znaku:** `qocthedy`→`qokedy`, `sheckhy`→`sheky`; mění se i znak (`t`→`k`) nebo jen lavice kolem něj. `ckhol`→`shol` sem nepatří: proti lavici stojí `sh`, vysoký znak zmizel celý.
 - **`q` vpředu:** `q o` je na kole jen uvnitř `qokar`.
 - **Nesedí nikam:** `ch` vpředu přidané nebo ubrané. Na kole `ch` před `a` ani před `d` nestojí.
 
