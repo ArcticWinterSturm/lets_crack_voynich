@@ -11,7 +11,7 @@ kontrola = "tests/analysis/test_dial_quarters.py; zasazený text ne"
 skript = "scripts/analysis/kolo/dial_quarters.py"
 commit = "viz git log"
 verdikt = "slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů"
-vysledek = "Čtvrtina o jednu dál na lavici: medián z −0,38, 47 z 200 losů čtených jako text stejně nebo hůř; z ≥ 2 mají 2 postupy z 1 159 (los 6). Čtvrtiny nastavené znovu na lavici: medián z −1,34, jen 4 z 200 losů stejně nízko; shluknutí lavic vysvětlí asi třetinu, zbytek je otevřená anomálie. Disk přehozený na lavici: medián z +1,41, 20 z 200 losů stejně nebo líp; vysvětlí to rozmístění lavic (ve většinovém stavu 65,6 % slov proti 61,1 % u losů). Žádná změna stavu napíše víc slov než kterákoli vynucená."
+vysledek = "Čtvrtina o jednu dál na lavici: medián z −0,38, 47 z 200 losů čtených jako text stejně nebo hůř; z ≥ 2 mají 2 postupy z 1 159 (los 6). Čtvrtiny nastavené znovu na lavici: medián z −1,34, jen 4 z 200 losů stejně nízko; shluknutí lavic vysvětlí asi třetinu, zbytek je otevřená anomálie. Disk přehozený na lavici: medián z +1,41, 20 z 200 losů stejně nebo líp; vysvětlí to rozmístění lavic (ve většinovém stavu 65,6 % slov proti 61,1 % u losů). Vynucený krok o čtvrtinu (`next`) napíše míň slov než žádná změna, na lavicích i na vylosovaných slovech; při nastavení znovu (`set`) změny volnost přidávají a píšou víc než žádná změna."
 fakta = ["I322"]
 soubory = ["dial_quarters_seeds_run.txt", "dial_quarters_seeds_part0_run.txt", "dial_quarters_seeds_part1_run.txt", "dial_quarters_seeds_part0.json", "dial_quarters_seeds_part1.json", "dial_quarters_seeds_placing_run.txt", "dial_quarters_first_run.txt", "dial_quarters_first.json", "dial_quarters_first_placing_run.txt", "dial_quarters_keys_run.txt"]
 data_v_gitu = true
@@ -51,7 +51,7 @@ Stav disku (`dial_quarters_first_run.txt`): přehození na lavici (`next`) medi�
 | po růstu `1.4.110.35+60` | 722 | 437 | 385 | 391,1 ± 7,2 | 471 | 480,1 ± 4,6 | 546 |
 | po jednom znaku `5.4.9.65` | 951 | 792 | 690 | 701,6 ± 8,8 | 826 | 818,2 ± 3,7 | 864 |
 
-Držet čtvrtinu vůbec stojí většinu slov: program z ř. 5 napíše s volnou čtvrtinou 327 slov z 1 135, s jednou dvojicí čtvrtin na stránku 128. Vynucený krok o čtvrtinu na lavici napíše míň než žádná změna (101 proti 128); totéž dělá krok na vylosovaných místech.
+Držet čtvrtinu vůbec stojí většinu slov: program z ř. 5 napíše s volnou čtvrtinou 327 slov z 1 135, s jednou dvojicí čtvrtin na stránku 128. Vynucený krok o čtvrtinu na lavici (`next`) napíše míň než žádná změna (101 proti 128); totéž dělá krok na vylosovaných místech (110,9). Při nastavení znovu (`set`) je to obráceně, změna volnost přidává: 164 na lavicích a 166,3 na vylosovaných místech proti 128 bez změny.
 
 **Meze.** Zasazený text ne: nevím, jak silný příznak by zkouška viděla. Rodina dvou disků s jedním až dvěma noži na disk; semínka vybraná při volné čtvrtině. Lavice čtená jako příznak s vysokým znakem jako znakem řady je volba agentky kola (`--bench drop`, lavice bez vysokého znaku, nepuštěno). Třetí význam, „nastavení“ na znak, který je v lavici, zkoušený není: podle výpisu lavic (`2026-11-14_paragraph_start`) zbytek slova nezávisí na tom, je-li v lavici `k`, nebo `t`. Stav „čtvrtina i disk naráz“ nezkoušen. Uložené řádky (`*.json`, 4 MB) jsou vstup pro `summary` a `placing`.
 

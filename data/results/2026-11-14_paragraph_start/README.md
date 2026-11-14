@@ -55,8 +55,6 @@ Nové to není, je to totéž na jeho čtyřech stránkách v dnešním čtení 
 - Před lavicí ve slově stojí `ch` 16×, `sh` 7×, `qo` 6×, nic 13×, zbytek jsou `ch`/`sh` s `e` nebo `o`. Za ní skoro vždy konec slova: `y` 18×, `ey` 8×, `dy` 7×, `edy` 6×, `ol` 4×.
 - `k` proti `t` v lavici nemění, co ve slově následuje: po `ckh` je `y` v 7 z 15, po `cth` v 10 z 23; `dy` 2 a 3, `ey` 2 a 3.
 - `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38 (na prvním řádku odstavce stojí 16,5 % slov). Vysoký znak v lavici se řídí stejným zákonem jako holý (`p`/`f` nese celý první řádek odstavce).
-- Dvě lavice v jednom řádku má 11 řádků ze 134 (při rovnoměrném rozhození asi 8), smíšené `k` a `t` 5 ze 7: nic zvláštního.
-
 **Čtení agentky kola (hypotéza, RemoteFox ji nepotvrdil).** Vysoký znak je v lavici tentýž znak jako mimo ni a zbytek slova na něm nezávisí; lavice je příznak navíc na kroku s vysokým znakem, a co říká, může být vidět až na tom, co se píše potom (zkouška: `data/results/2026-11-14_dial_quarters/`). První řádek odstavce je jiný režim: vysoký znak tam bere místo 9 řady (`p`/`f`, osa čtvrtiny) místo 7 a 11 (`k`, `t`) a slova jsou vůči kolu nejdrobnější.
 
 **Meze.** Čtyři stránky, 20 odstavců (z toho dva „odstavce“ f66r jsou předěly sloupce bez `p` na začátku). „Kusy“ jsou přesné kusy výstupních prstenců: slovo kola s vloženým znakem míra počítá jako řezané, proto vedle ní sloupce „položka a znaky navíc“. Kolo se chová jako vzorek slov knihy (I295), takže „míň celých položek“ může říkat jen, že první řádky mají jiný slovník; že ho mají, je známé. Výpis lavic nemá nulu.
