@@ -1,0 +1,38 @@
+the dials are set and read on the sign of a sign
+a text written by 1.4.110.35+60, the copy of a sign: state; draw 0
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+1100 words, 647 different, 2279 letters written (2.07 a word), 806 left out with no piece (0.261); 2.27 signs a letter; 55 flagged words
+  it begins: da asd okeeol daros d kar of o kar okeeo karoos okkeeolshkearos o okaros karod oke o o
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 0 write at least as many; the most 839, median 825
+
+(2) the readings of a word for the reader of the true procedure
+key 1.4.110.35+60; the dials on the sign of a sign; a word begins with ring 4
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 27 (0.025), two to four 28, five to twenty 328, more 717; median 68, mean of log2 6.47 bits
+  the most frequent, with their readings: da ×50: 17, d ×37: 17, o ×34: 17, ok ×20: 17, karo ×11: 395, oke ×10: 17, ot ×10: 17, dar ×10: 102, kar ×9: 35, shke ×9: 1, qoka ×9: 2, sh ×9: 17, of ×8: 51, chet ×8: 17
+    shke = 4:15
+
+  readings a word with the quarters known: one 109 (0.099), two to four 133, five to twenty 487, more 353; median 16
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  1.4.110.35+60      ceiling 1100 of 1100
+      next  still  649 paragraphs  654 lines  671 benches 1089 drawn  685.6 ± 23.2 ( 767) z +17.36 placebo +0.53
+      set   still  649 paragraphs  705 lines 1027 benches 1082 drawn  857.2 ± 17.3 ( 922) z +12.96 placebo +0.16
+  12 other procedures on this text, `next`: z from +5.53 to +18.33, median +15.23; 12 with z at least 3
+  12 other procedures on this text, `set`: z from +5.88 to +12.07, median +9.17; 12 with z at least 3
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 1.4.110.35+60      ring 3  written 53 of 53  most under any reading 53  share 0.0002  dealt 0.0005
+  letters of ring 3, the piece all the rest: 1.4.110.35+60      ring 3  written 25 of 53  most under any reading 25  share 0.0002  dealt 0.0228
+  letters of ring 4, the piece the start of the rest: 1.4.110.35+60      ring 4  written 53 of 53  most under any reading 53  share 0.1176  dealt 0.2348
+  letters of ring 4, the piece all the rest: 1.4.110.35+60      ring 4  written 28 of 53  most under any reading 28  share 0.0074  dealt 0.0426

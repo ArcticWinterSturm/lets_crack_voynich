@@ -1,0 +1,31 @@
+the dials are set and read on the sign of a sign
+a text written by 15.4.183.66, the copy of a sign: free; draw 0
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+1100 words, 940 different, 3063 letters written (2.78 a word), 0 left out with no piece (0.000); 2.14 signs a letter; 0 flagged words
+  it begins: ytin ol qokrsho vaiinsaes okatyoter ddar sod sr sheyo karodar scheyokedar kalvr olpch daiinokeeol oeeol srpchch yesyfchey qokar
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 3 write at least as many; the most 1100, median 1062
+
+(2) the readings of a word for the reader of the true procedure
+key 15.4.183.66; the dials on the sign of a sign; a word begins with ring 4
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 45 (0.041), two to four 148, five to twenty 404, more 503; median 18, mean of log2 4.45 bits
+  the most frequent, with their readings: sr ×8: 25, yfchey ×7: 2, sty ×7: 10, dr ×6: 30, sy ×5: 15, yr ×5: 5, shr ×5: 15, okr ×5: 25, oeeol ×4: 7, pchr ×4: 10, vr ×4: 5, okar ×4: 18, dkeeol ×4: 6, ydar ×4: 7
+
+  the copies are free in this text: there is no state to know
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  no flagged word in this text (the copies are free): nothing to follow
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 15.4.183.66        ring 3  written 53 of 53  most under any reading 53  share 0.0002  dealt 0.0103
+  letters of ring 3, the piece all the rest: 15.4.183.66        ring 3  written 21 of 53  most under any reading 21  share 0.0005  dealt 0.5051
+  letters of ring 4, the piece the start of the rest: 15.4.183.66        ring 4  written 53 of 53  most under any reading 53  share 0.0005  dealt 0.0532
+  letters of ring 4, the piece all the rest: 15.4.183.66        ring 4  written  8 of 53  most under any reading  8  share 0.0015  dealt 0.0588

@@ -1,0 +1,80 @@
+1.4.110.35+60, copies free, dials on the middle: letters left out 0.021
+    writes 1100 of 1100; of the others 0 write as many, the most 713, median 694
+    one reading 0.075 of the words, median 17
+    the letter shown, share: ring 3 start 0.0002, ring 3 whole 0.0002, ring 4 start 0.0404, ring 4 whole 0.0002
+15.4.183.66, copies free, dials on the middle: letters left out 0.000
+    writes 1100 of 1100; of the others 21 write as many, the most 1100, median 1061
+    one reading 0.324 of the words, median 2
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0007, ring 4 start 0.0005, ring 4 whole 0.0007
+5.3.19.86, copies free, dials on the middle: letters left out 0.066
+    writes 1100 of 1100; of the others 0 write as many, the most 996, median 975
+    one reading 0.293 of the words, median 3
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0002, ring 4 start 0.0005, ring 4 whole 0.0005
+5.4.9.65, copies free, dials on the middle: letters left out 0.004
+    writes 1100 of 1100; of the others 0 write as many, the most 446, median 443
+    one reading 0.007 of the words, median 26
+    the letter shown, share: ring 3 start 1.0000, ring 3 whole 1.0000, ring 4 start 0.0002, ring 4 whole 0.0015
+1.4.110.35+60, copies free, dials on the sign: letters left out 0.000
+    writes 1100 of 1100; of the others 0 write as many, the most 734, median 702
+    one reading 0.010 of the words, median 120
+    the letter shown, share: ring 3 start 0.0002, ring 3 whole 0.0002, ring 4 start 0.0404, ring 4 whole 0.0037
+15.4.183.66, copies free, dials on the sign: letters left out 0.000
+    writes 1100 of 1100; of the others 3 write as many, the most 1100, median 1062
+    one reading 0.041 of the words, median 18
+    the letter shown, share: ring 3 start 0.0002, ring 3 whole 0.0005, ring 4 start 0.0005, ring 4 whole 0.0015
+5.3.19.86, copies free, dials on the sign: letters left out 0.059
+    writes 1100 of 1100; of the others 0 write as many, the most 984, median 942
+    one reading 0.168 of the words, median 6
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0002, ring 4 start 0.0005, ring 4 whole 0.0005
+5.4.9.65, copies free, dials on the sign: letters left out 0.000
+    writes 1100 of 1100; of the others 0 write as many, the most 410, median 408
+    one reading 0.000 of the words, median 189
+    the letter shown, share: ring 3 start 1.0000, ring 3 whole 1.0000, ring 4 start 0.0005, ring 4 whole 0.0074
+1.4.110.35+60, copies state, dials on the middle: letters left out 0.398
+    writes 1100 of 1100; of the others 0 write as many, the most 907, median 905
+    one reading 0.111 of the words, median 17; with the quarters known 0.270, median 6
+    quarters, the true procedure: next z +16.97, set z +11.27
+    quarters, other procedures: next from +7.02 to +19.86, median +15.82, 12 with z at least 3; set from +4.09 to +10.31, median +7.96, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0002, ring 3 whole 0.0002, ring 4 start 0.1176, ring 4 whole 0.0037
+15.4.183.66, copies state, dials on the middle: letters left out 0.471
+    writes 1100 of 1100; of the others 43 write as many, the most 1100, median 1094
+    one reading 0.775 of the words, median 1; with the quarters known 0.997, median 1
+    quarters, the true procedure: next z +16.45, set z +12.01
+    quarters, other procedures: next from +9.18 to +16.91, median +15.87, 12 with z at least 3; set from +5.58 to +12.48, median +11.06, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0005, ring 4 start 0.0515, ring 4 whole 0.0074
+5.3.19.86, copies state, dials on the middle: letters left out 0.605
+    writes 1100 of 1100; of the others 0 write as many, the most 943, median 931
+    one reading 0.464 of the words, median 2; with the quarters known 0.825, median 1
+    quarters, the true procedure: next z +17.69, set z +15.56
+    quarters, other procedures: next from +14.45 to +37.76, median +19.76, 12 with z at least 3; set from +5.65 to +14.47, median +6.52, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0002, ring 4 start 0.0074, ring 4 whole 0.0074
+5.4.9.65, copies state, dials on the middle: letters left out 0.525
+    writes 1100 of 1100; of the others 0 write as many, the most 666, median 666
+    one reading 0.046 of the words, median 7; with the quarters known 0.271, median 2
+    quarters, the true procedure: next z +13.38, set z +7.67
+    quarters, other procedures: next from +0.65 to +4.91, median +3.35, 7 with z at least 3; set from +2.04 to +4.02, median +3.33, 6 with z at least 3
+    the letter shown, share: ring 3 start 1.0000, ring 3 whole 1.0000, ring 4 start 0.0846, ring 4 whole 0.0846
+1.4.110.35+60, copies state, dials on the sign: letters left out 0.261
+    writes 1100 of 1100; of the others 0 write as many, the most 839, median 825
+    one reading 0.025 of the words, median 68; with the quarters known 0.099, median 16
+    quarters, the true procedure: next z +17.36, set z +12.96
+    quarters, other procedures: next from +5.53 to +18.33, median +15.23, 12 with z at least 3; set from +5.88 to +12.07, median +9.17, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0002, ring 3 whole 0.0002, ring 4 start 0.1176, ring 4 whole 0.0074
+15.4.183.66, copies state, dials on the sign: letters left out 0.277
+    writes 1100 of 1100; of the others 20 write as many, the most 1100, median 1089
+    one reading 0.077 of the words, median 5; with the quarters known 0.300, median 2
+    quarters, the true procedure: next z +17.90, set z +14.38
+    quarters, other procedures: next from +12.53 to +17.77, median +15.60, 12 with z at least 3; set from +6.71 to +14.98, median +9.77, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0012, ring 4 start 0.0064, ring 4 whole 0.0005
+5.3.19.86, copies state, dials on the sign: letters left out 0.492
+    writes 1100 of 1100; of the others 0 write as many, the most 922, median 897
+    one reading 0.436 of the words, median 2; with the quarters known 0.557, median 1
+    quarters, the true procedure: next z +18.49, set z +15.80
+    quarters, other procedures: next from +8.46 to +18.05, median +10.89, 12 with z at least 3; set from +7.93 to +14.91, median +9.15, 12 with z at least 3
+    the letter shown, share: ring 3 start 0.0005, ring 3 whole 0.0002, ring 4 start 0.0074, ring 4 whole 0.0074
+5.4.9.65, copies state, dials on the sign: letters left out 0.005
+    writes 1100 of 1100; of the others 0 write as many, the most 407, median 405
+    one reading 0.000 of the words, median 119; with the quarters known 0.009, median 13
+    quarters, the true procedure: next z +14.80, set z +10.85
+    quarters, other procedures: next from -0.65 to +3.80, median +1.42, 1 with z at least 3; set from +1.13 to +3.12, median +2.71, 2 with z at least 3
+    the letter shown, share: ring 3 start 1.0000, ring 3 whole 1.0000, ring 4 start 0.0093, ring 4 whole 0.0488

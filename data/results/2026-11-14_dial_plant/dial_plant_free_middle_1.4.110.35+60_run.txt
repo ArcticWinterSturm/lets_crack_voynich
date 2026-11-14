@@ -1,0 +1,35 @@
+the dials are set and read on the middle of a sign
+a text written by 1.4.110.35+60, the copy of a sign: free; draw 0
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+1100 words, 912 different, 3001 letters written (2.73 a word), 64 left out with no piece (0.021); 2.51 signs a letter; 0 flagged words
+  it begins: lkedar oteyddar cheeodals ddar kedakeeodofch okeedaldyd ldardaiin slched vossh chedaiiiinar dararodeety daraesaiidal okey als soeiinot ok okeyofchey lossiin
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 0 write at least as many; the most 713, median 694
+
+(2) the readings of a word for the reader of the true procedure
+key 1.4.110.35+60; the dials on the middle of a sign; a word begins with ring 4
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 83 (0.075), two to four 179, five to twenty 365, more 473; median 17, mean of log2 4.05 bits
+  the most frequent, with their readings: ses ×10: 2, diin ×8: 34, ddar ×7: 18, siin ×7: 4, ddal ×6: 17, okey ×5: 23, sl ×5: 6, shiin ×5: 34, rkeddal ×5: 1, sey ×5: 2, oey ×5: 17, d ×4: 17, rkedty ×4: 1, daiiiin ×4: 34
+    rkeddal = 4:9 3:7
+    rkedty = 4:9 3:11
+
+  the copies are free in this text: there is no state to know
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  no flagged word in this text (the copies are free): nothing to follow
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 1.4.110.35+60      ring 3  written 53 of 53  most under any reading 53  share 0.0002  dealt 0.0066
+  letters of ring 3, the piece all the rest: 1.4.110.35+60      ring 3  written 32 of 53  most under any reading 32  share 0.0002  dealt 0.0007
+  letters of ring 4, the piece the start of the rest: 1.4.110.35+60      ring 4  written 53 of 53  most under any reading 53  share 0.0404  dealt 0.1176
+  letters of ring 4, the piece all the rest: 1.4.110.35+60      ring 4  written 13 of 53  most under any reading 13  share 0.0002  dealt 0.0591

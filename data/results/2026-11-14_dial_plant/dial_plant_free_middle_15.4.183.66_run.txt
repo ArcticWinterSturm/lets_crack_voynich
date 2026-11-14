@@ -1,0 +1,34 @@
+the dials are set and read on the middle of a sign
+a text written by 15.4.183.66, the copy of a sign: free; draw 0
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+1100 words, 810 different, 3061 letters written (2.78 a word), 0 left out with no piece (0.000); 2.17 signs a letter; 0 flagged words
+  it begins: shkin on qetyod ofaiinsalros oetykarodar dedar shndyda shr shteyoke karoedar shcheyoedar kanpchchr oolpchch karoaiinqkeeol okeeol shrpchch shrosshchey shlsh
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 21 write at least as many; the most 1100, median 1061
+
+(2) the readings of a word for the reader of the true procedure
+key 15.4.183.66; the dials on the middle of a sign; a word begins with ring 4
+dials v r3:30 and v r4:1; a word begins with ring 4
+    after a letter of ring 3: after @172; r2:33 on ring 3, the sign under it where more of it lies
+    after a letter of ring 4: before x r4:33 on ring 1, with the sign under it
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 356 (0.324), two to four 450, five to twenty 251, more 43; median 2, mean of log2 1.51 bits
+  the most frequent, with their readings: shr ×30: 2, shety ×19: 1, shkeeol ×13: 1, sheodal ×11: 3, shedar ×11: 4, ol ×9: 8, shrsh ×8: 2, ofr ×7: 6, pchchr ×6: 2, shn ×6: 3, karoedar ×5: 9, okeeol ×5: 5, shaiin ×5: 1, shedarsh ×5: 4
+    shety = 4:14 3:14
+    shkeeol = 4:14 3:14
+    shaiin = 4:14 3:9
+
+  the copies are free in this text: there is no state to know
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  no flagged word in this text (the copies are free): nothing to follow
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 15.4.183.66        ring 3  written 53 of 53  most under any reading 53  share 0.0005  dealt 0.0132
+  letters of ring 3, the piece all the rest: 15.4.183.66        ring 3  written 17 of 53  most under any reading 17  share 0.0007  dealt 0.0162
+  letters of ring 4, the piece the start of the rest: 15.4.183.66        ring 4  written 53 of 53  most under any reading 53  share 0.0005  dealt 0.1230
+  letters of ring 4, the piece all the rest: 15.4.183.66        ring 4  written 14 of 53  most under any reading 14  share 0.0007  dealt 0.0755

@@ -1,0 +1,31 @@
+the dials are set and read on the middle of a sign
+a text written by 5.4.9.65, the copy of a sign: free; draw 0
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+    after a letter of ring 3: on x r3:18 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+1100 words, 763 different, 3071 letters written (2.79 a word), 13 left out with no piece (0.004); 1.00 signs a letter; 0 flagged words
+  it begins: ot qea pash qfy ad pal nr ams ee shda ydy kl kr fai oaa dey ooel yo
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 0 write at least as many; the most 446, median 443
+
+(2) the readings of a word for the reader of the true procedure
+key 5.4.9.65; the dials on the middle of a sign; a word begins with ring 4
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+    after a letter of ring 3: on x r3:18 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 8 (0.007), two to four 66, five to twenty 424, more 602; median 26, mean of log2 4.72 bits
+  the most frequent, with their readings: ad ×13: 32, as ×12: 26, sd ×11: 17, al ×11: 31, fe ×11: 11, sa ×10: 11, ps ×9: 7, ao ×8: 29, od ×8: 32, ky ×8: 8, ar ×7: 25, pd ×7: 10, yo ×6: 9, yd ×6: 8
+
+  the copies are free in this text: there is no state to know
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  no flagged word in this text (the copies are free): nothing to follow
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 5.4.9.65           ring 3  written 53 of 53  most under any reading 53  share 1.0000  dealt 1.0000
+  letters of ring 3, the piece all the rest: 5.4.9.65           ring 3  written 26 of 53  most under any reading 26  share 1.0000  dealt 1.0000
+  letters of ring 4, the piece the start of the rest: 5.4.9.65           ring 4  written 53 of 53  most under any reading 53  share 0.0002  dealt 0.0132
+  letters of ring 4, the piece all the rest: 5.4.9.65           ring 4  written 15 of 53  most under any reading 15  share 0.0015  dealt 0.9605

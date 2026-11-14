@@ -1,0 +1,35 @@
+the dials are set and read on the middle of a sign
+a text written by 5.3.19.86, the copy of a sign: free; draw 0
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+1100 words, 641 different, 2857 letters written (2.60 a word), 202 left out with no piece (0.066); 2.24 signs a letter; 0 flagged words
+  it begins: shey okena dnd okeenop ondar okeeodar okeeeky shkeanqokn ayd karor karon ddankaro qokan karoeeodydn ddayopodar oykaro okenokeey qokand
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 0 write at least as many; the most 996, median 975
+
+(2) the readings of a word for the reader of the true procedure
+key 5.3.19.86; the dials on the middle of a sign; a word begins with ring 3
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 3
+    after a letter of ring 3: before v r3:20 (of vo) on ring 1, without the sign under it
+    after a letter of ring 4: after v r1:0 on ring 4, without the sign under it
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 322 (0.293), two to four 387, five to twenty 316, more 75; median 3, mean of log2 1.83 bits
+  the most frequent, with their readings: dn ×28: 3, karon ×27: 9, on ×19: 4, dy ×16: 6, d ×14: 3, karoy ×13: 18, o ×12: 4, opn ×11: 1, darn ×11: 1, okeen ×11: 1, ddan ×10: 1, karoodar ×9: 9, okeeodar ×8: 2, vn ×8: 1
+    opn = 3:7 4:11
+    darn = 3:16 4:11
+    okeen = 3:8 4:11
+    ddan = 3:8 4:11
+
+  the copies are free in this text: there is no state to know
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  no flagged word in this text (the copies are free): nothing to follow
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 5.3.19.86          ring 3  written 53 of 53  most under any reading 53  share 0.0005  dealt 0.0875
+  letters of ring 3, the piece all the rest: 5.3.19.86          ring 3  written 14 of 53  most under any reading 14  share 0.0002  dealt 0.0037
+  letters of ring 4, the piece the start of the rest: 5.3.19.86          ring 4  written 53 of 53  most under any reading 53  share 0.0005  dealt 0.0083
+  letters of ring 4, the piece all the rest: 5.3.19.86          ring 4  written 24 of 53  most under any reading 24  share 0.0005  dealt 0.0147

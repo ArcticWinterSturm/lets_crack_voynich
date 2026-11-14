@@ -1,0 +1,35 @@
+the dials are set and read on the sign of a sign
+a text written by 5.4.9.65, the copy of a sign: state; draw 0
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+    after a letter of ring 3: on x r3:18 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+1100 words, 612 different, 3016 letters written (2.74 a word), 14 left out with no piece (0.005); 1.00 signs a letter; 55 flagged words
+  it begins: ord rr dyro odd ylo arn od as atar oo aydl ot aydr atk dt odyy o@1171; rr
+
+(1) the sieve of dial_sweep
+  the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  100 other procedures of the seeds: 0 write at least as many; the most 407, median 405
+
+(2) the readings of a word for the reader of the true procedure
+key 5.4.9.65; the dials on the sign of a sign; a word begins with ring 4
+dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
+    after a letter of ring 3: on x r3:18 on ring 4
+    after a letter of ring 4: on x r4:33 on ring 1
+  words written: 1100 of 1100 without a bench (1.000)
+  readings a word: one 0 (0.000), two to four 21, five to twenty 135, more 944; median 119, mean of log2 7.20 bits
+  the most frequent, with their readings: ns ×28: 16, ao ×20: 137, at ×15: 102, dr ×14: 71, nr ×13: 14, dd ×13: 92, nd ×12: 17, as ×11: 126, ny ×11: 15, dl ×10: 74, n@170; ×10: 4, no ×10: 18, da ×8: 71, al ×8: 113
+
+  readings a word with the quarters known: one 10 (0.009), two to four 216, five to twenty 456, more 418; median 13
+
+(3) the quarters as a state that changes at the flagged words (dial_quarters)
+  5.4.9.65           ceiling 1100 of 1100
+      next  still  952 paragraphs  914 lines  922 benches 1100 drawn  928.2 ± 11.6 ( 972) z +14.80 placebo -0.28
+      set   still  952 paragraphs  966 lines 1088 benches 1100 drawn 1016.1 ±  7.7 (1039) z +10.85 placebo -0.02
+  12 other procedures on this text, `next`: z from -0.65 to +3.80, median +1.42; 1 with z at least 3
+  12 other procedures on this text, `set`: z from +1.13 to +3.12, median +2.71; 2 with z at least 3
+
+(4) a letter shown as a bench shows its gallows (bench_letter)
+  letters of ring 3, the piece the start of the rest: 5.4.9.65           ring 3  written 53 of 53  most under any reading 53  share 1.0000  dealt 1.0000
+  letters of ring 3, the piece all the rest: 5.4.9.65           ring 3  written 34 of 53  most under any reading 34  share 1.0000  dealt 1.0000
+  letters of ring 4, the piece the start of the rest: 5.4.9.65           ring 4  written 53 of 53  most under any reading 53  share 0.0093  dealt 0.3613
+  letters of ring 4, the piece all the rest: 5.4.9.65           ring 4  written 16 of 53  most under any reading 16  share 0.0488  dealt 0.4706
