@@ -55,6 +55,8 @@ OTHERS = 100
 DRAWS = 200
 SHOWN = 53
 WRONG = 12
+SIEVE_WORDS = 0.7
+SIEVE_APART = 0.5
 SEEDS = "../scripts/dial_sweep_seeds.json"
 
 
@@ -121,6 +123,12 @@ def describe_table(files: list[Path]) -> str:
         lines.append(
             f"    writes {own.group(1)} of {own.group(2)}; of the others {others.group(1)} write as many, the most {others.group(2)}, median {others.group(3)}"
         )
+        apart = re.search(r"([\d.]+) copy a piece, ([\d.]+) are told apart", text)
+        sieve = re.search(r"the true procedure (passes|does not pass); of the (\d+) others (\d+) pass", text)
+        if apart and sieve:
+            lines.append(
+                f"    letters told apart {apart.group(2)}; the sieve of 13 Nov: the true procedure {sieve.group(1)}, of the {sieve.group(2)} others {sieve.group(3)} pass"
+            )
         lines.append(
             f"    one reading {free.group(1)} of the words, median {free.group(2)}"
             + (f"; with the quarters known {known.group(1)}, median {known.group(2)}" if known else "")
@@ -199,15 +207,26 @@ def set_and_copy(
 def describe_sieve(plant: Plant, key: str, procedure: sweep.Grown, others: list[str]) -> str:
     """The words the true procedure writes in rows on its own text, and where that puts it among other procedures."""
     own = sweep.scored(procedure, plant.text)
-    counts = [sweep.scored(sweep.grown_of(other), plant.text).in_rows for other in others]
+    rest = [sweep.scored(sweep.grown_of(other), plant.text) for other in others]
+    counts = [score.in_rows for score in rest]
     lines = [
-        f"  the true procedure writes {own.in_rows} of {own.open} words in rows ({own.in_rows / own.open:.3f}), {own.alone} more only from a new standing; longest row {own.longest}"
+        f"  the true procedure writes {own.in_rows} of {own.open} words in rows ({own.in_rows / own.open:.3f}), {own.alone} more only from a new standing; longest row {own.longest}",
+        f"  its letters, the dials on the middles and a letter on any copy of its sign: {own.written:.2f} copy a piece, {own.apart:.2f} are told apart",
+        (
+            f"  the sieve of 13 Nov (words in rows at least {SIEVE_WORDS}, letters told apart at least {SIEVE_APART}): the true procedure {'passes' if passes(own) else 'does not pass'}; "
+            f"of the {len(rest)} others {sum(passes(score) for score in rest)} pass"
+        ),
     ]
     if counts:
         lines.append(
             f"  {len(counts)} other procedures of the seeds: {sum(count >= own.in_rows for count in counts)} write at least as many; the most {max(counts)}, median {int(np.median(counts))}"
         )
     return "\n".join(lines)
+
+
+def passes(score: ds.Score) -> bool:
+    """The condition no procedure met on the manuscript on 13 Nov: enough words in rows and enough letters told apart."""
+    return score.in_rows / score.open >= SIEVE_WORDS and score.apart >= SIEVE_APART
 
 
 def describe_quarters(plant: Plant, key: str, procedure: sweep.Grown, args: argparse.Namespace) -> str:

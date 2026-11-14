@@ -8,6 +8,8 @@ dials v r3:20 (of vo) and v r4:1; a word begins with ring 4
 
 (1) the sieve of dial_sweep
   the true procedure writes 1100 of 1100 words in rows (1.000), 0 more only from a new standing; longest row 9
+  its letters, the dials on the middles and a letter on any copy of its sign: 0.99 copy a piece, 0.32 are told apart
+  the sieve of 13 Nov (words in rows at least 0.7, letters told apart at least 0.5): the true procedure does not pass; of the 100 others 0 pass
   100 other procedures of the seeds: 0 write at least as many; the most 407, median 405
 
 (2) the readings of a word for the reader of the true procedure
