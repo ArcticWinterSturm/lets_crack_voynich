@@ -283,3 +283,12 @@ def test_the_smallest_turn_between_the_babbling_words_of_line_5_is_under_one_sig
     assert abs(turn) < line_ways.ROW_SIGN and turner in TURNING
     assert line_ways.smallest_turn(wired, first, first, 3, TURNING)[0] == 0
     assert line_ways.smallest_turn(wired, first, (("x", "x", "x", "x", "x"),), 3, TURNING) is None, "a word no way writes"
+
+
+def test_the_setting_read_back_from_a_babbling_word_of_line_5_by_itself(wired):
+    found = {one.word: one for one in line_ways.settings_of(wired, line_ways.read_through(Text.of(["f66r"], benches=True), "bare"), ["f66r.54"], 3, 3)}
+
+    assert found["qokeeody"].times == 2 and len(found["qokeeody"].ways) == 1
+    assert found["qokeeody"].marks[(1, 1)] == "a" and found["qokeeody"].marks[(1, 2)] == "d", "qok is cut out of qokar, the mark over d of the row"
+    assert found["qokeeody"].marks[(0, 4)] == "t" and found["qokeody"].marks[(0, 4)] == "e", "the two differ by one sign of oteeody"
+    assert "qokeody" in line_ways.describe_settings(wired, Text.of(["f66r"], benches=True), ["f66r.54"], "bare", 3, 3)

@@ -139,6 +139,11 @@ Steps     steps --bench-as bare --pinned 3: how far the wheel turns between two 
           where the standing is known and not chosen, and those pairs of the text one by one with the disc
           and the turn. A word of many ways is written at most standings, so over all pairs the measure is
           full; what can tell is the pinned pairs, and they are few.
+Settings  settings --bench-as bare --pinned 3: the setting of the wheel read back from a word by itself. RemoteFox
+          14 Nov 2026: "doslova z toho muzes zpetne precist natoceni prstencu". Every word of at most --pinned
+          ways, no neighbour binding it: the signs the marks lie on where all its ways agree, and every way
+          with the item each piece is cut from. Sorted by the ends of the words, so words that end alike and
+          begin otherwise stand together: is the shared end cut from one item at one setting? A listing.
 Limits    the fewest pieces are not preferred: a word of two pieces is also tried as three. A word the wheel does not
           write breaks the row and unbinds its neighbours. The ways are by ring and kind of piece; a piece that
           stands at several places of a ring is one way with several standings.
@@ -285,6 +290,11 @@ def main() -> None:
             rngs = [streams.rng(SEED, "line_ways", "steps", args.pages, how, draw) for draw in range(args.draws)]
             print()
             print(describe_steps(wired, Text.of(pages, benches=True), names, how, args.most, turning, args.pinned, rngs), flush=True)
+    if args.command == "settings":
+        wired = ways.Wired(args.layout, tuple(int(one) for one in args.wiring.split(",")), rule, args.min_piece, args.between, args.on, on_signs)
+        for how in (one.strip() for one in args.bench_as.split(",")):
+            print()
+            print(describe_settings(wired, Text.of(pages, benches=True), names, how, args.most, args.pinned), flush=True)
     if args.command in ("read", "benches", "heads"):
         wiring = tuple(int(one) for one in args.wiring.split(","))
         wired = ways.Wired(args.layout, wiring, rule, args.min_piece, args.between, args.on, on_signs)
@@ -300,7 +310,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks", "through", "steps"))
+    parser.add_argument("command", choices=("wirings", "read", "benches", "misses", "heads", "dealt", "moved", "orders", "autokey", "layouts", "never", "stepped", "left_out", "taken", "chain", "turns", "marks", "gain", "beaks", "through", "steps", "settings"))
     parser.add_argument("--pages", default="f66r", help="pages in his reading (box.sources), comma-separated")
     parser.add_argument("--lines", default="", help="lines to read (f66r.54,f66r.55); all of the pages when empty")
     parser.add_argument("--layout", default=LAYOUT, help="a wheel of three discs")
@@ -873,6 +883,37 @@ def smallest_turn(wired: ways.Wired, first: tuple[knife.Letters, ...], second: t
             if abs(near) < abs(best[0]):
                 best = (near, turner)
     return best
+
+
+def describe_settings(wired: ways.Wired, text: Text, names: list[str], how: str, most: int, pinned: int) -> str:
+    """
+    Every word of the lines with one to `pinned` ways, by itself (no neighbour binds it), the benches read through
+    as `how`: the signs the marks lie on where all its ways agree, and every way with what lies under its cuts.
+    Words that end alike stand together.
+    """
+    found = settings_of(wired, read_through(text, how), names, most, pinned)
+    out = [f"bench read as {how}; the words of at most {pinned} ways, each by itself, sorted by their ends: word, times in the lines, ways | the marks all its ways agree on (d1>r2:d is the mark of disc 1 on d of ring 2)"]
+    for one in sorted(found, key=lambda one: one.word[::-1]):
+        marks = " ".join(f"d{marked}>r{ring}:{sign}" for (marked, ring), sign in sorted(one.marks.items())) or "?"
+        out.append(f"   {one.word:14s} x{one.times} ({len(one.ways)})  | {marks}")
+        out += [f"         {wired.describe(way)}" for way in one.ways]
+    return "\n".join(out)
+
+
+def settings_of(wired: ways.Wired, text: Text, names: list[str], most: int, pinned: int) -> list[Setting]:
+    """Per word type of the lines with one to `pinned` ways: the word, how often it stands there, its ways, the marks they agree on."""
+    tokens = [token for name in names for token in text.lines[text.names.index(name)]]
+    times = collections.Counter(text.type_of[token] for token in tokens)
+    written = {text.type_of[token]: text.words[token] for token in reversed(tokens)}
+    out = []
+    for index, count in times.items():
+        found = [way for letters in text.types[index] for way in wired.ways(letters, most)]
+        if not 1 <= len(found) <= pinned:
+            continue
+
+        agreed = {aimed: next(iter(signs)) for aimed, signs in wired.pointing([way.stand for way in found]).items() if len(signs) == 1}
+        out.append(Setting(written[index], count, tuple(found), agreed))
+    return out
 
 
 def through_line(wired: ways.Wired, line: Line, kinds: list[str], show: int) -> list[str]:
@@ -1515,6 +1556,16 @@ class Step:
     turn: float
     turner: int
     ways: tuple[int, int]
+
+
+@dataclass(frozen=True)
+class Setting:
+    """A word with few ways, by itself: as written, how often it stands in the lines, its ways, and per mark of a disc on a ring of another disc the sign all the ways put it on."""
+
+    word: str
+    times: int
+    ways: tuple[ways.Way, ...]
+    marks: dict[tuple[int, int], str]
 
 
 @dataclass(frozen=True)

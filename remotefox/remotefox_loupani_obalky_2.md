@@ -111,10 +111,11 @@ Slabé ne, ne vyloučení: solver smí mezi slovy otočit jeden disk o cokoli, t
 Totéž s velikostí kroku: nejmenší otočení jednoho disku, kterým kolo přejde od psaní jednoho slova k psaní souseda (jednotka je znak řady).
 
 - **Přes všechny dvojice to nic nerozliší.** Slovo s mnoha způsoby jde napsat skoro při každé poloze: do jednoho znaku řady vyjde 0,39 až 0,45 dvojic se slovem s vysokým znakem v textu a 0,45 po rozdání slov. Lavice se od holého znaku neliší.
-- **Kde polohu známe, jeden disk skoro nikdy nestačí.** Dvojic, kde obě slova mají nejvýš tři způsoby, je 31. U 23 se z jedné polohy do druhé otočením jednoho disku dojít nedá (po rozdání slov 0,89). Skoro bez otočení jsou tři: `qokeeody qokeody` a `qokeody qokeody` na f66r ř. 5 a `chokeey chekey` na f66r.72.
-- Záměna `k`↔`t` (`tchedy kchedy`, f85r1.5) jedním diskem nejde.
+- **U slov s málo způsoby jeden disk většinou nestačí, ale o kole to neříká nic.** Dvojic, kde obě slova mají nejvýš tři způsoby, je 31. U 23 se z jedné polohy do druhé otočením jednoho disku dojít nedá (po rozdání slov 0,89). Skoro bez otočení jsou tři a všechny jsou totéž slovo dvakrát: `qokeeody qokeody` a `qokeody qokeody` na f66r ř. 5 a `chokeey chekey` na f66r.72.
+- **Slovo s málo způsoby není slovo se známou polohou** ([výpis z 15. 11.](../data/results/2026-11-15_settings/README.md)). Ze 126 takových slov má 94 v každém způsobu kus o jediném znaku (`y`, `d`, `o`, `p`, `t`), který leží na kole na mnoha místech. `tchedy` a `kchedy` (f85r1.5, záměna `k`↔`t`) skládá solver z úplně jiných položek: `t` + `che` z `chety` + `dy` z `dydas` proti `k` + `ched` z `chedaiin` + `y`. Kolo položku s koncem `-edy` nemá.
+- **Poloha se čte jen ze slov ze dvou dlouhých kusů:** levá část jedné položky po značku a pravá část druhé od značky, jako na ř. 5. `qokeeody` = `qok` z `qokar` + `eeody` z `oteeody`, `qokeody` = `qok` + `eody`, `qokeol` = `qok` + `eol` z `lkeeol`, `qotcho` = `qo` + `tcho` z `tchor`, `chokeey` = `ch` + `okeey`. Slovo s lavicí `shckheody` se s lavicí čtenou jako `k` píše stejně jako `qokeody`: `shk` z `shkeal` + `eody` z `oteeody` při téže značce.
 
-> ?? Čtení agentky kola: „mezi sousedy se pohne jeden disk o málo“ drží na ř. 5 a jedné další dvojici, jinde ne. Buď si každé slovo nastavuje víc disků znovu (pak je ř. 5 opakované písmeno a návaznost mezi slovy není čím měřit), nebo solver bere slovo z kola špatně. Tenhle výpis mezi tím nerozhodne.
+> ?? Čtení agentky kola (15. 11.): ř. 5 není výjimka mechanismu, je to místo, kde se opakuje totéž slovo. „Mezi sousedy se otočí nejvýš jeden disk“ je předpoklad solveru, ne RemoteFoxovo slovo, a výpis ho nepodpírá ani nevyvrací, protože solver lepí konce slov z volných krátkých kusů.
 
 ## Znaky v lavici a jejich místa na kole
 

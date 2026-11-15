@@ -1,0 +1,353 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 3 pieces of at least 1 sign(s); discs that turn: 1, 2; heads: none; pieces between two marks: no; the sign under the mark as a piece: no; 134 lines
+
+bench read as bare; the words of at most 3 ways, each by itself, sorted by their ends: word, times in the lines, ways | the marks all its ways agree on (d1>r2:d is the mark of disc 1 on d of ring 2)
+   okshd          x1 (3)  | ?
+         ok = before r1 okeey[e]  +  sh = whole r3 sh[sh]  +  d = whole r4 d[d]
+         ok = before r1 okey[e]  +  sh = before r3 shes[e]  +  d = whole r2 d[d]
+         ok = before r1 okal[a]  +  sh = before r4 sheky[e]  +  d = before r3 daro[a]
+   ysheeod        x1 (3)  | d1>r4:@1171; d2>r2:@170;
+         y = after r1 pchchy[ch]  +  sh = before r4 sheky[e]  +  eeod = after r3 okeeod[k]
+         y = after r1 pchchy[ch]  +  she = before r4 sheky[k]  +  eod = after r3 okeeod[e]
+         y = after r4 sheky[k]  +  she = before r4 sheky[k]  +  eod = after r3 okeeod[e]
+   qoteeod        x1 (1)  | d0>r3:@172; d0>r4:y d1>r1:o d2>r2:f
+         q = before r1 qokar[o]  +  oteeod = before r4 oteeody[y]
+   chod           x1 (2)  | d0>r3:a d0>r4:t d1>r4:r d2>r3:e
+         ch = before r3 chety[e]  +  o = before r1 okal[k]  +  d = whole r2 d[d]
+         ch = before r3 chedaiin[e]  +  o = whole r2 o[o]  +  d = before r1 dal[a]
+   e              x1 (2)  | ?
+         e = whole r2 e[e]
+         e = whole r4 e[e]
+   pchof          x1 (1)  | d0>r4:x d1>r1:ch d1>r2:v d1>r4:t d2>r3:ch
+         pch = before r1 pchchy[ch]  +  of = before r3 ofchey[ch]
+   dchdal         x1 (1)  | d1>r1:a d1>r2:@169;v d1>r4:r d2>r3:e
+         d = before r1 dal[a]  +  ch = before r3 chedaiin[e]  +  dal = whole r1 dal[a]
+   dshodal        x1 (3)  | d0>r4:t d1>r1:d
+         dsh = before r1 dshdy[d]  +  odal = after r3 deeodal[e]
+         dsh = before r1 dshdy[d]  +  odal = after r4 otodal[t]
+         d = whole r1 d[d]  +  sh = whole r3 sh[sh]  +  odal = after r4 otodal[t]
+   dalchal        x1 (1)  | d0>r3:d d1>r1:d d1>r2:p d1>r4:r d2>r3:e
+         dal = whole r1 dal[d]  +  ch = before r3 chedaiin[e]  +  al = after r1 dal[d]
+   sharal         x1 (1)  | d0>r3:o d0>r4:d d1>r1:sh d1>r2:d d2>r1:s d2>r2:x d2>r3:d
+         sh = whole r1 sh[sh]  +  ar = after r4 teodar[d]  +  al = after r3 deeodal[d]
+   qotal          x2 (3)  | d0>r3:@172; d1>r2:d
+         q = before r1 qokar[o]  +  otal = whole r3 otal[a]
+         qo = before r1 qokar[k]  +  tal = after r3 otal[o]
+         q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  al = after r4 otodal[d]
+   shdol          x1 (2)  | d1>r2:e d2>r2:@169;v d2>r3:e
+         sh = before r3 shes[e]  +  d = whole r4 d[d]  +  ol = after r1 ofol[f]
+         sh = before r4 sheky[e]  +  d = before r1 dshdy[sh]  +  ol = after r3 lkeeol[e]
+   dsheol         x1 (2)  | d0>r4:k d1>r2:e d1>r4:x d2>r2:@170; d2>r3:e
+         dsh = before r1 dshdy[d]  +  eol = after r3 lkeeol[e]
+         d = before r1 dshdy[sh]  +  she = before r4 sheky[k]  +  ol = after r3 lkeeol[e]
+   qokeol         x1 (1)  | d0>r3:l d0>r4:s d1>r1:a d1>r2:d d1>r4:x d2>r2:@171; d2>r3:e
+         qok = before r1 qokar[a]  +  eol = after r3 lkeeol[e]
+   shofol         x1 (3)  | ?
+         sh = whole r3 sh[sh]  +  ofol = whole r1 ofol[o]
+         sh = before r3 shes[e]  +  ofol = whole r1 ofol[o]
+         sh = before r4 sheky[e]  +  ofol = whole r1 ofol[o]
+   dalaldam       x1 (1)  | d0>r3:d d1>r1:e d1>r2:o d1>r4:sh d2>r2:e d2>r3:d
+         dal = whole r3 dal[d]  +  al = after r3 dal[d]  +  dam = after r1 rkedam[e]
+   cham           x1 (1)  | d0>r3:d d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  am = after r1 daram[r]
+   aiinsham       x1 (1)  | d0>r3:d d0>r4:n d1>r1:r d1>r2:@172; d1>r4:t d2>r2:t d2>r3:sh
+         aiin = whole r4 aiin[n]  +  sh = whole r3 sh[sh]  +  am = after r1 daram[r]
+   olkam          x1 (1)  | d0>r3:t d0>r4:t d1>r1:r d1>r2:t d1>r4:x d2>r1:d d2>r2:m d2>r3:e
+         ol = after r3 lkeeol[e]  +  ka = before r1 karody[r]  +  m = whole r2 m[m]
+   ofaram         x1 (3)  | d1>r1:d d1>r2:e
+         of = before r3 ofchey[ch]  +  aram = after r1 daram[d]
+         o = after r3 daro[r]  +  f = whole r2 f[f]  +  aram = after r1 daram[d]
+         o = after r3 vo[v]  +  f = whole r4 f[f]  +  aram = after r1 daram[d]
+   sharam         x1 (3)  | d1>r1:d d1>r2:e
+         sh = whole r3 sh[sh]  +  aram = after r1 daram[d]
+         sh = before r3 shes[e]  +  aram = after r1 daram[d]
+         sh = before r4 sheky[e]  +  aram = after r1 daram[d]
+   ytam           x1 (1)  | d0>r3:d d0>r4:t d1>r1:r d1>r2:@172; d1>r4:s d2>r2:o d2>r3:f
+         y = before r3 yf[f]  +  t = whole r4 t[t]  +  am = after r1 daram[r]
+   cheom          x1 (3)  | ?
+         che = before r3 chety[t]  +  o = whole r1 o[o]  +  m = whole r2 m[m]
+         che = before r3 chedaiin[d]  +  o = before r1 okey[k]  +  m = whole r2 m[m]
+         che = before r3 chety[t]  +  o = before r4 oteeody[t]  +  m = whole r1 m[m]
+   chain          x1 (2)  | d0>r4:i d1>r4:r d2>r2:s d2>r3:e
+         ch = before r3 chety[e]  +  a = before r4 aiin[i]  +  in = after r4 aiin[i]
+         ch = before r3 chety[e]  +  ai = before r4 aiin[i]  +  n = after r4 aiin[i]
+   odeedaiin      x1 (1)  | d0>r3:r d1>r1:f d1>r2:e d1>r4:d d2>r3:ch
+         o = after r1 defo[f]  +  de = before r1 defo[f]  +  edaiin = after r3 chedaiin[ch]
+   sheodaiin      x1 (1)  | d0>r3:v d0>r4:k d1>r1:o d1>r2:@171; d2>r2:@170;
+         she = before r4 sheky[k]  +  o = whole r1 o[o]  +  daiin = whole r3 daiin[d]
+   yteodaiin      x1 (3)  | d2>r3:a
+         y = after r1 saly[l]  +  teod = before r4 teodar[a]  +  aiin = whole r3 aiin[a]
+         y = whole r1 y[y]  +  teoda = before r4 teodar[r]  +  iin = after r3 chedaiin[a]
+         y = after r1 saly[l]  +  teoda = before r4 teodar[r]  +  iin = after r3 aiin[a]
+   podaiin        x1 (2)  | d1>r1:ch d1>r2:r d1>r4:d
+         p = before r1 pchchy[ch]  +  o = whole r2 o[o]  +  daiin = whole r3 daiin[d]
+         p = before r1 pchchy[ch]  +  o = whole r4 o[o]  +  daiin = whole r3 daiin[n]
+   qodaiin        x2 (3)  | d1>r1:k d1>r2:d
+         qo = before r1 qokar[k]  +  daiin = whole r3 daiin[i]
+         qo = before r1 qokar[k]  +  daiin = after r3 chedaiin[e]
+         qo = before r1 qokar[k]  +  d = whole r2 d[d]  +  aiin = after r3 daiin[d]
+   chaiin         x2 (2)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  aiin = after r1 opaiin[p]
+         ch = before r3 chety[e]  +  aiin = whole r4 aiin[i]
+   chkaiin        x1 (1)  | d1>r1:k d1>r2:@171; d1>r4:r d2>r2:s d2>r3:e
+         ch = before r3 chety[e]  +  k = whole r1 k[k]  +  aiin = whole r4 aiin[n]
+   cheokaiin      x1 (1)  | d1>r4:n d2>r3:d
+         che = before r3 chedaiin[d]  +  ok = before r1 okeey[e]  +  aiin = after r3 chedaiin[d]
+   sholaiin       x1 (1)  | d0>r3:l d0>r4:e d1>r1:f d2>r2:@171; d2>r3:d
+         sh = before r4 sheky[e]  +  ol = after r1 ofol[f]  +  aiin = after r3 chedaiin[d]
+   roraiin        x1 (1)  | d0>r3:l d0>r4:n d1>r1:a d1>r2:d d2>r2:t d2>r3:ch
+         r = after r1 qokar[a]  +  or = after r3 tchor[ch]  +  aiin = whole r4 aiin[n]
+   qotaiin        x1 (3)  | d1>r1:k d1>r2:d d2>r2:t
+         qo = before r1 qokar[k]  +  t = whole r2 t[t]  +  aiin = after r3 chedaiin[d]
+         qo = before r1 qokar[k]  +  t = whole r2 t[t]  +  aiin = whole r4 aiin[n]
+         qo = before r1 qokar[k]  +  t = before r3 tchor[ch]  +  aiin = whole r4 aiin[n]
+   cheeo          x1 (3)  | d0>r3:o
+         che = before r3 chedaiin[d]  +  e = whole r2 e[e]  +  o = whole r1 o[o]
+         che = before r3 chedaiin[d]  +  e = whole r2 e[e]  +  o = before r1 opaiin[p]
+         che = before r3 chety[t]  +  e = whole r4 e[e]  +  o = whole r1 o[o]
+   keeo           x1 (1)  | d1>r4:y d2>r2:e d2>r3:d
+         ke = before r3 kedar[d]  +  e = whole r2 e[e]  +  o = before r1 ofol[f]
+   pcheo          x1 (2)  | d1>r1:ch d1>r2:v d2>r2:e
+         pch = before r1 pchchy[ch]  +  e = whole r2 e[e]  +  o = whole r3 o[o]
+         pch = before r1 pchchy[ch]  +  e = whole r2 e[e]  +  o = after r3 daro[r]
+   qotcho         x1 (1)  | d1>r1:k d1>r2:d d2>r3:r
+         qo = before r1 qokar[k]  +  tcho = before r3 tchor[r]
+   rsheodar       x1 (1)  | d0>r3:a d0>r4:t d1>r1:e d1>r2:e d1>r4:d d2>r1:d d2>r3:v
+         r = after r1 sher[e]  +  sh = before r1 sher[e]  +  eodar = after r4 teodar[t]
+   otchodar       x1 (3)  | ?
+         o = after r1 defo[f]  +  tch = before r3 tchor[o]  +  odar = after r4 teodar[e]
+         o = before r1 okey[k]  +  tcho = before r3 tchor[r]  +  dar = after r4 teodar[o]
+         ot = before r1 otey[e]  +  ch = before r3 chedaiin[e]  +  odar = after r4 teodar[e]
+   qotchar        x1 (1)  | d0>r4:n d1>r1:k d1>r2:d d1>r4:d d2>r1:l d2>r2:t d2>r3:o
+         qo = before r1 qokar[k]  +  tch = before r3 tchor[o]  +  ar = after r1 qokar[k]
+   keshar         x1 (3)  | d1>r4:y d2>r3:d
+         ke = before r3 kedar[d]  +  sh = whole r1 sh[sh]  +  ar = after r3 kedar[d]
+         ke = before r3 kedar[d]  +  sh = before r1 shkeal[k]  +  ar = after r3 kedar[d]
+         ke = before r3 kedar[d]  +  sh = before r4 sheky[e]  +  ar = after r3 kedar[d]
+   otakar         x1 (3)  | d2>r3:l
+         ota = before r3 otal[l]  +  kar = before r1 karody[o]
+         ota = before r3 otal[l]  +  kar = after r1 qokar[o]
+         ota = before r3 otal[l]  +  k = whole r2 k[k]  +  ar = whole r4 ar[r]
+   ytalar         x1 (2)  | d2>r2:m
+         y = whole r4 y[y]  +  tal = after r3 otal[o]  +  ar = whole r1 ar[r]
+         yt = before r1 yty[y]  +  al = after r3 dal[d]  +  ar = whole r4 ar[a]
+   shoar          x1 (3)  | ?
+         sh = before r1 sher[e]  +  o = whole r3 o[o]  +  ar = whole r4 ar[a]
+         sh = before r1 sher[e]  +  o = after r3 daro[r]  +  ar = after r4 teodar[d]
+         sh = whole r3 sh[sh]  +  o = before r1 otey[t]  +  ar = whole r4 ar[a]
+   qopar          x2 (1)  | d1>r1:k d1>r2:d d2>r2:p
+         qo = before r1 qokar[k]  +  p = whole r2 p[p]  +  ar = after r1 qokar[k]
+   ypar           x1 (3)  | d2>r2:p
+         y = after r1 saly[l]  +  p = whole r2 p[p]  +  ar = before r3 aros[o]
+         y = after r1 karody[d]  +  p = whole r2 p[p]  +  ar = after r3 kedar[d]
+         y = whole r3 y[y]  +  p = whole r2 p[p]  +  ar = after r1 qokar[k]
+   chxar          x1 (1)  | d0>r4:d d1>r4:r d2>r1:s d2>r2:x d2>r3:e
+         ch = before r3 chety[e]  +  x = whole r2 x[x]  +  ar = after r4 teodar[d]
+   okeder         x1 (1)  | d0>r4:t d1>r1:sh d1>r2:y d1>r4:k d2>r3:a
+         o = before r4 oteeody[t]  +  ked = before r3 kedar[a]  +  er = after r1 sher[sh]
+   tedair         x1 (3)  | d0>r4:o d2>r2:x
+         te = before r4 teodar[o]  +  da = before r1 daiir[i]  +  ir = after r1 daiir[i]
+         te = before r4 teodar[o]  +  dai = before r1 daiir[i]  +  r = after r1 daiir[i]
+         te = before r4 teodar[o]  +  dai = before r3 daiin[i]  +  s = after r1 vs[v]
+   okair          x1 (2)  | d0>r4:i d2>r2:s
+         ok = before r1 okeey[e]  +  ai = before r4 aiin[i]  +  r = after r3 kedar[a]
+         ok = before r3 okeeod[e]  +  ai = before r4 aiin[i]  +  r = before r1 rkedam[k]
+   qokaiir        x1 (3)  | d0>r3:l d1>r1:a d1>r2:d
+         qok = before r1 qokar[a]  +  aii = before r3 aiin[n]  +  r = after r1 qokar[a]
+         qok = before r1 qokar[a]  +  aii = before r4 aiin[n]  +  r = after r1 qokar[a]
+         qok = before r1 qokar[a]  +  aii = before r4 aiin[n]  +  r = after r3 tchor[o]
+   qoaiir         x1 (1)  | d0>r4:n d1>r1:k d1>r2:d d1>r4:d d2>r1:l d2>r2:t d2>r3:o
+         qo = before r1 qokar[k]  +  aii = before r4 aiin[n]  +  r = after r3 tchor[o]
+   yteor          x1 (1)  | d0>r3:f d0>r4:d d2>r1:l d2>r2:v
+         y = after r1 pchchy[ch]  +  teo = before r4 teodar[d]  +  r = after r3 dkedar[a]
+   dshor          x1 (2)  | d2>r3:ch
+         dsh = before r1 dshdy[d]  +  or = after r3 tchor[ch]
+         d = whole r4 d[d]  +  sh = whole r1 sh[sh]  +  or = after r3 tchor[ch]
+   axor           x1 (1)  | d0>r4:x d1>r1:a d1>r2:x d2>r1:r d2>r2:@171; d2>r3:ch
+         a = whole r1 a[a]  +  x = whole r4 x[x]  +  or = after r3 tchor[ch]
+   lpchees        x1 (2)  | d0>r4:@170; d1>r1:f d1>r2:t d1>r4:x d2>r2:p
+         l = before r3 lkeeol[k]  +  p = whole r2 p[p]  +  chees = after r1 soefchees[f]
+         l = after r3 lkeeol[o]  +  p = whole r2 p[p]  +  chees = after r1 soefchees[f]
+   qokees         x1 (1)  | d0>r3:@172; d0>r4:a d1>r1:o d1>r4:@1171; d2>r1:t d2>r2:@169;v d2>r3:o
+         q = before r1 qokar[o]  +  okee = before r3 okeeod[o]  +  s = after r4 as[a]
+   ypches         x1 (2)  | d1>r1:ch d1>r2:v d2>r3:sh
+         y = after r1 pchchy[ch]  +  pch = before r1 pchchy[ch]  +  es = after r3 shes[sh]
+         y = after r4 oteeody[d]  +  pch = before r1 pchchy[ch]  +  es = after r3 shes[sh]
+   alols          x1 (2)  | d2>r2:@169;v
+         al = after r3 otal[t]  +  o = before r3 otal[t]  +  ls = after r1 dkals[a]
+         al = after r1 ddal[d]  +  ol = after r3 lkeeol[e]  +  s = whole r4 s[s]
+   dalols         x1 (1)  | d0>r3:t d0>r4:l d1>r1:a d2>r1:m d2>r2:o d2>r3:l
+         dal = whole r3 dal[l]  +  o = whole r2 o[o]  +  ls = after r1 dkals[a]
+   tcheos         x1 (2)  | d1>r2:@170; d1>r4:d d2>r2:t
+         tch = before r3 tchor[o]  +  eos = after r1 soeos[o]
+         t = whole r2 t[t]  +  che = before r3 chety[t]  +  os = after r1 sos[s]
+   okalys         x1 (3)  | d0>r4:s
+         okal = whole r1 okal[a]  +  y = whole r2 y[y]  +  s = whole r4 s[s]
+         okal = whole r1 okal[k]  +  y = whole r3 y[y]  +  s = whole r2 s[s]
+         okal = whole r1 okal[a]  +  y = after r3 chety[t]  +  s = whole r4 s[s]
+   chady          x1 (1)  | d0>r4:s d1>r1:sh d1>r2:e d2>r1:l d2>r2:f d2>r3:e
+         ch = before r3 chedaiin[e]  +  a = before r4 as[s]  +  dy = after r1 dshdy[sh]
+   shddy          x1 (3)  | d1>r1:sh d1>r2:e
+         sh = whole r3 sh[sh]  +  d = before r1 dshdy[sh]  +  dy = after r1 dshdy[sh]
+         sh = before r3 shes[e]  +  d = before r1 dshdy[sh]  +  dy = after r1 dshdy[sh]
+         sh = before r4 sheky[e]  +  d = before r1 dshdy[sh]  +  dy = after r1 dshdy[sh]
+   kchedy         x1 (3)  | d2>r3:a
+         k = before r1 karody[a]  +  ched = before r3 chedaiin[a]  +  y = whole r4 y[y]
+         k = whole r2 k[k]  +  ched = before r3 chedaiin[a]  +  y = after r1 okeey[e]
+         k = whole r4 k[k]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+   okchedy        x1 (3)  | d2>r3:a
+         ok = before r1 okey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 okey[e]
+         ok = before r1 okal[a]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+         ok = before r1 okey[e]  +  ched = before r3 chedaiin[a]  +  y = after r4 oteeody[d]
+   okalchedy      x1 (1)  | d0>r4:k d1>r2:k d2>r2:y d2>r3:a
+         okal = whole r1 okal[a]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+   olchedy        x1 (1)  | d0>r3:l d1>r1:f d1>r2:v d1>r4:i d2>r2:y d2>r3:a
+         ol = after r1 ofol[f]  +  ched = before r3 chedaiin[a]  +  y = whole r2 y[y]
+   pchedy         x2 (1)  | d0>r4:@1171; d1>r1:o d1>r2:t d1>r4:l d2>r2:p d2>r3:t
+         p = whole r2 p[p]  +  che = before r3 chety[t]  +  dy = after r1 karody[o]
+   tchedy         x1 (1)  | d0>r3:t d1>r1:d d1>r2:s d1>r4:l d2>r2:t d2>r3:t
+         t = whole r2 t[t]  +  che = before r3 chety[t]  +  dy = before r1 dydas[d]
+   otchedy        x4 (1)  | d0>r4:t d1>r1:e d1>r2:@171; d2>r3:a
+         ot = before r1 otey[e]  +  ched = before r3 chedaiin[a]  +  y = after r1 otey[e]
+   dshedy         x1 (2)  | d1>r1:sh d1>r2:e
+         d = before r1 dshdy[sh]  +  she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+         d = before r1 dshdy[sh]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+   kshedy         x1 (1)  | d0>r4:o d1>r1:r d1>r2:e d2>r1:d d2>r2:@169;v d2>r3:e
+         k = before r3 kedar[e]  +  she = before r1 sher[r]  +  dy = after r4 oteeody[o]
+   lshedy         x2 (3)  | d1>r1:sh d1>r2:e
+         l = before r3 lkeeol[k]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+         l = after r3 lkeeol[o]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+         l = whole r4 l[l]  +  she = before r3 shes[s]  +  dy = after r1 dshdy[sh]
+   olshedy        x2 (1)  | d0>r4:k d1>r1:sh d1>r2:e d1>r4:x d2>r2:@170; d2>r3:e
+         ol = after r3 lkeeol[e]  +  she = before r4 sheky[k]  +  dy = after r1 dshdy[sh]
+   sshedy         x1 (1)  | d0>r3:t d0>r4:s d1>r1:d d1>r2:s d1>r4:s d2>r2:@171; d2>r3:s
+         s = whole r4 s[s]  +  she = before r3 shes[s]  +  dy = before r1 dydas[d]
+   qokedy         x4 (1)  | d1>r1:k d1>r2:d d2>r1:sh d2>r2:y d2>r3:a
+         qo = before r1 qokar[k]  +  ked = before r3 kedar[a]  +  y = whole r2 y[y]
+   lchdy          x1 (1)  | d0>r3:s d0>r4:o d1>r1:l d1>r2:s d1>r4:r d2>r1:d d2>r2:@169;v d2>r3:e
+         l = whole r1 l[l]  +  ch = before r3 chety[e]  +  dy = after r4 oteeody[o]
+   ypchdy         x1 (1)  | d0>r4:o d1>r1:ch d1>r2:v d1>r4:s d2>r1:d d2>r2:@169;v
+         y = after r1 pchchy[ch]  +  pch = before r1 pchchy[ch]  +  dy = after r4 oteeody[o]
+   schdy          x1 (2)  | d1>r2:s d2>r1:o d2>r2:r d2>r3:e
+         s = after r1 soefchees[e]  +  ch = before r3 chety[e]  +  dy = after r4 oteeody[o]
+         s = whole r4 s[s]  +  ch = before r3 chedaiin[e]  +  dy = before r1 dydas[d]
+   otchdy         x4 (1)  | d0>r3:t d0>r4:o d1>r1:d d1>r2:s d1>r4:d d2>r3:o
+         o = whole r4 o[o]  +  tch = before r3 tchor[o]  +  dy = before r1 dydas[d]
+   chcphdy        x1 (1)  | d0>r4:@1171; d1>r1:o d1>r2:t d1>r4:r d2>r1:n d2>r2:p d2>r3:e
+         ch = before r3 chety[e]  +  p = whole r2 p[p]  +  dy = after r1 karody[o]
+   qokaldy        x4 (2)  | d0>r4:o d1>r2:r d2>r1:d d2>r2:@169;v
+         qok = before r1 qokar[a]  +  al = after r3 otal[t]  +  dy = after r4 oteeody[o]
+         qoka = before r1 qokar[r]  +  l = after r3 otal[a]  +  dy = after r4 oteeody[o]
+   sholdy         x1 (1)  | d0>r3:o d0>r4:e d1>r1:sh d1>r2:e d1>r4:x d2>r1:s d2>r3:e
+         sh = before r4 sheky[e]  +  ol = after r3 lkeeol[e]  +  dy = after r1 dshdy[sh]
+   qokeeody       x2 (1)  | d0>r3:l d0>r4:t d1>r1:a d1>r2:d d2>r2:t
+         qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]
+   shckheody      x1 (3)  | d0>r4:e d2>r2:@169;v
+         shk = before r1 shkeal[e]  +  eody = after r4 oteeody[e]
+         shke = before r1 shkeal[a]  +  ody = after r4 oteeody[e]
+         sh = before r1 sher[e]  +  ke = before r3 kedar[d]  +  ody = after r4 oteeody[e]
+   psheody        x1 (1)  | d0>r3:d d0>r4:e d1>r1:ch d2>r2:@169;v d2>r3:s
+         p = before r1 pchchy[ch]  +  she = before r3 shes[s]  +  ody = after r4 oteeody[e]
+   qokeody        x4 (1)  | d0>r3:l d0>r4:e d1>r1:a d1>r2:d d1>r4:t d2>r2:@169;v
+         qok = before r1 qokar[a]  +  eody = after r4 oteeody[e]
+   chody          x3 (3)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  ody = after r1 karody[r]
+         ch = before r3 chety[e]  +  ody = after r4 oteeody[e]
+         ch = before r3 chedaiin[e]  +  o = after r1 defo[f]  +  dy = after r4 oteeody[o]
+   ytchody        x1 (1)  | d0>r3:y d0>r4:e d1>r1:l d1>r4:d d2>r1:s d2>r2:@169;v d2>r3:o
+         y = after r1 saly[l]  +  tch = before r3 tchor[o]  +  ody = after r4 oteeody[e]
+   ytarody        x1 (2)  | d0>r3:a d1>r1:k d1>r2:@169;v
+         y = whole r3 y[y]  +  t = whole r4 t[t]  +  arody = after r1 karody[k]
+         y = whole r4 y[y]  +  t = before r3 tchor[ch]  +  arody = after r1 karody[k]
+   dairody        x1 (3)  | ?
+         dai = before r3 daiin[i]  +  rody = after r1 karody[a]
+         da = before r1 daiir[i]  +  ir = after r1 daiir[i]  +  ody = after r4 oteeody[e]
+         dai = before r1 daiir[i]  +  r = after r1 daiir[i]  +  ody = after r4 oteeody[e]
+   qotody         x1 (1)  | d0>r3:@172; d0>r4:a d1>r1:o d2>r1:f d2>r3:e
+         q = before r1 qokar[o]  +  otod = before r4 otodal[a]  +  y = after r3 otey[e]
+   rcheey         x1 (2)  | d0>r3:n d2>r1:o d2>r2:k
+         r = whole r4 r[r]  +  ch = before r3 chety[e]  +  eey = after r1 okeey[k]
+         r = after r4 ar[a]  +  che = before r3 chedaiin[d]  +  ey = after r1 okeey[e]
+   chekeey        x1 (2)  | d0>r3:n d1>r2:@171;
+         che = before r3 chedaiin[d]  +  keey = after r1 okeey[o]
+         che = before r3 chedaiin[d]  +  k = whole r2 k[k]  +  eey = after r1 okeey[k]
+   chokeey        x1 (1)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  okeey = whole r1 okeey[e]
+   ochokeey       x1 (1)  | d0>r3:n d0>r4:r d1>r1:k d1>r2:@171; d1>r4:r d2>r3:e
+         o = before r1 okeey[k]  +  ch = before r3 chedaiin[e]  +  okeey = whole r1 okeey[k]
+   qokeey         x2 (1)  | d0>r4:l d1>r1:a d1>r2:d d1>r4:s d2>r1:f d2>r2:e d2>r3:t
+         qok = before r1 qokar[a]  +  e = whole r2 e[e]  +  ey = after r3 otey[t]
+   qokchey        x1 (2)  | d0>r3:l d1>r1:a d1>r2:d
+         qok = before r1 qokar[a]  +  chey = after r3 ofchey[f]
+         qok = before r1 qokar[a]  +  che = before r3 chety[t]  +  y = after r3 chety[t]
+   chckhey        x1 (2)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  key = after r1 okey[o]
+         ch = before r3 chedaiin[e]  +  k = whole r2 k[k]  +  ey = after r1 okeey[e]
+   shcphey        x1 (1)  | d0>r3:n d0>r4:@170; d1>r1:e d1>r2:y d2>r1:l d2>r2:p d2>r3:sh
+         sh = whole r3 sh[sh]  +  p = whole r2 p[p]  +  ey = after r1 okeey[e]
+   qokshey        x1 (1)  | d0>r3:l d0>r4:k d1>r1:a d1>r2:d d1>r4:d d2>r2:@170; d2>r3:v
+         qok = before r1 qokar[a]  +  she = before r4 sheky[k]  +  y = after r4 sheky[k]
+   cheocthey      x1 (3)  | ?
+         che = before r3 chedaiin[d]  +  otey = whole r1 otey[t]
+         che = before r3 chety[t]  +  ote = before r1 otey[y]  +  y = after r3 chety[t]
+         che = before r3 chety[t]  +  ote = before r4 oteeody[e]  +  y = after r3 chety[t]
+   schocthey      x1 (1)  | d0>r3:y d1>r2:@171; d1>r4:r d2>r1:y d2>r2:s d2>r3:e
+         s = whole r2 s[s]  +  ch = before r3 chety[e]  +  otey = whole r1 otey[o]
+   chekey         x1 (2)  | ?
+         che = before r3 chedaiin[d]  +  key = after r1 okey[o]
+         che = before r3 chedaiin[d]  +  k = whole r2 k[k]  +  ey = after r1 okeey[e]
+   chokey         x1 (3)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  okey = whole r1 okey[e]
+         ch = before r3 chedaiin[e]  +  ok = before r1 okeey[e]  +  ey = after r1 okeey[e]
+         ch = before r3 chedaiin[e]  +  oke = before r1 okeey[e]  +  y = after r1 okeey[e]
+   qokey          x1 (1)  | d0>r3:l d1>r1:a d1>r2:d
+         qok = before r1 qokar[a]  +  ey = after r3 otey[t]
+   qotey          x2 (2)  | d0>r3:@172; d1>r2:d
+         q = before r1 qokar[o]  +  otey = whole r3 otey[t]
+         qo = before r1 qokar[k]  +  tey = after r3 otey[o]
+   chcthchy       x1 (1)  | d0>r4:t d1>r1:ch d1>r2:r d1>r4:r d2>r2:o d2>r3:e
+         ch = before r3 chety[e]  +  t = whole r4 t[t]  +  chy = after r1 pchchy[ch]
+   okchy          x2 (3)  | d2>r3:e
+         ok = before r3 okeeod[e]  +  chy = after r1 pchchy[ch]
+         ok = before r1 okey[e]  +  ch = before r3 chedaiin[e]  +  y = after r1 okey[e]
+         ok = before r1 okal[a]  +  ch = before r3 chety[e]  +  y = whole r4 y[y]
+   qopchy         x1 (1)  | d0>r3:@172; d0>r4:o d1>r1:o d1>r4:t d2>r1:sh d2>r3:e
+         q = before r1 qokar[o]  +  ofch = before r3 ofchey[e]  +  y = after r3 ofchey[e]
+   cheeky         x1 (1)  | d0>r4:sh d2>r2:@171;
+         che = before r3 chety[t]  +  eky = after r4 sheky[sh]
+   chaly          x2 (3)  | d1>r4:r d2>r3:e
+         ch = before r3 chedaiin[e]  +  aly = after r1 saly[s]
+         ch = before r3 chedaiin[e]  +  a = before r4 aiin[i]  +  ly = after r1 saly[a]
+         ch = before r3 chety[e]  +  al = after r1 okal[k]  +  y = whole r4 y[y]
+   dshaly         x1 (3)  | d0>r3:o d1>r1:d d1>r2:e
+         dsh = before r1 dshdy[d]  +  al = after r3 deeodal[d]  +  y = after r1 dshdy[d]
+         dsh = before r1 dshdy[d]  +  al = after r3 deeodal[d]  +  y = whole r4 y[y]
+         dsh = before r1 dshdy[d]  +  al = after r4 otodal[d]  +  y = after r1 dshdy[d]
+   tshaly         x1 (1)  | d1>r1:s d1>r2:l d2>r2:t d2>r3:sh
+         t = whole r2 t[t]  +  sh = whole r3 sh[sh]  +  aly = after r1 saly[s]
+   shekaly        x1 (2)  | d2>r2:@170;
+         shek = before r4 sheky[y]  +  aly = after r1 saly[s]
+         she = before r4 sheky[k]  +  kal = after r1 okal[o]  +  y = after r4 sheky[k]
+   chokaly        x1 (1)  | d0>r4:y d1>r4:r d2>r3:e
+         ch = before r3 chety[e]  +  okal = whole r1 okal[a]  +  y = whole r4 y[y]
+   odalaly        x1 (3)  | d0>r4:t
+         odal = after r3 deeodal[e]  +  aly = after r1 saly[s]
+         odal = after r4 otodal[t]  +  aly = after r1 saly[s]
+         odal = after r4 otodal[t]  +  al = after r1 okal[k]  +  y = after r3 otey[e]
+   airaly         x1 (1)  | d0>r4:a d1>r1:s d1>r2:l d1>r4:r d2>r1:o d2>r2:v d2>r3:i
+         ai = before r3 aiin[i]  +  r = after r4 teodar[a]  +  aly = after r1 saly[s]
+   cheoly         x1 (1)  | d0>r3:l d1>r1:f d1>r2:v d1>r4:l d2>r2:l d2>r3:t
+         che = before r3 chety[t]  +  ol = after r1 ofol[f]  +  y = after r3 chety[t]
+   sholy          x1 (3)  | ?
+         sh = whole r3 sh[sh]  +  o = before r4 oteeody[t]  +  ly = after r1 saly[a]
+         sh = before r3 shes[e]  +  o = whole r4 o[o]  +  ly = after r1 saly[a]
+         sh = before r4 sheky[e]  +  ol = after r3 lkeeol[e]  +  y = after r1 dshdy[d]
+   chary          x1 (2)  | d0>r4:r d2>r1:o d2>r3:e
+         ch = before r3 chedaiin[e]  +  ar = after r1 sar[s]  +  y = whole r2 y[y]
+         ch = before r3 chedaiin[e]  +  ar = whole r4 ar[r]  +  y = after r1 okeey[e]
+   oteory         x1 (1)  | d0>r4:e d1>r1:l d1>r2:d d2>r1:s d2>r2:@169;v d2>r3:ch
+         ote = before r4 oteeody[e]  +  or = after r3 tchor[ch]  +  y = after r1 saly[l]
+   qoty           x1 (3)  | d0>r3:@172; d1>r2:d
+         qo = before r1 qokar[k]  +  ty = after r3 chety[e]
+         q = before r1 qokar[o]  +  ot = before r3 otey[e]  +  y = after r3 otey[e]
+         q = before r1 qokar[o]  +  ot = before r3 otal[a]  +  y = after r4 oteeody[d]
