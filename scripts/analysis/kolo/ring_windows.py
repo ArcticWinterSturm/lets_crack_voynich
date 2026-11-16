@@ -34,7 +34,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py text --words all --stretches 40 --orders 40
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py plant --words all --ring 1 --orders 100
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py spaces --words all --rings 1,3,4 --orders 200
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py seams --words all --rings 1,3,4 --orders 1000
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py seams --words all,pages,A,B --rings 1,3,4 --orders 1000
 """
 
 from __future__ import annotations
@@ -195,20 +195,33 @@ def spaces(args: argparse.Namespace) -> None:
 
 def seams(args: argparse.Namespace) -> None:
     """The borders of the items as pairs of signs: written by the text as seams of two words, or inside a word?"""
-    words = [one.spellings[0] for one in running(args.words)]
+    for which in args.words.split(","):
+        seams_of(which, args)
+
+
+def seams_of(which: str, args: argparse.Namespace) -> None:
+    words = [one.spellings[0] for one in running(which)]
     kinds = {
         "seam of two words": collections.Counter((first[-1], second[0]) for first, second in zip(words, words[1:])),
         "inside a word": collections.Counter(pair for word in words for pair in zip(word, word[1:])),
     }
-    print("ring | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many")
+    print(f"{which}: {len(words)} words")
+    print("ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many")
     for ring in [int(ring) for ring in args.rings.split(",")]:
         items = windows.ring_items(ring)
-        rng = random.Random(SEED)
-        orders = [rng.sample(items, len(items)) for _ in range(args.orders)]
-        for step in STEPS:
-            for name, pairs in kinds.items():
-                own = border_pairs(pairs, items, step)
-                print(f"ring {ring} | {step:2d} | {name:17s} | {own:6d} | {describe(own, [border_pairs(pairs, order, step) for order in orders], args.orders)}")
+        kept = {
+            "all": items,
+            "without items of one sign": [item for item in items if len(item) > 1],
+            "items of one sign alone": [item for item in items if len(item) == 1],
+            "items under four signs": [item for item in items if len(item) < 4],
+        }
+        for look, some in kept.items():
+            rng = random.Random(SEED)
+            orders = [rng.sample(some, len(some)) for _ in range(args.orders)]
+            for step in STEPS if look == "all" else STEPS[:1]:
+                for name, pairs in kinds.items():
+                    own = border_pairs(pairs, some, step)
+                    print(f"ring {ring} | {look:25s} | {step:2d} | {name:17s} | {own:6d} | {describe(own, [border_pairs(pairs, order, step) for order in orders], args.orders)}", flush=True)
         written = sorted(((kinds["seam of two words"][pair], kinds["inside a word"][pair], pair) for pair in border_set(items, 1)), reverse=True)
         print(f"   ring {ring}, the borders as pairs, seam:inside | {' '.join(f'{first}|{second} {seam}:{inside}' for seam, inside, (first, second) in written)}")
 

@@ -1,22 +1,164 @@
-ring | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many
-ring 1 |  1 | seam of two words |   9129 | 12588.1 (7354-18662) | z -1.91 | 988/1000
-ring 1 |  1 | inside a word     |  23975 | 9643.0 (3208-25420) | z  3.70 | 2/1000
-ring 1 |  2 | seam of two words |  13536 | 12618.5 (7221-18156) | z  0.52 | 275/1000
-ring 1 |  2 | inside a word     |   3269 | 9829.9 (2780-30106) | z -1.70 | 997/1000
-ring 1 | -1 | seam of two words |  11739 | 12579.8 (7947-18576) | z -0.46 | 637/1000
-ring 1 | -1 | inside a word     |   6273 | 9689.5 (2952-23947) | z -0.95 | 822/1000
+all: 34214 words
+ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many
+ring 1 | all                       |  1 | seam of two words |   9129 | 12588.1 (7354-18662) | z -1.91 | 988/1000
+ring 1 | all                       |  1 | inside a word     |  23975 | 9643.0 (3208-25420) | z  3.70 | 2/1000
+ring 1 | all                       |  2 | seam of two words |  13536 | 12618.5 (7221-18156) | z  0.52 | 275/1000
+ring 1 | all                       |  2 | inside a word     |   3269 | 9829.9 (2780-30106) | z -1.70 | 997/1000
+ring 1 | all                       | -1 | seam of two words |  11739 | 12579.8 (7947-18576) | z -0.46 | 637/1000
+ring 1 | all                       | -1 | inside a word     |   6273 | 9689.5 (2952-23947) | z -0.95 | 822/1000
+ring 1 | without items of one sign |  1 | seam of two words |  11072 | 11932.8 (7063-17540) | z -0.45 | 626/1000
+ring 1 | without items of one sign |  1 | inside a word     |   6661 | 3469.2 (1294-8723) | z  2.44 | 36/1000
+ring 1 | items of one sign alone   |  1 | seam of two words |   2111 | 3003.7 (513-6201) | z -0.81 | 767/1000
+ring 1 | items of one sign alone   |  1 | inside a word     |  16782 | 8843.8 (750-23720) | z  1.96 | 31/1000
+ring 1 | items under four signs    |  1 | seam of two words |   7085 | 5754.8 (2131-9623) | z  1.00 | 176/1000
+ring 1 | items under four signs    |  1 | inside a word     |  18066 | 8793.0 (1556-24766) | z  2.28 | 20/1000
    ring 1, the borders as pairs, seam:inside | y|d 1445:147 r|o 1299:321 l|o 996:494 l|d 676:408 l|sh 618:290 y|s 510:26 n|d 445:7 l|k 363:1019 y|p 316:77 s|a 274:495 r|d 259:35 s|o 252:321 o|l 198:5067 l|s 196:127 l|y 189:372 o|k 134:5671 o|d 124:1946 y|a 116:16 d|o 109:437 o|r 105:2440 m|s 105:0 m|q 93:0 r|s 88:3 s|y 75:93 m|sh 67:1 d|s 20:17 s|l 17:4 k|sh 12:201 a|r 8:2809 sh|o 8:918 o|f 8:134 l|m 4:14 f|o 0:65 y|v 0:0 v|s 0:0 v|r 0:0 s|v 0:0 n|v 0:0
-ring 3 |  1 | seam of two words |  10548 | 9646.1 (4716-14057) | z  0.59 | 274/1000
-ring 3 |  1 | inside a word     |  13969 | 9541.7 (2359-23722) | z  1.12 | 134/1000
-ring 3 |  2 | seam of two words |  11540 | 9583.1 (4590-14461) | z  1.27 | 98/1000
-ring 3 |  2 | inside a word     |   5309 | 9521.8 (2262-26263) | z -1.01 | 840/1000
-ring 3 | -1 | seam of two words |   9255 | 9612.7 (5173-13982) | z -0.23 | 592/1000
-ring 3 | -1 | inside a word     |  12260 | 9805.7 (2018-23054) | z  0.59 | 262/1000
+ring 3 | all                       |  1 | seam of two words |  10548 | 9646.1 (4716-14057) | z  0.59 | 274/1000
+ring 3 | all                       |  1 | inside a word     |  13969 | 9541.7 (2359-23722) | z  1.12 | 134/1000
+ring 3 | all                       |  2 | seam of two words |  11540 | 9583.1 (4590-14461) | z  1.27 | 98/1000
+ring 3 | all                       |  2 | inside a word     |   5309 | 9521.8 (2262-26263) | z -1.01 | 840/1000
+ring 3 | all                       | -1 | seam of two words |   9255 | 9612.7 (5173-13982) | z -0.23 | 592/1000
+ring 3 | all                       | -1 | inside a word     |  12260 | 9805.7 (2018-23054) | z  0.59 | 262/1000
+ring 3 | without items of one sign |  1 | seam of two words |   9755 | 9264.2 (5220-13742) | z  0.34 | 361/1000
+ring 3 | without items of one sign |  1 | inside a word     |   6735 | 6007.6 (1354-17390) | z  0.24 | 350/1000
+ring 3 | items of one sign alone   |  1 | seam of two words |   1885 | 1595.5 (140-3854) | z  0.32 | 322/1000
+ring 3 | items of one sign alone   |  1 | inside a word     |   3573 | 4374.5 (170-18122) | z -0.24 | 471/1000
+ring 3 | items under four signs    |  1 | seam of two words |   2172 | 1956.9 (247-4540) | z  0.25 | 330/1000
+ring 3 | items under four signs    |  1 | inside a word     |   3874 | 5691.9 (215-20106) | z -0.46 | 556/1000
    ring 3, the borders as pairs, seam:inside | y|o 2503:37 y|ch 1630:224 n|o 1557:23 l|o 996:494 y|sh 775:88 l|d 676:408 r|sh 624:46 r|y 273:204 r|d 259:35 s|o 252:321 n|a 232:12 o|l 198:5067 o|d 124:1946 d|o 109:437 n|k 96:1 s|y 75:93 o|t 71:3311 d|l 34:67 s|s 29:1 k|ch 26:957 sh|k 5:135 f|a 2:62 y|x 1:0 o|v 1:0 x|d 0:0 v|d 0:0 l|v 0:0 l|@172; 0:0 @172;|d 0:0
-ring 4 |  1 | seam of two words |   9762 | 6601.4 (3001-11553) | z  2.20 | 13/1000
-ring 4 |  1 | inside a word     |  13518 | 10127.9 (1772-24610) | z  0.75 | 232/1000
-ring 4 |  2 | seam of two words |   6105 | 6671.3 (2717-10718) | z -0.39 | 644/1000
-ring 4 |  2 | inside a word     |   8341 | 10002.9 (1418-25632) | z -0.37 | 618/1000
-ring 4 | -1 | seam of two words |   7452 | 6549.6 (2632-10781) | z  0.64 | 270/1000
-ring 4 | -1 | inside a word     |  17938 | 9879.3 (2008-26526) | z  1.84 | 46/1000
+ring 4 | all                       |  1 | seam of two words |   9762 | 6601.4 (3001-11553) | z  2.20 | 13/1000
+ring 4 | all                       |  1 | inside a word     |  13518 | 10127.9 (1772-24610) | z  0.75 | 232/1000
+ring 4 | all                       |  2 | seam of two words |   6105 | 6671.3 (2717-10718) | z -0.39 | 644/1000
+ring 4 | all                       |  2 | inside a word     |   8341 | 10002.9 (1418-25632) | z -0.37 | 618/1000
+ring 4 | all                       | -1 | seam of two words |   7452 | 6549.6 (2632-10781) | z  0.64 | 270/1000
+ring 4 | all                       | -1 | inside a word     |  17938 | 9879.3 (2008-26526) | z  1.84 | 46/1000
+ring 4 | without items of one sign |  1 | seam of two words |   5648 | 4546.6 (1867-6618) | z  1.02 | 183/1000
+ring 4 | without items of one sign |  1 | inside a word     |   1242 | 1419.5 (475-2487) | z -0.40 | 613/1000
+ring 4 | items of one sign alone   |  1 | seam of two words |   4949 | 3707.4 (1178-7209) | z  1.11 | 146/1000
+ring 4 | items of one sign alone   |  1 | inside a word     |   9235 | 8384.3 (691-22152) | z  0.20 | 390/1000
+ring 4 | items under four signs    |  1 | seam of two words |   6296 | 4013.8 (1162-7611) | z  1.94 | 41/1000
+ring 4 | items under four signs    |  1 | inside a word     |  13181 | 9248.2 (1090-23646) | z  0.91 | 195/1000
    ring 4, the borders as pairs, seam:inside | y|o 2503:37 y|d 1445:147 r|o 1299:321 l|o 996:494 y|l 821:27 y|t 668:513 l|sh 618:290 n|d 445:7 l|k 363:1019 l|s 196:127 s|y 75:93 l|r 68:26 d|y 62:6350 d|a 47:3625 o|s 47:349 s|d 46:17 s|t 25:2 s|l 17:4 m|a 15:7 e|f 1:43 r|m 1:6 f|s 1:2 y|x 1:0 o|v 1:0 k|x 1:0 t|l 0:12 x|s 0:0 x|l 0:0 v|l 0:0 r|@1171; 0:0 d|@170; 0:0 @170;|e 0:0 @1171;|a 0:0
+pages: 1135 words
+ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many
+ring 1 | all                       |  1 | seam of two words |    344 |  453.3 (281-619) | z -2.06 | 983/1000
+ring 1 | all                       |  1 | inside a word     |    944 |  400.7 (117-970) | z  3.81 | 1/1000
+ring 1 | all                       |  2 | seam of two words |    467 |  454.6 (286-624) | z  0.24 | 400/1000
+ring 1 | all                       |  2 | inside a word     |    128 |  407.8 (130-1174) | z -2.00 | 1000/1000
+ring 1 | all                       | -1 | seam of two words |    438 |  454.0 (291-652) | z -0.31 | 599/1000
+ring 1 | all                       | -1 | inside a word     |    280 |  404.5 (122-918) | z -0.93 | 838/1000
+ring 1 | without items of one sign |  1 | seam of two words |    414 |  430.4 (264-603) | z -0.31 | 593/1000
+ring 1 | without items of one sign |  1 | inside a word     |    262 |  154.1 (57-338) | z  2.03 | 42/1000
+ring 1 | items of one sign alone   |  1 | seam of two words |     75 |  109.6 (19-235) | z -0.79 | 749/1000
+ring 1 | items of one sign alone   |  1 | inside a word     |    646 |  350.2 (38-901) | z  1.93 | 37/1000
+ring 1 | items under four signs    |  1 | seam of two words |    260 |  219.4 (68-358) | z  0.75 | 240/1000
+ring 1 | items under four signs    |  1 | inside a word     |    693 |  360.9 (60-937) | z  2.14 | 25/1000
+   ring 1, the borders as pairs, seam:inside | y|d 67:6 r|o 49:9 l|o 35:25 l|d 29:27 l|sh 24:7 n|d 16:1 y|s 13:3 y|p 12:6 s|a 11:12 r|d 11:4 l|k 10:25 o|d 9:101 s|o 8:3 y|a 7:0 m|sh 7:0 l|y 6:43 r|s 6:0 m|q 5:0 o|r 4:78 l|s 4:10 s|y 3:3 m|s 3:0 d|o 2:16 o|l 1:174 o|k 1:160 l|m 1:0 a|r 0:153 sh|o 0:49 o|f 0:12 k|sh 0:12 f|o 0:5 y|v 0:0 v|s 0:0 v|r 0:0 s|v 0:0 s|l 0:0 n|v 0:0 d|s 0:0
+ring 3 | all                       |  1 | seam of two words |    384 |  343.8 (140-502) | z  0.69 | 255/1000
+ring 3 | all                       |  1 | inside a word     |    551 |  388.1 (94-883) | z  1.16 | 128/1000
+ring 3 | all                       |  2 | seam of two words |    422 |  340.9 (169-517) | z  1.42 | 77/1000
+ring 3 | all                       |  2 | inside a word     |    293 |  386.9 (100-1035) | z -0.63 | 693/1000
+ring 3 | all                       | -1 | seam of two words |    348 |  342.9 (180-508) | z  0.09 | 478/1000
+ring 3 | all                       | -1 | inside a word     |    471 |  397.8 (78-859) | z  0.50 | 300/1000
+ring 3 | without items of one sign |  1 | seam of two words |    354 |  332.6 (165-503) | z  0.40 | 348/1000
+ring 3 | without items of one sign |  1 | inside a word     |    297 |  259.3 (60-648) | z  0.34 | 300/1000
+ring 3 | items of one sign alone   |  1 | seam of two words |     72 |   56.4 (2-144) | z  0.42 | 329/1000
+ring 3 | items of one sign alone   |  1 | inside a word     |    167 |  158.4 (4-620) | z  0.08 | 467/1000
+ring 3 | items under four signs    |  1 | seam of two words |     82 |   71.3 (7-174) | z  0.30 | 340/1000
+ring 3 | items under four signs    |  1 | inside a word     |    175 |  215.7 (3-707) | z -0.30 | 569/1000
+   ring 3, the borders as pairs, seam:inside | y|o 95:1 y|ch 67:3 y|sh 37:6 l|o 35:25 r|sh 33:3 n|o 33:0 l|d 29:27 r|y 14:10 r|d 11:4 o|d 9:101 s|o 8:3 d|l 3:4 s|y 3:3 d|o 2:16 o|l 1:174 o|t 1:129 s|s 1:0 n|k 1:0 n|a 1:0 k|ch 0:35 sh|k 0:4 f|a 0:3 y|x 0:0 x|d 0:0 v|d 0:0 o|v 0:0 l|v 0:0 l|@172; 0:0 @172;|d 0:0
+ring 4 | all                       |  1 | seam of two words |    333 |  230.8 (86-393) | z  1.79 | 40/1000
+ring 4 | all                       |  1 | inside a word     |    530 |  399.7 (88-860) | z  0.81 | 215/1000
+ring 4 | all                       |  2 | seam of two words |    221 |  232.1 (90-403) | z -0.19 | 565/1000
+ring 4 | all                       |  2 | inside a word     |    326 |  395.6 (67-969) | z -0.44 | 646/1000
+ring 4 | all                       | -1 | seam of two words |    286 |  229.0 (75-391) | z  1.01 | 161/1000
+ring 4 | all                       | -1 | inside a word     |    722 |  392.2 (72-976) | z  2.12 | 29/1000
+ring 4 | without items of one sign |  1 | seam of two words |    217 |  165.3 (65-241) | z  1.26 | 141/1000
+ring 4 | without items of one sign |  1 | inside a word     |     53 |   67.9 (16-117) | z -0.64 | 703/1000
+ring 4 | items of one sign alone   |  1 | seam of two words |    155 |  124.7 (33-276) | z  0.66 | 263/1000
+ring 4 | items of one sign alone   |  1 | inside a word     |    341 |  311.8 (33-741) | z  0.20 | 390/1000
+ring 4 | items under four signs    |  1 | seam of two words |    204 |  140.4 (36-288) | z  1.33 | 103/1000
+ring 4 | items under four signs    |  1 | inside a word     |    521 |  355.5 (55-807) | z  1.09 | 155/1000
+   ring 4, the borders as pairs, seam:inside | y|o 95:1 y|d 67:6 r|o 49:9 l|o 35:25 l|sh 24:7 n|d 16:1 y|l 12:1 y|t 11:23 l|k 10:25 l|s 4:10 s|y 3:3 d|y 2:230 l|r 2:1 o|s 1:10 s|d 1:2 s|t 1:0 d|a 0:171 e|f 0:5 y|x 0:0 x|s 0:0 x|l 0:0 v|l 0:0 t|l 0:0 s|l 0:0 r|m 0:0 r|@1171; 0:0 o|v 0:0 m|a 0:0 k|x 0:0 f|s 0:0 d|@170; 0:0 @170;|e 0:0 @1171;|a 0:0
+A: 10655 words
+ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many
+ring 1 | all                       |  1 | seam of two words |   3516 | 3871.4 (2552-4977) | z -0.94 | 830/1000
+ring 1 | all                       |  1 | inside a word     |   8143 | 3409.9 (1037-7332) | z  3.88 | 0/1000
+ring 1 | all                       |  2 | seam of two words |   3831 | 3890.4 (2512-5002) | z -0.16 | 564/1000
+ring 1 | all                       |  2 | inside a word     |   1192 | 3440.1 (955-9212) | z -1.82 | 994/1000
+ring 1 | all                       | -1 | seam of two words |   3434 | 3877.7 (2565-5136) | z -1.17 | 877/1000
+ring 1 | all                       | -1 | inside a word     |   2450 | 3400.7 (937-7212) | z -0.83 | 777/1000
+ring 1 | without items of one sign |  1 | seam of two words |   3840 | 3689.2 (2569-4907) | z  0.40 | 339/1000
+ring 1 | without items of one sign |  1 | inside a word     |   2335 | 1152.5 (492-2487) | z  2.63 | 7/1000
+ring 1 | items of one sign alone   |  1 | seam of two words |    839 |  946.0 (213-2029) | z -0.35 | 615/1000
+ring 1 | items of one sign alone   |  1 | inside a word     |   5271 | 3120.0 (295-7157) | z  1.67 | 57/1000
+ring 1 | items under four signs    |  1 | seam of two words |   2082 | 1783.6 (769-2897) | z  0.78 | 230/1000
+ring 1 | items under four signs    |  1 | inside a word     |   5666 | 2984.0 (421-7293) | z  2.10 | 27/1000
+   ring 1, the borders as pairs, seam:inside | y|d 568:95 l|d 417:186 r|o 357:73 l|o 325:103 n|d 263:1 l|sh 197:30 y|s 183:10 r|d 170:13 s|o 124:132 l|s 96:59 l|y 87:117 o|k 86:1345 y|p 75:29 o|d 70:882 s|a 61:137 l|k 61:31 o|r 54:1282 r|s 53:2 s|y 51:53 o|l 47:1986 m|q 41:0 d|o 38:242 m|s 29:0 m|sh 28:0 y|a 10:6 d|s 8:10 sh|o 5:606 k|sh 3:78 o|f 3:41 a|r 2:549 l|m 2:9 s|l 2:0 f|o 0:36 y|v 0:0 v|s 0:0 v|r 0:0 s|v 0:0 n|v 0:0
+ring 3 | all                       |  1 | seam of two words |   3274 | 3154.8 (1774-4432) | z  0.27 | 405/1000
+ring 3 | all                       |  1 | inside a word     |   5237 | 3048.4 (711-7776) | z  1.87 | 43/1000
+ring 3 | all                       |  2 | seam of two words |   3542 | 3150.6 (1863-4597) | z  0.90 | 188/1000
+ring 3 | all                       |  2 | inside a word     |   2106 | 3059.6 (550-8045) | z -0.79 | 760/1000
+ring 3 | all                       | -1 | seam of two words |   3049 | 3170.1 (1519-4482) | z -0.28 | 610/1000
+ring 3 | all                       | -1 | inside a word     |   4538 | 3138.3 (688-6878) | z  1.16 | 131/1000
+ring 3 | without items of one sign |  1 | seam of two words |   3002 | 3072.7 (1824-4331) | z -0.18 | 587/1000
+ring 3 | without items of one sign |  1 | inside a word     |   2414 | 1885.6 (406-5125) | z  0.58 | 231/1000
+ring 3 | items of one sign alone   |  1 | seam of two words |    771 |  505.4 (63-1161) | z  1.11 | 146/1000
+ring 3 | items of one sign alone   |  1 | inside a word     |   1484 | 1457.4 (72-4694) | z  0.03 | 445/1000
+ring 3 | items under four signs    |  1 | seam of two words |    925 |  694.4 (126-1470) | z  0.87 | 208/1000
+ring 3 | items under four signs    |  1 | inside a word     |   1547 | 1792.3 (97-5449) | z -0.23 | 539/1000
+   ring 3, the borders as pairs, seam:inside | y|ch 516:103 y|o 487:22 l|d 417:186 l|o 325:103 n|o 301:9 r|sh 222:8 y|sh 217:21 r|d 170:13 r|y 125:75 s|o 124:132 o|d 70:882 n|k 66:0 o|t 53:903 s|y 51:53 o|l 47:1986 d|o 38:242 n|a 19:1 s|s 13:1 k|ch 9:445 sh|k 3:20 o|v 1:0 f|a 0:18 d|l 0:14 y|x 0:0 x|d 0:0 v|d 0:0 l|v 0:0 l|@172; 0:0 @172;|d 0:0
+ring 4 | all                       |  1 | seam of two words |   2848 | 1979.9 (693-3163) | z  2.07 | 24/1000
+ring 4 | all                       |  1 | inside a word     |   3020 | 2925.9 (423-7241) | z  0.07 | 436/1000
+ring 4 | all                       |  2 | seam of two words |   1961 | 1994.6 (846-3315) | z -0.08 | 508/1000
+ring 4 | all                       |  2 | inside a word     |   3082 | 2935.1 (447-7171) | z  0.12 | 442/1000
+ring 4 | all                       | -1 | seam of two words |   2100 | 1972.0 (763-3259) | z  0.31 | 373/1000
+ring 4 | all                       | -1 | inside a word     |   5160 | 2917.2 (492-7219) | z  1.81 | 50/1000
+ring 4 | without items of one sign |  1 | seam of two words |   1176 | 1084.9 (533-1505) | z  0.47 | 335/1000
+ring 4 | without items of one sign |  1 | inside a word     |    219 |  338.1 (96-623) | z -0.90 | 804/1000
+ring 4 | items of one sign alone   |  1 | seam of two words |   1555 | 1210.2 (356-2300) | z  0.99 | 172/1000
+ring 4 | items of one sign alone   |  1 | inside a word     |   1472 | 2363.1 (225-5986) | z -0.80 | 754/1000
+ring 4 | items under four signs    |  1 | seam of two words |   1925 | 1280.6 (366-2453) | z  1.83 | 37/1000
+ring 4 | items under four signs    |  1 | inside a word     |   2966 | 2662.1 (403-5861) | z  0.25 | 402/1000
+   ring 4, the borders as pairs, seam:inside | y|d 568:95 y|o 487:22 r|o 357:73 l|o 325:103 y|t 293:201 n|d 263:1 l|sh 197:30 l|s 96:59 l|k 61:31 s|y 51:53 s|d 34:0 d|y 29:729 o|s 26:178 y|l 18:7 s|t 15:0 d|a 13:1421 l|r 6:2 m|a 4:2 s|l 2:0 r|m 1:6 e|f 1:5 o|v 1:0 t|l 0:1 f|s 0:1 y|x 0:0 x|s 0:0 x|l 0:0 v|l 0:0 r|@1171; 0:0 k|x 0:0 d|@170; 0:0 @170;|e 0:0 @1171;|a 0:0
+B: 22424 words
+ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many
+ring 1 | all                       |  1 | seam of two words |   5269 | 8263.1 (4505-13070) | z -2.04 | 995/1000
+ring 1 | all                       |  1 | inside a word     |  14888 | 5832.5 (1806-17468) | z  3.32 | 6/1000
+ring 1 | all                       |  2 | seam of two words |   9237 | 8273.2 (4226-12619) | z  0.68 | 219/1000
+ring 1 | all                       |  2 | inside a word     |   1949 | 5982.0 (1583-19720) | z -1.49 | 995/1000
+ring 1 | all                       | -1 | seam of two words |   7867 | 8247.8 (5091-12915) | z -0.26 | 533/1000
+ring 1 | all                       | -1 | inside a word     |   3543 | 5884.3 (1771-16429) | z -0.92 | 811/1000
+ring 1 | without items of one sign |  1 | seam of two words |   6818 | 7813.0 (4229-12231) | z -0.65 | 698/1000
+ring 1 | without items of one sign |  1 | inside a word     |   4064 | 2162.5 (652-6172) | z  2.13 | 36/1000
+ring 1 | items of one sign alone   |  1 | seam of two words |   1197 | 1948.0 (235-4517) | z -0.91 | 799/1000
+ring 1 | items of one sign alone   |  1 | inside a word     |  10865 | 5373.7 (347-16444) | z  1.93 | 48/1000
+ring 1 | items under four signs    |  1 | seam of two words |   4743 | 3751.7 (1167-6572) | z  1.01 | 181/1000
+ring 1 | items under four signs    |  1 | inside a word     |  11707 | 5448.1 (880-16755) | z  2.18 | 30/1000
+   ring 1, the borders as pairs, seam:inside | r|o 893:239 y|d 810:46 l|o 636:366 l|sh 397:253 y|s 314:13 l|k 292:963 l|d 230:195 y|p 229:42 s|a 202:346 n|d 166:5 o|l 150:2907 s|o 120:186 y|a 99:10 l|y 96:212 l|s 96:58 r|d 78:18 m|s 73:0 d|o 69:179 o|k 47:4166 o|r 47:1080 m|q 47:0 o|d 45:963 m|sh 32:1 r|s 29:1 s|y 21:37 s|l 15:4 d|s 12:7 k|sh 9:111 a|r 6:2107 o|f 5:81 sh|o 3:263 l|m 1:5 f|o 0:24 y|v 0:0 v|s 0:0 v|r 0:0 s|v 0:0 n|v 0:0
+ring 3 | all                       |  1 | seam of two words |   6890 | 6147.5 (2488-9356) | z  0.65 | 249/1000
+ring 3 | all                       |  1 | inside a word     |   8181 | 6105.2 (1333-16766) | z  0.73 | 214/1000
+ring 3 | all                       |  2 | seam of two words |   7576 | 6091.5 (2558-9564) | z  1.29 | 95/1000
+ring 3 | all                       |  2 | inside a word     |   2910 | 6075.3 (1382-18166) | z -1.06 | 861/1000
+ring 3 | all                       | -1 | seam of two words |   5858 | 6099.7 (2730-9375) | z -0.21 | 590/1000
+ring 3 | all                       | -1 | inside a word     |   7251 | 6269.6 (1174-15834) | z  0.33 | 335/1000
+ring 3 | without items of one sign |  1 | seam of two words |   6399 | 5858.9 (2962-9184) | z  0.50 | 314/1000
+ring 3 | without items of one sign |  1 | inside a word     |   4024 | 3862.8 (769-12823) | z  0.07 | 371/1000
+ring 3 | items of one sign alone   |  1 | seam of two words |   1042 | 1033.7 (53-2770) | z  0.01 | 365/1000
+ring 3 | items of one sign alone   |  1 | inside a word     |   1922 | 2758.7 (91-12914) | z -0.34 | 477/1000
+ring 3 | items under four signs    |  1 | seam of two words |   1165 | 1191.2 (101-3195) | z -0.04 | 411/1000
+ring 3 | items under four signs    |  1 | inside a word     |   2152 | 3684.0 (101-13970) | z -0.53 | 555/1000
+   ring 3, the borders as pairs, seam:inside | y|o 1921:14 n|o 1223:14 y|ch 1047:118 l|o 636:366 y|sh 521:61 r|sh 369:35 l|d 230:195 n|a 212:11 o|l 150:2907 r|y 134:119 s|o 120:186 r|d 78:18 d|o 69:179 o|d 45:963 d|l 31:49 n|k 29:1 s|y 21:37 o|t 17:2279 k|ch 17:477 s|s 15:0 sh|k 2:111 f|a 2:41 y|x 1:0 x|d 0:0 v|d 0:0 o|v 0:0 l|v 0:0 l|@172; 0:0 @172;|d 0:0
+ring 4 | all                       |  1 | seam of two words |   6581 | 4390.6 (1895-8012) | z  2.09 | 16/1000
+ring 4 | all                       |  1 | inside a word     |   9968 | 6802.4 (1140-19040) | z  0.93 | 201/1000
+ring 4 | all                       |  2 | seam of two words |   3923 | 4444.5 (1575-7490) | z -0.49 | 661/1000
+ring 4 | all                       |  2 | inside a word     |   4933 | 6672.3 (869-19904) | z -0.52 | 645/1000
+ring 4 | all                       | -1 | seam of two words |   5066 | 4348.5 (1686-7407) | z  0.69 | 261/1000
+ring 4 | all                       | -1 | inside a word     |  12056 | 6569.9 (1129-19253) | z  1.65 | 62/1000
+ring 4 | without items of one sign |  1 | seam of two words |   4255 | 3296.5 (1197-4910) | z  1.10 | 189/1000
+ring 4 | without items of one sign |  1 | inside a word     |    970 | 1013.5 (363-1753) | z -0.15 | 500/1000
+ring 4 | items of one sign alone   |  1 | seam of two words |   3239 | 2372.4 (717-5110) | z  1.07 | 160/1000
+ring 4 | items of one sign alone   |  1 | inside a word     |   7422 | 5709.4 (382-17155) | z  0.51 | 300/1000
+ring 4 | items under four signs    |  1 | seam of two words |   4167 | 2592.7 (674-5404) | z  1.80 | 53/1000
+ring 4 | items under four signs    |  1 | inside a word     |   9694 | 6230.5 (632-18262) | z  1.05 | 163/1000
+   ring 4, the borders as pairs, seam:inside | y|o 1921:14 r|o 893:239 y|d 810:46 y|l 791:19 l|o 636:366 l|sh 397:253 y|t 364:289 l|k 292:963 n|d 166:5 l|s 96:58 l|r 60:23 d|a 34:2033 d|y 31:5391 s|y 21:37 o|s 20:161 s|l 15:4 s|d 11:15 m|a 11:5 s|t 9:2 f|s 1:1 y|x 1:0 k|x 1:0 e|f 0:33 t|l 0:11 x|s 0:0 x|l 0:0 v|l 0:0 r|m 0:0 r|@1171; 0:0 o|v 0:0 d|@170; 0:0 @170;|e 0:0 @1171;|a 0:0

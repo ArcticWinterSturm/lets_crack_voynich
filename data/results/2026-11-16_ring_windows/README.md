@@ -12,7 +12,7 @@ skript = "scripts/analysis/kolo/ring_windows.py count | looks | borders | text |
 commit = "viz git log"
 verdikt = "slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne."
 vysledek = "Prstenec 1, všechen text: 362 typů proti 233,1 (136 až 331), z 3,0, žádné z 200 pořadí. Čtyři stránky 45 proti 24,2 (0 z 200), jazyk A 187 proti 112,5 (1 z 200), jazyk B 232 proti 148,2 (1 z 200). Prstenec 3 z 1,0, prstenec 4 z −0,3."
-fakta = ["I327"]
+fakta = ["I327", "I328"]
 soubory = ["count_run.txt", "looks_run.txt", "borders_ring1_run.txt", "plant_run.txt", "text_run.txt", "spaces_run.txt", "seams_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 16. 11. 2026)"
@@ -89,6 +89,19 @@ Znaky `d`·`y`·`d`·`as` jsou na prstenci 4 samostatné položky; na prstenci 1
 | 3 | šev dvou slov | 10 548 | 9 646 | 0,6 | 274 z 1 000 |
 | 4 | uvnitř slova | 13 518 | 10 128 (1 772 až 24 610) | 0,8 | 232 z 1 000 |
 | 4 | šev dvou slov | 9 762 | 6 601 (3 001 až 11 553) | 2,2 | 13 z 1 000 |
+
+Po částech textu a po podmnožinách položek (kolik z 1 000 pořadí má aspoň tolik co nakreslený prstenec):
+
+| | vše | čtyři stránky | jazyk A | jazyk B |
+|---|---|---|---|---|
+| prstenec 1, hranice uvnitř slova | 2 | 1 | 0 | 6 |
+| prstenec 1 bez položek o jednom znaku | 36 | 42 | 7 | 36 |
+| prstenec 1, jen položky o jednom znaku | 31 | 37 | 57 | 48 |
+| prstenec 4, hranice jako šev | 13 | 40 | 24 | 16 |
+| prstenec 4, položky do tří znaků (bez `teodar`, `otodal`, `sheky`, `oteeody`) | 41 | 103 | 37 | 53 |
+| prstenec 4, jen položky o jednom znaku | 146 | 263 | 172 | 160 |
+
+Prstenec 1 drží v každé části textu zvlášť a v obou půlkách svých položek. Prstenec 4 drží v obou jazycích, ale jen jako celek: samotné jednoznakové položky šev nenesou, stojí to na `ar`, `aiin`, `as` a čtyřech slovech mezi jednotlivými znaky.
 
 Platí jen pro sousední položky ve směru čtení: o dvě položky dál a pozpátku nevyčnívá nic (prstenec 1 uvnitř slova o dvě dál 3 269 proti 9 830, pozpátku 6 273 proti 9 690). Hranice prstence 1, které text píše uvnitř slova: `o|k` 5 671, `o|l` 5 067, `a|r` 2 809, `o|r` 2 440, `o|d` 1 946, `l|k` 1 019, `sh|o` 918. Hranice prstence 4, které text píše jako šev: `y|o` 2 503, `y|d` 1 445, `r|o` 1 299, `l|o` 996, `y|l` 821, `y|t` 668, `l|sh` 618, `n|d` 445.
 
