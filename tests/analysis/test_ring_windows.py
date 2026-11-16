@@ -4,6 +4,7 @@ analysis.kolo.ring_windows: the words a ring writes only with a window over a bo
 
 import sys
 import argparse
+import collections
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
@@ -50,3 +51,11 @@ def test_only_runs_the_ring_has_over_a_border_alone_are_counted():
 
     assert ring_windows.over_places(inside[3], items, 3) == 1, "k a l; o k a stands inside an item"
     assert ring_windows.over_places(spanning[3], items, 3) == 2
+
+
+def test_a_border_is_the_last_sign_of_an_item_and_the_first_of_the_item_a_step_further():
+    items = [("o", "k"), ("a", "l"), ("d",)]
+
+    assert ring_windows.border_set(items, 1) == {("k", "a"), ("l", "d"), ("d", "o")}
+    assert ring_windows.border_set(items, -1) == {("k", "d"), ("l", "o"), ("d", "a")}
+    assert ring_windows.border_pairs(collections.Counter({("k", "a"): 3, ("l", "d"): 2, ("a", "l"): 9}), items, 1) == 5

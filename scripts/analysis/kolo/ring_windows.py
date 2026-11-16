@@ -23,6 +23,9 @@ Looks     `looks`: the same count for the ring read the other way round (the ite
 Spaces    `spaces`: does a window run over the space between two words? The text as a stream of signs without
           spaces; the places where a run of 3 to 6 signs of the text stands on the ring only over a border, apart
           for runs inside a word and runs that span a space, each against the new orders.
+Seams     `seams`: the border of two items as a pair of signs (the last sign of an item, the first sign of the item
+          `step` items further): how many times the text writes such pairs as a seam (the last sign of a word, the
+          first of the next) and how many times as two neighbouring signs inside a word, against the new orders.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py count --words pages,A,B,all --rings 1,3,4 --orders 200
@@ -31,6 +34,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py text --words all --stretches 40 --orders 40
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py plant --words all --ring 1 --orders 100
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py spaces --words all --rings 1,3,4 --orders 200
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py seams --words all --rings 1,3,4 --orders 1000
 """
 
 from __future__ import annotations
@@ -56,18 +60,19 @@ PAGES = ["f66r", "f58r", "f49v", "f85r1"]
 SEED = 4
 SHOWN = 8
 RUN_LENGTHS = (3, 4, 5, 6)
+STEPS = (1, 2, -1)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("count", "looks", "borders", "text", "plant", "spaces"):
+    for name in ("count", "looks", "borders", "text", "plant", "spaces", "seams"):
         command = commands.add_parser(name)
         command.add_argument("--words", default="all")
         command.add_argument("--orders", type=int, default=100)
         command.add_argument("--windows", type=int, default=2)
         command.add_argument("--longest", type=int, default=windows.LONGEST)
-    for name in ("count", "looks", "spaces"):
+    for name in ("count", "looks", "spaces", "seams"):
         commands.choices[name].add_argument("--rings", default="1,3,4")
     for name in ("borders", "plant"):
         commands.choices[name].add_argument("--ring", type=int, default=1)
@@ -75,7 +80,7 @@ def main() -> None:
     commands.choices["text"].add_argument("--ring", type=int, default=1)
     commands.choices["plant"].add_argument("--added", default="0,50,100,150")
     args = parser.parse_args()
-    {"count": count, "looks": looks, "borders": show_borders, "text": text_as_ring, "plant": plant, "spaces": spaces}[args.command](args)
+    {"count": count, "looks": looks, "borders": show_borders, "text": text_as_ring, "plant": plant, "spaces": spaces, "seams": seams}[args.command](args)
 
 
 def count(args: argparse.Namespace) -> None:
@@ -186,6 +191,35 @@ def spaces(args: argparse.Namespace) -> None:
                 own = over_places(runs, items, length)
                 null = [over_places(runs, order, length) for order in orders]
                 print(f"ring {ring} | {length} | {name:13s} | {own:5d} | {describe(own, null, args.orders)}", flush=True)
+
+
+def seams(args: argparse.Namespace) -> None:
+    """The borders of the items as pairs of signs: written by the text as seams of two words, or inside a word?"""
+    words = [one.spellings[0] for one in running(args.words)]
+    kinds = {
+        "seam of two words": collections.Counter((first[-1], second[0]) for first, second in zip(words, words[1:])),
+        "inside a word": collections.Counter(pair for word in words for pair in zip(word, word[1:])),
+    }
+    print("ring | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many")
+    for ring in [int(ring) for ring in args.rings.split(",")]:
+        items = windows.ring_items(ring)
+        rng = random.Random(SEED)
+        orders = [rng.sample(items, len(items)) for _ in range(args.orders)]
+        for step in STEPS:
+            for name, pairs in kinds.items():
+                own = border_pairs(pairs, items, step)
+                print(f"ring {ring} | {step:2d} | {name:17s} | {own:6d} | {describe(own, [border_pairs(pairs, order, step) for order in orders], args.orders)}")
+        written = sorted(((kinds["seam of two words"][pair], kinds["inside a word"][pair], pair) for pair in border_set(items, 1)), reverse=True)
+        print(f"   ring {ring}, the borders as pairs, seam:inside | {' '.join(f'{first}|{second} {seam}:{inside}' for seam, inside, (first, second) in written)}")
+
+
+def border_set(items: list[windows.Signs], step: int) -> set[tuple[str, str]]:
+    return {(item[-1], items[(at + step) % len(items)][0]) for at, item in enumerate(items)}
+
+
+def border_pairs(pairs: collections.Counter, items: list[windows.Signs], step: int) -> int:
+    """How many times the text writes a pair of signs that the ring has at a border, a pair counted once."""
+    return sum(pairs[pair] for pair in border_set(items, step))
 
 
 def stream_runs(words: list[windows.Signs]) -> tuple[dict[int, collections.Counter], dict[int, collections.Counter]]:
