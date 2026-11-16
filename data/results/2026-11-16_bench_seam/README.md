@@ -59,6 +59,25 @@ Lavice na začátku slova není vlastnost slova ani stránky: totéž slovo na t
 
 > ?? Hypotéza agentky kola, RemoteFox ji neschválil: tohle je tvrdá podmínka pro každý postup se stavem. Po slově na `n`, `r`, `s` musí postup vydat vysoký znak v lavici, po `y`, `o` a na začátku řádku holý; dá se zadat jako síto před baterií jazyka.
 
+## Na čem ještě záleží
+
+Sonda mimo repo (agentka kola, 16. 11.), jazyk A, s lavicí / všech:
+
+| | `t` | `k` | `p` |
+|---|---|---|---|
+| po `-n` | 111 / 120 | 33 / 48 | 19 / 22 |
+| po `-r` | 72 / 80 | 28 / 43 | |
+| po `-l` | 59 / 82 | 16 / 63 | 14 / 18 |
+| po `-y` | 121 / 252 | 40 / 281 | 26 / 49 |
+| po `-o` | 20 / 54 | 10 / 86 | |
+
+- **Druh vysokého znaku:** `t` jde do lavice při stejném konci předchozího slova mnohem častěji než `k`.
+- **Délka předchozího slova:** po slově o jednom znaku lavice skoro není (5 ze 76; po slově `y` 0 z 37, po `o` 1 z 30), stejně jako na začátku řádku. Po dvou znacích 29 ze 71, po třech 69 z 203, po čtyřech 159 z 323, po pěti 194 z 314, po šesti a víc 194 z 342.
+- **Předchozí slovo:** po `daiin` 68 ze 73, po `chor` 20 z 25, po `chol` 24 z 39, po `chy` 7 ze 40, po `chey` 8 z 37, po `sho` 8 z 33.
+- **Poslední dva znaky:** `-in` 163 z 191, `-or` 79 ze 102, `-ar` 30 z 36, `-os` 14 z 16, `-ol` 82 ze 152, `-dy` 31 z 64, `-ey` 71 z 230, `-hy` 42 ze 155.
+
+> ?? Hypotéza agentky kola, RemoteFox ji neschválil: v řadě prstence 2 (`o l d r v x k m f/p 169v t s 170 171 y e 172`) stojí za `r` hned zobáček `v` a za `s` hned znak 170, tedy znaky, které text nepíše; za `y` stojí `e` a za `o` stojí `l`. Proti: `n` v řadě není a lavice po něm je nejčastější; po `-e` (za ním 172) jen 3 z 9. V rodině `bench_sieve` je to jeden pojmenovaný člen (míření na poslední napsaný znak a o místo dál); v lokálním vzorku neprošel.
+
 ## Síto
 
 Pravidlo je jako síto v `box.language.bench_seam` (`profile_of`, `passes`): text projde, když má dost začátků obou druhů (aspoň 20 s lavicí, 20 holých a 20 v každé ze tří skupin), lavice je po `n`, `r`, `s` aspoň dvakrát častější než po `y`, `o`, a na začátku řádku je pod 0,4 jejího podílu po `y`, `o`.

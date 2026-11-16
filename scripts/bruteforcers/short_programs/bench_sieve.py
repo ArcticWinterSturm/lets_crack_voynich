@@ -104,6 +104,7 @@ OFF, NULL, STATE = "off", "null", "state"
 DRAW_SEED = 16110
 PLAIN_LETTERS = 150_000
 LETTERS_PER_UNIT = 6
+MOST_LOST = 0.3
 SHOWN = 20
 CONFIRM_SEEDS = 3
 CONFIRM_SHUFFLES = 20
@@ -153,6 +154,7 @@ def parse_args() -> argparse.Namespace:
     reader = commands.add_parser("summary", help="over the checkpoints of finished jobs: who passed, the nearest")
     reader.add_argument("files", nargs="+")
     reader.add_argument("--show", type=int, default=SHOWN)
+    reader.add_argument("--most-lost", type=float, default=MOST_LOST, help="a member that loses a larger share of the plain letters is not taken as passing")
     commands.add_parser("control", help="the planted member, its negatives and the null")
     checker = commands.add_parser("confirm", help="members written again under other draws, and shuffled")
     checker.add_argument("--members", required=True, help="names of members, separated by ;")
@@ -456,12 +458,14 @@ def summary(args: argparse.Namespace) -> None:
             nearest = sorted(nearest, key=lambda row: row.rank(target))[: args.show]
     print(f"{len(args.files)} checkpoints ({unfinished} unfinished), {bases} bases; language {LANGUAGE}: {target}")
     for kind, (members, passes) in counts.items():
-        print(f"  {kind:5s} {passes} of {members} members pass ({passes / max(1, members):.4f})")
+        writing = sum(row.kind == kind and row.lost <= args.most_lost for row in passed)
+        print(f"  {kind:5s} {passes} of {members} members pass ({passes / max(1, members):.4f}); {writing} of them lose at most {args.most_lost:.2f} of the plain letters")
+    passed = [row for row in passed if row.lost <= args.most_lost]
     by_rules: dict[str, int] = {}
     for row in passed:
         by_rules[row.rules_and_reset] = by_rules.get(row.rules_and_reset, 0) + 1
     print("passes by rules and reset: " + ", ".join(f"{key} {n}" for key, n in sorted(by_rules.items(), key=lambda kv: -kv[1])))
-    print(f"the members that pass, nearest to language {LANGUAGE} first (at most {args.show} of {sum(row.kind != NULL for row in passed)}):")
+    print(f"the members that pass and lose at most {args.most_lost:.2f}, nearest to language {LANGUAGE} first (at most {args.show} of {sum(row.kind != NULL for row in passed)}):")
     for row in sorted((row for row in passed if row.kind != NULL), key=lambda row: row.rank(target))[: args.show]:
         print("  " + row.line(target))
     print(f"the nearest {args.show} of every member, passing first:")
