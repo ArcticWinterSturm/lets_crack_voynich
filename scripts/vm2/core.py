@@ -824,7 +824,9 @@ def forward(
 
     c = m.compiled
     n_words = len(lengths) if lengths is not None else len(word_end)
-    letter = i32([m.table("letter", text.holes[text.line_of_word[t]]) for t in range(n_words)])
+    lines = [int(x) for x in text.line_of_word[:n_words]]
+    table_of_line = {line: m.table("letter", text.holes[line]) for line in dict.fromkeys(lines)}
+    letter = i32([table_of_line[line] for line in lines])
     tables, nch = m.pointers()
     holes = (
         i32(np.array([text.holes[text.line_of_word[t]] for t in range(n_words)]).reshape(n_words, -1))

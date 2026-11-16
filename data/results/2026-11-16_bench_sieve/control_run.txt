@@ -1,0 +1,33 @@
+bench_sieve bench_sieve 1 registration 55ba1e6b710ffb52; language A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294), passes True
+Prediction (written before the run on the family):
+  control   the planted member passes and is the first of the members of its own base and before every member with no
+            state and every null of the sample; its text with the words of the pages shuffled does not pass in any of
+            the shuffles; the same program with no state does not. The plant is stronger than the manuscript (1.00 /
+            0.00 / 0.00 against 0.83 / 0.30 / 0.02), so by the distance to language A a member of another base with
+            shares like the manuscript's may stand before it: its place among all is printed, not required.
+  null      aim:random passes seldom: a state that means nothing does not sort n, r, s from y, o and keep the first
+            word of a line clean at once; where it passes, it is the bar the family's share has to stand above.
+  family    most members write benches after every ending alike or lose the start of the line: they do not pass. A
+            member that passes has to pass again under other draws and fail when shuffled, or it is the page's setting,
+            not the seam. The wheel agent's candidate (aim:last.* + turn:word:1 + sign_bench) is in the list by name;
+            nothing is expected of it either way.
+planted member: q1+below+bench2+item|bench2|f2|aim:table:9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.55.9.9.9.55.55.9.9.9.9.9|line@9
+  its table: n, r, s -> place 55, every other unit and the start of a line -> place 9
+(a) planted: passes 0.487 q1+below+bench2+item|bench2|f2|aim:table:9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.55.9.9.9.55.55.9.9.9.9.9|line@9: after n, r, s 1.00 (639/639) | after y, o 0.00 (0/1147) | first in a line 0.00 (0/633); lost 0.15, dead lines 0
+    rank 1 of 559 members of 6 bases; passes: True
+(b) its text with the words of every page shuffled: passes 0 of 20; one: after n, r, s 0.17 (219/1254) | after y, o 0.18 (153/841) | first in a line 0.15 (80/541)
+    the same program with no state: no     0.897 q1+below+bench2+item|bench2|f2|off|page: after n, r, s 0.23 (209/906) | after y, o 0.37 (66/180) | first in a line 0.25 (58/234); lost 0.23, dead lines 0
+(c) state: 0 of 540 members of the sample pass
+(c) null: 0 of 12 members of the sample pass
+(c) off: 0 of 6 members of the sample pass
+the first members of the control by the distance:
+  passes 0.487 q1+below+bench2+item|bench2|f2|aim:table:9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.9.55.9.9.9.55.55.9.9.9.9.9|line@9: after n, r, s 1.00 (639/639) | after y, o 0.00 (0/1147) | first in a line 0.00 (0/633); lost 0.15, dead lines 0
+  no     0.394 q1+below+item|sign_bench|f0|turn:word:1,aim:place|line: after n, r, s 0.57 (42/74) | after y, o 0.40 (54/134) | first in a line 0.05 (12/263); lost 0.32, dead lines 0
+  no     0.394 q1+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.57 (42/74) | after y, o 0.40 (54/134) | first in a line 0.05 (12/263); lost 0.32, dead lines 0
+  no     0.457 q3+opposite+opposite2+find3+item|sign_bench|f0|turn:word:67,aim:plain.q3|line: after n, r, s 0.52 (134/258) | after y, o 0.31 (31/100) | first in a line 0.15 (32/209); lost 0.26, dead lines 0
+  no     0.544 q3+opposite+opposite2+find3+item|sign_bench|f0|turn:word:67,aim:plain.q1|line: after n, r, s 0.46 (274/595) | after y, o 0.31 (27/87) | first in a line 0.18 (41/227); lost 0.24, dead lines 0
+  no     0.610 q1+below+bench2+item|bench2|f2|turn:word:67,aim:plain.q4|line: after n, r, s 0.60 (286/474) | after y, o 0.22 (102/459) | first in a line 0.32 (82/259); lost 0.30, dead lines 0
+  no     0.617 q3+opposite+opposite2+find3+item|sign_bench|f0|aim:plain.q2|line: after n, r, s 1.00 (218/218) | after y, o 0.00 (0/0) | first in a line 0.16 (40/243); lost 0.26, dead lines 0
+  no     0.619 q3+opposite+opposite2+find3+item|sign_bench|f0|aim:plain.q1|line: after n, r, s 0.43 (243/561) | after y, o 0.38 (30/80) | first in a line 0.16 (37/226); lost 0.26, dead lines 0
+    before it among the members of its base, the members with no state and the nulls (108): none
+control holds

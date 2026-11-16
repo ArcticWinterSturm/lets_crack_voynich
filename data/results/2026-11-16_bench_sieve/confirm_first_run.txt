@@ -1,0 +1,15 @@
+bench_sieve confirm: 2 members, 6 draws each (the first is the run's), 20 shuffles a text; language A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294)
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 0: after n, r, s 0.68 (54/79) | after y, o 0.23 (44/192) | first in a line 0.07 (25/363); passes True, distance 0.275, lost 0.46; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 1: after n, r, s 0.67 (38/57) | after y, o 0.56 (139/249) | first in a line 0.11 (38/337); passes False, distance 0.518, lost 0.38; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 2: after n, r, s 0.57 (51/89) | after y, o 0.22 (54/248) | first in a line 0.09 (29/336); passes True, distance 0.414, lost 0.39; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 3: after n, r, s 0.51 (18/35) | after y, o 0.07 (23/351) | first in a line 0.07 (23/340); passes False, distance 0.606, lost 0.35; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 4: after n, r, s 0.21 (14/68) | after y, o 0.09 (35/383) | first in a line 0.11 (38/340); passes False, distance 0.933, lost 0.47; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:plain.q1|line draw 5: after n, r, s 0.63 (51/81) | after y, o 0.37 (185/494) | first in a line 0.06 (17/283); passes False, distance 0.318, lost 0.41; shuffled passes 0 of 20
+q1+thread4+item|sign_bench|f0|aim:plain.q1|line: passes 2 of 6 draws, shuffled 0 of 120
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 0: after n, r, s 0.68 (54/79) | after y, o 0.23 (44/192) | first in a line 0.07 (25/363); passes True, distance 0.275, lost 0.46; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 1: after n, r, s 0.67 (38/57) | after y, o 0.56 (139/249) | first in a line 0.11 (38/337); passes False, distance 0.518, lost 0.38; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 2: after n, r, s 0.57 (51/89) | after y, o 0.22 (54/248) | first in a line 0.09 (29/336); passes True, distance 0.414, lost 0.39; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 3: after n, r, s 0.51 (18/35) | after y, o 0.07 (23/351) | first in a line 0.07 (23/340); passes False, distance 0.606, lost 0.35; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 4: after n, r, s 0.21 (14/68) | after y, o 0.09 (35/383) | first in a line 0.11 (38/340); passes False, distance 0.933, lost 0.47; shuffled passes 0 of 20
+  q1+thread4+item|sign_bench|f0|aim:place|line draw 5: after n, r, s 0.63 (51/81) | after y, o 0.37 (185/494) | first in a line 0.06 (17/283); passes False, distance 0.318, lost 0.41; shuffled passes 0 of 20
+q1+thread4+item|sign_bench|f0|aim:place|line: passes 2 of 6 draws, shuffled 0 of 120

@@ -1,0 +1,11 @@
+bench_sieve confirm: 2 members, 4 draws each (the first is the run's), 20 shuffles a text; language A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294)
+  q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line draw 0: after n, r, s 0.62 (63/102) | after y, o 0.01 (1/70) | first in a line 0.00 (0/28); passes True, distance 0.521, lost 0.81; shuffled passes 0 of 20
+  q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line draw 1: after n, r, s 0.31 (26/84) | after y, o 0.01 (1/67) | first in a line 0.19 (6/31); passes False, distance 0.988, lost 0.80; shuffled passes 0 of 20
+  q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line draw 2: after n, r, s 0.61 (48/79) | after y, o 0.05 (1/20) | first in a line 0.09 (4/44); passes False, distance 0.552, lost 0.79; shuffled passes 0 of 20
+  q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line draw 3: after n, r, s 0.76 (78/102) | after y, o 0.03 (2/65) | first in a line 0.17 (7/42); passes False, distance 0.490, lost 0.85; shuffled passes 0 of 20
+q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line: passes 1 of 4 draws, shuffled 0 of 80
+  q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line draw 0: after n, r, s 0.25 (337/1346) | after y, o 0.08 (19/232) | first in a line 0.03 (8/317); passes True, distance 0.812, lost 0.57; shuffled passes 0 of 20
+  q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line draw 1: after n, r, s 0.23 (363/1605) | after y, o 0.07 (13/178) | first in a line 0.05 (14/270); passes False, distance 0.871, lost 0.56; shuffled passes 0 of 20
+  q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line draw 2: after n, r, s 0.06 (69/1163) | after y, o 0.02 (6/280) | first in a line 0.02 (6/298); passes False, distance 1.058, lost 0.53; shuffled passes 0 of 20
+  q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line draw 3: after n, r, s 0.05 (53/1048) | after y, o 0.06 (20/353) | first in a line 0.02 (8/359); passes False, distance 1.034, lost 0.58; shuffled passes 0 of 20
+q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line: passes 1 of 4 draws, shuffled 0 of 80

@@ -1,0 +1,21 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+bench_sieve bench_sieve 1 registration 0f1caddea0a26228; the shape of Currier's language A (ZL)
+3215 bases, 93 members each; part 311/624: 5 bases
+Prediction (written before the run on the family):
+  control   the planted member passes and is the first of the members of its own base and before every member with no
+            state and every null of the sample; its text with the words of the pages shuffled does not pass in any of
+            the shuffles; the same program with no state does not. The plant is stronger than the manuscript (1.00 /
+            0.00 / 0.00 against 0.83 / 0.30 / 0.02), so by the distance to language A a member of another base with
+            shares like the manuscript's may stand before it: its place among all is printed, not required.
+  null      aim:random passes seldom: a state that means nothing does not sort n, r, s from y, o and keep the first
+            word of a line clean at once; where it passes, it is the bar the family's share has to stand above.
+  family    most members write benches after every ending alike or lose the start of the line: they do not pass. A
+            member that passes has to pass again under other draws and fail when shuffled, or it is the page's setting,
+            not the seam. The wheel agent's candidate (aim:last.* + turn:word:1 + sign_bench) is in the list by name;
+            nothing is expected of it either way.
+q2+find4+above+item|sign_bench|f3: passes 0 with a state, 0 null, 0 off; nearest turn:word:67,aim:plain.q3|line after n, r, s 0.29 (146/503) | after y, o 0.42 (86/207) | first in a line 0.13 (9/68); 121 s
+q1+opposite+next2+find4+sign|sign_bench|f1: passes 0 with a state, 0 null, 0 off; nearest aim:plain.q4|line after n, r, s 0.32 (136/428) | after y, o 0.00 (0/160) | first in a line 0.11 (27/246); 284 s
+q1+find1+find3+below+item|sign_bench|f0: passes 0 with a state, 0 null, 0 off; nearest aim:plain.q1|line after n, r, s 0.86 (174/203) | after y, o 0.74 (160/215) | first in a line 0.05 (12/263); 687 s
+q3+find4+next4+opposite+item|sign_bench|f1: passes 0 with a state, 0 null, 0 off; nearest turn:word:67,aim:last.same|page after n, r, s 0.39 (12/31) | after y, o 0.00 (0/0) | first in a line 0.12 (2/16); 1178 s
+q2+thread4+next4+find4+run|sign_bench|f1: passes 1 with a state, 0 null, 0 off; nearest aim:plain.q4|line after n, r, s 0.62 (63/102) | after y, o 0.01 (1/70) | first in a line 0.00 (0/28); 1666 s
+5 bases of the part, 1666 s here; peak 118 MB

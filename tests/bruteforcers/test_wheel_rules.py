@@ -8,6 +8,7 @@ from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import wheel_rules as wr
 from bruteforcers.short_programs import f66r_column as fc
+from bruteforcers.short_programs import instructions as ins
 
 PROGRAM = st.Program("q1", ("below", "bench2"), "item")
 FAMILY = 1
@@ -208,3 +209,31 @@ def test_search_table_finds_a_separable_table():
     assert table == target and got == 0 and sweeps >= 1
     fixed, _, _ = wr.search_table(score, (0,) * 6, 4, 200, random.Random(1), entries=(0, 2))
     assert fixed == (3, 0, 2, 0, 0, 0)
+
+
+def test_a_book_of_an_instruction_binds_with_the_rules_of_the_state(world):
+    wheel, composer, universe = world
+    program = st.Program("q1", ("thread4",), "item")
+    book = ins.book_of(composer, program, "sign_bench")
+    bound = wr.bind(composer, universe, program, "none", book=book)
+    benches = list(wheel.bench_id.values())
+
+    assert all(np.array_equal(bound.books[f], book[wr.family_slice(f)]) for f in wr.FAMILIES)
+    assert np.isin(bound.books[0], benches).any()
+    assert not np.isin(wr.bind(composer, universe, program, "none").books[0], benches).any()
+
+
+def test_a_written_word_in_eva_and_the_turn_after_every_word(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, PROGRAM)
+    plain = [int(x) for x in pl.latin_letters(400)]
+    alive = bound.alive(FAMILY)
+    start = next(t for t in range(wr.FAMILY) if all(alive[(t + k) % wr.FAMILY] for k in range(5)))
+    rules = wr.Rules(turn="word", turn_step=1)
+    made = wr.write(universe, bound, FAMILY, rules, [[2, 3, 2, 4]], [[0, 0, 0, 0]], plain, [start], random.Random(1))
+
+    assert made.turns == tuple((start + k) % wr.FAMILY for k in range(1, 5))
+    assert wr.eva(("[t]", "o", "l")) == "cthol" and wr.eva(("ch", "e", "[k]", "y")) == "checkhy"
+    assert all(wr.eva(wr.units_written(word)) for word in made.sections[0])
+    again = wr.write(universe, bound, FAMILY, rules, [[2, 3, 2, 4]], [[0, 0, 0, 0]], plain, [start], random.Random(1), machine=wr.writer(universe, bound, FAMILY, rules))
+    assert again.sections == made.sections

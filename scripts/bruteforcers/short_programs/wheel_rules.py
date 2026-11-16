@@ -64,6 +64,10 @@ Not here: the plain text's unit as a syllable (axis C) is the straightener's and
 machine reads 17 classes of the row whatever they stand for. Walks of the input quarter (steps.Walk) beside a rule:
 not yet (one register T); the input stays on its quarter (q1..q4) or the scribe's (`any`).
 
+Benches: a program whose last step is steps' `bench2`, or a book of instructions.py given to bind (`sign_bench`), writes
+a bench `[X]` where the turn T says so, so under a rule that moves T by what was written the bench at the start of a
+word follows the word before (I330, bench_sieve.py). eva() gives the word as the manuscript writes it (cth).
+
 Slips: a word not read hides its letters; the default `slip exact` runs its hidden letters through the letter block, so
 a rule that moves the turn by letter moves it there too.
 
@@ -280,11 +284,22 @@ class Bound:
         return (self.books[family] >= 0).any((1, 2))
 
 
-def bind(composer: st.Composer, universe: rd.Universe, program: st.Program, gap: str = "letter") -> Bound:
-    """The program's book cut into families, and the cell tables of the rules (module)."""
+def bind(
+    composer: st.Composer,
+    universe: rd.Universe,
+    program: st.Program,
+    gap: str = "letter",
+    book: np.ndarray | None = None,
+) -> Bound:
+    """
+    The program's book cut into families, and the cell tables of the rules (module). book: the program's book under an
+    operation without a state of instructions.py (instructions.book_of: a sign or a bench as an instruction) in place
+    of its own, so that an instruction and a rule of the state run in one program; the rule of the gap is then the
+    operation's.
+    """
     wheel = composer.wheel
     wheel.require_one_point("wheel_rules")
-    full = composer.codebook(program, gap)
+    full = composer.codebook(program, gap) if book is None else book
     quarters = program.choices
     numbered = {(text,): k + 1 for k, text in enumerate(numbered_texts())}
     opcode = np.array([numbered.get(p, 0) for p in universe.pieces] + [0], dtype=np.int64)
@@ -696,13 +711,17 @@ def value(ctx: Context, bound: Bound, rules: Rules, families: tuple[int, ...] = 
 
 @dataclass
 class Written:
-    """A plant written under the rules: the words (with their q prefix), the plain places, the letters left out."""
+    """
+    A plant written under the rules: the words (with their q prefix), the plain places, the letters left out, and the
+    turn T after every word (a text written piece by piece goes on from it: write() with it as the next start).
+    """
 
     sections: list[list[list[lattices.Chain]]]
     truth: list[list[tuple[int, ...]]]
     left_out: int
     written: int
     starts: list[int]
+    turns: tuple[int, ...] = ()
 
 
 def write(
@@ -720,19 +739,21 @@ def write(
     errors: float = 0.0,
     foreign: float = 0.0,
     units: pl.UnitsOfPage | None = None,
+    machine: core.Machine | None = None,
 ) -> Written:
     """
     Plain places written by the same program in mode `write` (core.forward), the manuscript's word lengths in units
     (shape, the q prefix not counted): a letter the program cannot write is left out and moves nothing (as plant.write),
     the column's quarter and the aim under qokar drawn from rng. starts: the turn T at the start of every section.
     errors, foreign: the scribe's local slips and foreign units (box.control.plant.scribe, as plant.write) on what the
-    program wrote, never on the q prefix; units: the page's units they are drawn from.
+    program wrote, never on the q prefix; units: the page's units they are drawn from. machine: writer() of the same
+    bound, family and rules, built once where one program writes many texts.
 
     Raises:
         DeadTurn: A word takes no letter (the rules turned where nothing is written) or too many letters left out.
     """
-    c = compiled(rules, bound, family, "write")
-    machine = core.Machine(c, universe.world(bound.books[family]))
+    machine = machine if machine is not None else writer(universe, bound, family, rules)
+    c = machine.compiled
     flat_lengths = [n for section in shape for n in section]
     seg = np.array([int(k == 0) for section in shape for k in range(len(section))], dtype=np.uint8)
     keyed = np.array([k * 1000 + line for k, row in enumerate(lines) for line in row], dtype=np.int32)
@@ -782,7 +803,24 @@ def write(
             t += 1
         sections.append(row)
         truth.append(plains)
-    return Written([[[lattices.chain_of_units(w)] for w in row] for row in sections], truth, left_out, at, list(starts))
+    turns = tuple(c.decode_state(int(state))["T"] for state in got.wstate[:, 3])
+    chains = [[[lattices.chain_of_units(w)] for w in row] for row in sections]
+    return Written(chains, truth, left_out, at, list(starts), turns)
+
+
+def writer(universe: rd.Universe, bound: Bound, family: int, rules: Rules) -> core.Machine:
+    """The machine write() writes with (the program in mode `write` over the family's book)."""
+    return core.Machine(compiled(rules, bound, family, "write"), universe.world(bound.books[family]))
+
+
+def eva(units: tuple[str, ...]) -> str:
+    """A word of the wheel's units as it is written in EVA: a bench `[X]` is cXh, every other unit itself."""
+    return "".join(f"c{unit[1]}h" if unit.startswith("[") else unit for unit in units)
+
+
+def units_written(word: list[lattices.Chain]) -> tuple[str, ...]:
+    """The units of a word of Written.sections."""
+    return tuple(x for unit in word[0] for x in unit[0][0])
 
 
 def search_table(
