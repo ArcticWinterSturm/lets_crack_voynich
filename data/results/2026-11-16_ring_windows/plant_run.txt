@@ -1,0 +1,6 @@
+470 windows of 3 to 6 signs over a border of the secret order, 133 of them no word of the text and not written inside items
+added | secret order: types only over a border, new orders, z | drawn order: the same
+   0 |  204 |  228.6 (138-321) | z -0.60 | 73/100 ||  362 |  233.1 (136-331) | z  2.94 | 0/100
+  50 |  254 |  243.5 (147-341) | z  0.25 | 37/100 ||  372 |  248.9 (146-348) | z  2.78 | 0/100
+ 100 |  304 |  260.1 (153-358) | z  1.05 | 15/100 ||  379 |  265.7 (155-368) | z  2.53 | 0/100
+ 150 |  337 |  269.8 (156-368) | z  1.59 | 9/100 ||  384 |  276.5 (161-378) | z  2.35 | 0/100

@@ -1,0 +1,226 @@
+"""
+Is the order of the items along a ring of f57v seen in the text?
+
+RemoteFox's piece between two threads: a window, a run of neighbouring signs along a ring between two lines that
+does not mind where an item ends (box.wheel.windows). Every other look at the wheel cut a piece out of one item, and
+the wheel with its items dealt anew then wrote as much as the drawn one. A window over a border reads the end of
+one item and the start of its neighbour, so it writes other words when the items stand in another order.
+
+Measure   the types of words a ring writes as one or two windows only when a window crosses a border between two
+          neighbouring items (windows.OVER); words that one or two windows inside single items write do not count.
+Null      the same ring with its items in a new order (`--orders` of them): the runs inside items stay, the runs
+          over borders change. z and the number of orders with at least as many types.
+Words     `pages`: f66r, f58r, f49v, f85r1 in RemoteFox's reading; `A`, `B`: the pages of the ZL transcription in
+          Currier's language A or B outside those four; `all`: the three together. A word is its spellings in the
+          signs of the wheel; a bench with a gallows is read as the bare gallows (what is merged); a word with a sign
+          the wheel does not have is left out.
+Control   `plant`: words written by windows over the borders of a secret order of the ring's items are added to the
+          words; the secret order must stand out by as many types as were added and the drawn one must not move.
+          `text`: stretches of the running text laid into a circle as a ring (their words as items) and measured the
+          same way: how far above its own new orders an ordinary text stands.
+
+Run from data/:
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py count --words pages,A,B,all --rings 1,3,4 --orders 200
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py borders --words all --ring 1
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py text --words all --stretches 40 --orders 40
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py plant --words all --ring 1 --orders 100
+"""
+
+from __future__ import annotations
+
+import sys
+import random
+import argparse
+import functools
+import collections
+from dataclasses import dataclass
+
+import numpy as np
+
+from box import sources
+from vm2 import lattices
+from box.wheel import cut
+from box.wheel import windows
+from analysis.kolo import line_ways
+from analysis.kolo import knife_sieve
+from analysis.kolo.knife_sieve import Text
+
+PAGES = ["f66r", "f58r", "f49v", "f85r1"]
+SEED = 4
+SHOWN = 8
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    commands = parser.add_subparsers(dest="command", required=True)
+    for name in ("count", "borders", "text", "plant"):
+        command = commands.add_parser(name)
+        command.add_argument("--words", default="all")
+        command.add_argument("--orders", type=int, default=100)
+        command.add_argument("--windows", type=int, default=2)
+        command.add_argument("--longest", type=int, default=windows.LONGEST)
+    commands.choices["count"].add_argument("--rings", default="1,3,4")
+    for name in ("borders", "plant"):
+        commands.choices[name].add_argument("--ring", type=int, default=1)
+    commands.choices["text"].add_argument("--stretches", type=int, default=40)
+    commands.choices["text"].add_argument("--ring", type=int, default=1)
+    commands.choices["plant"].add_argument("--added", default="0,50,100,150")
+    args = parser.parse_args()
+    {"count": count, "borders": show_borders, "text": text_as_ring, "plant": plant}[args.command](args)
+
+
+def count(args: argparse.Namespace) -> None:
+    print("words | ring | types the drawn order writes only over a border (their words) | new orders: mean (range) | z | orders with at least as many")
+    for which in args.words.split(","):
+        types = vocabulary(which)
+        print(f"{which}: {sum(one.count for one in types)} words, {len(types)} types")
+        for ring in [int(ring) for ring in args.rings.split(",")]:
+            items = windows.ring_items(ring)
+            own, null = against_orders(items, types, args)
+            print(f"   {which:5s} | ring {ring} | {len(own):4d} ({sum(one.count for one in own)}) | {describe(len(own), null, args.orders)}")
+            print(f"         {' '.join(one.written for one in sorted(own, key=lambda one: -one.count)[:40])}")
+
+
+def show_borders(args: argparse.Namespace) -> None:
+    types = vocabulary(args.words)
+    items = windows.ring_items(args.ring)
+    found = [windows.runs(items, args.longest)]
+    by_border: dict[tuple[int, ...], list[Type]] = collections.defaultdict(list)
+    for one in over(found, types, args.windows):
+        for spelling in one.spellings:
+            if windows.kind(spelling, found, args.windows) != windows.OVER:
+                continue
+
+            for _, row in windows.borders(spelling, found, args.windows):
+                if one not in by_border[row]:
+                    by_border[row].append(one)
+
+    print(f"ring {args.ring} in the drawn order: {' | '.join(''.join(item) for item in items)}")
+    print("neighbouring items | types that need the border (their words) | the most written")
+    for row, needing in sorted(by_border.items(), key=lambda pair: -len(pair[1])):
+        names = " | ".join("".join(items[index % len(items)]) for index in row)
+        needing.sort(key=lambda one: -one.count)
+        print(f"{names:28s} | {len(needing):3d} ({sum(one.count for one in needing):4d}) | {' '.join(f'{one.written}:{one.count}' for one in needing[:SHOWN])}")
+
+
+def text_as_ring(args: argparse.Namespace) -> None:
+    """Stretches of the running text as rings: their words as items, as many signs as the ring has."""
+    rng = random.Random(SEED)
+    row = running(args.words)
+    size = sum(len(item) for item in windows.ring_items(args.ring))
+    scores = []
+    print("stretch | types only over a border | new orders: mean (range) | z | orders with at least as many")
+    for number in range(args.stretches):
+        start = rng.randrange(len(row))
+        items: list[windows.Signs] = []
+        while sum(len(item) for item in items) < size:
+            items.append(row[(start + len(items)) % len(row)].spellings[0])
+        types = [one for one in vocabulary(args.words) if one.spellings[0] not in set(items)]
+        own, null = against_orders(items, types, args)
+        scores.append((len(own) - np.mean(null)) / (np.std(null) + 1e-9))
+        print(f"{number:3d} {' '.join(''.join(item) for item in items[:4])} ... | {len(own):4d} | {describe(len(own), null, args.orders)}", flush=True)
+    print(f"z of {len(scores)} stretches: mean {np.mean(scores):.2f}, median {np.median(scores):.2f}, highest {max(scores):.2f}, above 2: {sum(score > 2 for score in scores)}, above 3: {sum(score > 3 for score in scores)}")
+    items = windows.ring_items(args.ring)
+    own, null = against_orders(items, vocabulary(args.words), args)
+    print(f"ring {args.ring} beside them: {len(own)} | {describe(len(own), null, args.orders)}")
+
+
+def plant(args: argparse.Namespace) -> None:
+    """Words of windows over the borders of a secret order added to the words: the secret order must be found."""
+    rng = random.Random(SEED)
+    types = vocabulary(args.words)
+    drawn = windows.ring_items(args.ring)
+    secret = rng.sample(drawn, len(drawn))
+    crossing = sorted(run for run, places in windows.runs(secret, 6).items() if len(run) > 2 and not windows.stays_inside(places))
+    known = {spelling for one in types for spelling in one.spellings}
+    fresh = [run for run in crossing if run not in known and windows.kind(run, [windows.runs(drawn, args.longest)], args.windows) != windows.INSIDE]
+    rng.shuffle(fresh)
+    print(f"{len(crossing)} windows of 3 to 6 signs over a border of the secret order, {len(fresh)} of them no word of the text and not written inside items")
+    print("added | secret order: types only over a border, new orders, z | drawn order: the same")
+    for added in [int(one) for one in args.added.split(",")]:
+        planted = types + [Type("".join(run), (run,), 1) for run in fresh[:added]]
+        out = []
+        for items in (secret, drawn):
+            own, null = against_orders(items, planted, args)
+            out.append(f"{len(own):4d} | {describe(len(own), null, args.orders)}")
+        print(f"{added:4d} | {out[0]} || {out[1]}", flush=True)
+
+
+def against_orders(items: list[windows.Signs], types: list[Type], args: argparse.Namespace) -> tuple[list[Type], list[int]]:
+    """The types the order writes only over a border, and their number for `--orders` new orders of the same items."""
+    rng = random.Random(SEED)
+    own = over([windows.runs(items, args.longest)], types, args.windows)
+    null = [len(over([windows.runs(rng.sample(items, len(items)), args.longest)], types, args.windows)) for _ in range(args.orders)]
+    return own, null
+
+
+def over(found: list[windows.Places], types: list[Type], most: int) -> list[Type]:
+    """The types written only with a window over a border: no spelling of them is written inside items."""
+    out = []
+    for one in types:
+        kinds = {windows.kind(spelling, found, most) for spelling in one.spellings}
+        if windows.OVER in kinds and windows.INSIDE not in kinds:
+            out.append(one)
+    return out
+
+
+def describe(own: int, null: list[int], orders: int) -> str:
+    return f"{np.mean(null):6.1f} ({min(null)}-{max(null)}) | z {(own - np.mean(null)) / (np.std(null) + 1e-9):5.2f} | {sum(one >= own for one in null)}/{orders}"
+
+
+@functools.cache
+def vocabulary(which: str) -> list[Type]:
+    """The types of the words of `pages`, `A`, `B` or `all`, each with its spellings in the signs of the wheel and its count."""
+    counts: collections.Counter = collections.Counter(one.spellings for one in running(which))
+    return [Type("".join(spellings[0]), spellings, number) for spellings, number in counts.items()]
+
+
+@functools.cache
+def running(which: str) -> list[Type]:
+    """The words of the text in the order they stand, those with a sign the wheel does not have left out."""
+    if which == "all":
+        return running("pages") + running("A") + running("B")
+    if which == "pages":
+        text = line_ways.read_through(Text.of(PAGES, benches=True), "bare")
+        return [Type(text.words[token], text.types[text.type_of[token]], 1) for line in text.lines for token in line if text.types[text.type_of[token]]]
+    if which not in ("A", "B"):
+        raise ValueError(f"words are pages, A, B or all, not {which!r}")
+
+    out = []
+    for word in sources.words(reading="zl", language=which):
+        spellings = spelled(word.variants)
+        if word.page not in PAGES and spellings:
+            out.append(Type(word.written, spellings, 1))
+    return out
+
+
+@functools.cache
+def spelled(variants: tuple[str, ...]) -> tuple[windows.Signs, ...]:
+    """The spellings of a word in the signs of the wheel, a bench with a gallows as the bare gallows."""
+    on_wheel = wheel_signs()
+    out = []
+    for spelling in knife_sieve.spellings_of(lattices.chains_of_spellings(variants)):
+        bare = tuple(line_ways.GALLOWS.get(sign, sign) for sign in spelling)
+        if set(bare) <= on_wheel and bare not in out:
+            out.append(bare)
+    return tuple(out)
+
+
+@functools.cache
+def wheel_signs() -> frozenset[str]:
+    return frozenset(atom.text for ring in cut.ROUND_RINGS for atoms in cut.ring_atoms(ring, cut.SIGN) for atom in atoms)
+
+
+@dataclass(frozen=True)
+class Type:
+    written: str
+    spellings: tuple[windows.Signs, ...]
+    count: int
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ValueError as error:
+        print(error, file=sys.stderr)
+        sys.exit(1)

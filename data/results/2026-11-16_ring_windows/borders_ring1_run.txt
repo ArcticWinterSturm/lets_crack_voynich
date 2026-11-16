@@ -1,0 +1,46 @@
+ring 1 in the drawn order: v | saly | soeos | vs | ar | okees | o | d | soefchees | l | m | sos | okey | defo | f | o | rkedam | sh | ofol | sar | ddal | yty | s | y | daiir | otey | dshdy | dkals | oty | pchchy | a | r | opaiin | dal | karody | v | r | okeey | daram | qokar | okal | okal | d | o | l | shkeal | dydas | o | k | sher | saiin
+neighbouring items | types that need the border (their words) | the most written
+o | rkedam                   |  66 (1030) | chor:202 shor:95 cheor:81 tor:65 dor:64 sheor:46 lor:38 kor:35
+sh | ofol                    |  41 ( 186) | shor:95 sholdy:8 ksho:8 shoin:6 oksho:5 tsho:5 shom:4 ysho:4
+shkeal | dydas               |  41 (  71) | qokaldy:10 sholdy:8 ldaiin:4 otaldy:4 aildy:3 olaldy:2 dold:2 doldy:2
+okal | okal                  |  33 (  98) | lor:38 alor:9 loin:6 loly:5 alom:4 lom:4 aloin:3 loldy:2
+dal | karody                 |  31 ( 165) | lkaiin:48 lkain:34 lky:19 lkl:7 alkain:6 lkam:5 alkam:4 lkair:4
+d | o | l                    |  23 (  37) | chedol:5 shodol:3 doly:3 dold:2 doldy:2 pchdol:2 chdol:2 ldol:2
+okal | d                     |  22 (  28) | ldaiin:4 dold:2 kaldaiin:2 ldol:2 chald:1 chykald:1 ldals:1 shld:1
+d | o                        |  19 ( 112) | dor:64 doin:14 dom:7 doir:6 doly:3 dold:2 doaiin:2 doldy:2
+ofol | sar                   |  18 (  25) | chols:4 tols:2 olols:2 sheols:2 cheols:2 dalols:1 alols:1 olsy:1
+l | shkeal                   |  17 (  43) | lshey:16 lsheey:6 lshy:3 lshed:3 lsho:2 lshor:2 lshol:1 lshod:1
+oty | pchchy                 |  16 (  33) | ypar:5 ypchey:5 ypchdy:4 ypchol:3 ypchy:3 ypchor:3 ypches:1 typchey:1
+k | sher                     |  16 (  51) | ksho:8 kshy:7 kshey:6 kshedy:5 ksheody:5 ksheo:4 kshar:2 kshor:2
+s | y                        |  12 (  13) | chesy:2 syaiir:1 olsy:1 sydy:1 sasy:1 okesy:1 orsy:1 rasy:1
+o | k | sher                 |  11 (  34) | okshy:9 okshey:9 oksho:5 okshedy:4 oksheo:1 okshody:1 okshal:1 okshor:1
+o | l | shkeal               |  11 (  33) | olshey:13 olsheey:7 olshy:3 olsho:2 olshed:2 olshoty:1 olshly:1 olsheos:1
+ddal | yty                   |   7 (   9) | chdaly:3 lodaly:1 okaldaly:1 tdaly:1 dalyrd:1 ldaly:1 chedaly:1
+sos | okey                   |   6 (   6) | sokchy:1 sokaiin:1 sokody:1 sokol:1 sokedy:1 sokod:1
+dydas | o | k                |   5 (   5) | sokchy:1 sokaiin:1 sokody:1 sokol:1 sokod:1
+daiir | otey                 |   3 (   3) | rotaiin:1 aiiiro:1 okairo:1
+okeey | daram                |   3 (   3) | oydar:1 keeeyd:1 pydar:1
+d | soefchees                |   3 (   3) | dolds:1 sheds:1 cheds:1
+dkals | oty                  |   3 (   3) | sotody:1 sotchy:1 sotaiin:1
+l | m                        |   3 (   3) | ylm:1 llm:1 aralm:1
+d | o | l | shkeal           |   3 (   3) | dolshy:1 dolsheey:1 dolshed:1
+saly | soeos                 |   2 (   2) | okalys:1 otalys:1
+r | okeey                    |   2 (   2) | rokyd:1 rokeedy:1
+ar | okees                   |   2 (   2) | rokyd:1 rokeedy:1
+okees | o | d                |   2 (   4) | sodaiin:3 okeesodar:1
+okey | defo                  |   2 (   2) | keeeyd:1 ydeeal:1
+o | d | soefchees            |   2 (   3) | chods:2 cheeods:1
+defo | f | o | rkedam        |   2 (   2) | chofor:1 ofory:1
+okees | o                    |   2 (   2) | aseso:1 okeesodar:1
+f | o | rkedam               |   2 (   2) | yfor:1 chfor:1
+okal | d | o                 |   2 (   3) | ldol:2 aldor:1
+yty | s                      |   1 (   1) | okalys:1
+opaiin | dal                 |   1 (   1) | chaiind:1
+qokar | okal                 |   1 (   1) | rokyd:1
+otey | dshdy                 |   1 (   1) | keeeyd:1
+pchchy | a                   |   1 (   2) | yair:2
+a | r | opaiin               |   1 (   1) | aropam:1
+s | y | daiir                |   1 (   1) | sydy:1
+vs | ar | okees              |   1 (   1) | sarols:1
+sar | ddal                   |   1 (   1) | dalyrd:1
+okal | d | o | l             |   1 (   2) | ldol:2

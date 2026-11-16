@@ -1,0 +1,29 @@
+words | ring | types the drawn order writes only over a border (their words) | new orders: mean (range) | z | orders with at least as many
+pages: 1135 words, 722 types
+   pages | ring 1 |   45 (68) |   24.2 (6-42) | z  2.88 | 0/200
+         chor cheor qokaldy oraiin shor qokor sheor dor dalor ypches rotaiin dalky sholdy lkarol lor ldaiin kor shofchy sholy dshor shom orar shoar okalys typchey kshar olaldy ytor alom otaldy dalols alols kshor chols chaiind dolor lkor shoin kshedy shdaldy
+   pages | ring 3 |   28 (33) |   23.6 (7-54) | z  0.45 | 52/200
+         otchy shky olkeol ychedy ysheeod ldy lodaiin shkar chary arary aldy otary olkeal ycheor otaldy ysheos kchos otchodar kcheol dls yoin kchdar dlar olky olkedaiin olkeey kchedar otchol
+   pages | ring 4 |   17 (21) |   20.9 (6-41) | z -0.48 | 126/200
+         ytar lshedy rotaiin dalshedy lor ydaiin lsheody rol ytal osal dls yoin ols yteody oraiin ytor osaiin
+A: 10655 words, 2802 types
+   A     | ring 1 |  187 (847) |  112.5 (57-198) | z  2.44 | 1/200
+         chor shor tor cheor dor kor sheor okor qokor otor okeor doin dshor ytor cheeor qoor oraiin ksho por keor dom kshy pchor okeeor teor oksho doir shoin okshy sholdy ysho lor tsho odor ypchol shom ksheo kshey ypchy ksheody
+   A     | ring 3 |  139 (356) |  111.2 (65-185) | z  1.12 | 31/200
+         kchy otchol otchy kchol soin doin ychol ycheor oldy ycheey ycheol kcheol ysho shky sary kchaiin sody ychy dory kcheor ychos kchod otchar aldy otchal ychear shkaiin yodaiin kchos chary doaiin sodaiin orshy told otchdal doky yshor shkol oldor otchaiin
+   A     | ring 4 |   62 (139) |   74.8 (30-134) | z -0.64 | 141/200
+         ytaiin ydaiin yty ols kos shos oteos ytal lor ydain ytar sos sheos tols lol yor lshy yteody ytody rol tyd oro olo ydam loin dydyd lkody dls yoar ydl daror darom lshod tolo ylm aios yol ydals otyl otosy
+B: 22424 words, 4475 types
+   B     | ring 1 |  232 (790) |  148.2 (85-234) | z  2.86 | 1/200
+         lkaiin lkain lor cheor chor shor olor sheor otor lky oraiin dor lshey qokor tor olshey ory orol kor oral oteor okor okshey lkl qokaldy olsheey cheeor por alor lsheey pchor alkain okeeor loly chedol oror orar lkam okshedy lom
+   B     | ring 3 |  180 (568) |  153.6 (89-264) | z  0.67 | 41/200
+         shky olkeey olkaiin ldy oldy olky olkar soin ycheey olkal shkey olkey olkeeey yshey otchy ychedy ycheo ysheey aldy shkedy ycheol okary loly ycheeo kchy otary loin loty shkaiin kcheo ysheor kary kchol otaldy olkeol olkchey yches lodaiin chesy tedo
+   B     | ring 4 |   94 (465) |   96.9 (48-167) | z -0.12 | 102/200
+         lkaiin lshedy lol lor lkar ytaiin rol lshey ytar ror ols yty sheos arol lkl ytal aror lkeeody yteody roin lkal osaiin los shos ytody lom loin oro lkeody olr dalshedy lshed ydaiin lshdy dalshdy ydain lsheody alshey lkeo oteos
+all: 34214 words, 6533 types
+   all   | ring 1 |  362 (1705) |  233.1 (136-331) | z  3.00 | 0/200
+         chor shor cheor tor dor lkaiin sheor lor kor lkain qokor otor oraiin okor olor lky okeor lshey cheeor dshor doin ory por olshey ytor pchor okeeor qokaldy qoor oral orol okshy okshey alor oteor sholdy ksho dalor orar kshy
+   all   | ring 3 |  279 (957) |  231.7 (160-374) | z  1.00 | 33/200
+         shky otchy olkeey kchy otchol soin olkaiin oldy kchol ldy olky ycheey olkar doin olkey yshey shkey olkal ychedy ycheol olkeeey aldy ychol ycheo ycheor ysheey olkeol ycheeo okary shkaiin sary loin shkedy chary otary kcheol kcheor otchar loly otaldy
+   all   | ring 4 |  132 (625) |  141.7 (77-232) | z -0.30 | 121/200
+         lkaiin lshedy ytaiin lor lol lkar ytar rol yty ols lshey ydaiin ror ytal shos sheos yteody oteos arol lkl kos ytody oro loin aror ydain los lkeeody roin lkal dalshedy olo dalshdy osaiin lom lkeody olr lsheody yor lshy
