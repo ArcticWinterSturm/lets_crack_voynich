@@ -2,16 +2,30 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-774 běhů, 45 obalů rodin; výsledek zapsaný u 466, „nezapsáno“ u 308.
+778 běhů, 45 obalů rodin; výsledek zapsaný u 470, „nezapsáno“ u 308.
+
+## 2026-11-16
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327 | `scripts/analysis/kolo/ring_windows.py count | borders | text | plant` |
+
+## 2026-11-15
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [settings](2026-11-15_settings/README.md) | — | ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola | — | `scripts/analysis/kolo/line_ways.py settings` |
 
 ## 2026-11-14
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [bench_letter](2026-11-14_bench_letter/README.md) | — | slabé ne: znaky z lavic nejsou u žádného postupu a disku mezi nejlepším procentem přiřazení; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. | I323 | `scripts/analysis/kolo/bench_letter.py` |
+| [bench_through](2026-11-14_bench_through/README.md) | — | slabé ne pro oba dotazy v tomhle tvaru solveru; bez zasazeného textu, 53 lavic | — | `scripts/analysis/kolo/line_ways.py through` |
 | [dial_alphabets](2026-11-14_dial_alphabets/README.md) | — | ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi) | I325, I326 | `scripts/analysis/kolo/dial_alphabets.py` |
 | [dial_plant](2026-11-14_dial_plant/README.md) | — | síta fungují: pravý postup najdou podle pokrytí, stav čtvrtiny i písmeno v lavici vidí; podmínka „čtenář čte jedním způsobem“ při volné kopii znaku splnit nejde ani pravým postupem | I324 | `scripts/analysis/kolo/dial_plant.py` |
 | [dial_quarters](2026-11-14_dial_quarters/README.md) | — | slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů | I322 | `scripts/analysis/kolo/dial_quarters.py` |
+| [neighbour_look](2026-11-14_neighbour_look/README.md) | — | pohled bez verdiktu; počtem nad nulou nic, test na 64 dvojicích nemá sílu | — | `scripts/analysis/kolo/neighbour_look.py` |
 | [paragraph_start](2026-11-14_paragraph_start/README.md) | — | ne, obráceně: první řádek odstavce je vůči kolu nejdrobnější; celá slova kola na něm nepřevažují ani s vloženým znakem | I321 | `scripts/analysis/kolo/paragraph_start.py` |
 
 ## 2026-11-13
