@@ -8,12 +8,12 @@ otazka = "Závisí lavice na začátku slova na tom, čím skončilo předchozí
 mira = "Podíl slov s lavicí na začátku podle posledního znaku předchozího slova (`^` = první slovo řádku). Uvnitř vrstev (totéž holé slovo, táž stránka, obojí): počet slov s lavicí po daném znaku proti tomu, co dává vrstva, když lavice na šev nehledí (Mantel-Haenszel, z)."
 nula = "Podíl vrstvy samé. Záporné kontroly: totéž podle prvního znaku NÁSLEDUJÍCÍHO slova; totéž po zamíchání slov uvnitř každé stránky (200krát; šev zmizí, stránka zůstane)."
 kontrola = "Záporné kontroly výš jsou tiché. Opakování: jazyk A, jazyk B a čtyři stránky v RemoteFoxově čtení zvlášť. Testy `tests/analysis/test_bench_seam.py`. Zasazený text není: neměří se postup, ale vlastnost šifrového textu."
-skript = "scripts/analysis/kolo/bench_seam.py shares | within"
+skript = "scripts/analysis/kolo/bench_seam.py shares | within | sieve"
 commit = "viz git log"
 verdikt = "platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B."
 vysledek = "Jazyk A (1 623 slov začínajících vysokým znakem, 655 s lavicí): po `-n` 0,85, po `-s` 0,87, po `-r` 0,80, po `-l` 0,56, po `-y` 0,32, po `-o` 0,22, první v řádku 0,02 (5 z 294). Uvnitř téhož holého slova: první v řádku 3 proti 33,8 (z −9,5), po `-n` 132 proti 97,5 (z 7,9), po `-r` z 5,9, po `-y` z −6,0. Jazyk B (1 914, 130 s lavicí): po `-n` 0,45, po `-y` 0,08, první v řádku 0,01; uvnitř stránky po `-n` z 10,8, první v řádku z −6,3."
 fakta = ["I330"]
-soubory = ["shares_run.txt", "within_run.txt"]
+soubory = ["shares_run.txt", "within_run.txt", "sieve_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 16. 11. 2026)"
 ```
@@ -58,6 +58,23 @@ Záporné kontroly: podle prvního znaku následujícího slova je z většinou 
 Lavice na začátku slova není vlastnost slova ani stránky: totéž slovo na téže stránce je s lavicí po `-n` a holé po `-y`. Písař (postup) ji píše podle toho, čím skončil předtím, a první slovo řádku, které před sebou nic nemá, ji nedostane. Je to pravidlo se stavem přes šev, a silné: 85 % proti 2 %.
 
 > ?? Hypotéza agentky kola, RemoteFox ji neschválil: tohle je tvrdá podmínka pro každý postup se stavem. Po slově na `n`, `r`, `s` musí postup vydat vysoký znak v lavici, po `y`, `o` a na začátku řádku holý; dá se zadat jako síto před baterií jazyka.
+
+## Síto
+
+Pravidlo je jako síto v `box.language.bench_seam` (`profile_of`, `passes`): text projde, když má dost začátků obou druhů (aspoň 20 s lavicí, 20 holých a 20 v každé ze tří skupin), lavice je po `n`, `r`, `s` aspoň dvakrát častější než po `y`, `o`, a na začátku řádku je pod 0,4 jejího podílu po `y`, `o`.
+
+Kontrola síta (`sieve_run.txt`, 200krát):
+
+| text | po `n`, `r`, `s` | po `y`, `o` | první v řádku | projde |
+|---|---|---|---|---|
+| jazyk A | 0,83 (309 z 371) | 0,30 (227 z 750) | 0,02 (5 z 294) | ano |
+| jazyk B | 0,29 (44 z 154) | 0,09 (66 z 724) | 0,01 (7 z 596) | ano |
+| A i B s lavicemi losovanými podle pravidla | 0,84 | 0,30 | 0,02 | 200 z 200 |
+| A, slova stránky zamíchaná | 0,42 | 0,38 | 0,41 | 0 z 200 |
+| B, slova stránky zamíchaná | 0,07 | 0,07 | 0,07 | 0 z 200 |
+| losované podle pravidla, pak zamíchané | 0,31 až 0,41 | 0,30 až 0,39 | 0,30 až 0,40 | 0 z 200 |
+
+Čtyři stránky jsou na síto malé (po `n`, `r`, `s` jen 9 začátků) a neprojdou ani s lavicemi podle pravidla; síto potřebuje text aspoň o velikosti oddílu knihy.
 
 **Meze:**
 

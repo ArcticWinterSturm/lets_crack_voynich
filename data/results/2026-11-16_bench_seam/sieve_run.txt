@@ -1,0 +1,12 @@
+A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294) | passes: True
+   benches drawn by the rule        | pass 200/200 | after n, r, s 0.84 | after y, o 0.30 | first in a line 0.02
+   words of every page shuffled     | pass 0/200 | after n, r, s 0.42 | after y, o 0.38 | first in a line 0.41
+   drawn by the rule, then shuffled | pass 0/200 | after n, r, s 0.41 | after y, o 0.39 | first in a line 0.40
+B: after n, r, s 0.29 (44/154) | after y, o 0.09 (66/724) | first in a line 0.01 (7/596) | passes: True
+   benches drawn by the rule        | pass 200/200 | after n, r, s 0.84 | after y, o 0.30 | first in a line 0.02
+   words of every page shuffled     | pass 0/200 | after n, r, s 0.07 | after y, o 0.07 | first in a line 0.07
+   drawn by the rule, then shuffled | pass 0/200 | after n, r, s 0.31 | after y, o 0.30 | first in a line 0.30
+pages: after n, r, s 0.22 (2/9) | after y, o 0.18 (7/39) | first in a line 0.00 (0/32) | passes: False
+   benches drawn by the rule        | pass 0/200 | after n, r, s 0.85 | after y, o 0.31 | first in a line 0.02
+   words of every page shuffled     | pass 0/200 | after n, r, s 0.13 | after y, o 0.12 | first in a line 0.17
+   drawn by the rule, then shuffled | pass 0/200 | after n, r, s 0.29 | after y, o 0.30 | first in a line 0.30

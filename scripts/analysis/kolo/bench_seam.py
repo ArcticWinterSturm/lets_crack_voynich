@@ -15,11 +15,16 @@ Null      inside the measure (the stratum's own share). Negative controls in `wi
           words of every page are shuffled (`--shuffles`, the seam is gone, the page stays).
 Words     `A`, `B`: the pages of the ZL transcription in Currier's language A or B; `pages`: f66r, f58r, f49v,
           f85r1 in RemoteFox's reading. The bare form reads ckh, cth, cph, cfh as k, t, p, f (what is merged);
-          a word with a bench anywhere but at its start is left out of the count.
+          a word with a bench anywhere but at its start is left out of the count. The words, their seams, the
+          sieve and its control are box.language.bench_seam.
+Sieve     `sieve`: the profile (the share of benched starts after n, r, s, after y, o and first in a line) and
+          whether it passes box.language.bench_seam.passes, for the text, for the text with its benches drawn by
+          the rule (planted; must pass) and for the words of every page shuffled (must not pass), `--shuffles` times.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/bench_seam.py shares --words A,B,pages
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/bench_seam.py within --words A,B --shuffles 200
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/bench_seam.py sieve --words A,B,pages --shuffles 200
 """
 
 from __future__ import annotations
@@ -27,17 +32,14 @@ from __future__ import annotations
 import random
 import argparse
 import collections
-from dataclasses import dataclass
 
 import numpy as np
 
-from box import sources
+from box.language import bench_seam
+from box.language.bench_seam import Start
 
-PAGES = ["f66r", "f58r", "f49v", "f85r1"]
-BENCHES = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
-GALLOWS = "ktpf"
-LINE_START = "^"
-LINE_END = "$"
+LINE_START = bench_seam.LINE_START
+LINE_END = bench_seam.LINE_END
 SEED = 16
 SHOWN = ("^", "n", "r", "s", "l", "m", "y", "o")
 
@@ -45,17 +47,18 @@ SHOWN = ("^", "n", "r", "s", "l", "m", "y", "o")
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("shares", "within"):
+    for name in ("shares", "within", "sieve"):
         command = commands.add_parser(name)
         command.add_argument("--words", default="A,B,pages")
-    commands.choices["within"].add_argument("--shuffles", type=int, default=200)
+    for name in ("within", "sieve"):
+        commands.choices[name].add_argument("--shuffles", type=int, default=200)
     args = parser.parse_args()
-    {"shares": shares, "within": within}[args.command](args)
+    {"shares": shares, "within": within, "sieve": sieve}[args.command](args)
 
 
 def shares(args: argparse.Namespace) -> None:
     for which in args.words.split(","):
-        starts = gallows_starts(lines_of(which))
+        starts = bench_seam.starts_of(bench_seam.manuscript(which))
         print(f"{which}: {len(starts)} words that begin with a gallows (bare), {sum(one.bench for one in starts)} with the bench at the start")
         print("   the word before ends in | with the bench | plain | share with the bench")
         by_end: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
@@ -74,10 +77,10 @@ def shares(args: argparse.Namespace) -> None:
 def within(args: argparse.Namespace) -> None:
     rng = random.Random(SEED)
     for which in args.words.split(","):
-        lines = lines_of(which)
-        starts = gallows_starts(lines)
+        lines = bench_seam.manuscript(which)
+        starts = bench_seam.starts_of(lines)
         print(f"{which}: {len(starts)} words that begin with a gallows (bare), {sum(one.bench for one in starts)} with the bench at the start")
-        mixed = [gallows_starts(shuffled(lines, rng)) for _ in range(args.shuffles)]
+        mixed = [bench_seam.starts_of(bench_seam.shuffled(lines, rng)) for _ in range(args.shuffles)]
         for name, stratum in (("the bare form", lambda one: one.form), ("the page", lambda one: one.page), ("the bare form and the page", lambda one: (one.form, one.page))):
             print(f"   within {name}: sign | benched words with it | expected | z || the word AFTER begins with it: z || pages shuffled: z mean (range)")
             for sign in SHOWN:
@@ -85,6 +88,21 @@ def within(args: argparse.Namespace) -> None:
                 after = stratified(starts, stratum, lambda one: one.after == (LINE_END if sign == LINE_START else sign))[2]
                 null = [stratified(some, stratum, lambda one: one.before == sign)[2] for some in mixed]
                 print(f"      {sign:2s} | {seen:5.0f} | {expected:6.1f} | {z:6.2f} || {after:6.2f} || {np.mean(null):5.2f} ({min(null):.2f} to {max(null):.2f})", flush=True)
+
+
+def sieve(args: argparse.Namespace) -> None:
+    rng = random.Random(SEED)
+    for which in args.words.split(","):
+        lines = bench_seam.manuscript(which)
+        own = bench_seam.profile_of(lines)
+        print(f"{which}: {own} | passes: {bench_seam.passes(own)}")
+        for name, make in (("benches drawn by the rule", bench_seam.planted), ("words of every page shuffled", bench_seam.shuffled), ("drawn by the rule, then shuffled", lambda some, rng: bench_seam.shuffled(bench_seam.planted(some, rng), rng))):
+            made = [bench_seam.profile_of(make(lines, rng)) for _ in range(args.shuffles)]
+            print(
+                f"   {name:32s} | pass {sum(bench_seam.passes(one) for one in made)}/{args.shuffles}"
+                f" | after n, r, s {np.mean([one.high_share for one in made]):.2f} | after y, o {np.mean([one.low_share for one in made]):.2f} | first in a line {np.mean([one.first_share for one in made]):.2f}",
+                flush=True,
+            )
 
 
 def stratified(starts: list[Start], stratum, has) -> tuple[float, float, float]:
@@ -102,69 +120,6 @@ def stratified(starts: list[Start], stratum, has) -> tuple[float, float, float]:
         expected += with_it * benched / total
         variance += with_it * (total - with_it) * benched * (total - benched) / (total * total * (total - 1))
     return seen, expected, (seen - expected) / np.sqrt(variance) if variance else 0.0
-
-
-def gallows_starts(lines: list[list[tuple[str, str]]]) -> list[Start]:
-    """The words whose bare form begins with a gallows and that have no bench but at the start, with their seams."""
-    out = []
-    for line in lines:
-        for at, (written, page) in enumerate(line):
-            form = bare(written)
-            bench = written[:3] in BENCHES
-            if not form or form[0] not in GALLOWS or (form != written and bare(written[3:]) != written[3:]) or (form != written and not bench):
-                continue
-
-            before = bare(line[at - 1][0])[-1] if at else LINE_START
-            after = bare(line[at + 1][0])[0] if at + 1 < len(line) else LINE_END
-            out.append(Start(form, page, bench, before, after))
-    return out
-
-
-def shuffled(lines: list[list[tuple[str, str]]], rng: random.Random) -> list[list[tuple[str, str]]]:
-    """The words of every page in a new order, the lengths of the lines kept."""
-    by_page: dict[str, list] = collections.defaultdict(list)
-    for line in lines:
-        by_page[line[0][1]].extend(line)
-    for words in by_page.values():
-        rng.shuffle(words)
-    taken: collections.Counter = collections.Counter()
-    out = []
-    for line in lines:
-        page = line[0][1]
-        out.append(by_page[page][taken[page] : taken[page] + len(line)])
-        taken[page] += len(line)
-    return out
-
-
-def lines_of(which: str) -> list[list[tuple[str, str]]]:
-    """The lines of the text, every word as it is written and its page."""
-    if which == "pages":
-        words = [word for page in PAGES for word in sources.words(page=page)]
-    elif which in ("A", "B"):
-        words = sources.words(reading="zl", language=which)
-    else:
-        raise ValueError(f"words are A, B or pages, not {which!r}")
-
-    lines: dict[tuple[str, int], list] = collections.defaultdict(list)
-    for word in words:
-        if word.written:
-            lines[(word.page, word.line)].append(word)
-    return [[(word.written, word.page) for word in sorted(line, key=lambda word: word.index)] for line in lines.values()]
-
-
-def bare(written: str) -> str:
-    for bench, gallows in BENCHES.items():
-        written = written.replace(bench, gallows)
-    return written
-
-
-@dataclass(frozen=True)
-class Start:
-    form: str
-    page: str
-    bench: bool
-    before: str
-    after: str
 
 
 if __name__ == "__main__":

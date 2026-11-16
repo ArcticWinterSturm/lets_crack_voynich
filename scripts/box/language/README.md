@@ -17,6 +17,7 @@ print(edit_distance(("o", "k", "e"), ("o", "k")))  # 1
 | modul | co | odkud |
 |---|---|---|
 | `word_order` | operace šifry, které smažou vazbu slovo → slovo: `BookWords`, `Cipher`, `Slot`, `build`, `lay_out`, `Written`, `with_errors`, `reorder`, `shuffled_across`, `manuscript_hands`, míry `measure_text`, `f1_gain`, `seam_bits`, `slot_links`, `page_colour`, `r_squared`, výpis `report_fit`, `print_summary` | `word_order_operations.py` |
+| `bench_seam` | síto lavice na začátku slova (I330) pro cokoli, co píše text: `manuscript`, `starts_of`, `profile_of` (podíl lavic po `n`, `r`, `s`, po `y`, `o` a na začátku řádku), `passes`, `distance`, kontrola `planted` (lavice losované podle pravidla) a `shuffled` (slova stránky zamíchaná) | nové 16. 11. 2026 |
 | `seam_table` | tabulka švu v abecedě kola: `Reader`, `Text`, `ring_items`, `groups`, `fit`, `FLOOR`, `show` (čte tabulku prstenců sám) | `seam_table_canon.py` |
 | `link_bound` | vazba slov bez okrajů řádku: `Coded`, `deal`, `on_lines`, `trimmed`, `LETTERS17`, `FOLD17`, `ROW_PLACES` | `word_link_bound.py` |
 | `e_state` | počet `e` jako vlastnost stránky: `Token`, `measure`, `controls`, `SHOW`, `SKELETON_SHARE` | `e_state_mark.py` |
