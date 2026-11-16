@@ -1,0 +1,28 @@
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+all, 2 signs, local turn 59 (shift 66.15)
+seam | times in the text | border of ring 4 (item · item, the arc of the thread on the wheel) | over ring 3 (the item the run stands in, the arc of the thread on the wheel)
+y|da       |   938 | y · d at 154.25-160.60 | dal from sign 1 at 220.35-223.30
+y|ot       |   775 | sheky · oteeody at 243.85-248.85 | otey from sign 1 at 314.75-316.60
+n|da       |   290 | aiin · d at 348.35-352.90 | dkedar from sign 4 at 55.15-55.15
+r|ot       |   287 | teodar · otodal at 197.75-202.65 | otal from sign 1 at 264.70-267.70
+l|ok       |   283 | l · o at 288.40-298.85 | okeeod from sign 1 at 4.00-8.05
+y|tch      |   125 | y · t at 114.55-117.65 | tchor from sign 1 at 179.45-181.95
+r|od       |    47 | ar · o at 93.35-97.60 | deeodal from sign 4 at 159.70-159.70
+l|od       |    32 | l · o at 288.40-298.85 | o · d from sign 1 at 353.05-355.60
+s|da       |    23 | s · d at 139.40-144.25 | kedar from sign 3 at 210.35-210.35
+s|ych      |     8 | s · y at 26.00-30.20 | y · chedaiin from sign 1 at 94.10-96.35
+10 kinds, 2808 seams of the text
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+all, 3 signs, local turn 59 (shift 66.15)
+seam | times in the text | border of ring 4 (item · item, the arc of the thread on the wheel) | over ring 3 (the item the run stands in, the arc of the thread on the wheel)
+y|ote      |   313 | sheky · oteeody at 243.85-248.85 | otey from sign 1 at 314.75-316.60
+y|dal      |   176 | y · d at 154.25-160.60 | dal from sign 1 at 220.35-223.30
+r|ota      |   115 | teodar · otodal at 197.75-202.65 | otal from sign 1 at 264.70-267.70
+l|oke      |   108 | l · o at 288.40-298.85 | okeeod from sign 1 at 4.00-8.05
+n|dar      |    39 | aiin · d at 348.35-352.90 | dkedar from sign 4 at 55.15-55.15
+y|tcho     |    37 | y · t at 114.55-117.65 | tchor from sign 1 at 179.45-181.95
+r|oda      |    25 | ar · o at 93.35-97.60 | deeodal from sign 4 at 159.70-159.70
+s|dar      |     5 | s · d at 139.40-144.25 | kedar from sign 3 at 210.35-210.35
+s|yche     |     2 | s · y at 26.00-30.20 | y · chedaiin from sign 1 at 94.10-96.35
+l|odo      |     2 | l · o at 288.40-298.85 | o · d · okeeod from sign 1 at 353.05-355.60
+10 kinds, 822 seams of the text

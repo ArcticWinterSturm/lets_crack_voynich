@@ -1,0 +1,9 @@
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+all seam ring 4, word ring 3, 2 signs, kinds | drawn peak 10 at local turn 59 (shift 66.15), mean 2.8
+   both dealt      | peak 7.0 (4-10), at least as high 6/1000 | peak - mean at least as sharp 5/1000
+   seam ring dealt | peak 7.0 (4-11), at least as high 11/1000 | peak - mean at least as sharp 8/1000
+   word ring dealt | peak 7.4 (6-12), at least as high 22/1000 | peak - mean at least as sharp 20/1000
+all seam ring 4, word ring 3, 2 signs, tokens | drawn peak 2808 at local turn 59 (shift 66.15), mean 546.6
+   both dealt      | peak 1337.2 (351-3002), at least as high 4/1000 | peak - mean at least as sharp 5/1000
+   seam ring dealt | peak 1356.0 (330-2808), at least as high 1/1000 | peak - mean at least as sharp 0/1000
+   word ring dealt | peak 2037.8 (1367-2997), at least as high 4/1000 | peak - mean at least as sharp 6/1000

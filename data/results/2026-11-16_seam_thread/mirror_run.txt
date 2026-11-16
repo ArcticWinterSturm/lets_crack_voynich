@@ -1,0 +1,9 @@
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+all seam ring 4, word ring 3, 2 signs, mirror, kinds | peak 7 at local turn 208 (shift 215.15), at 209: 6, at turn 0: 2, mean 2.1 | deals: peak 6.4 (5-10), mean 2.1, at least as high 81/200 | peak - mean 4.9 against 4.4 (2.6-7.9), at least as sharp 47/200
+   at local turn 59: 2, turns with more 124, turns with as much or more 213 of 360
+all seam ring 4, word ring 3, 2 signs, mirror, tokens | peak 1758 at local turn 91 (shift 98.15), at 92: 1755, at turn 0: 436, mean 392.0 | deals: peak 1248.2 (550-3047), mean 235.3, at least as high 25/200 | peak - mean 1366.0 against 1013.0 (415.2-2598.8), at least as sharp 32/200
+   at local turn 59: 6, turns with more 302, turns with as much or more 307 of 360
+all seam ring 4, word ring 3, 3 signs, mirror, kinds | peak 6 at local turn 208 (shift 215.15), at 209: 5, at turn 0: 2, mean 1.7 | deals: peak 5.3 (4-8), mean 1.5, at least as high 66/200 | peak - mean 4.3 against 3.7 (2.4-6.4), at least as sharp 50/200
+   at local turn 59: 1, turns with more 173, turns with as much or more 305 of 360
+all seam ring 4, word ring 3, 3 signs, mirror, tokens | peak 475 at local turn 123 (shift 130.15), at 124: 317, at turn 0: 110, mean 89.1 | deals: peak 369.7 (97-1301), mean 57.7, at least as high 32/200 | peak - mean 385.9 against 312.0 (73.5-1139.8), at least as sharp 35/200
+   at local turn 59: 1, turns with more 276, turns with as much or more 305 of 360

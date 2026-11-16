@@ -1,0 +1,146 @@
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+--- f66r
+  1  pdaiin oteedy opchedy. chap chefchy shddy ypches cholpchd okedals
+  2  sair shekey qokeedar okal. okedy=3 qokeedy qokal okedy=3 qokshd
+  3  ykshedy chady cthdy. qokees cheeo okchody chekeey chedy chckhy
+  4  shdy qotedy chdy chedy qotedal chcpheor ykady dar=2 qotey kolar
+  5  qokeeody qokeody qokeody qokar sheky qokeeody okedy. kodary
+  6  ykeeody choekeey okeody. chekeody qokeey dyky. chctho rotaiin
+  7  dsheol okaiin=2 sheodaiin
+  8  tocpheey dol. kaody. qokeody qokshy qopaiin dair=2 yko das okyd
+  9  dsholdaiir dalky=2 shky qoky shekair choty dar=2 okeey. shdy ykol
+ 10  qocheky shcthy dalal=3 shedy. chetar sheod shokaiir chckhey dard=2
+ 11  shor sheodal sholdy. qokchedy qopchy qoty chedaiir chees kardy
+ 12  qokchey qokaiir cheky daly=3 daiin=2 dalshedy=2 chedy lkarol. okedy=3
+ 13  ol cheeky daiir=2 chky axor akar sh y daiin=2
+ 14  pchof sholfosdaiin qotar otalor=4 fchedys chedy dar=2 odair=3 ofaram.
+ 15  dalcheeeky sheol dairody chekchy shed ykesho. l lor sheor cheal
+ 16  dorshedy okar. shedy kcheody chxar daly fchdar cheor aly ry
+ 17  shor shckheody dal=3 shedy. qokor al shes.
+ 18  psheody cfhol shofol. okeody=3 qokaldy ytarody shedy shedy dair=2
+ 19  sair ol. daiin daiin=2 dal=2 dol cheody dairaly=2 dairal=2 dolarshydor
+ 20  tosheo qokaldy oky. ol. kcheeky. qoky dary=2 okees. oly
+ 21  todeeey keody chdy keody shedy shekeefy chdy sheol shol. kedy. daly=3
+ 22  raiir cheol kal. sheody. chcthedy dal=3 shol. qokeody chody kechody
+ 23  sshedy oteedy=3 ykeeody sheocthy ol. ld lshedy chokeey chekey chey
+ 24  ysheeod qoteeod qotol qoky chckhedy shey dcheol. cheky cheo dor
+ 25  ydaiin shedy otchedy=2 oteochey=3 tolchedy. lsheody. qoky daiin=2 otam
+ 26  tcheo sheor oteody=2 lpchees. ol ar alkey otey=4 ltsholy. shecthy rol
+ 27  daiin sheol qocthedy qokedy lchey. qokaly shcthy qotal otchdy.
+ 28  qokey ar olkeol. qokal cheoky ykchdy chody sheody qoky ldy.
+ 29  dor aiin sheeol lshedy lchedy. cheedy shekol dalol lodaiin
+ 30  sheol oteey. ldaiin. okalchedy pchedy kody qotchedy cphedy
+ 31  daiin shey qoteoly raiin sheedy shcthy lkeol. qokol dkar
+ 32  lchey lkeedy. chety shekaly shckhar
+
+--- f58r
+  1  kor cholfy shofchy otoralchy=2 chofchol sholy. otaly=2 dal=3 m
+  2  dshodal or. ckhy olchear. char tal ytal ytar olchokal.
+  3  ykechod dalaldam ytam choty otchy=2 otaly=2 shoty s
+  4  dshor sholar aiin shalom shaly dalchy=3 oteom=3 dal sholalaim.
+  5  qor dchairam otar otar=3 char ar al char ar ary ytalar cham
+  6  torchey otaiin=2 chary oteory=3 otal=2 dalchor ykeey choltam
+  7  saiin cholkeey dal=3 shom. sholteol ytalody otey=4 cheoly o. tchy
+  8  toleeshal oleeam. dalor chy oteodchy=3 yteochy oteykaldy=4 alam
+  9  sholaiin cheey yteodaiin qoar aiin arary sheey daiin=2 e alam
+ 10  tal ar am shar chepchey otar=2 aldy otalcheam=2 qokaiin ote sy
+ 11  qocphody qokalam chairal qoetaiin otalal dalor orar.
+ 12  shoar ar choldal otalchal. dal choldy okalys. airaldy shar
+ 13  ytar sheear cheoldy ykeol cheal cheody chal chaiin ol oly.
+ 14  sharam okair chekaiin ytchaly dalchal=3 ykal okalal=2 oly. chal
+ 15  daiir shal qopaim cholaly dy. shedy
+ 16  typchey ar air ytashy qotyshey pchdy dshaly. pydaly choky opy.
+ 17  y sholshy qotoly daiin=2 ykal dalchdy qoky dal=3 ytchody s olaraly
+ 18  darar shol cholraly cholaiin odaiin chaly dalar=3 aiin okal otal.
+ 19  todal qotey chaly dal=3 qokaldy otary=2 okalal. shees. chal ochaly.
+ 20  ysheockhy olchey. oleesey. alaiin. olkeal daldy otalar=2 ar arodaom
+ 21  tcheos ycheor=3 sheain okey qotaily daiin=2 chy cholkor olkeol. oty.
+ 22  dcholy ytar chol dal qoaiir chalolky osal. chotam chal olseem.
+ 23  shol aleedy. chotar okeal. sheody. qokalchar otal=4 choky sar
+ 24  takain oteeos okeal ar otalor=4 cheoekar cheky otakar=2
+ 25  oar cheekey oteeoaly=3 otar=2 alkar or. aldar
+ 26  kshar shoky opcheear. ofadain. opsheolaiin opydaiin podaiir
+ 27  yteor oty=2 chaltar ar sheeetchy tal. al chear chear chor aram
+ 28  yshealkair odalaly=4 dalal=3 chy s ais shokar olaldy. okalody.
+ 29  odalar cheor sar alol daly cheom chor ar aldam chal cheal r. omy=2
+ 30  ytor ar alom qokalor chdy dair=2 chody cheol okolchy=2 otaldy=2
+ 31  odshchol taiin okal or. chol ol. ekar otarchol=3 chol kam. qokal
+ 32  oqotaly qokaiin chtaldy qoky dar=2 al chol taly qokaldy
+ 33  schocthey dalols=3 qokalos cheor oekeody. qokaly qokar dy
+ 34  yssheol chokey dalol=3 shokalol. qokaly kaldy ytaipom
+ 35  dtos sheol qokor sharal ckhol. shol. ar aiin sheoctham
+ 36  skaiin shokal chockhy qoky chcthy ykeeshy shoekar
+ 37  opolkeor olchocfhy. cphol chykaldy cholols chkaiin olfcham
+ 38  s ysheos. okaly cheos otey ykar ls aiin okaiin ytolkal
+ 39  dtshol dytal okar=2 olol. sheol. qockhy qokaly salol dalam
+ 40  yroleeey ar airaly pchody tshaly. alols ykaly. kar aram
+ 41  d chol chokal s. aiin dal=2 okals=2 alchey
+
+--- f49v
+  1  kshor shol cphokchol chcfhey
+  2  qokchy qokchod sho ckhy
+  3  chotchy chcthy cthy. koddy
+  4  okeodsho chotshol dam
+  5  shol shodaiin. qotchar
+  6  qotchy chokchy choky
+  7  chotchy chodaiin dan=2
+  8  qoteees cheo daiin dol.
+  9  ochor sheeod ksheodl
+ 10  qsakshodaiin shckhy dar=2
+ 11  dchol cthol daiin choky
+ 12  ochokeey ckhey daiin=2 dain=2 chokam
+ 13  qokeol chokeeody otol=2 kchos. chol daiin
+ 14  fchochor shol tchol opcheodal. dchsy chotchy
+ 15  dchodchol chokchodaiin chokchy tchol=3 okchokol=2
+ 16  tchotchey chokeeodol rcheey. otchodar=2 dchodchom
+ 17  shocho oaiin sheo choty
+ 18  qotcho cheol chols chochcthey dcheol. chotchody
+ 19  chokeo sho cheor cheokchet chor daiin dy. daiin=2 qokm
+ 20  oaiin chy daiin=2 chol chaiin kshardy chokchy
+ 21  qokeaiin cheochor choteey kcheol dain cho dairin
+ 22  chokaiin cho dls chariin daiin=2 chain dy. chetcho dy
+ 23  oaiin cheky r cho rchseesy kchor sol chctho s.
+ 24  qotcheol chey chor chokaly chordal chaiind
+ 25  chol chor ches chkalchy chokeeoky chokoran
+ 26  ykchokeo r cheey daiin=2
+
+--- f85r1
+  1  pdsheody shdol shey. otchdy=2 dshedy. soeeedy dchefoey. sair shedy sodair shey
+  2  yoiin cheey qocthdy otedy=3 dol. ar aiin okshd okchedy otedy=3 chckhdy otam=2
+  3  tarar otedy=2 opcheey. ykdair chy qotedy qokchdy otedy=3 cheol saiin. otedam
+  4  odeedaiin qokechy daiin=2 chekchy olshedy. qokeedy doltshdy. otar=2 otchdy=2 ols.
+  5  tchedy kchedy qodaiin olkeedy oraiin. olshedy okchy. kedy tedy. tdam.
+  6  roraiin shey pchey qokeey chor ol. shedy.
+  7  pchedy oraiin. shefchdy qopar sheedy qokedy qotchedy kchdar ypchdyldo.
+  8  daiin chckhdy qotchdy opchsd. qokchdy otchy=2 qodal daiin dal=2 shdar. oram.
+  9  tsheed lchey qokeshy dair=2 shedar sheol qo ar chofchdy qotdety ofar.
+ 10  dair chotaiin cheod cheolkeedy
+ 11  pdar ol. shdair. qopcheedy dal=3 chdal chor shefshoro raiin dolor=2 aiin opakam
+ 12  tdain okeody lchdy. lkor. oeeseary. dar=2 shedaiin oto daiin dlar. aim
+ 13  rsheodar qocthy kar okaiin. ykeeeody qotal ol. s. aiin ol daldy shody
+ 14  darar sheedy keody oteody=3 s ar aiin cheedy otaiin=2 dar=3 al odaiiin=2
+ 15  qokeeodain chey okaiin. okal al dl sheokey. cheokaiin ol keeo. dal olky.
+ 16  shoiin qokar okar. y cheey
+ 17  polky shey olkedaiin. shor cphedy dair=2 shcphey opchey. shtor aiinsham
+ 18  olkeey otchey=2 qokedy qodaiin chcthchy checphey otshey=2 qokshey schdy dam=2
+ 19  okchy okchdy. otchedy=2 dam=2 lam
+ 20  pcheo y kshedy qocphdy qofol shdaldy. dairar=2 cheeteey otchedy=2 qokchdy dy.
+ 21  daiin cheody oraiin. ol okaiin=2 cheocthey olor. otedy=2 qotaiin chor chedy
+ 22  ydair tar chedy oraiin. ychedy okedy.
+ 23  pchdaiin shodaiin shofshedy yteody ypar ches aiin chol dy qopar shetam
+ 24  tedair ykeedy. dain=2 cheedy qokar chedy okar. sheekeey qokedy olchedy.
+ 25  schedaiir oteody=2 chcthdy qokaiin ykchedy
+ 26  pchdair or. shshdar qopchedy opchdy. qofchdy dar=2 s ain chcphdy dar=2 or. daiin
+ 27  ychedy shetshdy qotar okedy. qokal saiin. ol karar. odeeem=2
+ 28  kchedar yteol okchdy=2 qekedy otor=2 odor=3 ar. chedy otechdy=3 dal=3 cphedy
+ 29  oees aiin ol keeody. or. s cheey qokchdy qotol okar=2 otar=3 otchy=2 okam.
+ 30  dorchdy oraiin. okeder chcthy okedy. chdy chdy otal=2 otchdy. otalom=2
+ 31  podaiin shdar ypchdar dar ypchdy. qopol dar keshar dchdal cholairy
+ 32  ytor chol shdytody. qotchdy otchol=2 chees or eeodaiin or aral olkam.
+ 33  raraiiin shey osaiin. otar ytar otedy=2 or. aiin otar olar. olkeedy.
+ 34  ysheedy ksheey qokor or. chod lkchedy qotody qokar shty otarar=2
+ 35  s ar chedar olpchdy. otol=2 otchedy.
+
+local turn 59 (shift 66.15) {'seams': 1001, 'at a border of ring 4': 315, 'two signs or more': 141, 'three signs or more': 47}
+any turn (the most a seam can read) {'seams': 1001, 'at a border of ring 4': 315, 'two signs or more': 253, 'three signs or more': 152}
+seams read with two signs or more by local turn: at 59: 141, mean 23.8, the best turns [(59, 141), (60, 136), (61, 122), (62, 122), (110, 100), (111, 100), (112, 100), (58, 96)]
