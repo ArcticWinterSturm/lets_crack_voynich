@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-778 běhů, 45 obalů rodin; výsledek zapsaný u 470, „nezapsáno“ u 308.
+779 běhů, 45 obalů rodin; výsledek zapsaný u 471, „nezapsáno“ u 308.
 
 ## 2026-11-16
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327 | `scripts/analysis/kolo/ring_windows.py count | borders | text | plant` |
+| [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327, I328 | `scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams` |
+| [seam_thread](2026-11-16_seam_thread/README.md) | — | kandidát, slabé: druhů švu je nejvíc při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) na čtyřech stránkách, v jazyce A i B zvlášť; proti rozdaným prstencům 0,6 až 2,2 %, zkoušeno osm kombinací. Nese to málo druhů švu a bez textu ta poloha na kresbě nevyčnívá. | I329 | `scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index` |
 
 ## 2026-11-15
 
