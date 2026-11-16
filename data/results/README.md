@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-779 běhů, 45 obalů rodin; výsledek zapsaný u 471, „nezapsáno“ u 308.
+780 běhů, 45 obalů rodin; výsledek zapsaný u 472, „nezapsáno“ u 308.
 
 ## 2026-11-16
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [bench_seam](2026-11-16_bench_seam/README.md) | — | platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B. | I330 | `scripts/analysis/kolo/bench_seam.py shares | within` |
 | [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327, I328 | `scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams` |
 | [seam_thread](2026-11-16_seam_thread/README.md) | — | ne: text tu polohu nepodporuje. Špička druhů švu při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) je vlastnost kresby: při něm leží nejvíc hranic prstence 4 nad stejným znakem prstence 3. Text z toho, co kresba nabízí, píše právě tolik, kolik dají samotné četnosti konců a začátků slov. | I329 | `scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer` |
 
