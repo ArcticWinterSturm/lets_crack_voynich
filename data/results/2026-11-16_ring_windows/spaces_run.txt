@@ -1,0 +1,25 @@
+ring | signs | runs of the text | places on the ring only over a border | new orders: mean (range) | z | orders with at least as many
+ring 1 | 3 | inside a word |  1796 | 1187.4 (396-2600) | z  1.46 | 17/200
+ring 1 | 3 | over a space  |  5207 | 8262.5 (4276-13952) | z -1.63 | 195/200
+ring 1 | 4 | inside a word |   473 |  303.9 (101-825) | z  1.11 | 24/200
+ring 1 | 4 | over a space  |  3620 | 4253.6 (1704-8148) | z -0.47 | 130/200
+ring 1 | 5 | inside a word |   106 |  103.9 (25-405) | z  0.02 | 48/200
+ring 1 | 5 | over a space  |  2142 | 2271.4 (641-4649) | z -0.16 | 110/200
+ring 1 | 6 | inside a word |     6 |   12.5 (1-45) | z -0.70 | 147/200
+ring 1 | 6 | over a space  |   711 |  654.8 (155-1657) | z  0.19 | 84/200
+ring 3 | 3 | inside a word |  2475 | 1574.8 (565-5488) | z  1.35 | 16/200
+ring 3 | 3 | over a space  |  6953 | 6790.8 (2558-10306) | z  0.12 | 91/200
+ring 3 | 4 | inside a word |   585 |  697.9 (190-2986) | z -0.28 | 114/200
+ring 3 | 4 | over a space  |  3272 | 3807.2 (1319-6078) | z -0.55 | 136/200
+ring 3 | 5 | inside a word |   276 |  319.6 (29-1819) | z -0.17 | 92/200
+ring 3 | 5 | over a space  |  2327 | 2575.2 (710-4607) | z -0.30 | 126/200
+ring 3 | 6 | inside a word |    34 |  146.9 (7-892) | z -0.73 | 150/200
+ring 3 | 6 | over a space  |  1112 | 1252.5 (157-2490) | z -0.28 | 122/200
+ring 4 | 3 | inside a word |   471 |  914.2 (116-6445) | z -0.46 | 131/200
+ring 4 | 3 | over a space  |  4755 | 2189.9 (414-5075) | z  2.82 | 3/200
+ring 4 | 4 | inside a word |    61 |  286.4 (12-1860) | z -0.53 | 145/200
+ring 4 | 4 | over a space  |  1629 |  688.0 (106-2231) | z  1.99 | 15/200
+ring 4 | 5 | inside a word |    17 |  232.7 (1-1625) | z -0.55 | 157/200
+ring 4 | 5 | over a space  |   604 |  386.5 (38-1790) | z  0.55 | 31/200
+ring 4 | 6 | inside a word |     2 |   10.9 (0-289) | z -0.24 | 111/200
+ring 4 | 6 | over a space  |    63 |   88.4 (1-625) | z -0.20 | 68/200

@@ -35,3 +35,18 @@ def test_a_type_with_a_spelling_inside_items_does_not_count():
 
     assert [one.written for one in ring_windows.over(found, types, 1)] == ["ka"]
     assert ring_windows.over(found, types, 2) == [], "k + a, two windows inside items"
+
+
+def test_a_run_of_the_text_is_inside_a_word_or_spans_a_space():
+    inside, spanning = ring_windows.stream_runs([("o", "k", "a", "l"), ("d", "y")])
+
+    assert inside[3] == {("o", "k", "a"): 1, ("k", "a", "l"): 1}
+    assert spanning[3] == {("a", "l", "d"): 1, ("l", "d", "y"): 1}
+
+
+def test_only_runs_the_ring_has_over_a_border_alone_are_counted():
+    inside, spanning = ring_windows.stream_runs([("o", "k", "a", "l"), ("d", "y")])
+    items = [("o", "k", "a"), ("l", "d"), ("y",)]
+
+    assert ring_windows.over_places(inside[3], items, 3) == 1, "k a l; o k a stands inside an item"
+    assert ring_windows.over_places(spanning[3], items, 3) == 2

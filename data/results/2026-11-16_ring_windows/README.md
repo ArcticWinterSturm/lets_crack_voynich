@@ -8,12 +8,12 @@ otazka = "Je v textu vidět pořadí, ve kterém jsou položky na prstenci nakre
 mira = "Počet typů slov psaných jen přes hranici sousedních položek (jedním až dvěma okny uvnitř položek nejdou), po prstencích 1, 3, 4."
 nula = "Týž prstenec s položkami v novém pořadí (200 pořadí): běhy uvnitř položek zůstanou, běhy přes hranice se změní."
 kontrola = "Zasazená: slova z oken přes hranice tajného pořadí přidaná k textu (`plant_run.txt`); míra je slabá, 133 přidaných typů dá z 1,6. Kalibrace: 40 úseků běžného textu stočených do kruhu a měřených stejně (`text_run.txt`). Testy `tests/box/wheel/test_windows.py`."
-skript = "scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant"
+skript = "scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces"
 commit = "viz git log"
 verdikt = "slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne."
 vysledek = "Prstenec 1, všechen text: 362 typů proti 233,1 (136 až 331), z 3,0, žádné z 200 pořadí. Čtyři stránky 45 proti 24,2 (0 z 200), jazyk A 187 proti 112,5 (1 z 200), jazyk B 232 proti 148,2 (1 z 200). Prstenec 3 z 1,0, prstenec 4 z −0,3."
 fakta = ["I327"]
-soubory = ["count_run.txt", "looks_run.txt", "borders_ring1_run.txt", "plant_run.txt", "text_run.txt"]
+soubory = ["count_run.txt", "looks_run.txt", "borders_ring1_run.txt", "plant_run.txt", "text_run.txt", "spaces_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 16. 11. 2026)"
 ```
@@ -65,6 +65,19 @@ Okna `lsh`, `olsh`, `dolsh` končí na témž místě (za `sh` položky `shkeal`
 | jen položky o jednom znaku | 108 | 69,0 (27 až 129) | 2,0 | 8 z 200 |
 
 Prstenec 1 se čte jedním směrem, tím, kterým jsou psané jeho položky; pozpátku je na úrovni přeházeného pořadí. Bez jednoznakových položek to drží stejně, nestojí to tedy na `o`, `d`, `l`, `k`.
+
+**Mezera mezi slovy** (`spaces_run.txt`, všechen text čtený jako proud znaků bez mezer; počítají se místa, kde běh tří znaků textu stojí na prstenci jen přes hranici položek):
+
+| prstenec | běh textu | míst | nová pořadí položek | z | pořadí s aspoň tolika |
+|---|---|---|---|---|---|
+| 1 | uvnitř slova | 1 796 | 1 187,4 (396 až 2 600) | 1,5 | 17 z 200 |
+| 1 | přes mezeru | 5 207 | 8 262,5 (4 276 až 13 952) | −1,6 | 195 z 200 |
+| 4 | uvnitř slova | 471 | 914,2 (116 až 6 445) | −0,5 | 131 z 200 |
+| 4 | přes mezeru | 4 755 | 2 189,9 (414 až 5 075) | 2,8 | 3 z 200 |
+
+Na prstenci 1 se hranice sousedních položek chová jako vnitřek slova: okno přes ni píše kusy slov, a přes mezeru mezi dvěma slovy textu neběží (nakreslené pořadí je tu pod 195 z 200 přeházených). Na prstenci 4 je to obráceně: sousední položky se čtou jako konec jednoho slova a začátek dalšího. Nesou to `d`·`y`·`d`·`as` (`-dy da-`, 938 a 520 míst), `sheky`·`oteeody` (`-y ot-`, 775), `ar`·`o` (656), `aiin`·`d` (431), `otodal`·`sheky` (`-l she-`, 390), `teodar`·`otodal` (287), `y`·`l`·`k` (242). U čtyř znaků prstenec 4 drží slaběji (1 629 proti 688,0, 15 z 200), u pěti a šesti ne. Míra počítá místa v textu, ne typy, a nese ji pár častých běhů, proto je rozsah nuly široký; prstenec 3 nemá nic ani jedním směrem.
+
+Znaky `d`·`y`·`d`·`as` jsou na prstenci 4 samostatné položky; na prstenci 1 stojí totéž jako jedna položka `dydas`.
 
 ## Co to říká
 

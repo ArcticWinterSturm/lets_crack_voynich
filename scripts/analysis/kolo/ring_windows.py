@@ -20,6 +20,9 @@ Control   `plant`: words written by windows over the borders of a secret order o
           same way: how far above its own new orders an ordinary text stands.
 Looks     `looks`: the same count for the ring read the other way round (the items in the other direction, or
           every sign in the other direction), without its items of one sign, and for those items alone.
+Spaces    `spaces`: does a window run over the space between two words? The text as a stream of signs without
+          spaces; the places where a run of 3 to 6 signs of the text stands on the ring only over a border, apart
+          for runs inside a word and runs that span a space, each against the new orders.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py count --words pages,A,B,all --rings 1,3,4 --orders 200
@@ -27,6 +30,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py looks --words all --rings 1,3,4 --orders 200
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py text --words all --stretches 40 --orders 40
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py plant --words all --ring 1 --orders 100
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py spaces --words all --rings 1,3,4 --orders 200
 """
 
 from __future__ import annotations
@@ -51,18 +55,19 @@ from analysis.kolo.knife_sieve import Text
 PAGES = ["f66r", "f58r", "f49v", "f85r1"]
 SEED = 4
 SHOWN = 8
+RUN_LENGTHS = (3, 4, 5, 6)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("count", "looks", "borders", "text", "plant"):
+    for name in ("count", "looks", "borders", "text", "plant", "spaces"):
         command = commands.add_parser(name)
         command.add_argument("--words", default="all")
         command.add_argument("--orders", type=int, default=100)
         command.add_argument("--windows", type=int, default=2)
         command.add_argument("--longest", type=int, default=windows.LONGEST)
-    for name in ("count", "looks"):
+    for name in ("count", "looks", "spaces"):
         commands.choices[name].add_argument("--rings", default="1,3,4")
     for name in ("borders", "plant"):
         commands.choices[name].add_argument("--ring", type=int, default=1)
@@ -70,7 +75,7 @@ def main() -> None:
     commands.choices["text"].add_argument("--ring", type=int, default=1)
     commands.choices["plant"].add_argument("--added", default="0,50,100,150")
     args = parser.parse_args()
-    {"count": count, "looks": looks, "borders": show_borders, "text": text_as_ring, "plant": plant}[args.command](args)
+    {"count": count, "looks": looks, "borders": show_borders, "text": text_as_ring, "plant": plant, "spaces": spaces}[args.command](args)
 
 
 def count(args: argparse.Namespace) -> None:
@@ -166,6 +171,39 @@ def plant(args: argparse.Namespace) -> None:
             own, null = against_orders(items, planted, args)
             out.append(f"{len(own):4d} | {describe(len(own), null, args.orders)}")
         print(f"{added:4d} | {out[0]} || {out[1]}", flush=True)
+
+
+def spaces(args: argparse.Namespace) -> None:
+    """Runs of the text that stand on the ring only over a border: inside a word against over a space of the text."""
+    inside, spanning = stream_runs([one.spellings[0] for one in running(args.words)])
+    print("ring | signs | runs of the text | places on the ring only over a border | new orders: mean (range) | z | orders with at least as many")
+    for ring in [int(ring) for ring in args.rings.split(",")]:
+        items = windows.ring_items(ring)
+        rng = random.Random(SEED)
+        orders = [rng.sample(items, len(items)) for _ in range(args.orders)]
+        for length in RUN_LENGTHS:
+            for name, runs in (("inside a word", inside[length]), ("over a space", spanning[length])):
+                own = over_places(runs, items, length)
+                null = [over_places(runs, order, length) for order in orders]
+                print(f"ring {ring} | {length} | {name:13s} | {own:5d} | {describe(own, null, args.orders)}", flush=True)
+
+
+def stream_runs(words: list[windows.Signs]) -> tuple[dict[int, collections.Counter], dict[int, collections.Counter]]:
+    """The runs of every length in the text read without spaces: those inside one word and those that span a space."""
+    stream = [sign for word in words for sign in word]
+    word_of = [number for number, word in enumerate(words) for _ in word]
+    inside = {length: collections.Counter() for length in RUN_LENGTHS}
+    spanning = {length: collections.Counter() for length in RUN_LENGTHS}
+    for length in RUN_LENGTHS:
+        for at in range(len(stream) - length + 1):
+            one_word = word_of[at] == word_of[at + length - 1]
+            (inside if one_word else spanning)[length][tuple(stream[at : at + length])] += 1
+    return inside, spanning
+
+
+def over_places(runs: collections.Counter, items: list[windows.Signs], length: int) -> int:
+    """How many times the text has a run that the ring has only over a border of its items."""
+    return sum(runs[run] for run, places in windows.runs(items, length).items() if len(run) == length and all(crossed for _, crossed in places))
 
 
 def against_orders(items: list[windows.Signs], types: list[Type], args: argparse.Namespace) -> tuple[list[Type], list[int]]:
