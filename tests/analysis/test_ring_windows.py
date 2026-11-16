@@ -59,3 +59,11 @@ def test_a_border_is_the_last_sign_of_an_item_and_the_first_of_the_item_a_step_f
     assert ring_windows.border_set(items, 1) == {("k", "a"), ("l", "d"), ("d", "o")}
     assert ring_windows.border_set(items, -1) == {("k", "d"), ("l", "o"), ("d", "a")}
     assert ring_windows.border_pairs(collections.Counter({("k", "a"): 3, ("l", "d"): 2, ("a", "l"): 9}), items, 1) == 5
+
+
+def test_the_single_signs_alone_give_the_product_of_their_counts_over_the_total():
+    items = [("o", "k"), ("a", "l"), ("d",)]
+    left = collections.Counter({"k": 4, "l": 2, "d": 1})
+    right = collections.Counter({"a": 5, "d": 10, "o": 0})
+
+    assert ring_windows.expected_pairs(left, right, 10, items, 1) == 4 * 5 / 10 + 2 * 10 / 10

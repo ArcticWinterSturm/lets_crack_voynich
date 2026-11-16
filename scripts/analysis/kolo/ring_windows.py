@@ -26,6 +26,11 @@ Spaces    `spaces`: does a window run over the space between two words? The text
 Seams     `seams`: the border of two items as a pair of signs (the last sign of an item, the first sign of the item
           `step` items further): how many times the text writes such pairs as a seam (the last sign of a word, the
           first of the next) and how many times as two neighbouring signs inside a word, against the new orders.
+          Beside it what the counts of the single signs alone give: for a seam (x, y) the words that end in x times
+          the words that begin with y over the number of words, for a pair inside a word the same with the left and
+          the right signs of all the pairs inside words. Written over expected says whether the text binds the two
+          signs of a border; the expected alone against the new orders says whether the ring only sets signs that
+          end words in front of signs that begin them.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py count --words pages,A,B,all --rings 1,3,4 --orders 200
@@ -205,8 +210,17 @@ def seams_of(which: str, args: argparse.Namespace) -> None:
         "seam of two words": collections.Counter((first[-1], second[0]) for first, second in zip(words, words[1:])),
         "inside a word": collections.Counter(pair for word in words for pair in zip(word, word[1:])),
     }
+    inner = [pair for word in words for pair in zip(word, word[1:])]
+    signs = {
+        "seam of two words": (collections.Counter(word[-1] for word in words), collections.Counter(word[0] for word in words), len(words)),
+        "inside a word": (collections.Counter(left for left, _ in inner), collections.Counter(right for _, right in inner), len(inner)),
+    }
     print(f"{which}: {len(words)} words")
-    print("ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many")
+    print(
+        "ring | items | step | pairs of the text | times the text writes the borders of the ring | new orders: mean (range) | z | orders with at least as many"
+        " || expected from the counts of the single signs | written / expected | new orders: mean (range) | orders with at least that ratio"
+        " || the expected alone: new orders, mean | orders with at least as much"
+    )
     for ring in [int(ring) for ring in args.rings.split(",")]:
         items = windows.ring_items(ring)
         kept = {
@@ -221,13 +235,27 @@ def seams_of(which: str, args: argparse.Namespace) -> None:
             for step in STEPS if look == "all" else STEPS[:1]:
                 for name, pairs in kinds.items():
                     own = border_pairs(pairs, some, step)
-                    print(f"ring {ring} | {look:25s} | {step:2d} | {name:17s} | {own:6d} | {describe(own, [border_pairs(pairs, order, step) for order in orders], args.orders)}", flush=True)
+                    null = [border_pairs(pairs, order, step) for order in orders]
+                    by_signs = expected_pairs(*signs[name], some, step)
+                    null_by_signs = [expected_pairs(*signs[name], order, step) for order in orders]
+                    ratios = [written / expected for written, expected in zip(null, null_by_signs)]
+                    print(
+                        f"ring {ring} | {look:25s} | {step:2d} | {name:17s} | {own:6d} | {describe(own, null, args.orders)}"
+                        f" || {by_signs:7.0f} | {own / by_signs:.2f} | {np.mean(ratios):.2f} ({min(ratios):.2f}-{max(ratios):.2f}) | {sum(one >= own / by_signs for one in ratios)}/{args.orders}"
+                        f" || {np.mean(null_by_signs):7.0f} | {sum(one >= by_signs for one in null_by_signs)}/{args.orders}",
+                        flush=True,
+                    )
         written = sorted(((kinds["seam of two words"][pair], kinds["inside a word"][pair], pair) for pair in border_set(items, 1)), reverse=True)
         print(f"   ring {ring}, the borders as pairs, seam:inside | {' '.join(f'{first}|{second} {seam}:{inside}' for seam, inside, (first, second) in written)}")
 
 
 def border_set(items: list[windows.Signs], step: int) -> set[tuple[str, str]]:
     return {(item[-1], items[(at + step) % len(items)][0]) for at, item in enumerate(items)}
+
+
+def expected_pairs(left: collections.Counter, right: collections.Counter, total: int, items: list[windows.Signs], step: int) -> float:
+    """How many times the borders of the ring would be written if the two signs of a pair met as often as their own counts give."""
+    return sum(left[first] * right[second] / total for first, second in border_set(items, step))
 
 
 def border_pairs(pairs: collections.Counter, items: list[windows.Signs], step: int) -> int:

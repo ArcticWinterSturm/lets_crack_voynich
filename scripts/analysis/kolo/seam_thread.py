@@ -34,6 +34,12 @@ Commands
           there, no mark: the seam stands at no border of the seam ring.
   index   no text: the items of ring A whose first sign starts within `--reach` degrees of the start of the same
           sign on ring B, for every turn (half a degree), against the deals.
+  offer   what the drawing alone offers and what the single signs alone give. For every turn the kinds of seam the
+          two rings offer with no text (a border X|Y of the seam ring over a run of `length` signs of the word ring
+          that begins with Y), against the deals; the seams of the text of the offered kinds; and the seams the
+          counts of the ends and the starts of words alone would give (the words that end in X times the words
+          that begin with the run over the number of words). A peak of the measure is a find about the text only
+          when the text writes the offered kinds more than those counts give.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/seam_thread.py turns --words all,pages,A,B --lengths 2,3 --deals 200
@@ -43,6 +49,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/seam_thread.py nulls --words all --length 2 --deals 1000
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/seam_thread.py lines --turn 59
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/seam_thread.py index --reach 3 --deals 1000
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/seam_thread.py offer --words all --length 2 --deals 500
 """
 
 from __future__ import annotations
@@ -70,17 +77,19 @@ Seams = collections.Counter
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("turns", "kinds", "nulls", "lines", "index"):
+    for name in ("turns", "kinds", "nulls", "lines", "index", "offer"):
         command = commands.add_parser(name)
         command.add_argument("--seam-ring", type=int, default=SEAM_RING)
         command.add_argument("--word-ring", type=int, default=WORD_RING)
     for name in ("turns", "kinds", "nulls"):
         commands.choices[name].add_argument("--words", default="all")
         commands.choices[name].add_argument("--mirror", action="store_true")
-    for name in ("turns", "nulls", "index"):
+    for name in ("turns", "nulls", "index", "offer"):
         commands.choices[name].add_argument("--deals", type=int, default=200)
-    for name in ("kinds", "nulls"):
+    for name in ("kinds", "nulls", "offer"):
         commands.choices[name].add_argument("--length", type=int, default=2)
+    commands.choices["offer"].add_argument("--words", default="all")
+    commands.choices["offer"].add_argument("--turn", type=int, default=None)
     commands.choices["turns"].add_argument("--lengths", default="2,3")
     commands.choices["turns"].add_argument("--turn", type=int, default=None)
     commands.choices["kinds"].add_argument("--turn", type=int, default=None)
@@ -89,7 +98,7 @@ def main() -> None:
     commands.choices["index"].add_argument("--reach", type=float, default=3.0)
     args = parser.parse_args()
     print(angles_note(args.seam_ring, args.word_ring))
-    {"turns": turns, "kinds": kinds, "nulls": nulls, "lines": lines, "index": index}[args.command](args)
+    {"turns": turns, "kinds": kinds, "nulls": nulls, "lines": lines, "index": index, "offer": offer}[args.command](args)
 
 
 def turns(args: argparse.Namespace) -> None:
@@ -225,6 +234,48 @@ def index(args: argparse.Namespace) -> None:
             f" | deals: peak {peak[1:].mean():.2f} ({peak[1:].min()}-{peak[1:].max()}) | deals with a peak at least as high {int((peak[1:] >= peak[0]).sum())}/{args.deals}"
         )
         print("   local turns with the peak or one less:", [turn / 2 for turn in range(HALF_STEPS) if found[0][turn] >= peak[0] - 1][:40])
+
+
+def offer(args: argparse.Namespace) -> None:
+    """The kinds of seam the drawing offers at every turn, what the text writes of them and what the single signs alone give."""
+    words = [one.spellings[0] for one in ring_windows.running(args.words)]
+    seams = seams_of(args.words, args.length)
+    last = collections.Counter(word[-1] for word in words)
+    begin = collections.Counter(word[: args.length] for word in words if len(word) >= args.length)
+    drawn = {ring: blocks.blocks_of(ring) for ring in (args.seam_ring, args.word_ring)}
+    own = offered(drawn[args.seam_ring], drawn[args.word_ring], args.length)
+    shift = shift_of(args.seam_ring, args.word_ring)
+    kinds = sum(own.values())
+    written = sum(met * seams[kind] for kind, met in own.items())
+    expected = sum(met * last[pair[0]] * begin[run] / len(words) for (pair, run), met in own.items())
+    peaks = np.array([sum(offered(wheel[args.seam_ring], wheel[args.word_ring], args.length).values()).max() for wheel in (blocks.dealt(drawn, random.Random(seed)) for seed in range(args.deals))])
+    turn = args.turn if args.turn is not None else int(kinds.argmax())
+    print(
+        f"{args.words} seam ring {args.seam_ring}, word ring {args.word_ring}, {args.length} signs, kinds offered with no text"
+        f" | peak {kinds.max()} at local turn {int(kinds.argmax())} (shift {(int(kinds.argmax()) + shift) % 360:.2f}), mean {kinds.mean():.1f}"
+        f" | deals: peak {peaks.mean():.2f} ({peaks.min()}-{peaks.max()}), at least as high {int((peaks >= kinds.max()).sum())}/{args.deals}"
+    )
+    print(f"all turns: seams written {written.sum():.0f}, expected from the ends and the starts of words {expected.sum():.0f}, written / expected {written.sum() / expected.sum():.3f}")
+    print(f"local turn {turn} (shift {(turn + shift) % 360:.2f}): {kinds[turn]} kinds offered, {sum(1 for kind, met in own.items() if met[turn] and seams[kind])} of them written by the text")
+    print("seam | written | expected")
+    for (pair, run), met in sorted(own.items(), key=lambda one: -seams[one[0]]):
+        if met[turn]:
+            print(f"{pair[0]}|{''.join(run):8s} | {seams[(pair, run)]:5d} | {last[pair[0]] * begin[run] / len(words):7.1f}")
+    print(f"seams written {written[turn]:.0f}, expected {expected[turn]:.0f}, written / expected {written[turn] / expected[turn]:.3f}")
+
+
+def offered(seam_blocks: list[blocks.Block], word_blocks: list[blocks.Block], length: int) -> dict[tuple, np.ndarray]:
+    """
+    Every kind of seam the two rings can write with no text looked at: a border X|Y of the seam ring and a run of
+    `length` signs of the word ring that begins with Y, with the turns at which one thread stands at both.
+    """
+    runs = blocks.runs_of(blocks.laid(word_blocks), False, length)
+    out = {}
+    for pair, on_seam in blocks.borders_of(seam_blocks).items():
+        for run, on_word in runs.items():
+            if len(run) == length and run[0] == pair[1]:
+                out[(pair, run)] = blocks.turns_of(on_seam, on_word)
+    return out
 
 
 def seams_of(which: str, length: int, mirror: bool = False) -> Seams:

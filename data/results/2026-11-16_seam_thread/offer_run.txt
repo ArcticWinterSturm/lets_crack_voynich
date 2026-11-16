@@ -1,0 +1,18 @@
+angles: ring 4 is counted from 288.40, ring 3 from 295.55 (the end of the last item). local turn t: the thread at the angle a of ring 4 stands at a + shift on ring 3, shift = t + 7.15
+all seam ring 4, word ring 3, 2 signs, kinds offered with no text | peak 12 at local turn 59 (shift 66.15), mean 3.7 | deals: peak 9.32 (7-13), at least as high 16/500
+all turns: seams written 196767, expected from the ends and the starts of words 194963, written / expected 1.009
+local turn 59 (shift 66.15): 12 kinds offered, 10 of them written by the text
+seam | written | expected
+y|da       |   938 |   847.1
+y|ot       |   775 |   761.4
+n|da       |   290 |   345.2
+r|ot       |   287 |   277.8
+l|ok       |   283 |   317.1
+y|tch      |   125 |   104.0
+r|od       |    47 |    31.8
+l|od       |    32 |    33.3
+s|da       |    23 |    65.9
+s|ych      |     8 |     6.5
+v|lo       |     0 |     0.0
+f|sy       |     0 |     0.0
+seams written 2808, expected 2790, written / expected 1.006

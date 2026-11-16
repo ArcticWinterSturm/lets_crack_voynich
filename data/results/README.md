@@ -9,7 +9,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327, I328 | `scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams` |
-| [seam_thread](2026-11-16_seam_thread/README.md) | — | kandidát, slabé: druhů švu je nejvíc při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) na čtyřech stránkách, v jazyce A i B zvlášť; proti rozdaným prstencům 0,6 až 2,2 %, zkoušeno osm kombinací. Nese to málo druhů švu a bez textu ta poloha na kresbě nevyčnívá. | I329 | `scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index` |
+| [seam_thread](2026-11-16_seam_thread/README.md) | — | ne: text tu polohu nepodporuje. Špička druhů švu při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) je vlastnost kresby: při něm leží nejvíc hranic prstence 4 nad stejným znakem prstence 3. Text z toho, co kresba nabízí, píše právě tolik, kolik dají samotné četnosti konců a začátků slov. | I329 | `scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer` |
 
 ## 2026-11-15
 

@@ -7,13 +7,13 @@ co = "Jedna nit pro šev i pro začátek slova: nit stojí na hranici dvou souse
 otazka = "Při kterém vzájemném pootočení prstenců 3 a 4 dá jedna nit šev na prstenci 4 a začátek dalšího slova na prstenci 3?"
 mira = "Pro každé pootočení: počet druhů švu (poslední znak slova + první dva nebo tři znaky dalšího), které pravidlo napíše, a počet míst v textu s těmi druhy. Špička přes pootočení a její ostrost (špička − průměr přes pootočení)."
 nula = "Položky prstenců, každá s mezerou před sebou, v novém pořadí (200 nebo 1 000 rozdání, týž kód); zvlášť obojí rozdané, jen prstenec 4 rozdaný, jen prstenec 3 rozdaný."
-kontrola = "Táž míra pro prstenec 4 s prstencem 1 (`turns_ring1_run.txt`) a pro zrcadlové pravidlo (`mirror_run.txt`); tatáž poloha hledaná bez textu (`index_run.txt`). Zasazený text není: je to hledání kandidáta polohy, ne verdikt o pravidle. Testy `tests/analysis/test_seam_thread.py`, `tests/box/wheel/test_blocks.py`."
-skript = "scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index"
+kontrola = "Co kresba nabízí bez textu a co dají samotné četnosti konců a začátků slov (`offer_run.txt`): rozhodující kontrola, míra jí neprošla. Dál táž míra pro prstenec 4 s prstencem 1 (`turns_ring1_run.txt`), zrcadlové pravidlo (`mirror_run.txt`) a poloha hledaná bez textu (`index_run.txt`). Testy `tests/analysis/test_seam_thread.py`, `tests/box/wheel/test_blocks.py`."
+skript = "scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer"
 commit = "viz git log"
-verdikt = "kandidát, slabé: druhů švu je nejvíc při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) na čtyřech stránkách, v jazyce A i B zvlášť; proti rozdaným prstencům 0,6 až 2,2 %, zkoušeno osm kombinací. Nese to málo druhů švu a bez textu ta poloha na kresbě nevyčnívá."
-vysledek = "Všechen text (34 214 slov), dva znaky: 10 druhů švu při místním pootočení 59 (při 60 devět, průměr přes pootočení 2,8), 2 808 míst v textu (průměr 546,6). Rozdané prstence (1 000): špička druhů 7,0 (4 až 10), aspoň tak vysoká u 6 z 1 000; jen prstenec 4 rozdaný 11 z 1 000, jen prstenec 3 rozdaný 22 z 1 000. Čtyři stránky 9 při 59, jazyk A 10 při 59, jazyk B 10 při 59 (ostrost 0 z 200 u všech tří). Po řádcích čtyř stránek při tom pootočení: z 1 001 švů 141 přečte aspoň dva znaky dalšího slova (průměr přes pootočení 23,8)."
+verdikt = "ne: text tu polohu nepodporuje. Špička druhů švu při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) je vlastnost kresby: při něm leží nejvíc hranic prstence 4 nad stejným znakem prstence 3. Text z toho, co kresba nabízí, píše právě tolik, kolik dají samotné četnosti konců a začátků slov."
+vysledek = "Všechen text (34 214 slov), dva znaky: kresba při místním pootočení 59 nabízí 12 druhů švu (nejvíc ze všech pootočení, průměr 3,7; aspoň 12 má 16 z 500 rozdání), text z nich píše 10 na 2 808 místech; ze samotných četností posledního znaku slova a prvních dvou znaků dalšího vychází 2 790 (poměr 1,006; přes všechna pootočení 1,009). Míra sama: 10 druhů při 59 (průměr přes pootočení 2,8), rozdané prstence špička 7,0 (4 až 10), aspoň tak vysoká u 6 z 1 000."
 fakta = ["I329"]
-soubory = ["turns_run.txt", "turns_ring1_run.txt", "kinds_run.txt", "nulls_run.txt", "mirror_run.txt", "lines_59_run.txt", "index_run.txt"]
+soubory = ["offer_run.txt", "turns_run.txt", "turns_ring1_run.txt", "kinds_run.txt", "nulls_run.txt", "mirror_run.txt", "lines_59_run.txt", "index_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka kola, 16. 11. 2026)"
 ```
@@ -29,6 +29,27 @@ Pravidlo: nit stojí na hranici dvou sousedních položek prstence 4, `X|Y` (X p
 Text: čtyři stránky v RemoteFoxově čtení (f66r, f58r, f49v, f85r1) a zbytek rukopisu v přepisu ZL po jazycích A a B. Lavice s vysokým znakem je čtená jako holý vysoký znak; slovo je jeho první čtení ve znacích kola.
 
 **Které číslo je který úhel.** Skript měří každý prstenec od jeho vlastního počátku, konce poslední položky: prstenec 4 od 288,40°, prstenec 3 od 295,55°. „Místní pootočení“ 59 je tedy rozdíl těch dvou místních úhlů. Na kole, jak je nakreslené, to znamená: **nit na úhlu a prstence 4 stojí na prstenci 3 na úhlu a + 66,15°** (59 + 295,55 − 288,40). Výpisy uvádějí oboje (`local turn 59 (shift 66.15)`); níž je „při 59“ vždy místní pootočení.
+
+**Kontrola, kterou to neprošlo** (`offer_run.txt`, všechen text, dva znaky, 500 rozdání). Dvě otázky: kolik druhů švu nabízí při každém pootočení sama kresba, bez textu (hranice `X|Y` prstence 4 nad během dvou znaků prstence 3, který začíná Y), a kolik míst by text napsal, kdyby se konec slova a začátek dalšího potkávaly jen podle svých četností (slov končících na X krát slov začínajících tím během, děleno počtem slov).
+
+- Kresba při místním pootočení 59 nabízí 12 druhů švu, nejvíc ze všech pootočení (průměr 3,7). Rozdané prstence mají špičku nabídky 9,32 (7 až 13); aspoň 12 jich má 16 z 500. Špička při 59 tedy stojí na kole už bez textu, a ani tam není silná: hledalo se přes 360 pootočení a dvě dvojice prstenců.
+- Text z těch 12 píše 10. Zbylé dva (`v|lo`, `f|sy`) text nemá vůbec.
+- Míst text píše 2 808, ze samotných četností vychází 2 790, poměr 1,006. Přes všechna pootočení dohromady 1,009.
+
+| šev | text píše | ze samotných četností |
+|---|---|---|
+| `-y da-` | 938 | 847,1 |
+| `-y ot-` | 775 | 761,4 |
+| `-n da-` | 290 | 345,2 |
+| `-r ot-` | 287 | 277,8 |
+| `-l ok-` | 283 | 317,1 |
+| `-y tch-` | 125 | 104,0 |
+| `-r od-` | 47 | 31,8 |
+| `-l od-` | 32 | 33,3 |
+| `-s da-` | 23 | 65,9 |
+| `-s ych-` | 8 | 6,5 |
+
+Text tedy nepíše švy, které to pootočení nabízí, častěji, než by je psal bez kola. Čísla níž jsou míra, jak vyšla; o poloze kola neříkají nic, co by neřekla kresba a četnosti znaků.
 
 **Špička** (`turns_run.txt`, 200 rozdání obou prstenců; „rozdané“ = průměr špičky a rozsah):
 
@@ -70,7 +91,7 @@ Dohromady 2 808 míst. Šest druhů začíná na prstenci 3 na začátku položk
 | jen prstenec 4 | 7,0 (4 až 11) | 11 z 1 000 | 1 356,0 (330 až 2 808) | 1 z 1 000 |
 | jen prstenec 3 | 7,4 (6 až 12) | 22 z 1 000 | 2 037,8 (1 367 až 2 997) | 4 z 1 000 |
 
-Špička potřebuje nakreslené pořadí obou prstenců; s kterýmkoli z nich rozdaným klesne.
+Špička míry potřebuje nakreslené pořadí obou prstenců; to sedí s tím, že ji dělá kresba.
 
 **Jedno pootočení po řádcích** (`lines_59_run.txt`, čtyři stránky, pootočení se nemění; zkouší se každé čtení slova): z 1 001 švů jich 315 stojí na některé hranici prstence 4, u 141 nit při pootočení 59 přečte na prstenci 3 aspoň dva znaky dalšího slova a u 47 aspoň tři. Kdyby si každý šev směl vybrat pootočení sám, šlo by nejvýš 253 a 152. Průměr přes pootočení je 23,8; nejlepší pootočení 59: 141, 60: 136, 61 a 62: 122, 110 až 112: 100.
 
@@ -97,21 +118,18 @@ Na řádku 26 je `alkey otey=4`: šev `y|o` stojí na hranici `sheky` · `oteeod
 
 ## Co to říká
 
-> ?? Hypotéza agentky kola, RemoteFox ji neschválil: prstenec 4 nese šev. Nit na hranici dvou jeho položek říká, čím předchozí slovo skončilo, a na prstenci 3 pod touž nití začíná další slovo.
+Poloha prstence 4 proti prstenci 3 z toho neplyne. Při pootočení o 66,15° leží na kresbě nejvíc hranic prstence 4 nad stejným znakem prstence 3 (tabulka „co leží proti čemu“ je popis kresby), ale text ty švy píše jen tolikrát, kolik dají četnosti znaků na konci a na začátku slov. Špička v počtu druhů proti rozdaným prstencům je špička nabídky kresby, ne textu.
 
-> ?? Hypotéza agentky kola, RemoteFox ji neschválil: kandidát vzájemné polohy prstenců 3 a 4. Prstenec 3 je proti nakreslenému stavu pootočený tak, že nit na úhlu a prstence 4 stojí na prstenci 3 na úhlu a + 66,15° (místní pootočení 59; při 60 je druhů devět).
-
-Je to první kandidát polohy dvou prstenců odvozený z textu. Drží v počtu druhů švu na čtyřech stránkách, v jazyce A i v jazyce B zvlášť, a potřebuje nakreslené pořadí položek obou prstenců.
+Hypotézy agentky kola „prstenec 4 nese šev, pod touž nití na prstenci 3 začíná další slovo“ a „prstenec 3 je proti prstenci 4 pootočený o 66,15°“ touhle kontrolou neprošly.
 
 **Meze:**
 
-- Zkoušeno osm kombinací (prstenec 4 s prstencem 1 nebo 3, dva nebo tři znaky, druhy nebo místa). Špička 0,6 až 2,2 % proti rozdaným prstencům (6, 11 a 22 z 1 000) je tedy slabší, než vypadá.
+- Kontrola proti četnostem je spočítaná pro dva znaky a všechen text; pro tři znaky a po částech textu ne.
+- Samotná nabídka kresby při 59 (12 druhů, 16 z 500 rozdání) je slabá odchylka po hledání přes 360 pootočení; bez textu podle začátků položek ta poloha nevyčnívá (50 z 1 000 do 3°, 718 z 1 000 do 1,5°).
+- Zkoušeno osm kombinací míry (prstenec 4 s prstencem 1 nebo 3, dva nebo tři znaky, druhy nebo místa).
 - Zrcadlové pravidlo při témž pootočení nedává nic: hodnota při 59 je 213. z 360 a špička je jinde (208).
-- Nese to málo druhů švu, hlavně `-y da-` (938) a `-y ot-` (775), dohromady 1 713 z 2 808 míst. Pravidlo pokrývá 141 z 1 001 švů čtyř stránek (14 %); švy před `q-`, `ch-`, `sh-` na hranicích prstence 4 nejsou.
-- V počtu míst v textu špička při 59 není všude: jazyk B se dvěma znaky ji má při 110, jazyk A se třemi při 299. Na všem textu se třemi znaky má počet míst aspoň tak vysokou špičku 34 z 200 rozdání.
-- Bez textu ta poloha na kresbě nevyčnívá (50 z 1 000 do 3°, 718 z 1 000 do 1,5°).
-- Polohu prstence 1 to neurčuje.
-- Zasazená kontrola není; míra hledá pootočení, o pravidle samotném neříká víc než nula s rozdanými prstenci.
+- Pravidlo pokrývá 141 z 1 001 švů čtyř stránek (14 %); švy před `q-`, `ch-`, `sh-` na hranicích prstence 4 nejsou.
+- V počtu míst v textu špička při 59 není všude: jazyk B se dvěma znaky ji má při 110, jazyk A se třemi při 299.
 - Slovo je v míře jen své první čtení; jen běhy do deseti znaků; nit smí stát kdekoli v mezeře mezi položkami a půl stupně za ní.
 
-**Soubory:** `turns_run.txt` (míra po textech, prstenec 4 + 3), `turns_ring1_run.txt` (prstenec 4 + 1), `kinds_run.txt` (druhy švu při špičce a co leží proti čemu, dva a tři znaky), `nulls_run.txt` (který prstenec špičku nese), `mirror_run.txt` (zrcadlové pravidlo), `lines_59_run.txt` (řádky čtyř stránek při jednom pootočení), `index_run.txt` (bez textu).
+**Soubory:** `offer_run.txt` (nabídka kresby, co text píše a co dají samotné četnosti), `turns_run.txt` (míra po textech, prstenec 4 + 3), `turns_ring1_run.txt` (prstenec 4 + 1), `kinds_run.txt` (druhy švu při špičce a co leží proti čemu, dva a tři znaky), `nulls_run.txt` (který prstenec špičku nese), `mirror_run.txt` (zrcadlové pravidlo), `lines_59_run.txt` (řádky čtyř stránek při jednom pootočení), `index_run.txt` (bez textu).

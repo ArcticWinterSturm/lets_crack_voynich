@@ -36,6 +36,13 @@ def test_two_kinds_of_seam_are_written_at_the_turn_where_both_threads_agree():
     assert kinds.max() == 2, "a seam with no border on the seam ring, or with a sign the word ring lacks, is never written"
 
 
+def test_the_drawing_offers_a_kind_of_seam_where_a_border_stands_over_a_run_that_begins_with_its_second_sign():
+    own = seam_thread.offered(SEAM_RING, WORD_RING, 2)
+
+    assert set(own) == {(("y", "d"), ("d", "a")), (("l", "o"), ("o", "k")), (("d", "l"), ("l", "o"))}, "o|y: the word ring has no y"
+    assert sum(own.values())[275] == 2 and sum(own.values())[315] == 1 and sum(own.values())[0] == 0
+
+
 def test_the_thread_reads_as_many_signs_of_the_next_word_as_the_word_ring_has_from_it():
     borders = blocks.borders_of(SEAM_RING)
     begins = blocks.runs_of(blocks.laid(WORD_RING), False)
