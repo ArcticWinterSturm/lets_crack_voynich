@@ -1,0 +1,69 @@
+# 2026-11-16 bench seam
+
+```toml
+jmeno = "bench_seam"
+datum = 2026-11-16
+co = "Slova, která v holém čtení začínají vysokým znakem (`k`, `t`, `p`, `f`), jsou psaná buď holá (`ty`, `tol`), nebo s vysokým znakem v lavici (`cthy`, `cthol`). Měří se, jestli volbu určuje šev: poslední znak předchozího slova v řádku."
+otazka = "Závisí lavice na začátku slova na tom, čím skončilo předchozí slovo?"
+mira = "Podíl slov s lavicí na začátku podle posledního znaku předchozího slova (`^` = první slovo řádku). Uvnitř vrstev (totéž holé slovo, táž stránka, obojí): počet slov s lavicí po daném znaku proti tomu, co dává vrstva, když lavice na šev nehledí (Mantel-Haenszel, z)."
+nula = "Podíl vrstvy samé. Záporné kontroly: totéž podle prvního znaku NÁSLEDUJÍCÍHO slova; totéž po zamíchání slov uvnitř každé stránky (200krát; šev zmizí, stránka zůstane)."
+kontrola = "Záporné kontroly výš jsou tiché. Opakování: jazyk A, jazyk B a čtyři stránky v RemoteFoxově čtení zvlášť. Testy `tests/analysis/test_bench_seam.py`. Zasazený text není: neměří se postup, ale vlastnost šifrového textu."
+skript = "scripts/analysis/kolo/bench_seam.py shares | within"
+commit = "viz git log"
+verdikt = "platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B."
+vysledek = "Jazyk A (1 623 slov začínajících vysokým znakem, 655 s lavicí): po `-n` 0,85, po `-s` 0,87, po `-r` 0,80, po `-l` 0,56, po `-y` 0,32, po `-o` 0,22, první v řádku 0,02 (5 z 294). Uvnitř téhož holého slova: první v řádku 3 proti 33,8 (z −9,5), po `-n` 132 proti 97,5 (z 7,9), po `-r` z 5,9, po `-y` z −6,0. Jazyk B (1 914, 130 s lavicí): po `-n` 0,45, po `-y` 0,08, první v řádku 0,01; uvnitř stránky po `-n` z 10,8, první v řádku z −6,3."
+fakta = ["I330"]
+soubory = ["shares_run.txt", "within_run.txt"]
+data_v_gitu = true
+vyplneno = "ručně (agentka kola, 16. 11. 2026)"
+```
+
+## Proč
+
+RemoteFox 14. 11.: „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“. Text píše táž slova obojím způsobem (`cthy` 94krát a `ty` 12krát, `cthol` 52 a `tol` 18, `ckhy` 27 a `ky` 19 v jazyce A). Kdyby lavice nesla stav, mělo by být vidět, na čem její volba závisí.
+
+## Co vyšlo
+
+Jazyk A, slova, která v holém čtení začínají vysokým znakem (`shares_run.txt`):
+
+| předchozí slovo končí na | s lavicí | holé | podíl s lavicí |
+|---|---|---|---|
+| `-s` | 27 | 4 | 0,87 |
+| `-n` | 165 | 29 | 0,85 |
+| `-r` | 117 | 29 | 0,80 |
+| `-l` | 97 | 76 | 0,56 |
+| `-y` | 193 | 404 | 0,32 |
+| `-o` | 34 | 119 | 0,22 |
+| nic (první slovo řádku) | 5 | 289 | 0,02 |
+
+Jazyk B má lavic na začátku slova málo (130 z 1 914), ale stejný směr: po `-n` 0,45 (30 z 67), po `-o` 0,17, po `-r` 0,15, po `-y` 0,08, po `-l` 0,03, první v řádku 0,01 (7 z 596). Čtyři stránky v RemoteFoxově čtení: 97 slov, 13 s lavicí; první v řádku 0 z 32, po `-y` 6 z 37, po `-l` 4 z 16, po `-r` 2 z 6.
+
+Uvnitř vrstev (`within_run.txt`; z, v závorce počet slov s lavicí proti očekávání vrstvy):
+
+| | jazyk A, totéž holé slovo | jazyk A, táž stránka | jazyk B, totéž holé slovo | jazyk B, táž stránka |
+|---|---|---|---|---|
+| první v řádku | −9,5 (3 proti 33,8) | −15,1 (5 proti 110,1) | −2,5 | −6,3 (7 proti 36,8) |
+| po `-n` | 7,9 (132 proti 97,5) | 11,8 (165 proti 93,3) | 6,0 | 10,8 (30 proti 6,2) |
+| po `-r` | 5,9 | 8,7 | 3,2 | 3,3 |
+| po `-s` | 3,8 | 4,1 | 2,2 | 1,5 |
+| po `-y` | −6,0 | −3,5 | −1,9 | 1,1 |
+| po `-o` | −2,4 | −3,7 | 3,5 | 2,9 |
+
+Uvnitř téhož slova a téže stránky zároveň je dat málo, směr drží (jazyk A: první v řádku −2,5, po `-n` 3,7, po `-y` −3,0).
+
+Záporné kontroly: podle prvního znaku následujícího slova je z většinou do 2 (nejvíc 3,8 u posledního slova řádku uvnitř stránky); po zamíchání slov na stránce je průměr z kolem nuly u všech znaků.
+
+## Co to říká
+
+Lavice na začátku slova není vlastnost slova ani stránky: totéž slovo na téže stránce je s lavicí po `-n` a holé po `-y`. Písař (postup) ji píše podle toho, čím skončil předtím, a první slovo řádku, které před sebou nic nemá, ji nedostane. Je to pravidlo se stavem přes šev, a silné: 85 % proti 2 %.
+
+> ?? Hypotéza agentky kola, RemoteFox ji neschválil: tohle je tvrdá podmínka pro každý postup se stavem. Po slově na `n`, `r`, `s` musí postup vydat vysoký znak v lavici, po `y`, `o` a na začátku řádku holý; dá se zadat jako síto před baterií jazyka.
+
+**Meze:**
+
+- Jen lavice na začátku slova. Lavice uprostřed slova (`chckhy`, `shckhy`, hlavně jazyk B) na okolí slova uvnitř dvojic nezávisí (sonda mimo repo, agentka kola 16. 11.) a tohle je nevysvětluje.
+- Jazyk A je přepis ZL; RemoteFoxovo čtení má jen 13 lavic na začátku slova, sedí směrem, na sílu nestačí.
+- Po `-l` je to půl na půl (0,56) a v jazyce B se `-l` a `-o` chovají jinak než v A; pravidlo „třída konce slova“ tedy není celé.
+- Neříká, co na kole odděluje `n`, `r`, `s` od `y`, `o`.
+
+**Soubory:** `shares_run.txt` (podíly po textech), `within_run.txt` (uvnitř vrstev, záporné kontroly).

@@ -1,0 +1,33 @@
+A: 1623 words that begin with a gallows (bare), 655 with the bench at the start
+   the word before ends in | with the bench | plain | share with the bench
+   y   |  193 |  404 | 0.32
+   ^   |    5 |  289 | 0.02
+   n   |  165 |   29 | 0.85
+   l   |   97 |   76 | 0.56
+   o   |   34 |  119 | 0.22
+   r   |  117 |   29 | 0.80
+   s   |   27 |    4 | 0.87
+   m   |    6 |    4 | 0.60
+   e   |    3 |    6 | 0.33
+   h   |    3 |    4 | 0.43
+   d   |    3 |    2 | 0.60
+   bare forms written both ways, bench/plain: ty 94/12 tol 52/18 tor 41/11 ky 27/19 key 26/7 kol 19/28 tar 14/5 taiin 12/16 teol 10/6 keey 8/22 kor 8/19 tal 6/6
+B: 1914 words that begin with a gallows (bare), 130 with the bench at the start
+   the word before ends in | with the bench | plain | share with the bench
+   y   |   54 |  599 | 0.08
+   ^   |    7 |  589 | 0.01
+   l   |   11 |  397 | 0.03
+   r   |   12 |   66 | 0.15
+   o   |   12 |   59 | 0.17
+   n   |   30 |   37 | 0.45
+   e   |    0 |   10 | 0.00
+   s   |    2 |    7 | 0.22
+   d   |    1 |    7 | 0.12
+   bare forms written both ways, bench/plain: tedy 12/40 tey 11/6 ky 8/11 ty 6/7
+pages: 97 words that begin with a gallows (bare), 13 with the bench at the start
+   the word before ends in | with the bench | plain | share with the bench
+   y   |    6 |   31 | 0.16
+   ^   |    0 |   32 | 0.00
+   l   |    4 |   12 | 0.25
+   r   |    2 |    4 | 0.33
+   bare forms written both ways, bench/plain: 
