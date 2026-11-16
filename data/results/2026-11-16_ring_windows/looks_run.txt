@@ -1,0 +1,16 @@
+ring | look | types only over a border | new orders: mean (range) | z | orders with at least as many
+ring 1 | as drawn                     |  362 |  233.1 (136-331) | z  3.00 | 0/200
+ring 1 | items in the other direction |  190 |  227.7 (117-382) | z -0.87 | 160/200
+ring 1 | signs in the other direction |  197 |  217.5 (106-360) | z -0.44 | 131/200
+ring 1 | without items of one sign    |  250 |  157.7 (81-257) | z  3.40 | 1/200
+ring 1 | items of one sign alone      |  108 |   69.0 (27-129) | z  2.03 | 8/200
+ring 3 | as drawn                     |  279 |  231.7 (160-374) | z  1.00 | 33/200
+ring 3 | items in the other direction |  249 |  241.1 (135-388) | z  0.16 | 80/200
+ring 3 | signs in the other direction |  171 |  182.0 (77-310) | z -0.23 | 113/200
+ring 3 | without items of one sign    |  206 |  179.7 (101-293) | z  0.73 | 44/200
+ring 3 | items of one sign alone      |   34 |   25.8 (6-55) | z  0.78 | 45/200
+ring 4 | as drawn                     |  132 |  141.7 (77-232) | z -0.30 | 121/200
+ring 4 | items in the other direction |  193 |  147.9 (61-223) | z  1.39 | 23/200
+ring 4 | signs in the other direction |  169 |  142.6 (65-248) | z  0.70 | 51/200
+ring 4 | without items of one sign    |   55 |   61.2 (27-96) | z -0.39 | 119/200
+ring 4 | items of one sign alone      |   48 |   53.2 (20-98) | z -0.35 | 128/200

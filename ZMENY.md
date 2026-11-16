@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 16. 11. 2026
 
-- 02:30 · **Pořadí položek na prstenci 1 je v textu vidět: okno, které nehledí na konec položky, napíše přes hranice sousedních položek víc slov než tentýž prstenec s položkami v jiném pořadí; slabé ano, s výhradou.** Všechen text 362 typů proti 233,1 (136 až 331), žádné z 200 pořadí; čtyři stránky 45 proti 24,2, jazyk A 187 proti 112,5, jazyk B 232 proti 148,2. Prstence 3 a 4 ne. Nesou to `l`·`shkeal` (`lshey`), `k`·`sher` (`kshy`), `oty`·`pchchy` (`ypchey`), `shkeal`·`dydas` (`qokaldy`), `o`·`rkedam` (`chor`). Meze: míra je slabá (133 zasazených typů dá z 1,6), běžný text stočený do kruhu dosáhne nejvýš 3,4 proti 3,9 prstence 1. → `scripts/analysis/kolo/ring_windows.py`, `scripts/box/wheel/windows.py`, `data/results/2026-11-16_ring_windows/`, FAKTA I327
+- 02:30 · **Pořadí položek na prstenci 1 je v textu vidět: okno, které nehledí na konec položky, napíše přes hranice sousedních položek víc slov než tentýž prstenec s položkami v jiném pořadí; slabé ano, s výhradou.** Všechen text 362 typů proti 233,1 (136 až 331), žádné z 200 pořadí; čtyři stránky 45 proti 24,2, jazyk A 187 proti 112,5, jazyk B 232 proti 148,2. Prstence 3 a 4 ne. Jen ve směru čtení: s položkami v opačném pořadí 190 proti 227,7. Nesou to `l`·`shkeal` (`lshey`), `k`·`sher` (`kshy`), `oty`·`pchchy` (`ypchey`), `shkeal`·`dydas` (`qokaldy`), `o`·`rkedam` (`chor`). Meze: míra je slabá (133 zasazených typů dá z 1,6), běžný text stočený do kruhu dosáhne nejvýš 3,4 proti 3,9 prstence 1. → `scripts/analysis/kolo/ring_windows.py`, `scripts/box/wheel/windows.py`, `data/results/2026-11-16_ring_windows/`, FAKTA I327
 
 ## 14. 11. 2026
 

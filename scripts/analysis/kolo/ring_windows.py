@@ -18,10 +18,13 @@ Control   `plant`: words written by windows over the borders of a secret order o
           words; the secret order must stand out by as many types as were added and the drawn one must not move.
           `text`: stretches of the running text laid into a circle as a ring (their words as items) and measured the
           same way: how far above its own new orders an ordinary text stands.
+Looks     `looks`: the same count for the ring read the other way round (the items in the other direction, or
+          every sign in the other direction), without its items of one sign, and for those items alone.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py count --words pages,A,B,all --rings 1,3,4 --orders 200
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py borders --words all --ring 1
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py looks --words all --rings 1,3,4 --orders 200
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py text --words all --stretches 40 --orders 40
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/ring_windows.py plant --words all --ring 1 --orders 100
 """
@@ -53,20 +56,21 @@ SHOWN = 8
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("count", "borders", "text", "plant"):
+    for name in ("count", "looks", "borders", "text", "plant"):
         command = commands.add_parser(name)
         command.add_argument("--words", default="all")
         command.add_argument("--orders", type=int, default=100)
         command.add_argument("--windows", type=int, default=2)
         command.add_argument("--longest", type=int, default=windows.LONGEST)
-    commands.choices["count"].add_argument("--rings", default="1,3,4")
+    for name in ("count", "looks"):
+        commands.choices[name].add_argument("--rings", default="1,3,4")
     for name in ("borders", "plant"):
         commands.choices[name].add_argument("--ring", type=int, default=1)
     commands.choices["text"].add_argument("--stretches", type=int, default=40)
     commands.choices["text"].add_argument("--ring", type=int, default=1)
     commands.choices["plant"].add_argument("--added", default="0,50,100,150")
     args = parser.parse_args()
-    {"count": count, "borders": show_borders, "text": text_as_ring, "plant": plant}[args.command](args)
+    {"count": count, "looks": looks, "borders": show_borders, "text": text_as_ring, "plant": plant}[args.command](args)
 
 
 def count(args: argparse.Namespace) -> None:
@@ -79,6 +83,24 @@ def count(args: argparse.Namespace) -> None:
             own, null = against_orders(items, types, args)
             print(f"   {which:5s} | ring {ring} | {len(own):4d} ({sum(one.count for one in own)}) | {describe(len(own), null, args.orders)}")
             print(f"         {' '.join(one.written for one in sorted(own, key=lambda one: -one.count)[:40])}")
+
+
+def looks(args: argparse.Namespace) -> None:
+    """The ring read another way: is it the drawn direction and are the items of one sign needed?"""
+    types = vocabulary(args.words)
+    print("ring | look | types only over a border | new orders: mean (range) | z | orders with at least as many")
+    for ring in [int(ring) for ring in args.rings.split(",")]:
+        items = windows.ring_items(ring)
+        ways = {
+            "as drawn": items,
+            "items in the other direction": list(reversed(items)),
+            "signs in the other direction": [tuple(reversed(item)) for item in reversed(items)],
+            "without items of one sign": [item for item in items if len(item) > 1],
+            "items of one sign alone": [item for item in items if len(item) == 1],
+        }
+        for name, order in ways.items():
+            own, null = against_orders(order, types, args)
+            print(f"ring {ring} | {name:28s} | {len(own):4d} | {describe(len(own), null, args.orders)}", flush=True)
 
 
 def show_borders(args: argparse.Namespace) -> None:
