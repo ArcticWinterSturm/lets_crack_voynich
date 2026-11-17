@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 17. 11. 2026
 
-- **03:26 Rodina `bench_sieve` doběhla celá** (298 995 krátkých programů se stavem proti pravidlu lavice I330). Jako celek nad nulou nestojí: sítem projde 0,0019 členů se stavem a 0,0030 členů s náhodným mířením. Po filtru ztráty písmen zbývá 21 členů, při jiném losu z nich obstojí jeden: krok „naproti, předchozí čtvrtina, o prstenec dovnitř, jeden znak“ se stavem „zobáček míří tam, kde leží právě opsaný kus“ píše lavici po `-n`, `-r`, `-s` v mediánu 0,81, po `-y`, `-o` 0,25 a první v řádku 0,05 (20 losů, směr ve 20 z 20; tentýž krok s náhodným mířením 4 z 20). O rukopisu to zatím neříká nic, baterií jazyka neprošel. Síto pouští i programy, které lavici skoro nepíšou; chce dolní mez. I331: [bench_sieve](data/results/2026-11-16_bench_sieve/README.md).
+- **03:26 Rodina `bench_sieve` doběhla celá** (298 995 krátkých programů, z toho 289 350 se stavem, proti pravidlu lavice I330). Jako celek nad nulou nestojí: sítem projde 0,0019 členů se stavem a 0,0030 členů s náhodným mířením. Po filtru ztráty písmen zbývá 21 členů, při jiném losu z nich obstojí jeden: krok „naproti, předchozí čtvrtina, o prstenec dovnitř, jeden znak“ se stavem „zobáček míří tam, kde leží právě opsaný kus“ píše lavici po `-n`, `-r`, `-s` v mediánu 0,81, po `-y`, `-o` 0,25 a první v řádku 0,05 (20 losů, směr ve 20 z 20; tentýž krok s náhodným mířením 4 z 20). O rukopisu to zatím neříká nic, baterií jazyka neprošel. Síto pouští i programy, které lavici skoro nepíšou; chce dolní mez. I331: [bench_sieve](data/results/2026-11-16_bench_sieve/README.md).
 - Oprava znění ve dvou README (13. a 14. 11.): slova knihy vznikají z položek kola, ne „kolo jako vzorek slov knihy“.
 
 ## 16. 11. 2026
