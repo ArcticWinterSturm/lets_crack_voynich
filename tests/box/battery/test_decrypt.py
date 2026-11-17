@@ -55,3 +55,31 @@ def test_dealt_keeps_lengths_slips_and_places():
     assert [None if w is None else len(w) for w in dealt.sections[0]] == [3, None, 2]
     assert sorted(x for w in dealt.sections[0] if w for x in w) == [1, 2, 3, 4, 4]
     assert dealt.sections[1] == [(5,)]
+
+
+def test_words_dealt_whole_keep_every_word_and_every_slip():
+    reading = decrypt.Reading([[(1, 2), None, (3,), (4, 5, 6)], [(7,), (8, 9), (10, 11)]])
+    null = reading.null("words", np.random.default_rng(1))
+
+    for words, dealt in zip(reading.sections, null.sections):
+        assert [w is None for w in words] == [w is None for w in dealt]
+        assert sorted(w for w in words if w) == sorted(w for w in dealt if w)
+    assert null.sections != reading.sections
+    with pytest.raises(ValueError):
+        reading.null("atoms", np.random.default_rng(1))
+
+
+def test_latin_in_its_order_stands_over_its_words_dealt_whole_and_shuffled_latin_does_not():
+    reading, _ = decrypt.latin_plant(1)
+    found = decrypt.measure(reading, null_draws=3, null="words").measured["C_latin"]
+    mixed = decrypt.measure(reading.dealt_words(np.random.default_rng(5)), null_draws=3, null="words").measured["C_latin"]
+
+    assert found.gain > 0.05
+    assert mixed.gain < found.gain / 2
+
+
+def test_one_key_for_every_section_leaves_the_starts_of_the_row_alone():
+    reading, _ = decrypt.latin_plant(1, shifts=(0, 0, 0))
+    solution = decrypt.solve(reading, restarts=1, kicks=2, shifts=False)
+
+    assert solution.shifts.tolist() == [0, 0, 0]

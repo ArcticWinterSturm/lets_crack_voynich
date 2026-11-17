@@ -31,6 +31,8 @@ Vstup všech: místa řady (0 = `o`, místo 1 řady, …, 16) po slovech a odsta
 
 Čísla času z `python -m box.battery time` (2. 11. 2026, x86): plant A bigram 1,29 ms, A trigram 2,16 ms, B 2 183 ms, d1 + d3 1,41 ms, d2 0,30 ms, E 8,32 ms, F 0,29 ms; šum stejně. Levnější řešič vrací méně (zasazená latina 500 písmen, 4 semena): 4 × 20 poruch 2,2 s 1,00 / 1,00 / 1,00 / 1,00; 2 × 8 0,53 s 0,09 až 0,85; 1 × 4 0,15 s 0,07 až 0,40. Proto B jen na top-k a d1 jako levné síto před ním.
 
+Druhá nula `measure(null="words")` (`Reading.dealt_words`, od 17. 11.): přečtená slova úseku celá, v novém pořadí. Co má slovo uvnitř, zůstane, zmizí jen to, co běží přes hranice slov. Čtení rukopisu stojí nad rozdanými místy u každého programu, který čte slova (tuhý vnitřek slov), nad celými slovy jen jazyk. `measure(shifts=False)`: jeden klíč pro všechny úseky, řešič nezkouší start řady na úsek (pro stroj, který posun nemá, a pro mnoho úseků).
+
 ## Kontrola (testy `tests/box/battery/test_decrypt.py`)
 
 - Zasazená latina (text plantu mimo modely, 500 písmen, 17 tříd, náhodná permutace na místa, tři odstavce v poměru slov f58r se startem řady 0 / 5 / 11): řešič vrací 1,00 písmen; C z > 5, d2 a E nad nulou; šum stejného tvaru ne.

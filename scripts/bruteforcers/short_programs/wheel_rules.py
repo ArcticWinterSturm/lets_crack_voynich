@@ -703,6 +703,27 @@ def read(ctx: Context, bound: Bound, rules: Rules, families: tuple[int, ...] = F
     return Reading(values, fams, words, turns)
 
 
+def read_from(ctx: Context, machine: core.Machine, start: int) -> tuple[float, list[tuple[int, ...] | None]]:
+    """
+    The page read back with the turn given, not chosen: every section starts with the beak on place `start` of the
+    row. machine: writer() of the rules, the program write() writes with (mode `write`, T = START at a section's
+    start), so a text is read by the very program that wrote it; a section per line is a member that starts every
+    line anew. The flat value summed over the sections, and per word its letters (None: a slip).
+
+    Raises:
+        ValueError: Rules with a column or an aim under qokar: their quarter is the reading's choice (read()).
+    """
+    c = machine.compiled
+    if set(c.holes) != {"START"} or "qz" in c.program.inputs:
+        raise ValueError("read_from reads rules whose only given is the start: no column, no aim under qokar")
+
+    text = ctx.text(c)
+    text.holes[:, c.holes.index("START")] = start
+    got = core.sections(machine, ctx.page.built.lattice, text, "best")
+    words = [None if got.letters[t] is None or got.way[t] == -2 else got.letters[t] for t in range(len(got.letters))]
+    return float(sum(got.section_value[first] for first in ctx.page.first_word)), words
+
+
 def value(ctx: Context, bound: Bound, rules: Rules, families: tuple[int, ...] = FAMILIES) -> float:
     """The fitness: per section the best family's flat value (bits), summed (no language, reading.FlatModel)."""
     per = [read_family(ctx, bound, rules, f)[0] for f in families]
