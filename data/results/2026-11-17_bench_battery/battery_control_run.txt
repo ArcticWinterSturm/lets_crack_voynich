@@ -1,0 +1,48 @@
+bench_sieve battery_control: q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line; the shape of Currier's language A (ZL), draw 16110
+Prediction (written before the run):
+  control     the member reads back the text it wrote: at least 0.95 of the words, the start it finds for a page
+              reads no worse than the start the page was written from, and at least 0.4 of the plain letters come
+              back (on the one page read while the command was built: 0.53; several plain letters write the same piece
+              at the same turn, so a reader with the same wheel cannot tell them apart and takes the first). The Latin of
+              the free substitution (C) stands over the places dealt (z >= 5.0) and over the words dealt whole
+              (z >= 3.0): the plain text runs across the words. The same text with the words of every page
+              shuffled: fewer words read (the state the word before left is gone) and C over the words dealt whole
+              below z 3.0; over the places dealt it may still stand (a word read is a stretch of Latin), that
+              is not required. The reference alphabets (A) and the dictionary tests of whole words (d1, d2) are not
+              expected to stand: the key is a random permutation and the plain text is not cut at its words.
+  manuscript  (only when the control holds) nothing is expected either way. A member that reads the manuscript as a
+              language stands over BOTH nulls and over the same base under aim:random and under no state; C over the
+              places dealt alone is the rigid inner order of the manuscript's words (short_programs.scoring), every
+              member that reads words has it. The forward sieve said the family as a whole does not stand over its
+              null, so the likeliest outcome is: the three members alike, none over the words dealt whole.
+written: 1557 lines, 11337 words, 40467 plain letters, lost 0.28, dead lines 0
+  oyddd dot a osd ddd osdy oads d dyd cfhaooch
+(a) the text read back: reads 1.000 of 11337 words, 40467 letters, flat value -171772 bits, 59 different starts over 114 pages
+    plain letters given back 0.511; the start found is the start written from on 113 of 114 pages, reads worse than it on 0
+  the substitution: 1:i 2:b 3:g 4:x 5:u 6:c 7:d 8:n 9:t 10:s 11:k 12:a 13:b 14:e 15:b 16:l 17:o
+  test                                       value       dealt       z       words       z
+  A trigram navarro                      -10650.9134   -19138.3577   35.62   -15431.1628   22.76
+  A trigram latin                        -25279.2864   -24364.9733   -3.10   -25167.9031   -0.40
+  C Latin bits per letter                  -4.3527     -4.4718   12.33     -4.4410    4.98
+  d1 isomorphs in the dictionary            0.8745      0.8980   -4.63      0.8745     nan
+  d2 alphagrams in the dictionary           0.3692      0.4943   -4.11      0.5180   -5.97
+  E letters inside Latin forms              0.4215      0.5030   -2.11      0.4778   -1.66
+  E split bits per letter                  -5.9116     -5.7860   -0.09     -5.6651   -1.78
+(b) the same text, the words of every page shuffled: reads 0.737 of 11337 words, 28811 letters, flat value -258699 bits, 30 different starts over 114 pages
+  the substitution: 1:s 2:b 3:k 4:x 5:a 6:i 7:u 8:e 9:c 10:e 11:x 12:t 13:x 14:i 15:p 16:n 17:o
+  test                                       value       dealt       z       words       z
+  A trigram friulian / northitalian      10597.5737   5839.9399   24.49   -12265.3388   11.51
+  A trigram latin                        -19628.5773   -14109.9130  -23.46   -18441.3581   -6.52
+  C Latin bits per letter                  -4.8195     -4.5180  -21.97     -4.6765   -2.46
+  d1 isomorphs in the dictionary            0.8866      0.9457  -17.80      0.8866     nan
+  d2 alphagrams in the dictionary           0.4847      0.4162    3.59      0.4372    2.22
+  E letters inside Latin forms              0.3599      0.2963    5.01      0.3701   -0.48
+  E split bits per letter                  -5.8685     -6.6765   16.86     -6.5453    2.19
+  ok   words read 1.000 >= 0.95
+  ok   the start found reads worse than the true one on 0 pages
+  ok   plain letters back 0.511 >= 0.4
+  ok   C over the places dealt z 12.3 >= 5.0
+  ok   C over the words dealt whole z 5.0 >= 3.0
+  ok   shuffled: C over the words dealt whole z -2.5 < 3.0
+control holds
+1767 s on one core; peak 153 MB

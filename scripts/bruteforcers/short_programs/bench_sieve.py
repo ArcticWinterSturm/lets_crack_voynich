@@ -53,6 +53,27 @@ Control   `control`: the planted member (the rule written into an aim:table by c
 Merges    nothing: a bench [X] is written cXh, every other unit as it stands; a numbered sign at the end of a word is
           none of n, r, s, y, o.
 
+Battery   (`battery`, `battery_control`; RemoteFox 16 Nov 2026: "mame nejaky ty baterie testu co poznaj jazyk, muzeme se
+          dostat v dohledny dobe do bodu kdy budeme moct zkouset programy co lusti kolo?") a member that passes the
+          sieve forward is one property matched; here the manuscript is read BACK by the member and the reading goes
+          through box.battery (decrypt.measure).
+  Reading   wheel_rules.read_from: the member's own writing program (the machine written_text writes with), a page
+            line by line (reset `line`: every line a section) or whole (`page`), the start of the page one of the 68
+            places of the row, the one whose reading has the highest flat value (the page's setting is the reader's
+            key, as the draw's start is the writer's). A word the member cannot write there is a slip (None).
+  Words     the manuscript's words of box.sources with every reading they have (lattices.chains_of, bench units too:
+            cth is the bench [t] or the signs as written), ZL for a language, RemoteFox's reading for the four pages.
+  Measure   the share of words read; the battery's tests on the places read, a page a section, one key for the book
+            (no start of the row per section: the member has none).
+  Nulls     by the same code, of the same reading: `dealt` (a page's places dealt among its read words) and `words`
+            (a page's read words, whole, in a new order). The manuscript's words have a rigid inner order, so a
+            reading of it stands over `dealt` whatever the program reads; a language has to stand over `words` too.
+  Beside    the same base under aim:random and under no state, through the same code: what a member reads and scores
+            with a state that means nothing, or none.
+  Control   `battery_control`: a text of the manuscript's shape written by the member itself (no filler, no slips of
+            the scribe) is read back (the words read, the plain letters given back) and stands over both nulls; the
+            same text with the words of every page shuffled does not stand over `words`.
+
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py list
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py control
@@ -60,6 +81,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py jobs > bench_sieve_jobs.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py summary pool/bench_sieve_*.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --members 'q1+thread4+item|sign_bench|f0|aim:last.near|line'
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py battery_control --member 'q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line'
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py battery --text A --members 'q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line;q1+opposite+prev2+below+sign|sign_bench|f0|aim:random|line;q1+opposite+prev2+below+sign|sign_bench|f0|off|line'
 """
 
 from __future__ import annotations
@@ -81,6 +104,7 @@ from box import job
 from box import report
 from box import sources
 from vm2 import lattices
+from box.battery import decrypt
 from box.language import bench_seam as bs
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
@@ -109,6 +133,13 @@ SHOWN = 20
 CONFIRM_SEEDS = 3
 CONFIRM_SHUFFLES = 20
 CONTROL_BASES = 5
+TEXTS = ("A", "B", "pages")
+LEAST_LETTERS = 50
+LEAST_WORDS_READ = 0.95
+LEAST_LETTERS_BACK = 0.4
+LEAST_Z_DEALT = 5.0
+LEAST_Z_WORDS = 3.0
+BATTERY_SHOWN = ("A_best", "A_latin", "C_latin", "d1", "d2", "E_covered", "E_bits")
 PLANT_PROGRAMS = ("q1+thread4+bench2+item", "q1+below+bench2+item", "q2+thread4+bench2+item", "q1+thread4+bench2+sign")
 SECONDS_PER_BASE = 300.0  # one x86 core: 11 bases of two parts run side by side, 16 Nov 2026 (alone 106 to 358 s)
 PREDICTION = """\
@@ -126,6 +157,25 @@ Prediction (written before the run on the family):
             nothing is expected of it either way."""
 
 
+BATTERY_PREDICTION = f"""\
+Prediction (written before the run):
+  control     the member reads back the text it wrote: at least {LEAST_WORDS_READ} of the words, the start it finds for a page
+              reads no worse than the start the page was written from, and at least {LEAST_LETTERS_BACK} of the plain letters come
+              back (on the one page read while the command was built: 0.53; several plain letters write the same piece
+              at the same turn, so a reader with the same wheel cannot tell them apart and takes the first). The Latin of
+              the free substitution (C) stands over the places dealt (z >= {LEAST_Z_DEALT}) and over the words dealt whole
+              (z >= {LEAST_Z_WORDS}): the plain text runs across the words. The same text with the words of every page
+              shuffled: fewer words read (the state the word before left is gone) and C over the words dealt whole
+              below z {LEAST_Z_WORDS}; over the places dealt it may still stand (a word read is a stretch of Latin), that
+              is not required. The reference alphabets (A) and the dictionary tests of whole words (d1, d2) are not
+              expected to stand: the key is a random permutation and the plain text is not cut at its words.
+  manuscript  (only when the control holds) nothing is expected either way. A member that reads the manuscript as a
+              language stands over BOTH nulls and over the same base under aim:random and under no state; C over the
+              places dealt alone is the rigid inner order of the manuscript's words (short_programs.scoring), every
+              member that reads words has it. The forward sieve said the family as a whole does not stand over its
+              null, so the likeliest outcome is: the three members alike, none over the words dealt whole."""
+
+
 def main() -> None:
     args = parse_args()
     {
@@ -136,6 +186,8 @@ def main() -> None:
         "control": control,
         "confirm": confirm,
         "cost": cost,
+        "battery": battery,
+        "battery_control": battery_control,
     }[args.command](args)
 
 
@@ -162,7 +214,15 @@ def parse_args() -> argparse.Namespace:
     checker.add_argument("--shuffles", type=int, default=CONFIRM_SHUFFLES)
     timer = commands.add_parser("cost", help="seconds a base on this machine, over a sample of the list")
     timer.add_argument("--bases", type=int, default=12)
-    for command in (runner, checker):
+    back = commands.add_parser("battery", help="the manuscript read back by members, the readings through box.battery")
+    back.add_argument("--members", required=True, help="names of members, separated by ;")
+    back.add_argument("--text", choices=TEXTS, default=LANGUAGE, help="a language of ZL, or `pages`: the four pages in RemoteFox's reading")
+    planted = commands.add_parser("battery_control", help="a text written by the member read back and through box.battery, and shuffled")
+    planted.add_argument("--member", required=True)
+    for command in (back, planted):
+        command.add_argument("--limit", type=int, default=0, help="only the first pages (a probe of the time)")
+        command.add_argument("--null-draws", type=int, default=decrypt.NULL_DRAWS)
+    for command in (runner, checker, planted):
         command.add_argument("--seed", type=int, default=DRAW_SEED)
     return parser.parse_args()
 
@@ -301,6 +361,7 @@ def written_text(world: World, bound: wr.Bound, family: int, rules: wr.Rules, re
     machine = wr.writer(world.universe, bound, family, rules)
     rng = random.Random(draw.seed)
     lines: bs.Lines = []
+    plain: list[list[tuple[int, ...]]] = []
     at = left_out = written = dead = 0
     for (page, rows), drawn_start in zip(shape.pages, draw.starts):
         start = int(reset.removeprefix(LINE_AT)) if reset.startswith(LINE_AT) else drawn_start
@@ -333,7 +394,8 @@ def written_text(world: World, bound: wr.Bound, family: int, rules: wr.Rules, re
             left_out += made.left_out
             turn = made.turns[-1]
             lines.append([(wr.eva(wr.units_written(word)), page) for word in made.sections[0]])
-    return Text(lines, left_out / max(1, left_out + written), dead)
+            plain.append(made.truth[0])
+    return Text(lines, left_out / max(1, left_out + written), dead, plain)
 
 
 def draw_of(bound: wr.Bound, family: int, shape: Shape, seed: int) -> Draw:
@@ -601,6 +663,147 @@ def cost(args: argparse.Namespace) -> None:
     print(f"the list: {len(listed)} bases, {len(listed) * members} members, {len(listed) * mean / 3600:.1f} core-hours on this machine")
 
 
+def battery(args: argparse.Namespace) -> None:
+    """Command battery (module): the manuscript read back by every member, each reading against its two nulls."""
+    began = time.time()
+    world = World.built()
+    members = [member_named(name) for name in args.members.split(";") if name]
+    reading = "zl" if args.text in ("A", "B") else None
+    print(sources.banner(bs.manuscript_words(args.text)[0][0]), flush=True)
+    print(f"{JOB} battery: {'ZL, Currier language ' + args.text if reading else 'the pages ' + ', '.join(bs.PAGES) + ' in the reading of RemoteFox'}", flush=True)
+    print(BATTERY_PREDICTION, flush=True)
+    pages = manuscript_pages(args.text)[: args.limit or None]
+    print(f"{len(pages)} pages, {sum(len(lines) for _, lines in pages)} lines, {sum(len(line) for _, lines in pages for line in lines)} words", flush=True)
+    progress = report.Progress(report.job_name(), total=len(members) * len(pages), part="battery", unit="page")
+    reader = Reader(world, pages)
+    rows = []
+    for base, rules, reset in members:
+        name = member_name(base, rules, reset)
+        started = time.time()
+        back = reader.read_back(base, rules, reset, progress)
+        print(f"member {name}", flush=True)
+        print(f"  {back.line()}; {time.time() - started:.0f} s", flush=True)
+        rows.append((name, back, measured(back.reading, args.null_draws)))
+        print(battery_lines(rows[-1][2]), flush=True)
+    progress.finish()
+    print("side by side (z over the places dealt / over the words dealt whole):")
+    for name, back, found in rows:
+        print(f"  {name}: words read {back.words_read:.3f}; " + side_by_side(found))
+    print(spent(began))
+
+
+def battery_control(args: argparse.Namespace) -> None:
+    """Command battery_control (module): the member's own text read back and scored, and the same text shuffled."""
+    began = time.time()
+    world = World.built()
+    base, rules, reset = member_named(args.member)
+    name = member_name(base, rules, reset)
+    print(f"{JOB} battery_control: {name}; the shape of Currier's language {LANGUAGE} (ZL), draw {args.seed}", flush=True)
+    print(BATTERY_PREDICTION, flush=True)
+    shape = shape_of(LANGUAGE)
+    if args.limit:
+        shape = Shape(shape.pages[: args.limit])
+    bound = bound_of(world, base)
+    draw = draw_of(bound, base.family, shape, args.seed)
+    text = written_text(world, bound, base.family, rules, reset, shape, draw)
+    print(f"written: {len(text.lines)} lines, {sum(map(len, text.lines))} words, {sum(len(word) for line in text.plain for word in line)} plain letters, lost {text.lost:.2f}, dead lines {text.dead}", flush=True)
+    print("  " + " ".join(written for written, _ in text.lines[0]), flush=True)
+    progress = report.Progress(report.job_name(), total=2 * len(shape.pages), part="battery_control", unit="page")
+
+    pages = written_pages(text.lines)
+    back = Reader(world, pages).read_back(base, rules, reset, progress)
+    truth = Reader(world, pages).read_back(base, rules, reset, None, starts={page: start for (page, _), start in zip(shape.pages, draw.starts)})
+    letters = letters_back(back.reading, text)
+    worse = sum(found < true - 1e-6 for found, true in zip(back.values, truth.values))
+    same = sum(back.starts[page] == truth.starts[page] for page, _ in pages)
+    print(f"(a) the text read back: {back.line()}", flush=True)
+    print(f"    plain letters given back {letters:.3f}; the start found is the start written from on {same} of {len(pages)} pages, reads worse than it on {worse}", flush=True)
+    found = measured(back.reading, args.null_draws)
+    print(battery_lines(found), flush=True)
+
+    shuffled = Reader(world, written_pages(bs.shuffled(text.lines, random.Random(args.seed)))).read_back(base, rules, reset, progress)
+    progress.finish()
+    print(f"(b) the same text, the words of every page shuffled: {shuffled.line()}", flush=True)
+    mixed = measured(shuffled.reading, args.null_draws)
+    print(battery_lines(mixed), flush=True)
+
+    c = {null: found[null].measured["C_latin"].z for null in decrypt.NULLS}
+    checks = {
+        f"words read {back.words_read:.3f} >= {LEAST_WORDS_READ}": back.words_read >= LEAST_WORDS_READ,
+        f"the start found reads worse than the true one on {worse} pages": worse == 0,
+        f"plain letters back {letters:.3f} >= {LEAST_LETTERS_BACK}": letters >= LEAST_LETTERS_BACK,
+        f"C over the places dealt z {c['dealt']:.1f} >= {LEAST_Z_DEALT}": c["dealt"] >= LEAST_Z_DEALT,
+        f"C over the words dealt whole z {c['words']:.1f} >= {LEAST_Z_WORDS}": c["words"] >= LEAST_Z_WORDS,
+        f"shuffled: C over the words dealt whole z {mixed['words'].measured['C_latin'].z:.1f} < {LEAST_Z_WORDS}": mixed["words"].measured["C_latin"].z < LEAST_Z_WORDS,
+    }
+    for check, holds in checks.items():
+        print(f"  {'ok  ' if holds else 'FAIL'} {check}")
+    print(f"control {'holds' if all(checks.values()) else 'DOES NOT HOLD'}")
+    print(spent(began))
+
+
+def spent(began: float) -> str:
+    return f"{time.time() - began:.0f} s on one core; peak {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB"
+
+
+def measured(reading: decrypt.Reading, null_draws: int) -> dict[str, decrypt.Battery] | None:
+    """The battery on a reading against each of its nulls (one key for the book); None: too little read to score."""
+    if reading.letters() < LEAST_LETTERS:
+        return None
+    return {null: decrypt.measure(reading, null_draws=null_draws, shifts=False, null=null) for null in decrypt.NULLS}
+
+
+def battery_lines(found: dict[str, decrypt.Battery] | None) -> str:
+    if found is None:
+        return f"  fewer than {LEAST_LETTERS} letters read: nothing to score"
+
+    dealt, words = (found[null] for null in decrypt.NULLS)
+    lines = [f"  the substitution: {dealt.solution.table()}", f"  {'test':38s} {'value':>9s}   {'dealt':>9s} {'z':>7s}   {'words':>9s} {'z':>7s}"]
+    for key in BATTERY_SHOWN:
+        a, b = dealt.measured[key], words.measured[key]
+        if a.name != b.name:
+            lines.append(f"  {a.name:38s} {a.value:9.4f}   {float(np.mean(a.nulls)):9.4f} {a.z:7.2f}")
+            lines.append(f"  {b.name:38s} {b.value:9.4f}   {'':9s} {'':7s}   {float(np.mean(b.nulls)):9.4f} {b.z:7.2f}")
+            continue
+
+        lines.append(f"  {a.name:38s} {a.value:9.4f}   {float(np.mean(a.nulls)):9.4f} {a.z:7.2f}   {float(np.mean(b.nulls)):9.4f} {b.z:7.2f}")
+    return "\n".join(lines)
+
+
+def side_by_side(found: dict[str, decrypt.Battery] | None) -> str:
+    if found is None:
+        return "nothing to score"
+    return "; ".join(f"{key} {found['dealt'].measured[key].z:.1f} / {found['words'].measured[key].z:.1f}" for key in ("C_latin", "E_covered", "A_latin", "d1"))
+
+
+def letters_back(reading: decrypt.Reading, text: Text) -> float:
+    """The share of the plain letters of a written text that its reading gives back, word by word (a slip gives none)."""
+    read = [word for section in reading.sections for word in section]
+    plain = [word for line in text.plain for word in line]
+    if len(read) != len(plain):
+        raise ValueError(f"{len(read)} words read of a text of {len(plain)} words")
+
+    good = sum(a == b for got, true in zip(read, plain) if got is not None and len(got) == len(true) for a, b in zip(got, true))
+    return good / max(1, sum(map(len, plain)))
+
+
+def manuscript_pages(which: str) -> Pages:
+    """The manuscript's pages (bench_seam.manuscript_words), every word in every reading it has."""
+    return pages_of([[(lattices.chains_of(word, bench_units=True), word.page) for word in line] for line in bs.manuscript_words(which)])
+
+
+def written_pages(lines: bs.Lines) -> Pages:
+    """The pages of a written text, a word read as the manuscript's are (its EVA spelling into units, bench units too)."""
+    return pages_of([[(lattices.chains_of_spellings((written,), bench_units=True), page) for written, page in line] for line in lines])
+
+
+def pages_of(lines: list[list[tuple[list, str]]]) -> Pages:
+    pages: dict[str, list] = {}
+    for line in lines:
+        pages.setdefault(line[0][1], []).append([word for word, _ in line])
+    return list(pages.items())
+
+
 def listed_bases() -> list[str]:
     """The bases: out of the file of the code bundle when this code made it, else enumerated here (minutes)."""
     try:
@@ -683,9 +886,74 @@ class Draw:
 
 @dataclass(frozen=True)
 class Text:
+    """A written text: its lines, the share of plain letters left out, the lines that took none, the plain letters per word."""
+
     lines: bs.Lines
     lost: float
     dead: int
+    plain: list[list[tuple[int, ...]]]
+
+
+Pages = list[tuple[str, list[list[list[lattices.Chain]]]]]
+
+
+class Reader:
+    """Pages to be read back by members: what the VM reads them under, built once per way a member starts its lines."""
+
+    def __init__(self, world: World, pages: Pages) -> None:
+        self.world = world
+        self.pages = pages
+        self.contexts: dict[bool, list[wr.Context]] = {}
+
+    def contexts_of(self, by_line: bool) -> list[wr.Context]:
+        """Per page its words as the member's sections: every line one (the member starts a line anew), or the page."""
+        if by_line not in self.contexts:
+            made = []
+            for _, lines in self.pages:
+                sections = lines if by_line else [[word for line in lines for word in line]]
+                rows = [[0] * len(line) for line in lines] if by_line else [[k for k, line in enumerate(lines) for _ in line]]
+                made.append(wr.Context.of(self.world.universe, sections, rows))
+            self.contexts[by_line] = made
+        return self.contexts[by_line]
+
+    def read_back(self, base: Base, rules: wr.Rules, reset: str, progress: report.Progress | None, starts: dict[str, int] | None = None) -> ReadBack:
+        """
+        Every page read by the member's writing program from each of the 68 starts (from the one of `line@T`, or of
+        `starts`, alone), the best by the flat value kept (the first of equals).
+        """
+        bound = bound_of(self.world, base)
+        machine = wr.writer(self.world.universe, bound, base.family, rules)
+        tried = [int(reset.removeprefix(LINE_AT))] if reset.startswith(LINE_AT) else list(range(wr.FAMILY))
+        sections, values, chosen = [], [], {}
+        for (page, _), ctx in zip(self.pages, self.contexts_of(reset != "page")):
+            value, words, start = max(
+                (wr.read_from(ctx, machine, start) + (start,) for start in ([starts[page]] if starts else tried)),
+                key=lambda got: got[0],
+            )
+            sections.append(words)
+            values.append(value)
+            chosen[page] = start
+            if progress is not None:
+                progress.advance(1, page)
+        return ReadBack(decrypt.Reading(sections), values, chosen)
+
+
+@dataclass
+class ReadBack:
+    """Pages read back by a member: the reading (a page a section), per page its flat value and the start chosen."""
+
+    reading: decrypt.Reading
+    values: list[float]
+    starts: dict[str, int]
+
+    @property
+    def words_read(self) -> float:
+        words = [word for section in self.reading.sections for word in section]
+        return sum(word is not None for word in words) / max(1, len(words))
+
+    def line(self) -> str:
+        words = sum(map(len, self.reading.sections))
+        return f"reads {self.words_read:.3f} of {words} words, {self.reading.letters()} letters, flat value {sum(self.values):.0f} bits, {len(set(self.starts.values()))} different starts over {len(self.starts)} pages"
 
 
 @dataclass(frozen=True)

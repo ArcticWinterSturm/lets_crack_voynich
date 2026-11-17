@@ -28,7 +28,10 @@ Cascade   every test is cheaper than the next and runs on the top-k of the one b
      over finalists: on ~100 words of f58r it is sparse; it reads the corpora, so not on the pool).
 Null      every test by the same code on the reading dealt (dealt()): the places of a section dealt among its read
           words, the words' lengths, the slips and the sections kept. A test's gain = text minus null; z against the
-          spread of the nulls' differences (pairs of null draws, median / MAD as lang_power).
+          spread of the nulls' differences (pairs of null draws, median / MAD as lang_power). measure(null="words"):
+          the read words of a section, whole, in a new order (dealt_words()): what a word holds inside stays, only
+          what runs across words goes. A reading of the manuscript stands over `dealt` whatever the program (its words
+          have a rigid inner order, short_programs.scoring); over `words` only an order across words does.
 """
 
 from __future__ import annotations
@@ -50,6 +53,7 @@ from box.plaintext import latin17
 NP = latin17.NPLACE
 TRANSFORMS = np.array([[(d * (p - s)) % NP for p in range(NP)] for d in (1, -1) for s in range(NP)])
 ORDERS = ("bigram", "trigram")
+NULLS = ("dealt", "words")
 MIN_WORD = 3
 UNKNOWN_BITS = -10.0
 LONGEST_FORM = 16
@@ -113,6 +117,24 @@ class Reading:
                 at += len(w)
             out.append(row)
         return Reading(out)
+
+    def dealt_words(self, rng: np.random.Generator) -> Reading:
+        """The null `words`: a section's read words, whole, dealt among the places of its read words, the slips kept."""
+        out = []
+        for words in self.sections:
+            read = [w for w in words if w is not None]
+            order = iter(rng.permutation(len(read)).tolist())
+            out.append([None if w is None else read[next(order)] for w in words])
+        return Reading(out)
+
+    def null(self, kind: str, rng: np.random.Generator) -> Reading:
+        """
+        Raises:
+            ValueError: A null that is none of NULLS.
+        """
+        if kind not in NULLS:
+            raise ValueError(f"a null is one of {NULLS}, not {kind!r}")
+        return self.dealt(rng) if kind == "dealt" else self.dealt_words(rng)
 
 
 @dataclass
@@ -517,22 +539,34 @@ class Battery:
     split: Segments
 
 
-def measure(reading: Reading, null_draws: int = NULL_DRAWS, seed: int = SEED, restarts: int = RESTARTS, kicks: int = KICKS, language: str | None = None, pairs: bool = False) -> Battery:
+def measure(
+    reading: Reading,
+    null_draws: int = NULL_DRAWS,
+    seed: int = SEED,
+    restarts: int = RESTARTS,
+    kicks: int = KICKS,
+    language: str | None = None,
+    pairs: bool = False,
+    shifts: bool = True,
+    null: str = "dealt",
+) -> Battery:
     """
     The whole cascade on one reading (no top-k here: the caller chose this reading). A: the trigram ratio of the best
     language (or `language`) and of Latin; B/C: the Latin log-likelihood per letter after the solver; D: d1 d2 d3;
-    each on the reading and on null_draws dealt nulls with the same code.
+    each on the reading and on null_draws nulls (`null`, one of NULLS) with the same code. shifts: the solver may
+    start the row anew in every section (off where the sections share one key, and where they are many: the solver
+    tries every start of every section against every other).
     """
     lang = models.languages17()
     rng = streams.np_rng(SEED, "null", seed)
-    nulls = [reading.dealt(rng) for _ in range(null_draws)]
+    nulls = [reading.null(null, rng) for _ in range(null_draws)]
     seconds: dict[str, float] = {}
     out: dict[str, Measured] = {}
 
     started = time.perf_counter()
     text_a = languages(reading, "trigram", lang)[0].sum(0)
     language_rng = streams.np_rng(SEED, "language null", seed)
-    null_a = np.array([languages(reading.dealt(language_rng), "trigram", lang)[0].sum(0) for _ in range(LANGUAGE_NULLS)])
+    null_a = np.array([languages(reading.null(null, language_rng), "trigram", lang)[0].sum(0) for _ in range(LANGUAGE_NULLS)])
     seconds["A"] = (time.perf_counter() - started) / (1 + LANGUAGE_NULLS)
     z_by_language = np.array([z_against(text_a[j], null_a[:, j]) for j in range(len(lang.names))])
     k = lang.index(language) if language else int(np.nanargmax(z_by_language))
@@ -541,8 +575,8 @@ def measure(reading: Reading, null_draws: int = NULL_DRAWS, seed: int = SEED, re
     out["A_latin"] = Measured("A trigram latin", float(text_a[latin_k]), null_a[:, latin_k].tolist())
 
     started = time.perf_counter()
-    solution = solve(reading, restarts, kicks, seed)
-    null_solutions = [solve(n, restarts, kicks, seed + 1 + j) for j, n in enumerate(nulls)]
+    solution = solve(reading, restarts, kicks, seed, shifts)
+    null_solutions = [solve(n, restarts, kicks, seed + 1 + j, shifts) for j, n in enumerate(nulls)]
     seconds["B"] = (time.perf_counter() - started) / (1 + null_draws)
     out["C_latin"] = Measured("C Latin bits per letter", solution.per_letter, [s.per_letter for s in null_solutions])
 

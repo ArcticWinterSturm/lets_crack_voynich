@@ -116,6 +116,12 @@ def shuffled(lines: Lines, rng: random.Random) -> Lines:
 @functools.cache
 def manuscript(which: str) -> Lines:
     """The lines of `A`, `B` (ZL, Currier's languages) or `pages` (RemoteFox's reading of four pages)."""
+    return [[(word.written, word.page) for word in line] for line in manuscript_words(which)]
+
+
+@functools.cache
+def manuscript_words(which: str) -> list[list[sources.Word]]:
+    """The lines of manuscript() as the words of box.sources, each with every reading it has."""
     if which == "pages":
         words = [word for page in PAGES for word in sources.words(page=page)]
     elif which in ("A", "B"):
@@ -127,7 +133,7 @@ def manuscript(which: str) -> Lines:
     for word in words:
         if word.written:
             lines[(word.page, word.line)].append(word)
-    return [[(word.written, word.page) for word in sorted(line, key=lambda word: word.index)] for line in lines.values()]
+    return [sorted(line, key=lambda word: word.index) for line in lines.values()]
 
 
 def bare(written: str) -> str:

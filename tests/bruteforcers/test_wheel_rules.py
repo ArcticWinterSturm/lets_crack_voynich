@@ -237,3 +237,30 @@ def test_a_written_word_in_eva_and_the_turn_after_every_word(world):
     assert all(wr.eva(wr.units_written(word)) for word in made.sections[0])
     again = wr.write(universe, bound, FAMILY, rules, [[2, 3, 2, 4]], [[0, 0, 0, 0]], plain, [start], random.Random(1), machine=wr.writer(universe, bound, FAMILY, rules))
     assert again.sections == made.sections
+
+
+def test_a_text_reads_back_from_the_start_it_was_written_from(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, PROGRAM)
+    plain = [int(x) for x in pl.latin_letters(600)]
+    rules = wr.Rules(aim="last.ahead")
+    machine = wr.writer(universe, bound, 3, rules)
+    start = int(np.flatnonzero(bound.alive(3))[0])
+    rows = [[3, 2, 4, 3], [2, 3, 3]]
+    made = [wr.write(universe, bound, 3, rules, [row], [[0] * len(row)], plain[k * 200 :], [start], random.Random(1), machine=machine) for k, row in enumerate(rows)]
+    ctx = wr.Context.of(universe, [one.sections[0] for one in made], [[0] * len(row) for row in rows])
+
+    value, words = wr.read_from(ctx, machine, start)
+
+    assert all(word is not None for word in words)
+    assert [len(word) for word in words] == [len(true) for one in made for true in one.truth[0]]
+    assert value >= max(wr.read_from(ctx, machine, other)[0] for other in range(wr.FAMILY))
+
+
+def test_read_from_refuses_rules_whose_quarter_the_reading_chooses(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, PROGRAM)
+    ctx = wr.Context.of(universe, [[]], [[]])
+
+    with pytest.raises(ValueError):
+        wr.read_from(ctx, wr.writer(universe, bound, FAMILY, wr.Rules(column="aim")), 0)

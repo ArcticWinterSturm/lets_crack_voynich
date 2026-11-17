@@ -88,3 +88,53 @@ def test_a_row_reads_back_from_its_record(planted):
     row = bz.Row("q1+thread4+item|sign_bench|f0|aim:last.near|line", bs.profile_of(planted[4].lines), 0.151, 2)
 
     assert bz.Row.of_record(row.as_record()) == row and row.kind == bz.STATE and row.rules_and_reset == "aim:last.near|line"
+
+
+CANDIDATE = "q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line"
+
+
+@pytest.fixture(scope="module")
+def written(world):
+    base, rules, reset = bz.member_named(CANDIDATE)
+    bound = bz.bound_of(world, base)
+    shape = bz.Shape(bz.shape_of(bz.LANGUAGE).pages[:2])
+    draw = bz.draw_of(bound, base.family, shape, bz.DRAW_SEED)
+    return shape, draw, bz.written_text(world, bound, base.family, rules, reset, shape, draw)
+
+
+def test_a_written_text_keeps_the_plain_letters_of_every_word(written):
+    _, _, text = written
+
+    assert [len(line) for line in text.plain] == [len(line) for line in text.lines]
+    assert all(word for line in text.plain for word in line)
+
+
+def test_a_member_reads_back_the_text_it_wrote(world, written):
+    shape, draw, text = written
+    base, rules, reset = bz.member_named(CANDIDATE)
+    reader = bz.Reader(world, bz.written_pages(text.lines))
+
+    back = reader.read_back(base, rules, reset, None)
+    truth = reader.read_back(base, rules, reset, None, starts={page: start for (page, _), start in zip(shape.pages, draw.starts)})
+
+    assert back.words_read == truth.words_read == 1.0
+    assert all(found >= true - 1e-6 for found, true in zip(back.values, truth.values))
+    assert bz.letters_back(truth.reading, text) > 0.3
+    assert [len(section) for section in back.reading.sections] == [sum(map(len, rows)) for _, rows in shape.pages]
+
+
+def test_the_text_of_a_member_with_a_state_reads_worse_without_the_state(world, written):
+    _, _, text = written
+    base, rules, reset = bz.member_named(CANDIDATE)
+    reader = bz.Reader(world, bz.written_pages(text.lines))
+
+    assert sum(reader.read_back(base, wr.Rules(), reset, None).values) < sum(reader.read_back(base, rules, reset, None).values)
+
+
+def test_the_manuscript_comes_in_pages_of_lines_with_every_reading_of_a_word():
+    pages = bz.manuscript_pages("pages")
+
+    assert [page for page, _ in pages] == bs.PAGES
+    assert sum(len(line) for _, lines in pages for line in lines) == len([word for line in bs.manuscript("pages") for word in line])
+    assert all(chains for _, lines in pages for line in lines for chains in line)
+

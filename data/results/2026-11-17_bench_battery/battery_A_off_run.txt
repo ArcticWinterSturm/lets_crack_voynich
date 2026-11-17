@@ -1,0 +1,34 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+bench_sieve battery: ZL, Currier language A
+Prediction (written before the run):
+  control     the member reads back the text it wrote: at least 0.95 of the words, the start it finds for a page
+              reads no worse than the start the page was written from, and at least 0.4 of the plain letters come
+              back (on the one page read while the command was built: 0.53; several plain letters write the same piece
+              at the same turn, so a reader with the same wheel cannot tell them apart and takes the first). The Latin of
+              the free substitution (C) stands over the places dealt (z >= 5.0) and over the words dealt whole
+              (z >= 3.0): the plain text runs across the words. The same text with the words of every page
+              shuffled: fewer words read (the state the word before left is gone) and C over the words dealt whole
+              below z 3.0; over the places dealt it may still stand (a word read is a stretch of Latin), that
+              is not required. The reference alphabets (A) and the dictionary tests of whole words (d1, d2) are not
+              expected to stand: the key is a random permutation and the plain text is not cut at its words.
+  manuscript  (only when the control holds) nothing is expected either way. A member that reads the manuscript as a
+              language stands over BOTH nulls and over the same base under aim:random and under no state; C over the
+              places dealt alone is the rigid inner order of the manuscript's words (short_programs.scoring), every
+              member that reads words has it. The forward sieve said the family as a whole does not stand over its
+              null, so the likeliest outcome is: the three members alike, none over the words dealt whole.
+114 pages, 1557 lines, 11337 words
+member q1+opposite+prev2+below+sign|sign_bench|f0|off|line
+  reads 0.241 of 11337 words, 8436 letters, flat value -419879 bits, 12 different starts over 114 pages; 79 s
+  the substitution: 1:t 2:b 3:d 4:p 5:e 6:c 7:u 8:s 9:a 10:r 11:b 12:i 13:q 14:n 15:p 16:o 17:m
+  test                                       value       dealt       z       words       z
+  A trigram francoitalian                 841.8725   -1184.8174   25.47
+  A trigram mhg                          2099.5452                       1911.8723    3.12
+  A trigram latin                         525.5174   -1372.5410   11.84    427.2189    1.56
+  C Latin bits per letter                  -3.7947     -4.4689   18.64     -3.8402    0.76
+  d1 isomorphs in the dictionary            0.9867      0.9492    5.40      0.9867     nan
+  d2 alphagrams in the dictionary           0.6430      0.4298    6.69      0.6533   -0.17
+  E letters inside Latin forms              0.3841      0.2189    5.63      0.3466    0.32
+  E split bits per letter                  -6.6443     -7.2985    5.07     -6.7705    0.31
+side by side (z over the places dealt / over the words dealt whole):
+  q1+opposite+prev2+below+sign|sign_bench|f0|off|line: words read 0.241; C_latin 18.6 / 0.8; E_covered 5.6 / 0.3; A_latin 11.8 / 1.6; d1 5.4 / nan
+540 s on one core; peak 138 MB
