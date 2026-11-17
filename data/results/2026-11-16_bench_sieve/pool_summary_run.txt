@@ -1,0 +1,68 @@
+1072 checkpoints (0 unfinished), 3215 bases; language A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294)
+  state 539 of 289350 members pass (0.0019); 21 of them lose at most 0.30 of the plain letters
+  null  19 of 6430 members pass (0.0030); 0 of them lose at most 0.30 of the plain letters
+  off   2 of 3215 members pass (0.0006); 0 of them lose at most 0.30 of the plain letters
+passes by rules and reset: turn:word:1,aim:plain.q4|line 3, aim:place|line 3, aim:lastrow.ahead|line 2, turn:word:1,aim:plain.q1|line 2, aim:plain.q3|page 2, turn:word:1,aim:place|line 1, turn:word:1,aim:last.same|page 1, turn:word:1,aim:lastrow.same|page 1, aim:last.ahead|line 1, aim:last.same|line 1, aim:lastrow.same|line 1, turn:word:1,aim:plain.q3|page 1, turn:word:67,aim:place|line 1, turn:word:67,aim:lastrow.near|line 1
+the members that pass and lose at most 0.30, nearest to language A first (at most 40 of 21):
+  passes 0.049 q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line: after n, r, s 0.87 (55/63) | after y, o 0.30 (77/260) | first in a line 0.02 (3/154); lost 0.28, dead lines 0
+  passes 0.249 q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.70 (135/193) | after y, o 0.26 (98/380) | first in a line 0.09 (21/240); lost 0.25, dead lines 0
+  passes 0.325 q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line: after n, r, s 0.63 (126/199) | after y, o 0.26 (102/395) | first in a line 0.10 (23/234); lost 0.25, dead lines 0
+  passes 0.411 q3+find4+run|sign_bench|f2|aim:last.same|line: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); lost 0.20, dead lines 0
+  passes 0.411 q3+find4+run|sign_bench|f2|aim:lastrow.same|line: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); lost 0.20, dead lines 0
+  passes 0.422 q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.58 (173/300) | after y, o 0.16 (24/151) | first in a line 0.04 (8/205); lost 0.26, dead lines 0
+  passes 0.682 q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line: after n, r, s 0.33 (200/604) | after y, o 0.16 (7/45) | first in a line 0.05 (9/181); lost 0.29, dead lines 0
+  passes 0.835 q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line: after n, r, s 0.22 (58/264) | after y, o 0.09 (22/236) | first in a line 0.03 (5/169); lost 0.27, dead lines 0
+  passes 0.904 q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line: after n, r, s 0.17 (55/315) | after y, o 0.06 (9/147) | first in a line 0.01 (3/229); lost 0.30, dead lines 0
+  passes 0.960 q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line: after n, r, s 0.12 (35/282) | after y, o 0.05 (11/205) | first in a line 0.01 (3/205); lost 0.26, dead lines 0
+  passes 0.960 q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line: after n, r, s 0.12 (35/282) | after y, o 0.05 (11/205) | first in a line 0.01 (3/205); lost 0.26, dead lines 0
+  passes 1.011 q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page: after n, r, s 0.11 (9/83) | after y, o 0.03 (11/431) | first in a line 0.01 (1/124); lost 0.28, dead lines 0
+  passes 1.025 q1+below+run|sign_bench|f1|aim:lastrow.ahead|line: after n, r, s 0.08 (117/1501) | after y, o 0.04 (10/277) | first in a line 0.01 (3/225); lost 0.27, dead lines 0
+  passes 1.045 q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page: after n, r, s 0.07 (14/214) | after y, o 0.03 (10/306) | first in a line 0.01 (1/105); lost 0.28, dead lines 0
+  passes 1.079 q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line: after n, r, s 0.07 (97/1320) | after y, o 0.00 (0/65) | first in a line 0.00 (0/205); lost 0.30, dead lines 0
+  passes 1.116 q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line: after n, r, s 0.04 (8/221) | after y, o 0.00 (0/230) | first in a line 0.00 (0/209); lost 0.30, dead lines 0
+  passes 1.116 q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line: after n, r, s 0.04 (8/221) | after y, o 0.00 (0/230) | first in a line 0.00 (0/209); lost 0.30, dead lines 0
+  passes 1.119 q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page: after n, r, s 0.03 (21/629) | after y, o 0.00 (0/853) | first in a line 0.00 (0/380); lost 0.22, dead lines 0
+  passes 1.119 q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page: after n, r, s 0.03 (21/629) | after y, o 0.00 (0/853) | first in a line 0.00 (0/380); lost 0.22, dead lines 0
+  passes 1.126 q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.02 (22/942) | after y, o 0.00 (1/322) | first in a line 0.00 (0/217); lost 0.30, dead lines 0
+  passes 1.153 q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page: after n, r, s 0.00 (0/880) | after y, o 0.00 (0/59) | first in a line 0.00 (0/378); lost 0.26, dead lines 0
+the nearest 40 of every member, passing first:
+  passes 0.049 q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line: after n, r, s 0.87 (55/63) | after y, o 0.30 (77/260) | first in a line 0.02 (3/154); lost 0.28, dead lines 0
+  passes 0.094 q3+opposite+next2+thread4+item|sign_bench|f0|turn:word:67,aim:plain.q2|line: after n, r, s 0.82 (32/39) | after y, o 0.31 (25/81) | first in a line 0.09 (26/282); lost 0.49, dead lines 46
+  passes 0.095 q1+find4+find1+thread4+sign|sign_bench|f0|turn:word:67,aim:plain.q4|line: after n, r, s 0.74 (388/521) | after y, o 0.31 (75/245) | first in a line 0.02 (4/193); lost 0.59, dead lines 224
+  passes 0.162 q2+opposite+thread4+item|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.76 (84/110) | after y, o 0.28 (111/401) | first in a line 0.08 (22/263); lost 0.47, dead lines 0
+  passes 0.176 q2+thread4+item|sign_bench|f0|turn:word:1,aim:place|line: after n, r, s 0.80 (16/20) | after y, o 0.22 (21/94) | first in a line 0.08 (22/272); lost 0.48, dead lines 0
+  passes 0.176 q2+thread4+item|sign_bench|f0|turn:word:1,aim:plain.q2|line: after n, r, s 0.80 (16/20) | after y, o 0.22 (21/94) | first in a line 0.08 (22/272); lost 0.48, dead lines 0
+  passes 0.183 q2+opposite+next2+below+sign|sign_bench|f1|turn:word:67,aim:place|line: after n, r, s 0.77 (44/57) | after y, o 0.25 (14/55) | first in a line 0.09 (19/209); lost 0.55, dead lines 16
+  passes 0.185 q3+find4+find1+thread3+item|sign_bench|f2|turn:word:67,aim:plain.q1|line: after n, r, s 0.71 (115/163) | after y, o 0.28 (35/125) | first in a line 0.05 (11/213); lost 0.52, dead lines 0
+  passes 0.204 q3+find4+find1+thread3+run|sign_bench|f2|turn:word:67,aim:plain.q1|line: after n, r, s 0.69 (101/146) | after y, o 0.33 (41/123) | first in a line 0.05 (10/203); lost 0.52, dead lines 0
+  passes 0.211 q3+find1+opposite+thread3+item|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.73 (52/71) | after y, o 0.20 (24/120) | first in a line 0.01 (2/229); lost 0.49, dead lines 0
+  passes 0.230 q3+thread4+item|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.88 (134/153) | after y, o 0.41 (55/133) | first in a line 0.09 (28/302); lost 0.47, dead lines 0
+  passes 0.230 q3+thread4+item|sign_bench|f0|turn:word:67,aim:plain.q3|line: after n, r, s 0.88 (134/153) | after y, o 0.41 (55/133) | first in a line 0.09 (28/302); lost 0.47, dead lines 0
+  passes 0.236 q3+find1+opposite+find3+run|sign_bench|f0|turn:word:67,aim:plain.q4|line: after n, r, s 0.99 (174/176) | after y, o 0.29 (27/93) | first in a line 0.08 (23/272); lost 0.38, dead lines 0
+  passes 0.238 q1+find1+find4+opposite+item|sign_bench|f2|turn:word:67,aim:plain.q2|line: after n, r, s 0.78 (267/343) | after y, o 0.16 (99/608) | first in a line 0.06 (25/413); lost 0.61, dead lines 0
+  passes 0.249 q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.70 (135/193) | after y, o 0.26 (98/380) | first in a line 0.09 (21/240); lost 0.25, dead lines 0
+  passes 0.253 q1+find1+thread3+run|sign_bench|f1|aim:plain.q1|line: after n, r, s 0.70 (33/47) | after y, o 0.22 (10/45) | first in a line 0.06 (14/240); lost 0.48, dead lines 0
+  passes 0.275 q1+thread4+item|sign_bench|f0|aim:place|line: after n, r, s 0.68 (54/79) | after y, o 0.23 (44/192) | first in a line 0.07 (25/363); lost 0.46, dead lines 0
+  passes 0.275 q1+thread4+item|sign_bench|f0|aim:plain.q1|line: after n, r, s 0.68 (54/79) | after y, o 0.23 (44/192) | first in a line 0.07 (25/363); lost 0.46, dead lines 0
+  passes 0.289 q3+opposite+prev2+thread4+item|sign_bench|f0|aim:place|line: after n, r, s 0.93 (165/177) | after y, o 0.43 (118/275) | first in a line 0.08 (17/211); lost 0.64, dead lines 113
+  passes 0.292 q3+find4+prev4+opposite+item|sign_bench|f0|aim:place|line: after n, r, s 0.68 (17/25) | after y, o 0.20 (62/311) | first in a line 0.05 (8/151); lost 0.81, dead lines 329
+  passes 0.294 q3+find1+opposite+thread3+run|sign_bench|f0|turn:word:67,aim:place|line: after n, r, s 0.66 (40/61) | after y, o 0.20 (21/106) | first in a line 0.00 (1/231); lost 0.49, dead lines 0
+  passes 0.297 q2+opposite+prev2+thread4+sign|sign_bench|f0|aim:place|line: after n, r, s 1.00 (21/21) | after y, o 0.26 (11/43) | first in a line 0.10 (3/30); lost 0.65, dead lines 1219
+  passes 0.301 q2+opposite+opposite2+thread4+item|sign_bench|f0|aim:place|line: after n, r, s 0.63 (26/41) | after y, o 0.29 (273/933) | first in a line 0.11 (27/248); lost 0.61, dead lines 21
+  passes 0.310 q4+find4+prev4+opposite+item|sign_bench|f0|aim:place|line: after n, r, s 0.74 (26/35) | after y, o 0.10 (36/343) | first in a line 0.04 (9/227); lost 0.81, dead lines 263
+  passes 0.315 q3+opposite+prev2+below+item|sign_bench|f1|turn:word:1,aim:place|line: after n, r, s 0.56 (120/214) | after y, o 0.26 (82/311) | first in a line 0.02 (5/236); lost 0.53, dead lines 4
+  passes 0.325 q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line: after n, r, s 0.63 (126/199) | after y, o 0.26 (102/395) | first in a line 0.10 (23/234); lost 0.25, dead lines 0
+  passes 0.332 q3+opposite+thread4+item|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.58 (35/60) | after y, o 0.27 (48/180) | first in a line 0.06 (20/314); lost 0.46, dead lines 0
+  passes 0.349 q3+find1+opposite+thread3+item|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.58 (96/166) | after y, o 0.22 (27/122) | first in a line 0.00 (1/232); lost 0.64, dead lines 8
+  passes 0.383 q4+opposite+next2+thread4+item|sign_bench|f0|turn:word:67,aim:plain.q2|line: after n, r, s 0.60 (240/403) | after y, o 0.23 (91/398) | first in a line 0.09 (29/326); lost 0.50, dead lines 3
+  passes 0.383 q3+find4+next4+above+item|sign_bench|f3|aim:lastrow.near|page: after n, r, s 0.77 (20/26) | after y, o 0.00 (0/27) | first in a line 0.00 (0/23); lost 0.70, dead lines 801
+  passes 0.389 q3+opposite+prev2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q1|line: after n, r, s 0.68 (41/60) | after y, o 0.07 (3/46) | first in a line 0.02 (3/199); lost 0.49, dead lines 29
+  passes 0.396 q1+find1+find4+opposite+sign|sign_bench|f0|turn:word:67,aim:last.ahead|page: after n, r, s 0.57 (26/46) | after y, o 0.25 (29/118) | first in a line 0.09 (9/102); lost 0.64, dead lines 817
+  passes 0.396 q1+find1+find4+opposite+sign|sign_bench|f0|turn:word:67,aim:lastrow.ahead|page: after n, r, s 0.57 (26/46) | after y, o 0.25 (29/118) | first in a line 0.09 (9/102); lost 0.64, dead lines 817
+  passes 0.400 q4+find1+find4+opposite+item|sign_bench|f0|aim:plain.q2|page: after n, r, s 0.91 (21/23) | after y, o 0.00 (0/41) | first in a line 0.00 (0/27); lost 0.70, dead lines 1456
+  passes 0.402 q2+find1+opposite+thread4+item|sign_bench|f1|turn:word:1,aim:plain.q4|line: after n, r, s 0.58 (52/89) | after y, o 0.16 (41/251) | first in a line 0.03 (10/317); lost 0.57, dead lines 0
+  passes 0.410 q4+opposite+prev2+below+sign|sign_bench|f1|turn:word:67,aim:place|line: after n, r, s 0.63 (50/79) | after y, o 0.11 (49/450) | first in a line 0.03 (7/211); lost 0.47, dead lines 0
+  passes 0.411 q3+find4+run|sign_bench|f2|aim:last.same|line: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); lost 0.20, dead lines 0
+  passes 0.411 q3+find4+run|sign_bench|f2|aim:lastrow.same|line: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); lost 0.20, dead lines 0
+  passes 0.414 q4+find1+thread4+bench2+sign|bench2|f0|aim:plain.q3|line: after n, r, s 0.56 (111/197) | after y, o 0.23 (35/155) | first in a line 0.08 (20/237); lost 0.52, dead lines 1
+  passes 0.422 q3+find4+next4+above+item|sign_bench|f3|aim:lastrow.near|line: after n, r, s 0.73 (57/78) | after y, o 0.00 (0/59) | first in a line 0.00 (0/78); lost 0.73, dead lines 628

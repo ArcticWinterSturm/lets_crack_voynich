@@ -4,6 +4,11 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 17. 11. 2026
+
+- **03:26 Rodina `bench_sieve` doběhla celá** (298 995 krátkých programů se stavem proti pravidlu lavice I330). Jako celek nad nulou nestojí: sítem projde 0,0019 členů se stavem a 0,0030 členů s náhodným mířením. Po filtru ztráty písmen zbývá 21 členů, při jiném losu z nich obstojí jeden: krok „naproti, předchozí čtvrtina, o prstenec dovnitř, jeden znak“ se stavem „zobáček míří tam, kde leží právě opsaný kus“ píše lavici po `-n`, `-r`, `-s` v mediánu 0,81, po `-y`, `-o` 0,25 a první v řádku 0,05 (20 losů, směr ve 20 z 20; tentýž krok s náhodným mířením 4 z 20). O rukopisu to zatím neříká nic, baterií jazyka neprošel. Síto pouští i programy, které lavici skoro nepíšou; chce dolní mez. `data/results/2026-11-16_bench_sieve/README.md`.
+- Oprava znění ve dvou README (13. a 14. 11.): slova knihy vznikají z položek kola, ne „kolo jako vzorek slov knihy“.
+
 ## 16. 11. 2026
 
 - 16:50 · **Lavice na začátku slova (I330) je síto programů písaře a první rodina se stavem přes šev je připravená pro hrubou sílu; kontrola prošla, rodina neběžela (nerozhodnuto).** Program napíše dopředu text ve tvaru jazyka A a text jde sítem. Zasazený člen (pravidlo vepsané do tabulky zobáčku) projde 1,00 / 0,00 / 0,00 a je první z 559 členů, zamíchaný 0 z 20, týž program bez stavu ne, nula 0 z 12. Rodina: 3 215 základů × 93 členů, asi 270 jádro-hodin. Lokální vzorek 14 základů: sítem prošly 4 z 1 302 členů, všechny se zobáčkem na znak otevřeného písmene, žádný stabilně (při jiném klíči 2 ze 6, 1 ze 4, 1 ze 4 losů; zamíchané 0 z 280). Dostavba: `wheel_rules.bind(book=)` skládá pokyny z `instructions.py` se stavem, `Written.turns`, `wheel_rules.eva`. [bench_sieve](data/results/2026-11-16_bench_sieve/README.md), `scripts/bruteforcers/short_programs/bench_sieve.py`.

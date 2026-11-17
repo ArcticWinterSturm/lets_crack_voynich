@@ -85,3 +85,46 @@ Síto pozná program, který pravidlo píše, a odmítne tentýž program bez st
 - Volba písaře (`bench_row`, `sign_bench_any`, kvadrant `any`), operace se stavem prstence a tabulky v rodině nejsou.
 
 **Soubory:** `control_run.txt` (kontrola), `local_part0000_run.txt`, `local_part0311_run.txt` a jejich `.json` (dva díly), `local_summary_run.txt` (souhrn dílů), `confirm_first_run.txt`, `confirm_local_run.txt` (jiné losy a zamíchání). Job soubor `data/bench_sieve_jobs.txt` (1 072 řádků), seznam základů `scripts/bench_sieve.json`.
+
+## Běh celé rodiny (17. 11. 2026, `pool_summary_run.txt`, `pool_summary_all_run.txt`)
+
+Všech 1 072 dílů doběhlo (3 215 základů, 298 995 členů, jedna registrace). Jazyk A pro srovnání: po `-n`, `-r`, `-s` 0,83, po `-y`, `-o` 0,30, první v řádku 0,02.
+
+| skupina | prošlo sítem | podíl | z toho se ztrátou písmen do 0,30 |
+|---|---|---|---|
+| se stavem | 539 z 289 350 | 0,0019 | 21 |
+| nula (`aim:random`) | 19 z 6 430 | 0,0030 | 0 |
+| bez stavu (`off`) | 2 z 3 215 | 0,0006 | 0 |
+
+**Rodina jako celek nestojí nad nulou:** náhodné míření projde sítem častěji než členy se stavem. Nula u filtru ztráty nic neříká (při podílu rodiny by z 6 430 nulových členů vyšlo 0,5).
+
+**Síto je děravé na programy, které lavici skoro nepíšou.** Podmínky síta jsou poměry, takže projde i člen s podíly 0,02 / 0,00 / 0,00. Z 21 členů má 15 po `-n`, `-r`, `-s` podíl pod 0,35; ty se rukopisu nepodobají a rozhoduje u nich vzdálenost, ne „prošel“. Příští verze síta potřebuje dolní mez podílu po `-n`, `-r`, `-s`.
+
+## Potvrzení (`pool_confirm_run.txt`, `pool_confirm_top_run.txt`)
+
+21 členů, každý třikrát s jiným losem, každý text 20× se zamíchanými slovy stránek: zamíchaný text projde 2× z 1 260. Při jiném losu ale 19 z 21 členů projde jen v tom losu, ve kterém je běh našel (1 ze 3). Dvakrát ze tří projdou dva; jeden z nich lavici skoro nepíše (0,02 / 0,00 / 0,00).
+
+Zbývá jeden člen: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`. Na 20 losech (5 zamíchání každý):
+
+| člen | po `-n`, `-r`, `-s` (medián, rozsah) | po `-y`, `-o` | první v řádku | víc po `-n`, `-r`, `-s` než po `-y`, `-o` | prošel sítem |
+|---|---|---|---|---|---|
+| `…+sign`, `aim:place`, řádek | 0,81 (0,13 až 0,88) | 0,25 (0,03 až 0,51) | 0,05 (0,01 až 0,11) | 20 z 20 | 11 z 20 |
+| `…+item`, `aim:place`, řádek | 0,53 (0,04 až 0,85) | 0,33 (0,00 až 0,64) | 0,04 (0,01 až 0,09) | 18 z 20 | 3 z 20 |
+| `…+sign`, `aim:random` (nula) | 0,02 (0,00 až 0,10) | 0,04 (0,01 až 0,06) | 0,04 (0,01 až 0,09) | 4 z 20 | 0 z 20 |
+| `…+sign`, bez stavu | 0,01 (0,00 až 0,05) | 0,07 (0,00 až 0,15) | 0,03 (0,01 až 0,09) | 1 z 20 | 0 z 20 |
+
+Zamíchaný text neprošel ani jednou ze 400. Ztráta písmen 0,17 až 0,30 (medián 0,26).
+
+**Co ten člen dělá.** Krok: od místa písmene naproti přes střed, tentýž znak na prstenci 2 v předchozí čtvrtině, o prstenec dovnitř, opíše se jeden znak. Lavice: na instrukci se znak řady pod nití napíše v lavici (`sign_bench`). Stav: `aim:place`, zobáček se po každém kusu namíří tam, kde právě opsaný kus na kole leží; na začátku řádku se stav vrací.
+
+**Co to říká.** Směr pravidla I330 (lavice po `-n`, `-r`, `-s` často, po `-y`, `-o` zřídka, na začátku řádku skoro nikdy) jde napsat jedním krátkým programem se stavem, a to stavem, který je „kam míří zobáček po posledním opsaném kusu“. Stejný krok s náhodným mířením nebo bez stavu to nedělá, takže to nese stav, ne krok. Drží to při jiných losech, takže to není výběr jednoho šťastného textu.
+
+**Meze.** Je to jeden člen z 289 350 a nejlepší z nich: že existuje, je čekané; nové je jen to, že drží při jiných losech a jeho nula ne. Podíly kolísají (v 9 z 20 losů sítem neprojde). Program ztrácí čtvrtinu písmen. O rukopisu to zatím neříká nic: neprošel baterií jazyka a nikdo nezkoušel, jestli píše slova knihy. Síto měří jen lavici na začátku slova.
+
+**Soubory:** `pool_summary_run.txt` (filtr ztráty 0,30), `pool_summary_all_run.txt` (bez filtru), `pool_confirm_run.txt` (21 členů, 3 losy), `pool_confirm_top_run.txt` (člen, sourozenec, nula a bez stavu, 20 losů).
+
+```
+cd data
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py summary --show 40 --most-lost 0.3 checkpoints/bench_sieve_*.json > results/2026-11-16_bench_sieve/pool_summary_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --seeds 20 --shuffles 5 --members '<členy oddělené ;>' > results/2026-11-16_bench_sieve/pool_confirm_top_run.txt
+```

@@ -1,0 +1,85 @@
+bench_sieve confirm: 21 members, 3 draws each (the first is the run's), 20 shuffles a text; language A: after n, r, s 0.83 (309/371) | after y, o 0.30 (227/750) | first in a line 0.02 (5/294)
+  q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line draw 0: after n, r, s 0.87 (55/63) | after y, o 0.30 (77/260) | first in a line 0.02 (3/154); passes True, distance 0.049, lost 0.28; shuffled passes 0 of 20
+  q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line draw 1: after n, r, s 0.71 (81/114) | after y, o 0.41 (125/303) | first in a line 0.05 (8/157); passes False, distance 0.266, lost 0.24; shuffled passes 0 of 20
+  q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line draw 2: after n, r, s 0.84 (79/94) | after y, o 0.39 (128/328) | first in a line 0.06 (11/187); passes True, distance 0.137, lost 0.30; shuffled passes 0 of 20
+q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line: passes 2 of 3 draws, shuffled 0 of 60
+  q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line draw 0: after n, r, s 0.70 (135/193) | after y, o 0.26 (98/380) | first in a line 0.09 (21/240); passes True, distance 0.249, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line draw 1: after n, r, s 0.42 (29/69) | after y, o 0.08 (33/436) | first in a line 0.06 (13/201); passes False, distance 0.687, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line draw 2: after n, r, s 0.38 (88/230) | after y, o 0.13 (46/356) | first in a line 0.11 (26/239); passes False, distance 0.716, lost 0.28; shuffled passes 0 of 20
+q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line: passes 1 of 3 draws, shuffled 0 of 60
+  q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line draw 0: after n, r, s 0.63 (126/199) | after y, o 0.26 (102/395) | first in a line 0.10 (23/234); passes True, distance 0.325, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line draw 1: after n, r, s 0.31 (29/93) | after y, o 0.06 (31/516) | first in a line 0.03 (6/192); passes False, distance 0.778, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line draw 2: after n, r, s 0.31 (82/266) | after y, o 0.14 (63/439) | first in a line 0.09 (22/245); passes False, distance 0.757, lost 0.28; shuffled passes 0 of 20
+q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line: passes 1 of 3 draws, shuffled 0 of 60
+  q3+find4+run|sign_bench|f2|aim:last.same|line draw 0: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); passes True, distance 0.411, lost 0.20; shuffled passes 0 of 20
+  q3+find4+run|sign_bench|f2|aim:last.same|line draw 1: after n, r, s 0.10 (17/174) | after y, o 0.03 (10/364) | first in a line 0.04 (5/136); passes False, distance 1.030, lost 0.20; shuffled passes 0 of 20
+  q3+find4+run|sign_bench|f2|aim:last.same|line draw 2: after n, r, s 0.32 (202/640) | after y, o 0.11 (37/322) | first in a line 0.10 (20/192); passes False, distance 0.792, lost 0.27; shuffled passes 0 of 20
+q3+find4+run|sign_bench|f2|aim:last.same|line: passes 1 of 3 draws, shuffled 0 of 60
+  q3+find4+run|sign_bench|f2|aim:lastrow.same|line draw 0: after n, r, s 0.54 (318/584) | after y, o 0.27 (90/337) | first in a line 0.10 (17/164); passes True, distance 0.411, lost 0.20; shuffled passes 0 of 20
+  q3+find4+run|sign_bench|f2|aim:lastrow.same|line draw 1: after n, r, s 0.10 (17/174) | after y, o 0.03 (10/364) | first in a line 0.04 (5/136); passes False, distance 1.030, lost 0.20; shuffled passes 0 of 20
+  q3+find4+run|sign_bench|f2|aim:lastrow.same|line draw 2: after n, r, s 0.32 (202/640) | after y, o 0.11 (37/322) | first in a line 0.10 (20/192); passes False, distance 0.792, lost 0.27; shuffled passes 0 of 20
+q3+find4+run|sign_bench|f2|aim:lastrow.same|line: passes 1 of 3 draws, shuffled 0 of 60
+  q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 0: after n, r, s 0.58 (173/300) | after y, o 0.16 (24/151) | first in a line 0.04 (8/205); passes True, distance 0.422, lost 0.26; shuffled passes 0 of 20
+  q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 1: after n, r, s 0.35 (65/186) | after y, o 0.20 (106/542) | first in a line 0.05 (9/186); passes False, distance 0.622, lost 0.24; shuffled passes 0 of 20
+  q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 2: after n, r, s 0.42 (103/247) | after y, o 0.34 (101/301) | first in a line 0.07 (17/228); passes False, distance 0.506, lost 0.29; shuffled passes 0 of 20
+q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line: passes 1 of 3 draws, shuffled 0 of 60
+  q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line draw 0: after n, r, s 0.33 (200/604) | after y, o 0.16 (7/45) | first in a line 0.05 (9/181); passes True, distance 0.682, lost 0.29; shuffled passes 0 of 20
+  q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line draw 1: after n, r, s 0.44 (401/905) | after y, o 0.32 (19/59) | first in a line 0.09 (15/173); passes False, distance 0.479, lost 0.25; shuffled passes 0 of 20
+  q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line draw 2: after n, r, s 0.67 (542/803) | after y, o 0.34 (31/90) | first in a line 0.03 (6/196); passes False, distance 0.213, lost 0.31; shuffled passes 0 of 20
+q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line: passes 1 of 3 draws, shuffled 0 of 60
+  q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 0: after n, r, s 0.22 (58/264) | after y, o 0.09 (22/236) | first in a line 0.03 (5/169); passes True, distance 0.835, lost 0.26; shuffled passes 0 of 20
+  q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 1: after n, r, s 0.24 (39/163) | after y, o 0.19 (16/83) | first in a line 0.08 (14/166); passes False, distance 0.771, lost 0.24; shuffled passes 0 of 20
+  q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 2: after n, r, s 0.44 (103/233) | after y, o 0.28 (59/209) | first in a line 0.05 (11/224); passes False, distance 0.443, lost 0.29; shuffled passes 0 of 20
+q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line: passes 1 of 3 draws, shuffled 0 of 60
+  q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line draw 0: after n, r, s 0.17 (55/315) | after y, o 0.06 (9/147) | first in a line 0.01 (3/229); passes True, distance 0.904, lost 0.30; shuffled passes 0 of 20
+  q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line draw 1: after n, r, s 0.01 (2/289) | after y, o 0.00 (0/99) | first in a line 0.02 (4/191); passes False, distance 1.133, lost 0.35; shuffled passes 0 of 20
+  q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line draw 2: after n, r, s 0.10 (24/234) | after y, o 0.09 (18/211) | first in a line 0.02 (5/249); passes False, distance 0.951, lost 0.29; shuffled passes 0 of 20
+q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line: passes 1 of 3 draws, shuffled 0 of 60
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line draw 0: after n, r, s 0.12 (35/282) | after y, o 0.05 (11/205) | first in a line 0.01 (3/205); passes True, distance 0.960, lost 0.26; shuffled passes 0 of 20
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line draw 1: after n, r, s 0.23 (44/191) | after y, o 0.12 (14/115) | first in a line 0.10 (27/270); passes False, distance 0.866, lost 0.33; shuffled passes 0 of 20
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line draw 2: after n, r, s 0.03 (4/140) | after y, o 0.02 (3/165) | first in a line 0.05 (9/183); passes False, distance 1.121, lost 0.32; shuffled passes 1 of 20
+q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line: passes 1 of 3 draws, shuffled 1 of 60
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 0: after n, r, s 0.12 (35/282) | after y, o 0.05 (11/205) | first in a line 0.01 (3/205); passes True, distance 0.960, lost 0.26; shuffled passes 0 of 20
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 1: after n, r, s 0.23 (44/191) | after y, o 0.12 (14/115) | first in a line 0.10 (27/270); passes False, distance 0.866, lost 0.33; shuffled passes 0 of 20
+  q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line draw 2: after n, r, s 0.03 (4/140) | after y, o 0.02 (3/165) | first in a line 0.05 (9/183); passes False, distance 1.121, lost 0.32; shuffled passes 1 of 20
+q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line: passes 1 of 3 draws, shuffled 1 of 60
+  q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page draw 0: after n, r, s 0.11 (9/83) | after y, o 0.03 (11/431) | first in a line 0.01 (1/124); passes True, distance 1.011, lost 0.28; shuffled passes 0 of 20
+  q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page draw 1: after n, r, s 0.60 (45/75) | after y, o 0.03 (29/912) | first in a line 0.05 (8/160); passes False, distance 0.537, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page draw 2: after n, r, s 0.20 (54/268) | after y, o 0.10 (60/610) | first in a line 0.14 (23/169); passes False, distance 0.955, lost 0.29; shuffled passes 0 of 20
+q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page: passes 1 of 3 draws, shuffled 0 of 60
+  q1+below+run|sign_bench|f1|aim:lastrow.ahead|line draw 0: after n, r, s 0.08 (117/1501) | after y, o 0.04 (10/277) | first in a line 0.01 (3/225); passes True, distance 1.025, lost 0.27; shuffled passes 0 of 20
+  q1+below+run|sign_bench|f1|aim:lastrow.ahead|line draw 1: after n, r, s 0.12 (149/1250) | after y, o 0.11 (22/208) | first in a line 0.04 (8/185); passes False, distance 0.937, lost 0.28; shuffled passes 0 of 20
+  q1+below+run|sign_bench|f1|aim:lastrow.ahead|line draw 2: after n, r, s 0.03 (32/1037) | after y, o 0.08 (27/330) | first in a line 0.07 (12/173); passes False, distance 1.075, lost 0.27; shuffled passes 0 of 20
+q1+below+run|sign_bench|f1|aim:lastrow.ahead|line: passes 1 of 3 draws, shuffled 0 of 60
+  q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page draw 0: after n, r, s 0.07 (14/214) | after y, o 0.03 (10/306) | first in a line 0.01 (1/105); passes True, distance 1.045, lost 0.28; shuffled passes 0 of 20
+  q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page draw 1: after n, r, s 0.12 (44/353) | after y, o 0.04 (26/602) | first in a line 0.09 (15/170); passes False, distance 1.039, lost 0.25; shuffled passes 0 of 20
+  q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page draw 2: after n, r, s 0.13 (51/389) | after y, o 0.13 (59/446) | first in a line 0.14 (24/168); passes False, distance 0.998, lost 0.29; shuffled passes 0 of 20
+q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page: passes 1 of 3 draws, shuffled 0 of 60
+  q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line draw 0: after n, r, s 0.07 (97/1320) | after y, o 0.00 (0/65) | first in a line 0.00 (0/205); passes True, distance 1.079, lost 0.30; shuffled passes 0 of 20
+  q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line draw 1: after n, r, s 0.07 (76/1021) | after y, o 0.00 (0/175) | first in a line 0.04 (12/280); passes False, distance 1.087, lost 0.33; shuffled passes 0 of 20
+  q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line draw 2: after n, r, s 0.01 (12/1075) | after y, o 0.00 (0/149) | first in a line 0.00 (0/196); passes False, distance 1.141, lost 0.34; shuffled passes 0 of 20
+q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line: passes 1 of 3 draws, shuffled 0 of 60
+  q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line draw 0: after n, r, s 0.04 (8/221) | after y, o 0.00 (0/230) | first in a line 0.00 (0/209); passes True, distance 1.116, lost 0.30; shuffled passes 0 of 20
+  q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line draw 1: after n, r, s 0.00 (0/216) | after y, o 0.00 (0/221) | first in a line 0.07 (16/214); passes False, distance 1.193, lost 0.32; shuffled passes 0 of 20
+  q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line draw 2: after n, r, s 0.01 (2/239) | after y, o 0.00 (0/239) | first in a line 0.00 (0/179); passes False, distance 1.144, lost 0.33; shuffled passes 0 of 20
+q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line: passes 1 of 3 draws, shuffled 0 of 60
+  q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line draw 0: after n, r, s 0.04 (8/221) | after y, o 0.00 (0/230) | first in a line 0.00 (0/209); passes True, distance 1.116, lost 0.30; shuffled passes 0 of 20
+  q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line draw 1: after n, r, s 0.00 (0/216) | after y, o 0.00 (0/221) | first in a line 0.07 (16/214); passes False, distance 1.193, lost 0.32; shuffled passes 0 of 20
+  q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line draw 2: after n, r, s 0.01 (2/239) | after y, o 0.00 (0/239) | first in a line 0.00 (0/179); passes False, distance 1.144, lost 0.33; shuffled passes 0 of 20
+q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line: passes 1 of 3 draws, shuffled 0 of 60
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page draw 0: after n, r, s 0.03 (21/629) | after y, o 0.00 (0/853) | first in a line 0.00 (0/380); passes True, distance 1.119, lost 0.22; shuffled passes 0 of 20
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page draw 1: after n, r, s 0.15 (72/491) | after y, o 0.00 (0/1112) | first in a line 0.06 (22/383); passes False, distance 1.029, lost 0.19; shuffled passes 0 of 20
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page draw 2: after n, r, s 0.08 (78/998) | after y, o 0.00 (0/1523) | first in a line 0.02 (12/596); passes False, distance 1.061, lost 0.28; shuffled passes 0 of 20
+q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page: passes 1 of 3 draws, shuffled 0 of 60
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page draw 0: after n, r, s 0.03 (21/629) | after y, o 0.00 (0/853) | first in a line 0.00 (0/380); passes True, distance 1.119, lost 0.22; shuffled passes 0 of 20
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page draw 1: after n, r, s 0.15 (72/491) | after y, o 0.00 (0/1112) | first in a line 0.06 (22/383); passes False, distance 1.029, lost 0.19; shuffled passes 0 of 20
+  q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page draw 2: after n, r, s 0.08 (78/998) | after y, o 0.00 (0/1523) | first in a line 0.02 (12/596); passes False, distance 1.061, lost 0.28; shuffled passes 0 of 20
+q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page: passes 1 of 3 draws, shuffled 0 of 60
+  q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 0: after n, r, s 0.02 (22/942) | after y, o 0.00 (1/322) | first in a line 0.00 (0/217); passes True, distance 1.126, lost 0.30; shuffled passes 0 of 20
+  q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 1: after n, r, s 0.02 (24/1191) | after y, o 0.00 (0/322) | first in a line 0.00 (0/243); passes True, distance 1.132, lost 0.35; shuffled passes 0 of 20
+  q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line draw 2: after n, r, s 0.00 (0/985) | after y, o 0.01 (2/327) | first in a line 0.03 (5/176); passes False, distance 1.141, lost 0.36; shuffled passes 0 of 20
+q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line: passes 2 of 3 draws, shuffled 0 of 60
+  q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page draw 0: after n, r, s 0.00 (0/880) | after y, o 0.00 (0/59) | first in a line 0.00 (0/378); passes True, distance 1.153, lost 0.26; shuffled passes 0 of 20
+  q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page draw 1: after n, r, s 0.01 (11/1083) | after y, o 0.00 (0/111) | first in a line 0.00 (1/314); passes False, distance 1.139, lost 0.25; shuffled passes 0 of 20
+  q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page draw 2: after n, r, s 0.01 (8/1466) | after y, o 0.00 (0/109) | first in a line 0.00 (2/540); passes False, distance 1.143, lost 0.30; shuffled passes 0 of 20
+q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page: passes 1 of 3 draws, shuffled 0 of 60
