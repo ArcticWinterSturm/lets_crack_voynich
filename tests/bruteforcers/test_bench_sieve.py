@@ -120,7 +120,9 @@ def test_a_member_reads_back_the_text_it_wrote(world, written):
     assert back.words_read == truth.words_read == 1.0
     assert all(found >= true - 1e-6 for found, true in zip(back.values, truth.values))
     assert bz.letters_back(truth.reading, text) > 0.3
-    assert [len(section) for section in back.reading.sections] == [sum(map(len, rows)) for _, rows in shape.pages]
+    assert text.dead > 0
+    written_words = [sum(len(line) for line in text.lines if line[0][1] == page) for page, _ in shape.pages]
+    assert [len(section) for section in back.reading.sections] == written_words
 
 
 def test_the_text_of_a_member_with_a_state_reads_worse_without_the_state(world, written):
