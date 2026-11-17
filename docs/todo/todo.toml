@@ -484,3 +484,46 @@ co = "(8. 11., I296): u slov o dvou polohách niti (`qo-` = `qo` nebo `qok` z `q
 stav = "čeká na RemoteFoxe. Nad solverem způsobů (10. a 11. 11., kolo `12|3|4`, slovo jako dva úseky, každý z kusů při jedné poloze) zkoušeno: volné otočení ve slově napíše skoro všechno (I308); pevný krok na `ch` tvar nevidí, nerozhodnuto (I309); autoklíč uvnitř slova a pevné lidské pootočení ne (I311); jedno pootočení pro `-eedy` ne (I313). Dva disky nastavené písmeny (jeho návrh z 10. 11. v podobě agentky: jeden nůž a jeden druh kusu na disk) ne, s nulou značek (I314, 13. 11.); jeho abecedy s rozeznatelnými písmeny jsou obsah prstenců, ne značky (I315); kusy z prstenců `ch` nedodají, ať značky leží kdekoli (I317, s výhradou); s druhou částí na disku zbývá `ch` uprostřed slova a konce `-edy` / `-eedy` (I318, popis)."
 pohled = "13. 11."
 fakta = ["I296", "I308", "I309", "I311", "I313", "I314", "I315", "I317", "I318"]
+
+[[ukol]]
+id = "T155"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Čtyři písmena najednou, každé ve své kopii řady: přísná podoba paprsku"
+remotefox = "17. 11.: „co kdyz se to sifruje tak ze se z kazdy abecedy na kole 2 vezme jedno pismeno, takze budeme delat 4 pismena najednou kazdy ve svym kvadrantu“; „proste pri nejaky rotaci kol se podivas co je pod / nad tema pismenama a to pak opisujes“; „jo, a pak proste otocis necim“"
+co = "(17. 11.): zkoušeno ve dvou podobách, obě ne (`data/results/2026-11-17_dial_foursome/`, `data/results/2026-11-17_foursome_rays/`). Nepostavená zůstává podoba, kde paprsek písmene dává pevný výstup ze všech prstenců naráz (68 výstupů na natočení); chce jeho odpověď, jestli se z paprsku opisuje všechno nad i pod písmenem, nebo jeden prstenec. Pak kombinace otočných prstenců 1,3 a 1,4 (`foursome_rays.py --turning`)."
+stav = "čeká na RemoteFoxe (co se z paprsku opisuje)."
+pohled = "17. 11."
+fakta = []
+
+[[ukol]]
+id = "T156"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Luštit z jednotek textu, bez postupu s kolem"
+remotefox = "17. 11.: „a nevidim proc proste nemuzeme zkusit lustit“"
+co = "(17. 11.): slovo převést na písmena rovnou z textu (jádro s počtem `e`, koncovka, předpona jako režim; víc podob převodu) a pustit dešifrovací baterii `box.battery` s řešičem volné záměny proti nule `words`. Na jeho osmi stránkách (2 864 slov) a na větším kusu ZL jako pokus, ne měření. Výstup: která podoba převodu čte nad nulou, nebo žádná."
+stav = "dělá se (noc 17. / 18. 11.)."
+pohled = "17. 11."
+fakta = []
+
+[[ukol]]
+id = "T157"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Co ve slově je stav a co je volné"
+remotefox = "17. 11.: „idealne nejaky hypotezy o tom jak to funguje a nebo jak dostat z textu data o tom jak to funguje“"
+co = "(17. 11.): slovo jako předpona (nic, `o`, `qo`, `y`), jádro (lavice, vysoký znak nebo `d` / `s`), počet `e`, koncovka. Sondy na čtyřech stránkách: `e` stojí jen po `k`, `t`, `ch`, `sh`; `k` a `t` jsou vůči zbytku slova zaměnitelné; koncovku určuje počet `e`; předpona se mezi sousedy slabě drží; lavice na začátku slova závisí na konci předchozího (I330). Udělat z toho úplnou tabulku: které místo slova jde předpovědět z ostatních míst, z konce předchozího slova a z místa v řádku, a co zbyde jako volné (kandidát na otevřený text). Pravidla stavu jsou síto pro pool, volná místa jednotky pro T156."
+stav = "dělá se (noc 17. / 18. 11.); sondy v `~/.cache/kolo_pouziti_save/2026-11-17_ctverice/`."
+pohled = "17. 11."
+fakta = []
+
+[[ukol]]
+id = "T158"
+priorita = "P2"
+oddil = "Od RemoteFoxe"
+nazev = "Okraj a sloupec f66r proti kusům slov"
+co = "(17. 11., sonda `margin_key.py`): řádky f66r se stejným znakem sloupce sdílejí přední kusy slov míň než stejně vzdálené dvojice řádků (0,18 proti 0,26, 40 z 2 000 tak málo); okrajová slova tabulku kus → znak nedají (drží jen `-ary` → `f` a `ol` → `x`). Slabá anomálie opačným směrem, než by dalo „znak = nastavení řádku“; do repa s nulou a zasazenou kontrolou, nebo zahodit."
+stav = "nikdo na tom nedělá."
+pohled = "17. 11."
+fakta = []
