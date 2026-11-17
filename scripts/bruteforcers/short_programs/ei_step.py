@@ -311,7 +311,7 @@ def mapped(wheel: st.Wheel, base: np.ndarray, variation: str) -> np.ndarray:
     """
     pieces = list(wheel.universe)
     ids = np.unique(base[base >= 0])
-    table = np.full(int(ids.max(initial=-1)) + 1, -1, dtype=np.int64)
+    table = np.full(int(ids.max(initial=0)) + 1, -1, dtype=np.int64)
     for pid in ids.tolist():
         got = varied(pieces[pid], variation)
         if got is None:

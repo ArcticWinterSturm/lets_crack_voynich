@@ -168,6 +168,23 @@ def test_the_quarter_jumps_move_by_places_of_the_row(ctx):
     assert (composer.position("q1", ("opposite2",)).cell != composer.position("q1", ("opposite",)).cell).any()
 
 
+def test_a_quarter_jump_from_a_gap_of_the_row_writes_nothing():
+    """`opposite` may fall between two signs of the row; a jump from there once landed on place 50 (-1 - 17 mod 68)."""
+    composer = st.Composer(st.Wheel())
+    across = composer.position("q1", ("opposite",))
+    gap = across.alive & (across.item < 0)
+    assert gap.any()
+    for step in st.QUARTER_JUMPS:
+        jumped = composer.position("q1", ("opposite", step))
+        assert not jumped.alive[gap].any()
+        on_sign = across.alive & (across.item >= 0)
+        assert jumped.alive[on_sign].all()
+        assert (jumped.item[on_sign] == (across.item[on_sign] + st.QUARTER_JUMPS[step]) % st.PLACES).all()
+    book = composer.codebook(st.Program("q1", ("opposite", "prev2", "below"), "sign"))
+    letters = np.unique(across.letter[gap])
+    assert (book[:, letters] < 0).all()
+
+
 def plant_of(ctx, plain, settings, permutation):
     book = ctx.composer.codebook(GATE_PROGRAM)
     return book, pl.write(ctx.universe, book, settings, pl.lengths_of(ctx.sections), plain, 1, permutation=permutation)

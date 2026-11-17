@@ -114,7 +114,7 @@ def para_ctx():
 
 
 def test_a_program_with_a_step_by_paragraph_is_named_back():
-    program = ei.program_named("next.word+opposite+next2+below+item~i+1@para")
+    program = ei.program_named("next.word+next2+below+item~i+1@para")
     assert isinstance(program, ei.ParaProgram)
     assert program.walk.name == "next.word"
     assert program.cost == program.program.cost + 1
@@ -125,7 +125,7 @@ def test_a_program_with_a_step_by_paragraph_is_named_back():
 
 
 @pytest.mark.parametrize(
-    "name", ("q1+opposite+next2+below+item~i+1@para", "next.word+opposite+next2+below+item~opposite@para")
+    "name", ("q1+opposite+find4+thread1+item~opposite@para", "next.word+below+item~i+1@para")
 )
 def test_the_book_by_paragraph_is_the_copy_then_the_variant(para_ctx, name):
     program = ei.program_named(name)
@@ -139,7 +139,7 @@ def test_the_book_by_paragraph_is_the_copy_then_the_variant(para_ctx, name):
 
 
 @pytest.mark.parametrize(
-    "name", ("q1+opposite+next2+below+item~i+1@para", "next.word+opposite+next2+below+item~opposite@para")
+    "name", ("q1+opposite+find4+thread1+item~opposite@para", "next.word+below+item~i+1@para")
 )
 def test_the_state_by_paragraph_is_read_as_a_setting(para_ctx, plain, name):
     """A plant with a varied and a copied paragraph: the plain reader over the doubled book reads every word, in the state."""
@@ -171,7 +171,7 @@ def test_the_state_by_paragraph_is_read_as_a_setting(para_ctx, plain, name):
 
 def test_the_doubled_book_reads_as_the_machine_of_the_state(para_ctx, plain):
     """para_book read by the plain reader = ei_step.read with the clock `para` (its own machine): the same bits."""
-    program = ei.program_named("q1+opposite+next2+below+item~e+1@para")
+    program = ei.program_named("q1+opposite+find4+thread1+item~e+1@para")
     book = para_ctx.book(program)
     half = len(book) // 2
     step_book = ei.book_of(para_ctx.wheel, para_ctx.composer, program.program, program.step)

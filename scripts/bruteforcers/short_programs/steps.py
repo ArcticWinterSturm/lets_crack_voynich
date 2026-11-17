@@ -751,8 +751,10 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
             cross(wheel, out, m, target, pos.cell[m] - wheel.shift[pos.setting[m], target, ring])
         return out
     if step in QUARTER_JUMPS:
-        m = pos.alive & (pos.ring == ROW_RING)
-        out.alive &= pos.ring == ROW_RING
+        # A thread that fell between the signs of the row (after `opposite`) stands on no sign: nothing to jump from.
+        on_sign = (pos.ring == ROW_RING) & (pos.item >= 0)
+        m = pos.alive & on_sign
+        out.alive &= on_sign
         place = (pos.item[m] + QUARTER_JUMPS[step]) % PLACES
         out.item[m] = place
         out.sign[m] = 0
