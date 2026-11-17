@@ -10,10 +10,10 @@ nula = "Tentýž kód s pravidlem `aim:random` (stejně otáčení, vylosované 
 kontrola = "Zasazený člen (pravidlo I330 vepsané z konstrukce do tabulky `aim:table`: po kusu na `n`, `r`, `s` zobáček na místo, kde vysoké znaky padnou do lavice, jinak a na začátku řádku na místo, kde ne) projde (1,00 / 0,00 / 0,00) a je první z 559 členů šesti základů; jeho text se slovy stránek zamíchanými neprojde (0 z 20); týž program bez stavu neprojde; nula 0 z 12. Testy `tests/bruteforcers/test_bench_sieve.py`."
 skript = "scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs"
 commit = "viz git log"
-verdikt = "nerozhodnuto: síto a rodina stojí a kontrola prošla, rodina sama neběžela (3 215 základů, asi 270 jádro-hodin; lokálně 14 základů). Ve vzorku neprošel žádný člen stabilně."
-vysledek = "Rodina: 40 800 programů × 4 zobáčky = 163 200 knih, 3 215 různých píše lavici i holý vysoký znak na začátku kusu; 93 členů na základ, 298 995 členů. Lokální vzorek: 14 základů, 1 302 členů, sítem prošly 4 (0,003), všechny s pravidlem „zobáček na znak otevřeného písmene“ a s řádkem od startu stránky; nula 0 z 28, bez stavu 0 ze 14. Při jiném losu (klíč, otevřený text, starty stránek) prošly 2 ze 6, 1 ze 4 a 1 ze 4 losů, zamíchané nikdy (0 z 280). Kandidát agentky kola (míření na poslední napsaný znak + o místo dál + `sign_bench`) ve vzorku neprošel."
-fakta = []
-soubory = ["control_run.txt", "local_part0000_run.txt", "local_part0311_run.txt", "local_part0000.json", "local_part0311.json", "local_summary_run.txt", "confirm_first_run.txt", "confirm_local_run.txt"]
+verdikt = "slabé (kandidát): rodina jako celek nad nulou nestojí, jeden člen drží pravidlo při jiných losech a jeho nula ne; baterií jazyka neprošel."
+vysledek = "Celá rodina (1 072 dílů, 3 215 základů, 298 995 členů): sítem projde 539 z 289 350 členů se stavem (0,0019), 19 z 6 430 s náhodným mířením (0,0030) a 2 z 3 215 bez stavu; se ztrátou písmen do 0,30 je to 21 / 0 / 0. Při jiném losu z 21 obstojí jeden: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`, na 20 losech po `-n`, `-r`, `-s` medián 0,81, po `-y`, `-o` 0,25, první v řádku 0,05, směr ve 20 z 20, sítem 11 z 20, zamíchaný 0 ze 400; tentýž krok s `aim:random` 4 z 20 a bez stavu 1 z 20. Lokální vzorek ze 16. 11. (14 základů): 4 z 1 302 členů, při jiném losu nestabilně. Síto pouští i programy, které lavici skoro nepíšou."
+fakta = ["I331"]
+soubory = ["control_run.txt", "local_part0000_run.txt", "local_part0311_run.txt", "local_part0000.json", "local_part0311.json", "local_summary_run.txt", "confirm_first_run.txt", "confirm_local_run.txt", "pool_summary_run.txt", "pool_summary_all_run.txt", "pool_confirm_run.txt", "pool_confirm_top_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka síta, 16. 11. 2026)"
 ```
@@ -109,11 +109,11 @@ Zbývá jeden člen: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`
 | člen | po `-n`, `-r`, `-s` (medián, rozsah) | po `-y`, `-o` | první v řádku | víc po `-n`, `-r`, `-s` než po `-y`, `-o` | prošel sítem |
 |---|---|---|---|---|---|
 | `…+sign`, `aim:place`, řádek | 0,81 (0,13 až 0,88) | 0,25 (0,03 až 0,51) | 0,05 (0,01 až 0,11) | 20 z 20 | 11 z 20 |
-| `…+item`, `aim:place`, řádek | 0,53 (0,04 až 0,85) | 0,33 (0,00 až 0,64) | 0,04 (0,01 až 0,09) | 18 z 20 | 3 z 20 |
+| `…+item`, `aim:place`, řádek | 0,53 (0,04 až 0,85) | 0,33 (0,00 až 0,64) | 0,03 (0,01 až 0,09) | 18 z 20 | 3 z 20 |
 | `…+sign`, `aim:random` (nula) | 0,02 (0,00 až 0,10) | 0,04 (0,01 až 0,06) | 0,04 (0,01 až 0,09) | 4 z 20 | 0 z 20 |
 | `…+sign`, bez stavu | 0,01 (0,00 až 0,05) | 0,07 (0,00 až 0,15) | 0,03 (0,01 až 0,09) | 1 z 20 | 0 z 20 |
 
-Zamíchaný text neprošel ani jednou ze 400. Ztráta písmen 0,17 až 0,30 (medián 0,26).
+Zamíchaný text neprošel ani jednou ze 400. Ztráta písmen 0,17 až 0,30.
 
 **Co ten člen dělá.** Krok: od místa písmene naproti přes střed, tentýž znak na prstenci 2 v předchozí čtvrtině, o prstenec dovnitř, opíše se jeden znak. Lavice: na instrukci se znak řady pod nití napíše v lavici (`sign_bench`). Stav: `aim:place`, zobáček se po každém kusu namíří tam, kde právě opsaný kus na kole leží; na začátku řádku se stav vrací.
 
@@ -129,4 +129,16 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_p
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py summary --show 40 --most-lost 1.0 checkpoints/bench_sieve_*.json > results/2026-11-16_bench_sieve/pool_summary_all_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --members 'q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line;q4+opposite+prev2+find3+run|sign_bench|f0|turn:word:67,aim:place|line;q4+opposite+prev2+find3+run|sign_bench|f0|aim:place|line;q3+find4+run|sign_bench|f2|aim:last.same|line;q3+find4+run|sign_bench|f2|aim:lastrow.same|line;q1+find3+run|sign_bench|f0|turn:word:1,aim:plain.q1|line;q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line;q1+opposite+opposite2+below+run|sign_bench|f2|turn:word:1,aim:plain.q4|line;q3+opposite+opposite2+below+sign|sign_bench|f0|turn:word:1,aim:plain.q4|line;q4+below+sign|sign_bench|f2|turn:word:1,aim:place|line;q4+below+sign|sign_bench|f2|turn:word:1,aim:plain.q4|line;q4+opposite+next2+find3+run|sign_bench|f1|aim:plain.q3|page;q1+below+run|sign_bench|f1|aim:lastrow.ahead|line;q4+opposite+next2+find3+item|sign_bench|f1|aim:plain.q3|page;q4+below+opposite+run|sign_bench|f1|turn:word:67,aim:lastrow.near|line;q4+below+opposite+sign|sign_bench|f1|aim:last.ahead|line;q4+below+opposite+sign|sign_bench|f1|aim:lastrow.ahead|line;q2+find4+item|sign_bench|f2|turn:word:1,aim:last.same|page;q2+find4+item|sign_bench|f2|turn:word:1,aim:lastrow.same|page;q1+opposite+next2+below+item|sign_bench|f0|turn:word:1,aim:plain.q1|line;q1+opposite+find3+item|sign_bench|f2|turn:word:1,aim:plain.q3|page' > results/2026-11-16_bench_sieve/pool_confirm_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --seeds 20 --shuffles 5 --members 'q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line;q1+opposite+prev2+below+item|sign_bench|f0|aim:place|line;q1+opposite+prev2+below+sign|sign_bench|f0|aim:random|line;q1+opposite+prev2+below+sign|sign_bench|f0|off|line' > results/2026-11-16_bench_sieve/pool_confirm_top_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py control > results/2026-11-16_bench_sieve/control_run.txt
+```
+
+Výpisy lokálního vzorku ze 16. 11. (`local_*`, `confirm_first_run.txt`, `confirm_local_run.txt`) vznikly před poslední úpravou rodiny: mají starší registraci (`0f1caddea0a26228`) a dělení na 624 dílů, dnešním kódem by vyšly s jinou registrací. Tehdejší příkazy:
+
+```
+cd data
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py run --part 0 --parts 624 --checkpoint results/2026-11-16_bench_sieve/local_part0000.json > results/2026-11-16_bench_sieve/local_part0000_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py run --part 311 --parts 624 --checkpoint results/2026-11-16_bench_sieve/local_part0311.json > results/2026-11-16_bench_sieve/local_part0311_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py summary --show 8 results/2026-11-16_bench_sieve/local_part0000.json results/2026-11-16_bench_sieve/local_part0311.json > results/2026-11-16_bench_sieve/local_summary_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --seeds 6 --members 'q1+thread4+item|sign_bench|f0|aim:plain.q1|line;q1+thread4+item|sign_bench|f0|aim:place|line' > results/2026-11-16_bench_sieve/confirm_first_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/bench_sieve.py confirm --seeds 4 --members 'q2+thread4+next4+find4+run|sign_bench|f1|aim:plain.q4|line;q4+opposite+prev2+thread4+item|sign_bench|f1|turn:word:67,aim:plain.q3|line' > results/2026-11-16_bench_sieve/confirm_local_run.txt
 ```
