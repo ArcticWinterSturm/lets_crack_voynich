@@ -119,7 +119,7 @@ Zamíchaný text neprošel ani jednou ze 400. Ztráta písmen 0,17 až 0,30.
 
 **Co to říká.** Směr pravidla I330 (lavice po `-n`, `-r`, `-s` často, po `-y`, `-o` zřídka, na začátku řádku skoro nikdy) jde napsat jedním krátkým programem se stavem, a to stavem, který je „kam míří zobáček po posledním opsaném kusu“. Stejný krok s náhodným mířením nebo bez stavu to nedělá, takže to nese stav, ne krok. Drží to při jiných losech, takže to není výběr jednoho šťastného textu.
 
-**Meze.** Je to jeden člen z 289 350 a nejlepší z nich: že existuje, je čekané; nové je jen to, že drží při jiných losech a jeho nula ne. Podíly kolísají (v 9 z 20 losů sítem neprojde). Program ztrácí čtvrtinu písmen. O rukopisu to zatím neříká nic: neprošel baterií jazyka a nikdo nezkoušel, jestli píše slova knihy. Síto měří jen lavici na začátku slova.
+**Meze.** Je to jeden člen z 289 350 a nejlepší z nich: že existuje, je čekané; nové je jen to, že drží při jiných losech a jeho nula ne. Podíly kolísají (v 9 z 20 losů sítem neprojde). Program ztrácí čtvrtinu písmen. O rukopisu to neříká nic: baterie jazyka ho 17. 11. zkusila a neprošel (I332, `data/results/2026-11-17_bench_battery/`): přečte čtvrtinu slov jazyka A a latina nestojí nad slovy přeházenými celými. Síto měří jen lavici na začátku slova.
 
 **Soubory:** `pool_summary_run.txt` (filtr ztráty 0,30), `pool_summary_all_run.txt` (bez filtru), `pool_confirm_run.txt` (21 členů, 3 losy), `pool_confirm_top_run.txt` (člen, sourozenec, nula a bez stavu, 20 losů).
 
