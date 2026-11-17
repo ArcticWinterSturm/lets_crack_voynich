@@ -1,0 +1,15 @@
+a text of 30 lines written with the turn 1234, a setting drawn per line, the step after a word (0, 0); the count: on; the pieces: cut; rings (3, 4) turn
+  270 words, 2036 signs, 19 letters left out with no piece on their ray
+  it begins: saty dkalsl oeosdotey lkeeolchedaiinked kdydasxked redarld ofshe shekyked@1171; dkedarsoeosa
+  30 lines, 270 words, 269 different; 4624 settings, 24 rules of the step
+  turn | held, by the line | held, by the page | the best step, by the line (the rule) | never written
+  1111   |   244 |   239 |   243 (-1,+0) |    23
+  1234 * |   270 |   249 |   270 (-2,-2) |     0
+  1243   |   270 |   248 |   270 (-2,-2) |     0
+  1324   |   270 |   243 |   270 (-2,-2) |     0
+  1342   |   270 |   243 |   270 (-2,-1) |     0
+  1423   |   268 |   239 |   270 (+2,+2) |     0
+  1432 * |   266 |   239 |   267 (+2,-2) |     1
+  2222   |   246 |   239 |   245 (-1,+0) |    23
+  3333   |   255 |   249 |   253 (+0,-1) |    13
+  4444   |   253 |   250 |   249 (+0,-1) |    12

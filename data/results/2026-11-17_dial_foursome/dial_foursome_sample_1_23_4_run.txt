@@ -1,0 +1,2 @@
+the wheel 1|23|4: 3070080 procedures, 2000 drawn, 268 write at least 0.4 of the words in rows
+  the share written, of the drawn: median 0.219, the most 0.998

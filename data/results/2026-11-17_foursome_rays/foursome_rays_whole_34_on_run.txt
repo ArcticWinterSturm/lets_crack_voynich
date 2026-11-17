@@ -1,0 +1,14 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the count: on; the pieces: whole; rings (3, 4) turn, ring 1 stands as drawn
+  134 lines, 1135 words, 722 different; 4624 settings, 24 rules of the step
+  turn | held, by the line | held, by the page | the best step, by the line (the rule) | never written
+  1111   |   450 |   429 |   451 (-2,+0) |   652
+  1234 * |   461 |   365 |   458 (-2,+0) |   601
+  1243   |   463 |   354 |   460 (+0,-1) |   587
+  1324   |   461 |   354 |   460 (-2,+2) |   585
+  1342   |   474 |   383 |   472 (-1,+0) |   583
+  1423   |   471 |   369 |   467 (-1,+0) |   585
+  1432 * |   473 |   382 |   473 (+1,+0) |   590
+  2222   |   423 |   374 |   411 (-1,+0) |   651
+  3333   |   471 |   374 |   461 (+1,+0) |   580
+  4444   |   395 |   356 |   390 (+1,+0) |   661

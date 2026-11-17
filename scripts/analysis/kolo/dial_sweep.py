@@ -411,7 +411,7 @@ def ends(spellings: Word, first: int, pieces: Pieces, standings: np.ndarray) -> 
                 if got is None:
                     continue
 
-                came = got.any(axis=0)[None, :] if ring == 3 else got.any(axis=1)[:, None]
+                came = got.any(axis=0)[None, :] if ring == ds.DISCS[0] else got.any(axis=1)[:, None]
                 for piece, where in pieces[ring]:
                     if word[at : at + len(piece)] != piece:
                         continue
@@ -443,7 +443,7 @@ def capacity(procedure: ds.Procedure | Grown) -> tuple[float, float, float]:
         if not pieces[ring]:
             continue
 
-        stacked = np.stack([where if ring == 3 else where.T for _, where in pieces[ring]])
+        stacked = np.stack([where if ring == ds.DISCS[0] else where.T for _, where in pieces[ring]])
         by_sign = stacked.reshape(len(stacked), COPIES, SIGNS, PLACES).any(axis=1)
         alone_there = by_sign & (by_sign.sum(axis=1) == 1)[:, None, :]
         written += float(by_sign.any(axis=0).mean())
@@ -467,13 +467,13 @@ def pieces_of(procedure: ds.Procedure | Grown, lies_on: str) -> Pieces:
 
 def parts(procedure: ds.Procedure | Grown, ring: int) -> tuple[ds.Part, ...]:
     if isinstance(procedure, Grown):
-        return procedure.parts_3 if ring == 3 else procedure.parts_4
-    return (procedure.part_3 if ring == 3 else procedure.part_4,)
+        return procedure.parts_3 if ring == ds.DISCS[0] else procedure.parts_4
+    return (procedure.part_3 if ring == ds.DISCS[0] else procedure.part_4,)
 
 
 @dataclasses.dataclass(frozen=True)
 class Grown:
-    """A procedure whose disc may copy more than one part after a letter (RemoteFox 8 Nov 2026: the steps of copying "bude jich urcite vic"); which of them is taken is left open here, the pieces say it to the reader."""
+    """A procedure (parts_3 and parts_4 are of the first and the second turning disc, rings 3 and 4 as drawn) whose disc may copy more than one part after a letter (RemoteFox 8 Nov 2026: the steps of copying "bude jich urcite vic"); which of them is taken is left open here, the pieces say it to the reader."""
 
     dials: tuple[knife.Marker, knife.Marker]
     first: int
@@ -498,8 +498,8 @@ def grown_of(key: str) -> Grown:
     return Grown(
         ds.dial_pairs()[int(dials)],
         int(first),
-        tuple(ds.parts_of(3)[int(one)] for one in of_3.split("+")),
-        tuple(ds.parts_of(4)[int(one)] for one in of_4.split("+")),
+        tuple(ds.parts_of(ds.DISCS[0])[int(one)] for one in of_3.split("+")),
+        tuple(ds.parts_of(ds.DISCS[1])[int(one)] for one in of_4.split("+")),
     )
 
 
@@ -598,7 +598,7 @@ def spells_more(more: Grown, seed: Grown, ring: int, part: ds.Part) -> bool:
 @functools.lru_cache(maxsize=500)
 def matrices(part: ds.Part, dials: tuple[knife.Marker, knife.Marker], lies_on: str) -> list[tuple[knife.Letters, np.ndarray]]:
     """Per piece the part copies somewhere: the standings [place of ring 3's dial][place of ring 4's dial] at which it does."""
-    dial = dict(zip(ds.DISCS, dials))
+    dial = {ring: mark for disc, mark in zip(ds.DISCS, dials) for ring in ds.DISC_RINGS[disc]}
     full = ds.whole_table(part, dial.get(part.blade.marker.ring), dial.get(part.blade.ring), lies_on)
     found: dict[knife.Letters, np.ndarray] = {}
     for at, row in enumerate(full):
@@ -607,10 +607,17 @@ def matrices(part: ds.Part, dials: tuple[knife.Marker, knife.Marker], lies_on: s
                 if piece not in found:
                     found[piece] = np.zeros((len(full), len(row)), dtype=bool)
                 found[piece][at, beside] = True
-    place = dict(zip(ds.DISCS, np.meshgrid(np.arange(PLACES), np.arange(PLACES), indexing="ij")))
+    grids = np.meshgrid(np.arange(PLACES), np.arange(PLACES), indexing="ij")
+    place = {ring: grid for disc, grid in zip(ds.DISCS, grids) for ring in ds.DISC_RINGS[disc]}
     rows = place.get(part.blade.marker.ring, 0)
     columns = place.get(part.blade.ring, 0)
     return [(piece, np.ascontiguousarray(np.broadcast_to(where[rows, columns], (PLACES, PLACES)))) for piece, where in found.items()]
+
+
+def lay_out(layout: str) -> None:
+    """dial_sieve.lay_out, and the kept matrices of the parts dropped with it: a part means another thing on another wheel."""
+    ds.lay_out(layout)
+    matrices.cache_clear()
 
 
 def other(ring: int) -> int:
@@ -852,7 +859,7 @@ def readings(spellings: Word, firsts: tuple[int, ...], pieces: Pieces) -> set[tu
                 if word[at : at + len(piece)] != piece:
                     continue
 
-                table = where if ring == 3 else where.T
+                table = where if ring == ds.DISCS[0] else where.T
                 for place in np.nonzero(table.any(axis=1) if left < 0 else table[:, left])[0]:
                     letter = f"{ring}:{int(place) % SIGNS}"
                     if at + len(piece) == len(word):

@@ -1,0 +1,21 @@
+a text written by 9.1.137.60 under the turn 1234, the count of the letters: on; draw 0
+dials v r1:3 (of vs) and x r4:33; a word begins with ring 1
+    after a letter of ring 1: on @172; r2:33 on ring 1
+    after a letter of ring 4: before @1171; r4:17 on ring 1, the sign under it where more of it lies
+400 words, 307 different, 987 letters written (2.47 a word), 159 left out with no piece (0.139); 1.63 signs a letter; 0 flagged words
+  it begins: rokas iok eoky o eo pok oshkeamsh rdasa ook ookoqoka aokas dda o vda o doi dqoka skarr
+the true procedure:       9.1.137.60 | any copy  400 of 400 | 1111 225 1234* 400 1243 320 1324 325 1342 329 1423 320 1432* 239 2222 195 3333 183 4444 162
+  under the true turn 1234: 400 of 400 words in rows; the best other turn 329
+  12 other procedures: under their best turn the most 331, median 93; under the true turn the most 319; their best turn is the true one at 4
+         11.4.209.41 | any copy  400 of 400 | 1111 264 1234* 319 1243 320 1324 324 1342 328 1423 331 1432* 325 2222 259 3333 296 4444 292
+         13.1.100.49 | any copy  227 of 400 | 1111 29 1234* 109 1243 107 1324 111 1342 106 1423 114 1432* 117 2222 51 3333 68 4444 42
+           5.1.84.49 | any copy  203 of 400 | 1111 77 1234* 110 1243 107 1324 101 1342 111 1423 104 1432* 103 2222 29 3333 62 4444 52
+         13.4.197.11 | any copy  138 of 400 | 1111 50 1234* 69 1243 64 1324 100 1342 90 1423 69 1432* 69 2222 43 3333 49 4444 52
+          4.1.68.121 | any copy  222 of 400 | 1111 37 1234* 90 1243 85 1324 81 1342 71 1423 74 1432* 99 2222 52 3333 31 4444 43
+          9.4.102.17 | any copy  124 of 400 | 1111 81 1234* 94 1243 85 1324 78 1342 73 1423 90 1432* 87 2222 33 3333 36 4444 44
+           9.1.258.4 | any copy  207 of 400 | 1111 53 1234* 93 1243 86 1324 90 1342 72 1423 91 1432* 82 2222 25 3333 38 4444 46
+         7.1.188.177 | any copy  230 of 400 | 1111 58 1234* 91 1243 77 1324 88 1342 89 1423 68 1432* 93 2222 33 3333 76 4444 12
+         11.4.166.12 | any copy  133 of 400 | 1111 78 1234* 70 1243 77 1324 72 1342 69 1423 71 1432* 65 2222 42 3333 53 4444 53
+        14.1.202.144 | any copy  180 of 400 | 1111 40 1234* 50 1243 74 1324 77 1342 54 1423 58 1432* 62 2222 19 3333 16 4444 43
+          13.1.19.37 | any copy  122 of 400 | 1111 8 1234* 53 1243 48 1324 46 1342 46 1423 51 1432* 51 2222 26 3333 14 4444 13
+          4.4.101.19 | any copy   63 of 400 | 1111 16 1234* 37 1243 37 1324 31 1342 33 1423 30 1432* 27 2222 8 3333 22 4444 9

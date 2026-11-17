@@ -1,0 +1,161 @@
+dial_foursome_on.json: the wheel 12|3|4, the count on
+1159 procedures, 1135 words; a turn round the row: 1234, 1432
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   149.0 |   218 |     0.0
+  1234 * |   282.0 |   326 |   130.0
+  1243   |   285.0 |   332 |   222.7
+  1324   |   284.0 |   340 |   206.8
+  1342   |   284.0 |   332 |   243.7
+  1423   |   284.0 |   335 |   201.5
+  1432 * |   281.0 |   338 |   154.3
+  2222   |   142.0 |   228 |     0.0
+  3333   |   144.0 |   235 |     0.0
+  4444   |   137.0 |   259 |     0.0
+  a letter on any copy |   559.0 |   750
+  of the turns of four different quarters 2 of 6 go round the row; a turn round the row writes the most of them at 0.245 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median -5.2 words; above at 426 of 1159 procedures
+
+
+dial_foursome_word.json: the wheel 12|3|4, the count word
+1159 procedures, 1135 words; a turn round the row: 1234, 1432, 2143, 2341, 3214, 3412, 4123, 4321
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   149.0 |   218 |    43.5
+  1234 * |   138.0 |   221 |    39.8
+  1243   |   136.0 |   209 |    48.0
+  1324   |   135.0 |   215 |    23.8
+  1342   |   133.0 |   205 |    32.0
+  1423   |   133.0 |   206 |    16.5
+  1432 * |   130.0 |   215 |    31.8
+  2134   |   144.0 |   238 |    65.0
+  2143 * |   146.0 |   221 |    45.0
+  2222   |   142.0 |   228 |    51.0
+  2314   |   146.0 |   209 |    13.0
+  2341 * |   142.0 |   217 |    24.5
+  2413   |   139.0 |   221 |    25.5
+  2431   |   134.0 |   218 |    16.0
+  3124   |   153.0 |   220 |    39.0
+  3142   |   147.0 |   218 |    31.5
+  3214 * |   147.0 |   217 |    64.5
+  3241   |   144.0 |   217 |     8.5
+  3333   |   144.0 |   235 |    49.0
+  3412 * |   147.0 |   220 |    43.0
+  3421   |   147.0 |   216 |    17.0
+  4123 * |   149.0 |   295 |    98.0
+  4132   |   146.0 |   236 |   103.5
+  4213   |   140.0 |   235 |    31.0
+  4231   |   143.0 |   213 |    59.5
+  4312   |   141.0 |   225 |    26.0
+  4321 * |   146.0 |   216 |    74.5
+  4444   |   137.0 |   259 |    38.5
+  a letter on any copy |   559.0 |   750
+  of the turns of four different quarters 8 of 24 go round the row; a turn round the row writes the most of them at 0.431 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median +1.1 words; above at 630 of 1159 procedures
+
+
+dial_foursome_1_2_34_on.json: the wheel 1|2|34, the count on
+436 procedures, 1135 words; a turn round the row: 1234, 1432
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   171.5 |   857 |     5.0
+  1234 * |   308.0 |  1030 |    68.0
+  1243   |   314.5 |  1091 |    75.8
+  1324   |   315.5 |  1064 |    65.3
+  1342   |   314.5 |  1089 |    73.5
+  1423   |   321.0 |  1088 |    83.8
+  1432 * |   303.5 |   956 |    52.0
+  2222   |   166.5 |   843 |     6.5
+  3333   |   161.5 |  1042 |     4.0
+  4444   |   150.5 |   870 |     2.0
+  a letter on any copy |   569.0 |  1133
+  of the turns of four different quarters 2 of 6 go round the row; a turn round the row writes the most of them at 0.287 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median -6.9 words; above at 156 of 436 procedures
+
+
+dial_foursome_1_2_34_word.json: the wheel 1|2|34, the count word
+436 procedures, 1135 words; a turn round the row: 1234, 1432, 2143, 2341, 3214, 3412, 4123, 4321
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   171.5 |   857 |    52.5
+  1234 * |   165.0 |   994 |    18.5
+  1243   |   170.0 |   999 |    12.5
+  1324   |   159.0 |  1011 |     7.5
+  1342   |   155.5 |  1091 |    17.0
+  1423   |   162.0 |   973 |    12.0
+  1432 * |   165.0 |   941 |    16.0
+  2134   |   171.0 |   969 |    16.0
+  2143 * |   170.5 |   943 |    22.0
+  2222   |   166.5 |   843 |    25.0
+  2314   |   163.5 |   990 |    12.5
+  2341 * |   163.5 |  1000 |    15.5
+  2413   |   158.0 |  1087 |    18.0
+  2431   |   164.5 |  1010 |     9.0
+  3124   |   160.0 |  1045 |    15.5
+  3142   |   158.5 |  1013 |    10.0
+  3214 * |   160.5 |   902 |    24.0
+  3241   |   162.0 |   956 |    12.5
+  3333   |   161.5 |  1042 |    18.0
+  3412 * |   163.0 |   945 |    13.0
+  3421   |   158.0 |   936 |     5.0
+  4123 * |   161.0 |   992 |    18.0
+  4132   |   156.5 |   975 |     9.0
+  4213   |   162.0 |  1010 |     7.0
+  4231   |   155.5 |  1097 |     8.0
+  4312   |   154.5 |   974 |     7.5
+  4321 * |   150.0 |   943 |    11.5
+  4444   |   150.5 |   870 |    23.0
+  a letter on any copy |   569.0 |  1133
+  of the turns of four different quarters 8 of 24 go round the row; a turn round the row writes the most of them at 0.436 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median -0.1 words; above at 217 of 436 procedures
+
+
+dial_foursome_1_23_4_on.json: the wheel 1|23|4, the count on
+268 procedures, 1135 words; a turn round the row: 1234, 1432
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   160.5 |   707 |     2.0
+  1234 * |   301.0 |   825 |    27.8
+  1243   |   310.0 |   830 |    41.5
+  1324   |   310.0 |   859 |    49.3
+  1342   |   311.0 |   801 |    49.0
+  1423   |   309.5 |   830 |    55.8
+  1432 * |   302.5 |   875 |    39.5
+  2222   |   148.5 |   731 |     3.0
+  3333   |   148.0 |   662 |     0.0
+  4444   |   139.5 |   721 |     0.0
+  a letter on any copy |   567.5 |  1133
+  of the turns of four different quarters 2 of 6 go round the row; a turn round the row writes the most of them at 0.256 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median -9.4 words; above at 92 of 268 procedures
+
+
+dial_foursome_1_23_4_word.json: the wheel 1|23|4, the count word
+268 procedures, 1135 words; a turn round the row: 1234, 1432, 2143, 2341, 3214, 3412, 4123, 4321
+  turn | median written in rows | most | procedures where it writes the most of the turns (ties shared)
+  1111   |   160.5 |   707 |    25.0
+  1234 * |   141.0 |   766 |     6.0
+  1243   |   142.0 |   741 |     5.5
+  1324   |   152.0 |   770 |    13.5
+  1342   |   150.0 |   733 |     8.0
+  1423   |   160.5 |   749 |    13.5
+  1432 * |   149.0 |   859 |    13.0
+  2134   |   159.0 |   682 |    10.0
+  2143 * |   151.0 |   777 |    12.0
+  2222   |   148.5 |   731 |    17.0
+  2314   |   144.0 |   735 |     3.0
+  2341 * |   151.5 |   719 |     6.0
+  2413   |   149.0 |   704 |     8.0
+  2431   |   149.5 |   680 |     5.0
+  3124   |   151.0 |   749 |    11.0
+  3142   |   152.5 |   721 |     5.0
+  3214 * |   153.0 |   779 |     4.0
+  3241   |   151.0 |   753 |     4.0
+  3333   |   148.0 |   662 |    16.5
+  3412 * |   143.5 |   805 |    11.0
+  3421   |   146.5 |   678 |     7.0
+  4123 * |   151.0 |   772 |     9.5
+  4132   |   149.5 |   726 |     5.5
+  4213   |   152.0 |   676 |    11.0
+  4231   |   141.0 |   693 |     5.0
+  4312   |   154.5 |   667 |    10.5
+  4321 * |   150.5 |   749 |    10.0
+  4444   |   139.5 |   721 |    12.5
+  a letter on any copy |   567.5 |  1133
+  of the turns of four different quarters 8 of 24 go round the row; a turn round the row writes the most of them at 0.363 of the procedures (by chance 0.333)
+  the turns round the row above the other turns of four different quarters (mean of each), per procedure: median -1.9 words; above at 105 of 268 procedures
+

@@ -1,0 +1,22 @@
+a text written by 1.4.110.35+60 under the turn 1234, the count of the letters: on; draw 0
+dials x r3:18 and @170; r4:7; a word begins with ring 4
+    after a letter of ring 3: after @169;v r2:9 on ring 3, without the sign under it
+    after a letter of ring 4: before x r4:14 on ring 1, without the sign under it
+    after a letter of ring 4: before @1171; r4:17 on ring 3, the sign under it where more of it lies
+400 words, 332 different, 922 letters written (2.31 a word), 212 left out with no piece (0.187); 2.25 signs a letter; 0 flagged words
+  it begins: dkeloal deeol daraloteeeol orote lk chalote opaiiiin shelokiin dyr otindaiy opaiiindy dkedf okarofr otlsros otaro ddf qokalsa k
+the true procedure:    1.4.110.35+60 | any copy  400 of 400 | 1111 165 1234* 400 1243 206 1324 209 1342 201 1423 223 1432* 219 2222 154 3333 140 4444 194
+  under the true turn 1234: 400 of 400 words in rows; the best other turn 223
+  12 other procedures: under their best turn the most 190, median 171; under the true turn the most 190; their best turn is the true one at 6
+          1.4.294.35 | any copy  298 of 400 | 1111 71 1234* 190 1243 173 1324 176 1342 154 1423 152 1432* 158 2222 103 3333 75 4444 75
+          0.4.255.52 | any copy  282 of 400 | 1111 89 1234* 179 1243 167 1324 159 1342 143 1423 150 1432* 152 2222 76 3333 84 4444 64
+           15.3.4.30 | any copy  291 of 400 | 1111 108 1234* 176 1243 150 1324 151 1342 156 1423 153 1432* 153 2222 93 3333 57 4444 101
+           2.4.311.3 | any copy  298 of 400 | 1111 90 1234* 174 1243 161 1324 159 1342 157 1423 158 1432* 149 2222 49 3333 66 4444 87
+            0.3.3.13 | any copy  297 of 400 | 1111 56 1234* 154 1243 161 1324 154 1342 162 1423 159 1432* 172 2222 101 3333 90 4444 63
+         11.4.142.35 | any copy  298 of 400 | 1111 60 1234* 158 1243 163 1324 139 1342 146 1423 155 1432* 172 2222 83 3333 85 4444 87
+           19.3.3.45 | any copy  298 of 400 | 1111 113 1234* 158 1243 171 1324 155 1342 159 1423 152 1432* 163 2222 83 3333 76 4444 118
+          16.3.34.79 | any copy  297 of 400 | 1111 82 1234* 154 1243 161 1324 160 1342 157 1423 167 1432* 156 2222 68 3333 95 4444 86
+         17.4.293.50 | any copy  290 of 400 | 1111 81 1234* 144 1243 161 1324 164 1342 156 1423 154 1432* 151 2222 102 3333 87 4444 51
+          7.4.101.19 | any copy  288 of 400 | 1111 60 1234* 150 1243 147 1324 163 1342 138 1423 150 1432* 157 2222 63 3333 86 4444 86
+          5.4.199.66 | any copy  296 of 400 | 1111 31 1234* 155 1243 145 1324 149 1342 146 1423 144 1432* 142 2222 79 3333 78 4444 98
+          13.4.135.3 | any copy  284 of 400 | 1111 80 1234* 153 1243 134 1324 130 1342 144 1423 136 1432* 144 2222 47 3333 56 4444 83

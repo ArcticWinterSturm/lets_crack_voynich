@@ -63,7 +63,11 @@ from analysis.kolo.knife_sieve import Text
 from analysis.kolo.knife_sieve import BENCHES
 
 PAGES = "f66r,f58r,f49v,f85r1"
+# The wheel of a whole run (lay_out): the two turning discs, each named by its first ring, their rings, and the
+# rings that stand with the row. As drawn in the family of 13 Nov 2026: rings 1 and 2 stand, 3 and 4 turn.
+LAYOUT = dialing.LAYOUT
 DISCS = (3, 4)
+DISC_RINGS = {3: (3,), 4: (4,)}
 STANDING_RINGS = (1, 2)
 PIECES = (
     (cut.WHOLE, cut.SKIP),
@@ -527,10 +531,34 @@ def move_marks(rng: random.Random) -> None:
     MOVED_MARKS = {mark: dataclasses.replace(mark, angle=rng.uniform(0, 360)) for mark in knife.markers()}
 
 
+def lay_out(layout: str) -> None:
+    """
+    Another wheel for the whole run: the disc of the row stands, the two other discs of the layout turn. Before any
+    list of parts or dials is asked for; the kept ones are dropped. Only what goes by DISCS follows it (the dials,
+    the parts, dial_sweep.py); the programs of this module with a held quarter are of the layout 12|3|4.
+
+    Raises:
+        ValueError: A layout without two turning discs beside the disc of the row.
+    """
+    global LAYOUT, DISCS, DISC_RINGS, STANDING_RINGS
+    of = knife.disc_of(layout)
+    turning = sorted({disc for disc in of.values() if disc != of[dialing.ROW]})
+    if len(turning) != len(DISCS):
+        raise ValueError(f"the layout {layout!r} has {len(turning)} turning discs beside the disc of the row, not {len(DISCS)}")
+
+    rings = [tuple(ring for ring in sorted(of) if of[ring] == disc) for disc in turning]
+    LAYOUT = dialing.LAYOUT = layout
+    DISCS = tuple(found[0] for found in rings)
+    DISC_RINGS = dict(zip(DISCS, rings))
+    STANDING_RINGS = tuple(ring for ring in sorted(of) if of[ring] == of[dialing.ROW])
+    for kept in (dial_pairs, settings, parts_of, cells_of):
+        kept.cache_clear()
+
+
 @functools.cache
 def dial_pairs() -> tuple[tuple[knife.Marker, knife.Marker], ...]:
-    """Every pair of a dial of ring 3 and a dial of ring 4 (the special signs of the rings)."""
-    return tuple(itertools.product(marks((3,)), marks((4,))))
+    """Every pair of a dial of the first turning disc and a dial of the second (the special signs of their rings)."""
+    return tuple(itertools.product(marks(DISC_RINGS[DISCS[0]]), marks(DISC_RINGS[DISCS[1]])))
 
 
 @functools.cache
@@ -541,10 +569,11 @@ def settings() -> tuple[Setting, ...]:
 @functools.cache
 def parts_of(ring: int) -> tuple[Part, ...]:
     """The parts a letter of the disc of `ring` can be followed by: knives with that disc on one side."""
-    other = DISCS[1 - DISCS.index(ring)]
-    own = marks((ring,))
-    blades = [knife.Knife(mark, target) for mark in own for target in (1, other)]
-    blades += [knife.Knife(mark, ring) for mark in marks(STANDING_RINGS + (other,))]
+    others = DISC_RINGS[DISCS[1 - DISCS.index(ring)]]
+    own = DISC_RINGS[ring]
+    targets = tuple(standing for standing in STANDING_RINGS if standing != dialing.ROW) + others
+    blades = [knife.Knife(mark, target) for mark in marks(own) for target in targets]
+    blades += [knife.Knife(mark, target) for mark in marks(STANDING_RINGS + others) for target in own]
     return tuple(Part(blade, kind, under) for blade in blades for kind, under in PIECES)
 
 
