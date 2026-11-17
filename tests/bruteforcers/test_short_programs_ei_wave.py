@@ -1,3 +1,4 @@
+import re
 import json
 import shlex
 import argparse
@@ -63,13 +64,21 @@ def test_the_jobs_name_their_family_and_variation(capsys):
     with pytest.raises(ValueError):
         wave.jobs(argparse.Namespace(kind="cuts", variations="e+2", hours=1.0))
 
+JUMP_FROM_GAP = re.compile(r"\+(opposite|thread2)\+(next2|prev2|opposite2)\+")
+
 
 def test_every_listed_program_changes_its_book(ctx):
     for kind in wave.KINDS:
         for variation in wave.VARIATIONS:
             size = wave.family_size(kind, variation)
             for program in wave.family_programs(kind, variation, range(0, size, size // 2)):
-                assert ei.varies(ctx.book(program)), program.name
+                book = ctx.book(program)
+                if not (book >= 0).any():
+                    # Listed before a quarter jump from a gap of the row was closed (steps.apply): it writes nothing now.
+                    assert JUMP_FROM_GAP.search(program.name), program.name
+                    continue
+
+                assert ei.varies(book), program.name
 
 
 def test_the_floor_names_the_family_with_its_variation():
