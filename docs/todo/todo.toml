@@ -278,9 +278,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
 co = "(26. 10.: „tohle prostě potřebujeme ověřit … má jít do todo a na testování“; „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“). Hotovo: T1 (pravopis padá, `ch` proti `ee` po stránkách je kresba pod kanonem), T1b nerozlišitelné (I216), T2 slabé, skok kolem lavice není (I217), T3 a T4 ✔ (I215: lavice = tvar běhu `e` za vysokým znakem; `sh` je táž lavice), lavice proti rozepsanému `e` slabě po stránkách (I218), předponu volí místo lavicového tahu (I218), lavice jako značka přechodu mezi kruhy ne (I241: na přepnutí prstence nestojí častěji než nula, ani varianta 2/4; kanon `e X e` slabé). Otevřené: proč lavice na začátku slova."
-pohled = "14. 11."
-stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá; lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322); vysoký znak v lavici jako písmeno, na které se staví značka disku, v téže rodině slabé ne (I323)."
-fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322", "I323"]
+pohled = "17. 11."
+stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova se řídí koncem předchozího slova, pravidlo se stavem přes šev (I330); rodina krátkých programů se stavem ho jako celek nepíše častěji než náhodné míření, jeden člen (zobáček míří tam, kde leží právě opsaný kus) ho drží i při jiných losech, slabé, baterií jazyka neprošel (I331); lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322); vysoký znak v lavici jako písmeno, na které se staví značka disku, v téže rodině slabé ne (I323)."
+fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322", "I323", "I330", "I331"]
 
 [[ukol]]
 id = "T005"
@@ -387,6 +387,16 @@ co = "(RemoteFox ze skenu): šablony čekají ([f58r](remotefox/cteni/f58r.txt) 
 pohled = "6. 11."
 stav = "f58r a f85r1 přečtené (31. 10.), čtou se jako výchozí; f85r2 čeká na RemoteFoxe."
 fakta = []
+
+[[ukol]]
+id = "T154"
+priorita = "P1"
+oddil = "1. Korpusy a systém měření"
+nazev = "Síto lavice: dolní mez podílu po `-n`, `-r`, `-s`"
+co = "(I331): podmínky síta `box.language.bench_seam.passes` jsou jen poměry, takže projde i program, který lavici skoro nepíše (0,02 / 0,00 / 0,00); z 21 členů rodiny `bench_sieve`, které prošly se ztrátou písmen do 0,30, má 15 po `-n`, `-r`, `-s` podíl pod 0,35. Před další rodinou dát sítu dolní mez."
+pohled = "17. 11."
+stav = "nikdo na tom nedělá."
+fakta = ["I331"]
 
 [[ukol]]
 id = "T035"
