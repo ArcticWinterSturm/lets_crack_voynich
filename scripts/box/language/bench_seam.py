@@ -50,7 +50,7 @@ def profile_of(lines: Lines) -> Profile:
 def passes(profile: Profile, least: int = LEAST) -> bool:
     """
     The sieve: enough starts of both kinds, the bench at least twice as common after n, r, s as after y, o, and
-    first in a line under 0.4 of its share after y, o. The manuscript: A 0.84 / 0.30 / 0.02, B 0.29 / 0.09 / 0.01.
+    first in a line under 0.4 of its share after y, o. The manuscript: A 0.83 / 0.30 / 0.02, B 0.29 / 0.09 / 0.01.
     """
     if profile.benched < least or profile.plain < least or min(profile.high, profile.low, profile.first) < least:
         return False
