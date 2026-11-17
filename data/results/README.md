@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-781 běhů, 45 obalů rodin; výsledek zapsaný u 473, „nezapsáno“ u 308.
+782 běhů, 45 obalů rodin; výsledek zapsaný u 474, „nezapsáno“ u 308.
+
+## 2026-11-17
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [bench_battery](2026-11-17_bench_battery/README.md) | — | ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. | I332 | `scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery` |
 
 ## 2026-11-16
 
