@@ -1,0 +1,27 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3815 symbols of 46 in 308 lines of at least 3
+  the planted Latin (two discs): 3815 symbols in 308 lines
+    read as two discs: -4.891 bits a symbol, the words of a line shuffled -5.392 (-5.394 to -5.390), above +0.501 (z +296.7); letters given back 0.984
+    read as one disc: -5.379 bits a symbol, the words of a line shuffled -5.393 (-5.398 to -5.390), above +0.015 (z +4.0); letters given back 0.083
+    read as letters: -5.383 bits a symbol, the words of a line shuffled -5.404 (-5.407 to -5.402), above +0.021 (z +8.6); letters given back 0.094
+    (1260 s)
+  the planted Latin (one disc): 3815 symbols in 308 lines
+    read as two discs: -5.376 bits a symbol, the words of a line shuffled -5.383 (-5.384 to -5.381), above +0.007 (z +6.0); letters given back 0.083
+    read as one disc: -4.898 bits a symbol, the words of a line shuffled -5.387 (-5.388 to -5.386), above +0.489 (z +574.5); letters given back 0.976
+    read as letters: -5.373 bits a symbol, the words of a line shuffled -5.398 (-5.399 to -5.397), above +0.026 (z +27.2); letters given back 0.080
+    (1319 s)
+  the manuscript: 3815 symbols in 308 lines
+    read as two discs: -4.031 bits a symbol, the words of a line shuffled -4.052 (-4.055 to -4.050), above +0.021 (z +10.9)
+    read as one disc: -3.999 bits a symbol, the words of a line shuffled -4.048 (-4.050 to -4.047), above +0.049 (z +42.3)
+    read as letters: -4.017 bits a symbol, the words of a line shuffled -4.046 (-4.049 to -4.044), above +0.030 (z +16.5)
+    (1242 s)
+  a text drawn from the manuscript's chain of symbols (1): 3815 symbols in 308 lines
+    read as two discs: -4.007 bits a symbol, the words of a line shuffled -4.026 (-4.027 to -4.025), above +0.019 (z +25.4)
+    read as one disc: -3.969 bits a symbol, the words of a line shuffled -4.022 (-4.023 to -4.020), above +0.053 (z +38.2)
+    read as letters: -3.960 bits a symbol, the words of a line shuffled -4.015 (-4.018 to -4.014), above +0.055 (z +29.5)
+    (1235 s)
+  a text drawn from the manuscript's chain of symbols (2): 3815 symbols in 308 lines
+    read as two discs: -4.091 bits a symbol, the words of a line shuffled -4.111 (-4.113 to -4.110), above +0.020 (z +14.5)
+    read as one disc: -4.041 bits a symbol, the words of a line shuffled -4.108 (-4.109 to -4.107), above +0.067 (z +78.2)
+    read as letters: -4.050 bits a symbol, the words of a line shuffled -4.104 (-4.105 to -4.103), above +0.054 (z +57.4)
+    (1251 s)
