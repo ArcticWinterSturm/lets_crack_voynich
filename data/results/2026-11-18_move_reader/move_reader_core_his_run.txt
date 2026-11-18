@@ -1,0 +1,14 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 1577 symbols of 36 in 136 lines
+the language latin
+  the planted Latin (written as moves): 1577 symbols of 35 in 136 lines
+    read as a move: -4.917 bits a symbol, the words of a line shuffled -4.953 (-4.958 to -4.945), above +0.035 (z +7.6); letters given back 0.292
+    read as a letter: -4.970 bits a symbol, the words of a line shuffled -4.980 (-4.988 to -4.972), above +0.010 (z +1.9); letters given back 0.058
+  the planted Latin (written as letters): 1577 symbols of 36 in 136 lines
+    read as a move: -4.946 bits a symbol, the words of a line shuffled -4.989 (-4.992 to -4.985), above +0.043 (z +16.5); letters given back 0.074
+    read as a letter: -4.724 bits a symbol, the words of a line shuffled -4.996 (-5.005 to -4.979), above +0.273 (z +30.8); letters given back 0.860
+  the manuscript: 1577 symbols of 36 in 136 lines
+    read as a move: -4.032 bits a symbol, the words of a line shuffled -4.057 (-4.069 to -4.050), above +0.025 (z +4.0)
+    read as a letter: -4.051 bits a symbol, the words of a line shuffled -4.065 (-4.069 to -4.062), above +0.014 (z +5.9)
+      the likeliest move of a symbol (its share): ->15 (0.30)  d>8 (0.31)  k>11 (0.66)  ch>9 (0.64)  t>5 (0.59)  che>1 (1.00)  she>10 (0.32)  ke>4 (0.40)  sh>2 (0.48)  s>4 (1.00)  te>16 (0.91)  kee>8 (0.50)  tch>3 (0.92)  kch>12 (0.42)  p>0 (0.92)  chee>2 (0.38)  pch>0 (0.90)  e>11 (0.51)  f>5 (0.73)  tche>14 (0.99)  pche>16 (0.61)  chd>3 (0.88)  shee>2 (0.58)  kche>0 (0.80)  fch>8 (0.55)  shd>12 (1.00)  tee>14 (0.99)  ksh>0 (0.85)  cht>1 (0.99)  dch>13 (0.44)
+      the first lines under the reader of moves: atonddemferrara | entusionfll | uirerorefi | onefecumfeti | isumanceti | ialioraretusc | siti | olaflllanicu

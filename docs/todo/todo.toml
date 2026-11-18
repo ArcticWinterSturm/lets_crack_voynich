@@ -503,8 +503,8 @@ oddil = "Od RemoteFoxe"
 nazev = "Luštit z jednotek textu, bez postupu s kolem"
 remotefox = "17. 11.: „a nevidim proc proste nemuzeme zkusit lustit“"
 co = "(17. 11.): slovo převést na písmena rovnou z textu (jádro s počtem `e`, koncovka, předpona jako režim; víc podob převodu) a pustit dešifrovací baterii `box.battery` s řešičem volné záměny proti nule `words`. Na jeho čtyřech stránkách (1 135 slov) a na větším kusu ZL (další čtyři stránky, které má číst, a dál) jako pokus, ne měření. Výstup: která podoba převodu čte nad nulou, nebo žádná."
-stav = "dělá se (noc 17. / 18. 11.)."
-pohled = "17. 11."
+stav = "zkoušeno 18. 11., nic nečte: bez stavu (jedno i dvě písmena na jednotku, 17 jazyků; sondy mimo repo) i se stavem (`scripts/analysis/slovo/move_reader.py`, `data/results/2026-11-18_move_reader/`: symbol jako posun, podle švu, 27 jazyků); zasazená latina se čte z 0,95 až 0,98. Otevřené: tvar stavu, který mění každé slovo a v napsaném není vidět; každý znak jako krok (učení neprošlo kontrolou); víc jeho čtení."
+pohled = "18. 11."
 fakta = []
 
 [[ukol]]
@@ -514,8 +514,8 @@ oddil = "Od RemoteFoxe"
 nazev = "Co ve slově je stav a co je volné"
 remotefox = "17. 11.: „idealne nejaky hypotezy o tom jak to funguje a nebo jak dostat z textu data o tom jak to funguje“"
 co = "(17. 11.): slovo jako předpona (nic, `o`, `qo`, `y`), jádro (lavice, vysoký znak nebo `d` / `s`), počet `e`, koncovka. Sondy na čtyřech stránkách: `e` stojí jen po `k`, `t`, `ch`, `sh`; `k` a `t` jsou vůči zbytku slova zaměnitelné; koncovku určuje počet `e`; předpona se mezi sousedy slabě drží; lavice na začátku slova závisí na konci předchozího (I330). Udělat z toho úplnou tabulku: které místo slova jde předpovědět z ostatních míst, z konce předchozího slova a z místa v řádku, a co zbyde jako volné (kandidát na otevřený text). Pravidla stavu jsou síto pro pool, volná místa jednotky pro T156."
-stav = "dělá se (noc 17. / 18. 11.); sondy v `~/.cache/kolo_pouziti_save/2026-11-17_ctverice/`."
-pohled = "17. 11."
+stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno."
+pohled = "18. 11."
 fakta = []
 
 [[ukol]]

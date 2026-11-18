@@ -12,7 +12,7 @@ skript = "scripts/analysis/slovo/move_reader.py"
 commit = "viz git log"
 verdikt = "ne: rukopis má pod čtenářem posunů desetinu toho, co zasazená latina, a stejně nebo víc dá text vylosovaný jen z vazby sousedních symbolů rukopisu; smíšený čtenář podle švu nic"
 fakta = []
-soubory = ["move_reader_core_eight_both_run.txt", "move_reader_front_eight_run.txt", "move_reader_unit_eight_run.txt", "move_reader_front_by_seam_eight_seam_run.txt", "move_reader_languages_run.txt", "move_reader_core_by_seam_eight_run.txt", "move_reader_front_by_seam_eight_run.txt", "move_reader_core_eight_run.txt"]
+soubory = ["move_reader_chain_run.txt", "move_reader_core_by_seam_eight_seam_run.txt", "move_reader_core_his_run.txt", "move_reader_core_eight_both_run.txt", "move_reader_front_eight_run.txt", "move_reader_unit_eight_run.txt", "move_reader_front_by_seam_eight_seam_run.txt", "move_reader_languages_run.txt", "move_reader_core_by_seam_eight_run.txt", "move_reader_front_by_seam_eight_run.txt", "move_reader_core_eight_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (zápis, 18. 11. 2026)"
 ```
@@ -29,9 +29,11 @@ K tomu jeho věta z 18. 11. o švu: „no ten sev neco rika spis o kvadrantech k
 | `front` (předpona a jádro) | 49 | posuny +0,482 (0,98); bez stavu +0,306 (0,95) | +0,051 | +0,030 |
 | `unit` (jádro s počtem a koncovka) | 136 | posuny se nenašly (0,10); bez stavu +0,246 (0,83) | +0,032 | +0,038 |
 | `front|seam`, čtenář `seam` | 99 | podle švu +0,369 (0,96) | +0,003 (z 0,9) | |
+| `core|seam`, čtenář `seam` | 102 | podle švu +0,332 (0,95) | +0,004 (z 1,2) | |
+| `core`, jen jeho čtyři stránky (1 577 symbolů) | 36 | posuny se nenašly (0,29); bez stavu +0,273 (0,86) | nesoudí se (+0,025) | +0,014 |
 
 - Rukopis má pod čtenářem posunů asi desetinu toho, co skutečná šifra tohohle druhu.
-- **Kontrola řetězem** (sonda `chain_control_core_run.txt` mimo repo, v repu příkaz `chain`): text vylosovaný jen z vazby symbolu na předchozí symbol rukopisu dá čtenáři posunů +0,058 až +0,064 a čtenáři písmen +0,055 až +0,064 (tři losy), rukopis +0,050 a +0,028. Co čtenář posunů na rukopisu vidí, je tedy šev a jemu podobné vazby prvního řádu, ne šifra s posuny. Že je čtenář posunů nad čtenářem písmen, nic neznamená.
+- **Kontrola řetězem** (`move_reader_chain_run.txt`): text vylosovaný jen z vazby symbolu na předchozí symbol rukopisu dá čtenáři posunů +0,054 až +0,067 a čtenáři písmen +0,048 až +0,053 (tři losy), rukopis +0,048 a +0,027. Co čtenář posunů na rukopisu vidí, je tedy šev a jemu podobné vazby prvního řádu, ne šifra s posuny. Že je čtenář posunů nad čtenářem písmen, nic neznamená.
 - Smíšený čtenář podle švu: zasazený text přečte (0,96 písmen), rukopis nad nulou nestojí.
 - **Jazyky** (`move_reader_languages_run.txt`, schéma `core`, 27 jazyků baterie, tři nuly na jazyk): čtenář posunů +0,033 (rétorománština, furlanština) až +0,055 (navarrština), latina +0,043; čtenář písmen +0,020 až +0,033. Žádný jazyk nevyčnívá; rozdíly jsou v šumu startů.
 - U schémat se značkou švu (`front|seam`, `core|seam`) vycházejí čtenáři `move` a `letter` výš (+0,11 až +0,125 a +0,03 až +0,06). Je to artefakt značky: značka slova plyne z konce slova před ním, takže přeházení slov ji rozbije.
@@ -40,6 +42,7 @@ K tomu jeho věta z 18. 11. o švu: „no ten sev neco rika spis o kvadrantech k
 - Asi polovina náhodných startů učení zasazenou tabulku najde celou (0,96 až 0,98 písmen zpátky), zbytek skončí v ničem a mezi tím nic neleží; bere se nejlepší z osmi.
 - Čím víc symbolů na stejný text, tím hůř: při ~45 symbolech na 3 820 míst kontrola prochází, při ~100 a 136 už čistá kontrola posunů ne. Na jeho čtyřech stránkách samotných (1 577 symbolů) je nástroj na hraně.
 - Abeceda leží na řadě v pořadí 17 tříd `box.plaintext.latin17` (předpoklad testu A baterie). Jiné rozložení písmen na řadě nástroj nezkouší.
+- Schémata o dvou symbolech na jednotku (`core,ending`, `front,ending`; 7 640 symbolů) se do dvou a půl hodiny na běh nevešla a výpis nemají; nespočítáno.
 - Jeden symbol nese jedno písmeno; „každý znak má svůj krok a slovo posune kolo o součet“ se učit nepodařilo (sonda mimo repo, kontrola neprošla), takže o té podobě výsledek neříká nic.
 - Tři dřívější podoby téhož pokusu kontrolou neprošly a nejsou v repu: tvrdé hledání posunů (krokové i žíhání), čtenář bez jazyka (přechody učené taky) a kroky po znacích.
 

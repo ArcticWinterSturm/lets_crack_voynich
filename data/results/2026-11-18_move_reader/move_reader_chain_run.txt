@@ -1,0 +1,14 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3820 symbols of 46 in 311 lines
+  the manuscript: 3820 symbols of 46 in 311 lines
+    read as a move: -4.000 bits a symbol, the words of a line shuffled -4.047 (-4.050 to -4.045), above +0.048 (z +21.5)
+    read as a letter: -4.016 bits a symbol, the words of a line shuffled -4.043 (-4.046 to -4.039), above +0.027 (z +10.8)
+  a text drawn from the manuscript's chain of symbols, draw 0: 3820 symbols of 46 in 311 lines
+    read as a move: -3.993 bits a symbol, the words of a line shuffled -4.047 (-4.051 to -4.041), above +0.054 (z +14.9)
+    read as a letter: -3.993 bits a symbol, the words of a line shuffled -4.045 (-4.049 to -4.042), above +0.051 (z +17.6)
+  a text drawn from the manuscript's chain of symbols, draw 1: 3820 symbols of 46 in 311 lines
+    read as a move: -3.903 bits a symbol, the words of a line shuffled -3.970 (-3.973 to -3.967), above +0.067 (z +29.6)
+    read as a letter: -3.917 bits a symbol, the words of a line shuffled -3.965 (-3.967 to -3.964), above +0.048 (z +39.1)
+  a text drawn from the manuscript's chain of symbols, draw 2: 3820 symbols of 46 in 311 lines
+    read as a move: -3.942 bits a symbol, the words of a line shuffled -4.001 (-4.004 to -3.997), above +0.059 (z +22.7)
+    read as a letter: -3.945 bits a symbol, the words of a line shuffled -3.998 (-4.002 to -3.995), above +0.053 (z +17.8)
