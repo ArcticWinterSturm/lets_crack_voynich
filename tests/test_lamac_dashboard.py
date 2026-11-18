@@ -352,6 +352,7 @@ FAMILY_SAMPLES = {
     "thread_envelope": ["thread_envelope_0000", "thread_envelope_0039"],
     "dial_sieve": ["dial_sieve_0000", "dial_sieve_0041"],
     "bench_sieve": ["bench_sieve_0000", "bench_sieve_0412"],
+    "reader_sweep": ["reader_sweep_0000", "reader_sweep_0262"],
     "dial_sweep": ["dial_sweep_0000", "dial_sweep_0199", "dial_sweep_grow_0007", "dial_sweep_null3_0150", "dial_sweep_chain_0011"],
     "short_programs_w5abz": ["short_programs_w5abz_f58r_0000", "short_programs_w5abz_f66r_0017"],
     "short_programs_w4rotpara": ["short_programs_w4rotpara_1-2-34_0000", "short_programs_w4rotpara_12-3-4_0011", "short_programs_w4rotpara_1-23-4q_0002"],

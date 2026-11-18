@@ -1,0 +1,17 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3820 symbols of 46 in 311 lines; the labels `first`: 14
+  the planted Latin (letters, a secret turn a label): 3820 symbols in 311 lines, read as letters
+    with a turn a label -4.881 bits a symbol, with no turn -5.361: the turns give +0.480; letters given back 0.989, with no turn 0.152
+    the labels dealt anew: -5.365, letters given back 0.068
+    the labels dealt anew: -5.367, letters given back 0.084
+    the labels dealt anew -5.366 (-5.367 to -5.365): the true labels above them +0.484
+    the rows of the table mixed for a label instead of turned -5.191: the turns above the mixing +0.310
+    the words of a line shuffled -5.285: the text above it +0.403
+    (793 s)
+  the manuscript: 3820 symbols in 311 lines, read as letters
+    with a turn a label -3.985 bits a symbol, with no turn -4.020: the turns give +0.035
+    the labels dealt anew -4.025 (-4.030 to -4.020): the true labels above them +0.040
+    the rows of the table mixed for a label instead of turned -3.976: the turns above the mixing -0.009
+    the words of a line shuffled -4.005: the text above it +0.019
+    the turns: d (57 lines) 13 (1.00), q (45 lines) 13 (1.00), s (44 lines) 13 (1.00), o (34 lines) 13 (1.00), y (33 lines) 13 (1.00), p (27 lines) 1 (1.00), t (24 lines) 12 (1.00), sh (18 lines) 15 (1.00), ch (9 lines) 2 (1.00), l (8 lines) 4 (1.00), r (5 lines) 13 (0.38), k (5 lines) 1 (1.00), f (1 lines) 6 (0.28), ? (1 lines) 9 (0.35)
+    (820 s)

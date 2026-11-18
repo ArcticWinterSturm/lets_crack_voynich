@@ -1898,6 +1898,17 @@ remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadra
 agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
 
 [[family]]
+id = "reader_sweep"
+pattern = '^reader_sweep_\d{4}$'
+title = "reader sweep · word cuts × readers"
+description = "every cut of a word's unit of ten places into one symbol or two (at most two places left out, 17 to 60 symbols a kind) under every reader for a cipher with a state: a symbol as a letter, as the move from the letter before (one disc), as the move from the letter two back (two discs), and as a letter with a hidden turn of the wheel shared by the lines that begin with the same sign or stand on the same page; a piece carries its own planted Latin and a text drawn from the chain of the text's own symbols"
+writeup = ""
+status = "reads"
+note = "scripts/analysis/slovo/reader_sweep.py (schemes / run / jobs / summary) over move_reader.py, disc_reader.py and setting_reader.py of the same folder; jobs data/reader_sweep_jobs.txt, names reader_sweep_NNNN, a job takes its pieces (a scheme under a reader). Read out by reader_sweep.py summary over the checkpoints: the pieces whose planted Latin came back, by what the text has above its shuffled lines beyond what the text of its own chain has."
+remotefox = "„otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik“; „pismeno je realne nejaky nastaveni, ktery ti rika at pretocis kola na tohle“ (10. 11. 2026); „taky musíš počítat že tam nějak leze cleartext pořád, takže nějaká rotace se musí dělat co písmeno“ (18. 11.); „mame nejakou hypotezu co jde hledat bruteforcem?“ a na odpověď agentky kola (rozdělení slova na symboly × čtenář): „no ok“ (18. 11.)."
+agent = "Agentka kola 18. 11. 2026, vše osa hledání: řez slova na jednotky o deseti místech (A13) a že symbol tvoří sousední místa; nejvýš dvě místa vynechaná a 17 až 60 symbolů na druh; abeceda na řadě popořadě (latin17; posunuté, zrcadlené a krokované pořadí je pro tyhle čtenáře totéž, zamíchané se nehledá); latina; disky se střídají přísně a řádek začíná na nule; nastavení řádku je pootočení celé tabulky; osm stránek, z toho čtyři ZL."
+
+[[family]]
 id = "bench_sieve"
 pattern = '^bench_sieve_\d{4}$'
 title = "bench sieve · state across the seam"

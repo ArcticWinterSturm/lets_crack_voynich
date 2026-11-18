@@ -1,0 +1,28 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3820 symbols of 46 in 311 lines; the labels `first`: 14
+  the planted Latin (letters, a secret turn a label): 3820 symbols in 311 lines, read as letters
+    with a turn a label -4.881 bits a symbol, with no turn -5.361: the turns give +0.480; letters given back 0.989, with no turn 0.152
+    the labels dealt anew: -5.365, letters given back 0.068
+    the labels dealt anew: -5.367, letters given back 0.084
+    the labels dealt anew -5.366 (-5.367 to -5.365): the true labels above them +0.484
+    the words of a line shuffled -5.279: the text above it +0.398
+    (678 s)
+  the manuscript: 3820 symbols in 311 lines, read as letters
+    with a turn a label -3.987 bits a symbol, with no turn -4.019: the turns give +0.032
+    the labels dealt anew -4.026 (-4.029 to -4.024): the true labels above them +0.040
+    the words of a line shuffled -4.007: the text above it +0.020
+    the turns: d (57 lines) 8 (1.00), q (45 lines) 8 (1.00), s (44 lines) 8 (1.00), o (34 lines) 8 (1.00), y (33 lines) 8 (1.00), p (27 lines) 1 (1.00), t (24 lines) 14 (1.00), sh (18 lines) 8 (1.00), ch (9 lines) 8 (0.99), l (8 lines) 8 (1.00), r (5 lines) 9 (0.92), k (5 lines) 11 (1.00), f (1 lines) 12 (0.44), ? (1 lines) 9 (0.30)
+    (663 s)
+  the planted Latin (one disc, a secret turn a label): 3820 symbols in 311 lines, read as one disc
+    with a turn a label -5.391 bits a symbol, with no turn -5.409: the turns give +0.017; letters given back 0.090, with no turn 0.081
+    the labels dealt anew: -5.408, letters given back 0.078
+    the labels dealt anew: -5.416, letters given back 0.078
+    the labels dealt anew -5.412 (-5.416 to -5.408): the true labels above them +0.021
+    the words of a line shuffled -5.403: the text above it +0.012
+    (2066 s)
+  the manuscript: 3820 symbols in 311 lines, read as one disc
+    with a turn a label -4.001 bits a symbol, with no turn -3.997: the turns give -0.003
+    the labels dealt anew -4.017 (-4.017 to -4.016): the true labels above them +0.016
+    the words of a line shuffled -4.037: the text above it +0.036
+    the turns: d (57 lines) 7 (1.00), q (45 lines) 11 (1.00), s (44 lines) 7 (1.00), o (34 lines) 11 (1.00), y (33 lines) 7 (1.00), p (27 lines) 9 (1.00), t (24 lines) 3 (1.00), sh (18 lines) 3 (1.00), ch (9 lines) 15 (0.65), l (8 lines) 11 (0.70), r (5 lines) 12 (0.36), k (5 lines) 9 (0.84), f (1 lines) 6 (0.17), ? (1 lines) 16 (0.11)
+    (2069 s)
