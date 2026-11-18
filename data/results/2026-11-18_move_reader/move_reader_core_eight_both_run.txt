@@ -1,0 +1,14 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3820 symbols of 46 in 311 lines
+the language latin
+  the planted Latin (written as moves): 3820 symbols of 44 in 311 lines
+    read as a move: -4.866 bits a symbol, the words of a line shuffled -5.356 (-5.361 to -5.352), above +0.490 (z +168.9); letters given back 0.981
+    read as a letter: -5.347 bits a symbol, the words of a line shuffled -5.364 (-5.370 to -5.361), above +0.017 (z +5.5); letters given back 0.074
+  the planted Latin (written as letters): 3820 symbols of 49 in 311 lines
+    read as a move: -5.451 bits a symbol, the words of a line shuffled -5.501 (-5.506 to -5.492), above +0.050 (z +11.1); letters given back 0.125
+    read as a letter: -5.190 bits a symbol, the words of a line shuffled -5.505 (-5.513 to -5.499), above +0.315 (z +66.4); letters given back 0.945
+  the manuscript: 3820 symbols of 46 in 311 lines
+    read as a move: -3.995 bits a symbol, the words of a line shuffled -4.047 (-4.049 to -4.046), above +0.052 (z +52.3)
+    read as a letter: -4.016 bits a symbol, the words of a line shuffled -4.044 (-4.049 to -4.041), above +0.029 (z +8.5)
+      the likeliest move of a symbol (its share): ->15 (0.23)  k>7 (0.51)  che>10 (0.49)  d>16 (0.50)  t>12 (0.65)  she>14 (0.36)  kee>3 (0.39)  ch>1 (0.76)  ke>8 (0.31)  s>4 (0.79)  te>3 (0.39)  sh>8 (0.78)  tee>5 (0.69)  shee>13 (0.59)  p>0 (0.43)  chee>14 (0.79)  tch>9 (0.47)  kch>9 (0.59)  chk>1 (1.00)  pche>16 (0.64)  chd>9 (0.81)  tche>4 (0.66)  pch>0 (0.83)  e>1 (0.88)  cht>1 (0.82)  f>9 (1.00)  shk>6 (0.99)  shd>5 (0.60)  sht>1 (0.91)  kche>14 (0.58)
+      the first lines under the reader of moves: anutuulelillant | esfimansidi | oricuibest | indrusfonsec | afanensita | deficoruitumf | anis | fralellintfe

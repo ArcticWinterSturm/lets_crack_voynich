@@ -1,0 +1,29 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `core`: 3820 symbols of 46 in 311 lines
+  latin          as a move: -4.001, shuffled -4.044, above +0.043; as a letter: -4.014, shuffled -4.038, above +0.024;
+  italian        as a move: -3.982, shuffled -4.033, above +0.051; as a letter: -4.004, shuffled -4.030, above +0.026;
+  italianmed     as a move: -3.995, shuffled -4.041, above +0.047; as a letter: -4.007, shuffled -4.033, above +0.026;
+  northitalian   as a move: -3.989, shuffled -4.040, above +0.050; as a letter: -4.006, shuffled -4.031, above +0.025;
+  venetian       as a move: -3.985, shuffled -4.038, above +0.053; as a letter: -4.009, shuffled -4.033, above +0.024;
+  lombard        as a move: -3.993, shuffled -4.044, above +0.051; as a letter: -4.014, shuffled -4.037, above +0.023;
+  lombardapoc    as a move: -3.988, shuffled -4.041, above +0.054; as a letter: -4.027, shuffled -4.049, above +0.022;
+  ligurianapoc   as a move: -3.993, shuffled -4.039, above +0.046; as a letter: -4.009, shuffled -4.034, above +0.024;
+  piedmontese    as a move: -3.998, shuffled -4.041, above +0.043; as a letter: -4.020, shuffled -4.040, above +0.020;
+  sicilian       as a move: -3.984, shuffled -4.038, above +0.054; as a letter: -4.007, shuffled -4.030, above +0.023;
+  sardinian      as a move: -3.988, shuffled -4.032, above +0.044; as a letter: -3.993, shuffled -4.020, above +0.027;
+  friulian       as a move: -4.014, shuffled -4.047, above +0.033; as a letter: -4.003, shuffled -4.034, above +0.032;
+  romansh        as a move: -4.011, shuffled -4.044, above +0.033; as a letter: -4.002, shuffled -4.026, above +0.024;
+  francoitalian  as a move: -4.000, shuffled -4.045, above +0.045; as a letter: -4.018, shuffled -4.042, above +0.024;
+  occitan        as a move: -3.991, shuffled -4.041, above +0.049; as a letter: -4.018, shuffled -4.044, above +0.026;
+  catalan        as a move: -3.981, shuffled -4.035, above +0.054; as a letter: -4.010, shuffled -4.034, above +0.024;
+  castilian      as a move: -3.989, shuffled -4.036, above +0.047; as a letter: -4.010, shuffled -4.039, above +0.030;
+  aragonese      as a move: -3.983, shuffled -4.033, above +0.050; as a letter: -4.005, shuffled -4.029, above +0.024;
+  leonese        as a move: -3.983, shuffled -4.033, above +0.049; as a letter: -3.999, shuffled -4.032, above +0.033;
+  navarro        as a move: -3.986, shuffled -4.041, above +0.055; as a letter: -4.008, shuffled -4.034, above +0.026;
+  portuguese     as a move: -3.988, shuffled -4.038, above +0.049; as a letter: -4.010, shuffled -4.034, above +0.024;
+  ofr            as a move: -3.991, shuffled -4.037, above +0.045; as a letter: -4.012, shuffled -4.038, above +0.026;
+  frm            as a move: -3.997, shuffled -4.039, above +0.042; as a letter: -4.008, shuffled -4.033, above +0.024;
+  mhg            as a move: -3.994, shuffled -4.041, above +0.047; as a letter: -4.009, shuffled -4.031, above +0.022;
+  enhg           as a move: -4.004, shuffled -4.048, above +0.044; as a letter: -4.008, shuffled -4.034, above +0.026;
+  mnd            as a move: -3.982, shuffled -4.032, above +0.050; as a letter: -3.998, shuffled -4.025, above +0.027;
+  mdu            as a move: -3.987, shuffled -4.036, above +0.050; as a letter: -4.006, shuffled -4.028, above +0.022;

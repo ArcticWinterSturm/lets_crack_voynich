@@ -1,0 +1,14 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `front|seam`: 3820 symbols of 95 in 311 lines
+the language latin
+  the planted Latin (written as moves): 3820 symbols of 95 in 311 lines
+    read as a move: -6.360 bits a symbol, the words of a line shuffled -6.385 (-6.389 to -6.382), above +0.025 (z +10.3); letters given back 0.164
+    read as a letter: -6.409 bits a symbol, the words of a line shuffled -6.416 (-6.418 to -6.413), above +0.007 (z +3.7); letters given back 0.069
+  the planted Latin (written as letters): 3820 symbols of 93 in 311 lines
+    read as a move: -6.328 bits a symbol, the words of a line shuffled -6.359 (-6.360 to -6.356), above +0.031 (z +20.4); letters given back 0.085
+    read as a letter: -6.102 bits a symbol, the words of a line shuffled -6.384 (-6.386 to -6.380), above +0.282 (z +138.8); letters given back 0.899
+  the manuscript: 3820 symbols of 95 in 311 lines
+    read as a move: -5.208 bits a symbol, the words of a line shuffled -5.316 (-5.320 to -5.309), above +0.108 (z +29.7)
+    read as a letter: -5.252 bits a symbol, the words of a line shuffled -5.278 (-5.282 to -5.275), above +0.027 (z +11.7)
+      the likeliest move of a symbol (its share): ->11 (0.80)  N:ch>14 (0.65)  k>16 (0.65)  N:>2 (0.56)  Y:qok>3 (0.42)  N:sh>9 (0.71)  Y:>5 (0.67)  N:o>10 (0.43)  Y:ch>10 (0.78)  ch>7 (0.50)  Y:d>3 (0.50)  o>7 (0.59)  Y:ot>6 (1.00)  N:d>6 (0.65)  N:ok>3 (0.38)  t>12 (0.65)  N:ot>6 (0.69)  Y:ok>6 (0.76)  Y:sh>1 (0.97)  Y:o>8 (0.60)  Y:qot>12 (0.84)  N:qok>14 (0.54)  sh>13 (0.87)  d>7 (0.93)  S:s>0 (0.61)  N:k>2 (0.51)  Y:k>5 (0.54)  S:d>0 (1.00)  Y:qo>8 (1.00)  Y:s>3 (0.31)
+      the first lines under the reader of moves: etederantcuteta | alinfimfint | esinidener | ristantineti | riderotume | esituliditura | ruic | asariosesema

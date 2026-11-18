@@ -1,0 +1,19 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `front|seam`: 3820 symbols of 99 in 311 lines
+the language latin
+  the planted Latin (written as moves): 3820 symbols of 100 in 311 lines
+    read as a move: -6.430 bits a symbol, the words of a line shuffled -6.448 (-6.450 to -6.444), above +0.018 (z +7.1); letters given back 0.134
+    read as a letter: -6.466 bits a symbol, the words of a line shuffled -6.481 (-6.487 to -6.473), above +0.014 (z +3.1); letters given back 0.081
+  the planted Latin (written as letters): 3820 symbols of 98 in 311 lines
+    read as a move: -6.398 bits a symbol, the words of a line shuffled -6.426 (-6.429 to -6.422), above +0.028 (z +11.6); letters given back 0.067
+    read as a letter: -6.175 bits a symbol, the words of a line shuffled -6.453 (-6.457 to -6.448), above +0.278 (z +92.0); letters given back 0.871
+  the planted Latin (written by the seam): 3820 symbols of 68 in 311 lines
+    read as a move: -5.740 bits a symbol, the words of a line shuffled -5.791 (-5.798 to -5.785), above +0.050 (z +11.9); letters given back 0.081
+    read as a letter: -5.765 bits a symbol, the words of a line shuffled -5.806 (-5.808 to -5.803), above +0.041 (z +24.0); letters given back 0.118
+    read as a seam: -4.453 bits a symbol, the words of a line shuffled -4.822 (-4.826 to -4.817), above +0.369 (z +121.3); letters given back 0.964
+  the manuscript: 3820 symbols of 99 in 311 lines
+    read as a move: -5.314 bits a symbol, the words of a line shuffled -5.423 (-5.428 to -5.414), above +0.109 (z +22.3)
+    read as a letter: -5.357 bits a symbol, the words of a line shuffled -5.386 (-5.392 to -5.380), above +0.029 (z +6.6)
+    read as a seam: -4.447 bits a symbol, the words of a line shuffled -4.450 (-4.453 to -4.444), above +0.003 (z +0.9)
+      the likeliest move of a symbol (its share): ->9 (0.81)  N:ch>8 (0.34)  k>7 (0.55)  N:>8 (0.34)  Y:qok>15 (0.46)  N:sh>16 (0.58)  Y:>10 (1.00)  N:o>12 (0.56)  Y:ch>2 (0.73)  ch>7 (0.66)  Y:d>1 (0.93)  o>9 (0.58)  Y:ot>6 (1.00)  N:d>3 (0.47)  N:ok>5 (0.50)  t>15 (0.93)  N:ot>8 (0.57)  Y:ok>14 (0.80)  Y:sh>14 (0.73)  Y:o>6 (0.98)  Y:qot>6 (0.53)  N:qok>14 (0.43)  sh>3 (0.50)  d>3 (0.76)  S:s>0 (0.49)  N:k>7 (0.88)  Y:k>13 (0.31)  S:d>13 (0.56)  Y:qo>5 (0.99)  Y:s>1 (0.81)
+      the first lines under the reader of moves: eretanicisumhur | aumiafatuem | acusumetat | anosdontucui | atatsecurf | acocumatumsfa | afer | etutufuradin
