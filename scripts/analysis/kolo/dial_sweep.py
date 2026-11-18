@@ -121,7 +121,7 @@ def main() -> None:
     if args.command == "run":
         if args.marks_draw:
             ds.move_marks(streams.rng(SEED, "dial_sweep", "marks", args.marks_draw))
-        run(args, text)
+        run_part(args, text)
     if args.command == "grow":
         grow(args, text)
     if args.command == "summary":
@@ -199,7 +199,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def run(args: argparse.Namespace, text: Text) -> None:
+def run_part(args: argparse.Namespace, text: Text) -> None:
     reg = registration()
     if args.anchor not in text.names:
         raise ValueError(f"no line {args.anchor} in the pages read")

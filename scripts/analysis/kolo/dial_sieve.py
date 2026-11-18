@@ -132,7 +132,7 @@ def main() -> None:
         Path(args.out).write_text(json.dumps(listing, separators=(",", ":")))
         print(f"{len(listing['procedures'])} procedures write the first {args.words} words of {args.anchor}; kept in {args.out}")
     if args.command == "run":
-        run(args, text)
+        run_part(args, text)
     if args.command == "summary":
         print(describe_runs(text, [Path(name) for name in args.files], args.show))
 
@@ -171,7 +171,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def run(args: argparse.Namespace, text: Text) -> None:
+def run_part(args: argparse.Namespace, text: Text) -> None:
     reg = registration()
     listed = listed_procedures(text, args)
     mine = listed[args.part :: args.parts]

@@ -93,7 +93,7 @@ def main() -> None:
             kinds = np.bincount(disc_reader.kinds_of(number, count)).tolist()
             print(f"  {scheme.key:24s} symbols a kind {kinds}")
         return
-    run(args)
+    run_part(args)
 
 
 def parse_args() -> argparse.Namespace:
@@ -113,7 +113,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def run(args: argparse.Namespace) -> None:
+def run_part(args: argparse.Namespace) -> None:
     reg = registration()
     everything = pieces()
     mine = everything[args.part :: args.parts]
