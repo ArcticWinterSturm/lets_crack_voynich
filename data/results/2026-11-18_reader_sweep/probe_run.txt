@@ -1,0 +1,6 @@
+reader_sweep reader_sweep/1 registration 2ddde8db0da45924; part 0/106: 5 of 530 pieces
+PbtB|eaidcy letters: {"symbols": 7638, "kinds": [49, 53], "lines": 310, "planted": -4.9713, "back": 0.9474, "text": -4.1708, "chain": -4.1787, "text_null": -4.2154, "chain_null": -4.2399, "seconds": 103}
+tBea|idcy one disc: {"symbols": 7638, "kinds": [17, 51], "lines": 310, "planted": -4.2364, "back": 0.9958, "text": -3.6356, "chain": -3.6388, "text_null": -3.6418, "chain_null": -3.6373, "seconds": 261}
+PBe|aidcy two discs: {"symbols": 7638, "kinds": [25, 31], "lines": 310, "planted": -4.097, "back": 0.9961, "text": -3.3998, "chain": -3.3751, "text_null": -3.4158, "chain_null": -3.3898, "seconds": 2151}
+PbB|eadcy first:letters: {"symbols": 7638, "kinds": [17, 50], "lines": 310, "planted": -4.2165, "back": 0.9903, "text": -3.45, "chain": -3.3666, "text_null": -3.4085, "chain_null": -3.3632, "seconds": 1108}
+Pbt|Baidc page:letters: {"symbols": 7638, "kinds": [33, 35], "lines": 310, "planted": -4.4171, "back": 0.9897, "text": -3.6958, "chain": -3.6638, "text_null": -3.6876, "chain_null": -3.6634, "seconds": 1196}
