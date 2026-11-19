@@ -2,13 +2,30 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-782 běhů, 45 obalů rodin; výsledek zapsaný u 474, „nezapsáno“ u 308.
+789 běhů, 45 obalů rodin; výsledek zapsaný u 480, „nezapsáno“ u 309.
+
+## 2026-11-19
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [reader_sweep](2026-11-18_reader_sweep/README.md) | — | ne: žádné rozdělení slova na dva symboly pod žádným z pěti čtenářů nedá víc než pár setin bitu na symbol nad textem z vlastního řetězu; zasazená latina dává 0,3 až 0,5 | I341 | `scripts/analysis/slovo/reader_sweep.py` |
+| [step_reader](2026-11-19_step_reader/README.md) | — | ne: rukopis má pod nejlepším krokem nejvýš +0,016 bitu na symbol nad žádným krokem (v šesti případech z osmi je nejlepší krok 0), text se slovy řádku v jiném pořadí si najde až +0,020; zasazená latina +0,52 až +0,55 | I342 | `scripts/analysis/slovo/step_reader.py` |
+
+## 2026-11-18
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [disc_reader](2026-11-18_disc_reader/README.md) | — | ne: rukopis má pod čtenářem dvou disků +0,021 a +0,022 bitu na symbol, text vylosovaný jen z jeho vlastního řetězu symbolů +0,018 až +0,034; zasazená latina +0,50 a +0,54 | I339 | `scripts/analysis/slovo/disc_reader.py` |
+| [move_reader](2026-11-18_move_reader/README.md) | — | ne: rukopis má pod čtenářem posunů desetinu toho, co zasazená latina, a stejně nebo víc dá text vylosovaný jen z vazby sousedních symbolů rukopisu; smíšený čtenář podle švu nic | I338 | `scripts/analysis/slovo/move_reader.py` |
+| [setting_reader](2026-11-18_setting_reader/README.md) | — | ne: značky řádky třídí (pravé značky nad rozdanými +0,040 a +0,087 bitu na symbol), ale rozdaná pořadí řádků tabulky dají totéž co pootočení (−0,009 a −0,005; u zasazené latiny je pootočení o +0,31 výš) a pořadí slov pod tím jazyk nenese | I340 | `scripts/analysis/slovo/setting_reader.py` |
 
 ## 2026-11-17
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [bench_battery](2026-11-17_bench_battery/README.md) | — | ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. | I332 | `scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery` |
+| [dial_foursome](2026-11-17_dial_foursome/README.md) | — | ne (jen pro rodinu jednoho nože na disk): pořadí dokola nepíše víc než pořadí křížem, v žádném ze tří rozvržení a při žádném z obou počítání | I336 | `scripts/analysis/kolo/dial_foursome.py` |
+| [foursome_rays](2026-11-17_foursome_rays/README.md) | — | ne pro kusy `whole` (celá položka), kde má míra sílu (se slovem jako čtveřicí slabý náskok pořadí dokola, 14 slov z 1 135); s řezanými kusy (`cut`) míra pořadí čtvrtin nevidí a rukopis se na ní nepouštěl | I337 | `scripts/analysis/kolo/foursome_rays.py` |
 
 ## 2026-11-16
 
@@ -23,18 +40,18 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [settings](2026-11-15_settings/README.md) | — | ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola | — | `scripts/analysis/kolo/line_ways.py settings` |
+| [settings](2026-11-15_settings/README.md) | — | ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola | I335 | `scripts/analysis/kolo/line_ways.py settings` |
 
 ## 2026-11-14
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [bench_letter](2026-11-14_bench_letter/README.md) | — | slabé ne: znaky z lavic nejsou u žádného postupu a disku mezi nejlepším procentem přiřazení; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. | I323 | `scripts/analysis/kolo/bench_letter.py` |
-| [bench_through](2026-11-14_bench_through/README.md) | — | slabé ne pro oba dotazy v tomhle tvaru solveru; bez zasazeného textu, 53 lavic | — | `scripts/analysis/kolo/line_ways.py through` |
+| [bench_through](2026-11-14_bench_through/README.md) | — | slabé ne pro oba dotazy v tomhle tvaru solveru; bez zasazeného textu, 53 lavic | I333 | `scripts/analysis/kolo/line_ways.py through` |
 | [dial_alphabets](2026-11-14_dial_alphabets/README.md) | — | ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi) | I325, I326 | `scripts/analysis/kolo/dial_alphabets.py` |
 | [dial_plant](2026-11-14_dial_plant/README.md) | — | síta fungují: pravý postup najdou podle pokrytí, stav čtvrtiny i písmeno v lavici vidí; podmínka „čtenář čte jedním způsobem“ při volné kopii znaku splnit nejde ani pravým postupem | I324 | `scripts/analysis/kolo/dial_plant.py` |
 | [dial_quarters](2026-11-14_dial_quarters/README.md) | — | slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů | I322 | `scripts/analysis/kolo/dial_quarters.py` |
-| [neighbour_look](2026-11-14_neighbour_look/README.md) | — | pohled bez verdiktu; počtem nad nulou nic, test na 64 dvojicích nemá sílu | — | `scripts/analysis/kolo/neighbour_look.py` |
+| [neighbour_look](2026-11-14_neighbour_look/README.md) | — | pohled bez verdiktu; počtem nad nulou nic, test na 64 dvojicích nemá sílu | I334 | `scripts/analysis/kolo/neighbour_look.py` |
 | [paragraph_start](2026-11-14_paragraph_start/README.md) | — | ne, obráceně: první řádek odstavce je vůči kolu nejdrobnější; celá slova kola na něm nepřevažují ani s vloženým znakem | I321 | `scripts/analysis/kolo/paragraph_start.py` |
 
 ## 2026-11-13

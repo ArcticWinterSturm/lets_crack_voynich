@@ -494,7 +494,7 @@ remotefox = "17. 11.: „co kdyz se to sifruje tak ze se z kazdy abecedy na kole
 co = "(17. 11.): zkoušeno ve dvou podobách, obě ne (`data/results/2026-11-17_dial_foursome/`, `data/results/2026-11-17_foursome_rays/`). Nepostavená zůstává podoba, kde paprsek písmene dává pevný výstup ze všech prstenců naráz (68 výstupů na natočení); chce jeho odpověď, jestli se z paprsku opisuje všechno nad i pod písmenem, nebo jeden prstenec. Pak kombinace otočných prstenců 1,3 a 1,4 (`foursome_rays.py --turning`)."
 stav = "čeká na RemoteFoxe (co se z paprsku opisuje)."
 pohled = "17. 11."
-fakta = []
+fakta = ["I336", "I337"]
 
 [[ukol]]
 id = "T156"
@@ -503,9 +503,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Luštit z jednotek textu, bez postupu s kolem"
 remotefox = "17. 11.: „a nevidim proc proste nemuzeme zkusit lustit“"
 co = "(17. 11.): slovo převést na písmena rovnou z textu (jádro s počtem `e`, koncovka, předpona jako režim; víc podob převodu) a pustit dešifrovací baterii `box.battery` s řešičem volné záměny proti nule `words`. Na jeho čtyřech stránkách (1 135 slov) a na větším kusu ZL (další čtyři stránky, které má číst, a dál) jako pokus, ne měření. Výstup: která podoba převodu čte nad nulou, nebo žádná."
-stav = "zkoušeno 18. 11., nic nečte: bez stavu (jedno i dvě písmena na jednotku, 17 jazyků; sondy mimo repo) i se stavem (`scripts/analysis/slovo/move_reader.py`, `data/results/2026-11-18_move_reader/`: symbol jako posun, podle švu, 27 jazyků); zasazená latina se čte z 0,95 až 0,98. Otevřené: tvar stavu, který mění každé slovo a v napsaném není vidět; každý znak jako krok (učení neprošlo kontrolou); víc jeho čtení."
-pohled = "18. 11."
-fakta = []
+stav = "zkoušeno 18. 11., nic nečte: bez stavu (jedno i dvě písmena na jednotku, 17 jazyků; sondy mimo repo) i se stavem (`scripts/analysis/slovo/move_reader.py`, `data/results/2026-11-18_move_reader/`: symbol jako posun, podle švu, 27 jazyků); zasazená latina se čte z 0,95 až 0,98. 18. a 19. 11. dál se stavem, se zasazenou latinou a nulou z řetězu symbolů textu, nic nečte: dva disky stavěné písmeny střídavě (I339), skryté pootočení podle prvního znaku řádku nebo stránky (I340, značky jen třídí řádky), každé rozdělení slova na dva symboly pod pěti čtenáři jako rodina pro pool (I341), pevný krok kola po slově (I342); slovo jako posun I338. Otevřené: tvar stavu, který mění každé slovo a v napsaném není vidět, jiný než pevný krok; každý znak jako krok (učení neprošlo kontrolou); jiné pořadí abecedy na řadě než popořadě; víc jeho čtení."
+pohled = "19. 11."
+fakta = ["I338", "I339", "I340", "I341", "I342"]
 
 [[ukol]]
 id = "T157"
@@ -514,9 +514,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Co ve slově je stav a co je volné"
 remotefox = "17. 11.: „idealne nejaky hypotezy o tom jak to funguje a nebo jak dostat z textu data o tom jak to funguje“"
 co = "(17. 11.): slovo jako předpona (nic, `o`, `qo`, `y`), jádro (lavice, vysoký znak nebo `d` / `s`), počet `e`, koncovka. Sondy na čtyřech stránkách: `e` stojí jen po `k`, `t`, `ch`, `sh`; `k` a `t` jsou vůči zbytku slova zaměnitelné; koncovku určuje počet `e`; předpona se mezi sousedy slabě drží; lavice na začátku slova závisí na konci předchozího (I330). Udělat z toho úplnou tabulku: které místo slova jde předpovědět z ostatních míst, z konce předchozího slova a z místa v řádku, a co zbyde jako volné (kandidát na otevřený text). Pravidla stavu jsou síto pro pool, volná místa jednotky pro T156."
-stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno."
-pohled = "18. 11."
-fakta = []
+stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno. Která místa jednotky nesou písmeno pod čtenáři se stavem, zkoušela rodina `reader_sweep` (106 rozdělení deseti míst jednotky na dva symboly × pět čtenářů): žádné nečte (I341)."
+pohled = "19. 11."
+fakta = ["I341"]
 
 [[ukol]]
 id = "T158"
