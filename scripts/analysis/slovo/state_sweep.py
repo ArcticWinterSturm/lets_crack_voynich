@@ -74,8 +74,6 @@ ROUNDS = 100
 RESTARTS = 4
 BACK = 0.9
 SHOWN = 40
-# [hidden][letter before * 17 + letter][place]: 1 where the pair reads that row of the table before any turn.
-PAIRS = np.array([np.eye(PLACES)[((np.arange(PLACES)[None, :] + hidden * np.arange(PLACES)[:, None]) % PLACES).ravel()] for hidden in range(PLACES)])
 Unit = one_disc.Unit
 
 
@@ -157,11 +155,11 @@ def judged(piece: Piece) -> dict:
     lines, kinds = numbered(words)
     symbols, there = one_disc.padded(lines)
     turns = turns_of(words, piece.rule)
-    value, _ = fitted(symbols, there, turns, kinds, uni, transition, piece.hidden, rng)
-    plant, letters = planted(lines, kinds, turns, piece.hidden, streams.np_rng(SEED, JOB, "plant", piece.key))
+    value, _ = fitted(symbols, there, turns, kinds, uni, transition, pair_of(piece.hidden), rng)
+    plant, letters = planted(lines, kinds, turns, pair_of(piece.hidden), streams.np_rng(SEED, JOB, "plant", piece.key))
     planted_symbols, _ = one_disc.padded(plant)
-    planted_value, table = fitted(planted_symbols, there, turns, kinds, uni, transition, piece.hidden, rng)
-    back = given_back(plant, turns, table, uni, transition, piece.hidden, letters)
+    planted_value, table = fitted(planted_symbols, there, turns, kinds, uni, transition, pair_of(piece.hidden), rng)
+    back = given_back(plant, turns, table, uni, transition, pair_of(piece.hidden), letters)
     return {
         "text": round(value, 4),
         "planted": round(planted_value, 4),
@@ -210,6 +208,16 @@ def turns_of(words: list[list[Word]], rule: str) -> np.ndarray:
     return out
 
 
+def pair_of(hidden: int, only: tuple[int, ...] | None = None) -> np.ndarray:
+    """
+    [letter before][letter] the row of the table the pair reads before any turn: the letter plus hidden times the
+    letter before; with `only`, the letter before counts only when it is one of those letters.
+    """
+    places = np.arange(PLACES)
+    counted = places if only is None else np.where(np.isin(places, only), places, 0)
+    return (places[None, :] + hidden * counted[:, None]) % PLACES
+
+
 def said_place(sign: str) -> int:
     return ROW_PLACE.get(sign, 0)
 
@@ -251,8 +259,12 @@ def written(scheme: str) -> list[list[Word]]:
     left out.
     """
     text = Text.of(PAGES, benches=True)
+    paragraphs = paragraph_numbers()
+    if len(paragraphs) != len(text.lines):
+        raise ValueError(f"{len(text.lines)} lines of the text, {len(paragraphs)} lines of its paragraphs")
+
     out = []
-    for name, line in zip(text.names, text.lines):
+    for name, line, paragraph in zip(text.names, text.lines, paragraphs):
         row: list[Word] = []
         for token in line:
             units = [one_disc.units_of(word) for word in quarters.unbenched(text.types[text.type_of[token]], one_disc.BENCH)]
@@ -265,14 +277,26 @@ def written(scheme: str) -> list[list[Word]]:
 
             best = min(units, key=len)
             symbols = tuple(symbol for unit in best for symbol in one_disc.symbols_of(unit, scheme))
-            row.append(Word(symbols, tuple(best), "".join(part for unit in best for part in unit), name.split(".")[0]))
+            row.append(Word(symbols, tuple(best), "".join(part for unit in best for part in unit), name.split(".")[0], paragraph))
         if len(row) > 1:
             out.append(row)
     return out
 
 
-def planted(lines: one_disc.Lines, kinds: np.ndarray, turns: np.ndarray, hidden: int, rng: np.random.Generator) -> tuple[one_disc.Lines, list[int]]:
-    """Held-out Latin written by the rule: the turns of the text at every place, the hidden multiplier on the letter before. The lines and the letters."""
+def paragraph_numbers() -> list[int]:
+    """For every line of the pages, in their order, the number of its paragraph (counted through all the pages)."""
+    out = []
+    number = 0
+    for name in PAGES:
+        for page in sources.page(name):
+            for paragraph in page.paragraphs:
+                out += [number] * len(paragraph)
+                number += 1
+    return out
+
+
+def planted(lines: one_disc.Lines, kinds: np.ndarray, turns: np.ndarray, pair: np.ndarray, rng: np.random.Generator) -> tuple[one_disc.Lines, list[int]]:
+    """Held-out Latin written by the rule: the turns of the text at every place, the row a letter reads after the letter before it (pair_of). The lines and the letters."""
     letters = [x for word in decrypt.latin_words(one_disc.symbols_in(lines) + 400) for x in word]
     homophones = {int(kind): disc_reader.symbols_of_moves(np.flatnonzero(kinds == kind), rng) for kind in np.unique(kinds)}
     out, at = [], 0
@@ -281,7 +305,7 @@ def planted(lines: one_disc.Lines, kinds: np.ndarray, turns: np.ndarray, hidden:
         for word in line:
             symbols = []
             for symbol in word:
-                read = (letters[at] + hidden * before + turns[number, place]) % PLACES
+                read = (pair[before, letters[at]] + turns[number, place]) % PLACES
                 symbols.append(int(rng.choice(homophones[int(kinds[symbol])][read])))
                 before = letters[at]
                 at += 1
@@ -298,7 +322,7 @@ def fitted(
     kinds: np.ndarray,
     uni: np.ndarray,
     transition: np.ndarray,
-    hidden: int,
+    pair: np.ndarray,
     rng: np.random.Generator,
     restarts: int = RESTARTS,
     rows: np.ndarray | None = None,
@@ -315,7 +339,7 @@ def fitted(
         table = disc_reader.by_kind(rng.dirichlet(np.ones(count), PLACES), kinds)
         value = -np.inf
         for _ in range(ROUNDS):
-            likelihood, posterior = read(symbols, there, turns, table, uni, transition, hidden, rows)
+            likelihood, posterior = read(symbols, there, turns, table, uni, transition, pair, rows)
             counts = np.full((PLACES, count), 1e-3)
             np.add.at(counts, (rows[turns[there]], symbols[there][:, None]), posterior[there])
             table = disc_reader.by_kind(counts, kinds)
@@ -329,23 +353,22 @@ def fitted(
 
 
 def read(
-    symbols: np.ndarray, there: np.ndarray, turns: np.ndarray, table: np.ndarray, uni: np.ndarray, transition: np.ndarray, hidden: int, rows: np.ndarray
+    symbols: np.ndarray, there: np.ndarray, turns: np.ndarray, table: np.ndarray, uni: np.ndarray, transition: np.ndarray, pair: np.ndarray, rows: np.ndarray
 ) -> tuple[float, np.ndarray]:
     """
     Forward and backward over all the lines at once: the log2 likelihood, and for every symbol the shares
-    [line][place in the line][place] of the row it reads before its turn (the letter plus hidden times the letter
-    before; the first letter of a line has none before it).
+    [line][place in the line][place] of the row it reads before its turn (`pair` [letter before][letter], pair_of;
+    the first letter of a line has none before it and reads its own row).
     """
     lines, longest = symbols.shape
-    places = np.arange(PLACES)
+    autokey = bool((pair != pair[0]).any())
     alone = table[rows[turns][:, :, :], symbols[:, :, None]]
     first = uni[None, :] * alone[:, 0]
     scale = np.ones((longest, lines))
     forward = np.empty((longest, lines, PLACES))
     scale[0] = first.sum(1)
     forward[0] = first / scale[0][:, None]
-    if hidden:
-        pair = (places[None, :] + hidden * places[:, None]) % PLACES
+    if autokey:
         step = transition[None, None] * table[rows[turns][:, :, pair], symbols[:, :, None, None]]
     else:
         step = transition[None, None] * alone[:, :, None, :]
@@ -362,25 +385,27 @@ def read(
         backward[at - 1] = np.where(held[:, None], now / np.where(held, now.sum(1), 1.0)[:, None], backward[at])
 
     posterior = np.zeros((lines, longest, PLACES))
+    folded = np.eye(PLACES)[pair.ravel()]
     start = forward[0] * backward[0]
     posterior[:, 0] = start / start.sum(1, keepdims=True)
     for at in range(1, longest):
-        if hidden:
+        if autokey:
             joint = forward[at - 1][:, :, None] * step[:, at] * backward[at][:, None, :]
             joint /= joint.sum((1, 2), keepdims=True)
-            posterior[:, at] = joint.reshape(lines, -1) @ PAIRS[hidden]
+            posterior[:, at] = joint.reshape(lines, -1) @ folded
         else:
             here = forward[at] * backward[at]
             posterior[:, at] = here / here.sum(1, keepdims=True)
     return float(np.log2(scale).sum()), posterior
 
 
-def given_back(lines: one_disc.Lines, turns: np.ndarray, table: np.ndarray, uni: np.ndarray, transition: np.ndarray, hidden: int, letters: list[int]) -> float:
+def given_back(
+    lines: one_disc.Lines, turns: np.ndarray, table: np.ndarray, uni: np.ndarray, transition: np.ndarray, pair: np.ndarray, letters: list[int]
+) -> float:
     """The share of the true letters the best paths of the lines give back under the rule."""
     at = right = 0
     tiny = 1e-300
     places = np.arange(PLACES)
-    pair = (places[None, :] + hidden * places[:, None]) % PLACES
     for number, line in enumerate(lines):
         row = one_disc.symbols_of_line(line)
         score = np.log2(uni * table[(places + turns[number, 0]) % PLACES, row[0]] + tiny)
@@ -408,15 +433,15 @@ def describe_confirmed(name: str, draws: int) -> str:
     lines, kinds = numbered(words)
     symbols, there = one_disc.padded(lines)
     turns = turns_of(words, rule)
-    own = fitted(symbols, there, turns, kinds, uni, transition, piece.hidden, rng)[0]
-    still = fitted(symbols, there, np.zeros_like(turns), kinds, uni, transition, piece.hidden, rng)[0]
+    own = fitted(symbols, there, turns, kinds, uni, transition, pair_of(piece.hidden), rng)[0]
+    still = fitted(symbols, there, np.zeros_like(turns), kinds, uni, transition, pair_of(piece.hidden), rng)[0]
     shuffled, dealt = [], []
     for _ in range(draws):
         mixed = [dice.sample(line, len(line)) for line in words]
         mixed_lines, _ = numbered(mixed)
-        shuffled.append(fitted(one_disc.padded(mixed_lines)[0], there, turns_of(mixed, rule), kinds, uni, transition, piece.hidden, rng)[0])
+        shuffled.append(fitted(one_disc.padded(mixed_lines)[0], there, turns_of(mixed, rule), kinds, uni, transition, pair_of(piece.hidden), rng)[0])
         rows = np.array([np.arange(PLACES), *[rng.permutation(PLACES) for _ in range(PLACES - 1)]])
-        dealt.append(fitted(symbols, there, turns, kinds, uni, transition, piece.hidden, rng, rows=rows)[0])
+        dealt.append(fitted(symbols, there, turns, kinds, uni, transition, pair_of(piece.hidden), rng, rows=rows)[0])
     return (
         f"{name}: {own:.4f} bits a symbol; no turn {still:.4f} ({own - still:+.4f}); the words of a line shuffled {np.mean(shuffled):.4f} "
         f"({own - np.mean(shuffled):+.4f}); the rows dealt for a turn {np.mean(dealt):.4f} ({own - np.mean(dealt):+.4f})"
@@ -524,12 +549,13 @@ class Piece:
 
 @dataclass(frozen=True)
 class Word:
-    """A word of the text: its symbols under the scheme, its units of ten places, its signs in a row, its page."""
+    """A word of the text: its symbols under the scheme, its units of ten places, its signs in a row, its page, the number of its paragraph."""
 
     symbols: tuple[one_disc.Symbol, ...] | tuple[int, ...]
     units: tuple[Unit, ...]
     signs: str
     page: str
+    paragraph: int = 0
 
 
 if __name__ == "__main__":

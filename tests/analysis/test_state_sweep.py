@@ -56,7 +56,7 @@ def test_the_planted_symbol_reads_one_row_of_the_table():
     lines = [[(0,), (0,), (0,)] for _ in range(60)]
     kinds = np.zeros(20, dtype=np.int64)
     turns = np.tile(np.array([0, 5, 10]), (60, 1))
-    plant, letters = sweep.planted(lines, kinds, turns, 3, np.random.default_rng(1))
+    plant, letters = sweep.planted(lines, kinds, turns, sweep.pair_of(3), np.random.default_rng(1))
     rows: dict[int, set[int]] = {}
     at = 0
     for line in plant:
