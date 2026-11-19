@@ -1,0 +1,36 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the scheme `front`: 3820 symbols of 49 in 311 lines; the count of words anew at every page
+  the planted Latin (letters, the secret step (6,)): 3820 symbols in 311 lines, read as letters
+    the best step (6,) -4.977 bits a symbol, no step -5.528: the step gives +0.551; the next -5.317, the median of the steps -5.434
+    the steps: (6,) -4.977, (11,) -5.317, (3,) -5.405, (10,) -5.412, (7,) -5.413, (12,) -5.418
+    letters given back under the best step 0.990
+    (124 s)
+  the manuscript: 3820 symbols in 311 lines, read as letters
+    the best step (0,) -4.131 bits a symbol, no step -4.131: the step gives +0.000; the next -4.153, the median of the steps -4.158
+    the steps: (0,) -4.131, (4,) -4.153, (2,) -4.154, (5,) -4.155, (15,) -4.156, (9,) -4.156
+    (130 s)
+  the manuscript, the words of a line in another order: 3820 symbols in 311 lines, read as letters
+    the best step (5,) -4.151 bits a symbol, no step -4.155: the step gives +0.004; the next -4.155, the median of the steps -4.157
+    the steps: (5,) -4.151, (0,) -4.155, (6,) -4.155, (12,) -4.155, (9,) -4.156, (13,) -4.156
+    (174 s)
+  a text drawn from the manuscript's chain of symbols: 3820 symbols in 311 lines, read as letters
+    the best step (0,) -4.043 bits a symbol, no step -4.043: the step gives +0.000; the next -4.079, the median of the steps -4.085
+    the steps: (0,) -4.043, (2,) -4.079, (4,) -4.079, (13,) -4.082, (12,) -4.082, (5,) -4.084
+    (200 s)
+  the planted Latin (one disc, the secret step (11,)): 3820 symbols in 311 lines, read as one disc
+    the best step (11,) -4.989 bits a symbol, no step -5.520: the step gives +0.532; the next -5.491, the median of the steps -5.512
+    the steps: (11,) -4.989, (6,) -5.491, (10,) -5.500, (4,) -5.501, (13,) -5.503, (3,) -5.505
+    letters given back under the best step 0.976
+    (1305 s)
+  the manuscript: 3820 symbols in 311 lines, read as one disc
+    the best step (0,) -4.112 bits a symbol, no step -4.112: the step gives +0.000; the next -4.174, the median of the steps -4.177
+    the steps: (0,) -4.112, (16,) -4.174, (3,) -4.176, (1,) -4.176, (9,) -4.176, (8,) -4.176
+    (1334 s)
+  the manuscript, the words of a line in another order: 3820 symbols in 311 lines, read as one disc
+    the best step (0,) -4.174 bits a symbol, no step -4.174: the step gives +0.000; the next -4.180, the median of the steps -4.182
+    the steps: (0,) -4.174, (15,) -4.180, (12,) -4.180, (8,) -4.181, (5,) -4.181, (16,) -4.181
+    (1364 s)
+  a text drawn from the manuscript's chain of symbols: 3820 symbols in 311 lines, read as one disc
+    the best step (0,) -4.086 bits a symbol, no step -4.086: the step gives +0.000; the next -4.151, the median of the steps -4.155
+    the steps: (0,) -4.086, (5,) -4.151, (11,) -4.151, (4,) -4.152, (3,) -4.153, (6,) -4.153
+    (1299 s)
