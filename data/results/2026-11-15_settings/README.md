@@ -11,7 +11,7 @@ kontrola = "žádná; zasazený text ne. Test `tests/analysis/test_line_ways.py`
 skript = "scripts/analysis/kolo/line_ways.py settings"
 commit = "viz git log"
 verdikt = "ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola"
-vysledek = "126 slov s jedním až třemi způsoby (223 způsobů). 94 z nich má v každém způsobu kus o jediném znaku. Rodina `-chedy`: pět slov bere `ched` z `chedaiin` (prstenec 3) a `y` odkudkoli, dvě (`tchedy`, `pchedy`) `che` z `chety` a `dy` z `dydas` nebo `karody`."
+vysledek = "126 slov s jedním až třemi způsoby (223 způsobů). 93 z nich má v každém způsobu kus o jediném znaku. Rodina `-chedy`: pět slov bere `ched` z `chedaiin` (prstenec 3) a `y` odkudkoli, dvě (`tchedy`, `pchedy`) `che` z `chety` a `dy` z `dydas` nebo `karody`."
 fakta = ["I335"]
 soubory = ["settings_four_pages_run.txt"]
 data_v_gitu = true
@@ -42,7 +42,7 @@ Ty tři dvojice jsou totéž slovo dvakrát (`qokeeody qokeody`, `qokeody qokeod
 
 `tchedy` a `kchedy`, v textu sousedé lišící se jedním znakem, tedy solver skládá z úplně jiných položek. Proto mezi nimi „jeden disk nestačí“. O kole to neříká nic.
 
-**Slovo s málo způsoby většinou není slovo se známou polohou.** 94 ze 126 slov má v každém způsobu kus o jediném znaku (`y`, `d`, `o`, `e`, `p`, `t` z řady nebo z prstence 4). Takový kus leží na kole na mnoha místech a slovo přišpendlí jen to, že zrovna jedno z nich sedí s ostatními dvěma kusy. Výběr „obě slova mají nejvýš tři způsoby“ ve `steps` tak nevybíral místa, kde polohu známe.
+**Slovo s málo způsoby většinou není slovo se známou polohou.** 93 ze 126 slov má v každém způsobu kus o jediném znaku (`y`, `d`, `o`, `e`, `p`, `t` z řady nebo z prstence 4). Takový kus leží na kole na mnoha místech a slovo přišpendlí jen to, že zrovna jedno z nich sedí s ostatními dvěma kusy. Výběr „obě slova mají nejvýš tři způsoby“ ve `steps` tak nevybíral místa, kde polohu známe.
 
 **Kde se poloha opravdu čte**, jsou slova ze dvou dlouhých kusů: začátek položky před značkou a konec jiné položky za značkou.
 
@@ -72,6 +72,6 @@ Je to tvar ř. 5 (FAKTA I290): levá část jedné položky po značku a pravá 
 ## Meze
 
 - Jedno rozvržení, jedno zapojení, jedno pravidlo znaku pod značkou; všechno předpoklady solveru.
-- Počet 94 ze 126 je spočítaný z výpisu (kus o jednom znaku kola v každém způsobu), bez nuly.
+- Počet 93 ze 126 je spočítaný z výpisu (kus o jednom znaku kola v každém způsobu, `ch` a `sh` jako jeden znak), bez nuly; do 19. 11. tu stálo 94, přepočet při zápisu I335.
 
 Spuštění (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py settings --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0 --bench-as bare > results/2026-11-15_settings/settings_four_pages_run.txt`

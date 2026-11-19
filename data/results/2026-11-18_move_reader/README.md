@@ -36,7 +36,7 @@ K tomu jeho věta z 18. 11. o švu: „no ten sev neco rika spis o kvadrantech k
 - **Kontrola řetězem** (`move_reader_chain_run.txt`): text vylosovaný jen z vazby symbolu na předchozí symbol rukopisu dá čtenáři posunů +0,054 až +0,067 a čtenáři písmen +0,048 až +0,053 (tři losy), rukopis +0,048 a +0,027. Co čtenář posunů na rukopisu vidí, je tedy šev a jemu podobné vazby prvního řádu, ne šifra s posuny. Že je čtenář posunů nad čtenářem písmen, nic neznamená.
 - Smíšený čtenář podle švu: zasazený text přečte (0,96 písmen), rukopis nad nulou nestojí.
 - **Jazyky** (`move_reader_languages_run.txt`, schéma `core`, 27 jazyků baterie, tři nuly na jazyk): čtenář posunů +0,033 (rétorománština, furlanština) až +0,055 (navarrština), latina +0,043; čtenář písmen +0,020 až +0,033. Žádný jazyk nevyčnívá; rozdíly jsou v šumu startů.
-- U schémat se značkou švu (`front|seam`, `core|seam`) vycházejí čtenáři `move` a `letter` výš (+0,11 až +0,125 a +0,03 až +0,06). Je to artefakt značky: značka slova plyne z konce slova před ním, takže přeházení slov ji rozbije.
+- U schémat se značkou švu (`front|seam`, `core|seam`) vycházejí čtenáři `move` a `letter` výš (+0,108 až +0,136 a +0,03 až +0,06). Je to artefakt značky: značka slova plyne z konce slova před ním, takže přeházení slov ji rozbije.
 
 **Kontrola a meze nástroje.**
 - Asi polovina náhodných startů učení zasazenou tabulku najde celou (0,96 až 0,98 písmen zpátky), zbytek skončí v ničem a mezi tím nic neleží; bere se nejlepší z osmi.

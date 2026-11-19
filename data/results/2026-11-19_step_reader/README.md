@@ -33,7 +33,7 @@ vyplneno = "ručně (zápis, 19. 11. 2026)"
 | `front`, stránka | `letters` | +0,551, krok nalezen (0,990) | 0 (0) | +0,004 (5) | 0 (0) |
 | | `one disc` | +0,532, krok nalezen (0,976) | 0 (0) | 0 (0) | 0 (0) |
 
-- Kontrola je ostrá: tajný krok vyjde nejlepší ve všech osmi případech, druhý nejlepší krok je o 0,2 až 0,5 bitu níž. Čtenář bez kroku z takového textu nevrátí nic (zkouška při stavbě: 0,08 písmen), takže dřívější „ne“ čtenářů bez kroku o tomhle tvaru nic neříkala.
+- Kontrola je ostrá: tajný krok vyjde nejlepší ve všech osmi případech, druhý nejlepší krok je o 0,33 až 0,51 bitu níž. Čtenář bez kroku z takového textu nevrátí nic (zkouška při stavbě: 0,08 písmen), takže dřívější „ne“ čtenářů bez kroku o tomhle tvaru nic neříkala.
 - Rukopis: krok nic nepřidá.
 
 **Meze.** Jeden symbol na jednotku slova (krok pro každý ze dvou disků zvlášť je v rodině pro pool); krok v místech řady o 17, stejný pro celý text; abeceda na řadě popořadě; latina; čtyři z osmi stránek ZL. Širší prostor stavů (krok spolu s autoklíči a vlastnostmi slova): rodina `state_sweep`.
