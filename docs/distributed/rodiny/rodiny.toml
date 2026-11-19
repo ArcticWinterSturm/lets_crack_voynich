@@ -1898,6 +1898,17 @@ remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadra
 agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
 
 [[family]]
+id = "state_sweep"
+pattern = '^state_sweep_\d{4}$'
+title = "state sweep · states of a wheel"
+description = "every simple way a wheel can keep its state, by brute force: the table of a reader with a hidden chain of letters is turned for every symbol by hidden x (the letter before) + times x (what the words before say); hidden 0 to 16 (no autokey, one disc, a wheel moved by a multiple of the letter before), what the words say one of 13 features of a word (1 = a fixed step a word, its count of e or i, its length, benches, gallows, the row place of its gallows / last sign / first sign, ends in y or d, starts with q, has a, repeats the word before), from the word just before or summed over the stretch (a line or a page), times 1 to 16; every piece carries its own planted Latin"
+writeup = ""
+status = "reads"
+note = "scripts/analysis/slovo/state_sweep.py (run / jobs / summary / confirm); jobs data/state_sweep_jobs.txt, names state_sweep_NNNN, a job takes its pieces (a scheme, a hidden multiplier, a rule). Read out by state_sweep.py summary over the checkpoints: a rule that turns a wheel has one number of times that reads and its neighbours do not, a rule that only sorts the words gains under every number alike; candidates go through state_sweep.py confirm (the words of a line shuffled, the rows of the table dealt for a turn)."
+remotefox = "„nevim proc proste neudelame bruteforce pres vsechny stavy. jakoze jeden krok, dva kroky, n kroku. pak bruteforce po autoklicich na X ruznych variant, posledni pismeno, jen nektery znaky skacou a tak“ (19. 11. 2026); „po každém slově otočím tenhle disk o písmeno a tenhle o dva, nebo tak něco (jasný pattern, co se bude opakovat na celou řádku)“ a „autokey ala nastavím disk na poslední písmeno předchozího slova“ (10. 11.); „otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik“; „lavice prerusuje beh jednotek protoze meni nastaveni“ (14. 11.)."
+agent = "Agentka kola 19. 11. 2026, vše osa hledání: stav je pootočení celé tabulky o místa řady o 17; třináct vlastností slova a že se berou ze slova před nebo sečtené přes úsek; úsek je řádek nebo stránka; jedno pravidlo na celý text; schémata `core` a `front` (jeden symbol na jednotku); řez slova na jednotky o deseti místech (A13); abeceda na řadě popořadě (latin17); latina; zasazený text bere pootočení z rukopisu."
+
+[[family]]
 id = "reader_sweep"
 pattern = '^reader_sweep_\d{4}$'
 title = "reader sweep · word cuts × readers"

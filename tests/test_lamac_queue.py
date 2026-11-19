@@ -68,6 +68,9 @@ def test_job_name_families():
     assert queue.job_name(["reader_sweep:", "run", "--part", "5", "--parts", "263", "--job", "reader_sweep_0005"]) == "reader_sweep_0005"
     assert queue.SCRIPTS["reader_sweep:"] == "analysis/slovo/reader_sweep.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["reader_sweep:"]).is_file()
+    assert queue.job_name(["state_sweep:", "run", "--part", "5", "--parts", "631", "--job", "state_sweep_0005"]) == "state_sweep_0005"
+    assert queue.SCRIPTS["state_sweep:"] == "analysis/slovo/state_sweep.py"
+    assert (queue.CODE_DIR / queue.SCRIPTS["state_sweep:"]).is_file()
     assert queue.job_name(["dial_sweep:", "run", "--chained", "--part", "11", "--parts", "120", "--job", "dial_sweep_chain_0011"]) == "dial_sweep_chain_0011"
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
     assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
