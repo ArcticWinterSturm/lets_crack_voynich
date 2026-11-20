@@ -22,6 +22,15 @@ def test_a_run_says_where_it_starts_and_how_many_borders_it_crosses():
     assert ("o", "k", "a", "l", "sh") not in found, "longer than the longest window"
 
 
+def test_a_word_is_cut_into_the_fewest_runs_inside_items():
+    assert windows.fewest(("o", "k", "a", "l")) == (("o", "k", "a", "l"),)
+    assert windows.fewest(("ch", "o", "l")) == (("ch",), ("o", "l"))
+    assert windows.fewest(("q", "o", "k", "e", "e", "y")) == (("q",), ("o", "k", "e", "e", "y"))
+    assert sum(len(piece) for piece in windows.fewest(("q", "o", "k", "e", "e", "d", "y"))) == 7
+    assert windows.fewest(("?", "o", "l")) == (("?",), ("o", "l"))
+    assert windows.fewest(()) == ()
+
+
 def test_a_window_is_never_longer_than_the_ring():
     found = windows.runs([("a",), ("b",)], longest=5)
 

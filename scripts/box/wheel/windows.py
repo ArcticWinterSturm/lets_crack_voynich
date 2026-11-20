@@ -9,6 +9,7 @@ keeps every window inside one item (the order of the items is not needed), and O
 border between two neighbouring items.
 """
 
+import functools
 import collections
 
 from box.wheel import cut
@@ -47,6 +48,35 @@ def runs(items: list[Signs], longest: int = LONGEST) -> Places:
             run.append(signs[at])
             out[tuple(run)].add((owner[start], crossed))
     return dict(out)
+
+
+@functools.cache
+def inside_runs(rings: tuple[int, ...] = (1, 2, 3, 4)) -> frozenset[Signs]:
+    """Every run of signs that lies inside one item of one of the rings."""
+    return frozenset(item[start:end] for ring in rings for item in ring_items(ring) for start in range(len(item)) for end in range(start + 1, len(item) + 1))
+
+
+@functools.cache
+def fewest(word: Signs, rings: tuple[int, ...] = (1, 2, 3, 4)) -> tuple[Signs, ...]:
+    """
+    A word cut into the fewest pieces, each a run inside one item of the rings; among the cuts of that many pieces
+    the one with the longest pieces (the sum of their squared lengths), then the one found first from the left. A
+    sign that stands in no item is a piece by itself.
+    """
+    known = inside_runs(rings)
+    best: list[tuple[int, int, tuple[Signs, ...]] | None] = [None] * (len(word) + 1)
+    best[0] = (0, 0, ())
+    for end in range(1, len(word) + 1):
+        for start in range(end):
+            before = best[start]
+            piece = word[start:end]
+            if before is None or (len(piece) > 1 and piece not in known):
+                continue
+
+            found = (before[0] + 1, before[1] - len(piece) ** 2, before[2] + (piece,))
+            if best[end] is None or found[:2] < best[end][:2]:
+                best[end] = found
+    return best[-1][2] if best[-1] else ()
 
 
 def joined(rings: list[list[Signs]], longest: int = LONGEST) -> list[Places]:

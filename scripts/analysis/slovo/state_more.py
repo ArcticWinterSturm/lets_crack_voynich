@@ -23,6 +23,9 @@ Kinds      two   two symbols a word (`front,ending`, `core,ending`), a number of
                  the agent's reading of 19 Nov 2026, the joints of the text against the items of the wheel): one
                  symbol a unit under every rule of state_sweep.py, two symbols as `two`, with the count of
                  q-words beside its heads (a mark as a step of the wheel).
+           piece the word cut into the fewest pieces, each a run of signs inside one item of the wheel
+                 (box.wheel.windows.fewest), a piece a symbol: RemoteFox's "a letter is a piece copied from the
+                 wheel", read with the cut the wheel itself gives; under every rule of state_sweep.py.
            Hidden multipliers 0 and 16 (no autokey, one disc) but for `some`.
 A piece    as in state_sweep.py: the table fitted to the text, and held-out Latin written by the same rule (the
            letters given back); a rule whose Latin does not come back is not judged.
@@ -34,7 +37,7 @@ Assumed    by the agent: what state_sweep.py assumes; that the two symbols of a 
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py run --part 0 --parts 12000 --limit 3 --checkpoint results/<dir>/probe.json
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py jobs --parts 1283 > state_more_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py jobs --parts 1319 > state_more_jobs.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py summary checkpoints/state_more_*.json > results/<dir>/state_more_run.txt
 """
 
@@ -180,7 +183,7 @@ def judged(piece: Piece) -> dict:
 
 @functools.cache
 def pieces() -> list[Piece]:
-    """The five kinds of rules (module, Kinds), and no rule for every scheme; `marks` comes last."""
+    """The six kinds of rules (module, Kinds), and no rule for every scheme; `marks` and `piece` come last."""
     out = [Piece(scheme, hidden, "", NO_RULE) for scheme in SINGLE + DOUBLE for hidden in HIDDEN]
     numbers = range(PLACES)
     for scheme in DOUBLE:
@@ -214,6 +217,11 @@ def pieces() -> list[Piece]:
                 for second in numbers:
                     terms = [f"{head}.{stretch}.{times}{only}" for times, only in ((first, "@a"), (second, "@b")) if times]
                     out += [Piece(scheme, hidden, "", "+".join(terms)) for scheme in MARKED_DOUBLE for hidden in HIDDEN if terms]
+    out += [Piece(sweep.PIECE, hidden, "", NO_RULE) for hidden in HIDDEN]
+    for feature in sweep.FEATURES:
+        for mode in sweep.MODES:
+            for stretch in ("line", "page"):
+                out += [Piece(sweep.PIECE, hidden, "", f"{feature}.{mode}.{stretch}.{times}") for times in numbers[1:] for hidden in HIDDEN]
     return out
 
 

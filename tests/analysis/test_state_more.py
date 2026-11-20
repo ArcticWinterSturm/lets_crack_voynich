@@ -64,7 +64,8 @@ def test_the_marks_come_last_and_leave_the_older_pieces_where_they_were():
     keys = [piece.key for piece in everything]
     first = next(at for at, piece in enumerate(everything) if piece.scheme in more.MARKED)
 
-    assert all(piece.scheme in more.MARKED for piece in everything[first:])
+    assert all(piece.scheme in more.MARKED + (sweep.PIECE,) for piece in everything[first:])
+    assert {"piece 0 none", "piece 16 one.sum.line.3", "piece 0 q.last.page.7"} <= set(keys)
     assert first == 45608
     assert {"start 0 none", "start,end 16 none", "start 16 q.last.page.3", "start,end 0 q.sum.line.5@a+q.sum.line.11@b", "start,end 16 one.sum.page.4@b", "high 0 e.sum.line.2", "high,end 16 q.last.line.1@a"} <= set(keys)
 

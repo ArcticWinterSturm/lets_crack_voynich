@@ -55,6 +55,7 @@ from box import report
 from box import sources
 from box.battery import decrypt
 from box.control import streams
+from box.wheel import windows
 from analysis.kolo.line_ways import SEED
 from analysis.kolo.knife_sieve import Text
 from analysis.slovo import disc_reader
@@ -66,6 +67,7 @@ FORMAT = "state_sweep/1"
 PAGES = one_disc.PAGES.split(",")
 PLACES = one_disc.PLACES
 SCHEMES = ("core", "front")
+PIECE = "piece"
 MODES = ("last", "sum")
 STRETCHES = ("line", "page")
 NO_RULE = "none"
@@ -267,8 +269,9 @@ def written(scheme: str) -> list[list[Word]]:
     for name, line, paragraph in zip(text.names, text.lines, paragraphs):
         row: list[Word] = []
         for token in line:
-            units = [one_disc.units_of(word) for word in quarters.unbenched(text.types[text.type_of[token]], one_disc.BENCH)]
-            units = [one for one in units if one]
+            read = [(one_disc.units_of(word), word) for word in quarters.unbenched(text.types[text.type_of[token]], one_disc.BENCH)]
+            read = [one for one in read if one[0]]
+            units = [one[0] for one in read]
             if not units:
                 if len(row) > 1:
                     out.append(row)
@@ -276,7 +279,11 @@ def written(scheme: str) -> list[list[Word]]:
                 continue
 
             best = min(units, key=len)
-            symbols = tuple(symbol for unit in best for symbol in one_disc.symbols_of(unit, scheme))
+            if scheme == PIECE:
+                signs = next(tuple(word) for found, word in read if found is best)
+                symbols = tuple((PIECE, "".join(piece)) for piece in windows.fewest(signs))
+            else:
+                symbols = tuple(symbol for unit in best for symbol in one_disc.symbols_of(unit, scheme))
             row.append(Word(symbols, tuple(best), "".join(part for unit in best for part in unit), name.split(".")[0], paragraph))
         if len(row) > 1:
             out.append(row)
