@@ -12,7 +12,7 @@ kontrola = "Každý kus nese vlastní latinu mimo model zapsanou týmž pravidle
 skript = "scripts/analysis/slovo/state_sweep.py"
 commit = "viz git log"
 verdikt = "ne: žádné pravidlo nemá ostrou špičku jednoho násobku; největší je +0,029 bitu na symbol, zasazené pravidlo dává +0,3 až +0,5. Co získá nad žádné pravidlo (nejvýš +0,048), získá pod každým násobkem stejně, tedy třídí slova. Platí pro abecedu položenou na řadu popořadě."
-vysledek = "Špička jednoho násobku proti ostatním nejvýš +0,029 (`front 15 signs.last.page.13`, 3,9 rozptylu), +0,022 (`core 15 same.sum.page.4`, 9,6 rozptylu). Nad žádné pravidlo nejvíc `front 0 one.last.line.*` +0,036 až +0,048 pod každým z násobků 1 až 16 a `core 0 same.sum.page.*` +0,037 až +0,043 pod každým. Potvrzení (6 losů): první kandidát je s pootočením o 0,020 horší než bez něj; druhý +0,024 nad žádné pootočení, z toho +0,014 nad řádky tabulky rozdané náhodně."
+vysledek = "Špička jednoho násobku proti ostatním nejvýš +0,029 (`front 15 signs.last.page.13`, 3,9 rozptylu), +0,022 (`core 15 same.sum.page.4`, 9,6 rozptylu). Nad žádné pravidlo nejvíc `front 0 one.last.line.*` +0,036 až +0,048 pod každým z násobků 1 až 16 (u násobku 9, +0,047, se latina nevrátila z 0,9 a kus se nesoudí) a `core 0 same.sum.page.*` +0,024 až +0,043 pod každým ze 16; stejně `front 0 ends_y.last.line.*` +0,025 až +0,039 a `front 0 last_place.last.line.*` +0,024 až +0,040 (spočítáno ze všech kusů v checkpointech, výpis ukazuje jen prvních 40 řádků). Potvrzení (6 losů): první kandidát je s pootočením o 0,020 horší než bez něj; druhý +0,024 nad žádné pootočení, z toho +0,014 nad řádky tabulky rozdané náhodně."
 fakta = ["I358"]
 soubory = ["state_sweep_run.txt", "state_sweep_confirm_run.txt"]
 data_v_gitu = true
@@ -25,7 +25,7 @@ vyplneno = "ručně (agentka kola, 20. 11. 2026)"
 
 **Jak číst výpis.** `state_sweep_run.txt` má dvě tabulky. První: pro každé pravidlo (schéma, skrytý násobek, vlastnost, způsob, úsek) nejlepší násobek proti ostatním patnácti; „in spreads“ je odstup v rozptylech ostatních. Druhá: kusy podle zisku nad „žádné pravidlo“ téhož schématu a skrytého násobku. `state_sweep_confirm_run.txt`: dva nejvyšší kandidáti první tabulky znovu, proti textu bez pootočení, se slovy řádku v jiném pořadí a s řádky tabulky rozdanými náhodně.
 
-**Výsledek.** Ostrá špička není nikde. Pravidla s nejvyšším ziskem nad žádné pravidlo získají pod každým násobkem zhruba stejně: `one.last.line` rozlišuje jen první slovo řádku od ostatních, `same.sum.page` počítá opakovaná slova. To je třídění slov do skupin s jinou tabulkou, ne kolo otočené o krok. U druhého potvrzovaného kandidáta zbyde po rozdání řádků tabulky +0,014 bitu, dvacetina toho, co dá zasazené pravidlo.
+**Výsledek.** Ostrá špička není nikde. Pravidla s nejvyšším ziskem nad žádné pravidlo získají pod každým z 16 násobků podobně (rozpětí v hlavičce, žádný násobek nevyčnívá): `one.last.line` rozlišuje jen první slovo řádku od ostatních, `same.sum.page` počítá opakovaná slova. To je třídění slov do skupin s jinou tabulkou, ne kolo otočené o krok. U druhého potvrzovaného kandidáta zbyde po rozdání řádků tabulky +0,014 bitu, dvacetina toho, co dá zasazené pravidlo.
 
 **Meze.**
 - Abeceda leží na řadě popořadě (`abcdefghilmnorstu`); změny pořadí, které jsou posunem nebo násobkem, tabulka pohltí, jiné ne. Pro jiné pořadí abecedy výsledek nic neříká.

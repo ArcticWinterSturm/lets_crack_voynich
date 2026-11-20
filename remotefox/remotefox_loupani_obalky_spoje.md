@@ -176,7 +176,7 @@ Značky šly do rodiny `state_more` (druhá rodina stavů kola: krok kola říze
 | `high` | úvodní `q` a předpona `o` / `y` před vysokým místem |
 | `high,end` | totéž a koncové `dy` |
 
-Rodina čeká, až doběhne rodina `state_sweep` (první rodina stavů kola hrubou silou), a pak se její výsledek vyhodnotí; výsledek zatím není.
+První rodina stavů kola hrubou silou, `state_sweep`, doběhla 20. 11. 2026 a žádný jednoduchý stav kola text nečte (I358; platí pro abecedu položenou na řadu popořadě). Rodina `state_more` s řezy z téhle stránky a s řezem `piece` (slovo na nejméně kusů kola, každý kus jeden symbol) běží od 20. 11.; výsledek zatím není.
 
 ## Co je otevřené
 
