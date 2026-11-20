@@ -1,0 +1,86 @@
+state_sweep state_sweep/1: 28322 pieces of 28322 in 631 checkpoints, 0 unfinished; the planted Latin came back (>= 0.9) in 27657
+
+one number of times against the others of its rule (a turned wheel: a sharp peak; sorting: none)
+  piece                                    peak    in spreads   above no rule   of
+  front 15 signs.last.page.13            +0.0288      +3.9      -0.0095       16
+  front 1 signs.last.page.4              +0.0268      +3.1      -0.0168       16
+  front 1 one.last.line.9                +0.0242      +3.2      +0.0116       16
+  front 16 signs.last.page.13            +0.0229      +3.1      -0.0295       16
+  front 1 ends_y.sum.line.13             +0.0226      +5.0      +0.0008       16
+  core 1 signs.last.page.4               +0.0224      +2.7      -0.0142       16
+  core 15 same.sum.page.4                +0.0223      +9.6      +0.0251       16
+  core 1 same.sum.page.13                +0.0221      +3.3      +0.0089       16
+  core 1 ends_y.sum.line.13              +0.0218      +6.5      +0.0021       16
+  front 1 same.sum.page.13               +0.0218      +5.5      -0.0109       16
+  front 1 signs.last.line.13             +0.0212      +3.4      -0.0044       16
+  front 12 signs.last.page.4             +0.0212      +3.8      -0.0149       16
+  core 16 gallows.last.page.13           +0.0208      +3.0      +nan       16
+  core 16 signs.last.page.13             +0.0206      +2.6      +nan       16
+  core 1 a.sum.line.13                   +0.0204      +3.4      -0.0001       16
+  core 1 e.last.page.13                  +0.0203      +5.3      +0.0051       16
+  front 3 signs.last.page.4              +0.0202      +2.3      +nan       16
+  front 1 one.sum.line.4                 +0.0201      +3.7      -0.0072       16
+  front 16 gallows.last.page.13          +0.0201      +2.1      -0.0038       16
+  core 1 bench.sum.line.13               +0.0201      +4.1      +0.0002       16
+  core 1 q.sum.line.13                   +0.0201      +4.0      +0.0028       16
+  front 16 gallows_place.sum.line.3      +0.0200      +4.9      -0.0089       16
+  front 0 gallows.sum.line.4             +0.0194      +5.8      +0.0173       16
+  core 1 one.sum.line.13                 +0.0194      +4.6      -0.0061       16
+  front 9 signs.last.page.15             +0.0192      +2.2      -0.0156       16
+  core 1 gallows.sum.line.13             +0.0192      +7.3      -0.0026       16
+  core 15 one.last.line.16               +0.0185      +2.9      +0.0176       15
+  core 16 gallows.last.line.13           +0.0185      +2.4      +nan       16
+  core 16 gallows_place.last.page.14     +0.0183      +3.6      +nan       16
+  front 15 signs.last.line.4             +0.0182      +3.3      +0.0020       16
+  front 0 gallows.last.line.13           +0.0180      +2.2      +0.0343       16
+  front 1 gallows_place.last.page.14     +0.0177      +2.9      -0.0086       16
+  core 16 gallows.sum.line.4             +0.0177      +8.7      +nan       16
+  front 11 gallows_place.last.line.1     +0.0174      +6.0      +0.0061       16
+  front 1 gallows_place.sum.line.14      +0.0174      +5.2      -0.0081       16
+  front 14 gallows.last.page.13          +0.0173      +4.5      -0.0036       16
+  front 0 a.last.page.13                 +0.0173      +3.5      +0.0310       16
+  front 16 gallows_place.last.line.3     +0.0172      +2.6      +0.0039       16
+  front 0 a.last.line.13                 +0.0171      +2.8      +0.0361       16
+  front 0 a.sum.line.1                   +0.0171      +3.1      +0.0143       16
+
+the rules by their likelihood above no rule of the same scheme and hidden multiplier
+  front 0 one.last.line.1                +0.0481   back 0.972
+  front 0 one.last.line.8                +0.0478   back 0.970
+  front 0 one.last.line.10               +0.0469   back 0.970
+  front 0 one.last.line.14               +0.0461   back 0.965
+  front 0 one.last.line.5                +0.0455   back 0.977
+  front 0 one.last.line.7                +0.0446   back 0.971
+  front 0 one.last.line.6                +0.0440   back 0.963
+  core 0 same.sum.page.13                +0.0433   back 0.987
+  front 0 one.last.line.11               +0.0426   back 0.958
+  front 0 one.last.line.3                +0.0421   back 0.967
+  front 0 one.last.line.2                +0.0409   back 0.960
+  front 0 one.last.line.15               +0.0406   back 0.969
+  front 0 one.last.line.12               +0.0403   back 0.954
+  front 0 last_place.last.line.8         +0.0398   back 0.983
+  front 0 ends_y.last.line.9             +0.0394   back 0.976
+  front 0 ends_y.last.line.7             +0.0386   back 0.976
+  core 0 same.sum.page.6                 +0.0386   back 0.991
+  core 0 same.sum.page.3                 +0.0384   back 0.981
+  core 0 same.sum.page.11                +0.0384   back 0.983
+  core 0 same.sum.page.1                 +0.0382   back 0.990
+  front 0 one.last.line.4                +0.0379   back 0.962
+  core 0 same.sum.page.5                 +0.0379   back 0.989
+  core 0 same.sum.page.9                 +0.0376   back 0.986
+  front 0 ends_y.last.line.8             +0.0374   back 0.979
+  front 0 e.last.line.9                  +0.0372   back 0.976
+  core 0 same.sum.page.4                 +0.0369   back 0.985
+  core 0 same.sum.page.12                +0.0368   back 0.987
+  front 0 ends_y.last.line.14            +0.0367   back 0.984
+  front 0 ends_y.last.page.4             +0.0366   back 0.973
+  front 0 one.last.line.13               +0.0364   back 0.966
+  front 0 last_place.last.line.4         +0.0364   back 0.979
+  front 0 ends_y.last.line.4             +0.0364   back 0.972
+  front 0 ends_y.last.line.13            +0.0364   back 0.966
+  front 0 ends_y.last.line.10            +0.0362   back 0.980
+  front 0 a.last.line.13                 +0.0361   back 0.973
+  front 2 ends_y.last.line.3             +0.0357   back 0.984
+  front 0 last_place.last.line.2         +0.0357   back 0.981
+  front 0 ends_y.last.page.8             +0.0356   back 0.979
+  front 0 one.last.line.16               +0.0355   back 0.964
+  front 0 last_place.last.line.13        +0.0354   back 0.982

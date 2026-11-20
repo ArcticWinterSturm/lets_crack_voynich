@@ -1,0 +1,2 @@
+front 15 signs.last.page.13: -4.1417 bits a symbol; no turn -4.1216 (-0.0202); the words of a line shuffled -4.1776 (+0.0359); the rows dealt for a turn -4.1566 (+0.0149)
+core 15 same.sum.page.4: -4.0001 bits a symbol; no turn -4.0242 (+0.0240); the words of a line shuffled -4.0280 (+0.0278); the rows dealt for a turn -4.0146 (+0.0144)
