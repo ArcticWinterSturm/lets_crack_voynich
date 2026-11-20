@@ -59,6 +59,28 @@ def test_the_family_has_its_four_kinds_and_no_rule():
     assert "front,ending 0 one.sum.line.5@b" in keys and "core 0:vowels none" not in keys
 
 
+def test_the_marks_come_last_and_leave_the_older_pieces_where_they_were():
+    everything = more.pieces()
+    keys = [piece.key for piece in everything]
+    first = next(at for at, piece in enumerate(everything) if piece.scheme in more.MARKED)
+
+    assert all(piece.scheme in more.MARKED for piece in everything[first:])
+    assert first == 45608
+    assert {"start 0 none", "start,end 16 none", "start 16 q.last.page.3", "start,end 0 q.sum.line.5@a+q.sum.line.11@b", "start,end 16 one.sum.page.4@b", "high 0 e.sum.line.2", "high,end 16 q.last.line.1@a"} <= set(keys)
+
+
+def test_a_leading_q_and_a_final_dy_are_no_part_of_a_symbol():
+    plain = one_disc.units_of(("o", "k", "e", "e", "y"))[0]
+    marked = one_disc.units_of(("q", "o", "k", "e", "e", "d", "y"))[0]
+
+    assert one_disc.symbols_of(marked, "start") == one_disc.symbols_of(plain, "start") == [("start", "ok")]
+    assert one_disc.symbols_of(marked, "start,end") == [("start", "ok"), ("end", "ee")]
+    assert one_disc.symbols_of(plain, "start,end") == [("start", "ok"), ("end", "eey")]
+    assert one_disc.symbols_of(one_disc.units_of(("ch", "o", "l"))[0], "start,end") == [("start", "ch"), ("end", "ol")]
+    assert one_disc.symbols_of(marked, "high,end") == [("high", "k"), ("end", "ee")]
+    assert one_disc.symbols_of(plain, "high") == [("high", "k")]
+
+
 def test_the_pieces_of_a_group_differ_only_in_their_numbers():
     assert more.group_of("front,ending 16 one.sum.line.5@a+one.sum.line.11@b") == "front,ending 16 one.sum.line.*@a+one.sum.line.*@b"
     assert more.group_of("core 0 one.sum.page.3+last_place.last.page.7") == "core 0 one.sum.page.*+last_place.last.page.*"

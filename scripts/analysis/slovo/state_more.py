@@ -18,6 +18,11 @@ Kinds      two   two symbols a word (`front,ending`, `core,ending`), a number of
            anew  every feature of state_sweep.py counted by the paragraph, from a q-word, from a word with a bench;
            some  an autokey on the plain letter before that only some letters make: one letter, the vowels, the
                  consonants, the first or the second half of the alphabet (SOME), with every multiplier.
+           marks the word cut as `start`, `start,end`, `high`, `high,end` (move_reader.py: a leading q and a
+                 final dy are marks, not part of a symbol, for `high` the o or y before the high place as well;
+                 the agent's reading of 19 Nov 2026, the joints of the text against the items of the wheel): one
+                 symbol a unit under every rule of state_sweep.py, two symbols as `two`, with the count of
+                 q-words beside its heads (a mark as a step of the wheel).
            Hidden multipliers 0 and 16 (no autokey, one disc) but for `some`.
 A piece    as in state_sweep.py: the table fitted to the text, and held-out Latin written by the same rule (the
            letters given back); a rule whose Latin does not come back is not judged.
@@ -28,8 +33,8 @@ Assumed    by the agent: what state_sweep.py assumes; that the two symbols of a 
            letters of `some`.
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py run --part 0 --parts 9000 --limit 3 --checkpoint results/<dir>/probe.json
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py jobs --parts 761 > state_more_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py run --part 0 --parts 12000 --limit 3 --checkpoint results/<dir>/probe.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py jobs --parts 1283 > state_more_jobs.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/state_more.py summary checkpoints/state_more_*.json > results/<dir>/state_more_run.txt
 """
 
@@ -64,8 +69,12 @@ PLACES = sweep.PLACES
 NO_RULE = sweep.NO_RULE
 SINGLE = ("core", "front")
 DOUBLE = ("front,ending", "core,ending")
+MARKED_SINGLE = ("start", "high")
+MARKED_DOUBLE = ("start,end", "high,end")
+MARKED = MARKED_SINGLE + MARKED_DOUBLE
 STRETCHES = ("line", "page", "paragraph", "q", "bench")
 TWO_HEADS = ("one.sum", "last_place.last", "ends_y.last", "ends_y.sum")
+MARK_HEADS = TWO_HEADS + ("q.sum", "q.last")
 SUMMED_TOO = ("e", "i", "bench")
 ANEW = ("paragraph", "q", "bench")
 HIDDEN = (0, 16)
@@ -171,7 +180,7 @@ def judged(piece: Piece) -> dict:
 
 @functools.cache
 def pieces() -> list[Piece]:
-    """The four kinds of rules (module, Kinds), and no rule for every scheme."""
+    """The five kinds of rules (module, Kinds), and no rule for every scheme; `marks` comes last."""
     out = [Piece(scheme, hidden, "", NO_RULE) for scheme in SINGLE + DOUBLE for hidden in HIDDEN]
     numbers = range(PLACES)
     for scheme in DOUBLE:
@@ -193,6 +202,18 @@ def pieces() -> list[Piece]:
                 for mode in sweep.MODES:
                     out += [Piece(scheme, hidden, "", f"{feature}.{mode}.{stretch}.{times}") for times in numbers[1:] for hidden in HIDDEN]
         out += [Piece(scheme, hidden, some, NO_RULE) for some in SOME for hidden in numbers[1:]]
+    out += [Piece(scheme, hidden, "", NO_RULE) for scheme in MARKED for hidden in HIDDEN]
+    for feature in sweep.FEATURES:
+        for mode in sweep.MODES:
+            for stretch in ("line", "page"):
+                for scheme in MARKED_SINGLE:
+                    out += [Piece(scheme, hidden, "", f"{feature}.{mode}.{stretch}.{times}") for times in numbers[1:] for hidden in HIDDEN]
+    for head in MARK_HEADS:
+        for stretch in ("line", "page"):
+            for first in numbers:
+                for second in numbers:
+                    terms = [f"{head}.{stretch}.{times}{only}" for times, only in ((first, "@a"), (second, "@b")) if times]
+                    out += [Piece(scheme, hidden, "", "+".join(terms)) for scheme in MARKED_DOUBLE for hidden in HIDDEN if terms]
     return out
 
 

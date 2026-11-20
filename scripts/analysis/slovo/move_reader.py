@@ -9,7 +9,10 @@ frequencies and its neighbouring words do not follow one another, and a solver o
 Units     a word is cut into the fewest units of the shape prefix (`q`, `o`, `y`), core (a bench, a gallows or
           `d` / `s` in its place, a second bench), a count of `e`, ending (`a` / `o`, up to three `i`, `d`, a closing
           sign, `y`); FAKTA A13, A16. A unit is written as symbols by a scheme: `core` (the core with its count of
-          e), `front` (prefix and core), `unit` (core with count, and ending), `core,ending` and `front,ending`
+          e), `front` (prefix and core), `unit` (core with count, and ending), `core,ending` and `front,ending`;
+          `start` and `start,end` take a leading `q` and a final `dy` for marks that are no part of a symbol
+          (the start is the high place with its `o` or `y`, the end the count of e with the ending); `high`
+          and `high,end` take the `o` or `y` before the high place for a mark as well
           (two symbols a unit). A symbol in fewer than RARE places goes to a class `rest` of its kind.
 Seam      `front|seam` and `core|seam`: the first symbol of a word carries the standing the word before left, by
           its last sign (`Y` after `y` or `d`, `N` after `n r l s o m`, `S` at the start of a line, `O` else): the
@@ -68,7 +71,7 @@ from analysis.kolo.knife_sieve import Text
 from analysis.kolo import dial_quarters as quarters
 
 PAGES = "f66r,f58r,f49v,f85r1,f111r,f76r,f80r,f85r2"
-SCHEMES = ("core", "front", "unit", "core,ending", "front,ending", "front|seam", "core|seam")
+SCHEMES = ("core", "front", "unit", "core,ending", "front,ending", "start", "start,end", "high", "high,end", "front|seam", "core|seam")
 READERS = ("move", "letter")
 SET_ANEW = ("Y", "S")
 UNIT = re.compile(r"^((?:q )?(?:[oy] )?)((?:[cs]h )?)((?:[ktpfds] )?)((?:[cs]h )?)((?:e ){0,3})((?:[oa] )?)((?:i ){0,3})((?:d )?)((?:[nrlms] )?)((?:y )?)$")
@@ -201,6 +204,17 @@ def symbols_of(unit: Unit, scheme: str) -> list[Symbol]:
         return [("core", core), ("ending", ending)]
     if scheme == "front,ending":
         return [("front", front), ("ending", count + ending)]
+
+    start = prefix.removeprefix("q") + bench + tall + bench_2
+    end = count + vowel + strokes + ("" if d and y and not closing else d + closing + y)
+    if scheme == "start":
+        return [("start", start)]
+    if scheme == "start,end":
+        return [("start", start), ("end", end)]
+    if scheme == "high":
+        return [("high", bench + tall + bench_2)]
+    if scheme == "high,end":
+        return [("high", bench + tall + bench_2), ("end", end)]
     raise ValueError(f"a scheme is one of {', '.join(SCHEMES)}, not {scheme!r}")
 
 
