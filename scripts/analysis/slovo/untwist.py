@@ -15,10 +15,12 @@ the search, and the battery finds it again by itself (its solver does not mind t
 
 Search    by turns until nothing moves: every symbol to the row that scores best, the others kept (all 17 rows of
           a symbol at once); then the letters of two places swapped while it helps. From random starts, the best
-          kept; the search stops early when the best score has come twice.
+          kept (a score that comes twice is no sign of the best one: two starts may end in the same wrong place).
 Score     the battery's own measure in its cheap form: log2 P(the letters of the untwisted places) under the
           bigram of Latin over the 17 classes, plus the channel of homophones, log2 of a symbol's share among the
           symbols of its row (without it everything runs into a few rows).
+Needs     a text of about 4 000 symbols: Latin planted in 3 840 and 7 680 symbols comes back whole, in 1 800 it
+          does not (the search ends below the truth). RemoteFox's four pages alone are too few.
 Battery   judged_by_battery: the untwisted places as a box.battery.decrypt.Reading (a section a line, a word its
           places) through decrypt.measure with the null `words`: A, C after the solver, d1, d2, E, each against
           the words of a line in another order, and the Latin letters the solver reads.
@@ -44,8 +46,7 @@ from analysis.slovo import state_sweep as sweep
 from analysis.slovo import move_reader as one_disc
 
 PLACES = sweep.PLACES
-STARTS = 30
-SAME_TWICE = 1e-6
+STARTS = 20
 NULL_DRAWS = 3
 LATIN_SHOWN = 300
 UNI, BI = one_disc.language_chain("latin")
@@ -127,8 +128,6 @@ def searched(text: Text, count: int, rng: np.random.Generator, starts: int = STA
             if now <= value + 1e-9:
                 break
             value = now
-        if best is not None and abs(value - best.score) < SAME_TWICE * len(text.symbols):
-            return Found(best.rows, best.letters, best.score, start + 1)
         if best is None or value > best.score:
             best = Found(rows.copy(), letters.copy(), value, start + 1)
     return best

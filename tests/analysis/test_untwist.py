@@ -8,7 +8,7 @@ import pytest
 from analysis.slovo import untwist
 
 SYMBOLS = 40
-LINES = [[(0,)] * 12 for _ in range(150)]
+LINES = [[(0,)] * 12 for _ in range(320)]
 KINDS = np.zeros(SYMBOLS, dtype=np.int64)
 TURNS = np.tile((np.arange(12) * 5) % untwist.PLACES, (len(LINES), 1))
 
