@@ -1,0 +1,121 @@
+
+===== pages: 33 items cut, 717 cuts
+  quarter, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:     3 /     2 /     1 /     2   shares 0.38 / 0.25 / 0.12 / 0.25   match n = quarter number: 0.38
+    quarter 2:     2 /     1 /     3 /     0   shares 0.33 / 0.17 / 0.50 / 0.00   match n = quarter number: 0.17
+    quarter 3:     2 /     5 /     4 /     0   shares 0.18 / 0.45 / 0.36 / 0.00   match n = quarter number: 0.36
+    quarter 4:     2 /     2 /     4 /     0   shares 0.25 / 0.25 / 0.50 / 0.00   match n = quarter number: 0.00
+  quarter, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:    30 /    44 /    34 /    26   shares 0.22 / 0.33 / 0.25 / 0.19   match n = quarter number: 0.22
+    quarter 2:    18 /    21 /    51 /     3   shares 0.19 / 0.23 / 0.55 / 0.03   match n = quarter number: 0.23
+    quarter 3:    63 /   155 /    60 /    15   shares 0.22 / 0.53 / 0.20 / 0.05   match n = quarter number: 0.20
+    quarter 4:    36 /    47 /   100 /    14   shares 0.18 / 0.24 / 0.51 / 0.07   match n = quarter number: 0.07
+    items whose commonest cut n equals their quarter number: 8 of 33; quarters dealt among the items 8.5 (1-18), draws as good 1305/2000
+  ring, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:     9 /     6 /     5 /     1   shares 0.43 / 0.29 / 0.24 / 0.05
+    ring 3:     0 /     3 /     4 /     1   shares 0.00 / 0.38 / 0.50 / 0.12
+    ring 4:     0 /     1 /     3 /     0   shares 0.00 / 0.25 / 0.75 / 0.00
+  ring, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:    75 /   138 /    77 /    38   shares 0.23 / 0.42 / 0.23 / 0.12
+    ring 3:    53 /   100 /   115 /     9   shares 0.19 / 0.36 / 0.42 / 0.03
+    ring 4:    19 /    29 /    53 /    11   shares 0.17 / 0.26 / 0.47 / 0.10
+    items whose commonest cut n equals their ring number: 13 of 33; rings dealt among the items 8.9 (2-16), draws as good 75/2000
+  items by quarter with their cuts:
+    quarter 1: lkeeol(r3) 2:9/3:28/4:4, saly(r1) 1:23/2:13/3:2, soefchees(r1) 2:2/4:11/5:2/7:8, ofchey(r3) 2:17/3:4, okey(r1) 1:6, soeos(r1) 2:3, okeeod(r3) 5:1, defo(r1) 1:1
+    quarter 2: chedaiin(r3) 1:4/3:30/5:1/6:2, dshdy(r1) 1:9/2:8/3:4, daiir(r1) 1:4/3:11, yty(r1) 2:12, rkedam(r1) 2:1/3:6, ofol(r1) 1:1
+    quarter 3: tchor(r3) 1:32/2:72/3:24, pchchy(r1) 2:48, daram(r1) 1:9/2:3/4:8, okeey(r1) 1:6/2:13, opaiin(r1) 2:14/3:3/4:1, otodal(r4) 1:5/3:11/4:2, chety(r3) 1:6/3:6, dkals(r1) 1:1/3:9, teodar(r4) 1:1/2:2/3:6/4:1
+    quarter 4: qokar(r1) 1:6/2:13/3:37/4:4, sheky(r4) 1:13/2:21/3:9, oteeody(r4) 2:6/3:27/4:5/5:2/6:1, otal(r3) 1:10/3:22, shkeal(r1) 1:3/2:6/4:1, dydas(r1) 1:3/2:1/3:2/4:1, saiin(r1) 3:3, sher(r1) 1:1
+  items cut at several places: the cut by the lines' p / f (lines with only p | only f | both | none)
+    tchor: after 1: 2 | 0 | 3 | 27   after 2: 11 | 3 | 8 | 50   after 3: 1 | 0 | 2 | 21
+
+===== A: 35 items cut, 6702 cuts
+  quarter, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:     2 /     3 /     1 /     2   shares 0.25 / 0.38 / 0.12 / 0.25   match n = quarter number: 0.25
+    quarter 2:     2 /     3 /     3 /     0   shares 0.25 / 0.38 / 0.38 / 0.00   match n = quarter number: 0.38
+    quarter 3:     1 /     7 /     2 /     1   shares 0.09 / 0.64 / 0.18 / 0.09   match n = quarter number: 0.18
+    quarter 4:     2 /     2 /     4 /     0   shares 0.25 / 0.25 / 0.50 / 0.00   match n = quarter number: 0.00
+  quarter, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:   159 /   409 /   377 /   128   shares 0.15 / 0.38 / 0.35 / 0.12   match n = quarter number: 0.15
+    quarter 2:    39 /   182 /   140 /     2   shares 0.11 / 0.50 / 0.39 / 0.01   match n = quarter number: 0.50
+    quarter 3:   952 /  1915 /   832 /    83   shares 0.25 / 0.51 / 0.22 / 0.02   match n = quarter number: 0.22
+    quarter 4:   194 /   506 /   675 /   109   shares 0.13 / 0.34 / 0.45 / 0.07   match n = quarter number: 0.07
+    items whose commonest cut n equals their quarter number: 7 of 35; quarters dealt among the items 8.9 (2-18), draws as good 1646/2000
+  ring, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:     5 /    10 /     5 /     2   shares 0.23 / 0.45 / 0.23 / 0.09
+    ring 3:     2 /     3 /     3 /     1   shares 0.22 / 0.33 / 0.33 / 0.11
+    ring 4:     0 /     2 /     2 /     0   shares 0.00 / 0.50 / 0.50 / 0.00
+  ring, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:   348 /  1526 /   640 /   186   shares 0.13 / 0.57 / 0.24 / 0.07
+    ring 3:   801 /  1184 /   915 /    36   shares 0.27 / 0.40 / 0.31 / 0.01
+    ring 4:   195 /   302 /   469 /   100   shares 0.18 / 0.28 / 0.44 / 0.09
+    items whose commonest cut n equals their ring number: 8 of 35; rings dealt among the items 7.3 (2-13), draws as good 912/2000
+  items by quarter with their cuts:
+    quarter 1: lkeeol(r3) 1:29/2:37/3:342/4:2, ofchey(r3) 1:1/2:235/3:10/4:3, saly(r1) 1:46/2:80/3:25, soefchees(r1) 1:2/4:54/5:1/7:36, soeos(r1) 1:7/2:57/4:8, okey(r1) 1:66, okeeod(r3) 1:5/5:24, okees(r1) 1:3
+    quarter 2: yty(r1) 2:112, daiir(r1) 1:15/2:12/3:57, rkedam(r1) 3:69, dshdy(r1) 1:6/2:56/3:2, ofol(r1) 1:16/3:5, chedaiin(r3) 1:1/3:7/4:1/5:1, ddal(r1) 2:2, aros(r3) 1:1
+    quarter 3: tchor(r3) 1:689/2:898/3:458, pchchy(r1) 1:8/2:626/3:4, otodal(r4) 1:118/3:266/4:31/5:6, okeey(r1) 1:76/2:206, opaiin(r1) 1:10/2:100/3:10/4:2/5:1, teodar(r4) 1:8/2:36/3:27/4:7/5:1, dkals(r1) 1:1/2:13/3:38, daram(r1) 1:10/2:14/4:24, chety(r3) 1:23/3:22
+    quarter 4: qokar(r1) 1:21/2:191/3:377/4:23, sheky(r4) 1:60/2:244/3:32, oteeody(r4) 1:9/2:22/3:144/4:38/5:15/6:2, otal(r3) 1:47/3:69, shkeal(r1) 1:16/2:47/3:2/4:21, dydas(r1) 1:37/2:2/3:35/4:6, saiin(r1) 3:16/4:4, sher(r1) 1:4
+  items cut at several places: the cut by the lines' p / f (lines with only p | only f | both | none)
+    tchor: after 1: 75 | 22 | 37 | 555   after 2: 110 | 28 | 42 | 718   after 3: 45 | 10 | 23 | 380
+    qokar: after 1: 0 | 1 | 0 | 20   after 2: 23 | 4 | 9 | 155   after 3: 31 | 11 | 6 | 329   after 4: 2 | 3 | 0 | 18
+    otodal: after 1: 17 | 4 | 5 | 92   after 3: 35 | 9 | 12 | 210   after 4: 6 | 0 | 3 | 22
+    lkeeol: after 1: 2 | 1 | 1 | 25   after 2: 2 | 1 | 0 | 34   after 3: 39 | 8 | 17 | 278
+    sheky: after 1: 6 | 0 | 1 | 53   after 2: 12 | 3 | 9 | 220   after 3: 5 | 0 | 1 | 26
+    okeey: after 1: 10 | 0 | 1 | 65   after 2: 24 | 5 | 12 | 165
+    oteeody: after 2: 0 | 1 | 2 | 19   after 3: 18 | 2 | 10 | 114   after 4: 2 | 1 | 1 | 34   after 5: 4 | 0 | 0 | 11
+    saly: after 1: 9 | 1 | 3 | 33   after 2: 11 | 6 | 6 | 57   after 3: 4 | 0 | 0 | 21
+    otal: after 1: 8 | 1 | 2 | 36   after 3: 8 | 0 | 2 | 59
+    soefchees: after 4: 4 | 0 | 4 | 46   after 7: 4 | 0 | 2 | 30
+    shkeal: after 1: 2 | 0 | 0 | 14   after 2: 11 | 3 | 1 | 32   after 4: 5 | 0 | 0 | 16
+    daiir: after 1: 2 | 2 | 0 | 11   after 3: 8 | 1 | 5 | 43
+    dydas: after 1: 7 | 1 | 3 | 26   after 3: 6 | 0 | 2 | 27
+    teodar: after 2: 7 | 1 | 6 | 22   after 3: 1 | 1 | 0 | 25
+    chety: after 1: 4 | 0 | 0 | 19   after 3: 2 | 2 | 0 | 18
+
+===== B: 37 items cut, 12705 cuts
+  quarter, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:     2 /     3 /     2 /     2   shares 0.22 / 0.33 / 0.22 / 0.22   match n = quarter number: 0.22
+    quarter 2:     3 /     2 /     3 /     1   shares 0.33 / 0.22 / 0.33 / 0.11   match n = quarter number: 0.22
+    quarter 3:     2 /     5 /     3 /     1   shares 0.18 / 0.45 / 0.27 / 0.09   match n = quarter number: 0.27
+    quarter 4:     1 /     2 /     4 /     1   shares 0.12 / 0.25 / 0.50 / 0.12   match n = quarter number: 0.12
+  quarter, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    quarter 1:   226 /  1091 /   564 /   619   shares 0.09 / 0.44 / 0.23 / 0.25   match n = quarter number: 0.09
+    quarter 2:   307 /   231 /  1596 /   132   shares 0.14 / 0.10 / 0.70 / 0.06   match n = quarter number: 0.10
+    quarter 3:   642 /  2535 /   478 /   213   shares 0.17 / 0.66 / 0.12 / 0.06   match n = quarter number: 0.12
+    quarter 4:   580 /   950 /  1706 /   835   shares 0.14 / 0.23 / 0.42 / 0.21   match n = quarter number: 0.21
+    items whose commonest cut n equals their quarter number: 8 of 37; quarters dealt among the items 9.6 (1-20), draws as good 1558/2000
+  ring, items by their commonest cut: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:     6 /     8 /     7 /     2   shares 0.26 / 0.35 / 0.30 / 0.09
+    ring 3:     2 /     2 /     4 /     2   shares 0.20 / 0.20 / 0.40 / 0.20
+    ring 4:     0 /     2 /     1 /     1   shares 0.00 / 0.50 / 0.25 / 0.25
+  ring, cuts: cut after the 1st / 2nd / 3rd / 4th+ sign
+    ring 1:   894 /  2282 /  1351 /   924   shares 0.16 / 0.42 / 0.25 / 0.17
+    ring 3:   522 /  1988 /  2497 /   388   shares 0.10 / 0.37 / 0.46 / 0.07
+    ring 4:   339 /   537 /   496 /   487   shares 0.18 / 0.29 / 0.27 / 0.26
+    items whose commonest cut n equals their ring number: 11 of 37; rings dealt among the items 8.8 (1-16), draws as good 447/2000
+  items by quarter with their cuts:
+    quarter 1: lkeeol(r3) 1:22/2:308/3:481/4:170/5:14, ofchey(r3) 1:5/2:599/3:19/4:21, soefchees(r1) 1:3/2:9/3:8/4:193/5:7/6:2/7:166, saly(r1) 1:70/2:109/3:55, okey(r1) 1:111, soeos(r1) 1:2/2:66/4:1, okeeod(r3) 1:5/5:45, okees(r1) 1:7, defo(r1) 1:1/3:1
+    quarter 2: chedaiin(r3) 1:108/3:1268/4:42/5:81/6:5, daiir(r1) 1:54/2:14/3:221, dshdy(r1) 1:124/2:46/3:28, yty(r1) 2:142, rkedam(r1) 1:6/2:27/3:73, ofol(r1) 1:11/3:6, dkedar(r3) 4:4, aros(r3) 1:4, ddal(r1) 2:2
+    quarter 3: tchor(r3) 1:191/2:1070/3:145, okeey(r1) 1:185/2:513, pchchy(r1) 1:5/2:541/3:4, opaiin(r1) 1:32/2:238/3:47/4:23/5:4, daram(r1) 1:89/2:96/4:139, otodal(r4) 1:30/3:147/4:20/5:2, chety(r3) 1:68/3:49, teodar(r4) 1:17/2:37/3:28/4:5/5:2, dkals(r1) 2:11/3:41/4:1
+    quarter 4: qokar(r1) 1:140/2:348/3:749/4:350, oteeody(r4) 1:91/2:63/3:226/4:419/5:33/6:6, sheky(r4) 1:201/2:437/3:95, otal(r3) 1:112/3:518, shkeal(r1) 1:20/2:94/3:7/4:17, saiin(r1) 3:102/4:4, dydas(r1) 1:8/2:8/3:9/4:6, sher(r1) 1:8
+  items cut at several places: the cut by the lines' p / f (lines with only p | only f | both | none)
+    qokar: after 1: 25 | 5 | 3 | 107   after 2: 66 | 11 | 29 | 242   after 3: 128 | 18 | 29 | 574   after 4: 50 | 6 | 5 | 289
+    chedaiin: after 1: 22 | 3 | 6 | 77   after 3: 242 | 20 | 93 | 913   after 4: 6 | 3 | 5 | 28   after 5: 20 | 2 | 6 | 53
+    tchor: after 1: 38 | 10 | 18 | 125   after 2: 202 | 44 | 81 | 743   after 3: 29 | 6 | 15 | 95
+    lkeeol: after 1: 4 | 0 | 1 | 17   after 2: 47 | 3 | 27 | 231   after 3: 97 | 9 | 20 | 355   after 4: 28 | 1 | 6 | 135
+    oteeody: after 1: 16 | 2 | 7 | 66   after 2: 6 | 1 | 4 | 52   after 3: 47 | 8 | 20 | 151   after 4: 77 | 2 | 22 | 318   after 5: 8 | 0 | 0 | 25
+    sheky: after 1: 22 | 3 | 6 | 170   after 2: 67 | 14 | 21 | 335   after 3: 9 | 3 | 5 | 78
+    okeey: after 1: 28 | 6 | 3 | 148   after 2: 58 | 8 | 24 | 423
+    ofchey: after 2: 90 | 10 | 39 | 460   after 3: 0 | 5 | 14 | 0   after 4: 0 | 4 | 17 | 0
+    otal: after 1: 23 | 1 | 3 | 85   after 3: 96 | 10 | 18 | 394
+    soefchees: after 4: 33 | 4 | 17 | 139   after 7: 23 | 6 | 21 | 116
+    opaiin: after 1: 21 | 0 | 11 | 0   after 2: 150 | 0 | 88 | 0   after 3: 28 | 0 | 19 | 0   after 4: 18 | 0 | 5 | 0
+    daram: after 1: 27 | 3 | 10 | 49   after 2: 27 | 2 | 7 | 60   after 4: 41 | 3 | 13 | 82
+    daiir: after 1: 13 | 2 | 8 | 31   after 3: 49 | 5 | 29 | 138
+    saly: after 1: 10 | 6 | 9 | 45   after 2: 16 | 2 | 9 | 82   after 3: 10 | 3 | 0 | 42
+    otodal: after 1: 8 | 4 | 1 | 17   after 3: 47 | 5 | 14 | 81   after 4: 5 | 1 | 0 | 14
+    dshdy: after 1: 34 | 7 | 25 | 58   after 2: 2 | 0 | 3 | 41   after 3: 6 | 1 | 8 | 13
+    shkeal: after 1: 6 | 0 | 1 | 13   after 2: 17 | 0 | 9 | 68   after 4: 4 | 0 | 1 | 12
+    chety: after 1: 13 | 1 | 2 | 52   after 3: 6 | 1 | 3 | 39
+    rkedam: after 2: 9 | 1 | 1 | 16   after 3: 16 | 2 | 5 | 50
+    teodar: after 1: 6 | 0 | 4 | 7   after 2: 6 | 1 | 6 | 24   after 3: 8 | 0 | 3 | 17
+    karody: after 1: 7 | 0 | 4 | 7   after 2: 4 | 2 | 4 | 8

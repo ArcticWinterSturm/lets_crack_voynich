@@ -1,0 +1,75 @@
+
+===== pages: 1137 words, 711 kinds
+  a word is one or two parts (front + end): share of words written (of kinds)
+    one seam an item at random: mean 0.369 (0.288-0.448)
+    no seam (whole items only): 0.194 (0.091)
+    after the 2nd sign                         0.416 (0.267)   random seams as good 30/300
+    after the 3rd sign                         0.325 (0.186)   random seams as good 265/300
+    after the 3rd, short items after the 2nd   0.344 (0.211)   random seams as good 228/300
+    before the last 2 signs                    0.419 (0.252)   random seams as good 26/300
+    before the last 3 signs                    0.332 (0.208)   random seams as good 257/300
+    in the middle (longer front)               0.451 (0.287)   random seams as good 0/300
+    in the middle (longer end)                 0.442 (0.284)   random seams as good 5/300
+    the seam the text shows most (ceiling)     0.358 (0.218)   random seams as good 189/300
+  a word is up to three parts (front, any part, end): share of words written (of kinds)
+    one seam an item at random: mean 0.603 (0.449-0.785)
+    no seam (whole items only): 0.329 (0.217)
+    after the 2nd sign                         0.688 (0.598)   random seams as good 4/60
+    after the 3rd sign                         0.512 (0.406)   random seams as good 57/60
+    after the 3rd, short items after the 2nd   0.540 (0.432)   random seams as good 50/60
+    before the last 2 signs                    0.646 (0.539)   random seams as good 10/60
+    before the last 3 signs                    0.597 (0.477)   random seams as good 35/60
+    in the middle (longer front)               0.682 (0.586)   random seams as good 7/60
+    in the middle (longer end)                 0.699 (0.610)   random seams as good 3/60
+    the seam the text shows most (ceiling)     0.546 (0.442)   random seams as good 47/60
+    not written under 'after the 3rd, short after the 2nd', three parts: chol 10, chor 8, chdy 6, chy 5, cheey 5, chal 5, choky 5, cheky 4, cheor 4, qokaldy 4, cheol 4, qokedy 4, otchdy 4, qokchdy 4, qotedy 3, choty 3, cheal 3, cheody 3, chody 3, chey 3, lchey 3, cheedy 3, pedy 3, sheedy 3, char 3, otchy 3, chty 3, chotchy 3, chokchy 3, cho 3, oteedy 2, qokeedy 2, chky 2, qotey 2, ykeeody 2, chto 2, qoty 2, chees 2, qotar 2, chekchy 2
+
+===== A: 11337 words, 3166 kinds
+  a word is one or two parts (front + end): share of words written (of kinds)
+    one seam an item at random: mean 0.441 (0.333-0.577)
+    no seam (whole items only): 0.248 (0.054)
+    after the 2nd sign                         0.505 (0.174)   random seams as good 35/300
+    after the 3rd sign                         0.358 (0.118)   random seams as good 296/300
+    after the 3rd, short items after the 2nd   0.380 (0.132)   random seams as good 282/300
+    before the last 2 signs                    0.486 (0.144)   random seams as good 58/300
+    before the last 3 signs                    0.430 (0.135)   random seams as good 163/300
+    in the middle (longer front)               0.520 (0.167)   random seams as good 17/300
+    in the middle (longer end)                 0.521 (0.184)   random seams as good 15/300
+    the seam the text shows most (ceiling)     0.492 (0.162)   random seams as good 47/300
+  a word is up to three parts (front, any part, end): share of words written (of kinds)
+    one seam an item at random: mean 0.643 (0.525-0.782)
+    no seam (whole items only): 0.378 (0.137)
+    after the 2nd sign                         0.707 (0.463)   random seams as good 18/60
+    after the 3rd sign                         0.526 (0.286)   random seams as good 59/60
+    after the 3rd, short items after the 2nd   0.538 (0.308)   random seams as good 56/60
+    before the last 2 signs                    0.650 (0.402)   random seams as good 25/60
+    before the last 3 signs                    0.699 (0.367)   random seams as good 19/60
+    in the middle (longer front)               0.675 (0.440)   random seams as good 23/60
+    in the middle (longer end)                 0.714 (0.473)   random seams as good 15/60
+    the seam the text shows most (ceiling)     0.757 (0.436)   random seams as good 2/60
+    not written under 'after the 3rd, short after the 2nd', three parts: chol 275, chor 177, chy 110, chey 88, cheol 66, cho 56, cheor 50, qotchy 49, chody 43, okol 41, qokchy 41, choky 39, chaiin 38, cheey 38, choty 37, qoty 35, char 33, kchy 30, chodaiin 30, otchy 29, chty 28, cheo 27, cheody 27, dchy 24, qotol 24, dchor 23, tchy 23, chear 22, ykeey 22, kchol 22, chos 22, qo 21, okor 21, kchor 19, ykchy 18, chky 18, qotor 18, dchol 17, cheky 15, chal 14
+
+===== B: 23188 words, 4753 kinds
+  a word is one or two parts (front + end): share of words written (of kinds)
+    one seam an item at random: mean 0.412 (0.339-0.505)
+    no seam (whole items only): 0.201 (0.043)
+    after the 2nd sign                         0.468 (0.146)   random seams as good 18/300
+    after the 3rd sign                         0.368 (0.100)   random seams as good 278/300
+    after the 3rd, short items after the 2nd   0.388 (0.112)   random seams as good 225/300
+    before the last 2 signs                    0.461 (0.119)   random seams as good 29/300
+    before the last 3 signs                    0.355 (0.113)   random seams as good 290/300
+    in the middle (longer front)               0.487 (0.141)   random seams as good 5/300
+    in the middle (longer end)                 0.484 (0.157)   random seams as good 7/300
+    the seam the text shows most (ceiling)     0.442 (0.127)   random seams as good 60/300
+  a word is up to three parts (front, any part, end): share of words written (of kinds)
+    one seam an item at random: mean 0.637 (0.497-0.759)
+    no seam (whole items only): 0.309 (0.114)
+    after the 2nd sign                         0.759 (0.457)   random seams as good 1/60
+    after the 3rd sign                         0.545 (0.272)   random seams as good 54/60
+    after the 3rd, short items after the 2nd   0.578 (0.300)   random seams as good 47/60
+    before the last 2 signs                    0.695 (0.389)   random seams as good 15/60
+    before the last 3 signs                    0.581 (0.318)   random seams as good 46/60
+    in the middle (longer front)               0.718 (0.430)   random seams as good 6/60
+    in the middle (longer end)                 0.750 (0.468)   random seams as good 2/60
+    the seam the text shows most (ceiling)     0.681 (0.368)   random seams as good 18/60
+    not written under 'after the 3rd, short after the 2nd', three parts: qokeedy 308, qokedy 278, chey 247, qol 136, cheey 134, chky 133, chdy 128, okeedy 103, chol 99, cheol 98, cheky 91, qotedy 90, oteedy 89, sheedy 81, qoteedy 76, qotaiin 66, qotar 62, keedy 62, chty 62, qoty 59, qotain 58, cheedy 54, cheody 53, qotal 53, tedy 52, opchedy 49, qokchdy 49, lchey 47, chody 43, char 43, olkeedy 43, cheo 42, lshedy 40, lkeedy 37, olchedy 35, chy 35, olkain 34, lkain 34, dshedy 32, qoteey 32

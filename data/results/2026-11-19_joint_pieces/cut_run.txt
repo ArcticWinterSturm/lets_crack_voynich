@@ -1,0 +1,51 @@
+
+===== pages: 1137 words, 2559 pieces, 2.25 a word
+  words of 1 / 2 / 3 / 4 / 5+ pieces: 0.20 / 0.43 / 0.29 / 0.06 / 0.01
+  pieces of 1 / 2 / 3 / 4 / 5+ signs: 0.36 / 0.33 / 0.19 / 0.08 / 0.03
+  pieces of two signs and more stand in 1 / 2 / 3 / 4+ items: 0.44 / 0.14 / 0.08 / 0.34
+  first piece of a word of several: ch 142, sh 100, q 68, o 50, y 47, qok 37, d 33, k 25, dal 19, ol 19, ok 18, t 17, l 17, p 16, she 16, che 16, ot 15, dai 14, ota 14, al 13, qo 12, yt 12, r 11, otal 10, cho 10, oke 8, ched 8, s 8
+  last piece of a word of several: dy 128, y 79, ol 48, ar 40, aiin 38, or 37, r 33, eody 27, chy 26, eol 24, aly 22, m 21, daiin 19, ky 19, al 16, am 16, ody 15, ey 15, chey 14, eey 13, ly 13, l 12, kar 9, o 8, eky 8, dar 8, ls 7, okal 7
+  middle piece: ch 48, sh 35, ol 30, o 26, ched 22, k 17, t 13, she 12, ot 12, tch 12, ee 12, ok 11, r 11, pch 10, oke 10, e 10, okal 10, p 9, a 8, al 8
+  whole word one piece: daiin 25, ar 19, ol 15, dal 15, aiin 14, dar 11, s 11, or 10, chor 8, dy 7, al 6, qokar 5, okar 5, chy 5, okal 4, y 4, otal 4, chey 3, otey 3, tal 3, saiin 3, r 3, dam 3, cho 3
+  a cut comes after: ch 228, l 150, sh 143, e 137, o 132, k 126, d 84, t 74, q 69, a 66, y 58, r 49, p 39, i 34
+  a cut comes before: o 304, d 186, e 186, a 167, ch 130, y 83, k 79, t 52, sh 51, r 49, l 44, i 24, m 22, p 20
+    p·daiin  otee·dy  op·ched·y  ch·a·p  ch·efch·y  shd·dy  y·pch·es  ch·ol·pch·d  o·keda·ls
+    sai·r  she·key  q·oke·edar  okal  oke·dy  q·okee·dy  q·okal  oke·dy  qok·shd
+    y·k·she·dy  ch·a·dy  t·dy  q·okees  ch·eeo  ok·ch·ody  che·keey  ched·y  ch·ky
+    shdy  q·ote·dy  ch·dy  ched·y  q·ote·dal  ch·p·e·or  y·ka·dy  dar  q·otey  k·ol·ar
+    qok·eeody  qok·eody  qok·eody  qokar  sheky  qok·eeody  oke·dy  k·odar·y
+    y·k·eeody  ch·oe·keey  ok·eody  ch·ek·eody  q·okeey  dy·ky  ch·to  r·ot·aiin
+
+===== A: 11337 words, 23469 pieces, 2.07 a word
+  words of 1 / 2 / 3 / 4 / 5+ pieces: 0.27 / 0.47 / 0.20 / 0.05 / 0.01
+  pieces of 1 / 2 / 3 / 4 / 5+ signs: 0.41 / 0.32 / 0.17 / 0.06 / 0.04
+  pieces of two signs and more stand in 1 / 2 / 3 / 4+ items: 0.48 / 0.15 / 0.09 / 0.27
+  first piece of a word of several: ch 1310, sh 884, q 517, y 492, k 435, d 408, o 395, qok 370, t 369, ok 302, dai 173, cho 169, qo 167, p 160, s 159, che 137, ol 136, ot 117, yt 96, oto 77, c 65, she 63, op 51, l 49, to 48, dsh 47, dal 40, oke 40
+  last piece of a word of several: ol 987, or 580, y 570, aiin 454, chy 421, eol 309, o 223, ar 219, ody 210, eey 198, ky 194, daiin 191, dy 188, l 188, n 186, r 176, m 166, in 150, chey 145, eody 144, iin 142, ey 137, chor 131, oty 108, eo 87, ly 77, os 72, am 72
+  middle piece: ch 412, o 334, sh 269, k 254, ol 187, ot 139, h 114, ok 110, a 92, oto 86, ? 76, t 74, or 72, tcho 67, tch 67, eo 66, cho 58, p 58, i 51, y 50
+  whole word one piece: daiin 499, s 199, chor 177, dy 124, chy 110, ty 106, ol 106, or 104, dar 98, y 89, chey 88, aiin 84, dal 80, o 65, cho 56, r 54, ar 53, ky 46, oty 44, dam 42, tey 41, d 37, okal 36, saiin 36
+  a cut comes after: ch 1917, o 1676, k 1531, sh 1208, t 828, e 644, l 629, y 624, d 555, q 521, a 387, i 347, p 314, r 269
+  a cut comes before: o 3722, e 1430, ch 1322, a 1093, y 670, k 650, d 563, i 419, t 418, l 349, sh 300, r 234, n 189, m 172
+    f·a·chy·s  y·kal  ar  a·t·aiin  sh·ol  sh·or·y  t·r·es  y  k·or  sh·ol·dy
+    s·or·y  kar  or  y  ka·ir  ch·t·aiin  sh·ar  as·e  t·ar  t·ar  da·n
+    s·y·aiir  sheky  or  y·k·aiin  sh·od  to·ar·y  t·es  dar·aiin  s·y
+    so·iin  otee·y  ot·eos  r·ol·oty  t·i·ar  daiin  ok·aiin  or  oka·n
+    sai·r  y  che·ar  t·aiin  p·ar  f·aiin
+    odar  c·y  sh·ol  p·o·y  o·y·dar  sh  s  fo·aiin  sh·odar·y
+
+===== B: 23188 words, 49796 pieces, 2.15 a word
+  words of 1 / 2 / 3 / 4 / 5+ pieces: 0.21 / 0.49 / 0.25 / 0.04 / 0.01
+  pieces of 1 / 2 / 3 / 4 / 5+ signs: 0.35 / 0.33 / 0.18 / 0.10 / 0.03
+  pieces of two signs and more stand in 1 / 2 / 3 / 4+ items: 0.41 / 0.11 / 0.10 / 0.38
+  first piece of a word of several: q 2591, ch 1894, sh 1208, l 908, qok 736, o 730, y 671, she 597, ol 554, ched 523, ok 398, t 368, qoka 344, p 326, k 322, d 316, qo 315, ota 296, ot 287, che 265, r 239, otee 217, a 209, s 203, oka 196, dai 189, ote 184, oke 167
+  last piece of a word of several: dy 3477, y 2056, aiin 1209, in 1146, ol 750, eey 508, or 492, ey 442, r 434, ar 417, ky 415, chey 340, eol 336, n 307, l 287, okeey 283, chy 269, eody 226, daiin 205, ir 202, m 187, okal 177, al 174, iin 158, ody 154, keey 153, eky 148, am 148
+  middle piece: ched 695, ch 622, sh 441, okee 388, oke 358, ol 344, she 247, k 235, o 217, ee 205, ot 193, ka 180, ota 159, p 150, e 138, lk 133, pch 130, otee 129, h 124, a 122
+  whole word one piece: ol 423, aiin 367, daiin 306, ar 265, or 259, chey 247, al 185, dar 184, y 164, qokar 141, l 136, dal 128, okeey 123, dy 113, okar 109, otal 103, s 102, okal 96, saiin 85, r 83, o 78, oty 67, sheky 59, am 54
+  a cut comes after: e 4270, ch 2960, q 2603, l 2405, k 2121, a 2009, d 1872, o 1807, sh 1695, t 1138, y 862, i 751, p 707, r 665
+  a cut comes before: o 4846, d 4258, e 3290, a 2395, ch 2238, y 2137, i 1659, k 1563, l 830, sh 783, t 602, r 602, n 316, p 307
+    p·sh·eo·ky  o·daiir  qo·y  of·sh·od  chy·p·chey  y·p·ched·y  a·in  ch·ofo  che·p·h·dy
+    d·chey  ?·aiin  a·d·eeody  y·ke·tey  ched·y  y·te·dy  dy  chet·e·dy  ls
+    o·aiin  sh·ty  te·dy  ol·o·y  y·kee·dy  ol·ched·y  dal  y  sh·eey  s  aiin  s
+    q·oke·dy  ch·eos  y·te·dy  q·oke·dy  y·te·dy  che·ked·y  daiin  o·dam  s  al·dy
+    saiin  she·dy  ee·dy  ee·dy  s  chy  daiin  te·dy  q·okee·dy  q·oke·dy  tey
+    p·cho  q·oke·dy  dar  sh·eo  y·pch·s·ed·s  s  aiin  sh·a  p  ched·yf·chy  dal·ched·y  sar

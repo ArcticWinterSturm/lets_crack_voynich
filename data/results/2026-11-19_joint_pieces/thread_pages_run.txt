@@ -1,0 +1,24 @@
+
+===== pages, neighbouring pieces inside a word: 454 pairs, 279 kinds; a turn is 0.5° wide 7 steps; 30 wheels with the turned ring's items in a new order
+  still > turned: pairs both rings can write at all | written with the best 1 / 2 / 4 / 8 turns | dealt wheels the same (mean, and the range for 1 turn) | wheels as good with 1 / 4 turns
+  1 > 1: able   264 |   37 /   73 /  116 /  163 |   44 /   78 /  121 /  171 (37-59) | 30/30, 26/30
+  1 > 3: able   160 |   21 /   38 /   61 /   91 |   24 /   40 /   63 /   94 (19-28) | 29/30, 23/30
+  1 > 4: able   184 |   23 /   44 /   82 /  122 |   25 /   47 /   80 /  120 (22-36) | 24/30, 10/30
+  3 > 1: able   230 |   40 /   74 /  110 /  153 |   36 /   64 /  102 /  149 (30-51) | 6/30, 2/30
+  3 > 3: able   131 |   19 /   32 /   55 /   85 |   19 /   34 /   57 /   84 (14-24) | 14/30, 23/30
+  3 > 4: able   169 |   23 /   45 /   69 /  104 |   23 /   44 /   71 /  105 (21-27) | 17/30, 22/30
+  4 > 1: able   111 |   25 /   46 /   65 /   83 |   28 /   48 /   66 /   84 (22-41) | 23/30, 21/30
+  4 > 3: able    51 |   10 /   19 /   29 /   40 |   10 /   17 /   27 /   38 (8-14) | 16/30, 2/30
+  4 > 4: able    57 |   21 /   28 /   38 /   48 |   22 /   28 /   38 /   47 (21-26) | 30/30, 16/30
+
+===== pages, neighbouring pieces over the space: 446 pairs, 341 kinds; a turn is 0.5° wide 7 steps; 30 wheels with the turned ring's items in a new order
+  still > turned: pairs both rings can write at all | written with the best 1 / 2 / 4 / 8 turns | dealt wheels the same (mean, and the range for 1 turn) | wheels as good with 1 / 4 turns
+  1 > 1: able   235 |   31 /   55 /   90 /  131 |   31 /   55 /   89 /  135 (27-38) | 16/30, 13/30
+  1 > 3: able   233 |   29 /   51 /   84 /  121 |   30 /   53 /   85 /  128 (24-41) | 20/30, 18/30
+  1 > 4: able   106 |   16 /   31 /   49 /   69 |   16 /   28 /   46 /   66 (13-23) | 15/30, 5/30
+  3 > 1: able   177 |   24 /   41 /   67 /  103 |   28 /   49 /   77 /  112 (22-34) | 29/30, 30/30
+  3 > 3: able   160 |   21 /   41 /   68 /  101 |   25 /   44 /   72 /  105 (22-31) | 30/30, 26/30
+  3 > 4: able    82 |   12 /   22 /   39 /   58 |   14 /   24 /   38 /   56 (11-19) | 28/30, 13/30
+  4 > 1: able   150 |   23 /   40 /   68 /   96 |   25 /   41 /   63 /   92 (21-33) | 20/30, 3/30
+  4 > 3: able   130 |   15 /   28 /   48 /   79 |   17 /   31 /   53 /   81 (13-23) | 26/30, 29/30
+  4 > 4: able    52 |    7 /   14 /   26 /   43 |    9 /   16 /   28 /   44 (7-14) | 30/30, 28/30

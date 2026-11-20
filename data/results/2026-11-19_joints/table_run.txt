@@ -1,0 +1,342 @@
+
+===== pages: 4214 pairs of signs inside words, 178 kinds; inside an item of the wheel 3551 (0.84), joints 663 (0.16)
+
+joints (the text writes, no item has): pair, times, start/mid/end of the word, rings where it is a border of two neighbours, words
+   sh o      49    38/   9/   2  border 1    shol 8, shor 3, sho 2, shodaiin 2
+   ch d      40     7/  32/   1  border -    chdy 6, otchdy 4, qokchdy 4, qotchdy 2
+    k ch     35     8/  27/   0  border 3    qokchdy 4, chokchy 3, chekchy 2, okchy 2
+    l a      31     1/  30/   0  border -    dalal 2, sholalaim 2, alam 2, okalal 2
+   ch a      30    22/   8/   0  border -    chal 5, char 3, chaiin 2, chaly 2
+    l d      27     3/  24/   0  border 123  qokaldy 4, daldy 2, dsholdaiir 1, sholdy 1
+    l o      25     2/  23/   0  border 134  otalor 2, dalol 2, dalor 2, lor 1
+    y k      24    21/   3/   0  border -    ykeeody 2, ykal 2, ykshedy 1, ykady 1
+    l ch     24     5/  19/   0  border -    lchey 3, dalcheeeky 1, tolchedy 1, lchedy 1
+    k o      17     5/  11/   1  border -    qokor 3, kolar 1, kodary 1, yko 1
+    d o      16    12/   3/   1  border 13   dol 4, dor 3, dorshedy 1, dolar 1
+   sh a      14     7/   7/   0  border -    shar 2, shalom 1, shaly 1, toleeshal 1
+    d ch     13    10/   3/   0  border -    dcheol 2, dchodchol 2, dchodchom 2, dchairam 1
+    k sh     12     6/   6/   0  border 1    qokshd 1, ykshedy 1, qokshy 1, kshar 1
+    r y      10     1/   0/   9  border 3    kodary 1, ry 1, dary 1, ary 1
+    o ch     10     3/   7/   0  border -    qocheky 1, oteochey 1, yteochy 1, ochaly 1
+  cth y      10     1/   0/   9  border -    shcthy 3, chcthy 3, sheocthy 1, shecthy 1
+    o m      10     1/   0/   9  border -    shalom 1, oteom 1, shom 1, arodaom 1
+   ch cth     9     8/   1/   0  border -    chcthy 3, chctho 2, chcthedy 1, chochcthey 1
+    t sh      8     2/   6/   0  border -    ltsholy 1, dtshol 1, tshaly 1, chotshol 1
+    o a       8     4/   4/   0  border -    oaiin 3, qoar 1, shoar 1, qoaiir 1
+  ckh y       7     2/   0/   5  border -    ckhy 2, chckhy 1, ysheockhy 1, chockhy 1
+  cph e       7     3/   4/   0  border -    cphedy 3, chcpheor 1, tocpheey 1, shcphey 1
+    l sh      7     3/   4/   0  border 14   lshedy 2, olshedy 2, dalshedy 1, lsheody 1
+    o cth     7     0/   7/   0  border -    sheocthy 1, qocthedy 1, schocthey 1, sheoctham 1
+    y p       6     5/   1/   0  border 1    ypches 1, typchey 1, ypchdyldo 1, ypar 1
+   sh y       6     1/   0/   5  border -    qokshy 1, shy 1, ytashy 1, sholshy 1
+    y sh      6     5/   1/   0  border 3    ysheeod 1, qotyshey 1, ysheockhy 1, yshealkair 1
+    p o       6     3/   3/   0  border -    podaiir 1, ytaipom 1, opolkeor 1, polky 1
+   ch ckh     5     5/   0/   0  border -    chckhdy 2, chckhy 1, chckhey 1, chckhedy 1
+    a k       5     1/   4/   0  border -    akar 1, takain 1, otakar 1, qsakshodaiin 1
+    e sh      5     0/   5/   0  border -    ykesho 1, toleeshal 1, ykeeshy 1, qokeshy 1
+  cth e       5     0/   5/   0  border -    chcthedy 1, qocthedy 1, schocthey 1, chochcthey 1
+    l t       5     1/   4/   0  border -    ltsholy 1, choltam 1, sholteol 1, chaltar 1
+    r ch      5     2/   3/   0  border -    torchey 1, otarchol 1, rcheey 1, rchseesy 1
+    l e       5     0/   5/   0  border -    toleeshal 1, oleeam 1, oleesey 1, aleedy 1
+  ckh e       4     1/   3/   0  border -    chckhey 1, shckheody 1, chckhedy 1, ckhey 1
+    r d       4     0/   3/   1  border 13   dard 1, kardy 1, kshardy 1, chordal 1
+    e ch      4     0/   4/   0  border -    kechody 1, ykechod 1, qokechy 1, otechdy 1
+    s e       4     0/   4/   0  border -    oleesey 1, olseem 1, rchseesy 1, oeeseary 1
+    d l       4     3/   0/   1  border 3    ksheodl 1, dls 1, dlar 1, dl 1
+    p d       3     3/   0/   0  border -    pdaiin 1, pdsheody 1, pdar 1
+    l p       3     1/   2/   0  border -    cholpchd 1, lpchees 1, olpchdy 1
+    a d       3     0/   3/   0  border -    chady 1, ykady 1, ofadain 1
+  cth d       3     1/   2/   0  border -    cthdy 1, qocthdy 1, chcthdy 1
+  cth o       3     1/   0/   2  border -    chctho 2, cthol 1
+    o cph     3     0/   3/   0  border -    tocpheey 1, qocphody 1, qocphdy 1
+   sh cth     3     3/   0/   0  border -    shcthy 3
+   ch k       3     3/   0/   0  border -    chky 1, chkaiin 1, chkalchy 1
+    l f       3     0/   3/   0  border -    sholfosdaiin 1, cholfy 1, olfcham 1
+    y s       3     1/   0/   2  border 1    fchedys 1, okalys 1, yssheol 1
+    f a       3     0/   3/   0  border 3    ofaram 1, ofadain 1, ofar 1
+   sh ckh     3     3/   0/   0  border -    shckheody 1, shckhar 1, shckhy 1
+    i m       3     0/   0/   3  border -    sholalaim 1, qopaim 1, aim 1
+    s y       3     1/   0/   2  border 134  sy 1, dchsy 1, rchseesy 1
+  cph o       3     2/   1/   0  border -    qocphody 1, cphol 1, cphokchol 1
+    p y       3     1/   1/   1  border -    pydaly 1, opy 1, opydaiin 1
+    o ckh     3     0/   3/   0  border -    ysheockhy 1, chockhy 1, qockhy 1
+    y ch      3     3/   0/   0  border 3    ychedy 2, ycheor 1
+    s ch      3     3/   0/   0  border -    schocthey 1, schdy 1, schedaiir 1
+   ch s       3     0/   3/   0  border -    dchsy 1, rchseesy 1, opchsd 1
+    t d       3     2/   1/   0  border -    tdam 1, qotdety 1, tdain 1
+
+the wheel has inside an item, the text never or nearly never writes: pair, times in the text
+  as 1, chch 0, dd 2, dk 1, er 1, rk 0, shk 1, vo 0, vs 0, yf 0
+
+bans inside a word (free joining would give `expected`, the text has `seen`): pair expected seen
+  o·o 91/0, o·y 82/0, a·o 70/2, a·e 67/0, a·a 65/0, a·y 63/0, o·i 50/2, e·l 44/0, i·o 36/0, e·i 35/0, i·e 35/0, i·a 34/0, ch·l 34/0, e·r 33/1, i·y 33/0, d·i 31/0, d·r 29/0, ch·i 26/0, d·k 26/1, i·l 26/1
+
+bans over the space between words: last sign · first sign expected seen
+  
+
+===== A: 35781 pairs of signs inside words, 357 kinds; inside an item of the wheel 28646 (0.80), joints 7135 (0.20)
+
+joints (the text writes, no item has): pair, times, start/mid/end of the word, rings where it is a border of two neighbours, words
+   sh o     640   502/  94/  44  border 1    shol 117, sho 103, shor 69, shody 26
+    k ch    462   146/ 313/   3  border 3    qokchy 41, kchy 30, kchol 22, kchor 19
+    k o     411   112/ 284/  15  border -    qokol 46, okol 40, kol 28, okor 21
+   ch a     264   141/ 122/   1  border -    chaiin 38, char 33, chal 14, chain 11
+    y k     258   215/  43/   0  border -    ykeey 22, ykchy 18, ykaiin 11, ykol 11
+    d o     247   197/  48/   2  border 13   dol 62, dor 45, do 12, doiin 11
+  cth o     205   173/  29/   3  border -    cthol 52, cthor 41, ctho 19, cthody 14
+    l d     202     6/ 175/  21  border 123  choldy 9, oldaiin 8, oldy 7, daldy 7
+  cth y     175    96/   1/  78  border -    cthy 94, chcthy 21, chocthy 13, shocthy 9
+    d ch    167   146/  21/   0  border -    dchy 24, dchor 23, dchol 17, dchey 10
+    o i     160    28/ 132/   0  border -    oiin 15, choiin 13, doiin 11, soiin 10
+   sh y     151    71/   0/  80  border -    shy 63, dshy 7, kshy 6, okshy 5
+    l o     122    18/  93/  11  border 134  olol 6, dalor 4, lor 4, cholody 3
+    o m     116    10/   3/ 103  border -    chom 13, om 9, dom 7, cheom 7
+  ckh y     114    28/   0/  86  border -    ckhy 27, chckhy 15, qockhy 14, chockhy 12
+    y ch    104    93/  11/   0  border 3    ychor 13, ycheor 8, ychol 8, ychey 8
+    o ckh   104    13/  90/   1  border -    qockhy 14, chockhy 12, qockhey 10, qockhol 7
+  ckh e     101    56/  45/   0  border -    ckhey 26, qockhey 10, ckheey 8, ckheody 5
+    o a     100    26/  74/   0  border -    oaiin 13, qoaiin 10, qoar 4, oar 3
+  cth e      99    83/  16/   0  border -    cthey 37, ctheey 11, ctheol 10, ctheody 5
+    l ch     87    11/  76/   0  border -    olcheol 4, dalchy 3, olchey 3, olcheey 3
+    o cth    83    15/  68/   0  border -    chocthy 13, shocthy 9, qocthy 6, pchocthy 3
+    k sh     83    38/  42/   3  border 1    ksho 8, kshy 6, oksho 5, okshy 5
+    r y      80     4/   4/  72  border 3    chory 11, dary 5, shory 4, sary 4
+  ckh o      77    48/  27/   2  border -    ckhol 19, ckhor 8, qockhol 7, ckhody 4
+    o ch     75    30/  45/   0  border -    chochy 5, ochy 4, ochor 4, ochol 3
+    o y      74    11/   8/  55  border -    choy 8, qoy 5, toy 3, okoy 3
+    l a      73     1/  71/   1  border -    olaiin 10, alam 4, dalar 4, cholaiin 3
+    t sh     68    31/  37/   0  border -    tshol 5, tsho 4, qotshy 4, otshy 4
+   ch k      65    59/   6/   0  border -    chkaiin 9, chkeey 7, chkchy 6, chkey 4
+   sh a      63    49/  14/   0  border -    shaiin 14, shar 11, shan 6, shain 4
+    a n      61     2/   0/  59  border -    dan 15, chan 10, shan 6, okan 2
+    p o      58    36/  22/   0  border -    por 3, pol 2, qopol 2, podaiir 2
+    s y      56    30/   1/  25  border 134  sy 26, syaiir 1, tshodeesy 1, kchsy 1
+  cth a      49    41/   8/   0  border -    cthar 14, cthaiin 12, cthal 6, cthain 4
+    h y      49     0/   0/  49  border -    ckhhy 3, chocthhy 2, chcfhhy 2, c?hy 2
+    s ch     42    33/   9/   0  border -    schey 5, schol 3, schor 3, scho 2
+    r ch     39     9/  30/   0  border -    torchy 2, otorchy 2, chorchy 2, dorchory 1
+  cph o      38    33/   5/   0  border -    cphol 10, cphor 4, cphoy 2, cphodal 2
+   ch cth    38    36/   2/   0  border -    chcthy 21, chcthody 2, chcth 2, chcthey 2
+   ch ckh    35    32/   3/   0  border -    chckhy 15, chckhey 4, chckhol 3, dchckhy 3
+   ch t      34    30/   4/   0  border -    chty 7, chtor 2, chtol 2, chtchy 2
+   ch d      34    13/  18/   3  border -    chdy 9, otchdal 2, ykchdy 2, kchdy 1
+    c t      34    23/  11/   0  border -    cto 5, cty 4, ctchy 2, ctos 2
+    o o      34     2/  30/   2  border -    qoor 8, kooiin 2, qoos 2, choor 2
+    o sh     32     8/  23/   1  border -    shoshy 2, soshy 2, choshy 2, koshey 1
+    p y      32    11/   9/  12  border -    chopy 3, opydaiin 3, opy 3, pydaiin 2
+  cph e      31    27/   4/   0  border -    cphey 6, cpheo 3, cpheodar 3, cpheor 2
+    l sh     31     6/  25/   0  border 14   lshy 2, olshy 2, okolshol 1, olsheey 1
+    y p      30    24/   6/   0  border 1    ypchol 3, ypchy 3, ypchor 2, ypchey 2
+    ? h      28     0/  27/   1  border -    c?ho 2, c?hsc?hain 2, c?hy 2, c?hdai?hy 2
+    y sh     27    20/   6/   1  border 3    ysho 4, yshor 2, yshol 2, yshey 1
+   ch s      27    14/  10/   3  border -    chs 7, chsey 2, chschsy 2, chso 2
+    s e      26     3/  19/   4  border -    chsey 2, ase 1, seees 1, deeeese 1
+  cph y      26     9/   0/  17  border -    cphy 8, chcphy 4, qocphy 2, chocphy 2
+    k h      26     0/  26/   0  border -    ykhey 3, shoikhy 2, qokhy 1, ykhhy 1
+    c ?      25    17/   7/   1  border -    c?ho 2, c?hsc?hain 2, c?hy 2, c?hdeec?hy 2
+    h o      23     0/  18/   5  border -    c?ho 2, ithor 1, c?hod 1, c?hodoral 1
+    y o      22    17/   5/   0  border 34   yor 2, yodaiin 2, yokor 2, dyoty 1
+    i m      22     0/   2/  20  border -    daim 4, daiim 2, aim 2, daimg 1
+    ? ?      22     5/  16/   1  border -    otch???y 2, et???ol 2, ???eocthy 2, ???opcheol 2
+    c k      20    11/   8/   1  border -    cky 2, ckeo 1, chckom 1, chck 1
+    o cph    20     4/  16/   0  border -    qocphy 2, chocphy 2, ocphal 1, ocphy 1
+    p sh     19    13/   6/   0  border -    pshol 3, pshod 1, pshoain 1, opsheas 1
+    h e      19     0/  19/   0  border -    ykhey 3, c?hey 1, shoheaiin 1, ?thhey 1
+    d l      17    10/   2/   5  border 3    dl 4, dls 2, dlocto 1, dlod 1
+    o c      17     3/  14/   0  border -    dlocto 1, sooc?h 1, choctoy 1, qocky 1
+    l e      17     1/  16/   0  border -    oleees 2, soleeg 1, oleeeb 1, chdlety 1
+    e ch     16     0/  16/   0  border -    qokechy 3, kechy 2, oechockhy 1, keechy 1
+    e p      16     1/  12/   3  border -    chepy 2, tchoep 1, zepchy 1, shepchy 1
+  ckh a      15    11/   4/   0  border -    ckham 3, ckhaiin 3, ckhar 2, ckhal 2
+    q k      15    15/   0/   0  border -    qko 1, qkaiin 1, qkchol 1, qkeody 1
+    e ckh    15     0/  15/   0  border -    checkhey 3, checkhy 2, eeckhy 2, cheeckhody 1
+    f a      14     4/  10/   0  border 3    ofaiin 2, ofal 2, fachys 1, far 1
+  cph a      14    12/   2/   0  border -    cphaiin 5, cphar 3, cpharom 1, cphaldy 1
+    ? o      14     6/   7/   1  border -    ?o 1, oka?os 1, ?otchoshor 1, ?odaiin 1
+    o ?      14     4/   3/   7  border -    cho? 3, o?chol 1, ?eo? 1, tcho? 1
+    r d      14     0/  13/   1  border 13   opchordy 2, chordy 2, ychopordg 1, shordy 1
+    i k      14     1/  13/   0  border -    shoikhy 2, cheoikhy 1, okaiikhal 1, qodaiikhy 1
+    ? ch     13     9/   4/   0  border -    ?chy 1, o?chol 1, ?chol 1, ?chor 1
+    i d      13     0/  12/   1  border -    daiidy 3, coaiidy 1, daiidal 1, daid 1
+    e b      13     0/   0/  13  border -    cheeb 2, oleeeb 1, oteeeb 1, choteeeb 1
+  cth h      13     6/   6/   1  border -    chocthhy 2, cthhy 2, cthhhy 2, shcthhy 1
+    y s      12     5/   2/   5  border 1    ysaiin 3, fachys 1, pysaiinor 1, dys 1
+    a d      11     0/   8/   3  border -    okadaiin 1, chpady 1, dady 1, chad 1
+    i t      11     3/   7/   1  border -    qoaithy 2, choithy 1, ithor 1, ithar 1
+    l t      11     2/   9/   0  border -    koltoldy 1, choltaiin 1, oltchy 1, ltchey 1
+  cfh o      10     7/   2/   1  border -    cfhol 3, cfhoaiin 1, cfhodar 1, olcfholy 1
+    r i      10     0/  10/   0  border -    dairin 3, otairin 1, otariin 1, daiiirihy 1
+   sh ckh    10     9/   1/   0  border -    shckhy 4, shckhey 1, shckhol 1, shckh 1
+    d s      10     3/   0/   7  border 1    ds 2, ckhyds 1, dolds 1, dolchds 1
+   sh cth    10     9/   1/   0  border -    shcthy 5, shcthaiin 1, shcthal 1, shcthhy 1
+    i s      10     0/   2/   8  border -    daiisol 1, poiis 1, dais 1, faiis 1
+    o g      10     0/   0/  10  border -    chog 2, dchog 2, cthog 2, cheog 1
+    t h      10     0/  10/   0  border -    qoaithy 2, choithy 1, ithor 1, ithar 1
+  cfh y      10     6/   0/   4  border -    cfhy 6, tdokchcfhy 1, olchocfhy 1, shokocfhy 1
+    i l       9     0/   6/   3  border -    cphodaiils 1, daiildy 1, ykaiil 1, odaiiily 1
+    c o       9     6/   1/   2  border -    coaiidy 1, coy 1, qotcotor 1, oco 1
+    d g       9     1/   0/   8  border -    ychopordg 1, dairodg 1, okokchodg 1, ctholdg 1
+    f y       9     1/   3/   5  border -    chofydy 1, shfydaiin 1, ypchocfy 1, fychey 1
+    h a       9     0/   9/   0  border -    cthaiihar 1, ithar 1, ithaiin 1, okaiikhal 1
+   ch l       9     8/   0/   1  border -    chl 7, orchl 1, chlol 1
+    l g       9     0/   0/   9  border -    chodalg 1, alg 1, qotcholg 1, ylg 1
+  ckh h       9     3/   6/   0  border -    ckhhy 3, chckhhy 1, chckhhhy 1, qockhhy 1
+    n o       9     0/   7/   2  border 3    daiinody 2, dainod 1, daiinol 1, oraiino 1
+    i o       8     0/   7/   1  border -    lchiody 1, skaiiodar 1, aiios 1, daiiol 1
+    r sh      8     0/   8/   0  border 3    orshy 2, torshor 1, dorsheoy 1, sorshy 1
+  cfh e       8     6/   2/   0  border -    cfheol 2, cfhey 2, chocfhey 1, cfheody 1
+
+the wheel has inside an item, the text never or nearly never writes: pair, times in the text
+  rk 1, vo 1, vs 0
+
+bans inside a word (free joining would give `expected`, the text has `seen`): pair expected seen
+  o·o 1457/34, i·o 663/8, a·o 638/3, o·n 393/5, ch·i 386/3, i·y 371/3, e·i 366/0, i·e 364/5, a·y 357/4, a·e 350/1, i·a 320/1, a·a 308/0, ch·l 304/9, e·l 288/0, d·i 285/2, i·l 283/9, ch·r 231/7, k·i 230/2, e·r 219/4, ch·n 192/0, e·n 182/1, k·l 181/0, a·k 178/7, i·ch 171/1, d·r 171/1, a·ch 165/5, t·i 157/2, d·k 147/5, d·n 142/0, k·r 138/0, sh·i 134/0, t·l 123/0, k·k 118/0, q·y 117/4, k·n 114/0, q·i 113/0, sh·l 105/3, q·a 101/0, t·r 94/0, q·l 89/0, k·d 87/1, y·y 83/0, l·i 83/0, y·e 82/2, t·k 81/0, y·i 81/0, k·t 80/0, sh·r 80/1, t·n 78/0, q·r 68/0, sh·n 67/0, l·l 65/0, q·n 56/0, cth·i 55/1, t·t 55/0, q·ch 54/1, cth·l 43/1, q·d 43/1, l·n 41/0, y·n 40/0
+
+bans over the space between words: last sign · first sign expected seen
+  
+
+===== B: 83906 pairs of signs inside words, 386 kinds; inside an item of the wheel 74090 (0.88), joints 9816 (0.12)
+
+joints (the text writes, no item has): pair, times, start/mid/end of the word, rings where it is a border of two neighbours, words
+   ch d     708   238/ 437/  33  border -    chdy 128, qokchdy 49, otchdy 23, qotchdy 21
+    l ch    621   305/ 316/   0  border -    lchedy 115, lchey 47, olchedy 35, olchey 22
+    k ch    500    98/ 401/   1  border 3    qokchdy 49, qokchedy 39, qokchy 26, kchedy 22
+    l o     374   163/ 195/  16  border 134  lol 35, lor 34, olor 24, lo 19
+    y k     357   296/  59/   2  border -    ykaiin 35, ykeey 30, ykeedy 29, ykar 26
+  ckh y     313     9/   1/ 303  border -    chckhy 121, shckhy 54, checkhy 46, sheckhy 33
+   sh o     281   226/  46/   9  border 1    shol 57, shody 27, shor 26, sho 14
+    l sh    261   109/ 152/   0  border 14   lshedy 40, olshedy 22, lshey 16, olshey 12
+    l a     237    43/ 194/   0  border -    olaiin 33, laiin 13, olain 11, olar 9
+    k o     236    48/ 181/   7  border -    qokol 49, okol 21, qokor 17, kol 9
+   ch ckh   208   201/   7/   0  border -    chckhy 121, chckhey 26, chckhdy 13, chckhedy 11
+    l d     205    43/ 152/  10  border 123  ldy 22, oldy 20, daldy 10, qokaldy 8
+    d o     193   109/  74/  10  border 13   dol 43, dor 21, chdor 9, chedol 5
+   ch a     191   127/  64/   0  border -    char 43, chal 31, chaiin 10, chain 8
+  cth y     173     6/   2/ 165  border -    chcthy 57, checthy 29, shcthy 27, shecthy 18
+    p o     161   131/  28/   2  border -    pol 16, polchedy 7, polaiin 7, por 5
+  ckh e     136    10/ 126/   0  border -    chckhey 26, chckhedy 11, shckhey 10, checkhey 8
+    o i     131    46/  85/   0  border -    oiin 14, oiiin 10, soiin 9, oin 7
+    d ch    130   102/  28/   0  border -    dchedy 28, dchdy 7, dcheol 7, dchey 6
+    e ch    128     1/ 126/   1  border -    qokechy 9, qokeechy 5, kechdy 4, qokechedy 4
+    r y     124     8/   6/ 110  border 3    ary 14, ory 11, dary 11, ry 8
+    e ckh   124     0/ 124/   0  border -    checkhy 46, sheckhy 33, checkhey 8, sheckhey 4
+    o a     122    35/  87/   0  border -    qoaiin 12, oaiin 10, oain 8, oar 6
+    y ch    120   111/   9/   0  border 3    ycheey 14, ychedy 11, ycheo 8, ycheedy 7
+    k sh    118    31/  86/   1  border 1    qokshedy 11, okshey 7, qokshey 7, qokshy 6
+   sh y     104    33/   1/  70  border -    shy 30, qokshy 6, okshy 4, okeshy 3
+    t sh     95    51/  43/   1  border -    tshedy 10, otshedy 8, tshey 7, otshey 6
+   ch cth    94    88/   6/   0  border -    chcthy 57, chcthdy 7, chcthedy 6, chcthey 5
+   ch k      85    79/   6/   0  border -    chky 12, chkain 11, chkal 10, chkaiin 9
+    l t      85    33/  52/   0  border -    oltedy 6, lteedy 6, ltedy 5, ltal 3
+   sh ckh    82    81/   1/   0  border -    shckhy 54, shckhey 10, shckhedy 6, shckhdy 1
+  cth e      80    30/  50/   0  border -    cthedy 12, cthey 11, chcthedy 6, chcthey 5
+    r ch     77    40/  37/   0  border -    rchedy 10, rchey 7, rcheey 4, orchey 2
+   sh a      73    58/  15/   0  border -    shar 19, shal 13, shaiin 6, shain 5
+    h y      73     0/   1/  72  border -    chckhhy 6, aikhy 3, aithy 3, qcthhy 3
+    o ckh    71    18/  53/   0  border -    qockhey 8, chockhy 7, ockhedy 6, cheockhy 5
+    y sh     63    59/   4/   0  border 3    yshey 11, ysheey 7, yshedy 7, ysheedy 5
+    e cth    62     0/  62/   0  border -    checthy 29, shecthy 18, checthey 3, checthedy 2
+    o ch     60    25/  35/   0  border -    ochedy 9, qochey 6, ochey 3, ocheey 3
+    o cth    53    18/  34/   1  border -    octhy 7, chocthy 5, qocthedy 3, cheocthy 3
+    p sh     52    31/  21/   0  border -    psheody 4, qopshedy 4, pshedy 3, pshdar 2
+    d l      51    25/   6/  20  border 3    dl 14, chedl 3, arodl 2, dlar 2
+    e p      50     2/  42/   6  border -    chepy 5, chep 4, chepar 2, shepchy 2
+   ch s      49    18/  15/  16  border -    chs 7, chsdy 2, chsey 2, lchs 2
+    q e      49    49/   0/   0  border -    qekchdy 3, qeeey 3, qeey 3, qekeey 3
+    y p      47    41/   6/   0  border 1    ypchedy 11, ypchdy 5, ypar 4, ypchey 3
+    o m      47    11/   0/  36  border -    om 11, lom 4, alom 3, olom 2
+    a n      45     3/   2/  40  border -    qokan 8, okan 3, san 2, an 2
+    e sh     44     0/  43/   1  border -    okeshy 3, okeeshy 2, peshy 1, kesh 1
+    f a      43     7/  36/   0  border 3    ofar 5, far 2, chefaiin 2, fas 1
+   ch l      43    35/   1/   7  border -    chl 23, alchl 2, lchl 2, chlar 2
+   sh cth    38    36/   2/   0  border -    shcthy 27, shcthey 4, shcthhy 3, lshcthy 1
+   ch t      38    32/   6/   0  border -    chtal 6, chty 5, chtol 3, chtain 3
+    r sh     38    17/  21/   0  border 3    rshedy 6, rsheedy 3, rshey 2, darshed 1
+    i l      38     0/  12/  26  border -    ail 5, sail 2, aildy 2, dail 1
+    s y      37    10/   1/  26  border 134  sy 8, chesy 2, pshesy 1, tochsy 1
+  cph e      37    17/  20/   0  border -    cphedy 8, chcphedy 4, cphey 3, chcphey 3
+    l p      37    16/  20/   1  border -    lpchedy 5, olpchedy 4, lpchdy 2, cholpchd 1
+    o y      36     6/   6/  24  border -    oy 4, qoy 3, qokeoy 2, oloy 1
+    p y      33     6/   1/  26  border -    chepy 5, opy 4, qopy 3, chpy 1
+    l f      32    10/  22/   0  border -    olfchedy 4, lfchy 2, olfchey 2, lfchedy 2
+    k l      32     2/  10/  20  border -    qokl 9, lkl 7, kl 2, chekl 1
+  ckh d      31     5/  21/   5  border -    chckhdy 13, ckhdy 4, chckhd 4, sheckhdy 2
+    o o      30     4/  25/   1  border -    qool 3, qoor 2, choolkeey 1, arood 1
+    i k      27     1/  26/   0  border -    aikhy 3, oikhy 3, shoikhy 2, aikhedy 1
+    i m      27     0/   1/  26  border -    daim 5, aim 3, faimy 1, saim 1
+    a k      26    15/  11/   0  border -    aky 4, akaiin 2, chepakeo 1, shkakeedy 1
+  cth d      26     8/  17/   1  border -    chcthdy 7, cthdy 7, octhdy 2, cthdaly 1
+    o sh     24    13/  11/   0  border -    oshey 5, oshedy 2, tcheoshy 1, oshdy 1
+    k h      24     1/  23/   0  border -    aikhy 3, oikhy 3, shoikhy 2, aikhedy 1
+    l l      24    12/   9/   3  border -    oll 3, ollchy 2, lldy 2, llaiir 1
+    a d      23     6/  16/   1  border -    chady 2, qokady 2, adeeody 1, ador 1
+    l r      23    13/   2/   8  border 4    lr 10, olr 4, chealror 1, lray 1
+    p d      23    13/  10/   0  border -    pdaiin 3, opdaiin 3, pdar 2, pdair 1
+    s sh     22    21/   1/   0  border -    sshedy 6, sshey 4, ssheey 2, sshok 1
+    h e      21     0/  20/   1  border -    qcphhedy 2, aihe 1, aikhedy 1, dchhey 1
+    r d      21     0/  17/   4  border 13   dardardy 2, otardam 1, dardy 1, ordy 1
+   ch cph    21    20/   1/   0  border -    chcphy 6, chcphedy 4, chcphey 3, chcphdy 2
+    s ch     20    19/   1/   0  border -    schedy 7, schdy 3, sches 1, fschedal 1
+   ch p      20    18/   2/   0  border -    chpchy 3, chpy 1, chpadar 1, chpsheedy 1
+    i s      19     0/   8/  11  border -    daiis 2, ais 2, saiis 1, daisog 1
+    y l      19     6/  10/   3  border 4    yl 2, olyly 1, otedyl 1, qokchdyl 1
+    l e      19     3/  16/   0  border -    oleey 3, oleeedy 2, oleedy 2, kedaleey 1
+  ckh a      18     3/  15/   0  border -    chckhal 4, chckhaiin 3, sheckhal 2, chckham 1
+    s e      17     1/  15/   1  border -    cheoseesey 2, chsey 2, ypchseds 1, shese 1
+    s d      16     1/   8/   7  border 4    chsdy 2, opchsd 2, qokchsdy 1, otchsdy 1
+    f y      15     1/   0/  14  border -    ofy 2, sheefy 2, cphhofy 1, chepchefy 1
+  ckh o      15     2/  12/   1  border -    checkhol 2, ckhol 1, ockhody 1, checkho 1
+    i t      15     2/  13/   0  border -    aithy 3, oithy 2, ithey 1, ithy 1
+  cth a      15     7/   8/   0  border -    cthar 3, cthal 2, chctham 2, octhal 1
+    y o      15     8/   6/   1  border 34   yotedy 1, yoky 1, tedyol 1, chedyor 1
+    a ?      14     3/   4/   7  border -    da? 3, a? 3, ka?ar 1, qoka?y 1
+  cph y      14     2/   0/  12  border -    chcphy 6, shecphy 3, cphy 2, pcheocphy 1
+    e g      14     0/   1/  13  border -    okalcheg 1, qokeg 1, cpheeg 1, teyteg 1
+    t h      14     0/  14/   0  border -    aithy 3, oithy 2, ithey 1, ithy 1
+    o cph    14     4/  10/   0  border -    qocphdy 2, shocphhy 1, pcheocphy 1, chocpheod 1
+    y r      14     1/   5/   8  border -    fchedyr 1, dalyrd 1, yry 1, dalkeeeyry 1
+    n o      14     0/  11/   3  border 3    saino 2, dainol 1, qotainol 1, oinoly 1
+    ? a      13    10/   3/   0  border -    ?aiin 4, ?ain 2, ?ar 2, ka?ar 1
+    y s      13     3/   2/   8  border 1    alys 1, ysaiin 1, ys 1, otechys 1
+  ckh h      13     1/  12/   0  border -    chckhhy 6, shockhhy 1, qockhhdy 1, chckhhhy 1
+    a g      13     1/   0/  12  border -    dag 3, kag 2, rag 2, arag 1
+  cth h      13     2/  11/   0  border -    qcthhy 3, shcthhy 3, cthhy 2, chcthhy 2
+    ? ?      13     2/   5/   6  border -    yt??? 2, qoto??? 2, ??? 2, as??? 2
+    ? y      12     2/   0/  10  border -    ?yfchedy 1, sh?y 1, ke?y 1, ?ykedy 1
+  cth o      12     6/   4/   2  border -    cthol 3, cthor 2, octhody 1, doctho 1
+   sh t      12    11/   1/   0  border -    shty 3, shtol 2, shtal 2, olshty 1
+    n a      12     0/  12/   0  border 3    aiinal 2, daiinar 1, otaiinam 1, ypaiinal 1
+    f sh     11     4/   7/   0  border -    fshedy 2, ofshod 1, fshy 1, qofshy 1
+   sh s      11     6/   4/   1  border -    shs 2, shso 1, oltshsey 1, torolshsdy 1
+  cph o      11     9/   2/   0  border -    cphol 2, cphody 1, cpholkaiin 1, chocphol 1
+    s k      11     8/   3/   0  border -    chsky 2, skaiin 2, cheskhy 1, skain 1
+    c k      11     2/   8/   1  border -    shck 1, aickyy 1, checkedy 1, ockaiin 1
+    o q      11     9/   2/   0  border -    oqokain 2, qoqokeey 1, oqo 1, oloqorain 1
+    y q      11     2/   9/   0  border -    chedyqokam 1, okeedyqol 1, oksheyqolkeey 1, ysheeyqorar 1
+    t d      11     3/   8/   0  border -    qotddyar 1, tchdoltdy 1, otdal 1, otdy 1
+    t l      11     1/   5/   5  border 4    qotl 2, chtl 2, tl 1, otlol 1
+    h d      10     0/  10/   0  border -    chephdy 1, c?hdy 1, qofoikhdy 1, qockhhdy 1
+    c ?      10     6/   4/   0  border -    c?hc?hey 2, c?holc?hy 2, c?hdy 1, c?hy 1
+    ? h      10     0/  10/   0  border -    c?hc?hey 2, c?holc?hy 2, c?hdy 1, c?hy 1
+   ch cfh    10     7/   3/   0  border -    chcfhy 2, chcfhhy 1, chcfhdy 1, psholpchcfhdy 1
+    y a      10     6/   4/   0  border 1    yaiin 3, qotddyar 1, yar 1, dyaiin 1
+    i d      10     0/  10/   0  border -    daiidy 3, poraiiidy 1, chykaidy 1, daiiidy 1
+  cfh y       9     1/   0/   8  border -    chcfhy 2, shocfhy 2, checfhy 1, tcfhy 1
+  cph h       9     1/   8/   0  border -    qcphhedy 2, cphhofy 1, shocphhy 1, chcphhy 1
+    n y       9     0/   0/   9  border -    aiiny 2, daiiny 1, dainy 1, olaiiny 1
+    i ?       9     0/   0/   9  border -    loiii? 1, saii? 1, cheokaii? 1, daiiraii? 1
+    k i       9     1/   8/   0  border -    okiin 2, okiroley 1, okil 1, qokiir 1
+   ch r       8     4/   1/   3  border -    chr 3, dkchrar 1, rchr 1, chry 1
+    e c       8     0/   8/   0  border -    checkedy 1, qotecry 1, shectyhy 1, qokecar 1
+    i p       8     0/   7/   1  border -    taipar 1, ykedaiphy 1, kaipy 1, chedaiphy 1
+    q cth     8     8/   0/   0  border -    qcthhy 3, qcthy 2, qctheed 1, qcthdys 1
+    ? o       8     5/   3/   0  border -    ?ol 2, ?orain 1, ?opar 1, ??olkechdy 1
+
+the wheel has inside an item, the text never or nearly never writes: pair, times in the text
+  vo 0, vs 0
+
+bans inside a word (free joining would give `expected`, the text has `seen`): pair expected seen
+  o·y 1641/36, a·e 1548/1, o·o 1314/30, i·e 1240/1, e·i 1240/5, a·y 1152/5, i·y 923/5, a·o 922/2, e·l 866/5, a·a 849/3, a·d 785/23, i·o 739/3, d·i 731/2, d·d 712/12, i·a 680/0, e·n 670/2, a·k 665/26, e·r 649/8, i·d 629/10, o·n 621/0, d·k 603/22, k·i 591/9, k·d 575/7, ch·i 540/0, l·e 538/19, q·y 525/4, k·k 487/0, d·n 395/0, q·a 387/7, d·r 383/6, q·i 368/0, q·d 358/0, k·n 319/0, a·t 316/3, k·r 309/1, a·ch 304/1, q·k 303/4, t·i 303/3, t·d 295/11, ch·n 292/0, d·t 286/1, ch·r 283/8, l·i 280/0, q·l 257/0, t·k 250/1, sh·i 248/0, i·ch 244/5, k·t 231/0, ch·ch 204/5, q·n 199/0, q·r 192/0, y·e 175/2, sh·l 173/6, r·e 169/4, t·n 164/0, p·e 161/3, t·r 158/0, l·n 151/0, q·t 144/0, q·ch 139/3
+
+bans over the space between words: last sign · first sign expected seen
+  

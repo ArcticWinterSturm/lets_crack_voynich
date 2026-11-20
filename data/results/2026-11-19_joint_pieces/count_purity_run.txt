@@ -1,0 +1,84 @@
+
+===== pages: 33 items, 717 cuts; 4000 deals of the quarters among the items
+  ch/sh as one sign, counted from the left:
+    quarters 1 2 3 4   items 15/33 (dealt 15.3, max 22; as good 2684/4000)   cuts 350/717 (dealt 322.9, max 420; as good 622/4000)
+    halves 13 | 24     items 14/33 (dealt 13.4, max 19; as good 1595/4000)   cuts 350/717 (dealt 294.7, max 397; as good 164/4000)
+    halves 12 | 34     items 13/33 (dealt 13.4, max 19; as good 2695/4000)   cuts 287/717 (dealt 295.3, max 405; as good 2132/4000)
+    halves 14 | 23     items 12/33 (dealt 13.4, max 20; as good 4000/4000)   cuts 310/717 (dealt 295.0, max 411; as good 1060/4000)
+      items by quarter, commonest cut after 1/2/3/4/5+: q1: 3/2/1/1/1   q2: 2/1/3/0/0   q3: 2/5/4/0/0   q4: 2/2/4/0/0
+  ch/sh as one sign, counted from the right:
+    quarters 1 2 3 4   items 16/33 (dealt 14.7, max 22; as good 983/4000)   cuts 315/717 (dealt 295.0, max 388; as good 780/4000)
+    halves 13 | 24     items 14/33 (dealt 13.4, max 18; as good 896/4000)   cuts 241/717 (dealt 264.5, max 344; as good 4000/4000)
+    halves 12 | 34     items 16/33 (dealt 13.3, max 19; as good 108/4000)   cuts 296/717 (dealt 263.9, max 348; as good 403/4000)
+    halves 14 | 23     items 13/33 (dealt 13.3, max 20; as good 4000/4000)   cuts 282/717 (dealt 264.3, max 343; as good 878/4000)
+  ch/sh as two strokes, counted from the left:
+    quarters 1 2 3 4   items 16/33 (dealt 15.5, max 22; as good 1730/4000)   cuts 346/717 (dealt 334.6, max 414; as good 838/4000)
+    halves 13 | 24     items 14/33 (dealt 14.3, max 19; as good 4000/4000)   cuts 323/717 (dealt 323.9, max 373; as good 4000/4000)
+    halves 12 | 34     items 16/33 (dealt 14.3, max 19; as good 267/4000)   cuts 329/717 (dealt 324.2, max 395; as good 235/4000)
+    halves 14 | 23     items 14/33 (dealt 14.3, max 19; as good 4000/4000)   cuts 323/717 (dealt 323.7, max 372; as good 4000/4000)
+  ch/sh as two strokes, counted from the right:
+    quarters 1 2 3 4   items 15/33 (dealt 13.9, max 20; as good 1209/4000)   cuts 263/717 (dealt 286.4, max 392; as good 3280/4000)
+    halves 13 | 24     items 14/33 (dealt 12.4, max 17; as good 414/4000)   cuts 239/717 (dealt 247.4, max 329; as good 2361/4000)
+    halves 12 | 34     items 13/33 (dealt 12.4, max 18; as good 1066/4000)   cuts 222/717 (dealt 248.1, max 330; as good 3299/4000)
+    halves 14 | 23     items 12/33 (dealt 12.4, max 17; as good 4000/4000)   cuts 221/717 (dealt 248.3, max 332; as good 3325/4000)
+  items (ring, quarter, cuts counted from the left in signs):
+    q1: saly 1:23/2:13/3:2, soeos 2:3, soefchees 2:2/4:11/5:2/7:8, okey 1:6, defo 1:1, ofchey 2:17/3:4, okeeod 5:1, lkeeol 2:9/3:28/4:4
+    q2: rkedam 2:1/3:6, ofol 1:1, yty 2:12, daiir 1:4/3:11, dshdy 1:9/2:8/3:4, chedaiin 1:4/3:30/5:1/6:2
+    q3: dkals 1:1/3:9, pchchy 2:48, opaiin 2:14/3:3/4:1, karody 1:2/2:1/4:1/5:1, okeey 1:6/2:13, daram 1:9/2:3/4:8, chety 1:6/3:6, deeodal 1:1/2:2/3:1/6:1, tchor 1:32/2:72/3:24, teodar 1:1/2:2/3:6/4:1, otodal 1:5/3:11/4:2
+    q4: qokar 1:6/2:13/3:37/4:4, shkeal 1:3/2:6/4:1, dydas 1:3/2:1/3:2/4:1, sher 1:1, saiin 3:3, otal 1:10/3:22, sheky 1:13/2:21/3:9, oteeody 2:6/3:27/4:5/5:2/6:1
+
+===== A: 35 items, 6702 cuts; 4000 deals of the quarters among the items
+  ch/sh as one sign, counted from the left:
+    quarters 1 2 3 4   items 17/35 (dealt 16.8, max 24; as good 2124/4000)   cuts 3181/6702 (dealt 3295.5, max 4040; as good 2616/4000)
+    halves 13 | 24     items 17/35 (dealt 15.4, max 22; as good 459/4000)   cuts 3139/6702 (dealt 3089.5, max 3955; as good 830/4000)
+    halves 12 | 34     items 15/35 (dealt 15.4, max 21; as good 4000/4000)   cuts 3012/6702 (dealt 3097.2, max 3981; as good 4000/4000)
+    halves 14 | 23     items 15/35 (dealt 15.4, max 22; as good 4000/4000)   cuts 3149/6702 (dealt 3096.6, max 4002; as good 908/4000)
+      items by quarter, commonest cut after 1/2/3/4/5+: q1: 2/3/1/1/1   q2: 2/3/3/0/0   q3: 1/7/2/1/0   q4: 2/2/4/0/0
+  ch/sh as one sign, counted from the right:
+    quarters 1 2 3 4   items 14/35 (dealt 15.0, max 21; as good 3399/4000)   cuts 3161/6702 (dealt 3138.2, max 3870; as good 1844/4000)
+    halves 13 | 24     items 14/35 (dealt 13.1, max 20; as good 1352/4000)   cuts 2814/6702 (dealt 2863.6, max 3801; as good 2069/4000)
+    halves 12 | 34     items 14/35 (dealt 13.1, max 20; as good 1354/4000)   cuts 3147/6702 (dealt 2866.2, max 3750; as good 583/4000)
+    halves 14 | 23     items 11/35 (dealt 13.0, max 21; as good 4000/4000)   cuts 2850/6702 (dealt 2864.1, max 3768; as good 1859/4000)
+  ch/sh as two strokes, counted from the left:
+    quarters 1 2 3 4   items 18/35 (dealt 16.7, max 22; as good 1100/4000)   cuts 3400/6702 (dealt 3467.9, max 4045; as good 2068/4000)
+    halves 13 | 24     items 18/35 (dealt 15.3, max 22; as good 335/4000)   cuts 3358/6702 (dealt 3371.0, max 4083; as good 4000/4000)
+    halves 12 | 34     items 15/35 (dealt 15.2, max 21; as good 2229/4000)   cuts 3358/6702 (dealt 3369.4, max 3972; as good 4000/4000)
+    halves 14 | 23     items 15/35 (dealt 15.2, max 23; as good 2193/4000)   cuts 3358/6702 (dealt 3372.3, max 3972; as good 4000/4000)
+  ch/sh as two strokes, counted from the right:
+    quarters 1 2 3 4   items 14/35 (dealt 14.6, max 20; as good 3032/4000)   cuts 2511/6702 (dealt 2944.7, max 3792; as good 3574/4000)
+    halves 13 | 24     items 14/35 (dealt 12.6, max 19; as good 968/4000)   cuts 2508/6702 (dealt 2562.9, max 3550; as good 1988/4000)
+    halves 12 | 34     items 12/35 (dealt 12.6, max 19; as good 3054/4000)   cuts 2280/6702 (dealt 2565.4, max 3570; as good 2933/4000)
+    halves 14 | 23     items 12/35 (dealt 12.6, max 19; as good 3013/4000)   cuts 2183/6702 (dealt 2567.1, max 3525; as good 4000/4000)
+  items (ring, quarter, cuts counted from the left in signs):
+    q1: saly 1:46/2:80/3:25, soeos 1:7/2:57/4:8, okees 1:3, soefchees 1:2/4:54/5:1/7:36, okey 1:66, ofchey 1:1/2:235/3:10/4:3, okeeod 1:5/5:24, lkeeol 1:29/2:37/3:342/4:2
+    q2: rkedam 3:69, ofol 1:16/3:5, ddal 2:2, yty 2:112, daiir 1:15/2:12/3:57, dshdy 1:6/2:56/3:2, aros 1:1, chedaiin 1:1/3:7/4:1/5:1
+    q3: dkals 1:1/2:13/3:38, pchchy 1:8/2:626/3:4, opaiin 1:10/2:100/3:10/4:2/5:1, karody 1:4/2:8/5:6, okeey 1:76/2:206, daram 1:10/2:14/4:24, chety 1:23/3:22, deeodal 1:5/2:14/3:7/4:2/6:3, tchor 1:689/2:898/3:458, teodar 1:8/2:36/3:27/4:7/5:1, otodal 1:118/3:266/4:31/5:6
+    q4: qokar 1:21/2:191/3:377/4:23, shkeal 1:16/2:47/3:2/4:21, dydas 1:37/2:2/3:35/4:6, sher 1:4, saiin 3:16/4:4, otal 1:47/3:69, sheky 1:60/2:244/3:32, oteeody 1:9/2:22/3:144/4:38/5:15/6:2
+
+===== B: 37 items, 12705 cuts; 4000 deals of the quarters among the items
+  ch/sh as one sign, counted from the left:
+    quarters 1 2 3 4   items 15/37 (dealt 16.0, max 22; as good 3327/4000)   cuts 6928/12705 (dealt 6026.3, max 7838; as good 191/4000)
+    halves 13 | 24     items 15/37 (dealt 14.0, max 21; as good 1311/4000)   cuts 6928/12705 (dealt 5436.6, max 7546; as good 47/4000)
+    halves 12 | 34     items 12/37 (dealt 14.0, max 21; as good 4000/4000)   cuts 5645/12705 (dealt 5435.0, max 7580; as good 1287/4000)
+    halves 14 | 23     items 13/37 (dealt 14.1, max 21; as good 3523/4000)   cuts 5036/12705 (dealt 5439.1, max 7593; as good 2700/4000)
+      items by quarter, commonest cut after 1/2/3/4/5+: q1: 2/3/2/1/1   q2: 3/2/3/1/0   q3: 2/5/3/1/0   q4: 1/2/4/1/0
+  ch/sh as one sign, counted from the right:
+    quarters 1 2 3 4   items 16/37 (dealt 16.2, max 24; as good 2582/4000)   cuts 5730/12705 (dealt 5411.1, max 7241; as good 1049/4000)
+    halves 13 | 24     items 15/37 (dealt 14.6, max 22; as good 1744/4000)   cuts 4185/12705 (dealt 4545.4, max 5929; as good 3079/4000)
+    halves 12 | 34     items 16/37 (dealt 14.6, max 21; as good 954/4000)   cuts 4910/12705 (dealt 4553.6, max 5994; as good 780/4000)
+    halves 14 | 23     items 13/37 (dealt 14.6, max 23; as good 4000/4000)   cuts 4572/12705 (dealt 4541.2, max 6028; as good 1735/4000)
+  ch/sh as two strokes, counted from the left:
+    quarters 1 2 3 4   items 17/37 (dealt 16.7, max 23; as good 2046/4000)   cuts 6417/12705 (dealt 5792.5, max 7854; as good 373/4000)
+    halves 13 | 24     items 15/37 (dealt 15.4, max 23; as good 4000/4000)   cuts 4917/12705 (dealt 5108.6, max 6556; as good 4000/4000)
+    halves 12 | 34     items 16/37 (dealt 15.4, max 22; as good 938/4000)   cuts 5709/12705 (dealt 5106.8, max 6609; as good 228/4000)
+    halves 14 | 23     items 15/37 (dealt 15.4, max 22; as good 4000/4000)   cuts 4917/12705 (dealt 5111.1, max 6433; as good 4000/4000)
+  ch/sh as two strokes, counted from the right:
+    quarters 1 2 3 4   items 15/37 (dealt 15.2, max 21; as good 2693/4000)   cuts 5186/12705 (dealt 5315.3, max 7479; as good 2325/4000)
+    halves 13 | 24     items 15/37 (dealt 13.5, max 21; as good 858/4000)   cuts 4055/12705 (dealt 4442.1, max 5820; as good 3155/4000)
+    halves 12 | 34     items 13/37 (dealt 13.5, max 20; as good 2766/4000)   cuts 5023/12705 (dealt 4447.3, max 5804; as good 443/4000)
+    halves 14 | 23     items 13/37 (dealt 13.5, max 19; as good 2794/4000)   cuts 4166/12705 (dealt 4449.9, max 5886; as good 2856/4000)
+  items (ring, quarter, cuts counted from the left in signs):
+    q1: saly 1:70/2:109/3:55, soeos 1:2/2:66/4:1, okees 1:7, soefchees 1:3/2:9/3:8/4:193/5:7/6:2/7:166, okey 1:111, defo 1:1/3:1, ofchey 1:5/2:599/3:19/4:21, okeeod 1:5/5:45, lkeeol 1:22/2:308/3:481/4:170/5:14
+    q2: rkedam 1:6/2:27/3:73, ofol 1:11/3:6, ddal 2:2, yty 2:142, daiir 1:54/2:14/3:221, dshdy 1:124/2:46/3:28, dkedar 4:4, aros 1:4, chedaiin 1:108/3:1268/4:42/5:81/6:5
+    q3: dkals 2:11/3:41/4:1, pchchy 1:5/2:541/3:4, opaiin 1:32/2:238/3:47/4:23/5:4, karody 1:18/2:18/4:1/5:10, okeey 1:185/2:513, daram 1:89/2:96/4:139, chety 1:68/3:49, deeodal 1:7/2:11/3:17/4:1/6:5, tchor 1:191/2:1070/3:145, teodar 1:17/2:37/3:28/4:5/5:2, otodal 1:30/3:147/4:20/5:2
+    q4: qokar 1:140/2:348/3:749/4:350, shkeal 1:20/2:94/3:7/4:17, dydas 1:8/2:8/3:9/4:6, sher 1:8, saiin 3:102/4:4, otal 1:112/3:518, sheky 1:201/2:437/3:95, oteeody 1:91/2:63/3:226/4:419/5:33/6:6

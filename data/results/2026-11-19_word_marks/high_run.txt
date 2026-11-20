@@ -1,0 +1,96 @@
+
+===== pages: share of words that are one run of one item / a whole item
+  words as written:
+    nothing folded   run 0.202  whole 0.113
+    k t p f          run 0.237  whole 0.134   other 4 signs folded: run 0.227 (max 0.303), as good 102/400; whole 0.123 (max 0.179), as good 50/400
+    ch sh            run 0.228  whole 0.120   other 2 signs folded: run 0.206 (max 0.243), as good 7/400; whole 0.114 (max 0.145), as good 23/400
+    k t              run 0.220  whole 0.121   other 2 signs folded: run 0.206 (max 0.243), as good 18/400; whole 0.114 (max 0.145), as good 15/400
+    k t p f ch sh    run 0.324  whole 0.142   other 6 signs folded: run 0.267 (max 0.422), as good 30/400; whole 0.144 (max 0.260), as good 193/400
+    k t ch sh        run 0.284  whole 0.128   other 4 signs folded: run 0.228 (max 0.319), as good 9/400; whole 0.123 (max 0.162), as good 105/400
+  q at the start and dy at the end taken out:
+    nothing folded   run 0.288  whole 0.133
+    k t p f          run 0.371  whole 0.167   other 4 signs folded: run 0.322 (max 0.434), as good 23/400; whole 0.147 (max 0.191), as good 37/400
+    ch sh            run 0.315  whole 0.145   other 2 signs folded: run 0.295 (max 0.362), as good 21/400; whole 0.135 (max 0.169), as good 27/400
+    k t              run 0.318  whole 0.149   other 2 signs folded: run 0.295 (max 0.362), as good 17/400; whole 0.135 (max 0.169), as good 9/400
+    k t p f ch sh    run 0.474  whole 0.181   other 6 signs folded: run 0.376 (max 0.566), as good 12/400; whole 0.173 (max 0.265), as good 136/400
+    k t ch sh        run 0.397  whole 0.160   other 4 signs folded: run 0.325 (max 0.456), as good 11/400; whole 0.147 (max 0.190), as good 65/400
+  frames (X is the high place) with what the text puts there:
+    Xe            24:  sh 10  ch 8  p 3  k 2  t 1
+    Xol           24:  ch 11  sh 9  f 1  k 1  p 1  t 1
+    oXar          23:  k 10  t 10  p 2  f 1
+    oXe           21:  k 11  t 10
+    oXal          19:  k 12  t 7
+    oXy           15:  k 10  t 4  p 1
+    oXX           14:  tch 6  kch 6  pch 1  fch 1
+    XXy           12:  sht 4  cht 3  chk 2  shk 2  tch 1
+    oXaiin        12:  k 8  t 3  p 1
+    Xor           12:  ch 8  sh 3  k 1
+    Xeo           12:  ch 5  sh 4  k 3
+    Xal           11:  ch 5  t 3  k 2  sh 1
+    Xey           11:  sh 7  ch 3  k 1
+    oXXe          10:  tch 6  pch 2  kch 2
+  still not a run: sheol 7, dair 6, choky 5, oraiin 5, qokeody 4, dol 4, daly 4, cheor 4, cheol 4, qokaly 4, ytar 4, sair 3, okeody 3, choty 3, qokor 3, dor 3, oly 3, oteody 3, lchey 3, otchy 3, chotchy 3, chokchy 3, dain 3, oaiin 3, ykeeody 2, dalal 2, otalor 2, chekchy 2, sheor 2, dcheol 2, otam 2, olkeol 2, dalol 2, raiin 2, otaly 2, dalor 2
+
+===== A: share of words that are one run of one item / a whole item
+  words as written:
+    nothing folded   run 0.265  whole 0.133
+    k t p f          run 0.323  whole 0.161   other 4 signs folded: run 0.303 (max 0.429), as good 89/400; whole 0.144 (max 0.188), as good 32/400
+    ch sh            run 0.296  whole 0.136   other 2 signs folded: run 0.271 (max 0.329), as good 13/400; whole 0.135 (max 0.164), as good 94/400
+    k t              run 0.283  whole 0.143   other 2 signs folded: run 0.272 (max 0.329), as good 42/400; whole 0.135 (max 0.164), as good 19/400
+    k t p f ch sh    run 0.440  whole 0.167   other 6 signs folded: run 0.352 (max 0.505), as good 27/400; whole 0.167 (max 0.249), as good 167/400
+    k t ch sh        run 0.355  whole 0.147   other 4 signs folded: run 0.301 (max 0.399), as good 25/400; whole 0.144 (max 0.182), as good 117/400
+  q at the start and dy at the end taken out:
+    nothing folded   run 0.297  whole 0.149
+    k t p f          run 0.377  whole 0.194   other 4 signs folded: run 0.341 (max 0.489), as good 59/400; whole 0.162 (max 0.217), as good 18/400
+    ch sh            run 0.330  whole 0.152   other 2 signs folded: run 0.304 (max 0.360), as good 9/400; whole 0.151 (max 0.186), as good 69/400
+    k t              run 0.322  whole 0.163   other 2 signs folded: run 0.304 (max 0.369), as good 24/400; whole 0.151 (max 0.186), as good 13/400
+    k t p f ch sh    run 0.503  whole 0.201   other 6 signs folded: run 0.400 (max 0.648), as good 25/400; whole 0.189 (max 0.304), as good 98/400
+    k t ch sh        run 0.401  whole 0.168   other 4 signs folded: run 0.340 (max 0.477), as good 33/400; whole 0.162 (max 0.214), as good 97/400
+  frames (X is the high place) with what the text puts there:
+    Xol          551:  ch 284  sh 121  t 72  k 53  p 16  f 5
+    Xy           345:  ch 110  t 109  sh 63  k 46  p 11  f 6
+    Xor          336:  ch 179  sh 70  t 52  k 27  p 7  f 1
+    Xo           280:  sh 129  ch 99  t 39  k 10  p 3
+    Xey          229:  ch 88  sh 59  t 41  k 33  p 6  f 2
+    oXy          192:  k 95  t 81  p 10  ch 5  f 1
+    oXol         175:  k 98  t 68  ch 5  p 2  f 1  sh 1
+    XXy          129:  kch 31  cht 28  tch 23  chk 18  ksh 6  sht 6  shk 5  chp 4
+    Xeey         127:  sh 42  ch 38  k 31  t 15  p 1
+    Xeo          121:  ch 54  sh 35  k 16  t 11  p 4  f 1
+    Xaiin        111:  ch 38  t 28  k 22  sh 14  p 7  f 2
+    oXaiin       107:  k 56  t 44  p 3  f 2  sh 1  ch 1
+    oXeey         95:  k 72  t 22  ch 1
+    oXal          88:  k 57  t 26  p 3  f 2
+  still not a run: dain 99, cheol 66, dol 62, cheor 50, qotchy 49, dair 46, dor 45, qokchy 41, choky 39, sheol 38, okeol 38, choty 37, qokeol 35, chodaiin 30, odaiin 29, otchy 29, otchol 28, sy 26, dchy 24, dchor 23, sheor 23, chear 22, ykeey 22, kchol 22, chos 22, okor 21, sor 20, sol 19, ykchy 18, qotor 18, dchol 17, qokeody 17, keol 16, qokor 16, teol 16, dan 15
+
+===== B: share of words that are one run of one item / a whole item
+  words as written:
+    nothing folded   run 0.212  whole 0.112
+    k t p f          run 0.263  whole 0.146   other 4 signs folded: run 0.241 (max 0.356), as good 46/400; whole 0.125 (max 0.199), as good 40/400
+    ch sh            run 0.238  whole 0.120   other 2 signs folded: run 0.217 (max 0.246), as good 12/400; whole 0.114 (max 0.147), as good 26/400
+    k t              run 0.236  whole 0.127   other 2 signs folded: run 0.217 (max 0.247), as good 23/400; whole 0.114 (max 0.138), as good 6/400
+    k t p f ch sh    run 0.337  whole 0.152   other 6 signs folded: run 0.289 (max 0.467), as good 49/400; whole 0.150 (max 0.250), as good 159/400
+    k t ch sh        run 0.297  whole 0.133   other 4 signs folded: run 0.243 (max 0.330), as good 7/400; whole 0.125 (max 0.190), as good 79/400
+  q at the start and dy at the end taken out:
+    nothing folded   run 0.375  whole 0.144
+    k t p f          run 0.474  whole 0.199   other 4 signs folded: run 0.413 (max 0.515), as good 12/400; whole 0.161 (max 0.238), as good 14/400
+    ch sh            run 0.402  whole 0.156   other 2 signs folded: run 0.381 (max 0.430), as good 17/400; whole 0.146 (max 0.181), as good 16/400
+    k t              run 0.407  whole 0.162   other 2 signs folded: run 0.381 (max 0.430), as good 8/400; whole 0.146 (max 0.180), as good 5/400
+    k t p f ch sh    run 0.570  whole 0.212   other 6 signs folded: run 0.463 (max 0.621), as good 5/400; whole 0.188 (max 0.291), as good 69/400
+    k t ch sh        run 0.490  whole 0.173   other 4 signs folded: run 0.410 (max 0.500), as good 6/400; whole 0.160 (max 0.223), as good 62/400
+  frames (X is the high place) with what the text puts there:
+    Xe          1035:  ch 493  sh 430  t 52  k 52  p 8
+    oXe          638:  k 393  t 231  ch 10  sh 3  p 1
+    oXaiin       601:  k 411  t 175  p 12  f 2  ch 1
+    oXee         579:  k 411  t 165  sh 2  ch 1
+    oXeey        519:  k 389  t 126  ch 3  sh 1
+    Xey          478:  ch 247  sh 201  t 18  k 8  p 4
+    oXal         447:  k 279  t 160  p 7  f 1
+    oXar         444:  k 251  t 178  p 10  f 5
+    XXy          315:  chk 133  shk 65  cht 62  sht 30  chp 7  kch 4  tch 4  chf 2
+    oXy          310:  k 171  t 128  p 8  f 2  ch 1
+    Xeey         278:  ch 134  sh 98  k 29  t 16  f 1
+    oXXe         246:  pch 80  kch 61  tch 58  fch 15  ksh 15  tsh 11  psh 6
+    XeXy         240:  chk 91  shk 60  cht 43  sht 25  chp 5  shp 4  kch 4  shch 2
+    Xee          223:  sh 91  k 62  ch 56  t 14
+  still not a run: qokain 275, okain 128, dain 111, cheol 98, ain 95, otain 91, sheol 64, raiin 59, qotain 58, sain 56, air 51, lkaiin 48, lchey 47, oly 46, dair 45, sol 45, kain 43, dol 43, olkeedy 43, aiiin 40, otam 38, lkeey 38, olkeey 36, olchedy 35, ykaiin 35, lol 35, lor 34, olkain 34, lkain 34, olaiin 33, cheor 31, lkar 31, ykeey 30, ykeedy 29, qodaiin 29, odaiin 29

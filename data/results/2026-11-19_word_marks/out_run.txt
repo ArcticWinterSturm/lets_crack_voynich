@@ -1,0 +1,105 @@
+
+===== pages: 1137 words; nothing taken out: one run of one item 0.202, a whole item 0.113
+  marks start / anywhere / end: signs taken out | one run of an item | a whole item | nothing left || among threes taking out a like mass (±0.03): rank by run, by whole item, of how many
+    q/ch/dy      0.179 | 0.389 | 0.179 | 0.011 || 3, 2 of 397
+    q/-/-        0.024 | 0.219 | 0.123 | 0.000 || 60, 16 of 117
+    -/ch/-       0.071 | 0.282 | 0.139 | 0.000 || 61, 32 of 512
+    -/-/dy       0.084 | 0.249 | 0.119 | 0.006 || 302, 275 of 634
+    q/-/dy       0.108 | 0.282 | 0.133 | 0.006 || 199, 208 of 817
+    q/sh/dy      0.143 | 0.347 | 0.150 | 0.009 || 10, 67 of 759
+    q/e/dy       0.203 | 0.301 | 0.143 | 0.007 || 49, 44 of 198
+    q/o/dy       0.249 | 0.337 | 0.140 | 0.008 || 3, 18 of 32
+    o/ch/dy      0.198 | 0.370 | 0.178 | 0.012 || 4, 2 of 220
+    q/ch/y       0.182 | 0.363 | 0.158 | 0.008 || 8, 27 of 367
+  the best threes by 'a whole item' gained for every sign taken out (at least 0.05 of the signs out):
+    ch/-/ol      out 0.076  run 0.281  whole 0.151  gain a sign 0.51
+    ch/-/or      out 0.062  run 0.278  whole 0.143  gain a sign 0.50
+    d/ch/l       out 0.132  run 0.307  whole 0.178  gain a sign 0.49
+    q/ch/or      out 0.118  run 0.316  whole 0.170  gain a sign 0.48
+    ch/d/l       out 0.161  run 0.318  whole 0.190  gain a sign 0.48
+    q/ch/ol      out 0.132  run 0.323  whole 0.175  gain a sign 0.47
+    t/ch/or      out 0.101  run 0.305  whole 0.160  gain a sign 0.47
+    ch/ch/ol     out 0.108  run 0.298  whole 0.163  gain a sign 0.46
+    -/ch/ol      out 0.108  run 0.298  whole 0.163  gain a sign 0.46
+    d/-/l        out 0.061  run 0.232  whole 0.141  gain a sign 0.46
+  the best threes by 'one run of an item' gained for every sign taken out:
+    ch/sh/-      out 0.074  run 0.325  whole 0.135  gain a sign 1.66
+    ch/sh/m      out 0.084  run 0.332  whole 0.136  gain a sign 1.56
+    ch/sh/s      out 0.082  run 0.319  whole 0.128  gain a sign 1.43
+    sh/ch/-      out 0.095  run 0.335  whole 0.143  gain a sign 1.39
+    t/sh/m       out 0.051  run 0.272  whole 0.121  gain a sign 1.37
+    sh/ch/m      out 0.105  run 0.343  whole 0.145  gain a sign 1.34
+    k/sh/m       out 0.052  run 0.272  whole 0.124  gain a sign 1.33
+    ch/sh/or     out 0.097  run 0.331  whole 0.150  gain a sign 1.32
+    ch/sh/r      out 0.115  run 0.354  whole 0.142  gain a sign 1.32
+    ch/sh/n      out 0.097  run 0.330  whole 0.096  gain a sign 1.32
+
+===== A: 11337 words; nothing taken out: one run of one item 0.265, a whole item 0.133
+  marks start / anywhere / end: signs taken out | one run of an item | a whole item | nothing left || among threes taking out a like mass (±0.03): rank by run, by whole item, of how many
+    q/ch/dy      0.137 | 0.390 | 0.195 | 0.012 || 90, 52 of 791
+    q/-/-        0.024 | 0.282 | 0.145 | 0.000 || 58, 34 of 96
+    -/ch/-       0.082 | 0.363 | 0.170 | 0.000 || 67, 65 of 671
+    -/-/dy       0.031 | 0.269 | 0.136 | 0.011 || 124, 77 of 136
+    q/-/dy       0.055 | 0.286 | 0.149 | 0.011 || 257, 128 of 336
+    q/sh/dy      0.084 | 0.351 | 0.172 | 0.012 || 130, 61 of 691
+    q/e/dy       0.133 | 0.296 | 0.144 | 0.011 || 694, 515 of 830
+    q/o/dy       0.236 | 0.328 | 0.172 | 0.020 || 51, 54 of 101
+    o/ch/dy      0.154 | 0.378 | 0.178 | 0.019 || 137, 146 of 600
+    q/ch/y       0.182 | 0.433 | 0.193 | 0.018 || 5, 46 of 260
+  the best threes by 'a whole item' gained for every sign taken out (at least 0.05 of the signs out):
+    t/sh/m       out 0.052  run 0.361  whole 0.171  gain a sign 0.72
+    ch/sh/l      out 0.119  run 0.423  whole 0.215  gain a sign 0.69
+    ch/sh/-      out 0.075  run 0.405  whole 0.182  gain a sign 0.66
+    ch/sh/m      out 0.082  run 0.414  whole 0.187  gain a sign 0.66
+    q/sh/-       out 0.052  run 0.345  whole 0.166  gain a sign 0.62
+    ch/-/m       out 0.053  run 0.350  whole 0.166  gain a sign 0.61
+    ch/sh/r      out 0.115  run 0.431  whole 0.203  gain a sign 0.61
+    sh/ch/l      out 0.148  run 0.443  whole 0.221  gain a sign 0.59
+    q/sh/m       out 0.060  run 0.354  whole 0.168  gain a sign 0.59
+    t/ch/l       out 0.142  run 0.401  whole 0.217  gain a sign 0.59
+  the best threes by 'one run of an item' gained for every sign taken out:
+    ch/sh/-      out 0.075  run 0.405  whole 0.182  gain a sign 1.87
+    t/sh/m       out 0.052  run 0.361  whole 0.171  gain a sign 1.86
+    ch/sh/m      out 0.082  run 0.414  whole 0.187  gain a sign 1.83
+    ch/-/m       out 0.053  run 0.350  whole 0.166  gain a sign 1.61
+    y/sh/m       out 0.051  run 0.344  whole 0.151  gain a sign 1.55
+    sh/-/l       out 0.065  run 0.365  whole 0.161  gain a sign 1.54
+    q/sh/-       out 0.052  run 0.345  whole 0.166  gain a sign 1.53
+    sh/ch/-      out 0.103  run 0.422  whole 0.189  gain a sign 1.52
+    k/sh/l       out 0.086  run 0.396  whole 0.175  gain a sign 1.52
+    sh/ch/m      out 0.110  run 0.432  whole 0.194  gain a sign 1.52
+
+===== B: 23188 words; nothing taken out: one run of one item 0.212, a whole item 0.112
+  marks start / anywhere / end: signs taken out | one run of an item | a whole item | nothing left || among threes taking out a like mass (±0.03): rank by run, by whole item, of how many
+    q/ch/dy      0.199 | 0.450 | 0.184 | 0.011 || 1, 1 of 259
+    q/-/-        0.039 | 0.251 | 0.138 | 0.000 || 124, 5 of 265
+    -/ch/-       0.058 | 0.278 | 0.122 | 0.000 || 68, 171 of 440
+    -/-/dy       0.103 | 0.296 | 0.118 | 0.005 || 158, 326 of 680
+    q/-/dy       0.142 | 0.370 | 0.144 | 0.005 || 9, 68 of 679
+    q/sh/dy      0.168 | 0.420 | 0.166 | 0.007 || 2, 11 of 539
+    q/e/dy       0.274 | 0.379 | 0.156 | 0.006 || 2, 7 of 18
+    q/o/dy       0.269 | 0.414 | 0.141 | 0.011 || 1, 17 of 28
+    o/ch/dy      0.209 | 0.382 | 0.165 | 0.015 || 12, 5 of 184
+    q/ch/y       0.194 | 0.387 | 0.140 | 0.009 || 12, 63 of 308
+  the best threes by 'a whole item' gained for every sign taken out (at least 0.05 of the signs out):
+    q/d/m        out 0.125  run 0.345  whole 0.194  gain a sign 0.65
+    q/d/-        out 0.120  run 0.339  whole 0.190  gain a sign 0.65
+    q/d/l        out 0.151  run 0.350  whole 0.205  gain a sign 0.62
+    q/d/or       out 0.137  run 0.344  whole 0.197  gain a sign 0.62
+    q/-/or       out 0.055  run 0.257  whole 0.145  gain a sign 0.59
+    q/d/s        out 0.125  run 0.340  whole 0.186  gain a sign 0.59
+    q/d/ol       out 0.151  run 0.348  whole 0.200  gain a sign 0.58
+    q/d/r        out 0.150  run 0.358  whole 0.197  gain a sign 0.56
+    q/-/ol       out 0.070  run 0.263  whole 0.149  gain a sign 0.53
+    d/l/m        out 0.080  run 0.270  whole 0.152  gain a sign 0.50
+  the best threes by 'one run of an item' gained for every sign taken out:
+    ch/sh/-      out 0.058  run 0.312  whole 0.121  gain a sign 1.72
+    ch/sh/m      out 0.063  run 0.319  whole 0.124  gain a sign 1.69
+    ch/sh/s      out 0.063  run 0.311  whole 0.119  gain a sign 1.56
+    ch/sh/or     out 0.075  run 0.315  whole 0.130  gain a sign 1.39
+    ch/sh/r      out 0.088  run 0.333  whole 0.122  gain a sign 1.38
+    sh/ch/-      out 0.076  run 0.317  whole 0.123  gain a sign 1.38
+    sh/ch/m      out 0.082  run 0.323  whole 0.126  gain a sign 1.37
+    ch/sh/l      out 0.089  run 0.331  whole 0.134  gain a sign 1.35
+    sh/ch/s      out 0.081  run 0.316  whole 0.121  gain a sign 1.28
+    ch/-/r       out 0.062  run 0.290  whole 0.119  gain a sign 1.26

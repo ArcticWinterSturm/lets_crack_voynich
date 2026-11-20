@@ -1,0 +1,80 @@
+
+===== pages: 1137 words, with a high place in the first three signs 825
+  start and end of one word: 309 pairs, 142 kinds; both in one item 50 (0.16)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 16 | 20 (5-41) | 80/120   k -1: 20 | 19 (4-45) | 53/120   k +1: 24 | 18 (3-39) | 25/120   k +2: 14 | 21 (4-46) | 91/120
+      ring 3:  k -2: 18 | 16 (2-40) | 51/120   k -1: 13 | 16 (0-42) | 76/120   k +1: 12 | 15 (1-40) | 77/120   k +2: 12 | 17 (4-43) | 87/120
+      ring 4:  k -2: 10 | 3 (0-15) | 14/120   k -1: 11 | 3 (0-16) | 6/120   k +1: 10 | 3 (0-14) | 18/120   k +2: 5 | 3 (0-14) | 39/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able   138 |    65 /    95 /   121 |     66 (57-80),    124 | 24/40, 39/40
+      1 > 4: able    96 |    50 /    69 /    90 |     43 (35-52),     89 | 6/40, 16/40
+      3 > 1: able   202 |    73 /   116 /   160 |     62 (55-74),    160 | 1/40, 23/40
+      3 > 4: able   119 |    38 /    63 /   100 |     41 (34-50),    105 | 29/40, 33/40
+      4 > 1: able    93 |    45 /    65 /    82 |     43 (36-57),     84 | 10/40, 36/40
+      4 > 3: able    88 |    42 /    62 /    80 |     43 (34-54),     82 | 24/40, 33/40
+  end of a word and start of the next: 365 pairs, 150 kinds; both in one item 61 (0.17)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 17 | 19 (5-39) | 71/120   k -1: 39 | 19 (3-47) | 3/120   k +1: 11 | 19 (4-41) | 103/120   k +2: 13 | 19 (4-38) | 95/120
+      ring 3:  k -2: 22 | 28 (1-63) | 82/120   k -1: 18 | 29 (7-59) | 98/120   k +1: 18 | 27 (2-66) | 88/120   k +2: 31 | 29 (0-65) | 55/120
+      ring 4:  k -2: 7 | 4 (0-24) | 32/120   k -1: 8 | 4 (0-28) | 33/120   k +1: 19 | 4 (0-22) | 3/120   k +2: 17 | 4 (0-17) | 1/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able   262 |    85 /   139 /   206 |     91 (79-102),    210 | 33/40, 31/40
+      1 > 4: able   124 |    52 /    84 /   105 |     48 (38-58),    105 | 10/40, 27/40
+      3 > 1: able   157 |    77 /   123 /   151 |     76 (68-90),    145 | 16/40, 2/40
+      3 > 4: able   113 |    51 /    82 /   106 |     43 (37-49),    103 | 0/40, 8/40 <<<
+          best standing, turned by 0 places: iin·sh 12, ol·k 8, ar·ot 8, iin·ot 5, dal·sh 5, al·sh 3, al·ot 3, aiin·sh 2, eol·k 1, dar·ot 1, dar·k 1, daiin·ot 1
+      4 > 1: able   124 |    55 /    92 /   116 |     61 (49-77),    118 | 36/40, 36/40
+      4 > 3: able   181 |    72 /   117 /   164 |     65 (53-85),    164 | 5/40, 25/40
+
+===== A: 11337 words, with a high place in the first three signs 7995
+  start and end of one word: 3572 pairs, 294 kinds; both in one item 454 (0.13)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 69 | 149 (20-395) | 109/120   k -1: 106 | 153 (10-333) | 87/120   k +1: 274 | 144 (29-359) | 5/120   k +2: 68 | 147 (6-332) | 103/120
+      ring 3:  k -2: 210 | 175 (34-490) | 38/120   k -1: 196 | 197 (16-603) | 45/120   k +1: 47 | 184 (9-525) | 115/120   k +2: 76 | 190 (56-671) | 113/120
+      ring 4:  k -2: 36 | 18 (0-70) | 24/120   k -1: 18 | 15 (0-72) | 47/120   k +1: 60 | 16 (0-88) | 2/120   k +2: 23 | 15 (0-63) | 37/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able  1480 |   547 /   963 /  1306 |    598 (504-680),   1305 | 36/40, 22/40
+      1 > 4: able   506 |   228 /   353 /   461 |    208 (177-248),    450 | 7/40, 10/40
+      3 > 1: able  2263 |   576 /  1097 /  1656 |    671 (570-837),   1719 | 39/40, 32/40
+      3 > 4: able   743 |   235 /   415 /   663 |    226 (190-283),    630 | 12/40, 7/40
+      4 > 1: able  1070 |   446 /   724 /   934 |    383 (320-476),    899 | 3/40, 8/40
+      4 > 3: able  1126 |   426 /   726 /  1040 |    448 (388-518),   1016 | 32/40, 6/40
+  end of a word and start of the next: 3706 pairs, 381 kinds; both in one item 558 (0.15)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 81 | 151 (21-347) | 98/120   k -1: 275 | 148 (10-329) | 6/120   k +1: 64 | 157 (12-328) | 109/120   k +2: 77 | 154 (31-358) | 104/120
+      ring 3:  k -2: 99 | 257 (4-597) | 114/120   k -1: 57 | 278 (53-722) | 119/120   k +1: 245 | 272 (37-828) | 63/120   k +2: 336 | 287 (63-645) | 46/120
+      ring 4:  k -2: 31 | 22 (0-148) | 25/120   k -1: 35 | 25 (0-127) | 24/120   k +1: 52 | 20 (0-117) | 13/120   k +2: 48 | 23 (0-130) | 19/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able  2481 |   631 /  1217 /  1809 |    761 (629-933),   1900 | 39/40, 35/40
+      1 > 4: able  1160 |   417 /   708 /   976 |    365 (296-481),    925 | 7/40, 0/40 <<<
+          best standing, turned by 56 places: ol·t 53, iin·sh 53, iin·ot 51, chy·ot 42, ey·t 37, aiin·ot 24, aiin·sh 22, eey·ot 19, ey·ot 15, al·sh 13, dal·sh 12, in·sh 10
+      3 > 1: able  1442 |   575 /   983 /  1310 |    661 (548-810),   1284 | 38/40, 8/40
+      3 > 4: able  1149 |   449 /   729 /  1049 |    422 (360-535),   1015 | 11/40, 10/40
+      4 > 1: able   731 |   260 /   506 /   673 |    337 (247-418),    665 | 39/40, 13/40
+      4 > 3: able  1208 |   362 /   683 /  1132 |    447 (376-546),   1080 | 40/40, 4/40
+
+===== B: 23188 words, with a high place in the first three signs 16949
+  start and end of one word: 6527 pairs, 381 kinds; both in one item 1555 (0.24)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 387 | 502 (77-1204) | 78/120   k -1: 564 | 517 (53-1084) | 48/120   k +1: 427 | 551 (95-1252) | 78/120   k +2: 334 | 544 (26-1282) | 89/120
+      ring 3:  k -2: 470 | 405 (21-1021) | 44/120   k -1: 464 | 368 (25-892) | 40/120   k +1: 180 | 413 (21-1128) | 104/120   k +2: 225 | 424 (57-1054) | 100/120
+      ring 4:  k -2: 191 | 42 (0-237) | 6/120   k -1: 197 | 51 (0-387) | 7/120   k +1: 114 | 59 (0-352) | 28/120   k +2: 54 | 66 (0-278) | 43/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able  2988 |  1601 /  2265 /  2769 |   1683 (1349-1996),   2785 | 28/40, 24/40
+      1 > 4: able  2154 |  1359 /  1704 /  2047 |   1127 (928-1404),   2030 | 2/40, 16/40
+      3 > 1: able  4754 |  1499 /  2493 /  3885 |   1603 (1317-2142),   3920 | 27/40, 24/40
+      3 > 4: able  2811 |   756 /  1417 /  2228 |    899 (651-1156),   2462 | 36/40, 39/40
+      4 > 1: able  1858 |  1112 /  1472 /  1719 |    937 (717-1191),   1672 | 2/40, 2/40
+      4 > 3: able  1632 |   759 /  1237 /  1496 |    849 (682-1037),   1514 | 33/40, 28/40
+  end of a word and start of the next: 7249 pairs, 469 kinds; both in one item 1809 (0.25)
+    walk: the second is k items on along the ring: pairs | new order mean (min-max) | as good
+      ring 1:  k -2: 266 | 454 (72-1159) | 94/120   k -1: 638 | 507 (50-1125) | 36/120   k +1: 280 | 526 (32-1351) | 92/120   k +2: 217 | 527 (63-1313) | 109/120
+      ring 3:  k -2: 339 | 661 (42-1606) | 103/120   k -1: 328 | 607 (45-1582) | 102/120   k +1: 400 | 633 (113-1646) | 90/120   k +2: 975 | 625 (84-1456) | 19/120
+      ring 4:  k -2: 129 | 94 (0-432) | 37/120   k -1: 115 | 56 (0-264) | 32/120   k +1: 276 | 62 (0-426) | 7/120   k +2: 210 | 83 (0-371) | 15/120
+    under: first's ring > second's ring: able | written at the best 1 / 2 / 4 standings | new order: 1 mean (min-max), 4 mean | as good 1 / 4
+      1 > 3: able  5542 |  1961 /  3173 /  4565 |   1951 (1657-2506),   4525 | 18/40, 13/40
+      1 > 4: able  2355 |  1035 /  1568 /  2074 |    907 (716-1116),   1988 | 2/40, 4/40
+      3 > 1: able  3334 |  1814 /  2740 /  3158 |   1790 (1476-2154),   3096 | 17/40, 4/40
+      3 > 4: able  2140 |  1062 /  1577 /  2046 |    933 (812-1075),   1931 | 2/40, 2/40
+      4 > 1: able  2462 |  1020 /  1662 /  2197 |   1214 (983-1605),   2302 | 35/40, 40/40
+      4 > 3: able  3621 |  1277 /  2315 /  3283 |   1381 (1110-1713),   3228 | 31/40, 15/40

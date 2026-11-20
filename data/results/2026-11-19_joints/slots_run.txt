@@ -1,0 +1,111 @@
+
+===== pages
+  slots none                         inside an item: pairs 0.84, threes 0.43, fours 0.21; whole words that are one run of one item 0.20
+  slots gallows                      inside an item: pairs 0.87, threes 0.54, fours 0.28; whole words that are one run of one item 0.23
+  slots gallows+bench                inside an item: pairs 0.90, threes 0.57, fours 0.29; whole words that are one run of one item 0.25
+  slots gallows+bench+e+i            inside an item: pairs 0.90, threes 0.57, fours 0.26; whole words that are one run of one item 0.28
+  slots gallows+bench+e+i+through    inside an item: pairs 0.92, threes 0.59, fours 0.27; whole words that are one run of one item 0.29
+  joints that stay with every slot free, pairs (327):
+    C a           44  chal 5, char 3, shar 2, chaiin 2, chaly 2
+    l a           31  dalal 2, sholalaim 2, alam 2, okalal 2, kolar 1
+    l C           31  lchey 3, lshedy 2, olshedy 2, dalshedy 1, dalcheeeky 1
+    l d           27  qokaldy 4, daldy 2, dsholdaiir 1, sholdy 1, ld 1
+    l o           25  otalor 2, dalol 2, dalor 2, lor 1, lodaiin 1
+    d o           16  dol 4, dor 3, dorshedy 1, dolar 1, chokeeodol 1
+    G d           14  chckhdy 2, pdaiin 1, cthdy 1, pdsheody 1, qocthdy 1
+    o C           11  qocheky 1, tosheo 1, oteochey 1, yteochy 1, ochaly 1
+    r y           10  kodary 1, ry 1, dary 1, ary 1, chary 1
+    o m           10  shalom 1, oteom 1, shom 1, arodaom 1, cheom 1
+    e C            9  ykesho 1, kechody 1, ykechod 1, toleeshal 1, ykeeshy 1
+    y C            9  ychedy 2, ysheeod 1, qotyshey 1, ysheockhy 1, ycheor 1
+    o a            8  oaiin 3, qoar 1, shoar 1, qoaiir 1, oar 1
+    r C            7  dorshedy 1, torchey 1, otarchol 1, rcheey 1, rchseesy 1
+  joints that stay with every slot free, threes (705):
+    e d y        100  shedy 10, chedy 8, okedy 7, otedy 6, otchedy 4
+    C e o         69  sheol 7, cheor 4, cheol 4, cheody 3, sheody 3
+    C o l         53  chol 10, shol 8, tchol 2, cholpchd 1, dsholdaiir 1
+    C o G         51  choky 4, choty 3, chotchy 3, chokchy 3, shokaiir 1
+    G C d         31  otchdy 4, qokchdy 4, qotchdy 2, okchdy 2, cholpchd 1
+    o l G         24  olkeol 2, olkeedy 2, cholpchd 1, sholfosdaiin 1, cholfy 1
+    G C y         22  otchy 3, chotchy 3, chokchy 3, chekchy 2, okchy 2
+    C o d         21  chody 3, shodaiin 2, okchody 1, kechody 1, dshodal 1
+    y G a         20  ytar 4, ykal 2, ykady 1, ytarody 1, ytal 1
+    y G e         14  ykeeody 2, ykesho 1, ykechod 1, ykeey 1, yteochy 1
+    G o r         13  qokor 3, ytor 2, kor 1, otoralchy 1, torchey 1
+    e G e         12  shekey 1, chekeey 1, choekeey 1, chekeody 1, shekeefy 1
+    C d a         12  shdar 2, fchdar 1, kchdar 1, shdair 1, chdal 1
+    G a m         12  otam 2, ytam 1, choltam 1, chotam 1, kam 1
+
+===== A
+  slots none                         inside an item: pairs 0.80, threes 0.43, fours 0.24; whole words that are one run of one item 0.24
+  slots gallows                      inside an item: pairs 0.84, threes 0.55, fours 0.31; whole words that are one run of one item 0.28
+  slots gallows+bench                inside an item: pairs 0.87, threes 0.57, fours 0.32; whole words that are one run of one item 0.31
+  slots gallows+bench+e+i            inside an item: pairs 0.86, threes 0.55, fours 0.29; whole words that are one run of one item 0.35
+  slots gallows+bench+e+i+through    inside an item: pairs 0.90, threes 0.58, fours 0.30; whole words that are one run of one item 0.39
+  joints that stay with every slot free, pairs (3192):
+    C a          327  chaiin 38, char 33, chal 14, shaiin 14, shar 11
+    d o          247  dol 62, dor 45, do 12, doiin 11, dom 7
+    l d          202  choldy 9, oldaiin 8, oldy 7, daldy 7, sholdy 4
+    o i          160  oiin 15, choiin 13, doiin 11, soiin 10, okoiin 7
+    y C          131  ychor 13, ycheor 8, ychol 8, ychey 8, ycheey 6
+    l o          122  olol 6, dalor 4, lor 4, cholody 3, olor 3
+    l C          118  olcheol 4, dalchy 3, olchey 3, olcheey 3, dolchey 2
+    o m          116  chom 13, om 9, dom 7, cheom 7, cthom 5
+    o C          107  chochy 5, ochy 4, ochor 4, ochol 3, shoshy 2
+    o a          100  oaiin 13, qoaiin 10, qoar 4, oar 3, oain 3
+    r y           80  chory 11, dary 5, shory 4, sary 4, dory 4
+    o y           74  choy 8, qoy 5, toy 3, okoy 3, cphoy 2
+    l a           73  olaiin 10, alam 4, dalar 4, cholaiin 3, sholala? 2
+    G h           68  ckhhy 3, ykhey 3, chocthhy 2, chcfhhy 2, cthhy 2
+  joints that stay with every slot free, threes (5249):
+    C o l        725  chol 275, shol 117, otchol 28, kchol 22, dchol 17
+    C e o        617  cheol 66, cheor 50, sheol 38, cheo 27, cheody 27
+    C o G        403  choky 27, choty 24, chocthy 13, chokchy 13, chockhy 12
+    G C y        373  qotchy 49, qokchy 41, kchy 30, otchy 29, tchy 23
+    C o d        281  chody 43, chodaiin 30, shody 26, shodaiin 15, chodar 7
+    G o r        248  cthor 41, okor 21, kor 19, qotor 17, qokor 15
+    e o r        226  cheor 50, sheor 23, okeor 14, qokeor 10, cheeor 9
+    y G C        157  ykchy 18, ytchy 12, ytchor 9, ytchey 5, ykchor 5
+    y G e        122  ykeey 22, ykeol 8, ykeor 6, ykeody 6, ytey 5
+    C e a         97  chear 22, cheal 8, sheaiin 7, shear 6, cheaiin 3
+    d C o         96  dchor 23, dchol 17, dshor 11, dsho 8, dcho 6
+    y G a         89  ytaiin 12, ykaiin 11, ytal 6, ykar 6, ytar 5
+    y G o         88  ytol 13, ykol 11, ytor 10, ytoldy 4, ykor 4
+    C G y         74  chcthy 21, chckhy 15, chty 7, shcthy 5, shckhy 4
+
+===== B
+  slots none                         inside an item: pairs 0.88, threes 0.47, fours 0.24; whole words that are one run of one item 0.21
+  slots gallows                      inside an item: pairs 0.90, threes 0.58, fours 0.34; whole words that are one run of one item 0.25
+  slots gallows+bench                inside an item: pairs 0.92, threes 0.62, fours 0.34; whole words that are one run of one item 0.28
+  slots gallows+bench+e+i            inside an item: pairs 0.92, threes 0.64, fours 0.32; whole words that are one run of one item 0.33
+  slots gallows+bench+e+i+through    inside an item: pairs 0.94, threes 0.66, fours 0.33; whole words that are one run of one item 0.34
+  joints that stay with every slot free, pairs (4883):
+    l C          882  lchedy 115, lchey 47, lshedy 40, olchedy 35, olchey 22
+    l o          374  lol 35, lor 34, olor 24, lo 19, olol 9
+    C a          264  char 43, chal 31, shar 19, shal 13, chaiin 10
+    l a          237  olaiin 33, laiin 13, olain 11, olar 9, lar 8
+    l d          205  ldy 22, oldy 20, daldy 10, qokaldy 8, aldy 6
+    d o          193  dol 43, dor 21, chdor 9, chedol 5, dody 4
+    y C          183  ycheey 14, yshey 11, ychedy 11, ycheo 8, ysheey 7
+    e C          172  qokechy 9, qokeechy 5, kechdy 4, qokechedy 4, otechdy 4
+    o i          131  oiin 14, oiiin 10, soiin 9, oin 7, qoiiin 4
+    r y          124  ary 14, ory 11, dary 11, ry 8, okary 5
+    o a          122  qoaiin 12, oaiin 10, oain 8, oar 6, qoain 5
+    r C          115  rchedy 10, rchey 7, rshedy 6, rcheey 4, rsheedy 3
+    G d          111  chckhdy 13, chcthdy 7, cthdy 7, ckhdy 4, chckhd 4
+    G h           87  chckhhy 6, aikhy 3, aithy 3, qcthhy 3, oikhy 3
+  joints that stay with every slot free, threes (12229):
+    e d y       4027  chedy 492, shedy 421, qokeedy 307, qokedy 275, otedy 140
+    C e o        960  cheol 98, sheol 64, cheody 53, cheo 42, cheor 31
+    o l G        577  olkeedy 43, olkeey 36, olkain 34, olkaiin 28, olkedy 26
+    G C d        394  qokchdy 49, otchdy 23, qotchdy 21, kchdy 19, opchdy 18
+    l G a        372  lkaiin 48, olkain 34, lkain 34, lkar 31, olkaiin 28
+    C G y        323  chckhy 121, chcthy 57, shckhy 54, shcthy 27, chky 12
+    y G e        306  ykeey 30, ykeedy 29, yteedy 27, ytedy 23, yteey 21
+    C o l        284  chol 99, shol 57, qopchol 5, cholkaiin 5, cholky 4
+    q o l        239  qol 136, qolchedy 11, qolchey 11, qolkeedy 8, qoly 7
+    r a i        223  raiin 59, oraiin 23, rain 21, orain 13, araiin 9
+    y G a        219  ykaiin 35, ytaiin 27, ykar 26, ytar 16, ykain 11
+    C o G        188  choty 12, chokain 8, choky 7, chockhy 7, chokaiin 7
+    G C y        185  qokchy 26, qotchy 13, otchy 12, okchy 11, qopchy 7
+    C d a        181  chdal 19, chdaiin 17, chdar 17, chdam 10, shdar 8

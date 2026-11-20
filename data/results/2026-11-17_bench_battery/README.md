@@ -10,13 +10,19 @@ nula = "Tímtéž kódem z téhož čtení: `dealt` (místa stránky rozdaná me
 kontrola = "Text ve tvaru jazyka A napsaný týmž členem (bez výplně, bez chyb písaře): přečte 1,000 slov, vrátí 0,511 otevřených písmen, start stránky najde na 113 ze 114 stránek a nikde nečte hůř než z pravého; C nad `dealt` z 12,3, nad `words` z 5,0. Tentýž text se slovy stránek zamíchanými: 0,737 slov, C nad `words` z −2,5. Všech šest podmínek zapsaných před během drží. Testy `tests/bruteforcers/test_bench_sieve.py`, `tests/bruteforcers/test_wheel_rules.py`, `tests/box/battery/test_decrypt.py`."
 skript = "scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery"
 commit = "viz git log"
-verdikt = "ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí."
+verdikt = "ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. Kandidát byl artefakt chyby ve `steps.py` (I331 staženo), takže tohle čtení o kole nic neříká."
 vysledek = "Jazyk A (ZL, 11 337 slov): kandidát přečte 0,259 slov, `aim:random` 0,512, bez stavu 0,241; C nad `words` z 0,2 / 0,4 / 0,8, nad `dealt` z 21,5 / 14,0 / 18,6. Čtyři stránky v RemoteFoxově čtení (1 137 slov): slov 0,182 / 0,515 / 0,177; C nad `words` z −0,1 / 3,0 / 0,5."
 fakta = ["I332"]
 soubory = ["battery_control_run.txt", "battery_A_place_run.txt", "battery_A_random_run.txt", "battery_A_off_run.txt", "battery_pages_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka baterie, 17. 11. 2026)"
 ```
+
+## Chyba ve `steps.py` (zjištěno 17. 11., zapsáno 20. 11.)
+
+Skoky o čtvrtinu `next2`, `prev2` a `opposite2` ve `scripts/bruteforcers/short_programs/steps.py` nekontrolovaly, jestli pod nití vůbec je znak řady. Po kroku, který padne mezi dva znaky řady (`opposite`), byla položka −1 a skok dopadl na místo (−1 + skok) mod 68, u `prev2` na místo 50; program tam psal, ačkoli tam nemá co napsat. Opraveno 17. 11. 2026 (commity `ba662a78`, `643f8c14`): skok z mezery nepíše nic.
+
+Čtený člen `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line` takový skok dělá (všech 1 437 lavic `cfh`, 1 436 ze stavu 50), takže tady baterie četla text programu s chybou: výsledek „ne“ zůstává, ale o kole nic neříká. Po opravě kandidát umí 10 ze 17 písmen a sítem lavice neprojde (I331 je stažené, `data/results/2026-11-16_bench_sieve/`). Srovnávací člen s náhodným mířením má týž krok, platí pro něj totéž; člen bez stavu taky. Čtení se kvůli tomu neopakuje. RemoteFox 20. 11. 2026 ~01:25 (chat controllera, ze zprávy controllera) na controllerovu větu „Zůstává otevřené I331/I332: navrhuju I331 stáhnout a I332 nechat s poznámkou, že o kole nic neříká.“: „ok, souhlas“.
 
 ## Proč
 

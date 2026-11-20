@@ -1,0 +1,14 @@
+
+===== pages: sign then piece 232 (139 kinds), piece then sign 177 (78 kinds)
+  sign then piece (the piece starts on the ray of the sign)
+    ring 1 as drawn: 9 of 149 | ring 1 turned: mean 8 (0-22), turns as good 255/719; best turn 81.5° 22
+       as drawn: e·dy 3, t·ar 2, t·ody 1, o·keda 1, o·ked 1, o·kals 1
+    ring 1 best turn 81.5°: 22 of 149 | items in a new order, best turn: mean 21 (18-23), wheels as good 3/12
+    ring 3 best turn 277.0°: 21 of 138 | items in a new order, best turn: mean 23 (18-33), wheels as good 23/30
+    ring 4 best turn 347.0°: 11 of 60 | items in a new order, best turn: mean 11 (9-14), wheels as good 14/30
+  piece then sign (the piece ends on the ray of the sign)
+    ring 1 as drawn: 6 of 96 | ring 1 turned: mean 5 (0-20), turns as good 225/719; best turn 312.5° 20
+       as drawn: ai·m 2, al·t 1, dy·s 1, opai·m 1, ot·d 1
+    ring 1 best turn 312.5°: 20 of 96 | items in a new order, best turn: mean 21 (17-33), wheels as good 4/12
+    ring 3 best turn 280.0°: 51 of 117 | items in a new order, best turn: mean 42 (34-53), wheels as good 1/30
+    ring 4 best turn 10.0°: 10 of 36 | items in a new order, best turn: mean 8 (7-12), wheels as good 5/30

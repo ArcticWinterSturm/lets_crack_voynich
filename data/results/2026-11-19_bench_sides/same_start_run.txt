@@ -1,0 +1,22 @@
+===== A gallows inside, groups also by the first sign of the word
+
+end of the word before: distance 0.149, dealt 0.166 (0.056-0.320), z -0.4, 325/500; benched 80, plain 130
+   y 0.29/0.28  n 0.28/0.21  r 0.14/0.22  l 0.14/0.15  s 0.05/0.05  o 0.04/0.05  m 0.04/0.01  d 0.00/0.02  g 0.03/0.00  t 0.00/0.02  ? 0.00/0.01  h 0.01/0.00
+
+start of the word after: distance 0.278, dealt 0.181 (0.073-0.305), z +2.3, 5/500; benched 76, plain 123
+   ch 0.09/0.32  o 0.21/0.19  d 0.18/0.16  q 0.16/0.11  bench 0.05/0.06  sh 0.09/0.03  s 0.08/0.02  y 0.04/0.03  t 0.05/0.02  k 0.00/0.04  c 0.01/0.01  n 0.01/0.00
+   word starts with ch: after -n benched 20/72, plain 23/121
+   word starts with sh: after -n benched 2/11, plain 3/18
+   word starts with l: after -n benched 0/0, plain 0/0
+   word starts with d: after -n benched 0/1, plain 0/1
+===== B gallows inside, groups also by the first sign of the word
+
+end of the word before: distance 0.097, dealt 0.071 (0.025-0.152), z +1.1, 67/500; benched 497, plain 426
+   y 0.33/0.41  n 0.38/0.30  r 0.13/0.14  l 0.11/0.11  d 0.01/0.01  s 0.01/0.01  k 0.01/0.00  m 0.01/0.00  o 0.00/0.01  p 0.00/0.00  ? 0.00/0.00  a 0.00/0.00
+
+start of the word after: distance 0.098, dealt 0.083 (0.040-0.152), z +0.8, 112/500; benched 474, plain 402
+   q 0.26/0.29  o 0.24/0.19  ch 0.15/0.13  l 0.10/0.10  d 0.10/0.08  sh 0.05/0.07  s 0.03/0.03  r 0.01/0.04  y 0.02/0.01  t 0.01/0.02  a 0.01/0.01  k 0.01/0.01
+   word starts with ch: after -n benched 129/332, plain 85/278
+   word starts with sh: after -n benched 59/151, plain 37/122
+   word starts with l: after -n benched 0/9, plain 4/28
+   word starts with d: after -n benched 0/3, plain 0/5

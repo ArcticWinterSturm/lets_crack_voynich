@@ -1,0 +1,18 @@
+
+===== pages: 328 cuts inside items of ring 1 at 47 places of the ring; the ring has 106 places where an item can be cut
+  over a special sign of the row (v x 169v 170 171 172): cuts 0.14, places cut 0.17, all places 0.25
+  over a gap of the row: cuts 0.46, places cut 0.43, all places 0.40
+  by the sign of the row, cuts / places cut / all places: gap 151/20/42  t 27/5/7  v 0/0/6  m 18/3/6  @171; 12/2/6  @169;v 9/2/5  l 29/2/4  o 8/3/4  @170; 16/3/4  d 39/2/3  e 8/1/3  k 0/0/3  y 1/1/3  @172; 8/1/3  x 0/0/2  f 0/0/2  s 2/2/2  r 0/0/1
+  the commonest cuts: pch|chy over gap 48, qok|ar over d 37, s|aly over l 23, op|aiin over m 14, ok|eey over gap 13, qo|kar over gap 13, sa|ly over gap 13, yt|y over t 12, dai|ir over @170; 11, soef|chees over t 11, d|shdy over gap 9, dka|ls over gap 9, d|aram over gap 9, dsh|dy over e 8, soefchee|s over gap 8, dara|m over @172; 8
+
+===== A: 2700 cuts inside items of ring 1 at 57 places of the ring; the ring has 106 places where an item can be cut
+  over a special sign of the row (v x 169v 170 171 172): cuts 0.13, places cut 0.23, all places 0.25
+  over a gap of the row: cuts 0.52, places cut 0.39, all places 0.40
+  by the sign of the row, cuts / places cut / all places: gap 1413/22/42  t 196/5/7  v 17/3/6  m 115/4/6  @171; 142/2/6  @169;v 65/3/5  l 67/2/4  o 83/3/4  @170; 90/4/4  d 402/2/3  e 56/1/3  k 10/1/3  y 4/1/3  @172; 24/1/3  x 0/0/2  f 0/0/2  s 8/2/2  r 8/1/1
+  the commonest cuts: pch|chy over gap 626, qok|ar over d 377, ok|eey over gap 206, qo|kar over gap 191, yt|y over t 112, op|aiin over m 100, sa|ly over gap 80, o|keey over @171; 76, rke|dam over o 69, o|key over @171; 66, dai|ir over @170; 57, so|eos over gap 57, dsh|dy over e 56, soef|chees over t 54, shk|eal over @169;v 47, s|aly over l 46
+
+===== B: 5451 cuts inside items of ring 1 at 65 places of the ring; the ring has 106 places where an item can be cut
+  over a special sign of the row (v x 169v 170 171 172): cuts 0.16, places cut 0.20, all places 0.25
+  over a gap of the row: cuts 0.49, places cut 0.42, all places 0.40
+  by the sign of the row, cuts / places cut / all places: gap 2657/27/42  t 385/6/7  v 11/3/6  m 315/4/6  @171; 296/2/6  @169;v 117/3/5  l 211/3/4  o 111/3/4  @170; 295/4/4  d 804/2/3  e 47/2/3  k 32/1/3  y 8/1/3  @172; 139/1/3  x 0/0/2  f 0/0/2  s 18/2/2  r 5/1/1
+  the commonest cuts: qok|ar over d 749, pch|chy over gap 541, ok|eey over gap 513, qoka|r over gap 350, qo|kar over gap 348, op|aiin over m 238, dai|ir over @170; 221, soef|chees over t 193, o|keey over @171; 185, soefchee|s over gap 166, yt|y over t 142, q|okar over l 140, dara|m over @172; 139, d|shdy over gap 124, o|key over @171; 111, sa|ly over gap 109

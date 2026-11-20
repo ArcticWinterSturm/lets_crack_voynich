@@ -70,6 +70,13 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 | L31 | Zobáčky ze začátku ukazují na celá slova, drobení přijde až po pár krocích | jeho (nápad) + Fable (míra) | padla |
 | L32 | První řádek odstavce jde po úseku prstence a říká, kde na kole jsme | Fable | padla |
 | L33 | Lavice je příznak: další kvadrant, nastavení, nebo jiný disk než normálně | jeho (výklad) + Fable (míra) | Fable: v rodině dvou otočných disků slabě padla ve všech třech významech (bez zasazeného textu); úseky mezi lavicemi otevřená anomálie |
+| L34 | Spoje leží na kole na jednom paprsku | agentka kola | padla |
+| L35 | Kusy slova na úhlech: nit, řez nad znakem řady, znak řady + kus | agentka kola | padla |
+| L36 | Kusy po položkách: chůze po prstenci a položka pod položkou | agentka kola | padla |
+| L37 | Počet místo úhlu: něco písaři říká, kolik znaků z položky vezme | jeho (nápad) + agentka kola (míra) | otevřená |
+| L38 | Úvodní `q`, `ch`/`sh` a koncové `dy` jsou značky mimo kus kola | agentka kola | drží |
+| L39 | Začátek a konec slova z položek vedle sebe nebo pod sebou | agentka kola | padla |
+| L40 | `l` uprostřed slova je šev bez mezery, `y` vpředu stojí na místě předpony | agentka kola | navržená |
 
 ### L01 · Obálka s nití: databáze, ne cesta
 
@@ -561,7 +568,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Tvrdí:** Lavice s vysokým znakem čtenáři něco říká: že se čtvrtina řady mění, že se kolo nastavuje znovu, nebo že se bere jiný disk než normálně. Co říká, je vidět na tom, co se píše po ní.
 
-**Stojí na:** `data/results/2026-11-14_dial_quarters/README.md`, `data/results/2026-11-14_dial_quarters/dial_quarters_seeds_run.txt`, `data/results/2026-11-14_dial_quarters/dial_quarters_first_run.txt`, `data/results/2026-11-14_paragraph_start/paragraph_start_benches_run.txt`, `data/results/2026-11-14_bench_letter/README.md`, `data/results/2026-11-14_bench_through/README.md`, `I215`, `I251`, `I252`, `I333`
+**Stojí na:** `data/results/2026-11-14_dial_quarters/README.md`, `data/results/2026-11-14_dial_quarters/dial_quarters_seeds_run.txt`, `data/results/2026-11-14_dial_quarters/dial_quarters_first_run.txt`, `data/results/2026-11-14_paragraph_start/paragraph_start_benches_run.txt`, `data/results/2026-11-14_bench_letter/README.md`, `data/results/2026-11-14_bench_through/README.md`, `I215`, `I251`, `I252`, `I333`, `data/results/2026-11-19_bench_sides/README.md`, `I343`
 
 > !! (RemoteFox, 14. 11. ~04:00, chat agentky kola) „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“
 
@@ -570,6 +577,104 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 > !! (RemoteFox, 10. 11. ~20:40, chat agentky kola) „o lavici mame nekolik teorii; mozna je to oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni prstencu nekam jinam, idk“
 
 **Výklad (Fable):** Od 13. 11. se všechno počítalo přes slova bez lavice a lavice jen uvolnila polohu; měl pravdu. Nad nakresleným kolem se lavice jako příznak měřila už 1. 11. (I251: další kvadrant ani přenastavení ne; I252: lavice přerušuje běh jednotek; I215: vysoký znak v lavici se chová jako vysoký znak s `e` za sebou), v celé knize a ve čtení `ch` = `ee`. Na jeho čtyřech stránkách je 53 lavic (`ckh` 15, `cth` 23, `cph` 12, `cfh` 3). Před lavicí ve slově stojí `ch`, `sh` nebo `qo`, za ní konec slova (`y` 18×, `ey` 8×, `dy` 7×, `edy` 6×). `k` proti `t` v lavici nemění, co ve slově následuje (`y` po `ckh` 7 z 15, po `cth` 10 z 23), a `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38: vysoký znak v lavici je tentýž znak jako mimo ni, lavice je příznak navíc. Zkouška dopředu v rodině dvou disků z 13. 11. (1 159 postupů, slova s lavicí se počítají): čtvrtina řady, ve které stojí značka disku, je stav, který se mění jen na lavici; proti stejnému počtu změn na vylosovaných slovech. O čtvrtinu dál: medián z −0,38, 47 z 200 losů čtených jako text stejně nebo hůř. Čtvrtiny nastavené znovu: medián z −1,34, jen 4 z 200 losů stejně nízko; shluknutí lavic vysvětlí asi třetinu, zbytek nevím. Disk, kterým slovo začíná, přehozený na lavici: medián z +1,41, 20 z 200 losů stejně nebo líp, a vysvětlí to rozmístění lavic; samo slovo s lavicí se od opačného disku nepíše častěji než ostatní (5,8 % proti 5,6 %). Držet čtvrtinu vůbec stojí většinu slov: program z ř. 5 napíše s volnou čtvrtinou 327 slov z 1 135, s jednou dvojicí čtvrtin na stránku 128, s krokem o čtvrtinu na lavicích 101. Třetí význam, nastavení: vysoký znak v lavici jako písmeno, které čtenář vidí (znak řady, na který se staví značka disku: `k` místo 7, `t` místo 11, `f`/`p` místo 9), a kus hned za lavicí jako jeho kus. Proti všem 4 080 přiřazením tří jiných znaků řady: ze 2 318 dvojic postup a disk není vlastní čtení ani jednou mezi nejlepším procentem (čekalo by se 23 i při špatném čtení, pravé písmeno by u svého postupu bylo první), nejmenší podíl 0,019; s vysokými znaky rozdanými znovu mezi lavice vyjde totéž. Nejlepší postupy píšou po `k` i po `t` stejné `y`, `ey`, `dy`. Meze: zkouška nemá zasazený text a rodina sama 13. 11. neprošla (I314 až I320), takže je to slabé „ne“ pro tenhle tvar, ne pro lavice. Lavice čtená skrz (14. 11., I333; solver bez programu, kolo `12|3|4`, mezi sousedy jeden disk): řada se na lavicích netrhá víc než jinde (9 ze 46 dvojic s lavicí, rozdané stránky 0,233) a vysoký znak z lavice nejde z řady víc než holý (0,241 proti 0,148); slabé ne bez zasazeného textu, solver je volný.
+
+**Výklad (agentka kola):** Měření 19. 11. (I343, bez zasazeného textu): slova kolem slova s lavicí proti slovům kolem téhož vysokého znaku holého, na jeho čtyřech stránkách a v ZL A i B. Vliv lavice sahá jen o jedno slovo a tam je to šev z I330 (po `-n` lavice na začátku slova); řádek před lavicí se od řádku za ní neliší a `p`/`f` se přes lavici `ckh`/`cth` nepřepíná. Lavice jako změna čtvrtiny nebo nastavení v okolním textu vidět není (slabé ne). Stopa vybraná po prohlédnutí: po slově s lavicí uvnitř nezačíná `ch` (A 0,09 proti 0,32), v B ne.
+
+### L34 · Spoje leží na kole na jednom paprsku
+
+**Čí:** agentka kola · **stav:** padla
+
+**Tvrdí:** Dvojice znaků, které text píše uvnitř slova a žádná položka kola nemá (spoje), vznikají napojením dvou kusů přes paprsek: při nějakém natočení dvou prstenců leží spoje na jednom paprsku a zákazy ne, takže se z nich dá natočení přečíst zpátky.
+
+**Stojí na:** `I344`, `I345`, `data/results/2026-11-19_joints/README.md`
+
+> !! (RemoteFox, 19. 11. večer, před 19:32, chat agentky kola) „kdyz vidis co po cem nasleduje a co nikdy nenasleduje, mozna i na urovni trigramu nebo znaku … nejsme schopni jako nejak zpetne zrekonstruovat zpusob jak se pouziva kolo?“
+
+> !! (RemoteFox, 19. 11. večer, před 19:32, chat agentky kola) „jo, ok, dobrej napad … muzes to udelat teda?“
+
+**Výklad (agentka kola):** Uvnitř slova stojí 0,84 / 0,80 / 0,88 dvojic uvnitř položky (čtyři stránky / A / B), spojů je krátký seznam stejný v A i B (`sh·o`, `ch·d`, `k·ch`, `l·a`, `l·d`, `l·o`, `y·k`, `l·ch`, `d·o`) a zákazy jsou pevné (`o·o`, `a·e`, `a·a`, `i·e`, `e·i`, `e·l`, `ch·l`, `d·i`). Natočení dvou prstenců po 0,5°, které položí nejvíc spojů na paprsek: ve všech 48 kombinacích v rozsahu kol s otáčeným prstencem v jiném pořadí, nejlíp 4 ze 40. Spoj jako hranice sousedních položek po obvodu taky ne. Padla slabě, bez zasazeného textu; tabulka spojů a zákazů zůstává jako síto.
+
+### L35 · Kusy slova na úhlech: nit, řez nad znakem řady, znak řady + kus
+
+**Čí:** agentka kola · **stav:** padla
+
+**Tvrdí:** Slovo rozsekané na kusy kola prozradí polohu: první kus končí na paprsku, kde další začíná (nit), řez uvnitř položky prstence 1 padá nad určitým znakem řady, nebo slovo je znak řady a kus z paprsku jeho kopie.
+
+**Stojí na:** `I348`, `I349`, `data/results/2026-11-19_joint_pieces/README.md`
+
+> !! (RemoteFox, 19. 11. večer, chat agentky kola) „dobre, tak to rozsekej a zkus znova hypotezy“
+
+> !! (RemoteFox, 19. 11. večer, uprostřed práce, chat agentky kola) „ted jsme zkouseli s vedlejsim threadem pocitat ze slova nemusi byt presne napsany; pokud to opises, coz musis, ptze nebudes rozrezavat knizku (a nikdo ji nerozrezal), tak to musi fungovat nejak bez presny zavislosti na uhlech“
+
+> !! (RemoteFox, 19. 11. 19:32, chat agentky kola) „neni to chyba, jen vec co je takova prakticka a musime ji brat v uvahu, kola imho porad rotuji, ale nejak se to musi pouzivat zpusobem co dovoluje priblizny prekresleni“
+
+**Výklad (agentka kola):** Slovo má 2,07 až 2,25 kusu, třetina kusů je jeden znak. Nit (1 až 8 natočení po 0,5°) na čtyřech stránkách nejlíp 2 ze 30 kol s položkami v jiném pořadí, v jazyce A 8 ze 30; „řez nikdy nad zobáčkem `v`/`x`“ vyjde i u desetiny jiných pootočení prstence 1, přebytek nad `d` je jediný řez `qok|ar`; znak řady + kus v nakreslené poloze jako pootočený. Podle jeho věty postup na přesných úhlech stát nemůže: čtenář kolo překreslí a přesné úhly mít nebude. „Ne“ je tu hlavně potvrzení, že úhly nečtou nic.
+
+### L36 · Kusy po položkách: chůze po prstenci a položka pod položkou
+
+**Čí:** agentka kola · **stav:** padla
+
+**Tvrdí:** V jednotkách, které překreslení kola přežijí, další kus slova pochází z položky o pár míst dál po témž prstenci, nebo z položky jiného prstence, která leží pod položkou předchozího kusu při některém z 68 pootočení o celé znaky řady.
+
+**Stojí na:** `I350`, `data/results/2026-11-19_joint_pieces/README.md`
+
+**Výklad (agentka kola):** Sousední kusy o 2 a víc znacích, které stojí nejvýš ve třech položkách. Chůze o k = −3 až +3 položek: nad jiné pořadí položek jen prstenec 4 o jednu položku, pár kusů (sousedé prstence 4 přes šev, I327, I328). Položka pod položkou: 36 zkoušek, nejlíp dvakrát 1 ze 40. Padla slabě, bez zasazeného textu.
+
+### L37 · Počet místo úhlu: něco písaři říká, kolik znaků z položky vezme
+
+**Čí:** jeho (nápad) + agentka kola (míra) · **stav:** otevřená
+
+**Tvrdí:** Písař z položky opíše pevný počet znaků (ala třetí znak zleva) a něco mu říká, kolik; počet, ne úhel, přežije nepřesnou kopii kola.
+
+**Stojí na:** `I351`, `I352`, `I353`, `data/results/2026-11-19_joint_pieces/README.md`
+
+> !! (RemoteFox, 18. 11. mezi ~13:20 a 15:05, chat agentky kola) „žvatlání prostě nemůže fungovat tak že vynecháš znak. a víme že to musí nějak řezat slova, protože jinak nenapíšeš nic co je na kole. co by mohlo fungovat je že podle nečeho bereš pevný počet znaků? jakože něco ti říká že u qokeeody jednou bereš tolik a jindy jen qokeody“
+
+> !! (RemoteFox, 19. 11. večer, chat agentky kola) „jo, spis jakoze by ti neco reklo kde to mas rozriznout, ala treti znak zleva“
+
+> !! (RemoteFox, 19. 11. večer, chat agentky kola) „nemohlo by ho urcovat ve ktery ctvrtine je kolo natoceno? jakoze pokud to dava 1-4 tak to koreluje s kvadrantama a prstencema a tak podobne ne?“
+
+> !! (RemoteFox, 19. 11. večer, chat agentky kola) „velmi zajimavy, over a tak dal“
+
+**Výklad (agentka kola):** Položka se řeže na převládajícím místě: hlava má 3 znaky v 0,53 / 0,51 / 0,54 (všechny řezy stejně by daly 0,22 až 0,24), ocas 2 nebo 3 znaky v 0,79 až 0,88 (`qok|ar`, `pch|chy`, `ok|eey`, `dai|ir`, `ched|aiin`). Co ho určuje, se nenašlo: konec předchozího slova ubere tolik co rozdaný, čtvrtina ani prstenec položky místo řezu neurčuje (vzor 2–3–2–3 po čtvrtinách, vidět po prohlédnutí, padl při kontrole čistotou) a jeden pevný šev na položku nepíše o moc víc slov než náhodné švy. Moje čtení z 19. 11. večer, že místo řezu je vlastnost položky a proměnné je jen to, který předek se spojí s kterým koncem, tím neobstálo: „3 znaky zleva“ popisuje kusy po rozsekání, text to dopředu nepíše. Otevřené zůstává, co písař počítá; úkol T159.
+
+### L38 · Úvodní `q`, `ch`/`sh` a koncové `dy` jsou značky mimo kus kola
+
+**Čí:** agentka kola · **stav:** drží
+
+**Tvrdí:** Slovo je kus jedné položky kola a k němu značky: `q` na začátku, `ch` nebo `sh` před kusem (nebo hned za vysokým znakem) a `dy` na konci. Vysoké místo má čtyři hlavní hodnoty `ok`, `ot`, `ch`, `sh`.
+
+**Stojí na:** `I354`, `I355`, `I356`, `data/results/2026-11-19_word_marks/README.md`
+
+> !! (RemoteFox, 19. 11. večer, chat agentky kola) „okay, pokracuj, pak to zkus nejak vyuzit ohledne pouziti kola“
+
+> !! (RemoteFox, v noci z 19. na 20. 11., před 01:16, chat agentky kola) „narvi nad to svoje pokud mas veci k overovani“
+
+> !! (RemoteFox, v noci z 19. na 20. 11., před 01:16, chat agentky kola) „pripadne pokud te napadnou dalsi teorie … narvi to taky do poolu“
+
+**Výklad (agentka kola):** Bez `q`, `ch`, `dy` je slovo jedním během jedné položky 0,39 / 0,39 / 0,45 slov proti 0,20 / 0,27 / 0,21; mezi trojicemi značek, které vyndají podobně znaků, 3. z 397, 90. z 791, 1. z 259. Drží slabě, bez zasazeného textu, a značky byly vybrané po pohledu na rozsekání. Prstenec ani čtvrtinu kusu neříkají. V rámu položky stojí po `o` jen `k`/`t`, bez `o` skoro jen `ch`/`sh` (B `oXe`: `k` 393, `t` 231; `Xe`: `ch` 493, `sh` 430). Řez slova s úvodním `q` a koncovým `dy` mimo symbol je od 20. 11. v rodině `state_more` (řezy `start`, `start,end`, `high`, `high,end`) a čeká na pool.
+
+### L39 · Začátek a konec slova z položek vedle sebe nebo pod sebou
+
+**Čí:** agentka kola · **stav:** padla
+
+**Tvrdí:** Začátek slova (po vysoké místo) je začátek jedné položky a konec slova konec jiné; ty dvě položky leží po prstenci vedle sebe, nebo pod sebou při pootočení o celé znaky řady; totéž mezi koncem slova a začátkem dalšího.
+
+**Stojí na:** `I357`, `data/results/2026-11-19_word_marks/README.md`
+
+> !! (RemoteFox, v noci z 19. na 20. 11., před 00:26, chat agentky kola) „ok, dal s tim“
+
+**Výklad (agentka kola):** Umístit jde 309 / 3 572 / 6 527 slov. Uvnitř slova nic nad jiné pořadí položek, nejlíp 1 až 3 ze 40 a pokaždé jiná dvojice prstenců. Přes mezeru se opakuje jen prstenec 4, což je táž věc jako I327 / I328 (hranice položek prstence 4 jako šev), která po kontrole proti četnostem jednotlivých znaků neplatí. Padla slabě.
+
+### L40 · `l` uprostřed slova je šev bez mezery, `y` vpředu stojí na místě předpony
+
+**Čí:** agentka kola · **stav:** navržená
+
+**Tvrdí:** Spoj po `l` uprostřed slova je tentýž přechod jako po `l` na konci slova přes mezeru (šev, jen bez mezery); `y` na začátku slova stojí na místě předpony `o` / `qo`.
+
+**Stojí na:** `I347`, `data/results/2026-11-19_joints/README.md`
+
+**Výklad (agentka kola):** Po `l` následuje ve spoji skoro totéž co přes mezeru (vzdálenost rozdělení 0,35 / 0,36 / 0,30, nejmenší ze všech znaků; ve spoji chybí jen `q` a `k`). Po `y` stojí uvnitř slova holý vysoký znak (`k` 0,52 až 0,53), přes mezeru `q` nebo `o`. Popis bez nuly; výklad je můj, nezměřený.
 
 ## Co je další
 

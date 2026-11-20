@@ -2,14 +2,18 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-789 běhů, 45 obalů rodin; výsledek zapsaný u 480, „nezapsáno“ u 309.
+793 běhů, 45 obalů rodin; výsledek zapsaný u 484, „nezapsáno“ u 309.
 
 ## 2026-11-19
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [reader_sweep](2026-11-18_reader_sweep/README.md) | — | ne: žádné rozdělení slova na dva symboly pod žádným z pěti čtenářů nedá víc než pár setin bitu na symbol nad textem z vlastního řetězu; zasazená latina dává 0,3 až 0,5 | I341 | `scripts/analysis/slovo/reader_sweep.py` |
+| [bench_sides](2026-11-19_bench_sides/README.md) | — | slabé ne: vliv lavice sahá jen o jedno slovo, řádek před a za lavicí se neliší, `p`/`f` se přes lavici nepřepíná; co se mění na sousedním slově, je známý šev (I330) nebo pravopis slova; jediná nová stopa (po slově s lavicí uvnitř nezačíná `ch`) je jen v jazyce A a na čtyřech stránkách a je vybraná po prohlédnutí | I343 | `scripts/analysis/kolo/bench_sides.py sides | split | same_start` |
+| [joint_pieces](2026-11-19_joint_pieces/README.md) | — | rozsekání a místo řezu platí jako popis (slovo 2,07 až 2,25 kusu; hlava položky 3 znaky v 0,51 až 0,54); hypotézy na úhlech ne a podle jeho věty na přesných úhlech postup stát nemůže; v jednotkách položek a 68 poloh ne (slabé); místo řezu neurčuje nic mimo slovo, ani čtvrtina, ani prstenec (slabé ne); jeden pevný šev na položku nepíše víc než náhodné švy, takže „šev je vlastnost položky“ jako postup neobstálo | I348, I349, I350, I351, I352, I353 | `scripts/analysis/kolo/joint_pieces.py cut | thread | row_marks | row_marks_turned | row_piece | items | counts | count_quarters | count_purity | fixed_seam` |
+| [joints](2026-11-19_joints/README.md) | — | popis platí: 0,84 / 0,80 / 0,88 dvojic uvnitř slova stojí uvnitř položky kola, spojů je krátký seznam stejný na čtyřech stránkách, v A i v B; natočení dvou prstenců, které by spoje položilo na paprsek, ne (slabé); spoj jako hranice sousedních položek ne (slabé); volná místa zvednou trojice jen na 0,58 až 0,66 | I344, I345, I346, I347 | `scripts/analysis/kolo/joints.py table | turns | borders | slots | after` |
 | [step_reader](2026-11-19_step_reader/README.md) | — | ne: rukopis má pod nejlepším krokem nejvýš +0,016 bitu na symbol nad žádným krokem (v šesti případech z osmi je nejlepší krok 0), text se slovy řádku v jiném pořadí si najde až +0,020; zasazená latina +0,52 až +0,55 | I342 | `scripts/analysis/slovo/step_reader.py` |
+| [word_marks](2026-11-19_word_marks/README.md) | — | slabé ano pro `q`, `ch` a `dy` jako značky mimo kus kola (zbytek slova je jedním kusem dvakrát častěji, mezi trojicemi 3. z 397, 90. z 791, 1. z 259); značky prstenec ani čtvrtinu neříkají (ne); vysoké místo má čtyři hlavní začátky `ok`, `ot`, `ch`, `sh` a rámy jsou položky kola, sloučení šestice jen mírně nad náhodné šestice; začátek a konec slova po položkách kola ne, prstenec 4 přes mezeru je táž věc jako I327 / I328 | I354, I355, I356, I357 | `scripts/analysis/kolo/word_marks.py out | use | high | start_end` |
 
 ## 2026-11-18
 
@@ -23,7 +27,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [bench_battery](2026-11-17_bench_battery/README.md) | — | ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. | I332 | `scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery` |
+| [bench_battery](2026-11-17_bench_battery/README.md) | — | ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. Kandidát byl artefakt chyby ve `steps.py` (I331 staženo), takže tohle čtení o kole nic neříká. | I332 | `scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery` |
 | [dial_foursome](2026-11-17_dial_foursome/README.md) | — | ne (jen pro rodinu jednoho nože na disk): pořadí dokola nepíše víc než pořadí křížem, v žádném ze tří rozvržení a při žádném z obou počítání | I336 | `scripts/analysis/kolo/dial_foursome.py` |
 | [foursome_rays](2026-11-17_foursome_rays/README.md) | — | ne pro kusy `whole` (celá položka), kde má míra sílu (se slovem jako čtveřicí slabý náskok pořadí dokola, 14 slov z 1 135); s řezanými kusy (`cut`) míra pořadí čtvrtin nevidí a rukopis se na ní nepouštěl | I337 | `scripts/analysis/kolo/foursome_rays.py` |
 
@@ -32,7 +36,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [bench_seam](2026-11-16_bench_seam/README.md) | — | platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B. | I330 | `scripts/analysis/kolo/bench_seam.py shares | within | sieve` |
-| [bench_sieve](2026-11-16_bench_sieve/README.md) | — | slabé (kandidát): rodina jako celek nad nulou nestojí, jeden člen drží pravidlo při jiných losech a jeho nula ne; baterií jazyka neprošel. | I331 | `scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs` |
+| [bench_sieve](2026-11-16_bench_sieve/README.md) | — | staženo pro kandidáta: člen, který pravidlo držel, byl artefakt chyby ve `steps.py` (opravené 17. 11.); rodina jako celek nad nulou nestojí. | I331 | `scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs` |
 | [ring_windows](2026-11-16_ring_windows/README.md) | — | slabé ano pro prstenec 1: jeho pořadí položek je v textu vidět nad vlastní přeházení i mimo čtyři stránky; proti běžnému textu stočenému do kruhu je nejvýš ze 41, ne o řád. Prstence 3 a 4 ne. | I327, I328 | `scripts/analysis/kolo/ring_windows.py count | looks | borders | text | plant | spaces | seams` |
 | [seam_thread](2026-11-16_seam_thread/README.md) | — | ne: text tu polohu nepodporuje. Špička druhů švu při jednom pootočení (úhel na prstenci 3 = úhel na prstenci 4 + 66,15°) je vlastnost kresby: při něm leží nejvíc hranic prstence 4 nad stejným znakem prstence 3. Text z toho, co kresba nabízí, píše právě tolik, kolik dají samotné četnosti konců a začátků slov. | I329 | `scripts/analysis/kolo/seam_thread.py turns | kinds | nulls | lines | index | offer` |
 

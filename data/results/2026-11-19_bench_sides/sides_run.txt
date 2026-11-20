@@ -1,0 +1,84 @@
+
+===== pages: 134 lines, 1137 words, 4 pages
+pivots: [(('k', False), 267), (('t', False), 184), (('p', False), 43), (('t', True), 23), (('f', False), 20), (('k', True), 15), (('p', True), 10), (('f', True), 3)]
+
+start of the word after: distance 0.246, dealt 0.207 (0.109-0.399), z +0.8, 109/500; benched 42, plain 271
+   o 0.21/0.22  q 0.21/0.20  ch 0.02/0.19  d 0.26/0.12  sh 0.07/0.09  k 0.05/0.04  y 0.02/0.03  l 0.02/0.03  s 0.02/0.03  t 0.00/0.02  a 0.00/0.02  bench 0.05/0.01
+
+start of the word two after: distance 0.189, dealt 0.224 (0.088-0.424), z -0.7, 372/500; benched 35, plain 238
+   o 0.23/0.21  ch 0.23/0.19  q 0.09/0.13  sh 0.20/0.11  d 0.09/0.12  a 0.03/0.06  y 0.03/0.05  k 0.03/0.04  s 0.03/0.03  l 0.06/0.02  bench 0.00/0.02  r 0.00/0.01
+
+end of the word before: distance 0.080, dealt 0.127 (0.035-0.274), z -1.1, 433/500; benched 45, plain 274
+   y 0.49/0.54  r 0.18/0.16  l 0.16/0.15  n 0.13/0.08  s 0.02/0.02  o 0.02/0.02  d 0.00/0.02  m 0.00/0.01
+
+end of the word two before: distance 0.143, dealt 0.159 (0.053-0.325), z -0.3, 299/500; benched 35, plain 238
+   y 0.43/0.43  r 0.11/0.21  l 0.17/0.18  n 0.20/0.09  d 0.06/0.03  s 0.03/0.02  o 0.00/0.02  m 0.00/0.02
+
+the line before against the line after (starts of words): benched 0.130, plain 0.132, difference -0.002, dealt +0.055, z -1.5, 474/500
+
+p / f neighbours in a line (next p/f word): same letter / all, by words apart (4 = four and more)
+   no bench between, both plain:  1: 7/12   2: 7/11   3: 3/4   4: 4/7
+   no bench between, one is benched:  1: 2/7   2: 1/1   3: 2/2   4: 2/4
+   kt bench between, both plain:  1: 0/0   2: 0/0   3: 0/0   4: 0/0
+   kt bench between, one is benched:  1: 0/0   2: 0/0   3: 0/0   4: 0/0
+   all words: p 61, f 25 (f share 0.29)
+   after a kt bench in the line: p 2, f 0 (f share 0.00)
+   before any kt bench / no bench: p 59, f 25 (f share 0.30)
+
+pages (at least 5 of each, pivot ends in y): q-word after a benched pivot more often than after a plain one on 2, less often on 2
+
+===== A: 1557 lines, 11337 words, 114 pages
+pivots: [(('k', False), 2251), (('t', False), 1538), (('t', True), 540), (('k', True), 311), (('p', False), 278), (('p', True), 103), (('f', False), 92), (('f', True), 35)]
+
+start of the word after: distance 0.126, dealt 0.073 (0.029-0.117), z +3.5, 0/500; benched 690, plain 1722
+   ch 0.14/0.22  o 0.20/0.17  d 0.18/0.17  q 0.12/0.12  sh 0.07/0.07  bench 0.08/0.06  s 0.07/0.05  y 0.05/0.04  k 0.02/0.04  t 0.02/0.02  a 0.00/0.01  l 0.01/0.00
+
+start of the word two after: distance 0.102, dealt 0.082 (0.044-0.136), z +1.2, 54/500; benched 556, plain 1464
+   ch 0.22/0.18  o 0.14/0.19  d 0.15/0.16  q 0.08/0.10  sh 0.09/0.08  bench 0.10/0.07  y 0.06/0.05  s 0.05/0.05  k 0.04/0.04  a 0.03/0.03  t 0.01/0.02  r 0.01/0.01
+
+end of the word before: distance 0.157, dealt 0.063 (0.026-0.119), z +5.8, 0/500; benched 783, plain 1645
+   y 0.29/0.43  n 0.25/0.14  l 0.16/0.16  r 0.17/0.15  o 0.06/0.06  s 0.04/0.03  m 0.01/0.01  d 0.01/0.01  e 0.00/0.00  h 0.01/0.00  g 0.00/0.00  t 0.00/0.00
+
+end of the word two before: distance 0.049, dealt 0.057 (0.024-0.110), z -0.5, 340/500; benched 633, plain 1413
+   y 0.30/0.33  l 0.23/0.22  r 0.18/0.18  n 0.14/0.13  o 0.06/0.06  s 0.05/0.04  m 0.01/0.02  d 0.01/0.01  k 0.00/0.01  h 0.00/0.00  e 0.00/0.00  a 0.00/0.00
+
+the line before against the line after (starts of words): benched 0.135, plain 0.124, difference +0.011, dealt +0.011, z -0.0, 248/500
+
+p / f neighbours in a line (next p/f word): same letter / all, by words apart (4 = four and more)
+   no bench between, both plain:  1: 48/68   2: 28/42   3: 13/17   4: 13/23
+   no bench between, one is benched:  1: 27/44   2: 14/22   3: 8/13   4: 5/14
+   kt bench between, both plain:  1: 0/0   2: 3/3   3: 0/1   4: 4/6
+   kt bench between, one is benched:  1: 0/0   2: 2/2   3: 0/0   4: 4/4
+   all words: p 415, f 137 (f share 0.25)
+   after a kt bench in the line: p 57, f 11 (f share 0.16)
+   before any kt bench / no bench: p 358, f 126 (f share 0.26)
+
+pages (at least 5 of each, pivot ends in y): q-word after a benched pivot more often than after a plain one on 21, less often on 12
+
+===== B: 2478 lines, 23188 words, 83 pages
+pivots: [(('k', False), 6603), (('t', False), 3371), (('p', False), 893), (('k', True), 520), (('t', True), 312), (('f', False), 217), (('p', True), 76), (('f', True), 20)]
+
+start of the word after: distance 0.094, dealt 0.053 (0.025-0.083), z +3.7, 0/500; benched 827, plain 5271
+   q 0.23/0.28  o 0.25/0.22  ch 0.14/0.13  l 0.10/0.09  d 0.10/0.07  sh 0.06/0.06  r 0.02/0.03  y 0.03/0.02  s 0.04/0.02  a 0.02/0.02  t 0.01/0.02  k 0.01/0.02
+
+start of the word two after: distance 0.050, dealt 0.055 (0.025-0.104), z -0.4, 298/500; benched 708, plain 4626
+   o 0.24/0.24  q 0.19/0.20  ch 0.15/0.16  sh 0.08/0.08  l 0.07/0.07  a 0.08/0.06  d 0.07/0.05  k 0.04/0.03  y 0.03/0.03  r 0.02/0.02  t 0.02/0.02  s 0.01/0.02
+
+end of the word before: distance 0.243, dealt 0.034 (0.012-0.075), z +19.4, 0/500; benched 874, plain 5210
+   y 0.37/0.59  n 0.34/0.14  l 0.12/0.12  r 0.13/0.09  d 0.01/0.02  o 0.02/0.02  s 0.01/0.01  m 0.01/0.00  e 0.00/0.00  k 0.01/0.00  h 0.00/0.00  t 0.00/0.00
+
+end of the word two before: distance 0.035, dealt 0.038 (0.008-0.077), z -0.2, 288/500; benched 760, plain 4656
+   y 0.49/0.48  n 0.15/0.16  l 0.16/0.15  r 0.12/0.13  o 0.03/0.02  s 0.03/0.02  d 0.01/0.02  m 0.01/0.00  k 0.00/0.00  e 0.00/0.00  h 0.00/0.00  t 0.00/0.00
+
+the line before against the line after (starts of words): benched 0.131, plain 0.116, difference +0.015, dealt -0.001, z +1.7, 21/500
+
+p / f neighbours in a line (next p/f word): same letter / all, by words apart (4 = four and more)
+   no bench between, both plain:  1: 151/221   2: 78/129   3: 60/91   4: 91/126
+   no bench between, one is benched:  1: 26/43   2: 13/23   3: 10/12   4: 18/23
+   kt bench between, both plain:  1: 0/0   2: 2/3   3: 2/2   4: 14/19
+   kt bench between, one is benched:  1: 0/0   2: 0/0   3: 1/1   4: 0/0
+   all words: p 1051, f 273 (f share 0.21)
+   after a kt bench in the line: p 84, f 26 (f share 0.24)
+   before any kt bench / no bench: p 967, f 247 (f share 0.20)
+
+pages (at least 5 of each, pivot ends in y): q-word after a benched pivot more often than after a plain one on 19, less often on 42

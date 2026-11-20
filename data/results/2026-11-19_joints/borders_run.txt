@@ -1,0 +1,99 @@
+
+===== pages: joints without benches 570
+  ring 1, reading on: joints that are a border of two neighbours 153, items in a new order 114 (48-211), z +1.2, 41/300
+  ring 1, reading back: joints that are a border of two neighbours 93, items in a new order 117 (46-225), z -0.7, 230/300
+  ring 2, reading on: joints that are a border of two neighbours 28, items in a new order 44 (5-112), z -0.7, 217/300
+  ring 2, reading back: joints that are a border of two neighbours 33, items in a new order 42 (5-109), z -0.4, 192/300
+  ring 3, reading on: joints that are a border of two neighbours 139, items in a new order 105 (22-199), z +1.1, 42/300
+  ring 3, reading back: joints that are a border of two neighbours 144, items in a new order 106 (19-205), z +1.2, 42/300
+  ring 4, reading on: joints that are a border of two neighbours 41, items in a new order 72 (9-139), z -1.1, 262/300
+  ring 4, reading back: joints that are a border of two neighbours 26, items in a new order 72 (8-141), z -1.8, 289/300
+  joints of three signs (both pairs stand in items, the three in none): 878 of 3101 threes
+    edy        100     0/   1/  99  shedy 10, chedy 8, okedy 7, otedy 6
+    cheo        35    25/   8/   2  cheor 4, cheol 4, cheody 3, dcheol 2
+    chol        33    23/   1/   9  chol 10, tchol 2, cholpchd 1, cholfy 1
+    air         30     3/   8/  19  dair 6, sair 3, shekair 1, odair 1
+    qot         30    29/   1/   0  qotedy 2, qotey 2, qotar 2, qotol 2
+    sheo        30    19/  10/   1  sheol 7, sheody 3, sheor 2, dsheol 1
+    otch        27    14/  13/   0  otchedy 4, otchdy 4, otchy 3, chotchy 3
+    shed        24    13/  11/   0  shedy 10, lshedy 2, olshedy 2, ykshedy 1
+    tar         23     2/   4/  17  otar 8, ytar 4, qotar 2, chetar 1
+    chok        23    19/   4/   0  choky 4, chokchy 3, chokeey 1, olchokal 1
+    eed         22     0/  21/   1  cheedy 3, sheedy 3, oteedy 2, qokeedy 2
+    keo         21     3/  16/   2  qokeody 4, okeody 3, keody 3, olkeol 2
+    kai         19     0/  19/   0  okaiin 5, qokaiin 3, shekair 1, shokaiir 1
+    oky         17     2/   0/  15  qoky 8, choky 4, okyd 1, oky 1
+    chod        16     5/   9/   2  chody 3, okchody 1, kechody 1, ykechod 1
+    olk         16     9/   7/   0  olkeol 2, olkeedy 2, cholkeey 1, olkeal 1
+    pche        15     4/  11/   0  pchedy 2, opchedy 1, ypches 1, lpchees 1
+    shee        14    10/   4/   0  sheedy 3, ysheeod 1, sheeol 1, sheey 1
+    chot        13    12/   1/   0  choty 3, chotchy 3, chotam 1, chotar 1
+    ted         12     2/  10/   0  otedy 6, qotedy 2, qotedal 1, otedam 1
+    yta         12    11/   1/   0  ytar 4, ytarody 1, ytal 1, ytam 1
+    tche        12     3/   9/   0  otchedy 4, qotchedy 2, tcheo 1, tcheos 1
+
+===== A: joints without benches 5755
+  ring 1, reading on: joints that are a border of two neighbours 1457, items in a new order 1008 (312-1873), z +1.2, 43/300
+  ring 1, reading back: joints that are a border of two neighbours 1046, items in a new order 998 (236-2092), z +0.1, 123/300
+  ring 2, reading on: joints that are a border of two neighbours 207, items in a new order 412 (33-1205), z -0.8, 216/300
+  ring 2, reading back: joints that are a border of two neighbours 153, items in a new order 401 (23-1097), z -1.0, 254/300
+  ring 3, reading on: joints that are a border of two neighbours 1386, items in a new order 959 (331-1967), z +1.2, 41/300
+  ring 3, reading back: joints that are a border of two neighbours 1340, items in a new order 923 (129-1993), z +1.2, 37/300
+  ring 4, reading on: joints that are a border of two neighbours 243, items in a new order 508 (77-1371), z -1.2, 265/300
+  ring 4, reading back: joints that are a border of two neighbours 187, items in a new order 500 (78-1374), z -1.4, 284/300
+  joints of three signs (both pairs stand in items, the three in none): 6118 of 24963 threes
+    chol       547   338/  21/ 188  chol 275, otchol 28, kchol 22, dchol 17
+    cheo       391   265/ 112/  14  cheol 66, cheor 50, cheo 27, cheody 27
+    qot        294   292/   2/   0  qotchy 49, qoty 29, qotol 22, qotor 17
+    otch       274   125/ 148/   1  qotchy 49, otchy 29, otchol 28, otchor 15
+    keo        260    33/ 211/  16  okeol 38, qokeol 34, qokeody 17, okeor 14
+    ain        248    11/   4/ 233  dain 99, chain 11, ain 10, okain 8
+    eor        226     0/   6/ 220  cheor 50, sheor 23, okeor 14, qokeor 10
+    chod       202   112/  70/  20  chody 43, chodaiin 30, chodar 7, tchody 7
+    sheo       181   135/  40/   6  sheol 38, sheor 23, sheo 21, sheody 14
+    kai        168    25/ 142/   1  okaiin 34, qokaiin 22, kaiin 18, ykaiin 11
+    tchy       154    24/   4/ 126  qotchy 49, otchy 29, tchy 23, ytchy 12
+    tol        151    32/  26/  93  otol 38, qotol 22, tol 18, ytol 13
+    chok       137   123/  13/   1  choky 27, chokchy 13, chokaiin 8, chokeey 6
+    oky        131    43/   5/  83  oky 42, qoky 34, choky 27, shoky 4
+    air        119    12/  18/  89  dair 46, air 9, qokair 7, sair 4
+    tai        113    17/  96/   0  otaiin 31, taiin 16, qotaiin 13, ytaiin 12
+    chot        99    89/   9/   1  choty 24, chotchy 12, chotol 7, chotaiin 6
+    eee         99     7/  91/   1  okeeey 8, oeees 5, eeey 3, qokeeey 3
+    shey        89    61/   0/  28  shey 59, dshey 4, kshey 3, okshey 2
+    shee        87    71/  16/   0  sheey 42, sheeol 4, sheeor 3, shees 3
+    tche        82    27/  55/   0  tchey 10, otchey 10, qotchey 8, ytchey 5
+    tor         74    16/   9/  49  qotor 17, otor 12, tor 11, ytor 10
+
+===== B: joints without benches 8032
+  ring 1, reading on: joints that are a border of two neighbours 1580, items in a new order 1408 (564-2213), z +0.5, 99/300
+  ring 1, reading back: joints that are a border of two neighbours 1395, items in a new order 1362 (514-2375), z +0.1, 128/300
+  ring 2, reading on: joints that are a border of two neighbours 214, items in a new order 503 (40-1345), z -1.1, 257/300
+  ring 2, reading back: joints that are a border of two neighbours 447, items in a new order 487 (50-1250), z -0.2, 157/300
+  ring 3, reading on: joints that are a border of two neighbours 1811, items in a new order 1376 (507-2486), z +1.2, 39/300
+  ring 3, reading back: joints that are a border of two neighbours 1856, items in a new order 1363 (546-2490), z +1.3, 32/300
+  ring 4, reading on: joints that are a border of two neighbours 771, items in a new order 847 (183-1849), z -0.3, 181/300
+  ring 4, reading back: joints that are a border of two neighbours 376, items in a new order 845 (115-1670), z -1.6, 289/300
+  joints of three signs (both pairs stand in items, the three in none): 20334 of 61327 threes
+    edy       4027     0/  36/3991  chedy 492, shedy 421, qokeedy 307, qokedy 275
+    kai       1410   127/1282/   1  qokain 275, qokaiin 243, okaiin 168, okain 128
+    ain       1389    97/  15/1277  qokain 275, okain 128, dain 111, ain 95
+    eed       1368     5/1298/  65  qokeedy 307, okeedy 103, oteedy 89, sheedy 81
+    qot        806   804/   2/   0  qotedy 87, qoteedy 76, qotaiin 66, qotar 62
+    shed       748   496/ 234/  18  shedy 421, lshedy 40, dshedy 32, olshedy 22
+    cheo       568   365/ 164/  39  cheol 98, cheody 53, cheo 42, cheor 31
+    tai        514    59/ 455/   0  otaiin 109, otain 91, qotaiin 66, qotain 58
+    olk        490   331/ 157/   2  olkeedy 43, olkeey 36, olkain 34, olkaiin 28
+    ted        395    60/ 328/   7  otedy 140, qotedy 87, tedy 40, ytedy 23
+    shee       391   292/  96/   3  sheey 98, sheedy 81, sheeky 15, shee 10
+    air        375    65/  57/ 253  air 51, dair 45, sair 21, otair 21
+    shey       340   210/   2/ 128  shey 201, lshey 16, olshey 12, yshey 11
+    lka        340   135/ 205/   0  lkaiin 48, olkain 34, lkain 34, lkar 31
+    pche       339   115/ 224/   0  opchedy 49, pchedy 36, qopchedy 31, opchey 22
+    tar        307    53/  29/ 225  otar 115, qotar 62, tar 36, ytar 16
+    sheo       275   200/  67/   8  sheol 64, sheody 28, sheor 23, sheo 22
+    eee        259    17/ 242/   0  qokeeey 25, okeeey 16, olkeeey 11, keeey 8
+    opch       251   148/ 103/   0  opchedy 49, qopchedy 31, opchey 22, opchdy 18
+    qol        239   237/   1/   1  qol 136, qolchedy 11, qolchey 11, qolkeedy 8
+    tche       231    79/ 152/   0  tchedy 33, otchedy 33, qotchedy 25, otchey 19
+    otch       230   120/ 110/   0  otchedy 33, qotchedy 25, otchdy 23, qotchdy 21

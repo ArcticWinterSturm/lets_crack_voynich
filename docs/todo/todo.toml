@@ -278,9 +278,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
 co = "(26. 10.: „tohle prostě potřebujeme ověřit … má jít do todo a na testování“; „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“). Hotovo: T1 (pravopis padá, `ch` proti `ee` po stránkách je kresba pod kanonem), T1b nerozlišitelné (I216), T2 slabé, skok kolem lavice není (I217), T3 a T4 ✔ (I215: lavice = tvar běhu `e` za vysokým znakem; `sh` je táž lavice), lavice proti rozepsanému `e` slabě po stránkách (I218), předponu volí místo lavicového tahu (I218), lavice jako značka přechodu mezi kruhy ne (I241: na přepnutí prstence nestojí častěji než nula, ani varianta 2/4; kanon `e X e` slabé). Otevřené: proč lavice na začátku slova."
-pohled = "17. 11."
-stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova se řídí koncem předchozího slova, pravidlo se stavem přes šev (I330); rodina krátkých programů se stavem ho jako celek nepíše častěji než náhodné míření, jeden člen (zobáček míří tam, kde leží právě opsaný kus) ho drží i při jiných losech, slabé (I331), baterií jazyka neprošel, rukopis jako jazyk nečte (I332); lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322); vysoký znak v lavici jako písmeno, na které se staví značka disku, v téže rodině slabé ne (I323)."
-fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322", "I323", "I330", "I331", "I332"]
+pohled = "20. 11."
+stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova se řídí koncem předchozího slova, pravidlo se stavem přes šev (I330); rodina krátkých programů se stavem ho jako celek nepíše častěji než náhodné míření, jediný člen, který ho držel i při jiných losech, byl artefakt chyby ve `steps.py` opravené 17. 11. (I331 staženo; jeho čtení baterií I332 o kole nic neříká); lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322); vysoký znak v lavici jako písmeno, na které se staví značka disku, v téže rodině slabé ne (I323); slova kolem slova s lavicí: vliv sahá jen o jedno slovo, `p`/`f` se přes lavici nepřepíná, slabé ne (I343)."
+fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322", "I323", "I330", "I331", "I332", "I343"]
 
 [[ukol]]
 id = "T005"
@@ -514,9 +514,9 @@ oddil = "Od RemoteFoxe"
 nazev = "Co ve slově je stav a co je volné"
 remotefox = "17. 11.: „idealne nejaky hypotezy o tom jak to funguje a nebo jak dostat z textu data o tom jak to funguje“"
 co = "(17. 11.): slovo jako předpona (nic, `o`, `qo`, `y`), jádro (lavice, vysoký znak nebo `d` / `s`), počet `e`, koncovka. Sondy na čtyřech stránkách: `e` stojí jen po `k`, `t`, `ch`, `sh`; `k` a `t` jsou vůči zbytku slova zaměnitelné; koncovku určuje počet `e`; předpona se mezi sousedy slabě drží; lavice na začátku slova závisí na konci předchozího (I330). Udělat z toho úplnou tabulku: které místo slova jde předpovědět z ostatních míst, z konce předchozího slova a z místa v řádku, a co zbyde jako volné (kandidát na otevřený text). Pravidla stavu jsou síto pro pool, volná místa jednotky pro T156."
-stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno. Která místa jednotky nesou písmeno pod čtenáři se stavem, zkoušela rodina `reader_sweep` (106 rozdělení deseti míst jednotky na dva symboly × pět čtenářů): žádné nečte (I341)."
-pohled = "19. 11."
-fakta = ["I341"]
+stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno. Která místa jednotky nesou písmeno pod čtenáři se stavem, zkoušela rodina `reader_sweep` (106 rozdělení deseti míst jednotky na dva symboly × pět čtenářů): žádné nečte (I341). 19. a 20. 11.: úvodní `q`, `ch` kdekoli a koncové `dy` se chovají jako značky mimo kus kola, slabé ano (I354), prstenec ani čtvrtinu neříkají (I355); vysoké místo má čtyři hlavní hodnoty `ok`, `ot`, `ch`, `sh` a rámy jsou položky kola (I356); volná místa (vysoký znak, `ch`/`sh`, počet `e`, `i`) z textu slovo kola nedělají, trojice jen asi 0,6 (I346). Řezy slova s úvodním `q` a koncovým `dy` jako značkami jsou v rodině `state_more` (`start`, `start,end`, `high`, `high,end`), čekají na pool."
+pohled = "20. 11."
+fakta = ["I341", "I346", "I354", "I355", "I356"]
 
 [[ukol]]
 id = "T158"
@@ -527,3 +527,14 @@ co = "(17. 11., sonda `margin_key.py`): řádky f66r se stejným znakem sloupce 
 stav = "nikdo na tom nedělá."
 pohled = "17. 11."
 fakta = []
+
+[[ukol]]
+id = "T159"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Co písaři říká, kolik znaků z položky vezme"
+remotefox = "18. 11.: „co by mohlo fungovat je že podle nečeho bereš pevný počet znaků?“; 19. 11.: „jo, spis jakoze by ti neco reklo kde to mas rozriznout, ala treti znak zleva“; 19. 11. 19:32: „nejak se to musi pouzivat zpusobem co dovoluje priblizny prekresleni“"
+co = "(19. 11.): kopie kola není přesná, takže jednotka je znak nebo položka, ne úhel; po úhlech kusy nic nečtou (I349) a v jednotkách položek a 68 poloh taky ne (I350). Položka se řeže na převládajícím místě (hlava 3 znaky v 0,51 až 0,54, I351), ale místo řezu neurčuje konec předchozího slova (I351), čtvrtina ani prstenec (I352) a jeden pevný šev na položku text nepíše (I353). Zbývá najít, co písař při opisu počítá, nebo podle čeho volí, kolik znaků z položky vezme; nenapsaná slova jsou pořád `ch` + konec, `-edy` a `qot-`."
+stav = "otevřené; skripty `scripts/analysis/kolo/joint_pieces.py` (rozsekání, počty), výsledek `data/results/2026-11-19_joint_pieces/`."
+pohled = "20. 11."
+fakta = ["I349", "I350", "I351", "I352", "I353"]

@@ -10,13 +10,21 @@ nula = "Tentýž kód s pravidlem `aim:random` (stejně otáčení, vylosované 
 kontrola = "Zasazený člen (pravidlo I330 vepsané z konstrukce do tabulky `aim:table`: po kusu na `n`, `r`, `s` zobáček na místo, kde vysoké znaky padnou do lavice, jinak a na začátku řádku na místo, kde ne) projde (1,00 / 0,00 / 0,00) a je první z 559 členů šesti základů; jeho text se slovy stránek zamíchanými neprojde (0 z 20); týž program bez stavu neprojde; nula 0 z 12. Testy `tests/bruteforcers/test_bench_sieve.py`."
 skript = "scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs"
 commit = "viz git log"
-verdikt = "slabé (kandidát): rodina jako celek nad nulou nestojí, jeden člen drží pravidlo při jiných losech a jeho nula ne; baterií jazyka neprošel."
+verdikt = "staženo pro kandidáta: člen, který pravidlo držel, byl artefakt chyby ve `steps.py` (opravené 17. 11.); rodina jako celek nad nulou nestojí."
 vysledek = "Celá rodina (1 072 dílů, 3 215 základů, 298 995 členů): sítem projde 539 z 289 350 členů se stavem (0,0019), 19 z 6 430 s náhodným mířením (0,0030) a 2 z 3 215 bez stavu; se ztrátou písmen do 0,30 je to 21 / 0 / 0. Při jiném losu z 21 obstojí jeden: `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line`, na 20 losech po `-n`, `-r`, `-s` medián 0,81, po `-y`, `-o` 0,25, první v řádku 0,05, směr ve 20 z 20, sítem 11 z 20, zamíchaný 0 ze 400; tentýž krok s `aim:random` 4 z 20 a bez stavu 1 z 20. Lokální vzorek ze 16. 11. (14 základů): 4 z 1 302 členů, při jiném losu nestabilně. Síto pouští i programy, které lavici skoro nepíšou."
 fakta = ["I331"]
 soubory = ["control_run.txt", "local_part0000_run.txt", "local_part0311_run.txt", "local_part0000.json", "local_part0311.json", "local_summary_run.txt", "confirm_first_run.txt", "confirm_local_run.txt", "pool_summary_run.txt", "pool_summary_all_run.txt", "pool_confirm_run.txt", "pool_confirm_top_run.txt"]
 data_v_gitu = true
 vyplneno = "ručně (agentka síta, 16. 11. 2026)"
 ```
+
+## Chyba ve `steps.py` (zjištěno 17. 11., zapsáno 20. 11.)
+
+Skoky o čtvrtinu `next2`, `prev2` a `opposite2` ve `scripts/bruteforcers/short_programs/steps.py` nekontrolovaly, jestli pod nití vůbec je znak řady. Po kroku, který padne mezi dva znaky řady (`opposite`), byla položka −1 a skok dopadl na místo (−1 + skok) mod 68, u `prev2` na místo 50; program tam psal, ačkoli tam nemá co napsat. Opraveno 17. 11. 2026 (commity `ba662a78`, `643f8c14`): skok z mezery nepíše nic.
+
+Kandidát `q1+opposite+prev2+below+sign|sign_bench|f0|aim:place|line` je přesně takový program: všech 1 437 lavic, které napsal, bylo `cfh` a 1 436 z nich ze stavu 50. Pravidlo lavice I330 tedy držel díky chybě. Po opravě umí 10 ze 17 písmen a sítem neprojde (3 losy). I331 je stažené, I332 zůstává s poznámkou, že čte text programu s chybou a o kole nic neříká. RemoteFox 20. 11. 2026 ~01:25 (chat controllera, ze zprávy controllera) na controllerovu větu „Zůstává otevřené I331/I332: navrhuju I331 stáhnout a I332 nechat s poznámkou, že o kole nic neříká.“: „ok, souhlas“.
+
+Co to dělá s ostatním: v rodině je takových základů nejvýš 453 z 3 215 (odhad podle jména: `opposite` a za ním `next2`, `prev2` nebo `opposite2`); ty běžely s chybou, záporný verdikt rodiny (jako celek nad náhodným mířením nestojí) se o ně neopírá a pro ostatní platí dál. Rodinu kvůli tomu neopakujeme. Uložený seznam základů `scripts/bench_sieve.json` je před dalším během potřeba přegenerovat (registrace rodiny se opravou změnila).
 
 ## Proč
 

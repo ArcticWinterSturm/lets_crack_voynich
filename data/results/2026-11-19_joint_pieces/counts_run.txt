@@ -1,0 +1,156 @@
+
+===== pages: located pieces: whole item 61, head of an item 238, tail of an item 359, middle 60
+
+  HEAD (the first n signs of the item): 238
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.00 (0.26)  2: 0.36 (0.26)  3: 0.53 (0.24)  4: 0.08 (0.14)  5: 0.01 (0.07)  6: 0.01 (0.03)
+    signs left to the right of the cut, share (alike):                              1: 0.24 (0.26)  2: 0.39 (0.26)  3: 0.16 (0.24)  4: 0.22 (0.14)  5: 0.00 (0.07)  6: 0.00 (0.03)
+    the cut comes after the sign (alike): k 0.21 (0.08)  o 0.16 (0.18)  ch 0.14 (0.10)  d 0.14 (0.07)  a 0.12 (0.15)  p 0.06 (0.04)  t 0.06 (0.10)  e 0.05 (0.08)  sh 0.03 (0.02)  i 0.03 (0.08)
+    the cut comes before the sign (alike): a 0.35 (0.15)  d 0.11 (0.06)  o 0.10 (0.12)  y 0.09 (0.08)  l 0.08 (0.05)  ch 0.07 (0.08)  e 0.06 (0.08)  k 0.05 (0.08)  r 0.04 (0.09)  i 0.03 (0.08)
+    the count given the item: 0.599 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.086  (0.098, 0.162; 148/200)
+      last sign of the word before   0.136  (0.157, 0.214; 165/200)
+      first sign of the word         0.078  (0.088, 0.152; 144/200)
+      the piece after                0.458  (0.195, 0.253; 0/200)
+      place of the piece in the word 0.053  (0.047, 0.079; 61/200)
+    the commonest items and where they are cut (n: times):
+      qokar      qo|kar 13  qok|ar 37  qoka|r 4
+      chedaiin   ched|aiin 30  chedaii|n 2
+      otal       ota|l 20
+      tchor      tch|or 14  tcho|r 6
+      opaiin     op|aiin 14  opa|iin 3  opai|in 1
+      pchchy     pch|chy 16
+      lkeeol     lk|eeol 8  lke|eol 1  lkee|ol 4
+      yty        yt|y 12
+      otodal     oto|dal 8  otod|al 1
+      oteeody    otee|ody 5  oteeo|dy 2  oteeod|y 1
+      dshdy      dsh|dy 8
+      teodar     teo|dar 6  teod|ar 1
+
+  TAIL (the item from its n-th sign on): 359
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.28 (0.28)  2: 0.49 (0.28)  3: 0.22 (0.28)  4: 0.01 (0.10)  5: 0.00 (0.04)  6: 0.00 (0.02)
+    signs left to the right of the cut, share (alike):                              1: 0.00 (0.28)  2: 0.40 (0.28)  3: 0.39 (0.28)  4: 0.16 (0.10)  5: 0.03 (0.04)  6: 0.01 (0.02)
+    the cut comes after the sign (alike): ch 0.26 (0.14)  e 0.24 (0.16)  a 0.07 (0.09)  o 0.07 (0.17)  s 0.06 (0.04)  t 0.06 (0.09)  k 0.06 (0.08)  f 0.06 (0.01)  d 0.04 (0.06)  sh 0.03 (0.04)
+    the cut comes before the sign (alike): e 0.28 (0.16)  o 0.18 (0.11)  ch 0.18 (0.14)  k 0.10 (0.08)  a 0.09 (0.09)  l 0.06 (0.07)  i 0.03 (0.02)  t 0.03 (0.03)  d 0.02 (0.03)  sh 0.01 (0.00)
+    the count given the item: 0.541 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.295  (0.195, 0.243; 0/200)
+      last sign of the word before   0.137  (0.133, 0.188; 76/200)
+      first sign of the word         0.262  (0.165, 0.230; 0/200)
+      the piece after                0.015  (0.026, 0.061; 182/200)
+      place of the piece in the word 0.058  (0.065, 0.115; 133/200)
+    the commonest items and where they are cut (n: times):
+      tchor      t|chor 14  tch|or 58
+      saly       s|aly 23  sa|ly 13
+      oteeody    ot|eeody 6  ote|eody 27
+      pchchy     pch|chy 32
+      sheky      sh|eky 8  she|ky 21
+      lkeeol     lk|eeol 1  lke|eol 27
+      okeey      o|keey 6  ok|eey 13
+      ofchey     of|chey 17
+      daiir      d|aiir 4  dai|ir 11
+      dkals      d|kals 1  dka|ls 9
+      otal       o|tal 8
+      shkeal     sh|keal 3  shk|eal 4
+
+===== A: located pieces: whole item 613, head of an item 1655, tail of an item 3739, middle 654
+
+  HEAD (the first n signs of the item): 1655
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.00 (0.27)  2: 0.40 (0.27)  3: 0.51 (0.24)  4: 0.06 (0.15)  5: 0.02 (0.05)  6: 0.00 (0.01)
+    signs left to the right of the cut, share (alike):                              1: 0.24 (0.27)  2: 0.41 (0.27)  3: 0.27 (0.24)  4: 0.08 (0.15)  5: 0.00 (0.05)  6: 0.00 (0.01)
+    the cut comes after the sign (alike): o 0.33 (0.23)  k 0.24 (0.10)  ch 0.11 (0.08)  t 0.08 (0.12)  p 0.06 (0.03)  a 0.06 (0.15)  sh 0.03 (0.01)  e 0.03 (0.03)  d 0.02 (0.06)  l 0.02 (0.01)
+    the cut comes before the sign (alike): a 0.31 (0.15)  d 0.18 (0.05)  k 0.12 (0.10)  y 0.09 (0.08)  o 0.09 (0.17)  r 0.09 (0.14)  ch 0.04 (0.08)  l 0.04 (0.04)  e 0.02 (0.03)  i 0.02 (0.03)
+    the count given the item: 0.717 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.035  (0.034, 0.049; 74/200)
+      last sign of the word before   0.050  (0.050, 0.065; 86/200)
+      first sign of the word         0.038  (0.037, 0.051; 82/200)
+      the piece after                0.393  (0.086, 0.106; 0/200)
+      place of the piece in the word 0.015  (0.017, 0.030; 157/200)
+    the commonest items and where they are cut (n: times):
+      qokar      qo|kar 191  qok|ar 377  qoka|r 23
+      tchor      tch|or 103  tcho|r 119
+      otodal     oto|dal 170  otod|al 17  otoda|l 3
+      yty        yt|y 112
+      opaiin     op|aiin 100  opa|iin 9  opai|in 1
+      pchchy     pch|chy 73
+      dshdy      dsh|dy 56
+      otal       ota|l 51
+      oteeody    otee|ody 36  oteeo|dy 11  oteeod|y 1
+      teodar     teo|dar 27  teod|ar 7  teoda|r 1
+      saly       sal|y 25
+      okeeod     okeeo|d 24
+
+  TAIL (the item from its n-th sign on): 3739
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.20 (0.29)  2: 0.62 (0.29)  3: 0.17 (0.29)  4: 0.00 (0.09)  5: 0.00 (0.04)  6: 0.00 (0.01)
+    signs left to the right of the cut, share (alike):                              1: 0.00 (0.29)  2: 0.47 (0.29)  3: 0.41 (0.29)  4: 0.09 (0.09)  5: 0.02 (0.04)  6: 0.00 (0.01)
+    the cut comes after the sign (alike): ch 0.36 (0.22)  e 0.23 (0.16)  t 0.10 (0.12)  o 0.07 (0.20)  k 0.07 (0.08)  f 0.07 (0.02)  a 0.04 (0.04)  i 0.02 (0.01)  s 0.01 (0.02)  sh 0.01 (0.03)
+    the cut comes before the sign (alike): ch 0.31 (0.22)  e 0.24 (0.16)  o 0.23 (0.15)  k 0.12 (0.08)  l 0.03 (0.04)  a 0.02 (0.04)  d 0.02 (0.02)  i 0.02 (0.01)  t 0.01 (0.01)  f 0.00 (0.02)
+    the count given the item: 0.579 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.257  (0.053, 0.064; 0/200)
+      last sign of the word before   0.038  (0.033, 0.042; 13/200)
+      first sign of the word         0.155  (0.039, 0.051; 0/200)
+      the piece after                0.016  (0.016, 0.022; 75/200)
+      place of the piece in the word 0.074  (0.012, 0.020; 0/200)
+    the commonest items and where they are cut (n: times):
+      tchor      t|chor 350  tch|or 795
+      pchchy     p|chchy 4  pch|chy 553
+      lkeeol     l|keeol 29  lk|eeol 23  lke|eol 339
+      okeey      o|keey 76  ok|eey 206
+      sheky      sh|eky 30  she|ky 244
+      ofchey     o|fchey 1  of|chey 235
+      oteeody    o|teeody 2  ot|eeody 22  ote|eody 144
+      saly       s|aly 46  sa|ly 80
+      daiir      d|aiir 15  da|iir 12  dai|ir 57
+      rkedam     rke|dam 69
+      okey       o|key 66
+      soeos      so|eos 57
+
+===== B: located pieces: whole item 1564, head of an item 5644, tail of an item 5429, middle 816
+
+  HEAD (the first n signs of the item): 5644
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.00 (0.24)  2: 0.26 (0.24)  3: 0.54 (0.22)  4: 0.17 (0.16)  5: 0.02 (0.09)  6: 0.00 (0.05)
+    signs left to the right of the cut, share (alike):                              1: 0.22 (0.24)  2: 0.28 (0.24)  3: 0.18 (0.22)  4: 0.32 (0.16)  5: 0.00 (0.09)  6: 0.00 (0.05)
+    the cut comes after the sign (alike): d 0.23 (0.07)  k 0.19 (0.09)  a 0.16 (0.16)  e 0.12 (0.11)  o 0.11 (0.17)  ch 0.07 (0.08)  p 0.04 (0.02)  t 0.03 (0.07)  i 0.03 (0.11)  l 0.01 (0.02)
+    the cut comes before the sign (alike): a 0.41 (0.16)  o 0.12 (0.11)  l 0.09 (0.06)  e 0.07 (0.11)  r 0.07 (0.08)  k 0.06 (0.09)  y 0.05 (0.05)  d 0.05 (0.06)  ch 0.04 (0.04)  i 0.04 (0.11)
+    the count given the item: 0.761 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.025  (0.020, 0.025; 0/200)
+      last sign of the word before   0.025  (0.022, 0.027; 9/200)
+      first sign of the word         0.021  (0.018, 0.023; 6/200)
+      the piece after                0.502  (0.041, 0.050; 0/200)
+      place of the piece in the word 0.009  (0.007, 0.010; 10/200)
+    the commonest items and where they are cut (n: times):
+      qokar      qo|kar 348  qok|ar 749  qoka|r 350
+      chedaiin   ched|aiin 1268  cheda|iin 42  chedai|in 30  chedaii|n 3
+      lkeeol     lk|eeol 275  lke|eol 95  lkee|ol 170  lkeeo|l 14
+      otal       ota|l 458
+      oteeody    otee|ody 346  oteeo|dy 24  oteeod|y 5
+      opaiin     op|aiin 238  opa|iin 43  opai|in 11  opaii|n 3
+      pchchy     pch|chy 228
+      tchor      tch|or 159  tcho|r 24
+      otodal     oto|dal 122  otod|al 19  otoda|l 1
+      yty        yt|y 142
+      saiin      sai|in 102  saii|n 4
+      saly       sal|y 55
+
+  TAIL (the item from its n-th sign on): 5429
+    cut after the n-th sign from the left, share (every cut of the same items alike): 1: 0.22 (0.27)  2: 0.60 (0.27)  3: 0.17 (0.27)  4: 0.01 (0.13)  5: 0.00 (0.04)  6: 0.00 (0.01)
+    signs left to the right of the cut, share (alike):                              1: 0.00 (0.27)  2: 0.38 (0.27)  3: 0.44 (0.27)  4: 0.15 (0.13)  5: 0.03 (0.04)  6: 0.01 (0.01)
+    the cut comes after the sign (alike): ch 0.24 (0.13)  e 0.22 (0.21)  k 0.12 (0.11)  f 0.12 (0.03)  o 0.09 (0.18)  i 0.04 (0.03)  a 0.04 (0.05)  d 0.03 (0.05)  sh 0.03 (0.05)  t 0.03 (0.08)
+    the cut comes before the sign (alike): e 0.31 (0.21)  o 0.20 (0.10)  ch 0.19 (0.13)  k 0.14 (0.11)  i 0.04 (0.03)  a 0.03 (0.05)  l 0.03 (0.04)  sh 0.02 (0.01)  d 0.01 (0.02)  t 0.01 (0.02)
+    the count given the item: 0.522 bits left; what takes more off (bits, the same column dealt anew inside the item: mean, max; draws as good)
+      the piece before               0.271  (0.045, 0.053; 0/200)
+      last sign of the word before   0.028  (0.023, 0.030; 5/200)
+      first sign of the word         0.129  (0.033, 0.040; 0/200)
+      the piece after                0.014  (0.012, 0.016; 19/200)
+      place of the piece in the word 0.056  (0.009, 0.014; 0/200)
+    the commonest items and where they are cut (n: times):
+      tchor      t|chor 70  tch|or 911
+      okeey      o|keey 185  ok|eey 513
+      ofchey     o|fchey 5  of|chey 599
+      sheky      sh|eky 148  she|ky 437
+      lkeeol     l|keeol 22  lk|eeol 33  lke|eol 386
+      pchchy     p|chchy 1  pch|chy 313
+      oteeody    o|teeody 8  ot|eeody 63  ote|eody 226
+      daiir      d|aiir 54  da|iir 14  dai|ir 221
+      saly       s|aly 70  sa|ly 109
+      qokar      q|okar 140
+      okey       o|key 111
+      rkedam     r|kedam 6  rk|edam 23  rke|dam 73
