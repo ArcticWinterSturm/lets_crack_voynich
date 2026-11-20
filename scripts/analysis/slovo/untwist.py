@@ -148,31 +148,52 @@ def channel(of_symbol: np.ndarray, of_row: np.ndarray) -> float:
 
 
 def rows_climbed(text: Text, rows: np.ndarray, letters: np.ndarray, rng: np.random.Generator) -> np.ndarray:
-    """Every symbol in turn to the row that scores best, until nothing moves."""
+    """Every symbol in turn to the row that scores best, until nothing moves; only the places the symbol stands at and their neighbours are counted."""
     rows = rows.copy()
     of_symbol = np.bincount(text.symbols, minlength=len(rows)).astype(float)
-    inner = ~text.starts[1:]
-    candidates = np.arange(PLACES)
+    where = [np.flatnonzero(text.symbols == symbol) for symbol in range(len(rows))]
+    read = letters[(rows[text.symbols] - text.turns) % PLACES]
+    of_row = np.bincount(rows, weights=of_symbol, minlength=PLACES)
     moved = True
     while moved:
         moved = False
         for symbol in rng.permutation(len(rows)):
-            there = np.flatnonzero(text.symbols == symbol)
+            there = where[symbol]
             if not len(there):
                 continue
 
-            read = np.tile(letters[(rows[text.symbols] - text.turns) % PLACES], (PLACES, 1))
-            read[:, there] = letters[(candidates[:, None] - text.turns[there][None, :]) % PLACES]
-            language = LOG_UNI[read[:, text.starts]].sum(1) + (LOG_BI[read[:, :-1], read[:, 1:]] * inner[None, :]).sum(1)
-            without = np.bincount(rows, weights=of_symbol, minlength=PLACES)
+            values = language_of_rows(text, read, letters, there)
+            without = of_row.copy()
             without[rows[symbol]] -= of_symbol[symbol]
-            homophones = np.array([channel(of_symbol, without + of_symbol[symbol] * (candidates == row)) for row in candidates])
-            values = language + homophones
+            held = without + of_symbol[symbol] * np.eye(PLACES)
+            values = values - (held * np.log2(np.where(held > 0, held, 1.0))).sum(1)
             best = int(np.argmax(values))
             if values[best] > values[rows[symbol]] + 1e-9:
                 rows[symbol] = best
+                of_row = held[best]
+                read[there] = letters[(best - text.turns[there]) % PLACES]
                 moved = True
     return rows
+
+
+def language_of_rows(text: Text, read: np.ndarray, letters: np.ndarray, there: np.ndarray) -> np.ndarray:
+    """
+    [row] the part of the language score that the places `there` (those of one symbol) take part in, were the symbol
+    on that row: the start of a line, the pair with the letter before, the pair with the letter after (once, when
+    the letter after is the same symbol).
+    """
+    last = len(read) - 1
+    new = letters[(np.arange(PLACES)[:, None] - text.turns[there][None, :]) % PLACES]
+    at = np.full(len(read), -1)
+    at[there] = np.arange(len(there))
+    starts = text.starts[there]
+    before = np.maximum(there - 1, 0)
+    same_before = at[before] >= 0
+    letter_before = np.where(same_before[None, :], new[:, np.maximum(at[before], 0)], read[before][None, :])
+    out = np.where(starts[None, :], LOG_UNI[new], LOG_BI[letter_before, new]).sum(1)
+    after = np.minimum(there + 1, last)
+    counted = (there < last) & ~text.starts[after] & (at[after] < 0)
+    return out + (LOG_BI[new, read[after][None, :]] * counted[None, :]).sum(1)
 
 
 def letters_climbed(text: Text, rows: np.ndarray, letters: np.ndarray) -> np.ndarray:

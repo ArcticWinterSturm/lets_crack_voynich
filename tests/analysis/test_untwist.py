@@ -75,3 +75,21 @@ def test_latin_on_a_row_in_a_secret_order_is_read_back(planted):
 
     assert found.score >= untwist.scored(text, row_of, np.argsort(order)) - 1e-6
     assert float((found.letters[found.places(text)] == letters).mean()) > 0.9
+
+
+def test_the_part_of_the_score_a_symbol_takes_part_in_moves_as_the_whole_score(planted):
+    text, _, _ = planted
+    rng = np.random.default_rng(4)
+    rows, letters = rng.integers(untwist.PLACES, size=SYMBOLS), rng.permutation(untwist.PLACES)
+    read = letters[(rows[text.symbols] - text.turns) % untwist.PLACES]
+    for symbol in (0, 7, 23):
+        there = np.flatnonzero(text.symbols == symbol)
+        part = untwist.language_of_rows(text, read, letters, there)
+        whole = []
+        for row in range(untwist.PLACES):
+            tried = rows.copy()
+            tried[symbol] = row
+            new = letters[(tried[text.symbols] - text.turns) % untwist.PLACES]
+            whole.append(untwist.LOG_UNI[new[text.starts]].sum() + untwist.LOG_BI[new[:-1], new[1:]][~text.starts[1:]].sum())
+
+        assert part - part[0] == pytest.approx(np.array(whole) - whole[0])
