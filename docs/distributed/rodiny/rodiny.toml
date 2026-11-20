@@ -1898,6 +1898,17 @@ remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadra
 agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
 
 [[family]]
+id = "untwist_sweep"
+pattern = '^untwist_sweep_\d{4}$'
+title = "untwist sweep · through the battery"
+description = "every rule of a turning wheel whose turns are seen in what is written (the rules of state_sweep and state_more with no autokey on the plain letter) and every cut of a word with no rule: the text is untwisted into places of the row with no order of the alphabet assumed (which row of the table a symbol stands on is searched, scored by the bigram of Latin and the channel of homophones), against the words of a line in another order and with held-out Latin laid on the row in a secret random order; what stands above its nulls goes through the battery of tests (box.battery: A, C, d1, d2, E) and the Latin its solver reads is kept"
+writeup = ""
+status = "reads"
+note = "scripts/analysis/slovo/untwist_sweep.py (run / jobs / summary / battery) over scripts/analysis/slovo/untwist.py and box.battery; jobs data/untwist_sweep_jobs.txt, names untwist_sweep_NNNN, a job takes its pieces (a cut, a rule) and runs the battery on its first piece and its planted Latin whatever the margin. Read out by untwist_sweep.py summary: the pieces above their nulls, the tests of the battery and the text it read. Replaces the reading of reader_sweep, state_sweep and state_more for the rules with visible turns: those scored a fitted table with the alphabet in its order and kept no text."
+remotefox = "„od toho mame nejaky ty gradient descent baterie testu a dalsi veci co umi vystupy odprehazet“; „jak doprdele poznate ze jste neco nasly nebo ne?“; „jakoze k cemu je teda cely beh toho co ted resi pool?“; „tohle zapis do skillu jakoze se ma pouzivat pokazdy kdyz zkousime neco bruteforcovat tve. napis controlleru at vsechno z poolu vyhodi a pak se zkoordinuj s controllerem a druhou agentkou at se ty veci ze vcera a dneska daj do poolu znova s timhle“ (20. 11. 2026)."
+agent = "Agentka kola 20. 11. 2026, vše osa hledání: stav je pootočení celé tabulky o místa řady o 17 a je vidět v napsaném; vlastnosti slova, úseky a řezy slova ze state_sweep a state_more; jedno pravidlo na celý text; latina (řešič a slovník baterie jsou latinské); síto před baterií 0,05 bitu na symbol nad lepší ze dvou nul; hledání řádků šplháním z náhodných startů (u pravidel s málo polohami nemusí stačit, řekne to zasazený text kusu)."
+
+[[family]]
 id = "state_more"
 pattern = '^state_more_\d{4}$'
 title = "state more · two discs, two rules"

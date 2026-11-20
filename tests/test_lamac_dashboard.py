@@ -355,6 +355,7 @@ FAMILY_SAMPLES = {
     "reader_sweep": ["reader_sweep_0000", "reader_sweep_0262"],
     "state_sweep": ["state_sweep_0000", "state_sweep_0630"],
     "state_more": ["state_more_0000", "state_more_1318"],
+    "untwist_sweep": ["untwist_sweep_0000", "untwist_sweep_1200"],
     "dial_sweep": ["dial_sweep_0000", "dial_sweep_0199", "dial_sweep_grow_0007", "dial_sweep_null3_0150", "dial_sweep_chain_0011"],
     "short_programs_w5abz": ["short_programs_w5abz_f58r_0000", "short_programs_w5abz_f66r_0017"],
     "short_programs_w4rotpara": ["short_programs_w4rotpara_1-2-34_0000", "short_programs_w4rotpara_12-3-4_0011", "short_programs_w4rotpara_1-23-4q_0002"],
