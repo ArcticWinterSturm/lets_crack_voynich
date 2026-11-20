@@ -1,0 +1,30 @@
+cut:Pbt|Baicy none score -4.3274 nulls [-4.3292, -4.3348] planted back 0.0058
+  C_latin: text -3.4872, nulls [-3.5436, -3.5705, -3.5963, -3.542, -3.5275, -3.5272]
+  E_covered: text 0.5600, nulls [0.5648, 0.5281, 0.5521, 0.5699, 0.5762, 0.5704]
+  E_bits: text -5.2492, nulls [-5.1836, -5.3604, -5.3594, -5.2284, -5.3062, -5.0594]
+  d2: text 0.7157, nulls [0.6157, 0.7753, 0.7809, 0.7899, 0.6888, 0.8326]
+  A_latin: text -867.5583, nulls [-977.3773, -1072.6536, -901.8327, -1002.0573, -994.6773, -981.7365, -926.4431, -988.4315, -1076.2726, -1070.3358, -1018.1367, -989.5097, -1069.9338, -1014.808, -1055.8068, -1006.5058, -1017.448, -915.8404, -1033.7773, -1067.3841, -1079.6839, -1002.8999, -927.4607, -938.3727, -990.1917, -993.4542, -950.3543, -1059.7141, -973.4621, -958.1027, -1032.4051, -1013.5382, -922.5555, -1017.3696, -1070.5832, -1093.7802, -1033.5261, -1037.4332, -926.7382, -1037.3997]
+  key: 1:o 2:s 3:e 4:f 5:r 6:g 7:b 8:c 9:a 10:l 11:m 12:i 13:t 14:n 15:d 16:p 17:u
+  reads: bis e l apo t obit imo n ac et e boli se r i r i t i mari sile la rare la r i g o to nari tu loti m at ana n a p a nata p i seni g o di p a me si r oro r ori t i maro la mus i g o tu si malo timor ad amarus u le dolet u se n u b ad e m oro r ope di g u do l ad i do d idem a parati mi tu n ad i lana ge p ima n ad es et at in i tutum in ad id i titus et e da r opo pati si timida r ori t ima do de d 
+  planted Latin in the same cut: letters back 0.186, E_covered 0.5457, nulls [0.5665, 0.525, 0.5172]
+  planted reads: a r usu dat es ubi c erimus ad at en u b u m i pete ci si si te ce di b e li m emi tota date bos e mus et e ne g ara rege b i c ago re de lis in o raro no rus inane n a r u li siculo ni nare da con u 
+front,ending one.sum.page.6@a+one.sum.page.6@b score -5.9975 nulls [-6.2322, -6.2556] planted back 1.0
+  C_latin: text -4.4691, nulls [-4.7647, -4.7445, -4.7658, -4.7407, -4.774, -4.7417]
+  E_covered: text 0.4178, nulls [0.3933, 0.3966, 0.4267, 0.4527, 0.416, 0.4316]
+  E_bits: text -6.1552, nulls [-6.3697, -6.2038, -5.7122, -5.869, -6.0762, -5.8209]
+  d2: text 0.5642, nulls [0.5653, 0.5845, 0.5664, 0.5957, 0.5755, 0.607]
+  A_latin: text -1618.5531, nulls [-1708.9587, -1746.1235, -1668.4554, -1657.5125, -1792.2769, -1777.0694, -1642.1358, -1694.6462, -1752.4709, -1696.4217, -1789.7903, -1752.8896, -1749.8908, -1764.1174, -1741.7618, -1740.2157, -1699.2705, -1821.2935, -1599.6744, -1717.2659, -1820.9714, -1625.6805, -1783.2085, -1747.813, -1679.7272, -1725.791, -1769.7818, -1749.4747, -1659.8984, -1765.9954, -1717.2246, -1653.9812, -1775.2084, -1755.8639, -1684.6213, -1769.1089, -1653.4086, -1847.0516, -1620.7972, -1902.5304]
+  key: 1:s 2:u 3:r 4:e 5:n 6:e 7:m 8:i 9:l 10:i 11:d 12:a 13:t 14:o 15:c 16:a 17:u
+  reads: ter ii uocem as un c a te lu a ui caue do n i de r l ad in une a ui me r c a a e ne ales uide ni a ei t iter u o manu o ue celi sui d c a ceci r ir uitem t n ei c a mem l id i te ria i oua mi tu se au ama da o t iu s mi mem t s la uilia e art r ua tam is d ima r in ei u o male r u sue ue de n ei time r u o celi r u ad ac a ris d r eo tuae aue ui te mi ou sca du le ali nastale sol c s uel ori m t s
+  planted Latin in the same cut: letters back 1.000, E_covered 0.7371, nulls [0.4554, 0.4533, 0.4565]
+  planted reads: in hoc libro contenta cui liber dici tur secretum secretorum a ris toti lis siue liber d e regimine principum regum e t dominorum considera n dum est c u o d trans lator huius l i b ricon u en i en c 
+cut:PbtB|eaidy none score -4.4662 nulls [-4.4784, -4.4963] planted back 0.1896
+  C_latin: text -3.5380, nulls [-3.5143, -3.6113, -3.6284, -3.5528, -3.565, -3.6204]
+  E_covered: text 0.6051, nulls [0.5649, 0.5774, 0.5609, 0.5716, 0.5334, 0.5571]
+  E_bits: text -4.9639, nulls [-5.1102, -5.3923, -5.3013, -5.3678, -5.1366, -5.4956]
+  d2: text 0.7663, nulls [0.6798, 0.7494, 0.7157, 0.7112, 0.6888, 0.7326]
+  A_latin: text -404.0436, nulls [-413.7684, -415.3646, -465.8129, -428.1067, -443.2199, -402.8754, -403.2698, -498.9447, -449.8743, -413.6362, -469.4167, -427.6056, -410.9242, -467.6471, -483.2647, -413.6761, -416.2467, -359.006, -454.8792, -456.5982, -482.1881, -370.8268, -453.0616, -453.5829, -435.5584, -373.4379, -495.9359, -413.7198, -411.272, -451.7832, -417.1891, -449.2305, -433.2831, -488.4788, -482.6212, -371.6378, -439.593, -343.4667, -359.7267, -380.8397]
+  key: 1:t 2:l 3:r 4:g 5:d 6:n 7:u 8:b 9:e 10:c 11:m 12:a 13:o 14:i 15:p 16:s 17:t
+  reads: posite c emi p u m ob e b e do m ac o li situ t ano roris il il ere r i le c o de male rome com ore me de b e ce de me ci si b a bati cor a si rare re r in ore ra l eris a b amas ore le more re tere das uti cal in o si la p et ac ore c egit a bati l et u c at i t ire de reno r ama leti le b e b a d ore d et i si nemo lino nari do t i tu n ano si nate de cece misi mori te d or imo r etati t in eme 
+  planted Latin in the same cut: letters back 0.076, E_covered 0.5622, nulls [0.5144, 0.5626, 0.5219]
+  planted reads: date li me sol ore nate l o di me situ lu tota c ita t ore nis u p os ore su re ne di de lu motu lati ci nec a macis ur i m ima sur or u p i nam animal ore m in ita t oro le l o niti b a rite nit o mo

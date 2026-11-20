@@ -1,0 +1,128 @@
+untwist_sweep untwist_sweep/1: 33652 pieces of 33652 in 601 checkpoints, 0 unfinished; the planted Latin came back (>= 0.9) in 21466; the battery saw 799
+the text above the better of its nulls, bits a symbol: median +0.0033, the most +0.2634; 81 pieces at 0.15 and more
+the planted Latin through the battery (601 jobs): letters inside Latin words 0.33 to 0.66
+
+the pieces by the text above its nulls (planted Latin came back)
+  piece                                                        above    back    the battery: C z, letters inside Latin words (z)
+  start,end one.sum.line.8@a+one.sum.line.8@b                +0.2634  1.000   +2.7, 0.49 (+2.2)
+  front,ending one.sum.page.6@a+one.sum.page.6@b             +0.2347  1.000   +29.1, 0.45 (+34.4)
+  front one.sum.line.14+gallows_place.last.line.2            +0.2216  1.000   +3.3, 0.34 (+1.1)
+  front,ending one.sum.line.15@a+one.sum.line.15@b           +0.2087  1.000   +5.4, 0.44 (+0.2)
+  start,end one.sum.line.4@a+one.sum.line.16@b               +0.2086  1.000   +1.0, 0.42 (+0.2)
+  start,end one.sum.line.7@a+one.sum.line.11@b               +0.2085  1.000   +2.2, 0.42 (+2.8)
+  start,end one.sum.line.4@a+one.sum.line.4@b                +0.2077  1.000   +19.8, 0.45 (+22.6)
+  front one.sum.line.11+ends_y.last.line.16                  +0.2038  1.000   +7.5, 0.35 (-1.6)
+  front,ending one.sum.line.2@a+one.sum.line.4@b             +0.2006  1.000   +18.9, 0.43 (+0.6)
+  front one.sum.line.14+i.last.line.10                       +0.1989  1.000   +1.4, 0.30 (-21.6)
+  front one.sum.line.8+a.last.line.3                         +0.1984  1.000   +2.1, 0.37 (+5.2)
+  front one.sum.line.12+e.last.line.14                       +0.1954  1.000   +3.9, 0.32 (+5.1)
+  front one.sum.line.9+ends_y.last.line.2                    +0.1928  1.000   +1.5, 0.34 (+0.4)
+  high,end one.sum.line.5@a+one.sum.line.10@b                +0.1910  1.000   +47.1, 0.44 (+0.4)
+  front one.sum.line.3+ends_y.last.line.12                   +0.1904  1.000   +1.6, 0.32 (-0.7)
+  core one.sum.line.8+e.last.line.7                          +0.1894  1.000   +7.7, 0.32 (-0.4)
+  front one.sum.line.5+gallows.last.line.15                  +0.1855  1.000   +10.0, 0.35 (+2.6)
+  front one.sum.line.9+signs.last.line.9                     +0.1848  1.000   +10.8, 0.33 (+6.3)
+  core one.sum.line.3+signs.last.line.3                      +0.1832  1.000   +3.1, 0.34 (-3.1)
+  high,end one.sum.line.10@a+one.sum.line.14@b               +0.1826  1.000   +22.3, 0.45 (+17.9)
+  front one.sum.line.16+a.last.line.5                        +0.1816  1.000   +0.5, 0.36 (+4.2)
+  front,ending one.sum.line.11@a+one.sum.line.16@b           +0.1799  1.000   +0.8, 0.40 (+0.1)
+  front one.sum.line.2+first_place.last.line.15              +0.1780  1.000   +1.5, 0.32 (-6.9)
+  front one.sum.line.7+ends_y.last.line.11                   +0.1768  1.000   +5.6, 0.35 (+1.6)
+  start,end one.sum.page.11@a+one.sum.page.6@b               +0.1765  1.000   +6.6, 0.44 (+6.8)
+  start,end one.sum.line.9@a+one.sum.line.8@b                +0.1765  1.000   +57.1, 0.49 (+2.7)
+  front one.sum.line.8+e.last.line.7                         +0.1730  1.000   +0.2, 0.33 (-3.9)
+  front one.sum.line.3+ends_y.last.line.15                   +0.1728  1.000   +9.1, 0.32 (+2.9)
+  front one.sum.line.11+a.last.line.8                        +0.1727  1.000   +23.9, 0.36 (+0.7)
+  front one.sum.line.4+gallows.last.line.16                  +0.1701  1.000   +0.7, 0.34 (-0.9)
+  front one.sum.line.6+ends_y.last.line.6                    +0.1682  1.000   +0.4, 0.30 (-13.1)
+  start,end one.sum.line.6@a+one.sum.line.12@b               +0.1677  1.000   +2.5, 0.41 (+0.6)
+  front one.sum.line.9+e.last.line.1                         +0.1669  1.000   +0.1, 0.33 (+45.9)
+  core,ending one.sum.line.2@a+one.sum.line.14@b             +0.1654  1.000   +1.8, 0.39 (-0.5)
+  start,end one.sum.line.6@a+one.sum.line.14@b               +0.1649  1.000   +5.7, 0.41 (+7.8)
+  high,end one.sum.line.4@a+one.sum.line.11@b                +0.1649  1.000   -0.1, 0.44 (+9.4)
+  front one.sum.line.6+gallows_place.last.line.9             +0.1646  1.000   +2.2, 0.33 (+2.8)
+  front,ending one.sum.line.4@a+one.sum.line.16@b            +0.1641  1.000   +3.3, 0.38 (-0.7)
+  front one.sum.line.10+gallows_place.last.line.2            +0.1641  1.000   +0.4, 0.32 (-0.6)
+  start,end one.sum.page.12@a+one.sum.page.12@b              +0.1623  1.000   +44.0, 0.48 (+1.8)
+
+what the battery read in the pieces it saw and whose planted Latin came back, by the letters inside Latin words
+  start,end one.sum.line.9@a+one.sum.line.8@b: {'A_latin': [-1811.6036, -1.45], 'C_latin': [-4.1575, 57.06], 'd1': [0.9921, nan], 'd2': [0.6059, 3.1], 'E_covered': [0.4874, 2.74], 'E_bits': [-5.5687, 0.27]}
+    ire r et iris stas ni risi uis asinum i et acer ira s ac e si au stili i mors sat a at ei uni ui ne i nec et in e uir auri cas amore o te tiua t usti ii u u reso et o sic e r iu in ui et nes ei as ut a i ce ne uas uni cis at a in iui reci m ano le in et i les ita u u sta e e cere tele l o i mane sum
+  start,end one.sum.line.8@a+one.sum.line.8@b: {'A_latin': [-2445.7224, -4.17], 'C_latin': [-4.3138, 2.73], 'd1': [0.9989, nan], 'd2': [0.5631, -3.78], 'E_covered': [0.4861, 2.16], 'E_bits': [-5.8061, 53.45]}
+    au imis ire n p o an et uiui per m p olim a amo c emi ce sene n a iu ouo an il i rite o a o li ut di pone iri canem e muse m uoce per ac a o misit et en ut a i ut la da o mi se ce mitem u o et d opo a e d sue ur in id es t n ara nit eo i t di li uere de m u u meta re mane sen u oui eo liuide da a le
+  start,end one.sum.page.12@a+one.sum.page.12@b: {'A_latin': [-1280.0808, 1.24], 'C_latin': [-4.4445, 44.0], 'd1': [0.9977, nan], 'd2': [0.5788, -0.48], 'E_covered': [0.4836, 1.76], 'E_bits': [-5.8228, 1.98]}
+    a catus r et a re suo un uilem uie do tam i a caro c iu o de mun ui data c uola ne lu o ea mem ad un u o uera sui u sim c o momi m uide ii r o litus ue mate dei r meo ui nuci tam ua r o c ira n eneo a tus de r et a re ad tuo de n et eo c id ir una n diu e l ad amen ei i a re d et unita t uili m uni 
+  front,ending one.sum.line.11@a+one.sum.line.7@b: {'A_latin': [-1483.5828, 1.58], 'C_latin': [-4.7592, 1.24], 'd1': [0.9865, nan], 'd2': [0.5158, 0.59], 'E_covered': [0.4535, 2.01], 'E_bits': [-5.8216, 2.68]}
+    niti m u ei ne e c t au o au amica d tue tra uis t m ut r merum eis uen o i a te u sene etc te e uenio o c tam u u s n anisi et a re n ii uti c sen et sese ano is s te c ea te u s r t m et s n d s te o niti u reten u ei an t me ne n a r semet no i otio ceu e uie u et ira mee se te an tenuit in r cc 
+  front,ending one.sum.page.6@a+one.sum.page.6@b: {'A_latin': [-1618.5531, 1.44], 'C_latin': [-4.5071, 29.13], 'd1': [0.9989, nan], 'd2': [0.5912, nan], 'E_covered': [0.4516, 34.4], 'E_bits': [-6.046, 0.12]}
+    ter a au o celi sum ci tenui u ac iue do m ad e r ni da mum ei uale r c ii e me in esu ad ema i ea tate r u olim u o ue cena sua d ci ceca r arua te l t mea ci le l n ad a ter a i a oui latus ei uili di o t au s la le l t s ni uana i ei r t r uiti las d ali r a mea u o line r u sue ue de mea tale r 
+  high,end one.sum.line.10@a+one.sum.line.14@b: {'A_latin': [-1288.8537, 1.88], 'C_latin': [-4.6269, 22.31], 'd1': [0.9876, nan], 'd2': [0.5822, 11.63], 'E_covered': [0.449, 17.85], 'E_bits': [-6.1611, 129.03]}
+    ueri p opo si o tus in id u u o i ei u o il ci ua uisu u u s seua soni di mea m l r c r uen u pica ni roma i s o p in s se s d et iri t iu o o l uua tis a uue rosa nodi nili p t ir s tis lu u se et a eo momi ui cal u u s a eis u ne un s se r et r n id il ii u u la l o u et a si se e se rosa de cum i
+  start,end one.sum.line.4@a+one.sum.line.4@b: {'A_latin': [-597.7194, 6.12], 'C_latin': [-4.5911, 19.81], 'd1': [0.9989, nan], 'd2': [0.5101, 5.4], 'E_covered': [0.4471, 22.63], 'E_bits': [-5.8586, 3.6]}
+    te o m asini r c r eo ea u se e d c t c mi diu i s uero ne di r u suo d et ite u l s li ce lu rea et uie l de ce ira r t si si o i o e leo uide d r t i e r iue du n u o e ad i t iu cus s r i ea r o dedi situm iiii ut un ua e r i c id il ait u oui u ut ea e secum u o c u de e e se oro nis u ouo et ut
+  high none: {'A_latin': [274.0472, -0.48], 'C_latin': [-4.2729, 0.71], 'd1': [1.0, nan], 'd2': [0.7662, 0.0], 'E_covered': [0.444, 1.02], 'E_bits': [-5.9194, 4.17]}
+    ci eos c s d ros ou in n tu ui u u u u u o o seu s c sus l rem se i h uae ui u u u ut u u u ui usi u usu u auri e l uti e c acu o caua ua la au r ut u se au r u su p ait s et tu la a t t ita c o e si sua c u sua a at si ui u i sua l i uti a o m t ma e e id n s a a mi as ut a as c t ut iii t s at ut 
+  front,ending ends_y.sum.line.3@a+ends_y.sum.line.9@b: {'A_latin': [-1345.4999, 1.32], 'C_latin': [-4.5306, 21.9], 'd1': [0.9797, nan], 'd2': [0.518, 2.36], 'E_covered': [0.4413, -6.34], 'E_bits': [-5.9463, -0.56]}
+    i metu te mi m n uiro di r mi su c s t n c in i id ac ouo cina nam emi de uis i cepe mi et auis es si si u in amo d tui si a eis c ni tu c p ni ac o ue d id i ut at et s c p n u o ceu i mero d tuta t s n ii in un d s s i muta m et anim t aede d san u c u sicci i c a id i si sono ue diu t ita i ac ai
+  start,end one.sum.line.16@a+one.sum.line.11@b: {'A_latin': [-1642.8811, -0.52], 'C_latin': [-4.9693, 1.69], 'd1': [0.9932, nan], 'd2': [0.5124, 0.97], 'E_covered': [0.4405, 3.08], 'E_bits': [-6.1208, 2.13]}
+    e r t ipse t eia uae ama u ut rata iu ui ci e nus a mea ora m u ei ir t t a ua am et p a ac a o iii a i ira te o ipse e et ea es s au u uera n uia eis te eam ter m iura u o a e o i eo asa mee et ii ut est s una ii t am s ni a o e a uero m sua ii me sat i ei i uir n ara i o ea n se arte r sui es at t
+  high,end one.sum.line.4@a+one.sum.line.11@b: {'A_latin': [-1659.5144, -0.32], 'C_latin': [-4.9288, -0.05], 'd1': [0.9831, nan], 'd2': [0.4932, 4.32], 'E_covered': [0.4404, 9.38], 'E_bits': [-6.0429, 4.32]}
+    a o ita iua a eu et ea i ima id o o t r o est a c t c in si ac i sic et ei imo a i suus t s sit r t momi s dote n t ait uas o si uia i c r s n n ua a e eo n ais sume ci t d immo u m eo uas in iis asse c ii at a a ou me s c t n t t ac i ei at i ius semini m s m c ua u men cun ci t ni a usum eciam d a
+  start,end one.sum.page.11@a+one.sum.page.6@b: {'A_latin': [-1459.249, 1.5], 'C_latin': [-4.7619, 6.62], 'd1': [0.9831, nan], 'd2': [0.4865, nan], 'E_covered': [0.4364, 6.85], 'E_bits': [-6.185, 3.8]}
+    e se tela re r ii en n oro n ei eia colera da cetera mi dum at tu di t t s o d ad cio i os le ii ros u di iu d eam da u uim am t uile riso c e nos uii oui ra con o tu de n art t a ii mumia tum une n a ne mem s se re r il loci de cece iii o a il te at re d ero ture nec asari c ei culi uide ue r u da 
+  high,end one.sum.line.5@a+one.sum.line.10@b: {'A_latin': [-1470.5317, 1.26], 'C_latin': [-4.7248, 47.15], 'd1': [0.9842, nan], 'd2': [0.4786, -0.55], 'E_covered': [0.436, 0.39], 'E_bits': [-6.2254, 0.07]}
+    t i minas ua r l le la uir e eu s ore s or me eis o cus e c ei o i la le l o sis la il m uile lane re n usis n in oro au cui ur se e ac a e ue ea r ac l s n itali uan ero e et ra i oro cas naui r iui la l ire ni c le c ei o ce dati mos uir r un d imo se sui o e lane mi cado iu ali pon s limo re sue 
+  front,ending one.sum.line.15@a+one.sum.line.15@b: {'A_latin': [-1224.2294, 1.2], 'C_latin': [-4.4843, 5.44], 'd1': [0.9989, nan], 'd2': [0.5473, -0.75], 'E_covered': [0.4355, 0.19], 'E_bits': [-5.8453, -0.22]}
+    le rima t una n uti t in u o de sed iue sol di to n et i cuti o dedi uice r laci li o et a e m o aede cis do mule n s t in i c a e si li dare m nati t ioue i o i ere lis o t c a celo nit in et a eu ea ea n u o uer uenio i c a de lite t r o at i o si des ara duc ueni tenet eo i ei o ut una iri ros ir
+  front,ending one.sum.line.2@a+one.sum.line.4@b: {'A_latin': [-1600.6276, -0.49], 'C_latin': [-4.839, 18.91], 'd1': [0.9876, nan], 'd2': [0.5135, 6.97], 'E_covered': [0.4346, 0.56], 'E_bits': [-6.1174, 0.23]}
+    a a ledit le m s r odit i o ite o e ea i eo ue mi es usti usum ue e notis si u c u ce du mola o aue des ei t su re ne uir eneo ei eu s a iii a de li t cum ad ite noe i ea e reus t sui t ceno rum iua u eua eo t uili o c ue u ea eu se duri te nato o is eis s u et iu eum u nuda d in ita u at i t ii a i
+  core one.last.page.14: {'A_latin': [201.7124, -0.13], 'C_latin': [-4.5259, 3.49], 'd1': [1.0, nan], 'd2': [0.6234, nan], 'E_covered': [0.428, 58.34], 'E_bits': [-6.2371, 0.94]}
+    sta cau s n u c a a ei o o me uiue uue p da e un c sus r u c n scia ut cui ue eum uue ui uan ue se ut uni e rum i eat ce p ut ut ut c t t unum uae tu u u su pti m sem lu r t t l mi l t c a es in ut cus ut t t m si uie in ut r iu li t a o l o te eia os t to i t au m t t s c mel iii m s t mum c t nisi
+  core,ending one.sum.line.1@a+one.sum.line.4@b: {'A_latin': [-1828.3674, -1.56], 'C_latin': [-4.8221, 2.76], 'd1': [0.982, nan], 'd2': [0.4966, 1.26], 'E_covered': [0.4249, 3.6], 'E_bits': [-6.3763, -1.11]}
+    ani cis sca am pur n c at c uno a r m s n eo i a me mi pio r si cui at ut s ens or r duc r eo u s t t c tis ea u o dis or reuma e e eu euum u s m ui ori sic i cor i c at tuae m n or reum i p i c r pre u ci ere uim in a at p e e c r i i c u de u u c re acuere a a at s et t a te ter p p d ris oris ses
+  start,end one.sum.line.7@a+one.sum.line.11@b: {'A_latin': [-1444.1502, 1.2], 'C_latin': [-4.8415, 2.21], 'd1': [0.991, nan], 'd2': [0.5259, 3.78], 'E_covered': [0.4248, 2.82], 'E_bits': [-6.3109, -1.17]}
+    uue u c d il cc r s tuo a uir eu o de du n u on u mi diu se c uua r un me ima eu a re da au s t nus sic eua te o cc di m cc s su se iri le e es re e te ue si u me ue ano ei t ore a e eua dii sicco e reis as aer s ne i cum li ci o cum e eum u es aue i en i oro u eo is ne emi uim uie ue e usu sis mure
+  start,end one.sum.line.4@a+one.sum.line.16@b: {'A_latin': [-1671.2181, -0.62], 'C_latin': [-4.8923, 1.01], 'd1': [0.9831, nan], 'd2': [0.5068, -0.6], 'E_covered': [0.4161, 0.22], 'E_bits': [-6.2111, -0.4]}
+    a et os t iui ei de iret ou le l in r carni r et o se ei duce a i e l o sit o c cen ii m c se a l ea uen etc a ros o iiii casu t l o si l in r ce c se iu etc t ni ce e r ouo l c a se no i o steti i es a r n ua usu c ros a e iuit di le aule iu c se e rus lite au r ce a i me lis u ei c in i c ac esus 
+  start,end one.sum.line.6@a+one.sum.line.14@b: {'A_latin': [-1502.106, 0.98], 'C_latin': [-4.6952, 5.68], 'd1': [0.9865, nan], 'd2': [0.455, -7.87], 'E_covered': [0.4138, 7.78], 'E_bits': [-6.0967, 0.34]}
+    m acu at at ero at et eu o nem n cc ii m sis a re r iu ei e ut as epi me no i m i sed a et r to da p i me mos e m s a rite u da ei c t r eo e es o m n s e uie ea te p e sepe m in n p e m uer s r iu ea e ut is in a p ali p is s a r i et u ea is m t t ait t i leue i o do a i o iu n a e et t uir at tu 
+  start,end one.sum.line.6@a+one.sum.line.12@b: {'A_latin': [-1363.1041, 1.79], 'C_latin': [-4.767, 2.54], 'd1': [0.9775, nan], 'd2': [0.455, -21.25], 'E_covered': [0.4119, 0.6], 'E_bits': [-5.9313, 0.75]}
+    mei uim in eo i iam ei sed aud diu u d ero i de r n ridet in ema ue iue da es iua mi o a a uiue a iu eo d e r iret et a l et n u ea r u sue c r o m d ad i o imum lia i e e iis r m diri r n si o et t c et se me ue siue en asa o e r is m u at ani c ei t m da u eo a son c e ne uas n n et imum la ei ue 
+  core one.last.page.10: {'A_latin': [143.0052, -0.02], 'C_latin': [-4.5307, -0.06], 'd1': [1.0, nan], 'd2': [0.6104, 0.0], 'E_covered': [0.4092, 6.0], 'E_bits': [-6.1022, 2.25]}
+    m p m o t c sem o t c ei o o ne uia e uae m g t uult sus p me c s eia a e ea i ue e ana u ea i ut r ue seu ea liu d ani uae tem c ea ea e o e ea lana tu eum a s ad e in su n rare e r n ire b c usi la e b asa e e en si a i e i la e p iari e cere eu uia o se e ei ea a ne est ne r ii in s en an b e eis
+  front,ending one.sum.line.11@a+one.sum.line.16@b: {'A_latin': [-1592.3244, 0.52], 'C_latin': [-4.98, 0.8], 'd1': [0.9887, nan], 'd2': [0.4403, -11.3], 'E_covered': [0.4046, 0.15], 'E_bits': [-6.3192, -163.12]}
+    a i mi u o i m r muta r u eo iui u me s s ne r r m ni rea tem t c a ii as r i c o p s n i si ei iu cari u es su u p ei r et nitri r tuo ni os en uana ui a o i mei ut erue seu iiii t u o is de as r ir te a o i as o si uis os iu u o a et e rea etc e m ua i e ori es iu mi a o i i edat da citur e r uti 
+  core one.last.page.12: {'A_latin': [136.2721, -0.51], 'C_latin': [-4.516, 5.54], 'd1': [1.0, nan], 'd2': [0.6753, 2.7], 'E_covered': [0.4031, 15.9], 'E_bits': [-6.2725, 3.95]}
+    tout l d s ob t l tui u un uti e ut eum p l at c r s t s o b t d s t iue ut ei tu uene tu ei t l c tus ut ueri a me ni au u rum due ue u m uue bene l aut b e se cui n san mem u u m ni m u c t a si ceu ce seu u un si ei u i ceu o i emi u to m oua a iu usu u o i uue n u u s r num ii in s une n c u o i
+  front,ending last_place.last.line.9@a+last_place.last.line.2@b: {'A_latin': [-1176.5536, 0.65], 'C_latin': [-4.5397, 3.93], 'd1': [0.9966, nan], 'd2': [0.4482, -0.3], 'E_covered': [0.3971, -0.46], 'E_bits': [-6.091, 0.28]}
+    enea id imo c o a p au ueri m u u se p t a p m r i a i ere a e es curta c at r t au to onera m uan u o ue com ad e p a me do manet ut u ci sue et es m ua rara si e r r anime te c m u o ue ue ci r o uera ci de do un la p ir r uene a in e di t te ara dis t auem o d t d c is tu cur r id ad oues i e r r
+  core signs.last.page.6: {'A_latin': [244.7233, 0.91], 'C_latin': [-4.8402, 0.76], 'd1': [1.0, nan], 'd2': [0.6623, 1.8], 'E_covered': [0.3969, 4.05], 'E_bits': [-6.4954, 29.1]}
+    m ni ei c u arce a aut tu c usu c s sem diu i on mum d o a ius a ea iii a s ais uisa i a uii u at i t i alis u at s m ii pio n a i ce c te ut o i uii t ii li uii ei ut ut tili i tu id ad u u ui p ii m s m si e iuda i a i at c id i iter ii t ii lu a cum i cia i c a o ii m etc t s cc s t iu uum a a it
+  core,ending one.sum.line.16@a+one.sum.line.8@b: {'A_latin': [-1797.7491, -1.3], 'C_latin': [-4.646, 2.42], 'd1': [0.9842, nan], 'd2': [0.4887, -0.76], 'E_covered': [0.3966, 0.32], 'E_bits': [-6.1066, -0.91]}
+    s com p n s t r n p ore m ama m s si a o i et uos e m in ite dum et de rara e une ur c est c alia u ei tui usi in c n l o do t r eo me r m te l ii e ei uti o e e e r de car utitur a ut c os ni te e do c ad ad id i as r ani s tur et un et in u o me cal an erat i e nil ii ita n ur ut l o e e deco eu p
+  high,end one.sum.line.1@a+one.sum.line.7@b: {'A_latin': [-1692.646, -1.39], 'C_latin': [-4.8942, 0.71], 'd1': [0.9854, nan], 'd2': [0.4921, 0.19], 'E_covered': [0.3948, 23.44], 'E_bits': [-6.1243, -0.27]}
+    o sui en ne ea a e in n r n n r u es o i eis uir uni i in mei a ad en i at m s re e e d ma ii a ei reus t tue r n s e mei m ue m s s a ii o te e e c s ne ei am iam ua ueneria t t s c t a am m ua i in m u ema aer ma i ara t uua uni et uim ano m du n t a aer m t a as sic nota uno u di in sua teneat u 
+  piece none: {'A_latin': [-600.1339, -0.72], 'C_latin': [-4.3508, 0.21], 'd1': [1.0, nan], 'd2': [0.5962, -4.84], 'E_covered': [0.3902, -70.15], 'E_bits': [-5.8848, 0.46]}
+    sue duo ra es at r t d r m s au mi et n os o sem s t m de m d et m d et r u o da e d ad et aue ab iu ora l te ad ad ore a i as aere da e tuus e b eme m p ue b m d ut r r u b a e ue mas meu d l at s ac i se c in u au si uua b eme iret os ruet et i utili l ere e nata ut r u u ea lini c o d t si ni en 
+  front,ending one.sum.line.9@a+one.sum.line.5@b: {'A_latin': [-1698.8155, -0.6], 'C_latin': [-4.9197, 16.42], 'd1': [0.982, nan], 'd2': [0.4561, -0.32], 'E_covered': [0.3882, 0.05], 'E_bits': [-6.2291, 0.47]}
+    e ad ad ir m uis ii r acta l n ac o o i eo n lu ui uiua diu ad r erit es es me e l di m le ii e ra iu si as id e id imo u ais et eo ue ii sol p to ni r u d se r iri ci ei uos s n mi due iua r suae iu ui ea eo est a o il n r i o ut c tem r uale i t c si e sic a sal s s i t n a r m una o e ei rite ore
+  core,ending one.sum.line.2@a+one.sum.line.14@b: {'A_latin': [-1571.3002, 0.39], 'C_latin': [-4.8817, 1.76], 'd1': [0.9775, nan], 'd2': [0.4854, -0.65], 'E_covered': [0.3874, -0.52], 'E_bits': [-6.1261, -0.64]}
+    i anisi u ui du sua enea ani uiii o i sur se iu m est liu li suae u uti o de ur rure i t iuit tdet iu iu mi as mei r r eedem i ei uii eu c am nutu oua t n uua n ait u cau su u le ut m s t d m n uti t s r t te d i erue t le le r u l s et t dine n tra uel i cau se c u l m re r sua u at t ad t t t l ir
+  front,ending one.sum.line.2@a+one.sum.line.7@b: {'A_latin': [-1651.7948, 0.28], 'C_latin': [-4.9936, 12.31], 'd1': [0.9899, nan], 'd2': [0.4516, -0.22], 'E_covered': [0.384, 0.21], 'E_bits': [-6.3277, 0.47]}
+    ce ne e e e r c ii t t a e c at uue m iii c t iu n rei isti id i t r ut is as mi au seu tue et t m m ui ut de ii o uio en n ci cio is ce niue ce dum t a uii u et i a e ci c ea ui c a u aut risi c u c su n m m t d c d t n cum u ce ere id i ci c a o tu se nec caua m me cal m m cis a o e suo ne mi a e 
+  core one.sum.line.14: {'A_latin': [84.1497, -0.36], 'C_latin': [-5.0339, 1.53], 'd1': [1.0, nan], 'd2': [0.5065, -0.34], 'E_covered': [0.3832, 1.55], 'E_bits': [-6.5991, -0.45]}
+    ur cui ore r cur m ur ii t mee eis s a mei elle lu u c eat si a si iui i t re e uii me i eos r t au eia ei ir se e une a i au m sum e d n r de eum eu ou u a tatem r m uase s s ei ait u de ema es s r n ara e ue eme m re r t n r tue r lu uini su c a a uio u d uti t t tue u c me eos du r su dia n ui e 
+  front,ending one.sum.line.4@a+one.sum.line.16@b: {'A_latin': [-1615.4541, 0.11], 'C_latin': [-4.9334, 3.31], 'd1': [0.9831, nan], 'd2': [0.4392, -3.47], 'E_covered': [0.383, -0.7], 'E_bits': [-6.1366, 3.0]}
+    tue se lac c iui du da semi i en ce en et n et at as eo i cocus uti t de ei a rus t si idem se o i t i e du e ci l s s c in iuit nit n eo e in t t dies et ii eu ea un c a muri diu s etas l t ce da me se e ei tri se as t t cui a niti i t t lia ua m tres ut e e et o as es ira i a sit eu et ei uer ad u
+  front one.sum.line.6+e.last.line.12: {'A_latin': [197.6024, 0.27], 'C_latin': [-5.0876, 0.18], 'd1': [1.0, nan], 'd2': [0.6234, 0.67], 'E_covered': [0.3809, 26.04], 'E_bits': [-6.6596, 0.17]}
+    sci ur ue u eo e l te c r iu u s sui t s a a te c a i me ce os n tus as mee u ii o i a siru r n r at t r t a au l tu uiui s s etc o ara u ea u ui uocas uer s et a i o a ii m aer ma e e o i o at eum m se in m c si et es a r u c t e auro c ii es t m iuit l uue u u c ue uii et i t et a e et n r n u o i
+  start,end one.sum.line.16@a+one.sum.line.14@b: {'A_latin': [-1491.2687, 0.8], 'C_latin': [-4.999, 2.11], 'd1': [0.9854, nan], 'd2': [0.4797, -0.42], 'E_covered': [0.3802, -0.25], 'E_bits': [-6.2561, 0.05]}
+    i ea e diane is a uidue me ei r r il ne uie ue ac ei iui c ii eis n t c m ut t o l n di o i lu ei uie e eius u es d c u ceu eis se ui ci ei t mero u ea iis in ei ius m te sal c ne n sic et i se ualeo uiii ei lti l ita mi ei r uiii de u li liuii as et i e eo ei i tu id de lac in ei i ea usi at m m m 
+  front none: {'A_latin': [190.3722, 1.02], 'C_latin': [-4.5805, 19.37], 'd1': [1.0, nan], 'd2': [0.7143, 0.67], 'E_covered': [0.3777, 0.93], 'E_bits': [-6.5035, -3.04]}
+    c iure ce bo ces l il las t il l t t l h cen tene seu o do e d iob r d si t t t t as t l si b eis l est r sui u o la i n c r d t h ur b r l r or r s ut ase n r l ob c s ori a en a a sur r a a i a r c o dei es r c tes r r ra eis u l u es r u is am r s s as r du u b le r d ci res a r de d ab a ii uae 
+  core i.sum.page.3: {'A_latin': [70.4049, -0.92], 'C_latin': [-5.2863, 1.05], 'd1': [1.0, nan], 'd2': [0.4805, 0.67], 'E_covered': [0.3772, 10.01], 'E_bits': [-6.6901, 3.36]}
+    a e c tu l ria tui eas sur uit r ut r i ce lui imum a n ac ma i et sat i ur r tu tur t i u ea ur m r usti il i ei i m uas eis a e ne n o ni a i a eam ite ei i in tur ii r uii e e is ei eu ui celi m eis c o oua u l r l o l eruc t s c t i c m r mi uum a l annus l ii c l l lien u o o o e l i ea e m i s
+  core signs.last.page.7: {'A_latin': [76.572, -0.64], 'C_latin': [-4.7765, 60.83], 'd1': [1.0, nan], 'd2': [0.4805, 0.0], 'E_covered': [0.3769, 2.12], 'E_bits': [-6.391, 1.55]}
+    id cur l uel i uuas r u s dii id te c o ori do l ma m n li m uae ua at i e t a i e uita i e i ria ante ea p a e pari r n eo t l mi t t c t n ius t t s t r s ad o t ut t i auri r ui c a a is auis u u u alia ue mea i aule i et e r de n at i t d i c u c alie s s m at ce es a o a am c n dii c cur auis u
+  core one.last.page.5: {'A_latin': [228.6482, -0.71], 'C_latin': [-4.5453, 29.52], 'd1': [1.0, nan], 'd2': [0.6494, 2.02], 'E_covered': [0.3748, 1.81], 'E_bits': [-6.3692, 2.64]}
+    i g u u l r s acu leui t t n uti e ut eum m l ut c t s t s r c m p s mi u eam ei tu uene tu ei t l o tus ut a epi u p en i uua tum ra ea ea b a a e pene lu at ce se c a in s unde ra a d n id age u sic ea g es ea a an si ei u i c ea r i e dia e m d ma u ui ut s a a mi auena as t nudi i in s an en g a

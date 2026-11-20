@@ -262,8 +262,9 @@ def describe_summary(files: list[Path]) -> str:
         tests = piece["battery"]
         told = f"{tests['C_latin'][1]:+.1f}, {tests['E_covered'][0]:.2f} ({tests['E_covered'][1]:+.1f})" if tests else "not run"
         out.append(f"  {name:58s} {gain:+.4f}  {piece['planted']['back']:.3f}   {told}")
-    out.append("\nwhat the battery read in the pieces it saw, by the letters inside Latin words")
-    for name, piece in sorted(seen.items(), key=lambda one: -one[1]["battery"]["E_covered"][1])[:SHOWN]:
+    out.append("\nwhat the battery read in the pieces it saw and whose planted Latin came back, by the letters inside Latin words")
+    judged_pieces = {name: piece for name, piece in seen.items() if name in came_back}
+    for name, piece in sorted(judged_pieces.items(), key=lambda one: -one[1]["battery"]["E_covered"][0])[:SHOWN]:
         out.append(f"  {name}: {piece['battery']}\n    {piece['latin']}")
     return "\n".join(out)
 
