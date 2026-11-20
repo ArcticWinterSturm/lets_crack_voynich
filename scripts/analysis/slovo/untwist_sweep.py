@@ -20,6 +20,8 @@ A piece   untwist.searched on the text; on the text with the words of every line
           (untwist.judged_by_battery: A, C, d1, d2, E against the words of a line in another order) and the Latin
           the solver reads is kept; so is the planted Latin of the first piece, the whole way through.
           Every piece keeps the rows of its symbols, so the battery can be run on any piece later (`battery`).
+Margin    the text stands about 0.07 bits a symbol above its nulls with no rule at all (`core none`: the seam,
+          which every search sees); planted Latin stands 0.3 to 0.4 above. MARGIN lies between them.
 Read      `summary`: the pieces whose planted Latin came back, by what the text has above the better of its nulls; for those
           the battery saw, its tests and the text it read. A find is Latin one can read, with the tests of the
           battery far above their nulls (the planted text: about 0.4 bits a symbol above, 0.66 of the letters
@@ -66,7 +68,7 @@ NO_RULE = sweep.NO_RULE
 CUTS = ("core", "front", "unit", "core,ending", "front,ending", "start", "start,end", "high", "high,end", "piece")
 SCHEME_OF_THE_SWEEP = "cut:"
 NULLS = 2
-MARGIN = 0.05
+MARGIN = 0.15
 BACK = 0.9
 SHOWN = 40
 

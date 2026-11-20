@@ -73,7 +73,7 @@ def test_the_summary_ranks_the_pieces_and_shows_what_the_battery_read(tmp_path):
     out = family.describe_summary([path])
 
     assert "came back (>= 0.9) in 2; the battery saw 1" in out
-    assert "1 pieces at 0.05 and more" in out
+    assert "1 pieces at 0.15 and more" in out
     assert "ars longa" in out and "core one.sum.line.7" not in out
     other = tmp_path / "untwist_sweep_0001.json"
     other.write_text(json.dumps(dict(record, registration="s")))
