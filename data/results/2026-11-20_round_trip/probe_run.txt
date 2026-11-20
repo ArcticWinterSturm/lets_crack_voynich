@@ -1,0 +1,19 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+round_trip round_trip 1 registration d6f6c09745164606; steps 1,2: 2196 bases, 92 members each; part 0/400: 5 bases
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member gives back at least 0.95 of its letters, reads its own text in the manuscript's
+            shapes whole (about 1.00 of the words) and the battery reads its Latin: C and E over the words of a line
+            in another order by z >= 5.0, the Latin legible. Its text with the words of every page shuffled does
+            not stand (the state the word before left is gone and the plain text no longer runs across the words).
+  family    most members do not give their Latin back: two plain letters write the same piece at the same turn and a
+            reader with the same wheel cannot tell them apart. Of those that do, most read few words of the
+            manuscript (a procedure writes few of its words). A member that reads half of his four pages goes through
+            the battery; nothing is expected of it either way, and C and E a little above the null are the seam.
+planted q4+thread4+thread2+item|none|f0|aim:plain.q1|page: back 1.000, lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000; battery C_latin -3.233 z 560.0, E_covered 0.759 z 73.9
+q1+above+item|none|f0: 0 of 92 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; 266 s
+q3+below+bench2+sign|bench2|f0: 0 of 92 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; 289 s
+q2+find3+below+sign|sign_bench|f2: 0 of 92 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; 321 s
+q4+find3+opposite+item|sign_bench|f1: 2 of 92 members give their Latin back, the best of them reads 0.053 of his pages, 0 through the battery; 342 s
+q2+find4+find1+item|sign_bench|f1: 0 of 92 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; 355 s
+5 bases of the part, 355 s here; peak 188 MB

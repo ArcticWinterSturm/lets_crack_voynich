@@ -713,12 +713,27 @@ def read_from(ctx: Context, machine: core.Machine, start: int) -> tuple[float, l
     Raises:
         ValueError: Rules with a column or an aim under qokar: their quarter is the reading's choice (read()).
     """
+    return read_given(ctx, machine, [start] * len(ctx.page.first_word))
+
+
+def read_given(ctx: Context, machine: core.Machine, starts: list[int]) -> tuple[float, list[tuple[int, ...] | None]]:
+    """
+    As read_from, every section with its own start: section k starts with the beak on place starts[k] of the row (a
+    reader who holds the key of every section, round_trip.py).
+
+    Raises:
+        ValueError: Rules with a column or an aim under qokar, or a start for other than every section.
+    """
     c = machine.compiled
     if set(c.holes) != {"START"} or "qz" in c.program.inputs:
         raise ValueError("read_from reads rules whose only given is the start: no column, no aim under qokar")
+    if len(starts) != len(ctx.page.first_word):
+        raise ValueError(f"{len(starts)} starts for {len(ctx.page.first_word)} sections")
 
     text = ctx.text(c)
-    text.holes[:, c.holes.index("START")] = start
+    section_of_word = np.cumsum(ctx.page.text.seg_start) - 1
+    first_of_line = np.unique(ctx.page.text.line_of_word, return_index=True)[1]
+    text.holes[:, c.holes.index("START")] = np.asarray(starts)[section_of_word[first_of_line]]
     got = core.sections(machine, ctx.page.built.lattice, text, "best")
     words = [None if got.letters[t] is None or got.way[t] == -2 else got.letters[t] for t in range(len(got.letters))]
     return float(sum(got.section_value[first] for first in ctx.page.first_word)), words
@@ -837,6 +852,36 @@ def writer(universe: rd.Universe, bound: Bound, family: int, rules: Rules) -> co
 def eva(units: tuple[str, ...]) -> str:
     """A word of the wheel's units as it is written in EVA: a bench `[X]` is cXh, every other unit itself."""
     return "".join(f"c{unit[1]}h" if unit.startswith("[") else unit for unit in units)
+
+
+def chains_of_written(written: str) -> list[lattices.Chain]:
+    """
+    A word written in EVA (eva()) read back as the manuscript's words are (lattices.chains_of_spellings, bench units
+    too), with a numbered sign the wheel names with a letter after it one unit again: the row's 169v is the unit
+    `@169;v`, the envelope spells `@169;` and `v` apart and the word would not read back. No word of the manuscript
+    has a numbered sign.
+    """
+    chains = []
+    for chain in lattices.chains_of_spellings((written,), bench_units=True):
+        units, at = [], 0
+        while at < len(chain):
+            sign = chain[at][0][0][0] if len(chain[at]) == 1 and len(chain[at][0][0]) == 1 else None
+            after = numbered_with_letter().get(sign)
+            if after is not None and at + 1 < len(chain) and ((after,), False) in chain[at + 1]:
+                units.append((((sign + after,), False),))
+                at += 2
+                continue
+
+            units.append(chain[at])
+            at += 1
+        chains.append(tuple(units))
+    return list(dict.fromkeys(chains))
+
+
+@functools.cache
+def numbered_with_letter() -> dict[str, str]:
+    """The numbered signs of the row named with a letter after them (`@169;v`): the sign and the letter."""
+    return {unit[: unit.index(";") + 1]: unit[unit.index(";") + 1 :] for unit in st.Wheel().row if unit.startswith("@") and not unit.endswith(";")}
 
 
 def units_written(word: list[lattices.Chain]) -> tuple[str, ...]:

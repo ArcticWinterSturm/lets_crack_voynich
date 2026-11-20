@@ -1,0 +1,25 @@
+round_trip round_trip 1 registration d6f6c09745164606; control
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member gives back at least 0.95 of its letters, reads its own text in the manuscript's
+            shapes whole (about 1.00 of the words) and the battery reads its Latin: C and E over the words of a line
+            in another order by z >= 5.0, the Latin legible. Its text with the words of every page shuffled does
+            not stand (the state the word before left is gone and the plain text no longer runs across the words).
+  family    most members do not give their Latin back: two plain letters write the same piece at the same turn and a
+            reader with the same wheel cannot tell them apart. Of those that do, most read few words of the
+            manuscript (a procedure writes few of its words). A member that reads half of his four pages goes through
+            the battery; nothing is expected of it either way, and C and E a little above the null are the seam.
+planted member: q4+thread4+thread2+item|none|f0|aim:plain.q1|page
+(a) the planted text: back 1.000, lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000; battery C_latin -3.233 z 560.0, E_covered 0.759 z 73.9
+    the battery: {'A_latin': [-987.15, 2.12], 'C_latin': [-3.2333, 559.97], 'd1': [0.9912, nan], 'd2': [0.5028, nan], 'E_covered': [0.7592, 73.86], 'E_bits': [-3.7379, 60.41]}
+    it reads: uit trans tu lis se multa et aper c ius nam man cia non es t uerbum philosophicum nec g eo man cia nec celi man c i a nec in canta ciones carmen nec bene son an t hec et huiusmodi secundum racione ni p id ei res tamen p hi l os o p hic e c uas aristotile sint elle sit habent ueritatem philosophie un
+    {'trip': 0.241, 'parse': 1.585, 'battery': 249.098}
+(b) the same text, the words of every page shuffled: back 1.000, lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000; battery C_latin -3.845 z 0.8, E_covered 0.501 z nan
+    the battery: {'A_latin': [-1070.992, 0.46], 'C_latin': [-3.8445, 0.78], 'd1': [0.9912, nan], 'd2': [0.5028, nan], 'E_covered': [0.5008, nan], 'E_bits': [-5.7805, 0.77]}
+    it reads: s t i o p t t i lion emam magis in m u lu c t ac id ei r inge i cia c m s t d cum p o e li ira c irem an c latus modis ita o l o e uice e digni c libr oua r b uel s p o c u at i c os a i c a ter p se c cia rum n b i rum pro sto ce cutis t et m n tur ama r mem nec n t pri o tue et i cui b ciet h ema 
+  ok   back 1.000 >= 0.95
+  ok   parsed his pages' shape 1.000 >= 0.95
+  ok   the battery reads it: C and E z >= 5.0
+  ok   shuffled: C and E do not both stand
+control holds
+491 s on one core; peak 185 MB

@@ -3,6 +3,7 @@ import random
 import numpy as np
 import pytest
 
+from vm2 import lattices
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
@@ -255,6 +256,32 @@ def test_a_text_reads_back_from_the_start_it_was_written_from(world):
     assert all(word is not None for word in words)
     assert [len(word) for word in words] == [len(true) for one in made for true in one.truth[0]]
     assert value >= max(wr.read_from(ctx, machine, other)[0] for other in range(wr.FAMILY))
+
+
+def test_every_section_reads_back_from_the_start_it_was_written_from(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, st.Program("q4", ("thread4", "thread2"), "item"), "none")
+    plain = [int(x) for x in pl.latin_letters(600)]
+    rules = wr.Rules(turn="word", turn_step=1)
+    machine = wr.writer(universe, bound, 3, rules)
+    starts = [5, 40]
+    rows = [[3, 2, 4, 3], [2, 3, 3]]
+    made = [wr.write(universe, bound, 3, rules, [row], [[0] * len(row)], plain[k * 200 :], [start], random.Random(1), machine=machine) for k, (row, start) in enumerate(zip(rows, starts))]
+    ctx = wr.Context.of(universe, [one.sections[0] for one in made], [[0] * len(row) for row in rows])
+
+    _, words = wr.read_given(ctx, machine, starts)
+
+    assert [word for word in words] == [true for one in made for true in one.truth[0]]
+    assert wr.read_given(ctx, machine, [starts[0]] * 2) == wr.read_from(ctx, machine, starts[0])
+    with pytest.raises(ValueError):
+        wr.read_given(ctx, machine, starts[:1])
+
+
+def test_a_written_numbered_sign_with_a_letter_reads_back_as_one_unit():
+    chains = wr.chains_of_written(wr.eva(("o", "@169;v", "v", "@170;", "[t]")))
+
+    assert any(tuple(unit[0][0][0] for unit in chain)[:4] == ("o", "@169;v", "v", "@170;") for chain in chains)
+    assert wr.chains_of_written("ovd") == lattices.chains_of_spellings(("ovd",), bench_units=True)
 
 
 def test_read_from_refuses_rules_whose_quarter_the_reading_chooses(world):

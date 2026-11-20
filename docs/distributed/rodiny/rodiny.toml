@@ -1898,6 +1898,17 @@ remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadra
 agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
 
 [[family]]
+id = "round_trip"
+pattern = '^round_trip_s\d+_\d{4}$'
+title = "round trip · cipher of Latin · battery"
+description = "every short program with a state as a cipher: a program of 1 to 3 steps on one quarter x an operation (none, bench2, sign_bench) x the beak's family x a rule of the state (off; the beak aimed at the sign written, at where the piece lies, at the sign of the plain letter, each alone and with one place on / back after a word; the turn after a word alone) x the stretch (page, line); the member enciphers held-out Latin into the shape of three pages of language A and reads it back with the key (sieve 1: the letters given back), reads the manuscript back (sieve 2: the share of words it can write, on RemoteFox's four pages and samples of languages A and B, the words it cannot), and what passes both goes through the battery of tests (box.battery via untwist.judged_by_battery: C and E against the words of a line in another order) with the Latin its solver reads"
+writeup = ""
+status = "reads"
+note = "scripts/bruteforcers/short_programs/round_trip.py (list / run / jobs / summary / control / cost), the list of bases scripts/round_trip.json; jobs data/round_trip_jobs.txt (the first batch, programs of 1 and 2 steps, names round_trip_s12_NNNN) and data/round_trip_s3_jobs.txt (the second, 3 steps, round_trip_s3_NNNN), a job takes every N-th base of the batch with all its members and runs the whole path once on the planted member's own Latin (`planted` in the checkpoint). Read out by round_trip.py summary: the funnel, the best members by the words read, the battery by C and E, the words no member that gives its Latin back can write. Results data/results/2026-11-20_round_trip/."
+remotefox = "„hele takovej napad - co takhle zkusit vzit vsechny predstavitelny zpusoby pouziti iterativne, zasifrovat jimi latinu, hned ji zkusit desifrovat a pokud vyleze, zkusit to na voynichstine s baterii testu?“ a na plán agentky kola o třech stupních „ok“ (20. 11. 2026); „tohle zapis do skillu jakoze se ma pouzivat pokazdy kdyz zkousime neco bruteforcovat“ (20. 11. 2026). Krátký program o 1 až 3 krocích, zobáček mířený na napsaný znak nebo na otevřené písmeno a otočení po slově jsou jeho, jak je citují steps.py a wheel_rules.py."
+agent = "Agentka kola (plán 20. 11. 2026) a agentka okruhu 20. 11. 2026, vše osa hledání: tři stupně a jejich pořadí; práh okruhu 0,95 vrácených písmen (počítáno z napsaných, vypadlá písmena zvlášť jako lost) a práh rozboru 0,5 slov jeho čtyř stránek pro baterii; operace žádná / bench2 / sign_bench a pravidla stavu jako bench_sieve bez aim:random; úseky page (stav přes stránku z jednoho startu) a line (každý řádek od vlastního startu; jinak než line v bench_sieve); okruh na latině ve tvaru tří stránek jazyka A se známým startem (příjemce má klíč), rukopis čtený se startem, který vybere čtení; vzorky jazyků A a B po celých stránkách (aspoň 1 000 slov); baterie na jeho čtyřech stránkách, řádek = sekce, rozhodují C a E; první várka programy o 1 a 2 krocích, 3 kroky druhá."
+
+[[family]]
 id = "untwist_sweep"
 pattern = '^untwist_sweep_\d{4}$'
 title = "untwist sweep · through the battery"

@@ -793,8 +793,8 @@ def manuscript_pages(which: str) -> Pages:
 
 
 def written_pages(lines: bs.Lines) -> Pages:
-    """The pages of a written text, a word read as the manuscript's are (its EVA spelling into units, bench units too)."""
-    return pages_of([[(lattices.chains_of_spellings((written,), bench_units=True), page) for written, page in line] for line in lines])
+    """The pages of a written text, a word read as the manuscript's are (wheel_rules.chains_of_written)."""
+    return pages_of([[(wr.chains_of_written(written), page) for written, page in line] for line in lines])
 
 
 def pages_of(lines: list[list[tuple[list, str]]]) -> Pages:
