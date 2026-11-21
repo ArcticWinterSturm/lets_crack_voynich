@@ -15,11 +15,20 @@ Table     for a knife, a kind of piece and a rule: per place of the dial of the 
 Kinds     whole, before and after the line (cut.pieces under the rule), `on`: the sign the line lies on, by itself,
           and `around`: the item without that sign (RemoteFox 8 Nov 2026: "pokud jo, tak vynechas znak").
           The rule `both` leaves the reader a choice and is refused: what is cut must follow from the wheel.
+          `head` and `tail` cut by the sign under the line as steps.py's fixed cuts `before` and `after` do for the
+          thread (round_trip_prefix.py): from the item's start to that sign with it, and from it to the item's end,
+          the whole item when the sign is its last or first; between two signs the one whose middle is nearer. The
+          rule's `under` plays no part in them.
+Nearest   a line in the gap between two items cuts nothing, or (nearest=True, as steps.Wheel(aim="nearest") for the
+          thread; RemoteFox 3 Nov 2026: a human would not drop half the programs for where a thread happens to fall)
+          the nearer item as if the line lay on its edge sign: the first sign when the line falls before the item,
+          the last when after it, and that sign is then the sign under the line for every kind.
 """
 
 from __future__ import annotations
 
 import functools
+import dataclasses
 
 import numpy as np
 
@@ -31,7 +40,9 @@ PLACES = 68
 QUARTER = 17
 LAYOUT = "12|3|4"
 AROUND = "around"
-KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON, AROUND)
+HEAD = "head"
+TAIL = "tail"
+KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON, AROUND, HEAD, TAIL)
 Letters = knife.Letters
 Table = list[list[Letters | None]]
 Reach = list[list[frozenset[Letters]]]
@@ -54,18 +65,27 @@ def turns(dial: knife.Marker | None) -> np.ndarray:
     return (place_angles() - dial.angle) % 360
 
 
-def table(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> Table:
+def table(
+    blade: knife.Knife,
+    kind: str,
+    rule: cut.Rule,
+    marker_dial: knife.Marker | None,
+    ring_dial: knife.Marker | None,
+    nearest: bool = False,
+) -> Table:
     """
     [places of the marker's disc][places of the ring's disc] the piece of `kind` the knife cuts, None where the line
-    falls into a gap or cuts no such piece. marker_dial is the dial of the disc that carries the knife's marker,
-    ring_dial the dial of the disc of the ring it cuts; None for a disc that stands as drawn.
+    falls into a gap (nearest: onto the edge sign of the nearer item, module) or cuts no such piece. marker_dial is
+    the dial of the disc that carries the knife's marker, ring_dial the dial of the disc of the ring it cuts; None
+    for a disc that stands as drawn.
 
     Raises:
         ValueError: An unknown kind, the rule `both`, a dial on another disc than the one it is to set, or a dial
             for the disc that carries the row.
     """
     checked(blade, kind, rule, marker_dial, ring_dial)
-    return [[piece_of(crossing, kind, rule) for crossing in row] for row in crossed(blade, marker_dial, ring_dial, rule.atom)]
+    rows = crossed(blade, marker_dial, ring_dial, rule.atom, nearest)
+    return [[piece_of(crossing, kind, rule) for crossing in row] for row in rows]
 
 
 def checked(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> None:
@@ -81,12 +101,28 @@ def checked(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Ma
 
 
 @functools.lru_cache(maxsize=None)
-def crossed(blade: knife.Knife, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None, atom: str) -> tuple[tuple[cut.Crossing, ...], ...]:
-    """[places of the marker's disc][places of the ring's disc] what the knife's line crosses on its ring (the fact, kept)."""
+def crossed(
+    blade: knife.Knife, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None, atom: str, nearest: bool = False
+) -> tuple[tuple[cut.Crossing, ...], ...]:
+    """
+    [places of the marker's disc][places of the ring's disc] what the knife's line crosses on its ring (the fact,
+    kept); nearest: a gap as the edge sign of the nearer item (module, Nearest).
+    """
     lines = (blade.marker.angle + turns(marker_dial)[:, None] - turns(ring_dial)[None, :]) % 360
-    found = cut.crossings(blade.ring, lines.ravel(), atom)
+    found = cut.crossings(blade.ring, lines.ravel(), atom, tolerance=360.0 if nearest else 0.0)
+    if nearest:
+        found = [on_edge(crossing) for crossing in found]
     width = lines.shape[1]
     return tuple(tuple(found[at : at + width]) for at in range(0, len(found), width))
+
+
+def on_edge(crossing: cut.Crossing) -> cut.Crossing:
+    """A gap taken as the nearer item (cut.cross with a tolerance) with the line on that item's edge sign."""
+    first, last = crossing.on
+    if crossing.item is None or first != last or 0 < first < len(crossing.atoms) or crossing.clearance >= 0:
+        return crossing
+    edge = 0 if first == 0 else len(crossing.atoms) - 1
+    return dataclasses.replace(crossing, on=(edge, edge + 1), nearer=edge + (first > 0))
 
 
 def reach(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None) -> Reach:
@@ -153,6 +189,10 @@ def piece_of(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | Non
 
 
 def cut_piece(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | None:
+    if kind in (HEAD, TAIL):
+        k = sign_under(crossing)
+        texts = tuple(atom.text for atom in crossing.atoms)
+        return texts[: k + 1] if kind == HEAD else texts[k:]
     if kind == cut.ON:
         first, last = crossing.on
         return tuple(atom.text for atom in crossing.atoms[first:last]) or None
@@ -166,3 +206,12 @@ def cut_piece(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | No
             first, last = piece.atoms
             return tuple(atom.text for atom in crossing.atoms[first:last])
     return None
+
+
+def sign_under(crossing: cut.Crossing) -> int:
+    """The index of the sign under the line in its item: the one it passes through, else the one whose middle is nearer."""
+    first, last = crossing.on
+    if first < last:
+        return first
+    sides = [k for k in (first - 1, first) if 0 <= k < len(crossing.atoms)]
+    return min(sides, key=lambda k: abs((crossing.atoms[k].middle - crossing.angle + 180) % 360 - 180))

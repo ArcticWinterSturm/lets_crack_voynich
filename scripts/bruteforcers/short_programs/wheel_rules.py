@@ -60,6 +60,15 @@ Rules (who said what: RemoteFox = his words; agent = an axis the agent added):
            (v, 169v, 170, 171, 172; the book never writes them), the sign is an operation on the turn (OPS: none,
            next / prev / opposite quarter, one place on / back) and the letter is taken again under the new turn, at
            most RETRIES times. One operation per sign: 6^5 assignments (the search's).
+Roles   (round_trip_prefix.py; RemoteFox 21 Nov 2026: "podle me je nejak dany ze prstenec 1 nejak dela predpony") a
+        Bound with roles = 2 holds two books side by side, the choice of a cell its role: 0 writes the first letter of
+        a word, 1 every letter after it (word_grammar.py's A and B, without Z). The program keeps the role in a state
+        register W (0 at every word's start, 1 after its first letter), so a cell is letter x 2 + W and nothing about
+        the role is left to the reader; every rule of the state runs over it unchanged.
+Modes   `read` chooses the start of a section and the place under qokar; `write` is given both (holes START, input
+        qz per word); `given` is given the start alone and chooses the place under qokar: the reader who holds the
+        key of every section (read_given, given_reader) of a text whose jumps he sees as q but whose place under
+        qokar the scribe chose.
 Not here: the plain text's unit as a syllable (axis C) is the straightener's and the plant's, not the machine's: the
 machine reads 17 classes of the row whatever they stand for. Walks of the input quarter (steps.Walk) beside a rule:
 not yet (one register T); the input stays on its quarter (q1..q4) or the scribe's (`any`).
@@ -113,6 +122,8 @@ OPS = ("none", "next", "prev", "opposite", "plus1", "minus1")
 OP_TURN = (0, QUARTER, 3 * QUARTER, 2 * QUARTER, 1, FAMILY - 1)
 RETRIES = 2
 KICK = 3
+MODES = ("read", "write", "given")
+ROLES = 2
 P_CODE = 17
 NO_SIGN = 18
 COLUMN_CODES = 19
@@ -275,6 +286,7 @@ class Bound:
     keys: dict[str, tuple[tuple, list[np.ndarray]]]
     pieces: tuple[tuple[str, ...], ...] = ()
     places: list[np.ndarray] | None = None
+    roles: int = 0
 
     def key_names(self, kind: str) -> tuple:
         return tuple(range(QUARTER)) if kind == "letter" else self.keys[kind][0]
@@ -344,7 +356,9 @@ def piece_places(composer: st.Composer, program: st.Program) -> list[np.ndarray]
 
 
 def choice_places(bound: Bound, family: int) -> np.ndarray:
-    """[68, 17, choices] piece_places spread over the book's choices (a choice's quarter as bind cuts them)."""
+    """[68, 17, choices] piece_places spread over the book's choices (a choice's quarter as bind cuts them; roles: one a choice)."""
+    if bound.roles:
+        return bound.places[family]
     cuts = bound.choices // bound.quarters
     return bound.places[family][:, :, np.arange(bound.choices) // cuts]
 
@@ -480,17 +494,27 @@ def column_tables() -> tuple[list[int], list[int]]:
     return place, ok
 
 
-def program_text(rules: Rules, choices: int, mode: str) -> str:
+def program_text(rules: Rules, choices: int, mode: str, roles: int = 0) -> str:
     """
     The VM2 program of the rules over a family's book (module): mode `read` (the setting, the column's quarter and the
-    aim under qokar chosen by the reading) or `write` (the same given: holes START and QZ per line, input qz per word).
+    aim under qokar chosen by the reading), `write` (the same given: holes START and QZ per line, input qz per word)
+    or `given` (the start given, the rest chosen; module, Modes). roles: the book's choices are the roles of a word
+    (module, Roles), not quarters.
+
+    Raises:
+        ValueError: An unknown mode, or roles other than 0 or 2, or roles with another number of choices.
     """
-    if mode not in ("read", "write"):
-        raise ValueError(f"mode is read or write, not {mode!r}")
+    if mode not in MODES:
+        raise ValueError(f"mode is one of {MODES}, not {mode!r}")
+    if roles not in (0, ROLES) or roles and choices != roles:
+        raise ValueError(f"roles are 0 or {ROLES} (as many as the book's choices), not {roles} over {choices} choices")
+    started = mode in ("write", "given")
     write = mode == "write"
     cells = QUARTER * choices
     lines = ["program wheel_rules", f"reg T state {FAMILY}"]
-    if write:
+    if roles:
+        lines.append(f"reg W state {roles}")
+    if started:
         lines.append(f"reg START hole {FAMILY}")
     if rules.column:
         lines.append(f"reg COL hole {COLUMN_CODES}")
@@ -499,8 +523,8 @@ def program_text(rules: Rules, choices: int, mode: str) -> str:
     for aux in ("c", "x", "i", "s", "d", "g", "k", "z", "ok"):
         lines.append(f"reg {aux} aux")
     if rules.q_aim:
-        lines += ["input qw 1", "input qz 2"]
-    lines += ["segment:", "  MOV T, START" if write else f"  CHOOSE T, {FAMILY}"]
+        lines += ["input qw 1", "input qz 2"] if write else ["input qw 1"]
+    lines += ["segment:", "  MOV T, START" if started else f"  CHOOSE T, {FAMILY}"]
 
     line = []
     if rules.turn == "line":
@@ -523,11 +547,19 @@ def program_text(rules: Rules, choices: int, mode: str) -> str:
     if line:
         lines += ["line:"] + line
 
+    if rules.q_aim or roles:
+        lines.append("word0:")
+    if roles:
+        lines.append("  MOV W, #0")
     if rules.q_aim:
-        lines += ["word0:", "  BR qw == #0, qdone", "  MOV z, qz" if write else f"  CHOOSE z, {len(qokar_places())}"]
+        lines += ["  BR qw == #0, qdone", "  MOV z, qz" if write else f"  CHOOSE z, {len(qokar_places())}"]
         lines += ["  TAB T, QAIM, z", "qdone:"]
 
-    lines += ["letter:", f"  CHOOSE c, {choices}", f"  ADD x, c, letter, #{choices}, 0"]
+    lines.append("letter:")
+    if roles:
+        lines += [f"  ADD x, W, letter, #{choices}, 0", "  MOV W, #1"]
+    else:
+        lines += [f"  CHOOSE c, {choices}", f"  ADD x, c, letter, #{choices}, 0"]
     if rules.sign_ops:
         for _ in range(RETRIES):
             lines += [f"  ADD i, x, T, #{cells}, 0", "  TAB s, OPC, i", "  BR s == #0, rd", "  TAB d, OPMOVE, s"]
@@ -547,7 +579,7 @@ def program_text(rules: Rules, choices: int, mode: str) -> str:
 
 def compiled(rules: Rules, bound: Bound, family: int, mode: str) -> asm.Compiled:
     """The program of the rules with the tables of the family's cells."""
-    program = asm.parse(program_text(rules, bound.choices, mode))
+    program = asm.parse(program_text(rules, bound.choices, mode, bound.roles))
     if rules.column:
         place, ok = column_tables()
         program.table("PLACE", place)
@@ -719,10 +751,12 @@ def read_from(ctx: Context, machine: core.Machine, start: int) -> tuple[float, l
 def read_given(ctx: Context, machine: core.Machine, starts: list[int]) -> tuple[float, list[tuple[int, ...] | None]]:
     """
     As read_from, every section with its own start: section k starts with the beak on place starts[k] of the row (a
-    reader who holds the key of every section, round_trip.py).
+    reader who holds the key of every section, round_trip.py). Rules with an aim under qokar are read by
+    given_reader(): the start given, the place under qokar of every jump chosen by the reading.
 
     Raises:
-        ValueError: Rules with a column or an aim under qokar, or a start for other than every section.
+        ValueError: A machine with a column or given the place under qokar (writer() of such rules), or a start for
+            other than every section.
     """
     c = machine.compiled
     if set(c.holes) != {"START"} or "qz" in c.program.inputs:
@@ -776,6 +810,7 @@ def write(
     foreign: float = 0.0,
     units: pl.UnitsOfPage | None = None,
     machine: core.Machine | None = None,
+    jump: tuple[str, ...] | None = None,
 ) -> Written:
     """
     Plain places written by the same program in mode `write` (core.forward), the manuscript's word lengths in units
@@ -783,11 +818,16 @@ def write(
     the column's quarter and the aim under qokar drawn from rng. starts: the turn T at the start of every section.
     errors, foreign: the scribe's local slips and foreign units (box.control.plant.scribe, as plant.write) on what the
     program wrote, never on the q prefix; units: the page's units they are drawn from. machine: writer() of the same
-    bound, family and rules, built once where one program writes many texts.
+    bound, family and rules, built once where one program writes many texts. jump (rules with q_aim): the prefix the
+    scribe writes when a word cannot be written from the turn it starts on: he jumps under qokar and writes it from
+    there, and only when that fails too is the letter left out (q_cut then gives the words that jump anyway).
 
     Raises:
         DeadTurn: A word takes no letter (the rules turned where nothing is written) or too many letters left out.
+        ValueError: A jump under rules without an aim under qokar.
     """
+    if jump and not rules.q_aim:
+        raise ValueError("a jump needs rules with an aim under qokar")
     machine = machine if machine is not None else writer(universe, bound, family, rules)
     c = machine.compiled
     flat_lengths = [n for section in shape for n in section]
@@ -806,19 +846,24 @@ def write(
         holes[:, c.holes.index("QZ")] = [
             rng.choice([z for z in range(4) if ok[code * 4 + z]] or [0]) for code in columns
         ]
-    flags = [f for section in (q_cut or [[()] * len(s) for s in shape]) for f in section]
-    w0 = None
-    if rules.q_aim:
-        w0 = np.array([[int(bool(f)), rng.randrange(len(qokar_places()))] for f in flags], dtype=np.int32)
-    text = core.Text(line_of_word.astype(np.int32), seg, holes, w0)
+    flags = [tuple(f) for section in (q_cut or [[()] * len(s) for s in shape]) for f in section]
+    places = [rng.randrange(len(qokar_places())) for _ in flags] if rules.q_aim else []
     plain = list(plain)
     left_out = 0
     stuck = (-1, 0)
     while True:
+        w0 = None
+        if rules.q_aim:
+            w0 = np.array([[int(bool(f)), z] for f, z in zip(flags, places)], dtype=np.int32)
+        text = core.Text(line_of_word.astype(np.int32), seg, holes, w0)
         try:
             got = core.forward(machine, text, plain, lengths=flat_lengths)
             break
         except core.Unwritable as e:
+            if jump and not flags[e.word]:
+                flags[e.word] = tuple(jump)
+                continue
+
             stuck = (e.word, stuck[1] + 1) if e.word == stuck[0] else (e.word, 1)
             if e.letter is None or stuck[1] > DEAD_TRIES or left_out >= len(plain) // 2:
                 raise DeadTurn(f"the plant cannot be written: {e}") from None
@@ -847,6 +892,14 @@ def write(
 def writer(universe: rd.Universe, bound: Bound, family: int, rules: Rules) -> core.Machine:
     """The machine write() writes with (the program in mode `write` over the family's book)."""
     return core.Machine(compiled(rules, bound, family, "write"), universe.world(bound.books[family]))
+
+
+def given_reader(universe: rd.Universe, bound: Bound, family: int, rules: Rules) -> core.Machine:
+    """
+    The machine read_given() reads with (mode `given`): the program write() writes with, but the place under qokar of
+    a jump chosen by the reading; without an aim under qokar it is the writer's program itself.
+    """
+    return core.Machine(compiled(rules, bound, family, "given"), universe.world(bound.books[family]))
 
 
 def eva(units: tuple[str, ...]) -> str:

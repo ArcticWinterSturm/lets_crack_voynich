@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import itertools
+
 import numpy as np
 import pytest
 
@@ -112,3 +114,20 @@ def test_a_table_takes_no_choice_and_no_dial_of_another_disc():
         dialing.table(blade, cut.BEFORE, cut.Rule(cut.SIGN, cut.SKIP), beak_4, beak_3)
     with pytest.raises(ValueError):
         dialing.table(blade, "middle", cut.Rule(cut.SIGN, cut.SKIP), beak_3, beak_4)
+
+
+def test_head_and_tail_cut_by_the_sign_under_the_line_and_nearest_fills_the_gaps():
+    beak = next(m for m in knife.markers() if m.ring == 4 and m.text == "v")
+    hold = next(m for m in knife.markers() if m.ring == 3 and m.text == "v" and m.item == "v")
+    rule = cut.Rule(cut.SIGN, cut.SKIP)
+    whole = dialing.table(knife.Knife(beak, 3), cut.WHOLE, rule, beak, hold)
+    head = dialing.table(knife.Knife(beak, 3), dialing.HEAD, rule, beak, hold)
+    tail = dialing.table(knife.Knife(beak, 3), dialing.TAIL, rule, beak, hold)
+    near = dialing.table(knife.Knife(beak, 3), dialing.HEAD, rule, beak, hold, nearest=True)
+
+    for a, b, c in zip(*(itertools.chain.from_iterable(rows) for rows in (whole, head, tail))):
+        assert (a is None) == (b is None) == (c is None)
+        if a is not None:
+            assert a[: len(b)] == b and a[len(a) - len(c) :] == c and len(b) + len(c) == len(a) + 1
+    assert all(piece is not None for row in near for piece in row)
+    assert any(piece is None for row in head for piece in row)

@@ -667,16 +667,19 @@ def parse_fields(read: dict[str, Got]) -> dict:
 
 
 class Book:
-    """Words to be read back, a section a stretch: per section its lines, a word its chains and its form."""
+    """
+    Words to be read back, a section a stretch: per section its lines, a word its chains and its form. prefix: the q
+    prefix cut off the words that have it (wheel_rules.Context, rules with q_prefix).
+    """
 
-    def __init__(self, world: bz.World, sections: list[tuple[str, list[list]]]) -> None:
+    def __init__(self, world: bz.World, sections: list[tuple[str, list[list]]], prefix: str | None = None) -> None:
         self.world = world
         self.labels = [label for label, _ in sections]
         self.lines = [lines for _, lines in sections]
         self.forms = [form for lines in self.lines for line in lines for _, form in line]
         chains = [[word for line in lines for word, _ in line] for lines in self.lines]
         rows = [[k for k, line in enumerate(lines) for _ in line] for lines in self.lines]
-        self.context = wr.Context.of(world.universe, chains, rows)
+        self.context = wr.Context.of(world.universe, chains, rows, prefix=prefix)
 
     def read(self, machine: core.Machine) -> Got:
         got = core.sections(machine, self.context.page.built.lattice, self.context.text(machine.compiled), "best")

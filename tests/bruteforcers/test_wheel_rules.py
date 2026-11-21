@@ -291,3 +291,71 @@ def test_read_from_refuses_rules_whose_quarter_the_reading_chooses(world):
 
     with pytest.raises(ValueError):
         wr.read_from(ctx, wr.writer(universe, bound, FAMILY, wr.Rules(column="aim")), 0)
+
+
+def two_roles(world, first: st.Program, rest: st.Program, family: int = 3) -> wr.Bound:
+    _, composer, universe = world
+    books = [rd.trimmed(np.ascontiguousarray(composer.codebook(p, "none")[wr.family_slice(family)]), 1)[:, :, :1] for p in (first, rest)]
+    book = np.ascontiguousarray(np.concatenate(books, axis=2))
+    return wr.Bound("roles", [book], 1, wr.ROLES, [np.zeros(book.size, dtype=np.int64)], {}, tuple(universe.pieces), None, wr.ROLES)
+
+
+def test_a_word_of_two_roles_writes_its_first_letter_by_the_first_book(world):
+    _, _, universe = world
+    bound = two_roles(world, st.Program("q4", ("thread1",), "item"), st.Program("q4", ("thread4", "thread2"), "item"))
+    rules = wr.Rules(aim="plain.q1")
+    machine = wr.writer(universe, bound, 0, rules)
+    start = int(np.flatnonzero(bound.alive(0))[0])
+    plain = [int(x) for x in pl.latin_letters(600)]
+    made = wr.write(universe, bound, 0, rules, [[4, 3, 5]], [[0, 0, 0]], plain, [start], random.Random(1), machine=machine)
+    ctx = wr.Context.of(universe, made.sections, [[0, 0, 0]])
+
+    _, words = wr.read_given(ctx, wr.given_reader(universe, bound, 0, rules), [start])
+
+    assert words == list(made.truth[0])
+    book = bound.books[0]
+    first = wr.units_written(made.sections[0][0])
+    assert universe.pieces[int(book[start, made.truth[0][0][0], 0])] == first[: len(universe.pieces[int(book[start, made.truth[0][0][0], 0])])]
+
+
+def test_a_text_with_jumps_under_qokar_reads_back_from_the_start_given(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, st.Program("q4", ("thread4", "thread2"), "item"), "none")
+    rules = wr.Rules(aim="plain.q1", q_prefix="qo", q_aim=True)
+    plain = [int(x) for x in pl.latin_letters(600)]
+    cut = [[(), ("q", "o"), (), ("q", "o")]]
+    made = wr.write(universe, bound, 3, rules, [[2, 3, 2, 3]], [[0] * 4], plain, [7], random.Random(2), q_cut=cut)
+    ctx = wr.Context.of(universe, made.sections, [[0] * 4], prefix="qo")
+
+    _, words = wr.read_given(ctx, wr.given_reader(universe, bound, 3, rules), [7])
+
+    assert [wr.units_written(word)[:2] for word in made.sections[0]][1] == ("q", "o")
+    assert words == list(made.truth[0])
+    with pytest.raises(ValueError):
+        wr.read_given(ctx, wr.writer(universe, bound, 3, rules), [7])
+
+
+def test_the_scribe_jumps_under_qokar_only_where_a_word_cannot_be_written(world):
+    _, universe = world[1], world[2]
+    bound = two_roles(world, st.Program("q4", ("thread1",), "item"), st.Program("q4", ("thread4",), "item"))
+    rules = wr.Rules(aim="plain.q1", q_prefix="qo", q_aim=True)
+    plain = [int(x) for x in pl.latin_letters(900)]
+    shape = [[3, 2, 4, 3, 2, 3, 4, 2]]
+    made = wr.write(universe, bound, 0, rules, shape, [[0] * 8], plain, [5], random.Random(3), jump=("q", "o"))
+    jumped = [wr.units_written(word)[:2] == ("q", "o") for word in made.sections[0]]
+    ctx = wr.Context.of(universe, made.sections, [[0] * 8], prefix="qo")
+
+    _, words = wr.read_given(ctx, wr.given_reader(universe, bound, 0, rules), [5])
+
+    assert all(word is not None for word in words)
+    assert any(jumped) or made.left_out == 0
+    with pytest.raises(ValueError):
+        wr.write(universe, bound, 0, wr.Rules(aim="plain.q1"), shape, [[0] * 8], plain, [5], random.Random(3), jump=("q", "o"))
+
+
+def test_roles_need_two_choices_and_a_known_mode():
+    with pytest.raises(ValueError):
+        wr.program_text(wr.Rules(), 1, "read", roles=2)
+    with pytest.raises(ValueError):
+        wr.program_text(wr.Rules(), 2, "guess")
+    assert "MOV W, #0" in wr.program_text(wr.Rules(q_prefix="q", q_aim=True), 2, "given", roles=2)

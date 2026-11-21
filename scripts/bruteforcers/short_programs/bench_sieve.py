@@ -349,21 +349,32 @@ def base_line(name: str, rows: list[Row], target: bs.Profile) -> str:
     )
 
 
-def written_text(world: World, bound: wr.Bound, family: int, rules: wr.Rules, reset: str, shape: Shape, draw: Draw) -> Text:
+def written_text(
+    world: World,
+    bound: wr.Bound,
+    family: int,
+    rules: wr.Rules,
+    reset: str,
+    shape: Shape,
+    draw: Draw,
+    cuts: Cuts | None = None,
+    jump: tuple[str, ...] | None = None,
+) -> Text:
     """
     The plain letters of the draw written by the member into the manuscript's shape (wheel_rules.write, core.forward),
     as lines of words in EVA. Written line by line: under the reset `page` a line starts on the turn the line before
     ended on (the rules of the family do nothing at a new line). It is the page written by one call of write() but
     for one thing: write() starts again after every letter left out, so there a letter left out at the start of a
     line may change the last word of the line before; here a line is finished before the next begins. A line that
-    takes no letter is left out and counted, under `page` the rest of its page with it.
+    takes no letter is left out and counted, under `page` the rest of its page with it. cuts: per page, line and word
+    the q prefix the word is written with (rules with q_aim: the word jumps), jump: write()'s jump when stuck.
     """
     machine = wr.writer(world.universe, bound, family, rules)
     rng = random.Random(draw.seed)
     lines: bs.Lines = []
     plain: list[list[tuple[int, ...]]] = []
     at = left_out = written = dead = 0
-    for (page, rows), drawn_start in zip(shape.pages, draw.starts):
+    for p, ((page, rows), drawn_start) in enumerate(zip(shape.pages, draw.starts)):
         start = int(reset.removeprefix(LINE_AT)) if reset.startswith(LINE_AT) else drawn_start
         turn = start
         for k, row in enumerate(rows):
@@ -381,7 +392,9 @@ def written_text(world: World, bound: wr.Bound, family: int, rules: wr.Rules, re
                     draw.letters[at : at + need],
                     [turn if reset == "page" else start],
                     rng,
+                    q_cut=None if cuts is None else [list(cuts[p][k])],
                     machine=machine,
+                    jump=jump,
                 )
             except wr.DeadTurn:
                 dead += 1 if reset != "page" else len(rows) - k
@@ -895,6 +908,7 @@ class Text:
 
 
 Pages = list[tuple[str, list[list[list[lattices.Chain]]]]]
+Cuts = tuple[tuple[tuple[tuple[str, ...], ...], ...], ...]
 
 
 class Reader:
