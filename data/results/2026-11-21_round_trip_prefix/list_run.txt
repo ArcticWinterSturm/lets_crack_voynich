@@ -1,0 +1,42 @@
+marknear2: 648 bases, 602 members each, 390096 members
+marknear3: 21312 bases, 602 members each, 12829824 members
+marknear4: 30240 bases, 602 members each, 18204480 members
+mark2: 648 bases, 602 members each, 390096 members
+mark3: 21312 bases, 602 members each, 12829824 members
+mark4: 30240 bases, 602 members each, 18204480 members
+threadnear11: 1678 bases, 644 members each, 1080632 members
+threadnear12: 17852 bases, 644 members each, 11496688 members
+threadnear21: 17115 bases, 644 members each, 11022060 members
+thread11: 1673 bases, 644 members each, 1077412 members
+thread12: 13786 bases, 644 members each, 8878184 members
+thread21: 13623 bases, 644 members each, 8773212 members
+  mark2: bases: 648
+  mark2: the same book: 2232
+  mark3: bases: 21312
+  mark3: the same book: 3888
+  mark4: bases: 30240
+  marknear2: bases: 648
+  marknear2: the same book: 2232
+  marknear3: bases: 21312
+  marknear3: the same book: 3888
+  marknear4: bases: 30240
+  thread11: a role writes the plain text: 854
+  thread11: bases: 1673
+  thread11: the same book: 3233
+  thread12: a role writes the plain text: 12322
+  thread12: bases: 13786
+  thread12: the same book: 47044
+  thread21: a role writes the plain text: 10014
+  thread21: bases: 13623
+  thread21: the same book: 35883
+  thread22: candidates, not listed: 755904
+  threadnear11: a role writes the plain text: 854
+  threadnear11: bases: 1678
+  threadnear11: the same book: 3228
+  threadnear12: a role writes the plain text: 12311
+  threadnear12: bases: 17852
+  threadnear12: the same book: 42989
+  threadnear21: a role writes the plain text: 10014
+  threadnear21: bases: 17115
+  threadnear21: the same book: 32391
+  threadnear22: candidates, not listed: 755904

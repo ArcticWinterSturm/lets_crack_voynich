@@ -1,0 +1,17 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+round_trip_prefix round_trip_prefix 1 registration e97fdf2f99abc4f6; batch marknear4: 1 bases, 602 members each; part 0/1: 1 bases
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member (a prefix of ring 1, qo as a jump under qokar, the beak set on the plain letter after
+            every letter) gives back at least 0.95 of its letters, reads its own text in the manuscript's shapes
+            whole (about 1.00 of the words, its qo-words among them) and the battery reads its Latin: C and E over the
+            words of a line in another order by z >= 5.0, the Latin legible. Its text with the words of every page
+            shuffled does not stand (the state the word before left is gone).
+  family    most members do not give their Latin back. Of those that do, the prefix of ring 1 reads more of the
+            q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
+            cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
+            Whether any member reads half of his four pages, and what the battery says of it, is not expected
+            either way; C and E a little above the null are the seam.
+planted mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -3.527 z 12.1, E_covered 0.592 z 7.8
+mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail: 42 of 602 members give their Latin back, the best of them reads 0.103 of his pages (q-words 0.252, the rest 0.084), 0 through the battery; 666 s
+1 bases of the part, 666 s here; peak 202 MB

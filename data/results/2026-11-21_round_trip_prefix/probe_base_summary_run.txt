@@ -1,0 +1,88 @@
+1 checkpoints (0 unfinished)
+the funnel:
+  members: 602
+  give their Latin back: 42
+  read at least 0.1 of his pages: 12
+  read at least 0.3 of his pages: 0
+  read at least 0.5 of his pages: 0
+  read at least 0.8 of his pages: 0
+  through the battery: 0
+by q (members / give their Latin back / of those read at least half the q-words of his pages):
+  off   86 / 6 / 0
+  q     86 / 6 / 0
+  q@    86 / 6 / 0
+  qo    86 / 6 / 0
+  qo@   86 / 6 / 0
+  qok   86 / 6 / 0
+  qok@  86 / 6 / 0
+the planted text the whole way: holds in 1 of 1 parts; the first: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -3.527 z 12.1, E_covered 0.592 z 7.8
+  it reads: u in l o an s tu lis ce m u l t a et aper c ius nam mal cia non est uerbum p hi l os o p hi cum nec g i o mal cia nec t e lima l mi a nec in g an t a ciones carmen nec g e ne son an t hec et huius m o di secundum p c cione ni p id i h res tamen p hi l os o p hic e c uasa ris t o t i les intel eis in
+the best 40 of the members that give their Latin back, by the words read (mean of pages / A / B):
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok|page: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok|line: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok@|page: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok@|line: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok|page: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok|line: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok@|page: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok@|line: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok|page: back 0.966 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok|line: back 0.966 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok@|page: back 0.966 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok@|line: back 0.966 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qo|page: back 0.965 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qo|line: back 0.965 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qo@|page: back 0.965 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qo@|line: back 0.965 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:q|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:q|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:q@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:q@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:q|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:q|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:q@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:q@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:q|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:q|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:q@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:q@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.087 / 0.068 / 0.096, q-words 0.110 / 0.079 / 0.087, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.075 / 0.062 / 0.080, q-words 0.000 / 0.000 / 0.000, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.075 / 0.062 / 0.080, q-words 0.000 / 0.000 / 0.000, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.075 / 0.062 / 0.080, q-words 0.000 / 0.000 / 0.000, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.075 / 0.062 / 0.080, q-words 0.000 / 0.000 / 0.000, the rest 0.084 / 0.067 / 0.098; battery -
+the best 20 by the q-words of his pages read:
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok|page: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok|line: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok@|page: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qok@|line: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok|page: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok|line: back 0.963 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok@|page: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qok@|line: back 0.963 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok|page: back 0.966 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok|line: back 0.966 (shape), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok@|page: back 0.966 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:67,aim:plain.q1,q:qok@|line: back 0.966 (stuck), lost 0.000; parsed (pages / A / B) 0.103 / 0.077 / 0.114, q-words 0.252 / 0.191 / 0.185, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+  mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|turn:word:1,aim:plain.q1,q:qo@|line: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.092 / 0.072 / 0.115, q-words 0.158 / 0.124 / 0.190, the rest 0.084 / 0.067 / 0.098; battery -
+the battery (0 members), by the lower of the z of C and E against the words of a line in another order:
+words of the texts no member that gives its Latin back reads (1464 of 1548 forms, 2851 of 3269 words; the commonest 60):
+  daiin 90, dal 39, ol 38, chol 38, shedy 37, dar 35, chedy 34, shol 34, qokedy 32, chor 26, dy 24, shey 19, chy 18, chey 16, qokeedy 15, chdy 15, al 15, sheol 14, saiin 14, dain 13, dair 12, cheey 12, sho 12, chckhy 11, cheol 11, otar 11, cthy 11, otedy 11, okedy 10, char 10, cho 10, dol 9, shor 9, cheky 9, sheey 9, chal 9, odaiin 9, dam 9, sheo 9, okal 8, qokeey 8, cheor 8, cheody 8, shy 8, qokchy 8, cthol 8, qokain 8, choty 7, daly 7, sheor 7, dor 7, lchedy 7, sheedy 7, shody 7, ain 7, oteedy 6, shdy 6, qotedy 6, okar 6, chody 6
+words only 1 to 5 of the 42 members read (0 forms; form, words, members):
+  
+the q-words of the texts and how many members that give their Latin back read them (the commonest 60):
+  qokedy 32 0, qokal 26 12, qokeedy 15 0, qoky 15 24, qokaiin 15 24, qokar 10 24, qol 9 24, qokeey 8 0, qokchy 8 0, qokain 8 0, qotedy 6 0, qokol 6 12, qodaiin 6 0, qokeody 5 0, qotar 5 12, qokor 5 12, qokaldy 5 0, qotal 5 0, qockhy 5 0, qotchy 5 0, qokchdy 5 0, qotol 4 0, qokaly 4 24, qokey 4 0, qotchdy 4 0, qotaiin 4 12, qokam 4 0, qokeeody 3 0, qokchedy 3 0, qopchy 3 0, qoty 3 24, qopchedy 3 0, qotor 3 12, qody 3 0, qopchdy 3 0, qotey 2 0, qokshy 2 12, qopaiin 2 12, qotchedy 2 0, qor 2 36, qokchod 2 0, qotchar 2 0, qokeol 2 0, qopar 2 12, qodal 2 0, qokshey 2 0, qoor 2 24, qotchol 2 0, qodar 2 0, qod 2 0, qotchor 2 0, qokdy 2 0, qokeeey 2 0, qoked 2 0, qoteody 2 0, qoeey 2 0, qokeedar 1 0, qokshd 1 0, qokees 1 12, qotedal 1 0

@@ -1,0 +1,60 @@
+round_trip_prefix round_trip_prefix 1 registration d35afda1a2102c96; control of the branch mark, the battery against 10 draws of its null
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member (a prefix of ring 1, qo as a jump under qokar, the beak set on the plain letter after
+            every letter) gives back at least 0.95 of its letters, reads its own text in the manuscript's shapes
+            whole (about 1.00 of the words, its qo-words among them) and the battery reads its Latin: C and E over the
+            words of a line in another order by z >= 5.0, the Latin legible. Its text with the words of every page
+            shuffled does not stand (the state the word before left is gone).
+  family    most members do not give their Latin back. Of those that do, the prefix of ring 1 reads more of the
+            q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
+            cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
+            Whether any member reads half of his four pages, and what the battery says of it, is not expected
+            either way; C and E a little above the null are the seam.
+planted member: mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page
+  the letter's sign in quarter 1 sets @1171; r4:17; v r3:30 holds the state; prefix: tail of ring 1 under x r4:14; rest: tail of ring 3 under x r4:33; a line or thread in a gap takes the nearer item; rules aim:plain.q1,q:qo@, stretch page
+(a) the planted text: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -3.527 z 12.1, E_covered 0.592 z 7.8
+    the battery: {'A_latin': [-71.1993, -0.02], 'C_latin': [-3.527, 12.05], 'd1': [1.0, nan], 'd2': [0.5887, -0.93], 'E_covered': [0.5924, 7.77], 'E_bits': [-5.128, 5.61]}
+    it reads: u in l o an s tu lis ce m u l t a et aper c ius nam mal cia non est uerbum p hi l os o p hi cum nec g i o mal cia nec t e lima l mi a nec in g an t a ciones carmen nec g e ne son an t hec et huius m o di secundum p c cione ni p id i h res tamen p hi l os o p hic e c uasa ris t o t i les intel eis in
+    its first line of his pages' shape: chees nxktchor soefchees yxn chees alyn ark vchedaiin cheesros
+    {'trip': 0.393, 'parse': 1.307, 'battery': 462.354}
+(b) the same text, the words of every page shuffled: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -4.548 z 0.4, E_covered 0.379 z -0.2
+    the battery: {'A_latin': [-50.2749, -0.05], 'C_latin': [-4.5485, 0.38], 'd1': [1.0, nan], 'd2': [0.6906, 1.35], 'E_covered': [0.3789, -0.16], 'E_bits': [-6.3618, -0.15]}
+    it reads: ita n p l p o m p n n si at n ii c b u l c a acie u sem m sus de ii mea ci s anti ac ra in due me rara uuis t e p an c t i e c t r te n et t nes a a p et an ea ne e cen ce p c ue asa se bal m d oret t rem pius et e ce si as uit ei pauli l iam s di seu s re e p m s auec is inci t s r u u s sem m p ei
+  ok   back 0.962 >= 0.95
+  ok   parsed his pages' shape 0.997 >= 0.95
+  ok   its q-words parsed 1.000 >= 0.95
+  ok   the battery reads it: C and E z >= 5.0
+  ok   shuffled: C and E do not both stand
+control holds
+911 s on one core; peak 151 MB
+round_trip_prefix round_trip_prefix 1 registration d35afda1a2102c96; control of the branch thread, the battery against 10 draws of its null
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member (a prefix of ring 1, qo as a jump under qokar, the beak set on the plain letter after
+            every letter) gives back at least 0.95 of its letters, reads its own text in the manuscript's shapes
+            whole (about 1.00 of the words, its qo-words among them) and the battery reads its Latin: C and E over the
+            words of a line in another order by z >= 5.0, the Latin legible. Its text with the words of every page
+            shuffled does not stand (the state the word before left is gone).
+  family    most members do not give their Latin back. Of those that do, the prefix of ring 1 reads more of the
+            q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
+            cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
+            Whether any member reads half of his four pages, and what the battery says of it, is not expected
+            either way; C and E a little above the null are the seam.
+planted member: thread.near|q3+thread1+before|q3+find4+item|none|f2|aim:plain.q1,q:qo@|page
+  prefix: znak písmena na 2, kvadrant 3 → niť rovnou na 1 → opiš od začátku položky po niť včetně; rest: znak písmena na 2, kvadrant 3 → najdi znak na 4 → opiš položku; operation none, beak's family f2; a line or thread in a gap takes the nearer item; rules aim:plain.q1,q:qo@, stretch page
+(a) the planted text: back 0.999 (shape), lost 0.132; parsed (pages / A / B) 1.000 / 1.000 / 1.000, q-words 1.000 / 1.000 / 1.000, the rest 1.000 / 1.000 / 1.000; battery C_latin -3.717 z 15.5, E_covered 0.524 z 3.5
+    the battery: {'A_latin': [-311.0549, 0.1], 'C_latin': [-3.7171, 15.52], 'd1': [0.9861, nan], 'd2': [0.4804, -4.38], 'E_covered': [0.5241, 3.46], 'E_bits': [-5.3862, 6.12]}
+    it reads: uit t n s tu lis se multe t peius n m m an ci non est ue b u m philosophi u m n e ge omnia ne celi m n ci nec in n t a i o nes men nec bene son n t he et h ui u s modi secundum r i o ne ni p id ei r est men p hi l os o p hi e uasis toti le sint elle sit h b en tu ei t tem philosophie unde t r n s l 
+    its first line of his pages' shape: okee pchchffm karfy ovt karxo okee ofxf@170; avy karmoo
+    {'trip': 0.49, 'parse': 1.632, 'battery': 483.145}
+(b) the same text, the words of every page shuffled: back 0.999 (shape), lost 0.132; parsed (pages / A / B) 1.000 / 1.000 / 1.000, q-words 1.000 / 1.000 / 1.000, the rest 1.000 / 1.000 / 1.000; battery C_latin -4.556 z 0.1, E_covered 0.380 z -0.3
+    the battery: {'A_latin': [-316.5108, 0.33], 'C_latin': [-4.5561, 0.06], 'd1': [0.9861, nan], 'd2': [0.5427, 0.2], 'E_covered': [0.3796, -0.3], 'E_bits': [-6.329, -0.17]}
+    it reads: ludi a i esse a sciat a is do ais ii o tua un p iii amas c re r b due an b a i o au s t eis es etas sua r r b i la a ui s n t i t t l s in a ape e et e ea en est eu d et o ni tua r as te sua a a sue u s te u li iu ac r b i ea os ea es uel t i on u u da o l ii a i es c te a si et i ais n is p ama ei 
+  ok   back 0.999 >= 0.95
+  ok   parsed his pages' shape 1.000 >= 0.95
+  ok   its q-words parsed 1.000 >= 0.95
+  FAIL the battery reads it: C and E z >= 5.0
+  ok   shuffled: C and E do not both stand
+control DOES NOT HOLD
+968 s on one core; peak 340 MB
