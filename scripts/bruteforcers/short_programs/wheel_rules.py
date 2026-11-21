@@ -64,11 +64,14 @@ Roles   (round_trip_prefix.py; RemoteFox 21 Nov 2026: "podle me je nejak dany ze
         Bound with roles = 2 holds two books side by side, the choice of a cell its role: 0 writes the first letter of
         a word, 1 every letter after it (word_grammar.py's A and B, without Z). The program keeps the role in a state
         register W (0 at every word's start, 1 after its first letter), so a cell is letter x 2 + W and nothing about
-        the role is left to the reader; every rule of the state runs over it unchanged.
+        the role is left to the reader; every rule of the state runs over it unchanged. roles = 3 (round_trip_prefix's
+        rest `next`, the agent's axis): 0 the first letter, 1 the second, 2 every letter after it (W stops at 2).
 Modes   `read` chooses the start of a section and the place under qokar; `write` is given both (holes START, input
         qz per word); `given` is given the start alone and chooses the place under qokar: the reader who holds the
         key of every section (read_given, given_reader) of a text whose jumps he sees as q but whose place under
-        qokar the scribe chose.
+        qokar the scribe chose. `free` (free_program_text) chooses the turn anew at every letter, whatever the rules:
+        what the book can write at all, the bound of what any rule of the state reads of a text (round_trip_prefix's
+        envelope).
 Not here: the plain text's unit as a syllable (axis C) is the straightener's and the plant's, not the machine's: the
 machine reads 17 classes of the row whatever they stand for. Walks of the input quarter (steps.Walk) beside a rule:
 not yet (one register T); the input stays on its quarter (q1..q4) or the scribe's (`any`).
@@ -124,6 +127,7 @@ RETRIES = 2
 KICK = 3
 MODES = ("read", "write", "given")
 ROLES = 2
+ROLE_COUNTS = (ROLES, 3)
 P_CODE = 17
 NO_SIGN = 18
 COLUMN_CODES = 19
@@ -502,12 +506,12 @@ def program_text(rules: Rules, choices: int, mode: str, roles: int = 0) -> str:
     (module, Roles), not quarters.
 
     Raises:
-        ValueError: An unknown mode, or roles other than 0 or 2, or roles with another number of choices.
+        ValueError: An unknown mode, or roles other than 0 or one of ROLE_COUNTS, or roles with another number of
+            choices.
     """
     if mode not in MODES:
         raise ValueError(f"mode is one of {MODES}, not {mode!r}")
-    if roles not in (0, ROLES) or roles and choices != roles:
-        raise ValueError(f"roles are 0 or {ROLES} (as many as the book's choices), not {roles} over {choices} choices")
+    checked_roles(choices, roles)
     started = mode in ("write", "given")
     write = mode == "write"
     cells = QUARTER * choices
@@ -557,7 +561,7 @@ def program_text(rules: Rules, choices: int, mode: str, roles: int = 0) -> str:
 
     lines.append("letter:")
     if roles:
-        lines += [f"  ADD x, W, letter, #{choices}, 0", "  MOV W, #1"]
+        lines += role_cell(roles)
     else:
         lines += [f"  CHOOSE c, {choices}", f"  ADD x, c, letter, #{choices}, 0"]
     if rules.sign_ops:
@@ -575,6 +579,48 @@ def program_text(rules: Rules, choices: int, mode: str, roles: int = 0) -> str:
     if rules.turn == "word":
         lines += ["word:", f"  ADD T, T, ONE, #{rules.turn_step}, {FAMILY}"]
     return "\n".join(lines) + "\n"
+
+
+def checked_roles(choices: int, roles: int) -> None:
+    if roles not in (0, *ROLE_COUNTS) or roles and choices != roles:
+        raise ValueError(f"roles are 0 or one of {ROLE_COUNTS} (as many as the book's choices), not {roles} over {choices} choices")
+
+
+def role_cell(roles: int) -> list[str]:
+    """The cell x of the letter in its role W, and the role of the next letter (module, Roles)."""
+    if roles == ROLES:
+        return [f"  ADD x, W, letter, #{roles}, 0", "  MOV W, #1"]
+    return [f"  ADD x, W, letter, #{roles}, 0", f"  BR W == #{roles - 1}, wlast", "  ADD W, W, ONE, #1, 0", "wlast:"]
+
+
+def free_program_text(choices: int, roles: int = 0) -> str:
+    """
+    The program of mode `free` (module, Modes): the turn and, without roles, the choice chosen anew at every letter;
+    no rule of the state, no q (the words are read as Context cuts them).
+
+    Raises:
+        ValueError: As program_text for the roles.
+    """
+    checked_roles(choices, roles)
+    lines = ["program wheel_rules_free", "reg t aux", "reg x aux", "reg c aux"]
+    if roles:
+        lines.append(f"reg W state {roles}")
+    lines += ["segment:", "word0:"]
+    if roles:
+        lines.append("  MOV W, #0")
+    lines += ["letter:", f"  CHOOSE t, {FAMILY}"]
+    if roles:
+        lines += role_cell(roles)
+    else:
+        lines += [f"  CHOOSE c, {choices}", f"  ADD x, c, letter, #{choices}, 0"]
+    lines.append("  READ ZERO, t, x")
+    return "\n".join(lines) + "\n"
+
+
+def free_reader(universe: rd.Universe, bound: Bound, family: int) -> core.Machine:
+    """The machine of mode `free` over the family's book: what the book writes under any rule of the state."""
+    program = asm.compile_program(asm.parse(free_program_text(bound.choices, bound.roles)), budget=rd.BUDGET)
+    return core.Machine(program, universe.world(bound.books[family]))
 
 
 def compiled(rules: Rules, bound: Bound, family: int, mode: str) -> asm.Compiled:

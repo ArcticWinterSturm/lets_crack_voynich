@@ -81,6 +81,7 @@ def test_job_name_families():
     assert queue.SCRIPTS["round_trip:"] == "bruteforcers/short_programs/round_trip.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["round_trip:"]).is_file()
     assert queue.job_name(["round_trip_prefix:", "run", "--batch", "mark3", "--part", "5", "--parts", "120", "--job", "round_trip_prefix_mark3_0005"]) == "round_trip_prefix_mark3_0005"
+    assert queue.job_name(["round_trip_prefix:", "run", "--batch", "two1pair", "--part", "7", "--parts", "90", "--job", "round_trip_prefix_two1pair_0007"]) == "round_trip_prefix_two1pair_0007"
     assert queue.SCRIPTS["round_trip_prefix:"] == "bruteforcers/short_programs/round_trip_prefix.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["round_trip_prefix:"]).is_file()
     assert queue.job_name(["dial_sweep:", "run", "--chained", "--part", "11", "--parts", "120", "--job", "dial_sweep_chain_0011"]) == "dial_sweep_chain_0011"

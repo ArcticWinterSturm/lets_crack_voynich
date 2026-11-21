@@ -426,6 +426,26 @@ class Universe:
         off = np.concatenate([[0], np.cumsum([len(p) for p in pieces])])
         return cls(pieces, units, off, np.array([unit_id[u] for p in pieces for u in p]))
 
+    def extended(self, extra: tuple[tuple[str, ...], ...]) -> Universe:
+        """
+        The same universe with more pieces after its own (round_trip_prefix's piece of two cuts): the ids of its own
+        pieces stay, the extra ones follow in the given order.
+
+        Raises:
+            ValueError: An extra piece of a unit the universe lacks, or one it already has.
+        """
+        known = set(self.pieces)
+        unit_id = {u: k for k, u in enumerate(self.units)}
+        if any(piece in known for piece in extra) or len(set(extra)) != len(extra):
+            raise ValueError("an extra piece the universe already has, or one given twice")
+        if any(u not in unit_id for piece in extra for u in piece):
+            raise ValueError("an extra piece of a unit the universe lacks")
+
+        pieces = list(self.pieces) + list(extra)
+        off = np.concatenate([self.core_off, self.core_off[-1] + np.cumsum([len(p) for p in extra], dtype=self.core_off.dtype)])
+        units = np.concatenate([self.core_units, np.array([unit_id[u] for p in extra for u in p], dtype=self.core_units.dtype)])
+        return Universe(pieces, list(self.units), off, units)
+
     def world(self, book: np.ndarray) -> core.World:
         """The code book [settings, 17, choices] as one grid view: a setting x (letter, choice) -> the piece."""
         cells = np.ascontiguousarray(book).reshape(-1)

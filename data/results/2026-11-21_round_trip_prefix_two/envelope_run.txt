@@ -1,0 +1,45 @@
+marknear2: 648 bases, 60 tried (0.18 s a base); 1 write at least 0.5 of his pages under some q
+  0.508 mark.near|q2|dr4.17|hr3.18|pr4.17.head|rr3.18.head: off 0.428 / q 0.508 / qo 0.431 / qok 0.453
+  0.442 mark.near|q2|dr4.33|hr3.18|pr4.33.head|rr3.18.tail: off 0.371 / q 0.442 / qo 0.374 / qok 0.395
+  0.404 mark.near|q1|dr3.18|hr4.17|pr3.18.head|rr3.18.head: off 0.324 / q 0.404 / qo 0.327 / qok 0.346
+  watched words, bases whose envelope writes them: shedy 12, chedy 0, qokedy 25, chol 0, shol 21, chor 0, shey 15, chey 0, otedy 15, okedy 22, qotedy 17, sheol 15, cheol 0
+two1pair: 14472 bases, 60 tried (0.43 s a base); 0 write at least 0.5 of his pages under some q
+  0.101 two.near|pair|q1|dr4.7|hr3.25|pr4.7.head.1|ar3.25.head.4|br4.7.tail.3: off 0.089 / q 0.101 / qo 0.091 / qok 0.101
+  0.100 two.near|pair|q1|dr4.1|hr3.18|pr4.1.head.1|ar3.18.whole.4|br3.18.tail.1: off 0.076 / q 0.100 / qo 0.077 / qok 0.087
+  0.099 two.near|pair|q4|dr3.25|hr4.1|pr3.25.head.1|ar4.1.tail.3|br4.1.tail.1: off 0.099 / q 0.091 / qo 0.082 / qok 0.074
+  watched words, bases whose envelope writes them: shedy 0, chedy 0, qokedy 0, chol 0, shol 7, chor 0, shey 3, chey 0, otedy 0, okedy 0, qotedy 0, sheol 1, cheol 0
+two1next: 12528 bases, 60 tried (0.16 s a base); 0 write at least 0.5 of his pages under some q
+  0.412 two.near|next|q2|dr4.1|hr3.18|pr4.1.head.1|ar3.18.whole.4|br3.18.tail.4: off 0.340 / q 0.412 / qo 0.342 / qok 0.363
+  0.404 two.near|next|q1|dr3.18|hr4.7|pr3.18.head.1|ar3.18.head.4|br3.18.head.4: off 0.324 / q 0.404 / qo 0.327 / qok 0.346
+  0.378 two.near|next|q1|dr3.20|hr4.17|pr3.20.head.1|ar3.20.head.4|br4.17.head.3: off 0.295 / q 0.378 / qo 0.299 / qok 0.318
+  watched words, bases whose envelope writes them: shedy 8, chedy 0, qokedy 21, chol 0, shol 17, chor 0, shey 12, chey 0, otedy 10, okedy 16, qotedy 11, sheol 11, cheol 0
+two3one: 1728 bases, 60 tried (0.22 s a base); 38 write at least 0.5 of his pages under some q
+  0.770 two.near|one|q1|dr4.1|hr3.30|pr4.1.head.3|ar3.30.head.4|b-: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  0.770 two.near|one|q2|dr3.30|hr4.7|pr4.7.head.3|ar3.30.head.4|b-: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  0.770 two.near|one|q4|dr3.20|hr4.7|pr4.7.head.3|ar3.20.head.4|b-: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  watched words, bases whose envelope writes them: shedy 51, chedy 24, qokedy 55, chol 24, shol 60, chor 37, shey 53, chey 39, otedy 52, okedy 55, qotedy 52, sheol 53, cheol 24
+two3pair: 24192 bases, 60 tried (0.48 s a base); 0 write at least 0.5 of his pages under some q
+  0.419 two.near|pair|q3|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br4.1.head.1: off 0.365 / q 0.419 / qo 0.407 / qok 0.410
+  0.413 two.near|pair|q1|dr3.30|hr4.17|pr4.17.head.3|ar3.30.head.4|br4.17.head.1: off 0.364 / q 0.413 / qo 0.406 / qok 0.412
+  0.333 two.near|pair|q1|dr4.33|hr3.18|pr4.33.tail.3|ar3.18.tail.4|br3.18.tail.1: off 0.282 / q 0.311 / qo 0.301 / qok 0.333
+  watched words, bases whose envelope writes them: shedy 6, chedy 4, qokedy 7, chol 5, shol 27, chor 32, shey 11, chey 33, otedy 4, okedy 5, qotedy 4, sheol 7, cheol 5
+two3next: 19008 bases, 60 tried (0.23 s a base); 20 write at least 0.5 of his pages under some q
+  0.770 two.near|next|q1|dr3.18|hr4.14|pr4.14.head.3|ar3.18.head.4|br3.18.head.4: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  0.770 two.near|next|q2|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br3.25.head.4: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  0.719 two.near|next|q3|dr3.30|hr4.1|pr4.1.head.3|ar4.1.head.3|br3.30.whole.4: off 0.625 / q 0.719 / qo 0.700 / qok 0.693
+  watched words, bases whose envelope writes them: shedy 36, chedy 11, qokedy 49, chol 10, shol 56, chor 33, shey 43, chey 38, otedy 35, okedy 33, qotedy 35, sheol 43, cheol 10
+two13one: 6912 bases, 60 tried (0.24 s a base); 37 write at least 0.5 of his pages under some q
+  0.771 two.near|one|q3|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/1100|ar3.20.head.4|b-: off 0.685 / q 0.768 / qo 0.771 / qok 0.753
+  0.770 two.near|one|q1|dr3.30|hr4.17|pr3.30.head.1/r4.17.head.3/1100|ar3.30.head.4|b-: off 0.686 / q 0.766 / qo 0.770 / qok 0.761
+  0.755 two.near|one|q2|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/0011|ar3.20.head.4|b-: off 0.672 / q 0.754 / qo 0.755 / qok 0.747
+  watched words, bases whose envelope writes them: shedy 48, chedy 21, qokedy 55, chol 21, shol 57, chor 34, shey 52, chey 36, otedy 48, okedy 53, qotedy 48, sheol 52, cheol 21
+two13pair: 96768 bases, 60 tried (0.48 s a base); 0 write at least 0.5 of his pages under some q
+  0.346 two.near|pair|q3|dr4.1|hr3.18|pr4.1.tail.1/r4.1.tail.3/1010|ar3.18.head.4|br4.1.tail.1: off 0.295 / q 0.318 / qo 0.328 / qok 0.346
+  0.327 two.near|pair|q4|dr4.7|hr3.30|pr4.7.tail.1/r4.7.tail.3/0101|ar3.30.head.4|br4.7.tail.1: off 0.286 / q 0.303 / qo 0.307 / qok 0.327
+  0.295 two.near|pair|q2|dr4.33|hr3.18|pr4.33.tail.1/r4.33.tail.3/0101|ar3.18.head.4|br4.33.tail.1: off 0.247 / q 0.267 / qo 0.278 / qok 0.295
+  watched words, bases whose envelope writes them: shedy 7, chedy 1, qokedy 7, chol 2, shol 23, chor 29, shey 8, chey 26, otedy 3, okedy 2, qotedy 3, sheol 5, cheol 1
+two13next: 76032 bases, 60 tried (0.20 s a base); 14 write at least 0.5 of his pages under some q
+  0.770 two.near|next|q2|dr3.30|hr4.17|pr3.30.head.1/r4.17.head.3/1010|ar3.30.head.4|br3.30.head.4: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  0.766 two.near|next|q4|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/0011|ar4.1.head.3|br3.25.head.4: off 0.751 / q 0.766 / qo 0.718 / qok 0.738
+  0.719 two.near|next|q3|dr3.18|hr4.14|pr3.18.head.1/r4.14.head.3/0011|ar3.18.whole.4|br3.18.head.4: off 0.635 / q 0.719 / qo 0.679 / qok 0.706
+  watched words, bases whose envelope writes them: shedy 28, chedy 10, qokedy 45, chol 9, shol 50, chor 22, shey 34, chey 27, otedy 23, okedy 32, qotedy 25, sheol 35, cheol 9

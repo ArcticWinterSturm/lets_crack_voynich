@@ -1,7 +1,9 @@
 """
 The second generation of round_trip.py: the first letter of a word written by a program of its own out of ring 1 (a
 prefix), the rest of the word by a second program as before, the q of the qo- words as a mark, a jump or a piece of
-ring 1; and a branch without a thread, where a mark of a disc cuts the item. Every member enciphers Latin and reads it
+ring 1; and a branch without a thread, where a mark of a disc cuts the item; and a branch `two` of it, where the rest
+of a word is cut in two pieces and the prefix out of ring 3 as well. A base whose book cannot write half of his pages
+with the turn free at every letter is not tried further (sieve 0); every other member enciphers Latin and reads it
 straight back (sieve 1), reads the manuscript back (sieve 2) and, past both, goes through the battery (sieve 3).
 
 Question  Can a procedure whose prefix comes from ring 1 write the qo- words the first generation broke on (qodaiin,
@@ -37,6 +39,22 @@ Member    base | rules | stretch, the rules wheel_rules.Rules with their q (rule
           after for the thread; between two signs the nearer). A prefix cut by the holding disc
           would not hold the letter, a knife of the standing disc cuts the same for every letter: neither is listed.
           The batch mark<n> has n distinct marks among dial, hold and the two knives (fewer marks first).
+  two     base `two.near|<rest>|q<quarter>|d<dial>|h<hold>|p<prefix>|a<cut>|b<cut>` (the agent's axes of 21 Nov 2026
+          on the words the batch marknear2 read no member of: -edy is no piece of the wheel, ch and sh start no item
+          of ring 1; every one an axis, none his). The wheel, the dial and the hold as `mark`, a gap as `.near`; only
+          the marks of the dial and the hold cut (two marks). A cut `r<ring>.<place>.<kind>.<ring cut>` is the
+          piece of a kind (whole, head, tail) the line of that mark cuts out of that ring (role_cells).
+            prefix  source 1 (ring 1 by the dial's mark, as `mark`), 3 (ring 3 by the mark of the disc ring 3 is
+                    not on, so the letter is in it) or 13 (`<ring 1>/<ring 3>/<split>`, the same kind, ring 1 where the
+                    quarter of the turn T is a 1 of the split: 1100, 0011, 1010, 0101; "which of them the state says")
+            rest    `one` every later letter one piece (a: as the first generation, the other turning ring by a mark of
+                    either turning disc); `pair` every later letter the piece a and then the piece b, both cut at the
+                    one standing of the wheel the letter and T give (b: as a, or ring 1 by the dial's or the hold's
+                    mark), so b is set by the state, under aim:plain by the letter before ("e" + "dy", "ke" + "dy");
+                    `next` the second letter a, every letter after it b (b as under pair, but not the hold's mark on
+                    ring 1, which cuts the same for every letter), wheel_rules' three roles. A word of `next` is
+                    prefix + a + b at three letters, longer words go on with b; no cap at three letters is built.
+          Batches two<source><rest>, every pair but 1 and one (that is marknear2).
   gap     a thread or a mark in the gap between two items writes nothing (the first generation; the letter is left
           out, `lost`), or `.near` in the branch and `near` in the batch: it takes the nearer item, the thread or the
           mark on its edge sign (steps.Wheel(aim="nearest"), dialing.table(nearest=True); RemoteFox 3 Nov 2026, as
@@ -59,6 +77,13 @@ When q    the round trip decides it so: off writes no q but what the prefix's pi
           and both are tried, the member keeps the better: `shape` he jumps where the manuscript's word has the
           prefix (the q-words of the trip's pages), `stuck` he jumps when the word cannot be written from the turn it
           starts on (wheel_rules.write's jump) and writes the prefix then. `policy` in the record says which held.
+Envelope  sieve 0, before any member of a base: the base's book read by wheel_rules' mode `free` (the turn chosen
+          anew at every letter, the roles kept) over his pages, with each q prefix cut off (off, q, qo, qok). No rule
+          of the state reads a word the free turn does not (a superset of every path; the one exception is a word
+          of eight letters or more at its fewest, which the flat reader would rather call a slip: 8 x 4.09 bits over
+          the slip's 30), so a member whose q's envelope is under LEAST_PARSED never reaches the battery and is not
+          run (`cut` in the checkpoint). On 60 bases spread over marknear2 one envelope reaches 0.508 (q), the rest
+          stay under 0.5; that batch's best member read 0.228 (`envelope`, results/2026-11-21_round_trip_prefix_two).
 Stages    as round_trip.py (sieve 1: `back` of the Latin of TRIP_PAGES pages of language A in the member's shape; sieve
           2: `parsed` of his four pages and samples of A and B, and `parsed_q` / `parsed_other` the same split by
           words starting with q or not, the question of this family; sieve 3 the battery past LEAST_BACK and
@@ -67,9 +92,13 @@ Null      the battery's own (the words of a line in another order, same code), a
           draws of it, not untwist's 3: with 3 the planted mark member's C stood at z 4.8 and the same text shuffled at
           5.5 (the z of three draws), with 10 the planted at C z 12.1, E z 7.8.
 Planted   every part runs its branch's planted member (PLANTED: a prefix of ring 1, a q with the jump, the autokey on
-          the plain letter) the whole way once; `control --branch` does it with a prediction and its text shuffled.
+          the plain letter; in `two` its rest's) the whole way once; `control --branch` does it with a prediction and
+          its text shuffled.
 Merges    nothing: a bench [X] is written cXh and read as the bench or as its signs, every other unit as it stands.
-Not built Z (the last letter by a third program, word_grammar's): every rest program again per base, the cost of a
+Not built in `two`: marks other than the dial's and the hold's (a mark of the standing rings on ring 3, a third
+          mark of a turning disc), batches without `near`, the thread branch's two pieces, a cap of `next` at three
+          letters.
+          Z (the last letter by a third program, word_grammar's): every rest program again per base, the cost of a
           batch times the rests. The thread branch has no planted member the control holds for: on one quarter the
           rest's outputs of the first generation (item, sign, run of ring 3 or 4) cut 8 or 9 items, too few for 17
           letters, so a member either loses letters into gaps or, with `near`, writes two letters alike; the members
@@ -86,6 +115,9 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py run --batch marknear2 --part 0 --parts 100 --limit 2 --checkpoint results/2026-11-21_round_trip_prefix/probe.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py jobs --batch marknear2 --parts 100 > round_trip_prefix_mark_jobs.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py summary pool/round_trip_prefix_*.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py control --branch two.pair > results/2026-11-21_round_trip_prefix_two/control_pair_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py envelope --batch two3one --batch two1pair --bases 60 > results/2026-11-21_round_trip_prefix_two/envelope_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py jobs --batch two3one --parts 100 > round_trip_prefix_two_jobs.txt
 """
 
 from __future__ import annotations
@@ -93,6 +125,7 @@ from __future__ import annotations
 import sys
 import json
 import time
+import base64
 import random
 import hashlib
 import argparse
@@ -123,11 +156,22 @@ from bruteforcers.short_programs import wheel_rules as wr
 from bruteforcers.short_programs import instructions as ins
 
 JOB = "round_trip_prefix"
-FORMAT = "round_trip_prefix 1"
+FORMAT = "round_trip_prefix 2"
 LISTED = "round_trip_prefix.json"
 MARK = "mark"
 THREAD = "thread"
-BRANCHES = (MARK, THREAD)
+TWO = "two"
+BRANCHES = (MARK, THREAD, TWO)
+ONE = "one"
+PAIR = "pair"
+NEXT = "next"
+RESTS = (ONE, PAIR, NEXT)
+SOURCES = ("1", "3", "13")
+SPLITS = ("1100", "0011", "1010", "0101")
+NO_PIECE = "-"
+TWO_BATCHES = {f"{TWO}{source}{rest}": (source, rest) for source in SOURCES for rest in RESTS if (source, rest) != ("1", ONE)}
+ENVELOPE_PREFIXES = (None, *wr.Q_PREFIXES)
+WATCHED = ("shedy", "chedy", "qokedy", "chol", "shol", "chor", "shey", "chey", "otedy", "okedy", "qotedy", "sheol", "cheol")
 PREFIX_RING = 1
 REST_RINGS = (3, 4)
 PREFIX_CUTS = ("item", "sign", "before", "unitbefore")
@@ -137,7 +181,7 @@ GAPS = {"": "middle", NEAR: "nearest"}
 STEPS_OF_BATCH = {f"{THREAD}{gap}{a}{b}": (gap, a, b) for gap in (NEAR, "") for a in (1, 2) for b in (1, 2)}
 MARKS_OF_BATCH = {f"{MARK}{gap}{n}": (gap, n) for gap in (NEAR, "") for n in (2, 3, 4)}
 UNLISTED = (f"{THREAD}{NEAR}22", f"{THREAD}22")
-BATCHES = tuple(batch for batch in (*MARKS_OF_BATCH, *STEPS_OF_BATCH) if batch not in UNLISTED)
+BATCHES = tuple(batch for batch in (*MARKS_OF_BATCH, *STEPS_OF_BATCH, *TWO_BATCHES) if batch not in UNLISTED)
 KEPT = (f"{MARK}{NEAR}2", f"{MARK}2", f"{THREAD}{NEAR}11", f"{THREAD}11")
 MARK_KINDS = {"whole": cut.WHOLE, "head": dialing.HEAD, "tail": dialing.TAIL}
 LETTER_DISCS = (3, 4)
@@ -162,6 +206,9 @@ NULL_DRAWS = 10
 PLANTED = {
     MARK: "mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page",
     THREAD: "thread.near|q3+thread1+before|q3+find4+item|none|f2|aim:plain.q1,q:qo@|page",
+    f"{TWO}.{ONE}": "two.near|one|q1|dr4.17|hr3.30|pr4.14.tail.1|ar4.33.tail.3|b-|aim:plain.q1,q:qo@|page",
+    f"{TWO}.{PAIR}": "two.near|pair|q3|dr3.20|hr4.17|pr3.20.tail.1|ar4.17.tail.3|br3.20.tail.4|aim:plain.q1,q:qo@|page",
+    f"{TWO}.{NEXT}": "two.near|next|q3|dr3.30|hr4.1|pr3.30.tail.1|ar4.1.head.3|br3.30.head.1|aim:plain.q1,q:qo@|page",
 }
 PREDICTION = f"""\
 Prediction (written before the run):
@@ -174,12 +221,17 @@ Prediction (written before the run):
             q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
             cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
             Whether any member reads half of his four pages, and what the battery says of it, is not expected
-            either way; C and E a little above the null are the seam."""
+            either way; C and E a little above the null are the seam.
+  two       sieve 0 drops every base whose prefix is of ring 1 alone and every base of the rest pair (none of 60 a
+            batch passed it on the probe); about half the bases whose prefix is of ring 3 pass it, and their pieces
+            spell shedy, chedy, chol and shol. Fewer of their members give their Latin back than the planted ones (a
+            prefix of ring 3 and a rest of ring 3 or 4 cut like pieces); whether one of them reads half his pages
+            and what the battery says of it is not expected either way."""
 
 
 def main() -> None:
     args = parse_args()
-    {"list": write_list, "run": run, "jobs": jobs, "summary": summary, "control": control, "cost": cost}[args.command](args)
+    {"list": write_list, "run": run, "jobs": jobs, "summary": summary, "control": control, "cost": cost, "envelope": envelopes}[args.command](args)
 
 
 def parse_args() -> argparse.Namespace:
@@ -198,11 +250,14 @@ def parse_args() -> argparse.Namespace:
     reader = commands.add_parser("summary", help="over the checkpoints of finished jobs: the funnel, the q-words, the best, the battery")
     reader.add_argument("files", nargs="+")
     checker = commands.add_parser("control", help="a branch's planted member the whole way, and its text shuffled")
-    checker.add_argument("--branch", choices=BRANCHES, required=True)
+    checker.add_argument("--branch", choices=tuple(PLANTED), required=True, help="a branch, or two.<rest>")
     checker.add_argument("--null-draws", type=int, default=NULL_DRAWS, help="the battery's nulls (z from so many draws)")
     timer = commands.add_parser("cost", help="seconds a member by stage on this machine, over bases spread over a batch")
     timer.add_argument("--bases", type=int, default=3)
     timer.add_argument("--members", type=int, default=0, help="only so many members of a base, spread over its list (0: all)")
+    sizer = commands.add_parser("envelope", help="sieve 0 over bases spread over batches: how many pass, the best, the watched words")
+    sizer.add_argument("--batch", choices=BATCHES, action="append", required=True)
+    sizer.add_argument("--bases", type=int, default=60)
     for command in (runner, lines, timer):
         command.add_argument("--batch", choices=BATCHES, required=True)
     for command in (runner, timer):
@@ -212,10 +267,13 @@ def parse_args() -> argparse.Namespace:
 
 
 def write_list(args: argparse.Namespace) -> None:
-    """The bases of every batch counted; those of KEPT (the batches with job files) into scripts/LISTED, the rest enumerated where run."""
+    """
+    The bases of every batch counted; those of KEPT (the batches with job files) into scripts/LISTED by name, those of
+    `two` as a mask over two_names (its_mask), the rest enumerated where run.
+    """
     batches, counts = enumerated()
     path = Path(__file__).resolve().parents[2] / LISTED
-    kept = {batch: batches[batch] for batch in KEPT}
+    kept = {batch: batches[batch] for batch in KEPT} | {batch: its_mask(batch, batches[batch]) for batch in TWO_BATCHES}
     path.write_text(json.dumps({"listing": listing_registration(), "counts": counts, "batches": kept}, indent=0) + "\n")
     for batch, bases in batches.items():
         members = len(bases) * len(member_rules(branch_of(batch)))
@@ -224,8 +282,21 @@ def write_list(args: argparse.Namespace) -> None:
         print(f"  {key}: {value}")
 
 
+def its_mask(batch: str, bases: list[str]) -> str:
+    """The bases of a batch of `two` as bits over two_names(batch), packed and in base64."""
+    chosen = set(bases)
+    bits = np.array([name in chosen for name in two_names(batch)], dtype=bool)
+    return base64.b64encode(np.packbits(bits).tobytes()).decode()
+
+
+def bases_of_mask(batch: str, mask: str) -> list[str]:
+    names = two_names(batch)
+    bits = np.unpackbits(np.frombuffer(base64.b64decode(mask), dtype=np.uint8))[: len(names)]
+    return [name for name, bit in zip(names, bits.tolist()) if bit]
+
+
 def branch_of(batch: str) -> str:
-    return MARK if batch in MARKS_OF_BATCH else THREAD
+    return MARK if batch in MARKS_OF_BATCH else TWO if batch in TWO_BATCHES else THREAD
 
 
 def enumerated(wanted: tuple[str, ...] = BATCHES) -> tuple[dict[str, list[str]], dict[str, int]]:
@@ -242,7 +313,8 @@ def enumerated(wanted: tuple[str, ...] = BATCHES) -> tuple[dict[str, list[str]],
             counts[f"{batch}: candidates, not listed"] = len(thread_names((STEPS_OF_BATCH[batch],)))
     marks = [name for gap in GAPS if any(MARKS_OF_BATCH.get(batch, ("?",))[0] == gap for batch in wanted) for name in mark_names(gap)]
     threads = thread_names(tuple(steps for batch, steps in STEPS_OF_BATCH.items() if batch in wanted))
-    candidates = [name for name in marks + threads if batch_of(name) in batches]
+    twos = [name for batch in wanted if batch in TWO_BATCHES for name in two_names(batch)]
+    candidates = [name for name in marks + threads + twos if batch_of(name) in batches]
     progress = report.Progress(report.job_name(), total=len(candidates), part="list", unit="base")
     for k, name in enumerate(candidates):
         bound = bound_named(name)
@@ -252,7 +324,8 @@ def enumerated(wanted: tuple[str, ...] = BATCHES) -> tuple[dict[str, list[str]],
         elif writes_plain_text(bound):
             counts[f"{batch}: a role writes the plain text"] += 1
         else:
-            mark = batch_of(name) + st.fingerprint(bound.books[FAMILY]) + ("" if bound.places is None else hashlib.sha256(bound.places[FAMILY].tobytes()).hexdigest())
+            extra = hashlib.sha256(repr(bound.pieces[len(world().universe.pieces) :]).encode()).hexdigest()
+            mark = batch_of(name) + st.fingerprint(bound.books[FAMILY]) + extra + ("" if bound.places is None else hashlib.sha256(bound.places[FAMILY].tobytes()).hexdigest())
             if mark in seen:
                 counts[f"{batch}: the same book"] += 1
             else:
@@ -266,15 +339,20 @@ def enumerated(wanted: tuple[str, ...] = BATCHES) -> tuple[dict[str, list[str]],
 
 
 def writes_both_roles(bound: wr.Bound) -> bool:
-    """Some turn writes some letter as a first letter and some letter as a later one."""
+    """Some turn writes some letter in every role (the first letter, the later ones)."""
     book = bound.books[FAMILY]
-    return bool((book[:, :, 0] >= 0).any() and (book[:, :, 1] >= 0).any())
+    return all((book[:, :, role] >= 0).any() for role in range(book.shape[2]))
 
 
 def writes_plain_text(bound: wr.Bound) -> bool:
-    """A role writes every letter as its own sign of the row (steps.identity): it copies the plain text."""
+    """
+    A role writes every letter as its own sign of the row (steps.identity): it copies the plain text. A role that
+    writes a piece of two cuts (rest `pair`) never does.
+    """
     book = bound.books[FAMILY]
-    return any(st.identity(world().composer.wheel, book[:, :, role : role + 1]) for role in range(wr.ROLES))
+    own = len(world().universe.pieces)
+    roles = [role for role in range(book.shape[2]) if book[:, :, role].max() < own]
+    return any(st.identity(world().composer.wheel, book[:, :, role : role + 1]) for role in roles)
 
 
 def mark_names(gap: str = "") -> list[str]:
@@ -330,6 +408,88 @@ def marker_of(name: str) -> knife.Marker:
     return found[0]
 
 
+def two_names(batch: str) -> list[str]:
+    """
+    Every base of a batch of `two` (module, Member: two): the dial and the hold on their discs, the prefix of the
+    batch's source, the rest's pieces, every kind; only the marks of the dial and of the hold cut.
+    """
+    source, rest = TWO_BATCHES[batch]
+    out = []
+    for quarter in range(1, 5):
+        for disc in LETTER_DISCS:
+            other = REST_RINGS[0] if disc == REST_RINGS[1] else REST_RINGS[1]
+            for dial, hold in itertools.product(disc_markers(disc), disc_markers(other)):
+                heads = [f"{token(TWO, NEAR)}|{rest}|q{quarter}|d{marker_id(dial)}|h{marker_id(hold)}|p{prefix}" for prefix in prefix_names(source, dial, hold)]
+                firsts = [one.name for one in rest_cuts(dial, hold)]
+                seconds = [NO_PIECE] if rest == ONE else [one.name for one in second_cuts(dial, hold, rest)]
+                out += [f"{head}|a{a}|b{b}" for head in heads for a in firsts for b in seconds]
+    return out
+
+
+def prefix_names(source: str, dial: knife.Marker, hold: knife.Marker) -> list[str]:
+    """
+    The prefixes of a source, each a Cut by a mark of the dial or the hold that holds the letter: ring 1 by the dial's
+    mark, ring 3 by the mark of the disc it is not on, `13` either by the quarter of the turn T (SPLITS: `1` ring 1).
+    """
+    third = hold if dial.ring == 3 else dial
+    ring1 = [Cut(dial, kind, PREFIX_RING) for kind in MARK_KINDS]
+    ring3 = [Cut(third, kind, 3) for kind in MARK_KINDS]
+    if source == "1":
+        return [one.name for one in ring1]
+    if source == "3":
+        return [one.name for one in ring3]
+    return [f"{a.name}/{b.name}/{split}" for a, b in zip(ring1, ring3) for split in SPLITS]
+
+
+def rest_cuts(dial: knife.Marker, hold: knife.Marker) -> list[Cut]:
+    """The rest's first piece as the first generation's: the other turning ring by a mark of either turning disc."""
+    return [Cut(dial, kind, hold.ring) for kind in MARK_KINDS] + [Cut(hold, kind, dial.ring) for kind in MARK_KINDS]
+
+
+def second_cuts(dial: knife.Marker, hold: knife.Marker, rest: str) -> list[Cut]:
+    """
+    The rest's second piece: as the first, or ring 1 by the dial's or the hold's mark; under `next` it writes a letter
+    of its own, so not by the hold's mark on ring 1 (that cuts the same for every letter).
+    """
+    standing = [Cut(dial, kind, PREFIX_RING) for kind in MARK_KINDS]
+    if rest == PAIR:
+        standing += [Cut(hold, kind, PREFIX_RING) for kind in MARK_KINDS]
+    return rest_cuts(dial, hold) + standing
+
+
+@dataclasses.dataclass(frozen=True)
+class Cut:
+    """A piece of a base of `two`: what the line of a mark cuts out of a ring, by its kind (module, Member: two)."""
+
+    marker: knife.Marker
+    kind: str
+    ring: int
+
+    @property
+    def name(self) -> str:
+        return f"{marker_id(self.marker)}.{self.kind}.{self.ring}"
+
+    @classmethod
+    def named(cls, name: str) -> Cut:
+        """
+        The cut of a name `r<ring>.<place>.<kind>.<ring cut>`.
+
+        Raises:
+            ValueError: Another shape, an unknown kind or a mark on the disc of the ring it cuts.
+        """
+        parts = name.split(".")
+        if len(parts) != 4 or parts[2] not in MARK_KINDS:
+            raise ValueError(f"a cut is r<ring>.<place>.<kind>.<ring>, kind one of {tuple(MARK_KINDS)}, not {name!r}")
+        one = cls(marker_of(f"{parts[0]}.{parts[1]}"), parts[2], int(parts[3]))
+        disc = knife.disc_of(dialing.LAYOUT)
+        if disc[one.marker.ring] == disc[one.ring]:
+            raise ValueError(f"{name}: the mark lies on the disc of the ring it cuts")
+        return one
+
+    def describe(self) -> str:
+        return f"{self.kind} of ring {self.ring} under {self.marker.describe()}"
+
+
 def thread_names(steps: tuple[tuple[str, int, int], ...] = tuple(STEPS_OF_BATCH.values())) -> list[str]:
     """Every thread base (module, Member) of the gap and steps of prefix and rest: prefix x rest x operation x family on one quarter."""
     out = []
@@ -381,6 +541,9 @@ def batch_of(name: str) -> str:
     if branch == MARK:
         markers = {parts[2][1:], parts[3][1:], parts[4][1:].rsplit(".", 1)[0], parts[5][1:].rsplit(".", 1)[0]}
         return f"{MARK}{gap}{len(markers)}"
+    if branch == TWO:
+        prefix = parts[5][1:]
+        return f"{TWO}{'13' if '/' in prefix else prefix.rsplit('.', 1)[1]}{parts[1]}"
     return f"{THREAD}{gap}{len(bz.program_of(parts[1]).steps)}{len(bz.program_of(parts[2]).steps)}"
 
 
@@ -416,21 +579,25 @@ def bound_named(name: str) -> wr.Bound:
     """
     branch, gap = token_of(name)
     parts = name.split("|")
+    extra: tuple[tuple[str, ...], ...] = ()
     if branch == MARK:
         book, places = mark_book(parts, gap), None
+    elif branch == TWO:
+        (book, extra), places = two_book(parts, gap), None
     else:
         book, places = thread_book(parts, gap)
     universe = world().universe
+    roles = book.shape[2]
     return wr.Bound(
         name,
         [book],
         1,
-        wr.ROLES,
+        roles,
         [np.zeros(book.size, dtype=np.int64)],
         {},
-        tuple(universe.pieces),
+        tuple(universe.pieces) + extra,
         places,
-        wr.ROLES,
+        roles,
     )
 
 
@@ -474,17 +641,102 @@ def mark_book(parts: list[str], gap: str = "") -> np.ndarray:
     prefix_marker, prefix_kind = prefix[1:].rsplit(".", 1)
     rest_marker, rest_kind = rest[1:].rsplit(".", 1)
     prefix_marker, rest_marker = marker_of(prefix_marker), marker_of(rest_marker)
+    first = Cut(prefix_marker, prefix_kind, PREFIX_RING)
+    second = Cut(rest_marker, rest_kind, hold.ring if rest_marker.ring == dial.ring else dial.ring)
+    cells = [role_cells(one, quarter, dial, hold, bool(gap)) for one in (first, second)]
+    return np.ascontiguousarray(np.stack(cells, axis=2))
+
+
+def two_book(parts: list[str], gap: str) -> tuple[np.ndarray, tuple[tuple[str, ...], ...]]:
+    """
+    [68, 17, roles] per place T of the hold and letter: the prefix (role 0) and the rest (module, Member: two); under
+    `one` the rest's first piece writes every later letter, under `next` it writes the second letter and the second
+    piece every one after it (roles 3), under `pair` both pieces together write every later letter: role 1 is then
+    the piece of the two cuts read one after the other, a piece the wheel's universe lacks. The extra pieces of the
+    book, sorted, are its universe's own after the wheel's (reading.Universe.extended).
+
+    Raises:
+        ValueError: A rest other than RESTS, a second piece under `one` or none under the others, a split of
+            another shape.
+    """
+    _, rest, quarter, dial, hold, prefix, first, second = parts
+    if rest not in RESTS or (rest == ONE) != (second[1:] == NO_PIECE):
+        raise ValueError(f"the rest is one of {RESTS}, with a second piece unless it is {ONE}, not {rest!r} with {second!r}")
+
+    quarter = int(quarter[1:])
+    dial, hold = marker_of(dial[1:]), marker_of(hold[1:])
+    nearest = bool(gap)
+    cells = [prefix_cells(prefix[1:], quarter, dial, hold, nearest), role_cells(Cut.named(first[1:]), quarter, dial, hold, nearest)]
+    if rest == ONE:
+        return np.ascontiguousarray(np.stack(cells, axis=2)), ()
+
+    later = role_cells(Cut.named(second[1:]), quarter, dial, hold, nearest)
+    if rest == NEXT:
+        return np.ascontiguousarray(np.stack(cells + [later], axis=2)), ()
+
+    paired, extra = paired_cells(cells[1], later)
+    return np.ascontiguousarray(np.stack([cells[0], paired], axis=2)), extra
+
+
+def prefix_cells(name: str, quarter: int, dial: knife.Marker, hold: knife.Marker, nearest: bool) -> np.ndarray:
+    """
+    [68, 17] the prefix of a name of prefix_names: one cut, or `<ring 1>/<ring 3>/<split>`, the cut of ring 1 where
+    the split has 1 at the quarter of the turn T.
+
+    Raises:
+        ValueError: A split that is not four of 0 and 1.
+    """
+    if "/" not in name:
+        return role_cells(Cut.named(name), quarter, dial, hold, nearest)
+
+    ring1, ring3, split = name.split("/")
+    if len(split) != 4 or set(split) - {"0", "1"}:
+        raise ValueError(f"a split is four of 0 and 1, one a quarter of the turn, not {split!r}")
+    first = np.array([split[turn // st.QUARTER] == "1" for turn in range(wr.FAMILY)])
+    return np.where(first[:, None], role_cells(Cut.named(ring1), quarter, dial, hold, nearest), role_cells(Cut.named(ring3), quarter, dial, hold, nearest))
+
+
+def paired_cells(first: np.ndarray, second: np.ndarray) -> tuple[np.ndarray, tuple[tuple[str, ...], ...]]:
+    """
+    [68, 17] the two pieces of every cell read one after the other as one piece, -1 where either is missing: its id
+    in the wheel's universe when it has the piece, else among the extra pieces (sorted) after it.
+    """
+    pieces = world().universe.pieces
+    ids = piece_ids()
+    both = (first >= 0) & (second >= 0)
+    pairs = np.unique(np.stack([first[both], second[both]], axis=1), axis=0) if both.any() else np.zeros((0, 2), dtype=np.int64)
+    joined = {(int(a), int(b)): pieces[a] + pieces[b] for a, b in pairs.tolist()}
+    extra = tuple(sorted({piece for piece in joined.values() if piece not in ids}))
+    own = {piece: len(pieces) + k for k, piece in enumerate(extra)}
+    out = np.full(first.shape, -1, dtype=np.int64)
+    for (a, b), piece in joined.items():
+        out[(first == a) & (second == b)] = ids.get(piece, own.get(piece))
+    return out, extra
+
+
+def role_cells(one: Cut, quarter: int, dial: knife.Marker, hold: knife.Marker, nearest: bool) -> np.ndarray:
+    """
+    [68, 17] the piece the cut gives per place T of the hold and letter of the quarter: the dial lies on the letter's
+    sign, the hold on place T, a disc without either (rings 1 and 2) stands.
+
+    Raises:
+        ValueError: A piece the universe lacks.
+    """
     letters = np.arange(st.NP) + st.QUARTER * (quarter - 1)
-    book = np.full((wr.FAMILY, st.NP, wr.ROLES), -1, dtype=np.int64)
-    first = cut_table(knife.Knife(prefix_marker, PREFIX_RING), prefix_kind, dial, None, bool(gap))
-    book[:, :, 0] = first[letters, 0][None, :]
-    if rest_marker.ring == dial.ring:
-        table = cut_table(knife.Knife(rest_marker, hold.ring), rest_kind, dial, hold, bool(gap))
-        book[:, :, 1] = table[letters, :].T
-    else:
-        table = cut_table(knife.Knife(rest_marker, dial.ring), rest_kind, hold, dial, bool(gap))
-        book[:, :, 1] = table[:, letters]
-    return book
+    turns = np.arange(wr.FAMILY)
+
+    def dial_of(ring: int) -> tuple[knife.Marker | None, np.ndarray]:
+        if ring == dial.ring:
+            return dial, letters[None, :]
+        if ring == hold.ring:
+            return hold, turns[:, None]
+        return None, np.zeros((1, 1), dtype=np.int64)
+
+    marker_dial, rows = dial_of(one.marker.ring)
+    ring_dial, cols = dial_of(one.ring)
+    table = cut_table(knife.Knife(one.marker, one.ring), one.kind, marker_dial, ring_dial, nearest)
+    rows, cols = np.broadcast_arrays(rows, cols)
+    return np.ascontiguousarray(np.broadcast_to(table[rows, cols], (wr.FAMILY, st.NP)))
 
 
 @functools.cache
@@ -503,7 +755,7 @@ def cut_table(blade: knife.Knife, kind: str, marker_dial: knife.Marker, ring_dia
 def member_rules(branch: str) -> tuple[tuple[wr.Rules, str], ...]:
     """The rules, each with every q of the axis, and stretches of every member of a base (module, Member: rules)."""
     rules = [one for one, stretch in rt.member_rules() if stretch == rt.STRETCHES[0]]
-    if branch == MARK:
+    if branch != THREAD:
         rules = [one for one in rules if one.aim != wr.AIM_PLACE]
     return tuple(
         (dataclasses.replace(one, q_prefix=prefix, q_aim=aim), stretch)
@@ -556,6 +808,9 @@ def run(args: argparse.Namespace) -> None:
         "members": {},
         "tokens": trial.tokens(),
         "parsed_by": {},
+        "envelope": {},
+        "envelope_by": {},
+        "cut": 0,
         "finished": False,
     }
 
@@ -574,17 +829,27 @@ def run(args: argparse.Namespace) -> None:
         total=1 + len(names),
         part="members",
         unit="member",
-        done=int(record["planted"] is not None) + sum(1 for name in names if name in record["members"]),
+        done=int(record["planted"] is not None) + sum(1 for name in names if name in record["members"]) + record["cut"],
         checkpoint=checkpoint,
     )
     started = time.time()
+    planted = planted_of(args.batch)
     if record["planted"] is None:
-        record["planted"] = trial.planted(PLANTED[branch])
+        record["planted"] = trial.planted(planted)
         progress.advance(1, "planted")
-    print(f"planted {PLANTED[branch]}: {record_line(record['planted'])}", flush=True)
+    print(f"planted {planted}: {record_line(record['planted'])}", flush=True)
     for base in mine:
+        if base in record["envelope"]:
+            continue
+
+        shares, spelled = trial.envelope(base)
+        cut_here = 0
         for rules, stretch in members:
             name = member_name(base, rules, stretch)
+            if shares[q_label(rules.q_prefix, False)] < LEAST_PARSED:
+                cut_here += 1
+                progress.advance(1, name)
+                continue
             if name in record["members"]:
                 continue
 
@@ -593,11 +858,25 @@ def run(args: argparse.Namespace) -> None:
             for form in parsed:
                 record["parsed_by"][form] = record["parsed_by"].get(form, 0) + 1
             progress.advance(1, name)
-        print(base_line(base, record["members"]) + f"; {time.time() - started:.0f} s", flush=True)
+        record["envelope"][base] = shares
+        record["cut"] += cut_here
+        for form in spelled:
+            record["envelope_by"][form] = record["envelope_by"].get(form, 0) + 1
+        print(base_line(base, record["members"]) + f"; envelope {envelope_line(shares)}; {time.time() - started:.0f} s", flush=True)
     record["finished"] = True
     progress.finish()
     checkpoint()
     print(f"{len(mine)} bases of the part, {time.time() - started:.0f} s here; peak {rt.peak_mb()} MB", flush=True)
+
+
+def envelope_line(shares: dict[str, float]) -> str:
+    return " / ".join(f"{label} {share:.3f}" for label, share in shares.items())
+
+
+def planted_of(batch: str) -> str:
+    """The planted member a part of the batch runs: its branch's, in `two` its rest's."""
+    branch = branch_of(batch)
+    return PLANTED[f"{TWO}.{TWO_BATCHES[batch][1]}" if branch == TWO else branch]
 
 
 def base_line(base: str, members: dict[str, dict]) -> str:
@@ -632,12 +911,28 @@ def summary(args: argparse.Namespace) -> None:
     tokens: dict[str, int] = {}
     parsed_by: collections.Counter = collections.Counter()
     planted: list[dict] = []
-    unfinished = 0
+    envelopes: list[tuple[float, str, dict[str, float]]] = []
+    spelled_by: collections.Counter = collections.Counter()
+    unfinished = cut_off = bases = alive = both = 0
+    alive_back = 0.0
     for name in args.files:
         record = json.loads(Path(name).read_bytes())
         unfinished += not record.get("finished")
         tokens = tokens or record["tokens"]
         parsed_by.update(record["parsed_by"])
+        spelled_by.update(record.get("envelope_by", {}))
+        cut_off += record.get("cut", 0)
+        best_back: dict[str, float] = {}
+        for member, one in record["members"].items():
+            base = member.rsplit("|", 2)[0]
+            best_back[base] = max(best_back.get(base, 0.0), one["back"])
+        for base, shares in record.get("envelope", {}).items():
+            bases += 1
+            if max(shares.values()) >= LEAST_PARSED:
+                alive += 1
+                both += best_back.get(base, 0.0) >= LEAST_BACK
+                alive_back = max(alive_back, best_back.get(base, 0.0))
+            envelopes = sorted(envelopes + [(max(shares.values()), base, shares)], key=lambda row: -row[0])[:TOP_SHOWN // 2]
         if record.get("planted") is not None:
             planted.append(record["planted"])
         for member, one in record["members"].items():
@@ -658,7 +953,13 @@ def summary(args: argparse.Namespace) -> None:
             best = sorted(best + [(rt.parse_rank(one), member, one)], key=lambda row: -row[0])[:TOP_SHOWN]
             best_q = sorted(best_q + [(one["parsed_q"]["pages"], member, one)], key=lambda row: -row[0])[:TOP_SHOWN // 2]
     print(f"{len(args.files)} checkpoints ({unfinished} unfinished)")
-    print("the funnel:")
+    if bases:
+        print(f"sieve 0, the envelope (the book with the turn free at every letter) of his pages: {alive} of {bases} bases write at least {LEAST_PARSED} of them under some q; {cut_off} members under it not run")
+        print(f"  of the {alive} bases past it {both} have a member that gives its Latin back; the best back among their members {alive_back:.3f}")
+        print(f"  the best {len(envelopes)} envelopes (by q: off / q / qo / qok):")
+        for _, base, shares in envelopes:
+            print(f"  {base}: {envelope_line(shares)}")
+    print("the funnel (members run):")
     for key in ("members", "give their Latin back", *(f"read at least {least} of his pages" for least in PARSED_STEPS), "through the battery"):
         print(f"  {key}: {funnel[key]}")
     print("by q (members / give their Latin back / of those read at least half the q-words of his pages):")
@@ -686,6 +987,8 @@ def summary(args: argparse.Namespace) -> None:
     print("  " + ", ".join(f"{form} {tokens[form]}" for form in none[:WORDS_SHOWN]))
     print(f"words only 1 to {FEW_MEMBERS} of the {passed} members read ({len(few)} forms; form, words, members):")
     print("  " + ", ".join(f"{form} {tokens[form]} {parsed_by[form]}" for form in few[:WORDS_SHOWN]))
+    print(f"watched words (form, words, members that give their Latin back and read it, bases whose envelope of his pages writes it of {bases}):")
+    print("  " + ", ".join(f"{form} {tokens.get(form, 0)} {parsed_by[form]} {spelled_by[form]}" for form in WATCHED))
     q_forms = sorted((form for form in tokens if form.startswith("q")), key=lambda form: -tokens[form])
     print(f"the q-words of the texts and how many members that give their Latin back read them (the commonest {WORDS_SHOWN}):")
     print("  " + ", ".join(f"{form} {tokens[form]} {parsed_by[form]}" for form in q_forms[:WORDS_SHOWN]))
@@ -746,6 +1049,22 @@ def describe_base(base: str) -> str:
     if branch == THREAD:
         prefix, rest = bz.program_of(parts[1]), bz.program_of(parts[2])
         return f"prefix: {prefix.describe()}; rest: {rest.describe()}; operation {parts[3]}, beak's family {parts[4]}{told}"
+    if branch == TWO:
+        _, rest, quarter, dial, hold, prefix, first, second = parts
+        if "/" in prefix:
+            ring1, ring3, split = prefix[1:].split("/")
+            prefix = f"{Cut.named(ring1).describe()} where the turn's quarter is a 1 of {split}, else {Cut.named(ring3).describe()}"
+        else:
+            prefix = Cut.named(prefix[1:]).describe()
+        later = {
+            ONE: f"every later letter: {Cut.named(first[1:]).describe()}",
+            PAIR: f"every later letter: {Cut.named(first[1:]).describe()}, then {Cut.named(second[1:]).describe()}",
+            NEXT: f"the second letter: {Cut.named(first[1:]).describe()}; every letter after it: {Cut.named(second[1:]).describe()}",
+        }[rest]
+        return (
+            f"the letter's sign in quarter {quarter[1:]} sets {marker_of(dial[1:]).describe()}; {marker_of(hold[1:]).describe()} holds the state; "
+            f"prefix: {prefix}; {later}{told}"
+        )
     dial, hold = marker_of(parts[2][1:]), marker_of(parts[3][1:])
     prefix, prefix_kind = parts[4][1:].rsplit(".", 1)
     rest, rest_kind = parts[5][1:].rsplit(".", 1)
@@ -786,6 +1105,29 @@ def cost(args: argparse.Namespace) -> None:
     print(f"a member {total:.3f} s on average; the batch {len(listed)} bases, {len(listed) * len(members)} members, {len(listed) * len(members) * total / 3600:.0f} core-hours; a base {len(members) * total / 60:.1f} min; peak {rt.peak_mb()} MB")
 
 
+def envelopes(args: argparse.Namespace) -> None:
+    """Command envelope (module, Envelope): sieve 0 over --bases bases spread evenly over each batch's list."""
+    trial = Trial(DRAW_SEED, NULL_DRAWS)
+    for batch in args.batch:
+        listed = listed_bases(batch)
+        sample = listed[:: max(1, len(listed) // args.bases)][: args.bases]
+        progress = report.Progress(report.job_name(), total=len(sample), part=batch, unit="base")
+        started = time.time()
+        rows, spelled = [], collections.Counter()
+        for base in sample:
+            shares, parsed = trial.envelope(base)
+            rows.append((max(shares.values()), base, shares))
+            spelled.update(parsed & set(WATCHED))
+            progress.advance(1, base)
+        progress.finish()
+        rows.sort(key=lambda row: -row[0])
+        passed = sum(row[0] >= LEAST_PARSED for row in rows)
+        print(f"{batch}: {len(listed)} bases, {len(rows)} tried ({(time.time() - started) / max(1, len(rows)):.2f} s a base); {passed} write at least {LEAST_PARSED} of his pages under some q", flush=True)
+        for share, base, shares in rows[:3]:
+            print(f"  {share:.3f} {base}: {envelope_line(shares)}", flush=True)
+        print("  watched words, bases whose envelope writes them: " + ", ".join(f"{form} {spelled[form]}" for form in WATCHED), flush=True)
+
+
 def listed_bases(batch: str) -> list[str]:
     """The bases of a batch: out of the code bundle's list when this code made it, else enumerated here."""
     try:
@@ -793,7 +1135,8 @@ def listed_bases(batch: str) -> list[str]:
     except FileNotFoundError:
         listing = {}
     if listing.get("listing") == listing_registration() and batch in listing["batches"]:
-        return listing["batches"][batch]
+        kept = listing["batches"][batch]
+        return bases_of_mask(batch, kept) if batch in TWO_BATCHES else kept
 
     print(f"{LISTED} does not hold this code's list of {batch}: the batch is enumerated here", file=sys.stderr, flush=True)
     return enumerated((batch,))[0][batch]
@@ -801,12 +1144,12 @@ def listed_bases(batch: str) -> list[str]:
 
 def listing_registration() -> str:
     """What a kept list holds for: the wheel's reading, the code that makes the books, the family's format."""
-    code = b"".join(Path(module.__file__).read_bytes() for module in (st, ins, dialing, knife, cut))
+    code = b"".join(Path(module.__file__).read_bytes() for module in (st, ins, rd, dialing, knife, cut))
     return hashlib.sha256(json.dumps(sources.fingerprint(), sort_keys=True).encode() + code + FORMAT.encode()).hexdigest()
 
 
 def registration() -> str:
-    modules = (st, ins, wr, bs, bz, rt, untwist, decrypt, dialing, knife, cut)
+    modules = (st, ins, wr, rd, bs, bz, rt, untwist, decrypt, dialing, knife, cut)
     code = b"".join(Path(module.__file__).read_bytes() for module in modules) + Path(__file__).read_bytes()
     return hashlib.sha256(json.dumps(sources.fingerprint(), sort_keys=True).encode() + code + FORMAT.encode()).hexdigest()
 
@@ -869,8 +1212,9 @@ class Trial:
         self.world = world()
         self.seed = seed
         self.null_draws = null_draws
-        self.books: dict[tuple[str, str, str | None], rt.Book] = {}
+        self.books: dict[tuple[str | None, str, str, str | None], rt.Book] = {}
         self.bounds: dict[str, wr.Bound] = {}
+        self.extended: tuple[str, bz.World] | None = None
 
     def describe(self) -> str:
         texts = "; ".join(f"{text} {len(rt.manuscript(text))} pages, {sum(len(line) for _, lines in rt.manuscript(text) for line in lines)} words" for text in TEXTS)
@@ -888,25 +1232,52 @@ class Trial:
             self.bounds = {base: bound_named(base)}
         return self.bounds[base]
 
-    def book(self, text: str, stretch: str, prefix: str | None) -> rt.Book:
-        """A text of the manuscript as a member of the stretch reads it, its q prefix cut off, built once."""
-        key = (text, stretch, prefix)
+    def world_of(self, bound: wr.Bound) -> bz.World:
+        """The wheel's world, or for a book with pieces of two cuts the world of its own universe, built once a base."""
+        extra = bound.pieces[len(self.world.universe.pieces) :]
+        if not extra:
+            return self.world
+        if self.extended is None or self.extended[0] != bound.program:
+            self.books = {key: book for key, book in self.books.items() if key[0] is None}
+            self.extended = (bound.program, dataclasses.replace(self.world, universe=self.world.universe.extended(extra)))
+        return self.extended[1]
+
+    def book(self, text: str, stretch: str, prefix: str | None, world_: bz.World | None = None) -> rt.Book:
+        """A text of the manuscript as a member of the stretch reads it, its q prefix cut off, built once a universe."""
+        world_ = world_ or self.world
+        key = (None if world_ is self.world else self.extended[0], text, stretch, prefix)
         if key not in self.books:
             pages = [(page, [[(lattices.chains_of(word, bench_units=True), word.written) for word in line] for line in lines]) for page, lines in rt.manuscript(text)]
-            self.books[key] = rt.Book(self.world, rt.stretched_lines(pages, stretch), prefix)
+            self.books[key] = rt.Book(world_, rt.stretched_lines(pages, stretch), prefix)
         return self.books[key]
+
+    def envelope(self, base: str) -> tuple[dict[str, float], set[str]]:
+        """
+        Sieve 0 (module, Envelope): per q prefix cut off the words the share of his pages the base's book writes with
+        the turn free at every letter, and the forms it writes under any of them.
+        """
+        bound = self.bound(base)
+        world_ = self.world_of(bound)
+        machine = wr.free_reader(world_.universe, bound, FAMILY)
+        shares, parsed = {}, set()
+        for prefix in ENVELOPE_PREFIXES:
+            got = self.book(BATTERY_TEXT, rt.STRETCHES[0], prefix, world_).read(machine)
+            shares[q_label(prefix, False)] = round(got.share, 4)
+            parsed |= got.parsed()
+        return shares, parsed
 
     def member(self, base: str, rules: wr.Rules, stretch: str) -> tuple[dict, set[str]]:
         """A member through the stages (module, Stages): its record, and the forms it reads when it gives its Latin back."""
         bound = self.bound(base)
+        world_ = self.world_of(bound)
         timer = rt.Timer()
         one = self.trip_fields(bound, rules, stretch)
         timer.lap("trip")
         if one["back"] < LEAST_BACK:
             return one | {"seconds": timer.seconds}, set()
 
-        reader = reading_machine(self.world, bound, rules)
-        read = {text: self.book(text, stretch, rules.q_prefix).read(reader) for text in TEXTS}
+        reader = reading_machine(world_, bound, rules)
+        read = {text: self.book(text, stretch, rules.q_prefix, world_).read(reader) for text in TEXTS}
         one |= parse_fields(read)
         timer.lap("parse")
         if one["parsed"][BATTERY_TEXT] >= LEAST_PARSED:
@@ -937,8 +1308,9 @@ class Trial:
         if not text.lines:
             return 0.0, 1.0
 
-        book = rt.Book(self.world, rt.written_sections(text.lines), rules.q_prefix)
-        machine = wr.given_reader(self.world.universe, bound, FAMILY, rules)
+        world_ = self.world_of(bound)
+        book = rt.Book(world_, rt.written_sections(text.lines), rules.q_prefix)
+        machine = wr.given_reader(world_.universe, bound, FAMILY, rules)
         _, words = wr.read_given(book.context, machine, [starts[label] for label in book.labels])
         return bz.letters_back(decrypt.Reading([words]), text), text.lost
 
@@ -948,7 +1320,7 @@ class Trial:
         shape = rt.stretched(shape, stretch)
         draw = bz.draw_of(bound, FAMILY, shape, self.seed)
         jump = JUMPS[rules.q_prefix] if rules.q_aim and policy == STUCK else None
-        text = bz.written_text(self.world, bound, FAMILY, rules, "page", shape, draw, stretched_cuts(cuts, stretch), jump)
+        text = bz.written_text(self.world_of(bound), bound, FAMILY, rules, "page", shape, draw, stretched_cuts(cuts, stretch), jump)
         return text, {page: start for (page, _), start in zip(shape.pages, draw.starts)}
 
     def judged(self, got: rt.Got) -> dict:
@@ -964,17 +1336,18 @@ class Trial:
         """
         base, rules, stretch = member_named(name)
         bound = self.bound(base)
+        world_ = self.world_of(bound)
         timer = rt.Timer()
         one = self.trip_fields(bound, rules, stretch)
         timer.lap("trip")
-        reader = reading_machine(self.world, bound, rules)
+        reader = reading_machine(world_, bound, rules)
         read = {}
         sample = ""
         for text in TEXTS:
             written, _ = self.written(bound, rules, stretch, text, SHAPE)
             lines = rt.shuffled_by_page(written.lines, random.Random(self.seed)) if shuffled else written.lines
             sample = sample or " ".join(form for form, _ in lines[0])
-            read[text] = rt.Book(self.world, rt.written_sections(lines), rules.q_prefix).read(reader)
+            read[text] = rt.Book(world_, rt.written_sections(lines), rules.q_prefix).read(reader)
         one |= parse_fields(read)
         timer.lap("parse")
         one |= self.judged(read[BATTERY_TEXT])

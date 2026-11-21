@@ -1,0 +1,53 @@
+3 checkpoints (0 unfinished)
+sieve 0, the envelope (the book with the turn free at every letter) of his pages: 16 of 22 bases write at least 0.5 of them under some q; 4042 members under it not run
+  of the 16 bases past it 0 have a member that gives its Latin back; the best back among their members 0.862
+  the best 20 envelopes (by q: off / q / qo / qok):
+  two.near|one|q4|dr3.20|hr4.1|pr4.1.head.3|ar3.20.head.4|b-: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  two.near|one|q1|dr3.18|hr4.17|pr4.17.head.3|ar3.18.head.4|b-: off 0.686 / q 0.768 / qo 0.770 / qok 0.761
+  two.near|one|q1|dr4.33|hr3.18|pr4.33.head.3|ar3.18.head.4|b-: off 0.686 / q 0.768 / qo 0.769 / qok 0.759
+  two.near|next|q4|dr3.20|hr4.14|pr4.14.head.3|ar3.20.head.4|br3.20.tail.4: off 0.652 / q 0.732 / qo 0.734 / qok 0.726
+  two.near|next|q1|dr3.30|hr4.17|pr4.17.head.3|ar3.30.whole.4|br3.30.head.4: off 0.639 / q 0.720 / qo 0.704 / qok 0.713
+  two.near|one|q4|dr3.20|hr4.33|pr4.33.head.3|ar3.20.tail.4|b-: off 0.615 / q 0.688 / qo 0.691 / qok 0.688
+  two.near|one|q2|dr4.1|hr3.25|pr4.1.tail.3|ar3.25.head.4|b-: off 0.540 / q 0.620 / qo 0.603 / qok 0.605
+  two.near|one|q4|dr4.7|hr3.20|pr4.7.tail.3|ar3.20.head.4|b-: off 0.540 / q 0.620 / qo 0.603 / qok 0.605
+  two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.whole.4|b-: off 0.542 / q 0.601 / qo 0.603 / qok 0.615
+  two.near|one|q2|dr3.30|hr4.1|pr4.1.head.3|ar3.30.whole.4|b-: off 0.542 / q 0.601 / qo 0.603 / qok 0.615
+  two.near|one|q3|dr4.14|hr3.20|pr4.14.head.3|ar3.20.whole.4|b-: off 0.542 / q 0.601 / qo 0.603 / qok 0.615
+  two.near|one|q1|dr3.20|hr4.33|pr4.33.whole.3|ar3.20.head.4|b-: off 0.480 / q 0.560 / qo 0.536 / qok 0.509
+  two.near|one|q3|dr3.25|hr4.14|pr4.14.whole.3|ar3.25.head.4|b-: off 0.480 / q 0.560 / qo 0.536 / qok 0.509
+  two.near|one|q2|dr3.20|hr4.1|pr4.1.tail.3|ar3.20.tail.4|b-: off 0.458 / q 0.529 / qo 0.515 / qok 0.518
+  two.near|one|q2|dr4.17|hr3.18|pr4.17.tail.3|ar3.18.tail.4|b-: off 0.458 / q 0.529 / qo 0.515 / qok 0.521
+  two.near|one|q4|dr4.33|hr3.18|pr4.33.tail.3|ar3.18.tail.4|b-: off 0.458 / q 0.529 / qo 0.515 / qok 0.521
+  two.near|one|q4|dr3.30|hr4.17|pr4.17.tail.3|ar3.30.whole.4|b-: off 0.417 / q 0.475 / qo 0.462 / qok 0.480
+  two.near|one|q1|dr3.30|hr4.17|pr4.17.whole.3|ar3.30.tail.4|b-: off 0.405 / q 0.476 / qo 0.455 / qok 0.433
+  two.near|one|q4|dr3.18|hr4.1|pr4.1.whole.3|ar4.1.head.3|b-: off 0.371 / q 0.449 / qo 0.412 / qok 0.396
+  two.near|one|q1|dr3.18|hr4.1|pr4.1.whole.3|ar3.18.whole.4|b-: off 0.364 / q 0.421 / qo 0.402 / qok 0.392
+the funnel (members run):
+  members: 9202
+  give their Latin back: 0
+  read at least 0.1 of his pages: 0
+  read at least 0.3 of his pages: 0
+  read at least 0.5 of his pages: 0
+  read at least 0.8 of his pages: 0
+  through the battery: 0
+by q (members / give their Latin back / of those read at least half the q-words of his pages):
+  off   946 / 0 / 0
+  q     1376 / 0 / 0
+  q@    1376 / 0 / 0
+  qo    1376 / 0 / 0
+  qo@   1376 / 0 / 0
+  qok   1376 / 0 / 0
+  qok@  1376 / 0 / 0
+the planted text the whole way: holds in 3 of 3 parts; the first: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -3.527 z 12.1, E_covered 0.592 z 7.8
+  it reads: u in l o an s tu lis ce m u l t a et aper c ius nam mal cia non est uerbum p hi l os o p hi cum nec g i o mal cia nec t e lima l mi a nec in g an t a ciones carmen nec g e ne son an t hec et huius m o di secundum p c cione ni p id i h res tamen p hi l os o p hic e c uasa ris t o t i les intel eis in
+the best 0 of the members that give their Latin back, by the words read (mean of pages / A / B):
+the best 0 by the q-words of his pages read:
+the battery (0 members), by the lower of the z of C and E against the words of a line in another order:
+words of the texts no member that gives its Latin back reads (1548 of 1548 forms, 3269 of 3269 words; the commonest 60):
+  daiin 90, s 52, dal 39, ol 38, chol 38, shedy 37, dar 35, aiin 35, or 35, chedy 34, shol 34, ar 33, qokedy 32, qokal 26, chor 26, dy 24, y 21, shey 19, chy 18, chey 16, qokeedy 15, chdy 15, qoky 15, al 15, qokaiin 15, sheol 14, saiin 14, r 13, dain 13, dair 12, cheey 12, sho 12, chckhy 11, cheol 11, otar 11, cthy 11, otedy 11, okedy 10, qokar 10, char 10, cho 10, dol 9, shor 9, cheky 9, sheey 9, chal 9, odaiin 9, dam 9, sheo 9, qol 9, okal 8, qokeey 8, okaiin 8, cheor 8, cheody 8, shy 8, qokchy 8, cthol 8, qokain 8, choty 7
+words only 1 to 5 of the 0 members read (0 forms; form, words, members):
+  
+watched words (form, words, members that give their Latin back and read it, bases whose envelope of his pages writes it of 22):
+  shedy 37 0 20, chedy 34 0 9, qokedy 32 0 21, chol 38 0 9, shol 34 0 22, chor 26 0 15, shey 19 0 21, chey 16 0 15, otedy 11 0 20, okedy 10 0 21, qotedy 6 0 20, sheol 14 0 21, cheol 11 0 9
+the q-words of the texts and how many members that give their Latin back read them (the commonest 60):
+  qokedy 32 0, qokal 26 0, qokeedy 15 0, qoky 15 0, qokaiin 15 0, qokar 10 0, qol 9 0, qokeey 8 0, qokchy 8 0, qokain 8 0, qotedy 6 0, qokol 6 0, qodaiin 6 0, qokeody 5 0, qotar 5 0, qokor 5 0, qokaldy 5 0, qotal 5 0, qockhy 5 0, qotchy 5 0, qokchdy 5 0, qotol 4 0, qokaly 4 0, qokey 4 0, qotchdy 4 0, qotaiin 4 0, qokam 4 0, qokeeody 3 0, qokchedy 3 0, qopchy 3 0, qoty 3 0, qopchedy 3 0, qotor 3 0, qody 3 0, qopchdy 3 0, qotey 2 0, qokshy 2 0, qopaiin 2 0, qotchedy 2 0, qor 2 0, qokchod 2 0, qotchar 2 0, qokeol 2 0, qopar 2 0, qodal 2 0, qokshey 2 0, qoor 2 0, qotchol 2 0, qodar 2 0, qod 2 0, qotchor 2 0, qokdy 2 0, qokeeey 2 0, qoked 2 0, qoteody 2 0, qoeey 2 0, qokeedar 1 0, qokshd 1 0, qokees 1 0, qotedal 1 0

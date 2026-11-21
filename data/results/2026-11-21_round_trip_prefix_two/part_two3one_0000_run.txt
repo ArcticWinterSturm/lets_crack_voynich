@@ -1,0 +1,40 @@
+round_trip_prefix.json does not hold this code's list of two3one: the batch is enumerated here
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+round_trip_prefix round_trip_prefix 2 registration dfddd4c1ae3073a8; batch two3one: 1728 bases, 602 members each; part 0/100: 18 bases
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member (a prefix of ring 1, qo as a jump under qokar, the beak set on the plain letter after
+            every letter) gives back at least 0.95 of its letters, reads its own text in the manuscript's shapes
+            whole (about 1.00 of the words, its qo-words among them) and the battery reads its Latin: C and E over the
+            words of a line in another order by z >= 5.0, the Latin legible. Its text with the words of every page
+            shuffled does not stand (the state the word before left is gone).
+  family    most members do not give their Latin back. Of those that do, the prefix of ring 1 reads more of the
+            q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
+            cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
+            Whether any member reads half of his four pages, and what the battery says of it, is not expected
+            either way; C and E a little above the null are the seam.
+  two       sieve 0 drops every base whose prefix is of ring 1 alone and every base of the rest pair (none of 60 a
+            batch passed it on the probe); about half the bases whose prefix is of ring 3 pass it, and their pieces
+            spell shedy, chedy, chol and shol. Fewer of their members give their Latin back than the planted ones (a
+            prefix of ring 3 and a rest of ring 3 or 4 cut like pieces); whether one of them reads half his pages
+            and what the battery says of it is not expected either way.
+planted two.near|one|q1|dr4.17|hr3.30|pr4.14.tail.1|ar4.33.tail.3|b-|aim:plain.q1,q:qo@|page: back 0.962 (shape), lost 0.000; parsed (pages / A / B) 0.997 / 0.996 / 0.998, q-words 1.000 / 0.988 / 1.000, the rest 0.996 / 0.997 / 0.998; battery C_latin -3.527 z 12.1, E_covered 0.592 z 7.8
+two.near|one|q1|dr3.18|hr4.1|pr4.1.whole.3|ar3.18.whole.4|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.364 / q 0.421 / qo 0.402 / qok 0.392; 446 s
+two.near|one|q1|dr3.20|hr4.33|pr4.33.whole.3|ar3.20.head.4|b-: 0 of 516 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.480 / q 0.560 / qo 0.536 / qok 0.509; 576 s
+two.near|one|q1|dr3.30|hr4.17|pr4.17.whole.3|ar3.30.tail.4|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.405 / q 0.476 / qo 0.455 / qok 0.433; 576 s
+two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.whole.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.542 / q 0.601 / qo 0.603 / qok 0.615; 751 s
+two.near|one|q1|dr4.33|hr3.18|pr4.33.head.3|ar3.18.head.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.686 / q 0.768 / qo 0.769 / qok 0.759; 917 s
+two.near|one|q2|dr3.20|hr4.1|pr4.1.tail.3|ar3.20.tail.4|b-: 0 of 516 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.458 / q 0.529 / qo 0.515 / qok 0.518; 1044 s
+two.near|one|q2|dr3.30|hr4.1|pr4.1.head.3|ar3.30.whole.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.542 / q 0.601 / qo 0.603 / qok 0.615; 1193 s
+two.near|one|q2|dr4.1|hr3.25|pr4.1.tail.3|ar3.25.head.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.540 / q 0.620 / qo 0.603 / qok 0.605; 1342 s
+two.near|one|q2|dr4.17|hr3.18|pr4.17.tail.3|ar3.18.tail.4|b-: 0 of 516 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.458 / q 0.529 / qo 0.515 / qok 0.521; 1470 s
+two.near|one|q3|dr3.18|hr4.17|pr4.17.whole.3|ar3.18.whole.4|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.364 / q 0.421 / qo 0.402 / qok 0.392; 1470 s
+two.near|one|q3|dr3.25|hr4.14|pr4.14.whole.3|ar3.25.head.4|b-: 0 of 516 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.480 / q 0.560 / qo 0.536 / qok 0.509; 1592 s
+two.near|one|q3|dr4.1|hr3.20|pr4.1.whole.3|ar4.1.tail.3|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.321 / q 0.375 / qo 0.365 / qok 0.350; 1593 s
+two.near|one|q3|dr4.14|hr3.20|pr4.14.head.3|ar3.20.whole.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.542 / q 0.601 / qo 0.603 / qok 0.615; 1745 s
+two.near|one|q4|dr3.18|hr4.1|pr4.1.whole.3|ar4.1.head.3|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.371 / q 0.449 / qo 0.412 / qok 0.396; 1745 s
+two.near|one|q4|dr3.20|hr4.33|pr4.33.head.3|ar3.20.tail.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.615 / q 0.688 / qo 0.691 / qok 0.688; 1901 s
+two.near|one|q4|dr3.30|hr4.17|pr4.17.tail.3|ar3.30.whole.4|b-: 0 of 0 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.417 / q 0.475 / qo 0.462 / qok 0.480; 1901 s
+two.near|one|q4|dr4.7|hr3.20|pr4.7.tail.3|ar3.20.head.4|b-: 0 of 602 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.540 / q 0.620 / qo 0.603 / qok 0.605; 2049 s
+two.near|one|q4|dr4.33|hr3.18|pr4.33.tail.3|ar3.18.tail.4|b-: 0 of 516 members give their Latin back, the best of them reads 0.000 of his pages, 0 through the battery; envelope off 0.458 / q 0.529 / qo 0.515 / qok 0.521; 2177 s
+18 bases of the part, 2177 s here; peak 455 MB

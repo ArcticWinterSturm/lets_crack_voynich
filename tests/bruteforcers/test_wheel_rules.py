@@ -3,6 +3,7 @@ import random
 import numpy as np
 import pytest
 
+from vm2 import core
 from vm2 import lattices
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
@@ -359,3 +360,63 @@ def test_roles_need_two_choices_and_a_known_mode():
     with pytest.raises(ValueError):
         wr.program_text(wr.Rules(), 2, "guess")
     assert "MOV W, #0" in wr.program_text(wr.Rules(q_prefix="q", q_aim=True), 2, "given", roles=2)
+
+
+def three_roles(world, first: st.Program, second: st.Program, later: st.Program, family: int = 3) -> wr.Bound:
+    _, composer, universe = world
+    books = [rd.trimmed(np.ascontiguousarray(composer.codebook(p, "none")[wr.family_slice(family)]), 1)[:, :, :1] for p in (first, second, later)]
+    book = np.ascontiguousarray(np.concatenate(books, axis=2))
+    return wr.Bound("roles3", [book], 1, 3, [np.zeros(book.size, dtype=np.int64)], {}, tuple(universe.pieces), None, 3)
+
+
+def test_three_roles_write_the_second_letter_by_the_second_book_and_every_later_by_the_third(world):
+    _, _, universe = world
+    bound = three_roles(world, st.Program("q4", ("thread1",), "item"), st.Program("q4", ("thread4",), "sign"), st.Program("q4", ("thread3",), "sign"))
+    rules = wr.Rules(aim="plain.q1")
+    start = int(np.flatnonzero(bound.alive(0))[0])
+    plain = [int(x) for x in pl.latin_letters(600)]
+    made = wr.write(universe, bound, 0, rules, [[4, 5, 6]], [[0, 0, 0]], plain, [start], random.Random(1))
+    book = bound.books[0]
+    turn = start
+
+    for word, letters in zip(made.sections[0], made.truth[0]):
+        pieces = []
+        for k, letter in enumerate(letters):
+            pieces += universe.pieces[int(book[turn, letter, min(k, 2)])]
+            turn = letter
+        assert wr.units_written(word) == tuple(pieces)
+    assert any(len(word) >= 3 for word in made.truth[0])
+    assert "BR W == #2, wlast" in wr.program_text(rules, 3, "read", roles=3)
+    with pytest.raises(ValueError):
+        wr.program_text(rules, 2, "read", roles=3)
+
+
+def test_the_free_mode_reads_every_word_a_rule_of_the_state_writes(world):
+    _, _, universe = world
+    bound = two_roles(world, st.Program("q4", ("thread1",), "item"), st.Program("q4", ("thread4",), "item"))
+    rules = wr.Rules(aim="plain.q1")
+    start = int(np.flatnonzero(bound.alive(0))[0])
+    plain = [int(x) for x in pl.latin_letters(900)]
+    made = wr.write(universe, bound, 0, rules, [[3, 2, 4, 3, 2, 3]], [[0] * 6], plain, [start], random.Random(4))
+    ctx = wr.Context.of(universe, made.sections, [[0] * 6])
+    free = wr.free_reader(universe, bound, 0)
+
+    got = core.sections(free, ctx.page.built.lattice, ctx.text(free.compiled), "best")
+
+    assert all(letters is not None and way != -2 for letters, way in zip(got.letters, got.way))
+    assert "CHOOSE t, 68" in wr.free_program_text(2, roles=2)
+
+
+def test_an_extended_universe_keeps_its_ids_and_appends_the_pieces(world):
+    _, _, universe = world
+    extra = tuple(sorted({universe.pieces[a] + universe.pieces[b] for a, b in ((0, 1), (2, 3))} - set(universe.pieces)))
+    wider = universe.extended(extra)
+    book = np.array([[[len(universe.pieces) + 1]]])
+
+    assert wider.pieces[: len(universe.pieces)] == universe.pieces
+    assert wider.pieces[-2:] == list(extra)
+    cells = wider.world(book)
+    off = int(cells.core_off[len(universe.pieces) + 1])
+    assert [wider.units[u] for u in cells.core_units[off : off + len(extra[1])]] == list(extra[1])
+    with pytest.raises(ValueError):
+        universe.extended((universe.pieces[0],))
