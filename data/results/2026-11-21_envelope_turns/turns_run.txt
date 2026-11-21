@@ -1,0 +1,152 @@
+Prediction (written before the run):
+  null     with the turn free at every letter every letter reaches every delta, so the envelope of a base whose
+           cuts lie between the turning discs is what the inventory of its rings' heads composes, wherever the
+           items stand: the dealt wheel gives about the same share (within 0.02); pooling rings 3 and 4 changes
+           what is a head of which ring and may move it either way; his words with their units shuffled fall well
+           below (0.4 to 0.6): the order of signs inside his words matters to the inventory.
+  forced   a small part of the words: the one-sign pieces o, d, l, s, y, sh stand under many items.
+  plants   aim:lastrow.near: the turn of word n follows the last sign of word n-1, H(turn | last sign) well
+           under the null (z >= 3). turn:word:17: the step from word to word is not flat (z >= 3 on the step
+           and on the turn of n-1). The planted two.one (prefix of the standing ring 1, the beak on the plain
+           letter): its words' first piece carries no turn and the plain letter is not seen, so the analysis
+           finds nothing over the null there; it is blind to an autokey on the plain letter.
+  his      not expected either way.
+  turn     (added after the first run, which found 34 words forced whole, 30 of them aiin and s, and neither the
+           seam nor the quarter plant on them) the turn of a letter forced where the rest of the word is not: many
+           more words; on it the seam plant's turn follows the last sign of n-1 and the quarter plant's the turn
+           of n-1 (z >= 3 each), the planted two.one still shows nothing.
+
+the best envelope two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.head.4|b-, q prefix qo cut off
+  the letter's sign in quarter 1 sets @170; r4:7, v r3:20 (of vo) holds the state; role 0: head of ring 3 under @170; r4:7; role 1: head of ring 4 under v r3:20 (of vo)
+  the book: role 0: 74 pieces, a turn, role 1: 40 pieces, a turn; delta = place of the letter's sign in quarter 1 minus T, mod 68
+  every word listed into results/2026-11-21_envelope_turns/turns_words.txt
+  1137 words: 875 written (0.7696) (the envelope's reader: 0.7696), 389 by one way of pieces, 34 by one decomposition (forced, 0.0299)
+  decompositions a word written: 1 34, 2 20, 3-5 47, 6-20 286, 21-100 328, 101-1000 160
+  the commonest forced words: aiin 14, s 11, saiin 3, l 1, r 1, taiin 1, skaiin 1, aim 1, qotaiin 1
+
+(4) 262 words not written (225 forms); the commonest: otchedy 4, otchdy 4, qokchdy 4, shcthy 3, lchey 3, cphedy 3, otchy 3, chcthy 3, chotchy 3, chokchy 3, dain 3, chctho 2, chekchy 2, dcheol 2, pchedy 2, raiin 2, ckhy 2, r 2, chckhdy 2, okchy 2, qopar 2, okchdy 2, ychedy 2, pdaiin 1, opchedy 1, chap 1, chefchy 1, ypches 1, cholpchd 1, cthdy 1, okchody 1, chckhy 1, chcpheor 1, rotaiin 1, tocpheey 1, qopaiin 1, chckhey 1, qokchedy 1, qopchy 1, qokchey 1
+  what they hold (first that applies): ch or sh after the first sign 155, a bench with a gallows 53, a gallows or g after the first sign 21, ends in the a family 16, other 16, ee 1
+  saiin: 3 in the text, ways 1, decompositions 1, first way s + aiin
+  dain: 3 in the text, ways 0, decompositions 0, breaks after 3 of 4 nodes
+  ain: 1 in the text, ways 0, decompositions 0, breaks after 2 of 3 nodes
+  aiin: 14 in the text, ways 1, decompositions 1, first way aiin
+  daiin: 25 in the text, ways 2, decompositions 8, first way d + aiin
+  chol: 10 in the text, ways 1, decompositions 32, first way ch + o + l
+  shol: 8 in the text, ways 1, decompositions 32, first way sh + o + l
+  chedy: 8 in the text, ways 3, decompositions 21, first way ch + e + d + y
+  shedy: 10 in the text, ways 2, decompositions 18, first way sh + e + d + y
+  qokedy: 4 in the text, ways 3, decompositions 21, first way k + e + d + y
+  qokeedy: 2 in the text, ways 2, decompositions 18, first way k + e + e + d + y
+  cthy: 1 in the text, ways 0, decompositions 0, breaks after 0 of 2 nodes
+  otedy: 6 in the text, ways 4, decompositions 96, first way o + t + e + d + y
+
+(3) what the turn follows, his pages:
+  words forced whole: 34; the turn's entropy 1.579 bits over 5 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1             30 pairs: 0.733 against 1.135 sd 0.132: +0.401 bits, z +3.0; after 'r' the turn is d16~3:aiin in 9 of 12 (null 0.43)
+    seam class of n-1            30 pairs: 1.413 against 1.417 sd 0.074: +0.004 bits, z +0.1; after '-n r l s o' the turn is d16~3:aiin in 14 of 25 (null 0.44)
+    first sign of n              34 pairs: 0.156 against 0.156 sd 0.000: +0.000 bits, z +0.0; after 's' the turn is d53~3:s in 16 of 16 (null 1.00)
+    last turn of n-1              2 pairs: 0.000 against 0.000 sd 0.000: +0.000 bits, z +0.0; after d53~3:s the turn is d16~3:aiin in 2 of 2 (null 0.35)
+    place in the line            34 pairs: 1.253 against 1.448 sd 0.069: +0.195 bits, z +2.8; after 'middle' the turn is d16~3:aiin in 14 of 27 (null 0.40)
+    length of n-1                30 pairs: 1.102 against 1.221 sd 0.090: +0.119 bits, z +1.3; after '1-2' the turn is d16~3:aiin in 7 of 11 (null 0.38)
+    last sign, beyond first      30 pairs: H(turn | first sign of n, last sign of n-1) 0.156 against 0.129 sd 0.102: -0.027 bits, z -0.3 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 2 pairs: within 2 places 0 (0.000; null 0.000), a quarter, half, three quarters 0 (0.000; null 0.000); the commonest 31 2
+    H(step) -0.000 against 0.140 sd 0.343: +0.140 bits, z +0.4
+  words whose turn is forced (one aim of the first piece with a turn in every decomposition; of n-1 its last): 109; the turn's entropy 2.377 bits over 7 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1             87 pairs: 1.629 against 2.059 sd 0.070: +0.430 bits, z +6.2; after 'y' the turn is d1:tchor in 19 of 36 (null 0.37)
+    seam class of n-1            87 pairs: 2.083 against 2.257 sd 0.041: +0.174 bits, z +4.2; after '-n r l s o' the turn is d16~3:aiin in 15 of 46 (null 0.17)
+    first sign of n             109 pairs: 0.544 against 0.544 sd 0.000: +0.000 bits, z +0.0; after 't' the turn is d1:tchor in 37 of 48 (null 0.77)
+    last turn of n-1              7 pairs: 0.679 against 1.174 sd 0.368: +0.495 bits, z +1.3; after d53~3:s the turn is d16~3:aiin in 2 of 3 (null 0.31)
+    place in the line           109 pairs: 2.194 against 2.288 sd 0.031: +0.094 bits, z +3.0; after 'middle' the turn is d1:tchor in 27 of 75 (null 0.35)
+    length of n-1                87 pairs: 2.123 against 2.160 sd 0.051: +0.037 bits, z +0.7; after '1-2' the turn is d16~3:aiin in 7 of 23 (null 0.14)
+    last sign, beyond first      87 pairs: H(turn | first sign of n, last sign of n-1) 0.385 against 0.431 sd 0.054: +0.046 bits, z +0.9 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 7 pairs: within 2 places 3 (0.429; null 0.198), a quarter, half, three quarters 0 (0.000; null 0.046); the commonest 0 2, 31 2, 67 1, 30 1, 35 1
+    H(step) 2.236 against 2.712 sd 0.420: +0.476 bits, z +1.1
+
+control: planted two.one (aim:plain.q1): two.near|one|q1|dr4.17|hr3.30|pr4.14.tail.1|ar4.33.tail.3|b-|aim:plain.q1,q:qo@|page
+  the letter's sign in quarter 1 sets @1171; r4:17, v r3:30 holds the state; role 0: tail of ring 1 under x r4:14; role 1: tail of ring 3 under x r4:33
+  the book: role 0: 17 pieces, no turn (the book does not change with T), role 1: 60 pieces, a turn; delta = place of the letter's sign in quarter 1 minus T, mod 68
+  1137 words: 1137 written (1.0000), 937 by one way of pieces, 639 by one decomposition (forced, 0.5620)
+  decompositions a word written: 1 639, 2 44, 3-5 244, 6-20 127, 21-100 76, 101-1000 7
+  the commonest forced words: soefchees 88, soeos 56, chees 50, sos 33, v 32, ar 31, n 23, kees 22, l 17, yety 12, k 12, aiin 12, aly 11, vty 10, y 10, qochees 9, nety 9, sher 9, nx 8, ntchor 8, qosoeos 7, qosoefchees 7, cheesk 7, ark 6, vx 6
+  words forced whole: 181; the turn's entropy 2.885 bits over 9 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1            162 pairs: 2.451 against 2.519 sd 0.047: +0.069 bits, z +1.5; after 's' the turn is d1:chety in 19 of 65 (null 0.21)
+    seam class of n-1           162 pairs: 2.764 against 2.796 sd 0.030: +0.032 bits, z +1.1; after '-n r l s o' the turn is d3~3:x in 32 of 125 (null 0.21)
+    first sign of n             181 pairs: 1.897 against 1.897 sd 0.000: +0.000 bits, z +0.0; after 'n' the turn is d9~3:tchor in 14 of 47 (null 0.30)
+    last turn of n-1             23 pairs: 1.386 against 1.608 sd 0.148: +0.222 bits, z +1.5; after d67~2:k the turn is d1:chety in 5 of 10 (null 0.21)
+    place in the line           181 pairs: 2.814 against 2.811 sd 0.021: -0.003 bits, z -0.1; after 'middle' the turn is d3~3:x in 32 of 142 (null 0.21)
+    length of n-1               162 pairs: 2.719 against 2.726 sd 0.040: +0.006 bits, z +0.2; after '6-99' the turn is d3~3:x in 14 of 44 (null 0.22)
+    last sign, beyond first     162 pairs: H(turn | first sign of n, last sign of n-1) 1.143 against 1.174 sd 0.058: +0.030 bits, z +0.5 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 23 pairs: within 2 places 9 (0.391; null 0.470), a quarter, half, three quarters 0 (0.000; null 0.004); the commonest 2 5, 58 5, 0 3, 8 2, 62 2, 64 1, 47 1, 6 1
+    H(step) 3.133 against 3.328 sd 0.165: +0.195 bits, z +1.2
+  words whose turn is forced (one aim of the first piece with a turn in every decomposition; of n-1 its last): 266; the turn's entropy 2.804 bits over 9 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1            231 pairs: 2.462 against 2.536 sd 0.033: +0.074 bits, z +2.2; after 's' the turn is d3~3:x in 26 of 89 (null 0.28)
+    seam class of n-1           231 pairs: 2.711 against 2.743 sd 0.026: +0.032 bits, z +1.2; after '-n r l s o' the turn is d3~3:x in 59 of 170 (null 0.29)
+    first sign of n             266 pairs: 1.823 against 1.823 sd 0.000: +0.000 bits, z +0.0; after 'n' the turn is d3~3:x in 36 of 77 (null 0.47)
+    last turn of n-1             42 pairs: 1.949 against 1.975 sd 0.121: +0.026 bits, z +0.2; after d67~2:k the turn is d1:chety in 6 of 13 (null 0.14)
+    place in the line           266 pairs: 2.772 against 2.753 sd 0.013: -0.018 bits, z -1.4; after 'middle' the turn is d3~3:x in 61 of 200 (null 0.30)
+    length of n-1               231 pairs: 2.684 against 2.689 sd 0.031: +0.005 bits, z +0.2; after '6-99' the turn is d3~3:x in 24 of 62 (null 0.29)
+    last sign, beyond first     231 pairs: H(turn | first sign of n, last sign of n-1) 1.194 against 1.226 sd 0.058: +0.031 bits, z +0.5 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 42 pairs: within 2 places 14 (0.333; null 0.428), a quarter, half, three quarters 0 (0.000; null 0.007); the commonest 2 7, 58 5, 0 4, 66 3, 62 3, 64 2, 61 2, 8 2
+    H(step) 4.041 against 3.779 sd 0.156: -0.262 bits, z -1.7
+
+control: best base, aim:lastrow.near (seam): two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.head.4|b-|aim:lastrow.near,q:qo|page
+  the letter's sign in quarter 1 sets @170; r4:7, v r3:20 (of vo) holds the state; role 0: head of ring 3 under @170; r4:7; role 1: head of ring 4 under v r3:20 (of vo)
+  the book: role 0: 74 pieces, a turn, role 1: 40 pieces, a turn; delta = place of the letter's sign in quarter 1 minus T, mod 68
+  1137 words: 1137 written (1.0000), 383 by one way of pieces, 37 by one decomposition (forced, 0.0325)
+  decompositions a word written: 1 37, 2 69, 3-5 107, 6-20 323, 21-100 353, 101-1000 248
+  the commonest forced words: aiin 8, l 4, tch 4, s 4, tchf 3, @172;mfe 1, saiin 1, x@1171; 1, xe 1, @172;aiin 1, @172; 1, tchaiin 1, sf 1, tchffm 1, @172;v 1, saii 1, x 1, tchaii 1, aii 1
+  words forced whole: 37; the turn's entropy 2.571 bits over 7 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1             32 pairs: 1.313 against 1.196 sd 0.184: -0.117 bits, z -0.6; after 'd' the turn is d40~6:l in 3 of 7 (null 0.23)
+    seam class of n-1            32 pairs: 1.860 against 2.269 sd 0.125: +0.409 bits, z +3.3; after '-n r l s o' the turn is d53~3:s in 6 of 19 (null 0.16)
+    first sign of n              37 pairs: 0.122 against 0.122 sd 0.000: +0.000 bits, z +0.0; after 't' the turn is d2~3:tchor in 10 of 10 (null 1.00)
+    last turn of n-1           1 pairs
+    place in the line            37 pairs: 2.347 against 2.341 sd 0.062: -0.006 bits, z -0.1; after 'middle' the turn is d2~3:tchor in 8 of 28 (null 0.27)
+    length of n-1                32 pairs: 1.793 against 1.911 sd 0.122: +0.118 bits, z +1.0; after '4-4' the turn is d53~3:s in 5 of 10 (null 0.23)
+    last sign, beyond first      32 pairs: H(turn | first sign of n, last sign of n-1) 0.000 against 0.000 sd 0.000: +0.000 bits, z +0.0 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 1 pairs: within 2 places 0 (0.000; null 0.062), a quarter, half, three quarters 1 (1.000; null 0.177); the commonest 17 1
+    H(step) -0.000 against 0.787 sd 0.609: +0.787 bits, z +1.3
+  words whose turn is forced (one aim of the first piece with a turn in every decomposition; of n-1 its last): 111; the turn's entropy 2.627 bits over 8 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1             98 pairs: 1.628 against 1.851 sd 0.087: +0.223 bits, z +2.6; after 'l' the turn is d53~3:s in 6 of 16 (null 0.26)
+    seam class of n-1            98 pairs: 2.398 against 2.528 sd 0.044: +0.130 bits, z +3.0; after '-n r l s o' the turn is d53~3:s in 13 of 51 (null 0.19)
+    first sign of n             111 pairs: 0.094 against 0.094 sd 0.000: +0.000 bits, z +0.0; after 'l' the turn is d40~6:l in 27 of 27 (null 1.00)
+    last turn of n-1             12 pairs: 0.730 against 0.741 sd 0.205: +0.011 bits, z +0.1; after d2~2:aiin the turn is d16~3:aiin in 1 of 3 (null 0.07)
+    place in the line           111 pairs: 2.550 against 2.545 sd 0.029: -0.005 bits, z -0.2; after 'middle' the turn is d40~6:l in 20 of 85 (null 0.24)
+    length of n-1                98 pairs: 2.355 against 2.415 sd 0.066: +0.060 bits, z +0.9; after '4-4' the turn is d53~3:s in 9 of 28 (null 0.22)
+    last sign, beyond first      98 pairs: H(turn | first sign of n, last sign of n-1) 0.020 against 0.020 sd 0.022: -0.001 bits, z -0.0 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 12 pairs: within 2 places 2 (0.167; null 0.165), a quarter, half, three quarters 1 (0.083; null 0.056); the commonest 1 2, 14 1, 63 1, 16 1, 61 1, 18 1, 17 1, 54 1
+    H(step) 3.418 against 3.627 sd 0.262: +0.209 bits, z +0.8
+
+control: best base, turn:word:17 (a quarter a word): two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.head.4|b-|turn:word:17,q:qo|page
+  the letter's sign in quarter 1 sets @170; r4:7, v r3:20 (of vo) holds the state; role 0: head of ring 3 under @170; r4:7; role 1: head of ring 4 under v r3:20 (of vo)
+  the book: role 0: 74 pieces, a turn, role 1: 40 pieces, a turn; delta = place of the letter's sign in quarter 1 minus T, mod 68
+  1137 words: 1137 written (1.0000), 388 by one way of pieces, 50 by one decomposition (forced, 0.0440)
+  decompositions a word written: 1 50, 2 56, 3-5 103, 6-20 355, 21-100 300, 101-1000 273
+  the commonest forced words: aiin 28, tch 3, l 2, xm 2, tche 1, s@1171;@1171; 1, sk 1, @172; 1, ai 1, taiin 1, x@170;me@170; 1, x@170;m 1, tchv 1, skkk 1, aiinai 1, aiin@170;m 1, xff 1, @172;ai 1, s@1171; 1
+  words forced whole: 50; the turn's entropy 1.995 bits over 8 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1             46 pairs: 1.058 against 0.935 sd 0.153: -0.123 bits, z -0.8; after 'd' the turn is d16~3:aiin in 7 of 10 (null 0.60)
+    seam class of n-1            46 pairs: 1.665 against 1.690 sd 0.135: +0.025 bits, z +0.2; after 'other' the turn is d16~3:aiin in 11 of 21 (null 0.53)
+    first sign of n              50 pairs: 0.205 against 0.205 sd 0.000: +0.000 bits, z +0.0; after 'a' the turn is d16~3:aiin in 30 of 31 (null 0.97)
+    last turn of n-1              2 pairs: 1.000 against 0.319 sd 0.550: -0.681 bits, z -1.2; after d16~3:aiin the turn is d2~3:tchor in 1 of 2 (null 0.09)
+    place in the line            50 pairs: 1.816 against 1.786 sd 0.082: -0.030 bits, z -0.4; after 'middle' the turn is d16~3:aiin in 22 of 37 (null 0.62)
+    length of n-1                46 pairs: 1.550 against 1.484 sd 0.127: -0.066 bits, z -0.5; after '3-3' the turn is d16~3:aiin in 11 of 13 (null 0.64)
+    last sign, beyond first      46 pairs: H(turn | first sign of n, last sign of n-1) 0.138 against 0.051 sd 0.049: -0.087 bits, z -1.8 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 2 pairs: within 2 places 0 (0.000; null 0.507), a quarter, half, three quarters 0 (0.000; null 0.000); the commonest 54 1, 47 1
+    H(step) 1.000 against 0.654 sd 0.685: -0.346 bits, z -0.5
+  words whose turn is forced (one aim of the first piece with a turn in every decomposition; of n-1 its last): 133; the turn's entropy 2.760 bits over 8 aims
+  H(turn of n | feature) in bits, his order against 40 draws of the words of every line in another order:
+    last sign of n-1            121 pairs: 1.823 against 2.023 sd 0.076: +0.200 bits, z +2.6; after 'd' the turn is d16~3:aiin in 9 of 17 (null 0.33)
+    seam class of n-1           121 pairs: 2.419 against 2.657 sd 0.042: +0.238 bits, z +5.6; after '-n r l s o' the turn is d40~6:l in 15 of 52 (null 0.17)
+    first sign of n             133 pairs: 0.302 against 0.302 sd 0.000: +0.000 bits, z +0.0; after 'a' the turn is d16~3:aiin in 38 of 43 (null 0.88)
+    last turn of n-1             25 pairs: 0.480 against 1.122 sd 0.163: +0.642 bits, z +3.9; after d16~3:aiin the turn is d2~3:tchor in 2 of 4 (null 0.14)
+    place in the line           133 pairs: 2.692 against 2.670 sd 0.023: -0.022 bits, z -0.9; after 'middle' the turn is d16~3:aiin in 27 of 101 (null 0.30)
+    length of n-1               121 pairs: 2.516 against 2.563 sd 0.047: +0.047 bits, z +1.0; after '1-2' the turn is d63~3:x in 8 of 28 (null 0.19)
+    last sign, beyond first     121 pairs: H(turn | first sign of n, last sign of n-1) 0.155 against 0.126 sd 0.044: -0.029 bits, z -0.7 (null: the turn of another word with the same first sign)
+  the step (turn of n minus the last turn of n-1, mod 68) over 25 pairs: within 2 places 0 (0.000; null 0.104), a quarter, half, three quarters 1 (0.040; null 0.016); the commonest 54 4, 61 4, 56 3, 55 2, 45 2, 47 2, 58 2, 60 2
+    H(step) 3.414 against 3.954 sd 0.204: +0.540 bits, z +2.6

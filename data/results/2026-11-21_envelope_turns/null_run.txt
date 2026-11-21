@@ -1,0 +1,49 @@
+Prediction (written before the run):
+  null     with the turn free at every letter every letter reaches every delta, so the envelope of a base whose
+           cuts lie between the turning discs is what the inventory of its rings' heads composes, wherever the
+           items stand: the dealt wheel gives about the same share (within 0.02); pooling rings 3 and 4 changes
+           what is a head of which ring and may move it either way; his words with their units shuffled fall well
+           below (0.4 to 0.6): the order of signs inside his words matters to the inventory.
+  forced   a small part of the words: the one-sign pieces o, d, l, s, y, sh stand under many items.
+  plants   aim:lastrow.near: the turn of word n follows the last sign of word n-1, H(turn | last sign) well
+           under the null (z >= 3). turn:word:17: the step from word to word is not flat (z >= 3 on the step
+           and on the turn of n-1). The planted two.one (prefix of the standing ring 1, the beak on the plain
+           letter): its words' first piece carries no turn and the plain letter is not seen, so the analysis
+           finds nothing over the null there; it is blind to an autokey on the plain letter.
+  his      not expected either way.
+  turn     (added after the first run, which found 34 words forced whole, 30 of them aiin and s, and neither the
+           seam nor the quarter plant on them) the turn of a letter forced where the rest of the word is not: many
+           more words; on it the seam plant's turn follows the last sign of n-1 and the quarter plant's the turn
+           of n-1 (z >= 3 each), the planted two.one still shows nothing.
+
+the envelope (best over q off / q / qo / qok, as sieve 0 ranks it) of his pages, 10 draws a null:
+two.near|one|q1|dr4.7|hr3.20|pr4.7.head.3|ar3.20.head.4|b-
+  drawn wheel   0.7696  (off 0.686 / q 0.768 / qo 0.770 / qok 0.761)
+  dealt wheel   mean 0.7609 sd 0.0080 range 0.7502 to 0.7696; 2 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.6831 sd 0.0992 range 0.4881 to 0.8118; 1 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.6274 sd 0.0080 range 0.6183 to 0.6482; 0 of 10 draws at or above the drawn wheel
+two.near|one|q2|dr3.30|hr4.1|pr4.1.head.3|ar3.30.head.4|b-
+  drawn wheel   0.7696  (off 0.686 / q 0.768 / qo 0.770 / qok 0.761)
+  dealt wheel   mean 0.7619 sd 0.0071 range 0.7537 to 0.7696; 4 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.7176 sd 0.1029 range 0.5215 to 0.8725; 3 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.6274 sd 0.0080 range 0.6183 to 0.6482; 0 of 10 draws at or above the drawn wheel
+two.near|one|q3|dr3.25|hr4.14|pr4.14.head.3|ar3.25.head.4|b-
+  drawn wheel   0.7696  (off 0.686 / q 0.768 / qo 0.770 / qok 0.761)
+  dealt wheel   mean 0.7636 sd 0.0105 range 0.7361 to 0.7696; 5 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.6747 sd 0.1023 range 0.4653 to 0.8118; 1 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.6274 sd 0.0080 range 0.6183 to 0.6482; 0 of 10 draws at or above the drawn wheel
+two.near|one|q4|dr4.33|hr3.20|pr4.33.head.3|ar3.20.head.4|b-
+  drawn wheel   0.7696  (off 0.686 / q 0.768 / qo 0.770 / qok 0.761)
+  dealt wheel   mean 0.7678 sd 0.0019 range 0.7634 to 0.7696; 4 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.7178 sd 0.1049 range 0.5215 to 0.8874; 3 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.6274 sd 0.0080 range 0.6183 to 0.6482; 0 of 10 draws at or above the drawn wheel
+two.near|one|q1|dr4.1|hr3.25|pr4.1.head.3|ar4.1.head.3|b-
+  drawn wheel   0.6825  (off 0.595 / q 0.682 / qo 0.666 / qok 0.661)
+  dealt wheel   mean 0.6822 sd 0.0034 range 0.6755 to 0.6851; 6 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.6974 sd 0.1397 range 0.3967 to 0.8558; 6 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.5535 sd 0.0041 range 0.5471 to 0.5602; 0 of 10 draws at or above the drawn wheel
+two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.3|ar3.20.head.4|br3.20.tail.1
+  drawn wheel   0.5409  (off 0.474 / q 0.541 / qo 0.524 / qok 0.525)
+  dealt wheel   mean 0.4683 sd 0.0311 range 0.4002 to 0.5136; 0 of 10 draws at or above the drawn wheel
+  pooled 3+4    mean 0.3982 sd 0.0570 range 0.3254 to 0.4776; 0 of 10 draws at or above the drawn wheel
+  shuffled words mean 0.2898 sd 0.0111 range 0.2700 to 0.3113; 0 of 10 draws at or above the drawn wheel

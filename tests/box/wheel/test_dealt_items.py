@@ -1,0 +1,65 @@
+"""
+box.wheel.dealt_items: the items of a ring dealt among its places, the marks kept, the arcs of the places kept.
+"""
+
+import sys
+import random
+import collections
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+
+from box.wheel import cut
+from box.wheel import knife
+from box.wheel import dealt_items
+
+
+def arc(item) -> tuple[float, float]:
+    return round(item.start, 6), round(item.end, 6)
+
+
+def test_a_dealt_ring_keeps_its_items_its_places_and_arcs_and_its_marks_where_drawn():
+    drawn = {ring: cut.items(ring) for ring in (3, 4)}
+    dealt = dealt_items.dealt_rings(drawn, random.Random(5))
+
+    for ring in (3, 4):
+        assert collections.Counter(item.text for item in dealt[ring]) == collections.Counter(item.text for item in drawn[ring])
+        assert [item.place for item in dealt[ring]] == [item.place for item in drawn[ring]]
+        assert [arc(item) for item in dealt[ring]] == [arc(item) for item in drawn[ring]]
+        marks = [k for k, item in enumerate(drawn[ring]) if dealt_items.holds_mark(item, knife.SPECIAL)]
+        assert marks, "rings 3 and 4 hold marks"
+        assert all(dealt[ring][k] == drawn[ring][k] for k in marks)
+        assert [item.text for item in dealt[ring]] != [item.text for item in drawn[ring]]
+
+
+def texts_of(rings: dict) -> collections.Counter:
+    return collections.Counter(item.text for items in rings.values() for item in items)
+
+
+def test_pooled_rings_trade_items_and_keep_how_many_each_holds():
+    drawn = {ring: cut.items(ring) for ring in (3, 4)}
+    dealt = dealt_items.dealt_rings(drawn, random.Random(5), pooled=True)
+
+    assert {ring: len(items) for ring, items in dealt.items()} == {ring: len(items) for ring, items in drawn.items()}
+    assert texts_of(dealt) == texts_of(drawn)
+    assert all(item.ring == ring for ring, items in dealt.items() for item in items)
+    assert collections.Counter(item.text for item in dealt[3]) != collections.Counter(item.text for item in drawn[3])
+
+
+def test_an_item_laid_onto_a_place_spans_its_arc_and_keeps_the_order_of_its_glyphs():
+    items = cut.items(3)
+    long_, short = max(items, key=lambda item: len(item.glyphs)), min(items, key=lambda item: len(item.glyphs))
+    laid = dealt_items.laid_onto(long_, short)
+
+    assert arc(laid) == arc(short)
+    assert laid.place == short.place and laid.text == long_.text
+    starts = [(glyph.start - laid.start) % 360 for glyph in laid.glyphs]
+    assert starts == sorted(starts)
+
+
+def test_install_refuses_a_process_that_has_cut_the_wheel():
+    cut.items(3)
+    with pytest.raises(ValueError, match="cut in this process already"):
+        dealt_items.install(1)
