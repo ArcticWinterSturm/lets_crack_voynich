@@ -23,8 +23,11 @@ Measure   (A) back of round_trip_prefix.Trial.round_trip (its code, the letters 
           b. The cover: the fewest T such that every word has a decomposition whose end is written at one of them
           (greedy, by tokens).
 Null      the wheel dealt (box.wheel.dealt_items: rings 1, 3 and 4 each its items among its places, the items holding
-          a mark kept) and pooled (the items of rings 3 and 4 dealt among the places of both), the seeds of
-          envelope_turns (its dealt wheels are these).
+          a mark kept), pooled (the items of rings 3 and 4 dealt among the places of both), the seeds of envelope_turns
+          (its dealt wheels are these), and matched (each item only onto the place of an item of as many signs). The
+          dealt and the pooled wheel lay an item over the arc of another place, so a short item's sign may span
+          several signs of the row (widths: the width of every sign in signs of the row, on every wheel); matched
+          keeps the widths about as drawn and moves only which item of a length stands where.
 Control   (A) the back counted here is round_trip_prefix's own (tests). (B) the same code over the dealt wheels.
 Merges    nothing beyond round_trip_prefix's: the canon with alternatives, a bench [X] as the bench or its signs.
 
@@ -32,7 +35,10 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/pair_readable.py trips --source results/2026-11-22_envelope_turns_dealt/path --store results/2026-11-22_pair_readable/pair --minutes 28 > results/2026-11-22_pair_readable/pair_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/pair_readable.py trips --source results/2026-11-22_envelope_turns_dealt/path_pairgap --ranked results/2026-11-22_envelope_turns_dealt/rank_pairgap/ranked.json --top 10 --store results/2026-11-22_pair_readable/pairgap --minutes 28 > results/2026-11-22_pair_readable/pairgap_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/pair_readable.py ends --ranked results/2026-11-22_envelope_turns_dealt/rank/ranked.json --ranked results/2026-11-22_envelope_turns_dealt/rank_pairgap/ranked.json --store results/2026-11-22_edy_line/store > results/2026-11-22_edy_line/edy_run.txt
-  (trips starts no wheel after --minutes and goes on from its store the next time; it prints what the store holds.)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/pair_readable.py widths --store results/2026-11-22_pair_readable/widths > results/2026-11-22_pair_readable/widths_run.txt
+  (trips starts no wheel after --minutes and goes on from its store the next time; it prints what the store holds;
+  the runs of 22 Nov 2026: pair --draws 10 --matched 6 --pooled 3, pairgap --top 5 --draws 10 --matched 5 --pooled 3,
+  ends --matched 10.)
 """
 
 from __future__ import annotations
@@ -62,6 +68,11 @@ from bruteforcers.short_programs import round_trip_prefix as rtp
 DRAWN = "drawn"
 DEALT = "dealt"
 POOLED = "pooled"
+MATCHED = "matched"
+KINDS = (DEALT, POOLED, MATCHED)
+WIDE = 1.5
+NARROW = 0.67
+WIDTH_RINGS = (1, 3, 4)
 DRAWS = 10
 WORKERS = 2
 LOST_BELOW = 0.5
@@ -76,7 +87,7 @@ SHOWN_T = 8
 
 def main() -> None:
     args = parse_args()
-    {"trips": trips, "trip": trip_unit, "ends": ends, "end": end_unit}[args.command](args)
+    {"trips": trips, "trip": trip_unit, "ends": ends, "end": end_unit, "widths": widths, "width": width_unit}[args.command](args)
 
 
 def parse_args() -> argparse.Namespace:
@@ -89,6 +100,7 @@ def parse_args() -> argparse.Namespace:
     tripper.add_argument("--store", required=True)
     tripper.add_argument("--draws", type=int, default=DRAWS)
     tripper.add_argument("--pooled", type=int, default=DRAWS, help="draws of the pooled wheel")
+    tripper.add_argument("--matched", type=int, default=0, help="draws of the wheel dealt among places of items as long")
     tripper.add_argument("--minutes", type=float, default=0, help="start no wheel after so many minutes (0: all)")
     tripper.add_argument("--workers", type=int, default=WORKERS)
     one = commands.add_parser("trip", help="one wheel and base of trips in this process")
@@ -101,10 +113,18 @@ def parse_args() -> argparse.Namespace:
     ender.add_argument("--store", required=True)
     ender.add_argument("--draws", type=int, default=DRAWS)
     ender.add_argument("--workers", type=int, default=WORKERS)
+    ender.add_argument("--matched", type=int, default=0, help="draws of the wheel dealt among places of items as long")
     end = commands.add_parser("end", help="one wheel of ends in this process")
     end.add_argument("--wheel", required=True)
     end.add_argument("--given", required=True, help="JSON {base: q label}")
     end.add_argument("--out", required=True)
+    widener = commands.add_parser("widths", help="the width of the items' signs against the row's, drawn and on every null")
+    widener.add_argument("--store", required=True)
+    widener.add_argument("--draws", type=int, default=DRAWS)
+    wide = commands.add_parser("width", help="one wheel of widths in this process")
+    wide.add_argument("--wheel", required=True)
+    wide.add_argument("--given", required=True, help="unused, for run_units")
+    wide.add_argument("--out", required=True)
     return parser.parse_args()
 
 
@@ -113,7 +133,7 @@ def trips(args: argparse.Namespace) -> None:
     store = Path(args.store)
     store.mkdir(parents=True, exist_ok=True)
     given = given_bases(Path(args.source), args.ranked, args.top)
-    wheels = wheel_names(args.draws, args.pooled)
+    wheels = wheel_names(args.draws, args.pooled, args.matched)
     units = [(wheel, path, store / f"{tag}_{wheel}.json") for wheel in wheels for tag, path in given.items() if not (store / f"{tag}_{wheel}.json").exists()]
     deadline = time.time() + args.minutes * 60 if args.minutes else None
     progress = report.Progress(report.job_name(), total=len(units), part="trips", unit="wheel")
@@ -140,8 +160,9 @@ def given_bases(source: Path, ranked: str | None, top: int) -> dict[str, Path]:
     return {et.tag(row["base"]): found[et.tag(row["base"])] for row in rows}
 
 
-def wheel_names(draws: int, pooled: int) -> list[str]:
-    return [DRAWN] + [f"{DEALT}.{et.SEED + k}" for k in range(draws)] + [f"{POOLED}.{et.SEED + k}" for k in range(pooled)]
+def wheel_names(draws: int, pooled: int, matched: int = 0) -> list[str]:
+    """The drawn wheel, then the dealt, the matched and the pooled draws (the order the units run in)."""
+    return [DRAWN] + [f"{kind}.{et.SEED + k}" for kind, n in ((DEALT, draws), (MATCHED, matched), (POOLED, pooled)) for k in range(n)]
 
 
 def run_units(units: list[tuple[str, Path, Path]], command: str, deadline: float | None, progress: report.Progress, workers: int = WORKERS) -> int:
@@ -163,7 +184,7 @@ def run_units(units: list[tuple[str, Path, Path]], command: str, deadline: float
 
 def install(wheel: str) -> None:
     """
-    The wheel of the name for this process: drawn, dealt.<seed> or pooled.<seed> (box.wheel.dealt_items.install).
+    The wheel of the name for this process: drawn, dealt.<seed>, pooled.<seed> or matched.<seed> (box.wheel.dealt_items.install).
 
     Raises:
         ValueError: Another name.
@@ -173,8 +194,10 @@ def install(wheel: str) -> None:
         dealt_items.install(int(seed))
     elif kind == POOLED:
         dealt_items.install(int(seed), et.POOLED_RINGS, pooled=True)
+    elif kind == MATCHED:
+        dealt_items.install(int(seed), matched=True)
     elif wheel != DRAWN:
-        raise ValueError(f"a wheel is {DRAWN}, {DEALT}.<seed> or {POOLED}.<seed>, not {wheel!r}")
+        raise ValueError(f"a wheel is {DRAWN} or one of {KINDS} with .<seed>, not {wheel!r}")
 
 
 def trip_unit(args: argparse.Namespace) -> None:
@@ -320,7 +343,7 @@ def print_trips(store: Path, given: dict[str, Path], wheels: list[str], left: in
     for wheel in complete:
         print(f"  {wheel:14s} {stats[wheel].line()}")
     drawn = stats[DRAWN]
-    for kind in (DEALT, POOLED):
+    for kind in KINDS:
         draws = [stats[wheel] for wheel in complete if wheel.startswith(kind)]
         if not draws:
             continue
@@ -366,12 +389,12 @@ def wheel_stats(found: dict[str, dict], names: list[str]) -> WheelStats:
 
 def print_bases(found: dict[str, dict[str, dict]], complete: list[str]) -> None:
     """Per base the members past LEAST_BACK on the drawn wheel against the dealt and the pooled draws."""
-    print("  per base: members past back on the drawn wheel; dealt draws mean, most, draws at or above; pooled the same; base")
+    print(f"  per base: members past back on the drawn wheel; per null of {KINDS} present: mean, most, draws at or above; base")
     above = collections.Counter()
     for tag, one in sorted(found[DRAWN].items(), key=lambda kv: -passed_of(kv[1])):
         drawn = passed_of(one)
         told = []
-        for kind in (DEALT, POOLED):
+        for kind in KINDS:
             draws = np.array([passed_of(found[wheel][tag]) for wheel in complete if wheel.startswith(kind)])
             if len(draws):
                 told.append(f"{draws.mean():5.1f} {draws.max():3d} {int((draws >= drawn).sum()):2d}")
@@ -385,39 +408,44 @@ def passed_of(one: dict) -> int:
 
 
 def print_letters(found: dict[str, dict[str, dict]], complete: list[str], names: list[str]) -> None:
-    """Which letters (the sign of the row they stand on in quarter 1) members lose, on the drawn wheel against the dealt mean."""
+    """Which letters (the sign of the row at their place, the same in every quarter) members lose, drawn against the mean of every null."""
     row = [atom.text for atoms in cut.ring_atoms(dialing.ROW, cut.SIGN) for atom in atoms][: rtp.st.NP]
     counts = {}
     for wheel in complete:
         rows = {name: r for one in found[wheel].values() for name, r in one["members"].items()}
         counts[wheel] = [sum(0 <= rows[name][2][k] < LOST_BELOW for name in names) for k in range(rtp.st.NP)]
-    dealt = [wheel for wheel in complete if wheel.startswith(DEALT)]
-    print(f"  members losing each letter (letter k: the sign at place k of the row), drawn / dealt mean over {len(dealt)}:")
-    print("    " + ", ".join(f"{k}:{row[k]} {counts[DRAWN][k]} / {np.mean([counts[w][k] for w in dealt]) if dealt else 0:.0f}" for k in range(rtp.st.NP)))
+    nulls = {kind: [wheel for wheel in complete if wheel.startswith(kind)] for kind in KINDS}
+    nulls = {kind: draws for kind, draws in nulls.items() if draws}
+    print(
+        f"  members losing each letter (back of the letter under {LOST_BELOW}; letter k: the sign at place k of the row), drawn / "
+        + " / ".join(f"{kind} mean over {len(d)}" for kind, d in nulls.items())
+        + ":"
+    )
+    print("    " + ", ".join(f"{k}:{row[k]} {counts[DRAWN][k]} / " + " / ".join(f"{np.mean([counts[w][k] for w in d]):.0f}" for d in nulls.values()) for k in range(rtp.st.NP)))
 
 
 def print_collisions(found: dict[str, dict[str, dict]], complete: list[str]) -> None:
-    """The colliding pieces, summed over the bases: on the drawn wheel against the mean of the dealt wheels."""
-    dealt = [wheel for wheel in complete if wheel.startswith(DEALT)]
-    if not dealt:
-        return
-
+    """The colliding pieces, summed over the bases: on the drawn wheel against the mean of every null, the pieces against the dealt and the matched."""
+    nulls = {kind: [wheel for wheel in complete if wheel.startswith(kind)] for kind in KINDS}
+    nulls = {kind: draws for kind, draws in nulls.items() if draws}
     for role, told in ((0, "the prefix (role 0)"), (-1, "the last role (a+b under pair)")):
-        for apart, kind in ((True, "two different items (two cuts, one piece)"), (False, "one item (the line on two places of it, or in a gap by the nearer item)")):
+        for apart, which in ((True, "two different items (two cuts, one piece)"), (False, "one item (the line on two places of it, or in a gap by the nearer item)")):
             drawn = collisions_of(found[DRAWN], role, apart)
-            draws = [collisions_of(found[wheel], role, apart) for wheel in dealt]
-            pieces = {group.split(" | ")[0] for one in [drawn, *draws] for group in one}
-            by_piece = {piece: (piece_count(drawn, piece), np.mean([piece_count(one, piece) for one in draws])) for piece in pieces}
-            print(f"  {told}, {kind}: (base, T) groups of letters sharing a piece, drawn {sum(drawn.values())}, dealt mean {np.mean([sum(one.values()) for one in draws]):.1f}")
-            if not apart:
-                continue
-            print(
-                "    pieces the dealt wheels make collide more (piece: drawn, dealt mean): "
-                + ", ".join(f"{p} {a} {b:.1f}" for p, (a, b) in sorted(by_piece.items(), key=lambda kv: kv[1][0] - kv[1][1])[:SHOWN])
-            )
-            print("    pieces the drawn wheel makes collide more: " + ", ".join(f"{p} {a} {b:.1f}" for p, (a, b) in sorted(by_piece.items(), key=lambda kv: kv[1][1] - kv[1][0])[:10]))
-            print("    the commonest groups on the drawn wheel (piece | the whole items of the cuts of each letter): " + "; ".join(f"{g} x{n}" for g, n in drawn.most_common(12)))
-            print(f"    the commonest groups on {dealt[0]}: " + "; ".join(f"{g} x{n}" for g, n in draws[0].most_common(12)))
+            means = "; ".join(f"{kind} mean {np.mean([sum(collisions_of(found[w], role, apart).values()) for w in d]):.1f}" for kind, d in nulls.items())
+            print(f"  {told}, {which}: (base, T) groups of letters sharing a piece, drawn {sum(drawn.values())}; {means}")
+            for kind in (DEALT, MATCHED):
+                if kind not in nulls:
+                    continue
+                draws = [collisions_of(found[wheel], role, apart) for wheel in nulls[kind]]
+                pieces = {group.split(" | ")[0] for one in [drawn, *draws] for group in one}
+                by_piece = {piece: (piece_count(drawn, piece), np.mean([piece_count(one, piece) for one in draws])) for piece in pieces}
+                print(
+                    f"    pieces the {kind} wheels make collide more (piece: drawn, {kind} mean): "
+                    + ", ".join(f"{p} {a} {b:.1f}" for p, (a, b) in sorted(by_piece.items(), key=lambda kv: kv[1][0] - kv[1][1])[:SHOWN])
+                )
+                print(f"    pieces the drawn wheel makes collide more than {kind}: " + ", ".join(f"{p} {a} {b:.1f}" for p, (a, b) in sorted(by_piece.items(), key=lambda kv: kv[1][1] - kv[1][0])[:10]))
+                print(f"    the commonest groups on {nulls[kind][0]} (piece | the whole items of the cuts of each letter): " + "; ".join(f"{g} x{n}" for g, n in draws[0].most_common(12)))
+            print("    the commonest groups on the drawn wheel: " + "; ".join(f"{g} x{n}" for g, n in drawn.most_common(12)))
 
 
 def collisions_of(by_tag: dict[str, dict], role: int, apart: bool) -> collections.Counter:
@@ -440,7 +468,7 @@ def ends(args: argparse.Namespace) -> None:
     bases = chosen_bases(rankings, args.top)
     given = store / "bases.json"
     given.write_text(json.dumps(bases))
-    wheels = wheel_names(args.draws, 0)
+    wheels = wheel_names(args.draws, 0, args.matched)
     units = [(wheel, given, store / f"ends_{wheel}.json") for wheel in wheels if not (store / f"ends_{wheel}.json").exists()]
     progress = report.Progress(report.job_name(), total=len(units), part="ends", unit="wheel")
     run_units(units, "end", None, progress, args.workers)
@@ -542,26 +570,27 @@ def b_by_turn(base: str) -> dict:
 
 def print_ends(bases: dict[str, str], found: dict[str, dict], wheels: list[str], listed: set[str]) -> None:
     """(B) per base: the cover by T per ending against the dealt wheels; for the listed bases the -dy words and their ends, and b by T."""
-    dealt = [wheel for wheel in wheels if wheel != DRAWN]
+    nulls = {kind: [wheel for wheel in wheels if wheel.split(".")[0] == kind] for kind in KINDS}
     for base, q in bases.items():
         drawn = found[DRAWN][base]
         b = drawn["b_by_T"]
         print(f"\n(B) {base} (q {q}); the marks as drawn lie on places {b['drawn_places']} of the row")
         if base in listed:
             print_listed(drawn, b)
-        print("  the cover: the fewest T at which the end of every word of the ending is written (greedy by tokens); drawn, then the dealt mean:")
+        print("  the cover: the fewest T at which the end of every word of the ending is written (greedy by tokens); drawn, then the mean of every null:")
         for ending in ENDINGS:
             mine = cover(drawn["words"], ending, b)
-            others = [cover(found[wheel][base]["words"], ending, found[wheel][base]["b_by_T"]) for wheel in dealt]
             if not mine.tokens:
                 print(f"    -{ending}: no word")
                 continue
             print(f"    -{ending}: {mine.line()}")
-            if others:
-                print(
-                    f"      dealt over {len(others)}: written {np.mean([o.written for o in others]):.1f} of {mine.tokens} tokens, T needed {np.mean([len(o.chosen) for o in others]):.1f}, "
-                    f"the first 3 T cover {np.mean([o.share(3) for o in others]):.3f}, the first T {np.mean([o.share(1) for o in others]):.3f}"
-                )
+            for kind, draws in nulls.items():
+                others = [cover(found[wheel][base]["words"], ending, found[wheel][base]["b_by_T"]) for wheel in draws]
+                if others:
+                    print(
+                        f"      {kind} over {len(others)}: written {np.mean([o.written for o in others]):.1f} of {mine.tokens} tokens (draws at or above the drawn {sum(o.written >= mine.written for o in others)}), "
+                        f"T needed {np.mean([len(o.chosen) for o in others]):.1f}, the first 3 T cover {np.mean([o.share(3) for o in others]):.3f}, the first T {np.mean([o.share(1) for o in others]):.3f}"
+                    )
 
 
 def print_listed(drawn: dict, b: dict) -> None:
@@ -635,6 +664,44 @@ def cover(words: list[dict], ending: str, b: dict) -> Cover:
 def ending_of(form: str) -> str | None:
     """The first of ENDINGS the form ends in, the longer first (-eedy before -edy before -dy)."""
     return next((ending for ending in ENDINGS if form.endswith(ending)), None)
+
+
+def widths(args: argparse.Namespace) -> None:
+    """Command widths: per wheel (a process each, width) the width of every sign of rings 1, 3, 4 in signs of the row."""
+    store = Path(args.store)
+    store.mkdir(parents=True, exist_ok=True)
+    wheels = wheel_names(args.draws, args.draws, args.draws)
+    units = [(wheel, store, store / f"widths_{wheel}.json") for wheel in wheels if not (store / f"widths_{wheel}.json").exists()]
+    progress = report.Progress(report.job_name(), total=len(units), part="widths", unit="wheel")
+    run_units(units, "width", None, progress, 1)
+    progress.finish()
+    print(f"the width of a sign of an item in signs of the row (the arc of a sign / the mean arc of a sign of ring 2); wide over {WIDE}, narrow under {NARROW}")
+    print("  wheel           ring: median, p10 - p90, wide, narrow (shares of the signs)")
+    for kind in (DRAWN, *KINDS):
+        found = [json.loads((store / f"widths_{wheel}.json").read_text()) for wheel in wheels if wheel.split(".")[0] == kind]
+        told = []
+        for ring in WIDTH_RINGS:
+            values = np.concatenate([np.array(one["widths"][str(ring)]) for one in found])
+            told.append(f"{ring}: {np.median(values):.2f}, {np.quantile(values, 0.1):.2f} - {np.quantile(values, 0.9):.2f}, {(values > WIDE).mean():.3f}, {(values < NARROW).mean():.3f}")
+        print(f"  {kind:8s} x{len(found):2d}  " + "; ".join(told))
+    first = json.loads((store / f"widths_{DEALT}.{et.SEED}.json").read_text())
+    print(f"  the widest signs on {DEALT}.{et.SEED} (ring, item, width): " + ", ".join(f"r{ring} {text} {w:.1f}" for ring, text, w in first["widest"]))
+
+
+def width_unit(args: argparse.Namespace) -> None:
+    """Command width: one wheel: the widths of the signs of rings 1, 3, 4 and its widest signs."""
+    install(args.wheel)
+    row = cut.ring_atoms(dialing.ROW, cut.SIGN)
+    unit = np.mean([(atom.end - atom.start) % 360 for atoms in row for atom in atoms])
+    out: dict[str, list] = {}
+    widest = []
+    for ring in WIDTH_RINGS:
+        for item in cut.items(ring):
+            for atom in cut.atoms_of(item, cut.SIGN):
+                w = ((atom.end - atom.start) % 360) / unit
+                out.setdefault(str(ring), []).append(round(w, 3))
+                widest.append((ring, item.text, round(w, 2)))
+    Path(args.out).write_text(json.dumps({"widths": out, "widest": sorted(widest, key=lambda one: -one[2])[:SHOWN]}))
 
 
 if __name__ == "__main__":

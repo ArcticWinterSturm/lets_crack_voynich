@@ -1,0 +1,101 @@
+(A) 40 bases (pair 38, next 2), 4260 members, the same on every wheel; 20 wheels complete
+  wheel          back>=0.95  share   back median  p90    max   | letters per member under 0.5 / 0.9 back, mean | colliding cells of the book, role 0 / last role (share)
+  drawn            473  0.1110  0.8887     0.9528 0.9967 |  0.32 /  6.78                         | 0.2424 / 0.5732
+  dealt.22110        2  0.0005  0.8017     0.8748 0.9680 |  1.02 / 11.86                         | 0.3708 / 0.7155
+  dealt.22111       36  0.0085  0.8149     0.8961 0.9653 |  0.90 / 11.36                         | 0.3614 / 0.7232
+  dealt.22112       24  0.0056  0.7954     0.8843 0.9730 |  1.11 / 12.01                         | 0.3536 / 0.7310
+  dealt.22113        4  0.0009  0.7663     0.8675 0.9599 |  1.55 / 12.09                         | 0.3729 / 0.7188
+  dealt.22114       20  0.0047  0.7762     0.8682 0.9776 |  1.49 / 12.48                         | 0.4112 / 0.7057
+  dealt.22115        7  0.0016  0.8051     0.8855 0.9628 |  1.04 / 11.77                         | 0.4221 / 0.6634
+  dealt.22116       50  0.0117  0.8000     0.8991 0.9696 |  1.32 / 11.52                         | 0.3943 / 0.7424
+  dealt.22117        4  0.0009  0.8091     0.8840 0.9650 |  0.79 / 11.79                         | 0.3496 / 0.7835
+  dealt.22118        0  0.0000  0.7608     0.8591 0.9485 |  1.68 / 13.00                         | 0.4721 / 0.6727
+  dealt.22119       14  0.0033  0.7934     0.8760 0.9680 |  1.46 / 12.80                         | 0.4580 / 0.7194
+  matched.22110    475  0.1115  0.8569     0.9524 0.9954 |  0.60 /  7.24                         | 0.2435 / 0.5961
+  matched.22111    537  0.1261  0.8959     0.9585 0.9944 |  0.52 /  7.03                         | 0.1899 / 0.5871
+  matched.22112    323  0.0758  0.8746     0.9414 0.9893 |  0.89 /  8.04                         | 0.3058 / 0.5892
+  matched.22113    389  0.0913  0.8842     0.9470 0.9949 |  0.44 /  7.37                         | 0.2705 / 0.6078
+  matched.22114    350  0.0822  0.8584     0.9455 0.9914 |  0.76 /  7.79                         | 0.1903 / 0.5878
+  matched.22115    366  0.0859  0.8790     0.9460 0.9963 |  0.54 /  7.34                         | 0.2699 / 0.6192
+  pooled.22110       0  0.0000  0.8125     0.8948 0.9422 |  0.65 / 11.08                         | 0.4216 / 0.5526
+  pooled.22111       8  0.0019  0.8011     0.8984 0.9605 |  0.63 / 11.42                         | 0.4005 / 0.6760
+  pooled.22112       2  0.0005  0.8307     0.8980 0.9501 |  0.52 / 10.66                         | 0.3382 / 0.6007
+  drawn against 10 dealt wheels: share 0.1110 against mean 0.0038 (range 0.0000 to 0.0117), ratio 29.38; 10 of 10 draws below the drawn; back median 0.8887 against 0.7923, p90 0.9528 against 0.8795, letters under 0.5 back a member 0.32 against 1.24, under 0.9 6.78 against 12.07
+  drawn against 3 pooled wheels: share 0.1110 against mean 0.0008 (range 0.0000 to 0.0019), ratio 141.90; 3 of 3 draws below the drawn; back median 0.8887 against 0.8148, p90 0.9528 against 0.8971, letters under 0.5 back a member 0.32 against 0.60, under 0.9 6.78 against 11.06
+  drawn against 6 matched wheels: share 0.1110 against mean 0.0955 (range 0.0758 to 0.1261), ratio 1.16; 4 of 6 draws below the drawn; back median 0.8887 against 0.8748, p90 0.9528 against 0.9485, letters under 0.5 back a member 0.32 against 0.63, under 0.9 6.78 against 7.47
+  per base: members past back on the drawn wheel; per null of ('dealt', 'pooled', 'matched') present: mean, most, draws at or above; base
+     41 of 180;   1.2   6  0;   0.7   2  0;  25.0  40  0  two.near|pair|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1
+     26 of 180;   1.4   8  0;   0.0   0  0;  24.0  34  4  two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1
+     22 of 120;   0.2   2  0;   0.0   0  0;  18.3  24  2  two.near|pair|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1100|ar3.18.head.4|br4.7.tail.1
+     22 of 180;   0.4   4  0;   0.7   2  0;   9.0  16  0  two.near|pair|q3|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/1010|ar3.25.head.4|br4.1.tail.1
+     22 of 180;   0.8   6  0;   0.0   0  0;  25.2  32  5  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1
+     22 of 180;   0.8   8  0;   0.0   0  0;  18.8  46  1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1
+     22 of 120;   0.0   0  0;   0.0   0  0;  17.7  28  2  two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1100|ar3.25.head.4|br3.25.tail.1
+     20 of 120;   0.6   4  0;   0.0   0  0;  19.7  26  3  two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1
+     20 of 180;   0.0   0  0;   0.0   0  0;  24.5  34  4  two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/0101|ar3.25.head.4|br3.25.tail.1
+     20 of 180;   0.8   6  0;   0.0   0  0;  13.8  29  2  two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1010|ar3.25.head.4|br3.25.tail.1
+     18 of 180;   0.0   0  0;   0.0   0  0;   5.3  12  0  two.near|pair|q3|dr4.14|hr3.18|pr4.14.head.1/r4.14.head.3/0101|ar3.18.head.4|br3.18.tail.1
+     18 of 180;   1.0  10  0;   0.0   0  0;  21.7  44  3  two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/0101|ar3.30.head.4|br3.30.tail.1
+     16 of 180;   0.4   4  0;   0.0   0  0;  19.0  34  2  two.near|pair|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1
+     14 of  60;   0.4   4  0;   0.0   0  0;   9.3  18  1  two.near|pair|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/1100|ar3.30.head.4|br3.30.tail.1
+     14 of 120;   0.4   4  0;   0.0   0  0;  12.0  22  2  two.near|pair|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1
+     14 of  60;   0.6   2  0;   0.0   0  0;   8.0  10  0  two.near|pair|q3|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br4.1.tail.1
+     14 of  60;   0.2   2  0;   0.0   0  0;  10.0  16  2  two.near|pair|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1100|ar3.20.head.4|br4.7.tail.1
+     14 of  60;   0.2   2  0;   0.0   0  0;   8.3  12  0  two.near|pair|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1100|ar3.25.head.4|br3.25.tail.1
+     12 of 180;   1.4   8  0;   0.0   0  0;   6.7  12  2  two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0101|ar3.18.head.4|br4.1.tail.1
+     12 of 120;   0.0   0  0;   0.0   0  0;   8.8  18  3  two.near|pair|q3|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1
+     10 of 120;   0.2   2  0;   0.7   2  0;   5.0  12  1  two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1
+      8 of  60;   0.2   2  0;   0.0   0  0;   4.7   6  0  two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1
+      8 of 180;   0.8   8  1;   0.0   0  0;  10.0  12  5  two.near|pair|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar3.30.head.4|br4.1.tail.1
+      8 of  60;   1.8   6  0;   0.0   0  0;  13.2  18  5  two.near|pair|q1|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar4.1.head.3|br4.1.tail.1
+      7 of 120;   0.1   1  0;   0.0   0  0;   6.7  14  3  two.near|pair|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0101|ar3.30.head.4|br3.30.tail.1
+      6 of  60;   0.0   0  0;   0.0   0  0;   4.5  10  2  two.near|pair|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1
+      6 of  60;   0.2   2  0;   0.0   0  0;   6.3  10  4  two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0011|ar3.18.head.4|br4.7.tail.1
+      6 of  60;   0.0   0  0;   0.0   0  0;   3.3   6  1  two.near|pair|q3|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1
+      6 of  60;   0.0   0  0;   0.0   0  0;   3.3   6  2  two.near|pair|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1
+      5 of  60;   1.0   6  1;   0.0   0  0;   6.0   8  5  two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0011|ar3.18.head.4|br4.1.tail.1
+      4 of  60;   0.0   0  0;   0.0   0  0;   4.5   8  5  two.near|pair|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/0011|ar3.25.head.4|br3.25.tail.1
+      4 of  60;   0.6   6  1;   0.0   0  0;   7.2  10  6  two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/1010|ar3.18.head.4|br4.1.tail.1
+      4 of  60;   0.0   0  0;   0.0   0  0;   5.7  10  5  two.near|pair|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/0101|ar3.30.head.4|br4.1.tail.1
+      2 of  60;   0.2   2  1;   1.3   4  1;   5.3  10  6  two.near|pair|q3|dr3.20|hr4.1|pr4.1.head.3|ar3.20.head.4|br4.1.tail.1
+      2 of  60;   0.0   0  0;   0.0   0  0;   4.8   8  6  two.near|pair|q3|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1
+      2 of  60;   0.2   2  1;   0.0   0  0;   2.3   6  5  two.near|pair|q3|dr3.20|hr4.1|pr3.20.head.1/r4.1.head.3/0101|ar3.20.head.4|br4.1.tail.1
+      2 of  60;   0.0   0  0;   0.0   0  0;   5.3   6  6  two.near|pair|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0011|ar3.30.head.4|br3.30.tail.1
+      0 of  60;   0.0   0 10;   0.0   0  3;   0.0   0  6  two.near|next|q2|dr3.18|hr4.7|pr3.18.head.1|ar3.18.head.4|br3.18.head.4
+      0 of  60;   0.0   0 10;   0.0   0  3;   0.0   0  6  two.near|next|q2|dr4.17|hr3.18|pr4.17.head.1|ar3.18.head.4|br3.18.head.4
+      0 of  60;   0.0   0 10;   0.0   0  3;   3.3   4  6  two.near|pair|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1
+  bases with more members past back on the drawn wheel than on every draw: dealt 32 of 40, pooled 36 of 40, matched 6 of 40
+  members losing each letter (back of the letter under 0.5; letter k: the sign at place k of the row), drawn / dealt mean over 10 / pooled mean over 3 / matched mean over 6:
+    0:o 0 / 0 / 0 / 196, 1:l 16 / 336 / 173 / 273, 2:d 8 / 651 / 125 / 65, 3:r 86 / 376 / 198 / 314, 4:v 12 / 661 / 18 / 9, 5:x 0 / 79 / 124 / 9, 6:k 0 / 170 / 50 / 48, 7:m 13 / 304 / 98 / 399, 8:f 0 / 439 / 26 / 186, 9:@169;v 347 / 240 / 539 / 174, 10:t 0 / 406 / 22 / 16, 11:s 110 / 266 / 149 / 89, 12:@170; 341 / 156 / 425 / 135, 13:@171; 419 / 533 / 489 / 104, 14:y 0 / 223 / 21 / 149, 15:e 0 / 246 / 32 / 80, 16:@172; 27 / 174 / 78 / 422
+  the prefix (role 0), two different items (two cuts, one piece): (base, T) groups of letters sharing a piece, drawn 3418; dealt mean 2768.8; pooled mean 2173.3; matched mean 3125.3
+    pieces the dealt wheels make collide more (piece: drawn, dealt mean): o 669 925.9, sh 0 229.0, a 0 156.9, d 753 828.7, k 23 64.7, che 1 1.0, ot 53 25.8, da 147 83.2, ch 153 80.3, l 272 68.0, y 327 91.1, s 510 214.2, ok 510 0.0
+    pieces the drawn wheel makes collide more than dealt: ok 510 0.0, s 510 214.2, y 327 91.1, l 272 68.0, ch 153 80.3, da 147 83.2, ot 53 25.8, che 1 1.0, k 23 64.7, d 753 828.7
+    the commonest groups on dealt.22110 (piece | the whole items of the cuts of each letter): o | o oty x714; d | daiin dal x170; sh | sh shes x157; d | d deeodal dkedar x151; y | y yty x136; o | o ofchey otey x127; d | d dkedar x96; o | o otey x86; o | o ofchey x84; da | daiin dal x61; o | o okeeod x59; d | d deeodal x39
+    pieces the matched wheels make collide more (piece: drawn, matched mean): o 669 1112.0, d 753 961.2, k 23 46.5, sh 0 22.7, a 0 20.3, da 147 156.2, che 1 0.0, ot 53 22.0, y 327 207.2, l 272 146.7, ch 153 0.0, s 510 345.7, ok 510 85.0
+    pieces the drawn wheel makes collide more than matched: ok 510 85.0, s 510 345.7, ch 153 0.0, l 272 146.7, y 327 207.2, ot 53 22.0, che 1 0.0, da 147 156.2, a 0 20.3, sh 0 22.7
+    the commonest groups on matched.22110 (piece | the whole items of the cuts of each letter): ok | okal okees x510; s | soefchees soeos x510; o | o okey x510; o | o okeeod x204; d | d dkedar x199; d | daiin dal x147; d | ddal dshdy x136; s | sar sos x136; o | ofchey otey x85; y | y yf x81; d | deeodal dkedar x70; o | o ofchey x62
+    the commonest groups on the drawn wheel: s | soefchees soeos sos x510; ok | okees okey x510; l | l lkeeol x272; y | y yf x191; d | d dkedar x174; ch | chedaiin chety x153; o | o okeeod x147; o | ofol otey x136; d | daiir ddal x136; y | y yty x136; d | d daiin x133; da | daiin daro x122
+  the prefix (role 0), one item (the line on two places of it, or in a gap by the nearer item): (base, T) groups of letters sharing a piece, drawn 1454; dealt mean 4336.4; pooled mean 4361.7; matched mean 1884.8
+    pieces the dealt wheels make collide more (piece: drawn, dealt mean): l 8 468.6, r 0 316.2, o 12 321.9, s 42 336.0, a 0 293.6, y 7 299.3, sh 183 378.2, d 58 233.5, k 181 335.1, okal 0 142.8, m 0 98.6, daiin 111 177.3, f 0 51.0, yf 52 93.8, aiin 16 54.9, dal 0 36.0, da 0 16.8, chet 0 15.4, shes 5 16.0, t 0 4.6, kedar 0 4.4, otey 0 3.9, otal 0 3.1, ot 0 2.2, okeeod 0 1.9
+    pieces the drawn wheel makes collide more than dealt: tch 68 9.1, chedaiin 60 7.6, tchor 35 24.2, deeodal 10 0.0, ch 15 7.8, aros 9 3.6, dkedar 9 4.1, chety 4 0.8, cheda 3 0.3, @172; 88 88.0
+    the commonest groups on dealt.22110 (piece | the whole items of the cuts of each letter): k | k x644; r | r x510; s | s x418; y | y x386; o | o x320; l | l x315; v | v x293; daiin | daiin x226; x | x x160; sh | sh x150; d | d x143; yf | yf x122
+    pieces the matched wheels make collide more (piece: drawn, matched mean): o 12 258.5, r 0 85.0, daiin 111 178.7, l 8 66.2, aiin 16 63.5, y 7 45.0, okal 0 22.7, tchor 35 54.2, s 42 55.5, dai 2 13.0, otal 0 10.7, da 0 9.0, deeodal 10 17.3, ch 15 21.3, otey 0 5.7, okeeod 0 5.3, a 0 4.7, ar 0 4.0, d 58 60.2, ot 0 1.8, @172; 88 88.0, x 160 160.0, v 307 307.0, yf 52 52.0, lkeeol 2 0.7
+    pieces the drawn wheel makes collide more than matched: k 181 102.0, sh 183 110.7, tch 68 3.2, chety 4 0.0, chedaiin 60 56.7, aros 9 6.0, dkedar 9 7.0, cheda 3 1.0, keda 7 5.2, shes 5 3.3
+    the commonest groups on matched.22110 (piece | the whole items of the cuts of each letter): o | o x746; v | v x293; k | k x185; daiin | daiin x160; x | x x160; sh | sh x134; @172; | @172; x88; aiin | aiin x60; chedaiin | chedaiin x55; yf | yf x52; y | y x52; sh | shes x49
+    the commonest groups on the drawn wheel: v | v x293; k | k x181; x | x x160; sh | sh x134; daiin | daiin x111; @172; | @172; x88; tch | tchor x68; chedaiin | chedaiin x60; yf | yf x52; sh | shes x49; s | s x42; d | daiin x38
+  the last role (a+b under pair), two different items (two cuts, one piece): (base, T) groups of letters sharing a piece, drawn 1271; dealt mean 724.0; pooled mean 1998.3; matched mean 960.0
+    pieces the dealt wheels make collide more (piece: drawn, dealt mean): al 0 26.9, ay 0 22.2, ar 6 26.9, as 0 18.4, ao 4 21.8, oo 10 25.7, a 0 14.9, ad 4 14.2, av 0 9.8, osh 1 9.8, an 0 6.4, ak 0 5.2, aokeey 0 5.0, adal 0 4.6, oaiin 0 4.3, aaram 0 4.2, ash 0 4.1, asar 0 3.7, okal 0 3.6, adaiir 0 3.5, taram 0 3.1, oarody 0 3.1, aty 0 2.8, aa 0 2.7, akar 0 2.6
+    pieces the drawn wheel makes collide more than dealt: ol 61 15.2, os 59 15.6, oty 32 3.6, ots 26 1.4, oy 42 18.9, otl 22 1.4, ov 25 5.3, ts 31 12.9, ot 17 0.5, o 28 11.6
+    the commonest groups on dealt.22110 (piece | the whole items of the cuts of each letter): ad | ar+d as+d x30; ao | ar+o as+o x25; adas | ar+dydas as+dydas x20; as | ar+dydas as+dydas x20; oo | o+o oteeody+o x19; a | ar as x18; ol | o+l oteeody+l x17; apchchy | ar+pchchy as+pchchy x15; aaram | ar+daram as+daram x14; aoty | ar+oty as+oty x14; od | o+d oteeody+d x14; ookal | o+okal otodal+okal x14
+    pieces the matched wheels make collide more (piece: drawn, matched mean): ookees 0 14.8, on 2 14.5, ay 0 11.8, oo 10 21.3, oaram 0 9.8, as 0 9.2, al 0 9.2, oaiin 0 8.8, ar 6 14.2, ookeey 0 7.5, otokees 0 7.3, ookal 0 7.0, ofo 0 6.7, odkals 0 6.0, okal 0 5.8, odydas 0 5.7, odal 0 5.2, otokeey 0 4.8, otey 0 4.8, odshdy 0 4.7, oto 0 4.3, an 0 4.3, okeal 0 4.2, otfo 0 4.2, a 0 4.0
+    pieces the drawn wheel makes collide more than matched: ts 31 2.7, tr 25 2.8, ol 61 43.2, to 16 1.0, oydas 17 2.7, ok 14 0.5, tm 14 1.0, tdaram 12 0.0, tar 12 0.0, tam 12 0.0
+    the commonest groups on matched.22110 (piece | the whole items of the cuts of each letter): tv | t+v teodar+v x19; ar | aiin+sher ar+sher x17; tkal | t+okal teodar+okal x15; tl | t+okal teodar+okal x15; oo | o+o otodal+o x14; tr | t+sher teodar+sher x13; tqokar | t+qokar teodar+qokar x13; t | t teodar x13; os | oteeody+soeos otodal+soeos x12; osaiin | o+saiin otodal+saiin x12; oin | o+saiin otodal+saiin x12; on | o+saiin otodal+saiin x12
+    the commonest groups on the drawn wheel: ot | oteeody otodal x17; otv | oteeody+v otodal+v x16; ov | oteeody+v otodal+v x16; oaly | oteeody+saly otodal+saly x16; oty | oteeody+saly otodal+saly x16; oy | oteeody+saly otodal+saly x16; otsoeos | oteeody+soeos otodal+soeos x16; osoeos | oteeody+soeos otodal+soeos x16; ol | o+l oteeody+l x16; o | oteeody otodal x15; os | oteeody+soeos otodal+soeos x14; otsher | oteeody+sher otodal+sher x14
+  the last role (a+b under pair), one item (the line on two places of it, or in a gap by the nearer item): (base, T) groups of letters sharing a piece, drawn 10413; dealt mean 10758.4; pooled mean 7930.3; matched mean 10478.3
+    pieces the dealt wheels make collide more (piece: drawn, dealt mean): so 20 120.4, yo 20 96.2, ss 37 112.2, lo 62 135.1, yy 4 75.9, do 32 85.5, yr 43 94.7, rs 10 56.7, ys 41 87.4, xo 18 62.6, sy 69 110.6, eo 0 40.2, ro 26 64.6, ld 16 54.4, ko 0 37.9, yl 57 90.7, rr 23 56.6, fo 0 32.8, os 10 40.5, @1171;o 20 49.4, yd 12 41.3, oy 13 42.0, y 29 57.3, el 8 35.9, xd 0 27.3
+    pieces the drawn wheel makes collide more than dealt: teodars 53 2.5, shs 52 11.3, ey 60 27.6, teodarr 31 0.2, teodary 31 0.9, shl 39 9.2, otodalr 29 0.0, aiiny 27 0.2, lchchy 29 2.2, ldaiir 31 4.6
+    the commonest groups on dealt.22110 (piece | the whole items of the cuts of each letter): do | d+o x161; lo | l+o x143; so | s+o x129; l | l x105; d | d x98; s | s x87; yo | y+o x78; lk | l+k x74; lv | l+v x68; @1171;o | @1171;+o x68; lr | l+r x66; lokal | l+okal x66
+    pieces the matched wheels make collide more (piece: drawn, matched mean): yy 4 90.2, sy 69 118.5, ss 37 75.7, so 20 57.0, os 10 42.0, oy 13 44.7, rs 10 41.7, dy 59 90.3, yr 43 70.0, yo 20 45.5, yn 6 29.7, aiins 4 26.7, aiinr 8 30.7, ty 8 29.7, otodall 0 20.3, xo 18 37.8, rn 0 18.7, sdal 0 18.5, s 44 62.3, ko 0 17.8, ydkals 0 17.7, ys 41 58.3, sn 22 39.3, lokal 0 17.3, el 8 25.0
+    pieces the drawn wheel makes collide more than matched: ll 139 73.7, ey 60 14.7, osh 35 0.5, ls 116 83.8, lddal 35 8.3, ldy 31 5.2, lr 108 82.3, ldaram 29 3.7, shs 52 26.7, lchchy 29 4.7
+    the commonest groups on matched.22110 (piece | the whole items of the cuts of each letter): s | s x61; so | s+o x57; yo | y+o x52; d | d x50; y | y x49; l | l x48; do | d+o x46; ro | r+o x44; skal | s+okal x41; lo | l+o x41; oo | o+o x41; sl | s+okal x37
+    the commonest groups on the drawn wheel: l | l x79; d | d x51; ll | l+l x47; s | s x44; x | x x37; lo | l+defo x35; osh | o+sh x35; lddal | l+ddal x35; ll | l+ddal x35; dl | d+l x35; dv | d+v x33; lsar | l+sar x33

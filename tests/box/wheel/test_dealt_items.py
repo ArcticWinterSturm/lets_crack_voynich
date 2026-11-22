@@ -48,6 +48,19 @@ def test_pooled_rings_trade_items_and_keep_how_many_each_holds():
     assert collections.Counter(item.text for item in dealt[3]) != collections.Counter(item.text for item in drawn[3])
 
 
+def test_matched_rings_deal_an_item_only_onto_the_place_of_an_item_of_as_many_signs():
+    drawn = {ring: cut.items(ring) for ring in (1, 3, 4)}
+    dealt = dealt_items.dealt_rings(drawn, random.Random(5), matched=True)
+
+    def signs(item) -> int:
+        return len(cut.atoms_of(item, cut.SIGN))
+
+    for ring in (1, 3, 4):
+        assert [signs(item) for item in dealt[ring]] == [signs(item) for item in drawn[ring]]
+        assert collections.Counter(item.text for item in dealt[ring]) == collections.Counter(item.text for item in drawn[ring])
+    assert any([item.text for item in dealt[ring]] != [item.text for item in drawn[ring]] for ring in (1, 3, 4))
+
+
 def test_an_item_laid_onto_a_place_spans_its_arc_and_keeps_the_order_of_its_glyphs():
     items = cut.items(3)
     long_, short = max(items, key=lambda item: len(item.glyphs)), min(items, key=lambda item: len(item.glyphs))

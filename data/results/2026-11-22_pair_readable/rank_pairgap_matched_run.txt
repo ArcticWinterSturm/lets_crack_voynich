@@ -1,0 +1,107 @@
+(5) pair's bases under the rest pairgap, 96 bases: 5 of them above every one of the 10 draws of the dealt wheel; 96 pass sieve 0 on the drawn wheel
+  gap (drawn minus the dealt mean), drawn, dealt mean / sd / most, draws at or above the drawn, base:
+  +0.0350 0.8030 0.7680 / 0.0172 / 0.7872  0  two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1
+  +0.0295 0.8021 0.7726 / 0.0152 / 0.8056  1  two.near|pairgap|q3|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1
+  +0.0284 0.8021 0.7737 / 0.0165 / 0.8047  1  two.near|pairgap|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1
+  +0.0282 0.7608 0.7326 / 0.0275 / 0.7740  2  two.near|pairgap|q1|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar4.1.head.3|br4.1.tail.1
+  +0.0282 0.8030 0.7748 / 0.0150 / 0.8047  1  two.near|pairgap|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1
+  +0.0267 0.8030 0.7763 / 0.0152 / 0.8047  1  two.near|pairgap|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1
+  +0.0235 0.7608 0.7373 / 0.0208 / 0.7784  1  two.near|pairgap|q1|dr3.30|hr4.1|pr4.1.head.3|ar4.1.head.3|br4.1.tail.1
+  +0.0227 0.7977 0.7750 / 0.0165 / 0.8056  1  two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1
+  +0.0206 0.7960 0.7754 / 0.0107 / 0.7916  0  two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/1010|ar3.18.head.4|br4.1.tail.1
+  +0.0198 0.7845 0.7647 / 0.0210 / 0.8056  2  two.near|pairgap|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1
+  +0.0159 0.7951 0.7792 / 0.0111 / 0.8021  1  two.near|pairgap|q3|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/1010|ar3.25.head.4|br4.1.tail.1
+  +0.0147 0.7951 0.7804 / 0.0110 / 0.8012  1  two.near|pairgap|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/0101|ar3.30.head.4|br4.1.tail.1
+  +0.0134 0.7845 0.7711 / 0.0131 / 0.7986  1  two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0101|ar3.30.head.4|br3.30.tail.1
+  +0.0127 0.7960 0.7833 / 0.0092 / 0.8012  1  two.near|pairgap|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar3.30.head.4|br4.1.tail.1
+  +0.0121 0.7801 0.7680 / 0.0123 / 0.7880  2  two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.1/r4.7.head.3/0101|ar3.18.head.4|br3.18.tail.1
+  +0.0117 0.7792 0.7675 / 0.0111 / 0.7836  2  two.near|pairgap|q2|dr4.7|hr3.25|pr4.7.head.1/r4.7.head.3/0101|ar3.25.head.4|br3.25.tail.1
+  +0.0112 0.7828 0.7716 / 0.0108 / 0.7854  1  two.near|pairgap|q3|dr3.20|hr4.7|pr4.7.head.3|ar3.20.head.4|br4.7.tail.1
+  +0.0111 0.7828 0.7717 / 0.0104 / 0.7845  1  two.near|pairgap|q3|dr3.30|hr4.7|pr4.7.head.3|ar3.30.head.4|br4.7.tail.1
+  +0.0110 0.7836 0.7726 / 0.0143 / 0.7968  2  two.near|pairgap|q3|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1
+  +0.0109 0.7828 0.7719 / 0.0102 / 0.7854  1  two.near|pairgap|q3|dr3.18|hr4.7|pr4.7.head.3|ar3.18.head.4|br4.7.tail.1
+  +0.0109 0.7828 0.7719 / 0.0102 / 0.7854  1  two.near|pairgap|q3|dr3.25|hr4.7|pr4.7.head.3|ar3.25.head.4|br4.7.tail.1
+  +0.0105 0.7775 0.7670 / 0.0204 / 0.8056  4  two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0011|ar3.18.head.4|br4.7.tail.1
+  +0.0103 0.7801 0.7698 / 0.0107 / 0.7907  1  two.near|pairgap|q4|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/0101|ar3.25.head.4|br4.1.tail.1
+  +0.0093 0.7801 0.7708 / 0.0070 / 0.7766  0  two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.3|ar3.18.head.4|br3.18.tail.1
+  +0.0093 0.7801 0.7708 / 0.0070 / 0.7766  0  two.near|pairgap|q2|dr4.7|hr3.25|pr4.7.head.3|ar3.25.head.4|br3.25.tail.1
+  +0.0093 0.7801 0.7708 / 0.0070 / 0.7766  0  two.near|pairgap|q2|dr4.7|hr3.30|pr4.7.head.3|ar3.30.head.4|br3.30.tail.1
+  +0.0092 0.7836 0.7744 / 0.0103 / 0.7986  1  two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/1010|ar3.25.head.4|br3.25.tail.1
+  +0.0090 0.7828 0.7738 / 0.0109 / 0.7986  1  two.near|pairgap|q3|dr4.14|hr3.18|pr4.14.head.1/r4.14.head.3/0101|ar3.18.head.4|br3.18.tail.1
+  +0.0086 0.7907 0.7821 / 0.0109 / 0.8021  3  two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0101|ar3.18.head.4|br4.1.tail.1
+  +0.0069 0.7828 0.7759 / 0.0114 / 0.7968  3  two.near|pairgap|q3|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1010|ar3.25.head.4|br3.25.tail.1
+  +0.0066 0.7819 0.7753 / 0.0121 / 0.7968  3  two.near|pairgap|q3|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1
+  +0.0061 0.7801 0.7740 / 0.0091 / 0.7872  2  two.near|pairgap|q2|dr4.7|hr3.30|pr4.7.head.1/r4.7.head.3/0101|ar3.30.head.4|br3.30.tail.1
+  +0.0059 0.7836 0.7777 / 0.0079 / 0.7889  3  two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.3|ar3.20.head.4|br3.20.tail.1
+  +0.0059 0.7775 0.7716 / 0.0175 / 0.8021  4  two.near|pairgap|q3|dr3.20|hr4.1|pr3.20.head.1/r4.1.head.3/0101|ar3.20.head.4|br4.1.tail.1
+  +0.0054 0.7836 0.7782 / 0.0076 / 0.7889  3  two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.3|ar3.30.head.4|br3.30.tail.1
+  +0.0041 0.7564 0.7523 / 0.0143 / 0.7792  3  two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0011|ar3.30.head.4|br3.30.tail.1
+  +0.0039 0.7740 0.7701 / 0.0100 / 0.7898  3  two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.3|ar3.20.head.4|br3.20.tail.1
+  +0.0033 0.7740 0.7707 / 0.0102 / 0.7907  4  two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.3|ar3.30.head.4|br3.30.tail.1
+  +0.0033 0.7810 0.7777 / 0.0077 / 0.7889  3  two.near|pairgap|q1|dr4.33|hr3.18|pr4.33.head.3|ar3.18.head.4|br3.18.tail.1
+  +0.0033 0.7810 0.7777 / 0.0037 / 0.7828  3  two.near|pairgap|q4|dr3.25|hr4.33|pr3.25.head.1/r4.33.head.3/0101|ar3.25.head.4|br4.33.tail.1
+  +0.0026 0.7748 0.7722 / 0.0112 / 0.7872  6  two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.1/r4.7.head.3/1010|ar3.18.head.4|br3.18.tail.1
+  +0.0023 0.7792 0.7769 / 0.0076 / 0.7889  4  two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.3|ar3.25.head.4|br3.25.tail.1
+  +0.0012 0.7713 0.7701 / 0.0103 / 0.7907  4  two.near|pairgap|q1|dr4.17|hr3.18|pr4.17.head.3|ar3.18.head.4|br3.18.tail.1
+  +0.0010 0.7652 0.7642 / 0.0129 / 0.7810  5  two.near|pairgap|q3|dr4.14|hr3.20|pr4.14.head.1/r4.14.head.3/0101|ar3.20.head.4|br3.20.tail.1
+  +0.0004 0.7775 0.7771 / 0.0065 / 0.7872  6  two.near|pairgap|q1|dr3.20|hr4.7|pr4.7.head.3|ar3.20.head.4|br4.7.tail.1
+  +0.0002 0.7696 0.7694 / 0.0118 / 0.7907  6  two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.3|ar3.25.head.4|br3.25.tail.1
+  +0.0001 0.7775 0.7774 / 0.0059 / 0.7872  6  two.near|pairgap|q1|dr3.30|hr4.7|pr4.7.head.3|ar3.30.head.4|br4.7.tail.1
+  +0.0001 0.7810 0.7809 / 0.0118 / 0.7986  6  two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1010|ar3.30.head.4|br3.30.tail.1
+  -0.0000 0.7775 0.7775 / 0.0059 / 0.7872  6  two.near|pairgap|q1|dr3.18|hr4.7|pr4.7.head.3|ar3.18.head.4|br4.7.tail.1
+  -0.0000 0.7775 0.7775 / 0.0059 / 0.7872  6  two.near|pairgap|q1|dr3.25|hr4.7|pr4.7.head.3|ar3.25.head.4|br4.7.tail.1
+  -0.0002 0.7687 0.7689 / 0.0082 / 0.7792  5  two.near|pairgap|q2|dr3.25|hr4.17|pr4.17.head.3|ar3.25.head.4|br4.17.tail.1
+  -0.0003 0.7687 0.7690 / 0.0082 / 0.7792  6  two.near|pairgap|q2|dr3.20|hr4.17|pr4.17.head.3|ar3.20.head.4|br4.17.tail.1
+  -0.0004 0.7687 0.7691 / 0.0083 / 0.7801  5  two.near|pairgap|q2|dr3.30|hr4.17|pr4.17.head.3|ar3.30.head.4|br4.17.tail.1
+  -0.0006 0.7687 0.7693 / 0.0083 / 0.7801  6  two.near|pairgap|q2|dr3.18|hr4.17|pr4.17.head.3|ar3.18.head.4|br4.17.tail.1
+  -0.0007 0.7766 0.7773 / 0.0108 / 0.7977  5  two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1
+  -0.0014 0.7634 0.7648 / 0.0158 / 0.7889  5  two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1
+  -0.0018 0.7537 0.7555 / 0.0196 / 0.7924  5  two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/1100|ar3.30.head.4|br3.30.tail.1
+  -0.0018 0.7836 0.7854 / 0.0067 / 0.7986  5  two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/0101|ar3.30.head.4|br3.30.tail.1
+  -0.0022 0.7757 0.7779 / 0.0079 / 0.7916  5  two.near|pairgap|q3|dr3.30|hr4.1|pr4.1.head.3|ar3.30.head.4|br4.1.tail.1
+  -0.0022 0.7661 0.7683 / 0.0113 / 0.7872  5  two.near|pairgap|q3|dr4.14|hr3.18|pr4.14.head.3|ar3.18.head.4|br3.18.tail.1
+  -0.0022 0.7661 0.7683 / 0.0108 / 0.7872  5  two.near|pairgap|q3|dr4.14|hr3.20|pr4.14.head.3|ar3.20.head.4|br3.20.tail.1
+  -0.0023 0.7757 0.7780 / 0.0080 / 0.7916  5  two.near|pairgap|q3|dr3.18|hr4.1|pr4.1.head.3|ar3.18.head.4|br4.1.tail.1
+  -0.0023 0.7757 0.7780 / 0.0080 / 0.7916  5  two.near|pairgap|q3|dr3.20|hr4.1|pr4.1.head.3|ar3.20.head.4|br4.1.tail.1
+  -0.0023 0.7757 0.7780 / 0.0080 / 0.7916  5  two.near|pairgap|q3|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br4.1.tail.1
+  -0.0030 0.7669 0.7699 / 0.0166 / 0.7898  6  two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/0101|ar3.20.head.4|br3.20.tail.1
+  -0.0033 0.7652 0.7685 / 0.0108 / 0.7872  6  two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.3|ar3.30.head.4|br3.30.tail.1
+  -0.0035 0.7687 0.7722 / 0.0085 / 0.7863  6  two.near|pairgap|q2|dr3.25|hr4.17|pr3.25.head.1/r4.17.head.3/0101|ar3.25.head.4|br4.17.tail.1
+  -0.0038 0.7740 0.7778 / 0.0112 / 0.7933  7  two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1
+  -0.0041 0.7643 0.7684 / 0.0111 / 0.7872  6  two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.3|ar3.25.head.4|br3.25.tail.1
+  -0.0044 0.7792 0.7836 / 0.0071 / 0.7986  7  two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/0101|ar3.25.head.4|br3.25.tail.1
+  -0.0046 0.7652 0.7698 / 0.0111 / 0.7863  7  two.near|pairgap|q3|dr4.17|hr3.18|pr4.17.head.3|ar3.18.head.4|br3.18.tail.1
+  -0.0046 0.7652 0.7698 / 0.0105 / 0.7854  7  two.near|pairgap|q3|dr4.17|hr3.20|pr4.17.head.3|ar3.20.head.4|br3.20.tail.1
+  -0.0048 0.7696 0.7744 / 0.0162 / 0.8021  6  two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0011|ar3.18.head.4|br4.1.tail.1
+  -0.0049 0.7678 0.7727 / 0.0083 / 0.7872  7  two.near|pairgap|q2|dr3.18|hr4.17|pr3.18.head.1/r4.17.head.3/1010|ar3.18.head.4|br4.17.tail.1
+  -0.0056 0.7775 0.7831 / 0.0076 / 0.7907  8  two.near|pairgap|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1
+  -0.0056 0.7643 0.7699 / 0.0106 / 0.7863  7  two.near|pairgap|q3|dr4.17|hr3.30|pr4.17.head.3|ar3.30.head.4|br3.30.tail.1
+  -0.0057 0.7775 0.7832 / 0.0065 / 0.7977  8  two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1010|ar3.25.head.4|br3.25.tail.1
+  -0.0068 0.7766 0.7834 / 0.0065 / 0.7907  9  two.near|pairgap|q1|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1
+  -0.0069 0.7766 0.7835 / 0.0070 / 0.7986  8  two.near|pairgap|q1|dr4.33|hr3.18|pr4.33.head.1/r4.33.head.3/0101|ar3.18.head.4|br3.18.tail.1
+  -0.0072 0.7775 0.7847 / 0.0059 / 0.7907  9  two.near|pairgap|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1
+  -0.0073 0.7687 0.7760 / 0.0126 / 0.7933  8  two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/0101|ar3.25.head.4|br3.25.tail.1
+  -0.0074 0.7775 0.7849 / 0.0060 / 0.7907  9  two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1
+  -0.0078 0.7678 0.7756 / 0.0120 / 0.7898  8  two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1010|ar3.25.head.4|br3.25.tail.1
+  -0.0080 0.7766 0.7846 / 0.0061 / 0.7898  9  two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1
+  -0.0087 0.7722 0.7809 / 0.0068 / 0.7907  9  two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1
+  -0.0089 0.7669 0.7758 / 0.0128 / 0.7924  8  two.near|pairgap|q1|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1
+  -0.0095 0.7625 0.7720 / 0.0137 / 0.7986  8  two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/0011|ar3.25.head.4|br3.25.tail.1
+  -0.0100 0.7731 0.7831 / 0.0064 / 0.7898  9  two.near|pairgap|q1|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/0101|ar3.25.head.4|br4.7.tail.1
+  -0.0154 0.7335 0.7489 / 0.0204 / 0.7757  8  two.near|pairgap|q4|dr4.1|hr3.30|pr4.1.head.1/r4.1.head.3/0101|ar4.1.head.3|br3.30.tail.1
+  -0.0157 0.7687 0.7844 / 0.0073 / 0.7977 10  two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/1010|ar3.20.head.4|br3.20.tail.1
+  -0.0186 0.7573 0.7759 / 0.0184 / 0.7977  8  two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1100|ar3.25.head.4|br3.25.tail.1
+  -0.0195 0.7573 0.7768 / 0.0109 / 0.7942 10  two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/1010|ar3.20.head.4|br3.20.tail.1
+  -0.0214 0.7449 0.7663 / 0.0177 / 0.7916  9  two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1100|ar3.25.head.4|br3.25.tail.1
+  -0.0219 0.7625 0.7844 / 0.0063 / 0.7907 10  two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1
+  -0.0229 0.7397 0.7626 / 0.0235 / 0.7907  8  two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1100|ar3.20.head.4|br4.7.tail.1
+  -0.0255 0.7573 0.7828 / 0.0084 / 0.7898 10  two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1100|ar3.18.head.4|br4.7.tail.1
+  the groups (value: bases, above every draw, mean gap):
+    rest: pairgap 96 5 +0.002
+    quarter: q3 39 2 +0.009; q2 13 3 +0.004; q4 3 0 -0.001; q1 41 0 -0.004
+    prefix: dial.head.1/hold.head.3/1010 13 2 +0.012; dial.head.1/hold.head.3/0101 13 0 +0.006; hold.head.3 17 0 +0.003; dial.head.1/hold.head.3/0011 2 0 +0.003; dial.head.3 18 3 +0.001; dial.head.1/dial.head.3/0101 17 0 +0.001; dial.head.1/dial.head.3/0011 2 0 -0.003; dial.head.1/dial.head.3/1010 8 0 -0.004; dial.head.1/dial.head.3/1100 4 0 -0.011; dial.head.1/hold.head.3/1100 2 0 -0.024
+    a: hold.head.3 2 0 +0.026; dial.head.4 45 2 +0.004; hold.head.4 48 3 -0.000; dial.head.3 1 0 -0.015
+    b: hold.tail.1 96 5 +0.002
+    dial: r3.30 12 0 +0.011; r4.7 7 3 +0.009; r3.25 11 0 +0.004; r3.18 14 2 +0.004; r4.14 10 0 +0.002; r3.20 10 0 +0.001; r4.33 13 0 -0.003; r4.17 18 0 -0.003; r4.1 1 0 -0.015
+    hold: r4.1 14 1 +0.009; r4.7 26 1 +0.005; r4.33 1 0 +0.003; r3.18 11 1 +0.002; r3.30 15 1 +0.001; r4.17 6 0 -0.002; r3.25 14 1 -0.003; r3.20 9 0 -0.004
+  watched words, bases whose drawn envelope writes them (of 96): ol 96, or 93, al 96, chy 96, shedy 96, chedy 96, qokedy 96, chol 96, shol 96, chor 96, shey 96, chey 96, otedy 96, okedy 96, qotedy 96, sheol 96, cheol 96

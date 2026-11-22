@@ -39,7 +39,9 @@ Measure   (1), (5) the envelope share, best over the q prefixes as sieve 0 ranks
 Null      (1) the same code over: the wheel dealt (box.wheel.dealt_items: rings 1, 3 and 4 each its items among its
           places, the items holding a mark kept, counts and lengths per ring kept), the wheel pooled (the items of
           rings 3 and 4 dealt among the places of both), his pages with the units of every word shuffled (the q
-          prefix kept in front), DRAWS draws each. (3) the words of every line in another order (TURN_DRAWS draws):
+          prefix kept in front), DRAWS draws each; rank --matched: the items dealt only among places of items of as
+          many signs (the dealt wheel lays a short item over a long place and its signs span several of the row,
+          pair_readable widths). (3) the words of every line in another order (TURN_DRAWS draws):
           every word keeps its own decompositions, only who stands before it goes.
 Control   (3) texts written by known members into the shape of his pages and taken through the same analysis:
           round_trip_prefix's planted member of `two.one` (prefix of ring 1, the beak aimed at the plain letter),
@@ -155,6 +157,7 @@ def parse_args() -> argparse.Namespace:
     ranker.add_argument("--store", required=True, help="a directory: the bases, every wheel's envelopes, the ranking (ranked.json)")
     ranker.add_argument("--rest", choices=rtp.PAIRS[1:], help="pair's bases under this short rest instead (next's left out)")
     ranker.add_argument("--draws", type=int, default=DRAWS)
+    ranker.add_argument("--matched", action="store_true", help="the null dealt only among places of items as long (box.wheel.dealt_items, matched)")
     pather = commands.add_parser("path", help="(6) the members of the bases of the largest gap on the drawn wheel and on the dealt ones")
     pather.add_argument("--ranked", required=True, help="ranked.json of rank")
     pather.add_argument("--top", type=int, default=5)
@@ -167,6 +170,7 @@ def parse_args() -> argparse.Namespace:
     drawer.add_argument("--given", required=True, help="JSON: a list of bases (envelopes) or {base: [members]} (--members)")
     drawer.add_argument("--out", required=True)
     drawer.add_argument("--members", action="store_true")
+    drawer.add_argument("--matched", action="store_true")
     return parser.parse_args()
 
 
@@ -701,7 +705,7 @@ def rank(args: argparse.Namespace) -> None:
     seeds = [DRAWN] + [SEED + k for k in range(args.draws)]
     units = [(seed, given, store / f"envelope_{seed}.json", False) for seed in seeds if not (store / f"envelope_{seed}.json").exists()]
     progress = report.Progress(report.job_name(), total=len(units), part="rank", unit="wheel")
-    run_units(units, None, progress)
+    run_units(units, None, progress, ("--matched",) if args.matched else ())
     progress.finish()
     found = {seed: json.loads((store / f"envelope_{seed}.json").read_text()) for seed in seeds}
     rows = ranked_rows(bases, found, seeds[1:])
@@ -720,15 +724,15 @@ def passed_bases(files: list[str], rest: str | None) -> list[str]:
     return sorted(found)
 
 
-def run_units(units: list[tuple[int, Path, Path, bool]], deadline: float | None, progress: report.Progress) -> int:
-    """Every unit (seed, given, out, members) a process of its own (draw), WORKERS at once, none started after the deadline; how many were not started."""
+def run_units(units: list[tuple[int, Path, Path, bool]], deadline: float | None, progress: report.Progress, extra: tuple[str, ...] = ()) -> int:
+    """Every unit (seed, given, out, members) a process of its own (draw, with `extra` options), WORKERS at once, none started after the deadline; how many were not started."""
 
     def one(unit: tuple[int, Path, Path, bool]) -> bool:
         seed, given, out, members = unit
         if deadline is not None and time.time() > deadline:
             return False
 
-        command = [sys.executable, __file__, "draw", "--seed", str(seed), "--given", str(given), "--out", str(out)] + (["--members"] if members else [])
+        command = [sys.executable, __file__, "draw", "--seed", str(seed), "--given", str(given), "--out", str(out)] + (["--members"] if members else []) + list(extra)
         subprocess.run(command, check=True, stdout=subprocess.DEVNULL)
         progress.advance(1, out.name)
         return True
@@ -744,7 +748,7 @@ def draw(args: argparse.Namespace) -> None:
     watched words they spell, or every member's back, shares and the words of his pages it reads, into --out.
     """
     if args.seed != DRAWN:
-        dealt_items.install(args.seed)
+        dealt_items.install(args.seed, matched=args.matched)
     trial = rtp.Trial(rtp.DRAW_SEED, rtp.NULL_DRAWS)
     given = json.loads(Path(args.given).read_text())
     if args.members:

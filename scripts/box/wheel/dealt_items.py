@@ -8,6 +8,9 @@ lengths in signs, the arcs of the places and the gaps between them; only which i
 
 Pooled  the items of all the rings dealt are dealt together among the places of all of them: the number of items of
         every ring and the arcs stay, which ring holds which item goes too (what a ring holds, not only where).
+Matched an item lands only on the place of an item with as many signs (box.wheel.cut.SIGN), so its signs keep about
+        their drawn width: dealt freely, a sign of a short item laid over a long place spans several signs of the row
+        and a line stands on it at several turns in a row (pair_readable, 22 Nov 2026).
 
 angle_rings.dealt is the same null for the wheel by angle (steps.Wheel); this one is for what is cut by cut.items.
 
@@ -27,11 +30,13 @@ from box.sources import wheel as data
 DEALT_RINGS = (1, 3, 4)
 
 
-def dealt_rings(rings: dict[int, tuple[data.GlyphItem, ...]], rng: random.Random, kept: tuple[str, ...] = knife.SPECIAL, pooled: bool = False) -> dict[int, tuple[data.GlyphItem, ...]]:
+def dealt_rings(
+    rings: dict[int, tuple[data.GlyphItem, ...]], rng: random.Random, kept: tuple[str, ...] = knife.SPECIAL, pooled: bool = False, matched: bool = False
+) -> dict[int, tuple[data.GlyphItem, ...]]:
     """
     The rings' items dealt among their places (module): an item with a sign of `kept` stays, every other item lands
-    on the place of another such item, of its own ring or (pooled) of any ring given, its angles mapped linearly
-    from its own arc onto that place's arc and its ring and place those of the place.
+    on the place of another such item, of its own ring or (pooled) of any ring given, and (matched) of as many signs,
+    its angles mapped linearly from its own arc onto that place's arc and its ring and place those of the place.
 
     Raises:
         ValueError: An item laid along a ray (the centre's): it has no arc along the ring.
@@ -43,10 +48,19 @@ def dealt_rings(rings: dict[int, tuple[data.GlyphItem, ...]], rng: random.Random
     out = {ring: list(items) for ring, items in rings.items()}
     for group in groups:
         moving = [(ring, k) for ring in group for k, item in enumerate(rings[ring]) if not holds_mark(item, kept)]
-        landing = rng.sample(moving, len(moving))
-        for (ring, slot), (source, k) in zip(moving, landing):
-            out[ring][slot] = laid_onto(rings[source][k], rings[ring][slot])
+        for same in of_one_length(moving, rings) if matched else [moving]:
+            landing = rng.sample(same, len(same))
+            for (ring, slot), (source, k) in zip(same, landing):
+                out[ring][slot] = laid_onto(rings[source][k], rings[ring][slot])
     return {ring: tuple(items) for ring, items in out.items()}
+
+
+def of_one_length(moving: list[tuple[int, int]], rings: dict[int, tuple[data.GlyphItem, ...]]) -> list[list[tuple[int, int]]]:
+    """The (ring, index) of the moving items grouped by their number of signs, the groups by that number."""
+    groups: dict[int, list[tuple[int, int]]] = {}
+    for ring, k in moving:
+        groups.setdefault(len(cut.atoms_of(rings[ring][k], cut.SIGN)), []).append((ring, k))
+    return [groups[n] for n in sorted(groups)]
 
 
 def holds_mark(item: data.GlyphItem, kept: tuple[str, ...]) -> bool:
@@ -66,7 +80,7 @@ def laid_onto(item: data.GlyphItem, place: data.GlyphItem) -> data.GlyphItem:
     return dataclasses.replace(item, ring=place.ring, place=place.place, glyphs=glyphs, units=units)
 
 
-def install(seed: int, rings: tuple[int, ...] = DEALT_RINGS, kept: tuple[str, ...] = knife.SPECIAL, pooled: bool = False) -> None:
+def install(seed: int, rings: tuple[int, ...] = DEALT_RINGS, kept: tuple[str, ...] = knife.SPECIAL, pooled: bool = False, matched: bool = False) -> None:
     """
     cut.items of this process gives the rings dealt by the seed (module, Use); the other rings as drawn.
 
@@ -83,7 +97,7 @@ def install(seed: int, rings: tuple[int, ...] = DEALT_RINGS, kept: tuple[str, ..
         if ring not in rings:
             return drawn(ring, alphabet)
         if alphabet not in dealt:
-            dealt[alphabet] = dealt_rings({one: drawn(one, alphabet) for one in rings}, random.Random(seed), kept, pooled)
+            dealt[alphabet] = dealt_rings({one: drawn(one, alphabet) for one in rings}, random.Random(seed), kept, pooled, matched)
         return dealt[alphabet][ring]
 
     cut.items = items
