@@ -379,25 +379,11 @@ class TurnTable:
 
     def words_of(self, book: rt.Book) -> list[Word]:
         """Every word of the book with its decompositions (module, Count)."""
-        built = book.context.page.built
-        lat = built.lattice
-        ids = {tuple(piece): k for k, piece in enumerate(self.world.universe.pieces)}
         roles = len(self.aims)
         out = []
-        t = 0
-        for label, lines in zip(book.labels, book.lines):
-            for k, line in enumerate(lines):
-                for index, (_, form) in enumerate(line):
-                    ty = int(lat.word_type[t])
-                    spans = collections.defaultdict(list)
-                    for sp in range(int(lat.span_off[ty]), int(lat.span_off[ty + 1])):
-                        piece = ids.get(tuple(built.rows[int(lat.span_row[sp])]))
-                        if piece is not None:
-                            spans[int(lat.span_a[sp])].append((int(lat.span_b[sp]), piece))
-                    end = int(lat.type_len[ty])
-                    ways, decompositions, shown, reach = self.walked(spans, end, roles)
-                    out.append(Word(label, k, index, form, ways, decompositions, shown, reach, end))
-                    t += 1
+        for spanned in word_spans(book, self.world):
+            ways, decompositions, shown, reach = self.walked(spanned.spans, spanned.end, roles)
+            out.append(Word(spanned.page, spanned.line, spanned.index, spanned.form, ways, decompositions, shown, reach, spanned.end))
         return out
 
     def walked(self, spans: dict[int, list[tuple[int, int]]], end: int, roles: int) -> tuple[int, int, list[tuple[Piece, ...]], int]:
@@ -447,6 +433,39 @@ class TurnTable:
                     seen.add((b, later))
                     stack.append((b, later))
         return far
+
+
+@dataclasses.dataclass(frozen=True)
+class Spanned:
+    """A word of a book with the spans of its lattice: per node the (next node, piece of the world's universe) pairs."""
+
+    page: str
+    line: int
+    index: int
+    form: str
+    spans: dict[int, list[tuple[int, int]]]
+    end: int
+
+
+def word_spans(book: rt.Book, world_: bz.World) -> list[Spanned]:
+    """Every word of the book, in order, with the spans of its lattice whose piece is one of the world's universe."""
+    built = book.context.page.built
+    lat = built.lattice
+    ids = {tuple(piece): k for k, piece in enumerate(world_.universe.pieces)}
+    out = []
+    t = 0
+    for label, lines in zip(book.labels, book.lines):
+        for k, line in enumerate(lines):
+            for index, (_, form) in enumerate(line):
+                ty = int(lat.word_type[t])
+                spans = collections.defaultdict(list)
+                for sp in range(int(lat.span_off[ty]), int(lat.span_off[ty + 1])):
+                    piece = ids.get(tuple(built.rows[int(lat.span_row[sp])]))
+                    if piece is not None:
+                        spans[int(lat.span_a[sp])].append((int(lat.span_b[sp]), piece))
+                out.append(Spanned(label, k, index, form, dict(spans), int(lat.type_len[ty])))
+                t += 1
+    return out
 
 
 def role_aims(book: np.ndarray, whole: np.ndarray, quarter: int, pieces: list, wheel_pieces: list) -> dict[int, tuple[Aim, ...]]:
