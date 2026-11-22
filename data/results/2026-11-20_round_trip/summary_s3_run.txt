@@ -1,0 +1,57 @@
+300 checkpoints (0 unfinished)
+the funnel:
+  members: 843548
+  give their Latin back: 248436
+  read at least 0.1 of his pages: 81379
+  read at least 0.3 of his pages: 653
+  read at least 0.5 of his pages: 0
+  read at least 0.8 of his pages: 0
+  through the battery: 0
+the planted text the whole way: holds in 300 of 300 parts; the first: back 1.000, lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000; battery C_latin -3.233 z 560.0, E_covered 0.759 z 73.9
+  it reads: uit trans tu lis se multa et aper c ius nam man cia non es t uerbum philosophicum nec g eo man cia nec celi man c i a nec in canta ciones carmen nec bene son an t hec et huiusmodi secundum racione ni p id ei res tamen p hi l os o p hic e c uas aristotile sint elle sit habent ueritatem philosophie un
+the best 40 of the members that give their Latin back, by the words read (mean of pages / A / B):
+  q2+find4+thread1+bench2+sign|bench2|f2|turn:word:1,aim:plain.same|page: back 0.956, lost 0.406; parsed (pages / A / B) 0.481 / 0.488 / 0.487; battery -
+  q2+find4+thread1+bench2+sign|bench2|f2|turn:word:67,aim:plain.q2|page: back 0.952, lost 0.345; parsed (pages / A / B) 0.481 / 0.463 / 0.487; battery -
+  q3+find4+thread1+bench2+sign|bench2|f0|aim:plain.q4|page: back 0.963, lost 0.301; parsed (pages / A / B) 0.491 / 0.472 / 0.453; battery -
+  q1+find1+opposite+thread3+sign|none|f2|turn:word:67,aim:plain.same|line: back 0.959, lost 0.498; parsed (pages / A / B) 0.451 / 0.480 / 0.436; battery -
+  q4+find4+opposite+thread1+sign|none|f2|turn:word:67,aim:plain.same|page: back 0.965, lost 0.427; parsed (pages / A / B) 0.468 / 0.444 / 0.447; battery -
+  q4+find4+opposite+thread1+sign|sign_bench|f2|turn:word:67,aim:plain.same|page: back 0.963, lost 0.450; parsed (pages / A / B) 0.468 / 0.444 / 0.447; battery -
+  q1+opposite+find4+above+sign|sign_bench|f3|turn:word:1,aim:plain.same|page: back 0.956, lost 0.419; parsed (pages / A / B) 0.464 / 0.485 / 0.405; battery -
+  q3+find4+find3+thread1+sign|sign_bench|f2|turn:word:67,aim:plain.same|page: back 0.957, lost 0.425; parsed (pages / A / B) 0.448 / 0.448 / 0.452; battery -
+  q1+opposite+find4+above+sign|sign_bench|f3|aim:plain.same|page: back 0.954, lost 0.420; parsed (pages / A / B) 0.460 / 0.477 / 0.405; battery -
+  q1+opposite+find4+above+sign|none|f3|aim:plain.same|page: back 0.956, lost 0.406; parsed (pages / A / B) 0.457 / 0.470 / 0.405; battery -
+  q2+find3+thread1+bench2+sign|bench2|f0|aim:plain.same|line: back 0.960, lost 0.401; parsed (pages / A / B) 0.427 / 0.486 / 0.416; battery -
+  q1+find1+opposite+thread3+sign|none|f2|aim:plain.same|line: back 0.951, lost 0.493; parsed (pages / A / B) 0.433 / 0.475 / 0.418; battery -
+  q3+find3+thread1+bench2+sign|bench2|f1|turn:word:67,aim:plain.same|page: back 0.959, lost 0.403; parsed (pages / A / B) 0.444 / 0.453 / 0.420; battery -
+  q2+find3+thread1+bench2+sign|bench2|f2|turn:word:67,aim:plain.same|page: back 0.961, lost 0.431; parsed (pages / A / B) 0.444 / 0.452 / 0.412; battery -
+  q2+find4+thread1+bench2+sign|bench2|f0|aim:plain.q1|page: back 0.954, lost 0.391; parsed (pages / A / B) 0.440 / 0.453 / 0.410; battery -
+  q3+find4+above+bench2+sign|bench2|f3|turn:word:1,aim:plain.same|page: back 0.951, lost 0.399; parsed (pages / A / B) 0.440 / 0.471 / 0.384; battery -
+  q4+opposite+find4+thread1+sign|none|f0|turn:word:67,aim:plain.q1|page: back 0.956, lost 0.420; parsed (pages / A / B) 0.440 / 0.433 / 0.416; battery -
+  q4+opposite+find4+thread1+sign|sign_bench|f0|turn:word:67,aim:plain.q1|page: back 0.964, lost 0.433; parsed (pages / A / B) 0.440 / 0.433 / 0.416; battery -
+  q4+opposite+find4+thread1+sign|none|f0|aim:plain.q1|page: back 0.950, lost 0.445; parsed (pages / A / B) 0.438 / 0.422 / 0.424; battery -
+  q2+find3+find4+above+sign|sign_bench|f3|turn:word:67,aim:plain.same|page: back 0.960, lost 0.392; parsed (pages / A / B) 0.433 / 0.431 / 0.408; battery -
+  q4+find4+opposite+thread1+sign|sign_bench|f1|turn:word:67,aim:plain.same|page: back 0.954, lost 0.455; parsed (pages / A / B) 0.434 / 0.443 / 0.396; battery -
+  q3+find3+find4+thread1+sign|none|f3|turn:word:67,aim:plain.same|page: back 0.951, lost 0.400; parsed (pages / A / B) 0.434 / 0.420 / 0.417; battery -
+  q2+find3+thread1+bench2+sign|bench2|f0|turn:word:1,aim:plain.same|page: back 0.954, lost 0.404; parsed (pages / A / B) 0.409 / 0.462 / 0.400; battery -
+  q4+find1+opposite+thread3+sign|none|f0|turn:word:67,aim:plain.same|line: back 0.950, lost 0.489; parsed (pages / A / B) 0.413 / 0.454 / 0.396; battery -
+  q2+find3+thread1+bench2+sign|bench2|f0|turn:word:67,aim:plain.same|page: back 0.956, lost 0.382; parsed (pages / A / B) 0.406 / 0.456 / 0.399; battery -
+  q1+find1+opposite+thread3+sign|sign_bench|f2|turn:word:67,aim:plain.same|page: back 0.970, lost 0.511; parsed (pages / A / B) 0.419 / 0.435 / 0.403; battery -
+  q4+opposite+find3+thread1+sign|none|f2|turn:word:67,aim:plain.same|page: back 0.951, lost 0.450; parsed (pages / A / B) 0.423 / 0.429 / 0.405; battery -
+  q1+find1+opposite+thread3+sign|none|f2|turn:word:67,aim:plain.same|page: back 0.960, lost 0.498; parsed (pages / A / B) 0.419 / 0.434 / 0.403; battery -
+  q2+find4+thread1+bench2+sign|bench2|f0|turn:word:1,aim:plain.same|page: back 0.954, lost 0.393; parsed (pages / A / B) 0.427 / 0.437 / 0.384; battery -
+  q4+find4+above+opposite+sign|sign_bench|f3|turn:word:67,aim:plain.q2|page: back 0.972, lost 0.414; parsed (pages / A / B) 0.409 / 0.446 / 0.389; battery -
+  q4+find1+opposite+thread3+sign|none|f2|turn:word:67,aim:plain.same|page: back 0.951, lost 0.475; parsed (pages / A / B) 0.416 / 0.417 / 0.410; battery -
+  q4+find1+opposite+thread3+sign|sign_bench|f2|turn:word:67,aim:plain.same|page: back 0.955, lost 0.513; parsed (pages / A / B) 0.416 / 0.416 / 0.410; battery -
+  q1+opposite+find1+thread3+sign|sign_bench|f0|aim:plain.same|page: back 0.959, lost 0.582; parsed (pages / A / B) 0.427 / 0.389 / 0.424; battery -
+  q4+find4+above+opposite+sign|none|f3|turn:word:67,aim:plain.q2|page: back 0.961, lost 0.406; parsed (pages / A / B) 0.407 / 0.444 / 0.388; battery -
+  q1+opposite+find1+thread3+sign|none|f0|aim:plain.q2|page: back 0.952, lost 0.405; parsed (pages / A / B) 0.427 / 0.386 / 0.424; battery -
+  q1+opposite+find1+thread3+sign|sign_bench|f0|aim:plain.q2|page: back 0.962, lost 0.434; parsed (pages / A / B) 0.427 / 0.386 / 0.424; battery -
+  q2+find3+find1+thread3+sign|sign_bench|f2|turn:word:67,aim:plain.same|page: back 0.958, lost 0.503; parsed (pages / A / B) 0.406 / 0.427 / 0.401; battery -
+  q3+find1+find3+thread1+sign|none|f2|turn:word:67,aim:plain.same|line: back 0.954, lost 0.475; parsed (pages / A / B) 0.406 / 0.405 / 0.421; battery -
+  q3+find1+find3+thread1+sign|sign_bench|f2|turn:word:67,aim:plain.same|line: back 0.960, lost 0.491; parsed (pages / A / B) 0.406 / 0.405 / 0.421; battery -
+  q4+find4+find1+thread3+sign|sign_bench|f0|aim:place|line: back 0.954, lost 0.516; parsed (pages / A / B) 0.410 / 0.434 / 0.387; battery -
+the battery (0 members), by the lower of the z of C and E against the words of a line in another order:
+words of the texts no member that gives its Latin back reads (53 of 1548 forms, 64 of 3269 words; the commonest 60):
+  qodaiin 6, qotaiin 4, ?aiin 3, qotchedy 2, qokaiir 1, sholfosdaiin 1, qocthedy 1, qoetaiin 1, qopaim 1, opsheolaiin 1, podaiir 1, qsakshodaiin 1, qokeaiin 1, qopcheedy 1, qokeeodain 1, aiinsham 1, qocphdy 1, pchdaiin 1, podaiin 1, cphodaiils 1, d?n 1, ?chy 1, ?tol 1, ?o 1, o?chol 1, k?dchy 1, ?eo? 1, qot?y 1, shy? 1, qocthol 1, q?kar 1, qodaiikhy 1, q?or 1, c?hsc?hain 1, c?ho 1, cthaihc?hy 1, ck?hy 1, qocheoto 1, podai?hey 1, qotecheor 1, qokeeoky 1, chepchx 1, qotsheod 1, ?yfchedy 1, qoraiin 1, qocthey 1, oloqorain 1, chzs 1, qose?y 1, aiiroekey 1, qodaiiin 1, q?ky 1, chekaim 1
+words only 1 to 5 of the 248436 members read (61 forms; form, words, members):
+  qokaiin 15 5, qokain 8 4, qotedy 6 3, qockhy 5 1, qokchdy 5 3, qokeeody 3 3, qopchedy 3 2, qotey 2 1, qokshey 2 1, qotchol 2 4, qotchor 2 5, pdaiin 1 2, qokshd 1 5, qotedal 1 5, qoteoly 1 3, chepchey 1 2, otalcheam 1 4, qocphody 1 1, qotyshey 1 2, qoaiir 1 3, opydaiin 1 4, qokalor 1 4, schocthey 1 2, ytaipom 1 2, olchocfhy 1 4, qoteees 1 5, opcheodal 1 4, chokchodaiin 1 2, qotcheol 1 2, qocthdy 1 1, qokeshy 1 2, qocthy 1 4, qoekchar 1 1, qokom 1 2, ytchocthol 1 5, qokeees 1 2, chocthey 1 1, chepchy 1 1, pydaiin 1 2, qocphy 1 2, qokcheody 1 2, cthodaim 1 5, checthedy 1 5, qoteedar 1 1, pcheocphy 1 2, chckham 1 5, qopshedy 1 2, qolsheedy 1 3, qolchshy 1 4, oqokain 1 3, cheolkaiin 1 1, qotom 1 3, sodaiiin 1 4, polaiin 1 3, qoeeody 1 5, paiir 1 4, paiin 1 2, chpaiikey 1 2, qokolky 1 2, qokair 1 5
