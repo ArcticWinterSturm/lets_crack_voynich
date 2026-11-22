@@ -220,6 +220,60 @@ def test_a_batch_of_two_is_kept_as_a_mask_over_its_names():
     assert rp.bases_of_mask("two3one", rp.its_mask("two3one", kept)) == kept
 
 
+PAIR_BEST = "two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.3|ar3.20.head.4|br3.20.tail.1"
+
+
+def test_describe_base_tells_every_rest_without_cutting_a_piece_it_lacks():
+    told = {rest: rp.describe_base(PAIR_BEST.replace("|pair|", f"|{rest}|")) for rest in rp.PAIRS}
+
+    assert rp.describe_base(TWO_ONE).count("every later letter") == 1 and ", then" not in rp.describe_base(TWO_ONE)
+    assert "the second letter" in rp.describe_base(TWO_NEXT)
+    assert all(", then tail of ring 1" in one for one in told.values())
+    assert len(set(told.values())) == len(rp.PAIRS)
+
+
+def pieces_of(base: str) -> tuple[list, list, list, object]:
+    _, _, quarter, dial, hold, _, first, second = base.split("|")
+    quarter, dial, hold = int(quarter[1:]), rp.marker_of(dial[1:]), rp.marker_of(hold[1:])
+    a = rp.role_cells(rp.Cut.named(first[1:]), quarter, dial, hold, True)
+    b = rp.role_cells(rp.Cut.named(second[1:]), quarter, dial, hold, True)
+    far = rp.role_cells(rp.Cut.named(second[1:]), quarter, dial, hold, False)
+    return a, b, far, rp.bound_named(base)
+
+
+def test_a_short_rest_writes_the_first_piece_alone_where_its_rule_says_and_the_pair_elsewhere():
+    own = rp.world().universe.pieces
+    for rest, alone_where in ((rp.PAIR_ONE, lambda a, b, far: len(own[a]) == 1), (rp.PAIR_GAP, lambda a, b, far: far < 0)):
+        a, b, far, bound = pieces_of(PAIR_BEST.replace("|pair|", f"|{rest}|"))
+        book = bound.books[rp.FAMILY]
+        alone = paired = 0
+        for turn in range(0, wr.FAMILY, 3):
+            for letter in range(17):
+                x, y, z = int(a[turn, letter]), int(b[turn, letter]), int(far[turn, letter])
+                if x < 0 or y < 0:
+                    continue
+                if alone_where(x, y, z):
+                    alone += 1
+                    assert bound.pieces[book[turn, letter, 1]] == own[x]
+                else:
+                    paired += 1
+                    assert bound.pieces[book[turn, letter, 1]] == own[x] + own[y]
+        assert alone and paired
+        assert rp.batch_of(bound.program) == f"two3{rest}" and rp.planted_of(f"two13{rest}") == rp.PLANTED[f"two.{rest}"]
+
+
+def test_pairsecond_writes_the_second_letter_by_the_first_piece_and_every_later_one_by_the_pair():
+    a, _, _, bound = pieces_of(PAIR_BEST.replace("|pair|", f"|{rp.PAIR_SECOND}|"))
+    book = bound.books[rp.FAMILY]
+    pair = rp.bound_named(PAIR_BEST)
+
+    assert book.shape == (wr.FAMILY, 17, 3)
+    assert (book[:, :, 1] == a).all()
+    later, paired = book[:, :, 2].reshape(-1), pair.books[rp.FAMILY][:, :, 1].reshape(-1)
+    assert ((later < 0) == (paired < 0)).all()
+    assert [bound.pieces[x] for x in later if x >= 0] == [pair.pieces[x] for x in paired if x >= 0]
+
+
 def test_the_envelope_command_reports_a_batch(capsys):
     rp.envelopes(type("A", (), {"batch": ["two3one"], "bases": 2})())
 

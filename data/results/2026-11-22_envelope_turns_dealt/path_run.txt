@@ -1,0 +1,179 @@
+(6) two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0011|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.1251, drawn 0.5031)
+  the drawn wheel: 60 members of aim:plain run, 5 give their Latin back, the best reads 0.113 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 50 member draws give their Latin back (46 dropped), 1 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.099 / 0.114; A 0.101 / 0.124; B 0.137 / 0.090; above every valid draw on his pages 0 of 4
+(6) two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0011|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.1182, drawn 0.5084)
+  the drawn wheel: 60 members of aim:plain run, 6 give their Latin back, the best reads 0.116 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 60 member draws give their Latin back (58 dropped), 4 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.110 / 0.070; A 0.144 / 0.077; B 0.090 / 0.064; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/0101|ar3.30.head.4|br4.1.tail.1 (envelope gap +0.1137, drawn 0.5119)
+  the drawn wheel: 60 members of aim:plain run, 4 give their Latin back, the best reads 0.096 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 40 member draws give their Latin back (40 dropped), 4 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.1100, drawn 0.5180)
+  the drawn wheel: 60 members of aim:plain run, 6 give their Latin back, the best reads 0.127 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 60 member draws give their Latin back (60 dropped), 6 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar3.30.head.4|br4.1.tail.1 (envelope gap +0.1071, drawn 0.5172)
+  the drawn wheel: 180 members of aim:plain run, 8 give their Latin back, the best reads 0.135 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 80 member draws give their Latin back (80 dropped), 8 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1100|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.1055, drawn 0.5251)
+  the drawn wheel: 120 members of aim:plain run, 22 give their Latin back, the best reads 0.161 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 220 member draws give their Latin back (218 dropped), 20 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.122 / 0.141; A 0.158 / 0.169; B 0.096 / 0.139; above every valid draw on his pages 0 of 2
+(6) two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0101|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.1038, drawn 0.5163)
+  the drawn wheel: 180 members of aim:plain run, 12 give their Latin back, the best reads 0.128 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 120 member draws give their Latin back (118 dropped), 10 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.114 / 0.103; A 0.152 / 0.095; B 0.093 / 0.083; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/1010|ar3.25.head.4|br4.1.tail.1 (envelope gap +0.1034, drawn 0.5163)
+  the drawn wheel: 180 members of aim:plain run, 22 give their Latin back, the best reads 0.123 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 220 member draws give their Latin back (216 dropped), 18 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.097 / 0.107; A 0.102 / 0.108; B 0.129 / 0.090; above every valid draw on his pages 0 of 4
+(6) two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1100|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.1022, drawn 0.5268)
+  the drawn wheel: 120 members of aim:plain run, 22 give their Latin back, the best reads 0.164 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 220 member draws give their Latin back (220 dropped), 22 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr4.14|hr3.18|pr4.14.head.1/r4.14.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.1010, drawn 0.5277)
+  the drawn wheel: 180 members of aim:plain run, 18 give their Latin back, the best reads 0.114 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 180 member draws give their Latin back (180 dropped), 18 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.1010, drawn 0.5233)
+  the drawn wheel: 120 members of aim:plain run, 7 give their Latin back, the best reads 0.132 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 70 member draws give their Latin back (70 dropped), 7 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.20|hr4.1|pr3.20.head.1/r4.1.head.3/0101|ar3.20.head.4|br4.1.tail.1 (envelope gap +0.0999, drawn 0.5013)
+  the drawn wheel: 60 members of aim:plain run, 2 give their Latin back, the best reads 0.106 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 20 member draws give their Latin back (20 dropped), 2 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0980, drawn 0.5145)
+  the drawn wheel: 60 members of aim:plain run, 6 give their Latin back, the best reads 0.085 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 60 member draws give their Latin back (60 dropped), 6 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0975, drawn 0.5189)
+  the drawn wheel: 120 members of aim:plain run, 14 give their Latin back, the best reads 0.128 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 140 member draws give their Latin back (136 dropped), 10 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.116 / 0.102; A 0.127 / 0.078; B 0.114 / 0.107; above every valid draw on his pages 4 of 4
+(6) two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0968, drawn 0.5242)
+  the drawn wheel: 120 members of aim:plain run, 20 give their Latin back, the best reads 0.173 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 200 member draws give their Latin back (198 dropped), 18 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.161 / 0.143; A 0.180 / 0.123; B 0.126 / 0.146; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1100|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0964, drawn 0.5075)
+  the drawn wheel: 60 members of aim:plain run, 14 give their Latin back, the best reads 0.150 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 140 member draws give their Latin back (138 dropped), 12 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.123 / 0.106; A 0.118 / 0.116; B 0.126 / 0.113; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/0011|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0964, drawn 0.5057)
+  the drawn wheel: 60 members of aim:plain run, 4 give their Latin back, the best reads 0.087 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 40 member draws give their Latin back (40 dropped), 4 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/1010|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.0961, drawn 0.5057)
+  the drawn wheel: 60 members of aim:plain run, 4 give their Latin back, the best reads 0.113 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 40 member draws give their Latin back (36 dropped), 0 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.097 / 0.114; A 0.101 / 0.124; B 0.130 / 0.090; above every valid draw on his pages 0 of 4
+(6) two.near|pair|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0011|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0959, drawn 0.5066)
+  the drawn wheel: 60 members of aim:plain run, 2 give their Latin back, the best reads 0.136 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 20 member draws give their Latin back (20 dropped), 2 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0952, drawn 0.5198)
+  the drawn wheel: 120 members of aim:plain run, 10 give their Latin back, the best reads 0.147 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 100 member draws give their Latin back (98 dropped), 8 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.126 / 0.096; A 0.157 / 0.098; B 0.125 / 0.075; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0942, drawn 0.5092)
+  the drawn wheel: 60 members of aim:plain run, 2 give their Latin back, the best reads 0.109 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 20 member draws give their Latin back (20 dropped), 2 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0928, drawn 0.5048)
+  the drawn wheel: 60 members of aim:plain run, 6 give their Latin back, the best reads 0.165 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 60 member draws give their Latin back (60 dropped), 6 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0912, drawn 0.5365)
+  the drawn wheel: 180 members of aim:plain run, 18 give their Latin back, the best reads 0.135 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 180 member draws give their Latin back (176 dropped), 14 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.104 / 0.164; A 0.150 / 0.192; B 0.085 / 0.150; above every valid draw on his pages 0 of 4
+(6) two.near|pair|q3|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0911, drawn 0.5180)
+  the drawn wheel: 120 members of aim:plain run, 12 give their Latin back, the best reads 0.134 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 120 member draws give their Latin back (120 dropped), 12 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0897, drawn 0.5383)
+  the drawn wheel: 180 members of aim:plain run, 16 give their Latin back, the best reads 0.162 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 160 member draws give their Latin back (156 dropped), 12 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.105 / 0.087; A 0.118 / 0.129; B 0.095 / 0.091; above every valid draw on his pages 4 of 4
+(6) two.near|pair|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1100|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0895, drawn 0.5075)
+  the drawn wheel: 60 members of aim:plain run, 14 give their Latin back, the best reads 0.163 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 140 member draws give their Latin back (138 dropped), 12 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.111 / 0.100; A 0.144 / 0.085; B 0.077 / 0.105; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0893, drawn 0.5136)
+  the drawn wheel: 60 members of aim:plain run, 8 give their Latin back, the best reads 0.130 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 80 member draws give their Latin back (78 dropped), 6 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.110 / 0.070; A 0.144 / 0.077; B 0.089 / 0.064; above every valid draw on his pages 2 of 2
+(6) two.near|pair|q3|dr3.20|hr4.1|pr4.1.head.3|ar3.20.head.4|br4.1.tail.1 (envelope gap +0.0889, drawn 0.5084)
+  the drawn wheel: 60 members of aim:plain run, 2 give their Latin back, the best reads 0.104 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 20 member draws give their Latin back (20 dropped), 2 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/0101|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0882, drawn 0.5409)
+  the drawn wheel: 180 members of aim:plain run, 20 give their Latin back, the best reads 0.131 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 0 of 200 member draws give their Latin back (200 dropped), 20 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: ; above every valid draw on his pages 0 of 0
+(6) two.near|pair|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1010|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0870, drawn 0.5383)
+  the drawn wheel: 180 members of aim:plain run, 20 give their Latin back, the best reads 0.164 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 6 of 200 member draws give their Latin back (194 dropped), 14 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.100 / 0.102; A 0.103 / 0.137; B 0.101 / 0.108; above every valid draw on his pages 3 of 6
+(6) two.near|pair|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0856, drawn 0.5330)
+  the drawn wheel: 180 members of aim:plain run, 41 give their Latin back, the best reads 0.157 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 12 of 410 member draws give their Latin back (398 dropped), 29 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.126 / 0.095; A 0.146 / 0.125; B 0.124 / 0.078; above every valid draw on his pages 12 of 12
+(6) two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0853, drawn 0.5400)
+  the drawn wheel: 180 members of aim:plain run, 26 give their Latin back, the best reads 0.165 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 12 of 260 member draws give their Latin back (248 dropped), 20 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.152 / 0.128; A 0.179 / 0.152; B 0.127 / 0.106; above every valid draw on his pages 6 of 6
+(6) two.near|pair|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0837, drawn 0.5013)
+  the drawn wheel: 60 members of aim:plain run, 0 give their Latin back, the best reads 0.000 of his pages; members reading ol 0, or 0, al 0, chy 0
+(6) two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0832, drawn 0.5321)
+  the drawn wheel: 180 members of aim:plain run, 22 give their Latin back, the best reads 0.144 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 2 of 220 member draws give their Latin back (218 dropped), 20 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.131 / 0.142; A 0.124 / 0.160; B 0.123 / 0.133; above every valid draw on his pages 0 of 2
+(6) two.near|pair|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/1100|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0831, drawn 0.5013)
+  the drawn wheel: 60 members of aim:plain run, 14 give their Latin back, the best reads 0.146 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 140 member draws give their Latin back (136 dropped), 10 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.132 / 0.157; A 0.167 / 0.151; B 0.120 / 0.138; above every valid draw on his pages 0 of 4
+(6) two.near|pair|q1|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar4.1.head.3|br4.1.tail.1 (envelope gap +0.0828, drawn 0.5031)
+  the drawn wheel: 60 members of aim:plain run, 8 give their Latin back, the best reads 0.116 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 14 of 80 member draws give their Latin back (66 dropped), 2 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.100 / 0.098; A 0.110 / 0.084; B 0.086 / 0.090; above every valid draw on his pages 0 of 6
+(6) two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0826, drawn 0.5391)
+  the drawn wheel: 180 members of aim:plain run, 22 give their Latin back, the best reads 0.168 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 6 of 220 member draws give their Latin back (214 dropped), 16 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.157 / 0.103; A 0.174 / 0.103; B 0.130 / 0.098; above every valid draw on his pages 6 of 6
+(6) two.near|next|q2|dr3.18|hr4.7|pr3.18.head.1|ar3.18.head.4|br3.18.head.4 (envelope gap +0.0823, drawn 0.5084)
+  the drawn wheel: 60 members of aim:plain run, 0 give their Latin back, the best reads 0.000 of his pages; members reading ol 0, or 0, al 0, chy 0
+(6) two.near|pair|q3|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br4.1.tail.1 (envelope gap +0.0823, drawn 0.5084)
+  the drawn wheel: 60 members of aim:plain run, 14 give their Latin back, the best reads 0.180 of his pages; members reading ol 0, or 0, al 0, chy 0
+  10 dealt wheels: 4 of 140 member draws give their Latin back (136 dropped), 10 members with none
+  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: pages 0.096 / 0.110; A 0.104 / 0.110; B 0.094 / 0.106; above every valid draw on his pages 0 of 4
+(6) two.near|next|q2|dr4.17|hr3.18|pr4.17.head.1|ar3.18.head.4|br3.18.head.4 (envelope gap +0.0822, drawn 0.5084)
+  the drawn wheel: 60 members of aim:plain run, 0 give their Latin back, the best reads 0.000 of his pages; members reading ol 0, or 0, al 0, chy 0
+
+(6) over the bases: 473 members give their Latin back on the drawn wheel, 86 of them on at least one dealt wheel; 4630 member draws dropped of 4730
+  pages: drawn minus the dealt mean, over the members: mean +0.0077, sd 0.0272, 54 of 86 above
+  A: drawn minus the dealt mean, over the members: mean +0.0146, sd 0.0366, 49 of 86 above
+  B: drawn minus the dealt mean, over the members: mean +0.0119, sd 0.0329, 57 of 86 above
+  above every valid draw on his pages: 49 of 86
+  the best 12 members by his pages on the drawn wheel (pages / A / B drawn; dealt mean; valid draws):
+    0.167 / 0.183 / 0.136; 0.147 / 0.127 / 0.150; 1  two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1|aim:plain.q4,q:q|page
+    0.166 / 0.177 / 0.142; 0.116 / 0.057 / 0.107; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:1,aim:plain.q4,q:qok|page
+    0.165 / 0.187 / 0.146; 0.132 / 0.152 / 0.113; 2  two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1|turn:word:67,aim:plain.q3,q:q|page
+    0.165 / 0.184 / 0.150; 0.099 / 0.127 / 0.095; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:67,aim:plain.q4,q:qo|page
+    0.161 / 0.175 / 0.140; 0.109 / 0.130 / 0.098; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:67,aim:plain.q4,q:qok|page
+    0.158 / 0.185 / 0.132; 0.140 / 0.161 / 0.114; 2  two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1|turn:word:67,aim:plain.q3,q:qok|page
+    0.154 / 0.177 / 0.116; 0.140 / 0.119 / 0.141; 1  two.near|pair|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1|aim:plain.q4,q:q@|page
+    0.152 / 0.168 / 0.117; 0.096 / 0.053 / 0.096; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:1,aim:plain.q4,q:qok@|page
+    0.152 / 0.174 / 0.119; 0.097 / 0.124 / 0.094; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:67,aim:plain.q4,q:qo@|page
+    0.151 / 0.176 / 0.124; 0.122 / 0.147 / 0.093; 2  two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1|turn:word:67,aim:plain.q3,q:qok@|page
+    0.149 / 0.174 / 0.117; 0.128 / 0.151 / 0.097; 2  two.near|pair|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1|turn:word:67,aim:plain.q3,q:q@|page
+    0.147 / 0.165 / 0.113; 0.104 / 0.124 / 0.097; 1  two.near|pair|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1|turn:word:67,aim:plain.q4,q:qok@|page
+  words read summed over the members with a valid draw (form: drawn, dealt mean, read by the drawn wheel and by no valid dealt draw of the member), the words of his pages the drawn wheel reads more:
+    s 840 442.7 420, shey 268 42.0 268, ar 1266 1055.2 386, dair 207 0.0 207, shol 283 154.0 207, cheol 112 0.0 112, aiin 407 311.7 224, y 264 173.0 110, cheal 78 6.0 72, cheor 72 12.0 72, qokar 119 65.2 70, chedy 49 0.0 49, okees 42 0.0 42, cheky 40 0.0 40, shes 54 15.0 44, tal 48 12.0 48, chor 197 161.0 147, kam 32 1.7 32, shdar 34 8.0 34, sheol 48 24.0 48, cheey 44 20.0 28, chety 66 42.3 36, char 90 67.0 80, kar 64 41.3 52, qoky 151 130.2 92, l 70 49.7 30, chees 20 0.0 20, okedy 54 35.0 54, shal 38 19.0 26, sol 22 3.0 16
+  the words the dealt wheel reads more:
+    daiin 1116 1521.7 445, dar 562 760.2 104, daly 0 158.7 0, otal 88 234.3 41, oly 64 129.0 58, chol 164 227.0 164, daldy 0 55.3 0, okal 42 93.7 32, dalol 20 69.3 16, dalal 28 73.3 20, shor 60 105.0 50, choty 12 51.2 12, saiin 0 38.0 0, dor 132 168.3 30, oty 10 46.0 10, otey 54 84.0 24, ols 20 49.0 6, chdy 82 108.3 82, daiir 2 27.3 0, qotal 30 53.7 20, ofar 4 27.0 4, r 90 111.0 56, otaly 0 20.0 0, oteey 0 20.0 0, oar 30 49.0 8, darar 18 36.0 10, omy 10 27.0 10, shar 52 68.0 48, qor 1 17.0 1, dary 12 27.7 6
+  the short and watched words: ol 0 0.0 0, or 0 0.0 0, al 0 0.0 0, chy 0 0.0 0, shedy 68 54.0 68, chedy 49 0.0 49, qokedy 20 8.0 20, chol 164 227.0 164, shol 283 154.0 207, chor 197 161.0 147, shey 268 42.0 268, chey 36 30.0 36, otedy 0 0.0 0, okedy 54 35.0 54, qotedy 0 0.0 0, sheol 48 24.0 48, cheol 112 0.0 112
+  words of his pages read only by the drawn wheel: 6500 member-words of 11557 the drawn wheel reads

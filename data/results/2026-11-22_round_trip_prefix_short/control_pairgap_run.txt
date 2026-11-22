@@ -1,0 +1,39 @@
+round_trip_prefix round_trip_prefix 2 registration 749824bf4e8234c6; control of the branch two.pairgap, the battery against 10 draws of its null
+the round trip: Latin in the shape of f1r, f21r, f51r (language A, ZL), 408 words; the texts read back: pages 4 pages, 1137 words; A 10 pages, 1071 words; B 5 pages, 1061 words (A and B ZL, pages RemoteFox's reading)
+Prediction (written before the run):
+  planted   the planted member (a prefix of ring 1, qo as a jump under qokar, the beak set on the plain letter after
+            every letter) gives back at least 0.95 of its letters, reads its own text in the manuscript's shapes
+            whole (about 1.00 of the words, its qo-words among them) and the battery reads its Latin: C and E over the
+            words of a line in another order by z >= 5.0, the Latin legible. Its text with the words of every page
+            shuffled does not stand (the state the word before left is gone).
+  family    most members do not give their Latin back. Of those that do, the prefix of ring 1 reads more of the
+            q-words than the first generation (none read qokaiin, qodaiin, qotaiin): with q off only where the prefix
+            cuts q, qo or qok out of qokar, with q as a mark or a jump wherever the rest after the prefix is written.
+            Whether any member reads half of his four pages, and what the battery says of it, is not expected
+            either way; C and E a little above the null are the seam.
+  two       sieve 0 drops every base whose prefix is of ring 1 alone and every base of the rest pair (none of 60 a
+            batch passed it on the probe); about half the bases whose prefix is of ring 3 pass it, and their pieces
+            spell shedy, chedy, chol and shol. Fewer of their members give their Latin back than the planted ones (a
+            prefix of ring 3 and a rest of ring 3 or 4 cut like pieces); whether one of them reads half his pages
+            and what the battery says of it is not expected either way.
+  short     (22 Nov 2026) the planted member of each short rest holds as pair's did. Over the bases of pair that pass
+            sieve 0 a short rest writes ol, or, al and chy (o + l, o + r, a + l, ch + y); pairone, whose first piece
+            is a single sign in most cells, may write less of the longer words; whether a member reads more of his
+            pages than pair's best (0.23) is not expected either way.
+planted member: two.near|pairgap|q3|dr3.20|hr4.17|pr3.20.tail.1|ar4.17.tail.3|br3.20.tail.4|aim:plain.q1,q:qo@|page
+  the letter's sign in quarter 3 sets v r3:20 (of vo); @1171; r4:17 holds the state; prefix: tail of ring 1 under v r3:20 (of vo); every later letter: tail of ring 3 under @1171; r4:17, then tail of ring 4 under v r3:20 (of vo); where the second piece's mark lies between items the first piece is the letter alone; a line or thread in a gap takes the nearer item; rules aim:plain.q1,q:qo@, stretch page
+(a) the planted text: back 0.998 (shape), lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000, q-words 1.000 / 1.000 / 1.000, the rest 1.000 / 1.000 / 1.000; battery C_latin -3.322 z 21.2, E_covered 0.647 z 10.1
+    the battery: {'A_latin': [40.3338, 0.05], 'C_latin': [-3.322, 21.22], 'd1': [1.0, nan], 'd2': [0.6854, 0.0], 'E_covered': [0.6471, 10.06], 'E_bits': [-4.7849, 11.22]}
+    it reads: uit trans tu lis se multa et aper c iu s nam man cia non est uerbum p hi l os o p hi cum nec g eo m an cia nec celi man ci a nec i n canta ci une s carmen nec bene son an t hec e t huiusmodi se cun dum racio n en i p id ei res tamen p hi l os o p hic e c uasa ris toti l e sint elle sit habe n t ueri
+    its first line of his pages' shape: ey chyofcheyl naiinv ro rody notey opaiin chyotey rodydeky
+    {'trip': 0.398, 'parse': 1.207, 'battery': 450.297}
+(b) the same text, the words of every page shuffled: back 0.998 (shape), lost 0.000; parsed (pages / A / B) 1.000 / 1.000 / 1.000, q-words 1.000 / 1.000 / 1.000, the rest 1.000 / 1.000 / 1.000; battery C_latin -4.540 z 0.5, E_covered 0.388 z 0.2
+    the battery: {'A_latin': [63.0866, 0.15], 'C_latin': [-4.5401, 0.5], 'd1': [1.0, nan], 'd2': [0.6966, -0.24], 'E_covered': [0.388, 0.2], 'E_bits': [-6.5503, -0.75]}
+    it reads: to i ea r i on rei i eo r t re cc ci t r d uulpe cum n c a ue cis tuo b i o ire o ea n es r i o e num am n a r o ea n cc ob tuo en ens t c u ori m n a nam b tam e e r t dei t essent b ci m dia l n ob t iis ma p an c ii t m me re si en t t a ei e r tu scio ea n nam ue si ou c nos m t uue b n s s o on
+  ok   back 0.998 >= 0.95
+  ok   parsed his pages' shape 1.000 >= 0.95
+  ok   its q-words parsed 1.000 >= 0.95
+  ok   the battery reads it: C and E z >= 5.0
+  ok   shuffled: C and E do not both stand
+control holds
+992 s on one core; peak 156 MB

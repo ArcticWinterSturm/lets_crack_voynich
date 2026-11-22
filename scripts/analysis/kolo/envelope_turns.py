@@ -8,7 +8,12 @@ Question  round_trip_prefix's best envelopes of two3one write 0.77 of the words 
           forced)? (3) On the forced turns: does the turn of word n follow the last sign of word n-1 (the seam's
           -y / -d against -n r l s o), the first sign of word n, the turn of word n-1 (the step), the place of the
           word in the line, the length of word n-1? (4) Which words does the envelope not write, and where do they
-          break?
+          break? (5) Over every base a sieve 0 of the pool passed (its checkpoints), how many are above every draw of
+          the dealt wheel, ranked by the gap, and is it one base or a group (quarter, source of the prefix, the
+          marks, the kinds of the cuts)? (6) For the bases with the largest gap: does a member with a rule of the
+          turn read more of his pages (and of the samples A, B) on the drawn wheel than the same member on the dealt
+          one, and which words does only the drawn wheel read? (5) and (6) also with pair's bases under a short rest
+          (round_trip_prefix, Member: two, short).
 Turn      In a base whose two cuts both lie between the turning discs (two3one's best: the head of ring 3 under a
           mark of disc 4 and the head of ring 4 under a mark of disc 3), what is cut depends on the turn of disc 3
           against disc 4 alone: delta = the place of the letter's sign (the dial, in the base's quarter) minus T (the
@@ -22,9 +27,15 @@ Count     every decomposition of a word: every way of its lattice (round_trip.Bo
           when it has exactly one. The share with at least one is printed beside the share the envelope's own reader
           (wheel_rules.free_reader, the same Book) gives; the reader calls a word of eight letters or more at its
           fewest a slip, so it may stand lower.
-Measure   (1) the envelope share, best over the q prefixes as sieve 0 ranks it. (3) H(turn of n | feature) in bits
-          over the forced words, the feature taken from the word before in the same line (or the word itself, or
-          its place), against the null; said also as the commonest aim per value of the feature and its share.
+Measure   (1), (5) the envelope share, best over the q prefixes as sieve 0 ranks it; the gap = drawn minus the mean
+          of the dealt draws. (3) H(turn of n | feature) in bits over the forced words, the feature taken from the
+          word before in the same line (or the word itself, or its place), against the null; said also as the
+          commonest aim per value of the feature and its share. (6) round_trip_prefix's sieves 1 and 2 of a member,
+          the same code on either wheel: `back` of its Latin, the share of the words of his pages, A and B read;
+          a draw counts for a member only where the member gives its own Latin back on that dealt wheel (else it
+          is dropped and counted). The members: every one with an aim at the plain letter (aim:plain.*, the only
+          rules of which any member of the 106 bases gave its Latin back, 1946 of 34228 in the pool) that gives
+          its Latin back on the drawn wheel.
 Null      (1) the same code over: the wheel dealt (box.wheel.dealt_items: rings 1, 3 and 4 each its items among its
           places, the items holding a mark kept, counts and lengths per ring kept), the wheel pooled (the items of
           rings 3 and 4 dealt among the places of both), his pages with the units of every word shuffled (the q
@@ -39,6 +50,10 @@ Merges    nothing beyond round_trip_prefix's: the canon with alternatives, a ben
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/envelope_turns.py null > results/2026-11-21_envelope_turns/null_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/envelope_turns.py turns --words results/2026-11-21_envelope_turns/turns_words.txt > results/2026-11-21_envelope_turns/turns_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/envelope_turns.py rank --store results/2026-11-22_envelope_turns_dealt/rank checkpoints/round_trip_prefix_two*pair_*.json checkpoints/round_trip_prefix_two1next_*.json > results/2026-11-22_envelope_turns_dealt/rank_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/envelope_turns.py path --ranked results/2026-11-22_envelope_turns_dealt/rank/ranked.json --top 5 --store results/2026-11-22_envelope_turns_dealt/path --minutes 25 > results/2026-11-22_envelope_turns_dealt/path_run.txt
+  (rank --rest pairone ... and path --ranked of that ranking: the same under a short rest; path stops starting draws
+  after --minutes and goes on from its store the next time.)
 """
 
 from __future__ import annotations
@@ -46,7 +61,9 @@ from __future__ import annotations
 import sys
 import json
 import math
+import time
 import random
+import hashlib
 import argparse
 import itertools
 import subprocess
@@ -86,6 +103,12 @@ MISSED_SHOWN = 40
 PLAIN_LETTERS = 17
 SEAM_ENDS = {"y": "-y/-d", "d": "-y/-d", "n": "-n r l s o", "r": "-n r l s o", "l": "-n r l s o", "s": "-n r l s o", "o": "-n r l s o"}
 LENGTHS = ((1, 2), (3, 3), (4, 4), (5, 5), (6, 99))
+DRAWN = -1
+WORKERS = 2
+SHORT_WORDS = ("ol", "or", "al", "chy")
+SPELLED = (*SHORT_WORDS, *rtp.WATCHED)
+WORDS_SHOWN = 30
+MEMBERS_SHOWN = 12
 PLANTS = (
     ("planted two.one (aim:plain.q1)", rtp.PLANTED[f"{rtp.TWO}.{rtp.ONE}"]),
     ("best base, aim:lastrow.near (seam)", f"{BEST}|aim:lastrow.near,q:{Q}|page"),
@@ -113,7 +136,7 @@ Prediction (written before the run):
 
 def main() -> None:
     args = parse_args()
-    {"null": null, "dealt": dealt, "turns": turns}[args.command](args)
+    {"null": null, "dealt": dealt, "turns": turns, "rank": rank, "path": path, "draw": draw}[args.command](args)
 
 
 def parse_args() -> argparse.Namespace:
@@ -127,6 +150,23 @@ def parse_args() -> argparse.Namespace:
     turner = commands.add_parser("turns", help="(2)-(4) the turns of the best envelope, what predicts them, the controls")
     turner.add_argument("--words", required=True, help="the file every word of his pages is listed into")
     turner.add_argument("--draws", type=int, default=TURN_DRAWS)
+    ranker = commands.add_parser("rank", help="(5) the envelope of every base past sieve 0 in the checkpoints against the dealt wheel, by the gap")
+    ranker.add_argument("checkpoints", nargs="+")
+    ranker.add_argument("--store", required=True, help="a directory: the bases, every wheel's envelopes, the ranking (ranked.json)")
+    ranker.add_argument("--rest", choices=rtp.PAIRS[1:], help="pair's bases under this short rest instead (next's left out)")
+    ranker.add_argument("--draws", type=int, default=DRAWS)
+    pather = commands.add_parser("path", help="(6) the members of the bases of the largest gap on the drawn wheel and on the dealt ones")
+    pather.add_argument("--ranked", required=True, help="ranked.json of rank")
+    pather.add_argument("--top", type=int, default=5)
+    pather.add_argument("--base", action="append", default=[], help="a base of the ranking by name, besides the top ones")
+    pather.add_argument("--store", required=True, help="a directory: every base's members on every wheel")
+    pather.add_argument("--draws", type=int, default=DRAWS)
+    pather.add_argument("--minutes", type=float, default=0, help="start no wheel after so many minutes (0: all); the next run goes on from the store")
+    drawer = commands.add_parser("draw", help="one wheel of rank or path in this process into a JSON file (rank and path run it)")
+    drawer.add_argument("--seed", type=int, required=True, help=f"the dealt wheel's seed, {DRAWN} the drawn wheel")
+    drawer.add_argument("--given", required=True, help="JSON: a list of bases (envelopes) or {base: [members]} (--members)")
+    drawer.add_argument("--out", required=True)
+    drawer.add_argument("--members", action="store_true")
     return parser.parse_args()
 
 
@@ -321,6 +361,8 @@ class TurnTable:
         cuts = [rtp.Cut.named(parts[5][1:]), rtp.Cut.named(parts[6][1:])]
         if parts[1] == rtp.NEXT:
             cuts.append(rtp.Cut.named(parts[7][1:]))
+        if parts[1] == rtp.PAIR_SECOND:
+            cuts.append(cuts[1])
         book = bound.books[rtp.FAMILY]
         aims, with_turn = [], []
         for role in range(book.shape[2]):
@@ -626,6 +668,298 @@ def commonest(pairs: list[tuple], nulls: list[dict], name: str) -> str:
     shares = [sum(1 for v, t in one[name] if v == value and t == turn) / max(1, sum(1 for v, _ in one[name] if v == value)) for one in nulls]
     shown = value.describe() if isinstance(value, Aim) else repr(value)
     return f"after {shown} the turn is {turn.describe()} in {m} of {n} (null {np.mean(shares):.2f})"
+
+
+def rank(args: argparse.Namespace) -> None:
+    """Command rank (module, Question 5): every wheel a process (draw), its envelopes kept in the store."""
+    store = Path(args.store)
+    store.mkdir(parents=True, exist_ok=True)
+    bases = passed_bases(args.checkpoints, args.rest)
+    given = store / "bases.json"
+    if given.exists() and json.loads(given.read_text()) != bases:
+        raise ValueError(f"{given} holds other bases: a store per set of bases")
+    given.write_text(json.dumps(bases))
+    seeds = [DRAWN] + [SEED + k for k in range(args.draws)]
+    units = [(seed, given, store / f"envelope_{seed}.json", False) for seed in seeds if not (store / f"envelope_{seed}.json").exists()]
+    progress = report.Progress(report.job_name(), total=len(units), part="rank", unit="wheel")
+    run_units(units, None, progress)
+    progress.finish()
+    found = {seed: json.loads((store / f"envelope_{seed}.json").read_text()) for seed in seeds}
+    rows = ranked_rows(bases, found, seeds[1:])
+    (store / "ranked.json").write_text(json.dumps(rows, indent=0) + "\n")
+    print_ranking(rows, found[DRAWN], args.rest)
+
+
+def passed_bases(files: list[str], rest: str | None) -> list[str]:
+    """The bases whose envelope passed sieve 0 in the checkpoints, read one at a time; under a short rest pair's bases renamed."""
+    found: set[str] = set()
+    for name in files:
+        record = json.loads(Path(name).read_bytes())
+        found |= {base for base, shares in record.get("envelope", {}).items() if max(shares.values()) >= rtp.LEAST_PARSED}
+    if rest:
+        found = {base.replace(f"|{rtp.PAIR}|", f"|{rest}|", 1) for base in found if base.split("|")[1] == rtp.PAIR}
+    return sorted(found)
+
+
+def run_units(units: list[tuple[int, Path, Path, bool]], deadline: float | None, progress: report.Progress) -> int:
+    """Every unit (seed, given, out, members) a process of its own (draw), WORKERS at once, none started after the deadline; how many were not started."""
+
+    def one(unit: tuple[int, Path, Path, bool]) -> bool:
+        seed, given, out, members = unit
+        if deadline is not None and time.time() > deadline:
+            return False
+
+        command = [sys.executable, __file__, "draw", "--seed", str(seed), "--given", str(given), "--out", str(out)] + (["--members"] if members else [])
+        subprocess.run(command, check=True, stdout=subprocess.DEVNULL)
+        progress.advance(1, out.name)
+        return True
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        started = list(pool.map(one, units))
+    return started.count(False)
+
+
+def draw(args: argparse.Namespace) -> None:
+    """
+    Command draw: one wheel in this process (dealt by the seed, or the drawn one), the envelopes of the bases with the
+    watched words they spell, or every member's back, shares and the words of his pages it reads, into --out.
+    """
+    if args.seed != DRAWN:
+        dealt_items.install(args.seed)
+    trial = rtp.Trial(rtp.DRAW_SEED, rtp.NULL_DRAWS)
+    given = json.loads(Path(args.given).read_text())
+    if args.members:
+        out = {name: member_record(trial, name) for names in given.values() for name in names}
+    else:
+        out = {}
+        for base in given:
+            shares, spelled = trial.envelope(base)
+            out[base] = {"shares": shares, "spelled": sorted(spelled & set(SPELLED))}
+    Path(args.out).write_text(json.dumps(out))
+
+
+def member_record(trial: rtp.Trial, name: str) -> dict:
+    """A member's back, the shares of the texts it reads, and per word of his pages 1 where it reads it (none without its Latin)."""
+    base, rules, stretch = rtp.member_named(name)
+    one, read = trial.member_read(base, rules, stretch)
+    got = read.get(rt.BATTERY_TEXT)
+    words = None if got is None else "".join("0" if word is None else "1" for word in got.words)
+    return {"back": one["back"], "parsed": one["parsed"], "words": words}
+
+
+def ranked_rows(bases: list[str], found: dict[int, dict], seeds: list[int]) -> list[dict]:
+    """Per base the drawn envelope (best over q), the dealt ones, the gap to their mean, how many draws reach it; by the gap."""
+    rows = []
+    for base in bases:
+        drawn = max(found[DRAWN][base]["shares"].values())
+        dealt_ = np.array([max(found[seed][base]["shares"].values()) for seed in seeds])
+        rows.append(
+            {
+                "base": base,
+                "drawn": drawn,
+                "by_q": found[DRAWN][base]["shares"],
+                "dealt": dealt_.round(4).tolist(),
+                "gap": round(float(drawn - dealt_.mean()), 4),
+                "reached": int((dealt_ >= drawn).sum()),
+            }
+        )
+    return sorted(rows, key=lambda row: -row["gap"])
+
+
+def print_ranking(rows: list[dict], drawn: dict[str, dict], rest: str | None) -> None:
+    """(5) the ranking, the groups of the bases, the watched words the drawn envelopes spell."""
+    draws = len(rows[0]["dealt"]) if rows else 0
+    above = [row for row in rows if row["reached"] == 0]
+    told = f" pair's bases under the rest {rest}," if rest else ""
+    print(
+        f"(5){told} {len(rows)} bases: {len(above)} of them above every one of the {draws} draws of the dealt wheel; {sum(row['drawn'] >= rtp.LEAST_PARSED for row in rows)} pass sieve 0 on the drawn wheel"
+    )
+    print("  gap (drawn minus the dealt mean), drawn, dealt mean / sd / most, draws at or above the drawn, base:")
+    for row in rows:
+        dealt_ = np.array(row["dealt"])
+        print(f"  {row['gap']:+.4f} {row['drawn']:.4f} {dealt_.mean():.4f} / {dealt_.std():.4f} / {dealt_.max():.4f} {row['reached']:2d}  {row['base']}")
+    print("  the groups (value: bases, above every draw, mean gap):")
+    for feature in ("rest", "quarter", "prefix", "a", "b", "dial", "hold"):
+        groups: dict[str, list[dict]] = collections.defaultdict(list)
+        for row in rows:
+            groups[features_of(row["base"])[feature]].append(row)
+        shown = sorted(groups.items(), key=lambda kv: -np.mean([row["gap"] for row in kv[1]]))
+        print(f"    {feature}: " + "; ".join(f"{value} {len(group)} {sum(row['reached'] == 0 for row in group)} {np.mean([row['gap'] for row in group]):+.3f}" for value, group in shown))
+    spelled = collections.Counter(form for one in drawn.values() for form in one["spelled"])
+    print(f"  watched words, bases whose drawn envelope writes them (of {len(rows)}): " + ", ".join(f"{form} {spelled[form]}" for form in SPELLED))
+
+
+def features_of(base: str) -> dict[str, str]:
+    """A base of `two` by its parts: the rest, the quarter, the marks, the prefix's source and kind, each piece's mark (dial or hold), kind and ring."""
+    parts = base.split("|")
+    dial, hold = parts[3][1:], parts[4][1:]
+
+    def piece(name: str) -> str:
+        if name == rtp.NO_PIECE:
+            return name
+        marker, kind, ring = name.rsplit(".", 2)
+        return f"{'dial' if marker == dial else 'hold' if marker == hold else marker}.{kind}.{ring}"
+
+    prefix = parts[5][1:]
+    if "/" in prefix:
+        ring1, ring3, split = prefix.split("/")
+        prefix = f"{piece(ring1)}/{piece(ring3)}/{split}"
+    else:
+        prefix = piece(prefix)
+    return {"rest": parts[1], "quarter": parts[2], "dial": dial, "hold": hold, "prefix": prefix, "a": piece(parts[6][1:]), "b": piece(parts[7][1:])}
+
+
+def path(args: argparse.Namespace) -> None:
+    """Command path (module, Question 6): the drawn wheel's members first, then those of them that give their Latin back on every dealt wheel."""
+    store = Path(args.store)
+    store.mkdir(parents=True, exist_ok=True)
+    ranked = json.loads(Path(args.ranked).read_text())
+    named = [row for row in ranked if row["base"] in args.base]
+    if len(named) != len(set(args.base)):
+        raise ValueError(f"bases not in {args.ranked}: {sorted(set(args.base) - {row['base'] for row in named})}")
+    rows = ranked[: args.top] + [row for row in named if row not in ranked[: args.top]]
+    seeds = [SEED + k for k in range(args.draws)]
+    deadline = time.time() + args.minutes * 60 if args.minutes else None
+    progress = report.Progress(report.job_name(), total=len(rows) * (1 + len(seeds)), part="path", unit="wheel")
+    units = []
+    for row in rows:
+        given = store / f"{tag(row['base'])}_in.json"
+        given.write_text(json.dumps({row["base"]: plain_members(row)}))
+        if not (store / f"{tag(row['base'])}_drawn.json").exists():
+            units.append((DRAWN, given, store / f"{tag(row['base'])}_drawn.json", True))
+    left = run_units(units, deadline, progress)
+    if not left:
+        left = run_units(dealt_units(rows, store, seeds), deadline, progress)
+    progress.finish()
+    print_path(rows, store, seeds, left)
+
+
+def dealt_units(rows: list[dict], store: Path, seeds: list[int]) -> list[tuple[int, Path, Path, bool]]:
+    """Per base and dealt wheel not in the store yet: the members that give their Latin back on the drawn wheel."""
+    units = []
+    for row in rows:
+        drawn = json.loads((store / f"{tag(row['base'])}_drawn.json").read_text())
+        given = store / f"{tag(row['base'])}_alive.json"
+        given.write_text(json.dumps({row["base"]: [name for name, one in drawn.items() if one["back"] >= rtp.LEAST_BACK]}))
+        units += [(seed, given, store / f"{tag(row['base'])}_{seed}.json", True) for seed in seeds if not (store / f"{tag(row['base'])}_{seed}.json").exists()]
+    return units
+
+
+def tag(base: str) -> str:
+    return hashlib.sha256(base.encode()).hexdigest()[:12]
+
+
+def plain_members(row: dict) -> list[str]:
+    """The base's members with an aim at the plain letter whose q passes sieve 0 on the drawn wheel (as a part of the pool runs them)."""
+    return [
+        rtp.member_name(row["base"], rules, stretch)
+        for rules, stretch in rtp.member_rules(rtp.TWO)
+        if rules.aim in wr.AIM_PLAINS and row["by_q"][rtp.q_label(rules.q_prefix, False)] >= rtp.LEAST_PARSED
+    ]
+
+
+@dataclasses.dataclass
+class Compared:
+    """A member that gives its Latin back on the drawn wheel, against its dealt draws that give theirs back."""
+
+    name: str
+    drawn: dict
+    valid: list[dict]
+    dropped: int
+
+    def mean(self, text: str) -> float | None:
+        return float(np.mean([one["parsed"][text] for one in self.valid])) if self.valid else None
+
+    def above(self) -> bool:
+        return bool(self.valid) and all(self.drawn["parsed"][rt.BATTERY_TEXT] > one["parsed"][rt.BATTERY_TEXT] for one in self.valid)
+
+
+def print_path(rows: list[dict], store: Path, seeds: list[int], left: int) -> None:
+    """(6) per base and over all: the funnel on the drawn wheel, each member on the drawn wheel against the dealt, the words."""
+    forms = [word.written for _, lines in rt.manuscript(rt.BATTERY_TEXT) for line in lines for word in line]
+    if left:
+        print(f"(6) {left} wheels not started (the time given); the numbers below are of what the store holds")
+    compared: list[Compared] = []
+    for row in rows:
+        drawn_path = store / f"{tag(row['base'])}_drawn.json"
+        if not drawn_path.exists():
+            print(f"(6) {row['base']}: the drawn wheel not run yet")
+            continue
+
+        drawn = json.loads(drawn_path.read_text())
+        draws = [json.loads(found.read_text()) for seed in seeds if (found := store / f"{tag(row['base'])}_{seed}.json").exists()]
+        here = [
+            Compared(name, one, [draw_[name] for draw_ in draws if draw_[name]["back"] >= rtp.LEAST_BACK], sum(draw_[name]["back"] < rtp.LEAST_BACK for draw_ in draws))
+            for name, one in drawn.items()
+            if one["back"] >= rtp.LEAST_BACK
+        ]
+        compared += here
+        print_base(row, drawn, here, len(draws), forms)
+    if compared:
+        print_overall(compared, forms)
+
+
+def print_base(row: dict, drawn: dict, here: list[Compared], draws: int, forms: list[str]) -> None:
+    """(6) a base: the funnel on the drawn wheel, the short words it reads, the mean member drawn against dealt."""
+    best = max((one.drawn["parsed"][rt.BATTERY_TEXT] for one in here), default=0.0)
+    reading = {form: sum(any(bit == "1" and forms[k] == form for k, bit in enumerate(one.drawn["words"])) for one in here) for form in SHORT_WORDS}
+    print(f"(6) {row['base']} (envelope gap {row['gap']:+.4f}, drawn {row['drawn']:.4f})")
+    print(
+        f"  the drawn wheel: {len(drawn)} members of aim:plain run, {len(here)} give their Latin back, the best reads {best:.3f} of his pages; members reading "
+        + ", ".join(f"{form} {n}" for form, n in reading.items())
+    )
+    if not here or not draws:
+        return
+
+    told = []
+    for text in rt.TEXTS:
+        pairs = [(one.drawn["parsed"][text], one.mean(text)) for one in here if one.valid]
+        if pairs:
+            told.append(f"{text} {np.mean([a for a, _ in pairs]):.3f} / {np.mean([b for _, b in pairs]):.3f}")
+    valid = sum(len(one.valid) for one in here)
+    print(
+        f"  {draws} dealt wheels: {valid} of {draws * len(here)} member draws give their Latin back ({sum(one.dropped for one in here)} dropped), {sum(not one.valid for one in here)} members with none"
+    )
+    print(
+        f"  the members with a valid draw, mean of the drawn / of the mean of its dealt draws: {'; '.join(told)}; above every valid draw on his pages {sum(one.above() for one in here)} of {sum(bool(one.valid) for one in here)}"
+    )
+
+
+def print_overall(compared: list[Compared], forms: list[str]) -> None:
+    """(6) over every member: drawn against dealt, the best members, the words only the drawn wheel reads."""
+    valid = [one for one in compared if one.valid]
+    print(
+        f"\n(6) over the bases: {len(compared)} members give their Latin back on the drawn wheel, {len(valid)} of them on at least one dealt wheel; {sum(one.dropped for one in compared)} member draws dropped of {sum(one.dropped + len(one.valid) for one in compared)}"
+    )
+    for text in rt.TEXTS:
+        gaps = np.array([one.drawn["parsed"][text] - one.mean(text) for one in valid])
+        if len(gaps):
+            print(f"  {text}: drawn minus the dealt mean, over the members: mean {gaps.mean():+.4f}, sd {gaps.std():.4f}, {int((gaps > 0).sum())} of {len(gaps)} above")
+    print(f"  above every valid draw on his pages: {sum(one.above() for one in valid)} of {len(valid)}")
+    print(f"  the best {MEMBERS_SHOWN} members by his pages on the drawn wheel (pages / A / B drawn; dealt mean; valid draws):")
+    for one in sorted(valid, key=lambda one: -one.drawn["parsed"][rt.BATTERY_TEXT])[:MEMBERS_SHOWN]:
+        shares = " / ".join(f"{one.drawn['parsed'][text]:.3f}" for text in rt.TEXTS)
+        means = " / ".join(f"{one.mean(text):.3f}" for text in rt.TEXTS)
+        print(f"    {shares}; {means}; {len(one.valid)}  {one.name}")
+    drawn_reads: collections.Counter = collections.Counter()
+    dealt_reads: collections.Counter = collections.Counter()
+    only: collections.Counter = collections.Counter()
+    for one in valid:
+        if len(one.drawn["words"]) != len(forms):
+            raise ValueError(f"{one.name}: {len(one.drawn['words'])} words read, his pages hold {len(forms)}")
+        for k, bit in enumerate(one.drawn["words"]):
+            share = sum(draw_["words"][k] == "1" for draw_ in one.valid) / len(one.valid)
+            drawn_reads[forms[k]] += bit == "1"
+            dealt_reads[forms[k]] += share
+            only[forms[k]] += bit == "1" and share == 0
+    told = "words read summed over the members with a valid draw (form: drawn, dealt mean, read by the drawn wheel and by no valid dealt draw of the member)"
+    print(f"  {told}, the words of his pages the drawn wheel reads more:")
+    gained = sorted(drawn_reads, key=lambda form: -(drawn_reads[form] - dealt_reads[form]))
+    print("    " + ", ".join(f"{form} {drawn_reads[form]} {dealt_reads[form]:.1f} {only[form]}" for form in gained[:WORDS_SHOWN]))
+    print("  the words the dealt wheel reads more:")
+    print("    " + ", ".join(f"{form} {drawn_reads[form]} {dealt_reads[form]:.1f} {only[form]}" for form in gained[::-1][:WORDS_SHOWN]))
+    print("  the short and watched words: " + ", ".join(f"{form} {drawn_reads[form]} {dealt_reads[form]:.1f} {only[form]}" for form in SPELLED))
+    print(f"  words of his pages read only by the drawn wheel: {sum(only.values())} member-words of {sum(drawn_reads.values())} the drawn wheel reads")
 
 
 if __name__ == "__main__":

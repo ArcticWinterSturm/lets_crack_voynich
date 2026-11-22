@@ -1,0 +1,197 @@
+(6) 6 wheels not started (the time given); the numbers below are of what the store holds
+(6) two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0011|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0777, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 16 give their Latin back, the best reads 0.272 of his pages; members reading ol 16, or 12, al 16, chy 12
+(6) two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0011|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.0705, drawn 0.7696)
+  the drawn wheel: 210 members of aim:plain run, 22 give their Latin back, the best reads 0.298 of his pages; members reading ol 19, or 22, al 22, chy 12
+(6) two.near|pairgap|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0641, drawn 0.8030)
+  the drawn wheel: 210 members of aim:plain run, 7 give their Latin back, the best reads 0.193 of his pages; members reading ol 7, or 7, al 7, chy 0
+(6) two.near|pairgap|q1|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar4.1.head.3|br4.1.tail.1 (envelope gap +0.0626, drawn 0.7608)
+  the drawn wheel: 210 members of aim:plain run, 53 give their Latin back, the best reads 0.203 of his pages; members reading ol 15, or 0, al 15, chy 0
+(6) two.near|pairgap|q1|dr3.30|hr4.1|pr4.1.head.3|ar4.1.head.3|br4.1.tail.1 (envelope gap +0.0518, drawn 0.7608)
+  the drawn wheel: 210 members of aim:plain run, 76 give their Latin back, the best reads 0.263 of his pages; members reading ol 22, or 0, al 22, chy 22
+(6) two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0491, drawn 0.8030)
+  the drawn wheel: 210 members of aim:plain run, 18 give their Latin back, the best reads 0.273 of his pages; members reading ol 18, or 18, al 18, chy 18
+(6) two.near|pairgap|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0490, drawn 0.8021)
+  the drawn wheel: 210 members of aim:plain run, 23 give their Latin back, the best reads 0.262 of his pages; members reading ol 2, or 2, al 23, chy 23
+(6) two.near|pairgap|q3|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0454, drawn 0.8021)
+  the drawn wheel: 210 members of aim:plain run, 25 give their Latin back, the best reads 0.267 of his pages; members reading ol 18, or 18, al 25, chy 18
+(6) two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/1010|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.0436, drawn 0.7960)
+  the drawn wheel: 210 members of aim:plain run, 13 give their Latin back, the best reads 0.250 of his pages; members reading ol 13, or 10, al 13, chy 10
+(6) two.near|pairgap|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/0101|ar3.30.head.4|br4.1.tail.1 (envelope gap +0.0436, drawn 0.7951)
+  the drawn wheel: 210 members of aim:plain run, 23 give their Latin back, the best reads 0.204 of his pages; members reading ol 0, or 0, al 23, chy 19
+(6) two.near|pairgap|q3|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0422, drawn 0.8030)
+  the drawn wheel: 210 members of aim:plain run, 29 give their Latin back, the best reads 0.231 of his pages; members reading ol 29, or 23, al 20, chy 0
+(6) two.near|pairgap|q3|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/1010|ar3.25.head.4|br4.1.tail.1 (envelope gap +0.0407, drawn 0.7951)
+  the drawn wheel: 210 members of aim:plain run, 7 give their Latin back, the best reads 0.120 of his pages; members reading ol 7, or 0, al 0, chy 0
+(6) two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0402, drawn 0.7845)
+  the drawn wheel: 210 members of aim:plain run, 14 give their Latin back, the best reads 0.128 of his pages; members reading ol 0, or 0, al 0, chy 0
+(6) two.near|pairgap|q3|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0398, drawn 0.7977)
+  the drawn wheel: 210 members of aim:plain run, 7 give their Latin back, the best reads 0.174 of his pages; members reading ol 7, or 0, al 7, chy 0
+(6) two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/0011|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0396, drawn 0.7625)
+  the drawn wheel: 210 members of aim:plain run, 5 give their Latin back, the best reads 0.109 of his pages; members reading ol 0, or 0, al 5, chy 0
+(6) two.near|pairgap|q3|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0392, drawn 0.7836)
+  the drawn wheel: 210 members of aim:plain run, 15 give their Latin back, the best reads 0.282 of his pages; members reading ol 11, or 11, al 15, chy 0
+(6) two.near|pairgap|q3|dr3.30|hr4.1|pr3.30.head.1/r4.1.head.3/1010|ar3.30.head.4|br4.1.tail.1 (envelope gap +0.0376, drawn 0.7960)
+  the drawn wheel: 210 members of aim:plain run, 20 give their Latin back, the best reads 0.208 of his pages; members reading ol 20, or 1, al 15, chy 0
+(6) two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1100|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0342, drawn 0.7573)
+  the drawn wheel: 210 members of aim:plain run, 28 give their Latin back, the best reads 0.221 of his pages; members reading ol 28, or 28, al 28, chy 28
+(6) two.near|pairgap|q3|dr3.18|hr4.1|pr3.18.head.1/r4.1.head.3/0101|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.0335, drawn 0.7907)
+  the drawn wheel: 210 members of aim:plain run, 2 give their Latin back, the best reads 0.060 of his pages; members reading ol 0, or 0, al 2, chy 0
+(6) two.near|pairgap|q3|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0288, drawn 0.7845)
+  the drawn wheel: 210 members of aim:plain run, 9 give their Latin back, the best reads 0.185 of his pages; members reading ol 9, or 0, al 0, chy 0
+(6) two.near|pairgap|q4|dr4.1|hr3.30|pr4.1.head.1/r4.1.head.3/0101|ar4.1.head.3|br3.30.tail.1 (envelope gap +0.0285, drawn 0.7335)
+  the drawn wheel: 210 members of aim:plain run, 41 give their Latin back, the best reads 0.188 of his pages; members reading ol 23, or 0, al 23, chy 0
+(6) two.near|pairgap|q3|dr3.20|hr4.7|pr4.7.head.3|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0253, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 4 give their Latin back, the best reads 0.175 of his pages; members reading ol 4, or 2, al 2, chy 0
+(6) two.near|pairgap|q3|dr3.25|hr4.7|pr4.7.head.3|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0245, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 29 give their Latin back, the best reads 0.286 of his pages; members reading ol 15, or 7, al 21, chy 19
+(6) two.near|pairgap|q3|dr3.20|hr4.1|pr3.20.head.1/r4.1.head.3/0101|ar3.20.head.4|br4.1.tail.1 (envelope gap +0.0244, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 9 give their Latin back, the best reads 0.258 of his pages; members reading ol 9, or 9, al 4, chy 0
+(6) two.near|pairgap|q3|dr3.30|hr4.7|pr4.7.head.3|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0239, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 53 give their Latin back, the best reads 0.325 of his pages; members reading ol 36, or 32, al 31, chy 23
+(6) two.near|pairgap|q3|dr3.18|hr4.7|pr4.7.head.3|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0237, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 16 give their Latin back, the best reads 0.278 of his pages; members reading ol 16, or 12, al 16, chy 12
+(6) two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1100|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0235, drawn 0.7573)
+  the drawn wheel: 210 members of aim:plain run, 21 give their Latin back, the best reads 0.266 of his pages; members reading ol 21, or 11, al 11, chy 11
+(6) two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1100|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0228, drawn 0.7397)
+  the drawn wheel: 210 members of aim:plain run, 28 give their Latin back, the best reads 0.230 of his pages; members reading ol 28, or 21, al 0, chy 21
+(6) two.near|pairgap|q2|dr4.7|hr3.30|pr4.7.head.3|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0227, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 49 give their Latin back, the best reads 0.266 of his pages; members reading ol 29, or 17, al 29, chy 20
+(6) two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.1/r4.14.head.3/1010|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0225, drawn 0.7836)
+  the drawn wheel: 210 members of aim:plain run, 4 give their Latin back, the best reads 0.237 of his pages; members reading ol 4, or 4, al 0, chy 0
+(6) two.near|pairgap|q1|dr3.25|hr4.7|pr4.7.head.3|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0220, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 79 give their Latin back, the best reads 0.302 of his pages; members reading ol 55, or 37, al 65, chy 57
+(6) two.near|pairgap|q1|dr3.30|hr4.7|pr4.7.head.3|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0220, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 58 give their Latin back, the best reads 0.310 of his pages; members reading ol 51, or 32, al 58, chy 44
+(6) two.near|pairgap|q3|dr4.14|hr3.18|pr4.14.head.1/r4.14.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0219, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 14 give their Latin back, the best reads 0.208 of his pages; members reading ol 14, or 7, al 0, chy 7
+(6) two.near|pairgap|q1|dr3.20|hr4.7|pr4.7.head.3|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0217, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 63 give their Latin back, the best reads 0.300 of his pages; members reading ol 42, or 34, al 20, chy 50
+(6) two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.1/r4.7.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0217, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 3 give their Latin back, the best reads 0.240 of his pages; members reading ol 3, or 3, al 3, chy 3
+(6) two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.1/r4.14.head.3/0011|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0216, drawn 0.7564)
+  the drawn wheel: 210 members of aim:plain run, 35 give their Latin back, the best reads 0.240 of his pages; members reading ol 21, or 19, al 19, chy 12
+(6) two.near|pairgap|q2|dr4.7|hr3.25|pr4.7.head.3|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0214, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 54 give their Latin back, the best reads 0.334 of his pages; members reading ol 44, or 21, al 35, chy 42
+(6) two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.3|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0212, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 34 give their Latin back, the best reads 0.334 of his pages; members reading ol 23, or 15, al 23, chy 25
+(6) two.near|pairgap|q3|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0211, drawn 0.7819)
+  the drawn wheel: 210 members of aim:plain run, 7 give their Latin back, the best reads 0.219 of his pages; members reading ol 2, or 2, al 0, chy 7
+(6) two.near|pairgap|q4|dr3.25|hr4.1|pr3.25.head.1/r4.1.head.3/0101|ar3.25.head.4|br4.1.tail.1 (envelope gap +0.0211, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 16 give their Latin back, the best reads 0.194 of his pages; members reading ol 11, or 0, al 5, chy 5
+(6) two.near|pairgap|q1|dr3.18|hr4.7|pr4.7.head.3|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0208, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 46 give their Latin back, the best reads 0.302 of his pages; members reading ol 40, or 40, al 46, chy 39
+(6) two.near|pairgap|q3|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1010|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0208, drawn 0.7828)
+  the drawn wheel: 210 members of aim:plain run, 9 give their Latin back, the best reads 0.204 of his pages; members reading ol 0, or 0, al 9, chy 9
+(6) two.near|pairgap|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/0101|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0200, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 9 give their Latin back, the best reads 0.181 of his pages; members reading ol 0, or 0, al 9, chy 9
+(6) two.near|pairgap|q3|dr3.25|hr4.1|pr4.1.head.3|ar3.25.head.4|br4.1.tail.1 (envelope gap +0.0200, drawn 0.7757)
+  the drawn wheel: 210 members of aim:plain run, 31 give their Latin back, the best reads 0.225 of his pages; members reading ol 28, or 21, al 24, chy 10
+(6) two.near|pairgap|q3|dr3.20|hr4.1|pr4.1.head.3|ar3.20.head.4|br4.1.tail.1 (envelope gap +0.0198, drawn 0.7757)
+  the drawn wheel: 210 members of aim:plain run, 2 give their Latin back, the best reads 0.294 of his pages; members reading ol 2, or 2, al 2, chy 2
+(6) two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1100|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0193, drawn 0.7449)
+  the drawn wheel: 210 members of aim:plain run, 30 give their Latin back, the best reads 0.229 of his pages; members reading ol 30, or 21, al 9, chy 0
+(6) two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/0101|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0192, drawn 0.7766)
+  the drawn wheel: 210 members of aim:plain run, 0 give their Latin back, the best reads 0.000 of his pages; members reading ol 0, or 0, al 0, chy 0
+(6) two.near|pairgap|q3|dr3.30|hr4.1|pr4.1.head.3|ar3.30.head.4|br4.1.tail.1 (envelope gap +0.0185, drawn 0.7757)
+  the drawn wheel: 210 members of aim:plain run, 42 give their Latin back, the best reads 0.241 of his pages; members reading ol 22, or 5, al 24, chy 20
+(6) two.near|pairgap|q3|dr3.18|hr4.1|pr4.1.head.3|ar3.18.head.4|br4.1.tail.1 (envelope gap +0.0181, drawn 0.7757)
+  the drawn wheel: 210 members of aim:plain run, 17 give their Latin back, the best reads 0.250 of his pages; members reading ol 17, or 15, al 17, chy 8
+(6) two.near|pairgap|q2|dr4.7|hr3.30|pr4.7.head.1/r4.7.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0176, drawn 0.7801)
+  the drawn wheel: 210 members of aim:plain run, 20 give their Latin back, the best reads 0.246 of his pages; members reading ol 20, or 2, al 20, chy 0
+(6) two.near|pairgap|q1|dr3.30|hr4.7|pr3.30.head.1/r4.7.head.3/1010|ar3.30.head.4|br4.7.tail.1 (envelope gap +0.0174, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 27 give their Latin back, the best reads 0.234 of his pages; members reading ol 27, or 10, al 27, chy 17
+(6) two.near|pairgap|q1|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/1010|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0173, drawn 0.7766)
+  the drawn wheel: 210 members of aim:plain run, 46 give their Latin back, the best reads 0.221 of his pages; members reading ol 22, or 14, al 32, chy 32
+(6) two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.3|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0172, drawn 0.7836)
+  the drawn wheel: 210 members of aim:plain run, 18 give their Latin back, the best reads 0.326 of his pages; members reading ol 10, or 10, al 18, chy 10
+(6) two.near|pairgap|q2|dr4.7|hr3.25|pr4.7.head.1/r4.7.head.3/0101|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0161, drawn 0.7792)
+  the drawn wheel: 210 members of aim:plain run, 24 give their Latin back, the best reads 0.270 of his pages; members reading ol 17, or 17, al 0, chy 14
+(6) two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.3|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0155, drawn 0.7836)
+  the drawn wheel: 210 members of aim:plain run, 36 give their Latin back, the best reads 0.339 of his pages; members reading ol 31, or 13, al 18, chy 7
+(6) two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0154, drawn 0.7836)
+  the drawn wheel: 210 members of aim:plain run, 14 give their Latin back, the best reads 0.237 of his pages; members reading ol 7, or 7, al 14, chy 7
+(6) two.near|pairgap|q1|dr3.18|hr4.7|pr3.18.head.1/r4.7.head.3/1010|ar3.18.head.4|br4.7.tail.1 (envelope gap +0.0151, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 36 give their Latin back, the best reads 0.220 of his pages; members reading ol 36, or 36, al 36, chy 29
+(6) two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.3|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0150, drawn 0.7740)
+  the drawn wheel: 210 members of aim:plain run, 41 give their Latin back, the best reads 0.293 of his pages; members reading ol 30, or 16, al 41, chy 37
+(6) two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/0101|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0147, drawn 0.7722)
+  the drawn wheel: 210 members of aim:plain run, 21 give their Latin back, the best reads 0.224 of his pages; members reading ol 7, or 0, al 0, chy 14
+(6) two.near|pairgap|q1|dr3.20|hr4.7|pr3.20.head.1/r4.7.head.3/1010|ar3.20.head.4|br4.7.tail.1 (envelope gap +0.0147, drawn 0.7625)
+  the drawn wheel: 210 members of aim:plain run, 29 give their Latin back, the best reads 0.229 of his pages; members reading ol 29, or 29, al 8, chy 21
+(6) two.near|pairgap|q2|dr4.7|hr3.18|pr4.7.head.1/r4.7.head.3/1010|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0147, drawn 0.7748)
+  the drawn wheel: 210 members of aim:plain run, 23 give their Latin back, the best reads 0.251 of his pages; members reading ol 19, or 7, al 9, chy 13
+(6) two.near|pairgap|q4|dr3.25|hr4.33|pr3.25.head.1/r4.33.head.3/0101|ar3.25.head.4|br4.33.tail.1 (envelope gap +0.0142, drawn 0.7810)
+  the drawn wheel: 210 members of aim:plain run, 1 give their Latin back, the best reads 0.162 of his pages; members reading ol 1, or 0, al 1, chy 0
+(6) two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/0101|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0136, drawn 0.7740)
+  the drawn wheel: 210 members of aim:plain run, 8 give their Latin back, the best reads 0.234 of his pages; members reading ol 7, or 7, al 8, chy 0
+(6) two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.3|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0135, drawn 0.7740)
+  the drawn wheel: 210 members of aim:plain run, 80 give their Latin back, the best reads 0.295 of his pages; members reading ol 59, or 55, al 55, chy 43
+(6) two.near|pairgap|q1|dr3.25|hr4.7|pr3.25.head.1/r4.7.head.3/0101|ar3.25.head.4|br4.7.tail.1 (envelope gap +0.0130, drawn 0.7731)
+  the drawn wheel: 210 members of aim:plain run, 21 give their Latin back, the best reads 0.209 of his pages; members reading ol 21, or 7, al 21, chy 14
+(6) two.near|pairgap|q1|dr4.33|hr3.18|pr4.33.head.3|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0127, drawn 0.7810)
+  the drawn wheel: 210 members of aim:plain run, 57 give their Latin back, the best reads 0.344 of his pages; members reading ol 34, or 31, al 41, chy 28
+(6) two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/0101|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0116, drawn 0.7792)
+  the drawn wheel: 210 members of aim:plain run, 18 give their Latin back, the best reads 0.266 of his pages; members reading ol 18, or 18, al 18, chy 18
+(6) two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.3|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0112, drawn 0.7792)
+  the drawn wheel: 210 members of aim:plain run, 30 give their Latin back, the best reads 0.340 of his pages; members reading ol 23, or 17, al 24, chy 24
+(6) two.near|pairgap|q1|dr4.17|hr3.18|pr4.17.head.3|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0104, drawn 0.7713)
+  the drawn wheel: 210 members of aim:plain run, 80 give their Latin back, the best reads 0.286 of his pages; members reading ol 50, or 21, al 68, chy 40
+(6) two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.3|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0086, drawn 0.7696)
+  the drawn wheel: 210 members of aim:plain run, 68 give their Latin back, the best reads 0.295 of his pages; members reading ol 54, or 36, al 42, chy 25
+(6) two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/0101|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0084, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 15 give their Latin back, the best reads 0.233 of his pages; members reading ol 15, or 8, al 15, chy 0
+(6) two.near|pairgap|q2|dr3.18|hr4.17|pr4.17.head.3|ar3.18.head.4|br4.17.tail.1 (envelope gap +0.0076, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 39 give their Latin back, the best reads 0.302 of his pages; members reading ol 26, or 21, al 33, chy 23
+(6) two.near|pairgap|q2|dr3.30|hr4.17|pr4.17.head.3|ar3.30.head.4|br4.17.tail.1 (envelope gap +0.0076, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 77 give their Latin back, the best reads 0.330 of his pages; members reading ol 34, or 30, al 32, chy 30
+(6) two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1010|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0073, drawn 0.7810)
+  the drawn wheel: 210 members of aim:plain run, 24 give their Latin back, the best reads 0.328 of his pages; members reading ol 24, or 7, al 7, chy 0
+(6) two.near|pairgap|q2|dr3.25|hr4.17|pr4.17.head.3|ar3.25.head.4|br4.17.tail.1 (envelope gap +0.0070, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 44 give their Latin back, the best reads 0.308 of his pages; members reading ol 30, or 30, al 44, chy 18
+(6) two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/0101|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0069, drawn 0.7766)
+  the drawn wheel: 210 members of aim:plain run, 13 give their Latin back, the best reads 0.288 of his pages; members reading ol 4, or 4, al 9, chy 0
+(6) two.near|pairgap|q3|dr4.14|hr3.20|pr4.14.head.1/r4.14.head.3/0101|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0068, drawn 0.7652)
+  the drawn wheel: 210 members of aim:plain run, 9 give their Latin back, the best reads 0.210 of his pages; members reading ol 9, or 7, al 2, chy 7
+(6) two.near|pairgap|q1|dr4.33|hr3.25|pr4.33.head.1/r4.33.head.3/1010|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0067, drawn 0.7775)
+  the drawn wheel: 210 members of aim:plain run, 21 give their Latin back, the best reads 0.274 of his pages; members reading ol 21, or 11, al 11, chy 11
+(6) two.near|pairgap|q2|dr3.18|hr4.17|pr3.18.head.1/r4.17.head.3/1010|ar3.18.head.4|br4.17.tail.1 (envelope gap +0.0061, drawn 0.7678)
+  the drawn wheel: 210 members of aim:plain run, 39 give their Latin back, the best reads 0.222 of his pages; members reading ol 19, or 33, al 39, chy 20
+(6) two.near|pairgap|q2|dr3.20|hr4.17|pr4.17.head.3|ar3.20.head.4|br4.17.tail.1 (envelope gap +0.0060, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 22 give their Latin back, the best reads 0.312 of his pages; members reading ol 18, or 14, al 11, chy 10
+(6) two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/0101|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0049, drawn 0.7669)
+  the drawn wheel: 210 members of aim:plain run, 23 give their Latin back, the best reads 0.206 of his pages; members reading ol 7, or 7, al 16, chy 14
+(6) two.near|pairgap|q2|dr3.25|hr4.17|pr3.25.head.1/r4.17.head.3/0101|ar3.25.head.4|br4.17.tail.1 (envelope gap +0.0048, drawn 0.7687)
+  the drawn wheel: 210 members of aim:plain run, 12 give their Latin back, the best reads 0.146 of his pages; members reading ol 0, or 0, al 12, chy 12
+(6) two.near|pairgap|q1|dr4.17|hr3.25|pr4.17.head.1/r4.17.head.3/1010|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0045, drawn 0.7678)
+  the drawn wheel: 210 members of aim:plain run, 40 give their Latin back, the best reads 0.230 of his pages; members reading ol 26, or 23, al 17, chy 17
+(6) two.near|pairgap|q1|dr4.33|hr3.18|pr4.33.head.1/r4.33.head.3/0101|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0042, drawn 0.7766)
+  the drawn wheel: 210 members of aim:plain run, 21 give their Latin back, the best reads 0.137 of his pages; members reading ol 0, or 0, al 0, chy 0
+(6) two.near|pairgap|q3|dr4.14|hr3.18|pr4.14.head.3|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0039, drawn 0.7661)
+  the drawn wheel: 210 members of aim:plain run, 37 give their Latin back, the best reads 0.305 of his pages; members reading ol 32, or 25, al 25, chy 23
+(6) two.near|pairgap|q3|dr4.14|hr3.30|pr4.14.head.3|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0037, drawn 0.7652)
+  the drawn wheel: 210 members of aim:plain run, 47 give their Latin back, the best reads 0.334 of his pages; members reading ol 33, or 19, al 33, chy 32
+(6) two.near|pairgap|q3|dr4.17|hr3.18|pr4.17.head.3|ar3.18.head.4|br3.18.tail.1 (envelope gap +0.0032, drawn 0.7652)
+  the drawn wheel: 210 members of aim:plain run, 51 give their Latin back, the best reads 0.320 of his pages; members reading ol 41, or 16, al 41, chy 41
+(6) two.near|pairgap|q3|dr4.14|hr3.25|pr4.14.head.3|ar3.25.head.4|br3.25.tail.1 (envelope gap +0.0031, drawn 0.7643)
+  the drawn wheel: 210 members of aim:plain run, 6 give their Latin back, the best reads 0.153 of his pages; members reading ol 0, or 0, al 6, chy 1
+(6) two.near|pairgap|q3|dr4.17|hr3.30|pr4.17.head.3|ar3.30.head.4|br3.30.tail.1 (envelope gap +0.0029, drawn 0.7643)
+  the drawn wheel: 210 members of aim:plain run, 34 give their Latin back, the best reads 0.282 of his pages; members reading ol 15, or 15, al 22, chy 20
+(6) two.near|pairgap|q3|dr4.14|hr3.20|pr4.14.head.3|ar3.20.head.4|br3.20.tail.1 (envelope gap +0.0025, drawn 0.7661)
+  the drawn wheel: 210 members of aim:plain run, 6 give their Latin back, the best reads 0.176 of his pages; members reading ol 2, or 0, al 2, chy 4
+(6) two.near|pairgap|q1|dr4.17|hr3.18|pr4.17.head.1/r4.17.head.3/0101|ar3.18.head.4|br3.18.tail.1: the drawn wheel not run yet
+(6) two.near|pairgap|q3|dr4.17|hr3.20|pr4.17.head.3|ar3.20.head.4|br3.20.tail.1: the drawn wheel not run yet
+(6) two.near|pairgap|q1|dr4.33|hr3.30|pr4.33.head.1/r4.33.head.3/1100|ar3.30.head.4|br3.30.tail.1: the drawn wheel not run yet
+(6) two.near|pairgap|q1|dr4.33|hr3.20|pr4.33.head.1/r4.33.head.3/1010|ar3.20.head.4|br3.20.tail.1: the drawn wheel not run yet
+(6) two.near|pairgap|q1|dr4.17|hr3.30|pr4.17.head.1/r4.17.head.3/1100|ar3.30.head.4|br3.30.tail.1: the drawn wheel not run yet
+(6) two.near|pairgap|q1|dr4.17|hr3.20|pr4.17.head.1/r4.17.head.3/1010|ar3.20.head.4|br3.20.tail.1: the drawn wheel not run yet
+
+(6) over the bases: 2493 members give their Latin back on the drawn wheel, 0 of them on at least one dealt wheel; 0 member draws dropped of 0
+  above every valid draw on his pages: 0 of 0
+  the best 12 members by his pages on the drawn wheel (pages / A / B drawn; dealt mean; valid draws):
+  words read summed over the members with a valid draw (form: drawn, dealt mean, read by the drawn wheel and by no valid dealt draw of the member), the words of his pages the drawn wheel reads more:
+    
+  the words the dealt wheel reads more:
+    
+  the short and watched words: ol 0 0.0 0, or 0 0.0 0, al 0 0.0 0, chy 0 0.0 0, shedy 0 0.0 0, chedy 0 0.0 0, qokedy 0 0.0 0, chol 0 0.0 0, shol 0 0.0 0, chor 0 0.0 0, shey 0 0.0 0, chey 0 0.0 0, otedy 0 0.0 0, okedy 0 0.0 0, qotedy 0 0.0 0, sheol 0 0.0 0, cheol 0 0.0 0
+  words of his pages read only by the drawn wheel: 0 member-words of 0 the drawn wheel reads
