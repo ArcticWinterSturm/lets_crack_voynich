@@ -77,6 +77,9 @@ def test_job_name_families():
     assert queue.job_name(["untwist_sweep:", "run", "--part", "5", "--parts", "1201", "--job", "untwist_sweep_0005"]) == "untwist_sweep_0005"
     assert queue.SCRIPTS["untwist_sweep:"] == "analysis/slovo/untwist_sweep.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["untwist_sweep:"]).is_file()
+    assert queue.job_name(["untwist_tongues:", "run", "--part", "5", "--parts", "1451", "--job", "untwist_tongues_0005"]) == "untwist_tongues_0005"
+    assert queue.SCRIPTS["untwist_tongues:"] == "analysis/slovo/untwist_tongues.py"
+    assert (queue.CODE_DIR / queue.SCRIPTS["untwist_tongues:"]).is_file()
     assert queue.job_name(["round_trip:", "run", "--steps", "1,2", "--part", "5", "--parts", "300", "--job", "round_trip_s12_0005"]) == "round_trip_s12_0005"
     assert queue.SCRIPTS["round_trip:"] == "bruteforcers/short_programs/round_trip.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["round_trip:"]).is_file()

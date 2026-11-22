@@ -82,14 +82,40 @@ def test_the_part_of_the_score_a_symbol_takes_part_in_moves_as_the_whole_score(p
     rng = np.random.default_rng(4)
     rows, letters = rng.integers(untwist.PLACES, size=SYMBOLS), rng.permutation(untwist.PLACES)
     read = letters[(rows[text.symbols] - text.turns) % untwist.PLACES]
-    for symbol in (0, 7, 23):
-        there = np.flatnonzero(text.symbols == symbol)
-        part = untwist.language_of_rows(text, read, letters, there)
-        whole = []
-        for row in range(untwist.PLACES):
-            tried = rows.copy()
-            tried[symbol] = row
-            new = letters[(tried[text.symbols] - text.turns) % untwist.PLACES]
-            whole.append(untwist.LOG_UNI[new[text.starts]].sum() + untwist.LOG_BI[new[:-1], new[1:]][~text.starts[1:]].sum())
+    for language in (untwist.language_of(), untwist.language_of("latin", triples=True), untwist.language_of("italian", triples=True)):
+        for symbol in (0, 7, 23):
+            part = untwist.language_of_rows(text, read, letters, np.flatnonzero(text.symbols == symbol), language)
+            whole = np.array([spoken(text, with_row(rows, symbol, row), letters, language) for row in range(untwist.PLACES)])
 
-        assert part - part[0] == pytest.approx(np.array(whole) - whole[0])
+            assert part - part[0] == pytest.approx(whole - whole[0])
+
+
+def with_row(rows: np.ndarray, symbol: int, row: int) -> np.ndarray:
+    out = rows.copy()
+    out[symbol] = row
+    return out
+
+
+def spoken(text: untwist.Text, rows: np.ndarray, letters: np.ndarray, language: untwist.Language) -> float:
+    """The language part of the score, every place counted."""
+    read = letters[(rows[text.symbols] - text.turns) % untwist.PLACES]
+    everywhere = np.arange(len(read))
+    earlier, before = read[np.maximum(everywhere - 2, 0)], read[np.maximum(everywhere - 1, 0)]
+    return float(language.terms(earlier[None, :], before[None, :], read[None, :], text.starts, text.seconds).sum())
+
+
+def test_a_language_of_the_battery_is_scored_by_pairs_or_by_triples():
+    pairs, triples = untwist.language_of("latin"), untwist.language_of("latin", triples=True)
+
+    assert pairs.triples is None and pairs.reach == 1
+    assert triples.triples.shape == (untwist.PLACES,) * 3 and triples.reach == 2
+    assert np.exp2(triples.pairs).sum(1) == pytest.approx(np.ones(untwist.PLACES), abs=1e-2)
+    with pytest.raises(ValueError):
+        untwist.language_of("klingon")
+
+
+def test_the_letters_to_plant_come_in_the_seventeen_classes():
+    letters = untwist.letters_of("italian", 500)
+
+    assert len(letters) == 500
+    assert set(letters.tolist()) <= set(range(untwist.PLACES))
