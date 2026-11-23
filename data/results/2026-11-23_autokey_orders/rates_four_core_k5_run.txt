@@ -1,0 +1,6 @@
+four core, k 5: 1577 symbols of 36; 32 starts a seed
+  seed 0: the true table -4.5625; 5 of 32 starts at its level; best -4.5537, median -4.9296; 75 s
+  seed 1: the true table -4.5633; 2 of 32 starts at its level; best -4.5550, median -4.9277; 74 s
+  seed 2: the true table -4.5608; 1 of 32 starts at its level; best -4.5517, median -4.9279; 78 s
+  seed 3: the true table -4.5575; 3 of 32 starts at its level; best -4.5488, median -4.9221; 76 s
+share 11/128 = 0.086: 34 starts for a chance of 0.95

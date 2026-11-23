@@ -1,0 +1,5 @@
+four front, k 11: 1577 symbols of 40; 32 starts a seed
+  seed 0: the true table -4.6987; 1 of 32 starts at its level; best -4.6884, median -5.0600; 79 s
+  seed 1: the true table -4.7045; 2 of 32 starts at its level; best -4.6939, median -5.0658; 72 s
+  seed 2: the true table -4.6984; 4 of 32 starts at its level; best -4.6866, median -5.0562; 74 s
+share 7/96 = 0.073: 40 starts for a chance of 0.95

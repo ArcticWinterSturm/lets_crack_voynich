@@ -1,0 +1,4 @@
+eight across, k 5: 6000 symbols of 68; 12 starts a seed
+  seed 0: the true table -5.2803; 0 of 12 starts at its level; best -5.7035, median -5.7098; 136 s
+  seed 1: the true table -5.2822; 0 of 12 starts at its level; best -5.6994, median -5.7077; 120 s
+error: no start reached the level of the truth: no number of starts is enough

@@ -1,0 +1,16 @@
+a000 k1 core eight: {"best": -3.9944, "null": -4.0552, "above_null": 0.0607, "above_starts": 0.0067, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 73}
+a000 k2 core eight: {"best": -4.0152, "null": -4.0559, "above_null": 0.0407, "above_starts": 0.0056, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 60}
+a000 k3 core eight: {"best": -4.0073, "null": -4.0482, "above_null": 0.0409, "above_starts": 0.0079, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 58}
+a000 k4 core eight: {"best": -4.0122, "null": -4.052, "above_null": 0.0397, "above_starts": 0.0098, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 71}
+a000 k5 core eight: {"best": -4.0083, "null": -4.0532, "above_null": 0.0448, "above_starts": 0.011, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 66}
+a000 k6 core eight: {"best": -4.0059, "null": -4.0473, "above_null": 0.0414, "above_starts": 0.0071, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 58}
+a000 k7 core eight: {"best": -4.0136, "null": -4.0553, "above_null": 0.0416, "above_starts": 0.0053, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 59}
+a000 k8 core eight: {"best": -4.007, "null": -4.0455, "above_null": 0.0385, "above_starts": 0.008, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 57}
+a000 k9 core eight: {"best": -4.0009, "null": -4.0515, "above_null": 0.0506, "above_starts": 0.0107, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 57}
+a000 k10 core eight: {"best": -4.0083, "null": -4.0503, "above_null": 0.042, "above_starts": 0.0055, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 53}
+a000 k11 core eight: {"best": -4.0113, "null": -4.0491, "above_null": 0.0378, "above_starts": 0.0046, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 53}
+a000 k12 core eight: {"best": -4.0016, "null": -4.0415, "above_null": 0.0399, "above_starts": 0.0096, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 52}
+a000 k13 core eight: {"best": -4.01, "null": -4.0457, "above_null": 0.0357, "above_starts": 0.0085, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 52}
+a000 k14 core eight: {"best": -4.0119, "null": -4.0536, "above_null": 0.0417, "above_starts": 0.0017, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 54}
+a000 k15 core eight: {"best": -4.012, "null": -4.0455, "above_null": 0.0334, "above_starts": 0.0083, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 53}
+a000 k16 core eight: {"best": -4.0005, "null": -4.0426, "above_null": 0.0422, "above_starts": 0.0058, "at_best": 10, "starts": 10, "symbols": 3815, "found": false, "battery": null, "read": null, "seconds": 53}

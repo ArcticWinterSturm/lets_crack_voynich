@@ -1,0 +1,11 @@
+autokey_orders check (i) on eight core; prediction: every planted order found, its letters back, the battery reads it
+  a006 k 3: best -4.8721, null -5.3724, above the null +0.5003, at the best level 6 of 10; found True; letters back 0.979
+      battery C z +148.5, d2 0.65 (z -0.2), E 0.65 (z +6.3); test A latin
+      reads in o c li br o c on ten t ac ui l i b e r d i c i t u r se c r e t u m se c r e t or u m a r is t o ti l iss i ue l ib e
+      the solver in o c libro con te n t a cui liber d i citur se c r e tum secreto r u maris toti lis siue liber d ere g i mine princi p; 477 s
+      latin17 with j a letter of its own, h dropped, p > f
+  b001 k 5: best -4.6831, null -5.3792, above the null +0.6961, at the best level 6 of 10; found True; letters back 0.993
+      battery C z +37.6, d2 0.65 (z -1.4), E 0.46 (z +58.3); test A occitan
+      reads de e s se re m a ng ate n ep re d e i g n o r a n s i a pe r p i g r i si a d e s cr i v e r ea n c en e vog l io f ar e
+      the solver me esse rem in g i ce ne pre meu g n a r in sui per p u g rus uim est r ubere in te n e b a g lu ad ires p esui le lu b ; 454 s
+      italian, its seventeen commonest letters a to z, the others to a neighbour or dropped

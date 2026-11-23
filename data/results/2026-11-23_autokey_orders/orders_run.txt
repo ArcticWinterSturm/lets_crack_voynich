@@ -1,0 +1,400 @@
+autokey_orders autokey_orders/1: 191 orders, 24448 members in 2775 parts
+
+axis a: 22 orders
+  a000 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw
+       latin17 (j y > i, k q > c, v w > u, x z > s, p > f): the alphabet of state_sweep, I358
+  a001 latin          a b ckq d e fp g h ijy l m n o r sz t uvw
+       latin17 with x dropped, not folded
+  a002 latin          a b ckq d e fp g h ij l m n o r sxz t uvw
+       latin17 with y dropped, not folded
+  a003 latin          a b ckq d e fp g h ij l m n o r sz t uvw
+       latin17 with x and y dropped, not folded
+  a004 latin          a b ckq d e g h ijy l m n o pf r sxz t uvw
+       latin17 with f > p
+  a005 latin          a bp ckq d e f g h ijy l m n o r sxz t uvw
+       latin17 with p > b
+  a006 latin          a b ckq d e fp g iy j l m n o r sxz t uvw
+       latin17 with j a letter of its own, h dropped, p > f
+  a007 latin          a b ckq d e g iy j l m n o pf r sxz t uvw
+       latin17 with j a letter of its own, h dropped, f > p
+  a008 latin          a bp ckq d e f g iy j l m n o r sxz t uvw
+       latin17 with j a letter of its own, h dropped, p > b
+  a009 latin          a b ckq d e fp g ijy l m n o r sxz t u vw
+       latin17 with v a letter of its own, h dropped, p > f
+  a010 latin          a b ckq d e g ijy l m n o pf r sxz t u vw
+       latin17 with v a letter of its own, h dropped, f > p
+  a011 latin          a bp ckq d e f g ijy l m n o r sxz t u vw
+       latin17 with v a letter of its own, h dropped, p > b
+  a012 latin          a b ck d e fp g ijy l m n o q r sxz t uvw
+       latin17 with q a letter of its own, h dropped, p > f
+  a013 latin          a b ck d e g ijy l m n o pf q r sxz t uvw
+       latin17 with q a letter of its own, h dropped, f > p
+  a014 latin          a bp ck d e f g ijy l m n o q r sxz t uvw
+       latin17 with q a letter of its own, h dropped, p > b
+  a015 latin          a b ckq d e fp g ijy l m n o r sz t uvw x
+       latin17 with x a letter of its own, h dropped, p > f
+  a016 latin          a b ckq d e g ijy l m n o pf r sz t uvw x
+       latin17 with x a letter of its own, h dropped, f > p
+  a017 latin          a bp ckq d e f g ijy l m n o r sz t uvw x
+       latin17 with x a letter of its own, h dropped, p > b
+  a018 latin          a b ckq d e fp g ij l m n o r sxz t uvw y
+       latin17 with y a letter of its own, h dropped, p > f
+  a019 latin          a b ckq d e g ij l m n o pf r sxz t uvw y
+       latin17 with y a letter of its own, h dropped, f > p
+  a020 latin          a bp ckq d e f g ij l m n o r sxz t uvw y
+       latin17 with y a letter of its own, h dropped, p > b
+  a021 latin          a b ckq d e f g ijy l m n o p r sxz t uvw
+       latin17 with p a letter of its own, h dropped
+
+axis b: 52 orders
+  b000 italian        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       italian, a to z folded as latin17
+  b001 italian        a ckq d e f g ijy l m n o pb r sxz t u vw
+       italian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b002 italianmed     a b ckq d e fp g h ijy l m n o r sxz t uvw
+       italianmed, a to z folded as latin17
+  b003 italianmed     a ckq d e f g ijy l m n o pb r sxz t u vw
+       italianmed, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b004 northitalian   a b ckq d e fp g h ijy l m n o r sxz t uvw
+       northitalian, a to z folded as latin17
+  b005 northitalian   a ckq d e f g h ijy l m n o pb r sxz t uvw
+       northitalian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b006 venetian       a b ckq d e fp g h ijy l m n o r sxz t uvw
+       venetian, a to z folded as latin17
+  b007 venetian       a ckq d e g h ijy l m n o pbf r sxz t u vw
+       venetian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b008 lombard        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       lombard, a to z folded as latin17
+  b009 lombard        a ckq d e f g ijy l m n o pb r sxz t u vw
+       lombard, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b010 lombardapoc    a b ckq d e fp g h ijy l m n o r sxz t uvw
+       lombardapoc, a to z folded as latin17
+  b011 lombardapoc    a ckq d e f g ijy l m n o pb r sxz t u vw
+       lombardapoc, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b012 ligurianapoc   a b ckq d e fp g h ijy l m n o r sxz t uvw
+       ligurianapoc, a to z folded as latin17
+  b013 ligurianapoc   a ckq d e g h ijy l m n o pbf r sxz t u vw
+       ligurianapoc, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b014 piedmontese    a b ckq d e fp g h ijy l m n o r sxz t uvw
+       piedmontese, a to z folded as latin17
+  b015 piedmontese    a cgk d e f ijy l m n o pb q r sxz t u vw
+       piedmontese, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b016 sicilian       a b ckq d e fp g h ijy l m n o r sxz t uvw
+       sicilian, a to z folded as latin17
+  b017 sicilian       a ckq d e g h ijy l m n o pbf r sxz t u vw
+       sicilian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b018 sardinian      a b ckq d e fp g h ijy l m n o r sxz t uvw
+       sardinian, a to z folded as latin17
+  b019 sardinian      a ckq d e g h ijy l m n o pbf r sxz t u vw
+       sardinian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b020 friulian       a b ckq d e fp g h ijy l m n o r sxz t uvw
+       friulian, a to z folded as latin17
+  b021 friulian       a ckq d e g h ijy l m n o pbf r sxz t u vw
+       friulian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b022 romansh        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       romansh, a to z folded as latin17
+  b023 romansh        a ckq d e f g h ijy l m n o pb r sxz t uvw
+       romansh, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b024 francoitalian  a b ckq d e fp g h ijy l m n o r sxz t uvw
+       francoitalian, a to z folded as latin17
+  b025 francoitalian  a cgk d e f ijy l m n o pb q r sxz t u vw
+       francoitalian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b026 occitan        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       occitan, a to z folded as latin17
+  b027 occitan        a ck d e g ijy l m n o pbf q r sxz t u vw
+       occitan, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b028 catalan        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       catalan, a to z folded as latin17
+  b029 catalan        a ck d e g h ijy l m n o pbf q r sxz t uvw
+       catalan, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b030 castilian      a b ckq d e fp g h ijy l m n o r sxz t uvw
+       castilian, a to z folded as latin17
+  b031 castilian      a ck d e g iy j l m n o pbf q r sxz t uvw
+       castilian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b032 aragonese      a b ckq d e fp g h ijy l m n o r sxz t uvw
+       aragonese, a to z folded as latin17
+  b033 aragonese      a cgk d e ij l m n o pbf q r sxz t u vw y
+       aragonese, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b034 leonese        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       leonese, a to z folded as latin17
+  b035 leonese        a ck d e f g ijy l m n o pb q r sxz t uvw
+       leonese, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b036 navarro        a b ckq d e fp g h ijy l m n o r sxz t uvw
+       navarro, a to z folded as latin17
+  b037 navarro        a b cgk d e iy j l m n o pf q r sxz t uvw
+       navarro, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b038 portuguese     a b ckq d e fp g h ijy l m n o r sxz t uvw
+       portuguese, a to z folded as latin17
+  b039 portuguese     a cgk d e h ijy l m n o pbf q r sxz t u vw
+       portuguese, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b040 ofr            a b ckq d e fp g h ijy l m n o r sxz t uvw
+       ofr, a to z folded as latin17
+  b041 ofr            a cgk d e f ijy l m n o pb q r sxz t u vw
+       ofr, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b042 frm            a b ckq d e fp g h ijy l m n o r sxz t uvw
+       frm, a to z folded as latin17
+  b043 frm            a cgk d e ij l m n o pbf q r sxz t u vw y
+       frm, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b044 mhg            a b ckq d e fp g h ijy l m n o r sxz t uvw
+       mhg, a to z folded as latin17
+  b045 mhg            a bp ckq d e g h ijy l m n o r sx t vfuw z
+       mhg, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b046 enhg           a b ckq d e fp g h ijy l m n o r sxz t uvw
+       enhg, a to z folded as latin17
+  b047 enhg           a ckq d e g h ijy l m n o r sxz t u vbf w
+       enhg, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b048 mnd            a b ckq d e fp g h ijy l m n o r sxz t uvw
+       mnd, a to z folded as latin17
+  b049 mnd            a d e g h ij l m n o r scxz t u vbf w y
+       mnd, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  b050 mdu            a b ckq d e fp g h ijy l m n o r sxz t uvw
+       mdu, a to z folded as latin17
+  b051 mdu            a ckq d e g h ijy l m n o r sxz t u vbf w
+       mdu, its seventeen commonest letters a to z, the others to a neighbour or dropped
+
+axis c: 54 orders
+  c000 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t
+       latin, latin17, the vowels a e i o u first, then the consonants
+  c001 latin          ijy e uvw a sxz t r ckq o n m fp l d b g h
+       latin, latin17, the commonest class first
+  c002 italian        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       italian, latin17, the vowels a e i o u first, then the consonants
+  c003 italian        e a o ijy n l r t sxz uvw ckq fp d m g b h
+       italian, latin17, the commonest class first
+  c004 italianmed     a e ijy o uvw b ckq d fp g h l m n r sxz t
+       italianmed, latin17, the vowels a e i o u first, then the consonants
+  c005 italianmed     e a ijy o l n ckq sxz t r uvw fp d m g h b
+       italianmed, latin17, the commonest class first
+  c006 northitalian   a e ijy o uvw b ckq d fp g h l m n r sxz t
+       northitalian, latin17, the vowels a e i o u first, then the consonants
+  c007 northitalian   e a o ijy n sxz d l t r ckq fp uvw m g h b
+       northitalian, latin17, the commonest class first
+  c008 venetian       a e ijy o uvw b ckq d fp g h l m n r sxz t
+       venetian, latin17, the vowels a e i o u first, then the consonants
+  c009 venetian       e a o ijy r n sxz l t uvw d ckq fp m h g b
+       venetian, latin17, the commonest class first
+  c010 lombard        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       lombard, latin17, the vowels a e i o u first, then the consonants
+  c011 lombard        e a o ijy n r t sxz l uvw ckq fp d m g h b
+       lombard, latin17, the commonest class first
+  c012 lombardapoc    a e ijy o uvw b ckq d fp g h l m n r sxz t
+       lombardapoc, latin17, the vowels a e i o u first, then the consonants
+  c013 lombardapoc    e a o ijy r n sxz l uvw t d ckq fp m g b h
+       lombardapoc, latin17, the commonest class first
+  c014 ligurianapoc   a e ijy o uvw b ckq d fp g h l m n r sxz t
+       ligurianapoc, latin17, the vowels a e i o u first, then the consonants
+  c015 ligurianapoc   e a o r n ijy sxz t uvw ckq fp d m l h g b
+       ligurianapoc, latin17, the commonest class first
+  c016 piedmontese    a e ijy o uvw b ckq d fp g h l m n r sxz t
+       piedmontese, latin17, the vowels a e i o u first, then the consonants
+  c017 piedmontese    e a ijy sxz r uvw n o t l ckq fp m d g b h
+       piedmontese, latin17, the commonest class first
+  c018 sicilian       a e ijy o uvw b ckq d fp g h l m n r sxz t
+       sicilian, latin17, the vowels a e i o u first, then the consonants
+  c019 sicilian       ijy a uvw r n t o l e sxz ckq d fp m h g b
+       sicilian, latin17, the commonest class first
+  c020 sardinian      a e ijy o uvw b ckq d fp g h l m n r sxz t
+       sardinian, latin17, the vowels a e i o u first, then the consonants
+  c021 sardinian      a ijy sxz e uvw n r t o d ckq fp h l m g b
+       sardinian, latin17, the commonest class first
+  c022 friulian       a e ijy o uvw b ckq d fp g h l m n r sxz t
+       friulian, latin17, the vowels a e i o u first, then the consonants
+  c023 friulian       ijy a e sxz n uvw l r o t d ckq fp h m g b
+       friulian, latin17, the commonest class first
+  c024 romansh        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       romansh, latin17, the vowels a e i o u first, then the consonants
+  c025 romansh        a uvw ijy sxz n t ckq e r d l h g fp o m b
+       romansh, latin17, the commonest class first
+  c026 francoitalian  a e ijy o uvw b ckq d fp g h l m n r sxz t
+       francoitalian, latin17, the vowels a e i o u first, then the consonants
+  c027 francoitalian  e ijy a n o r sxz uvw t l ckq fp d m b g h
+       francoitalian, latin17, the commonest class first
+  c028 occitan        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       occitan, latin17, the vowels a e i o u first, then the consonants
+  c029 occitan        e a sxz n o ijy r uvw l t ckq fp d m g b h
+       occitan, latin17, the commonest class first
+  c030 catalan        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       catalan, latin17, the vowels a e i o u first, then the consonants
+  c031 catalan        e a sxz l r o uvw n t ckq ijy fp d m g h b
+       catalan, latin17, the commonest class first
+  c032 castilian      a e ijy o uvw b ckq d fp g h l m n r sxz t
+       castilian, latin17, the vowels a e i o u first, then the consonants
+  c033 castilian      e a o sxz n r ijy uvw l ckq d t fp m g b h
+       castilian, latin17, the commonest class first
+  c034 aragonese      a e ijy o uvw b ckq d fp g h l m n r sxz t
+       aragonese, latin17, the vowels a e i o u first, then the consonants
+  c035 aragonese      e a o sxz r n l uvw ijy ckq d t fp m g b h
+       aragonese, latin17, the commonest class first
+  c036 leonese        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       leonese, latin17, the vowels a e i o u first, then the consonants
+  c037 leonese        e a o sxz n ijy r uvw l d ckq fp t m g b h
+       leonese, latin17, the commonest class first
+  c038 navarro        a e ijy o uvw b ckq d fp g h l m n r sxz t
+       navarro, latin17, the vowels a e i o u first, then the consonants
+  c039 navarro        e a o sxz ijy n r l uvw ckq d t fp m b g h
+       navarro, latin17, the commonest class first
+  c040 portuguese     a e ijy o uvw b ckq d fp g h l m n r sxz t
+       portuguese, latin17, the vowels a e i o u first, then the consonants
+  c041 portuguese     e a o sxz r uvw ckq m d ijy n t fp l h g b
+       portuguese, latin17, the commonest class first
+  c042 ofr            a e ijy o uvw b ckq d fp g h l m n r sxz t
+       ofr, latin17, the vowels a e i o u first, then the consonants
+  c043 ofr            e ijy sxz t n a uvw r o l ckq fp m d h g b
+       ofr, latin17, the commonest class first
+  c044 frm            a e ijy o uvw b ckq d fp g h l m n r sxz t
+       frm, latin17, the vowels a e i o u first, then the consonants
+  c045 frm            e sxz uvw ijy t a n r o l ckq fp d m g b h
+       frm, latin17, the commonest class first
+  c046 mhg            a e ijy o uvw b ckq d fp g h l m n r sxz t
+       mhg, latin17, the vowels a e i o u first, then the consonants
+  c047 mhg            e n ijy sxz uvw t d a r h l g ckq o m b fp
+       mhg, latin17, the commonest class first
+  c048 enhg           a e ijy o uvw b ckq d fp g h l m n r sxz t
+       enhg, latin17, the vowels a e i o u first, then the consonants
+  c049 enhg           e sxz n ijy uvw a r d t h ckq l o g m fp b
+       enhg, latin17, the commonest class first
+  c050 mnd            a e ijy o uvw b ckq d fp g h l m n r sxz t
+       mnd, latin17, the vowels a e i o u first, then the consonants
+  c051 mnd            e n d uvw ijy r sxz t a ckq h o l m g fp b
+       mnd, latin17, the commonest class first
+  c052 mdu            a e ijy o uvw b ckq d fp g h l m n r sxz t
+       mdu, latin17, the vowels a e i o u first, then the consonants
+  c053 mdu            e n ijy d t a sxz r uvw o h ckq l m g fp b
+       mdu, latin17, the commonest class first
+
+axis d: 46 orders
+  d000 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 0 1 2 3 5 6 7 8 10 11 14 15
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 up
+  d001 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 0 1 2 3 5 6 7 8 10 11 14 15 4 9 12 13 16
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 up
+  d002 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 4 9 12 13 16 0 1 2 3 5 6 7 8 10 11 14 15
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 0 up
+  d003 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 0 15 14 11 10 8 7 6 5 3 2 1
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 down
+  d004 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 0 15 14 11 10 8 7 6 5 3 2 1 16 13 12 9 4
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 down
+  d005 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 16 13 12 9 4 0 15 14 11 10 8 7 6 5 3 2 1
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 0 down
+  d006 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 1 2 3 5 6 7 8 10 11 14 15 0
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 1 up
+  d007 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 1 2 3 5 6 7 8 10 11 14 15 0 4 9 12 13 16
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 1 up
+  d008 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 4 9 12 13 16 1 2 3 5 6 7 8 10 11 14 15 0
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 1 up
+  d009 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 1 0 15 14 11 10 8 7 6 5 3 2
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 1 down
+  d010 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 1 0 15 14 11 10 8 7 6 5 3 2 16 13 12 9 4
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 1 down
+  d011 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 16 13 12 9 4 1 0 15 14 11 10 8 7 6 5 3 2
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 1 down
+  d012 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 2 3 5 6 7 8 10 11 14 15 0 1
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 2 up
+  d013 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 2 3 5 6 7 8 10 11 14 15 0 1 4 9 12 13 16
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 2 up
+  d014 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 4 9 12 13 16 2 3 5 6 7 8 10 11 14 15 0 1
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 2 up
+  d015 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 2 1 0 15 14 11 10 8 7 6 5 3
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 2 down
+  d016 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 2 1 0 15 14 11 10 8 7 6 5 3 16 13 12 9 4
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 2 down
+  d017 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 16 13 12 9 4 2 1 0 15 14 11 10 8 7 6 5 3
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 2 down
+  d018 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 3 5 6 7 8 10 11 14 15 0 1 2
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 3 up
+  d019 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 3 5 6 7 8 10 11 14 15 0 1 2 4 9 12 13 16
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 3 up
+  d020 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 4 9 12 13 16 3 5 6 7 8 10 11 14 15 0 1 2
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 3 up
+  d021 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 3 2 1 0 15 14 11 10 8 7 6 5
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 3 down
+  d022 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 3 2 1 0 15 14 11 10 8 7 6 5 16 13 12 9 4
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 3 down
+  d023 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 16 13 12 9 4 3 2 1 0 15 14 11 10 8 7 6 5
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 3 down
+  d024 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 5 6 7 8 10 11 14 15 0 1 2 3 4 9 12 13 16
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 4 up
+  d025 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 4 9 12 13 16 5 6 7 8 10 11 14 15 0 1 2 3
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 4 up
+  d026 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 10 11 14 15 0 1 2 3 5 6 7 8
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 9 up
+  d027 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 10 11 14 15 0 1 2 3 5 6 7 8 9 12 13 16 4
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 9 up
+  d028 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 9 12 13 16 4 10 11 14 15 0 1 2 3 5 6 7 8
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 9 up
+  d029 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 8 7 6 5 3 2 1 0 15 14 11 10 9 4 16 13 12
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 9 down
+  d030 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 9 4 16 13 12 8 7 6 5 3 2 1 0 15 14 11 10
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 9 down
+  d031 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 10 11 14 15 0 1 2 3 5 6 7 8 12 13 16 4 9
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 10 up
+  d032 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 12 13 16 4 9 10 11 14 15 0 1 2 3 5 6 7 8
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 10 up
+  d033 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 10 8 7 6 5 3 2 1 0 15 14 11
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 10 down
+  d034 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 10 8 7 6 5 3 2 1 0 15 14 11 9 4 16 13 12
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 10 down
+  d035 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 9 4 16 13 12 10 8 7 6 5 3 2 1 0 15 14 11
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 10 down
+  d036 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 11 14 15 0 1 2 3 5 6 7 8 10
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 11 up
+  d037 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 11 14 15 0 1 2 3 5 6 7 8 10 12 13 16 4 9
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 11 up
+  d038 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 12 13 16 4 9 11 14 15 0 1 2 3 5 6 7 8 10
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 11 up
+  d039 latin          ab cd ef gh ijk lm no pq rs tuvw xy z  places 11 10 8 7 6 5 3 2 1 0 15 14
+       Latin in pairs on the twelve written places, the special ones empty, going round the row from place 11 down
+  d040 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 11 10 8 7 6 5 3 2 1 0 15 14 9 4 16 13 12
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 11 down
+  d041 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 9 4 16 13 12 11 10 8 7 6 5 3 2 1 0 15 14
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 11 down
+  d042 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 14 15 0 1 2 3 5 6 7 8 10 11 12 13 16 4 9
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 12 up
+  d043 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 12 13 16 4 9 14 15 0 1 2 3 5 6 7 8 10 11
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 12 up
+  d044 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 11 10 8 7 6 5 3 2 1 0 15 14 12 9 4 16 13
+       latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 12 down
+  d045 latin          a b ckq d e fp g h ijy l m n o r sxz t uvw  places 12 9 4 16 13 11 10 8 7 6 5 3 2 1 0 15 14
+       latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 12 down
+
+axis e: 17 orders
+  e000 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 4 9 12 13 16 0 1 2 3 5 6 7 8 10 11 14 15
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 0 up
+  e001 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 16 13 12 9 4 0 15 14 11 10 8 7 6 5 3 2 1
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 0 down
+  e002 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 4 9 12 13 16 1 2 3 5 6 7 8 10 11 14 15 0
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 1 up
+  e003 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 16 13 12 9 4 1 0 15 14 11 10 8 7 6 5 3 2
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 1 down
+  e004 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 4 9 12 13 16 2 3 5 6 7 8 10 11 14 15 0 1
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 2 up
+  e005 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 16 13 12 9 4 2 1 0 15 14 11 10 8 7 6 5 3
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 2 down
+  e006 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 4 9 12 13 16 3 5 6 7 8 10 11 14 15 0 1 2
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 3 up
+  e007 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 16 13 12 9 4 3 2 1 0 15 14 11 10 8 7 6 5
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 3 down
+  e008 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 4 9 12 13 16 5 6 7 8 10 11 14 15 0 1 2 3
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 4 up
+  e009 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 9 12 13 16 4 10 11 14 15 0 1 2 3 5 6 7 8
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 9 up
+  e010 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 9 4 16 13 12 8 7 6 5 3 2 1 0 15 14 11 10
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 9 down
+  e011 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 12 13 16 4 9 10 11 14 15 0 1 2 3 5 6 7 8
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 10 up
+  e012 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 9 4 16 13 12 10 8 7 6 5 3 2 1 0 15 14 11
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 10 down
+  e013 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 12 13 16 4 9 11 14 15 0 1 2 3 5 6 7 8 10
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 11 up
+  e014 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 9 4 16 13 12 11 10 8 7 6 5 3 2 1 0 15 14
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 11 down
+  e015 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 12 13 16 4 9 14 15 0 1 2 3 5 6 7 8 10 11
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 12 up
+  e016 latin          a e ijy o uvw b ckq d fp g h l m n r sxz t  places 12 9 4 16 13 11 10 8 7 6 5 3 2 1 0 15 14
+       latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 12 down
+
+the cost, core-hours by text (seconds a member on one core eight 65, four 115, zl_a 160, zl_b 220; a part also reads its first member's planted text, every 25th part runs the battery on it, 420 s):
+  eight: 117 in 278 parts of 22 members, the lines 0 to 277 of the job file
+  four: 214 in 510 parts of 12 members, the lines 278 to 787 of the job file
+  zl_a: 309 in 764 parts of 8 members, the lines 788 to 1551 of the job file
+  zl_b: 454 in 1223 parts of 5 members, the lines 1552 to 2774 of the job file
+  together 1094

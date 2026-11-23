@@ -1,0 +1,3 @@
+a000 k5 core four: {"best": -4.0349, "null": -4.0654, "above_null": 0.0304, "above_starts": 0.0119, "at_best": 35, "starts": 40, "symbols": 1577, "found": false, "battery": null, "read": null, "seconds": 111}
+a000 k5 core zl_a: {"best": -4.2237, "null": -4.2467, "above_null": 0.023, "above_starts": 0.0001, "at_best": 2, "starts": 2, "symbols": 13599, "found": false, "battery": null, "read": null, "seconds": 158}
+a000 k5 core zl_b: {"best": -4.1168, "null": -4.167, "above_null": 0.0501, "above_starts": 0.0015, "at_best": 2, "starts": 2, "symbols": 29558, "found": false, "battery": null, "read": null, "seconds": 213}

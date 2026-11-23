@@ -1,0 +1,11 @@
+autokey_orders check (i) on eight core; prediction: every planted order found, its letters back, the battery reads it
+  d000 k 13: best -4.4599, null -5.3477, above the null +0.8878, at the best level 9 of 10; found True; letters back 1.000
+      battery C z +5.3, d2 0.73 (z +0.7), E 0.42 (z +0.9); test A ofr
+      reads in g n cl ia r n cn nte n ta pt i l i a e r c i c i t t rr e c r e t t lr e c r e tn r t l a ri r t nt i lir r it e li a
+      the solver is r s n mi at s n s sue sua oui mi a et n in iu ut te n t euum te n te u s tum a titus u i mitti u emi a et ne te r imi; 379 s
+      Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 up
+  d001 k 2: best -4.8859, null -5.3650, above the null +0.4791, at the best level 4 of 10; found True; letters back 0.985
+      battery C z +1270.3, d2 0.61 (z -0.8), E 0.66 (z +10.7); test A mhg
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u; 421 s
+      latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 up

@@ -1,0 +1,11 @@
+autokey_orders check (i) on eight core; prediction: every planted order found, its letters back, the battery reads it
+  c000 k 7: best -4.9030, null -5.3976, above the null +0.4946, at the best level 7 of 10; found True; letters back 0.974
+      battery C z +155.6, d2 0.64 (z -3.7), E 0.66 (z +50.1); test A ofr
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u; 427 s
+      latin, latin17, the vowels a e i o u first, then the consonants
+  c001 k 11: best -4.8868, null -5.3807, above the null +0.4939, at the best level 6 of 10; found True; letters back 0.969
+      battery C z +136.9, d2 0.61 (z -4.0), E 0.65 (z +8.2); test A mhg
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u; 475 s
+      latin, latin17, the commonest class first

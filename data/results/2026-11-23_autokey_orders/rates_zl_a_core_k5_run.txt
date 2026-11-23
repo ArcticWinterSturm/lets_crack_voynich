@@ -1,0 +1,4 @@
+zl_a core, k 5: 13599 symbols of 64; 8 starts a seed
+  seed 0: the true table -5.4063; 6 of 8 starts at its level; best -5.4047, median -5.4047; 271 s
+  seed 1: the true table -5.4058; 8 of 8 starts at its level; best -5.4043, median -5.4043; 327 s
+share 14/16 = 0.875: 2 starts for a chance of 0.95

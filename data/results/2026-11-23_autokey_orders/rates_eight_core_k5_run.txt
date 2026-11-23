@@ -1,0 +1,6 @@
+eight core, k 5: 3815 symbols of 46; 16 starts a seed
+  seed 0: the true table -4.8865; 10 of 16 starts at its level; best -4.8834, median -4.8835; 71 s
+  seed 1: the true table -4.8859; 8 of 16 starts at its level; best -4.8830, median -5.0871; 76 s
+  seed 2: the true table -4.8868; 6 of 16 starts at its level; best -4.8845, median -5.3377; 85 s
+  seed 3: the true table -4.8837; 7 of 16 starts at its level; best -4.8808, median -5.3351; 78 s
+share 31/64 = 0.484: 5 starts for a chance of 0.95

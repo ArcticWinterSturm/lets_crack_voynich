@@ -1,0 +1,17 @@
+autokey_orders check (iii) on eight core; prediction: nothing found
+  a006 k 3: best -5.3701, null -5.3727, above the null +0.0026, at the best level 10 of 10; found False; 61 s
+      latin17 with j a letter of its own, h dropped, p > f
+  b001 k 5: best -5.3695, null -5.3704, above the null +0.0009, at the best level 10 of 10; found False; 64 s
+      italian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  c000 k 7: best -5.3913, null -5.3913, above the null -0.0000, at the best level 10 of 10; found False; 59 s
+      latin, latin17, the vowels a e i o u first, then the consonants
+  c001 k 11: best -5.3762, null -5.3803, above the null +0.0040, at the best level 10 of 10; found False; 60 s
+      latin, latin17, the commonest class first
+  d000 k 13: best -5.3348, null -5.3374, above the null +0.0027, at the best level 10 of 10; found False; 61 s
+      Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 up
+  d001 k 2: best -5.3652, null -5.3688, above the null +0.0036, at the best level 10 of 10; found False; 59 s
+      latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 up
+  d002 k 9: best -5.3927, null -5.3916, above the null -0.0011, at the best level 10 of 10; found False; 60 s
+      latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 0 up
+  e000 k 16: best -5.3626, null -5.3686, above the null +0.0060, at the best level 10 of 10; found False; 61 s
+      latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 0 up

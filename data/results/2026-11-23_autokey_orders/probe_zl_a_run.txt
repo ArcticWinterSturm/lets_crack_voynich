@@ -1,0 +1,2 @@
+autokey_orders autokey_orders/1 registration c73b6719257e49f0; part 788/2775: 1 members
+a000 k1 core zl_a: {"best": -4.2231, "null": -4.2427, "above_null": 0.0197, "above_starts": 0.0012, "at_best": 2, "starts": 2, "symbols": 13599, "found": false, "battery": null, "read": null, "planted": {"best": -5.4081, "null": -5.9314, "above_null": 0.5232, "above_starts": 0.0, "at_best": 2, "starts": 2, "symbols": 13599, "found": true, "battery": null, "read": null, "back": 0.988}, "seconds": 248}
