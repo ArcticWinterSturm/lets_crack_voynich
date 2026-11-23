@@ -1,0 +1,6 @@
+The highest pieces of untwist_tongues against two nulls of six draws each: the words of every line in another order (the family's null),
+and the words dealt only among the places that have the same turn of the wheel (a word keeps its turns, loses its neighbours).
+front,ending one.sum.page.11@a+one.sum.page.6@b navarro: text -6.7582; the words of a line shuffled -6.6114 (-6.7541 to -6.4248); the words dealt among the places of the same turn -6.5504 (-6.6443 to -6.4300); planted -5.6242, back 1.000
+front,ending one.sum.page.6@a+one.sum.page.11@b latin: text -6.3616; the words of a line shuffled -6.5117 (-6.6390 to -6.3592); the words dealt among the places of the same turn -6.5033 (-6.6402 to -6.1721); planted -5.7968, back 1.000
+front,ending one.sum.line.6@a+one.sum.line.3@b venetian: text -6.4417; the words of a line shuffled -6.4819 (-6.5661 to -6.4092); the words dealt among the places of the same turn -6.4385 (-6.4900 to -6.3875); planted -5.5932, back 1.000
+high,end q.sum.page.1@a+q.sum.page.16@b latin: text -5.8048; the words of a line shuffled -5.7957 (-5.9033 to -5.7238); the words dealt among the places of the same turn -5.8247 (-5.8899 to -5.7034); planted -5.2099, back 1.000

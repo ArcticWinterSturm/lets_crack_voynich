@@ -1,0 +1,649 @@
+untwist_tongues untwist_tongues/1: 73276 pieces of 73276 in 1451 checkpoints, 0 unfinished
+
+language        pieces   planted back   above the better null: median, most   at the margin   planted above its text's score
+latin            33652     21760        +0.0040, +0.2897               83
+italian           1524      1062        +0.0048, +0.3058               11
+italianmed        1524      1074        +0.0029, +0.2750                9
+northitalian      1524       998        +0.0010, +0.2495                7
+venetian          1524      1068        +0.0045, +0.2875               10
+lombard           1524      1062        +0.0027, +0.1930                7
+lombardapoc       1524      1036        +0.0051, +0.2094                1
+ligurianapoc      1524      1069        +0.0057, +0.2696                9
+piedmontese       1524       940        +0.0023, +0.1739                3
+sicilian          1524      1056        +0.0023, +0.3268                9
+sardinian         1524       983        +0.0007, +0.2703                7
+friulian          1524       841        +0.0014, +0.1284                0
+romansh           1524       433        -0.0027, +0.1426                0
+francoitalian     1524      1015        +0.0005, +0.2924               10
+occitan           1524      1020        -0.0010, +0.2991                9
+catalan           1524       959        -0.0025, +0.2180                5
+castilian         1524      1052        +0.0078, +0.2378               12
+aragonese         1524      1065        +0.0079, +0.2876               14
+leonese           1524      1039        +0.0077, +0.2748               14
+navarro           1524      1042        +0.0046, +0.3535               14
+portuguese        1524      1079        +0.0025, +0.2466               11
+ofr               1524      1025        +0.0025, +0.2674               12
+frm               1524       929        -0.0040, +0.2149                6
+mhg               1524       888        -0.0002, +0.2214                5
+enhg              1524       724        -0.0047, +0.1537                2
+mnd               1524      1081        +0.0041, +0.2192               15
+mdu               1524      1099        +0.0013, +0.2304               10
+
+latin: the pieces by the text above the better of its nulls (planted text came back)
+  high,end q.sum.page.1@a+q.sum.page.16@b latin                      +0.2897  back 1.000  test A sardinian z +1.8, C z +2.1, E 0.49
+      rido li tu mhre muti te th meti nhdoge ge runf nodf re rs ra ci tc us ar te rs se st ar snur sn oc ec cn fr um tast ot iu ot st enac en om fd bm gfhh hg go ghbh
+  front,ending one.sum.page.6@a+one.sum.page.11@b latin              +0.2852  back 1.000  test A latin z +5.1, C z +5.9, E 0.46
+      uces tl an timo ntie mb df ggdb fcoman ii ulem aisu ne ma re ld hg oc am uu ie te mf db gfdb hd er as us ma ra mfdb hl hm ir ol asti uf ti na mg bfdd gs el eria
+  core,ending last_place.last.line.10@a+last_place.last.line.14@b latin +0.2739  back 1.000  test A occitan z +3.5, C z +0.7, E 0.44
+      omif om en aaaf goti on em lind fucrdl ot rmrr entt eu ur en ic ur en am ag in em lc fr afes an is en en os an entc ul en it hr ibtt uh ol ol it rmer el on imtb
+  start,end ends_y.sum.page.14@a+ends_y.sum.page.3@b latin           +0.2620  back 1.000  test A sicilian z +3.9, C z +74.8, E 0.45
+      usfh gr se romi rfme la fg hgfc bcgcdd db orom acom an ai iu re rb hh om or sn ti si uu mglb dc bc an oe me lh mgcg af lc bd dm unom an iu ro lo dddb hh fs inai
+  start,end one.sum.line.1@a+one.sum.line.8@b latin                  +0.2334  back 1.000  test A sicilian z +5.5, C z +296.1, E 0.42
+      ionf is tu ffre geba to ni cnig lamoem au atis inef at te re de bc cd as ug ta af gt li mobn cc bc hr it ut fa rrsu te rt ma nc olci md ct iu ar dera ru do lnhe
+  front,ending one.sum.line.6@a+one.sum.line.14@b latin              +0.2265  back 1.000  test A latin z +3.5, C z +15.6, E 0.41
+      inat ds in anta uure ce bh ciri adoueh us inor aett ll gs ro ct ia id ol fu ut uu ui cu ragi ca fd in ar us at recr li md fo do ifed fn is au us tune ra fe bddn
+  core,ending one.sum.line.16@a+one.sum.line.16@b latin              +0.2256  back 1.000  test A latin z +7.5, C z +9.7, E 0.48
+      erba bs ta aclh sbut it fi robo lhrdma fo ngna temf it in et de di oh um mh ga rn el er umfi ni sf as ds du mu odar eg da gh mf obic us na tu id ibet er fr lotu
+  front,ending one.sum.page.13@a+one.sum.page.4@b latin              +0.2225  back 1.000  test A latin z +3.4, C z +22.0, E 0.51
+      omas tn ar hibb figf cc ho cebg locore sh rsua lena mt ue su ms eu im ts ol cl ob bb gh ctrf db la st so em me tmmm en us hn od gbid ic od hc ff dtri go nf uilo
+  core,ending one.sum.line.1@a+one.sum.line.14@b latin               +0.2206  back 1.000  test A navarro z +2.7, C z +5.7, E 0.36
+      ensf lu et toil inub en dd auda nrdabh en ttre eetu ee al in ib ce nr ed sf ot us ih ri ceda ne ns mi ru mo am aheo ai il li ns nmco tu rt em et unub ii di dtif
+  high,end last_place.last.line.8@a+last_place.last.line.5@b latin   +0.2142  back 1.000  test A latin z +3.2, C z +8.7, E 0.47
+      ones al im aliu stle su iu mcbg fghfgm or tcob eoua od in er ei in as is al eu eo mn cm amen am at uf em st am etui te oa sa ob elua al es es ea tcom er em enuu
+  core,ending last_place.last.page.11@a+last_place.last.page.14@b latin +0.2119  back 1.000  test A catalan z +2.6, C z +8.1, E 0.45
+      imon ir em oler mftg om el reba lihels bf socf untn nm st um ic st an ed oe om ul re da arus am os os em os am entc sr nd an cf irtn gn el el in sonf ul em intl
+  start,end ends_y.sum.page.3@a+ends_y.sum.page.3@b latin            +0.2055  back 1.000  test A latin z +6.3, C z +75.5, E 0.50
+      etof lm es fmnl fbna ri lu sflg oflurf rg ecat eric ef et gi ns no su bg of ht fl go eb nire ru md es is fa da duri na le mh st hsic es gl ni ro lemg lc in grac
+
+italian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.7@a+one.sum.page.10@b italian            +0.3058  back 1.000  test A venetian z +5.6, C z +33.9, E 0.45
+      farb dh hg fhhm dgsf gn er gnos gmhrec us osgn inoc uu it re na re ma ba mg bs bh bd hr gddf as er ic tr oi tt ntio me ne sa fa ndlh de bs hl gm hddl ob al giac
+  front,ending one.sum.page.10@a+one.sum.page.7@b italian            +0.2518  back 1.000  test A ligurianapoc z +4.6, C z +17.0, E 0.39
+      fimo li cc sinu esun os an olec arefuc of gfdt hfom bh ho md fo me fi nr re sa ss ac en onbc id od dg hb fb mo mmhi ni fo co no eeta ro sa ee ac inbf or ug dnum
+  front,ending one.sum.page.9@a+one.sum.page.8@b italian             +0.1960  back 1.000  test A italian z +5.4, C z +23.2, E 0.45
+      utgm fm gs hgbg mfre ta ru tuta aubman ed emgm felf ma lb si rr iu tt or bd mb hc le so ttiu it es dd bm sf sb lfic et nc fm os hmsb bo hf mo lc ctic tm en ghmf
+  front,ending one.sum.page.13@a+one.sum.page.4@b italian            +0.1955  back 1.000  test A venetian z +5.8, C z +10.8, E 0.45
+      stum sm gf idbg sbfh th hs bonh fbcato ni fana nuta tn nr oe al om ot ac ul dd bf gs ch bsla di ca ao fo er tr maem an un am ec hgsc hd bm dl fh hsli li cu numg
+  front,ending one.sum.page.6@a+one.sum.page.11@b italian            +0.1881  back 1.000  test A leonese z +4.5, C z +3.5, E 0.41
+      ocms hd hg dmhh rfci hg li orco angtas eh gtmh gdld bo da lo nr ul ec oh bt bt bg si nn ocau id id ab mf hf na roas ia nc uc ib hgdl mo bi do ri ucas ub eb mhth
+  front,ending one.sum.page.3@a+one.sum.page.3@b italian             +0.1804  back 1.000  test A latin z +3.2, C z +6.3, E 0.48
+      umod cb ri mene reim be dg insu ctabgd us cslo rfci sc if it od ur um es co hb hf dl gm imgd on mo mg ra st nf iedr ec cd fn ta roub ng hc bm ac amgs fh mh ldfo
+  front,ending one.sum.line.14@a+one.sum.line.10@b italian           +0.1692  back 1.000  test A sicilian z +3.5, C z +83.1, E 0.39
+      edor mc os enta seta dg mt dglr gomiul en onen oier rs ne se cu hi be ec oa si ac sa ln talu di gg as in re er necr ra nl go go uhig he ge ou ae seta sm ba molo
+  front,ending one.sum.line.10@a+one.sum.line.16@b italian           +0.1642  back 1.000  test A catalan z +2.6, C z +13.0, E 0.40
+      lesi go ta rngu ntsa fo es lcad esguml nt arfi rant ii cu ad la md ls le ta ee ni nc gn aogs ld ic br it te ro ouae nn ed ac hc esos te st ra na ctia an oc occu
+  front,ending one.sum.line.1@a+one.sum.line.2@b italian             +0.1635  back 1.000  test A sicilian z +4.9, C z +6.7, E 0.40
+      tomi ma ma ibdb ulof rb nn arfr eoalro ti ntio lhnf na rt ic us ol uu bi nh ie nb ut ro eugl al el dn co no if ndif cs ei ur or tege co mo la nt ulef ic uc fles
+  front,ending one.sum.line.9@a+one.sum.line.9@b italian             +0.1600  back 1.000  test A italian z +8.0, C z +20.2, E 0.44
+      amru es ir octg uead lr gb fdmr fbfohs as enad eten an oe ui te lu li ad eh os an uh la lofo fu re eh rn ic oi afor sa un to lu hrgt rt in er ar uetd uh to ghlu
+  front,ending one.sum.line.11@a+one.sum.line.12@b italian           +0.1583  back 1.000  test A venetian z +6.0, C z +1.6, E 0.43
+      tega fe re edal ufir ef cb onbi acuneu mu rita ridr fe rs um al un nu to rr ri tl us uf igom on in db sa ea er tsfr im cc ac ic niau so fa re ts ufar ul em cdel
+  front,ending one.sum.line.1@a+one.sum.line.8@b italian             +0.1493  back 1.000  battery not run
+
+italianmed: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.3@a+one.sum.line.3@b italianmed          +0.2750  back 1.000  test A italianmed z +3.7, C z +27.9, E 0.47
+      eild sn er erfr iser ia lc nhnb cmsubi en etot aebt es ia ib ue ni ch et al ed or ic ue fong ni te rh sd gt es elma im ut so ni gtai ri su af od fsur il fe cmrd
+  front,ending one.sum.page.14@a+one.sum.page.3@b italianmed         +0.2127  back 1.000  test A italian z +3.6, C z +4.7, E 0.42
+      sidh fg hb dbfu mbrr ur gf bhuh anufhh bc artl gssi li fi is sg dg ai te nu rd de ti lh bmnt er si la ac ag ii cifu ma ss nb ne sutt ne db mh tr omnc bd if tfis
+  front,ending one.sum.page.6@a+one.sum.page.6@b italianmed          +0.2014  back 1.000  test A italian z +4.1, C z +3.9, E 0.46
+      boca ar dn unts ibag la rg lice finema fd bfif asis im oe mo fg sd uo if gs hb hn of fe ltno sl ul es tc ac ae fcln hc no gt is amem of he la su stno co ns inum
+  front,ending one.sum.line.12@a+one.sum.line.12@b italianmed        +0.1974  back 1.000  test A sicilian z +3.5, C z +4.8, E 0.41
+      obri be sn fosa dere go ge rote afusbm oi onbn late le ni id ef eo la oc an mi ni da hd mous ro ed fl rl su fu biha ut to es nd adir hi ci le na sele id ia isno
+  front,ending one.sum.page.4@a+one.sum.page.13@b italianmed         +0.1803  back 1.000  test A venetian z +2.9, C z +10.3, E 0.44
+      elod is im ruon lorr un ce melu rifilu si rgfi legg mg di mg df bh fl ed nr ul uo su ci mera dt so nu so me ii dmem fh hf ur es occt il uo ou au cerc ta lc fbdb
+  front,ending one.sum.line.11@a+one.sum.line.12@b italianmed        +0.1762  back 1.000  test A venetian z +2.9, C z +5.2, E 0.43
+      tadg di al toad ifos ei cc olgu econca re rara easu fe si lb ud ih co in sl ic at id gc abon oh ec fu sc re ta istt am oh ud lu ciln ta ig eu ao efes lb tf luaf
+  front,ending one.sum.line.12@a+one.sum.line.11@b italianmed        +0.1720  back 1.000  test A northitalian z +4.5, C z +1.9, E 0.44
+      omus ti en isca sini fi ha dgra turrug el ifgi cmif ii sa tu re du no rf un ef mn se fi moct du tu tc is ss ii mica ng ru bo et tbeu is sa co ms miii te me mrte
+  front,ending one.sum.page.11@a+one.sum.page.11@b italianmed        +0.1638  back 1.000  test A navarro z +3.0, C z +7.4, E 0.44
+      nomf as fa nclt ocis fa rd arsh ocagfe mo muaf ilec dl ru br ur co lo ol ge st af tb gu afog ds gu ng um go su ousd da ga su dl moun le al da ra sfom hf ti aart
+  front,ending one.sum.line.6@a+one.sum.line.12@b italianmed         +0.1511  back 1.000  test A italianmed z +4.7, C z +58.9, E 0.41
+      lere nd on obng iraa ce fa faiu eofesc lf umic osac sn ar te fa ie bi ac at ir ib ii lu tole fe ul om um gd od enod ra fr fa le nece an ud or im erfa te oo msti
+  front,ending one.sum.line.12@a+one.sum.line.2@b italianmed         +0.1421  back 1.000  battery not run
+  front,ending one.sum.line.15@a+one.sum.line.13@b italianmed        +0.1344  back 1.000  battery not run
+  front,ending one.sum.line.3@a+one.sum.line.10@b italianmed         +0.1273  back 1.000  battery not run
+
+northitalian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.13@a+one.sum.page.13@b northitalian      +0.2495  back 1.000  test A northitalian z +3.0, C z +65.1, E 0.48
+      nece sh mb laac icht hg dl berl seramh le mteb ctit er ar en ai fi de lu mf gc lc on ds becl de ci lo gt ib er hmbl hn fa do mh odgb mm ld is on tecm bb ca eulh
+  front,ending one.sum.line.5@a+one.sum.line.7@b northitalian        +0.2166  back 1.000  test A northitalian z +4.5, C z +8.6, E 0.39
+      uene di la isol amsd on rf fett efogio ma scui cuds ca us am ol og ff ur ca ii ue al ss erfb fg er sf ce si iu alcu eg fg of re buei dc se ca ul imod ar ah rtal
+  front,ending one.sum.line.9@a+one.sum.line.2@b northitalian        +0.2013  back 1.000  test A castilian z +2.9, C z +4.3, E 0.39
+      dena nn oe sear eraa oi lm lmom hlloss ca naeo intn aa fc cm ur il ad tu tu sb hs eo hr foin ll ie sf sr bb so fosi un on id hd cfoh ll ou ir hs drla ch os hmfe
+  front,ending one.sum.page.16@a+one.sum.page.1@b northitalian       +0.1737  back 1.000  test A venetian z +3.4, C z +5.7, E 0.42
+      nadi ni uc iuel osir uh dt galb lifgso ci nolc onnr ai tm gg dm mt fa iu nl im tr el dt ggbb de da mu in os am bter gg du ru si rrss as tg hb fb fgbh re so lore
+  front,ending one.sum.line.5@a+one.sum.line.10@b northitalian       +0.1694  back 1.000  test A northitalian z +3.4, C z +2.4, E 0.42
+      deha nu am ahhh oued or si tiii toseaf do namc auns id al sn tl st uo nc le lc om on di sbia tt ta ro ld lf ar obim ob sh or ft esta lt iu ag of aund sn ee aier
+  front,ending one.sum.line.14@a+one.sum.line.13@b northitalian      +0.1616  back 1.000  test A northitalian z +2.4, C z -3.5, E 0.35
+      feui ls cm fmre diso be at hlch budest te usam soad em ti dn in ue mb eg sn ni og dn ha rofo he eu em gs gi fa bola nc ru ui sr rbio co la si og ciso df no dlfr
+  front,ending one.sum.line.12@a+one.sum.line.7@b northitalian       +0.1531  back 1.000  test A italian z +2.9, C z +3.3, E 0.37
+      sona nt et ehef olio as on mclc hemlao fo nari elch or ig uc mo le ee ru ci nf ob of ra udee me rd gb cl ss ed odes ng ur sa la uilu co ah ef of alco ug mc ocuo
+  front,ending one.sum.page.5@a+one.sum.page.12@b northitalian       +0.1455  back 1.000  battery not run
+  front,ending one.sum.line.4@a+one.sum.line.2@b northitalian        +0.1387  back 1.000  battery not run
+  front,ending one.sum.line.1@a+one.sum.line.9@b northitalian        +0.1370  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.6@b northitalian       +0.1351  back 1.000  battery not run
+  front,ending one.sum.line.5@a+one.sum.line.5@b northitalian        +0.1333  back 1.000  battery not run
+
+venetian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.6@a+one.sum.line.3@b venetian            +0.2875  back 1.000  test A venetian z +5.8, C z +7.7, E 0.43
+      sera di he uego ario du nc slhf hhills ca uadi deli ai is us an cd eg hi ft dg fl ae rl enis sd sn mb tr rm un isfr ed eo il hd cded no la do fr eruo us sc ecar
+  front,ending one.sum.line.11@a+one.sum.line.11@b venetian          +0.2498  back 1.000  test A sicilian z +8.1, C z +8.3, E 0.46
+      elas nt es onic ices fr ti tigi tudimo iu emnf emil an oc ib ua he tu eb eb ol an in uc hrie te hr if rm hb ol oehr om in ga tn thbi no rt eg ac icas ig ur uifi
+  front,ending one.sum.line.15@a+one.sum.line.13@b venetian          +0.1915  back 1.000  test A navarro z +5.4, C z +4.3, E 0.44
+      dale rg hg adln ohec ae rm irfs friuoc da ntac aini od eh un ir ta gr du nf ol oh od us unte ia ir ma lt si ab rcam em ur es ut cuto na rd am of ohuc ud in fsui
+  front,ending one.sum.line.1@a+one.sum.line.10@b venetian           +0.1880  back 1.000  test A venetian z +3.1, C z +2.2, E 0.38
+      selt ra as anfi itor he cd usbc emuiua lo alri aenb ao if sf un uo ma ia nd it im in fc smui uo de sb rb gl al ofam ii ib ot fs cfem no ru ag is stor si st ecsb
+  front,ending one.sum.line.8@a+one.sum.line.14@b venetian           +0.1799  back 1.000  test A portuguese z +2.2, C z +3.2, E 0.40
+      eril gi mi armh olis ra cd ntgo nucabd ed obbi nfor in as ce du fh mc on ln oi us ol ro frth nh lo un fr ni au elfr ae ca de rc ubdo tu fs na ui nlas co te fgei
+  front,ending one.sum.line.14@a+one.sum.line.7@b venetian           +0.1658  back 1.000  test A ligurianapoc z +6.8, C z +1.0, E 0.35
+      toma ni au eala ioum sm ec omoa usstid de rtae rclf le rs is ud in ig ti rb eu at id oa scof on ol rd ed lt et siab eu us se hm hnoi no la rg ar ioum ir eo cuum
+  front,ending one.sum.line.7@a+one.sum.line.8@b venetian            +0.1619  back 1.000  test A sicilian z +3.0, C z +12.9, E 0.40
+      ngra de sc loab nfnu us ba amge imsogi lu chdm slme ch ef ou uf sr ho ni cr an ia nu ss iost ar am ne sh hr la oucc dt ub st ha ogib la ne so io nflu ol no ibnc
+  front,ending one.sum.page.16@a+one.sum.page.1@b venetian           +0.1616  back 1.000  test A venetian z +6.4, C z +5.8, E 0.46
+      ocul an is lstu tasu la bt gdau hcgbin os elso osfo sf le th dg cd oc al sn nn no dc th gcuc em in ef if re me lime tm db fr gf nfof fu nf ra mc dcum hn ur slat
+  core signs.last.line.10 venetian                                   +0.1521  back 1.000  test A navarro z +1.5, C z +4.6, E 0.33
+      ir l m ag lt a g la uob a sm ai t m l f c g f a u u u m ie i d m e m l ie h o i a se c u r f os l u se c ane u ed i so c ar i o fi ga s b d c b o i a ea eu hb r
+  front,ending one.sum.line.10@a+one.sum.line.13@b venetian          +0.1505  back 1.000  test A navarro z +3.6, C z -0.4, E 0.42
+      rini nb ti agsg onol ic rc fsch rucaam so lcne ltom ol lt ee rm er id al dr ed ut ou ec uefi fr ot uc oe mg am fiue su hf os is cdid ai on ll ut enll er fu esrb
+  front,ending one.sum.line.4@a+one.sum.line.4@b venetian            +0.1426  back 1.000  battery not run
+  front,ending one.sum.line.2@a+one.sum.line.8@b venetian            +0.1394  back 1.000  battery not run
+
+lombard: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.1@a+one.sum.line.1@b lombard             +0.1930  back 1.000  test A frm z +2.4, C z +2.0, E 0.45
+      tofi an ta codo ifos ie rt umif mcteig dh amcl uria ni ol th nu hn dc li bn da lb ig no aild un ue mb as dc cu emas to om in dh nbnd si al ue lu efas te rt efer
+  front,ending one.sum.line.14@a+one.sum.line.3@b lombard            +0.1821  back 1.000  test A lombard z +5.5, C z +20.3, E 0.54
+      alcn cf ar inti eeat tf ra fcni safulb al efas imon ot as si fa ti la al oe el er ea fu safo fi ro un on if if esie af tc de rc lgra ol as it er fett st ee rcss
+  front,ending one.sum.line.15@a+one.sum.line.15@b lombard           +0.1743  back 1.000  test A lombard z +4.9, C z +11.8, E 0.47
+      tara ro du nulc fhsu mh hb gtec udiraf le fema mtfd gb eb ad id hd od si li ce ga fc at mohl gd hc le fh si no gomt ao at es hc bdhg fu se ma gl ghau ad ic utao
+  front,ending one.sum.line.15@a+one.sum.line.13@b lombard           +0.1732  back 1.000  test A lombard z +2.4, C z +1.2, E 0.39
+      taro li fa roco iaco id hr snon urhesr da alla deno fl le le ra nf os ni fo ro cu io sf uest sf sf dl cu iu ro resi ad ur er sn omes ti go de ce hano lt id anou
+  front,ending one.sum.line.1@a+one.sum.line.16@b lombard            +0.1674  back 1.000  test A latin z +6.5, C z +2.3, E 0.53
+      ambm un at arse lani se nu ncna sitodg an osan omun et ia aa li to di en ed al et lo no sefa no rc es os al al asel si ls si no dgso ch ut ol es aasi an le rblt
+  front,ending one.sum.line.5@a+one.sum.line.8@b lombard             +0.1554  back 1.000  test A castilian z +2.3, C z +6.3, E 0.41
+      rist ch ob eeun rbdc ue no uuon ofigos lo ehes sded mr sa rs od rr ah re sg mo de rs te aate ur nd db ht ca es stoi ua re fn od fmne ce mh se du abac rf ec iatl
+  front,ending one.sum.page.1@a+one.sum.page.16@b lombard            +0.1529  back 1.000  test A lombard z +2.4, C z +7.4, E 0.43
+      fust la ri iscm umas ul dd hbgc nargnu re ritt sfus uf om an cd de lu iu ll uu im od um hemb dc no mu rf ul am uhhm gh no hu du uutl lf in ub og gemh he ra tuia
+  front,ending one.sum.page.9@a+one.sum.page.8@b lombard             +0.1444  back 1.000  battery not run
+  front,ending one.sum.line.6@a+one.sum.line.6@b lombard             +0.1328  back 1.000  battery not run
+  front,ending one.sum.line.5@a+one.sum.line.1@b lombard             +0.1320  back 1.000  battery not run
+  front,ending one.sum.line.9@a+one.sum.line.8@b lombard             +0.1285  back 1.000  battery not run
+  front,ending one.sum.line.12@a+one.sum.line.9@b lombard            +0.1269  back 1.000  battery not run
+
+lombardapoc: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.10@a+one.sum.page.7@b lombardapoc        +0.2094  back 1.000  test A castilian z +4.9, C z +8.8, E 0.42
+      tene sh sr erom oras en ih mgli fosetc ci noso ncen ef of an ii mi ge lu ce uu cd ht fd mmbg lo da lu tt in if odgb bd fg le li nuut tr ct es ob gmbb gh se sicu
+  front,ending one.sum.line.4@a+one.sum.line.13@b lombardapoc        +0.1380  back 1.000  battery not run
+  front,ending one.sum.line.12@a+one.sum.line.5@b lombardapoc        +0.1294  back 1.000  battery not run
+  front,ending one.sum.line.4@a+one.sum.line.4@b lombardapoc         +0.1264  back 1.000  battery not run
+  front,ending one.sum.page.12@a+one.sum.page.5@b lombardapoc        +0.1262  back 1.000  battery not run
+  front,ending one.sum.page.8@a+one.sum.page.9@b lombardapoc         +0.1229  back 1.000  battery not run
+  front,ending one.sum.page.15@a+one.sum.page.2@b lombardapoc        +0.1227  back 1.000  battery not run
+  front,ending one.sum.line.7@a+one.sum.line.14@b lombardapoc        +0.1144  back 1.000  battery not run
+  front,ending one.sum.page.6@a+one.sum.page.11@b lombardapoc        +0.1108  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.15@b lombardapoc       +0.1065  back 1.000  battery not run
+  front,ending one.sum.line.1@a+one.sum.line.3@b lombardapoc         +0.1064  back 1.000  battery not run
+  front,ending one.sum.line.14@a+one.sum.line.8@b lombardapoc        +0.1038  back 1.000  battery not run
+
+ligurianapoc: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.15@a+one.sum.page.2@b ligurianapoc       +0.2696  back 1.000  test A italian z +4.6, C z +17.8, E 0.43
+      erid gh bd fdlh mlni si es inue gtersr it gcld mhld nl to it oe ar or hf dl cg to ru et ieen on ld bl ch fu no eomu or nm sn db hlgb nu to ei ui seem lb hc lbar
+  front,ending one.sum.line.2@a+one.sum.line.15@b ligurianapoc       +0.2006  back 1.000  test A castilian z +4.5, C z +9.0, E 0.49
+      sade di to ston iira nt et emid adotbl ni nere nora ro ti ar os it il tu ts di si in am onar et at lc de de sa tnna rr ed or ar uled ru ta ni si aisa as sn oran
+  front,ending one.sum.line.3@a+one.sum.line.3@b ligurianapoc        +0.1986  back 1.000  test A sicilian z +4.1, C z +9.3, E 0.48
+      dela bl of egmf acer ei tu fbsb fbtiru sa runl etrg og em di fr du mh rt iu ic ar af ai dntu fu de cu id il es adil am tn li sa sude id od ef al ocer dh th dmar
+  front,ending one.sum.line.11@a+one.sum.line.3@b ligurianapoc       +0.1914  back 1.000  test A lombardapoc z +3.0, C z +11.9, E 0.44
+      agms ng of rola fiia lr bm muha dibein af osar ieer er ar fr ga la ui eg it al os fe lt hcba ma uu ut ml ts rt arss em ti ee du imnu no co ia os gila fu to nbdc
+  front,ending one.sum.line.14@a+one.sum.line.14@b ligurianapoc      +0.1789  back 1.000  test A venetian z +6.1, C z +15.6, E 0.43
+      ssef nd ef echt anar oe uh ltgf mdhecn sa imef etof gf bn un lr de sc nd rh an an at te uisa le go nm im gc ec oglc ab uc le go hmto rt ih et ac onur un ti gmba
+  front,ending one.sum.line.3@a+one.sum.line.9@b ligurianapoc        +0.1708  back 1.000  test A ligurianapoc z +2.9, C z +1.2, E 0.38
+      faia ta ie uimr taba oi ls bmgf ufertm ce ecgi noco dg go un to en am mc la re lo tr ar situ bn in uh dg eg ua lrde me su cs ad blum di ga no li aaea uf lr afli
+  front,ending one.sum.line.13@a+one.sum.line.14@b ligurianapoc      +0.1691  back 1.000  test A northitalian z +2.2, C z +1.8, E 0.40
+      elme go es enfe cunu ae rf rdsu mdsdhh eh intr aigi lt uo ca so bb fo an ab es id cb fe feso rb ib br mt st eu tsas sa cc eu cd dafe gu to ae ir sueu ca nd fbcl
+  front,ending one.sum.line.1@a+one.sum.line.5@b ligurianapoc        +0.1585  back 1.000  test A ligurianapoc z +3.4, C z +0.8, E 0.41
+      fene cu eb oaci sbol er hl iida edugoc fi ncoc nmom ma na sf es ss id so nf ss rg sf us aatm is ar mb rt oa on eted oo so et ul dmhn lo mt nb re sbal sd ol uatc
+  front,ending one.sum.line.1@a+one.sum.line.1@b ligurianapoc        +0.1528  back 1.000  test A venetian z +4.5, C z +6.0, E 0.49
+      sade ra lt igem esas oi gm glmu tlgesh re stia ioso rd lc ar gn hi mh su sb ec em em gd aifr gi mo ch nh bd id ogic ar ac tr mu lufb sa ng if ea esas al un mran
+  front,ending one.sum.line.6@a+one.sum.line.14@b ligurianapoc       +0.1418  back 1.000  battery not run
+  front,ending one.sum.line.6@a+one.sum.line.3@b ligurianapoc        +0.1396  back 1.000  battery not run
+  front,ending one.sum.page.7@a+one.sum.page.10@b ligurianapoc       +0.1382  back 1.000  battery not run
+
+piedmontese: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.14@a+one.sum.line.14@b piedmontese       +0.1739  back 1.000  test A navarro z +3.7, C z +16.7, E 0.45
+      siui li nt atod enun ta me sogu mhsenc ls sunt some bu gs ob ln co ac da mi ac fu er ra resi so ar ch me gc ar elac cb bg mi fd odfl te ri so ft ontn oi ui fgrf
+  front,ending one.sum.line.16@a+one.sum.line.1@b piedmontese        +0.1515  back 1.000  test A aragonese z +3.8, C z +8.0, E 0.51
+      enct al ol iisi teor ss fe lane sorimc er esgr omar af os ti ss te mo en os if er tt lu raee le se am af cf ir isel ee ra mo lu sclu ud at oi es sear tr ii iusa
+  front,ending one.sum.line.5@a+one.sum.line.14@b piedmontese        +0.1509  back 1.000  test A francoitalian z +2.0, C z +4.5, E 0.37
+      sore di et cget iatg ii hn futt ufeudm fm ills itcc ag ss fa or em tu sa rs ob ae im or stan fm et bh fr ni cu usae uf ec il th onue ne ca ir ab facg fs od scol
+  front,ending one.sum.line.1@a+one.sum.line.16@b piedmontese        +0.1258  back 1.000  battery not run
+  front,ending one.sum.line.7@a+one.sum.line.7@b piedmontese         +0.1139  back 1.000  battery not run
+  front,ending one.sum.line.8@a+one.sum.line.16@b piedmontese        +0.1115  back 1.000  battery not run
+  front,ending one.sum.line.6@a+one.sum.line.12@b piedmontese        +0.1079  back 1.000  battery not run
+  front,ending one.sum.line.6@a+one.sum.line.7@b piedmontese         +0.1059  back 1.000  battery not run
+  front,ending one.sum.page.9@a+one.sum.page.9@b piedmontese         +0.0994  back 1.000  battery not run
+  front,ending one.sum.line.2@a+one.sum.line.2@b piedmontese         +0.0987  back 1.000  battery not run
+  front,ending one.sum.line.8@a+one.sum.line.2@b piedmontese         +0.0978  back 1.000  battery not run
+  front,ending one.sum.page.12@a+one.sum.page.5@b piedmontese        +0.0963  back 1.000  battery not run
+
+sicilian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.11@a+one.sum.page.6@b sicilian           +0.3268  back 1.000  test A sicilian z +4.5, C z +480.8, E 0.44
+      itet en im aetu enls ua li suth rochmh fi calo bodg ff do am el hg gt uf oc ti rn ia ni sutb ts co lh me dg mo gmhc gm fd gr al alut nl rs lu ce nute fu lu lefg
+  front,ending one.sum.page.13@a+one.sum.page.4@b sicilian           +0.2260  back 1.000  test A venetian z +5.4, C z +18.0, E 0.42
+      ughs us nl ionn afrr ai ra tost rotadi gi mamh rhfd de gm mb dg er ag at oa cu ot ul ie ttro ne la ri bg bc dm cddb bd gt it un atcu ci ou ia ac rtrl lb fh mira
+  front,ending one.sum.page.1@a+one.sum.page.16@b sicilian           +0.1928  back 1.000  test A venetian z +5.7, C z +8.3, E 0.45
+      itel ut af ualr inas au tu lach cosemu dm mhdd fbmh gb hh df bc ad it ec at on ui ni uo lafo ri ci lu fe re dh dcgm bb gs nf on nlur ar uu ia ni saft lu mu dgca
+  front,ending one.sum.line.8@a+one.sum.line.10@b sicilian           +0.1830  back 1.000  test A navarro z +3.5, C z +1.9, E 0.38
+      rilt st an ulif ifom eh er eubs gnuitl ni rani rndc ia og ih of bs hd ri rs nu am ie th tiut es er ab sr sa ul ufcc st ia or es tdil cl st ru am ifrm id eu iuac
+  front,ending one.sum.line.1@a+one.sum.line.14@b sicilian           +0.1773  back 1.000  test A sicilian z +4.9, C z +4.2, E 0.38
+      stno fi in anth shtl fh di tcma rcsirn do iafa flci nf mt at so fc tf si ru la rc sd gm euus tc us gh nl lu ad ldfm it ut ss al obuc co lu fi rl uhal ad lr eiaf
+  front,ending one.sum.line.8@a+one.sum.line.8@b sicilian            +0.1771  back 1.000  test A sicilian z +5.0, C z +4.2, E 0.45
+      uole nu ri cugr arto no ns osnh isamdh ro dibe brnu fe tu ts cu eg en ra fe da dr au no igar og eg mc se he co nudi nl bm il ts ohen hu ne bi dr crto tl am egcb
+  front,ending one.sum.line.10@a+one.sum.line.3@b sicilian           +0.1723  back 1.000  test A sicilian z +3.7, C z +56.6, E 0.40
+      iadu de na oidr foet cu ll aftf flulbm la cduo sece ce si os fr os fh no tt fc ti fs ie habr as fe ib eu bd oe giti al mi tl cs nmhh ra cu sa ti lomt os lr iffn
+  front,ending one.sum.line.8@a+one.sum.line.14@b sicilian           +0.1666  back 1.000  test A sicilian z +2.3, C z +2.6, E 0.37
+      tifo cn mm lede oben uf tg erhh oganol re nfcc lici ca ms ut eu lr ec ia nd ar oe ou to uhos er gt nd ld mu lu uind er ae ub he etuh nu ii lt ot obin ui ie aroe
+  front,ending one.sum.line.2@a+one.sum.line.2@b sicilian            +0.1532  back 1.000  test A latin z +3.7, C z +7.0, E 0.45
+      medi gr in iehm luft el bd ombd cgletf ci ahac arur in li sl el oe mf st nl on id la gr eroc oe ri nh nr hf ia lera uc um is cu gbso rg nr an in sust su es cgir
+  front,ending one.sum.line.10@a+one.sum.line.12@b sicilian          +0.1478  back 1.000  battery not run
+  front,ending one.sum.line.5@a+one.sum.line.5@b sicilian            +0.1451  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.3@b sicilian           +0.1448  back 1.000  battery not run
+
+sardinian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.2@a+one.sum.line.2@b sardinian           +0.2703  back 1.000  test A sardinian z +2.9, C z +33.0, E 0.42
+      adon tc os ales trao lg dn bulo dfcari us olfs tdan en bg br ho li si um om ur ur ti cm enus bi lu us ar bg an erug ro lf ra lt hblu ir ah tc ug trao bo co eghe
+  front,ending one.sum.page.12@a+one.sum.page.5@b sardinian          +0.2231  back 1.000  test A ligurianapoc z +6.0, C z +2.5, E 0.52
+      afgm as ci onis uisu ra ci ceit ricafo hu mgda berg hb bm ed ad es tf at ac su ss ii no cana sg fg bb hf gf fm lgff ed er or um utes cs su no ru sane do mb dono
+  front,ending one.sum.page.8@a+one.sum.page.9@b sardinian           +0.2179  back 1.000  test A aragonese z +3.5, C z +8.4, E 0.46
+      nhud ec io nstr reog si li hdig adeduf ns orud egca ci lg cg lm gl ah as ui ln ni dg fb hhfd bd ns go uu da cg dfff ig ar en al oeri ui no re dl bhfl hc er uosi
+  front,ending one.sum.page.2@a+one.sum.page.15@b sardinian          +0.2094  back 1.000  test A sardinian z +2.7, C z +3.4, E 0.50
+      acod en ad tenm dnud ea de marn rosnmb ca sufg ghcu go fg hs of om ic es bi ei tn sa ne macu ca de da mu hh hg gcfu lm gt hr ob tted bu tn di si bacn mm mo ffml
+  front,ending one.sum.page.13@a+one.sum.page.4@b sardinian          +0.1809  back 1.000  test A sicilian z +3.4, C z +4.4, E 0.44
+      sonu da ni mdud ncos du so sdit usogeg hm amhd amhn ee hf bf fi ge to ro ri co di tc su sdon lt er ig or rb af hggo de se lh rh sida ta dd st lc udon ul in hleg
+  front,ending one.sum.page.9@a+one.sum.page.8@b sardinian           +0.1681  back 1.000  test A ligurianapoc z +4.9, C z +10.7, E 0.44
+      nuch ra mg ccbc bngc fb ms imim imomes on itoo udlf os to tt rt sa mu lh mb dh mu gc gh isan ad us gl ar at ro orfr eo ri do sc cigu na mg cb bg bsaf hc as oorm
+  core signs.last.line.14 sardinian                                  +0.1511  back 1.000  test A mnd z +1.5, C z +2.7, E 0.34
+      at a h tg sd b g rb ilg i ur se u r n a t b u t a r b h ui u r o f n s bu m i o h su f i s a es n i su f tni i an a li u ai c i oe ri l m n r m c n u tu es ho h
+  front,ending one.sum.line.2@a+one.sum.line.15@b sardinian          +0.1449  back 1.000  battery not run
+  front,ending one.sum.line.7@a+one.sum.line.7@b sardinian           +0.1411  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.16@b sardinian         +0.1401  back 1.000  battery not run
+  front,ending one.sum.line.9@a+one.sum.line.2@b sardinian           +0.1354  back 1.000  battery not run
+  front,ending one.sum.line.12@a+one.sum.line.8@b sardinian          +0.1287  back 1.000  battery not run
+
+friulian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.4@a+one.sum.line.16@b friulian           +0.1284  back 1.000  battery not run
+  front,ending one.sum.line.4@a+one.sum.line.10@b friulian           +0.1221  back 1.000  battery not run
+  front,ending one.sum.line.14@a+one.sum.line.8@b friulian           +0.1172  back 1.000  battery not run
+  front,ending one.sum.line.10@a+one.sum.line.14@b friulian          +0.1161  back 1.000  battery not run
+  front,ending one.sum.page.13@a+one.sum.page.4@b friulian           +0.1119  back 1.000  battery not run
+  front,ending one.sum.line.5@a+one.sum.line.12@b friulian           +0.1054  back 1.000  battery not run
+  front,ending one.sum.line.11@a+one.sum.line.12@b friulian          +0.0970  back 1.000  battery not run
+  front,ending one.sum.line.13@a+one.sum.line.9@b friulian           +0.0933  back 1.000  battery not run
+  front,ending one.sum.page.11@a+one.sum.page.6@b friulian           +0.0898  back 1.000  battery not run
+  core signs.last.line.9 friulian                                    +0.0884  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.7@b friulian           +0.0879  back 1.000  battery not run
+  cut:Pbt|aidcy none friulian                                        +0.0865  back 1.000  battery not run
+
+romansh: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.9@a+one.sum.page.9@b romansh             +0.1426  back 1.000  battery not run
+  cut:Pbt|eadcy none romansh                                         +0.1335  back 1.000  battery not run
+  front,ending one.sum.page.15@a+one.sum.page.15@b romansh           +0.1310  back 1.000  battery not run
+  core one.sum.line.5 romansh                                        +0.1307  back 1.000  battery not run
+  front,ending none romansh                                          +0.1012  back 1.000  battery not run
+  cut:PbtB|eaidc none romansh                                        +0.0955  back 1.000  battery not run
+  core signs.sum.line.2 romansh                                      +0.0851  back 1.000  battery not run
+  cut:Pbt|Beidc none romansh                                         +0.0773  back 1.000  battery not run
+  cut:PbtB|aidc none romansh                                         +0.0772  back 1.000  battery not run
+  cut:btBe|aicy none romansh                                         +0.0746  back 1.000  battery not run
+  cut:PbtB|eidcy none romansh                                        +0.0722  back 1.000  battery not run
+  core q.sum.page.13 romansh                                         +0.0707  back 1.000  battery not run
+
+francoitalian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.7@a+one.sum.page.10@b francoitalian      +0.2924  back 1.000  test A italian z +3.8, C z +19.0, E 0.43
+      arcu ct ff bmdh fcrc no no nimc fonomo ro nufo nsuu lu tu ue sn in dr hm hm fc gh mg la nedg la bs iu li el eu slel gt sl af ar egdh cm gd dg ha fede fg mo fute
+  front,ending one.sum.line.2@a+one.sum.line.2@b francoitalian       +0.2402  back 1.000  test A francoitalian z +5.5, C z +12.0, E 0.47
+      oafo bd id uamt isen gi th ommg lboesg la rcne uoro is es an ou tu mc ng rh br ia il on anoh ou ma td nc bs uf eour ol ts lh lh mhtc ri no ut it isen al on tmas
+  front,ending one.sum.page.9@a+one.sum.page.8@b francoitalian       +0.2233  back 1.000  test A navarro z +2.4, C z +1.3, E 0.40
+      imon os er ntfa meiu re mm onod anctar ut olit seti nd mu hd dr od am af le is ne bd bo obgf eb uf ar ul ui hu ndmf hm dr tn os teit la nt mu bd mbgd or um inue
+  front,ending one.sum.line.15@a+one.sum.line.13@b francoitalian     +0.2122  back 1.000  test A francoitalian z +4.5, C z +24.6, E 0.44
+      endu cr in ebli scue st ho ferh felagh eh ortm arol tr ei si uc lu rg er ai eb tn sa rc lafi fu dg in tm di ec untm nt lh ai hf mffe in on ac tr ecue su ue rhul
+  front,ending one.sum.line.8@a+one.sum.line.15@b francoitalian      +0.2074  back 1.000  test A occitan z +2.2, C z +18.3, E 0.45
+      tani rt as mirs ugft io mn frol fuucfu ld anit atdo ie mc gn cs eu em to se sd es us es elfn fu an td ot le ma naro eh fc un rg ogau ma ui ae et ggat gg ar grmi
+  front,ending one.sum.line.13@a+one.sum.line.2@b francoitalian      +0.2014  back 1.000  test A sicilian z +3.8, C z +0.8, E 0.41
+      eens ut es esde ttae nu ha mghn cghgar et ifel eaul sa fi do mc go gh uf ce ae tf ti do dena mo rc el el et et doio ns sr ua uu ahgu ci ot ei ts btde dc ha rgbu
+  front,ending one.sum.page.13@a+one.sum.page.4@b francoitalian      +0.1797  back 1.000  test A sicilian z +1.9, C z +5.2, E 0.43
+      esof uf bh lhhm soli ft le adue tnulnt tb gbmm iabo hg mu du nt sl os om ff fo mu co ls anot id ol af gi fh tu fune gi nc gb ur rgha he mi fa ll tnoc cb er mfid
+  front,ending one.sum.line.7@a+one.sum.line.15@b francoitalian      +0.1697  back 1.000  test A aragonese z +2.2, C z +16.9, E 0.41
+      enus be er ausb fniu eg ra dand lgdgbh in eshu ancc ar fn ig du dg tb ih cb sn fl fi ld iiau dg st bs fs ue ae deae cg gh te mb iolu ci eh as fl sncu id ii fdis
+  front,ending one.sum.line.10@a+one.sum.line.10@b francoitalian     +0.1653  back 1.000  test A latin z +3.7, C z +129.8, E 0.40
+      tfas is ar ucbg amon tu ts fhlr lcgomn tr chir ahom ac em fi ta ti ds ig cm en en ad on ocfi fi sa uh uh ds us orti es ba da da dsho if ut al en amen fg fc tmbe
+  front,ending one.sum.line.5@a+one.sum.line.2@b francoitalian       +0.1555  back 1.000  test A lombardapoc z +2.9, C z +2.5, E 0.40
+      osar de in nesa cheu os to ocml oimocn tr alni loni ei nh mo st li gn om as ce on cg ns luuc oi it en hl ch nd ddie em eb io ca rgsa cr ii le oe chlu mt iu moue
+  front,ending one.sum.line.16@a+one.sum.line.7@b francoitalian      +0.1438  back 1.000  battery not run
+  front,ending one.sum.line.15@a+one.sum.line.15@b francoitalian     +0.1423  back 1.000  battery not run
+
+occitan: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.5@a+one.sum.page.12@b occitan            +0.2991  back 1.000  test A leonese z +3.2, C z +43.5, E 0.52
+      outm al id dmhc fobc ge de remd fbdoft na lsft uome li ss et al tm hu of bn fo dc na fa rthe la nt fi li us es iess et al gr of ehan bd dd fb nh ntha ro ne funo
+  front,ending one.sum.page.9@a+one.sum.page.8@b occitan             +0.2736  back 1.000  test A venetian z +2.5, C z +4.5, E 0.46
+      detg ma gg mfgd ddbf on on grah ombfel um etut crol ut su is ee na de dc fo gf rc hd or graf cr ss su at ni uu useu be ne ra ng hbnc nf rm ff md oral hs an udco
+  front,ending one.sum.line.7@a+one.sum.line.10@b occitan            +0.2703  back 1.000  test A occitan z +5.8, C z +1875.2, E 0.51
+      omcu gu al slia liea ll ui ugni tanemf au etst omet et ai is si lo ma an ad au en le tn neri uo ng ot et is ss stil re it re uc bhuc gm ct ol el sina il se mgtt
+  front,ending one.sum.page.3@a+one.sum.page.14@b occitan            +0.1985  back 1.000  test A ligurianapoc z +3.0, C z +3.4, E 0.45
+      slgl ou oi mgbb gfdf gf es tesc cissda bg gmhd ffbb el uu sa ne fm hl ic re lo rf en ic tune lo mg fm ml oc nu uocu em al hf au laut co rd mn gm cunu uu ra heda
+  front,ending one.sum.line.6@a+one.sum.line.6@b occitan             +0.1857  back 1.000  test A italian z +3.9, C z +33.2, E 0.46
+      omir is ef afri oerf ul sc rsdn rbmstu as anor icah el al om sa ua rl nb im ah ef oc ri uome ra le it lh cb an amsi ac uh me rh grco no ls iu ef uerf om se cbdo
+  front,ending one.sum.line.11@a+one.sum.line.9@b occitan            +0.1772  back 1.000  test A lombard z +1.7, C z +1.1, E 0.36
+      esfa ho es cese bads te mr hnif ocmehf io gofo tiso ft de de ss gu cn so ms mr eo bl is lioi hu cl cm nr eo ca cego tf eu fi hu mgau ls ho tr er naus du ul inna
+  front,ending one.sum.page.11@a+one.sum.page.11@b occitan           +0.1715  back 1.000  test A sicilian z +3.4, C z +17.5, E 0.49
+      cfis ce sb susd uiet am ie gnin clardo mu cudi nide ui hm hd al te mf mi ni ft fi hn es glas th de ro ft ub em igfc am af tn na locu ra fd em ot olar br la dati
+  front,ending one.sum.line.3@a+one.sum.line.1@b occitan             +0.1671  back 1.000  test A occitan z +1.5, C z +1.9, E 0.42
+      lamc on ae efrl acae al lc ugbb selauo ns amam annu ar lc ui rs rn ao nr ot ga ln ac te itsb un it nh fm mr es lhom io ii ie sl bbic fr en al lh ucue ua ut tsat
+  front,ending one.sum.line.12@a+one.sum.line.7@b occitan            +0.1554  back 1.000  test A lombard z +2.7, C z +1.4, E 0.41
+      nauc eh me star nhat am rn alsn clfrld is dbse ciri ia go le st uu ff im me ng ra ni ne fmbu au gn le ms so sa nilo at cu sn bl ifab ho ue ca rt thft ll ht olea
+  front,ending one.sum.line.8@a+one.sum.line.8@b occitan             +0.1421  back 1.000  battery not run
+  front,ending one.sum.line.1@a+one.sum.line.10@b occitan            +0.1416  back 1.000  battery not run
+  front,ending one.sum.line.12@a+one.sum.line.14@b occitan           +0.1382  back 1.000  battery not run
+
+catalan: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.10@a+one.sum.page.7@b catalan            +0.2180  back 1.000  test A venetian z +3.2, C z +136.2, E 0.45
+      misa fa ni tcsc enoc hc au gmda forime fa lita ntof ed an ec aa db mi fo se ll ld af fc gbfd dh ne lt rt en on ogmh gd mg dl fu ieec re ld ig oa dbfh bm na ttio
+  front,ending one.sum.line.3@a+one.sum.line.3@b catalan             +0.1830  back 1.000  test A latin z +3.5, C z +23.3, E 0.44
+      suen cr on tles chso ni at rgnl adinhc af amin tocu co du nb rc ub os tc os tr ce ce no nelt rb ud om od gs tr cone se rc hf uf ombl on er tu ca ghfo nb ri sgac
+  front,ending one.sum.line.8@a+one.sum.line.15@b catalan            +0.1709  back 1.000  test A sicilian z +3.1, C z +5.0, E 0.40
+      oles ha er fihs gree on so snnc ennieu ot etra uatr ht ui de er de st lf lo cu ra gl os oitl se md la is ro fa nolf ru bh te hh idon br ha ui ra mree de cu megr
+  front,ending one.sum.line.10@a+one.sum.line.12@b catalan           +0.1689  back 1.000  test A latin z +3.6, C z +8.3, E 0.39
+      esif oa an eeha taae ho mi gudm mmriam en etst uesl st ll su la de tc ab rs as ia ti ge himu ge gr rf ih rt ef lons if or co mu ecor ge ct us it habe su bs rrmo
+  front,ending one.sum.line.6@a+one.sum.line.5@b catalan             +0.1635  back 1.000  test A venetian z +4.3, C z +5.8, E 0.40
+      laco fr fi susc alls ec hg uutu igugho le coee sere la rr on uf ab ti et ro fi au al on odud ub hb mg cu cu ss eese ic ad et oi nshi ro er sc al elis od sm hton
+  front,ending one.sum.page.2@a+one.sum.page.15@b catalan            +0.1481  back 1.000  battery not run
+  front,ending one.sum.line.4@a+one.sum.line.16@b catalan            +0.1481  back 1.000  battery not run
+  front,ending one.sum.line.14@a+one.sum.line.6@b catalan            +0.1479  back 1.000  battery not run
+  front,ending one.sum.line.5@a+one.sum.line.5@b catalan             +0.1328  back 1.000  battery not run
+  front,ending one.sum.line.2@a+one.sum.line.12@b catalan            +0.1306  back 1.000  battery not run
+  front,ending one.sum.line.13@a+one.sum.line.7@b catalan            +0.1305  back 1.000  battery not run
+  core signs.last.line.7 catalan                                     +0.1285  back 1.000  battery not run
+
+castilian: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.1@a+one.sum.line.1@b castilian           +0.2378  back 1.000  test A castilian z +6.2, C z +18.9, E 0.49
+      elin gi gu salg ronf an fm fhdi smfaco em onbr feoi nu it ms hs ta gu on ol db dg ro el esul fa nh us ei ta so leso el mc dr gh sgde at er fa du ronf mf or oleu
+  front,ending one.sum.line.16@a+one.sum.line.4@b castilian          +0.2126  back 1.000  test A castilian z +3.9, C z +0.8, E 0.41
+      ueho ri rs asef elag lu ga lfgf dionil tl arsi rncb ec od ol ie gh fi rg ug en ae ed ld icoa lh ad rl re cc an ooub ra lo od db griu sa ue rs ag ilag os lu ifed
+  front,ending one.sum.line.2@a+one.sum.line.2@b castilian           +0.1745  back 1.000  test A castilian z +8.0, C z +106.1, E 0.45
+      eard cs bn atbr elid bu gl bibg csbome at asid odod od ir er hr hi sm es ot an id el ci cubs bi tu it rd um al ifan tr en ho ca gefa ra un ol in clhd ef eo facu
+  front,ending one.sum.line.10@a+one.sum.line.15@b castilian         +0.1732  back 1.000  test A castilian z +3.2, C z +0.5, E 0.40
+      sefh mr ni elnc idau et es deso driedr cu alou chrm ti ed ti en he tr sa an mh nm is tg hbbs de is rt ul mo es lgns ei oc hl rb fhos si rm co no iduu te ob lbeg
+  front,ending one.sum.page.14@a+one.sum.page.3@b castilian          +0.1729  back 1.000  test A aragonese z +5.6, C z +15.7, E 0.41
+      dete cm tu nhmu cbgt td bm tgid isanhg bg fcef alsf rf sr se li co de de lh mt mc dm hm ttht md el es fl af ir leco re ne sb gm cuhm te mg hd bc ithc et oc elra
+  front,ending one.sum.line.3@a+one.sum.line.6@b castilian           +0.1702  back 1.000  test A castilian z +5.1, C z +13.2, E 0.39
+      samo fb nc otah unad if un ties tneino de nlgd nefe id oh of us cf bn si ao sh ah uo nn cunf tf un ma fu me ob idal as ur os cc occi sc fd nl at onsd of em anuo
+  front,ending one.sum.line.6@a+one.sum.line.8@b castilian           +0.1696  back 1.000  test A lombardapoc z +4.2, C z +8.5, E 0.40
+      saca de tu doar ueca al oi tluf fftifi ia urle isea er le em le ss ab st er ui ch ua dl fits ts rl dr dr no do fmdu rm ai cg hc hcaf be ro ie ci tesa el ui acfm
+  core signs.last.line.9 castilian                                   +0.1634  back 1.000  test A italian z +2.1, C z +1.9, E 0.32
+      ld e t od dc d d ne iud r un oa r n n u o f u o i t h o ne n m l m f d de h i u c ae c i a u ra n i ae c ore i se a ri m oa u i la si r s e g m l e a oa an gf l
+  front,ending one.sum.line.15@a+one.sum.line.1@b castilian          +0.1629  back 1.000  test A castilian z +3.9, C z +13.6, E 0.38
+      enta as ma nfsu cusl sa he rrde mtretd eg llrs ulos ol lu fu bu gt it es os an as cr fi mefu rt di mc ul en no fona se ti gi tt dmet rl eu ui al gual fe ce bdmr
+  front,ending one.sum.line.3@a+one.sum.line.14@b castilian          +0.1612  back 1.000  test A navarro z +5.3, C z +20.2, E 0.50
+      enfr il as aata eelr ro do tide latomb el atos acic it ol lo te ra ma ac ic er es er si loti ta ni ud fd rt at otal ia lr rr li cfsa ic ol ar ed lerr lr ee sell
+  front,ending one.sum.line.13@a+one.sum.line.4@b castilian          +0.1596  back 1.000  test A castilian z +7.3, C z +28.5, E 0.55
+      emil id ar erse lluo sa ci dise nadomt ad adis olod es le le re du ga ed oc lr ar ll eu sala du cf or os le el lser me dl ea ni dfnu in ur ol as rlao le so ruso
+  front,ending one.sum.line.13@a+one.sum.line.1@b castilian          +0.1505  back 1.000  test A leonese z +2.4, C z +0.3, E 0.41
+      serh ra oc tlmu eiue tb at dgcg uttesf id elsl eoco oo ma de il an bm su oi es aa en dr user dn bt ga nh ol to tesa lr eb ue dd duer mo ti er aa dime de el agmf
+
+aragonese: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.4@a+one.sum.page.13@b aragonese          +0.2876  back 1.000  test A aragonese z +5.1, C z +246.8, E 0.49
+      nemo rh th gfmo fcfb gt gc usug bdantg gc lirr eeld ai el re so ra de nu th tf gb bm hs usen oc uc od os os rl iena ro ma re nb btgo tc gt fm bf aset ul hd rlit
+  front,ending one.sum.line.6@a+one.sum.line.6@b aragonese           +0.2015  back 1.000  test A castilian z +4.6, C z +8.5, E 0.44
+      aesd is en onud elga rm ta rhdb derobh ou egan orih on el fo ri ro cm eh ib ec es et ri faro ro bf an og fl os flos no us ci tu tndo iu ar od eg rlua ft fa dbfa
+  front,ending one.sum.line.7@a+one.sum.line.7@b aragonese           +0.1946  back 1.000  test A sicilian z +8.6, C z +47.9, E 0.47
+      einc bc tn ocub irme uo mb dtdh sodonc si omem olac oc ia le da di st sm au or ic ie ua ledo di al rc ac fr or inon tt ib bo si bmsu au en or in lrue lb lo sflo
+  front,ending one.sum.line.16@a+one.sum.line.15@b aragonese         +0.1917  back 1.000  test A catalan z +2.0, C z +0.5, E 0.40
+      soue co de rimc ioiu di re trmt foranu sa cico lesa ah go il ni ud gg sc lh lh cd iu nl estr td br bi ei la ra gcdm hd ga ol ft otin do me la co nonu ir bs arco
+  front,ending one.sum.line.6@a+one.sum.line.11@b aragonese          +0.1818  back 1.000  test A aragonese z +6.3, C z +19.2, E 0.53
+      antr al gr urll eloi sg ra noro rlnico ef irts uuid us es si nu nu mt am il ei es el dl sueo nu fb il ed eu un ndul ae no le ft ngra id as ul er elai se se lise
+  front,ending one.sum.line.3@a+one.sum.line.7@b aragonese           +0.1814  back 1.000  test A sicilian z +4.1, C z +30.6, E 0.42
+      esca gs el lsre sero dh ue buhh bodoig el anil oiuf en le se re dh eu as on se el sa do doci bh ct ol un se la llel su co ge bg otbo ta un ol es mefo su ro turo
+  front,ending one.sum.line.15@a+one.sum.line.11@b aragonese         +0.1790  back 1.000  test A italian z +1.7, C z +1.4, E 0.40
+      oire dh od suld cahu ai ro brmo slosuu oe rdie uant re de ne mu iu nl lh mb dh rt cm iu oubu bu el si mg da si cuia uo se hl al hcbr fa gu un ru maeu no mt alef
+  front,ending one.sum.line.9@a+one.sum.line.3@b aragonese           +0.1698  back 1.000  test A venetian z +4.1, C z +1.1, E 0.39
+      leoe me ch riat orfa ln cm fmbs focofl de lhuh gllf hn re do ma li mu lf br nf eh os uc lidi fi ed bh cg se rn iene os ud sr ht hcgi ue ce gr eg area dt sa mlua
+  front,ending one.sum.line.6@a+one.sum.line.10@b aragonese          +0.1645  back 1.000  test A aragonese z +4.6, C z +7.0, E 0.34
+      dale ao gr esib ocae aa mu nbes noetcn da uire ulda ar es oc co mt ro in ur ed ae om bm mdoo nt co da ae rf el cerl io ct or hh naos rc if un ag ocae oa ci cbat
+  front,ending one.sum.page.7@a+one.sum.page.10@b aragonese          +0.1641  back 1.000  test A venetian z +7.2, C z +5.3, E 0.42
+      aric fc gc unfc omom fo fm gcnm nomosu tu sune edni re et un ot ul br em an bb hu fg sh gbma ca no hu dr ri st iddd am ed fn fm osuh mm hh lm nb hbmb to si nfla
+  core signs.last.line.13 aragonese                                  +0.1633  back 1.000  test A castilian z +2.8, C z +75.3, E 0.34
+      sl e n df eg u d lg ith r io or r o n e a c b d a l m b ta t d t h c e ue m a i g oe h i r e to n i oe h doa i ie e ta r ao t a sr fa t c e b u s n e de an bt g
+  front,ending one.sum.line.7@a+one.sum.line.10@b aragonese          +0.1594  back 1.000  test A aragonese z +7.3, C z +18.1, E 0.52
+      rano do rf lrir noou el os ultl edfrtm ra nbno nise na ra uu iu iu ad rb cu rs ri ni nd sees uu el no lt ce lo ssie ns od en an fctd do lo na ri uouu us ui alom
+
+leonese: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.11@a+one.sum.line.11@b leonese           +0.2748  back 1.000  test A castilian z +10.5, C z +15.4, E 0.49
+      endi bd os dbue seaf er da ncbc amunig eo sard isar fo rt on da sm ab co rt eb fa sm tn tlte nm es dg bd ob da rand og fu rt al mihe cg bd is fo nesf or de neld
+  front,ending one.sum.line.5@a+one.sum.line.10@b leonese            +0.2538  back 1.000  test A sicilian z +3.3, C z +3.7, E 0.44
+      orio sr en aara ucam al re timo etgghf td uben irar ls hs us oo io mt er im er ef uc no duti to di he cm id al asoi ei da di tg momo sl cs ii em tcom ut ca rcri
+  front,ending one.sum.line.2@a+one.sum.line.10@b leonese            +0.2032  back 1.000  test A leonese z +3.7, C z +4.4, E 0.34
+      suef md sa eora rhem ue ce aict ufcguf sd efos ssos ru og rf oa lf af ob sg io nr re ue iits af tn rh gn ei ed edab ro rl lu an hmdn mi gn sa ni ihlm rb at ctth
+  front,ending one.sum.line.3@a+one.sum.line.14@b leonese            +0.1900  back 1.000  test A leonese z +4.1, C z +14.7, E 0.52
+      selo da sa unan neui un br elsd edoncm ni nfma nsus ro ui en ai iu im sf le ne se nr ad isnd eu er tf do la ue unsa nu or ed el emft rc ue ni sn eeri ee sn sdan
+  front,ending one.sum.line.2@a+one.sum.line.15@b leonese            +0.1892  back 1.000  test A leonese z +10.3, C z +3.2, E 0.50
+      dere li do lnau noas em en irbn elalis ti desa dala do id al us ul fl su rf ss ie nn or ddul il ur da sa si li oisi en fi un fm btum no sa do io aoos al an esod
+  front,ending one.sum.line.6@a+one.sum.line.4@b leonese             +0.1891  back 1.000  test A francoitalian z +1.7, C z +17.0, E 0.41
+      nnar ad um nfss rula ge uf dgsm rfdiub eg addr buer aa cu er me no el nh ea ga ar rs gl saha do sf tm od iu nl lano nc ui if en bcin ft la bo aa muga el ma fuse
+  front,ending one.sum.line.10@a+one.sum.line.13@b leonese           +0.1834  back 1.000  test A leonese z +2.0, C z +3.7, E 0.39
+      asie ns ab nefi iass oh tl uhlh uterag ua conm uios ge nn ri ci oe nl ld fe ui dn in no oidu ue ii fb bc in nm mrda fl er bu ii cghh to os ue de baos ri ts shca
+  front,ending one.sum.line.12@a+one.sum.line.12@b leonese           +0.1812  back 1.000  test A sicilian z +4.8, C z +9.9, E 0.52
+      uera re fg dbtf rene mi rd lrhr gratis sa tgmc mine ne li gb af hu es oc bi rh cu rb ge nuit lu cb dh fh da da dfmo gt mb ct lu unir no lo mu co sege gd co ergd
+  front,ending one.sum.line.7@a+one.sum.line.10@b leonese            +0.1749  back 1.000  test A leonese z +5.9, C z +23.4, E 0.54
+      onfu fm as osui nnui rn ri rhlc niratc ol erfl eies fs ao nu si oa ng er eo nr is ne re uino ra mh iu iu un on suon af dh la de rglh fd au es in nnii nn ie shus
+  front,ending one.sum.line.13@a+one.sum.line.1@b leonese            +0.1725  back 1.000  test A navarro z +1.7, C z +6.5, E 0.42
+      sigo nc or enon unid tb ct amcl suufis do nart umdh li rf at or uu bu st rc nl se uo tr itin au om sh nm la es sslt ef om sn fu fsst nd ec ud se snud ar el amei
+  front none leonese                                                 +0.1669  back 1.000  test A ligurianapoc z +4.0, C z +5.0, E 0.41
+      ni a s an an f u an uid d es li u u l l u h u a r l a o as a m f t o a ti h b s t si l l l l es l u si b ais u as l ss a ia e u ei rn s f l h g s b s us es ss a
+  front,ending one.sum.line.1@a+one.sum.line.11@b leonese            +0.1627  back 1.000  test A leonese z +4.2, C z +12.5, E 0.40
+      dero na sa otas ueol fo ni iruh nmadlm io sooa usoc ae gn ie sr ff it su rg gu ta ui fa dise if us st el og oo tetf sf en eo ar hdgs eu oa uo tg hedl is me atsi
+
+navarro: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.11@a+one.sum.page.6@b navarro            +0.3535  back 1.000  test A venetian z +4.6, C z +109.6, E 0.42
+      bath mh hg cgff mggh dm hd gmod omgtom it unir unor ua se ra nf no ma ch li fb gf db hg gmhc hn ic ol es er ee tseo nu nu di cf cfnf ba gm hc fd imhd ig ir infe
+  front,ending one.sum.page.5@a+one.sum.page.12@b navarro            +0.2841  back 1.000  test A venetian z +5.1, C z +94.3, E 0.45
+      bitc rf bg bhgh hmad ar an crch gbfdir un isun orar ot iu se ti te di bc ma gd bc fm en cred al us su ut ro su ntiu di ti ro mc hhra ma bh hb fh aren cb cr utcl
+  front,ending one.sum.page.1@a+one.sum.page.16@b navarro            +0.2317  back 1.000  test A aragonese z +5.1, C z +5.5, E 0.46
+      mdtm os fh ggdg fbmg bf bt rtci ferifi da rurl aell cu sr ie tc af gd am mg hn dd dh tt rofm ca fi do ss ra er ares or ln if tm tfhm ff dm nh ri fofb st du ruso
+  front,ending one.sum.page.9@a+one.sum.page.8@b navarro             +0.2162  back 1.000  test A castilian z +4.0, C z +3.4, E 0.45
+      ndus od fh sgeh lflo ta do irrt irectn ig ucfs fesf bo co le mm rm id os hl sf bn mu ni irri od es bh ug le do cutt de ui gc ac gsbg gf bf ce dt trrm rd oc fshm
+  front,ending one.sum.line.13@a+one.sum.line.13@b navarro           +0.2117  back 1.000  test A castilian z +4.0, C z +10.6, E 0.47
+      smis gs ah iutt alos el ce foho beconf er onts aros al on fi gi gl de od ub on ou al ds etfl fl bi uh oc in ir gtfu es cn ra he dfhe ta ib ad ol glos fb fs gsds
+  front,ending one.sum.line.2@a+one.sum.line.13@b navarro            +0.2031  back 1.000  test A navarro z +5.4, C z +17.0, E 0.42
+      lade de da adoc ocod em ur tefu ehumho ia sasi fess se lf ic af oh no st lo al sg oc us uhen th ut su ie fi al elia ah on it re blta ch dt fe sd acad is am ubeh
+  front,ending one.sum.line.8@a+one.sum.line.9@b navarro             +0.1914  back 1.000  test A navarro z +7.7, C z +26.1, E 0.47
+      amum um tl elsi oiia se nc ctna lonudt an olom edol oc ac is co so co or ti ii os oe re ioli co nt el en cc es isii me nt do na mbru th ur en os cica in ca nfle
+  front,ending one.sum.page.15@a+one.sum.page.2@b navarro            +0.1795  back 1.000  test A navarro z +6.1, C z +12.9, E 0.44
+      nele db bm fsgd onec au lu leas nssado bi rbfg fgmg fd ol ui lu lo me gg gc tr an el se laco rt ut mh bd fd al adol ul if ra ch tbdh td al iu sl eaci co ch foca
+  front none navarro                                                 +0.1711  back 1.000  test A navarro z +2.8, C z +0.4, E 0.34
+      ri t i ar ar c u as sir r en li s s l l s e u a s l a e an a g c u a a ui o r d u ni l l l l en l s ni r ain s an l dn o it e s ei sr d b l e m d r d sd ed dn a
+  front,ending one.sum.line.15@a+one.sum.line.11@b navarro           +0.1630  back 1.000  test A navarro z +2.9, C z +11.1, E 0.39
+      tent si sa flab aias lc un icac lmirad ru adai ahtn ed ol is ui cs ug sd tm ib el af or orce is em ei ft nr fi osft oe ug fm lh gduf su fa ai es iiis io un lhon
+  front,ending one.sum.line.1@a+one.sum.line.15@b navarro            +0.1611  back 1.000  test A venetian z +4.1, C z +22.1, E 0.41
+      rago mo tr adod otas on lc luiu ubaloa da toso numo rs em ed ab if lo ri rl si si om ur ubic lf uc nf ma no an sent ac om ib ol feol mo tu no se rtas eb oh ufed
+  core one.last.line.7 navarro                                       +0.1592  back 0.901  test A leonese z +2.8, C z -10.9, E 0.33
+      ru n u am on g u ae cif e ac ri s c r s c b n a l r e d or o e h u a o ui n s t u si b c c s as r c si b aer c oc r ts u il a s ai ma t d c b m t s t st rl ts e
+
+portuguese: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.5@a+one.sum.line.5@b portuguese          +0.2466  back 1.000  test A venetian z +3.2, C z +10.6, E 0.45
+      molo si an etat imes at ih dhft cteuns ci ulre resg ul am ob em ia fh mg ab af ud ic or fuid da ia nh ul rl es ecrn al in ir dh dlia so mo re ul emos od eu chon
+  front,ending one.sum.line.6@a+one.sum.line.6@b portuguese          +0.2174  back 1.000  test A castilian z +7.2, C z +13.2, E 0.44
+      edom gs ol erfb iofo gn io datl dagins it osem odem ar er ia ca fa ss sn ob ig al ig to feha da lc il um fr es escu et is fo de tibe rh us or al iofo im co gnhu
+  front,ending one.sum.page.13@a+one.sum.page.4@b portuguese         +0.1979  back 1.000  test A ligurianapoc z +4.2, C z +8.7, E 0.43
+      efig af hr ricu seui nu er nase conlfh db ghbb mida fg df fh dt hm lf as en or ic cc om nife ta rg bd tg at hf gghf hc bd lt ls seum le ir oe ue tifh ra mh bhfu
+  front,ending one.sum.page.4@a+one.sum.page.13@b portuguese         +0.1931  back 1.000  test A venetian z +6.0, C z +17.1, E 0.47
+      ssaf ac dh bfli tcnt ih ba nlut tbnhbr te uinr reuo fo mf ou ar rd bs ob hd dt dh dg ia nbto fe sa do eu oe ef alee ge lf gm bt ahgn tc df cn nb nbtg mg dr name
+  front,ending one.sum.line.15@a+one.sum.line.2@b portuguese         +0.1866  back 1.000  test A italian z +4.6, C z +27.5, E 0.49
+      melo ru cm muea smes er fr acon amemac no meca uadi ci mr ir ou el fl su ro es ei sm er erar al od ri ms me mc eaca as as em fd fdar mf sa ue ea emus iu un icue
+  front,ending one.sum.line.3@a+one.sum.line.10@b portuguese         +0.1774  back 1.000  test A leonese z +3.1, C z -0.2, E 0.39
+      sede mo lo omuu ubfg he hh hdrl urehui me mcam srcg cm lu ue er od bb sa sa cn af um ce rghm hd in at lf db on ouse rc em ou ht gire cu lo sn aa cbeg ui ae tduu
+  front,ending one.sum.page.10@a+one.sum.page.7@b portuguese         +0.1769  back 1.000  test A sicilian z +3.6, C z +26.6, E 0.40
+      sera lm ri mcor nsee ir bb tgro galari si misu asel ud as ht ct hg ce mt le nu tr eg lo tggt bh bh rf ia na us gbbb hh mb su ue naur ie tm bl gt hggl rh df suni
+  front,ending one.sum.line.7@a+one.sum.line.11@b portuguese         +0.1767  back 1.000  test A venetian z +1.6, C z +4.9, E 0.39
+      emet ne io damc uiao us au guul duneen oi raea ergi fl he mu so lr ra ra ie ho af ui ls ascs gr dn hf oc ha di resa ur om hu ur nbob da uc eo ae dimo ms in trbi
+  front,ending one.sum.line.10@a+one.sum.line.3@b portuguese         +0.1762  back 1.000  test A italian z +3.9, C z +2.3, E 0.40
+      tada mt et idhg ofot ei ui urfi laecuo me sorl eoml oh em ci lo ce be rc rb rd ab ot ea adau ue li no nf rc id ihrn ab ua as ua leaa ib ot ed ag efot ca ui uioc
+  front,ending one.sum.page.11@a+one.sum.page.6@b portuguese         +0.1683  back 1.000  test A venetian z +2.8, C z +60.9, E 0.41
+      ertr ul ul mlde rasb dh fb hfog bfgter us cueu uaia ss mi fb ga tg ar od ss le mo ne it hftt on eu ie ms fh fi thmi nf tn hu us ccoo se mo rh nr bftd hr ar emao
+  front,ending one.sum.line.13@a+one.sum.line.14@b portuguese        +0.1530  back 1.000  test A sardinian z +2.1, C z +10.4, E 0.36
+      sane cu em reic euft sr gi assi tlorrt ua rtee snrr ou lu id ol hl oh so nu es ce en he csor al ef fg ct ee ra oasf od ir gg hs udle ri eh sn ci cuat ib us lsit
+  front,ending one.sum.line.16@a+one.sum.line.10@b portuguese        +0.1465  back 1.000  battery not run
+
+ofr: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.page.4@a+one.sum.page.13@b ofr                +0.2674  back 1.000  test A ofr z +5.1, C z +12.2, E 0.44
+      renu cb dh oddc anen at sa laet lortne fe fdcf bhdf uh el tr rn na se db bm bl en tr oe lesu me ng dd gd hl il isef ts iu sg cm ddcm uf el ir sa iese fu mu cbmd
+  front,ending one.sum.line.6@a+one.sum.line.14@b ofr                +0.2097  back 1.000  test A venetian z +3.3, C z +3.9, E 0.39
+      ilgs ge en fila drfa tu mt rete drmert ef eais iiel es au lg ha fi or ef ue sl on da do ttbc ri ec un il fu fs louu lu nm ta cc ecte te ra ii on nrla lm na grde
+  front,ending one.sum.line.9@a+one.sum.line.9@b ofr                 +0.2016  back 1.000  test A sicilian z +3.0, C z +11.6, E 0.45
+      icou on fr tmcg sifa nc ho rdbo elamos el imen thsi mb ri mo rs ac ht ef bl ci se sa db megl rc id am am eu tu limo ng db ad hf ogeg bm ou ti sa cida me ie hlis
+  front,ending one.sum.line.14@a+one.sum.line.5@b ofr                +0.1931  back 1.000  test A latin z +1.9, C z +6.9, E 0.39
+      sera nn uo eeun daet ea fl ambm rfbirr li ione hgee he me sm gn gn ar sd rl do mu de de ineu an il no ec de es iifa il ch fi lm iflm ts ot hn ma bart su st dmcn
+  front,ending one.sum.line.12@a+one.sum.line.16@b ofr               +0.1751  back 1.000  test A italianmed z +2.3, C z +18.2, E 0.38
+      dore hs as eurt onse et fe dous fgalfi co ilal ieml ib at en om oe sl tf am em ad oi or urur de lc hl sm eu el fich nd en er ld lasd hu tn ie at enoe ed en dois
+  core one.sum.line.6 ofr                                            +0.1729  back 1.000  test A ofr z +2.9, C z +3.8, E 0.33
+      ul e o eh io o h ru dul r ie ei i u u e h b i s f t r c nr e s i d g a bn b e s i ur s e t i es u c to s son t ao o an a on u l si gc g o o h m i t n ue cm gl u
+  front,ending one.sum.page.3@a+one.sum.page.14@b ofr                +0.1721  back 1.000  test A ligurianapoc z +2.8, C z +3.1, E 0.43
+      mang lu hn cmar oltg et le fult sedunc he hgdb hhbn cn of ud ti fo ra bh hb ar br ui il fetf rb it hu hd hc af uris fi ti fb do nmcm gc bn al et setr si lg dbgb
+  front,ending one.sum.line.9@a+one.sum.line.4@b ofr                 +0.1674  back 1.000  test A venetian z +4.5, C z +1.5, E 0.41
+      tlai nm of amug esau hm hi fodo bnroas nl ahai auil eu is su fa du ct td ca sd eu ea di sidu fu dr rm oh rl am ilfe mr fb aa bt rcno ch oe an ei sssu si fi bota
+  front,ending one.sum.line.12@a+one.sum.line.10@b ofr               +0.1642  back 1.000  test A ofr z +2.1, C z +26.1, E 0.42
+      ieua re rl esal oeeu is an cttt cghbcc se shma sien iu em id ed tc ho so ub sa la od ol tsus cc bf rh li ua en eias tf an aa cb oifu rc ne su lm iesu ir ah itbm
+  front,ending one.sum.line.4@a+one.sum.line.14@b ofr                +0.1577  back 1.000  test A ofr z +2.8, C z +419.7, E 0.37
+      iesl ea ei lemr name st ao rshn tdanbd ea iuba monl oo be nr ef dr ed nu me di su no sa gtms rr es fu sl ci la esgr am ef ro cc nchs du tl mi si made nt io sncc
+  front,ending one.sum.line.3@a+one.sum.line.4@b ofr                 +0.1538  back 1.000  test A catalan z +1.7, C z +9.8, E 0.41
+      sene sa cc lnit fret ia us chhu clondh ri oncg cifo ng lf ou es ri am lo gn ce ib fn ut rltm ci dr lg sb ia ld iuri et el oe tm aoei si ri ca ib hrot ou sg hhut
+  front,ending one.sum.line.8@a+one.sum.line.5@b ofr                 +0.1527  back 1.000  test A sicilian z +2.4, C z -0.6, E 0.40
+      euou ou rl tism nsuf ii ng dhma umncbb eu aufl reis or gs gc ii fm hh ir uc ur ci ns fr hesc dm ur bh fu ct ti tifu im ao bh dh ltst mb bc re cc estf gr ae hete
+
+frm: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.16@a+one.sum.line.14@b frm               +0.2149  back 1.000  test A frm z +2.9, C z +50.3, E 0.42
+      rils hu tg olat sadi sa if iaab ardtsg un eusi eucl ce eo sf an sh ng ef en su rn sf in dbmr ih nr th lb he oc eirs ir of du ab hbir tr ci en re saii sc om nbat
+  front,ending one.sum.page.7@a+one.sum.page.10@b frm                +0.1902  back 1.000  test A frm z +3.7, C z +4.1, E 0.45
+      enbu ir es ilsl eisu ea nu stua neuuhi ma mcho hdnc ma cm bc dd gr on el al se te ti ta sgng lo fo ng hb db mm bbhg ur df tl ar ergu en tl us sa rgni ne rg hilh
+  front,ending one.sum.page.1@a+one.sum.page.16@b frm                +0.1869  back 1.000  test A italian z +2.7, C z +58.1, E 0.45
+      dfel gc ec tses utse lb fa fdab adilef ts tlrs sici ri ne mb df gd if el er le rf rm di fbef hf il ec tu ro ce nidh ff hh gu iu luue ug rs no fm bbed gu en rnsi
+  front,ending one.sum.line.4@a+one.sum.line.11@b frm                +0.1716  back 1.000  test A ofr z +2.0, C z +3.7, E 0.40
+      atou ob er sdio ilur id le timf rofong al arcl gacc ad us af ue ft hh in al sn cr ie so rtio tt ie ch cc on sd usas id fb re rm taro dt oc gr cr ilur am ie ffis
+  front,ending one.sum.line.12@a+one.sum.line.12@b frm               +0.1547  back 1.000  test A frm z +3.5, C z +2.7, E 0.45
+      intr ch fi slen cire st re umri rtrgub eu efsi sleh oi ga ni ue cg et eb gu gb cb ce ig nale ug ns am om gt st sfgt se rm it us btne gn dt sa cf dine nb so hico
+  front,ending one.sum.line.2@a+one.sum.line.4@b frm                 +0.1537  back 1.000  test A italianmed z +3.2, C z +2.7, E 0.42
+      mate ra re fmsb nnag or cs eili ciuabi ne stle ngle it ud em an ol oe nf ri ub ig ns in uais el an ni fi ro fo uhsl al et ol cn aoen si fi ne io infg et at usia
+  front,ending one.sum.line.1@a+one.sum.line.3@b frm                 +0.1452  back 1.000  battery not run
+  front,ending one.sum.page.14@a+one.sum.page.14@b frm               +0.1397  back 1.000  battery not run
+  front,ending one.sum.line.10@a+one.sum.line.3@b frm                +0.1379  back 1.000  battery not run
+  front,ending one.sum.page.3@a+one.sum.page.3@b frm                 +0.1362  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.15@b frm               +0.1349  back 1.000  battery not run
+  front,ending one.sum.line.2@a+one.sum.line.2@b frm                 +0.1338  back 1.000  battery not run
+
+mhg: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.16@a+one.sum.line.9@b mhg                +0.2214  back 1.000  test A venetian z +3.0, C z +26.3, E 0.38
+      erag an ie ddgo gocu ms fs flhf tssiit eu tuur sbuu ed ro ri du cf ol er ed di od gu tu tsle ff ha fm au an di nemn es gi bs lf ehol hs ln sr oe iobu rc gs salo
+  front,ending one.sum.line.7@a+one.sum.line.11@b mhg                +0.1883  back 1.000  test A italian z +2.2, C z +1.5, E 0.39
+      tlin is um glan furt au fd maod dgolli en anen eeru rs ch ou ue ht ag hd ur on hu ff ds nisi mt ai br hg hs gr ufan ei se ff lo lfuc cl at ee hl duot ob en gddu
+  front,ending one.sum.page.9@a+one.sum.page.8@b mhg                 +0.1879  back 1.000  test A venetian z +4.0, C z +44.9, E 0.45
+      nast ga bu mdel unih hg fa caff legend mt minu nbdr us er er at hc ha be ni ob db eh lg cffl ht bm in ud ol ir cftf ac hf nu bi bbmn bi db ir ot lffe fh so nubr
+  start none mhg                                                     +0.1845  back 1.000  test A piedmontese z +2.2, C z +0.7, E 0.33
+      mu t a em en a h er sul l en su s s s s s c h e r s e h en e i a t c e tu b g d t nu s s s s en s s nu g eun s en s dn o ut h s eu rm d r s c o d g d sd hd dn o
+  front,ending one.sum.line.3@a+one.sum.line.12@b mhg                +0.1559  back 1.000  test A lombard z +1.9, C z +2.0, E 0.36
+      enfn bd an rasi uhen sc ln tahs truuch et omet uodg ea re tm lf im ch er ah td su ui rt iote tm sc og bt br rd euos ic tg td ia chsi er rn ud sb rhsn ti sc lbrd
+  core signs.last.line.14 mhg                                        +0.1460  back 1.000  battery not run
+  front,ending one.sum.line.8@a+one.sum.line.9@b mhg                 +0.1440  back 1.000  battery not run
+  front,ending one.sum.line.7@a+one.sum.line.10@b mhg                +0.1412  back 1.000  battery not run
+  front,ending one.sum.line.16@a+one.sum.line.4@b mhg                +0.1118  back 1.000  battery not run
+  core signs.last.line.13 mhg                                        +0.1111  back 1.000  battery not run
+  front,ending one.sum.line.13@a+one.sum.line.8@b mhg                +0.1092  back 1.000  battery not run
+  front,ending one.sum.line.12@a+one.sum.line.4@b mhg                +0.1067  back 1.000  battery not run
+
+enhg: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.3@a+one.sum.line.7@b enhg                +0.1537  back 1.000  test A ligurianapoc z +2.4, C z +7.3, E 0.43
+      ents tb au edfg ssuu bs in lmoc mgotad eu idau cesn un na sn re hc ai en cn ad ta se ns fehu lc ho od ts in ee rofs su bt dt im thac hn ms cu ts usdu st bo moio
+  front,ending one.sum.line.5@a+one.sum.line.6@b enhg                +0.1510  back 1.000  test A sardinian z +1.6, C z +4.3, E 0.40
+      esot cs on ssga gtba hr ce clll cfmiuo ab urts acus tg si re bn mu sf er en id in gd oi mece cu ic an ts ri st detr uo ru oa al iccl ce ln at in stda rc da llde
+  front,ending one.sum.line.16@a+one.sum.line.9@b enhg               +0.1373  back 1.000  battery not run
+  front,ending one.sum.line.2@a+one.sum.line.16@b enhg               +0.1191  back 1.000  battery not run
+  front,ending one.sum.page.5@a+one.sum.page.5@b enhg                +0.1166  back 1.000  battery not run
+  front,ending one.sum.line.15@a+one.sum.line.13@b enhg              +0.1092  back 1.000  battery not run
+  start none enhg                                                    +0.1037  back 1.000  battery not run
+  front,ending one.sum.line.13@a+one.sum.line.15@b enhg              +0.1015  back 1.000  battery not run
+  front,ending one.sum.line.10@a+one.sum.line.9@b enhg               +0.0968  back 1.000  battery not run
+  cut:PbBe|aicy none enhg                                            +0.0966  back 1.000  battery not run
+  core a.last.line.4 enhg                                            +0.0961  back 0.911  battery not run
+  cut:Pbt|Beidc none enhg                                            +0.0960  back 1.000  battery not run
+
+mnd: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.8@a+one.sum.line.15@b mnd                +0.2192  back 1.000  test A sicilian z +1.8, C z +2.3, E 0.39
+      dolu al as mrtm hirs is tg ract taodae nu ernu uitm re be nd so uo gg er og em tr ho hd elic ro dn ng su ar mi oenl it mi be aa acin da ll un tr difs nb ln mffn
+  front,ending one.sum.page.10@a+one.sum.page.10@b mnd               +0.2100  back 1.000  test A mhg z +2.5, C z +6.8, E 0.44
+      scla la cb ilof uddo se fh esms ufsnut lt rieg ibor hc gm ch eg ad gc lo nu al si li nh ebud hc lu rl tg le sm ronh er ar se lb oheg as si du ts tbun br le euth
+  front,ending one.sum.line.1@a+one.sum.line.1@b mnd                 +0.2018  back 1.000  test A occitan z +5.7, C z +7.9, E 0.44
+      ncml be mh eufc ufso rd gu dtsi narbts nd inse tgsi os hg cd ol si nl ac bn ou au ua md arbt di ts nt ho ld em srin nb ar he fh udet et ue tu al bflo ch gn rhbm
+  front,ending one.sum.line.7@a+one.sum.line.7@b mnd                 +0.1955  back 1.000  test A mnd z +3.0, C z +4.2, E 0.50
+      euol rm ho uncb gsle cd ii rnsd emutdm es fbec lcho ho lh al el at um rd at gr ns gu nd bmrc rt eb tl em ft ui crni db ec at so dage im ht la ni msce an tn fdeo
+  front,ending one.sum.line.6@a+one.sum.line.6@b mnd                 +0.1809  back 1.000  test A lombard z +2.4, C z +1.3, E 0.44
+      roco mo lo ucna feth tc to scac gmthau si ntda feni st ni su ne df ls nt ig du ro ff tu chof sf bc ma ra de ue nrla ch be oc gr hnan ht ua fo rh deth sh lu esbc
+  front,ending one.sum.line.8@a+one.sum.line.16@b mnd                +0.1731  back 1.000  test A venetian z +1.6, C z +17.1, E 0.40
+      ealt dh it mnch nser ha ue duro cntuou et iiti sbmr ih la ts on ne lf ec la fd de ng au sobu de de om nd fd mr daci no cs tn rb ifou na ci se da msfr ts mi huun
+  front,ending one.sum.line.5@a+one.sum.line.7@b mnd                 +0.1664  back 1.000  test A mdu z +2.4, C z +6.6, E 0.39
+      rsch dd ot nemt olii ia ng tsib bbnier re esme eern un tn ss hr ir th rb ab ot ut ou lo ugec tr tl ea oh gr ne tlda tc la hi bs soou nu or ec ua slni sf hd ufli
+  front,ending one.sum.line.14@a+one.sum.line.3@b mnd                +0.1644  back 1.000  test A aragonese z +3.5, C z +309.9, E 0.46
+      enoc al tr enci dicn no lt sala ntsemf ed odoc adis tr ic in un de sh eg ic du or dc ra codi se di tl al as es ides uo di ru no sfrt fb hn ad oc uiun is ed nhca
+  front,ending one.sum.line.3@a+one.sum.line.14@b mnd                +0.1633  back 1.000  test A italian z +5.7, C z +9.4, E 0.48
+      ebim hd en ttde uoet rd sf rimn nfrtmh es eten aman as eu ua dd da rd es as ds eu uo rt nfri ra ci er fr ed td aetr od dt ua di mhsi id ou at ed dodt uo ue sfnd
+  front,ending one.sum.line.11@a+one.sum.line.10@b mnd               +0.1550  back 1.000  test A navarro z +3.0, C z +24.6, E 0.36
+      ralu tu tg mdat tesr ci fl rout satlbr rh nsce ndbm ea ra ol in an uo es da ru en ti ed eunc rn ce fo tb th me rscu ul fl se sc ohnu mi te na er oemr of id eomn
+  front,ending one.sum.line.2@a+one.sum.line.9@b mnd                 +0.1541  back 1.000  test A piedmontese z +2.4, C z +11.5, E 0.39
+      uicg bc al eioh uoai ag au osgb tcoden nh elle elme de mg rd oi uc ia ua mc or uc us to rcom oc ts to tr ec eh ihec sd uf ld ns amis me ll eh uc roti rd ee ihri
+  front,ending one.sum.line.1@a+one.sum.line.15@b mnd                +0.1518  back 1.000  test A sicilian z +3.7, C z +12.4, E 0.38
+      dice nh er ricn ccet ur ag uhhf hofgii de uoce tust ei ig et ir fo ho tu de ui st cn al sbig uo ol nh nt ci rd tdeu fs im if ia fihe rf co te sr ocut en af ohad
+
+mdu: the pieces by the text above the better of its nulls (planted text came back)
+  front,ending one.sum.line.2@a+one.sum.line.13@b mdu                +0.2304  back 1.000  test A sicilian z +4.5, C z +1.4, E 0.42
+      hino ni ee lain slos if uu truo ueaffe te seta cesc ii eh eg an rb re tu mu is tl sl rf cbrf tb ou lr co hi lt egcc em ol ou uu fioe sr hc cs ts tlas en om uoem
+  front,ending one.sum.line.4@a+one.sum.line.8@b mdu                 +0.2125  back 1.000  test A francoitalian z +1.7, C z +5.7, E 0.40
+      iete mn ur goch iinn er ss cant dacutg se rlis guam nr an us ce iu ia em an tc ir is dn usmh cu ts bm lf er gl ahgl eo gh ne dd odsu al en ge if ticn us gi hgus
+  front,ending one.sum.line.12@a+one.sum.line.5@b mdu                +0.2008  back 1.000  test A italian z +3.0, C z +36.9, E 0.53
+      ucra re se euil tsee ln on odfu aliscb si ntle ront sa us ln se im ts si sa su mo ts al anil om an bo lt ni eu etsi nm as sn od fhar ba da ri me usee ls tn ants
+  front,ending one.sum.line.4@a+one.sum.line.4@b mdu                 +0.1872  back 1.000  test A navarro z +1.4, C z +10.9, E 0.45
+      isom in ed suda lame nl oe idid eodulf em enin eblu gi ru mo td un oc eg al sa ho le gr fsus in st dr mr rc sc onfg ao tr st fb nuco cn um et he made ms ch edre
+  front,ending one.sum.line.2@a+one.sum.line.15@b mdu                +0.1774  back 1.000  test A latin z +3.4, C z +2.4, E 0.52
+      stmi la ti tlic elsi ac en orbm steusm he ncue ccle ri lt es is cu td lo ci te st ee nl amiu ou ic cf ra mo te uoue ns iu en er bdir no ua ci st slti es uc autt
+  front,ending one.sum.page.12@a+one.sum.page.12@b mdu               +0.1661  back 1.000  test A frm z +2.3, C z +4.0, E 0.45
+      menc la mo anst egel ed om dior ustaho fa nelc huad ad eu eu om df ce te fe fo rn ou tn dhof lr fs nc fc iu su ofbn cr uh ls no tdrg mo ru it sf bhor gm ti lgfs
+  front,ending one.sum.line.5@a+one.sum.line.10@b mdu                +0.1594  back 1.000  test A sicilian z +3.1, C z +8.6, E 0.41
+      debo md ad tfbr omgb do en itut uaetad mo rstu aels au ef st cf ca ha ls nm ab er oh an ense ia re ii bu rh tm nmrd em ci sn ai hiia te of an eu ameb sf st ctac
+  front,ending one.sum.page.15@a+one.sum.page.2@b mdu                +0.1589  back 1.000  test A italian z +2.5, C z +31.0, E 0.43
+      mite cb cd bmal grou el as ifun riuedg be hhde hodb om ft si ui lo ni tb dg ac ol or ti isuf ta cc dm bm et at frot at li ce mf ccmh gg on fu it lsua lu dh dord
+  front,ending one.sum.line.15@a+one.sum.line.4@b mdu                +0.1551  back 1.000  test A sardinian z +3.1, C z +5.4, E 0.39
+      sate ne no iual otts il oc heec chrcfe sa lhus tiil it ou on ag hb be nc to la sd om in edar hb ab nf ie de is enal eg eb oe fa csfs la uc te sd stis og em eccf
+  front,ending one.sum.line.13@a+one.sum.line.16@b mdu               +0.1545  back 1.000  test A mnd z +1.7, C z +2.9, E 0.37
+      esth hi em ednr sdaf no ds ucbb nbullo eh isin meat ah iu ae ii og dn en am nc ti sd nr naue ug bh ag ai ss el sdeb ic sg sf rg bdro fo hu me tg odof ai st rgnr
+  front,ending one.sum.line.8@a+one.sum.line.8@b mdu                 +0.1488  back 1.000  battery not run
+  front,ending one.sum.page.6@a+one.sum.page.11@b mdu                +0.1429  back 1.000  battery not run
+
+the planted texts that went the whole way (1451), a few:
+  core none latin: back 1.000, test A latin z +17.1
+      in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b er d e re gi m i n e f r i n ci fu mr e
+  front none latin: back 1.000, test A latin z +17.1
+      in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b er d e re gi m i n e f r i n ci fu mr e
+  unit none latin: back 0.997, test A latin z +16.7
+      in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b er d e re li m i n e f r i n ci fu mr e
+  core,ending none latin: back 1.000, test A latin z +24.4
+      inho cl ib roco nten ta cu ilib erdici tu rsec retu ms ec re to ru ma ri st ot il is si ueli be rd er eg im in efri nc if um re gume td om in or umco ns id eran
+  front,ending none latin: back 1.000, test A latin z +24.4
+      inho cl ib roco nten ta cu ilib erdici tu rsec retu ms ec re to ru ma ri st ot il is si ueli be rd er eg im in efri nc if um re gume td om in or umco ns id eran
+  start none latin: back 1.000, test A latin z +17.1
+      in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b er d e re gi m i n e f r i n ci fu mr e
+  start,end none latin: back 1.000, test A latin z +24.4
+      inho cl ib roco nten ta cu ilib erdici tu rsec retu ms ec re to ru ma ri st ot il is si ueli be rd er eg im in efri nc if um re gume td om in or umco ns id eran
+  high none latin: back 1.000, test A latin z +17.1
+      in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b er d e re gi m i n e f r i n ci fu mr e
+  high,end none latin: back 1.000, test A latin z +24.4
+      inho cl ib roco nten ta cu ilib erdici tu rsec retu ms ec re to ru ma ri st ot il is si ueli be rd er eg im in efri nc if um re gume td om in or umco ns id eran
+  piece none latin: back 1.000, test A latin z +24.9
+      in ho cli bro con te nta cuil ibe rd ic itu r se cre tu ms ec reto rum ar is to til is si ue l ibe rd er egi mine fri n ci fum re gu me t d om in oru mco nsi de
+  cut:PbtB|eaidcy none latin: back 0.197, test A latin z +6.9
+      ralo co so loco nata ci ce ruse teloco se setu lise me tu li co ni di so du ra su re si rilo gi ne ta to sa ra teno nu se ma li gidi da ma ra ra raco ne re tata
+  cut:btB|eaidcy none latin: back 1.000, test A latin z +24.3
+      inho cl ib roco nten ta cu ilib erdici tu rsec retu ms ec re to ru ma ri st ot il is si ueli be rd er eg im in efri nc if um re gume td om in or umco ns id eran
