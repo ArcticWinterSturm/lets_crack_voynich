@@ -546,7 +546,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Zobáček je skutečné `v`, ne čára začátku disku"
 remotefox = "23. 11. ~10:00 (chat agentky kola): „cara na zacatku disku je pravdepodobne pozdejsi, skutecny v“"
 co = "(23. 11.): platí skutečné `v` (prstenec 3 na 292 až 296°, prstenec 4 na 305 až 309°), ne čára začátku disku na 308,55°. Obrázky a komponenty, které kreslí nebo používají čáru začátku jako zobáček, najít a přepnout na skutečné `v`."
-stav = "agentka kola, 23. 11.: jen úkol, kód nezměněn."
+stav = "hotovo 23. 11. (89e8e1d8): zobáček v obrázcích i ve jménech polohy (`thread.beak`, `turn_of`, `thread_word_figure`, vstup `zobacek`) je hrot holého `v` otáčeného disku (`thread.beak_tip`; u disku 34 `v` prstence 3, osa: `\"r4 170 q4\"` vezme `v` prstence 4), čára začátku disku zůstává jen souřadnicí natočení a v obrázku tenkou čarou bez jména; natočení uložených obrázků se nepohnulo, obrázky loupání přegenerované. Slovní „zobáček na …“ v textech `remotefox/` znamená čáru začátku (u disku 34 o ~2,75 znaku řady jinde), nepřepsané."
 pohled = "23. 11."
 fakta = []
 
