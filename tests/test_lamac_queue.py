@@ -80,6 +80,9 @@ def test_job_name_families():
     assert queue.job_name(["untwist_tongues:", "run", "--part", "5", "--parts", "1451", "--job", "untwist_tongues_0005"]) == "untwist_tongues_0005"
     assert queue.SCRIPTS["untwist_tongues:"] == "analysis/slovo/untwist_tongues.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["untwist_tongues:"]).is_file()
+    assert queue.job_name(["autokey_orders:", "run", "--part", "5", "--job", "autokey_orders_00005"]) == "autokey_orders_00005"
+    assert queue.SCRIPTS["autokey_orders:"] == "analysis/slovo/autokey_orders.py"
+    assert (queue.CODE_DIR / queue.SCRIPTS["autokey_orders:"]).is_file()
     assert queue.job_name(["round_trip:", "run", "--steps", "1,2", "--part", "5", "--parts", "300", "--job", "round_trip_s12_0005"]) == "round_trip_s12_0005"
     assert queue.SCRIPTS["round_trip:"] == "bruteforcers/short_programs/round_trip.py"
     assert (queue.CODE_DIR / queue.SCRIPTS["round_trip:"]).is_file()
