@@ -2,7 +2,37 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-794 běhů, 45 obalů rodin; výsledek zapsaný u 485, „nezapsáno“ u 309.
+804 běhů, 45 obalů rodin; výsledek zapsaný u 495, „nezapsáno“ u 309.
+
+## 2026-11-23
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [untwist_tongues](2026-11-22_untwist_tongues/README.md) | — | ne: v žádném z 27 jazyků nedá žádné pravidlo ani řez z rukopisu text; kusy, které v poolu vyšly 0,25 až 0,35 bitu na symbol nad svými nulami, při opakování se šesti nulami nad nulami nestojí (skóre textu samo se mezi běhy hledání liší až o 0,4) a čtou směs písmen | I360 | `scripts/analysis/slovo/untwist_tongues.py` |
+
+## 2026-11-22
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [edy_line](2026-11-22_edy_line/README.md) | — | slabé ne: nejlepší báze `pair` napíše 37 z 80 výskytů `-edy`, všechny jako předpona + `d` + `y` (konec `saly` prstence 1) při jednom T, `matched` 27,8 (2 z 10 losů stejně nebo výš); přes 12 bází je nakreslené kolo nad všemi nebo skoro všemi losy `matched` u 5, u ostatních uvnitř; „při jednom T“ je triviální (týž kus) | I365 | `scripts/analysis/kolo/pair_readable.py` |
+| [envelope_turns_dealt](2026-11-22_envelope_turns_dealt/README.md) | — | proti nule `dealt`: obálka ano (92 ze 106 bází nad všemi 10 losy, všech 92 `pair`), čtení ne (nakreslené minus rozdané +0,008 slov, 54 z 86 členů nad); proti férové nule `matched` je obálka `pair` jen z poloviny (50 z 96, +0,042; `2026-11-22_pair_readable/`). `pairgap` na rukopisu ne: 90 bází, 18 900 členů, latinu vrátí 2 493, nejlíp 0,344 slov jeho stránek, proti rozdanému +0,005 | I362, I364 | `scripts/analysis/kolo/envelope_turns.py` |
+| [pair_readable](2026-11-22_pair_readable/README.md) | — | nula `dealt` natahovala znaky a dělala z poloviny artefakt; proti `matched` jednoznačnost ne (latinu vrátí 0,111 členů na nakresleném kole, 0,076 až 0,126 na `matched`, pod nakresleným 4 losy z 6), obálka `pair` jen z poloviny (nad všemi losy u 50 z 96 bází, +0,042; proti `dealt` bylo 92, +0,079), `pairgap` padá (5 z 96, +0,002) | I364 | `scripts/analysis/kolo/pair_readable.py` |
+| [round_trip_prefix_short](2026-11-22_round_trip_prefix_short/README.md) | — | kontrola: jen `pairgap` je použitelná; `pairone` a `pairsecond` mají díru (jednoznakový kus se čte jako začátek páru) a na rukopis nešly. `pairgap` na rukopisu: `2026-11-22_envelope_turns_dealt/` (ne, strop 0,344) | I362 | `scripts/bruteforcers/short_programs/round_trip_prefix.py` |
+
+## 2026-11-21
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [envelope_turns](2026-11-21_envelope_turns/README.md) | — | ne pro obálku jako míru kola: nakreslené kolo 0,7696 slov jeho stránek, rozdané v průměru 0,761 až 0,768 (2 až 5 z 10 losů stejně nebo výš); obálka `two3one` měří zásobu začátků položek prstenců 3 a 4, ne kde stojí. Jediná báze, kde uspořádání něco dělá, je `pair` (0,541 proti 0,468 ± 0,031, 0 z 10; z poloviny artefakt nuly, viz `2026-11-22_pair_readable/`). Otočení předpovídá jen šev | I363 | `scripts/analysis/kolo/envelope_turns.py` |
+| [round_trip_prefix](2026-11-21_round_trip_prefix/README.md) | — | ne: z 390 096 členů várky `marknear2` vrátí latinu 61, aspoň 0,3 jeho stránek nerozebere nikdo, baterií nikdo; nejlepší 0,228 slov (q-slova 0,307); předpona z prstence 1 + jeden kus nenapíše `-edy` ani začátek `ch`/`sh` | I362 | `scripts/bruteforcers/short_programs/round_trip_prefix.py` |
+| [round_trip_prefix_two](2026-11-21_round_trip_prefix_two/README.md) | — | ne: z 598 044 členů `two3one` vrátí latinu 18, nejlíp 0,322 slov jeho stránek, baterií nikdo; z 34 228 členů levných várek vrátí latinu 1 946, aspoň 0,3 nikdo (nejlíp 0,23); obálky složí až 0,77 slov, ale báze, které rukopis složí, nejdou jednoznačně číst | I362, I363 | `scripts/bruteforcers/short_programs/round_trip_prefix.py` |
+
+## 2026-11-20
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [round_trip](2026-11-20_round_trip/README.md) | — | ne: z 1 045 580 členů baterií prošli 3 a žádný nestojí (C z 0,5 až 2,7, E z −0,8 až 1,0, latina nečitelná); strop okolo poloviny slov jeho stránek (nejlíp 0,514), slova `qo-` + cokoli jiného než `k` a lavice s vysokým znakem nečte skoro nikdo | I361 | `scripts/bruteforcers/short_programs/round_trip.py` |
+| [untwist_sweep](2026-11-20_untwist_sweep/README.md) | — | ne: žádné pravidlo s viditelným pootočením nedá z rukopisu latinu, ani když se pořadí abecedy na řadě nepředpokládá; u kusů, které prošly baterií, leží ve slovech latinského slovníku nejvýš 0,49 písmen (medián 0,33), u zasazené latiny 0,56 až 0,74 | I359 | `scripts/analysis/slovo/untwist_sweep.py` |
 
 ## 2026-11-19
 

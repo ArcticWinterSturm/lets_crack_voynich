@@ -474,7 +474,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Tvrdí:** Na kole stojí 74 dvojic sousedních písmen (všechny prstence se středem a `dairal`, lavice jako znak od 9. 11.). Kde slovo má dvojici, kterou kolo nemá, písař mezi těmi písmeny řízl v každém rozkladu. Písmeno s takovým řezem z obou stran (nebo s řezem a krajem slova) je kus o jednom znaku. To je odpověď na „proč jen jeden znak“ bez pravidla rozkladu.
 
-**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`, `~/.cache/kolo_pouziti_save/l27_fake_wheel.py`
 
 > !! (RemoteFox, 8. 11. 02:24:45, chat controllera, přepis fdd0c927) „proc tady urizne levou cast, proc tady pravou, proc tady jen jeden znak, nemusime odpovedet na vsechno, ale idealne na co nejvic“
 
@@ -482,17 +482,21 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Výklad (Fable):** Nejlepší dnešní výsledek: `l|ch`, `l|o`, `l|sh` je jeho přilepené `l` strukturně (po `l` má kolo jen `y`, `k`, `s` a konec slova). Dvojice po `ch` jsou totéž pro `ch`.
 
+**Výklad (agentka kola):** Měření (sonda 10. 11., doplněno 23. 11.): vynucené první písmeno na začátku řádku a odstavce (L27) dá i falešné kolo složené z náhodných slov týchž stránek s tolika různými dvojicemi písmen jako skutečné kolo: vlastnost textu, kolo nerozliší. Podíl slov s vynuceným řezem celkem (0,27) a seznam vynucených řezů se na falešném kole zvlášť nepočítaly. Slabé: falešná kola jsou ze slov týchž stránek, skript mimo repo.
+
 ### L27 · Vynucené první písmeno na začátku řádku a odstavce
 
 **Čí:** jeho (výklad) + Fable (míra) + Opus (výpočet) · **stav:** drží
 
 **Tvrdí:** Slovo, jehož první písmeno kolo vynutí samotné (první dvojice písmen na kole není), stojí na začátku odstavce u 0,53 slov a na začátku řádku u 0,26, uvnitř řádku jen u 0,12 a na konci řádku u 0,17.
 
-**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`, `L26`, `L18`
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`, `L26`, `L18`, `~/.cache/kolo_pouziti_save/l27_fake_wheel.py`
 
 > !! (RemoteFox, 8. 11. 10:28:32, chat Fable, přepis 55f65e9a) „voynichstina insertuje _nekdy_ na zacatky radku a odstavcu pismena navic. moje teorie uplne od zacatku od doby co jsem tohle zacal videt statistikou byla ze je to nastaveni sifrovaci pomucky. … mozna to dela i uprostred vety tak ze proste ke slovu prilepi pismeno.“
 
 **Výklad (Opus):** Jeho osm stránek, slova o dvou a více písmenech bez lavice (čtení od 9. 11.): začátek odstavce 20 z 38, začátek řádku 65 z 248, uvnitř řádku 254 z 2 067, konec řádku 48 z 277. Hrubě je to proti podílu uvnitř řádku asi 7,6 a 6,7 směrodatné odchylky. Drží i po stránkách: f66r 11 z 31 začátků (0,35) proti 0,17 uvnitř řádku, f58r 16 z 35 (0,46) proti 0,17. Na f66r jsou to začátky řádků P1 `pdaiin` (`p|d`), 3 `ykshedy` a 6 `ykeeody` (`y|k`), 11 a 17 `shor` (`sh|o`), 16 `dorshedy` a 29 `dor` (`d|o`), P18 `psheody` (`p|sh`), 23 `sshedy`, 24 `ysheeod`, 32 `lchey` (`l|ch`). Na začátku odstavce začíná písmenem řady skoro každé slovo (36 z 38, galgeny `p`, `t`, `k`, `f`). Hromadění ale drží i jen mezi slovy na písmeno řady: začátek odstavce 19 z 36 (0,53), začátek řádku 55 z 180 (0,31), uvnitř řádku 140 z 936 (0,15), asi 6,4 a 5,9 směrodatné odchylky. U slov na jiné písmeno je slabé: začátek řádku 10 z 68 (0,15) proti 0,10 uvnitř. Jeho čtení „nastavení“ tím sílí a nese ho hlavně první písmeno z řady. Se znakem sloupce f66r to vazbu nemá (L23).
+
+**Výklad (agentka kola):** Měření (sonda 10. 11., doplněno 23. 11.): falešné kolo složené z náhodných slov týchž stránek s tolika různými dvojicemi písmen jako skutečné kolo (300 losů) dává vynucené první písmeno na začátku řádku 0,25 proti 0,26 a na začátku odstavce 0,46 proti 0,54: vlastnost textu, kolo nerozliší. Slabé: falešná kola jsou ze slov týchž stránek (kola ze slov jiných stránek nezkoušena), skript mimo repo.
 
 ### L28 · Sloupec f66r jako nastavení zobáčku na začátku řádku
 
