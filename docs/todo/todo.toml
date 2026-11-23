@@ -555,8 +555,8 @@ id = "T161"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Autoklíč na otevřené písmeno: tabulku symbol → místo řady vzít z kresby"
-co = "(po I359 až I362): autoklíč na otevřené písmeno s neznámým pořadím abecedy je nepokrytý, hledání tabulky symbol → místo řady zasazenou latinu nenašlo, i když ji míra pozná. Tabulku nevybírat hledáním, ale vzít z kresby (registr prstence 1 s řadou, I293); pořadí abecedy nechat baterii (`box.battery`)."
-stav = "agentka kola, 23. 11."
+co = "(návrh agentky kola, po I359 až I362): autoklíč na otevřené písmeno s neznámým pořadím abecedy je nepokrytý, hledání tabulky symbol → místo řady zasazenou latinu nenašlo, i když ji míra pozná. Tabulku nevybírat hledáním, ale vzít z kresby (registr prstence 1 s řadou, I293); pořadí abecedy nechat baterii (`box.battery`)."
+stav = "agentka kola, 23. 11.: podoba s tabulkou z kresby není nová, autoklíč na otevřené písmeno čtený geometrií kola padl dvakrát (roh se stavem I300, členové `aim:plain.*` v I361). Otevřená zůstává jen podoba s učenou tabulkou: staví se hledání, které ji na zasazené latině najde; rukopis až po prošlé kontrole."
 pohled = "23. 11."
 fakta = ["I293", "I359", "I361"]
 
@@ -565,8 +565,8 @@ id = "T162"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Začátek slova jako konec předchozího kroku"
-co = "Šev, lavice na začátku slova a `q` jako tři podoby jednoho výstupu: začátek slova je konec kroku, který začal slovem před. Jednotka od vysokého místa k vysokému místu jako řez pro čtenáře."
-stav = "agentka kola, 23. 11."
+co = "(návrh agentky kola): šev, lavice na začátku slova a `q` jako tři podoby jednoho výstupu: začátek slova je konec kroku, který začal slovem před. Jednotka od vysokého místa k vysokému místu jako řez pro čtenáře."
+stav = "agentka kola, 23. 11.: řez přes mezeru (koncovka + přední kus dalšího slova jako jeden symbol) se staví pro čtenáře s odtočením, se zasazenou latinou; výsledek zatím není."
 pohled = "23. 11."
 fakta = ["I330", "I354", "I363"]
 
@@ -575,9 +575,8 @@ id = "T163"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Stránky s `-edy` proti stránkám bez něj jako dvě nastavení téhož kola"
-co = "f66r a f85r1 proti f58r a f49v: co stojí na místě `-edy` na stránkách, kde `-edy` skoro není, a jaké nastavení kola dá jedno i druhé."
-stav = "agentka kola, 23. 11."
-pohled = "23. 11."
+co = "(návrh agentky kola): f66r a f85r1 proti f58r a f49v: co stojí na místě `-edy` na stránkách, kde `-edy` skoro není, a jaké nastavení kola dá jedno i druhé."
+stav = "agentka kola, 23. 11.: z velké části změřeno v říjnu, nepouštět znovu bez nového tvaru: mezi skupinami textu se nepřejmenuje žádná koncovka ani jádro a zasazený rotor test najde (H17, `group_keys.py`); `-edy` v B je z větší části nová koncovka, ne přilepené `d` z A (P13). Mez obou: počty nad ZL a nad starým čtením, ne nad jeho čtyřmi stránkami."pohled = "23. 11."
 fakta = ["I365"]
 
 [[ukol]]
@@ -586,6 +585,6 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Koncovka pod koncem položky prstence 1"
 co = "Hypotéza subagentky z 22. 11. (I365), neměřená: koncovka slova stojí při poloze, kde nad místem řady leží konec položky prstence 1 (`-dy` pod `saly`, `-ey` pod `yty`, `-ol` pod `l`, `-aiin` pod `opaiin`), takže koncovka určuje předposlední písmeno otevřeného textu."
-stav = "agentka kola, 23. 11."
+stav = "agentka kola, 23. 11.: neměřeno jako takové, ale obě čtení už mají blízký výsledek: koncovka jako písmeno bez stavu je řez slova v I359 a I360 (nečte), znak řady pod koncem slova jako stav pro další slovo je jeden z deseti vztahů švu na kole z 18. 11. (nic nad rozdané kolo, bez zasazené kontroly). Pouštět jen s novým tvarem."
 pohled = "23. 11."
 fakta = ["I365"]
