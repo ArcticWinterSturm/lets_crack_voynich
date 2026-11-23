@@ -576,7 +576,8 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Stránky s `-edy` proti stránkám bez něj jako dvě nastavení téhož kola"
 co = "(návrh agentky kola): f66r a f85r1 proti f58r a f49v: co stojí na místě `-edy` na stránkách, kde `-edy` skoro není, a jaké nastavení kola dá jedno i druhé."
-stav = "agentka kola, 23. 11.: z velké části změřeno v říjnu, nepouštět znovu bez nového tvaru: mezi skupinami textu se nepřejmenuje žádná koncovka ani jádro a zasazený rotor test najde (H17, `group_keys.py`); `-edy` v B je z větší části nová koncovka, ne přilepené `d` z A (P13). Mez obou: počty nad ZL a nad starým čtením, ne nad jeho čtyřmi stránkami."pohled = "23. 11."
+stav = "agentka kola, 23. 11.: z velké části změřeno v říjnu, nepouštět znovu bez nového tvaru: mezi skupinami textu se nepřejmenuje žádná koncovka ani jádro a zasazený rotor test najde (H17, `group_keys.py`); `-edy` v B je z větší části nová koncovka, ne přilepené `d` z A (P13). Mez obou: počty nad ZL a nad starým čtením, ne nad jeho čtyřmi stránkami."
+pohled = "23. 11."
 fakta = ["I365"]
 
 [[ukol]]
