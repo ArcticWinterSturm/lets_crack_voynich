@@ -6,8 +6,10 @@ as the scribe drew them, in their places, with the reading as small tags underne
 Layout   Clockwise from twelve o'clock runs left to right. Bands from the top: outside (dairal), ring 1, ring 2
          (the row of seventeen, four times), ring 3, ring 4; the outer edge of every ring is the top of its band.
          Grey, scaled down to SCALE of the scan radially and ANGLE_STEP degrees per column.
-Marks    Red line: the start of every quarter (quarter 1 at 308.55 degrees is the zero line: the beak of ring 1, the
-         beak of ring 4 and the start of dairal on one ray). Blue ticks: the measured start of every item of the row
+Marks    Red line: the start of every quarter (quarter 1 at 308.55 degrees is the line of the start of the discs on
+         the parchment, not a beak; RemoteFox 23 Nov 2026: "cara na zacatku disku je pravdepodobne pozdejsi,
+         skutecny v". The beaks are the bare v beside it, on the scan: ring 1 at 309.2, ring 4 at 307.1, ring 3 at
+         294.0, box.wheel.thread.beak_tip). Blue ticks: the measured start of every item of the row
          (the quarters are not equal: 97.7 / 89.0 / 84.7 / 88.7 degrees), numbered 1 to 17 inside its quarter
          (place 1 is o, 2 l, 3 d, 4 r, 5 v, 6 x, 7 k, 8 m, 9 f/p, 10 169v, 11 t, 12 s?, 13 170, 14 171, 15 y,
          16 e, 17 172), the same numbering as box.sources.wheel.row() (places of the row from 1).

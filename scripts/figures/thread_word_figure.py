@@ -7,11 +7,14 @@ ale treba slovo konkretni, jak se vlastne opisuje, jak je kolo nastaveny a tak")
 Input   a setting (Setting, the TOML body of a ```kolo``` block, keys in Czech as in the registers of the project):
           slovo        the word, an EVA spelling read by the canon (box.wheel.envelope.decompose_spellings);
           seskupeni    the grouping of the discs (box.wheel.disc), "12|34" when left out;
-          natoceni     one turn per turning disc in degrees clockwise (box.wheel.thread: delta = the middle of a place
-                       of the row minus 308.55; -24 aims the beak at 171 q4), [0] when left out, or "auto";
+          natoceni     one turn per turning disc in degrees clockwise from the drawing (box.wheel.thread: -24 brings
+                       the line of the start of the disc onto 171 q4, the v of ring 3 next to t q4), [0] when left out,
+                       or "auto";
           zobacek      instead of natoceni, where the beak of every turning disc points, as places of the row
-                       ("170 q4" or ["170 q4", "k q2"]): each disc turned so that its beak stands on the middle of
-                       the place (thread.turn_of); only while the row stands (12|34, 12|3|4);
+                       ("170 q4" or ["170 q4", "k q2"]): each disc turned so that the tip of its v stands on the
+                       middle of the place (thread.turn_of); the v is the disc's ring next to the row
+                       (thread.beak_ring: r3 of 34), "r4 170 q4" takes the v of another ring of the disc; only while
+                       the row stands (12|34, 12|3|4);
           rezy         the cuts allowed: "wlr" (whole, left, right; default), "wlri", "all" (thread.VARIANTS);
           dva_kusy     kinds of two pieces of one item at one position of the thread (thread.SAME_ITEM), none by default;
           kusy         optional, the pieces the word must take, each "letters = r<ring> <item> <cut>" as
@@ -25,16 +28,17 @@ Input   a setting (Setting, the TOML body of a ```kolo``` block, keys in Czech a
         Nothing about the thread is typed in: the solver (readers.advance) finds the fewest positions of the thread
         that spell the word at the turns, with the pieces under each and the arc of the thread that holds them.
 Picture left the wheel from above: the four rings, the centre and dairal as the arcs of their glyphs at the turns of
-        their discs (the scale of radii as on the scan), the zero line (beak) of every turned disc and its drawn
-        place dashed, the turn as an arrow, the thread as a line from the centre (the arc that holds the pieces
+        their discs (the scale of radii as on the scan), the beak of every turned disc (a triangle on the tip of its
+        v, the other v of the disc a small one) and its drawn place dashed, the turn as an arrow, the line of the
+        start of the disc thin (it is on the parchment, RemoteFox 23 Nov 2026 holds it later; not a beak), the thread as a line from the centre (the arc that holds the pieces
         shaded), the copied glyphs in red. Right, one strip per position of the thread: the glyphs of every ring
         within WINDOW degrees of the thread, as they stand after the turn, the items as boxes, the thread as a
         vertical line, the copied glyphs red. Below them the word cut into its pieces, an arrow from every piece on
         the strip to its letters, under each piece where it comes from and what the cut is.
 Words   (RemoteFox 8 Nov 2026: "nastavit pro me presny uhel je tezky, nastavit zobacek na pismeno easy") a setting
-        is said the way a person makes it, by glyphs and not by degrees (Beak, pointed_text): the beak of every
-        turned disc on a place of the row and the glyph of r1 above it (on the disc that carries the row, its
-        start on a glyph of r1), the thread over a place of the row and a glyph of every ring; off the middle of a
+        is said the way a person makes it, by glyphs and not by degrees (Beak, pointed_text): the v of every
+        turned disc on a place of the row and the glyph of r1 above it (on the disc that carries the row, which has
+        no v by its start, the start of the row on a glyph of r1), the thread over a place of the row and a glyph of every ring; off the middle of a
         glyph in quarters of the step to its neighbour, on its edge, or between two (thread.point_at). The degrees
         stay only in brackets in the legend.
 
@@ -138,6 +142,7 @@ class Setting:
     words: tuple[str, ...]
     grouping: str = "12|34"
     turns: tuple[float, ...] | None = (0.0,)
+    beak_rings: tuple[int | None, ...] = ()
     cuts: str = "wlr"
     same: frozenset[str] = thread.CLEAN
     pieces: tuple[tuple[str, str], ...] = ()
@@ -158,7 +163,7 @@ class Setting:
         words = tuple(block["slovo"].split())
         grouping = block.get("seskupeni", "12|34")
         turning = len(disc_rings(grouping)) - 1
-        turns = turns_of_block(block, grouping)
+        turns, beak_rings = turns_of_block(block, grouping)
         if turns is not None and len(turns) != turning:
             raise ValueError(f"kolo block {block['slovo']}: {grouping} has {turning} turning discs, {len(turns)} given")
         if turns is None and len(words) != 1:
@@ -174,6 +179,7 @@ class Setting:
             words=words,
             grouping=grouping,
             turns=turns,
+            beak_rings=beak_rings,
             cuts=cuts,
             same=same,
             pieces=tuple(parse_piece(piece) for piece in block.get("kusy", [])),
@@ -198,19 +204,49 @@ class Setting:
         disc = thread.ring_disc(self.grouping)[ring]
         return 0.0 if disc == 0 else self.turns[disc - 1]
 
+    def beak_ring(self, disc: int) -> int | None:
+        """The ring whose v is the beak of a turning disc (1..): the one zobacek named, else thread.beak_ring."""
+        if disc - 1 < len(self.beak_rings) and self.beak_rings[disc - 1] is not None:
+            return self.beak_rings[disc - 1]
+        return thread.beak_ring(disc_rings(self.grouping)[disc])
 
-def turns_of_block(block: dict, grouping: str) -> tuple[float, ...] | None:
-    """The turns a block gives: natoceni in degrees, or zobacek as places of the row the beaks stand on; None = auto."""
+
+def turns_of_block(block: dict, grouping: str) -> tuple[tuple[float, ...] | None, tuple[int | None, ...]]:
+    """
+    The turns a block gives, natoceni in degrees or zobacek as places of the row the v of the discs stand on (None =
+    auto), and the ring of the v zobacek named per disc (None = the disc's own, thread.beak_ring).
+    """
     if "zobacek" not in block:
         given = block.get("natoceni", [0.0] * (len(disc_rings(grouping)) - 1))
-        return None if given == AUTO else tuple(float(turn) for turn in given)
+        return (None if given == AUTO else tuple(float(turn) for turn in given)), ()
     if "natoceni" in block:
         raise ValueError(f"kolo block {block['slovo']}: natoceni and zobacek both given, one of them")
     if thread.ring_disc(grouping)[data.ROW_RING] != 0:
         raise ValueError(f"kolo block {block['slovo']}: zobacek aims at the row, which turns itself in {grouping}; use natoceni")
 
     named = block["zobacek"]
-    return tuple(thread.turn_of(thread.row_place_named(name)) for name in ([named] if isinstance(named, str) else named))
+    names = [named] if isinstance(named, str) else named
+    discs = disc_rings(grouping)[1:]
+    if len(names) != len(discs):
+        raise ValueError(f"kolo block {block['slovo']}: {grouping} has {len(discs)} turning discs, {len(names)} beaks given")
+
+    turns, rings = [], []
+    for name, rings_of_disc in zip(names, discs):
+        ring, place = beak_named(name, rings_of_disc)
+        turns.append(thread.turn_of(place, ring or thread.beak_ring(rings_of_disc)))
+        rings.append(ring)
+    return tuple(turns), tuple(rings)
+
+
+def beak_named(name: str, rings: tuple[int, ...]) -> tuple[int | None, int]:
+    """'170 q4' -> (None, 63): the disc's own v; 'r4 170 q4' -> (4, 63): the v of ring 4, which must be on the disc."""
+    head, _, rest = name.strip().partition(" ")
+    if not re.fullmatch(r"r\d", head):
+        return None, thread.row_place_named(name)
+    ring = int(head[1:])
+    if ring not in rings or ring not in thread.BEAK_RINGS:
+        raise ValueError(f"zobacek {name!r}: no v of r{ring} on the disc of rings {rings}")
+    return ring, thread.row_place_named(rest)
 
 
 def parse_piece(text: str) -> tuple[str, str]:
@@ -353,38 +389,41 @@ def word_panel_width() -> float:
 def title(setting: Setting, solution: Solution) -> str:
     where = f" ({setting.locus})" if setting.locus else ""
     found = beaks(setting)
-    noun = "zobáček" if len(found) == 1 else "zobáčky"
     positions = len(solution.threads)
     threads = "poloha" if positions == 1 else "polohy" if positions < 5 else "poloh"
-    return f"{setting.text}{where}   ·   disky {setting.grouping}, {noun}: {'; '.join(beak.title() for beak in found)}   ·   {positions} {threads} niti"
+    return f"{setting.text}{where}   ·   disky {setting.grouping}, {'; '.join(beak.title() for beak in found)}   ·   {positions} {threads} niti"
 
 
 @dataclass(frozen=True)
 class Beak:
     """
-    The beak of a turned disc (the triangle on its line of the start) the way a person sets it: the disc's rings, its
-    turn, where the beak points (a place of the row; on the disc that carries the row, its start on a glyph of r1)
-    and the glyph of r1 above the beak (None when it points at r1 itself).
+    The beak of a turned disc the way a person sets it: the disc's rings, its turn, the ring of the v that is the
+    beak (None on the disc that carries the row: its start), where it points (a place of the row; for the row, its
+    start on a glyph of r1), the glyph of r1 above it (None when it points at r1 itself), and where the other v of the
+    disc point (ring, place of the row).
     """
 
     rings: tuple[int, ...]
     turn: float
+    ring: int | None
     aims: thread.Pointed
     above: thread.Pointed | None
+    others: tuple[tuple[int, thread.Pointed], ...] = ()
 
     @property
     def names(self) -> str:
         return ", ".join(RING_NAMES[ring] for ring in self.rings if ring in RING_NAMES)
 
     def title(self) -> str:
-        if self.above is None:
+        if self.ring is None:
             return f"začátek řady {pointed_text(self.aims, 'na r1 ')}"
-        return f"{self.names} {pointed_text(self.aims, 'na ')}"
+        return f"zobáček v r{self.ring} {pointed_text(self.aims, 'na ')}"
 
     def legend(self) -> str:
-        if self.above is None:
+        if self.ring is None:
             return f"▲ {self.names}: začátek řady (o q1) {pointed_text(self.aims, 'na r1 ')}   ({degrees(self.turn)})"
-        return f"▲ {self.names}: zobáček {pointed_text(self.aims, 'na ')}, nad ním r1 {pointed_text(self.above)}   ({degrees(self.turn)})"
+        others = "".join(f"; v r{ring} {pointed_text(pointed, 'na ')}" for ring, pointed in self.others)
+        return f"▲ {self.names}: zobáček v r{self.ring} {pointed_text(self.aims, 'na ')}{others}, nad ním r1 {pointed_text(self.above)}   ({degrees(self.turn)})"
 
     def short(self) -> str:
         """For the label of a strip: the glyph it points at, ≈ when off its middle."""
@@ -399,11 +438,13 @@ def beaks(setting: Setting) -> list[Beak]:
     row_turn = setting.turn_of(data.ROW_RING)
     for disc, rings in enumerate(disc_rings(setting.grouping)[1:], 1):
         turn = setting.turns[disc - 1]
-        tip = thread.ROW_ZERO + turn
-        if data.ROW_RING in rings:
-            found.append(Beak(rings, turn, thread.point_at(1, tip), None))
+        ring = setting.beak_ring(disc)
+        if ring is None:
+            found.append(Beak(rings, turn, None, thread.point_at(1, thread.ROW_ZERO + turn), None))
             continue
-        found.append(Beak(rings, turn, thread.point_at(data.ROW_RING, tip - row_turn), thread.point_at(1, tip)))
+        tip = thread.beak_tip(ring) + turn
+        others = tuple((other, thread.point_at(data.ROW_RING, thread.beak_tip(other) + turn - row_turn)) for other in rings if other in thread.BEAK_RINGS and other != ring)
+        found.append(Beak(rings, turn, ring, thread.point_at(data.ROW_RING, tip - row_turn), thread.point_at(1, tip), others))
     return found
 
 
@@ -443,9 +484,9 @@ def pointed_text(pointed: thread.Pointed, on: str = "", items: bool = True) -> s
 
 def glyph_name(ring: int, place: int, glyph: int, item: bool = True) -> str:
     """A glyph as a person finds it: a place of the row with its quarter; on another ring the glyph and its item."""
-    if ring == data.ROW_RING:
-        return thread.row_place(place)
     found = thread.glyph_item(ring, place)
+    if ring == data.ROW_RING:
+        return thread.row_place(place) + (f" „{sign_text(found.glyphs[glyph].text)}“" if len(found.glyphs) > 1 else "")
     sign = f"„{sign_text(found.glyphs[glyph].text)}“"
     return f"{sign} ({sign_text(found.text)})" if item and len(found.glyphs) > 1 else sign
 
@@ -484,7 +525,7 @@ def draw_wheel(axes, setting: Setting, solution: Solution) -> None:
         if disc:
             colour = draw_turn(axes, setting, disc, rings)
             legend += [(line, colour) for line in wrapped(found[disc - 1].legend())]
-    legend.append(("čárkovaně: zobáček v kreslené poloze", INK))
+    legend.append(("čárkovaně: zobáček v kreslené poloze; tenká čára: začátek disku", INK))
     for k, (text, colour) in enumerate(legend):
         axes.annotate(text, (0.0, 0.01), xycoords="axes fraction", xytext=(0, LEGEND_LINE * (len(legend) - 1 - k)), textcoords="offset points", fontsize=8, color=colour, ha="left", va="bottom")
 
@@ -503,36 +544,50 @@ def draw_wheel(axes, setting: Setting, solution: Solution) -> None:
 
 
 def wrapped(line: str) -> list[str]:
-    """A line of the legend longer than LEGEND_WIDTH broken before the glyph of r1 above the beak."""
-    head, sep, tail = line.partition(", nad ním ")
-    if len(line) <= LEGEND_WIDTH or not sep:
+    """A line of the legend longer than LEGEND_WIDTH broken before the other v of the disc and the glyph of r1 above the beak."""
+    if len(line) <= LEGEND_WIDTH:
         return [line]
-    return [head, f"      nad ním {tail}"]
+    parts = re.split(r"; (?=v r\d)|, (?=nad ním )", line)
+    return [parts[0], *(f"      {part}" for part in parts[1:])]
 
 
 def draw_turn(axes, setting: Setting, disc: int, rings: tuple[int, ...]) -> str:
     """
-    The beak of a turned disc: its drawn zero line dashed, the turned one solid, an arrow between them. Returns the
-    colour of the disc (its line of the legend is Beak.legend).
+    A turned disc: the line of its start thin where it stands, its beak (the tip of its v; on the disc of the row its
+    start) as a triangle, the beak's drawn place dashed and an arrow between them, the other v of the disc as small
+    triangles. Returns the colour of the disc (its line of the legend is Beak.legend).
     """
     turn = setting.turns[disc - 1]
     bands = [data.INK_BANDS[ring] for ring in rings if ring in data.INK_BANDS]
     inner = min(band[0] for band in bands) if data.CENTRE_RING not in rings else 0
     outer = max(band[1] for band in bands)
     colour = DISC_EDGES[disc % 4]
-    for angle, style in ((thread.ROW_ZERO, "--"), (thread.ROW_ZERO + turn, "-")):
+    a, b = point(inner, thread.ROW_ZERO + turn), point(outer + 14, thread.ROW_ZERO + turn)
+    axes.plot([a[0], b[0]], [a[1], b[1]], color=colour, linewidth=0.7)
+
+    ring = setting.beak_ring(disc)
+    drawn = thread.ROW_ZERO if ring is None else thread.beak_tip(ring)
+    for angle, style in ((drawn, "--"), (drawn + turn, "-")):
         a, b = point(inner, angle), point(outer + 14, angle)
         axes.plot([a[0], b[0]], [a[1], b[1]], color=colour, linewidth=1.6, linestyle=style)
-    tip = point(outer + 14, thread.ROW_ZERO + turn)
-    base = (point(outer + 60, thread.ROW_ZERO + turn - 2.0), point(outer + 60, thread.ROW_ZERO + turn + 2.0))
-    axes.add_patch(pyplot.Polygon([tip, *base], closed=True, color=colour))
+    triangle(axes, outer, drawn + turn, 2.0, 46, colour)
+    for other in rings:
+        if other in thread.BEAK_RINGS and other != ring:
+            triangle(axes, outer, thread.beak_tip(other) + turn, 1.2, 28, colour)
     if abs(turn) > 0.5:
         radius = outer + 34
         head = math.copysign(min(2.5, abs(turn) / 2), turn)
-        arc_line(axes, radius, min(thread.ROW_ZERO, thread.ROW_ZERO + turn - head), max(thread.ROW_ZERO, thread.ROW_ZERO + turn - head), colour, 1.3)
-        start, end = point(radius, thread.ROW_ZERO + turn - head), point(radius, thread.ROW_ZERO + turn)
+        arc_line(axes, radius, min(drawn, drawn + turn - head), max(drawn, drawn + turn - head), colour, 1.3)
+        start, end = point(radius, drawn + turn - head), point(radius, drawn + turn)
         axes.add_patch(FancyArrowPatch(start, end, arrowstyle="-|>", mutation_scale=11, color=colour, linewidth=1.3))
     return colour
+
+
+def triangle(axes, outer: float, angle: float, half: float, length: float, colour: str) -> None:
+    """A beak: a triangle pointing in at an angle, just outside a disc's outer edge."""
+    tip = point(outer + 14, angle)
+    base = (point(outer + 14 + length, angle - half), point(outer + 14 + length, angle + half))
+    axes.add_patch(pyplot.Polygon([tip, *base], closed=True, color=colour))
 
 
 def copied_glyphs(solution: Solution) -> dict[tuple[int, int, int], str]:

@@ -4,7 +4,8 @@ algoritmu, to co se stane pred tim a ve chvili kdy pisar opisuje z kola neco"; "
 otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni layer";
 "proc tady urizne levou cast, proc tady pravou, proc tady jen jeden znak, nemusime odpovedet na vsechno, ale idealne
 na co nejvic"). Grouping 12|34 (rings 1, 2 and dairal stand, rings 3, 4 and the centre turn by delta; delta = the
-middle of a place of the row minus 308.55, -24.0 = 171 q4). Box.wheel.thread, every variant of the canon, rings 1, 2,
+middle of a place of the row minus 308.55, the line of the start of the disc: -24.0 brings it onto 171 q4; the beak
+named in the output is the v of ring 3, thread.beak, next to t q4 at -24.0). Box.wheel.thread, every variant of the canon, rings 1, 2,
 3, 4, the centre and dairal; cuts in two variants, wlr (whole, left, right: Fable's prototype) and wlri (+ inner),
 sign counted beside.
 

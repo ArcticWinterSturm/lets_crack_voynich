@@ -13,7 +13,7 @@ Základ, na kterém se zkoušejí hypotézy o kole f57v (RemoteFox 26. 10. 2026:
 | slovo z kusů jedné čáry a při jakém otočení | `compose.pieces(wheel, sides, rule)`, `compose.placements(...)` | |
 | zobáčky, zamíření, běhy značek, tabulky pro C jádro VM2 | `geometry_vm` (`aim`, `Rotation`, `pointer`, `build_tables(..., under=…)`) | tabulka = `cut` předpočítaný pro všechna otočení; test hlídá shodu |
 | průnik, posun a slití oblouků | `arcs` | jediné místo |
-| úhel jako lidské nastavení („zobáček na `170 q4`“) | `thread.point_at`, `thread.row_place`, `thread.row_place_named` | |
+| úhel jako lidské nastavení („zobáček na `170 q4`“) | `thread.point_at`, `thread.row_place`, `thread.row_place_named`, `thread.beak`, `thread.turn_of` | zobáček je hrot holého `v` disku (`thread.beak_tip`, `thread.beak_ring`: u disku 34 `v` prstence 3), ne čára začátku disku `ROW_ZERO` 308,55° (od 23. 11. 2026; ta zůstává jen souřadnicí natočení) |
 
 ## Řez: jedno místo (`cut`, 10. 11. 2026)
 

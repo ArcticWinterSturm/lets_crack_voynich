@@ -6,6 +6,7 @@ from box.sources import wheel as data
 from box.wheel import thread
 from box.wheel import readers
 from box.wheel import envelope
+from box.wheel import geometry_vm
 
 PROTOTYPE_RINGS = (1, 3, 4)
 
@@ -205,6 +206,27 @@ def test_a_place_of_the_row_is_found_by_its_name() -> None:
     assert all(thread.row_place_named(thread.row_place(p)) == p for p in range(data.ROW_ITEMS))
     with pytest.raises(ValueError):
         thread.row_place_named("170 q5")
+
+
+@pytest.mark.parametrize(("ring", "layout"), [(3, "12|34"), (4, "123|4")])
+def test_the_beak_is_named_by_the_place_its_v_lies_on(ring: int, layout: str) -> None:
+    anchor = next(found for found in geometry_vm.ANCHORS if (found.ring, found.place) in ((3, 30), (4, 1)) and found.ring == ring)
+    for place in (0, 13, 30, 46, 63, 67):
+        aimed = geometry_vm.aim(layout, anchor, (data.ROW_RING, place)).turn
+        assert thread.turn_of(place, ring) == pytest.approx(aimed, abs=1e-6)
+        assert thread.beak(aimed, ring) == thread.row_place(place)
+
+
+def test_the_beak_is_the_v_not_the_line_of_the_start() -> None:
+    assert thread.beak_tip(3) == pytest.approx(293.975, abs=0.01)
+    assert thread.beak_tip(4) == pytest.approx(307.125, abs=0.01)
+    assert thread.beak_ring((3, 4, data.CENTRE_RING)) == 3
+    assert thread.beak_ring((4, data.CENTRE_RING)) == 4
+    assert thread.beak_ring((2, 3, 4, data.CENTRE_RING)) is None
+
+    assert thread.beak(-24.0, 4) == "171 q4"
+    assert thread.beak(-24.0) == thread.beak(-24.0, 3) == "~t q4"
+    assert thread.beak(-30.0, 3) == "~169v q4"
 
 
 def test_point_at_says_the_glyph_its_quarter_its_edge_or_the_gap() -> None:

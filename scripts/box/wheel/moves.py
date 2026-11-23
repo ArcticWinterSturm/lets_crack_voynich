@@ -92,7 +92,8 @@ TURN_STEPS = round(360 / QUANTUM)
 FULL_KEY = -1
 QUARTER = 90.0
 OUTSIDE_IN = (data.OUTSIDE_RING, 1, 2, 3, 4, data.CENTRE_RING)
-BEAK_ANCHORS = tuple(anchor for anchor in geometry_vm.ANCHORS if (anchor.ring, anchor.place) in ((1, 0), (3, 30), (4, 1)))
+BEAK_ANCHORS = thread.BEAK_ANCHORS
+beak_tip = thread.beak_tip
 
 Arc = thread.Arc
 Box = tuple[Arc | None, ...]
@@ -998,13 +999,6 @@ def turn_text(part: Arc) -> str:
     lo, hi = thread.signed(part[0]), thread.signed(part[0]) + (part[1] - part[0])
     mid = (lo + hi) / 2
     return f"{lo:+.1f}..{hi:+.1f} deg ({mid / thread.CLICK:+.1f} places, {mid / QUARTER:+.2f} quarter)"
-
-
-@functools.cache
-def beak_tip(ring: int) -> float:
-    """The angle of the tip of the bare v of a ring (1, 3, 4) in its drawn frame (geometry_vm.anchor_tip)."""
-    anchor = next(found for found in BEAK_ANCHORS if found.ring == ring)
-    return geometry_vm.anchor_tip(geometry_vm.wheel_items()[anchor.ring][anchor.place])
 
 
 @dataclass(frozen=True)

@@ -32,8 +32,10 @@ Discs     a grouping (GROUPINGS: 12|34, the three of three discs TWO_TURN_GROUPI
           tri.") splits the rings into discs, dairal with ring 1, the
           centre with ring 4's disc (box.wheel.disc). Disc 0 stands; disc d is turned by delta_d (clockwise
           positive; a piece of disc d at turn delta lies under the thread theta when theta - delta is in its
-          interval). delta as in the prototype: the middle of a place of the row minus ROW_ZERO (308.55); -24.0 is
-          the middle of 171 in quarter 4.
+          interval). delta is the turn from the drawing; the prototype gave it as the middle of a place of the row
+          minus ROW_ZERO (308.55, the line of the start of the disc, not a beak), so -24.0 brings that line onto
+          171 q4. The beak a person sets is the bare v of the disc (beak_tip, beak_ring; RemoteFox 23 Nov 2026:
+          "cara na zacatku disku je pravdepodobne pozdejsi, skutecny v"): at -24.0 the v of ring 3 stands in the gap by t q4.
 One thread (I290: qokeeody = qok, left of r1 qokar + eeody, right of r4 oteeody): every piece of the decomposition
           lies under one thread; one piece of an item (two pieces of one item are kinds of their own, same_item_kind: skip,
           sandwich as axes; reversed and degenerate only to reproduce the prototype). Per disc the intersection of the intervals of its
@@ -65,6 +67,7 @@ from box.wheel.arcs import gap as gap
 from box.wheel.arcs import meet
 from box.wheel.arcs import merged
 from box.wheel.arcs import shifted
+from box.wheel import geometry_vm
 from box.wheel.disc import disc_rings
 from box.sources import wheel as data
 from box.wheel import cut as line_cut
@@ -88,12 +91,34 @@ ROW_ZERO = data.row()[0].start
 CUT_RULE = line_cut.Rule(line_cut.GLYPH, line_cut.BOTH)
 CLICK = data.CLICK
 EPSILON = 1e-9
+BEAK_ANCHORS = tuple(anchor for anchor in geometry_vm.ANCHORS if (anchor.ring, anchor.place) in ((1, 0), (3, 30), (4, 1)))
+BEAK_RINGS = tuple(anchor.ring for anchor in BEAK_ANCHORS)
+DEFAULT_BEAK_RING = 3
 
-def turn_of(place: int) -> float:
-    """delta that aims the beak at the middle of a place of the row (0..67), in (-180, 180] (page_walk.turn_grid)."""
+
+@functools.cache
+def beak_tip(ring: int) -> float:
+    """The tip of the beak of a ring (1, 3, 4) in its drawn frame: the middle of its bare v by the start (BEAK_ANCHORS)."""
+    anchor = next(found for found in BEAK_ANCHORS if found.ring == ring)
+    return geometry_vm.anchor_tip(geometry_vm.wheel_items()[anchor.ring][anchor.place])
+
+
+def beak_ring(rings: tuple[int, ...]) -> int | None:
+    """
+    The ring whose v is the beak of a disc of `rings`: of its rings with a beak the one next to the row (ring 3 of
+    the disc 34; an axis, a figure may name another). None for the disc that carries the row: it has no v by its
+    start, the start of the row (o q1) is what sets it.
+    """
+    if data.ROW_RING in rings:
+        return None
+    return min((ring for ring in rings if ring in BEAK_RINGS), key=lambda ring: abs(ring - data.ROW_RING), default=None)
+
+
+def turn_of(place: int, ring: int = DEFAULT_BEAK_RING) -> float:
+    """delta that puts the tip of the v of a ring on the middle of a place of the row (0..67), in (-180, 180]."""
     item = data.row()[place]
     middle = (item.start + ((item.end - item.start) % 360) / 2) % 360
-    return signed((middle - ROW_ZERO) % 360)
+    return signed((middle - beak_tip(ring)) % 360)
 
 
 def signed(angle: float) -> float:
@@ -114,13 +139,15 @@ def row_under(a: Arc) -> tuple[int, ...]:
     return tuple(p for p, item in enumerate(data.row()) if meet(a, arc(item.start, item.end)) is not None)
 
 
-def beak(delta: float) -> str:
-    """The place of the row the beak points at when the disc is turned by delta (page_walk.aim)."""
-    theta = (ROW_ZERO + delta) % 360
-    for p, item in enumerate(data.row()):
-        if (theta - item.start) % 360 < (item.end - item.start) % 360:
-            return row_place(p)
-    return "gap"
+def beak(delta: float, ring: int = DEFAULT_BEAK_RING) -> str:
+    """
+    The place of the row the v of a ring points at when its disc is turned by delta and the row stands: the place
+    its tip lies in, or in a gap the place with the nearest middle marked ~ (point_at).
+    """
+    pointed = point_at(data.ROW_RING, beak_tip(ring) + delta)
+    if pointed.within is None:
+        return f"~{row_place(pointed.place)}"
+    return row_place(pointed.within[0])
 
 
 def row_place_named(name: str) -> int:
