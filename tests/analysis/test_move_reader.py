@@ -40,6 +40,17 @@ def test_the_schemes_write_a_unit_as_its_symbols():
         reader.symbols_of(unit, "word")
 
 
+def test_across_joins_the_ending_of_a_word_to_the_front_of_the_next():
+    words = [("q", "o", "k", "e", "e", "d", "y"), ("ch", "e", "o", "l"), ("o", "l", "ch", "e", "d", "y")]
+    line = [[piece for unit in reader.units_of(word) for piece in reader.symbols_of(unit, reader.ACROSS)] for word in words]
+
+    assert reader.across(line) == [
+        (("seam", "^+qok"), ("core", "ee")),
+        (("seam", "dy+ch"), ("core", "eo")),
+        (("seam", "l+o"), ("core", "l|ch|e"), ("seam", "dy+$")),
+    ]
+
+
 def test_the_planted_moves_sum_to_the_letters_of_a_line(planted):
     lines, count, letters = planted
 

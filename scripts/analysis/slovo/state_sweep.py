@@ -46,6 +46,7 @@ import argparse
 import functools
 import collections
 from pathlib import Path
+from dataclasses import replace
 from dataclasses import dataclass
 
 import numpy as np
@@ -68,6 +69,10 @@ PAGES = one_disc.PAGES.split(",")
 PLACES = one_disc.PLACES
 SCHEMES = ("core", "front")
 PIECE = "piece"
+# under `across` a symbol in fewer places goes to the `rest` of its kind: the seams are many (an ending times a
+# front piece); with move_reader.RARE the cut has 167 symbols, with 8 places 113 and planted Latin does not come
+# back through untwist (0.03 to 0.09 of its letters), with 20 places 68 and it comes back whole by triples (0.999)
+ACROSS_RARE = 20
 MODES = ("last", "sum")
 STRETCHES = ("line", "page")
 NO_RULE = "none"
@@ -258,8 +263,15 @@ def written(scheme: str) -> list[list[Word]]:
     """
     The rows of the pages as words: the symbols of the scheme, the units and signs the features read, the page. A
     word that is not cut into units ends the row there (move_reader.manuscript); rows of fewer than two symbols are
-    left out.
+    left out. Under `across` the words of the cut `unit` cut again over the spaces (move_reader, Across), the
+    symbols in fewer than ACROSS_RARE places as the `rest` of their kind.
     """
+    if scheme == one_disc.ACROSS:
+        rows = [across(row) for row in written("unit")]
+        seen = collections.Counter(symbol for row in rows for word in row for symbol in word.symbols)
+        kept = {symbol: symbol if times >= ACROSS_RARE else (symbol[0], "rest") for symbol, times in seen.items()}
+        return [[replace(word, symbols=tuple(kept[symbol] for symbol in word.symbols)) for word in row] for row in rows]
+
     text = Text.of(PAGES, benches=True)
     paragraphs = paragraph_numbers()
     if len(paragraphs) != len(text.lines):
@@ -288,6 +300,12 @@ def written(scheme: str) -> list[list[Word]]:
         if len(row) > 1:
             out.append(row)
     return out
+
+
+def across(row: list[Word]) -> list[Word]:
+    """A row of words cut over the spaces (move_reader, Across)."""
+    pieces = [[piece for unit in word.units for piece in one_disc.symbols_of(unit, one_disc.ACROSS)] for word in row]
+    return [replace(word, symbols=symbols) for word, symbols in zip(row, one_disc.across(pieces))]
 
 
 def paragraph_numbers() -> list[int]:

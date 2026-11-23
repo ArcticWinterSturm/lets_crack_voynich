@@ -14,6 +14,13 @@ Units     a word is cut into the fewest units of the shape prefix (`q`, `o`, `y`
           (the start is the high place with its `o` or `y`, the end the count of e with the ending); `high`
           and `high,end` take the `o` or `y` before the high place for a mark as well
           (two symbols a unit). A symbol in fewer than RARE places goes to a class `rest` of its kind.
+Across    `across` cuts over the space (the agent of the wheel, 23 Nov 2026: the seam, a bench at the start of a
+          word and `q` all answer to the end of the word before, so the start of a word may belong to the step
+          before): a word is its front piece (prefix, bench, gallows, second bench), its core (the count of e,
+          `a` / `o` and the strokes, and whatever lies between in a word of several units) and its ending (`d`,
+          a closing sign, `y`); the symbols of a line are the front of its first word marked `^`, then per word
+          its core and the ending of that word joined to the front of the NEXT word, the ending of the last word
+          marked `$`. Two kinds of symbols: `seam` and `core` (`across`).
 Seam      `front|seam` and `core|seam`: the first symbol of a word carries the standing the word before left, by
           its last sign (`Y` after `y` or `d`, `N` after `n r l s o m`, `S` at the start of a line, `O` else): the
           seam read as a switch of two positions (the night of 17 Nov 2026), so that the same front piece may
@@ -71,7 +78,8 @@ from analysis.kolo.knife_sieve import Text
 from analysis.kolo import dial_quarters as quarters
 
 PAGES = "f66r,f58r,f49v,f85r1,f111r,f76r,f80r,f85r2"
-SCHEMES = ("core", "front", "unit", "core,ending", "front,ending", "start", "start,end", "high", "high,end", "front|seam", "core|seam")
+SCHEMES = ("core", "front", "unit", "core,ending", "front,ending", "start", "start,end", "high", "high,end", "front|seam", "core|seam", "across")
+ACROSS = "across"
 READERS = ("move", "letter")
 SET_ANEW = ("Y", "S")
 UNIT = re.compile(r"^((?:q )?(?:[oy] )?)((?:[cs]h )?)((?:[ktpfds] )?)((?:[cs]h )?)((?:e ){0,3})((?:[oa] )?)((?:i ){0,3})((?:d )?)((?:[nrlms] )?)((?:y )?)$")
@@ -163,7 +171,7 @@ def manuscript(pages: list[str], scheme: str) -> list[list[tuple[Symbol, ...]]]:
             before = SEAM.get("".join(min(found, key=len)[-1])[-1:], "O")
         if row:
             out.append(row)
-    return out
+    return [across(row) for row in out] if scheme == ACROSS else out
 
 
 def units_of(word: tuple[str, ...]) -> list[Unit] | None:
@@ -215,7 +223,25 @@ def symbols_of(unit: Unit, scheme: str) -> list[Symbol]:
         return [("high", bench + tall + bench_2)]
     if scheme == "high,end":
         return [("high", bench + tall + bench_2), ("end", end)]
+    if scheme == ACROSS:
+        return [("front", front), ("core", count + vowel + strokes), ("end", d + closing + y)]
     raise ValueError(f"a scheme is one of {', '.join(SCHEMES)}, not {scheme!r}")
+
+
+def across(line: list[tuple[Symbol, ...]]) -> list[tuple[Symbol, ...]]:
+    """
+    A line of words, each the pieces symbols_of gives its units under `across`, cut over the spaces (module,
+    Across): the first word `^` + its front and its core, every later word the ending before + its front and its
+    core, the last word also its ending + `$`.
+    """
+    out = []
+    ending = "^"
+    for pieces in line:
+        core = "|".join(name for _, name in pieces[1:-1] if name)
+        out.append((("seam", f"{ending}+{pieces[0][1]}"), ("core", core)))
+        ending = pieces[-1][1]
+    out[-1] = (*out[-1], ("seam", f"{ending}+$"))
+    return out
 
 
 def numbered(lines: list[list[tuple[Symbol, ...]]]) -> tuple[Lines, int, dict[Symbol, int]]:
