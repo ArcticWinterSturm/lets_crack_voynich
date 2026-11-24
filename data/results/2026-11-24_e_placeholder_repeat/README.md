@@ -46,7 +46,14 @@ vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
   - *Soud*: na sudých stránkách A (ladění je nevidělo) p 0,0010, V 0,075. V B V 0,176, p 0,019; předpověď byla V 0,20 až 0,25 a p 0,02 až 0,10, takže V vyšlo líp, než se čekalo, a p na spodní hraně. Jeho stránky p 0,010.
   - B naslepo není: pravidlo vzniklo ze zlomu `ch_d` + `e` v B.
 
-**Co s `ch`.** Čtení „`ch` je psaný znak místa 16 a za ním smí jedno `e` (soused `172`)“ odstraní nejčastější zlom v B a v A nic nezkazí. B se ale pod 0,01 nedostane: zbývá `sh_d` + `e` (748) a `t_d` + `ee` (258). Je to oprava jednoho zlomu, ne jazyk B. Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,0030; v B je to druhý zlom) jako novou registraci s laděním na jedné půlce B a soudem na druhé.
+**Co s `ch`.** Čtení „`ch` je psaný znak místa 16 a za ním smí jedno `e` (soused `172`)“ odstraní nejčastější zlom v B a v A nic nezkazí. B se ale pod 0,01 nedostane: zbývá `sh_d` + `e` (748) a `t_d` + `ee` (258). Je to oprava jednoho zlomu, ne jazyk B.
+
+**Proti výhradě v I380** (`2026-11-24_bench_choice`, `bench_row`: „`ch` jako zápis místa 16 nevyšlo, opravené p 0,27 až 0,39, drží v opačné orientaci než ostatní znaky“): nejde o rozpor, měří se jiná věc.
+- Tady je orientace pevná a smíšená (left pro všechny znaky, za `ch` pravý soused), vybraná předem na lichých stránkách A, a p je pořadí bez opravy.
+- S jednotnou orientací (`ch` = místo 16, left) vychází i tady hůř než I380 (liché stránky p 0,0070 proti 0,0020).
+- Pravidlo tedy drží jen jako výjimka v opačné orientaci, přesně jak říká výhrada. Opravené p pro takovou výjimku by muselo započítat i volbu strany pro jeden znak, a to tu není.
+
+Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,0030; v B je to druhý zlom) jako novou registraci s laděním na jedné půlce B a soudem na druhé.
 
 **Osy, které rozhodla subagentka (ne on):**
 - půlky po stránkách střídavě v pořadí ZL (liché = 1., 3., … stránka A);
