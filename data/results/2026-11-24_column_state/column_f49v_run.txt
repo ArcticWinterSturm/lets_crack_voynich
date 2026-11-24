@@ -1,0 +1,139 @@
+column_f49v.py --plants 10 --null-draws 200; x86_64, 2026-11-24, exit 0
+note: the run stored the script under the name of its run; the registration's "script" is renamed here to
+try_sloupec_f49v.py, the file it was (script sha256 unchanged), so the registration sha256 of this copy does
+not verify on that one field.
+f49v: 26 lines, column f o r y e @140; k s p o @192; y e @140; @164; p o r y e o d y e k y; paragraphs open at lines [0, 13, 17]; subfamily 72 members
+source: remotefox/cteni/f49v.txt sha256 9cfb1370e2b4
+source: remotefox/cteni/f49v.txt sha256 9cfb1370e2b4
+CONTROL box.control 0.1: column_f49v
+registered 2026-11-24T05:42:39Z before any measurement; rule sha256 33694ede93e07e2571411f2cf8d74835724cdf43be95238a696ca3ca74ad6ba7
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "f8271dde64a6f221a687e716203be92a1a903bd8375316cc337e665372c4eff5",
+ "name": "column_f49v",
+ "plant": null,
+ "rule": {
+  "changes": "the subfamily, the transfer to f49v and the measure fixed after looking at f66r (column_state, runs of 24 Nov 2026)",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "found >= 1",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant",
+    "condition": "p <= 0.05",
+    "name": "over null",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant from a shuffled column",
+    "condition": "p <= 0.05",
+    "name": "shuffled",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "the planted member is found on top and above the null in at least 8 of 10 planted texts, the text planted from a shuffled column stays under; f49v: the subfamily frozen on f66r is not expected to hold (on f66r it reached p 0.095 to 0.14 only, picked after looking), so a p <= 0.05 here would be new",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "z",
+   "p",
+   "found",
+   "value all",
+   "p all"
+  ]
+ },
+ "script": "try_sloupec_f49v.py",
+ "script sha256": "d51f44735c7c1463e76e2b751ec2251dd41169e092cbbaf0e82c6ca14764fe08",
+ "seed": 4924,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  the planted member is found on top and above the null in at least 8 of 10 planted texts, the text planted from a shuffled column stays under; f49v: the subfamily frozen on f66r is not expected to hold (on f66r it reached p 0.095 to 0.14 only, picked after looking), so a p <= 0.05 here would be new
+changes of the tool after an earlier look (known before this run):
+  the subfamily, the transfer to f49v and the measure fixed after looking at f66r (column_state, runs of 24 Nov 2026)
+  plant 0: {'value': 15.280000000000001, 'null mean': 7.8218, 'null sd': 2.596107786319928, 'excess': 7.4582000000000015, 'z': 2.872839116811963, 'p': 0.004975124378109453, 'found': 0.0, 'value all': 13.599999999999994, 'p all': 0.009950248756218905}
+  plant 1: {'value': 12.159999999999997, 'null mean': 7.097799999999999, 'null sd': 2.7835574577513245, 'excess': 5.062199999999997, 'z': 1.8186080498907526, 'p': 0.05472636815920398, 'found': 1.0, 'value all': 11.760000000000005, 'p all': 0.03482587064676617}
+  plant 2: {'value': 10.600000000000001, 'null mean': 7.544200000000001, 'null sd': 2.6826369611497256, 'excess': 3.0558000000000005, 'z': 1.139103070692929, 'p': 0.11940298507462686, 'found': 1.0, 'value all': 11.799999999999997, 'p all': 0.06965174129353234}
+  plant 3: {'value': 9.159999999999997, 'null mean': 7.2282, 'null sd': 3.194673450019783, 'excess': 1.9317999999999964, 'z': 0.6046940415734928, 'p': 0.2736318407960199, 'found': 0.0, 'value all': 8.959999999999994, 'p all': 0.32338308457711445}
+  plant 4: {'value': 13.840000000000003, 'null mean': 7.339600000000001, 'null sd': 2.945172669004528, 'excess': 6.500400000000003, 'z': 2.2071371462906946, 'p': 0.014925373134328358, 'found': 0.0, 'value all': 14.68, 'p all': 0.014925373134328358}
+  plant 5: {'value': 20.4, 'null mean': 8.2928, 'null sd': 3.1518150087284993, 'excess': 12.107199999999999, 'z': 3.841342200119882, 'p': 0.004975124378109453, 'found': 1.0, 'value all': 21.120000000000005, 'p all': 0.004975124378109453}
+  plant 6: {'value': 15.0, 'null mean': 7.1836, 'null sd': 2.971971418192436, 'excess': 7.8164, 'z': 2.6300387521068296, 'p': 0.004975124378109453, 'found': 0.0, 'value all': 15.680000000000007, 'p all': 0.004975124378109453}
+  plant 7: {'value': 13.520000000000003, 'null mean': 8.1834, 'null sd': 3.007887193169679, 'excess': 5.3366000000000025, 'z': 1.7742021749081458, 'p': 0.04477611940298507, 'found': 1.0, 'value all': 13.200000000000003, 'p all': 0.029850746268656716}
+  plant 8: {'value': 14.920000000000002, 'null mean': 6.334199999999999, 'null sd': 2.7178853662952025, 'excess': 8.585800000000003, 'z': 3.1590000470488784, 'p': 0.004975124378109453, 'found': 1.0, 'value all': 16.200000000000003, 'p all': 0.004975124378109453}
+  plant 9: {'value': 14.520000000000003, 'null mean': 6.8824000000000005, 'null sd': 2.819628657969737, 'excess': 7.637600000000003, 'z': 2.708725483553365, 'p': 0.009950248756218905, 'found': 1.0, 'value all': 16.04, 'p all': 0.009950248756218905}
+  plant from a shuffled column 0: {'value': 6.440000000000001, 'null mean': 6.2012, 'null sd': 2.9767930806870218, 'excess': 0.23880000000000123, 'z': 0.08022055733376267, 'p': 0.42786069651741293, 'found': nan, 'value all': 8.399999999999999, 'p all': 0.3283582089552239}
+  plant from a shuffled column 1: {'value': 9.119999999999997, 'null mean': 7.0884, 'null sd': 2.744537826191686, 'excess': 2.0315999999999974, 'z': 0.7402339223063436, 'p': 0.20398009950248755, 'found': nan, 'value all': 9.64, 'p all': 0.22885572139303484}
+  plant from a shuffled column 2: {'value': 11.64, 'null mean': 7.7922, 'null sd': 3.1428711963400473, 'excess': 3.8478000000000003, 'z': 1.2242945254902142, 'p': 0.12935323383084577, 'found': nan, 'value all': 14.120000000000001, 'p all': 0.06467661691542288}
+  plant from a shuffled column 3: {'value': 8.0, 'null mean': 6.498200000000001, 'null sd': 3.066910245224223, 'excess': 1.5017999999999994, 'z': 0.48967849722325413, 'p': 0.31840796019900497, 'found': nan, 'value all': 10.64, 'p all': 0.14427860696517414}
+  plant from a shuffled column 4: {'value': 6.560000000000002, 'null mean': 7.3178, 'null sd': 2.937409921210543, 'excess': -0.7577999999999978, 'z': -0.25798237914567235, 'p': 0.5671641791044776, 'found': nan, 'value all': 6.200000000000003, 'p all': 0.527363184079602}
+  f49v: {'value': 6.520000000000003, 'null mean': 8.7628, 'null sd': 3.893080598024342, 'excess': -2.2427999999999972, 'z': -0.5760990412420878, 'p': 0.7064676616915423, 'found': nan, 'value all': 7.0, 'p all': 0.5024875621890548}
+best on f49v (not first lines) +6.5, 1 members at the top, e.g. window 1 transfer numbered x=disc 3 start disc 4 row=out
+  f49v.2 [f] disc 3 on drawn, disc 4 on f/p q4 | words that go: 2 of 4
+  f49v.4 [o] disc 3 on drawn, disc 4 on m q4 | words that go: 1 of 4
+  f49v.6 [r] disc 3 on drawn, disc 4 on r q4 | words that go: 1 of 4
+  f49v.8 [y] disc 3 on drawn, disc 4 on x q3 | words that go: 1 of 3
+  f49v.10 [e] disc 3 on drawn, disc 4 on k q2 | words that go: 2 of 3
+  f49v.12 [@140;] disc 3 on drawn, disc 4 on k q2 | words that go: 0 of 3
+  f49v.14 [k] disc 3 on t q4, disc 4 on k q2 | words that go: 3 of 3
+  f49v.16 [s] disc 3 on e q3, disc 4 on k q2 | words that go: 2 of 4
+  f49v.18 [p] disc 3 on k q3, disc 4 on k q2 | words that go: 2 of 3
+  f49v.20 [o] disc 3 on x q3, disc 4 on k q2 | words that go: 1 of 3
+  f49v.22 [@192;] disc 3 on x q3, disc 4 on k q2 | words that go: 3 of 4
+  f49v.24 [y] disc 3 on m q2, disc 4 on k q2 | words that go: 2 of 5
+  f49v.26 [e] disc 3 on f/p q1, disc 4 on k q2 | words that go: 5 of 6
+  f49v.28 [@140;] disc 3 on drawn, disc 4 on drawn | words that go: 1 of 6
+  f49v.30 [@164;] disc 3 on drawn, disc 4 on drawn | words that go: 0 of 5
+  f49v.32 [p] disc 3 on f/p q4, disc 4 on drawn | words that go: 5 of 5
+  f49v.34 [o] disc 3 on m q4, disc 4 on drawn | words that go: 2 of 4
+  f49v.36 [r] disc 3 on drawn, disc 4 on 171 q4 | words that go: 0 of 6
+  f49v.38 [y] disc 3 on drawn, disc 4 on e q3 | words that go: 4 of 9
+  f49v.40 [e] disc 3 on drawn, disc 4 on 172 q2 | words that go: 7 of 7
+  f49v.42 [o] disc 3 on drawn, disc 4 on e q2 | words that go: 6 of 7
+  f49v.44 [d] disc 3 on drawn, disc 4 on 170 q2 | words that go: 8 of 9
+  f49v.46 [y] disc 3 on drawn, disc 4 on y q1 | words that go: 4 of 9
+  f49v.48 [e] disc 3 on drawn, disc 4 on e q4 | words that go: 0 of 6
+  f49v.50 [k] disc 3 on drawn, disc 4 on f/p q4 | words that go: 0 of 6
+  f49v.52 [y] disc 3 on drawn, disc 4 on t q3 | words that go: 4 of 4
+
+==============================================================================================================
+CONTROL TABLE (column_f49v): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                          z                          p                      found                  value all                      p all
+  plant                           10      14.180 [9.160 20.400]        7.284 [6.334 8.293]        2.882 [2.596 3.195]       2.419 [0.6047 3.841]     0.0124 [0.0050 0.2736]       1.000 [0.0000 1.000]      14.140 [8.960 21.120]     0.0124 [0.0050 0.3234]
+  plant from a shuffled column     5       8.000 [6.440 11.640]        7.088 [6.201 7.792]        2.977 [2.745 3.143]     0.4897 [-0.2580 1.224]     0.3184 [0.1294 0.5672]                          -       9.640 [6.200 14.120]     0.2289 [0.0647 0.5274]
+  f49v                             1                      6.520                      8.763                      3.893                    -0.5761                     0.7065                          -                      7.000                     0.5025
+
+CHECKS (fixed in the registration)
+  found      found >= 1 over plant (at least 0.8): 6 of 10 satisfy it  -> FAIL
+  over null  p <= 0.05 over plant (at least 0.8): 7 of 10 satisfy it  -> FAIL
+  shuffled   p <= 0.05 over plant from a shuffled column (at most 0.2): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p <= 0.05 per unit)
+  f49v                 value +0.7065  power 0.96, effect seen at power 3.471 = 0.50 of the reference  -> no (not p <= 0.05, power 0.96)
+  VERDICT: control failed (checks failed: found, over null; the units' words are not a verdict)
+  rule sha256 33694ede93e07e2571411f2cf8d74835724cdf43be95238a696ca3ca74ad6ba7, registered 2026-11-24T05:42:39Z; 16 rows, 168 s
+

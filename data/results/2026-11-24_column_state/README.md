@@ -11,9 +11,9 @@ kontrola = "B: zasazený text s délkami jeho řádků a slov, podíl f slov z p
 skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro běh mimo workbench sloučené make_try.py do jednoho souboru try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty"
 commit = "viz git log"
 verdikt = "ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola"
-vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94."
+vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94. Nezávislý test na f49v: nerozhodnuto, kontrola 6 a 7 z 10 pod registrovanými 8 z 10."
 fakta = []
-soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt", "column_carry_run.txt", "first_line_fp_run.txt", "column_state_window_ray_run.txt", "column_state_window_1_run.txt", "column_state_window_2_run.txt", "column_state_window_4_run.txt", "column_state_window_quarter_run.txt"]
+soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt", "column_carry_run.txt", "first_line_fp_run.txt", "column_state_window_ray_run.txt", "column_state_window_1_run.txt", "column_state_window_2_run.txt", "column_state_window_4_run.txt", "column_state_window_quarter_run.txt", "column_f49v_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree sloupec_1124), 24. 11. 2026"
 ```
@@ -182,6 +182,35 @@ Hypotézy H1 až H3 a výseč formulovala agentka kola a subagentka z anomálií
 - `f`/`p` se čte z EVA, jak je napsané (lavice podle svého vysokého znaku).
 - Jednosouborový skript `try_sloupec_state.py` je generovaný (`make_try.py`), zdrojem pravdy jsou `column_common.py` a `column_state.py`.
 
+## Nezávislý test na f49v (podrodina zmrazená z f66r)
+
+**Co je zmrazené předem** (commit `column_f49v` před během; registrace `box.control`, sha256 33694ede… v `column_f49v_run.txt`, zapsaná před prvním řádkem):
+- Podrodina, která se na f66r opakovaně dostávala nahoru (bez prvních řádků, ±1, ±2, ±4): `rel_ccw` (zobáček aktivního disku o k míst řady zpět), rozložení `12|3|4`, disk vybírá jen `x`, reset na odstavci.
+- Šířky paprsek, ±1, ±2, kde kontrola na f66r prošla aspoň zčásti.
+- Volné jako na f66r: „další disk“ / `x` jmenuje disk 3 / disk 4, startovní disk, řada jako výstup.
+- **Míra:** přestavěná (slova ze stavu řádku minus průměr ze stavů ostatních řádků), hlavní na řádcích, které neotevírají odstavec (`f49v.2`, `.28`, `.36` vynechané), vedle na všech.
+- **Nula:** sloupec přiřazený řádkům v jiném pořadí (26 znaků přeházených), nejlepší člen podrodiny na každém z 200 zamíchání.
+- **Úspěch:** p ≤ 0,05.
+- **Kontroly:**
+  - zasazený člen nalezen nahoře (se stejnými stavy) v ≥ 8 z 10 zasazených textů;
+  - nad nulou v ≥ 8 z 10;
+  - text zasazený z přeházeného sloupce nad nulou v ≤ 1 z 5.
+  - Zasazený text: tvar f49v, podíl 0,3, člen okno ±1 / číselné znaky jako `x` / další disk / start disk 4.
+- Na f49v se nic neladilo.
+
+**Přenos na f49v** (jediná volba, vedená jako osa, cena nezávislosti 2 možnosti):
+- f49v nemá `x`, má jiné zvláštní znaky (140, 192, 164) a znak stojí u KAŽDÉHO řádku: znaky jsou liché lokusy `f49v.1` až `.51`, řádky sudé `.2` až `.52`. Pravidlo „řádek bez znaku drží stav“ tu tedy nenastane.
+- Osa: `none` (žádný znak f49v disk nevybírá, pohybuje se stále startovní disk) / `numbered` (140, 192, 164 dělají, co `x`). Znak mimo řadu, který disk nevybírá, nic nemění.
+- Podrodina má 2 × 3 × 2 × 2 × 3 šířky = 72 členů.
+
+**Výsledek** (`column_f49v_run.txt`, x86_64, 168 s):
+- **Kontrola neprošla**: zasazený člen nahoře v 6 z 10, nad nulou v 7 z 10 (p 0,005 až 0,27, medián 0,012).
+- Negativní kontrola prošla (0 z 5).
+- **Verdikt: nerozhodnuto, protože f49v na tuto podrodinu sílu nemá.** 26 řádků (23 bez prvních) a podíl 0,3 jsou těsně pod registrovaným prahem.
+- Číslo rukopisu proto nesoudím: nejlepší +6,5 proti nule průměr 8,8 (sd 3,9), p 0,71; na všech řádcích p 0,50.
+
+**Nepostavené: míra pro široké výseče.** Na ±4 a celé čtvrtině kontrola neprošla, protože množiny po ruce sousedních stavů se z velké části kryjí a „vlastní minus ostatní“ se rozplyne. Míra, která by srovnávala jen ROZDÍLY mezi stavy řádků (kusy, které má po ruce stav řádku a nemá stav řádku předchozího, a slova řádku, která jdou jen z nich), by velikost i překryv rušila. Nepostaveno, není vyzkoušeno, jestli by kontrolou prošla.
+
 **Příkazy** (z `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
 
 ```
@@ -196,4 +225,10 @@ Výseč: pět samostatných běhů, jeden na šířku (6 až 24 min každý), z 
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/try_sloupec_state.py --window 2 --plant-copies nearest,rel_cw --plant-shares 0.3 --plant-shuffles 5 --shuffles 20
+```
+
+Test na f49v, z `data/` (jednosouborový skript):
+
+```
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/try_sloupec_f49v.py --plants 10 --null-draws 200
 ```
