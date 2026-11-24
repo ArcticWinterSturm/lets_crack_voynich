@@ -3,17 +3,17 @@
 ```toml
 jmeno = "last_orders"
 datum = 2026-11-24
-co = "Pravidla s pootočením z vlastnosti slova těsně před (`*.last`) čtená s DANÝM pořadím abecedy na řadě ze seznamu 191 pořadí (rodina pro pool, nezařazená)"
+co = "Pravidla s pootočením z vlastnosti slova těsně před (`*.last`) čtená s DANÝM pořadím abecedy na řadě ze seznamu 191 pořadí (rodina v poolu, dočtená 24. 11.)"
 otazka = "Pravidla, kde kolo má po slově jen pár poloh podle toho, čím skončilo slovo před (vysoký znak, poslední znak, konec na y), untwist nesoudil: zasazená latina se vrátila u pětiny kusů. Dají se soudit, když se pořadí abecedy nehledá, ale vezme ze seznamu, a učí se jen tabulka symbol → řádek?"
 mira = "Model: písmeno leží na místě řady 0..16 podle pořadí; řádek tabulky = místo písmene + pootočení (mod 17), pootočení dává pravidlo z napsaného slova před, první slovo řádku bez pootočení. Tabulka symbol → řádek se učí EM (state_sweep.fitted bez autoklíče) ze 4 náhodných startů, jazyk je bigram jazyka pořadí nad jeho třídami. Nalezeno = nejlepší start aspoň 0,15 bitu na symbol nad nulou A aspoň 0,15 nad mediánem ostatních pořadí téhož pravidla a řezu. Nalezené jde přes baterii (box.battery, decrypt.measure s nulou words, prvních 4 000 míst) a ukládá se přečtený text."
 nula = "Slova každého řádku v jiném pořadí, pootočení přepočítané z toho pořadí, týmž kódem, 4 starty. Druhá reference: ostatní pořadí seznamu pod týmž pravidlem a řezem."
 kontrola = "Zasazený text ve tvaru rukopisu (řádky, slova, druhy symbolů a pootočení osmi stránek), bez výplně a bez chyb písaře: (i) pořadí ze seznamu nalezeno 18 z 18; (ii) latina v náhodném pořadí mimo seznam 0 z 90 členů; (iii) zamíchaná slova zasazených textů 0 z 18. Viz níž. tests/analysis/test_last_orders.py"
 skript = "scripts/analysis/slovo/last_orders.py nad state_sweep.py, state_more.py, autokey_orders.py, autokey_reader.py, untwist.py"
 commit = "viz git log"
-verdikt = "hotovo, čeká na deploy a zařazení (kontrola prošla; vzorek rukopisu 0 z 32 a první díl 0 z 64 nad prahem)"
-vysledek = "kontrola (i) 18 z 18 (0,974 až 0,997 písmen zpátky, +0,40 až +0,83 nad nulou, +0,16 až +0,52 nad cizími pořadími), (ii) 0 z 90 (nad nulou +0,11 až +0,29, nad ostatními nejvýš +0,049), (iii) 0 z 18 (do +0,010); vzorek rukopisu 32 členů: nad nulou +0,021 až +0,089, nad ostatními nejvýš +0,034; rodina 42 784 členů, 672 dílů, ~185 jádro-hodin"
-fakta = []
-soubory = ["rates_core_a000_run.txt", "check_i_core_run.txt", "check_i_front_run.txt", "check_i_battery_run.txt", "check_ii_core_run.txt", "check_ii_front_run.txt", "check_iii_core_run.txt", "check_iii_front_run.txt", "sample_manuscript_run.txt", "size_run.txt", "probe_run.txt", "probe_summary_run.txt", "try_last_orders_probe.json"]
+verdikt = "ne: žádný ze 42 784 členů rukopis nečte; nejlepší člen stojí +0,089 nad nulou a +0,049 nad ostatními pořadími, přečtený zasazený text v každé vlastnosti a řezu aspoň třikrát výš; souzeno ve všech sedmi vlastnostech (zasazený text přečten v 671 dílech ze 672)"
+vysledek = "kontrola (i) 18 z 18 (0,974 až 0,997 písmen zpátky, +0,40 až +0,83 nad nulou, +0,16 až +0,52 nad cizími pořadími), (ii) 0 z 90 (nad nulou +0,11 až +0,29, nad ostatními nejvýš +0,049), (iii) 0 z 18 (do +0,010); vzorek rukopisu 32 členů: nad nulou +0,021 až +0,089, nad ostatními nejvýš +0,034; rodina 42 784 členů, 672 dílů, ~185 jádro-hodin; v poolu 24. 11.: 42 784 členů, 672 dílů, nalezeno 0, k opakování (od +0,10 nad ostatními pořadími) 0; nejvýš nad nulou +0,089 (`last_place` `front`), nad ostatními pořadími +0,049 (`c053 gallows.last.line.5 front`); zasazené texty dílů: přečteno zpět 671 ze 672 (0,96 až 0,99 písmen), nad nulou nejméně +0,348, nad ostatními pořadími nejméně +0,094 (`q`) až +0,283 (`last_place`); práh 0,15 nad ostatními přelezlo 556 dílů (u `q` 6 z 96)"
+fakta = ["I369"]
+soubory = ["rates_core_a000_run.txt", "check_i_core_run.txt", "check_i_front_run.txt", "check_i_battery_run.txt", "check_ii_core_run.txt", "check_ii_front_run.txt", "check_iii_core_run.txt", "check_iii_front_run.txt", "sample_manuscript_run.txt", "size_run.txt", "probe_run.txt", "probe_summary_run.txt", "try_last_orders_probe.json", "last_orders_run.txt", "planted_by_feature_run.txt"]
 data_v_gitu = true
 vyplneno = "agentka kola (subagentka), 24. 11. 2026"
 ```
@@ -47,6 +47,25 @@ Baterie na třech zasazených textech (`check_i_battery_run.txt`, `core`, krok 5
 Díl ukládá ke každému členu surová čísla (každý start, nula). Po přečtení dílu jde baterie na členy 0,15 nad nulou i 0,15 nad mediánem ostatních členů dílu. První pořadí dílu čte i svůj zasazený text (jeho pravidlo, jeho pořadí, tvar textu) stejnou cestou proti 4 cizím pořadím, v každém 25. dílu i přes baterii. `summary` počítá odstup od mediánu VŠECH ostatních pořadí téhož pravidla a řezu přes všechny díly, vypíše členy +0,10 nad ostatními, které nalezené nejsou (k opakování s jiným semínkem, kvůli dvoupolohovým vlastnostem), a po vlastnostech medián a nejvyšší odstup od nuly (text psaný pravidlem stál v (ii) aspoň +0,11 nad nulou pod každým pořadím).
 
 **Zkouška cesty úlohy** (první řádek job souboru pod jménem `try_last_orders_probe` s checkpointem, jedno vlákno; `probe_run.txt`, `try_last_orders_probe.json`, `probe_summary_run.txt`): díl 0 (`gallows.last.line.1 core`, 64 pořadí), registrace `726c05e4867400d3`. Zasazený text `a000`: +0,440 nad nulou, +0,178 nad cizími pořadími, 0,977 písmen zpátky, baterie E 0,65 (z +12,0), test A latin, čte „is hoc libro con te n t a cui liber dicitur se c re tum secreto r u m…“; 381 s. 64 členů: 919 s, nad nulou medián +0,029, nejvýš +0,048, nad ostatními pořadími nejvýš +0,020 (`c034`), nalezeno 0.
+
+**Rukopis v poolu** (`last_orders_run.txt`, 24. 11. 2026, dočteno 08:27; 672 dílů, osm stránek).
+
+- **Nalezeno 0 ze 42 784 členů**; žádný ani v pásmu k opakování (od +0,10 nad ostatními pořadími). Nejvýš nad nulou +0,089 (`d000 last_place.last.line.16 front`), nejvýš nad ostatními pořadími +0,049 (`c053 gallows.last.line.5 front`).
+- **Kde to souzené je** (`planted_by_feature_run.txt`). Zasazený text se přečetl zpět v 671 dílech ze 672 (0,96 až 0,99 písmen; jediný nepřečtený: díl 549, `ends_y` `front`, krok 8). Dvojí práh „nalezeno“ ale přelezlo jen 556 dílů: u vlastnosti `q` 6 z 96 a hůř u kroků 6 a 11 (`a`, `ends_y`). Přečtený text tam stojí nad nulou jako jinde (nejméně +0,348), jen nad ostatními pořadími méně než 0,15: `q` +0,094 až +0,13, `a` a `ends_y` od +0,139. Práh 0,15 nad ostatními pořadími byl pro vlastnosti o dvou polohách moc přísný; proto se soudí přímým srovnáním:
+
+| vlastnost | řez | zasazený nad ostatními pořadími: nejméně / medián | rukopis nejvýš nad ostatními | poměr |
+|---|---|---|---|---|
+| `a` | `core` / `front` | +0,140 / +0,176; +0,139 / +0,175 | +0,020; +0,034 | 7,0; 4,1 |
+| `ends_y` | `core` / `front` | +0,144 / +0,181; +0,145 / +0,180 | +0,025; +0,029 | 5,8; 5,0 |
+| `first_place` | `core` / `front` | +0,242 / +0,260; +0,236 / +0,256 | +0,018; +0,022 | 13,6; 10,9 |
+| `gallows` | `core` / `front` | +0,150 / +0,184; +0,150 / +0,185 | +0,024; +0,049 | 6,3; 3,1 |
+| `gallows_place` | `core` / `front` | +0,234 / +0,246; +0,231 / +0,245 | +0,023; +0,032 | 10,2; 7,1 |
+| `last_place` | `core` / `front` | +0,281 / +0,298; +0,283 / +0,297 | +0,025; +0,038 | 11,1; 7,5 |
+| `q` | `core` / `front` | +0,094 / +0,124; +0,098 / +0,123 | +0,023; +0,033 | 4,2; 3,0 |
+
+- **Verdikt: ne**, ve všech sedmi vlastnostech a obou řezech: nejslabší přečtený zasazený text stojí nad ostatními pořadími třikrát až čtrnáctkrát výš než nejlepší člen rukopisu, nad nulou čtyřikrát a víc (+0,348 proti +0,089). Vlastnosti `gallows`, `first_place`, `q`, `a`, které nebyly v kontrole (i) až (iii), soudí zasazené texty dílů (48 dílů na vlastnost a řez).
+- **Co je na vršku** (popis, ne kandidát): řez `front` a vlastnosti `gallows` a `last_place`, pořadí c049 až c053, b048 až b051 (skoro totožná pořadí). Odstup nad nulou +0,05 až +0,09 má rukopis pod každým pořadím; je to šev (I90) a to, že slova blízko sebe sdílejí vysoký znak (I394).
+- **Meze:** jen úsek `line` (pootočení od začátku řádku) a 7 ze 13 vlastností; osm stránek; pořadí jen ze seznamu 191 (pořadí mimo seznam model nenajde, kontrola ii); jedna tabulka na celý text; zasazený text je latina; 4 starty na člena. Slova s `l` uprostřed jsou dvě slova bez mezery (I374), takže „slovo před“ je asi u 6 slov ze 100 jinde, než ho rodina bere; lavice čtená jako jedna jednotka (I385 říká `e`+znak+`e`). Obojí jsou nezkoušené osy textu.
 
 **Cena** (jedno jádro x86): člen ~14 s, díl ~16 min, každý 25. díl ~22 min (baterie na zasazeném textu ~6 min); celkem ~185 jádro-hodin, plus ~7 min baterie na každý nalezený člen.
 

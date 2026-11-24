@@ -1,0 +1,162 @@
+last_orders last_orders/1: 42784 members of 42784 in 672 checkpoints, 0 unfinished; found (0.15 above the null and 0.15 above the median of the other orders of the rule and cut): 0
+the planted texts of the parts (672): found 556, letters back 0.01 to 0.99, above their nulls +0.231 to +0.503, above their rivals -0.029 to +0.320
+  planted a000 gallows.last.line.1 core: back 0.977
+      battery C z +31.8, d2 0.64 (z -2.0), E 0.65 (z +12.0); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 gallows.last.line.9 core: back 0.979
+      battery C z +48.4, d2 0.57 (z -0.8), E 0.63 (z +12.7); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 gallows_place.last.line.1 core: back 0.971
+      battery C z +89.2, d2 0.57 (z -8.1), E 0.64 (z +147.3); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e f r e to r u m a ri s t et i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum se pr et o r u maris t et i lis siue liber de re g i mine princi
+  planted a000 gallows_place.last.line.10 core: back 0.985
+      battery C z +26.8, d2 0.61 (z +nan), E 0.66 (z +48.7); test A latin
+      reads in d o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver indo c libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 last_place.last.line.2 core: back 0.989
+      battery C z +40.7, d2 0.60 (z -0.4), E 0.65 (z +22.2); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 last_place.last.line.10 core: back 0.985
+      battery C z +195.9, d2 0.58 (z -4.4), E 0.65 (z +25.0); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a000 first_place.last.line.3 core: back 0.985
+      battery C z +348.4, d2 0.61 (z -1.0), E 0.66 (z +26.4); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 first_place.last.line.11 core: back 0.988
+      battery C z +52.1, d2 0.60 (z -0.7), E 0.64 (z +736.5); test A latin
+      reads in d o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver indo c libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 ends_y.last.line.3 core: back 0.987
+      battery C z +21.3, d2 0.56 (z +nan), E 0.66 (z +14.2); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a000 ends_y.last.line.12 core: back 0.977
+      battery C z +170.3, d2 0.61 (z -1.1), E 0.65 (z +6.1); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 q.last.line.4 core: back 0.980
+      battery C z +33.6, d2 0.62 (z +nan), E 0.64 (z +9.6); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 q.last.line.12 core: back 0.982
+      battery C z +113.0, d2 0.56 (z -1.4), E 0.65 (z +20.6); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u mf e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum p e c r et o r u maris tot i lis siue liber de re g i mine princ
+  planted a000 a.last.line.5 core: back 0.981
+      battery C z +71.6, d2 0.62 (z +nan), E 0.65 (z +11.1); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 a.last.line.13 core: back 0.971
+      battery C z +68.7, d2 0.60 (z -2.4), E 0.63 (z +12.0); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine prisci p u
+  planted a002 gallows.last.line.5 front: back 0.966
+      battery C z +34.5, d2 0.55 (z -2.2), E 0.65 (z +11.4); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a000 gallows.last.line.14 front: back 0.977
+      battery C z +78.4, d2 0.60 (z -3.0), E 0.65 (z +35.3); test A latin
+      reads in d o ll ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver indo l libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 gallows_place.last.line.6 front: back 0.985
+      battery C z +47.6, d2 0.58 (z -0.7), E 0.64 (z +8.9); test A latin
+      reads in d o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver indo c libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 gallows_place.last.line.14 front: back 0.980
+      battery C z +20.7, d2 0.58 (z -5.4), E 0.66 (z +5.9); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a000 last_place.last.line.7 front: back 0.984
+      battery C z +94.4, d2 0.60 (z -0.5), E 0.66 (z +14.5); test A latin
+      reads in d o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t at i lis s iu e li b
+      the solver indo c libro con te n t a cui liber dicitur se c re tum secreto r u mari stat i lis siue liber de re g i mine princi p u
+  planted a001 last_place.last.line.15 front: back 0.984
+      battery C z +51.8, d2 0.60 (z -1.8), E 0.65 (z +7.7); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 first_place.last.line.7 front: back 0.981
+      battery C z +3375.6, d2 0.57 (z +nan), E 0.65 (z +363.9); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a000 first_place.last.line.16 front: back 0.985
+      battery C z +922.4, d2 0.61 (z -0.4), E 0.66 (z +103.4); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 ends_y.last.line.8 front: back 0.980
+      battery C z +51.6, d2 0.60 (z -0.7), E 0.63 (z +109.3); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i d e r d i c i t u rs e c r e t u ms e f r e to r u m a ri s t ot i lis s iu e li b
+      the solver is hoc libro con te n t ac uili de r dicitur se c re tum se pr et o r u maris tot i lis siue liber de re g i mine princi
+  planted a002 ends_y.last.line.16 front: back 0.979
+      battery C z +340.2, d2 0.58 (z -1.2), E 0.65 (z +5.6); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e g r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum se g r et o r u maris tot i lis siue liber de re g i mine princi
+  planted a000 q.last.line.9 front: back 0.976
+      battery C z +183.2, d2 0.61 (z +nan), E 0.65 (z +18.4); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a001 a.last.line.1 front: back 0.987
+      battery C z +58.7, d2 0.61 (z -4.0), E 0.64 (z +52.0); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+  planted a002 a.last.line.9 front: back 0.974
+      battery C z +228.4, d2 0.57 (z -1.6), E 0.64 (z +762.2); test A latin
+      reads in h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver in hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+
+feature         cut    members   above the null: median, most   above the other orders: most   found
+  a              core      3056   +0.0292, +0.0484             +0.0200                0
+  a              front     3056   +0.0469, +0.0707             +0.0342                0
+  ends_y         core      3056   +0.0310, +0.0502             +0.0249                0
+  ends_y         front     3056   +0.0592, +0.0807             +0.0291                0
+  first_place    core      3056   +0.0108, +0.0259             +0.0178                0
+  first_place    front     3056   +0.0132, +0.0318             +0.0217                0
+  gallows        core      3056   +0.0293, +0.0495             +0.0239                0
+  gallows        front     3056   +0.0359, +0.0739             +0.0488                0
+  gallows_place  core      3056   +0.0256, +0.0477             +0.0229                0
+  gallows_place  front     3056   +0.0321, +0.0587             +0.0324                0
+  last_place     core      3056   +0.0303, +0.0522             +0.0254                0
+  last_place     front     3056   +0.0572, +0.0890             +0.0377                0
+  q              core      3056   +0.0227, +0.0408             +0.0227                0
+  q              front     3056   +0.0269, +0.0492             +0.0331                0
+
+found (0)
+
+0.1 above the other orders, not found: to read again with another seed (0)
+
+the members by how far they stand above the other orders of their rule and cut
+  c053 gallows.last.line.5 front           above the null +0.0739, above the other orders +0.0488; best -4.0581, at the best level 1/4
+  c051 last_place.last.line.15 front       above the null +0.0779, above the other orders +0.0377; best -4.0564, at the best level 4/4
+  c052 gallows.last.line.2 front           above the null +0.0632, above the other orders +0.0373; best -4.0720, at the best level 3/4
+  b048 last_place.last.line.10 front       above the null +0.0836, above the other orders +0.0362; best -4.0594, at the best level 4/4
+  c052 gallows.last.line.7 front           above the null +0.0700, above the other orders +0.0354; best -4.0724, at the best level 2/4
+  b051 gallows.last.line.2 front           above the null +0.0527, above the other orders +0.0345; best -4.0748, at the best level 3/4
+  c052 gallows.last.line.15 front          above the null +0.0592, above the other orders +0.0344; best -4.0731, at the best level 3/4
+  c051 gallows.last.line.6 front           above the null +0.0671, above the other orders +0.0342; best -4.0742, at the best level 1/4
+  b051 gallows.last.line.10 front          above the null +0.0448, above the other orders +0.0342; best -4.0726, at the best level 1/4
+  c053 a.last.line.11 front                above the null +0.0696, above the other orders +0.0342; best -4.0735, at the best level 1/4
+  b050 a.last.line.2 front                 above the null +0.0687, above the other orders +0.0339; best -4.0722, at the best level 2/4
+  b050 last_place.last.line.1 front        above the null +0.0711, above the other orders +0.0337; best -4.0614, at the best level 4/4
+  c051 gallows.last.line.5 front           above the null +0.0547, above the other orders +0.0335; best -4.0733, at the best level 1/4
+  c020 gallows.last.line.16 front          above the null +0.0504, above the other orders +0.0335; best -4.0743, at the best level 4/4
+  c052 last_place.last.line.9 front        above the null +0.0754, above the other orders +0.0331; best -4.0622, at the best level 4/4
+  b033 q.last.line.9 front                 above the null +0.0479, above the other orders +0.0331; best -4.0917, at the best level 1/4
+  c050 a.last.line.1 front                 above the null +0.0706, above the other orders +0.0330; best -4.0751, at the best level 2/4
+  c053 gallows.last.line.12 front          above the null +0.0457, above the other orders +0.0328; best -4.0740, at the best level 1/4
+  c051 gallows.last.line.4 front           above the null +0.0495, above the other orders +0.0327; best -4.0751, at the best level 2/4
+  d036 last_place.last.line.16 front       above the null +0.0880, above the other orders +0.0326; best -4.0634, at the best level 4/4
+  b051 gallows_place.last.line.14 front    above the null +0.0517, above the other orders +0.0324; best -4.0739, at the best level 3/4
+  d000 last_place.last.line.16 front       above the null +0.0890, above the other orders +0.0323; best -4.0637, at the best level 4/4
+  c052 gallows.last.line.16 front          above the null +0.0485, above the other orders +0.0316; best -4.0761, at the best level 2/4
+  b048 last_place.last.line.16 front       above the null +0.0773, above the other orders +0.0315; best -4.0645, at the best level 4/4
+  c050 a.last.line.2 front                 above the null +0.0687, above the other orders +0.0313; best -4.0748, at the best level 3/4
+  c049 gallows.last.line.5 front           above the null +0.0474, above the other orders +0.0312; best -4.0756, at the best level 2/4
+  c053 gallows.last.line.13 front          above the null +0.0471, above the other orders +0.0312; best -4.0743, at the best level 2/4
+  d039 last_place.last.line.16 front       above the null +0.0796, above the other orders +0.0310; best -4.0650, at the best level 4/4
+  c053 gallows_place.last.line.6 front     above the null +0.0575, above the other orders +0.0307; best -4.0801, at the best level 3/4
+  c050 a.last.line.16 front                above the null +0.0678, above the other orders +0.0306; best -4.0779, at the best level 3/4
