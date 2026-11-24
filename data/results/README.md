@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-815 běhů, 45 obalů rodin; výsledek zapsaný u 506, „nezapsáno“ u 309.
+816 běhů, 45 obalů rodin; výsledek zapsaný u 507, „nezapsáno“ u 309.
 
 ## 2026-11-24
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [bench_choice](2026-11-24_bench_choice/README.md) | — | zčásti: lavice s vysokým znakem je z větší části pravopis okolí a švu, zbývá asi 0,2 bitu volby na výskyt (jazyk A víc, B míň); `ch` proti `ee` je pravopis; chochol `sh` proti `ch` je skoro volná volba. Otvírák ne, ligatura `e`+znak+`e` platí pro knihu a jazyk B; v jazyce A stojí lavice tam, kde holý vysoký znak (žádné `e` nepohltí). Vysoký znak nejblíž místu 16: slabé; nejblíž znaku před: ne. | I383, I384, I385 | `workbench/b0/2026-11-24_lavice/bench_choice.py (entropy, both, opener, nearest)` |
 | [count_cuts](2026-11-24_count_cuts/README.md) | — | slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek stejně nebo víc; konstantní počet píše méně než nit | I370, I371 | `scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); druhy řezu v scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); průzkum ve stroji `two` skripty workbench/b0/2026-11-24_pocet/demo_*.py (jen orientační, viz Meze)` |
 | [e_placeholder](2026-11-24_e_placeholder/README.md) | — | zčásti: v jazyce A platí proti nule (p 0,0016, opraveno 0,004), v B a na jeho stránkách slabé (p 0,10 a 0,044); přímá předpověď V = 0 neplatí nikde (A 0,10, B 0,35); v B se láme na `ch`/`sh` + `e` + `d` | I380 | `workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), popis zlomů e_breaks.py` |
 | [foreign_circles](2026-11-24_foreign_circles/README.md) | — | kolo se v těchto mírách chová jako vzorek kruhového textu knihy: I344 dá každý kruh i úsek textu (platí); I327 okna na prstenci 1 nejvýš ze 61, ale cizí kruhy dosahují z 2,85 (slabé); f57v je „cizí“ (3. z 227 stránek), ale stejně jako kruhové texty vůbec, ne kvůli čtení ZL (platí) | I373 | ``workbench/b0/2026-11-24_zdi/foreign_circles.py measure | strange | rows` (sonda, ne komponenta); míry z `scripts/analysis/kolo/ring_windows.py` a `joints.py` volané beze změny` |
