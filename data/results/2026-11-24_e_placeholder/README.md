@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), popis zlom�
 commit = "viz git log"
 verdikt = "zčásti: v jazyce A platí proti nule (p 0,0016, opraveno 0,004), v B a na jeho stránkách slabé (p 0,10 a 0,044); přímá předpověď V = 0 neplatí nikde (A 0,10, B 0,35); v B se láme na `ch`/`sh` + `e` + `d`"
 vysledek = "kanon, 16=e, left, sum: V jeho stránky / A / B 0,288 / 0,104 / 0,346, nula 0,604 / 0,623 / 0,626, p 0,044 / 0,0016 / 0,099 (řada f57v 8. z 5 000 v A), opravené p 0,107 / 0,004 / 0,248; ruce 1 / 2 / 3: p 0,002 / 0,19 / 0,047; 16=c: V 0,270 / 0,072 / 0,327, p 0,068 / 0,0004 / 0,140; čtení ee: V 0,531 / 0,431 / 0,498 (16=e), 0,367 / 0,197 / 0,443 (16=c)"
-fakta = []
+fakta = ["I380"]
 soubory = ["workbench/b0/2026-11-24_znak/e_placeholder_run.txt", "workbench/b0/2026-11-24_znak/e_placeholder_v1_run.txt", "workbench/b0/2026-11-24_znak/e_breaks_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
