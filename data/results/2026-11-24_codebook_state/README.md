@@ -8,12 +8,12 @@ otazka = "Existuje člen, který dá všechny rysy knihy naráz (šev, návaznos
 mira = "tentýž kód jako I387 (meze_codebook_unit.py, zopakovaný ve skriptu): šev word_order.seam_bits (I145), okraj link_bound (I208), návaznost celých slov na řádcích bez krajních slov, H typu stream_bits (I119), délka, typy, mezery pravidlem dvojic (I372, F1 a slova celá); navíc podíl lavic mezi `k`/`t` po konci `n r s`, po `y o` a v prvním slově řádku, a H(první jednotka | poslední jednotka slova před). Člen sedí, když je každá míra v rozpětí rukou rozšířeném o 5 % jeho středu a lavice po `n r s` > po `y o` > v prvním slově"
 nula = "slova řádku zamíchaná v řádku (20 losů), týž kód"
 kontrola = "ruka 2 se slovy zamíchanými v řádku: šev −0,003 (zmizí); generátor bez vazby s hlavou pevnou pro typ: šev 0,016, návaznost 0,140, 9,979 bitu, 3 211 typů = čísla I387 (0,015, 0,139, 9,98, 3 211); bez vazby s hlavou losovanou na výskyt: šev −0,001"
-skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show)"
+skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (slovo jako editace předchozího)"
 commit = "viz git log"
 verdikt = "ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy"
 vysledek = "ruce šev 0,144 / 0,261 / 0,253, návaznost 0,056 / 0,127 / 0,077, H typu 9,81 / 9,22 / 10,14, délka 3,53 / 3,88 / 3,94, H(hlava | stav) 3,25 / 2,99 / 3,08; vazba naučená: šev 0,15 až 0,22, s obsahem slova 12,1 bitu a návaznost ~0,00, s obsahem slabiky 10,7 až 10,9 bitu a návaznost 0,05 až 0,07; deterministická vazba šev 0,64 až 1,59 (6× knihy); nejbližší člen šev 0,181, návaznost 0,060, 10,91 bitu, délka 3,71, slova z mezer 0,769, lavice 0,243 / 0,105 / 0,040; obsah na slovo odhadem H typu − H(hlava | stav) = 6,6 / 6,2 / 7,1 bitu"
 fakta = ["I389"]
-soubory = ["members_run.txt", "content_run.txt", "show_run.txt"]
+soubory = ["members_run.txt", "content_run.txt", "show_run.txt", "neighbour_edit_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree meze_1124), 24. 11. 2026"
 ```
@@ -85,4 +85,25 @@ f66r.56       dsheol okaiin sheodaiin
 
 Hypotéza: stav přes mezeru není jen konec předchozího slova, ale celé předchozí slovo jako výchozí bod. Další slovo se píše jako malá změna předchozího (žvatlání, I290 `qokeeody` → `qokeody`), změnou nese obsah ~6 bitů a jeho první jednotka plyne z té změny. Zkouška: generátor „slovo = předchozí slovo + editace kódovaná obsahem“ proti týmž sedmi rysům a podílu blízkých sousedních dvojic (17 až 21 %, `neighbour_wheel_steps`).
 
-**Soubory.** `members_run.txt` (54 členů, kontroly), `content_run.txt` (osa obsahu), `show_run.txt` (ukázka a rozdíly).
+**Slovo jako editace předchozího** (hypotéza z lomu výš, levný zabiják napřed; `neighbour_edit_run.txt`). Vzdálenost = editace na jednotkách kanonu (vlož, vypusť, zaměň jednu); „blízko“ = vzdálenost ≤ 1. Nuly: slova zamíchaná v řádku, slova rozdaná ve stránce, řádky stránky v jiném pořadí (20 losů).
+
+| text | sousedé | týž řádek, nesousedé | další řádek | o 5 řádků | náhodná dvojice | sousedé: v řádku zamíchané (z) | ve stránce rozdané | bity nad řádek / nad stránku |
+|---|---|---|---|---|---|---|---|---|
+| jeho 4 stránky | 5,65 % | 4,30 % | 2,78 % | 3,44 % | 2,61 % | 4,39 % (+2,9) | 3,04 % | 0,030 / 0,007 |
+| ZL ruka 1 | 7,86 % | 6,28 % | 6,09 % | 5,72 % | 4,35 % | 6,57 % (+6,6) | 5,58 % | 0,083 / 0,080 |
+| ZL ruka 2 | 6,79 % | 6,51 % | 7,04 % | 5,70 % | 4,31 % | 6,36 % (+1,8) | 5,43 % | 0,140 / 0,157 |
+| ZL ruka 3 | 6,21 % | 4,91 % | 5,20 % | 4,49 % | 3,29 % | 5,13 % (+5,5) | 3,97 % | 0,084 / 0,088 |
+| ZL celé | 6,87 % | 5,70 % | 6,02 % | 5,21 % | 3,30 % | 5,95 % (+10,6) | 4,80 % | 0,135 / 0,150 |
+
+- **Blízkost souseda je skoro celá slovník řádku a stránky.** ZL: náhodná dvojice 3,30 % → stránka 4,80 % → řádek 5,95 % → soused 6,87 %. Soused přidá nad řádek +0,9 bodu (ruka 2 +0,4, z +1,8). Bity, které předchozí slovo dá o slově nad to, co dá řádek: 0,03 až 0,14 bitu (návaznost celých typů bez krajních slov), tedy nejvýš 1,5 % z 9 až 10 bitů slova.
+- **Další řádek je blíž než jiné řádky téže stránky.** ZL 6,02 % proti řádkům v jiném pořadí 5,18 % (z +6,9; ruka 2 +6,5, ruka 3 +7,6; jeho stránky −0,4) a skoro tak blízko jako slova téhož řádku (5,70 %).
+- **Sada editací je velká a stejná jako mezi náhodnými slovy řádku.** 1 793 blízkých sousedních dvojic ZL má 303 druhů editace, dvanáct nejčastějších pokryje 0,28. Podíly jsou skoro stejné jako v zamíchaných řádcích (`-d` 0,031 / 0,031, `-e` 0,030 / 0,029, `+e` 0,029 / 0,031, `k>t` 0,020 / 0,017). Vyčnívá jen `s>aiin` (0,031 proti 0,006).
+- **`f66r.54` až `.56`:**
+  - Jedinou editací se spojí jen `qokeeody` → `qokeody` (vypuštěné `e` na 4. místě) a `qokeody` → `qokeody` (totéž).
+  - `okeody` → `chekeody` jsou dvě editace (`+ch`, `o>e`).
+  - `qokeody` → `qokar` jsou 4 editace, ostatní sousedé 3 až 6.
+  - Žvatlání `qokeeody qokeody qokeody … qokeeody` je opakování v řádku, ne řetěz malých editací (`qokeeody` se vrací po třech jiných slovech).
+
+**Verdikt k editaci.** Ne, jako hlavní mechanismus. Popis s nulami, bez zasazeného generátoru: krok 2 (generátor) jsem nestavěla, protože krok 1 nenechal prostor. Soused nese nad řádek jen ~0,9 bodu blízkosti a ≤ 0,14 bitu, editací je mnoho druhů a rozložené jako mezi náhodnými slovy řádku. Zbývá **editace vůči něčemu, co drží řádek** (nastavení řádku): slova řádku jsou si blízká, protože stojí ve stejném řádku. To, že další řádek je blíž než ostatní řádky stránky, říká, že to „něco“ se mění po řádcích pomalu (drift nastavení z řádku na řádek, ne skok). Zkouška: najít pro každý řádek slovo nebo kostru, ke kterému jsou slova řádku nejblíž (střed řádku), a změřit, jak se ten střed mění od řádku k řádku a zda souvisí se znakem sloupce f66r tam, kde ho řádek má.
+
+**Soubory.** `members_run.txt` (54 členů, kontroly), `content_run.txt` (osa obsahu), `show_run.txt` (ukázka a rozdíly), `neighbour_edit_run.txt` (slovo jako editace předchozího).

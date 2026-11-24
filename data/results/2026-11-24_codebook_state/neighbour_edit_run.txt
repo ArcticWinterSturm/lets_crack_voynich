@@ -1,0 +1,49 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+neighbour_edit: distance in canon units; near = distance <= 1; null draws 20, random pairs 30000; seed 20261124
+  his four pages: 1137 words, 145 parts of lines
+    near (same): neighbours 5.65 % (0.60 %; 992); same line not neighbours 4.30 % (0.47 %; 3605); next line 2.78 % (0.27 %; 1114); 5 lines on 3.44 % (0.61 %; 989); random pair 2.61 % (0.27 %; 30000)
+    neighbours near 0.0565: words shuffled in the line 0.0439 +- 0.0043 (z +2.9, beyond the line +0.0126); words dealt in the page 0.0304 +- 0.0039 (z +6.6)
+    next line near 0.0278: lines of the page in another order 0.0295 +- 0.0041 (z -0.4)
+    bits of the word before about a word (whole types, lines without their edge words): beyond the line +0.0302, beyond the page +0.0068
+  ZL hand 1: 10584 words, 1999 parts of lines
+    near (same): neighbours 7.86 % (1.04 %; 8585); same line not neighbours 6.28 % (1.09 %; 24841); next line 6.09 % (0.90 %; 10102); 5 lines on 5.72 % (0.73 %; 7584); random pair 4.35 % (0.54 %; 30000)
+    neighbours near 0.0786: words shuffled in the line 0.0657 +- 0.0020 (z +6.6, beyond the line +0.0129); words dealt in the page 0.0558 +- 0.0023 (z +9.7)
+    next line near 0.0609: lines of the page in another order 0.0579 +- 0.0020 (z +1.5)
+    bits of the word before about a word (whole types, lines without their edge words): beyond the line +0.0832, beyond the page +0.0802
+  ZL hand 2: 10847 words, 1395 parts of lines
+    near (same): neighbours 6.79 % (1.02 %; 9452); same line not neighbours 6.51 % (1.19 %; 34561); next line 7.04 % (1.36 %; 10618); 5 lines on 5.70 % (1.21 %; 9197); random pair 4.31 % (0.61 %; 30000)
+    neighbours near 0.0679: words shuffled in the line 0.0636 +- 0.0024 (z +1.8, beyond the line +0.0043); words dealt in the page 0.0543 +- 0.0013 (z +10.2)
+    next line near 0.0704: lines of the page in another order 0.0571 +- 0.0020 (z +6.5)
+    bits of the word before about a word (whole types, lines without their edge words): beyond the line +0.1403, beyond the page +0.1574
+  ZL hand 3: 11765 words, 1209 parts of lines
+    near (same): neighbours 6.21 % (0.79 %; 10556); same line not neighbours 4.91 % (0.69 %; 45333); next line 5.20 % (0.77 %; 11553); 5 lines on 4.49 % (0.66 %; 10390); random pair 3.29 % (0.33 %; 30000)
+    neighbours near 0.0621: words shuffled in the line 0.0513 +- 0.0019 (z +5.5, beyond the line +0.0107); words dealt in the page 0.0397 +- 0.0018 (z +12.7)
+    next line near 0.0520: lines of the page in another order 0.0431 +- 0.0012 (z +7.6)
+    bits of the word before about a word (whole types, lines without their edge words): beyond the line +0.0836, beyond the page +0.0878
+  ZL all: 35075 words, 4882 parts of lines
+    near (same): neighbours 6.87 % (0.93 %; 30193); same line not neighbours 5.70 % (0.94 %; 110105); next line 6.02 % (0.99 %; 34061); 5 lines on 5.21 % (0.86 %; 28524); random pair 3.30 % (0.37 %; 30000)
+    neighbours near 0.0687: words shuffled in the line 0.0595 +- 0.0009 (z +10.6, beyond the line +0.0092); words dealt in the page 0.0480 +- 0.0010 (z +20.8)
+    next line near 0.0602: lines of the page in another order 0.0518 +- 0.0012 (z +6.9)
+    bits of the word before about a word (whole types, lines without their edge words): beyond the line +0.1348, beyond the page +0.1504
+  f66r.54 to .56 (his reading): the edits between neighbours (place from 1 in the word before; distance > 2 not shown)
+    f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+        qokeeody -> qokeody    4:-e
+         qokeody -> qokeody    the same
+         qokeody -> qokar      (4 edits)
+           qokar -> sheky      (3 edits)
+           sheky -> qokeeody   (6 edits)
+        qokeeody -> okedy      (3 edits)
+           okedy -> kodary     (3 edits)
+    f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+         ykeeody -> choekeey   (5 edits)
+        choekeey -> okeody     (4 edits)
+          okeody -> chekeody   1:+ch 1:o>e
+        chekeody -> qokeey     (4 edits)
+          qokeey -> dyky       (4 edits)
+            dyky -> chctho     (4 edits)
+          chctho -> rotaiin    (4 edits)
+    f66r.56  dsheol okaiin sheodaiin
+          dsheol -> okaiin     (5 edits)
+          okaiin -> sheodaiin  (3 edits)
+  ZL all: 1793 near neighbour pairs (distance 1), 303 kinds of edit, the 12 commonest cover 0.28: s>aiin 55 (0.031 / 0.006) -d 55 (0.031 / 0.031) -e 54 (0.030 / 0.029) +e 52 (0.029 / 0.031) +q 46 (0.026 / 0.024) -q 46 (0.026 / 0.020) k>t 35 (0.020 / 0.017) t>k 33 (0.018 / 0.016) +d 32 (0.018 / 0.033) -ch 32 (0.018 / 0.019) ar>aiin 31 (0.017 / 0.013) -o 31 (0.017 / 0.014)  (share in the text / in the shuffled lines)
+  his four pages: 50 near neighbour pairs (distance 1), 34 kinds of edit, the 12 commonest cover 0.56: -ch 5 (0.100 / 0.043) +y 3 (0.060 / 0.011) k>t 3 (0.060 / 0.016) ar>aiin 3 (0.060 / 0.011) aiin>al 3 (0.060 / 0.027) +e 2 (0.040 / 0.037) s>aiin 2 (0.040 / 0.000) -e 2 (0.040 / 0.016) s>ar 2 (0.040 / 0.005) aiin>ain 1 (0.020 / 0.005) aiin>y 1 (0.020 / 0.016) l>r 1 (0.020 / 0.005)  (share in the text / in the shuffled lines)
