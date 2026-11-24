@@ -45,7 +45,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_meze/meze_battery_limits.py texts
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_meze/meze_battery_limits.py run --path substitution --texts prose >> results/2026-11-24_battery_limits/battery_limits_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_meze/meze_battery_limits.py run --path round_trip --texts prose >> results/2026-11-24_battery_limits/battery_limits_run.txt
-  (the 23 other runs, one text and path each, went to the pool as tries: about 4 to 7 minutes a text on one core)
+  (run as 24 separate jobs, one text and path each, about 4 to 7 minutes a text on one core)
 """
 
 from __future__ import annotations

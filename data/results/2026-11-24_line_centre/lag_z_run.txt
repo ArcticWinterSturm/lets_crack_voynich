@@ -1,0 +1,4 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+(meze_line_centre.mode_same at lag 1 against the lines of every page in another order, 20 draws)
+ZL all lag 1 against the lines of the page in another order (20 draws), z by place: start +2.9 prefix +3.1 gallows +9.0 erun +5.2 chsh +3.5 ending +4.5
+his four pages lag 1 against the lines of the page in another order (20 draws), z by place: start +1.8 prefix -1.2 gallows +1.0 erun +0.3 chsh +0.6 ending +1.4

@@ -68,7 +68,7 @@ SIZE = 10_000
 DRAWS = 20
 BLOCK = 10
 SHAPE = "hand 2"
-POOL_TRIES = 200
+DRAW_TRIES = 200
 ENDINGS = (
     "ibus",
     "orum",
@@ -317,12 +317,12 @@ class Grammar:
         out: dict[Units, Units] = {}
         seen: set[Units] = set()
         for plain_type, _ in plain.most_common():
-            for _ in range(POOL_TRIES):
+            for _ in range(DRAW_TRIES):
                 word = (frame_of[plain_type[0]], *rng.choices(cores, weights=weights)[0], ending_of[plain_type[-1]])
                 if word not in seen:
                     break
             else:
-                raise ValueError(f"no distinct codeword for {plain_type} in {POOL_TRIES} draws")
+                raise ValueError(f"no distinct codeword for {plain_type} in {DRAW_TRIES} draws")
             seen.add(word)
             out[plain_type] = word
         return out
@@ -341,7 +341,7 @@ class Grammar:
         tries = 0
         while len(found) < n:
             tries += 1
-            if tries > POOL_TRIES * n:
+            if tries > DRAW_TRIES * n:
                 raise ValueError(f"the grammar makes only {len(found)} distinct codewords of {n}")
             if rng.random() < single_share:
                 word = rng.choices(list(self.single), weights=list(self.single.values()))[0]

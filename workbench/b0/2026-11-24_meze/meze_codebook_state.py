@@ -27,7 +27,7 @@ Controls  hands 1 / 2 / 3; hand 2 with the words of every line shuffled (the sea
           (heads from P(head), body as `first`), drawn a token and fixed a type: the second is I387's stateless
           codebook, its numbers must come back.
 Measures  on SIZE tokens laid on the lines of hand 2, the code of meze_codebook_unit.py (I387) repeated here
-          (a try carries one script): seam word_order.seam_bits (I145), edge (link_bound, lines without their edge
+          (the script stands alone): seam word_order.seam_bits (I145), edge (link_bound, lines without their edge
           words, I208), link (MI of neighbouring word types, lines without their edge words, minus the in-line null),
           H type (stream_bits, I119), length, types, spaces (the rule of pairs, I372: P(space | unit before, unit
           after) on alternate blocks, F1 and words found whole), the bench rule (share of benches among `k` / `t` of
@@ -70,7 +70,7 @@ DRAWS = 20
 BLOCK = 10
 SHAPE = "hand 2"
 SKIP_WORDS = 300
-POOL_TRIES = 200
+DRAW_TRIES = 200
 BACK_OFF = 5
 FIT_MARGIN = 0.05
 GALLOWS = ("k", "t", "p", "f", "ckh", "cth", "cph", "cfh")
@@ -471,7 +471,7 @@ class World:
         tries = 0
         while len(found) < len(types):
             tries += 1
-            if tries > POOL_TRIES * len(types):
+            if tries > DRAW_TRIES * len(types):
                 raise ValueError(f"the grammar makes only {len(found)} distinct bodies of {len(types)}")
             if rng.random() < sum(single.values()) / total:
                 body = rng.choices(list(single), weights=list(single.values()))[0]
