@@ -80,7 +80,7 @@ ORDER_COLUMN = (
 )  # fmt: skip
 WRITERS = {"mid": "whole", "head": dialing.HEAD, "tail": dialing.TAIL}
 PLANT_MODES = ("line", "letter", "column", "clean")
-OUT = Path(__file__).parent
+OUT = Path(__file__).resolve().parents[3] / "data" / "results" / "2026-11-24_reader_table"
 
 Allowed = Callable[["Spot"], bool] | None
 
@@ -711,7 +711,8 @@ class Wheel:
     def spot(self, location: envelope.Location, reader: str) -> Spot:
         item = self.lying[location.ring][location.place]
         glyphs = (location.glyph_start, location.glyph_end)
-        return Spot(location.ring, location.place, location.item, glyphs, row_place_at(anchor(item, glyphs, reader)))
+        angle = anchor(item, glyphs, reader)
+        return Spot(location.ring, location.place, location.item, glyphs, row_place_at(angle), angle)
 
 
 def lying_dealt(drawn: dict, seed: int) -> dict:
@@ -751,13 +752,14 @@ def row_place_at(angle: float) -> int:
 
 @dataclass(frozen=True, slots=True)
 class Spot:
-    """A location of a piece as the reader sees it: ring, place and item, its glyphs, the place of the row (0..67) under its anchor."""
+    """A location of a piece as the reader sees it: ring, place and item, its glyphs, the place of the row (0..67) under its anchor, the anchor's angle (drawn frame)."""
 
     ring: int
     place: int
     item: str
     glyphs: tuple[int, int]
     row_place: int
+    angle: float
 
     @property
     def sign(self) -> int:

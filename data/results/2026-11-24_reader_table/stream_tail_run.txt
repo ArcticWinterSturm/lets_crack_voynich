@@ -1,0 +1,13 @@
+# reader_frame stream; pieces of rings (1, 3, 4), fewest pieces; pages ('f66r', 'f49v', 'f58r', 'f85r1')
+
+## reader tail: 260 letters in 115 lines; kinds 15; entropy 3.35 bits; neighbours alike 0.200
+  counts: o:5 l:18 d:11 r:3 v:11 x:26 m:2 169v:14 t:26 s:73 170:13 171:3 y:31 e:7 172:17
+  kinds: drawn 15.000, matched (20) 15.750 (range 13.000 to 17.000)
+  entropy: drawn 3.350, matched (20) 3.394 (range 3.141 to 3.608)
+  alike: drawn 0.200, matched (20) 0.172 (range 0.124 to 0.234)
+  f66r.54 to .56: l r s t | 169v x | 172 170
+  signs a piece of one place reads (17 of 17): o:8 l:6 d:3 r:7 v:5 x:9 k:1 m:8 f/p:4 169v:9 t:9 s:8 170:11 171:5 y:9 e:8 172:4
+  plant: 260 letters written (lost 0), a content piece read 248 (0.95), right 242 (0.93)
+  battery plant (latin): A_best -17.442 (null -113.186, z 5.3); A_latin -17.442 (null -113.186, z 5.3); C_latin -3.846 (null -4.394, z 3.5); d1 1.000 (null 0.992, z 0.0); d1_forms 2.507 (null 2.182, z 7.1); d2 0.595 (null 0.591, z 0.1); d3 1.000 (null 1.000, z nan); E_covered 0.540 (null 0.478, z 1.7); E_bits -5.558 (null -5.819, z 0.9)
+  battery plant as written (latin): A_best 17.000 (null -123.720, z 6.8); A_latin 17.000 (null -123.720, z 6.8); C_latin -3.282 (null -4.450, z 8.9); d1 1.000 (null 0.989, z 0.0); d1_forms 2.492 (null 2.261, z 1.7); d2 0.600 (null 0.537, z 0.7); d3 1.000 (null 1.000, z nan); E_covered 0.869 (null 0.428, z 5.2); E_bits -3.307 (null -6.104, z 9.8)
+  battery manuscript (sicilian): A_best -46.661 (null -57.872, z 0.7); A_latin -126.592 (null -118.426, z -0.3); C_latin -4.263 (null -4.238, z -0.2); d1 0.933 (null 0.989, z -1.7); d1_forms 1.597 (null 1.810, z -1.3); d2 0.400 (null 0.519, z -1.0); d3 1.000 (null 1.000, z nan); E_covered 0.335 (null 0.487, z -4.6); E_bits -6.329 (null -5.883, z -2.1)

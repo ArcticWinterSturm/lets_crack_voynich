@@ -1,0 +1,97 @@
+# reader_turns pages; layout 12|3|4; readers ['mid', 'head', 'tail']; pieces of rings (1, 3, 4), fewest pieces
+
+## f66r reader mid
+  best bits (sum): drawn 958.9; matched (10) 960.1 (range 924.8 to 976.2), as good or better 4
+  best bits (sum): drawn 958.9; words dealt among lines (10) 962.1 (range 959.6 to 967.9), as good or better 0
+  words one way at the best (sum): drawn 43.0; matched (10) 43.3 (range 40.0 to 47.0), as good or better 6
+  words one way at the best (sum): drawn 43.0; words dealt among lines (10) 39.8 (range 37.0 to 42.0), as good or better 0
+  gap to the next stop (sum): drawn 5.9; matched (10) 6.1 (range 4.7 to 7.5), as good or better 7
+  gap to the next stop (sum): drawn 5.9; words dealt among lines (10) 5.4 (range 4.2 to 7.4), as good or better 3
+
+## f66r reader head
+  best bits (sum): drawn 1114.6; matched (10) 1108.6 (range 1059.6 to 1135.0), as good or better 4
+  best bits (sum): drawn 1114.6; words dealt among lines (10) 1113.4 (range 1108.2 to 1119.0), as good or better 5
+  words one way at the best (sum): drawn 31.0; matched (10) 33.2 (range 27.0 to 40.0), as good or better 7
+  words one way at the best (sum): drawn 31.0; words dealt among lines (10) 28.9 (range 26.0 to 34.0), as good or better 3
+  gap to the next stop (sum): drawn 9.1; matched (10) 9.4 (range 7.7 to 11.5), as good or better 6
+  gap to the next stop (sum): drawn 9.1; words dealt among lines (10) 9.5 (range 7.8 to 11.8), as good or better 5
+
+## f66r reader tail
+  best bits (sum): drawn 440.5; matched (10) 437.3 (range 428.4 to 443.3), as good or better 8
+  best bits (sum): drawn 440.5; words dealt among lines (10) 444.1 (range 438.6 to 447.9), as good or better 1
+  words one way at the best (sum): drawn 37.0; matched (10) 36.8 (range 34.0 to 41.0), as good or better 4
+  words one way at the best (sum): drawn 37.0; words dealt among lines (10) 36.8 (range 33.0 to 39.0), as good or better 7
+  gap to the next stop (sum): drawn 7.0; matched (10) 7.6 (range 6.4 to 8.8), as good or better 7
+  gap to the next stop (sum): drawn 7.0; words dealt among lines (10) 5.6 (range 4.5 to 6.5), as good or better 0
+
+## f49v reader mid
+  best bits (sum): drawn 558.8; matched (10) 546.2 (range 532.8 to 560.9), as good or better 9
+  best bits (sum): drawn 558.8; words dealt among lines (10) 561.1 (range 558.9 to 563.6), as good or better 0
+  words one way at the best (sum): drawn 16.0; matched (10) 17.4 (range 16.0 to 23.0), as good or better 10
+  words one way at the best (sum): drawn 16.0; words dealt among lines (10) 16.0 (range 16.0 to 16.0), as good or better 10
+  gap to the next stop (sum): drawn 2.3; matched (10) 2.5 (range 2.0 to 3.1), as good or better 6
+  gap to the next stop (sum): drawn 2.3; words dealt among lines (10) 2.5 (range 2.0 to 3.2), as good or better 6
+
+## f49v reader head
+  best bits (sum): drawn 636.7; matched (10) 611.4 (range 545.6 to 647.4), as good or better 5
+  best bits (sum): drawn 636.7; words dealt among lines (10) 638.3 (range 634.6 to 641.3), as good or better 2
+  words one way at the best (sum): drawn 5.0; matched (10) 9.0 (range 5.0 to 18.0), as good or better 10
+  words one way at the best (sum): drawn 5.0; words dealt among lines (10) 5.7 (range 5.0 to 6.0), as good or better 10
+  gap to the next stop (sum): drawn 3.7; matched (10) 5.8 (range 3.8 to 8.4), as good or better 10
+  gap to the next stop (sum): drawn 3.7; words dealt among lines (10) 4.9 (range 4.1 to 7.0), as good or better 10
+
+## f49v reader tail
+  best bits (sum): drawn 104.6; matched (10) 100.1 (range 95.9 to 103.7), as good or better 10
+  best bits (sum): drawn 104.6; words dealt among lines (10) 105.6 (range 103.4 to 108.1), as good or better 2
+  words one way at the best (sum): drawn 7.0; matched (10) 9.3 (range 7.0 to 15.0), as good or better 10
+  words one way at the best (sum): drawn 7.0; words dealt among lines (10) 7.7 (range 7.0 to 8.0), as good or better 10
+  gap to the next stop (sum): drawn 6.1; matched (10) 7.1 (range 6.5 to 7.9), as good or better 10
+  gap to the next stop (sum): drawn 6.1; words dealt among lines (10) 5.9 (range 3.7 to 7.2), as good or better 4
+
+## f58r reader mid
+  best bits (sum): drawn 1445.1; matched (10) 1414.4 (range 1397.9 to 1433.7), as good or better 10
+  best bits (sum): drawn 1445.1; words dealt among lines (10) 1453.4 (range 1449.3 to 1458.3), as good or better 0
+  words one way at the best (sum): drawn 50.0; matched (10) 52.1 (range 50.0 to 56.0), as good or better 10
+  words one way at the best (sum): drawn 50.0; words dealt among lines (10) 49.1 (range 47.0 to 51.0), as good or better 5
+  gap to the next stop (sum): drawn 7.0; matched (10) 7.4 (range 6.1 to 8.9), as good or better 6
+  gap to the next stop (sum): drawn 7.0; words dealt among lines (10) 7.0 (range 6.0 to 8.4), as good or better 5
+
+## f58r reader head
+  best bits (sum): drawn 1779.3; matched (10) 1772.5 (range 1678.6 to 1817.5), as good or better 4
+  best bits (sum): drawn 1779.3; words dealt among lines (10) 1789.6 (range 1782.3 to 1796.3), as good or better 0
+  words one way at the best (sum): drawn 42.0; matched (10) 40.0 (range 29.0 to 48.0), as good or better 4
+  words one way at the best (sum): drawn 42.0; words dealt among lines (10) 40.5 (range 35.0 to 47.0), as good or better 4
+  gap to the next stop (sum): drawn 15.6; matched (10) 18.8 (range 12.7 to 28.0), as good or better 5
+  gap to the next stop (sum): drawn 15.6; words dealt among lines (10) 16.0 (range 13.2 to 18.4), as good or better 5
+
+## f58r reader tail
+  best bits (sum): drawn 663.2; matched (10) 661.6 (range 650.7 to 670.9), as good or better 6
+  best bits (sum): drawn 663.2; words dealt among lines (10) 663.8 (range 660.6 to 669.7), as good or better 6
+  words one way at the best (sum): drawn 49.0; matched (10) 50.1 (range 47.0 to 56.0), as good or better 9
+  words one way at the best (sum): drawn 49.0; words dealt among lines (10) 50.6 (range 49.0 to 54.0), as good or better 10
+  gap to the next stop (sum): drawn 8.1; matched (10) 8.4 (range 6.8 to 9.9), as good or better 8
+  gap to the next stop (sum): drawn 8.1; words dealt among lines (10) 7.9 (range 6.5 to 10.7), as good or better 4
+
+## f85r1 reader mid
+  best bits (sum): drawn 1325.8; matched (10) 1335.5 (range 1289.6 to 1359.9), as good or better 3
+  best bits (sum): drawn 1325.8; words dealt among lines (10) 1330.1 (range 1323.7 to 1334.3), as good or better 2
+  words one way at the best (sum): drawn 45.0; matched (10) 45.1 (range 41.0 to 54.0), as good or better 4
+  words one way at the best (sum): drawn 45.0; words dealt among lines (10) 44.5 (range 40.0 to 48.0), as good or better 4
+  gap to the next stop (sum): drawn 6.3; matched (10) 7.2 (range 4.3 to 10.3), as good or better 7
+  gap to the next stop (sum): drawn 6.3; words dealt among lines (10) 8.1 (range 7.1 to 9.1), as good or better 10
+
+## f85r1 reader head
+  best bits (sum): drawn 1172.3; matched (10) 1173.7 (range 1122.0 to 1211.0), as good or better 5
+  best bits (sum): drawn 1172.3; words dealt among lines (10) 1181.5 (range 1176.7 to 1187.2), as good or better 0
+  words one way at the best (sum): drawn 40.0; matched (10) 46.5 (range 37.0 to 54.0), as good or better 9
+  words one way at the best (sum): drawn 40.0; words dealt among lines (10) 38.4 (range 33.0 to 44.0), as good or better 3
+  gap to the next stop (sum): drawn 14.8; matched (10) 11.9 (range 10.2 to 15.1), as good or better 1
+  gap to the next stop (sum): drawn 14.8; words dealt among lines (10) 12.3 (range 9.6 to 15.1), as good or better 2
+
+## f85r1 reader tail
+  best bits (sum): drawn 550.8; matched (10) 548.4 (range 536.2 to 555.4), as good or better 7
+  best bits (sum): drawn 550.8; words dealt among lines (10) 552.7 (range 547.1 to 557.5), as good or better 2
+  words one way at the best (sum): drawn 37.0; matched (10) 41.3 (range 34.0 to 50.0), as good or better 9
+  words one way at the best (sum): drawn 37.0; words dealt among lines (10) 41.3 (range 37.0 to 45.0), as good or better 10
+  gap to the next stop (sum): drawn 9.7; matched (10) 8.2 (range 5.8 to 11.1), as good or better 2
+  gap to the next stop (sum): drawn 9.7; words dealt among lines (10) 9.1 (range 7.1 to 11.2), as good or better 3
