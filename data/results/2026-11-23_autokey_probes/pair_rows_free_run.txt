@@ -1,0 +1,4 @@
+3815 symbols of 46, hidden 5; the truth -4.9124
+  start 0: -5.3547, letters back 0.076, pairs on a row of the truth 0.282; 200 rounds, 23 s
+  start 1: -5.3517, letters back 0.089, pairs on a row of the truth 0.300; 200 rounds, 24 s
+  start 2: -5.3577, letters back 0.073, pairs on a row of the truth 0.315; 200 rounds, 24 s

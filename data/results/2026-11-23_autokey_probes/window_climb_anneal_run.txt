@@ -1,0 +1,8 @@
+core eight pages, stretch line: 3815 symbols of 46, hidden 5, window 4; truth -5.1975
+    sweep 50, beta 0.092: -5.7749
+    sweep 100, beta 0.170: -5.6592
+    sweep 150, beta 0.314: -5.6341
+    sweep 200, beta 0.582: -5.6223
+    sweep 250, beta 1.079: -5.6223
+    sweep 300, beta 2.000: -5.6223
+  start 0: -5.6223, letters back 0.063, symbols on the right row (up to a multiple) 0.112; 244 s

@@ -1,0 +1,2 @@
+across none: 6000 symbols of 68, latin on the row in a secret order, scored by pairs
+  score a symbol of the truth -5.3125, found -5.0732; letters given back 0.018; 5 s, 20 starts

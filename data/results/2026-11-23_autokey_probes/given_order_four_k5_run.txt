@@ -1,0 +1,9 @@
+core four pages, seed 0: 1577 symbols of 36, hidden 5; the true table -4.5713
+  planted: starts [-4.9199, -4.9338, -4.9614, -4.9507, -4.9468, -4.9589]; best -4.9199, letters back 0.249, symbols on the right row 0.465; 44 s
+  null: starts [-4.9634, -4.9672, -4.964, -4.9626, -4.9592, -4.9714]; best -4.9592; 51 s
+core four pages, seed 1: 1577 symbols of 36, hidden 5; the true table -4.5817
+  planted: starts [-4.9603, -4.9569, -4.9482, -4.9499, -4.9494, -4.9529]; best -4.9482, letters back 0.153, symbols on the right row 0.315; 50 s
+  null: starts [-4.978, -4.9522, -4.9739, -4.9716, -4.963, -4.9799]; best -4.9522; 45 s
+core four pages, seed 2: 1577 symbols of 36, hidden 5; the true table -4.5869
+  planted: starts [-4.98, -4.5596, -4.5596, -4.9682, -4.9771, -4.9731]; best -4.5596, letters back 0.941, symbols on the right row 1.000; 42 s
+  null: starts [-4.9921, -4.9963, -4.9892, -4.9815, -4.9975, -4.9835]; best -4.9815; 44 s

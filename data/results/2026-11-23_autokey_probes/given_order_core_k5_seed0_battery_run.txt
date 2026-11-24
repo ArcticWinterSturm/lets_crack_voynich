@@ -1,0 +1,9 @@
+core eight pages, seed 0: 3815 symbols of 46, hidden 5; the true table -4.8606
+  planted: starts [-5.2879, -5.2832, -5.2794, -5.2843]; best -5.2794, letters back 0.079, symbols on the right row 0.188; 63 s
+    the battery: {'A_latin': [370.6982, 2.44], 'C_latin': [-3.7008, 124.1], 'd1': [1.0, nan], 'd2': [0.6494, -0.34], 'E_covered': [0.5028, 5.63], 'E_bits': [-5.9051, 18.21]}
+    it reads: sci p i t i c u sal o c u cun tu p o es an d p lata culo e m aere n in t ut uere m stat a alas cure c t hi t t ite o cur ue b i apii mori t r eras ere n c t at 
+  null: starts [-5.3004, -5.3075, -5.3032, -5.3101]; best -5.3004; 62 s
+    the battery: {'A_latin': [423.4824, 1.97], 'C_latin': [-3.6108, 66.85], 'd1': [1.0, nan], 'd2': [0.6623, -2.02], 'E_covered': [0.5004, 83.77], 'E_bits': [-5.8287, 53.09]}
+    it reads: o ni o id eum or u ais re res et i sui rosa t lia t c p i de ci sese me et u secum as os usu r u arta s t i duo m u o mi c o i c am u emi usi te ter eum re do i
+
+[exited with code 0]

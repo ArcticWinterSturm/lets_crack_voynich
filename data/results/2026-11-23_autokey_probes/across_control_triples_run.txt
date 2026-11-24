@@ -1,0 +1,4 @@
+across none: 6000 symbols of 113, latin on the row in a secret order, scored by triples
+  score a symbol of the truth -5.8274, found -5.9235; letters given back 0.088; 12 s, 20 starts
+across none: 6000 symbols of 68, latin on the row in a secret order, scored by triples
+  score a symbol of the truth -5.1157, found -5.1155; letters given back 0.999; 9 s, 20 starts

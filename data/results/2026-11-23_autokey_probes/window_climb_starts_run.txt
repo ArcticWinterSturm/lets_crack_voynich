@@ -1,0 +1,10 @@
+core eight pages, stretch line: 3815 symbols of 46, hidden 5, window 4; truth -5.1975
+  start 0: -5.6845, letters back 0.060, symbols on the right row (up to a multiple) 0.136; 13 s
+  start 1: -5.7211, letters back 0.059, symbols on the right row (up to a multiple) 0.143; 10 s
+  start 2: -5.7022, letters back 0.063, symbols on the right row (up to a multiple) 0.123; 11 s
+core eight pages, stretch line: 3815 symbols of 46, hidden 5, window 4; truth -5.1975
+  start 0: -5.7182, letters back 0.072, symbols on the right row (up to a multiple) 0.123; 12 s
+  start 1: -5.7011, letters back 0.056, symbols on the right row (up to a multiple) 0.140; 7 s
+  start 2: -5.6826, letters back 0.070, symbols on the right row (up to a multiple) 0.100; 10 s
+core eight pages, stretch line: 3815 symbols of 46, hidden 5, window 4; truth -5.1975
+  start 0: -5.1975, letters back 1.000, symbols on the right row (up to a multiple) 1.000; 2 s

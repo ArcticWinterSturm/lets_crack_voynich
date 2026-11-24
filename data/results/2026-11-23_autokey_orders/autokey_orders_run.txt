@@ -1,0 +1,46 @@
+autokey_orders autokey_orders/1: 12224 members of 24448 in 788 checkpoints, 0 unfinished
+the planted texts of the jobs (788): found 743, letters back 0.06 to 1.00, above their nulls +0.017 to +0.895
+
+axis text    members  found  above the null: median, most
+  a  eight       704      0   +0.0443, +0.0700
+  a  four        704      0   +0.0362, +0.0725
+  b  eight      1664      0   +0.0500, +0.0756
+  b  four       1664      0   +0.0379, +0.0716
+  c  eight      1728      0   +0.0489, +0.0876
+  c  four       1728      0   +0.0372, +0.0805
+  d  eight      1472      0   +0.0454, +0.0900
+  d  four       1472      0   +0.0365, +0.0834
+  e  eight       544      0   +0.0418, +0.0647
+  e  four        544      0   +0.0334, +0.0586
+
+the members by how far the best start stands above its null (found at 0.15)
+  d021 k7 front eight                +0.0900  at the best level 7/10  latin
+  c052 k16 front eight               +0.0876  at the best level 6/10  mdu
+  d006 k4 front eight                +0.0874  at the best level 9/10  latin
+  d021 k9 front eight                +0.0863  at the best level 3/10  latin
+  d021 k13 front eight               +0.0847  at the best level 10/10  latin
+  d000 k13 front eight               +0.0837  at the best level 7/10  latin
+  d006 k4 front four                 +0.0834  at the best level 16/40  latin
+  d009 k7 front eight                +0.0832  at the best level 7/10  latin
+  d003 k9 front eight                +0.0831  at the best level 3/10  latin
+  d036 k4 front eight                +0.0831  at the best level 9/10  latin
+  d012 k1 front four                 +0.0826  at the best level 23/40  latin
+  d012 k12 front eight               +0.0816  at the best level 7/10  latin
+  d036 k13 front eight               +0.0812  at the best level 10/10  latin
+  d012 k14 front four                +0.0812  at the best level 3/40  latin
+  d021 k4 front eight                +0.0808  at the best level 9/10  latin
+  d006 k14 front eight               +0.0807  at the best level 10/10  latin
+  c050 k1 front four                 +0.0805  at the best level 4/40  mnd
+  d000 k14 front eight               +0.0804  at the best level 8/10  latin
+  d006 k8 front eight                +0.0803  at the best level 6/10  latin
+  d006 k6 front eight                +0.0802  at the best level 10/10  latin
+  d036 k11 front eight               +0.0797  at the best level 10/10  latin
+  c036 k1 front eight                +0.0794  at the best level 10/10  leonese
+  d006 k3 front eight                +0.0792  at the best level 10/10  latin
+  d036 k1 front eight                +0.0792  at the best level 9/10  latin
+  d009 k12 front eight               +0.0790  at the best level 6/10  latin
+  d006 k1 front eight                +0.0787  at the best level 10/10  latin
+  d021 k11 front eight               +0.0787  at the best level 8/10  latin
+  d021 k15 front eight               +0.0787  at the best level 10/10  latin
+  c008 k1 front eight                +0.0786  at the best level 10/10  venetian
+  c052 k5 front four                 +0.0786  at the best level 16/40  mdu

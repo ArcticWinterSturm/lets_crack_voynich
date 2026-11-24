@@ -1,0 +1,6 @@
+front eight pages, seed 0: 3815 symbols of 49, hidden 5; the true table -5.0056
+  planted: starts [-5.4498, -5.4515, -5.4443, -5.4466, -5.448, -4.9966]; best -4.9966, letters back 0.979, symbols on the right row 1.000; 104 s
+front eight pages, seed 1: 3815 symbols of 49, hidden 5; the true table -4.9920
+  planted: starts [-5.4459, -5.4522, -5.4555, -4.9803, -5.4518, -5.4431]; best -4.9803, letters back 0.979, symbols on the right row 1.000; 107 s
+front eight pages, seed 2: 3815 symbols of 49, hidden 5; the true table -5.0091
+  planted: starts [-4.9973, -4.9973, -4.9973, -4.9973, -5.2485, -5.4507]; best -4.9973, letters back 0.983, symbols on the right row 1.000; 76 s

@@ -1,0 +1,4 @@
+across one.sum.page.1 latin: {"score": -5.9052, "null": [-5.915, -5.9544], "planted": {"score": -5.0766, "back": 1.0}, "symbols": 6000, "battery": null, "read": null, "seconds": 53}
+across one.sum.page.2 latin: {"score": -5.893, "null": [-6.0907, -6.015], "planted": {"score": -5.0813, "back": 1.0}, "symbols": 6000, "battery": null, "read": null, "seconds": 46}
+across one.sum.page.3 latin: {"score": -5.9151, "null": [-5.9356, -6.0081], "planted": {"score": -5.0818, "back": 1.0}, "symbols": 6000, "battery": null, "read": null, "seconds": 45}
+across one.sum.page.4 latin: {"score": -5.8528, "null": [-5.9538, -5.9131], "planted": {"score": -5.0723, "back": 1.0}, "symbols": 6000, "battery": null, "read": null, "seconds": 43}

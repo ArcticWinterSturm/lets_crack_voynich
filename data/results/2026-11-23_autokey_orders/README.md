@@ -3,19 +3,19 @@
 ```toml
 jmeno = "autokey_orders"
 datum = 2026-11-23
-co = "Autoklíč na otevřené místo před s DANÝM pořadím abecedy na řadě, pod každým lidským pořadím ze seznamu (rodina pro pool, zatím nezařazená)"
+co = "Autoklíč na otevřené místo před s DANÝM pořadím abecedy na řadě, pod každým lidským pořadím ze seznamu (rodina pro pool; první várka, osm stránek a jeho čtyři stránky, doběhla 24. 11.)"
 otazka = "Autoklíč „nastavím disk na poslední písmeno předchozího slova“ s abecedou na řadě v neznámém pořadí se z náhodného startu nenajde; s daným pořadím ano. Přečte se rukopis, když se pořadí vezme z ohraničeného seznamu pořadí, která si člověk se svíčkou pamatuje?"
 mira = "Model: písmeno leží na místě řady 0..16 podle pořadí; místo písmene = řádek(symbol) + k × místo písmene před (mod 17), od každého řádku znovu (první symbol řádku na řádku = místo). Tabulka symbol → řádek se učí EM (přesné dopředné a zpětné součty) z náhodných startů, jazyk je bigram jazyka pořadí nad jeho třídami. Nalezeno = nejlepší start aspoň 0,15 bitu na symbol nad nejlepším ze dvou startů téhož hledání na slovech řádku v jiném pořadí; vedle toho odstup od mediánu startů a počet startů v nejlepší hladině. Nalezené jde přes baterii (box.battery, decrypt.measure s nulou words) a ukládá se přečtený text."
 nula = "Slova každého řádku v jiném pořadí (řetěz autoklíče přerušený na každém slově), týmž kódem, dva starty."
 kontrola = "Zasazený text ve tvaru rukopisu (délky řádků a slov), bez výplně a bez chyb písaře: (i) osm pořadí ze seznamu (ne abeceda popořadě) nalezeno a přečteno; (ii) latina v náhodném pořadí mimo seznam nenalezena žádným členem; (iii) zamíchaná slova zasazených textů nenalezena. Viz níž. tests/analysis/test_autokey_reader.py, test_autokey_orders.py"
 skript = "scripts/analysis/slovo/autokey_orders.py nad scripts/analysis/slovo/autokey_reader.py"
 commit = "viz git log"
-verdikt = "hotovo, čeká na deploy a zařazení; vzorek rukopisu (latin17 popořadě, osm stránek, core, k 1 až 16) nic nenašel"
-vysledek = "191 pořadí, 24 448 členů, 2 775 dílů, ~1 094 jádro-hodin; kontrola: 8 z 8 zasazených pořadí ze seznamu nalezeno (+0,48 až +0,89 nad nulou, 0,97 až 1,00 písmen zpátky), pořadí mimo seznam 0 z 28 členů (do +0,04), zamíchaná slova 0 z 8 (do +0,006); rukopis latin17 osm stránek k 1 až 16: +0,04 až +0,06, nic"
-fakta = []
-soubory = ["orders_run.txt", "rates_*_run.txt", "check_*_run.txt", "sample_*_run.txt", "probe_run.txt", "probe.json", "probe_zl_a_run.txt", "probe_zl_a.json"]
+verdikt = "ne na osmi stránkách, slabé ne na jeho čtyřech: z 12 224 členů žádný nad prahem (nejvýš +0,090, práh 0,15, zasazené od +0,48) a žádný nemá dvě hladiny startů; ZL A a B nezařazeno"
+vysledek = "191 pořadí, 24 448 členů, 2 775 dílů, ~1 094 jádro-hodin; kontrola: 8 z 8 zasazených pořadí ze seznamu nalezeno (+0,48 až +0,89 nad nulou, 0,97 až 1,00 písmen zpátky), pořadí mimo seznam 0 z 28 členů (do +0,04), zamíchaná slova 0 z 8 (do +0,006); rukopis v poolu: 12 224 členů, nalezeno 0, nejvýš +0,090; zasazené texty dílů nalezeny v 743 ze 788 (osm stránek 274 z 278, čtyři stránky 469 z 510)"
+fakta = ["I366"]
+soubory = ["autokey_orders_run.txt", "orders_run.txt", "rates_*_run.txt", "check_*_run.txt", "sample_*_run.txt", "probe_run.txt", "probe.json", "probe_zl_a_run.txt", "probe_zl_a.json"]
 data_v_gitu = true
-vyplneno = "agentka kola, 23. 11. 2026"
+vyplneno = "agentka kola, 23. a 24. 11. 2026"
 ```
 
 **Otázka.** RemoteFox 10. 11. 2026: „co když prostě nastavíš něco (budu říkat zobáček …) na písmeno co chceš zašifrovat“ a „nastavím disk na poslední písmeno předchozího slova, nebo tak něco“; 19. 11.: „pak bruteforce po autoklicich na X ruznych variant“; 23. 11. ~10:00 agentce kola: „zbytek pak udelej“. Sondy agentky kola z 23. 11. (`workbench/b0/2026-11-23_autokey/`): z náhodného startu pořadí abecedy nenajde žádné ze šesti hledání (0 z ~50 startů); s daným pořadím EM tabulku najde. Tady se tedy pořadí nehledá, ale bere ze seznamu a každé se přečte.
@@ -56,6 +56,22 @@ vyplneno = "agentka kola, 23. 11. 2026"
 Práh 0,15 tedy stojí mezi šumem (do +0,04 u cizího pořadí, do +0,06 u rukopisu, viz níž) a nálezem (+0,48 a víc).
 
 **Vzorek rukopisu** (`sample_a000_eight_core_run.txt`, latin17 popořadě = spoj na I358, osm stránek, `core`, k 1 až 16): nejlepší start −3,99 až −4,02 bitu na symbol, nula −4,04 až −4,06, odstup +0,036 až +0,061 (práh 0,15), všech 10 startů v jedné hladině u každého k; nic nenalezeno, baterie neběžela. Totéž při k = 5 na ostatních textech (`sample_a000_k5_texts_run.txt`): čtyři stránky +0,030 (35 ze 40 startů v jedné hladině), ZL A +0,023, ZL B +0,050. Rukopis stojí v tomhle modelu o ~0,9 bitu na symbol výš než zasazená latina (−4,0 proti −4,9): je pravidelnější, než by byl autoklíč nad latinou, a dvě hladiny, které má zasazený text, na něm nejsou.
+
+**Rukopis v poolu** (`autokey_orders_run.txt`; první várka, díly 0 až 787 = osm stránek a jeho čtyři stránky, 12 224 členů, ~330 jádro-hodin, doběhla 24. 11. 2026): nalezeno 0. Žádný člen nestojí 0,15 bitu na symbol nad svou nulou a žádný nemá odstup nejlepšího startu od ostatních nad 0,15 (dvě hladiny, které má každý nalezený zasazený text).
+
+| osa | osm stránek: medián, nejvýš | čtyři stránky: medián, nejvýš |
+|---|---|---|
+| a | +0,044, +0,070 | +0,036, +0,073 |
+| b | +0,050, +0,076 | +0,038, +0,072 |
+| c | +0,049, +0,088 | +0,037, +0,081 |
+| d | +0,045, +0,090 | +0,037, +0,083 |
+| e | +0,042, +0,065 | +0,033, +0,059 |
+
+Nejvýš `d021 k7 front eight` +0,090. Celý vršek seznamu je řez `front` (začátek slova) a skoro celý osa d (latina po dvojicích, 12 tříd): je to tatáž stopa švu jako u vzorku, na menší abecedě o něco vyšší, ne čtení (čtení agentky kola; baterie neběžela nikde, protože práh nikdo nepřekročil).
+
+Zasazený text prvního člena každého dílu: nalezen v 743 ze 788 dílů. Osm stránek 274 z 278 (nenalezené `d028 k13 core`, `b037 k5 front`, `d017 k15 front`, `e015 k15 front`). Čtyři stránky 469 z 510; nenalezené po osách: a 4 z 59, b 5 ze 139, c 3 ze 144, d 17 ze 122, e 12 ze 46. Na čtyřech stránkách je tedy „ne“ slabší, u os d a e znatelně: 40 startů tam pravdu mine v každém sedmém až čtvrtém případě, ne v každém dvacátém, jak se čekalo z podílu startů na latin17.
+
+ZL A a B (díly 788 až 2774, ~760 jádro-hodin) nezařazeno: osm stránek má kontrolu 274 z 278 a nic, vzorek na ZL A a B při k = 5 dal +0,023 a +0,050, a model s jednou tabulkou na celý text na větším textu z víc konfigurací kola nemá důvod vyjít líp.
 
 **Zkouška cesty úlohy** (`run` s checkpointem, jedno vlákno): díl 0 (`probe_run.txt`, `probe.json`, dva členy, osm stránek): první člen +0,061, nenalezen; jeho zasazený text +0,493 nad nulou, 0,973 písmen zpátky, baterie (díl 0 je každý 25.) E 0,66 (z +92), čte „in hoc libro contenta cui liber dicitur secretum secretorum aristotilis siue liber de regimine principum regum et dominorum“; první člen se vším 490 s, druhý 59 s. Díl 788 (`probe_zl_a_run.txt`, `probe_zl_a.json`, první díl ZL A): člen +0,020, jeho zasazený text +0,523, 0,988 zpátky, baterie neběží; 248 s oba. Verze `probe.json` je těsně před opravou, kvůli které baterie běžela na každém zasazeném textu (díl 0 to nemění).
 

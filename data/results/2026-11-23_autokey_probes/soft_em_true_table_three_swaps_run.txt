@@ -1,0 +1,4 @@
+3815 symbols of 46, hidden 5; the true table -4.9179, letters back 1.000
+  start 0: -4.9082, letters back 0.982, symbols on the right row 1.000; 17 rounds, 2 s
+  start 1: -4.9082, letters back 0.983, symbols on the right row 1.000; 17 rounds, 2 s
+  start 2: -4.9079, letters back 0.981, symbols on the right row 1.000; 22 rounds, 3 s

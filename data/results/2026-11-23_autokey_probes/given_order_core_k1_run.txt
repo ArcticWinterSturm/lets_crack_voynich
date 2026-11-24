@@ -1,0 +1,6 @@
+core eight pages, seed 0: 3815 symbols of 46, hidden 1; the true table -4.9075
+  planted: starts [-5.3452, -5.3533, -5.3525, -4.8923, -5.3541, -5.3446]; best -4.8923, letters back 0.972, symbols on the right row 1.000; 89 s
+core eight pages, seed 1: 3815 symbols of 46, hidden 1; the true table -4.9052
+  planted: starts [-5.3372, -4.8931, -5.3358, -5.279, -5.3428, -5.3232]; best -4.8931, letters back 0.978, symbols on the right row 1.000; 89 s
+core eight pages, seed 2: 3815 symbols of 46, hidden 1; the true table -4.9071
+  planted: starts [-5.3518, -5.3565, -5.3453, -5.3503, -5.3575, -5.3629]; best -5.3453, letters back 0.123, symbols on the right row 0.155; 102 s

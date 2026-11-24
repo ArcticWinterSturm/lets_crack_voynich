@@ -556,9 +556,9 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Autoklíč na otevřené písmeno: tabulku symbol → místo řady vzít z kresby"
 co = "(návrh agentky kola, po I359 až I362): autoklíč na otevřené písmeno s neznámým pořadím abecedy je nepokrytý, hledání tabulky symbol → místo řady zasazenou latinu nenašlo, i když ji míra pozná. Tabulku nevybírat hledáním, ale vzít z kresby (registr prstence 1 s řadou, I293); pořadí abecedy nechat baterii (`box.battery`)."
-stav = "agentka kola, 23. 11.: podoba s tabulkou z kresby není nová, autoklíč na otevřené písmeno čtený geometrií kola padl dvakrát (roh se stavem I300, členové `aim:plain.*` v I361). Otevřená zůstává jen podoba s učenou tabulkou: staví se hledání, které ji na zasazené latině najde; rukopis až po prošlé kontrole."
-pohled = "23. 11."
-fakta = ["I293", "I359", "I361"]
+stav = "spočítáno, ne (agentka kola, 24. 11.): podoba s tabulkou z kresby padla dřív (I300, `aim:plain.*` v I361). Podoba s učenou tabulkou: pořadí abecedy a tabulku naráz hledat nejde (I367), s pořadím daným ze seznamu 191 lidských pořadí nečte žádný z 12 224 členů na osmi stránkách ani na jeho čtyřech (I366; na čtyřech stránkách slabé). Nepostaveno: stránka jako úsek s vlastní tabulkou, klíčové slovo před abecedou, ZL A a B."
+pohled = "24. 11."
+fakta = ["I293", "I359", "I361", "I366", "I367"]
 
 [[ukol]]
 id = "T162"
@@ -566,9 +566,9 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Začátek slova jako konec předchozího kroku"
 co = "(návrh agentky kola): šev, lavice na začátku slova a `q` jako tři podoby jednoho výstupu: začátek slova je konec kroku, který začal slovem před. Jednotka od vysokého místa k vysokému místu jako řez pro čtenáře."
-stav = "agentka kola, 23. 11.: řez přes mezeru (koncovka + přední kus dalšího slova jako jeden symbol) se staví pro čtenáře s odtočením, se zasazenou latinou; výsledek zatím není."
-pohled = "23. 11."
-fakta = ["I330", "I354", "I363"]
+stav = "spočítáno, ne (agentka kola, 24. 11.): řez přes mezeru (`across`) rukopis nečte bez kroku ani s pevným krokem po stránce nebo řádku, kontrola se zasazenou latinou prošla při 68 druzích symbolů (I368); krok po řádku souzený u 10 ze 16 kroků."
+pohled = "24. 11."
+fakta = ["I330", "I354", "I363", "I368"]
 
 [[ukol]]
 id = "T163"
