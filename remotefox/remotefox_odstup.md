@@ -120,7 +120,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
 | S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
-| S11b | střed řádku: co řádek drží | agentky kola a čtecí agentky | úsek drží vysoký znak a běh `e` (platí, malý efekt), drift (slabé), sloupec ne; řádek, nebo úsek textu: nerozhodnuto | I394 |
+| S11b | co drží úsek textu; odstavec a první řádek | agentky kola a čtecí agentky | úsek textu, ne řádek, drží vysoký znak a běh `e` (platí, malý efekt); odstavec jako jednotka ne; první řádek píše `p`/`f` za `k`/`t` (platí), ale je to jiný obsah; stavy a záměna nerozhodnuto; sloupec ne | I394, I395, I396 |
 | S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
 | S13 | délka běhu `e` jako nosič | inventury (P10) | platí s mezí | I382 |
 | S14 | co znamenají lavice | jeho | platí zčásti: z větší části pravopis | I383, I384 |
@@ -248,7 +248,15 @@ Okna na r1 jsou nejvýš ze 61 prstenců téže velikosti, ale cizí kruhy f70r2
 - **H3, první řádek odstavce jako zvláštní třída:** míra zvlášť na řádcích, které odstavec neotvírají (27), a na prvních řádcích (5), každá proti vlastní nule: nic pod 0,05 (nejnižší p 0,095). **Ne.**
 - **Nezávislý test na f49v.** Na f66r se mezi nejlepšími opakovala úzká podrodina (relativní krok proti směru, rozložení `12|3|4`, disk vybírá jen `x`, reset na odstavci). To bylo viděné po prohlédnutí, a proto byla podrodina před testem zmrazená a test registrovaný předem (72 členů, na f49v se nic neladilo, úspěch p ≤ 0,05, kontrola ≥ 8 z 10). **Oprava předpokladu:** na f49v stojí znak u každého řádku (znaky jsou liché lokusy `f49v.1` až `.51`, řádky sudé), ne u každého druhého. Kontrola neprošla (zasazený člen nahoře v 6 z 10, nad nulou v 7 z 10). **Nerozhodnuto, protože f49v na tuto podrodinu sílu nemá** (26 řádků); číslo rukopisu (p 0,71) se nesoudí.
 
-**`f` a `p`** (z části A): položky s `f` jsou na kole jen nad čtvrtinami 1 a 2 (r1 `soefchees`, `defo`, `f`, `ofol`; r3 `ofchey`, `yf`; r4 `f`), položky s `p` jen nad čtvrtinou 3 (r1 `pchchy`, `opaiin`): 9 z 9, zatím bez nuly. Střed kola obráceně (`ocfhor` ve čtvrtině 4, `oparairdly` ve 2). V textu f66r jsou slova s `f`/`p` skoro jen na prvních řádcích odstavců (`f` 8 a `p` 9 ze 48 slov, jinde 2 a 5 ze 241). Na 750 odstavcích ZL je první vysoký znak prvního řádku `p` 353×, `t` 207×, `k` 148×, `f` 39×; volba mezi `p` a `f` jde s rukou (`f`: ruka 1 21 ze 104, ruka 2 1 z 94, ruka 3 14 ze 173; 0,053 bitu, p < 0,001) a jazykem (A 21 ze 106, B 17 z 282), ne se znakem sloupce (8 odstavců, vzorek malý). **Slabé** (9 z 9 bez nuly, malý vzorek), proto ve FAKTA jako ⚠. Kandidát čtecí agentky: `f`/`p` není nastavení řádku, ale vlastnost písaře nebo části knihy.
+**`f` a `p`** (z části A): položky s `f` jsou na kole jen nad čtvrtinami 1 a 2 (r1 `soefchees`, `defo`, `f`, `ofol`; r3 `ofchey`, `yf`; r4 `f`), položky s `p` jen nad čtvrtinou 3 (r1 `pchchy`, `opaiin`): 9 z 9. Viděné okem po prohlédnutí, nula dodaná potom (4 000 losů, místo položky = střed oblouku jejích změřených glyfů):
+
+| nula | 9 z 9 v podílu losů |
+|---|---|
+| `matched` napříč prstenci | 0,0075 |
+| položky přeházené po obvodu, každý prstenec zvlášť | 0,0030 |
+| každý prstenec otočený o náhodný úhel (sousedé zůstanou sousedy) | 0,034 |
+
+Je to vázané na půlky řady: s půlkami otočenými o čtvrtinu sedí jen 2 z 9. **Platí slabě** (p 0,003 až 0,034 podle nuly; nejpřísnější je otočení, protože položky s `f` stojí pohromadě). **Střed kola obráceně není:** to tvrzení prvního zápisu stálo na jednom úhlu nápisu. Podle změřených glyfů leží v cizí půlce jen `ocfhor` (paprsek na 196 až 212°, čtvrtina 3), `oparairdly` (oblouk 123 až 155°) leží ve své. Mapa „střed je druhá strana disku“ (zrcadlo) i „střed se čte proti řadě“ by obrátila oba nápisy a nesedí: ostatní nápisy středu jsou s položkami prstenců příbuznější v nakreslené poloze (13 sdílení proti 8 po zrcadlení, ani to nad nulou, p 0,16), obloukové nápisy mají glyfy po směru hodin jako prstence; **otevřené, spíš ne**. Úhly nápisů středu se mezi dvěma zdroji v datech kola liší o 15 až 19° (úkol T165). V textu f66r jsou slova s `f`/`p` skoro jen na prvních řádcích odstavců (`f` 8 a `p` 9 ze 48 slov, jinde 2 a 5 ze 241). Na 750 odstavcích ZL je první vysoký znak prvního řádku `p` 353×, `t` 207×, `k` 148×, `f` 39×; volba mezi `p` a `f` jde s rukou (`f`: ruka 1 21 ze 104, ruka 2 1 z 94, ruka 3 14 ze 173; 0,053 bitu, p < 0,001) a jazykem (A 21 ze 106, B 17 z 282), ne se znakem sloupce (8 odstavců, vzorek malý). Celé **slabé**, proto ve FAKTA jako ⚠. Kandidát čtecí agentky: `f`/`p` není nastavení řádku, ale vlastnost písaře nebo části knihy.
 
 **Verdikt S4:** sloupec jako zápis změn s neseným stavem **ne s kontrolou** (paprsek, ±1); výseč ±2 **slabé ne**; ±4 a čtvrtina **nerozhodnuto, protože míra nemá sílu**; zvláštní znak jako „pokračuj“ **slabé ne**; relativní krok **ne**; první řádek odstavce jako třída **ne**; úzká podrodina na f49v **nerozhodnuto, protože stránka nemá sílu**. Čtení „znak = celé nastavení řádku“ padlo dřív (S6).
 
@@ -303,7 +311,7 @@ Okna na r1 jsou nejvýš ze 61 prstenců téže velikosti, ale cizí kruhy f70r2
 - R4: k ničemu, je to záměna s periodou 4 pod jiným jménem (0,694 proti 0,697).
 - Řez `qok|eody` padá mezi `p` a 169, pod žádný znak řady: ani statické kolo se neobejde bez niti nebo počítání (směr S1).
 
-**Nález z kresby** (okem, po prohlédnutí, v analýze kola nebyl): položky s `f` leží jen v půlce, kde má řada na místě 9 `f`, položky s `p` jen v půlce s `p`, 9 z 9 (potvrzeno z dat v S4). Čtecí agentka četla střed napůl (`oparairdly` sedí); z dat v S4 je střed obráceně.
+**Nález z kresby** (okem, po prohlédnutí, v analýze kola nebyl): položky s `f` leží jen v půlce, kde má řada na místě 9 `f`, položky s `p` jen v půlce s `p`, 9 z 9 (potvrzeno z dat v S4, proti nulám platí slabě). Čtecí agentka četla střed napůl (`oparairdly` sedí, `ocfhor` ne); změřené glyfy jí dávají za pravdu (S4).
 
 **Která část kola se otiskla** (pro S3): slova s jedinou nejlepší čtvrtinou 20 / 8 / 31 / 41 % (čtvrtiny 1 až 4), od náhodně rozdaných položek neodlišeno; f49v 0,82 ve třetí čtvrtině, stránky B nejvíc čtvrtou (49 slov, bez kontroly; stopa pro S12).
 
@@ -472,9 +480,9 @@ Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), 
 
 [Výsledek](../data/results/2026-11-24_line_plan/README.md); FAKTA I388; souvisí I95, I321.
 
-### S11b. Střed řádku: co řádek drží
+### S11b. Co drží úsek textu
 
-**Úvaha** (agentky kola a čtecí agentky, z I390 a ze tří stran v oddílu Co z toho drží pohromadě; jeho věty k tomu 24. 11. „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje“ a 11. 11. „asi meni nastaveni po kazdym radku“): slova řádku jsou změny vůči něčemu, co drží řádek. Kterou pozici rámu slova řádek drží, jak se to mění od řádku k řádku a jde s tím znak sloupce?
+**Úvaha** (agentky kola a čtecí agentky, z I390 a ze tří stran v oddílu Co z toho drží pohromadě; jeho věty k tomu 24. 11. „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje“ a 11. 11. „asi meni nastaveni po kazdym radku“): slova řádku jsou změny vůči něčemu, co drží řádek. Kterou pozici rámu slova řádek drží, jak se to mění od řádku k řádku a jde s tím znak sloupce? (Měření pak ukázalo, že jednotkou není řádek, ale úsek textu; první měření níž ještě řádek předpokládají.)
 
 **Čím se liší od S16 (I377, I378):** tam se hledala jedna informace na řádek ve stavu kola (čtvrtina, půlka, prstenec, otočení disku) a četlo se po paprsku. Tady není kolo ani čtení po paprsku: měří se jen text, a to, kterou **pozici rámu slova** řádek drží, ne které místo kola. Nevrací se ani „znak = nastavení jednoho disku pro jeden řádek“ (I277, I245, I340), ani to, že řádky se stejným znakem sdílejí méně kusů (T158, I72). Napsáno před čísly.
 
@@ -489,7 +497,7 @@ Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), 
 
 Rukopisné držení vysokého znaku (+0,070) leží mezi silou 0,3 a 0,5, tam kontrola najde (1) 10 z 10 a (2) 8 až 10 z 10.
 
-**(1) Co řádek drží** (drženo, v závorce z proti slovům rozdaným ve stránce):
+**(1) Co drží slova téhož řádku** (drženo, v závorce z proti slovům rozdaným ve stránce):
 
 | text | první jednotka | volba | vysoký znak | běh `e` | `ch`/`sh` | koncovka |
 |---|---|---|---|---|---|---|
@@ -497,25 +505,82 @@ Rukopisné držení vysokého znaku (+0,070) leží mezi silou 0,3 a 0,5, tam ko
 | ZL rozříznuté po `l` | +0,007 | +0,027 | +0,068 (+18,9) | +0,084 (+17,2) | +0,020 | +0,006 |
 | jeho čtyři stránky | +0,023 (+4,7) | +0,029 (+2,4) | +0,104 (+5,0) | +0,028 (+0,9) | +0,031 (+3,2) | +0,023 (+3,0) |
 
-Totéž pořadí ve všech třech rukou. Vysoký znak a délka běhu `e` za ním mají v řádku 7× až 10× víc nad stránkou než první jednotka a koncovka; volba a `ch`/`sh` drží slabě, první jednotka a koncovka skoro vůbec (ty patří obsahu a švu). **Platí.**
+Totéž pořadí ve všech třech rukou. Vysoký znak a délka běhu `e` za ním mají v řádku 7× až 10× víc nad stránkou než první jednotka a koncovka; volba a `ch`/`sh` drží slabě, první jednotka a koncovka skoro vůbec (ty patří obsahu a švu). **Platí** pro slova blízko sebe; že to drží právě řádek, vyvrátilo měření jednotky níž.
 
-**(2) Jak se to mění:** shoda modu vysokého znaku na odstupu 1 / 2 / 3 / 5 řádků 0,509 / 0,487 / 0,486 / 0,482, řádky v jiném pořadí 0,471 (odstup 1 z +9,0; běh `e` z +5,2): drift bez návratu a bez periody. Na hranici odstavce skok: shoda 0,383, pod náhodnou úrovní; vzdálenost středů 3,07 proti 2,59 uvnitř odstavce a 2,80 náhodně; ve všech třech rukou. Středové slovo se od řádku k řádku hýbe hlavně v první jednotce a koncovce (219 a 165 z 509 jednojednotkových posunů), ne ve vysokém znaku a běhu `e` (102 a 102): nastavení driftuje v modech, ne krokem jedné pozice. **Platí na ZL, slabě**; jeho čtyři stránky na to sílu nemají.
+**(2) Jak se to mění:** shoda modu vysokého znaku na odstupu 1 / 2 / 3 / 5 řádků 0,509 / 0,487 / 0,486 / 0,482, řádky v jiném pořadí 0,471 (odstup 1 z +9,0; běh `e` z +5,2): drift bez návratu a bez periody. Na hranici odstavce skok: shoda 0,383, pod náhodnou úrovní; vzdálenost středů 3,07 proti 2,59 uvnitř odstavce a 2,80 náhodně; ve všech třech rukou. Středové slovo se od řádku k řádku hýbe hlavně v první jednotce a koncovce (219 a 165 z 509 jednojednotkových posunů), ne ve vysokém znaku a běhu `e` (102 a 102): to, co úsek drží, driftuje v modech, ne krokem jedné pozice. **Platí na ZL, slabě**; jeho čtyři stránky na to sílu nemají. Skok na hranici odstavce dělá první řádek odstavce (pododdíl níž).
 
 **(3) Proti sloupci:** řádky se stejným znakem nemají podobnější střed (f66r −0,051 po pořadí, −0,076 geometricky; f49v −0,019), nemají stejnou změnu a zvláštní znaky (169, `x`, 172, 195) nejsou „pokračuj“. **Ne** pro tato tři čtení. Jedna **stopa, ne nález:** krok znaku sloupce po řadě sedmnácti jde s velikostí změny středu kladně v obou přiřazeních f66r (r +0,37 a +0,33, p 0,06 a 0,10, 30 až 32 řádků), na f49v slaběji (r +0,16, p 0,28).
 
-**Ukázka `f66r.50` až `.56`:** středy `opchedy`, `okedy`, `chedy`, `chedy`, `qokeody`, `okeody`, `sheodaiin`; `f66r.54` proti `.53` mění jen `t` → `k`. Na `f66r.51` až `.55` se volba a délka běhu překlápějí spolu (`qo` s během 1, `y` s během 0).
+**Ukázka `f66r.50` až `.56`:** středy `opchedy`, `okedy`, `chedy`, `chedy`, `qokeody`, `okeody`, `sheodaiin`; `f66r.54` proti `.53` mění jen `t` → `k`. Na `f66r.51` až `.55` se volba a délka běhu překlápějí spolu (`qo` s během 1, `y` s během 0); to je jen pět řádků a `y` na prvním slově řádku je podle I388 znak navíc, ne volba (změřeno níž).
 
 **Velikost:** dvě slova téhož řádku mají stejný vysoký znak v 0,430 případů, dvě slova téže stránky v 0,387 (ZL celé). To jsou 4 body: efekt je jistý (z +18,7), ale malý.
 
-**Verdikt S11b:** úsek textu drží vysoký znak a délku běhu `e` **(platí, efekt malý)**; to, co drží, se mění pomalu driftem a na hranici odstavce skočí **(platí na ZL, slabě)**; se sloupcem **ne**, krok po řadě je stopa. **Jestli jednotkou je řádek, nebo úsek textu (pomalu se měnící slovník), není rozhodnuto**, protože řádky zalomené jinde nechají 75 až 85 % držení (I394: „drift jednoho nastavení od pomalu se měnícího slovníku nerozliší“).
+**Řádek, nebo úsek textu?** Míra: dvě slova téže stránky d slov od sebe (d 1 až 10), shoda hodnoty pozice nad shodou vlastní stránky dvojice, zvlášť když stojí v jednom řádku a přes hranici řádku, při stejném d. Řádek je jednotka, když je při stejné vzdálenosti shoda v řádku vyšší než přes hranici. Kontroly na slovech ZL rozdaných ve stránce: (i) nastavení vysokého znaku `k`/`t` po řádcích, (ii) drift téhož nastavení po slovech bez ohledu na řádky (stejná délka úseku), (iii) bez zasazení.
 
-**Meze:** držení je podíl shod, ne bity; řádky zalomené jinde nechají i u zasazení, které drží právě řádek, 75 až 76 % držení (rukopis 85 %, ZL 0,424 proti 0,430), tahle nula tedy řádek od úseku textu délky řádku skoro neodliší; na jeho čtyřech stránkách drží jen vysoký znak a na změnu mezi řádky tam síla není.
+| v řádku minus přes hranici řádku | všechna slova | bez prvního a posledního slova řádku |
+|---|---|---|
+| kontrola (i) nastavení po řádcích | +0,046 (z +10,3) | +0,052 (z +7,4) |
+| kontrola (ii) drift po slovech | +0,011 (z +2,4) | +0,019 (z +2,7) |
+| kontrola (iii) bez zasazení | +0,003 (z +0,8) | +0,012 (z +1,6) |
+| ZL vysoký znak | −0,005 (z −1,1) | +0,005 (z +0,7) |
+| ZL běh `e` | +0,021 (z +4,7) | −0,006 (z −0,8) |
 
-**Z lomu:** volba `qo`/`y` a délka běhu `e` jsou možná jedno nastavení, ne dvě (zkouška: tabulka modů volby × modů běhu po řádcích proti řádkům v jiném pořadí); nepostaveno. Hypotéza je jen z pěti řádků f66r (`f66r.51` až `.55`), a `y` na prvním slově řádku je podle I388 znak navíc, ne volba.
+Kontrola řádek od driftu rozliší (řádkové zasazení +0,05, drift +0,01 až +0,02) a rukopis leží u driftu. **Jednotkou není řádek, je to úsek textu, který se mění pomalu po slovech** bez ohledu na hranici řádku. Dvě opravy míry: (a) první srovnání proti průměrné stránce bylo zkreslené (dvojice daleko od sebe v jednom řádku pocházejí ze stránek s dlouhými řádky, i rozdaný text dal u běhu −0,033), proto se měří proti vlastní stránce dvojice; (b) dřívější „řádek drží běh `e`“ (+0,021) dělala krajní slova řádku, která mají vlastní vysoké znaky a běhy; bez nich nic. Mez: drift po slovech dává v kontrole sám +0,01 až +0,02 (rukopis +0,005), malé řádkové nastavení pod tuhle úroveň míra nevylučuje.
 
-**Co by rozhodlo:** tatáž míra v oknech 3, 5, 10, 20 a 40 slov bez ohledu na řádek proti oknům zarovnaným na řádek; teprve potom, kolik stavů to má a jestli jsou stavy záměnou hodnot (oddíl Rozdělané). Stopu u sloupce rozhodne další sloupec nebo míra s větší silou.
+**`qo`/`y` + běh jako jedno nastavení** (registrováno předem; vzájemná informace modů po řádcích nad mody běhu rozdanými mezi řádky stránky): ZL −0,0017 (z −0,9), bez prvních slov −0,0025 (z −1,2). **Ne na ZL**: hypotéza z pěti řádků f66r se na 1 600 řádcích nevrátila. Vazba `qo` s vysokým znakem je vazba uvnitř slova (`qo` před `k`), ne nastavení.
+
+**Kolik stavů:** **nerozhodnuto, protože metoda nemá rozlišení**: směs rozdělení dává nejlepší počet 17 i textu bez jakýchkoli stavů, a ze zasazených 2, 4 i 17 stavů vrací 17 (2 stavy při síle 0,5 dají 8).
+
+**Záměna `k`↔`t`** (každý řádek prohozením `k`↔`t` a běhů 1↔2 srovnaný na rozdělení své stránky): **nerozhodnuto, protože kontrola neprošla**: text, jehož řádky skrytým bitem prohazují `k`↔`t`, po srovnání typy neztratil. Rukopis se proto nesoudí.
+
+**Stopa u sloupce se nevrátila:** s novým popisem (vzdálenost podílů sousedních řádků) jde krok znaku po řadě se změnou r +0,135 (f66r po pořadí, stejně nebo výš 0,28), −0,108 geometricky a +0,143 na f49v; dřívější r +0,33 až +0,37 se nevrátilo. Aby r 0,35 rozhodlo, je třeba 32 dvojic sousedních řádků se znakem na řadě (p 0,05), 53 (p 0,01) a 62 pro 80% sílu; f66r jich má pod 30.
+
+**Verdikt S11b:** slova blízko sebe drží vysoký znak a délku běhu `e` **(platí, efekt malý)**; jednotkou je **úsek textu, ne řádek (platí s kontrolou)**; mění se pomalu po slovech a na hranici odstavce se přeruší (pododdíl níž); `qo`/`y` + běh jako jedno nastavení **ne**; počet stavů a záměna **nerozhodnuto** (metoda bez rozlišení, kontrola neprošla); se sloupcem **ne**, stopa se nevrátila.
+
+**Meze:** držení je podíl shod, ne bity; jeho čtyři stránky drží jen vysoký znak a na změnu mezi řádky tam síla není; zda je úsek drift jednoho nastavení, nebo pomalu se měnící slovník, míra nerozliší (I394).
+
+**Co by rozhodlo dál:** počet stavů a záměnu metoda s rozlišením a kontrola, která projde; sloupec stránka s víc než 60 dvojicemi sousedních řádků se znakem na řadě.
 
 [Výsledek](../data/results/2026-11-24_line_centre/README.md); FAKTA I394.
+
+#### Odstavec a jeho první řádek
+
+**Úvaha** (čtecí agentky, z předělu na hranici odstavce výš): odstavec je jednotka nastavení, daná na jeho začátku. Jeho věta k nastavení na začátku odstavce, doslova z FAKTA I340:
+
+> !! (RemoteFox, 10. 11. 2026, o znaku přilepeném na začátek řádku) „pismeno je realne nejaky nastaveni, ktery ti rika at pretocis kola na tohle … casto byva na zacatku odstavce a kdybych to delal ja, tak si udelam nastaveni presne tam“
+
+**Co se zkoušelo:** registrováno předem. Shoda vysokého znaku dvou slov v jednom odstavci minus přes hranici odstavce při stejné vzdálenosti, s vynechanými prvními 1 až 5 slovy a s vynechaným celým prvním řádkem; jestli začátek odstavce předpovídá zbytek; jestli je hranice odstavce hranicí nastavení, nebo slovníku. Kontrola rozliší hlavičku (jen první slovo `p`/`f`, zmizí po prvním slově) od nastavení drženého celým odstavcem (zůstane i bez prvního řádku, +0,085, z +22).
+
+| v odstavci minus přes hranici, vysoký znak | všechna slova | bez 1. slova | bez 5 prvních | bez prvního řádku |
+|---|---|---|---|---|
+| ZL | +0,0385 (z +15,1) | +0,0289 | +0,0318 (z +9,7) | +0,0004 (z +0,1) |
+| ZL A | +0,0261 | +0,0216 | +0,0250 | +0,0145 (z +1,8) |
+| ZL B | +0,0432 | +0,0319 | +0,0341 | −0,0049 |
+| kontrola: hlavička | +0,0195 | −0,0008 | −0,0037 | −0,0098 |
+| kontrola: nastavení odstavce | +0,0992 | +0,0882 | +0,0840 | +0,0853 |
+
+**Na textu:** rukopis není ani hlavička, ani nastavení odstavce: prvních pět slov nestačí, ale bez celého prvního řádku předěl zmizí. **Předěl na hranici odstavce dělá celý první řádek odstavce.** Začátek odstavce zbytek nepředpovídá (první jednotka z −0,4, první slovo z +0,4, vysoký znak prvního řádku z +1,2; kontrola by držené nastavení našla 5 z 5); jen mod běhu `e` prvního řádku předpoví běh zbytku (z +5,5), a to je drift úseku. Uvnitř odstavce se první řádek zbytku nepodobá v žádné vzdálenosti. Za hlavičkou zbude jen slabá hranice slovníku (volba z +4,5, `ch`/`sh` z +5,6, celé slovo z +2,7; vysoký znak a běh nic).
+
+**Verdikt:** odstavec jako jednotka nastavení **ne s kontrolou**; v A zbývá +0,015 (z +1,8), na hranici rozhodnutí. Jeho věta o nastavení na začátku odstavce v textu oporu nedostala: první řádek je jiný, ale zbytek odstavce podle něj nastavený není.
+
+**První řádek přemapovaný** `p`→`k`, `f`→`t` (hypotéza čtecí agentky: první řádek je tentýž text psaný s `p` za `k` a `f` za `t`; registrováno předem). Kontrola: první řádek nahrazený běžným řádkem téže stránky, nebo řádkem cizí ruky, v obou `k`→`p`, `t`→`f`; po zpětném přemapování:
+
+| | předěl | slova zbytku stránky |
+|---|---|---|
+| běžný řádek téže stránky | +0,073 → −0,002 | 0,039 → **0,967** |
+| řádek cizí ruky | +0,065 → +0,013 | 0,004 → **0,125** |
+| rukopis ZL | +0,0385 → +0,0002 | 0,015 → **0,099** |
+
+- **Četnosti sedí:** po přemapování předěl i rozdíl rozdělení vysokého znaku zmizí (celková vzdálenost 0,318 → 0,027); opačná mapa `p`→`t`, `f`→`k` ne (0,230, předěl +0,013).
+- **„Tentýž text“ ne:** přemapovaná slova jsou slovy vlastní stránky jen v 0,099, jako řádek cizí ruky (0,125), ne jako přemapovaný běžný řádek (0,967). Na f66r se žádné přemapované slovo nestane slovem zbytku stránky (`pdaiin` → `kdaiin`, `psheody` → `ksheody`).
+- **Co zbude po přemapování** (proti druhému řádku odstavce): delší slova (4,21 proti 3,78 jednotky), víc `ch`/`sh` (0,466 proti 0,389), první slovo začíná sám vysoký znak (`k` 0,55, `t` 0,27) místo `d o y s`.
+- **Druhá registrovaná kontrola neprošla:** totéž přemapování uprostřed odstavce zvedne podíl slov knihy skoro stejně, takže zisk slov knihy je nediagnostický a nečte se.
+
+**Verdikt:** „`p`/`f` místo `k`/`t` v četnostech“ **platí**; „tentýž text s vyměněnými písmeny“ **ne s kontrolou**. První řádek je jiný obsah psaný s `p`/`f`. Mez: podíl slov stránky závisí na velikosti jejího slovníku; kontrola bere cizí ruku, ne „jiný druh textu“ obecně.
+
+**Otevřené:** první řádek odstavce jako nadpis (jméno nebo popisek věci, ne pokračování textu stránky). Rozhodlo by, jestli jsou přemapovaná slova prvních řádků častěji slovy popisků (popisky rostlin a postav) než slova běžných řádků, proti řádkům cizí ruky jako nule.
+
+[Výsledek](../data/results/2026-11-24_paragraph_unit/README.md); FAKTA I395, I396.
 
 ### S12. Jeden postup pro A i B; `-edy`
 
@@ -650,9 +715,39 @@ Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí ni
 - **Mez baterie** (S10): všechna „ne“ členů bez stavu souzených nulou `words` jsou slepá ke každé šifře slovo za slovo; slabičný kód baterie nevidí nikdy.
 - **Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele** (S16); čtenář po paprsku čte jednoznačně jen malou část slov a žádná jedna informace na řádek to nespraví.
 - **První vazba pořadí řady na text** (S8): řada f57v omezuje běhy `e` v jazyce A líp než přeskládané řady, i na obou půlkách A; s výhradou, že hypotéza vznikla na A, kontrola prošla ve druhé registraci a v B je vazba slabá.
-- **Něco, co drží řádek nebo úsek textu a mění se pomalu**, vychází ze tří stran: drift tříd slov a volby `k`/`t` po řádku (I388), další řádek je bližší než jiné řádky stránky (I390), délka běhu `e` jde v B se stránkou a řádkem (I382); a k tomu střed řádku (S11b): úsek drží vysoký znak a délku běhu `e` (malý efekt, 4 body), mění se driftem a na hranici odstavce skočí. Jestli jednotkou je řádek, nebo úsek textu, rozhodnuté není (S11b). Totéž se z kola jako jedna informace na řádek nenašlo: ani čtvrtina, půlka, prstenec či otočení disku (I377, I378), ani sloupec jako zápis změn neseného stavu (I391).
+- **Co po měření zbylo z „nastavení“:** v textu je pomalý drift vysokého znaku a délky běhu `e` po slovech (I394, I390, I388, I382) a první řádek odstavce jako jiný režim (I395, I396, I321). **Žádná jednotka nastavení se v textu nenašla**: ani řádek (S11b), ani odstavec (S11b, pododdíl). Z kola se jako jedna informace na řádek nenašlo nic: ani čtvrtina, půlka, prstenec či otočení disku (I377, I378), ani sloupec jako zápis změn neseného stavu (I391).
 
-> ?? Úvaha agentky kola, nezměřená: pozice, které řádek drží (který vysoký znak, délka běhu `e`), jsou tytéž, kde do slova vstupuje informace (mapa výš). To je tvar, jaký dává klíč řádku. Úvaha stojí na předpokladu, že jednotkou je řádek, a ten rozhodnutý není.
+> ?? Úvaha agentky kola o „klíči řádku“ v tom znění padla, protože jednotkou není řádek. Zbývá z ní jen věta: pozice, které úsek drží (který vysoký znak, délka běhu `e`), jsou tytéž, kde do slova vstupuje informace (mapa výš).
+
+## Co z toho mění, jak se bude hledat dál
+
+Ne verdikty, ale důsledek pro další měření a rodiny úloh; každý řádek stojí na faktu výš.
+
+| | změna | proč | směr |
+|---|---|---|---|
+| a | text rozříznutý po `l` jako osa textu: každé měření „po slově“ a každý čtenář se stavem zkusit i na něm | slovo s `l` uprostřed jsou dvě slova bez mezery (I374) | S2 |
+| b | lavice čtená jako `e`+znak+`e` vpravo všude, vlevo jen v rukách 2 a 3 (jazyk B), jako osa čtení vedle dnešního „jedna jednotka mimo kolo“; čtení v kódu se tím nemění, rozhodnutí z 23. 11. platí | I385 | S15 |
+| c | první řádek odstavce vést zvlášť nebo ven | je to jiný režim a jiný obsah (I395, I396, I321) | S11b |
+| d | nula, která vidí šifru bez stavu slovo za slovo; do té doby členy bez pootočení ve starých rodinách brát jako nesouzené | I386 | S10 |
+| e | volba `o` / `y` / `qo` / nic před `k`, `t` jako místo, kde vstupuje informace, spolu s vysokým znakem, délkou běhu `e` a chocholem | I388, I383, I382 | S11, S13, S14 |
+| f | obsah 6 až 7 bitů na slovo jako omezení generátorů | I389 | S10 |
+| g | míry „otisku kola“ nedokládají směr kolo → kniha; srovnávat proti `matched` a proti cizím kruhovým textům | I373 | S3 |
+| h | doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele; postup musí mít krok výběru | I377 | S16 |
+| i | tři kontroly generátoru od začátku: `q` jen před `o`, slova o jedné jednotce, rozpad po `l`; žvatlání jako opakování v řádku, ne řetěz editací | I389, I390 | S10 |
+| j | na I380 se nic nestaví, dokud neprojde na textu, který při vzniku hypotézy nikdo neviděl | I380 | S8 |
+
+## Nepostavené
+
+Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
+
+- **Kódovník „hlavička + tělo“ s prvním řádkem odstavce jako nadpisem** (S11b, I396): rozhodl by test, jestli jsou přemapovaná slova prvních řádků častěji slovy popisků než slova běžných řádků, proti řádkům cizí ruky.
+- **Míra pro široké výseče u sloupce** (S4, I391): srovnává jen rozdíly mezi stavy sousedních řádků; rozhodla by ±4 a celou čtvrtinu, pokud na ní projde kontrola.
+- **I380 na neviděném textu** (S8): jeho čtení f58r.
+- **Počet stavů a záměna hodnot** (S11b, I394): metoda, která počet stavů na zasazeném textu vrátí, a kontrola záměny, která projde.
+- **Nastavení jako „k-tý výskyt kusu po směru od zobáčku“ nebo směr čtení** (S16, z I378): čtenář, který tak čte, proti `matched`.
+- **Písmeno nese jen skupina vysokého znaku; `-dy` jako značka konce slova** (S16, z I379): čtenář, který bere jen kusy s `k t p f`, a proud bez `-dy`.
+- **Osa „text rozříznutý po `l`“ u čtenářů se stavem** (S2, I374): tytéž rodiny na rozříznutém textu.
+- **Úhly nápisů středu v datech kola** (S4, T165): srovnání dvou zdrojů úhlu a jedna pravda v komponentě.
 
 ## Co zůstává otevřené
 
@@ -668,9 +763,12 @@ Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí ni
 | drží I380 na textu, který nikdo neviděl (S8) | čeká na jeho čtení f58r: jediné neviděné ověření (f58r je teď v ZL a je v jazyce A) |
 | sloupec s výsečí ±4 a celou čtvrtinou (S4) | míra, která srovnává jen rozdíly mezi stavy sousedních řádků a tím ruší velikost i překryv množin po ruce; nepostavená |
 | úzká podrodina z f66r na f49v (S4) | stránka se sloupcem a se silou na tuto podrodinu; f49v ji nemá (26 řádků) |
-| je krok znaku sloupce po řadě spojený se změnou středu řádku (S11b) | stopa na 30 řádcích; rozhodl by další sloupec nebo míra s větší silou |
+| je krok znaku sloupce po řadě spojený se změnou mezi řádky (S11b) | stopa se s novým popisem nevrátila; rozhodlo by aspoň 53 až 62 dvojic sousedních řádků se znakem na řadě, f66r jich má pod 30 |
+| je první řádek odstavce nadpis (S11b) | jsou přemapovaná slova prvních řádků častěji slovy popisků než slova běžných řádků, proti řádkům cizí ruky jako nule |
+| kolik stavů má to, co úsek drží, a jsou stavy záměnou hodnot (S11b) | metoda, která počet stavů na zasazeném textu vrátí, a kontrola záměny, která projde |
+| úhly nápisů středu v datech kola (S4; T165) | srovnat dva zdroje úhlu, které se liší o 15 až 19°, a dát do komponenty jednu pravdu s testem |
 | co přepíná `k`/`t` po řádku (S11) | schod, nebo plynule; nese volba před `k`/`t` totéž co třída E/A |
-| `f`/`p` na kole 9 z 9 po půlkách (S4, S7) | nula (Rozdělané); v textu stojí `f`/`p` skoro jen na prvních řádcích odstavců a volba jde s rukou a jazykem |
+| proč `f`/`p` na kole leží po půlkách řady (S4, S7) | proti nulám platí slabě; v textu stojí `f`/`p` skoro jen na prvních řádcích odstavců a volba jde s rukou a jazykem; co z toho plyne pro postup, neví nikdo |
 | čím nastavení zjednoznační čtení (S16) | čtenář „k-tý výskyt kusu po směru od zobáčku“, čtenář jen kusů s vysokým znakem, `-dy` jako značka konce |
 | osa „text rozříznutý po `l`“ pro čtenáře se stavem (S2) | opakování po doběhu `last_orders` |
 | jeho „otisk části kola“ (S3) | jiná míra než celá slova; čtvrtiny se v S7 od rozdaného kola neodlišily |
@@ -681,15 +779,15 @@ Otázky na něj:
 
 > ?? `x` ve sloupci f66r: znamená „přepni na další disk“, nebo je to značka konkrétního disku? (S4; `x` stojí za 169, 172 a `o`.)
 
+> ?? Jsou glyfy nápisů ve středu kola zrcadlové (nesouměrné tahy `k`, `y`, `f`), a kterým směrem jdou paprskové nápisy (`aralarar`, `okeely`, `ocfhor`, `okear`, `arkaldy`): od středu ven, nebo dovnitř? Data kola směr paprskových nápisů nemají (S4).
+
 ## Rozdělané
 
-Tohle k 24. 11. 2026 nedoběhlo; výsledky se doplní.
+Tohle k 24. 11. 2026 nedoběhlo; výsledek se doplní.
 
-- **Řádek, nebo úsek textu (délka úseku)** (S11b): tatáž míra v oknech 3, 5, 10, 20 a 40 slov bez ohledu na řádek proti oknům zarovnaným na řádek; teprve potom, kolik stavů to má a jestli jsou stavy záměnou hodnot.
-- **Nula pro „9 z 9“ a hypotéza k obrácenému středu** (S4, S7): položky s `f` a `p` na kole po půlkách zatím bez nuly; proč střed (`ocfhor`, `oparairdly`) leží obráceně.
 - **Nula, která vidí šifru slovo za slovo** (S10): staví ji agentka kola do `box.battery`; nejvyšší členové `none` a pozadí, rukopis i zasazená latina; texty `prose`, `noise`, `hungarian` a `syll200` z mezí baterie jako kontrola. Výsledek půjde do `data/results/2026-11-24_wordwise_null/`.
 
 ## Kde to je
 
-- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I394.
+- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
+- FAKTA I370 až I396.
