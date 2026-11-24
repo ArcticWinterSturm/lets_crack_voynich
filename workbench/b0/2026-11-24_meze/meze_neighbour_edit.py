@@ -16,6 +16,10 @@ Nulls     the words of every part shuffled in it (the neighbours' share under th
 Bits      the link of whole word types (plug-in MI of neighbours) minus its mean under the words shuffled in the line
           (bits the word before gives beyond the line), and under the words dealt in the page (beyond the page),
           link_bound on the lines without their edge words (I208's rule), DRAWS draws.
+Cut       every text again with each word cut after an inner `l` or `al` (I374), all the same measures.
+Before    I213 / neighbour_wheel_steps measured near neighbours (distance 1 to 2) against the words shuffled in the
+          page and the edits against the wheel's geometry; here the null of the line's vocabulary, the bits beyond
+          the line, the next line against the page's other lines and the edits against the shuffled lines are new.
 Edits     the neighbours of `f66r.54` to `.56` (his reading): the edit script of every neighbour pair at distance <= 2,
           and over a text, the commonest single edits of near neighbours against those of near pairs of the shuffled
           lines (is the set of edits small and stable?).
@@ -65,6 +69,19 @@ def main() -> None:
     texts["ZL all"] = lines_of("zl", None, None)
     for name, lines in texts.items():
         print(describe(name, lines, rng), flush=True)
+    print(
+        "\nthe same, every word cut after an inner `l` or `al` (I374: a word with `l` inside is two words written without a space)"
+    )
+    for name, lines in texts.items():
+        cut = cut_after_l(lines)
+        print(
+            describe(
+                f"{name}, cut after l ({sum(map(len, (l.words for l in cut))) - sum(map(len, (l.words for l in lines)))} more words)",
+                cut,
+                rng,
+            ),
+            flush=True,
+        )
     print(describe_f66r())
     for name in ("ZL all", "his four pages"):
         print(describe_edits(name, texts[name], rng))
@@ -82,6 +99,22 @@ def lines_of(reading: str, pages: tuple[str, ...] | None, hand: str | None) -> l
                 kept = tuple(w for w in words if w)
                 if kept:
                     out.append(Line(kept, page.name))
+    return out
+
+
+def cut_after_l(lines: list[Line]) -> list[Line]:
+    """Every word cut after each unit `l` or `al` that is not its last (module, the cut text)."""
+    out = []
+    for line in lines:
+        words = []
+        for word in line.words:
+            start = 0
+            for at, unit in enumerate(word[:-1]):
+                if unit in ("l", "al"):
+                    words.append(word[start : at + 1])
+                    start = at + 1
+            words.append(word[start:])
+        out.append(Line(tuple(words), line.page))
     return out
 
 
