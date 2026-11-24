@@ -10,9 +10,9 @@ nula = "Kolo rozdané `matched` (`box.wheel.dealt_items`: položka bez značky p
 kontrola = "žádná: bez zasazeného textu a bez baterie; je to zkouška jednoho místa a řádků kolem, ne hrubá síla"
 skript = "scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); druhy řezu v scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); průzkum ve stroji `two` skripty workbench/b0/2026-11-24_pocet/demo_*.py (jen orientační, viz Meze)"
 commit = "viz git log"
-verdikt = "slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek víc; konstantní počet píše méně než nit"
-vysledek = "68 míst: kotvu píše 18 750 / 19 450 členů (disk 3 / 4), rozdané 15 540 až 18 760; jeho stránky nejlepší členové 0,348 až 0,458, rozdané 0,482 až 0,545; pevná čtvrtina 4: 0,302 / 0,317 proti 0,264 až 0,283 (jeden los ze tří bez člena); -eody 23 až 24 z 34, -edy 28 až 38 z 99; konstantní počet 0,35 proti niti 0,43, počet na řadě 0,46"
-fakta = []
+verdikt = "slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek stejně nebo víc; konstantní počet píše méně než nit"
+vysledek = "68 míst: kotvu píše 18 750 / 19 450 členů (disk 3 / 4), rozdané 15 540 až 18 760; jeho stránky, nejlepší z 20 členů: nakreslené 0,458 / 0,504 (disk 3 / 4), rozdané 0,502 až 0,545; pevná čtvrtina 4: 0,302 / 0,317 proti 0,264 až 0,283 (jeden los ze tří bez člena); -eody 23 až 24 z 34, -edy 28 až 38 z 99; konstantní počet 0,35 proti niti 0,43, počet na řadě 0,46"
+fakta = ["I370", "I371"]
 soubory = ["anchor_*_run.txt", "show_*_run.txt", "demo_*_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree pocet_1124), 24. 11. 2026"
@@ -52,7 +52,7 @@ Hypotéza agentky kola (ne jeho slova): nepřesná kopie kola zachová, která p
 - **Role podle místa ve slově a písmeno na 68 místech** (`anchor_*_q1234_*`; P první písmeno hlava, M prostřední obojí, Z poslední ocas):
   - nakreslené kolo: kotvu jedním natočením píše 18 750 / 19 450 členů, 205 z nich ř. 5 8/8 a ř. 6 5/8 (na ř. 6 zbývají `choekeey`, `chekeody`, `chctho`);
   - rozdané kolo: kotvu píše 15 540 až 18 760 členů, 8/8 + 5/8 jich má 6 až 59;
-  - **jeho stránky:** nakreslené 0,348 až 0,458, rozdané 0,482 až 0,545. Rozdané kolo píše kotvu stejně a jeho stránek víc, postup od něj kolo neodliší.
+  - **jeho stránky** (dvacet členů vybraných podle ř. 5 + 6): nakreslené 0,348 až 0,458 (disk 3) a 0,348 až 0,504 (disk 4), rozdané v sedmi losech nejlepší člen 0,502 až 0,545 (dvacítka 0,300 až 0,545). Rozdané kolo píše kotvu stejně a jeho stránek stejně nebo víc, postup od něj kolo neodliší.
   - S pevnou čtvrtinou 4 (`anchor_*_q4_*`): nakreslené 0,317 / 0,302, rozdané 0,264 až 0,283; jeden los ze tří nemá člena, protože `qokar` vypadl z místa nad čtvrtou čtvrtinou; ř. 6 nejvýš 2/8.
 
 - **Řádky s `-edy`** (68 míst, nejlepší členové):

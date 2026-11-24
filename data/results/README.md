@@ -2,13 +2,22 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-804 běhů, 45 obalů rodin; výsledek zapsaný u 495, „nezapsáno“ u 309.
+808 běhů, 45 obalů rodin; výsledek zapsaný u 499, „nezapsáno“ u 309.
+
+## 2026-11-24
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [count_cuts](2026-11-24_count_cuts/README.md) | — | slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek stejně nebo víc; konstantní počet píše méně než nit | I370, I371 | `scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); druhy řezu v scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); průzkum ve stroji `two` skripty workbench/b0/2026-11-24_pocet/demo_*.py (jen orientační, viz Meze)` |
+| [last_orders](2026-11-24_last_orders/README.md) | — | hotovo, čeká na deploy a zařazení (kontrola prošla; vzorek rukopisu 0 z 32 a první díl 0 z 64 nad prahem) | — | `scripts/analysis/slovo/last_orders.py nad state_sweep.py, state_more.py, autokey_orders.py, autokey_reader.py, untwist.py` |
 
 ## 2026-11-23
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [untwist_tongues](2026-11-22_untwist_tongues/README.md) | — | ne: v žádném z 27 jazyků nedá žádné pravidlo ani řez z rukopisu text; kusy, které v poolu vyšly 0,25 až 0,35 bitu na symbol nad svými nulami, při opakování se šesti nulami nad nulami nestojí (skóre textu samo se mezi běhy hledání liší až o 0,4) a čtou směs písmen | I360 | `scripts/analysis/slovo/untwist_tongues.py` |
+| [autokey_orders](2026-11-23_autokey_orders/README.md) | — | ne na osmi stránkách, slabé ne na jeho čtyřech: z 12 224 členů žádný nad prahem (nejvýš +0,090, práh 0,15, zasazené od +0,48) a žádný nemá dvě hladiny startů; ZL A a B nezařazeno | I366 | `scripts/analysis/slovo/autokey_orders.py nad scripts/analysis/slovo/autokey_reader.py` |
+| [autokey_probes](2026-11-23_autokey_probes/README.md) | — | pořadí abecedy a tabulku naráz z náhodného startu najít nejde (šest hledání, 0 úspěchů); s daným pořadím tabulku EM najde (0,97 až 0,99 písmen); řez `across` rukopis nečte, ne | I367, I368 | `sondy v této složce (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; nejsou komponenty, pouštěly se z `workbench/b0/2026-11-23_autokey/` větve vlákna); schéma `across` je v `scripts/analysis/slovo/move_reader.py` a `state_sweep.py`; z `given_order.py` vznikl `scripts/analysis/slovo/autokey_reader.py`` |
 
 ## 2026-11-22
 
