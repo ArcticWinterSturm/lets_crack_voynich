@@ -1,0 +1,142 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bench_choice_entropy
+registered 2026-11-24T04:29:27Z before any measurement; rule sha256 414f66b95fac156704492eb342d7f0afdb3c9c178a950c0ea8760c3f520de49b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_entropy",
+ "measure sha256": "50ad8ba17d29c00d493b95ba7892c6b9813d66877e9c8d779f55c030c7b4f014",
+ "name": "bench_choice_entropy",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": [
+     "G rule",
+     "CH rule",
+     "SH rule"
+    ],
+    "condition": "left <= 0.35",
+    "name": "rule plant is spelling",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "G coin",
+     "CH coin",
+     "SH coin"
+    ],
+    "condition": "left >= 0.9",
+    "name": "coin plant is a choice",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "G half",
+     "CH half",
+     "SH half"
+    ],
+    "condition": "left >= 0.5",
+    "name": "half plant above rule",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "G half",
+     "CH half",
+     "SH half"
+    ],
+    "condition": "left <= 0.97",
+    "name": "half plant under coin",
+    "summary": "every"
+   }
+  ],
+  "holds": "left >= 0.5",
+  "power": null,
+  "prediction": "plants: rule left <= 0.35 (sparse cells of the rule leave a floor), coin >= 0.9, half between.\nmanuscript (the agent's guess before): G left about 0.3 to 0.5 (prev and the end of the word before take most,\nI173, I330), CH under 0.3 (ch against ee goes by place in the word), SH above 0.6 (B1 to B3: nothing predicts sh).",
+  "show": [
+   "n",
+   "H0",
+   "H all",
+   "H all+frame",
+   "left",
+   "bits"
+  ]
+ },
+ "script": "bench_choice.py",
+ "script sha256": "154f540426cec1fd73514b275d5a50385c15cc437f6ecb4bd8cdbac6e020162a",
+ "seed": 1124,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  plants: rule left <= 0.35 (sparse cells of the rule leave a floor), coin >= 0.9, half between.
+  manuscript (the agent's guess before): G left about 0.3 to 0.5 (prev and the end of the word before take most,
+  I173, I330), CH under 0.3 (ch against ee goes by place in the word), SH above 0.6 (B1 to B3: nothing predicts sh).
+changes of the tool after an earlier look (known before this run):
+  none
+words 34841; sites: SH 14393 (y=1 4255), CH 13711 (y=1 10115), G 10340 (y=1 2012); bare c before a gallows left out 75
+
+
+==============================================================================================================
+CONTROL TABLE (bench_choice_entropy): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          n                         H0                      H all                H all+frame                       left                       bits
+  G rule                           3        10340 [10340 10340]     0.6562 [0.6561 0.6564]     0.1613 [0.1543 0.1643]     0.2364 [0.2325 0.2430]     0.3602 [0.3543 0.3704]     0.2364 [0.2325 0.2430]
+  G coin                           3        10340 [10340 10340]       1.000 [0.9998 1.000]        1.053 [1.049 1.054]        1.036 [1.031 1.036]        1.036 [1.031 1.036]        1.036 [1.031 1.036]
+  G half                           3        10340 [10340 10340]     0.9198 [0.9145 0.9259]     0.8944 [0.8709 0.9040]     0.8797 [0.8694 0.8919]     0.9564 [0.9508 0.9633]     0.8797 [0.8694 0.8919]
+  CH rule                          3        13711 [13711 13711]     0.8471 [0.8470 0.8472]     0.1447 [0.1422 0.1454]     0.2809 [0.2776 0.2845]     0.3316 [0.3278 0.3358]     0.2809 [0.2776 0.2845]
+  CH coin                          3        13711 [13711 13711]        1.000 [1.000 1.000]        1.006 [1.006 1.009]        1.030 [1.030 1.031]        1.030 [1.030 1.031]        1.030 [1.030 1.031]
+  CH half                          3        13711 [13711 13711]     0.9626 [0.9609 0.9695]     0.8624 [0.8542 0.8687]     0.8899 [0.8790 0.8944]     0.9226 [0.9148 0.9245]     0.8899 [0.8790 0.8944]
+  SH rule                          3        14393 [14393 14393]     0.3296 [0.3296 0.3297]     0.1605 [0.1595 0.1623]     0.2628 [0.2609 0.2657]     0.7973 [0.7914 0.8062]     0.2628 [0.2609 0.2657]
+  SH coin                          3        14393 [14393 14393]        1.000 [1.000 1.000]        1.006 [1.006 1.007]        1.031 [1.030 1.033]        1.031 [1.029 1.033]        1.031 [1.030 1.033]
+  SH half                          3        14393 [14393 14393]     0.8569 [0.8534 0.8664]     0.8505 [0.8502 0.8622]     0.8809 [0.8723 0.8872]        1.024 [1.022 1.028]     0.8809 [0.8723 0.8872]
+  G                                1                      10340                     0.7111                     0.3913                     0.4266                     0.6000                     0.4266
+  CH                               1                      13711                     0.8302                     0.2826                     0.3844                     0.4631                     0.3844
+  SH                               1                      14393                     0.8760                     0.7849                     0.8246                     0.9414                     0.8246
+  G lang A (beside)                1                       3244                     0.8985                     0.6232                     0.6683                     0.7439                     0.6683
+  G lang B (beside)                1                       6950                     0.5795                     0.2819                     0.2846                     0.4911                     0.2846
+
+CHECKS (fixed in the registration)
+  rule plant is spelling left <= 0.35 over G rule, CH rule, SH rule (every): worst +0.8062 of 9  -> FAIL
+  coin plant is a choice left >= 0.9 over G coin, CH coin, SH coin (every): worst +1.029 of 9  -> pass
+  half plant above rule left >= 0.5 over G half, CH half, SH half (every): worst +0.9148 of 9  -> pass
+  half plant under coin left <= 0.97 over G half, CH half, SH half (every): worst +1.028 of 9  -> FAIL
+
+VERDICT (rule: left >= 0.5 per unit)
+  G                    value +0.6  power nan, effect seen at power nan = nan of the reference  -> holds (left >= 0.5)
+  CH                   value +0.4631  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  SH                   value +0.9414  power nan, effect seen at power nan = nan of the reference  -> holds (left >= 0.5)
+  VERDICT: control failed (checks failed: rule plant is spelling, half plant under coin; the units' words are not a verdict)
+  rule sha256 414f66b95fac156704492eb342d7f0afdb3c9c178a950c0ea8760c3f520de49b, registered 2026-11-24T04:29:27Z; 32 rows, 137 s
+
+bits per occurrence left after each condition (held-out, 5 folds); manuscript
+  G            n  10340  H0 0.711  H|prev 0.509  H|next 0.651  H|pos 0.683  H|prevend 0.671  H|linepos 0.696  H|firstline 0.705  H|page 0.666  H|hand 0.679  H|lang 0.682  H|X 0.700  H all 0.387  H all+frame 0.424
+               drop one from all (bits lost): prev +0.154  next +0.006  pos +0.010  prevend +0.006  linepos +0.001  firstline -0.002  page -0.020  hand -0.002  lang -0.001  X +0.014
+  CH           n  13711  H0 0.830  H|prev 0.434  H|next 0.753  H|pos 0.598  H|prevend 0.819  H|linepos 0.830  H|firstline 0.829  H|page 0.759  H|hand 0.803  H|lang 0.804  H|L 0.725  H all 0.284  H all+frame 0.382
+               drop one from all (bits lost): prev +0.088  next +0.012  pos +0.004  prevend +0.001  linepos +0.002  firstline +0.003  page +0.034  hand +0.000  lang +0.001  L +0.054
+  SH           n  14393  H0 0.876  H|prev 0.848  H|next 0.865  H|pos 0.856  H|prevend 0.873  H|linepos 0.869  H|firstline 0.873  H|page 0.846  H|hand 0.865  H|lang 0.874  H all 0.782  H all+frame 0.822
+               drop one from all (bits lost): prev +0.011  next +0.008  pos +0.000  prevend +0.000  linepos +0.005  firstline +0.019  page +0.019  hand -0.000  lang +0.000
+  WHICH bench  n   2012  H0 1.539  H|prev 1.472  H|next 1.522  H|pos 1.456  H|prevend 1.557  H|linepos 1.546  H|firstline 1.418  H|page 1.549  H|hand 1.498  H|lang 1.504  H all 1.690  H all+frame 1.655
+               drop one from all (bits lost): prev -0.006  next -0.018  pos -0.004  prevend -0.060  linepos -0.039  firstline +0.133  page -0.138  hand -0.036  lang -0.018
+  WHICH bare   n   8328  H0 1.428  H|prev 1.385  H|next 1.426  H|pos 1.390  H|prevend 1.422  H|linepos 1.412  H|firstline 1.290  H|page 1.424  H|hand 1.428  H|lang 1.427  H all 1.301  H all+frame 1.376
+               drop one from all (bits lost): prev +0.025  next +0.005  pos +0.028  prevend -0.010  linepos +0.022  firstline +0.120  page -0.055  hand +0.001  lang +0.001
+
+null: choices dealt among occurrences of the same local surroundings, 10 draws
+  G            H all        real 0.396  null 0.494 +- 0.003  z -28.7  (local only: H|local 0.457)
+  G            H all+frame  real 0.429  null 0.473 +- 0.004  z -11.2  (local only: H|local 0.457)
+  CH           H all        real 0.289  null 0.377 +- 0.002  z -52.8  (local only: H|local 0.384)
+  CH           H all+frame  real 0.384  null 0.414 +- 0.003  z -9.8  (local only: H|local 0.384)
+  SH           H all        real 0.784  null 0.853 +- 0.002  z -29.2  (local only: H|local 0.844)
+  SH           H all+frame  real 0.825  null 0.867 +- 0.002  z -22.3  (local only: H|local 0.844)
+  WHICH bench  H all        real 1.689  null 1.842 +- 0.028  z -5.5  (local only: H|local 1.490)
+  WHICH bench  H all+frame  real 1.609  null 1.657 +- 0.016  z -2.9  (local only: H|local 1.490)
