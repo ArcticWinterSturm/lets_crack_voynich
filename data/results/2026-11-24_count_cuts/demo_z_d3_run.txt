@@ -1,0 +1,26 @@
+disc 3: 6637 members write the pair; 43 s
+line 5 / line 6 (one turn a line, line 6 its own quarter): members [((7, 3), 2), ((7, 2), 13), ((6, 3), 3), ((6, 2), 104), ((6, 1), 78), ((5, 3), 19), ((5, 2), 1105), ((5, 1), 540), ((5, 0), 16), ((4, 3), 6), ((4, 2), 1330), ((4, 1), 3056)]
+  7/8 + 3/8 (line 6 free 4/8, quarter 2, T5 5, T6 38): dial r3.20 hold r4.7: P r3.20.firstrow.1 | M r4.7.firstrow.3 | Z r3.20.lastrow.4
+     line 6 written: ['ykeeody', 'okeody', 'rotaiin']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho']
+  7/8 + 3/8 (line 6 free 4/8, quarter 2, T5 62, T6 28): dial r3.25 hold r4.1: P r3.25.firstrow.1 | M r4.1.firstrow.3 | Z r3.25.lastrow.4
+     line 6 written: ['ykeeody', 'okeody', 'rotaiin']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho']
+  6/8 + 3/8 (line 6 free 4/8, quarter 2, T5 7, T6 38): dial r3.20 hold r4.7: P r3.20.first1.1 | M r4.7.firstrow.3 | Z r3.20.lastrow.4
+     line 6 written: ['ykeeody', 'okeody', 'rotaiin']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 6, T6 43): dial r3.18 hold r4.1: P r3.18.firstrow.1 | M r4.1.first2.3 | Z r3.18.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 6, T6 45): dial r3.18 hold r4.1: P r3.18.firstrow.1 | M r4.1.firstrow.3 | Z r3.18.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 6, T6 46): dial r3.18 hold r4.7: P r3.18.firstrow.1 | M r4.7.firstrow.3 | Z r3.18.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 0, T6 37): dial r3.18 hold r4.33: P r3.18.firstrow.1 | M r4.33.first2.3 | Z r3.18.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 0, T6 38): dial r3.18 hold r4.33: P r3.18.firstrow.1 | M r4.33.firstrow.3 | Z r3.18.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 6, T6 42): dial r3.20 hold r4.1: P r3.20.firstrow.1 | M r4.1.first2.3 | Z r3.20.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 6, T6 41): dial r3.20 hold r4.1: P r3.20.firstrow.1 | M r4.1.firstrow.3 | Z r3.20.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 0, T6 37): dial r3.20 hold r4.33: P r3.20.firstrow.1 | M r4.33.first2.3 | Z r3.20.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']
+  7/8 + 2/8 (line 6 free 3/8, quarter 2, T5 58, T6 30): dial r3.25 hold r4.33: P r3.25.firstrow.1 | M r4.33.firstrow.3 | Z r3.25.lastrow.4
+     line 6 written: ['ykeeody', 'okeody']; not: ['choekeey', 'chekeody', 'qokeey', 'dyky', 'chctho', 'rotaiin']

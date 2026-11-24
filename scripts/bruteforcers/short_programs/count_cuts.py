@@ -49,7 +49,7 @@ Not built the q prefix as a mark or a jump (round_trip_prefix's q axis), rules t
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/count_cuts.py anchor --disc 3 --quarters 1234
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/count_cuts.py anchor --disc 3 --quarters 1234 --matched 1
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/count_cuts.py --matched 1 anchor --disc 3 --quarters 1234
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/count_cuts.py show "r3.18|r4.1|Pr3.18.first3.1|Mr3.18.last4.4|Zr3.18.last4.4|q1234"
 """
 
