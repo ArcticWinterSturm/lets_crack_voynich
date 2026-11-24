@@ -71,6 +71,11 @@ def main() -> None:
                 f"jumps minus the jump expected from the sizes of the two lines (words shuffled between lines, {SHUFFLES} times):"
             )
             print_classes(assignment, excess)
+            touching = PARAGRAPH_STARTS | {line + 1 for line in PARAGRAPH_STARTS}
+            print(
+                f"the same excess, transitions touching a first line of a paragraph left out (H3; into lines {sorted(touching)}):"
+            )
+            print_classes(assignment, {line: value for line, value in excess.items() if line not in touching})
 
 
 def shuffled_jumps(by_line: list[list[dict | None]]) -> dict[int, float]:
@@ -217,9 +222,11 @@ def print_classes(assignment: str, jumps: dict) -> None:
         "special or block": special | blocks,
         "inside a block, no special, no paragraph": frozenset(jumps) - special - blocks - PARAGRAPH_STARTS,
     }
-    print(f"mean jump over all 31: {statistics.mean(all_jumps):.3f}")
+    print(f"mean jump over all {len(all_jumps)}: {statistics.mean(all_jumps):.3f}")
     for name, members in classes.items():
         chosen = [jumps[line] for line in sorted(members) if line in jumps]
+        if not chosen:
+            continue
         observed = statistics.mean(chosen)
         draws = [statistics.mean(rng.sample(all_jumps, len(chosen))) for _ in range(DRAWS)]
         larger = (1 + sum(d >= observed for d in draws)) / (DRAWS + 1)

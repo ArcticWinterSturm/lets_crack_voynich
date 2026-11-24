@@ -1,0 +1,150 @@
+try_try-sloupec-w4_20261124T051030_2ea59b on x86_64 at 2026-11-24T06:22:12:
+exit code 0 on x86_64
+his reading of f66r: remotefox/cteni/f66r.txt sha256 8810033428b4; beak tips r1 r3 r4: [309.15, 293.98, 307.12]; ray of 12|3|4 at (63, 16): r1:o r1:dydas r3:dkedar r3:v r4:v r4:teodar
+family: 64896 members; to hand: 4; subsets of lines: all, not first, first only (first lines of paragraphs: [0, 7, 13, 17, 20])
+
+######## CONTROL: planted text (prediction before the run: the planted member, or one with the same states, on top; true column above every shuffle; the text planted from a shuffled column under the null)
+planted member: order 12|3|4 sel=x169172195/next start=0 copy=nearest o=none par=carry row=in-only
+
+-- plant nearest f=0.3
+   [all] best own-minus-others +13.0 words (233 words from own states); tied at the top: 5; median member -0.4
+       +13.0  233  height 1|2|34 sel=x169172195/next start=1 copy=half o=none par=carry row=in-only
+       +13.0  233  height 1|2|34 sel=x169172195/fixed=1000 start=1 copy=half o=none par=carry row=in-only
+      best of family on 5 shuffled columns: median +13.8, range +9.7 to +17.0; shuffles >= true best: 3 (p 0.667)
+      planted member scores +10.2, rank 136; top members with the planted states: 0 of 5
+   [not first] best own-minus-others +11.0 words (218 words from own states); tied at the top: 1; median member +0.4
+       +11.0  218  height 1|2|3|4 sel=x169172195/next start=1 copy=first o=none par=reset row=in-only
+       +10.6  204  height 1|2|34 sel=x169172195/next start=1 copy=nearest o=none par=reset row=in-only
+      best of family on 5 shuffled columns: median +11.6, range +9.1 to +14.5; shuffles >= true best: 4 (p 0.833)
+   [first only] best own-minus-others +7.6 words (45 words from own states); tied at the top: 10; median member -0.6
+        +7.6   45  height 1|2|3|4 sel=x169172195/next start=0 copy=rel_ccw o=reset_all par=carry row=in-only
+        +7.6   45  height 1|2|3|4 sel=x169172195/fixed=2001 start=0 copy=rel_ccw o=reset_all par=carry row=in-only
+      best of family on 5 shuffled columns: median +7.6, range +6.7 to +10.3; shuffles >= true best: 3 (p 0.667)
+planted member: order 12|3|4 sel=x169172195/next start=0 copy=rel_cw o=none par=carry row=in-only
+
+-- plant rel_cw f=0.3
+   [all] best own-minus-others +19.7 words (262 words from own states); tied at the top: 4; median member +0.6
+       +19.7  262  height 12|3|4 sel=x169172195/fixed=1001 start=0 copy=rel_cw o=none par=carry row=out
+       +19.7  262  height 12|3|4 sel=x169172195/fixed=1011 start=0 copy=rel_cw o=none par=carry row=out
+      best of family on 5 shuffled columns: median +14.6, range +12.1 to +17.6; shuffles >= true best: 0 (p 0.167)
+      planted member scores +5.2, rank 7885; top members with the planted states: 0 of 4
+   [not first] best own-minus-others +17.1 words (220 words from own states); tied at the top: 4; median member +0.9
+       +17.1  220  height 12|3|4 sel=x169172195/fixed=1001 start=0 copy=rel_cw o=none par=carry row=out
+       +17.1  220  height 12|3|4 sel=x169172195/fixed=1011 start=0 copy=rel_cw o=none par=carry row=out
+      best of family on 5 shuffled columns: median +12.8, range +11.5 to +19.0; shuffles >= true best: 1 (p 0.333)
+   [first only] best own-minus-others +5.6 words (41 words from own states); tied at the top: 1; median member -0.3
+        +5.6   41  height 1|2|34 sel=x/fixed=0 start=1 copy=nearest o=ordinary par=carry row=in-only
+        +5.6   40  order 1|2|34 sel=x169172195/fixed=0001 start=1 copy=nearest o=reset_active par=carry row=in-only
+      best of family on 5 shuffled columns: median +6.3, range +5.2 to +7.5; shuffles >= true best: 3 (p 0.667)
+
+-- plant f=1.0 from a SHUFFLED column, searched with the true column
+   [all] best own-minus-others +15.4 words (286 words from own states); tied at the top: 18; median member -1.2
+       +15.4  286  order 1|2|3|4 sel=x169172195/fixed=2002 start=1 copy=rel_cw o=none par=reset row=in-only
+       +15.4  286  order 1|2|3|4 sel=x169172195/fixed=2012 start=1 copy=rel_cw o=none par=reset row=in-only
+      best of family on 5 shuffled columns: median +14.3, range +12.5 to +23.9; shuffles >= true best: 2 (p 0.500)
+   [not first] best own-minus-others +13.2 words (238 words from own states); tied at the top: 18; median member -1.2
+       +13.2  238  order 1|2|3|4 sel=x169172195/fixed=2002 start=1 copy=rel_cw o=none par=reset row=in-only
+       +13.2  238  order 1|2|3|4 sel=x169172195/fixed=2012 start=1 copy=rel_cw o=none par=reset row=in-only
+      best of family on 5 shuffled columns: median +16.6, range +11.4 to +21.6; shuffles >= true best: 4 (p 0.833)
+   [first only] best own-minus-others +4.7 words (48 words from own states); tied at the top: 5; median member +0.3
+        +4.7   48  order 12|3|4 sel=x/fixed=0 start=0 copy=rel_cw o=ordinary par=carry row=in-only
+        +4.7   48  order 1|2|34 sel=x/fixed=0 start=0 copy=rel_ccw o=ordinary par=carry row=in-only
+      best of family on 5 shuffled columns: median +5.1, range +4.4 to +7.3; shuffles >= true best: 4 (p 0.833)
+[323 s]
+
+######## MANUSCRIPT (his reading of f66r)
+
+-- manuscript
+   [all] best own-minus-others +10.4 words (216 words from own states); tied at the top: 1; median member -0.9
+       +10.4  216  height 12|3|4 sel=x/fixed=1 start=1 copy=rel_ccw o=none par=reset row=in-only
+       +10.2  222  height 12|3|4 sel=x/next start=1 copy=rel_ccw o=reset_all par=reset row=in-only
+      best of family on 20 shuffled columns: median +13.4, range +9.4 to +18.7; shuffles >= true best: 17 (p 0.857)
+   [not first] best own-minus-others +16.1 words (201 words from own states); tied at the top: 1; median member +0.1
+       +16.1  201  height 12|3|4 sel=x/fixed=0 start=1 copy=rel_ccw o=reset_active par=reset row=in-only
+       +16.1  201  order 12|3|4 sel=x/next start=1 copy=rel_ccw o=none par=reset row=in-only
+      best of family on 20 shuffled columns: median +13.6, range +10.0 to +17.8; shuffles >= true best: 1 (p 0.095)
+   [first only] best own-minus-others +5.8 words (38 words from own states); tied at the top: 1; median member -0.5
+        +5.8   38  height 12|3|4 sel=x/fixed=0 start=1 copy=rel_cw o=ordinary par=carry row=out
+        +5.4   37  height 12|3|4 sel=x/fixed=0 start=1 copy=rel_cw o=none par=carry row=out
+      best of family on 20 shuffled columns: median +5.4, range +3.9 to +11.4; shuffles >= true best: 8 (p 0.429)
+[641 s]
+
+######## NOT CARRIED (every line from the drawn position, its own signs only), true column, all lines
+best: +10.5 words (226 from own states)  height 1|2|34 sel=x169172195/next start=1 copy=rel_ccw o=ordinary par=carry row=in-only
+median member: +0.8 words
+
+######## TOUCHSTONE f66r.54 (8 words; needs qokar of ring 1 and oteeody of ring 4 over the fourth quarter)
+most words of f66r.54 from its own state over the family: 8; members at that: 3392; e.g. order 1|2|34 sel=x/next start=0 copy=first o=reset_all par=carry row=in-only
+best member (all lines) writes 3 words of f66r.54
+
+######## STATES on his lines, best member and the planted one
+
+-- height 12|3|4 sel=x/fixed=1 start=1 copy=rel_ccw o=none par=reset row=in-only
+  1 [y       ] disc 3 on drawn, disc 4* on d q4 | to hand: r1:v r1:saly r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:kedar r3:dal r3:@172; r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:l | words: oteedy shddy okedals
+  2 [o       ] disc 3 on drawn, disc 4* on l q4 | to hand: r1:v r1:saly r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:sh r3:kedar r3:dal r3:@172; r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:k r4:l | words: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  3 [s       ] disc 3 on drawn, disc 4* on k q3 | to hand: r1:v r1:saly r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:x r4:l r4:r r4:@1171; r4:ar r4:o r4:l | words: ykshedy chady cheeo okchody chekeey chedy
+  4 [sh      ] disc 3 on drawn, disc 4* on k q3 (since line 3) | to hand: r1:v r1:saly r1:oty r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:x r4:l r4:r r4:@1171; r4:ar r4:o r4:l | words: shdy chdy chedy ykady dar kolar
+  5 [y       ] disc 3 on drawn, disc 4* on f/p q2 | to hand: r1:v r1:saly r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dkedar r3:yf r3:aros r3:s r3:y r3:chedaiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:s r4:d r4:y r4:d r4:as r4:teodar r4:l | words: sheky okedy kodary
+  6 [d       ] disc 3 on drawn, disc 4* on x q2 | to hand: r1:v r1:saly r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:yty r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dkedar r3:yf r3:aros r3:s r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:d r4:y r4:d r4:as r4:teodar r4:l | words: ykeeody okeody dyky rotaiin
+  7 [o       ] disc 3 on drawn, disc 4* on v q2 | to hand: r1:v r1:saly r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:lkeeol r3:dkedar r3:yf r3:aros r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:y r4:d r4:as r4:teodar r4:otodal r4:l | words: dsheol okaiin sheodaiin
+  8 [f       ] disc 3 on drawn, disc 4* on f/p q4 | to hand: r1:v r1:saly r1:okal r1:okal r1:d r1:l r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:l | words: dol kaody dair yko das okyd
+  9 [@169;   ] disc 3 on drawn (since line 8), disc 4* on e q3 | to hand: r1:v r1:saly r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:tchor r3:sh r3:kedar r3:dal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:e r4:f r4:s r4:y r4:l r4:k r4:x r4:l | words: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+ 10 [x       ] disc 3 on drawn (since line 8), disc 4* on e q3 (since line 9) | to hand: r1:v r1:saly r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:tchor r3:sh r3:kedar r3:dal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:e r4:f r4:s r4:y r4:l r4:k r4:x r4:l | words: qocheky dalal shedy chetar sheod shokaiir dard
+ 11 [air     ] disc 3 on drawn (since line 8), disc 4* on e q3 (since line 9) | to hand: r1:v r1:saly r1:karody r1:v r1:r r1:okeey r1:daram r1:qokar r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:tchor r3:sh r3:kedar r3:dal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:e r4:f r4:s r4:y r4:l r4:k r4:x r4:l | words: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+ 12 [d       ] disc 3 on drawn (since line 8), disc 4* on 170 q3 | to hand: r1:v r1:saly r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:s r4:y r4:l r4:k r4:x r4:l r4:r r4:l | words: cheky daly daiin dalshedy chedy lkarol okedy
+ 13 [sh      ] disc 3 on drawn (since line 8), disc 4* on 170 q3 (since line 12) | to hand: r1:v r1:saly r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:daram r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:s r4:y r4:l r4:k r4:x r4:l r4:r r4:l | words: ol cheeky daiir chky axor akar sh y daiin
+ 14 [y       ] disc 3 on drawn, disc 4* on d q4 | to hand: r1:v r1:saly r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:kedar r3:dal r3:@172; r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:l | words: sholfosdaiin qotar otalor dar odair ofaram
+ 15 [f       ] disc 3 on drawn (since line 14), disc 4* on t q3 | to hand: r1:v r1:saly r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:deeodal r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:y r4:l r4:k r4:x r4:l r4:r r4:@1171; r4:l | words: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+ 16 [f       ] disc 3 on drawn (since line 14), disc 4* on l q3 | to hand: r1:v r1:saly r1:otey r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l r4:l | words: dorshedy okar shedy kcheody chxar daly cheor aly ry
+ 17 [y       ] disc 3 on drawn (since line 14), disc 4* on r q2 | to hand: r1:v r1:saly r1:o r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:lkeeol r3:dkedar r3:yf r3:aros r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:y r4:d r4:as r4:teodar r4:otodal r4:l | words: shor dal shedy al shes
+ 18 [o,d     ] disc 3 on drawn, disc 4* on y q4 | to hand: r1:v r1:saly r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:s r4:l | words: okeody ytarody shedy shedy dair
+ 19 [s       ] disc 3 on drawn (since line 18), disc 4* on d q4 | to hand: r1:v r1:saly r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:kedar r3:dal r3:@172; r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:l | words: sair ol daiin daiin dal dol dairaly dairal dolar shy dor
+ 20 [f       ] disc 3 on drawn (since line 18), disc 4* on t q3 | to hand: r1:v r1:saly r1:r r1:opaiin r1:dal r1:karody r1:v r1:r r1:okeey r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:deeodal r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:y r4:l r4:k r4:x r4:l r4:r r4:@1171; r4:l | words: tosheo oky ol kcheeky dary okees oly
+ 21 [e       ] disc 3 on drawn, disc 4* on l q4 | to hand: r1:v r1:saly r1:okeey r1:daram r1:qokar r1:okal r1:okal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:sh r3:kedar r3:dal r3:@172; r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:d r4:@170; r4:e r4:f r4:s r4:y r4:l r4:k r4:l | words: todeeey keody keody shedy shekeefy sheol shol kedy daly
+ 22 [@172;   ] disc 3 on drawn (since line 21), disc 4* on l q3 | to hand: r1:v r1:saly r1:otey r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l r4:l | words: raiir cheol kal sheody dal shol chody kechody
+ 23 [x       ] disc 3 on drawn (since line 21), disc 4* on l q3 (since line 22) | to hand: r1:v r1:saly r1:otey r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l r4:l | words: sshedy oteedy ykeeody ol ld lshedy chokeey chekey chey
+ 24 [t,o     ] disc 3 on drawn (since line 21), disc 4* on m q2 | to hand: r1:v r1:saly r1:sh r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dkedar r3:yf r3:aros r3:s r3:y r3:chedaiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:s r4:d r4:y r4:d r4:as r4:teodar r4:l | words: ysheeod shey dcheol cheky cheo dor
+ 25 [@195;   ] disc 3 on drawn (since line 21), disc 4* on m q2 (since line 24) | to hand: r1:v r1:saly r1:sh r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dkedar r3:yf r3:aros r3:s r3:y r3:chedaiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:s r4:d r4:y r4:d r4:as r4:teodar r4:l | words: ydaiin shedy otchedy oteochey tolchedy lsheody daiin otam
+ 26 [l,r     ] disc 3 on drawn (since line 21), disc 4* on l q2 | to hand: r1:v r1:saly r1:okey r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:sar r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:o r3:lkeeol r3:dkedar r3:yf r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:as r4:teodar r4:otodal r4:l | words: sheor oteody ol ar alkey otey ltsholy rol
+ 27 [t       ] disc 3 on drawn (since line 21), disc 4* on m q1 | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:o r3:d r3:okeeod r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: daiin sheol lchey otchdy
+ 28 [-       ] disc 3 on drawn (since line 21), disc 4* on m q1 (since line 27) | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:o r3:d r3:okeeod r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: ar olkeol cheoky ykchdy chody sheody ldy
+ 29 [o,x     ] disc 3 on drawn (since line 21), disc 4* on k q1 | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:o r3:d r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+ 30 [-       ] disc 3 on drawn (since line 21), disc 4* on k q1 (since line 29) | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:o r3:d r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: sheol oteey ldaiin okalchedy kody
+ 31 [p       ] disc 3 on drawn (since line 21), disc 4* on y q4 | to hand: r1:v r1:saly r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:s r4:l | words: daiin shey raiin sheedy lkeol dkar
+ 32 [d       ] disc 3 on drawn (since line 21), disc 4* on s q4 | to hand: r1:v r1:saly r1:d r1:l r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:s r4:l | words: lkeedy shekaly
+
+-- order 12|3|4 sel=x169172195/next start=0 copy=nearest o=none par=carry row=in-only
+  1 [y       ] disc 3* on y q4, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:oteeody r4:x r4:s r4:l | words: oteedy chefchy shddy okedals
+  2 [o       ] disc 3* on o q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:l | words: sair shekey okal okedy okedy
+  3 [s       ] disc 3* on s q4, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:d r1:l r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: ykshedy chady cheeo okchody chekeey chedy
+  4 [sh      ] disc 3* on s q4 (since line 3), disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:d r1:l r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:shes r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:sheky r4:oteeody r4:x r4:s r4:l | words: shdy chdy chedy ykady dar kolar
+  5 [y       ] disc 3* on y q4, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:oteeody r4:x r4:s r4:l | words: sheky okedy kodary
+  6 [d       ] disc 3* on d q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:l | words: ykeeody okeody dyky rotaiin
+  7 [o       ] disc 3* on o q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:l | words: dsheol okaiin sheodaiin
+  8 [f       ] disc 3* on f/p q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: dol kaody dair yko das okyd
+  9 [@169;   ] disc 3 on f/p q1 (since line 8), disc 4* on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: dsholdaiir dalky shky shekair choty dar okeey shdy ykol
+ 10 [x       ] disc 3* on f/p q1 (since line 8), disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: dalal shedy chetar sheod shokaiir dard
+ 11 [air     ] disc 3* on f/p q1 (since line 8), disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: shor sheodal sholdy chedaiir chees kardy
+ 12 [d       ] disc 3* on d q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:l | words: daly daiin dalshedy lkarol okedy
+ 13 [sh      ] disc 3* on d q1 (since line 12), disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:l | words: ol daiir akar sh y daiin
+ 14 [y       ] disc 3* on y q4, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:shkeal r1:dydas r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:ofchey r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:oteeody r4:x r4:s r4:l | words: sholfosdaiin otalor fchedys chedy dar odair ofaram
+ 15 [f       ] disc 3* on f/p q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+ 16 [f       ] disc 3* on f/p q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:l | words: dorshedy okar shedy kcheody daly fchdar cheor aly ry
+ 17 [y       ] disc 3* on y q1, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:soefchees r1:l r1:sos r1:okey r1:defo r1:f r1:o r1:rkedam r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:tchor r3:sh r3:kedar r3:dal r3:@172; r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@170; r4:e r4:f r4:s r4:y r4:l r4:k r4:x r4:l | words: shor dal shedy al shes
+ 18 [d       ] disc 3* on d q2, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:o r1:k r1:sher r1:saiin r3:daiin r3:deeodal r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:l r4:k r4:x r4:l r4:r r4:@1171; r4:l | words: shofol okeody ytarody shedy shedy dair
+ 19 [s       ] disc 3* on s q2, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l r4:l | words: sair ol daiin daiin dal dol cheody dairaly dairal dolar shy dor
+ 20 [f       ] disc 3* on f/p q2, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chety r3:x r3:deeodal r3:vo r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:l r4:r r4:@1171; r4:ar r4:o r4:s r4:l | words: tosheo oky ol kcheeky dary okees oly
+ 21 [e       ] disc 3* on e q2, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:s r1:y r1:daiir r1:otey r1:dshdy r1:dkals r1:oty r1:o r1:k r1:sher r1:saiin r3:daiin r3:s r3:y r3:chedaiin r3:k r3:chety r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:o r4:s r4:y r4:t r4:l r4:s r4:d r4:l | words: todeeey keody chdy keody shedy chdy sheol shol kedy daly
+ 22 [@172;   ] disc 3 on e q2 (since line 21), disc 4* on drawn | to hand: r1:v r1:saly r1:soeos r1:s r1:y r1:daiir r1:otey r1:dshdy r1:dkals r1:oty r1:o r1:k r1:sher r1:saiin r3:daiin r3:s r3:y r3:chedaiin r3:k r3:chety r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:o r4:s r4:y r4:t r4:l r4:s r4:d r4:l | words: raiir cheol kal sheody dal shol chody kechody
+ 23 [x       ] disc 3* on e q2 (since line 21), disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:s r1:y r1:daiir r1:otey r1:dshdy r1:dkals r1:oty r1:o r1:k r1:sher r1:saiin r3:daiin r3:s r3:y r3:chedaiin r3:k r3:chety r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:o r4:s r4:y r4:t r4:l r4:s r4:d r4:l | words: sshedy oteedy ykeeody ol ld lshedy chokeey chekey chey
+ 24 [t       ] disc 3* on t q2, disc 4 on drawn | to hand: r1:v r1:saly r1:soeos r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l | words: ysheeod shey dcheol cheky cheo dor
+ 25 [@195;   ] disc 3 on t q2 (since line 24), disc 4* on drawn | to hand: r1:v r1:saly r1:soeos r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r1:o r1:k r1:sher r1:saiin r3:daiin r3:otey r3:chedaiin r3:k r3:chety r3:x r3:deeodal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:@1171; r4:ar r4:o r4:s r4:y r4:t r4:l | words: ydaiin shedy otchedy oteochey tolchedy lsheody daiin otam
+ 26 [l       ] disc 3 on t q2 (since line 24), disc 4* on l q1 | to hand: r1:v r1:saly r1:soeos r1:vs r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r1:sher r1:saiin r3:daiin r3:otey r3:k r3:chety r3:x r3:deeodal r3:vo r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:r r4:@1171; r4:ar r4:o r4:s r4:y r4:l | words: tcheo sheor oteody ol ar alkey otey ltsholy rol
+ 27 [r       ] disc 3 on t q2 (since line 24), disc 4* on r q1 | to hand: r1:v r1:saly r1:soeos r1:vs r1:ar r1:okees r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r1:saiin r3:daiin r3:otey r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:x r4:l r4:r r4:@1171; r4:ar r4:o r4:s r4:s r4:l | words: daiin sheol lchey otchdy
+ 28 [t       ] disc 3 on t q2 (since line 24), disc 4* on t q1 | to hand: r1:ar r1:okees r1:d r1:soefchees r1:l r1:sos r1:okey r1:defo r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r3:daiin r3:otey r3:vo r3:tchor r3:sh r3:kedar r3:dal r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:f r4:s r4:y r4:l r4:k r4:x r4:l r4:r r4:l | words: ar olkeol cheoky ykchdy chody sheody ldy
+ 29 [o       ] disc 3 on t q2 (since line 24), disc 4* on o q2 | to hand: r1:okey r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r3:daiin r3:otey r3:kedar r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:s r4:s r4:l | words: dor aiin sheeol lshedy shekol dalol lodaiin
+ 30 [x       ] disc 3* on t q2 (since line 24), disc 4 on o q2 (since line 29) | to hand: r1:okey r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:sar r1:ddal r1:yty r1:s r1:y r1:daiir r1:otey r1:dshdy r3:daiin r3:otey r3:kedar r3:dal r3:@172; r3:daiin r3:aiin r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:m r4:aiin r4:d r4:@170; r4:e r4:f r4:s r4:s r4:l | words: sheol oteey ldaiin kody
+ 31 [p       ] disc 3* on f/p q3, disc 4 on o q2 (since line 29) | to hand: r1:okey r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:pchchy r1:a r1:r r1:opaiin r1:dal r1:karody r1:v r3:daiin r3:chety r3:x r3:deeodal r3:vo r3:tchor r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:x r4:l r4:r r4:@1171; r4:ar r4:o r4:s r4:l | words: daiin shey raiin sheedy lkeol dkar
+ 32 [d       ] disc 3* on d q3, disc 4 on o q2 (since line 29) | to hand: r1:okey r1:defo r1:f r1:o r1:rkedam r1:sh r1:ofol r1:dshdy r1:dkals r1:oty r1:pchchy r1:a r1:r r1:opaiin r3:daiin r3:deeodal r3:vo r3:tchor r3:sh r3:kedar r3:otal r3:daro r3:v r4:o r4:v r4:l r4:r r4:s r4:y r4:l r4:k r4:x r4:l r4:r r4:s r4:l | words: lchey lkeedy chety shekaly
+[655 s]
+

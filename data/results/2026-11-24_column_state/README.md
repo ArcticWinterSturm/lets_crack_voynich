@@ -8,12 +8,12 @@ otazka = "Mění se „kde na kole řádek bere“ skokem na řádcích se zvlá
 mira = "A: profil slova přes všechny rozklady obálky (12 buněk prstenec 1/3/4 × čtvrtina), skok = TV mezi sousedními řádky minus skok očekávaný z délek řádků. B: slova řádku složená celá z kusů položek po ruce z vlastního stavu minus průměr ze stavů ostatních 31 řádků téhož člena (první míra, prostý počet slov z položek po ruce, neprošla kontrolou)."
 nula = "A: třídy skoků přeznačené náhodně (20 000×), skoky proti slovům přeházeným mezi řádky (2000×), sloupec přiřazený řádkům v jiném pořadí (2000×), kolo rozdané `matched` a `matched` napříč prstenci 1, 3, 4 (po 20 losech). B: nejlepší člen celé rodiny na sloupci přeházeném přes jeho pozice (20 losů u rukopisu, 5 u každé kontroly); stav nenesený (každý řádek z nakreslené polohy jen se svými znaky)."
 kontrola = "B: zasazený text s délkami jeho řádků a slov, podíl f slov z položek po ruce jednoho člena se skutečným sloupcem, zbytek z kusů kdekoli na prstencích 1, 3, 4; zasazený člen první při f = 1,0 / 0,5 / 0,3 nad nejlepším z rodiny na přeházených sloupcích; text zasazený z přeházeného sloupce pod nulou. A: bez zasazeného textu."
-skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py); průzkumné sondy, ne komponenty, bez box.report"
+skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro try sloučené make_try.py do try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty"
 commit = "viz git log"
-verdikt = "ne: B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola"
-vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1."
+verdikt = "ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola"
+vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94."
 fakta = []
-soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt"]
+soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt", "column_carry_run.txt", "first_line_fp_run.txt", "column_state_window_ray_run.txt", "column_state_window_1_run.txt", "column_state_window_2_run.txt", "column_state_window_4_run.txt", "column_state_window_quarter_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree sloupec_1124), 24. 11. 2026"
 ```
@@ -113,10 +113,87 @@ Odstavce jsou `f66r.50`–`.56`, `.57`–`.62`, `.63`–`.66`, `.67`–`.69`, `.
 - `column_first_run.txt`: první kus, čtvrtiny, koncovky, `f`/`p`, testy a rozdané kolo;
 - `column_state_run.txt`: B, kontrola, rukopis, nenesený stav, stavy po řádcích.
 
+## Pokračování 24. 11.: H1, H2, výseč, H3 (zadání agentky kola z lomu výš)
+
+Hypotézy H1 až H3 a výseč formulovala agentka kola a subagentka z anomálií výš, ne on.
+
+**H1, zvláštní znak = „nastavení se nemění, pokračuje se“** (`column_carry_run.txt`; jen text, bez kola).
+- Předpověď byla zapsaná před během (stojí na začátku výpisu); f49v slouží jako nezávislé svědectví.
+- Míra: podobnost řádku s řádkem nad ním uvnitř odstavce. Hlavní je sdílené dvojice znaků (bigramy), vedle toho slova, rozdělení znaků a kusy nejlevnějších rozkladů.
+- Nuly: přeházený sloupec a přeházené řádky, po 5000.
+- **Kontrola na f66r prošla:** zasazený text „nese nastavení“ vyjde p 0,003 až 0,090 (4 z 5 pod 0,01), text „bez nesení“ p 0,48 až 0,98.
+- **Na f49v kontrola sílu nemá:** text s nesením vyjde pod 0,05 jen 1 z 5. f49v má uvnitř odstavce jen 3 takové přechody (`f49v.12`, `.22`, `.30`).
+- **Rukopis, f66r, hlavní míra:**
+  - `order`: D +0,055, p 0,16;
+  - `height`: −0,005, p 0,44.
+- Na kusech rozkladů f66r ano: `order` +0,095, p 0,006; `height` +0,070, p 0,019. Kusy jsou ale tatáž obálka jako v A a A ukázala, že to dá i rozdané kolo.
+- **f49v předpověď nepotvrdilo:** bigramy −0,044, p 0,73; kusy +0,024, p 0,34.
+- Bez přechodů z prvního řádku odstavce slábne i f66r (bigramy p 0,34, kusy p 0,010).
+- Verdikt: **slabé ne**. Tvar textu, který s neseným nastavením počítá, to nenese; zůstává jen otisk v kusech obálky, který nerozliší kolo.
+
+**H2, obyčejný znak = RELATIVNÍ krok** a **výseč místo paprsku** (`column_state_window_*_run.txt`).
+- **Rodina B rozšířená na 64 896 členů:** kopie navíc `rel_cw` / `rel_ccw`. Zobáček aktivního disku se posune o k míst řady, k = místo znaku v řadě (`o` 1 … 172 17, `f`/`p` 9), po směru nebo proti; z nakreslené polohy se počítá od místa 0.
+- **Po ruce** v pěti bězích: paprsek, okno ±1, ±2, ±4 místa řady kolem zobáčku, celá čtvrtina místa zobáčku.
+- Míra je přestavěná (vlastní stav minus stavy ostatních řádků), takže velikost množiny po ruce neodměňuje. Kontrola pro každou šířku: zasazený absolutní (`nearest`) i relativní (`rel_cw`) člen, f = 0,3, 5 přeházených sloupců. Rukopis proti 20.
+- Běhy přes `try` (6 až 24 min na běh).
+
+  | po ruce | kontrola nearest: zasazený / nejlepší z nuly max, pořadí | kontrola rel_cw | rukopis, všechny řádky: nejlepší / nula medián (rozsah), p | bez prvních řádků, p | jen první řádky, p |
+  |---|---|---|---|---|---|
+  | paprsek | +46,6 / +25,5, 1. | +45,5 / +30,4, 1. | +19,5 / +19,4 (+14,2 až +26,1), 0,52 | 0,86 | 0,71 |
+  | ±1 | +26,8 / +21,5, 1. | +23,4 / +19,5, 34. | +21,8 / +18,2 (+12,5 až +26,5), 0,14 | 0,14 | 0,19 |
+  | ±2 | +21,5 / +18,1, 11. | +22,2 / +21,0, 55. | +16,1 / +16,6 (+12,1 až +28,0), 0,57 | 0,095 | 0,71 |
+  | ±4 | +13,0 / +17,0, 136. (neprošla) | +19,7 / +17,6, 7885. (neprošla) | +10,4 / +13,4, 0,86 | 0,095 | 0,43 |
+  | čtvrtina | +13,2 / +16,1, 755. (neprošla) | +11,0 / +12,6, 20 012. (neprošla) | +14,5 / +13,1, 0,29 | 0,14 | 0,57 |
+
+  - Text zasazený z přeházeného sloupce je ve všech šířkách pod nulou nebo na ní.
+  - Rozsah v závorce je rozsah **nejlepšího člena** přes 20 losů. Medián člena rodiny je jiné číslo (u paprsku −2,9).
+- **Čtení tabulky:**
+  - Kontrola prošla celá jen u paprsku a u ±1 pro absolutního člena.
+  - U ±1 relativně a u ±2 skutečný sloupec vyhraje nad nulou, ale zasazeného člena nenajde.
+  - **±4 a čtvrtina kontrolou neprošly**: množiny po ruce se mezi řádky překrývají tolik, že při f = 0,3 míra nic nerozliší. Čísla rukopisu tam nesoudím.
+- **Rukopis:** nikde p < 0,05; nejmenší dosažitelné p je 1/21 ≈ 0,048.
+- **Zkušební kámen `f66r.54`** (potřebuje `qokar` prstence 1 a `oteeody` prstence 4 nad čtvrtou čtvrtinou):
+  - nejvíc slov ze svého stavu přes rodinu: 7 z 8 (paprsek, ±1), 8 z 8 (±2, ±4: 3392 členů; čtvrtina: 37 312 členů);
+  - nejlepší člen rodiny na všech řádcích ho píše 0 (paprsek), 3 (±1, ±2, ±4) a 8 (čtvrtina, kde kontrola neprošla).
+  - Řádek tedy jde napsat, ale ne týmž členem, který nese stránku.
+- Verdikt: **H2 ne** (paprsek, ±1, kontrola prošla); **výseč ±2 slabé ne** (kontrola zčásti); **±4 a čtvrtina nerozhodnuto** (kontrola neprošla, chybí míra, která na širokém okně rozliší).
+
+**H3, první řádek odstavce jako zvláštní třída:**
+- **B:** míra zvlášť na řádcích, které nejsou první (27), a jen na prvních řádcích (5: `f66r.50`, `.57`, `.63`, `.67`, `.70`), každá proti vlastní nule. Nic pod 0,05; bez prvních řádků je nejnižší p 0,095 (±2, ±4).
+- **A:** bez přechodů, které se dotýkají prvního řádku (do řádků 8, 9, 14, 15, 18, 19, 21, 22): zvláštní znak dál blíž předchozímu řádku jen u `order` (p(menší) 0,049, s nejméně kusy 0,006, n = 4); u `height` ne (0,30 / 0,033).
+- `column_first` (první kus, koncovky) se bez prvních řádků nepřepočítal.
+
+**`f`/`p` na prvním řádku odstavce** (`first_line_fp_run.txt`; 750 odstavců, ZL; jeho čtení dává táž čísla):
+- První vysoký znak prvního řádku je `p` 353×, `f` 39×, `t` 207×, `k` 148×.
+- Mezi `p`/`f` se volba váže na ruku (MI 0,053 bitu, p < 0,001; `f`: ruka 1 21/104, ruka 2 1/94, ruka 3 14/173) a jazyk (0,029 bitu, p < 0,001; A 21/106, B 17/282). Slabě na předchozí odstavec (0,021, p 0,04: po `f` 4/14, po `p` 10/157).
+- Nikde se tím nezlepší odhad nad „vždy `p`“ (0,901): `f` je všude menšina.
+- Na f66r a f49v (8 odstavců) ani znak sloupce, ani slovo bloku `f`/`p` neurčí: `f66r.57` má znak sloupce `f` a začíná `t`, `f49v.28` má 140 a začíná `f`. Vzorek je moc malý na test.
+
+**Nové hypotézy z lomu:**
+- Ve sloupci „bez prvních řádků“ se ve třech šířkách (±1, ±2, ±4) nahoru opakují relativní členové `rel_ccw` na `12|3|4`, výběr disku jen `x`, reset na odstavci (p 0,14, 0,095, 0,095); ve čtvrtině `rel_ccw` na `12|3|4` s neseným stavem. Není to nález (týž text, výběr po prohlédnutí), ale je to tvar k nezávislému testu: tutéž úzkou podrodinu pustit na f49v (vlastní sloupec 26 znaků, text bez kola předem nezkoumaný).
+- `f` na prvních řádcích jde s rukou 1 a jazykem A. Kandidát: `f`/`p` není nastavení řádku, ale vlastnost písaře nebo části knihy (kolo v jiné poloze pro jiný oddíl).
+
+**Meze pokračování:**
+- `try` běžely na x86_64 a aarch64 (výpisy jmenují architekturu).
+- Zamíchání: kontroly po 5, rukopis po 20.
+- Relativní krok začíná z místa 0, ne ze zobáčku v nakreslené poloze.
+- Výseč bere položky na středech míst řady v okně, ne celé oblouky.
+- H1 na f49v nemá sílu (kontrola 1 z 5).
+- `f`/`p` se čte z EVA, jak je napsané (lavice podle svého vysokého znaku).
+- Skript pro `try` je generovaný (`make_try.py`), zdrojem pravdy jsou `column_common.py` a `column_state.py`.
+
 **Příkazy** (z `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
 
 ```
 PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/column_where.py > results/2026-11-24_column_state/column_where_run.txt
 PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/column_first.py > results/2026-11-24_column_state/column_first_run.txt
 PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/column_state.py --shuffles 20 --plant-shuffles 5 > results/2026-11-24_column_state/column_state_run.txt
+PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/column_carry.py > results/2026-11-24_column_state/column_carry_run.txt
+PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/first_line_fp.py > results/2026-11-24_column_state/first_line_fp_run.txt
+```
+
+Výseč přes `try` (z kořene repa; `make_try.py` napřed obnoví `try_sloupec_state.py`; skript zkopírovaný jako `try_sloupec_w<okno>.py`):
+
+```
+~/voynich_venv/bin/python3 scripts/lamac_api.py try --timeout 3600 try_sloupec_w2.py --window 2 --plant-copies nearest,rel_cw --plant-shares 0.3 --plant-shuffles 5 --shuffles 20
 ```

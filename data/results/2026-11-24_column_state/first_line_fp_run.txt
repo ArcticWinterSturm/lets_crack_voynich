@@ -1,0 +1,36 @@
+
+######## reading zl: 750 paragraphs; first gallows of the first line: {'f': 39, 'p': 353, 'k': 148, 't': 207, 'none': 3}
+p or f: 392 ({'f': 39, 'p': 353})
+   previous paragraph's target    MI 0.021 bits (null mean 0.009), p 0.042; right by majority per value 0.901 against 0.901; values 6
+      share of f by value: - 15/110, f 4/14, k 5/42, none 1/2, p 10/157, t 4/67
+   first paragraph on its page    MI 0.004 bits (null mean 0.002), p 0.188; right by majority per value 0.901 against 0.901; values 2
+      share of f by value: False 24/282, True 15/110
+   hand                           MI 0.053 bits (null mean 0.010), p 0.000; right by majority per value 0.901 against 0.901; values 6
+      share of f by value: - 2/6, 1 21/104, 2 1/94, 3 14/173, 4 1/4, 5 0/11
+   language                       MI 0.029 bits (null mean 0.004), p 0.000; right by majority per value 0.901 against 0.901; values 3
+      share of f by value: - 1/4, A 21/106, B 17/282
+   page                           MI 0.262 bits (null mean 0.221), p 0.026; right by majority per value 0.934 against 0.901; values 152
+   previous target -> target (p/f paragraphs): {('-', 'f'): 15, ('f', 'p'): 10, ('p', 'p'): 147, ('k', 'p'): 37, ('t', 'p'): 63, ('-', 'p'): 95, ('t', 'f'): 4, ('k', 'f'): 5, ('p', 'f'): 10, ('f', 'f'): 4, ('none', 'f'): 1, ('none', 'p'): 1}
+
+######## reading remotefox: 750 paragraphs; first gallows of the first line: {'f': 39, 'p': 353, 'k': 148, 't': 207, 'none': 3}
+p or f: 392 ({'f': 39, 'p': 353})
+   previous paragraph's target    MI 0.021 bits (null mean 0.009), p 0.045; right by majority per value 0.901 against 0.901; values 6
+      share of f by value: - 15/110, f 4/14, k 5/42, none 1/2, p 10/157, t 4/67
+   first paragraph on its page    MI 0.004 bits (null mean 0.002), p 0.191; right by majority per value 0.901 against 0.901; values 2
+      share of f by value: False 24/282, True 15/110
+   hand                           MI 0.053 bits (null mean 0.010), p 0.000; right by majority per value 0.901 against 0.901; values 6
+      share of f by value: - 2/6, 1 21/104, 2 1/94, 3 14/173, 4 1/4, 5 0/11
+   language                       MI 0.029 bits (null mean 0.004), p 0.001; right by majority per value 0.901 against 0.901; values 3
+      share of f by value: - 1/4, A 21/106, B 17/282
+   page                           MI 0.262 bits (null mean 0.221), p 0.031; right by majority per value 0.934 against 0.901; values 152
+   previous target -> target (p/f paragraphs): {('-', 'f'): 15, ('f', 'p'): 10, ('p', 'p'): 147, ('k', 'p'): 37, ('t', 'p'): 63, ('-', 'p'): 95, ('t', 'f'): 4, ('k', 'f'): 5, ('p', 'f'): 10, ('f', 'f'): 4, ('none', 'f'): 1, ('none', 'p'): 1}
+
+######## f66r and f49v, first lines beside the column (his reading)
+   f66r paragraph 1 f66r.50: first gallows p; column sign y; block word rary; first word pdaiin
+   f66r paragraph 2 f66r.57: first gallows t; column sign f; block word dary; first word tocpheey
+   f66r paragraph 3 f66r.63: first gallows p; column sign y; block word salf; first word pchof
+   f66r paragraph 4 f66r.67: first gallows p; column sign d; block word qotesy; first word psheody
+   f66r paragraph 5 f66r.70: first gallows t; column sign e; block word ykaly; first word todeeey
+   f49v paragraph 1 f49v.2: first gallows k; column sign f; first word kshor
+   f49v paragraph 2 f49v.28: first gallows f; column sign @140;; first word fchochor
+   f49v paragraph 3 f49v.36: first gallows t; column sign r; first word qotcho

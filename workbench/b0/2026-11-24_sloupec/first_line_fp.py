@@ -58,6 +58,14 @@ def main() -> None:
             ("page", lambda p: p.page),
         ):
             report(name, [p.target for p in pf], [get(p) for p in pf], rng)
+            if name != "page":
+                shares = {
+                    value: Counter(p.target for p in pf if get(p) == value) for value in sorted({get(p) for p in pf})
+                }
+                print(
+                    "      share of f by value: "
+                    + ", ".join(f"{value} {c['f']}/{c['f'] + c['p']}" for value, c in shares.items())
+                )
         print("   previous target -> target (p/f paragraphs):", dict(Counter((p.previous, p.target) for p in pf)))
     print("\n######## f66r and f49v, first lines beside the column (his reading)")
     show_columns()
