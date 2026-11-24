@@ -1,0 +1,364 @@
+# reader_table table; pieces of rings (1, 3, 4), mode wheel, fewest pieces
+
+## reader mid
+words 289, read by the reader 271, with one sequence 32; median bits a word 3.7
+piece occurrences 590: one place 0.33; of the rest one sign of the row 0.00, one quarter 0.04
+(i) pieces with one place (occurrences): what the reader reads
+    qok         18.6  r1:qokar -> l q4
+    qo          13.3  r1:qokar -> l q4
+    or          12.5  r3:tchor -> 170 q3
+    eody        10.6  r4:oteeody -> 169v q4
+    ky           9.7  r4:sheky -> x q4
+    q            8.1  r1:qokar -> l q4
+    ched         5.8  r3:chedaiin -> 170 q2
+    eol          5.5  r3:lkeeol -> 172 q1
+    chey         5.3  r3:ofchey -> k q1
+    ir           4.5  r1:daiir -> 170 q2
+    cho          4.2  r3:tchor -> t q3
+    aly          4.2  r1:saly -> d q1
+    pch          4.1  r1:pchchy -> r q3
+    ly           3.8  r1:saly -> d q1
+    shek         3.7  r4:sheky -> v q4
+    eky          3.5  r4:sheky -> x q4
+    chee         3.3  r1:soefchees -> t q1
+    key          2.8  r1:okey -> 171 q1
+    keey         2.5  r1:okeey -> y q3
+    eeody        2.4  r4:oteeody -> 169v q4
+    otee         2.3  r4:oteeody -> f/p q4
+    to           2.2  r4:otodal -> e q3
+    chy          2.1  r1:pchchy -> v q3
+    shd          2.0  r1:dshdy -> e q2
+    qoka         2.0  r1:qokar -> d q4
+    shdy         2.0  r1:dshdy -> e q2
+    dsh          2.0  r1:dshdy -> e q2
+    tch          1.8  r3:tchor -> t q3
+    okeey        1.8  r1:okeey -> y q3
+    daiir        1.7  r1:daiir -> 170 q2
+    aiir         1.5  r1:daiir -> 170 q2
+    iir          1.5  r1:daiir -> 170 q2
+    chees        1.5  r1:soefchees -> t q1
+    otal         1.5  r3:otal -> s q4
+    eey          1.5  r1:okeey -> y q3
+    okees        1.3  r1:okees -> m q1
+    yd           1.3  r1:dydas -> s q4
+    ra           1.3  r1:daram -> 172 q3
+    teo          1.3  r4:teodar -> 169v q3
+    lk           1.2  r3:lkeeol -> e q1
+    sai          1.2  r1:saiin -> 172 q4
+    ek           1.2  r4:sheky -> x q4
+    op           1.1  r1:opaiin -> k q3
+    qokar        1.0  r1:qokar -> d q4
+    sheky        1.0  r4:sheky -> v q4
+    odar         1.0  r4:teodar -> s q3
+    ota          1.0  r3:otal -> s q4
+    das          1.0  r1:dydas -> 170 q4
+    oty          1.0  r1:oty -> d q3
+    chet         1.0  r3:chety -> o q3
+    aram         1.0  r1:daram -> 172 q3
+    rody         1.0  r1:karody -> s q3
+    okar         1.0  r1:qokar -> d q4
+    shes         1.0  r3:shes -> f/p q1
+    ofol         1.0  r1:ofol -> v q2
+    yt           1.0  r1:yty -> 169v q2
+    arody        1.0  r1:karody -> t q3
+    lkee         1.0  r3:lkeeol -> e q1
+    chety        1.0  r3:chety -> o q3
+    lke          0.8  r3:lkeeol -> e q1
+    ta           0.5  r3:otal -> s q4
+    opaiin       0.5  r1:opaiin -> m q3
+    paiin        0.5  r1:opaiin -> m q3
+    shk          0.5  r1:shkeal -> 169v q4
+    eodal        0.5  r3:deeodal -> k q3
+    tod          0.5  r4:otodal -> e q3
+    oteeod       0.5  r4:oteeody -> 169v q4
+    teeod        0.5  r4:oteeody -> 169v q4
+    tal          0.5  r3:otal -> s q4
+    eeol         0.5  r3:lkeeol -> 172 q1
+    als          0.4  r1:dkals -> l q3
+    ls           0.4  r1:dkals -> l q3
+    keeod        0.4  r3:okeeod -> 170 q1
+    kees         0.3  r1:okees -> m q1
+    eal          0.3  r1:shkeal -> t q4
+    yda          0.3  r1:dydas -> s q4
+    okey         0.3  r1:okey -> 171 q1
+    dka          0.3  r1:dkals -> o q3
+    efch         0.2  r1:soefchees -> t q1
+    karo         0.2  r1:karody -> t q3
+    dee          0.2  r3:deeodal -> v q3
+    oto          0.2  r4:otodal -> y q3
+    cheda        0.2  r3:chedaiin -> 170 q2
+    chedai       0.2  r3:chedaiin -> 170 q2
+    chedaii      0.2  r3:chedaiin -> 170 q2
+    saii         0.2  r1:saiin -> 172 q4
+    ofch         0.1  r3:ofchey -> x q1
+(ii) pieces with more places (occurrences, places, signs of the row under them)
+    dy          48.2   4 places  needs setting signs sx2 ex1 tx1  quarters [2, 3, 4]
+    y           33.1  22 places  needs setting signs tx3 sx3 yx3 dx2 171x2 vx2 kx2 169vx1 172x1 rx1 xx1 lx1  quarters [1, 2, 3, 4]
+    she         25.5   3 places  needs setting signs yx1 mx1 rx1  quarters [1, 4]
+    ol          25.0   2 places  needs setting signs vx1 172x1  quarters [1, 2]
+    sh          22.3   7 places  needs setting signs dx1 ex1 169vx1 yx1 mx1 171x1 rx1  quarters [1, 2, 3, 4]
+    ch          18.7   7 places  needs setting signs tx2 rx1 vx1 xx1 170x1 172x1  quarters [1, 2, 3]
+    l           18.7  22 places  needs setting signs ex3 f/px2 lx2 kx2 171x2 ox2 rx2 dx1 sx1 vx1 169vx1 xx1 tx1 170x1  quarters [1, 2, 3, 4]
+    che         16.8   4 places  needs setting signs tx1 xx1 170x1 172x1  quarters [1, 2]
+    d           13.0  33 places  needs setting signs 170x4 ex4 ox3 mx3 sx3 tx3 169vx2 lx2 dx2 xx2 yx1 f/px1 vx1 kx1 172x1  quarters [1, 2, 3, 4]
+    daiin       11.5   3 places  needs setting signs ox1 171x1 mx1  quarters [1, 2, 4]
+    k           10.5  18 places  needs setting signs ox3 171x2 169vx2 yx2 ex2 mx1 dx1 vx1 kx1 sx1 lx1 xx1  quarters [1, 2, 3, 4]
+    ody         10.2   2 places  needs setting signs sx1 tx1  quarters [3, 4]
+    dal         10.1   5 places  needs setting signs f/px1 169vx1 kx1 dx1 172x1  quarters [2, 3, 4]
+    o            7.6  41 places  needs setting signs vx4 169vx4 171x4 f/px3 172x3 tx3 sx3 yx3 rx2 mx2 170x2 ex2 dx2 xx2 kx1 lx1  quarters [1, 2, 3, 4]
+    r            6.7  19 places  needs setting signs kx3 171x3 rx3 ox2 170x2 tx1 172x1 ex1 mx1 xx1 169vx1  quarters [1, 2, 3, 4]
+    ar           6.6  11 places  needs setting signs 172x2 kx1 xx1 tx1 dx1 rx1 mx1 171x1 169vx1 170x1  quarters [1, 2, 3, 4]
+    dar          6.5   5 places  needs setting signs 172x2 rx1 171x1 sx1  quarters [2, 3, 4]
+    oke          5.8   4 places  needs setting signs mx1 171x1 yx1 sx1  quarters [1, 3]
+    ok           5.1   7 places  needs setting signs 171x2 mx1 dx1 vx1 xx1 sx1  quarters [1, 3, 4]
+    ke           5.1   9 places  needs setting signs yx2 mx1 171x1 ox1 169vx1 sx1 ex1 lx1  quarters [1, 2, 3, 4]
+    al           5.0  11 places  needs setting signs ox2 kx2 lx1 f/px1 169vx1 xx1 tx1 dx1 sx1  quarters [1, 2, 3, 4]
+    a            4.3  35 places  needs setting signs kx5 172x4 f/px3 mx3 dx3 lx2 xx2 170x2 ox2 tx2 171x2 sx2 169vx1 ex1 vx1  quarters [1, 2, 3, 4]
+    ot           4.3   6 places  needs setting signs dx2 171x1 sx1 yx1 f/px1  quarters [1, 2, 3, 4]
+    p            4.1   2 places  needs setting signs rx1 mx1  quarters [3]
+    aiin         3.5   7 places  needs setting signs mx2 172x1 ox1 171x1 169vx1 kx1  quarters [1, 2, 3, 4]
+    dai          3.5   4 places  needs setting signs 170x1 ox1 171x1 kx1  quarters [1, 2, 4]
+    eo           3.2   6 places  needs setting signs 169vx2 vx1 170x1 172x1 xx1  quarters [1, 3, 4]
+    s            3.1  22 places  needs setting signs 170x4 f/px3 lx2 xx2 169vx2 171x2 rx1 vx1 sx1 tx1 172x1 ox1 mx1  quarters [1, 2, 3, 4]
+    okal         3.0   2 places  needs setting signs vx1 kx1  quarters [4]
+    kal          3.0   3 places  needs setting signs ox1 vx1 kx1  quarters [3, 4]
+    ey           2.7   5 places  needs setting signs yx2 171x1 rx1 kx1  quarters [1, 2, 3]
+    da           2.6  16 places  needs setting signs 170x2 ex2 sx2 dx2 kx2 lx1 mx1 169vx1 ox1 171x1 172x1  quarters [1, 2, 3, 4]
+    kar          2.6   2 places  needs setting signs tx1 dx1  quarters [3, 4]
+    t            2.6  11 places  needs setting signs 169vx2 dx2 yx2 f/px2 171x1 ox1 sx1  quarters [1, 2, 3, 4]
+    iin          2.5   7 places  needs setting signs mx2 f/px1 172x1 lx1 171x1 169vx1  quarters [1, 2, 3, 4]
+    ka           2.3   5 places  needs setting signs ox1 tx1 dx1 vx1 kx1  quarters [3, 4]
+    ote          2.2   3 places  needs setting signs 171x1 dx1 f/px1  quarters [1, 2, 4]
+    of           2.1   2 places  needs setting signs rx1 vx1  quarters [1, 2]
+    x            2.0   3 places  needs setting signs rx1 dx1 sx1  quarters [2, 3, 4]
+    e            1.9  32 places  needs setting signs yx5 tx4 f/px3 170x3 rx2 ox2 ex2 xx2 169vx2 mx1 171x1 kx1 172x1 dx1 sx1 vx1  quarters [1, 2, 3, 4]
+    ed           1.6   4 places  needs setting signs ox1 dx1 170x1 ex1  quarters [2, 3]
+    otey         1.5   2 places  needs setting signs 171x1 dx1  quarters [1, 2]
+    oda          1.5   3 places  needs setting signs xx1 tx1 172x1  quarters [3]
+    f            1.4   7 places  needs setting signs xx2 tx1 ex1 172x1 vx1 170x1  quarters [1, 2]
+    fch          1.4   2 places  needs setting signs tx1 xx1  quarters [1]
+    ee           1.3   7 places  needs setting signs mx1 tx1 yx1 170x1 172x1 xx1 169vx1  quarters [1, 3, 4]
+    sa           1.2   3 places  needs setting signs lx1 xx1 172x1  quarters [1, 2, 4]
+    eod          1.2   4 places  needs setting signs 170x1 xx1 tx1 169vx1  quarters [1, 3, 4]
+    kee          1.1   4 places  needs setting signs mx1 yx1 sx1 ex1  quarters [1, 3]
+    es           1.0   3 places  needs setting signs f/px2 sx1  quarters [1]
+    te           1.0   4 places  needs setting signs 171x1 dx1 169vx1 f/px1  quarters [1, 2, 3, 4]
+    ro           1.0   3 places  needs setting signs tx1 f/px1 171x1  quarters [2, 3, 4]
+    oka          1.0   3 places  needs setting signs dx1 vx1 kx1  quarters [4]
+    od           1.0   6 places  needs setting signs sx1 170x1 xx1 tx1 172x1 169vx1  quarters [1, 3, 4]
+    ty           1.0   3 places  needs setting signs 169vx1 dx1 lx1  quarters [2, 3]
+    os           1.0   3 places  needs setting signs vx1 170x1 f/px1  quarters [1, 2]
+    fche         1.0   2 places  needs setting signs tx1 xx1  quarters [1]
+    ked          0.8   3 places  needs setting signs ox1 dx1 ex1  quarters [2, 3]
+    ees          0.8   2 places  needs setting signs f/px1 tx1  quarters [1]
+    ef           0.8   2 places  needs setting signs tx1 ex1  quarters [1]
+    edar         0.5   2 places  needs setting signs dx1 172x1  quarters [2, 3]
+    okee         0.5   3 places  needs setting signs mx1 yx1 sx1  quarters [1, 3]
+    tey          0.5   2 places  needs setting signs yx1 rx1  quarters [1, 2]
+    as           0.5   2 places  needs setting signs 170x1 mx1  quarters [3, 4]
+    odal         0.5   2 places  needs setting signs kx1 172x1  quarters [3]
+    fo           0.5   2 places  needs setting signs ex1 vx1  quarters [1, 2]
+    eeod         0.5   3 places  needs setting signs 170x1 xx1 169vx1  quarters [1, 3, 4]
+    am           0.5   2 places  needs setting signs lx1 172x1  quarters [2, 3]
+    m            0.5   4 places  needs setting signs sx1 lx1 ox1 vx1  quarters [1, 2, 4]
+    keeo         0.4   2 places  needs setting signs 170x1 172x1  quarters [1]
+    eeo          0.3   4 places  needs setting signs 170x1 172x1 xx1 169vx1  quarters [1, 3, 4]
+    oe           0.3   2 places  needs setting signs rx1 tx1  quarters [1]
+    ai           0.3   8 places  needs setting signs mx2 170x1 172x1 ox1 171x1 169vx1 kx1  quarters [1, 2, 3, 4]
+    dk           0.3   2 places  needs setting signs ox1 lx1  quarters [2, 3]
+    aro          0.2   3 places  needs setting signs tx1 mx1 171x1  quarters [2, 3, 4]
+    de           0.2   2 places  needs setting signs yx1 vx1  quarters [1, 3]
+    eoda         0.2   2 places  needs setting signs xx1 tx1  quarters [3]
+    keda         0.1   3 places  needs setting signs ox1 dx1 ex1  quarters [2, 3]
+    eda          0.1   4 places  needs setting signs ox1 dx1 170x1 ex1  quarters [2, 3]
+(iii) words the reader does not find on the wheel: 18: shcthy x3, cthdy, chckhy, chcpheor, chctho, tocpheey, chckhey, shckheody, cfhol, chcthedy, sheocthy, chckhedy, shecthy, qocthedy, cphedy, shckhar
+null matched (100 seeds) harmless_share: drawn 0.000, dealt 0.002 +- 0.003, dealt >= drawn 100/100
+null matched (100 seeds) quarter_share: drawn 0.040, dealt 0.046 +- 0.035, dealt >= drawn 42/100
+
+## reader head
+words 289, read by the reader 271, with one sequence 19; median bits a word 4.6
+piece occurrences 746: one place 0.31; of the rest one sign of the row 0.00, one quarter 0.06
+(i) pieces with one place (occurrences): what the reader reads
+    dy          74.2  r1:dydas -> s q4
+    e           23.1  r4:e -> s q1
+    q           19.6  r1:qokar -> l q4
+    qok         13.6  r1:qokar -> d q4
+    ke          13.1  r3:kedar -> e q3
+    qo           6.3  r1:qokar -> l q4
+    ched         6.2  r3:chedaiin -> 170 q2
+    p            4.7  r1:pchchy -> r q3
+    ka           4.5  r1:karody -> t q3
+    pch          3.8  r1:pchchy -> r q3
+    shek         3.5  r4:sheky -> x q4
+    otee         3.0  r4:oteeody -> 169v q4
+    okeey        3.0  r1:okeey -> y q3
+    lke          3.0  r3:lkeeol -> e q1
+    kar          2.7  r1:karody -> t q3
+    qoka         2.5  r1:qokar -> d q4
+    sai          2.0  r1:saiin -> 172 q4
+    okees        2.0  r1:okees -> f/p q1
+    daiir        2.0  r1:daiir -> 171 q2
+    oty          2.0  r1:oty -> d q3
+    otal         2.0  r3:otal -> 170 q4
+    teo          1.8  r4:teodar -> t q3
+    dsh          1.5  r1:dshdy -> e q2
+    aro          1.5  r3:aros -> f/p q2
+    ota          1.3  r3:otal -> s q4
+    tch          1.2  r3:tchor -> t q3
+    op           1.0  r1:opaiin -> m q3
+    te           1.0  r4:teodar -> 169v q3
+    okeeo        1.0  r3:okeeod -> 170 q1
+    okeeod       1.0  r3:okeeod -> 170 q1
+    qokar        1.0  r1:qokar -> r q4
+    sheky        1.0  r4:sheky -> k q4
+    opaiin       1.0  r1:opaiin -> f/p q3
+    as           1.0  r4:as -> m q3
+    lk           1.0  r3:lkeeol -> e q1
+    shk          1.0  r1:shkeal -> 169v q4
+    chet         1.0  r3:chety -> o q3
+    shes         1.0  r3:shes -> f/p q1
+    ofol         1.0  r1:ofol -> v q2
+    yt           1.0  r1:yty -> 169v q2
+    dee          1.0  r3:deeodal -> x q3
+    saii         1.0  r1:saiin -> 172 q4
+    oteeod       1.0  r4:oteeody -> t q4
+    oto          1.0  r4:otodal -> e q3
+    okey         1.0  r1:okey -> 171 q1
+    lkee         1.0  r3:lkeeol -> 172 q1
+    chety        1.0  r3:chety -> l q3
+    ked          0.8  r3:kedar -> e q3
+    dd           0.5  r1:ddal -> m q2
+    ofch         0.5  r3:ofchey -> x q1
+    chedaii      0.5  r3:chedaiin -> 171 q2
+    karo         0.5  r1:karody -> t q3
+    teod         0.3  r4:teodar -> t q3
+    dka          0.3  r1:dkals -> o q3
+(ii) pieces with more places (occurrences, places, signs of the row under them)
+    o           89.8  23 places  needs setting signs 171x4 mx2 f/px2 172x2 dx2 vx2 sx2 yx2 rx1 kx1 xx1 169vx1 tx1  quarters [1, 2, 3, 4]
+    y           72.3   7 places  needs setting signs 169vx1 sx1 xx1 tx1 yx1 171x1 vx1  quarters [1, 2, 3]
+    l           61.0   9 places  needs setting signs ex3 171x2 sx1 f/px1 lx1 rx1  quarters [1, 2, 4]
+    che         35.2   2 places  needs setting signs 170x1 ox1  quarters [2, 3]
+    she         35.0   3 places  needs setting signs yx1 f/px1 vx1  quarters [1, 4]
+    r           29.5   5 places  needs setting signs ox1 kx1 171x1 rx1 xx1  quarters [1, 2, 3]
+    ch          19.5   2 places  needs setting signs 170x1 172x1  quarters [2]
+    d           17.8  20 places  needs setting signs 169vx2 mx2 170x2 ex2 ox2 lx2 yx1 f/px1 sx1 tx1 vx1 kx1 dx1 xx1  quarters [1, 2, 3, 4]
+    k           17.5   5 places  needs setting signs 169vx1 171x1 ex1 yx1 ox1  quarters [2, 3, 4]
+    sh          17.0   6 places  needs setting signs dx1 169vx1 yx1 mx1 171x1 rx1  quarters [1, 2, 3, 4]
+    daiin       13.5   2 places  needs setting signs lx1 mx1  quarters [1, 4]
+    dal         13.5   2 places  needs setting signs 169vx1 rx1  quarters [3, 4]
+    a           12.0   7 places  needs setting signs kx3 f/px2 xx1 mx1  quarters [1, 2, 3, 4]
+    oke          8.6   4 places  needs setting signs mx1 171x1 yx1 170x1  quarters [1, 3]
+    s            8.5  12 places  needs setting signs 169vx2 170x2 171x2 lx1 rx1 xx1 tx1 172x1 ox1  quarters [1, 2, 3, 4]
+    dar          8.0   2 places  needs setting signs 172x1 171x1  quarters [3, 4]
+    ar           7.8   3 places  needs setting signs kx1 mx1 169vx1  quarters [1, 2]
+    ok           6.3   6 places  needs setting signs mx1 171x1 yx1 vx1 kx1 sx1  quarters [1, 3, 4]
+    dai          6.0   3 places  needs setting signs 170x1 ox1 mx1  quarters [1, 2, 4]
+    t            5.2   3 places  needs setting signs 169vx1 yx1 f/px1  quarters [2, 3]
+    f            5.0   2 places  needs setting signs 172x1 170x1  quarters [1]
+    okal         4.5   2 places  needs setting signs xx1 kx1  quarters [4]
+    aiin         4.0   2 places  needs setting signs 169vx1 mx1  quarters [1, 4]
+    ot           3.2   6 places  needs setting signs dx2 171x1 sx1 yx1 f/px1  quarters [1, 2, 3, 4]
+    okee         2.0   3 places  needs setting signs f/px1 yx1 170x1  quarters [1, 3]
+    otey         2.0   2 places  needs setting signs yx1 rx1  quarters [1, 2]
+    aii          2.0   2 places  needs setting signs 169vx1 kx1  quarters [1, 4]
+    x            2.0   3 places  needs setting signs rx1 dx1 sx1  quarters [2, 3, 4]
+    of           2.0   2 places  needs setting signs vx1 xx1  quarters [1, 2]
+    m            2.0   2 places  needs setting signs sx1 vx1  quarters [1]
+    ote          1.8   3 places  needs setting signs yx1 rx1 f/px1  quarters [1, 2, 4]
+    da           1.0   7 places  needs setting signs 170x1 169vx1 ex1 ox1 dx1 mx1 171x1  quarters [1, 2, 3, 4]
+    ai           1.0   2 places  needs setting signs 169vx1 kx1  quarters [1, 4]
+    oka          0.3   2 places  needs setting signs vx1 kx1  quarters [4]
+    dk           0.3   2 places  needs setting signs ox1 lx1  quarters [2, 3]
+(iii) words the reader does not find on the wheel: 18: shcthy x3, cthdy, chckhy, chcpheor, chctho, tocpheey, chckhey, shckheody, cfhol, chcthedy, sheocthy, chckhedy, shecthy, qocthedy, cphedy, shckhar
+null matched (100 seeds) harmless_share: drawn 0.000, dealt 0.005 +- 0.010, dealt >= drawn 100/100
+null matched (100 seeds) quarter_share: drawn 0.061, dealt 0.058 +- 0.044, dealt >= drawn 32/100
+
+## reader tail
+words 289, read by the reader 173, with one sequence 18; median bits a word 2.8
+piece occurrences 426: one place 0.36; of the rest one sign of the row 0.00, one quarter 0.01
+(i) pieces with one place (occurrences): what the reader reads
+    e           41.0  r4:e -> s q1
+    a           13.0  r1:a -> x q3
+    t           11.0  r4:t -> y q2
+    or          10.5  r3:tchor -> s q3
+    ir           9.0  r1:daiir -> 170 q2
+    eody         8.0  r4:oteeody -> 169v q4
+    eol          7.0  r3:lkeeol -> 172 q1
+    ky           5.0  r4:sheky -> x q4
+    chey         5.0  r3:ofchey -> x q1
+    kar          4.0  r1:qokar -> d q4
+    aly          4.0  r1:saly -> l q1
+    od           2.5  r3:okeeod -> 170 q1
+    key          2.0  r1:okey -> 171 q1
+    shdy         2.0  r1:dshdy -> e q2
+    eod          2.0  r3:okeeod -> 170 q1
+    aiir         2.0  r1:daiir -> 170 q2
+    eey          2.0  r1:okeey -> y q3
+    ro           1.5  r3:daro -> 171 q4
+    daiir        1.5  r1:daiir -> 170 q2
+    qokar        1.0  r1:qokar -> l q4
+    sheky        1.0  r4:sheky -> r q4
+    odar         1.0  r4:teodar -> t q3
+    eeody        1.0  r4:oteeody -> f/p q4
+    keeod        1.0  r3:okeeod -> s q1
+    das          1.0  r1:dydas -> s q4
+    okeey        1.0  r1:okeey -> 171 q3
+    eodal        1.0  r3:deeodal -> x q3
+    chees        1.0  r1:soefchees -> t q1
+    otal         1.0  r3:otal -> t q4
+    aram         1.0  r1:daram -> e q3
+    okar         1.0  r1:qokar -> l q4
+    shes         1.0  r3:shes -> m q1
+    ofol         1.0  r1:ofol -> r q2
+    arody        1.0  r1:karody -> t q3
+    okees        1.0  r1:okees -> m q1
+    ly           1.0  r1:saly -> d q1
+    eeod         1.0  r3:okeeod -> 170 q1
+    eeol         1.0  r3:lkeeol -> e q1
+    chety        1.0  r3:chety -> 172 q2
+    als          0.5  r1:dkals -> o q3
+    fo           0.5  r1:defo -> e q1
+(ii) pieces with more places (occurrences, places, signs of the row under them)
+    sh          53.0   2 places  needs setting signs dx1 171x1  quarters [2, 3]
+    dy          28.0   3 places  needs setting signs ex1 sx1 tx1  quarters [2, 3, 4]
+    k           27.5   3 places  needs setting signs 171x1 ex1 ox1  quarters [2, 4]
+    o           24.5  11 places  needs setting signs f/px2 172x2 169vx2 yx2 ex1 171x1 sx1  quarters [1, 2, 3, 4]
+    d           22.0   7 places  needs setting signs 169vx2 mx1 tx1 170x1 dx1 xx1  quarters [1, 3, 4]
+    y           20.0  19 places  needs setting signs tx3 yx3 dx2 171x2 sx2 vx2 kx2 172x1 rx1 lx1  quarters [1, 2, 3, 4]
+    ol          19.5   2 places  needs setting signs vx1 172x1  quarters [1, 2]
+    l           16.5  19 places  needs setting signs f/px2 kx2 171x2 ox2 rx2 ex2 sx1 vx1 169vx1 xx1 tx1 170x1 lx1  quarters [1, 2, 3, 4]
+    daiin       11.0   3 places  needs setting signs ox1 170x1 kx1  quarters [1, 2, 4]
+    dal          9.0   5 places  needs setting signs mx1 f/px1 xx1 lx1 172x1  quarters [2, 3, 4]
+    aiin         5.5   7 places  needs setting signs mx2 172x1 ox1 171x1 f/px1 kx1  quarters [1, 2, 3, 4]
+    dar          5.0   3 places  needs setting signs dx1 ex1 tx1  quarters [2, 3]
+    s            4.5  16 places  needs setting signs f/px3 170x3 171x2 vx1 xx1 sx1 tx1 lx1 169vx1 ox1 mx1  quarters [1, 2, 3, 4]
+    ar           4.0   7 places  needs setting signs dx2 kx1 xx1 172x1 f/px1 sx1  quarters [1, 2, 3, 4]
+    al           4.0   9 places  needs setting signs kx2 f/px1 169vx1 vx1 tx1 dx1 sx1 172x1  quarters [2, 3, 4]
+    ody          3.0   2 places  needs setting signs tx1 169vx1  quarters [3, 4]
+    r            3.0  14 places  needs setting signs kx3 rx3 171x2 170x2 ex1 ox1 xx1 169vx1  quarters [1, 2, 3, 4]
+    kal          2.5   2 places  needs setting signs vx1 kx1  quarters [4]
+    f            2.5   3 places  needs setting signs 172x1 xx1 170x1  quarters [1, 2]
+    ey           2.0   5 places  needs setting signs yx2 171x1 rx1 kx1  quarters [1, 2, 3]
+    okal         1.0   2 places  needs setting signs vx1 xx1  quarters [4]
+    x            1.0   3 places  needs setting signs rx1 dx1 sx1  quarters [2, 3, 4]
+    os           1.0   3 places  needs setting signs vx1 170x1 f/px1  quarters [1, 2]
+    am           1.0   2 places  needs setting signs lx1 172x1  quarters [2, 3]
+    otey         1.0   2 places  needs setting signs 171x1 dx1  quarters [1, 2]
+(iii) words the reader does not find on the wheel: 116: qoky x5, chedy x4, qokeody x4, chdy x3, shcthy x3, qokal x2, qokeeody x2, cheky x2, qokaldy x2, chody x2, pdaiin, opchedy, chap, chefchy, ypches, cholpchd, qokeedar, qokeedy, qokshd, chady, cthdy, qokees, cheeo, okchody, chekeey, chckhy, qotedy, qotedal, chcpheor, qotey, choekeey, chekeody, qokeey, chctho, tocpheey, qokshy, qopaiin, choty, qocheky, chetar, chckhey, qokchedy, qopchy, qoty, chedaiir, qokchey, qokaiir, cheeky, chky, pchof, qotar, fchedys, dalcheeeky, chekchy, kcheody, chxar, fchdar, cheor, shckheody, qokor, psheody, cfhol, cheody, kcheeky, cheol, chcthedy, kechody, sheocthy, chokeey, chekey, qoteeod, qotol, chckhedy, dcheol, cheo, otchedy, tolchedy, tcheo, lpchees, shecthy, qocthedy, qokedy, qokaly, qotal, otchdy, qokey, cheoky, ykchdy, lchedy, cheedy, okalchedy, pchedy, qotchedy, cphedy, qoteoly, qokol, shckhar
+null matched (100 seeds) harmless_share: drawn 0.000, dealt 0.003 +- 0.019, dealt >= drawn 100/100
+null matched (100 seeds) quarter_share: drawn 0.013, dealt 0.086 +- 0.098, dealt >= drawn 62/100
+
+## the other pages he read (fewest pieces, drawn wheel)
+page reader words read_by_reader one_sequence median_bits pieces_one_place multi_harmless multi_one_quarter
+f66r mid 289 271 32 (0.12) 3.7 0.33 0.00 0.04
+f66r head 289 271 19 (0.07) 4.6 0.31 0.00 0.06
+f66r tail 289 173 18 (0.10) 2.8 0.36 0.00 0.01
+f49v mid 132 122 16 (0.13) 4.6 0.32 0.00 0.03
+f49v head 132 115 4 (0.03) 6.3 0.14 0.00 0.23
+f49v tail 132 49 6 (0.12) 2.3 0.25 0.00 0.00
+f58r mid 373 362 39 (0.11) 4.0 0.30 0.00 0.05
+f58r head 373 359 19 (0.05) 5.6 0.18 0.00 0.13
+f58r tail 373 246 36 (0.15) 2.8 0.35 0.00 0.06
+f85r1 mid 343 329 36 (0.11) 4.4 0.28 0.00 0.04
+f85r1 head 343 321 18 (0.06) 4.2 0.31 0.00 0.10
+f85r1 tail 343 215 28 (0.13) 2.8 0.37 0.00 0.01

@@ -1,0 +1,14 @@
+# reader_turns control; layout 12|34; readers ['mid', 'head', 'tail']; pieces of rings (1, 3, 4), fewest pieces
+prediction: the secret stop is among the best stops of nearly every line, with all words read one way there
+
+## writer whole / reader mid: 9 words, letters lost by the writer 580
+  secret stop among the best 6/32, the only best 0; lines read whole at the best 32; words one way at the secret stop 9/9
+  page: sum of best bits 0.0, sum of median bits 10.0
+
+## writer head / reader head: 9 words, letters lost by the writer 735
+  secret stop among the best 4/32, the only best 0; lines read whole at the best 32; words one way at the secret stop 9/9
+  page: sum of best bits 0.0, sum of median bits 11.0
+
+## writer tail / reader tail: 9 words, letters lost by the writer 417
+  secret stop among the best 6/32, the only best 1; lines read whole at the best 32; words one way at the secret stop 9/9
+  page: sum of best bits 0.0, sum of median bits 9.6

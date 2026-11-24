@@ -1,0 +1,142 @@
+# reader_turns lines; layout 12|3|4; readers ['mid', 'head', 'tail']; pieces of rings (1, 3, 4), fewest pieces
+
+## reader mid
+locus column heights words bits_drawn | best stops bits one_seq ties gap median_bits
+f66r.50 y y 9 46.4 | 56/24 43.3 0 1 0.1 46.5
+f66r.51 o o 9 29.9 | 19/24 24.8 1 1 0.0 28.6
+f66r.52 s s 7 38.0 | 25/55 33.2 0 1 0.4 37.9
+f66r.53 sh sh 9 32.9 | 15/24 26.7 1 1 0.7 32.4
+f66r.54 y y 8 10.8 | 4/55 9.2 6 1 0.0 10.5
+f66r.55 d d 7 34.4 | 10/55 29.8 1 1 0.1 33.2
+f66r.56 o o 3 14.0 | 10/12 12.7 1 1 0.0 14.0
+f66r.57 f f 9 34.0 | 35/55 31.1 3 1 0.3 33.6
+f66r.58 169 *169 169 10 32.9 | 35/21 28.9 2 1 0.1 32.7
+f66r.59 x *x x 7 31.2 | 41/64 27.4 0 1 0.3 30.8
+f66r.60 air air 9 29.4 | 53/23 25.1 1 1 0.3 28.8
+f66r.61 d d 9 33.0 | 15/1 29.0 1 1 0.2 32.3
+f66r.62 sh sh 9 24.0 | 35/4 21.6 2 1 0.1 23.9
+f66r.63 y y 9 33.1 | 48/23 29.7 3 1 0.2 32.9
+f66r.64 f f 10 47.5 | 59/29 41.6 1 1 0.3 46.3
+f66r.65 f f 10 43.3 | 25/55 38.1 2 1 0.1 42.2
+f66r.66 y y 6 11.5 | 59/29,59/46,59/64 8.8 2 3 0.2 11.1
+f66r.67 d d,o 8 29.9 | 25/36 23.9 1 1 0.1 28.8
+f66r.68 s s 12 53.6 | 55/38 48.5 1 1 0.2 52.8
+f66r.69 f f 9 39.6 | 35/21 36.2 2 1 0.2 39.5
+f66r.70 e c 11 56.4 | 35/55 47.2 0 1 0.3 54.0
+f66r.71 172 *172 172 9 29.8 | 35/36 24.5 1 1 0.1 29.3
+f66r.72 x *x x 9 37.5 | 35/59 32.4 2 1 0.2 36.6
+f66r.73 t o,t 9 42.7 | 9/47 38.4 1 1 0.5 42.6
+f66r.74 195 *195 195 9 47.1 | 41/64 42.4 0 1 0.0 46.5
+f66r.75 l l,r 10 41.9 | 41/64 37.7 1 1 0.2 41.0
+f66r.76 r t 7 23.2 | 35/59 20.8 1 1 0.0 23.1
+f66r.77 t - 10 52.1 | 25/55 46.4 0 1 0.3 51.2
+f66r.78 o o,x 9 40.4 | 55/24 35.0 1 1 0.2 39.7
+f66r.79 x *x - 7 37.9 | 35/55 34.6 0 1 0.0 37.5
+f66r.80 p p 8 29.4 | 35/22 25.6 3 1 0.0 29.1
+f66r.81 d d 4 5.4 | 35 stops 4.5 2 35 0.1 5.3
+  best bits (sum): drawn 958.9; matched (20) 960.0 (range 923.3 to 981.4), as good or better 7
+  best bits (sum): drawn 958.9; words dealt among lines (20) 963.2 (range 959.6 to 967.9), as good or better 0
+  words one way at the best (sum): drawn 43.0; matched (20) 43.4 (range 40.0 to 47.0), as good or better 13
+  words one way at the best (sum): drawn 43.0; words dealt among lines (20) 39.5 (range 37.0 to 42.0), as good or better 0
+  gap to the next stop (sum): drawn 5.9; matched (20) 6.0 (range 4.6 to 8.4), as good or better 10
+  gap to the next stop (sum): drawn 5.9; words dealt among lines (20) 5.3 (range 4.2 to 7.4), as good or better 4
+  best stop per line where one: 3832 1316 1755 1044 327 735 692 2435 2401 2852 3627 1021 2384 3287 4041 1755 . 1736 3778 2401 2435 2416 2439 659 2852 2852 2439 1755 3764 2435 2402 .
+  change from the line before where both are one: 0 31 37 31 0 25 43 34 43 27 46 3 19 6 26 . . 2 51 34 49 23 56 17 0 63 64 37 31 35 .
+  column order, best stop: same-sign pairs sharing 0.000 (27), dealt 0.024, p 1.000
+  column order, change from the line before: same-sign pairs sharing 0.000 (21), dealt 0.021, p 1.000
+  column height, best stop: same-sign pairs sharing 0.000 (34), dealt 0.024, p 1.000
+  column height, change from the line before: same-sign pairs sharing 0.000 (28), dealt 0.020, p 1.000
+
+## reader head
+locus column heights words bits_drawn | best stops bits one_seq ties gap median_bits
+f66r.50 y y 9 44.5 | 41/21 40.6 1 1 0.1 43.8
+f66r.51 o o 9 25.7 | 3/28 21.4 0 1 0.0 24.8
+f66r.52 s s 7 28.5 | 58/64 24.9 1 1 0.1 28.0
+f66r.53 sh sh 9 20.6 | 29/5 16.1 1 1 0.1 19.7
+f66r.54 y y 8 30.0 | 38/12 25.1 2 1 0.1 29.1
+f66r.55 d d 7 35.2 | 38/12 30.3 1 1 0.1 34.0
+f66r.56 o o 3 21.6 | 8/10 17.5 0 1 0.8 21.3
+f66r.57 f f 9 53.7 | 63/45 46.7 1 1 0.1 51.7
+f66r.58 169 *169 169 10 39.6 | 10/64 34.1 1 1 0.1 38.2
+f66r.59 x *x x 7 37.3 | 24/28 32.0 1 1 0.1 36.7
+f66r.60 air air 9 37.5 | 15/28,41/28 32.8 2 2 0.2 36.6
+f66r.61 d d 9 31.0 | 6/28 25.3 0 1 0.4 29.9
+f66r.62 sh sh 9 36.5 | 13/12 31.9 1 1 0.2 36.3
+f66r.63 y y 9 53.6 | 48/28 47.9 0 1 0.2 53.3
+f66r.64 f f 10 69.9 | 24/28 60.2 0 1 0.5 68.5
+f66r.65 f f 10 55.8 | 48/28 47.0 0 1 0.4 54.3
+f66r.66 y y 6 21.8 | 24/28 17.8 3 1 0.3 21.9
+f66r.67 d d,o 8 24.6 | 40/28,40/63 18.9 3 2 0.3 24.7
+f66r.68 s s 12 74.1 | 41/28 66.1 1 1 1.4 74.5
+f66r.69 f f 9 49.4 | 38/27 42.9 1 1 0.0 48.1
+f66r.70 e c 11 48.2 | 24/28 41.9 1 1 0.1 47.0
+f66r.71 172 *172 172 9 43.0 | 41/28 38.2 1 1 0.9 43.1
+f66r.72 x *x x 9 36.7 | 58/45 32.7 1 1 0.1 36.3
+f66r.73 t o,t 9 53.4 | 48/28 46.8 1 1 0.1 51.7
+f66r.74 195 *195 195 9 43.7 | 58/45 37.6 0 1 0.2 42.7
+f66r.75 l l,r 10 66.6 | 45/65 60.0 1 1 0.6 66.8
+f66r.76 r t 7 29.2 | 58/45 26.3 1 1 0.1 29.0
+f66r.77 t - 10 42.5 | 48/28 37.1 2 1 0.8 41.9
+f66r.78 o o,x 9 50.3 | 41/28 44.2 0 1 0.3 50.8
+f66r.79 x *x - 7 33.1 | 58/45 29.3 0 1 0.2 32.7
+f66r.80 p p 8 32.8 | 24/28 28.2 1 1 0.2 32.4
+f66r.81 d d 4 14.6 | 58/45 12.6 2 1 0.1 14.8
+  best bits (sum): drawn 1114.6; matched (20) 1103.1 (range 1044.0 to 1135.0), as good or better 10
+  best bits (sum): drawn 1114.6; words dealt among lines (20) 1114.9 (range 1108.2 to 1122.1), as good or better 9
+  words one way at the best (sum): drawn 31.0; matched (20) 32.7 (range 27.0 to 40.0), as good or better 12
+  words one way at the best (sum): drawn 31.0; words dealt among lines (20) 29.1 (range 26.0 to 34.0), as good or better 6
+  gap to the next stop (sum): drawn 9.1; matched (20) 10.7 (range 7.7 to 22.5), as good or better 13
+  gap to the next stop (sum): drawn 9.1; words dealt among lines (20) 9.5 (range 6.0 to 12.6), as good or better 11
+  best stop per line where one: 2809 232 4008 1977 2596 2596 554 4329 744 1660 . 436 896 3292 1660 3292 1660 . 2816 2611 1660 2816 3989 3292 3989 3125 3989 3292 2816 3989 1660 3989
+  change from the line before where both are one: 7 36 9 7 0 66 35 19 32 0 0 52 16 0 0 0 . . 67 1 0 17 51 17 20 48 51 0 17 51 17
+  column order, best stop: same-sign pairs sharing 0.074 (27), dealt 0.066, p 0.545
+  column order, change from the line before: same-sign pairs sharing 0.250 (24), dealt 0.120, p 0.046
+  column height, best stop: same-sign pairs sharing 0.000 (34), dealt 0.066, p 1.000
+  column height, change from the line before: same-sign pairs sharing 0.161 (31), dealt 0.120, p 0.243
+
+## reader tail
+locus column heights words bits_drawn | best stops bits one_seq ties gap median_bits
+f66r.50 y y 3 19.8 | 5/18 16.0 0 1 0.3 19.8
+f66r.51 o o 5 17.4 | 5/18 13.5 1 1 0.1 17.4
+f66r.52 s s 1 7.5 | 59/55 5.3 0 1 0.1 7.5
+f66r.53 sh sh 4 11.7 | 56/29,67/6 9.9 1 2 0.0 11.7
+f66r.54 y y 4 10.9 | 13/29,13/44,29/29,29/44 7.6 2 4 0.2 11.1
+f66r.55 d d 4 15.6 | 67/44 13.1 0 1 0.1 15.9
+f66r.56 o o 3 14.1 | 5/18,21/57 11.1 0 2 0.3 14.2
+f66r.57 f f 6 21.9 | 66/18 17.8 1 1 0.2 22.1
+f66r.58 169 *169 169 8 19.6 | 59/44 14.6 3 1 0.3 19.7
+f66r.59 x *x x 5 18.5 | 5/18 13.5 1 1 0.3 18.1
+f66r.60 air air 5 7.2 | 36 stops 3.0 3 36 1.2 7.2
+f66r.61 d d 5 22.9 | 40/6 18.6 0 1 0.5 22.6
+f66r.62 sh sh 7 8.5 | 55/55,55/63,59/51 6.8 3 3 0.2 8.6
+f66r.63 y y 5 13.9 | 11/55 11.1 2 1 0.1 13.8
+f66r.64 f f 8 29.0 | 5/18 22.9 2 1 0.0 28.6
+f66r.65 f f 6 19.8 | 5/24 16.1 2 1 0.1 20.1
+f66r.66 y y 5 8.9 | 5/24,40/24,59/24 5.4 2 3 0.2 8.7
+f66r.67 d d,o 6 16.5 | 5/18,21/36 11.5 1 2 0.2 16.6
+f66r.68 s s 11 36.8 | 20/25 30.3 1 1 0.8 36.6
+f66r.69 f f 6 20.0 | 55/6,55/40 17.5 2 2 0.2 20.7
+f66r.70 e c 9 25.2 | 59/55 16.8 2 1 0.4 24.9
+f66r.71 172 *172 172 5 10.1 | 59/43 7.3 1 1 0.1 10.0
+f66r.72 x *x x 7 31.0 | 59/18 26.8 1 1 0.1 30.9
+f66r.73 t o,t 3 9.9 | 59/15,59/67 6.9 0 2 0.2 10.0
+f66r.74 195 *195 195 6 23.2 | 21/55 19.3 0 1 0.1 23.7
+f66r.75 l l,r 8 25.6 | 56/9 22.0 1 1 0.1 25.6
+f66r.76 r t 3 6.3 | 7 stops 4.8 1 7 0.2 6.2
+f66r.77 t - 4 11.5 | 40/6 9.0 1 1 0.1 11.1
+f66r.78 o o,x 7 27.8 | 40/6 22.7 1 1 0.1 27.3
+f66r.79 x *x - 4 11.7 | 59/35 8.9 1 1 0.0 11.6
+f66r.80 p p 6 20.6 | 59/35,59/59 17.4 0 2 0.0 20.3
+f66r.81 d d 4 16.1 | 13/44 13.2 1 1 0.2 15.7
+  best bits (sum): drawn 440.5; matched (20) 435.5 (range 419.5 to 443.3), as good or better 16
+  best bits (sum): drawn 440.5; words dealt among lines (20) 443.3 (range 436.3 to 447.9), as good or better 3
+  words one way at the best (sum): drawn 37.0; matched (20) 37.0 (range 34.0 to 45.0), as good or better 8
+  words one way at the best (sum): drawn 37.0; words dealt among lines (20) 36.5 (range 33.0 to 39.0), as good or better 10
+  gap to the next stop (sum): drawn 7.0; matched (20) 7.8 (range 6.1 to 10.4), as good or better 15
+  gap to the next stop (sum): drawn 7.0; words dealt among lines (20) 6.3 (range 4.5 to 9.3), as good or better 5
+  best stop per line where one: 358 358 4067 . . 4600 . 4506 4056 358 . 2726 . 803 358 364 . . 1385 . 4067 4055 4030 . 1483 3817 . 2726 2726 4047 . 928
+  change from the line before where both are one: 0 37 . . . . . 26 42 . . . . 31 6 0 . . . . 56 43 . . 22 . . 0 29 . .
+  column order, best stop: same-sign pairs sharing 0.037 (27), dealt 0.077, p 0.896
+  column order, change from the line before: same-sign pairs sharing 0.190 (21), dealt 0.118, p 0.154
+  column height, best stop: same-sign pairs sharing 0.088 (34), dealt 0.078, p 0.481
+  column height, change from the line before: same-sign pairs sharing 0.143 (28), dealt 0.118, p 0.318

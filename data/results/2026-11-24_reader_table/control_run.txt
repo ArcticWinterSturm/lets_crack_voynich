@@ -1,0 +1,60 @@
+# reader_table control; pieces of rings (1, 3, 4), mode wheel, fewest pieces
+prediction: a reader of the writer's own cut reads most planted words back with the true setting; without a
+setting fewer; the best setting of a `line` plant is its true one; a `column` plant shows lines of one sign sharing a quarter
+
+## writer whole / reader mid; word lengths in pieces of f66r: 271 words
+  plant line: 271 words, letters lost by the writer 0; one sequence 74 (0.27), right 24, truth among the sequences 110 (0.41); shuffled truth right 3
+    the writer's cut among the reader's fewest decompositions: 260 (0.96)
+    bits a line lacks without a setting: median 21.7
+    with the true ring_quarter: one sequence 146 (0.54), right 59; lines whose best ring_quarter holds the true one 31/32
+  plant letter: 271 words, letters lost by the writer 0; one sequence 76 (0.28), right 18, truth among the sequences 99 (0.37); shuffled truth right 3
+    the writer's cut among the reader's fewest decompositions: 267 (0.99)
+    bits a line lacks without a setting: median 24.6
+  plant column: 271 words, letters lost by the writer 0; one sequence 89 (0.33), right 23, truth among the sequences 90 (0.33); shuffled truth right 4
+    the writer's cut among the reader's fewest decompositions: 263 (0.97)
+    bits a line lacks without a setting: median 18.7
+    with the true ring_quarter: one sequence 163 (0.60), right 48; lines whose best ring_quarter holds the true one 31/32
+    column test (quarter, order): same-sign pairs sharing a best quarter 0.778 (27), dealt 0.265, p 0.0000
+  plant clean: 238 words, letters lost by the writer 197; one sequence 177 (0.74), right 177, truth among the sequences 238 (1.00); shuffled truth right 6
+    the writer's cut among the reader's fewest decompositions: 238 (1.00)
+    bits a line lacks without a setting: median 2.0
+    with the true quarter: one sequence 238 (1.00), right 238; lines whose best quarter holds the true one 32/32
+  manuscript f66r: 271 words read; one sequence 32 (0.12); with the best ring+quarter of lines with no word lost 10; bits a line lacks median 33.6
+
+## writer head / reader head; word lengths in pieces of f66r: 271 words
+  plant line: 271 words, letters lost by the writer 0; one sequence 30 (0.11), right 22, truth among the sequences 188 (0.69); shuffled truth right 2
+    the writer's cut among the reader's fewest decompositions: 258 (0.95)
+    bits a line lacks without a setting: median 29.7
+    with the true ring_quarter: one sequence 140 (0.52), right 94; lines whose best ring_quarter holds the true one 32/32
+  plant letter: 271 words, letters lost by the writer 0; one sequence 42 (0.15), right 27, truth among the sequences 189 (0.70); shuffled truth right 0
+    the writer's cut among the reader's fewest decompositions: 252 (0.93)
+    bits a line lacks without a setting: median 33.6
+  plant column: 271 words, letters lost by the writer 0; one sequence 36 (0.13), right 29, truth among the sequences 203 (0.75); shuffled truth right 1
+    the writer's cut among the reader's fewest decompositions: 259 (0.96)
+    bits a line lacks without a setting: median 33.1
+    with the true ring_quarter: one sequence 146 (0.54), right 102; lines whose best ring_quarter holds the true one 32/32
+    column test (quarter, order): same-sign pairs sharing a best quarter 1.000 (27), dealt 0.264, p 0.0000
+  plant clean: 265 words, letters lost by the writer 94; one sequence 137 (0.52), right 136, truth among the sequences 264 (1.00); shuffled truth right 10
+    the writer's cut among the reader's fewest decompositions: 264 (1.00)
+    bits a line lacks without a setting: median 8.3
+    with the true quarter: one sequence 263 (0.99), right 263; lines whose best quarter holds the true one 32/32
+  manuscript f66r: 271 words read; one sequence 19 (0.07); with the best ring+quarter of lines with no word lost 0; bits a line lacks median 37.4
+
+## writer tail / reader tail; word lengths in pieces of f66r: 173 words
+  plant line: 173 words, letters lost by the writer 0; one sequence 20 (0.12), right 15, truth among the sequences 129 (0.75); shuffled truth right 0
+    the writer's cut among the reader's fewest decompositions: 161 (0.93)
+    bits a line lacks without a setting: median 21.1
+    with the true ring_quarter: one sequence 81 (0.47), right 58; lines whose best ring_quarter holds the true one 31/32
+  plant letter: 173 words, letters lost by the writer 0; one sequence 20 (0.12), right 15, truth among the sequences 128 (0.74); shuffled truth right 0
+    the writer's cut among the reader's fewest decompositions: 160 (0.92)
+    bits a line lacks without a setting: median 20.5
+  plant column: 173 words, letters lost by the writer 0; one sequence 29 (0.17), right 24, truth among the sequences 126 (0.73); shuffled truth right 2
+    the writer's cut among the reader's fewest decompositions: 158 (0.91)
+    bits a line lacks without a setting: median 20.7
+    with the true ring_quarter: one sequence 84 (0.49), right 59; lines whose best ring_quarter holds the true one 32/32
+    column test (quarter, order): same-sign pairs sharing a best quarter 1.000 (27), dealt 0.252, p 0.0000
+  plant clean: 170 words, letters lost by the writer 38; one sequence 60 (0.35), right 60, truth among the sequences 170 (1.00); shuffled truth right 3
+    the writer's cut among the reader's fewest decompositions: 170 (1.00)
+    bits a line lacks without a setting: median 6.8
+    with the true quarter: one sequence 169 (0.99), right 169; lines whose best quarter holds the true one 32/32
+  manuscript f66r: 173 words read; one sequence 18 (0.10); with the best ring+quarter of lines with no word lost 0; bits a line lacks median 16.9

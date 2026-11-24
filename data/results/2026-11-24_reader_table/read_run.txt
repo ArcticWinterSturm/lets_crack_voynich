@@ -1,0 +1,220 @@
+# reader_table read; pieces of rings (1, 3, 4), mode wheel, fewest pieces
+
+## reader mid
+line 5 (column y): best quarter q4 (13.2 bits left)
+  qokeeody     [1 seq] qok=lq4 eeody=169vq4   || set: [1 seq] qok=lq4 eeody=169vq4
+  qokeody      [1 seq] qok=lq4 eody=169vq4   || set: [1 seq] qok=lq4 eody=169vq4
+  qokeody      [1 seq] qok=lq4 eody=169vq4   || set: [1 seq] qok=lq4 eody=169vq4
+  qokar        [1 seq] qokar=dq4   || set: [1 seq] qokar=dq4
+  sheky        [1 seq] sheky=vq4   || set: [1 seq] sheky=vq4
+  qokeeody     [1 seq] qok=lq4 eeody=169vq4   || set: [1 seq] qok=lq4 eeody=169vq4
+  okedy        [12 seq] oke={m,s,171,y} dy={t,s,e}   || set: [46 seq] o={l,v,x,m,f/p,169v,t,171,y,172} ke=169vq4 dy={t,s} / ok={d,v,x} e={v,f/p,169v,t,y} dy={t,s}
+  kodary       [144 seq] k={o,l,d,v,x,k,m,169v,s,171,y,e} odar=sq3 y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: [198 seq] k={d,v,x,k,169v,171} o={l,v,x,m,f/p,169v,t,171,y,172} dar=171q4 y={k,t,s} / k={d,v,x,k,169v,171} od=169vq4 ar={d,171} y={k,t,s}
+line 6 (column d): best quarter q3 (16.2 bits left)
+  ykeeody      [432 seq] y={l,d,r,v,x,k,169v,t,s,171,y,172} k={o,l,d,v,x,k,m,169v,s,171,y,e} eeody=169vq4 / y={l,d,r,v,x,k,169v,t,s,171,y,172} ke={o,l,m,169v,s,171,y,e} eody=169vq4 / y={l,d,r,v,x,k,169v,t,s,171,y,172} kee={m,s,y,e} ody={t,s} / y={l,d,r,v,x,k,169v,t,s,171,y,172} keeo={170,172} dy={t,s,e} / y={l,d,r,v,x,k,169v,t,s,171,y,172} keeod=170q1 y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: [5 seq] y={l,d,v,s,y} kee=yq3 ody=sq3
+  choekeey     [26 seq] ch={r,v,x,t,170,172} oe={r,t} keey=yq3 / cho=tq3 e={o,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172} keey=yq3 / cho=tq3 ek=xq4 eey=yq3   || set: [5 seq] cho=tq3 e={o,x,169v,y,e} keey=yq3
+  okeody       [14 seq] ok={d,v,x,m,s,171} eody=169vq4 / oke={m,s,171,y} ody={t,s}   || set: [1 seq] oke=yq3 ody=sq3
+  chekeody     [114 seq] ch={r,v,x,t,170,172} ek=xq4 eody=169vq4 / che={x,t,170,172} k={o,l,d,v,x,k,m,169v,s,171,y,e} eody=169vq4 / che={x,t,170,172} ke={o,l,m,169v,s,171,y,e} ody={t,s}   || set: [15 seq] ch={r,v,t} e={o,x,169v,y,e} ke=yq3 ody=sq3
+  qokeey       [1 seq] q=lq4 okeey=yq3 / qo=lq4 keey=yq3 / qok=lq4 eey=yq3   || set: (not on the wheel)
+  dyky         [3 seq] dy={t,s,e} ky=xq4   || set: [15 seq] dy=sq3 k={o,169v,y} y={l,d,v,s,y}
+  chctho       (not on the wheel)   || set: (not on the wheel)
+  rotaiin      [420 seq] r={o,r,x,k,m,169v,t,170,171,e,172} ot={d,f/p,s,171,y} aiin={o,k,m,169v,171,172} / r={o,r,x,k,m,169v,t,170,171,e,172} ota=sq4 iin={l,m,f/p,169v,171,172} / ro={f/p,t,171} t={o,d,f/p,169v,s,171,y} aiin={o,k,m,169v,171,172} / ro={f/p,t,171} ta=sq4 iin={l,m,f/p,169v,171,172}   || set: [13 seq] r={k,t,170,171,172} ot={d,y} aiin=mq3 / ro=tq3 t={o,d,f/p,169v,y} aiin=mq3
+line 7 (column o): best quarter q3 (7.8 bits left)
+  dsheol       [1 seq] dsh=eq2 eol=172q1   || set: [54 seq] d={o,d,v,x,f/p,t,s,e,172} sh=171q3 eo={x,169v} l={l,k,169v}
+  okaiin       [46 seq] ok={d,v,x,m,s,171} aiin={o,k,m,169v,171,172} / oka={d,v,k} iin={l,m,f/p,169v,171,172}   || set: [1 seq] ok=171q3 aiin=mq3
+  sheodaiin    [352 seq] sh={d,r,m,169v,171,y,e} eo={v,x,169v,170,172} daiin={o,m,171} / sh={d,r,m,169v,171,y,e} eod={x,169v,t,170} aiin={o,k,m,169v,171,172} / sh={d,r,m,169v,171,y,e} eoda={x,t} iin={l,m,f/p,169v,171,172} / she={r,m,y} o={l,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172} daiin={o,m,171} / she={r,m,y} od={x,169v,t,s,170,172} aiin={o,k,m,169v,171,172} / she={r,m,y} oda={x,t,172} iin={l,m,f/p,169v,171,172}   || set: [4 seq] sh=171q3 eod={x,t} aiin=mq3 / sh=171q3 eoda={x,t} iin=f/pq3
+line 1 (column y): best quarter q3 (38.0 bits left)
+  pdaiin       [6 seq] p={r,m} daiin={o,m,171}   || set: [28 seq] p={r,m} d={o,d,v,x,f/p,t,s,e,172} aiin=mq3 / p={r,m} da={k,169v,s,e,172} iin=f/pq3
+  oteedy       [3 seq] otee=f/pq4 dy={t,s,e}   || set: [4 seq] ot={d,y} ee={x,y} dy=sq3
+  opchedy      [22 seq] op=kq3 che={x,t,170,172} dy={t,s,e} / op=kq3 ched=170q2 y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: [99 seq] o={d,x,k,169v,t,s,171,y,e} pch=rq3 e={o,x,169v,y,e} dy=sq3 / o={d,x,k,169v,t,s,171,y,e} pch=rq3 ed=eq3 y={l,d,v,s,y} / op=kq3 ch={r,v,t} e={o,x,169v,y,e} dy=sq3 / op=kq3 ch={r,v,t} ed=eq3 y={l,d,v,s,y}
+  chap         [180 seq] ch={r,v,x,t,170,172} a={o,l,d,v,x,k,m,f/p,169v,t,s,170,171,e,172} p={r,m}   || set: [54 seq] ch={r,v,t} a={o,x,k,m,169v,t,s,e,172} p={r,m}
+  chefchy      [138 seq] ch={r,v,x,t,170,172} ef={t,e} chy=vq3 / ch={r,v,x,t,170,172} efch=tq1 y={l,d,r,v,x,k,169v,t,s,171,y,172} / che={x,t,170,172} f={v,x,t,170,e,172} chy=vq3 / che={x,t,170,172} fch={x,t} y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: (not on the wheel)
+  shddy        [3 seq] shd=eq2 dy={t,s,e}   || set: [9 seq] sh=171q3 d={o,d,v,x,f/p,t,s,e,172} dy=sq3
+  ypches       [24 seq] y={l,d,r,v,x,k,169v,t,s,171,y,172} pch=rq3 es={f/p,s}   || set: [75 seq] y={l,d,v,s,y} pch=rq3 e={o,x,169v,y,e} s={o,l,m}
+  cholpchd     [375 seq] ch={r,v,x,t,170,172} ol={v,172} pch=rq3 d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e,172} / cho=tq3 l={o,l,d,r,v,x,k,f/p,169v,t,s,170,171,e} pch=rq3 d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e,172}   || set: [27 seq] cho=tq3 l={l,k,169v} pch=rq3 d={o,d,v,x,f/p,t,s,e,172}
+  okedals      [343 seq] o={l,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172} ked={o,d,e} als=lq3 / o={l,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172} keda={o,d,e} ls=lq3 / ok={d,v,x,m,s,171} ed={o,d,170,e} als=lq3 / ok={d,v,x,m,s,171} eda={o,d,170,e} ls=lq3 / oke={m,s,171,y} d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e,172} als=lq3 / oke={m,s,171,y} da={o,l,d,k,m,169v,s,170,171,e,172} ls=lq3 / oke={m,s,171,y} dal={d,k,f/p,169v,172} s={o,l,r,v,x,m,f/p,169v,t,s,170,171,172}   || set: [25 seq] o={d,x,k,169v,t,s,171,y,e} ked=eq3 als=lq3 / o={d,x,k,169v,t,s,171,y,e} keda=eq3 ls=lq3 / ok=171q3 ed=eq3 als=lq3 / ok=171q3 eda=eq3 ls=lq3 / oke=yq3 d={o,d,v,x,f/p,t,s,e,172} als=lq3 / oke=yq3 da={k,169v,s,e,172} ls=lq3 / oke=yq3 dal={k,169v,172} s={o,l,m}
+line 2 (column o): best quarter q4 (27.5 bits left)
+  sair         [13 seq] sa={l,x,172} ir=170q2 / sai=172q4 r={o,r,x,k,m,169v,t,170,171,e,172}   || set: [4 seq] sai=172q4 r={o,r,171,e}
+  shekey       [7 seq] she={r,m,y} key=171q1 / shek=vq4 ey={r,k,171,y}   || set: [21 seq] she={r,y} ke=169vq4 y={k,t,s} / shek=vq4 e={v,f/p,169v,t,y} y={k,t,s}
+  qokeedar     [61 seq] q=lq4 oke={m,s,171,y} edar={d,172} / q=lq4 okee={m,s,y} dar={r,s,171,172} / qo=lq4 ke={o,l,m,169v,s,171,y,e} edar={d,172} / qo=lq4 kee={m,s,y,e} dar={r,s,171,172} / qok=lq4 e={o,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172} edar={d,172} / qok=lq4 ee={x,m,169v,t,170,y,172} dar={r,s,171,172}   || set: [1 seq] qok=lq4 ee=169vq4 dar=171q4
+  okal         [2 seq] okal={v,k}   || set: [2 seq] okal={v,k}
+  okedy        [12 seq] oke={m,s,171,y} dy={t,s,e}   || set: [46 seq] o={l,v,x,m,f/p,169v,t,171,y,172} ke=169vq4 dy={t,s} / ok={d,v,x} e={v,f/p,169v,t,y} dy={t,s}
+  qokeedy      [27 seq] q=lq4 okee={m,s,y} dy={t,s,e} / qo=lq4 kee={m,s,y,e} dy={t,s,e} / qok=lq4 ee={x,m,169v,t,170,y,172} dy={t,s,e}   || set: [2 seq] qok=lq4 ee=169vq4 dy={t,s}
+  qokal        [24 seq] q=lq4 okal={v,k} / qo=lq4 kal={o,v,k} / qok=lq4 al={o,l,d,x,k,f/p,169v,t,s} / qoka=dq4 l={o,l,d,r,v,x,k,f/p,169v,t,s,170,171,e}   || set: [15 seq] q=lq4 okal={v,k} / qo=lq4 kal={v,k} / qok=lq4 al={o,d,x,k,t,s} / qoka=dq4 l={o,r,x,k,f/p,t,170,171}
+  okedy        [12 seq] oke={m,s,171,y} dy={t,s,e}   || set: [46 seq] o={l,v,x,m,f/p,169v,t,171,y,172} ke=169vq4 dy={t,s} / ok={d,v,x} e={v,f/p,169v,t,y} dy={t,s}
+  qokshd       [1 seq] qok=lq4 shd=eq2   || set: [18 seq] qok=lq4 sh={r,169v,y} d={l,k,m,t,s,170}
+line 3 (column s): best quarter q3 (23.7 bits left)
+  ykshedy      [1296 seq] y={l,d,r,v,x,k,169v,t,s,171,y,172} k={o,l,d,v,x,k,m,169v,s,171,y,e} she={r,m,y} dy={t,s,e}   || set: [135 seq] y={l,d,v,s,y} k={o,169v,y} sh=171q3 e={o,x,169v,y,e} dy=sq3 / y={l,d,v,s,y} k={o,169v,y} sh=171q3 ed=eq3 y={l,d,v,s,y}
+  chady        [270 seq] ch={r,v,x,t,170,172} a={o,l,d,v,x,k,m,f/p,169v,t,s,170,171,e,172} dy={t,s,e}   || set: [27 seq] ch={r,v,t} a={o,x,k,m,169v,t,s,e,172} dy=sq3
+  cthdy        (not on the wheel)   || set: (not on the wheel)
+  qokees       [3 seq] q=lq4 okees=mq1 / qo=lq4 kees=mq1 / qok=lq4 ees={f/p,t}   || set: (not on the wheel)
+  cheeo        [39 seq] ch={r,v,x,t,170,172} eeo={x,169v,170,172} / che={x,t,170,172} eo={v,x,169v,170,172} / chee=tq1 o={l,d,r,v,x,k,m,f/p,169v,t,s,170,171,y,e,172}   || set: [3 seq] ch={r,v,t} eeo=xq3
+  okchody      [78 seq] ok={d,v,x,m,s,171} ch={r,v,x,t,170,172} ody={t,s} / ok={d,v,x,m,s,171} cho=tq3 dy={t,s,e}   || set: [3 seq] ok=171q3 ch={r,v,t} ody=sq3 / ok=171q3 cho=tq3 dy=sq3
+  chekeey      [4 seq] che={x,t,170,172} keey=yq3   || set: [15 seq] ch={r,v,t} e={o,x,169v,y,e} keey=yq3
+  chedy        [22 seq] che={x,t,170,172} dy={t,s,e} / ched=170q2 y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: [27 seq] ch={r,v,t} e={o,x,169v,y,e} dy=sq3 / ch={r,v,t} ed=eq3 y={l,d,v,s,y}
+  chckhy       (not on the wheel)   || set: (not on the wheel)
+line 4 (column sh): best quarter q4 (11.3 bits left)
+  shdy         [1 seq] shdy=eq2   || set: [6 seq] sh={r,169v,y} dy={t,s}
+  qotedy       [12 seq] q=lq4 ote={d,f/p,171} dy={t,s,e} / qo=lq4 te={d,f/p,169v,171} dy={t,s,e}   || set: [2 seq] q=lq4 ote=f/pq4 dy={t,s} / qo=lq4 te=f/pq4 dy={t,s}
+  chdy         [18 seq] ch={r,v,x,t,170,172} dy={t,s,e}   || set: (not on the wheel)
+  chedy        [22 seq] che={x,t,170,172} dy={t,s,e} / ched=170q2 y={l,d,r,v,x,k,169v,t,s,171,y,172}   || set: (not on the wheel)
+  qotedal      [20 seq] q=lq4 ote={d,f/p,171} dal={d,k,f/p,169v,172} / qo=lq4 te={d,f/p,169v,171} dal={d,k,f/p,169v,172}   || set: [1 seq] q=lq4 ote=f/pq4 dal=dq4 / qo=lq4 te=f/pq4 dal=dq4
+  chcpheor     (not on the wheel)   || set: (not on the wheel)
+  ykady        [180 seq] y={l,d,r,v,x,k,169v,t,s,171,y,172} ka={o,d,v,k,t} dy={t,s,e}   || set: [18 seq] y={k,t,s} ka={d,v,k} dy={t,s}
+  dar          [4 seq] dar={r,s,171,172}   || set: [1 seq] dar=171q4
+  qotey        [4 seq] q=lq4 otey={d,171} / qo=lq4 tey={r,y}   || set: [3 seq] q=lq4 ote=f/pq4 y={k,t,s} / qo=lq4 te=f/pq4 y={k,t,s}
+  kolar        [30 seq] kal={o,v,k} ar={d,r,x,k,m,169v,t,170,171,172}   || set: [4 seq] kal={v,k} ar={d,171}
+signs read: 80 pieces with one sign; kinds 17; entropy 3.71 bits; special 0.438; repeats 0.000; steps +-1 0.188
+  pieces: drawn 80.000, matched 80.350 +- 0.712, z -0.5
+  kinds: drawn 17.000, matched 15.260 +- 1.036, z 1.7
+  entropy: drawn 3.708, matched 3.453 +- 0.141, z 1.8
+  special: drawn 0.438, matched 0.407 +- 0.127, z 0.2
+  repeats: drawn 0.000, matched 0.083 +- 0.136, z -0.6
+  steps: drawn 0.188, matched 0.072 +- 0.057, z 2.0
+  counts: o:1 l:12 d:5 r:2 v:4 x:4 k:4 m:1 f/p:3 169v:8 t:5 s:4 170:15 171:2 y:2 e:6 172:2
+
+## reader head
+line 5 (column y): best quarter q4 (0.0 bits left)
+  qokeeody     [7 seq] q=lq4 okeeo=170q1 dy=sq4 / q=lq4 okeeod=170q1 y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  qokeody      [78 seq] q=lq4 oke={m,170,171,y} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4 / qo=lq4 ke=eq3 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4 / qok=dq4 e=sq1 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: (not on the wheel)
+  qokeody      [78 seq] q=lq4 oke={m,170,171,y} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4 / qo=lq4 ke=eq3 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4 / qok=dq4 e=sq1 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: (not on the wheel)
+  qokar        [1 seq] qokar=rq4   || set: [1 seq] qokar=rq4
+  sheky        [1 seq] sheky=kq4   || set: [1 seq] sheky=kq4
+  qokeeody     [7 seq] q=lq4 okeeo=170q1 dy=sq4 / q=lq4 okeeod=170q1 y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  okedy        [4 seq] oke={m,170,171,y} dy=sq4   || set: (not on the wheel)
+  kodary       [910 seq] k={o,169v,171,y,e} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dar={171,172} y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+line 6 (column d): best quarter q3 (12.8 bits left)
+  ykeeody      [91 seq] y={v,x,169v,t,s,171,y} ke=eq3 e=sq1 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: (not on the wheel)
+  choekeey     [182 seq] ch={170,172} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} e=sq1 ke=eq3 e=sq1 y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  okeody       [52 seq] oke={m,170,171,y} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: [24 seq] oke=yq3 o={d,k,171,y} d={o,d,v,x,f/p,e} y=vq3
+  chekeody     [26 seq] che={o,170} ke=eq3 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: [24 seq] che=oq3 ke=eq3 o={d,k,171,y} d={o,d,v,x,f/p,e} y=vq3
+  qokeey       [1 seq] q=lq4 okeey=yq3   || set: (not on the wheel)
+  dyky         [35 seq] dy=sq4 k={o,169v,171,y,e} y={v,x,169v,t,s,171,y}   || set: [12 seq] d={o,d,v,x,f/p,e} y=vq3 k={169v,y} y=vq3
+  chctho       (not on the wheel)   || set: (not on the wheel)
+  rotaiin      [50 seq] r={o,r,x,k,171} ot={d,f/p,s,171,y} aiin={m,169v}   || set: (not on the wheel)
+line 7 (column o): best quarter q1 (11.9 bits left)
+  dsheol       [3354 seq] d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e} she={v,f/p,y} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} l={l,r,f/p,s,171,e} / dsh=eq2 e=sq1 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} l={l,r,f/p,s,171,e}   || set: [144 seq] d={o,169v,t,y} she=f/pq1 o={d,v,m,f/p,169v,s,171,y,172} l={l,s,171,e}
+  okaiin       [12 seq] ok={v,k,m,s,171,y} aiin={m,169v}   || set: [3 seq] ok={m,s,171} aiin=mq1
+  sheodaiin    [78 seq] she={v,f/p,y} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} daiin={l,m}   || set: [9 seq] she=f/pq1 o={d,v,m,f/p,169v,s,171,y,172} daiin=lq1
+line 1 (column y): best quarter q3 (7.8 bits left)
+  pdaiin       [2 seq] p=rq3 daiin={l,m}   || set: (not on the wheel)
+  oteedy       [1 seq] otee=169vq4 dy=sq4   || set: (not on the wheel)
+  opchedy      [8 seq] op=mq3 che={o,170} dy=sq4 / op=mq3 ched=170q2 y={v,x,169v,t,s,171,y}   || set: [6 seq] op=mq3 che=oq3 d={o,d,v,x,f/p,e} y=vq3
+  chap         [8 seq] ch={170,172} a={x,k,m,f/p} p=rq3   || set: (not on the wheel)
+  chefchy      [56 seq] che={o,170} f={170,172} ch={170,172} y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  shddy        [120 seq] sh={d,r,m,169v,171,y} d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e} dy=sq4 / sh={d,r,m,169v,171,y} dd=mq2 y={v,x,169v,t,s,171,y}   || set: [36 seq] sh=171q3 d={o,d,v,x,f/p,e} d={o,d,v,x,f/p,e} y=vq3
+  ypches       [189 seq] y={v,x,169v,t,s,171,y} p=rq3 che={o,170} s={o,l,r,x,169v,t,170,171,172} / y={v,x,169v,t,s,171,y} pch=rq3 e=sq1 s={o,l,r,x,169v,t,170,171,172}   || set: [1 seq] y=vq3 p=rq3 che=oq3 s=oq3
+  cholpchd     [2184 seq] ch={170,172} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} l={l,r,f/p,s,171,e} pch=rq3 d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e}   || set: (not on the wheel)
+  okedals      [72 seq] oke={m,170,171,y} dal={r,169v} s={o,l,r,x,169v,t,170,171,172}   || set: [1 seq] oke=yq3 dal=169vq3 s=oq3
+line 2 (column o): best quarter q1 (13.1 bits left)
+  sair         [5 seq] sai=172q4 r={o,r,x,k,171}   || set: [5 seq] s={l,r,169v,170,171} ai=kq1 r=rq1
+  shekey       [28 seq] she={v,f/p,y} ke=eq3 y={v,x,169v,t,s,171,y} / shek=xq4 e=sq1 y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  qokeedar     [6 seq] q=lq4 okee={f/p,170,y} dar={171,172}   || set: (not on the wheel)
+  okal         [2 seq] okal={x,k}   || set: [12 seq] ok={m,s,171} a=kq1 l={l,s,171,e}
+  okedy        [4 seq] oke={m,170,171,y} dy=sq4   || set: [12 seq] oke={m,170,171} d={o,169v,t,y} y=yq1
+  qokeedy      [3 seq] q=lq4 okee={f/p,170,y} dy=sq4   || set: (not on the wheel)
+  qokal        [8 seq] q=lq4 okal={x,k} / qoka=dq4 l={l,r,f/p,s,171,e}   || set: (not on the wheel)
+  okedy        [4 seq] oke={m,170,171,y} dy=sq4   || set: [12 seq] oke={m,170,171} d={o,169v,t,y} y=yq1
+  qokshd       [84 seq] qok=dq4 sh={d,r,m,169v,171,y} d={o,l,d,v,x,k,m,f/p,169v,t,s,170,y,e}   || set: (not on the wheel)
+line 3 (column s): best quarter q2 (18.1 bits left)
+  ykshedy      [105 seq] y={v,x,169v,t,s,171,y} k={o,169v,171,y,e} she={v,f/p,y} dy=sq4   || set: (not on the wheel)
+  chady        [8 seq] ch={170,172} a={x,k,m,f/p} dy=sq4   || set: [80 seq] ch={170,172} a={m,f/p} d={l,m,170,e} y={x,169v,t,s,171}
+  cthdy        (not on the wheel)   || set: (not on the wheel)
+  qokees       [1 seq] q=lq4 okees=f/pq1   || set: (not on the wheel)
+  cheeo        [26 seq] che={o,170} e=sq1 o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172}   || set: (not on the wheel)
+  okchody      [156 seq] ok={v,k,m,s,171,y} ch={170,172} o={d,r,v,x,k,m,f/p,169v,t,s,171,y,172} dy=sq4   || set: [720 seq] o={r,s,171} k={o,e} ch={170,172} o={r,s,171} d={l,m,170,e} y={x,169v,t,s,171}
+  chekeey      [14 seq] che={o,170} ke=eq3 e=sq1 y={v,x,169v,t,s,171,y}   || set: (not on the wheel)
+  chedy        [8 seq] che={o,170} dy=sq4 / ched=170q2 y={v,x,169v,t,s,171,y}   || set: [5 seq] ched=170q2 y={x,169v,t,s,171}
+  chckhy       (not on the wheel)   || set: (not on the wheel)
+line 4 (column sh): best quarter q2 (29.3 bits left)
+  shdy         [6 seq] sh={d,r,m,169v,171,y} dy=sq4   || set: [20 seq] sh=dq2 d={l,m,170,e} y={x,169v,t,s,171}
+  qotedy       [4 seq] q=lq4 ote={r,f/p,y} dy=sq4 / qo=lq4 te=169vq3 dy=sq4   || set: (not on the wheel)
+  chdy         [2 seq] ch={170,172} dy=sq4   || set: [40 seq] ch={170,172} d={l,m,170,e} y={x,169v,t,s,171}
+  chedy        [8 seq] che={o,170} dy=sq4 / ched=170q2 y={v,x,169v,t,s,171,y}   || set: [5 seq] ched=170q2 y={x,169v,t,s,171}
+  qotedal      [8 seq] q=lq4 ote={r,f/p,y} dal={r,169v} / qo=lq4 te=169vq3 dal={r,169v}   || set: (not on the wheel)
+  chcpheor     (not on the wheel)   || set: (not on the wheel)
+  ykady        [7 seq] y={v,x,169v,t,s,171,y} ka=tq3 dy=sq4   || set: [400 seq] y={x,169v,t,s,171} k={o,e} a={m,f/p} d={l,m,170,e} y={x,169v,t,s,171}
+  dar          [2 seq] dar={171,172}   || set: [10 seq] d={l,m,170,e} ar={m,169v} / da=170q2 r={o,x}
+  qotey        [2 seq] q=lq4 otey={r,y}   || set: (not on the wheel)
+  kolar        [18 seq] ka=tq3 l={l,r,f/p,s,171,e} ar={k,m,169v}   || set: [40 seq] k={o,e} o={r,s,171} l={r,e} ar={m,169v} / k={o,e} a={m,f/p} l={r,e} ar={m,169v}
+signs read: 154 pieces with one sign; kinds 15; entropy 2.78 bits; special 0.110; repeats 0.120; steps +-1 0.160
+  pieces: drawn 154.000, matched 156.110 +- 5.067, z -0.4
+  kinds: drawn 15.000, matched 15.150 +- 1.152, z -0.1
+  entropy: drawn 2.781, matched 2.881 +- 0.149, z -0.7
+  special: drawn 0.110, matched 0.434 +- 0.204, z -1.6
+  repeats: drawn 0.120, matched 0.096 +- 0.067, z 0.4
+  steps: drawn 0.160, matched 0.116 +- 0.087, z 0.5
+  counts: l:14 d:13 r:6 v:1 x:3 k:1 f/p:5 169v:5 t:8 s:73 170:2 171:2 y:3 e:14 172:4
+
+## reader tail
+line 5 (column y): best quarter q4 (3.0 bits left)
+  qokeeody     (not on the wheel)   || set: (not on the wheel)
+  qokeody      (not on the wheel)   || set: (not on the wheel)
+  qokeody      (not on the wheel)   || set: (not on the wheel)
+  qokar        [1 seq] qokar=lq4   || set: [1 seq] qokar=lq4
+  sheky        [1 seq] sheky=rq4   || set: [1 seq] sheky=rq4
+  qokeeody     (not on the wheel)   || set: (not on the wheel)
+  okedy        [63 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} e=sq1 dy={t,s,e}   || set: (not on the wheel)
+  kodary       [30 seq] k={o,171,e} odar=tq3 y={l,d,r,v,k,t,s,171,y,172}   || set: [8 seq] k=171q4 o={f/p,171,y,172} d=mq4 ar=dq4 y={k,t}
+line 6 (column d): best quarter q4 (3.0 bits left)
+  ykeeody      [130 seq] y={l,d,r,v,k,t,s,171,y,172} k={o,171,e} eeody=f/pq4 / y={l,d,r,v,k,t,s,171,y,172} keeod=sq1 y={l,d,r,v,k,t,s,171,y,172}   || set: [2 seq] y={k,t} k=171q4 eeody=f/pq4
+  choekeey     (not on the wheel)   || set: (not on the wheel)
+  okeody       [21 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} eody=169vq4   || set: [4 seq] o={f/p,171,y,172} k=171q4 eody=169vq4
+  chekeody     (not on the wheel)   || set: (not on the wheel)
+  qokeey       (not on the wheel)   || set: (not on the wheel)
+  dyky         [3 seq] dy={t,s,e} ky=xq4   || set: [1 seq] dy=tq4 ky=xq4
+  chctho       (not on the wheel)   || set: (not on the wheel)
+  rotaiin      [6 seq] ro=171q4 t=yq2 aiin={o,k,m,f/p,171,172}   || set: (not on the wheel)
+line 7 (column o): best quarter q2 (1.0 bits left)
+  dsheol       [12 seq] d={d,x,m,169v,t,170} sh={d,171} eol=172q1   || set: (not on the wheel)
+  okaiin       [126 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} aiin={o,k,m,f/p,171,172}   || set: [2 seq] o=sq2 k={o,e} aiin=171q2
+  sheodaiin    [12 seq] sh={d,171} eod=170q1 aiin={o,k,m,f/p,171,172}   || set: (not on the wheel)
+line 1 (column y): best quarter q3 (1.0 bits left)
+  pdaiin       (not on the wheel)   || set: (not on the wheel)
+  oteedy       [21 seq] o={f/p,169v,s,171,y,e,172} t=yq2 e=sq1 e=sq1 dy={t,s,e}   || set: (not on the wheel)
+  opchedy      (not on the wheel)   || set: (not on the wheel)
+  chap         (not on the wheel)   || set: (not on the wheel)
+  chefchy      (not on the wheel)   || set: (not on the wheel)
+  shddy        [36 seq] sh={d,171} d={d,x,m,169v,t,170} dy={t,s,e}   || set: [2 seq] sh=171q3 d={d,x} dy=sq3
+  ypches       (not on the wheel)   || set: (not on the wheel)
+  cholpchd     (not on the wheel)   || set: (not on the wheel)
+  okedals      [1239 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} e=sq1 d={d,x,m,169v,t,170} als=oq3 / o={f/p,169v,s,171,y,e,172} k={o,171,e} e=sq1 dal={l,x,m,f/p,172} s={o,l,v,x,m,f/p,169v,t,s,170,171}   || set: (not on the wheel)
+line 2 (column o): best quarter q2,q4 (1.0 bits left)
+  sair         [11 seq] s={o,l,v,x,m,f/p,169v,t,s,170,171} a=xq3 ir=170q2   || set: (not on the wheel)
+  shekey       [2 seq] sh={d,171} e=sq1 key=171q1   || set: (not on the wheel)
+  qokeedar     (not on the wheel)   || set: (not on the wheel)
+  okal         [2 seq] okal={v,x}   || set: [2 seq] o=sq2 k={o,e} al=f/pq2
+  okedy        [63 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} e=sq1 dy={t,s,e}   || set: (not on the wheel)
+  qokeedy      (not on the wheel)   || set: (not on the wheel)
+  qokal        (not on the wheel)   || set: (not on the wheel)
+  okedy        [63 seq] o={f/p,169v,s,171,y,e,172} k={o,171,e} e=sq1 dy={t,s,e}   || set: (not on the wheel)
+  qokshd       (not on the wheel)   || set: (not on the wheel)
+line 3 (column s): best quarter q1,q2,q3,q4 (0.0 bits left)
+  ykshedy      [180 seq] y={l,d,r,v,k,t,s,171,y,172} k={o,171,e} sh={d,171} e=sq1 dy={t,s,e}   || set: (not on the wheel)
+  chady        (not on the wheel)   || set: (not on the wheel)
+  cthdy        (not on the wheel)   || set: (not on the wheel)
+  qokees       (not on the wheel)   || set: (not on the wheel)
+  cheeo        (not on the wheel)   || set: (not on the wheel)
+  okchody      (not on the wheel)   || set: (not on the wheel)
+  chekeey      (not on the wheel)   || set: (not on the wheel)
+  chedy        (not on the wheel)   || set: (not on the wheel)
+  chckhy       (not on the wheel)   || set: (not on the wheel)
+line 4 (column sh): best quarter q2 (3.6 bits left)
+  shdy         [1 seq] shdy=eq2   || set: [1 seq] shdy=eq2
+  qotedy       (not on the wheel)   || set: (not on the wheel)
+  chdy         (not on the wheel)   || set: (not on the wheel)
+  chedy        (not on the wheel)   || set: (not on the wheel)
+  qotedal      (not on the wheel)   || set: (not on the wheel)
+  chcpheor     (not on the wheel)   || set: (not on the wheel)
+  ykady        [90 seq] y={l,d,r,v,k,t,s,171,y,172} k={o,171,e} a=xq3 dy={t,s,e}   || set: (not on the wheel)
+  dar          [3 seq] dar={d,t,e}   || set: [1 seq] dar=dq2
+  qotey        (not on the wheel)   || set: (not on the wheel)
+  kolar        [12 seq] kal={v,k} ar={d,x,k,f/p,s,172}   || set: [12 seq] k={o,e} ol=vq2 ar={d,x,f/p} / k={o,e} al=f/pq2 ar={d,x,f/p}
+signs read: 142 pieces with one sign; kinds 13; entropy 2.99 bits; special 0.423; repeats 0.258; steps +-1 0.097
+  pieces: drawn 142.000, matched 142.660 +- 4.889, z -0.1
+  kinds: drawn 13.000, matched 14.760 +- 1.132, z -1.6
+  entropy: drawn 2.986, matched 3.152 +- 0.141, z -1.2
+  special: drawn 0.423, matched 0.483 +- 0.160, z -0.4
+  repeats: drawn 0.258, matched 0.199 +- 0.065, z 0.9
+  steps: drawn 0.097, matched 0.097 +- 0.098, z -0.0
+  counts: l:4 d:4 r:2 x:24 m:2 169v:8 t:4 s:50 170:16 171:4 y:12 e:4 172:8
