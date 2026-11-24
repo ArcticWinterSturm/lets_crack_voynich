@@ -1,0 +1,9 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+manuscript: after an l that ends a longer piece no space in 0.348 of 4029 places; the plant leaves the space out after a finished item ending in l in that share
+text | gaps | spaces | precision | recall | words whole | - || the pair rule's commonest mistakes
+manuscript (these signs)                     |  149432 |  29723 | 0.845 | 0.867 | 0.683 of 34500 | 0.56 of 2430
+   extra l|ch 709, extra r|a 571, missed y|k 568, extra l|o 496, extra l|d 408, missed l|k 357, extra r|o 322, extra y|t 298, extra l|sh 292, missed s|a 271, missed y|t 244, extra y|ch 224
+plant, a space after every finished item     |  127307 |  31041 | 0.925 | 0.900 | 0.791 of 35002 | -
+   missed l|k 514, extra r|o 500, missed y|t 453, extra r|a 426, missed o|l 419, extra y|d 374, missed o|t 192, missed o|d 189, missed o|k 180, missed o|r 164, extra s|o 150, extra d|o 137
+plant, after ...l left out in 0.35           |  135636 |  30795 | 0.859 | 0.906 | 0.751 of 35005 | -
+   extra r|o 525, extra l|ch 503, extra r|a 463, missed o|l 446, extra l|o 445, extra y|d 401, missed l|k 345, extra l|d 332, extra l|sh 266, extra y|t 260, missed y|t 242, missed o|d 201

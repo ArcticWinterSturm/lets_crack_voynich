@@ -1,0 +1,37 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+6861 types, 2153 written at least 2 times (the words of the book here)
+kind | cuts (tokens) | both halves words | (a) the same words cut elsewhere | (c) two words of the page glued, cut alike
+al  |   503 |   441 (0.877) | 0.398 of 503 | 0.764 of 1586
+ol  |  1104 |   992 (0.899) | 0.355 of 1104 | 0.801 of 2836
+l   |   876 |   781 (0.892) | 0.272 of 834 | 0.646 of 308
+ar  |   164 |   121 (0.738) | 0.402 of 164 | 0.758 of 1619
+r   |   295 |   238 (0.807) | 0.235 of 281 | 0.741 of 1912
+s   |   282 |   161 (0.571) | 0.090 of 244 | 0.643 of 824
+y   |  1155 |   970 (0.840) | 0.224 of 1142 | 0.745 of 12189
+
+the 20 commonest words with l in the middle that fall at the joint into two words of the book (word = first + second: tokens; first, second as words)
+  lchedy = l + chedy: 116; 164, 493
+  lchey = l + chey: 49; 164, 335
+  olaiin = ol + aiin: 43; 527, 451
+  lshedy = l + shedy: 40; 164, 422
+  lor = l + or: 38; 164, 363
+  lol = l + ol: 37; 164, 527
+  olchedy = ol + chedy: 36; 527, 493
+  olor = ol + or: 27; 527, 363
+  oldy = ol + dy: 27; 527, 235
+  olchey = ol + chey: 25; 527, 335
+  ldy = l + dy: 24; 164, 235
+  olshedy = ol + shedy: 22; 527, 422
+  lo = l + o: 20; 164, 143
+  lchdy = l + chdy: 18; 164, 137
+  daldy = dal + dy: 17; 206, 235
+  lshey = l + shey: 16; 164, 260
+  olol = ol + ol: 15; 527, 527
+  olshey = ol + shey: 13; 527, 260
+  laiin = l + aiin: 13; 164, 451
+  lcheey = l + cheey: 13; 164, 172
+after l (al, ol, l): 958 types (2214 tokens) fall into two words of the book; as types of their own they would go: 6861 -> 5903 types (0.140)
+after r: 144 types, 238 tokens
+after ar: 64 types, 121 tokens
+after s: 86 types, 161 tokens
+after y: 374 types, 970 tokens

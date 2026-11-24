@@ -13,7 +13,7 @@ commit = "viz git log"
 verdikt = "spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy"
 vysledek = "Dvojice spojů stojí jinde přes mezeru v 0,607 (dvojice uvnitř položky 0,053); falešné mezery pravidla dvojic jsou ze 70 % na spojích (míra 0,223 proti 0,014). Tabulka po znaku ve spoji proti švu 0,548; nula 1 0,571 (0,546 až 0,597, 1 z 20 tak blízko), nula 2 0,731 (0 z 20), nula 3 0,623 (0 z 20); po `l` 0,25, po `y` 0,64 (`k` 0,54 ve spoji, `q` 0,28 ve švu). Mezera za dokončenou položkou 0,739 / 0,879 bez učení; kola ze slov knihy 0,720 (0,630 až 0,813) / 0,859 (0,808 až 0,942), aspoň tak vysoko 5 a 8 z 20; kola se zamíchanými znaky 0,15 až 0,31 / 0,26 až 0,36; pravidlo dvojic 0,845 / 0,867. Za `l al r s ar` (16 926 míst): znak 0,905 bitu, se znakem za ním 0,798, s druhem kusu navíc 0,748; s druhem kusu z falešného kola 0,728 až 0,786."
 fakta = []
-soubory = ["joints_pairs_run.txt", "joints_ends_run.txt", "joints_show_run.txt", "joints_plant_run.txt", "joints_matched_run.txt"]
+soubory = ["joints_pairs_run.txt", "joints_ends_run.txt", "joints_show_run.txt", "joints_plant_run.txt", "joints_matched_run.txt", "l_cut_run.txt", "l_apart_run.txt", "l_plant_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka vlákna b0 (worktree `zdi_1124`), 24. 11. 2026; FAKTA zapíše agentka kola"
 ```
@@ -81,6 +81,37 @@ Kusy a jejich položky: `qok` (`qokar`), `eeody` / `eody` (konec `oteeody`), `ok
 
 **Anomálie a nová hypotéza.** Model „mezera za dokončenou položkou“ vysvětlí rukopis až na dvě místa, a ta jsou opačná: (a) za `l`, které končí položku (`okal`, `ofol`, `dal`), rukopis mezeru v 35 až 40 % nenapíše, a co po něm následuje, má tabulku švu (vzdálenost 0,25): `olchedy`, `dalchedy`, `qokalchedy` jsou dvě slova napsaná bez mezery, spoj po `l` je nezapsaná mezera; (b) `y` před vysokým znakem (`ykeody`) je naopak spoj, který švem není (0,64; `k` místo `q`/`o`): `y` vpředu stojí na místě předpony `o`/`qo`, je to začátek slova, ne konec předchozího. Hypotéza k měření: rozříznout rukopis na spojích po `l` a ověřit, že obě půlky jsou slova knihy tak často jako slova sama (a po `y` ne); a zasazený text, který za `…l` mezeru vynechá s podílem rukopisu, musí dostat tvar selhání `l|ch`, `l|o`, `l|d`.
 
+**5. Slovo s `l` uprostřed: dvě slova bez mezery?** (sonda `l_joints.py`; slovo knihy = typ psaný jako slovo aspoň dvakrát, 2 153 z 6 861 typů)
+
+Řez na prvním spoji daného druhu (`l_cut_run.txt`; podíl řezů, kde jsou obě půlky slova knihy):
+
+| za | řezů | obě půlky slova | (a) totéž slovo řezané jinde | (c) dvě slova stránky slepená, řezaná stejně |
+|---|---|---|---|---|
+| `al` | 503 | 0,877 | 0,398 | 0,764 |
+| `ol` | 1 104 | 0,899 | 0,355 | 0,801 |
+| `l` (jiné) | 876 | 0,892 | 0,272 | 0,646 |
+| `ar` | 164 | 0,738 | 0,402 | 0,758 |
+| `r` | 295 | 0,807 | 0,235 | 0,741 |
+| `s` | 282 | 0,571 | 0,090 | 0,643 |
+| `y` | 1 155 | 0,840 | 0,224 | 0,745 |
+
+Po `l` se slovo na spoji rozpadne na dvě slova knihy v 0,88 až 0,90, víc než totéž slovo řezané jinde (0,27 až 0,40) a víc než opravdu slepená dvě slova téže stránky (0,65 až 0,80). Moje předpověď „po `y` ne“ padla: po `y` je to 0,84, takže samotný rozpad na dvě slova `l` od `y` neodliší (slova rukopisu jsou skladebná, spoj leží na hranici kusů obecně). Nejčastější: `lchedy` = `l` + `chedy` 116, `lchey` = `l` + `chey` 49, `olaiin` = `ol` + `aiin` 43, `lshedy` 40, `lor` 38, `lol` 37, `olchedy` = `ol` + `chedy` 36, `olor` 27, `oldy` 27, `olchey` 25, `ldy` 24, `olshedy` 22, `lo` 20, `lchdy` 18, `daldy` = `dal` + `dy` 17, `lshey` 16, `olol` 15, `olshey` 13, `laiin` 13, `lcheey` 13. Po `al`, `ol`, `l` se tak rozpadne 958 typů (2 214 slov): jako samostatné typy by zmizely, 6 861 → 5 903 typů (−14 %); slov by přibylo 2 214 (+6 %). Po `r` 144 typů, po `ar` 64, po `s` 86, po `y` 374.
+
+Slepeno proti vedle sebe (`l_apart_run.txt`; 957 párů slov knihy, jejichž slepený tvar po `l` kniha píše): slepeno 2 190, vedle sebe s mezerou 771 (0,740 slepeno). Podle místa v řádku: první slovo 0,760, uprostřed 0,701, poslední slovo 0,848. Podle ruky: 1 0,644, 2 0,715, 3 0,820, 5 0,831; jazyk A 0,691, B 0,755. Páry: `l chedy` 116 : 11, `ol chedy` 36 : 22, `ol shedy` 22 : 24, `qol chedy` 11 : 15, `ol cheey` 11 : 11, `chol daiin` 3 : 33. Každá mezera po znaku na dvojici, kterou text píše uvnitř slova i přes mezeru, podíl bez mezery po pětinách řádku (podle znaků):
+
+| po | 1. | 2. | 3. | 4. | 5. pětina |
+|---|---|---|---|---|---|
+| `l` | 0,446 | 0,380 | 0,386 | 0,416 | 0,632 |
+| `r` | 0,185 | 0,134 | 0,177 | 0,188 | 0,424 |
+| `y` | 0,310 | 0,077 | 0,088 | 0,083 | 0,128 |
+| všechny | 0,806 | 0,742 | 0,744 | 0,745 | 0,792 |
+
+Slévání po `l` a `r` přibývá ke konci řádku (0,38 až 0,42 uprostřed, 0,63 v poslední pětině; po `r` 0,13 až 0,19 → 0,42) a liší se po rukách: to je písařovo místo a zvyk, ne postup. Uprostřed řádku ale `l` mezeru vynechá i tak ve 38 až 42 %. Po `y` je slepení na začátku řádku (0,31, `y` jako předpona prvního slova) a jinde nízké.
+
+Zasazený text (`l_plant_run.txt`): kusy s mezerou za dokončenou položkou, za položkou končící na `l` mezera vynechaná v podílu rukopisu (0,348 z 4 029 míst za `l`, které končí delší kus): pravidlo dvojic 0,859 / 0,906 / 0,751 (bez vynechání 0,925 / 0,900 / 0,791; rukopis 0,845 / 0,867 / 0,683) a nejčastější chyby falešná `l|ch` 503, `l|o` 445, `l|d` 332, `l|sh` 266 jako v rukopisu (709, 496, 408, 292). Tvar selhání po `l` tím je vysvětlený; zůstává vynechaná mezera `y|k` (rukopis 568, zasazený text žádná), tj. `y` na konci slova před slovem začínajícím `k`.
+
+**Verdikt 5.** Slovo s `l` uprostřed jsou dvě slova bez mezery: platí (rozpad na dvě slova knihy 0,88 až 0,90, tabulka po `l` jako šev 0,25, týž pár psaný i s mezerou, slévání přibývá ke konci řádku a liší se rukou, zasazený text s vynecháním dá tvar selhání rukopisu). Rozpad na dvě slova sám `l` od `y` neodliší, rozhoduje šev a místo v řádku. Pro počet slov: o 2 214 slov víc a o 958 typů (14 %) míň; jednotka opisu je kus kola a mezera za `l` je písařova (nepovinná), ne krok postupu.
+
 **Meze.** Jedno rozsekání (nejméně kusů, pak nejdelší, `windows.fewest` přes celý proud) ze všech možných; „dokončená položka“ = kus, který je koncem nějaké položky o dvou a víc znacích kdekoli na kole, ne nutně té, ze které ho písař vzal. Rodina `a` po písmenech, `al` / `ar` rozlišené podle `a` před `l` / `r`. Vzdálenost tabulek je popis; nula 1 dělí od skutečnosti jen 0,023. Zasazený text bere kusy a jejich pořadí z rukopisu (řetěz dvojic), takže dědí jeho tvar; je to kontrola míry, ne model písaře. Bez kanonu: znaky `joints.signs_of`, ne jednotky `box.sources`, aby se dalo měřit proti I344 a `windows`.
 
-**Soubory.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (kolo `matched`); sonda `workbench/b0/2026-11-24_zdi/joint_spaces.py`, pouštěná z `data/`.
+**Soubory.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (kolo `matched`), `l_cut_run.txt`, `l_apart_run.txt`, `l_plant_run.txt` (5); sondy `workbench/b0/2026-11-24_zdi/joint_spaces.py` a `l_joints.py`, pouštěné z `data/`.
