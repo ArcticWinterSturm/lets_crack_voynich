@@ -1,0 +1,4 @@
+# quarter of the one-place pieces of f66r (occurrence-weighted), drawn against 100 seeds dealt matched
+mid 193 occurrences q1 0.18 (dealt 0.26 +- 0.11, dealt>=drawn 71) q2 0.12 (dealt 0.15 +- 0.08, dealt>=drawn 55) q3 0.25 (dealt 0.24 +- 0.11, dealt>=drawn 42) q4 0.45 (dealt 0.35 +- 0.13, dealt>=drawn 26)
+head 229 occurrences q1 0.15 (dealt 0.24 +- 0.15, dealt>=drawn 60) q2 0.06 (dealt 0.19 +- 0.13, dealt>=drawn 93) q3 0.20 (dealt 0.26 +- 0.15, dealt>=drawn 58) q4 0.58 (dealt 0.31 +- 0.18, dealt>=drawn 9)
+tail 154 occurrences q1 0.46 (dealt 0.30 +- 0.14, dealt>=drawn 20) q2 0.18 (dealt 0.25 +- 0.14, dealt>=drawn 58) q3 0.20 (dealt 0.18 +- 0.10, dealt>=drawn 31) q4 0.16 (dealt 0.27 +- 0.11, dealt>=drawn 91)
