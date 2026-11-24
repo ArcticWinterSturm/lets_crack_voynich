@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, sho
 commit = "viz git log"
 verdikt = "ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy"
 vysledek = "ruce šev 0,144 / 0,261 / 0,253, návaznost 0,056 / 0,127 / 0,077, H typu 9,81 / 9,22 / 10,14, délka 3,53 / 3,88 / 3,94, H(hlava | stav) 3,25 / 2,99 / 3,08; vazba naučená: šev 0,15 až 0,22, s obsahem slova 12,1 bitu a návaznost ~0,00, s obsahem slabiky 10,7 až 10,9 bitu a návaznost 0,05 až 0,07; deterministická vazba šev 0,64 až 1,59 (6× knihy); nejbližší člen šev 0,181, návaznost 0,060, 10,91 bitu, délka 3,71, slova z mezer 0,769, lavice 0,243 / 0,105 / 0,040; obsah na slovo odhadem H typu − H(hlava | stav) = 6,6 / 6,2 / 7,1 bitu"
-fakta = []
+fakta = ["I389"]
 soubory = ["members_run.txt", "content_run.txt", "show_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree meze_1124), 24. 11. 2026"
