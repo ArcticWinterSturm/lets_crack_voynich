@@ -39,6 +39,6 @@ vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 **Meze:**
 - Kacířka hypotézu zformovala na jazyce A; B je tím pádem nezávislejší zkouška a tam neprošla.
 - Síla na polovičním efektu (plant s polovinou běhů oříznutých) je malá: p 0,21 v mediánu (post hoc řádek), takže „slabé“ v B není „ne“.
-- Výpočet na ZL kromě jeho čtyř stránek (f49v, f58r, f66r, f85r1; f58r je zatím ZL).
+- Výpočet na ZL kromě jeho čtyř stránek (f49v, f58r, f66r, f85r1), které jdou v jeho čtení. Hypotéza vznikla na celém A včetně f58r a f49v, takže text, který by neviděla, v A není; neviděný je jen B.
 
 **Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `e_placeholder_run.txt` (registrace, kontrola, všechny varianty, sousedé, ukázka), `e_placeholder_v1_run.txt` (první registrace, neprošlý negativ), `e_breaks_run.txt` (zlomy).
