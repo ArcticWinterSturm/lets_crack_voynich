@@ -1,0 +1,24 @@
+quarters start at (308.55, 46.25, 135.2, 219.85); zero of the row 308.55
+
+######## rings (1, 3): 8 items, 6 with f, 2 with p
+   r1:soefchees@3 q1, r1:defo@33 q1, r1:f@39 q1, r1:ofol@64 q2, r1:pchchy@152 q3, r1:opaiin@170 q3, r3:ofchey@336 q1, r3:yf@71 q2
+   row halves (f q1-2, p q3-4): drawn wheel 8 of 8
+   halves turned a quarter (f q2-3, p q4-1): drawn wheel 2 of 8
+   matched across rings         row halves (f q1-2, p q3-4)                all 8: 0.0132; >= drawn (8): 0.0132; {2: 86, 3: 427, 4: 1042, 5: 1233, 6: 875, 7: 284, 8: 53}
+   matched across rings         halves turned a quarter (f q2-3, p q4-1)   all 8: 0.0000; >= drawn (2): 0.8852; {0: 65, 1: 394, 2: 912, 3: 1212, 4: 912, 5: 391, 6: 102, 7: 12}
+   permuted within each ring    row halves (f q1-2, p q3-4)                all 8: 0.0067; >= drawn (8): 0.0067; {0: 7, 1: 66, 2: 307, 3: 722, 4: 1084, 5: 1013, 6: 591, 7: 183, 8: 27}
+   permuted within each ring    halves turned a quarter (f q2-3, p q4-1)   all 8: 0.0027; >= drawn (2): 0.9567; {0: 18, 1: 155, 2: 539, 3: 985, 4: 1079, 5: 781, 6: 350, 7: 82, 8: 11}
+   each ring turned at random   row halves (f q1-2, p q3-4)                all 8: 0.0645; >= drawn (8): 0.0645; {0: 214, 1: 641, 2: 554, 3: 341, 4: 435, 5: 373, 6: 535, 7: 649, 8: 258}
+   each ring turned at random   halves turned a quarter (f q2-3, p q4-1)   all 8: 0.0512; >= drawn (2): 0.7873; {0: 250, 1: 601, 2: 510, 3: 422, 4: 469, 5: 341, 6: 547, 7: 655, 8: 205}
+
+######## rings (1, 3, 4): 9 items, 7 with f, 2 with p
+   r1:soefchees@3 q1, r1:defo@33 q1, r1:f@39 q1, r1:ofol@64 q2, r1:pchchy@152 q3, r1:opaiin@170 q3, r3:ofchey@336 q1, r3:yf@71 q2, r4:f@17 q1
+   row halves (f q1-2, p q3-4): drawn wheel 9 of 9
+   halves turned a quarter (f q2-3, p q4-1): drawn wheel 2 of 9
+   matched across rings         row halves (f q1-2, p q3-4)                all 9: 0.0075; >= drawn (9): 0.0075; {1: 5, 2: 47, 3: 228, 4: 676, 5: 1087, 6: 1043, 7: 625, 8: 259, 9: 30}
+   matched across rings         halves turned a quarter (f q2-3, p q4-1)   all 9: 0.0000; >= drawn (2): 0.9505; {0: 22, 1: 176, 2: 595, 3: 1014, 4: 1095, 5: 758, 6: 278, 7: 60, 8: 2}
+   permuted within each ring    row halves (f q1-2, p q3-4)                all 9: 0.0030; >= drawn (9): 0.0030; {0: 2, 1: 36, 2: 155, 3: 459, 4: 869, 5: 1063, 6: 843, 7: 436, 8: 125, 9: 12}
+   permuted within each ring    halves turned a quarter (f q2-3, p q4-1)   all 9: 0.0018; >= drawn (2): 0.9780; {0: 10, 1: 78, 2: 350, 3: 750, 4: 1025, 5: 939, 6: 577, 7: 219, 8: 45, 9: 7}
+   each ring turned at random   row halves (f q1-2, p q3-4)                all 9: 0.0340; >= drawn (9): 0.0340; {0: 97, 1: 412, 2: 599, 3: 488, 4: 365, 5: 412, 6: 466, 7: 580, 8: 445, 9: 136}
+   each ring turned at random   halves turned a quarter (f q2-3, p q4-1)   all 9: 0.0245; >= drawn (2): 0.8618; {0: 111, 1: 442, 2: 554, 3: 467, 4: 441, 5: 409, 6: 465, 7: 597, 8: 416, 9: 98}
+

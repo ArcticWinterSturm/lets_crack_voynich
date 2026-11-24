@@ -11,9 +11,9 @@ kontrola = "B: zasazený text s délkami jeho řádků a slov, podíl f slov z p
 skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro běh mimo workbench sloučené make_try.py do jednoho souboru try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty"
 commit = "viz git log"
 verdikt = "ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola"
-vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94. Nezávislý test na f49v: nerozhodnuto, kontrola 6 a 7 z 10 pod registrovanými 8 z 10."
+vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94. Nezávislý test na f49v: nerozhodnuto, kontrola 6 a 7 z 10 pod registrovanými 8 z 10. f/p v půlkách kola: 9 z 9, p 0,003 až 0,034 podle nuly; obrácený střed závisí na zdroji úhlu."
 fakta = ["I391", "I392"]
-soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt", "column_carry_run.txt", "first_line_fp_run.txt", "column_state_window_ray_run.txt", "column_state_window_1_run.txt", "column_state_window_2_run.txt", "column_state_window_4_run.txt", "column_state_window_quarter_run.txt", "column_f49v_run.txt"]
+soubory = ["column_where_run.txt", "column_first_run.txt", "column_state_run.txt", "column_carry_run.txt", "first_line_fp_run.txt", "column_state_window_ray_run.txt", "column_state_window_1_run.txt", "column_state_window_2_run.txt", "column_state_window_4_run.txt", "column_state_window_quarter_run.txt", "column_f49v_run.txt", "fp_halves_run.txt", "fp_centre_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree sloupec_1124), 24. 11. 2026"
 ```
@@ -211,6 +211,62 @@ Hypotézy H1 až H3 a výseč formulovala agentka kola a subagentka z anomálií
 
 **Nepostavené: míra pro široké výseče.** Na ±4 a celé čtvrtině kontrola neprošla, protože množiny po ruce sousedních stavů se z velké části kryjí a „vlastní minus ostatní“ se rozplyne. Míra, která by srovnávala jen ROZDÍLY mezi stavy řádků (kusy, které má po ruce stav řádku a nemá stav řádku předchozího, a slova řádku, která jdou jen z nich), by velikost i překryv rušila. Nepostaveno, není vyzkoušeno, jestli by kontrolou prošla.
 
+## `f`/`p` v půlkách kola: nula a obrácený střed (`fp_halves_run.txt`, `fp_centre_run.txt`)
+
+Na kole to bylo vidět okem, až po prohlédnutí. Výsledky jsou proto po prohlédnutí, ne předpověď.
+
+**Co je dané:**
+- 4 čtvrtiny řady v nakreslené poloze (začátky 308,55°, 46,25°, 135,2°, 219,85°).
+- Prstence 1 a 3: 6 položek s `f` a 2 s `p`. S prstencem 4: 7 s `f`, 2 s `p`.
+- Místo položky je střed oblouku jejích změřených glyfů.
+- Shoda: položka s `f` ve čtvrtinách 1–2 (kde má řada na místě 9 `f`), položka s `p` ve čtvrtinách 3–4.
+
+**Na nakresleném kole:** 8 z 8 (prstence 1, 3) a 9 z 9 (1, 3, 4). Půlky otočené o čtvrtinu (`f` v 2–3, `p` v 4–1): 2 z 8 a 2 z 9.
+
+**Nuly** (4000 losů; podíl losů se všemi shodami, pak rozdělení počtu shod ve výpisu):
+
+| nula | 8 z 8 (1, 3) | 9 z 9 (1, 3, 4) | otočené půlky, podíl ≥ nakreslené |
+|---|---|---|---|
+| `matched` napříč prstenci (položka jen na místo položky se stejným počtem znaků) | 0,013 | 0,0075 | 0,89 / 0,95 |
+| přeházené po obvodu, každý prstenec zvlášť | 0,0067 | 0,0030 | 0,96 / 0,98 |
+| každý prstenec otočený o náhodný úhel (pořadí zůstává, sousedé zůstanou sousedy) | 0,065 | 0,034 | 0,79 / 0,86 |
+
+Rozdělení počtu shod pro 9 z 9:
+- `matched` napříč prstenci: medián 5;
+- přeházené: medián 5;
+- otočení: dvouvrcholové. Položky s `f` stojí blízko sebe (prstenec 1 od 3° do 64°, prstenec 3 na 336° a 71°), takže při otočení padnou buď skoro všechny do půlky, nebo skoro žádná.
+
+**Verdikt: platí slabě.** Je to vázané na půlky řady (otočené půlky nic) a p je 0,003 až 0,034 podle nuly. Nejpřísnější nula je otočení, protože drží, že položky s `f` stojí pohromadě; pod ní je 9 z 9 v 3,4 % losů.
+
+**Obrácený střed** (jen dva nápisy s `f`/`p`: `ocfhor` a `oparairdly`):
+- **Výsledek závisí na zdroji úhlu.**
+  - `box.sources.wheel.centre()` dává nápisu jeden úhel:
+    - `ocfhor` 224° (čtvrtina 4, 4° za hranicí 3/4);
+    - `oparairdly` 124° (čtvrtina 2, 11° před hranicí 2/3);
+    - oba tedy v „cizí“ půlce.
+  - Změřené glyfy (`box.sources.wheel.glyphs`) dávají jinak:
+    - `ocfhor` je paprsek na 196 až 212° (čtvrtina 3, cizí půlka);
+    - `oparairdly` je oblouk 123 až 155° se středem na 140° (čtvrtina 3, správná půlka).
+  - Obrácený je tedy jistě jen `ocfhor`, a i to jen o jednu čtvrtinu vedle hranice.
+- **Kolik je to důkazu:** dva nápisy oba v cizí půlce vyjdou náhodou s pravděpodobností 1/4; jeden ze dvou s 1/2.
+- **Hypotézy z anomálie, ne výklad.** Obě nabízené („střed je druhá strana téhož disku“ a „střed se čte proti řadě“) posílají úhel t na 2 · 308,55° − t. V poloze se proto nerozliší, rozlišuje je jen směr písma.
+
+  | mapa | `ocfhor` jeden úhel / glyfy | `oparairdly` jeden úhel / glyfy | nápisy, které sdílejí dvojici znaků s položkou prstence 1 nebo 3 do 10° (nula: náhodná otočení středu) |
+  |---|---|---|---|
+  | nakresleno | cizí / cizí | cizí / vlastní | 13 (průměr nuly 9,5, p 0,16) |
+  | zrcadlo / proti řadě | vlastní / vlastní | cizí / cizí | 8 (p 0,78) |
+  | otočení o půl (kontrola) | vlastní / vlastní | vlastní / cizí | 10 (p 0,47) |
+
+- **Co by předpovídalo zrcadlo** (zadní strana disku): ostatní nápisy středu by po zrcadlení ležely nad položkami, se kterými sdílejí kusy. Nesedí: po zrcadlení 8 sdílení proti 13 v nakreslené poloze (`otodaram` nad `rkedam` / `dkedar`, `okear` nad `daram`, `qokar`, `kedar`). Písmo by na lícové straně běželo proti směru prstenců a glyfy by byly zrcadlové. Nesedí ani to: všechny čtyři obloukové nápisy (`otodaram`, `oparairdly`, `olkeedal`, `otardaly`) mají glyfy po směru hodin jako prstence a čtou se jako běžná slova.
+- **Co by předpovídalo „čtení proti řadě“:** stejné polohy jako zrcadlo (sdílení 8, nesedí). Obloukové nápisy by byly psané proti směru hodin, aby se tak četly; jsou psané po směru. Paprskové nápisy (`aralarar`, `okeely`, `ocfhor`, `okear`, `arkaldy`) směr v datech nemají, úhel glyfů je skoro stálý.
+- **Verdikt: otevřené, spíš ne.** Mapa, která obrátí `ocfhor`, obrátí i `oparairdly` do cizí půlky. Ostatní nápisy jsou s položkami prstenců příbuznější v nakreslené poloze než zrcadlené (13 proti 8, ale ani to nad nulou: p 0,16).
+- **Co by rozhodlo:**
+  1. Který úhel středu platí: jeden úhel `centre()` a změřené glyfy se u těchto dvou nápisů liší o 15 až 19°, a oba leží 4 až 11° od hranice čtvrtiny.
+  2. Pohled na sken, jestli jsou glyfy středu zrcadlové (nesouměrné tahy `k`, `y`, `f`).
+  3. Směr psaní paprskových nápisů (od středu ven, nebo dovnitř) proti směru čtení prstenců.
+
+  Další nápisy s `f`/`p` ve středu nejsou, takže počtem se to nerozhodne.
+
 **Příkazy** (z `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
 
 ```
@@ -231,4 +287,11 @@ Test na f49v, z `data/` (jednosouborový skript):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/try_sloupec_f49v.py --plants 10 --null-draws 200
+```
+
+`f`/`p` v půlkách a střed, z `data/`:
+
+```
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/fp_halves.py --part halves
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/fp_halves.py --part centre
 ```
