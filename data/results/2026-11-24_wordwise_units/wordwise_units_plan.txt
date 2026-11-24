@@ -1,0 +1,52 @@
+written 2026-11-24 07:47:21 CET, before the run
+wordwise_null units: seed 20261124, 20 draws a null, nulls inside, chain; read = z >= 5.0 of C_latin and E_covered against both; a candidate = read, C and E above every draw of both nulls, letters in forms of 6 and more above every draw of `chain`
+the search lays every kind of symbol on one of 17 rows; kinds that share a row are homophones of its letter
+  units:canon: 300 lines, 2866 words, 11329 symbols of 35 kinds (25 in 20 places and more); symbols a word: 1:196 2:394 3:553 4:727 5:454 6:337 7:166 8:28 9:10 10:1
+      e:1721 o:1697 y:1400 d:1034 k:813 ch:803 l:608 q:474 sh:448 t:403 al:343 ar:277 aiin:214 r:212 ain:180 s:162 p:99 ckh:75 cth:65 am:60 air:42 a:39 f:31 m:31 i:29 cph:15 aiir:11 n:11 ?:10 aiiin:7 an:5 x:4 cfh:4 ct:1 z:1
+  units:bench: 300 lines, 2866 words, 11649 symbols of 30 kinds (23 in 20 places and more); symbols a word: 1:196 2:389 3:494 4:674 5:487 6:384 7:191 8:39 9:11 10:1
+      e:2041 o:1697 y:1400 d:1034 k:888 ch:803 l:608 q:474 t:469 sh:448 al:343 ar:277 aiin:214 r:212 ain:180 s:162 p:114 am:60 air:42 a:39 f:35 m:31 i:29 aiir:11 n:11 ?:10 aiiin:7 an:5 x:4 z:1
+  units:ljoint: 300 lines, 3183 words, 11329 symbols of 35 kinds (25 in 20 places and more); symbols a word: 1:368 2:586 3:643 4:734 5:397 6:286 7:139 8:21 9:8 10:1
+      e:1721 o:1697 y:1400 d:1034 k:813 ch:803 l:608 q:474 sh:448 t:403 al:343 ar:277 aiin:214 r:212 ain:180 s:162 p:99 ckh:75 cth:65 am:60 air:42 a:39 f:31 m:31 i:29 cph:15 aiir:11 n:11 ?:10 aiiin:7 an:5 x:4 cfh:4 ct:1 z:1
+  units:nofirst: 261 lines, 2501 words, 9761 symbols of 35 kinds (24 in 20 places and more); symbols a word: 1:179 2:356 3:486 4:643 5:383 6:292 7:133 8:20 9:8 10:1
+      e:1523 o:1473 y:1205 d:863 k:732 ch:677 l:541 q:426 sh:367 t:359 al:306 ar:239 aiin:192 r:175 ain:165 s:139 ckh:72 cth:61 am:53 air:31 a:29 m:29 p:26 i:24 aiir:10 n:9 aiiin:7 cph:6 ?:6 f:5 x:4 an:4 cfh:1 ct:1 z:1
+  units:zl2: 1228 lines, 10847 words, 41967 symbols of 37 kinds (30 in 20 places and more); symbols a word: 1:676 2:1671 3:2153 4:2900 5:1593 6:1209 7:533 8:76 9:31 10:3 11:1 12:1
+      o:6109 e:6090 y:5863 d:4373 k:3066 ch:2504 l:2316 q:2134 sh:1526 t:1481 ar:967 aiin:916 al:835 r:769 s:650 ain:597 p:364 ckh:296 am:186 cth:175 a:121 i:116 f:112 air:103 n:55 m:52 aiiin:45 ?:43 cph:38 aiir:20 an:15 cfh:14 x:5 ck:5 ct:4 cp:1 z:1
+  task wordwise units:canon
+  task manuscript units:canon
+  task neighbour units:canon
+  task manuscript units:bench
+  task chopped units:canon
+  task manuscript units:ljoint
+  task noise units:canon
+  task manuscript units:nofirst
+  task chain units:canon
+  task manuscript units:zl2
+predicted before the run:
+  wordwise (Latin word by word, its own word lengths, lines as long as the manuscript's): read over both nulls
+  chopped (the same Latin cut into the manuscript's words, across the words): read over both nulls
+  neighbour (Latin word by word, 2 or 3 homophones a letter by the letter before): read over both nulls if the path bears more kinds than 17; if its letters do not come back, that is a limit of the path
+  noise: not read. chain: not read over `chain`
+  manuscript, every axis (the agent's guess): above `inside` (a word has an inner order), not above `chain`: not read, no candidate
+how many starts of the search the Latin controls need (letters given back, seconds), before the manuscript is touched:
+  wordwise units:canon (35 kinds, 12295 symbols): 4 starts, seed 0: back 1.000, 3 s
+  wordwise units:canon (35 kinds, 12295 symbols): 4 starts, seed 1: back 1.000, 2 s
+  wordwise units:canon (35 kinds, 12295 symbols): 8 starts, seed 0: back 1.000, 6 s
+  wordwise units:canon (35 kinds, 12295 symbols): 8 starts, seed 1: back 1.000, 4 s
+  wordwise units:canon (35 kinds, 12295 symbols): 20 starts, seed 0: back 1.000, 14 s
+  wordwise units:canon (35 kinds, 12295 symbols): 20 starts, seed 1: back 1.000, 13 s
+  neighbour units:canon (42 kinds, 12295 symbols): 4 starts, seed 0: back 0.001, 3 s
+  neighbour units:canon (42 kinds, 12295 symbols): 4 starts, seed 1: back 0.987, 3 s
+  neighbour units:canon (42 kinds, 12295 symbols): 8 starts, seed 0: back 0.033, 4 s
+  neighbour units:canon (42 kinds, 12295 symbols): 8 starts, seed 1: back 0.209, 5 s
+  neighbour units:canon (42 kinds, 12295 symbols): 20 starts, seed 0: back 0.502, 13 s
+  neighbour units:canon (42 kinds, 12295 symbols): 20 starts, seed 1: back 0.987, 15 s
+  chopped units:canon (35 kinds, 11329 symbols): 4 starts, seed 0: back 1.000, 4 s
+  chopped units:canon (35 kinds, 11329 symbols): 4 starts, seed 1: back 1.000, 3 s
+  chopped units:canon (35 kinds, 11329 symbols): 8 starts, seed 0: back 1.000, 7 s
+  chopped units:canon (35 kinds, 11329 symbols): 8 starts, seed 1: back 1.000, 5 s
+  chopped units:canon (35 kinds, 11329 symbols): 20 starts, seed 0: back 1.000, 11 s
+  chopped units:canon (35 kinds, 11329 symbols): 20 starts, seed 1: back 1.000, 14 s
+decided 2026-11-24 07:50:21 CET, the runs started, no result seen:
+  20 starts of the search (the families'): wordwise and chopped come back with 4, neighbour comes back in 2 trials of 6 (once with 4 starts, once with 20) and not otherwise
+  neighbour: the text is searched up to 3 times until its letters come back (as planted texts were); if they do not, the path does not bear homophones said by the neighbouring letter, a limit
+  units:zl2 (hand 2 of ZL, 41 967 symbols) left out: it does not fit the hour

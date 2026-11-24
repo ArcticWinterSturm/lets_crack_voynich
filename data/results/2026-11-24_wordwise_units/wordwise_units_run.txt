@@ -1,0 +1,61 @@
+wordwise_null: nulls inside, chain; read = z >= 5.0 of C_latin and E_covered against both nulls
+
+texts on the path of a member with no turn (search, solver, tests); per test: the text, then per null its median and the z of the text
+text                               read  back                         C_latin                             d2                      E_covered                         E_bits                           long
+wordwise units:canon               yes   1.00  -3.155 | -4.778 z+25.1 | -3.877 z+8.2 0.830 | 0.314 z+19.8 | 0.310 z+30.2 0.815 | 0.397 z+15.7 | 0.511 z+20.8 -3.154 | -6.249 z+17.7 | -5.692 z+19.6 0.689 | 0.144 z+44.6 | 0.259 z+29.4
+neighbour units:canon              yes   0.99  -3.153 | -4.725 z+19.9 | -3.889 z+6.0 0.769 | 0.332 z+12.2 | 0.324 z+13.9 0.789 | 0.405 z+12.4 | 0.540 z+5.8 -3.341 | -6.188 z+13.9 | -5.611 z+11.6 0.657 | 0.151 z+31.7 | 0.262 z+14.1
+chopped units:canon                yes   1.00  -3.152 | -4.716 z+26.0 | -3.899 z+13.8 0.514 | 0.506 z+0.3 | 0.465 z+1.8 0.811 | 0.404 z+18.6 | 0.501 z+20.1 -3.185 | -6.218 z+18.9 | -5.763 z+32.6 0.681 | 0.149 z+46.9 | 0.249 z+37.1
+noise units:canon                  no          -4.729 | -4.825 z+1.6 | -4.819 z+1.6 0.410 | 0.410 z+0.0 | 0.415 z-0.2 0.394 | 0.396 z-0.1 | 0.392 z+0.1 -6.310 | -6.222 z-0.4 | -6.277 z-0.2 0.143 | 0.138 z+0.4 | 0.138 z+0.3
+chain units:canon                  no          -4.065 | -4.654 z+7.9 | -4.097 z+0.2 0.541 | 0.533 z+0.3 | 0.557 z-0.4 0.567 | 0.406 z+5.3 | 0.510 z+0.9 -5.466 | -6.165 z+3.5 | -5.601 z+0.6 0.265 | 0.152 z+13.6 | 0.234 z+0.8
+manuscript units:canon             no          -3.869 | -4.496 z+10.9 | -4.101 z+2.1 0.656 | 0.630 z+0.5 | 0.549 z+3.6 0.589 | 0.430 z+5.2 | 0.509 z+1.4 -5.140 | -5.986 z+4.6 | -5.601 z+2.5 0.329 | 0.164 z+10.9 | 0.233 z+2.3
+manuscript units:ljoint            no          -3.906 | -4.440 z+9.8 | -4.120 z+1.9 0.546 | 0.670 z-2.5 | 0.568 z-0.6 0.523 | 0.430 z+3.2 | 0.505 z+0.5 -5.775 | -5.949 z+1.0 | -5.639 z-0.5 0.271 | 0.168 z+5.2 | 0.237 z+1.3
+manuscript units:bench             no          -3.912 | -4.438 z+7.4 | -4.087 z+1.8 0.562 | 0.634 z-1.2 | 0.520 z+1.1 0.528 | 0.439 z+4.5 | 0.497 z+0.6 -5.664 | -5.864 z+1.1 | -5.669 z+0.0 0.281 | 0.169 z+13.7 | 0.224 z+1.9
+manuscript units:nofirst           no          -3.747 | -4.483 z+14.9 | -4.078 z+3.4 0.682 | 0.634 z+0.6 | 0.542 z+3.3 0.448 | 0.435 z+0.4 | 0.510 z-1.3 -5.535 | -5.888 z+1.7 | -5.554 z+0.1 0.270 | 0.168 z+5.9 | 0.242 z+0.6
+
+of the draws of a null, how many the text stands above (per test: `inside`, `chain`), and the highest draw of `chain`
+  wordwise units:canon               score -4.264: 20, 20 of 20 (highest -4.785); C_latin -3.155: 20, 20 of 20 (highest -3.802); d2 0.830: 20, 20 of 20 (highest 0.327); E_covered 0.815: 20, 20 of 20 (highest 0.529); E_bits -3.154: 20, 20 of 20 (highest -5.524); long 0.689: 20, 20 of 20 (highest 0.275); forms of 6 and more 0.467: 20 of 20 of `chain`; 20 starts; candidate yes
+  neighbour units:canon              score -4.406: 20, 20 of 20 (highest -4.931); C_latin -3.153: 20, 20 of 20 (highest -3.796); d2 0.769: 20, 20 of 20 (highest 0.355); E_covered 0.789: 20, 20 of 20 (highest 0.573); E_bits -3.341: 20, 20 of 20 (highest -5.330); long 0.657: 20, 20 of 20 (highest 0.292); forms of 6 and more 0.427: 20 of 20 of `chain`; 20 starts; candidate yes
+  chopped units:canon                score -4.282: 20, 20 of 20 (highest -4.783); C_latin -3.152: 20, 20 of 20 (highest -3.854); d2 0.514: 13, 20 of 20 (highest 0.504); E_covered 0.811: 20, 20 of 20 (highest 0.537); E_bits -3.185: 20, 20 of 20 (highest -5.525); long 0.681: 20, 20 of 20 (highest 0.264); forms of 6 and more 0.462: 20 of 20 of `chain`; 20 starts; candidate yes
+  noise units:canon                  score -5.006: 0, 0 of 20 (highest -4.897); C_latin -4.729: 20, 19 of 20 (highest -4.723); d2 0.410: 10, 9 of 20 (highest 0.454); E_covered 0.394: 10, 10 of 20 (highest 0.420); E_bits -6.310: 7, 5 of 20 (highest -6.055); long 0.143: 15, 12 of 20 (highest 0.154); forms of 6 and more 0.005: 18 of 20 of `chain`; 20 starts; candidate no
+  chain units:canon                  score -4.219: 20, 6 of 20 (highest -4.136); C_latin -4.065: 20, 13 of 20 (highest -3.877); d2 0.541: 14, 5 of 20 (highest 0.603); E_covered 0.567: 20, 18 of 20 (highest 0.611); E_bits -5.466: 20, 16 of 20 (highest -5.162); long 0.265: 20, 17 of 20 (highest 0.306); forms of 6 and more 0.030: 20 of 20 of `chain`; 20 starts; candidate no
+  manuscript units:canon             score -3.912: 20, 20 of 20 (highest -4.169); C_latin -3.869: 20, 20 of 20 (highest -3.966); d2 0.656: 16, 20 of 20 (highest 0.633); E_covered 0.589: 20, 20 of 20 (highest 0.580); E_bits -5.140: 20, 20 of 20 (highest -5.195); long 0.329: 20, 20 of 20 (highest 0.292); forms of 6 and more 0.038: 20 of 20 of `chain`; 20 starts; candidate no
+  manuscript units:ljoint            score -4.038: 20, 20 of 20 (highest -4.149); C_latin -3.906: 20, 20 of 20 (highest -3.928); d2 0.546: 0, 6 of 20 (highest 0.627); E_covered 0.523: 20, 16 of 20 (highest 0.556); E_bits -5.775: 18, 4 of 20 (highest -5.375); long 0.271: 20, 19 of 20 (highest 0.279); forms of 6 and more 0.019: 16 of 20 of `chain`; 20 starts; candidate no
+  manuscript units:bench             score -3.863: 20, 20 of 20 (highest -4.169); C_latin -3.912: 20, 19 of 20 (highest -3.909); d2 0.562: 1, 17 of 20 (highest 0.580); E_covered 0.528: 20, 15 of 20 (highest 0.556); E_bits -5.664: 19, 10 of 20 (highest -5.302); long 0.281: 20, 20 of 20 (highest 0.279); forms of 6 and more 0.031: 20 of 20 of `chain`; 20 starts; candidate no
+  manuscript units:nofirst           score -3.860: 20, 20 of 20 (highest -4.123); C_latin -3.747: 20, 20 of 20 (highest -3.954); d2 0.682: 14, 20 of 20 (highest 0.588); E_covered 0.448: 14, 2 of 20 (highest 0.584); E_bits -5.535: 20, 10 of 20 (highest -5.322); long 0.270: 20, 17 of 20 (highest 0.294); forms of 6 and more 0.011: 3 of 20 of `chain`; 20 starts; candidate no
+
+the share of letters by the length of the Latin form the solver's text is split into (1: outside forms; 6: that and longer), the text and the median of its `chain` draws
+  wordwise units:canon               1: 0.06 / 0.21  2: 0.12 / 0.28  3: 0.13 / 0.25  4: 0.09 / 0.17  5: 0.13 / 0.07  6: 0.47 / 0.02
+  neighbour units:canon              1: 0.07 / 0.20  2: 0.14 / 0.27  3: 0.13 / 0.27  4: 0.10 / 0.17  5: 0.13 / 0.07  6: 0.43 / 0.02
+  chopped units:canon                1: 0.06 / 0.22  2: 0.13 / 0.28  3: 0.13 / 0.26  4: 0.09 / 0.16  5: 0.13 / 0.07  6: 0.46 / 0.02
+  noise units:canon                  1: 0.28 / 0.27  2: 0.33 / 0.34  3: 0.25 / 0.25  4: 0.11 / 0.11  5: 0.03 / 0.03  6: 0.01 / 0.00
+  chain units:canon                  1: 0.19 / 0.21  2: 0.24 / 0.29  3: 0.30 / 0.28  4: 0.17 / 0.16  5: 0.07 / 0.06  6: 0.03 / 0.02
+  manuscript units:canon             1: 0.13 / 0.21  2: 0.29 / 0.28  3: 0.26 / 0.28  4: 0.21 / 0.14  5: 0.08 / 0.07  6: 0.04 / 0.02
+  manuscript units:ljoint            1: 0.21 / 0.20  2: 0.27 / 0.29  3: 0.25 / 0.27  4: 0.13 / 0.16  5: 0.13 / 0.06  6: 0.02 / 0.02
+  manuscript units:bench             1: 0.20 / 0.20  2: 0.28 / 0.29  3: 0.25 / 0.27  4: 0.15 / 0.15  5: 0.10 / 0.06  6: 0.03 / 0.02
+  manuscript units:nofirst           1: 0.23 / 0.19  2: 0.33 / 0.28  3: 0.18 / 0.26  4: 0.21 / 0.15  5: 0.05 / 0.06  6: 0.01 / 0.02
+
+what the solver reads (the words of the text; a slash a line)
+  wordwise units:canon: in hoc libro contenta cui liber dicitur secretum secretorum / aristotilis siue liber de regimine principum regumet / dominorum considerandum est cuod translator huius / libri conueniencius potuit transtulisse multa et / apercius nam mancia non est uerbum philosophicum nec geomancia / nec celimancia 
+  neighbour units:canon: in hoc libro contenta cui liber dicitur serretum serretorum / aristotilis siue liber de regimine principum regumet / dominorum considerandum est cuod translator huius / libri conueniencius potuit transtulisse multa et / aperrius nam mancia non est uergum philosophicum ner geomancia / ner celimancia 
+  chopped units:canon: inh oclibr oconte nta cuili berd icitu rsecre tumsec / re torum aristot ili ssiue liberde regi minep rinci / pumreg umet dom inorum cons ideran dumest cuod tra / nsl atorhu ius libr iconue nienc iuspo tu ittra nstu / lissemul taetape rciusna mman cian onestuer bumph iloso / phicumn ecgeoma nciane cc
+  noise units:canon: gid eaeetu ioaine iea gerre teue itrnu uetulu ieotem / sa etosu luertio eia iotmi uuutcpr cuia ntius roued / prsual ocit nie ietiic naii iuatic uuoait ases dai / edr aopuua itu ciut aiaimo eluoe iuirs si piolt airs / eiioiiai maotise titnuua usie eaei eiusuiiu enuel lturt / eieaaea smutepi sueeee ea
+  chain units:canon: ent rastum desuma dem siast masa tumas tupont limact / ro enasu renespe ran ecili esipath enti tuasu omiem / astutu otua noa nasuas tuas demoac tenesu omit des / rie tmotuu ria dema despec tumas tuatu ot macac tecu / roacastu rtstesp tumitui tuma tesi ntituren mastu riesu / esuecum sacatmp tuuasp ri
+  manuscript units:canon: cri esuura ectura tpc tusta trra actul tenctr esuril / lc tusua desuuri esi esura desuura desi esura destr / astura tpra rra desuul tuue estera tusuua tura tra / tra desura tra tura desuri trues aspra ri desua seni / desuuera desuera desuera desi tusa desuuera esura seria / asuuera teusuua esuera tu
+      f66r.50: cri esuura ectura tpc tusta trra actul tenctr esuril
+      f66r.51: lc tusua desuuri esi esura desuura desi esura destr
+      f66r.54: desuuera desuera desuera desi tusa desuuera esura seria
+      f66r.55: asuuera teusuua esuera tusuera desuua rasa tre sesi
+  manuscript units:ljoint: den tassec tdisec ild ispic eeec cdise ita die tusere / ep esusc itussed tur tusec itussec itur tusec ituee / cuesec ilec eec itusse isst tuitec isussc isec iec / eec itasec iec isec itaser iesta culec ed itasc uta d / itusstec itustec itustec itud esuc itusstec tusec utedc / cusstec itsussc tustec 
+      f66r.50: den tassec tdisec ild ispic eeec cdise ita die tusere
+      f66r.51: ep esusc itussed tur tusec itussec itur tusec ituee
+      f66r.54: itusstec itustec itustec itud esuc itusstec tusec utedc
+      f66r.55: cusstec itsussc tustec isustec itussc ecuc iet atan
+  manuscript units:bench: ian tessac tiesac eii esuec oaac ciesu etiiea tusalu / ur osusc itussam tul tusac itussac itul tusac ituoa / cuosac eiac sesac itussu esst tuetac esussc esac esusc / oac itesac eac esac itesal esissti cuiac am itesc utim / itusstac itustac itustac itum osuc itusstac tusac utamc / cusstac etsussc tus
+      f66r.50: ian tessac tiesac eii esuec oaac ciesu etiiea tusalu
+      f66r.51: ur osusc itussam tul tusac itussac itul tusac ituoa
+      f66r.54: itusstac itustac itustac itum osuc itusstac tusac utamc
+      f66r.55: cusstac etsussc tustac esustac itussc acuc esest iten
+  manuscript units:nofirst: al osast fiassec iar iaset fiasset fiar iaset fiaoe / taoset uget eet fiassa ussi iauiet usasst uset uet / oet fiaset uet uset fiaser uesid taget ec fiast ainc / fiassiet fiasiet fiasiet fiac osat fiassiet iaset aiect / tassiet uisasst iasiet usasiet fiasst etat uei diam / eosin iam osiem / eoinel e
+      f66r.51: al osast fiassec iar iaset fiasset fiar iaset fiaoe
+      f66r.54: fiassiet fiasiet fiasiet fiac osat fiassiet iaset aiect
+      f66r.55: tassiet uisasst iasiet usasiet fiasst etat uei diam

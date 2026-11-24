@@ -36,6 +36,27 @@ Spread    `spread`: the highest members with no turn of the checkpoints of both 
           their kept rows through the solver with SOLVER_SEEDS seeds: how far the bare E moves by the solver alone.
 Fitted    `fitted`: the other order, for the noise: searched first, then decrypt.measure with the nulls drawn on
           the places the search found. (The agent expected noise to stand over such nulls; it does not.)
+Units     `--set units` (data/results/2026-11-24_wordwise_units): the same path with a word cut into the units of
+          the canon, as many symbols a word as a Latin word has letters. Is the manuscript a cipher with no state,
+          word by word? Texts `units:<axis>`, the eight pages the families read (box.sources, his reading where
+          there is one):
+            canon    the units of the canon as they are (ch, sh signs of the wheel, a bench with its tall sign one
+                     unit, a word of the family of `a` one unit)
+            bench    the same with a bench read as e + sign + e (sources.BENCH_BEFORE_9NOV, the order ete)
+            ljoint   canon with every word cut after a unit ending in l where the pair of signs is in no item of
+                     the wheel (the joints of workbench/b0/2026-11-24_zdi/l_joints.py: such a word is two words
+                     written without a space)
+            nofirst  canon without the first line of every paragraph
+            zl2      canon on hand 2 of the ZL transliteration (a repeat on another text)
+          The search lays every kind of symbol on one of 17 rows: more kinds than 17 share rows (homophones),
+          exactly as in untwist; `plan` prints the kinds of every axis.
+          Controls: wordwise (Latin words of their own lengths on the lines of the manuscript: the lengths of the
+          manuscript's words cannot be kept, a Latin word is as long as it is; the agent's choice), chopped (the
+          same Latin run together and cut into the manuscript's words: Latin across the words), neighbour (Latin
+          word by word, a letter with 2 or 3 homophones, which one is said by the letter before it in the word,
+          the first of a word always its first: more kinds of symbol than 17 with no state over a space), noise,
+          chain. A candidate: read (C and E z >= LEAST_Z against both nulls), C and E above every draw of both
+          nulls, and the share of letters in forms of LONG + 2 letters and more above every draw of `chain`.
 Assumed   by the agent: the triples search for the cuts of both families (untwist_sweep scored by pairs and its
           planted Latin did not come back for these cuts); the whole text one section for the solver (the
           families: a line a section; the solver loops over sections and a line a section costs fifty times
@@ -48,6 +69,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py limits --texts-from ../workbench/b0/2026-11-24_meze/meze_battery_limits.py --out results/2026-11-24_wordwise_null/wordwise_null_limits.jsonl
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py spread checkpoints/untwist_tongues_*.json checkpoints/untwist_sweep_*.json --out results/2026-11-24_wordwise_null/wordwise_null_spread.jsonl
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py fitted --out results/2026-11-24_wordwise_null/wordwise_null_fitted.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py starts --set units >> results/2026-11-24_wordwise_units/wordwise_units_plan.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py run --set units --starts 20 --without zl2 --part 0 --parts 2 --out results/2026-11-24_wordwise_units/wordwise_units_part0.jsonl
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py table results/2026-11-24_wordwise_null/*.jsonl > results/2026-11-24_wordwise_null/wordwise_null_run.txt
 """
 
@@ -68,6 +91,7 @@ import numpy as np
 
 from box import sources
 from box.battery import decrypt
+from analysis.kolo import joints
 from box.control import streams
 from analysis.slovo import untwist
 from analysis.slovo import reader_sweep
@@ -100,14 +124,29 @@ SHOWN = 300
 F66R = "f66r"
 F66R_SHOWN = (50, 51, 54, 55)
 LATIN = untwist.language_of("latin", triples=True)
+SETS = ("members", "units")
+UNITS = "units:"
+UNIT_AXES = ("canon", "bench", "ljoint", "nofirst", "zl2")
+UNITS_CONTROLS_ON = UNITS + "canon"
+ZL_HAND = "2"
+JOINTS_FROM = Path(__file__).resolve().parents[1] / "2026-11-24_zdi"
+NEIGHBOUR_MOST = 3
+NEIGHBOUR_LEAST = 2
+NEIGHBOUR_RICH = 8
+START_TRIALS = (4, 8, 20)
+starts = untwist.STARTS
 
 Lines = list[list[tuple[int, ...]]]
 
 
 def main() -> None:
+    global starts
     args = parse_args()
+    starts = getattr(args, "starts", starts)
     if args.command == "plan":
-        print(describe_plan())
+        print(describe_plan() if args.set == "members" else describe_units_plan())
+    elif args.command == "starts":
+        print(describe_starts())
     elif args.command == "run":
         run_tasks(args)
     elif args.command == "limits":
@@ -123,15 +162,21 @@ def main() -> None:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("plan", help="the tasks and what is predicted of them, before anything is run")
+    plan = commands.add_parser("plan", help="the tasks and what is predicted of them, before anything is run")
+    plan.add_argument("--set", choices=SETS, default=SETS[0])
+    trials = commands.add_parser("starts", help="how many starts of the search the Latin controls of a set need")
+    trials.add_argument("--set", choices=SETS[1:], default=SETS[1])
     runner = commands.add_parser(
         "run", help="the tasks of a part: a text and its null draws through the search and the solver"
     )
+    runner.add_argument("--set", choices=SETS, default=SETS[0])
+    runner.add_argument("--starts", type=int, default=untwist.STARTS)
     runner.add_argument("--part", type=int, default=0)
     runner.add_argument("--parts", type=int, default=1)
     runner.add_argument("--seed", type=int, default=SEED)
     runner.add_argument("--draws", type=int, default=DRAWS)
     runner.add_argument("--only", help="only the tasks whose label holds this")
+    runner.add_argument("--without", help="not the tasks whose label holds this")
     runner.add_argument("--out", required=True)
     limits = commands.add_parser(
         "limits", help="the texts of meze_battery_limits.py on its substitution path under the new nulls"
@@ -170,13 +215,74 @@ def describe_plan() -> str:
     return "\n".join(out)
 
 
+def describe_units_plan() -> str:
+    out = [
+        f"{JOB} units: seed {SEED}, {DRAWS} draws a null, nulls {', '.join(NEW_NULLS)}; read = z >= {LEAST_Z} of {' and '.join(READ_BY)} against both;"
+        f" a candidate = read, C and E above every draw of both nulls, letters in forms of {LONG + 2} and more above every draw of `chain`"
+    ]
+    out.append(
+        f"the search lays every kind of symbol on one of {decrypt.NP} rows; kinds that share a row are homophones of its letter"
+    )
+    for axis in UNIT_AXES:
+        words, _ = unit_words(axis)
+        seen = collections.Counter(unit for line in words for word in line for unit in word)
+        sizes = collections.Counter(len(word) for line in words for word in line)
+        out.append(
+            f"  {UNITS}{axis}: {len(words)} lines, {sum(len(line) for line in words)} words, {sum(seen.values())} symbols of {len(seen)} kinds"
+            f" ({sum(times >= 20 for times in seen.values())} in 20 places and more); symbols a word: "
+            + " ".join(f"{size}:{times}" for size, times in sorted(sizes.items()))
+        )
+        out.append("      " + " ".join(f"{unit}:{times}" for unit, times in seen.most_common()))
+    out += [f"  task {task.label}" for task in unit_tasks()]
+    out.append("predicted before the run:")
+    out.append(
+        "  wordwise (Latin word by word, its own word lengths, lines as long as the manuscript's): read over both nulls"
+    )
+    out.append("  chopped (the same Latin cut into the manuscript's words, across the words): read over both nulls")
+    out.append(
+        "  neighbour (Latin word by word, 2 or 3 homophones a letter by the letter before): read over both nulls if the path bears more kinds than 17; if its letters do not come back, that is a limit of the path"
+    )
+    out.append("  noise: not read. chain: not read over `chain`")
+    out.append(
+        "  manuscript, every axis (the agent's guess): above `inside` (a word has an inner order), not above `chain`: not read, no candidate"
+    )
+    return "\n".join(out)
+
+
+def describe_starts() -> str:
+    """The Latin controls of the units through the search alone, START_TRIALS starts, two seeds: the letters given back and the seconds."""
+    out = [
+        "how many starts of the search the Latin controls need (letters given back, seconds), before the manuscript is touched:"
+    ]
+    for kind in ("wordwise", "neighbour", "chopped"):
+        task = Task(kind, UNITS_CONTROLS_ON)
+        lines, count, truth = text_of(task, SEED)
+        text = stream_of(lines)
+        for trial in START_TRIALS:
+            for seed in (0, 1):
+                started = time.time()
+                found = untwist.searched(
+                    text, count, streams.np_rng(SEED, JOB, "starts", kind, trial, seed), trial, LATIN
+                )
+                back = float((found.letters[found.places(text)] == truth).mean())
+                out.append(
+                    f"  {task.label} ({count} kinds, {len(text.symbols)} symbols): {trial} starts, seed {seed}: back {back:.3f}, {time.time() - started:.0f} s"
+                )
+    return "\n".join(out)
+
+
 def run_tasks(args: argparse.Namespace) -> None:
-    mine = tasks()[args.part :: args.parts]
+    mine = (tasks() if args.set == "members" else unit_tasks())[args.part :: args.parts]
     if args.only:
         mine = [task for task in mine if args.only in task.label]
+    if args.without:
+        mine = [task for task in mine if args.without not in task.label]
     path = Path(args.out)
     done = finished(path)
     print(sources.banner(*[sources.page(name) for name in reader_sweep.PAGES]), file=sys.stderr)
+    print(
+        f"{JOB} {args.set}: {starts} starts of the search, seed {args.seed}, {args.draws} draws a null", file=sys.stderr
+    )
     for task in mine:
         if task.label in done:
             continue
@@ -208,6 +314,14 @@ def tasks() -> list[Task]:
     ]
 
 
+def unit_tasks() -> list[Task]:
+    """The tasks of the units: the controls to one part, the axes of the manuscript to the other; hand 2 of ZL last (`--only zl2`)."""
+    controls = [Task(kind, UNITS_CONTROLS_ON) for kind in ("wordwise", "neighbour", "chopped", "noise", "chain")]
+    axes = [Task("manuscript", UNITS + axis) for axis in ("canon", "ljoint", "bench", "nofirst")]
+    out = [task for pair in zip(controls, axes) for task in pair] + [controls[-1]]
+    return [*out, Task("manuscript", UNITS + UNIT_AXES[-1])]
+
+
 def judged(task: Task, seed: int, draws: int) -> dict:
     """A text and its null draws on the path (module, Path): the tests of each, z against either null, read or not."""
     lines, count, truth = text_of(task, seed)
@@ -234,6 +348,10 @@ def judged(task: Task, seed: int, draws: int) -> dict:
     lower = min(
         (z[kind][name] for kind in NEW_NULLS for name in READ_BY), key=lambda value: -np.inf if value is None else value
     )
+    longest = str(LONG + 2)
+    above_all = all(
+        own.tests[name] > one[name] for kind in NEW_NULLS for one in nulls[kind] for name in READ_BY
+    ) and all(own.tests["by_length"][longest] > one["by_length"][longest] for one in nulls["chain"])
     return {
         "record": "task",
         "label": task.label,
@@ -246,6 +364,9 @@ def judged(task: Task, seed: int, draws: int) -> dict:
         "z": z,
         "lower_z": lower,
         "read": bool(lower is not None and lower >= LEAST_Z),
+        "starts": starts,
+        "above_all": above_all,
+        "candidate": bool(lower is not None and lower >= LEAST_Z and above_all),
         "latin": " / ".join(own.latin)[:SHOWN],
         "split": own.split[:SHOWN],
         "key": own.key,
@@ -258,7 +379,7 @@ def read_on_the_path(
 ) -> Read:
     """A text through the search and the solver (module, Path, Measure); truth: its plain letters, for `back`."""
     text = stream_of(lines)
-    found = untwist.searched(text, count, rng, untwist.STARTS, LATIN)
+    found = untwist.searched(text, count, rng, starts, LATIN)
     places = iter(found.places(text).tolist())
     reading = decrypt.Reading([[tuple(next(places) for _ in word) for line in lines for word in line]])
     solution = decrypt.solve(reading, seed=solver_seed, shifts=False)
@@ -305,6 +426,13 @@ def text_of(task: Task, seed: int) -> tuple[Lines, int, np.ndarray | None]:
         return in_the_shape(plant.symbols.tolist(), lines), count, letters
     if task.kind == "wordwise":
         return latin_word_by_word(lines, count, rng)
+    if task.kind == "chopped":
+        _, _, letters = latin_word_by_word(lines, count, streams.np_rng(seed, JOB, "text", f"wordwise {task.cut}"))
+        letters = letters[: len(text.symbols)]
+        offsets, counts = homophones_of(count)
+        return in_the_shape([int(offsets[x] + rng.integers(counts[x])) for x in letters], lines), count, letters
+    if task.kind == "neighbour":
+        return latin_by_the_neighbour(lines)
     if task.kind == "noise":
         return in_the_shape(rng.permutation(text.symbols).tolist(), lines), count, None
     return decrypt.Reading(lines).drawn_by_pairs(rng).sections, count, None
@@ -318,6 +446,14 @@ def member(cut: str) -> tuple[Lines, np.ndarray, untwist.Text]:
     Raises:
         ValueError: stream_of() does not give the text the families search.
     """
+    if cut.startswith(UNITS):
+        words, _ = unit_words(cut.removeprefix(UNITS))
+        number = {
+            unit: at for at, unit in enumerate(sorted({unit for line in words for word in line for unit in word}))
+        }
+        lines = [[tuple(number[unit] for unit in word) for word in line] for line in words]
+        return lines, np.zeros(len(number), dtype=np.int64), stream_of(lines)
+
     words = first.written(cut)
     lines, kinds = sweep.numbered(words)
     lines = [[tuple(int(symbol) for symbol in word) for word in line] for line in lines]
@@ -343,6 +479,10 @@ def rows_of_f66r(cut: str) -> dict[int, str]:
     Raises:
         ValueError: The walk does not give the rows the families read.
     """
+    wanted = [f"{F66R}.{line}" for line in F66R_SHOWN]
+    if cut.startswith(UNITS):
+        return {at: name for at, name in enumerate(unit_words(cut.removeprefix(UNITS))[1]) if name in wanted}
+
     scheme = {one.key: one for one in reader_sweep.schemes()}[cut.removeprefix(first.SCHEME_OF_THE_SWEEP)]
     text = reader_sweep.Text.of(reader_sweep.PAGES, benches=True)
     rows: list[list[tuple]] = []
@@ -362,8 +502,77 @@ def rows_of_f66r(cut: str) -> dict[int, str]:
     if rows != reader_sweep.written(scheme)[0]:
         raise ValueError(f"{cut}: the rows named here are not the rows the families read")
 
-    wanted = [f"{F66R}.{line}" for line in F66R_SHOWN]
     return {at: name for at, name in enumerate(names) if name in wanted}
+
+
+@functools.cache
+def unit_words(axis: str) -> tuple[list[list[tuple[str, ...]]], list[str]]:
+    """
+    The text of an axis of the units (module, Units): its lines as words of units, and the locus of every line.
+
+    Raises:
+        ValueError: An axis that is none of UNIT_AXES.
+    """
+    if axis not in UNIT_AXES:
+        raise ValueError(f"an axis of the units is one of {UNIT_AXES}, not {axis!r}")
+
+    alphabet = sources.BENCH_BEFORE_9NOV if axis == "bench" else sources.CANON
+    if axis == "zl2":
+        pages = list(sources.pages(reading="zl", hands=ZL_HAND))
+    else:
+        pages = [page for name in reader_sweep.PAGES for page in sources.page(name, alphabet=alphabet)]
+    out, names = [], []
+    for page in pages:
+        for paragraph in page.paragraphs:
+            for at, line in enumerate(paragraph):
+                if not line or (axis == "nofirst" and at == 0):
+                    continue
+
+                words = [units_of_word(word) for word in line]
+                if axis == "ljoint":
+                    words = [piece for word in words for piece in cut_after_l(word)]
+                words = [word for word in words if word]
+                if words:
+                    out.append(words)
+                    names.append(line[0].locus)
+    return out, names
+
+
+def units_of_word(word: sources.Word) -> tuple[str, ...]:
+    """A word in the units of its alphabet: a unit with one reading as it is, a bench with three orders as e, its sign, e."""
+    out: list[str] = []
+    for readings in word.units:
+        out += readings[0] if len(readings) == 1 else next(one for one in readings if one[0] == one[-1] == "e")
+    return tuple(out)
+
+
+def cut_after_l(word: tuple[str, ...]) -> list[tuple[str, ...]]:
+    """A word cut at its joints after l (module, Units: ljoint)."""
+    pieces, piece = [], []
+    for unit, after in zip(word, [*word[1:], None]):
+        piece.append(unit)
+        if (
+            after is not None
+            and joints.signs_of(unit)[-1] == "l"
+            and ("l", bare_first_sign(after)) not in pairs_inside_items()
+        ):
+            pieces.append(tuple(piece))
+            piece = []
+    return [*pieces, tuple(piece)]
+
+
+def bare_first_sign(unit: str) -> str:
+    first_sign = joints.signs_of(unit)[0]
+    return joints.BENCHED.get(first_sign, first_sign)
+
+
+@functools.cache
+def pairs_inside_items() -> frozenset:
+    """The pairs of neighbouring signs inside the items of the wheel, as joint_spaces.py of JOINTS_FROM takes them."""
+    sys.path.insert(0, str(JOINTS_FROM))
+    import joint_spaces
+
+    return joint_spaces.item_pairs(joint_spaces.wheel_items())
 
 
 def units_of_token(text: reader_sweep.Text, token: int) -> list:
@@ -381,10 +590,10 @@ def in_the_shape(symbols: list[int], lines: Lines) -> Lines:
 def latin_word_by_word(lines: Lines, count: int, rng: np.random.Generator) -> tuple[Lines, int, np.ndarray]:
     """
     Held-out Latin word by word (module, Texts: wordwise): every line takes Latin words until it holds the symbols
-    the member's line holds, a letter is one of its count // 17 homophones drawn evenly.
+    the member's line holds, a letter is one of its homophones (homophones_of) drawn evenly.
     """
     sizes = [sum(len(word) for word in line) for line in lines]
-    homophones = count // decrypt.NP
+    offsets, counts = homophones_of(count)
     words = iter(decrypt.latin_words(sum(sizes) + 20 * len(sizes), skip=untwist.PLANT_SKIPPED))
     out, truth = [], []
     for size in sizes:
@@ -392,11 +601,44 @@ def latin_word_by_word(lines: Lines, count: int, rng: np.random.Generator) -> tu
         held = 0
         while held < size:
             word = next(words)
-            line.append(tuple(int(letter * homophones + rng.integers(homophones)) for letter in word))
+            line.append(tuple(int(offsets[letter] + rng.integers(counts[letter])) for letter in word))
             truth += word
             held += len(word)
         out.append(line)
-    return out, homophones * decrypt.NP, np.array(truth)
+    return out, int(counts.sum()), np.array(truth)
+
+
+def homophones_of(count: int) -> tuple[np.ndarray, np.ndarray]:
+    """`count` kinds of symbol dealt to the 17 letters: count // 17 each, the rest one more to the commonest letters of Latin. Per letter its first symbol and how many it has."""
+    counts = np.full(decrypt.NP, count // decrypt.NP, dtype=np.int64)
+    counts[np.argsort(-LATIN.uni, kind="stable")[: count % decrypt.NP]] += 1
+    return np.concatenate([[0], np.cumsum(counts)[:-1]]), counts
+
+
+def latin_by_the_neighbour(lines: Lines) -> tuple[Lines, int, np.ndarray]:
+    """
+    Held-out Latin word by word (module, Units: neighbour): the NEIGHBOUR_RICH commonest letters have
+    NEIGHBOUR_MOST homophones, the others NEIGHBOUR_LEAST; which one is written is the letter before it in the
+    word modulo how many it has, the first letter of a word always its first homophone.
+    """
+    sizes = [sum(len(word) for word in line) for line in lines]
+    counts = np.full(decrypt.NP, NEIGHBOUR_LEAST, dtype=np.int64)
+    counts[np.argsort(-LATIN.uni, kind="stable")[:NEIGHBOUR_RICH]] = NEIGHBOUR_MOST
+    offsets = np.concatenate([[0], np.cumsum(counts)[:-1]])
+    words = iter(decrypt.latin_words(sum(sizes) + 20 * len(sizes), skip=untwist.PLANT_SKIPPED))
+    out, truth = [], []
+    for size in sizes:
+        line: list[tuple[int, ...]] = []
+        held = 0
+        while held < size:
+            word = next(words)
+            line.append(
+                tuple(int(offsets[letter] + before % counts[letter]) for before, letter in zip((0, *word), word))
+            )
+            truth += word
+            held += len(word)
+        out.append(line)
+    return out, int(counts.sum()), np.array(truth)
 
 
 def run_limits(args: argparse.Namespace) -> None:
@@ -552,6 +794,14 @@ def describe_table(files: list[Path]) -> str:
             cells.append(
                 f"{name} {record['text'][name]:.3f}: {above[0]}, {above[1]} of {len(record['nulls']['chain'])} (highest {highest:.3f})"
             )
+        if "candidate" in record:
+            longest = str(LONG + 2)
+            own = record["text"]["by_length"][longest]
+            above = sum(own > one["by_length"][longest] for one in record["nulls"]["chain"])
+            cells.append(
+                f"forms of {longest} and more {own:.3f}: {above} of {len(record['nulls']['chain'])} of `chain`"
+            )
+            cells.append(f"{record['starts']} starts; candidate {'yes' if record['candidate'] else 'no'}")
         out.append(f"  {record['label']:34s} " + "; ".join(cells))
     out.append(
         f"\nthe share of letters by the length of the Latin form the solver's text is split into (1: outside forms; {LONG + 2}: that and longer), the text and the median of its `chain` draws"
