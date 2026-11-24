@@ -116,7 +116,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S5 | r4 je klíč psaný vstupní abecedou | agentky kola, „over urcite“ | ne | zatím žádný |
 | S6 | řada je stupnice, znak = celé nastavení řádku | naivního čtení B | ne (starší měření) | T158, I72 |
 | S7 | kolo se netočí, točí se kniha | naivního čtení B | slabé ne | žádný |
-| S8 | `e` je zástup za nepsané znaky řady | kacířky (K3) | platí v A, slabé v B; rozšíření na `ch` slabé | I380 |
+| S8 | `e` je zástup za nepsané znaky řady | kacířky (K3) | platí v A (i na obou půlkách a po rukách), slabé v B; rozšíření na `ch` slabé | I380 |
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
 | S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině | I386, I387, I389 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
@@ -263,7 +263,7 @@ Složka výsledku `data/results/2026-11-24_ring4_column/` se doplní se zápisem
 
 **Na řádcích:** vyšel opačně: řádky se stejným znakem sdílejí přední kusy míň (T158: 0,18 proti 0,26) a nesdílejí první slovo ani koncovku (I72). Totéž znovu v S4 a S16 (řádky se stejným znakem sdílejí půlku `f`/`p` míň, 0,48 proti 0,61).
 
-**Verdikt:** „znak = celé nastavení řádku“ **ne** (dřívější měření, zopakované dnes v S4 a S16); nesený stav (S4) tím nepadal, ten padl zvlášť. „Řada do textu nevstupuje“ jako celek **otevřené, protože** jediná dnešní kladná vazba mezi pořadím řady a textem (S8, jazyk A) vznikla po prohlédnutí A; rozhodne její opakování naslepo (oddíl Rozdělané).
+**Verdikt:** „znak = celé nastavení řádku“ **ne** (dřívější měření, zopakované dnes v S4 a S16); nesený stav (S4) tím nepadal, ten padl zvlášť. „Řada do textu nevstupuje“ jako celek **otevřené, protože** jediná dnešní kladná vazba mezi pořadím řady a textem (S8) drží jen v jazyce A, kde hypotéza vznikla; opakování na půlkách A ji potvrdilo, ale naslepo není a v B je slabá. Rozhodl by text jazyka A, který při vzniku hypotézy nikdo neviděl, nebo registrace laděná na jedné půlce B a souzená na druhé.
 
 ### S7. Kolo se netočí; otáčí se kniha
 
@@ -320,7 +320,22 @@ Ruce 1 / 2 / 3: p 0,002 / 0,19 / 0,047. `f66r.54` až `.56` v kánonu sedí cel�
 
 **Z lomu a doplněk:** hypotéza „`ch` je zápis znaku místa 16 a jeho nepsaný pravý soused 172 dovolí právě jedno `e` za `ch`“ (`ch_d` 1 508 běhů o jednom `e` proti 123 o dvou, `sh_d` 748 proti 128) se změřila týmž kódem a nulou (1 000 přeskládání, kontrola prošla). **Rozšíření na `ch` nevyšlo: slabé.** Za `ch` jedno `e` sedí (V 0,034 až 0,058), ale přeskládané řady skoro stejně (p 0,13 až 0,17, opravené 0,27 až 0,39), a drží to v opačné orientaci (pravý soused) než ostatní znaky (levý); jedna řada nemůže mít obojí. Chochol `sh` jako 172: ne (za `sh` by byla mez 0, v B stojí `sh` + jedno `e` + `d` 748×, V 0,53). Zopakování pro ostatní znaky v tomtéž zápisu drží (A opravené p 0,005, B 0,055). Lavice jako „16 + X“ se součtem mezí: nerozhodnuto, protože meze jsou tak široké, že je splní každá řada; lavice jako holé X v A slabé (opravené p 0,036). Výsledek je v [doplňku 1 výsledku lavic](../data/results/2026-11-24_bench_choice/README.md).
 
-**Co by rozhodlo:** opakování naslepo na půlce jazyka A, kterou nikdo neviděl, a po rukách (oddíl Rozdělané).
+**Opakování** tou registrací beze změny:
+
+| sada | pořadí z 5 000 | p | opravené p |
+|---|---|---|---|
+| liché stránky A | 9. | 0,0018 | 0,006 |
+| sudé stránky A | 4. | 0,0008 | 0,002 |
+| ruka 1 | | 0,0018 | |
+| ruka 3, stránky A (2 stránky, 167 běhů) | 3. | 0,0006 | |
+| ruka 3, stránky B | | 0,053 | |
+| ruka 2 | | 0,19 | |
+
+Vazba nestojí na několika stránkách, drží na obou půlkách A. **Naslepo to ale není**: kacířka hypotézu vymyslela na celém A. Neviděná data jsou B, a tam zůstává slabé. V je na půlkách 0,10 až 0,11, předpověď V = 0 neplatí ani tady. Varianta „za `ch` jedno `e`“ jako nová registrace, laděná na lichých stránkách A a souzená na sudých: v A p 0,0010; v B sníží V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 nejde (zbývá `sh_d` + `e` 748 a `t_d` + `ee` 258): slabé, oprava jednoho zlomu, ne jazyk B. S výhradou výš to v rozporu není: orientace je tu pevně smíšená (za `ch` pravý soused, jinde levý), vybraná předem; jednotná orientace vyjde hůř než I380. Po rukách, s lavicí čtenou podle ruky (S15): drží ruka 1, ruce 2 a 3 ne; uvnitř ruky 3 drží stránky A a stránky B ne. Vazba tedy jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje (v ruce 1 ji nevytvoří, v rukách 2 a 3 nedoplní). Na `f101r` (ruka 1) je přes mez 9 ze 105 běhů, na `f76r` (ruka 2) 106 z 247, skoro všechny `ch`/`sh` + `e` + `d` (`shedy`, `chedy`).
+
+**Verdikt opakování:** I380 drží na obou půlkách A i po rukách v jazyce A; mimo A slabé. Jsou běhy `e` podle řady a lavice bez `e` vlevo dvě vlastnosti jazyka A, nebo jeden mechanismus (jiný způsob psaní `e` v A): **otevřené, protože** jedna druhou nevysvětluje a stránek A mimo ruku 1 jsou jen dvě. Dál: `sh` se svým místem jako nová registrace, laděná na jedné půlce B a souzená na druhé (nepostaveno). Ve FAKTA zatím nezapsané.
+
+[Opakování](../data/results/2026-11-24_e_placeholder_repeat/README.md).
 
 [Výsledek](../data/results/2026-11-24_e_placeholder/README.md); FAKTA I380.
 
@@ -417,7 +432,7 @@ Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), 
 
 **Meze:** volba (c) neřeší lavice ani předpony `d`, `s`, `l`; zisky okolí po jednom; pravidlo „znak navíc“ je agentky; párování se sloupcem v (d) jen geometrické.
 
-**Z lomu:** E→A krok za slovo s návratem na začátku řádku, `k`→`t` podíl napsaného řádku. Před `k`/`t` vstupuje do slova ~1 bit na pozici, kterou nevysvětlí poloha ani konec předchozího slova: kandidát na místo, kde nese informaci první krok čtení. Pokles `e` je podle agentky nejspíš týž drift jako E→A. **Rozpor nevyřešený:** v S13 má první slovo v B +0,146, tady v jednotkách kánonu +0,029; čím se liší (dělení slova, ubraný znak navíc, jiné `e`), nikdo neví. Je připsaný k I382 i I388 jako otevřený (oddíl Rozdělané).
+**Z lomu:** E→A krok za slovo s návratem na začátku řádku, `k`→`t` podíl napsaného řádku. Před `k`/`t` vstupuje do slova ~1 bit na pozici, kterou nevysvětlí poloha ani konec předchozího slova: kandidát na místo, kde nese informaci první krok čtení. Pokles `e` je podle agentky nejspíš týž drift jako E→A. **Rozpor s S13, vyřešený:** S13 měla pro první slovo v B +0,146, tady +0,029. Rozdíl dělá jediná věc: slova s `k`/`t` bez `e` za ním (58 až 61 % slov), která tahle sonda počítá jako běh 0 a sonda S13 vynechává; jednotky jsou v obou stejné. Odpovídají na dvě otázky: když za vysokým znakem běh `e` je, je v prvním slově delší (B +0,10 až +0,15, z 4,7 až 5,9; A hraniční); má slovo s vysokým znakem v prvním slově častěji dva a víc `e` (B +0,029, A −0,029, skoro ne). Obojí dohromady: první slovo v B je spíš na krajích (žádné `e`, nebo dlouhý běh). Ve FAKTA (I382, I388) stojí rozpor zatím jako otevřený; vysvětlení je ve [výsledku S13](../data/results/2026-11-24_run_length/README.md).
 
 **Co by rozhodlo dál:** nese volba před `k`/`t` totéž co třída E/A téhož slova (vzájemná informace při dané poloze); přepíná se `k`/`t` uvnitř řádku jednou (schod), nebo plynule; zmizí pokles běhu `e` při dané třídě slova.
 
@@ -447,7 +462,7 @@ FAKTA I371.
 
 **Meze:** „volné vůči okolí“ není nosič otevřeného textu, náhodná volba písaře dá totéž; na jeho stránkách málo běhů (406).
 
-**Z lomu:** počet `e` za vysokým znakem je stav nesený řádkem; předáno do S11, kde se „první slovo je zvláštní“ nepotvrdilo (rozpor u S11).
+**Z lomu:** počet `e` za vysokým znakem je stav nesený řádkem; předáno do S11, kde se „první slovo je zvláštní“ v jiné definici nepotvrdilo. Rozdíl obou čísel je vysvětlený (u S11): +0,146 platí pro slova, kde za vysokým znakem `e` je; mezi všemi slovy s vysokým znakem je to +0,029. Směr je tím dořešený.
 
 [Výsledek](../data/results/2026-11-24_run_length/README.md); FAKTA I382.
 
@@ -509,7 +524,7 @@ Slovo samo nad sousedy nepřidá nic: totéž slovo se píše s lavicí i bez n�
 | 3 | 402 | −4,64 / **−2,93** / −3,79 | −3,81 / −3,23 / **−2,82** |
 | 3, jen stránky A (bez síly) | 25 | **−2,33** / −3,66 / −5,14 | −3,34 / **−3,04** / −4,00 |
 
-Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí nic (sousedé jako u holého `k`: `o`, začátek slova), v rukách 2 a 3 jedno `e` (sousedé `ch`, `sh`, `e`). Výhra `eXe` v celé knize a v B je tedy směs rukou; uvnitř ruky se `eX` od `eXe` rozlišit nedá. Stránky A ruky 3 jdou s rukou 1 a stránky B ruky 3 s rukou 2, to mluví pro jazyk, ne pro ruku 1; jenže A ruky 3 má jen 25 lavic.
+Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí nic (sousedé jako u holého `k`: `o`, začátek slova), v rukách 2 a 3 jedno `e` (sousedé `ch`, `sh`, `e`). Výhra `eXe` v celé knize a v B je tedy směs rukou; uvnitř ruky se `eX` od `eXe` rozlišit nedá. Stránky A ruky 3 jdou s rukou 1 a stránky B ruky 3 s rukou 2, to mluví pro jazyk, ne pro ruku 1; jenže A ruky 3 má jen 25 lavic. Stejně se uvnitř ruky 3 dělí i běhy `e` podle řady (S8, opakování): obě vlastnosti jdou s jazykem.
 
 **Verdikt:** otvírák (znak místa 16 + vysoký znak) **ne**; lavice s vysokým znakem pohltí `e` vpravo ve všech rukách a vlevo jen v rukách 2 a 3 (jazyk B), v ruce 1 (jazyk A) stojí vlevo jako holý vysoký znak (**platí**). Je rozdíl jazyk, nebo ruka: **otevřené, protože** text jazyka A od jiné ruky než 1 se stovkou lavic v knize není. „Vysoký znak nejblíž místu 16“ **slabé**, bez nuly pořadí. `ch` jako zápis znaku místa 16 **slabé** a chochol `sh` jako 172 **ne** (S8). Čtení v kódu se tím nemění (lavice zůstává jedna jednotka mimo kolo, rozhodnutí z 23. 11.); je to důvod zkusit čtení `e`+znak+`e` jako osu u dalších rodin.
 
@@ -555,7 +570,7 @@ Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí ni
 
 - **Mez baterie** (S10): všechna „ne“ členů bez stavu souzených nulou `words` jsou slepá ke každé šifře slovo za slovo; slabičný kód baterie nevidí nikdy.
 - **Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele** (S16); čtenář po paprsku čte jednoznačně jen malou část slov a žádná jedna informace na řádek to nespraví.
-- **První vazba pořadí řady na text** (S8): řada f57v omezuje běhy `e` v jazyce A líp než přeskládané řady; s výhradou, že hypotéza vznikla na A a kontrola prošla ve druhé registraci.
+- **První vazba pořadí řady na text** (S8): řada f57v omezuje běhy `e` v jazyce A líp než přeskládané řady, i na obou půlkách A; s výhradou, že hypotéza vznikla na A, kontrola prošla ve druhé registraci a v B je vazba slabá.
 
 ## Co zůstává otevřené
 
@@ -563,9 +578,11 @@ Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí ni
 |---|---|
 | proč je vstupní abeceda na r2 i r4 (S5) | r4 není klíč v pořadí ani sloupec; jiné čtení r4 (rozklad položek na znaky, 170/172 jako jeden znak) nezkoušené |
 | co určuje, kolik znaků z položky se vezme (S1) | tvar, který nakreslené kolo od `matched` odliší; do té doby se plná rodina nestaví |
-| `qokeeody` proti `qokeody` (S1, S13) | v S1 to rozhodne druhé písmeno na `d`/`l`; z okolí, stránky ani řádku nic |
+| `qokeeody` proti `qokeody` (S1, S13) | v S1 o tom rozhodne druhé písmeno na `d`/`l`; z okolí, stránky ani řádku nic; rozhodl by postup, který kotvu napíše a od `matched` se odliší |
 | jsou nejvyšší členové bez stavu na cestě `untwist` přehlédnutý zásah (S10) | nula, která slovo za slovo vidí (Rozdělané) |
 | je rozdíl lavice v A proti B jazyk, nebo ruka (S14, S15) | text jazyka A od jiné ruky než 1 se stovkou lavic; v knize není |
+| jsou běhy `e` podle řady a lavice bez `e` vlevo v A jeden mechanismus (S8, S15) | jedna druhou nevysvětluje; rozhodl by postup, který v A napíše obojí |
+| drží vazba řady na `e` i v B se `sh` na jeho místě (S8) | registrace laděná na jedné půlce B a souzená na druhé |
 | co přepíná `k`/`t` po řádku (S11) | schod, nebo plynule; nese volba před `k`/`t` totéž co třída E/A |
 | `f`/`p` na kole 9 z 9 po půlkách (S4, S7) | chce vysvětlení; v textu stojí `f`/`p` skoro jen na prvních řádcích odstavců |
 | čím nastavení zjednoznační čtení (S16) | čtenář „k-tý výskyt kusu po směru od zobáčku“, čtenář jen kusů s vysokým znakem, `-dy` jako značka konce |
@@ -583,11 +600,9 @@ Otázky na něj:
 Tohle k 24. 11. 2026 nedoběhlo; výsledky se doplní.
 
 - **Pokračování sloupce f66r** (S4). První část je hotová (rodina neseného stavu ne s kontrolou, část A, r4 proti sloupcům). Běží čtyři hypotézy z lomu: zvláštní znak sloupce znamená „nastavení se nemění, pokračuj“ (řádek vedle navazuje na řádek nad ním); znak jako relativní krok místo absolutní polohy; „po ruce“ jako výseč, ne jeden paprsek; první řádek odstavce jako zvláštní třída (`f`/`p`). Složky `data/results/2026-11-24_column_state/` a `_ring4_column/` se doplní se zápisem do FAKTA.
-- **Opakování I380 naslepo na půlkách jazyka A** (S8): hypotéza vznikla po prohlédnutí A; opakování na půlce, kterou nikdo neviděl, a také po rukách (ruka 1 proti rukám 2 a 3), protože tytéž ruce se liší i u lavice (S15).
 - **Nula, která vidí šifru slovo za slovo** (S10): staví ji agentka kola do `box.battery`; nejvyšší členové `none` a pozadí, rukopis i zasazená latina; texty `prose`, `noise`, `hungarian` a `syll200` z mezí baterie jako kontrola. Výsledek půjde do `data/results/2026-11-24_wordwise_null/`.
-- **Rozpor dvou sond o prvním slově řádku** (S11, S13): běh dvou a více `e` za `k`/`t` v prvním slově řádku v B jednou +0,146 (z 5,5), jednou v jednotkách kánonu +0,029; připsaný k I382 a I388 jako otevřený. Rozhodne srovnání dělení slova, ubraného znaku navíc a čtení `e` v obou sondách.
 
 ## Kde to je
 
-- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
+- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
 - FAKTA I370 až I389.
