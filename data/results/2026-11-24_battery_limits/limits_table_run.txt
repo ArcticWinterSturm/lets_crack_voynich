@@ -1,0 +1,42 @@
+substitution path: his four pages' lines, ~4000 places a text; z of C (solver's Latin) and E (letters in Latin forms); read = both z >= 5
+text       | null words (families)            | null dealt (default)             | A best language (dealt)  | reader letters: beyond, back
+prose      | no   C z     0.2 E 0.83 z     0.2 | READ C z   281.5 E 0.83 z   119.7 | mhg          z    5.8  | -0.122, 0.986
+abbrev     | no   C z    -9.0 E 0.78 z    -3.7 | READ C z    60.6 E 0.78 z    64.8 | occitan      z    5.2  | -0.108, nan
+contract   | no   C z     0.3 E 0.78 z     0.2 | READ C z  4085.5 E 0.78 z    10.3 | mhg          z    5.6  | -0.107, 0.957
+recipe     | no   C z     5.6 E 0.88 z     0.5 | READ C z    80.7 E 0.88 z    15.9 | occitan      z    5.2  | -0.145, nan
+syll60     | no   C z     0.7 E 0.40 z    -0.6 | no   C z    76.4 E 0.40 z     0.4 | lombardapoc  z    7.0  | -0.080, nan
+syll200    | no   C z     0.6 E 0.43 z     0.0 | READ C z    39.7 E 0.43 z     9.7 | mnd          z    2.8  | -0.075, nan
+nomen50    | no   C z    -5.0 E 0.76 z    -0.7 | READ C z    49.8 E 0.76 z    11.9 | occitan      z    5.2  | -0.106, nan
+nomen200   | no   C z     3.4 E 0.76 z     0.1 | READ C z    87.5 E 0.76 z   105.8 | latin        z    6.3  | -0.129, nan
+hungarian  | no   C z    11.4 E 0.49 z     0.3 | no   C z    80.3 E 0.49 z     1.6 | catalan      z    7.4  | -0.090, 0.136
+oldczech   | no   C z    -0.1 E 0.50 z     2.3 | READ C z    24.8 E 0.50 z     6.0 | mhg          z    7.3  | -0.097, 0.376
+cuman      | no   C z     0.7 E 0.48 z     0.6 | READ C z   486.8 E 0.48 z    21.8 | occitan      z    6.7  | -0.090, 0.150
+noise      | no   C z     0.5 E 0.39 z     nan | no   C z    -1.8 E 0.39 z     0.7 | northitalian z    2.2  | -0.005, nan
+
+what the solver reads (null words run), first 150 letters:
+  prose      in hoc libro contenta cui liber dicitur secretum secretorum a ris toti lis siue liber de regimine principum regum et dominorum considerandum est c u o
+  abbrev     in hoc libro l tenta cui liber dicit secretum secreto t a ris toti lis siue liber de regimine principum regum et domino t l sidera n dum hc g trans la
+  contract   in hoc libro tenta cui liber dicitur se c re tu secreto a ris toti lis siue liber de regimine principum regum et domino considera n du e c trans lator
+  recipe     per se uel cum sirupo uel cum melle ut paciens melius possit accipe recu arta nari os es sanguine adusto purgabis cum decoccione uiola rum prunorum se
+  syll60     a e ue e eo n iu sca se e cc t ii ne ra e m diu s cina s lti arcu i on asino l uio nasi nos a a sua si cum os le c o i cum m p t s ius cina s m u at l
+  syll200    n t c tu uel uie n t s s lui m u u uel l tuis c acre lia o a i lia on ne uiso an n et mi cc iu u uel l tui i t i ei c uisa or uili et ac ore r c u i e
+  nomen50    s c b a libro contenta du liber dicitur secretum secretorum a ris toti lis b d liber u m regimine principum regum et dominorum considerandum b b su tr
+  nomen200   n c cas c contenta d l liber s d secretum secretorum a r isto tili sal liber an p d principum regum et dominorum considerandum d or n trans lator h r 
+  hungarian  niti r d m asa dent et tem tassi ac es eo t pure s recue le per est ardet p e les b iu in apos a r uim o a r o mi s r i c mota n c b e es p os a r uim
+  oldczech   at an et eo et i est a senem c et n m uti me c a te tante tu sis sap u ci t i u est i c uane s de ua rete mi sue si si et u meo i sur noui ce de pane 
+  cuman      e tum t an ali pir si i in s inci tui tur et i u m t ut t a o me sint u la r p a san in in u m se o or s o orta t a tam in t eneo me san c a de n in t
+  noise      at sui aue eu r n lu c a e c in c uen n n la o l r uuam ulnas l a a en si o i t il os te ei l os la a ei te ii t t cani e en c si l o m n meu l u l ne
+
+round_trip path (planted member, his four pages' shape, null words):
+prose      | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    13.4 E 0.76 z    82.1 | incipit cuidam tractatus breuis et utilis ad de c la r an dum c ue da m ob s cure dicta in libro secretis e c r et or u 
+abbrev     | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    17.1 E 0.74 z    55.6 | incipit cuidam tractatus breuis d utilis ad de clara n dum c ue da m ob s cure dicta in libro se c reti secreto t a ris 
+contract   | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    10.6 E 0.72 z    19.0 | incipit cuidam tractat breui se utilis ad de clara n d u c ue da ob s cure dicta in libro se c reti secreto a ris toti l
+recipe     | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    27.8 E 0.81 z    18.5 | uiole et pruna semina citruli melonis cucumeris etc u cur b ite bulliant in acu a et in parte huius colatur e resoluantu
+syll60     | trip back 1.000, parsed 1.000, pages back 1.000 | no   C z     2.4 E 0.47 z     0.7 | m ur m in rear uos c nou s arma nos en u arta tuae mare t a re tui ita due s re tu c uuis e es no ma nouis c t au suas c
+syll200    | trip back 1.000, parsed 1.000, pages back 1.000 | no   C z     4.6 E 0.40 z     0.1 | i a suci i le r rete ere ne ei uum ci die ni at ii lu s o a ir da r noe ma iua mee r u le l d t et i diu si u l t d nili
+nomen50    | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    14.5 E 0.72 z    17.5 | incipit cuidam tractatus u re uis n u utilis t c de c la r an dum c ue d amo u s cure dictas cli ur o secretis e c r et 
+nomen200   | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z   221.3 E 0.70 z    28.1 | incipit cuidam tractatus breuis c u utilis d r de c la r an dum as ob s cure dicta n c s c se c reti secretorum a r i s 
+hungarian  | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z     8.0 E 0.44 z    10.8 | h ana n to ne se r n a la i datis ad ac to n ho mi cen n esse r ci s terre ceno t to e ne u re c recu in a mola r ue me 
+oldczech   | trip back 1.000, parsed 1.000, pages back 1.000 | READ C z    33.6 E 0.46 z     5.6 | m o da eo ii t i m to mem amo d s mala me r s tui au nati t ad m t i t i to m dia s mi et ii as t s l o sile l b ra m et
+cuman      | trip back 1.000, parsed 1.000, pages back 1.000 | no   C z     4.5 E 0.48 z    27.8 | t i c ce le dans a car p a e le n d ana ii c t i c ce le d an cas ac a r p a e le n d an cara clari o t an ma o t ire mi
+noise      | trip back 1.000, parsed 1.000, pages back 1.000 | no   C z    -1.3 E 0.37 z     0.2 | n ui u u or m u u u da m s o e d in curti ac a ea n c cun ui eum am ua iiii u de c dici iii s n s du cute in d t d de un

@@ -1,0 +1,103 @@
+box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+line_plan: parts of lines of 5 words and more for (a); seed 20261124; null draws 200, plants 100
+
+(a) the drift along the line: inner words, score E 0 / EA 0.5 / A 1 (and t share among k/t words)
+  his four pages                           class          614 words; drift +0.225 (null -0.003 +- 0.073, z +3.1); slope a word short +0.0185 long +0.0326, short / long +0.57; planted abs +1.08 [+0.39 +2.08], planted rel +0.99 [+0.22 +3.23]
+      short (L 5..10, 438 words) by absolute place 1..7+: 0.43 0.60 0.55 0.48 0.65 0.60 0.56 | by relative place: 0.46 0.52 0.56 0.49 0.63 0.60 0.59
+      long  (L 11..13, 176 words) by absolute place 1..7+: 0.29 0.63 0.55 0.62 0.55 0.68 0.67 | by relative place: 0.29 0.59 0.59 0.58 0.62 0.69 0.78
+  his four pages                           class e+bench  744 words; drift +0.174 (null +0.002 +- 0.069, z +2.5); slope a word short +0.0096 long +0.0297, short / long +0.32; planted abs +0.93 [+0.21 +3.38], planted rel +1.04 [+0.16 +4.26]
+      short (L 5..10, 527 words) by absolute place 1..7+: 0.33 0.45 0.38 0.35 0.49 0.43 0.43 | by relative place: 0.39 0.37 0.42 0.35 0.41 0.49 0.42
+      long  (L 11..13, 217 words) by absolute place 1..7+: 0.18 0.42 0.44 0.45 0.43 0.55 0.52 | by relative place: 0.18 0.44 0.41 0.47 0.51 0.55 0.56
+  his four pages                           t              363 words; drift -0.002 (null +0.007 +- 0.088, z -0.1); slope a word short -0.0064 long +0.0183, short / long -0.35; planted abs +0.09 [-2.05 +2.31], planted rel -0.20 [-4.21 +1.87]
+      short (L 5..10, 273 words) by absolute place 1..7+: 0.36 0.43 0.28 0.47 0.27 0.41 0.30 | by relative place: 0.43 0.33 0.30 0.45 0.41 0.28 0.35
+      long  (L 11..13, 90 words) by absolute place 1..7+:   -  0.50 0.50   -    -    -  0.67 | by relative place:   -  0.50 0.50   -  0.53 0.69   - 
+  ZL                                       class          17176 words; drift +0.200 (null +0.001 +- 0.014, z +13.8); slope a word short +0.0222 long +0.0188, short / long +1.19; planted abs +1.01 [+0.81 +1.19], planted rel +1.58 [+1.25 +1.85]
+      short (L 5..10, 9679 words) by absolute place 1..7+: 0.37 0.41 0.43 0.45 0.45 0.45 0.49 | by relative place: 0.36 0.38 0.40 0.42 0.45 0.49 0.49
+      long  (L 11..26, 7497 words) by absolute place 1..7+: 0.35 0.41 0.42 0.46 0.45 0.48 0.51 | by relative place: 0.34 0.41 0.44 0.47 0.46 0.51 0.59
+  ZL                                       class e+bench  20730 words; drift +0.181 (null -0.000 +- 0.012, z +15.6); slope a word short +0.0198 long +0.0173, short / long +1.15; planted abs +1.00 [+0.85 +1.18], planted rel +1.56 [+1.27 +1.91]
+      short (L 5..10, 12219 words) by absolute place 1..7+: 0.25 0.29 0.30 0.34 0.34 0.35 0.40 | by relative place: 0.29 0.27 0.29 0.30 0.33 0.36 0.39
+      long  (L 11..26, 8511 words) by absolute place 1..7+: 0.29 0.34 0.35 0.39 0.37 0.39 0.43 | by relative place: 0.28 0.34 0.37 0.39 0.38 0.44 0.51
+  ZL                                       t              11462 words; drift +0.186 (null +0.001 +- 0.017, z +11.0); slope a word short +0.0275 long +0.0134, short / long +2.05; planted abs +1.00 [+0.76 +1.27], planted rel +1.60 [+1.18 +2.07]
+      short (L 5..10, 6912 words) by absolute place 1..7+: 0.31 0.30 0.35 0.35 0.37 0.41 0.42 | by relative place: 0.27 0.30 0.32 0.32 0.39 0.41 0.43
+      long  (L 11..26, 4550 words) by absolute place 1..7+: 0.26 0.30 0.31 0.33 0.31 0.34 0.38 | by relative place: 0.26 0.30 0.31 0.35 0.36 0.38 0.41
+  ZL, the words of a part shuffled         class          17082 words; drift -0.009 (null -0.001 +- 0.014, z -0.6); slope a word short -0.0004 long -0.0010, short / long +0.37; planted abs +0.56 [-3.37 +3.25], planted rel +0.33 [-3.45 +3.38]
+      short (L 5..10, 9635 words) by absolute place 1..7+: 0.47 0.47 0.48 0.46 0.46 0.43 0.47 | by relative place: 0.46 0.47 0.47 0.47 0.46 0.48 0.44
+      long  (L 11..26, 7447 words) by absolute place 1..7+: 0.50 0.50 0.48 0.49 0.49 0.52 0.47 | by relative place: 0.49 0.50 0.48 0.49 0.49 0.49 0.47
+  ZL, the words of a part shuffled         class e+bench  20396 words; drift -0.006 (null +0.001 +- 0.012, z -0.6); slope a word short -0.0006 long -0.0002, short / long +3.30; planted abs +0.20 [-3.20 +3.91], planted rel +0.05 [-5.50 +3.67]
+      short (L 5..10, 12005 words) by absolute place 1..7+: 0.35 0.33 0.35 0.34 0.36 0.33 0.38 | by relative place: 0.38 0.34 0.35 0.35 0.34 0.35 0.35
+      long  (L 11..26, 8391 words) by absolute place 1..7+: 0.41 0.43 0.41 0.42 0.41 0.43 0.41 | by relative place: 0.41 0.42 0.41 0.41 0.41 0.42 0.40
+  ZL, the words of a part shuffled         t              10910 words; drift -0.027 (null +0.003 +- 0.018, z -1.7); slope a word short -0.0071 long +0.0010, short / long -7.32; planted abs +0.60 [-1.07 +3.31], planted rel +0.75 [-2.51 +6.17]
+      short (L 5..10, 6597 words) by absolute place 1..7+: 0.40 0.39 0.35 0.36 0.38 0.32 0.34 | by relative place: 0.37 0.40 0.38 0.37 0.33 0.38 0.34
+      long  (L 11..26, 4313 words) by absolute place 1..7+: 0.33 0.36 0.32 0.33 0.35 0.39 0.34 | by relative place: 0.33 0.34 0.33 0.37 0.36 0.36 0.33
+  ZL, the lines broken elsewhere           class          17143 words; drift -0.001 (null -0.000 +- 0.013, z -0.0); slope a word short +0.0002 long -0.0000, short / long -35.76; planted abs +0.04 [-4.77 +3.76], planted rel -0.03 [-4.50 +2.55]
+      short (L 5..10, 9494 words) by absolute place 1..7+: 0.49 0.48 0.50 0.47 0.46 0.49 0.48 | by relative place: 0.46 0.50 0.48 0.48 0.46 0.49 0.50
+      long  (L 11..26, 7649 words) by absolute place 1..7+: 0.48 0.48 0.47 0.48 0.47 0.48 0.46 | by relative place: 0.48 0.47 0.48 0.46 0.48 0.47 0.48
+  ZL, the lines broken elsewhere           class e+bench  20476 words; drift +0.009 (null -0.001 +- 0.013, z +0.7); slope a word short +0.0010 long +0.0007, short / long +1.39; planted abs +0.41 [-1.53 +3.03], planted rel +0.15 [-4.56 +3.91]
+      short (L 5..10, 11835 words) by absolute place 1..7+: 0.35 0.35 0.36 0.36 0.35 0.39 0.38 | by relative place: 0.36 0.36 0.36 0.37 0.34 0.36 0.39
+      long  (L 11..26, 8641 words) by absolute place 1..7+: 0.40 0.40 0.39 0.41 0.39 0.41 0.39 | by relative place: 0.40 0.39 0.39 0.39 0.40 0.39 0.41
+  ZL, the lines broken elsewhere           t              10966 words; drift +0.008 (null -0.001 +- 0.018, z +0.5); slope a word short +0.0013 long +0.0001, short / long +13.03; planted abs +0.26 [-3.47 +4.84], planted rel +0.17 [-5.98 +2.57]
+      short (L 5..10, 6374 words) by absolute place 1..7+: 0.37 0.39 0.38 0.37 0.38 0.38 0.35 | by relative place: 0.36 0.36 0.39 0.36 0.39 0.40 0.35
+      long  (L 11..26, 4592 words) by absolute place 1..7+: 0.34 0.31 0.36 0.37 0.34 0.32 0.34 | by relative place: 0.34 0.33 0.36 0.32 0.34 0.37 0.32
+  his pages, the lines broken elsewhere    class          615 words; drift +0.032 (null -0.005 +- 0.070, z +0.5); slope a word short -0.0034 long +0.0071, short / long -0.49; planted abs +0.01 [-2.72 +3.72], planted rel +0.29 [-2.75 +2.03]
+      short (L 5..10, 419 words) by absolute place 1..7+: 0.56 0.56 0.71 0.59 0.60 0.63 0.54 | by relative place: 0.51 0.61 0.65 0.60 0.62 0.57 0.59
+      long  (L 11..13, 196 words) by absolute place 1..7+: 0.31 0.61 0.56 0.54 0.72 0.48 0.49 | by relative place: 0.31 0.66 0.54 0.63 0.43 0.39 0.72
+  his pages, the lines broken elsewhere    class e+bench  740 words; drift +0.031 (null +0.006 +- 0.062, z +0.4); slope a word short +0.0049 long -0.0040, short / long -1.24; planted abs -0.04 [-2.25 +1.72], planted rel +0.16 [-3.27 +2.93]
+      short (L 5..10, 517 words) by absolute place 1..7+: 0.38 0.39 0.48 0.44 0.49 0.46 0.43 | by relative place: 0.36 0.41 0.47 0.43 0.44 0.46 0.44
+      long  (L 11..13, 223 words) by absolute place 1..7+: 0.30 0.45 0.43 0.48 0.58 0.41 0.36 | by relative place: 0.30 0.50 0.46 0.53 0.35 0.29 0.47
+  his pages, the lines broken elsewhere    t              358 words; drift +0.061 (null +0.002 +- 0.096, z +0.6); slope a word short +0.0038 long +0.0122, short / long +0.31; planted abs -0.02 [-1.71 +2.22], planted rel +0.32 [-2.18 +2.79]
+      short (L 5..10, 254 words) by absolute place 1..7+: 0.41 0.48 0.53 0.35 0.47 0.52 0.38 | by relative place: 0.31 0.46 0.54 0.43 0.45 0.50 0.38
+      long  (L 11..13, 104 words) by absolute place 1..7+:   -  0.30 0.30 0.50 0.64   -  0.40 | by relative place:   -  0.29 0.44 0.50 0.42 0.50 0.33
+  Latin on ZL's lines                      class          18425 words; drift +0.011 (null -0.000 +- 0.012, z +0.9); slope a word short +0.0003 long +0.0022, short / long +0.15; planted abs +0.49 [-4.69 +2.57], planted rel +0.28 [-2.44 +4.98]
+      short (L 5..10, 10820 words) by absolute place 1..7+: 0.35 0.35 0.36 0.35 0.36 0.38 0.34 | by relative place: 0.36 0.34 0.36 0.37 0.34 0.36 0.35
+      long  (L 11..26, 7605 words) by absolute place 1..7+: 0.33 0.36 0.36 0.36 0.35 0.37 0.36 | by relative place: 0.32 0.37 0.36 0.34 0.37 0.36 0.36
+  Latin on ZL's lines                      class e+bench  18425 words; drift +0.011 (null +0.001 +- 0.012, z +0.9); slope a word short +0.0003 long +0.0022, short / long +0.15; planted abs +0.46 [-1.93 +3.22], planted rel -0.05 [-6.25 +2.86]
+      short (L 5..10, 10820 words) by absolute place 1..7+: 0.35 0.35 0.36 0.35 0.36 0.38 0.34 | by relative place: 0.36 0.34 0.36 0.37 0.34 0.36 0.35
+      long  (L 11..26, 7605 words) by absolute place 1..7+: 0.33 0.36 0.36 0.36 0.35 0.37 0.36 | by relative place: 0.32 0.37 0.36 0.34 0.37 0.36 0.36
+  Latin on ZL's lines                      t              12505 words; drift -0.002 (null -0.000 +- 0.015, z -0.1); slope a word short +0.0022 long -0.0021, short / long -1.07; planted abs -0.10 [-4.61 +4.96], planted rel -0.84 [-5.70 +2.58]
+      short (L 5..10, 7293 words) by absolute place 1..7+: 0.63 0.63 0.64 0.67 0.61 0.61 0.66 | by relative place: 0.63 0.63 0.64 0.62 0.65 0.63 0.66
+      long  (L 11..26, 5212 words) by absolute place 1..7+: 0.67 0.61 0.65 0.63 0.66 0.62 0.64 | by relative place: 0.67 0.62 0.64 0.67 0.64 0.61 0.63
+
+(b) the first and the last word
+  the signs of the f66r column (34): o 5 y 4 d 4 f 4 x 3 s 2 sh 2 t 2 @169; 1 air 1 c 1 @172; 1 @195; 1 l 1 r 1 p 1
+  his four pages: extra + commoner (ratio 3, rest >= 5) by place: first 0.159 (145) second 0.075 (134) inner 0.071 (720) last 0.080 (138)
+      the extra signs at the first place (23): o 4 d 3 p 3 sh 3 y 3 s 2 ch 1 k 1 q 1 t 1 r 1
+      of them signs of the row 0.70 (first units of inner words 0.49); total variation to the f66r column 0.398, the first units of inner words drawn as many 0.621 +- 0.064 (z -3.5); to the first units of inner words 0.384
+      the extra signs at inner places (51): ch 7 l 7 sh 6 k 5 s 4 r 3 al 3 q 3 d 3 p 2 o 2 t 1
+      of them signs of the row 0.47; total variation to the f66r column 0.657; the first place's against inner extras drawn as many 0.711 +- 0.061 (z -5.1); first against inner extras 0.454
+      e.g. ochor=o+chor, dchol=d+chol, oaiin=o+aiin, chokaiin=ch+okaiin, oaiin=o+aiin, kor=k+or, qor=q+or, saiin=s+aiin, oar=o+ar, pdaiin=p+daiin, shdy=sh+dy, dsheol=d+sheol
+      EVA ends in m or g by place: first 0.014 second 0.030 inner 0.018 last 0.239
+  ZL: extra + commoner (ratio 3, rest >= 5) by place: first 0.380 (4882) second 0.180 (4377) inner 0.180 (21153) last 0.244 (4663)
+      the extra signs at the first place (1857): s 323 d 309 y 288 t 266 p 218 o 119 sh 67 k 58 l 53 ch 52 q 33 f 18
+      of them signs of the row 0.72 (first units of inner words 0.47); total variation to the f66r column 0.474, the first units of inner words drawn as many 0.605 +- 0.008 (z -15.5); to the first units of inner words 0.624
+      the extra signs at inner places (3806): ch 573 l 454 k 422 sh 298 o 268 d 264 t 252 q 221 r 192 s 167 cth 120 y 106
+      of them signs of the row 0.56; total variation to the f66r column 0.572; the first place's against inner extras drawn as many 0.572 +- 0.010 (z -10.0); first against inner extras 0.527
+      e.g. sory=s+ory, odar=o+dar, yshey=y+shey, ydain=y+dain, shoy=sh+oy, ycho=y+cho, dchar=d+char, cpho=cph+o, ydoin=y+doin, ycheey=y+cheey, dcheo=d+cheo, dchaiin=d+chaiin
+      EVA ends in m or g by place: first 0.009 second 0.008 inner 0.010 last 0.157
+  ZL, the words of a part shuffled: extra + commoner (ratio 3, rest >= 5) by place: first 0.232 (4882) second 0.223 (4377) inner 0.207 (21153) last 0.236 (4663)
+      the extra signs at the first place (1134): ch 133 d 122 s 120 t 89 l 87 o 83 y 82 k 81 sh 70 p 51 q 42 cth 34
+      of them signs of the row 0.57 (first units of inner words 0.50); total variation to the f66r column 0.470, the first units of inner words drawn as many 0.546 +- 0.011 (z -6.7); to the first units of inner words 0.371
+      the extra signs at inner places (4382): ch 488 l 486 k 390 d 373 t 347 s 309 o 293 sh 281 y 241 q 227 r 198 p 196
+      of them signs of the row 0.59; total variation to the f66r column 0.516; the first place's against inner extras drawn as many 0.516 +- 0.013 (z -3.6); first against inner extras 0.110
+      e.g. shar=sh+ar, cphar=cph+ar, oydar=o+ydar, os=o+s, os=o+s, ydain=y+dain, shodain=sh+odain, kshy=k+shy, ?tol=?+tol, dchaiin=d+chaiin, chydaiin=ch+ydaiin, tchey=t+chey
+      EVA ends in m or g by place: first 0.030 second 0.031 inner 0.028 last 0.032
+  ZL, the lines broken elsewhere: extra + commoner (ratio 3, rest >= 5) by place: first 0.237 (4882) second 0.222 (4377) inner 0.209 (21153) last 0.223 (4663)
+      the extra signs at the first place (1156): ch 148 t 116 d 115 k 106 s 102 p 76 l 75 o 68 sh 65 y 64 q 45 cth 38
+      of them signs of the row 0.59 (first units of inner words 0.50); total variation to the f66r column 0.508, the first units of inner words drawn as many 0.546 +- 0.012 (z -3.3); to the first units of inner words 0.376
+      the extra signs at inner places (4422): ch 520 l 504 k 368 s 352 d 350 t 331 o 321 sh 286 y 248 q 217 p 196 r 189
+      of them signs of the row 0.58; total variation to the f66r column 0.514; the first place's against inner extras drawn as many 0.515 +- 0.012 (z -0.6); first against inner extras 0.124
+      e.g. sholdy=sh+oldy, cthar=cth+ar, os=o+s, os=o+s, shoy=sh+oy, ycho=y+cho, shcthaiin=sh+cthaiin, shaiin=sh+aiin, kaiin=k+aiin, far=f+ar, kokaiin=k+okaiin, char=ch+ar
+      EVA ends in m or g by place: first 0.035 second 0.030 inner 0.027 last 0.031
+  his pages, the lines broken elsewhere: extra + commoner (ratio 3, rest >= 5) by place: first 0.117 (145) second 0.052 (134) inner 0.087 (720) last 0.058 (138)
+      the extra signs at the first place (17): k 3 t 2 ch 2 d 2 l 2 cth 1 s 1 o 1 cph 1 p 1 r 1
+      of them signs of the row 0.71 (first units of inner words 0.52); total variation to the f66r column 0.618, the first units of inner words drawn as many 0.609 +- 0.068 (z +0.1); to the first units of inner words 0.570
+      the extra signs at inner places (63): sh 9 d 7 s 6 l 5 o 4 ch 4 p 4 k 4 y 4 q 3 al 3 t 3
+      of them signs of the row 0.54; total variation to the f66r column 0.508; the first place's against inner extras drawn as many 0.602 +- 0.079 (z +0.2); first against inner extras 0.395
+      e.g. cthol=cth+ol, tchol=t+chol, chaiin=ch+aiin, chokaiin=ch+okaiin, kchor=k+chor, kor=k+or, saiin=s+aiin, tchy=t+chy, odaiin=o+daiin, cphol=cph+ol, pdaiin=p+daiin, dsheol=d+sheol
+      EVA ends in m or g by place: first 0.034 second 0.037 inner 0.050 last 0.043
+  Latin on ZL's lines: extra + commoner (ratio 3, rest >= 5) by place: first 0.011 (4882) second 0.011 (4377) inner 0.008 (21153) last 0.008 (4663)
+      the extra signs at the first place (54): s 25 a 14 t 6 m 5 d 2 i 1 l 1
+      of them signs of the row 0.26 (first units of inner words 0.48); total variation to the f66r column 0.827, the first units of inner words drawn as many 0.672 +- 0.046 (z +3.4); to the first units of inner words 0.680
+      the extra signs at inner places (179): s 59 a 42 t 15 m 14 d 11 l 10 i 5 f 5 e 4 u 4 r 3 o 3
+      of them signs of the row 0.36; total variation to the f66r column 0.713; the first place's against inner extras drawn as many 0.729 +- 0.042 (z +2.3); first against inner extras 0.200
+      e.g. set=s+et, set=s+et, set=s+et, ia=i+a, talia=t+alia, set=s+et, set=s+et, set=s+et, set=s+et, set=s+et, set=s+et, aut=a+ut
+      EVA ends in m or g by place: first 0.145 second 0.147 inner 0.143 last 0.143

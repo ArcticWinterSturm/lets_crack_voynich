@@ -1,0 +1,66 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+choice_slot: choices - o y qo before k t ch sh; null draws 50; seed 20261124
+
+== ZL: 20331 words
+  k  first  (  788): - 0.13 o 0.24 y 0.21 qo 0.41
+  k  middle ( 5437): - 0.18 o 0.30 y 0.06 qo 0.47
+  k  last   (  633): - 0.22 o 0.38 y 0.07 qo 0.33
+  t  first  (  829): - 0.48 o 0.20 y 0.18 qo 0.14
+  t  middle ( 3074): - 0.16 o 0.48 y 0.08 qo 0.28
+  t  last   (  476): - 0.17 o 0.49 y 0.10 qo 0.24
+  ch first  (  467): - 0.55 o 0.07 y 0.38 qo 0.01
+  ch middle ( 4808): - 0.99 o 0.00 y 0.01 qo 0.00
+  ch last   (  650): - 0.98 o 0.01 y 0.01 qo 0.00
+  sh first  (  345): - 0.74 o 0.04 y 0.21 qo 0.01
+  sh middle ( 2628): - 0.99 o 0.00 y 0.00 qo 0.00
+  sh last   (  196): - 0.99 o 0.01 y 0.00 qo 0.00
+  H(P) 1.664, H(P | gallows) 1.128 bits
+  gain beyond gallows: place +0.071, before +0.139, paragraph +0.007, rest +0.044, page +0.093, hand +0.025
+  place + before together +0.140; left 0.988 bits (88% of H(P | gallows))
+  gain beyond gallows + place + before: paragraph +0.019, rest +0.045, page +0.090, hand +0.038
+  control (i): P given by the place
+    H(P) 0.966, H(P | gallows) 0.953 bits
+    gain beyond gallows: place +0.952, before +0.516, paragraph +0.003, rest +0.131, page +0.053, hand +0.026
+    place + before together +0.940; left 0.013 bits (1% of H(P | gallows))
+    gain beyond gallows + place + before: paragraph +0.000, rest +0.000, page +0.000, hand +0.000
+  control (ii): P a free bit
+    H(P) 1.000, H(P | gallows) 1.000 bits
+    gain beyond gallows: place -0.000, before -0.001, paragraph -0.000, rest -0.000, page -0.003, hand -0.000
+    place + before together -0.001; left 1.001 bits (100% of H(P | gallows))
+    gain beyond gallows + place + before: paragraph +0.001, rest -0.000, page -0.001, hand +0.001
+  column: the choice at the first word - 1009 o 399 y 571 qo 450; in the middle - 8806 o 3103 y 600 qo 3438
+    y / (o + y): first word 0.59, middle 0.16, the column 0.44 (4 y, 5 o of 34 signs; 9 of them o or y)
+    the first unit of every first word (4882): d 768 o 739 y 718 q 554 s 497 t 394 p 377 sh 255 ch 255 k 105
+    its total variation to the column 0.393; first units of inner words drawn as many 0.600 +- 0.005 (z -37.9)
+
+== his four pages: 684 words
+  k  first  (   18): - 0.22 o 0.17 y 0.22 qo 0.39
+  k  middle (  143): - 0.17 o 0.30 y 0.10 qo 0.42
+  k  last   (   19): - 0.37 o 0.32 y 0.11 qo 0.21
+  t  first  (   25): - 0.68 o 0.00 y 0.16 qo 0.16
+  t  middle (  113): - 0.08 o 0.58 y 0.13 qo 0.21
+  t  last   (   18): - 0.17 o 0.67 y 0.11 qo 0.06
+  ch first  (   17): - 0.76 o 0.12 y 0.06 qo 0.06
+  ch middle (  179): - 0.99 o 0.00 y 0.01 qo 0.00
+  ch last   (   18): - 0.94 o 0.06 y 0.00 qo 0.00
+  sh first  (   15): - 0.73 o 0.00 y 0.27 qo 0.00
+  sh middle (  107): - 0.99 o 0.00 y 0.01 qo 0.00
+  sh last   (   12): - 1.00 o 0.00 y 0.00 qo 0.00
+  H(P) 1.593, H(P | gallows) 1.027 bits
+  gain beyond gallows: place +0.083, before +0.115, paragraph +0.009, rest +0.023, page +0.028, hand +0.029
+  place + before together +0.125; left 0.902 bits (88% of H(P | gallows))
+  gain beyond gallows + place + before: paragraph +0.020, rest +0.003, page +0.025, hand +0.026
+  control (i): P given by the place
+    H(P) 0.944, H(P | gallows) 0.936 bits
+    gain beyond gallows: place +0.916, before +0.424, paragraph +0.008, rest +0.107, page +0.064, hand +0.063
+    place + before together +0.775; left 0.161 bits (17% of H(P | gallows))
+    gain beyond gallows + place + before: paragraph +0.000, rest +0.000, page +0.000, hand +0.000
+  control (ii): P a free bit
+    H(P) 1.000, H(P | gallows) 0.997 bits
+    gain beyond gallows: place +0.001, before +0.009, paragraph -0.002, rest -0.016, page +0.002, hand +0.002
+    place + before together +0.011; left 0.986 bits (99% of H(P | gallows))
+    gain beyond gallows + place + before: paragraph -0.003, rest -0.024, page -0.001, hand -0.003
+  column: the choice at the first word - 45 o 5 y 13 qo 12; in the middle - 317 o 108 y 33 qo 84
+    y / (o + y): first word 0.72, middle 0.23, the column 0.44 (4 y, 5 o of 34 signs; 9 of them o or y)
+    the first unit of every first word (145): d 24 y 19 t 17 o 16 q 15 ch 13 sh 11 p 11 s 9 k 4
+    its total variation to the column 0.407; first units of inner words drawn as many 0.578 +- 0.025 (z -6.7)

@@ -1,0 +1,25 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+codebook_unit: 10000 tokens a text on the lines of hand 2; null draws 20; seed 20261124
+the grammar of his four pages (1137 words): one-unit words 66; 23 frames (o 229 ch 207 d 142 sh 128 q 127 y 60 k 36 t 29), 358 cores ( 166 o 52 ok 33 k 29 ed 29 t 27 d 27 e 24), 21 endings (y 459 ar 105 l 101 aiin 90 al 76 r 63 am 35 s 32)
+  word grammar: tchey ry foky oar rchedy choy shdy ootl shtedy ooy qtedy yeodr ar oaly dokl qy
+  word grammar rnd: qody ocpheoy chs kkalyal qdl shtalcho otchodo shrl alpchdyldl dkaiir alaraiin otchy areky dkalyr oteykaldar shtalar
+  word types: podar qodaiin qopcholy dar sheeos s dam ckhor qotchey qokeedy ytal cheamy daiin qotaiin opchdy chey
+  stem + ending: chokall rn chshardal chty chotcheoal kl ched oedar qtar doy okchedy kokar oy chkalar octhl oky
+  syllable: oedl oy aiin qeedy yy qkaly aiin chtchy chchoy shl or qoy shokey dody shey s
+  word edges: lxal ychedam yekchar ttalom yekar chodaral arlar ktchoaiin dchoaiin sholdam alokd ymam oey ddaiin qkchal poo
+  syllable edges: chokeeaiir tokl loy chalcheeekl pochar asakshodd loy arr aler lkeodshr chey arefchdaiin ps sheaiin qdr deoly
+  the Latin under them: mathematica dicitur doctrinalis uel disciflinalis cuia omnes alie sciencie fer hanc docentur et sine illa non
+
+text                                        seam    edge    link  H type  length  types  sp F1  words
+manuscript hand 1                          0.143   0.135   0.044    9.81    3.53   2742  0.848  0.655
+manuscript hand 2                          0.262   0.248   0.125    9.22    3.88   2191  0.870  0.678
+manuscript hand 3                          0.254   0.255   0.074   10.14    3.94   2893  0.869  0.690
+hand 2, words shuffled in line            -0.004  -0.004  -0.007    9.19    3.88   2191  0.894  0.751
+Latin letter by letter                     0.051   0.048   0.139    9.98    5.68   3211  0.565  0.235
+code: word grammar                         0.015   0.017   0.139    9.98    3.26   3211  0.892  0.759
+code: word grammar rnd                     0.028   0.024   0.143    9.98    4.66   3211  0.826  0.616
+code: word types                           0.017   0.013   0.142    9.98    3.82   3211  0.858  0.684
+code: stem + ending                        0.033   0.032   0.137    9.97    3.78   3203  0.860  0.693
+code: syllable                             0.045   0.042   0.962    7.48    2.91    510  0.932  0.846
+code: word edges                           0.051   0.047   0.144    9.98    4.36   3211  0.800  0.567
+code: syllable edges                       0.316   0.307   0.965    7.48    4.29    510  0.836  0.596
