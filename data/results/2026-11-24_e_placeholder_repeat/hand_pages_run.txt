@@ -1,0 +1,805 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+===== hand 1: page f101r (227 words, the most of the 112 pages of the hand)
+
+  canon: 110 runs, 105 scored, 9 over the bound (0.086); breaks: ·_o ee 6, l_y eee 1, l_· e 1, ·_s ee 1
+    f101r.1   pcheol         ·[e]o  bound 1
+    f101r.1   sheol          ·[e]o  bound 1
+    f101r.1   shey           ·[e]y  bound 2
+    f101r.1   yteol          t[e]o  bound 2
+    f101r.1   sheockhey      ·[e]o  bound 1
+    f101r.1   sheockhey      ·[e]y  bound 2
+    f101r.1   chear          ·[e]·  bound -
+    f101r.1   oleeey         l[eee]y  bound 2  BREAK
+    f101r.1   qkeey          k[ee]y  bound 4
+    f101r.1   chopcheey      ·[ee]y  bound 2
+    f101r.1   checkhey       ·[e]·  bound -
+    f101r.1   checkhey       ·[e]y  bound 2
+    f101r.1   cpheocthy      ·[e]o  bound 1
+    f101r.1   cheey          ·[ee]y  bound 2
+    f101r.1   chekeey        ·[e]k  bound 2
+    f101r.1   chekeey        k[ee]y  bound 4
+    f101r.1   chey           ·[e]y  bound 2
+    f101r.2   chokeey        k[ee]y  bound 4
+    f101r.2   chkey          k[e]y  bound 4
+    f101r.2   cthey          ·[e]y  bound 2
+    f101r.2   keey           k[ee]y  bound 4
+    f101r.2   olchey         ·[e]y  bound 2
+    f101r.2   okey           k[e]y  bound 4
+    f101r.2   qokeol         k[e]o  bound 3
+    f101r.2   shey           ·[e]y  bound 2
+    f101r.2   teol           t[e]o  bound 2
+    f101r.3   ?olc?heol      l[e]·  bound 0  BREAK
+    f101r.3   ?olc?heol      ·[ee]o  bound 1  BREAK
+    f101r.3   okeor          k[e]o  bound 3
+    f101r.3   sheol          ·[e]o  bound 1
+    f101r.3   shey           ·[e]y  bound 2
+    f101r.3   shey           ·[e]y  bound 2
+    f101r.3   okeey          k[ee]y  bound 4
+    f101r.3   ctheey         ·[ee]y  bound 2
+    f101r.3   yteeoldy       t[ee]o  bound 2
+    f101r.3   sheody         ·[e]o  bound 1
+    f101r.3   sheor          ·[e]o  bound 1
+    f101r.3   sheey          ·[ee]y  bound 2
+    f101r.3   sheo           ·[e]o  bound 1
+    f101r.3   tchey          ·[e]y  bound 2
+    f101r.4   ycheeo         ·[ee]o  bound 1  BREAK
+    f101r.4   sheeol         ·[ee]o  bound 1  BREAK
+    f101r.4   sheeol         ·[ee]o  bound 1  BREAK
+    f101r.4   okeol          k[e]o  bound 3
+    f101r.4   ctheol         ·[e]o  bound 1
+    f101r.4   cykeeo         ·[e]y  bound 2
+    f101r.4   cykeeo         k[ee]o  bound 3
+    f101r.4   qockheol       ·[e]o  bound 1
+    f101r.4   okeeor         k[ee]o  bound 3
+    f101r.4   dateody        t[e]o  bound 2
+    f101r.4   okeol          k[e]o  bound 3
+    f101r.4   okeey          k[ee]y  bound 4
+    f101r.4   okeey          k[ee]y  bound 4
+    f101r.5   ctheol         ·[e]o  bound 1
+    f101r.5   cheol          ·[e]o  bound 1
+    f101r.5   cheol          ·[e]o  bound 1
+    f101r.5   keeodchey      k[ee]o  bound 3
+    f101r.5   keeodchey      ·[e]y  bound 2
+    f101r.5   okeol          k[e]o  bound 3
+    f101r.5   oteol          t[e]o  bound 2
+    f101r.5   chey           ·[e]y  bound 2
+    f101r.5   oteeod         t[ee]o  bound 2
+    f101r.5   sheol          ·[e]o  bound 1
+    f101r.5   okeol          k[e]o  bound 3
+    f101r.5   sheam          ·[e]·  bound -
+    f101r.6   okeeol         k[ee]o  bound 3
+    f101r.6   okeeeol        k[eee]o  bound 3
+    f101r.6   cheas          ·[e]·  bound -
+    f101r.6   sheokeey       ·[e]o  bound 1
+    f101r.6   sheokeey       k[ee]y  bound 4
+    f101r.6   sheeor         ·[ee]o  bound 1  BREAK
+    f101r.6   cheeckhey      ·[ee]·  bound -
+    f101r.6   cheeckhey      ·[e]y  bound 2
+    f101r.6   teeol          t[ee]o  bound 2
+    f101r.6   cheol          ·[e]o  bound 1
+    f101r.6   oeeor          o[ee]o  bound 2
+    f101r.7   ?cheolain      ·[e]o  bound 1
+    f101r.7   ypchey         ·[e]y  bound 2
+    f101r.7   yphody         fp[e]o  bound 1
+    f101r.7   shotey         t[e]y  bound 3
+    f101r.7   sheoor         ·[e]o  bound 1
+    f101r.7   sheor          ·[e]o  bound 1
+    f101r.7   ckheey         ·[ee]y  bound 2
+    f101r.7   ykhey          k[ee]y  bound 4
+    f101r.7   qokchey        ·[e]y  bound 2
+    f101r.7   cheol          ·[e]o  bound 1
+    f101r.8   oteol          t[e]o  bound 2
+    f101r.8   oteey          t[ee]y  bound 3
+    f101r.8   chokchey       ·[e]y  bound 2
+    f101r.8   okeey          k[ee]y  bound 4
+    f101r.8   shey           ·[e]y  bound 2
+    f101r.8   cheor          ·[e]o  bound 1
+    f101r.9   okeol          k[e]o  bound 3
+    f101r.9   qokcheol       ·[e]o  bound 1
+    f101r.9   ykeor          k[e]o  bound 3
+    f101r.9   otechy         t[e]·  bound 1
+    f101r.9   ykeor          k[e]o  bound 3
+    f101r.9   cheol          ·[e]o  bound 1
+    f101r.9   okeol          k[e]o  bound 3
+    f101r.9   shey           ·[e]y  bound 2
+    f101r.9   qokeol         k[e]o  bound 3
+    f101r.9   cheo           ·[e]o  bound 1
+    f101r.9   rcheky         ·[e]k  bound 2
+    f101r.10  qykeeol        k[ee]o  bound 3
+    f101r.10  chees          ·[ee]s  bound 0  BREAK
+    f101r.10  ykeol          k[e]o  bound 3
+    f101r.10  aithy          t[e]y  bound 3
+    f101r.10  olcheeol       ·[ee]o  bound 1  BREAK
+    f101r.10  kolshey        ·[e]y  bound 2
+    f101r.10  okeoly         k[e]o  bound 3
+
+  bench X: 110 runs, 107 scored, 9 over the bound (0.084); breaks: ·_o ee 6, l_y eee 1, l_· e 1, ·_s ee 1
+    f101r.1   pcheol         ·[e]o  bound 1
+    f101r.1   sheol          ·[e]o  bound 1
+    f101r.1   shey           ·[e]y  bound 2
+    f101r.1   yteol          t[e]o  bound 2
+    f101r.1   sheockhey      ·[e]o  bound 1
+    f101r.1   sheockhey      k[e]y  bound 4
+    f101r.1   chear          ·[e]·  bound -
+    f101r.1   oleeey         l[eee]y  bound 2  BREAK
+    f101r.1   qkeey          k[ee]y  bound 4
+    f101r.1   chopcheey      ·[ee]y  bound 2
+    f101r.1   checkhey       ·[e]k  bound 2
+    f101r.1   checkhey       k[e]y  bound 4
+    f101r.1   cpheocthy      fp[e]o  bound 1
+    f101r.1   cheey          ·[ee]y  bound 2
+    f101r.1   chekeey        ·[e]k  bound 2
+    f101r.1   chekeey        k[ee]y  bound 4
+    f101r.1   chey           ·[e]y  bound 2
+    f101r.2   chokeey        k[ee]y  bound 4
+    f101r.2   chkey          k[e]y  bound 4
+    f101r.2   cthey          t[e]y  bound 3
+    f101r.2   keey           k[ee]y  bound 4
+    f101r.2   olchey         ·[e]y  bound 2
+    f101r.2   okey           k[e]y  bound 4
+    f101r.2   qokeol         k[e]o  bound 3
+    f101r.2   shey           ·[e]y  bound 2
+    f101r.2   teol           t[e]o  bound 2
+    f101r.3   ?olc?heol      l[e]·  bound 0  BREAK
+    f101r.3   ?olc?heol      ·[ee]o  bound 1  BREAK
+    f101r.3   okeor          k[e]o  bound 3
+    f101r.3   sheol          ·[e]o  bound 1
+    f101r.3   shey           ·[e]y  bound 2
+    f101r.3   shey           ·[e]y  bound 2
+    f101r.3   okeey          k[ee]y  bound 4
+    f101r.3   ctheey         t[ee]y  bound 3
+    f101r.3   yteeoldy       t[ee]o  bound 2
+    f101r.3   sheody         ·[e]o  bound 1
+    f101r.3   sheor          ·[e]o  bound 1
+    f101r.3   sheey          ·[ee]y  bound 2
+    f101r.3   sheo           ·[e]o  bound 1
+    f101r.3   tchey          ·[e]y  bound 2
+    f101r.4   ycheeo         ·[ee]o  bound 1  BREAK
+    f101r.4   sheeol         ·[ee]o  bound 1  BREAK
+    f101r.4   sheeol         ·[ee]o  bound 1  BREAK
+    f101r.4   okeol          k[e]o  bound 3
+    f101r.4   ctheol         t[e]o  bound 2
+    f101r.4   cykeeo         ·[e]y  bound 2
+    f101r.4   cykeeo         k[ee]o  bound 3
+    f101r.4   qockheol       k[e]o  bound 3
+    f101r.4   okeeor         k[ee]o  bound 3
+    f101r.4   dateody        t[e]o  bound 2
+    f101r.4   okeol          k[e]o  bound 3
+    f101r.4   okeey          k[ee]y  bound 4
+    f101r.4   okeey          k[ee]y  bound 4
+    f101r.5   ctheol         t[e]o  bound 2
+    f101r.5   cheol          ·[e]o  bound 1
+    f101r.5   cheol          ·[e]o  bound 1
+    f101r.5   keeodchey      k[ee]o  bound 3
+    f101r.5   keeodchey      ·[e]y  bound 2
+    f101r.5   okeol          k[e]o  bound 3
+    f101r.5   oteol          t[e]o  bound 2
+    f101r.5   chey           ·[e]y  bound 2
+    f101r.5   oteeod         t[ee]o  bound 2
+    f101r.5   sheol          ·[e]o  bound 1
+    f101r.5   okeol          k[e]o  bound 3
+    f101r.5   sheam          ·[e]·  bound -
+    f101r.6   okeeol         k[ee]o  bound 3
+    f101r.6   okeeeol        k[eee]o  bound 3
+    f101r.6   cheas          ·[e]·  bound -
+    f101r.6   sheokeey       ·[e]o  bound 1
+    f101r.6   sheokeey       k[ee]y  bound 4
+    f101r.6   sheeor         ·[ee]o  bound 1  BREAK
+    f101r.6   cheeckhey      ·[ee]k  bound 2
+    f101r.6   cheeckhey      k[e]y  bound 4
+    f101r.6   teeol          t[ee]o  bound 2
+    f101r.6   cheol          ·[e]o  bound 1
+    f101r.6   oeeor          o[ee]o  bound 2
+    f101r.7   ?cheolain      ·[e]o  bound 1
+    f101r.7   ypchey         ·[e]y  bound 2
+    f101r.7   yphody         fp[e]o  bound 1
+    f101r.7   shotey         t[e]y  bound 3
+    f101r.7   sheoor         ·[e]o  bound 1
+    f101r.7   sheor          ·[e]o  bound 1
+    f101r.7   ckheey         k[ee]y  bound 4
+    f101r.7   ykhey          k[ee]y  bound 4
+    f101r.7   qokchey        ·[e]y  bound 2
+    f101r.7   cheol          ·[e]o  bound 1
+    f101r.8   oteol          t[e]o  bound 2
+    f101r.8   oteey          t[ee]y  bound 3
+    f101r.8   chokchey       ·[e]y  bound 2
+    f101r.8   okeey          k[ee]y  bound 4
+    f101r.8   shey           ·[e]y  bound 2
+    f101r.8   cheor          ·[e]o  bound 1
+    f101r.9   okeol          k[e]o  bound 3
+    f101r.9   qokcheol       ·[e]o  bound 1
+    f101r.9   ykeor          k[e]o  bound 3
+    f101r.9   otechy         t[e]·  bound 1
+    f101r.9   ykeor          k[e]o  bound 3
+    f101r.9   cheol          ·[e]o  bound 1
+    f101r.9   okeol          k[e]o  bound 3
+    f101r.9   shey           ·[e]y  bound 2
+    f101r.9   qokeol         k[e]o  bound 3
+    f101r.9   cheo           ·[e]o  bound 1
+    f101r.9   rcheky         ·[e]k  bound 2
+    f101r.10  qykeeol        k[ee]o  bound 3
+    f101r.10  chees          ·[ee]s  bound 0  BREAK
+    f101r.10  ykeol          k[e]o  bound 3
+    f101r.10  aithy          t[e]y  bound 3
+    f101r.10  olcheeol       ·[ee]o  bound 1  BREAK
+    f101r.10  kolshey        ·[e]y  bound 2
+    f101r.10  okeoly         k[e]o  bound 3
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+===== hand 2: page f76r (561 words, the most of the 46 pages of the hand)
+
+  canon: 256 runs, 247 scored, 106 over the bound (0.429); breaks: ·_d e 86, ·_d ee 9, t_d ee 3, ·_fp e 2, ·_s e 2, ·_y eee 1, l_d eee 1, ·_o ee 1
+    f76r.1    opshey         ·[e]y  bound 2
+    f76r.2    dshedy         ·[e]d  bound 0  BREAK
+    f76r.2    chep           ·[e]fp  bound 0  BREAK
+    f76r.2    qokeor         k[e]o  bound 3
+    f76r.2    shedy          ·[e]d  bound 0  BREAK
+    f76r.2    sheals         ·[e]·  bound -
+    f76r.2    qokeey         k[ee]y  bound 4
+    f76r.3    yshey          ·[e]y  bound 2
+    f76r.3    qokeey         k[ee]y  bound 4
+    f76r.3    qokey          k[e]y  bound 4
+    f76r.3    qokeed         k[ee]d  bound 2
+    f76r.3    okedy          k[e]d  bound 2
+    f76r.3    qotedy         t[e]d  bound 1
+    f76r.3    otedy          t[e]d  bound 1
+    f76r.3    chedy          ·[e]d  bound 0  BREAK
+    f76r.5    qokedy         k[e]d  bound 2
+    f76r.5    qokeey         k[ee]y  bound 4
+    f76r.5    otey           t[e]y  bound 3
+    f76r.5    qokedy         k[e]d  bound 2
+    f76r.5    lkedy          k[e]d  bound 2
+    f76r.6    solchedy       ·[e]d  bound 0  BREAK
+    f76r.6    qokeedy        k[ee]d  bound 2
+    f76r.6    qopchedy       ·[e]d  bound 0  BREAK
+    f76r.6    qokeeo         k[ee]o  bound 3
+    f76r.6    shedy          ·[e]d  bound 0  BREAK
+    f76r.6    qokedy         k[e]d  bound 2
+    f76r.6    sheey          ·[ee]y  bound 2
+    f76r.6    okees          k[ee]s  bound 2
+    f76r.6    chedain        ·[e]d  bound 0  BREAK
+    f76r.8    ches           ·[e]s  bound 0  BREAK
+    f76r.8    okeedal        k[ee]d  bound 2
+    f76r.8    qoked          k[e]d  bound 2
+    f76r.8    qokeey         k[ee]y  bound 4
+    f76r.8    shedy          ·[e]d  bound 0  BREAK
+    f76r.8    chey           ·[e]y  bound 2
+    f76r.8    lkeedy         k[ee]d  bound 2
+    f76r.8    okey           k[e]y  bound 4
+    f76r.8    chekain        ·[e]k  bound 2
+    f76r.9    shed           ·[e]d  bound 0  BREAK
+    f76r.9    chcphedy       ·[e]d  bound 0  BREAK
+    f76r.9    olkeey         k[ee]y  bound 4
+    f76r.9    chedy          ·[e]d  bound 0  BREAK
+    f76r.11   qotedshedy     t[e]d  bound 1
+    f76r.11   qotedshedy     ·[e]d  bound 0  BREAK
+    f76r.11   oteedy         t[ee]d  bound 1  BREAK
+    f76r.11   chedy          ·[e]d  bound 0  BREAK
+    f76r.11   chekain        ·[e]k  bound 2
+    f76r.12   solshedy       ·[e]d  bound 0  BREAK
+    f76r.12   qctheed        ·[ee]d  bound 0  BREAK
+    f76r.12   keey           k[ee]y  bound 4
+    f76r.12   shedy          ·[e]d  bound 0  BREAK
+    f76r.12   qokeor         k[e]o  bound 3
+    f76r.12   okeedy         k[ee]d  bound 2
+    f76r.13   qokeedy        k[ee]d  bound 2
+    f76r.13   checthy        ·[e]·  bound -
+    f76r.13   chckhey        ·[e]y  bound 2
+    f76r.13   sheckhey       ·[e]·  bound -
+    f76r.13   sheckhey       ·[e]y  bound 2
+    f76r.13   okeedy         k[ee]d  bound 2
+    f76r.13   otey           t[e]y  bound 3
+    f76r.13   chedy          ·[e]d  bound 0  BREAK
+    f76r.15   chorshedy      ·[e]d  bound 0  BREAK
+    f76r.15   qoked          k[e]d  bound 2
+    f76r.15   okees          k[ee]s  bound 2
+    f76r.15   chckheed       ·[ee]d  bound 0  BREAK
+    f76r.15   lchedy         ·[e]d  bound 0  BREAK
+    f76r.15   shedy          ·[e]d  bound 0  BREAK
+    f76r.15   chedy          ·[e]d  bound 0  BREAK
+    f76r.16   qotes          t[e]s  bound 1
+    f76r.16   chedy          ·[e]d  bound 0  BREAK
+    f76r.16   qokeey         k[ee]y  bound 4
+    f76r.16   okeey          k[ee]y  bound 4
+    f76r.16   checkhy        ·[e]·  bound -
+    f76r.16   qokeedy        k[ee]d  bound 2
+    f76r.16   qotey          t[e]y  bound 3
+    f76r.16   chekair        ·[e]k  bound 2
+    f76r.17   chey           ·[e]y  bound 2
+    f76r.17   shey           ·[e]y  bound 2
+    f76r.17   qeeey          ·[eee]y  bound 2  BREAK
+    f76r.17   shedy          ·[e]d  bound 0  BREAK
+    f76r.17   qokeedy        k[ee]d  bound 2
+    f76r.17   chedy          ·[e]d  bound 0  BREAK
+    f76r.17   okeed          k[ee]d  bound 2
+    f76r.19   dcheedy        ·[ee]d  bound 0  BREAK
+    f76r.19   qolchey        ·[e]y  bound 2
+    f76r.19   qokeey         k[ee]y  bound 4
+    f76r.19   qokeey         k[ee]y  bound 4
+    f76r.19   chedy          ·[e]d  bound 0  BREAK
+    f76r.19   shedy          ·[e]d  bound 0  BREAK
+    f76r.19   shedy          ·[e]d  bound 0  BREAK
+    f76r.19   lshedy         ·[e]d  bound 0  BREAK
+    f76r.19   qolchedy       ·[e]d  bound 0  BREAK
+    f76r.19   otedyl         t[e]d  bound 1
+    f76r.20   dshedy         ·[e]d  bound 0  BREAK
+    f76r.20   chedy          ·[e]d  bound 0  BREAK
+    f76r.20   lchedy         ·[e]d  bound 0  BREAK
+    f76r.20   qokey          k[e]y  bound 4
+    f76r.20   qolchey        ·[e]y  bound 2
+    f76r.21   okeey          k[ee]y  bound 4
+    f76r.21   lchedy         ·[e]d  bound 0  BREAK
+    f76r.21   shedy          ·[e]d  bound 0  BREAK
+    f76r.21   shedy          ·[e]d  bound 0  BREAK
+    f76r.21   oleeed         l[eee]d  bound 0  BREAK
+    f76r.23   sheedy         ·[ee]d  bound 0  BREAK
+    f76r.23   qokedy         k[e]d  bound 2
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   shedy          ·[e]d  bound 0  BREAK
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   qokey          k[e]y  bound 4
+    f76r.24   dalshedy       ·[e]d  bound 0  BREAK
+    f76r.24   sheedy         ·[ee]d  bound 0  BREAK
+    f76r.24   chepy          ·[e]fp  bound 0  BREAK
+    f76r.24   chedy          ·[e]d  bound 0  BREAK
+    f76r.24   shecthy        ·[e]·  bound -
+    f76r.24   qokey          k[e]y  bound 4
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   qokeey         k[ee]y  bound 4
+    f76r.25   lchedy         ·[e]d  bound 0  BREAK
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   lklchey        ·[e]y  bound 2
+    f76r.25   lchedy         ·[e]d  bound 0  BREAK
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.26   shedal         ·[e]d  bound 0  BREAK
+    f76r.26   shey           ·[e]y  bound 2
+    f76r.26   qokey          k[e]y  bound 4
+    f76r.26   qolchedy       ·[e]d  bound 0  BREAK
+    f76r.26   chey           ·[e]y  bound 2
+    f76r.26   cheedy         ·[ee]d  bound 0  BREAK
+    f76r.26   lchey          ·[e]y  bound 2
+    f76r.28   sheey          ·[ee]y  bound 2
+    f76r.28   chear          ·[e]·  bound -
+    f76r.28   chey           ·[e]y  bound 2
+    f76r.28   qokalchey      ·[e]y  bound 2
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shey           ·[e]y  bound 2
+    f76r.30   darchey        ·[e]y  bound 2
+    f76r.30   cheolchey      ·[e]o  bound 1
+    f76r.30   cheolchey      ·[e]y  bound 2
+    f76r.30   chedy          ·[e]d  bound 0  BREAK
+    f76r.30   qokey          k[e]y  bound 4
+    f76r.30   sheeky         ·[ee]k  bound 2
+    f76r.32   cheo           ·[e]o  bound 1
+    f76r.32   chey           ·[e]y  bound 2
+    f76r.32   dalshedy       ·[e]d  bound 0  BREAK
+    f76r.32   cheol          ·[e]o  bound 1
+    f76r.32   chedy          ·[e]d  bound 0  BREAK
+    f76r.32   chedy          ·[e]d  bound 0  BREAK
+    f76r.33   qokedy         k[e]d  bound 2
+    f76r.33   lkey           k[e]y  bound 4
+    f76r.33   shedy          ·[e]d  bound 0  BREAK
+    f76r.33   qopchey        ·[e]y  bound 2
+    f76r.33   pchedy         ·[e]d  bound 0  BREAK
+    f76r.33   shey           ·[e]y  bound 2
+    f76r.33   sheey          ·[ee]y  bound 2
+    f76r.34   cheor          ·[e]o  bound 1
+    f76r.34   shey           ·[e]y  bound 2
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shey           ·[e]y  bound 2
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shlches        ·[e]s  bound 0  BREAK
+    f76r.35   shedy          ·[e]d  bound 0  BREAK
+    f76r.35   lshey          ·[e]y  bound 2
+    f76r.35   okeolor        k[e]o  bound 3
+    f76r.35   cheol          ·[e]o  bound 1
+    f76r.35   chedy          ·[e]d  bound 0  BREAK
+    f76r.36   shedy          ·[e]d  bound 0  BREAK
+    f76r.36   sheol          ·[e]o  bound 1
+    f76r.36   cheol          ·[e]o  bound 1
+    f76r.36   okeor          k[e]o  bound 3
+    f76r.38   oteey          t[ee]y  bound 3
+    f76r.38   lchey          ·[e]y  bound 2
+    f76r.38   chey           ·[e]y  bound 2
+    f76r.38   olsheol        ·[e]o  bound 1
+    f76r.39   pshedy         ·[e]d  bound 0  BREAK
+    f76r.39   opchedy        ·[e]d  bound 0  BREAK
+    f76r.39   yksheol        ·[e]o  bound 1
+    f76r.39   qokeedy        k[ee]d  bound 2
+    f76r.39   lshed          ·[e]d  bound 0  BREAK
+    f76r.39   chpsheedy      ·[ee]d  bound 0  BREAK
+    f76r.40   qolchey        ·[e]y  bound 2
+    f76r.40   qokey          k[e]y  bound 4
+    f76r.40   opchey         ·[e]y  bound 2
+    f76r.40   qokedar        k[e]d  bound 2
+    f76r.40   lchedy         ·[e]d  bound 0  BREAK
+    f76r.41   okedy          k[e]d  bound 2
+    f76r.41   lcheey         ·[ee]y  bound 2
+    f76r.41   qokey          k[e]y  bound 4
+    f76r.41   otedy          t[e]d  bound 1
+    f76r.41   shey           ·[e]y  bound 2
+    f76r.41   chedy          ·[e]d  bound 0  BREAK
+    f76r.42   chey           ·[e]y  bound 2
+    f76r.42   chey           ·[e]y  bound 2
+    f76r.42   lchedy         ·[e]d  bound 0  BREAK
+    f76r.42   shedy          ·[e]d  bound 0  BREAK
+    f76r.42   shecthy        ·[e]·  bound -
+    f76r.43   shey           ·[e]y  bound 2
+    f76r.43   qokey          k[e]y  bound 4
+    f76r.43   sheeoldy       ·[ee]o  bound 1  BREAK
+    f76r.44   poleedaran     l[ee]d  bound 0  BREAK
+    f76r.44   shedy          ·[e]d  bound 0  BREAK
+    f76r.45   shedy          ·[e]d  bound 0  BREAK
+    f76r.45   shey           ·[e]y  bound 2
+    f76r.45   okeedy         k[ee]d  bound 2
+    f76r.45   sheey          ·[ee]y  bound 2
+    f76r.46   shear          ·[e]·  bound -
+    f76r.46   okedy          k[e]d  bound 2
+    f76r.46   otedy          t[e]d  bound 1
+    f76r.46   okedy          k[e]d  bound 2
+    f76r.46   lchedy         ·[e]d  bound 0  BREAK
+    f76r.46   chedy          ·[e]d  bound 0  BREAK
+    f76r.46   chedy          ·[e]d  bound 0  BREAK
+    f76r.47   sheey          ·[ee]y  bound 2
+    f76r.47   qockhey        ·[e]y  bound 2
+    f76r.47   sheey          ·[ee]y  bound 2
+    f76r.47   otedy          t[e]d  bound 1
+    f76r.48   lkeedy         k[ee]d  bound 2
+    f76r.48   oteedy         t[ee]d  bound 1  BREAK
+    f76r.48   okedor         k[e]d  bound 2
+    f76r.48   shedy          ·[e]d  bound 0  BREAK
+    f76r.49   chedy          ·[e]d  bound 0  BREAK
+    f76r.50   pchedy         ·[e]d  bound 0  BREAK
+    f76r.50   olkedy         k[e]d  bound 2
+    f76r.51   shedy          ·[e]d  bound 0  BREAK
+    f76r.51   shey           ·[e]y  bound 2
+    f76r.51   keedy          k[ee]d  bound 2
+    f76r.51   chedy          ·[e]d  bound 0  BREAK
+    f76r.51   qopchedy       ·[e]d  bound 0  BREAK
+    f76r.52   olsheed        ·[ee]d  bound 0  BREAK
+    f76r.52   qokedy         k[e]d  bound 2
+    f76r.52   qokeedy        k[ee]d  bound 2
+    f76r.52   qokedy         k[e]d  bound 2
+    f76r.52   lkedy          k[e]d  bound 2
+    f76r.52   lsheedy        ·[ee]d  bound 0  BREAK
+    f76r.52   shedy          ·[e]d  bound 0  BREAK
+    f76r.53   shedy          ·[e]d  bound 0  BREAK
+    f76r.53   chedor         ·[e]d  bound 0  BREAK
+    f76r.53   shed           ·[e]d  bound 0  BREAK
+    f76r.53   qoteedy        t[ee]d  bound 1  BREAK
+    f76r.53   chedyl         ·[e]d  bound 0  BREAK
+    f76r.54   chedy          ·[e]d  bound 0  BREAK
+    f76r.54   okedal         k[e]d  bound 2
+    f76r.54   olchedy        ·[e]d  bound 0  BREAK
+    f76r.54   olchedy        ·[e]d  bound 0  BREAK
+    f76r.55   sheey          ·[ee]y  bound 2
+    f76r.55   solshey        ·[e]y  bound 2
+    f76r.55   okeedy         k[ee]d  bound 2
+    f76r.55   checkhey       ·[e]·  bound -
+    f76r.55   checkhey       ·[e]y  bound 2
+    f76r.55   okedalor       k[e]d  bound 2
+    f76r.56   shedy          ·[e]d  bound 0  BREAK
+    f76r.56   qokeey         k[ee]y  bound 4
+
+  bench eXe: 315 runs, 312 scored, 115 over the bound (0.369); breaks: ·_d e 85, ·_d ee 7, ·_fp e 6, t_d ee 3, ·_t ee 3, fp_d e 2, ·_s e 2, fp_d ee 1
+    f76r.1    chcfhdy        ·[e]fp  bound 0  BREAK
+    f76r.1    chcfhdy        fp[e]d  bound 0  BREAK
+    f76r.1    chcphy         ·[e]fp  bound 0  BREAK
+    f76r.1    chcphy         fp[e]y  bound 2
+    f76r.1    chcphdy        ·[e]fp  bound 0  BREAK
+    f76r.1    chcphdy        fp[e]d  bound 0  BREAK
+    f76r.1    opshey         ·[e]y  bound 2
+    f76r.2    dshedy         ·[e]d  bound 0  BREAK
+    f76r.2    cthar          ·[e]t  bound 1
+    f76r.2    cthar          t[e]·  bound 1
+    f76r.2    chep           ·[e]fp  bound 0  BREAK
+    f76r.2    qokeor         k[e]o  bound 3
+    f76r.2    shedy          ·[e]d  bound 0  BREAK
+    f76r.2    sheals         ·[e]·  bound -
+    f76r.2    qokeey         k[ee]y  bound 4
+    f76r.3    yshey          ·[e]y  bound 2
+    f76r.3    qokeey         k[ee]y  bound 4
+    f76r.3    qokey          k[e]y  bound 4
+    f76r.3    qokeed         k[ee]d  bound 2
+    f76r.3    okedy          k[e]d  bound 2
+    f76r.3    qotedy         t[e]d  bound 1
+    f76r.3    otedy          t[e]d  bound 1
+    f76r.3    chedy          ·[e]d  bound 0  BREAK
+    f76r.5    qokedy         k[e]d  bound 2
+    f76r.5    qokeey         k[ee]y  bound 4
+    f76r.5    otey           t[e]y  bound 3
+    f76r.5    qokedy         k[e]d  bound 2
+    f76r.5    lkedy          k[e]d  bound 2
+    f76r.6    solchedy       ·[e]d  bound 0  BREAK
+    f76r.6    qokeedy        k[ee]d  bound 2
+    f76r.6    qopchedy       ·[e]d  bound 0  BREAK
+    f76r.6    qokeeo         k[ee]o  bound 3
+    f76r.6    shedy          ·[e]d  bound 0  BREAK
+    f76r.6    qokedy         k[e]d  bound 2
+    f76r.6    sheey          ·[ee]y  bound 2
+    f76r.6    okees          k[ee]s  bound 2
+    f76r.6    chedain        ·[e]d  bound 0  BREAK
+    f76r.8    ches           ·[e]s  bound 0  BREAK
+    f76r.8    okeedal        k[ee]d  bound 2
+    f76r.8    qoked          k[e]d  bound 2
+    f76r.8    qokeey         k[ee]y  bound 4
+    f76r.8    shedy          ·[e]d  bound 0  BREAK
+    f76r.8    chey           ·[e]y  bound 2
+    f76r.8    lkeedy         k[ee]d  bound 2
+    f76r.8    okey           k[e]y  bound 4
+    f76r.8    chekain        ·[e]k  bound 2
+    f76r.9    shed           ·[e]d  bound 0  BREAK
+    f76r.9    shckhy         ·[e]k  bound 2
+    f76r.9    shckhy         k[e]y  bound 4
+    f76r.9    chcphedy       ·[e]fp  bound 0  BREAK
+    f76r.9    chcphedy       fp[ee]d  bound 0  BREAK
+    f76r.9    olkeey         k[ee]y  bound 4
+    f76r.9    chedy          ·[e]d  bound 0  BREAK
+    f76r.11   qotedshedy     t[e]d  bound 1
+    f76r.11   qotedshedy     ·[e]d  bound 0  BREAK
+    f76r.11   oteedy         t[ee]d  bound 1  BREAK
+    f76r.11   chedy          ·[e]d  bound 0  BREAK
+    f76r.11   chekain        ·[e]k  bound 2
+    f76r.11   chckhy         ·[e]k  bound 2
+    f76r.11   chckhy         k[e]y  bound 4
+    f76r.12   solshedy       ·[e]d  bound 0  BREAK
+    f76r.12   qctheed        ·[e]t  bound 1
+    f76r.12   qctheed        t[eee]d  bound 1  BREAK
+    f76r.12   keey           k[ee]y  bound 4
+    f76r.12   shedy          ·[e]d  bound 0  BREAK
+    f76r.12   qokeor         k[e]o  bound 3
+    f76r.12   okeedy         k[ee]d  bound 2
+    f76r.13   qokeedy        k[ee]d  bound 2
+    f76r.13   checthy        ·[ee]t  bound 1  BREAK
+    f76r.13   checthy        t[e]y  bound 3
+    f76r.13   chckhey        ·[e]k  bound 2
+    f76r.13   chckhey        k[ee]y  bound 4
+    f76r.13   sheckhey       ·[ee]k  bound 2
+    f76r.13   sheckhey       k[ee]y  bound 4
+    f76r.13   okeedy         k[ee]d  bound 2
+    f76r.13   otey           t[e]y  bound 3
+    f76r.13   chedy          ·[e]d  bound 0  BREAK
+    f76r.15   chorshedy      ·[e]d  bound 0  BREAK
+    f76r.15   qoked          k[e]d  bound 2
+    f76r.15   okees          k[ee]s  bound 2
+    f76r.15   chckheed       ·[e]k  bound 2
+    f76r.15   chckheed       k[eee]d  bound 2  BREAK
+    f76r.15   lchedy         ·[e]d  bound 0  BREAK
+    f76r.15   shedy          ·[e]d  bound 0  BREAK
+    f76r.15   chedy          ·[e]d  bound 0  BREAK
+    f76r.16   qotes          t[e]s  bound 1
+    f76r.16   chedy          ·[e]d  bound 0  BREAK
+    f76r.16   shckhy         ·[e]k  bound 2
+    f76r.16   shckhy         k[e]y  bound 4
+    f76r.16   qokeey         k[ee]y  bound 4
+    f76r.16   okeey          k[ee]y  bound 4
+    f76r.16   checkhy        ·[ee]k  bound 2
+    f76r.16   checkhy        k[e]y  bound 4
+    f76r.16   qokeedy        k[ee]d  bound 2
+    f76r.16   qotey          t[e]y  bound 3
+    f76r.16   chekair        ·[e]k  bound 2
+    f76r.17   chey           ·[e]y  bound 2
+    f76r.17   chckh          ·[e]k  bound 2
+    f76r.17   chckh          k[e]·  bound 2
+    f76r.17   shey           ·[e]y  bound 2
+    f76r.17   qeeey          ·[eee]y  bound 2  BREAK
+    f76r.17   shedy          ·[e]d  bound 0  BREAK
+    f76r.17   qokeedy        k[ee]d  bound 2
+    f76r.17   chedy          ·[e]d  bound 0  BREAK
+    f76r.17   okeed          k[ee]d  bound 2
+    f76r.19   dcheedy        ·[ee]d  bound 0  BREAK
+    f76r.19   qolchey        ·[e]y  bound 2
+    f76r.19   qokeey         k[ee]y  bound 4
+    f76r.19   qokeey         k[ee]y  bound 4
+    f76r.19   chedy          ·[e]d  bound 0  BREAK
+    f76r.19   shedy          ·[e]d  bound 0  BREAK
+    f76r.19   shedy          ·[e]d  bound 0  BREAK
+    f76r.19   lshedy         ·[e]d  bound 0  BREAK
+    f76r.19   qolchedy       ·[e]d  bound 0  BREAK
+    f76r.19   otedyl         t[e]d  bound 1
+    f76r.20   dshedy         ·[e]d  bound 0  BREAK
+    f76r.20   chedy          ·[e]d  bound 0  BREAK
+    f76r.20   lchedy         ·[e]d  bound 0  BREAK
+    f76r.20   qokey          k[e]y  bound 4
+    f76r.20   qolchey        ·[e]y  bound 2
+    f76r.20   chckhy         ·[e]k  bound 2
+    f76r.20   chckhy         k[e]y  bound 4
+    f76r.20   shckhy         ·[e]k  bound 2
+    f76r.20   shckhy         k[e]y  bound 4
+    f76r.21   okeey          k[ee]y  bound 4
+    f76r.21   lchedy         ·[e]d  bound 0  BREAK
+    f76r.21   shedy          ·[e]d  bound 0  BREAK
+    f76r.21   shedy          ·[e]d  bound 0  BREAK
+    f76r.21   oleeed         l[eee]d  bound 0  BREAK
+    f76r.23   sheedy         ·[ee]d  bound 0  BREAK
+    f76r.23   qokedy         k[e]d  bound 2
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   chckhy         ·[e]k  bound 2
+    f76r.23   chckhy         k[e]y  bound 4
+    f76r.23   shedy          ·[e]d  bound 0  BREAK
+    f76r.23   chedy          ·[e]d  bound 0  BREAK
+    f76r.23   qokey          k[e]y  bound 4
+    f76r.24   dalshedy       ·[e]d  bound 0  BREAK
+    f76r.24   sheedy         ·[ee]d  bound 0  BREAK
+    f76r.24   chepy          ·[e]fp  bound 0  BREAK
+    f76r.24   chedy          ·[e]d  bound 0  BREAK
+    f76r.24   shecthy        ·[ee]t  bound 1  BREAK
+    f76r.24   shecthy        t[e]y  bound 3
+    f76r.24   qokey          k[e]y  bound 4
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   qokeey         k[ee]y  bound 4
+    f76r.25   lchedy         ·[e]d  bound 0  BREAK
+    f76r.25   chckhy         ·[e]k  bound 2
+    f76r.25   chckhy         k[e]y  bound 4
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.25   lklchey        ·[e]y  bound 2
+    f76r.25   lchedy         ·[e]d  bound 0  BREAK
+    f76r.25   chey           ·[e]y  bound 2
+    f76r.26   shedal         ·[e]d  bound 0  BREAK
+    f76r.26   shey           ·[e]y  bound 2
+    f76r.26   qokey          k[e]y  bound 4
+    f76r.26   qolchedy       ·[e]d  bound 0  BREAK
+    f76r.26   chey           ·[e]y  bound 2
+    f76r.26   cheedy         ·[ee]d  bound 0  BREAK
+    f76r.26   lchey          ·[e]y  bound 2
+    f76r.28   sheey          ·[ee]y  bound 2
+    f76r.28   chear          ·[e]·  bound -
+    f76r.28   chey           ·[e]y  bound 2
+    f76r.28   qokalchey      ·[e]y  bound 2
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shedy          ·[e]d  bound 0  BREAK
+    f76r.29   shey           ·[e]y  bound 2
+    f76r.29   lshcthy        ·[e]t  bound 1
+    f76r.29   lshcthy        t[e]y  bound 3
+    f76r.30   darchey        ·[e]y  bound 2
+    f76r.30   cheolchey      ·[e]o  bound 1
+    f76r.30   cheolchey      ·[e]y  bound 2
+    f76r.30   shcthy         ·[e]t  bound 1
+    f76r.30   shcthy         t[e]y  bound 3
+    f76r.30   chedy          ·[e]d  bound 0  BREAK
+    f76r.30   qokey          k[e]y  bound 4
+    f76r.30   sheeky         ·[ee]k  bound 2
+    f76r.32   cheo           ·[e]o  bound 1
+    f76r.32   chey           ·[e]y  bound 2
+    f76r.32   dalshedy       ·[e]d  bound 0  BREAK
+    f76r.32   cheol          ·[e]o  bound 1
+    f76r.32   chedy          ·[e]d  bound 0  BREAK
+    f76r.32   chedy          ·[e]d  bound 0  BREAK
+    f76r.33   qokedy         k[e]d  bound 2
+    f76r.33   lkey           k[e]y  bound 4
+    f76r.33   shedy          ·[e]d  bound 0  BREAK
+    f76r.33   qopchey        ·[e]y  bound 2
+    f76r.33   pchedy         ·[e]d  bound 0  BREAK
+    f76r.33   chckhy         ·[e]k  bound 2
+    f76r.33   chckhy         k[e]y  bound 4
+    f76r.33   shey           ·[e]y  bound 2
+    f76r.33   sheey          ·[ee]y  bound 2
+    f76r.34   cheor          ·[e]o  bound 1
+    f76r.34   shey           ·[e]y  bound 2
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shey           ·[e]y  bound 2
+    f76r.34   shedy          ·[e]d  bound 0  BREAK
+    f76r.34   shlches        ·[e]s  bound 0  BREAK
+    f76r.34   shcthy         ·[e]t  bound 1
+    f76r.34   shcthy         t[e]y  bound 3
+    f76r.35   shedy          ·[e]d  bound 0  BREAK
+    f76r.35   lshey          ·[e]y  bound 2
+    f76r.35   chcthy         ·[e]t  bound 1
+    f76r.35   chcthy         t[e]y  bound 3
+    f76r.35   okeolor        k[e]o  bound 3
+    f76r.35   cheol          ·[e]o  bound 1
+    f76r.35   chedy          ·[e]d  bound 0  BREAK
+    f76r.35   chcthy         ·[e]t  bound 1
+    f76r.35   chcthy         t[e]y  bound 3
+    f76r.35   chckhy         ·[e]k  bound 2
+    f76r.35   chckhy         k[e]y  bound 4
+    f76r.36   shedy          ·[e]d  bound 0  BREAK
+    f76r.36   sheol          ·[e]o  bound 1
+    f76r.36   cheol          ·[e]o  bound 1
+    f76r.36   okeor          k[e]o  bound 3
+    f76r.38   oteey          t[ee]y  bound 3
+    f76r.38   lchey          ·[e]y  bound 2
+    f76r.38   chey           ·[e]y  bound 2
+    f76r.38   olsheol        ·[e]o  bound 1
+    f76r.39   pshedy         ·[e]d  bound 0  BREAK
+    f76r.39   opchedy        ·[e]d  bound 0  BREAK
+    f76r.39   yksheol        ·[e]o  bound 1
+    f76r.39   qokeedy        k[ee]d  bound 2
+    f76r.39   lshed          ·[e]d  bound 0  BREAK
+    f76r.39   chpsheedy      ·[ee]d  bound 0  BREAK
+    f76r.40   qolchey        ·[e]y  bound 2
+    f76r.40   shckhy         ·[e]k  bound 2
+    f76r.40   shckhy         k[e]y  bound 4
+    f76r.40   qokey          k[e]y  bound 4
+    f76r.40   opchey         ·[e]y  bound 2
+    f76r.40   qokedar        k[e]d  bound 2
+    f76r.40   lchedy         ·[e]d  bound 0  BREAK
+    f76r.41   okedy          k[e]d  bound 2
+    f76r.41   lcheey         ·[ee]y  bound 2
+    f76r.41   qokey          k[e]y  bound 4
+    f76r.41   shckhy         ·[e]k  bound 2
+    f76r.41   shckhy         k[e]y  bound 4
+    f76r.41   otedy          t[e]d  bound 1
+    f76r.41   shey           ·[e]y  bound 2
+    f76r.41   chedy          ·[e]d  bound 0  BREAK
+    f76r.42   chey           ·[e]y  bound 2
+    f76r.42   chey           ·[e]y  bound 2
+    f76r.42   lchedy         ·[e]d  bound 0  BREAK
+    f76r.42   shedy          ·[e]d  bound 0  BREAK
+    f76r.42   shecthy        ·[ee]t  bound 1  BREAK
+    f76r.42   shecthy        t[e]y  bound 3
+    f76r.43   shey           ·[e]y  bound 2
+    f76r.43   qokey          k[e]y  bound 4
+    f76r.43   sheeoldy       ·[ee]o  bound 1  BREAK
+    f76r.44   poleedaran     l[ee]d  bound 0  BREAK
+    f76r.44   shckhy         ·[e]k  bound 2
+    f76r.44   shckhy         k[e]y  bound 4
+    f76r.44   shedy          ·[e]d  bound 0  BREAK
+    f76r.45   shedy          ·[e]d  bound 0  BREAK
+    f76r.45   shey           ·[e]y  bound 2
+    f76r.45   okeedy         k[ee]d  bound 2
+    f76r.45   sheey          ·[ee]y  bound 2
+    f76r.45   chckhy         ·[e]k  bound 2
+    f76r.45   chckhy         k[e]y  bound 4
+    f76r.46   shear          ·[e]·  bound -
+    f76r.46   okedy          k[e]d  bound 2
+    f76r.46   otedy          t[e]d  bound 1
+    f76r.46   okedy          k[e]d  bound 2
+    f76r.46   lchedy         ·[e]d  bound 0  BREAK
+    f76r.46   chedy          ·[e]d  bound 0  BREAK
+    f76r.46   chedy          ·[e]d  bound 0  BREAK
+    f76r.47   chckhy         ·[e]k  bound 2
+    f76r.47   chckhy         k[e]y  bound 4
+    f76r.47   sheey          ·[ee]y  bound 2
+    f76r.47   qockhey        o[e]k  bound 3
+    f76r.47   qockhey        k[ee]y  bound 4
+    f76r.47   sheey          ·[ee]y  bound 2
+    f76r.47   otedy          t[e]d  bound 1
+    f76r.48   shckhy         ·[e]k  bound 2
+    f76r.48   shckhy         k[e]y  bound 4
+    f76r.48   lkeedy         k[ee]d  bound 2
+    f76r.48   oteedy         t[ee]d  bound 1  BREAK
+    f76r.48   okedor         k[e]d  bound 2
+    f76r.48   shedy          ·[e]d  bound 0  BREAK
+    f76r.49   chedy          ·[e]d  bound 0  BREAK
+    f76r.50   pchedy         ·[e]d  bound 0  BREAK
+    f76r.50   olkedy         k[e]d  bound 2
+    f76r.51   shedy          ·[e]d  bound 0  BREAK
+    f76r.51   shey           ·[e]y  bound 2
+    f76r.51   keedy          k[ee]d  bound 2
+    f76r.51   chedy          ·[e]d  bound 0  BREAK
+    f76r.51   qopchedy       ·[e]d  bound 0  BREAK
+    f76r.52   olsheed        ·[ee]d  bound 0  BREAK
+    f76r.52   qokedy         k[e]d  bound 2
+    f76r.52   qokeedy        k[ee]d  bound 2
+    f76r.52   qokedy         k[e]d  bound 2
+    f76r.52   lkedy          k[e]d  bound 2
+    f76r.52   lsheedy        ·[ee]d  bound 0  BREAK
+    f76r.52   shedy          ·[e]d  bound 0  BREAK
+    f76r.53   shedy          ·[e]d  bound 0  BREAK
+    f76r.53   chedor         ·[e]d  bound 0  BREAK
+    f76r.53   shed           ·[e]d  bound 0  BREAK
+    f76r.53   qoteedy        t[ee]d  bound 1  BREAK
+    f76r.53   chedyl         ·[e]d  bound 0  BREAK
+    f76r.54   chedy          ·[e]d  bound 0  BREAK
+    f76r.54   okedal         k[e]d  bound 2
+    f76r.54   olchedy        ·[e]d  bound 0  BREAK
+    f76r.54   olchedy        ·[e]d  bound 0  BREAK
+    f76r.55   sheey          ·[ee]y  bound 2
+    f76r.55   solshey        ·[e]y  bound 2
+    f76r.55   okeedy         k[ee]d  bound 2
+    f76r.55   checkhey       ·[ee]k  bound 2
+    f76r.55   checkhey       k[ee]y  bound 4
+    f76r.55   okedalor       k[e]d  bound 2
+    f76r.56   shedy          ·[e]d  bound 0  BREAK
+    f76r.56   qokeey         k[ee]y  bound 4

@@ -43,6 +43,18 @@ def written(place16: str) -> frozenset[str]:
     return WRITTEN | {"16"} if place16 == "e" else WRITTEN
 
 
+BENCH_FORMS = {"X": ("X",), "Xe": ("X", "e"), "eXe": ("e", "X", "e")}
+
+
+def bench_as(units: tuple[str, ...], form: str) -> tuple[str, ...]:
+    """A bench `cXh` (and a bare `cX`) written as the form of its hand: X, X e, or e X e (bench_choice, Doplnek 2)."""
+    out: list[str] = []
+    for unit in units:
+        gallows = BENCHES.get(unit) or BARE_C.get(unit)
+        out += [gallows if x == "X" else x for x in BENCH_FORMS[form]] if gallows else [unit]
+    return tuple(out)
+
+
 def read(units: tuple[str, ...], reading: str) -> tuple[str, ...]:
     if reading == "canon":
         return units
@@ -81,11 +93,18 @@ class TextSet:
 TEXT_SETS = ("his pages", "ZL A", "ZL B", "ZL hand 1", "ZL hand 2", "ZL hand 3", "ZL hand 4", "ZL hand 5")
 HALVES = {"ZL A odd pages": 0, "ZL A even pages": 1}
 A_HANDS = {"ZL A hand 1": "1", "ZL A other hands": ""}
+LANGUAGE_HANDS = {"ZL B hand 3": ("B", "3")}
 
 
 @functools.cache
 def text_set(name: str, reading: str) -> TextSet:
     """One set of text in a reading: his pages in his reading, or ZL by language or hand (paragraph text)."""
+    if " | bench " in name:
+        base, form = name.split(" | bench ")
+        found = text_set(base, reading)
+        lines = tuple(tuple(Word(bench_as(w.units, form), w.written, w.page, w.locus) for w in line) for line in found.lines)
+        return TextSet(name, lines, found.source)
+
     if name == "his pages":
         text = sources.pages(only=frozenset(sources.read_pages()))
     elif name in HALVES:
@@ -94,6 +113,9 @@ def text_set(name: str, reading: str) -> TextSet:
     elif name in A_HANDS:
         hands = A_HANDS[name] or "".join(sorted({page.hand for page in sources.pages("zl", language="A")} - {"1"}))
         text = sources.pages("zl", language="A", hands=hands)
+    elif name in LANGUAGE_HANDS:
+        language, hands = LANGUAGE_HANDS[name]
+        text = sources.pages("zl", language=language, hands=hands)
     elif name.startswith("ZL hand "):
         text = sources.pages("zl", hands=name.removeprefix("ZL hand "))
     elif name.startswith("ZL "):

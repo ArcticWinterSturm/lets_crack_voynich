@@ -10,10 +10,10 @@ nula = "přeskládání 17 míst řady na kruhu (stejný počet psaných a nepsa
 kontrola = "opakování: táž registrace (sha c0867ff3…, týž skript e_placeholder.py, nová hlavička 05:15:00Z), plant 9 z 10, negativy 0 z 10 a 0 z 10; varianta `ch`: nová registrace e_placeholder_ch (sha 01bc4831…, 05:19:40Z) s předpovědí zapsanou po ladění na lichých stránkách A a před během, plant (každý běh oříznutý na mez tajné řady s týmž pravidlem) p <= 0,01 v 9 z 10, negativy (neplantovaný text, běhy přesunuté v rámci slova) 0 z 10; obě prošly"
 skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (beze změny; nové sady textu jen v common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
 commit = "viz git log"
-verdikt = "I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé"
+verdikt = "I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé. Po rukách: drží ruka 1 (i s lavicí čtenou jako holý vysoký znak), ruce 2 a 3 ne; uvnitř ruky 3 drží A stránky a B ne, takže vazba jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje: dvě vlastnosti jazyka A, zda jeden mechanismus, otevřené"
 vysledek = "opakování, kanon 16=e left sum: liché stránky A V 0,110, p 0,0018 (9. z 5 000), opravené 0,006; sudé V 0,098, p 0,0008 (4. z 5 000), opravené 0,002; ruka 1 p 0,0018; ostatní ruce A (ruka 3, 2 stránky, 167 běhů) p 0,0006; 16=c: 0,0016 / 0,0006. Varianta `ch` (vybraná na lichých stránkách: V 0,094, p 0,0025 proti I380 0,110, 0,0020): sudé stránky A V 0,075, p 0,0010; B V 0,176, p 0,019 (I380 0,346, 0,099); jeho stránky V 0,175, p 0,010 (I380 0,288, 0,044)"
 fakta = []
-soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt"]
+soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt", "hands_bench_run.txt", "hand3_b_run.txt", "hand_pages_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 ```
@@ -55,6 +55,29 @@ vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 
 Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,0030; v B je to druhý zlom) jako novou registraci s laděním na jedné půlce B a soudem na druhé.
 
+## Po rukách, s lavicí podle ruky (doplnění)
+
+Táž registrace (sha c0867ff3, `e_placeholder.py` beze změny). Lavice je čtená, jak se v ruce chová (`2026-11-24_bench_choice`, Doplněk 2): ruka 1 `cXh` = holý vysoký znak `X` (osa `X e`, protože vpravo `e` pohltí všechny ruce), ruce 2 a 3 `cXh` = `e X e`. Kanonické řádky jsou z `../2026-11-24_e_placeholder/e_placeholder_run.txt` (táž registrace).
+
+| ruka | kanon: p (V) | lavice podle ruky: p (V) | pořadí z 5 000 (lavice) |
+|---|---|---|---|
+| 1 (jen A) | 0,0020 (0,103) | `X` 0,0014 (0,101); `Xe` 0,0010 (0,093) | 7.; 5. |
+| 2 (B) | 0,19 (0,374) | `eXe` 0,10 (0,325) | 507. |
+| 3 celá | 0,047 (0,320) | `eXe` 0,026 (0,291) | 132. |
+| 3, stránky A (2 stránky, 167 běhů) | 0,0006 (0,120) | – | 3. |
+| 3, stránky B | 0,053 (0,327) | `eXe` 0,023 (0,298) | 117. |
+
+Kontrola prošla ve všech třech bězích (plant 9 z 10, negativy 0 z 10).
+
+**Ukázka** (`hand_pages_run.txt`). Stránky vybrané předem: v každé ruce stránka s nejvíc slovy textu odstavců (ZL); ruka 1 `f101r` (227 slov), ruka 2 `f76r` (561 slov). Mez podle řady f57v (16=e, left, součet stran).
+- `f101r`: 105 započtených běhů, 9 přes mez (0,086), s lavicí `X` taky 9. Zlomy: `ch`/`sh` + `ee` + `o` (`ycheeo`, `sheeol` f101r.4, `sheeor` f101r.6, `olcheeol` f101r.10; mez 1 od `172`), `oleeey` (`l` + `eee` + `y`, mez 2), `chees` (mez 0). Sedí `yteol` (`t` + `e` + `o`, mez 2), `qkeey` (mez 4), `cheey` (mez 2).
+- `f76r`: 247 započtených běhů, 106 přes mez (0,429), s lavicí `e X e` 115 z 312 (0,369). Zlomy skoro jen `ch`/`sh` + `e` + `d` (86 + 9): `dshedy`, `shedy` (f76r.2), `chedy` (f76r.3). Sedí `qokeey`, `qokeed`, `okedy`, `qotedy`, `otedy`.
+- Rozdíl dělá `-edy` za `ch`/`sh`. Ruka 1 ho skoro nepíše, ruka 2 ho píše pořád. Lavice na tom nic nemění, protože zlom je u `ch`/`sh`, ne u vysokého znaku.
+
+**Jedna věc, nebo dvě?** Obě vlastnosti jdou s jazykem, ne s rukou: i uvnitř ruky 3 drží I380 na stránkách A (p 0,0006) a na stránkách B ne (0,053), stejně jako se tam lavice chová podle jazyka. Jedna ale druhou nevysvětluje. Čtení lavice podle ruky vazbu v ruce 1 nevytvoří (kanon 0,0020, `X` 0,0014) a v rukách 2 a 3 ji nedoplní (0,10 a 0,026). Zlom v B leží na `ch`/`sh` + `e` + `d`, ne u lavice.
+
+**Verdikt:** dvě vlastnosti jazyka A, které jdou spolu (v A se `e` řídí sousedy v řadě a lavice stojí bez `e` vlevo; v B ani jedno). Jedna druhou nevysvětluje, takže zda jde o jeden mechanismus (jiný způsob psaní `e` v A), je otevřené. Mez: stránky A mimo ruku 1 jsou jen dvě (167 běhů, 25 lavic bez síly).
+
 **Osy, které rozhodla subagentka (ne on):**
 - půlky po stránkách střídavě v pořadí ZL (liché = 1., 3., … stránka A);
 - „ostatní ruce A“ = ruka 3 (dvě stránky);
@@ -68,4 +91,4 @@ Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,00
 - Bez deklarované síly (pravidlo na pořadí), takže „slabé“ v B není „ne“.
 - `ch_tune_run.txt` vypsal skript před jedinou změnou textu výpisu (popisek „scored runs“ → „runs“; čísla jsou všechny běhy).
 
-**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (opakování I380 na půlkách a rukách A), `ch_tune_run.txt` (ladění na lichých stránkách A), `ch_judge_run.txt` (nová registrace, soud na sudých stránkách A a v B).
+**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (opakování I380 na půlkách a rukách A), `ch_tune_run.txt` (ladění na lichých stránkách A), `ch_judge_run.txt` (nová registrace, soud na sudých stránkách A a v B), `hands_bench_run.txt` (ruce 1 až 3 s lavicí podle ruky), `hand3_b_run.txt` (B stránky ruky 3), `hand_pages_run.txt` (ukázka f101r a f76r).
