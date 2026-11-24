@@ -1,0 +1,17 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+| a border of pieces with a space, . without one, _ a space inside a piece; + the pair rule adds a space, - it misses one
+
+f66r.54  as written: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  pieces:  qok.eeody|qok.eody|qok.eody|qokar|sheky|qok.eeody|oke.dy|k.odar.y
+  rule:                                                            -      + 
+  the pieces and their items: qok{qokar} eeody{oteeody}> qok{qokar} eody{oteeody}> qok{qokar} eody{oteeody}> qokar{=} sheky{=} qok{qokar} eeody{oteeody}> oke{okey} dy{dshdy}> k{=} odar{teodar}> y{=}
+
+f66r.55  as written: ykeeody choekeey okeody chekeody qokeey dyky chto rotaiin
+  pieces:  y.k.eeody|ch.oe.keey|ok.eody|ch.ek.eody|q.okeey|dy.ky|ch.t.o_r.ot.aiin
+  rule:                                                                - +       
+  the pieces and their items: y{=} k{=} eeody{oteeody}> ch{pchchy} oe{soeos} keey{okeey}> ok{okey} eody{oteeody}> ch{pchchy} ek{sheky} eody{oteeody}> q{qokar} okeey{=} dy{dshdy}> ky{sheky}> ch{pchchy} t{=} or{tchor}> ot{oty} aiin{=}
+
+f66r.56  as written: dsheol okaiin sheodaiin
+  pieces:  dsh.eol|ok.aiin|sh.eo.daiin
+  rule:                               
+  the pieces and their items: dsh{dshdy} eol{lkeeol}> ok{okey} aiin{=} sh{=} eo{soeos} daiin{=}

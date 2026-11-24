@@ -1,0 +1,48 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+rules of the space from the cut of the stream into pieces, over all the text: precision | recall | words whole
+  drawn wheel      | every border of pieces           |  149432 |  29723 | 0.402 | 0.907 | 0.180 of 34500 | 0.71 of 2430
+  drawn wheel      | after a finished item            |  149432 |  29723 | 0.739 | 0.879 | 0.617 of 34500 | 0.63 of 2430
+  drawn wheel      | after a finished item or a mark  |  149432 |  29723 | 0.634 | 0.881 | 0.526 of 34500 | 0.64 of 2430
+  null 2 wheel 1   | every border of pieces           |  149432 |  29723 | 0.304 | 0.799 | 0.098 of 34500 | 0.70 of 2430
+  null 2 wheel 1   | after a finished item            |  149432 |  29723 | 0.308 | 0.354 | 0.115 of 34500 | 0.48 of 2430
+  null 2 wheel 1   | after a finished item or a mark  |  149432 |  29723 | 0.308 | 0.355 | 0.115 of 34500 | 0.48 of 2430
+  null 2 wheel 2   | every border of pieces           |  149432 |  29723 | 0.245 | 0.709 | 0.064 of 34500 | 0.62 of 2430
+  null 2 wheel 2   | after a finished item            |  149432 |  29723 | 0.154 | 0.256 | 0.033 of 34500 | 0.41 of 2430
+  null 2 wheel 2   | after a finished item or a mark  |  149432 |  29723 | 0.151 | 0.257 | 0.032 of 34500 | 0.41 of 2430
+  null 2 wheel 3   | every border of pieces           |  149432 |  29723 | 0.265 | 0.724 | 0.077 of 34500 | 0.67 of 2430
+  null 2 wheel 3   | after a finished item            |  149432 |  29723 | 0.253 | 0.340 | 0.085 of 34500 | 0.50 of 2430
+  null 2 wheel 3   | after a finished item or a mark  |  149432 |  29723 | 0.253 | 0.340 | 0.085 of 34500 | 0.50 of 2430
+  null 3, 20 wheels with their items of two signs or more replaced by words of the text of as many signs (drawn by count):
+    every border of pieces           drawn 0.402 / 0.907; null 3 precision 0.444 (0.419 to 0.464), 20/20 as high; recall 0.911 (0.869 to 0.967), 10/20 as high
+    after a finished item            drawn 0.739 / 0.879; null 3 precision 0.720 (0.630 to 0.813), 5/20 as high; recall 0.859 (0.808 to 0.942), 8/20 as high
+  pair rule, two halves of the pages                  |  149432 |  29723 | 0.845 | 0.867 | 0.683 of 34500 | 0.56 of 2430
+
+the space after l al r s ar: kind of the sign in the cut of the stream (drawn wheel)
+  sign | kind | places | share followed by a space
+  al  | a piece of one sign    |   160 | 0.613
+  al  | end of a longer piece  |  1878 | 0.701
+  al  | inside a piece         |   272 | 0.301
+  ar  | a piece of one sign    |   303 | 0.842
+  ar  | end of a longer piece  |  1563 | 0.872
+  ar  | inside a piece         |   755 | 0.727
+  l   | a piece of one sign    |  1452 | 0.285
+  l   | end of a longer piece  |  4029 | 0.652
+  l   | inside a piece         |  1043 | 0.256
+  r   | a piece of one sign    |   668 | 0.555
+  r   | end of a longer piece  |  2371 | 0.827
+  r   | inside a piece         |   418 | 0.510
+  s   | a piece of one sign    |   583 | 0.304
+  s   | end of a longer piece  |   570 | 0.777
+  s   | inside a piece         |   861 | 0.333
+
+  held-out bits a place (pages in two halves, add 0.5), 16926 places
+  the sign                           0.905
+  the sign and the next              0.798
+  the sign and its kind              0.829
+  the sign, the next and its kind    0.748
+  null 2 wheel 1: the sign, the next and its kind 0.728; the sign and its kind 0.827
+  null 2 wheel 2: the sign, the next and its kind 0.786; the sign and its kind 0.883
+  null 2 wheel 3: the sign, the next and its kind 0.778; the sign and its kind 0.885
+  null 3 wheel 1: the sign, the next and its kind 0.775; the sign and its kind 0.874
+  null 3 wheel 2: the sign, the next and its kind 0.741; the sign and its kind 0.836
+  null 3 wheel 3: the sign, the next and its kind 0.766; the sign and its kind 0.878
