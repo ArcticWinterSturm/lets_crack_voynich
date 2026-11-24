@@ -33,6 +33,8 @@ Vstup všech: místa řady (0 = `o`, místo 1 řady, …, 16) po slovech a odsta
 
 Druhá nula `measure(null="words")` (`Reading.dealt_words`, od 17. 11.): přečtená slova úseku celá, v novém pořadí. Co má slovo uvnitř, zůstane, zmizí jen to, co běží přes hranice slov. Čtení rukopisu stojí nad rozdanými místy u každého programu, který čte slova (tuhý vnitřek slov), nad celými slovy jen jazyk. `measure(shifts=False)`: jeden klíč pro všechny úseky, řešič nezkouší start řady na úsek (pro stroj, který posun nemá, a pro mnoho úseků).
 
+Nula `words` je slepá k šifře bez stavu, která drží slovo otevřeného textu jako slovo šifry: nechá řešiči všechny latinské tvary, takže i dokonale přečtená latina slovo za slovo má z kolem nuly (`data/results/2026-11-24_battery_limits/`). Dvě nuly, které takovou šifru vidí (od 24. 11., `data/results/2026-11-24_wordwise_null/`): `measure(null="inside")` (`Reading.shuffled_inside`: místa uvnitř každého slova v novém pořadí; slovo jako množina míst a jeho poloha zůstanou) a `measure(null="chain")` (`Reading.drawn_by_pairs`: každé místo losované podle místa před ním, zvlášť uvnitř slova a přes mezeru, z celého čtení; dvojice míst zůstanou, delší tvary zmizí; délky slov, skluzy a úseky drží). Nad samotnou `inside` stojí i text z řetězu dvojic (C z 9,9, E z 4,2), soudí se proti oběma (nižší z). Šum (rovnoměrný i symboly rukopisu v náhodném pořadí) nestojí nad žádnou z nich, ani když ho napřed proladí hledání řádků symbolů.
+
 ## Kontrola (testy `tests/box/battery/test_decrypt.py`)
 
 - Zasazená latina (text plantu mimo modely, 500 písmen, 17 tříd, náhodná permutace na místa, tři odstavce v poměru slov f58r se startem řady 0 / 5 / 11): řešič vrací 1,00 písmen; C z > 5, d2 a E nad nulou; šum stejného tvaru ne.

@@ -1,0 +1,16 @@
+written 2026-11-24 06:31:57 CET, before the run
+wordwise_null: seed 20261124, 20 draws a null, nulls inside, chain; read = z >= 5.0 of C_latin and E_covered against both
+  task manuscript cut:Pbt|Beaidy
+  task planted cut:Pbt|Beaidy
+  task wordwise cut:Pbt|Beaidy
+  task manuscript cut:tBea|idcy
+  task noise cut:Pbt|Beaidy
+  task manuscript cut:PbtB|eicy
+  task chain cut:Pbt|Beaidy
+predicted before the run:
+  planted (the family's planted Latin, across the words): read over both nulls, bare E about 0.74
+  wordwise (Latin word by word, no state): read over both nulls
+  noise (the member's symbols in a random order): not read
+  chain (a draw of the null `chain` as a text): not read over `chain`; it may stand over `inside`
+  manuscript (the agent's guess): over `inside`, not over `chain`: not read
+  limits: prose read under both new nulls, noise not; hungarian and syll200 written down as they come
