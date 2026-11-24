@@ -1,6 +1,6 @@
 """
-Build try_sloupec_state.py: column_state.py as one file for `lamac_api.py try`, which ships only the main script
-(the machines have the deployed scripts/ on PYTHONPATH, not this workbench). column_common.py travels inside it as
+Build try_sloupec_state.py: column_state.py as one file, for a run where only the main script travels and
+scripts/ is on PYTHONPATH but this workbench is not. column_common.py travels inside it as
 source text and is installed as the module column_common before column_state's own import of it, so both stay the
 one source of truth.
 

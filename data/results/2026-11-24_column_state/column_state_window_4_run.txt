@@ -1,5 +1,4 @@
-try_try-sloupec-w4_20261124T051030_2ea59b on x86_64 at 2026-11-24T06:22:12:
-exit code 0 on x86_64
+column_state.py --window 4 --plant-copies nearest,rel_cw --plant-shares 0.3 --plant-shuffles 5 --shuffles 20; x86_64, 2026-11-24, exit 0
 his reading of f66r: remotefox/cteni/f66r.txt sha256 8810033428b4; beak tips r1 r3 r4: [309.15, 293.98, 307.12]; ray of 12|3|4 at (63, 16): r1:o r1:dydas r3:dkedar r3:v r4:v r4:teodar
 family: 64896 members; to hand: 4; subsets of lines: all, not first, first only (first lines of paragraphs: [0, 7, 13, 17, 20])
 

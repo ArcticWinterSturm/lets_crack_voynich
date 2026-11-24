@@ -8,7 +8,7 @@ otazka = "Mění se „kde na kole řádek bere“ skokem na řádcích se zvlá
 mira = "A: profil slova přes všechny rozklady obálky (12 buněk prstenec 1/3/4 × čtvrtina), skok = TV mezi sousedními řádky minus skok očekávaný z délek řádků. B: slova řádku složená celá z kusů položek po ruce z vlastního stavu minus průměr ze stavů ostatních 31 řádků téhož člena (první míra, prostý počet slov z položek po ruce, neprošla kontrolou)."
 nula = "A: třídy skoků přeznačené náhodně (20 000×), skoky proti slovům přeházeným mezi řádky (2000×), sloupec přiřazený řádkům v jiném pořadí (2000×), kolo rozdané `matched` a `matched` napříč prstenci 1, 3, 4 (po 20 losech). B: nejlepší člen celé rodiny na sloupci přeházeném přes jeho pozice (20 losů u rukopisu, 5 u každé kontroly); stav nenesený (každý řádek z nakreslené polohy jen se svými znaky)."
 kontrola = "B: zasazený text s délkami jeho řádků a slov, podíl f slov z položek po ruce jednoho člena se skutečným sloupcem, zbytek z kusů kdekoli na prstencích 1, 3, 4; zasazený člen první při f = 1,0 / 0,5 / 0,3 nad nejlepším z rodiny na přeházených sloupcích; text zasazený z přeházeného sloupce pod nulou. A: bez zasazeného textu."
-skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro try sloučené make_try.py do try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty"
+skript = "workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro běh mimo workbench sloučené make_try.py do jednoho souboru try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty"
 commit = "viz git log"
 verdikt = "ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola"
 vysledek = "A: přebytek skoku do řádků se zvláštním znakem −0,015 proti +0,022 (order, p(menší) 0,011; nejméně kusů 0,001; height 0,13 / 0,003), rozdané matched −0,017; bloky a odstavce nic. Stejný znak: řádky si jsou méně podobné (čtvrtina prvního kusu −0,050, koncovky height −0,170), i na rozdaném kole. B: kontrola +167,6 / +79,9 / +46,6 proti max +44,2 / +23,8 / +25,5; rukopis +19,5, nula medián +18,5, max +26,1. Pokračování: H1 bigramy f66r +0,055 (p 0,16), f49v −0,044 (p 0,73); H2 + výseč paprsek / ±1 / ±2: rukopis p 0,52 / 0,14 / 0,57, kontrola ±4 a čtvrtiny neprošla; H3 bez prvních řádků nejnižší p 0,095; f mezi p/f na prvních řádcích 39 z 392, ruka 1 21/104, ruka 2 1/94."
@@ -135,7 +135,7 @@ Hypotézy H1 až H3 a výseč formulovala agentka kola a subagentka z anomálií
 - **Rodina B rozšířená na 64 896 členů:** kopie navíc `rel_cw` / `rel_ccw`. Zobáček aktivního disku se posune o k míst řady, k = místo znaku v řadě (`o` 1 … 172 17, `f`/`p` 9), po směru nebo proti; z nakreslené polohy se počítá od místa 0.
 - **Po ruce** v pěti bězích: paprsek, okno ±1, ±2, ±4 místa řady kolem zobáčku, celá čtvrtina místa zobáčku.
 - Míra je přestavěná (vlastní stav minus stavy ostatních řádků), takže velikost množiny po ruce neodměňuje. Kontrola pro každou šířku: zasazený absolutní (`nearest`) i relativní (`rel_cw`) člen, f = 0,3, 5 přeházených sloupců. Rukopis proti 20.
-- Běhy přes `try` (6 až 24 min na běh).
+- Pět samostatných běhů, jeden na šířku (6 až 24 min každý).
 
   | po ruce | kontrola nearest: zasazený / nejlepší z nuly max, pořadí | kontrola rel_cw | rukopis, všechny řádky: nejlepší / nula medián (rozsah), p | bez prvních řádků, p | jen první řádky, p |
   |---|---|---|---|---|---|
@@ -174,13 +174,13 @@ Hypotézy H1 až H3 a výseč formulovala agentka kola a subagentka z anomálií
 - `f` na prvních řádcích jde s rukou 1 a jazykem A. Kandidát: `f`/`p` není nastavení řádku, ale vlastnost písaře nebo části knihy (kolo v jiné poloze pro jiný oddíl).
 
 **Meze pokračování:**
-- `try` běžely na x86_64 a aarch64 (výpisy jmenují architekturu).
+- Běhy na x86_64 a aarch64 (výpisy jmenují architekturu).
 - Zamíchání: kontroly po 5, rukopis po 20.
 - Relativní krok začíná z místa 0, ne ze zobáčku v nakreslené poloze.
 - Výseč bere položky na středech míst řady v okně, ne celé oblouky.
 - H1 na f49v nemá sílu (kontrola 1 z 5).
 - `f`/`p` se čte z EVA, jak je napsané (lavice podle svého vysokého znaku).
-- Skript pro `try` je generovaný (`make_try.py`), zdrojem pravdy jsou `column_common.py` a `column_state.py`.
+- Jednosouborový skript `try_sloupec_state.py` je generovaný (`make_try.py`), zdrojem pravdy jsou `column_common.py` a `column_state.py`.
 
 **Příkazy** (z `data/`, W = `../workbench/b0/2026-11-24_sloupec`):
 
@@ -192,8 +192,8 @@ PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/column_carry.py > results
 PYTHONPATH=../scripts:$W ~/voynich_venv/bin/python3 $W/first_line_fp.py > results/2026-11-24_column_state/first_line_fp_run.txt
 ```
 
-Výseč přes `try` (z kořene repa; `make_try.py` napřed obnoví `try_sloupec_state.py`; skript zkopírovaný jako `try_sloupec_w<okno>.py`):
+Výseč: pět samostatných běhů, jeden na šířku (6 až 24 min každý), z `data/` (jednosouborový skript, workbench na cestě netřeba):
 
 ```
-~/voynich_venv/bin/python3 scripts/lamac_api.py try --timeout 3600 try_sloupec_w2.py --window 2 --plant-copies nearest,rel_cw --plant-shares 0.3 --plant-shuffles 5 --shuffles 20
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../workbench/b0/2026-11-24_sloupec/try_sloupec_state.py --window 2 --plant-copies nearest,rel_cw --plant-shares 0.3 --plant-shuffles 5 --shuffles 20
 ```
