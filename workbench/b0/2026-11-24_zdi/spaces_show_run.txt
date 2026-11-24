@@ -1,0 +1,133 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the pair rule learnt on ZL without f49v, f66r: 4813 lines
+
+after the sign, a space always (>= 0.95): aiiin 0.99 aiin 0.99 ain 0.98 n 0.98 an 0.95
+after the sign, a space never (<= 0.05): cph 0.00 cfh 0.00 ct 0.00 q 0.00 ch 0.00 cth 0.00 ckh 0.00 e 0.00 sh 0.01 k 0.01 i 0.01 t 0.01 p 0.02 ck 0.03 f 0.03 d 0.04 o 0.05
+after the sign, it depends on the other side: am 0.89 m 0.88 aiir 0.87 y 0.87 ar 0.83 air 0.81 r 0.72 al 0.65 l 0.51 s 0.45 x 0.35 ? 0.16 a 0.09
+
+before the sign, a space always (>= 0.95): q 0.99
+before the sign, a space never (<= 0.05): e 0.01 n 0.01 i 0.03 an 0.04
+before the sign, it depends on the other side: sh 0.70 cph 0.59 ct 0.55 ch 0.54 cth 0.53 cfh 0.48 ck 0.41 aiiin 0.40 s 0.39 o 0.30 aiir 0.29 f 0.23 ? 0.23 d 0.23 a 0.21 ckh 0.21 l 0.20 p 0.17 air 0.16 ar 0.16 al 0.15 r 0.15 aiin 0.13 k 0.12 t 0.12 am 0.12 ain 0.07 y 0.07 m 0.06
+
+the pair rule for the signs it depends on: left sign: a space before | no space before (pairs seen at least 5 times)
+  y    : q o ch d l sh s y r p cth f ckh ar cph e aiin al ? ct cfh m a am | k t air
+  l    : ch o d sh q l r cth ckh cph ? cfh ct | k y s t aiin e ar al p f ain air am m aiir a aiiin
+  r    : o ch sh aiin y d ar q cth s e k a air l ckh aiiin p t cph aiir r f | al ain am
+  ar   : o ch sh al ar q aiin d a ain l air s k cth aiiin t e ckh aiir r cfh p | y am i
+  al   : o ch d sh k q s l ar t r cth p air | y al aiin am m ain e a f
+  s    : ch sh d q l s ckh cth aiiin cph | o aiin ar y al ain air e a k am ? m an
+  a    : r l | i s d k ? m o y ch t p e
+  air  : o ch y sh al q ar d k ain l a cth air | am i
+  ?    :  | e ? o ch y d ar s k aiin i l
+  am   : o ch d sh q y s | 
+  m    : ch o sh q d s | 
+  aiir : o ch sh al y q | 
+  x    :  | o ar
+
+== f66r (paper), line by line: as written | as the pair rule cuts it; ! marks a line it gets wrong
+! f66r.50   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+            pdaiin oteedy opchedy chapchefchy shddy y pches cholpchdokedal s
+  f66r.51   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+            sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  f66r.52   ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+            ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+! f66r.53   shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+            shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+! f66r.54   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+            qokeeody qokeody qokeody qokar sheky qokeeody okedykodary
+! f66r.55   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+            ykeeody choekeey okeody chekeody qokeey dyky chcthor otaiin
+  f66r.56   dsheol okaiin sheodaiin
+            dsheol okaiin sheodaiin
+! f66r.57   tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+            tocpheey dolkaody qokeody qokshy qopaiin dair ykodasoky d
+! f66r.58   dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+            dshol daiir dal ky shky qoky shekair choty dar okeey shdy ykol
+! f66r.59   qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+            qocheky shcthy dalal shedy chetar sheodshokaiir chckhey dar d
+! f66r.60   shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+            shor sheodal shol dy qokchedy qopchy qoty chedaiir cheeskar dy
+! f66r.61   qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+            qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+! f66r.62   ol cheeky daiir chky axor akar sh y daiin
+            ol cheeky daiir chky axor akar shy daiin
+! f66r.63   pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram
+            pchofsholfos daiin qotar otal or fchedy s chedy dar odair ofaram
+! f66r.64   dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+            dal cheeeky sheol dair ody chekchy shedykeshol l or sheor cheal
+! f66r.65   dorshedy okar shedy kcheody chxar daly fchdar cheor aly ry
+            dor shedy okar shedykcheody chxar daly fchdar cheoraly r y
+! f66r.66   shor shckheody dal shedy qokor al shes
+            shor shckheody dal shedy qokoral shes
+! f66r.67   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+            psheody cfhol shofol okeody qokal dy ytar ody shedy shedy dair
+! f66r.68   sair ol daiin daiin dal dol cheody dairaly dairal dolarshydor
+            sair ol daiin daiin dal dol cheody dair aly dair al dolar shy dor
+! f66r.69   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+            tosheo qokal dy oky olkcheeky qoky dary okeesoly
+! f66r.70   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+            todeeeykeody chdykeody shedy shekeefy chdy sheol sholkedy daly
+! f66r.71   raiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+            r aiir cheolkal sheody chcthedy dal shol qokeody chodykechody
+! f66r.72   sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+            s shedy oteedy ykeeody sheocthy ol l dl shedy chokeey chekey chey
+! f66r.73   ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+            y sheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheodor
+! f66r.74   ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+            y daiin shedy otchedy oteocheytol chedy l sheody qoky daiin otam
+! f66r.75   tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy rol
+            tcheosheor oteody lpcheesolar al key otey ltsholy shecthy r ol
+! f66r.76   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+            daiin sheol qocthedy qokedy l chey qokaly shcthy qotal otchdy
+! f66r.77   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+            qokey ar olkeol qokal cheoky ykchdy chody sheody qoky l dy
+! f66r.78   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+            dor aiin sheeol l shedy l chedy cheedy shekol dal ol l odaiin
+! f66r.79   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+            sheol oteey l daiin okal chedy pchedykody qotchedy cphedy
+! f66r.80   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+            daiin shey qoteoly r aiin sheedy shcthy lkeol qokol dkar
+! f66r.81   lchey lkeedy chety shekaly shckhar
+            l chey lkeedy chety shekaly shckhar
+
+== mistakes of the pair rule over ZL (two halves): kind of gap | gaps | missed spaces (rate) | extra spaces (rate)
+  all                        | 128759 |  4393 (0.034) |  4114 (0.032)
+  first gap of a line        |  19883 |   762 (0.038) |   895 (0.045)
+  last gap of a line         |  16962 |   670 (0.040) |  1212 (0.071)
+  next to a bench            |   3995 |    99 (0.025) |    27 (0.007)
+  l inside a word            |   8679 |     0 (0.000) |  1620 (0.187)
+  a border of ring 1 items   |  24279 |  1166 (0.048) |  1135 (0.047)
+
+  error rate on the gaps whose pair is the border of two neighbouring items, against 200 new orders of the ring's items
+  ring | gaps | errors | rate | new orders: rate mean (range) | orders with at least that rate
+  ring 1 |  24279 |  2301 | 0.095 | 0.129 (0.072-0.206) | 179/200
+  ring 3 |  21606 |  2084 | 0.096 | 0.130 (0.057-0.297) | 147/200
+  ring 4 |  16214 |  1613 | 0.099 | 0.114 (0.049-0.292) | 108/200
+
+the pairs with the most missed spaces (times; examples: as written -> as cut)
+  y|k 526: f100v.19 chocthey keody -> choctheykeody ; f101v.19 ch???y kcho pch -> ch???ykchopch ; f101v.24 y cheey keo che -> y cheeykeoche
+  y|t 356: f102v2.20 sheeoy tody ch -> sheeoytody ch ; f103v.15 cheody tedy o -> cheodytedy o ; f103v.21 ikeey tar teo -> ikeeytar teo
+  l|k 259: f101v.22 ear lol keeol -> ear l olkeeol ; f102v2.22 ockhy ol keo r o -> ockhy olkeor o ; f103v.16 otain ol kedy -> otain olkedy
+  s|o 230: f100v.16 ol ches okeor -> ol chesokeor ; f100v.18 achso s ol cheo -> achsosol cheo ; f101v.19 e fol s oin ot -> efolsoin ot
+  o|l 197: f101v.25 ey ckheo l cheod -> ey ckheol cheod ; f102r2.12 ytchy o l ockhy o -> ytchy ol ockhy o ; f102r2.19 al okeo l y cheo -> al okeoly cheo
+  s|aiin 134: f101v.20 am chor s aiin okor -> am chor saiin okor ; f103v.39 dar shes aiin oty l -> dar shesaiin oty l ; f104v.14 shedy s aiin cheky -> shedy saiin cheky
+  o|d 119: f101v.21 or o?o dain cheo -> or o?odain cheo ; f104v.15 otcheo dlchd ch -> otcheodl chdch ; f104v.24 daiiin cheo dalaiin cho -> daiiin cheodalaiin cho
+  o|k 118: f101v.26 ol cheo kol che -> ol cheokol che ; f102v2.20 eor cho keeol -> eor chokeeol ; f102v2.33 chos aiiin o ky okar -> chos aiiin oky okar
+  o|r 108: f101v.20 d oeeo r choy s -> doeeor choy s ; f101v.24 l olcho r choke -> l ol chor choke ; f101v.28 ??cheo r cheol -> ??cheor cheol
+  o|ch 103: f100v.18 ol cheo cheeor -> ol cheocheeor ; f101v.24 ey keo cheol d -> eykeocheol d ; f102v2.17 oteeo ch ckhey sh -> oteeochckhey sh
+  l|s 85: f100v.15 chotol s -> chotols ; f100v.18 okeol sal -> okeolsal ; f100v.20 okeol saraloal -> okeolsar al oal
+  d|o 80: f101v.20 ykeod oeeo r -> ykeodoeeor ; f102r2.8 olkod odain she -> olkododain she ; f102r2.19 okeod okeal o -> okeodokeal o
+
+the pairs with the most extra spaces (times; examples: as written -> as cut)
+  l|ch 616: f101v.19 tolchor che -> tol chor che ; f101v.22 y dain olcheol ? -> y dain ol cheol? ; f101v.23 y daiin olch???d -> y daiin ol ch???d
+  l|o 360: f101v.19 aiin orolodain -> aiin or ol odain ; f101v.22 ksear lol kee -> ksear l olkee ; f101v.23 aiin ol olor daiin o -> aiin ol ol or daiin o
+  l|d 284: f101v.22 ekeoldy qocth -> ekeol dy qocth ; f101v.23 oraiin oldaiin kee -> oraiin ol daiin kee ; f101v.23 ey choldy dar -> ey chol dy dar
+  l|sh 254: f102r2.3 olaiin olsho qok -> olaiin ol sho qok ; f103v.6 eeor lshor qo -> eeor l shor qo ; f103v.8 shey olsheey d -> shey ol sheey d
+  y|ch 229: f100v.20 ycheoky -> y cheoky ; f101v.21 ycheor o -> y cheor o ; f102r2.3 ycheor o -> y cheor o
+  r|o 183: f101v.19 or choror sy -> or chor or sy ; f101v.19 oraiin orolodain -> oraiin or ol odain ; f102v2.37 okeoroly sar -> okeor oly sar
+  y|d 153: f101v.21 od? dydy -> od?dy dy ; f101v.23 eor s ydy cheo -> eor sy dy cheo ; f102r2.9 keekyd -> keeky d
+  al|o 139: f100v.20 ol saraloaly che -> olsar al oaly che ; f104v.7 cheodalol -> cheodal ol ; f104v.39 ? ais alod -> ?aisal od
+  al|d 131: f105v.25 kchdaldy alfo -> kchdal dy alfo ; f105v.29 tor oaldar aiir ok -> tor oal dar aiir ok ; f107v.6 aiin qokaldy -> aiin qokal dy
+  ar|o 98: f100v.21 y ly araroy okar -> y ly ar ar oy okar ; f103v.18 edal larorol -> edal lar or ol ; f103v.42 ey rar arol chsal -> ey r ar ar ol chsal
+  al|ch 95: f104v.2 otarar alched ot -> otar ar al chedot ; f105v.15 dor kalchedy o -> dor kal chedy o ; f105v.24 alcheey o -> al cheey o
+  r|ch 93: f101v.23 eol? rch qoke -> eol?r chqoke ; f103v.9 shal shorchdy ok -> shal shor chdy ok ; f104v.40 odain orchedy q -> odain or chedy q

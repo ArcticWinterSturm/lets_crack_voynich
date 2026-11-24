@@ -1,0 +1,21 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+rules learnt on ZL without f49v, f66r and his two pages: 4882 lines
+ring | rule | items | borders of items | spaces put | on a border | precision | recall | items whole || new orders: recall mean (range), at least as high | precision mean, at least as high
+ring 1 | pair   |  51 |  51 |  31 |  27 | 0.87 | 0.53 |  14 || 0.62 (0.47-0.75), 197/200 | 0.89, 197/200
+ring 1 | window |  51 |  51 |  35 |  31 | 0.89 | 0.61 |  18 || 0.63 (0.51-0.73), 151/200 | 0.88, 94/200
+ring 1 | ngram  |  51 |  51 |  35 |  31 | 0.89 | 0.61 |  18 || 0.62 (0.51-0.73), 138/200 | 0.88, 78/200
+   ring 1 as drawn (items):  v saly soeos vs ar okees o d soefchees l m sos okey defo f o rkedam sh ofol sar ddal yty s y daiir otey dshdy dkals oty pchchy a r opaiin dal karody v r okeey daram qokar okal okal d o l shkeal dydas o k sher saiin
+   ring 1 cut by the pair rule: vsaly soeosvsar okeesodsoefchees lm sosokey defofor kedam shofolsar ddalyty sy daiir otey dshdy dkal soty pchchy a r opaiin dal kar odyvr okeey daram qokar okal okal dol shkeal dy dasoksher saiin
+   ring 1 cut by the ngram rule: vsaly soeosvsar okees od soefchees lm so s okey defoforkedam shofol sar ddal yty sy daiir otey dshdy dkal soty pchchy a r opaiin dalkar odyvr okeey daram qokar okal okal dol shkealdy das oksher saiin
+ring 3 | pair   |  31 |  29 |  18 |  15 | 0.83 | 0.52 |   5 || 0.53 (0.38-0.69), 135/200 | 0.83, 135/200
+ring 3 | window |  31 |  29 |  20 |  17 | 0.85 | 0.59 |   6 || 0.53 (0.41-0.69), 51/200 | 0.85, 86/200
+ring 3 | ngram  |  31 |  29 |  20 |  17 | 0.85 | 0.59 |   6 || 0.54 (0.38-0.69), 57/200 | 0.85, 89/200
+   ring 3 as drawn (items):  daiin otey ofchey shes o d okeeod l o lkeeol dkedar yf aros s y chedaiin k chety x deeodal vo tchor sh kedar dal # daiin aiin otal daro v
+   ring 3 cut by the pair rule: daiin otey ofchey shesodokeeodl olkeeol dkedary far os sy chedaiin kchety xdeeodalvotchor shkedar dal#daiin aiin otal dar o v
+   ring 3 cut by the ngram rule: daiin otey ofchey shes od okeeodl olkeeol dkedary far os sy chedaiin kchety xdeeodalvotchor shkedar dal#daiin aiin otal dar o v
+ring 4 | pair   |  36 |  32 |  16 |  16 | 1.00 | 0.50 |   6 || 0.45 (0.28-0.56), 53/200 | 1.00, 200/200
+ring 4 | window |  36 |  32 |  17 |  17 | 1.00 | 0.53 |   6 || 0.45 (0.28-0.59), 20/200 | 1.00, 200/200
+ring 4 | ngram  |  36 |  32 |  17 |  17 | 1.00 | 0.53 |   6 || 0.44 (0.28-0.59), 14/200 | 1.00, 200/200
+   ring 4 as drawn (items):  o v l r m aiin d # e f s y l k x l r # ar o s y t l s d y d as teodar otodal sheky oteeody x s l
+   ring 4 cut by the pair rule: o vl rmaiin d#efsy lk xl r#ar osytls dy das teodar otodal sheky oteeody xs l
+   ring 4 cut by the ngram rule: o vl rmaiin d#efsy lk xl r#ar os ytls dy das teodar otodal sheky oteeody xs l

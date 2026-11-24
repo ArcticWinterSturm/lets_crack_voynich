@@ -1,0 +1,23 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+text | rule | gaps | spaces | precision | recall | words whole | recall of uncertain spaces (,)
+ZL, pages in two halves                              | pair   |  128759 |  30193 | 0.862 | 0.855 | 0.681 of 35075 | 0.52 of 2463
+ZL, pages in two halves                              | window |  128759 |  30193 | 0.899 | 0.881 | 0.744 of 35075 | 0.53 of 2463
+ZL, pages in two halves                              | ngram  |  128759 |  30193 | 0.901 | 0.876 | 0.738 of 35075 | 0.52 of 2463
+his f49v (rule from ZL without f49v, f66r)           | pair   |     503 |     95 | 0.924 | 0.768 | 0.652 of 132 | 0.71 of 7
+his f49v (rule from ZL without f49v, f66r)           | window |     503 |     95 | 0.862 | 0.853 | 0.720 of 132 | 0.71 of 7
+his f49v (rule from ZL without f49v, f66r)           | ngram  |     503 |     95 | 0.860 | 0.842 | 0.697 of 132 | 0.71 of 7
+his f66r paper (rule from ZL without f49v, f66r)     | pair   |    1199 |    255 | 0.830 | 0.878 | 0.666 of 287 | 0.60 of 10
+his f66r paper (rule from ZL without f49v, f66r)     | window |    1199 |    255 | 0.904 | 0.922 | 0.815 of 287 | 0.60 of 10
+his f66r paper (rule from ZL without f49v, f66r)     | ngram  |    1199 |    255 | 0.903 | 0.914 | 0.801 of 287 | 0.60 of 10
+null: ZL, spaces dealt anew keeping word lengths     | pair   |  128759 |  30193 | 0.283 | 0.003 | 0.008 of 35075 | -
+null: ZL, spaces dealt anew keeping word lengths     | window |  128759 |  30193 | 0.277 | 0.022 | 0.013 of 35075 | -
+null: ZL, spaces dealt anew keeping word lengths     | ngram  |  128759 |  30193 | 0.271 | 0.037 | 0.017 of 35075 | -
+Latin, 17 classes                                    | pair   |  208369 |  30560 | 0.735 | 0.378 | 0.177 of 35446 | -
+Latin, 17 classes                                    | window |  208369 |  30560 | 0.808 | 0.649 | 0.439 of 35446 | -
+Latin, 17 classes                                    | ngram  |  208369 |  30560 | 0.838 | 0.667 | 0.474 of 35446 | -
+MHG, 17 classes                                      | pair   |  143611 |  30026 | 0.723 | 0.544 | 0.307 of 35005 | -
+MHG, 17 classes                                      | window |  143611 |  30026 | 0.848 | 0.762 | 0.588 of 35005 | -
+MHG, 17 classes                                      | ngram  |  143611 |  30026 | 0.862 | 0.776 | 0.613 of 35005 | -
+Latin, own letters                                   | pair   |  208369 |  30560 | 0.792 | 0.346 | 0.163 of 35446 | -
+Latin, own letters                                   | window |  208369 |  30560 | 0.824 | 0.650 | 0.446 of 35446 | -
+Latin, own letters                                   | ngram  |  208369 |  30560 | 0.850 | 0.667 | 0.477 of 35446 | -

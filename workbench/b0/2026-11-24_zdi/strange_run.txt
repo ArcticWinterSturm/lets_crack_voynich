@@ -1,0 +1,91 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+2c: share of a page's types of words (at least two signs, canon units) that stand nowhere else in the book
+pages 227, median 0.207, quartiles 0.163 to 0.249
+f57v (ZL, all its loci): 27 of 62 types (0.435), place 3 of 227 from the most strange
+pages with 32 to 92 types: 135, median 0.196 (0.050 to 0.491)
+the most strange pages: f67v2 27/55, f96v 26/53, f57v 27/62, f68r2 33/76, f72v3 40/100, fRos 138/346, f72r3 50/130, f72v1 33/90, f25v 15/42, f71r 25/71, f58r 97/277, f67r2 52/149
+
+f57v ring by ring, against the book without f57v
+reading | ring | types | not in the book | share
+ZL  | ring 1 |  30 |  11 | 0.367 | ddal defo dkals ofol pchchy rkedam sher shkeal soefchees soeos vs
+his | ring 1 |  30 |  12 | 0.400 | ddal defo dkals dydas ofol pchchy rkedam sher shkeal soefchees soeos vs
+ZL  | ring 2 |   1 |   1 | 1.000 | ?v
+ZL  | ring 3 |  18 |   8 | 0.444 | aros daro deeodal dkedar eeety okeeod vo yf
+his | ring 3 |  18 |   7 | 0.389 | aros daro deeodal dkedar okeeod vo yf
+ZL  | ring 4 |   5 |   0 | 0.000 | 
+his | ring 4 |   5 |   0 | 0.000 | 
+his rings 1, 3, 4: 19 of 51 types (0.373)
+ZL rings 1, 3, 4: 19 of 51 types (0.373)
+types ZL has and his reading not: dar das dy eeety sal
+types his reading has and ZL not: as chety dydas saiin saly
+
+every circular locus of the other pages: types, not elsewhere in the book (outside its page), share
+  f67r1.5     29  13 0.448
+  f67r1.6     33   3 0.091
+  f67r1.7     25  10 0.400
+  f68r3.1     36  13 0.361
+  f68r3.22    10   1 0.100
+  f68v1.1     30   8 0.267
+  f68v1.2     32   9 0.281
+  f68v2.6     33  10 0.303
+  f68v3.5     44  11 0.250
+  f68v3.14    12   6 0.500
+  f69v.1      32   5 0.156
+  f69v.2      27   8 0.296
+  f69v.3      23   5 0.217
+  f70r1.2     31   7 0.226
+  f70r1.3     30   5 0.167
+  f70r1.13    11   2 0.182
+  f70r2.15    29  10 0.345
+  f70r2.16    27   5 0.185
+  f70r2.17    28   8 0.286
+  f70r2.18    24   4 0.167
+  f70v1.1     34   9 0.265
+  f70v1.12    20   7 0.350
+  f70v2.1     39   9 0.231
+  f70v2.21    29   7 0.241
+  f70v2.32    15   2 0.133
+  f71r.1      26   8 0.308
+  f71r.12     23   6 0.261
+  f71r.18     10   1 0.100
+  f71v.1      32  12 0.375
+  f71v.12     25   3 0.120
+  f71v.18     11   2 0.182
+  f72r1.1     33   6 0.182
+  f72r1.12    21   1 0.048
+  f72r1.18    11   3 0.273
+  f72r2.6     28   5 0.179
+  f72r2.22    23   3 0.130
+  f72r2.32    12   3 0.250
+  f72r3.1     40   9 0.225
+  f72r3.14    35  12 0.343
+  f72r3.26    22   5 0.227
+  f72v1.1     34  12 0.353
+  f72v1.22    20  11 0.550
+  f72v2.1     32   9 0.281
+  f72v2.20    24   7 0.292
+  f72v3.1     38  14 0.368
+  f72v3.20    27   9 0.333
+  f72v3.33    11   5 0.455
+  f73r.5      26  12 0.462
+  f73r.22     20   4 0.200
+  f73v.5      31   8 0.258
+  f73v.22     21   5 0.238
+  f85r2.1     30   6 0.200
+  f85r2.24    11   2 0.182
+  f86v4.1     36  14 0.389
+  f86v4.2     25   4 0.160
+  f86v4.3     30   8 0.267
+  f86v4.4     29   9 0.310
+  fRos.2      28  10 0.357
+  fRos.20     29   4 0.138
+  fRos.35     28   7 0.250
+  fRos.36     15   8 0.533
+  fRos.47     29   6 0.207
+  fRos.62     35   6 0.171
+  fRos.87     27   8 0.296
+  fRos.94     25   7 0.280
+  fRos.122    25   3 0.120
+  fRos.133    27   4 0.148
+circular loci with at least 10 types: 67, median 0.250 (0.048 to 0.550)
+rings of f57v (his reading) 1 / 3 / 4: 0.400, 7 of 67 loci at least as strange / 0.389, 8 of 67 loci at least as strange / 0.000, 67 of 67 loci at least as strange

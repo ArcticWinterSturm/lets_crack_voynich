@@ -1,0 +1,7 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+pages with a circular locus: 27; loci with a run of at least 4 words of one sign, or of a repeated run
+locus kind | words | words of one sign | longest run of them | the runs | a run of 3 written twice or more
+f57v.3 C     |  68 |  64 |  16 | o l d r v x k m f | t r ? ? y e ? o l d r v x k m f | t r ? ? y e ? o l d r v x k m p | t r ? ? y e ? o l d r v x k m p | t r ? ? y e ? | o l d x4 l d r x4 d r v x4 r v x x4 v x k x4 x k m x4 k m f x2 t r ? x4 r ? ? x4 ? ? y x4 ? y e x4 y e ? x4 e ? o x3 ? o l x3 k m p x2
+f57v.5 C     |  35 |  28 |  12 | o v l r m | d ? e f s y l k x l r ? | o r a t l s d y | x s l | 
+fRos.62 C    |  47 |   8 |   4 | s y o d | x k r | 
+fRos.94 C    |  36 |   5 |   4 | o r a r | 

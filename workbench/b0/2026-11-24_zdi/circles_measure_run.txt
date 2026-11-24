@@ -1,0 +1,251 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+text: 34214 words, 6533 types; pairs inside words for joints: 123901
+ring | items | signs | windows: types only over a border, new orders mean, z, orders at least as many | borders inside a word: times, z, orders at least | as a seam: times, z, orders at least | joints: share of pairs inside an item | first items
+f57v ring 1            |  51 |  157 |  362,  233.1, z  3.00,   0 |  23975, z  3.91,    0 |   9129, z -1.96,  990 | 0.784 | v saly soeos vs ar okees
+f67r1 #1               |  51 |  234 |  458,  392.2, z  1.54,  16 |   6371, z -0.15,  414 |  16321, z -0.75,  772 | 0.808 | soairol shdy chokeody ykeedal ol oteodaiin
+f67r1 #2               |  51 |  222 |  265,  291.9, z -0.56, 139 |  14601, z  2.18,   32 |  15973, z -0.78,  780 | 0.803 | otar dair ar chedar okeedy oteodaiin
+f68v3 #1               |  51 |  202 |  395,  374.0, z  0.54,  64 |  12763, z  3.42,    7 |  17842, z -0.44,  665 | 0.826 | oky otol ees choty chedas otchdy
+f68v1 #1               |  51 |  219 |  442,  368.3, z  1.59,   8 |   9549, z  0.89,  191 |  17022, z  0.40,  338 | 0.776 | shes ol keey shes chteey sheely
+f69v #1                |  51 |  199 |  383,  345.4, z  0.83,  47 |  16707, z  3.20,    3 |  16218, z  1.12,  128 | 0.795 | dair cheyky sar ar chykar okoirsh
+f69v #2                |  51 |  195 |  172,  188.7, z -0.74, 160 |   8233, z  0.60,  259 |  16676, z  0.64,  365 | 0.698 | daial cheody cheal yetey chear y
+f70r1 #1               |  51 |  247 |  283,  273.6, z  0.28,  86 |   5599, z -0.20,  369 |  14893, z -1.22,  882 | 0.867 | sasa oteody choekeeos alair dy okol
+f70r2 #1               |  51 |  217 |  483,  371.1, z  2.85,   1 |  14290, z  2.75,    8 |  16623, z  0.16,  447 | 0.787 | sal air am shedy chokal choikey
+f70r2 #2               |  51 |  245 |  359,  376.6, z -0.50, 138 |   8507, z -0.42,  608 |  18321, z  1.30,   99 | 0.807 | cheey skeeod oteeodar aiin aral daiir
+f70v2 #1               |  51 |  253 |  371,  318.7, z  1.53,  16 |   8534, z  1.46,   76 |  20481, z  2.30,    5 | 0.811 | okcheo dar otey ykeey tchy otsheo
+f70v1 #1               |  51 |  259 |  309,  290.9, z  0.54,  64 |   6198, z  0.03,  408 |  17947, z -0.30,  538 | 0.839 | dalalody oteoshey okoksheo shokey raiin otor
+f71r #1                |  51 |  246 |  325,  280.9, z  1.16,  28 |   9740, z  1.15,  165 |  14708, z  0.22,  422 | 0.791 | olkeeody okody okeeedy oky chy okeodar
+f71v #1                |  51 |  228 |  459,  378.3, z  1.65,   9 |  14003, z  1.45,   99 |  18495, z  1.37,   85 | 0.742 | osheo parar oteeodaiin she ateey daiin
+f72r1 #1               |  51 |  242 |  338,  285.3, z  1.64,   6 |   9934, z  2.58,   44 |  15253, z -1.87,  970 | 0.794 | oteeo tey chlol cheol olcheor al
+f72r2 #1               |  51 |  219 |  307,  298.9, z  0.19,  70 |  12509, z  0.83,  209 |  17987, z  0.36,  367 | 0.732 | oteos aiin okeo daiin okeey cheo
+f72r3 #1               |  51 |  237 |  283,  276.9, z  0.20,  79 |   9632, z  1.66,   68 |  14063, z -1.30,  900 | 0.789 | okeey chekoy oteo ykeey chedaiin okeeol
+f72r3 #2               |  51 |  239 |  317,  312.8, z  0.11,  90 |  12768, z  5.01,    0 |  14602, z -1.71,  953 | 0.809 | oteodar ykeolol y air oteos cheo
+f72v3 #1               |  51 |  277 |  304,  215.1, z  2.85,   1 |   8152, z  1.17,   84 |  17911, z  1.71,   34 | 0.796 | soees otchs otedar oteody oteodal oteos
+f72v2 #1               |  51 |  246 |  276,  237.8, z  1.30,  24 |  11865, z  4.64,    2 |  21010, z  1.38,   77 | 0.857 | otos chs oty oteos oty chotey
+f72v1 #1               |  51 |  250 |  207,  217.7, z -0.43, 141 |   4011, z -0.39,  655 |  14927, z -0.61,  726 | 0.776 | oteos alar otar air chpaly oteody
+f73r #1                |  51 |  255 |  230,  219.8, z  0.39,  67 |   7578, z  1.50,   78 |  16708, z  1.63,   51 | 0.806 | ypolcheey salchedal chepchey daraly oteos air
+f73v #1                |  51 |  256 |  283,  255.6, z  0.80,  41 |   7502, z  1.38,  129 |  17849, z -0.40,  658 | 0.865 | otoar ykeody okodeey qopchey opaiin qoteedy
+fRos #1                |  51 |  193 |  301,  329.4, z -0.76, 159 |   7613, z  0.83,  213 |  13208, z  0.77,  189 | 0.813 | oto tosaes adar otar otes okaiin
+fRos #2                |  51 |  224 |  323,  320.5, z  0.07,  96 |  10223, z  0.52,  305 |  14360, z  0.03,  481 | 0.766 | okod oked okeo ldy opashs otedy
+fRos #3                |  51 |  249 |  258,  217.8, z  1.05,  34 |   8529, z  1.31,  137 |  15963, z  0.96,  221 | 0.863 | olar or ykeedy okeo lodaiin or
+fRos #4                |  51 |  195 |  243,  221.9, z  0.64,  52 |  12339, z  0.93,  182 |  10885, z -0.73,  768 | 0.742 | okal o laiin otor os om
+fRos #5                |  51 |  241 |  421,  346.9, z  1.98,   6 |   7367, z -0.37,  474 |  14172, z -1.06,  852 | 0.793 | okees olchedy okal y dol otodar
+fRos #6                |  51 |  203 |  280,  266.7, z  0.35,  72 |  12123, z  3.45,    6 |  11494, z -0.70,  767 | 0.722 | toor chepar ol chky opchdar o
+f86v4 #1               |  51 |  245 |  216,  217.9, z -0.07,  95 |   5731, z  0.94,  147 |  20439, z  0.29,  452 | 0.778 | opos os sheody odsheo qody cheepchdy
+f86v4 #2               |  51 |  222 |  225,  198.0, z  1.13,  23 |   3389, z -0.08,  242 |  19955, z  0.47,  334 | 0.674 | oteedaraiin shedaiin chdar shedy qotedaiin chedy
+text 1 @29546          |  51 |  257 |  259,  213.3, z  1.27,  19 |   5616, z  0.18,  331 |  22358, z  0.88,  194 | 0.823 | qokaiin sheal qokeain shky sain chky
+text 2 @28614          |  51 |  213 |  404,  344.6, z  1.31,  17 |   7135, z  0.56,  240 |  19395, z -0.12,  547 | 0.813 | otar aiin chky lteedy daiin chekeek
+text 3 @29776          |  51 |  215 |  206,  234.2, z -0.59, 138 |   7833, z  1.11,  180 |  19138, z  0.05,  497 | 0.766 | tais shedy qoeedaiin okain cheey kaiin
+text 4 @2728           |  51 |  206 |  257,  264.1, z -0.18, 114 |   5593, z -0.73,  736 |  22498, z  0.74,  226 | 0.791 | shor daiin qopchypcho qofol shol fol
+text 5 @33689          |  51 |  212 |  315,  261.5, z  1.54,  15 |   3877, z -0.62,  596 |  22089, z  0.63,  278 | 0.833 | ar okain ykanam dain chl lshey
+text 6 @30976          |  51 |  226 |  331,  283.2, z  1.28,  21 |  10435, z  1.44,   71 |  20622, z  0.26,  478 | 0.816 | aiin oteeosy kcheeos olkeedy shoaiin cheeody
+text 7 @22652          |  51 |  272 |  249,  245.1, z  0.12,  87 |   3600, z -0.07,  228 |  20670, z  0.72,  253 | 0.874 | qotchedar sheedy qokaiin qokedy ykaiin qotaior
+text 8 @6556           |  51 |  221 |  286,  264.9, z  0.47,  69 |   3611, z -0.78,  762 |  16171, z -0.76,  755 | 0.719 | daiin daiiin dain dain daiin qol
+text 9 @20774          |  51 |  226 |  219,  250.2, z -0.80, 159 |  10650, z  2.59,   23 |  19455, z  0.87,  202 | 0.771 | ollchy dsheol cheol shedy qokaiin cheeky
+text 10 @5490          |  51 |  187 |  266,  284.1, z -0.38, 123 |  12496, z  1.84,   47 |  17630, z -0.82,  795 | 0.725 | tol sor chear chl e choly
+text 11 @16461         |  51 |  261 |  170,  133.5, z  1.33,  19 |  13746, z  5.01,    0 |  14017, z -0.54,  701 | 0.714 | qoteedy qokaiin shedy qokeedy qotedy qokeedy
+text 12 @17994         |  51 |  249 |  172,  172.1, z -0.00, 106 |   2458, z -0.29,  501 |  20801, z  0.78,  235 | 0.843 | okaio chedy lkchedy aiin okain oly
+text 13 @32540         |  51 |  242 |  300,  304.2, z -0.10, 106 |  10462, z  1.59,   79 |  21166, z -0.19,  590 | 0.842 | otchedy qotaiin dain dar yom sheedy
+text 14 @22787         |  51 |  265 |  233,  247.5, z -0.35, 121 |   3296, z -0.59,  681 |  20166, z -0.01,  509 | 0.778 | yteey oteedy shedaiin sheey otaiin ytaiin
+text 15 @31835         |  51 |  245 |  297,  215.0, z  2.12,   3 |   9547, z  2.51,   10 |  19786, z  0.07,  489 | 0.845 | otain ofaral olkaiin okar okeeedy tshedy
+text 16 @17567         |  51 |  185 |  266,  276.9, z -0.34, 127 |   4573, z  0.32,  251 |  18964, z -0.15,  629 | 0.736 | sham qokaiin or sheedy otain ol
+text 17 @26784         |  51 |  229 |  347,  334.7, z  0.31,  76 |   9873, z  1.53,  144 |  21729, z  0.37,  378 | 0.863 | sair al pchedy ypodaiin saram choaiin
+text 18 @1801          |  51 |  215 |  181,  216.9, z -1.14, 173 |   3826, z -0.05,  502 |  18821, z -0.81,  803 | 0.723 | shol shol tol shtchy chaiin choraiin
+text 19 @24786         |  51 |  252 |  344,  262.1, z  2.09,   8 |   8719, z  0.94,  176 |  18692, z -0.26,  657 | 0.847 | oteo l dal okcheochy cheey qoeedaiin
+text 20 @30329         |  51 |  248 |  205,  205.5, z -0.02,  99 |  13337, z  3.63,    6 |  20289, z  0.88,  194 | 0.861 | qokeeey lkeey okeedykey lkedy qokedy otedy
+text 21 @13016         |  51 |  224 |  257,  226.4, z  0.95,  33 |   4637, z  2.35,    5 |  21498, z  1.01,  162 | 0.747 | chefal daiin dm taiin ol olaiin
+text 22 @8629          |  51 |  245 |  350,  310.4, z  0.91,  41 |   5591, z -0.20,  422 |  21333, z  0.56,  306 | 0.871 | otol chokey cheeky dalar ykeeody qokar
+text 23 @12877         |  51 |  183 |  333,  283.7, z  1.25,  24 |  12634, z  0.96,  171 |  19262, z -0.27,  599 | 0.802 | dar ald shek chek qokchy dar
+text 24 @9407          |  51 |  206 |  366,  339.7, z  0.57,  51 |   6878, z  1.09,  116 |  18837, z -0.71,  747 | 0.780 | okeey keeokechy tey daiin dy qokol
+text 25 @19800         |  51 |  244 |  167,  175.4, z -0.31, 130 |   3160, z  0.60,  117 |  16183, z  0.97,  190 | 0.739 | qoly daiin cheoky lkedy salshey daiin
+text 26 @32291         |  51 |  222 |  536,  359.0, z  2.52,   2 |  22348, z  2.22,   19 |  21701, z  1.37,   72 | 0.775 | otchedain qotcho chdy dair qotar daiin
+text 27 @11040         |  51 |  206 |  263,  268.8, z -0.17, 106 |   9888, z  0.45,  303 |  21376, z  0.69,  275 | 0.687 | daiin shey daiin okol cheor daiin
+text 28 @30353         |  51 |  231 |  295,  267.5, z  0.98,  35 |   5613, z  1.80,   49 |  19590, z -0.33,  672 | 0.836 | aky opchedy kolfchdy opchedy lky shty
+text 29 @1173          |  51 |  203 |  209,  238.7, z -0.82, 158 |   8547, z  2.85,   28 |  15939, z -0.49,  708 | 0.724 | okan sair y chear taiin par
+text 30 @20152         |  51 |  223 |  218,  212.7, z  0.14,  87 |   8711, z  2.13,   29 |  18969, z -0.63,  737 | 0.799 | ol r aindar qokeey r ain
+f57v ring 3            |  31 |  101 |  279,  231.7, z  1.00,  33 |  13969, z  1.03,  163 |  10548, z  0.62,  265 | 0.671 | daiin otey ofchey shes o d
+f67r1 #1               |  31 |  146 |  302,  294.2, z  0.21,  76 |   4569, z -0.26,  493 |  11147, z -1.57,  945 | 0.742 | soairol shdy chokeody ykeedal ol oteodaiin
+f67r1 #2               |  31 |  135 |  235,  242.7, z -0.24, 116 |   3650, z -0.86,  807 |  14015, z  0.08,  488 | 0.716 | dchschdy dar dar ar otardar ykaros
+f67r1 #3               |  31 |  135 |  210,  216.7, z -0.16, 120 |  13333, z  2.93,    4 |  13328, z -0.44,  625 | 0.720 | cheor okeo r oin cheeky ary
+f68r3 #1               |  31 |  170 |  175,  157.4, z  1.15,  27 |   8424, z  1.93,   58 |  12896, z  0.25,  411 | 0.690 | odeed oteedy cheoteey oshchey chokol cheody
+f68v3 #1               |  31 |  111 |  342,  291.8, z  1.45,  15 |  11441, z  4.38,    0 |  14574, z  0.49,  310 | 0.776 | oky otol ees choty chedas otchdy
+f68v3 #2               |  31 |  145 |  272,  272.1, z -0.00, 101 |   4020, z -0.14,  575 |  16399, z  0.26,  506 | 0.762 | oty dar qotay otoy chey kodar
+f68v2 #1               |  31 |  149 |  151,  149.1, z  0.07,  98 |   4076, z  2.25,   19 |  16441, z  0.88,  220 | 0.755 | okeadaiin ykeeody shsdy shyokeey dalches okos
+f68v1 #1               |  31 |  131 |  315,  236.5, z  2.54,   0 |   8754, z  1.86,   82 |  14749, z  2.31,   11 | 0.638 | shes ol keey shes chteey sheely
+f68v1 #2               |  31 |  131 |  250,  282.9, z -0.90, 158 |   4060, z -0.23,  487 |  13797, z -0.46,  690 | 0.730 | dy shety oteey dair chotedy chey
+f69v #1                |  31 |  120 |  295,  246.9, z  1.40,  19 |  13453, z  3.14,    4 |  12951, z  0.98,  176 | 0.701 | dair cheyky sar ar chykar okoirsh
+f69v #2                |  31 |  113 |  284,  249.8, z  1.19,  30 |   5932, z  1.02,  140 |  12746, z  0.44,  330 | 0.708 | oty oteeo dar o eykeody dchor
+f69v #3                |  31 |  116 |  156,  155.1, z  0.04,  92 |   7107, z  0.90,  182 |  16139, z  0.96,  177 | 0.682 | chol ykar ol y ykeeody chey
+f70r1 #1               |  31 |  150 |  221,  196.3, z  0.87,  40 |   3885, z -0.13,  370 |  11175, z -0.33,  645 | 0.631 | sasa oteody choekeeos alair dy okol
+f70r1 #2               |  31 |  145 |  184,  202.3, z -0.83, 165 |   4437, z  0.29,  280 |  15167, z -0.12,  505 | 0.816 | oteey chedaiin chotar soly okeodar chy
+f70r2 #1               |  31 |  139 |  340,  276.9, z  1.90,   6 |   7172, z  2.08,   37 |  15057, z  1.30,   96 | 0.762 | sal air am shedy chokal choikey
+f70r2 #2               |  31 |  137 |  310,  275.0, z  0.92,  32 |  10813, z  1.25,  112 |  13820, z  1.28,   94 | 0.680 | okear okeeo lal kchm okar ar
+f70r2 #3               |  31 |  147 |  274,  257.4, z  0.52,  56 |   7081, z  0.00,  437 |  13872, z  1.14,  136 | 0.787 | cho oteey chotey choeky chedy choteosam
+f70r2 #4               |  31 |  139 |  274,  227.9, z  1.96,   5 |   4769, z  0.77,  150 |  14375, z  2.31,    2 | 0.678 | opaiir chokeo oteedy oteeo okol chotal
+f70v2 #1               |  31 |  158 |  305,  275.7, z  0.89,  50 |   7229, z  1.50,   79 |  16140, z  1.37,   86 | 0.774 | okcheo dar otey ykeey tchy otsheo
+f70v2 #2               |  31 |  152 |  249,  194.9, z  1.76,   8 |   3912, z  0.33,  241 |  15970, z  1.24,  100 | 0.708 | cho s olar otoaiin oteeody sos
+f70v2 #3               |  31 |  140 |  200,  193.9, z  0.18,  89 |   7250, z  1.79,   53 |  12237, z -0.78,  797 | 0.709 | dalal cheoltey oteedy sheeteey ykeeos shey
+f70v1 #1               |  31 |  161 |  181,  178.4, z  0.11,  89 |   5262, z  0.92,  107 |  14808, z  0.94,  173 | 0.703 | dalalody oteoshey okoksheo shokey raiin otor
+f71r #1                |  31 |  139 |  245,  206.0, z  1.58,  12 |   8837, z  1.94,   93 |  11866, z  0.77,  243 | 0.649 | olkeeody okody okeeedy oky chy okeodar
+f71r #2                |  31 |  161 |  215,  206.1, z  0.32,  78 |   3244, z -0.44,  539 |  12468, z  0.14,  462 | 0.769 | otol aiin shoekey solalald cheeokeeo choeky
+f71v #1                |  31 |  150 |  303,  250.1, z  1.39,  20 |   4234, z -1.08,  832 |  14320, z  0.61,  283 | 0.699 | osheo parar oteeodaiin she ateey daiin
+f71v #2                |  31 |  119 |  367,  293.6, z  2.01,  10 |  12533, z  2.60,   19 |  13840, z  0.70,  253 | 0.731 | or arol cheols okaikaly chal oteeos
+f72r1 #1               |  31 |  145 |  255,  217.2, z  1.33,  15 |   7375, z  2.00,   76 |  13388, z -0.04,  524 | 0.777 | oteeo tey chlol cheol olcheor al
+f72r1 #2               |  31 |  147 |  205,  194.8, z  0.37,  77 |   8699, z  3.83,    0 |  14578, z  0.31,  386 | 0.743 | sal okeo dar ar adal dar
+f72r2 #1               |  31 |  132 |  228,  192.5, z  1.05,  29 |  11547, z  1.22,  134 |  17704, z  1.57,   90 | 0.672 | oteos aiin okeo daiin okeey cheo
+f72r2 #2               |  31 |  143 |  270,  218.5, z  1.81,   9 |   5693, z  1.15,  160 |  16656, z  0.50,  385 | 0.756 | aiin al y cheo chekaiin okedal
+f72r3 #1               |  31 |  149 |  235,  243.0, z -0.27, 120 |   9254, z  2.03,   40 |  12670, z -0.44,  690 | 0.751 | okeey chekoy oteo ykeey chedaiin okeeol
+f72r3 #2               |  31 |  136 |  221,  188.3, z  1.20,  18 |  13137, z  4.93,    0 |  11852, z -1.23,  891 | 0.756 | choly ches os oin okeeey cheey
+f72r3 #3               |  31 |  149 |  232,  239.3, z -0.24, 116 |   6509, z  2.88,   26 |  12786, z -0.79,  793 | 0.685 | oin oral o tealy cheokeor oteody
+f72v3 #1               |  31 |  163 |  268,  234.7, z  1.00,  29 |   3881, z -0.00,  301 |  11134, z -0.75,  781 | 0.736 | soees otchs otedar oteody oteodal oteos
+f72v3 #2               |  31 |  167 |  232,  152.5, z  2.70,   0 |   6124, z  1.29,   57 |  13931, z  1.31,   83 | 0.756 | cheey daiin oyteeedar shety otycheedy oteeoly
+f72v2 #1               |  31 |  141 |  228,  191.7, z  1.42,  17 |   8143, z  2.43,   33 |  12302, z  0.26,  405 | 0.709 | otos chs oty oteos oty chotey
+f72v2 #2               |  31 |  160 |  255,  261.7, z -0.20, 115 |   2751, z -1.11,  853 |  16121, z  0.26,  360 | 0.821 | r aiin olalkain okolsaiin oteesody otey
+f72v1 #1               |  31 |  142 |  201,  194.8, z  0.25,  79 |   3890, z  0.10,  373 |  13166, z  0.08,  484 | 0.744 | oteos alar otar air chpaly oteody
+f72v1 #2               |  31 |  168 |  142,  127.3, z  0.65,  52 |   3007, z  0.37,  392 |  14194, z  0.41,  348 | 0.743 | opairaly choshydy otar cheedy otaraiin cheeky
+f73r #1                |  31 |  165 |  181,  168.8, z  0.58,  54 |   6625, z  1.57,  115 |  13475, z  1.31,   96 | 0.711 | ypolcheey salchedal chepchey daraly oteos air
+f73r #2                |  31 |  144 |  224,  194.7, z  1.29,  23 |   3572, z  1.92,   28 |  15855, z  0.57,  298 | 0.747 | alar alcheky oteey dar al opaiin
+f73v #1                |  31 |  151 |  259,  198.9, z  1.96,   4 |   6979, z  1.09,  193 |  15765, z  0.04,  478 | 0.779 | otoar ykeody okodeey qopchey opaiin qoteedy
+f73v #2                |  31 |  154 |  226,  194.8, z  1.07,  33 |   3199, z  0.53,  210 |  16992, z  0.62,  266 | 0.834 | choldy qokalaiin ykaipy orary oteotos alshy
+f85r2 #1               |  31 |  164 |  173,  155.3, z  0.59,  56 |   4410, z  0.68,  317 |  13118, z  0.16,  445 | 0.706 | odeedy otedy opaees ar chty otchdy
+fRos #1                |  31 |  135 |  229,  227.3, z  0.05,  97 |   7185, z  2.15,   39 |  12300, z  0.96,  139 | 0.804 | oto tosaes adar otar otes okaiin
+fRos #2                |  31 |  108 |  266,  235.5, z  1.01,  33 |   8545, z  0.59,  199 |  11165, z  1.24,  104 | 0.617 | okor okeedy sais od r ar
+fRos #3                |  31 |  136 |  181,  203.4, z -0.70, 151 |   3950, z -0.33,  465 |  11099, z -0.50,  696 | 0.728 | yky kaiir okchdy otol ar y
+fRos #4                |  31 |  146 |  174,  176.5, z -0.08, 106 |   7352, z  2.52,   76 |   9149, z -0.88,  807 | 0.766 | oal okchdy seedy oteedy ykchda cheky
+fRos #5                |  31 |  146 |  224,  165.4, z  1.88,   9 |   7754, z  2.40,   47 |  14820, z  1.38,   86 | 0.836 | opalxy osar otar otodeedy oty daiin
+fRos #6                |  31 |  121 |  120,  143.6, z -1.00, 166 |   3409, z -0.19,  362 |   7998, z -1.06,  851 | 0.680 | laiin otor os om araiin okeody
+fRos #7                |  31 |  126 |  345,  288.6, z  1.65,   8 |   6308, z -0.07,  378 |  13418, z  0.56,  308 | 0.786 | ar yqos aiiin ol qotody ol
+fRos #8                |  31 |  157 |  241,  220.0, z  0.66,  52 |   5539, z -0.15,  483 |   9623, z -1.25,  935 | 0.725 | otody otody otody otas chfol okshy
+fRos #9                |  31 |  114 |  220,  189.3, z  1.17,  27 |  10457, z  2.44,   15 |  11441, z  0.56,  313 | 0.640 | sheda otody okedal d or aiin
+fRos #10               |  31 |  133 |  208,  196.7, z  0.39,  77 |   3780, z  0.87,   56 |  10096, z  0.44,  372 | 0.692 | okair chedy opar ol keeedy s
+f86v4 #1               |  31 |  150 |  173,  173.8, z -0.03,  99 |   3543, z  0.50,  133 |  16951, z  0.94,  165 | 0.727 | opos os sheody odsheo qody cheepchdy
+f86v4 #2               |  31 |  156 |  151,  126.2, z  1.61,  13 |   4318, z  2.84,   32 |  17422, z -0.14,  662 | 0.636 | otor shar qoteshy ofor arar dl
+f86v4 #3               |  31 |  126 |  198,  182.6, z  0.59,  50 |   2755, z -0.34,  422 |  16170, z  0.40,  400 | 0.646 | chky daiin otedy seeedy yteey sam
+f86v4 #4               |  31 |  134 |  185,  138.8, z  1.88,   7 |   2243, z -0.06,  341 |  14304, z  1.76,   78 | 0.716 | dodar oin or oin sar orchedy
+text 1 @5920           |  31 |  107 |  249,  203.7, z  1.41,  17 |  12909, z  0.91,  196 |  11943, z -0.43,  648 | 0.526 | r chy dcho daiin chokchy daiin
+text 2 @12861          |  31 |  119 |  199,  210.1, z -0.32, 123 |   3575, z -0.78,  712 |  16144, z  0.58,  330 | 0.739 | kfey or aly shody pardy shedy
+text 3 @9828           |  31 |  112 |  188,  209.7, z -0.56, 142 |   6229, z -0.27,  512 |  13177, z  0.64,  278 | 0.685 | qokey s ykeeody s cheey chos
+text 4 @19836          |  31 |  154 |  150,  122.0, z  1.19,  16 |   2520, z  0.33,  127 |  15912, z  0.67,  256 | 0.718 | qokeey raiin ydy dol qoesedy sheeal
+text 5 @5220           |  31 |   97 |  246,  276.3, z -0.69, 149 |   2487, z -1.11,  973 |  10634, z -0.65,  680 | 0.669 | dar shokyd dchol tey ds chol
+text 6 @12043          |  31 |  147 |  241,  204.3, z  1.15,  24 |   3340, z  0.96,  160 |  19408, z  1.10,  112 | 0.795 | dal chey deey kchy keey okaiiin
+text 7 @19787          |  31 |  147 |  178,  187.8, z -0.33, 134 |   2803, z  0.48,  290 |  16945, z -0.23,  614 | 0.719 | okain char okain qokeedy lchy posalshy
+text 8 @5800           |  31 |  139 |  169,  211.9, z -1.51, 190 |   5524, z  0.30,  309 |  16401, z -0.44,  690 | 0.756 | pey qotchor chor sheey cheolsos sho
+text 9 @23044          |  31 |  138 |  207,  145.8, z  2.27,   3 |   2846, z  1.53,   47 |  17652, z  1.19,  107 | 0.767 | shdy qokaiin chdy kol chdy qoty
+text 10 @30930         |  31 |  139 |  131,  137.4, z -0.29, 119 |   2844, z  0.69,  272 |  15079, z -0.18,  535 | 0.810 | ykeey lor chaiin cheky chokain char
+text 11 @25253         |  31 |  141 |  326,  234.9, z  1.41,  18 |  12862, z  2.30,   25 |  17984, z  1.50,   69 | 0.710 | qoeeda lchal cheedy qoteey sheey teeeo
+text 12 @25421         |  31 |  155 |  219,  219.3, z -0.01, 101 |   4282, z  0.30,  194 |  16506, z  1.16,  131 | 0.747 | ol r aiin okeedy olkeeody lkaiin
+text 13 @32997         |  31 |  139 |  239,  196.8, z  1.10,  25 |   6173, z  1.12,  145 |  17739, z  1.32,   99 | 0.790 | darailchedy polchedy chol pchody qotchedy qofchedy
+text 14 @26590         |  31 |  155 |  132,  130.7, z  0.04,  80 |   2885, z  0.19,  314 |  15437, z -0.64,  742 | 0.825 | arshedy oteeody kshedy qotchdy qotar shedy
+text 15 @20855         |  31 |  138 |  209,  169.3, z  1.89,   5 |   4121, z  2.22,    0 |  15503, z  1.44,   91 | 0.612 | tor shedytedy ol ol cheol shedy
+text 16 @28107         |  31 |  131 |  250,  256.9, z -0.21, 118 |   2837, z -1.00,  897 |  15068, z -0.82,  823 | 0.734 | qokal lkedy qotedy qoked qotedy okal
+text 17 @2658          |  31 |  112 |  137,  166.7, z -1.05, 168 |   4997, z -0.39,  568 |  18337, z  1.58,   81 | 0.624 | dy or chaiin toin py qotod
+text 18 @16858         |  31 |  143 |  236,  240.8, z -0.14, 113 |   2526, z -0.82,  835 |  14678, z -1.86,  952 | 0.772 | shey qokaiin chal aiiin chedy qol
+text 19 @2688          |  31 |  119 |  251,  202.8, z  1.42,  16 |   7239, z  0.50,  278 |  13965, z -1.67,  939 | 0.647 | ot dy pshoain toaiin okaiir shar
+text 20 @15113         |  31 |  145 |  230,  155.6, z  2.14,   5 |   2401, z  0.31,  253 |  17141, z  1.03,  150 | 0.743 | qokey qokedy sheol qokedy dain shedy
+text 21 @33617         |  31 |  145 |  390,  252.5, z  2.28,   7 |  11700, z  1.41,   97 |  15995, z  0.81,  221 | 0.824 | ycheeol kaiin shedain s cho r
+text 22 @953           |  31 |  147 |  172,  176.5, z -0.14, 108 |   2184, z -0.16,  365 |  15536, z -0.32,  638 | 0.782 | shey olkedaiin shor pedy dair shpey
+text 23 @30442         |  31 |  158 |  143,  129.1, z  0.54,  60 |   2548, z  1.55,   77 |  14909, z  1.25,   34 | 0.722 | olchain okeey olam pam okaiin olkedy
+text 24 @14662         |  31 |  152 |  329,  312.6, z  0.38,  72 |   7757, z  1.22,  120 |  15545, z -1.15,  876 | 0.835 | cheody qokchdy qokol keedy cheky chety
+text 25 @3439          |  31 |  121 |  187,  153.2, z  1.13,  27 |   6338, z  1.28,   97 |  16326, z  0.18,  399 | 0.635 | kchy chol daiin itear ytol dor
+text 26 @24815         |  31 |  158 |  191,  191.6, z -0.02, 104 |   2881, z -0.76,  746 |  16615, z -0.27,  654 | 0.791 | ol ear aiir aly cheodaiin cheekain
+text 27 @15186         |  31 |  128 |  305,  302.6, z  0.06,  98 |   4142, z  0.77,  248 |  16446, z  0.04,  487 | 0.688 | qokedy rshey qol chey ol chey
+text 28 @5805          |  31 |  139 |  136,  204.7, z -2.21, 199 |   5237, z -0.06,  462 |  15042, z -0.73,  756 | 0.758 | sho sheoldy otcheor daiin sol chokcheey
+text 29 @32897         |  31 |  159 |  255,  181.1, z  1.77,   8 |   7960, z  1.16,  151 |  15202, z  0.67,  256 | 0.784 | ar cheor cheody tchedy kechedy qokchey
+text 30 @28063         |  31 |  155 |  188,  191.3, z -0.12, 113 |   3173, z -0.19,  537 |  18943, z  0.99,  159 | 0.795 | dchedy okeedar shchy okol kedy okeedy
+f57v ring 4            |  36 |   60 |  132,  141.7, z -0.30, 121 |  13518, z  0.84,  202 |   9762, z  2.11,   17 | 0.426 | o v l r m aiin
+f67r1 #1               |  36 |  167 |  326,  290.0, z  0.89,  37 |   5037, z -0.24,  475 |  13891, z -0.35,  640 | 0.758 | soairol shdy chokeody ykeedal ol oteodaiin
+f67r1 #2               |  36 |  150 |  229,  289.2, z -1.49, 186 |  11836, z  2.71,   17 |  14231, z -0.99,  831 | 0.761 | ykaros dair al cheol dal oekaiin
+f67r1 #3               |  36 |  173 |  235,  243.5, z -0.21, 110 |  14232, z  2.47,   20 |  13617, z -0.96,  832 | 0.762 | chol dair dain cho dar aldy
+f68r3 #1               |  36 |  195 |  217,  191.0, z  1.24,  20 |   8932, z  1.93,   60 |  18004, z  1.38,   86 | 0.750 | odeed oteedy cheoteey oshchey chokol cheody
+f68v3 #1               |  36 |  129 |  340,  308.3, z  0.84,  47 |  11441, z  4.45,    0 |  14862, z -0.36,  636 | 0.789 | oky otol ees choty chedas otchdy
+f68v1 #1               |  36 |  152 |  358,  280.1, z  2.52,   1 |   8870, z  1.76,   98 |  15741, z  2.09,   15 | 0.717 | shes ol keey shes chteey sheely
+f68v1 #2               |  36 |  152 |  301,  302.9, z -0.05, 103 |   4948, z -0.23,  528 |  15086, z  0.28,  414 | 0.701 | chey dal daiin dokeey chear s
+f69v #1                |  36 |  139 |  283,  248.5, z  0.88,  40 |  15676, z  3.76,    0 |  12820, z  0.73,  240 | 0.708 | dair cheyky sar ar chykar okoirsh
+f69v #2                |  36 |  129 |  205,  228.3, z -0.81, 157 |   3637, z -0.14,  528 |  10115, z -2.21,  986 | 0.688 | dchor char chol ykar dal ykady
+f70r1 #1               |  36 |  178 |  266,  234.7, z  1.11,  29 |   3865, z -0.16,  380 |  12055, z -0.86,  794 | 0.760 | sasa oteody choekeeos alair dy okol
+f70r1 #2               |  36 |  150 |  256,  257.7, z -0.06, 104 |   5409, z  0.12,  339 |  14173, z -0.65,  692 | 0.850 | chy oteody tochady okchody ytar ytory
+f70r2 #1               |  36 |  159 |  393,  303.8, z  2.27,   3 |  13258, z  3.27,    6 |  15618, z  1.03,  159 | 0.772 | sal air am shedy chokal choikey
+f70r2 #2               |  36 |  163 |  353,  335.4, z  0.54,  62 |  12870, z  1.84,   57 |  12689, z -1.36,  907 | 0.725 | ar dar otar ar chedal oaral
+f70r2 #3               |  36 |  169 |  267,  300.5, z -1.04, 173 |   4953, z -1.19,  853 |  14507, z  0.65,  268 | 0.793 | chese teey sheeody shopcho yteody ykaldy
+f70r2 #4               |  36 |  147 |  468,  371.1, z  2.05,   7 |   5548, z  0.16,  285 |  15854, z  1.12,  138 | 0.749 | cheal sheeey okeedaly cheeoekey ykeeder oteey
+f70v2 #1               |  36 |  179 |  317,  295.3, z  0.65,  53 |   7640, z  1.57,   71 |  16348, z  0.87,  201 | 0.781 | okcheo dar otey ykeey tchy otsheo
+f70v2 #2               |  36 |  182 |  282,  239.5, z  1.18,  25 |   3781, z -0.11,  564 |  17039, z  0.75,  234 | 0.766 | sos todaiin chokain otalal oteeam otar
+f70v1 #1               |  36 |  175 |  221,  218.6, z  0.08,  90 |   5478, z  0.24,  307 |  15122, z  0.59,  289 | 0.773 | dalalody oteoshey okoksheo shokey raiin otor
+f71r #1                |  36 |  169 |  289,  265.2, z  0.66,  50 |   9133, z  1.05,  204 |  12624, z  0.19,  438 | 0.705 | olkeeody okody okeeedy oky chy okeodar
+f71r #2                |  36 |  173 |  243,  223.2, z  0.79,  46 |   3309, z -0.22,  326 |  12282, z -0.12,  569 | 0.765 | choeky choly oteody oteos okey oteeschey
+f71v #1                |  36 |  172 |  404,  311.7, z  2.09,   3 |   5826, z -0.64,  691 |  16500, z  1.30,   97 | 0.707 | osheo parar oteeodaiin she ateey daiin
+f71v #2                |  36 |  153 |  348,  279.4, z  1.91,  11 |  12011, z  2.67,   18 |  13515, z -0.88,  820 | 0.740 | oteeos al sheky okalar ar okeo
+f72r1 #1               |  36 |  161 |  268,  257.3, z  0.31,  74 |   9321, z  2.26,   59 |  13617, z -0.67,  747 | 0.782 | oteeo tey chlol cheol olcheor al
+f72r1 #2               |  36 |  175 |  227,  214.8, z  0.40,  79 |   6367, z  2.00,   76 |  14228, z -0.67,  741 | 0.805 | dar okeeas aiin oteey okaiin oteodar
+f72r2 #1               |  36 |  149 |  269,  228.6, z  0.94,  37 |  11748, z  0.84,  205 |  16933, z  0.93,  182 | 0.672 | oteos aiin okeo daiin okeey cheo
+f72r2 #2               |  36 |  172 |  326,  248.8, z  2.56,   1 |   6302, z  2.32,   51 |  17916, z  0.53,  349 | 0.806 | okedal qokeodal saiin otois otees oteey
+f72r3 #1               |  36 |  167 |  231,  238.1, z -0.23, 115 |   9254, z  2.09,   31 |  12670, z -0.95,  843 | 0.757 | okeey chekoy oteo ykeey chedaiin okeeol
+f72r3 #2               |  36 |  165 |  246,  238.4, z  0.20,  75 |  16985, z  5.25,    0 |  13475, z -1.37,  907 | 0.765 | cheey ches okeody chealdy shoty choteey
+f72r3 #3               |  36 |  166 |  294,  260.1, z  1.06,  25 |   3776, z  0.68,  214 |  13719, z -0.09,  541 | 0.779 | oteol shol cheem okeody cheol shey
+f72v3 #1               |  36 |  193 |  249,  195.6, z  1.84,   7 |   4236, z  0.20,  221 |  16174, z  1.76,   35 | 0.752 | soees otchs otedar oteody oteodal oteos
+f72v3 #2               |  36 |  182 |  257,  186.4, z  2.46,   0 |   6395, z  1.01,  122 |  13420, z  0.77,  223 | 0.755 | oteeoly chokary ototeey r chlyintee or
+f72v2 #1               |  36 |  171 |  218,  198.9, z  0.67,  54 |  11109, z  3.88,    4 |  14731, z  0.53,  290 | 0.753 | otos chs oty oteos oty chotey
+f72v2 #2               |  36 |  176 |  335,  306.6, z  0.81,  44 |   3497, z -0.62,  740 |  18530, z  1.17,  166 | 0.806 | otey oteeos sheoty yteem dchsaiin shol
+f72v1 #1               |  36 |  173 |  197,  206.4, z -0.38, 134 |   3913, z  0.07,  408 |  14723, z  0.34,  367 | 0.746 | oteos alar otar air chpaly oteody
+f73r #1                |  36 |  185 |  175,  181.7, z -0.25, 120 |   6904, z  1.29,  139 |  13589, z  0.63,  281 | 0.728 | ypolcheey salchedal chepchey daraly oteos air
+f73v #1                |  36 |  183 |  247,  204.9, z  1.46,  23 |   6992, z  1.07,  183 |  16096, z -0.38,  636 | 0.839 | otoar ykeody okodeey qopchey opaiin qoteedy
+f85r2 #1               |  36 |  188 |  196,  178.7, z  0.54,  60 |   4560, z  0.66,  289 |  15865, z  1.07,  173 | 0.754 | odeedy otedy opaees ar chty otchdy
+fRos #1                |  36 |  152 |  239,  243.0, z -0.12, 112 |   7218, z  1.57,   81 |  12814, z  1.00,  127 | 0.804 | oto tosaes adar otar otes okaiin
+fRos #2                |  36 |  128 |  331,  324.0, z  0.19,  81 |   9368, z  0.33,  305 |  12432, z  1.41,   62 | 0.737 | ar or okal okal or alal
+fRos #3                |  36 |  162 |  211,  226.7, z -0.44, 136 |   8282, z  1.59,  109 |  10807, z -0.91,  818 | 0.735 | oly okain olkaiin ody okos air
+fRos #4                |  36 |  183 |  126,  138.4, z -0.42, 126 |   2220, z -0.27,  588 |  14379, z  1.11,  139 | 0.817 | olaiiin olar otey osar aram arkeeody
+fRos #5                |  36 |  147 |  207,  166.8, z  1.42,  13 |  12280, z  3.37,    7 |   9571, z -1.16,  886 | 0.751 | l tched oin oteedaiin odal cheky
+fRos #6                |  36 |  142 |  356,  300.7, z  1.50,  14 |   5748, z -0.85,  863 |  12564, z  0.11,  395 | 0.777 | x k r olar oteedaiin otes
+fRos #7                |  36 |  177 |  270,  248.4, z  0.57,  52 |   6479, z -0.21,  412 |  11193, z -1.04,  873 | 0.747 | otar otody otody otody otas chfol
+fRos #8                |  36 |  137 |  232,  227.6, z  0.13,  87 |  11468, z  3.12,   12 |  10617, z -0.70,  744 | 0.687 | or aiin otody toor chepar ol
+fRos #9                |  36 |  156 |  140,  161.6, z -0.77, 151 |   5882, z  0.78,  230 |   9314, z -0.27,  665 | 0.699 | olky or aiin ody osain xdar
+f86v4 #1               |  36 |  171 |  182,  176.7, z  0.18,  81 |   3543, z  0.31,  161 |  16951, z  0.68,  257 | 0.738 | opos os sheody odsheo qody cheepchdy
+f86v4 #2               |  36 |  178 |  193,  162.2, z  1.37,  18 |   4474, z  1.97,   74 |  19503, z  0.75,  246 | 0.681 | dl oeeey o daiin otedaiin otedy
+f86v4 #3               |  36 |  145 |  165,  133.8, z  1.69,  12 |   2890, z -0.30,  376 |  16277, z  0.41,  405 | 0.567 | qeeor or odarchdy chdy orcheos os
+text 1 @20172          |  36 |  178 |  216,  169.8, z  1.29,  18 |   3405, z  1.85,   36 |  18583, z  0.50,  328 | 0.789 | qody shar aitey qokchey kchey olkain
+text 2 @18574          |  36 |  162 |  184,  149.1, z  1.66,  10 |   3194, z  2.15,   13 |  18124, z  0.11,  477 | 0.677 | okchey qoky chedy qokain shedy qol
+text 3 @10101          |  36 |  152 |  269,  212.4, z  1.70,  12 |   9533, z  1.70,   92 |  16633, z -0.09,  551 | 0.746 | qokor shey okcheor sheodom shodaiin qotchy
+text 4 @17407          |  36 |  164 |  289,  228.5, z  1.70,   8 |   8326, z  4.16,   11 |  17135, z -0.23,  614 | 0.725 | otar otedy qokedy otedy qokain oteedy
+text 5 @15050          |  36 |  188 |  168,  152.1, z  0.77,  40 |   2385, z  1.38,  115 |  14690, z -0.01,  478 | 0.698 | qokechdy lol qokeedy qokeedy qokedy qokedy
+text 6 @31687          |  36 |  163 |  183,  165.7, z  0.64,  50 |   3867, z -0.62,  715 |  17753, z  1.46,  106 | 0.736 | chtol tarol cheol kaiin chp kcheos
+text 7 @30619          |  36 |  189 |  203,  191.1, z  0.34,  76 |   2461, z  1.15,  131 |  17629, z -0.41,  655 | 0.811 | lody chfy ochos aiin olky daiin
+text 8 @21792          |  36 |  170 |  279,  243.7, z  1.14,  23 |   8889, z  3.59,    1 |  18419, z  0.21,  433 | 0.849 | ldaly chdal ykchedy ltchedy dar dshor
+text 9 @2698           |  36 |  152 |  246,  231.3, z  0.46,  66 |   7828, z  0.47,  271 |  17533, z -0.79,  805 | 0.661 | chol chy tchy tchol ytor qotol
+text 10 @6041          |  36 |  158 |  161,  156.8, z  0.13,  92 |   6372, z  0.94,  203 |  16830, z -0.83,  807 | 0.702 | olor chy chaiin chy taiin kchey
+text 11 @12154         |  36 |  162 |  255,  295.7, z -1.03, 169 |   9579, z  1.35,  112 |  18636, z  0.70,  278 | 0.818 | okeos aiin aikeedy chkaiin chetchey teey
+text 12 @10095         |  36 |  149 |  252,  230.7, z  0.56,  59 |   9371, z  1.09,  176 |  16303, z  0.27,  413 | 0.753 | oteol s odam sheo al sal
+text 13 @25554         |  36 |  172 |  292,  204.4, z  2.41,   0 |   3860, z  1.38,   82 |  21163, z  2.13,   13 | 0.770 | qoteedy qoeey qokeedy laiiin odaiin aiir
+text 14 @3043          |  36 |  125 |  243,  214.7, z  0.72,  45 |   9353, z  1.31,  107 |  14294, z -0.85,  815 | 0.574 | dchy qoky to tchey tan soydy
+text 15 @15691         |  36 |  152 |  200,  160.1, z  1.61,  10 |   3310, z  2.26,   15 |  18777, z -0.14,  577 | 0.706 | lchedy chey llaiir y shedal shey
+text 16 @601           |  36 |  168 |  301,  235.8, z  2.19,   1 |   5646, z  2.19,   14 |  17902, z  0.28,  407 | 0.793 | dtos sheol qokor sharal kol shol
+text 17 @27031         |  36 |  170 |  244,  246.6, z -0.07,  97 |   4223, z  0.07,  247 |  19820, z  1.60,   54 | 0.835 | m cheeo cheeol qokaiin ytain y
+text 18 @10929         |  36 |  154 |  326,  341.5, z -0.43, 133 |   6972, z  0.94,  151 |  18617, z  1.07,  162 | 0.711 | qotoir otol sheey s sheo tchey
+text 19 @8560          |  36 |  153 |  244,  267.4, z -0.64, 151 |   4337, z  0.13,  450 |  17606, z -0.55,  729 | 0.806 | yfair alam daiin sheoikey ykey sheky
+text 20 @20063         |  36 |  178 |  117,  154.2, z -1.35, 181 |   2911, z  1.49,   76 |  18938, z  0.89,  184 | 0.736 | chl s tolsheol qokedy qolkedy rshedy
+text 21 @9763          |  36 |  162 |  142,  196.5, z -1.63, 191 |   3297, z -1.17,  954 |  16108, z -0.62,  756 | 0.788 | s sary okar ykorshy lkaldy talchor
+text 22 @33580         |  36 |  169 |  198,  205.3, z -0.20, 110 |  13271, z  1.89,   41 |  15844, z  0.13,  482 | 0.803 | rain chetey lcham ytar aiin qoteey
+text 23 @3166          |  36 |  129 |  201,  172.9, z  1.02,  33 |  20081, z  2.38,    4 |  19510, z  1.42,   52 | 0.585 | foldaiin olpy shol dy oty shor
+text 24 @7097          |  36 |  125 |  299,  288.2, z  0.28,  74 |  12957, z  1.99,   41 |  21974, z  1.98,    7 | 0.719 | okchol s qokchy l or cheol
+text 25 @19783         |  36 |  165 |  198,  205.3, z -0.23, 116 |   3448, z  1.14,  138 |  18972, z  0.52,  326 | 0.726 | l s araiin ory okain char
+text 26 @9801          |  36 |  166 |  225,  235.1, z -0.25, 122 |   2683, z -1.09,  928 |  12838, z -1.12,  876 | 0.830 | oteey chofy ykeody qokod kor sheol
+text 27 @1343          |  36 |  132 |  341,  261.3, z  2.26,   2 |  11039, z  0.92,  194 |  15510, z  0.85,  212 | 0.734 | o l tchey char far am
+text 28 @14350         |  36 |  153 |  252,  228.7, z  0.67,  52 |   7279, z  0.36,  355 |  16715, z -0.02,  576 | 0.787 | kshdy qotchdy qokchdy olkardam dchykey char
+text 29 @19300         |  36 |  147 |  235,  207.0, z  1.11,  29 |   2650, z  0.36,  408 |  20795, z  1.22,  103 | 0.774 | qokeey odaiin rain daly dshedy qokal
+text 30 @15869         |  36 |  147 |  257,  198.3, z  1.98,   7 |   3342, z  0.14,  224 |  18818, z  0.51,  313 | 0.784 | shety otalam sor shey qokey qokar
+
+== summary: where f57v stands among the rings of the same number of items
+ring | measure | f57v | (a) circles: n, median (range), share at least as high as f57v | (b) text: n, median (range), share at least as high
+ring 1 | windows_z                |    3.00 |  30,    0.59 (-0.76 to 2.85), 0/30 |  30,    0.22 (-1.14 to 2.52), 0/30
+ring 1 | windows_own              |  362.00 |  30,  305.50 (172.00 to 483.00), 8/30 |  30,  264.50 (167.00 to 536.00), 3/30
+ring 1 | inside_z                 |    3.91 |  30,    1.16 (-0.42 to 5.01), 2/30 |  30,    1.02 (-0.78 to 5.01), 1/30
+ring 1 | seam_z                   |   -1.96 |  30,    0.19 (-1.87 to 2.30), 30/30 |  30,    0.06 (-0.82 to 1.37), 30/30
+ring 1 | joints_share             |    0.78 |  30,    0.79 (0.67 to 0.87), 20/30 |  30,    0.79 (0.69 to 0.87), 16/30
+ring 3 | windows_z                |    1.00 |  58,    0.88 (-1.00 to 2.70), 27/58 |  30,    0.05 (-2.21 to 2.28), 12/30
+ring 3 | windows_own              |  279.00 |  58,  228.50 (120.00 to 367.00), 11/58 |  30,  208.00 (131.00 to 390.00), 4/30
+ring 3 | inside_z                 |    1.03 |  58,    1.05 (-1.11 to 4.93), 29/58 |  30,    0.41 (-1.11 to 2.30), 9/30
+ring 3 | seam_z                   |    0.62 |  58,    0.44 (-1.57 to 2.31), 22/58 |  30,    0.38 (-1.86 to 1.58), 14/30
+ring 3 | joints_share             |    0.67 |  58,    0.73 (0.62 to 0.84), 51/58 |  30,    0.75 (0.53 to 0.84), 24/30
+ring 4 | windows_z                |   -0.30 |  49,    0.66 (-1.49 to 2.56), 42/49 |  30,    0.66 (-1.63 to 2.41), 25/30
+ring 4 | windows_own              |  132.00 |  49,  256.00 (126.00 to 468.00), 48/49 |  30,  243.50 (117.00 to 341.00), 29/30
+ring 4 | inside_z                 |    0.84 |  49,    1.01 (-1.19 to 5.25), 25/49 |  30,    1.23 (-1.17 to 4.16), 21/30
+ring 4 | seam_z                   |    2.11 |  49,    0.34 (-2.21 to 2.09), 0/49 |  30,    0.24 (-1.12 to 2.13), 1/30
+ring 4 | joints_share             |    0.43 |  49,    0.75 (0.57 to 0.85), 49/49 |  30,    0.75 (0.57 to 0.85), 30/30
