@@ -25,7 +25,20 @@ Check     `check`, on Latin planted in the shape of the text (the lines and word
           of the list and read with it: letters back, above the null, above the rivals, the share of starts at
           the level of the true table; (ii) planted in an order off the list: no order of the list found;
           (iii) the planted text with its words in another order: not found.
-Battery   where a member is found: its places through box.battery (untwist.judged_by_battery, the null `words`).
+Battery   where a member is found: its places through box.battery (untwist.judged_by_battery, the null `words`),
+          the first autokey_orders.BATTERY_PLACES of them, and the letters read kept.
+Members   an order of the list x a rule (a feature whose turn takes few places x `last` x the line x 1 to 16
+          times) x a cut (`core`, `front`), on the eight pages of state_sweep. An order and its step (place ->
+          a * place) are one order under another number of times, so every number of times is read.
+A part    one rule and cut under every PART_SPLIT-th order of the list (the orders of a part are spread over the
+          axes). A member keeps its raw numbers (every start, the null); once the part is read, the battery on
+          the members MARGIN above their null and MARGIN above the median of the other members of the part. The
+          first order of a part also reads its own planted text (its rule, its order, the shape of the text) the
+          same way, against RIVALS other orders, in every PLANT_BATTERY_EVERY-th part through the battery.
+Read      `summary`: found = MARGIN above the null and MARGIN above the median of ALL the other orders of the
+          rule and cut, over all the parts; the members CANDIDATE above the others (to read again with another
+          seed: a feature of two places stands only a little above MARGIN on planted text); per feature the
+          median and the most above the null (a text written by a rule stood 0.11 above it under any order).
 Merged    what state_sweep.written merges (a symbol in fewer than move_reader.RARE places is the `rest` of its
           kind); the classes of the order.
 Assumed   by the agent: what state_sweep assumes of a rule; the mode `last`; one table for the whole text; the
@@ -36,6 +49,9 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py check --which i --cuts core > results/2026-11-24_last_orders/check_i_core_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py sample --orders a000,c001 --rules ends_y.last.line.5 --cuts core
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py size
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py jobs > last_orders_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py run --part 0 --checkpoint results/2026-11-24_last_orders/probe.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/last_orders.py summary checkpoints/last_orders_*.json > results/2026-11-24_last_orders/last_orders_run.txt
 """
 
 from __future__ import annotations
@@ -43,11 +59,17 @@ from __future__ import annotations
 import sys
 import json
 import time
+import hashlib
 import argparse
+import functools
+import collections
+from pathlib import Path
 from dataclasses import dataclass
 
 import numpy as np
 
+from box import job
+from box import report
 from box import sources
 from box.control import streams
 from analysis.kolo.line_ways import SEED
@@ -60,6 +82,7 @@ from analysis.slovo import autokey_reader as reader
 from analysis.slovo import move_reader as one_disc
 
 JOB = "last_orders"
+FORMAT = "last_orders/1"
 PLACES = sweep.PLACES
 MODE = "last"
 CUTS = ("core", "front")
@@ -74,6 +97,10 @@ SAME_LEVEL = reader.SAME_LEVEL
 BACK = 0.9
 SMOOTHING = 1e-3
 MEMBER_SECONDS = 15
+PART_SPLIT = 3
+PLANT_BATTERY_EVERY = 25
+CANDIDATE = 0.10
+SHOWN = 30
 NO_AUTOKEY = sweep.pair_of(0)
 TURNED = (np.arange(PLACES)[None, :] + np.arange(PLACES)[:, None]) % PLACES
 
@@ -82,6 +109,16 @@ def main() -> None:
     args = parse_args()
     if args.command == "size":
         print(describe_size())
+        return
+    if args.command == "jobs":
+        for part in range(len(parts())):
+            print(f"{JOB}: run --part {part} --job {JOB}_{part:04d}")
+        return
+    if args.command == "summary":
+        print(describe_summary([Path(name) for name in args.files]))
+        return
+    if args.command == "run":
+        run_part(args)
         return
     described = {"rates": described_rates, "check": described_check, "sample": described_sample}[args.command]
     for line in described(args):
@@ -113,6 +150,14 @@ def parse_args() -> argparse.Namespace:
     sample.add_argument("--rules", required=True, help="rules feature.last.stretch.times, comma separated")
     sample.add_argument("--cuts", default="core")
     commands.add_parser("size", help="the members of a family and its cost")
+    runner = commands.add_parser("run", help="a part: a rule and a cut under a third of the orders, the battery")
+    runner.add_argument("--part", type=int, default=0)
+    runner.add_argument("--limit", type=int, default=0, help="only the first orders of the part (a probe)")
+    runner.add_argument("--checkpoint")
+    runner.add_argument("--job")
+    commands.add_parser("jobs", help="the lines of the job file")
+    summary = commands.add_parser("summary", help="over the checkpoints of finished jobs (module, Read)")
+    summary.add_argument("files", nargs="+")
     return parser.parse_args()
 
 
@@ -177,6 +222,26 @@ def described_planted(text: Written, cut: str, rule: str, order: orders.Order, s
     """One planted text of (i) or (iii): read with its order and with its rivals."""
     started = time.time()
     rng = streams.np_rng(SEED, JOB, "check", cut, rule, order.key, shuffled)
+    told, found, plant = planted_read(text, rule, order, rng, shuffled)
+    out = (
+        f"  {cut} {rule}, planted {order.key}{' (words in another order)' if shuffled else ''}: the true table {told['level']:.4f}, best {found.best:.4f}, "
+        f"null {found.null:.4f}, above the null {found.above_null:+.4f}; rivals {' '.join(f'{key} {value:.4f}' for key, value in told['rivals'].items())}, "
+        f"above their median {told['above_rivals']:+.4f}; found {told['found']}"
+    )
+    if not shuffled:
+        out += f"; starts at the level of the truth {told['at_truth']} of {STARTS}; letters back {told['back']:.3f}"
+    if battery:
+        out += "\n" + described_battery(battery_of(found.places, plant.lines, order))
+    return out + f"; {time.time() - started:.0f} s\n      {order.source}"
+
+
+def planted_read(
+    text: Written, rule: str, order: orders.Order, rng: np.random.Generator, shuffled: bool = False
+) -> tuple[dict, Judged, Written]:
+    """
+    The plain text of an order written by a rule in the shape of the text (shuffled: its words then put in another
+    order), read with the order and with its rivals: what is kept of it, the reading, the planted text.
+    """
     turns = more.turns_of(text.words, rule)
     places = orders.plain_places(order, text.size)
     plant = text.with_lines(planted(text.lines, text.kinds, turns, places, rng))
@@ -186,18 +251,16 @@ def described_planted(text: Written, cut: str, rule: str, order: orders.Order, s
     found = judged(plant, rule, order, rng)
     rivals = {rival.key: level_of(plant, rule, rival, rng) for rival in rivals_of(order)}
     above_rivals = found.best - float(np.median(list(rivals.values())))
-    is_found = found.above_null >= MARGIN and above_rivals >= MARGIN
-    out = (
-        f"  {cut} {rule}, planted {order.key}{' (words in another order)' if shuffled else ''}: the true table {level:.4f}, best {found.best:.4f}, "
-        f"null {found.null:.4f}, above the null {found.above_null:+.4f}; rivals {' '.join(f'{key} {value:.4f}' for key, value in rivals.items())}, "
-        f"above their median {above_rivals:+.4f}; found {is_found}"
-    )
+    told = found.record() | {
+        "level": round(level, 4),
+        "rivals": {key: round(value, 4) for key, value in rivals.items()},
+        "above_rivals": round(above_rivals, 4),
+        "found": bool(found.above_null >= MARGIN and above_rivals >= MARGIN),
+    }
     if not shuffled:
-        hits = int((found.values >= level - SAME_LEVEL).sum())
-        out += f"; starts at the level of the truth {hits} of {STARTS}; letters back {letters_back(found.places, plant.lines, places):.3f}"
-    if battery:
-        out += "\n" + described_battery(found.places, plant.lines, order)
-    return out + f"; {time.time() - started:.0f} s\n      {order.source}"
+        told["at_truth"] = int((found.values >= level - SAME_LEVEL).sum())
+        told["back"] = round(letters_back(found.places, plant.lines, places), 4)
+    return told, found, plant
 
 
 def described_outside(text: Written, cut: str, rule: str):
@@ -254,27 +317,240 @@ def described_sample(args: argparse.Namespace):
                 }
                 yield f"{order.key} {rule} {cut}: {json.dumps(record)}"
                 if is_found:
-                    yield described_battery(found.places, text.lines, order)
+                    yield described_battery(battery_of(found.places, text.lines, order))
 
 
 def describe_size() -> str:
     """The family the control allows: the rules of the mode `last` whose turn takes few places, every number of times, the cuts, the orders of the list."""
-    rules = len(FAMILY_FEATURES) * (PLACES - 1)
-    count = rules * len(CUTS) * len(orders.orders())
+    seconds = member_count() * MEMBER_SECONDS + len(parts()) * (2 + RIVALS) * MEMBER_SECONDS // 2
     return (
-        f"{JOB}: {len(FAMILY_FEATURES)} features ({', '.join(FAMILY_FEATURES)}) x {PLACES - 1} numbers of times, the stretch `{FAMILY_STRETCH}` = {rules} rules; "
-        f"x {len(CUTS)} cuts x {len(orders.orders())} orders = {count} members on the eight pages; {MEMBER_SECONDS} s a member on one core "
-        f"({STARTS} starts for the text and {STARTS} for its null) = {count * MEMBER_SECONDS / 3600:.0f} core-hours; the rivals of a member are the other orders of its rule and cut"
+        f"{JOB}: {len(FAMILY_FEATURES)} features ({', '.join(FAMILY_FEATURES)}) x {PLACES - 1} numbers of times, the stretch `{FAMILY_STRETCH}` = {len(rules())} rules; "
+        f"x {len(CUTS)} cuts x {len(orders.orders())} orders = {member_count()} members on the eight pages, in {len(parts())} parts of about {len(parts()[0].orders)} orders; "
+        f"{MEMBER_SECONDS} s a member on one core ({STARTS} starts for the text and {STARTS} for its null), the planted text of a part {(2 + RIVALS) * MEMBER_SECONDS // 2} s = "
+        f"{seconds / 3600:.0f} core-hours, and the battery ({orders.BATTERY_SECONDS} s) on the planted text of every {PLANT_BATTERY_EVERY}th part and on what is found; "
+        "the rivals of a member are the other orders of its rule and cut"
     )
 
 
-def described_battery(places: np.ndarray, lines: one_disc.Lines, order: orders.Order) -> str:
+def run_part(args: argparse.Namespace) -> None:
+    reg = registration()
+    part = parts()[args.part]
+    mine = part.orders[: args.limit] if args.limit else part.orders
+    print(
+        f"{JOB} {FORMAT} registration {reg[:16]}; part {args.part}/{len(parts())}: {part.rule} {part.cut}, {len(mine)} orders",
+        flush=True,
+    )
+    path = Path(args.checkpoint) if args.checkpoint else None
+    record = sweep.load(path, reg, args.job) or {
+        "registration": reg,
+        "format": FORMAT,
+        "part": args.part,
+        "members": {},
+        "places": {},
+        "planted": None,
+        "finished": False,
+    }
+
+    def checkpoint() -> None:
+        if path is None:
+            return
+
+        data = json.dumps(record, separators=(",", ":")).encode()
+        path.write_bytes(data)
+        if args.job is not None:
+            job.push_checkpoint_bytes(report.job_name(path), data, force=True)
+
+    progress = report.Progress(
+        report.job_name(path) if path else report.job_name(),
+        total=len(mine),
+        part="members",
+        unit="member",
+        done=len(record["members"]),
+        checkpoint=checkpoint,
+    )
+    text = Written.of(part.cut)
+    if record["planted"] is None:
+        record["planted"] = planted_of_part(text, part, mine[0], battery=args.part % PLANT_BATTERY_EVERY == 0)
+        print(f"planted {part.key(mine[0])}: {json.dumps(record['planted'])}", flush=True)
+    for order in mine:
+        key = part.key(order)
+        if key in record["members"]:
+            continue
+
+        started = time.time()
+        found = judged(text, part.rule, order, streams.np_rng(SEED, JOB, part.cut, part.rule, order.key))
+        record["members"][key] = found.record() | {
+            "battery": None,
+            "read": None,
+            "seconds": round(time.time() - started),
+        }
+        if found.above_null >= MARGIN:
+            record["places"][key] = found.places.tolist()
+        progress.advance(1, key)
+        print(f"{key}: {json.dumps(record['members'][key])}", flush=True)
+    for key in standing_out(record["members"]):
+        if record["members"][key]["battery"] is None:
+            order = orders.by_key()[key.split(" ")[0]]
+            record["members"][key].update(battery_of(np.array(record["places"][key]), text.lines, order))
+            checkpoint()
+            print(f"battery {key}: {json.dumps(record['members'][key])}", flush=True)
+    record["places"] = {}
+    record["finished"] = True
+    progress.finish()
+    checkpoint()
+
+
+def planted_of_part(text: Written, part: Part, order: orders.Order, battery: bool) -> dict:
+    """The planted text of a part: the plain text of its first order written by its rule, read the way a member is (module, A part)."""
+    started = time.time()
+    rng = streams.np_rng(SEED, JOB, "plant", part.cut, part.rule, order.key)
+    told, found, plant = planted_read(text, part.rule, order, rng)
+    told |= {"order": order.key, "battery": None, "read": None}
+    if battery:
+        told.update(battery_of(found.places, plant.lines, order))
+    return told | {"seconds": round(time.time() - started)}
+
+
+def standing_out(members: dict[str, dict], margin: float = MARGIN) -> list[str]:
+    """The members `margin` above their null and `margin` above the median of the other members given (of one rule and cut)."""
+    above = above_others(members)
+    return [
+        key
+        for key, one in members.items()
+        if one["above_null"] >= margin and above[key] is not None and above[key] >= margin
+    ]
+
+
+def above_others(members: dict[str, dict]) -> dict[str, float | None]:
+    """[member] its best start above the median of the best starts of the other members given; none where it is alone."""
+    best = {key: one["best"] for key, one in members.items()}
+    return {
+        key: own - float(np.median([other for name, other in best.items() if name != key])) if len(best) > 1 else None
+        for key, own in best.items()
+    }
+
+
+def battery_of(places: np.ndarray, lines: one_disc.Lines, order: orders.Order) -> dict:
+    """The first places of a reading through the battery of tests (module, Battery), and the letters read."""
     judged_by = untwist.judged_by_battery(orders.first_places(reader.sections_of(places, lines)), seed=0)
-    tests = judged_by["battery"]
+    return {key: judged_by[key] for key in ("battery", "latin", "language", "A_best")} | {
+        "read": orders.spelled(places, lines, order)
+    }
+
+
+def described_battery(told: dict) -> str:
+    tests = told["battery"]
     return (
         f"      battery C z {tests['C_latin'][1]:+.1f}, d2 {tests['d2'][0]:.2f} (z {tests['d2'][1]:+.1f}), E {tests['E_covered'][0]:.2f} (z {tests['E_covered'][1]:+.1f}); "
-        f"test A {judged_by['language']}\n      reads {orders.spelled(places, lines, order)[:120]}\n      the solver {judged_by['latin'][:120]}"
+        f"test A {told['language']}\n      reads {told['read'][:120]}\n      the solver {told['latin'][:120]}"
     )
+
+
+def describe_summary(files: list[Path]) -> str:
+    """
+    The members of finished jobs (module, Read).
+
+    Raises:
+        ValueError: The checkpoints are of more than one registration.
+    """
+    groups: dict[tuple[str, str], dict[str, dict]] = collections.defaultdict(dict)
+    planted: dict[str, dict] = {}
+    registrations = set()
+    unfinished = 0
+    for path in files:
+        record = json.loads(path.read_bytes())
+        registrations.add(record["registration"])
+        unfinished += not record["finished"]
+        for key, one in record["members"].items():
+            _, rule, cut = key.split(" ")
+            groups[(rule, cut)][key] = one
+        if record["planted"] is not None:
+            part = parts()[record["part"]]
+            planted[f"{record['planted']['order']} {part.rule} {part.cut}"] = record["planted"]
+    if len(registrations) > 1:
+        raise ValueError(f"checkpoints of {len(registrations)} registrations")
+
+    members = {key: one for own in groups.values() for key, one in own.items()}
+    above: dict[str, float | None] = {}
+    for own in groups.values():
+        above.update(above_others(own))
+    found = [key for own in groups.values() for key in standing_out(own)]
+    out = [
+        (
+            f"{JOB} {FORMAT}: {len(members)} members of {member_count()} in {len(files)} checkpoints, {unfinished} unfinished; "
+            f"found ({MARGIN} above the null and {MARGIN} above the median of the other orders of the rule and cut): {len(found)}"
+        )
+    ]
+    if planted:
+        backs = [one["back"] for one in planted.values()]
+        out.append(
+            f"the planted texts of the parts ({len(planted)}): found {sum(one['found'] for one in planted.values())}, letters back {min(backs):.2f} to {max(backs):.2f}, "
+            f"above their nulls {min(one['above_null'] for one in planted.values()):+.3f} to {max(one['above_null'] for one in planted.values()):+.3f}, "
+            f"above their rivals {min(one['above_rivals'] for one in planted.values()):+.3f} to {max(one['above_rivals'] for one in planted.values()):+.3f}"
+        )
+        for key, one in planted.items():
+            if one["battery"]:
+                out.append(f"  planted {key}: back {one['back']:.3f}\n{described_battery(one)}")
+    out.append("\nfeature         cut    members   above the null: median, most   above the other orders: most   found")
+    by_feature: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    for (rule, cut), own in groups.items():
+        by_feature[(rule.split(".")[0], cut)] += list(own)
+    for (feature, cut), keys in sorted(by_feature.items()):
+        nulls = np.array([members[key]["above_null"] for key in keys])
+        others = [above[key] for key in keys if above[key] is not None]
+        out.append(
+            f"  {feature:14s} {cut:6s} {len(keys):7d}   {np.median(nulls):+.4f}, {nulls.max():+.4f}             "
+            f"{max(others, default=float('nan')):+.4f}                {sum(key in found for key in keys)}"
+        )
+    out.append(f"\nfound ({len(found)})")
+    for key in found:
+        out.append(described_member(key, members[key], above[key]))
+    candidates = [key for key in members if above[key] is not None and above[key] >= CANDIDATE and key not in found]
+    out.append(f"\n{CANDIDATE} above the other orders, not found: to read again with another seed ({len(candidates)})")
+    for key in sorted(candidates, key=lambda one: -above[one])[:SHOWN]:
+        out.append(described_member(key, members[key], above[key]))
+    ranked = sorted((key for key in members if above[key] is not None), key=lambda one: -above[one])
+    out.append("\nthe members by how far they stand above the other orders of their rule and cut")
+    for key in ranked[:SHOWN]:
+        out.append(described_member(key, members[key], above[key]))
+    return "\n".join(out)
+
+
+def described_member(key: str, one: dict, above: float | None) -> str:
+    line = f"  {key:40s} above the null {one['above_null']:+.4f}, above the other orders {above:+.4f}; best {one['best']:.4f}, at the best level {one['at_best']}/{one['starts']}"
+    if one["battery"]:
+        line += "\n" + described_battery(one)
+    return line
+
+
+@functools.cache
+def rules() -> tuple[str, ...]:
+    return tuple(
+        f"{feature}.{MODE}.{FAMILY_STRETCH}.{times}" for feature in FAMILY_FEATURES for times in range(1, PLACES)
+    )
+
+
+@functools.cache
+def parts() -> tuple[Part, ...]:
+    """Every part (module, A part), by cut, rule and third of the orders."""
+    return tuple(Part(cut, rule, split) for cut in CUTS for rule in rules() for split in range(PART_SPLIT))
+
+
+def member_count() -> int:
+    return len(rules()) * len(CUTS) * len(orders.orders())
+
+
+def registration() -> str:
+    code = (
+        b"".join(
+            Path(module.__file__).read_bytes()
+            for module in (one_disc, disc_reader, sweep, more, untwist, reader, orders)
+        )
+        + Path(__file__).read_bytes()
+    )
+    return hashlib.sha256(
+        json.dumps(sources.fingerprint(), sort_keys=True).encode() + code + FORMAT.encode()
+    ).hexdigest()
 
 
 def rivals_of(order: orders.Order) -> list[orders.Order]:
@@ -375,6 +651,22 @@ def reordered(text: Written, rng: np.random.Generator) -> Written:
     )
 
 
+@dataclass(frozen=True)
+class Part:
+    """A rule and a cut under every PART_SPLIT-th order of the list, from the `split`-th on."""
+
+    cut: str
+    rule: str
+    split: int
+
+    @property
+    def orders(self) -> tuple[orders.Order, ...]:
+        return orders.orders()[self.split :: PART_SPLIT]
+
+    def key(self, order: orders.Order) -> str:
+        return f"{order.key} {self.rule} {self.cut}"
+
+
 @dataclass(frozen=True, eq=False)
 class Written:
     """A text the rules read: its words (what the features of a rule see), their symbols as numbers, the kind of every symbol."""
@@ -429,6 +721,7 @@ class Judged:
         return {
             "best": round(self.best, 4),
             "null": round(self.null, 4),
+            "values": [round(float(value), 4) for value in self.values],
             "above_null": round(self.above_null, 4),
             "above_starts": round(self.best - float(np.median(self.values)), 4),
             "at_best": int((self.values >= self.best - SAME_LEVEL).sum()),

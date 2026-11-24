@@ -1,0 +1,45 @@
+last_orders last_orders/1: 64 members of 42784 in 1 checkpoints, 0 unfinished; found (0.15 above the null and 0.15 above the median of the other orders of the rule and cut): 0
+the planted texts of the parts (1): found 1, letters back 0.98 to 0.98, above their nulls +0.440 to +0.440, above their rivals +0.178 to +0.178
+  planted a000 gallows.last.line.1 core: back 0.977
+      battery C z +31.8, d2 0.64 (z -2.0), E 0.65 (z +12.0); test A latin
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t ot i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum secreto r u maris tot i lis siue liber de re g i mine princi p u
+
+feature         cut    members   above the null: median, most   above the other orders: most   found
+  gallows        core        64   +0.0289, +0.0477             +0.0200                0
+
+found (0)
+
+0.1 above the other orders, not found: to read again with another seed (0)
+
+the members by how far they stand above the other orders of their rule and cut
+  c034 gallows.last.line.1 core            above the null +0.0477, above the other orders +0.0200; best -3.9862, at the best level 4/4
+  c040 gallows.last.line.1 core            above the null +0.0402, above the other orders +0.0182; best -3.9880, at the best level 4/4
+  c046 gallows.last.line.1 core            above the null +0.0314, above the other orders +0.0163; best -3.9899, at the best level 4/4
+  b035 gallows.last.line.1 core            above the null +0.0285, above the other orders +0.0143; best -3.9919, at the best level 4/4
+  c022 gallows.last.line.1 core            above the null +0.0328, above the other orders +0.0115; best -3.9947, at the best level 4/4
+  c004 gallows.last.line.1 core            above the null +0.0328, above the other orders +0.0086; best -3.9976, at the best level 4/4
+  b041 gallows.last.line.1 core            above the null +0.0234, above the other orders +0.0084; best -3.9978, at the best level 4/4
+  c037 gallows.last.line.1 core            above the null +0.0401, above the other orders +0.0078; best -3.9984, at the best level 3/4
+  c052 gallows.last.line.1 core            above the null +0.0303, above the other orders +0.0078; best -3.9984, at the best level 3/4
+  b029 gallows.last.line.1 core            above the null +0.0355, above the other orders +0.0074; best -3.9988, at the best level 4/4
+  c031 gallows.last.line.1 core            above the null +0.0427, above the other orders +0.0072; best -3.9990, at the best level 4/4
+  c016 gallows.last.line.1 core            above the null +0.0284, above the other orders +0.0070; best -3.9992, at the best level 3/4
+  b044 gallows.last.line.1 core            above the null +0.0287, above the other orders +0.0065; best -3.9997, at the best level 4/4
+  b050 gallows.last.line.1 core            above the null +0.0263, above the other orders +0.0059; best -4.0003, at the best level 4/4
+  c025 gallows.last.line.1 core            above the null +0.0302, above the other orders +0.0059; best -4.0003, at the best level 4/4
+  c007 gallows.last.line.1 core            above the null +0.0314, above the other orders +0.0057; best -4.0005, at the best level 4/4
+  a006 gallows.last.line.1 core            above the null +0.0346, above the other orders +0.0051; best -4.0011, at the best level 4/4
+  c019 gallows.last.line.1 core            above the null +0.0298, above the other orders +0.0050; best -4.0012, at the best level 4/4
+  d019 gallows.last.line.1 core            above the null +0.0312, above the other orders +0.0046; best -4.0016, at the best level 4/4
+  d031 gallows.last.line.1 core            above the null +0.0381, above the other orders +0.0045; best -4.0017, at the best level 3/4
+  d007 gallows.last.line.1 core            above the null +0.0282, above the other orders +0.0043; best -4.0019, at the best level 4/4
+  a009 gallows.last.line.1 core            above the null +0.0272, above the other orders +0.0042; best -4.0020, at the best level 4/4
+  c028 gallows.last.line.1 core            above the null +0.0361, above the other orders +0.0032; best -4.0030, at the best level 4/4
+  c043 gallows.last.line.1 core            above the null +0.0322, above the other orders +0.0032; best -4.0030, at the best level 4/4
+  d001 gallows.last.line.1 core            above the null +0.0271, above the other orders +0.0029; best -4.0033, at the best level 4/4
+  a015 gallows.last.line.1 core            above the null +0.0312, above the other orders +0.0024; best -4.0038, at the best level 4/4
+  b032 gallows.last.line.1 core            above the null +0.0242, above the other orders +0.0021; best -4.0041, at the best level 4/4
+  a000 gallows.last.line.1 core            above the null +0.0296, above the other orders +0.0019; best -4.0043, at the best level 4/4
+  b047 gallows.last.line.1 core            above the null +0.0319, above the other orders +0.0019; best -4.0043, at the best level 4/4
+  d022 gallows.last.line.1 core            above the null +0.0289, above the other orders +0.0019; best -4.0043, at the best level 4/4

@@ -280,6 +280,7 @@ SCRIPTS = {
     "untwist_sweep:": "analysis/slovo/untwist_sweep.py",
     "untwist_tongues:": "analysis/slovo/untwist_tongues.py",
     "autokey_orders:": "analysis/slovo/autokey_orders.py",
+    "last_orders:": "analysis/slovo/last_orders.py",
     "round_trip:": "bruteforcers/short_programs/round_trip.py",
     "round_trip_prefix:": "bruteforcers/short_programs/round_trip_prefix.py",
 }
@@ -1821,7 +1822,7 @@ def job_name(job: list[str]) -> str:
         return values["--job"]
     if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:", "f58r_blind:", "short_programs:", "short_programs_ei:", "short_programs_eiclock:", "short_programs_f66rcol:"):
         return values["--job"]
-    if job and job[0] in ("short_programs_statecut:", "short_programs_tworot:", "short_programs_wordgrammar:", "thread_envelope:", "dial_sieve:", "dial_sweep:", "bench_sieve:", "reader_sweep:", "state_sweep:", "state_more:", "untwist_sweep:", "untwist_tongues:", "autokey_orders:", "round_trip:", "round_trip_prefix:"):
+    if job and job[0] in ("short_programs_statecut:", "short_programs_tworot:", "short_programs_wordgrammar:", "thread_envelope:", "dial_sieve:", "dial_sweep:", "bench_sieve:", "reader_sweep:", "state_sweep:", "state_more:", "untwist_sweep:", "untwist_tongues:", "autokey_orders:", "last_orders:", "round_trip:", "round_trip_prefix:"):
         return values["--job"]
     if job and job[0] == "seam_constraints:":
         langs = job[job.index("--languages") + 1 : next((i for i in range(job.index("--languages") + 1, len(job)) if job[i].startswith("--")), len(job))] if "--languages" in job else ["all"]

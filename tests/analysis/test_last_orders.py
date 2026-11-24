@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import collections
 
 import numpy as np
@@ -95,4 +96,69 @@ def test_the_size_counts_rules_cuts_and_orders():
     told = family.describe_size()
     count = len(family.FAMILY_FEATURES) * (PLACES - 1) * len(family.CUTS) * len(orders.orders())
 
+    assert family.member_count() == count
     assert f"= {count} members" in told
+
+
+def test_the_parts_hold_every_member_once_and_a_part_one_rule_and_cut():
+    keys = [part.key(order) for part in family.parts() for order in part.orders]
+
+    assert len(family.parts()) == len(family.rules()) * len(family.CUTS) * family.PART_SPLIT
+    assert len(keys) == len(set(keys)) == family.member_count()
+    assert {len(part.orders) for part in family.parts()} <= {63, 64}
+    assert len({order.axis for order in family.parts()[0].orders}) == 5
+
+
+def member(best: float, above_null: float) -> dict:
+    return {
+        "best": best,
+        "null": best - above_null,
+        "above_null": above_null,
+        "at_best": 4,
+        "starts": 4,
+        "battery": None,
+    }
+
+
+def test_a_member_stands_out_only_above_its_null_and_above_the_other_orders():
+    members = {
+        "a000 r core": member(-4.0, 0.3),
+        "a001 r core": member(-4.3, 0.3),
+        "a002 r core": member(-4.31, 0.3),
+        "a003 r core": member(-4.29, 0.3),
+    }
+
+    assert family.standing_out(members) == ["a000 r core"]
+    assert family.standing_out({key: one | {"above_null": 0.1} for key, one in members.items()}) == []
+    assert family.standing_out({"a000 r core": member(-4.0, 0.3)}) == []
+    assert family.above_others(members)["a001 r core"] == pytest.approx(-0.01)
+
+
+def test_the_summary_counts_the_rivals_over_all_the_parts(tmp_path):
+    first, second = family.parts()[0], family.parts()[1]
+    assert (first.rule, first.cut) == (second.rule, second.cut)
+
+    files = []
+    for part, at in ((first, 0), (second, 1)):
+        members = {part.key(order): member(-4.3, 0.3) for order in part.orders[:3]}
+        if at == 0:
+            members[part.key(part.orders[0])] = member(-4.0, 0.3)
+            members[part.key(part.orders[1])] = member(-4.18, 0.3)
+        record = {
+            "registration": "r",
+            "format": family.FORMAT,
+            "part": at,
+            "members": members,
+            "places": {},
+            "planted": None,
+            "finished": True,
+        }
+        files.append(tmp_path / f"{at}.json")
+        files[-1].write_text(json.dumps(record))
+    told = family.describe_summary(files)
+
+    assert "6 members" in told and "found (0.15 above the null" in told
+    assert "\nfound (1)" in told
+    assert "not found: to read again with another seed (1)" in told
+    alone = family.above_others(json.loads(files[0].read_text())["members"])
+    assert alone[first.key(first.orders[1])] < 0
