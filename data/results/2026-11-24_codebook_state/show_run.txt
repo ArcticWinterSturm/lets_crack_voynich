@@ -1,0 +1,29 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+member last,bench,learnt,reset,syllable: the first 20 lines of 10000 tokens on the lines of hand 2
+   1  oedy qd shy chan dtoy dchoar oey rkar
+   2  yy qolairy qoty ral chchdy sholy qdeedy qokaldy
+   3  toly odeedy okl chaly ooy qoaiin chkl chdy chokchy qky doky sar
+   4  yy qolairy kam shr qtaly shchedy qoar dctheeoaly tal shctheodd
+   5  or shlar shlshedl cheol ochedy oedar chaly chtoy qky amam sokeeodoy
+   6  sokey qor
+   7  chokeey doeeedy ktar yypchey qtary ol leedy py oetshdy chokl ookeeody qar
+   8  yary oaloy oal oeedy shokaly qkedy qeoky toeeedy okedy qokchy
+   9  doly qtchedy qey oaiin qoy dtedy oal oeedy shlkeedy dairy
+  10  qal koy qtal oor aiinoky
+  11  totl qkald aiinoldy lry dopy qsheody kteory qteoy qdoy dty oairy
+  12  dal ooy steoy qeky qy oairy pal roy rteoy oedy ketchy
+  13  sey shal chty qockhar ckhory ldaiin oteoy yeor shoar aiinotedy
+  14  chcheod cheear shaiin ytary tl cheedy odl socthy qoly shkeody
+  15  qokey qair qal chty choar shary sheey lam chl ykal
+  16  sey chdaiin choldy dry qopy qsheody leky sheoly qoy ooaiin ockhl ldy
+  17  yer chedy oekar chokeody qalchdy deoal shodeeey doky char oody
+  18  oey choal ooldy sry chopy ysheody lar shkedl qam choeeedy dtar
+  19  skl chkal loy toaiin cthkl
+  20  ydy shokchy qokar aiinal shaloy chokal
+f66r, his reading:
+  f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  f66r.56  dsheol okaiin sheodaiin
+  common words of hand 2 the member never writes: qokain qokeedy aiin qokaiin ar y s okaiin okeedy okain qoteedy ain r al o l shckhy qokol qotal otain olchedy olkain oteedy qotain pchedy
+  common words of the member hand 2 never writes: qaiin ooy oar oal choy qal ooky oy qky doy oeoy oey ql qty shaiin qdy shoy doky oam qair cheoy qeody qr oair qam
+  first units, hand 2 / member: o 0.223/0.200 q 0.202/0.176 ch 0.130/0.149 sh 0.101/0.082 d 0.086/0.103 l 0.045/0.044 y 0.039/0.041 s 0.039/0.038 k 0.027/0.040 t 0.025/0.031

@@ -1,0 +1,65 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+codebook_state: part 0/1, 54 of 54 members; 10000 tokens a text on the lines of hand 2; null draws 20; seed 20261124
+the bodies from the words of his four pages (1137); the heads learnt on hands 1 to 3 (30000 tokens)
+  text                                seam    edge    link  H type  length   types   sp F1   words   b nrs    b yo b first  H head  fits
+  manuscript hand 1                  0.144   0.133   0.056   9.808   3.533    2742   0.848   0.655   0.298   0.168   0.059   3.251
+  manuscript hand 2                  0.261   0.248   0.127   9.220   3.877    2191   0.870   0.678   0.193   0.064   0.035   2.990
+  manuscript hand 3                  0.253   0.255   0.077  10.142   3.935    2893   0.869   0.690   0.099   0.037   0.032   3.081
+  hand 2, words shuffled in line    -0.003  -0.003  -0.005   9.194   3.877    2191   0.894   0.751   0.108   0.089   0.113   3.347
+  no tie, head drawn a token        -0.001  -0.001  -0.009  12.165   4.178    6089   0.817   0.616   0.099   0.106   0.089   3.543
+  no tie, head fixed a type (I387)   0.016   0.014   0.140   9.979   4.174    3211   0.835   0.628   0.091   0.094   0.093   3.317
+  last,first,det,reset               1.586   1.575   0.158  11.256   4.180    4712   0.957   0.889   0.074   0.073   0.078  -0.000  0/7 seam link H type length sp F1 words bench
+  last,first,det,carry               1.581   1.567   0.154  11.034   4.172    4397   0.958   0.910   0.092   0.070   0.066  -0.000  1/7 seam link H type length sp F1 words
+  last,first,learnt,reset            0.219   0.213   0.013  12.131   4.169    6063   0.827   0.626   0.145   0.094   0.068   3.192  4/7 link H type length
+  last,first,learnt,carry            0.221   0.212   0.010  12.085   4.174    5998   0.836   0.635   0.130   0.112   0.111   3.219  4/7 link H type length
+  last,first,half,reset              0.048   0.046  -0.010  12.126   4.171    6054   0.815   0.603   0.131   0.102   0.090   3.392  2/7 seam link H type length words
+  last,first,half,carry              0.054   0.057   0.007  12.132   4.184    6013   0.824   0.624   0.120   0.095   0.118   3.424  2/7 seam link H type length bench
+  last,bench,det,reset               1.578   1.557   0.152  11.254   4.203    4708   0.958   0.894   0.000   0.000   0.000  -0.000  0/7 seam link H type length sp F1 words bench
+  last,bench,det,carry               1.581   1.561   0.150  11.044   4.200    4411   0.964   0.921   0.000   0.000   0.000  -0.000  0/7 seam link H type length sp F1 words bench
+  last,bench,learnt,reset            0.219   0.209   0.004  12.188   4.202    6183   0.822   0.612   0.243   0.104   0.037   3.196  3/7 link H type length words
+  last,bench,learnt,carry            0.208   0.204   0.007  12.154   4.200    6130   0.816   0.595   0.224   0.091   0.132   3.204  2/7 link H type length words bench
+  last,bench,half,reset              0.053   0.053   0.009  12.178   4.201    6151   0.809   0.596   0.221   0.106   0.053   3.418  2/7 seam link H type length words
+  last,bench,half,carry              0.056   0.055  -0.002  12.162   4.202    6149   0.808   0.585   0.199   0.107   0.166   3.406  1/7 seam link H type length words bench
+  last,prefix,det,reset              1.570   1.538   0.151  11.190   4.434    4619   0.957   0.907   0.068   0.069   0.068   0.115  0/7 seam link H type length sp F1 words bench
+  last,prefix,det,carry              1.560   1.537   0.157  11.037   4.582    4392   0.960   0.911   0.059   0.072   0.072   0.112  0/7 seam link H type length sp F1 words bench
+  last,prefix,learnt,reset           0.184   0.175   0.007  12.157   4.287    6058   0.826   0.604   0.067   0.066   0.076   3.196  2/7 link H type length words bench
+  last,prefix,learnt,carry           0.193   0.185  -0.001  12.159   4.316    6063   0.831   0.616   0.068   0.068   0.074   3.212  2/7 link H type length words bench
+  last,prefix,half,reset             0.044   0.042  -0.008  12.151   4.284    6075   0.820   0.597   0.062   0.073   0.072   3.374  1/7 seam link H type length words bench
+  last,prefix,half,carry             0.046   0.043   0.001  12.174   4.305    6069   0.827   0.606   0.072   0.072   0.072   3.364  2/7 seam link H type length words
+  last2,first,det,reset              0.692   0.668   0.157  11.308   4.167    4784   0.932   0.836   0.076   0.072   0.066   1.234  1/7 seam link H type length sp F1 words
+  last2,first,det,carry              0.687   0.680   0.150  11.186   4.181    4659   0.936   0.848   0.076   0.075   0.080   1.224  0/7 seam link H type length sp F1 words bench
+  last2,first,learnt,reset           0.185   0.179  -0.004  12.187   4.176    6138   0.823   0.610   0.178   0.110   0.059   3.346  3/7 link H type length words
+  last2,first,learnt,carry           0.199   0.194  -0.001  12.114   4.168    6055   0.821   0.604   0.167   0.111   0.123   3.301  2/7 link H type length words bench
+  last2,first,half,reset             0.050   0.046   0.004  12.168   4.179    6070   0.817   0.602   0.132   0.101   0.083   3.460  2/7 seam link H type length words
+  last2,first,half,carry             0.052   0.052  -0.002  12.158   4.178    6084   0.826   0.628   0.118   0.095   0.111   3.458  2/7 seam link H type length bench
+  last2,bench,det,reset              0.695   0.665   0.139  11.340   4.199    4788   0.930   0.827   0.000   0.000   0.000   1.216  0/7 seam link H type length sp F1 words bench
+  last2,bench,det,carry              0.678   0.661   0.137  11.198   4.208    4616   0.929   0.828   0.000   0.000   0.000   1.226  0/7 seam link H type length sp F1 words bench
+  last2,bench,learnt,reset           0.196   0.187   0.008  12.177   4.199    6203   0.821   0.626   0.240   0.150   0.037   3.251  4/7 link H type length
+  last2,bench,learnt,carry           0.200   0.188   0.006  12.164   4.205    6178   0.829   0.630   0.239   0.155   0.192   3.325  3/7 link H type length bench
+  last2,bench,half,reset             0.042   0.043  -0.003  12.182   4.196    6225   0.815   0.598   0.199   0.124   0.037   3.458  2/7 seam link H type length words
+  last2,bench,half,carry             0.044   0.044  -0.002  12.190   4.202    6190   0.821   0.624   0.195   0.141   0.146   3.482  2/7 seam link H type length bench
+  last2,prefix,det,reset             0.640   0.617   0.141  11.363   4.145    4854   0.918   0.814   0.065   0.067   0.071   1.785  0/7 seam link H type length sp F1 words bench
+  last2,prefix,det,carry             0.650   0.625   0.137  11.317   4.266    4774   0.920   0.811   0.063   0.084   0.059   1.751  0/7 seam link H type length sp F1 words bench
+  last2,prefix,learnt,reset          0.148   0.148   0.005  12.150   4.275    6080   0.825   0.605   0.059   0.068   0.070   3.274  2/7 link H type length words bench
+  last2,prefix,learnt,carry          0.146   0.140  -0.002  12.157   4.296    6111   0.834   0.621   0.053   0.091   0.057   3.275  2/7 link H type length words bench
+  last2,prefix,half,reset            0.039   0.036   0.011  12.166   4.296    6072   0.825   0.603   0.069   0.064   0.080   3.386  1/7 seam link H type length words bench
+  last2,prefix,half,carry            0.036   0.034   0.012  12.146   4.292    6076   0.819   0.588   0.067   0.073   0.077   3.389  1/7 seam link H type length words bench
+  class,first,det,reset              1.577   1.562   0.156  11.227   4.178    4712   0.956   0.888   0.080   0.062   0.074  -0.000  0/7 seam link H type length sp F1 words bench
+  class,first,det,carry              1.567   1.554   0.160  10.993   4.186    4410   0.961   0.916   0.068   0.086   0.075  -0.000  0/7 seam link H type length sp F1 words bench
+  class,first,learnt,reset           0.196   0.187   0.003  12.147   4.178    6060   0.832   0.625   0.138   0.092   0.063   3.239  4/7 link H type length
+  class,first,learnt,carry           0.194   0.183   0.010  12.071   4.173    5931   0.829   0.630   0.140   0.104   0.091   3.193  4/7 link H type length
+  class,first,half,reset             0.050   0.048   0.000  12.098   4.181    6059   0.819   0.612   0.123   0.092   0.065   3.392  2/7 seam link H type length words
+  class,first,half,carry             0.050   0.049   0.002  12.145   4.173    6049   0.819   0.594   0.121   0.106   0.105   3.448  2/7 seam link H type length words
+  class,bench,det,reset              1.565   1.542   0.155  11.211   4.209    4688   0.956   0.885   0.000   0.000   0.000  -0.000  0/7 seam link H type length sp F1 words bench
+  class,bench,det,carry              1.572   1.552   0.157  10.991   4.207    4386   0.962   0.918   0.000   0.000   0.000  -0.000  0/7 seam link H type length sp F1 words bench
+  class,bench,learnt,reset           0.188   0.186  -0.007  12.181   4.203    6161   0.821   0.617   0.251   0.086   0.049   3.228  3/7 link H type length words
+  class,bench,learnt,carry           0.203   0.194   0.003  12.158   4.207    6134   0.825   0.623   0.241   0.099   0.164   3.208  3/7 link H type length bench
+  class,bench,half,reset             0.047   0.047   0.003  12.177   4.202    6196   0.807   0.583   0.203   0.105   0.059   3.424  2/7 seam link H type length words
+  class,bench,half,carry             0.046   0.045   0.017  12.157   4.204    6161   0.822   0.619   0.209   0.092   0.165   3.433  1/7 seam link H type length words bench
+  class,prefix,det,reset             1.522   1.500   0.166  11.153   4.436    4597   0.959   0.910   0.074   0.073   0.071   0.100  1/7 seam link H type length sp F1 words
+  class,prefix,det,carry             1.523   1.507   0.161  10.993   4.590    4368   0.958   0.909   0.072   0.062   0.081   0.103  0/7 seam link H type length sp F1 words bench
+  class,prefix,learnt,reset          0.162   0.160   0.011  12.114   4.299    6041   0.827   0.601   0.069   0.070   0.070   3.221  2/7 link H type length words bench
+  class,prefix,learnt,carry          0.156   0.150   0.002  12.108   4.316    6053   0.829   0.601   0.067   0.074   0.065   3.197  2/7 link H type length words bench
+  class,prefix,half,reset            0.051   0.053   0.003  12.152   4.305    6060   0.820   0.586   0.058   0.073   0.069   3.360  1/7 seam link H type length words bench
+  class,prefix,half,carry            0.042   0.040  -0.005  12.174   4.303    6064   0.824   0.595   0.065   0.077   0.063   3.360  1/7 seam link H type length words bench
+  hands' ranges: seam 0.134 .. 0.271; link 0.051 .. 0.131; H type 8.736 .. 10.626; length 3.346 .. 4.122; sp F1 0.805 .. 0.913; words 0.622 .. 0.724
