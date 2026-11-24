@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (beze změny; nové sady
 commit = "viz git log"
 verdikt = "I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé. Po rukách: drží ruka 1 (i s lavicí čtenou jako holý vysoký znak), ruce 2 a 3 ne; uvnitř ruky 3 drží A stránky a B ne, takže vazba jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje: dvě vlastnosti jazyka A, zda jeden mechanismus, otevřené"
 vysledek = "opakování, kanon 16=e left sum: liché stránky A V 0,110, p 0,0018 (9. z 5 000), opravené 0,006; sudé V 0,098, p 0,0008 (4. z 5 000), opravené 0,002; ruka 1 p 0,0018; ostatní ruce A (ruka 3, 2 stránky, 167 běhů) p 0,0006; 16=c: 0,0016 / 0,0006. Varianta `ch` (vybraná na lichých stránkách: V 0,094, p 0,0025 proti I380 0,110, 0,0020): sudé stránky A V 0,075, p 0,0010; B V 0,176, p 0,019 (I380 0,346, 0,099); jeho stránky V 0,175, p 0,010 (I380 0,288, 0,044)"
-fakta = []
+fakta = ["I380"]
 soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt", "hands_bench_run.txt", "hand3_b_run.txt", "hand_pages_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
