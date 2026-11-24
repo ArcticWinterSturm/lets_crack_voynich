@@ -761,7 +761,7 @@ Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
 
 - **Kódovník „hlavička + tělo“ s prvním řádkem odstavce jako nadpisem** (S11b, I396): rozhodl by test, jestli jsou přemapovaná slova prvních řádků častěji slovy popisků než slova běžných řádků, proti řádkům cizí ruky.
 - **Míra pro široké výseče u sloupce** (S4, I391): srovnává jen rozdíly mezi stavy sousedních řádků; rozhodla by ±4 a celou čtvrtinu, pokud na ní projde kontrola.
-- **I380 na neviděném textu** (S8): jeho čtení f58r.
+- **I380 na neviděném textu** (S8): v jazyce A žádný neviděný text není (hypotéza vznikla na celém A); neviděné je jen B a tam vyšla slabě (p 0,099). Na jeho čtyřech stránkách včetně f58r je změřeno (p 0,044, opravené 0,107: slabé).
 - **Počet stavů a záměna hodnot** (S11b, I394): metoda, která počet stavů na zasazeném textu vrátí, a kontrola záměny, která projde.
 - **Nastavení jako „k-tý výskyt kusu po směru od zobáčku“ nebo směr čtení** (S16, z I378): čtenář, který tak čte, proti `matched`.
 - **Písmeno nese jen skupina vysokého znaku; `-dy` jako značka konce slova** (S16, z I379): čtenář, který bere jen kusy s `k t p f`, a proud bez `-dy`.
@@ -779,7 +779,7 @@ Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
 | je rozdíl lavice v A proti B jazyk, nebo ruka (S14, S15) | text jazyka A od jiné ruky než 1 se stovkou lavic; v knize není |
 | jsou běhy `e` podle řady a lavice bez `e` vlevo v A jeden mechanismus (S8, S15) | jedna druhou nevysvětluje; rozhodl by postup, který v A napíše obojí |
 | drží vazba řady na `e` i v B se `sh` na jeho místě (S8) | registrace laděná na jedné půlce B a souzená na druhé |
-| drží I380 na textu, který nikdo neviděl (S8) | čeká na jeho čtení f58r: jediné neviděné ověření (f58r je teď v ZL a je v jazyce A) |
+| drží I380 na textu, který nikdo neviděl (S8) | nečeká na nic od něj: f58r je v jeho čtení a změřené (p 0,044, opravené 0,107: slabé); neviděné je jen B (p 0,099); I380 zůstává s výhradou a nestaví se na něm |
 | sloupec s výsečí ±4 a celou čtvrtinou (S4) | míra, která srovnává jen rozdíly mezi stavy sousedních řádků a tím ruší velikost i překryv množin po ruce; nepostavená |
 | úzká podrodina z f66r na f49v (S4) | stránka se sloupcem a se silou na tuto podrodinu; f49v ji nemá (26 řádků) |
 | je krok znaku sloupce po řadě spojený se změnou mezi řádky (S11b) | stopa se s novým popisem nevrátila; rozhodlo by aspoň 53 až 62 dvojic sousedních řádků se znakem na řadě, f66r jich má pod 30 |
