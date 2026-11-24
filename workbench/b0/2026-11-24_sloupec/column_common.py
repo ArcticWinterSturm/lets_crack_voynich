@@ -183,11 +183,13 @@ def items_at(ring: int, frame_angle: float) -> tuple[tuple[int, int], ...]:
 
 @functools.cache
 def ray_items(
-    layout: str, places: tuple[int | None, ...], rings: tuple[int, ...] = OUTPUT_RINGS
+    layout: str, places: tuple[int | None, ...], rings: tuple[int, ...] = OUTPUT_RINGS, window: str = "ray"
 ) -> frozenset[tuple[int, int]]:
     """
-    What lies on the rays of the beaks of every turning disc of a layout, its beak on a place of the row (None = the
-    drawn position, turn 0): on every ring of `rings` the item(s) at the ray in that ring's frame.
+    What lies by the beaks of every turning disc of a layout, its beak on a place of the row (None = the drawn
+    position, turn 0): on every ring of `rings` the item(s) at the ray of the beak in that ring's frame, and with a
+    window (WINDOWS) also at the middles of the places of the row around the place the beak points at (+-1, +-2, +-4
+    places, or the whole quarter of that place).
     """
     discs = LAYOUTS[layout]
     deltas = {ring: 0.0 for ring in (1, 2, 3, 4)}
@@ -197,10 +199,32 @@ def ray_items(
 
     found: set[tuple[int, int]] = set()
     for disc in discs:
-        angle = thread.beak_tip(beak_ring(disc)) + deltas[disc[0]]
-        for ring in rings:
-            found.update(items_at(ring, round((angle - deltas[ring]) % 360, 3)))
+        tip = thread.beak_tip(beak_ring(disc)) + deltas[disc[0]]
+        for angle in (tip, *window_angles(tip, window)):
+            for ring in rings:
+                found.update(items_at(ring, round((angle - deltas[ring]) % 360, 3)))
     return frozenset(found)
+
+
+WINDOWS = ("ray", "1", "2", "4", "quarter")
+
+
+def window_angles(tip: float, window: str) -> tuple[float, ...]:
+    """The middles of the places of the row in a window around the place a beak at `tip` points at (the row stands)."""
+    if window == "ray":
+        return ()
+    centre = thread.point_at(wheel_data.ROW_RING, tip % 360).place
+    if window == "quarter":
+        chosen = range(17 * (centre // 17), 17 * (centre // 17) + 17)
+    else:
+        chosen = range(centre - int(window), centre + int(window) + 1)
+    return tuple(row_middle(place % wheel_data.ROW_ITEMS) for place in chosen)
+
+
+@functools.cache
+def row_middle(place: int) -> float:
+    item = wheel_data.row()[place]
+    return (item.start + ((item.end - item.start) % 360) / 2) % 360
 
 
 @functools.cache
