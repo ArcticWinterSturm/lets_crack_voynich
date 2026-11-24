@@ -8,12 +8,12 @@ otazka = "Drží vysoký znak (běh `e`, volbu, `ch`/`sh`) celý odstavec, daný
 mira = "dvě slova d slov od sebe (d 1 až 30): shoda nad shodou vlastní stránky dvojice v jednom odstavci minus přes hranici odstavce při stejném d (míra line_unit), s vynechanými prvními 1, 2, 3, 5 slovy odstavce a s vynechaným celým prvním řádkem; shoda se slovy prvního řádku podle vzdálenosti od začátku odstavce; vzájemná informace rysu začátku (první jednotka, první slovo, mod prvního řádku) a modu zbytku odstavce"
 nula = "shoda vlastní stránky dvojice; začátky odstavců rozdané mezi odstavce téže stránky a téže ruky (200 losů)"
 kontrola = "na slovech ZL rozdaných ve stránce, po 5 zasazeních: nastavení odstavce dané znakem začátku a držené (síla 0,3 / 0,5: hranice 5 z 5 a 5 z 5, začátek 5 z 5 a 5 z 5), totéž s driftem uvnitř (hranice 5 / 5, začátek 1 a 3 z 5), drift po slovech bez ohledu na odstavec (hranice 0 a 1 z 5, začátek 0 a 0 z 5); hlavička (jen první slovo odstavce `p`/`f`) zmizí po vynechání prvního slova (+0,020 → −0,001), držené nastavení zůstane i bez prvního řádku (+0,085, z +22)"
-skript = "workbench/b0/2026-11-24_meze/meze_paragraph_unit.py"
+skript = "workbench/b0/2026-11-24_meze/meze_paragraph_unit.py; meze_first_line_map.py (první řádek přemapovaný)"
 commit = "viz git log"
 verdikt = "(0)/(1) ne: odstavec není jednotka nastavení, předěl vysokého znaku na hranici odstavce je celý v prvním řádku odstavce (hlavička), bez něj zmizí; (2) ne pro první znak a první slovo, slabé ano jen pro mod běhu `e` prvního řádku → zbytek (drift úseku, ne nastavení); (5) za hlavičkou zbude jen slabá hranice obsahu (volba, `ch`/`sh`, první jednotka, celé slovo), ne nastavení"
 vysledek = "ZL v odstavci minus přes hranici, vysoký znak: všechna slova +0,0385 (z +15,1), bez 1 / 2 / 3 / 5 prvních slov +0,029 / +0,031 / +0,032 / +0,032, bez prvního řádku +0,0004 (z +0,1; bez krajních slov řádku +0,003, z +0,6); A +0,015 (z +1,8), B −0,005; začátek → zbytek: první jednotka z −0,4, první slovo +0,4, mod vysokého znaku prvního řádku +1,2 nad stránkou, mod běhu prvního řádku → běh zbytku +5,5 (B +4,1, ruka 3 +5,4, ostatní ≤ 1,4); bez prvního řádku hranice: vysoký znak +0,000, běh −0,005, volba +0,016 (z +4,5), `ch`/`sh` +0,011 (z +5,6), první jednotka +0,004 (z +3,0), celé slovo +0,0009 (z +2,7)"
 fakta = []
-soubory = ["paragraph_unit_run.txt", "border_without_first_line_run.txt"]
+soubory = ["paragraph_unit_run.txt", "border_without_first_line_run.txt", "first_line_map_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree meze_1124), 24. 11. 2026"
 ```
@@ -92,4 +92,70 @@ Odstavce začínající `t` (`tocpheey`, `todeeey`) mají víc `t` ve zbytku jen
 
 **Nová hypotéza z anomálie.** Předěl nedělá ani první slovo, ani celý odstavec, ale právě první řádek. Ten se od zbytku liší ve vysokém znaku (`p`/`f`, I255), volbě a `ch`/`sh`. Hypotéza: první řádek odstavce je tentýž druh textu, psaný s jinou sadou vysokých znaků (`p` za `k`, `f` za `t`), ne jiný obsah. Zkouška: v prvních řádcích přemapovat `p`→`k` a `f`→`t` (lavice podle svých) a změřit, zda hranice vysokého znaku zmizí a zda typy slov prvního řádku začnou stát i ve zbytku odstavce častěji než bez přemapování; kontrola tímtéž přemapováním na řádcích uprostřed odstavce.
 
-**Soubory.** `paragraph_unit_run.txt` (registrace, body 0 až 4, kontroly), `border_without_first_line_run.txt` (bod 5 bez prvního řádku). Run from data/: `PYTHONPATH=../scripts python3 ../workbench/b0/2026-11-24_meze/meze_paragraph_unit.py`, jedno vlákno, ~6 min.
+## První řádek odstavce = tentýž text psaný s `p` za `k` a `f` za `t`? (poslední krok)
+
+Hypotéza subagentky z oddílu výš. Registrováno `box.control` před měřením (`first_line_map_run.txt`, hlavička). Výpis je druhý běh: v prvním měla kontrola uprostřed odstavce chybu (slovník obsahoval vlastní řádek slova, „před“ vyšlo 1,000); po opravě jsem pustila znovu s nezměněným pravidlem i předpovědí, registrace je proto z druhého běhu (06:15:59 UTC), čísla prvních řádků a zasazených kontrol se nezměnila.
+
+**Co už o tom je:**
+- I255 (`p`/`f` nese celý první řádek odstavce: 39,5 na tisíc jednotek proti 3,0 jinde);
+- I392 (volba `f`/`p` jde s rukou a jazykem);
+- `remotefox/remotefox_abeceda.md` ř. 139 („v prvním řádku odstavce píše kniha `p`/`f` tam, kde jinde `k`/`t`“).
+
+Přemapování a to, co po něm zbude, nikdo neměřil. Tady se `p`→`k`, `f`→`t` (lavice `cph`→`ckh`, `cfh`→`cth`) v prvních řádcích provede a měří se předěl, slovník a rozdělení vysokého znaku. Osy: `p`→`t`, `f`→`k`; lavice nechané.
+
+**Kontroly napřed.** Každý první řádek odstavce nahrazen běžným řádkem a v něm `k`→`p`, `t`→`f` (síla 0,8):
+- (ii) řádkem téže stránky (tentýž text s `p`/`f`);
+- (iii) řádkem stránky jiné ruky (jiný obsah s `p`/`f`).
+
+Po zpětném `p`→`k`, `f`→`t`:
+
+| | předěl | slova knihy | slova zbytku stránky | slova zbytku odstavce |
+|---|---|---|---|---|
+| (ii) běžný řádek téže stránky | +0,073 → −0,002 (z −0,8) | 0,230 → 0,986 | 0,039 → **0,967** | 0,011 → 0,316 |
+| (iii) řádek cizí ruky | +0,065 → +0,013 (z +4,6) | 0,252 → 0,987 | 0,004 → **0,125** | 0,000 → 0,029 |
+| **rukopis ZL** | +0,0385 → +0,0002 (z +0,1) | 0,302 → 0,552 | 0,015 → **0,099** | 0,002 → 0,037 |
+
+- Kontrola oddělí „tentýž text“ od „jiného obsahu“ podílem slov vlastní stránky: 0,97 proti 0,13.
+- Druhá registrovaná kontrola neprošla: totéž přemapování na slovech s `p`/`f` uprostřed odstavce zvedne podíl slov knihy taky (0,451 → 0,674, +0,223, skoro jako v prvních řádcích +0,250). Zisk slov knihy je proto nediagnostický (slova s `k` jsou prostě častá) a nečtu ho.
+
+**(1) Rukopis** (ZL; osy vedle):
+- (a) Předěl zmizí s `p`→`k`, `f`→`t` (+0,0385 → +0,0002, z +0,1). S `p`→`t`, `f`→`k` jen zčásti (+0,013, z +5,1); s nechanými lavicemi +0,004 (z +1,5).
+- (c) Rozdělení vysokého znaku prvních řádků proti zbytku: celková variační vzdálenost 0,318 → 0,027 (`p`→`k`, `f`→`t`), 0,230 (`p`→`t`, `f`→`k`).
+- (b) Slova vlastní stránky ale přemapováním skoro nepřibudou: 0,015 → 0,099 (`p`→`t`, `f`→`k` 0,103). To je úroveň řádku cizí ruky (0,125), ne přemapovaného řádku téže stránky (0,967).
+- A a B: v B předěl zmizí (−0,003, z −1,2), v A zbude +0,016 (z +2,8) s kteroukoli osou; ruka 1 +0,015, ruce 2 a 3 ≈ 0.
+
+**Verdikt: ne pro „tentýž text“, platí pro „`p`/`f` místo `k`/`t` v četnostech“.** Ne s kontrolou. První řádek odstavce píše `p` a `f` přesně v poměru, v jakém zbytek píše `k` a `t` (po přemapování předěl i rozdíl rozdělení zmizí). Jeho slova se ale po přemapování stanou slovy vlastní stránky jen v 10 % (přemapovaný běžný řádek téže stránky 97 %), jako řádek z jiné stránky. První řádek tedy není tentýž text stránky s vyměněnými písmeny, je to jiný obsah psaný s `p`/`f`. Meze: podíl slov stránky závisí na velikosti slovníku stránky; kontrola (iii) bere cizí ruku, ne „jiný druh textu“ obecně.
+
+**(3) Co zbude po přemapování** (první řádek proti druhému řádku odstavce, ZL):
+- délka slova 4,21 proti 3,78 jednotky (A 3,93 / 3,57, B 4,36 / 3,90);
+- slov s `ch`/`sh` 0,466 proti 0,389;
+- první slovo začíná po přemapování `k` (0,55) nebo `t` (0,27) proti `d o y s` druhého řádku: na místě znaku navíc stojí sám vysoký znak;
+- `-m` na konci 0,183 proti 0,195 (žádný rozdíl);
+- volba před vysokým znakem u druhého slova podobná.
+
+„Jiný režim“ prvního řádku je tedy nad `p`/`f`: delší slova, víc `ch`/`sh` a první slovo začínající vysokým znakem místo `d`/`o`/`y`/`s`.
+
+**(4) A proti B a po rukách** (podíl slov s `p` / `f` v prvních řádcích, která jsou slovy knihy): s `p` jak stojí 0,339, `p`→`k` 0,543, `p`→`t` 0,561; s `f` jak stojí 0,152, `f`→`t` 0,562, `f`→`k` 0,590. A: `f`→`t` 0,529, `f`→`k` 0,588; B: 0,572 / 0,591. Ruce stejně. Slovník `k` od `t` nerozliší (s oběma se slova stanou slovy knihy stejně často), takže „v A `f`→`t`, v B ne“ tím rozhodnout nejde. Rozlišuje předěl: v B `p`→`k`, `f`→`t` (−0,003) jasně líp než `p`→`t`, `f`→`k` (+0,013); v A obě stejně (+0,016).
+
+**(5) f66r** (jeho čtení, před → po; slova, která se stanou slovy stránky nebo knihy):
+
+| odstavec | před | po | nová slova stránky / knihy |
+|---|---|---|---|
+| `f66r.50` | `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals` | `kdaiin oteedy okchedy chak chetchy shddy ykches cholkchd okedals` | `okchedy`, `chetchy` (kniha) |
+| `f66r.57` | `tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd` | `tockheey … qokaiin …` | `qokaiin` (kniha) |
+| `f66r.63` | `pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram` | `kchot sholtosdaiin … tchedys … otaram` | `otaram` (kniha) |
+| `f66r.67` | `psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair` | `ksheody cthol shotol …` | `ksheody`, `cthol`, `shotol` (kniha) |
+| `f66r.70` | `todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly` | `… shekeety …` | žádné |
+
+Žádné přemapované slovo se nestane slovem zbytku f66r; sedm se stane slovy knihy.
+
+**Osy rozhodnuté mnou:**
+- dvojí mapa (`p`→`k`, `f`→`t` / `p`→`t`, `f`→`k`) a lavice s ní i bez ní;
+- slovník knihy = slova mimo první řádky odstavců;
+- síla zasazení 0,8;
+- cizí obsah = řádek stránky jiné ruky;
+- „zbude“ měřeno proti druhému řádku odstavce.
+
+**Nová hypotéza z anomálie.** Přemapovaný první řádek má vlastní stránku za slovník stejně málo jako řádek z cizí ruky, má delší slova, víc `ch`/`sh` a začíná vysokým znakem. Vypadá jako nadpis: jméno nebo popisek věci, ne pokračování textu stránky. Zkouška: jsou přemapovaná slova prvních řádků častěji slovy popisků (lokusy `L`, popisky rostlin a postav) než slova běžných řádků, proti řádkům cizí ruky jako nule?
+
+**Soubory.** `paragraph_unit_run.txt` (registrace, body 0 až 4, kontroly), `border_without_first_line_run.txt` (bod 5 bez prvního řádku), `first_line_map_run.txt` (registrace, první řádek přemapovaný). Run from data/: `PYTHONPATH=../scripts python3 ../workbench/b0/2026-11-24_meze/meze_paragraph_unit.py`, jedno vlákno, ~6 min.

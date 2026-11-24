@@ -1,0 +1,141 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: first_line_map
+registered 2026-11-24T06:15:59Z before any measurement; rule sha256 48726590bb14c38b924a26589503200eefcfe5f2dee9e0c757d91e042327a381
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.mapped_share",
+ "measure sha256": "2a99f7900de2358ede90e8db6fe65007abf7bb2ba712e965cfb8406c30a95682",
+ "name": "first_line_map",
+ "plant": null,
+ "rule": {
+  "changes": "the border is paragraph_unit's measure",
+  "checks": [
+   {
+    "candidates": [
+     "plant own page"
+    ],
+    "condition": "|z| < 3",
+    "name": "plant ordinary line, border gone",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "middle lines"
+    ],
+    "condition": "gain <= 0",
+    "name": "middle lines, no gain",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "(a) p>k f>t takes away most of the border (+0.0385 to under +0.015) and p>t f>k less.\n(b) the first lines' words with p / f become words of the book outside the first lines more often after p>k f>t than\n    before (most of them are not book words before), and more than under p>t f>k; the same mapping on the other lines\n    does not raise their share.\n(c) the first lines' gallows shares come near the rest's after the mapping.\n(ii) the plant of an ordinary line written with p / f loses its border and gains its page's words; (iii) gains the book's\n    words, not its page's.\n(3) after the mapping the first line is still longer in units a word and starts with an extra sign more often.\n(4) in A f>t maps to book words more often than in B.",
+  "show": [
+   "value",
+   "z"
+  ]
+ },
+ "script": "meze_first_line_map.py",
+ "script sha256": "f06a904147ae61249f636e6c47c9fb0053dadb9272ed68b63e07a1522748106f",
+ "seed": 20261124,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) p>k f>t takes away most of the border (+0.0385 to under +0.015) and p>t f>k less.
+  (b) the first lines' words with p / f become words of the book outside the first lines more often after p>k f>t than
+      before (most of them are not book words before), and more than under p>t f>k; the same mapping on the other lines
+      does not raise their share.
+  (c) the first lines' gallows shares come near the rest's after the mapping.
+  (ii) the plant of an ordinary line written with p / f loses its border and gains its page's words; (iii) gains the book's
+      words, not its page's.
+  (3) after the mapping the first line is still longer in units a word and starts with an extra sign more often.
+  (4) in A f>t maps to book words more often than in B.
+changes of the tool after an earlier look (known before this run):
+  the border is paragraph_unit's measure
+
+(2) controls first
+  plant: an ordinary line of its own page with p / f: border +0.0731 (z +27.0); first lines against the rest: gallows total variation 0.772, runs 0.018
+    p>k f>t                border -0.0023 (z -0.8); gallows total variation 0.027; the 2438 words with p / f, book words 0.230 -> 0.986, of the rest of the page 0.039 -> 0.967, of the rest of the paragraph 0.011 -> 0.316
+    p>t f>k                border +0.0241 (z +8.5); gallows total variation 0.223; the 2438 words with p / f, book words 0.230 -> 0.807, of the rest of the page 0.039 -> 0.283, of the rest of the paragraph 0.011 -> 0.086
+    p>k f>t, benches kept  border +0.0068 (z +2.4); gallows total variation 0.054; the 2438 words with p / f, book words 0.230 -> 0.929, of the rest of the page 0.039 -> 0.879, of the rest of the paragraph 0.011 -> 0.288
+  plant: a line of another hand's page with p / f: border +0.0648 (z +23.9); first lines against the rest: gallows total variation 0.785, runs 0.031
+    p>k f>t                border +0.0130 (z +4.6); gallows total variation 0.027; the 2415 words with p / f, book words 0.252 -> 0.987, of the rest of the page 0.004 -> 0.125, of the rest of the paragraph 0.000 -> 0.029
+    p>t f>k                border +0.0135 (z +4.8); gallows total variation 0.223; the 2415 words with p / f, book words 0.252 -> 0.787, of the rest of the page 0.004 -> 0.115, of the rest of the paragraph 0.000 -> 0.029
+    p>k f>t, benches kept  border +0.0232 (z +8.2); gallows total variation 0.084; the 2415 words with p / f, book words 0.252 -> 0.912, of the rest of the page 0.004 -> 0.116, of the rest of the paragraph 0.000 -> 0.024
+  middle lines of ZL, the same mapping:
+    p>k f>t                the 368 words with p / f of the other lines, book words 0.451 -> 0.674 (gain +0.223)
+    p>t f>k                the 368 words with p / f of the other lines, book words 0.451 -> 0.693 (gain +0.242)
+    p>k f>t, benches kept  the 368 words with p / f of the other lines, book words 0.451 -> 0.617 (gain +0.166)
+    beside: the first lines under p>k f>t 0.302 -> 0.552 (gain +0.250)
+
+(1) the first lines of ZL mapped
+  ZL all: border +0.0385 (z +15.1); first lines against the rest: gallows total variation 0.318, runs 0.106
+    p>k f>t                border +0.0002 (z +0.1); gallows total variation 0.027; the 1521 words with p / f, book words 0.302 -> 0.552, of the rest of the page 0.015 -> 0.099, of the rest of the paragraph 0.002 -> 0.037
+    p>t f>k                border +0.0130 (z +5.1); gallows total variation 0.230; the 1521 words with p / f, book words 0.302 -> 0.571, of the rest of the page 0.015 -> 0.103, of the rest of the paragraph 0.002 -> 0.028
+    p>k f>t, benches kept  border +0.0039 (z +1.5); gallows total variation 0.021; the 1521 words with p / f, book words 0.302 -> 0.517, of the rest of the page 0.015 -> 0.088, of the rest of the paragraph 0.002 -> 0.035
+  ZL A: border +0.0261 (z +4.6); first lines against the rest: gallows total variation 0.381, runs 0.096
+    p>k f>t                border +0.0158 (z +2.8); gallows total variation 0.027; the 430 words with p / f, book words 0.247 -> 0.553, of the rest of the page 0.005 -> 0.091, of the rest of the paragraph 0.002 -> 0.042
+    p>t f>k                border +0.0160 (z +2.8); gallows total variation 0.236; the 430 words with p / f, book words 0.247 -> 0.565, of the rest of the page 0.005 -> 0.109, of the rest of the paragraph 0.002 -> 0.053
+    p>k f>t, benches kept  border +0.0189 (z +3.3); gallows total variation 0.056; the 430 words with p / f, book words 0.247 -> 0.488, of the rest of the page 0.005 -> 0.077, of the rest of the paragraph 0.002 -> 0.037
+  ZL B: border +0.0432 (z +15.0); first lines against the rest: gallows total variation 0.302, runs 0.123
+    p>k f>t                border -0.0034 (z -1.2); gallows total variation 0.028; the 1069 words with p / f, book words 0.326 -> 0.550, of the rest of the page 0.020 -> 0.102, of the rest of the paragraph 0.002 -> 0.035
+    p>t f>k                border +0.0130 (z +4.5); gallows total variation 0.235; the 1069 words with p / f, book words 0.326 -> 0.573, of the rest of the page 0.020 -> 0.101, of the rest of the paragraph 0.002 -> 0.018
+    p>k f>t, benches kept  border +0.0005 (z +0.2); gallows total variation 0.022; the 1069 words with p / f, book words 0.326 -> 0.527, of the rest of the page 0.020 -> 0.093, of the rest of the paragraph 0.002 -> 0.033
+  ZL hand 1: border +0.0175 (z +3.0); first lines against the rest: gallows total variation 0.376, runs 0.098
+    p>k f>t                border +0.0153 (z +2.6); gallows total variation 0.025; the 404 words with p / f, book words 0.250 -> 0.562, of the rest of the page 0.005 -> 0.089, of the rest of the paragraph 0.002 -> 0.042
+    p>t f>k                border +0.0138 (z +2.3); gallows total variation 0.234; the 404 words with p / f, book words 0.250 -> 0.569, of the rest of the page 0.005 -> 0.101, of the rest of the paragraph 0.002 -> 0.045
+    p>k f>t, benches kept  border +0.0186 (z +3.1); gallows total variation 0.062; the 404 words with p / f, book words 0.250 -> 0.493, of the rest of the page 0.005 -> 0.074, of the rest of the paragraph 0.002 -> 0.037
+  ZL hand 2: border +0.0674 (z +13.7); first lines against the rest: gallows total variation 0.362, runs 0.117
+    p>k f>t                border +0.0037 (z +0.8); gallows total variation 0.031; the 374 words with p / f, book words 0.326 -> 0.596, of the rest of the page 0.029 -> 0.096, of the rest of the paragraph 0.003 -> 0.051
+    p>t f>k                border +0.0221 (z +4.4); gallows total variation 0.222; the 374 words with p / f, book words 0.326 -> 0.607, of the rest of the page 0.029 -> 0.115, of the rest of the paragraph 0.003 -> 0.021
+    p>k f>t, benches kept  border +0.0113 (z +2.3); gallows total variation 0.005; the 374 words with p / f, book words 0.326 -> 0.559, of the rest of the page 0.029 -> 0.080, of the rest of the paragraph 0.003 -> 0.045
+  ZL hand 3: border +0.0403 (z +10.8); first lines against the rest: gallows total variation 0.273, runs 0.119
+    p>k f>t                border -0.0039 (z -1.0); gallows total variation 0.039; the 642 words with p / f, book words 0.326 -> 0.517, of the rest of the page 0.016 -> 0.112, of the rest of the paragraph 0.002 -> 0.031
+    p>t f>k                border +0.0139 (z +3.7); gallows total variation 0.243; the 642 words with p / f, book words 0.326 -> 0.544, of the rest of the page 0.016 -> 0.103, of the rest of the paragraph 0.002 -> 0.020
+    p>k f>t, benches kept  border -0.0023 (z -0.6); gallows total variation 0.035; the 642 words with p / f, book words 0.326 -> 0.502, of the rest of the page 0.016 -> 0.106, of the rest of the paragraph 0.002 -> 0.031
+
+(3) what is left: the first line against the second line of the paragraph, after p>k f>t
+  ZL all:
+    first  line (750): units a word 4.21, words 9.3, the last word ends in m 0.183, words with ch / sh 0.466; first units of its first word k 0.55 t 0.27 o 0.04 q 0.04 d 0.02 y 0.02 e 0.02; prefix of its second word o 0.26 qo 0.23 - 0.18 ol 0.05 y 0.04
+    second line (742): units a word 3.78, words 9.7, the last word ends in m 0.195, words with ch / sh 0.389; first units of its first word d 0.26 o 0.23 y 0.20 s 0.11 q 0.06 t 0.04 ch 0.03; prefix of its second word qo 0.24 o 0.23 - 0.22 y 0.08 cho 0.04
+  ZL A:
+    first  line (234): units a word 3.93, words 8.3, the last word ends in m 0.107, words with ch / sh 0.528; first units of its first word k 0.52 t 0.31 e 0.04 q 0.04 o 0.03 ? 0.02 y 0.01; prefix of its second word - 0.30 o 0.20 qo 0.14 cho 0.10 sho 0.07
+    second line (234): units a word 3.57, words 8.9, the last word ends in m 0.154, words with ch / sh 0.435; first units of its first word d 0.31 o 0.22 y 0.20 s 0.08 q 0.06 ch 0.05 sh 0.03; prefix of its second word - 0.34 o 0.23 qo 0.17 y 0.09 cho 0.07
+  ZL B:
+    first  line (488): units a word 4.36, words 10.0, the last word ends in m 0.221, words with ch / sh 0.447; first units of its first word k 0.59 t 0.25 q 0.04 o 0.04 s 0.02 d 0.02 y 0.01; prefix of its second word o 0.28 qo 0.27 - 0.14 ol 0.07 l 0.04
+    second line (480): units a word 3.90, words 10.4, the last word ends in m 0.217, words with ch / sh 0.373; first units of its first word o 0.25 d 0.22 y 0.21 s 0.11 q 0.06 t 0.06 sh 0.03; prefix of its second word qo 0.30 o 0.22 - 0.15 y 0.08 l 0.05
+
+(4) by language and hand: the share of words with p and with f that are book words under each mapping
+  ZL all: words with p (1211): as they are 0.339, p>k 0.543, p>t 0.561; words with f (322): as they are 0.152, f>t 0.562, f>k 0.590
+  ZL A: words with p (332): as they are 0.286, p>k 0.554, p>t 0.551; words with f (102): as they are 0.108, f>t 0.529, f>k 0.588
+  ZL B: words with p (862): as they are 0.360, p>k 0.539, p>t 0.564; words with f (215): as they are 0.177, f>t 0.572, f>k 0.591
+  ZL hand 1: words with p (313): as they are 0.288, p>k 0.562, p>t 0.559; words with f (95): as they are 0.116, f>t 0.537, f>k 0.579
+  ZL hand 2: words with p (288): as they are 0.378, p>k 0.587, p>t 0.597; words with f (88): as they are 0.148, f>t 0.614, f>k 0.625
+  ZL hand 3: words with p (534): as they are 0.354, p>k 0.511, p>t 0.532; words with f (111): as they are 0.180, f>t 0.532, f>k 0.586
+
+(5) f66r
+  f66r.50  before: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+           after:  kdaiin oteedy okchedy chak chetchy shddy ykches cholkchd okedals
+           become words of the page / book: okchedy (book), chetchy (book)
+  f66r.57  before: tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+           after:  tockheey dol kaody qokeody qokshy qokaiin dair yko das okyd
+           become words of the page / book: qokaiin (book)
+  f66r.63  before: pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram
+           after:  kchot sholtosdaiin qotar otalor tchedys chedy dar odair otaram
+           become words of the page / book: otaram (book)
+  f66r.67  before: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+           after:  ksheody cthol shotol okeody qokaldy ytarody shedy shedy dair
+           become words of the page / book: ksheody (book), cthol (book), shotol (book)
+  f66r.70  before: todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+           after:  todeeey keody chdy keody shedy shekeety chdy sheol shol kedy daly
+           become words of the page / book: none
