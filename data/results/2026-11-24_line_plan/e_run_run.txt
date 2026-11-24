@@ -1,0 +1,33 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+e_run: the run of e after the first k / t of a word; null draws 200; seed 20261124
+Prediction (written before the run):
+  (1) the first word has more runs of 2+ than the inner words, by about +0.10 to +0.15 (A and B), over the
+      shuffled lines by z >= 3; the lines broken elsewhere lose it.
+  (2) without the first word the run does not fall along the line: slope within +-0.05, z under 2 (the agent's
+      guess: the first word is special, the rest flat).
+  (3) with no slope there is nothing to place: short / long undecided.
+  f66r: 32 lines, about 20 first words with k / t; no association is expected to stand (eta squared within the
+      dealt signs' range).
+  ZL: 14113 words; first - inner -0.021 (shuffled -0.028 +- 0.008, z +0.8); slope without the first word -0.102 (shuffled -0.001 +- 0.010, z -9.7)
+      share of runs 2+ by place 1 .. 8+ (words): 0.18 (1923) 0.22 (1561) 0.20 (1836) 0.19 (1711) 0.17 (1512) 0.19 (1271) 0.19 (1107) 0.18 (3192)
+      mean run by place: 0.49 0.65 0.59 0.58 0.54 0.57 0.57 0.54
+      inner words of parts of 5+: slope a word short -0.0124 long -0.0099, short / long +1.25; planted (slope 0.2) abs +0.98 [+0.82 +1.16], rel +1.47 [+1.17 +1.88]
+  ZL, lines broken elsewhere: 14113 words; first - inner -0.024 (shuffled -0.025 +- 0.009, z +0.1); slope without the first word -0.014 (shuffled +0.001 +- 0.010, z -1.5)
+  ZL, Currier A: 3799 words; first - inner -0.029 (shuffled -0.025 +- 0.011, z -0.4); slope without the first word -0.060 (shuffled -0.002 +- 0.015, z -4.0)
+      share of runs 2+ by place 1 .. 8+ (words): 0.09 (844) 0.14 (533) 0.09 (585) 0.08 (480) 0.10 (402) 0.08 (295) 0.07 (202) 0.16 (458)
+      mean run by place: 0.28 0.43 0.34 0.32 0.37 0.30 0.29 0.54
+      inner words of parts of 5+: slope a word short -0.0197 long -0.0039, short / long +5.05; planted (slope 0.2) abs +1.00 [+0.67 +1.25], rel +2.27 [+1.49 +3.60]
+  ZL, Currier A, lines broken elsewhere: 3799 words; first - inner -0.025 (shuffled -0.009 +- 0.012, z -1.3); slope without the first word -0.009 (shuffled +0.000 +- 0.013, z -0.7)
+  ZL, Currier B: 10120 words; first - inner +0.029 (shuffled -0.007 +- 0.014, z +2.5); slope without the first word -0.115 (shuffled -0.001 +- 0.013, z -8.6)
+      share of runs 2+ by place 1 .. 8+ (words): 0.26 (1031) 0.27 (998) 0.25 (1227) 0.23 (1212) 0.20 (1093) 0.23 (965) 0.22 (892) 0.18 (2702)
+      mean run by place: 0.66 0.76 0.71 0.68 0.61 0.65 0.64 0.55
+      inner words of parts of 5+: slope a word short -0.0114 long -0.0114, short / long +1.01; planted (slope 0.2) abs +0.99 [+0.81 +1.20], rel +1.41 [+1.14 +1.78]
+  ZL, Currier B, lines broken elsewhere: 10120 words; first - inner -0.008 (shuffled -0.012 +- 0.012, z +0.3); slope without the first word -0.006 (shuffled -0.000 +- 0.012, z -0.4)
+  his four pages: 464 words; first - inner -0.004 (shuffled -0.002 +- 0.040, z -0.1); slope without the first word -0.083 (shuffled -0.004 +- 0.043, z -1.8)
+      share of runs 2+ by place 1 .. 8+ (words): 0.09 (64) 0.21 (53) 0.07 (55) 0.08 (64) 0.07 (42) 0.12 (41) 0.05 (40) 0.07 (105)
+      mean run by place: 0.34 0.64 0.36 0.39 0.36 0.39 0.28 0.32
+      inner words of parts of 5+: slope a word short -0.0163 long +0.0007, short / long -23.03; planted (slope 0.2) abs +0.91 [+0.43 +3.07], rel +1.10 [+0.29 +3.14]
+  his four pages, lines broken elsewhere: 464 words; first - inner -0.040 (shuffled +0.009 +- 0.036, z -1.4); slope without the first word -0.045 (shuffled -0.001 +- 0.043, z -1.0)
+  f66r: 10 first words with k / t paired with the column sign of the same order: f66r.52 ykshedy (s) 0, f66r.54 qokeeody (y) 2, f66r.55 ykeeody (d) 2, f66r.57 tocpheey (f) 0, f66r.59 qocheky (x) 0, f66r.61 qokchey (d) 0, f66r.64 dalcheeeky (f) 0, f66r.69 tosheo (f) 0, f66r.70 todeeey (c) 0, f66r.75 tcheo (r) 0
+    the run by sign: f 0.00 (3), d 1.00 (2), s 0.00 (1), y 2.00 (1), x 0.00 (1), c 0.00 (1), r 0.00 (1)
+    eta squared 0.688; signs dealt anew 0.663 +- 0.227, as high or higher in 0.452 of 2000
