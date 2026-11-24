@@ -1,0 +1,35 @@
+q1 done, 0 so far, 25 s
+q2 done, 0 so far, 36 s
+q3 done, 0 so far, 44 s
+q4 done, 4309 so far, 55 s
+const/const/const next: 92 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 5/8, line 6 1/8: q4 r3.18.first2.1 | r4.33.first2.3 | r3.18.dropfirst3.4
+   best, turn free a word: line 5 6/8, line 6 2/8: q4 r3.18.droplast2.1 | r3.18.last5.4 | r4.33.last2.3
+const/const/row next: 1022 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 6/8, line 6 2/8: q4 r3.18.droplast2.1 | r3.18.last5.4 | r4.33.lastrow.3
+   best, turn free a word: line 5 7/8, line 6 2/8: q4 r3.18.droplast2.1 | r3.18.last5.4 | r4.33.lastrow.3
+const/row/const next: 1192 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 5/8, line 6 2/8: q4 r3.18.droplast3.1 | r4.1.firstrow.3 | r3.18.dropfirst3.4
+   best, turn free a word: line 5 6/8, line 6 3/8: q4 r3.20.droplast3.1 | r4.7.firstrow.3 | r3.20.last4.4
+const/row/row next: 293 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 6/8, line 6 2/8: q4 r3.18.droplast3.1 | r4.1.firstrow.3 | r3.18.lastrow.4
+   best, turn free a word: line 5 7/8, line 6 2/8: q4 r3.18.droplast2.1 | r3.18.lastrow.4 | r4.33.lastrow.3
+const/row/row one: 40 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 4/8, line 6 2/8: q4 r3.18.first3.1 | r3.18.lastrow.4 | r3.18.lastrow.4
+   best, turn free a word: line 5 7/8, line 6 2/8: q4 r3.18.droplast2.1 | r3.18.lastrow.4 | r3.18.lastrow.4
+row/const/const next: 159 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 5/8, line 6 3/8: q4 r3.30.firstrow.1 | r3.30.last4.4 | r4.14.dropfirst3.3
+   best, turn free a word: line 5 7/8, line 6 3/8: q4 r3.30.firstrow.1 | r3.30.last4.4 | r4.14.dropfirst3.3
+row/const/row next: 505 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 6/8, line 6 3/8: q4 r3.18.firstrow.1 | r3.18.first3.4 | r4.33.lastrow.3
+   best, turn free a word: line 5 8/8, line 6 3/8: q4 r3.18.firstrow.1 | r4.1.first3.3 | r3.18.lastrow.4
+row/row/const next: 812 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 7/8, line 6 2/8: q4 r3.18.firstrow.1 | r4.1.firstrow.3 | r3.18.dropfirst3.4
+   best, turn free a word: line 5 8/8, line 6 2/8: q4 r3.18.firstrow.1 | r4.1.firstrow.3 | r3.18.dropfirst3.4
+row/row/row next: 174 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 8/8, line 6 2/8: q4 r3.18.firstrow.1 | r4.1.firstrow.3 | r3.18.lastrow.4
+   best, turn free a word: line 5 8/8, line 6 3/8: q4 r3.18.firstrow.1 | r4.1.firstrow.3 | r3.18.lastrow.4
+row/row/row one: 20 members write qokeeody and qokeody (turn free per word)
+   best, one turn a line: line 5 5/8, line 6 2/8: q4 r3.18.firstrow.1 | r3.18.lastrow.4 | r3.18.lastrow.4
+   best, turn free a word: line 5 7/8, line 6 2/8: q4 r3.18.firstrow.1 | r3.18.lastrow.4 | r3.18.lastrow.4
+55 s

@@ -206,6 +206,7 @@ UNLISTED = (f"{THREAD}{NEAR}22", f"{THREAD}22")
 BATCHES = tuple(batch for batch in (*MARKS_OF_BATCH, *STEPS_OF_BATCH, *TWO_BATCHES) if batch not in UNLISTED)
 KEPT = (f"{MARK}{NEAR}2", f"{MARK}2", f"{THREAD}{NEAR}11", f"{THREAD}11")
 MARK_KINDS = {"whole": cut.WHOLE, "head": dialing.HEAD, "tail": dialing.TAIL}
+CUT_KINDS = MARK_KINDS | {kind: kind for kind in (*dialing.BY_COUNT, *dialing.BY_ROW)}
 LETTER_DISCS = (3, 4)
 FAMILY = 0
 SHAPE = "shape"
@@ -505,8 +506,8 @@ class Cut:
             ValueError: Another shape, an unknown kind or a mark on the disc of the ring it cuts.
         """
         parts = name.split(".")
-        if len(parts) != 4 or parts[2] not in MARK_KINDS:
-            raise ValueError(f"a cut is r<ring>.<place>.<kind>.<ring>, kind one of {tuple(MARK_KINDS)}, not {name!r}")
+        if len(parts) != 4 or parts[2] not in CUT_KINDS:
+            raise ValueError(f"a cut is r<ring>.<place>.<kind>.<ring>, kind one of {tuple(CUT_KINDS)}, not {name!r}")
         one = cls(marker_of(f"{parts[0]}.{parts[1]}"), parts[2], int(parts[3]))
         disc = knife.disc_of(dialing.LAYOUT)
         if disc[one.marker.ring] == disc[one.ring]:
@@ -789,9 +790,12 @@ def role_cells(one: Cut, quarter: int, dial: knife.Marker, hold: knife.Marker, n
 
 @functools.cache
 def cut_table(blade: knife.Knife, kind: str, marker_dial: knife.Marker, ring_dial: knife.Marker | None, nearest: bool = False) -> np.ndarray:
-    """dialing.table by signs as piece ids of the universe, -1 where nothing is cut."""
+    """dialing.table (row_count_table for a count on the row) by signs as piece ids of the universe, -1 where nothing is cut."""
     rule = cut.Rule(cut.SIGN, cut.SKIP)
-    table = dialing.table(blade, MARK_KINDS[kind], rule, marker_dial, ring_dial, nearest)
+    if kind in dialing.BY_ROW:
+        table = dialing.row_count_table(blade, kind, rule, marker_dial, ring_dial, nearest)
+    else:
+        table = dialing.table(blade, CUT_KINDS[kind], rule, marker_dial, ring_dial, nearest)
     ids = piece_ids()
     missing = {piece for row in table for piece in row if piece is not None and piece not in ids}
     if missing:

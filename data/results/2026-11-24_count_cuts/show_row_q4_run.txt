@@ -1,0 +1,131 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+member r3.18|r4.1|Pr3.18.firstrow.1|Mr4.1.firstrow.3|Zr3.18.lastrow.4|q4
+a letter turns ring 3 until x r3:18 lies on its sign in quarter 4 of the row; v r4:1 holds ring 4 on one place a line; first letter firstrow of ring 1 under x r3:18, middle firstrow of ring 3 under v r4:1, last lastrow of ring 4 under x r3:18
+thread counterpart r3.18|r4.1|Pr3.18.head.1|Mr4.1.head.3|Zr3.18.tail.4|q4
+
+f66r.50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals  (-eody 0, -edy 2)
+  the hold v r4:1 on o of quarter 1: 1 of 9 words; the thread counterpart at its best turn 1
+  pdaiin: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  oteedy: not written (the thread does not write it); ot is written, nothing of Z then writes eedy
+  opchedy: not written (the thread does not write it); o is written, nothing of Z then writes pchedy
+  chap: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  chefchy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  shddy: 160 way(s); the thread writes it too
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on d of quarter 4; firstrow of dal r3:24; thread dal/l) + dy (Z: letter on 169v of quarter 4; lastrow of oteeody r4:32; thread eody)
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on r of quarter 4; firstrow of dal r3:24; thread al/da) + dy (Z: letter on 169v of quarter 4; lastrow of oteeody r4:32; thread eody)
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on v of quarter 4; firstrow of dal r3:24; thread too) + dy (Z: letter on 169v of quarter 4; lastrow of oteeody r4:32; thread eody)
+  ypches: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  cholpchd: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  okedals: not written (the thread does not write it); ok is written, nothing of Z then writes edals
+
+f66r.51: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd  (-eody 0, -edy 3)
+  the hold v r4:1 on x of quarter 1: 6 of 9 words; the thread counterpart at its best turn 3
+  sair: 2 way(s); the thread writes it too
+    s (P: letter on 172 of quarter 4; firstrow of saiin r1:50; thread too) + ai (M: letter on o of quarter 4; firstrow of aiin r3:27; thread aiin/n) + r (Z: letter on l of quarter 4; lastrow of teodar r4:29; thread too)
+    s (P: letter on 172 of quarter 4; firstrow of saiin r1:50; thread too) + ai (M: letter on o of quarter 4; firstrow of aiin r3:27; thread aiin/n) + r (Z: letter on d of quarter 4; lastrow of teodar r4:29; thread too)
+  shekey: 4 way(s); the thread does not write it
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + y (Z: letter on t of quarter 4; lastrow of sheky r4:31; thread ky)
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + y (Z: letter on s of quarter 4; lastrow of sheky r4:31; thread too)
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + y (Z: letter on e of quarter 4; lastrow of oteeody r4:32; thread dy)
+  qokeedar: not written (the thread does not write it); qok is written, nothing of Z then writes eedar
+  okal: 18 way(s); the thread writes it too
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + k (M: letter on s of quarter 4; firstrow of kedar r3:23; thread dar/ked) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + k (M: letter on 170 of quarter 4; firstrow of kedar r3:23; thread too) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+    o (P: letter on x of quarter 4; firstrow of okal r1:40; thread okal) + k (M: letter on s of quarter 4; firstrow of kedar r3:23; thread dar/ked) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+  okedy: 39 way(s); the thread does not write it
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on x of quarter 4; firstrow of okal r1:40; thread okal) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on k of quarter 4; firstrow of okal r1:41; thread oka) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+  qokeedy: not written (the thread does not write it); qok is written, nothing of Z then writes eedy
+  qokal: 9 way(s); the thread writes it too
+    qok (P: letter on r of quarter 4; firstrow of qokar r1:39; thread qokar) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + k (M: letter on s of quarter 4; firstrow of kedar r3:23; thread dar/ked) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + k (M: letter on 170 of quarter 4; firstrow of kedar r3:23; thread too) + al (Z: letter on k of quarter 4; lastrow of otodal r4:30; thread dal)
+  okedy: 39 way(s); the thread does not write it
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on x of quarter 4; firstrow of okal r1:40; thread okal) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on k of quarter 4; firstrow of okal r1:41; thread oka) + ke (M: letter on t of quarter 4; firstrow of kedar r3:23; thread ar/keda) + dy (Z: letter on y of quarter 4; lastrow of oteeody r4:32; thread ody)
+  qokshd: not written (the thread does not write it); qoksh is written, nothing of Z then writes d
+
+f66r.52: ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy  (-eody 0, -edy 2)
+  the hold v r4:1 on t of quarter 4: 1 of 9 words; the thread counterpart at its best turn 1
+  ykshedy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  chady: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  cthdy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  qokees: not written (the thread does not write it); qok is written, nothing of Z then writes ees
+  cheeo: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  okchody: 9 way(s); the thread writes it too
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + k (M: letter on y of quarter 4; firstrow of k r3:16; thread too) + ch (M: letter on s of quarter 4; firstrow of chety r3:17; thread chety/y) + ody (Z: letter on o of quarter 4; lastrow of oteeody r4:32; thread too)
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + k (M: letter on y of quarter 4; firstrow of k r3:16; thread too) + ch (M: letter on 170 of quarter 4; firstrow of chety r3:17; thread chet/ty) + ody (Z: letter on o of quarter 4; lastrow of oteeody r4:32; thread too)
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + k (M: letter on y of quarter 4; firstrow of k r3:16; thread too) + ch (M: letter on 171 of quarter 4; firstrow of chety r3:17; thread too) + ody (Z: letter on o of quarter 4; lastrow of oteeody r4:32; thread too)
+  chekeey: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  chedy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  chckhy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+
+f66r.53: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar  (-eody 0, -edy 2)
+  the hold v r4:1 on v of quarter 2: 4 of 10 words; the thread counterpart at its best turn 5
+  shdy: 12 way(s); the thread writes it too
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on t of quarter 4; firstrow of daiin r3:0; thread too) + y (Z: letter on r of quarter 4; lastrow of y r4:21; thread too)
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on t of quarter 4; firstrow of daiin r3:0; thread too) + y (Z: letter on s of quarter 4; lastrow of y r4:26; thread too)
+    sh (P: letter on 169v of quarter 4; firstrow of shkeal r1:45; thread too) + d (M: letter on y of quarter 4; firstrow of daro r3:29; thread aro/da) + y (Z: letter on r of quarter 4; lastrow of y r4:21; thread too)
+  qotedy: 6 way(s); the thread writes it too
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + d (M: letter on t of quarter 4; firstrow of daiin r3:0; thread too) + y (Z: letter on r of quarter 4; lastrow of y r4:21; thread too)
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + d (M: letter on t of quarter 4; firstrow of daiin r3:0; thread too) + y (Z: letter on s of quarter 4; lastrow of y r4:26; thread too)
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + d (M: letter on y of quarter 4; firstrow of daro r3:29; thread aro/da) + y (Z: letter on r of quarter 4; lastrow of y r4:21; thread too)
+  chdy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  chedy: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  qotedal: 2 way(s); the thread writes it too
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + da (M: letter on 169v of quarter 4; firstrow of daiin r3:0; thread daiin/n) + l (Z: letter on m of quarter 4; lastrow of l r4:23; thread too)
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + da (M: letter on 171 of quarter 4; firstrow of daro r3:29; thread daro/o) + l (Z: letter on m of quarter 4; lastrow of l r4:23; thread too)
+  chcpheor: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  ykady: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  dar: not written (the thread writes it too); d is written, nothing of Z then writes ar
+  qotey: 2 way(s); the thread writes it too
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + y (Z: letter on r of quarter 4; lastrow of y r4:21; thread too)
+    q (P: letter on l of quarter 4; firstrow of qokar r1:39; thread too) + ote (M: letter on m of quarter 4; firstrow of otey r3:1; thread otey/y) + y (Z: letter on s of quarter 4; lastrow of y r4:26; thread too)
+  kolar: not written (the thread does not write it); ko is written, nothing of Z then writes lar
+
+f66r.54: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary  (-eody 4, -edy 1)
+  the hold v r4:1 on v of quarter 1: 7 of 8 words; the thread counterpart at its best turn 4
+  qokeeody: 1 way(s); the thread writes it too
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+  qokeody: 3 way(s); the thread does not write it
+    qok (P: letter on r of quarter 4; firstrow of qokar r1:39; thread qokar) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + k (M: letter on t of quarter 4; firstrow of kedar r3:23; thread dar/ked) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + ody (Z: letter on 170 of quarter 4; lastrow of oteeody r4:32; thread teeody)
+  qokeody: 3 way(s); the thread does not write it
+    qok (P: letter on r of quarter 4; firstrow of qokar r1:39; thread qokar) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + k (M: letter on t of quarter 4; firstrow of kedar r3:23; thread dar/ked) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + ody (Z: letter on 170 of quarter 4; lastrow of oteeody r4:32; thread teeody)
+  qokar: 4 way(s); the thread writes it too
+    qok (P: letter on r of quarter 4; firstrow of qokar r1:39; thread qokar) + a (M: letter on o of quarter 4; firstrow of aiin r3:27; thread too) + r (Z: letter on o of quarter 4; lastrow of teodar r4:29; thread too)
+    qok (P: letter on r of quarter 4; firstrow of qokar r1:39; thread qokar) + a (M: letter on l of quarter 4; firstrow of aiin r3:27; thread too) + r (Z: letter on o of quarter 4; lastrow of teodar r4:29; thread too)
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + k (M: letter on t of quarter 4; firstrow of kedar r3:23; thread dar/ked) + a (M: letter on o of quarter 4; firstrow of aiin r3:27; thread too) + r (Z: letter on o of quarter 4; lastrow of teodar r4:29; thread too)
+  sheky: 4 way(s); the thread writes it too
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + ky (Z: letter on p of quarter 4; lastrow of sheky r4:31; thread sheky)
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + k (M: letter on t of quarter 4; firstrow of kedar r3:23; thread dar/ked) + y (Z: letter on 169v of quarter 4; lastrow of sheky r4:31; thread ky)
+    she (P: letter on e of quarter 4; firstrow of sher r1:49; thread sher) + k (M: letter on t of quarter 4; firstrow of kedar r3:23; thread dar/ked) + y (Z: letter on t of quarter 4; lastrow of sheky r4:31; thread too)
+  qokeeody: 1 way(s); the thread writes it too
+    qo (P: letter on d of quarter 4; firstrow of qokar r1:39; thread qoka) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + eody (Z: letter on s of quarter 4; lastrow of oteeody r4:32; thread oteeody)
+  okedy: 30 way(s); the thread does not write it
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + dy (Z: letter on 171 of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on x of quarter 4; firstrow of okal r1:40; thread okal) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + dy (Z: letter on 171 of quarter 4; lastrow of oteeody r4:32; thread ody)
+    o (P: letter on k of quarter 4; firstrow of okal r1:41; thread oka) + ke (M: letter on 169v of quarter 4; firstrow of kedar r3:23; thread kedar/r) + dy (Z: letter on 171 of quarter 4; lastrow of oteeody r4:32; thread ody)
+  kodary: not written (the thread does not write it); k is written, nothing of Z then writes odary
+
+f66r.55: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin  (-eody 3, -edy 0)
+  the hold v r4:1 on o of quarter 1: 2 of 8 words; the thread counterpart at its best turn 2
+  ykeeody: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  choekeey: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  okeody: 3 way(s); the thread writes it too
+    o (P: letter on v of quarter 4; firstrow of okal r1:40; thread ok) + ke (M: letter on x of quarter 4; firstrow of kedar r3:23; thread kedar/r) + ody (Z: letter on p of quarter 4; lastrow of oteeody r4:32; thread teeody)
+    o (P: letter on x of quarter 4; firstrow of okal r1:40; thread okal) + ke (M: letter on x of quarter 4; firstrow of kedar r3:23; thread kedar/r) + ody (Z: letter on p of quarter 4; lastrow of oteeody r4:32; thread teeody)
+    o (P: letter on k of quarter 4; firstrow of okal r1:41; thread oka) + ke (M: letter on x of quarter 4; firstrow of kedar r3:23; thread kedar/r) + ody (Z: letter on p of quarter 4; lastrow of oteeody r4:32; thread teeody)
+  chekeody: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  qokeey: not written (the thread does not write it); qok is written, nothing of Z then writes eey
+  dyky: 7 way(s); the thread writes it too
+    dy (P: letter on 170 of quarter 4; firstrow of dydas r1:46; thread dydas) + ky (Z: letter on x of quarter 4; lastrow of sheky r4:31; thread eky)
+    dy (P: letter on 170 of quarter 4; firstrow of dydas r1:46; thread dydas) + k (M: letter on k of quarter 4; firstrow of kedar r3:23; thread ar/keda) + y (Z: letter on k of quarter 4; lastrow of sheky r4:31; thread too)
+    dy (P: letter on 170 of quarter 4; firstrow of dydas r1:46; thread dydas) + k (M: letter on k of quarter 4; firstrow of kedar r3:23; thread ar/keda) + y (Z: letter on m of quarter 4; lastrow of sheky r4:31; thread too)
+  chctho: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)
+  rotaiin: not written (the thread does not write it); no first letter starts it (P writes d, dy, k, l, o, q, qo, qok, s, sh, she, shk ...)

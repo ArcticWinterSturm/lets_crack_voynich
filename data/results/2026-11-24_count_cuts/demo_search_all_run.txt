@@ -1,0 +1,83 @@
+125440 members tried, 108 write qokeeody and qokeody with one turn, 44 s
+line 5 words / line 6 words: members [((5, 2), 4), ((4, 2), 12), ((4, 1), 12), ((3, 2), 24), ((2, 2), 32), ((2, 1), 24)]
+prefix kind, rest kind: members [(('firstrow', 'lastrow'), 36), (('first3', 'lastrow'), 36), (('droplast2', 'lastrow'), 36)]
+5/8 2/8 q4 dial r4.14 hold r3.18 prefix r4.14.firstrow.1 rest r3.18.lastrow.4 T5=20 T6=59
+    qokeeody=[(3, 2)]; qokeody=[(3, 1)]; qokeody=[(3, 1)]; qokar=[(3, 13)]; sheky=[(9, 6), (9, 7)]; qokeeody=[(3, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+5/8 2/8 q4 dial r4.14 hold r3.20 prefix r4.14.firstrow.1 rest r3.20.lastrow.4 T5=20 T6=59
+    qokeeody=[(3, 2)]; qokeody=[(3, 1)]; qokeody=[(3, 1)]; qokar=[(3, 13)]; sheky=[(9, 6), (9, 7)]; qokeeody=[(3, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+5/8 2/8 q4 dial r4.14 hold r3.25 prefix r4.14.firstrow.1 rest r3.25.lastrow.4 T5=20 T6=59
+    qokeeody=[(3, 2)]; qokeody=[(3, 1)]; qokeody=[(3, 1)]; qokar=[(3, 13)]; sheky=[(9, 6), (9, 7)]; qokeeody=[(3, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+5/8 2/8 q4 dial r4.14 hold r3.30 prefix r4.14.firstrow.1 rest r3.30.lastrow.4 T5=20 T6=59
+    qokeeody=[(3, 2)]; qokeody=[(3, 1)]; qokeody=[(3, 1)]; qokar=[(3, 13)]; sheky=[(9, 6), (9, 7)]; qokeeody=[(3, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+4/8 2/8 q4 dial r4.7 hold r3.18 prefix r4.7.firstrow.1 rest r3.18.lastrow.4 T5=32 T6=67
+    qokeeody=[(3, 5)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[(3, 16)]; sheky=[(9, 8), (9, 9)]; qokeeody=[(3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.7 hold r3.20 prefix r4.7.firstrow.1 rest r3.20.lastrow.4 T5=32 T6=67
+    qokeeody=[(3, 5)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[(3, 16)]; sheky=[(9, 8), (9, 9)]; qokeeody=[(3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.7 hold r3.25 prefix r4.7.firstrow.1 rest r3.25.lastrow.4 T5=32 T6=67
+    qokeeody=[(3, 5)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[(3, 16)]; sheky=[(9, 8), (9, 9)]; qokeeody=[(3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.7 hold r3.30 prefix r4.7.firstrow.1 rest r3.30.lastrow.4 T5=32 T6=67
+    qokeeody=[(3, 5)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[(3, 16)]; sheky=[(9, 8), (9, 9)]; qokeeody=[(3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.14 hold r3.18 prefix r4.14.first3.1 rest r3.18.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+4/8 2/8 q4 dial r4.14 hold r3.20 prefix r4.14.first3.1 rest r3.20.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+4/8 2/8 q4 dial r4.14 hold r3.25 prefix r4.14.first3.1 rest r3.25.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+4/8 2/8 q4 dial r4.14 hold r3.30 prefix r4.14.first3.1 rest r3.30.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[(13, 15, 3), (13, 15, 4)]
+4/8 2/8 q4 dial r4.33 hold r3.18 prefix r4.33.firstrow.1 rest r3.18.lastrow.4 T5=49 T6=15
+    qokeeody=[(3, 4), (3, 5)]; qokeody=[(3, 3)]; qokeody=[(3, 3)]; qokar=[(3, 15)]; sheky=[(15, 7)]; qokeeody=[(3, 4), (3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.33 hold r3.20 prefix r4.33.firstrow.1 rest r3.20.lastrow.4 T5=49 T6=15
+    qokeeody=[(3, 4), (3, 5)]; qokeody=[(3, 3)]; qokeody=[(3, 3)]; qokar=[(3, 15)]; sheky=[(15, 7)]; qokeeody=[(3, 4), (3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.33 hold r3.25 prefix r4.33.firstrow.1 rest r3.25.lastrow.4 T5=49 T6=15
+    qokeeody=[(3, 4), (3, 5)]; qokeody=[(3, 3)]; qokeody=[(3, 3)]; qokar=[(3, 15)]; sheky=[(15, 7)]; qokeeody=[(3, 4), (3, 5)]; okedy=[]; kodary=[]
+4/8 2/8 q4 dial r4.33 hold r3.30 prefix r4.33.firstrow.1 rest r3.30.lastrow.4 T5=49 T6=15
+    qokeeody=[(3, 4), (3, 5)]; qokeody=[(3, 3)]; qokeody=[(3, 3)]; qokar=[(3, 15)]; sheky=[(15, 7)]; qokeeody=[(3, 4), (3, 5)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.7 hold r3.18 prefix r4.7.droplast2.1 rest r3.18.lastrow.4 T5=32 T6=67
+    qokeeody=[(1, 5), (2, 5)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (14, 9)]; qokeeody=[(1, 5), (2, 5)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.7 hold r3.20 prefix r4.7.droplast2.1 rest r3.20.lastrow.4 T5=32 T6=67
+    qokeeody=[(1, 5), (2, 5)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (14, 9)]; qokeeody=[(1, 5), (2, 5)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.7 hold r3.25 prefix r4.7.droplast2.1 rest r3.25.lastrow.4 T5=32 T6=67
+    qokeeody=[(1, 5), (2, 5)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (14, 9)]; qokeeody=[(1, 5), (2, 5)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.7 hold r3.30 prefix r4.7.droplast2.1 rest r3.30.lastrow.4 T5=32 T6=67
+    qokeeody=[(1, 5), (2, 5)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (14, 9)]; qokeeody=[(1, 5), (2, 5)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.14 hold r3.18 prefix r4.14.droplast2.1 rest r3.18.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[(14, 6), (14, 7)]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.14 hold r3.20 prefix r4.14.droplast2.1 rest r3.20.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[(14, 6), (14, 7)]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.14 hold r3.25 prefix r4.14.droplast2.1 rest r3.25.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[(14, 6), (14, 7)]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.14 hold r3.30 prefix r4.14.droplast2.1 rest r3.30.lastrow.4 T5=20 T6=59
+    qokeeody=[(1, 2), (2, 2)]; qokeody=[(1, 1), (2, 1)]; qokeody=[(1, 1), (2, 1)]; qokar=[(1, 13), (2, 13)]; sheky=[(14, 6), (14, 7)]; qokeeody=[(1, 2), (2, 2)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.33 hold r3.18 prefix r4.33.droplast2.1 rest r3.18.lastrow.4 T5=50 T6=62
+    qokeeody=[(1, 5), (1, 6)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (15, 8)]; qokeeody=[(1, 5), (1, 6)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.33 hold r3.20 prefix r4.33.droplast2.1 rest r3.20.lastrow.4 T5=50 T6=62
+    qokeeody=[(1, 5), (1, 6)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (15, 8)]; qokeeody=[(1, 5), (1, 6)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.33 hold r3.25 prefix r4.33.droplast2.1 rest r3.25.lastrow.4 T5=50 T6=62
+    qokeeody=[(1, 5), (1, 6)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (15, 8)]; qokeeody=[(1, 5), (1, 6)]; okedy=[]; kodary=[]
+4/8 1/8 q4 dial r4.33 hold r3.30 prefix r4.33.droplast2.1 rest r3.30.lastrow.4 T5=50 T6=62
+    qokeeody=[(1, 5), (1, 6)]; qokeody=[(1, 4), (2, 4)]; qokeody=[(1, 4), (2, 4)]; qokar=[(1, 16), (2, 16)]; sheky=[(14, 8), (15, 8)]; qokeeody=[(1, 5), (1, 6)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.18 hold r4.14 prefix r3.18.firstrow.1 rest r3.18.lastrow.4 T5=15 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.18 hold r4.17 prefix r3.18.firstrow.1 rest r3.18.lastrow.4 T5=20 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.18 hold r4.33 prefix r3.18.firstrow.1 rest r3.18.lastrow.4 T5=59 T6=41
+    qokeeody=[(3, 2), (3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 2), (3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.20 hold r4.14 prefix r3.20.firstrow.1 rest r3.20.lastrow.4 T5=15 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.20 hold r4.17 prefix r3.20.firstrow.1 rest r3.20.lastrow.4 T5=20 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.20 hold r4.33 prefix r3.20.firstrow.1 rest r3.20.lastrow.4 T5=59 T6=41
+    qokeeody=[(3, 2), (3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 2), (3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.25 hold r4.14 prefix r3.25.firstrow.1 rest r3.25.lastrow.4 T5=15 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.25 hold r4.17 prefix r3.25.firstrow.1 rest r3.25.lastrow.4 T5=20 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.25 hold r4.33 prefix r3.25.firstrow.1 rest r3.25.lastrow.4 T5=59 T6=41
+    qokeeody=[(3, 2), (3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 2), (3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.30 hold r4.14 prefix r3.30.firstrow.1 rest r3.30.lastrow.4 T5=15 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.30 hold r4.17 prefix r3.30.firstrow.1 rest r3.30.lastrow.4 T5=20 T6=67
+    qokeeody=[(3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 3)]; okedy=[]; kodary=[]
+3/8 2/8 q4 dial r3.30 hold r4.33 prefix r3.30.firstrow.1 rest r3.30.lastrow.4 T5=59 T6=41
+    qokeeody=[(3, 2), (3, 3)]; qokeody=[(3, 4)]; qokeody=[(3, 4)]; qokar=[]; sheky=[(15, 0)]; qokeeody=[(3, 2), (3, 3)]; okedy=[]; kodary=[]

@@ -1,0 +1,28 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+wheel: dealt, matched, seed 1; letter's disc ring 3; quarters 4
+4409 members write qokeeody and qokeody at one turn; 27 s
+words of line 5 / of line 6 (of 8 / 8), each line its best turn: members
+  6/3: 1, 6/2: 8, 6/1: 30, 5/3: 24, 5/2: 242, 5/1: 3174, 5/0: 19, 4/4: 2, 4/3: 67, 4/2: 409, 4/1: 227, 4/0: 206
+by how P / M / Z count: count/count/count 188, count/count/row 3492, count/row/count 108, count/row/row 344, row/count/count 34, row/count/row 172, row/row/count 32, row/row/row 39
+of them 1161 have a thread counterpart (module, Thread) that writes both at one turn too
+the best 20 over his pages (134 lines, 1135 words, 34 end in -eody, 99 in -edy), each line its best turn; the share, -eody and -edy written, the thread counterpart's share, words only the count writes / only the thread writes:
+  6/8 3/8 pages 0.271 (-eody 13, -edy 26); thread 0.228; only count 82, only thread 33  r3.20|r4.1|Pr3.20.firstrow.1|Mr4.1.firstrow.3|Zr3.20.lastrow.4|q4
+  4/8 4/8 pages 0.156 (-eody 12, -edy 3); thread 0.248; only count 27, only thread 131  r3.30|r4.14|Pr3.30.firstrow.1|Mr4.14.first4.3|Zr3.30.lastrow.4|q4
+  4/8 4/8 pages 0.147 (-eody 11, -edy 3); thread 0.251; only count 33, only thread 151  r3.30|r4.17|Pr3.30.firstrow.1|Mr4.17.first4.3|Zr3.30.lastrow.4|q4
+  5/8 3/8 pages 0.201 (-eody 11, -edy 15); thread 0.231; only count 44, only thread 78  r3.18|r4.1|Pr3.18.firstrow.1|Mr4.1.first2.3|Zr3.18.lastrow.4|q4
+  5/8 3/8 pages 0.066 (-eody 17, -edy 17); thread 0.231; only count 34, only thread 221  r3.18|r4.1|Pr3.18.firstrow.1|Mr4.1.firstrow.3|Zr3.18.dropfirst3.4|q4
+  5/8 3/8 pages 0.248 (-eody 11, -edy 19); thread 0.231; only count 65, only thread 45  r3.18|r4.1|Pr3.18.firstrow.1|Mr4.1.firstrow.3|Zr3.18.last4.4|q4
+  5/8 3/8 pages 0.208 (-eody 11, -edy 7); thread 0.247; only count 43, only thread 87  r3.18|r4.7|Pr3.18.firstrow.1|Mr4.7.droplast3.3|Zr3.18.lastrow.4|q4
+  5/8 3/8 pages 0.057 (-eody 14, -edy 14); thread 0.247; only count 26, only thread 241  r3.18|r4.7|Pr3.18.firstrow.1|Mr4.7.firstrow.3|Zr3.18.dropfirst3.4|q4
+  5/8 3/8 pages 0.270 (-eody 11, -edy 21); thread 0.247; only count 71, only thread 45  r3.18|r4.7|Pr3.18.firstrow.1|Mr4.7.firstrow.3|Zr3.18.last4.4|q4
+  5/8 3/8 pages 0.283 (-eody 12, -edy 23); thread 0.247; only count 71, only thread 30  r3.18|r4.7|Pr3.18.firstrow.1|Mr4.7.firstrow.3|Zr3.18.lastrow.4|q4
+  5/8 3/8 pages 0.205 (-eody 12, -edy 11); thread 0.228; only count 49, only thread 75  r3.20|r4.1|Pr3.20.firstrow.1|Mr4.1.droplast3.3|Zr3.20.lastrow.4|q4
+  5/8 3/8 pages 0.063 (-eody 14, -edy 19); thread 0.228; only count 28, only thread 215  r3.20|r4.1|Pr3.20.firstrow.1|Mr4.1.firstrow.3|Zr3.20.dropfirst3.4|q4
+  5/8 3/8 pages 0.211 (-eody 10, -edy 9); thread 0.233; only count 46, only thread 72  r3.20|r4.7|Pr3.20.firstrow.1|Mr4.7.droplast3.3|Zr3.20.lastrow.4|q4
+  5/8 3/8 pages 0.250 (-eody 12, -edy 24); thread 0.233; only count 59, only thread 40  r3.20|r4.7|Pr3.20.firstrow.1|Mr4.7.firstrow.3|Zr3.20.last4.4|q4
+  5/8 3/8 pages 0.274 (-eody 11, -edy 22); thread 0.233; only count 70, only thread 24  r3.20|r4.7|Pr3.20.firstrow.1|Mr4.7.firstrow.3|Zr3.20.lastrow.4|q4
+  5/8 3/8 pages 0.160 (-eody 10, -edy 3); thread 0.237; only count 41, only thread 128  r3.25|r4.14|Pr3.25.firstrow.1|Mr4.14.first4.3|Zr3.25.lastrow.4|q4
+  5/8 3/8 pages 0.153 (-eody 12, -edy 0); thread 0.189; only count 28, only thread 68  r3.25|r4.14|Pr3.25.firstrow.1|Mr4.14.last5.3|Zr3.25.lastrow.4|q4
+  5/8 3/8 pages 0.152 (-eody 9, -edy 2); thread 0.241; only count 35, only thread 135  r3.25|r4.17|Pr3.25.firstrow.1|Mr4.17.first4.3|Zr3.25.lastrow.4|q4
+  5/8 3/8 pages 0.147 (-eody 11, -edy 0); thread 0.194; only count 26, only thread 79  r3.25|r4.17|Pr3.25.firstrow.1|Mr4.17.last5.3|Zr3.25.lastrow.4|q4
+  5/8 3/8 pages 0.251 (-eody 12, -edy 21); thread 0.247; only count 63, only thread 58  r3.25|r4.1|Pr3.25.firstrow.1|Mr4.1.firstrow.3|Zr3.25.last4.4|q4

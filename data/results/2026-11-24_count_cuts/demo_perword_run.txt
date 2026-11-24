@@ -1,0 +1,5 @@
+462 s; members writing qokeeody and qokeody (turn free per word): {'row': 120}
+best const: 5/8 + 2/8 q4 dial r3.18 hold r4.1 prefix droplast2 rest r3.18.last4.4
+    qokeeody:0T; qokeody:18T; qokeody:18T; qokar:17T; sheky:10T; qokeeody:0T; okedy:10T; kodary:0T; ykeeody:0T; choekeey:0T; okeody:18T; chekeody:0T; qokeey:13T; dyky:0T; chctho:0T; rotaiin:0T
+best row: 7/8 + 2/8 q4 dial r3.18 hold r4.1 prefix droplast2 rest r3.18.lastrow.4
+    qokeeody:2T; qokeody:9T; qokeody:9T; qokar:23T; sheky:21T; qokeeody:2T; okedy:10T; kodary:0T; ykeeody:0T; choekeey:0T; okeody:9T; chekeody:0T; qokeey:13T; dyky:0T; chctho:0T; rotaiin:0T

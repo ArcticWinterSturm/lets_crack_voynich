@@ -23,6 +23,15 @@ Nearest   a line in the gap between two items cuts nothing, or (nearest=True, as
           thread; RemoteFox 3 Nov 2026: a human would not drop half the programs for where a thread happens to fall)
           the nearer item as if the line lay on its edge sign: the first sign when the line falls before the item,
           the last when after it, and that sign is then the sign under the line for every kind.
+Counts    (RemoteFox 24 Nov 2026, the wheel agent's chat: "takze se nejspis nekraji niti, ale pocitanim pismen") the
+          line only picks the item; what is copied out of it is a number of its signs, wherever the line lies in
+          it: `first<n>`, `last<n>` (an item shorter than n whole), `dropfirst<n>`, `droplast<n>` (nothing where
+          that leaves nothing), n 1 to COUNT_MOST, named as steps.py's BY_EDGE.
+Row       (the agent's axis of 24 Nov 2026, none of his words) the number counted on the row, which a copy of the
+          wheel keeps where it does not keep the line inside an item: row_count_table's `firstrow` copies as many
+          signs from the item's start as signs of the row lie under the item up to the line, the line's own sign
+          among them; `lastrow` as many from its end as lie from the line to the item's end. A line in a gap taken
+          as the nearer item (nearest) counts its edge sign: one.
 """
 
 from __future__ import annotations
@@ -42,7 +51,15 @@ LAYOUT = "12|3|4"
 AROUND = "around"
 HEAD = "head"
 TAIL = "tail"
-KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON, AROUND, HEAD, TAIL)
+COUNTED = ("first", "last", "dropfirst", "droplast")
+COUNT_MOST = 6
+BY_COUNT = tuple(f"{kind}{n}" for kind in COUNTED for n in range(1, COUNT_MOST + 1))
+FIRST_ROW = "firstrow"
+LAST_ROW = "lastrow"
+BY_ROW = (FIRST_ROW, LAST_ROW)
+KINDS = (cut.WHOLE, cut.BEFORE, cut.AFTER, cut.ON, AROUND, HEAD, TAIL, *BY_COUNT)
+# A dial lies on the middle of a sign of the row; a sign whose middle the line passes through is under it.
+ROW_SLACK = 1e-6
 Letters = knife.Letters
 Table = list[list[Letters | None]]
 Reach = list[list[frozenset[Letters]]]
@@ -188,7 +205,51 @@ def piece_of(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | Non
     return KNOWN_PIECES[key]
 
 
+def row_count_table(blade: knife.Knife, kind: str, rule: cut.Rule, marker_dial: knife.Marker | None, ring_dial: knife.Marker | None, nearest: bool = False) -> Table:
+    """
+    [places of the marker's disc][places of the ring's disc] the piece of `firstrow` or `lastrow` (module, Row): the
+    item the line picks, so many of its atoms as signs of the row lie under it up to the line, or from the line on.
+
+    Raises:
+        ValueError: A kind other than BY_ROW, or as table().
+    """
+    if kind not in BY_ROW:
+        raise ValueError(f"a piece counted on the row is one of {', '.join(BY_ROW)}, not {kind!r}")
+
+    checked(blade, cut.WHOLE, rule, marker_dial, ring_dial)
+    rows = crossed(blade, marker_dial, ring_dial, rule.atom, nearest)
+    row_in_ring = (place_angles()[None, :] - turns(ring_dial)[:, None]) % 360
+    return [[row_counted(crossing, kind, row_in_ring[column]) for column, crossing in enumerate(row)] for row in rows]
+
+
+def row_counted(crossing: cut.Crossing, kind: str, row: np.ndarray) -> Letters | None:
+    """The piece of row_count_table for one crossing, the middles of the row's signs given in the ring's frame."""
+    if crossing.item is None:
+        return None
+
+    start = crossing.atoms[0].start
+    width = (crossing.atoms[-1].end - start) % 360
+    at = (crossing.angle - start) % 360
+    if at > width:
+        at = 0.0 if 360 - at < at - width else width
+    under = (row - start) % 360
+    under = under[under <= width]
+    n = int((under <= at + ROW_SLACK).sum() if kind == FIRST_ROW else (under >= at - ROW_SLACK).sum())
+    return counted(tuple(atom.text for atom in crossing.atoms), f"{'first' if kind == FIRST_ROW else 'last'}{max(1, n)}")
+
+
+def counted(signs: Letters, kind: str) -> Letters | None:
+    """A cut by count of BY_COUNT (module, Counts), None where it leaves nothing."""
+    name = kind.rstrip("0123456789")
+    n = int(kind[len(name) :])
+    size = len(signs)
+    piece = {"first": signs[:n], "last": signs[max(0, size - n) :], "dropfirst": signs[n:], "droplast": signs[: max(0, size - n)]}[name]
+    return piece or None
+
+
 def cut_piece(crossing: cut.Crossing, kind: str, rule: cut.Rule) -> Letters | None:
+    if kind in BY_COUNT:
+        return counted(tuple(atom.text for atom in crossing.atoms), kind)
     if kind in (HEAD, TAIL):
         k = sign_under(crossing)
         texts = tuple(atom.text for atom in crossing.atoms)
