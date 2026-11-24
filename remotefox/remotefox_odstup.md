@@ -118,7 +118,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S7 | kolo se netočí, točí se kniha | naivního čtení B | slabé ne | žádný |
 | S8 | `e` je zástup za nepsané znaky řady | kacířky (K3) | platí v A, slabé v B; rozšíření na `ch` slabé | I380 |
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
-| S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne | I386, I387 |
+| S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině | I386, I387, I389 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
 | S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
 | S13 | délka běhu `e` jako nosič | inventury (P10) | platí s mezí | I382 |
@@ -379,11 +379,26 @@ Ruce 1 / 2 / 3: p 0,002 / 0,19 / 0,047. `f66r.54` až `.56` v kánonu sedí cel�
 
 **Meze:** jeden text na druh, jeden klíč, 3 losy nuly; kódy slabik a nomenklátoru náhodné dvojice znaků; jeden latinský text a jedna gramatika u kódovníku.
 
-**Z lomu:** (a) slovo rukopisu je zašifrované slovo otevřeného textu; rozhodne nula, která slovo za slovo vidí. (b) Silný šev při slabé návaznosti = stav jedné jednotky přes mezeru: kódovník slov, jehož rám vybírá koncovka předchozího kódového slova (měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo); rozdělané. Slovo nese 9 až 10 bitů jako typ (I204).
+**Z lomu:** (a) slovo rukopisu je zašifrované slovo otevřeného textu; rozhodne nula, která slovo za slovo vidí. (b) Silný šev při slabé návaznosti = stav jedné jednotky přes mezeru: kódovník slov, jehož rám vybírá koncovka předchozího kódového slova (měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo); změřeno jako S10c. Slovo nese 9 až 10 bitů jako typ (I204).
 
-**Co by rozhodlo:** pro (a) nula, která slovo za slovo vidí; pro (b) generátor slov se stavem jedné jednotky přes mezeru (oba v oddílu Rozdělané).
+**S10c, kódovník se stavem jedné jednotky přes mezeru** (hypotéza (b), z I387 a I388; generátor, ne čtenář). Slovo = hlava + tělo; tělo je kódové slovo otevřeného textu (jádro × koncovka z jeho čtyř stránek), hlavu dalšího slova píše stav z konce předchozího slova podle tabulky naučené z rukou 1 až 3. Osy: stav (poslední jednotka / poslední dvě / třída konce), co stav určuje (první jednotku / i lavici každého `k`/`t` podle I330 a I384 / celou předponu před vysokým znakem), vazba (deterministická / naučená / napůl), reset na řádku; 54 členů a osa obsahu (latinské slovo / kmen / slabika). Člen sedí, když je všech sedm rysů v rozpětí rukou. Kontrola: ruka 2 se slovy zamíchanými v řádku (šev −0,003); generátor bez vazby vrátí čísla I387.
 
-Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md); FAKTA I386, I387.
+| text | šev | návaznost | bitů na slovo | slova z mezer | sedí |
+|---|---|---|---|---|---|
+| ruce 1 / 2 / 3 | 0,144 / 0,261 / 0,253 | 0,056 / 0,127 / 0,077 | 9,81 / 9,22 / 10,14 | 0,655 / 0,678 / 0,690 | |
+| deterministická vazba | 0,64 až 1,59 | | | | 0 ze 7 |
+| nejbližší: poslední jednotka, hlava i lavice podle stavu, vazba naučená, reset, obsah slabika | 0,181 | 0,060 | 10,91 | 0,769 | 5 ze 7 |
+| totéž, obsah latinské slovo | 0,219 | 0,004 | 12,19 | 0,612 | 3 ze 7 |
+
+Deterministická vazba dá šev šestkrát silnější než kniha, napůl vazba ho ztratí (0,04 až 0,06); šev knihy dá jen vazba naučená z rukopisu. Kniha tedy píše hlavu ze stavu jen napůl: stav vysvětlí asi 0,25 z ~3,3 bitu první jednotky. Kde se generátor od rukopisu liší: nemá žvatlání (`f66r.54` `qokeeody qokeody qokeody … qokeeody`), píše `q` mimo `qo` (`qd`, `qtary`, `qal`), `aiin` uprostřed slova (`aiinoky`), a nikdy jednojednotková slova (`y`, `s`, `r`, `ar`, `aiin`).
+
+**Verdikt S10c: ne v této rodině** (kontrola prošla): žádný z 54 členů ani z 18 členů osy obsahu nedá všechny rysy naráz; nejbližší 5 ze 7, mimo jsou bity na slovo a slova nalezená z mezer; s obsahem latinské slovo nesedí bity ani návaznost nikdy. Mez: jeden latinský text, jedna gramatika těl; tabulky hlav naučené na týchž rukou, se kterými se srovnává; rozpad slov s `l` (S2) neměřen.
+
+**Z lomu S10c:** stav přes mezeru není jen konec předchozího slova, ale celé předchozí slovo jako výchozí bod: další slovo je malá změna předchozího (žvatlání, I290), změnou nese obsah ~6 bitů (odhad z bitů typu minus bitů hlavy při daném stavu: 6,6 / 6,2 / 7,1 na ruce 1 / 2 / 3). Zkouška: generátor „slovo = předchozí slovo + editace kódovaná obsahem“ proti týmž sedmi rysům a podílu blízkých sousedních dvojic (17 až 21 %); nepostaveno.
+
+**Co by rozhodlo:** pro (a) nula, která slovo za slovo vidí (oddíl Rozdělané); pro stav přes mezeru generátor s editací předchozího slova.
+
+Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md), [kódovník se stavem](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389.
 
 ### S11. Řádek je plánovaná jednotka
 
@@ -570,10 +585,9 @@ Tohle k 24. 11. 2026 nedoběhlo; výsledky se doplní.
 - **Pokračování sloupce f66r** (S4). První část je hotová (rodina neseného stavu ne s kontrolou, část A, r4 proti sloupcům). Běží čtyři hypotézy z lomu: zvláštní znak sloupce znamená „nastavení se nemění, pokračuj“ (řádek vedle navazuje na řádek nad ním); znak jako relativní krok místo absolutní polohy; „po ruce“ jako výseč, ne jeden paprsek; první řádek odstavce jako zvláštní třída (`f`/`p`). Složky `data/results/2026-11-24_column_state/` a `_ring4_column/` se doplní se zápisem do FAKTA.
 - **Opakování I380 naslepo na půlkách jazyka A** (S8): hypotéza vznikla po prohlédnutí A; opakování na půlce, kterou nikdo neviděl, a také po rukách (ruka 1 proti rukám 2 a 3), protože tytéž ruce se liší i u lavice (S15).
 - **Nula, která vidí šifru slovo za slovo** (S10): staví ji agentka kola do `box.battery`; nejvyšší členové `none` a pozadí, rukopis i zasazená latina; texty `prose`, `noise`, `hungarian` a `syll200` z mezí baterie jako kontrola. Výsledek půjde do `data/results/2026-11-24_wordwise_null/`.
-- **Generátor slov se stavem jedné jednotky přes mezeru** (S10, S11): rám dalšího slova vybírá koncovka předchozího, obsah slova je na tom nezávislý; hypotéza z I387 (silný šev při slabé návaznosti slov) a I388 (před `k`/`t` vstupuje do slova skoro celý bit). Měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo. Výsledek půjde do `data/results/2026-11-24_codebook_state/`.
 - **Rozpor dvou sond o prvním slově řádku** (S11, S13): běh dvou a více `e` za `k`/`t` v prvním slově řádku v B jednou +0,146 (z 5,5), jednou v jednotkách kánonu +0,029; připsaný k I382 a I388 jako otevřený. Rozhodne srovnání dělení slova, ubraného znaku navíc a čtení `e` v obou sondách.
 
 ## Kde to je
 
-- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I388.
+- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
+- FAKTA I370 až I389.
