@@ -120,7 +120,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
 | S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
-| S11b | střed řádku: co řádek drží | agentky kola a čtecí agentky | drží vysoký znak a běh `e` (platí), drift (slabé), sloupec ne | I394 |
+| S11b | střed řádku: co řádek drží | agentky kola a čtecí agentky | úsek drží vysoký znak a běh `e` (platí, malý efekt), drift (slabé), sloupec ne; řádek, nebo úsek textu: nerozhodnuto | I394 |
 | S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
 | S13 | délka běhu `e` jako nosič | inventury (P10) | platí s mezí | I382 |
 | S14 | co znamenají lavice | jeho | platí zčásti: z větší části pravopis | I383, I384 |
@@ -443,9 +443,9 @@ Deterministická vazba dá šev šestkrát silnější než kniha, napůl vazba 
 
 Sousední slova jsou si blízká skoro jen proto, že stojí v jednom řádku: předchozí slovo řekne o slově nad to, co řekne řádek, nejvýš 0,14 bitu z devíti až deseti, a druhy změn (303 druhů) jsou rozložené jako mezi náhodnými slovy řádku. Po rozříznutí slov po `l` (S2) přebytek souseda nad řádkem zmizí (8,39 % proti 8,44 %, z −0,5). Další řádek je bližší než jiné řádky stránky (6,02 % proti 5,18 %, z 6,9) a zůstane bližší i po rozříznutí: to, co drží řádek pohromadě, se mění z řádku na řádek pomalu. Na `f66r.54` se jednou změnou spojí jen `qokeeody` → `qokeody`; `qokeeody` se vrací po třech jiných slovech: žvatlání je tam opakování v řádku, ne řetěz malých změn.
 
-**Verdikt: ne jako hlavní mechanismus** (popis s nulami, bez zasazeného generátoru); blízkost sousedů je slovník řádku a stránky. Z lomu: slova řádku jsou změny vůči něčemu, co drží řádek (nastavení řádku); to šlo do S11b.
+**Verdikt: ne jako hlavní mechanismus** (popis s nulami, bez zasazeného generátoru); blízkost sousedů je slovník řádku a stránky. Z lomu: slova řádku jsou změny vůči něčemu, co drží řádek nebo úsek textu; to šlo do S11b.
 
-**Co by rozhodlo:** pro (a) nula, která slovo za slovo vidí (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na nastavení řádku (S11b).
+**Co by rozhodlo:** pro (a) nula, která slovo za slovo vidí (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b).
 
 Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md), [kódovník se stavem a editace předchozího slova](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389, I390.
 
@@ -474,7 +474,7 @@ Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), 
 
 ### S11b. Střed řádku: co řádek drží
 
-**Úvaha** (agentky kola a čtecí agentky, z I390 a ze tří stran níž; jeho věty k tomu 24. 11. „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje“ a 11. 11. „asi meni nastaveni po kazdym radku“): slova řádku jsou změny vůči něčemu, co drží řádek. Kterou pozici rámu slova řádek drží, jak se to mění od řádku k řádku a jde s tím znak sloupce?
+**Úvaha** (agentky kola a čtecí agentky, z I390 a ze tří stran v oddílu Co z toho drží pohromadě; jeho věty k tomu 24. 11. „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje“ a 11. 11. „asi meni nastaveni po kazdym radku“): slova řádku jsou změny vůči něčemu, co drží řádek. Kterou pozici rámu slova řádek drží, jak se to mění od řádku k řádku a jde s tím znak sloupce?
 
 **Čím se liší od S16 (I377, I378):** tam se hledala jedna informace na řádek ve stavu kola (čtvrtina, půlka, prstenec, otočení disku) a četlo se po paprsku. Tady není kolo ani čtení po paprsku: měří se jen text, a to, kterou **pozici rámu slova** řádek drží, ne které místo kola. Nevrací se ani „znak = nastavení jednoho disku pro jeden řádek“ (I277, I245, I340), ani to, že řádky se stejným znakem sdílejí méně kusů (T158, I72). Napsáno před čísly.
 
@@ -505,13 +505,15 @@ Totéž pořadí ve všech třech rukou. Vysoký znak a délka běhu `e` za ním
 
 **Ukázka `f66r.50` až `.56`:** středy `opchedy`, `okedy`, `chedy`, `chedy`, `qokeody`, `okeody`, `sheodaiin`; `f66r.54` proti `.53` mění jen `t` → `k`. Na `f66r.51` až `.55` se volba a délka běhu překlápějí spolu (`qo` s během 1, `y` s během 0).
 
-**Verdikt S11b:** řádek drží vysoký znak a délku běhu `e` **(platí)**; mění se pomalu driftem a na hranici odstavce skočí **(platí na ZL, slabě)**; se sloupcem **ne**, krok po řadě je stopa.
+**Velikost:** dvě slova téhož řádku mají stejný vysoký znak v 0,430 případů, dvě slova téže stránky v 0,387 (ZL celé). To jsou 4 body: efekt je jistý (z +18,7), ale malý.
 
-**Meze:** držení je podíl shod, ne bity; řádky zalomené jinde nechají i u zasazení, které drží právě řádek, 75 až 76 % držení (rukopis 85 %), tahle nula tedy řádek od úseku textu délky řádku skoro neodliší; zda je to drift jednoho nastavení, nebo pomalu se měnící slovník, míra nerozliší.
+**Verdikt S11b:** úsek textu drží vysoký znak a délku běhu `e` **(platí, efekt malý)**; to, co drží, se mění pomalu driftem a na hranici odstavce skočí **(platí na ZL, slabě)**; se sloupcem **ne**, krok po řadě je stopa. **Jestli jednotkou je řádek, nebo úsek textu (pomalu se měnící slovník), není rozhodnuto**, protože řádky zalomené jinde nechají 75 až 85 % držení (I394: „drift jednoho nastavení od pomalu se měnícího slovníku nerozliší“).
 
-**Z lomu:** volba `qo`/`y` a délka běhu `e` jsou možná jedno nastavení řádku, ne dvě (zkouška: tabulka modů volby × modů běhu po řádcích proti řádkům v jiném pořadí); nepostaveno.
+**Meze:** držení je podíl shod, ne bity; řádky zalomené jinde nechají i u zasazení, které drží právě řádek, 75 až 76 % držení (rukopis 85 %, ZL 0,424 proti 0,430), tahle nula tedy řádek od úseku textu délky řádku skoro neodliší; na jeho čtyřech stránkách drží jen vysoký znak a na změnu mezi řádky tam síla není.
 
-**Co by rozhodlo:** jestli je to drift jednoho nastavení, nebo pomalu se měnící slovník, rozhodne, kolik stavů nastavení řádku má a jestli jsou stavy záměnou hodnot (oddíl Rozdělané); stopu u sloupce rozhodne další sloupec nebo míra s větší silou.
+**Z lomu:** volba `qo`/`y` a délka běhu `e` jsou možná jedno nastavení, ne dvě (zkouška: tabulka modů volby × modů běhu po řádcích proti řádkům v jiném pořadí); nepostaveno. Hypotéza je jen z pěti řádků f66r (`f66r.51` až `.55`), a `y` na prvním slově řádku je podle I388 znak navíc, ne volba.
+
+**Co by rozhodlo:** tatáž míra v oknech 3, 5, 10, 20 a 40 slov bez ohledu na řádek proti oknům zarovnaným na řádek; teprve potom, kolik stavů to má a jestli jsou stavy záměnou hodnot (oddíl Rozdělané). Stopu u sloupce rozhodne další sloupec nebo míra s větší silou.
 
 [Výsledek](../data/results/2026-11-24_line_centre/README.md); FAKTA I394.
 
@@ -648,9 +650,9 @@ Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí ni
 - **Mez baterie** (S10): všechna „ne“ členů bez stavu souzených nulou `words` jsou slepá ke každé šifře slovo za slovo; slabičný kód baterie nevidí nikdy.
 - **Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele** (S16); čtenář po paprsku čte jednoznačně jen malou část slov a žádná jedna informace na řádek to nespraví.
 - **První vazba pořadí řady na text** (S8): řada f57v omezuje běhy `e` v jazyce A líp než přeskládané řady, i na obou půlkách A; s výhradou, že hypotéza vznikla na A, kontrola prošla ve druhé registraci a v B je vazba slabá.
-- **Nastavení řádku, které se mění pomalu**, vychází ze tří stran: drift tříd slov a volby `k`/`t` po řádku (I388), další řádek je bližší než jiné řádky stránky (I390), délka běhu `e` jde v B se stránkou a řádkem (I382); a k tomu střed řádku (S11b): řádek drží vysoký znak a délku běhu `e`, mění se driftem a na hranici odstavce skočí. Totéž se z kola jako jedna informace na řádek nenašlo: ani čtvrtina, půlka, prstenec či otočení disku (I377, I378), ani sloupec jako zápis změn neseného stavu (I391).
+- **Něco, co drží řádek nebo úsek textu a mění se pomalu**, vychází ze tří stran: drift tříd slov a volby `k`/`t` po řádku (I388), další řádek je bližší než jiné řádky stránky (I390), délka běhu `e` jde v B se stránkou a řádkem (I382); a k tomu střed řádku (S11b): úsek drží vysoký znak a délku běhu `e` (malý efekt, 4 body), mění se driftem a na hranici odstavce skočí. Jestli jednotkou je řádek, nebo úsek textu, rozhodnuté není (S11b). Totéž se z kola jako jedna informace na řádek nenašlo: ani čtvrtina, půlka, prstenec či otočení disku (I377, I378), ani sloupec jako zápis změn neseného stavu (I391).
 
-> ?? Úvaha agentky kola, nezměřená: pozice, které řádek drží (který vysoký znak, délka běhu `e`), jsou tytéž, kde do slova vstupuje informace (mapa výš). To je tvar, jaký dává klíč řádku.
+> ?? Úvaha agentky kola, nezměřená: pozice, které řádek drží (který vysoký znak, délka běhu `e`), jsou tytéž, kde do slova vstupuje informace (mapa výš). To je tvar, jaký dává klíč řádku. Úvaha stojí na předpokladu, že jednotkou je řádek, a ten rozhodnutý není.
 
 ## Co zůstává otevřené
 
@@ -683,7 +685,7 @@ Otázky na něj:
 
 Tohle k 24. 11. 2026 nedoběhlo; výsledky se doplní.
 
-- **Kolik stavů má nastavení řádku a jestli jsou stavy záměnou hodnot** (S11b): z lomu středu řádku; patří sem i otázka, jestli volba `qo`/`y` a délka běhu `e` jsou jedno nastavení.
+- **Řádek, nebo úsek textu (délka úseku)** (S11b): tatáž míra v oknech 3, 5, 10, 20 a 40 slov bez ohledu na řádek proti oknům zarovnaným na řádek; teprve potom, kolik stavů to má a jestli jsou stavy záměnou hodnot.
 - **Nula pro „9 z 9“ a hypotéza k obrácenému středu** (S4, S7): položky s `f` a `p` na kole po půlkách zatím bez nuly; proč střed (`ocfhor`, `oparairdly`) leží obráceně.
 - **Nula, která vidí šifru slovo za slovo** (S10): staví ji agentka kola do `box.battery`; nejvyšší členové `none` a pozadí, rukopis i zasazená latina; texty `prose`, `noise`, `hungarian` a `syll200` z mezí baterie jako kontrola. Výsledek půjde do `data/results/2026-11-24_wordwise_null/`.
 
