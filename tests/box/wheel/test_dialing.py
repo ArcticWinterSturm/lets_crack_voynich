@@ -116,6 +116,45 @@ def test_a_table_takes_no_choice_and_no_dial_of_another_disc():
         dialing.table(blade, "middle", cut.Rule(cut.SIGN, cut.SKIP), beak_3, beak_4)
 
 
+def test_a_count_takes_so_many_signs_of_the_item_wherever_the_line_lies_in_it():
+    beak = marker(3, 20)
+    blade = knife.Knife(beak, 1)
+    skip = cut.Rule(cut.SIGN, cut.SKIP)
+
+    for place in (52, 53, 54):
+        assert dialing.table(blade, "first3", skip, beak, None)[place][0] == ("q", "o", "k")
+        assert dialing.table(blade, "last2", skip, beak, None)[place][0] == ("a", "r")
+        assert dialing.table(blade, "droplast2", skip, beak, None)[place][0] == ("q", "o", "k")
+        assert dialing.table(blade, "first6", skip, beak, None)[place][0] == ("q", "o", "k", "a", "r")
+        assert dialing.table(blade, "dropfirst5", skip, beak, None)[place][0] is None
+
+
+def test_a_count_on_the_row_writes_qokeeody_and_qokeody_at_one_turn():
+    beak, hold = marker(3, 20), marker(4, 33, "x")
+    skip = cut.Rule(cut.SIGN, cut.SKIP)
+    head = dialing.row_count_table(knife.Knife(beak, 1), dialing.FIRST_ROW, skip, beak, None, nearest=True)
+    tail = dialing.row_count_table(knife.Knife(beak, 4), dialing.LAST_ROW, skip, beak, hold, nearest=True)
+    k4 = 57
+
+    assert [head[place][0] for place in (52, 53, 54)] == [("q",), ("q", "o"), ("q", "o", "k")]
+    assert tail[51][k4] == ("e", "e", "o", "d", "y")
+    assert tail[52][k4] == ("e", "o", "d", "y")
+
+
+def test_a_count_on_the_row_counts_the_signs_under_the_item_from_both_ends():
+    beak, hold = marker(4, 1), marker(3, 30)
+    skip = cut.Rule(cut.SIGN, cut.SKIP)
+    blade = knife.Knife(beak, 3)
+    whole = dialing.table(blade, cut.WHOLE, skip, beak, hold, nearest=True)
+    first = dialing.row_count_table(blade, dialing.FIRST_ROW, skip, beak, hold, nearest=True)
+    last = dialing.row_count_table(blade, dialing.LAST_ROW, skip, beak, hold, nearest=True)
+
+    for a, b, c in zip(*(itertools.chain.from_iterable(rows) for rows in (whole, first, last))):
+        assert a[: len(b)] == b and a[len(a) - len(c) :] == c
+    with pytest.raises(ValueError):
+        dialing.row_count_table(blade, dialing.HEAD, skip, beak, hold)
+
+
 def test_head_and_tail_cut_by_the_sign_under_the_line_and_nearest_fills_the_gaps():
     beak = next(m for m in knife.markers() if m.ring == 4 and m.text == "v")
     hold = next(m for m in knife.markers() if m.ring == 3 and m.text == "v" and m.item == "v")

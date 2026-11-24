@@ -1,0 +1,28 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+wheel: dealt, matched, seed 2; letter's disc ring 3; quarters 4
+6612 members write qokeeody and qokeody at one turn; 26 s
+words of line 5 / of line 6 (of 8 / 8), each line its best turn: members
+  7/2: 29, 7/1: 4, 6/3: 5, 6/2: 131, 6/1: 662, 6/0: 17, 5/3: 2, 5/2: 236, 5/1: 723, 5/0: 660, 4/3: 1, 4/2: 152, 4/1: 1464, 4/0: 2526
+by how P / M / Z count: count/count/count 2308, count/count/row 3346, count/row/count 460, count/row/row 312, row/count/count 48, row/count/row 88, row/row/count 32, row/row/row 18
+of them 1119 have a thread counterpart (module, Thread) that writes both at one turn too
+the best 20 over his pages (134 lines, 1135 words, 34 end in -eody, 99 in -edy), each line its best turn; the share, -eody and -edy written, the thread counterpart's share, words only the count writes / only the thread writes:
+  6/8 3/8 pages 0.143 (-eody 12, -edy 4); thread 0.236; only count 24, only thread 130  r3.25|r4.14|Pr3.25.first1.1|Mr4.14.first4.3|Zr3.25.lastrow.4|q4
+  6/8 3/8 pages 0.170 (-eody 12, -edy 14); thread 0.236; only count 56, only thread 131  r3.25|r4.14|Pr3.25.firstrow.1|Mr4.14.first4.3|Zr3.25.lastrow.4|q4
+  6/8 3/8 pages 0.134 (-eody 10, -edy 4); thread 0.236; only count 21, only thread 137  r3.25|r4.17|Pr3.25.first1.1|Mr4.17.first4.3|Zr3.25.lastrow.4|q4
+  6/8 3/8 pages 0.160 (-eody 10, -edy 13); thread 0.236; only count 51, only thread 137  r3.25|r4.17|Pr3.25.firstrow.1|Mr4.17.first4.3|Zr3.25.lastrow.4|q4
+  6/8 3/8 pages 0.168 (-eody 12, -edy 14); thread 0.237; only count 54, only thread 132  r3.30|r4.7|Pr3.30.firstrow.1|Mr4.7.first4.3|Zr3.30.lastrow.4|q4
+  7/8 2/8 pages 0.231 (-eody 11, -edy 17); thread 0.233; only count 50, only thread 53  r3.18|r4.14|Pr3.18.first1.1|Mr4.14.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.212 (-eody 11, -edy 23); thread 0.233; only count 91, only thread 115  r3.18|r4.14|Pr3.18.first2.1|Mr4.14.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.263 (-eody 11, -edy 26); thread 0.233; only count 86, only thread 52  r3.18|r4.14|Pr3.18.firstrow.1|Mr4.14.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.171 (-eody 12, -edy 11); thread 0.242; only count 34, only thread 115  r3.18|r4.17|Pr3.18.first1.1|Mr4.17.first2.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.232 (-eody 11, -edy 11); thread 0.242; only count 29, only thread 41  r3.18|r4.17|Pr3.18.first1.1|Mr4.17.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.204 (-eody 11, -edy 21); thread 0.242; only count 79, only thread 123  r3.18|r4.17|Pr3.18.first2.1|Mr4.17.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.199 (-eody 12, -edy 19); thread 0.242; only count 69, only thread 118  r3.18|r4.17|Pr3.18.firstrow.1|Mr4.17.first2.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.264 (-eody 10, -edy 21); thread 0.242; only count 66, only thread 41  r3.18|r4.17|Pr3.18.firstrow.1|Mr4.17.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.212 (-eody 12, -edy 24); thread 0.226; only count 90, only thread 105  r3.18|r4.7|Pr3.18.first2.1|Mr4.7.firstrow.3|Zr3.18.lastrow.4|q4
+  7/8 2/8 pages 0.224 (-eody 11, -edy 12); thread 0.237; only count 51, only thread 66  r3.20|r4.14|Pr3.20.first1.1|Mr4.14.firstrow.3|Zr3.20.lastrow.4|q4
+  7/8 2/8 pages 0.198 (-eody 11, -edy 22); thread 0.237; only count 89, only thread 133  r3.20|r4.14|Pr3.20.first2.1|Mr4.14.firstrow.3|Zr3.20.lastrow.4|q4
+  7/8 2/8 pages 0.200 (-eody 12, -edy 20); thread 0.237; only count 62, only thread 104  r3.20|r4.14|Pr3.20.firstrow.1|Mr4.14.first2.3|Zr3.20.lastrow.4|q4
+  7/8 2/8 pages 0.256 (-eody 11, -edy 22); thread 0.237; only count 85, only thread 64  r3.20|r4.14|Pr3.20.firstrow.1|Mr4.14.firstrow.3|Zr3.20.lastrow.4|q4
+  7/8 2/8 pages 0.233 (-eody 11, -edy 9); thread 0.235; only count 48, only thread 50  r3.20|r4.17|Pr3.20.first1.1|Mr4.17.firstrow.3|Zr3.20.lastrow.4|q4
+  7/8 2/8 pages 0.202 (-eody 11, -edy 22); thread 0.235; only count 87, only thread 125  r3.20|r4.17|Pr3.20.first2.1|Mr4.17.firstrow.3|Zr3.20.lastrow.4|q4
