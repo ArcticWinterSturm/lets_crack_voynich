@@ -32,6 +32,11 @@ Null      every test by the same code on the reading dealt (dealt()): the places
           the read words of a section, whole, in a new order (dealt_words()): what a word holds inside stays, only
           what runs across words goes. A reading of the manuscript stands over `dealt` whatever the program (its words
           have a rigid inner order, short_programs.scoring); over `words` only an order across words does.
+          `words` is blind to a cipher that keeps a plain word as a word of the cipher (the null keeps every Latin
+          form the solver reads: a substitution of Latin word by word stands at z 0). Two nulls that see it:
+          `inside` (shuffled_inside(): every word's places in a new order, the word as a heap of places kept) and
+          `chain` (drawn_by_pairs(): every place drawn by the place before it, as the reading has them inside a
+          word and over a space; the pairs of places stay, every longer shape goes).
 """
 
 from __future__ import annotations
@@ -53,7 +58,7 @@ from box.plaintext import latin17
 NP = latin17.NPLACE
 TRANSFORMS = np.array([[(d * (p - s)) % NP for p in range(NP)] for d in (1, -1) for s in range(NP)])
 ORDERS = ("bigram", "trigram")
-NULLS = ("dealt", "words")
+NULLS = ("dealt", "words", "inside", "chain")
 MIN_WORD = 3
 UNKNOWN_BITS = -10.0
 LONGEST_FORM = 16
@@ -127,6 +132,70 @@ class Reading:
             out.append([None if w is None else read[next(order)] for w in words])
         return Reading(out)
 
+    def shuffled_inside(self, rng: np.random.Generator) -> Reading:
+        """The null `inside`: every read word's places in a new order; which places a word holds, where it stands and the slips kept."""
+        return Reading([[None if w is None else tuple(int(x) for x in rng.permutation(np.array(w, dtype=np.int64))) for w in words] for words in self.sections])
+
+    def drawn_by_pairs(self, rng: np.random.Generator) -> Reading:
+        """
+        The null `chain`: every place drawn by the place before it, from the places that follow it in the whole
+        reading, inside a word and over a space between two words apart (pair_tables()); the first place of a
+        section and after a slip from the places that stand there. The words' lengths, the slips and the sections
+        kept. A place with no follower of the kind asked takes any place that follows one inside a word (over a
+        space: any first place).
+        """
+        firsts, inside, across = self.pair_tables()
+        seconds = [x for followers in inside.values() for x in followers]
+        out = []
+        for words in self.sections:
+            row: list[Word] = []
+            before = None
+            for w in words:
+                if w is None:
+                    row.append(None)
+                    before = None
+                    continue
+
+                drawn = []
+                for at in range(len(w)):
+                    if before is None:
+                        pool = firsts
+                    elif at == 0:
+                        pool = across.get(before) or firsts
+                    else:
+                        pool = inside.get(before) or seconds
+                    before = int(pool[rng.integers(len(pool))])
+                    drawn.append(before)
+                row.append(tuple(drawn))
+            out.append(row)
+        return Reading(out)
+
+    def pair_tables(self) -> tuple[list[int], dict[int, list[int]], dict[int, list[int]]]:
+        """
+        The pairs of neighbouring places of the reading, every occurrence: the places that start a section or stand
+        after a slip, per place the places after it inside a word, per place the places after it over a space.
+        """
+        firsts: list[int] = []
+        inside: dict[int, list[int]] = {}
+        across: dict[int, list[int]] = {}
+        for words in self.sections:
+            before = None
+            for w in words:
+                if w is None:
+                    before = None
+                    continue
+                if not w:
+                    continue
+
+                if before is None:
+                    firsts.append(w[0])
+                else:
+                    across.setdefault(before, []).append(w[0])
+                for one, other in itertools.pairwise(w):
+                    inside.setdefault(one, []).append(other)
+                before = w[-1]
+        return firsts, inside, across
+
     def null(self, kind: str, rng: np.random.Generator) -> Reading:
         """
         Raises:
@@ -134,7 +203,8 @@ class Reading:
         """
         if kind not in NULLS:
             raise ValueError(f"a null is one of {NULLS}, not {kind!r}")
-        return self.dealt(rng) if kind == "dealt" else self.dealt_words(rng)
+        draws = {"dealt": self.dealt, "words": self.dealt_words, "inside": self.shuffled_inside, "chain": self.drawn_by_pairs}
+        return draws[kind](rng)
 
 
 @dataclass

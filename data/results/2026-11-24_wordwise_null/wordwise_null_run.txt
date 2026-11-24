@@ -1,0 +1,79 @@
+wordwise_null: nulls inside, chain; read = z >= 5.0 of C_latin and E_covered against both nulls
+
+texts on the path of a member with no turn (search, solver, tests); per test: the text, then per null its median and the z of the text
+text                               read  back                         C_latin                             d2                      E_covered                         E_bits                           long
+manuscript cut:Pbt|Beaidy          no          -3.461 | -4.226 z+10.6 | -3.490 z+0.3 0.597 | 0.742 z-2.8 | 0.683 z-1.8 0.600 | 0.434 z+4.5 | 0.587 z+0.5 -5.216 | -5.995 z+5.0 | -5.070 z-0.8 0.341 | 0.200 z+6.2 | 0.364 z-0.7
+wordwise cut:Pbt|Beaidy            yes   1.00  -3.151 | -4.759 z+19.2 | -3.817 z+13.9 0.827 | 0.290 z+24.6 | 0.310 z+30.5 0.818 | 0.405 z+16.9 | 0.525 z+20.8 -3.131 | -6.249 z+18.5 | -5.645 z+23.4 0.691 | 0.150 z+50.7 | 0.272 z+33.7
+noise cut:Pbt|Beaidy               no          -4.911 | -4.863 z-0.6 | -4.786 z-2.0 0.457 | 0.465 z-0.3 | 0.467 z-0.3 0.371 | 0.389 z-0.7 | 0.413 z-2.4 -6.258 | -6.281 z+0.1 | -6.164 z-0.6 0.130 | 0.137 z-0.6 | 0.149 z-1.5
+chain cut:Pbt|Beaidy               no          -3.461 | -4.214 z+9.9 | -3.470 z+0.1 0.705 | 0.689 z+0.3 | 0.669 z+0.8 0.557 | 0.436 z+4.2 | 0.595 z-1.2 -5.145 | -5.943 z+4.5 | -5.127 z-0.1 0.324 | 0.198 z+5.6 | 0.365 z-1.0
+planted cut:Pbt|Beaidy             no    1.00  -3.154 | -4.208 z+13.7 | -3.511 z+4.2 0.525 | 0.699 z-6.3 | 0.645 z-3.1 0.826 | 0.438 z+21.9 | 0.588 z+6.2 -3.098 | -5.949 z+25.5 | -5.125 z+14.5 0.697 | 0.204 z+34.8 | 0.371 z+10.8
+manuscript cut:tBea|idcy           no          -3.360 | -4.184 z+7.0 | -3.405 z+0.3 0.754 | 0.763 z-0.2 | 0.656 z+1.8 0.608 | 0.437 z+5.9 | 0.607 z+0.0 -4.932 | -5.902 z+4.6 | -5.018 z+0.6 0.361 | 0.195 z+8.5 | 0.388 z-0.7
+manuscript cut:PbtB|eicy           no          -3.437 | -4.216 z+8.5 | -3.525 z+0.8 0.732 | 0.770 z-0.6 | 0.703 z+0.4 0.593 | 0.443 z+4.8 | 0.596 z-0.1 -5.009 | -5.884 z+4.3 | -5.091 z+0.4 0.379 | 0.200 z+9.8 | 0.366 z+0.5
+
+of the draws of a null, how many the text stands above (per test: `inside`, `chain`), and the highest draw of `chain`
+  manuscript cut:Pbt|Beaidy          score -4.665: 20, 13 of 20 (highest -4.631); C_latin -3.461: 20, 11 of 20 (highest -3.386); d2 0.597: 0, 0 of 20 (highest 0.727); E_covered 0.600: 20, 15 of 20 (highest 0.611); E_bits -5.216: 20, 4 of 20 (highest -4.867); long 0.341: 20, 4 of 20 (highest 0.386)
+  wordwise cut:Pbt|Beaidy            score -5.499: 20, 20 of 20 (highest -5.956); C_latin -3.151: 20, 20 of 20 (highest -3.765); d2 0.827: 20, 20 of 20 (highest 0.331); E_covered 0.818: 20, 20 of 20 (highest 0.551); E_bits -3.131: 20, 20 of 20 (highest -5.521); long 0.691: 20, 20 of 20 (highest 0.284)
+  noise cut:Pbt|Beaidy               score -6.008: 13, 0 of 20 (highest -5.882); C_latin -4.911: 4, 0 of 20 (highest -4.622); d2 0.457: 6, 7 of 20 (highest 0.495); E_covered 0.371: 3, 0 of 20 (highest 0.435); E_bits -6.258: 11, 5 of 20 (highest -5.962); long 0.130: 4, 0 of 20 (highest 0.172)
+  chain cut:Pbt|Beaidy               score -4.638: 20, 1 of 20 (highest -4.508); C_latin -3.461: 20, 13 of 20 (highest -3.416); d2 0.705: 11, 17 of 20 (highest 0.727); E_covered 0.557: 20, 1 of 20 (highest 0.643); E_bits -5.145: 20, 8 of 20 (highest -4.961); long 0.324: 20, 2 of 20 (highest 0.406)
+  planted cut:Pbt|Beaidy             score -5.513: 20, 20 of 20 (highest -5.645); C_latin -3.154: 20, 20 of 20 (highest -3.408); d2 0.525: 0, 0 of 20 (highest 0.702); E_covered 0.826: 20, 20 of 20 (highest 0.622); E_bits -3.098: 20, 20 of 20 (highest -4.902); long 0.697: 20, 20 of 20 (highest 0.408)
+  manuscript cut:tBea|idcy           score -4.348: 20, 10 of 20 (highest -4.286); C_latin -3.360: 20, 13 of 20 (highest -3.275); d2 0.754: 5, 20 of 20 (highest 0.738); E_covered 0.608: 20, 11 of 20 (highest 0.651); E_bits -4.932: 20, 17 of 20 (highest -4.395); long 0.361: 20, 5 of 20 (highest 0.430)
+  manuscript cut:PbtB|eicy           score -4.504: 20, 15 of 20 (highest -4.474); C_latin -3.437: 20, 19 of 20 (highest -3.413); d2 0.732: 4, 17 of 20 (highest 0.765); E_covered 0.593: 20, 9 of 20 (highest 0.622); E_bits -5.009: 20, 15 of 20 (highest -4.842); long 0.379: 20, 13 of 20 (highest 0.415)
+
+the share of letters by the length of the Latin form the solver's text is split into (1: outside forms; 6: that and longer), the text and the median of its `chain` draws
+  manuscript cut:Pbt|Beaidy          1: 0.15 / 0.14  2: 0.25 / 0.27  3: 0.26 / 0.23  4: 0.22 / 0.23  5: 0.10 / 0.10  6: 0.02 / 0.03
+  wordwise cut:Pbt|Beaidy            1: 0.06 / 0.20  2: 0.12 / 0.27  3: 0.13 / 0.26  4: 0.09 / 0.17  5: 0.13 / 0.08  6: 0.47 / 0.02
+  noise cut:Pbt|Beaidy               1: 0.28 / 0.25  2: 0.35 / 0.33  3: 0.24 / 0.26  4: 0.10 / 0.11  5: 0.03 / 0.03  6: 0.00 / 0.01
+  chain cut:Pbt|Beaidy               1: 0.16 / 0.14  2: 0.29 / 0.26  3: 0.23 / 0.23  4: 0.23 / 0.23  5: 0.07 / 0.10  6: 0.03 / 0.03
+  planted cut:Pbt|Beaidy             1: 0.06 / 0.14  2: 0.12 / 0.27  3: 0.13 / 0.22  4: 0.09 / 0.25  5: 0.13 / 0.09  6: 0.48 / 0.03
+  manuscript cut:tBea|idcy           1: 0.13 / 0.13  2: 0.26 / 0.26  3: 0.25 / 0.23  4: 0.24 / 0.25  5: 0.09 / 0.09  6: 0.03 / 0.04
+  manuscript cut:PbtB|eicy           1: 0.14 / 0.13  2: 0.27 / 0.27  3: 0.21 / 0.23  4: 0.25 / 0.24  5: 0.09 / 0.10  6: 0.04 / 0.03
+
+what the solver reads (the words of the text; a slash a line)
+  manuscript cut:Pbt|Beaidy: inal is is otim opeb eg is orig itatum / ud epen isat it in is it in is / is os eg is os is oper on ec / ec in oc on itat oc is at in erat / is id id it epec is in esab / is oraper id oped ir acec er amil / as il egal / erir ar es id is il ad ir at icam / acal atec ec ic eped orec at ir ec ir / ipec
+      f66r.50: inal is is otim opeb eg is orig itatum
+      f66r.51: ud epen isat it in is it in is
+      f66r.54: is id id it epec is in esab
+      f66r.55: is oraper id oped ir acec er amil
+  wordwise cut:Pbt|Beaidy: in hoc libro contenta cui liber dicitur / secretum secretorum aristotilis / siue liber de regimine principum / regumet dominorum considerandum / est cuod translator huius / libri conueniencius potuit transtulisse / multa et apercius / nam mancia non est uerbum philosophicum / nec geomancia nec celim
+  noise cut:Pbt|Beaidy: emui au pn auia susu in it aaio tiosts / ee suia iitt oe ae mu oe ui em / ae ne ts ie ia us esee iu oa / ra as st it niae nu em ao so aeio / ss ao li su iion is ui oeua / ab essree nb lsuu ea iiau ta euat / st sa scas / sete ei up ee di uc uc ie ca imta / eruu eoac ec ea iiai usac sl cs lu eu / leis
+  chain cut:Pbt|Beaidy: rise de to lana gime co lu limi cumano / pi tuos rise to ta ti se ca tu / fu tu lu la ri gi cuir pe ta / de ci de se rusi si de so lu demo / na cu to pa cisi de pa lise / ri senate co luem de tose si tuma / ba tu sese / pesi ci co tu ti ga si mi ta bani / piet rima de de rise reri ga tu re de / nimi
+  planted cut:Pbt|Beaidy: inho cl ib roco nten ta cu ilib erdici / tu rsec retu ms ec re to ru ma / ri st ot il is si ueli be rd / er eg im in epri nc ip um re gume / td om in or umco ns id eran / du mestcu od tran sl ator hu iusl / ib ri conu / enie nc iu sp ot ui tt ra ns tuli / ssem ulta et ap erci usna mm an ci an / ones
+  manuscript cut:tBea|idcy: more gi gi romo domi li gu capo corapo / ne doci sore sa ci si sa ci so / si ri li su po li dosi di si / li bi li di bora me si ne bi mare / pi ni ni se dosi pi ci moru / pi codosi ni doni si lisi co tete / ma se more / comi na li ni si de ne mo nu silo / mane nasi si si dose coli ne si li ma / dosi
+      f66r.50: more gi gi romo domi li gu capo corapo
+      f66r.51: ne doci sore sa ci si sa ci so
+      f66r.54: pi ni ni se dosi pi ci moru
+      f66r.55: pi codosi ni doni si lisi co tete
+  manuscript cut:PbtB|eicy: cosa pa me noco nume pe do nido tusido / di tume rusi ti te ra ri te ro / de ne se ri nu de numa ne be / pe re de ne rusi ma ce li re misi / ra re re ri tume ra te mosu / ca nosuma te nume ra leme fo sipa / go ta tusa / soca li ne re re fa li co la telo / gila lime pe re tumi nose li ta pe ci / dume
+      f66r.50: cosa pa me noco nume pe do nido tusido
+      f66r.51: di tume rusi ti te ra ri te ro
+      f66r.54: ra re re ri tume ra te mosu
+      f66r.55: ca nosuma te nume ra leme fo sipa
+
+the texts of meze_battery_limits.py on its substitution path (no search); per test and null: the text, z, the null's median
+  limit prose      read yes  C_latin inside: -3.210 z+28.7 (-4.876); d2 inside: 0.796 z+11.4 (0.346); E_covered inside: 0.827 z+12.7 (0.410); C_latin chain: -3.210 z+16.1 (-3.864); d2 chain: 0.796 z+27.4 (0.293); E_covered chain: 0.827 z+21.3 (0.504)
+      in hoc libro contenta cui liber dicitur secretum secretorum aristotilis siue liber de regimine principum regumet dominor
+  limit noise      read no   C_latin inside: -5.356 z+0.1 (-5.360); d2 inside: 0.227 z-0.6 (0.242); E_covered inside: 0.386 z+0.0 (0.386); C_latin chain: -5.356 z-1.7 (-5.286); d2 chain: 0.227 z-0.8 (0.245); E_covered chain: 0.386 z-0.1 (0.389)
+      od set oeaie ncriuuau icu iaccc romrnie oeercusr ooacsimidt rmsdaatrmsr uoai diitd du uciaacus irmeceaer ercaeao srosmia
+  limit hungarian  read no   C_latin inside: -3.893 z+26.7 (-4.823); d2 inside: 0.296 z-0.5 (0.318); E_covered inside: 0.481 z+2.0 (0.416); C_latin chain: -3.893 z+6.8 (-4.175); d2 chain: 0.296 z+0.7 (0.272); E_covered chain: 0.481 z-0.0 (0.481)
+      nicird masadentec tem tassi a teseuc poresret oeleper es tard etpel es di oinapusar oimuar umisrit mutantde es pusar oim
+  limit syll200    read no   C_latin inside: -4.915 z+8.3 (-5.222); d2 inside: 0.162 z+0.3 (0.155); E_covered inside: 0.458 z+2.4 (0.389); C_latin chain: -4.915 z-0.3 (-4.896); d2 chain: 0.162 z-0.4 (0.172); E_covered chain: 0.458 z+0.8 (0.427)
+      is ns aauoarti seeocu ma aauoosar eniniu oridie oridiitc rediiiusmr nnra aauoosar us etrnauei diaroetsinditina etiutinao
+
+noise after the search against nulls drawn on the places it found (no search on the null): C_latin inside: -4.911 z+0.4; E_covered inside: 0.371 z-1.6; C_latin chain: -4.911 z-1.0; E_covered chain: 0.371 z-1.6
+
+the kept rows of members with no turn through the solver again, 5 seeds, the text one section: bare E kept (its z against `words`), here
+  spread untwist_tongues cut:Pbt|Beaidy none latin     kept 0.617 (z 4.57)  here 0.577 to 0.626, median 0.613; planted back 1.00, E 0.740
+  spread untwist_tongues cut:btB|eaicy none latin      kept 0.612 (z 2.51)  here 0.518 to 0.627, median 0.621; planted back 1.00, E 0.740
+  spread untwist_tongues cut:btBa|idcy none latin      kept 0.605 (z 17.83)  here 0.602 to 0.633, median 0.608; planted back 1.00, E 0.740
+  spread untwist_tongues cut:Pbt|Beidy none latin      kept 0.603 (z 1.34)  here 0.573 to 0.627, median 0.597; planted back 1.00, E 0.740
+  spread untwist_tongues cut:PbB|eaidy none latin      kept 0.599 (z 9.73)  here 0.576 to 0.639, median 0.592; planted back 1.00, E 0.740
+  spread untwist_tongues cut:PbtB|aicy none latin      kept 0.598 (z 0.05)  here 0.578 to 0.632, median 0.625; planted back 1.00, E 0.740
+  spread untwist_sweep cut:tBea|idcy none              kept 0.615 (z 0.54)  here 0.565 to 0.632, median 0.614; planted back 0.10, E 0.587
+  spread untwist_sweep cut:PbtB|eaidy none             kept 0.612 (z 18.35)  here 0.583 to 0.628, median 0.612; planted back 0.19, E 0.566
+  spread untwist_sweep cut:bt|Beidcy none              kept 0.611 (z 1.42)  here 0.544 to 0.641, median 0.624; planted back 0.05, E 0.569
+  spread untwist_sweep cut:PbtB|eidcy none             kept 0.609 (z 1.07)  here 0.607 to 0.635, median 0.617; planted back 0.06, E 0.540
+  spread untwist_sweep cut:PtB|aidcy none              kept 0.605 (z 10.26)  here 0.546 to 0.619, median 0.591; planted back 0.07, E 0.560
+  spread untwist_sweep cut:PbBe|idcy none              kept 0.605 (z 3.03)  here 0.578 to 0.649, median 0.593; planted back 0.07, E 0.542
+  spread untwist_sweep cut:PbtB|eicy none              kept 0.554 (z -1.93)  here 0.543 to 0.616, median 0.579; planted back 0.24, E 0.563
+  spread untwist_tongues cut:PbtB|eicy none latin      kept 0.555 (z 3.5)  here 0.586 to 0.618, median 0.594; planted back 1.00, E 0.740
+  spread untwist_sweep cut:PBea|idcy none              kept 0.555 (z -0.12)  here 0.585 to 0.594, median 0.589; planted back 0.08, E 0.590
