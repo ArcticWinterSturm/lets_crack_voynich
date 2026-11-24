@@ -13,7 +13,7 @@ commit = "viz git log"
 verdikt = "slabé: po opravě na výběr začátku z 1,2 až 1,7 (p 0,013 až 0,12), síla na polovičním efektu 0,03 až 0,14; řada f57v mezi nejlepšími pořadími není (stoupání najde 0,74 až 0,87 proti 0,73 až 0,76); začátek `e` je u řady f57v vždy nejlepší"
 vysledek = "kanon, 16=e: A od `e` jeho stránky / A / B 0,740 / 0,726 / 0,755, nula nejlepšího začátku 0,628 / 0,639 / 0,641, z 1,60 / 1,66 / 1,34, p opravené 0,041 / 0,013 / 0,065, neopravené od `e` 0,017 / 0,0017 / 0,0067; průchodů na slovo 1,49 / 1,43 / 1,46; návrat na spoji kusů kola 0,71 / 0,69 / 0,56 proti stoupání 0,25 / 0,23 / 0,27 (náhodná pořadí rozdíl 0,23 / 0,24 / 0,15, z 2,0 / 1,7 / 1,1); položky prstenců 1, 3, 4 samy: 0,680 proti 0,588 ± 0,051 (153 ze 4 000)"
 fakta = ["I381"]
-soubory = ["workbench/b0/2026-11-24_znak/write_order_run.txt", "workbench/b0/2026-11-24_znak/ring_items_order_run.txt"]
+soubory = ["write_order_run.txt", "ring_items_order_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 ```
@@ -39,4 +39,4 @@ vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 - Nula spojů je 200 pořadí s jejich nejlepším začátkem, bez zasazeného textu.
 - Položek kola je málo (100 dvojic).
 
-**Soubory:** `workbench/b0/2026-11-24_znak/write_order_run.txt` (registrace, kontrola, varianty, stoupání, návraty), `ring_items_order_run.txt` (položky kola).
+**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `write_order_run.txt` (registrace, kontrola, varianty, stoupání, návraty), `ring_items_order_run.txt` (položky kola).

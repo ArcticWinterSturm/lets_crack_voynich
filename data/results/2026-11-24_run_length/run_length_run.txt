@@ -1,0 +1,194 @@
+box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: run_length
+registered 2026-11-24T05:01:34Z before any measurement; rule sha256 02e538a1b7a290cd7ddde5eb17dbaf63b4f0b6d2673ffb88944c053744fc7920
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "096e37a3ac54d9aae06f1f0c22235341a0340dbe93fda7a21459e612968c44c7",
+ "name": "run_length",
+ "plant": null,
+ "rule": {
+  "changes": "A probe on his pages before this run (rule sha 775c6c15): the check 'page plant has free share under 0.5' failed\n(0.88 to 1.07): a length set per page is free of the neighbours when whole pages are held out, so the page plant is\ntold by the page measure, not by the free share; the check is now 'page plant at page z >= 3'. The probe showed his\npages: free share 1.19 (406 runs, the held-out model pays for its contexts), ee 0.95, i 0.70.",
+  "checks": [
+   {
+    "candidates": "carrier",
+    "condition": "free share >= 0.5",
+    "name": "carrier",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "orthography",
+    "condition": "free share >= 0.5",
+    "name": "orthography",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "page",
+    "condition": "page z >= 3",
+    "name": "page",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "free share >= 0.5",
+  "power": null,
+  "prediction": "The heretic's wall P10: the count of e and i holds the page (I219, I220), so it may be a carrier the canon throws away\n(a run of e read as a repeated sign). If it is a carrier, more than half of the entropy of the length survives the\nneighbours and the place in the word held out (free share >= 0.5). My expectation, written before: e is mostly told by\nits neighbours (free share 0.3 to 0.5, after k and before o/y the length still varies), i is told by its end (n vs r)\nless than e; the page adds a little beyond the context (I219), the run before in the line adds a little (babble).",
+  "show": [
+   "H c0",
+   "H c2",
+   "H c3",
+   "H c4",
+   "free share",
+   "page z",
+   "rest z",
+   "before z",
+   "runs"
+  ]
+ },
+ "script": "run_length.py",
+ "script sha256": "41c1a57724cb753b3f994995b174afb1cdd08a7938159c57876167471cd1d6f1",
+ "seed": 241113,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  The heretic's wall P10: the count of e and i holds the page (I219, I220), so it may be a carrier the canon throws away
+  (a run of e read as a repeated sign). If it is a carrier, more than half of the entropy of the length survives the
+  neighbours and the place in the word held out (free share >= 0.5). My expectation, written before: e is mostly told by
+  its neighbours (free share 0.3 to 0.5, after k and before o/y the length still varies), i is told by its end (n vs r)
+  less than e; the page adds a little beyond the context (I219), the run before in the line adds a little (babble).
+changes of the tool after an earlier look (known before this run):
+  A probe on his pages before this run (rule sha 775c6c15): the check 'page plant has free share under 0.5' failed
+  (0.88 to 1.07): a length set per page is free of the neighbours when whole pages are held out, so the page plant is
+  told by the page measure, not by the free share; the check is now 'page plant at page z >= 3'. The probe showed his
+  pages: free share 1.19 (406 runs, the held-out model pays for its contexts), ee 0.95, i 0.70.
+
+null: 200 deals of the lengths inside every c3; held out: every other page
+
+
+==============================================================================================================
+CONTROL TABLE (run_length): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       H c0                       H c2                       H c3                       H c4                 free share                     page z                     rest z                   before z                       runs
+  carrier                          4        1.566 [1.562 1.571]        1.607 [1.579 1.632]        1.643 [1.603 1.686]        1.709 [1.660 1.768]        1.049 [1.027 1.073]   -0.3872 [-0.6225 0.0194]     -0.0687 [-1.446 1.006]      0.9692 [0.5351 3.267]          6756 [2916 10595]
+  orthography                      4     0.7868 [0.7489 0.8247]     0.1758 [0.1743 0.1773]     0.0824 [0.0424 0.1223]     0.0788 [0.0405 0.1171]     0.1074 [0.0514 0.1633]                          -                          -                          -          6756 [2916 10595]
+  page                             4        1.314 [1.140 1.392]        1.150 [1.085 1.278]        1.225 [1.125 1.387]        1.331 [1.241 1.519]      0.9555 [0.8768 1.074]        88.390 [30.342 140]       1.102 [0.1671 2.595]      20.989 [6.497 34.823]          6756 [2916 10595]
+  dealt                            4        1.031 [1.022 1.040]        1.072 [1.056 1.091]        1.110 [1.084 1.178]        1.166 [1.128 1.251]        1.077 [1.042 1.152]    -0.7467 [-1.394 0.8782]    0.1177 [-0.5627 0.4967]     -0.2691 [-1.223 1.694]          6756 [2916 10595]
+  his pages                        1                     0.8744                     0.9506                      1.036                      1.077                      1.185                      1.304                     0.0605                    -0.6128                        406
+  ZL A                             1                      1.025                     0.9218                     0.9828                      1.040                     0.9584                     0.5599                     0.4409                     0.2574                       2916
+  ZL B                             1                      1.040                     0.8586                     0.8763                     0.9011                     0.8427                      8.787                      3.078                      3.539                      10595
+  ZL hand 1                        1                      1.034                     0.9278                     0.9928                      1.051                     0.9603                     0.4039                     0.5040                     0.2630                       2731
+  ZL hand 2                        1                     0.9286                     0.8070                     0.8298                     0.8580                     0.8937                      6.099                      1.131                      2.083                       4738
+  ZL hand 3                        1                      1.127                     0.9324                     0.9565                     0.9830                     0.8484                      5.240                      2.621                      1.030                       5331
+  ZL hand 4                        1                      1.016                      1.091                      1.141                      1.150                      1.122                     0.4536                    -0.1520                     0.6143                        226
+  ZL hand 5                        1                     0.8608                     0.8628                     0.8895                     0.9124                      1.033                     -1.349                     0.1216                     0.5190                        496
+  his pages | e ee (beside)        1                      1.645                      1.426                      1.567                      1.617                     0.9528                      2.775                    -0.1028                     -1.433                        682
+  ZL A | e ee (beside)             1                      1.444                      1.230                      1.261                      1.299                     0.8735                      9.909                      3.694                      7.911                       6614
+  ZL B | e ee (beside)             1                      1.754                      1.313                      1.331                      1.351                     0.7590                     14.652                     12.857                      4.696                      13593
+  ZL hand 1 | e ee (beside)        1                      1.434                      1.224                      1.257                      1.298                     0.8766                     10.643                      3.887                      6.830                       6297
+  ZL hand 2 | e ee (beside)        1                      1.736                      1.251                      1.281                      1.286                     0.7378                     10.352                     12.902                      4.248                       6034
+  ZL hand 3 | e ee (beside)        1                      1.739                      1.372                      1.405                      1.436                     0.8081                     11.387                      6.062                      1.836                       6954
+  ZL hand 4 | e ee (beside)        1                      1.762                      1.621                      1.748                      1.827                     0.9921                     0.4921                    -0.1643                     0.4743                        317
+  ZL hand 5 | e ee (beside)        1                      1.731                      1.471                      1.571                      1.641                     0.9079                    -0.6020                      1.320                    -0.5268                        624
+  his pages | i (beside)           1                      1.209                     0.8478                     0.8432                     0.8452                     0.6977                     0.3664                    -0.2834                      1.165                        559
+  ZL A | i (beside)                1                      1.426                     0.7615                     0.7748                     0.8023                     0.5435                     0.7824                     0.3862                      1.816                       3483
+  ZL B | i (beside)                1                      1.507                     0.7499                     0.7548                     0.7870                     0.5007                     18.024                      1.840                      3.995                       9227
+  ZL hand 1 | i (beside)           1                      1.451                     0.8213                     0.8342                     0.8602                     0.5749                     0.7960                     0.7772                      1.565                       2945
+  ZL hand 2 | i (beside)           1                      1.494                     0.7402                     0.7711                     0.8108                     0.5163                     11.793                      1.181                      1.217                       3805
+  ZL hand 3 | i (beside)           1                      1.502                     0.8096                     0.8201                     0.8557                     0.5461                     11.528                      1.493                      3.895                       5529
+  ZL hand 4 | i (beside)           1                      1.345                      1.114                      1.117                      1.163                     0.8301                     0.2472                     0.4505                     0.0990                        238
+  ZL hand 5 | i (beside)           1                      1.180                     0.8799                     0.8832                     0.8874                     0.7483                      1.437                    -0.2904                    -0.3208                        273
+
+CHECKS (fixed in the registration)
+  carrier    free share >= 0.5 over carrier (at least 0.9): 4 of 4 satisfy it  -> pass
+  orthography free share >= 0.5 over orthography (at most 0.1): 0 of 4 satisfy it  -> pass
+  page       page z >= 3 over page (at least 0.9): 4 of 4 satisfy it  -> pass
+
+VERDICT (rule: free share >= 0.5 per unit)
+  his pages            value +1.185  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL A                 value +0.9584  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL B                 value +0.8427  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL hand 1            value +0.9603  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL hand 2            value +0.8937  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL hand 3            value +0.8484  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL hand 4            value +1.122  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  ZL hand 5            value +1.033  power nan, effect seen at power nan = nan of the reference  -> holds (free share >= 0.5)
+  VERDICT: holds
+  rule sha256 02e538a1b7a290cd7ddde5eb17dbaf63b4f0b6d2673ffb88944c053744fc7920, registered 2026-11-24T05:01:34Z; 40 rows, 358 s
+
+CONTEXTS of a run of e (canon; before _ after): lengths 1 / 2 / 3 / 4+, entropy in bits
+  his pages
+      ch _ d       39: 35 / 4 / 0 / 0         H 0.48
+      ch _ o       36: 35 / 1 / 0 / 0         H 0.18
+      sh _ o       33: 30 / 3 / 0 / 0         H 0.44
+       k _ o       32: 21 / 10 / 1 / 0        H 1.08
+      sh _ d       29: 24 / 5 / 0 / 0         H 0.66
+       k _ d       25: 17 / 8 / 0 / 0         H 0.90
+      ch _ y       24: 17 / 7 / 0 / 0         H 0.87
+       k _ y       19: 8 / 11 / 0 / 0         H 0.98
+       t _ o       17: 14 / 3 / 0 / 0         H 0.67
+      ch _ k       15: 11 / 3 / 1 / 0         H 1.05
+       t _ d       14: 12 / 2 / 0 / 0         H 0.59
+      sh _ y       12: 10 / 2 / 0 / 0         H 0.65
+  ZL A
+      ch _ o      420: 393 / 27 / 0 / 0       H 0.34
+       k _ o      367: 264 / 97 / 6 / 0       H 0.95
+      ch _ y      328: 239 / 86 / 3 / 0       H 0.90
+       k _ y      267: 85 / 163 / 19 / 0      H 1.23
+      sh _ o      199: 181 / 18 / 0 / 0       H 0.44
+      sh _ y      141: 89 / 52 / 0 / 0        H 0.95
+       t _ o      117: 90 / 25 / 2 / 0        H 0.87
+     ckh _ y       80: 68 / 11 / 1 / 0        H 0.67
+     cth _ y       69: 56 / 13 / 0 / 0        H 0.70
+       t _ y       68: 31 / 33 / 4 / 0        H 1.26
+      ch _ k       41: 31 / 10 / 0 / 0        H 0.80
+     cth _ o       35: 35 / 0 / 0 / 0         H -0.00
+  ZL B
+      ch _ d     1631: 1508 / 123 / 0 / 0     H 0.39
+       k _ d     1404: 651 / 718 / 35 / 0     H 1.14
+       k _ y      877: 202 / 592 / 81 / 2     H 1.21
+      sh _ d      876: 748 / 128 / 0 / 0      H 0.60
+      ch _ y      844: 607 / 227 / 10 / 0     H 0.93
+       t _ d      667: 395 / 258 / 14 / 0     H 1.09
+      ch _ o      648: 568 / 79 / 1 / 0       H 0.55
+      sh _ y      485: 340 / 140 / 5 / 0      H 0.94
+       k _ o      380: 201 / 168 / 11 / 0     H 1.15
+      sh _ o      312: 275 / 37 / 0 / 0       H 0.53
+       t _ y      291: 94 / 184 / 13 / 0      H 1.15
+       t _ o      200: 134 / 62 / 4 / 0       H 1.02
+
+f66r: runs of e between k and o or d (canon), in the order of the page: line, word, length, the run before in the line
+  f66r.50  word  9 okedals      k_d 1  before 1
+  f66r.51  word  3 qokeedar     k_d 2  before 1
+  f66r.51  word  5 okedy        k_d 1  before 2
+  f66r.51  word  6 qokeedy      k_d 2  before 1
+  f66r.51  word  8 okedy        k_d 1  before 2
+  f66r.54  word  1 qokeeody     k_o 2  before -
+  f66r.54  word  2 qokeody      k_o 1  before 2
+  f66r.54  word  3 qokeody      k_o 1  before 1
+  f66r.54  word  6 qokeeody     k_o 2  before 1
+  f66r.54  word  7 okedy        k_d 1  before 2
+  f66r.55  word  1 ykeeody      k_o 2  before -
+  f66r.55  word  3 okeody       k_o 1  before 2
+  f66r.55  word  4 chekeody     k_o 1  before 1
+  f66r.57  word  4 qokeody      k_o 1  before 2
+  f66r.61  word  9 okedy        k_d 1  before 1
+  f66r.67  word  4 okeody       k_o 1  before 1
+  f66r.70  word  2 keody        k_o 1  before 3
+  f66r.70  word  4 keody        k_o 1  before 1
+  f66r.70  word 10 kedy         k_d 1  before 1
+  f66r.71  word  8 qokeody      k_o 1  before 1
+  f66r.72  word  3 ykeeody      k_o 2  before 2
+  f66r.76  word  4 qokedy       k_d 1  before 1
+  f66r.77  word  3 olkeol       k_o 1  before 1
+  f66r.80  word  7 lkeol        k_o 1  before 2
+  f66r.81  word  2 lkeedy       k_d 2  before 1

@@ -1,0 +1,182 @@
+box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: write_order
+registered 2026-11-24T04:52:48Z before any measurement; rule sha256 7eb3211bd43a0f3edbe4fc12fe379b2a0d4d92954895c432ade66973aabcde35
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "1cbf6196fcbacdec51faf62ec8d6cf14f5b0816757bb3ad7ed3ed163e29c9ddf",
+ "name": "write_order",
+ "plant": null,
+ "rule": {
+  "changes": "A probe of power on his pages (500 draws) before this run: the plant then cut the signs of every word where they\nturn back under the row of f57v and sorted the pieces by the secret order; the plant stood at z >= 3 in 2 of 10 and\nthe climb found orders above the secret one (0.78 to 0.86 against 0.77 to 0.80): the pieces kept the grammar of the\nwords. The plant now deals the signs of a word at random into its number of passes. The probe showed his pages: the\nrow from e 0.740, corrected z +1.5; turns at joints of the fewest wheel pieces 0.71 against ups 0.24.",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "base",
+    "condition": "z >= 3",
+    "name": "base",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "garbled",
+    "condition": "z >= 3",
+    "name": "garbled",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "The heretic (24 Nov, after looking, her tokenizer): pairs going up the row read from e 0.812 (14 of 3 000 random orders as\ngood), from o only 0.666; passes per word 1.61 (3 of 400 as few); the start chosen of 11 rotations, corrected p ~0.05 to\n0.08. An earlier probe of b0 (20 Nov, start o, no rotation): 0.36 of the pairs against the row, 6 to 10 % of random\norders as good. If the row is the order of writing, the row of f57v at its best start stands at corrected z >= 3 in\nhis pages, ZL A and ZL B. My expectation, written before: the corrected test is weak (z 1 to 2), the uncorrected start\ne strong; the best orders found put e first because e follows k/t and precedes d/y/o, i.e. word grammar, not the row.",
+  "show": [
+   "A best",
+   "start",
+   "null mean",
+   "z",
+   "p corrected",
+   "A from e",
+   "p from e",
+   "passes"
+  ]
+ },
+ "script": "write_order.py",
+ "script sha256": "e33e2b02a2f390ef0dd8f2ce388603b19975bd9e5083da5adc26f0e53b3df02e",
+ "seed": 241109,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  The heretic (24 Nov, after looking, her tokenizer): pairs going up the row read from e 0.812 (14 of 3 000 random orders as
+  good), from o only 0.666; passes per word 1.61 (3 of 400 as few); the start chosen of 11 rotations, corrected p ~0.05 to
+  0.08. An earlier probe of b0 (20 Nov, start o, no rotation): 0.36 of the pairs against the row, 6 to 10 % of random
+  orders as good. If the row is the order of writing, the row of f57v at its best start stands at corrected z >= 3 in
+  his pages, ZL A and ZL B. My expectation, written before: the corrected test is weak (z 1 to 2), the uncorrected start
+  e strong; the best orders found put e first because e follows k/t and precedes d/y/o, i.e. word grammar, not the row.
+changes of the tool after an earlier look (known before this run):
+  A probe of power on his pages (500 draws) before this run: the plant then cut the signs of every word where they
+  turn back under the row of f57v and sorted the pieces by the secret order; the plant stood at z >= 3 in 2 of 10 and
+  the climb found orders above the secret one (0.78 to 0.86 against 0.77 to 0.80): the pieces kept the grammar of the
+  words. The plant now deals the signs of a word at random into its number of passes. The probe showed his pages: the
+  row from e 0.740, corrected z +1.5; turns at joints of the fewest wheel pieces 0.71 against ups 0.24.
+
+null: 4000 random orders x 17 starts per row; plant: 10 texts with a secret order of writing
+
+
+==============================================================================================================
+CONTROL TABLE (write_order): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     A best                      start                  null mean                          z                p corrected                   A from e                   p from e                     passes
+  plant                           10     0.8192 [0.8125 0.8230]      6.000 [0.0000 13.000]     0.6235 [0.5886 0.6568]        3.276 [3.020 3.986]     0.0002 [0.0002 0.0002]     0.5992 [0.5171 0.8155]     0.0897 [0.0002 0.2534]        1.329 [1.293 1.361]
+  base                            10     0.5917 [0.4776 0.6959]      7.000 [0.0000 15.000]     0.6402 [0.6384 0.6432]     -0.6344 [-1.974 1.100]     0.7319 [0.1485 0.9775]     0.4987 [0.3335 0.6067]     0.6180 [0.2779 0.9813]        1.841 [1.672 2.345]
+  garbled                         10     0.5027 [0.4998 0.5074]      7.000 [0.0000 15.000]     0.5028 [0.5014 0.5045]      0.0080 [-1.694 1.616]     0.4955 [0.0657 0.9580]     0.5001 [0.4957 0.5017]     0.4311 [0.1450 0.8645]        1.907 [1.802 2.016]
+  his pages                        1                     0.7404                     15.000                     0.6283                      1.602                     0.0410                     0.7404                     0.0170                      1.492
+  ZL A                             1                     0.7256                     15.000                     0.6394                      1.663                     0.0130                     0.7256                     0.0017                      1.429
+  ZL B                             1                     0.7551                     15.000                     0.6408                      1.342                     0.0645                     0.7551                     0.0067                      1.464
+  ZL hand 1                        1                     0.7237                     15.000                     0.6397                      1.602                     0.0152                     0.7237                     0.0020                      1.432
+  ZL hand 2                        1                     0.7630                     15.000                     0.6495                      1.255                     0.0800                     0.7630                     0.0097                      1.445
+  ZL hand 3                        1                     0.7493                     15.000                     0.6389                      1.336                     0.0687                     0.7493                     0.0062                      1.468
+  ZL hand 4                        1                     0.6811                     15.000                     0.6177                      1.161                     0.1212                     0.6811                     0.0302                      1.562
+  ZL hand 5                        1                     0.7335                     15.000                     0.6155                      1.618                     0.0455                     0.7335                     0.0160                      1.591
+  his pages | canon | 16=c (beside)     1                     0.7410                     0.0000                     0.6620                      1.007                     0.1797                     0.7410                     0.0305                      1.396
+  ZL A | canon | 16=c (beside)     1                     0.7384                     0.0000                     0.6704                      1.492                     0.0170                     0.7384                     0.0010                      1.343
+  ZL B | canon | 16=c (beside)     1                     0.7665                     0.0000                     0.6730                     0.9456                     0.1800                     0.7665                     0.0282                      1.331
+  ZL hand 1 | canon | 16=c (beside)     1                     0.7348                     0.0000                     0.6691                      1.473                     0.0175                     0.7348                     0.0020                      1.347
+  ZL hand 2 | canon | 16=c (beside)     1                     0.7714                     0.0000                     0.6815                     0.8640                     0.1980                     0.7714                     0.0337                      1.326
+  ZL hand 3 | canon | 16=c (beside)     1                     0.7698                     0.0000                     0.6728                      1.061                     0.1647                     0.7698                     0.0302                      1.321
+  ZL hand 4 | canon | 16=c (beside)     1                     0.7071                     0.0000                     0.6448                      1.249                     0.1262                     0.7071                     0.0165                      1.387
+  ZL hand 5 | canon | 16=c (beside)     1                     0.7117                     0.0000                     0.6449                     0.7492                     0.2589                     0.7117                     0.0500                      1.470
+  his pages | ee | 16=e (beside)     1                     0.7360                     15.000                     0.6156                      1.849                     0.0182                     0.7360                     0.0087                      1.572
+  ZL A | ee | 16=e (beside)        1                     0.7087                     15.000                     0.6068                      1.584                     0.0297                     0.7087                     0.0020                      1.570
+  ZL B | ee | 16=e (beside)        1                     0.7471                     15.000                     0.6328                      1.443                     0.0545                     0.7471                     0.0035                      1.522
+  ZL hand 1 | ee | 16=e (beside)     1                     0.7064                     15.000                     0.6039                      1.579                     0.0397                     0.7064                     0.0012                      1.578
+  ZL hand 2 | ee | 16=e (beside)     1                     0.7515                     15.000                     0.6417                      1.302                     0.0725                     0.7515                     0.0072                      1.508
+  ZL hand 3 | ee | 16=e (beside)     1                     0.7443                     15.000                     0.6295                      1.497                     0.0397                     0.7443                     0.0020                      1.519
+  ZL hand 4 | ee | 16=e (beside)     1                     0.6804                     15.000                     0.6054                      1.324                     0.0917                     0.6804                     0.0340                      1.633
+  ZL hand 5 | ee | 16=e (beside)     1                     0.7267                     15.000                     0.6062                      1.689                     0.0375                     0.7267                     0.0105                      1.665
+  his pages | ee | 16=c (beside)     1                     0.7355                     0.0000                     0.6543                      1.008                     0.1850                     0.7355                     0.0242                      1.417
+  ZL A | ee | 16=c (beside)        1                     0.7270                     0.0000                     0.6571                      1.367                     0.0160                     0.7270                     0.0007                      1.382
+  ZL B | ee | 16=c (beside)        1                     0.7657                     0.0000                     0.6660                     0.9699                     0.1792                     0.7657                     0.0327                      1.342
+  ZL hand 1 | ee | 16=c (beside)     1                     0.7227                     0.0000                     0.6576                      1.299                     0.0260                     0.7227                     0.0022                      1.388
+  ZL hand 2 | ee | 16=c (beside)     1                     0.7706                     0.0000                     0.6762                     0.8978                     0.1860                     0.7706                     0.0317                      1.338
+  ZL hand 3 | ee | 16=c (beside)     1                     0.7696                     0.0000                     0.6684                      1.071                     0.1665                     0.7696                     0.0267                      1.329
+  ZL hand 4 | ee | 16=c (beside)     1                     0.7118                     0.0000                     0.6428                      1.231                     0.1310                     0.7118                     0.0160                      1.397
+  ZL hand 5 | ee | 16=c (beside)     1                     0.7058                     0.0000                     0.6454                     0.6827                     0.2892                     0.7058                     0.0495                      1.497
+
+CHECKS (fixed in the registration)
+  plant      z >= 3 over plant (at least 0.9): 10 of 10 satisfy it  -> pass
+  base       z >= 3 over base (at most 0.1): 0 of 10 satisfy it  -> pass
+  garbled    z >= 3 over garbled (at most 0.1): 0 of 10 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  his pages            value +1.602  power 0.06, effect seen at power 0.2687 = 1.36 of the reference  -> weak (power 0.06 under 0.8)
+  ZL A                 value +1.663  power 0.14, effect seen at power 0.1991 = 1.01 of the reference  -> weak (power 0.14 under 0.8)
+  ZL B                 value +1.342  power 0.03, effect seen at power 0.3272 = 1.65 of the reference  -> weak (power 0.03 under 0.8)
+  ZL hand 1            value +1.602  power 0.13, effect seen at power 0.2012 = 1.02 of the reference  -> weak (power 0.13 under 0.8)
+  ZL hand 2            value +1.255  power 0.03, effect seen at power 0.3475 = 1.75 of the reference  -> weak (power 0.03 under 0.8)
+  ZL hand 3            value +1.336  power 0.04, effect seen at power 0.3176 = 1.60 of the reference  -> weak (power 0.04 under 0.8)
+  ZL hand 4            value +1.161  power 0.12, effect seen at power 0.2098 = 1.06 of the reference  -> weak (power 0.12 under 0.8)
+  ZL hand 5            value +1.618  power 0.05, effect seen at power 0.2803 = 1.42 of the reference  -> weak (power 0.05 under 0.8)
+  VERDICT: weak
+  rule sha256 7eb3211bd43a0f3edbe4fc12fe379b2a0d4d92954895c432ade66973aabcde35, registered 2026-11-24T04:52:48Z; 62 rows, 86 s
+
+CLIMB on the plants (must find the secret order; distance = share of pairs of written signs the other way)
+  plant 0 on ZL A: found 0.8147, secret 0.8147, same order of written signs: True
+  plant 1 on ZL B: found 0.8230, secret 0.8230, same order of written signs: True
+  plant 2 on ZL A: found 0.8155, secret 0.8155, same order of written signs: False
+  plant 3 on ZL B: found 0.8221, secret 0.8221, same order of written signs: True
+
+CLIMB on the manuscript (best orders found; the row of f57v from e for comparison)
+  his pages  canon 16=e: best 0.793 [(172) x o (171) l r t fp k 16 d s m (v) (169v) (170) y], distance to the row 0.32; row from e 0.740, row best start 0.740 at 16
+  ZL A       canon 16=e: best 0.736 [v fp o l t (171) (169v) (170) (172) (x) k r d 16 s m y], distance to the row 0.39; row from e 0.726, row best start 0.726 at 16
+  ZL B       canon 16=e: best 0.866 [o l (170) (v) (171) (169v) (172) t r fp k 16 d s x y m], distance to the row 0.33; row from e 0.755, row best start 0.755 at 16
+  his pages  canon 16=c: best 0.813 [x o l (171) r (172) t k fp s d (v) (169v) (16) m (170) y], distance to the row 0.25; row from e 0.741, row best start 0.741 at o
+  ZL A       canon 16=c: best 0.746 [v fp o l r (169v) (170) k t (16) (172) (x) (171) d s m y], distance to the row 0.27; row from e 0.738, row best start 0.738 at o
+  ZL B       canon 16=c: best 0.873 [o l fp (v) (171) (172) t r k (169v) s d (170) x (16) y m], distance to the row 0.31; row from e 0.767, row best start 0.767 at o
+  his pages  ee    16=e: best 0.765 [o (169v) l t r fp k 16 d (v) (171) (172) (170) m s x y], distance to the row 0.32; row from e 0.736, row best start 0.736 at 16
+  ZL A       ee    16=e: best 0.761 [(172) t fp (170) k v 16 (x) o r l d (171) s (169v) y m], distance to the row 0.48; row from e 0.709, row best start 0.709 at 16
+  ZL B       ee    16=e: best 0.849 [o l r t fp k 16 d (170) s (v) (169v) (172) x (171) y m], distance to the row 0.32; row from e 0.747, row best start 0.747 at 16
+  his pages  ee    16=c: best 0.813 [x o (170) l r (169v) (v) (172) (16) t fp k s (171) d m y], distance to the row 0.27; row from e 0.735, row best start 0.735 at o
+  ZL A       ee    16=c: best 0.737 [v (16) fp o (169v) (170) (x) l k (171) t (172) r d s m y], distance to the row 0.31; row from e 0.727, row best start 0.727 at o
+  ZL B       ee    16=c: best 0.874 [o l t (171) r fp (169v) (v) (170) k (16) s (172) d x y m], distance to the row 0.31; row from e 0.766, row best start 0.766 at o
+
+TURNS (canon, 16=e; the row of f57v from e against 200 random orders at their best start)
+  his pages: words of 1 / 2 / 3 / 4+ passes 621 / 374 / 66 / 6
+    inside up                    row 0.740   random orders 0.631 sd 0.071   z +1.55   as high 9/200
+    across the space up          row 0.144   random orders 0.217 sd 0.055   z -1.34   as high 180/200
+    turns at a joint             row 0.709   random orders 0.525 sd 0.081   z +2.27   as high 2/200
+    ups at a joint               row 0.254   random orders 0.292 sd 0.032   z -1.19   as high 184/200
+    turns minus ups at a joint   row 0.455   random orders 0.233 sd 0.109   z +2.04   as high 2/200
+  ZL A: words of 1 / 2 / 3 / 4+ passes 6804 / 3441 / 571 / 23
+    inside up                    row 0.726   random orders 0.637 sd 0.054   z +1.62   as high 4/200
+    across the space up          row 0.227   random orders 0.256 sd 0.050   z -0.58   as high 142/200
+    turns at a joint             row 0.692   random orders 0.515 sd 0.091   z +1.94   as high 3/200
+    ups at a joint               row 0.232   random orders 0.276 sd 0.042   z -1.04   as high 174/200
+    turns minus ups at a joint   row 0.460   random orders 0.239 sd 0.130   z +1.70   as high 4/200
+  ZL B: words of 1 / 2 / 3 / 4+ passes 12695 / 8141 / 923 / 46
+    inside up                    row 0.755   random orders 0.640 sd 0.088   z +1.31   as high 9/200
+    across the space up          row 0.108   random orders 0.199 sd 0.049   z -1.87   as high 192/200
+    turns at a joint             row 0.562   random orders 0.440 sd 0.089   z +1.38   as high 22/200
+    ups at a joint               row 0.266   random orders 0.293 sd 0.045   z -0.59   as high 159/200
+    turns minus ups at a joint   row 0.296   random orders 0.147 sd 0.131   z +1.14   as high 32/200

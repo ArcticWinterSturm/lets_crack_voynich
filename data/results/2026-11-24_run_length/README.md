@@ -11,9 +11,9 @@ kontrola = "registrace box.control předem (sha 02e538a1…, 05:01:34Z), pravidl
 skript = "workbench/b0/2026-11-24_znak/run_length.py (common.py); první slovo řádku line_start_runs.py"
 commit = "viz git log"
 verdikt = "platí (s mezí): sousedé a místo ve slově řeknou o délce běhu `e` málo (free share 0,84 až 0,96 kanon, 0,74 až 0,88 ee), o počtu `i` víc (0,50 až 0,57); volná je délka za vysokým znakem, za `ch`/`sh` je skoro vždy jedno `e`; v B nese délka stránku, předchozí běh v řádku a začátek řádku"
-vysledek = "e kanon free share jeho stránky / A / B 1,19 / 0,96 / 0,84 (H(L) 0,87 / 1,03 / 1,04 bitu), ruce 1 / 2 / 3 0,96 / 0,89 / 0,85; page z 1,3 / 0,6 / 8,8, zbytek slova z 0,1 / 0,4 / 3,1, předchozí běh v řádku z −0,6 / 0,3 / 3,5; e ee free share 0,95 / 0,87 / 0,76, page z 2,8 / 9,9 / 14,7, předchozí běh 7,9 (A); i free share 0,70 / 0,54 / 0,50, page z 0,4 / 0,8 / 18,0; za `ch` před `d` 1 508 / 123 běhů o 1 / 2 `e` (B), za `k` před `y` 202 / 592 / 81; běh 2+ za `k`/`t` v prvním slově řádku B 0,146 nad ostatními slovy (z +5,5), A +0,10 (z +2,0)"
+vysledek = "e kanon free share jeho stránky / A / B 1,19 / 0,96 / 0,84 (H(L) 0,87 / 1,03 / 1,04 bitu), ruce 1 / 2 / 3 0,96 / 0,89 / 0,85; page z 1,3 / 0,6 / 8,8, zbytek slova z 0,1 / 0,4 / 3,1, předchozí běh v řádku z −0,6 / 0,3 / 3,5; e ee free share 0,95 / 0,87 / 0,76, page z 2,8 / 9,9 / 14,7, předchozí běh 7,9 (A); i free share 0,70 / 0,54 / 0,50, page z 0,4 / 0,8 / 18,0; za `ch` před `d` 1 508 / 123 běhů o 1 / 2 `e` (B), za `k` před `y` 202 / 592 / 81; běh 2+ za `k`/`t` v prvním slově řádku B 0,146 nad ostatními slovy (z +5,5), A +0,10 (z +2,0), jen mezi běhy o 1+ `e`; mezi všemi slovy s `k`/`t` (běh 0 počítaný) B +0,029, A −0,029"
 fakta = ["I382"]
-soubory = ["workbench/b0/2026-11-24_znak/run_length_run.txt", "workbench/b0/2026-11-24_znak/line_start_runs_run.txt"]
+soubory = ["run_length_run.txt", "line_start_runs_run.txt", "first_word_defs_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
 ```
@@ -59,9 +59,30 @@ Okolí, stránka i řádek jsou u `qokeeody` a `qokeody` stejné, takže o jedni
 - vynechávání po každé druhé stránce s ústupem β = 2;
 - free share ≥ 0,5 jako hranice „volné“ (nosič i nastavení stránky jsou volné vůči sousedům; rozliší je míra stránky).
 
+**Rozpor s `line_plan` (d), vyřešený** (`first_word_defs_run.txt`, `workbench/b0/2026-11-24_znak/first_word_defs.py`). Obě sondy se mění po jednom rozdílu na stejném textu, se stejnou nulou (slova v řádku či kusu přeházená, 200 losů).
+
+| krok | definice | B | A |
+|---|---|---|---|
+| D0 | moje: běhy mezi `k`/`t` a `o`/`y`/`d`, řádky, první slovo proti všem ostatním | +0,146 (z +5,9) | +0,103 (z +2,2) |
+| D1 | každý běh hned za `k`/`t` | +0,128 (z +4,7) | +0,102 (z +2,1) |
+| D2 | D1, proti vnitřním slovům (bez posledního) | +0,124 (z +5,4) | +0,092 (z +2,2) |
+| D3 | D2, kusy řádku (`word.part`) místo řádků | +0,104 (z +4,8) | +0,100 (z +2,6) |
+| D4 | `meze_e_run`: slova s `k`/`t`, běh za prvním `k`/`t`, **běh 0 se počítá**, kusy, proti vnitřním | +0,029 (z +2,8) | −0,029 (z −0,6) |
+| D4' | D4 jen u slov, kde za `k`/`t` aspoň jedno `e` je | +0,108 (z +5,5) | +0,107 (z +2,4) |
+
+- **Rozdíl dělá jediná věc: slova s `k`/`t` bez `e` za ním.** D4 je počítá jako 0, moje sonda je vynechává. Takových slov je 58 až 61 %, v prvním slově B o něco víc (0,61 proti 0,58). Příklady prvních slov řádků v B, která D4 počítá jako 0 a D0 vůbec: `psheoky` (f26r.1), `tchedy` (f26v.8), `qotar` (f31r.4), `tol` (f31r.10), `ytchedy` (f33r.2), `taiin` (f33r.4).
+- Řádky proti kusům, vnitřní proti všem ostatním a podmínka na znak za během hýbou číslem jen o 0,02 až 0,04.
+- Jednotky jsou v obou sondách stejné: kanon, `ch` jednotka (ne `ee`), lavice `ckh`/`cth` není `k`/`t`. Ani jedna sonda neubírá znak navíc na začátku řádku.
+- **Které číslo platí pro kterou otázku:**
+  - „Když za vysokým znakem běh `e` je, je v prvním slově delší?“ Ano: B +0,10 až +0,15 (z 4,7 až 5,9), A +0,09 až +0,11 (z 2,1 až 2,6, hraniční), jeho stránky nic (z 0,2, 116 běhů). Platí moje číslo, i v definici D4'.
+  - „Má slovo s vysokým znakem v prvním slově řádku častěji dvě a víc `e` hned za ním?“ Skoro ne: B +0,029 (z 2,8), A −0,029. Platí číslo `line_plan` (d). První slovo totiž má o něco častěji žádné `e`.
+  - Obojí dohromady: první slovo v B je spíš na krajích (žádné `e`, nebo dlouhý běh), ne prostě „víc `e`“.
+- **Podle místa v řádku** (D4', podíl 2+ na 1. až 6. slově): B 0,65 / 0,57 / 0,55 / 0,54 / 0,50 / 0,53 klesá od prvního slova; A 0,53 / 0,51 / 0,37 / 0,33 / 0,42 / 0,42, tedy první a druhé slovo vysoko, pak skok dolů. „Nejvyšší má druhé slovo“ z `line_plan` je u D4 v A a na jeho stránkách (0,09 / 0,14 a 0,09 / 0,21), tedy ve verzi s nulami.
+- Moje sonda chybu nemá, jen odpovídá na podmíněnou otázku; v hlavičce a výsledku výš je to teď řečeno. Dřívější z +5,5 byl s nulou délek rozdaných v témž okolí, s nulou přeházených slov je to z +5,9.
+
 **Meze:**
 - „Volné vůči okolí“ neznamená nosič otevřeného textu: náhodná volba písaře dá totéž. Nosič by se poznal jen po přečtení.
 - Na jeho stránkách je běhů málo (406) a model okolí na vynechaných stránkách prodělá (free share 1,19).
 - Přebytky v bitech jsou ve výpisu jen jako z.
 
-**Soubory:** `workbench/b0/2026-11-24_znak/run_length_run.txt` (registrace, kontrola, řádky, okolí, ukázka f66r), `line_start_runs_run.txt` (první slovo řádku).
+**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `run_length_run.txt` (registrace, kontrola, řádky, okolí, ukázka f66r), `line_start_runs_run.txt` (první slovo řádku), `first_word_defs_run.txt` (rozpor s `line_plan` (d)).

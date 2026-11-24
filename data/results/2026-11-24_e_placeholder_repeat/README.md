@@ -1,0 +1,64 @@
+# 2026-11-24 e_placeholder_repeat
+
+```toml
+jmeno = "e_placeholder_repeat"
+datum = 2026-11-24
+co = "Opakování I380 (S8: běh `e` jako zástup za nepsané sousedy v řadě f57v) beze změny registrace na půlkách jazyka A po stránkách střídavě a po rukách; a nová registrace předem pro variantu z místa, kde se I380 láme: `ch` je zápis znaku místa 16 a jeho nepsaný pravý soused `172` dovolí jedno `e` za `ch`"
+otazka = "Drží řada f57v mezi nejlepšími přeskládanými řadami na obou půlkách A zvlášť a po rukách? Opraví pravidlo „za `ch` jedno `e`“, naladěné na lichých stránkách A, zlom v B a drží na sudých stránkách A, které nevidělo?"
+mira = "Jako I380: V = podíl běhů `e` delších než mez z nepsaných sousedů v řadě (16=e, orientace left, součet stran), p = pořadí řady f57v mezi přeskládanými řadami. Varianta `ch`: `ch` je znak místa 16 (psaný), holé `e` je jen běh, mez za `ch` = jeho praví nepsaní sousedé (v řadě f57v `172`, tedy 1), ostatní jako I380."
+nula = "přeskládání 17 míst řady na kruhu (stejný počet psaných a nepsaných), 5 000 losů (opakování), 2 000 (varianta `ch`); místo 16 se stěhuje i se svým pravidlem"
+kontrola = "opakování: táž registrace (sha c0867ff3…, týž skript e_placeholder.py, nová hlavička 05:15:00Z), plant 9 z 10, negativy 0 z 10 a 0 z 10; varianta `ch`: nová registrace e_placeholder_ch (sha 01bc4831…, 05:19:40Z) s předpovědí zapsanou po ladění na lichých stránkách A a před během, plant (každý běh oříznutý na mez tajné řady s týmž pravidlem) p <= 0,01 v 9 z 10, negativy (neplantovaný text, běhy přesunuté v rámci slova) 0 z 10; obě prošly"
+skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (beze změny; nové sady textu jen v common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)"
+commit = "viz git log"
+verdikt = "I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé"
+vysledek = "opakování, kanon 16=e left sum: liché stránky A V 0,110, p 0,0018 (9. z 5 000), opravené 0,006; sudé V 0,098, p 0,0008 (4. z 5 000), opravené 0,002; ruka 1 p 0,0018; ostatní ruce A (ruka 3, 2 stránky, 167 běhů) p 0,0006; 16=c: 0,0016 / 0,0006. Varianta `ch` (vybraná na lichých stránkách: V 0,094, p 0,0025 proti I380 0,110, 0,0020): sudé stránky A V 0,075, p 0,0010; B V 0,176, p 0,019 (I380 0,346, 0,099); jeho stránky V 0,175, p 0,010 (I380 0,288, 0,044)"
+fakta = []
+soubory = ["halves_run.txt", "ch_tune_run.txt", "ch_judge_run.txt"]
+data_v_gitu = true
+vyplneno = "subagentka agentky kola (worktree znak_1124), 24. 11. 2026"
+```
+
+**Otázka.** Agentka kola po zápisu I380 (24. 11. 2026): I380 je první kladná vazba pořadí řady na text, ale hypotéza vznikla na jazyce A a registrace se opravovala, když už byla čísla rukopisu vidět. Než se na ni něco postaví, má ji zopakovat tatáž registrace na datech, která neviděla.
+
+**Výsledek.**
+
+- **Opakování beze změny** (`halves_run.txt`). Sha registrace je táž (c0867ff3). Řada f57v je mezi přeskládanými řadami:
+
+  | sada | pořadí z 5 000 | p | opravené p |
+  |---|---|---|---|
+  | liché stránky A (57 stránek, 1 374 běhů) | 9. | 0,0018 | 0,006 |
+  | sudé stránky A (57 stránek, 1 353 běhů) | 4. | 0,0008 | 0,002 |
+  | ruka 1 | | 0,0018 | |
+  | zbytek A (ruka 3, 2 stránky, 167 běhů) | | 0,0006 | |
+
+  V je na obou půlkách 0,10 až 0,11, tedy předpověď V = 0 neplatí ani tady. **Naslepo to není:** kacířka hypotézu (řadu, nepsané znaky, orientaci left) vymyslela na celém A. Půlky ukazují, že vazba nestojí na několika stránkách, ne že by předpověděla neviděná data. Neviděná data jsou B a tam I380 zůstává slabé (p 0,099).
+- **Varianta `ch` jako nová registrace** (`ch_tune_run.txt`, `ch_judge_run.txt`).
+  - *Ladění*, jen na lichých stránkách A:
+
+    | varianta | V | p |
+    |---|---|---|
+    | I380 | 0,110 | 0,0020 |
+    | „`ch` = místo 16, za `ch` pravý soused“ | 0,094 | 0,0025 |
+    | „`ch` = místo 16, left“ | 0,138 | 0,0070 |
+    | „`ch` i `sh` = místo 16“ | 0,080 | 0,0030 |
+
+    Vybrána předem vyslovená varianta jen s `ch`. V A pravidlo V sníží, ale nula s ním, takže pořadí řady se nezlepší.
+  - *Soud*: na sudých stránkách A (ladění je nevidělo) p 0,0010, V 0,075. V B V 0,176, p 0,019; předpověď byla V 0,20 až 0,25 a p 0,02 až 0,10, takže V vyšlo líp, než se čekalo, a p na spodní hraně. Jeho stránky p 0,010.
+  - B naslepo není: pravidlo vzniklo ze zlomu `ch_d` + `e` v B.
+
+**Co s `ch`.** Čtení „`ch` je psaný znak místa 16 a za ním smí jedno `e` (soused `172`)“ odstraní nejčastější zlom v B a v A nic nezkazí. B se ale pod 0,01 nedostane: zbývá `sh_d` + `e` (748) a `t_d` + `ee` (258). Je to oprava jednoho zlomu, ne jazyk B. Dál zkusit `sh` se svým místem (v A na lichých stránkách dalo 0,080 / 0,0030; v B je to druhý zlom) jako novou registraci s laděním na jedné půlce B a soudem na druhé.
+
+**Osy, které rozhodla subagentka (ne on):**
+- půlky po stránkách střídavě v pořadí ZL (liché = 1., 3., … stránka A);
+- „ostatní ruce A“ = ruka 3 (dvě stránky);
+- varianta `ch` jen s `ch` (bez `sh`), orientace left kromě strany za `ch`;
+- `e` v ní není znak řady;
+- 2 000 losů nuly u nové registrace.
+
+**Meze:**
+- Opakování na A nemůže být naslepo, protože hypotéza vznikla na celém A.
+- Varianta `ch` v B není naslepo, protože vznikla ze zlomů B. Naslepo je jen na sudých stránkách A, kde ale pravidlo skoro nic nemění.
+- Bez deklarované síly (pravidlo na pořadí), takže „slabé“ v B není „ne“.
+- `ch_tune_run.txt` vypsal skript před jedinou změnou textu výpisu (popisek „scored runs“ → „runs“; čísla jsou všechny běhy).
+
+**Soubory:** (v této složce; skripty ve `workbench/b0/2026-11-24_znak/`) `halves_run.txt` (opakování I380 na půlkách a rukách A), `ch_tune_run.txt` (ladění na lichých stránkách A), `ch_judge_run.txt` (nová registrace, soud na sudých stránkách A a v B).

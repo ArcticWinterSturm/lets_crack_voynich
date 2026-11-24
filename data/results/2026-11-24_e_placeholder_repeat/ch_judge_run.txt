@@ -1,0 +1,92 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: e_placeholder_ch
+registered 2026-11-24T05:19:40Z before any measurement; rule sha256 01bc48310f7e34adb799d6960b30079f57ac678471e124e909e4a61722f8a1da
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "2915062050415247899f7016c1e6832cfbdb4e47f46ea6e01c97ef54529980e1",
+ "name": "e_placeholder_ch",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "p <= 0.01",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "base",
+    "condition": "p <= 0.01",
+    "name": "base",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "moved",
+    "condition": "p <= 0.01",
+    "name": "moved",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p <= 0.01",
+  "power": null,
+  "prediction": "Chosen on the odd pages of A before this run (ch_tune_run.txt): 'ch = place 16, after ch right' gave V 0.094, p 0.0025\nagainst I380's 0.110, 0.0020 on the same pages (the null drops with V, the rank does not improve); 'ch, sh' 0.080, 0.0030;\n'ch = place 16, left' 0.138, 0.0070. The hypothesis was formed on the breaks of B (ch_d + e 1 508 of 3 523), so B is\nnot blind to it; the even pages of A are (neither the ch rule nor its tuning saw them).\nPrediction: even pages of A p <= 0.01 (as I380 there), V near 0.09. B: the ch_d + e breaks become allowed (bound 0 + 1),\nV falls from 0.35 to 0.20 to 0.25 (sh_d + e 748 and t_d + ee 258 stay), and p stays weak (0.02 to 0.10): the rule\nmends the commonest break but not the language. The plant stands at p <= 0.01; base and moved do not.",
+  "show": [
+   "V",
+   "null mean",
+   "p",
+   "runs"
+  ]
+ },
+ "script": "e_placeholder_ch.py",
+ "script sha256": "61bca8a7633c161b7f05a5e4f07722ccd0be94332a22eb6aa2c08d6909b5a073",
+ "seed": 241116,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Chosen on the odd pages of A before this run (ch_tune_run.txt): 'ch = place 16, after ch right' gave V 0.094, p 0.0025
+  against I380's 0.110, 0.0020 on the same pages (the null drops with V, the rank does not improve); 'ch, sh' 0.080, 0.0030;
+  'ch = place 16, left' 0.138, 0.0070. The hypothesis was formed on the breaks of B (ch_d + e 1 508 of 3 523), so B is
+  not blind to it; the even pages of A are (neither the ch rule nor its tuning saw them).
+  Prediction: even pages of A p <= 0.01 (as I380 there), V near 0.09. B: the ch_d + e breaks become allowed (bound 0 + 1),
+  V falls from 0.35 to 0.20 to 0.25 (sh_d + e 748 and t_d + ee 258 stay), and p stays weak (0.02 to 0.10): the rule
+  mends the commonest break but not the language. The plant stands at p <= 0.01; base and moved do not.
+changes of the tool after an earlier look (known before this run):
+  none
+
+variant: ch = place 16, after ch right; tuned on ZL A odd pages; null 2000 rearranged rows; plant 10 texts
+
+
+==============================================================================================================
+CONTROL TABLE (e_placeholder_ch): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          V                  null mean                          p                       runs
+  plant                           10     0.0000 [0.0000 0.0000]     0.4496 [0.3793 0.5062]     0.0005 [0.0005 0.0130]         1680 [54.000 9027]
+  base                            10     0.7894 [0.2708 0.9900]     0.5524 [0.5424 0.5644]     0.8266 [0.0835 0.9935]          6016 [1437 10595]
+  moved                           10     0.4555 [0.1969 0.7083]     0.5237 [0.4986 0.5793]     0.4270 [0.0470 0.8386]         1673 [54.000 8987]
+  ZL A even pages                  1                     0.0749                     0.5452                     0.0010                       1437
+  ZL B                             1                     0.1759                     0.5586                     0.0190                      10595
+  his pages (beside)               1                     0.1746                     0.5412                     0.0100                        406
+
+CHECKS (fixed in the registration)
+  plant      p <= 0.01 over plant (at least 0.9): 9 of 10 satisfy it  -> pass
+  base       p <= 0.01 over base (at most 0.1): 0 of 10 satisfy it  -> pass
+  moved      p <= 0.01 over moved (at most 0.1): 0 of 10 satisfy it  -> pass
+
+VERDICT (rule: p <= 0.01 per unit)
+  ZL A even pages      value +0.0009995  power nan, effect seen at power nan = nan of the reference  -> holds (p <= 0.01)
+  ZL B                 value +0.01899  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: undecided
+  rule sha256 01bc48310f7e34adb799d6960b30079f57ac678471e124e909e4a61722f8a1da, registered 2026-11-24T05:19:40Z; 33 rows, 70 s

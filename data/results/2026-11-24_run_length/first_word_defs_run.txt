@@ -1,0 +1,41 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+===== ZL B: 2478 lines, 2698 parts
+  D0  first - others +0.146  shuffled +0.000 +- 0.025  z +5.9  (3819 items)   share 2+ by place 1..6: 0.69 0.60 0.57 0.56 0.52 0.54
+  D1  first - others +0.128  shuffled +0.003 +- 0.027  z +4.7  (4116 items)   share 2+ by place 1..6: 0.66 0.58 0.56 0.54 0.50 0.53
+  D2  first - others +0.124  shuffled +0.000 +- 0.023  z +5.4  (4116 items)   share 2+ by place 1..6: 0.66 0.58 0.56 0.54 0.50 0.53
+  D3  first - others +0.104  shuffled -0.010 +- 0.024  z +4.8  (4116 items)   share 2+ by place 1..6: 0.65 0.57 0.55 0.54 0.50 0.53
+  D4  first - others +0.029  shuffled -0.007 +- 0.013  z +2.8  (10120 items)   share 2+ by place 1..6: 0.26 0.27 0.25 0.23 0.20 0.20
+  D4' first - others +0.108  shuffled -0.014 +- 0.022  z +5.5  (4075 items)   share 2+ by place 1..6: 0.65 0.57 0.55 0.54 0.50 0.53
+
+  first words of lines in ZL B with k/t that D0 and D4 see differently (first 12)
+    f26r.1     psheoky        D0 not counted  D4 [0.0]
+    f26r.9     tcheoshy       D0 not counted  D4 [0.0]
+    f26v.6     toeedy         D0 not counted  D4 [0.0]
+    f26v.8     tchedy         D0 not counted  D4 [0.0]
+    f31r.4     qotar          D0 not counted  D4 [0.0]
+    f31r.10    tol            D0 not counted  D4 [0.0]
+    f31v.2     ytchos         D0 not counted  D4 [0.0]
+    f31v.8     ykaiin         D0 not counted  D4 [0.0]
+    f31v.9     ytecheol       D0 not counted  D4 [0.0]
+    f33r.1     tshdar         D0 not counted  D4 [0.0]
+    f33r.2     ytchedy        D0 not counted  D4 [0.0]
+    f33r.4     taiin          D0 not counted  D4 [0.0]
+    first words: 922 with k/t, of them 564 (0.61) with no e right after the first k/t
+    inner words: 8326 with k/t, of them 4837 (0.58) with no e right after the first k/t
+
+===== ZL A: 1557 lines, 2079 parts
+  D0  first - others +0.103  shuffled -0.006 +- 0.050  z +2.2  (826 items)   share 2+ by place 1..6: 0.52 0.55 0.38 0.36 0.38 0.42
+  D1  first - others +0.102  shuffled -0.001 +- 0.050  z +2.1  (918 items)   share 2+ by place 1..6: 0.52 0.55 0.36 0.35 0.41 0.42
+  D2  first - others +0.092  shuffled -0.013 +- 0.047  z +2.2  (918 items)   share 2+ by place 1..6: 0.52 0.55 0.36 0.35 0.41 0.42
+  D3  first - others +0.100  shuffled -0.008 +- 0.041  z +2.6  (918 items)   share 2+ by place 1..6: 0.52 0.51 0.37 0.33 0.42 0.42
+  D4  first - others -0.029  shuffled -0.022 +- 0.011  z -0.6  (3799 items)   share 2+ by place 1..6: 0.09 0.14 0.09 0.08 0.10 0.12
+  D4' first - others +0.107  shuffled +0.004 +- 0.043  z +2.4  (912 items)   share 2+ by place 1..6: 0.53 0.51 0.37 0.33 0.42 0.42
+
+===== his pages: 134 lines, 145 parts
+  D0  first - others +0.064  shuffled +0.035 +- 0.135  z +0.2  (116 items)   share 2+ by place 1..6: 0.38 0.50 0.29 0.22 0.30 0.28
+  D1  first - others +0.059  shuffled +0.023 +- 0.134  z +0.3  (133 items)   share 2+ by place 1..6: 0.38 0.48 0.25 0.25 0.27 0.30
+  D2  first - others +0.057  shuffled +0.034 +- 0.140  z +0.2  (133 items)   share 2+ by place 1..6: 0.38 0.48 0.25 0.25 0.27 0.30
+  D3  first - others +0.063  shuffled +0.073 +- 0.136  z -0.1  (133 items)   share 2+ by place 1..6: 0.38 0.48 0.25 0.25 0.27 0.30
+  D4  first - others -0.004  shuffled -0.005 +- 0.040  z +0.0  (464 items)   share 2+ by place 1..6: 0.09 0.21 0.07 0.08 0.07 0.08
+  D4' first - others +0.088  shuffled +0.045 +- 0.141  z +0.3  (132 items)   share 2+ by place 1..6: 0.40 0.48 0.25 0.25 0.27 0.30

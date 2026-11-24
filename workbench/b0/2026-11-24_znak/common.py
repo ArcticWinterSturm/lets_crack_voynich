@@ -79,6 +79,8 @@ class TextSet:
 
 
 TEXT_SETS = ("his pages", "ZL A", "ZL B", "ZL hand 1", "ZL hand 2", "ZL hand 3", "ZL hand 4", "ZL hand 5")
+HALVES = {"ZL A odd pages": 0, "ZL A even pages": 1}
+A_HANDS = {"ZL A hand 1": "1", "ZL A other hands": ""}
 
 
 @functools.cache
@@ -86,6 +88,12 @@ def text_set(name: str, reading: str) -> TextSet:
     """One set of text in a reading: his pages in his reading, or ZL by language or hand (paragraph text)."""
     if name == "his pages":
         text = sources.pages(only=frozenset(sources.read_pages()))
+    elif name in HALVES:
+        order = [page.name for page in sources.pages("zl", language="A")]
+        text = sources.pages("zl", language="A", only=frozenset(order[HALVES[name] :: 2]))
+    elif name in A_HANDS:
+        hands = A_HANDS[name] or "".join(sorted({page.hand for page in sources.pages("zl", language="A")} - {"1"}))
+        text = sources.pages("zl", language="A", hands=hands)
     elif name.startswith("ZL hand "):
         text = sources.pages("zl", hands=name.removeprefix("ZL hand "))
     elif name.startswith("ZL "):
