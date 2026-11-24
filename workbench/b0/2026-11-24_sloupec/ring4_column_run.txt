@@ -1,0 +1,63 @@
+ring 4 (36): o v l r m aiin d @170; e f s y l k x l r @1171; ar o s y t l s d y d as teodar otodal sheky oteeody x s l
+f66r column (34): y o s sh y d o f @169; x air d sh y f f y o d s f e @172; x t o @195; l r t o x p d
+f49v column (26): f o r y e @140; k s p o @192; y e @140; @164; p o r y e o d y e k y
+
+== inventory (counts)
+token          ring 4  f66r column  f49v column
+y                   3            4            5
+o                   2            5            4
+d                   3            4            1
+s                   4            2            1
+e                   1            1            4
+f                   1            4            1
+l                   5            1            0
+r                   2            1            2
+x                   2            3            0
+k                   1            0            2
+p                   0            1            2
+t                   1            2            0
+@140;               0            0            2
+sh                  0            2            0
+@1171;              1            0            0
+@164;               0            0            1
+@169;               0            1            0
+@170;               1            0            0
+@172;               0            1            0
+@192;               0            0            1
+@195;               0            1            0
+aiin                1            0            0
+air                 0            1            0
+ar                  1            0            0
+as                  1            0            0
+m                   1            0            0
+oteeody             1            0            0
+otodal              1            0            0
+sheky               1            0            0
+teodar              1            0            0
+v                   1            0            0
+shared tokens as multisets, ring 4 / f66r column: 17
+shared tokens as multisets, ring 4 / f49v column: 12
+shared tokens as multisets, f66r column / f49v column: 14
+
+== ring 4 (circular, any start, both directions) against the columns; null: ring 4 shuffled, 2000 draws
+-- f66r column
+   LCS: 13 (start 24 back); shuffled: mean 12.33, max 16, >= observed 0.378
+   longest common run: 3 (start 35 back); shuffled: mean 2.19, max 5, >= observed 0.189
+   positions agreeing: 4 (start 32 back); shuffled: mean 5.23, max 9, >= observed 1.000
+-- f49v column
+   LCS: 10 (start 16 back); shuffled: mean 9.77, max 12, >= observed 0.660
+   longest common run: 2 (start 35 back); shuffled: mean 2.05, max 4, >= observed 0.935
+   positions agreeing: 4 (start 15 back); shuffled: mean 4.03, max 7, >= observed 0.785
+
+== f66r column against f49v column (f49v as a circle too, both directions)
+-- f66r column vs f49v
+   LCS: 13 (start 14 back); shuffled: mean 11.17, max 13, >= observed 0.026
+   longest common run: 3 (start 25 back); shuffled: mean 2.27, max 4, >= observed 0.259
+   positions agreeing: 6 (start 25 back); shuffled: mean 5.04, max 8, >= observed 0.232
+
+== POST HOC: windows of six sharing tokens as multisets (seen by eye after looking: d 170 e f s y / d s f e 172 x)
+   ring 4 / f66r column: most shared 5 of 6; pairs of windows at that: 1; shuffled ring 4 reaches >= 5: 0.149
+   ring 4 / f49v column: most shared 4 of 6; pairs of windows at that: 2; shuffled ring 4 reaches >= 4: 0.775
+
+== WEAK FORM: i-th item of ring 4 held by a word of the i-th line of f66r (best start and direction)
+   best: 24 of 32 lines (start 6 back); shuffled ring 4: mean 22.9, max 25, >= observed 0.146

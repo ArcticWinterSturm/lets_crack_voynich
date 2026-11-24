@@ -1,0 +1,171 @@
+######## DRAWN wheel, per line
+
+== assignment order  (first piece: words r1 / r3 only / both / none; quarters q1..q4 of first places on rings 1, 3)
+line sign   B | all: r1 r3 bo no | q1   q2   q3   q4  | fewest: r1 r3 bo no | q1   q2   q3   q4  | -eody:-edy
+  1  y     B |       1  0  8  0 | 0.28 0.21 0.39 0.13 |          3  0  5  1 | 0.22 0.27 0.47 0.05 | 0:2
+  2  o       |       4  0  5  0 | 0.15 0.15 0.13 0.57 |          6  0  3  0 | 0.24 0.04 0.07 0.65 | 0:3
+  3  s     B |       1  0  6  2 | 0.31 0.19 0.31 0.20 |          1  0  6  2 | 0.42 0.19 0.19 0.20 | 0:2
+  4  sh      |       3  0  6  1 | 0.21 0.16 0.21 0.42 |          4  0  5  1 | 0.18 0.26 0.16 0.39 | 0:2
+  5  y     B |       5  0  3  0 | 0.10 0.10 0.10 0.71 |          5  0  2  1 | 0.14 0.04 0.09 0.73 | 4:1
+  6  d       |       1  0  6  1 | 0.25 0.21 0.27 0.28 |          2  0  5  1 | 0.25 0.19 0.28 0.29 | 3:0
+  7  o       |       0  0  3  0 | 0.25 0.25 0.25 0.25 |          1  0  2  0 | 0.25 0.42 0.17 0.17 | 0:0
+  8  f     B |       3  0  6  1 | 0.17 0.17 0.17 0.48 |          4  0  5  1 | 0.15 0.13 0.16 0.57 | 1:0
+  9  169     |       1  0  9  0 | 0.24 0.22 0.24 0.29 |          3  0  7  0 | 0.19 0.32 0.22 0.26 | 0:0
+ 10  x     B |       1  0  6  2 | 0.24 0.21 0.24 0.32 |          1  1  5  2 | 0.14 0.14 0.36 0.36 | 0:1
+ 11  air     |       3  0  6  0 | 0.20 0.16 0.20 0.43 |          5  0  4  0 | 0.27 0.12 0.14 0.47 | 0:1
+ 12  d     B |       2  0  7  0 | 0.23 0.17 0.23 0.37 |          2  1  6  0 | 0.29 0.17 0.20 0.35 | 0:3
+ 13  sh      |       0  0  9  0 | 0.26 0.25 0.30 0.19 |          1  1  7  0 | 0.30 0.39 0.17 0.14 | 0:0
+ 14  y     B |       2  0  7  0 | 0.24 0.22 0.29 0.25 |          2  2  5  0 | 0.27 0.15 0.31 0.28 | 0:1
+ 15  f       |       0  0 10  0 | 0.29 0.22 0.29 0.20 |          0  0 10  0 | 0.27 0.24 0.27 0.23 | 0:0
+ 16  f     B |       0  0 10  0 | 0.29 0.28 0.27 0.17 |          2  0  8  0 | 0.45 0.16 0.15 0.24 | 1:2
+ 17  y       |       1  0  5  1 | 0.19 0.21 0.21 0.38 |          1  1  4  1 | 0.32 0.11 0.18 0.39 | 1:1
+ 18  d     B |       2  0  6  1 | 0.19 0.19 0.32 0.30 |          3  0  5  1 | 0.22 0.20 0.23 0.35 | 2:2
+ 19  s       |       0  0 12  0 | 0.27 0.25 0.26 0.22 |          1  2  9  0 | 0.24 0.30 0.21 0.24 | 1:0
+ 20  f     B |       2  0  7  0 | 0.19 0.19 0.22 0.40 |          3  0  5  1 | 0.29 0.19 0.16 0.36 | 0:0
+ 21  e       |       0  0 11  0 | 0.28 0.25 0.30 0.17 |          0  0 10  1 | 0.34 0.20 0.24 0.22 | 2:2
+ 22  172     |       1  0  8  1 | 0.26 0.22 0.26 0.25 |          2  0  7  1 | 0.20 0.19 0.32 0.29 | 2:1
+ 23  x     B |       0  0  9  1 | 0.32 0.22 0.30 0.15 |          0  1  7  2 | 0.47 0.24 0.18 0.11 | 1:3
+ 24  t       |       3  0  6  1 | 0.20 0.16 0.20 0.43 |          3  0  6  1 | 0.20 0.16 0.20 0.43 | 0:1
+ 25  195   B |       1  0  8  0 | 0.22 0.21 0.25 0.32 |          1  1  7  0 | 0.26 0.19 0.19 0.36 | 1:3
+ 26  l       |       0  0 10  1 | 0.22 0.23 0.28 0.26 |          0  1  9  1 | 0.28 0.23 0.27 0.22 | 1:0
+ 27  r     B |       3  0  4  2 | 0.15 0.13 0.15 0.58 |          3  1  3  2 | 0.16 0.14 0.11 0.59 | 0:2
+ 28  t       |       3  0  7  0 | 0.20 0.16 0.22 0.42 |          3  0  7  0 | 0.20 0.16 0.22 0.42 | 1:0
+ 29  o     B |       0  0  9  0 | 0.28 0.21 0.28 0.23 |          1  0  7  1 | 0.32 0.17 0.26 0.25 | 0:3
+ 30  x       |       2  0  5  1 | 0.19 0.17 0.33 0.31 |          3  0  4  1 | 0.15 0.13 0.30 0.42 | 0:4
+ 31  p     B |       2  0  6  1 | 0.18 0.18 0.20 0.45 |          2  2  4  1 | 0.28 0.17 0.13 0.42 | 0:1
+ 32  d       |       0  0  4  1 | 0.31 0.18 0.31 0.21 |          0  2  1  2 | 0.43 0.05 0.43 0.10 | 0:1
+
+== assignment height  (first piece: words r1 / r3 only / both / none; quarters q1..q4 of first places on rings 1, 3)
+line sign   B | all: r1 r3 bo no | q1   q2   q3   q4  | fewest: r1 r3 bo no | q1   q2   q3   q4  | -eody:-edy
+  1  y     B |       1  0  8  0 | 0.28 0.21 0.39 0.13 |          3  0  5  1 | 0.22 0.27 0.47 0.05 | 0:2
+  2  o       |       4  0  5  0 | 0.15 0.15 0.13 0.57 |          6  0  3  0 | 0.24 0.04 0.07 0.65 | 0:3
+  3  s     B |       1  0  6  2 | 0.31 0.19 0.31 0.20 |          1  0  6  2 | 0.42 0.19 0.19 0.20 | 0:2
+  4  sh      |       3  0  6  1 | 0.21 0.16 0.21 0.42 |          4  0  5  1 | 0.18 0.26 0.16 0.39 | 0:2
+  5  y     B |       5  0  3  0 | 0.10 0.10 0.10 0.71 |          5  0  2  1 | 0.14 0.04 0.09 0.73 | 4:1
+  6  d       |       1  0  6  1 | 0.25 0.21 0.27 0.28 |          2  0  5  1 | 0.25 0.19 0.28 0.29 | 3:0
+  7  o       |       0  0  3  0 | 0.25 0.25 0.25 0.25 |          1  0  2  0 | 0.25 0.42 0.17 0.17 | 0:0
+  8  f     B |       3  0  6  1 | 0.17 0.17 0.17 0.48 |          4  0  5  1 | 0.15 0.13 0.16 0.57 | 1:0
+  9  169     |       1  0  9  0 | 0.24 0.22 0.24 0.29 |          3  0  7  0 | 0.19 0.32 0.22 0.26 | 0:0
+ 10  x     B |       1  0  6  2 | 0.24 0.21 0.24 0.32 |          1  1  5  2 | 0.14 0.14 0.36 0.36 | 0:1
+ 11  air     |       3  0  6  0 | 0.20 0.16 0.20 0.43 |          5  0  4  0 | 0.27 0.12 0.14 0.47 | 0:1
+ 12  d       |       2  0  7  0 | 0.23 0.17 0.23 0.37 |          2  1  6  0 | 0.29 0.17 0.20 0.35 | 0:3
+ 13  sh    B |       0  0  9  0 | 0.26 0.25 0.30 0.19 |          1  1  7  0 | 0.30 0.39 0.17 0.14 | 0:0
+ 14  y       |       2  0  7  0 | 0.24 0.22 0.29 0.25 |          2  2  5  0 | 0.27 0.15 0.31 0.28 | 0:1
+ 15  f     B |       0  0 10  0 | 0.29 0.22 0.29 0.20 |          0  0 10  0 | 0.27 0.24 0.27 0.23 | 0:0
+ 16  f       |       0  0 10  0 | 0.29 0.28 0.27 0.17 |          2  0  8  0 | 0.45 0.16 0.15 0.24 | 1:2
+ 17  y     B |       1  0  5  1 | 0.19 0.21 0.21 0.38 |          1  1  4  1 | 0.32 0.11 0.18 0.39 | 1:1
+ 18  o,d   B |       2  0  6  1 | 0.19 0.19 0.32 0.30 |          3  0  5  1 | 0.22 0.20 0.23 0.35 | 2:2
+ 19  s       |       0  0 12  0 | 0.27 0.25 0.26 0.22 |          1  2  9  0 | 0.24 0.30 0.21 0.24 | 1:0
+ 20  f       |       2  0  7  0 | 0.19 0.19 0.22 0.40 |          3  0  5  1 | 0.29 0.19 0.16 0.36 | 0:0
+ 21  e     B |       0  0 11  0 | 0.28 0.25 0.30 0.17 |          0  0 10  1 | 0.34 0.20 0.24 0.22 | 2:2
+ 22  172     |       1  0  8  1 | 0.26 0.22 0.26 0.25 |          2  0  7  1 | 0.20 0.19 0.32 0.29 | 2:1
+ 23  x     B |       0  0  9  1 | 0.32 0.22 0.30 0.15 |          0  1  7  2 | 0.47 0.24 0.18 0.11 | 1:3
+ 24  t,o   B |       3  0  6  1 | 0.20 0.16 0.20 0.43 |          3  0  6  1 | 0.20 0.16 0.20 0.43 | 0:1
+ 25  195     |       1  0  8  0 | 0.22 0.21 0.25 0.32 |          1  1  7  0 | 0.26 0.19 0.19 0.36 | 1:3
+ 26  l,r   B |       0  0 10  1 | 0.22 0.23 0.28 0.26 |          0  1  9  1 | 0.28 0.23 0.27 0.22 | 1:0
+ 27  t       |       3  0  4  2 | 0.15 0.13 0.15 0.58 |          3  1  3  2 | 0.16 0.14 0.11 0.59 | 0:2
+ 28  -       |       3  0  7  0 | 0.20 0.16 0.22 0.42 |          3  0  7  0 | 0.20 0.16 0.22 0.42 | 1:0
+ 29  o,x   B |       0  0  9  0 | 0.28 0.21 0.28 0.23 |          1  0  7  1 | 0.32 0.17 0.26 0.25 | 0:3
+ 30  -       |       2  0  5  1 | 0.19 0.17 0.33 0.31 |          3  0  4  1 | 0.15 0.13 0.30 0.42 | 0:4
+ 31  p       |       2  0  6  1 | 0.18 0.18 0.20 0.45 |          2  2  4  1 | 0.28 0.17 0.13 0.42 | 0:1
+ 32  d     B |       0  0  4  1 | 0.31 0.18 0.31 0.21 |          0  2  1  2 | 0.43 0.05 0.43 0.10 | 0:1
+
+######## f AND p
+items with f: r1:soefchees@q1 r1:defo@q1 r1:f@q1 r1:ofol@q2 r2:f@q1 r2:f@q2 r3:ofchey@q1 r3:yf@q2 r4:f@q1 r0:ocfhor@q4
+items with p: r1:pchchy@q3 r1:opaiin@q3 r2:p@q3 r2:p@q4 r0:oparairdly@q2
+
+== assignment order: words with f / with p per line (any variant; a bench cfh, cph counts); * first line of a paragraph
+   1*[y] 1/5/9  2[o] 0/0/9  3[s] 0/0/9  4[sh] 0/1/10  5[y] 0/0/8  6[d] 0/0/8  7[o] 0/0/3  8*[f] 0/2/10  9[169] 0/0/10  10[x] 0/0/9  11[air] 1/1/9  12[d] 0/0/9  13[sh] 0/0/9  14*[y] 4/1/9  15[f] 0/0/10  16[f] 1/0/10  17[y] 0/0/7  18*[d] 2/1/9  19[s] 0/0/12  20[f] 0/0/9  21*[e] 1/0/11  22[172] 0/0/10  23[x] 0/0/10  24[t] 0/0/10  25[195] 0/0/9  26[l] 0/1/11  27[r] 0/0/9  28[t] 0/0/10  29[o] 0/0/9  30[x] 0/2/8  31[p] 0/0/9  32[d] 0/0/5
+   not first lines: sign f on lines [15, 16, 20]: 1 of 29 words with f (0.034); other lines 1 of 212 (0.005)
+   first lines [1, 8, 14, 18, 21]: with f 8 of 48 (0.167); of them with the sign f: [8]
+   not first lines: sign p on lines [31]: 0 of 9 words with p (0.000); other lines 5 of 232 (0.022)
+   first lines [1, 8, 14, 18, 21]: with p 9 of 48 (0.188); of them with the sign p: []
+
+== assignment height: words with f / with p per line (any variant; a bench cfh, cph counts); * first line of a paragraph
+   1*[y] 1/5/9  2[o] 0/0/9  3[s] 0/0/9  4[sh] 0/1/10  5[y] 0/0/8  6[d] 0/0/8  7[o] 0/0/3  8*[f] 0/2/10  9[169] 0/0/10  10[x] 0/0/9  11[air] 1/1/9  12[d] 0/0/9  13[sh] 0/0/9  14*[y] 4/1/9  15[f] 0/0/10  16[f] 1/0/10  17[y] 0/0/7  18*[o,d] 2/1/9  19[s] 0/0/12  20[f] 0/0/9  21*[e] 1/0/11  22[172] 0/0/10  23[x] 0/0/10  24[t,o] 0/0/10  25[195] 0/0/9  26[l,r] 0/1/11  27[t] 0/0/9  28[-] 0/0/10  29[o,x] 0/0/9  30[-] 0/2/8  31[p] 0/0/9  32[d] 0/0/5
+   not first lines: sign f on lines [15, 16, 20]: 1 of 29 words with f (0.034); other lines 1 of 212 (0.005)
+   first lines [1, 8, 14, 18, 21]: with f 8 of 48 (0.167); of them with the sign f: [8]
+   not first lines: sign p on lines [31]: 0 of 9 words with p (0.000); other lines 5 of 232 (0.022)
+   first lines [1, 8, 14, 18, 21]: with p 9 of 48 (0.188); of them with the sign p: []
+
+######## TESTS
+
+== assignment order
+
+-- first ring (all)
+   into special lines 0.250; column in other order: mean 0.246, p(larger) 0.481, p(smaller) 0.520
+   into block starts 0.223, inside blocks 0.267
+   same sign closer by -0.017 (different minus same); other order: mean -0.001, p(larger) 0.722
+   dealt matched (20 wheels): into special lines mean 0.250 (range 0.250 to 0.250); same-sign gap mean -0.017
+   dealt pooled (20 wheels): into special lines mean 0.239 (range 0.200 to 0.250); same-sign gap mean -0.013
+
+-- first quarter (all)
+   into special lines 0.108; column in other order: mean 0.176, p(larger) 0.954, p(smaller) 0.047
+   into block starts 0.160, inside blocks 0.188
+   same sign closer by -0.029 (different minus same); other order: mean -0.001, p(larger) 0.917
+   dealt matched (20 wheels): into special lines mean 0.119 (range 0.095 to 0.138); same-sign gap mean -0.020
+   dealt pooled (20 wheels): into special lines mean 0.120 (range 0.098 to 0.141); same-sign gap mean -0.025
+
+-- first ring (fewest)
+   into special lines 0.252; column in other order: mean 0.293, p(larger) 0.829, p(smaller) 0.172
+   into block starts 0.286, inside blocks 0.298
+   same sign closer by -0.032 (different minus same); other order: mean -0.000, p(larger) 0.832
+   dealt matched (20 wheels): into special lines mean 0.252 (range 0.252 to 0.252); same-sign gap mean -0.032
+   dealt pooled (20 wheels): into special lines mean 0.225 (range 0.175 to 0.271); same-sign gap mean -0.036
+
+-- first quarter (fewest)
+   into special lines 0.217; column in other order: mean 0.250, p(larger) 0.730, p(smaller) 0.270
+   into block starts 0.245, inside blocks 0.255
+   same sign closer by -0.050 (different minus same); other order: mean -0.001, p(larger) 0.986
+   dealt matched (20 wheels): into special lines mean 0.172 (range 0.130 to 0.226); same-sign gap mean -0.030
+   dealt pooled (20 wheels): into special lines mean 0.173 (range 0.100 to 0.245); same-sign gap mean -0.033
+
+-- ending -eody share
+   into special lines 0.208; column in other order: mean 0.311, p(larger) 0.684, p(smaller) 0.322
+   into block starts 0.385, inside blocks 0.253
+   same sign closer by -0.079 (different minus same); other order: mean +0.001, p(larger) 0.820
+
+-- profile jump excess (probe A)
+   into special lines -0.013; column in other order: mean +0.024, p(smaller) 0.023
+   dealt matched (20 wheels): into special lines mean -0.017 (range -0.034 to +0.011); drawn below all: 7 of 20
+   dealt pooled (20 wheels): into special lines mean -0.013 (range -0.033 to +0.007); drawn below all: 9 of 20
+
+== assignment height
+
+-- first ring (all)
+   into special lines 0.237; column in other order: mean 0.238, p(larger) 0.512, p(smaller) 0.491
+   into block starts 0.240, inside blocks 0.253
+   same sign closer by -0.041 (different minus same); other order: mean -0.000, p(larger) 0.889
+   dealt matched (20 wheels): into special lines mean 0.237 (range 0.237 to 0.237); same-sign gap mean -0.041
+   dealt pooled (20 wheels): into special lines mean 0.237 (range 0.204 to 0.257); same-sign gap mean -0.041
+
+-- first quarter (all)
+   into special lines 0.117; column in other order: mean 0.176, p(larger) 0.932, p(smaller) 0.069
+   into block starts 0.183, inside blocks 0.169
+   same sign closer by -0.049 (different minus same); other order: mean -0.001, p(larger) 0.956
+   dealt matched (20 wheels): into special lines mean 0.135 (range 0.119 to 0.152); same-sign gap mean -0.038
+   dealt pooled (20 wheels): into special lines mean 0.135 (range 0.112 to 0.151); same-sign gap mean -0.044
+
+-- first ring (fewest)
+   into special lines 0.237; column in other order: mean 0.282, p(larger) 0.859, p(smaller) 0.143
+   into block starts 0.284, inside blocks 0.300
+   same sign closer by -0.014 (different minus same); other order: mean +0.000, p(larger) 0.627
+   dealt matched (20 wheels): into special lines mean 0.237 (range 0.237 to 0.237); same-sign gap mean -0.014
+   dealt pooled (20 wheels): into special lines mean 0.213 (range 0.162 to 0.271); same-sign gap mean -0.042
+
+-- first quarter (fewest)
+   into special lines 0.211; column in other order: mean 0.249, p(larger) 0.766, p(smaller) 0.235
+   into block starts 0.259, inside blocks 0.243
+   same sign closer by -0.059 (different minus same); other order: mean -0.001, p(larger) 0.974
+   dealt matched (20 wheels): into special lines mean 0.188 (range 0.150 to 0.244); same-sign gap mean -0.034
+   dealt pooled (20 wheels): into special lines mean 0.187 (range 0.122 to 0.250); same-sign gap mean -0.038
+
+-- ending -eody share
+   into special lines 0.458; column in other order: mean 0.324, p(larger) 0.216, p(smaller) 0.790
+   into block starts 0.376, inside blocks 0.260
+   same sign closer by -0.170 (different minus same); other order: mean -0.002, p(larger) 0.961
+
+-- profile jump excess (probe A)
+   into special lines +0.003; column in other order: mean +0.030, p(smaller) 0.054
+   dealt matched (20 wheels): into special lines mean -0.001 (range -0.017 to +0.021); drawn below all: 7 of 20
+   dealt pooled (20 wheels): into special lines mean -0.000 (range -0.025 to +0.020); drawn below all: 7 of 20
