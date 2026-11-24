@@ -12,7 +12,7 @@ skript = "`workbench/b0/2026-11-24_zdi/foreign_circles.py measure | strange | ro
 commit = "viz git log"
 verdikt = "kolo se v těchto mírách chová jako vzorek kruhového textu knihy: I344 dá každý kruh i úsek textu (platí); I327 okna na prstenci 1 nejvýš ze 61, ale cizí kruhy dosahují z 2,85 (slabé); f57v je „cizí“ (3. z 227 stránek), ale stejně jako kruhové texty vůbec, ne kvůli čtení ZL (platí)"
 vysledek = "Prstenec 1: okna z 3,00 (cizí kruhy medián 0,59, nejvýš 2,85, 0 z 30 aspoň tolik; text nejvýš 2,52); hranice uvnitř slova z 3,91 (cizí 2 z 30 výš, nejvýš 5,01; text 1 z 30); hranice jako šev z −1,96 (nejnižší cizí −1,87); I344 0,78 (cizí medián 0,79, 0,67 až 0,87; text 0,79). Prstenec 4: šev z 2,11 (nejvyšší cizí 2,09). 2c: f57v 27 z 62 typů (0,435), 3. z 227 stránek (medián 0,207); jeho čtení prstenců 1, 3, 4 i ZL 19 z 51 (0,373); proti 67 kruhovým lokusům (medián 0,250) prstenec 1 0,400 (7 z 67 aspoň tolik), prstenec 3 0,389 (8 z 67). Opakovanou řadu jednotlivých znaků nemá žádný jiný kruh."
-fakta = []
+fakta = ["I373"]
 soubory = ["circles_measure_run.txt", "strange_run.txt", "rows_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka vlákna b0 (worktree `zdi_1124`), 24. 11. 2026; FAKTA zapíše agentka kola"
@@ -44,6 +44,6 @@ Slova kola (jeho čtení), která kniha jinde nepíše: prstenec 1 `ddal defo dk
 
 **Řada jednotlivých znaků** (`rows_run.txt`). Na 27 stránkách s kruhovým lokusem nemá žádný lokus kromě f57v.3 (řada) a f57v.5 (prstenec 4) běh aspoň čtyř jednoznakových slov, který by se opakoval. Nejblíž: fRos.62 (`s y o d`, `x k r`) a fRos.94 (`o r a r`), jednou. Jednotka kanonu, takže `aiin`, `ar` se počítají jako jeden znak.
 
-**Meze.** Bez zasazeného textu. Nařezání cizích prstenců viz výš (shoda v položkách, ne ve znacích; úseky, ne celé kruhy). Podíl I344 bere dvojice z `joints.text_of` (pages, A, B), a `bench_seam.manuscript_words("A"/"B")` čtyři stránky nevynechává (docstring `joints.py` říká opak), takže čtyři stránky jsou v textu I344 dvakrát (asi 3 % slov); platí stejně pro f57v i pro srovnávací prstence. Text I327 (`ring_windows` `all`) je čtyři stránky vynechává správně. 2c: kniha je ZL, jeho stránky jen v ZL; velikost stránky podíl ovlivňuje (proto srovnání se stránkami podobné velikosti).
+**Meze.** Bez zasazeného textu. Nařezání cizích prstenců viz výš (shoda v položkách, ne ve znacích; úseky, ne celé kruhy). Podíl I344 bere dvojice z `joints.text_of` (pages, A, B), a `bench_seam.manuscript_words("A"/"B")` čtyři stránky nevynechává (docstring `joints.py` říká opak), takže čtyři stránky jsou v textu této míry (tři texty naráz) dvakrát (1 162 z 35 662 slov; A 521 z 11 337, B 641 z 23 188; docstringy opraveny 24. 11.); platí stejně pro f57v i pro srovnávací prstence. Text I327 (`ring_windows` `all`) je čtyři stránky vynechává správně. 2c: kniha je ZL, jeho stránky jen v ZL; velikost stránky podíl ovlivňuje (proto srovnání se stránkami podobné velikosti).
 
 **Soubory.** `circles_measure_run.txt` (I327, I344, cizí kruhy a text), `strange_run.txt` (2c), `rows_run.txt` (řady); sonda `workbench/b0/2026-11-24_zdi/foreign_circles.py`, pouštěná z `data/`.

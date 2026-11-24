@@ -115,7 +115,7 @@ def shuffled(lines: Lines, rng: random.Random) -> Lines:
 
 @functools.cache
 def manuscript(which: str) -> Lines:
-    """The lines of `A`, `B` (ZL, Currier's languages) or `pages` (RemoteFox's reading of four pages)."""
+    """The lines of `A`, `B` (ZL, Currier's languages; the four pages are among them) or `pages` (RemoteFox's reading of four pages)."""
     return [[(word.written, word.page) for word in line] for line in manuscript_words(which)]
 
 

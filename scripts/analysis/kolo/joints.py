@@ -23,7 +23,8 @@ Signs     a word is cut into the signs of the wheel: ckh, cth, cph, cfh, ch, sh 
           letter (signs_of). What is merged: in `turns` and `borders` joints with a benched gallows are left out;
           in `slots` the slots named; in `after` the four benches are one sign `bench`.
 Words     `pages`: f66r, f58r, f49v, f85r1 in RemoteFox's reading; `A`, `B`: the ZL pages in Currier's language A
-          or B outside those four (box.language.bench_seam.manuscript).
+          or B, RemoteFox's four pages among them (A and B are not disjoint from `pages`)
+          (box.language.bench_seam.manuscript).
 Control   no planted text: every "no" here is weak.
 
 Run from data/:

@@ -25,7 +25,7 @@ start_end  a word as a start (up to and with the high place in the first three s
 Signs     the signs of joints.signs_of, a bench with a gallows read as the bare gallows (joint_pieces.lines_of).
           What is merged: the marks taken out; in `high` the six high signs into X.
 Words     `pages`: f66r, f58r, f49v, f85r1 in RemoteFox's reading; `A`, `B`: the ZL pages in Currier's language A
-          or B outside those four.
+          or B, RemoteFox's four pages among them (A and B are not disjoint from `pages`).
 Control   no planted text: every "yes" here is weak and every "no" too.
 
 Run from data/:

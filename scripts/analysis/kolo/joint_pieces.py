@@ -38,7 +38,7 @@ fixed_seam        one fixed seam an item: a word is an item, a front, an end, or
 Signs     the signs of joints.signs_of; a bench with a gallows is read as the bare gallows (what is merged). The
           wheel: box.wheel.windows.ring_items with the angles of box.sources.wheel.glyphs (joints.places_of).
 Words     `pages`: f66r, f58r, f49v, f85r1 in RemoteFox's reading; `A`, `B`: the ZL pages in Currier's language A
-          or B outside those four.
+          or B, RemoteFox's four pages among them (A and B are not disjoint from `pages`).
 Control   no planted text: every "no" here is weak.
 
 Run from data/ (`thread --words B` was never run):

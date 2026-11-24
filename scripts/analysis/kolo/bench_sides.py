@@ -23,7 +23,7 @@ Signs     a word as written in the ZL / RemoteFox transcription (box.language.be
           word is a bench (any of the four, as one value), ch, sh, or its first letter; a bench is not read as its
           bare gallows here, it is the thing measured.
 Words     `pages`: f66r, f58r, f49v, f85r1 in RemoteFox's reading; `A`, `B`: the ZL pages in Currier's language A
-          or B outside those four.
+          or B, RemoteFox's four pages among them (A and B are not disjoint from `pages`).
 Control   no planted text: every "no" here is weak.
 
 Run from data/:
