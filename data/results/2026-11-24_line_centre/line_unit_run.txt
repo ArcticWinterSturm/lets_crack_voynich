@@ -1,0 +1,189 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+line_unit: distances 1 .. 10; places gallows, erun; controls hold 0.4, flip 0.3; seed 20261124
+Prediction (written before the run):
+  the plant of a line's setting gives one line > across a break by z >= 3; the drift by words gives about 0.
+  The manuscript: one line a little above across a break (the line's agreement is mostly the drift: the lines
+  broken elsewhere kept 85 %), z between 0 and 3; a paragraph's break below a line's break.
+  (1') without the first words the qo / y x run information is not above the modes dealt among the lines.
+
+== gallows: held by distance d (one line / across a line's break / across a paragraph's break; pairs)
+  ZL all: page agreement 0.4637
+    line      +0.154(7810) +0.126(6890) +0.086(5640) +0.064(4623) +0.048(3627) +0.055(2774) +0.027(1975) -0.000(1305) +0.008(784) -0.044(375)
+    break     +0.023(525) +0.048(1213) +0.066(2087) +0.055(2889) +0.059(3725) +0.085(4383) +0.076(5003) +0.103(5526) +0.100(5874) +0.098(6029)
+    paragraph -0.484(186) -0.283(298) -0.227(456) -0.175(587) -0.108(739) -0.140(854) -0.116(1009) -0.136(1128) -0.160(1281) -0.101(1416)
+    one line minus across a line's break, same distances: -0.0075 (z -1.6); a line's break minus a paragraph's break: +0.1250 (z +20.7)
+    the same against each pair's own page: one line minus across a break -0.0054 (z -1.1); a line's break minus a paragraph's break +0.1083 (z +18.0)
+  ZL A: page agreement 0.4650
+    line      +0.136(1950) +0.124(1681) +0.066(1315) +0.078(997) +0.076(728) +0.091(518) +0.020(307) +0.011(189) +0.231(107) +0.036(64)
+    break     +0.073(230) +0.013(468) +0.040(789) +0.054(994) +0.073(1291) +0.071(1455) +0.055(1592) +0.036(1703) +0.059(1691) +0.059(1666)
+    paragraph -0.328(38) -0.217(63) -0.182(87) -0.246(108) -0.241(128) -0.217(152) -0.126(171) -0.118(189) -0.164(228) -0.156(241)
+    one line minus across a line's break, same distances: +0.0149 (z +1.6); a line's break minus a paragraph's break: +0.1250 (z +9.1)
+    the same against each pair's own page: one line minus across a break +0.0044 (z +0.5); a line's break minus a paragraph's break +0.1221 (z +8.9)
+  ZL B: page agreement 0.4638
+    line      +0.160(5782) +0.128(5144) +0.094(4272) +0.060(3581) +0.044(2867) +0.048(2230) +0.028(1655) -0.007(1109) -0.027(672) -0.062(309)
+    break     -0.020(289) +0.079(729) +0.079(1272) +0.057(1856) +0.054(2387) +0.092(2884) +0.083(3353) +0.131(3766) +0.113(4127) +0.114(4305)
+    paragraph -0.546(146) -0.305(233) -0.245(361) -0.159(470) -0.075(602) -0.125(691) -0.116(824) -0.140(923) -0.163(1041) -0.088(1164)
+    one line minus across a line's break, same distances: -0.0174 (z -3.2); a line's break minus a paragraph's break: +0.1286 (z +18.9)
+    the same against each pair's own page: one line minus across a break -0.0082 (z -1.5); a line's break minus a paragraph's break +0.1068 (z +15.7)
+  ZL hand 1: page agreement 0.4647
+    line      +0.129(1767) +0.122(1519) +0.059(1181) +0.077(876) +0.082(641) +0.105(457) +0.020(267) +0.002(161) +0.302(91) -0.063(58)
+    break     +0.088(215) +0.023(434) +0.055(735) +0.049(923) +0.082(1202) +0.067(1333) +0.043(1466) +0.024(1551) +0.061(1554) +0.041(1510)
+    paragraph -0.313(37) -0.205(62) -0.185(82) -0.245(102) -0.220(121) -0.198(145) -0.137(161) -0.100(180) -0.158(213) -0.136(227)
+    one line minus across a line's break, same distances: +0.0141 (z +1.4); a line's break minus a paragraph's break: +0.1174 (z +8.3)
+    the same against each pair's own page: one line minus across a break +0.0035 (z +0.4); a line's break minus a paragraph's break +0.1148 (z +8.1)
+  ZL hand 2: page agreement 0.4794
+    line      +0.137(2426) +0.127(2132) +0.094(1727) +0.067(1421) +0.052(1125) +0.042(850) +0.026(617) -0.010(403) -0.074(229) -0.082(103)
+    break     -0.162(167) +0.070(405) +0.071(678) +0.073(957) +0.066(1217) +0.121(1436) +0.090(1633) +0.155(1838) +0.127(1975) +0.122(2031)
+    paragraph -0.546(41) -0.306(75) -0.336(115) -0.202(155) -0.214(182) -0.222(209) -0.188(241) -0.212(252) -0.231(284) -0.168(319)
+    one line minus across a line's break, same distances: -0.0162 (z -2.0); a line's break minus a paragraph's break: +0.1694 (z +14.2)
+    the same against each pair's own page: one line minus across a break -0.0072 (z -0.9); a line's break minus a paragraph's break +0.1538 (z +12.8)
+  ZL hand 3: page agreement 0.4568
+    line      +0.168(3203) +0.121(2868) +0.089(2432) +0.043(2076) +0.025(1666) +0.030(1309) +0.015(970) -0.009(668) -0.026(420) -0.061(196)
+    break     +0.095(120) +0.041(313) +0.055(553) +0.023(840) +0.027(1109) +0.062(1383) +0.076(1648) +0.108(1851) +0.083(2040) +0.117(2163)
+    paragraph -0.562(99) -0.297(149) -0.225(233) -0.133(294) -0.039(397) -0.089(458) -0.062(553) -0.102(630) -0.132(717) -0.061(803)
+    one line minus across a line's break, same distances: -0.0160 (z -2.1); a line's break minus a paragraph's break: +0.1038 (z +11.9)
+    the same against each pair's own page: one line minus across a break -0.0145 (z -1.9); a line's break minus a paragraph's break +0.0909 (z +10.4)
+  his four pages: page agreement 0.3983
+    line      +0.117(254) +0.146(214) +0.179(168) +0.083(136) +0.124(110) -0.001(83) +0.169(50) +0.003(35) +0.475(19) -0.330(5)
+    break     +0.446(24) +0.080(56) -0.039(80) +0.063(110) +0.056(132) +0.153(155) +0.047(164) +0.187(184) +0.028(188) +0.173(195)
+    paragraph -0.246(4) -0.330(5) -0.385(12) -0.271(17) -0.108(24) -0.195(32) -0.431(36) -0.288(40) -0.050(38) -0.246(44)
+    one line minus across a line's break, same distances: +0.0107 (z +0.4); a line's break minus a paragraph's break: +0.2044 (z +6.1)
+    the same against each pair's own page: one line minus across a break +0.0236 (z +0.9); a line's break minus a paragraph's break +0.1830 (z +5.5)
+  control (i): a line's setting: page agreement 0.4316
+    line      +0.107(7326) +0.100(6381) +0.120(5411) +0.106(4416) +0.118(3598) +0.142(2850) +0.119(2131) +0.136(1549) +0.123(949) +0.158(537)
+    break     +0.100(786) +0.047(1585) +0.047(2297) +0.064(3029) +0.028(3737) +0.036(4387) +0.034(4953) +0.028(5328) +0.035(5667) +0.035(6013)
+    paragraph -0.117(137) +0.015(259) +0.001(412) +0.022(516) -0.027(704) -0.001(842) +0.027(955) +0.052(1082) -0.005(1225) -0.025(1347)
+    one line minus across a line's break, same distances: +0.0445 (z +10.0); a line's break minus a paragraph's break: +0.0197 (z +3.1)
+    the same against each pair's own page: one line minus across a break +0.0458 (z +10.3); a line's break minus a paragraph's break +0.0068 (z +1.1)
+  control (ii): a drift by words: page agreement 0.4308
+    line      +0.084(7326) +0.105(6381) +0.085(5411) +0.079(4416) +0.105(3598) +0.080(2850) +0.110(2131) +0.059(1549) +0.115(949) +0.097(537)
+    break     +0.106(786) +0.135(1585) +0.091(2297) +0.083(3029) +0.068(3737) +0.075(4387) +0.066(4953) +0.050(5328) +0.057(5667) +0.075(6013)
+    paragraph +0.166(137) +0.010(259) +0.087(412) +0.009(516) +0.004(704) +0.032(842) +0.054(955) +0.011(1082) +0.062(1225) -0.003(1347)
+    one line minus across a line's break, same distances: +0.0068 (z +1.5); a line's break minus a paragraph's break: +0.0227 (z +3.6)
+    the same against each pair's own page: one line minus across a break +0.0109 (z +2.4); a line's break minus a paragraph's break +0.0088 (z +1.4)
+  control: dealt, no plant: page agreement 0.4637
+    line      -0.008(7326) +0.005(6381) +0.003(5411) +0.003(4416) +0.006(3598) +0.026(2850) +0.024(2131) +0.022(1549) +0.012(949) +0.042(537)
+    break     +0.042(786) +0.021(1585) -0.003(2297) +0.025(3029) -0.006(3737) -0.013(4387) +0.006(4953) -0.011(5328) +0.002(5667) +0.019(6013)
+    paragraph -0.089(137) -0.080(259) -0.023(412) -0.073(516) -0.086(704) -0.017(842) -0.062(955) -0.036(1082) -0.040(1225) -0.045(1347)
+    one line minus across a line's break, same distances: +0.0042 (z +0.9); a line's break minus a paragraph's break: +0.0281 (z +4.5)
+    the same against each pair's own page: one line minus across a break +0.0034 (z +0.8); a line's break minus a paragraph's break +0.0111 (z +1.8)
+
+== erun: held by distance d (one line / across a line's break / across a paragraph's break; pairs)
+  ZL all: page agreement 0.5233
+    line      +0.173(7810) +0.174(6890) +0.138(5640) +0.129(4623) +0.080(3627) +0.082(2774) +0.078(1975) +0.106(1305) +0.072(784) +0.105(375)
+    break     +0.269(525) +0.170(1213) +0.139(2087) +0.145(2889) +0.138(3725) +0.136(4383) +0.125(5003) +0.130(5526) +0.113(5874) +0.114(6029)
+    paragraph +0.233(186) +0.155(298) +0.094(456) +0.089(587) +0.188(739) +0.089(854) +0.035(1009) +0.122(1128) +0.101(1281) +0.121(1416)
+    one line minus across a line's break, same distances: -0.0166 (z -3.6); a line's break minus a paragraph's break: +0.0102 (z +1.7)
+    the same against each pair's own page: one line minus across a break +0.0214 (z +4.7); a line's break minus a paragraph's break -0.0152 (z -2.5)
+  ZL A: page agreement 0.6625
+    line      +0.201(1950) +0.182(1681) +0.090(1315) +0.126(997) +0.007(728) -0.001(518) +0.016(307) -0.113(189) -0.412(107) -0.296(64)
+    break     +0.330(230) +0.240(468) +0.151(789) +0.171(994) +0.133(1291) +0.198(1455) +0.142(1592) +0.127(1703) +0.159(1691) +0.120(1666)
+    paragraph +0.376(38) +0.106(63) -0.056(87) +0.259(108) +0.259(128) -0.014(152) -0.057(171) +0.059(189) +0.090(228) +0.213(241)
+    one line minus across a line's break, same distances: -0.0397 (z -4.7); a line's break minus a paragraph's break: +0.0170 (z +1.3)
+    the same against each pair's own page: one line minus across a break +0.0184 (z +2.2); a line's break minus a paragraph's break +0.0021 (z +0.2)
+  ZL B: page agreement 0.5062
+    line      +0.118(5782) +0.127(5144) +0.104(4272) +0.092(3581) +0.060(2867) +0.066(2230) +0.072(1655) +0.120(1109) +0.114(672) +0.135(309)
+    break     +0.089(289) +0.017(729) +0.016(1272) +0.039(1856) +0.042(2387) +0.025(2884) +0.035(3353) +0.055(3766) +0.029(4127) +0.047(4305)
+    paragraph +0.182(146) +0.140(233) +0.086(361) +0.035(470) +0.149(602) +0.086(691) +0.027(824) +0.111(923) +0.076(1041) +0.081(1164)
+    one line minus across a line's break, same distances: +0.0257 (z +4.7); a line's break minus a paragraph's break: -0.0233 (z -3.3)
+    the same against each pair's own page: one line minus across a break +0.0200 (z +3.6); a line's break minus a paragraph's break -0.0174 (z -2.5)
+  ZL hand 1: page agreement 0.6531
+    line      +0.223(1767) +0.218(1519) +0.124(1181) +0.141(876) +0.042(641) +0.047(457) +0.007(267) -0.200(161) -0.616(91) -0.342(58)
+    break     +0.330(215) +0.256(434) +0.184(735) +0.213(923) +0.161(1202) +0.232(1333) +0.168(1466) +0.164(1551) +0.165(1554) +0.137(1510)
+    paragraph +0.455(37) +0.163(62) -0.020(82) +0.265(102) +0.309(121) +0.026(145) -0.021(161) +0.087(180) +0.120(213) +0.238(227)
+    one line minus across a line's break, same distances: -0.0447 (z -5.0); a line's break minus a paragraph's break: +0.0144 (z +1.1)
+    the same against each pair's own page: one line minus across a break +0.0187 (z +2.1); a line's break minus a paragraph's break -0.0021 (z -0.2)
+  ZL hand 2: page agreement 0.5396
+    line      +0.087(2426) +0.118(2132) +0.111(1727) +0.080(1421) +0.041(1125) +0.098(850) +0.092(617) +0.186(403) +0.118(229) +0.157(103)
+    break     +0.129(167) +0.013(405) -0.006(678) +0.006(957) +0.040(1217) +0.015(1436) +0.021(1633) +0.039(1838) -0.005(1975) +0.034(2031)
+    paragraph -0.112(41) +0.218(75) +0.037(115) -0.051(155) +0.081(182) +0.023(209) -0.000(241) +0.035(252) -0.048(284) +0.054(319)
+    one line minus across a line's break, same distances: +0.0333 (z +4.0); a line's break minus a paragraph's break: +0.0004 (z +0.0)
+    the same against each pair's own page: one line minus across a break +0.0162 (z +2.0); a line's break minus a paragraph's break +0.0026 (z +0.2)
+  ZL hand 3: page agreement 0.4976
+    line      +0.141(3203) +0.131(2868) +0.101(2432) +0.102(2076) +0.074(1666) +0.054(1309) +0.075(970) +0.109(668) +0.133(420) +0.147(196)
+    break     +0.071(120) +0.027(313) +0.035(553) +0.047(840) +0.031(1109) +0.037(1383) +0.045(1648) +0.053(1851) +0.054(2040) +0.066(2163)
+    paragraph +0.236(99) +0.065(149) +0.103(233) +0.066(294) +0.153(397) +0.109(458) +0.035(553) +0.138(630) +0.126(717) +0.120(803)
+    one line minus across a line's break, same distances: +0.0239 (z +3.1); a line's break minus a paragraph's break: -0.0310 (z -3.5)
+    the same against each pair's own page: one line minus across a break +0.0291 (z +3.8); a line's break minus a paragraph's break -0.0317 (z -3.6)
+  his four pages: page agreement 0.6045
+    line      +0.064(254) -0.028(214) +0.037(168) +0.126(136) -0.080(110) -0.249(83) -0.315(50) +0.061(35) +0.601(19) -0.011(5)
+    break     -0.054(24) -0.174(56) +0.115(80) -0.011(110) -0.092(132) -0.077(155) +0.075(164) +0.134(184) +0.005(188) -0.128(195)
+    paragraph +0.368(4) +0.494(5) +0.368(12) +0.703(17) +0.157(24) +0.210(32) +0.227(36) -0.264(40) +0.135(38) -0.552(44)
+    one line minus across a line's break, same distances: -0.0110 (z -0.4); a line's break minus a paragraph's break: +0.0166 (z +0.5)
+    the same against each pair's own page: one line minus across a break +0.0118 (z +0.5); a line's break minus a paragraph's break -0.0008 (z -0.0)
+  control (i): a line's setting: page agreement 0.5233
+    line      +0.098(7326) +0.095(6381) +0.088(5411) +0.057(4416) +0.082(3598) +0.033(2850) +0.012(2131) -0.003(1549) +0.003(949) -0.086(537)
+    break     +0.098(786) +0.145(1585) +0.115(2297) +0.120(3029) +0.119(3737) +0.126(4387) +0.115(4953) +0.113(5328) +0.103(5667) +0.097(6013)
+    paragraph +0.097(137) +0.085(259) +0.002(412) +0.020(516) +0.079(704) +0.046(842) +0.064(955) +0.044(1082) +0.070(1225) +0.056(1347)
+    one line minus across a line's break, same distances: -0.0328 (z -7.4); a line's break minus a paragraph's break: +0.0274 (z +4.3)
+    the same against each pair's own page: one line minus across a break +0.0010 (z +0.2); a line's break minus a paragraph's break +0.0047 (z +0.7)
+  control (ii): a drift by words: page agreement 0.5233
+    line      +0.098(7326) +0.095(6381) +0.088(5411) +0.057(4416) +0.082(3598) +0.033(2850) +0.012(2131) -0.003(1549) +0.003(949) -0.086(537)
+    break     +0.098(786) +0.145(1585) +0.115(2297) +0.120(3029) +0.119(3737) +0.126(4387) +0.115(4953) +0.113(5328) +0.103(5667) +0.097(6013)
+    paragraph +0.097(137) +0.085(259) +0.002(412) +0.020(516) +0.079(704) +0.046(842) +0.064(955) +0.044(1082) +0.070(1225) +0.056(1347)
+    one line minus across a line's break, same distances: -0.0328 (z -7.4); a line's break minus a paragraph's break: +0.0274 (z +4.3)
+    the same against each pair's own page: one line minus across a break +0.0010 (z +0.2); a line's break minus a paragraph's break +0.0047 (z +0.7)
+  control: dealt, no plant: page agreement 0.5233
+    line      +0.098(7326) +0.095(6381) +0.088(5411) +0.057(4416) +0.082(3598) +0.033(2850) +0.012(2131) -0.003(1549) +0.003(949) -0.086(537)
+    break     +0.098(786) +0.145(1585) +0.115(2297) +0.120(3029) +0.119(3737) +0.126(4387) +0.115(4953) +0.113(5328) +0.103(5667) +0.097(6013)
+    paragraph +0.097(137) +0.085(259) +0.002(412) +0.020(516) +0.079(704) +0.046(842) +0.064(955) +0.044(1082) +0.070(1225) +0.056(1347)
+    one line minus across a line's break, same distances: -0.0328 (z -7.4); a line's break minus a paragraph's break: +0.0274 (z +4.3)
+    the same against each pair's own page: one line minus across a break +0.0010 (z +0.2); a line's break minus a paragraph's break +0.0047 (z +0.7)
+
+== gallows, the first and the last word of every line left out of the pairs (I208's rule; their distances kept)
+  ZL all: page agreement 0.4921
+    the same against each pair's own page: one line minus across a break +0.0050 (z +0.7); a line's break minus a paragraph's break +0.0562 (z +6.5)
+  ZL A: page agreement 0.4851
+    the same against each pair's own page: one line minus across a break +0.0037 (z +0.2); a line's break minus a paragraph's break +0.1421 (z +6.6)
+  ZL B: page agreement 0.4930
+    the same against each pair's own page: one line minus across a break +0.0089 (z +1.1); a line's break minus a paragraph's break +0.0401 (z +4.2)
+  ZL hand 1: page agreement 0.4811
+    the same against each pair's own page: one line minus across a break +0.0002 (z +0.0); a line's break minus a paragraph's break +0.1340 (z +6.0)
+  ZL hand 2: page agreement 0.4995
+    the same against each pair's own page: one line minus across a break -0.0043 (z -0.3); a line's break minus a paragraph's break +0.1016 (z +5.9)
+  ZL hand 3: page agreement 0.4915
+    the same against each pair's own page: one line minus across a break +0.0102 (z +0.9); a line's break minus a paragraph's break +0.0187 (z +1.6)
+  his four pages: page agreement 0.4087
+    the same against each pair's own page: one line minus across a break +0.0604 (z +1.3); a line's break minus a paragraph's break +0.1185 (z +2.3)
+  control (i): a line's setting: page agreement 0.4297
+    the same against each pair's own page: one line minus across a break +0.0522 (z +7.4); a line's break minus a paragraph's break +0.0003 (z +0.0)
+  control (ii): a drift by words: page agreement 0.4287
+    the same against each pair's own page: one line minus across a break +0.0193 (z +2.7); a line's break minus a paragraph's break +0.0039 (z +0.4)
+  control: dealt, no plant: page agreement 0.4617
+    the same against each pair's own page: one line minus across a break +0.0115 (z +1.6); a line's break minus a paragraph's break +0.0036 (z +0.4)
+
+== erun, the first and the last word of every line left out of the pairs (I208's rule; their distances kept)
+  ZL all: page agreement 0.5028
+    the same against each pair's own page: one line minus across a break -0.0059 (z -0.8); a line's break minus a paragraph's break +0.0092 (z +1.1)
+  ZL A: page agreement 0.6258
+    the same against each pair's own page: one line minus across a break +0.0127 (z +0.8); a line's break minus a paragraph's break +0.0403 (z +1.9)
+  ZL B: page agreement 0.4903
+    the same against each pair's own page: one line minus across a break -0.0143 (z -1.7); a line's break minus a paragraph's break +0.0055 (z +0.6)
+  ZL hand 1: page agreement 0.6134
+    the same against each pair's own page: one line minus across a break +0.0139 (z +0.9); a line's break minus a paragraph's break +0.0292 (z +1.3)
+  ZL hand 2: page agreement 0.5348
+    the same against each pair's own page: one line minus across a break -0.0153 (z -1.2); a line's break minus a paragraph's break +0.0269 (z +1.6)
+  ZL hand 3: page agreement 0.4760
+    the same against each pair's own page: one line minus across a break -0.0106 (z -0.9); a line's break minus a paragraph's break -0.0081 (z -0.7)
+  his four pages: page agreement 0.5790
+    the same against each pair's own page: one line minus across a break +0.0420 (z +0.9); a line's break minus a paragraph's break +0.0654 (z +1.2)
+  control (i): a line's setting: page agreement 0.5246
+    the same against each pair's own page: one line minus across a break +0.0110 (z +1.6); a line's break minus a paragraph's break +0.0144 (z +1.6)
+  control (ii): a drift by words: page agreement 0.5246
+    the same against each pair's own page: one line minus across a break +0.0110 (z +1.6); a line's break minus a paragraph's break +0.0144 (z +1.6)
+  control: dealt, no plant: page agreement 0.5246
+    the same against each pair's own page: one line minus across a break +0.0110 (z +1.6); a line's break minus a paragraph's break +0.0144 (z +1.6)
+
+(1') qo / y with the run, the first word of every line left out
+  ZL all, without first words:
+    qo-y x erun: 1600 lines, MI 0.0034 bits; erun modes dealt among the page's lines 0.0059 +- 0.0022 (beyond -0.0025, z -1.2); words dealt in the page 0.0019 (beyond +0.0015); lines qo/0 1112 qo/1 181 qo/2 162 qo/3 3 y/0 118 y/1 16 y/2 7 y/3 1
+    qo-y x gallows: 1600 lines, MI 0.0162 bits; gallows modes dealt among the page's lines 0.0047 +- 0.0023 (beyond +0.0115, z +5.0); words dealt in the page 0.0121 (beyond +0.0041); lines qo/f 4 qo/k 1141 qo/p 36 qo/t 277 y/k 78 y/p 9 y/t 55
+  ZL A, without first words:
+    qo-y x erun: 416 lines, MI 0.0018 bits; erun modes dealt among the page's lines 0.0093 +- 0.0048 (beyond -0.0074, z -1.5); words dealt in the page 0.0059 (beyond -0.0041); lines qo/0 284 qo/1 42 qo/2 15 qo/3 1 y/0 64 y/1 8 y/2 2
+    qo-y x gallows: 416 lines, MI 0.0099 bits; gallows modes dealt among the page's lines 0.0027 +- 0.0027 (beyond +0.0072, z +2.6); words dealt in the page 0.0129 (beyond -0.0030); lines qo/k 241 qo/p 11 qo/t 90 y/k 42 y/p 2 y/t 30
+  ZL B, without first words:
+    qo-y x erun: 1164 lines, MI 0.0029 bits; erun modes dealt among the page's lines 0.0034 +- 0.0022 (beyond -0.0005, z -0.2); words dealt in the page 0.0016 (beyond +0.0013); lines qo/0 821 qo/1 136 qo/2 146 qo/3 2 y/0 47 y/1 7 y/2 4 y/3 1
+    qo-y x gallows: 1164 lines, MI 0.0209 bits; gallows modes dealt among the page's lines 0.0079 +- 0.0037 (beyond +0.0130, z +3.5); words dealt in the page 0.0090 (beyond +0.0119); lines qo/f 4 qo/k 892 qo/p 25 qo/t 184 y/k 28 y/p 7 y/t 24
+  his four pages, without first words:
+    qo-y x erun: 45 lines, MI 0.0708 bits; erun modes dealt among the page's lines 0.0189 +- 0.0176 (beyond +0.0519, z +3.0); words dealt in the page 0.0224 (beyond +0.0485); lines qo/0 37 qo/1 1 y/0 5 y/1 2
+    qo-y x gallows: 45 lines, MI 0.1155 bits; gallows modes dealt among the page's lines 0.0437 +- 0.0265 (beyond +0.0718, z +2.7); words dealt in the page 0.0418 (beyond +0.0737); lines qo/f 1 qo/k 29 qo/p 3 qo/t 5 y/k 2 y/p 1 y/t 4
