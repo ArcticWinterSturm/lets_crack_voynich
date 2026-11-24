@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-825 běhů, 45 obalů rodin; výsledek zapsaný u 516, „nezapsáno“ u 309.
+826 běhů, 45 obalů rodin; výsledek zapsaný u 517, „nezapsáno“ u 309.
 
 ## 2026-11-24
 
@@ -26,6 +26,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [ring4_column](2026-11-24_ring4_column/README.md) | — | ne: prstenec 4 není táž posloupnost jako sloupec f66r ani f49v; klíč v pořadí nic neříká (nasycený jednopísmennými značkami) | I393 | `workbench/b0/2026-11-24_sloupec/ring4_column.py (průzkumná sonda, bez box.report)` |
 | [run_length](2026-11-24_run_length/README.md) | — | platí (s mezí): sousedé a místo ve slově řeknou o délce běhu `e` málo (free share 0,84 až 0,96 kanon, 0,74 až 0,88 ee), o počtu `i` víc (0,50 až 0,57); volná je délka za vysokým znakem, za `ch`/`sh` je skoro vždy jedno `e`; v B nese délka stránku, předchozí běh v řádku a začátek řádku | I382 | `workbench/b0/2026-11-24_znak/run_length.py (common.py); první slovo řádku line_start_runs.py` |
 | [spaces_rule](2026-11-24_spaces_rule/README.md) | — | platí z velké části: mezeru vrátí okolí dvou znaků s přesností 0,90 a úplností 0,88 (jazyky ve 17 třídách úplnost 0,38 až 0,78, nula 0,04 a níž); zbytek otevřený, není náhodný (`l` uvnitř slova, `y` před vysokým znakem, nejisté mezery přepisu) | I372 | ``workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (sonda, ne komponenta)` |
+| [wordwise_null](2026-11-24_wordwise_null/README.md) | — | ne: rukopisní členové `none` nejsou nad nulou `chain` tam, kde zasazená latina je; holá E 0,60 je past, dá ji každý text se stejnými dvojicemi symbolů | I397, I386 | `workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py; nuly scripts/box/battery/decrypt.py (Reading.shuffled_inside, Reading.drawn_by_pairs), testy tests/box/battery/test_decrypt.py` |
 | [write_order](2026-11-24_write_order/README.md) | — | slabé: po opravě na výběr začátku z 1,2 až 1,7 (p 0,013 až 0,12), síla na polovičním efektu 0,03 až 0,14; řada f57v mezi nejlepšími pořadími není (stoupání najde 0,74 až 0,87 proti 0,73 až 0,76); začátek `e` je u řady f57v vždy nejlepší | I381 | `workbench/b0/2026-11-24_znak/write_order.py (common.py); položky kola ring_items_order.py` |
 
 ## 2026-11-23
