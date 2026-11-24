@@ -1,0 +1,23 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+registered before the numbers: H16 predicts bench share t > f/p > k; Hprev predicts agreement of benches above
+written-out gallows with the same prev (z >= 3). The agent's guess: H16 fails on p/f (I173: after p/f 96 to 100 %),
+Hprev no different from written-out gallows.
+
+  t: distance to 16 5, sites  3417, benches   885 (0.259)
+  p: distance to 16 7, sites   985, benches   198 (0.201)
+  f: distance to 16 7, sites   260, benches    66 (0.254)
+  k: distance to 16 8, sites  5678, benches   863 (0.152)
+  language A: t 0.422  p 0.385  f 0.451  k 0.205
+  language B: t 0.156  p 0.120  f 0.155  k 0.131
+
+Hprev: sites with prev on the row 7094, benches 616
+  prev  nearest  benches agree / n   written-out agree / n
+  o     k         179 /  363         2899 /  4853
+  l     k           3 /    9          536 /   647
+  d     k           4 /    6           13 /    21
+  r     k           0 /    0            4 /     6
+  t     t           0 /    1            0 /     1
+  s     t           1 /    2            0 /     7
+  y     t           4 /   13          283 /   729
+  e     t          70 /  222           50 /   214
+  benches agreeing 261 of 616 (0.424); flags dealt within prev 291.8 +- 10.3; z -3.0

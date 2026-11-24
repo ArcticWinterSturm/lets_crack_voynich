@@ -1,0 +1,196 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bench_choice_opener
+registered 2026-11-24T05:06:20Z before any measurement; rule sha256 50fb23896dfd7f87c50f264f7dfb7b0e9538d38ed3c182d8ff8a85b11c0406f7
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_opener",
+ "measure sha256": "df6a72728b693ef91766e00b1a6be8b9bb7116be79b1dd5d4838dc495d24586f",
+ "name": "bench_choice_opener",
+ "plant": null,
+ "rule": {
+  "changes": "first run (six forms, left and right scored as independent): plants chosen 5 of 6 forms (eeX, 55 benches, not),\nsides right in all; book eX best, left m = 1 and right n = 2 best by side. Changed after that look: nine forms\nm, n in 0..2; (left, right) scored jointly, smoothed toward the product of the sides (BACKOFF 20), because the\nright neighbours of a bench match those of ek (y, e) and not of bare k; checks only on forms with >= PLANTABLE\nplanted benches; a second side check (an e taken in on the left or not). Second look (joint, book eXe best,\neXe not plantable at 100): post hoc rows plant the forms with 40 to 99 benches (eXe, eeX), outside the checks.",
+  "checks": [
+   {
+    "candidates": "plant X",
+    "condition": "chosen right >= 1",
+    "name": "plant X chosen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant Xe",
+    "condition": "chosen right >= 1",
+    "name": "plant Xe chosen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant Xee",
+    "condition": "chosen right >= 1",
+    "name": "plant Xee chosen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant eX",
+    "condition": "chosen right >= 1",
+    "name": "plant eX chosen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant X",
+    "condition": "side right >= 1",
+    "name": "plant X side",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant Xe",
+    "condition": "side right >= 1",
+    "name": "plant Xe side",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant Xee",
+    "condition": "side right >= 1",
+    "name": "plant Xee side",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant eX",
+    "condition": "side right >= 1",
+    "name": "plant eX side",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant X",
+    "condition": "left right >= 1",
+    "name": "plant X left",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant Xe",
+    "condition": "left right >= 1",
+    "name": "plant Xe left",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant Xee",
+    "condition": "left right >= 1",
+    "name": "plant Xee left",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant eX",
+    "condition": "left right >= 1",
+    "name": "plant eX left",
+    "summary": "every"
+   }
+  ],
+  "holds": "ligature margin >= 0.05",
+  "power": null,
+  "prediction": "plants: each plantable form (>= PLANTABLE benches) chosen in >= 9 of 10 texts, both sides right in 10 of 10.\nmanuscript, after the first look (eX best of six, sides: left m = 1, right n = 2): the joint model picks eX\n(an e taken in on the left, nothing on the right: the opener with the sign of place 16 as an e) for k/t, and\nX for p/f; the ligature margin negative for the book.",
+  "show": [
+   "benches",
+   "best m",
+   "best n",
+   "ligature margin",
+   "left e margin",
+   "chosen right",
+   "side right",
+   "left right"
+  ]
+ },
+ "script": "bench_choice.py",
+ "script sha256": "e4f71e31ec7f0a40b179f659b4999e6abad596662e9bef15cf85026f66cc2b7f",
+ "seed": 1124,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  plants: each plantable form (>= PLANTABLE benches) chosen in >= 9 of 10 texts, both sides right in 10 of 10.
+  manuscript, after the first look (eX best of six, sides: left m = 1, right n = 2): the joint model picks eX
+  (an e taken in on the left, nothing on the right: the opener with the sign of place 16 as an e) for k/t, and
+  X for p/f; the ligature margin negative for the book.
+changes of the tool after an earlier look (known before this run):
+  first run (six forms, left and right scored as independent): plants chosen 5 of 6 forms (eeX, 55 benches, not),
+  sides right in all; book eX best, left m = 1 and right n = 2 best by side. Changed after that look: nine forms
+  m, n in 0..2; (left, right) scored jointly, smoothed toward the product of the sides (BACKOFF 20), because the
+  right neighbours of a bench match those of ek (y, e) and not of bare k; checks only on forms with >= PLANTABLE
+  planted benches; a second side check (an e taken in on the left or not). Second look (joint, book eXe best,
+  eXe not plantable at 100): post hoc rows plant the forms with 40 to 99 benches (eXe, eeX), outside the checks.
+base words (no bench) 32764; bench words 2002; benches 2012
+  sites of form X   : 15842
+  sites of form Xe  : 5107
+  sites of form Xee : 2688
+  sites of form eX  : 681
+  sites of form eXe : 119
+  sites of form eXee: 48
+  sites of form eeX : 138
+  sites of form eeXe: 23
+  sites of form eeXee: 11
+
+
+==============================================================================================================
+CONTROL TABLE (bench_choice_opener): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    benches                     best m                     best n            ligature margin              left e margin               chosen right                 side right                 left right
+  plant X                         10           2012 [2012 2012]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     -2.595 [-2.689 -2.533]     -3.613 [-4.011 -3.496]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  plant Xe                        10           2012 [2012 2012]     0.0000 [0.0000 0.0000]        1.000 [1.000 1.000]        2.056 [2.020 2.164]     -2.780 [-3.336 -2.318]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  plant Xee                       10           1075 [1075 1075]     0.0000 [0.0000 0.0000]        2.000 [2.000 2.000]        4.132 [3.896 4.265]     -2.998 [-3.203 -2.847]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  plant eX                        10              272 [272 272]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]     -1.828 [-2.038 -1.577]        3.994 [3.626 4.540]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  book                             1                       2012                      1.000                      1.000                     0.4382                     0.7418                          -                          -                          -
+  book k/t (beside)                1                       1748                      1.000                      1.000                     0.6012                     0.9341                          -                          -                          -
+  book p/f (beside)                1                        264                      1.000                     0.0000                    -0.0390                     0.0390                          -                          -                          -
+  book lang A (beside)             1                       1020                     0.0000                     0.0000                    -0.3112                     -1.144                          -                          -                          -
+  book lang B (beside)             1                        960                      1.000                      1.000                     0.2277                      3.119                          -                          -                          -
+  plant eXe (small) (post hoc)    10     47.000 [47.000 47.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.518 [1.032 2.218]        3.288 [1.947 3.936]        1.000 [1.000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  plant eeX (small) (post hoc)    10     55.000 [55.000 55.000]        2.000 [1.000 2.000]     0.0000 [0.0000 0.0000]     -1.661 [-2.076 -1.241]        5.773 [4.978 6.831]       1.000 [0.0000 1.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+
+CHECKS (fixed in the registration)
+  plant X chosen chosen right >= 1 over plant X (at least 0.9): 10 of 10 satisfy it  -> pass
+  plant Xe chosen chosen right >= 1 over plant Xe (at least 0.9): 10 of 10 satisfy it  -> pass
+  plant Xee chosen chosen right >= 1 over plant Xee (at least 0.9): 10 of 10 satisfy it  -> pass
+  plant eX chosen chosen right >= 1 over plant eX (at least 0.9): 10 of 10 satisfy it  -> pass
+  plant X side side right >= 1 over plant X (every): worst +1 of 10  -> pass
+  plant Xe side side right >= 1 over plant Xe (every): worst +1 of 10  -> pass
+  plant Xee side side right >= 1 over plant Xee (every): worst +1 of 10  -> pass
+  plant eX side side right >= 1 over plant eX (every): worst +1 of 10  -> pass
+  plant X left left right >= 1 over plant X (every): worst +1 of 10  -> pass
+  plant Xe left left right >= 1 over plant Xe (every): worst +1 of 10  -> pass
+  plant Xee left left right >= 1 over plant Xee (every): worst +1 of 10  -> pass
+  plant eX left left right >= 1 over plant eX (every): worst +1 of 10  -> pass
+
+VERDICT (rule: ligature margin >= 0.05 per unit)
+  book                 value +0.4382  power nan, effect seen at power nan = nan of the reference  -> holds (ligature margin >= 0.05)
+  VERDICT: holds
+  rule sha256 50fb23896dfd7f87c50f264f7dfb7b0e9538d38ed3c182d8ff8a85b11c0406f7, registered 2026-11-24T05:06:20Z; 65 rows, 33 s
+
+log likelihood per bench of each form (bits), manuscript
+  book    benches  2012  X -7.345  Xe -7.661  Xee -7.867  eX -7.042  eXe -6.604  eXee -7.320  eeX -8.999  eeXe -8.456  eeXee -8.948
+          by side: left m=0 -3.630 m=1 -3.269 m=2 -4.781;  right n=0 -3.517 n=1 -3.096 n=2 -2.984
+  k/t     benches  1748  X -7.138  Xe -7.512  Xee -7.640  eX -6.805  eXe -6.204  eXee -6.797  eeX -8.746  eeXe -8.104  eeXee -8.670
+          by side: left m=0 -3.782 m=1 -3.197 m=2 -4.735;  right n=0 -3.319 n=1 -3.026 n=2 -2.843
+  p/f     benches   264  X -8.720  Xe -8.650  Xee -9.369  eX -8.611  eXe -9.252  eXee -10.785  eeX -10.674  eeXe -10.785  eeXee -10.785
+          by side: left m=0 -2.629 m=1 -3.749 m=2 -5.085;  right n=0 -4.829 n=1 -3.556 n=2 -3.919
+  lang A  benches  1020  X -5.944  Xe -6.255  Xee -6.306  eX -7.088  eXe -8.151  eXee -8.273  eeX -10.240  eeXe -10.359  eeXee -10.715
+          by side: left m=0 -2.400 m=1 -3.268 m=2 -5.503;  right n=0 -3.148 n=1 -2.713 n=2 -2.856
+  lang B  benches   960  X -8.804  Xe -9.074  Xee -9.293  eX -5.913  eXe -5.685  eXee -6.694  eeX -6.577  eeXe -7.326  eeXee -7.823
+          by side: left m=0 -4.918 m=1 -2.832 m=2 -3.644;  right n=0 -3.781 n=1 -3.150 n=2 -2.745
+
+post hoc: the units next to the benches and to the written-out forms (k and t, book), most common
+  ckh  left  ch 0.28 ^ 0.21 o 0.21 e 0.16 sh 0.11   right y 0.50 e 0.31 o 0.11 d 0.04 al 0.01
+  k    left  o 0.61 ^ 0.13 l 0.10 y 0.07 e 0.04   right e 0.40 ch 0.11 aiin 0.09 y 0.07 o 0.07
+  ek   left  ch 0.39 sh 0.22 e 0.22 o 0.09 q 0.05   right y 0.39 e 0.22 ch 0.06 $ 0.05 ain 0.05
+  ke   left  o 0.63 l 0.13 ^ 0.11 y 0.07 e 0.02   right e 0.56 d 0.18 o 0.13 y 0.08 ch 0.02
+  kee  left  o 0.61 l 0.15 ^ 0.11 y 0.09 e 0.02   right y 0.38 d 0.35 o 0.13 e 0.08 s 0.02
+  cth  left  ^ 0.53 o 0.16 ch 0.15 e 0.08 sh 0.06   right y 0.40 o 0.25 e 0.24 d 0.03 ar 0.02
+  t    left  o 0.63 ^ 0.19 y 0.10 e 0.03 l 0.02   right e 0.29 ch 0.18 o 0.12 y 0.09 ar 0.07
+  et   left  ch 0.40 e 0.20 sh 0.12 o 0.10 ^ 0.09   right y 0.40 e 0.16 ch 0.12 $ 0.08 ar 0.06
+  te   left  o 0.68 ^ 0.14 y 0.12 l 0.03 e 0.02   right e 0.44 d 0.27 o 0.16 y 0.09 ch 0.02
+  tee  left  o 0.70 y 0.14 ^ 0.11 l 0.03 e 0.01   right d 0.41 y 0.35 o 0.14 e 0.06 s 0.02

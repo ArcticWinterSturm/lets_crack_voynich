@@ -1,0 +1,91 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+G frames 1704; written both ways 216, holding 7253 of 10340 sites (1687 benches)
+
+the frames written both ways with the most occurrences: frame, benches / written out, the spellings
+  qo[k]dy             7 /  704   qokeedy 307, qokedy 276, qokchdy 49, qokchedy 40, qokshedy 11, qokeeedy 5
+  qo[k]y             42 /  577   qokeey 303, qokey 108, qokchy 67, qokeeey 28, qokchey 27, qockhy* 18
+  o[k]y              20 /  335   okeey 159, okey 55, okchey 31, okchy 24, okeeey 24, ockhy* 10
+  o[t]dy              3 /  307   otedy 140, oteedy 90, otchedy 33, otchdy 24, otshedy 8, otechdy 4
+  o[k]dy              6 /  275   okedy 109, okeedy 105, okchedy 22, okchdy 17, okeeedy 7, ockhedy* 6
+  [t]y              172 /   95   cthy* 104, cthey* 48, tchy 27, tchey 21, teey 17, ctheey* 14
+  o[t]y              12 /  251   oteey 108, otey 42, otchy 41, otchey 31, octhy* 9, otshey 7
+  [k]y               79 /  162   keey 50, ckhy* 35, kchy 34, ckhey* 28, kchey 21, key 14
+  qo[t]dy             4 /  221   qotedy 87, qoteedy 76, qotchedy 25, qotchdy 21, qocthedy* 3, qoteeedy 3
+  ch[k]y            176 /   30   chckhy* 136, chckhey* 31, chkeey 13, chkey 7, chckhhy* 6, chkchy 6
+  [k]dy               8 /  174   keedy 62, kedy 47, kchedy 22, kchdy 20, keeedy 6, kshedy 5
+  qo[t]y             13 /  157   qotchy 62, qoteey 41, qotey 23, qotchey 18, qocthy* 8, qotshy 5
+  [t]dy              20 /  121   tedy 40, tchedy 34, teedy 14, cthedy* 13, tchdy 13, tshedy 10
+  [t]ol              66 /   50   cthol* 56, tchol 16, teol 16, ctheol* 10, tshol 6, tcheol 6
+  y[k]y               3 /  104   ykeey 52, ykchy 21, ykchey 6, ykey 5, ykeeey 5, ykeechy 3
+  [k]ol              26 /   73   kchol 25, keol 20, ckhol* 20, keeol 14, kcheol 6, ckheol* 5
+  ch[t]y             89 /    8   chcthy* 79, chcthey* 6, chtchy 3, chcthhy* 3, chteey 2, chtshy 1
+  qo[k]ol            10 /   75   qokeol 50, qokchol 15, qockhol* 8, qokeeol 8, qockheol* 2, qokshol 1
+  o[k]ol              1 /   83   okeol 57, okchol 12, okeeol 10, okcheol 1, okshol 1, ockhol* 1
+  [t]or              47 /   34   cthor* 43, tchor 21, tshor 4, ctheor* 4, tcheor 3, teor 3
+  sh[k]y             72 /    7   shckhy* 59, shckhey* 11, shkeey 3, shkchy 2, shkshy 1, shkechy 1
+  y[t]y               1 /   75   yteey 26, ytchy 16, ytchey 12, ytey 11, yteeey 4, ytshy 3
+  o[p]dy              1 /   73   opchedy 49, opchdy 18, opcheedy 3, opshedy 2, opshdy 1, ocphedy* 1
+  che[k]y            59 /   15   checkhy* 48, checkhey* 11, chekey 5, chekeey 5, chekchy 2, chekchey 1
+  o[t]ol              2 /   69   otchol 30, oteol 30, oteeol 6, otshol 2, octhol* 1, octheol* 1
+  cho[k]y            23 /   40   chockhy* 19, chokchy 15, chokeey 12, chokey 6, chockhey* 4, chokchey 3
+  [p]dy               8 /   52   pchedy 36, pchdy 10, cphedy* 8, pshedy 3, psheedy 1, pshdy 1
+  [k]ody             10 /   47   keody 18, keeody 11, ksheody 5, ckheody* 5, kcheody 5, ckhody* 4
+  qo[p]dy             2 /   54   qopchedy 31, qopchdy 16, qopshedy 4, qopcheedy 2, qocphdy* 2, qopshdy 1
+  cho[t]y            25 /   28   chocthy* 18, chotchy 13, chotey 4, chotchey 4, chocthey* 4, choteey 4
+
+examples on pages: a frame with both spellings on the same page (bench marked *), the word before
+  qo[k]dy        f39r    f39r.2 cheky qokedy; f39r.10 shedy qockhdy*
+  qo[k]y         f22r    f22r.5 daiin qokchy; f22r.11 yckhody qokchy; f22r.13 dain qockhy*
+  o[k]y          f31v    f31v.2 ytchos ockhey*; f31v.2 cheody okeey; f31v.3 okedy okey; f31v.3 dy okchey; f31v.11 chedy okeey
+  o[t]dy         f34r    f34r.2 lam octhedy*; f34r.2 octhedy otedy; f34r.3 chd otedy; f34r.4 oltchedy otedy; f34r.10 oly otchdy; f34r.11 cthdaly otchedy
+  o[k]dy         f31v    f31v.3 shedal okedy; f31v.4 al ockhedy*; f31v.4 ockhedy okeedy
+  [t]y           f1r     f1r.13 cphodaiils cthey*; f1r.14 | cthy*; f1r.17 ycho tchey; f1r.17 dydyd cthy*; f1r.26 koshey cthy*
+  o[t]y          f29v    f29v.3 she otey; f29v.4 ysho otshy; f29v.11 chteor octhy*; f29v.12 qekeochor otchey
+  [k]y           f1r     f1r.13 shoy ckhey*; f1r.16 shodan kshy; f1r.16 kshy kchy; f1r.20 dain ckhey*; f1r.26 chey keey; f1r.26 keey keey
+  qo[t]dy        f43v    f43v.4 shy qocthedy*; f43v.12 chey qotedy
+  ch[k]y         f16v    f16v.10 ykchy chckhy*; f16v.11 okytaiin chkchy
+  [k]dy          f33v    f33v.2 | kchdy; f33v.3 dyky ckhdy*; f33v.8 sheey keedy
+  qo[t]y         f54v    f54v.7 aiin qotchy; f54v.10 dal qocthy*
+  [t]dy          f46r    f46r.6 | tedy; f46r.8 chody cthdy*; f46r.9 | tshdy
+  [t]ol          f17v    f17v.5 dolcheey tchol; f17v.11 qokoiir ctheol*; f17v.13 chol cthol*; f17v.16 okeol cthol*
+  y[k]y          f99r    f99r.17 al yckhy*; f99r.44 ckhey ykeey; f99r.51 yshaiin ykhey
+  [k]ol          f3v     f3v.1 sha ckhol*; f3v.4 eey kcheol
+  ch[t]y         f30r    f30r.9 keeaiin chcthey*; f30r.13 chodaiin chtchey
+  qo[k]ol        f68r2   f68r2.4 qoeeckhy qockheol*; f68r2.4 qockheol qokeol
+  [t]or          f6r     f6r.2 cthy cthor*; f6r.10 | tchor
+  sh[k]y         f103r   f103r.12 shey shckhy*; f103r.20 ychain shckhy*; f103r.31 okaiin shckhy*; f103r.33 qokey shckhy*; f103r.40 sheeol shckhy*; f103r.48 qokeey shkchy
+  o[p]dy         f104r   f104r.1 qopchedy ocphedy*; f104r.5 pchdair opchdy
+  che[k]y        f31r    f31r.3 sair chekey; f31r.7 saiin checkhey*
+  o[t]ol         f15v    f15v.9 | otchol; f15v.9 otchol octhol*
+  cho[k]y        f42r    f42r.5 qokar chockhy*; f42r.17 daiin chokchy
+  [p]dy          f66r    f66r.79 okalchedy pchedy; f66r.79 qotchedy cphedy*
+
+inside frames written both ways: share of benches in the class against out of it; null = flags dealt within frames
+  first word of the line     n   776  benches 0.073 (out of class 0.252)  dealt 0.195  z -11.8
+  word before ends n/r/s     n  1760  benches 0.427 (out of class 0.170)  dealt 0.335  z +14.1
+  word before ends y/o       n  3653  benches 0.162 (out of class 0.304)  dealt 0.186  z -6.7
+  word before ends l/al      n   847  benches 0.270 (out of class 0.228)  dealt 0.250  z +2.0
+  first line of paragraph    n  1661  benches 0.160 (out of class 0.254)  dealt 0.208  z -7.9
+  first line, not first word n  1453  benches 0.173 (out of class 0.247)  dealt 0.191  z -2.7
+  first word, not first line n   568  benches 0.077 (out of class 0.246)  dealt 0.150  z -6.5
+  n/r/s before, site inside word n  1377  benches 0.318 (out of class 0.213)  dealt 0.294  z +4.0
+  y/o before, site inside word n  2760  benches 0.117 (out of class 0.304)  dealt 0.132  z -4.9
+  site at word start         n  1940  benches 0.368 (out of class 0.183)  dealt 0.368  z +nan
+  language A                 n  2334  benches 0.364 (out of class 0.170)  dealt 0.314  z +10.4
+  hand 1                     n  2257  benches 0.368 (out of class 0.171)  dealt 0.316  z +10.8
+  hand 2                     n  2217  benches 0.203 (out of class 0.246)  dealt 0.209  z -1.4
+  hand 3                     n  2366  benches 0.142 (out of class 0.277)  dealt 0.177  z -7.4
+
+pages where frames written both ways lean to the bench most / least (>= 15 occurrences, share minus dealt)
+  f49r    hand 1 A  n   17  benches 0.06  expected by frame 0.35  -0.29
+  f42v    hand 1 A  n   26  benches 0.19  expected by frame 0.47  -0.28
+  f30r    hand 1 A  n   16  benches 0.19  expected by frame 0.40  -0.21
+  f95v1   hand 3 B  n   23  benches 0.09  expected by frame 0.29  -0.20
+  f16r    hand 1 A  n   16  benches 0.19  expected by frame 0.38  -0.19
+  f56r    hand 1 A  n   29  benches 0.14  expected by frame 0.31  -0.18
+  f6v     hand 1 A  n   23  benches 0.74  expected by frame 0.47  +0.27
+  f51r    hand 1 A  n   27  benches 0.52  expected by frame 0.23  +0.28
+  f24r    hand 1 A  n   16  benches 0.81  expected by frame 0.44  +0.38
+  f54r    hand 1 A  n   17  benches 0.59  expected by frame 0.21  +0.38
+  f54v    hand 1 A  n   15  benches 0.73  expected by frame 0.32  +0.41
+  f51v    hand 1 A  n   15  benches 0.73  expected by frame 0.30  +0.43
