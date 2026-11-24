@@ -1,0 +1,20 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+last_orders check (iii), 4 starts for a text and for its null; prediction: nothing found (the right order may stand above its rivals: not above its null)
+  front gallows_place.last.line.1, planted a006 (words in another order): the true table -5.0057, best -5.4209, null -5.4280, above the null +0.0071; rivals a000 -5.4223 d005 -5.4236 d033 -5.4416 e016 -5.4264, above their median +0.0042; found False; 46 s
+      latin17 with j a letter of its own, h dropped, p > f
+  front gallows_place.last.line.5, planted b001 (words in another order): the true table -4.7944, best -5.4027, null -5.3996, above the null -0.0031; rivals a000 -5.4050 d004 -5.4034 d033 -5.4062 e016 -5.3984, above their median +0.0015; found False; 45 s
+      italian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  front gallows_place.last.line.12, planted c000 (words in another order): the true table -4.9872, best -5.3654, null -5.3718, above the null +0.0064; rivals a000 -5.3675 d005 -5.3679 d033 -5.3725 e016 -5.3649, above their median +0.0023; found False; 46 s
+      latin, latin17, the vowels a e i o u first, then the consonants
+  front last_place.last.line.1, planted c001 (words in another order): the true table -4.9848, best -5.4242, null -5.4233, above the null -0.0009; rivals a000 -5.4187 d005 -5.4138 d033 -5.4183 e016 -5.4106, above their median -0.0082; found False; 44 s
+      latin, latin17, the commonest class first
+  front last_place.last.line.5, planted d000 (words in another order): the true table -4.5476, best -5.3583, null -5.3680, above the null +0.0096; rivals a000 -5.3661 d005 -5.3634 d033 -5.3685 e016 -5.3630, above their median +0.0064; found False; 43 s
+      Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 up
+  front last_place.last.line.12, planted d001 (words in another order): the true table -5.0091, best -5.4553, null -5.4568, above the null +0.0015; rivals a000 -5.4519 d005 -5.4521 d033 -5.4627 e016 -5.4511, above their median -0.0033; found False; 43 s
+      latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 up
+  front ends_y.last.line.1, planted d002 (words in another order): the true table -4.9926, best -5.3664, null -5.3658, above the null -0.0007; rivals a000 -5.3669 d005 -5.3704 d033 -5.3821 e016 -5.3680, above their median +0.0028; found False; 44 s
+      latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 0 up
+  front ends_y.last.line.5, planted e000 (words in another order): the true table -5.0018, best -5.3935, null -5.3947, above the null +0.0011; rivals a000 -5.3940 d004 -5.3916 d032 -5.3926 e016 -5.4000, above their median -0.0002; found False; 43 s
+      latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 0 up
+  front ends_y.last.line.12, planted a006 (words in another order): the true table -5.0017, best -5.3767, null -5.3755, above the null -0.0012; rivals a000 -5.3755 d005 -5.3778 d033 -5.4047 e016 -5.3815, above their median +0.0030; found False; 44 s
+      latin17 with j a letter of its own, h dropped, p > f

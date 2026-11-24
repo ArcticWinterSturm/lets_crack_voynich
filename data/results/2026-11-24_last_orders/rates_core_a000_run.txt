@@ -1,0 +1,12 @@
+core ends_y.last.line.5, a000: 3815 symbols of 46; 12 starts a seed
+  seed 0: the true table -4.9034; 11 of 12 starts at its level; best -4.8765, median -4.8766, least -5.1293; letters back 0.983; 13 s
+  seed 1: the true table -4.9010; 10 of 12 starts at its level; best -4.8758, median -4.8758, least -5.1257; letters back 0.986; 14 s
+share 21/24
+core gallows_place.last.line.5, a000: 3815 symbols of 46; 12 starts a seed
+  seed 0: the true table -4.9147; 12 of 12 starts at its level; best -4.8896, median -4.8897, least -4.8897; letters back 0.983; 11 s
+  seed 1: the true table -4.9160; 12 of 12 starts at its level; best -4.8903, median -4.8904, least -4.8905; letters back 0.983; 11 s
+share 24/24
+core last_place.last.line.5, a000: 3815 symbols of 46; 12 starts a seed
+  seed 0: the true table -4.9202; 12 of 12 starts at its level; best -4.8931, median -4.8931, least -4.8932; letters back 0.979; 9 s
+  seed 1: the true table -4.9194; 12 of 12 starts at its level; best -4.8956, median -4.8957, least -4.8958; letters back 0.981; 8 s
+share 24/24

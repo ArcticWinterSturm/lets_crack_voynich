@@ -1,0 +1,20 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+last_orders check (iii), 4 starts for a text and for its null; prediction: nothing found (the right order may stand above its rivals: not above its null)
+  core gallows_place.last.line.1, planted a006 (words in another order): the true table -4.9078, best -5.3256, null -5.3263, above the null +0.0007; rivals a000 -5.3315 d005 -5.3301 d033 -5.3391 e016 -5.3269, above their median +0.0052; found False; 45 s
+      latin17 with j a letter of its own, h dropped, p > f
+  core gallows_place.last.line.5, planted b001 (words in another order): the true table -4.6406, best -5.2518, null -5.2505, above the null -0.0013; rivals a000 -5.2501 d004 -5.2495 d033 -5.2571 e016 -5.2485, above their median -0.0020; found False; 45 s
+      italian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  core gallows_place.last.line.12, planted c000 (words in another order): the true table -4.8883, best -5.2778, null -5.2734, above the null -0.0044; rivals a000 -5.2721 d005 -5.2790 d033 -5.2855 e016 -5.2719, above their median -0.0022; found False; 44 s
+      latin, latin17, the vowels a e i o u first, then the consonants
+  core last_place.last.line.1, planted c001 (words in another order): the true table -4.8923, best -5.3343, null -5.3379, above the null +0.0036; rivals a000 -5.3266 d005 -5.3254 d033 -5.3373 e016 -5.3305, above their median -0.0057; found False; 44 s
+      latin, latin17, the commonest class first
+  core last_place.last.line.5, planted d000 (words in another order): the true table -4.4603, best -5.2864, null -5.2733, above the null -0.0131; rivals a000 -5.2840 d005 -5.2861 d033 -5.2897 e016 -5.2792, above their median -0.0013; found False; 43 s
+      Latin in pairs on the twelve written places, the special ones empty, going round the row from place 0 up
+  core last_place.last.line.12, planted d001 (words in another order): the true table -4.8701, best -5.3166, null -5.3197, above the null +0.0030; rivals a000 -5.3195 d005 -5.3248 d033 -5.3279 e016 -5.3232, above their median +0.0074; found False; 43 s
+      latin17, the first twelve on the written places, the last five on the special ones, going round the row from place 0 up
+  core ends_y.last.line.1, planted d002 (words in another order): the true table -4.9081, best -5.2888, null -5.2901, above the null +0.0013; rivals a000 -5.2962 d005 -5.3023 d033 -5.3085 e016 -5.2961, above their median +0.0104; found False; 43 s
+      latin17, the first five on the special places, the other twelve on the written ones, going round the row from place 0 up
+  core ends_y.last.line.5, planted e000 (words in another order): the true table -4.9212, best -5.3159, null -5.3159, above the null +0.0000; rivals a000 -5.3222 d004 -5.3188 d032 -5.3148 e016 -5.3198, above their median +0.0034; found False; 43 s
+      latin17, the vowels on the special places, the consonants on the written ones, going round the row from place 0 up
+  core ends_y.last.line.12, planted a006 (words in another order): the true table -4.9156, best -5.3080, null -5.2959, above the null -0.0122; rivals a000 -5.3021 d005 -5.3027 d033 -5.3247 e016 -5.3049, above their median -0.0042; found False; 45 s
+      latin17 with j a letter of its own, h dropped, p > f

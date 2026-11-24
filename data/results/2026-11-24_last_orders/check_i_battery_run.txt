@@ -1,0 +1,17 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+last_orders check (i), 4 starts for a text and for its null; prediction: every planted order found (above its null and above its rivals by 0.15), letters back >= 0.9, a start at the level of the true table
+  core gallows_place.last.line.5, planted a006: the true table -4.9069, best -4.8624, null -5.3544, above the null +0.4919; rivals a000 -5.0012 d005 -5.1640 d033 -5.1105 e016 -5.1311, above their median +0.2583; found True; starts at the level of the truth 4 of 4; letters back 0.982
+      battery C z +23.7, d2 0.64 (z -0.7), E 0.65 (z +40.7); test A latin
+      reads in o c li br o c on ten t ac ui l i b e r d i c i t u r se c r e t u m se c r e t or u m a r is t o ti l iss i ue l ib e
+      the solver in o c libro con te n t a cui liber d i citur se c r e tum secreto r u maris toti lis siue liber d ere g i mine princi p; 401 s
+      latin17 with j a letter of its own, h dropped, p > f
+  core last_place.last.line.5, planted b001: the true table -4.5990, best -4.5933, null -5.1977, above the null +0.6044; rivals a000 -5.0576 d004 -5.0213 d033 -5.0565 e016 -4.9964, above their median +0.4456; found True; starts at the level of the truth 4 of 4; letters back 0.996
+      battery C z +33.3, d2 0.57 (z -1.7), E 0.42 (z +1.8); test A occitan
+      reads de e s se re m a ng ate n ep re d e i g n o r a n s i a pe r p i g r i si a d e s cr i v e r ea n c en e vog l io f ar e
+      the solver te en ne rem as b a te secrete u b si r as n u acer c u b r un ua te n d r u me r eas des emi b lui par en c en ua le lu; 391 s
+      italian, its seventeen commonest letters a to z, the others to a neighbour or dropped
+  core ends_y.last.line.5, planted c000: the true table -4.8935, best -4.8605, null -5.3042, above the null +0.4437; rivals a000 -5.0612 d005 -5.1243 d033 -5.1313 e016 -5.1025, above their median +0.2529; found True; starts at the level of the truth 4 of 4; letters back 0.980
+      battery C z +156.7, d2 0.60 (z -2.0), E 0.65 (z +6.3); test A occitan
+      reads is h o cl ib r o co nte n ta cu i l i b e r d i c i t u rs e c r e t u ms e c r e to r u m a ri s t at i lis s iu e li b
+      the solver is hoc libro con te n t a cui liber dicitur se c re tum secreto r u mari stat i lis siue liber de re g i mine princi p u; 380 s
+      latin, latin17, the vowels a e i o u first, then the consonants

@@ -1,0 +1,50 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+last_orders check (ii), 4 starts for a text and for its null; prediction: no order of the list found (above their nulls they may stand: none above the others)
+  front gallows_place.last.line.5: Latin planted in the random order 16 11 12 2 4 9 15 1 10 3 13 5 8 0 14 7 6 (on the list: False), the true table -4.9842
+    a000 gallows_place.last.line.5: best -5.2057, null -5.4212, above the null +0.2155, above the median of the others -0.0023; found False; letters back 0.207
+    a008 gallows_place.last.line.5: best -5.2154, null -5.4200, above the null +0.2045, above the median of the others -0.0120; found False; letters back 0.129
+    a016 gallows_place.last.line.5: best -5.1907, null -5.4165, above the null +0.2259, above the median of the others +0.0144; found False; letters back 0.083
+    d000 gallows_place.last.line.5: best -5.2043, null -5.4265, above the null +0.2222, above the median of the others -0.0003; found False; letters back 0.003
+    d008 gallows_place.last.line.5: best -5.2110, null -5.4133, above the null +0.2023, above the median of the others -0.0077; found False; letters back 0.129
+    d016 gallows_place.last.line.5: best -5.1828, null -5.4226, above the null +0.2398, above the median of the others +0.0222; found False; letters back 0.088
+    d024 gallows_place.last.line.5: best -5.2062, null -5.4178, above the null +0.2116, above the median of the others -0.0028; found False; letters back 0.068
+    d032 gallows_place.last.line.5: best -5.2328, null -5.4166, above the null +0.1838, above the median of the others -0.0294; found False; letters back 0.063
+    d040 gallows_place.last.line.5: best -5.1966, null -5.4137, above the null +0.2172, above the median of the others +0.0085; found False; letters back 0.013
+    e002 gallows_place.last.line.5: best -5.2010, null -5.4144, above the null +0.2134, above the median of the others +0.0040; found False; letters back 0.014
+    e010 gallows_place.last.line.5: best -5.1980, null -5.4163, above the null +0.2183, above the median of the others +0.0070; found False; letters back 0.138
+    a000 gallows_place.last.line.2: best -5.2183, null -5.4141, above the null +0.1957, above the median of the others -0.0150; found False; letters back 0.057
+    a000 gallows_place.last.line.7: best -5.1919, null -5.4225, above the null +0.2306, above the median of the others +0.0132; found False; letters back 0.065
+    a000 gallows_place.last.line.11: best -5.2216, null -5.4161, above the null +0.1945, above the median of the others -0.0182; found False; letters back 0.092
+    a000 gallows_place.last.line.16: best -5.2024, null -5.4188, above the null +0.2164, above the median of the others +0.0026; found False; letters back 0.129
+  front last_place.last.line.5: Latin planted in the random order 11 3 2 4 7 14 8 6 10 9 15 5 0 1 13 16 12 (on the list: False), the true table -4.9849
+    a000 last_place.last.line.5: best -5.3040, null -5.4524, above the null +0.1484, above the median of the others -0.0110; found False; letters back 0.112
+    a008 last_place.last.line.5: best -5.2926, null -5.4540, above the null +0.1614, above the median of the others +0.0021; found False; letters back 0.192
+    a016 last_place.last.line.5: best -5.2980, null -5.4584, above the null +0.1604, above the median of the others -0.0050; found False; letters back 0.034
+    d000 last_place.last.line.5: best -5.2457, null -5.4581, above the null +0.2125, above the median of the others +0.0491; found False; letters back 0.065
+    d008 last_place.last.line.5: best -5.2935, null -5.4599, above the null +0.1664, above the median of the others +0.0009; found False; letters back 0.029
+    d016 last_place.last.line.5: best -5.3094, null -5.4540, above the null +0.1445, above the median of the others -0.0164; found False; letters back 0.004
+    d024 last_place.last.line.5: best -5.2870, null -5.4606, above the null +0.1737, above the median of the others +0.0077; found False; letters back 0.179
+    d032 last_place.last.line.5: best -5.2993, null -5.4501, above the null +0.1508, above the median of the others -0.0062; found False; letters back 0.014
+    d040 last_place.last.line.5: best -5.2846, null -5.4564, above the null +0.1718, above the median of the others +0.0101; found False; letters back 0.029
+    e002 last_place.last.line.5: best -5.2644, null -5.4522, above the null +0.1877, above the median of the others +0.0303; found False; letters back 0.003
+    e010 last_place.last.line.5: best -5.2716, null -5.4539, above the null +0.1823, above the median of the others +0.0232; found False; letters back 0.048
+    a000 last_place.last.line.2: best -5.2960, null -5.4589, above the null +0.1629, above the median of the others -0.0030; found False; letters back 0.053
+    a000 last_place.last.line.7: best -5.2864, null -5.4573, above the null +0.1710, above the median of the others +0.0084; found False; letters back 0.039
+    a000 last_place.last.line.11: best -5.3130, null -5.4526, above the null +0.1396, above the median of the others -0.0200; found False; letters back 0.045
+    a000 last_place.last.line.16: best -5.3204, null -5.4544, above the null +0.1340, above the median of the others -0.0274; found False; letters back 0.051
+  front ends_y.last.line.5: Latin planted in the random order 15 3 6 1 5 8 7 13 12 14 11 2 16 10 4 9 0 (on the list: False), the true table -4.9944
+    a000 ends_y.last.line.5: best -5.1262, null -5.3849, above the null +0.2587, above the median of the others +0.0085; found False; letters back 0.046
+    a008 ends_y.last.line.5: best -5.1378, null -5.3799, above the null +0.2421, above the median of the others -0.0032; found False; letters back 0.023
+    a016 ends_y.last.line.5: best -5.0953, null -5.3806, above the null +0.2854, above the median of the others +0.0394; found False; letters back 0.011
+    d000 ends_y.last.line.5: best -5.1924, null -5.3959, above the null +0.2034, above the median of the others -0.0578; found False; letters back 0.243
+    d008 ends_y.last.line.5: best -5.1348, null -5.3837, above the null +0.2489, above the median of the others -0.0002; found False; letters back 0.080
+    d016 ends_y.last.line.5: best -5.1777, null -5.3799, above the null +0.2023, above the median of the others -0.0431; found False; letters back 0.033
+    d024 ends_y.last.line.5: best -5.1336, null -5.3864, above the null +0.2528, above the median of the others +0.0011; found False; letters back 0.033
+    d032 ends_y.last.line.5: best -5.1151, null -5.3752, above the null +0.2602, above the median of the others +0.0196; found False; letters back 0.038
+    d040 ends_y.last.line.5: best -5.1409, null -5.3890, above the null +0.2481, above the median of the others -0.0063; found False; letters back 0.085
+    e002 ends_y.last.line.5: best -5.1120, null -5.3834, above the null +0.2714, above the median of the others +0.0227; found False; letters back 0.142
+    e010 ends_y.last.line.5: best -5.1467, null -5.3871, above the null +0.2404, above the median of the others -0.0121; found False; letters back 0.081
+    a000 ends_y.last.line.2: best -5.1347, null -5.3865, above the null +0.2518, above the median of the others -0.0000; found False; letters back 0.052
+    a000 ends_y.last.line.7: best -5.1345, null -5.3820, above the null +0.2475, above the median of the others +0.0002; found False; letters back 0.020
+    a000 ends_y.last.line.11: best -5.1469, null -5.3765, above the null +0.2297, above the median of the others -0.0123; found False; letters back 0.079
+    a000 ends_y.last.line.16: best -5.1268, null -5.3856, above the null +0.2588, above the median of the others +0.0080; found False; letters back 0.037
