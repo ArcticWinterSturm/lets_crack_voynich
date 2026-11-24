@@ -1,5 +1,6 @@
 """
-Whether an item of a ring of f57v reads as a word (is_word: not a single sign, not red ink). Taken verbatim from
+Whether an item of a ring of f57v reads as a word (is_word: not a single sign, not one of f57v_reading.RED,
+the items of two glyphs read as marks). Taken verbatim from
 f57v_ring_order.py (archived) in phase 1b of the refactor.
 """
 
