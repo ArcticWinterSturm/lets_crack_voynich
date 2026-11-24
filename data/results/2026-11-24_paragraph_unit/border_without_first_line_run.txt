@@ -1,0 +1,9 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+(5) the border without the paragraph first line (skip line): in one paragraph minus across, above each pair own page
+  ZL all gallows  +0.0004 (z +0.1; inner +0.0031, z +0.6; 20412 pairs across)
+  ZL all erun     -0.0046 (z -1.1; inner -0.0063, z -1.2; 20412 pairs across)
+  ZL all prefix   +0.0163 (z +4.5; inner +0.0117, z +2.5; 20412 pairs across)
+  ZL all chsh     +0.0107 (z +5.6; inner +0.0104, z +4.0; 101883 pairs across)
+  ZL all start    +0.0041 (z +3.0; inner +0.0056, z +2.9; 101883 pairs across)
+  ZL all ending   +0.0013 (z +0.8; inner +0.0052, z +2.3; 101883 pairs across)
+  ZL all word     +0.0009 (z +2.7; inner +0.0014, z +2.7; 101883 pairs across)

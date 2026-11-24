@@ -1,0 +1,161 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: paragraph_unit
+registered 2026-11-24T06:08:09Z before any measurement; rule sha256 6324ccc6fffe44b939552509d6291b8e8053b9725567af476cb08aaecaf4521a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.border_difference",
+ "measure sha256": "73daa87e3c322276eed72fdea835669a072dc5369dd0156b2ad5a50be6d7e0e3",
+ "name": "paragraph_unit",
+ "plant": null,
+ "rule": {
+  "changes": "the measure of the border is line_unit's (agreement above each pair's own page), changed there after a first look",
+  "checks": [
+   {
+    "candidates": [
+     "held 0.5"
+    ],
+    "condition": "z >= 3",
+    "name": "plant held, border",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "held 0.5 start"
+    ],
+    "condition": "z >= 3",
+    "name": "plant held, start",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "by words 0.5 start"
+    ],
+    "condition": "|z| < 3",
+    "name": "drift by words, start",
+    "summary": "at least 0.8"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "(1) the gallows agrees more inside a paragraph than across its border at the same distance (z >= 3 on ZL, as line_centre's\n    +0.056), the run less or not; agreement with the first line falls with the distance from the start (a drift\n    inside the paragraph, not a setting given at the start and held).\n(2) the first unit of the paragraph says little about the rest beyond the page (z < 3 against the starts dealt in the\n    page); the first line's gallows mode says more (z >= 3), since it is part of the same stretch.\n(3) the plants held and drifting are found by (1) and (2) at hold 0.5; the drift by words is not found by (2).\n(5) the border drops the gallows and not the first unit, the ending or the whole word: a border of the setting.",
+  "show": [
+   "value",
+   "z"
+  ]
+ },
+ "script": "meze_paragraph_unit.py",
+ "script sha256": "81dfb6a3ba48959f98a776c1ee70a13f129f521ba562c8d0f965e7231abdd119",
+ "seed": 20261124,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (1) the gallows agrees more inside a paragraph than across its border at the same distance (z >= 3 on ZL, as line_centre's
+      +0.056), the run less or not; agreement with the first line falls with the distance from the start (a drift
+      inside the paragraph, not a setting given at the start and held).
+  (2) the first unit of the paragraph says little about the rest beyond the page (z < 3 against the starts dealt in the
+      page); the first line's gallows mode says more (z >= 3), since it is part of the same stretch.
+  (3) the plants held and drifting are found by (1) and (2) at hold 0.5; the drift by words is not found by (2).
+  (5) the border drops the gallows and not the first unit, the ending or the whole word: a border of the setting.
+changes of the tool after an earlier look (known before this run):
+  the measure of the border is line_unit's (agreement above each pair's own page), changed there after a first look
+
+(0) the head or the setting: the border's difference of the gallows with the paragraph's first words left out
+  ZL all: first 0 +0.0385 (z +15.1; inner +0.0347, z +10.5); first 1 +0.0289 (z +10.6; inner +0.0347, z +10.5); first 2 +0.0309 (z +10.9; inner +0.0371, z +10.8); first 3 +0.0321 (z +10.8; inner +0.0381, z +10.5); first 5 +0.0318 (z +9.7; inner +0.0389, z +9.5); first line +0.0004 (z +0.1; inner +0.0031, z +0.6)
+  ZL A: first 0 +0.0261 (z +4.6; inner +0.0277, z +3.5); first 1 +0.0216 (z +3.5; inner +0.0277, z +3.5); first 2 +0.0248 (z +3.9; inner +0.0320, z +3.9); first 3 +0.0246 (z +3.7; inner +0.0291, z +3.3); first 5 +0.0250 (z +3.5; inner +0.0332, z +3.4); first line +0.0145 (z +1.8; inner +0.0206, z +1.8)
+  ZL B: first 0 +0.0432 (z +15.0; inner +0.0368, z +10.1); first 1 +0.0319 (z +10.4; inner +0.0368, z +10.1); first 2 +0.0333 (z +10.4; inner +0.0386, z +10.2); first 3 +0.0346 (z +10.3; inner +0.0401, z +10.0); first 5 +0.0341 (z +9.2; inner +0.0401, z +8.8); first line -0.0049 (z -1.0; inner -0.0024, z -0.4)
+  his four pages: first 0 +0.0642 (z +4.5; inner +0.0716, z +3.8); first 1 +0.0565 (z +3.7; inner +0.0716, z +3.8); first 2 +0.0555 (z +3.6; inner +0.0713, z +3.7); first 3 +0.0519 (z +3.2; inner +0.0585, z +2.8); first 5 +0.0244 (z +1.3; inner +0.0306, z +1.2); first line -0.0130 (z -0.6; inner +0.0075, z +0.2)
+  control head 0.5: first 0 +0.0195 (z +7.9; inner +0.0043, z +1.3); first 1 -0.0008 (z -0.3; inner +0.0043, z +1.3); first 2 -0.0011 (z -0.4; inner +0.0036, z +1.0); first 3 -0.0010 (z -0.4; inner +0.0037, z +1.0); first 5 -0.0037 (z -1.2; inner +0.0006, z +0.1); first line -0.0098 (z -2.5; inner -0.0055, z -1.0)
+  control held 0.5: first 0 +0.0992 (z +40.6; inner +0.0880, z +26.0); first 1 +0.0882 (z +33.0; inner +0.0880, z +26.0); first 2 +0.0881 (z +31.8; inner +0.0875, z +24.7); first 3 +0.0866 (z +30.0; inner +0.0854, z +23.0); first 5 +0.0840 (z +26.8; inner +0.0833, z +20.3); first line +0.0853 (z +22.0; inner +0.0890, z +17.1)
+
+(3) control first: plants on ZL's words dealt in their page
+  found of planted (border: in one paragraph minus across, gallows, z >= 3; start: first unit -> rest gallows beyond the page, z >= 3):
+    held      hold 0.3: border 5 of 5 (difference +0.0461, z +18.9); start 5 of 5 (MI beyond the page +0.2299, z +31.1)
+    held      hold 0.5: border 5 of 5 (difference +0.0984, z +40.4); start 5 of 5 (MI beyond the page +0.6068, z +51.2)
+    drifting  hold 0.3: border 5 of 5 (difference +0.0262, z +10.8); start 1 of 5 (MI beyond the page +0.0033, z +1.7)
+    drifting  hold 0.5: border 5 of 5 (difference +0.0331, z +13.7); start 3 of 5 (MI beyond the page +0.0104, z +5.1)
+    by words  hold 0.3: border 0 of 5 (difference +0.0024, z +1.0); start 0 of 5 (MI beyond the page -0.0083, z -1.0)
+    by words  hold 0.5: border 1 of 5 (difference +0.0013, z +0.5); start 0 of 5 (MI beyond the page -0.0046, z -0.6)
+    no plant: border +0.0061 (z +2.4)
+
+(1) and (5) the border: in one paragraph minus across its border, same distances, above each pair's own page
+  ZL all:
+    gallows +0.0385 (z +15.1; inner +0.0347, z +10.5); erun -0.0107 (z -4.2; inner -0.0080, z -2.4); prefix +0.0137 (z +6.4; inner +0.0122, z +4.3); chsh +0.0158 (z +12.4; inner +0.0149, z +8.9)
+    start +0.0066 (z +7.5; inner +0.0071, z +5.8); ending -0.0000 (z -0.0; inner +0.0012, z +0.8); word +0.0012 (z +5.8; inner +0.0015, z +4.8)
+  ZL A:
+    gallows +0.0261 (z +4.6; inner +0.0277, z +3.5); erun +0.0102 (z +1.9; inner +0.0173, z +2.3); prefix +0.0032 (z +0.7; inner +0.0070, z +1.0); chsh +0.0105 (z +4.2; inner +0.0120, z +3.5)
+    start +0.0071 (z +4.1; inner +0.0101, z +4.1); ending +0.0029 (z +1.5; inner +0.0057, z +2.1); word +0.0006 (z +1.5; inner +0.0013, z +1.9)
+  ZL B:
+    gallows +0.0432 (z +15.0; inner +0.0368, z +10.1); erun -0.0148 (z -5.1; inner -0.0121, z -3.3); prefix +0.0177 (z +7.2; inner +0.0141, z +4.5); chsh +0.0190 (z +12.7; inner +0.0169, z +8.8)
+    start +0.0074 (z +7.1; inner +0.0070, z +4.9); ending -0.0009 (z -0.7; inner +0.0003, z +0.1); word +0.0016 (z +6.4; inner +0.0018, z +4.9)
+  ZL hand 1:
+    gallows +0.0175 (z +3.0; inner +0.0159, z +1.9); erun +0.0096 (z +1.8; inner +0.0190, z +2.4); prefix +0.0015 (z +0.3; inner +0.0060, z +0.8); chsh +0.0081 (z +3.1; inner +0.0101, z +2.8)
+    start +0.0074 (z +4.2; inner +0.0109, z +4.3); ending +0.0034 (z +1.7; inner +0.0063, z +2.2); word +0.0007 (z +1.4; inner +0.0013, z +1.8)
+  ZL hand 2:
+    gallows +0.0674 (z +13.7; inner +0.0632, z +9.9); erun -0.0185 (z -3.7; inner -0.0222, z -3.5); prefix +0.0334 (z +8.0; inner +0.0307, z +5.7); chsh +0.0286 (z +11.6; inner +0.0256, z +7.9)
+    start +0.0106 (z +6.0; inner +0.0109, z +4.5); ending +0.0009 (z +0.4; inner +0.0052, z +1.7); word +0.0027 (z +6.0; inner +0.0030, z +4.5)
+  ZL hand 3:
+    gallows +0.0403 (z +10.8; inner +0.0344, z +7.3); erun -0.0069 (z -1.8; inner +0.0012, z +0.2); prefix +0.0153 (z +4.8; inner +0.0127, z +3.1); chsh +0.0176 (z +8.8; inner +0.0148, z +5.8)
+    start +0.0062 (z +4.5; inner +0.0052, z +2.8); ending -0.0042 (z -2.5; inner -0.0037, z -1.7); word +0.0010 (z +3.2; inner +0.0012, z +2.7)
+  his four pages:
+    gallows +0.0642 (z +4.5; inner +0.0716, z +3.8); erun -0.0093 (z -0.7; inner -0.0068, z -0.4); prefix -0.0034 (z -0.3; inner -0.0026, z -0.2); chsh -0.0007 (z -0.1; inner +0.0115, z +1.3)
+    start +0.0103 (z +2.1; inner +0.0148, z +2.2); ending +0.0136 (z +2.3; inner +0.0201, z +2.5); word +0.0014 (z +1.7; inner +0.0011, z +0.9)
+  control: dealt, no plant:
+    gallows +0.0061 (z +2.4; inner +0.0087, z +2.6); erun -0.0012 (z -0.5; inner -0.0017, z -0.5); prefix +0.0048 (z +2.2; inner +0.0028, z +1.0); chsh -0.0022 (z -1.7; inner -0.0010, z -0.6)
+    start -0.0008 (z -0.9; inner -0.0012, z -1.0); ending +0.0021 (z +1.9; inner +0.0024, z +1.7); word -0.0002 (z -1.1; inner -0.0003, z -1.0)
+
+(1) by the distance from the paragraph's start: agreement with the words of its first line, above the page
+  ZL all: words 0..10 -0.1544 (359) words 10..20 -0.1460 (3150) words 20..40 -0.1663 (4676) words 40..80 -0.1937 (3098) words 80.. -0.2053 (1446)
+  ZL A: words 0..10 -0.2179 (210) words 10..20 -0.1754 (1018) words 20..40 -0.1949 (1580) words 40..80 -0.1990 (925) words 80.. -0.2443 (238)
+  ZL B: words 0..10 -0.0861 (128) words 10..20 -0.1316 (2087) words 20..40 -0.1512 (3045) words 40..80 -0.1927 (2155) words 80.. -0.1981 (1198)
+  control held 0.5: words 0..10 -0.0894 (412) words 10..20 -0.0155 (3227) words 20..40 -0.0277 (4935) words 40..80 -0.0485 (3236) words 80.. -0.0646 (1593)
+  control drifting 0.5: words 0..10 -0.0804 (412) words 10..20 -0.0498 (3227) words 20..40 -0.0732 (4935) words 40..80 -0.0891 (3236) words 80.. -0.0946 (1593)
+
+(2) does the start foretell the rest: MI over paragraphs, starts dealt among the paragraphs of the page / of the hand
+  ZL all:
+    first unit         (734 paragraphs): rest gallows MI 0.0350, beyond the page -0.0027 (z -0.4), z against the hand +0.0; rest erun MI 0.0416, beyond the page +0.0010 (z +0.1), z against the hand +1.1
+    first word         (734 paragraphs): rest gallows MI 0.7017, beyond the page +0.0051 (z +0.4), z against the hand +0.7; rest erun MI 0.6681, beyond the page -0.0045 (z -0.4), z against the hand -0.0
+    first line gallows (731 paragraphs): rest gallows MI 0.0365, beyond the page +0.0082 (z +1.2), z against the hand +6.3; rest erun MI 0.0070, beyond the page -0.0023 (z -0.6), z against the hand -0.6
+    first line run     (731 paragraphs): rest gallows MI 0.0080, beyond the page -0.0023 (z -0.5), z against the hand +1.3; rest erun MI 0.0394, beyond the page +0.0284 (z +5.5), z against the hand +10.1
+  ZL A:
+    first unit         (234 paragraphs): rest gallows MI 0.0447, beyond the page -0.0128 (z -1.1), z against the hand -0.1; rest erun MI 0.0916, beyond the page +0.0154 (z +0.9), z against the hand +1.8
+    first word         (234 paragraphs): rest gallows MI 0.8192, beyond the page -0.0058 (z -0.3), z against the hand -0.5; rest erun MI 0.5615, beyond the page -0.0068 (z -0.6), z against the hand +1.2
+    first line gallows (233 paragraphs): rest gallows MI 0.0503, beyond the page -0.0003 (z -0.0), z against the hand +5.0; rest erun MI 0.0298, beyond the page -0.0010 (z -0.1), z against the hand +0.9
+    first line run     (233 paragraphs): rest gallows MI 0.0311, beyond the page -0.0000 (z -1.0), z against the hand +3.3; rest erun MI 0.0533, beyond the page +0.0236 (z +1.4), z against the hand +6.0
+  ZL B:
+    first unit         (475 paragraphs): rest gallows MI 0.0210, beyond the page -0.0099 (z -1.0), z against the hand -0.7; rest erun MI 0.0515, beyond the page -0.0032 (z -0.2), z against the hand +0.8
+    first word         (475 paragraphs): rest gallows MI 0.5697, beyond the page +0.0071 (z +0.5), z against the hand -0.1; rest erun MI 0.7145, beyond the page -0.0035 (z -0.3), z against the hand -0.2
+    first line gallows (475 paragraphs): rest gallows MI 0.0172, beyond the page +0.0031 (z +0.5), z against the hand +2.3; rest erun MI 0.0108, beyond the page -0.0036 (z -0.8), z against the hand -0.5
+    first line run     (475 paragraphs): rest gallows MI 0.0015, beyond the page -0.0035 (z -0.7), z against the hand -0.7; rest erun MI 0.0359, beyond the page +0.0242 (z +4.1), z against the hand +5.6
+  ZL hand 1:
+    first unit         (227 paragraphs): rest gallows MI 0.0470, beyond the page -0.0121 (z -1.0), z against the hand -0.0; rest erun MI 0.0940, beyond the page +0.0141 (z +0.8), z against the hand +1.7
+    first word         (227 paragraphs): rest gallows MI 0.8168, beyond the page -0.0025 (z -0.1), z against the hand -0.7; rest erun MI 0.5854, beyond the page -0.0020 (z -0.2), z against the hand +1.7
+    first line gallows (226 paragraphs): rest gallows MI 0.0462, beyond the page -0.0003 (z -0.0), z against the hand +4.8; rest erun MI 0.0312, beyond the page -0.0025 (z -0.2), z against the hand +1.1
+    first line run     (226 paragraphs): rest gallows MI 0.0324, beyond the page +0.0000 (z +1.0), z against the hand +3.2; rest erun MI 0.0538, beyond the page +0.0243 (z +1.4), z against the hand +6.1
+  ZL hand 2:
+    first unit         (162 paragraphs): rest gallows MI 0.0382, beyond the page -0.0021 (z -0.1), z against the hand -0.2; rest erun MI 0.0789, beyond the page -0.0050 (z -0.2), z against the hand +0.7
+    first word         (162 paragraphs): rest gallows MI 0.6379, beyond the page +0.0046 (z +0.2), z against the hand +0.1; rest erun MI 0.6637, beyond the page +0.0241 (z +1.8), z against the hand +1.7
+    first line gallows (162 paragraphs): rest gallows MI 0.0192, beyond the page -0.0051 (z -0.4), z against the hand +0.4; rest erun MI 0.0314, beyond the page +0.0074 (z +0.6), z against the hand +0.1
+    first line run     (162 paragraphs): rest gallows MI 0.0010, beyond the page -0.0083 (z -1.0), z against the hand -1.1; rest erun MI 0.0159, beyond the page +0.0026 (z +0.5), z against the hand -0.2
+  ZL hand 3:
+    first unit         (291 paragraphs): rest gallows MI 0.0574, beyond the page +0.0018 (z +0.1), z against the hand +1.3; rest erun MI 0.0865, beyond the page +0.0169 (z +1.0), z against the hand +1.2
+    first word         (291 paragraphs): rest gallows MI 0.6017, beyond the page -0.0143 (z -0.8), z against the hand -0.1; rest erun MI 0.7592, beyond the page -0.0154 (z -0.8), z against the hand -1.4
+    first line gallows (291 paragraphs): rest gallows MI 0.0277, beyond the page +0.0122 (z +1.7), z against the hand +1.9; rest erun MI 0.0129, beyond the page -0.0072 (z -0.9), z against the hand -0.8
+    first line run     (291 paragraphs): rest gallows MI 0.0151, beyond the page +0.0069 (z +0.9), z against the hand +1.0; rest erun MI 0.1074, beyond the page +0.0754 (z +5.4), z against the hand +13.2
+
+(4) f66r
+  f66r.50 .. f66r.56 (7 lines): starts `pdaiin`; gallows k 30 t 7 p 5 f 1; runs 0 21 1 13 2 9; column at its first line: word rary, sign y
+  f66r.57 .. f66r.62 (6 lines): starts `tocpheey`; gallows k 22 t 5 p 2; runs 0 25 1 3 2 1; column at its first line: word dary, sign f
+  f66r.63 .. f66r.66 (4 lines): starts `pchof`; gallows k 6 f 3 t 2 p 1; runs 0 10 1 2; column at its first line: word salf, sign y
+  f66r.67 .. f66r.69 (3 lines): starts `psheody`; gallows k 7 f 2 t 2 p 1; runs 0 10 1 1 2 1; column at its first line: sign o, sign d
+  f66r.70 .. f66r.81 (12 lines): starts `todeeey`; gallows k 31 t 23 p 3; runs 0 31 1 19 2 7; column at its first line: word ykaly, sign c
+  five paragraphs: a picture, not a test
