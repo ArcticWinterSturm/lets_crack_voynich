@@ -1,0 +1,3 @@
+Source(name='data/f57v_prstence.tsv', sha256='088b918df8a0a8dd312e17e47ab0fc564da99734042d6eb13bf8487f9fce3220', reading='remotefox', note='read by f57v_reading.joined')
+items 118, pairs of different row signs inside items 100
+row from e 0.680, row best start 0.680 at 16; random orders at their best start 0.588 sd 0.051; as high 153/4000

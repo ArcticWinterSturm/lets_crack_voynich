@@ -1,0 +1,23 @@
+
+his pages (box.sources: remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/...)
+  all six contexts: share of 2+ in the first word minus the rest +0.064, null +0.047 sd 0.130, z +0.13
+  k_o: first word 3/8 runs of 2+ (0.38), other words 8/24 (0.33)
+  k_y: first word 2/3 runs of 2+ (0.67), other words 9/16 (0.56)
+  t_o: first word 0/1 runs of 2+ (0.00), other words 3/16 (0.19)
+  t_d: first word 0/1 runs of 2+ (0.00), other words 2/13 (0.15)
+
+ZL A (box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt...)
+  all six contexts: share of 2+ in the first word minus the rest +0.103, null +0.004 sd 0.050, z +1.99
+  t_y: first word 6/8 runs of 2+ (0.75), other words 31/60 (0.52)
+  t_o: first word 5/15 runs of 2+ (0.33), other words 22/102 (0.22)
+  k_y: first word 25/33 runs of 2+ (0.76), other words 157/234 (0.67)
+  k_o: first word 14/40 runs of 2+ (0.35), other words 89/327 (0.27)
+
+ZL B (box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt...)
+  all six contexts: share of 2+ in the first word minus the rest +0.146, null -0.003 sd 0.027, z +5.48
+  t_d: first word 29/51 runs of 2+ (0.57), other words 243/616 (0.39)
+  k_d: first word 71/102 runs of 2+ (0.70), other words 682/1302 (0.52)
+  k_o: first word 28/44 runs of 2+ (0.64), other words 151/336 (0.45)
+  k_y: first word 67/78 runs of 2+ (0.86), other words 608/799 (0.76)
+  t_o: first word 9/25 runs of 2+ (0.36), other words 57/175 (0.33)
+  t_y: first word 23/27 runs of 2+ (0.85), other words 174/264 (0.66)
