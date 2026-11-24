@@ -589,3 +589,13 @@ co = "Hypotéza subagentky z 22. 11. (I365), neměřená: koncovka slova stojí 
 stav = "agentka kola, 23. 11.: neměřeno jako takové, ale obě čtení už mají blízký výsledek: koncovka jako písmeno bez stavu je řez slova v I359 a I360 (nečte), znak řady pod koncem slova jako stav pro další slovo je jeden z deseti vztahů švu na kole z 18. 11. (nic nad rozdané kolo, bez zasazené kontroly). Pouštět jen s novým tvarem."
 pohled = "23. 11."
 fakta = ["I365"]
+
+[[ukol]]
+id = "T165"
+priorita = "P2"
+oddil = "9. Údržba"
+nazev = "Úhly nápisů středu kola: jeden úhel proti změřeným glyfům"
+co = "`box.sources.wheel.centre()` dává u nápisů středu jeden úhel, který se od úhlů změřených glyfů liší o 15 až 19° (`oparairdly` 124° proti 140,4°, `ocfhor` 224° proti 205,6°, `otardaly` 255° proti 282,6°); kvůli tomu padl nápis do jiné čtvrtiny a vznikla věta „střed je obráceně“ (I392, opravená). Srovnat zdroje, říct, co který úhel znamená (začátek nápisu, střed oblouku), a dát do komponenty jednu pravdu s testem."
+stav = "agentka kola, 24. 11.: nalezeno subagentkou linie „odstup“ (`data/results/2026-11-24_column_state/fp_centre_run.txt`); neopraveno."
+pohled = "24. 11."
+fakta = ["I392"]
