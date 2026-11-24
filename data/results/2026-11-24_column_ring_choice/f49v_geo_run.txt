@@ -1,0 +1,133 @@
+f49v: 26 lines, column f o r y e @140; k s p o @192; y e @140; @164; p o r y e o d y e k y
+family geo: 384 members; permuted columns per row 200; dealt wheels 40 (matched within each ring)
+source: remotefox/cteni/f49v.txt sha256 9cfb1370e2b4
+source: remotefox/cteni/f49v.txt sha256 9cfb1370e2b4
+family module: ring_choice_common.py sha256 e6e2bb7ccce1225909d03dc236858b8bc5286b3d2274af5970ccf2904e45cbb3
+CONTROL box.control 0.1: column_ring_choice f49v geo
+registered 2026-11-24T18:21:49Z before any measurement; rule sha256 365f2e56f0c0a7b40ae20d6eeba24259c3c106250361be4ea7bdb0860b67a3a3
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "9bbb530820c929263aeda9a621c9a16eb0b43b62760c28e65376fe1c793c9bc6",
+ "name": "column_ring_choice f49v geo",
+ "plant": null,
+ "rule": {
+  "changes": "the family, the measure and the planted members fixed after column_state and column_beak (9 and 24 Nov 2026); after a probe on planted texts only (no manuscript row): the check 'found' loosened from the best value to rank <= 5 (the planted member came 1st to 3rd of 1408, its neighbours share most of its sets to hand), 195 fixed as 172, and the numbers of draws set from the time of a column",
+  "checks": [
+   {
+    "candidates": [
+     "plant line",
+     "plant carried"
+    ],
+    "condition": "rank <= 5",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "plant line",
+     "plant carried"
+    ],
+    "condition": "p max <= 0.05",
+    "name": "over nulls",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant from a permuted column",
+    "condition": "p <= 0.05",
+    "name": "permuted",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p max <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant line",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "family geo on f49v: the planted members are found on top and stand above both nulls in at least 0.8 of the planted texts, the text planted from a permuted column does not. Manuscript: not expected to hold; membership names one ring for 169 and p only and narrows for sh, x, e, t, 172, f, r, while y, o, s, d, l stand on all four rings, so about half of the lines carry no choice at all. For the family ring the sets to hand are whole rings and the control is expected to be at the edge of its power.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "p",
+   "dealt mean",
+   "p dealt",
+   "p max",
+   "found",
+   "rank"
+  ]
+ },
+ "script": "ring_choice.py",
+ "script sha256": "7f03c98be7531d1ed0e4eb9a1794309c30361333fb872d5b4e85c0747b782f90",
+ "seed": 1124,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  family geo on f49v: the planted members are found on top and stand above both nulls in at least 0.8 of the planted texts, the text planted from a permuted column does not. Manuscript: not expected to hold; membership names one ring for 169 and p only and narrows for sh, x, e, t, 172, f, r, while y, o, s, d, l stand on all four rings, so about half of the lines carry no choice at all. For the family ring the sets to hand are whole rings and the control is expected to be at the edge of its power.
+changes of the tool after an earlier look (known before this run):
+  the family, the measure and the planted members fixed after column_state and column_beak (9 and 24 Nov 2026); after a probe on planted texts only (no manuscript row): the check 'found' loosened from the best value to rank <= 5 (the planted member came 1st to 3rd of 1408, its neighbours share most of its sets to hand), 195 fixed as 172, and the numbers of draws set from the time of a column
+plant line: unit=order multi=spare_row bound=free ref=beak3 occ=nearest carry=no hand=1 row=in-only 195=172
+  plant line 0: value=16.2 null mean=8.4 null sd=2.85 excess=7.8 p=0.00995 dealt mean=7.86 p dealt=0.0244 p max=0.0244 found=0 rank=18
+  plant line 1: value=18.7 null mean=9.53 null sd=3.6 excess=9.19 p=0.00995 dealt mean=8.43 p dealt=0.0244 p max=0.0244 found=0 rank=13
+  plant line 2: value=17.7 null mean=9 null sd=2.99 excess=8.72 p=0.00995 dealt mean=7.48 p dealt=0.0244 p max=0.0244 found=0 rank=8
+  plant line 3: value=21.1 null mean=8.67 null sd=3.1 excess=12.4 p=0.00498 dealt mean=8.25 p dealt=0.0244 p max=0.0244 found=1 rank=1
+  plant line 4: value=15.6 null mean=8.82 null sd=3.1 excess=6.78 p=0.0348 dealt mean=8.37 p dealt=0.0244 p max=0.0348 found=0 rank=21
+  plant line 5: value=14.5 null mean=10.1 null sd=3.74 excess=4.43 p=0.119 dealt mean=10.9 p dealt=0.22 p max=0.22 found=0 rank=53
+  plant line 6: value=10.3 null mean=8.43 null sd=2.98 excess=1.89 p=0.239 dealt mean=6.91 p dealt=0.122 p max=0.239 found=1 rank=1
+  plant line 7: value=18 null mean=9.12 null sd=3.02 excess=8.84 p=0.0149 dealt mean=8.01 p dealt=0.0488 p max=0.0488 found=0 rank=28
+  plant line 8: value=8.92 null mean=8.72 null sd=2.85 excess=0.196 p=0.478 dealt mean=8.13 p dealt=0.341 p max=0.478 found=0 rank=8
+  plant line 9: value=13.4 null mean=9.09 null sd=2.83 excess=4.31 p=0.0746 dealt mean=7.81 p dealt=0.0488 p max=0.0746 found=0 rank=5
+plant carried: unit=order multi=all bound=34 ref=zero occ=first carry=yes hand=ray row=out 195=172
+  plant carried 0: value=33.6 null mean=11.1 null sd=3.45 excess=22.5 p=0.00498 dealt mean=16.2 p dealt=0.0244 p max=0.0244 found=0 rank=5
+  plant carried 1: value=21 null mean=9.04 null sd=3.01 excess=12 p=0.00498 dealt mean=11.9 p dealt=0.0244 p max=0.0244 found=1 rank=1
+  plant carried 2: value=24.9 null mean=9.64 null sd=3.3 excess=15.3 p=0.00498 dealt mean=12.7 p dealt=0.0244 p max=0.0244 found=0 rank=7
+  plant carried 3: value=31.4 null mean=10.9 null sd=3.53 excess=20.5 p=0.00498 dealt mean=15.1 p dealt=0.0244 p max=0.0244 found=0 rank=8
+  plant carried 4: value=30 null mean=10 null sd=3.59 excess=19.9 p=0.00498 dealt mean=14.9 p dealt=0.0244 p max=0.0244 found=0 rank=7
+  plant carried 5: value=28.2 null mean=10.6 null sd=3.04 excess=17.6 p=0.00498 dealt mean=16.3 p dealt=0.0244 p max=0.0244 found=0 rank=2
+  plant carried 6: value=25.3 null mean=9.26 null sd=3.07 excess=16 p=0.00498 dealt mean=12.6 p dealt=0.0244 p max=0.0244 found=0 rank=7
+  plant carried 7: value=27.4 null mean=9.81 null sd=3.28 excess=17.6 p=0.00498 dealt mean=13.9 p dealt=0.0244 p max=0.0244 found=0 rank=5
+  plant carried 8: value=29 null mean=9.25 null sd=3.41 excess=19.8 p=0.00498 dealt mean=13 p dealt=0.0244 p max=0.0244 found=0 rank=2
+  plant carried 9: value=27.9 null mean=10.8 null sd=3.57 excess=17.2 p=0.00498 dealt mean=17.6 p dealt=0.0488 p max=0.0488 found=0 rank=6
+  plant from a permuted column 0: value=13.4 null mean=9.26 null sd=3.58 excess=4.18 p=0.139 dealt mean=8.44 p dealt=0.0488 p max=0.139 found=nan rank=nan
+  plant from a permuted column 1: value=10.2 null mean=9.08 null sd=3.38 excess=1.08 p=0.328 dealt mean=8.02 p dealt=0.293 p max=0.328 found=nan rank=nan
+  plant from a permuted column 2: value=16 null mean=9.35 null sd=3.47 excess=6.61 p=0.0398 dealt mean=9.63 p dealt=0.0732 p max=0.0732 found=nan rank=nan
+  plant from a permuted column 3: value=7.68 null mean=9.29 null sd=3.13 excess=-1.61 p=0.692 dealt mean=8.23 p dealt=0.512 p max=0.692 found=nan rank=nan
+  plant from a permuted column 4: value=14.6 null mean=8.69 null sd=2.77 excess=5.87 p=0.0348 dealt mean=8.84 p dealt=0.0244 p max=0.0348 found=nan rank=nan
+  f49v: value=6.36 null mean=9.87 null sd=3.65 excess=-3.51 p=0.811 dealt mean=7.5 p dealt=0.634 p max=0.811 found=nan rank=nan
+best on f49v: +6.36, 2 members at the top
+    unit=order multi=spare_row bound=free ref=rowsign occ=first carry=no hand=1 row=in-only 195=172
+    unit=order multi=row_stands bound=free ref=rowsign occ=first carry=no hand=1 row=in-only 195=172
+
+==============================================================================================================
+CONTROL TABLE (column_ring_choice f49v geo): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                          p                 dealt mean                    p dealt                      p max                      found                       rank
+  plant line                      10      15.900 [8.920 21.080]       8.909 [8.400 10.088]        3.004 [2.826 3.745]     0.0249 [0.0050 0.4776]       8.073 [6.911 10.873]     0.0366 [0.0244 0.3415]     0.0418 [0.0244 0.4776]      0.0000 [0.0000 1.000]      10.500 [1.000 53.000]
+  plant carried                   10     28.080 [21.000 33.600]       9.926 [9.042 11.132]        3.355 [3.011 3.591]     0.0050 [0.0050 0.0050]     14.410 [11.866 17.587]     0.0244 [0.0244 0.0488]     0.0244 [0.0244 0.0488]      0.0000 [0.0000 1.000]        5.500 [1.000 8.000]
+  plant from a permuted column     5      13.440 [7.680 15.960]        9.264 [8.691 9.354]        3.378 [2.774 3.582]     0.1393 [0.0348 0.6915]        8.439 [8.022 9.628]     0.0732 [0.0244 0.5122]     0.1393 [0.0348 0.6915]                          -                          -
+  f49v                             1                      6.360                      9.865                      3.646                     0.8109                      7.496                     0.6341                     0.8109                          -                          -
+
+CHECKS (fixed in the registration)
+  found      rank <= 5 over plant line, plant carried (at least 0.8): 8 of 20 satisfy it  -> FAIL
+  over nulls p max <= 0.05 over plant line, plant carried (at least 0.8): 16 of 20 satisfy it  -> pass
+  permuted   p <= 0.05 over plant from a permuted column (at most 0.2): 2 of 5 satisfy it  -> FAIL
+
+POWER: the effect to see = 1.0 x the median excess of 'plant line', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p max <= 0.05 per unit)
+  f49v                 value +0.8109  power 0.97, effect seen at power 3.251 = 0.45 of the reference  -> no (not p max <= 0.05, power 0.97)
+  VERDICT: control failed (checks failed: found, permuted; the units' words are not a verdict)
+  rule sha256 365f2e56f0c0a7b40ae20d6eeba24259c3c106250361be4ea7bdb0860b67a3a3, registered 2026-11-24T18:21:49Z; 26 rows, 279 s

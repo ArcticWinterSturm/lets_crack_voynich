@@ -1,0 +1,6 @@
+f66r, 32 members that put a sign of the row under the word of the block on ring 1
+items of ring 1 per block: (('ar', 'sar', 'karody', 'daram', 'qokar'), ('dkals', 'saly'), ('qokar',), ('daram',), ('soeos', 'okees', 'okey', 'rkedam', 'okeey', 'shkeal', 'ofol'), ('saly',), ('saly',), ('ar', 'sar', 'karody', 'daram', 'qokar'), ('otey',), ('saly', 'dkals', 'okal'), ('saly', 'ofol'), ('saiin',), ('okal', 'qokar'), ('dkals', 'ofol', 'qokar', 'saly', 'sar', 'saiin'), ('daram',))
+true words and signs: best own-minus-others +16.74  unit=block pair=word_first multi=all bound=free ref=rowsign occ=nearest carry=yes hand=1 row=out 195=172
+  words dealt among the blocks, 1000 draws: mean +7.97, sd 5.15, max +26.58; draws >= true: p 0.051
+  signs permuted over the column, 1000 draws: mean +13.92, sd 3.31, max +27.48; draws >= true: p 0.207
+  wheel dealt matched, 100 draws: mean +11.49, sd 5.58, max +23.65; draws >= true: p 0.188

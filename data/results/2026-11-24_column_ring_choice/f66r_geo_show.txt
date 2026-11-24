@@ -1,0 +1,69 @@
+f66r, family geo: best own-minus-others +16.74, 1 members at the top; the plain member scores -1.06
+
+######## PLAIN (named before any run): unit=order multi=spare_row bound=free ref=beak3 occ=nearest carry=no hand=1 row=in-only 195=172
+
+f66r.50 sign y: rings chosen 134; turned: r1 -170.1 r3 -3.0 r4 -100.8; rays at 290.9
+   to hand (10 items): r1:yty r1:s r1:y r1:daiir r3:daiin r3:daro r3:v r4:s r4:y r4:l
+   goes (0 of 9): -
+   does not: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+
+f66r.51 sign o: rings chosen 134; turned: r1 +27.0 r3 +15.3 r4 +8.7; rays at 309.3
+   to hand (10 items): r1:dydas r1:o r1:k r1:sher r3:daiin r3:daro r3:v r4:o r4:v r4:l
+   goes (5 of 9): sair shekey okal okedy okedy
+   does not: qokeedar qokeedy qokal qokshd
+
+f66r.52 sign s: rings chosen 134; turned: r1 +175.8 r3 -20.6 r4 -8.6; rays at 273.4
+   to hand (10 items): r1:yty r1:s r1:y r1:daiir r3:daiin r3:daro r3:v r4:x r4:s r4:l
+   goes (0 of 9): -
+   does not: ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+
+f66r.53 sign sh: rings chosen 13; turned: r1 -122.9; rays at 294.0
+   to hand (8 items): r1:rkedam r1:sh r1:ofol r3:daiin r3:daro r3:v r4:o r4:l
+   goes (2 of 10): dar kolar
+   does not: shdy qotedy chdy chedy qotedal chcpheor ykady qotey
+
+f66r.54 sign y: rings chosen 134; turned: r1 -170.1 r3 -3.0 r4 -100.8; rays at 290.9
+   to hand (10 items): r1:yty r1:s r1:y r1:daiir r3:daiin r3:daro r3:v r4:s r4:y r4:l
+   goes (0 of 8): -
+   does not: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+
+f66r.55 sign d: rings chosen 134; turned: r1 -35.5 r3 +25.2 r4 -35.6; rays at 319.2
+   to hand (9 items): r1:okees r1:d r1:soefchees r3:daiin r3:daro r3:v r4:aiin r4:d r4:@170;
+   goes (0 of 8): -
+   does not: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+
+all 32 lines: 71 words go from their own state; own minus others -1.06
+
+######## BEST of the family: unit=block pair=word_first multi=all bound=free ref=rowsign occ=nearest carry=yes hand=1 row=out 195=172
+
+f66r.50 sign y,o: rings chosen 2; turned: r2 +8.7; rays at 215.8
+   to hand (10 items): r1:okeey r1:daram r1:qokar r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r4:otodal
+   goes (1 of 9): oteedy
+   does not: pdaiin opchedy chap chefchy shddy ypches cholpchd okedals
+
+f66r.51 sign y,o: rings chosen 2; turned: r2 +8.7; rays at 215.8
+   to hand (10 items): r1:okeey r1:daram r1:qokar r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r4:otodal
+   goes (6 of 9): qokeedar okal okedy qokeedy qokal okedy
+   does not: sair shekey qokshd
+
+f66r.52 sign s,sh: rings chosen 2; turned: r2 +37.5; rays at 137.6
+   to hand (11 items): r1:dshdy r1:dkals r1:oty r2:t r2:s r2:@170; r3:chety r3:x r4:l r4:s r4:d
+   goes (6 of 9): ykshedy chady cheeo okchody chekeey chedy
+   does not: cthdy qokees chckhy
+
+f66r.53 sign s,sh: rings chosen 2; turned: r2 +37.5; rays at 137.6
+   to hand (11 items): r1:dshdy r1:dkals r1:oty r2:t r2:s r2:@170; r3:chety r3:x r4:l r4:s r4:d
+   goes (4 of 10): shdy chdy chedy ykady
+   does not: qotedy qotedal chcpheor dar qotey kolar
+
+f66r.54 sign y,d,o: rings chosen 2; turned: r2 +19.8; rays at 226.9
+   to hand (12 items): r1:daram r1:qokar r1:okal r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r3:@172; r4:otodal r4:sheky
+   goes (8 of 8): qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   does not: -
+
+f66r.55 sign y,d,o: rings chosen 2; turned: r2 +19.8; rays at 226.9
+   to hand (12 items): r1:daram r1:qokar r1:okal r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r3:@172; r4:otodal r4:sheky
+   goes (4 of 8): ykeeody okeody qokeey dyky
+   does not: choekeey chekeody chctho rotaiin
+
+all 32 lines: 135 words go from their own state; own minus others +16.74

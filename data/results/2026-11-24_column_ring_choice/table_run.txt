@@ -1,0 +1,158 @@
+wheel: box.sources.wheel.glyphs, zero line 308.55; column: box.sources.f66r, labels of f49v: box.sources.manuscript (his readings)
+
+######## 1. f66r column: 34 signs, 16 different; rings that hold the sign as an item
+sign    times  rings   where (ring:place@middle angle)
+y           4  r1x1 r2x4 r3x1 r4x3    r1:23@101 r2:14@30 r2:31@121 r2:48@207 r2:65@291 r3:14@98 r4:11@32 r4:21@113 r4:26@153
+o           5  r1x4 r2x4 r3x2 r4x2    r1:6@352 r1:15@41 r1:43@252 r1:47@282 r2:0@309 r2:17@47 r2:34@136 r2:51@221 r3:4@357 r3:8@28 r4:19@99 r4:0@301
+s           2  r1x1 r2x4 r3x1 r4x4    r1:22@98 r2:11@10 r2:28@100 r2:45@191 r2:62@273 r3:13@92 r4:10@24 r4:20@106 r4:24@137 r4:34@282
+sh          2  r1x1 r3x1              r1:17@57 r3:22@201
+d           4  r1x2 r2x4 r3x1 r4x3    r1:7@355 r1:42@249 r2:2@319 r2:19@57 r2:36@146 r2:53@227 r3:5@3 r4:6@355 r4:25@146 r4:27@162
+f           4  r1x1 r2x2 r4x1         r1:14@39 r2:8@350 r2:25@85 r4:9@17
+@169;       1  r2x4                   r2:9@357 r2:26@90 r2:43@181 r2:60@261
+x           3  r2x4 r3x1 r4x2         r2:5@336 r2:22@71 r2:39@160 r2:56@239 r3:18@149 r4:14@55 r4:33@275
+air         1  -                      
+e           1  r2x4 r4x1              r2:15@35 r2:32@126 r2:49@211 r2:66@294 r4:8@10
+@172;       1  r2x4 r3x1              r2:16@42 r2:33@131 r2:50@217 r2:67@299 r3:25@235
+t           2  r2x4 r4x1              r2:10@4 r2:27@95 r2:44@186 r2:61@267 r4:22@122
+@195;       1  r2x4 r3x1              r2:16@42 r2:33@131 r2:50@217 r2:67@299 r3:25@235 (read as 172)
+l           1  r1x2 r2x4 r3x1 r4x5    r1:9@10 r1:44@256 r2:1@314 r2:18@52 r2:35@141 r2:52@223 r3:7@24 r4:2@315 r4:12@38 r4:15@62 r4:23@128 r4:35@286
+r           1  r1x2 r2x4 r4x2         r1:31@163 r1:36@199 r2:3@325 r2:20@61 r2:37@151 r2:54@231 r4:3@323 r4:16@70
+p           1  r2x2                   r2:42@175 r2:59@255
+only the row holds: @169; p
+no ring holds: air
+membership names a ring or narrows: sh (1, 3); f (1, 2, 4); @169; (2,); x (2, 3, 4); e (2, 4); @172; (2, 3); t (2, 4); @195; (2, 3); r (1, 2, 4); p (2,)
+on all four rings: y o s d l
+
+######## 1. f49v labels: 26 signs, 12 different; rings that hold the sign as an item
+sign    times  rings   where (ring:place@middle angle)
+f           1  r1x1 r2x2 r4x1         r1:14@39 r2:8@350 r2:25@85 r4:9@17
+o           4  r1x4 r2x4 r3x2 r4x2    r1:6@352 r1:15@41 r1:43@252 r1:47@282 r2:0@309 r2:17@47 r2:34@136 r2:51@221 r3:4@357 r3:8@28 r4:19@99 r4:0@301
+r           2  r1x2 r2x4 r4x2         r1:31@163 r1:36@199 r2:3@325 r2:20@61 r2:37@151 r2:54@231 r4:3@323 r4:16@70
+y           5  r1x1 r2x4 r3x1 r4x3    r1:23@101 r2:14@30 r2:31@121 r2:48@207 r2:65@291 r3:14@98 r4:11@32 r4:21@113 r4:26@153
+e           4  r2x4 r4x1              r2:15@35 r2:32@126 r2:49@211 r2:66@294 r4:8@10
+@140;       2  -                      
+k           2  r1x1 r2x4 r3x1 r4x1    r1:48@286 r2:6@341 r2:23@76 r2:40@166 r2:57@244 r3:16@126 r4:13@47
+s           1  r1x1 r2x4 r3x1 r4x4    r1:22@98 r2:11@10 r2:28@100 r2:45@191 r2:62@273 r3:13@92 r4:10@24 r4:20@106 r4:24@137 r4:34@282
+p           2  r2x2                   r2:42@175 r2:59@255
+@192;       1  -                      
+@164;       1  -                      
+d           1  r1x2 r2x4 r3x1 r4x3    r1:7@355 r1:42@249 r2:2@319 r2:19@57 r2:36@146 r2:53@227 r3:5@3 r4:6@355 r4:25@146 r4:27@162
+only the row holds: p
+no ring holds: @140; @192; @164;
+membership names a ring or narrows: f (1, 2, 4); r (1, 2, 4); e (2, 4); p (2,)
+on all four rings: o y k s d
+
+######## a. blocks of f66r: the rings of each sign and the rings that hold every sign of the block
+rary    f66r.50-.51   y 1234, o 1234                           all: 1234   without the row: 134
+sals    f66r.52-.53   s 1234, sh 13                            all: 13   without the row: 13
+qor     f66r.54-.56   y 1234, d 1234, o 1234                   all: 1234   without the row: 134
+dary    f66r.57-.58   f 124, @169; 2                           all: 2   without the row: -
+ykeol   f66r.59-.60   x 234, air none                          all: 234   without the row: 34
+saly    f66r.61-.62   d 1234, sh 13                            all: 13   without the row: 13
+salf    f66r.63-.64   y 1234, f 124                            all: 124   without the row: 14
+fary    f66r.65-.66   f 124, y 1234, o 1234                    all: 124   without the row: 14
+qotesy  f66r.67-.68   d 1234, s 1234                           all: 1234   without the row: 134
+ykaly   f66r.69-.71   f 124, e 24, @172; 23                    all: 2   without the row: -
+doly    f66r.72-.73   x 234, t 24, o 1234                      all: 24   without the row: 4
+saiin   f66r.74-.75   @195; 23, l 1234                         all: 23   without the row: 3
+qokal   f66r.76-.77   r 124, t 24                              all: 24   without the row: 4
+qolsa   f66r.78-.79   o 1234, x 234                            all: 234   without the row: 34
+raral   f66r.80-.81   p 2, d 1234                              all: 2   without the row: -
+
+######## b. two signs of a block as neighbours on one ring, or on one ray over two rings (drawn position)
+rary    y o           y,o one ray r1:23 r4:19 @101; y,o one ray r2:14 r3:8 @30; y,o one ray r3:14 r4:19 @98
+sals    s sh          -
+qor     y d o         y,d neighbours r4:26,25; y,d neighbours r4:26,27; y,o one ray r1:23 r4:19 @101; y,o one ray r2:14 r3:8 @30; y,o one ray r3:14 r4:19 @98; d,o neighbours r1:7,6; d,o neighbours r1:42,43; d,o neighbours r3:5,4; d,o one ray r4:6 r3:4 @355
+dary    f @169;       f,@169;v neighbours r2:8,9; f,@169;v neighbours r2:25,26
+ykeol   x air         -
+saly    d sh          d,sh one ray r2:19 r1:17 @57
+salf    y f           -
+fary    f y o         f,o neighbours r1:14,15; f,o one ray r2:8 r1:6 @350; y,o one ray r1:23 r4:19 @101; y,o one ray r2:14 r3:8 @30; y,o one ray r3:14 r4:19 @98
+qotesy  d s           d,s neighbours r4:25,24
+ykaly   f e @172;     f,e one ray r1:14 r2:15 @39; f,e neighbours r4:9,8; e,@172; neighbours r2:15,16; e,@172; neighbours r2:32,33; e,@172; neighbours r2:49,50; e,@172; neighbours r2:66,67
+doly    x t o         -
+saiin   @195; l       @172;,l one ray r2:16 r4:12 @42; @172;,l one ray r2:33 r4:23 @131
+qokal   r t           -
+qolsa   o x           -
+raral   p d           -
+
+blocks with neighbours on the row / neighbours on ring 1, 3 or 4 / one ray over two rings / any: (2, 4, 6, 8)
+  column permuted over its positions, 2000 draws: 2 vs mean 1.52 (max 5), p 0.471 / 4 vs mean 4.31 (max 9), p 0.720 / 6 vs mean 6.93 (max 12), p 0.799 / 8 vs mean 8.30 (max 15), p 0.699
+  wheel dealt matched (the row stands, so its column is the true count), 200 draws: 2 vs mean 2.00 (max 2), p 1.000 / 4 vs mean 4.56 (max 9), p 0.786 / 6 vs mean 7.45 (max 13), p 0.886 / 8 vs mean 10.02 (max 14), p 0.980
+
+######## c. the word of the block on the wheel (whole item, else its longest pieces) and the block's signs under it
+rary    signs y o
+   ar       r1:4 ar         under it: k   block's signs: -
+   ar       r1:19 sar        under it: r x   block's signs: -
+   ar       r1:34 karody     under it: s t   block's signs: -
+   ar       r1:38 daram      under it: @172;   block's signs: -
+   ar       r1:39 qokar      under it: d l r   block's signs: -
+   ar       r3:10 dkedar     under it: d l r sh x   block's signs: -
+   ar       r3:12 aros       under it: f m   block's signs: -
+   ar       r3:23 kedar      under it: @172; e   block's signs: -
+   ar       r3:29 daro       under it: @171; k l o s   block's signs: o
+   ar       r4:18 ar         under it: @169;v s   block's signs: -
+   ar       r4:29 teodar     under it: @169;v @170; p s t v   block's signs: -
+   ra       r1:38 daram      under it: @172;   block's signs: -
+sals    signs s sh
+   als      r1:27 dkals      under it: l o s   block's signs: s
+   sal      r1:1 saly       under it: d l   block's signs: -
+qor     signs y d o
+   or       r3:21 tchor      under it: @170; s t   block's signs: -
+   qo       r1:39 qokar      under it: d l r   block's signs: d
+dary    signs f @169;
+   dar      r1:38 daram      under it: @172;   block's signs: -
+   dar      r3:10 dkedar     under it: d l r sh x   block's signs: -
+   dar      r3:23 kedar      under it: @172; e   block's signs: -
+   dar      r3:29 daro       under it: @171; k l o s   block's signs: -
+   dar      r4:29 teodar     under it: @169;v @170; p s t v   block's signs: @169;v
+ykeol   signs x air
+   eol      r3:9 lkeeol     under it: @172; e f l o   block's signs: -
+saly    signs d sh
+   saly     r1:1 saly       under it: d l   block's signs: d
+salf    signs y f
+   sal      r1:1 saly       under it: d l   block's signs: -
+fary    signs f y o
+   ar       r1:4 ar         under it: k   block's signs: -
+   ar       r1:19 sar        under it: r x   block's signs: -
+   ar       r1:34 karody     under it: s t   block's signs: -
+   ar       r1:38 daram      under it: @172;   block's signs: -
+   ar       r1:39 qokar      under it: d l r   block's signs: -
+   ar       r3:10 dkedar     under it: d l r sh x   block's signs: -
+   ar       r3:12 aros       under it: f m   block's signs: f
+   ar       r3:23 kedar      under it: @172; e   block's signs: -
+   ar       r3:29 daro       under it: @171; k l o s   block's signs: o
+   ar       r4:18 ar         under it: @169;v s   block's signs: -
+   ar       r4:29 teodar     under it: @169;v @170; p s t v   block's signs: -
+qotesy  signs d s
+   ote      r1:25 otey       under it: @171;   block's signs: -
+   ote      r3:1 otey       under it: d r   block's signs: d
+   ote      r4:32 oteeody    under it: @169;v d l o p t   block's signs: d
+ykaly   signs f e @172;
+   aly      r1:1 saly       under it: d l   block's signs: -
+   kal      r1:27 dkals      under it: l o s   block's signs: -
+   kal      r1:40 okal       under it: @172; v   block's signs: @172;
+   kal      r1:41 okal       under it: k   block's signs: -
+doly    signs x t o
+   ly       r1:1 saly       under it: d l   block's signs: -
+   ol       r1:18 ofol       under it: l v   block's signs: -
+   ol       r3:9 lkeeol     under it: @172; e f l o   block's signs: o
+saiin   signs @195; l
+   saiin    r1:50 saiin      under it: @172; o   block's signs: @172;
+qokal   signs r t
+   okal     r1:40 okal       under it: @172; v   block's signs: -
+   okal     r1:41 okal       under it: k   block's signs: -
+   qoka     r1:39 qokar      under it: d l r   block's signs: r
+qolsa   signs o x
+   ls       r1:27 dkals      under it: l o s   block's signs: o
+   ol       r1:18 ofol       under it: l v   block's signs: -
+   ol       r3:9 lkeeol     under it: @172; e f l o   block's signs: o
+   qo       r1:39 qokar      under it: d l r   block's signs: -
+   sa       r1:1 saly       under it: d l   block's signs: -
+   sa       r1:19 sar        under it: r x   block's signs: x
+   sa       r1:50 saiin      under it: @172; o   block's signs: o
+raral   signs p d
+   ara      r1:38 daram      under it: @172;   block's signs: -
+
+blocks with a sign of theirs under a place of the word / with every sign under one place: (12, 0)
+  column permuted over its positions, 2000 draws: 12 vs mean 9.55 (max 14), p 0.075 / 0 vs mean 1.15 (max 6), p 1.000

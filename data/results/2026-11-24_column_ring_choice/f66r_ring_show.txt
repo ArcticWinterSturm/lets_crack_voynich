@@ -1,0 +1,69 @@
+f66r, family ring: best own-minus-others +0.74, 1 members at the top; the plain member scores -3.06
+
+######## PLAIN (named before any run): unit=order multi=spare_row carry=no hand=ring row=out 195=172
+
+f66r.50 sign y: rings chosen 134; turned: r1 -152.5 r3 -149.1 r4 -83.2; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (9 of 9): pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   does not: -
+
+f66r.51 sign o: rings chosen 134; turned: r1 -43.3 r3 -48.3 r4 -150.8; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (9 of 9): sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   does not: -
+
+f66r.52 sign s: rings chosen 134; turned: r1 -149.0 r3 -143.9 r4 -75.7; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (7 of 9): ykshedy chady qokees cheeo okchody chekeey chedy
+   does not: cthdy chckhy
+
+f66r.53 sign sh: rings chosen 13; turned: r1 -108.4 r3 +107.4; rays at 308.6
+   to hand (82 items): every item of ring 1, 3
+   goes (9 of 10): shdy qotedy chdy chedy qotedal ykady dar qotey kolar
+   does not: chcpheor
+
+f66r.54 sign y: rings chosen 134; turned: r1 -152.5 r3 -149.1 r4 -83.2; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (8 of 8): qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   does not: -
+
+f66r.55 sign d: rings chosen 134; turned: r1 -46.1 r3 -54.2 r4 -46.3; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (7 of 8): ykeeody choekeey okeody chekeody qokeey dyky rotaiin
+   does not: chctho
+
+all 32 lines: 229 words go from their own state; own minus others -3.06
+
+######## BEST of the family: unit=height multi=spare_row carry=no hand=ring row=out 195=172
+
+f66r.50 sign y: rings chosen 134; turned: r1 -152.5 r3 -149.1 r4 -83.2; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (9 of 9): pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   does not: -
+
+f66r.51 sign o: rings chosen 134; turned: r1 -43.3 r3 -48.3 r4 -150.8; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (9 of 9): sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   does not: -
+
+f66r.52 sign s: rings chosen 134; turned: r1 -149.0 r3 -143.9 r4 -75.7; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (7 of 9): ykshedy chady qokees cheeo okchody chekeey chedy
+   does not: cthdy chckhy
+
+f66r.53 sign sh: rings chosen 13; turned: r1 -108.4 r3 +107.4; rays at 308.6
+   to hand (82 items): every item of ring 1, 3
+   goes (9 of 10): shdy qotedy chdy chedy qotedal ykady dar qotey kolar
+   does not: chcpheor
+
+f66r.54 sign y: rings chosen 134; turned: r1 -152.5 r3 -149.1 r4 -83.2; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (8 of 8): qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   does not: -
+
+f66r.55 sign d: rings chosen 134; turned: r1 -46.1 r3 -54.2 r4 -46.3; rays at 308.6
+   to hand (118 items): every item of ring 1, 3, 4
+   goes (7 of 8): ykeeody choekeey okeody chekeody qokeey dyky rotaiin
+   does not: chctho
+
+all 32 lines: 219 words go from their own state; own minus others +0.74

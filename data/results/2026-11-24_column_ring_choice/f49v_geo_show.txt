@@ -1,0 +1,69 @@
+f49v, family geo: best own-minus-others +6.36, 2 members at the top; the plain member scores +3.36
+
+######## PLAIN (named before any run): unit=order multi=spare_row bound=free ref=beak3 occ=nearest carry=no hand=1 row=in-only 195=172
+
+f49v.2 sign f: rings chosen 14; turned: r1 -104.6 r4 -83.0; rays at 294.0
+   to hand (9 items): r1:defo r1:f r1:rkedam r3:daiin r3:daro r3:v r4:e r4:f r4:s
+   goes (0 of 4): -
+   does not: kshor shol cphokchol chcfhey
+
+f49v.4 sign o: rings chosen 134; turned: r1 +27.0 r3 +15.3 r4 +8.7; rays at 309.3
+   to hand (10 items): r1:dydas r1:o r1:k r1:sher r3:daiin r3:daro r3:v r4:o r4:v r4:l
+   goes (1 of 4): sho
+   does not: qokchy qokchod ckhy
+
+f49v.6 sign r: rings chosen 14; turned: r1 +94.7 r4 -29.2; rays at 294.0
+   to hand (10 items): r1:karody r1:v r1:r r1:okeey r3:daiin r3:daro r3:v r4:l r4:r r4:m
+   goes (1 of 4): koddy
+   does not: chotchy chcthy cthy
+
+f49v.8 sign y: rings chosen 134; turned: r1 -170.1 r3 -3.0 r4 -100.8; rays at 290.9
+   to hand (10 items): r1:yty r1:s r1:y r1:daiir r3:daiin r3:daro r3:v r4:s r4:y r4:l
+   goes (0 of 3): -
+   does not: okeodsho chotshol dam
+
+f49v.10 sign e: rings chosen 4; turned: r4 -76.1; rays at 294.0
+   to hand (9 items): r1:k r1:sher r1:saiin r3:daiin r3:daro r3:v r4:@170; r4:e r4:f
+   goes (1 of 3): shodaiin
+   does not: shol qotchar
+
+f49v.12 sign @140;: rings chosen -; turned: nothing (drawn); rays at 308.6
+   to hand (8 items): r1:v r1:saly r1:saiin r3:daiin r3:v r4:o r4:v r4:l
+   goes (0 of 3): -
+   does not: qotchy chokchy choky
+
+all 26 lines: 33 words go from their own state; own minus others +3.36
+
+######## BEST of the family: unit=order multi=spare_row bound=free ref=rowsign occ=first carry=no hand=1 row=in-only 195=172
+
+f49v.2 sign f: rings chosen 14; turned: r1 -48.5 r4 -26.9; rays at 350.1
+   to hand (8 items): r1:defo r1:f r1:rkedam r3:shes r3:o r4:e r4:f r4:s
+   goes (1 of 4): kshor
+   does not: shol cphokchol chcfhey
+
+f49v.4 sign o: rings chosen 134; turned: r1 -42.6 r3 -47.5 r4 -150.1; rays at 309.3
+   to hand (10 items): r1:okees r1:o r1:d r1:soefchees r3:shes r3:o r3:d r4:ar r4:o r4:s
+   goes (1 of 4): sho
+   does not: qokchy qokchod ckhy
+
+f49v.6 sign r: rings chosen 14; turned: r1 +161.3 r4 +1.6; rays at 324.8
+   to hand (9 items): r1:pchchy r1:a r1:r r1:opaiin r3:otey r3:ofchey r4:l r4:r r4:m
+   goes (1 of 4): chotchy
+   does not: chcthy cthy koddy
+
+f49v.8 sign y: rings chosen 134; turned: r1 -170.1 r3 -166.7 r4 -100.8; rays at 290.9
+   to hand (10 items): r1:yty r1:s r1:y r1:daiir r3:s r3:y r3:chedaiin r4:s r4:y r4:l
+   goes (0 of 3): -
+   does not: okeodsho chotshol dam
+
+f49v.10 sign e: rings chosen 4; turned: r4 -75.5; rays at 294.5
+   to hand (8 items): r1:sher r1:saiin r3:daiin r3:daro r3:v r4:@170; r4:e r4:f
+   goes (1 of 3): shodaiin
+   does not: shol qotchar
+
+f49v.12 sign @140;: rings chosen -; turned: nothing (drawn); rays at 308.6
+   to hand (8 items): r1:v r1:saly r1:saiin r3:daiin r3:v r4:o r4:v r4:l
+   goes (0 of 3): -
+   does not: qotchy chokchy choky
+
+all 26 lines: 38 words go from their own state; own minus others +6.36
