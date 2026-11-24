@@ -142,12 +142,13 @@ def drawn() -> Wheel:
     return as_wheel({ring: tuple(wheel_data.glyphs(ring)) for ring in RINGS})
 
 
-def dealt(seed: int, pooled: bool = False) -> Wheel:
-    """Rings 1, 3, 4 dealt matched (pooled: across the three rings too), the row as drawn."""
-    source = {ring: tuple(wheel_data.glyphs(ring)) for ring in dealt_items.DEALT_RINGS}
-    rings = dealt_items.dealt_rings(source, random.Random(seed), pooled=pooled, matched=True)
-    rings[wheel_data.ROW_RING] = tuple(wheel_data.glyphs(wheel_data.ROW_RING))
-    return as_wheel(rings)
+def dealt(seed: int, pooled: bool = False, rings: tuple[int, ...] = dealt_items.DEALT_RINGS) -> Wheel:
+    """The rings given dealt matched (pooled: across them too), every other ring as drawn; the row is never dealt."""
+    source = {ring: tuple(wheel_data.glyphs(ring)) for ring in rings}
+    found = dealt_items.dealt_rings(source, random.Random(seed), pooled=pooled, matched=True)
+    for ring in RINGS:
+        found.setdefault(ring, tuple(wheel_data.glyphs(ring)))
+    return as_wheel(found)
 
 
 def as_wheel(rings: dict) -> Wheel:
