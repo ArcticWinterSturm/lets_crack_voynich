@@ -1,0 +1,7 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== manuscript: 4035 lines
+  first word of a line on y 0.145 (on y + high sign 0.116); a word inside a line on y 0.036
+  last word of a line on -y 0.391; a word inside a line on -y 0.423
+  the next line begins with y: 587 lines, the line before ends on -y 0.361
+  the next line begins otherwise: 3251 lines, the line before ends on -y 0.392

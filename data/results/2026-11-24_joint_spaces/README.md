@@ -13,7 +13,7 @@ commit = "viz git log"
 verdikt = "spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy"
 vysledek = "Dvojice spojů stojí jinde přes mezeru v 0,607 (dvojice uvnitř položky 0,053); falešné mezery pravidla dvojic jsou ze 70 % na spojích (míra 0,223 proti 0,014). Tabulka po znaku ve spoji proti švu 0,548; nula 1 0,571 (0,546 až 0,597, 1 z 20 tak blízko), nula 2 0,731 (0 z 20), nula 3 0,623 (0 z 20); po `l` 0,25, po `y` 0,64 (`k` 0,54 ve spoji, `q` 0,28 ve švu). Mezera za dokončenou položkou 0,739 / 0,879 bez učení; kola ze slov knihy 0,720 (0,630 až 0,813) / 0,859 (0,808 až 0,942), aspoň tak vysoko 5 a 8 z 20; kola se zamíchanými znaky 0,15 až 0,31 / 0,26 až 0,36; pravidlo dvojic 0,845 / 0,867. Za `l al r s ar` (16 926 míst): znak 0,905 bitu, se znakem za ním 0,798, s druhem kusu navíc 0,748; s druhem kusu z falešného kola 0,728 až 0,786."
 fakta = ["I374", "I375"]
-soubory = ["joints_pairs_run.txt", "joints_ends_run.txt", "joints_show_run.txt", "joints_plant_run.txt", "joints_matched_run.txt", "l_cut_run.txt", "l_apart_run.txt", "l_plant_run.txt"]
+soubory = ["joints_pairs_run.txt", "joints_ends_run.txt", "joints_show_run.txt", "joints_plant_run.txt", "joints_matched_run.txt", "l_cut_run.txt", "l_apart_run.txt", "l_plant_run.txt", "y_rests_run.txt", "y_lines_run.txt", "y_plant_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka vlákna b0 (worktree `zdi_1124`), 24. 11. 2026; FAKTA zapíše agentka kola"
 ```
@@ -112,6 +112,26 @@ Zasazený text (`l_plant_run.txt`): kusy s mezerou za dokončenou položkou, za 
 
 **Verdikt 5.** Slovo s `l` uprostřed jsou dvě slova bez mezery: platí (rozpad na dvě slova knihy 0,88 až 0,90, tabulka po `l` jako šev 0,25, týž pár psaný i s mezerou, slévání přibývá ke konci řádku a liší se rukou, zasazený text s vynecháním dá tvar selhání rukopisu). Rozpad na dvě slova sám `l` od `y` neodliší, rozhoduje šev a místo v řádku. Pro počet slov: o 2 214 slov víc a o 958 typů (14 %) míň; jednotka opisu je kus kola a mezera za `l` je písařova (nepovinná), ne krok postupu.
 
+**6. `y` před vysokým znakem: koncové `y` předchozího slova přeskočené přes mezeru?** (sonda `y_joints.py`; vysoké znaky `k t p f ch sh`, lavice jako holý vysoký znak; vynechaná mezera `y|k` 568 míst, `okedy kodary` na f66r ř. 5)
+
+(1) Slova na vysoký znak po slově na `-y` (`y_rests_run.txt`; 3 464) jsou hlavně `ch`/`sh` slova (`chedy` 0,040, `chol` 0,027, `shedy` 0,027, `chey` 0,022), zbytky slov na `y` + vysoký znak bez `y` (1 312) jsou slova na šibenici (`keey` 0,040, `kaiin` 0,035, `taiin` 0,030, `kar` 0,024, `keedy` 0,022, `teedy` 0,021). Vzdálenost obou rozdělení 0,607 (slova na vysoký znak po jiném konci proti zbytkům 0,691, po `-y` proti po jiném konci 0,383): slovo na `k…` po `-y` NENÍ totéž co `ykeody` bez `y`.
+
+(2) Odříznutý první znak (`y_rests_run.txt`): zbytek je slovo knihy po `y` v 0,832, po `o` 0,834, `l` 0,897, `ch` 0,909, `d` 0,897; `y` tím zvláštní není. Zbytky po `y` jsou nejblíž zbytkům po `o` (vzdálenost 0,419; po `l` 0,593, `ch` 0,684, `d` 0,802, `t` 0,862): `ykeey`, `ykaiin`, `ytaiin`, `ykar` jsou `okeey`, `okaiin`, `otaiin`, `okar` s `y` místo `o`. Konec předchozího slova × začátek dalšího:
+
+| další slovo | slov | předchozí končí na `y` / `n` / `r` / `l` | předchozí + `y` je častější slovo |
+|---|---|---|---|
+| `y` + vysoký znak | 757 | 0,357 / 0,229 / 0,185 / 0,106 | 0,034 |
+| holý vysoký znak | 10 699 | 0,324 / 0,203 / 0,168 / 0,209 | 0,017 |
+| jiné | 18 267 | 0,460 / 0,145 / 0,152 / 0,136 | 0,019 |
+
+Před slovem na `y` + vysoký znak předchozí slovo `y` neztrácí (končí na `y` v 0,357, víc než před holým vysokým znakem) a „chybějící `y`“ je tam vzácné (0,034).
+
+(3) Řádky (`y_lines_run.txt`; 4 035 řádků): první slovo řádku začíná `y` v 0,145 (na `y` + vysoký znak 0,116), slovo uvnitř řádku v 0,036, tedy čtyřikrát častěji na začátku. Poslední slovo řádku končí na `-y` v 0,391, slovo uvnitř 0,423. Před řádkem, který začíná `y`, končí předchozí řádek na `-y` v 0,361, před ostatními v 0,392: rozdíl 0,03, žádné přetečení `y` přes konec řádku.
+
+(4) Kontrola (`y_plant_run.txt`): zasazený text z kusů (mezera za dokončenou položkou, za `…l` vynechaná v 0,348), v němž koncové `y` přeskočí na další slovo na vysoký znak s podílem rukopisu (0,179 = slova na `y` + vysoký znak mezi všemi setkáními `-y` · vysoký znak). Tabulka (2) se pak otočí: předchozí slovo před `y` + vysoký znak končí na `d` v 0,393 a `e` v 0,173, na `y` jen 0,072, a „předchozí + `y` je častější slovo“ 0,538 (bez přeskoku 0,032; rukopis 0,034). Míra přeskok pozná; rukopis ho nemá. Vynechanou mezeru `y|k` zasazený text nedá ani s přeskokem (0; `y|t` 419, rukopis `y|k` 568, `y|t` 244), tvar selhání `y|k` tím vysvětlený není.
+
+**Verdikt 6.** `y` před vysokým znakem není koncové `y` předchozího slova přeskočené přes mezeru ani přes konec řádku: ne (kontrola prošla: přeskok by tabulku konců otočil na 0,538 „chybějících `y`“, rukopis má 0,034 jako ostatní slova). `y` vpředu je začátek slova na místě `o` (zbytky po `y` nejblíž zbytkům po `o`, 0,419; I347); vynechaná mezera `y|k` je tedy hranice dvou slov `-y` · `k…`, kterou pravidlo dvojic splete s častým `yk` na začátku slova, ne nezapsaný spoj. Nová hypotéza: `y` a `o` (a `qo`) na začátku slova jsou jedna pozice s volbou, kterou určuje něco mimo slovo (místo v řádku: `y` na začátku řádku čtyřikrát častěji).
+
 **Meze.** Jedno rozsekání (nejméně kusů, pak nejdelší, `windows.fewest` přes celý proud) ze všech možných; „dokončená položka“ = kus, který je koncem nějaké položky o dvou a víc znacích kdekoli na kole, ne nutně té, ze které ho písař vzal. Rodina `a` po písmenech, `al` / `ar` rozlišené podle `a` před `l` / `r`. Vzdálenost tabulek je popis; nula 1 dělí od skutečnosti jen 0,023. Zasazený text bere kusy a jejich pořadí z rukopisu (řetěz dvojic), takže dědí jeho tvar; je to kontrola míry, ne model písaře. Bez kanonu: znaky `joints.signs_of`, ne jednotky `box.sources`, aby se dalo měřit proti I344 a `windows`.
 
-**Soubory.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (kolo `matched`), `l_cut_run.txt`, `l_apart_run.txt`, `l_plant_run.txt` (5); sondy `workbench/b0/2026-11-24_zdi/joint_spaces.py` a `l_joints.py`, pouštěné z `data/`.
+**Soubory.** `joints_pairs_run.txt` (1), `joints_ends_run.txt` (2), `joints_show_run.txt` (3), `joints_plant_run.txt` (4), `joints_matched_run.txt` (kolo `matched`), `l_cut_run.txt`, `l_apart_run.txt`, `l_plant_run.txt` (5), `y_rests_run.txt`, `y_lines_run.txt`, `y_plant_run.txt` (6); sondy `workbench/b0/2026-11-24_zdi/joint_spaces.py`, `l_joints.py` a `y_joints.py`, pouštěné z `data/`.

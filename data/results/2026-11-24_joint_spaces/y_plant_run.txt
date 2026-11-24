@@ -1,0 +1,61 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+manuscript: of the places where a word on -y meets a word on a high sign or a word begins with y + high sign, the y stands on the next word in 0.179
+text | gaps | spaces | precision | recall | words whole | - || missed y|k, y|t, y|ch; the pair rule's commonest mistakes
+manuscript                               |  149432 |  29723 | 0.845 | 0.867 | 0.683 of 34500 | 0.56 of 2430 || 568, 244, 0
+   extra l|ch 709, extra r|a 571, missed y|k 568, extra l|o 496, extra l|d 408, missed l|k 357, extra r|o 322, extra y|t 298, extra l|sh 292, missed s|a 271
+plant, l left out, no y moved            |  135636 |  30799 | 0.860 | 0.906 | 0.751 of 35009 | - || 0, 242, 0
+   extra r|o 525, extra l|ch 501, extra r|a 463, missed o|l 446, extra l|o 444, extra y|d 401, missed l|k 345, extra l|d 332, extra l|sh 266, extra y|t 260
+
+== plant, l left out, no y moved: the end of the word before against the start of the next
+  next word | words | last sign of the word before (shares) | the word before + y is a commoner word
+  y + high sign   |    248 | y 0.246 d 0.218 n 0.177 r 0.165 o 0.065 m 0.060 l 0.044 s 0.024 | 0.032
+  bare high sign  |  11796 | y 0.364 l 0.178 n 0.164 r 0.151 o 0.053 s 0.033 m 0.027 d 0.026 | 0.009
+  other           |  18755 | y 0.429 r 0.140 n 0.135 l 0.117 o 0.078 s 0.040 d 0.031 m 0.023 | 0.009
+
+== plant, l left out, no y moved: (1) words on a high sign after -y, rests of y + high sign without y, words on a high sign after another end
+  after -y            4299: chedy 0.027 chey 0.022 shedy 0.021 chol 0.020 keey 0.019 kaiin 0.016 shey 0.015 sho 0.014 chdy 0.014 ky 0.012 chor 0.011 kar 0.011
+  y cut off            296: ty 0.155 taiin 0.152 teey 0.064 tor 0.057 tody 0.057 tchy 0.051 tol 0.047 tar 0.037 tchedy 0.034 tchey 0.034 tam 0.030 teol 0.027
+  after another end   7497: chedy 0.052 chey 0.044 shedy 0.039 chol 0.026 ky 0.026 chor 0.025 chy 0.023 shey 0.023 chdy 0.018 cheey 0.016 shy 0.015 sho 0.014
+  distance: after -y vs y cut off 0.992; after another end vs y cut off 0.969; after -y vs after another end 0.446
+
+  (2) the first sign cut off a word on that sign + a high sign: the rest a word of the book (tokens)
+    o     3358 0.822
+    l      629 0.779
+    ch     463 0.857
+    t      397 0.829
+    p      396 0.828
+    y      296 0.824
+    k      250 0.900
+    sh     159 0.906
+    d      110 0.845
+    f       56 0.911
+  the rests after y against the rests after another first sign (distance): o 0.793, l 0.995, ch 0.823, t 1.000, p 1.000
+  the rests after o against the rests after the others: l 0.729, ch 0.682, t 1.000, p 1.000
+plant, l left out, y moved in 0.18       |  135636 |  30799 | 0.848 | 0.881 | 0.721 of 35009 | - || 0, 419, 0
+   extra r|o 525, extra l|ch 501, extra r|a 463, missed o|l 446, extra l|o 444, missed y|t 419, extra y|d 401, missed d|y 346, missed l|k 345, extra l|d 332
+
+== plant, l left out, y moved in 0.18: the end of the word before against the start of the next
+  next word | words | last sign of the word before (shares) | the word before + y is a commoner word
+  y + high sign   |    850 | d 0.393 e 0.173 y 0.072 k 0.058 n 0.052 r 0.048 l 0.044 ch 0.041 | 0.538
+  bare high sign  |  11194 | y 0.330 l 0.188 n 0.173 r 0.159 o 0.056 s 0.035 m 0.028 d 0.028 | 0.009
+  other           |  18755 | y 0.429 r 0.140 n 0.135 l 0.117 o 0.078 s 0.040 d 0.031 m 0.023 | 0.009
+
+== plant, l left out, y moved in 0.18: (1) words on a high sign after -y, rests of y + high sign without y, words on a high sign after another end
+  after -y            3697: chedy 0.025 chol 0.020 shedy 0.020 chey 0.019 keey 0.018 shey 0.016 sho 0.015 kaiin 0.015 chdy 0.014 chor 0.012 kar 0.012 ky 0.012
+  y cut off            885: taiin 0.054 ty 0.051 tor 0.023 teey 0.021 chey 0.019 chedy 0.018 tody 0.018 tol 0.017 kaiin 0.016 tchy 0.016 tchey 0.014 chol 0.014
+  after another end   7497: chedy 0.048 chey 0.042 shedy 0.038 chol 0.026 chor 0.025 ky 0.024 chy 0.022 shey 0.021 chdy 0.017 cheey 0.015 sho 0.014 shy 0.014
+  distance: after -y vs y cut off 0.598; after another end vs y cut off 0.633; after -y vs after another end 0.455
+
+  (2) the first sign cut off a word on that sign + a high sign: the rest a word of the book (tokens)
+    o     3353 0.823
+    y      885 0.795
+    l      628 0.772
+    ch     442 0.846
+    p      383 0.825
+    t      377 0.828
+    k      229 0.904
+    sh     151 0.901
+    d      110 0.845
+    f       54 0.889
+  the rests after y against the rests after another first sign (distance): o 0.671, l 0.780, ch 0.751, p 0.779, t 0.805
+  the rests after o against the rests after the others: l 0.733, ch 0.685, p 1.000, t 1.000

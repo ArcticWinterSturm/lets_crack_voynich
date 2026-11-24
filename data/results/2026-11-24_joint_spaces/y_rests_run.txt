@@ -1,0 +1,27 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== manuscript: (1) words on a high sign after -y, rests of y + high sign without y, words on a high sign after another end
+  after -y            3464: chedy 0.040 chol 0.027 shedy 0.027 chey 0.022 shey 0.015 chky 0.014 ty 0.013 chdy 0.012 shol 0.011 cheol 0.011 chor 0.010 cheky 0.010
+  y cut off           1312: keey 0.040 kaiin 0.035 taiin 0.030 kar 0.024 keedy 0.022 teedy 0.021 teey 0.019 tedy 0.018 tar 0.017 kchy 0.016 cheey 0.015 ty 0.015
+  after another end   7235: chedy 0.048 shedy 0.044 chey 0.035 chol 0.034 shey 0.027 chor 0.020 cheey 0.019 cheol 0.016 shol 0.015 sheey 0.015 chky 0.014 chy 0.014
+  distance: after -y vs y cut off 0.607; after another end vs y cut off 0.691; after -y vs after another end 0.383
+
+  (2) the first sign cut off a word on that sign + a high sign: the rest a word of the book (tokens)
+    o     4343 0.834
+    y     1312 0.832
+    l      906 0.897
+    ch     628 0.909
+    d      407 0.897
+    t      336 0.884
+    k      312 0.901
+    p      286 0.811
+    sh     205 0.946
+    s       95 0.842
+  the rests after y against the rests after another first sign (distance): o 0.419, l 0.593, ch 0.684, d 0.802, t 0.862
+  the rests after o against the rests after the others: l 0.622, ch 0.614, d 0.943, t 0.985
+
+== manuscript: the end of the word before against the start of the next
+  next word | words | last sign of the word before (shares) | the word before + y is a commoner word
+  y + high sign   |    757 | y 0.357 n 0.229 r 0.185 l 0.106 s 0.042 d 0.032 o 0.021 m 0.011 | 0.034
+  bare high sign  |  10699 | y 0.324 l 0.209 n 0.203 r 0.168 o 0.034 s 0.026 m 0.010 d 0.010 | 0.017
+  other           |  18267 | y 0.460 r 0.152 n 0.145 l 0.136 o 0.038 s 0.033 d 0.016 m 0.007 | 0.019
