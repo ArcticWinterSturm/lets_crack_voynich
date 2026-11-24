@@ -118,7 +118,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S7 | kolo se netočí, točí se kniha | naivního čtení B | slabé ne | žádný |
 | S8 | `e` je zástup za nepsané znaky řady | kacířky (K3) | platí v A (i na obou půlkách a po rukách), slabé v B; rozšíření na `ch` slabé | I380 |
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
-| S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390 |
+| S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; členové bez pootočení rukopis nečtou; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390, I397 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
 | S11b | co drží úsek textu; odstavec a první řádek | agentky kola a čtecí agentky | úsek textu, ne řádek, drží vysoký znak a běh `e` (platí, malý efekt); odstavec jako jednotka ne; první řádek píše `p`/`f` za `k`/`t` (platí), ale je to jiný obsah; stavy a záměna nerozhodnuto; sloupec ne | I394, I395, I396 |
 | S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
@@ -407,7 +407,22 @@ Vazba nestojí na několika stránkách, drží na obou půlkách A. **Naslepo t
 | slabika jako jednotka | nikdy (C z 0,6 až 4,6) |
 | holá hodnota E | latina 0,70 až 0,88 proti ostatnímu 0,37 až 0,50 na cestě `round_trip`; na cestě `untwist` má zasazená latina 0,56 až 0,74 |
 
-**Verdikt S10a: platí jako mez nástroje, tvrdší, než se čekalo.** Slepí ke každé šifře slovo za slovo jsou **členové bez stavu** souzení nulou `words`: členové bez pootočení (`none`) v `untwist_sweep` a `untwist_tongues`, čtenář `letters` bez otočení a `autokey_orders` jen ve variantě s klíčem nulovaným na začátku slova. Dřívější znění, že se mez týká i `last_orders`, neplatí: stav je tam vlastnost slova před a přeházení slov ho rozbije. Hranice 0,70 u holé E je vlastnost cesty `round_trip`; na cestě `untwist` je šest nejvyšších členů rukopisu všichni `none` (0,60 až 0,62), tedy ve spodku pásma zasazené latiny (0,56 až 0,60), a jejich čtení je salát krátkých slov (`lite c ali mel u morali nam o l id`), nejspíš past krátkých symbolů u testu E. Nerozhodnuto, dokud není nula, která slovo za slovo vidí (oddíl Rozdělané).
+**Verdikt S10a: platí jako mez nástroje, tvrdší, než se čekalo.** Slepí ke každé šifře slovo za slovo jsou **členové bez stavu** souzení nulou `words`: členové bez pootočení (`none`) v `untwist_sweep` a `untwist_tongues`, čtenář `letters` bez otočení a `autokey_orders` jen ve variantě s klíčem nulovaným na začátku slova. Dřívější znění, že se mez týká i `last_orders`, neplatí: stav je tam vlastnost slova před a přeházení slov ho rozbije. Hranice 0,70 u holé E je vlastnost cesty `round_trip`; na cestě `untwist` stáli nejvýš členové rukopisu `none` (holá E 0,60 až 0,62), ve spodku pásma zasazené latiny, a jejich čtení byl salát krátkých slov (`lite c ali mel u morali nam o l id`).
+
+**S10a, nula, která vidí šifru slovo za slovo.** Baterie má dvě nové nuly: `inside` (symboly uvnitř každého slova v novém pořadí) a `chain` (každý symbol losovaný podle symbolu před ním, zvlášť uvnitř slova a přes mezeru; délky slov drží); soudí se proti oběma, protože nad `inside` stojí i text losovaný z dvojic. Předpověď zapsaná před během; 20 losů každé nuly, týmž kódem i hledáním.
+
+| text | E (holá) | medián nuly `chain` | z | nad kolika z 20 losů |
+|---|---|---|---|---|
+| latina slovo za slovo (kontrola) | 0,818 | 0,525 | +20,8 | 20 |
+| zasazená latina člena `Pbt\|Beaidy` | 0,826 | 0,588 | +6,2 | 20 |
+| rukopis `cut:Pbt\|Beaidy none` (nejvyšší v `untwist_tongues`) | 0,600 | 0,587 | +0,5 | 15 |
+| rukopis `cut:tBea\|idcy none` (nejvyšší v `untwist_sweep`) | 0,608 | 0,607 | 0,0 | 11 |
+| rukopis `cut:PbtB\|eicy none` (z mediánu) | 0,593 | 0,596 | −0,1 | 9 |
+| text z řetězu dvojic | 0,557 | 0,595 | −1,2 | 1 |
+
+Rukopis je od svého řetězu dvojic k nerozeznání ve všech mírách i v délkách latinských tvarů (písmena v tvarech o 4 a více písmenech: rukopis 0,34 až 0,38, jeho nula 0,36 až 0,39, zasazená latina 0,70). Řešič čte z rukopisu `f66r.54` „is id id it epec is in esab“, z řetězu dvojic stejným hlasem „rise de to lana gime co lu“. Holá E se u téhož čtení jen semínkem řešiče hýbe až o 0,11, takže „šest nejvyšších členů“ byl výběr z rozptylu: **tahle stopa padá.** Texty mezí na cestě záměny: próza slovo za slovo, kterou stará nula neviděla, je teď **přečtená** (nižší z 12,7); šum, maďarština (E z 0,0) a slabiky po 200 ne.
+
+**Verdikt: členové bez pootočení ve starých rodinách rukopis nečtou** (ne; holá E 0,60 je past, dá ji každý text se stejnými dvojicemi symbolů). Zasazená latina člena stojí nad všemi losy obou nul, ale podle prahu zapsaného předem v jedné ze čtyř buněk těsně neprošla (C proti `chain` z 4,2 při prahu 5). **Mez:** tři členové místo patnácti, jedno semínko; a hlavně tyhle řezy dělají ze slova dva symboly, takže slovo rukopisu tu latinským slovem být nemůže: šifra slovo za slovo to vlastně nebyla. O šifře slovo za slovo s řezem po jednotkách test nic neříká (oddíl Rozdělané). Hypotéza čtecí agentky: co hledání u těchto členů vidí, je šev, ne text.
 
 **S10b, kódovník bez stavu.** Kódovníky rám × jádro × koncovka z rozdělení slov jeho čtyř stránek (slova, slova po pořadí četnosti, kmen + koncovka, slabiky, okrajová písmena slova nebo slabiky určují rám a koncovku), změřené týmiž měrami jako rukopis; kontrola ruka 2 se slovy zamíchanými v řádku (šev −0,004).
 
@@ -421,7 +436,7 @@ Vazba nestojí na několika stránkách, drží na obou půlkách A. **Naslepo t
 
 **Meze:** jeden text na druh, jeden klíč, 3 losy nuly; kódy slabik a nomenklátoru náhodné dvojice znaků; jeden latinský text a jedna gramatika u kódovníku.
 
-**Z lomu:** (a) slovo rukopisu je zašifrované slovo otevřeného textu; rozhodne nula, která slovo za slovo vidí. (b) Silný šev při slabé návaznosti = stav jedné jednotky přes mezeru: kódovník slov, jehož rám vybírá koncovka předchozího kódového slova (měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo); změřeno jako S10c. Slovo nese 9 až 10 bitů jako typ (I204).
+**Z lomu:** (a) slovo rukopisu je zašifrované slovo otevřeného textu; nula, která slovo za slovo vidí, už je (S10a), rozhodne s ní šifra slovo za slovo s řezem po jednotkách. (b) Silný šev při slabé návaznosti = stav jedné jednotky přes mezeru: kódovník slov, jehož rám vybírá koncovka předchozího kódového slova (měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo); změřeno jako S10c. Slovo nese 9 až 10 bitů jako typ (I204).
 
 **S10c, kódovník se stavem jedné jednotky přes mezeru** (hypotéza (b), z I387 a I388; generátor, ne čtenář). Slovo = hlava + tělo; tělo je kódové slovo otevřeného textu (jádro × koncovka z jeho čtyř stránek), hlavu dalšího slova píše stav z konce předchozího slova podle tabulky naučené z rukou 1 až 3. Osy: stav (poslední jednotka / poslední dvě / třída konce), co stav určuje (první jednotku / i lavici každého `k`/`t` podle I330 a I384 / celou předponu před vysokým znakem), vazba (deterministická / naučená / napůl), reset na řádku; 54 členů a osa obsahu (latinské slovo / kmen / slabika). Člen sedí, když je všech sedm rysů v rozpětí rukou. Kontrola: ruka 2 se slovy zamíchanými v řádku (šev −0,003); generátor bez vazby vrátí čísla I387.
 
@@ -453,7 +468,7 @@ Sousední slova jsou si blízká skoro jen proto, že stojí v jednom řádku: p
 
 **Verdikt: ne jako hlavní mechanismus** (popis s nulami, bez zasazeného generátoru); blízkost sousedů je slovník řádku a stránky. Z lomu: slova řádku jsou změny vůči něčemu, co drží řádek nebo úsek textu; to šlo do S11b.
 
-**Co by rozhodlo:** pro (a) nula, která slovo za slovo vidí (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b).
+**Co by rozhodlo:** pro (a) šifra slovo za slovo s řezem po jednotkách, souzená proti oběma novým nulám (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b).
 
 Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md), [kódovník se stavem a editace předchozího slova](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389, I390.
 
@@ -728,7 +743,7 @@ Ne verdikty, ale důsledek pro další měření a rodiny úloh; každý řádek
 | a | text rozříznutý po `l` jako osa textu: každé měření „po slově“ a každý čtenář se stavem zkusit i na něm | slovo s `l` uprostřed jsou dvě slova bez mezery (I374) | S2 |
 | b | lavice čtená jako `e`+znak+`e` vpravo všude, vlevo jen v rukách 2 a 3 (jazyk B), jako osa čtení vedle dnešního „jedna jednotka mimo kolo“; čtení v kódu se tím nemění, rozhodnutí z 23. 11. platí | I385 | S15 |
 | c | první řádek odstavce vést zvlášť nebo ven | je to jiný režim a jiný obsah (I395, I396, I321) | S11b |
-| d | nula, která vidí šifru bez stavu slovo za slovo; do té doby členy bez pootočení ve starých rodinách brát jako nesouzené | I386 | S10 |
+| d | nula, která vidí šifru bez stavu slovo za slovo, existuje (`inside`, `chain`); soudit proti oběma; členové bez pootočení ve starých rodinách rukopis nečtou | I386, I397 | S10 |
 | e | volba `o` / `y` / `qo` / nic před `k`, `t` jako místo, kde vstupuje informace, spolu s vysokým znakem, délkou běhu `e` a chocholem | I388, I383, I382 | S11, S13, S14 |
 | f | obsah 6 až 7 bitů na slovo jako omezení generátorů | I389 | S10 |
 | g | míry „otisku kola“ nedokládají směr kolo → kniha; srovnávat proti `matched` a proti cizím kruhovým textům | I373 | S3 |
@@ -756,7 +771,7 @@ Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
 | proč je vstupní abeceda na r2 i r4 (S5) | r4 není klíč v pořadí ani sloupec; jiné čtení r4 (rozklad položek na znaky, 170/172 jako jeden znak) nezkoušené |
 | co určuje, kolik znaků z položky se vezme (S1) | tvar, který nakreslené kolo od `matched` odliší; do té doby se plná rodina nestaví |
 | `qokeeody` proti `qokeody` (S1, S13) | v S1 o tom rozhodne druhé písmeno na `d`/`l`; z okolí, stránky ani řádku nic; rozhodl by postup, který kotvu napíše a od `matched` se odliší |
-| jsou nejvyšší členové bez stavu na cestě `untwist` přehlédnutý zásah (S10) | nula, která slovo za slovo vidí (Rozdělané) |
+| šifra slovo za slovo, kde slovo drží tolik symbolů jako latinské slovo písmen (S10) | řez po jednotkách proti nulám `inside` a `chain` (Rozdělané) |
 | je rozdíl lavice v A proti B jazyk, nebo ruka (S14, S15) | text jazyka A od jiné ruky než 1 se stovkou lavic; v knize není |
 | jsou běhy `e` podle řady a lavice bez `e` vlevo v A jeden mechanismus (S8, S15) | jedna druhou nevysvětluje; rozhodl by postup, který v A napíše obojí |
 | drží vazba řady na `e` i v B se `sh` na jeho místě (S8) | registrace laděná na jedné půlce B a souzená na druhé |
@@ -785,9 +800,9 @@ Otázky na něj:
 
 Tohle k 24. 11. 2026 nedoběhlo; výsledek se doplní.
 
-- **Nula, která vidí šifru slovo za slovo** (S10): staví ji agentka kola do `box.battery`; nejvyšší členové `none` a pozadí, rukopis i zasazená latina; texty `prose`, `noise`, `hungarian` a `syll200` z mezí baterie jako kontrola. Výsledek půjde do `data/results/2026-11-24_wordwise_null/`.
+- **Šifra slovo za slovo s řezem po jednotkách** (S10): drží ji agentka kola; slovo drží tolik symbolů jako latinské slovo písmen, souzená proti nulám `inside` a `chain`, na čtyřech osách textu: kánon; lavice jako `e`+znak+`e`; text rozříznutý po `l`; bez prvních řádků odstavců.
 
 ## Kde to je
 
-- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I396.
+- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [wordwise_null](../data/results/2026-11-24_wordwise_null/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
+- FAKTA I370 až I397.
