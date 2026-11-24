@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-811 běhů, 45 obalů rodin; výsledek zapsaný u 502, „nezapsáno“ u 309.
+812 běhů, 45 obalů rodin; výsledek zapsaný u 503, „nezapsáno“ u 309.
 
 ## 2026-11-24
 
@@ -12,6 +12,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [foreign_circles](2026-11-24_foreign_circles/README.md) | — | kolo se v těchto mírách chová jako vzorek kruhového textu knihy: I344 dá každý kruh i úsek textu (platí); I327 okna na prstenci 1 nejvýš ze 61, ale cizí kruhy dosahují z 2,85 (slabé); f57v je „cizí“ (3. z 227 stránek), ale stejně jako kruhové texty vůbec, ne kvůli čtení ZL (platí) | I373 | ``workbench/b0/2026-11-24_zdi/foreign_circles.py measure | strange | rows` (sonda, ne komponenta); míry z `scripts/analysis/kolo/ring_windows.py` a `joints.py` volané beze změny` |
 | [joint_spaces](2026-11-24_joint_spaces/README.md) | — | spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy | I374, I375, I376 | ``workbench/b0/2026-11-24_zdi/joint_spaces.py pairs | ends | show | plant | matched [--dealt]` (sonda, ne komponenta; bere `spaces_rule.py` vedle)` |
 | [last_orders](2026-11-24_last_orders/README.md) | — | hotovo, čeká na deploy a zařazení (kontrola prošla; vzorek rukopisu 0 z 32 a první díl 0 z 64 nad prahem) | — | `scripts/analysis/slovo/last_orders.py nad state_sweep.py, state_more.py, autokey_orders.py, autokey_reader.py, untwist.py` |
+| [reader_table](2026-11-24_reader_table/README.md) | — | ne: na f66r i jeho stránkách se čte jednoznačně 3 až 15 % slov; žádná jedna informace na řádek (čtvrtina, půlka, prstenec, prstenec + čtvrtina, otočení `12|34`, `12|3|4`, `1|2|34`) řádek nepřečte a nic není nad kolem `matched`; se sloupcem nic; jeden jednoznačný kus má jen 20 až 38 % slov, rám jím daný není a proud znaků baterie nečte. Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele. | I377, I378, I379 | `workbench/b0/2026-11-24_ctenar/reader_table.py (table, settings, read, control), reader_turns.py (lines, pages, control; H2), reader_frame.py (frame, stream; H1)` |
 | [spaces_rule](2026-11-24_spaces_rule/README.md) | — | platí z velké části: mezeru vrátí okolí dvou znaků s přesností 0,90 a úplností 0,88 (jazyky ve 17 třídách úplnost 0,38 až 0,78, nula 0,04 a níž); zbytek otevřený, není náhodný (`l` uvnitř slova, `y` před vysokým znakem, nejisté mezery přepisu) | I372 | ``workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (sonda, ne komponenta)` |
 
 ## 2026-11-23
