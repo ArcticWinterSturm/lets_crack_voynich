@@ -120,7 +120,7 @@ Co hledání našlo jako zkoušené, se znovu nestavělo.
 | S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
 | S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390 |
 | S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
-| S11b | střed řádku: co řádek drží | agentky kola a čtecí agentky | drží vysoký znak a běh `e` (platí), drift (slabé), sloupec ne | zatím žádný |
+| S11b | střed řádku: co řádek drží | agentky kola a čtecí agentky | drží vysoký znak a běh `e` (platí), drift (slabé), sloupec ne | I394 |
 | S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
 | S13 | délka běhu `e` jako nosič | inventury (P10) | platí s mezí | I382 |
 | S14 | co znamenají lavice | jeho | platí zčásti: z větší části pravopis | I383, I384 |
@@ -513,7 +513,7 @@ Totéž pořadí ve všech třech rukou. Vysoký znak a délka běhu `e` za ním
 
 **Co by rozhodlo:** jestli je to drift jednoho nastavení, nebo pomalu se měnící slovník, rozhodne, kolik stavů nastavení řádku má a jestli jsou stavy záměnou hodnot (oddíl Rozdělané); stopu u sloupce rozhodne další sloupec nebo míra s větší silou.
 
-[Výsledek](../data/results/2026-11-24_line_centre/README.md); ve FAKTA zatím nezapsané.
+[Výsledek](../data/results/2026-11-24_line_centre/README.md); FAKTA I394.
 
 ### S12. Jeden postup pro A i B; `-edy`
 
@@ -690,4 +690,4 @@ Tohle k 24. 11. 2026 nedoběhlo; výsledky se doplní.
 ## Kde to je
 
 - Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I393; střed řádku (S11b) ve FAKTA zatím nezapsaný.
+- FAKTA I370 až I394.
