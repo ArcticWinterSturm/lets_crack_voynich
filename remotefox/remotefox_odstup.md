@@ -468,7 +468,9 @@ Sousední slova jsou si blízká skoro jen proto, že stojí v jednom řádku: p
 
 **Verdikt: ne jako hlavní mechanismus** (popis s nulami, bez zasazeného generátoru); blízkost sousedů je slovník řádku a stránky. Z lomu: slova řádku jsou změny vůči něčemu, co drží řádek nebo úsek textu; to šlo do S11b.
 
-**Co by rozhodlo:** pro (a) šifra slovo za slovo s řezem po jednotkách, souzená proti oběma novým nulám (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b).
+**Konec slova nastaví stav pro začátek dalšího: zavřeno s kontrolou v jedné podobě** (výsledek druhé linie, I369 ✖). V podobě „stav = pootočení celé tabulky podle jedné vlastnosti slova před, s pořadím abecedy ze seznamu 191 pořadí“ (7 vlastností: vysoký znak, jeho místo, místo posledního nebo prvního znaku, konec na `y`, začátek na `q`, slovo s `a`; krok 1 až 16; řezy `core` a `front`) rukopis nečte **žádný ze 42 784 členů**; žádný není ani v pásmu k opakování. Zasazený text se přečetl zpět v 671 dílech ze 672 (0,96 až 0,99 písmen) a nejslabší přečtený stojí nad ostatními pořadími třikrát až čtrnáctkrát výš než nejlepší člen rukopisu (nad nulou +0,348 proti +0,089). Na vršku jsou vlastnosti „vysoký znak slova před“ (+0,049 nad ostatními pořadími) a „místo posledního znaku“ (+0,089 nad nulou); odstup +0,05 až +0,09 nad nulou má ale rukopis pod **každým** pořadím abecedy: to je šev (I90) a to, že slova blízko sebe sdílejí vysoký znak (I394), ne čtení. Mez: jen pootočení od začátku řádku a 7 ze 13 vlastností; pořadí mimo seznam model nenajde; jedna tabulka na text; zasazený text latina; text nerozříznutý po `l` a lavice jako jedna jednotka (nezkoušené osy, tabulka „Co z toho mění“). [Výsledek druhé linie](../data/results/2026-11-24_last_orders/README.md).
+
+**Co by rozhodlo:** pro (a) šifra slovo za slovo s řezem po jednotkách, souzená proti oběma novým nulám (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b), a jeho podoba „pootočení tabulky podle slova před“ je zavřená (I369).
 
 Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md), [kódovník se stavem a editace předchozího slova](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389, I390.
 
@@ -553,6 +555,8 @@ Kontrola řádek od driftu rozliší (řádkové zasazení +0,05, drift +0,01 a�
 **Verdikt S11b:** slova blízko sebe drží vysoký znak a délku běhu `e` **(platí, efekt malý)**; jednotkou je **úsek textu, ne řádek (platí s kontrolou)**; mění se pomalu po slovech a na hranici odstavce se přeruší (pododdíl níž); `qo`/`y` + běh jako jedno nastavení **ne**; počet stavů a záměna **nerozhodnuto** (metoda bez rozlišení, kontrola neprošla); se sloupcem **ne**, stopa se nevrátila.
 
 **Meze:** držení je podíl shod, ne bity; jeho čtyři stránky drží jen vysoký znak a na změnu mezi řádky tam síla není; zda je úsek drift jednoho nastavení, nebo pomalu se měnící slovník, míra nerozliší (I394).
+
+**Držený vysoký znak jako stav kola:** rodina, kde pootočení tabulky plyne z vlastnosti slova před (I369, S10c), držený vysoký znak viděla jako malý odstup nad nulou pod každým pořadím abecedy; jako čtení to nevyšlo. Tím je ta možnost zavřená v podobě, ve které se zkoušela.
 
 **Co by rozhodlo dál:** počet stavů a záměnu metoda s rozlišením a kontrola, která projde; sloupec stránka s víc než 60 dvojicemi sousedních řádků se znakem na řadě.
 
@@ -740,9 +744,9 @@ Ne verdikty, ale důsledek pro další měření a rodiny úloh; každý řádek
 
 | | změna | proč | směr |
 |---|---|---|---|
-| a | text rozříznutý po `l` jako osa textu: každé měření „po slově“ a každý čtenář se stavem zkusit i na něm | slovo s `l` uprostřed jsou dvě slova bez mezery (I374) | S2 |
-| b | lavice čtená jako `e`+znak+`e` vpravo všude, vlevo jen v rukách 2 a 3 (jazyk B), jako osa čtení vedle dnešního „jedna jednotka mimo kolo“; čtení v kódu se tím nemění, rozhodnutí z 23. 11. platí | I385 | S15 |
-| c | první řádek odstavce vést zvlášť nebo ven | je to jiný režim a jiný obsah (I395, I396, I321) | S11b |
+| a | text rozříznutý po `l` jako osa textu: každé měření „po slově“ a každý čtenář se stavem zkusit i na něm; v mezích I369 nezkoušená osa | slovo s `l` uprostřed jsou dvě slova bez mezery (I374) | S2 |
+| b | lavice čtená jako `e`+znak+`e` vpravo všude, vlevo jen v rukách 2 a 3 (jazyk B), jako osa čtení vedle dnešního „jedna jednotka mimo kolo“; čtení v kódu se tím nemění, rozhodnutí z 23. 11. platí; v mezích I369 nezkoušená osa | I385 | S15 |
+| c | první řádek odstavce vést zvlášť nebo ven; v mezích I369 nezkoušená osa | je to jiný režim a jiný obsah (I395, I396, I321) | S11b |
 | d | nula, která vidí šifru bez stavu slovo za slovo, existuje (`inside`, `chain`); soudit proti oběma; členové bez pootočení ve starých rodinách rukopis nečtou | I386, I397 | S10 |
 | e | volba `o` / `y` / `qo` / nic před `k`, `t` jako místo, kde vstupuje informace, spolu s vysokým znakem, délkou běhu `e` a chocholem | I388, I383, I382 | S11, S13, S14 |
 | f | obsah 6 až 7 bitů na slovo jako omezení generátorů | I389 | S10 |
@@ -785,7 +789,7 @@ Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
 | co přepíná `k`/`t` po řádku (S11) | schod, nebo plynule; nese volba před `k`/`t` totéž co třída E/A |
 | proč `f`/`p` na kole leží po půlkách řady (S4, S7) | proti nulám platí slabě; v textu stojí `f`/`p` skoro jen na prvních řádcích odstavců a volba jde s rukou a jazykem; co z toho plyne pro postup, neví nikdo |
 | čím nastavení zjednoznační čtení (S16) | čtenář „k-tý výskyt kusu po směru od zobáčku“, čtenář jen kusů s vysokým znakem, `-dy` jako značka konce |
-| osa „text rozříznutý po `l`“ pro čtenáře se stavem (S2) | opakování po doběhu `last_orders` |
+| osa „text rozříznutý po `l`“ pro čtenáře se stavem (S2) | táž rodina jako I369 na textu rozříznutém po `l`; v mezích I369 nezkoušené |
 | jeho „otisk části kola“ (S3) | jiná míra než celá slova; čtvrtiny se v S7 od rozdaného kola neodlišily |
 
 Otázky na něj:
@@ -805,4 +809,4 @@ Tohle k 24. 11. 2026 nedoběhlo; výsledek se doplní.
 ## Kde to je
 
 - Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [wordwise_null](../data/results/2026-11-24_wordwise_null/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I397.
+- FAKTA I370 až I397 (řádky této linie); zvlášť I369, výsledek druhé linie: [last_orders](../data/results/2026-11-24_last_orders/README.md).
