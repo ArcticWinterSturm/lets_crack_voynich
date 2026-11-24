@@ -1,0 +1,147 @@
+f66r: 32 lines, 15 blocks; 32 members; dealings of the words per row 300; wheels with rings 3 and 4 dealt 100
+items of ring 1 that hold the word of each block: (('ar', 'sar', 'karody', 'daram', 'qokar'), ('dkals', 'saly'), ('qokar',), ('daram',), ('soeos', 'okees', 'okey', 'rkedam', 'okeey', 'shkeal', 'ofol'), ('saly',), ('saly',), ('ar', 'sar', 'karody', 'daram', 'qokar'), ('otey',), ('saly', 'dkals', 'okal'), ('saly', 'ofol'), ('saiin',), ('okal', 'qokar'), ('dkals', 'ofol', 'qokar', 'saly', 'sar', 'saiin'), ('daram',))
+source: remotefox/cteni/f66r.txt sha256 8810033428b4
+modules: ring_choice.py sha256 7f03c98be7531d1e ring_choice_common.py sha256 256a6c65cd2925ec
+CONTROL box.control 0.1: column_ring_choice block word
+registered 2026-11-24T18:35:34Z before any measurement; rule sha256 f3e33a5adf0f1afe9dd229f67738f97b9567cba777623f2201bdb69f94132753
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "8db921a9c1004422c7acf62a1410534fb7f98d148f71df9fe7d87a485b54d536",
+ "name": "column_ring_choice block word",
+ "plant": null,
+ "rule": {
+  "changes": "the hypothesis, the 32 members and both nulls come from a look at the best member of ring_choice.py on f66r (24 Nov 2026); the measure beyond the item of the word and the plants were fixed before any number of this script",
+  "checks": [
+   {
+    "candidates": [
+     "position line",
+     "position carried"
+    ],
+    "condition": "rank <= 3",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "position line",
+     "position carried"
+    ],
+    "condition": "p max <= 0.05",
+    "name": "position",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "letters",
+    "condition": "p max <= 0.05",
+    "name": "letters",
+    "summary": "at most 0.2"
+   },
+   {
+    "candidates": "position from dealt words",
+    "condition": "p max <= 0.05",
+    "name": "dealt",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p max <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "position line",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "the position plants stand above both nulls and their member is among the three best; the letters plant and the plant from dealt words do not. Manuscript: after the look (ring_choice_word.py: the count of words that go, p 0.051 against dealt words, 0.19 against the dealt wheel) the part beyond the item of the word is expected NOT to hold: the excess seen there looked like the letters of the word.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "p",
+   "dealt mean",
+   "p dealt",
+   "p max",
+   "rank"
+  ]
+ },
+ "script": "ring_choice_word_test.py",
+ "script sha256": "32e45f3a0e345e1958afab5fc5f474f843e6c95b2595a3c6239fc3bf253f55d8",
+ "seed": 1125,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the position plants stand above both nulls and their member is among the three best; the letters plant and the plant from dealt words do not. Manuscript: after the look (ring_choice_word.py: the count of words that go, p 0.051 against dealt words, 0.19 against the dealt wheel) the part beyond the item of the word is expected NOT to hold: the excess seen there looked like the letters of the word.
+changes of the tool after an earlier look (known before this run):
+  the hypothesis, the 32 members and both nulls come from a look at the best member of ring_choice.py on f66r (24 Nov 2026); the measure beyond the item of the word and the plants were fixed before any number of this script
+position line: unit=block pair=word_first multi=all bound=free ref=rowsign occ=nearest carry=no hand=1 row=in-only 195=172
+  position line 0: value=53.3 null mean=11.9 null sd=7.81 excess=41.4 p=0.00332 dealt mean=30.3 p dealt=0.0099 p max=0.0099 rank=1
+  position line 1: value=39.1 null mean=9.24 null sd=5.27 excess=29.9 p=0.00332 dealt mean=25.9 p dealt=0.0297 p max=0.0297 rank=1
+  position line 2: value=67.1 null mean=15.4 null sd=9.26 excess=51.7 p=0.00332 dealt mean=35 p dealt=0.0099 p max=0.0099 rank=1
+  position line 3: value=55.7 null mean=11.9 null sd=7.25 excess=43.8 p=0.00332 dealt mean=27.9 p dealt=0.0099 p max=0.0099 rank=1
+  position line 4: value=50.3 null mean=9.9 null sd=7.53 excess=40.4 p=0.00332 dealt mean=31.3 p dealt=0.0099 p max=0.0099 rank=1
+  position line 5: value=33 null mean=12.8 null sd=7.42 excess=20.1 p=0.00664 dealt mean=19.7 p dealt=0.0099 p max=0.0099 rank=1
+  position line 6: value=43.8 null mean=10.9 null sd=7.56 excess=32.9 p=0.00332 dealt mean=17.6 p dealt=0.0099 p max=0.0099 rank=1
+  position line 7: value=52.6 null mean=10.2 null sd=6.52 excess=42.5 p=0.00332 dealt mean=29 p dealt=0.0099 p max=0.0099 rank=1
+  position line 8: value=54.4 null mean=12.8 null sd=8.69 excess=41.5 p=0.00332 dealt mean=24.2 p dealt=0.0099 p max=0.0099 rank=1
+  position line 9: value=39.3 null mean=10.2 null sd=6.01 excess=29.1 p=0.00332 dealt mean=17.8 p dealt=0.0099 p max=0.0099 rank=1
+position carried: unit=block pair=word_last multi=all bound=free ref=rowsign occ=first carry=yes hand=1 row=out 195=172
+  position carried 0: value=45.8 null mean=10.6 null sd=6.34 excess=35.2 p=0.00332 dealt mean=26.5 p dealt=0.0198 p max=0.0198 rank=1
+  position carried 1: value=57.4 null mean=11.2 null sd=7.14 excess=46.2 p=0.00332 dealt mean=29 p dealt=0.0198 p max=0.0198 rank=1
+  position carried 2: value=29 null mean=10.6 null sd=5.39 excess=18.4 p=0.00332 dealt mean=13.8 p dealt=0.0198 p max=0.0198 rank=1
+  position carried 3: value=43.8 null mean=11.7 null sd=7.14 excess=32.1 p=0.00332 dealt mean=25.3 p dealt=0.0099 p max=0.0099 rank=1
+  position carried 4: value=41.2 null mean=11.1 null sd=5.91 excess=30.1 p=0.00332 dealt mean=18.3 p dealt=0.0198 p max=0.0198 rank=1
+  position carried 5: value=29 null mean=9.07 null sd=7.21 excess=19.9 p=0.00664 dealt mean=18.9 p dealt=0.0891 p max=0.0891 rank=1
+  position carried 6: value=49.5 null mean=10.8 null sd=7.79 excess=38.7 p=0.00332 dealt mean=21.9 p dealt=0.0099 p max=0.0099 rank=1
+  position carried 7: value=43.6 null mean=8.27 null sd=6.27 excess=35.3 p=0.00332 dealt mean=19.5 p dealt=0.0099 p max=0.0099 rank=1
+  position carried 8: value=44.7 null mean=10.5 null sd=6.57 excess=34.2 p=0.00332 dealt mean=25.4 p dealt=0.0099 p max=0.0099 rank=1
+  position carried 9: value=49.9 null mean=12.7 null sd=6.46 excess=37.2 p=0.00332 dealt mean=24.7 p dealt=0.0099 p max=0.0099 rank=1
+  letters 0: value=-1.61 null mean=14.9 null sd=7.16 excess=-16.5 p=0.99 dealt mean=-1.19 p dealt=0.545 p max=0.99 rank=nan
+  letters 1: value=-4.65 null mean=10.5 null sd=7.79 excess=-15.2 p=0.973 dealt mean=-2.03 p dealt=0.723 p max=0.973 rank=nan
+  letters 2: value=3.29 null mean=11.2 null sd=7.01 excess=-7.87 p=0.897 dealt mean=-2.6 p dealt=0.0891 p max=0.897 rank=nan
+  letters 3: value=-2.68 null mean=13.1 null sd=7.39 excess=-15.8 p=0.993 dealt mean=-2.47 p dealt=0.525 p max=0.993 rank=nan
+  letters 4: value=7.03 null mean=8.78 null sd=6.68 excess=-1.74 p=0.595 dealt mean=7.06 p dealt=0.535 p max=0.595 rank=nan
+  letters 5: value=-2.29 null mean=10.7 null sd=6.57 excess=-13 p=0.98 dealt mean=-4.19 p dealt=0.356 p max=0.98 rank=nan
+  letters 6: value=-1.32 null mean=13.9 null sd=7.78 excess=-15.2 p=0.983 dealt mean=0.804 p dealt=0.713 p max=0.983 rank=nan
+  letters 7: value=3 null mean=10.3 null sd=8.68 excess=-7.32 p=0.781 dealt mean=-0.528 p dealt=0.129 p max=0.781 rank=nan
+  letters 8: value=-0.0968 null mean=9.76 null sd=6.18 excess=-9.86 p=0.94 dealt mean=-2.5 p dealt=0.337 p max=0.94 rank=nan
+  letters 9: value=-2.03 null mean=10.9 null sd=5.98 excess=-12.9 p=0.983 dealt mean=2.56 p dealt=0.851 p max=0.983 rank=nan
+  position from dealt words 0: value=12.9 null mean=12.2 null sd=6.88 excess=0.726 p=0.422 dealt mean=8.39 p dealt=0.238 p max=0.422 rank=nan
+  position from dealt words 1: value=15.2 null mean=9.78 null sd=7.24 excess=5.38 p=0.252 dealt mean=11.8 p dealt=0.158 p max=0.252 rank=nan
+  position from dealt words 2: value=15.4 null mean=9.81 null sd=7.28 excess=5.61 p=0.239 dealt mean=11.6 p dealt=0.158 p max=0.239 rank=nan
+  position from dealt words 3: value=21.8 null mean=13.5 null sd=8.19 excess=8.35 p=0.153 dealt mean=9.43 p dealt=0.0099 p max=0.153 rank=nan
+  position from dealt words 4: value=9.42 null mean=10.5 null sd=7.4 excess=-1.07 p=0.551 dealt mean=11.9 p dealt=0.723 p max=0.723 rank=nan
+  f66r: value=12.9 null mean=7.62 null sd=4.7 excess=5.29 p=0.15 dealt mean=10.2 p dealt=0.257 p max=0.257 rank=nan
+best on f66r: +12.90, 1 members at the top, e.g. unit=block pair=word_first multi=all bound=free ref=rowsign occ=nearest carry=yes hand=1 row=out 195=172
+
+==============================================================================================================
+CONTROL TABLE (column_ring_choice block word): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                          p                 dealt mean                    p dealt                      p max                       rank
+  position line                   10     51.452 [32.968 67.097]      11.389 [9.238 15.401]        7.476 [5.274 9.262]     0.0033 [0.0033 0.0066]     26.903 [17.575 34.998]     0.0099 [0.0099 0.0297]     0.0099 [0.0099 0.0297]        1.000 [1.000 1.000]
+  position carried                10     44.274 [28.968 57.419]      10.695 [8.272 12.658]        6.513 [5.395 7.787]     0.0033 [0.0033 0.0066]     23.268 [13.834 28.959]     0.0149 [0.0099 0.0891]     0.0149 [0.0099 0.0891]        1.000 [1.000 1.000]
+  letters                         10      -1.468 [-4.645 7.032]      10.797 [8.776 14.897]        7.084 [5.982 8.679]     0.9767 [0.5947 0.9934]      -1.610 [-4.194 7.061]     0.5297 [0.0891 0.8515]     0.9767 [0.5947 0.9934]                          -
+  position from dealt words        5      15.161 [9.419 21.806]      10.490 [9.781 13.460]        7.279 [6.883 8.191]     0.2525 [0.1528 0.5515]      11.605 [8.389 11.910]     0.1584 [0.0099 0.7228]     0.2525 [0.1528 0.7228]                          -
+  f66r                             1                     12.903                      7.616                      4.704                     0.1495                     10.163                     0.2574                     0.2574                          -
+
+CHECKS (fixed in the registration)
+  found      rank <= 3 over position line, position carried (at least 0.8): 20 of 20 satisfy it  -> pass
+  position   p max <= 0.05 over position line, position carried (at least 0.8): 19 of 20 satisfy it  -> pass
+  letters    p max <= 0.05 over letters (at most 0.2): 0 of 10 satisfy it  -> pass
+  dealt      p max <= 0.05 over position from dealt words (at most 0.2): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'position line', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p max <= 0.05 per unit)
+  f66r                 value +0.2574  power 1.00, effect seen at power 4.194 = 0.10 of the reference  -> no (not p max <= 0.05, power 1.00)
+  VERDICT: no
+  rule sha256 f3e33a5adf0f1afe9dd229f67738f97b9567cba777623f2201bdb69f94132753, registered 2026-11-24T18:35:34Z; 36 rows, 721 s

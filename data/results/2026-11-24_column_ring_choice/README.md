@@ -8,12 +8,12 @@ otazka = "Skládají se slova řádku z položek, které jsou po ruce, když se 
 mira = "Slovo jde, když se celé rozloží na kusy položek po ruce (obálka, kterákoli varianta). Vlastní stav minus ostatní: slova řádku ze stavu vlastního řádku minus průměr ze stavů ostatních řádků téhož člena, součet přes řádky; nejlepší člen rodiny."
 nula = "Nejlepší člen celé rodiny týmž kódem (1) na sloupci se znaky přeházenými přes jeho pozice, (2) na kole rozdaném `matched` (`box.wheel.dealt_items`; u rodiny ring napříč prstenci 1, 3, 4, protože uvnitř prstence si prstenec položky nechá). p max = větší z obou p."
 kontrola = "Zasazený text ve tvaru stránky (počty slov řádků a jejich délky, bez výplně, bez chyb): podíl 0,3 slov z kusů po ruce jednoho člena se skutečným sloupcem, zbytek z kusů kdekoli na prstencích 1, 3, 4; dva zasazení členové na rodinu. Registrováno: zasazený člen do 5. místa rodiny v ≥ 0,8 textů, p max ≤ 0,05 v ≥ 0,8, text zasazený z přeházeného sloupce p ≤ 0,05 v ≤ 0,2. f66r geo prošla (16 z 16, 14 z 16, 0 ze 4); f66r ring neprošla (15 z 20, 3 z 20); f49v geo neprošla (8 z 20, 16 z 20, 2 z 5); f49v ring neprošla (8 z 20, 1 z 20)."
-skript = "workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (kolo jako hodnota, rodina, stavy), ring_choice_table.py (tabulky), ring_choice_word.py (nápis bloku, po prohlédnutí); staví na workbench/b0/2026-11-24_sloupec/column_common.py a column_state.py"
+skript = "workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (kolo jako hodnota, rodina, stavy), ring_choice_table.py (tabulky), ring_choice_word.py (nápis bloku, po prohlédnutí), ring_choice_word_test.py (nápis bloku s kontrolou); staví na workbench/b0/2026-11-24_sloupec/column_common.py a column_state.py"
 commit = "viz git log"
-verdikt = "f66r, znak staví prstenec, který ho má, a řádek se píše z paprsku: ne (kontrola prošla, síla 1,00). f66r, znak říká jen prstenec, ze kterého se bere: nerozhodnuto (kontrola neprošla). f49v: nerozhodnuto pro obě rodiny (kontrola neprošla)."
-vysledek = "f66r geo (1408 členů): rukopis +16,7, přeházený sloupec 17,8 ± 3,0 (p 0,65), rozdané kolo 18,4 (p 0,69); zasazený text 27,8 až 43,5 proti nule 16 až 20. f66r ring (36 členů): rukopis +0,7 proti 3,6 ± 3,5, nesouzeno. f49v geo (384 členů): +6,4 proti 9,9 ± 3,7, nesouzeno. Členství: jen řada má 169 a `p`; žádný prstenec nemá `air` (f49v: 140, 192, 164); na všech čtyřech prstencích jsou `y o s d l` (16 ze 34 znaků sloupce). Dvojice znaků bloku jako sousedé nebo na jednom paprsku v nakreslené poloze: 8 z 15 bloků proti 8,3 (p 0,70) a 10,0 na rozdaném kole (p 0,98). Po prohlédnutí: znak řady pod nápisem bloku na prstenci 1: +16,7 proti nápisům rozdaným mezi bloky 8,0 ± 5,2 (p 0,051), proti přeházeným znakům p 0,21."
+verdikt = "f66r, znak staví prstenec, který ho má, a řádek se píše z paprsku: ne (kontrola prošla, síla 1,00). f66r, znak říká jen prstenec, ze kterého se bere: nerozhodnuto (kontrola neprošla). f49v: nerozhodnuto pro obě rodiny (kontrola neprošla). Nápis bloku jako místo na prstenci 1 (hypotéza z lomu, test s kontrolou): ne (kontrola prošla, síla 1,00)."
+vysledek = "f66r geo (1408 členů): rukopis +16,7, přeházený sloupec 17,8 ± 3,0 (p 0,65), rozdané kolo 18,4 (p 0,69); zasazený text 27,8 až 43,5 proti nule 16 až 20. f66r ring (36 členů): rukopis +0,7 proti 3,6 ± 3,5, nesouzeno. f49v geo (384 členů): +6,4 proti 9,9 ± 3,7, nesouzeno. Členství: jen řada má 169 a `p`; žádný prstenec nemá `air` (f49v: 140, 192, 164); na všech čtyřech prstencích jsou `y o s d l` (16 ze 34 znaků sloupce). Dvojice znaků bloku jako sousedé nebo na jednom paprsku v nakreslené poloze: 8 z 15 bloků proti 8,3 (p 0,70) a 10,0 na rozdaném kole (p 0,98). Po prohlédnutí: znak řady pod nápisem bloku na prstenci 1: +16,7 proti nápisům rozdaným mezi bloky 8,0 ± 5,2 (p 0,051), proti přeházeným znakům p 0,21. Test s kontrolou (co místo přidá nad položku, která nápis nese): rukopis +12,9, nápisy rozdané mezi bloky 7,6 ± 4,7 (p 0,15), prstence 3 a 4 rozdané kolem stojícího prstence 1 10,2 (p 0,26); zasazená poloha 29 až 67, zasazená shoda písmen −4,6 až +7,0."
 fakta = ["I399"]
-soubory = ["table_run.txt", "f66r_geo_run.txt", "f66r_ring_run.txt", "f49v_geo_run.txt", "f49v_ring_run.txt", "f66r_geo_show.txt", "f66r_ring_show.txt", "f49v_geo_show.txt", "block_word_run.txt"]
+soubory = ["table_run.txt", "f66r_geo_run.txt", "f66r_ring_run.txt", "f49v_geo_run.txt", "f49v_ring_run.txt", "f66r_geo_show.txt", "f66r_ring_show.txt", "f49v_geo_show.txt", "block_word_run.txt", "block_word_test_run.txt", "block_word_test_show.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree sloupec_1124b), 24. 11. 2026"
 ```
@@ -173,6 +173,44 @@ Co by to rozhodlo: zasazený text, kde blok bere z okolí položky svého nápis
 
 Druhá hypotéza z lomu (nezkoušená): znaky, u kterých členství nezužuje (`y o s d l`), nejsou volba prstence, ale něco na řadě (kterou kopii, kterou čtvrtinu); volbu prstence nesou jen `sh x e t f r` a číselné znaky. Test jen na těch 17 znacích má 17 jednotek a na f66r samotném sílu mít nebude.
 
+## 6. Nápis bloku jako místo na prstenci 1, s kontrolou (`block_word_test_run.txt`, `block_word_test_show.txt`)
+
+Hypotéza z oddílu 5 (subagentky): nápis na okraji jmenuje místo prstence 1 (položku, která nápis nebo jeho nejdelší kus nese), řada se pootočí kopií znaku bloku pod to místo a řádky bloku se píšou z paprsku ± jedno místo řady.
+
+**Míra odděluje polohu od shody písmen.** Na řádek: slova, která jdou z položek po ruce v tom místě, minus slova, která jdou už ze samotné položky prstence 1 na paprsku (ta nese shodu písmen nápisu s řádky). Z rozdílu „vlastní stav minus ostatní“, nejlepší z 32 členů (první nebo poslední znak bloku; první nebo nejbližší výskyt; stav nesený nebo ne; paprsek nebo ± 1; řada se píše nebo ne).
+
+**Nuly** (nejlepší člen týmž kódem): nápisy rozdané mezi 15 bloků (300×); kolo, kde prstenec 1 a řada stojí, jak jsou nakreslené, a prstence 3 a 4 jsou rozdané `matched` (100×): položka nápisu zůstane a dává stejná písmena, sousedé ne.
+
+**Kontrola, registrovaná před během, prošla celá:**
+
+| zasazený text (podíl 0,3) | hodnota | nápisy rozdané | kolo s rozdanými 3, 4 | registrováno | vyšlo |
+|---|---|---|---|---|---|
+| poloha, člen řádkový (10 textů) | 33,0 až 67,1 | 9,2 až 15,4; p 0,003 až 0,007 | 17,6 až 35,0; p 0,010 až 0,030 | do 3. místa a p max ≤ 0,05 v ≥ 0,8 | 20 z 20 a 19 z 20 (oba členové) |
+| poloha, člen nesený (10) | 29,0 až 57,4 | 8,3 až 12,7; p 0,003 až 0,007 | 13,8 až 29,0; p 0,010 až 0,089 | | |
+| jen shoda písmen (10): slova z kusů položek, které nápis nesou, bez sousedů | −4,6 až +7,0 | p 0,59 až 0,99 | p 0,089 až 0,85 | p max ≤ 0,05 v ≤ 0,2 | 0 z 10 |
+| poloha z nápisů rozdaných mezi bloky (5) | 9,4 až 21,8 | p 0,15 až 0,55 | p 0,010 až 0,72 | p max ≤ 0,05 v ≤ 0,2 | 0 z 5 |
+
+**Rukopis: +12,9** (týž člen jako v oddíle 2). Nápisy rozdané mezi bloky 7,6 ± 4,7, **p 0,15**; kolo s rozdanými prstenci 3 a 4 10,2, **p 0,26**. **Verdikt: ne**, při síle 1,00 (zasazená poloha podílu 0,3 dává 29 až 67).
+
+**Ukázka** (nejlepší člen; „jen se sousedy“ = slovo nejde z položky nápisu, jde až s položkami kolem):
+
+| řádek | blok | položka nápisu | řada, paprsek | jen se sousedy | nejde |
+|---|---|---|---|---|---|
+| `f66r.50` | `rary` | r1 `daram` | +8,7°, 215,8° | `oteedy` | ostatních osm |
+| `.51` | | | | `qokeedar okal okedy qokeedy qokal okedy` | `sair shekey qokshd` |
+| `.52` | `sals` | r1 `dkals` | +37,5°, 137,6° | `ykshedy chady cheeo okchody chekeey chedy` | `cthdy qokees chckhy` |
+| `.53` | | | | `shdy chdy chedy ykady` | `qotedy qotedal chcpheor dar qotey kolar` |
+| `.54` | `qor` | r1 `qokar` | +19,8°, 226,9° | sedm slov; `qokar` z položky samotné | – |
+| `.55` | | | | `ykeeody okeody qokeey dyky` | `choekeey chekeody chctho rotaiin` |
+
+Dva bloky, kde to nejde:
+- **`doly`** (`f66r.72`–`.73`, znaky `x t o`; položka r1 `saly`, řada +156,0°, paprsek 316,3°; po ruce r1 `v saly soeos`, řada `v x k`, r3 `daiin otey`, r4 `v l r`): 5 z 20. `.72` jde `oteedy ykeeody ol ld`, nejde `sshedy sheocthy lshedy chokeey chekey chey`; `.73` jde jen `dor`, nejde `ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo`.
+- **`saiin`** (`.74`–`.75`, znaky 195 `l`; položka r1 `saiin`, řada +170,4°, paprsek 301,8°; po ruce r1 `v sher saiin`, řada `e 172 o`, r3 `daiin v`, r4 `o v l`): 5 z 20. `.74` jde jen `daiin`; `.75` jde `sheor ol ar rol`. Nápis `saiin` leží na kole celou položkou a jeho řádky z ní neberou nic.
+
+**Co z toho plyne:**
+- Shoda písmen mezi nápisem a řádky je sama malá: ze samotné položky nápisu jde 0 až 2 slova na blok (10 slov z 289). Náznak p 0,051 z oddílu 5 tedy nebyl ani poloha, ani písmena, a pod mírou s kontrolou zmizel.
+- Bloky se liší tím, kolik jejich slov vůbec jde z NĚJAKÉHO místa kola s nápisy (`qotesy` 16 z 21, `saiin` 5 z 20), ne tím, kam ukazuje jejich nápis.
+
 ## Meze
 
 - Verdikt „ne“ platí pro rodinu, jak je popsaná: po ruce je paprsek nebo paprsek ± jedno místo řady v místě, kam se znak postavil. Širší okna a čtení jinde než u postaveného znaku nejsou.
@@ -182,7 +220,8 @@ Druhá hypotéza z lomu (nezkoušená): znaky, u kterých členství nezužuje (
 - Rozdané kolo: značky `v`, `x`, 169 až 172 zůstávají na místě (`box.wheel.dealt_items`), řada se nerozdává.
 - Zamíchání: f66r geo 80 sloupců a 25 kol na řádek (nejmenší p 0,012 a 0,038), ring 300 a 100, f49v geo 200 a 40.
 - Kontrola „zasazený člen nahoře“ byla po sondě jen na zasazených textech povolena z „nejlepší hodnota“ na „do 5. místa“ (zasazený člen vycházel 1. až 3. z 1408); stojí to v registraci.
-- Oddíl 5 a body (b), (c) tabulky jsou po prohlédnutí a bez zasazeného textu.
+- Oddíl 5 a body (b), (c) tabulky jsou po prohlédnutí a bez zasazeného textu. Oddíl 6 má kontrolu, ale hypotéza i 32 členů vzešly z pohledu na nejlepšího člena na téže stránce.
+- Oddíl 6: místo nápisu je položka prstence 1 s celým nápisem nebo jeho nejdelším kusem (aspoň dva znaky); nápis na prstencích 3 a 4 se nehledá. Druhá nula nechává stát i sousedy na prstenci 1.
 - Sondy jsou ve workbench; `Wheel` (kolo jako hodnota, nakreslené i rozdané, bez instalace do procesu) a dávkové skórování množin po ruce by patřily do `box.wheel`.
 
 ## Příkazy
@@ -197,6 +236,8 @@ PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice.py --page f49v --family 
 PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice.py --page f49v --family ring --plants 10 --null-draws 300 --dealt 100 > results/2026-11-24_column_ring_choice/f49v_ring_run.txt
 PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice.py --page f66r --family geo --dealt 0 --show > results/2026-11-24_column_ring_choice/f66r_geo_show.txt
 PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_word.py > results/2026-11-24_column_ring_choice/block_word_run.txt
+PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_word_test.py --plants 10 --null-draws 300 --dealt 100 > results/2026-11-24_column_ring_choice/block_word_test_run.txt
+PYTHONPATH=$P ~/voynich_venv/bin/python3 $W/ring_choice_word_test.py --dealt 0 --show > results/2026-11-24_column_ring_choice/block_word_test_show.txt
 ```
 
-Časy na jednom jádře x86_64: f66r geo 14 min, f49v geo 5 min, ostatní pod 3 min.
+Časy na jednom jádře x86_64: f66r geo 14 min, nápis bloku s kontrolou 12 min, f49v geo 5 min, ostatní pod 3 min.

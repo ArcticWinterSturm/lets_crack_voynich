@@ -1,0 +1,80 @@
+f66r: best beyond the item of the word +12.90, 1 members at the top; shown: unit=block pair=word_first multi=all bound=free ref=rowsign occ=nearest carry=yes hand=1 row=out 195=172
+
+blocks: word, signs, lines, words that go at the place / from the item of the word alone / words
+  rary    y o           f66r.50-.51    7 /   0 /  18   item r1:daram
+  sals    s sh          f66r.52-.53   10 /   0 /  19   item r1:dkals
+  qor     y d o         f66r.54-.56   13 /   1 /  19   item r1:qokar
+  dary    f @169;       f66r.57-.58   10 /   1 /  20   item r1:daram
+  ykeol   x air         f66r.59-.60    8 /   0 /  18   item r1:okeey
+  saly    d sh          f66r.61-.62    6 /   1 /  18   item r1:saly
+  salf    y f           f66r.63-.64    6 /   1 /  19   item r1:saly
+  fary    f y o         f66r.65-.66    9 /   2 /  17   item r1:karody
+  qotesy  d s           f66r.67-.68   16 /   0 /  21   item r1:otey
+  ykaly   f e @172;     f66r.69-.71   17 /   2 /  30   item r1:okal
+  doly    x t o         f66r.72-.73    5 /   0 /  20   item r1:saly
+  saiin   @195; l       f66r.74-.75    5 /   0 /  20   item r1:saiin
+  qokal   r t           f66r.76-.77   11 /   1 /  19   item r1:qokar
+  qolsa   o x           f66r.78-.79    7 /   1 /  17   item r1:saiin
+  raral   p d           f66r.80-.81    5 /   0 /  14   item r1:daram
+
+lines f66r.50 to .55, then the two blocks that write least (doly, saiin)
+
+f66r.50: the row turned +8.7, ray at 215.8; item of the word: r1:daram
+   to hand: r1:okeey r1:daram r1:qokar r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r4:otodal
+   goes from the item of the word alone: -
+   goes only with its neighbours: oteedy
+   does not: pdaiin opchedy chap chefchy shddy ypches cholpchd okedals
+
+f66r.51: the row turned +8.7, ray at 215.8; item of the word: r1:daram
+   to hand: r1:okeey r1:daram r1:qokar r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r4:otodal
+   goes from the item of the word alone: -
+   goes only with its neighbours: qokeedar okal okedy qokeedy qokal okedy
+   does not: sair shekey qokshd
+
+f66r.52: the row turned +37.5, ray at 137.6; item of the word: r1:dkals
+   to hand: r1:dshdy r1:dkals r1:oty r2:t r2:s r2:@170; r3:chety r3:x r4:l r4:s r4:d
+   goes from the item of the word alone: -
+   goes only with its neighbours: ykshedy chady cheeo okchody chekeey chedy
+   does not: cthdy qokees chckhy
+
+f66r.53: the row turned +37.5, ray at 137.6; item of the word: r1:dkals
+   to hand: r1:dshdy r1:dkals r1:oty r2:t r2:s r2:@170; r3:chety r3:x r4:l r4:s r4:d
+   goes from the item of the word alone: -
+   goes only with its neighbours: shdy chdy chedy ykady
+   does not: qotedy qotedal chcpheor dar qotey kolar
+
+f66r.54: the row turned +19.8, ray at 226.9; item of the word: r1:qokar
+   to hand: r1:daram r1:qokar r1:okal r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r3:@172; r4:otodal r4:sheky
+   goes from the item of the word alone: qokar
+   goes only with its neighbours: qokeeody qokeody qokeody sheky qokeeody okedy kodary
+   does not: -
+
+f66r.55: the row turned +19.8, ray at 226.9; item of the word: r1:qokar
+   to hand: r1:daram r1:qokar r1:okal r2:@171; r2:y r2:e r2:@172; r3:kedar r3:dal r3:@172; r4:otodal r4:sheky
+   goes from the item of the word alone: -
+   goes only with its neighbours: ykeeody okeody qokeey dyky
+   does not: choekeey chekeody chctho rotaiin
+
+f66r.72: the row turned +156.0, ray at 316.3; item of the word: r1:saly
+   to hand: r1:v r1:saly r1:soeos r2:v r2:x r2:k r3:daiin r3:otey r4:v r4:l r4:r
+   goes from the item of the word alone: -
+   goes only with its neighbours: oteedy ykeeody ol ld
+   does not: sshedy sheocthy lshedy chokeey chekey chey
+
+f66r.73: the row turned +156.0, ray at 316.3; item of the word: r1:saly
+   to hand: r1:v r1:saly r1:soeos r2:v r2:x r2:k r3:daiin r3:otey r4:v r4:l r4:r
+   goes from the item of the word alone: -
+   goes only with its neighbours: dor
+   does not: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo
+
+f66r.74: the row turned +170.4, ray at 301.8; item of the word: r1:saiin
+   to hand: r1:v r1:sher r1:saiin r2:e r2:@172; r2:o r3:daiin r3:v r4:o r4:v r4:l
+   goes from the item of the word alone: -
+   goes only with its neighbours: daiin
+   does not: ydaiin shedy otchedy oteochey tolchedy lsheody qoky otam
+
+f66r.75: the row turned +170.4, ray at 301.8; item of the word: r1:saiin
+   to hand: r1:v r1:sher r1:saiin r2:e r2:@172; r2:o r3:daiin r3:v r4:o r4:v r4:l
+   goes from the item of the word alone: -
+   goes only with its neighbours: sheor ol ar rol
+   does not: tcheo oteody lpchees alkey otey ltsholy shecthy
