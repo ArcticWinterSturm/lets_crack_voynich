@@ -1,0 +1,45 @@
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+POST HOC (after the look at walk_run.txt): no registration, no planted text, no verdict
+
+1  f66r: the 16 pairs with a step of 1 or 2, by the items of the two sets
+    6  {39:qokar} -> {5:okees 12:okey 37:okeey 40:okal 41:okal}  step +1
+    5  {5:okees 12:okey 37:okeey 40:okal 41:okal} -> {39:qokar}  step -1
+    2  {39:qokar} -> {38:daram}  step -1
+    2  {38:daram} -> {5:okees 12:okey 37:okeey 40:okal 41:okal}  step -1
+    1  {38:daram} -> {39:qokar}  step +1
+
+2  f66r: 130 of 287 words have an item; the items by the words that may start from them
+   39:qokar 44, 49:sher 32, 5:okees 16, 12:okey 16, 37:okeey 16, 40:okal 16
+3  the 5 neighbouring items touched by the most words: places 35 to 39 (v r okeey daram qokar), 65 of 130 words
+     on N1: 63.8 +- 11.2 words, p 0.375
+     on N2: 65.0 +- 12.3 words, p 0.363
+
+2  f80r: 232 of 436 words have an item; the items by the words that may start from them
+   39:qokar 109, 49:sher 48, 5:okees 21, 12:okey 21, 37:okeey 21, 40:okal 21
+3  the 5 neighbouring items touched by the most words: places 35 to 39 (v r okeey daram qokar), 134 of 232 words
+     on N1: 137.5 +- 17.4 words, p 0.511
+     on N2: 139.9 +- 19.9 words, p 0.505
+
+2  f85r1: 150 of 343 words have an item; the items by the words that may start from them
+   39:qokar 43, 25:otey 33, 28:oty 33, 5:okees 19, 12:okey 19, 37:okeey 19
+3  the 5 neighbouring items touched by the most words: places 35 to 39 (v r okeey daram qokar), 69 of 150 words
+     on N1: 71.0 +- 13.7 words, p 0.461
+     on N2: 72.1 +- 13.6 words, p 0.509
+
+2  f85r2: 45 of 108 words have an item; the items by the words that may start from them
+   39:qokar 20, 49:sher 10, 25:otey 5, 28:oty 5, 2:soeos 3, 8:soefchees 3
+3  the 5 neighbouring items touched by the most words: places 35 to 39 (v r okeey daram qokar), 22 of 45 words
+     on N1: 24.6 +- 3.3 words, p 0.842
+     on N2: 25.4 +- 4.2 words, p 0.812
+
+2  f58r: 145 of 373 words have an item; the items by the words that may start from them
+   25:otey 32, 28:oty 32, 39:qokar 28, 33:dal 22, 21:yty 16, 5:okees 15
+3  the 5 neighbouring items touched by the most words: places 21 to 25 (yty s y daiir otey), 49 of 145 words
+     on N1: 60.4 +- 11.0 words, p 0.900
+     on N2: 62.4 +- 11.0 words, p 0.910
+
+2  f49v: 22 of 132 words have an item; the items by the words that may start from them
+   39:qokar 10, 46:dydas 3, 5:okees 2, 12:okey 2, 37:okeey 2, 40:okal 2
+3  the 5 neighbouring items touched by the most words: places 35 to 39 (v r okeey daram qokar), 13 of 22 words
+     on N1: 12.8 +- 1.5 words, p 0.543
+     on N2: 12.9 +- 1.4 words, p 0.561

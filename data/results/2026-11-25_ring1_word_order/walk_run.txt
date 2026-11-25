@@ -1,0 +1,167 @@
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family module: order_common.py sha256 e1ea124cf4eab8f08c4fa726e61234f337e21b2e7a4938443f41b975fc5d0e0f
+CONTROL box.control 0.1: ring1_word_order f66r
+registered 2026-11-25T02:29:52Z before any measurement; rule sha256 cfc76928a83c6df36f130b2ff7f6cec239de4b13b85e9cde04f696c6fd2f55bc
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "b510db97051c168807ed3fe68cfeb4943718f43dbca20f4f503185ab62e0c591",
+ "name": "ring1_word_order f66r",
+ "plant": null,
+ "rule": {
+  "changes": "nothing of the manuscript was measured by this code before. A probe with --only-plants ran first (P1 found in 20 of 20, P2 in 0 of 20, the walk at a half in 18, at a third in 6, at a fifth in 3 of 20); after it only the printed lines of the gate were extended to name every weaker walk",
+  "checks": [
+   {
+    "candidates": "P1 walk",
+    "condition": "p max <= 0.01",
+    "name": "walk found",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "P2 jumps",
+    "condition": "p max <= 0.01",
+    "name": "jumps not found",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p max <= 0.01",
+  "power": null,
+  "prediction": "p max is the larger of the tail p against N1 (ring 1 dealt matched) and N2 (its items in a random order). P1 (every word a step of -2 to +2 items) holds in at least 0.9 of the plants, P2 (jumps) in at most 0.1; the walks at a half, a third and a fifth of the words are shown without a check: they say how weak a walk is still seen. The gate, in words: YES when f66r holds (value above both nulls, p max <= 0.01) and at least two of the other pages have their value above the means of both nulls; WEAK when f66r holds and the other pages do not follow; NO when f66r does not hold and the control passed (a NO reaches only as weak a walk as the plants show is seen); UNDECIDED when the control fails. Expected: NO. Most words of f66r start with `qok`, `ok`, `ch`, `sh`, `ot`, `d`; the items of ring 1 that start so are few and scattered, so most pairs share an item (a step of 0) or stand far apart.",
+  "show": [
+   "value",
+   "moved",
+   "zero",
+   "N1 mean",
+   "p N1",
+   "N2 mean",
+   "p N2",
+   "N3 mean",
+   "p N3",
+   "forward",
+   "backward"
+  ]
+ },
+ "script": "order_walk.py",
+ "script sha256": "d5eba4199c906b7aad53e4cb026764ec60ad19c9ff4eb40134c4c1feac852cda",
+ "seed": 1125,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  p max is the larger of the tail p against N1 (ring 1 dealt matched) and N2 (its items in a random order). P1 (every word a step of -2 to +2 items) holds in at least 0.9 of the plants, P2 (jumps) in at most 0.1; the walks at a half, a third and a fifth of the words are shown without a check: they say how weak a walk is still seen. The gate, in words: YES when f66r holds (value above both nulls, p max <= 0.01) and at least two of the other pages have their value above the means of both nulls; WEAK when f66r holds and the other pages do not follow; NO when f66r does not hold and the control passed (a NO reaches only as weak a walk as the plants show is seen); UNDECIDED when the control fails. Expected: NO. Most words of f66r start with `qok`, `ok`, `ch`, `sh`, `ot`, `d`; the items of ring 1 that start so are few and scattered, so most pairs share an item (a step of 0) or stand far apart.
+changes of the tool after an earlier look (known before this run):
+  nothing of the manuscript was measured by this code before. A probe with --only-plants ran first (P1 found in 20 of 20, P2 in 0 of 20, the walk at a half in 18, at a third in 6, at a fifth in 3 of 20); after it only the printed lines of the gate were extended to name every weaker walk
+main variant: ring 1, sets min2, gaps skip; N1 and N2 500 wheels each, N3 200 draws
+  P1 walk: found in 20 of 20; value 0.640 to 0.863, N1 mean 0.151 to 0.328
+  P2 jumps: found in 0 of 20; value 0.097 to 0.232, N1 mean 0.151 to 0.238
+  P3 walk at a half: found in 18 of 20; value 0.341 to 0.500, N1 mean 0.171 to 0.238
+  P3 walk at a third: found in 6 of 20; value 0.240 to 0.362, N1 mean 0.167 to 0.261
+  P3 walk at a fifth: found in 3 of 20; value 0.183 to 0.324, N1 mean 0.177 to 0.241
+  f66r: value 0.225 (71 pairs moved, 27 at 0); N1 0.160 +- 0.090 p 0.279; N2 0.172 +- 0.097 p 0.331; N3 0.222 p 0.458; forward 7 backward 9
+  f80r (zl): value 0.119 (135 pairs moved, 54 at 0); N1 0.139 +- 0.084 p 0.599; N2 0.168 +- 0.117 p 0.667; N3 0.152 p 0.975; forward 6 backward 10
+  f85r1 (remotefox): value 0.152 (92 pairs moved, 24 at 0); N1 0.174 +- 0.083 p 0.601; N2 0.188 +- 0.083 p 0.663; N3 0.147 p 0.443; forward 9 backward 5
+  f85r2 (zl): value 0.053 (19 pairs moved, 7 at 0); N1 0.096 +- 0.115 p 0.665; N2 0.137 +- 0.143 p 0.778; N3 0.041 p 0.662; forward 0 backward 1
+  f58r (remotefox): value 0.045 (88 pairs moved, 16 at 0); N1 0.183 +- 0.079 p 0.972; N2 0.187 +- 0.082 p 0.988; N3 0.065 p 0.905; forward 2 backward 2
+  f49v (remotefox): value 0.000 (2 pairs moved, 2 at 0); N1 0.112 +- 0.213 p 1.000; N2 0.117 +- 0.226 p 1.000; N3 0.000 p 1.000; forward 0 backward 0
+
+==============================================================================================================
+CONTROL TABLE (ring1_word_order f66r): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                      moved                       zero                    N1 mean                       p N1                    N2 mean                       p N2                    N3 mean                       p N3                    forward                   backward
+  P1 walk                         20     0.7667 [0.6395 0.8627]           101 [79.000 118]     47.000 [40.000 59.000]     0.2293 [0.1506 0.3277]     0.0020 [0.0020 0.0020]     0.2173 [0.1201 0.3100]     0.0020 [0.0020 0.0020]     0.6404 [0.5014 0.7058]     0.0050 [0.0050 0.1343]     38.000 [24.000 48.000]     36.500 [28.000 49.000]
+  P2 jumps                        20     0.1614 [0.0972 0.2318]              141 [126 160]       9.000 [4.000 16.000]     0.1991 [0.1509 0.2382]     0.8533 [0.3693 0.9840]     0.2079 [0.1616 0.2580]     0.8832 [0.4072 0.9920]     0.1686 [0.1048 0.2204]     0.5348 [0.0249 0.9652]      10.500 [5.000 17.000]      10.500 [6.000 19.000]
+  P3 walk at a half               20     0.4000 [0.3415 0.5000]              128 [110 143]     25.000 [14.000 33.000]     0.2046 [0.1706 0.2384]     0.0020 [0.0020 0.0180]     0.2101 [0.1691 0.2285]     0.0020 [0.0020 0.0200]     0.2563 [0.2086 0.3274]     0.0050 [0.0050 0.0050]     26.500 [18.000 34.000]     26.000 [17.000 32.000]
+  P3 walk at a third              20     0.2998 [0.2397 0.3622]              134 [118 150]     19.000 [14.000 30.000]     0.1937 [0.1666 0.2612]     0.0170 [0.0020 0.2335]     0.1993 [0.1662 0.2553]     0.0210 [0.0020 0.3493]     0.2083 [0.1520 0.2511]     0.0050 [0.0050 0.0249]     18.500 [13.000 32.000]     21.500 [11.000 26.000]
+  P3 walk at a fifth              20     0.2408 [0.1831 0.3243]              134 [130 148]      13.500 [9.000 20.000]     0.1951 [0.1775 0.2407]     0.1647 [0.0020 0.7665]     0.2059 [0.1764 0.2474]     0.2216 [0.0020 0.7964]     0.1855 [0.1591 0.2757]     0.0199 [0.0050 0.7960]     16.500 [10.000 30.000]     17.000 [12.000 22.000]
+  f66r                             1                     0.2254                     71.000                     27.000                     0.1599                     0.2794                     0.1720                     0.3313                     0.2224                     0.4577                      7.000                      9.000
+  f80r (beside)                    1                     0.1185                        135                     54.000                     0.1395                     0.5988                     0.1679                     0.6667                     0.1521                     0.9751                      6.000                     10.000
+  f85r1 (beside)                   1                     0.1522                     92.000                     24.000                     0.1744                     0.6008                     0.1877                     0.6627                     0.1470                     0.4428                      9.000                      5.000
+  f85r2 (beside)                   1                     0.0526                     19.000                      7.000                     0.0959                     0.6647                     0.1375                     0.7784                     0.0412                     0.6617                     0.0000                      1.000
+  f58r (beside)                    1                     0.0455                     88.000                     16.000                     0.1826                     0.9721                     0.1872                     0.9880                     0.0650                     0.9055                      2.000                      2.000
+  f49v (beside)                    1                     0.0000                      2.000                      2.000                     0.1120                      1.000                     0.1170                      1.000                     0.0000                      1.000                     0.0000                     0.0000
+
+CHECKS (fixed in the registration)
+  walk found p max <= 0.01 over P1 walk (at least 0.9): 20 of 20 satisfy it  -> pass
+  jumps not found p max <= 0.01 over P2 jumps (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p max <= 0.01 per unit)
+  f66r                 value +0.3313  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 cfc76928a83c6df36f130b2ff7f6cec239de4b13b85e9cde04f696c6fd2f55bc, registered 2026-11-25T02:29:52Z; 106 rows, 14 s
+other pages with the value above the means of both nulls: 0 of 5 (none)
+P1 walk is found in 20 of 20 plants
+P3 walk at a half is found in 18 of 20 plants
+P3 walk at a third is found in 6 of 20 plants
+P3 walk at a fifth is found in 3 of 20 plants
+GATE: NO (as far as the plants above are found)
+
+AXES on f66r (beside the main variant, no verdict): value, pairs moved / at 0, the nulls as mean (p)
+  ring 1 min1    skip : 0.673  moved 153 zero 46  N1 0.595 (p 0.172)  N2 0.618 (p 0.212)  N3 0.701 (p 0.851)  forward 61 backward 42
+  ring 1 min1    break: 0.669  moved 121 zero 40  N1 0.596 (p 0.184)  N2 0.618 (p 0.234)  N3 0.696 (p 0.821)  forward 48 backward 33
+  ring 1 min2    skip : 0.225  moved 71 zero 27  N1 0.160 (p 0.279)  N2 0.172 (p 0.331)  N3 0.221 (p 0.502)  forward 7 backward 9
+  ring 1 min2    break: 0.275  moved 40 zero 16  N1 0.179 (p 0.220)  N2 0.180 (p 0.240)  N3 0.238 (p 0.219)  forward 5 backward 6
+  ring 1 min3    skip : 0.714  moved 14 zero 12  N1 0.241 (p 0.186)  N2 0.217 (p 0.152)  N3 0.740 (p 0.796)  forward 5 backward 5
+  ring 1 min3    break: 0.857  moved 7 zero 6  N1 0.265 (p 0.130)  N2 0.245 (p 0.112)  N3 0.840 (p 0.512)  forward 4 backward 2
+  ring 1 longest skip : 0.276  moved 156 zero 43  N1 0.272 (p 0.473)  N2 0.289 (p 0.611)  N3 0.333 (p 1.000)  forward 21 backward 22
+  ring 1 longest break: 0.298  moved 124 zero 37  N1 0.288 (p 0.437)  N2 0.302 (p 0.509)  N3 0.333 (p 0.886)  forward 18 backward 19
+  ring 3 min2    skip : 0.206  moved 68 zero 16  N1 0.175 (p 0.257)  N2 0.220 (p 0.545)  N3 0.155 (p 0.030)  forward 6 backward 8
+
+STEPS, main variant: pairs per signed step (+ along the order of reading); N1 and N2 the mean per wheel
+  step              -3      -2      -1       0      +1      +2      +3   beyond
+  f66r             0.0     0.0     9.0    27.0     7.0     0.0     0.0     55.0
+    on N1          2.0     2.1     3.3    27.0     3.4     2.5     2.1     55.6
+    on N2          2.3     2.8     3.2    27.0     3.2     3.0     2.4     54.1
+  P1 walk 0        3.0    13.0    20.0    41.0    37.0     8.0     4.0     25.0
+    on N1          3.7     4.8     6.8    41.0     7.5     5.1     3.9     78.2
+    on N2          4.2     5.0     6.0    41.0     6.9     5.7     4.6     77.5
+
+LINES of f66r: word -> the items of ring 1 it may start from (place:item) -> step from the word before
+  f66r.54
+    qokeeody     -> 39:qokar                                     -> start
+    qokeody      -> 39:qokar                                     -> +0
+    qokeody      -> 39:qokar                                     -> +0
+    qokar        -> 39:qokar                                     -> +0
+    sheky        -> 49:sher                                      -> +10
+    qokeeody     -> 39:qokar                                     -> -10
+    okedy        -> 5:okees 12:okey 37:okeey 40:okal 41:okal     -> +1
+    kodary       -> no item
+  f66r.55
+    ykeeody      -> no item
+    choekeey     -> no item
+    okeody       -> 5:okees 12:okey 37:okeey 40:okal 41:okal     -> start
+    chekeody     -> no item
+    qokeey       -> 39:qokar                                     -> -1
+    dyky         -> 46:dydas                                     -> +7
+    chctho       -> no item
+    rotaiin      -> no item
+
+LINES of P1 walk 0: word -> the items of ring 1 it may start from (place:item) -> step from the word before
+  P1 walk 0.0
+    yts          -> 21:yty                                       -> start
+    ytyar        -> 21:yty                                       -> +0
+    ym           -> no item
+    yl           -> no item
+    yty          -> 21:yty                                       -> +0
+    yt           -> 21:yty                                       -> +0
+    yo           -> no item
+    otv          -> 25:otey 28:oty                               -> +4
+    yd           -> no item
+  P1 walk 0.1
+    daiirk       -> 24:daiir                                     -> start
+    sm           -> no item
+    daiirr       -> 24:daiir                                     -> +0
+    yl           -> no item
+    sar          -> 19:sar                                       -> -5
+    ddy          -> 20:ddal                                      -> +1
+    sd           -> no item
+    sy           -> no item
+    yas          -> no item
