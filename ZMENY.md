@@ -6,6 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 25. 11. 2026
 
+- 01:53 · **Celý postup s kolem jako šifra (pisatel i čtenář, bez niti, kus položky počtem znaků): postupy, které čtou položku jednoho kruhu podle znaku jiného kruhu, jsou křehké vůči překreslení; na f66r nesouzeno.** Při nezávislém posunu položek o desetinu místa řady se změní 0,18 až 0,42 slov, při půl místa 0,63 až 0,96. Celá položka jako konec není jednoznačná (0,55), počet znaků řady pod položkou ano (0,88). `f66r.54` napíše 13 nastavení, všechna se stanovištěm na `r` čtvrté čtvrtiny. Zkouška f66r proti rozdanému kolu neprošla kontrolou (60 slov z 289 proti 55,2 ± 1,9); postupy s počítáním po pásu znaků jen sonda. Mez: obkreslený kruh má chybu svázanou, ne nezávislou. → `data/results/2026-11-25_thread_beak_flow/`, FAKTA I402
 - 01:48 · **Nápis na okraji f66r není to, co kolo vydá při nastavení podle znaků svého bloku: ne, kontrola prošla.** Nejlepší z 4,7 milionu členů (znaky bloku staví prstence a nit, nápis se opíše z nejvýš tří kusů pod nití) napíše 2 nápisy z 15 proti 1,13 ± 0,34 u nul; zasazený člen 13 z 15. Ty dva jsou `saly` a `saiin`, celé položky prstence 1 pod znakem svého bloku bez točení. Znak staví pod nit jednoznakovou značku, nápis chce kus `sal`, `qo`, `dar`. Varianta „kotva na prstenci 1 + znak pod jejím řezem“ (8 z 15, po prohlédnutí, bez zasazené kontroly) nesouzena. → `data/results/2026-11-25_margin_examples/`, FAKTA I401
 
 ## 24. 11. 2026
