@@ -1,0 +1,220 @@
+f66r: 32 lines, 289 words, 15 blocks (his reading)
+family: 1808 tables, 4024 members; dealt wheels 20; pages with dealt words 20
+family module: flow_common.py sha256 547d6cae69b39afe2bda532b920a5e05c0d325a9671d058d248a8cfd11f65dec
+CONTROL box.control 0.1: thread_beak_flow f66r
+registered 2026-11-25T00:36:30Z before any measurement; rule sha256 83348e1de58e1636949b60e164f6ed77fb9a1c2d5230664e68b389379643fd5a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "588fdc4bf4f796e67b74a4c58aadaf694e661abaf8c42d358e5b6d0371d07b80",
+ "name": "thread_beak_flow f66r",
+ "plant": null,
+ "rule": {
+  "changes": "the family and the planted members fixed after flow_show.py was looked at (25 Nov 2026). After a probe of this script with two plants and two dealt wheels, which printed the manuscript row too (60 words, dealt 54 and 54): the check 'rank <= 5' taken out of the checks (the value is the best member of the family, and the words of f66r that fill a planted text are written by other members better than by the planted one; the rank stays in the table), nothing else changed",
+  "checks": [
+   {
+    "candidates": [
+     "plant A",
+     "plant B1 step"
+    ],
+    "condition": "p dealt <= 0.05",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant A on a dealt wheel",
+    "condition": "p dealt <= 0.05",
+    "name": "foreign",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p dealt <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant A",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "the planted members stand above the dealt wheels in at least 0.8 of the planted texts; the plant written on a dealt wheel does not stand. Manuscript: not expected to hold. count_cuts (24 Nov 2026) found the dealt wheel to write f66r.54 and his pages as well as the drawn one, and flow A writes a line of words with one head, which f66r has in one line only.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "p dealt",
+   "block",
+   "p block",
+   "page",
+   "p page",
+   "p words",
+   "rank"
+  ]
+ },
+ "script": "flow_f66r.py",
+ "script sha256": "bff1908aed1ca9ac50b4ed604e35398baf899f0c3ab4070251e2e9af55ec85ae",
+ "seed": 1125,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the planted members stand above the dealt wheels in at least 0.8 of the planted texts; the plant written on a dealt wheel does not stand. Manuscript: not expected to hold. count_cuts (24 Nov 2026) found the dealt wheel to write f66r.54 and his pages as well as the drawn one, and flow A writes a line of words with one head, which f66r has in one line only.
+changes of the tool after an earlier look (known before this run):
+  the family and the planted members fixed after flow_show.py was looked at (25 Nov 2026). After a probe of this script with two plants and two dealt wheels, which printed the manuscript row too (60 words, dealt 54 and 54): the check 'rank <= 5' taken out of the checks (the value is the best member of the family, and the words of f66r that fill a planted text are written by other members better than by the planted one; the rank stays in the table), nothing else changed
+plant A: A tail=r4 dial=r3:18`x` head=firstrow tail_cut=droprow marks=item step=+0
+plant B1 step: B1 tail=r3 dial=r3:18`x` head=first3 tail_cut=lastrow marks=item step=+1
+  plant A 0: value 102  null mean 94.3  null sd 2.43  excess 7.7  p dealt 0.0476  p block 0.19  block 88  p page 0.286  page 67  p words nan  rank 529
+  plant A 1: value 96  null mean 91  null sd 2.67  excess 5.05  p dealt 0.0476  p block 0.19  block 84  p page 0.762  page 62  p words nan  rank 223
+  plant A 2: value 88  null mean 84.9  null sd 2.79  excess 3.1  p dealt 0.238  p block 0.19  block 79  p page 0.524  page 60  p words nan  rank 945
+  plant A 3: value 85  null mean 78.2  null sd 2.31  excess 6.8  p dealt 0.0476  p block 0.0952  block 73  p page 0.0952  page 54  p words nan  rank 610
+  plant A 4: value 112  null mean 109  null sd 1.93  excess 3.35  p dealt 0.0952  p block 0.333  block 99  p page 0.714  page 72  p words nan  rank 139
+  plant A 5: value 105  null mean 102  null sd 2.89  excess 2.85  p dealt 0.238  p block 0.0476  block 96  p page 0.143  page 74  p words nan  rank 82
+  plant B1 step 0: value 94  null mean 80.8  null sd 2.74  excess 13.2  p dealt 0.0476  p block 0.0476  block 74  p page 0.714  page 46  p words nan  rank 1
+  plant B1 step 1: value 111  null mean 86.2  null sd 1.54  excess 24.8  p dealt 0.0476  p block 0.0476  block 87  p page 0.0476  page 56  p words nan  rank 1
+  plant B1 step 2: value 105  null mean 84.2  null sd 1.51  excess 20.8  p dealt 0.0476  p block 0.0476  block 79  p page 0.286  page 52  p words nan  rank 1
+  plant B1 step 3: value 97  null mean 84.2  null sd 1.74  excess 12.8  p dealt 0.0476  p block 0.0476  block 80  p page 0.714  page 51  p words nan  rank 1
+  plant B1 step 4: value 98  null mean 78.9  null sd 2.17  excess 19.1  p dealt 0.0476  p block 0.0476  block 77  p page 0.0476  page 51  p words nan  rank 1
+  plant B1 step 5: value 100  null mean 78.5  null sd 2.35  excess 21.5  p dealt 0.0476  p block 0.0476  block 70  p page 0.143  page 48  p words nan  rank 1
+  plant A on a dealt wheel 0: value 113  null mean 111  null sd 3.21  excess 2.3  p dealt 0.19  p block 0.0476  block 106  p page 0.0952  page 83  p words nan  rank nan
+  plant A on a dealt wheel 1: value 106  null mean 102  null sd 2.35  excess 4.05  p dealt 0.143  p block 0.143  block 97  p page 0.286  page 76  p words nan  rank nan
+  plant A on a dealt wheel 2: value 118  null mean 113  null sd 1.76  excess 4.85  p dealt 0.0476  p block 0.286  block 107  p page 0.0952  page 90  p words nan  rank nan
+  f66r: value 60  null mean 55.2  null sd 1.86  excess 4.75  p dealt 0.0476  p block 0.143  block 50  p page 0.333  page 36  p words 0.762  words mean 60.8  rank nan
+
+==============================================================================================================
+CONTROL TABLE (thread_beak_flow f66r): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                    p dealt                      block                    p block                       page                     p page                    p words                       rank
+  plant A                          6        99.000 [85.000 112]        92.625 [78.200 109]        2.548 [1.927 2.889]     0.0714 [0.0476 0.2381]     86.000 [73.000 99.000]     0.1905 [0.0476 0.3333]     64.500 [54.000 74.000]     0.4048 [0.0952 0.7619]                          -           376 [82.000 945]
+  plant B1 step                    6        99.000 [94.000 111]     82.525 [78.500 86.200]        1.959 [1.508 2.739]     0.0476 [0.0476 0.0476]     78.000 [70.000 87.000]     0.0476 [0.0476 0.0476]     51.000 [46.000 56.000]     0.2143 [0.0476 0.7143]                          -        1.000 [1.000 1.000]
+  plant A on a dealt wheel         3              113 [106 118]              111 [102 113]        2.350 [1.755 3.213]     0.1429 [0.0476 0.1905]           106 [97.000 107]     0.1429 [0.0476 0.2857]     83.000 [76.000 90.000]     0.0952 [0.0952 0.2857]                          -                          -
+  f66r                             1                     60.000                     55.250                      1.860                     0.0476                     50.000                     0.1429                     36.000                     0.3333                     0.7619                          -
+
+CHECKS (fixed in the registration)
+  found      p dealt <= 0.05 over plant A, plant B1 step (at least 0.8): 9 of 12 satisfy it  -> FAIL
+  foreign    p dealt <= 0.05 over plant A on a dealt wheel (at most 0.2): 1 of 3 satisfy it  -> FAIL
+
+POWER: the effect to see = 1.0 x the median excess of 'plant A', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p dealt <= 0.05 per unit)
+  f66r                 value +0.04762  power 0.99, effect seen at power 1.659 = 0.39 of the reference  -> holds (p dealt <= 0.05)
+  VERDICT: control failed (checks failed: found, foreign; the units' words are not a verdict)
+  rule sha256 83348e1de58e1636949b60e164f6ed77fb9a1c2d5230664e68b389379643fd5a, registered 2026-11-25T00:36:30Z; 16 rows, 383 s
+
+== the best member with one state per line: B1 tail=r3 dial=r4:14`x` head=firstrow tail_cut=lastrow marks=item step=-1 ==
+   60 of 289 words with one state per line
+line  sign  block   n/words  best states (sign of the row under which the flow stands)   written | not written
+  1   y     rary    1/9    d q1, 169v q2                                pdaiin | oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  2   o     rary    2/9    r q3                                         okal qokal | sair shekey qokeedar okedy qokeedy okedy qokshd
+  3   s     sals    0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  4   (sh)  sals    1/10   o q1, d q1, r q1, k q1, t q1, s q1 (+29)     dar | shdy qotedy chdy chedy qotedal chcpheor ykady qotey kolar
+  5   y     qor     1/8    o q1, l q1, d q1, r q1, v q1, x q1 (+46)     qokar | qokeeody qokeody qokeody sheky qokeeody okedy kodary
+  6   d     qor     0/8    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  7   o     qor     1/3    t q2, s q2, d q3, r q3, x q3, e q4           okaiin | dsheol sheodaiin
+  8   f     dary    1/10   s q2, 172 q2, d q3, v q3, x q3, v q4 (+2)    dol | tocpheey kaody qokeody qokshy qopaiin dair yko das okyd
+  9   169   dary    3/10   169v q1, 170 q3                              shky dar okeey | dsholdaiir dalky qoky shekair choty shdy ykol
+ 10   x     ykeol   1/9    t q1, s q1, 172 q2                           sheod | qocheky shcthy dalal shedy chetar shokaiir chckhey dard
+ 11   air   ykeol   1/9    e q2, 172 q2, v q3, m q3                     shor | sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+ 12   d     saly    2/9    l q1                                         qokchey daiin | qokaiir cheky daly dalshedy chedy lkarol okedy
+ 13   (sh)  saly    5/9    x q4                                         ol daiir sh y daiin | cheeky chky axor akar
+ 14   y     salf    1/9    l q1, d q1, x q1, 169v q1, e q1, l q2 (+28)  dar | pchof sholfosdaiin qotar otalor fchedys chedy odair ofaram
+ 15   f     salf    2/10   l q1, v q3, 171 q3, y q3, 170 q4             sheol l | dalcheeeky dairody chekchy shed ykesho lor sheor cheal
+ 16   f     fary    1/10   f q1, d q2, k q3, 169v q3, s q3, 170 q3      okar | dorshedy shedy kcheody chxar daly fchdar cheor aly ry
+ 17   y     fary    3/7    t q1, e q1, y q2                             dal al shes | shor shckheody shedy qokor
+ 18   d     qotesy  0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+ 19   s     qotesy  5/12   l q2, r q3, 169v q3, 170 q3                  ol daiin daiin dal shy | sair dol cheody dairaly dairal dolar dor
+ 20   f     ykaly   3/9    169v q2, t q2                                oky ol okees | tosheo qokaldy kcheeky qoky dary oly
+ 21   c     ykaly   2/11   171 q2                                       sheol shol | todeeey keody chdy keody shedy shekeefy chdy kedy daly
+ 22   172   ykaly   2/10   l q1, s q2                                   dal shol | raiir cheol kal sheody chcthedy qokeody chody kechody
+ 23   x     doly    2/10   x q2, f q4                                   ol ld | sshedy oteedy ykeeody sheocthy lshedy chokeey chekey chey
+ 24   t     doly    3/10   x q3                                         qoky shey dor | ysheeod qoteeod qotol chckhedy dcheol cheky cheo
+ 25   195   saiin   2/9    f q3, 170 q3, 169v q4                        qoky daiin | ydaiin shedy otchedy oteochey tolchedy lsheody otam
+ 26   l     saiin   4/11   y q2                                         ol ar otey rol | tcheo sheor oteody lpchees alkey ltsholy shecthy
+ 27   r     qokal   2/9    d q1, l q2, m q2                             daiin sheol | qocthedy qokedy lchey qokaly shcthy qotal otchdy
+ 28   t     qokal   2/10   o q1, r q1, y q1                             qokey ar | olkeol qokal cheoky ykchdy chody sheody qoky ldy
+ 29   o     qolsa   2/9    x q1, t q1, m q2, l q3                       dor aiin | sheeol lshedy lchedy cheedy shekol dalol lodaiin
+ 30   x     qolsa   2/8    k q2                                         sheol ldaiin | oteey okalchedy pchedy kody qotchedy cphedy
+ 31   p     raral   3/9    t q1, y q1                                   daiin shey raiin | qoteoly sheedy shcthy lkeol qokol dkar
+ 32   d     raral   0/5    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | lchey lkeedy chety shekaly shckhar
+   lines whose sign of the column is the sign of one of the best states: 5 of 32 (a description, not a test)
+
+== the best member with one state per block: B1 tail=r3 dial=r4:1`v` head=firstrow tail_cut=lastrow marks=item step=+0 ==
+   58 of 289 words with one state per line
+line  sign  block   n/words  best states (sign of the row under which the flow stands)   written | not written
+  1   y     rary    1/9    m q1, r q3, e q3                             pdaiin | oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  2   o     rary    2/9    o q1, s q1, 169v q4                          okal qokal | sair shekey qokeedar okedy qokeedy okedy qokshd
+  3   s     sals    0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  4   (sh)  sals    2/10   172 q3                                       dar qotey | shdy qotedy chdy chedy qotedal chcpheor ykady kolar
+  5   y     qor     1/8    o q1, d q1, r q1, v q1, x q1, k q1 (+45)     qokar | qokeeody qokeody qokeody sheky qokeeody okedy kodary
+  6   d     qor     0/8    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  7   o     qor     1/3    m q1, e q1, o q2, 169v q3                    okaiin | dsheol sheodaiin
+  8   f     dary    1/10   f q1, 170 q1, e q1, o q2, x q3, 169v q3      dol | tocpheey kaody qokeody qokshy qopaiin dair yko das okyd
+  9   169   dary    3/10   m q4                                         shky dar okeey | dsholdaiir dalky qoky shekair choty shdy ykol
+ 10   x     ykeol   1/9    d q4, r q4                                   sheod | qocheky shcthy dalal shedy chetar shokaiir chckhey dard
+ 11   air   ykeol   1/9    171 q1, o q2, f q3                           shor | sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+ 12   d     saly    1/9    l q1, d q1, r q1, v q1, m q1, 169v q1 (+48)  daiin | qokchey qokaiir cheky daly dalshedy chedy lkarol okedy
+ 13   (sh)  saly    5/9    r q1                                         ol daiir sh y daiin | cheeky chky axor akar
+ 14   y     salf    1/9    o q1, l q1, r q1, x q1, k q1, m q1 (+30)     dar | pchof sholfosdaiin qotar otalor fchedys chedy odair ofaram
+ 15   f     salf    2/10   v q1, 170 q1, l q2, d q2, f q3, 171 q3 (+2)  sheol l | dalcheeeky dairody chekchy shed ykesho lor sheor cheal
+ 16   f     fary    1/10   y q1, m q2, 172 q3, v q4, x q4               ry | dorshedy okar shedy kcheody chxar daly fchdar cheor aly
+ 17   y     fary    3/7    f q1, f q3, 169v q3                          dal qokor al | shor shckheody shedy shes
+ 18   d     qotesy  0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+ 19   s     qotesy  6/12   l q3                                         ol daiin daiin dal shy dor | sair dol cheody dairaly dairal dolar
+ 20   f     ykaly   2/9    r q1, v q1, f q1, y q1, 172 q1, l q2 (+14)   ol okees | tosheo qokaldy oky kcheeky qoky dary oly
+ 21   c     ykaly   1/11   r q1, v q1, m q3, f q3, 171 q3, y q3         shol | todeeey keody chdy keody shedy shekeefy chdy sheol kedy daly
+ 22   172   ykaly   3/10   r q1                                         kal dal shol | raiir cheol sheody chcthedy qokeody chody kechody
+ 23   x     doly    2/10   l q2, 170 q2, l q3, t q3, 170 q3, 172 q4     ol chey | sshedy oteedy ykeeody sheocthy ld lshedy chokeey chekey
+ 24   t     doly    2/10   y q1                                         shey dor | ysheeod qoteeod qotol qoky chckhedy dcheol cheky cheo
+ 25   195   saiin   2/9    m q2, 169v q2, r q3, v q3, 171 q4            qoky daiin | ydaiin shedy otchedy oteochey tolchedy lsheody otam
+ 26   l     saiin   3/11   m q1, l q2, d q2, 170 q2, y q2, 172 q4       ol ar otey | tcheo sheor oteody lpchees alkey ltsholy shecthy rol
+ 27   r     qokal   2/9    v q1, f q3, 171 q3, 169v q4                  daiin sheol | qocthedy qokedy lchey qokaly shcthy qotal otchdy
+ 28   t     qokal   2/10   o q1, m q2                                   ar qokal | qokey olkeol cheoky ykchdy chody sheody qoky ldy
+ 29   o     qolsa   2/9    s q1, y q1, d q4, r q4, k q4, f q4           dor aiin | sheeol lshedy lchedy cheedy shekol dalol lodaiin
+ 30   x     qolsa   2/8    y q3                                         sheol ldaiin | oteey okalchedy pchedy kody qotchedy cphedy
+ 31   p     raral   3/9    v q4                                         daiin shey raiin | qoteoly sheedy shcthy lkeol qokol dkar
+ 32   d     raral   0/5    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | lchey lkeedy chety shekaly shckhar
+   lines whose sign of the column is the sign of one of the best states: 9 of 32 (a description, not a test)
+
+== flow A of f66r.54 (dial x of ring 3, firstrow + droprow): A tail=r4 dial=r3:18`x` head=firstrow tail_cut=droprow marks=item step=+0 ==
+   29 of 289 words with one state per line
+line  sign  block   n/words  best states (sign of the row under which the flow stands)   written | not written
+  1   y     rary    0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  2   o     rary    1/9    f q1, r q4, v q4, k q4                       okal | sair shekey qokeedar okedy qokeedy qokal okedy qokshd
+  3   s     sals    0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  4   (sh)  sals    1/10   y q1, e q1, r q2, k q2, m q2, t q2 (+18)     dar | shdy qotedy chdy chedy qotedal chcpheor ykady qotey kolar
+  5   y     qor     5/8    r q4                                         qokeeody qokeody qokeody qokar qokeeody | sheky okedy kodary
+  6   d     qor     1/8    f q1, 170 q4                                 okeody | ykeeody choekeey chekeody qokeey dyky chctho rotaiin
+  7   o     qor     0/3    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | dsheol okaiin sheodaiin
+  8   f     dary    1/10   r q4                                         qokeody | tocpheey dol kaody qokshy qopaiin dair yko das okyd
+  9   169   dary    1/10   y q1, e q1, d q2, r q2, k q2, m q2 (+24)     dar | dsholdaiir dalky shky qoky shekair choty okeey shdy ykol
+ 10   x     ykeol   0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+ 11   air   ykeol   1/9    e q4                                         sheodal | shor sholdy qokchedy qopchy qoty chedaiir chees kardy
+ 12   d     saly    0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+ 13   (sh)  saly    1/9    y q1, d q2, r q2, 169v q2, t q2, 170 q2 (+7) y | ol cheeky daiir chky axor akar sh daiin
+ 14   y     salf    1/9    y q1, e q1, r q2, k q2, m q2, t q2 (+18)     dar | pchof sholfosdaiin qotar otalor fchedys chedy odair ofaram
+ 15   f     salf    1/10   s q1, f q4                                   l | dalcheeeky sheol dairody chekchy shed ykesho lor sheor cheal
+ 16   f     fary    1/10   o q2                                         ry | dorshedy okar shedy kcheody chxar daly fchdar cheor aly
+ 17   y     fary    2/7    169v q1, r q2, k q2, t q2, s q2, 172 q2 (+7) dal al | shor shckheody shedy qokor shes
+ 18   d     qotesy  1/9    f q1                                         okeody | psheody cfhol shofol qokaldy ytarody shedy shedy dair
+ 19   s     qotesy  1/12   169v q1, y q1, e q1, d q2, r q2, k q2 (+19)  dal | sair ol daiin daiin dol cheody dairaly dairal dolar shy dor
+ 20   f     ykaly   1/9    m q1, f q1, 171 q1, 172 q1, v q2, 171 q2 (+5) okees | tosheo qokaldy oky ol kcheeky qoky dary oly
+ 21   c     ykaly   2/11   t q3                                         keody keody | todeeey chdy shedy shekeefy chdy sheol shol kedy daly
+ 22   172   ykaly   1/10   169v q1, y q1, e q1, r q2, k q2, m q2 (+22)  dal | raiir cheol kal sheody chcthedy shol qokeody chody kechody
+ 23   x     doly    0/10   o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+ 24   t     doly    1/10   d q4, r q4, e q4                             qoky | ysheeod qoteeod qotol chckhedy shey dcheol cheky cheo dor
+ 25   195   saiin   1/9    d q4, r q4                                   qoky | ydaiin shedy otchedy oteochey tolchedy lsheody daiin otam
+ 26   l     saiin   1/11   k q1, 169v q1, y q1, e q1, r q2, t q2 (+11)  ar | tcheo sheor oteody lpchees ol alkey otey ltsholy shecthy rol
+ 27   r     qokal   0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+ 28   t     qokal   2/10   r q4                                         qokal qoky | qokey ar olkeol cheoky ykchdy chody sheody ldy
+ 29   o     qolsa   0/9    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+ 30   x     qolsa   0/8    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+ 31   p     raral   1/9    l q3, e q4                                   dkar | daiin shey qoteoly raiin sheedy shcthy lkeol qokol
+ 32   d     raral   0/5    o q1, l q1, d q1, r q1, v q1, x q1 (+62)      | lchey lkeedy chety shekaly shckhar
+   lines whose sign of the column is the sign of one of the best states: 5 of 32 (a description, not a test)

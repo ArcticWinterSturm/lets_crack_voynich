@@ -1,0 +1,198 @@
+strips: ring 1 134 signs, ring 3 82 signs, ring 4 54 signs
+
+== flow C (one letter a word; head set for the stretch, tail by count) ==
+ring 3: back median 0.833, best 1.000 from `deeodal` sign 1 (key row)
+    the 17 tails: deeodal eeodal eodal odal dal al vo o tchor chor or r sh kedar edar dar ar
+    tails written by more than one letter, in how many of the settings: y 20, aiin 17, s 16, al 14, ey 12, d 11, l 10, o 9, daiin 7, dal 4
+ring 4: back median 0.743, best 1.000 from `teodar` sign 4 (key row)
+    the 17 tails: dar ar otodal todal odal dal al sheky eky ky y oteeody teeody eeody eody ody dy
+    tails written by more than one letter, in how many of the settings: l 30, y 29, s 26, d 15, r 4, ar 1
+
+== flow D (two letters a word; head by count on ring 1, tail by count on ring 3 or 4) ==
+key row: 18224 settings; back median 0.582, p90 0.783, max 0.979, >= 0.95: 49
+    words of the book among what a setting writes: median 0.264, p90 0.373, max 0.596
+key random1: 18224 settings; back median 0.579, p90 0.787, max 0.986, >= 0.95: 65
+    words of the book among what a setting writes: median 0.265, p90 0.375, max 0.688
+
+the enciphered Latin in the shape of f66r, 10 lines (f66r itself: show_run.txt)
+
+D, key row: tail ring 4, mark of ring 1 `dkals` sign 4, mark of ring 4 `teodar` sign 5; back 0.834, of the book 0.396
+  the 17 heads: dkals o ot oty p pch pchch pchchy a r o op opaiin d dal k kar
+  the 17 tails: ar otodal todal odal dal al sheky eky ky y oteeody teeody eeody eody ody dy y
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelimancianecincantacionescarmennecbenesonanthecethuiusmodisecundumracionenifideirestamenfh
+    karky kdy dar opody ky rky dalody poteeody kary
+    kar pdy dkalsal peody otky karody opar ooteeody dkalsteeody
+    otky dkalsteeody opaiinteeody pody ky peody oy oal pchchyky
+    reeody daleeody pcheky atodal karoteeody opdal otsheky peeody oar optodal
+    aar opdal ottodal py aoteeody dkalsteeody otky dkalsteeody
+    ptodal ateeody otar opdy dkalstodal aeeody opdal daltodal
+    dkalseody odal opteeody
+    ptodal odal opdal daleeody opar opdy pchchydal otdal keky karky
+    karody oeeody otyky daldal oty opodal karoteeody dar otky opaiinteeody
+    pteeody aal aodal pky ddal daldy dkalsoteeody pteeody pcheky
+
+D, key row book: tail ring 3, mark of ring 1 `daram` sign 1, mark of ring 3 `vo` sign 2; back 0.351, of the book 0.596
+  the 17 heads: d dar daram q qo qok qokar o ok okal o ok okal d o l sh
+  the 17 tails: o tchor chor or r sh kedar edar dar ar dal al @172; daiin aiin aiin otal
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelimancianecincantacionescarmennecbenesonanthecethuiusmodisecundumracionenifideirestamenfh
+    shdar laiin do okaiin lotal okaldar oaiin qodal shar
+    lo qoaiin dsh qodaiin daramdar shaiin oko odal dal
+    daramdar dal okalal qoaiin lotal qodaiin darotal osh odar
+    okal@172; o@172; qokedar okchor shdal okr daramkedar qo@172; oo okchor
+    oko okr daramchor qoar okdal dal daramdar dal
+    qochor okal daramo okaiin dchor ok@172; okr ochor
+    ddaiin or okal
+    qochor darr okr o@172; oko okaiin or daramr ledar shdar
+    shaiin o@172; qdar or daramotal okor shdal do daramdar okalal
+    qoal oksh okor qodar dr oaiin ddal qoal qokedar
+
+D, key random1: tail ring 4, mark of ring 1 `karody` sign 3, mark of ring 4 `oteeody` sign 2; back 0.901, of the book 0.385
+  the 17 heads: karo karod karody v r o ok oke okee okeey d dar daram q qo qok qokar
+  the 17 tails: teeody eeody eody ody dy y x s l o v l r m aiin d @170;
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelimancianecincantacionescarmennecbenesonanthecethuiusmodisecundumracionenifideirestamenfh
+    dody oy qody karod ov qody qokd okel dm
+    ody okey rr okeaiin qokarody dd karody okeel rteeody
+    qokarody rteeody okeeyteeody oked ov okeaiin karodyv okeer okody
+    qo qoko daramx v@170; dl karos qokarl okeo okeedy karo@170;
+    vdy karos qokar@170; okem vl rteeody qokarody rteeody
+    oke@170; vteeody qokardy karoy r@170; vo karos qok@170;
+    raiin okees karoteeody
+    oke@170; karodys karos qoko karody karoy oks qokars ox dody
+    dd okeeo karodody qoks qokarv karoeeody dl qody qokarody okeeyteeody
+    oketeeody vr veeody okeody qos qoky rl oketeeody daramx
+
+D, key random1 book: tail ring 4, mark of ring 1 `daram` sign 1, mark of ring 4 `y` sign 1; back 0.207, of the book 0.688
+  the 17 heads: d dar daram q qo qok qokar o ok okal o ok okal d o l sh
+  the 17 tails: y l k x l r @1171; ar o s y t l s d y d
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelimancianecincantacionescarmennecbenesonanthecethuiusmodisecundumracionenifideirestamenfh
+    ox qokr ol dy qoky dx ly oo os
+    qokl or qol od shx oy dl oko qoy
+    shx qoy okaly oy qoky od daramy okl qokarx
+    ds ls okal@1171; qd oo dar sht os okl dd
+    ql dar shd os qo qoy shx qoy
+    od qy shl dr qod qs dar ld
+    qod okar dy
+    od daramar dar ls dl dr qokarar shar qok@1171; ox
+    oy oks darx lar shy dl oo ol shx okaly
+    oy ql ql ox oar lr qoo oy okal@1171;
+
+text                                                           words dist  book  same  near  q!o   -y     -dy    -edy   -eody  -aiin  -ar    -al    -ol    len
+f66r                                                             289  224 1.000 0.012 0.023 0/44   0.540  0.301  0.145  0.073  0.062  0.059  0.048  0.097 5.39
+D, key row                                                       289  121 0.388 0.004 0.019 0/0    0.637  0.415  0.000  0.253  0.000  0.093  0.270  0.000 5.54
+D, key row book                                                  289  100 0.644 0.004 0.023 4/56   0.000  0.000  0.000  0.000  0.215  0.176  0.183  0.000 5.03
+D, key random1                                                   289  123 0.363 0.004 0.031 8/75   0.398  0.311  0.010  0.114  0.066  0.000  0.000  0.003 5.01
+D, key random1 book                                              289   79 0.689 0.008 0.125 29/85   0.201  0.014  0.000  0.000  0.000  0.121  0.000  0.038 3.00
+
+== f66r: words of a line written with one setting per line / block / page, letters free; drawn wheel and 20 wheels dealt matched ==
+   (not registered, no planted text: a description beside a null)
+flow C, one setting per line :  51 of 289 words; dealt 51.1 +- 1.1 (max 53), p 0.667
+flow C, one setting per block:  39 of 289 words; dealt 38.6 +- 1.3 (max 41), p 0.571
+flow C, one setting per page :  19 of 289 words; dealt 18.9 +- 2.1 (max 23), p 0.667
+flow D, one setting per line :  81 of 289 words; dealt 79.2 +- 3.4 (max 87), p 0.286
+flow D, one setting per block:  69 of 289 words; dealt 64.7 +- 3.3 (max 71), p 0.143
+flow D, one setting per page :  38 of 289 words; dealt 40.9 +- 4.3 (max 52), p 0.762
+flow D13 (head from ring 1 or 3), one setting per line :  87 of 289 words; dealt 89.8 +- 4.8 (max 100), p 0.714
+flow D13 (head from ring 1 or 3), one setting per block:  75 of 289 words; dealt 74.5 +- 3.8 (max 83), p 0.524
+flow D13 (head from ring 1 or 3), one setting per page :  41 of 289 words; dealt 44.8 +- 4.5 (max 52), p 0.810
+
+flow C per line (the best setting of the line): n/words, setting | written
+  1  1/9   head `p` + ring 3 from `daiin` sign 1                      | pdaiin
+  2  2/9   head `oke` + ring 4 from `teodar` sign 4                   | okedy okedy
+  3  0/9   head `` + ring 3 from `daiin` sign 1                       | 
+  4  1/10  head `` + ring 3 from `okeeod` sign 2                      | dar
+  5  5/8   head `qok` + ring 4 from `teodar` sign 2                   | qokeeody qokeody qokeody qokar qokeeody
+  6  1/8   head `ok` + ring 4 from `teodar` sign 2                    | okeody
+  7  1/3   head `ok` + ring 3 from `daiin` sign 1                     | okaiin
+  8  1/10  head `d` + ring 3 from `shes` sign 2                       | dol
+  9  2/10  head `sh` + ring 4 from `teodar` sign 4                    | shky shdy
+ 10  1/9   head `sh` + ring 3 from `otey` sign 2                      | sheod
+ 11  2/9   head `sh` + ring 3 from `k` sign 1                         | shor sheodal
+ 12  1/9   head `` + ring 3 from `daiin` sign 1                       | daiin
+ 13  3/9   head `` + ring 3 from `lkeeol` sign 5                      | ol y daiin
+ 14  1/9   head `` + ring 3 from `okeeod` sign 2                      | dar
+ 15  2/10  head `she` + ring 3 from `shes` sign 2                     | sheol shed
+ 16  1/10  head `ok` + ring 3 from `okeeod` sign 3                    | okar
+ 17  2/7   head `` + ring 3 from `y` sign 1                           | dal al
+ 18  2/9   head `she` + ring 4 from `teodar` sign 4                   | shedy shedy
+ 19  4/12  head `d` + ring 3 from `deeodal` sign 6                    | daiin daiin dal dor
+ 20  2/9   head `o` + ring 4 from `otodal` sign 3                     | oky ol
+ 21  2/11  head `sh` + ring 3 from `shes` sign 2                      | sheol shol
+ 22  1/10  head `` + ring 3 from `s` sign 1                           | dal
+ 23  1/10  head `` + ring 3 from `daiin` sign 1                       | chey
+ 24  1/10  head `d` + ring 3 from `k` sign 1                          | dor
+ 25  1/9   head `` + ring 3 from `daiin` sign 1                       | daiin
+ 26  2/11  head `` + ring 3 from `okeeod` sign 3                      | ol ar
+ 27  1/9   head `` + ring 3 from `daiin` sign 1                       | daiin
+ 28  3/10  head `qok` + ring 3 from `@172;` sign 1                    | qokey qokal qoky
+ 29  1/9   head `` + ring 3 from `daiin` sign 1                       | aiin
+ 30  1/8   head `l` + ring 3 from `daiin` sign 1                      | ldaiin
+ 31  1/9   head `` + ring 3 from `daiin` sign 1                       | daiin
+ 32  1/5   head `` + ring 3 from `dkedar` sign 2                      | chety
+
+flow D per line (the best setting of the line): n/words, setting | written
+  1  1/9   ring 1 from `daiir` sign 2, ring 3 from `daiin` sign 1     | pdaiin
+  2  4/9   ring 1 from `karody` sign 2, ring 4 from `teodar` sign 4   | okal okedy qokal okedy
+  3  0/9   ring 1 from `v` sign 1, ring 3 from `daiin` sign 1         | 
+  4  2/10  ring 1 from `dal` sign 2, ring 3 from `kedar` sign 4       | dar qotey
+  5  6/8   ring 1 from `karody` sign 2, ring 4 from `teodar` sign 4   | qokeeody qokeody qokeody qokar qokeeody okedy
+  6  2/8   ring 1 from `qokar` sign 3, ring 4 from `teodar` sign 2    | okeody dyky
+  7  1/3   ring 1 from `v` sign 1, ring 3 from `daiin` sign 1         | okaiin
+  8  1/10  ring 1 from `saly` sign 2, ring 3 from `shes` sign 2       | dol
+  9  4/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 4    | shky qoky dar shdy
+ 10  2/9   ring 1 from `daram` sign 1, ring 3 from `otey` sign 2      | sheod dard
+ 11  3/9   ring 1 from `daram` sign 1, ring 3 from `k` sign 1         | shor sheodal qoty
+ 12  3/9   ring 1 from `a` sign 1, ring 4 from `sheky` sign 4         | daly daiin okedy
+ 13  2/9   ring 1 from `saly` sign 2, ring 3 from `lkeeol` sign 6     | ol daiin
+ 14  1/9   ring 1 from `saly` sign 2, ring 3 from `okeeod` sign 3     | dar
+ 15  2/10  ring 1 from `okal` sign 3, ring 3 from `shes` sign 1       | sheol shed
+ 16  3/10  ring 1 from `pchchy` sign 4, ring 3 from `lkeeol` sign 2   | okar daly ry
+ 17  3/7   ring 1 from `daram` sign 1, ring 3 from `k` sign 1         | shor dal qokor
+ 18  2/9   ring 1 from `okal` sign 3, ring 4 from `teodar` sign 4     | shedy shedy
+ 19  5/12  ring 1 from `sos` sign 3, ring 3 from `lkeeol` sign 6      | ol daiin daiin shy dor
+ 20  5/9   ring 1 from `karody` sign 2, ring 3 from `ofchey` sign 1   | oky ol qoky dary okees
+ 21  3/11  ring 1 from `dkals` sign 3, ring 4 from `teodar` sign 2    | keody keody daly
+ 22  3/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 2    | sheody dal qokeody
+ 23  2/10  ring 1 from `ar` sign 1, ring 3 from `ofchey` sign 1       | ol ld
+ 24  2/10  ring 1 from `karody` sign 2, ring 3 from `k` sign 1        | qoky dor
+ 25  2/9   ring 1 from `o` sign 1, ring 3 from `daiin` sign 1         | ydaiin daiin
+ 26  3/11  ring 1 from `ofol` sign 3, ring 4 from `otodal` sign 3     | oteody ol otey
+ 27  3/9   ring 1 from `okeey` sign 5, ring 3 from `aiin` sign 1      | daiin lchey qotal
+ 28  4/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 4    | qokal sheody qoky ldy
+ 29  1/9   ring 1 from `saly` sign 2, ring 3 from `k` sign 1          | dor
+ 30  2/8   ring 1 from `okal` sign 3, ring 3 from `lkeeol` sign 5     | sheol ldaiin
+ 31  3/9   ring 1 from `sos` sign 3, ring 3 from `daiin` sign 1       | daiin shey raiin
+ 32  1/5   ring 1 from `ar` sign 1, ring 3 from `daiin` sign 1        | lchey
+
+flow D13 (head from ring 1 or 3) per line (the best setting of the line): n/words, setting | written
+  1  1/9   ring 1 from `daiir` sign 2, ring 3 from `daiin` sign 1     | pdaiin
+  2  4/9   ring 1 from `karody` sign 2, ring 4 from `teodar` sign 4   | okal okedy qokal okedy
+  3  1/9   ring 3 from `lkeeol` sign 5, ring 3 from `daiin` sign 1    | chedy
+  4  3/10  ring 3 from `lkeeol` sign 4, ring 4 from `teodar` sign 4   | chdy chedy dar
+  5  6/8   ring 1 from `karody` sign 2, ring 4 from `teodar` sign 4   | qokeeody qokeody qokeody qokar qokeeody okedy
+  6  2/8   ring 1 from `qokar` sign 3, ring 4 from `teodar` sign 2    | okeody dyky
+  7  1/3   ring 1 from `v` sign 1, ring 3 from `daiin` sign 1         | okaiin
+  8  1/10  ring 1 from `saly` sign 2, ring 3 from `shes` sign 2       | dol
+  9  4/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 4    | shky qoky dar shdy
+ 10  2/9   ring 1 from `daram` sign 1, ring 3 from `otey` sign 2      | sheod dard
+ 11  3/9   ring 1 from `daram` sign 1, ring 3 from `k` sign 1         | shor sheodal qoty
+ 12  3/9   ring 1 from `a` sign 1, ring 4 from `sheky` sign 4         | daly daiin okedy
+ 13  2/9   ring 1 from `saly` sign 2, ring 3 from `lkeeol` sign 6     | ol daiin
+ 14  2/9   ring 3 from `lkeeol` sign 5, ring 3 from `lkeeol` sign 2   | chedy dar
+ 15  2/10  ring 1 from `okal` sign 3, ring 3 from `shes` sign 1       | sheol shed
+ 16  3/10  ring 1 from `pchchy` sign 4, ring 3 from `lkeeol` sign 2   | okar daly ry
+ 17  3/7   ring 1 from `daram` sign 1, ring 3 from `k` sign 1         | shor dal qokor
+ 18  3/9   ring 3 from `daiin` sign 2, ring 4 from `teodar` sign 4    | okeody shedy shedy
+ 19  5/12  ring 1 from `sos` sign 3, ring 3 from `lkeeol` sign 6      | ol daiin daiin shy dor
+ 20  5/9   ring 1 from `karody` sign 2, ring 3 from `ofchey` sign 1   | oky ol qoky dary okees
+ 21  4/11  ring 3 from `deeodal` sign 3, ring 3 from `lkeeol` sign 2  | sheol shol kedy daly
+ 22  3/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 2    | sheody dal qokeody
+ 23  2/10  ring 1 from `ar` sign 1, ring 3 from `ofchey` sign 1       | ol ld
+ 24  2/10  ring 1 from `karody` sign 2, ring 3 from `k` sign 1        | qoky dor
+ 25  2/9   ring 1 from `o` sign 1, ring 3 from `daiin` sign 1         | ydaiin daiin
+ 26  3/11  ring 1 from `ofol` sign 3, ring 4 from `otodal` sign 3     | oteody ol otey
+ 27  3/9   ring 1 from `okeey` sign 5, ring 3 from `aiin` sign 1      | daiin lchey qotal
+ 28  4/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 4    | qokal sheody qoky ldy
+ 29  2/9   ring 3 from `deeodal` sign 3, ring 3 from `shes` sign 2    | sheeol dalol
+ 30  2/8   ring 1 from `okal` sign 3, ring 3 from `lkeeol` sign 5     | sheol ldaiin
+ 31  3/9   ring 1 from `sos` sign 3, ring 3 from `daiin` sign 1       | daiin shey raiin
+ 32  1/5   ring 1 from `ar` sign 1, ring 3 from `daiin` sign 1        | lchey

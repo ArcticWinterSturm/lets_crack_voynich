@@ -1,0 +1,276 @@
+wheel: rings 1, 3, 4 of box.sources.wheel.glyphs, row of box.wheel.dialing.place_angles; 43 dials
+plain: 4000 letters of latin_bacon_secretum_secretorum in 17 classes; keys: row, mirror, random1, random2
+family: 12448 tables x 68 states x steps (0, 1, -1) x quarters ('q1', 'q2', 'q3', 'q4', 'alt', 'free') x 4 keys
+f66r: 32 lines, 289 words (his reading); book: 7124 distinct words
+
+== 1. back: the share of plain letters read back as one letter (best state and quarter per table, step, key) ==
+family step   tables  median  p90    max    >=0.95  >=0.80
+A      +0     24080  0.643  0.873  1.000     306    5062
+A      +1     24080  0.320  0.527  0.658       0       0
+A      -1     24080  0.320  0.527  0.658       0       0
+B1     +0     24080  1.000  1.000  1.000   23919   24080
+B1     +1     24080  0.711  0.820  0.889       0    3882
+B1     -1     24080  0.711  0.820  0.889       0    3882
+B2     +0      1632  0.409  0.729  0.882       0      45
+B2     +1      1632  0.257  0.417  0.485       0       0
+B2     -1      1632  0.257  0.417  0.485       0       0
+
+by cut (flow A, step 0, key row): median / max of back, median of lost
+  head whole    tail whole    0.563 / 0.810   lost 0.000
+  head whole    tail lastrow  0.882 / 1.000   lost 0.000
+  head whole    tail droprow  0.782 / 0.955   lost 0.000
+  head whole    tail last1    0.547 / 0.810   lost 0.000
+  head whole    tail last2    0.547 / 0.810   lost 0.000
+  head whole    tail last3    0.563 / 0.810   lost 0.000
+  head whole    tail last4    0.563 / 0.810   lost 0.000
+  head firstrow tail whole    0.563 / 0.810   lost 0.000
+  head firstrow tail lastrow  0.882 / 1.000   lost 0.000
+  head firstrow tail droprow  0.793 / 0.955   lost 0.000
+  head firstrow tail last1    0.547 / 0.810   lost 0.000
+  head firstrow tail last2    0.547 / 0.810   lost 0.000
+  head firstrow tail last3    0.563 / 0.810   lost 0.000
+  head firstrow tail last4    0.563 / 0.810   lost 0.000
+  head first1   tail whole    0.563 / 0.810   lost 0.000
+  head first1   tail lastrow  0.882 / 1.000   lost 0.000
+  head first1   tail droprow  0.793 / 0.955   lost 0.000
+  head first1   tail last1    0.547 / 0.810   lost 0.000
+  head first1   tail last2    0.547 / 0.810   lost 0.000
+  head first1   tail last3    0.563 / 0.810   lost 0.000
+  head first1   tail last4    0.563 / 0.810   lost 0.000
+  head first2   tail whole    0.563 / 0.810   lost 0.000
+  head first2   tail lastrow  0.881 / 1.000   lost 0.000
+  head first2   tail droprow  0.791 / 0.955   lost 0.000
+  head first2   tail last1    0.547 / 0.810   lost 0.000
+  head first2   tail last2    0.547 / 0.810   lost 0.000
+  head first2   tail last3    0.563 / 0.810   lost 0.000
+  head first2   tail last4    0.563 / 0.810   lost 0.000
+  head first3   tail whole    0.563 / 0.810   lost 0.000
+  head first3   tail lastrow  0.880 / 1.000   lost 0.000
+  head first3   tail droprow  0.784 / 0.955   lost 0.000
+  head first3   tail last1    0.547 / 0.810   lost 0.000
+  head first3   tail last2    0.547 / 0.810   lost 0.000
+  head first3   tail last3    0.563 / 0.810   lost 0.000
+  head first3   tail last4    0.563 / 0.810   lost 0.000
+
+by marks of ring 1 (flow A, step 0): median back  item 0.643  gap 0.643
+by key (all): median back  mirror 0.646  random1 0.636  random2 0.642  row 0.650
+
+== 1b. where the reading back is lost: the table of each setting shown (quarter of word 0) ==
+
+the setting of f66r.54
+  A tail=r4 dial=r4:5`aiin` head=firstrow tail_cut=lastrow marks=item state=r q4 step=+0 quarter=q1 key=random2
+  back 0.896 lost 0.000
+    qokar        h@v q1 t@170 q1   <- not one letter
+    qokal        m@f q1
+    qokdal       i@169v q1
+    qokdar       u@171 q1
+    qokdy        n@o q1
+    qokeeody     l@r q1
+    qokeky       o@k q1
+    qokeodar     r@y q1
+    qokeody      b@d q1
+    qokky        d@x q1
+    qokody       a@l q1
+    qokotodal    f@s q1
+    qoks         c@172 q1
+    qoksheky     s@m q1
+    qokteodar    e@e q1
+    qoktodal     g@t q1
+
+flow A: most read back x most words of the book
+  A tail=r4 dial=r3:8`o` head=firstrow tail_cut=lastrow marks=item state=t q3 step=+0 quarter=q1 key=mirror
+  back 1.000 lost 0.000
+    kal          i@f q1
+    kar          e@170 q1
+    karody       o@v q1
+    kdal         h@169v q1
+    kdar         d@171 q1
+    kdy          t@l q1
+    keky         m@k q1
+    keodar       b@e q1
+    keody        r@r q1
+    kky          n@x q1
+    kodal        g@t q1
+    kodar        c@y q1
+    kody         s@d q1
+    ks           a@172 q1
+    ksheky       l@m q1
+    ktodal       f@s q1
+    ky           u@o q1
+
+flow A with a step: most read back x most words of the book
+  A tail=r3 dial=r4:12`l` head=whole tail_cut=lastrow marks=item state=o q4 step=-1 quarter=alt key=random1
+  back 0.658 lost 0.235
+    (nothing)    d@l q1 b@d q1 a@v q1 h@k q1 u@t q1 f@170 q1   <- not one letter
+    daiin        n@o q1 g@s q1   <- not one letter
+    @172;        l@171 q1
+    aiin         o@169v q1
+    al           r@y q1
+    aro          t@x q1
+    dal          s@e q1
+    dar          c@172 q1
+    otal         m@f q1
+    tal          e@m q1
+    v            i@r q1
+
+flow B1 with a step: most read back x most words of the book
+  B1 tail=r3 dial=r4:26`y` head=first3 tail_cut=lastrow marks=item state=o q1 step=+1 quarter=alt key=mirror
+  back 0.883 lost 0.055
+    (nothing)    b@e q1
+    @172;        c@y q1
+    archor       m@k q1
+    lar          f@s q1
+    odaiin       a@172 q1
+    okeal        d@171 q1
+    okeor        l@m q1
+    oker         i@f q1
+    salydal      s@d q1
+    salyodal     t@l q1
+    sh           h@169v q1
+    soeal        r@r q1
+    soedar       g@t q1
+    soevo        o@v q1
+    sos          e@170 q1
+    v            u@o q1
+    vso          n@x q1
+
+flow B2 with a step: most read back x most words of the book
+  B2 tail=r4 dial=r4:1`v` head=firstrow tail_cut=droprow marks=item station=s q2 state=o q1 step=-1 quarter=alt key=mirror
+  back 0.485 lost 0.162
+    (nothing)    o@v q1 g@t q1 c@y q1 b@e q1   <- not one letter
+    d            m@k q1 l@m q1   <- not one letter
+    ar           t@l q1
+    aro          u@o q1
+    dk           n@x q1
+    l            f@s q1
+    lk           h@169v q1
+    lke          i@f q1
+    o            d@171 q1
+    ok           e@170 q1
+    she          a@172 q1
+    y            r@r q1
+    yf           s@d q1
+
+== 2. the enciphered Latin in the shape of f66r, 10 lines, beside f66r ==
+
+f66r (his reading), the first lines
+    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+    shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    dsheol okaiin sheodaiin
+    tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+
+the setting of f66r.54
+  A tail=r4 dial=r4:5`aiin` head=firstrow tail_cut=lastrow marks=item state=r q4 step=+0 quarter=q1 key=random2
+  read back on this text 0.879 (from the table 0.896)
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelima
+    qokdar qokdal qokar qokar qokeodar qokody qokdy qoksheky qokar
+    qokdar qokeeody qokdal qoksheky qoksheky qokteodar qokal qokdar qokeeody
+    qokar qokody qokteodar qokar qokody qokotodal qokteodar qokeodar qoks
+    qokdal qokdar qoksheky qokdy qokody qokal qokal qokody qokdy qoks
+    qokdal qokody qokdy qokeky qokdy qokteodar qoksheky qokar
+    qokdar qokteodar qokeodar qokeody qokdar qokal qokotodal qokar
+    qokdal qokeeody qokeky
+    qoksheky qokeky qokotodal qokar qokdal qoks qokdar qokal qokdy qokteodar
+    qoks qoktodal qokteodar qokeky qokal qokody qokdy qoks qokdal qokody
+    qokdy qokteodar qoks qoks qokteodar qokeeody qokdal qokal qokody
+
+flow A: most read back x most words of the book
+  A tail=r4 dial=r3:8`o` head=firstrow tail_cut=lastrow marks=item state=t q3 step=+0 quarter=q1 key=mirror
+  read back on this text 1.000 (from the table 1.000)
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelima
+    ky kal kdy kdy keody ks kky kody kdy
+    ky ksheky kal kody kody kar keky ky ksheky
+    kdy ks kar kdy ks ktodal kar keody kodar
+    kal ky kody kky ks keky keky ks kky kodar
+    kal ks kky karody kky kar kody kdy
+    ky kar keody keodar ky keky ktodal kdal
+    kal ksheky karody
+    kody karody ktodal kdal kal kodar ky keky kky kar
+    kodar kodal kar karody keky ks kky kodar kal ks
+    kky kar kodar kodar kar ksheky kal keky ks
+
+flow A with a step: most read back x most words of the book
+  A tail=r3 dial=r4:12`l` head=whole tail_cut=lastrow marks=item state=o q4 step=-1 quarter=alt key=random1
+  read back on this text 0.689 (from the table 0.658)
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelima
+    _ sh chedaiin eeol _ dar odal _ _
+    kedar chedaiin aros v sh dal f shes @172;
+    r edaiin l _ dar s eol _ _
+    dal ol v _ _ f _ _ dar kedar
+    eol daiin _ chedaiin f ey tchor _
+    ol y kedar chor ar _ _ chor
+    aiin s aro
+    dal chedaiin d y daiin s ol chey _ dal
+    eol y tal vo s eol chey odal ty kedar
+    _ dal s d y edar tchor f d
+
+flow B1 with a step: most read back x most words of the book
+  B1 tail=r3 dial=r4:26`y` head=first3 tail_cut=lastrow marks=item state=o q1 step=+1 quarter=alt key=mirror
+  read back on this text 0.896 (from the table 0.883)
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelima
+    v ddalo dkaley qokedar soex daiin aey qokeol salyaiin
+    rkedam opaiiney lol saly shchor ey okald var ddalor
+    dkals saiinol sosdaiin rkey daram dyds sos _ oketal
+    laiin vd shchedaiin ash saiiney ar y daram@172; aiin ol
+    ddals daramdar _ soeey saredar vo qoksh salyaro
+    rkeeod _ qokchor y rkes _ dydas o
+    ddalod opaiins okal
+    saly ofoey karody shkedal okedaiin _ dkald okalaiin vs daiir
+    okeey shkeal sos ofoaiin _ saiink vsodal _ s saiindaiin
+    vsy daiiraiin okeo sherf sos ddaledar _ okald o
+
+flow B2 with a step: most read back x most words of the book
+  B2 tail=r4 dial=r4:1`v` head=firstrow tail_cut=droprow marks=item station=s q2 state=o q1 step=-1 quarter=alt key=mirror
+  read back on this text 0.474 (from the table 0.485)
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianeccelima
+    aro daiin _ _ y aiin @172; deeodal ar
+    sh dal che yfs of eodar xodar aroodar daiindar
+    ar _ okeeod todal vodal dal okal ofchey tcheky
+    cheky aroy ofchey @172;teeody eeody deody oody vo d _
+    d vo d _ otey _ dee ar
+    sh _ de _ shes dal _ lkeeol
+    d d d
+    yf _ sh chety lke ot aiin x dk dar
+    tch k ok _ dal _ dk ot kedar _
+    dk dar tchor ch oks daiin kedeodar xodar sheodar
+
+features (the whole page shape, 32 lines)
+text                                                           words dist  book  same  near  q!o   -y     -dy    -edy   -eody  -aiin  -ar    -al    -ol    len
+f66r                                                             289  224 1.000 0.012 0.023 0/44   0.540  0.301  0.145  0.073  0.062  0.059  0.048  0.097 5.39
+the setting of f66r.54                                           289   16 0.394 0.035 0.097 0/289  0.384  0.228  0.000  0.048  0.000  0.349  0.194  0.000 6.46
+flow A: most read back x most words of the book                  289   17 0.488 0.023 0.109 0/0    0.502  0.273  0.000  0.042  0.000  0.235  0.180  0.000 3.71
+flow A with a step: most read back x most words of the book      235   41 0.809 0.006 0.064 0/0    0.123  0.000  0.000  0.000  0.140  0.106  0.132  0.102 2.94
+flow B1 with a step: most read back x most words of the book     271  166 0.465 0.000 0.004 0/15   0.162  0.004  0.000  0.000  0.114  0.100  0.118  0.022 4.58
+flow B2 with a step: most read back x most words of the book     238   95 0.660 0.017 0.114 0/0    0.168  0.067  0.000  0.050  0.097  0.160  0.097  0.013 3.77
+
+== 3. the wheel redrawn: every item and sign of the row moved by up to +-share of a place, 20 draws ==
+share of the words of the sample (the page shape) that are another word on the redrawn wheel
+setting                                                        0.10   0.25   0.50   0.50 (row as drawn)
+the setting of f66r.54                                         0.420  0.749  0.960  0.973
+flow A: most read back x most words of the book                0.283  0.398  0.693  0.567
+flow A with a step: most read back x most words of the book    0.204  0.500  0.821  0.648
+flow B1 with a step: most read back x most words of the book   0.186  0.439  0.702  0.611
+flow B2 with a step: most read back x most words of the book   0.178  0.389  0.630  0.511
+
+share of ALL cells of the table that change at share 0.50, flow A, tail ring 4, dial the bare v of ring 4, 20 draws
+  head whole    tail whole    0.622
+  head whole    tail lastrow  0.672
+  head whole    tail droprow  0.469
+  head whole    tail last3    0.622
+  head firstrow tail whole    0.672
+  head firstrow tail lastrow  0.709
+  head firstrow tail droprow  0.645
+  head firstrow tail last3    0.672
+  head first3   tail whole    0.619
+  head first3   tail lastrow  0.668
+  head first3   tail droprow  0.546
+  head first3   tail last3    0.619
+which item stands at a station at all (head whole / tail whole, the same draws):
+  ring 1 over the row: 0.385 of the 68 signs get another item or a gap
+  ring 4 under the row, its v on a sign: 0.389 of the 68 x 68 cells
