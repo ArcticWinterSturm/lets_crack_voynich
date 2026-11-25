@@ -8,12 +8,12 @@ otazka = "Vrátí čtenář se stejným nastavením latinu jednoznačně, vypad�
 mira = "back = podíl písmen držené latiny (text plantu, 17 tříd), jejichž slovo při témž nastavení nepíše žádné jiné písmeno (z tabulky a četností, ověřeno čtením textu); rysy zašifrované latiny ve tvaru f66r vedle f66r; moved = podíl slov, která jsou na překresleném kole jiná; f66r = součet přes řádky nejvíc slov, která jeden stav napíše (stav volený na řádek, blok, stránku; písmeno volné na 68 místech), nejlepší člen rodiny"
 nula = "kolo rozdané `matched` uvnitř prstence (`box.wheel.dealt_items`), 20 losů, týmž kódem včetně výběru nejlepšího člena; vedle toho slova stránky rozdaná mezi řádky (20 losů) na nakresleném kole"
 kontrola = "`box.control`, registrace před měřením (sha256 pravidla ve výpisu `f66r_run.txt`). Zasazené texty ve tvaru f66r, podíl 0,3 slov řádku psaný jedním členem ze stavu losovaného na řádek, zbytek slova f66r rozdaná po stránce; dva zasazení členové (A, B1 s krokem) a cizí plant psaný na rozdaném kole. NEPROŠLA: zasazený člen nad rozdanými koly v 9 z 12 textů (A jen ve 3 ze 6, B1 v 6 ze 6), cizí plant prošel v 1 ze 3 (smí nejvýš 0,2). Sonda flow C a D (`count_run.txt`) je bez registrace a bez zasazeného textu."
-skript = "workbench/b0/2026-11-25_flow/flow_common.py (kolo jako hodnota, čtení znak proti znaku, řez počtem, tabulky flow, pisatel, čtenář), flow_show.py (jednoznačnost, vzorky, rysy, překreslení), flow_f66r.py (f66r s kontrolou), flow_count.py (sonda flow C a D), test_flow_common.py"
+skript = "workbench/b0/2026-11-25_flow/flow_common.py (kolo jako hodnota, čtení znak proti znaku, řez počtem, tabulky flow, pisatel, čtenář), flow_show.py (jednoznačnost, vzorky, rysy, překreslení), flow_f66r.py (f66r s kontrolou), flow_count.py (sonda flow C a D), flow_redrawn.py (svázané překreslení), test_flow_common.py"
 commit = "viz git log"
-verdikt = "Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem) vyřazené zkouškou překreslení: při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42. Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu) překreslení přežijí z konstrukce a latinu vrátí, ale napíšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo: jako popis ne."
+verdikt = "Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem): křehké při nezávislých posunech položek (při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42). Svázané překreslení (`redrawn_run.txt`): pootočení celého kruhu zarovnání značkou pohltí (0,00 až 0,04), ale s počtem na řadě se na tuhých kruzích při chvění položky o půl glyfu změní 0,38 až 0,61 slov (měřítko zapsané předem: padá nad 0,30) a s celou položkou 0,23 až 0,26 (křehké). Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu): sonda bez registrace a zasazeného textu, nesouzeno; překreslení se jich z konstrukce netýká, píšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo."
 vysledek = "back, nejlepší stav a čtvrtina tabulky: A bez kroku medián 0,643, nad 0,95 je 306 z 24 080; A s krokem nejvýš 0,658; B1 bez kroku 1,000, s krokem nejvýš 0,889; B2 nejvýš 0,882 a 0,485. Konec počtem na řadě 0,88 (medián), celá položka nebo pevný počet 0,55 až 0,56. f66r, jeden stav na řádek / blok / stránku: 60 / 50 / 36 slov z 289, rozdané kolo 55,2 ± 1,9 (p 0,048 / 0,14 / 0,33), slova rozdaná mezi řádky 60,8 (p 0,76); flow A z ukázky 29 z 289. Sonda: C 51 / 39 / 19 (rozdané 51,1 / 38,6 / 18,9), D 81 / 69 / 38 (79,2 / 64,7 / 40,9), D se začátkem z prstence 1 nebo 3 87 / 75 / 41 (89,8 / 74,5 / 44,8)."
 fakta = ["I402"]
-soubory = ["show_run.txt", "f66r_run.txt", "count_run.txt"]
+soubory = ["show_run.txt", "f66r_run.txt", "count_run.txt", "redrawn_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (worktree flow_1125), 25. 11. 2026"
 ```
@@ -124,9 +124,50 @@ Každá položka prstenců 1, 3, 4 a každý znak řady posunutý nezávisle o n
 | B1 s krokem | 0,186 | 0,439 | 0,702 | 0,611 |
 | B2 s krokem | 0,178 | 0,389 | 0,630 | 0,511 |
 
-Při ±0,5 místa dostane jinou položku nebo mezeru 0,39 znaků řady už u samotného prstence 1 nad řadou a 0,39 buněk u prstence 4 pod řadou. Nejde tedy o počet, ale o samo „která položka stojí nad znakem“: položky jsou dva až čtyři znaky řady široké a chyba dvou kruhů proti sobě je až jedno místo. **Flow A, B1 i B2 jsou tím vyřazené**, a s nimi každý postup, který čte položku jednoho kruhu podle znaku jiného kruhu. Ukázka `f66r.54` je z nich nejkřehčí (0,42 už při desetině místa).
+Při ±0,5 místa dostane jinou položku nebo mezeru 0,39 znaků řady už u samotného prstence 1 nad řadou a 0,39 buněk u prstence 4 pod řadou. Nejde tedy o počet, ale o samo „která položka stojí nad znakem“: položky jsou dva až čtyři znaky řady široké a chyba dvou kruhů proti sobě je až jedno místo. Flow A, B1 i B2 jsou při nezávislých posunech křehké, a s nimi každý postup, který čte položku jednoho kruhu podle znaku jiného kruhu. Ukázka `f66r.54` je z nich nejkřehčí (0,42 už při desetině místa). Nezávislé posuny jsou přísnější než obkreslený kruh; co udělá chyba svázaná, je v oddílu 3b.
 
 Flow C a D z nakresleného kola berou jen pořadí položek a jejich znaky, překreslení na nich nic nezmění.
+
+## 3b. Svázané překreslení (`redrawn_run.txt`)
+
+Kdo kolo obkresluje, chybuje spíš celým kruhem. Dva tvary chyby, 20 losů, podíl slov vzorku, která jsou jiná.
+
+**Tuhé kruhy s chvěním položek.** Disk, jehož značka se staví na znak, nemá vlastní pootočení (zarovnání ho vezme). Prstenec 1 proti řadě jednou v registru (kdo překresluje znak pod znak, registr drží; I293), jednou s jedním posunem do půl místa. Každá položka se chvěje proti vlastnímu kruhu o zlomek glyfu (medián glyfu: prstenec 1 1,60°, prstenec 3 2,40°, prstenec 4 3,60°; místo řady 5,29°). Velikosti a měřítko byly zapsané ve skriptu před během: zarovnání na znak **přežije**, když se při půl glyfu v registru změní nejvýš 0,10 slov, **padá** nad 0,30, mezi tím je **křehké**.
+
+| nastavení | ⅓ glyfu, registr | ⅓, posun | ½, registr | ½, posun | 1, registr | 1, posun |
+|---|---|---|---|---|---|---|
+| A, `f66r.54` (počet na řadě) | 0,452 | 0,854 | **0,607** | 0,875 | 0,877 | 0,903 |
+| A, nejvíc zpět × slova knihy (počet na řadě) | 0,291 | 0,403 | **0,382** | 0,448 | 0,480 | 0,565 |
+| A, totéž s celými položkami | 0,200 | 0,167 | **0,228** | 0,181 | 0,251 | 0,203 |
+| B1 s krokem (počet na řadě) | 0,223 | 0,424 | **0,320** | 0,482 | 0,585 | 0,640 |
+| B1 s krokem, celé položky | 0,183 | 0,395 | **0,262** | 0,438 | 0,489 | 0,559 |
+
+**Pootočení, výstřednost, natažení** (každý list zvlášť: pootočení do půl místa, špendlík mimo střed do 2 % poloměru, elipsa do 2 %; listy se pak položí k sobě na nulové čáře jako nakreslené):
+
+| nastavení | pootočení | výstřednost | natažení | všechny tři | všechny tři, poloviční |
+|---|---|---|---|---|---|
+| A, `f66r.54` | 0,000 | 0,581 | 0,576 | 0,783 | 0,473 |
+| A, nejvíc zpět × slova knihy | 0,037 | 0,387 | 0,299 | 0,374 | 0,284 |
+| A, totéž s celými položkami | 0,037 | 0,172 | 0,169 | 0,203 | 0,172 |
+| B1 s krokem | 0,002 | 0,363 | 0,188 | 0,404 | 0,213 |
+| B1 s krokem, celé položky | 0,000 | 0,295 | 0,160 | 0,334 | 0,175 |
+| C, D | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+
+Podíl míst, která dostanou jiný kus, podle vzdálenosti čteného místa od zarovnané značky po obvodu (všechny tři chyby):
+
+| co se čte | 0 až 15° | 15 až 30° | 30 až 45° | 45 až 90° | 90 až 135° | 135 až 180° |
+|---|---|---|---|---|---|---|
+| prstenec 4 pod řadou, `v` na znaku, celá položka | 0,021 | 0,065 | 0,069 | 0,142 | 0,160 | 0,258 |
+| prstenec 4, počet na řadě | 0,021 | 0,065 | 0,084 | 0,177 | 0,230 | 0,268 |
+| prstenec 3, celá položka | 0,011 | 0,051 | 0,072 | 0,143 | 0,147 | 0,171 |
+| prstenec 1 nad řadou, položený na nulové čáře, celá položka | 0,000 | 0,070 | 0,100 | 0,235 | 0,186 | 0,232 |
+
+**Co z toho plyne.**
+- **Chybu celého kruhu zarovnání značkou pohltí** (0,00 až 0,04). Tím nezávislé posuny z oddílu 3 přeháněly.
+- **Počet znaků řady pod položkou padá i na tuhých kruzích**: 0,32 až 0,61 při půl glyfu v registru, nad měřítkem 0,30. Počet se mění, kdykoli hrana položky přejde přes střed znaku řady, a značka sama je položka, takže její chvění posune celý disk (půl glyfu prstence 4 je třetina místa řady). Flow A s počtem na řadě (back 0,88) tedy ve hře nezůstává tak, jak je.
+- **Celá položka nad / pod znakem je křehká, ne mrtvá**: 0,23 až 0,26 při půl glyfu, 0,17 až 0,20 při výstřednosti a natažení. Jenže s celou položkou vrátí flow A jen 0,55 písmen (oddíl 1).
+- **Blízko značky čtení drží.** Do 15° od zarovnané značky (asi tři místa řady) se při výstřednosti a natažení změní 0 až 2 % míst, mezi 15 a 45° 5 až 10 %, za 45° 14 až 29 %. Omezení pro každý další flow: číst nejvýš tři místa řady od značky, která se právě postavila na znak. Ukázka `f66r.54` čte `oteeody` pět až sedm míst od značky.
+- Druhý lom flow A na překreslení nezávisí: jeden začátek na úsek píše 16 až 17 různých slov na stránku proti 224.
 
 ## 4. f66r (`f66r_run.txt`, `count_run.txt`)
 
@@ -159,9 +200,9 @@ Flow C a D z nakresleného kola berou jen pořadí položek a jejich znaky, pře
 3. **Flow A potřebuje skoro stejné písmeno třikrát: potvrzeno.** `qokeeody qokeody qokeody` jsou písmena na znacích i+1, i, i (nebo i−1, i, i) a `qokar` jedno z 19 až 32 míst s mezerou. Krok (B) to nezmírní: s krokem po slově by totéž písmeno třikrát dalo počty 5, 4, 3 (`eeody eody ody`), ne 5, 4, 4.
 4. **Znak sloupce `.54` je `y`, nit chtěla `d` čtvrté čtvrtiny: bez niti stanoviště vychází na `r` čtvrté čtvrtiny**, tedy ani `y`, ani `d`.
 
-## Nový celý flow z lomů (naše hypotéza, ne jeho slova)
+## Nový celý flow z lomů (naše hypotéza, ne jeho slova; postavený a vyvrácený v `../2026-11-25_three_piece_flow/README.md`)
 
-Lomy říkají tři věci: zarovnání kruhů nepřežije překreslení, jeden začátek na úsek píše řádek jednoho slova, a slovo ze dvou kusů (začátek položky + konec položky) pokryje nejvýš třetinu f66r na jakémkoli kole. Flow C a D byly první odpověď na první dvě a lámou se na třetí. Další flow, který z toho plyne a postavený není:
+Lomy říkají tři věci: zarovnání kruhů s počtem na řadě nepřežije překreslení, jeden začátek na úsek píše řádek jednoho slova, a slovo ze dvou kusů (začátek položky + konec položky) pokryje nejvýš třetinu f66r na jakémkoli kole. Flow C a D byly první odpověď na první dvě a lámou se na třetí. Další flow, který z toho plyne a postavený není:
 
 - **a) vstup.** Písmeno je znak řady a jeho pořadí ve čtvrtině je číslo 1 až 17. Řada je počítadlo, nic se podle ní nezarovnává.
 - **b) mezi.** Na každém kruhu drží pisatel prst na značce; počítá se po znacích kruhu od prstu. Prst prstence 4 stojí na `d` v `teodar` (17 různých konců až po `dy`). Prst prstence začátků po napsaném slově zůstane tam, kde slovo skončilo, takže další slovo začíná poblíž („po kruhu 1 neskáčeš náhodně“).
@@ -177,7 +218,7 @@ Co by ho vyvrátilo: prostřední kus slov f66r není jeden znak řady častěji
 - V rodině pro f66r je jen pět jmenovaných značek (`v` prstenců 4 a 3, `vo`, `x` prstenců 4 a 3), ne všech 43. Písmeno je volné na 68 místech; pevná čtvrtina by dala méně.
 - Krok jen o jeden znak řady po slově. Krok o položku, o glyf a krok po písmenu uvnitř slova postavené nejsou. Řada pootočená proti prstenci 1 jen jako druhé stanoviště, ne jako disk.
 - Značka prstence 1 pod stanovištěm jako položka nebo mezera: na jednoznačnost bez vlivu (medián 0,643 v obou).
-- Překreslení posouvá položky nezávisle; kruh překreslený s chybou, která roste po obvodu, zkoušený není.
+- Překreslení v oddílu 3 posouvá položky nezávisle; svázané chyby jsou v oddílu 3b. V tuhém tvaru stojí řada jako rám a nechvěje se.
 - Sonda C a D: bez registrace, bez zasazeného textu, bez baterie; jednoznačnost D váží dvojice součinem četností písmen.
 - Lavice s vysokým znakem kolo nemá (18 slov f66r podle I377). Jeho čtení, `ch` a `sh` znaky kola.
 - Cena: asi 0,2 jádro-hodiny.

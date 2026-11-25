@@ -1,0 +1,253 @@
+f66r: 32 lines, 289 words (his reading)
+family modules: flow_common.py sha256 91a53b777b876353903c0e9073c3d8ec15eccb1785f505dc50a64aca9228c38e, flow_count.py sha256 18171c5f9fe54574e0d6c29e104ea816d178abf790c310c5c9e671b5457585e8
+CONTROL box.control 0.1: three_piece_flow f66r
+registered 2026-11-25T00:57:59Z before any measurement; rule sha256 85ac956fa0f08d6bf687bb77f2d1c8a1586a98c45364010188f42d7e29337222
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "62d705df6a52df5d1a6fb8e22482436637e89550e1045474bb8b013c13ec8d14",
+ "name": "three_piece_flow f66r",
+ "plant": null,
+ "rule": {
+  "changes": "flow_count.py (two pieces) was looked at before; of this measure nothing: a first probe was stopped before its output was read. On the wheel agent's word (25 Nov 2026), before any look: 100 dealt wheels instead of 20 and a planted share of 0.5 instead of 0.3, and a probe on the planted texts alone (--only-plants) before the run with the manuscript",
+  "checks": [
+   {
+    "candidates": "plant E3",
+    "condition": "p parse <= 0.05",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant E3 on a pooled dealt wheel",
+    "condition": "p parse <= 0.05",
+    "name": "foreign",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p parse <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant E3",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "the planted text has more words with one written sign of the row in the middle than the pooled dealt wheels give in at least 0.8 of the plants, the plant written on a pooled dealt wheel does not. Manuscript: expected NOT to hold. Most words that end on an end of ring 4 are expected to parse as two pieces or with a longer middle, and the starts and ends of items of one sign are on every ring, so a pooled dealt wheel is expected to parse about as many. The condition that refutes flow E, word for word: the middle piece of the words of f66r (after the start of an item of rings 1 / 3 and the end of an item of ring 4 are cut off) is one sign of the row that the text writes NOT more often than on the wheel dealt matched.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "p parse",
+   "run",
+   "two",
+   "line",
+   "p line",
+   "p line pooled"
+  ]
+ },
+ "script": "flow_three.py",
+ "script sha256": "d22226b789dcb2bf698d7345de5d214dadf1eddc0bca33ef350e7624cf96f9d3",
+ "seed": 1125,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the planted text has more words with one written sign of the row in the middle than the pooled dealt wheels give in at least 0.8 of the plants, the plant written on a pooled dealt wheel does not. Manuscript: expected NOT to hold. Most words that end on an end of ring 4 are expected to parse as two pieces or with a longer middle, and the starts and ends of items of one sign are on every ring, so a pooled dealt wheel is expected to parse about as many. The condition that refutes flow E, word for word: the middle piece of the words of f66r (after the start of an item of rings 1 / 3 and the end of an item of ring 4 are cut off) is one sign of the row that the text writes NOT more often than on the wheel dealt matched.
+changes of the tool after an earlier look (known before this run):
+  flow_count.py (two pieces) was looked at before; of this measure nothing: a first probe was stopped before its output was read. On the wheel agent's word (25 Nov 2026), before any look: 100 dealt wheels instead of 20 and a planted share of 0.5 instead of 0.3, and a probe on the planted texts alone (--only-plants) before the run with the manuscript
+  plant E3 0: value 138  null mean 116  null sd 9.21  excess 21.7  p parse 0.0297  run 3  two 89  line 165  p line 0.0476  p line pooled 0.0476  line within mean 135  line pooled mean 110
+  plant E3 1: value 148  null mean 118  null sd 9.52  excess 29.8  p parse 0.0099  run 0  two 80  line 171  p line 0.0476  p line pooled 0.0476  line within mean 140  line pooled mean 111
+  plant E3 2: value 147  null mean 118  null sd 9.91  excess 29.3  p parse 0.0099  run 4  two 85  line 165  p line 0.0476  p line pooled 0.0476  line within mean 139  line pooled mean 110
+  plant E3 3: value 145  null mean 114  null sd 9.98  excess 30.7  p parse 0.0099  run 3  two 79  line 159  p line 0.0476  p line pooled 0.0476  line within mean 137  line pooled mean 107
+  plant E3 4: value 152  null mean 115  null sd 10.1  excess 36.8  p parse 0.0099  run 1  two 73  line 161  p line 0.0476  p line pooled 0.0476  line within mean 135  line pooled mean 104
+  plant E3 5: value 151  null mean 118  null sd 7.9  excess 32.9  p parse 0.0099  run 2  two 76  line 168  p line 0.0476  p line pooled 0.0476  line within mean 132  line pooled mean 106
+  plant E3 on a pooled dealt wheel 0: value 114  null mean 115  null sd 13.9  excess -0.66  p parse 0.515  run 1  two 67  line 115  p line 0.19  p line pooled 0.238  line within mean 110  line pooled mean 108
+  plant E3 on a pooled dealt wheel 1: value 120  null mean 113  null sd 17.1  excess 6.65  p parse 0.485  run 3  two 60  line 99  p line 1  p line pooled 0.429  line within mean 105  line pooled mean 96.3
+  plant E3 on a pooled dealt wheel 2: value 107  null mean 118  null sd 11.9  excess -10.6  p parse 0.802  run 4  two 76  line 113  p line 0.143  p line pooled 0.333  line within mean 110  line pooled mean 109
+  f66r: value 55  null mean 58.3  null sd 10.1  excess -3.28  p parse 0.693  run 4  two 107  line 93  p line 0.762  p line pooled 0.286  line within mean 96.3  line pooled mean 86.3
+
+==============================================================================================================
+CONTROL TABLE (three_piece_flow f66r): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                    p parse                        run                        two                       line                     p line              p line pooled
+  plant E3                         6              148 [138 152]              117 [114 118]       9.716 [7.901 10.078]     0.0099 [0.0099 0.0297]       2.500 [0.0000 4.000]     79.500 [73.000 89.000]              165 [159 171]     0.0476 [0.0476 0.0476]     0.0476 [0.0476 0.0476]
+  plant E3 on a pooled dealt wheel     3              114 [107 120]              115 [113 118]     13.926 [11.899 17.054]     0.5149 [0.4851 0.8020]        3.000 [1.000 4.000]     67.000 [60.000 76.000]           113 [99.000 115]      0.1905 [0.1429 1.000]     0.3333 [0.2381 0.4286]
+  f66r                             1                     55.000                     58.280                     10.143                     0.6931                      4.000                        107                     93.000                     0.7619                     0.2857
+
+CHECKS (fixed in the registration)
+  found      p parse <= 0.05 over plant E3 (at least 0.8): 6 of 6 satisfy it  -> pass
+  foreign    p parse <= 0.05 over plant E3 on a pooled dealt wheel (at most 0.2): 0 of 3 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'plant E3', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p parse <= 0.05 per unit)
+  f66r                 value +0.6931  power 1.00, effect seen at power 9.044 = 0.30 of the reference  -> no (not p parse <= 0.05, power 1.00)
+  VERDICT: no
+  rule sha256 85ac956fa0f08d6bf687bb77f2d1c8a1586a98c45364010188f42d7e29337222, registered 2026-11-25T00:57:59Z; 10 rows, 105 s
+
+== the words of f66r parsed by rule d) with no setting ==
+  two pieces                  107   pooled dealt   83.8 +- 18.0
+  one written sign             55   pooled dealt   58.3 +- 10.1
+  run of one written sign       4   pooled dealt    3.1 +- 0.9
+  other middle                115   pooled dealt  125.1 +- 12.6
+  no start                      3   pooled dealt    6.6 +- 8.0
+  no end                        5   pooled dealt   12.1 +- 9.2
+  the middle sign of the words with one: o 27, e 11, k 5, d 4, t 3, l 2, p 1, y 1
+  two pieces: ok··al oke··dy qok··al oke··dy che··dy sh··dy ch··dy che··dy d··ar qok··eeody qok··eody qok··eody qok··ar sh··eky qok··eeody oke··dy ok··eody dy··ky ok··aiin qok··eody d··as dal··ky sh··ky qo··ky d··ar okee··y sh··dy dal··al she··dy chet··ar dar··d she··odal kar··dy ch··eky dal··y d··aiin che··dy oke··dy o··l che··eky …
+  one written sign: p·d·aiin ote·e·dy sh·d·dy che·e·o y·k·eeody che·k·eody d·o·l qo·p·aiin y·k·o ok·y·d she·o·d sh·o·r qo·t·y che·e·s a·k·ar pch·o·f qo·t·ar otal·o·r she·o·l l·o·r she·o·r che·o·r a·l·y sh·o·r qok·o·r d·o·l d·o·r o·l·y she·o·l sh·o·l che·o·l sh·o·l ote·e·dy y·k·eeody d·o·r y·d·aiin tch·e·o she·o·r r·o·l she·o·l …
+  run of one written sign: qok·ee·dar qok·ee·dy qok·ee·s qok·ee·y
+  other middle: op·che·dy che·fch·y y·pche·s ch·olpch·d oke·dal·s s·ai·r she·ke·y qok·sh·d y·kshe·dy ch·a·dy ok·ch·ody che·kee·y ch·ckh·y qo·te·dy qo·te·dal ch·cpheo·r y·ka·dy qo·te·y k·ol·ar k·odar·y ch·oekee·y ch·cth·o r·ot·aiin dsh·eo·l she·od·aiin t·ocphee·y k·a·ody qok·sh·y d·ai·r dsh·oldaii·r she·kai·r ch·ot·y y·ko·l qo·ch·eky sh·cth·y sh·okaii·r ch·ckhe·y sh·ol·dy qok·che·dy qo·pch·y …
+  no start: cthdy cfhol cphedy
+  no end: chap sh y l aiin
+  by the start of the word (ch-, sh-, other): ch: two pieces 19, one written sign 7, other middle 17, no end 1; sh: two pieces 19, one written sign 13, other middle 18, no end 1; other: two pieces 70, one written sign 34, run of one written sign 4, other middle 80, no start 3, no end 3
+
+== f66r written as head + one written sign + tail from one setting: per line 93, per block 80, the page 57 of 289 ==
+  1  2/9   ring 1 from `daiir` sign 2, ring 4 from `sheky` sign 4     | pdaiin oteedy
+  2  4/9   ring 1 from `karody` sign 1, ring 4 from `l` sign 1        | okal okedy qokal okedy
+  3  2/9   ring 3 from `lkeeol` sign 4, ring 4 from `o` sign 1        | cheeo chedy
+  4  2/10  ring 3 from `lkeeol` sign 3, ring 4 from `teodar` sign 4   | chdy chedy
+  5  7/8   ring 1 from `daram` sign 1, ring 4 from `teodar` sign 4    | qokeeody qokeody qokeody qokar sheky qokeeody okedy
+  6  3/8   ring 1 from `o` sign 1, ring 4 from `teodar` sign 2        | ykeeody okeody dyky
+  7  1/3   ring 1 from `v` sign 1, ring 4 from `o` sign 1             | okaiin
+  8  4/10  ring 1 from `karody` sign 1, ring 4 from `oteeody` sign 1  | dol qokeody qopaiin okyd
+  9  3/10  ring 1 from `sos` sign 3, ring 4 from `o` sign 1           | shky okeey shdy
+ 10  2/9   ring 1 from `okal` sign 3, ring 4 from `o` sign 1          | shedy sheod
+ 11  2/9   ring 1 from `karody` sign 1, ring 4 from `o` sign 1        | qoty kardy
+ 12  2/9   ring 3 from `lkeeol` sign 3, ring 4 from `teodar` sign 4   | cheky chedy
+ 13  2/9   ring 3 from `lkeeol` sign 3, ring 4 from `d` sign 1        | cheeky chky
+ 14  1/9   ring 1 from `otey` sign 1, ring 4 from `o` sign 1          | pchof
+ 15  4/10  ring 1 from `okal` sign 3, ring 4 from `o` sign 1          | sheol shed lor sheor
+ 16  2/10  ring 1 from `sos` sign 3, ring 4 from `teodar` sign 4      | okar shedy
+ 17  4/7   ring 1 from `daram` sign 1, ring 4 from `sheky` sign 2     | shor shedy qokor shes
+ 18  3/9   ring 1 from `sos` sign 3, ring 4 from `teodar` sign 4      | okeody shedy shedy
+ 19  3/12  ring 3 from `lkeeol` sign 3, ring 4 from `otodal` sign 3   | dol cheody dor
+ 20  4/9   ring 1 from `dal` sign 2, ring 4 from `y` sign 1           | oky qoky okees oly
+ 21  6/11  ring 1 from `okal` sign 3, ring 4 from `otodal` sign 3     | keody keody shedy sheol shol kedy
+ 22  3/10  ring 1 from `daram` sign 1, ring 4 from `otodal` sign 3    | sheody shol qokeody
+ 23  2/10  ring 1 from `ofol` sign 3, ring 4 from `teodar` sign 4     | oteedy ykeeody
+ 24  3/10  ring 1 from `daram` sign 1, ring 4 from `o` sign 1         | qoky shey dor
+ 25  2/9   ring 1 from `o` sign 1, ring 4 from `sheky` sign 4         | ydaiin shedy
+ 26  3/11  ring 1 from `dshdy` sign 1, ring 4 from `otodal` sign 3    | oteody otey rol
+ 27  2/9   ring 1 from `karody` sign 2, ring 4 from `teodar` sign 4   | qokedy qotal
+ 28  5/10  ring 1 from `daram` sign 1, ring 4 from `teodar` sign 3    | qokey qokal sheody qoky ldy
+ 29  2/9   ring 1 from `dkals` sign 2, ring 4 from `o` sign 1         | dor dalol
+ 30  3/8   ring 1 from `okal` sign 3, ring 4 from `sheky` sign 4      | sheol ldaiin kody
+ 31  3/9   ring 1 from `daram` sign 1, ring 4 from `l` sign 1         | shey qokol dkar
+ 32  2/5   ring 3 from `lkeeol` sign 4, ring 4 from `o` sign 1        | lkeedy chety
+
+== back: the share of plain letters the reader's rule d) gives back (key row; fingers fixed) ==
+E3: 410 settings; back median 0.737, max 0.966, >= 0.95: 45; words of the book among what is written: median 0.036, max 0.078
+E2: 410 settings; back median 0.745, max 1.000, >= 0.95: 40; words of the book among what is written: median 0.047, max 0.119
+E1: 410 settings; back median 0.740, max 1.000, >= 0.95: 40; words of the book among what is written: median 0.012, max 0.254
+
+== the enciphered Latin in the shape of f66r, 10 lines; key row ==
+f66r
+    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+    shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    dsheol okaiin sheodaiin
+    tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+
+E3, the finger of the starts fixed: head ring 3 from `tchor` sign 1, ring 4 from `y` sign 1; read back on this text 0.855 (table 0.884), of the book 0.056
+  the 17 heads: t tch tcho tchor sh k ke ked kedar d dal @172; d daiin aiin o ot
+  the 17 tails: y d as s teodar eodar odar dar ar otodal todal odal dal al sheky eky ky
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhilosofhicumnecgeomancianecce …
+    otfeky o@171;y @172;yeky ot@169;var aiinyteodar dal@172;otodal ooteodar ooeodar sh@171;as
+    kedar@172;sheky @172;otodal daloodal tchofy @172;@170;odal shyeky otval tch@172;todal kmar
+    d@170;sheky dxdar kedardky dalsteodar tchokteodar dty @172;dar tsteodar tchodteodar
+    dftodal tsas kedaroodal shdar @172;dy @172;ey tchofdal @172;vsheky tchooal dalvodal
+    @172;vas tchvodal shydal @172;oodal omteodar tchoveky ked@172;ar otytodal
+    drar aiinvas otss ottal tdar dsteodar @172;feodar kedarrteodar
+    kedar@171;teodar aiiney dalvodal
+    kmar d@170;sheky dxdar kedardteodar tcho@172;y aiinoal kedaryeky dear dvsheky kedarseky
+    sh@169;votodal shyar omy tchvodal o@172;teodar daiinfeky teteodar dalxdar kedar@169;vdal aiin@170;eodar
+    kedfteodar otss sheal tssheky doeky d@171;teodar aiinoal kedaryeky dear
+
+E3, the finger of the starts moving: head ring 3 from `tchor` sign 1, ring 4 from `y` sign 1; read back on this text 0.792 (table 0.884), of the book 0.056
+    otfeky ofche@171;y okeeoyeky yf@169;var chetyyteodar t@172;otodal ooteodar ofchoeodar she@171;as
+    okeeo@172;sheky dkotodal yoodal chefy dee@170;odal vyeky aiinval o@172;todal daromar
+    of@170;sheky okeexdar lkeedky arsteodar aroskteodar xty tchodar tchosteodar shdteodar
+    daiinftodal daiinsas voodal otdar ody lkey lkeefdal arovsheky soal chetyvodal
+    tchvas tchovodal keydal otaloodal ofcheymteodar sheveky okee@172;ar yytodal
+    chrar tchvas otalss shtal shdar osteodar dkedarfeodar chrteodar
+    chety@171;teodar shey aiinvodal
+    darmar o@170;sheky okexdar lkedteodar lkeeo@172;y choal chetyyeky tchoear @172;vsheky darseky
+    daiin@169;votodal oteyyar okeeomy okeeodvodal yf@172;teodar chetfeky cheteteodar voxdar ked@169;vdal v@170;eodar
+    ofteodar lss lkeeal lkessheky yoeky ch@171;teodar tchoal dyeky vear
+
+E2, the finger of the starts fixed: head ring 3 from `otey` sign 1, ring 4 from `y` sign 1; read back on this text 0.654 (table 0.660), of the book 0.109
+  the 17 heads: o ot ote otey o of ofch ofche ofchey sh she shes o d o ok oke
+  the 17 tails: y d as s teodar eodar odar dar ar otodal todal odal dal al sheky eky ky
+  plain: uittranstulissemultaetaferciusnammancianonestuerbumfhi …
+    okefar okeeky doy shesysheky ok@172;ky shfar oysheky ottodal oke@169;votodal
+    okoy oeeky oxeodar o@171;al otefar okeysheky shesoy shettodal osodal
+    otefar osodal osodal oysheky ok@172;ky o@171;al ot@172;ky shexeodar ofchefar
+    sh@170;dal o@170;dal ofmdar ofcheydas okettodal shesvteodar otekodar o@170;dal sheoy shesdas
+    ofcheyoy shesvteodar otedas o@169;votodal ofcheyttodal osodal otefar osodal
+    odas ofcheysodal oteoy sheseeky odas ofchey@170;dal shesvteodar odas
+    o@171;al shevteodar shessodal
+    odas otvteodar shesvteodar o@170;dal shesoy sheseeky ofchevteodar otevteodar okmdar okefar
+    okeysheky she@170;dal oteyfar ovteodar ote@172;ky shesrs okettodal doy otefar osodal
+    osodal ofcheyxeodar ofcheyrs ofar dvteodar oeeky ottodal osodal ofmdar
+
+E2, the finger of the starts moving: head ring 3 from `otey` sign 1, ring 4 from `y` sign 1; read back on this text 0.792 (table 0.660), of the book 0.109
+    okefar dkedeeky koy deeodalysheky d@172;ky vfar shesysheky okttodal dked@169;votodal
+    cheoy deeky dxeodar deeod@171;al vfar aiinysheky otoy shesttodal shessodal
+    dfar dsodal lkeesodal dkysheky k@172;ky chety@171;al x@172;ky tchxeodar kedarfar
+    otal@170;dal ofche@170;dal omdar ldas arottodal chetvteodar xkodar deeo@170;dal koy otdas
+    ooy shesvteodar ddas okee@169;votodal lkeettodal lkeesodal lkeeolfar lkeeolsodal
+    dkeddas ysodal cheoy deeeeky deedas tcho@170;dal daiinvteodar oteydas
+    otey@171;al dvteodar lkesodal
+    ddas dkvteodar chvteodar deeod@170;dal kedoy deeky otvteodar oteyvteodar okeeomdar yffar
+    dysheky tcho@170;dal kfar darvteodar v@172;ky ofcheyrs lkettodal arosoy yfar desodal
+    deeodalsodal kxeodar daiinrs otalfar ofchvteodar leeky lttodal lkesodal dkmdar
+
+E1, the finger of the starts fixed: head ring 1 from `soefchees` sign 1, ring 4 from `y` sign 1; read back on this text 0.765 (table 0.782), of the book 0.222
+  the 17 heads: s so soe soef soefch soefche soefchee soefchees l m s so sos o ok oke okey
+  the 17 tails: y d as s teodar eodar odar dar ar otodal todal odal dal al sheky eky ky
+  plain: uittranstulissemultaetaferc …
+    okey@172;ky lfar okeeeky okeeeky o@171;al soy sosodal okysheky okeeeky
+    okey@172;ky m@169;votodal lfar okysheky okysheky soefchvteodar sttodal okey@172;ky m@169;votodal
+    okeeeky soy soefchvteodar okeeeky soy soefchexeodar soefchvteodar o@171;al soedas
+    lfar okey@172;ky okysheky sosodal soy sttodal sttodal soy sosodal soedas
+    lfar soy sosodal sos@170;dal sosodal soefchvteodar okysheky okeeeky
+    okey@172;ky soefchvteodar o@171;al sold okey@172;ky sttodal soefchexeodar soefcheesmdar
+    lfar m@169;votodal sos@170;dal
+    okysheky sos@170;dal soefchexeodar soefcheesmdar lfar soedas okey@172;ky sttodal sosodal soefchvteodar
+    soedas soefcheekodar soefchvteodar sos@170;dal sttodal soy sosodal soedas lfar soy
+    sosodal soefchvteodar soedas soedas soefchvteodar m@169;votodal lfar sttodal soy
+
+E1, the finger of the starts moving: head ring 1 from `soefchees` sign 1, ring 4 from `y` sign 1; read back on this text 0.761 (table 0.782), of the book 0.222
+    okey@172;ky rkfar yteeky dkeeky op@171;al opoy osodal okalysheky dydaseeky
+    soeos@172;ky o@169;votodal soefcheefar defoysheky sarysheky yvteodar oteyttodal a@172;ky karo@169;votodal
+    qokeeky qokoy okalvteodar dydaseeky dydasoy sherxeodar svteodar oke@171;al okeesdas
+    soefchefar f@172;ky dysheky otsodal otoy dkalsttodal ottodal ooy rsodal okdas
+    qofar qooy lsodal sh@170;dal soesodal vsvteodar soefcheysheky defoeeky
+    dd@172;ky ytyvteodar d@171;al dkld dal@172;ky okettodal daramxeodar okalmdar
+    shkfar k@169;votodal soe@170;dal
+    soysheky o@170;dal dexeodar rkemdar sfar ddas dshd@172;ky pchttodal karsodal vvteodar
+    odas darkodar qokvteodar shk@170;dal shttodal shoy soesodal soeosdas okeesfar okeesoy
+    lsodal sosvteodar okdas okeydas defovteodar o@169;votodal ddalfar otettodal oteoy
+
+text                                     words dist  book  same  near  q!o   -y     -dy    -edy   -eody  -aiin  -ar    -al    -ol    len   ch-    sh-    unwritten
+f66r                                       289  224 1.000 0.012 0.023 0/44   0.540  0.301  0.145  0.073  0.062  0.059  0.048  0.097 5.39  0.152  0.176  0.014
+E3, the finger of the starts fixed         289  223 0.069 0.000 0.016 0/0    0.325  0.003  0.000  0.000  0.000  0.273  0.273  0.000 8.07  0.000  0.100  0.481
+E3, the finger of the starts moving        289  284 0.048 0.000 0.000 0/0    0.325  0.003  0.000  0.000  0.000  0.273  0.273  0.000 8.17  0.090  0.055  0.464
+E2, the finger of the starts fixed         289  101 0.111 0.016 0.000 0/0    0.301  0.000  0.000  0.000  0.000  0.301  0.291  0.000 7.70  0.000  0.183  0.408
+E2, the finger of the starts moving        289  227 0.035 0.008 0.004 0/0    0.301  0.000  0.000  0.000  0.000  0.301  0.291  0.000 8.01  0.090  0.052  0.436
+E1, the finger of the starts fixed         289   17 0.201 0.023 0.000 0/0    0.308  0.000  0.000  0.000  0.000  0.318  0.277  0.000 8.27  0.000  0.000  0.391
+E1, the finger of the starts moving        289  226 0.038 0.000 0.000 1/9    0.308  0.000  0.000  0.000  0.000  0.318  0.277  0.000 7.91  0.000  0.066  0.405

@@ -138,9 +138,10 @@ def drawn() -> Wheel:
     return as_wheel({ring: tuple(wheel_data.glyphs(ring)) for ring in OUTPUT_RINGS})
 
 
-def dealt(seed: int) -> Wheel:
+def dealt(seed: int, pooled: bool = False) -> Wheel:
+    """The items dealt matched within each ring, or (pooled) among rings 1, 3, 4 too; the marks stay."""
     source = {ring: tuple(wheel_data.glyphs(ring)) for ring in OUTPUT_RINGS}
-    return as_wheel(dealt_items.dealt_rings(source, random.Random(seed), matched=True))
+    return as_wheel(dealt_items.dealt_rings(source, random.Random(seed), pooled=pooled, matched=True))
 
 
 def as_wheel(rings: dict) -> Wheel:

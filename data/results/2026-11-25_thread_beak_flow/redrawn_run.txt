@@ -1,0 +1,47 @@
+errors per sheet: turn +-0.5 of a place, pin off centre up to 0.02 of the radius, ellipse up to 0.02; 20 draws
+
+share of the words of the sample that are another word on the redrawn wheel
+setting                                                       turn               eccentric                 stretch               all three    all three, half size
+A, the setting of f66r.54                                    0.000                   0.581                   0.576                   0.783                   0.473
+A, most read back x words of the book                        0.037                   0.387                   0.299                   0.374                   0.284
+A, the same with the tail whole                              0.037                   0.172                   0.169                   0.203                   0.172
+B1 with a step                                               0.002                   0.363                   0.188                   0.404                   0.213
+B1 with a step, pieces whole                                 0.000                   0.295                   0.160                   0.334                   0.175
+flows C and D: the strips of rings 1, 3, 4 on every redrawn wheel are the drawn ones: True (0.000 everywhere)
+
+share of places that get another piece, by the distance (degrees around the ring) from the mark that was aligned; all three errors
+what is read                                                   0-15    15-30    30-45    45-90   90-135  135-180
+ring 4 under the row, its v on a sign, whole                  0.021    0.065    0.069    0.142    0.160    0.258
+ring 4 under the row, its v on a sign, lastrow                0.021    0.065    0.084    0.177    0.230    0.268
+ring 3 under the row, its v on a sign, whole                  0.011    0.051    0.072    0.143    0.147    0.171
+ring 3 under the row, its v on a sign, lastrow                0.018    0.085    0.105    0.195    0.240    0.238
+ring 1 over the row, laid at the zero line, whole             0.000    0.070    0.100    0.235    0.186    0.232
+ring 1 over the row, laid at the zero line, firstrow          0.000    0.070    0.100    0.291    0.208    0.262
+ring 4 under the row, its v on a sign, whole, half size       0.010    0.029    0.037    0.068    0.076    0.126
+ring 4 under the row, its v on a sign, lastrow, half size     0.010    0.029    0.045    0.084    0.113    0.131
+ring 3 under the row, its v on a sign, whole, half size       0.006    0.031    0.037    0.068    0.076    0.087
+ring 3 under the row, its v on a sign, lastrow, half size     0.010    0.048    0.051    0.095    0.122    0.118
+ring 1 over the row, laid at the zero line, whole, half size    0.000    0.070    0.058    0.126    0.117    0.109
+ring 1 over the row, laid at the zero line, firstrow, half size    0.000    0.070    0.058    0.138    0.125    0.129
+
+== rigid sheets, every item trembling against its own ring by a share of a glyph ==
+median glyph: ring 1 1.60 degrees, ring 3 2.40 degrees, ring 4 3.60 degrees; a place of the row 5.29
+share of the words of the sample that are another word
+setting                                        1/3 reg   1/3 shift     1/2 reg   1/2 shift       1 reg     1 shift
+A, the setting of f66r.54                        0.452       0.854       0.607       0.875       0.877       0.903
+A, most read back x words of the book            0.291       0.403       0.382       0.448       0.480       0.565
+A, the same with the tail whole                  0.200       0.167       0.228       0.181       0.251       0.203
+B1 with a step                                   0.223       0.424       0.320       0.482       0.585       0.640
+B1 with a step, pieces whole                     0.183       0.395       0.262       0.438       0.489       0.559
+
+share of places that get another piece at half a glyph, by the piece
+  ring 1 over the row, in register, whole    0.115
+  ring 1 over the row, in register, firstrow 0.128
+  ring 4 under the row, its v on a sign, whole    0.232
+  ring 4 under the row, its v on a sign, lastrow  0.277
+  ring 4 under the row, its v on a sign, droprow  0.071
+  ring 3 under the row, its v on a sign, whole    0.133
+  ring 3 under the row, its v on a sign, lastrow  0.193
+  ring 3 under the row, its v on a sign, droprow  0.130
+  ring 1 over the row, one shift, whole    0.333
+  ring 1 over the row, one shift, firstrow 0.408
