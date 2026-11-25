@@ -1,0 +1,23 @@
+anchors of ring 1: saly soeos vs ar okees soefchees sos okey defo rkedam sh ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin o d l m f o s y a r v r d o o l o k d o l
+tolerance under the cut: 2.65 degrees
+
+rary    [y o]: no anchor
+sals    [s sh]: r1 saly: sal + s (a sign of the block)
+qor     [y d o]: r1 qokar: qo + r, under the cut d
+dary    [f @169;]: r1 daram: dar + y
+ykeol   [x air]: no anchor
+saly    [d sh]: r1 saly whole, under the cut d
+salf    [y f]: r1 saly: sal + f (a sign of the block)
+fary    [f y o]: no anchor
+qotesy  [d s]: no anchor
+ykaly   [f e @172;]: no anchor
+doly    [x t o]: r1 d o l: dol + y
+saiin   [@195; l]: r1 saiin whole, under the cut @172;
+qokal   [r t]: r1 qokar: qoka + l, under the cut r
+qolsa   [o x]: no anchor
+raral   [p d]: no anchor
+
+words of 15 that go: form 8, sign 4, under 4, both 2
+  null signs (2000): form 8.00 +- 0.00 (p 1.000), sign 3.04 +- 0.90 (p 0.281), under 1.90 +- 1.05 (p 0.068), both 0.48 +- 0.57 (p 0.040)
+  null wheel (200): form 7.01 +- 0.12 (p 0.020), sign 4.01 +- 0.10 (p 1.000), under 1.16 +- 0.92 (p 0.025), both 0.66 +- 0.67 (p 0.114)
+  null book (2000): form 4.39 +- 1.47 (p 0.018), sign 1.81 +- 1.18 (p 0.083), under 0.78 +- 0.82 (p 0.004), both 0.32 +- 0.54 (p 0.035)

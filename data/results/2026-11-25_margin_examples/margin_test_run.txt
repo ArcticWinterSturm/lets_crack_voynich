@@ -1,0 +1,125 @@
+f66r: 15 blocks; 2376 settings x 1992 copies = 4732992 members
+blocks: rary [y o]; sals [s sh]; qor [y d o]; dary [f @169;]; ykeol [x air]; saly [d sh]; salf [y f]; fary [f y o]; qotesy [d s]; ykaly [f e @172;]; doly [x t o]; saiin [@195; l]; qokal [r t]; qolsa [o x]; raral [p d]
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan)
+modules: margin_common.py sha256 86b1437e52e0df3e
+CONTROL box.control 0.1: margin_examples
+registered 2026-11-25T00:23:05Z before any measurement; rule sha256 53ceefec9fdb1ef06dc8debe69adff49f43fb1f6531bab5d1e9f765add138b86
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "891cd154356537c18e2aba816128edd71b1384fe00a1a425c1814e697ddff659",
+ "name": "margin_examples",
+ "plant": null,
+ "rule": {
+  "changes": "the family was cut for time before any null: a copy of three parts takes four kinds of part instead of six, ring 3 is not stepped; the two planted members were chosen by what they write from the true signs (varied words), not by any number of the manuscript",
+  "checks": [
+   {
+    "candidates": [
+     "plant aim",
+     "plant carried"
+    ],
+    "condition": "rank <= 1",
+    "name": "found",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": [
+     "plant aim",
+     "plant carried"
+    ],
+    "condition": "p max <= 0.05",
+    "name": "above",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant 8 of 15",
+    "condition": "p max <= 0.05",
+    "name": "eight",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "plant from dealt signs",
+    "condition": "p max <= 0.05",
+    "name": "dealt signs",
+    "summary": "at most 0.2"
+   }
+  ],
+  "holds": "p max <= 0.05",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 8 of 15",
+   "sd": "null sd",
+   "share": 1.0
+  },
+  "prediction": "the full plants give 13 words or more and stand above the three nulls, the plant of 8 of 15 too; the plant from dealt signs does not. Manuscript: seen before this run on the drawn wheel while the code was timed: the best member writes 2 of 15 (saly and saiin, whole items of ring 1) and one dealing of the signs gave 1, one dealt wheel 2; it is expected NOT to hold.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "p signs",
+   "p wheel",
+   "p book",
+   "p max",
+   "letters",
+   "p letters",
+   "rank"
+  ]
+ },
+ "script": "margin_test.py",
+ "script sha256": "045c995f65ffa59929dd63755c3a6c9993d63cd794515c879277622155551941",
+ "seed": 1125,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the full plants give 13 words or more and stand above the three nulls, the plant of 8 of 15 too; the plant from dealt signs does not. Manuscript: seen before this run on the drawn wheel while the code was timed: the best member writes 2 of 15 (saly and saiin, whole items of ring 1) and one dealing of the signs gave 1, one dealt wheel 2; it is expected NOT to hold.
+changes of the tool after an earlier look (known before this run):
+  the family was cut for time before any null: a copy of three parts takes four kinds of part instead of six, ring 3 is not stepped; the two planted members were chosen by what they write from the true signs (varied words), not by any number of the manuscript
+  plant aim 0: words od sho od akeesn vs@172; sho ff os sr okeese os ls soeost vd d@170;
+  plant aim 0: exact 13 (null 3.42 +- 1.08; p signs 0.050, wheel 0.050, book 0.050), letters 43 (null 16.5, p 0.050), rank 1
+  plant aim 1: words od sho od okeesn vsm sho ff @172;s sr okeese os ls somost vd d@170;
+  plant aim 1: exact 13 (null 2.93 +- 0.92; p signs 0.050, wheel 0.050, book 0.050), letters 43 (null 16.4, p 0.050), rank 1
+  plant carried 0: words okeyl or on ddalx ytyc fk sard okeyl shk dshdyr fr sho dkalsl okeyt otyy
+  plant carried 0: exact 13 (null 1.82 +- 0.50; p signs 0.050, wheel 0.050, book 0.050), letters 56 (null 14.5, p 0.050), rank 1
+  plant 8 of 15 0: words od sho rd dary ykeol saly ff fary sr okee@171;e doly saiin qokal vd d@170;
+  plant 8 of 15 0: exact 6 (null 2.09 +- 0.39; p signs 0.050, wheel 0.050, book 0.050), letters 20 (null 13.6, p 0.050), rank nan
+  plant 8 of 15 1: words rary sals sd dary ykeol sho ff fary qotesy okeese os saiin soeost id d@170;
+  plant 8 of 15 1: exact 6 (null 2.12 +- 0.43; p signs 0.050, wheel 0.050, book 0.050), letters 24 (null 14.4, p 0.050), rank nan
+  plant from dealt signs 0: words fp ls d@170; vsm vd okeese sr os sho od od sho os okeesn soeomt
+  plant from dealt signs 0: exact 2 (null 2.77 +- 0.87; p signs 1.000, wheel 1.000, book 1.000), letters 13 (null 12.5, p 0.850), rank nan
+  f66r: exact 2 (null 1.13 +- 0.34; p signs 0.200, wheel 0.100, book 0.167), letters 18 (null 16.0, p 0.700), rank nan
+best on f66r: 2 words exact (401 members listed), 18 letters of 67
+
+==============================================================================================================
+CONTROL TABLE (margin_examples): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                    p signs                    p wheel                     p book                      p max                    letters                  p letters                       rank
+  plant aim                        2     13.000 [13.000 13.000]        3.175 [2.930 3.421]       1.004 [0.9231 1.085]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     43.000 [43.000 43.000]     0.0500 [0.0500 0.0500]        1.000 [1.000 1.000]
+  plant carried                    1                     13.000                      1.825                     0.5044                     0.0500                     0.0500                     0.0500                     0.0500                     56.000                     0.0500                      1.000
+  plant 8 of 15                    2        6.000 [6.000 6.000]        2.105 [2.088 2.123]     0.4083 [0.3910 0.4255]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     0.0500 [0.0500 0.0500]     22.000 [20.000 24.000]     0.0500 [0.0500 0.0500]                          -
+  plant from dealt signs           1                      2.000                      2.772                     0.8664                      1.000                      1.000                      1.000                      1.000                     13.000                     0.8500                          -
+  f66r                             1                      2.000                      1.130                     0.3384                     0.2000                     0.1000                     0.1667                     0.2000                     18.000                     0.7000                          -
+
+CHECKS (fixed in the registration)
+  found      rank <= 1 over plant aim, plant carried (at least 0.8): 3 of 3 satisfy it  -> pass
+  above      p max <= 0.05 over plant aim, plant carried (at least 0.8): 3 of 3 satisfy it  -> pass
+  eight      p max <= 0.05 over plant 8 of 15 (at least 0.8): 2 of 2 satisfy it  -> pass
+  dealt signs p max <= 0.05 over plant from dealt signs (at most 0.2): 0 of 1 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'plant 8 of 15', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: p max <= 0.05 per unit)
+  f66r                 value +0.2  power 1.00, effect seen at power 0.3017 = 0.08 of the reference  -> no (not p max <= 0.05, power 1.00)
+  VERDICT: no
+  rule sha256 53ceefec9fdb1ef06dc8debe69adff49f43fb1f6531bab5d1e9f765add138b86, registered 2026-11-25T00:23:05Z; 7 rows, 1104 s
+no member writes 8 words above the nulls: the lines of f66r are not run

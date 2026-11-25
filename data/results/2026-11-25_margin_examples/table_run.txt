@@ -1,0 +1,608 @@
+blocks of the paper reading against the table of heights (signs):
+  rary    y o          f66r.50-f66r.51
+  sals    s sh         f66r.52-f66r.53
+  qor     y d o        f66r.54-f66r.56
+  dary    f @169;      f66r.57-f66r.58
+  ykeol   x air        f66r.59-f66r.60   heights: x air d
+  saly    d sh         f66r.61-f66r.62   heights: sh y
+  salf    y f          f66r.63-f66r.64   heights: f f
+  fary    f y o        f66r.65-f66r.66   heights: y o
+  qotesy  d s          f66r.67-f66r.68   heights: d s f
+  ykaly   f e @172;    f66r.69-f66r.71   heights: e @172;
+  doly    x t o        f66r.72-f66r.73   heights: x t
+  saiin   @195; l      f66r.74-f66r.75   heights: o @195; l
+  qokal   r t          f66r.76-f66r.77
+  qolsa   o x          f66r.78-f66r.79   heights: o x p
+  raral   p d          f66r.80-f66r.81   heights: d
+
+ways per word: all / as drawn / within one place / with a sign of the block on the ray / the same and within one place; pieces 1, 2, 3
+  rary    [y o]: 1259 / 2 / 2 / 359 / 0; pieces 0, 0, 1259
+  sals    [s sh]: 2013 / 1 / 5 / 1084 / 2; pieces 0, 24, 1989
+  qor     [y d o]: 132 / 0 / 0 / 35 / 0; pieces 0, 12, 120
+  dary    [f @169;]: 2749 / 2 / 4 / 175 / 0; pieces 0, 94, 2655
+  ykeol   [x air]: 106 / 0 / 0 / 0 / 0; pieces 0, 0, 106
+  saly    [d sh]: 2100 / 1 / 1 / 46 / 0; pieces 1, 26, 2073
+  salf    [y f]: 550 / 0 / 1 / 306 / 1; pieces 0, 4, 546
+  fary    [f y o]: 394 / 0 / 0 / 289 / 0; pieces 0, 0, 394
+  qotesy  [d s]: 0 / 0 / 0 / 0 / 0; pieces 0, 0, 0
+  ykaly   [f e @172;]: 327 / 0 / 0 / 0 / 0; pieces 0, 0, 327
+  doly    [x t o]: 486 / 1 / 1 / 49 / 0; pieces 0, 0, 486
+  saiin   [@195; l]: 823 / 4 / 4 / 151 / 1; pieces 1, 162, 660
+  qokal   [r t]: 92 / 2 / 2 / 0 / 0; pieces 0, 20, 72
+  qolsa   [o x]: 0 / 0 / 0 / 0 / 0; pieces 0, 0, 0
+  raral   [p d]: 391 / 0 / 1 / 24 / 0; pieces 0, 0, 391
+
+rary [y o]: 1259 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  r (r1:36 r whole at 199.3) + ar (r4:29 teodar right at 188.8, turn +10.5) + y (r2:48 y whole at 207.1, turn -7.8); turned; row sign y*
+  r (r4:29 teodar right at 193.9, turn +13.2) + ar (r3:23 kedar right at 213.9, turn -6.8) + y (r2:48 y whole at 207.1); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r3:10 dkedar right at 57.6, turn -12.0) + y (r4:11 y whole at 31.8, turn +13.8); turned; row sign o*
+  r (r4:29 teodar right at 193.9, turn +14.1) + ar (r3:23 kedar right at 213.9, turn -5.9) + y (r1:37 okeey right at 208.0); turned; row sign y*
+  r (r1:36 r whole at 199.3) + ar (r3:23 kedar right at 213.9, turn -14.6) + y (r2:48 y whole at 207.1, turn -7.8); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r3:10 dkedar right at 57.6, turn -12.0) + y (r2:14 y whole at 29.6, turn +16.0); turned; row sign y*
+  r (r3:21 tchor right at 193.3, turn +13.8) + ar (r4:29 teodar right at 188.8, turn +18.3) + y (r2:48 y whole at 207.1); turned; row sign y*
+  r (r3:23 kedar right at 216.3, turn -9.2) + ar (r4:29 teodar right at 188.8, turn +18.3) + y (r2:48 y whole at 207.1); turned; row sign y*
+  r (r3:21 tchor right at 193.3, turn +14.8) + ar (r4:29 teodar right at 188.8, turn +19.2) + y (r1:37 okeey right at 208.0); turned; row sign y*
+  r (r3:23 kedar right at 216.3, turn -8.3) + ar (r4:29 teodar right at 188.8, turn +19.2) + y (r1:37 okeey right at 208.0); turned; row sign y*
+  r (r3:23 kedar right at 216.3, turn +10.6) + ar (r1:39 qokar right at 226.9) + y (r2:48 y whole at 207.1, turn +19.8); turned; row sign y*
+  r (r1:24 daiir right at 110.0) + ar (r4:18 ar whole at 89.6, turn +20.3) + y (r2:31 y whole at 121.0, turn -11.0); turned; row sign y*
+  r (r1:39 qokar right at 228.8) + ar (r3:23 kedar right at 213.9, turn +15.0) + y (r2:48 y whole at 207.1, turn +21.7); turned; row sign y*
+  r (r1:24 daiir right at 110.0) + ar (r3:12 aros left at 82.6, turn +27.4) + y (r2:31 y whole at 121.0, turn -11.0); turned; row sign y*
+  r (r4:29 teodar right at 193.9, turn +33.0) + ar (r1:39 qokar right at 226.9) + y (r2:48 y whole at 207.1, turn +19.8); turned; row sign y*
+  r (r3:21 tchor right at 193.3, turn +33.6) + ar (r1:39 qokar right at 226.9) + y (r2:48 y whole at 207.1, turn +19.8); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r3:12 aros left at 82.6, turn -37.0) + y (r2:14 y whole at 29.6, turn +16.0); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r3:12 aros left at 82.6, turn -37.0) + y (r4:11 y whole at 31.8, turn +13.8); turned; row sign o*
+  r (r4:18 ar right at 89.6, turn +31.3) + ar (r3:12 aros left at 82.6, turn +38.4) + y (r2:31 y whole at 121.0); turned; row sign y*
+  r (r4:16 r whole at 69.5, turn -40.0) + ar (r3:10 dkedar right at 57.6, turn -28.0) + y (r2:14 y whole at 29.6); turned; row sign y*
+  r (r1:39 qokar right at 228.8) + ar (r4:29 teodar right at 188.8, turn +40.1) + y (r2:48 y whole at 207.1, turn +21.7); turned; row sign y*
+  r (r3:10 dkedar right at 60.1, turn +11.2) + ar (r1:19 sar right at 71.3) + y (r2:14 y whole at 29.6, turn +41.7); turned; row sign y*
+  r (r4:16 r whole at 69.5) + ar (r1:19 sar right at 71.3) + y (r2:14 y whole at 29.6, turn +41.7); turned; row sign y*
+  r (r4:18 ar right at 89.6, turn -18.3) + ar (r1:19 sar right at 71.3) + y (r2:14 y whole at 29.6, turn +41.7); turned; row sign y*
+  r (r1:31 r whole at 163.4) + ar (r4:29 teodar right at 188.8, turn -25.4) + y (r2:31 y whole at 121.0, turn +42.5); turned; row sign y*
+  r (r1:19 sar right at 73.2) + ar (r3:10 dkedar right at 57.6, turn +15.6) + y (r2:14 y whole at 29.6, turn +43.6); turned; row sign y*
+  r (r1:19 sar right at 73.2) + ar (r3:12 aros left at 82.6, turn -9.4) + y (r2:14 y whole at 29.6, turn +43.6); turned; row sign y*
+  r (r1:19 sar right at 73.2) + ar (r4:18 ar whole at 89.6, turn -16.4) + y (r2:14 y whole at 29.6, turn +43.6); turned; row sign y*
+  r (r1:31 r whole at 163.4) + ar (r4:29 teodar right at 188.8, turn -25.4) + y (r2:48 y whole at 207.1, turn -43.7); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r4:18 ar whole at 89.6, turn -44.0) + y (r2:14 y whole at 29.6, turn +16.0); turned; row sign y*
+  r (r1:16 rkedam left at 45.6) + ar (r4:18 ar whole at 89.6, turn -44.0) + y (r3:11 yf left at 70.9, turn -25.3); turned; row sign o*
+  r (r1:19 sar right at 73.2) + ar (r3:10 dkedar right at 57.6, turn +15.6) + y (r2:31 y whole at 121.0, turn -47.7); turned; row sign y*
+  r (r1:19 sar right at 73.2) + ar (r3:12 aros left at 82.6, turn -9.4) + y (r2:31 y whole at 121.0, turn -47.7); turned; row sign y*
+  r (r1:19 sar right at 73.2) + ar (r4:18 ar whole at 89.6, turn -16.4) + y (r2:31 y whole at 121.0, turn -47.7); turned; row sign y*
+  r (r4:3 r whole at 323.2, turn +16.3) + ar (r1:4 ar whole at 339.6) + y (r2:65 y whole at 290.9, turn +48.6); turned; row sign y*
+  r (r3:10 dkedar right at 60.1, turn +11.2) + ar (r1:19 sar right at 71.3) + y (r2:31 y whole at 121.0, turn -49.6); turned; row sign y*
+  r (r4:16 r whole at 69.5) + ar (r1:19 sar right at 71.3) + y (r2:31 y whole at 121.0, turn -49.6); turned; row sign y*
+  r (r4:18 ar right at 89.6, turn -18.3) + ar (r1:19 sar right at 71.3) + y (r2:31 y whole at 121.0, turn -49.6); turned; row sign y*
+  r (r4:3 r whole at 323.2, turn +16.3) + ar (r1:4 ar whole at 339.6) + y (r2:14 y whole at 29.6, turn -50.0); turned; row sign y*
+  r (r1:31 r whole at 163.4) + ar (r3:23 kedar right at 213.9, turn -50.4) + y (r2:31 y whole at 121.0, turn +42.5); turned; row sign y*
+
+sals [s sh]: 2013 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  s (r2:28 s whole at 100.1, turn +36.6) + als (r1:27 dkals right at 136.8); turned; row sign s*
+  sal (r1:1 saly left at 318.7) + s (r2:62 s whole at 273.4, turn +45.3); turned; row sign s*
+  sal (r1:1 saly left at 318.7) + s (r2:11 s whole at 10.2, turn -51.6); turned; row sign s*
+  s (r2:45 s whole at 190.7, turn -53.9) + als (r1:27 dkals right at 136.8); turned; row sign s*
+  s (r2:11 s whole at 10.2, turn +126.5) + als (r1:27 dkals right at 136.8); turned; row sign s*
+  sal (r1:1 saly left at 318.7) + s (r2:45 s whole at 190.7, turn +128.0); turned; row sign s*
+  s (r2:62 s whole at 273.4, turn -136.6) + als (r1:27 dkals right at 136.8); turned; row sign s*
+  sal (r1:1 saly left at 318.7) + s (r2:28 s whole at 100.1, turn -141.4); turned; row sign s*
+  s (r4:24 s whole at 137.4) + als (r1:27 dkals right at 136.8); as drawn; row sign o
+  s (r4:20 s whole at 106.2, turn +30.5) + als (r1:27 dkals right at 136.8); turned; row sign o
+  s (r4:28 as right at 168.8, turn -32.0) + als (r1:27 dkals right at 136.8); turned; row sign o
+  sal (r1:1 saly left at 318.7) + s (r3:3 shes right at 350.8, turn -32.2); turned; row sign d
+  sal (r1:1 saly left at 318.7) + s (r4:34 s whole at 282.0, turn +36.7); turned; row sign d
+  s (r3:13 s whole at 92.5, turn +44.3) + als (r1:27 dkals right at 136.8); turned; row sign o
+  s (r3:12 aros right at 85.7, turn +51.0) + als (r1:27 dkals right at 136.8); turned; row sign o
+  sal (r1:1 saly left at 318.7) + s (r4:10 s whole at 24.2, turn -65.6); turned; row sign d
+  s (r4:10 s whole at 24.2, turn +112.5) + als (r1:27 dkals right at 136.8); turned; row sign o
+  sal (r1:1 saly left at 318.7) + s (r3:12 aros right at 85.7, turn -127.0); turned; row sign d
+  sal (r1:1 saly left at 318.7) + s (r3:13 s whole at 92.5, turn -133.8); turned; row sign d
+  s (r4:34 s whole at 282.0, turn -145.2) + als (r1:27 dkals right at 136.8); turned; row sign o
+  s (r3:3 shes right at 350.8, turn +145.9) + als (r1:27 dkals right at 136.8); turned; row sign o
+  sal (r1:1 saly left at 318.7) + s (r4:20 s whole at 106.2, turn -147.5); turned; row sign d
+  sal (r1:1 saly left at 318.7) + s (r4:28 as right at 168.8, turn +149.9); turned; row sign d
+  sal (r1:1 saly left at 318.7) + s (r4:24 s whole at 137.4, turn -178.7); turned; row sign d
+  s (r1:46 dydas right at 277.4) + al (r3:28 otal right at 272.9) + s (r2:62 s whole at 273.4, turn +4.0); one place; row sign s*
+  s (r2:62 s whole at 273.4, turn +4.0) + al (r3:28 otal right at 272.9) + s (r1:46 dydas right at 277.4); one place; row sign s*
+  s (r2:62 s whole at 273.4) + al (r3:28 otal right at 272.9) + s (r4:34 s whole at 282.0, turn -8.6); turned; row sign s*
+  s (r4:34 s whole at 282.0, turn -8.6) + al (r3:28 otal right at 272.9) + s (r2:62 s whole at 273.4); turned; row sign s*
+  s (r2:45 s whole at 190.7, turn -12.6) + al (r1:33 dal right at 178.1) + s (r4:28 as right at 168.8, turn +9.3); turned; row sign s*
+  s (r4:28 as right at 168.8, turn +9.3) + al (r1:33 dal right at 178.1) + s (r2:45 s whole at 190.7, turn -12.6); turned; row sign s*
+  s (r2:62 s whole at 273.4, turn -8.7) + al (r1:45 shkeal right at 264.7) + s (r4:34 s whole at 282.0, turn -17.3); turned; row sign s*
+  s (r4:34 s whole at 282.0, turn -17.3) + al (r1:45 shkeal right at 264.7) + s (r2:62 s whole at 273.4, turn -8.7); turned; row sign s*
+  s (r2:28 s whole at 100.1, turn -18.4) + al (r1:20 ddal right at 81.7) + s (r3:12 aros right at 85.7, turn -4.0); turned; row sign s*
+  s (r2:28 s whole at 100.1, turn -18.4) + al (r1:20 ddal right at 81.7) + s (r3:13 s whole at 92.5, turn -10.8); turned; row sign s*
+  s (r3:12 aros right at 85.7, turn -4.0) + al (r1:20 ddal right at 81.7) + s (r2:28 s whole at 100.1, turn -18.4); turned; row sign s*
+  s (r3:13 s whole at 92.5, turn -10.8) + al (r1:20 ddal right at 81.7) + s (r2:28 s whole at 100.1, turn -18.4); turned; row sign s*
+  s (r2:28 s whole at 100.1, turn -18.4) + al (r1:20 ddal right at 81.7) + s (r4:20 s whole at 106.2, turn -24.5); turned; row sign s*
+  s (r4:20 s whole at 106.2, turn -24.5) + al (r1:20 ddal right at 81.7) + s (r2:28 s whole at 100.1, turn -18.4); turned; row sign s*
+  s (r2:45 s whole at 190.7) + al (r3:19 deeodal right at 164.1, turn +26.6) + s (r4:28 as right at 168.8, turn +21.9); turned; row sign s*
+  s (r4:28 as right at 168.8, turn +21.9) + al (r3:19 deeodal right at 164.1, turn +26.6) + s (r2:45 s whole at 190.7); turned; row sign s*
+
+qor [y d o]: 132 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  qo (r1:39 qokar left at 225.2) + r (r3:23 kedar right at 216.3, turn +8.9); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r4:29 teodar right at 193.9, turn +31.3); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r3:21 tchor right at 193.3, turn +31.9); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r4:3 r whole at 323.2, turn -98.0); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r4:18 ar right at 89.6, turn +135.6); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r4:16 r whole at 69.5, turn +155.6); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r3:10 dkedar right at 60.1, turn +165.1); turned; row sign d*
+  qo (r1:39 qokar left at 225.2) + r (r2:54 r whole at 231.2, turn -6.1); turned; row sign r
+  q (r1:39 qokar left at 223.4) + or (r3:21 tchor right at 189.4, turn +34.0); turned; row sign l
+  qo (r1:39 qokar left at 225.2) + r (r2:37 r whole at 150.8, turn +74.4); turned; row sign r
+  qo (r1:39 qokar left at 225.2) + r (r2:3 r whole at 324.8, turn -99.6); turned; row sign r
+  qo (r1:39 qokar left at 225.2) + r (r2:20 r whole at 61.1, turn +164.1); turned; row sign r
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r3:23 kedar right at 216.3, turn +7.1); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r4:29 teodar right at 193.9, turn +29.5); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r3:21 tchor right at 193.3, turn +30.2); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r3:21 tchor right at 193.3, turn +30.2); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r3:23 kedar right at 216.3, turn +7.1); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r4:29 teodar right at 193.9, turn +29.5); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r3:21 tchor right at 193.3, turn +30.2); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r3:23 kedar right at 216.3, turn +7.1); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r4:29 teodar right at 193.9, turn +29.5); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r4:3 r whole at 323.2, turn -99.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r4:3 r whole at 323.2, turn -99.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r4:3 r whole at 323.2, turn -99.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r4:18 ar right at 89.6, turn +133.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r4:18 ar right at 89.6, turn +133.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r4:18 ar right at 89.6, turn +133.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r4:16 r whole at 69.5, turn +153.9); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r4:16 r whole at 69.5, turn +153.9); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r4:16 r whole at 69.5, turn +153.9); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:0 o whole at 309.3, turn -85.9) + r (r3:10 dkedar right at 60.1, turn +163.3); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:34 o whole at 136.3, turn +87.2) + r (r3:10 dkedar right at 60.1, turn +163.3); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:51 o whole at 220.8, turn +2.7) + r (r3:10 dkedar right at 60.1, turn +163.3); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r3:10 dkedar right at 60.1, turn +163.3); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r3:21 tchor right at 193.3, turn +30.2); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r3:23 kedar right at 216.3, turn +7.1); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r4:3 r whole at 323.2, turn -99.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r4:16 r whole at 69.5, turn +153.9); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r4:18 ar right at 89.6, turn +133.8); turned; row sign o*
+  q (r1:39 qokar left at 223.4) + o (r2:17 o whole at 47.2, turn +176.3) + r (r4:29 teodar right at 193.9, turn +29.5); turned; row sign o*
+
+dary [f @169;]: 2749 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  dar (r3:10 dkedar right at 54.9, turn +36.8) + y (r1:21 yty left at 91.7); turned; row sign @169;v*
+  dar (r3:10 dkedar right at 54.9, turn +37.7) + y (r1:21 yty right at 92.6); turned; row sign @169;v*
+  dar (r4:29 teodar right at 186.1, turn -93.5) + y (r1:21 yty right at 92.6); turned; row sign @169;v*
+  dar (r4:29 teodar right at 186.1, turn -94.4) + y (r1:21 yty left at 91.7); turned; row sign @169;v*
+  dar (r3:23 kedar right at 210.7, turn -118.1) + y (r1:21 yty right at 92.6); turned; row sign @169;v*
+  dar (r3:23 kedar right at 210.7, turn -119.0) + y (r1:21 yty left at 91.7); turned; row sign @169;v*
+  dar (r3:29 daro left at 287.1, turn +164.6) + y (r1:21 yty left at 91.7); turned; row sign @169;v*
+  dar (r3:29 daro left at 287.1, turn +165.5) + y (r1:21 yty right at 92.6); turned; row sign @169;v*
+  dar (r3:23 kedar right at 210.7) + y (r1:37 okeey right at 208.0); as drawn; row sign y
+  dar (r4:29 teodar right at 186.1) + y (r1:34 karody right at 190.6); as drawn; row sign s
+  dar (r3:23 kedar right at 210.7, turn -3.6) + y (r2:48 y whole at 207.1); one place; row sign y
+  dar (r3:29 daro left at 287.1, turn +3.8) + y (r2:65 y whole at 290.9); one place; row sign y
+  dar (r1:38 daram left at 216.6) + y (r2:48 y whole at 207.1, turn +9.4); turned; row sign y
+  dar (r3:23 kedar right at 210.7, turn -20.1) + y (r1:34 karody right at 190.6); turned; row sign s
+  dar (r3:29 daro left at 287.1) + y (r4:32 oteeody right at 266.2, turn +20.9); turned; row sign @171;
+  dar (r4:29 teodar right at 186.1, turn +21.0) + y (r2:48 y whole at 207.1); turned; row sign y
+  dar (r4:29 teodar right at 186.1, turn +21.9) + y (r1:37 okeey right at 208.0); turned; row sign y
+  dar (r3:10 dkedar right at 54.9) + y (r4:11 y whole at 31.8, turn +23.2); turned; row sign d
+  dar (r1:38 daram left at 216.6) + y (r4:31 sheky right at 240.6, turn -24.1); turned; row sign @172;
+  dar (r3:10 dkedar right at 54.9, turn -25.4) + y (r2:14 y whole at 29.6); turned; row sign y
+  dar (r3:10 dkedar right at 54.9, turn -29.5) + y (r1:12 okey right at 25.4); turned; row sign @171;
+  dar (r3:23 kedar right at 210.7) + y (r4:31 sheky right at 240.6, turn -30.0); turned; row sign e
+  dar (r4:29 teodar right at 186.1, turn -31.0) + y (r1:29 pchchy right at 155.2); turned; row sign v
+  dar (r3:29 daro left at 287.1, turn +31.5) + y (r1:1 saly right at 318.7); turned; row sign d
+  dar (r4:29 teodar right at 186.1, turn -39.7) + y (r1:28 oty right at 146.4); turned; row sign d
+  dar (r3:10 dkedar right at 54.9, turn +46.2) + y (r1:23 y whole at 101.1); turned; row sign s
+  dar (r3:29 daro left at 287.1) + y (r4:31 sheky right at 240.6, turn +46.5); turned; row sign @171;
+  dar (r4:29 teodar right at 186.1, turn -47.5) + y (r3:17 chety right at 138.6); turned; row sign l
+  dar (r1:38 daram left at 216.6) + y (r4:32 oteeody right at 266.2, turn -49.7); turned; row sign @172;
+  dar (r3:23 kedar right at 210.7, turn -55.5) + y (r1:29 pchchy right at 155.2); turned; row sign v
+  dar (r3:23 kedar right at 210.7) + y (r4:32 oteeody right at 266.2, turn -55.6); turned; row sign e
+  dar (r4:29 teodar right at 186.1, turn -57.3) + y (r1:26 dshdy right at 128.9); turned; row sign @172;
+  dar (r3:23 kedar right at 210.7) + y (r4:26 y whole at 153.1, turn +57.6); turned; row sign e
+  dar (r3:10 dkedar right at 54.9) + y (r4:21 y whole at 113.0, turn -58.1); turned; row sign d
+  dar (r1:38 daram left at 216.6) + y (r4:26 y whole at 153.1, turn +63.5); turned; row sign @172;
+  dar (r3:10 dkedar right at 54.9, turn +63.6) + y (r1:25 otey right at 118.5); turned; row sign @171;
+  dar (r3:23 kedar right at 210.7, turn -64.3) + y (r1:28 oty right at 146.4); turned; row sign d
+  dar (r4:29 teodar right at 186.1, turn -65.2) + y (r2:31 y whole at 121.0); turned; row sign y
+  dar (r3:10 dkedar right at 54.9, turn +66.0) + y (r2:31 y whole at 121.0); turned; row sign y
+  dar (r4:29 teodar right at 186.1, turn -67.6) + y (r1:25 otey right at 118.5); turned; row sign @171;
+
+ykeol [x air]: 106 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  y (r2:14 y whole at 29.6) + k (r4:13 k whole at 46.6, turn -17.0) + eol (r3:9 lkeeol right at 39.2, turn -9.6); turned; row sign y
+  y (r1:12 okey right at 25.4) + k (r4:13 k whole at 46.6, turn -21.2) + eol (r3:9 lkeeol right at 39.2, turn -13.8); turned; row sign @171;
+  y (r4:21 y whole at 113.0, turn -36.9) + k (r2:23 k whole at 76.1) + eol (r3:9 lkeeol right at 39.2, turn +36.9); turned; row sign k
+  y (r4:11 y whole at 31.8, turn +44.3) + k (r2:23 k whole at 76.1) + eol (r3:9 lkeeol right at 39.2, turn +36.9); turned; row sign k
+  y (r1:12 okey right at 25.4) + k (r2:6 k whole at 340.6, turn +44.8) + eol (r3:9 lkeeol right at 39.2, turn -13.8); turned; row sign k
+  y (r1:12 okey right at 25.4) + k (r2:23 k whole at 76.1, turn -50.6) + eol (r3:9 lkeeol right at 39.2, turn -13.8); turned; row sign k
+  y (r1:21 yty left at 91.7) + k (r2:23 k whole at 76.1, turn +15.6) + eol (r3:9 lkeeol right at 39.2, turn +52.5); turned; row sign k
+  y (r1:21 yty left at 91.7) + k (r4:13 k whole at 46.6, turn +45.1) + eol (r3:9 lkeeol right at 39.2, turn +52.5); turned; row sign @169;v
+  y (r1:21 yty right at 92.6) + k (r2:23 k whole at 76.1, turn +16.5) + eol (r3:9 lkeeol right at 39.2, turn +53.5); turned; row sign k
+  y (r1:21 yty right at 92.6) + k (r4:13 k whole at 46.6, turn +46.0) + eol (r3:9 lkeeol right at 39.2, turn +53.5); turned; row sign @169;v
+  y (r4:11 y whole at 31.8, turn -51.1) + k (r2:6 k whole at 340.6) + eol (r3:9 lkeeol right at 39.2, turn -58.6); turned; row sign k
+  y (r1:23 y whole at 101.1) + k (r2:23 k whole at 76.1, turn +25.0) + eol (r3:9 lkeeol right at 39.2, turn +61.9); turned; row sign k
+  y (r1:23 y whole at 101.1) + k (r4:13 k whole at 46.6, turn +54.5) + eol (r3:9 lkeeol right at 39.2, turn +61.9); turned; row sign s
+  y (r1:23 y whole at 101.1) + k (r2:40 k whole at 165.9, turn -64.8) + eol (r3:9 lkeeol right at 39.2, turn +61.9); turned; row sign k
+  y (r1:21 yty right at 92.6) + k (r2:40 k whole at 165.9, turn -73.3) + eol (r3:9 lkeeol right at 39.2, turn +53.5); turned; row sign k
+  y (r1:21 yty left at 91.7) + k (r2:40 k whole at 165.9, turn -74.2) + eol (r3:9 lkeeol right at 39.2, turn +52.5); turned; row sign k
+  y (r4:32 oteeody right at 266.2, turn +74.4) + k (r2:6 k whole at 340.6) + eol (r3:9 lkeeol right at 39.2, turn -58.6); turned; row sign k
+  y (r4:26 y whole at 153.1, turn -77.0) + k (r2:23 k whole at 76.1) + eol (r3:9 lkeeol right at 39.2, turn +36.9); turned; row sign k
+  y (r1:25 otey right at 118.5) + k (r2:23 k whole at 76.1, turn +42.4) + eol (r3:9 lkeeol right at 39.2, turn +79.3); turned; row sign k
+  y (r1:25 otey right at 118.5) + k (r2:40 k whole at 165.9, turn -47.4) + eol (r3:9 lkeeol right at 39.2, turn +79.3); turned; row sign k
+  y (r1:25 otey right at 118.5) + k (r4:13 k whole at 46.6, turn +71.9) + eol (r3:9 lkeeol right at 39.2, turn +79.3); turned; row sign @171;
+  y (r1:1 saly right at 318.7) + k (r2:6 k whole at 340.6, turn -21.9) + eol (r3:9 lkeeol right at 39.2, turn -80.5); turned; row sign k
+  y (r1:1 saly right at 318.7) + k (r2:57 k whole at 244.3, turn +74.3) + eol (r3:9 lkeeol right at 39.2, turn -80.5); turned; row sign k
+  y (r2:31 y whole at 121.0) + k (r4:13 k whole at 46.6, turn +74.3) + eol (r3:9 lkeeol right at 39.2, turn +81.8); turned; row sign y
+  y (r1:1 saly right at 318.7) + k (r4:13 k whole at 46.6, turn -87.9) + eol (r3:9 lkeeol right at 39.2, turn -80.5); turned; row sign d
+  y (r1:26 dshdy right at 128.9) + k (r2:23 k whole at 76.1, turn +52.8) + eol (r3:9 lkeeol right at 39.2, turn +89.7); turned; row sign k
+  y (r1:26 dshdy right at 128.9) + k (r2:40 k whole at 165.9, turn -37.0) + eol (r3:9 lkeeol right at 39.2, turn +89.7); turned; row sign k
+  y (r1:26 dshdy right at 128.9) + k (r4:13 k whole at 46.6, turn +82.3) + eol (r3:9 lkeeol right at 39.2, turn +89.7); turned; row sign @172;
+  y (r4:31 sheky right at 240.6, turn +100.0) + k (r2:6 k whole at 340.6) + eol (r3:9 lkeeol right at 39.2, turn -58.6); turned; row sign k
+  y (r1:28 oty right at 146.4) + k (r2:23 k whole at 76.1, turn +70.3) + eol (r3:9 lkeeol right at 39.2, turn +107.2); turned; row sign k
+  y (r1:28 oty right at 146.4) + k (r2:40 k whole at 165.9, turn -19.5) + eol (r3:9 lkeeol right at 39.2, turn +107.2); turned; row sign k
+  y (r1:28 oty right at 146.4) + k (r2:57 k whole at 244.3, turn -98.0) + eol (r3:9 lkeeol right at 39.2, turn +107.2); turned; row sign k
+  y (r1:28 oty right at 146.4) + k (r4:13 k whole at 46.6, turn +99.8) + eol (r3:9 lkeeol right at 39.2, turn +107.2); turned; row sign d
+  y (r1:21 yty left at 91.7) + k (r2:6 k whole at 340.6, turn +111.1) + eol (r3:9 lkeeol right at 39.2, turn +52.5); turned; row sign k
+  y (r1:21 yty right at 92.6) + k (r2:6 k whole at 340.6, turn +112.0) + eol (r3:9 lkeeol right at 39.2, turn +53.5); turned; row sign k
+  y (r2:14 y whole at 29.6, turn -103.6) + k (r1:48 k whole at 286.0) + eol (r3:9 lkeeol right at 39.2, turn -113.2); turned; row sign y
+  y (r2:48 y whole at 207.1, turn +78.9) + k (r1:48 k whole at 286.0) + eol (r3:9 lkeeol right at 39.2, turn -113.2); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -4.9) + k (r1:48 k whole at 286.0) + eol (r3:9 lkeeol right at 39.2, turn -113.2); turned; row sign y
+  y (r4:11 y whole at 31.8, turn -105.8) + k (r1:48 k whole at 286.0) + eol (r3:9 lkeeol right at 39.2, turn -113.2); turned; row sign @171;
+  y (r4:31 sheky right at 240.6, turn +45.4) + k (r1:48 k whole at 286.0) + eol (r3:9 lkeeol right at 39.2, turn -113.2); turned; row sign @171;
+
+saly [d sh]: 2100 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  saly (r1:1 saly whole at 316.3); as drawn; row sign l
+  sal (r1:1 saly left at 318.7) + y (r3:1 otey right at 324.1, turn -5.4); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r3:2 ofchey right at 339.8, turn -21.1); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r4:32 oteeody right at 266.2, turn +52.4); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r4:11 y whole at 31.8, turn -73.1); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r4:31 sheky right at 240.6, turn +78.0); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r3:11 yf left at 70.9, turn -112.2); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r3:14 y whole at 97.7, turn -139.0); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r4:21 y whole at 113.0, turn -154.3); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r4:26 y whole at 153.1, turn +165.6); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r3:17 chety right at 138.6, turn -179.9); turned; row sign d*
+  sal (r1:1 saly left at 318.7) + y (r2:65 y whole at 290.9, turn +27.7); turned; row sign y
+  s (r4:34 s whole at 282.0, turn +32.0) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r3:3 shes right at 350.8, turn -36.9) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r2:62 s whole at 273.4, turn +40.6) + aly (r1:1 saly right at 314.0); turned; row sign s
+  s (r2:11 s whole at 10.2, turn -56.2) + aly (r1:1 saly right at 314.0); turned; row sign s
+  s (r4:10 s whole at 24.2, turn -70.2) + aly (r1:1 saly right at 314.0); turned; row sign l
+  sal (r1:1 saly left at 318.7) + y (r2:14 y whole at 29.6, turn -70.9); turned; row sign y
+  sal (r1:1 saly left at 318.7) + y (r2:48 y whole at 207.1, turn +111.6); turned; row sign y
+  s (r2:45 s whole at 190.7, turn +123.3) + aly (r1:1 saly right at 314.0); turned; row sign s
+  s (r3:12 aros right at 85.7, turn -131.7) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r3:13 s whole at 92.5, turn -138.5) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r4:28 as right at 168.8, turn +145.2) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r2:28 s whole at 100.1, turn -146.1) + aly (r1:1 saly right at 314.0); turned; row sign s
+  s (r4:20 s whole at 106.2, turn -152.2) + aly (r1:1 saly right at 314.0); turned; row sign l
+  sal (r1:1 saly left at 318.7) + y (r2:31 y whole at 121.0, turn -162.3); turned; row sign y
+  s (r4:24 s whole at 137.4, turn +176.6) + aly (r1:1 saly right at 314.0); turned; row sign l
+  s (r4:24 s whole at 137.4, turn +9.0) + al (r3:19 deeodal right at 164.1, turn -17.7) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:28 as right at 168.8, turn -22.4) + al (r3:19 deeodal right at 164.1, turn -17.7) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:20 s whole at 106.2, turn +40.2) + al (r3:19 deeodal right at 164.1, turn -17.7) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:34 s whole at 282.0, turn +36.7) + al (r3:28 otal right at 272.9, turn +45.8) + y (r1:1 saly right at 318.7); turned; row sign d*
+  s (r4:10 s whole at 24.2, turn -65.6) + al (r3:28 otal right at 272.9, turn +45.8) + y (r1:1 saly right at 318.7); turned; row sign d*
+  s (r3:12 aros right at 85.7, turn +60.7) + al (r4:30 otodal right at 216.2, turn -69.8) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r3:13 s whole at 92.5, turn +53.9) + al (r4:30 otodal right at 216.2, turn -69.8) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:20 s whole at 106.2, turn +40.2) + al (r3:24 dal right at 225.9, turn -79.5) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:24 s whole at 137.4, turn +9.0) + al (r3:24 dal right at 225.9, turn -79.5) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:28 as right at 168.8, turn -22.4) + al (r3:24 dal right at 225.9, turn -79.5) + y (r1:28 oty right at 146.4); turned; row sign d*
+  s (r4:10 s whole at 24.2, turn -65.6) + al (r3:24 dal right at 225.9, turn +92.8) + y (r1:1 saly right at 318.7); turned; row sign d*
+  s (r4:34 s whole at 282.0, turn +36.7) + al (r3:24 dal right at 225.9, turn +92.8) + y (r1:1 saly right at 318.7); turned; row sign d*
+  s (r3:3 shes right at 350.8, turn -32.2) + al (r4:30 otodal right at 216.2, turn +102.5) + y (r1:1 saly right at 318.7); turned; row sign d*
+
+salf [y f]: 550 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  sal (r1:1 saly left at 318.7) + f (r2:8 f whole at 350.1, turn -31.4); turned; row sign f*
+  sal (r1:1 saly left at 318.7) + f (r2:25 f whole at 85.0, turn -126.3); turned; row sign f*
+  sal (r1:1 saly left at 318.7) + f (r4:9 f whole at 17.0, turn -58.3); turned; row sign d
+  sal (r1:1 saly left at 318.7) + f (r3:11 yf right at 70.9, turn -112.2); turned; row sign d
+  s (r3:12 aros right at 85.7, turn -4.0) + al (r1:20 ddal right at 81.7) + f (r2:25 f whole at 85.0); one place; row sign f*
+  s (r3:13 s whole at 92.5, turn -10.8) + al (r1:20 ddal right at 81.7) + f (r2:25 f whole at 85.0); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r4:15 l whole at 62.1, turn +11.1) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  s (r4:20 s whole at 106.2, turn -24.5) + al (r1:20 ddal right at 81.7) + f (r2:25 f whole at 85.0); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r3:9 lkeeol right at 43.3, turn +29.9) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  sa (r1:1 saly left at 316.2) + l (r4:2 l whole at 315.2) + f (r2:8 f whole at 350.1, turn -33.9); turned; row sign f*
+  sa (r1:1 saly left at 316.2) + l (r4:35 l whole at 286.1, turn +30.0) + f (r2:8 f whole at 350.1, turn -33.9); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r4:12 l whole at 38.2, turn +35.0) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r3:9 lkeeol left at 34.9, turn +38.4) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  sa (r1:1 saly left at 316.2) + l (r3:28 otal right at 275.3, turn +40.8) + f (r2:8 f whole at 350.1, turn -33.9); turned; row sign f*
+  s (r1:1 saly left at 314.0) + al (r3:28 otal right at 272.9, turn +41.1) + f (r2:8 f whole at 350.1, turn -36.1); turned; row sign f*
+  sa (r1:50 saiin left at 300.7) + l (r3:28 otal right at 275.3, turn +25.4) + f (r2:8 f whole at 350.1, turn -49.4); turned; row sign f*
+  sa (r1:50 saiin left at 300.7) + l (r4:2 l whole at 315.2, turn -14.5) + f (r2:8 f whole at 350.1, turn -49.4); turned; row sign f*
+  sa (r1:50 saiin left at 300.7) + l (r4:35 l whole at 286.1, turn +14.6) + f (r2:8 f whole at 350.1, turn -49.4); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r3:7 l whole at 23.5, turn +49.7) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  s (r1:50 saiin left at 299.6) + al (r3:28 otal right at 272.9, turn +26.7) + f (r2:8 f whole at 350.1, turn -50.5); turned; row sign f*
+  s (r1:2 soeos left at 324.9) + al (r3:28 otal right at 272.9, turn +52.0) + f (r2:8 f whole at 350.1, turn -25.2); turned; row sign f*
+  s (r1:27 dkals right at 139.8) + al (r3:19 deeodal right at 164.1, turn -24.3) + f (r2:25 f whole at 85.0, turn +54.9); turned; row sign f*
+  sa (r1:19 sar left at 73.2) + l (r4:23 l whole at 128.4, turn -55.2) + f (r2:25 f whole at 85.0, turn -11.7); turned; row sign f*
+  s (r4:24 s whole at 137.4, turn -55.7) + al (r1:20 ddal right at 81.7) + f (r2:25 f whole at 85.0); turned; row sign f*
+  s (r1:2 soeos right at 329.1) + al (r3:28 otal right at 272.9, turn +56.2) + f (r2:8 f whole at 350.1, turn -21.0); turned; row sign f*
+  s (r4:10 s whole at 24.2, turn +57.5) + al (r1:20 ddal right at 81.7) + f (r2:25 f whole at 85.0); turned; row sign f*
+  s (r1:3 vs right at 334.4) + al (r3:28 otal right at 272.9, turn +61.5) + f (r2:8 f whole at 350.1, turn -15.7); turned; row sign f*
+  s (r1:22 s whole at 97.5) + al (r3:19 deeodal right at 164.1, turn -66.6) + f (r2:25 f whole at 85.0, turn +12.6); turned; row sign f*
+  sa (r1:1 saly left at 316.2) + l (r3:7 l whole at 23.5, turn -67.3) + f (r2:8 f whole at 350.1, turn -33.9); turned; row sign f*
+  sa (r1:50 saiin left at 300.7) + l (r3:24 dal right at 228.6, turn +72.1) + f (r2:8 f whole at 350.1, turn -49.4); turned; row sign f*
+  s (r1:46 dydas right at 277.4) + al (r3:24 dal right at 225.9, turn +51.5) + f (r2:8 f whole at 350.1, turn -72.7); turned; row sign f*
+  s (r1:46 dydas right at 277.4) + al (r3:28 otal right at 272.9) + f (r2:8 f whole at 350.1, turn -72.7); turned; row sign f*
+  s (r1:46 dydas right at 277.4) + al (r4:30 otodal right at 216.2, turn +61.2) + f (r2:8 f whole at 350.1, turn -72.7); turned; row sign f*
+  s (r1:50 saiin left at 299.6) + al (r3:24 dal right at 225.9, turn +73.6) + f (r2:8 f whole at 350.1, turn -50.5); turned; row sign f*
+  s (r1:5 okees right at 348.8) + al (r3:28 otal right at 272.9, turn +75.9) + f (r2:8 f whole at 350.1); turned; row sign f*
+  s (r1:5 okees right at 348.8) + al (r3:28 otal right at 272.9, turn +75.9) + f (r4:9 f whole at 17.0, turn -28.2); turned; row sign f*
+  s (r1:27 dkals right at 139.8) + al (r4:30 otodal right at 216.2, turn -76.3) + f (r2:25 f whole at 85.0, turn +54.9); turned; row sign f*
+  s (r4:10 s whole at 24.2, turn -34.2) + al (r3:28 otal right at 272.9, turn +77.2) + f (r2:8 f whole at 350.1); turned; row sign f*
+  s (r4:34 s whole at 282.0, turn +68.1) + al (r3:28 otal right at 272.9, turn +77.2) + f (r2:8 f whole at 350.1); turned; row sign f*
+  sa (r1:1 saly left at 316.2) + l (r3:9 lkeeol left at 34.9, turn -78.7) + f (r2:8 f whole at 350.1, turn -33.9); turned; row sign f*
+
+fary [f y o]: 394 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  f (r2:25 f whole at 85.0, turn +6.7) + ar (r4:18 ar whole at 89.6) + y (r1:21 yty left at 91.7); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +7.7) + ar (r4:18 ar whole at 89.6) + y (r1:21 yty right at 92.6); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +6.7) + ar (r3:12 aros left at 82.6, turn +9.1) + y (r1:21 yty left at 91.7); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +7.7) + ar (r3:12 aros left at 82.6, turn +10.0) + y (r1:21 yty right at 92.6); turned; row sign f*
+  f (r2:8 f whole at 350.1, turn -10.5) + ar (r1:4 ar whole at 339.6) + y (r3:2 ofchey right at 339.8); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r4:18 ar whole at 89.6) + y (r3:14 y whole at 97.7, turn -12.7); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn -13.6) + ar (r1:19 sar right at 71.3) + y (r3:11 yf left at 70.9); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r4:18 ar whole at 89.6) + y (r3:11 yf left at 70.9, turn +14.1); turned; row sign f*
+  f (r2:8 f whole at 350.1, turn -10.5) + ar (r1:4 ar whole at 339.6) + y (r3:1 otey right at 324.1, turn +15.5); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +16.1) + ar (r4:18 ar whole at 89.6, turn +11.5) + y (r1:23 y whole at 101.1); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +16.1) + ar (r3:12 aros left at 82.6, turn +18.5) + y (r1:23 y whole at 101.1); turned; row sign f*
+  f (r1:14 f whole at 38.6) + ar (r3:10 dkedar right at 57.6, turn -19.0) + y (r2:14 y whole at 29.6, turn +9.0); turned; row sign y*
+  f (r2:25 f whole at 85.0, turn -13.6) + ar (r1:19 sar right at 71.3) + y (r3:14 y whole at 97.7, turn -26.3); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r3:10 dkedar right at 57.6, turn +27.4) + y (r4:21 y whole at 113.0, turn -28.0); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r3:12 aros left at 82.6) + y (r4:21 y whole at 113.0, turn -28.0); turned; row sign f*
+  f (r4:9 f whole at 17.0, turn +12.6) + ar (r3:10 dkedar right at 57.6, turn -28.0) + y (r2:14 y whole at 29.6); turned; row sign y*
+  f (r2:25 f whole at 85.0, turn +33.5) + ar (r4:18 ar whole at 89.6, turn +28.9) + y (r1:25 otey right at 118.5); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +6.7) + ar (r3:10 dkedar right at 57.6, turn +34.1) + y (r1:21 yty left at 91.7); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +7.7) + ar (r3:10 dkedar right at 57.6, turn +35.0) + y (r1:21 yty right at 92.6); turned; row sign f*
+  f (r2:8 f whole at 350.1, turn +35.4) + ar (r3:10 dkedar right at 57.6, turn -32.2) + y (r1:12 okey right at 25.4); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +33.5) + ar (r3:12 aros left at 82.6, turn +35.9) + y (r1:25 otey right at 118.5); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn -13.6) + ar (r1:19 sar right at 71.3) + y (r4:11 y whole at 31.8, turn +39.6); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn -13.6) + ar (r1:19 sar right at 71.3) + y (r4:21 y whole at 113.0, turn -41.6); turned; row sign f*
+  f (r3:11 yf right at 70.9) + ar (r1:19 sar right at 71.3) + y (r2:14 y whole at 29.6, turn +41.7); turned; row sign y*
+  f (r2:25 f whole at 85.0, turn +16.1) + ar (r3:10 dkedar right at 57.6, turn +43.5) + y (r1:23 y whole at 101.1); turned; row sign f*
+  f (r2:25 f whole at 85.0, turn +43.9) + ar (r4:18 ar whole at 89.6, turn +39.2) + y (r1:26 dshdy right at 128.9); turned; row sign f*
+  f (r1:14 f whole at 38.6) + ar (r3:12 aros left at 82.6, turn -44.0) + y (r2:14 y whole at 29.6, turn +9.0); turned; row sign y*
+  f (r2:25 f whole at 85.0, turn +43.9) + ar (r3:12 aros left at 82.6, turn +46.3) + y (r1:26 dshdy right at 128.9); turned; row sign f*
+  f (r4:9 f whole at 17.0, turn -37.4) + ar (r1:4 ar whole at 339.6) + y (r2:65 y whole at 290.9, turn +48.6); turned; row sign y*
+  f (r3:11 yf right at 70.9) + ar (r1:19 sar right at 71.3) + y (r2:31 y whole at 121.0, turn -49.6); turned; row sign y*
+  f (r4:9 f whole at 17.0, turn -37.4) + ar (r1:4 ar whole at 339.6) + y (r2:14 y whole at 29.6, turn -50.0); turned; row sign y*
+  f (r3:11 yf right at 70.9, turn +50.1) + ar (r4:18 ar whole at 89.6, turn +31.3) + y (r2:31 y whole at 121.0); turned; row sign y*
+  f (r1:14 f whole at 38.6) + ar (r4:18 ar whole at 89.6, turn -51.1) + y (r2:14 y whole at 29.6, turn +9.0); turned; row sign y*
+  f (r2:8 f whole at 350.1, turn -10.5) + ar (r1:4 ar whole at 339.6) + y (r4:11 y whole at 31.8, turn -52.2); turned; row sign f*
+  f (r4:9 f whole at 17.0, turn +12.6) + ar (r3:12 aros left at 82.6, turn -53.0) + y (r2:14 y whole at 29.6); turned; row sign y*
+  f (r2:25 f whole at 85.0) + ar (r3:10 dkedar right at 57.6, turn +27.4) + y (r4:11 y whole at 31.8, turn +53.2); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r3:12 aros left at 82.6) + y (r4:11 y whole at 31.8, turn +53.2); turned; row sign f*
+  f (r2:25 f whole at 85.0) + ar (r4:18 ar whole at 89.6) + y (r3:17 chety right at 138.6, turn -53.7); turned; row sign f*
+  f (r4:9 f whole at 17.0, turn +54.3) + ar (r1:19 sar right at 71.3) + y (r2:14 y whole at 29.6, turn +41.7); turned; row sign y*
+  f (r4:9 f whole at 17.0, turn +54.3) + ar (r1:19 sar right at 71.3) + y (r2:31 y whole at 121.0, turn -49.6); turned; row sign y*
+
+qotesy [d s]: 0 ways; shown the first 0 (fewest pieces, a sign of the block on the ray, least turn)
+
+ykaly [f e @172;]: 327 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  y (r3:1 otey right at 324.1, turn -10.1) + k (r2:6 k whole at 340.6, turn -26.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r3:2 ofchey right at 339.8, turn -25.8) + k (r2:6 k whole at 340.6, turn -26.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r2:48 y whole at 207.1, turn +27.6) + kal (r1:40 okal right at 234.7) + y (r4:31 sheky right at 240.6, turn -5.9); turned; row sign y
+  y (r4:31 sheky right at 240.6, turn -5.9) + kal (r1:40 okal right at 234.7) + y (r2:48 y whole at 207.1, turn +27.6); turned; row sign y
+  y (r2:48 y whole at 207.1, turn +27.6) + kal (r1:40 okal right at 234.7) + y (r4:32 oteeody right at 266.2, turn -31.5); turned; row sign y
+  y (r4:32 oteeody right at 266.2, turn -31.5) + kal (r1:40 okal right at 234.7) + y (r2:48 y whole at 207.1, turn +27.6); turned; row sign y
+  y (r2:48 y whole at 207.1, turn +34.7) + kal (r1:41 okal right at 241.8) + y (r4:31 sheky right at 240.6); turned; row sign y
+  y (r2:48 y whole at 207.1, turn +34.7) + kal (r1:41 okal right at 241.8) + y (r4:32 oteeody right at 266.2, turn -24.4); turned; row sign y
+  y (r4:31 sheky right at 240.6) + kal (r1:41 okal right at 241.8) + y (r2:48 y whole at 207.1, turn +34.7); turned; row sign y
+  y (r4:32 oteeody right at 266.2, turn -24.4) + kal (r1:41 okal right at 241.8) + y (r2:48 y whole at 207.1, turn +34.7); turned; row sign y
+  y (r4:32 oteeody right at 266.2, turn +47.8) + k (r2:6 k whole at 340.6, turn -26.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r2:65 y whole at 290.9, turn -49.1) + kal (r1:41 okal right at 241.8) + y (r4:31 sheky right at 240.6); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -49.1) + kal (r1:41 okal right at 241.8) + y (r4:32 oteeody right at 266.2, turn -24.4); turned; row sign y
+  y (r4:31 sheky right at 240.6) + kal (r1:41 okal right at 241.8) + y (r2:65 y whole at 290.9, turn -49.1); turned; row sign y
+  y (r4:32 oteeody right at 266.2, turn -24.4) + kal (r1:41 okal right at 241.8) + y (r2:65 y whole at 290.9, turn -49.1); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -56.2) + kal (r1:40 okal right at 234.7) + y (r4:31 sheky right at 240.6, turn -5.9); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -56.2) + kal (r1:40 okal right at 234.7) + y (r4:32 oteeody right at 266.2, turn -31.5); turned; row sign y
+  y (r4:31 sheky right at 240.6, turn -5.9) + kal (r1:40 okal right at 234.7) + y (r2:65 y whole at 290.9, turn -56.2); turned; row sign y
+  y (r4:32 oteeody right at 266.2, turn -31.5) + kal (r1:40 okal right at 234.7) + y (r2:65 y whole at 290.9, turn -56.2); turned; row sign y
+  y (r3:1 otey right at 324.1, turn -10.1) + k (r2:57 k whole at 244.3, turn +69.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r3:2 ofchey right at 339.8, turn -25.8) + k (r2:57 k whole at 244.3, turn +69.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r4:32 oteeody right at 266.2, turn +47.8) + k (r2:57 k whole at 244.3, turn +69.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r4:31 sheky right at 240.6, turn +73.3) + k (r2:6 k whole at 340.6, turn -26.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r4:31 sheky right at 240.6, turn +73.3) + k (r2:57 k whole at 244.3, turn +69.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r4:11 y whole at 31.8, turn -77.8) + k (r2:6 k whole at 340.6, turn -26.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r4:11 y whole at 31.8, turn -77.8) + k (r2:57 k whole at 244.3, turn +69.6) + aly (r1:1 saly right at 314.0); turned; row sign k
+  y (r2:48 y whole at 207.1, turn +27.6) + kal (r1:40 okal right at 234.7) + y (r4:26 y whole at 153.1, turn +81.7); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -56.2) + kal (r1:40 okal right at 234.7) + y (r4:26 y whole at 153.1, turn +81.7); turned; row sign y
+  y (r4:26 y whole at 153.1, turn +81.7) + kal (r1:40 okal right at 234.7) + y (r2:48 y whole at 207.1, turn +27.6); turned; row sign y
+  y (r4:26 y whole at 153.1, turn +81.7) + kal (r1:40 okal right at 234.7) + y (r2:65 y whole at 290.9, turn -56.2); turned; row sign y
+  y (r2:48 y whole at 207.1, turn +34.7) + kal (r1:41 okal right at 241.8) + y (r3:1 otey right at 324.1, turn -82.2); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -49.1) + kal (r1:41 okal right at 241.8) + y (r3:1 otey right at 324.1, turn -82.2); turned; row sign y
+  y (r3:1 otey right at 324.1, turn -82.2) + kal (r1:41 okal right at 241.8) + y (r2:48 y whole at 207.1, turn +34.7); turned; row sign y
+  y (r3:1 otey right at 324.1, turn -82.2) + kal (r1:41 okal right at 241.8) + y (r2:65 y whole at 290.9, turn -49.1); turned; row sign y
+  y (r3:1 otey right at 324.1, turn -82.2) + kal (r1:41 okal right at 241.8) + y (r4:31 sheky right at 240.6); turned; row sign x
+  y (r3:1 otey right at 324.1, turn -82.2) + kal (r1:41 okal right at 241.8) + y (r4:32 oteeody right at 266.2, turn -24.4); turned; row sign x
+  y (r4:31 sheky right at 240.6) + kal (r1:41 okal right at 241.8) + y (r3:1 otey right at 324.1, turn -82.2); turned; row sign x
+  y (r4:32 oteeody right at 266.2, turn -24.4) + kal (r1:41 okal right at 241.8) + y (r3:1 otey right at 324.1, turn -82.2); turned; row sign x
+  y (r2:48 y whole at 207.1, turn +34.7) + kal (r1:41 okal right at 241.8) + y (r4:26 y whole at 153.1, turn +88.8); turned; row sign y
+  y (r2:65 y whole at 290.9, turn -49.1) + kal (r1:41 okal right at 241.8) + y (r4:26 y whole at 153.1, turn +88.8); turned; row sign y
+
+doly [x t o]: 486 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  d (r3:0 daiin left at 307.6, turn +8.5) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:29 daro left at 282.7, turn +33.4) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:6 d whole at 354.8, turn -38.7) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:5 d whole at 2.7, turn -46.6) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:6 okeeod right at 17.8, turn -61.6) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:26 daiin left at 244.8, turn +71.4) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:24 dal left at 225.9, turn +90.2) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:0 daiin left at 307.6, turn +8.5) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:5 d whole at 2.7, turn -46.6) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:6 okeeod right at 17.8, turn -61.6) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:24 dal left at 225.9, turn +90.2) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:26 daiin left at 244.8, turn +71.4) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:29 daro left at 282.7, turn +33.4) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:6 d whole at 354.8, turn -38.7) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r1:27 dkals left at 135.0) + ol (r3:9 lkeeol right at 41.1, turn +93.8) + y (r4:21 y whole at 113.0, turn +22.0); turned; row sign o*
+  d (r1:27 dkals left at 135.0) + ol (r3:9 lkeeol right at 41.1, turn +93.8) + y (r4:26 y whole at 153.1, turn -18.1); turned; row sign o*
+  d (r3:10 dkedar left at 51.2, turn -95.0) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:10 dkedar left at 51.2, turn -95.0) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:0 daiin left at 307.6, turn +8.5) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:5 d whole at 2.7, turn -46.6) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:6 okeeod right at 17.8, turn -61.6) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:10 dkedar left at 51.2, turn -95.0) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:24 dal left at 225.9, turn +90.2) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:26 daiin left at 244.8, turn +71.4) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:29 daro left at 282.7, turn +33.4) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:6 d whole at 354.8, turn -38.7) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r1:27 dkals left at 135.0) + ol (r3:9 lkeeol right at 41.1, turn +93.8) + y (r4:11 y whole at 31.8, turn +103.2); turned; row sign o*
+  d (r1:27 dkals left at 135.0) + ol (r3:9 lkeeol right at 41.1, turn +93.8) + y (r4:31 sheky right at 240.6, turn -105.6); turned; row sign o*
+  d (r1:27 dkals left at 135.0) + ol (r3:9 lkeeol right at 41.1, turn +93.8) + y (r4:32 oteeody right at 266.2, turn -131.2); turned; row sign o*
+  d (r4:27 d whole at 162.2, turn +153.9) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:27 d whole at 162.2, turn +153.9) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:27 d whole at 162.2, turn +153.9) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:19 deeodal left at 156.1, turn +160.0) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:19 deeodal left at 156.1, turn +160.0) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:19 deeodal left at 156.1, turn +160.0) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:25 d whole at 146.2, turn +169.9) + o (r2:0 o whole at 309.3, turn +6.8) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:25 d whole at 146.2, turn +169.9) + o (r2:17 o whole at 47.2, turn -91.0) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r4:25 d whole at 146.2, turn +169.9) + o (r2:51 o whole at 220.8, turn +95.4) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:0 daiin left at 307.6, turn +8.5) + o (r2:34 o whole at 136.3, turn +179.9) + ly (r1:1 saly right at 316.2); turned; row sign o*
+  d (r3:5 d whole at 2.7, turn -46.6) + o (r2:34 o whole at 136.3, turn +179.9) + ly (r1:1 saly right at 316.2); turned; row sign o*
+
+saiin [@195; l]: 823 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  saiin (r1:50 saiin whole at 301.8); as drawn; row sign @172;*
+  s (r1:1 saly left at 314.0) + aiin (r3:0 daiin right at 307.6, turn +6.4); turned; row sign l*
+  sa (r1:1 saly left at 316.2) + iin (r3:0 daiin right at 309.1, turn +7.1); turned; row sign l*
+  s (r1:50 saiin left at 299.6) + aiin (r3:0 daiin right at 307.6, turn -8.1); turned; row sign @172;*
+  sai (r1:50 saiin left at 302.2) + in (r3:0 daiin right at 310.4, turn -8.1); turned; row sign @172;*
+  sa (r1:50 saiin left at 300.7) + iin (r3:0 daiin right at 309.1, turn -8.4); turned; row sign @172;*
+  saii (r1:50 saiin left at 304.0) + n (r3:0 daiin right at 312.9, turn -8.9); turned; row sign @172;*
+  s (r4:34 s whole at 282.0, turn +17.6) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  sa (r1:1 saly left at 316.2) + iin (r4:5 aiin right at 339.4, turn -23.2); turned; row sign l*
+  s (r1:1 saly left at 314.0) + aiin (r4:5 aiin whole at 342.8, turn -28.8); turned; row sign l*
+  s (r1:27 dkals right at 139.8) + aiin (r3:15 chedaiin right at 110.0, turn +29.8); turned; row sign l*
+  sa (r1:50 saiin left at 300.7) + iin (r4:5 aiin right at 339.4, turn -38.7); turned; row sign @172;*
+  s (r1:50 saiin left at 299.6) + aiin (r3:27 aiin whole at 260.4, turn +39.2); turned; row sign @172;*
+  sai (r1:50 saiin left at 302.2) + in (r4:5 aiin right at 341.9, turn -39.6); turned; row sign @172;*
+  saii (r1:50 saiin left at 304.0) + n (r4:5 aiin right at 345.0, turn -41.1); turned; row sign @172;*
+  saii (r1:50 saiin left at 304.0) + n (r3:27 aiin right at 262.2, turn +41.7); turned; row sign @172;*
+  sai (r1:50 saiin left at 302.2) + in (r3:27 aiin right at 259.5, turn +42.7); turned; row sign @172;*
+  sa (r1:50 saiin left at 300.7) + iin (r3:27 aiin right at 257.9, turn +42.8); turned; row sign @172;*
+  s (r1:50 saiin left at 299.6) + aiin (r4:5 aiin whole at 342.8, turn -43.2); turned; row sign @172;*
+  s (r3:3 shes right at 350.8, turn -51.3) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  saii (r1:50 saiin left at 304.0) + n (r3:26 daiin right at 251.0, turn +53.0); turned; row sign @172;*
+  sa (r1:50 saiin left at 300.7) + iin (r3:26 daiin right at 247.2, turn +53.5); turned; row sign @172;*
+  s (r1:1 saly left at 314.0) + aiin (r3:27 aiin whole at 260.4, turn +53.6); turned; row sign l*
+  sai (r1:50 saiin left at 302.2) + in (r3:26 daiin right at 248.2, turn +54.1); turned; row sign @172;*
+  s (r1:50 saiin left at 299.6) + aiin (r3:26 daiin right at 244.8, turn +54.8); turned; row sign @172;*
+  sa (r1:1 saly left at 316.2) + iin (r3:27 aiin right at 257.9, turn +58.2); turned; row sign l*
+  sa (r1:1 saly left at 316.2) + iin (r3:26 daiin right at 247.2, turn +68.9); turned; row sign l*
+  s (r1:1 saly left at 314.0) + aiin (r3:26 daiin right at 244.8, turn +69.2); turned; row sign l*
+  s (r4:10 s whole at 24.2, turn -84.7) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  s (r1:27 dkals right at 139.8) + aiin (r3:26 daiin right at 244.8, turn -105.0); turned; row sign l*
+  s (r1:27 dkals right at 139.8) + aiin (r3:27 aiin whole at 260.4, turn -120.6); turned; row sign l*
+  s (r4:28 as right at 168.8, turn +130.8) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  s (r3:12 aros right at 85.7, turn -146.1) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  s (r3:13 s whole at 92.5, turn -152.9) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  sa (r1:1 saly left at 316.2) + iin (r3:15 chedaiin right at 111.6, turn -155.4); turned; row sign l*
+  s (r1:1 saly left at 314.0) + aiin (r3:15 chedaiin right at 110.0, turn -156.0); turned; row sign l*
+  s (r1:27 dkals right at 139.8) + aiin (r4:5 aiin whole at 342.8, turn +157.1); turned; row sign l*
+  s (r4:24 s whole at 137.4, turn +162.2) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  s (r4:20 s whole at 106.2, turn -166.6) + aiin (r1:50 saiin right at 299.6); turned; row sign @172;*
+  s (r1:27 dkals right at 139.8) + aiin (r3:0 daiin right at 307.6, turn -167.8); turned; row sign l*
+
+qokal [r t]: 92 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  qok (r1:39 qokar left at 226.9) + al (r3:24 dal right at 225.9); as drawn; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:24 dal right at 228.6); as drawn; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r2:52 l whole at 223.2, turn +5.6); turned; row sign l
+  qoka (r1:39 qokar left at 228.8) + l (r4:30 otodal right at 220.8, turn +8.0); turned; row sign d
+  qok (r1:39 qokar left at 226.9) + al (r4:30 otodal right at 216.2, turn +10.7); turned; row sign d
+  qok (r1:39 qokar left at 226.9) + al (r3:28 otal right at 272.9, turn -46.0); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:28 otal right at 275.3, turn -46.5); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r4:35 l whole at 286.1, turn -57.3); turned; row sign d
+  qok (r1:39 qokar left at 226.9) + al (r3:19 deeodal right at 164.1, turn +62.8); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:19 deeodal right at 166.1, turn +62.8); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r2:1 l whole at 313.8, turn -85.0); turned; row sign l
+  qoka (r1:39 qokar left at 228.8) + l (r4:2 l whole at 315.2, turn -86.4); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r2:35 l whole at 140.6, turn +88.3); turned; row sign l
+  qoka (r1:39 qokar left at 228.8) + l (r4:23 l whole at 128.4, turn +100.4); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:7 l whole at 23.5, turn -154.7); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:9 lkeeol left at 34.9, turn -166.0); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r4:15 l whole at 62.1, turn +166.8); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r4:12 l whole at 38.2, turn -169.4); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r3:9 lkeeol right at 43.3, turn -174.4); turned; row sign d
+  qoka (r1:39 qokar left at 228.8) + l (r2:18 l whole at 51.5, turn +177.3); turned; row sign l
+  qo (r1:39 qokar left at 225.2) + k (r3:23 kedar left at 208.8, turn +16.4) + al (r4:30 otodal right at 216.2, turn +9.0); turned; row sign d
+  qo (r1:39 qokar left at 225.2) + k (r2:57 k whole at 244.3, turn -19.1) + al (r3:24 dal right at 225.9); turned; row sign k
+  qo (r1:39 qokar left at 225.2) + k (r2:57 k whole at 244.3, turn -19.1) + al (r4:30 otodal right at 216.2, turn +9.0); turned; row sign k
+  qok (r1:39 qokar left at 226.9) + a (r3:27 aiin left at 257.9, turn -31.0) + l (r2:52 l whole at 223.2, turn +3.7); turned; row sign l
+  qok (r1:39 qokar left at 226.9) + a (r3:27 aiin left at 257.9, turn -31.0) + l (r4:30 otodal right at 220.8, turn +6.1); turned; row sign d
+  qo (r1:39 qokar left at 225.2) + k (r2:57 k whole at 244.3, turn -19.1) + al (r3:28 otal right at 272.9, turn -47.7); turned; row sign k
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r2:52 l whole at 223.2, turn +3.7); turned; row sign l
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r3:24 dal right at 228.6); turned; row sign d
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r3:28 otal right at 275.3, turn -48.4); turned; row sign d
+  qok (r1:39 qokar left at 226.9) + a (r3:27 aiin left at 257.9, turn -31.0) + l (r4:35 l whole at 286.1, turn -59.2); turned; row sign d
+  qo (r1:39 qokar left at 225.2) + k (r2:40 k whole at 165.9, turn +59.3) + al (r3:24 dal right at 225.9); turned; row sign k
+  qo (r1:39 qokar left at 225.2) + k (r2:40 k whole at 165.9, turn +59.3) + al (r3:28 otal right at 272.9, turn -47.7); turned; row sign k
+  qo (r1:39 qokar left at 225.2) + k (r2:40 k whole at 165.9, turn +59.3) + al (r4:30 otodal right at 216.2, turn +9.0); turned; row sign k
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r3:19 deeodal right at 166.1, turn +60.8); turned; row sign d
+  qo (r1:39 qokar left at 225.2) + k (r2:40 k whole at 165.9, turn +59.3) + al (r3:19 deeodal right at 164.1, turn +61.1); turned; row sign k
+  qo (r1:39 qokar left at 225.2) + k (r2:57 k whole at 244.3, turn -19.1) + al (r3:19 deeodal right at 164.1, turn +61.1); turned; row sign k
+  qok (r1:39 qokar left at 226.9) + a (r3:27 aiin left at 257.9, turn -31.0) + l (r2:35 l whole at 140.6, turn +86.3); turned; row sign l
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r2:35 l whole at 140.6, turn +86.3); turned; row sign l
+  qok (r1:39 qokar left at 226.9) + a (r3:27 aiin left at 257.9, turn -31.0) + l (r2:1 l whole at 313.8, turn -86.9); turned; row sign l
+  qok (r1:39 qokar left at 226.9) + a (r4:28 as left at 168.8, turn +58.1) + l (r2:1 l whole at 313.8, turn -86.9); turned; row sign l
+
+qolsa [o x]: 0 ways; shown the first 0 (fewest pieces, a sign of the block on the ray, least turn)
+
+raral [p d]: 391 ways; shown the first 40 (fewest pieces, a sign of the block on the ray, least turn)
+  r (r3:23 kedar right at 216.3, turn +10.6) + ar (r1:39 qokar right at 226.9) + al (r4:30 otodal right at 216.2, turn +10.7); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r3:23 kedar right at 213.9, turn +15.0) + al (r4:30 otodal right at 216.2, turn +12.7); turned; row sign d*
+  r (r4:29 teodar right at 193.9, turn +33.0) + ar (r1:39 qokar right at 226.9) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r3:21 tchor right at 193.3, turn +33.6) + ar (r1:39 qokar right at 226.9) + al (r4:30 otodal right at 216.2, turn +10.7); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:29 teodar right at 188.8, turn +40.1) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:29 teodar right at 188.8, turn +40.1) + al (r3:28 otal right at 272.9, turn -44.0); turned; row sign d*
+  r (r4:29 teodar right at 193.9, turn +33.0) + ar (r1:39 qokar right at 226.9) + al (r3:28 otal right at 272.9, turn -46.0); turned; row sign d*
+  r (r4:29 teodar right at 193.9, turn +33.0) + ar (r1:39 qokar right at 226.9) + al (r3:19 deeodal right at 164.1, turn +62.8); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:29 teodar right at 188.8, turn +40.1) + al (r3:19 deeodal right at 164.1, turn +64.7); turned; row sign d*
+  r (r4:3 r whole at 323.2, turn -96.3) + ar (r1:39 qokar right at 226.9) + al (r3:19 deeodal right at 164.1, turn +62.8); turned; row sign d*
+  r (r4:3 r whole at 323.2, turn -96.3) + ar (r1:39 qokar right at 226.9) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r4:3 r whole at 323.2, turn -96.3) + ar (r1:39 qokar right at 226.9) + al (r3:28 otal right at 272.9, turn -46.0); turned; row sign d*
+  r (r4:18 ar right at 89.6, turn +137.3) + ar (r1:39 qokar right at 226.9) + al (r3:19 deeodal right at 164.1, turn +62.8); turned; row sign d*
+  r (r4:18 ar right at 89.6, turn +137.3) + ar (r1:39 qokar right at 226.9) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r4:18 ar right at 89.6, turn +137.3) + ar (r1:39 qokar right at 226.9) + al (r3:28 otal right at 272.9, turn -46.0); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:18 ar whole at 89.6, turn +139.2) + al (r3:19 deeodal right at 164.1, turn +64.7); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:18 ar whole at 89.6, turn +139.2) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r4:18 ar whole at 89.6, turn +139.2) + al (r3:28 otal right at 272.9, turn -44.0); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r3:12 aros left at 82.6, turn +146.2) + al (r4:30 otodal right at 216.2, turn +12.7); turned; row sign d*
+  r (r4:16 r whole at 69.5, turn +157.3) + ar (r1:39 qokar right at 226.9) + al (r3:19 deeodal right at 164.1, turn +62.8); turned; row sign d*
+  r (r4:16 r whole at 69.5, turn +157.3) + ar (r1:39 qokar right at 226.9) + al (r3:24 dal right at 225.9); turned; row sign d*
+  r (r4:16 r whole at 69.5, turn +157.3) + ar (r1:39 qokar right at 226.9) + al (r3:28 otal right at 272.9, turn -46.0); turned; row sign d*
+  r (r3:10 dkedar right at 60.1, turn +166.8) + ar (r1:39 qokar right at 226.9) + al (r4:30 otodal right at 216.2, turn +10.7); turned; row sign d*
+  r (r1:39 qokar right at 228.8) + ar (r3:10 dkedar right at 57.6, turn +171.2) + al (r4:30 otodal right at 216.2, turn +12.7); turned; row sign d*
+  r (r2:54 r whole at 231.2, turn -4.4) + ar (r1:39 qokar right at 226.9) + al (r3:24 dal right at 225.9); one place; row sign r
+  r (r4:18 ar right at 89.6, turn -7.9) + ar (r3:12 aros left at 82.6) + al (r1:20 ddal right at 81.7); turned; row sign m
+  r (r2:54 r whole at 231.2, turn -4.4) + ar (r1:39 qokar right at 226.9) + al (r4:30 otodal right at 216.2, turn +10.7); turned; row sign r
+  r (r4:16 r whole at 69.5, turn +12.2) + ar (r3:12 aros left at 82.6) + al (r1:20 ddal right at 81.7); turned; row sign m
+  r (r3:21 tchor right at 193.3, turn -15.2) + ar (r4:29 teodar right at 188.8, turn -10.7) + al (r1:33 dal right at 178.1); turned; row sign @169;v
+  r (r1:36 r whole at 199.3) + ar (r3:23 kedar right at 213.9, turn -14.6) + al (r4:30 otodal right at 216.2, turn -16.9); turned; row sign @171;
+  r (r2:54 r whole at 231.2) + ar (r3:23 kedar right at 213.9, turn +17.4) + al (r4:30 otodal right at 216.2, turn +15.1); turned; row sign r
+  r (r2:20 r whole at 61.1, turn +20.6) + ar (r3:12 aros left at 82.6) + al (r1:20 ddal right at 81.7); turned; row sign r
+  r (r2:20 r whole at 61.1, turn +20.6) + ar (r4:18 ar whole at 89.6, turn -7.9) + al (r1:20 ddal right at 81.7); turned; row sign r
+  r (r3:10 dkedar right at 60.1, turn +21.6) + ar (r4:18 ar whole at 89.6, turn -7.9) + al (r1:20 ddal right at 81.7); turned; row sign m
+  r (r2:54 r whole at 231.2, turn +4.9) + ar (r3:23 kedar right at 213.9, turn +22.3) + al (r1:40 okal right at 236.2); turned; row sign r
+  r (r2:20 r whole at 61.1, turn +20.6) + ar (r3:10 dkedar right at 57.6, turn +24.1) + al (r1:20 ddal right at 81.7); turned; row sign r
+  r (r4:16 r whole at 69.5, turn +12.2) + ar (r3:10 dkedar right at 57.6, turn +24.1) + al (r1:20 ddal right at 81.7); turned; row sign m
+  r (r4:18 ar right at 89.6, turn -7.9) + ar (r3:10 dkedar right at 57.6, turn +24.1) + al (r1:20 ddal right at 81.7); turned; row sign m
+  r (r1:31 r whole at 163.4) + ar (r4:29 teodar right at 188.8, turn -25.4) + al (r3:19 deeodal right at 164.1); turned; row sign k
+  r (r1:36 r whole at 199.3) + ar (r4:29 teodar right at 188.8, turn +10.5) + al (r3:24 dal right at 225.9, turn -26.6); turned; row sign @171;
+
+seen by eye, checked from the data
+1. the thread through every copy of d on the row, the row as drawn: what it cuts
+   d place 2 at 319.2: r1 1:sal[y]; r3 1:o[t]ey; r4 3:[r]
+   d place 19 at 56.8: r1 17:[s]h; r3 10:dked[a]r; r4 14:[x]
+   d place 36 at 146.2: r1 28:o[t]y; r3 18:[x]; r4 25:[d]
+   d place 53 at 226.7: r1 39:qok[a]r; r3 24:d[a]l; r4 31:[s]heky
+   blocks with the sign d: qor, saly, qotesy, raral
+2. ring 4, items 8 to 12 and the turn of ring 4 that puts each under the thread through d of quarter 1
+   r4:8 e at 10.0: turn -50.9
+   r4:9 f at 17.0: turn -57.8
+   r4:10 s at 24.2: turn -65.1
+   r4:11 y at 31.8: turn -72.6
+   r4:12 l at 38.2: turn -79.0
+   sals: last letter s, signs s sh, last letter among the signs: True
+   saly: last letter y, signs d sh, last letter among the signs: False
+   salf: last letter f, signs y f, last letter among the signs: True
+3. the series: pieces the words share and where the wheel has them (rings 1 to 4; whole, left, right)
+   sal (in sals saly salf): r1:1 saly left
+   ary (in rary dary fary): nowhere
+   ar (in rary dary fary raral): r1:4 ar whole, r1:19 sar right, r1:39 qokar right, r3:10 dkedar right, r3:12 aros left, r3:23 kedar right, r4:18 ar whole, r4:29 teodar right
+   qo (in qor qotesy qokal qolsa): r1:39 qokar left
+   yk (in ykeol ykaly): nowhere
+   rar (in rary raral): nowhere
+   aly (in saly ykaly): r1:1 saly right
