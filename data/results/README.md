@@ -2,14 +2,15 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-830 běhů, 45 obalů rodin; výsledek zapsaný u 521, „nezapsáno“ u 309.
+831 běhů, 45 obalů rodin; výsledek zapsaný u 522, „nezapsáno“ u 309.
 
 ## 2026-11-25
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [margin_examples](2026-11-25_margin_examples/README.md) | — | Nápis jako výstup kola při nastavení podle znaků bloku: ne (kontrola prošla, síla 1,00). Varianta „nápis = kotva na prstenci 1 + znak řady pod jejím řezem“: slabé, jen náznak (po prohlédnutí, bez zasazené kontroly). | I401 | `workbench/b0/2026-11-25_okraj/margin_common.py (stav kola ze znaků, opis, míra, hledání), margin_test.py (test s kontrolou a ukázka), margin_table.py (tabulka skladeb a tři pozorování okem), margin_name.py (varianta: jméno nastavení); staví na workbench/b0/2026-11-24_sloupec_volba/ring_choice_common.py` |
-| [thread_beak_flow](2026-11-25_thread_beak_flow/README.md) | — | Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem) vyřazené zkouškou překreslení: při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42. Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu) překreslení přežijí z konstrukce a latinu vrátí, ale napíšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo: jako popis ne. | I402 | `workbench/b0/2026-11-25_flow/flow_common.py (kolo jako hodnota, čtení znak proti znaku, řez počtem, tabulky flow, pisatel, čtenář), flow_show.py (jednoznačnost, vzorky, rysy, překreslení), flow_f66r.py (f66r s kontrolou), flow_count.py (sonda flow C a D), test_flow_common.py` |
+| [thread_beak_flow](2026-11-25_thread_beak_flow/README.md) | — | Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem): křehké při nezávislých posunech položek (při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42). Svázané překreslení (`redrawn_run.txt`): pootočení celého kruhu zarovnání značkou pohltí (0,00 až 0,04), ale s počtem na řadě se na tuhých kruzích při chvění položky o půl glyfu změní 0,38 až 0,61 slov (měřítko zapsané předem: padá nad 0,30) a s celou položkou 0,23 až 0,26 (křehké). Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu): sonda bez registrace a zasazeného textu, nesouzeno; překreslení se jich z konstrukce netýká, píšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo. | I402 | `workbench/b0/2026-11-25_flow/flow_common.py (kolo jako hodnota, čtení znak proti znaku, řez počtem, tabulky flow, pisatel, čtenář), flow_show.py (jednoznačnost, vzorky, rysy, překreslení), flow_f66r.py (f66r s kontrolou), flow_count.py (sonda flow C a D), flow_redrawn.py (svázané překreslení), test_flow_common.py` |
+| [three_piece_flow](2026-11-25_three_piece_flow/README.md) | — | Ne (kontrola prošla, síla 1,00): prostřední kus není znak řady častěji než na rozdaném kole. Flow E navíc nevypadá jako kniha a tolik slov f66r jako on napíše i rozdané kolo. | I403 | `workbench/b0/2026-11-25_flow/flow_three.py; staví na flow_count.py (pásy, okna) a flow_common.py (kolo jako hodnota, rozdání)` |
 
 ## 2026-11-24
 
