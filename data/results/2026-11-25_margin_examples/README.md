@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-11-25_okraj/margin_common.py (stav kola ze znaků, o
 commit = "viz git log"
 verdikt = "Nápis jako výstup kola při nastavení podle znaků bloku: ne (kontrola prošla, síla 1,00). Varianta „nápis = kotva na prstenci 1 + znak řady pod jejím řezem“: slabé, jen náznak (po prohlédnutí, bez zasazené kontroly)."
 vysledek = "Rodina 2376 nastavení × 1992 opisů: rukopis 2 nápisy z 15 přesně (`saly`, `saiin`, obě celé položky prstence 1), nuly dohromady 1,13 ± 0,34; p 0,20 proti přeházeným znakům, 0,10 proti rozdanému kolu, 0,17 proti slovům knihy. Znaky: 18 z 67 proti 16,0 (p 0,70). Zasazený člen: 13 z 15 proti nule 1,8 až 3,4; zasazeno 8 z 15: 6 přesně proti 2,1. Tabulka: `qotesy` a `qolsa` nejdou z nejvýš tří kusů vůbec, jedním kusem jdou jen `saly` a `saiin`; `ary`, `yk` a `rar` na kole jako kus nejsou. Varianta: 8 z 15 nápisů je kotva prstence 1 nebo její začátek + jeden znak (slova knihy 4,4 ± 1,5; p 0,018); znak bloku stojí pod řezem kotvy u 4 (`saly`/`d`, `saiin`/172, `qor`/`d`, `qokal`/`r`) proti 1,9 při přeházených znacích (p 0,068), 1,2 na rozdaném kole (p 0,025), 0,8 u slov knihy (p 0,004)."
-fakta = []
+fakta = ["I401"]
 soubory = ["table_run.txt", "margin_test_run.txt", "margin_show.txt", "margin_name_run.txt"]
 data_v_gitu = true
 vyplneno = "subagentka agentky kola (worktree okraj_1125), 25. 11. 2026"

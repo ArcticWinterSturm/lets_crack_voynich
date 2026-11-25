@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-828 běhů, 45 obalů rodin; výsledek zapsaný u 519, „nezapsáno“ u 309.
+829 běhů, 45 obalů rodin; výsledek zapsaný u 520, „nezapsáno“ u 309.
+
+## 2026-11-25
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [margin_examples](2026-11-25_margin_examples/README.md) | — | Nápis jako výstup kola při nastavení podle znaků bloku: ne (kontrola prošla, síla 1,00). Varianta „nápis = kotva na prstenci 1 + znak řady pod jejím řezem“: slabé, jen náznak (po prohlédnutí, bez zasazené kontroly). | I401 | `workbench/b0/2026-11-25_okraj/margin_common.py (stav kola ze znaků, opis, míra, hledání), margin_test.py (test s kontrolou a ukázka), margin_table.py (tabulka skladeb a tři pozorování okem), margin_name.py (varianta: jméno nastavení); staví na workbench/b0/2026-11-24_sloupec_volba/ring_choice_common.py` |
 
 ## 2026-11-24
 

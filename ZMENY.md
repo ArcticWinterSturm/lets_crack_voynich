@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 25. 11. 2026
+
+- 01:48 · **Nápis na okraji f66r není to, co kolo vydá při nastavení podle znaků svého bloku: ne, kontrola prošla.** Nejlepší z 4,7 milionu členů (znaky bloku staví prstence a nit, nápis se opíše z nejvýš tří kusů pod nití) napíše 2 nápisy z 15 proti 1,13 ± 0,34 u nul; zasazený člen 13 z 15. Ty dva jsou `saly` a `saiin`, celé položky prstence 1 pod znakem svého bloku bez točení. Znak staví pod nit jednoznakovou značku, nápis chce kus `sal`, `qo`, `dar`. Varianta „kotva na prstenci 1 + znak pod jejím řezem“ (8 z 15, po prohlédnutí, bez zasazené kontroly) nesouzena. → `data/results/2026-11-25_margin_examples/`, FAKTA I401
+
 ## 24. 11. 2026
 
 - 19:49 · **Nápis bloku na okraji f66r nejmenuje místo na prstenci 1, odkud se řádky bloku píšou: ne, kontrola prošla.** Rukopis +12,9 proti 7,6 ± 4,7 (nápisy rozdané mezi bloky) a 10,2 (rozdané prstence 3 a 4); zasazená poloha 29 až 67 se najde ve 20 a 19 textech z 20, pouhá shoda písmen v žádném z 10. Večerní náznak (p 0,051) zmizel. → `data/results/2026-11-24_column_ring_choice/` oddíl 6, FAKTA I400
