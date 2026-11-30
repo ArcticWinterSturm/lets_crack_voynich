@@ -1,0 +1,87 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+1. THE WHEEL: every item of rings 1, 3, 4 with a run of `e` (ring, item, length of the last run, ending)
+  ring 1  soeos      run 1  ending os
+  ring 1  okees      run 2  ending s
+  ring 1  soefchees  run 2  ending s
+  ring 1  okey       run 1  ending y
+  ring 1  defo       run 1  ending fo
+  ring 1  rkedam     run 1  ending dam
+  ring 1  otey       run 1  ending y
+  ring 1  okeey      run 2  ending y
+  ring 1  shkeal     run 1  ending al
+  ring 1  sher       run 1  ending r
+  ring 3  otey       run 1  ending y
+  ring 3  ofchey     run 1  ending y
+  ring 3  shes       run 1  ending s
+  ring 3  okeeod     run 2  ending od
+  ring 3  lkeeol     run 2  ending ol
+  ring 3  dkedar     run 1  ending dar
+  ring 3  chedaiin   run 1  ending daiin
+  ring 3  chety      run 1  ending ty
+  ring 3  deeodal    run 2  ending odal
+  ring 3  kedar      run 1  ending dar
+  ring 4  e          run at the end, no ending
+  ring 4  teodar     run 1  ending odar
+  ring 4  sheky      run 1  ending ky
+  ring 4  oteeody    run 2  ending ody
+  items of rings 1, 3, 4 read: 106; ending in `dy` at all: 3 (dshdy, karody, oteeody)
+
+2. `dy` AFTER THE LAST RUN OF `e` (alphabet of the wheel; run of one | run of two | run of three and more)
+  wheel 1, 3, 4            0 of    16 ( 0.0 %) |     0 of     7 ( 0.0 %) |     0 of     0 (  -   )
+  A                       13 of  1910 ( 0.7 %) |    10 of   703 ( 1.4 %) |     0 of    92 ( 0.0 %)
+  B                     2819 of  6760 (41.7 %) |  1117 of  3121 (35.8 %) |    58 of   254 (22.8 %)
+  f66r                    36 of   111 (32.4 %) |     6 of    29 (20.7 %) |     0 of     2 ( 0.0 %)
+  hand 1                   8 of  1780 ( 0.4 %) |     9 of   665 ( 1.4 %) |     0 of    89 ( 0.0 %)
+  hand 2                1657 of  3303 (50.2 %) |   540 of  1184 (45.6 %) |    19 of    65 (29.2 %)
+  hand 3                1005 of  3100 (32.4 %) |   529 of  1814 (29.2 %) |    35 of   177 (19.8 %)
+  hand 5                 112 of   345 (32.5 %) |    31 of   105 (29.5 %) |     2 of     6 (33.3 %)
+  hand 5 without f66r     76 of   234 (32.5 %) |    25 of    76 (32.9 %) |     2 of     4 (50.0 %)
+
+   the reported split on the written word (first run of exactly one | exactly two `e`, the rest of the word as the ending)
+  A                       12 of  1875 ( 0.6 %) |     9 of   698 ( 1.3 %)
+  B                     2737 of  6778 (40.4 %) |  1106 of  3138 (35.2 %)
+  f66r                    36 of   114 (31.6 %) |     6 of    29 (20.7 %)
+
+3. COVERAGE of the endings after `ee` in a text by the endings the wheel has after `ee`
+  the wheel's endings after a run of two: ['od', 'odal', 'ody', 'ol', 's', 'y']
+  the wheel's endings after any run:      ['al', 'daiin', 'dam', 'dar', 'fo', 'ky', 'od', 'odal', 'odar', 'ody', 'ol', 'os', 'r', 's', 'ty', 'y']
+  text                 covered by the wheel's `ee` endings | the same without `dy` | covered by the endings after any run, without `dy`
+  A                      504 of   703 (71.7 %) |   504 of   693 (72.7 %) |   524 of   693 (75.6 %)   most frequent: y 376, ol 48, or 43, s 41, ody 32, o 23
+  B                     1420 of  3121 (45.5 %) |  1420 of  2004 (70.9 %) |  1566 of  2004 (78.1 %)   most frequent: y 1188, dy 1117, o 104, s 84, ody 80, d 58
+  f66r                    18 of    29 (62.1 %) |    18 of    23 (78.3 %) |    21 of    23 (91.3 %)   most frequent: y 7, dy 6, s 4, ody 4, ky 2, od 2
+  hand 1                 481 of   665 (72.3 %) |   481 of   656 (73.3 %) |   498 of   656 (75.9 %)   most frequent: y 356, ol 48, or 43, s 40, ody 30, o 22
+  hand 5                  50 of   105 (47.6 %) |    50 of    74 (67.6 %) |    57 of    74 (77.0 %)   most frequent: dy 31, y 23, ody 11, s 7, ky 5, od 5
+
+4. THE WHOLE PROFILE OF ENDINGS: value = JS(x, second) - JS(x, first) in bits, positive = nearer the first; 1000 draws
+  items            profile     pair              wheel    JS(w,1st) JS(w,2nd) | sample of 1st: mean  sd   [2.5 % .. 97.5 %]  nearer 1st | sample of 2nd: mean  sd  [2.5 % .. 97.5 %]  nearer 2nd | wheel within 1st / 2nd
+  all items        last unit   A / B                        +0.065   0.131     0.196 | +0.064 0.017 [+0.032 .. +0.097]  1.000 | -0.032 0.018 [-0.066 .. +0.004]  0.958 | yes / no   (n = 106)
+  all items        last unit   hand 1 / hand 5              +0.030   0.136     0.165 | +0.089 0.023 [+0.042 .. +0.134]  1.000 | -0.041 0.022 [-0.085 .. +0.001]  0.970 | no / no   (n = 106)
+  all items        last unit   hand 1 / hand 2              +0.078   0.136     0.214 | +0.088 0.019 [+0.049 .. +0.124]  1.000 | -0.025 0.020 [-0.062 .. +0.013]  0.893 | yes / no   (n = 106)
+  all items        last unit   hand 1 / hand 3              +0.052   0.136     0.187 | +0.073 0.019 [+0.033 .. +0.108]  1.000 | -0.063 0.019 [-0.101 .. -0.026]  1.000 | yes / no   (n = 106)
+  all items        last unit   hand 5 without f66r / f66r   +0.018   0.170     0.188 | +0.053 0.016 [+0.021 .. +0.082]  0.999 | -0.046 0.012 [-0.069 .. -0.022]  1.000 | no / no   (n = 106)
+  all items        last two    A / B                        +0.020   0.470     0.491 | +0.081 0.023 [+0.032 .. +0.124]  1.000 | -0.110 0.024 [-0.155 .. -0.060]  1.000 | no / no   (n = 106)
+  all items        last two    hand 1 / hand 5              -0.002   0.482     0.480 | +0.137 0.027 [+0.083 .. +0.189]  1.000 | -0.108 0.027 [-0.161 .. -0.054]  1.000 | no / no   (n = 106)
+  all items        last two    hand 1 / hand 2              +0.015   0.482     0.497 | +0.099 0.025 [+0.051 .. +0.148]  1.000 | -0.119 0.025 [-0.167 .. -0.070]  1.000 | no / no   (n = 106)
+  all items        last two    hand 1 / hand 3              +0.006   0.482     0.488 | +0.095 0.024 [+0.047 .. +0.141]  1.000 | -0.135 0.025 [-0.183 .. -0.084]  1.000 | no / no   (n = 106)
+  all items        last two    hand 5 without f66r / f66r   +0.033   0.488     0.521 | +0.130 0.022 [+0.087 .. +0.174]  1.000 | -0.080 0.018 [-0.114 .. -0.044]  1.000 | no / no   (n = 106)
+  items of 2+ signs last unit   A / B                        -0.010   0.165     0.155 | +0.040 0.025 [-0.009 .. +0.086]  0.940 | -0.054 0.024 [-0.101 .. -0.006]  0.985 | no / yes   (n = 53)
+  items of 2+ signs last unit   hand 1 / hand 5              -0.048   0.179     0.131 | +0.078 0.034 [+0.013 .. +0.142]  0.992 | -0.077 0.029 [-0.134 .. -0.019]  0.995 | no / yes   (n = 53)
+  items of 2+ signs last unit   hand 1 / hand 2              -0.010   0.179     0.169 | +0.050 0.030 [-0.010 .. +0.108]  0.951 | -0.072 0.027 [-0.125 .. -0.022]  0.996 | no / no   (n = 53)
+  items of 2+ signs last unit   hand 1 / hand 3              -0.033   0.179     0.146 | +0.058 0.027 [+0.001 .. +0.111]  0.978 | -0.062 0.027 [-0.114 .. -0.008]  0.985 | no / yes   (n = 53)
+  items of 2+ signs last unit   hand 5 without f66r / f66r   +0.010   0.134     0.145 | +0.037 0.023 [-0.008 .. +0.080]  0.950 | -0.054 0.018 [-0.085 .. -0.015]  0.996 | yes / no   (n = 53)
+  items of 2+ signs last two    A / B                        +0.000   0.417     0.417 | +0.107 0.034 [+0.037 .. +0.173]  1.000 | -0.111 0.033 [-0.177 .. -0.047]  1.000 | no / no   (n = 53)
+  items of 2+ signs last two    hand 1 / hand 5              -0.064   0.430     0.365 | +0.144 0.041 [+0.064 .. +0.221]  1.000 | -0.163 0.038 [-0.240 .. -0.089]  1.000 | no / no   (n = 53)
+  items of 2+ signs last two    hand 1 / hand 2              -0.015   0.430     0.415 | +0.122 0.037 [+0.049 .. +0.191]  0.999 | -0.153 0.036 [-0.221 .. -0.080]  1.000 | no / no   (n = 53)
+  items of 2+ signs last two    hand 1 / hand 3              -0.006   0.430     0.423 | +0.138 0.032 [+0.075 .. +0.200]  1.000 | -0.095 0.036 [-0.162 .. -0.027]  0.993 | no / no   (n = 53)
+  items of 2+ signs last two    hand 5 without f66r / f66r   -0.015   0.389     0.373 | +0.077 0.030 [+0.020 .. +0.135]  0.996 | -0.139 0.025 [-0.188 .. -0.088]  1.000 | no / no   (n = 53)
+  ring 1, 2+ signs last unit   A / B                        -0.016   0.194     0.178 | +0.042 0.033 [-0.024 .. +0.105]  0.896 | -0.052 0.032 [-0.113 .. +0.009]  0.951 | yes / yes   (n = 30)
+  ring 1, 2+ signs last unit   hand 1 / hand 5              -0.061   0.208     0.147 | +0.076 0.043 [-0.008 .. +0.155]  0.962 | -0.074 0.041 [-0.152 .. +0.006]  0.969 | no / yes   (n = 30)
+  ring 1, 2+ signs last unit   hand 1 / hand 2              -0.020   0.208     0.187 | +0.048 0.038 [-0.027 .. +0.118]  0.897 | -0.072 0.034 [-0.137 .. -0.000]  0.975 | yes / yes   (n = 30)
+  ring 1, 2+ signs last unit   hand 1 / hand 3              -0.037   0.208     0.170 | +0.059 0.034 [-0.010 .. +0.122]  0.956 | -0.063 0.036 [-0.129 .. +0.012]  0.950 | no / yes   (n = 30)
+  ring 1, 2+ signs last unit   hand 5 without f66r / f66r   +0.018   0.149     0.166 | +0.033 0.029 [-0.027 .. +0.089]  0.877 | -0.051 0.023 [-0.092 .. -0.002]  0.980 | yes / no   (n = 30)
+  ring 1, 2+ signs last two    A / B                        -0.033   0.549     0.516 | +0.103 0.043 [+0.013 .. +0.181]  0.984 | -0.101 0.045 [-0.182 .. -0.013]  0.985 | no / yes   (n = 30)
+  ring 1, 2+ signs last two    hand 1 / hand 5              -0.090   0.566     0.476 | +0.135 0.050 [+0.043 .. +0.231]  0.999 | -0.145 0.050 [-0.233 .. -0.039]  0.996 | no / yes   (n = 30)
+  ring 1, 2+ signs last two    hand 1 / hand 2              -0.053   0.566     0.513 | +0.110 0.046 [+0.019 .. +0.198]  0.992 | -0.140 0.047 [-0.226 .. -0.040]  0.997 | no / yes   (n = 30)
+  ring 1, 2+ signs last two    hand 1 / hand 3              -0.048   0.566     0.517 | +0.130 0.041 [+0.054 .. +0.212]  0.999 | -0.089 0.047 [-0.177 .. +0.004]  0.970 | no / yes   (n = 30)
+  ring 1, 2+ signs last two    hand 5 without f66r / f66r   +0.003   0.490     0.494 | +0.061 0.037 [-0.011 .. +0.129]  0.948 | -0.125 0.030 [-0.179 .. -0.062]  1.000 | yes / no   (n = 30)

@@ -1,0 +1,61 @@
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+the margin (15): rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qolsa raral
+pool body of f66r: 278 words of 2+ units, 215 different
+pool labels of the book: 1024 words of 2+ units, 793 different
+pool ring 1 items: 30 words of 2+ units, 29 different
+ring 1 items: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin
+
+1. FEATURES: the margin's count of 15; per pool the share of words with it, the mean count in 15 drawn, P(count <= margin's), P(count >= margin's); 10000 draws
+  against body of f66r
+    ch / sh / bench      margin  0   pool  51.1 %   mean in 15  7.65   P(<=) 0.0000   P(>=) 1.0000
+    ends dy              margin  0   pool  31.3 %   mean in 15  4.67   P(<=) 0.0037   P(>=) 1.0000
+    has e                margin  2   pool  51.1 %   mean in 15  7.67   P(<=) 0.0019   P(>=) 0.9993
+    has a gallows        margin  6   pool  51.8 %   mean in 15  7.77   P(<=) 0.2477   P(>=) 0.8844
+    begins qo            margin  4   pool  15.8 %   mean in 15  2.37   P(<=) 0.9303   P(>=) 0.1992
+    ends y               margin  7   pool  55.4 %   mean in 15  8.29   P(<=) 0.3273   P(>=) 0.8300
+    has a of the family  margin 11   pool  31.3 %   mean in 15  4.70   P(<=) 1.0000   P(>=) 0.0004
+    mean units per word  margin 3.60   pool mean 4.38                    P(<=) 0.0199   P(>=) 0.9859
+    features where the margin is outside the middle 95 % of the draws: 5 of 8
+  against labels of the book
+    ch / sh / bench      margin  0   pool  27.7 %   mean in 15  4.14   P(<=) 0.0072   P(>=) 1.0000
+    ends dy              margin  0   pool  16.7 %   mean in 15  2.50   P(<=) 0.0650   P(>=) 1.0000
+    has e                margin  2   pool  29.4 %   mean in 15  4.44   P(<=) 0.1318   P(>=) 0.9614
+    has a gallows        margin  6   pool  63.2 %   mean in 15  9.49   P(<=) 0.0549   P(>=) 0.9821
+    begins qo            margin  4   pool   0.6 %   mean in 15  0.09   P(<=) 1.0000   P(>=) 0.0000
+    ends y               margin  7   pool  44.0 %   mean in 15  6.60   P(<=) 0.6817   P(>=) 0.5122
+    has a of the family  margin 11   pool  52.6 %   mean in 15  7.86   P(<=) 0.9720   P(>=) 0.0821
+    mean units per word  margin 3.60   pool mean 4.59                    P(<=) 0.0043   P(>=) 0.9976
+    features where the margin is outside the middle 95 % of the draws: 3 of 8
+  against ring 1 items
+    ch / sh / bench      margin  0   pool  16.7 %   mean in 15  2.51   P(<=) 0.0209   P(>=) 1.0000
+    ends dy              margin  0   pool   6.7 %   mean in 15  1.02   P(<=) 0.2320   P(>=) 1.0000
+    has e                margin  2   pool  33.3 %   mean in 15  5.01   P(<=) 0.0257   P(>=) 0.9970
+    has a gallows        margin  6   pool  60.0 %   mean in 15  9.02   P(<=) 0.0284   P(>=) 0.9963
+    begins qo            margin  4   pool   3.3 %   mean in 15  0.50   P(<=) 1.0000   P(>=) 0.0000
+    ends y               margin  7   pool  30.0 %   mean in 15  4.51   P(<=) 0.9934   P(>=) 0.0499
+    has a of the family  margin 11   pool  53.3 %   mean in 15  8.01   P(<=) 0.9937   P(>=) 0.0372
+    mean units per word  margin 3.60   pool mean 3.73                    P(<=) 0.3399   P(>=) 0.7572
+    features where the margin is outside the middle 95 % of the draws: 2 of 8
+
+2. WORDS OF THE WHEEL: the margin's count of 15, and 15 words drawn from the text; 10000 draws
+  is an item of ring 1: margin 2 (saly saiin)
+    15 of body of f66r         mean  0.49   P(>= margin's) 0.0826
+    15 of labels of the book   mean  0.39   P(>= margin's) 0.0536
+  is an item of rings 1, 3, 4: margin 2 (saly saiin)
+    15 of body of f66r         mean  1.01   P(>= margin's) 0.2663
+    15 of labels of the book   mean  0.56   P(>= margin's) 0.1024
+  shares 2+ first units with an item of ring 1: margin 9 (sals qor dary saly salf qotesy saiin qokal qolsa)
+    15 of body of f66r         mean  7.01   P(>= margin's) 0.2168
+    15 of labels of the book   mean  8.75   P(>= margin's) 0.5577
+
+3. PROFILE: p = share of draws in which a true sample of 15 of the pool is at least as far (JS) from the rest of the pool as the margin; 10000 draws
+  against body of f66r         first unit: p 0.0000 (JS margin 0.497, sample 0.183)   last unit: p 0.4529 (JS margin 0.165, sample 0.164)   first + last: p 0.0015 (JS margin 0.748, sample 0.509)
+  against labels of the book   first unit: p 0.0000 (JS margin 0.657, sample 0.154)   last unit: p 0.5473 (JS margin 0.193, sample 0.202)   first + last: p 0.0000 (JS margin 0.800, sample 0.464)
+  against ring 1 items         first unit: p 0.0424 (JS margin 0.445, sample 0.257)   last unit: p 0.5806 (JS margin 0.264, sample 0.292)   first + last: p 0.2914 (JS margin 0.780, sample 0.718)
+
+4. CONTROL OF 3 (first + last unit): 15 words of the row's pool tested as a sample of the column's pool, share with p <= 0.05; 300 samples, 1000 draws each
+  from \ tested against   body of f66r           labels of the book     ring 1 items        
+  body of f66r                            0.063                  0.950                  0.207
+  labels of the book                      0.807                  0.040                  0.007
+  ring 1 items                            1.000                  0.663         pool too small

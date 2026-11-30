@@ -1,0 +1,132 @@
+box.sources: data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py)
+CONTROL box.control 0.1: gallows_over_row
+registered 2026-11-30T18:13:42Z before any measurement; rule sha256 afcba49345c0aec8f26aa3db91ae0c97390156d37ab86d968c30522d27664386
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "d79251ff1e36947627bd7d1d0ba673b9de1e395306ffbd4f2218b70a7bcb2764",
+ "name": "gallows_over_row",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant 20 of 20",
+    "condition": "z >= 3",
+    "name": "planted wheel is found",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant, row turned 8",
+    "condition": "z >= 3",
+    "name": "planted wheel, row turned 8 places, is not",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 20 of 20",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "plant 20 of 20: 20 hits, z far above 3 against dealt; plant 10 and 5 of 20: about 10 and 5 hits over the\nchance level; plant with the row turned 8 places: no more hits than dealt. The drawn wheel: the reported\n1 of 20 at pad 0 is at chance, so z under 3 is expected (no alignment). Power is asked for a quarter of the\nplant's excess (about 5 items of 20 standing over their sign).",
+  "show": [
+   "value",
+   "of",
+   "null mean",
+   "null sd",
+   "z",
+   "p dealt",
+   "turns mean",
+   "p turns"
+  ]
+ },
+ "script": "gallows_over_row.py",
+ "script sha256": "068b1ece2c9238a27ca2656ed5631f6d977a7e74348ab8b5fa5eb0210bb9f1fb",
+ "seed": 1130,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  plant 20 of 20: 20 hits, z far above 3 against dealt; plant 10 and 5 of 20: about 10 and 5 hits over the
+  chance level; plant with the row turned 8 places: no more hits than dealt. The drawn wheel: the reported
+  1 of 20 at pad 0 is at chance, so z under 3 is expected (no alignment). Power is asked for a quarter of the
+  plant's excess (about 5 items of 20 standing over their sign).
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+CONTROL TABLE (gallows_over_row): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                         of                  null mean                    null sd                          z                    p dealt                 turns mean                    p turns
+  plant 20 of 20                   1                     20.000                     20.000                      7.345                      1.787                      7.083                     0.0000                     0.7164                     0.0000
+  plant 10 of 20                   1                     11.000                     20.000                      3.730                      1.381                      5.265                     0.0000                     0.8507                     0.0000
+  plant 5 of 20                    1                      6.000                     20.000                      1.770                      1.193                      3.544                     0.0050                     0.9254                     0.0000
+  plant, row turned 8              1                     0.0000                     20.000                     0.2850                     0.4525                    -0.6298                      1.000                      1.015                      1.000
+  f57v ring 1                      1                      1.000                     20.000                     0.8800                     0.8481                     0.1415                     0.6200                      1.000                     0.6418
+
+CHECKS (fixed in the registration)
+  planted wheel is found z >= 3 over plant 20 of 20 (every): worst +7.083 of 1  -> pass
+  planted wheel, row turned 8 places, is not z >= 3 over plant, row turned 8 (at most 0.1): 0 of 1 satisfy it  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant 20 of 20', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  f57v ring 1          value +0.1415  power 0.77, effect seen at power 3.258 = 0.26 of the reference  -> weak (power 0.77 under 0.8)
+  VERDICT: weak
+  rule sha256 afcba49345c0aec8f26aa3db91ae0c97390156d37ab86d968c30522d27664386, registered 2026-11-30T18:13:42Z; 5 rows, 139 s
+
+EVERY WAY OF COUNTING on the drawn wheel (descriptive, beside the registered row)
+  under  pad  f/p     hits  | dealt mean  sd    p     | turns 1..67 mean  p     | all 68 turns mean  p     patterns
+  sign   +-0  strict   1/20 |  0.88       0.85  0.620 |  1.00             0.642 |  1.00              0.647  17
+  sign   +-1  strict   4/20 |  3.15       1.19  0.390 |  2.99             0.269 |  3.00              0.279  34
+  sign   +-2  strict   6/20 |  5.71       1.38  0.565 |  4.99             0.328 |  5.00              0.338  43
+  sign   +-0  merged   1/20 |  1.01       0.90  0.680 |  1.18             0.701 |  1.18              0.706  13
+  sign   +-1  merged   4/20 |  3.45       1.19  0.480 |  3.52             0.403 |  3.53              0.412  17
+  sign   +-2  merged   6/20 |  6.22       1.47  0.695 |  5.88             0.701 |  5.88              0.706  16
+  item   +-0  strict   1/20 |  0.66       0.75  0.510 |  1.45             0.881 |  1.44              0.882  22
+  item   +-1  strict   4/20 |  3.15       1.19  0.390 |  3.43             0.418 |  3.44              0.426  31
+  item   +-2  strict   6/20 |  6.66       1.52  0.810 |  5.43             0.433 |  5.44              0.441  44
+  item   +-0  merged   1/20 |  0.90       0.81  0.665 |  1.66             0.881 |  1.65              0.882  16
+  item   +-1  merged   4/20 |  3.45       1.19  0.480 |  4.00             0.701 |  4.00              0.706  16
+  item   +-2  merged   6/20 |  7.17       1.55  0.880 |  6.36             0.821 |  6.35              0.824  16
+
+BY SIGN (under the gallows itself, strict): items with the sign, hits at pad 0 / 1 / 2, dealt mean at pad 0 / 1 / 2
+  k    items 11  hits 1 / 2 / 3   dealt 0.72 / 1.93 / 2.75
+  t    items  3  hits 0 / 1 / 1   dealt 0.00 / 0.60 / 0.95
+  f    items  4  hits 0 / 0 / 1   dealt 0.16 / 0.29 / 1.37
+  p    items  2  hits 0 / 1 / 1   dealt 0.00 / 0.32 / 0.64
+  k/t  items 14  hits 1 / 3 / 4   dealt 0.72 / 2.54 / 3.70
+  f/p  items  6  hits 0 / 1 / 2   dealt 0.16 / 0.61 / 2.00
+
+THE ITEMS: gallows item of ring 1, its gallows at angle, the row under the gallows (+-2 places), the row under the whole item
+  place  5  okees      k at  345.6  under the sign: x k [m] f 169v                under the item: m f
+  place  8  soefchees  f at    2.5  under the sign: f 169v [t] s 170              under the item: t
+  place 12  okey       k at   23.6  under the sign: s 170 [171] y e               under the item: 171
+  place 13  defo       f at   33.6  under the sign: 171 y [e] 172 o               under the item: e
+  place 14  f          f at   38.6  under the sign: y e [172] o l                 under the item: 172
+  place 16  rkedam     k at   46.7  under the sign: e 172 [o] l d                 under the item: o l
+  place 18  ofol       f at   63.4  under the sign: d r [v] x k                   under the item: v
+  place 21  yty        t at   92.4  under the sign: m f [169v] t s                under the item: 169v
+  place 25  otey       t at  116.4  under the sign: s 170 [171] y e               under the item: 171
+  place 27  dkals      k at  136.2  under the sign: e 172 [o] l d                 under the item: o l
+  place 28  oty        t at  145.9  under the sign: o l [d] r v                   under the item: d
+  place 29  pchchy     p at  149.4  under the sign: l d [r] v x                   under the item: r v
+  place 32  opaiin     p at  168.3  under the sign: x k [m] p 169v                under the item: m
+  place 34  karody     k at  183.4  under the sign: m p [169v] t s                under the item: t s
+  place 37  okeey      k at  204.4  under the sign: 170 171 [y] e 172             under the item: y
+  place 39  qokar      k at  225.4  under the sign: o l [d] r v                   under the item: l d r
+  place 40  okal       k at  235.4  under the sign: d r [v] x k                   under the item: v
+  place 41  okal       k at  242.5  under the sign: v x [k] m p              HIT  under the item: k
+  place 45  shkeal     k at  262.4  under the sign: m p [169v] t s                under the item: 169v t
+  place 48  k          k at  286.0  under the sign: s 170 [171] y e               under the item: 171
