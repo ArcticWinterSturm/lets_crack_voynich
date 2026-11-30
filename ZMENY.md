@@ -4,6 +4,12 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 30. 11. 2026
+
+- 19:34 · **Okraj f66r není vzorek slov těla stránky ani popisků; proti nápisům prstence 1 nerozhodnuto.** Žádný z patnácti nápisů nemá `ch`, `sh` ani lavici a žádný nekončí `dy`; z těla f66r by patnáct slov dalo nulu méně než jednou z deseti tisíc. Od textu se liší stejným směrem jako prstenec 1, ale `qo-` má čtyřikrát a prstenec jednou. Popis, rysy vybrané po prohlédnutí. → `data/results/2026-11-30_wheel_second_reading/`, FAKTA I407
+- 19:34 · **Na kole není `dy` hned za `e`, stejně jako v jazyce A; jako celek kolo jako A nepíše.** Kolo 0 z 23 položek, A asi 1 slovo ze 100, B 4 z 10, f66r 36 ze 111. Konce nápisů o dvou a více znacích leží na straně B. Popis, bez registrace. → `data/results/2026-11-30_wheel_second_reading/`, FAKTA I406
+- 19:34 · **Vysoký znak nápisu prstence 1 nestojí nad týmž znakem řady: ne, kontrola prošla.** Přesně 1 položka z 20 (druhé `okal`), o jedno a dvě místa vedle 4 a 6, tolik co na rozdaném prstenci. Zarovnání deseti položek z dvaceti by míra našla, pěti jen na hraně (síla 0,77). → `data/results/2026-11-30_wheel_second_reading/`, FAKTA I405
+
 ## 25. 11. 2026
 
 - 03:36 · **Začátky po sobě jdoucích slov řádku nechodí po prstenci 1 po sousedních položkách: ne, kontrola prošla.** Na f66r je krok o jednu nebo dvě položky u 16 dvojic ze 71, které se pohnou (0,225), kolo s týmiž položkami jinde dává 0,160 a 0,172; zasazená chůze 0,64 až 0,86, nalezena ve 20 textech z 20. Žádná z pěti dalších stránek není nad nulami. „Ne“ sahá po chůzi u poloviny slov, slabší míra nevidí. Po prohlédnutí, nesouzeno: všech 16 krátkých kroků leží v trojici `daram` | `qokar` | `okal`. → `data/results/2026-11-25_ring1_word_order/`, FAKTA I404

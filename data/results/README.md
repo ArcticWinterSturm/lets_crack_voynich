@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-832 běhů, 45 obalů rodin; výsledek zapsaný u 523, „nezapsáno“ u 309.
+833 běhů, 45 obalů rodin; výsledek zapsaný u 524, „nezapsáno“ u 309.
+
+## 2026-11-30
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [wheel_second_reading](2026-11-30_wheel_second_reading/README.md) | — | Čísla druhého čtení sedí ve všech třech. 1: zarovnání není (formálně slabé, síla 0,77). 2: úzké tvrzení (na kole žádné `dy` hned za `e`) platí jako popis; obecné „kolo píše jako A“ ne. 3: okraj není vzorek textu ani popisků (platí); jestli je vzorkem nápisů prstence 1, nerozhodnuto. | I405, I406, I407 | `workbench/b0/2026-11-30_overeni/second_common.py (čtení v abecedě kola, dělení běhu `e`, profil, losy), gallows_over_row.py, wheel_endings.py, margin_as_ring1.py, test_second_common.py` |
 
 ## 2026-11-25
 
