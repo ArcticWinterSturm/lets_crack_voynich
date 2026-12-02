@@ -135,3 +135,23 @@ V obou složkách je `ch_share` nízko na vnějším dvojlistu (M 0,46 a 0,54 pr
 **Meze.** Dvě složky, 11 dvojlistů; šest veličin krát varianty bez opravy na počet testů (verdikt stojí jen na dvou řádcích); zrcadlo slabší než asi polovina rozptylu listů test nevidí; symetrický průběh přes složku (kraj a střed jiné) dává tutéž statistiku jako nastavení na arch; nula nedrží podobnost sousedních stránek (I202), proto řádek „bez sousedících“; jen ZL.
 
 **Co z toho dál (hypotéza, neměřeno).** Když je `ch_share` a `i_mean` nízko na první a poslední stránce složky a uprostřed, a obojí jde po stránkách spolu, nabízí se spíš poloha ve složce (začátek a konec oddílu, změna konfigurace kola v průběhu psaní složky) než arch pergamenu. Rozliší to pořadí psaní: na rozloženém archu se píše tvář po tváři, a tvář archu tu vychází stejně jako strana (`ch_share` +0,522 proti +0,508), takže ani jedno pořadí zatím nevede.
+
+## Pokračování A: vazba `i_mean` ~ `ch_share` po odečtení polohy ve složce
+
+### Registrace (2. 12. 2026 02:07 CET, před prvním číslem těchto měr z rukopisu)
+
+Výhrada k bodu 7: obě veličiny jdou obloukem přes složku (nízko na kraji a ve středu), takže korelace po stránkách (+0,633) může být zrcadlo podruhé. Skript `workbench/b0/2026-12-02_dvojlist/bifolio_page_link.py`, statistiky v `bifolio_position.py`. Z rukopisu znám jen čísla výš (včetně tabulky listů po listech, ne po stranách: rozdíly líc − rub jsem nepočítala, hodnoty po stranách jsou ale ve výpisu prvního běhu a u f108 jsem je viděla).
+
+Složky M a T, bez prvních řádků odstavců (se všemi řádky vedle), každé p jednostranné (kladná vazba):
+- **(1)** rezidua po odečtení průměru dvojlistu (všech jeho stránek), korelace reziduí; nula: jedna veličina rozdaná mezi stránky téhož dvojlistu;
+- **(2) hlavní:** u každého listu rozdíl líc − rub obou veličin, korelace rozdílů přes počátek (znaménko rozdílu je konvence) přes 21 listů s oběma stranami; nula: znaménka rozdílů jedné veličiny přehozená náhodně. Vedle Pearson rozdílů proti listům rozdaným ve složce;
+- **(3)** původní korelace po stránkách, nula posunem jedné veličiny v kruhu po pořadí stránek složky, všechny kombinace posunů (M 20 × T 23 = 460 i s nulovým, nejmenší p 0,0022; M samo 0,05, T samo 0,0435);
+- **(0)** původní korelace proti stránkám rozdaným ve složce (číslo prvního běhu).
+
+**Verdikt předem:** „nastavení stránky“, když (2) dá p < 0,01, nebo (2) p < 0,05 a zároveň (1) p < 0,01; „oblouk složky“, když (1) i (2) dají p > 0,1; jinak „nerozhodnuto“. Když (2) zasazené nastavení nevidí: „nerozhodnuto, test nemá sílu“.
+
+**Kontrola** na slovech M a T rozdaných mezi stránky složky, 20 losů: (i) oblouk zasazený do obou veličin podle polohy (vnější a vnitřní dvojlist dolů, ostatní nahoru; `ch` ±0,08, `i` ±0,20) s vlastním nastavením každé stránky pro každou veličinu zvlášť, bez společného: (0) musí hlásit (aspoň 18 z 20), verdikt nesmí říct „nastavení“ (nejvýš 2 z 20); (ii) jedna skrytá hodnota stránky hýbe oběma veličinami (síla, která dá korelaci po stránkách kolem 0,6), sama a nad obloukem: verdikt musí říct „nastavení“ (aspoň 16 z 20); slova rozdaná bez čehokoli: nejvýš 2 z 20.
+
+Zkouška kontroly bez rukopisu (síly zvolené jednou, neladěné): bez vazby „nastavení“ 0 z 20; oblouk: (0) hlásí 20 z 20, „nastavení“ 1 z 20 (říká „oblouk“ 14 z 20); společné nastavení (medián r po stránkách +0,645): „nastavení“ 19 z 20, z toho samotné (2) p < 0,01 jen 15 z 20; nad obloukem 18 z 20 ((2) samo 13 z 20). Poloviční síla (r kolem 0,3): 4 z 20. **Mez předem:** (2) na 21 listech vidí společné nastavení o síle r 0,6 ve dvou třetinách až třech čtvrtinách losů, s (1) dohromady v devíti z deseti; vazbu o síle r 0,3 test nevidí. Nula (3) oblouk neodstraní (na zasazeném oblouku hlásí 20 z 20 při p < 0,05), sama tedy nic nerozhoduje.
+
+**Předpověď.** Vazba zčásti zůstane: (1) r +0,3 až +0,5 s p < 0,05, (2) r +0,3 až +0,4 s p mezi 0,01 a 0,1, (3) p pod 0,05. Podle pravidla nejspíš „nerozhodnuto“, „nastavení“, pokud (1) vyjde pod 0,01. f108 (líc `ch` 0,882, rub 0,655; `i` 1,633 proti 1,519) bude mezi listy, které (2) nesou.
