@@ -8,7 +8,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně)` |
+| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408, I409, I410 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně)` |
 
 ## 2026-11-30
 

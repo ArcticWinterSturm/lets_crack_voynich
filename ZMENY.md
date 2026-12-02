@@ -6,6 +6,8 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 2. 12. 2026
 
+- 02:07 · **Podíl `k` proti `t` se zrcadlí po dvojlistech v jazyce A i B; nerozhodnuto, od průběhu souměrného kolem středu složky to nejde odlišit.** A +0,418 na 17 dvojlistech (p 0,0061 proti rozdaným listům, 0,030 s posunem v kruhu), B +0,596 (0,0045 a 0,033, víc ta nula v B dát neumí). Sousedstvím listů to není. → `data/results/2026-12-02_bifolio_i_bench/`, FAKTA I410
+- 02:07 · **Počet `i` a podíl `ch` jdou ve složkách 13 a 20 po stránkách spolu hlavně proto, že obojí jde stejným průběhem přes složku.** Z korelace +0,633 zbývá po odečtení polohy +0,25 až +0,33, nerozhodnuto. Nastavení stránky, které by samo dalo korelaci 0,6, by test našel v 19 losech z 20 a nenašel. Stránky téže složky nejsou nezávislé vzorky; nula po stránkách má držet polohu ve složce. → `data/results/2026-12-02_bifolio_i_bench/`, FAKTA I409
 - 01:59 · **Ve složkách 13 a 20 mají protější listy téhož dvojlistu podobnější podíl `ch` proti `sh` než jiné listy složky; slabé, od polohy ve složce to nejde odlišit.** r +0,764 na 11 dvojlistech (p 0,0007), počet `i` těsně ne (p 0,0103), počet `e` ne. Nesou to vnější dvojlist a dvojlist s dnes sousedícími listy, bez nich +0,160. Jsou to tytéž dvě složky, kde to druhé čtení našlo; jen přepis ZL. První registrace neprošla na síle, opraveno před měřením rukopisu. → `data/results/2026-12-02_bifolio_i_bench/`, FAKTA I408
 
 ## 30. 11. 2026
