@@ -1,0 +1,615 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bifolio_mirror
+registered 2026-12-02T00:50:03Z before any measurement; rule sha256 dc0a8b5173c3e2a4bff3e5de3b9423d60c8c0a3f4c715eb08caa9e2337aa50d6
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "fe5fe040a0af72f10ef3b2656def33d41fe6dbbd72ee11e5328a8ed9ce19bafe",
+ "name": "bifolio_mirror",
+ "plant": null,
+ "rule": {
+  "changes": "The first registration (rule 8821877e, control only, the manuscript not measured; kept as\nbifolio_mirror_control1_run.txt) failed its checks on power, not on false reports: nulls and settings per page and per\nleaf reported 0 of 20 everywhere, but a setting per bifolium of +-0.075 was seen 18 of 20 (ch) and 9 of 20 (i) on the\nwords dealt, and only 2 and 0 of 20 on the real pages with the leaves dealt (+-0.15 there: 16 and 1 of 20). With 11\nbifolia p < 0.01 needs r of about 0.68, and +-0.075 is small beside the real spread of the leaves. The strength of the\nplant on the real pages is now in units of that spread (the sd of the quire's leaves, printed), the check stands on\n+-2 sd (the bifolium carries about 0.8 of the leaves' variance; the claim to repeat is r 0.68 to 0.78) and on +-0.15\non the words dealt; settings per page and per leaf are planted on both bases too. The measure, the null, the scope and\nthe verdict rule are as they were.",
+  "checks": [
+   {
+    "candidates": "words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "words dealt [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "leaves dealt [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 0.15 on words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "page, words [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 0.15 on words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "leaf, words [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 2.0 sd on leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "page, leaves [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 2.0 sd on leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "leaf, leaves [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant bifolium 0.15 on words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "plant, words [ch]",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant bifolium 2.0 sd on leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "plant, leaves [ch]",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "words dealt [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "leaves dealt [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 0.15 on words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "page, words [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 0.15 on words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "leaf, words [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 2.0 sd on leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "page, leaves [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 2.0 sd on leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "leaf, leaves [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant bifolium 0.15 on words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "plant, words [i]",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant bifolium 2.0 sd on leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "plant, leaves [i]",
+    "summary": "at least 0.8"
+   }
+  ],
+  "holds": "p < 0.01",
+  "power": null,
+  "prediction": "Written before any number of the manuscript was seen (the binding and the page sizes were):\nmain (quires M and T together, first lines of paragraphs left out): I expect ch_share to hold (p < 0.01) and i_mean to be\nweaker (0.01 to 0.1), both mostly from quire T; e_mean and k_share not (I209); n_words to mirror in T (the second\nreading says so). After n_words is taken off I expect ch_share to stay and i_mean in T to weaken. Language A: nothing.\nThe herbal bifolia of hand 2: too few (5) to say. Vocabulary: the mirror of ch_share to stand in the adjusted part\n(inside skeletons), not in the vocabulary part. The share of uncertain readings: no mirror.\nVerdict rule: \"holds\" when the main test gives p < 0.01 for i_mean or ch_share, every check passes and the effect\nsurvives n_words taken off (p < 0.05 on the residuals); otherwise \"only in the two quires\" (they are the whole main\nscope: then the word is about M and T apart), \"density\" or \"no\".",
+  "show": [
+   "r",
+   "p",
+   "null sd",
+   "bifolia",
+   "quires"
+  ]
+ },
+ "script": "bifolio_mirror.py",
+ "script sha256": "65ea41eb3e48853cf91e674fdb3dab78c8959ae37a088d0d63691c80383c32b8",
+ "seed": 20261202,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Written before any number of the manuscript was seen (the binding and the page sizes were):
+  main (quires M and T together, first lines of paragraphs left out): I expect ch_share to hold (p < 0.01) and i_mean to be
+  weaker (0.01 to 0.1), both mostly from quire T; e_mean and k_share not (I209); n_words to mirror in T (the second
+  reading says so). After n_words is taken off I expect ch_share to stay and i_mean in T to weaken. Language A: nothing.
+  The herbal bifolia of hand 2: too few (5) to say. Vocabulary: the mirror of ch_share to stand in the adjusted part
+  (inside skeletons), not in the vocabulary part. The share of uncertain readings: no mirror.
+  Verdict rule: "holds" when the main test gives p < 0.01 for i_mean or ch_share, every check passes and the effect
+  survives n_words taken off (p < 0.05 on the residuals); otherwise "only in the two quires" (they are the whole main
+  scope: then the word is about M and T apart), "density" or "no".
+changes of the tool after an earlier look (known before this run):
+  The first registration (rule 8821877e, control only, the manuscript not measured; kept as
+  bifolio_mirror_control1_run.txt) failed its checks on power, not on false reports: nulls and settings per page and per
+  leaf reported 0 of 20 everywhere, but a setting per bifolium of +-0.075 was seen 18 of 20 (ch) and 9 of 20 (i) on the
+  words dealt, and only 2 and 0 of 20 on the real pages with the leaves dealt (+-0.15 there: 16 and 1 of 20). With 11
+  bifolia p < 0.01 needs r of about 0.68, and +-0.075 is small beside the real spread of the leaves. The strength of the
+  plant on the real pages is now in units of that spread (the sd of the quire's leaves, printed), the check stands on
+  +-2 sd (the bifolium carries about 0.8 of the leaves' variance; the claim to repeat is r 0.68 to 0.78) and on +-0.15
+  on the words dealt; settings per page and per leaf are planted on both bases too. The measure, the null, the scope and
+  the verdict rule are as they were.
+
+BINDING (ZL $Q $B $F through analysis.stranka.bifolio_page_memory.bind, the map of I209)
+  B, quires with >= 3 bifolia: 76 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80; T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  B hand 2: 40 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80
+  B hand 3: 28 pages; quires kept: T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  B, quires with >= 2 bifolia: 76 pages; quires kept: E: f33~f40 f34~f39; F: f41~f48 f43~f46; M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80; T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  A hand 1: 112 pages; quires kept: A: f1~f8 f2~f7 f3~f6 f4~f5; B: f9~f16 f10~f15 f11~f14; C: f17~f24 f18~f23 f19~f22 f20~f21; D: f25~f32 f27~f30 f28~f29; G: f49~f56 f51~f54 f52~f53
+  quire M (13): 20 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80
+  quire T (20): 23 pages; quires kept: T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  quire T without f108v f111r f111v f116r: 19 pages; quires kept: T: f104~f115 f105~f114 f106~f113 f107~f112
+  herbal B hand 2, bifolia of all quires as one group: 20 pages; quires kept: herbal: f26~f31 f33~f40 f34~f39 f43~f46 f50~f55
+  pages of language B by hand: {('B', '2'): 40, ('B', '5'): 7, ('B', '3'): 28, ('B', '-'): 1}
+  f109 and f110 (the innermost bifolium of quire T) are lost and not in ZL: f108 ~ f111 is the bifolium ZL numbers 6.
+  f116v has no paragraph text: leaf f116 is its recto. f115r has no hand in ZL: it is in 'B' and in quire T, not in 'B hand 3'.
+  words kept as box.sources gives them without layers: units '?' in the text 253 (a word with ? stays, ZL's [a:b] enters as its first).
+
+(4) CONTROL on the real pages of the main quires, before the manuscript
+  ch_share: the sd of the leaves of a quire (real pages, the unit of the plants in sd): M 0.0614, T 0.1174
+  i_mean: the sd of the leaves of a quire (real pages, the unit of the plants in sd): M 0.1851, T 0.2079
+  candidates measured: 480 (the table and the checks stand under the main test)
+  words dealt [ch]                                         reports (p < 0.01)  0 of 20; median r -0.160, median p 0.5765
+  leaves dealt [ch]                                        reports (p < 0.01)  0 of 20; median r -0.025, median p 0.3759
+  plant page 0.15 on words dealt [ch]                      reports (p < 0.01)  0 of 20; median r -0.072, median p 0.4592
+  plant page 2.0 sd on leaves dealt [ch]                   reports (p < 0.01)  0 of 20; median r -0.129, median p 0.5298
+  plant leaf 0.15 on words dealt [ch]                      reports (p < 0.01)  0 of 20; median r +0.032, median p 0.3378
+  plant leaf 2.0 sd on leaves dealt [ch]                   reports (p < 0.01)  0 of 20; median r -0.164, median p 0.5629
+  plant bifolium 0.15 on words dealt [ch]                  reports (p < 0.01) 20 of 20; median r +0.950, median p 0.0007
+  plant bifolium 0.04 on words dealt [ch]                  reports (p < 0.01)  8 of 20; median r +0.548, median p 0.0148
+  plant bifolium 0.075 on words dealt [ch]                 reports (p < 0.01) 16 of 20; median r +0.818, median p 0.0015
+  plant bifolium 2.0 sd on leaves dealt [ch]               reports (p < 0.01) 19 of 20; median r +0.870, median p 0.0011
+  plant bifolium 1.0 sd on leaves dealt [ch]               reports (p < 0.01)  8 of 20; median r +0.495, median p 0.0170
+  plant bifolium 1.5 sd on leaves dealt [ch]               reports (p < 0.01) 15 of 20; median r +0.779, median p 0.0017
+  words dealt [i]                                          reports (p < 0.01)  0 of 20; median r -0.098, median p 0.4955
+  leaves dealt [i]                                         reports (p < 0.01)  0 of 20; median r -0.208, median p 0.6342
+  plant page 0.15 on words dealt [i]                       reports (p < 0.01)  0 of 20; median r -0.027, median p 0.4062
+  plant page 2.0 sd on leaves dealt [i]                    reports (p < 0.01)  1 of 20; median r -0.138, median p 0.5437
+  plant leaf 0.15 on words dealt [i]                       reports (p < 0.01)  0 of 20; median r -0.016, median p 0.4115
+  plant leaf 2.0 sd on leaves dealt [i]                    reports (p < 0.01)  0 of 20; median r -0.085, median p 0.5121
+  plant bifolium 0.15 on words dealt [i]                   reports (p < 0.01) 19 of 20; median r +0.869, median p 0.0012
+  plant bifolium 0.04 on words dealt [i]                   reports (p < 0.01)  1 of 20; median r +0.176, median p 0.1717
+  plant bifolium 0.075 on words dealt [i]                  reports (p < 0.01) 11 of 20; median r +0.633, median p 0.0072
+  plant bifolium 2.0 sd on leaves dealt [i]                reports (p < 0.01) 19 of 20; median r +0.951, median p 0.0010
+  plant bifolium 1.0 sd on leaves dealt [i]                reports (p < 0.01) 10 of 20; median r +0.616, median p 0.0089
+  plant bifolium 1.5 sd on leaves dealt [i]                reports (p < 0.01) 19 of 20; median r +0.880, median p 0.0010
+
+(3) MAIN TEST and the rows beside
+
+==============================================================================================================
+CONTROL TABLE (bifolio_mirror): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          r                          p                    null sd                    bifolia                     quires
+  words dealt [ch]                20   -0.1598 [-0.7352 0.3313]     0.5765 [0.0669 0.9960]     0.2887 [0.2658 0.3086]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  leaves dealt [ch]               20   -0.0251 [-0.4694 0.3193]     0.3759 [0.0747 0.9180]     0.2779 [0.2748 0.2799]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 0.15 on words dealt [ch]    20   -0.0722 [-0.5290 0.4224]     0.4592 [0.0433 0.9269]     0.2952 [0.2576 0.3039]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 2.0 sd on leaves dealt [ch]    20   -0.1289 [-0.7342 0.2223]     0.5298 [0.1418 0.9904]     0.2915 [0.2773 0.3038]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 0.15 on words dealt [ch]    20    0.0319 [-0.6115 0.6110]     0.3378 [0.0133 0.9339]     0.3096 [0.2499 0.3195]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 2.0 sd on leaves dealt [ch]    20   -0.1642 [-0.4543 0.4056]     0.5629 [0.0657 0.8431]     0.3070 [0.2495 0.3150]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on words dealt [ch]    20     0.9500 [0.6631 0.9854]     0.0007 [0.0001 0.0086]     0.2970 [0.2648 0.3138]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on words dealt [ch]    20    0.5481 [-0.1011 0.8675]     0.0148 [0.0001 0.4920]     0.2960 [0.2787 0.3079]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on words dealt [ch]    20     0.8177 [0.2721 0.9521]     0.0015 [0.0001 0.1176]     0.2987 [0.2543 0.3139]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 2.0 sd on leaves dealt [ch]    20     0.8697 [0.3330 0.9572]     0.0011 [0.0001 0.0927]     0.3007 [0.2653 0.3127]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 1.0 sd on leaves dealt [ch]    20     0.4953 [0.1418 0.7159]     0.0170 [0.0011 0.1918]     0.2905 [0.2619 0.2994]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 1.5 sd on leaves dealt [ch]    20     0.7794 [0.2389 0.9054]     0.0017 [0.0001 0.1268]     0.2964 [0.2614 0.3096]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  words dealt [i]                 20   -0.0975 [-0.6009 0.5834]     0.4955 [0.0113 0.9676]     0.2859 [0.2557 0.3032]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  leaves dealt [i]                20   -0.2078 [-0.4512 0.3827]     0.6342 [0.0548 0.8804]     0.2892 [0.2861 0.2931]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 0.15 on words dealt [i]    20   -0.0273 [-0.7298 0.4903]     0.4062 [0.0184 0.9903]     0.2968 [0.2648 0.3043]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 2.0 sd on leaves dealt [i]    20   -0.1378 [-0.7112 0.8805]     0.5437 [0.0001 0.9865]     0.2913 [0.2725 0.3066]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 0.15 on words dealt [i]    20   -0.0162 [-0.5709 0.4034]     0.4115 [0.0537 0.9243]     0.3069 [0.2694 0.3152]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 2.0 sd on leaves dealt [i]    20   -0.0850 [-0.5902 0.3451]     0.5121 [0.0788 0.9837]     0.3113 [0.2922 0.3187]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on words dealt [i]    20     0.8689 [0.5867 0.9426]     0.0012 [0.0002 0.0109]     0.2905 [0.2577 0.3097]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on words dealt [i]    20    0.1762 [-0.6076 0.6996]     0.1717 [0.0015 0.9681]     0.2910 [0.2708 0.3025]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on words dealt [i]    20     0.6327 [0.2034 0.8763]     0.0072 [0.0002 0.1454]     0.2982 [0.2758 0.3090]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 2.0 sd on leaves dealt [i]    20     0.9505 [0.1444 0.9870]     0.0010 [0.0002 0.1741]     0.3095 [0.2502 0.3189]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 1.0 sd on leaves dealt [i]    20     0.6164 [0.0425 0.7297]     0.0089 [0.0020 0.3240]     0.2973 [0.2707 0.3067]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 1.5 sd on leaves dealt [i]    20     0.8798 [0.6019 0.9540]     0.0010 [0.0001 0.0132]     0.3046 [0.2565 0.3119]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  B, quires with >= 3 bifolia | i_mean | no first line | leaf     1                     0.5386                     0.0103                     0.2864                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | no first line | leaf     1                     0.7644                     0.0007                     0.2819                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_mean | no first line | side (beside)     1                     0.4345                     0.0083                     0.2275                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_mean | no first line | face (beside)     1                     0.4258                     0.0231                     0.2414                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_mean | all lines | leaf (beside)     1                     0.4460                     0.0298                     0.2910                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_mean | all lines | side (beside)     1                     0.3744                     0.0197                     0.2337                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_mean | all lines | face (beside)     1                     0.3439                     0.0509                     0.2428                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | no first line | side (beside)     1                     0.5083                     0.0040                     0.2163                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | no first line | face (beside)     1                     0.5219                     0.0007                     0.2201                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | all lines | leaf (beside)     1                     0.8128                     0.0009                     0.2875                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | all lines | side (beside)     1                     0.5761                     0.0012                     0.2280                     11.000                      2.000
+  B, quires with >= 3 bifolia | ch_share | all lines | face (beside)     1                     0.5190                     0.0014                     0.2229                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | no first line | leaf (beside)     1                     0.1210                     0.2301                     0.2864                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | no first line | side (beside)     1                     0.0852                     0.1929                     0.2008                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | no first line | face (beside)     1                     0.1300                     0.2488                     0.2239                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | all lines | leaf (beside)     1                     0.1409                     0.2150                     0.2899                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | all lines | side (beside)     1                     0.0609                     0.2136                     0.1987                     11.000                      2.000
+  B, quires with >= 3 bifolia | e_mean | all lines | face (beside)     1                     0.1660                     0.2069                     0.2248                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | no first line | leaf (beside)     1                     0.5958                     0.0051                     0.2682                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | no first line | side (beside)     1                     0.2237                     0.1165                     0.2040                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | no first line | face (beside)     1                     0.4000                     0.0183                     0.2112                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | all lines | leaf (beside)     1                     0.5062                     0.0043                     0.2635                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | all lines | side (beside)     1                     0.1594                     0.1950                     0.2218                     11.000                      2.000
+  B, quires with >= 3 bifolia | k_share | all lines | face (beside)     1                     0.4344                     0.0029                     0.2035                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | no first line | leaf (beside)     1                     0.2321                     0.1264                     0.2651                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | no first line | side (beside)     1                     0.2440                     0.0916                     0.2066                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | no first line | face (beside)     1                     0.2667                     0.0460                     0.1929                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | all lines | leaf (beside)     1                     0.3668                     0.0555                     0.2872                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | all lines | side (beside)     1                     0.3698                     0.0429                     0.2458                     11.000                      2.000
+  B, quires with >= 3 bifolia | n_words | all lines | face (beside)     1                     0.2598                     0.0570                     0.2283                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | no first line | leaf (beside)     1                     0.5568                     0.0134                     0.2857                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | no first line | side (beside)     1                     0.4577                     0.0030                     0.2166                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | no first line | face (beside)     1                     0.4200                     0.0326                     0.2440                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | all lines | leaf (beside)     1                     0.4212                     0.0413                     0.2838                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | all lines | side (beside)     1                     0.3402                     0.0245                     0.2212                     11.000                      2.000
+  B, quires with >= 3 bifolia | i_any | all lines | face (beside)     1                     0.3126                     0.0769                     0.2418                     11.000                      2.000
+  B hand 2 | i_mean | no first line | leaf (beside)     1                     0.4162                     0.1463                     0.4333                      5.000                      1.000
+  B hand 2 | i_mean | all lines | leaf (beside)     1                     0.2433                     0.2447                     0.4303                      5.000                      1.000
+  B hand 2 | ch_share | no first line | leaf (beside)     1                     0.6578                     0.0249                     0.4197                      5.000                      1.000
+  B hand 2 | ch_share | all lines | leaf (beside)     1                     0.7583                     0.0329                     0.4423                      5.000                      1.000
+  B hand 2 | e_mean | no first line | leaf (beside)     1                     0.0104                     0.3984                     0.4090                      5.000                      1.000
+  B hand 2 | e_mean | all lines | leaf (beside)     1                     0.1040                     0.3778                     0.4190                      5.000                      1.000
+  B hand 2 | k_share | no first line | leaf (beside)     1                     0.3428                     0.1268                     0.3891                      5.000                      1.000
+  B hand 2 | k_share | all lines | leaf (beside)     1                     0.3589                     0.1353                     0.4025                      5.000                      1.000
+  B hand 2 | n_words | no first line | leaf (beside)     1                    -0.1202                     0.5079                     0.3704                      5.000                      1.000
+  B hand 2 | n_words | all lines | leaf (beside)     1                     0.1118                     0.3089                     0.4100                      5.000                      1.000
+  B hand 2 | i_any | no first line | leaf (beside)     1                     0.4729                     0.1227                     0.4341                      5.000                      1.000
+  B hand 2 | i_any | all lines | leaf (beside)     1                     0.2790                     0.2287                     0.4293                      5.000                      1.000
+  B hand 3 | i_mean | no first line | leaf (beside)     1                     0.5845                     0.0434                     0.3896                      6.000                      1.000
+  B hand 3 | i_mean | all lines | leaf (beside)     1                     0.5588                     0.0502                     0.3913                      6.000                      1.000
+  B hand 3 | ch_share | no first line | leaf (beside)     1                     0.8491                     0.0133                     0.3681                      6.000                      1.000
+  B hand 3 | ch_share | all lines | leaf (beside)     1                     0.8532                     0.0116                     0.3767                      6.000                      1.000
+  B hand 3 | e_mean | no first line | leaf (beside)     1                     0.2133                     0.2483                     0.3990                      6.000                      1.000
+  B hand 3 | e_mean | all lines | leaf (beside)     1                     0.1710                     0.2906                     0.3968                      6.000                      1.000
+  B hand 3 | k_share | no first line | leaf (beside)     1                     0.8027                     0.0132                     0.3753                      6.000                      1.000
+  B hand 3 | k_share | all lines | leaf (beside)     1                     0.6469                     0.0030                     0.3533                      6.000                      1.000
+  B hand 3 | n_words | no first line | leaf (beside)     1                     0.5292                     0.1121                     0.3789                      6.000                      1.000
+  B hand 3 | n_words | all lines | leaf (beside)     1                     0.5605                     0.0640                     0.4052                      6.000                      1.000
+  B hand 3 | i_any | no first line | leaf (beside)     1                     0.5477                     0.0675                     0.3917                      6.000                      1.000
+  B hand 3 | i_any | all lines | leaf (beside)     1                     0.4633                     0.0908                     0.3912                      6.000                      1.000
+  B, quires with >= 2 bifolia | i_mean | no first line | leaf (beside)     1                     0.1787                     0.0965                     0.2543                     15.000                      4.000
+  B, quires with >= 2 bifolia | i_mean | all lines | leaf (beside)     1                     0.1799                     0.0848                     0.2453                     15.000                      4.000
+  B, quires with >= 2 bifolia | ch_share | no first line | leaf (beside)     1                     0.5996                     0.0010                     0.2357                     15.000                      4.000
+  B, quires with >= 2 bifolia | ch_share | all lines | leaf (beside)     1                     0.5486                     0.0043                     0.2576                     15.000                      4.000
+  B, quires with >= 2 bifolia | e_mean | no first line | leaf (beside)     1                     0.1588                     0.0864                     0.2293                     15.000                      4.000
+  B, quires with >= 2 bifolia | e_mean | all lines | leaf (beside)     1                     0.1479                     0.0948                     0.2276                     15.000                      4.000
+  B, quires with >= 2 bifolia | k_share | no first line | leaf (beside)     1                     0.1967                     0.0776                     0.2466                     15.000                      4.000
+  B, quires with >= 2 bifolia | k_share | all lines | leaf (beside)     1                     0.1271                     0.1211                     0.2396                     15.000                      4.000
+  B, quires with >= 2 bifolia | n_words | no first line | leaf (beside)     1                     0.3411                     0.0234                     0.2392                     15.000                      4.000
+  B, quires with >= 2 bifolia | n_words | all lines | leaf (beside)     1                     0.4634                     0.0087                     0.2511                     15.000                      4.000
+  B, quires with >= 2 bifolia | i_any | no first line | leaf (beside)     1                     0.1682                     0.1020                     0.2525                     15.000                      4.000
+  B, quires with >= 2 bifolia | i_any | all lines | leaf (beside)     1                     0.0758                     0.1745                     0.2480                     15.000                      4.000
+  herbal B hand 2, bifolia of all quires as one group | i_mean | no first line | leaf (beside)     1                     0.3054                     0.2005                     0.4329                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | i_mean | all lines | leaf (beside)     1                     0.3900                     0.1415                     0.4277                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | ch_share | no first line | leaf (beside)     1                     0.4994                     0.0717                     0.4163                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | ch_share | all lines | leaf (beside)     1                     0.1568                     0.3165                     0.4396                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | e_mean | no first line | leaf (beside)     1                     0.9093                     0.0051                     0.4181                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | e_mean | all lines | leaf (beside)     1                     0.8951                     0.0072                     0.4138                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | k_share | no first line | leaf (beside)     1                     0.3347                     0.1874                     0.4033                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | k_share | all lines | leaf (beside)     1                     0.4599                     0.1501                     0.4092                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | n_words | no first line | leaf (beside)     1                     0.7716                     0.0152                     0.4553                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | n_words | all lines | leaf (beside)     1                     0.7541                     0.0414                     0.4584                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | i_any | no first line | leaf (beside)     1                     0.1548                     0.3033                     0.4140                      5.000                      1.000
+  herbal B hand 2, bifolia of all quires as one group | i_any | all lines | leaf (beside)     1                     0.3080                     0.1912                     0.4176                      5.000                      1.000
+  A hand 1 | i_mean | no first line | leaf (beside)     1                     0.2864                     0.0242                     0.2240                     17.000                      5.000
+  A hand 1 | i_mean | all lines | leaf (beside)     1                     0.3489                     0.0089                     0.2151                     17.000                      5.000
+  A hand 1 | ch_share | no first line | leaf (beside)     1                    -0.1458                     0.4472                     0.2111                     17.000                      5.000
+  A hand 1 | ch_share | all lines | leaf (beside)     1                     0.1076                     0.1052                     0.2138                     17.000                      5.000
+  A hand 1 | e_mean | no first line | leaf (beside)     1                     0.1557                     0.0845                     0.2294                     17.000                      5.000
+  A hand 1 | e_mean | all lines | leaf (beside)     1                     0.0614                     0.1520                     0.2239                     17.000                      5.000
+  A hand 1 | k_share | no first line | leaf (beside)     1                     0.4179                     0.0059                     0.2304                     17.000                      5.000
+  A hand 1 | k_share | all lines | leaf (beside)     1                     0.5154                     0.0022                     0.2339                     17.000                      5.000
+  A hand 1 | n_words | no first line | leaf (beside)     1                     0.3597                     0.0140                     0.2285                     17.000                      5.000
+  A hand 1 | n_words | all lines | leaf (beside)     1                     0.1807                     0.0561                     0.2130                     17.000                      5.000
+  A hand 1 | i_any | no first line | leaf (beside)     1                     0.1833                     0.0671                     0.2325                     17.000                      5.000
+  A hand 1 | i_any | all lines | leaf (beside)     1                     0.2438                     0.0349                     0.2268                     17.000                      5.000
+
+CHECKS (fixed in the registration)
+  words dealt [ch] p < 0.01 over words dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaves dealt [ch] p < 0.01 over leaves dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  page, words [ch] p < 0.01 over plant page 0.15 on words dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaf, words [ch] p < 0.01 over plant leaf 0.15 on words dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  page, leaves [ch] p < 0.01 over plant page 2.0 sd on leaves dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaf, leaves [ch] p < 0.01 over plant leaf 2.0 sd on leaves dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant, words [ch] p < 0.01 over plant bifolium 0.15 on words dealt [ch] (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant, leaves [ch] p < 0.01 over plant bifolium 2.0 sd on leaves dealt [ch] (at least 0.8): 19 of 20 satisfy it  -> pass
+  words dealt [i] p < 0.01 over words dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaves dealt [i] p < 0.01 over leaves dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  page, words [i] p < 0.01 over plant page 0.15 on words dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaf, words [i] p < 0.01 over plant leaf 0.15 on words dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  page, leaves [i] p < 0.01 over plant page 2.0 sd on leaves dealt [i] (at most 0.1): 1 of 20 satisfy it  -> pass
+  leaf, leaves [i] p < 0.01 over plant leaf 2.0 sd on leaves dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant, words [i] p < 0.01 over plant bifolium 0.15 on words dealt [i] (at least 0.9): 19 of 20 satisfy it  -> pass
+  plant, leaves [i] p < 0.01 over plant bifolium 2.0 sd on leaves dealt [i] (at least 0.8): 19 of 20 satisfy it  -> pass
+
+VERDICT (rule: p < 0.01 per unit)
+  B, quires with >= 3 bifolia | i_mean | no first line | leaf value +0.0103  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  B, quires with >= 3 bifolia | ch_share | no first line | leaf value +0.0006999  power nan, effect seen at power nan = nan of the reference  -> holds (p < 0.01)
+  VERDICT: undecided
+  rule sha256 dc0a8b5173c3e2a4bff3e5de3b9423d60c8c0a3f4c715eb08caa9e2337aa50d6, registered 2026-12-02T00:50:03Z; 576 rows, 40 s
+
+(3) EVERY ROW: group | variable | lines | pairing: r, p, bifolia, quires
+  B, quires with >= 3 bifolia | i_mean | no first line | leaf                    r +0.539  p 0.0103  bifolia 11  quires 2  <- decides
+  B, quires with >= 3 bifolia | i_mean | no first line | side                    r +0.435  p 0.0083  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_mean | no first line | face                    r +0.426  p 0.0231  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_mean | all lines | leaf                        r +0.446  p 0.0298  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_mean | all lines | side                        r +0.374  p 0.0197  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_mean | all lines | face                        r +0.344  p 0.0509  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | ch_share | no first line | leaf                  r +0.764  p 0.0007  bifolia 11  quires 2  <- decides
+  B, quires with >= 3 bifolia | ch_share | no first line | side                  r +0.508  p 0.0040  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | ch_share | no first line | face                  r +0.522  p 0.0007  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | ch_share | all lines | leaf                      r +0.813  p 0.0009  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | ch_share | all lines | side                      r +0.576  p 0.0012  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | ch_share | all lines | face                      r +0.519  p 0.0014  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | no first line | leaf                    r +0.121  p 0.2301  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | no first line | side                    r +0.085  p 0.1929  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | no first line | face                    r +0.130  p 0.2488  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | all lines | leaf                        r +0.141  p 0.2150  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | all lines | side                        r +0.061  p 0.2136  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | e_mean | all lines | face                        r +0.166  p 0.2069  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | no first line | leaf                   r +0.596  p 0.0051  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | no first line | side                   r +0.224  p 0.1165  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | no first line | face                   r +0.400  p 0.0183  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | all lines | leaf                       r +0.506  p 0.0043  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | all lines | side                       r +0.159  p 0.1950  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | k_share | all lines | face                       r +0.434  p 0.0029  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | no first line | leaf                   r +0.232  p 0.1264  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | no first line | side                   r +0.244  p 0.0916  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | no first line | face                   r +0.267  p 0.0460  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | all lines | leaf                       r +0.367  p 0.0555  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | all lines | side                       r +0.370  p 0.0429  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | n_words | all lines | face                       r +0.260  p 0.0570  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | no first line | leaf                     r +0.557  p 0.0134  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | no first line | side                     r +0.458  p 0.0030  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | no first line | face                     r +0.420  p 0.0326  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | all lines | leaf                         r +0.421  p 0.0413  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | all lines | side                         r +0.340  p 0.0245  bifolia 11  quires 2
+  B, quires with >= 3 bifolia | i_any | all lines | face                         r +0.313  p 0.0769  bifolia 11  quires 2
+  B hand 2 | i_mean | no first line | leaf                                       r +0.416  p 0.1463  bifolia 5  quires 1
+  B hand 2 | i_mean | all lines | leaf                                           r +0.243  p 0.2447  bifolia 5  quires 1
+  B hand 2 | ch_share | no first line | leaf                                     r +0.658  p 0.0249  bifolia 5  quires 1
+  B hand 2 | ch_share | all lines | leaf                                         r +0.758  p 0.0329  bifolia 5  quires 1
+  B hand 2 | e_mean | no first line | leaf                                       r +0.010  p 0.3984  bifolia 5  quires 1
+  B hand 2 | e_mean | all lines | leaf                                           r +0.104  p 0.3778  bifolia 5  quires 1
+  B hand 2 | k_share | no first line | leaf                                      r +0.343  p 0.1268  bifolia 5  quires 1
+  B hand 2 | k_share | all lines | leaf                                          r +0.359  p 0.1353  bifolia 5  quires 1
+  B hand 2 | n_words | no first line | leaf                                      r -0.120  p 0.5079  bifolia 5  quires 1
+  B hand 2 | n_words | all lines | leaf                                          r +0.112  p 0.3089  bifolia 5  quires 1
+  B hand 2 | i_any | no first line | leaf                                        r +0.473  p 0.1227  bifolia 5  quires 1
+  B hand 2 | i_any | all lines | leaf                                            r +0.279  p 0.2287  bifolia 5  quires 1
+  B hand 3 | i_mean | no first line | leaf                                       r +0.584  p 0.0434  bifolia 6  quires 1
+  B hand 3 | i_mean | all lines | leaf                                           r +0.559  p 0.0502  bifolia 6  quires 1
+  B hand 3 | ch_share | no first line | leaf                                     r +0.849  p 0.0133  bifolia 6  quires 1
+  B hand 3 | ch_share | all lines | leaf                                         r +0.853  p 0.0116  bifolia 6  quires 1
+  B hand 3 | e_mean | no first line | leaf                                       r +0.213  p 0.2483  bifolia 6  quires 1
+  B hand 3 | e_mean | all lines | leaf                                           r +0.171  p 0.2906  bifolia 6  quires 1
+  B hand 3 | k_share | no first line | leaf                                      r +0.803  p 0.0132  bifolia 6  quires 1
+  B hand 3 | k_share | all lines | leaf                                          r +0.647  p 0.0030  bifolia 6  quires 1
+  B hand 3 | n_words | no first line | leaf                                      r +0.529  p 0.1121  bifolia 6  quires 1
+  B hand 3 | n_words | all lines | leaf                                          r +0.561  p 0.0640  bifolia 6  quires 1
+  B hand 3 | i_any | no first line | leaf                                        r +0.548  p 0.0675  bifolia 6  quires 1
+  B hand 3 | i_any | all lines | leaf                                            r +0.463  p 0.0908  bifolia 6  quires 1
+  B, quires with >= 2 bifolia | i_mean | no first line | leaf                    r +0.179  p 0.0965  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | i_mean | all lines | leaf                        r +0.180  p 0.0848  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | ch_share | no first line | leaf                  r +0.600  p 0.0010  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | ch_share | all lines | leaf                      r +0.549  p 0.0043  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | e_mean | no first line | leaf                    r +0.159  p 0.0864  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | e_mean | all lines | leaf                        r +0.148  p 0.0948  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | k_share | no first line | leaf                   r +0.197  p 0.0776  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | k_share | all lines | leaf                       r +0.127  p 0.1211  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | n_words | no first line | leaf                   r +0.341  p 0.0234  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | n_words | all lines | leaf                       r +0.463  p 0.0087  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | i_any | no first line | leaf                     r +0.168  p 0.1020  bifolia 15  quires 4
+  B, quires with >= 2 bifolia | i_any | all lines | leaf                         r +0.076  p 0.1745  bifolia 15  quires 4
+  herbal B hand 2, bifolia of all quires as one group | i_mean | no first line | leaf r +0.305  p 0.2005  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | i_mean | all lines | leaf r +0.390  p 0.1415  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | ch_share | no first line | leaf r +0.499  p 0.0717  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | ch_share | all lines | leaf r +0.157  p 0.3165  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | e_mean | no first line | leaf r +0.909  p 0.0051  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | e_mean | all lines | leaf r +0.895  p 0.0072  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | k_share | no first line | leaf r +0.335  p 0.1874  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | k_share | all lines | leaf r +0.460  p 0.1501  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | n_words | no first line | leaf r +0.772  p 0.0152  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | n_words | all lines | leaf r +0.754  p 0.0414  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | i_any | no first line | leaf r +0.155  p 0.3033  bifolia 5  quires 1
+  herbal B hand 2, bifolia of all quires as one group | i_any | all lines | leaf r +0.308  p 0.1912  bifolia 5  quires 1
+  A hand 1 | i_mean | no first line | leaf                                       r +0.286  p 0.0242  bifolia 17  quires 5
+  A hand 1 | i_mean | all lines | leaf                                           r +0.349  p 0.0089  bifolia 17  quires 5
+  A hand 1 | ch_share | no first line | leaf                                     r -0.146  p 0.4472  bifolia 17  quires 5
+  A hand 1 | ch_share | all lines | leaf                                         r +0.108  p 0.1052  bifolia 17  quires 5
+  A hand 1 | e_mean | no first line | leaf                                       r +0.156  p 0.0845  bifolia 17  quires 5
+  A hand 1 | e_mean | all lines | leaf                                           r +0.061  p 0.1520  bifolia 17  quires 5
+  A hand 1 | k_share | no first line | leaf                                      r +0.418  p 0.0059  bifolia 17  quires 5
+  A hand 1 | k_share | all lines | leaf                                          r +0.515  p 0.0022  bifolia 17  quires 5
+  A hand 1 | n_words | no first line | leaf                                      r +0.360  p 0.0140  bifolia 17  quires 5
+  A hand 1 | n_words | all lines | leaf                                          r +0.181  p 0.0561  bifolia 17  quires 5
+  A hand 1 | i_any | no first line | leaf                                        r +0.183  p 0.0671  bifolia 17  quires 5
+  A hand 1 | i_any | all lines | leaf                                            r +0.244  p 0.0349  bifolia 17  quires 5
+
+(3b) QUIRES 13 AND 20 APART (the repetition; the verdict stands on the main test)
+  quire M (13): leaves dealt inside the quire; with 5 bifolia there are 945 ways to pair the leaves
+    i_mean    no first line  leaf r +0.416 p 0.1527  side r +0.288 p 0.1403  face r +0.310 p 0.1697  | Pearson of same side page pairs +0.379 (n 10)
+    i_mean    all lines      leaf r +0.243 p 0.2557  side r +0.153 p 0.2393  face r +0.196 p 0.2711  | Pearson of same side page pairs +0.221 (n 10)
+    ch_share  no first line  leaf r +0.658 p 0.0260  side r +0.471 p 0.0708  face r +0.508 p 0.0103  | Pearson of same side page pairs +0.678 (n 10)
+    ch_share  all lines      leaf r +0.758 p 0.0272  side r +0.639 p 0.0344  face r +0.443 p 0.0312  | Pearson of same side page pairs +0.762 (n 10)
+    e_mean    no first line  leaf r +0.010 p 0.4005  side r +0.160 p 0.1773  face r -0.150 p 0.6346  | Pearson of same side page pairs +0.208 (n 10)
+    e_mean    all lines      leaf r +0.104 p 0.3716  side r +0.186 p 0.1487  face r -0.080 p 0.5654  | Pearson of same side page pairs +0.215 (n 10)
+    k_share   no first line  leaf r +0.343 p 0.1295  side r -0.260 p 0.7678  face r +0.414 p 0.0541  | Pearson of same side page pairs -0.269 (n 10)
+    k_share   all lines      leaf r +0.359 p 0.1374  side r -0.339 p 0.8116  face r +0.515 p 0.0362  | Pearson of same side page pairs -0.348 (n 10)
+    n_words   no first line  leaf r -0.120 p 0.5028  side r -0.001 p 0.4794  face r -0.150 p 0.5148  | Pearson of same side page pairs +0.137 (n 10)
+    n_words   all lines      leaf r +0.112 p 0.3139  side r +0.234 p 0.2625  face r -0.059 p 0.4068  | Pearson of same side page pairs +0.406 (n 10)
+    i_any     no first line  leaf r +0.473 p 0.1246  side r +0.366 p 0.1010  face r +0.320 p 0.1516  | Pearson of same side page pairs +0.462 (n 10)
+    i_any     all lines      leaf r +0.279 p 0.2212  side r +0.201 p 0.1899  face r +0.204 p 0.2533  | Pearson of same side page pairs +0.263 (n 10)
+    leaf by leaf (first lines of paragraphs left out; a leaf = the mean of its pages; bifolia from the outermost in):
+    bif leaf   pages            n_words    i r    i v  i leaf   ch r   ch v ch leaf  e leaf  k leaf    unc
+    1   f75    f75r f75v            304  1.082  1.207   1.144  0.492  0.419   0.456   0.572   0.801  0.007
+    1   f84    f84r f84v            291  1.545  1.548   1.547  0.562  0.516   0.539   0.637   0.717  0.004
+                               bifolium mean: i 1.346 (apart 0.403), ch 0.498 (apart 0.084)
+    2   f76    f76r f76v            429  1.363  1.929   1.646  0.586  0.618   0.602   0.743   0.691  0.015
+    2   f83    f83r f83v            265  1.707  1.700   1.704  0.659  0.602   0.631   0.680   0.726  0.012
+                               bifolium mean: i 1.675 (apart 0.058), ch 0.616 (apart 0.029)
+    3   f77    f77r f77v            294  1.746  1.757   1.751  0.632  0.625   0.628   0.725   0.721  0.020
+    3   f82    f82r f82v            252  1.771  1.390   1.581  0.718  0.641   0.680   0.716   0.738  0.004
+                               bifolium mean: i 1.666 (apart 0.170), ch 0.654 (apart 0.052)
+    4   f78    f78r f78v            276  1.442  1.478   1.460  0.667  0.495   0.581   0.568   0.723  0.014
+    4   f81    f81r f81v            216  1.444  1.600   1.522  0.600  0.619   0.610   0.588   0.690  0.014
+                               bifolium mean: i 1.491 (apart 0.062), ch 0.595 (apart 0.029)
+    5   f79    f79r f79v            307  1.366  1.196   1.281  0.549  0.488   0.519   0.709   0.643  0.016
+    5   f80    f80r f80v            350  1.299  1.345   1.322  0.552  0.563   0.558   0.434   0.674  0.011
+                               bifolium mean: i 1.301 (apart 0.041), ch 0.538 (apart 0.039)
+  quire T (20): leaves dealt inside the quire; with 6 bifolia there are 10395 ways to pair the leaves
+    i_mean    no first line  leaf r +0.641 p 0.0247  side r +0.567 p 0.0087  face r +0.532 p 0.0451  | Pearson of same side page pairs +0.753 (n 11)
+    i_mean    all lines      leaf r +0.615 p 0.0368  side r +0.575 p 0.0107  face r +0.479 p 0.0683  | Pearson of same side page pairs +0.772 (n 11)
+    ch_share  no first line  leaf r +0.853 p 0.0107  side r +0.542 p 0.0176  face r +0.534 p 0.0224  | Pearson of same side page pairs +0.681 (n 11)
+    ch_share  all lines      leaf r +0.858 p 0.0103  side r +0.519 p 0.0254  face r +0.588 p 0.0207  | Pearson of same side page pairs +0.657 (n 11)
+    e_mean    no first line  leaf r +0.213 p 0.2469  side r +0.017 p 0.4020  face r +0.384 p 0.1110  | Pearson of same side page pairs +0.029 (n 11)
+    e_mean    all lines      leaf r +0.172 p 0.2862  side r -0.053 p 0.4695  face r +0.390 p 0.1157  | Pearson of same side page pairs -0.046 (n 11)
+    k_share   no first line  leaf r +0.807 p 0.0111  side r +0.663 p 0.0001  face r +0.387 p 0.0765  | Pearson of same side page pairs +0.683 (n 11)
+    k_share   all lines      leaf r +0.629 p 0.0033  side r +0.613 p 0.0022  face r +0.361 p 0.0230  | Pearson of same side page pairs +0.693 (n 11)
+    n_words   no first line  leaf r +0.526 p 0.1074  side r +0.467 p 0.0621  face r +0.645 p 0.0169  | Pearson of same side page pairs +0.564 (n 11)
+    n_words   all lines      leaf r +0.579 p 0.0536  side r +0.493 p 0.0450  face r +0.550 p 0.0314  | Pearson of same side page pairs +0.519 (n 11)
+    i_any     no first line  leaf r +0.627 p 0.0416  side r +0.541 p 0.0137  face r +0.511 p 0.0720  | Pearson of same side page pairs +0.803 (n 11)
+    i_any     all lines      leaf r +0.540 p 0.0830  side r +0.467 p 0.0271  face r +0.412 p 0.1173  | Pearson of same side page pairs +0.725 (n 11)
+    leaf by leaf (first lines of paragraphs left out; a leaf = the mean of its pages; bifolia from the outermost in):
+    bif leaf   pages            n_words    i r    i v  i leaf   ch r   ch v ch leaf  e leaf  k leaf    unc
+    1   f103   f103r f103v          327  1.463  1.463   1.463  0.476  0.504   0.490   0.755   0.633  0.025
+    1   f116   f116r                463  1.222    nan   1.222  0.566    nan   0.566   0.540   0.692  0.024
+                               bifolium mean: i 1.343 (apart 0.241), ch 0.528 (apart 0.077)
+    2   f104   f104r f104v          310  1.783  1.742   1.763  0.815  0.874   0.845   0.680   0.660  0.009
+    2   f115   f115r f115v          301  1.682  1.511   1.596  0.882  0.831   0.856   0.683   0.670  0.014
+                               bifolium mean: i 1.680 (apart 0.166), ch 0.851 (apart 0.012)
+    3   f105   f105r f105v          279  2.081  1.972   2.027  0.839  0.792   0.815   0.643   0.554  0.016
+    3   f114   f114r f114v          290  1.810  1.764   1.787  0.926  0.860   0.893   0.645   0.514  0.022
+                               bifolium mean: i 1.907 (apart 0.240), ch 0.854 (apart 0.078)
+    4   f106   f106r f106v          282  1.761  1.754   1.757  0.780  0.709   0.744   0.515   0.684  0.014
+    4   f113   f113r f113v          340  1.827  1.837   1.832  0.771  0.860   0.815   0.584   0.699  0.012
+                               bifolium mean: i 1.795 (apart 0.075), ch 0.780 (apart 0.071)
+    5   f107   f107r f107v          322  1.795  1.654   1.725  0.829  0.803   0.816   0.463   0.735  0.007
+    5   f112   f112r f112v          296  1.590  1.757   1.673  0.821  0.850   0.835   0.798   0.689  0.026
+                               bifolium mean: i 1.699 (apart 0.052), ch 0.826 (apart 0.019)
+    6   f108   f108r f108v          422  1.633  1.519   1.576  0.882  0.655   0.768   0.942   0.792  0.015
+    6   f111   f111r f111v          518  1.511  1.267   1.389  0.692  0.680   0.686   0.843   0.723  0.018
+                               bifolium mean: i 1.483 (apart 0.187), ch 0.727 (apart 0.083)
+
+(5) DENSITY: the mirror after a line on n_words is taken off the leaves inside the quire (first lines left out)
+  B, quires with >= 3 bifolia: n_words itself r +0.232 p 0.1209 (11 bifolia)
+    ch_share  raw r +0.764 p 0.0008; n_words taken off r +0.621 p 0.0031; with n_words inside the quire: leaves r -0.431, pages r -0.247 (p 0.0332, n 73)
+    i_mean    raw r +0.539 p 0.0138; n_words taken off r +0.400 p 0.0492; with n_words inside the quire: leaves r -0.515, pages r -0.383 (p 0.0042, n 72)
+  quire M (13): n_words itself r -0.120 p 0.4997 (5 bifolia)
+    ch_share  raw r +0.658 p 0.0248; n_words taken off r +0.688 p 0.0185; with n_words inside the quire: leaves r -0.244, pages r -0.118 (p 0.6110, n 20)
+    i_mean    raw r +0.416 p 0.1489; n_words taken off r +0.421 p 0.1394; with n_words inside the quire: leaves r -0.071, pages r -0.232 (p 0.3392, n 20)
+  quire T (20): n_words itself r +0.526 p 0.1093 (6 bifolia)
+    ch_share  raw r +0.853 p 0.0130; n_words taken off r +0.565 p 0.0577; with n_words inside the quire: leaves r -0.497, pages r -0.452 (p 0.0283, n 23)
+    i_mean    raw r +0.641 p 0.0251; n_words taken off r +0.382 p 0.1456; with n_words inside the quire: leaves r -0.760, pages r -0.630 (p 0.0008, n 23)
+  quire T without f108v f111r f111v f116r: n_words itself r -0.402 p 0.6583 (4 bifolia)
+    ch_share  raw r +0.095 p 0.3342; n_words taken off r +0.199 p 0.2176; with n_words inside the quire: leaves r +0.087, pages r -0.160 (p 0.5182, n 19)
+    i_mean    raw r +0.163 p 0.2656; n_words taken off r -0.038 p 0.4166; with n_words inside the quire: leaves r -0.200, pages r -0.261 (p 0.2890, n 19)
+
+(6) VOCABULARY OR SETTING (first lines left out; pairs pooled over the leaf, a leaf needs 5 words of the pair)
+  B, quires with >= 3 bifolia
+    pair:chedy/shedy       r -0.013 p 0.3731  bifolia 11 in 2 quires; tokens 737
+    pair:chey/shey         r +0.205 p 0.1659  bifolia 8 in 2 quires; tokens 376
+    pair:chol/shol         r +0.358 p 0.1325  bifolia 3 in 1 quires; tokens 122
+    pair:cheey/sheey       r +0.461 p 0.0810  bifolia 6 in 1 quires; tokens 201
+    pair:chdy/shdy         r +nan p nan  bifolia 0 in 0 quires; tokens 116
+    rest:ch                r +0.650 p 0.0065  bifolia 11 in 2 quires; tokens 4672
+    ch_share  own excess inside skeletons    r +0.723 p 0.0041  bifolia 11
+    ch_share  skeletons' part (vocabulary)   r +0.332 p 0.0807  bifolia 11
+    pair:daiin/dain        r -0.009 p 0.3376  bifolia 10 in 2 quires; tokens 355
+    pair:qokaiin/qokain    r +0.407 p 0.0584  bifolia 9 in 2 quires; tokens 432
+    pair:okaiin/okain      r +0.452 p 0.1063  bifolia 5 in 1 quires; tokens 258
+    pair:aiin/ain          r +0.824 p 0.0008  bifolia 6 in 1 quires; tokens 337
+    pair:otaiin/otain      r -0.079 p 0.4666  bifolia 4 in 1 quires; tokens 161
+    rest:i                 r +0.647 p 0.0046  bifolia 11 in 2 quires; tokens 1378
+    i_mean    own excess inside skeletons    r +0.428 p 0.0282  bifolia 11
+    i_mean    skeletons' part (vocabulary)   r +0.464 p 0.0251  bifolia 11
+  quire M (13)
+    pair:chedy/shedy       r -0.611 p 0.9470  bifolia 5 in 1 quires; tokens 407
+    pair:chey/shey         r -0.264 p 0.5860  bifolia 4 in 1 quires; tokens 165
+    pair:chol/shol         r +nan p nan  bifolia 0 in 0 quires; tokens 27
+    pair:cheey/sheey       r +nan p nan  bifolia 0 in 0 quires; tokens 74
+    pair:chdy/shdy         r +nan p nan  bifolia 0 in 0 quires; tokens 27
+    rest:ch                r +0.418 p 0.1134  bifolia 5 in 1 quires; tokens 1500
+    ch_share  own excess inside skeletons    r +0.650 p 0.0674  bifolia 5
+    ch_share  skeletons' part (vocabulary)   r -0.332 p 0.6776  bifolia 5
+    pair:daiin/dain        r +0.004 p 0.3543  bifolia 5 in 1 quires; tokens 123
+    pair:qokaiin/qokain    r +0.746 p 0.0644  bifolia 4 in 1 quires; tokens 234
+    pair:okaiin/okain      r +nan p nan  bifolia 0 in 0 quires; tokens 69
+    pair:aiin/ain          r +nan p nan  bifolia 0 in 0 quires; tokens 59
+    pair:otaiin/otain      r +nan p nan  bifolia 0 in 0 quires; tokens 34
+    rest:i                 r +0.527 p 0.0761  bifolia 5 in 1 quires; tokens 318
+    i_mean    own excess inside skeletons    r +0.298 p 0.2026  bifolia 5
+    i_mean    skeletons' part (vocabulary)   r +0.373 p 0.1529  bifolia 5
+  quire T (20)
+    pair:chedy/shedy       r +0.485 p 0.0318  bifolia 6 in 1 quires; tokens 238
+    pair:chey/shey         r +0.674 p 0.0880  bifolia 4 in 1 quires; tokens 184
+    pair:chol/shol         r +0.358 p 0.1389  bifolia 3 in 1 quires; tokens 74
+    pair:cheey/sheey       r +0.461 p 0.0783  bifolia 6 in 1 quires; tokens 117
+    pair:chdy/shdy         r +nan p nan  bifolia 0 in 0 quires; tokens 30
+    rest:ch                r +0.844 p 0.0149  bifolia 6 in 1 quires; tokens 2280
+    ch_share  own excess inside skeletons    r +0.784 p 0.0187  bifolia 6
+    ch_share  skeletons' part (vocabulary)   r +0.887 p 0.0011  bifolia 6
+    pair:daiin/dain        r -0.021 p 0.4561  bifolia 5 in 1 quires; tokens 151
+    pair:qokaiin/qokain    r +0.136 p 0.2526  bifolia 5 in 1 quires; tokens 175
+    pair:okaiin/okain      r +0.452 p 0.1094  bifolia 5 in 1 quires; tokens 143
+    pair:aiin/ain          r +0.824 p 0.0007  bifolia 6 in 1 quires; tokens 206
+    pair:otaiin/otain      r -0.079 p 0.4706  bifolia 4 in 1 quires; tokens 111
+    rest:i                 r +0.748 p 0.0118  bifolia 6 in 1 quires; tokens 857
+    i_mean    own excess inside skeletons    r +0.537 p 0.0371  bifolia 6
+    i_mean    skeletons' part (vocabulary)   r +0.540 p 0.0588  bifolia 6
+
+(7) LINK of i_mean and ch_share over pages inside a quire (two sided p; one of them dealt among the quire's pages)
+  quires M and T                               no first line r +0.633 p 0.0001 (n 43); n_words taken off r +0.555 p 0.0001
+  quires M and T                               all lines     r +0.573 p 0.0002 (n 43); n_words taken off r +0.462 p 0.0007
+  quire M (13)                                 no first line r +0.681 p 0.0009 (n 20); n_words taken off r +0.676 p 0.0010
+  quire M (13)                                 all lines     r +0.652 p 0.0011 (n 20); n_words taken off r +0.612 p 0.0044
+  quire T (20)                                 no first line r +0.648 p 0.0009 (n 23); n_words taken off r +0.524 p 0.0086
+  quire T (20)                                 all lines     r +0.591 p 0.0023 (n 23); n_words taken off r +0.444 p 0.0320
+  quire T without f108v f111r f111v f116r      no first line r +0.518 p 0.0254 (n 19); n_words taken off r +0.500 p 0.0273
+  quire T without f108v f111r f111v f116r      all lines     r +0.482 p 0.0396 (n 19); n_words taken off r +0.434 p 0.0653
+  B pages of the other quires                  no first line r +0.131 p 0.5759 (n 29); n_words taken off r +0.029 p 0.9061
+  B pages of the other quires                  all lines     r +0.208 p 0.3281 (n 29); n_words taken off r +0.207 p 0.3273
+  A hand 1                                     no first line r -0.058 p 0.5916 (n 94); n_words taken off r -0.046 p 0.6723
+  A hand 1                                     all lines     r -0.054 p 0.6121 (n 97); n_words taken off r -0.026 p 0.8050
+
+(8) THE TRANSLITERATION
+  (a) a second independent transliteration of these pages: none in the repository (data/ holds ZL and files made of it;
+      box.sources reads ZL and his readings of f49v, f66r); quires M and T are ZL only, not read from the scan.
+  (b) the share of a page's paragraph words that ZL marks as an alternative [a:b] or with ?, from the raw file:
+    B, quires with >= 3 bifolia: mean share 0.0219 (pages 76, from 0.0000 to 0.1134); mirror r -0.108 p 0.5051
+      (c) pages inside the quire, ch_share  no first line with the uncertain share: r +0.070 p 0.6361 (n 73)
+      (c) pages inside the quire, ch_share  all lines     with the uncertain share: r +0.041 p 0.7742 (n 73)
+      (c) pages inside the quire, i_mean    no first line with the uncertain share: r +0.152 p 0.2110 (n 72)
+      (c) pages inside the quire, i_mean    all lines     with the uncertain share: r +0.116 p 0.3540 (n 72)
+    quire M (13): mean share 0.0116 (pages 20, from 0.0000 to 0.0237); mirror r -0.242 p 0.6017
+      (c) pages inside the quire, ch_share  no first line with the uncertain share: r +0.281 p 0.2385 (n 20)
+      (c) pages inside the quire, ch_share  all lines     with the uncertain share: r +0.242 p 0.2993 (n 20)
+      (c) pages inside the quire, i_mean    no first line with the uncertain share: r +0.191 p 0.4260 (n 20)
+      (c) pages inside the quire, i_mean    all lines     with the uncertain share: r +0.177 p 0.4476 (n 20)
+    quire T (20): mean share 0.0163 (pages 23, from 0.0045 to 0.0301); mirror r +0.004 p 0.4258
+      (c) pages inside the quire, ch_share  no first line with the uncertain share: r -0.382 p 0.0745 (n 23)
+      (c) pages inside the quire, ch_share  all lines     with the uncertain share: r -0.360 p 0.0900 (n 23)
+      (c) pages inside the quire, i_mean    no first line with the uncertain share: r -0.399 p 0.0560 (n 23)
+      (c) pages inside the quire, i_mean    all lines     with the uncertain share: r -0.398 p 0.0625 (n 23)
+      a lost thin stroke would give fewer `i` (r < 0 with i_mean) and `ch` for `sh` (r > 0 with ch_share) on the worse pages.

@@ -1,5 +1,19 @@
 # 2026-12-02 bifolio_i_bench
 
+```toml
+jmeno = "bifolio_i_bench"
+datum = 2026-12-02
+co = "Zrcadlo počtu `i` a podílu `ch`/`sh` po dvojlistech ve složkách 13 a 20 (zopakování tvrzení druhého čtení)"
+otazka = "Mají protější listy téhož dvojlistu uvnitř složky podobnější `i_mean` a `ch_share` než jiné listy téže složky?"
+mira = "sdružená vnitrotřídní korelace protějších listů standardizovaných uvnitř složky; list = průměr svých stránek; hlavní varianta bez prvního řádku odstavce"
+nula = "listy rozdané znovu uvnitř složky (líc a rub listu spolu), 10 000 losů, p jednostranné"
+kontrola = "box.control; na skutečných stránkách M a T po 20 losech: slova rozdaná ve složce, listy rozdané, nastavení na stránku, list a dvojlist; první registrace neprošla na síle, druhá (síla v sd listů) prošla"
+skript = "workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně)"
+verdikt = "ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL"
+soubory = ["bifolio_mirror_run.txt", "bifolio_mirror_control1_run.txt", "bifolio_leave_out_run.txt"]
+data_v_gitu = true
+```
+
 Zrcadlí se v Currier B počet `i` v rodině `a` a podíl `ch` proti `sh` po dvojlistech uvnitř složky? Tvrzení pochází z druhého čtení (nezávislý průchod); tady je zopakované naším kódem (`box.sources`, `box.control`) a našimi pravidly.
 
 Skripty: `workbench/b0/2026-12-02_dvojlist/bifolio_common.py` (veličiny, statistika, nula, zasazení), `bifolio_mirror.py` (běh), `test_bifolio_common.py`. Výpis: [bifolio_mirror_run.txt](bifolio_mirror_run.txt).
@@ -48,3 +62,75 @@ První registrace (pravidlo `8821877e…`, jen kontrola; výpis [bifolio_mirror_
 Opravila jsem nástroj, ne míru: síla zasazení na skutečných stránkách je teď v násobcích sd listů složky. Kontrola stojí na ±2 sd (dvojlist pak nese asi 0,8 rozptylu listů; tvrzení k zopakování má r 0,68 až 0,78) na skutečných stránkách s rozdanými listy (aspoň 16 z 20) a na ±0,15 na rozdaných slovech (aspoň 18 z 20); nastavení po stránce a po listu se zasazuje na oba podklady (nejvýš 2 z 20). Míra, nula, rozsah a pravidlo verdiktu se nezměnily. Změna je v registraci v poli `changes`.
 
 Zkouška druhé registrace bez rukopisu (pravidlo `e7364ab8…`): všechny kontroly prošly; křivka síly na skutečných stránkách: ±1 sd 8 (`ch`) a 10 (`i`) z 20, ±1,5 sd 15 a 19, ±2 sd 19 a 19. **Mez testu, známá předem:** zrcadlo, které nese méně než asi polovinu rozptylu listů, test s 11 dvojlisty většinou nevidí; „ne“ tedy bude znamenat nejvýš „slabé“.
+
+## Výsledky (2. 12. 2026 01:53 CET; registrace `dc0a8b51…`, 00:50:03 UTC)
+
+Všechna čísla z [bifolio_mirror_run.txt](bifolio_mirror_run.txt), není-li řečeno jinak. Čtení: `box.sources`, složky M a T jsou celé z ZL.
+
+**Verdikt slovy.** Podle pravidla zapsaného předem vychází „drží“, ale jen pro `ch_share` a jen v tom smyslu, který pravidlo předem přiznalo: v M + T dohromady. Jiná složka B s aspoň 3 dvojlisty neexistuje, takže „drží“ a „drží jen ve dvou složkách“ jsou tu totéž. `i_mean` hlavním testem neprošel těsně (p 0,0103 proti 0,01). Dodatečný rozbor (níž) ukazuje, že zrcadlo nesou vnější dvojlist a dvojlist, jehož listy dnes sousedí; bez nich ve zbylých 7 dvojlistech není vidět (r +0,16), i když na 7 dvojlistech test skoro nemá sílu. Od „kraj a střed složky jsou jiné než zbytek“ to tedy odlišit nejde. Platí pro přepis ZL, na skenu neověřeno.
+
+**Kontrola (bod 4): prošla ve druhé registraci, v první ne** (viz „Změna kontroly“ výš). Druhá, po 20 losech, `ch` / `i`: slova rozdaná 0 / 0, listy rozdané 0 / 0, nastavení na stránku 0 / 0 (na rozdaných slovech) a 0 / 1 (na skutečných stránkách), na list 0 / 0 a 0 / 0; nastavení na dvojlist ±0,15 na rozdaných slovech 20 / 19, ±2 sd na skutečných stránkách 19 / 19. Křivka síly: ±0,04 na rozdaných slovech 8 / 1, ±0,075 16 / 11; ±1 sd na skutečných stránkách 8 / 10, ±1,5 sd 15 / 19.
+
+**Hlavní test (bod 3), M + T, 11 dvojlistů, bez prvních řádků, po listech:**
+
+| veličina | r | p | se všemi řádky | po stránkách, stejná strana | stejná tvář archu |
+|---|---|---|---|---|---|
+| `ch_share` | +0,764 | 0,0007 | +0,813, p 0,0009 | +0,508, p 0,0040 | +0,522, p 0,0007 |
+| `i_mean` | +0,539 | 0,0103 | +0,446, p 0,0298 | +0,435, p 0,0083 | +0,426, p 0,0231 |
+| `i_any` | +0,557 | 0,0134 | +0,421, p 0,0413 | +0,458, p 0,0030 | +0,420, p 0,0326 |
+| `k_share` | +0,596 | 0,0051 | +0,506, p 0,0043 | +0,224, p 0,1165 | +0,400, p 0,0183 |
+| `e_mean` | +0,121 | 0,2301 | +0,141, p 0,2150 | +0,085, p 0,1929 | +0,130, p 0,2488 |
+| `n_words` | +0,232 | 0,1264 | +0,367, p 0,0555 | +0,244, p 0,0916 | +0,267, p 0,0460 |
+
+Po rukou (ruka 2 = složka M, ruka 3 = složka T bez f115r): `ch_share` +0,658 (p 0,0249) / +0,849 (p 0,0133); `i_mean` +0,416 (p 0,1463) / +0,584 (p 0,0434). Žádná složka sama p < 0,01 nedá; dává ho až součet. Vedle: složky s aspoň 2 dvojlisty (přibudou E a F, 15 dvojlistů) `ch_share` +0,600 (p 0,0010), `i_mean` +0,179 (p 0,0965); pět bylinných dvojlistů ruky 2 jako skupina `ch_share` +0,499 (p 0,0717; se všemi řádky +0,157, p 0,3165), `i_mean` +0,305 (p 0,2005). A (ruka 1, 17 dvojlistů v 5 složkách): `ch_share` −0,146 (p 0,4472), `i_mean` +0,286 (p 0,0242; se všemi řádky +0,349, p 0,0089), `k_share` +0,418 (p 0,0059; +0,515, p 0,0022), `n_words` +0,360 (p 0,0140).
+
+Nečekané: `k_share` se zrcadlí v B (p 0,0051, hlavně T: +0,807, p 0,0111) i v A (p 0,0059 a 0,0022). Počet `e` ne, jak říká I209.
+
+**Složky 13 a 20 zvlášť** (list / stejná strana; poslední sloupec je Pearson stránek stejné strany, statistika druhého čtení):
+
+| složka | veličina | po listech | stejná strana | Pearson (n) |
+|---|---|---|---|---|
+| M (13) | `ch_share` | +0,658, p 0,0260 | +0,471, p 0,0708 | +0,678 (10) |
+| M (13) | `i_mean` | +0,416, p 0,1527 | +0,288, p 0,1403 | +0,379 (10) |
+| M (13) | `e_mean` | +0,010, p 0,4005 | +0,160, p 0,1773 | +0,208 (10) |
+| M (13) | `n_words` | −0,120, p 0,5028 | −0,001, p 0,4794 | +0,137 (10) |
+| T (20) | `ch_share` | +0,853, p 0,0107 | +0,542, p 0,0176 | +0,681 (11) |
+| T (20) | `i_mean` | +0,641, p 0,0247 | +0,567, p 0,0087 | +0,753 (11) |
+| T (20) | `e_mean` | +0,213, p 0,2469 | +0,017, p 0,4020 | +0,029 (11) |
+| T (20) | `n_words` | +0,526, p 0,1074 | +0,467, p 0,0621 | +0,564 (11) |
+
+List po listu (bez prvních řádků; list = průměr líce a rubu; dvojlisty od vnějšího dovnitř):
+
+| složka | dvojlist | listy | `i_mean` | `ch_share` | `n_words` |
+|---|---|---|---|---|---|
+| M | 1 | f75 ~ f84 | 1,144 ~ 1,547 | 0,456 ~ 0,539 | 304 ~ 291 |
+| M | 2 | f76 ~ f83 | 1,646 ~ 1,704 | 0,602 ~ 0,631 | 429 ~ 265 |
+| M | 3 | f77 ~ f82 | 1,751 ~ 1,581 | 0,628 ~ 0,680 | 294 ~ 252 |
+| M | 4 | f78 ~ f81 | 1,460 ~ 1,522 | 0,581 ~ 0,610 | 276 ~ 216 |
+| M | 5 | f79 ~ f80 (dnes sousedí) | 1,281 ~ 1,322 | 0,519 ~ 0,558 | 307 ~ 350 |
+| T | 1 | f103 ~ f116 (f116 jen líc) | 1,463 ~ 1,222 | 0,490 ~ 0,566 | 327 ~ 463 |
+| T | 2 | f104 ~ f115 | 1,763 ~ 1,596 | 0,845 ~ 0,856 | 310 ~ 301 |
+| T | 3 | f105 ~ f114 | 2,027 ~ 1,787 | 0,815 ~ 0,893 | 279 ~ 290 |
+| T | 4 | f106 ~ f113 | 1,757 ~ 1,832 | 0,744 ~ 0,815 | 282 ~ 340 |
+| T | 5 | f107 ~ f112 | 1,725 ~ 1,673 | 0,816 ~ 0,835 | 322 ~ 296 |
+| T | 6 | f108 ~ f111 (dnes sousedí, f109 a f110 chybí) | 1,576 ~ 1,389 | 0,768 ~ 0,686 | 422 ~ 518 |
+
+V obou složkách je `ch_share` nízko na vnějším dvojlistu (M 0,46 a 0,54 proti 0,58 až 0,68 u dvojlistů 2 až 4; T 0,49 a 0,57 proti 0,74 až 0,89 u dvojlistů 2 až 5) a níž na vnitřním (M 0,52 a 0,56; T 0,77 a 0,69); `i_mean` stejně. Čte se to i jako oblouk přes každou polovinu složky (M po listech: 0,46 0,60 0,63 0,58 0,52 | 0,56 0,61 0,68 0,63 0,54).
+
+**Které dvojlisty to nesou** ([bifolio_leave_out_run.txt](bifolio_leave_out_run.txt), dodatečně po pohledu, žádný řádek není verdikt). `ch_share`, M + T: bez kteréhokoli jednoho dvojlistu r +0,544 až +0,781 (p 0,0007 až 0,0102; nejvíc ubere T1 = f103 ~ f116: p 0,0102, složka T sama pak +0,430, p 0,1233). Bez dnes sousedících (M5, T6) +0,784 (p 0,0032, 9 dvojlistů); bez vnějších (M1, T1) +0,531 (p 0,0119); bez obojích +0,160 (p 0,1655, 7 dvojlistů). `i_mean`: bez sousedících +0,449 (p 0,0188), bez vnějších +0,645 (p 0,0036), bez obojích +0,267 (p 0,1128). Mez: se 7 dvojlisty test nemá sílu (křivka síly je pro 11), takže „bez obojích nic“ je slabé, ne „ne“.
+
+**Hustota (bod 5).** `n_words` se samo zrcadlí jen v T (+0,526, p 0,1074; M −0,120). Po odečtení `n_words`: M + T `ch_share` +0,621 (p 0,0031), `i_mean` +0,400 (p 0,0492); M `ch_share` +0,688 (p 0,0185), `i_mean` +0,421 (p 0,1394); T `ch_share` +0,565 (p 0,0577), `i_mean` +0,382 (p 0,1456). Ve složce T jdou obě veličiny proti počtu slov stránky (`i_mean` r −0,630, p 0,0008; `ch_share` −0,452, p 0,0283; 23 stránek), ve složce M ne (−0,232 a −0,118). **Složka T bez f108v, f111r, f111v, f116r** (čtyři nejdelší stránky; zbudou 4 dvojlisty): `ch_share` +0,095 (p 0,3342), `i_mean` +0,163 (p 0,2656), `n_words` −0,402. Zrcadlo složky T tedy stojí na dvojlistech 1 a 6 s dlouhými stránkami; v M hustota roli nehraje.
+
+**Slovník, nebo nastavení (bod 6).** Nedrží v každém páru. Složka T: `chedy`/`shedy` +0,485 (p 0,0318), `chey`/`shey` +0,674 (p 0,0880, 4 dvojlisty), `cheey`/`sheey` +0,461 (p 0,0783), `chol`/`shol` +0,358 (3 dvojlisty), zbytek +0,844 (p 0,0149); vlastní přebytek uvnitř koster +0,784 (p 0,0187), část slovníku +0,887 (p 0,0011). Složka M: `chedy`/`shedy` −0,611 (p 0,9470, 407 slov, nejčastější pár jde proti), `chey`/`shey` −0,264, ostatní páry mají málo slov; zbytek +0,418 (p 0,1134), vlastní přebytek +0,650 (p 0,0674), část slovníku −0,332. `chdy`/`shdy` nemá dost slov nikde. `i_mean`: `daiin`/`dain` nic (M + T −0,009; M +0,004; T −0,021), `qokaiin`/`qokain` +0,407 (p 0,0584; M +0,746 na 4 dvojlistech, T +0,136), `okaiin`/`okain` +0,452 (jen T, p 0,1063), samotné `aiin`/`ain` +0,824 (jen T, p 0,0008), `otaiin`/`otain` −0,079, zbytek +0,647 (p 0,0046); vlastní přebytek +0,428 (p 0,0282), část slovníku +0,464 (p 0,0251). V T je to tedy slovník i nastavení zároveň, v M zrcadlo `ch_share` netáhne nejčastější pár, ale ostatní slova; `i` táhne `aiin`/`ain` v T a zbytek, `daiin`/`dain` vůbec.
+
+**Vazba `i_mean` ~ `ch_share` po stránkách uvnitř složky (bod 7).** M + T +0,633 (p 0,0001, 43 stránek; po odečtení `n_words` +0,555, p 0,0001); M +0,681 (p 0,0009; +0,676, p 0,0010); T +0,648 (p 0,0009; +0,524, p 0,0086); T bez čtyř stránek +0,518 (p 0,0254; +0,500, p 0,0273). Stránky B ostatních složek +0,131 (p 0,5759, 29 stránek), A −0,058 (p 0,5916, 94 stránek). Tohle je nejpevnější číslo celého pokusu a dvojlist k němu není potřeba: ve složkách M a T mají stránky s víc `i` i víc `ch`, hustota to nevysvětlí, jinde v B a v A to není.
+
+**Přepis (bod 8).** (a) Druhý nezávislý přepis v repu není. (b) Podíl slov s `[a:b]` nebo `?` v surovém ZL je malý (M průměr 0,0116, T 0,0163 slov stránky) a po dvojlistech se nezrcadlí (M + T −0,108, p 0,5051; M −0,242; T +0,004). (c) Se stránkami uvnitř složky: M `i_mean` +0,191 (p 0,4260), `ch_share` +0,281 (p 0,2385); T `i_mean` −0,399 (p 0,0560), `ch_share` −0,382 (p 0,0745). Ztracený tenký tah by dal `i` dolů a `ch` nahoru; v T jde obojí dolů, v M obojí nahoru, nic z toho pod 0,05. Stopa zkreslení přepisem tu není, ale značky nejistoty jsou hrubé měřidlo (1 až 2 % slov) a složky jsou jen v ZL.
+
+**Předpověď proti výsledku.** Sedí: `ch_share` vyšel, `i_mean` slaběji, `e_mean` ne, A pro `ch_share` nic, nejistota bez zrcadla, `ch_share` přežije odečtení `n_words`. Nesedí: `k_share` se zrcadlí (čekala jsem ne); `n_words` v T jen +0,53 (p 0,11); „zrcadlo `ch_share` jen uvnitř koster“ neplatí (v T je i v části slovníku, v M jde nejčastější pár proti); A má slabé zrcadlo `i_mean` a `k_share`.
+
+**Proti číslům druhého čtení.** Jeho korelace se naším čtením opakují: složka 13 `ch` +0,678 (se všemi řádky +0,762; hlášeno +0,75), `i` +0,379 (`i_any` +0,462; hlášeno +0,43); složka 20 `i` +0,753 (`i_any` +0,803; hlášeno +0,78), `ch` +0,681 (hlášeno +0,68); `e` +0,208 a +0,029; `n_words` ve složce 20 +0,564 (hlášeno +0,65), `i` proti `n_words` po stránkách −0,630 (hlášeno −0,63). Liší se p: hlášených 0,0026 (složka 13, `ch`) a 0,0016 (složka 20, `i`) naše nula nedává (0,0260 až 0,0708 a 0,0087 až 0,0247). Původní skripty žádné p ani permutaci nepočítají; berou stránky stejné strany jako nezávislé páry, kdežto naše nula drží líc a rub listu spolu, takže nezávislých jednotek je polovina. Další rozdíly původního kódu: počet `i` přes celou rodinu `a` (`air`, `ail`, `aim` taky), slova s `ch` i `sh` zároveň a slova s lavicí vyřazená, řez `l` + vysoký znak (I374), stránky pod 30 slov ven, dvojlist jako součet čísel listů (159, 219), ne z vazby ZL.
+
+**Meze.** Dvě složky, 11 dvojlistů; šest veličin krát varianty bez opravy na počet testů (verdikt stojí jen na dvou řádcích); zrcadlo slabší než asi polovina rozptylu listů test nevidí; symetrický průběh přes složku (kraj a střed jiné) dává tutéž statistiku jako nastavení na arch; nula nedrží podobnost sousedních stránek (I202), proto řádek „bez sousedících“; jen ZL.
+
+**Co z toho dál (hypotéza, neměřeno).** Když je `ch_share` a `i_mean` nízko na první a poslední stránce složky a uprostřed, a obojí jde po stránkách spolu, nabízí se spíš poloha ve složce (začátek a konec oddílu, změna konfigurace kola v průběhu psaní složky) než arch pergamenu. Rozliší to pořadí psaní: na rozloženém archu se píše tvář po tváři, a tvář archu tu vychází stejně jako strana (`ch_share` +0,522 proti +0,508), takže ani jedno pořadí zatím nevede.
