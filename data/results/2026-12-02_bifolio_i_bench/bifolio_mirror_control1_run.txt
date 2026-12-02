@@ -1,0 +1,204 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bifolio_mirror
+registered 2026-12-02T00:46:57Z before any measurement; rule sha256 8821877e9c1e0ab5fa07d589016a45d0a18d6eeae9a468c6de25b4fb82ef22b9
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "fe5fe040a0af72f10ef3b2656def33d41fe6dbbd72ee11e5328a8ed9ce19bafe",
+ "name": "bifolio_mirror",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "words dealt [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "leaves dealt [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 0.15 [ch]",
+    "condition": "p < 0.01",
+    "name": "plant page [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 0.15 [ch]",
+    "condition": "p < 0.01",
+    "name": "plant leaf [ch]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant bifolium 0.075 on words dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "plant, words [ch]",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant bifolium 0.075 on leaves dealt [ch]",
+    "condition": "p < 0.01",
+    "name": "plant, leaves [ch]",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "words dealt [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "leaves dealt [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant page 0.15 [i]",
+    "condition": "p < 0.01",
+    "name": "plant page [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant leaf 0.15 [i]",
+    "condition": "p < 0.01",
+    "name": "plant leaf [i]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "plant bifolium 0.075 on words dealt [i]",
+    "condition": "p < 0.01",
+    "name": "plant, words [i]",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant bifolium 0.075 on leaves dealt [i]",
+    "condition": "p < 0.01",
+    "name": "plant, leaves [i]",
+    "summary": "at least 0.8"
+   }
+  ],
+  "holds": "p < 0.01",
+  "power": null,
+  "prediction": "Written before any number of the manuscript was seen (the binding and the page sizes were):\nmain (quires M and T together, first lines of paragraphs left out): I expect ch_share to hold (p < 0.01) and i_mean to be\nweaker (0.01 to 0.1), both mostly from quire T; e_mean and k_share not (I209); n_words to mirror in T (the second\nreading says so). After n_words is taken off I expect ch_share to stay and i_mean in T to weaken. Language A: nothing.\nThe herbal bifolia of hand 2: too few (5) to say. Vocabulary: the mirror of ch_share to stand in the adjusted part\n(inside skeletons), not in the vocabulary part. The share of uncertain readings: no mirror.\nVerdict rule: \"holds\" when the main test gives p < 0.01 for i_mean or ch_share, every check passes and the effect\nsurvives n_words taken off (p < 0.05 on the residuals); otherwise \"only in the two quires\" (they are the whole main\nscope: then the word is about M and T apart), \"density\" or \"no\".",
+  "show": [
+   "r",
+   "p",
+   "null sd",
+   "bifolia",
+   "quires"
+  ]
+ },
+ "script": "bifolio_mirror.py",
+ "script sha256": "27b82677a3754ce78d056b2bd9e1e0d1145f7c205022882a39dfd0631de9e464",
+ "seed": 20261202,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Written before any number of the manuscript was seen (the binding and the page sizes were):
+  main (quires M and T together, first lines of paragraphs left out): I expect ch_share to hold (p < 0.01) and i_mean to be
+  weaker (0.01 to 0.1), both mostly from quire T; e_mean and k_share not (I209); n_words to mirror in T (the second
+  reading says so). After n_words is taken off I expect ch_share to stay and i_mean in T to weaken. Language A: nothing.
+  The herbal bifolia of hand 2: too few (5) to say. Vocabulary: the mirror of ch_share to stand in the adjusted part
+  (inside skeletons), not in the vocabulary part. The share of uncertain readings: no mirror.
+  Verdict rule: "holds" when the main test gives p < 0.01 for i_mean or ch_share, every check passes and the effect
+  survives n_words taken off (p < 0.05 on the residuals); otherwise "only in the two quires" (they are the whole main
+  scope: then the word is about M and T apart), "density" or "no".
+changes of the tool after an earlier look (known before this run):
+  none
+
+BINDING (ZL $Q $B $F through analysis.stranka.bifolio_page_memory.bind, the map of I209)
+  B, quires with >= 3 bifolia: 76 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80; T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  B hand 2: 40 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80
+  B hand 3: 28 pages; quires kept: T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  B, quires with >= 2 bifolia: 76 pages; quires kept: E: f33~f40 f34~f39; F: f41~f48 f43~f46; M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80; T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  A hand 1: 112 pages; quires kept: A: f1~f8 f2~f7 f3~f6 f4~f5; B: f9~f16 f10~f15 f11~f14; C: f17~f24 f18~f23 f19~f22 f20~f21; D: f25~f32 f27~f30 f28~f29; G: f49~f56 f51~f54 f52~f53
+  quire M (13): 20 pages; quires kept: M: f75~f84 f76~f83 f77~f82 f78~f81 f79~f80
+  quire T (20): 23 pages; quires kept: T: f103~f116 f104~f115 f105~f114 f106~f113 f107~f112 f108~f111
+  quire T without f108v f111r f111v f116r: 19 pages; quires kept: T: f104~f115 f105~f114 f106~f113 f107~f112
+  herbal B hand 2, bifolia of all quires as one group: 20 pages; quires kept: herbal: f26~f31 f33~f40 f34~f39 f43~f46 f50~f55
+  pages of language B by hand: {('B', '2'): 40, ('B', '5'): 7, ('B', '3'): 28, ('B', '-'): 1}
+  f109 and f110 (the innermost bifolium of quire T) are lost and not in ZL: f108 ~ f111 is the bifolium ZL numbers 6.
+  f116v has no paragraph text: leaf f116 is its recto. f115r has no hand in ZL: it is in 'B' and in quire T, not in 'B hand 3'.
+  words kept as box.sources gives them without layers: units '?' in the text 253 (a word with ? stays, ZL's [a:b] enters as its first).
+
+(4) CONTROL on the real pages of the main quires, before the manuscript
+  candidates measured: 400 (the table and the checks stand under the main test)
+  words dealt [ch]                                     reports (p < 0.01)  0 of 20; median r -0.160, median p 0.5765
+  leaves dealt [ch]                                    reports (p < 0.01)  0 of 20; median r -0.025, median p 0.3759
+  plant page 0.15 [ch]                                 reports (p < 0.01)  0 of 20; median r -0.072, median p 0.4505
+  plant leaf 0.15 [ch]                                 reports (p < 0.01)  0 of 20; median r -0.116, median p 0.5258
+  plant bifolium 0.075 on words dealt [ch]             reports (p < 0.01) 18 of 20; median r +0.823, median p 0.0014
+  plant bifolium 0.075 on leaves dealt [ch]            reports (p < 0.01)  2 of 20; median r +0.421, median p 0.0470
+  plant bifolium 0.04 on words dealt [ch]              reports (p < 0.01)  8 of 20; median r +0.533, median p 0.0188
+  plant bifolium 0.04 on leaves dealt [ch]             reports (p < 0.01)  0 of 20; median r +0.103, median p 0.2426
+  plant bifolium 0.15 on words dealt [ch]              reports (p < 0.01) 18 of 20; median r +0.955, median p 0.0012
+  plant bifolium 0.15 on leaves dealt [ch]             reports (p < 0.01) 16 of 20; median r +0.760, median p 0.0028
+  words dealt [i]                                      reports (p < 0.01)  0 of 20; median r -0.098, median p 0.4955
+  leaves dealt [i]                                     reports (p < 0.01)  0 of 20; median r -0.208, median p 0.6342
+  plant page 0.15 [i]                                  reports (p < 0.01)  0 of 20; median r -0.027, median p 0.3986
+  plant leaf 0.15 [i]                                  reports (p < 0.01)  0 of 20; median r -0.093, median p 0.4720
+  plant bifolium 0.075 on words dealt [i]              reports (p < 0.01)  9 of 20; median r +0.554, median p 0.0142
+  plant bifolium 0.075 on leaves dealt [i]             reports (p < 0.01)  0 of 20; median r -0.018, median p 0.3847
+  plant bifolium 0.04 on words dealt [i]               reports (p < 0.01)  3 of 20; median r +0.073, median p 0.2930
+  plant bifolium 0.04 on leaves dealt [i]              reports (p < 0.01)  0 of 20; median r -0.187, median p 0.6075
+  plant bifolium 0.15 on words dealt [i]               reports (p < 0.01) 19 of 20; median r +0.877, median p 0.0011
+  plant bifolium 0.15 on leaves dealt [i]              reports (p < 0.01)  1 of 20; median r +0.318, median p 0.0729
+
+==============================================================================================================
+CONTROL TABLE (bifolio_mirror): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          r                          p                    null sd                    bifolia                     quires
+  words dealt [ch]                20   -0.1598 [-0.7352 0.3313]     0.5765 [0.0669 0.9960]     0.2887 [0.2658 0.3086]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  leaves dealt [ch]               20   -0.0251 [-0.4694 0.3193]     0.3759 [0.0747 0.9180]     0.2779 [0.2748 0.2799]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 0.15 [ch]            20   -0.0722 [-0.5290 0.4224]     0.4505 [0.0443 0.9257]     0.2955 [0.2617 0.3034]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 0.15 [ch]            20   -0.1156 [-0.7209 0.4814]     0.5258 [0.0233 0.9799]     0.3111 [0.2878 0.3155]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on words dealt [ch]    20     0.8228 [0.1904 0.9781]     0.0014 [0.0001 0.1806]     0.2998 [0.2813 0.3115]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on leaves dealt [ch]    20    0.4208 [-0.5524 0.5992]     0.0470 [0.0052 0.9532]     0.2899 [0.2535 0.3033]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on words dealt [ch]    20    0.5327 [-0.0538 0.7422]     0.0188 [0.0008 0.4167]     0.2915 [0.2681 0.3050]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on leaves dealt [ch]    20    0.1035 [-0.2282 0.3650]     0.2426 [0.0493 0.6441]     0.2814 [0.2594 0.3006]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on words dealt [ch]    20     0.9547 [0.1901 0.9914]     0.0012 [0.0003 0.1784]     0.3092 [0.2587 0.3161]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on leaves dealt [ch]    20     0.7601 [0.2511 0.8735]     0.0028 [0.0007 0.1225]     0.2894 [0.2617 0.3087]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  words dealt [i]                 20   -0.0975 [-0.6009 0.5834]     0.4955 [0.0113 0.9676]     0.2859 [0.2557 0.3032]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  leaves dealt [i]                20   -0.2078 [-0.4512 0.3827]     0.6342 [0.0548 0.8804]     0.2892 [0.2861 0.2931]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant page 0.15 [i]             20   -0.0273 [-0.7298 0.4903]     0.3986 [0.0180 0.9899]     0.2956 [0.2679 0.3056]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant leaf 0.15 [i]             20   -0.0930 [-0.7189 0.4243]     0.4720 [0.0439 0.9993]     0.3078 [0.2860 0.3139]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on words dealt [i]    20    0.5539 [-0.0305 0.8327]     0.0142 [0.0003 0.4059]     0.2986 [0.2500 0.3066]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.075 on leaves dealt [i]    20   -0.0181 [-0.7892 0.4882]     0.3847 [0.0271 0.9955]     0.2917 [0.2726 0.3025]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on words dealt [i]    20    0.0733 [-0.3886 0.6597]     0.2930 [0.0029 0.8611]     0.2898 [0.2702 0.3057]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.04 on leaves dealt [i]    20   -0.1865 [-0.3700 0.3289]     0.6075 [0.0775 0.8025]     0.2888 [0.2788 0.3012]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on words dealt [i]    20     0.8768 [0.5644 0.9344]     0.0011 [0.0004 0.0154]     0.2972 [0.2548 0.3146]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  plant bifolium 0.15 on leaves dealt [i]    20    0.3180 [-0.0291 0.6565]     0.0729 [0.0055 0.3899]     0.2911 [0.2630 0.3048]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+
+CHECKS (fixed in the registration)
+  words dealt [ch] p < 0.01 over words dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaves dealt [ch] p < 0.01 over leaves dealt [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant page [ch] p < 0.01 over plant page 0.15 [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant leaf [ch] p < 0.01 over plant leaf 0.15 [ch] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant, words [ch] p < 0.01 over plant bifolium 0.075 on words dealt [ch] (at least 0.9): 18 of 20 satisfy it  -> pass
+  plant, leaves [ch] p < 0.01 over plant bifolium 0.075 on leaves dealt [ch] (at least 0.8): 2 of 20 satisfy it  -> FAIL
+  words dealt [i] p < 0.01 over words dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  leaves dealt [i] p < 0.01 over leaves dealt [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant page [i] p < 0.01 over plant page 0.15 [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant leaf [i] p < 0.01 over plant leaf 0.15 [i] (at most 0.1): 0 of 20 satisfy it  -> pass
+  plant, words [i] p < 0.01 over plant bifolium 0.075 on words dealt [i] (at least 0.9): 9 of 20 satisfy it  -> FAIL
+  plant, leaves [i] p < 0.01 over plant bifolium 0.075 on leaves dealt [i] (at least 0.8): 0 of 20 satisfy it  -> FAIL
+
+VERDICT (rule: p < 0.01 per unit)
+  VERDICT: control failed (checks failed: plant, leaves [ch], plant, words [i], plant, leaves [i]; the units' words are not a verdict)
+  rule sha256 8821877e9c1e0ab5fa07d589016a45d0a18d6eeae9a468c6de25b4fb82ef22b9, registered 2026-12-02T00:46:57Z; 400 rows, 27 s
