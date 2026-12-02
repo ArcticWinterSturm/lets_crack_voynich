@@ -1,0 +1,165 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bifolio_k_share
+registered 2026-12-02T01:03:21Z before any measurement; rule sha256 509ecf0114d26119583e2bd1eaf20175fdf4790f15f1c5d620d431f8f6469cd6
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "ae5012bb618757cd0c87ee9078bd62b643b08310f9740eac70126729d49c311c",
+ "name": "bifolio_k_share",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "words dealt [A]",
+    "condition": "p shift < 0.01",
+    "name": "nothing [A]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "walk [A]",
+    "condition": "p shift < 0.01",
+    "name": "walk [A]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "bifolium [A]",
+    "condition": "p shift < 0.01",
+    "name": "bifolium [A]",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "words dealt [B]",
+    "condition": "p shift < 0.05",
+    "name": "nothing [B]",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "walk [B]",
+    "condition": "p shift < 0.05",
+    "name": "walk [B]",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p shift < 0.01",
+  "power": null,
+  "prediction": "Written before any number under the circular null (known: under the dealt null A r +0.418 p 0.0059, B r +0.596\np 0.0051; without the adjacent bifolia of M and T B falls to +0.392 p 0.0600, M alone to -0.147):\nB cannot reach p < 0.01 under the circular null (two quires). For A I expect the circular p between 0.01 and 0.1:\n\"undecided\", leaning to neighbourhood, because in M the mirror of k_share stood on the adjacent bifolium.",
+  "show": [
+   "r",
+   "p dealt",
+   "p shift",
+   "least p",
+   "bifolia",
+   "quires"
+  ]
+ },
+ "script": "bifolio_k_share.py",
+ "script sha256": "92b9ecd7ebd9b33b1c2fbc1f564ce04d743a738a94f2098875847a6c6443024d",
+ "seed": 2026120203,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Written before any number under the circular null (known: under the dealt null A r +0.418 p 0.0059, B r +0.596
+  p 0.0051; without the adjacent bifolia of M and T B falls to +0.392 p 0.0600, M alone to -0.147):
+  B cannot reach p < 0.01 under the circular null (two quires). For A I expect the circular p between 0.01 and 0.1:
+  "undecided", leaning to neighbourhood, because in M the mirror of k_share stood on the adjacent bifolium.
+changes of the tool after an earlier look (known before this run):
+  none
+
+THE CIRCULAR NULL: leaves of the complete bifolia in the order of the book, shifted in a circle inside the quire
+  [A] A: 8 leaves (f1 to f8), 4 different pairings; B: 6 leaves (f9 to f16), 3 different pairings; C: 8 leaves (f17 to f24), 4 different pairings; D: 6 leaves (f25 to f32), 3 different pairings; G: 6 leaves (f49 to f56), 3 different pairings
+       different combinations 432, the least p that can be reached 0.0023
+  [B] M: 10 leaves (f75 to f84), 5 different pairings; T: 12 leaves (f103 to f116), 6 different pairings
+       different combinations 30, the least p that can be reached 0.0333
+
+CONTROL on the words of the quires dealt among the pages of their quire
+  [A] the sd of k_share over the leaves of a quire (real pages, the unit of the plants): A 0.1309, B 0.0828, C 0.1668, D 0.0763, G 0.0468
+  words dealt [A]    median r -0.104; dealt null p < 0.01:  0; circular null p < 0.01:  0, p < 0.05:  1  of 20
+  walk [A]           median r -0.301; dealt null p < 0.01:  0; circular null p < 0.01:  0, p < 0.05:  0  of 20
+  bifolium [A]       median r +0.791; dealt null p < 0.01: 20; circular null p < 0.01: 16, p < 0.05: 20  of 20
+  [B] the sd of k_share over the leaves of a quire (real pages, the unit of the plants): M 0.0402, T 0.0724
+  words dealt [B]    median r -0.028; dealt null p < 0.01:  0; circular null p < 0.01:  0, p < 0.05:  1  of 20
+  walk [B]           median r -0.208; dealt null p < 0.01:  0; circular null p < 0.01:  0, p < 0.05:  0  of 20
+  bifolium [B]       median r +0.916; dealt null p < 0.01: 19; circular null p < 0.01:  0, p < 0.05: 15  of 20
+
+MANUSCRIPT
+
+==============================================================================================================
+CONTROL TABLE (bifolio_k_share): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          r                    p dealt                    p shift                    least p                    bifolia                     quires
+  words dealt [A]                 20   -0.1041 [-0.8166 0.1165]     0.3654 [0.1065 0.9997]     0.4988 [0.0463 0.9931]     0.0023 [0.0023 0.0023]     17.000 [17.000 17.000]        5.000 [5.000 5.000]
+  walk [A]                        20   -0.3011 [-0.7973 0.2070]     0.7007 [0.0512 0.9993]     0.7674 [0.1852 0.9977]     0.0023 [0.0023 0.0023]     17.000 [17.000 17.000]        5.000 [5.000 5.000]
+  bifolium [A]                    20     0.7914 [0.3966 0.9455]     0.0002 [0.0001 0.0096]     0.0023 [0.0023 0.0394]     0.0023 [0.0023 0.0023]     17.000 [17.000 17.000]        5.000 [5.000 5.000]
+  words dealt [B]                 20   -0.0275 [-0.6189 0.4519]     0.4017 [0.0279 0.9732]      0.4000 [0.0333 1.000]     0.0333 [0.0333 0.0333]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  walk [B]                        20   -0.2077 [-0.8005 0.3526]     0.6258 [0.0514 0.9972]      0.7167 [0.1333 1.000]     0.0333 [0.0333 0.0333]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  bifolium [B]                    20     0.9156 [0.1609 0.9724]     0.0008 [0.0002 0.2062]     0.0333 [0.0333 0.3333]     0.0333 [0.0333 0.0333]     11.000 [11.000 11.000]        2.000 [2.000 2.000]
+  A hand 1 | k_share | no first line     1                     0.4179                     0.0061                     0.0301                     0.0023                     17.000                      5.000
+  B, M + T | k_share | no first line     1                     0.5958                     0.0045                     0.0333                     0.0333                     11.000                      2.000
+  A hand 1 | k_share | all lines (beside)     1                     0.5154                     0.0021                     0.0139                     0.0023                     17.000                      5.000
+  A hand 1 | ch_share | no first line (beside)     1                    -0.1458                     0.4494                     0.5046                     0.0023                     17.000                      5.000
+  A hand 1 | i_mean | no first line (beside)     1                     0.2864                     0.0240                     0.0301                     0.0023                     17.000                      5.000
+  A hand 1 | e_mean | no first line (beside)     1                     0.1557                     0.0843                     0.1250                     0.0023                     17.000                      5.000
+  A hand 1 | n_words | no first line (beside)     1                     0.3597                     0.0140                     0.0278                     0.0023                     17.000                      5.000
+  B, M + T | k_share | all lines (beside)     1                     0.5062                     0.0037                     0.0333                     0.0333                     11.000                      2.000
+  B, M + T | ch_share | no first line (beside)     1                     0.7644                     0.0010                     0.0333                     0.0333                     11.000                      2.000
+  B, M + T | i_mean | no first line (beside)     1                     0.5386                     0.0144                     0.0667                     0.0333                     11.000                      2.000
+  B, M + T | e_mean | no first line (beside)     1                     0.1210                     0.2278                     0.3667                     0.0333                     11.000                      2.000
+  B, M + T | n_words | no first line (beside)     1                     0.2321                     0.1258                     0.2333                     0.0333                     11.000                      2.000
+  quire M | k_share | no first line (beside)     1                     0.3428                     0.1256                     0.2000                     0.2000                      5.000                      1.000
+  quire T | k_share | no first line (beside)     1                     0.8067                     0.0103                     0.1667                     0.1667                      6.000                      1.000
+
+CHECKS (fixed in the registration)
+  nothing [A] p shift < 0.01 over words dealt [A] (at most 0.1): 0 of 20 satisfy it  -> pass
+  walk [A]   p shift < 0.01 over walk [A] (at most 0.1): 0 of 20 satisfy it  -> pass
+  bifolium [A] p shift < 0.01 over bifolium [A] (at least 0.8): 16 of 20 satisfy it  -> pass
+  nothing [B] p shift < 0.05 over words dealt [B] (at most 0.1): 1 of 20 satisfy it  -> pass
+  walk [B]   p shift < 0.05 over walk [B] (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p shift < 0.01 per unit)
+  A hand 1 | k_share | no first line value +0.03009  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  B, M + T | k_share | no first line value +0.03333  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 509ecf0114d26119583e2bd1eaf20175fdf4790f15f1c5d620d431f8f6469cd6, registered 2026-12-02T01:03:21Z; 134 rows, 7 s
+
+EVERY ROW OF THE MANUSCRIPT: r; p under the leaves dealt; p under the circular shifts (its least p)
+  A hand 1 | k_share | no first line         r +0.418  dealt p 0.0061  circular p 0.0301 (least 0.0023)  bifolia 17 in 5 quires  <- decides
+  B, M + T | k_share | no first line         r +0.596  dealt p 0.0045  circular p 0.0333 (least 0.0333)  bifolia 11 in 2 quires  <- decides
+  A hand 1 | k_share | all lines             r +0.515  dealt p 0.0021  circular p 0.0139 (least 0.0023)  bifolia 17 in 5 quires
+  A hand 1 | ch_share | no first line        r -0.146  dealt p 0.4494  circular p 0.5046 (least 0.0023)  bifolia 17 in 5 quires
+  A hand 1 | i_mean | no first line          r +0.286  dealt p 0.0240  circular p 0.0301 (least 0.0023)  bifolia 17 in 5 quires
+  A hand 1 | e_mean | no first line          r +0.156  dealt p 0.0843  circular p 0.1250 (least 0.0023)  bifolia 17 in 5 quires
+  A hand 1 | n_words | no first line         r +0.360  dealt p 0.0140  circular p 0.0278 (least 0.0023)  bifolia 17 in 5 quires
+  B, M + T | k_share | all lines             r +0.506  dealt p 0.0037  circular p 0.0333 (least 0.0333)  bifolia 11 in 2 quires
+  B, M + T | ch_share | no first line        r +0.764  dealt p 0.0010  circular p 0.0333 (least 0.0333)  bifolia 11 in 2 quires
+  B, M + T | i_mean | no first line          r +0.539  dealt p 0.0144  circular p 0.0667 (least 0.0333)  bifolia 11 in 2 quires
+  B, M + T | e_mean | no first line          r +0.121  dealt p 0.2278  circular p 0.3667 (least 0.0333)  bifolia 11 in 2 quires
+  B, M + T | n_words | no first line         r +0.232  dealt p 0.1258  circular p 0.2333 (least 0.0333)  bifolia 11 in 2 quires
+  quire M | k_share | no first line          r +0.343  dealt p 0.1256  circular p 0.2000 (least 0.2000)  bifolia 5 in 1 quires
+  quire T | k_share | no first line          r +0.807  dealt p 0.0103  circular p 0.1667 (least 0.1667)  bifolia 6 in 1 quires
+
+k_share LEAF BY LEAF in the order of the book (first lines left out), and each quire's own mirror
+  [A] A: f1=0.731 f2=0.550 f3=0.652 f4=0.360 f5=0.314 f6=0.581 f7=0.554 f8=0.592
+        mirror r +0.807, circular p 0.2500 (least 0.2500); neighbouring leaves r +0.130
+  [A] B: f9=0.474 f10=0.378 f11=0.555 f14=0.624 f15=0.513 f16=0.603
+        mirror r +0.040, circular p 0.6667 (least 0.3333); neighbouring leaves r +0.128
+  [A] C: f17=0.698 f18=0.788 f19=0.426 f20=0.283 f21=0.409 f22=0.650 f23=0.706 f24=0.642
+        mirror r +0.658, circular p 0.2500 (least 0.2500); neighbouring leaves r +0.432
+  [A] D: f25=0.497 f27=0.581 f28=0.464 f29=0.528 f30=0.650 f32=0.417
+        mirror r +0.560, circular p 0.3333 (least 0.3333); neighbouring leaves r -0.686
+  [A] G: f49=0.517 f51=0.599 f52=0.550 f53=0.489 f54=0.582 f56=0.625
+        mirror r -0.186, circular p 0.6667 (least 0.3333); neighbouring leaves r -0.099
+  [B] M: f75=0.801 f76=0.691 f77=0.721 f78=0.723 f79=0.643 f80=0.674 f81=0.690 f82=0.738 f83=0.726 f84=0.717
+        mirror r +0.343, circular p 0.2000 (least 0.2000); neighbouring leaves r +0.048
+  [B] T: f103=0.633 f104=0.660 f105=0.554 f106=0.684 f107=0.735 f108=0.792 f111=0.723 f112=0.689 f113=0.699 f114=0.514 f115=0.670 f116=0.692
+        mirror r +0.807, circular p 0.1667 (least 0.1667); neighbouring leaves r +0.199

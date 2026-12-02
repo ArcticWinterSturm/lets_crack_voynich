@@ -156,6 +156,56 @@ Zkouška kontroly bez rukopisu (síly zvolené jednou, neladěné): bez vazby �
 
 **Předpověď.** Vazba zčásti zůstane: (1) r +0,3 až +0,5 s p < 0,05, (2) r +0,3 až +0,4 s p mezi 0,01 a 0,1, (3) p pod 0,05. Podle pravidla nejspíš „nerozhodnuto“, „nastavení“, pokud (1) vyjde pod 0,01. f108 (líc `ch` 0,882, rub 0,655; `i` 1,633 proti 1,519) bude mezi listy, které (2) nesou.
 
+### Výsledek A (2. 12. 2026 02:04 CET; registrace `212a2640…`, 01:01:22 UTC; [bifolio_page_link_run.txt](bifolio_page_link_run.txt))
+
+**Verdikt: nerozhodnuto, a většina z +0,633 je oblouk složky.** Kontrola prošla (bez vazby „nastavení“ 0 z 20, oblouk 1 z 20 a (0) na něm hlásí 20 z 20, společné nastavení 19 z 20, nad obloukem 18 z 20). Test tedy sílu na nastavení stránky o síle r 0,6 má a takové nastavení by viděl; v rukopise ho nevidí. Po odečtení polohy zbývá vazba asi poloviční (r +0,25 až +0,33), a tu test vidí jen ve 4 z 20 losů, takže ji nejde ani potvrdit, ani vyloučit.
+
+M + T, bez prvních řádků (p jednostranné):
+
+| míra | r | p |
+|---|---|---|
+| (0) stránky ve složce, stránky rozdané | +0,633 | 0,0001 |
+| (1) rezidua po průměru dvojlistu | +0,247 | 0,0770 |
+| (2) líc − rub, znaménka přehozená (hlavní, 21 listů) | +0,326 | 0,0121 |
+| (2) Pearson rozdílů, listy rozdané ve složce | +0,374 | 0,0295 |
+| (3) posun v kruhu (460 kombinací, nejmenší p 0,0022) | +0,633 | 0,0022 |
+
+Pravidlo: (2) není pod 0,01; (2) je pod 0,05, ale (1) není pod 0,01; (1) není nad 0,1. Tedy „nerozhodnuto“. Se všemi řádky slabší: (1) +0,174 (p 0,1525), (2) +0,231 (p 0,0453). (3) vychází na nejmenším dosažitelném p, ale kruhová nula oblouk neodstraní (na zasazeném oblouku hlásí 20 z 20), takže nic nerozhoduje.
+
+Po složkách (vedle, málo listů): M (1) +0,394 (p 0,0525), (2) +0,276 (p 0,1316, 10 listů); T (1) +0,107 (p 0,3824), (2) +0,462 (p 0,0044, 11 listů; se všemi řádky +0,203, p 0,1746). Složka T jen ze čtyř prostředních dvojlistů (16 stránek, bez f108v, f111r, f111v, f116r a jejich neúplných dvojlistů): (0) −0,019 (p 0,5371), (1) −0,067, (2) +0,487 (p 0,0175, 8 listů). Korelace po stránkách složky T tedy celá stojí na dvojlistech 1 a 6; číslo +0,518 z prvního běhu počítalo i f103r, f103v a f108r (19 stránek).
+
+Listy míry (2), líc − rub (bez prvních řádků; podíl = příspěvek listu k r, součet je +0,326):
+
+| list | dvojlist | rozdíl `i_mean` | rozdíl `ch_share` | rozdíl `n_words` | podíl na r |
+|---|---|---|---|---|---|
+| f75 | M1 | −0,125 | +0,073 | +167 | −0,030 |
+| f84 | M1 | −0,003 | +0,046 | −38 | −0,000 |
+| f76 | M2 | −0,566 | −0,032 | +174 | +0,059 |
+| f83 | M2 | +0,007 | +0,057 | +68 | +0,001 |
+| f77 | M3 | −0,011 | +0,007 | +3 | −0,000 |
+| f82 | M3 | +0,381 | +0,077 | +2 | +0,097 |
+| f78 | M4 | −0,036 | +0,172 | −3 | −0,021 |
+| f81 | M4 | −0,156 | −0,019 | −37 | +0,010 |
+| f79 | M5 | +0,170 | +0,061 | +20 | +0,034 |
+| f80 | M5 | −0,046 | −0,011 | +82 | +0,002 |
+| f103 | T1 | +0,000 | −0,028 | +22 | −0,000 |
+| f104 | T2 | +0,041 | −0,059 | −13 | −0,008 |
+| f115 | T2 | +0,171 | +0,051 | +38 | +0,029 |
+| f105 | T3 | +0,109 | +0,047 | −34 | +0,017 |
+| f114 | T3 | +0,046 | +0,066 | +61 | +0,010 |
+| f106 | T4 | +0,008 | +0,072 | −3 | +0,002 |
+| f113 | T4 | −0,010 | −0,090 | +25 | +0,003 |
+| f107 | T5 | +0,141 | +0,027 | +32 | +0,012 |
+| f112 | T5 | −0,167 | −0,029 | +1 | +0,016 |
+| f108 | T6 | +0,113 | +0,227 | −162 | +0,084 |
+| f111 | T6 | +0,244 | +0,011 | +75 | +0,009 |
+
+Stejné znaménko obou rozdílů má 15 z 21 listů. Nesou to f82 (+0,097), f108 (+0,084) a f76 (+0,059), dohromady +0,240 z +0,326. **f108:** rub má o 162 slov víc než líc a zároveň nižší `ch` (o 0,227, největší rozdíl `ch` ze všech listů) i nižší `i` (o 0,113); je to tatáž dlouhá stránka f108v, která nese zrcadlo a hustotu složky T. Bez f108 (dodatečně): r +0,312, p 0,0276 (20 listů); sám tedy výsledek nedělá. U f76 jde s delší stránkou nižší `i` (−0,566 při +174 slovech), u f75 a f78 jdou rozdíly proti sobě.
+
+**Předpověď proti výsledku.** Sedí „vazba zčásti zůstane“ a „nerozhodnuto“; (2) vyšlo v pásmu (+0,326, p 0,012), (1) slabší než čekáno (+0,247, p 0,077 místo p < 0,05).
+
+**Co to mění na bodu 7 výš.** Věta „nejpevnější číslo pokusu a dvojlist k němu není potřeba“ neplatí v té síle: korelace +0,633 je z větší části tentýž oblouk složky jako zrcadlo. Samostatná vazba stránek je nejvýš poloviční a nerozhodnutá.
+
 ## Pokračování B: `k_share` po dvojlistech, dvě nuly
 
 ### Registrace (2. 12. 2026 02:03 CET, před prvním číslem pod kruhovou nulou)
@@ -171,3 +221,26 @@ Statistika jako v hlavním testu (bez prvních řádků; se všemi vedle), dvě 
 **Kontrola** na slovech složek rozdaných mezi stránky složky, 20 losů, A a B zvlášť: nic zasazeného; paměť sousedních listů bez dvojlistu (náhodná procházka po listech, krok 1 sd skutečných listů složky, `t` ↔ `k`); nastavení na dvojlist ±2 sd. Zkouška bez rukopisu: A nic 0 z 20, procházka 0 z 20, dvojlist 16 z 20 pod kruhovou nulou (pod rozdanými listy 20 z 20); B nic 0 a procházka 0 z 20 (při p < 0,05: 1 a 0), dvojlist pod kruhovou nulou při p < 0,05 15 z 20, při p < 0,01 nutně 0. Procházka nehlásí ani pod nulou s rozdanými listy (0 z 20 v A i B): prostá paměť sousedů falešné zrcadlo nedělá ani tam.
 
 **Předpověď.** B pod kruhovou nulou p < 0,01 nedosáhne. A: kruhové p mezi 0,01 a 0,1, tedy „nerozhodnuto“ s příklonem k sousedství, protože v M stálo zrcadlo `k_share` na sousedícím dvojlistu.
+
+### Výsledek B (2. 12. 2026 02:04 CET; registrace `509ecf01…`, 01:03:21 UTC; [bifolio_k_share_run.txt](bifolio_k_share_run.txt))
+
+**Verdikt: nerozhodnuto v A; v B nerozhodnutelné touhle nulou.** Kontrola prošla (čísla v registraci výš, běh je zopakoval).
+
+| skupina | r | p, listy rozdané | p, posun v kruhu | nejmenší dosažitelné |
+|---|---|---|---|---|
+| A, ruka 1, `k_share` (17 dvojlistů, 5 složek) | +0,418 | 0,0061 | 0,0301 | 0,0023 |
+| A, se všemi řádky | +0,515 | 0,0021 | 0,0139 | 0,0023 |
+| B, M + T, `k_share` (11 dvojlistů) | +0,596 | 0,0045 | 0,0333 | 0,0333 |
+| B, se všemi řádky | +0,506 | 0,0037 | 0,0333 | 0,0333 |
+| složka M | +0,343 | 0,1256 | 0,2000 | 0,2000 |
+| složka T | +0,807 | 0,0103 | 0,1667 | 0,1667 |
+
+V A kruhová nula p < 0,01 dát mohla a nedala (0,0301; 13 z 432 kombinací posunů je aspoň tak dobrých), ale není ani nad 0,1: „nerozhodnuto“. V B je skutečné párování nejlepší ze všech 30 kombinací (v M nejlepší z 5, v T ze 6), víc ta nula říct neumí. Totéž vedle pro `ch_share` v B (r +0,764, kruhové p 0,0333 = nejmenší) a `i_mean` (0,0667, druhé nejlepší ze 30); v A `i_mean` 0,0301, `n_words` 0,0278, `ch_share` 0,5046, `e_mean` 0,1250.
+
+„Sousedství, ne dvojlist“ to není: podobnost sousedních listů v `k_share` je malá (uvnitř složek r +0,130, +0,128, +0,432, −0,686, −0,099 v A; +0,048 v M, +0,199 v T) a zasazená paměť sousedů zrcadlo nedělá pod žádnou z obou nul (0 z 20).
+
+`k_share` po listech v pořadí knihy: složka A 0,731 0,550 0,652 0,360 | 0,314 0,581 0,554 0,592; složka C 0,698 0,788 0,426 0,283 | 0,409 0,650 0,706 0,642; složka T 0,633 0,660 0,554 0,684 0,735 0,792 | 0,723 0,689 0,699 0,514 0,670 0,692. Ve složkách A a C je `k` nízko uprostřed složky (0,28 až 0,43 proti 0,55 až 0,79 na krajích), v T naopak vysoko uprostřed a propad na f105 a f114 (0,554 a 0,514, dvojlist 3). Zase průběh přes složku souměrný kolem středu, tentokrát i v jazyce A.
+
+**Předpověď proti výsledku.** Sedí: B p < 0,01 nedosáhlo, A mezi 0,01 a 0,1. Nesedí příklon k sousedství: sousední listy si podobné nejsou.
+
+**Společná mez A i B.** Souměrný průběh veličiny přes složku a nastavení na arch dávají tutéž statistiku; s dnešní vazbou je rozliší jen složka, kde pořadí listů a složení archů nejdou spolu (přeházená nebo špatně svázaná), a tu jsem nehledala.

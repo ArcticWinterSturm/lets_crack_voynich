@@ -1,0 +1,198 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+CONTROL box.control 0.1: bifolio_page_link
+registered 2026-12-02T01:01:22Z before any measurement; rule sha256 212a264038c5271160fc367310729dc10b47916a6d44446bc065eea751d91804
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "4ac9c03c557fcbebbce6f6c017436f1808b01bf390dabbeb41038a89777ae781",
+ "name": "bifolio_page_link",
+ "plant": null,
+ "rule": {
+  "changes": "a run of the controls alone came before this registration (the strengths as they stand, chosen once: the\njoint plant gives a median correlation over pages of +0.645); no manuscript number of these measures was seen.",
+  "checks": [
+   {
+    "candidates": "words dealt",
+    "condition": "setting > 0.5",
+    "name": "no link",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "arc",
+    "condition": "setting > 0.5",
+    "name": "arc, not setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "arc",
+    "condition": "p0 < 0.01",
+    "name": "arc, original",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "joint",
+    "condition": "setting > 0.5",
+    "name": "joint",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "arc + joint",
+    "condition": "setting > 0.5",
+    "name": "arc + joint",
+    "summary": "at least 0.8"
+   }
+  ],
+  "holds": "setting > 0.5",
+  "power": null,
+  "prediction": "Written before any number of these measures on the manuscript (known from the first run: the mirror, the leaf table\nand the page correlation +0.633, +0.681 in M and +0.648 in T, T without its four long pages +0.518):\nI expect the link to stay in part: (1) r about +0.3 to +0.5 with p < 0.05, (2) r about +0.3 to +0.4 with p between\n0.01 and 0.1, (3) p under 0.05. The arc explains a part of +0.633, not all of it; by the rule that is most likely\n\"undecided\", \"setting\" if (1) comes under 0.01. f108 (recto ch 0.882, verso 0.655) should be among the leaves that\ncarry (2) if its i goes the same way (1.633 against 1.519: it does).",
+  "show": [
+   "r0",
+   "p0",
+   "r1",
+   "p1",
+   "r2",
+   "p2",
+   "p3",
+   "setting",
+   "arc"
+  ]
+ },
+ "script": "bifolio_page_link.py",
+ "script sha256": "6025ebf85796e8f2b79c2985b67e1987f69a24c374c13ddb40187d16453061d1",
+ "seed": 2026120202,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Written before any number of these measures on the manuscript (known from the first run: the mirror, the leaf table
+  and the page correlation +0.633, +0.681 in M and +0.648 in T, T without its four long pages +0.518):
+  I expect the link to stay in part: (1) r about +0.3 to +0.5 with p < 0.05, (2) r about +0.3 to +0.4 with p between
+  0.01 and 0.1, (3) p under 0.05. The arc explains a part of +0.633, not all of it; by the rule that is most likely
+  "undecided", "setting" if (1) comes under 0.01. f108 (recto ch 0.882, verso 0.655) should be among the leaves that
+  carry (2) if its i goes the same way (1.633 against 1.519: it does).
+changes of the tool after an earlier look (known before this run):
+  a run of the controls alone came before this registration (the strengths as they stand, chosen once: the
+  joint plant gives a median correlation over pages of +0.645); no manuscript number of these measures was seen.
+
+CONTROL on the words of M and T dealt among the pages of their quire
+  words dealt   median r0 -0.012  (0) p < 0.01:  0; (1) r -0.070 p < 0.01:  0; (2) r -0.108 p < 0.01:  0, p < 0.05:  1; (3) p < 0.05:  1; says setting  0, says arc 15  of 20
+  arc           median r0 +0.716  (0) p < 0.01: 20; (1) r +0.107 p < 0.01:  0; (2) r +0.183 p < 0.01:  1, p < 0.05:  2; (3) p < 0.05: 20; says setting  1, says arc 14  of 20
+  joint         median r0 +0.645  (0) p < 0.01: 20; (1) r +0.619 p < 0.01: 20; (2) r +0.645 p < 0.01: 15, p < 0.05: 19; (3) p < 0.05: 20; says setting 19, says arc  0  of 20
+  joint, half   median r0 +0.297  (0) p < 0.01:  6; (1) r +0.302 p < 0.01:  4; (2) r +0.329 p < 0.01:  3, p < 0.05:  8; (3) p < 0.05: 11; says setting  4, says arc  7  of 20
+  arc + joint   median r0 +0.881  (0) p < 0.01: 20; (1) r +0.626 p < 0.01: 18; (2) r +0.619 p < 0.01: 13, p < 0.05: 18; (3) p < 0.05: 20; says setting 18, says arc  0  of 20
+
+MANUSCRIPT
+
+==============================================================================================================
+CONTROL TABLE (bifolio_page_link): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                         r0                         p0                         r1                         p1                         r2                         p2                         p3                    setting                        arc
+  words dealt                     20   -0.0121 [-0.3901 0.3633]     0.5338 [0.0208 0.9930]   -0.0703 [-0.2980 0.3458]     0.6550 [0.0308 0.9278]   -0.1079 [-0.2817 0.4648]     0.6809 [0.0164 0.9007]      0.5065 [0.0174 1.000]     0.0000 [0.0000 0.0000]       1.000 [0.0000 1.000]
+  arc                             20     0.7157 [0.6119 0.8242]     0.0001 [0.0001 0.0001]    0.1070 [-0.2891 0.4315]     0.2757 [0.0114 0.9693]    0.1830 [-0.3129 0.5626]     0.2144 [0.0001 0.9727]     0.0043 [0.0022 0.0217]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  joint                           20     0.6448 [0.4291 0.7792]     0.0001 [0.0001 0.0026]     0.6194 [0.4646 0.7856]     0.0002 [0.0001 0.0041]     0.6455 [0.3923 0.8674]     0.0040 [0.0001 0.0600]     0.0022 [0.0022 0.0043]       1.000 [0.0000 1.000]     0.0000 [0.0000 0.0000]
+  joint, half                     20    0.2968 [-0.0356 0.5301]     0.0269 [0.0001 0.5928]    0.3018 [-0.0866 0.5322]     0.0426 [0.0004 0.6807]    0.3292 [-0.0718 0.6956]     0.0721 [0.0028 0.6420]     0.0326 [0.0022 0.5957]      0.0000 [0.0000 1.000]      0.0000 [0.0000 1.000]
+  arc + joint                     20     0.8812 [0.7918 0.9222]     0.0001 [0.0001 0.0001]     0.6263 [0.3735 0.8311]     0.0004 [0.0001 0.0189]     0.6194 [0.1695 0.8779]     0.0031 [0.0002 0.1785]     0.0022 [0.0022 0.0022]       1.000 [0.0000 1.000]     0.0000 [0.0000 0.0000]
+  M + T | no first line            1                     0.6325                     0.0001                     0.2467                     0.0770                     0.3258                     0.0121                     0.0022                     0.0000                     0.0000
+  M | no first line (beside)       1                     0.6806                     0.0003                     0.3938                     0.0525                     0.2761                     0.1316                     0.0500                     0.0000                     0.0000
+  T | no first line (beside)       1                     0.6479                     0.0012                     0.1072                     0.3824                     0.4618                     0.0044                     0.0435                      1.000                     0.0000
+  T without its 4 long pages | no first line (beside)     1                    -0.0195                     0.5371                    -0.0674                     0.5583                     0.4874                     0.0175                     0.5625                     0.0000                     0.0000
+  M | all lines (beside)           1                     0.6517                     0.0013                     0.3837                     0.0469                     0.3098                     0.1051                     0.0500                     0.0000                     0.0000
+  T | all lines (beside)           1                     0.5911                     0.0027                     0.0059                     0.5235                     0.2030                     0.1746                     0.0435                     0.0000                      1.000
+  T without its 4 long pages | all lines (beside)     1                    -0.0615                     0.5937                    -0.1006                     0.6291                     0.1748                     0.2963                     0.6875                     0.0000                      1.000
+  M + T | all lines (beside)       1                     0.5729                     0.0001                     0.1737                     0.1525                     0.2309                     0.0453                     0.0022                     0.0000                     0.0000
+
+CHECKS (fixed in the registration)
+  no link    setting > 0.5 over words dealt (at most 0.1): 0 of 20 satisfy it  -> pass
+  arc, not setting setting > 0.5 over arc (at most 0.1): 1 of 20 satisfy it  -> pass
+  arc, original p0 < 0.01 over arc (at least 0.9): 20 of 20 satisfy it  -> pass
+  joint      setting > 0.5 over joint (at least 0.8): 19 of 20 satisfy it  -> pass
+  arc + joint setting > 0.5 over arc + joint (at least 0.8): 18 of 20 satisfy it  -> pass
+
+VERDICT (rule: setting > 0.5 per unit)
+  M + T | no first line value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 212a264038c5271160fc367310729dc10b47916a6d44446bc065eea751d91804, registered 2026-12-02T01:01:22Z; 108 rows, 23 s
+
+EVERY ROW OF THE MANUSCRIPT (p one sided)
+  M + T | no first line  <- decides
+    (0) pages in the quire, pages dealt      r +0.633  p 0.0001  (43 pages)
+    (1) residuals after the bifolium mean     r +0.247  p 0.0770
+    (2) recto - verso, signs flipped (MAIN)   r +0.326  p 0.0121  (21 leaves); Pearson, leaves dealt r +0.374 p 0.0295
+    (3) pages in the quire, circular shifts   r +0.633  p 0.0022  (460 combinations of shifts, least p 0.0022)
+    by the rule: undecided
+  M | no first line
+    (0) pages in the quire, pages dealt      r +0.681  p 0.0003  (20 pages)
+    (1) residuals after the bifolium mean     r +0.394  p 0.0525
+    (2) recto - verso, signs flipped (MAIN)   r +0.276  p 0.1316  (10 leaves); Pearson, leaves dealt r +0.477 p 0.0714
+    (3) pages in the quire, circular shifts   r +0.681  p 0.0500  (20 combinations of shifts, least p 0.0500)
+    by the rule: undecided
+  T | no first line
+    (0) pages in the quire, pages dealt      r +0.648  p 0.0012  (23 pages)
+    (1) residuals after the bifolium mean     r +0.107  p 0.3824
+    (2) recto - verso, signs flipped (MAIN)   r +0.462  p 0.0044  (11 leaves); Pearson, leaves dealt r +0.369 p 0.1293
+    (3) pages in the quire, circular shifts   r +0.648  p 0.0435  (23 combinations of shifts, least p 0.0435)
+    by the rule: setting of the page
+  T without its 4 long pages | no first line
+    (0) pages in the quire, pages dealt      r -0.019  p 0.5371  (16 pages)
+    (1) residuals after the bifolium mean     r -0.067  p 0.5583
+    (2) recto - verso, signs flipped (MAIN)   r +0.487  p 0.0175  (8 leaves); Pearson, leaves dealt r +0.461 p 0.1470
+    (3) pages in the quire, circular shifts   r -0.019  p 0.5625  (16 combinations of shifts, least p 0.0625)
+    by the rule: undecided
+  M | all lines
+    (0) pages in the quire, pages dealt      r +0.652  p 0.0013  (20 pages)
+    (1) residuals after the bifolium mean     r +0.384  p 0.0469
+    (2) recto - verso, signs flipped (MAIN)   r +0.310  p 0.1051  (10 leaves); Pearson, leaves dealt r +0.440 p 0.1026
+    (3) pages in the quire, circular shifts   r +0.652  p 0.0500  (20 combinations of shifts, least p 0.0500)
+    by the rule: undecided
+  T | all lines
+    (0) pages in the quire, pages dealt      r +0.591  p 0.0027  (23 pages)
+    (1) residuals after the bifolium mean     r +0.006  p 0.5235
+    (2) recto - verso, signs flipped (MAIN)   r +0.203  p 0.1746  (11 leaves); Pearson, leaves dealt r +0.114 p 0.3725
+    (3) pages in the quire, circular shifts   r +0.591  p 0.0435  (23 combinations of shifts, least p 0.0435)
+    by the rule: arc of the quire
+  T without its 4 long pages | all lines
+    (0) pages in the quire, pages dealt      r -0.061  p 0.5937  (16 pages)
+    (1) residuals after the bifolium mean     r -0.101  p 0.6291
+    (2) recto - verso, signs flipped (MAIN)   r +0.175  p 0.2963  (8 leaves); Pearson, leaves dealt r +0.183 p 0.3279
+    (3) pages in the quire, circular shifts   r -0.061  p 0.6875  (16 combinations of shifts, least p 0.0625)
+    by the rule: arc of the quire
+  M + T | all lines
+    (0) pages in the quire, pages dealt      r +0.573  p 0.0001  (43 pages)
+    (1) residuals after the bifolium mean     r +0.174  p 0.1525
+    (2) recto - verso, signs flipped (MAIN)   r +0.231  p 0.0453  (21 leaves); Pearson, leaves dealt r +0.237 p 0.1022
+    (3) pages in the quire, circular shifts   r +0.573  p 0.0022  (460 combinations of shifts, least p 0.0022)
+    by the rule: undecided
+
+LEAVES of (2): recto - verso (first lines left out); share = the leaf's part of r (2), they sum to r
+  leaf    bif  d i_mean  d ch_share  d n_words  share of r
+  f75      M1    -0.125      +0.073       +167      -0.030
+  f84      M1    -0.003      +0.046        -38      -0.000
+  f76      M2    -0.566      -0.032       +174      +0.059
+  f83      M2    +0.007      +0.057        +68      +0.001
+  f77      M3    -0.011      +0.007         +3      -0.000
+  f82      M3    +0.381      +0.077         +2      +0.097
+  f78      M4    -0.036      +0.172         -3      -0.021
+  f81      M4    -0.156      -0.019        -37      +0.010
+  f79      M5    +0.170      +0.061        +20      +0.034
+  f80      M5    -0.046      -0.011        +82      +0.002
+  f103     T1    +0.000      -0.028        +22      -0.000
+  f104     T2    +0.041      -0.059        -13      -0.008
+  f115     T2    +0.171      +0.051        +38      +0.029
+  f105     T3    +0.109      +0.047        -34      +0.017
+  f114     T3    +0.046      +0.066        +61      +0.010
+  f106     T4    +0.008      +0.072         -3      +0.002
+  f113     T4    -0.010      -0.090        +25      +0.003
+  f107     T5    +0.141      +0.027        +32      +0.012
+  f112     T5    -0.167      -0.029         +1      +0.016
+  f108     T6    +0.113      +0.227       -162      +0.084
+  f111     T6    +0.244      +0.011        +75      +0.009
+  leaves where both differences have the same sign: 15 of 21
+  (2) without f108 (post hoc): r +0.312 p 0.0276 (20 leaves)
