@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 2. 12. 2026
+
+- 01:59 · **Ve složkách 13 a 20 mají protější listy téhož dvojlistu podobnější podíl `ch` proti `sh` než jiné listy složky; slabé, od polohy ve složce to nejde odlišit.** r +0,764 na 11 dvojlistech (p 0,0007), počet `i` těsně ne (p 0,0103), počet `e` ne. Nesou to vnější dvojlist a dvojlist s dnes sousedícími listy, bez nich +0,160. Jsou to tytéž dvě složky, kde to druhé čtení našlo; jen přepis ZL. První registrace neprošla na síle, opraveno před měřením rukopisu. → `data/results/2026-12-02_bifolio_i_bench/`, FAKTA I408
+
 ## 30. 11. 2026
 
 - 19:34 · **Okraj f66r není vzorek slov těla stránky ani popisků; proti nápisům prstence 1 nerozhodnuto.** Žádný z patnácti nápisů nemá `ch`, `sh` ani lavici a žádný nekončí `dy`; z těla f66r by patnáct slov dalo nulu méně než jednou z deseti tisíc. Od textu se liší stejným směrem jako prstenec 1, ale `qo-` má čtyřikrát a prstenec jednou. Popis, rysy vybrané po prohlédnutí. → `data/results/2026-11-30_wheel_second_reading/`, FAKTA I407
