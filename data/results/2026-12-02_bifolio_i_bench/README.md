@@ -138,7 +138,7 @@ V obou složkách je `ch_share` nízko na vnějším dvojlistu (M 0,46 a 0,54 pr
 
 ## Pokračování A: vazba `i_mean` ~ `ch_share` po odečtení polohy ve složce
 
-### Registrace (2. 12. 2026 02:07 CET, před prvním číslem těchto měr z rukopisu)
+### Registrace (2. 12. 2026 02:01 CET, před prvním číslem těchto měr z rukopisu)
 
 Výhrada k bodu 7: obě veličiny jdou obloukem přes složku (nízko na kraji a ve středu), takže korelace po stránkách (+0,633) může být zrcadlo podruhé. Skript `workbench/b0/2026-12-02_dvojlist/bifolio_page_link.py`, statistiky v `bifolio_position.py`. Z rukopisu znám jen čísla výš (včetně tabulky listů po listech, ne po stranách: rozdíly líc − rub jsem nepočítala, hodnoty po stranách jsou ale ve výpisu prvního běhu a u f108 jsem je viděla).
 
@@ -155,3 +155,19 @@ Složky M a T, bez prvních řádků odstavců (se všemi řádky vedle), každ�
 Zkouška kontroly bez rukopisu (síly zvolené jednou, neladěné): bez vazby „nastavení“ 0 z 20; oblouk: (0) hlásí 20 z 20, „nastavení“ 1 z 20 (říká „oblouk“ 14 z 20); společné nastavení (medián r po stránkách +0,645): „nastavení“ 19 z 20, z toho samotné (2) p < 0,01 jen 15 z 20; nad obloukem 18 z 20 ((2) samo 13 z 20). Poloviční síla (r kolem 0,3): 4 z 20. **Mez předem:** (2) na 21 listech vidí společné nastavení o síle r 0,6 ve dvou třetinách až třech čtvrtinách losů, s (1) dohromady v devíti z deseti; vazbu o síle r 0,3 test nevidí. Nula (3) oblouk neodstraní (na zasazeném oblouku hlásí 20 z 20 při p < 0,05), sama tedy nic nerozhoduje.
 
 **Předpověď.** Vazba zčásti zůstane: (1) r +0,3 až +0,5 s p < 0,05, (2) r +0,3 až +0,4 s p mezi 0,01 a 0,1, (3) p pod 0,05. Podle pravidla nejspíš „nerozhodnuto“, „nastavení“, pokud (1) vyjde pod 0,01. f108 (líc `ch` 0,882, rub 0,655; `i` 1,633 proti 1,519) bude mezi listy, které (2) nesou.
+
+## Pokračování B: `k_share` po dvojlistech, dvě nuly
+
+### Registrace (2. 12. 2026 02:03 CET, před prvním číslem pod kruhovou nulou)
+
+První běh našel nečekaně zrcadlo `k_share` v A (ruka 1, 17 dvojlistů v 5 složkách, p 0,0059) i v B (M + T, p 0,0051) proti listům rozdaným ve složce. Ta nula nedrží, co je známé: sousední stránky jsou si v `k`/`t` podobné (I202) a vnitřní dvojlist jsou dva sousední listy. Skript `workbench/b0/2026-12-02_dvojlist/bifolio_k_share.py`.
+
+Statistika jako v hlavním testu (bez prvních řádků; se všemi vedle), dvě nuly vedle sebe: listy rozdané ve složce (10 000 losů) a **posun v kruhu** po pořadí listů složky, všechny kombinace posunů složek, přesně. Složka s L listy dá jen L / 2 různých párování (posun o L / 2 vrátí tytéž páry):
+- **A:** složky A (8 listů, 4 párování), B (6, 3), C (8, 4), D (6, 3; dvojlist 2 je v jazyce B, kruh jde přes zbylé listy), G (6, 3): 432 různých kombinací, nejmenší dosažitelné p 0,0023;
+- **B:** M (10 listů, 5 párování), T (12, 6): 30 kombinací, **nejmenší dosažitelné p 0,0333**. Pod kruhovou nulou tedy B p < 0,01 dát nemůže, ať je v datech cokoli.
+
+**Verdikt předem:** „dvojlist“, když p pod kruhovou nulou < 0,01; „sousedství, ne dvojlist“, když je > 0,1 a přitom nula s rozdanými listy dala < 0,01; jinak „nerozhodnuto“. Pro B je „dvojlist“ nedosažitelný.
+
+**Kontrola** na slovech složek rozdaných mezi stránky složky, 20 losů, A a B zvlášť: nic zasazeného; paměť sousedních listů bez dvojlistu (náhodná procházka po listech, krok 1 sd skutečných listů složky, `t` ↔ `k`); nastavení na dvojlist ±2 sd. Zkouška bez rukopisu: A nic 0 z 20, procházka 0 z 20, dvojlist 16 z 20 pod kruhovou nulou (pod rozdanými listy 20 z 20); B nic 0 a procházka 0 z 20 (při p < 0,05: 1 a 0), dvojlist pod kruhovou nulou při p < 0,05 15 z 20, při p < 0,01 nutně 0. Procházka nehlásí ani pod nulou s rozdanými listy (0 z 20 v A i B): prostá paměť sousedů falešné zrcadlo nedělá ani tam.
+
+**Předpověď.** B pod kruhovou nulou p < 0,01 nedosáhne. A: kruhové p mezi 0,01 a 0,1, tedy „nerozhodnuto“ s příklonem k sousedství, protože v M stálo zrcadlo `k_share` na sousedícím dvojlistu.
