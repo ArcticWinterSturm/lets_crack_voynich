@@ -1,0 +1,270 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+inserted_show: word[body|o] = a word ending on a run of e + o + dy, word[body|-] = on a run of e + dy; body = the stem N4 of the word without that o. P = the first line of a paragraph.
+
+== f66r, his reading from paper (box.sources.f66r.lines('paper')), line .50 to the end
+  P f66r.50    pdaiin oteedy[t y|-] opchedy[p ch y|-] chap chefchy shddy ypches cholpchd okedals   | -eody:-edy 0:2, bodies with the o 0
+    f66r.51    sair shekey qokeedar okal okedy[k y|-] qokeedy[k y|-] qokal okedy[k y|-] qokshd   | -eody:-edy 0:3, bodies with the o 0
+    f66r.52    ykshedy[k sh y|-] chady cthdy qokees cheeo okchody chekeey chedy[ch y|-] chckhy   | -eody:-edy 0:2, bodies with the o 0
+    f66r.53    shdy qotedy[t y|-] chdy chedy[ch y|-] qotedal chcpheor ykady dar qotey kolar   | -eody:-edy 0:2, bodies with the o 0
+    f66r.54    qokeeody[k y|o] qokeody[k y|o] qokeody[k y|o] qokar sheky qokeeody[k y|o] okedy[k y|-] kodary   | -eody:-edy 4:1, bodies with the o 1
+    f66r.55    ykeeody[k y|o] choekeey okeody[k y|o] chekeody[ch e k y|o] qokeey dyky chctho rotaiin   | -eody:-edy 3:0, bodies with the o 2
+    f66r.56    dsheol okaiin sheodaiin   | -eody:-edy 0:0, bodies with the o 0
+  P f66r.57    tocpheey dol kaody qokeody[k y|o] qokshy qopaiin dair yko das okyd   | -eody:-edy 1:0, bodies with the o 1
+    f66r.58    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol   | -eody:-edy 0:0, bodies with the o 0
+    f66r.59    qocheky shcthy dalal shedy[sh y|-] chetar sheod shokaiir chckhey dard   | -eody:-edy 0:1, bodies with the o 0
+    f66r.60    shor sheodal sholdy qokchedy[k ch y|-] qopchy qoty chedaiir chees kardy   | -eody:-edy 0:1, bodies with the o 0
+    f66r.61    qokchey qokaiir cheky daly daiin dalshedy[d al sh y|-] chedy[ch y|-] lkarol okedy[k y|-]   | -eody:-edy 0:3, bodies with the o 0
+    f66r.62    ol cheeky daiir chky axor akar sh y daiin   | -eody:-edy 0:0, bodies with the o 0
+  P f66r.63    pchof sholfosdaiin qotar otalor fchedys chedy[ch y|-] dar odair ofaram   | -eody:-edy 0:1, bodies with the o 0
+    f66r.64    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal   | -eody:-edy 0:0, bodies with the o 0
+    f66r.65    dorshedy[d o r sh y|-] okar shedy[sh y|-] kcheody[k ch y|o] chxar daly fchdar cheor aly ry   | -eody:-edy 1:2, bodies with the o 1
+    f66r.66    shor shckheody[sh ckh y|o] dal shedy[sh y|-] qokor al shes   | -eody:-edy 1:1, bodies with the o 1
+  P f66r.67    psheody[p sh y|o] cfhol shofol okeody[k y|o] qokaldy ytarody shedy[sh y|-] shedy[sh y|-] dair   | -eody:-edy 2:2, bodies with the o 2
+    f66r.68    sair ol daiin daiin dal dol cheody[ch y|o] dairaly dairal dolarshydor   | -eody:-edy 1:0, bodies with the o 1
+    f66r.69    tosheo qokaldy oky ol kcheeky qoky dary okees oly   | -eody:-edy 0:0, bodies with the o 0
+  P f66r.70    todeeey keody[k y|o] chdy keody[k y|o] shedy[sh y|-] shekeefy chdy sheol shol kedy[k y|-] daly   | -eody:-edy 2:2, bodies with the o 1
+    f66r.71    raiir cheol kal sheody[sh y|o] chcthedy[ch cth y|-] dal shol qokeody[k y|o] chody kechody   | -eody:-edy 2:1, bodies with the o 2
+    f66r.72    sshedy[s sh y|-] oteedy[t y|-] ykeeody[k y|o] sheocthy ol ld lshedy[l sh y|-] chokeey chekey chey   | -eody:-edy 1:3, bodies with the o 1
+    f66r.73    ysheeod qoteeod qotol qoky chckhedy[ch ckh y|-] shey dcheol cheky cheo dor   | -eody:-edy 0:1, bodies with the o 0
+    f66r.74    ydaiin shedy[sh y|-] otchedy[t ch y|-] oteochey tolchedy[t o l ch y|-] lsheody[l sh y|o] qoky daiin otam   | -eody:-edy 1:3, bodies with the o 1
+    f66r.75    tcheo sheor oteody[t y|o] lpchees ol ar alkey otey ltsholy shecthy rol   | -eody:-edy 1:0, bodies with the o 1
+    f66r.76    daiin sheol qocthedy[q o cth y|-] qokedy[k y|-] lchey qokaly shcthy qotal otchdy   | -eody:-edy 0:2, bodies with the o 0
+    f66r.77    qokey ar olkeol qokal cheoky ykchdy chody sheody[sh y|o] qoky ldy   | -eody:-edy 1:0, bodies with the o 1
+    f66r.78    dor aiin sheeol lshedy[l sh y|-] lchedy[l ch y|-] cheedy[ch y|-] shekol dalol lodaiin   | -eody:-edy 0:3, bodies with the o 0
+    f66r.79    sheol oteey ldaiin okalchedy[k al ch y|-] pchedy[p ch y|-] kody qotchedy[t ch y|-] cphedy[cph y|-]   | -eody:-edy 0:4, bodies with the o 0
+    f66r.80    daiin shey qoteoly raiin sheedy[sh y|-] shcthy lkeol qokol dkar   | -eody:-edy 0:1, bodies with the o 0
+    f66r.81    lchey lkeedy[l k y|-] chety shekaly shckhar   | -eody:-edy 0:1, bodies with the o 0
+
+== the 5 pages of language B with the most words on -eody (f66r is above, from paper)
+
+== f104r (hand 3, box.sources), 22 words on -eody
+  P f104r.1    pchdar chedy[ch y|-] char qopchedy[p ch y|-] ocphedy[o cph y|-] qopchedy[p ch y|-] shedaiin oteeochey qopchedy[p ch y|-] sain   | -eody:-edy 0:5, bodies with the o 0
+    f104r.2    o ar aiin yteeody[t y|o] cheedaiin cheodar s aiin chey tair os aiin chcthedy[ch cth y|-] teedaram   | -eody:-edy 1:1, bodies with the o 1
+    f104r.3    daiir o cthedy[cth y|-] otech ykar otedy[t y|-] otody qoteeor yteeody[t y|o] oteedy[t y|-] aky okal daram   | -eody:-edy 1:3, bodies with the o 1
+    f104r.4    o l sheedy[sh y|-] qokeedy[k y|-] chedal qodaiin qodaiin chry   | -eody:-edy 0:2, bodies with the o 0
+  P f104r.5    kchdal qotaiin qoshedy[sh y|-] ol chl ol chedaiphy al lod pchdair opchdy qod   | -eody:-edy 0:1, bodies with the o 0
+    f104r.6    y cheeody[ch y|o] aiin lkar cheeo dain ockhedy[o ckh y|-] qokeedy[k y|-] qotain otchdy otain chedam   | -eody:-edy 1:2, bodies with the o 1
+    f104r.7    dchodees sheos odaiin otchedy[t ch y|-] qodain shedy[sh y|-] chedy[ch y|-] qodain okar ar okaim   | -eody:-edy 0:3, bodies with the o 0
+    f104r.8    o lsheedy[l sh y|-] lkeedy[l k y|-] lkeody[l k y|o] qokaiin chedal qokar odar qokal okar otar odr   | -eody:-edy 1:2, bodies with the o 1
+    f104r.9    ycheeoy qokecho qokol cheeo dam   | -eody:-edy 0:0, bodies with the o 0
+  P f104r.10   tol chedal cheockay otyd os l air shdy qokchd octheody[o cth y|o] cholfor otalr   | -eody:-edy 1:0, bodies with the o 1
+    f104r.11   otodchy lkeody[l k y|o] qokair otoly shodar cheey okar olkeedy[o l k y|-]   | -eody:-edy 1:1, bodies with the o 1
+  P f104r.12   tshdol qotchedy[t ch y|-] qokoeey qoteode lo sar al octhy qotor opchey qotam   | -eody:-edy 0:1, bodies with the o 0
+    f104r.13   olcheol qodain chokar okcho lkain okar cheody[ch y|o] okeeody[k y|o] qodam chdy   | -eody:-edy 2:0, bodies with the o 2
+    f104r.14   daiin choaiin qokechy qotal cheolor saiin olkeechey otal ol oeeal   | -eody:-edy 0:0, bodies with the o 0
+    f104r.15   sor chodaiin chody okar otolkeechdy okal kaiin cheodaiin   | -eody:-edy 0:0, bodies with the o 0
+  P f104r.16   ocheoithey qoctheody[q o cth y|o] ykeeodey qoepchy opchey qoty sh tey yteedy[t y|-] shody   | -eody:-edy 1:1, bodies with the o 1
+    f104r.17   ykeeshedy[k e sh y|-] olkeeody[o l k y|o] qotey qokar chedy[ch y|-] qokedy[k y|-] oteechy chyteody[ch y t y|o] okar ody   | -eody:-edy 2:3, bodies with the o 2
+    f104r.18   dcheeokeody[d ch e o k y|o] qokain qolar or chockhar otalkshedy[t al k sh y|-]   | -eody:-edy 1:1, bodies with the o 1
+  P f104r.19   toaiin chdar otar shd qotar olkchedy[o l k ch y|-] cheokeey kary opair otor airod lshd   | -eody:-edy 0:1, bodies with the o 0
+    f104r.20   dsheoy qocthey qokchdy qokaiin chol rar cheody[ch y|o] cheeekan ar ain ar alam   | -eody:-edy 1:0, bodies with the o 1
+    f104r.21   dsheedy[d sh y|-] qokaiin chear olkchedy[o l k ch y|-] charaiin   | -eody:-edy 0:2, bodies with the o 0
+  P f104r.22   tshedar chllo rl shed kchedy[k ch y|-] chokor cheedy[ch y|-] opchar cheor chckhey taiin dam   | -eody:-edy 0:2, bodies with the o 0
+    f104r.23   ol sheockhey chol kechdy okeedal lkain chol keeody[k y|o] otchor aiir chol kar alol   | -eody:-edy 1:0, bodies with the o 1
+    f104r.24   daiin char qotal okechol olkeeor olkeeodal lkaiin chal keeedy[k y|-] qokam   | -eody:-edy 0:1, bodies with the o 0
+    f104r.25   sar okair chckhey qodaiin chckhy checkhd l raiin otain ar airam   | -eody:-edy 0:0, bodies with the o 0
+    f104r.26   shar sheey kar sheody[sh y|o]   | -eody:-edy 1:0, bodies with the o 1
+  P f104r.27   pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin   | -eody:-edy 0:0, bodies with the o 0
+    f104r.28   olcheear chedar or aror sheey olkeechy or char cheeo l s or or aiin atam   | -eody:-edy 0:0, bodies with the o 0
+    f104r.29   ysheodaiin shody yteedy[t y|-] cheedar or air cheoltar arodly   | -eody:-edy 0:1, bodies with the o 0
+  P f104r.30   okeeo l keeo dain lkeodaiin qokeeo lkeeeey okeody[k y|o] otechdy opcheof qopaiin   | -eody:-edy 1:0, bodies with the o 1
+    f104r.31   qokeeo aiin okcheey okolchey lcheeey oteey lkechedy[l k e ch y|-] qokaiin chedar cholcham   | -eody:-edy 0:1, bodies with the o 0
+    f104r.32   ysheeody[sh y|o] qocth okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd   | -eody:-edy 1:0, bodies with the o 1
+    f104r.33   okchechy qokcheedy[k ch y|-] okchdal qokal char olkeeey olcheo lkaiin chey raly   | -eody:-edy 0:1, bodies with the o 0
+  P f104r.34   pchol ksheody[k sh y|o] qokeshedy[k e sh y|-] qokal chedy[ch y|-] qokaiin otaiin cheody[ch y|o] qokal taiin cholxy   | -eody:-edy 2:2, bodies with the o 2
+    f104r.35   yshoiin qocheol chedaiin qodal chey chol cheol olaly   | -eody:-edy 0:0, bodies with the o 0
+  P f104r.36   psheody[p sh y|o] qotar chopar qotaly qotsheod qotechy kaiin okar qopchar opam   | -eody:-edy 1:0, bodies with the o 1
+    f104r.37   okaiin cheodal qoaiin okar oraiin okar oteody[t y|o] qokaiin okal qotir   | -eody:-edy 1:0, bodies with the o 1
+    f104r.38   okaiin orcheol qokchol kcheody[k ch y|o] qotchdy   | -eody:-edy 1:0, bodies with the o 1
+  P f104r.39   pcholor ar aiin alkchdy qotal chol qoar aiin qopcheedy[p ch y|-] qotair ofaiino   | -eody:-edy 0:1, bodies with the o 0
+    f104r.40   olkeeos olkaiin oair qcthy oiinol al ly oeear chcthy olched qotaiiin   | -eody:-edy 0:0, bodies with the o 0
+    f104r.41   qoteey qokeor soiir qoty qokl lkaiin yteedy[t y|-] qokain oqockhy dar   | -eody:-edy 0:1, bodies with the o 0
+    f104r.42   y lshedy[l sh y|-] cholkar   | -eody:-edy 0:1, bodies with the o 0
+  P f104r.43   tsheodl qokaiin qokchedy[k ch y|-] ykchdy pchedy[p ch y|-] qokeedy[k y|-] oteey qokain oteo l dal   | -eody:-edy 0:3, bodies with the o 0
+    f104r.44   okcheochy cheey qoeedaiin qokeey ar cheol olkair qokaiin otaiin okam   | -eody:-edy 0:0, bodies with the o 0
+    f104r.45   daiin olcheeo l s aiin otain ar chedy[ch y|-] qokaiin otaiin otaiin   | -eody:-edy 0:1, bodies with the o 0
+
+== f113r (hand 3, box.sources), 20 words on -eody
+  P f113r.1    pches?chy ypcheedy[p ch y|-] fchdy chetar qopchedaiin oteey oty lkchy chodain alar chedy[ch y|-]   | -eody:-edy 0:2, bodies with the o 0
+    f113r.2    dar okeedy[k y|-] oteeody[t y|o] qokedy[k y|-] otchechy okeorl al keeos ched al ar chckhhy ykolairol   | -eody:-edy 1:2, bodies with the o 1
+    f113r.3    shchs oal chs aiin oteeosy   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.4    kcheeos olkeedy[o l k y|-] shoaiin cheeody[ch y|o] qokchedy[k ch y|-] chckhody qokedy[k y|-] qotaly lkar ar al om   | -eody:-edy 1:3, bodies with the o 1
+    f113r.5    ycheeckhy osaiin cheoar qokaiin chekal otar shos aiin chckhy chdo okol chedy[ch y|-] chedy[ch y|-]   | -eody:-edy 0:2, bodies with the o 0
+    f113r.6    sor cheo cheey oteeos aiin otain otal ches aiin alchl sheey kchol okeeo l kaiin ol   | -eody:-edy 0:0, bodies with the o 0
+    f113r.7    chos sheey qokchey sokal okeey char laiin olkain   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.8    pchosos cheoarkeeol qokeey lkchey qokar chos shey qopchy rchsy chykeor otal   | -eody:-edy 0:0, bodies with the o 0
+    f113r.9    dchos aiin oteey qokaiin cho okaiin cheodaiin aky le chody chotaiin   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.10   pcheody[p ch y|o] qokeody[k y|o] cheoar chy kcheeor ety sheody[sh y|o] sheodaiin qoteoar otam otchedy[t ch y|-] qoty   | -eody:-edy 3:1, bodies with the o 3
+    f113r.11   daiin cholchey okecheey chokeo l sheo qoaiin shoo keeeol keody[k y|o] chor chor kal laram   | -eody:-edy 1:0, bodies with the o 1
+    f113r.12   y shoain qoeey qoaiin shol lkeeoar chodaiin otam chos aiin   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.13   polchor cheody[ch y|o] qotedy[t y|-] lkeches l keeol lkcheol lkchedy[l k ch y|-] kotchy lpchedy[l p ch y|-] qopchedy[p ch y|-] ro   | -eody:-edy 1:4, bodies with the o 1
+    f113r.14   ycheo lkchey l chol oiiin qoksheoy qokcheody[k ch y|o] lcheo l kchedy[k ch y|-] chokchy okchdar al   | -eody:-edy 1:1, bodies with the o 1
+    f113r.15   chol chs s aiin chaiiin   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.16   pcheoor olkeedy[o l k y|-] qokeedy[k y|-] shdy qofchedy[p ch y|-] chcfhor chedy[ch y|-] qokeeol por aiin chepchar   | -eody:-edy 0:4, bodies with the o 0
+    f113r.17   dor shar shol qokeey qok chol chedaiin qoky chokain chotar chokar char alom   | -eody:-edy 0:0, bodies with the o 0
+    f113r.18   ycheod cheoaiin chal olkaiin chkaiin cheeey lkeeo aiiin okeedy[k y|-] qokcheey rchedy[r ch y|-]   | -eody:-edy 0:2, bodies with the o 0
+    f113r.19   yhal cheeo rlaiin chckhey cheol   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.20   kshoraiin qokeeoar shoteol lklcheol qokar chdain cphoithy chor aiin ckhydy   | -eody:-edy 0:0, bodies with the o 0
+    f113r.21   oiir shol shedair otchdy shokchy shaiiin shckhey lshor air okeody[k y|o]   | -eody:-edy 1:0, bodies with the o 1
+  P f113r.22   tchoar sheeodaiin chkaiin otchod okchedy[k ch y|-] qokaiin chokain sheor qokchy qopam   | -eody:-edy 0:1, bodies with the o 0
+    f113r.23   ykeoeshy qokaiin chal kiin chckhey lkchey qokal chocthy lkchor lkchedy[l k ch y|-] lkaiin   | -eody:-edy 0:1, bodies with the o 0
+    f113r.24   dair chor chopchey araiin or ral arody   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.25   pchedair shotedy[sh o t y|-] qopchody chfchol kchdaiin chpchshdy rair shedy[sh y|-] qokchey sairy   | -eody:-edy 0:2, bodies with the o 0
+    f113r.26   tol cheshy lkchedy[l k ch y|-] lchod chal char lkeeody[l k y|o] oteeo loaiin okeedy[k y|-]   | -eody:-edy 1:2, bodies with the o 1
+  P f113r.27   tchol chol lsheol shor kcheey y raiin sheol tcheody[t ch y|o] tchey sheoky lpchedy[l p ch y|-] qokam   | -eody:-edy 1:1, bodies with the o 1
+    f113r.28   sar al chal os akchy daiin cheeeo rain otain chol lcholkaiin cheokedy[ch e o k y|-] lodas   | -eody:-edy 0:1, bodies with the o 0
+    f113r.29   y sheeoaiin olkeeol chtchol kcheody[k ch y|o] lkchedy[l k ch y|-] okaiin chal taiin oteedy[t y|-]   | -eody:-edy 1:2, bodies with the o 1
+  P f113r.30   folchear oteol lshedy[l sh y|-] lkshedy[l k sh y|-] sheeeky otar qchar tar shkchedy[sh k ch y|-] qokchd opy   | -eody:-edy 0:3, bodies with the o 0
+    f113r.31   ytaiin okaiin chear ckhar shal shckhy okain o khar chor cky chokain qoky   | -eody:-edy 0:0, bodies with the o 0
+    f113r.32   shodaiin shkaiin chcthal okshedy[k sh y|-] otal okaiin cphoal otain okaiin chedy[ch y|-] qotal   | -eody:-edy 0:2, bodies with the o 0
+    f113r.33   ykeeor chear okain chear chockhy   | -eody:-edy 0:0, bodies with the o 0
+  P f113r.34   palshsar lshdaiin otshsaiin shocfhy qopchear shkair qopchdy qoteedy[t y|-] rchedy[r ch y|-] ldy   | -eody:-edy 0:2, bodies with the o 0
+    f113r.35   y sh s sheeo lkeeos aiin qokeees okchedy[k ch y|-] qotaiin otar okar ockhy rchdy qosain   | -eody:-edy 0:1, bodies with the o 0
+    f113r.36   dcheey sheody[sh y|o] shedain   | -eody:-edy 1:0, bodies with the o 1
+  P f113r.37   tshedy[t sh y|-] qokaiin shedar sheocphy okchdy pcheody[p ch y|o] opchear opchedy[p ch y|-] lfchedy[l p ch y|-] otal   | -eody:-edy 1:3, bodies with the o 1
+    f113r.38   daiin sheor qoteey daiin okchedy[k ch y|-] sheos aiin   | -eody:-edy 0:1, bodies with the o 0
+  P f113r.39   pcheockhy l kchey qofsheeey lkeody[l k y|o] kcheodaiin por shed qopoeey pokeey rair aly   | -eody:-edy 1:0, bodies with the o 1
+    f113r.40   tarar cheey cheokeol chcheey cthes aiin ctheey ctharad shee qo tchey taram   | -eody:-edy 0:0, bodies with the o 0
+    f113r.41   dsheo oin okaiin cheey taiin lkeechey okain sheey qoees okeeody[k y|o]   | -eody:-edy 1:0, bodies with the o 1
+  P f113r.42   pcheodaiin sholkeechy ar alkar otchedy[t ch y|-] cheol tcheor qokchedy[k ch y|-] pchor aral   | -eody:-edy 0:2, bodies with the o 0
+    f113r.43   ykcheor sheeod lkar ar al s aiin cheeey ol chedy[ch y|-] lchey lkar am chedam   | -eody:-edy 0:1, bodies with the o 0
+    f113r.44   cheeky lkedy[l k y|-] chedy[ch y|-] lkaiin   | -eody:-edy 0:2, bodies with the o 0
+  P f113r.45   tchodairos or chey qotaiin opchey chtaiir shedy[sh y|-] qotor sheol qotody tedy[t y|-]   | -eody:-edy 0:2, bodies with the o 0
+    f113r.46   oaiin cheokeeas lkaiin chkal kar cheeody[ch y|o] qokeeody[k y|o] qokeey chos araiinol   | -eody:-edy 2:0, bodies with the o 2
+    f113r.47   y sheol keechey cholkeedy[ch o l k y|-] qokaiin chedal l kches ar okain qokaiin oram   | -eody:-edy 0:1, bodies with the o 0
+    f113r.48   tcho arorshy qokaiin shey chckhhy sheolkchy qokeol kaiin checkhy ralchs   | -eody:-edy 0:0, bodies with the o 0
+    f113r.49   sain cheeey cheo kcheey qokeey lkeeey okeeey lkchey lcho r aiin otain al   | -eody:-edy 0:0, bodies with the o 0
+    f113r.50   tchedy[t ch y|-] okeey cheeos lkaiin chey otain cheeody[ch y|o] qokeeody[k y|o] okaiin oteedy[t y|-]   | -eody:-edy 2:2, bodies with the o 2
+    f113r.51   ykeeol qokaiin olkal airody okaiin okalal loary   | -eody:-edy 0:0, bodies with the o 0
+
+== f105r (hand 3, box.sources), 16 words on -eody
+  P f105r.1    ?aiin dar chcphy qokeey qopaiin ypcheeey saraisl aiin cheedy[ch y|-] ?aiin arody   | -eody:-edy 0:1, bodies with the o 0
+    f105r.2    dshees yey cheey raiin otchdy qodor ches or cheey okees odar cheody[ch y|o] qody   | -eody:-edy 1:0, bodies with the o 1
+    f105r.3    olshey qoden odeey kcheody[k ch y|o] cheeo ar yteey ytchy otedy[t y|-] qokeedy[k y|-] qokeey rol   | -eody:-edy 1:2, bodies with the o 1
+    f105r.4    ykaiin olkeedy[o l k y|-] odaiin okar eeeodaiin yteey ochedy[ch y|-] qokeeey oy teedy[t y|-] qotam   | -eody:-edy 0:3, bodies with the o 0
+    f105r.5    daiin yteedy[t y|-] yteeeody[t y|o] yl cheod or aiiroekey otchdy otey   | -eody:-edy 1:1, bodies with the o 1
+  P f105r.6    par arody shedeeey qopchedy[p ch y|-] qody qoteody[t y|o] aiin yteody[t y|o] qokor olpshedy[o l p sh y|-]   | -eody:-edy 2:2, bodies with the o 1
+    f105r.7    ysheeody[sh y|o] ykeeos or aiiin shey qodaiiin qokeed qokeey saiin aiirody   | -eody:-edy 1:0, bodies with the o 1
+    f105r.8    sheey oleeey or air qokaiin chey qokeedy[k y|-] qokedy[k y|-] oteedy[t y|-] lchedy[l ch y|-] oesal   | -eody:-edy 0:4, bodies with the o 0
+    f105r.9    oeeolchy okeeydy okeey okchey   | -eody:-edy 0:0, bodies with the o 0
+    f105r.10   sairy ore daiindy ytam   | -eody:-edy 0:0, bodies with the o 0
+  P f105r.11   pdar o shedy[sh y|-] otcheos oiiin al tchedarchy fchos aiin polaiin polkeeey dyaiin   | -eody:-edy 0:1, bodies with the o 0
+    f105r.12   yaiir yteeo dy qoeeody[q o y|o] qoeedy[q o y|-] kchedy[k ch y|-] qotchdy otcheey chey teeor ykedy[k y|-] ry   | -eody:-edy 1:3, bodies with the o 1
+    f105r.13   dyteey qokdy chedy[ch y|-] chedy[ch y|-] dal qoked shedy[sh y|-] qoteody[t y|o] cheedy[ch y|-] ot   | -eody:-edy 1:4, bodies with the o 1
+  P f105r.14   kesoar qoeeedy[q o y|-] keeody[k y|o] dlls air shckhy oekeody[o e k y|o] cheody[ch y|o] oeey qokeeody[k y|o] sheo lkeey   | -eody:-edy 4:1, bodies with the o 3
+    f105r.15   lksheey ol r aiin okeedy[k y|-] olkeeody[o l k y|o] lkaiin okeeol oteeol shod daiin aral   | -eody:-edy 1:1, bodies with the o 1
+    f105r.16   yteody[t y|o] oteeeos aiin odal oiir okeedy[k y|-] oral   | -eody:-edy 1:1, bodies with the o 1
+  P f105r.17   lteedy[l t y|-] okeeddl sheokedy[sh e o k y|-] qokedy[k y|-] shol kol aiirol qokchedy[k ch y|-] daiin okedy[k y|-] q?ky   | -eody:-edy 0:5, bodies with the o 0
+    f105r.18   sheoy oleedy[o l y|-] daiin al chedy[ch y|-] okeeey chdaiin otedy[t y|-] cheoty oteedy[t y|-] oteey chdy   | -eody:-edy 0:4, bodies with the o 0
+    f105r.19   dsechey oteol daiindy saiin chedy[ch y|-] laiin okeeody[k y|o] okeeyteedy[k e y t y|-] odaiin aiir al   | -eody:-edy 1:2, bodies with the o 1
+    f105r.20   s aiin chey teol ykair paiir olkaiin olfaiin odar al airody al teedar dam   | -eody:-edy 0:0, bodies with the o 0
+    f105r.21   ycheo lkedy[l k y|-] qoeey qokedy[k y|-] qokedal saiin otol shody chedy[ch y|-] okaiin chekaim   | -eody:-edy 0:3, bodies with the o 0
+    f105r.22   olkchokeedy[o l k ch o k y|-] ypair opaiin opail oteodl eeol keey r aiin ylkaiin am ols   | -eody:-edy 0:1, bodies with the o 0
+    f105r.23   dchees opchey aeeodchy chefchedy[ch e p ch y|-]   | -eody:-edy 0:1, bodies with the o 0
+  P f105r.24   pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam   | -eody:-edy 0:0, bodies with the o 0
+    f105r.25   deeedy[d y|-] cheodkedy[ch e o d k y|-] chedy[ch y|-] decthdy daiiils airols   | -eody:-edy 0:3, bodies with the o 0
+  P f105r.26   pdal sheey yqopchy airal sheey fchdy qopchdy raiir oky chdedy[ch d y|-] qodeedy[q o d y|-] qokedy[k y|-]   | -eody:-edy 0:3, bodies with the o 0
+    f105r.27   dair cho al r lal cheesy cphedy[cph y|-]   | -eody:-edy 0:1, bodies with the o 0
+  P f105r.28   pchsed sheefy opchey qoteedy[t y|-] qoeey qokeedy[k y|-] laiiin odaiin aiir opair kechedy[k e ch y|-]   | -eody:-edy 0:3, bodies with the o 0
+    f105r.29   oees olkeedy[o l k y|-] qockhy r aiin chol okair oteedy[t y|-] qopchedy[p ch y|-] odaiin ypchedy[p ch y|-] ytam   | -eody:-edy 0:4, bodies with the o 0
+    f105r.30   oleedar aiildy dar oiin y teey tair cheody[ch y|o] qokolky cheolkary   | -eody:-edy 1:0, bodies with the o 1
+  P f105r.31   kodeey lchl shx ar aiijy cpheesy okal lkedy[l k y|-] lkar chedy[ch y|-] qokaiin or fchoky   | -eody:-edy 0:2, bodies with the o 0
+    f105r.32   ycheochy lkeol daiin qkair olkchey dar qopchdy dair otar ar ajam   | -eody:-edy 0:0, bodies with the o 0
+    f105r.33   okeeodair oteey lkeey teeolteedy[t e o l t y|-] ot okal or aiiin qokaiin ar airod   | -eody:-edy 0:1, bodies with the o 0
+    f105r.34   dor ail cheky kar odaiin ykl al oees al ar alkam   | -eody:-edy 0:0, bodies with the o 0
+  P f105r.35   ypchedy[p ch y|-] okaiir opcheedy[p ch y|-] qokair dar kal otar ol qokal kor orolpchey ofory   | -eody:-edy 0:2, bodies with the o 0
+    f105r.36   dyteey otedaiin otar ol chedy[ch y|-] ted qotar oteodar otam ytedy[t y|-] otaiin   | -eody:-edy 0:2, bodies with the o 0
+    f105r.37   otoiir chedaiin otair otaly   | -eody:-edy 0:0, bodies with the o 0
+
+== f86v3 (hand 2, box.sources), 14 words on -eody
+  P f86v3.1    tchedy[t ch y|-] qokeedy[k y|-] qoedy[q o y|-] qopchy raiin olpchey qokaiin   | -eody:-edy 0:3, bodies with the o 0
+    f86v3.2    rain ychedy[ch y|-] qoeeey otair cheody[ch y|o] ytain qy kaiin   | -eody:-edy 1:1, bodies with the o 1
+    f86v3.3    taiin ytaiin ytaiin ytaiin or ar ytas am   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.4    ykaiin qoeedy[q o y|-] qar aiin yteeey ar aiin ar am   | -eody:-edy 0:1, bodies with the o 0
+    f86v3.5    ycheey qotaiin chdy ypcheor ytain otain ytam   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.6    daiinls aiin chcthy ykaiin ykaiin chdar ar aiin   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.7    sain ytaiin ytapy odeeey dal dair ytam   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.8    sor aiin otey otair   | -eody:-edy 0:0, bodies with the o 0
+  P f86v3.9    tchol olkey cfhy aiin opchedy[p ch y|-] okchedy[k ch y|-] or acheody[a ch y|o] shol shedy[sh y|-] yteey daiin dady   | -eody:-edy 1:3, bodies with the o 1
+    f86v3.10   ychey olkeeey qotchedy[t ch y|-] qokeey qotchedar sheedy[sh y|-] qokaiin qokedy[k y|-] ykaiin qotaiior am   | -eody:-edy 0:3, bodies with the o 0
+    f86v3.11   tcheod oteey yteeody[t y|o] chdy chedos shedy[sh y|-] cheos ols aiir sheey yteecheey oteeodam   | -eody:-edy 1:1, bodies with the o 1
+    f86v3.12   yteedy[t y|-] ykeey daim choaiin checkhy cykeeeochy tcheey otodaiin opaiin otchey otam   | -eody:-edy 0:1, bodies with the o 0
+    f86v3.13   osheey orsheey tcheody[t ch y|o] qokain qodaiin olkar chedaiin y chedy[ch y|-] qokady cholkain   | -eody:-edy 1:1, bodies with the o 1
+    f86v3.14   ar aiin shodain shor chalkar shekshol okchor   | -eody:-edy 0:0, bodies with the o 0
+  P f86v3.15   tshdchey dalkshdy shocfhy saiin or airody chedaly   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.16   dcheody[d ch y|o] skeeody[s k y|o] qokshey cheodain ykched sar aldy   | -eody:-edy 2:0, bodies with the o 2
+    f86v3.17   dsheody[d sh y|o] qokchey dal or odaiin sar   | -eody:-edy 1:0, bodies with the o 1
+  P f86v3.18   pchedaiin dchedy[d ch y|-] qokchdy qopchol shol sheody[sh y|o] solkam   | -eody:-edy 1:1, bodies with the o 1
+    f86v3.19   dchey otain olkechy qokam chol kchdy chol tchdy dar aiindy   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.20   lshodair ykcho dar chody ykeeody[k y|o] qochey chckhey lkar ary   | -eody:-edy 1:0, bodies with the o 1
+    f86v3.21   dshedy[d sh y|-] kshey tchdy shdy ralkchedy[r al k ch y|-] ytchol qoty okshy tam   | -eody:-edy 0:2, bodies with the o 0
+    f86v3.22   ytchdy dar sholor alor   | -eody:-edy 0:0, bodies with the o 0
+  P f86v3.23   tshedal ypchey shdy qopcheeody[p ch y|o] opchdy olfchey ypchey qotaiin   | -eody:-edy 1:0, bodies with the o 1
+    f86v3.24   dshedy[d sh y|-] qokeey qotee? shedy[sh y|-] qokaiin chdy otar otaiin ykaiin   | -eody:-edy 0:2, bodies with the o 0
+    f86v3.25   qodaiin y ochedy[ch y|-] qotchey qoky daiin chdy oteedy[t y|-] qoty daiin am   | -eody:-edy 0:2, bodies with the o 0
+    f86v3.26   shor yteey oteedy[t y|-] shedaiin sheey otaiin ytaiin otodar aiin   | -eody:-edy 0:1, bodies with the o 0
+    f86v3.27   teeos aiin yteey qoteey otchey qoteeody[t y|o] cheeor cheedaiin   | -eody:-edy 1:0, bodies with the o 1
+    f86v3.28   ycheeody[ch y|o] daiis oteey qoedy[q o y|-] oteey olteey   | -eody:-edy 1:1, bodies with the o 1
+  P f86v3.29   toeeedchy okchey qokchedy[k ch y|-] shedy[sh y|-] ytcheodar   | -eody:-edy 0:2, bodies with the o 0
+    f86v3.30   ytchey yteey chdal or cheey daiin cheokaii?   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.31   tchedy[t ch y|-] chy tchey otchedy[t ch y|-] qokal oeedy[o y|-] lkam   | -eody:-edy 0:3, bodies with the o 0
+    f86v3.32   oees aiiin yteeedy[t y|-] chedy[ch y|-] qotaiin cheody[ch y|o]   | -eody:-edy 1:2, bodies with the o 1
+    f86v3.33   ytchey otaiin kshd qotar chear or am   | -eody:-edy 0:0, bodies with the o 0
+    f86v3.34   yteeo dy chedy[ch y|-] qokal yteey qokar am   | -eody:-edy 0:1, bodies with the o 0
+    f86v3.35   dcheey teeody[t y|o] oty otchedy[t ch y|-] daiiraii?   | -eody:-edy 1:1, bodies with the o 1
+    f86v3.36   ykeeedy[k y|-] qoteey qodaiin okeeey   | -eody:-edy 0:1, bodies with the o 0
+
+== f57r (hand 5, box.sources), 13 words on -eody
+  P f57r.1     poeeockhey odain cheop sheody[sh y|o] shocfhey dy sheep sheody[sh y|o] eodam   | -eody:-edy 2:0, bodies with the o 1
+    f57r.2     daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey   | -eody:-edy 0:0, bodies with the o 0
+    f57r.3     qokeeody[k y|o] cheooky qokeody[k y|o] sheey okeody[k y|o] cheody[ch y|o] cheeody[ch y|o] cheekeody[ch e k y|o]   | -eody:-edy 6:0, bodies with the o 3
+    f57r.4     dchos cheocthy cheody[ch y|o] qoteeody[t y|o] octhody okeeody[k y|o] chteody[ch t y|o] cheody[ch y|o] s   | -eody:-edy 5:0, bodies with the o 4
+    f57r.5     qokcho daiin cheeodam   | -eody:-edy 0:0, bodies with the o 0
+  P f57r.6     tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam   | -eody:-edy 0:0, bodies with the o 0
+    f57r.7     daiis sheedy[sh y|-] qokeedy[k y|-] chetey oteeod shekey tedy[t y|-] okaldg   | -eody:-edy 0:3, bodies with the o 0
+    f57r.8     tair sheedy[sh y|-] ochedy[ch y|-] ckhhhdy[ckh y|-] okchy chedy[ch y|-] dal qokedam   | -eody:-edy 0:4, bodies with the o 0
+    f57r.9     adair sheeo ckhy sar al daiidy dcheckhey daiin chedy[ch y|-] cthedy[cth y|-]   | -eody:-edy 0:2, bodies with the o 0
+    f57r.10    qoetchey kedy[k y|-] shedaiin s cheos ykeos qcthhy tcfhy   | -eody:-edy 0:1, bodies with the o 0
+    f57r.11    dshedy[d sh y|-] ctechy cphedam   | -eody:-edy 0:1, bodies with the o 0
+
+== language B: places where words of 3 or more different bodies have the o within 10 words of each other: 7 windows that do not overlap; the first 7, with the line before and the line after
+  f57r.3 to f57r.4 (hand 5): 8 words with the o of 5 bodies (ch e k y, ch t y, ch y, k y, t y): okeody cheody cheeody cheekeody cheody qoteeody okeeody chteody
+      before f57r.2     daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+             f57r.3     >>qokeeody<< cheooky >>qokeody<< sheey >>okeody<< >>cheody<< >>cheeody<< >>cheekeody<<
+             f57r.4     dchos cheocthy >>cheody<< >>qoteeody<< octhody >>okeeody<< >>chteody<< >>cheody<< s
+      after  f57r.5     qokcho daiin cheeodam
+  f105r.13 to f105r.14 (hand 3): 4 words with the o of 4 bodies (ch y, k y, o e k y, t y): qoteody keeody oekeody cheody
+      before f105r.12   yaiir yteeo dy qoeeody qoeedy kchedy qotchdy otcheey chey teeor ykedy ry
+             f105r.13   dyteey qokdy chedy chedy dal qoked shedy >>qoteody<< cheedy ot
+             f105r.14   kesoar qoeeedy >>keeody<< dlls air shckhy >>oekeody<< >>cheody<< oeey >>qokeeody<< sheo lkeey
+      after  f105r.15   lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral
+  f66r.66 to f66r.67 (hand 5): 3 words with the o of 3 bodies (k y, p sh y, sh ckh y): shckheody psheody okeody
+      before f66r.65    dorshedy okar shedy kcheody chxar daly fchdar cheor aly ry
+             f66r.66    shor >>shckheody<< dal shedy qokor al shes
+             f66r.67    >>psheody<< cfhol shofol >>okeody<< qokaldy ytarody shedy shedy dair
+      after  f66r.68    sair ol daiin daiin dal dol cheody dairaly dairal dolar shy dor
+  f86v3.16 to f86v3.17 (hand 2): 3 words with the o of 3 bodies (d ch y, d sh y, s k y): dcheody skeeody dsheody
+      before f86v3.15   tshdchey dalkshdy shocfhy saiin or airody chedaly
+             f86v3.16   >>dcheody<< >>skeeody<< qokshey cheodain ykched sar aldy
+             f86v3.17   >>dsheody<< qokchey dal or odaiin sar
+      after  f86v3.18   pchedaiin dchedy qokchdy qopchol shol sheody solkam
+  f104r.17 to f104r.18 (hand 3): 3 words with the o of 3 bodies (ch y t y, d ch e o k y, o l k y): olkeeody chyteody dcheeokeody
+      before f104r.16   ocheoithey qoctheody ykeeodey qoepchy opchey qoty sh tey yteedy shody
+             f104r.17   ykeeshedy >>olkeeody<< qotey qokar chedy qokedy oteechy >>chyteody<< okar ody
+             f104r.18   >>dcheeokeody<< qokain qolar or chockhar otalkshedy
+      after  f104r.19   toaiin chdar otar shd qotar olkchedy cheokeey kary opair otor airod lshd
+  f113r.10 to f113r.10 (hand 3): 3 words with the o of 3 bodies (k y, p ch y, sh y): pcheody qokeody sheody
+      before f113r.9    dchos aiin oteey qokaiin cho okaiin cheodaiin aky le chody chotaiin
+             f113r.10   >>pcheody<< >>qokeody<< cheoar chy kcheeor ety >>sheody<< sheodaiin qoteoar otam otchedy qoty
+      after  f113r.11   daiin cholchey okecheey chokeo l sheo qoaiin shoo keeeol keody chor chor kal laram
+  f115r.21 to f115r.22 (hand -): 3 words with the o of 3 bodies (ch y, o y, p sh y): cheody oeeody psheody
+      before f115r.20   lcheod lkchedy chockhy chedy qokchedy qoky chor al alor cheey qol keo r shey
+             f115r.21   yches oaiin or al chy >>cheody<< rodaiin cheockhy >>oeeody<<
+             f115r.22   >>psheody<< chsho tchdy dar chedy okchdar chdor cheedy y?hy cheedy qepchey lkam
+      after  f115r.23   dchey keey qokeod chody qokcho s checthy qokeeey keeey lol chedy qokchedy ldy
+
+== language B: windows that do not overlap by the number of different bodies with the o: 1 bodies 177, 2 bodies 44, 3 bodies 5, 4 bodies 1, 5 bodies 1
+
+== the wheel of f57v (box.sources.wheel.rings() and centre()): items that end on eody / ody
+  ring 1, place 34 of 51: karody, arc 182.7 to 192.2 degrees, middle 187.4
+  ring 4, place 32 of 36: oteeody, arc 248.8 to 269.0 degrees, middle 258.9

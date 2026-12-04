@@ -1,0 +1,15 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+PROBE B hand 3: planted texts only, 6 of each kind, 100 draws a null, seed 120407; 10967 words, share of the o 0.1009
+  choice             hold 1.0: different pairs 2056, both 0.0151 / null n 0.0151, p 0.653; same pairs 464, both 0.0086 / 0.0078, p 0.545; drops b p 0.139 | setting 0, batch 0, nothing 6, undecided 0
+  batch line         hold 1.0: different pairs 2092, both 0.0131 / null n 0.0121, p 0.208; same pairs 464, both 0.0539 / 0.0358, p 0.020; drops b p 0.144 | setting 0, batch 2, nothing 1, undecided 3
+  batch 2 lines      hold 1.0: different pairs 2062, both 0.0100 / null n 0.0105, p 0.678; same pairs 463, both 0.0832 / 0.0489, p 0.010; drops b p 0.525 | setting 1, batch 5, nothing 0, undecided 0
+  batch paragraph    hold 1.0: different pairs 2116, both 0.0139 / null n 0.0129, p 0.208; same pairs 464, both 0.1023 / 0.0743, p 0.010; drops b p 0.050 | setting 0, batch 5, nothing 0, undecided 1
+  setting line       hold 1.0: different pairs 2133, both 0.0425 / null n 0.0326, p 0.010; same pairs 465, both 0.0508 / 0.0294, p 0.010; drops b p 0.010 | setting 6, batch 0, nothing 0, undecided 0
+  setting 2 lines    hold 1.0: different pairs 2124, both 0.0720 / null n 0.0583, p 0.010; same pairs 464, both 0.0614 / 0.0378, p 0.010; drops b p 0.020 | setting 6, batch 0, nothing 0, undecided 0
+  setting paragraph  hold 1.0: different pairs 2089, both 0.0748 / null n 0.0616, p 0.010; same pairs 464, both 0.0635 / 0.0411, p 0.010; drops b p 0.010 | setting 6, batch 0, nothing 0, undecided 0
+  batch line         hold 0.5: different pairs 2070, both 0.0124 / null n 0.0124, p 0.530; same pairs 464, both 0.0172 / 0.0126, p 0.173; drops b p 0.505 | setting 1, batch 0, nothing 4, undecided 1
+  batch 2 lines      hold 0.5: different pairs 2067, both 0.0118 / null n 0.0133, p 0.881; same pairs 464, both 0.0194 / 0.0128, p 0.035; drops b p 0.530 | setting 0, batch 1, nothing 2, undecided 3
+  batch paragraph    hold 0.5: different pairs 2021, both 0.0113 / null n 0.0115, p 0.416; same pairs 464, both 0.0259 / 0.0223, p 0.218; drops b p 0.282 | setting 0, batch 1, nothing 5, undecided 0
+  setting line       hold 0.5: different pairs 2080, both 0.0248 / null n 0.0206, p 0.015; same pairs 464, both 0.0129 / 0.0123, p 0.554; drops b p 0.010 | setting 3, batch 0, nothing 0, undecided 3
+  setting 2 lines    hold 0.5: different pairs 2094, both 0.0300 / null n 0.0252, p 0.020; same pairs 464, both 0.0248 / 0.0204, p 0.079; drops b p 0.050 | setting 2, batch 0, nothing 1, undecided 3
+  setting paragraph  hold 0.5: different pairs 2108, both 0.0301 / null n 0.0265, p 0.054; same pairs 464, both 0.0226 / 0.0187, p 0.228; drops b p 0.010 | setting 1, batch 0, nothing 3, undecided 2

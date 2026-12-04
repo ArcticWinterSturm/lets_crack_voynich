@@ -1,0 +1,41 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+inserted_beside: POST HOC, no verdict; 1000 draws a null, seed 120408; both = the share of pairs of words with the sign, 1 to 10 words apart on a page, with the o in both words
+pages of language B outside hands 2 and 3: f115r (hand -), f41r (hand 5), f41v (hand 5), f48r (hand 5), f48v (hand 5), f57r (hand 5), f66r (hand 5), f66v (hand 5), fRos (hand 4)
+pairs of different bodies with the o in both words (bodies free in all of B), by hand: hand - 4, hand 2 13, hand 3 39, hand 5 59
+  by page: f57r (hand 5) 37, f105r (hand 3) 14, f66r (hand 5) 12, f104r (hand 3) 6, f113r (hand 3) 6, f115r (hand -) 4, f41v (hand 5) 4, f66v (hand 5) 4, f86v5 (hand 2) 3, f113v (hand 3) 2, f31v (hand 2) 2, f86v3 (hand 2) 2, f48r (hand 5) 2, f106v (hand 3) 2, f55r (hand 2) 1, f85r1 (hand 2) 1, f115v (hand 3) 1, f86v4 (hand 2) 1, f43v (hand 2) 1, f114v (hand 3) 1, f112v (hand 3) 1, f43r (hand 2) 1, f105v (hand 3) 1, f107r (hand 3) 1, f26v (hand 2) 1, f104v (hand 3) 1, f106r (hand 3) 1, f107v (hand 3) 1, f111r (hand 3) 1
+
+UNIT B outside hands 2 and 3 (9 pages, 1369 words)
+  pairs of different bodies 297, with the o in one at least 128, in both 50: both 0.16835; null c 0.11235 (p 0.004), null n 0.16495 (p 0.233), null a 0.11306 (p 0.001); movable n 0.15
+  pairs of same bodies 116, with the o in one at least 59, in both 32: both 0.27586; null c 0.18266 (p 0.008), null n 0.24336 (p 0.247), null a 0.17598 (p 0.011); movable n 0.24
+
+UNIT B hand 5 (7 pages, 869 words)
+  pairs of different bodies 242, with the o in one at least 105, in both 47: both 0.19421; null c 0.12896 (p 0.003), null n 0.19210 (p 0.488), null a 0.12929 (p 0.001); movable n 0.14
+  pairs of same bodies 101, with the o in one at least 58, in both 32: both 0.31683; null c 0.20923 (p 0.008), null n 0.28035 (p 0.264), null a 0.19869 (p 0.008); movable n 0.25
+
+UNIT B hand 5 without f57r and f66r (5 pages, 493 words)
+  pairs of different bodies 127, with the o in one at least 41, in both 10: both 0.07874; null c 0.05946 (p 0.131), null n 0.07874 (p 1.000), null a 0.05968 (p 0.118); movable n 0.20
+  pairs of same bodies 54, with the o in one at least 20, in both 4: both 0.07407; null c 0.08793 (p 0.743), null n 0.07407 (p 1.000), null a 0.08739 (p 0.802); movable n 0.28
+
+UNIT f57r (1 pages, 87 words)
+  pairs of different bodies 32, with the o in one at least 20, in both 20: both 0.62500; null c 0.33434 (p 0.010), null n 0.62500 (p 1.000), null a 0.33469 (p 0.002); movable n 0.00
+  pairs of same bodies 13, with the o in one at least 11, in both 11: both 0.84615; null c 0.37108 (p 0.010), null n 0.84615 (p 1.000), null a 0.30385 (p 0.001); movable n 0.00
+
+UNIT f66r (1 pages, 289 words)
+  pairs of different bodies 35, with the o in one at least 27, in both 3: both 0.08571; null c 0.10023 (p 0.678), null n 0.08571 (p 1.000), null a 0.10280 (p 0.712); movable n 0.06
+  pairs of same bodies 33, with the o in one at least 27, in both 17: both 0.51515; null c 0.34288 (p 0.101), null n 0.40015 (p 0.242), null a 0.34088 (p 0.090); movable n 0.30
+
+UNIT f104r (1 pages, 448 words)
+  pairs of different bodies 26, with the o in one at least 11, in both 2: both 0.07692; null c 0.16885 (p 0.958), null n 0.08608 (p 0.740), null a 0.17088 (p 0.939); movable n 0.17
+  pairs of same bodies 6, with the o in one at least 4, in both 0: both 0.00000; null c 0.13133 (p 1.000), null n 0.00000 (p 1.000), null a 0.14967 (p 1.000); movable n 0.08
+
+UNIT f113r (1 pages, 529 words)
+  pairs of different bodies 52, with the o in one at least 35, in both 6: both 0.11538; null c 0.13588 (p 0.775), null n 0.14058 (p 1.000), null a 0.13581 (p 0.769); movable n 0.21
+  pairs of same bodies 5, with the o in one at least 2, in both 0: both 0.00000; null c 0.08400 (p 1.000), null n 0.00000 (p 1.000), null a 0.10960 (p 1.000); movable n 0.10
+
+UNIT f105r (1 pages, 379 words)
+  pairs of different bodies 81, with the o in one at least 37, in both 10: both 0.12346; null c 0.07665 (p 0.087), null n 0.12346 (p 1.000), null a 0.07522 (p 0.098); movable n 0.12
+  pairs of same bodies 15, with the o in one at least 7, in both 2: both 0.13333; null c 0.08793 (p 0.364), null n 0.13333 (p 1.000), null a 0.05660 (p 0.184); movable n 0.13
+
+UNIT f86v3 (1 pages, 281 words)
+  pairs of different bodies 40, with the o in one at least 18, in both 2: both 0.05000; null c 0.08497 (p 0.941), null n 0.06905 (p 1.000), null a 0.08582 (p 0.932); movable n 0.33
+  pairs of same bodies 7, with the o in one at least 4, in both 0: both 0.00000; null c 0.04043 (p 1.000), null n 0.07143 (p 1.000), null a 0.08757 (p 1.000); movable n 0.36

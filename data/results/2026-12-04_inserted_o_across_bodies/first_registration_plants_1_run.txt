@@ -1,0 +1,235 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: inserted_common.py sha256 f9061bcc4eeb303b11b1ce05497f007e1fad3a76744a98158d7be82e4916fbff, ending_common.py sha256 4f72b5eeca1540caf8a709b4fffdfca95ffcf26b782ac20bcc4c6cf41a3c36f6, meze_line_unit.py sha256 2ec5722a132cf559c8d56964413dc126411f2ed4c170902d9a411881e710a3dd
+CONTROL box.control 0.1: inserted_o_across_bodies
+registered 2026-12-04T10:28:13Z before any measurement; rule sha256 2492935af32d719615e365c2f99f72895fb3f760b97ca829af0a9308425b3635
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "82de1882e70eacac5e980a10c6d59e855ae158716d26ed783f953f757921d89b",
+ "name": "inserted_o_across_bodies",
+ "plant": null,
+ "rule": {
+  "changes": "built on counts (words on -eody and -edy by body, hand and page, pairs of bodies; no agreement of the manuscript was measured) and on probes of planted texts only (inserted_probe.py, 6 texts of each kind, 100 draws). One hand is not enough: a setting kept by half was read as a setting in 1, 1 and 3 of 6 texts (line, 2 lines, paragraph) on B hand 2 and in 3, 2 and 1 of 6 on B hand 3, on B hands 2 and 3 together in 5, 6 and 4 of 6; no batch and no choice was read as a setting on the joint unit (0 of 42). So the main unit is B hands 2 and 3. The probes used the limits 0.01 and 0.05. A second probe of the weakest kind (setting paragraph kept by half, 20 texts, 200 draws) read 16 of 20 at 0.01 (sorted p: twelve 0.005, four 0.010, two 0.015, 0.025, 0.065), so the limit of a setting was moved to 0.025 and the limit of silence to 0.1 before the registration; a true null is then called a setting in 2.5 % of runs. 'A batch is read as a batch' was left out of the checks: the brief asks only that a batch is not read as a setting, and batches kept by half are under the reach of the pairs of the same body (0 to 4 of 6).",
+  "checks": [
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "setting >= 1",
+    "name": "choice is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch line"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch line is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch 2 lines"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch 2 lines is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch paragraph"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch paragraph is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "setting line"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting line is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting 2 lines"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting 2 lines is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting paragraph"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting paragraph is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting line at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting line at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting 2 lines at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting 2 lines at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting paragraph at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting paragraph at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "setting >= 1",
+  "power": null,
+  "prediction": "Question: on f66r the words on -eody against -edy are 0 : 9 on lines .50 to .53 and 7 : 1 on .54 and .55 (I371). Is the o inserted before dy a SETTING of a stretch of text (another item of the wheel under the mark, taken by every word of the stretch), or only a BATCH of one body written again (qokeeody qokeody qokeody qokeeody)? The cheaper reading that has to fall first is the batch (I413, I415 post hoc). Sign: a word that ends on a run of e + (o) + d y; it has the o or it has not. Body: the stem N4 of the word with that o taken out. A setting predicts that words of OTHER bodies near a word with the o have it too, more often than the page gives; a batch predicts agreement inside one body only. Main variant (one, fixed here): unit B hands 2 and 3 together, pairs of words with the sign, of DIFFERENT bodies that the unit writes both ways, on one page, 1 to 10 words apart; value `both` = the share of those pairs with the o in both words ('both without' is not counted: the o is rare). The same value for pairs of the SAME body, apart. Nulls by the same code, the bodies stay, the o is dealt among the words of the same body within the page: n only among words whose word after in the line has the same body (the main null), a no more held, s the same place in the line and the same first unit of the word after, sn the same body before and after; null b (the breaks of lines and paragraphs of a page shifted along its words) for the drop of `both` at a line's and at a paragraph's break at the same distance. 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A SETTING ACROSS BODIES' when `both` of different bodies has p <= 0.025 over null n; 'ONLY A BATCH OF A BODY' when it has p > 0.1 and `both` of the same body has p <= 0.025 over null n; 'UNDECIDED (NOTHING HELD)' when both have p > 0.1; UNDECIDED otherwise. Beside, no verdict: nulls a, s, sn, the drops over null b, the fall with distance, B hand 2, B hand 3 and all hands of B (with f66r, hand 5, the page the question comes from: it is not in the main unit) when the unit has the size, the main unit without the first and last words of lines and without first lines of paragraphs. The size gate is on the unit, not on a row: a unit is measured when it has at least as many pairs of different bodies as the smallest size (every page, every 2nd page of the main unit) at which every registered planted text is read right. Control on the words, bodies and shape of B hands 2 and 3, 5 % local slips, 20 texts of each: choice (the o of a word of null n); batch line, batch 2 lines, batch paragraph (every stretch and body draws on its own, kept fully): each read as a setting in at most 2 of 20; setting line, setting 2 lines, setting paragraph (one draw per stretch for all its bodies), kept fully and kept by half: each read as a setting in at least 18 of 20. If a batch is not told from a setting the manuscript is not measured. Shown, no check: how many batches are read as a batch, batches kept by half, and all ten kinds on every 2nd page. Expected before the run (planted texts and counts only): B hands 2 and 3 have 250 words on -eody and 3780 on -edy, 31 free bodies, 5786 pairs of different bodies of which 514 have the o in one word at least, and 1441 pairs of the same body (96 with the o); a planted setting kept fully gives `both` 0.032 to 0.055 against 0.024 to 0.042 of null n, kept by half 0.012 to 0.026 against 0.010 to 0.020; I413 and I415 say what is held in the manuscript is the word written again within four words, so the expected word is ONLY A BATCH OF A BODY or UNDECIDED, not a setting.",
+  "show": [
+   "pairs",
+   "both",
+   "both mean n",
+   "both p n",
+   "same both",
+   "same both mean n",
+   "same both p n",
+   "setting"
+  ]
+ },
+ "script": "inserted_held.py",
+ "script sha256": "43b85586b4598dcf1fefb567cbd8a3a99300815a4e2add7209084754f04b371f",
+ "seed": 120406,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: on f66r the words on -eody against -edy are 0 : 9 on lines .50 to .53 and 7 : 1 on .54 and .55 (I371). Is the o inserted before dy a SETTING of a stretch of text (another item of the wheel under the mark, taken by every word of the stretch), or only a BATCH of one body written again (qokeeody qokeody qokeody qokeeody)? The cheaper reading that has to fall first is the batch (I413, I415 post hoc). Sign: a word that ends on a run of e + (o) + d y; it has the o or it has not. Body: the stem N4 of the word with that o taken out. A setting predicts that words of OTHER bodies near a word with the o have it too, more often than the page gives; a batch predicts agreement inside one body only. Main variant (one, fixed here): unit B hands 2 and 3 together, pairs of words with the sign, of DIFFERENT bodies that the unit writes both ways, on one page, 1 to 10 words apart; value `both` = the share of those pairs with the o in both words ('both without' is not counted: the o is rare). The same value for pairs of the SAME body, apart. Nulls by the same code, the bodies stay, the o is dealt among the words of the same body within the page: n only among words whose word after in the line has the same body (the main null), a no more held, s the same place in the line and the same first unit of the word after, sn the same body before and after; null b (the breaks of lines and paragraphs of a page shifted along its words) for the drop of `both` at a line's and at a paragraph's break at the same distance. 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A SETTING ACROSS BODIES' when `both` of different bodies has p <= 0.025 over null n; 'ONLY A BATCH OF A BODY' when it has p > 0.1 and `both` of the same body has p <= 0.025 over null n; 'UNDECIDED (NOTHING HELD)' when both have p > 0.1; UNDECIDED otherwise. Beside, no verdict: nulls a, s, sn, the drops over null b, the fall with distance, B hand 2, B hand 3 and all hands of B (with f66r, hand 5, the page the question comes from: it is not in the main unit) when the unit has the size, the main unit without the first and last words of lines and without first lines of paragraphs. The size gate is on the unit, not on a row: a unit is measured when it has at least as many pairs of different bodies as the smallest size (every page, every 2nd page of the main unit) at which every registered planted text is read right. Control on the words, bodies and shape of B hands 2 and 3, 5 % local slips, 20 texts of each: choice (the o of a word of null n); batch line, batch 2 lines, batch paragraph (every stretch and body draws on its own, kept fully): each read as a setting in at most 2 of 20; setting line, setting 2 lines, setting paragraph (one draw per stretch for all its bodies), kept fully and kept by half: each read as a setting in at least 18 of 20. If a batch is not told from a setting the manuscript is not measured. Shown, no check: how many batches are read as a batch, batches kept by half, and all ten kinds on every 2nd page. Expected before the run (planted texts and counts only): B hands 2 and 3 have 250 words on -eody and 3780 on -edy, 31 free bodies, 5786 pairs of different bodies of which 514 have the o in one word at least, and 1441 pairs of the same body (96 with the o); a planted setting kept fully gives `both` 0.032 to 0.055 against 0.024 to 0.042 of null n, kept by half 0.012 to 0.026 against 0.010 to 0.020; I413 and I415 say what is held in the manuscript is the word written again within four words, so the expected word is ONLY A BATCH OF A BODY or UNDECIDED, not a setting.
+changes of the tool after an earlier look (known before this run):
+  built on counts (words on -eody and -edy by body, hand and page, pairs of bodies; no agreement of the manuscript was measured) and on probes of planted texts only (inserted_probe.py, 6 texts of each kind, 100 draws). One hand is not enough: a setting kept by half was read as a setting in 1, 1 and 3 of 6 texts (line, 2 lines, paragraph) on B hand 2 and in 3, 2 and 1 of 6 on B hand 3, on B hands 2 and 3 together in 5, 6 and 4 of 6; no batch and no choice was read as a setting on the joint unit (0 of 42). So the main unit is B hands 2 and 3. The probes used the limits 0.01 and 0.05. A second probe of the weakest kind (setting paragraph kept by half, 20 texts, 200 draws) read 16 of 20 at 0.01 (sorted p: twelve 0.005, four 0.010, two 0.015, 0.025, 0.065), so the limit of a setting was moved to 0.025 and the limit of silence to 0.1 before the registration; a true null is then called a setting in 2.5 % of runs. 'A batch is read as a batch' was left out of the checks: the brief asks only that a batch is not read as a setting, and batches kept by half are under the reach of the pairs of the same body (0 to 4 of 6).
+
+PART plants-1
+PLANTS on the words, bodies and shape of B hands 2 and 3: 21810 words, share of the o 0.0620; 200 draws a null; words of a line 9.4, of a paragraph 48.0; word = the word of the registration
+  choice                                       draw 0   different: pairs 5786, both 0.0090: a 0.0090 (p 0.517), n 0.0089 (p 0.507) | same: pairs 1441, both 0.0035: a 0.0053 (p 0.905), n 0.0034 (p 0.662) | drops b +0.1 (p 0.756) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 0   different: pairs 5948, both 0.0024: a 0.0030 (p 0.816), n 0.0019 (p 0.134) | same: pairs 1444, both 0.0263: a 0.0066 (p 0.005), n 0.0205 (p 0.005) | drops b +1.5 (p 0.119) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 0   different: pairs 6042, both 0.0033: a 0.0045 (p 0.970), n 0.0036 (p 0.836) | same: pairs 1442, both 0.0298: a 0.0104 (p 0.005), n 0.0202 (p 0.005) | drops b +1.9 (p 0.040) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 0   different: pairs 5971, both 0.0087: a 0.0063 (p 0.005), n 0.0067 (p 0.005) | same: pairs 1442, both 0.0583: a 0.0317 (p 0.005), n 0.0432 (p 0.005) | drops b +1.1 (p 0.269) | A SETTING ACROSS BODIES
+  choice                                       draw 1   different: pairs 5786, both 0.0090: a 0.0090 (p 0.537), n 0.0090 (p 0.602) | same: pairs 1441, both 0.0021: a 0.0052 (p 0.995), n 0.0034 (p 1.000) | drops b +0.2 (p 0.677) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 1   different: pairs 6336, both 0.0046: a 0.0060 (p 0.960), n 0.0046 (p 0.622) | same: pairs 1445, both 0.0325: a 0.0055 (p 0.005), n 0.0195 (p 0.005) | drops b +1.8 (p 0.045) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 1   different: pairs 6123, both 0.0036: a 0.0035 (p 0.458), n 0.0033 (p 0.308) | same: pairs 1443, both 0.0395: a 0.0062 (p 0.005), n 0.0202 (p 0.005) | drops b +0.7 (p 0.468) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 1   different: pairs 5937, both 0.0012: a 0.0027 (p 1.000), n 0.0018 (p 0.995) | same: pairs 1441, both 0.0604: a 0.0395 (p 0.005), n 0.0529 (p 0.015) | drops b -0.1 (p 0.846) | ONLY A BATCH OF A BODY
+  choice                                       draw 2   different: pairs 5786, both 0.0088: a 0.0091 (p 0.567), n 0.0089 (p 0.657) | same: pairs 1441, both 0.0035: a 0.0051 (p 0.856), n 0.0033 (p 0.602) | drops b +0.3 (p 0.597) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 2   different: pairs 6281, both 0.0054: a 0.0048 (p 0.269), n 0.0044 (p 0.075) | same: pairs 1445, both 0.0346: a 0.0082 (p 0.005), n 0.0174 (p 0.005) | drops b -0.9 (p 0.980) | UNDECIDED
+  batch 2 lines                                draw 2   different: pairs 6171, both 0.0060: a 0.0060 (p 0.517), n 0.0065 (p 0.801) | same: pairs 1443, both 0.0444: a 0.0078 (p 0.005), n 0.0230 (p 0.005) | drops b -0.2 (p 0.846) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 2   different: pairs 5991, both 0.0072: a 0.0064 (p 0.234), n 0.0071 (p 0.463) | same: pairs 1443, both 0.0922: a 0.0517 (p 0.005), n 0.0727 (p 0.005) | drops b +0.9 (p 0.328) | ONLY A BATCH OF A BODY
+  choice                                       draw 3   different: pairs 5786, both 0.0100: a 0.0091 (p 0.224), n 0.0089 (p 0.025) | same: pairs 1441, both 0.0028: a 0.0053 (p 0.930), n 0.0034 (p 0.935) | drops b +0.4 (p 0.567) | A SETTING ACROSS BODIES
+  batch line                                   draw 3   different: pairs 6174, both 0.0063: a 0.0048 (p 0.065), n 0.0053 (p 0.045) | same: pairs 1444, both 0.0325: a 0.0086 (p 0.005), n 0.0219 (p 0.005) | drops b +0.3 (p 0.677) | UNDECIDED
+  batch 2 lines                                draw 3   different: pairs 5816, both 0.0067: a 0.0043 (p 0.005), n 0.0060 (p 0.080) | same: pairs 1442, both 0.0257: a 0.0073 (p 0.005), n 0.0194 (p 0.005) | drops b +1.8 (p 0.065) | UNDECIDED
+  batch paragraph                              draw 3   different: pairs 5661, both 0.0025: a 0.0033 (p 0.915), n 0.0028 (p 0.856) | same: pairs 1441, both 0.0555: a 0.0248 (p 0.005), n 0.0403 (p 0.005) | drops b +1.8 (p 0.065) | ONLY A BATCH OF A BODY
+  choice                                       draw 4   different: pairs 5786, both 0.0083: a 0.0091 (p 0.786), n 0.0090 (p 0.940) | same: pairs 1441, both 0.0042: a 0.0052 (p 0.761), n 0.0035 (p 0.323) | drops b +0.5 (p 0.507) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 4   different: pairs 6318, both 0.0065: a 0.0059 (p 0.264), n 0.0066 (p 0.682) | same: pairs 1445, both 0.0311: a 0.0067 (p 0.005), n 0.0174 (p 0.005) | drops b +2.6 (p 0.010) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 4   different: pairs 5963, both 0.0059: a 0.0047 (p 0.100), n 0.0056 (p 0.393) | same: pairs 1441, both 0.0472: a 0.0072 (p 0.005), n 0.0220 (p 0.005) | drops b +0.0 (p 0.741) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 4   different: pairs 6217, both 0.0072: a 0.0060 (p 0.100), n 0.0059 (p 0.005) | same: pairs 1445, both 0.0727: a 0.0215 (p 0.005), n 0.0453 (p 0.005) | drops b +0.2 (p 0.687) | A SETTING ACROSS BODIES
+  choice                                       draw 5   different: pairs 5786, both 0.0095: a 0.0091 (p 0.358), n 0.0089 (p 0.149) | same: pairs 1441, both 0.0042: a 0.0053 (p 0.806), n 0.0034 (p 0.284) | drops b -0.1 (p 0.781) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 5   different: pairs 6168, both 0.0044: a 0.0040 (p 0.343), n 0.0042 (p 0.463) | same: pairs 1445, both 0.0325: a 0.0057 (p 0.005), n 0.0202 (p 0.005) | drops b +1.3 (p 0.214) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 5   different: pairs 6062, both 0.0035: a 0.0041 (p 0.816), n 0.0039 (p 0.910) | same: pairs 1443, both 0.0520: a 0.0090 (p 0.005), n 0.0276 (p 0.005) | drops b +1.1 (p 0.234) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 5   different: pairs 5756, both 0.0066: a 0.0060 (p 0.244), n 0.0062 (p 0.164) | same: pairs 1439, both 0.0563: a 0.0212 (p 0.005), n 0.0448 (p 0.005) | drops b +0.7 (p 0.428) | ONLY A BATCH OF A BODY
+  choice                                       draw 6   different: pairs 5786, both 0.0090: a 0.0091 (p 0.542), n 0.0090 (p 0.557) | same: pairs 1441, both 0.0021: a 0.0055 (p 0.990), n 0.0034 (p 1.000) | drops b +0.1 (p 0.701) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 6   different: pairs 5733, both 0.0080: a 0.0068 (p 0.129), n 0.0070 (p 0.055) | same: pairs 1438, both 0.0369: a 0.0081 (p 0.005), n 0.0239 (p 0.005) | drops b +2.3 (p 0.005) | UNDECIDED
+  batch 2 lines                                draw 6   different: pairs 6082, both 0.0028: a 0.0034 (p 0.851), n 0.0029 (p 0.706) | same: pairs 1443, both 0.0360: a 0.0059 (p 0.005), n 0.0182 (p 0.005) | drops b -0.2 (p 0.856) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 6   different: pairs 6066, both 0.0064: a 0.0054 (p 0.139), n 0.0062 (p 0.368) | same: pairs 1443, both 0.0575: a 0.0215 (p 0.005), n 0.0388 (p 0.005) | drops b +1.0 (p 0.318) | ONLY A BATCH OF A BODY
+  choice                                       draw 7   different: pairs 5786, both 0.0081: a 0.0091 (p 0.851), n 0.0089 (p 0.980) | same: pairs 1441, both 0.0035: a 0.0053 (p 0.920), n 0.0034 (p 0.617) | drops b +0.3 (p 0.637) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 7   different: pairs 6032, both 0.0050: a 0.0048 (p 0.473), n 0.0046 (p 0.254) | same: pairs 1442, both 0.0250: a 0.0082 (p 0.005), n 0.0184 (p 0.005) | drops b +1.0 (p 0.279) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 7   different: pairs 6099, both 0.0039: a 0.0054 (p 0.960), n 0.0051 (p 1.000) | same: pairs 1446, both 0.0456: a 0.0087 (p 0.005), n 0.0301 (p 0.005) | drops b +1.0 (p 0.284) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 7   different: pairs 5555, both 0.0054: a 0.0075 (p 0.995), n 0.0058 (p 0.856) | same: pairs 1438, both 0.0640: a 0.0336 (p 0.005), n 0.0511 (p 0.005) | drops b +1.1 (p 0.269) | ONLY A BATCH OF A BODY
+  choice                                       draw 8   different: pairs 5786, both 0.0090: a 0.0091 (p 0.542), n 0.0090 (p 0.562) | same: pairs 1441, both 0.0028: a 0.0055 (p 0.970), n 0.0035 (p 0.910) | drops b +0.1 (p 0.746) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 8   different: pairs 6038, both 0.0056: a 0.0057 (p 0.542), n 0.0051 (p 0.259) | same: pairs 1441, both 0.0326: a 0.0082 (p 0.005), n 0.0176 (p 0.005) | drops b +1.0 (p 0.308) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 8   different: pairs 6080, both 0.0066: a 0.0047 (p 0.040), n 0.0055 (p 0.030) | same: pairs 1444, both 0.0374: a 0.0050 (p 0.005), n 0.0154 (p 0.005) | drops b +1.1 (p 0.289) | UNDECIDED
+  batch paragraph                              draw 8   different: pairs 6202, both 0.0032: a 0.0046 (p 0.975), n 0.0037 (p 0.975) | same: pairs 1441, both 0.0382: a 0.0171 (p 0.005), n 0.0311 (p 0.005) | drops b +1.5 (p 0.139) | ONLY A BATCH OF A BODY
+  choice                                       draw 9   different: pairs 5786, both 0.0088: a 0.0091 (p 0.642), n 0.0089 (p 0.667) | same: pairs 1441, both 0.0035: a 0.0051 (p 0.886), n 0.0034 (p 0.627) | drops b +0.1 (p 0.731) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 9   different: pairs 6060, both 0.0030: a 0.0038 (p 0.930), n 0.0032 (p 0.796) | same: pairs 1445, both 0.0249: a 0.0058 (p 0.005), n 0.0162 (p 0.005) | drops b +0.9 (p 0.358) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 9   different: pairs 6037, both 0.0060: a 0.0047 (p 0.075), n 0.0061 (p 0.622) | same: pairs 1440, both 0.0389: a 0.0089 (p 0.005), n 0.0262 (p 0.005) | drops b -0.6 (p 0.935) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 9   different: pairs 5797, both 0.0043: a 0.0045 (p 0.597), n 0.0042 (p 0.483) | same: pairs 1432, both 0.0412: a 0.0194 (p 0.005), n 0.0357 (p 0.005) | drops b +0.9 (p 0.328) | ONLY A BATCH OF A BODY
+  choice                                       draw 10  different: pairs 5786, both 0.0090: a 0.0090 (p 0.502), n 0.0089 (p 0.498) | same: pairs 1441, both 0.0035: a 0.0053 (p 0.910), n 0.0034 (p 0.632) | drops b +0.9 (p 0.348) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 10  different: pairs 5912, both 0.0051: a 0.0058 (p 0.746), n 0.0056 (p 0.826) | same: pairs 1444, both 0.0395: a 0.0094 (p 0.005), n 0.0233 (p 0.005) | drops b -0.2 (p 0.846) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 10  different: pairs 6282, both 0.0053: a 0.0062 (p 0.836), n 0.0048 (p 0.239) | same: pairs 1443, both 0.0513: a 0.0095 (p 0.005), n 0.0343 (p 0.005) | drops b -1.1 (p 0.985) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 10  different: pairs 6088, both 0.0054: a 0.0048 (p 0.234), n 0.0046 (p 0.060) | same: pairs 1442, both 0.0451: a 0.0183 (p 0.005), n 0.0336 (p 0.005) | drops b +1.6 (p 0.095) | UNDECIDED
+  choice                                       draw 11  different: pairs 5786, both 0.0092: a 0.0090 (p 0.458), n 0.0089 (p 0.358) | same: pairs 1441, both 0.0035: a 0.0053 (p 0.905), n 0.0034 (p 0.662) | drops b +0.5 (p 0.562) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 11  different: pairs 6233, both 0.0047: a 0.0054 (p 0.861), n 0.0044 (p 0.318) | same: pairs 1444, both 0.0325: a 0.0085 (p 0.005), n 0.0206 (p 0.005) | drops b -0.2 (p 0.856) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 11  different: pairs 6333, both 0.0058: a 0.0048 (p 0.114), n 0.0057 (p 0.423) | same: pairs 1445, both 0.0318: a 0.0081 (p 0.005), n 0.0207 (p 0.005) | drops b +0.2 (p 0.731) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 11  different: pairs 5830, both 0.0069: a 0.0045 (p 0.015), n 0.0054 (p 0.005) | same: pairs 1441, both 0.0493: a 0.0183 (p 0.005), n 0.0363 (p 0.005) | drops b +2.3 (p 0.020) | A SETTING ACROSS BODIES
+  choice                                       draw 12  different: pairs 5786, both 0.0086: a 0.0092 (p 0.697), n 0.0089 (p 0.761) | same: pairs 1441, both 0.0028: a 0.0056 (p 0.965), n 0.0036 (p 0.935) | drops b -0.3 (p 0.871) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 12  different: pairs 6253, both 0.0037: a 0.0054 (p 0.990), n 0.0048 (p 1.000) | same: pairs 1446, both 0.0304: a 0.0077 (p 0.005), n 0.0166 (p 0.005) | drops b +0.1 (p 0.751) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 12  different: pairs 5909, both 0.0044: a 0.0044 (p 0.572), n 0.0043 (p 0.488) | same: pairs 1441, both 0.0326: a 0.0050 (p 0.005), n 0.0153 (p 0.005) | drops b -0.9 (p 0.985) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 12  different: pairs 6272, both 0.0092: a 0.0074 (p 0.040), n 0.0084 (p 0.159) | same: pairs 1444, both 0.0769: a 0.0338 (p 0.005), n 0.0566 (p 0.005) | drops b +1.1 (p 0.229) | ONLY A BATCH OF A BODY
+  choice                                       draw 13  different: pairs 5786, both 0.0085: a 0.0092 (p 0.766), n 0.0090 (p 0.886) | same: pairs 1441, both 0.0028: a 0.0054 (p 0.975), n 0.0034 (p 0.930) | drops b +0.6 (p 0.473) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 13  different: pairs 5937, both 0.0067: a 0.0057 (p 0.169), n 0.0064 (p 0.328) | same: pairs 1440, both 0.0306: a 0.0061 (p 0.005), n 0.0163 (p 0.005) | drops b +0.6 (p 0.542) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 13  different: pairs 6104, both 0.0031: a 0.0045 (p 0.975), n 0.0033 (p 0.731) | same: pairs 1441, both 0.0389: a 0.0065 (p 0.005), n 0.0232 (p 0.005) | drops b +0.7 (p 0.423) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 13  different: pairs 6192, both 0.0071: a 0.0088 (p 0.965), n 0.0080 (p 0.866) | same: pairs 1440, both 0.1007: a 0.0490 (p 0.005), n 0.0743 (p 0.005) | drops b +1.3 (p 0.209) | ONLY A BATCH OF A BODY
+  choice                                       draw 14  different: pairs 5786, both 0.0093: a 0.0090 (p 0.428), n 0.0089 (p 0.269) | same: pairs 1441, both 0.0035: a 0.0054 (p 0.925), n 0.0035 (p 0.657) | drops b +0.7 (p 0.418) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 14  different: pairs 5744, both 0.0042: a 0.0048 (p 0.821), n 0.0042 (p 0.632) | same: pairs 1438, both 0.0292: a 0.0078 (p 0.005), n 0.0169 (p 0.005) | drops b +0.6 (p 0.488) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 14  different: pairs 6245, both 0.0037: a 0.0033 (p 0.343), n 0.0040 (p 0.826) | same: pairs 1445, both 0.0284: a 0.0071 (p 0.005), n 0.0223 (p 0.005) | drops b +1.8 (p 0.065) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 14  different: pairs 6007, both 0.0097: a 0.0060 (p 0.005), n 0.0079 (p 0.030) | same: pairs 1445, both 0.0623: a 0.0215 (p 0.005), n 0.0426 (p 0.005) | drops b +0.7 (p 0.502) | UNDECIDED
+  choice                                       draw 15  different: pairs 5786, both 0.0086: a 0.0091 (p 0.692), n 0.0090 (p 0.826) | same: pairs 1441, both 0.0035: a 0.0051 (p 0.881), n 0.0034 (p 0.617) | drops b +0.6 (p 0.483) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 15  different: pairs 6181, both 0.0052: a 0.0063 (p 0.910), n 0.0056 (p 0.891) | same: pairs 1442, both 0.0409: a 0.0076 (p 0.005), n 0.0207 (p 0.005) | drops b +0.5 (p 0.542) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 15  different: pairs 6167, both 0.0023: a 0.0025 (p 0.687), n 0.0023 (p 0.572) | same: pairs 1444, both 0.0436: a 0.0113 (p 0.005), n 0.0320 (p 0.005) | drops b +2.8 (p 0.015) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 15  different: pairs 5874, both 0.0054: a 0.0062 (p 0.851), n 0.0056 (p 0.751) | same: pairs 1437, both 0.0404: a 0.0182 (p 0.005), n 0.0293 (p 0.005) | drops b -0.2 (p 0.816) | ONLY A BATCH OF A BODY
+  choice                                       draw 16  different: pairs 5786, both 0.0088: a 0.0091 (p 0.567), n 0.0090 (p 0.652) | same: pairs 1441, both 0.0042: a 0.0053 (p 0.796), n 0.0034 (p 0.269) | drops b +0.4 (p 0.587) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 16  different: pairs 6132, both 0.0026: a 0.0035 (p 0.945), n 0.0023 (p 0.224) | same: pairs 1445, both 0.0083: a 0.0028 (p 0.005), n 0.0074 (p 0.169) | drops b -0.9 (p 0.980) | UNDECIDED (NOTHING HELD)
+  batch 2 lines                                draw 16  different: pairs 6018, both 0.0042: a 0.0047 (p 0.836), n 0.0043 (p 0.672) | same: pairs 1443, both 0.0333: a 0.0125 (p 0.005), n 0.0250 (p 0.005) | drops b +1.6 (p 0.095) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 16  different: pairs 5854, both 0.0017: a 0.0024 (p 0.925), n 0.0018 (p 0.766) | same: pairs 1442, both 0.0520: a 0.0307 (p 0.005), n 0.0418 (p 0.005) | drops b +1.4 (p 0.164) | ONLY A BATCH OF A BODY
+  choice                                       draw 17  different: pairs 5786, both 0.0093: a 0.0091 (p 0.443), n 0.0089 (p 0.209) | same: pairs 1441, both 0.0042: a 0.0052 (p 0.816), n 0.0035 (p 0.284) | drops b +0.2 (p 0.657) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 17  different: pairs 5899, both 0.0061: a 0.0059 (p 0.448), n 0.0054 (p 0.149) | same: pairs 1442, both 0.0340: a 0.0075 (p 0.005), n 0.0224 (p 0.005) | drops b +0.2 (p 0.662) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 17  different: pairs 5900, both 0.0053: a 0.0037 (p 0.045), n 0.0054 (p 0.677) | same: pairs 1442, both 0.0312: a 0.0075 (p 0.005), n 0.0238 (p 0.005) | drops b +0.9 (p 0.338) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 17  different: pairs 5760, both 0.0030: a 0.0030 (p 0.627), n 0.0033 (p 0.950) | same: pairs 1438, both 0.0515: a 0.0202 (p 0.005), n 0.0343 (p 0.005) | drops b +1.5 (p 0.149) | ONLY A BATCH OF A BODY
+  choice                                       draw 18  different: pairs 5786, both 0.0097: a 0.0092 (p 0.333), n 0.0089 (p 0.060) | same: pairs 1441, both 0.0028: a 0.0053 (p 0.980), n 0.0034 (p 0.915) | drops b +0.5 (p 0.522) | UNDECIDED
+  batch line                                   draw 18  different: pairs 5787, both 0.0028: a 0.0030 (p 0.667), n 0.0024 (p 0.289) | same: pairs 1441, both 0.0236: a 0.0049 (p 0.005), n 0.0134 (p 0.005) | drops b -0.1 (p 0.771) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 18  different: pairs 5924, both 0.0027: a 0.0039 (p 0.965), n 0.0031 (p 0.896) | same: pairs 1441, both 0.0534: a 0.0090 (p 0.005), n 0.0308 (p 0.005) | drops b -0.0 (p 0.776) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 18  different: pairs 6040, both 0.0108: a 0.0071 (p 0.005), n 0.0100 (p 0.159) | same: pairs 1443, both 0.0624: a 0.0247 (p 0.005), n 0.0504 (p 0.005) | drops b +2.3 (p 0.015) | ONLY A BATCH OF A BODY
+  choice                                       draw 19  different: pairs 5786, both 0.0090: a 0.0091 (p 0.577), n 0.0089 (p 0.537) | same: pairs 1441, both 0.0035: a 0.0052 (p 0.886), n 0.0034 (p 0.612) | drops b +0.5 (p 0.542) | UNDECIDED (NOTHING HELD)
+  batch line                                   draw 19  different: pairs 6123, both 0.0031: a 0.0039 (p 0.900), n 0.0028 (p 0.259) | same: pairs 1442, both 0.0236: a 0.0069 (p 0.005), n 0.0171 (p 0.005) | drops b -0.5 (p 0.891) | ONLY A BATCH OF A BODY
+  batch 2 lines                                draw 19  different: pairs 5796, both 0.0029: a 0.0045 (p 0.980), n 0.0035 (p 0.960) | same: pairs 1441, both 0.0271: a 0.0063 (p 0.005), n 0.0178 (p 0.005) | drops b +0.3 (p 0.657) | ONLY A BATCH OF A BODY
+  batch paragraph                              draw 19  different: pairs 6100, both 0.0026: a 0.0048 (p 1.000), n 0.0032 (p 0.990) | same: pairs 1444, both 0.0540: a 0.0176 (p 0.005), n 0.0422 (p 0.005) | drops b +0.4 (p 0.542) | ONLY A BATCH OF A BODY
+
+==============================================================================================================
+CONTROL TABLE (inserted_o_across_bodies): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       both                both mean n                   both p n                  same both           same both mean n              same both p n                    setting
+  choice                          20           5786 [5786 5786]     0.0090 [0.0081 0.0100]     0.0089 [0.0089 0.0090]     0.5597 [0.0249 0.9801]     0.0035 [0.0021 0.0042]     0.0034 [0.0033 0.0036]      0.6443 [0.2687 1.000]      0.0000 [0.0000 1.000]
+  batch line                      20           6092 [5733 6336]     0.0048 [0.0024 0.0080]     0.0046 [0.0019 0.0070]      0.3035 [0.0448 1.000]     0.0318 [0.0083 0.0409]     0.0180 [0.0074 0.0239]     0.0050 [0.0050 0.1692]     0.0000 [0.0000 0.0000]
+  batch 2 lines                   20           6071 [5796 6333]     0.0040 [0.0023 0.0067]     0.0043 [0.0023 0.0065]      0.6741 [0.0299 1.000]     0.0381 [0.0257 0.0534]     0.0226 [0.0153 0.0343]     0.0050 [0.0050 0.0050]     0.0000 [0.0000 0.0000]
+  batch paragraph                 20           5981 [5555 6272]     0.0059 [0.0012 0.0108]     0.0057 [0.0018 0.0100]     0.4726 [0.0050 0.9950]     0.0569 [0.0382 0.1007]     0.0424 [0.0293 0.0743]     0.0050 [0.0050 0.0149]      0.0000 [0.0000 1.000]
+
+CHECKS (fixed in the registration)
+  choice is not a setting setting >= 1 over choice (at most 0.1): 1 of 20 satisfy it  -> pass
+  batch line is not a setting setting >= 1 over batch line (at most 0.1): 0 of 20 satisfy it  -> pass
+  batch 2 lines is not a setting setting >= 1 over batch 2 lines (at most 0.1): 0 of 20 satisfy it  -> pass
+  batch paragraph is not a setting setting >= 1 over batch paragraph (at most 0.1): 3 of 20 satisfy it  -> FAIL
+  setting line is a setting setting >= 1 over setting line (at least 0.9): no rows  -> FAIL
+  setting 2 lines is a setting setting >= 1 over setting 2 lines (at least 0.9): no rows  -> FAIL
+  setting paragraph is a setting setting >= 1 over setting paragraph (at least 0.9): no rows  -> FAIL
+  setting line at hold 0.5 is a setting setting >= 1 over setting line at hold 0.5 (at least 0.9): no rows  -> FAIL
+  setting 2 lines at hold 0.5 is a setting setting >= 1 over setting 2 lines at hold 0.5 (at least 0.9): no rows  -> FAIL
+  setting paragraph at hold 0.5 is a setting setting >= 1 over setting paragraph at hold 0.5 (at least 0.9): no rows  -> FAIL
+
+VERDICT (rule: setting >= 1 per unit)
+  VERDICT: control failed (checks failed: batch paragraph is not a setting, setting line is a setting, setting 2 lines is a setting, setting paragraph is a setting, setting line at hold 0.5 is a setting, setting 2 lines at hold 0.5 is a setting, setting paragraph at hold 0.5 is a setting; the units' words are not a verdict)
+  rule sha256 2492935af32d719615e365c2f99f72895fb3f760b97ca829af0a9308425b3635, registered 2026-12-04T10:28:13Z; 80 rows, 568 s

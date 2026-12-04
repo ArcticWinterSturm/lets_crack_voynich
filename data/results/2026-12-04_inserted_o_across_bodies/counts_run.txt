@@ -1,0 +1,193 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: inserted_common.py sha256 2ebfaf6c71796109cd6fb1e9b3804cd5e8c11a0c8526267ab04df8aaf22ce603, ending_common.py sha256 4f72b5eeca1540caf8a709b4fffdfca95ffcf26b782ac20bcc4c6cf41a3c36f6, meze_line_unit.py sha256 2ec5722a132cf559c8d56964413dc126411f2ed4c170902d9a411881e710a3dd
+CONTROL box.control 0.1: inserted_o_across_bodies
+registered 2026-12-04T11:35:42Z before any measurement; rule sha256 262642e6c12e5c8c92290cc67cbd8bc493113e815909530f5475c537cc481184
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "82de1882e70eacac5e980a10c6d59e855ae158716d26ed783f953f757921d89b",
+ "name": "inserted_o_across_bodies",
+ "plant": null,
+ "rule": {
+  "changes": "built on counts (words on -eody and -edy by body, hand and page, pairs of bodies; no agreement of the manuscript was measured) and on planted texts only. Probe 1 (inserted_probe.py, 6 texts of each kind, 100 draws, verdict over null n at 0.01): one hand is not enough: a setting kept by half was read as a setting in 1, 1 and 3 of 6 texts (line, 2 lines, paragraph) on B hand 2 and in 3, 2 and 1 of 6 on B hand 3, on B hands 2 and 3 together in 5, 6 and 4 of 6; no batch and no choice was read as a setting on the joint unit (0 of 42). So the main unit is B hands 2 and 3. THIS IS THE SECOND REGISTRATION. The first (rule sha256 2492935a…, the verdict over null n alone at 0.025) failed its control in its first part and the manuscript was not measured: choice was read as a setting in 1 of 20, batch line in 0, batch 2 lines in 0, batch paragraph in 3 of 20 (2 allowed); its printout is kept as first_registration_plants_1_run.txt. Why: words clustered in batches spread the agreement across bodies wider than a dealing of the o shows (the p of batch paragraph over null n ran from 0.005 to 0.995). So null c was added: it keeps the batches and turns them against each other. Probes of 20 texts and 200 draws under the larger p of n and c (probe_second_run.txt, probe_third_run.txt): batch paragraph read as a setting in 2 and 0 of 20, setting paragraph kept by half in 19 of 20, setting line kept by half in 14 and 17 of 20, under the 18 the brief asks for. The p of each null alone (probe_third_run.txt): over null c alone setting line kept by half has p 0.005 in 20 of 20 texts, batch paragraph p 0.14 to 0.99, choice p 0.20 to 0.92; over null n alone setting line kept by half is under 0.025 in 17 of 20. Null n moves only the words that have another word of their body with the same body after, so it is the one that takes the reach, and alone it is not valid against batches. The verdict of different bodies is therefore read over null c alone, at the limits 0.01 and 0.05; null n, the main null of the brief, stands beside it in every table and the report says so when the two disagree. 'A batch is read as a batch' is not among the checks: the brief asks only that a batch is not read as a setting, and batches kept by half are under the reach of the pairs of the same body (0 to 4 of 6). THIS IS THE THIRD REGISTRATION. The second (rule sha256 216bcfad…) passed its control (choice 0, batches 0, 1 and 2, settings kept fully and by half 20 of 20 each), but its size gate compared a unit with the median number of pairs of the PLANTED texts (about 6000: a planted setting makes more bodies free) and not with the pairs of the shape they were planted on (5786), so it would have refused the very unit the control ran on; the manuscript was not measured under it. Only the gate is changed here (the size of a shape is its own number of pairs); the planted texts have the same seed and streams.",
+  "checks": [
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "setting >= 1",
+    "name": "choice is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch line"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch line is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch 2 lines"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch 2 lines is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "batch paragraph"
+    ],
+    "condition": "setting >= 1",
+    "name": "batch paragraph is not a setting",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "setting line"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting line is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting 2 lines"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting 2 lines is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting paragraph"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting paragraph is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting line at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting line at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting 2 lines at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting 2 lines at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "setting paragraph at hold 0.5"
+    ],
+    "condition": "setting >= 1",
+    "name": "setting paragraph at hold 0.5 is a setting",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "setting >= 1",
+  "power": null,
+  "prediction": "Question: on f66r the words on -eody against -edy are 0 : 9 on lines .50 to .53 and 7 : 1 on .54 and .55 (I371). Is the o inserted before dy a SETTING of a stretch of text (another item of the wheel under the mark, taken by every word of the stretch), or only a BATCH of one body written again (qokeeody qokeody qokeody qokeeody)? The cheaper reading that has to fall first is the batch (I413, I415 post hoc). Sign: a word that ends on a run of e + (o) + d y; it has the o or it has not. Body: the stem N4 of the word with that o taken out. A setting predicts that words of OTHER bodies near a word with the o have it too, more often than the page gives; a batch predicts agreement inside one body only. Main variant (one, fixed here): unit B hands 2 and 3 together, pairs of words with the sign, of DIFFERENT bodies that the unit writes both ways, on one page, 1 to 10 words apart; value `both` = the share of those pairs with the o in both words ('both without' is not counted: the o is rare). The same value for pairs of the SAME body, apart. Nulls by the same code, the bodies stay. Null c, the null of the verdict of different bodies: nothing is dealt, the words of every body of a page keep the order of their o and it is turned along them by a random number of words of that body; it keeps every batch of a body and takes away only where the batches of different bodies stand against each other. Nulls of dealing, the o dealt among the words of the same body within the page: n only among words whose word after in the line has the same body (the null of the same body, and beside c in every table of different bodies), a no more held, s the same place in the line and the same first unit of the word after, sn the same body before and after. Null b (the breaks of lines and paragraphs of a page shifted along its words) for the drop of `both` at a line's and at a paragraph's break at the same distance. 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A SETTING ACROSS BODIES' when `both` of different bodies has p <= 0.01 over null c; 'ONLY A BATCH OF A BODY' when it has p > 0.05 over null c and `both` of the same body has p <= 0.01 over null n; 'UNDECIDED (NOTHING HELD)' when the first has p > 0.05 and the second p > 0.05; UNDECIDED otherwise. If the word is a setting and `both` of different bodies has p > 0.05 over null n, the report says so beside the word. Beside, no verdict: nulls n, a, s, sn, the drops over null b, the fall with distance, B hand 2, B hand 3 and all hands of B (with f66r, hand 5, the page the question comes from: it is not in the main unit) when the unit has the size, the main unit without the first and last words of lines and without first lines of paragraphs. The size gate is on the unit, not on a row: a unit is measured when it has at least as many pairs of different bodies as the smallest shape (the main unit, every 2nd page of it) on which every registered planted text is read right; the size of a shape is its own number of pairs of different bodies, not that of the texts planted on it. Control on the words, bodies and shape of B hands 2 and 3, 5 % local slips, 20 texts of each: choice (the o of a word of null n, so it carries what the o has with the body of the word after); batch line, batch 2 lines, batch paragraph (every stretch and body draws on its own, kept fully): each read as a setting in at most 2 of 20; setting line, setting 2 lines, setting paragraph (one draw per stretch for all its bodies), kept fully and kept by half: each read as a setting in at least 18 of 20. If a batch is not told from a setting the manuscript is not measured. Shown, no check: how many batches are read as a batch, batches kept by half, and all ten kinds on every 2nd page. Expected before the run (planted texts and counts only): B hands 2 and 3 have 250 words on -eody and 3780 on -edy, 31 free bodies, 5786 pairs of different bodies of which 514 have the o in one word at least, and 1441 pairs of the same body (96 with the o); a planted setting kept fully gives `both` 0.032 to 0.055 against 0.024 to 0.042 of null n, kept by half 0.011 to 0.026 against 0.006 to 0.012 of null c; I413 and I415 say what is held in the manuscript is the word written again within four words, so the expected word is ONLY A BATCH OF A BODY or UNDECIDED, not a setting.",
+  "show": [
+   "pairs",
+   "both",
+   "both mean c",
+   "both p c",
+   "both p n",
+   "same both",
+   "same both p n",
+   "setting",
+   "batch"
+  ]
+ },
+ "script": "inserted_held.py",
+ "script sha256": "1103e6186ee57fd77a3ce1d017efb8b25d17f150daa2668d452a18e2debb3f26",
+ "seed": 120406,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: on f66r the words on -eody against -edy are 0 : 9 on lines .50 to .53 and 7 : 1 on .54 and .55 (I371). Is the o inserted before dy a SETTING of a stretch of text (another item of the wheel under the mark, taken by every word of the stretch), or only a BATCH of one body written again (qokeeody qokeody qokeody qokeeody)? The cheaper reading that has to fall first is the batch (I413, I415 post hoc). Sign: a word that ends on a run of e + (o) + d y; it has the o or it has not. Body: the stem N4 of the word with that o taken out. A setting predicts that words of OTHER bodies near a word with the o have it too, more often than the page gives; a batch predicts agreement inside one body only. Main variant (one, fixed here): unit B hands 2 and 3 together, pairs of words with the sign, of DIFFERENT bodies that the unit writes both ways, on one page, 1 to 10 words apart; value `both` = the share of those pairs with the o in both words ('both without' is not counted: the o is rare). The same value for pairs of the SAME body, apart. Nulls by the same code, the bodies stay. Null c, the null of the verdict of different bodies: nothing is dealt, the words of every body of a page keep the order of their o and it is turned along them by a random number of words of that body; it keeps every batch of a body and takes away only where the batches of different bodies stand against each other. Nulls of dealing, the o dealt among the words of the same body within the page: n only among words whose word after in the line has the same body (the null of the same body, and beside c in every table of different bodies), a no more held, s the same place in the line and the same first unit of the word after, sn the same body before and after. Null b (the breaks of lines and paragraphs of a page shifted along its words) for the drop of `both` at a line's and at a paragraph's break at the same distance. 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A SETTING ACROSS BODIES' when `both` of different bodies has p <= 0.01 over null c; 'ONLY A BATCH OF A BODY' when it has p > 0.05 over null c and `both` of the same body has p <= 0.01 over null n; 'UNDECIDED (NOTHING HELD)' when the first has p > 0.05 and the second p > 0.05; UNDECIDED otherwise. If the word is a setting and `both` of different bodies has p > 0.05 over null n, the report says so beside the word. Beside, no verdict: nulls n, a, s, sn, the drops over null b, the fall with distance, B hand 2, B hand 3 and all hands of B (with f66r, hand 5, the page the question comes from: it is not in the main unit) when the unit has the size, the main unit without the first and last words of lines and without first lines of paragraphs. The size gate is on the unit, not on a row: a unit is measured when it has at least as many pairs of different bodies as the smallest shape (the main unit, every 2nd page of it) on which every registered planted text is read right; the size of a shape is its own number of pairs of different bodies, not that of the texts planted on it. Control on the words, bodies and shape of B hands 2 and 3, 5 % local slips, 20 texts of each: choice (the o of a word of null n, so it carries what the o has with the body of the word after); batch line, batch 2 lines, batch paragraph (every stretch and body draws on its own, kept fully): each read as a setting in at most 2 of 20; setting line, setting 2 lines, setting paragraph (one draw per stretch for all its bodies), kept fully and kept by half: each read as a setting in at least 18 of 20. If a batch is not told from a setting the manuscript is not measured. Shown, no check: how many batches are read as a batch, batches kept by half, and all ten kinds on every 2nd page. Expected before the run (planted texts and counts only): B hands 2 and 3 have 250 words on -eody and 3780 on -edy, 31 free bodies, 5786 pairs of different bodies of which 514 have the o in one word at least, and 1441 pairs of the same body (96 with the o); a planted setting kept fully gives `both` 0.032 to 0.055 against 0.024 to 0.042 of null n, kept by half 0.011 to 0.026 against 0.006 to 0.012 of null c; I413 and I415 say what is held in the manuscript is the word written again within four words, so the expected word is ONLY A BATCH OF A BODY or UNDECIDED, not a setting.
+changes of the tool after an earlier look (known before this run):
+  built on counts (words on -eody and -edy by body, hand and page, pairs of bodies; no agreement of the manuscript was measured) and on planted texts only. Probe 1 (inserted_probe.py, 6 texts of each kind, 100 draws, verdict over null n at 0.01): one hand is not enough: a setting kept by half was read as a setting in 1, 1 and 3 of 6 texts (line, 2 lines, paragraph) on B hand 2 and in 3, 2 and 1 of 6 on B hand 3, on B hands 2 and 3 together in 5, 6 and 4 of 6; no batch and no choice was read as a setting on the joint unit (0 of 42). So the main unit is B hands 2 and 3. THIS IS THE SECOND REGISTRATION. The first (rule sha256 2492935a…, the verdict over null n alone at 0.025) failed its control in its first part and the manuscript was not measured: choice was read as a setting in 1 of 20, batch line in 0, batch 2 lines in 0, batch paragraph in 3 of 20 (2 allowed); its printout is kept as first_registration_plants_1_run.txt. Why: words clustered in batches spread the agreement across bodies wider than a dealing of the o shows (the p of batch paragraph over null n ran from 0.005 to 0.995). So null c was added: it keeps the batches and turns them against each other. Probes of 20 texts and 200 draws under the larger p of n and c (probe_second_run.txt, probe_third_run.txt): batch paragraph read as a setting in 2 and 0 of 20, setting paragraph kept by half in 19 of 20, setting line kept by half in 14 and 17 of 20, under the 18 the brief asks for. The p of each null alone (probe_third_run.txt): over null c alone setting line kept by half has p 0.005 in 20 of 20 texts, batch paragraph p 0.14 to 0.99, choice p 0.20 to 0.92; over null n alone setting line kept by half is under 0.025 in 17 of 20. Null n moves only the words that have another word of their body with the same body after, so it is the one that takes the reach, and alone it is not valid against batches. The verdict of different bodies is therefore read over null c alone, at the limits 0.01 and 0.05; null n, the main null of the brief, stands beside it in every table and the report says so when the two disagree. 'A batch is read as a batch' is not among the checks: the brief asks only that a batch is not read as a setting, and batches kept by half are under the reach of the pairs of the same body (0 to 4 of 6). THIS IS THE THIRD REGISTRATION. The second (rule sha256 216bcfad…) passed its control (choice 0, batches 0, 1 and 2, settings kept fully and by half 20 of 20 each), but its size gate compared a unit with the median number of pairs of the PLANTED texts (about 6000: a planted setting makes more bodies free) and not with the pairs of the shape they were planted on (5786), so it would have refused the very unit the control ran on; the manuscript was not measured under it. Only the gate is changed here (the size of a shape is its own number of pairs); the planted texts have the same seed and streams.
+
+PART counts
+COUNTS. sign = a word ending on a run of e + (o) + dy; body = its stem N4 without that o; a body is free when the unit writes it with and without the o. Pairs = two words with the sign, of free bodies, on one page, 1 to 10 words apart (one line / across a line's break / across a paragraph's break); 'with o' = pairs with the o in at least one word.
+
+B hand 2: 10843 words, 1228 lines, 169 paragraphs, 46 pages; -eody 75, -edy 2220 (share of the o 0.0327); bodies with the sign 176, free 14 with 1879 words (68 with the o)
+  pairs of different bodies: 3178 (1353 / 1663 / 162), with o 133; 21 to 60 words apart 10707
+  pairs of same bodies: 974 (417 / 523 / 34), with o 36; 21 to 60 words apart 2879
+
+B hand 3: 10967 words, 1100 lines, 285 paragraphs, 28 pages; -eody 175, -edy 1560 (share of the o 0.1009); bodies with the sign 153, free 23 with 1508 words (167 with the o)
+  pairs of different bodies: 2056 (976 / 788 / 292), with o 345; 21 to 60 words apart 7300
+  pairs of same bodies: 464 (244 / 166 / 54), with o 60; 21 to 60 words apart 1551
+
+B hands 2 and 3: 21810 words, 2328 lines, 454 paragraphs, 74 pages; -eody 250, -edy 3780 (share of the o 0.0620); bodies with the sign 251, free 31 with 3533 words (240 with the o)
+  pairs of different bodies: 5786 (2553 / 2736 / 497), with o 514; 21 to 60 words apart 19859
+  pairs of same bodies: 1441 (662 / 691 / 88), with o 96; 21 to 60 words apart 4444
+
+B all hands: 23179 words, 2478 lines, 488 paragraphs, 83 pages; -eody 312, -edy 4000 (share of the o 0.0724); bodies with the sign 259, free 35 with 3813 words (302 with the o)
+  pairs of different bodies: 6316 (2781 / 2996 / 539), with o 677; 21 to 60 words apart 21363
+  pairs of same bodies: 1563 (728 / 743 / 92), with o 155; 21 to 60 words apart 4708
+
+B all hands by hand, -eody : -edy:
+  3 175 : 1560
+  2 75 : 2220
+  5 53 : 145
+  - 9 : 71
+  4 0 : 4
+
+B all hands by body, -eody : -edy (the first 15 of 259):
+  k y 79 : 971
+  ch y 65 : 575
+  t y 51 : 506
+  sh y 32 : 518
+  p ch y 11 : 159
+  l k y 10 : 68
+  k ch y 7 : 93
+  o l k y 5 : 71
+  t ch y 4 : 105
+  p sh y 4 : 13
+  l sh y 3 : 47
+  l ch y 2 : 124
+  d ch y 2 : 31
+  q o y 2 : 27
+  k sh y 2 : 23
+
+B all hands by page, -eody : -edy (the first 15 of 83):
+  f104r (hand 3) 22 : 44
+  f66r (hand 5) 21 : 42
+  f113r (hand 3) 20 : 53
+  f105r (hand 3) 16 : 61
+  f86v3 (hand 2) 14 : 33
+  f57r (hand 5) 13 : 11
+  f113v (hand 3) 12 : 45
+  f106v (hand 3) 10 : 52
+  f115r (hand -) 9 : 71
+  f115v (hand 3) 9 : 66
+  f85r1 (hand 2) 9 : 55
+  f107v (hand 3) 9 : 41
+  f86v5 (hand 2) 9 : 14
+  f111r (hand 3) 8 : 125
+  f106r (hand 3) 8 : 67
+
+B hands 2 and 3 (every 2. page): 11020 words, 1173 lines, 231 paragraphs, 37 pages; -eody 142, -edy 1969 (share of the o 0.0673); bodies with the sign 175, free 21 with 1763 words (136 with the o)
+  pairs of different bodies: 2816 (1246 / 1309 / 261), with o 285; 21 to 60 words apart 9567
+  pairs of same bodies: 764 (350 / 370 / 44), with o 50; 21 to 60 words apart 2296

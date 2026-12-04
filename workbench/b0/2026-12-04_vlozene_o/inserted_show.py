@@ -30,6 +30,7 @@ from box import sources
 
 PAGES = 5
 WINDOWS = 10
+PAPER_PAGE = "f66r"
 BODIES = 3
 WHEEL_ENDINGS = ("eody", "ody")
 
@@ -60,7 +61,10 @@ def main() -> None:
 
     corpus = edit.manuscript_corpus("B", book)
     hand_of = {page.name: page.hand for page in book}
-    with_o = collections.Counter(token.page for token in corpus.tokens if inserted.sign_of(token.units) == 1)
+    with_o = collections.Counter(
+        token.page for token in corpus.tokens if inserted.sign_of(token.units) == 1 and token.page != PAPER_PAGE
+    )
+    print(f"\n== the {PAGES} pages of language B with the most words on -eody ({PAPER_PAGE} is above, from paper)")
     for page, count in sorted(with_o.items(), key=lambda item: (-item[1], item[0]))[:PAGES]:
         print(f"\n== {page} (hand {hand_of[page]}, box.sources), {count} words on -eody")
         print(page_lines(edit.Corpus(page, corpus.components, tuple(t for t in corpus.tokens if t.page == page))))
@@ -79,7 +83,10 @@ def main() -> None:
     )
 
     if args.wheel:
-        print("\n== the wheel of f57v (box.sources.wheel.rings()): items that end on " + " / ".join(WHEEL_ENDINGS))
+        print(
+            "\n== the wheel of f57v (box.sources.wheel.rings() and centre()): items that end on "
+            + " / ".join(WHEEL_ENDINGS)
+        )
         print(wheel_lines())
 
 
@@ -156,12 +163,13 @@ def window_lines(corpus: edit.Corpus, windows: list[Window], hand_of: dict[str, 
 
 def wheel_lines() -> str:
     out = []
-    for ring, items in sorted(sources.wheel.rings().items()):
+    rings = {**sources.wheel.rings(), 0: sources.wheel.centre()}
+    for ring, items in sorted(rings.items()):
         for item in items:
             if item.text.endswith(WHEEL_ENDINGS):
                 out.append(
-                    f"  ring {ring}, place {item.place}: {item.text} ({' '.join(item.units)}), arc {item.start:.1f} to"
-                    f" {item.end:.1f} degrees, middle {item.middle:.1f}"
+                    f"  ring {ring or 'centre'}, place {item.place} of {len(items)}: {item.text}, arc {item.start:.1f}"
+                    f" to {item.end:.1f} degrees, middle {item.middle:.1f}"
                 )
     return "\n".join(out) or "  none"
 
