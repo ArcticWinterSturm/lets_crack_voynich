@@ -8,10 +8,10 @@ otazka = "Mají protější listy téhož dvojlistu uvnitř složky podobnějš�
 mira = "sdružená vnitrotřídní korelace protějších listů standardizovaných uvnitř složky; list = průměr svých stránek; hlavní varianta bez prvního řádku odstavce"
 nula = "listy rozdané znovu uvnitř složky (líc a rub listu spolu), 10 000 losů, p jednostranné"
 kontrola = "box.control; na skutečných stránkách M a T po 20 losech: slova rozdaná ve složce, listy rozdané, nastavení na stránku, list a dvojlist; první registrace neprošla na síle, druhá (síla v sd listů) prošla"
-skript = "workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně)"
+skript = "workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py"
 verdikt = "ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL"
 fakta = ["I408", "I409", "I410"]
-soubory = ["bifolio_mirror_run.txt", "bifolio_mirror_control1_run.txt", "bifolio_leave_out_run.txt"]
+soubory = ["bifolio_mirror_run.txt", "bifolio_mirror_control1_run.txt", "bifolio_leave_out_run.txt", "bifolio_page_link_run.txt", "bifolio_k_share_run.txt"]
 data_v_gitu = true
 ```
 
