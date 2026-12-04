@@ -6,6 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 4. 12. 2026
 
+- 03:34 · **Dvě navazující zkoušky k I411: převaha slov s `op` před slovy s `ot` v prvních řádcích odstavců není spád po řádku, ale 18 dvojic nerozhodne; `daiin` není oddělovač.** Spád `p` / `f` po řádku dělá celý první slovo řádku. 14 proti 4, u ostatních dvojic 142 proti 113 (p 0,054); proti slovům zamíchaným uvnitř třetin řádku p 0,003, na variantě vybrané ze 72. Přes `daiin` se úprava slova mění řidčeji než přes jiné slovo (0,848 proti 0,900). → `data/results/2026-12-04_carrier_stem_walk/`, FAKTA I411
 - 03:06 · **Kmeny po sobě jdoucích slov řádku nejdou po sousedních položkách žádného prstence kola; brána postupu „nosný kmen a úprava“ v podobě „prst jde po prstenci“ neprošla.** 72 variant (tři prstence, čtyři úrovně kmene, oba směry, f66r a jazyk B zvlášť první a ostatní řádky odstavců), po opravě žádná; zasazenou chůzi test najde ve 20 textech z 20, i když jde jen třetina slov. Nejblíž je prstenec 3 proti směru čtení (0,363 proti 0,30 na 311 dvojicích) a stojí to na trojici `daiin` · `otey` · `ofchey`, kterou text píše oběma směry. Nejdelší chůze v knize má tři slova. Úpravu kmene test nesoudí. Na f66r jen 5 dvojic. → `data/results/2026-12-04_carrier_stem_walk/`, FAKTA I411
 
 ## 2. 12. 2026
