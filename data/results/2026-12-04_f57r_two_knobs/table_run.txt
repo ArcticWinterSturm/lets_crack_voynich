@@ -1,0 +1,134 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== columns: words, with the sign, density (sign / words), with o, o share (with o / sign)
+
+== by language
+   -                         550    37 0.067    25 0.676
+   A                       11321   318 0.028   284 0.893
+   B                       23179  5264 0.227   473 0.090
+
+== by hand and language
+   hand - B                  461   111 0.241    17 0.153
+   hand 1 A                10573   302 0.029   275 0.911
+   hand 2 B                10843  2572 0.237   100 0.039
+   hand 3 -                   45     9 0.200     4 0.444
+   hand 3 A                  748    16 0.021     9 0.562
+   hand 3 B                10967  2324 0.212   280 0.120
+   hand 4 -                  505    28 0.055    21 0.750
+   hand 4 B                   39     5 0.128     0 0.000
+   hand 5 B                  869   252 0.290    76 0.302
+
+== by quire, hand and language (quire ? = no binding: foldouts)
+   quire ?  hand 2 B        1661   243 0.146    53 0.218
+   quire ?  hand 4 B          39     5 0.128     0 0.000
+   quire A  hand 1 A        1533    18 0.012    17 0.944
+   quire B  hand 1 A        1051     5 0.005     5 1.000
+   quire C  hand 1 A        1447     9 0.006     9 1.000
+   quire D  hand 1 A         884    12 0.014     9 0.750
+   quire D  hand 2 B         396   118 0.298    15 0.127
+   quire E  hand 1 A         603     1 0.002     1 1.000
+   quire E  hand 2 B         965   119 0.123     5 0.042
+   quire F  hand 1 A         766     1 0.001     1 1.000
+   quire F  hand 2 B         578   137 0.237    17 0.124
+   quire F  hand 5 B         379   122 0.322    23 0.189
+   quire G  hand 1 A        1095    38 0.035    35 0.921
+   quire G  hand 2 B         422    48 0.114     9 0.188
+   quire H  hand 3 -          45     9 0.200     4 0.444
+   quire H  hand 3 A         748    16 0.021     9 0.562
+   quire H  hand 5 B         490   130 0.265    53 0.408
+   quire I  hand 4 -         368    28 0.076    21 0.750
+   quire J  hand 4 -         137     0 0.000     0 0.000
+   quire M  hand 2 B        6821  1907 0.280     1 0.001
+   quire O  hand 1 A        1387   106 0.076    91 0.858
+   quire Q  hand 1 A         381    31 0.081    31 1.000
+   quire Q  hand 3 B         535    73 0.136     6 0.082
+   quire S  hand 1 A        1426    81 0.057    76 0.938
+   quire T  hand - B         461   111 0.241    17 0.153
+   quire T  hand 3 B       10432  2251 0.216   274 0.122
+
+== by page of hand 5
+   f41r                       97    46 0.474     4 0.087
+   f41v                       65    17 0.262     8 0.471
+   f48r                       89    21 0.236     7 0.333
+   f48v                      128    38 0.297     4 0.105
+   f57r                       87    32 0.368    17 0.531
+   f66r                      289    74 0.256    26 0.351
+   f66v                      114    24 0.211    10 0.417
+
+== by paragraph of f57r, f66r, f41r, f41v, f48r, f48v
+   f41r.1 to 5                  47    16 0.340     0 0.000
+   f41r.6 to 11                 50    30 0.600     4 0.133
+   f41v.2 to 8                  65    17 0.262     8 0.471
+   f48r.1 to 9                  89    21 0.236     7 0.333
+   f48v.1 to 6                  73    20 0.274     2 0.100
+   f48v.7 to 11                 55    18 0.327     2 0.111
+   f57r.1 to 5                  41    15 0.366    15 1.000
+   f57r.6 to 11                 46    17 0.370     2 0.118
+   f66r.50 to 56                56    21 0.375     8 0.381
+   f66r.57 to 62                56     9 0.161     3 0.333
+   f66r.63 to 66                36     8 0.222     2 0.250
+   f66r.67 to 69                30     5 0.167     3 0.600
+   f66r.70 to 81               111    31 0.279    10 0.323
+
+== units looked at: quires and pages with at least 100 words, paragraphs with at least 8 signs: quire 40, page 107, paragraph 242
+
+== both high: density over 0.25 and o share over 0.6
+   paragraph  f57r.1 to 5 hand 5 B                   41    15 0.366    15 1.000
+   paragraph  f88v.15 to 20 hand 1 A                 46    14 0.304    13 0.929
+   paragraph  f105r.14 to 16 hand 3 B                31     9 0.290     6 0.667
+
+== close under: density over 0.15 and o share over 0.5 (not both high)
+   page       f88v hand 1 A                         131    25 0.191    22 0.880
+   paragraph  f85r1.11 to 16 hand 2 B                64    10 0.156     6 0.600
+   paragraph  f87r.1 to 10 hand 1 A                  67    12 0.179    11 0.917
+   paragraph  f102v1.19 to 24 hand 1 A               45    11 0.244    11 1.000
+
+== the paragraphs above, line by line
+
+-- f57r.1 to 5 hand 5 B
+    f57r.1     poeeockhey odain cheop sheody[o] shocfhey dy sheep sheody[o] eodam[o]
+    f57r.2     daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+    f57r.3     qokeeody[o] cheooky qokeody[o] sheey okeody[o] cheody[o] cheeody[o] cheekeody[o]
+    f57r.4     dchos cheocthy cheody[o] qoteeody[o] octhody okeeody[o] chteody[o] cheody[o] s
+    f57r.5     qokcho daiin cheeodam[o]
+
+-- f85r1.11 to 16 hand 2 B
+    f85r1.11   pdar ol shdair qopcheedy[-] dal chdal chor shefshoro raiin dolor aiin opakam
+    f85r1.12   tdain okeody[o] lchdy lkor oeeseary dar shedaiin[-] oto daiin dlar aim
+    f85r1.13   rsheodar[o] qocthy kar okaiin ykeeeody[o] qotal ol s aiin ol daldy shody
+    f85r1.14   darar sheedy[-] keody[o] oteody[o] s ar aiin cheedy[-] otaiin dar al odaiiin
+    f85r1.15   qokeeodain[o] chey okaiin okal al dl sheokey cheokaiin ol keeo dal olky
+    f85r1.16   shoiin qokar okar y cheey
+
+-- f87r.1 to 10 hand 1 A
+    f87r.1     poalshsal shocphor ypcho cpheo saiin oteodal[o] saiin
+    f87r.2     dcheeckhos chety cthodal yteodam[o] cphecthy syty
+    f87r.3     tchor oteedy[-] ykeey cthhody[o] keos sheekchey saiidy
+    f87r.4     soraiin qockhos cheodor[o] ckheokey chcthody s odar
+    f87r.5     daiin ctheey ckheckhy cthody chor s al dar chor
+    f87r.6     tos she keodaiin[o] pcheos sheo so shkeody[o] soraiin
+    f87r.7     y teeodal[o] cho keeody[o] shy koo sols chekol
+    f87r.8     solsheor ysaiin chor cheory kchody
+    f87r.9     sor shocthey oteody[o] dchol saraiin
+    f87r.10    sho cthos cheodal[o] ctheody[o] qoty
+
+-- f88v.15 to 20 hand 1 A
+    f88v.15    kosholdy qotody opykey oldaiin qoteody[o] yfolaiin oraiin
+    f88v.16    ysheod[o] sheo sheody[o] qokeody[o] qoky chees cheody[o] qokeody[o] dal
+    f88v.17    qokeey qokeody[o] chor oteody[o] qockhol okol cheedy[-] qokody
+    f88v.18    ykeeor chockhy otol cheeol cheody[o] qotody soteol chotam
+    f88v.19    odaiin sheo ol qokeey olaiin cheody[o] chocthey oteody[o] dy
+    f88v.20    sqokeodaiin[o] cheody[o] oteol cheockhy chody
+
+-- f102v1.19 to 24 hand 1 A
+    f102v1.19  foidaiin dair or sheol okeeol qoteol oroikhey olkey
+    f102v1.20  soiin shey qokeey qoeeol qokeody[o] sheody[o] qoeteey okeey dam
+    f102v1.21  qoeeody[o] ychey okeody[o] deody[o] okody cheodaiin[o] cheody[o] ram
+    f102v1.22  ykeeody[o] chodaiin qokeos cheol qool chsey oteody[o] okchy
+    f102v1.23  ksheody[o] sho qokey sheody[o] qockhey olcheor odain okchody
+    f102v1.24  ysaiin ckhey qoor cheol
+
+-- f105r.14 to 16 hand 3 B
+    f105r.14   kesoar qoeeedy[-] keeody[o] dlls air shckhy oekeody[o] cheody[o] oeey qokeeody[o] sheo lkeey
+    f105r.15   lksheey ol r aiin okeedy[-] olkeeody[o] lkaiin okeeol oteeol shod daiin aral
+    f105r.16   yteody[o] oteeeos aiin odal oiir okeedy[-] oral
