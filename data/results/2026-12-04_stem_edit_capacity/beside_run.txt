@@ -1,0 +1,279 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/italian_anonimo_romano_cronica.txt d4f94864802f (period), data/period/italian_cennini_libro_dellarte.txt 1c628d8456b9 (period), data/period/italian_libro_di_sidrach.txt eb6f765377ad (period), data/period/italian_northern_giacomino_verona.txt c9e9f9810434 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609, stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b
+CONTROL box.control 0.1: stem_edit_capacity
+registered 2026-12-04T04:34:31Z before any measurement; rule sha256 53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "89dd119a7196ec0690b8b8ee7484802c9889c9659fc770548db6f4816b18ec12",
+ "name": "stem_edit_capacity",
+ "plant": null,
+ "rule": {
+  "changes": "the tool was built on planted texts only; nothing of the manuscript was measured by this code before. Two looks at planted texts changed it: the shape of the stem (head, last unit, has e) and the conditions taken together with the stem and the shape were added after `environment` came back at 0.24 of the upper bound and `message` 0.18 over the planted entropy; a stronger L2 was added to the choice and the tolerance of the control was set to 0.15 after `half` came back 0.125 over. A first registration (rule sha256 9b87047d...) measured the plants only (plants_first_run.txt, passed); its language part did not finish one text in nine minutes and printed nothing, so values of conditions a text has fewer than five times are now dropped and the plants are measured again. One Latin text timed after that gave more bits after the page than after the stem alone (2.89 against 2.65): a group without information added noise, which would lift the share of the language over 1 and make the manuscript look lower than it is; so for every set the model taken is now the best on the validation fold among the set and the sets before it. The design was changed before any registration: surroundings and earlier ciphertext apart, the page adaptive (earlier lines only), the threshold against a natural language instead of fixed shares.",
+  "checks": [
+   {
+    "candidates": [
+     "environment",
+     "message",
+     "half"
+    ],
+    "condition": "|error| <= 0.15",
+    "name": "surroundings",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "environment",
+     "previous",
+     "message",
+     "half"
+    ],
+    "condition": "|error all| <= 0.15",
+    "name": "everything",
+    "summary": "every"
+   }
+  ],
+  "holds": "z language <= -2",
+  "power": null,
+  "prediction": "share = bits of the whole adjustment (prefix, runs of e, ending; chain rule) left on held-out pages after the SURROUNDINGS (stem, place in the line, first line of the paragraph, adaptive page: the running frequencies of the adjustments in the earlier lines of the page and paragraph) over the bits left after the stem alone. The EARLIER CIPHERTEXT (seam, adjustment of the word before) is a state and is reported beside as `share all`, never in the verdict. error = (returned after the surroundings - planted) / upper, error all the same after everything. Reference: Latin texts, stem = word without the longest listed suffix, adjustment = the suffix, laid on the lines of B hand 2, the same code. z language = (share of the unit - mean share of the reference texts) / sqrt(sd over the five folds of the unit squared + sd over all folds of all reference texts squared). Per unit (B hand 2, B hand 3): MORE SPELLING THAN LANGUAGE when z language <= -2, CARRIES MORE THAN AN ENDING when z language >= 2, LIKE LANGUAGE between; a word only with the control passed (the planted entropy of environment, message and half back within 0.15 of the upper bound after the surroundings, and of those and previous after everything). Italian and the neutral cut (last two letters) are shown beside. Expected: the manuscript a little under Latin (share 0.85 to 0.95 against 0.95 to 1.0), since the number of e goes with the page (I219) and the first word of a line differs (I388), while a language laid on foreign lines has no place and little page; the prefix nearly free (I388), the ending the least free. The estimate reads high by up to about 0.13 of the upper bound on planted texts of this size; the language is read by the same estimate.",
+  "show": [
+   "upper",
+   "after surroundings",
+   "share",
+   "sd share",
+   "after all",
+   "share all",
+   "planted",
+   "error",
+   "error all"
+  ]
+ },
+ "script": "edit_capacity.py",
+ "script sha256": "cbfbf66c0aaee735bd3c851a1e424defeb681eef3049f837d322836d7f66d232",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  share = bits of the whole adjustment (prefix, runs of e, ending; chain rule) left on held-out pages after the SURROUNDINGS (stem, place in the line, first line of the paragraph, adaptive page: the running frequencies of the adjustments in the earlier lines of the page and paragraph) over the bits left after the stem alone. The EARLIER CIPHERTEXT (seam, adjustment of the word before) is a state and is reported beside as `share all`, never in the verdict. error = (returned after the surroundings - planted) / upper, error all the same after everything. Reference: Latin texts, stem = word without the longest listed suffix, adjustment = the suffix, laid on the lines of B hand 2, the same code. z language = (share of the unit - mean share of the reference texts) / sqrt(sd over the five folds of the unit squared + sd over all folds of all reference texts squared). Per unit (B hand 2, B hand 3): MORE SPELLING THAN LANGUAGE when z language <= -2, CARRIES MORE THAN AN ENDING when z language >= 2, LIKE LANGUAGE between; a word only with the control passed (the planted entropy of environment, message and half back within 0.15 of the upper bound after the surroundings, and of those and previous after everything). Italian and the neutral cut (last two letters) are shown beside. Expected: the manuscript a little under Latin (share 0.85 to 0.95 against 0.95 to 1.0), since the number of e goes with the page (I219) and the first word of a line differs (I388), while a language laid on foreign lines has no place and little page; the prefix nearly free (I388), the ending the least free. The estimate reads high by up to about 0.13 of the upper bound on planted texts of this size; the language is read by the same estimate.
+changes of the tool after an earlier look (known before this run):
+  the tool was built on planted texts only; nothing of the manuscript was measured by this code before. Two looks at planted texts changed it: the shape of the stem (head, last unit, has e) and the conditions taken together with the stem and the shape were added after `environment` came back at 0.24 of the upper bound and `message` 0.18 over the planted entropy; a stronger L2 was added to the choice and the tolerance of the control was set to 0.15 after `half` came back 0.125 over. A first registration (rule sha256 9b87047d...) measured the plants only (plants_first_run.txt, passed); its language part did not finish one text in nine minutes and printed nothing, so values of conditions a text has fewer than five times are now dropped and the plants are measured again. One Latin text timed after that gave more bits after the page than after the stem alone (2.89 against 2.65): a group without information added noise, which would lift the share of the language over 1 and make the manuscript look lower than it is; so for every set the model taken is now the best on the validation fold among the set and the sets before it. The design was changed before any registration: surroundings and earlier ciphertext apart, the page adaptive (earlier lines only), the threshold against a natural language instead of fixed shares.
+
+PART beside
+REFERENCE latin suffix: mean share 1.000, sd over the folds of its texts 0.000
+  beside latin cut: mean share 1.000, sd 0.000
+  beside italian suffix: mean share 1.000, sd 0.000
+  beside italian cut: mean share 1.000, sd 0.000
+
+UNIT B hands 2 and 3: 21810 words, 74 pages; whole adjustment upper 1.943 bits, after the surroundings 1.848 (share 0.951, sd over folds 0.007, z language -7.15), after the earlier ciphertext too 1.787 (share 0.920); letters of 23 per word 0.41 and 0.40
+  z against latin suffix: -7.15
+  z against latin cut: -7.15
+  z against italian suffix: -7.15
+  z against italian cut: -7.15
+    all words (21810): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.350    1.558    2.030    4.937        -   2.525       -       -
+      stem                      0.706    0.707    0.542    1.955    1.943   1.000   0.012   2.982
+      +place                    0.668    0.705    0.542    1.915        -   0.980       -   0.040
+      +first line               0.663    0.705    0.542    1.910        -   0.977       -   0.005
+      +page                     0.639    0.687    0.528    1.854    1.848   0.951   0.006   0.056
+      +seam                     0.597    0.687    0.528    1.812        -   0.927       -   0.042
+      +previous                 0.591    0.687    0.522    1.799    1.787   0.920   0.012   0.012
+      stem & first line         0.662    0.706    0.542    1.909        -   0.977       -   0.046
+      stem & page               0.679    0.690    0.516    1.885        -   0.964       -   0.070
+      stem & seam               0.615    0.704    0.542    1.861        -   0.952       -   0.094
+      stem & previous           0.638    0.699    0.535    1.872        -   0.957       -   0.083
+      a smaller set predicted better and was taken: e under +first line -> +place; e under +seam -> +page; e under +previous -> +page; e | prefix under +previous -> +page; ending under +place -> stem; ending under +first line -> stem; ending | prefix, e under +page -> stem; ending under +seam -> +page; ending under stem & first line -> stem; ending under stem & seam -> stem
+      shared under stem: prefix with e -0.007 bits, ending with prefix and e +0.019
+      shared under +page: prefix with e +0.000 bits, ending with prefix and e +0.005
+      shared under +previous: prefix with e +0.000 bits, ending with prefix and e +0.012
+    words with the stem of an item of rings 1, 3, 4 (5937): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.896    1.648    1.975    5.520        -   2.322       -       -
+      stem                      1.013    0.798    0.567    2.378    2.321   1.000   0.057   3.142
+      +place                    0.998    0.787    0.567    2.351        -   0.989       -   0.026
+      +first line               0.997    0.787    0.567    2.351        -   0.989       -   0.001
+      +page                     0.963    0.749    0.550    2.262    2.218   0.955   0.044   0.089
+      +seam                     0.878    0.749    0.550    2.177        -   0.915       -   0.085
+      +previous                 0.867    0.749    0.539    2.155    2.102   0.906   0.053   0.022
+      stem & first line         0.996    0.787    0.567    2.350        -   0.988       -   0.028
+      stem & page               0.976    0.762    0.542    2.280        -   0.959       -   0.098
+      stem & seam               0.899    0.780    0.567    2.246        -   0.944       -   0.132
+      stem & previous           0.928    0.778    0.560    2.266        -   0.953       -   0.112
+    words with another stem (15873): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.145    1.524    2.050    4.719        -   2.626       -       -
+      stem                      0.591    0.673    0.532    1.797    1.801   1.000  -0.004   2.922
+      +place                    0.545    0.675    0.532    1.752        -   0.975       -   0.045
+      +first line               0.538    0.675    0.532    1.745        -   0.971       -   0.007
+      +page                     0.518    0.664    0.520    1.701    1.710   0.949  -0.009   0.044
+      +seam                     0.492    0.664    0.520    1.675        -   0.932       -   0.026
+      +previous                 0.488    0.664    0.515    1.666    1.669   0.927  -0.003   0.009
+      stem & first line         0.536    0.676    0.532    1.745        -   0.971       -   0.052
+      stem & page               0.568    0.663    0.507    1.737        -   0.967       -   0.059
+      stem & seam               0.509    0.676    0.532    1.717        -   0.956       -   0.079
+      stem & previous           0.529    0.669    0.525    1.724        -   0.960       -   0.073
+    words whose stem the unit has 10 times or more (17081): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.450    1.516    2.085    5.052        -   2.501       -       -
+      stem                      0.753    0.687    0.580    2.020    2.000   1.000   0.020   3.032
+      +place                    0.717    0.687    0.580    1.984        -   0.982       -   0.036
+      +first line               0.717    0.687    0.580    1.984        -   0.982       -   0.000
+      +page                     0.690    0.664    0.559    1.913    1.906   0.953   0.007   0.071
+      +seam                     0.636    0.664    0.559    1.859        -   0.921       -   0.054
+      +previous                 0.629    0.664    0.551    1.844    1.823   0.912   0.020   0.016
+      stem & first line         0.715    0.688    0.580    1.983        -   0.982       -   0.037
+      stem & page               0.722    0.667    0.549    1.938        -   0.960       -   0.082
+      stem & seam               0.654    0.686    0.580    1.919        -   0.950       -   0.101
+      stem & previous           0.678    0.676    0.571    1.925        -   0.953       -   0.094
+    babble: second of two consecutive words with the same stem (611): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      2.330    1.947    2.261    6.537        -   2.040       -       -
+      stem                      1.157    1.168    0.880    3.205    3.131   1.000   0.074   3.332
+      +place                    1.174    1.162    0.880    3.216        -   1.004       -  -0.011
+      +first line               1.172    1.162    0.880    3.214        -   1.003       -   0.002
+      +page                     1.124    1.090    0.847    3.060    3.012   0.962   0.048   0.154
+      +seam                     1.066    1.090    0.847    3.003        -   0.937       -   0.058
+      +previous                 1.054    1.090    0.811    2.955    2.894   0.924   0.061   0.047
+      stem & first line         1.168    1.161    0.880    3.209        -   1.001       -  -0.004
+      stem & page               1.106    1.103    0.844    3.054        -   0.953       -   0.151
+      stem & seam               1.088    1.152    0.880    3.120        -   0.973       -   0.085
+      stem & previous           1.075    1.088    0.857    3.020        -   0.942       -   0.185
+    BABBLE B hands 2 and 3: 611 pairs of consecutive words with the same stem among 21810 words
+      the same word      180  0.295
+      more than one      180  0.295
+      only prefix        125  0.205
+      only e              68  0.111
+      only ending         58  0.095
+      bits of the second word, prefix: stem alone 1.157, stem and the adjustment of the first word 1.075, after everything 1.054
+      bits of the second word, e: stem alone 1.168, stem and the adjustment of the first word 1.088, after everything 1.090
+      bits of the second word, ending: stem alone 0.880, stem and the adjustment of the first word 0.857, after everything 0.811
+      bits of the second word, whole: upper 3.131, after everything 2.894
+      most frequent pairs: qokeedy qokeedy (18), qokedy qokeedy (15), qokedy qokedy (14), qokeey qokeey (12), qokeedy qokedy (11), chedy chedy (9), qokeey qokedy (9), qokeedy qokeey (9), shedy shedy (8), qokeey qokeedy (8), ar ar (7), qokeey okeey (7)
+
+UNIT A hand 1: 10573 words, 112 pages; whole adjustment upper 1.363 bits, after the surroundings 1.309 (share 0.961, sd over folds 0.007, z language -5.44), after the earlier ciphertext too 1.290 (share 0.947); letters of 23 per word 0.29 and 0.29
+  z against latin suffix: -5.44
+  z against latin cut: -5.44
+  z against italian suffix: -5.44
+  z against italian cut: -5.44
+    all words (10573): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.081    1.139    1.667    3.887        -   2.864       -       -
+      stem                      0.646    0.502    0.208    1.357    1.363   1.000  -0.005   2.530
+      +place                    0.623    0.502    0.208    1.334        -   0.983       -   0.023
+      +first line               0.610    0.502    0.208    1.321        -   0.973       -   0.013
+      +page                     0.610    0.487    0.208    1.306    1.309   0.961  -0.003   0.015
+      +seam                     0.592    0.487    0.208    1.287        -   0.949       -   0.019
+      +previous                 0.592    0.487    0.208    1.287    1.290   0.947  -0.003   0.000
+      stem & first line         0.607    0.502    0.208    1.317        -   0.971       -   0.040
+      stem & page               0.646    0.482    0.208    1.337        -   0.985       -   0.021
+      stem & seam               0.608    0.502    0.208    1.319        -   0.972       -   0.039
+      stem & previous           0.623    0.500    0.208    1.331        -   0.981       -   0.026
+      a smaller set predicted better and was taken: prefix under +page -> +first line; prefix under +previous -> +seam; prefix under stem & page -> stem; e under +place -> stem; e under +first line -> stem; e under +seam -> +page; e under +previous -> +page; e | prefix under +previous -> +page; e under stem & first line -> stem; e under stem & seam -> stem; ending under +place -> stem; ending under +first line -> stem; ending under +page -> stem; ending | prefix, e under +page -> stem; ending under +seam -> stem; ending under +previous -> stem; ending | prefix, e under +previous -> stem; ending under stem & first line -> stem; ending under stem & page -> stem; ending under stem & seam -> stem; ending under stem & previous -> stem
+      shared under stem: prefix with e -0.005 bits, ending with prefix and e -0.001
+      shared under +page: prefix with e -0.002 bits, ending with prefix and e -0.001
+      shared under +previous: prefix with e -0.002 bits, ending with prefix and e -0.001
+    words with the stem of an item of rings 1, 3, 4 (1990): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.248    0.905    2.023    4.175        -   3.256       -       -
+      stem                      0.629    0.410    0.243    1.282    1.290   1.000  -0.007   2.893
+      +place                    0.625    0.410    0.243    1.278        -   0.997       -   0.004
+      +first line               0.623    0.410    0.243    1.276        -   0.995       -   0.002
+      +page                     0.623    0.380    0.243    1.245    1.250   0.969  -0.005   0.031
+      +seam                     0.591    0.380    0.243    1.213        -   0.946       -   0.032
+      +previous                 0.591    0.380    0.243    1.213    1.218   0.945  -0.005   0.000
+      stem & first line         0.617    0.410    0.243    1.271        -   0.991       -   0.012
+      stem & page               0.629    0.377    0.243    1.250        -   0.974       -   0.033
+      stem & seam               0.599    0.410    0.243    1.252        -   0.977       -   0.030
+      stem & previous           0.608    0.390    0.243    1.241        -   0.968       -   0.041
+    words with another stem (8583): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.043    1.193    1.584    3.820        -   2.779       -       -
+      stem                      0.650    0.524    0.200    1.375    1.379   1.000  -0.005   2.446
+      +place                    0.623    0.524    0.200    1.347        -   0.980       -   0.028
+      +first line               0.607    0.524    0.200    1.332        -   0.969       -   0.015
+      +page                     0.607    0.512    0.200    1.320    1.322   0.959  -0.002   0.012
+      +seam                     0.592    0.512    0.200    1.305        -   0.949       -   0.016
+      +previous                 0.592    0.512    0.200    1.305    1.307   0.947  -0.002   0.000
+      stem & first line         0.604    0.524    0.200    1.328        -   0.966       -   0.046
+      stem & page               0.650    0.506    0.200    1.357        -   0.987       -   0.018
+      stem & seam               0.610    0.524    0.200    1.334        -   0.970       -   0.041
+      stem & previous           0.626    0.525    0.200    1.352        -   0.984       -   0.022
+    words whose stem the unit has 10 times or more (7129): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.176    0.986    1.702    3.863        -   2.982       -       -
+      stem                      0.688    0.437    0.171    1.296    1.304   1.000  -0.009   2.568
+      +place                    0.656    0.437    0.171    1.263        -   0.975       -   0.032
+      +first line               0.653    0.437    0.171    1.260        -   0.973       -   0.003
+      +page                     0.653    0.416    0.171    1.240    1.244   0.954  -0.004   0.020
+      +seam                     0.626    0.416    0.171    1.213        -   0.936       -   0.027
+      +previous                 0.626    0.416    0.171    1.213    1.217   0.933  -0.004   0.000
+      stem & first line         0.649    0.437    0.171    1.257        -   0.970       -   0.039
+      stem & page               0.688    0.409    0.171    1.268        -   0.979       -   0.028
+      stem & seam               0.632    0.437    0.171    1.239        -   0.956       -   0.056
+      stem & previous           0.654    0.429    0.171    1.254        -   0.968       -   0.042
+    babble: second of two consecutive words with the same stem (166): bits per word left; share = of what the stem alone leaves (of the chain where it was measured, else of the sum); shared = sum - whole; taken = what the condition takes off the sum, in order, or alone on top of the stem
+      conditions               prefix        e   ending      sum    whole   share  shared   taken
+      none                      1.386    1.140    1.872    4.398        -   2.747       -       -
+      stem                      0.813    0.519    0.269    1.601    1.648   1.000  -0.047   2.797
+      +place                    0.802    0.519    0.269    1.590        -   0.993       -   0.011
+      +first line               0.800    0.519    0.269    1.588        -   0.992       -   0.002
+      +page                     0.800    0.484    0.269    1.552    1.605   0.974  -0.053   0.035
+      +seam                     0.768    0.484    0.269    1.520        -   0.949       -   0.032
+      +previous                 0.768    0.484    0.269    1.520    1.573   0.955  -0.053   0.000
+      stem & first line         0.803    0.519    0.269    1.591        -   0.994       -   0.010
+      stem & page               0.813    0.467    0.269    1.549        -   0.968       -   0.052
+      stem & seam               0.783    0.519    0.269    1.571        -   0.981       -   0.031
+      stem & previous           0.772    0.531    0.269    1.572        -   0.982       -   0.029
+    BABBLE A hand 1: 166 pairs of consecutive words with the same stem among 10573 words
+      the same word       92  0.554
+      only prefix         32  0.193
+      only ending         16  0.096
+      only e              14  0.084
+      more than one       12  0.072
+      bits of the second word, prefix: stem alone 0.813, stem and the adjustment of the first word 0.772, after everything 0.768
+      bits of the second word, e: stem alone 0.519, stem and the adjustment of the first word 0.531, after everything 0.484
+      bits of the second word, ending: stem alone 0.269, stem and the adjustment of the first word 0.269, after everything 0.269
+      bits of the second word, whole: upper 1.648, after everything 1.573
+      most frequent pairs: chol chol (23), daiin dain (8), daiin daiin (7), chor chor (6), shol shol (5), dy dy (5), dain daiin (5), okeey qokeey (3), shor shor (3), cthar cthar (2), sho sho (2), ychor chor (2)
+
+==============================================================================================================
+CONTROL TABLE (stem_edit_capacity): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      upper         after surroundings                      share                   sd share                  after all                  share all                    planted                      error                  error all
+  environment                      2        1.652 [1.642 1.662]     0.0991 [0.0942 0.1040]     0.0600 [0.0567 0.0633]     0.0102 [0.0093 0.0111]     0.0954 [0.0861 0.1046]     0.0578 [0.0518 0.0637]  -0.0000 [-0.0000 -0.0000]     0.0600 [0.0567 0.0633]     0.0578 [0.0518 0.0637]
+  previous                         2        1.689 [1.662 1.717]        1.432 [1.413 1.451]     0.8479 [0.8452 0.8506]     0.0172 [0.0130 0.0214]     0.1591 [0.1450 0.1732]     0.0943 [0.0844 0.1042]  -0.0000 [-0.0000 -0.0000]     0.8479 [0.8452 0.8506]     0.0943 [0.0844 0.1042]
+  message                          2        2.797 [2.791 2.804]        2.797 [2.791 2.804]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        2.797 [2.791 2.804]        1.000 [1.000 1.000]        2.703 [2.703 2.703]     0.0337 [0.0314 0.0360]     0.0337 [0.0314 0.0360]
+  half                             2        2.512 [2.509 2.514]        2.235 [2.234 2.236]     0.8897 [0.8892 0.8901]     0.0098 [0.0048 0.0148]        2.235 [2.234 2.236]     0.8897 [0.8892 0.8901]        1.926 [1.926 1.926]     0.1229 [0.1227 0.1232]     0.1229 [0.1227 0.1232]
+  page                             2        2.953 [2.922 2.984]        1.949 [1.929 1.969]     0.6598 [0.6597 0.6599]     0.0261 [0.0225 0.0297]        1.954 [1.929 1.980]     0.6617 [0.6599 0.6636]        1.340 [1.340 1.340]     0.2059 [0.2012 0.2106]     0.2078 [0.2012 0.2144]
+  latin suffix                     4        2.541 [1.957 2.989]        2.541 [1.957 2.989]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        2.541 [1.957 2.989]        1.000 [1.000 1.000]                          -                          -                          -
+  latin cut                        4        2.730 [2.068 2.959]        2.730 [2.068 2.959]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        2.730 [2.068 2.959]        1.000 [1.000 1.000]                          -                          -                          -
+  italian suffix                   2        1.191 [1.181 1.201]        1.191 [1.181 1.201]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        1.191 [1.181 1.201]        1.000 [1.000 1.000]                          -                          -                          -
+  italian cut                      2        1.745 [1.689 1.801]        1.745 [1.689 1.801]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        1.745 [1.689 1.801]        1.000 [1.000 1.000]                          -                          -                          -
+  B hand 2                         1                      1.911                      1.846                     0.9661                     0.0098                      1.812                     0.9485                          -                          -                          -
+  B hand 3                         1                      2.001                      1.931                     0.9650                     0.0179                      1.886                     0.9424                          -                          -                          -
+  B hands 2 and 3 (beside)         1                      1.943                      1.848                     0.9514                     0.0068                      1.787                     0.9198                          -                          -                          -
+  A hand 1 (beside)                1                      1.363                      1.309                     0.9606                     0.0073                      1.290                     0.9469                          -                          -                          -
+
+CHECKS (fixed in the registration)
+  surroundings |error| <= 0.15 over environment, message, half (every): worst +0.1232 of 6  -> pass
+  everything |error all| <= 0.15 over environment, previous, message, half (every): worst +0.1232 of 8  -> pass
+
+VERDICT (rule: z language <= -2 per unit)
+  B hand 2             value -3.447  power nan, effect seen at power nan = nan of the reference  -> holds (z language <= -2)
+  B hand 3             value -1.956  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: undecided
+  rule sha256 53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c, registered 2026-12-04T04:34:31Z; 26 rows, 240 s
+GATE B hand 2: share 0.966 (sd 0.010), z language -3.45, 1.846 bits = 0.41 letters of 23 per word after the surroundings, 1.812 bits after the earlier ciphertext too: MORE SPELLING THAN LANGUAGE
+GATE B hand 3: share 0.965 (sd 0.018), z language -1.96, 1.931 bits = 0.43 letters of 23 per word after the surroundings, 1.886 bits after the earlier ciphertext too: LIKE LANGUAGE
+GATE B hands 2 and 3 (beside, no verdict): share 0.951 (sd 0.007), z language -7.15, 1.848 bits = 0.41 letters of 23 per word after the surroundings, 1.787 bits after the earlier ciphertext too: MORE SPELLING THAN LANGUAGE
+GATE A hand 1 (beside, no verdict): share 0.961 (sd 0.007), z language -5.44, 1.309 bits = 0.29 letters of 23 per word after the surroundings, 1.290 bits after the earlier ciphertext too: MORE SPELLING THAN LANGUAGE

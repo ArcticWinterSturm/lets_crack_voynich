@@ -1,0 +1,117 @@
+{
+ "rule sha256": "53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c",
+ "rows": [
+  {
+   "kind": "candidate",
+   "name": "latin cut",
+   "text": "latin_aegidius_corboliensis_medicaminum",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.924737573611025,
+    "after surroundings": 2.924737573611025,
+    "after all": 2.924737573611025,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.924737573611025,
+    "ending +page": 2.924737573611025,
+    "ending +previous": 2.924737573611025
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin cut",
+   "text": "latin_de_bury_philobiblon",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.9592133663676794,
+    "after surroundings": 2.9592133663676794,
+    "after all": 2.9592133663676794,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.9592133663676794,
+    "ending +page": 2.9592133663676794,
+    "ending +previous": 2.9592133663676794
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin cut",
+   "text": "latin_legenda_aurea",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.5357454075858556,
+    "after surroundings": 2.5357454075858556,
+    "after all": 2.5357454075858556,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.5357454075858556,
+    "ending +page": 2.5357454075858556,
+    "ending +previous": 2.5357454075858556
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin cut",
+   "text": "latin_platearius_practica",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.0680923478595417,
+    "after surroundings": 2.0680923478595417,
+    "after all": 2.0680923478595417,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.0680923478595417,
+    "ending +page": 2.0680923478595417,
+    "ending +previous": 2.0680923478595417
+   }
+  }
+ ]
+}

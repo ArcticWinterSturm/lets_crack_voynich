@@ -1,0 +1,61 @@
+{
+ "rule sha256": "53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c",
+ "rows": [
+  {
+   "kind": "candidate",
+   "name": "italian cut",
+   "text": "italian_anonimo_romano_cronica",
+   "values": {
+    "words": 10843.0,
+    "upper": 1.8006407084486684,
+    "after surroundings": 1.8006407084486684,
+    "after all": 1.8006407084486684,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 1.8006407084486684,
+    "ending +page": 1.8006407084486684,
+    "ending +previous": 1.8006407084486684
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "italian cut",
+   "text": "italian_matteo_villani_cronica_vol1",
+   "values": {
+    "words": 10843.0,
+    "upper": 1.689147184921468,
+    "after surroundings": 1.689147184921468,
+    "after all": 1.689147184921468,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 1.689147184921468,
+    "ending +page": 1.689147184921468,
+    "ending +previous": 1.689147184921468
+   }
+  }
+ ]
+}

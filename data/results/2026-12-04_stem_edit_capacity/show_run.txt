@@ -1,0 +1,122 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+B: 23179 words; whole adjustment 1.947 bits after the stem, 1.856 after the surroundings, 1.791 after the earlier ciphertext too
+
+STEMS: the 5 most frequent stems of items of rings 1, 3, 4 in B (marks of one sign left out)
+  stem k y (1779 words, 32 adjustments; items 1:okeey, 1:okey)
+    prefix/e/ending    count  written as
+    qo/2/dy              307  qokeedy 307
+    qo/1/dy              275  qokedy 275
+    qo/2/y               262  qokeey 262
+    o/2/y                123  okeey 123
+    qo/-/y               112  qoky 112
+    o/1/dy               109  okedy 109
+    o/2/dy               103  okeedy 103
+    qo/1/y                89  qokey 89
+    -/2/dy                62  keedy 62
+    o/-/y                 49  oky 49
+    -/1/dy                47  kedy 47
+    o/1/y                 33  okey 33
+    y/2/y                 30  ykeey 30
+    y/2/dy                29  ykeedy 29
+    18 more adjustments, 149 words
+  stem t y (879 words, 28 adjustments; items 1:otey, 1:oty, 1:yty, 3:otey)
+    prefix/e/ending    count  written as
+    o/1/dy               140  otedy 140
+    o/2/y                 94  oteey 94
+    o/2/dy                89  oteedy 89
+    qo/1/dy               87  qotedy 87
+    qo/2/dy               76  qoteedy 76
+    o/-/y                 60  oty 60
+    qo/-/y                57  qoty 57
+    -/1/dy                40  tedy 40
+    o/1/y                 36  otey 36
+    qo/2/y                32  qoteey 32
+    y/2/dy                27  yteedy 27
+    y/1/dy                23  ytedy 23
+    y/2/y                 21  yteey 21
+    qo/1/y                20  qotey 20
+    14 more adjustments, 77 words
+  stem d ain (418 words, 2 adjustments; items 3:daiin)
+    prefix/e/ending    count  written as
+    -/-/aiin             307  daiin 307
+    -/-/ain              111  dain 111
+  stem k ar (326 words, 4 adjustments; items 1:qokar)
+    prefix/e/ending    count  written as
+    qo/-/-               141  qokar 141
+    o/-/-                109  okar 109
+    -/-/-                 50  kar 50
+    y/-/-                 26  ykar 26
+  stem k al (294 words, 4 adjustments; items 1:okal)
+    prefix/e/ending    count  written as
+    qo/-/-               170  qokal 170
+    o/-/-                 96  okal 96
+    -/-/-                 22  kal 22
+    y/-/-                  6  ykal 6
+
+PAGE f66r: every word with the stem t y; the page was held out when it was predicted
+  f66r.50 word 2 of 9, first line of a paragraph: pdaiin [oteedy] opchedy   written o/2/dy
+    from the surroundings (3.22 bits): prefix o (0.46; written 0.46), e 2 (0.45; written 0.45), ending dy (0.72; written 0.72)
+    with the earlier ciphertext (2.46 bits): prefix o (0.65; written 0.65), e 2 (0.45; written 0.45), ending dy (0.72; written 0.72)
+  f66r.53 word 2 of 10: shdy [qotedy] chdy   written qo/1/dy
+    from the surroundings (4.93 bits): prefix o (0.67; written 0.14), e 2 (0.61; written 0.34), ending dy (0.68; written 0.68)
+    with the earlier ciphertext (4.30 bits): prefix o (0.66; written 0.18), e 2 (0.61; written 0.34), ending dy (0.68; written 0.68)
+  f66r.53 word 9 of 10: dar [qotey] kolar   written qo/1/y
+    from the surroundings (7.05 bits): prefix o (0.77; written 0.09), e 2 (0.56; written 0.38), ending dy (0.64; written 0.36)
+    with the earlier ciphertext (8.20 bits): prefix o (0.91; written 0.02), e 2 (0.56; written 0.38), ending dy (0.64; written 0.36)
+  f66r.60 word 6 of 9: qopchy [qoty] chedaiir   written qo/-/y
+    from the surroundings (4.96 bits): prefix o (0.53; written 0.34), e 1 (0.46; written 0.11), ending dy (0.61; written 0.39)
+    with the earlier ciphertext (5.08 bits): prefix o (0.55; written 0.31), e 1 (0.46; written 0.11), ending dy (0.61; written 0.39)
+  f66r.72 word 2 of 10: sshedy [oteedy] ykeeody   written o/2/dy
+    from the surroundings (3.91 bits): prefix qo (0.39; written 0.38), e 1 (0.45; written 0.35), ending dy (0.58; written 0.58)
+    with the earlier ciphertext (4.11 bits): prefix qo (0.51; written 0.26), e 1 (0.45; written 0.35), ending dy (0.58; written 0.58)
+  f66r.75 word 8 of 11: alkey [otey] ltsholy   written o/1/y
+    from the surroundings (3.57 bits): prefix o (0.50; written 0.50), e 1 (0.46; written 0.46), ending dy (0.62; written 0.38)
+    with the earlier ciphertext (2.82 bits): prefix o (0.54; written 0.54), e 1 (0.46; written 0.46), ending dy (0.62; written 0.38)
+  f66r.79 word 2 of 8: sheol [oteey] ldaiin   written o/2/y
+    from the surroundings (3.69 bits): prefix o (0.41; written 0.41), e 1 (0.43; written 0.42), ending dy (0.59; written 0.41)
+    with the earlier ciphertext (3.20 bits): prefix o (0.43; written 0.43), e 1 (0.43; written 0.42), ending dy (0.59; written 0.41)
+
+PAIRS: 959 pairs of words of one page with the same stem of an item, the same place class and third of the line, both or neither in a first line, the same unit before and after, and a different adjustment; the 3 with the most bits after everything, one per stem
+  stem k y, 16.39 bits for the two after everything
+    f114r.37   odar or aiin otshedy okaiin [yky] ols ol kaiin chees air qotaiin chedaiiin
+      written y/-/y; with the earlier ciphertext: prefix o (0.62; written 0.13), e 2 (0.53; written 0.09), ending dy (0.52; written 0.48)
+    f114r.41   oshey daiin sheody qoty cheey taiin qokaiin [qokeeedy] oqotaiiin o qoeeosain
+      written qo/3/dy; with the earlier ciphertext: prefix o (0.60; written 0.29), e 2 (0.55; written 0.08), ending dy (0.54; written 0.54)
+  stem t y, 14.15 bits for the two after everything
+    f48v.4     dchedy tchddy otsh okeey [ty] otar alchdy yteedy oteed y kedy m
+      written -/-/y; with the earlier ciphertext: prefix o (0.59; written 0.07), e 1 (0.58; written 0.14), ending dy (0.82; written 0.18)
+    f48v.4     dchedy tchddy otsh okeey ty otar alchdy [yteedy] oteed y kedy m
+      written y/2/dy; with the earlier ciphertext: prefix o (0.57; written 0.06), e 1 (0.58; written 0.27), ending dy (0.82; written 0.82)
+  stem k al, 10.27 bits for the two after everything
+    f78v.11    qol chedy qol okeey [ykal] ol chdy qokain chcthy daiin
+      written y/-/-; with the earlier ciphertext: prefix qo (0.64; written 0.00), e - (1.00; written 1.00), ending - (1.00; written 1.00)
+    f78v.22    okol shey ol shedy [okal] okchey okeol ol chedy qol
+      written o/-/-; with the earlier ciphertext: prefix qo (0.78; written 0.20), e - (1.00; written 1.00), ending - (1.00; written 1.00)
+
+BABBLE: 640 pairs of consecutive words with the same stem in B
+  the two words agree: seen, and expected if the second took its adjustment from all words of its stem
+    prefix             0.573 seen, 0.525 expected
+    e                  0.681 seen, 0.559 expected
+    ending             0.692 seen, 0.578 expected
+    whole adjustment   0.297 seen, 0.214 expected
+  the first 20 that differ
+  f26r.5     qokeedy      qo/2/dy      | qokedy       qo/1/dy      differs in e
+  f26r.8     qokeedy      qo/2/dy      | qokedy       qo/1/dy      differs in e
+  f26v.1     ypchedy      y/1/dy       | ypchdy       y/-/dy       differs in e
+  f26v.5     opchedy      o/1/dy       | ofchy        o/-/y        differs in e, ending
+  f31r.7     qokedy       qo/1/dy      | ykeedy       y/2/dy       differs in prefix, e
+  f31r.10    okedy        o/1/dy       | qokedy       qo/1/dy      differs in prefix
+  f31r.10    qokedy       qo/1/dy      | qokeedy      qo/2/dy      differs in e
+  f31v.1     otedy        o/1/dy       | oteedy       o/2/dy       differs in e
+  f31v.3     okedy        o/1/dy       | okey         o/1/y        differs in ending
+  f33r.2     okaldy       o/-/dy       | qokaldy      qo/-/dy      differs in prefix
+  f33r.2     qotar        qo/-/-       | otar         o/-/-        differs in prefix
+  f33v.2     ytam         y/-/-        | otam         o/-/-        differs in prefix
+  f34v.7     chedy        -/1/dy       | chey         -/1/y        differs in ending
+  f34v.7     qokedy       qo/1/dy      | okey         o/1/y        differs in prefix, ending
+  f34v.9     qokeey       qo/2/y       | keedy        -/2/dy       differs in prefix, ending
+  f39r.13    otedy        o/1/dy       | tedy         -/1/dy       differs in prefix
+  f39v.4     ykedy        y/1/dy       | qokedy       qo/1/dy      differs in prefix
+  f40r.2     qokar        qo/-/-       | okar         o/-/-        differs in prefix
+  f40r.5     qokar        qo/-/-       | okar         o/-/-        differs in prefix
+  f40r.10    chdy         -/-/dy       | ychey        y/1/y        differs in prefix, e, ending

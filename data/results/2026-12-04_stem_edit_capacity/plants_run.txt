@@ -1,0 +1,100 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/italian_anonimo_romano_cronica.txt d4f94864802f (period), data/period/italian_cennini_libro_dellarte.txt 1c628d8456b9 (period), data/period/italian_libro_di_sidrach.txt eb6f765377ad (period), data/period/italian_northern_giacomino_verona.txt c9e9f9810434 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609, stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b
+CONTROL box.control 0.1: stem_edit_capacity
+registered 2026-12-04T03:42:36Z before any measurement; rule sha256 53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "89dd119a7196ec0690b8b8ee7484802c9889c9659fc770548db6f4816b18ec12",
+ "name": "stem_edit_capacity",
+ "plant": null,
+ "rule": {
+  "changes": "the tool was built on planted texts only; nothing of the manuscript was measured by this code before. Two looks at planted texts changed it: the shape of the stem (head, last unit, has e) and the conditions taken together with the stem and the shape were added after `environment` came back at 0.24 of the upper bound and `message` 0.18 over the planted entropy; a stronger L2 was added to the choice and the tolerance of the control was set to 0.15 after `half` came back 0.125 over. A first registration (rule sha256 9b87047d...) measured the plants only (plants_first_run.txt, passed); its language part did not finish one text in nine minutes and printed nothing, so values of conditions a text has fewer than five times are now dropped and the plants are measured again. One Latin text timed after that gave more bits after the page than after the stem alone (2.89 against 2.65): a group without information added noise, which would lift the share of the language over 1 and make the manuscript look lower than it is; so for every set the model taken is now the best on the validation fold among the set and the sets before it. The design was changed before any registration: surroundings and earlier ciphertext apart, the page adaptive (earlier lines only), the threshold against a natural language instead of fixed shares.",
+  "checks": [
+   {
+    "candidates": [
+     "environment",
+     "message",
+     "half"
+    ],
+    "condition": "|error| <= 0.15",
+    "name": "surroundings",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "environment",
+     "previous",
+     "message",
+     "half"
+    ],
+    "condition": "|error all| <= 0.15",
+    "name": "everything",
+    "summary": "every"
+   }
+  ],
+  "holds": "z language <= -2",
+  "power": null,
+  "prediction": "share = bits of the whole adjustment (prefix, runs of e, ending; chain rule) left on held-out pages after the SURROUNDINGS (stem, place in the line, first line of the paragraph, adaptive page: the running frequencies of the adjustments in the earlier lines of the page and paragraph) over the bits left after the stem alone. The EARLIER CIPHERTEXT (seam, adjustment of the word before) is a state and is reported beside as `share all`, never in the verdict. error = (returned after the surroundings - planted) / upper, error all the same after everything. Reference: Latin texts, stem = word without the longest listed suffix, adjustment = the suffix, laid on the lines of B hand 2, the same code. z language = (share of the unit - mean share of the reference texts) / sqrt(sd over the five folds of the unit squared + sd over all folds of all reference texts squared). Per unit (B hand 2, B hand 3): MORE SPELLING THAN LANGUAGE when z language <= -2, CARRIES MORE THAN AN ENDING when z language >= 2, LIKE LANGUAGE between; a word only with the control passed (the planted entropy of environment, message and half back within 0.15 of the upper bound after the surroundings, and of those and previous after everything). Italian and the neutral cut (last two letters) are shown beside. Expected: the manuscript a little under Latin (share 0.85 to 0.95 against 0.95 to 1.0), since the number of e goes with the page (I219) and the first word of a line differs (I388), while a language laid on foreign lines has no place and little page; the prefix nearly free (I388), the ending the least free. The estimate reads high by up to about 0.13 of the upper bound on planted texts of this size; the language is read by the same estimate.",
+  "show": [
+   "upper",
+   "after surroundings",
+   "share",
+   "sd share",
+   "after all",
+   "share all",
+   "planted",
+   "error",
+   "error all"
+  ]
+ },
+ "script": "edit_capacity.py",
+ "script sha256": "cbfbf66c0aaee735bd3c851a1e424defeb681eef3049f837d322836d7f66d232",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  share = bits of the whole adjustment (prefix, runs of e, ending; chain rule) left on held-out pages after the SURROUNDINGS (stem, place in the line, first line of the paragraph, adaptive page: the running frequencies of the adjustments in the earlier lines of the page and paragraph) over the bits left after the stem alone. The EARLIER CIPHERTEXT (seam, adjustment of the word before) is a state and is reported beside as `share all`, never in the verdict. error = (returned after the surroundings - planted) / upper, error all the same after everything. Reference: Latin texts, stem = word without the longest listed suffix, adjustment = the suffix, laid on the lines of B hand 2, the same code. z language = (share of the unit - mean share of the reference texts) / sqrt(sd over the five folds of the unit squared + sd over all folds of all reference texts squared). Per unit (B hand 2, B hand 3): MORE SPELLING THAN LANGUAGE when z language <= -2, CARRIES MORE THAN AN ENDING when z language >= 2, LIKE LANGUAGE between; a word only with the control passed (the planted entropy of environment, message and half back within 0.15 of the upper bound after the surroundings, and of those and previous after everything). Italian and the neutral cut (last two letters) are shown beside. Expected: the manuscript a little under Latin (share 0.85 to 0.95 against 0.95 to 1.0), since the number of e goes with the page (I219) and the first word of a line differs (I388), while a language laid on foreign lines has no place and little page; the prefix nearly free (I388), the ending the least free. The estimate reads high by up to about 0.13 of the upper bound on planted texts of this size; the language is read by the same estimate.
+changes of the tool after an earlier look (known before this run):
+  the tool was built on planted texts only; nothing of the manuscript was measured by this code before. Two looks at planted texts changed it: the shape of the stem (head, last unit, has e) and the conditions taken together with the stem and the shape were added after `environment` came back at 0.24 of the upper bound and `message` 0.18 over the planted entropy; a stronger L2 was added to the choice and the tolerance of the control was set to 0.15 after `half` came back 0.125 over. A first registration (rule sha256 9b87047d...) measured the plants only (plants_first_run.txt, passed); its language part did not finish one text in nine minutes and printed nothing, so values of conditions a text has fewer than five times are now dropped and the plants are measured again. One Latin text timed after that gave more bits after the page than after the stem alone (2.89 against 2.65): a group without information added noise, which would lift the share of the language over 1 and make the manuscript look lower than it is; so for every set the model taken is now the best on the validation fold among the set and the sets before it. The design was changed before any registration: surroundings and earlier ciphertext apart, the page adaptive (earlier lines only), the threshold against a natural language instead of fixed shares.
+
+PART plants
+PLANTS on the words and shape of B hand 2: planted bits per word, returned after the stem alone (upper), after the surroundings, after everything; whole adjustment, then prefix / e / ending
+  environment  0: whole -0.000 -> 1.642 / 0.104 / 0.105  error +0.063, after all +0.064  | prefix -0.000 -> 0.964 / 0.021 / 0.021  e -0.000 -> 0.780 / 0.067 / 0.067  ending -0.000 -> 0.482 / 0.013 / 0.013
+  environment  1: whole -0.000 -> 1.662 / 0.094 / 0.086  error +0.057, after all +0.052  | prefix -0.000 -> 0.781 / 0.022 / 0.017  e -0.000 -> 0.769 / 0.057 / 0.057  ending -0.000 -> 0.517 / 0.017 / 0.017
+  previous     0: whole -0.000 -> 1.717 / 1.451 / 0.145  error +0.845, after all +0.084  | prefix -0.000 -> 0.959 / 0.866 / 0.035  e -0.000 -> 0.743 / 0.612 / 0.082  ending -0.000 -> 0.345 / 0.346 / 0.035
+  previous     1: whole -0.000 -> 1.662 / 1.413 / 0.173  error +0.851, after all +0.104  | prefix -0.000 -> 0.736 / 0.659 / 0.034  e -0.000 -> 0.798 / 0.674 / 0.102  ending -0.000 -> 0.578 / 0.494 / 0.034
+  message      0: whole 2.703 -> 2.804 / 2.804 / 2.804  error +0.036, after all +0.036  | prefix 1.213 -> 1.240 / 1.240 / 1.240  e 0.887 -> 0.932 / 0.932 / 0.932  ending 0.603 -> 0.612 / 0.612 / 0.612
+  message      1: whole 2.703 -> 2.791 / 2.791 / 2.791  error +0.031, after all +0.031  | prefix 1.213 -> 1.237 / 1.237 / 1.237  e 0.887 -> 0.930 / 0.930 / 0.930  ending 0.603 -> 0.615 / 0.615 / 0.615
+  half         0: whole 1.926 -> 2.509 / 2.234 / 2.234  error +0.123, after all +0.123  | prefix 0.939 -> 1.192 / 0.995 / 0.995  e 0.698 -> 0.853 / 0.764 / 0.764  ending 0.490 -> 0.554 / 0.536 / 0.536
+  half         1: whole 1.926 -> 2.514 / 2.236 / 2.236  error +0.123, after all +0.123  | prefix 0.939 -> 1.123 / 0.983 / 0.983  e 0.698 -> 0.912 / 0.784 / 0.784  ending 0.490 -> 0.592 / 0.531 / 0.531
+  page         0: whole 1.340 -> 2.984 / 1.969 / 1.980  error +0.211, after all +0.214  | prefix 0.683 -> 1.263 / 0.778 / 0.778  e 0.513 -> 0.949 / 0.720 / 0.720  ending 0.368 -> 0.630 / 0.418 / 0.429
+  page         1: whole 1.340 -> 2.922 / 1.929 / 1.929  error +0.201, after all +0.201  | prefix 0.683 -> 1.270 / 0.776 / 0.776  e 0.513 -> 0.958 / 0.701 / 0.701  ending 0.368 -> 0.620 / 0.417 / 0.417
+
+==============================================================================================================
+CONTROL TABLE (stem_edit_capacity): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      upper         after surroundings                      share                   sd share                  after all                  share all                    planted                      error                  error all
+  environment                      2        1.652 [1.642 1.662]     0.0991 [0.0942 0.1040]     0.0600 [0.0567 0.0633]     0.0102 [0.0093 0.0111]     0.0954 [0.0861 0.1046]     0.0578 [0.0518 0.0637]  -0.0000 [-0.0000 -0.0000]     0.0600 [0.0567 0.0633]     0.0578 [0.0518 0.0637]
+  previous                         2        1.689 [1.662 1.717]        1.432 [1.413 1.451]     0.8479 [0.8452 0.8506]     0.0172 [0.0130 0.0214]     0.1591 [0.1450 0.1732]     0.0943 [0.0844 0.1042]  -0.0000 [-0.0000 -0.0000]     0.8479 [0.8452 0.8506]     0.0943 [0.0844 0.1042]
+  message                          2        2.797 [2.791 2.804]        2.797 [2.791 2.804]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]        2.797 [2.791 2.804]        1.000 [1.000 1.000]        2.703 [2.703 2.703]     0.0337 [0.0314 0.0360]     0.0337 [0.0314 0.0360]
+  half                             2        2.512 [2.509 2.514]        2.235 [2.234 2.236]     0.8897 [0.8892 0.8901]     0.0098 [0.0048 0.0148]        2.235 [2.234 2.236]     0.8897 [0.8892 0.8901]        1.926 [1.926 1.926]     0.1229 [0.1227 0.1232]     0.1229 [0.1227 0.1232]
+  page                             2        2.953 [2.922 2.984]        1.949 [1.929 1.969]     0.6598 [0.6597 0.6599]     0.0261 [0.0225 0.0297]        1.954 [1.929 1.980]     0.6617 [0.6599 0.6636]        1.340 [1.340 1.340]     0.2059 [0.2012 0.2106]     0.2078 [0.2012 0.2144]
+
+CHECKS (fixed in the registration)
+  surroundings |error| <= 0.15 over environment, message, half (every): worst +0.1232 of 6  -> pass
+  everything |error all| <= 0.15 over environment, previous, message, half (every): worst +0.1232 of 8  -> pass
+
+VERDICT (rule: z language <= -2 per unit)
+  VERDICT: undecided
+  rule sha256 53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c, registered 2026-12-04T03:42:36Z; 10 rows, 388 s

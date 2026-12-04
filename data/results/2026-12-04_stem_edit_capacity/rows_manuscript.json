@@ -1,0 +1,73 @@
+{
+ "rule sha256": "53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c",
+ "rows": [
+  {
+   "kind": "manuscript",
+   "name": "B hand 2",
+   "text": "B hand 2",
+   "values": {
+    "words": 10843.0,
+    "upper": 1.9107183851747616,
+    "after surroundings": 1.845852040569151,
+    "after all": 1.8122816290899941,
+    "share": 0.9660513317352741,
+    "share all": 0.948481808282928,
+    "sd share": 0.009847954073852307,
+    "fold shares": [
+     0.9577181578501468,
+     0.9721214577818893,
+     0.9624832993060595,
+     0.9803814730684135,
+     0.9580756462538896
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": -3.4472813347966684,
+    "prefix stem": 0.6826198870083714,
+    "prefix +page": 0.6226664740200528,
+    "prefix +previous": 0.5890960625408957,
+    "e stem": 0.690555436114702,
+    "e +page": 0.6932261776711557,
+    "e +previous": 0.6932261776711557,
+    "ending stem": 0.5536802570070948,
+    "ending +page": 0.5536802570070948,
+    "ending +previous": 0.5536802570070948
+   }
+  },
+  {
+   "kind": "manuscript",
+   "name": "B hand 3",
+   "text": "B hand 3",
+   "values": {
+    "words": 10967.0,
+    "upper": 2.000908253540705,
+    "after surroundings": 1.930887648591547,
+    "after all": 1.8855643327804485,
+    "share": 0.9650055894240763,
+    "share all": 0.9423542181126249,
+    "sd share": 0.01789052551514128,
+    "fold shares": [
+     0.9837954240514325,
+     0.9526850420929531,
+     0.9456314928751595,
+     0.9853283209446816,
+     0.967870762895529
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": -1.9560303327203479,
+    "prefix stem": 0.7312651412842507,
+    "prefix +page": 0.678494634789507,
+    "prefix +previous": 0.6301521390765488,
+    "e stem": 0.7314948854631342,
+    "e +page": 0.722408807941146,
+    "e +previous": 0.722408807941146,
+    "ending stem": 0.5354202341324161,
+    "ending +page": 0.5354202341324161,
+    "ending +previous": 0.5354202341324161
+   }
+  }
+ ]
+}

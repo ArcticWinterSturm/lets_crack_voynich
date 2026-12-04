@@ -1,0 +1,117 @@
+{
+ "rule sha256": "53d33b9bbf10ba4f745e2f136fe1eb257df6ab8813998a045ac5651aa0aed85c",
+ "rows": [
+  {
+   "kind": "candidate",
+   "name": "latin suffix",
+   "text": "latin_aegidius_corboliensis_medicaminum",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.6524463200651502,
+    "after surroundings": 2.6524463200651502,
+    "after all": 2.6524463200651502,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.6524463200651502,
+    "ending +page": 2.6524463200651502,
+    "ending +previous": 2.6524463200651502
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin suffix",
+   "text": "latin_de_bury_philobiblon",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.988731758140697,
+    "after surroundings": 2.988731758140697,
+    "after all": 2.988731758140697,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.988731758140697,
+    "ending +page": 2.988731758140697,
+    "ending +previous": 2.988731758140697
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin suffix",
+   "text": "latin_legenda_aurea",
+   "values": {
+    "words": 10843.0,
+    "upper": 2.4296137954365613,
+    "after surroundings": 2.4296137954365613,
+    "after all": 2.4296137954365613,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 2.4296137954365613,
+    "ending +page": 2.4296137954365613,
+    "ending +previous": 2.4296137954365613
+   }
+  },
+  {
+   "kind": "candidate",
+   "name": "latin suffix",
+   "text": "latin_platearius_practica",
+   "values": {
+    "words": 10843.0,
+    "upper": 1.957093442915365,
+    "after surroundings": 1.957093442915365,
+    "after all": 1.957093442915365,
+    "share": 1.0,
+    "share all": 1.0,
+    "sd share": 0.0,
+    "fold shares": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "planted": NaN,
+    "error": NaN,
+    "error all": NaN,
+    "z language": NaN,
+    "ending stem": 1.957093442915365,
+    "ending +page": 1.957093442915365,
+    "ending +previous": 1.957093442915365
+   }
+  }
+ ]
+}
