@@ -30,7 +30,6 @@ from __future__ import annotations
 
 import random
 import argparse
-import statistics
 import collections
 from pathlib import Path
 from dataclasses import dataclass
@@ -99,7 +98,8 @@ PREDICTION = (
     " hand 5, the page the question comes from: it is not in the main unit) when the unit has the size, the main"
     " unit without the first and last words of lines and without first lines of paragraphs. The size gate is on the"
     " unit, not on a row: a unit is measured when it has at least as many pairs of different bodies as the smallest"
-    " size (every page, every 2nd page of the main unit) at which every registered planted text is read right."
+    " shape (the main unit, every 2nd page of it) on which every registered planted text is read right; the size of"
+    " a shape is its own number of pairs of different bodies, not that of the texts planted on it."
     " Control on the words, bodies and shape of B hands 2 and 3, 5 % local slips, 20 texts of each: choice (the o of"
     " a word of null n, so it carries what the o has with the body of the word after); batch line, batch 2 lines,"
     " batch paragraph (every stretch and body draws on its own, kept fully): each read as a setting in at most 2 of"
@@ -135,7 +135,12 @@ CHANGES = (
     " over null c alone, at the limits 0.01 and 0.05; null n, the main null of the brief, stands beside it in every"
     " table and the report says so when the two disagree. 'A batch is read as a batch' is not among the checks: the"
     " brief asks only that a batch is not read as a setting, and batches kept by half are under the reach of the"
-    " pairs of the same body (0 to 4 of 6)."
+    " pairs of the same body (0 to 4 of 6). THIS IS THE THIRD REGISTRATION. The second (rule sha256 216bcfad…)"
+    " passed its control (choice 0, batches 0, 1 and 2, settings kept fully and by half 20 of 20 each), but its"
+    " size gate compared a unit with the median number of pairs of the PLANTED texts (about 6000: a planted setting"
+    " makes more bodies free) and not with the pairs of the shape they were planted on (5786), so it would have"
+    " refused the very unit the control ran on; the manuscript was not measured under it. Only the gate is changed"
+    " here (the size of a shape is its own number of pairs); the planted texts have the same seed and streams."
 )
 WORDS = {
     "setting": "A SETTING ACROSS BODIES",
@@ -374,30 +379,38 @@ def value_line(values: dict, nulls: tuple[str, ...]) -> str:
     return " | ".join(cells) + f" | {WORDS[word_of(values)]}"
 
 
-def needed_pairs(run: control.Control) -> tuple[int | None, list[str]]:
+def needed_pairs(run: control.Control, shapes: dict[str, int]) -> tuple[int | None, list[str]]:
     """
-    The smallest size at which every registered planted text is read right: the quiet ones as a setting in at most
+    The smallest shape on which every registered planted text is read right: the quiet ones as a setting in at most
     SILENT of PLANTS, the settings in at least POWER.
 
+    Args:
+        run: The run with the rows of the planted texts.
+        shapes: Per tail of the names of the rows of a shape ("" for the main unit) the number of pairs of
+            different bodies of that shape itself (a planted setting makes more bodies free, so the planted texts
+            have more pairs than the shape they stand on).
+
     Returns:
-        The median number of pairs of different bodies of the planted texts of that size (None: at no size), and a
-        line per size.
+        The number of pairs of the smallest such shape (None: on no shape), and a line per shape.
     """
     needed, lines = None, []
-    for label, tail in (("every page", ""), (f"every {THIN}. page", f" on every {THIN}. page")):
-        read, pairs = {}, []
+    for tail, size in shapes.items():
+        read = {}
         for kind in (*QUIET, *LOUD):
             rows = [row.values for row in run.rows if row.kind == "candidate" and row.name == kind + tail]
             read[kind] = sum(row["setting"] for row in rows)
-            pairs.extend(row["pairs"] for row in rows)
-        size = int(statistics.median(pairs))
         lines.append(
-            f"  {label}: {size} pairs; read as a setting of {PLANTS}: "
+            f"  {'the main unit' if not tail else tail.strip()}: {size} pairs; read as a setting of {PLANTS}: "
             + ", ".join(f"{kind} {n}" for kind, n in read.items())
         )
-        if all(read[kind] <= SILENT for kind in QUIET) and all(read[kind] >= POWER for kind in LOUD):
+        right = all(read[kind] <= SILENT for kind in QUIET) and all(read[kind] >= POWER for kind in LOUD)
+        if right and (needed is None or size < needed):
             needed = size
     return needed, lines
+
+
+def pairs_of_shape(corpus: edit.Corpus) -> int:
+    return inserted.sizes(inserted.gauge_of(inserted.field_of(corpus), "different"))["pairs"]
 
 
 def manuscript_part(run: control.Control, texts: dict) -> None:
@@ -406,8 +419,10 @@ def manuscript_part(run: control.Control, texts: dict) -> None:
         print(f"THE CONTROL FAILED ({', '.join(failed)}): THE MANUSCRIPT IS NOT MEASURED")
         return
 
-    needed, lines = needed_pairs(run)
-    print("COUNTS GATE: the size the measure needs (pairs of different bodies of the planted texts)")
+    shape = edit.manuscript_corpus(MAIN_UNIT, texts[MAIN_UNIT])
+    thin = endings.every_nth_page(shape, THIN)
+    needed, lines = needed_pairs(run, {"": pairs_of_shape(shape), f" on every {THIN}. page": pairs_of_shape(thin)})
+    print("COUNTS GATE: the size the measure needs (pairs of different bodies of the shape the texts are planted on)")
     print("\n".join(lines))
     if needed is None:
         print("COUNTS GATE: at no size is every planted text read right; THE MANUSCRIPT IS NOT MEASURED")
@@ -421,7 +436,7 @@ def manuscript_part(run: control.Control, texts: dict) -> None:
     for name, skip in rows:
         corpus = edit.manuscript_corpus(name, texts[name])
         label = name + (f" without {skip}" if skip != "nothing" else "")
-        size = inserted.sizes(inserted.gauge_of(inserted.field_of(corpus), "different"))["pairs"]
+        size = pairs_of_shape(corpus)
         if size < needed:
             print(f"\nUNIT {label}: the unit has {size} pairs, fewer than {needed}: NOT MEASURED")
             continue

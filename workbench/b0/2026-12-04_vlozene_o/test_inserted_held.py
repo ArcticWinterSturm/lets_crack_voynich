@@ -61,9 +61,18 @@ def test_the_size_gate_takes_the_smallest_size_read_right() -> None:
         return out
 
     thin = f" on every {held.THIN}. page"
-    needed, lines = held.needed_pairs(SimpleNamespace(rows=rows("", 20, 5000) + rows(thin, 20, 2500)))
+    shapes = {"": 5000, thin: 2500}
+    needed, lines = held.needed_pairs(SimpleNamespace(rows=rows("", 20, 5400) + rows(thin, 20, 2700)), shapes)
     assert needed == 2500 and len(lines) == 2
-    needed, _ = held.needed_pairs(SimpleNamespace(rows=rows("", 19, 5000) + rows(thin, 12, 2500)))
+    needed, _ = held.needed_pairs(SimpleNamespace(rows=rows("", 19, 5400) + rows(thin, 12, 2700)), shapes)
     assert needed == 5000
-    needed, _ = held.needed_pairs(SimpleNamespace(rows=rows("", 10, 5000) + rows(thin, 12, 2500)))
+    needed, _ = held.needed_pairs(SimpleNamespace(rows=rows("", 10, 5400) + rows(thin, 12, 2700)), shapes)
     assert needed is None
+
+
+def test_rows_without_edge_words_and_first_lines_are_measured() -> None:
+    text = made_up.mixed_pages(pages=3)
+    whole = held.pairs_of_shape(text)
+    for skip in ("edge words", "first lines"):
+        found = held.measure(held.Case(text, skip, held.PLANT_NULLS, 10), random.Random(2))
+        assert 0 < found["pairs"] < whole
