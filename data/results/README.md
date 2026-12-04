@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-835 běhů, 45 obalů rodin; výsledek zapsaný u 525, „nezapsáno“ u 310.
+836 běhů, 45 obalů rodin; výsledek zapsaný u 526, „nezapsáno“ u 310.
 
 ## 2026-12-04
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [carrier_stem_walk](2026-12-04_carrier_stem_walk/README.md) | — | Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic). | I411 | `workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), stem_language_a.py (navazující zkouška C: jazyk A), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p` |
+| [stem_edit_capacity](2026-12-04_stem_edit_capacity/README.md) | — | Úprava není pravopis okolí: po okolí jí zbývá 96,6 % (ruka 2) a 96,5 % (ruka 3) bitů, po předchozím šifrovém textu 94,8 % a 94,2 %. Brána proti jazyku vyšla po rukou různě (ruka 2 „víc pravopis než jazyk“, z −3,45; ruka 3 „jako jazyk“, z −1,96), tedy podle registrace nerozhodnuto; latina i italština mají podíl přesně 1,000, takže brána měří jen to, že okolí v rukopise bere 3,5 %. Kontrola prošla. | I412 | `workbench/b0/2026-12-04_uprava/edit_common.py (slovo, podmínky, odhad, zasazené texty, řez jazyka), edit_capacity.py (registrace, části běhu, tabulky, brána, žvatlání), edit_show.py (ukázka na slovech), test_edit_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py` |
 
 ## 2026-12-02
 
