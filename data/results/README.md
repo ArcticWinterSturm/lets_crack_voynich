@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-836 běhů, 45 obalů rodin; výsledek zapsaný u 526, „nezapsáno“ u 310.
+837 běhů, 45 obalů rodin; výsledek zapsaný u 527, „nezapsáno“ u 310.
 
 ## 2026-12-04
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [carrier_stem_walk](2026-12-04_carrier_stem_walk/README.md) | — | Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic). | I411 | `workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), stem_language_a.py (navazující zkouška C: jazyk A), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p` |
+| [edit_sequence](2026-12-04_edit_sequence/README.md) | — | Nerozhodnuto podle registrace (kontrola neprošla): zpráva v číslicích bez stavu je v pořadí neviditelná, takže ji pořadí nevyloučí ani nepotvrdí. Co data říkají vedle: ruka 2 není „volba bez paměti“ (0,0273 bitu proti 0,0099 u nuly a, p 0,005; proti nule s 0,0184, p 0,005) a leží nad rozsahem zasazené zprávy (0,0024 až 0,0138); ruka 3 má 0,0083 proti 0,0034 (p 0,075) a nad nulami (b) a (s) nic; A nic. Je to 1 % bitů úpravy, ze 40 % opakování téhož symbolu, a přežije rozdání uvnitř řádku (p 0,030 a 0,915): úpravy se drží po řádcích, pořadí uvnitř řádku vidět není. | I413 | `workbench/b0/2026-12-04_retez/chain_common.py (řetězy, rozložení, základ, míra, nuly, zasazené texty), chain_sequence.py (registrace, části běhu, brána), chain_battery.py (baterie), chain_show.py (ukázka na slovech), test_chain_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py` |
 | [stem_edit_capacity](2026-12-04_stem_edit_capacity/README.md) | — | Úprava není pravopis okolí: po okolí jí zbývá 96,6 % (ruka 2) a 96,5 % (ruka 3) bitů, po předchozím šifrovém textu 94,8 % a 94,2 %. Brána proti jazyku vyšla po rukou různě (ruka 2 „víc pravopis než jazyk“, z −3,45; ruka 3 „jako jazyk“, z −1,96), tedy podle registrace nerozhodnuto; latina i italština mají podíl přesně 1,000, takže brána měří jen to, že okolí v rukopise bere 3,5 %. Kontrola prošla. | I412 | `workbench/b0/2026-12-04_uprava/edit_common.py (slovo, podmínky, odhad, zasazené texty, řez jazyka), edit_capacity.py (registrace, části běhu, tabulky, brána, žvatlání), edit_show.py (ukázka na slovech), test_edit_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py` |
 
 ## 2026-12-02
