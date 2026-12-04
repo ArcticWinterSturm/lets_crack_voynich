@@ -2,8 +2,10 @@
 box.wheel.dealt_items: the items of a ring dealt among its places, the marks kept, the arcs of the places kept.
 """
 
+import os
 import sys
 import random
+import subprocess
 import collections
 from pathlib import Path
 
@@ -76,3 +78,33 @@ def test_install_refuses_a_process_that_has_cut_the_wheel():
     cut.items(3)
     with pytest.raises(ValueError, match="cut in this process already"):
         dealt_items.install(1)
+
+
+def test_install_at_source_refuses_a_process_that_has_cut_the_wheel():
+    cut.items(3)
+    with pytest.raises(ValueError, match="cut in this process already"):
+        dealt_items.install_at_source(1)
+
+
+def test_install_at_source_deals_the_wheel_the_thread_and_the_envelope_read():
+    program = (
+        "from box.wheel import dealt_items\n"
+        "dealt_items.install_at_source(5, matched=True)\n"
+        "from box.wheel import cut\n"
+        "from box.wheel import thread\n"
+        "from box.sources import wheel\n"
+        "assert [item.text for item in cut.items(1)] == [item.text for item in wheel.glyphs(1)]\n"
+        "assert [item.text for item in thread.glyph_items(1)] == [item.text for item in cut.items(1)]\n"
+        "print('|'.join(item.text for item in cut.items(1)))\n"
+        "print('|'.join(item.text for item in cut.items(2)))\n"
+    )
+    scripts = str(Path(__file__).resolve().parents[3] / "scripts")
+    found = subprocess.run(
+        [sys.executable, "-c", program], capture_output=True, text=True, check=True, env={**os.environ, "PYTHONPATH": scripts}
+    )
+    dealt_ring, row = found.stdout.strip().splitlines()[-2:]
+
+    drawn = [item.text for item in cut.items(1)]
+    assert dealt_ring.split("|") != drawn
+    assert sorted(dealt_ring.split("|")) == sorted(drawn)
+    assert row.split("|") == [item.text for item in cut.items(2)]

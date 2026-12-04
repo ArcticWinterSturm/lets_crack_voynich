@@ -1,0 +1,249 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+==== language B: 83 pages
+
+== words 23179, with the sign 5264: with o : without = 473:4791 (0.09)
+
+== by hand (with o : without, share with o)
+  hand -  17:94 (0.15)
+  hand 2  100:2472 (0.04)
+  hand 3  280:2044 (0.12)
+  hand 4  0:5 (0.00)
+  hand 5  76:176 (0.30)
+
+== by what follows the d (with o : without, share with o), then the same by hand
+  dy     312:4000 (0.07)
+  dam    4:29 (0.12)
+  daiin  32:104 (0.24)
+  dal    11:90 (0.11)
+  d      42:182 (0.19)
+  other  72:386 (0.16)
+  hand -  dy 9:71; dam 0:1; daiin 0:3; dal 0:0; d 3:3; other 5:16
+  hand 2  dy 75:2220; dam 1:7; daiin 3:24; dal 1:27; d 10:74; other 10:120
+  hand 3  dy 175:1560; dam 0:19; daiin 26:74; dal 6:59; d 20:96; other 53:236
+  hand 4  dy 0:4; dam 0:0; daiin 0:0; dal 0:0; d 0:0; other 0:1
+  hand 5  dy 53:145; dam 3:2; daiin 3:3; dal 4:4; d 9:9; other 4:13
+
+== words with two places of the sign that disagree (the last one counts): 2
+  f105r.25   hand 3 cheodkedy[-]
+  f105v.32   hand 3 qoeedeody[o]
+
+== by page (hand, reading, binding, with o : without, share with o), in the order of the book
+  f26r     hand 2  zl         quire D, bifolium D2     2:33 (0.06)
+  f26v     hand 2  zl         quire D, bifolium D2     4:25 (0.14)
+  f31r     hand 2  zl         quire D, bifolium D2     4:27 (0.13)
+  f31v     hand 2  zl         quire D, bifolium D2     5:18 (0.22)
+  f33r     hand 2  zl         quire E, bifolium E1     0:8 (0.00)
+  f33v     hand 2  zl         quire E, bifolium E1     0:6 (0.00)
+  f34r     hand 2  zl         quire E, bifolium E2     1:22 (0.04)
+  f34v     hand 2  zl         quire E, bifolium E2     1:21 (0.05)
+  f39r     hand 2  zl         quire E, bifolium E2     0:21 (0.00)
+  f39v     hand 2  zl         quire E, bifolium E2     1:13 (0.07)
+  f40r     hand 2  zl         quire E, bifolium E1     1:6 (0.14)
+  f40v     hand 2  zl         quire E, bifolium E1     1:17 (0.06)
+  f41r     hand 5  zl         quire F, bifolium F1     4:42 (0.09)
+  f41v     hand 5  zl         quire F, bifolium F1     8:9 (0.47)
+  f43r     hand 2  zl         quire F, bifolium F3     5:34 (0.13)
+  f43v     hand 2  zl         quire F, bifolium F3     8:36 (0.18)
+  f46r     hand 2  zl         quire F, bifolium F3     2:19 (0.10)
+  f46v     hand 2  zl         quire F, bifolium F3     2:31 (0.06)
+  f48r     hand 5  zl         quire F, bifolium F1     7:14 (0.33)
+  f48v     hand 5  zl         quire F, bifolium F1     4:34 (0.11)
+  f50r     hand 2  zl         quire G, bifolium G2     2:10 (0.17)
+  f50v     hand 2  zl         quire G, bifolium G2     3:16 (0.16)
+  f55r     hand 2  zl         quire G, bifolium G2     2:5 (0.29)
+  f55v     hand 2  zl         quire G, bifolium G2     2:8 (0.20)
+  f57r     hand 5  zl         quire H, bifolium H1     17:15 (0.53)
+  f66r     hand 5  remotefox  quire H, bifolium H1     26:48 (0.35)
+  f66v     hand 5  zl         quire H, bifolium H1     10:14 (0.42)
+  f75r     hand 2  zl         quire M, bifolium M1     0:114 (0.00)
+  f75v     hand 2  zl         quire M, bifolium M1     0:81 (0.00)
+  f76r     hand 2  zl         quire M, bifolium M2     0:142 (0.00)
+  f76v     hand 2  zl         quire M, bifolium M2     0:159 (0.00)
+  f77r     hand 2  zl         quire M, bifolium M3     0:112 (0.00)
+  f77v     hand 2  zl         quire M, bifolium M3     0:110 (0.00)
+  f78r     hand 2  zl         quire M, bifolium M4     0:102 (0.00)
+  f78v     hand 2  zl         quire M, bifolium M4     0:92 (0.00)
+  f79r     hand 2  zl         quire M, bifolium M5     0:60 (0.00)
+  f79v     hand 2  zl         quire M, bifolium M5     0:84 (0.00)
+  f80r     hand 2  zl         quire M, bifolium M5     0:47 (0.00)
+  f80v     hand 2  zl         quire M, bifolium M5     0:60 (0.00)
+  f81r     hand 2  zl         quire M, bifolium M4     0:62 (0.00)
+  f81v     hand 2  zl         quire M, bifolium M4     0:70 (0.00)
+  f82r     hand 2  zl         quire M, bifolium M3     0:89 (0.00)
+  f82v     hand 2  zl         quire M, bifolium M3     0:74 (0.00)
+  f83r     hand 2  zl         quire M, bifolium M2     0:132 (0.00)
+  f83v     hand 2  zl         quire M, bifolium M2     1:74 (0.01)
+  f84r     hand 2  zl         quire M, bifolium M1     0:124 (0.00)
+  f84v     hand 2  zl         quire M, bifolium M1     0:118 (0.00)
+  f85r1    hand 2  remotefox  quire ?, bifolium ?      13:66 (0.16)
+  f85r2    hand 2  zl         quire ?, bifolium ?      1:23 (0.04)
+  fRos     hand 4  zl         quire ?, bifolium ?      0:5 (0.00)
+  f86v4    hand 2  zl         quire ?, bifolium ?      4:4 (0.50)
+  f86v6    hand 2  zl         quire ?, bifolium ?      6:39 (0.13)
+  f86v5    hand 2  zl         quire ?, bifolium ?      11:15 (0.42)
+  f86v3    hand 2  zl         quire ?, bifolium ?      18:43 (0.30)
+  f94r     hand 3  zl         quire Q, bifolium Q2     3:10 (0.23)
+  f94v     hand 3  zl         quire Q, bifolium Q2     0:17 (0.00)
+  f95r1    hand 3  zl         quire Q, bifolium Q2     1:9 (0.10)
+  f95r2    hand 3  zl         quire Q, bifolium Q2     0:9 (0.00)
+  f95v2    hand 3  zl         quire Q, bifolium Q2     0:4 (0.00)
+  f95v1    hand 3  zl         quire Q, bifolium Q2     2:18 (0.10)
+  f103r    hand 3  zl         quire T, bifolium T1     4:103 (0.04)
+  f103v    hand 3  zl         quire T, bifolium T1     4:72 (0.05)
+  f104r    hand 3  zl         quire T, bifolium T2     34:62 (0.35)
+  f104v    hand 3  zl         quire T, bifolium T2     14:91 (0.13)
+  f105r    hand 3  zl         quire T, bifolium T3     22:73 (0.23)
+  f105v    hand 3  zl         quire T, bifolium T3     14:52 (0.21)
+  f106r    hand 3  zl         quire T, bifolium T4     15:81 (0.16)
+  f106v    hand 3  zl         quire T, bifolium T4     16:61 (0.21)
+  f107r    hand 3  zl         quire T, bifolium T5     7:46 (0.13)
+  f107v    hand 3  zl         quire T, bifolium T5     9:44 (0.17)
+  f108r    hand 3  zl         quire T, bifolium T6     12:179 (0.06)
+  f108v    hand 3  zl         quire T, bifolium T6     3:183 (0.02)
+  f111r    hand 3  zl         quire T, bifolium T6     19:168 (0.10)
+  f111v    hand 3  zl         quire T, bifolium T6     4:84 (0.05)
+  f112r    hand 3  zl         quire T, bifolium T5     5:84 (0.06)
+  f112v    hand 3  zl         quire T, bifolium T5     7:102 (0.06)
+  f113r    hand 3  zl         quire T, bifolium T4     27:63 (0.30)
+  f113v    hand 3  zl         quire T, bifolium T4     15:52 (0.22)
+  f114r    hand 3  zl         quire T, bifolium T3     14:118 (0.11)
+  f114v    hand 3  zl         quire T, bifolium T3     14:94 (0.13)
+  f115r    hand -  zl         quire T, bifolium T2     17:94 (0.15)
+  f115v    hand 3  zl         quire T, bifolium T2     14:90 (0.13)
+  f116r    hand 3  zl         quire T, bifolium T1     1:75 (0.01)
+
+==== language A (beside): 114 pages
+
+== words 11321, with the sign 318: with o : without = 284:34 (0.89)
+
+== by hand (with o : without, share with o)
+  hand 1  275:27 (0.91)
+  hand 3  9:7 (0.56)
+
+== by what follows the d (with o : without, share with o), then the same by hand
+  dy     180:23 (0.89)
+  dam    6:0 (1.00)
+  daiin  18:1 (0.95)
+  dal    17:2 (0.89)
+  d      27:3 (0.90)
+  other  36:5 (0.88)
+  hand 1  dy 173:17; dam 6:0; daiin 17:1; dal 17:1; d 27:3; other 35:5
+  hand 3  dy 7:6; dam 0:0; daiin 1:0; dal 0:1; d 0:0; other 1:0
+
+== words with two places of the sign that disagree (the last one counts): 0
+
+== by page (hand, reading, binding, with o : without, share with o), in the order of the book
+  f1r      hand 1  zl         quire A, bifolium A1     1:0 (1.00)
+  f1v      hand 1  zl         quire A, bifolium A1     0:0
+  f2r      hand 1  zl         quire A, bifolium A2     0:0
+  f2v      hand 1  zl         quire A, bifolium A2     0:0
+  f3r      hand 1  zl         quire A, bifolium A3     3:0 (1.00)
+  f3v      hand 1  zl         quire A, bifolium A3     0:0
+  f4r      hand 1  zl         quire A, bifolium A4     0:0
+  f4v      hand 1  zl         quire A, bifolium A4     2:0 (1.00)
+  f5r      hand 1  zl         quire A, bifolium A4     1:0 (1.00)
+  f5v      hand 1  zl         quire A, bifolium A4     0:0
+  f6r      hand 1  zl         quire A, bifolium A3     1:0 (1.00)
+  f6v      hand 1  zl         quire A, bifolium A3     0:0
+  f7r      hand 1  zl         quire A, bifolium A2     2:0 (1.00)
+  f7v      hand 1  zl         quire A, bifolium A2     3:0 (1.00)
+  f8r      hand 1  zl         quire A, bifolium A1     3:1 (0.75)
+  f8v      hand 1  zl         quire A, bifolium A1     1:0 (1.00)
+  f9r      hand 1  zl         quire B, bifolium B1     1:0 (1.00)
+  f9v      hand 1  zl         quire B, bifolium B1     1:0 (1.00)
+  f10r     hand 1  zl         quire B, bifolium B2     0:0
+  f10v     hand 1  zl         quire B, bifolium B2     0:0
+  f11r     hand 1  zl         quire B, bifolium B3     0:0
+  f11v     hand 1  zl         quire B, bifolium B3     0:0
+  f13r     hand 1  zl         quire B, bifolium B4     0:0
+  f13v     hand 1  zl         quire B, bifolium B4     0:0
+  f14r     hand 1  zl         quire B, bifolium B3     1:0 (1.00)
+  f14v     hand 1  zl         quire B, bifolium B3     0:0
+  f15r     hand 1  zl         quire B, bifolium B2     0:0
+  f15v     hand 1  zl         quire B, bifolium B2     0:0
+  f16r     hand 1  zl         quire B, bifolium B1     2:0 (1.00)
+  f16v     hand 1  zl         quire B, bifolium B1     0:0
+  f17r     hand 1  zl         quire C, bifolium C1     0:0
+  f17v     hand 1  zl         quire C, bifolium C1     0:0
+  f18r     hand 1  zl         quire C, bifolium C2     0:0
+  f18v     hand 1  zl         quire C, bifolium C2     0:0
+  f19r     hand 1  zl         quire C, bifolium C3     0:0
+  f19v     hand 1  zl         quire C, bifolium C3     0:0
+  f20r     hand 1  zl         quire C, bifolium C4     4:0 (1.00)
+  f20v     hand 1  zl         quire C, bifolium C4     1:0 (1.00)
+  f21r     hand 1  zl         quire C, bifolium C4     2:0 (1.00)
+  f21v     hand 1  zl         quire C, bifolium C4     0:0
+  f22r     hand 1  zl         quire C, bifolium C3     0:0
+  f22v     hand 1  zl         quire C, bifolium C3     0:0
+  f23r     hand 1  zl         quire C, bifolium C2     0:0
+  f23v     hand 1  zl         quire C, bifolium C2     0:0
+  f24r     hand 1  zl         quire C, bifolium C1     0:0
+  f24v     hand 1  zl         quire C, bifolium C1     2:0 (1.00)
+  f25r     hand 1  zl         quire D, bifolium D1     0:0
+  f25v     hand 1  zl         quire D, bifolium D1     0:0
+  f27r     hand 1  zl         quire D, bifolium D3     1:0 (1.00)
+  f27v     hand 1  zl         quire D, bifolium D3     1:2 (0.33)
+  f28r     hand 1  zl         quire D, bifolium D4     0:0
+  f28v     hand 1  zl         quire D, bifolium D4     0:0
+  f29r     hand 1  zl         quire D, bifolium D4     1:0 (1.00)
+  f29v     hand 1  zl         quire D, bifolium D4     0:0
+  f30r     hand 1  zl         quire D, bifolium D3     2:0 (1.00)
+  f30v     hand 1  zl         quire D, bifolium D3     1:0 (1.00)
+  f32r     hand 1  zl         quire D, bifolium D1     2:1 (0.67)
+  f32v     hand 1  zl         quire D, bifolium D1     1:0 (1.00)
+  f35r     hand 1  zl         quire E, bifolium E3     0:0
+  f35v     hand 1  zl         quire E, bifolium E3     0:0
+  f36r     hand 1  zl         quire E, bifolium E4     0:0
+  f36v     hand 1  zl         quire E, bifolium E4     0:0
+  f37r     hand 1  zl         quire E, bifolium E4     0:0
+  f37v     hand 1  zl         quire E, bifolium E4     0:0
+  f38r     hand 1  zl         quire E, bifolium E3     0:0
+  f38v     hand 1  zl         quire E, bifolium E3     1:0 (1.00)
+  f42r     hand 1  zl         quire F, bifolium F2     0:0
+  f42v     hand 1  zl         quire F, bifolium F2     0:0
+  f44r     hand 1  zl         quire F, bifolium F4     0:0
+  f44v     hand 1  zl         quire F, bifolium F4     1:0 (1.00)
+  f45r     hand 1  zl         quire F, bifolium F4     0:0
+  f45v     hand 1  zl         quire F, bifolium F4     0:0
+  f47r     hand 1  zl         quire F, bifolium F2     0:0
+  f47v     hand 1  zl         quire F, bifolium F2     0:0
+  f49r     hand 1  zl         quire G, bifolium G1     1:0 (1.00)
+  f49v     hand 1  remotefox  quire G, bifolium G1     6:0 (1.00)
+  f51r     hand 1  zl         quire G, bifolium G3     8:1 (0.89)
+  f51v     hand 1  zl         quire G, bifolium G3     5:0 (1.00)
+  f52r     hand 1  zl         quire G, bifolium G4     0:1 (0.00)
+  f52v     hand 1  zl         quire G, bifolium G4     1:0 (1.00)
+  f53r     hand 1  zl         quire G, bifolium G4     2:0 (1.00)
+  f53v     hand 1  zl         quire G, bifolium G4     6:0 (1.00)
+  f54r     hand 1  zl         quire G, bifolium G3     3:0 (1.00)
+  f54v     hand 1  zl         quire G, bifolium G3     3:0 (1.00)
+  f56r     hand 1  zl         quire G, bifolium G1     0:1 (0.00)
+  f56v     hand 1  zl         quire G, bifolium G1     0:0
+  f58r     hand 3  remotefox  quire H, bifolium H2     5:2 (0.71)
+  f58v     hand 3  zl         quire H, bifolium H2     4:5 (0.44)
+  f87r     hand 1  zl         quire O, bifolium O1     13:1 (0.93)
+  f87v     hand 1  zl         quire O, bifolium O1     6:0 (1.00)
+  f88r     hand 1  zl         quire O, bifolium O2     5:0 (1.00)
+  f88v     hand 1  zl         quire O, bifolium O2     22:3 (0.88)
+  f89r1    hand 1  zl         quire O, bifolium O2     9:3 (0.75)
+  f89r2    hand 1  zl         quire O, bifolium O2     8:5 (0.62)
+  f89v2    hand 1  zl         quire O, bifolium O2     7:0 (1.00)
+  f89v1    hand 1  zl         quire O, bifolium O2     3:0 (1.00)
+  f90r1    hand 1  zl         quire O, bifolium O1     1:1 (0.50)
+  f90r2    hand 1  zl         quire O, bifolium O1     3:0 (1.00)
+  f90v2    hand 1  zl         quire O, bifolium O1     5:2 (0.71)
+  f90v1    hand 1  zl         quire O, bifolium O1     9:0 (1.00)
+  f93r     hand 1  zl         quire Q, bifolium Q1     9:0 (1.00)
+  f93v     hand 1  zl         quire Q, bifolium Q1     6:0 (1.00)
+  f96r     hand 1  zl         quire Q, bifolium Q1     9:0 (1.00)
+  f96v     hand 1  zl         quire Q, bifolium Q1     7:0 (1.00)
+  f99r     hand 1  zl         quire S, bifolium S1     5:0 (1.00)
+  f99v     hand 1  zl         quire S, bifolium S1     4:1 (0.80)
+  f100r    hand 1  zl         quire S, bifolium S2     7:1 (0.88)
+  f100v    hand 1  zl         quire S, bifolium S2     2:1 (0.67)
+  f101r    hand 1  zl         quire S, bifolium S2     5:0 (1.00)
+  f101v    hand 1  zl         quire S, bifolium S2     12:1 (0.92)
+  f102r1   hand 1  zl         quire S, bifolium S1     9:1 (0.90)
+  f102r2   hand 1  zl         quire S, bifolium S1     12:0 (1.00)
+  f102v2   hand 1  zl         quire S, bifolium S1     6:0 (1.00)
+  f102v1   hand 1  zl         quire S, bifolium S1     14:0 (1.00)

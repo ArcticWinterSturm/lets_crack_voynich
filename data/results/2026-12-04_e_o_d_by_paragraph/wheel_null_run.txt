@@ -1,0 +1,8 @@
+wheel_table null: the median number of settings of a word of f57r with the sign, the drawn wheel and 100 dealt
+wheels (box.wheel.dealt_items.install_at_source, matched), one process a draw, one after another
+  paragraph 1      drawn wheel: median 2, words with a setting 10 of 15; dealt wheels: median of the medians 2, from 2 to 2, draws with the median above 2: 0; words with a setting median 10, from 10 to 11
+  paragraph 2      drawn wheel: median 0, words with a setting 7 of 17; dealt wheels: median of the medians 0, from 0 to 0, draws with the median above 2: 0; words with a setting median 7, from 7 to 7
+  both paragraphs  drawn wheel: median 1, words with a setting 17 of 32; dealt wheels: median of the medians 1, from 1 to 1, draws with the median above 2: 0; words with a setting median 17, from 17 to 18
+  paragraph 1        the most words with a setting at one turn: drawn wheel 4; dealt wheels median 5, from 4 to 7, draws with at least 4: 100
+  paragraph 2        the most words with a setting at one turn: drawn wheel 5; dealt wheels median 4, from 3 to 6, draws with at least 5: 31
+  where oteeody stands on the dealt wheels (ring, place: draws): r4:32 100

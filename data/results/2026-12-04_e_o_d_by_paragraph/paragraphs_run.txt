@@ -1,0 +1,457 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+==== language B: 83 pages
+
+== paragraphs 488: with at least 8 words with the sign 234; of kind o (at most 1 without) 1, plain (at most 1 with o) 168, mixed 65
+   beside, no verdict: the o dealt among the words with the sign inside a hand, 200 draws: paragraphs of kind o mean 0.00, most 0, draws with at least 1: 0
+   beside, no verdict: the o dealt among the words with the sign inside a page, 200 draws: paragraphs of kind o mean 0.01, most 1, draws with at least 1: 3
+
+== every paragraph of kind o, whole, with the paragraph before and the paragraph after (1)
+
+-- f57r.1 to f57r.5, paragraph 1 of 2, lines 1 to 5 of the page; hand 5, quire H, bifolium H1, reading zl; with o 15, without 0 (o)
+    f57r.1     poeeockhey odain cheop sheody[o] shocfhey dy sheep sheody[o] eodam[o]
+    f57r.2     daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+    f57r.3     qokeeody[o] cheooky qokeody[o] sheey okeody[o] cheody[o] cheeody[o] cheekeody[o]
+    f57r.4     dchos cheocthy cheody[o] qoteeody[o] octhody okeeody[o] chteody[o] cheody[o] s
+    f57r.5     qokcho daiin cheeodam[o]
+   before: none on the page
+   after: f57r.6 to f57r.11, paragraph 2 of 2, lines 6 to 11 of the page; hand 5, quire H, bifolium H1, reading zl; with o 2, without 15 (mixed)
+    f57r.6     tcheodal[o] okam chckhey okchdy doctho opchey dy kedaiin[-] oforam
+    f57r.7     daiis sheedy[-] qokeedy[-] chetey oteeod[o] shekey tedy[-] okaldg
+    f57r.8     tair sheedy[-] ochedy[-] ckhhhdy[-] okchy chedy[-] dal qokedam[-]
+    f57r.9     adair sheeo ckhy sar al daiidy dcheckhey daiin chedy[-] cthedy[-]
+    f57r.10    qoetchey kedy[-] shedaiin[-] s cheos ykeos qcthhy tcfhy
+    f57r.11    dshedy[-] ctechy cphedam[-]
+
+== paragraphs of kind plain: 168; listed are those next to a paragraph of kind o or one with at least 4 words with the o: 7
+
+-- f41r.1 to f41r.5, paragraph 1 of 2, lines 1 to 5 of the page; hand 5, quire F, bifolium F1, reading zl; with o 0, without 16 (plain)
+    f41r.1     pshey kedaleey[-] oked[-] seekeeey opshes opchd qotchedy[-] shkakeedy[-]
+    f41r.2     ykeeo alshey ykedy[-] kesh dy dy dor ycheoky qokeed[-] chpy qokedy[-] dy
+    f41r.3     qok say qokedy[-] ychdykchdy qokedy[-] qokedy[-] shekchy cheky daly
+    f41r.4     chdchy ytcheeky ypchedy[-] schdy ytedy[-] cthhy chees oteey otal dam
+    f41r.5     qotchy sal yteedy[-] kchdy dchedy[-] keedy[-] dchedy[-] dalain
+   next to: f41r.6 to f41r.11, paragraph 2 of 2, lines 6 to 11 of the page; hand 5, quire F, bifolium F1, reading zl; with o 4, without 26 (mixed)
+    f41r.6     shedey[-] polchedy[-] qokeey chekedy[-] ytey chkeeod[o] ypchedpy[-] shepy shedy[-]
+    f41r.7     parchdy kchey yteedy[-] qokeodo[o] okedy[-] chkedy[-] qokedy[-] chedy[-] qokedy[-]
+    f41r.8     dair chedy[-] chckhy qokey lchdy qokedy[-] qokal chekedy[-] qodar ag
+    f41r.9     qokeedy[-] okedy[-] chekedy[-] chedy[-] chckheody[o] chekol daiin cheo al otedy[-]
+    f41r.10    sshok shedy[-] qekchdy dchdaldy ykedy[-] qokeedy[-] qokedy[-] qokeg
+    f41r.11    ykeod[o] ykeedy[-] chekeedy[-] cheked[-]
+
+-- f43v.1 to f43v.5, paragraph 1 of 3, lines 1 to 5 of the page; hand 2, quire F, bifolium F3, reading zl; with o 1, without 10 (plain)
+    f43v.1     pdsairy dalteoshy doly sheet or arodl lkeo r araiin otedy[-] opolde
+    f43v.2     shedy[-] octhy otedy[-] chedy[-] dar cheskhy okeody[o] oky okaldy kchdy okar
+    f43v.3     tody teedy[-] qot chocthy chky oky chdy okedy[-] ykaiin chey ody dary
+    f43v.4     dchhey ykeedy[-] chees ain shy qocthedy[-] chey qokar checkhy okam
+    f43v.5     qokchedy[-] oralody otedol[-] chcthdy chtey
+   next to: f43v.6 to f43v.9, paragraph 2 of 3, lines 6 to 9 of the page; hand 2, quire F, bifolium F3, reading zl; with o 4, without 11 (mixed)
+    f43v.6     tolkchdy okedy[-] qokedal[-] shedy[-] okedal[-] shedy[-] pchdol otey dalorain
+    f43v.7     ytshedy[-] ykeody[o] oykeedy[-] chedy[-] tedy[-] chcthy otam ot ytaiin otas
+    f43v.8     shetcheodchs[o] ochedy[-] oteody[o] chedy[-] chody daiin sheody[o] ykar chef
+    f43v.9     ytchdy olos aiin ockhy
+
+-- f85r1.7 to f85r1.10, paragraph 2 of 9, lines 7 to 10 of the page; hand 2, quire ?, bifolium ?, reading remotefox; with o 1, without 7 (plain)
+    f85r1.7    pchedy[-] oraiin shefchdy qopar sheedy[-] qokedy[-] qotchedy[-] kchdar ypchdyldo
+    f85r1.8    daiin chckhdy qotchdy opchsd qokchdy otchy qodal daiin dal shdar oram
+    f85r1.9    tsheed[-] lchey qokeshy dair shedar[-] sheol qo ar chofchdy qotdety ofar
+    f85r1.10   dair chotaiin cheod[o] cheolkeedy[-]
+   next to: f85r1.11 to f85r1.16, paragraph 3 of 9, lines 11 to 16 of the page; hand 2, quire ?, bifolium ?, reading remotefox; with o 6, without 4 (mixed)
+    f85r1.11   pdar ol shdair qopcheedy[-] dal chdal chor shefshoro raiin dolor aiin opakam
+    f85r1.12   tdain okeody[o] lchdy lkor oeeseary dar shedaiin[-] oto daiin dlar aim
+    f85r1.13   rsheodar[o] qocthy kar okaiin ykeeeody[o] qotal ol s aiin ol daldy shody
+    f85r1.14   darar sheedy[-] keody[o] oteody[o] s ar aiin cheedy[-] otaiin dar al odaiiin
+    f85r1.15   qokeeodain[o] chey okaiin okal al dl sheokey cheokaiin ol keeo dal olky
+    f85r1.16   shoiin qokar okar y cheey
+
+-- f111r.1 to f111r.5, paragraph 1 of 6, lines 1 to 5 of the page; hand 3, quire T, bifolium T6, reading zl; with o 0, without 13 (plain)
+    f111r.1    kcholchdar shar aiip chepchedy[-] chetalshy sheek shear shey ror am shey
+    f111r.2    daiin sheeky okeey okeey qaal shedy[-] okeey oteey shedy[-] chcthy lcheol oteeam
+    f111r.3    dsheedy[-] lkeedy[-] chckhy lchedy[-] qokeey qokear chal qokeear cheokedy[-] sal lokam
+    f111r.4    saiin oteedy[-] qokeey daiin okedal[-] chedy[-] qokedy[-] l shedy[-] chctchy okeey lor ar am
+    f111r.5    saiin sheekshy ol shedy[-] chokchey lkey otain
+   next to: f111r.6 to f111r.35, paragraph 2 of 6, lines 6 to 35 of the page; hand 3, quire T, bifolium T6, reading zl; with o 18, without 102 (mixed)
+    f111r.6    dain shedy[-] qoky chedy[-] qok shed[-] olchedy[-] qokeedy[-] teedy[-] chdy keedy[-] qotchedy[-] dary
+    f111r.7    sshedy[-] qokeey checthey oteedy[-] lchedy[-] chol sheeol qokeody[o] raiin otedy[-] otar aiin om
+    f111r.8    daiin o chedain[-] daiin cheedy[-] qokeey qokedy[-] chckhhy otshedy[-] lkeeol lkeey qotchdy
+    f111r.9    ycheeodain[o] okeeo olchedy[-] lchedy[-] qokeey okeeedy[-] okain chedy[-] chedyteey[-] dal lam
+    f111r.10   ykeedaiin[-] shekain shedy[-] qokear ochey reeey qokeey olaiiin chedy[-] lkeeody[o] oraiin oty
+    f111r.11   dshey lkeedy[-] lkeedy[-] cheedy[-] oteedaiin[-] sheedy[-] ar aikhy shkaiin chey daiin daram
+    f111r.12   dsheeo qokeedy[-] otchedey[-] lshey lkeedy[-] oteey qokeedy[-] oteolair ar shedam[-] cheam
+    f111r.13   qosheo lchdy lshedy[-] olkeeedy[-] lr al chr or dain shey arain chey teey cheodaiin[o]
+    f111r.14   dchedar[-] oteey lchey ykeeeos aiin shear oteedy[-] tedam[-] oteey pchedey[-] chedy[-] lchedy[-]
+    f111r.15   sheeodar[o] aiin sheey shey oteody[o] oteedy[-] chey daiin oteol otedar[-] tar pchdam
+    f111r.16   dchedshey[-] qokeedy[-] okeodain[o] shet sheota? oteal tey lkeey sheedy[-] shtar keedy[-]
+    f111r.17   otes lchey lshedy[-] qoteedy[-] olcheody[o] qokeey chey kal chekeedy[-] oteed[-] keedy[-] otam
+    f111r.18   daiin shecthey oteody[o] qochey qokeey chey teey qokeedy[-] qokeedy[-] cheol lokeedy[-] lched[-]
+    f111r.19   saiin okeeol qokeedy[-] lchey lcheoekam oaiin cheky qokeeodar[o] checthdy qoted[-] l loty
+    f111r.20   qokeey qokeey lchedy[-] checthy chedey[-] cheol teedy[-] okeedy[-] qokeedy[-] okeey cho ol l kai?
+    f111r.21   daiin okar ain teey oteey ox o r shey chey ky deedy[-] cheo dain sheet ar al l cheotydy
+    f111r.22   ssheo l keedy[-] dal tched[-] checkhey okey qo ain qo chedy[-] qokeor okeey keo cthedy[-] qokey
+    f111r.23   dshey sheeckhy qokeshey keeshody qokeey qokedy[-] okain shekal okechedy[-] qokechedy[-]
+    f111r.24   sain chckhey cheos lchal lkechey okeey lkechedy[-] oteodain[o] char lky lchr ainai?
+    f111r.25   so sheor okeedy[-] oteeey qokeey qokeeo s chedar[-] alal oikhy oxar aiin odaiin chody
+    f111r.26   soaiin shecthy oteodaiin[o] chedy[-] otedar[-] air ykeey shedain[-] l chedy[-] qokeedy[-] qoteedaiin[-]
+    f111r.27   dar sheod[o] qokeey qokeody[o] otey lkeedy[-] chl lkeey daiin chedar[-] chedyteedain[-] olkal
+    f111r.28   qokeeol shedy[-] qokeod[o] cheokeey sheokar shekeey qotees al dain chedy[-] qotain alam
+    f111r.29   salkeedy[-] lkeedy[-] chckhy rky chey okeeo chr al ar qokeedy[-] qokedy[-] qoteedy[-] qod
+    f111r.30   qockhedy[-] qokeechy qotchey chtar ar chkeey lkar aiin chedy[-] qokeey qoirain
+    f111r.31   sheotchedy[-] shedain[-] shkeyqokeaiin shkeody[o] qokeey qokeedy[-] chkal checthy
+    f111r.32   dsheeoteey qokeeo l keey tear qoteey qotain cho lkeeedy[-] lchechdy qokechy
+    f111r.33   qoeeeo s ain ar ol keey lkair cheda[-] chkal keeodal[o] eees chody qokeedy[-] dl
+    f111r.34   teo olkeeo al lkeeey olain ar akeom qokain al qokeeod[o] lkedlkey[-] teedar[-]
+    f111r.35   y chedl[-] ar aiin aiy dam
+
+-- f111r.36 to f111r.43, paragraph 3 of 6, lines 36 to 43 of the page; hand 3, quire T, bifolium T6, reading zl; with o 1, without 34 (plain)
+    f111r.36   polal shedal[-] pchedy[-] qofchedy[-] pykeor cheefy qopchey opchedal[-] lfchedy[-] pchal
+    f111r.37   dain chol l cheeol keeol lkeeedy[-] qokeey l keedy[-] l kedy[-] okeal kain chckhy ltedy[-]
+    f111r.38   dched[-] daiin al okeey kechedy[-] chcthedy[-] chedain[-] otedy[-] qokeedy[-] key l ltain
+    f111r.39   saiin chckhedy[-] okain oteain shok qokechdy okechedy[-] chedy[-] qokeey cheamar
+    f111r.40   saiin al keey okedain[-] otedy[-] qokeokedy[-] qokeedy[-] oteeolkeey okeeo l lainal
+    f111r.41   ycheey raiin cheody[o] qokechy qokeey okedy[-] lchedy[-] qokeeal daiin otaral
+    f111r.42   qokeol qokal qokeeol cho lkedy[-] l chedy[-] chedy[-] chedyteokain[-] chedy[-] l kag am
+    f111r.43   okeedy[-] lkeedy[-] lkedar[-] okeedy[-] chedy[-]
+   next to: f111r.6 to f111r.35, paragraph 2 of 6, lines 6 to 35 of the page; hand 3, quire T, bifolium T6, reading zl; with o 18, without 102 (mixed) (listed above)
+
+-- f115r.13 to f115r.18, paragraph 5 of 13, lines 13 to 18 of the page; hand -, quire T, bifolium T2, reading zl; with o 1, without 14 (plain)
+    f115r.13   tchedy[-] qoolkeedy[-] qokchedy[-] qotchd lpchedy[-] qotcho lar airorlchy cpholrory
+    f115r.14   ycheeo rcheeo qo lkain cheey saiin cheedy[-] tcheo lodar chtar as kaiin dam
+    f115r.15   y cheo lkeodain[o] chcthed[-] qokar chedy[-] qotain chody qotain cheol lkar air om
+    f115r.16   dshedy[-] qotshedy[-] dar oltedy[-] qotar chodar cheocthy chdy qotor otchdy qotolchd
+    f115r.17   qol cheey qotchy daiin daiin cheocthy dolkeedy[-] qotaiin chol oteeedchey[-] okeedain[-]
+    f115r.18   cheol lcheey okcho keedor[-] ykechey chchdy
+   next to: f115r.19 to f115r.21, paragraph 6 of 13, lines 19 to 21 of the page; hand -, quire T, bifolium T2, reading zl; with o 4, without 8 (mixed)
+    f115r.19   pcheodain[o] qokchey qotchedy[-] darailchedy[-] polchedy[-] chol pchody qotchedy[-] qofchedy[-] ram
+    f115r.20   lcheod[o] lkchedy[-] chockhy chedy[-] qokchedy[-] qoky chor al alor cheey qol keo r shey
+    f115r.21   yches oaiin or al chy cheody[o] rodaiin cheockhy oeeody[o]
+
+-- f115v.21 to f115v.23, paragraph 7 of 13, lines 21 to 23 of the page; hand 3, quire T, bifolium T2, reading zl; with o 0, without 12 (plain)
+    f115v.21   tshedy[-] sheolkeedy[-] lkeeshdy cheeo lor eees aiin okchedy[-] qopcheddy[-] lky
+    f115v.22   soiin shedain[-] qokeedy[-] chodain otedain[-] qokeedy[-] qokeedy[-] qotedy[-] rosy
+    f115v.23   lshes sheet chdy otedy[-] shdy lchedy[-]
+   next to: f115v.24 to f115v.28, paragraph 8 of 13, lines 24 to 28 of the page; hand 3, quire T, bifolium T2, reading zl; with o 5, without 10 (mixed)
+    f115v.24   pcheo cheeody[o] qoteeotchy soin opchees chpcheod[o] rchl cho pchdy qopcham
+    f115v.25   ykees aiin olkeeody[o] qos ain cheodain[o] chcthy tchedy[-] qokeedy[-] lkeedas[-]
+    f115v.26   dcheedy[-] kchedy[-] lcheey ror al chokedy[-] dol qokeeeos qolkeedy[-] qokar ar
+    f115v.27   olain cheo lkain cheey qot cheody[o] lor aiin oteed[-] chkal kchetam
+    f115v.28   y chey lcho lor chedy[-] chol chedy[-] chdy
+
+== near: paragraphs not of kind o with at least 5 words with the sign and at least 0.6 of them with the o: 8
+
+-- f66r.67 to f66r.69, paragraph 4 of 5, lines 18 to 20 of the page; hand 5, quire H, bifolium H1, reading remotefox; with o 3, without 2 (few)
+    f66r.67    psheody[o] cfhol shofol okeody[o] qokaldy ytarody shedy[-] shedy[-] dair
+    f66r.68    sair ol daiin daiin dal dol cheody[o] dairaly dairal dolar shy dor
+    f66r.69    tosheo qokaldy oky ol kcheeky qoky dary okees oly
+
+-- f85r1.11 to f85r1.16, paragraph 3 of 9, lines 11 to 16 of the page; hand 2, quire ?, bifolium ?, reading remotefox; with o 6, without 4 (mixed)
+    f85r1.11   pdar ol shdair qopcheedy[-] dal chdal chor shefshoro raiin dolor aiin opakam
+    f85r1.12   tdain okeody[o] lchdy lkor oeeseary dar shedaiin[-] oto daiin dlar aim
+    f85r1.13   rsheodar[o] qocthy kar okaiin ykeeeody[o] qotal ol s aiin ol daldy shody
+    f85r1.14   darar sheedy[-] keody[o] oteody[o] s ar aiin cheedy[-] otaiin dar al odaiiin
+    f85r1.15   qokeeodain[o] chey okaiin okal al dl sheokey cheokaiin ol keeo dal olky
+    f85r1.16   shoiin qokar okar y cheey
+
+-- f86v3.15 to f86v3.17, paragraph 3 of 6, lines 15 to 17 of the page; hand 2, quire ?, bifolium ?, reading zl; with o 4, without 2 (few)
+    f86v3.15   tshdchey dalkshdy shocfhy saiin or airody chedaly[-]
+    f86v3.16   dcheody[o] skeeody[o] qokshey cheodain[o] ykched[-] sar aldy
+    f86v3.17   dsheody[o] qokchey dal or odaiin sar
+
+-- f104r.12 to f104r.15, paragraph 4 of 13, lines 12 to 15 of the page; hand 3, quire T, bifolium T2, reading zl; with o 4, without 1 (few)
+    f104r.12   tshdol qotchedy[-] qokoeey qoteode[o] lo sar al octhy qotor opchey qotam
+    f104r.13   olcheol qodain chokar okcho lkain okar cheody[o] okeeody[o] qodam chdy
+    f104r.14   daiin choaiin qokechy qotal cheolor saiin olkeechey otal ol oeeal
+    f104r.15   sor chodaiin chody okar otolkeechdy okal kaiin cheodaiin[o]
+
+-- f104r.36 to f104r.38, paragraph 11 of 13, lines 36 to 38 of the page; hand 3, quire T, bifolium T2, reading zl; with o 5, without 0 (few)
+    f104r.36   psheody[o] qotar chopar qotaly qotsheod[o] qotechy kaiin okar qopchar opam
+    f104r.37   okaiin cheodal[o] qoaiin okar oraiin okar oteody[o] qokaiin okal qotir
+    f104r.38   okaiin orcheol qokchol kcheody[o] qotchdy
+
+-- f105r.14 to f105r.16, paragraph 4 of 10, lines 14 to 16 of the page; hand 3, quire T, bifolium T3, reading zl; with o 6, without 3 (mixed)
+    f105r.14   kesoar qoeeedy[-] keeody[o] dlls air shckhy oekeody[o] cheody[o] oeey qokeeody[o] sheo lkeey
+    f105r.15   lksheey ol r aiin okeedy[-] olkeeody[o] lkaiin okeeol oteeol shod daiin aral
+    f105r.16   yteody[o] oteeeos aiin odal oiir okeedy[-] oral
+
+-- f105v.32 to f105v.38, paragraph 10 of 10, lines 32 to 38 of the page; hand 3, quire T, bifolium T3, reading zl; with o 6, without 4 (mixed)
+    f105v.32   poar keeodaiin[o] qoair ar aiphhey qoeedeody[o] qokaiin qotedair[-] apo rairapy
+    f105v.33   lsheody[o] tair oteey oteeo o l otaiin okeey qokaiin or aiir al dar
+    f105v.34   sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin[-] olkal lkldain
+    f105v.35   doee okcheeo l taiin otcheedy[-] chor aiin odaiin chedy[-] otaiin al kaishd
+    f105v.36   laiin sheod[o] okeeody[o] qoaiin ytaiin otair chdal dy daim chdaiin ockhhy
+    f105v.37   yshey ckhy sheo qoeeo lkaiin chs okol tchdy sheeey okaiin ar aildy
+    f105v.38   cheody[o] oaiir ain okshey
+
+-- f113r.10 to f113r.12, paragraph 4 of 16, lines 10 to 12 of the page; hand 3, quire T, bifolium T4, reading zl; with o 5, without 1 (few)
+    f113r.10   pcheody[o] qokeody[o] cheoar chy kcheeor ety sheody[o] sheodaiin[o] qoteoar otam otchedy[-] qoty
+    f113r.11   daiin cholchey okecheey chokeo l sheo qoaiin shoo keeeol keody[o] chor chor kal laram
+    f113r.12   y shoain qoeey qoaiin shol lkeeoar chodaiin otam chos aiin
+
+==== language A (beside): 114 pages
+
+== paragraphs 234: with at least 8 words with the sign 7; of kind o (at most 1 without) 6, plain (at most 1 with o) 0, mixed 1
+   beside, no verdict: the o dealt among the words with the sign inside a hand, 200 draws: paragraphs of kind o mean 5.35, most 7, draws with at least 6: 86
+   beside, no verdict: the o dealt among the words with the sign inside a page, 200 draws: paragraphs of kind o mean 5.36, most 6, draws with at least 6: 71
+
+== every paragraph of kind o, whole, with the paragraph before and the paragraph after (6)
+
+-- f51r.1 to f51r.15, paragraph 1 of 1, lines 1 to 15 of the page; hand 1, quire G, bifolium G3, reading zl; with o 8, without 1 (o)
+    f51r.1     tsholdchy qotchy opchear ypchedy[-]
+    f51r.2     dcheodaiin[o] ckheody[o] ckhody chody
+    f51r.3     ydchody ckhey oty ckheodar[o] qoky
+    f51r.4     daiin ctes okol cheody[o] ckhy cheeey
+    f51r.5     tcheody[o] qodaiin okeey qockhey taiin
+    f51r.6     ycho daiin chokaiin ykchodaiin ykald
+    f51r.7     ychos ar eeckhy kcho qokchy qotal
+    f51r.8     oshol odaiin ckhey ckheody[o] qokey otydy
+    f51r.9     tol daiin daim qchodal dal qody qoetam
+    f51r.10    ykchol dor shey qokeol kchey shol okam
+    f51r.11    tchodaiin opheody[o] qokol oteodaiin[o] kol otag
+    f51r.12    yoees ckheey kol cheeal okeor qockhey pchodal
+    f51r.13    oaiin ckhol ykieol otchey cpheo daiin ykeoldy
+    f51r.14    daiiithy qodaiin kaiiidal cphodal s al dam
+    f51r.15    qokol cheor ckhal s or aldy otal
+   before: none on the page
+   after: none on the page
+
+-- f87r.1 to f87r.10, paragraph 1 of 2, lines 1 to 10 of the page; hand 1, quire O, bifolium O1, reading zl; with o 11, without 1 (o)
+    f87r.1     poalshsal shocphor ypcho cpheo saiin oteodal[o] saiin
+    f87r.2     dcheeckhos chety cthodal yteodam[o] cphecthy syty
+    f87r.3     tchor oteedy[-] ykeey cthhody[o] keos sheekchey saiidy
+    f87r.4     soraiin qockhos cheodor[o] ckheokey chcthody s odar
+    f87r.5     daiin ctheey ckheckhy cthody chor s al dar chor
+    f87r.6     tos she keodaiin[o] pcheos sheo so shkeody[o] soraiin
+    f87r.7     y teeodal[o] cho keeody[o] shy koo sols chekol
+    f87r.8     solsheor ysaiin chor cheory kchody
+    f87r.9     sor shocthey oteody[o] dchol saraiin
+    f87r.10    sho cthos cheodal[o] ctheody[o] qoty
+   before: none on the page
+   after: f87r.11 to f87r.16, paragraph 2 of 2, lines 11 to 16 of the page; hand 1, quire O, bifolium O1, reading zl; with o 2, without 0 (few)
+    f87r.11    psheodshy[o] dal shee saldal shol aldy
+    f87r.12    ysheeer chetchy teodar[o] otcheol tockhy
+    f87r.13    keor ckheey shody qoeeeety s chody daiin
+    f87r.14    daiin shol cthey okeol cheor okeeo daiim
+    f87r.15    shos cheol cheos ckhey saiin qockheo ldaiin
+    f87r.16    yteeor cheol dcheeol
+
+-- f88v.15 to f88v.20, paragraph 2 of 3, lines 6 to 11 of the page; hand 1, quire O, bifolium O2, reading zl; with o 13, without 1 (o)
+    f88v.15    kosholdy qotody opykey oldaiin qoteody[o] yfolaiin oraiin
+    f88v.16    ysheod[o] sheo sheody[o] qokeody[o] qoky chees cheody[o] qokeody[o] dal
+    f88v.17    qokeey qokeody[o] chor oteody[o] qockhol okol cheedy[-] qokody
+    f88v.18    ykeeor chockhy otol cheeol cheody[o] qotody soteol chotam
+    f88v.19    odaiin sheo ol qokeey olaiin cheody[o] chocthey oteody[o] dy
+    f88v.20    sqokeodaiin[o] cheody[o] oteol cheockhy chody
+   before: f88v.6 to f88v.10, paragraph 1 of 3, lines 1 to 5 of the page; hand 1, quire O, bifolium O2, reading zl; with o 4, without 0 (few)
+    f88v.6     teodal[o] lkeo cheor roshckhy sorshy aiin cheokal saldaiin
+    f88v.7     dshor shor qokeody[o] qokeo lchey chkeor qokeey daiin qokeom
+    f88v.8     qoaiin cheoy olcheody[o] qoekeol cho chckhy qoeey key cheokam
+    f88v.9     choeey keeod[o] y s aiin chody okearcheol archeey sairal
+    f88v.10    dar cheorol chekol daraly
+   after: f88v.21 to f88v.26, paragraph 3 of 3, lines 12 to 17 of the page; hand 1, quire O, bifolium O2, reading zl; with o 5, without 2 (few)
+    f88v.21    toairchy oteeody[o] cpheody[o] ykchey dam cheor chaly korain
+    f88v.22    dairodain ykeodain[o] dain shedy[-] qoteo lchdy qokeo r ain
+    f88v.23    tol keeodaiin[o] qoky sheol daiin chees aiin chokar daimd
+    f88v.24    daiin sheor sheedy[-] daiin shoikhy qokeody[o] doikhy dair
+    f88v.25    ykeey sheor tos checkhy dain cheos cheockhy saldy
+    f88v.26    saiin choky cheor shy
+
+-- f93r.1 to f93r.32, paragraph 1 of 1, lines 1 to 32 of the page; hand 1, quire Q, bifolium Q1, reading zl; with o 9, without 0 (o)
+    f93r.1     kodshol otolsheeos octhodaly opalepam oepchksheey qotodain s oar
+    f93r.2     ycham s chol chotom cthodar sheo s oteodal[o] s ofchoshy cthoshol
+    f93r.3     dsho dal dalody ytchchy dam chody dal ol schodchy qotchd
+    f93r.4     sol shotol qokchodal shody chotol s otol ytchdg
+    f93r.5     ol chody cfhol dol qokol otodar chodain
+    f93r.6     tar otor s cho s chol sheoees
+    f93r.7     shor shol ody cheodaiin[o] s
+    f93r.8     lor sheeody[o] chodaiin s odar
+    f93r.9     shodam okcheody[o] cthocthol
+    f93r.10    ychos chey keol cheol ckhody
+    f93r.11    okeol oteol s odam sheo al sal
+    f93r.12    qokor shey okcheor sheodom[o]
+    f93r.13    shodaiin qotchy kchol r
+    f93r.14    ychey ckhos okcheod[o] chr
+    f93r.15    ochol shodal dol cheodam[o]
+    f93r.16    choshy qokor chckhs
+    f93r.17    tcheo l cholchecthody
+    f93r.18    olkees shodaiin shody
+    f93r.19    tchor shol r sheoky
+    f93r.20    ychockhy cthol osos
+    f93r.21    dol shol daiin shcthy
+    f93r.22    kchor cthy chakal daiin
+    f93r.23    oain okor shody teols
+    f93r.24    ychocthy chotey teey s
+    f93r.25    ysaiin chotar shody
+    f93r.26    ocheodaiin[o] tchos sor
+    f93r.27    qokor cheo los ckheody[o]
+    f93r.28    ychor odol chodaiin s
+    f93r.29    dain ckcho ctho cthosg
+    f93r.30    shodaiin qokcho cthol
+    f93r.31    ol chol cthol olchod
+    f93r.32    dol chokal schos
+   before: none on the page
+   after: none on the page
+
+-- f96r.1 to f96r.13, paragraph 1 of 1, lines 1 to 13 of the page; hand 1, quire Q, bifolium Q1, reading zl; with o 9, without 0 (o)
+    f96r.1     tor cheeor ckheos olsheeosol cpheol cpheor chodar
+    f96r.2     ytol oteeor sheol oteey qokeody[o] qokeeody[o] cthey
+    f96r.3     toaiin cthhodal[o] chos ckheody[o] keody[o] chodol oty
+    f96r.4     or chor chkchol chokchor s or sheockhy choly
+    f96r.5     daiin chodaiin cthey tol sheor qokeol okol
+    f96r.6     lor ckheey chol cholody cheol ctheor sor
+    f96r.7     oiir or ckhor chkey ckhocthy or chockhy
+    f96r.8     ykeor secheeol sheol qokeeey chol daiin
+    f96r.9     todar sheo cthody shokocfhy chopcho dory
+    f96r.10    otchodol shocthody shockhy otchodor chocty
+    f96r.11    teol cheody[o] shodol qokchod s aiin chokey
+    f96r.12    dcheor cheol cheodaiin[o] ol dy d chs archeody[o]
+    f96r.13    oteodsho[o] qotchos
+   before: none on the page
+   after: none on the page
+
+-- f102v1.19 to f102v1.24, paragraph 2 of 2, lines 9 to 14 of the page; hand 1, quire S, bifolium S1, reading zl; with o 11, without 0 (o)
+    f102v1.19  foidaiin dair or sheol okeeol qoteol oroikhey olkey
+    f102v1.20  soiin shey qokeey qoeeol qokeody[o] sheody[o] qoeteey okeey dam
+    f102v1.21  qoeeody[o] ychey okeody[o] deody[o] okody cheodaiin[o] cheody[o] ram
+    f102v1.22  ykeeody[o] chodaiin qokeos cheol qool chsey oteody[o] okchy
+    f102v1.23  ksheody[o] sho qokey sheody[o] qockhey olcheor odain okchody
+    f102v1.24  ysaiin ckhey qoor cheol
+   before: f102v1.7 to f102v1.14, paragraph 1 of 2, lines 1 to 8 of the page; hand 1, quire S, bifolium S1, reading zl; with o 3, without 0 (few)
+    f102v1.7   poaiin ockhey pchol doiin shey shockhsy sheocthy qokeody[o]
+    f102v1.8   dairn ol chey ctheol qokeor os aiin cheor qokey choky
+    f102v1.9   teody[o] ckheey qokeol sheky qockheor or cheo rchol qoteor dar
+    f102v1.10  kochor ol ydaiin choraiin sheey ykeey kor shey qokey dy
+    f102v1.11  sol chol qooiin qokol cheol chey kolcheey daiin cheody[o] dy
+    f102v1.12  y cheol cheol doiir shekcheor s ar cheor ?khey pchodaiin
+    f102v1.13  toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim
+    f102v1.14  chor cheor ckhey oteol aikheky
+   after: none on the page
+
+== paragraphs of kind plain: 0; listed are those next to a paragraph of kind o or one with at least 4 words with the o: 0
+
+== near: paragraphs not of kind o with at least 5 words with the sign and at least 0.6 of them with the o: 14
+
+-- f51v.1 to f51v.13, paragraph 1 of 1, lines 1 to 13 of the page; hand 1, quire G, bifolium G3, reading zl; with o 5, without 0 (few)
+    f51v.1     poshody qokodar shodaiin qotal dscheey saiin dy
+    f51v.2     dshody ckhody qokol dykaiin chy qokey daiin cthy
+    f51v.3     tchody cthy chckhey qod ytchody dchol saiin ytam
+    f51v.4     otaiin qodal ytol cheodar[o] s ody oteo daiin shokog
+    f51v.5     todaiin ytady qokol shodol qockhy ykol otaiin dar y
+    f51v.6     okor ctheody[o] qocphy qokal qotaiin otykol chol daiin
+    f51v.7     qotol chodaiin qokcheody[o] cho r chod ycthol s olcheety
+    f51v.8     olkeeody[o] qokal qodaiin ykhor ofal
+    f51v.9     daiin ckhol shain kcholol
+    f51v.10    ykeol sheo qokody fold
+    f51v.11    ycheoky sheey ykeey chey
+    f51v.12    ochockhy daiin cho ckhey
+    f51v.13    daiin cheol cheodain[o]
+
+-- f53v.1 to f53v.13, paragraph 1 of 1, lines 1 to 13 of the page; hand 1, quire G, bifolium G4, reading zl; with o 6, without 0 (few)
+    f53v.1     tshor shey qodckhy epho oltshey daiin qopchy
+    f53v.2     okeey daiin sheekol shom shol cthy dchom do
+    f53v.3     ydaiin cphom chol dockhy cthol dam oty
+    f53v.4     qokol daiiin qockhor okchor daiio dain d
+    f53v.5     ysheey ckhol chckhey daiin ctheody[o] ydy
+    f53v.6     ochoiky dshey chol ykcheody[o] choldam
+    f53v.7     todaiin shodaiin qotea dchy qotod odaiin
+    f53v.8     sheey kshody tsheody[o] sheody[o] sheetchy opod
+    f53v.9     octheody[o] shody qodal cthody sheos shodaiin
+    f53v.10    ychocthy qodal shodaiin
+    f53v.11    otsho or chear sheod[o] chkodal
+    f53v.12    ycheey kchy oky kody ydam
+    f53v.13    yckhodaiin otoldy
+
+-- f87v.1 to f87v.9, paragraph 1 of 2, lines 1 to 9 of the page; hand 1, quire O, bifolium O1, reading zl; with o 5, without 0 (few)
+    f87v.1     ?cheey daiin cpheodar[o] shody dcheody[o] todor oeeepchody oldar
+    f87v.2     schey ctheey qocthsy s dcheoky s cth
+    f87v.3     y cheockhy okey cthy yteeor ctos
+    f87v.4     dcheecthey cthosy ykeeor oky
+    f87v.5     ycheey keeo salckhy eoiin scheom
+    f87v.6     dcheos shey solchiyd oteos cthey
+    f87v.7     qotechoep cheos cthey qokeod[o] qokeog
+    f87v.8     shoeey cthey qo cthodol yteodaiin[o] sheol
+    f87v.9     techol qoscheody[o] otol
+
+-- f88v.21 to f88v.26, paragraph 3 of 3, lines 12 to 17 of the page; hand 1, quire O, bifolium O2, reading zl; with o 5, without 2 (few)
+    f88v.21    toairchy oteeody[o] cpheody[o] ykchey dam cheor chaly korain
+    f88v.22    dairodain ykeodain[o] dain shedy[-] qoteo lchdy qokeo r ain
+    f88v.23    tol keeodaiin[o] qoky sheol daiin chees aiin chokar daimd
+    f88v.24    daiin sheor sheedy[-] daiin shoikhy qokeody[o] doikhy dair
+    f88v.25    ykeey sheor tos checkhy dain cheos cheockhy saldy
+    f88v.26    saiin choky cheor shy
+
+-- f89r1.6 to f89r1.10, paragraph 1 of 3, lines 1 to 5 of the page; hand 1, quire O, bifolium O2, reading zl; with o 4, without 1 (few)
+    f89r1.6    qoar shar qopcholy qokod chepy dar sheey okor sheeos oldain
+    f89r1.7    dshody qocthy chockhy dal chedy[-] qokeody[o] daldaiin chodaiin dal
+    f89r1.8    qokeol chol qodaiin chol cheody[o] qokechy daiin ctheody[o] dam
+    f89r1.9    yshor s oiiin daiin qokeey daiin ckhol qokain cheamy
+    f89r1.10   tdain s chol cheoky cheody[o] qokar dal chor ckhhy daiin
+
+-- f89r1.19 to f89r1.23, paragraph 3 of 3, lines 10 to 14 of the page; hand 1, quire O, bifolium O2, reading zl; with o 4, without 1 (few)
+    f89r1.19   pshol sheo qoaithy cheocphy s sheyr qokair ydam daly
+    f89r1.20   daim cheom qoaithy air cheody[o] ldain dal chom chtaii?
+    f89r1.21   taiin dam shoety dal qokchy ykchdy otcham ol sshr aiin
+    f89r1.22   ycheeo r sheol qockhedy[-] yty sheody[o] qotol chead chey dal
+    f89r1.23   dain oteos cheody[o] cheodain[o] daiin chodaiin
+
+-- f89v2.19 to f89v2.22, paragraph 3 of 3, lines 9 to 12 of the page; hand 1, quire O, bifolium O2, reading zl; with o 6, without 0 (few)
+    f89v2.19   toar qokeeody[o] doef shey dair olsheos psheoepoain daiin qekor okeor otol sheey daldaiin
+    f89v2.20   dol dair chey okaiin shy daiin odor sheos aiin daikeody[o] qokorar sheody[o] qoko ltcheody[o] otal
+    f89v2.21   dar qockhy qokal okeoy chockh daiin odaiin ykeody[o] okols sheey keeody[o] daiin qokos okeom
+    f89v2.22   ockhody daiin ykam s chty chy cthey dair air chool loy dair cheo daiin
+
+-- f90v1.1 to f90v1.6, paragraph 1 of 2, lines 1 to 6 of the page; hand 1, quire O, bifolium O1, reading zl; with o 5, without 0 (few)
+    f90v1.1    pcheor chodar oleees chepy shol shckheo otol shey cheo r cheokeey
+    f90v1.2    tshor olsheod[o] qodaiin qokeor sy oraiin ykeeol octheody[o] cthhhy
+    f90v1.3    daiin shody cfheos qockhy chol ol sals sol yteey or cheey tey
+    f90v1.4    kos sheor chockhor qekeody[o] cheody[o] sy s olcheey cthhy qoky
+    f90v1.5    dcheey keey keeey cthey yty okeeody[o] sy olcheey sh qokeys
+    f90v1.6    shctheo ror sheol ol kaiin
+
+-- f93v.1 to f93v.10, paragraph 1 of 1, lines 1 to 10 of the page; hand 1, quire Q, bifolium Q1, reading zl; with o 6, without 0 (few)
+    f93v.1     possheody[o] qoteeo qoshocphy opchody opor opchy otchdal or shodaiin
+    f93v.2     yteeody[o] qotody qotchol qocthody ytey oky daiin dar cthog
+    f93v.3     dchos chody qockhol oky cheodaiin[o] oty daiin otal dair okol
+    f93v.4     sol shol shdchy qokchol qokchody chol chol cty ykchy dar
+    f93v.5     tshoky cthody qotchol ckhol dchog s olo oteo? chodaiindy
+    f93v.6     ytch?l ckhol qochocthy ctho chkeey cthody s dar sheyokam
+    f93v.7     oees ckheody[o] qkcheey koldy tchodaiin ctheos shodain qokeeam
+    f93v.8     dcho chody teol sheol cheeoldair okchey cthey dsheog okeey dama
+    f93v.9     odeeeodl[o] cheodar[o] oksho chody okchey cthol oly ytchol sar dar
+    f93v.10    ychol chs ckhy s cheeol
+
+-- f96v.1 to f96v.13, paragraph 1 of 1, lines 1 to 13 of the page; hand 1, quire Q, bifolium Q1, reading zl; with o 7, without 0 (few)
+    f96v.1     psheessheeor qoepsheody[o] odar ocpheeo opar ysar osoj
+    f96v.2     ytear yteor olcheey dteodoiin[o] saro qoches y cheom
+    f96v.3     dcheoteos cpheos sor chcthory cth ytchey daiin
+    f96v.4     dsheos sheey teocthey cteeodody[o]
+    f96v.5     tockhy cthey ckheeody[o] ar eeeykey
+    f96v.6     yteeody[o] teodar[o] alchey sy
+    f96v.7     sheodal[o] choraryctol
+    f96v.8     ycheey ckheal daiins
+    f96v.9     oeol ckheor cheoraiin
+    f96v.10    ctheor oral char ckhey
+    f96v.11    sar os checkhey socthh
+    f96v.12    sosar cheekeo dain
+    f96v.13    soysar cheor
+
+-- f100r.12 to f100r.15, paragraph 1 of 2, lines 1 to 4 of the page; hand 1, quire S, bifolium S2, reading zl; with o 4, without 1 (few)
+    f100r.12   pcheol sheod[o] qocpheeckhy shodol c?hda[-] ?oto cho?os sheey chcthho s
+    f100r.13   dsheor cthey qokeey oteey ykeeodain[o] rorarydaiin daiin deeomchol
+    f100r.14   shor chkeey qoteey qokeody[o] qoteold qokeol so raiin otal ykeeeo
+    f100r.15   dcheor shol qokeeol chor chol qokeeody[o] dareu
+
+-- f101v.19 to f101v.21, paragraph 1 of 3, lines 1 to 3 of the page; hand 1, quire S, bifolium S2, reading zl; with o 5, without 0 (few)
+    f101v.19   tolchor cheopor or ody cphey r shee fol s oiin otsheey otch???y kcho pcholy chor or choror sy dorar okoraiin orolodain
+    f101v.20   or aiin or o or odam chor s aiin okor cheeor sheeol qokol et???ol qoor cheey qykeod[o] oeeo r choy s okeeody[o] chodaiin cthy okody dar
+    f101v.21   ycheor o?o dain cheokal ykhody[o] cheeods[o] oraiin qoeey cthey ???eocthy dain cheod?[o] dydy
+
+-- f102r1.8 to f102r1.11, paragraph 2 of 3, lines 5 to 8 of the page; hand 1, quire S, bifolium S1, reading zl; with o 5, without 1 (few)
+    f102r1.8   pshodaiin qoorar chopy chofol daiin oteol qoteol doly
+    f102r1.9   daiin orsheoldy qokeol oteeody[o] lshodykeodal[o] qokshdy sy
+    f102r1.10  ycheol sholdy chol chol ykeeol dol doleodaiin[o] dal cthedy[-]
+    f102r1.11  dcheo qockhy sol sheey okeody[o] qokeodol[o] shockhey oleeol
+
+-- f102r2.16 to f102r2.20, paragraph 3 of 3, lines 11 to 15 of the page; hand 1, quire S, bifolium S1, reading zl; with o 6, without 0 (few)
+    f102r2.16  c?hol dc?hody[o] cthol soeees ykeody[o] qokeey qotchy soefchocphy
+    f102r2.17  ykeockhey okey qokeeo ckhey qokey desey qyoeey dol chkey choky
+    f102r2.18  otol shey qockhey dol shey dol sheey qokol daiin oky oky
+    f102r2.19  qokeod[o] okeal okeo l y cheo ckhey qkhody[o] qokey ody keeody[o] chody
+    f102r2.20  ykeey keeol cheos ydeeal cheody[o] ykeea d o lchey

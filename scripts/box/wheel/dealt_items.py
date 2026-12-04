@@ -16,6 +16,9 @@ angle_rings.dealt is the same null for the wheel by angle (steps.Wheel); this on
 
 Use   install(seed) once in a process, before anything is cut: it replaces cut.items for the process. A process that
       has already cut the drawn wheel holds it in caches all over box.wheel, so install refuses then.
+      install_at_source(seed) is the same for what reads the wheel past cut.items (box.wheel.envelope and
+      box.wheel.thread take box.sources.wheel.glyphs themselves): it replaces that function, so cut.items gives the
+      dealt wheel too. One of the two in a process, never both.
 """
 
 from __future__ import annotations
@@ -101,3 +104,26 @@ def install(seed: int, rings: tuple[int, ...] = DEALT_RINGS, kept: tuple[str, ..
         return dealt[alphabet][ring]
 
     cut.items = items
+
+
+def install_at_source(seed: int, rings: tuple[int, ...] = DEALT_RINGS, kept: tuple[str, ...] = knife.SPECIAL, pooled: bool = False, matched: bool = False) -> None:
+    """
+    box.sources.wheel.glyphs of this process gives the rings dealt by the seed (module, Use); the other rings as drawn.
+
+    Raises:
+        ValueError: The process has cut the wheel already (cut's caches hold it).
+    """
+    if cut.items.cache_info().currsize or cut.ring_atoms.cache_info().currsize:
+        raise ValueError("the wheel has been cut in this process already: install the dealt wheel before anything is cut")
+
+    drawn = data.glyphs
+    dealt: dict = {}
+
+    def glyphs(ring: int, alphabet=cut.CANON) -> list[data.GlyphItem]:
+        if ring not in rings:
+            return drawn(ring, alphabet)
+        if alphabet not in dealt:
+            dealt[alphabet] = dealt_rings({one: tuple(drawn(one, alphabet)) for one in rings}, random.Random(seed), kept, pooled, matched)
+        return list(dealt[alphabet][ring])
+
+    data.glyphs = glyphs

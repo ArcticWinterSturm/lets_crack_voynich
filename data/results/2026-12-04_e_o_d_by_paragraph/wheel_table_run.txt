@@ -1,0 +1,272 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== the gate: settings of a word (two pieces of two rings of (1, 3, 4) under one thread, discs 12|34)
+  paragraph 1 (15 with o, 0 without): median 2; words by the number of settings: 0 settings 5, 1 settings 2, 2 settings 4, 6 settings 2, 9 settings 1, 23 settings 1; words with no setting 5 of 15
+  paragraph 2 (2 with o, 15 without): median 0; words by the number of settings: 0 settings 10, 2 settings 1, 5 settings 1, 6 settings 2, 12 settings 1, 15 settings 2; words with no setting 10 of 17
+  both paragraphs: median 1; words by the number of settings: 0 settings 15, 1 settings 2, 2 settings 5, 5 settings 1, 6 settings 4, 9 settings 1, 12 settings 1, 15 settings 2, 23 settings 1; words with no setting 15 of 32
+  the median is at most 2 in both paragraphs: the table is built
+
+== paragraph 1 of f57r: word -> settings, line by line
+   thread = the places of the row under the thread; beak = the places of the row the v of ring 3 points at
+  f57r.1   sheody     6 settings
+      sh(r1 shkeal left) + eody(r4 oteeody right)                thread 169v q4                beak e q4 to 172 q4 to ~172 q4
+      she(r1 sher left) + ody(r4 oteeody right)                  thread e q4                   beak ~r q1 to ~v q1
+      sh(r1 sher left) + eody(r4 oteeody right)                  thread y q4, e q4             beak r q1 to ~v q1
+      sh(r1 sh whole) + eody(r4 oteeody right)                   thread d q2                   beak 169v q2 to ~169v q2 to t q2
+      she(r3 shes left) + ody(r1 karody right)                   thread t q3                   beak e q2 to 172 q2 to ~o q3
+      she(r4 sheky left) + ody(r1 karody right)                  thread t q3                   beak x q4 to k q4 to m q4
+  f57r.1   sheody     6 settings
+      sh(r1 shkeal left) + eody(r4 oteeody right)                thread 169v q4                beak e q4 to 172 q4 to ~172 q4
+      she(r1 sher left) + ody(r4 oteeody right)                  thread e q4                   beak ~r q1 to ~v q1
+      sh(r1 sher left) + eody(r4 oteeody right)                  thread y q4, e q4             beak r q1 to ~v q1
+      sh(r1 sh whole) + eody(r4 oteeody right)                   thread d q2                   beak 169v q2 to ~169v q2 to t q2
+      she(r3 shes left) + ody(r1 karody right)                   thread t q3                   beak e q2 to 172 q2 to ~o q3
+      she(r4 sheky left) + ody(r1 karody right)                  thread t q3                   beak x q4 to k q4 to m q4
+  f57r.1   eodam      0 settings
+  f57r.3   qokeeody   1 settings
+      qok(r1 qokar left) + eeody(r4 oteeody right)               thread d q4                   beak 169v q4 to t q4 to ~s q4
+  f57r.3   qokeody    1 settings
+      qok(r1 qokar left) + eody(r4 oteeody right)                thread d q4                   beak 169v q4 to t q4
+  f57r.3   okeody     9 settings
+      oke(r1 okees left) + ody(r4 oteeody right)                 thread m q1, f/p q1           beak 170 q1 to 171 q1
+      ok(r1 okees left) + eody(r4 oteeody right)                 thread m q1                   beak ~170 q1 to 171 q1
+      oke(r1 okey left) + ody(r4 oteeody right)                  thread 171 q1                 beak ~d q2 to ~r q2 to ~v q2
+      ok(r1 okey left) + eody(r4 oteeody right)                  thread 171 q1                 beak d q2 to r q2 to ~v q2
+      oke(r3 okeeod left) + ody(r1 karody right)                 thread t q3                   beak 170 q2 to ~170 q2
+      oke(r1 okeey left) + ody(r4 oteeody right)                 thread y q3                   beak v q4 to x q4 to k q4
+      ok(r1 okeey left) + eody(r4 oteeody right)                 thread 171 q3, y q3           beak x q4 to ~x q4 to k q4
+      ok(r1 okal left) + eody(r4 oteeody right)                  thread v q4                   beak t q4 to s q4 to ~s q4
+      ok(r1 okal left) + eody(r4 oteeody right)                  thread k q4                   beak ~170 q4 to 170 q4 to 171 q4
+  f57r.3   cheody     2 settings
+      che(r3 chety left) + ody(r1 karody right)                  thread t q3                   beak k q1 to m q1 to f/p q1
+      che(r3 chedaiin left) + ody(r1 karody right)               thread t q3                   beak s q1 to ~170 q1 to 170 q1
+  f57r.3   cheeody    0 settings
+  f57r.3   cheekeody  0 settings
+  f57r.4   cheody     2 settings
+      che(r3 chety left) + ody(r1 karody right)                  thread t q3                   beak k q1 to m q1 to f/p q1
+      che(r3 chedaiin left) + ody(r1 karody right)               thread t q3                   beak s q1 to ~170 q1 to 170 q1
+  f57r.4   qoteeody   2 settings
+      q(r1 qokar left) + oteeody(r4 oteeody whole)               thread l q4                   beak m q4 to 169v q4 to ~t q4
+      qo(r1 qokar left) + teeody(r4 oteeody right)               thread d q4                   beak 169v q4 to t q4 to ~s q4
+  f57r.4   okeeody    23 settings
+      okeeod(r3 okeeod whole) + y(r1 okey right)                 thread 171 q1                 beak 172 q4 to ~o q1 to ~l q1
+      okeeod(r3 okeeod whole) + y(r1 yty right)                  thread 169v q2, t q2          beak t q1 to ~s q1 to ~171 q1
+      okeeod(r3 okeeod whole) + y(r1 y whole)                    thread s q2                   beak ~170 q1 to 171 q1 to ~y q1
+      okee(r1 okees left) + ody(r4 oteeody right)                thread f/p q1                 beak ~170 q1 to 171 q1 to ~y q1
+      oke(r1 okees left) + eody(r4 oteeody right)                thread m q1, f/p q1           beak ~171 q1 to 171 q1
+      ok(r1 okees left) + eeody(r4 oteeody right)                thread m q1                   beak 171 q1 to y q1
+      okeeod(r3 okeeod whole) + y(r1 otey right)                 thread 171 q2                 beak ~y q1 to ~e q1 to ~o q2
+      okeeo(r3 okeeod left) + dy(r1 dshdy right)                 thread e q2                   beak ~172 q1 to o q2
+      okeeod(r3 okeeod whole) + y(r1 dshdy right)                thread e q2, 172 q2           beak 172 q1 to ~o q2 to d q2
+      oke(r1 okey left) + eody(r4 oteeody right)                 thread 171 q1                 beak ~d q2 to r q2 to v q2
+      okeeod(r3 okeeod whole) + y(r1 oty right)                  thread d q3                   beak ~d q2 to v q2 to ~k q2
+      ok(r1 okey left) + eeody(r4 oteeody right)                 thread 171 q1                 beak ~r q2 to v q2 to ~x q2
+      okeeod(r3 okeeod whole) + y(r1 pchchy right)               thread v q3                   beak ~v q2 to k q2 to ~m q2
+      okeeo(r3 okeeod left) + dy(r1 karody right)                thread t q3, s q3             beak s q2 to 170 q2 to ~170 q2
+      okee(r3 okeeod left) + ody(r1 karody right)                thread t q3                   beak ~s q2 to 170 q2
+      okeeod(r3 okeeod whole) + y(r1 karody right)               thread s q3                   beak ~s q2 to ~171 q2 to ~y q2
+      okeeod(r3 okeeod whole) + y(r1 okeey right)                thread y q3                   beak y q2 to ~e q2 to o q3
+      okeeod(r3 okeeod whole) + y(r1 saly right)                 thread d q1                   beak r q4 to x q4 to ~m q4
+      okee(r1 okeey left) + ody(r4 oteeody right)                thread y q3                   beak ~v q4 to ~x q4 to ~k q4
+      oke(r1 okeey left) + eody(r4 oteeody right)                thread y q3                   beak x q4 to ~k q4 to k q4
+      ok(r1 okeey left) + eeody(r4 oteeody right)                thread 171 q3, y q3           beak x q4 to k q4 to m q4
+      ok(r1 okal left) + eeody(r4 oteeody right)                 thread v q4                   beak ~s q4 to ~170 q4
+      ok(r1 okal left) + eeody(r4 oteeody right)                 thread k q4                   beak 170 q4 to 171 q4
+  f57r.4   chteody    0 settings
+  f57r.4   cheody     2 settings
+      che(r3 chety left) + ody(r1 karody right)                  thread t q3                   beak k q1 to m q1 to f/p q1
+      che(r3 chedaiin left) + ody(r1 karody right)               thread t q3                   beak s q1 to ~170 q1 to 170 q1
+  f57r.5   cheeodam   0 settings
+
+== paragraph 2 of f57r: word -> settings, line by line
+   thread = the places of the row under the thread; beak = the places of the row the v of ring 3 points at
+  f57r.6   tcheodal   0 settings
+  f57r.6   kedaiin    6 settings
+      k(r1 karody left) + edaiin(r3 chedaiin right)              thread 169v q3, t q3          beak s q1 to ~s q1 to ~170 q1
+      keda(r3 kedar left) + iin(r1 saiin right)                  thread 172 q4                 beak ~s q1 to ~170 q1 to 171 q1
+      ked(r3 kedar left) + aiin(r1 saiin right)                  thread 172 q4                 beak ~170 q1 to 171 q1
+      k(r1 k whole) + edaiin(r3 chedaiin right)                  thread 171 q4                 beak 171 q2
+      keda(r3 kedar left) + iin(r1 opaiin right)                 thread m q3                   beak k q4 to m q4 to f/p q4
+      ked(r3 kedar left) + aiin(r1 opaiin right)                 thread k q3, m q3             beak k q4 to m q4 to f/p q4
+  f57r.7   sheedy     0 settings
+  f57r.7   qokeedy    0 settings
+  f57r.7   oteeod     5 settings
+      oteeo(r4 oteeody left) + d(r1 d whole)                     thread 169v q1                beak 171 q1 to y q1
+      ot(r1 otey left) + eeod(r3 okeeod right)                   thread 171 q2                 beak e q1 to ~172 q1 to 172 q1
+      ote(r1 otey left) + eod(r3 okeeod right)                   thread 171 q2                 beak e q1 to ~e q1 to 172 q1
+      ot(r1 oty left) + eeod(r3 okeeod right)                    thread d q3                   beak v q2 to ~v q2 to x q2
+      oteeo(r4 oteeody left) + d(r1 d whole)                     thread m q4                   beak ~s q4 to 170 q4 to 171 q4
+  f57r.7   tedy       2 settings
+      te(r4 teodar left) + dy(r1 karody right)                   thread t q3, s q3             beak e q4 to ~172 q4 to ~o q1
+      te(r4 teodar left) + dy(r1 dshdy right)                    thread e q2                   beak ~v q4 to x q4 to ~k q4
+  f57r.8   sheedy     0 settings
+  f57r.8   ochedy     0 settings
+  f57r.8   ckhhhdy    0 settings
+  f57r.8   chedy      15 settings
+      ched(r3 chedaiin left) + y(r1 otey right)                  thread 171 q2                 beak 172 q4 to ~172 q4 to ~o q1
+      ched(r3 chedaiin left) + y(r1 dshdy right)                 thread e q2, 172 q2           beak ~o q1 to ~l q1 to ~d q1
+      che(r3 chedaiin left) + dy(r1 dshdy right)                 thread e q2                   beak ~o q1 to l q1 to ~l q1
+      ched(r3 chedaiin left) + y(r1 oty right)                   thread d q3                   beak ~r q1 to v q1 to x q1
+      ched(r3 chedaiin left) + y(r1 pchchy right)                thread v q3                   beak x q1 to ~k q1 to m q1
+      che(r3 chety left) + dy(r1 karody right)                   thread t q3, s q3             beak k q1 to m q1 to f/p q1
+      ched(r3 chedaiin left) + y(r1 karody right)                thread s q3                   beak s q1 to ~170 q1
+      che(r3 chedaiin left) + dy(r1 karody right)                thread t q3, s q3             beak ~s q1 to ~170 q1
+      ched(r3 chedaiin left) + y(r1 okeey right)                 thread y q3                   beak ~y q1 to e q1
+      ched(r3 chedaiin left) + y(r1 saly right)                  thread d q1                   beak o q3 to ~l q3 to ~d q3
+      ched(r3 chedaiin left) + y(r1 okey right)                  thread 171 q1                 beak ~y q3 to ~e q3
+      ched(r3 chedaiin left) + y(r1 yty right)                   thread 169v q2, t q2          beak ~s q4 to ~170 q4 to 171 q4
+      che(r3 chety left) + dy(r1 dshdy right)                    thread e q2                   beak 170 q4 to 171 q4 to ~y q4
+      ched(r3 chedaiin left) + y(r1 y whole)                     thread s q2                   beak ~170 q4 to 171 q4 to ~y q4
+      ched(r3 chedaiin left) + y(r4 y whole)                     thread (no piece on the standing disc) beak free (both pieces on the inner disc)
+  f57r.8   qokedam    0 settings
+  f57r.9   chedy      15 settings
+      ched(r3 chedaiin left) + y(r1 otey right)                  thread 171 q2                 beak 172 q4 to ~172 q4 to ~o q1
+      ched(r3 chedaiin left) + y(r1 dshdy right)                 thread e q2, 172 q2           beak ~o q1 to ~l q1 to ~d q1
+      che(r3 chedaiin left) + dy(r1 dshdy right)                 thread e q2                   beak ~o q1 to l q1 to ~l q1
+      ched(r3 chedaiin left) + y(r1 oty right)                   thread d q3                   beak ~r q1 to v q1 to x q1
+      ched(r3 chedaiin left) + y(r1 pchchy right)                thread v q3                   beak x q1 to ~k q1 to m q1
+      che(r3 chety left) + dy(r1 karody right)                   thread t q3, s q3             beak k q1 to m q1 to f/p q1
+      ched(r3 chedaiin left) + y(r1 karody right)                thread s q3                   beak s q1 to ~170 q1
+      che(r3 chedaiin left) + dy(r1 karody right)                thread t q3, s q3             beak ~s q1 to ~170 q1
+      ched(r3 chedaiin left) + y(r1 okeey right)                 thread y q3                   beak ~y q1 to e q1
+      ched(r3 chedaiin left) + y(r1 saly right)                  thread d q1                   beak o q3 to ~l q3 to ~d q3
+      ched(r3 chedaiin left) + y(r1 okey right)                  thread 171 q1                 beak ~y q3 to ~e q3
+      ched(r3 chedaiin left) + y(r1 yty right)                   thread 169v q2, t q2          beak ~s q4 to ~170 q4 to 171 q4
+      che(r3 chety left) + dy(r1 dshdy right)                    thread e q2                   beak 170 q4 to 171 q4 to ~y q4
+      ched(r3 chedaiin left) + y(r1 y whole)                     thread s q2                   beak ~170 q4 to 171 q4 to ~y q4
+      ched(r3 chedaiin left) + y(r4 y whole)                     thread (no piece on the standing disc) beak free (both pieces on the inner disc)
+  f57r.9   cthedy     0 settings
+  f57r.10  kedy       12 settings
+      ked(r3 kedar left) + y(r1 saly right)                      thread d q1                   beak ~e q1 to ~172 q1 to ~o q2
+      ked(r3 kedar left) + y(r1 okey right)                      thread 171 q1                 beak s q2 to 170 q2 to ~171 q2
+      ked(r3 kedar left) + y(r1 yty right)                       thread 169v q2, t q2          beak ~k q3 to f/p q3 to ~169v q3
+      ked(r3 kedar left) + y(r1 y whole)                         thread s q2                   beak f/p q3 to 169v q3 to t q3
+      ked(r3 kedar left) + y(r1 otey right)                      thread 171 q2                 beak ~170 q3 to 171 q3
+      ked(r3 kedar left) + y(r1 dshdy right)                     thread e q2, 172 q2           beak 171 q3 to ~y q3 to ~172 q3
+      ke(r3 kedar left) + dy(r1 dshdy right)                     thread e q2                   beak y q3 to e q3 to ~e q3
+      ked(r3 kedar left) + y(r1 oty right)                       thread d q3                   beak ~o q4 to d q4 to r q4
+      ked(r3 kedar left) + y(r1 pchchy right)                    thread v q3                   beak r q4 to v q4 to x q4
+      ked(r3 kedar left) + y(r1 karody right)                    thread s q3                   beak t q4 to ~s q4
+      ke(r3 kedar left) + dy(r1 karody right)                    thread t q3, s q3             beak t q4 to s q4 to ~s q4
+      ked(r3 kedar left) + y(r1 okeey right)                     thread y q3                   beak 171 q4 to ~y q4 to ~e q4
+  f57r.10  shedaiin   6 settings
+      she(r1 sher left) + daiin(r3 daiin whole)                  thread e q4                   beak ~v q1 to k q1 to ~f/p q1
+      sh(r1 shkeal left) + edaiin(r3 chedaiin right)             thread 169v q4                beak f/p q2 to 169v q2 to ~169v q2
+      she(r1 sher left) + daiin(r3 chedaiin right)               thread e q4                   beak 171 q2 to y q2 to ~y q2
+      sh(r1 sher left) + edaiin(r3 chedaiin right)               thread y q4, e q4             beak ~y q2 to y q2
+      sh(r1 sh whole) + edaiin(r3 chedaiin right)                thread d q2                   beak ~k q4 to k q4 to m q4
+      she(r1 sher left) + daiin(r3 daiin whole)                  thread e q4                   beak ~s q4 to 170 q4 to 171 q4
+  f57r.11  dshedy     0 settings
+  f57r.11  cphedam    0 settings
+
+== paragraph 1: neighbouring words with the sign (a word without a setting breaks the chain)
+  f57r.1   sheody     -> f57r.1   sheody     the disc stands, the thread stands: sh(r1 shkeal left) + eody(r4 oteeody right) [169v q4] -> sh(r1 shkeal left) + eody(r4 oteeody right) [169v q4]
+  f57r.1   sheody     -> f57r.1   eodam      -- (no setting)
+  f57r.1   eodam      -> f57r.3   qokeeody   -- (no setting)
+  f57r.3   qokeeody   -> f57r.3   qokeody    the disc stands, the thread stands: qok(r1 qokar left) + eeody(r4 oteeody right) [d q4] -> qok(r1 qokar left) + eody(r4 oteeody right) [d q4]
+  f57r.3   qokeody    -> f57r.3   okeody     the disc turns, the thread moves 2 places of the row: qok(r1 qokar left) + eody(r4 oteeody right) [d q4] -> ok(r1 okal left) + eody(r4 oteeody right) [v q4]
+  f57r.3   okeody     -> f57r.3   cheody     the disc turns, the thread stands: oke(r3 okeeod left) + ody(r1 karody right) [t q3] -> che(r3 chety left) + ody(r1 karody right) [t q3]
+  f57r.3   cheody     -> f57r.3   cheeody    -- (no setting)
+  f57r.3   cheeody    -> f57r.3   cheekeody  -- (no setting)
+  f57r.3   cheekeody  -> f57r.4   cheody     -- (no setting)
+  f57r.4   cheody     -> f57r.4   qoteeody   the disc turns, the thread moves 8 places of the row: che(r3 chety left) + ody(r1 karody right) [t q3] -> q(r1 qokar left) + oteeody(r4 oteeody whole) [l q4]
+  f57r.4   qoteeody   -> f57r.4   okeeody    the disc stands, the thread moves 4 places of the row: q(r1 qokar left) + oteeody(r4 oteeody whole) [l q4] -> ok(r1 okeey left) + eeody(r4 oteeody right) [171 q3, y q3]
+  f57r.4   okeeody    -> f57r.4   chteody    -- (no setting)
+  f57r.4   chteody    -> f57r.4   cheody     -- (no setting)
+  f57r.4   cheody     -> f57r.5   cheeodam   -- (no setting)
+
+== paragraph 2: neighbouring words with the sign (a word without a setting breaks the chain)
+  f57r.6   tcheodal   -> f57r.6   kedaiin    -- (no setting)
+  f57r.6   kedaiin    -> f57r.7   sheedy     -- (no setting)
+  f57r.7   sheedy     -> f57r.7   qokeedy    -- (no setting)
+  f57r.7   qokeedy    -> f57r.7   oteeod     -- (no setting)
+  f57r.7   oteeod     -> f57r.7   tedy       the disc turns, the thread moves 2 places of the row: ot(r1 otey left) + eeod(r3 okeeod right) [171 q2] -> te(r4 teodar left) + dy(r1 dshdy right) [e q2]
+  f57r.7   tedy       -> f57r.8   sheedy     -- (no setting)
+  f57r.8   sheedy     -> f57r.8   ochedy     -- (no setting)
+  f57r.8   ochedy     -> f57r.8   ckhhhdy    -- (no setting)
+  f57r.8   ckhhhdy    -> f57r.8   chedy      -- (no setting)
+  f57r.8   chedy      -> f57r.8   qokedam    -- (no setting)
+  f57r.8   qokedam    -> f57r.9   chedy      -- (no setting)
+  f57r.9   chedy      -> f57r.9   cthedy     -- (no setting)
+  f57r.9   cthedy     -> f57r.10  kedy       -- (no setting)
+  f57r.10  kedy       -> f57r.10  shedaiin   the disc stands, the thread moves 18 places of the row: ked(r3 kedar left) + y(r1 okeey right) [y q3] -> she(r1 sher left) + daiin(r3 daiin whole) [e q4]
+  f57r.10  shedaiin   -> f57r.11  dshedy     -- (no setting)
+  f57r.11  dshedy     -> f57r.11  cphedam    -- (no setting)
+
+== paragraph 1: the turns of the inner disc at which the most words have a setting
+  4 of 15 words with the beak on ~k q4:
+      this paragraph: f57r.1   sheody     she(r4 sheky left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.1   sheody     she(r4 sheky left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.3   okeody     oke(r1 okeey left) + ody(r4 oteeody right) [y q3]; ok(r1 okeey left) + eody(r4 oteeody right) [171 q3, y q3]
+      this paragraph: f57r.4   okeeody    okeeod(r3 okeeod whole) + y(r1 saly right) [d q1]; okee(r1 okeey left) + ody(r4 oteeody right) [y q3]; oke(r1 okeey left) + eody(r4 oteeody right) [y q3]; ok(r1 okeey left) + eeody(r4 oteeody right) [171 q3, y q3]
+      the other paragraph: f57r.7   tedy       te(r4 teodar left) + dy(r1 dshdy right) [e q2]
+  4 of 15 words with the beak on m q4:
+      this paragraph: f57r.1   sheody     she(r4 sheky left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.1   sheody     she(r4 sheky left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.4   qoteeody   q(r1 qokar left) + oteeody(r4 oteeody whole) [l q4]
+      this paragraph: f57r.4   okeeody    ok(r1 okeey left) + eeody(r4 oteeody right) [171 q3, y q3]
+      the other paragraph: f57r.6   kedaiin    keda(r3 kedar left) + iin(r1 opaiin right) [m q3]; ked(r3 kedar left) + aiin(r1 opaiin right) [k q3, m q3]
+      the other paragraph: f57r.10  shedaiin   sh(r1 sh whole) + edaiin(r3 chedaiin right) [d q2]
+  4 of 15 words with the beak on ~170 q1:
+      this paragraph: f57r.3   cheody     che(r3 chedaiin left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.4   cheody     che(r3 chedaiin left) + ody(r1 karody right) [t q3]
+      this paragraph: f57r.4   okeeody    okeeod(r3 okeeod whole) + y(r1 yty right) [169v q2, t q2]
+      this paragraph: f57r.4   cheody     che(r3 chedaiin left) + ody(r1 karody right) [t q3]
+      the other paragraph: f57r.6   kedaiin    k(r1 karody left) + edaiin(r3 chedaiin right) [169v q3, t q3]; keda(r3 kedar left) + iin(r1 saiin right) [172 q4]
+      the other paragraph: f57r.8   chedy      ched(r3 chedaiin left) + y(r1 karody right) [s q3]; che(r3 chedaiin left) + dy(r1 karody right) [t q3, s q3]
+      the other paragraph: f57r.9   chedy      ched(r3 chedaiin left) + y(r1 karody right) [s q3]; che(r3 chedaiin left) + dy(r1 karody right) [t q3, s q3]
+
+== paragraph 2: the turns of the inner disc at which the most words have a setting
+  5 of 17 words with the beak on ~s q4:
+      this paragraph: f57r.7   oteeod     oteeo(r4 oteeody left) + d(r1 d whole) [m q4]
+      this paragraph: f57r.8   chedy      ched(r3 chedaiin left) + y(r1 yty right) [169v q2, t q2]
+      this paragraph: f57r.9   chedy      ched(r3 chedaiin left) + y(r1 yty right) [169v q2, t q2]
+      this paragraph: f57r.10  kedy       ked(r3 kedar left) + y(r1 karody right) [s q3]; ke(r3 kedar left) + dy(r1 karody right) [t q3, s q3]
+      this paragraph: f57r.10  shedaiin   she(r1 sher left) + daiin(r3 daiin whole) [e q4]
+      the other paragraph: f57r.4   okeeody    ok(r1 okal left) + eeody(r4 oteeody right) [v q4]
+  5 of 17 words with the beak on 171 q4:
+      this paragraph: f57r.7   oteeod     oteeo(r4 oteeody left) + d(r1 d whole) [m q4]
+      this paragraph: f57r.8   chedy      che(r3 chety left) + dy(r1 dshdy right) [e q2]; ched(r3 chedaiin left) + y(r1 y whole) [s q2]
+      this paragraph: f57r.9   chedy      che(r3 chety left) + dy(r1 dshdy right) [e q2]; ched(r3 chedaiin left) + y(r1 y whole) [s q2]
+      this paragraph: f57r.10  kedy       ked(r3 kedar left) + y(r1 okeey right) [y q3]
+      this paragraph: f57r.10  shedaiin   she(r1 sher left) + daiin(r3 daiin whole) [e q4]
+      the other paragraph: f57r.4   okeeody    ok(r1 okal left) + eeody(r4 oteeody right) [k q4]
+
+== items of the wheel that hold e o d and items that hold e d (no o), the ring, the places of the row above
+   which the item and those signs lie as drawn (rings 3 and 4 turn against the row; ring 1 stands with it)
+  e o d  ring 3 place  6 okeeod     item over s q1, 170 q1; the signs e o d over 170 q1
+  e o d  ring 3 place 19 deeodal    item over v q3, x q3, k q3, m q3; the signs e o d over x q3
+  e o d  ring 4 place 29 teodar     item over f/p q3, 169v q3, t q3, s q3, 170 q3; the signs e o d over 169v q3, t q3, s q3
+  e o d  ring 4 place 32 oteeody    item over m q4, f/p q4, 169v q4, t q4; the signs e o d over f/p q4, 169v q4, t q4
+  e d    ring 1 place 16 rkedam     item over o q2, l q2; the signs e d over o q2
+  e d    ring 3 place 10 dkedar     item over l q2, d q2, r q2; the signs e d over d q2
+  e d    ring 3 place 15 chedaiin   item over 170 q2, 171 q2, y q2; the signs e d over 170 q2
+  e d    ring 3 place 23 kedar      item over y q3, e q3, 172 q3, o q4; the signs e d over e q3
+  e d    ring 0 (centre or outside) olkeedal
+
+== what lies on rings 1, 3 and 4 over the seam of the row (places e, 172 of a quarter and o, l, d of the next),
+   as drawn: the item cut by a thread through the middle of the place, the sign under the thread in brackets
+  e q1      r1 gap defo / f | r3 l[k]eeol | r4 [l]
+  172 q1    r1 [o] | r3 lkee[o]l | r4 gap l / k
+  o q2      r1 r[k]edam | r3 gap lkeeol / dkedar | r4 [k]
+  l q2      r1 rkeda[m] | r3 [d]kedar | r4 gap k / x
+  d q2      r1 [sh] | r3 dked[a]r | r4 [x]
+
+  e q2      r1 d[sh]dy | r3 [k] | r4 gap t / l
+  172 q2    r1 gap dshdy / dkals | r3 [ch]ety | r4 gap l / s
+  o q3      r1 d[k]als | r3 che[t]y | r4 [s]
+  l q3      r1 dkal[s] | r3 chet[y] | r4 gap s / d
+  d q3      r1 o[t]y | r3 gap chety / x | r4 [d]
+
+  e q3      r1 gap okeey / daram | r3 ke[d]ar | r4 ot[o]dal
+  172 q3    r1 dar[a]m | r3 ked[a]r | r4 oto[d]al
+  o q4      r1 gap daram / qokar | r3 gap kedar / dal | r4 otoda[l]
+  l q4      r1 [q]okar | r3 gap kedar / dal | r4 otoda[l]
+  d q4      r1 qok[a]r | r3 d[a]l | r4 gap otodal / sheky
+
+  e q4      r1 she[r] | r3 [v] | r4 gap l / o
+  172 q4    r1 [s]aiin | r3 gap v / daiin | r4 gap l / o
+  o q1      r1 [v] | r3 d[a]iin | r4 gap v / l
+  l q1      r1 s[a]ly | r3 daii[n] | r4 [l]
+  d q1      r1 sal[y] | r3 o[t]ey | r4 gap l / r
+

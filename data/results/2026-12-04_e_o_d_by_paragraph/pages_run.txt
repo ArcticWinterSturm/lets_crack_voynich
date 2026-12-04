@@ -1,0 +1,160 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+==== language B: 83 pages
+
+== hand -: 1 leaves; the pages of a leaf beside each other, with o : without (share with o)
+  quire T, bifolium T2     f115r 17:94 | f115v 14:90
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 1 leaves): the shares with o lie apart by a median of 0.02, at most 0.02; leaves apart by 0.3 or more: 0
+
+== hand 2: 26 leaves, the 12 with the most words with the sign; the pages of a leaf beside each other, with o : without (share with o)
+  quire ?, bifolium ?      f85r1 13:66
+  quire F, bifolium F3     f43r 5:34 | f43v 8:36
+  quire M, bifolium M1     f75r 0:114 | f75v 0:81
+  quire M, bifolium M2     f76r 0:142 | f76v 0:159
+  quire M, bifolium M3     f77r 0:112 | f77v 0:110
+  quire M, bifolium M4     f78r 0:102 | f78v 0:92
+  quire M, bifolium M5     f79r 0:60 | f79v 0:84
+  quire M, bifolium M5     f80r 0:47 | f80v 0:60
+  quire M, bifolium M4     f81r 0:62 | f81v 0:70
+  quire M, bifolium M3     f82r 0:89 | f82v 0:74
+  quire M, bifolium M2     f83r 0:132 | f83v 1:74
+  quire M, bifolium M1     f84r 0:124 | f84v 0:118
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 20 leaves): the shares with o lie apart by a median of 0.00, at most 0.09; leaves apart by 0.3 or more: 0
+
+== hand 3: 14 leaves, the 12 with the most words with the sign; the pages of a leaf beside each other, with o : without (share with o)
+  quire T, bifolium T1     f103r 4:103 | f103v 4:72
+  quire T, bifolium T2     f104r 34:62 | f104v 14:91
+  quire T, bifolium T3     f105r 22:73 | f105v 14:52
+  quire T, bifolium T4     f106r 15:81 | f106v 16:61
+  quire T, bifolium T5     f107r 7:46 | f107v 9:44
+  quire T, bifolium T6     f108r 12:179 | f108v 3:183
+  quire T, bifolium T6     f111r 19:168 | f111v 4:84
+  quire T, bifolium T5     f112r 5:84 | f112v 7:102
+  quire T, bifolium T4     f113r 27:63 | f113v 15:52
+  quire T, bifolium T3     f114r 14:118 | f114v 14:94
+  quire T, bifolium T2     f115r 17:94 | f115v 14:90
+  quire T, bifolium T1     f116r 1:75
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 13 leaves): the shares with o lie apart by a median of 0.04, at most 0.23; leaves apart by 0.3 or more: 0
+
+== hand 4: 1 leaves; the pages of a leaf beside each other, with o : without (share with o)
+  quire ?, bifolium ?      fRos 0:5
+  no leaf with at least 5 words with the sign on both sides
+
+== hand 5: 4 leaves; the pages of a leaf beside each other, with o : without (share with o)
+  quire F, bifolium F1     f41r 4:42 | f41v 8:9
+  quire F, bifolium F1     f48r 7:14 | f48v 4:34
+  quire H, bifolium H1     f57r 17:15
+  quire H, bifolium H1     f66r 26:48 | f66v 10:14
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 3 leaves): the shares with o lie apart by a median of 0.23, at most 0.38; leaves apart by 0.3 or more: 1
+
+== the paragraphs of every page of hand 5
+  f41r   paragraph 1 (f41r.1) 0:16; paragraph 2 (f41r.6) 4:26
+  f41v   paragraph 1 (f41v.2) 8:9
+  f48r   paragraph 1 (f48r.1) 7:14
+  f48v   paragraph 1 (f48v.1) 2:18; paragraph 2 (f48v.7) 2:16
+  f57r   paragraph 1 (f57r.1) 15:0; paragraph 2 (f57r.6) 2:15
+  f66r   paragraph 1 (f66r.50) 8:13; paragraph 2 (f66r.57) 3:6; paragraph 3 (f66r.63) 2:6; paragraph 4 (f66r.67) 3:2; paragraph 5 (f66r.70) 10:21
+  f66v   paragraph 1 (f66v.1) 3:6; paragraph 2 (f66v.6) 4:3; paragraph 3 (f66v.9) 3:5
+
+== f57r line by line (hand 5, reading zl, quire H, bifolium H1)
+   paragraph 1: with o 15, without 0
+    f57r.1     poeeockhey odain cheop sheody[o] shocfhey dy sheep sheody[o] eodam[o]
+    f57r.2     daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+    f57r.3     qokeeody[o] cheooky qokeody[o] sheey okeody[o] cheody[o] cheeody[o] cheekeody[o]
+    f57r.4     dchos cheocthy cheody[o] qoteeody[o] octhody okeeody[o] chteody[o] cheody[o] s
+    f57r.5     qokcho daiin cheeodam[o]
+   paragraph 2: with o 2, without 15
+    f57r.6     tcheodal[o] okam chckhey okchdy doctho opchey dy kedaiin[-] oforam
+    f57r.7     daiis sheedy[-] qokeedy[-] chetey oteeod[o] shekey tedy[-] okaldg
+    f57r.8     tair sheedy[-] ochedy[-] ckhhhdy[-] okchy chedy[-] dal qokedam[-]
+    f57r.9     adair sheeo ckhy sar al daiidy dcheckhey daiin chedy[-] cthedy[-]
+    f57r.10    qoetchey kedy[-] shedaiin[-] s cheos ykeos qcthhy tcfhy
+    f57r.11    dshedy[-] ctechy cphedam[-]
+
+== f41r line by line (hand 5, reading zl, quire F, bifolium F1)
+   paragraph 1: with o 0, without 16
+    f41r.1     pshey kedaleey[-] oked[-] seekeeey opshes opchd qotchedy[-] shkakeedy[-]
+    f41r.2     ykeeo alshey ykedy[-] kesh dy dy dor ycheoky qokeed[-] chpy qokedy[-] dy
+    f41r.3     qok say qokedy[-] ychdykchdy qokedy[-] qokedy[-] shekchy cheky daly
+    f41r.4     chdchy ytcheeky ypchedy[-] schdy ytedy[-] cthhy chees oteey otal dam
+    f41r.5     qotchy sal yteedy[-] kchdy dchedy[-] keedy[-] dchedy[-] dalain
+   paragraph 2: with o 4, without 26
+    f41r.6     shedey[-] polchedy[-] qokeey chekedy[-] ytey chkeeod[o] ypchedpy[-] shepy shedy[-]
+    f41r.7     parchdy kchey yteedy[-] qokeodo[o] okedy[-] chkedy[-] qokedy[-] chedy[-] qokedy[-]
+    f41r.8     dair chedy[-] chckhy qokey lchdy qokedy[-] qokal chekedy[-] qodar ag
+    f41r.9     qokeedy[-] okedy[-] chekedy[-] chedy[-] chckheody[o] chekol daiin cheo al otedy[-]
+    f41r.10    sshok shedy[-] qekchdy dchdaldy ykedy[-] qokeedy[-] qokedy[-] qokeg
+    f41r.11    ykeod[o] ykeedy[-] chekeedy[-] cheked[-]
+
+== f41v line by line (hand 5, reading zl, quire F, bifolium F1)
+   paragraph 1: with o 8, without 9
+    f41v.2     pcheody[o] qofcheepy ofchdy cfhekchdy ypchedy[-] chepchefy shdchdy qotal dar
+    f41v.3     dshedy[-] tchey s aiin shekey okedy[-] okaly daiin okedy[-] ykeeody[o] choy keoy dam
+    f41v.4     qokeody[o] okey qokeody[o] oleeol lkedy[-] lkeeody[o] qokeedy[-] okeey qokol sheols
+    f41v.5     ycheos olchey daiin or cholalaiin oteedy[-] qoteol oteodar[o] orain
+    f41v.6     tadaiin ol cheos yteedy[-] okal old oteol qokal or oteody[o]
+    f41v.7     ykeey okey ykeeol ckhdy chdal ykeo aiin okeody[o] oly
+    f41v.8     daiin olkeeo lkol chedy[-] okeey
+
+==== language A (beside): 114 pages
+
+== hand 1: 53 leaves; the pages of a leaf beside each other, with o : without (share with o)
+  quire A, bifolium A1     f1r 1:0 | f1v 0:0
+  quire A, bifolium A2     f2r 0:0 | f2v 0:0
+  quire A, bifolium A3     f3r 3:0 | f3v 0:0
+  quire A, bifolium A4     f4r 0:0 | f4v 2:0
+  quire A, bifolium A4     f5r 1:0 | f5v 0:0
+  quire A, bifolium A3     f6r 1:0 | f6v 0:0
+  quire A, bifolium A2     f7r 2:0 | f7v 3:0
+  quire A, bifolium A1     f8r 3:1 | f8v 1:0
+  quire B, bifolium B1     f9r 1:0 | f9v 1:0
+  quire B, bifolium B2     f10r 0:0 | f10v 0:0
+  quire B, bifolium B3     f11r 0:0 | f11v 0:0
+  quire B, bifolium B4     f13r 0:0 | f13v 0:0
+  quire B, bifolium B3     f14r 1:0 | f14v 0:0
+  quire B, bifolium B2     f15r 0:0 | f15v 0:0
+  quire B, bifolium B1     f16r 2:0 | f16v 0:0
+  quire C, bifolium C1     f17r 0:0 | f17v 0:0
+  quire C, bifolium C2     f18r 0:0 | f18v 0:0
+  quire C, bifolium C3     f19r 0:0 | f19v 0:0
+  quire C, bifolium C4     f20r 4:0 | f20v 1:0
+  quire C, bifolium C4     f21r 2:0 | f21v 0:0
+  quire C, bifolium C3     f22r 0:0 | f22v 0:0
+  quire C, bifolium C2     f23r 0:0 | f23v 0:0
+  quire C, bifolium C1     f24r 0:0 | f24v 2:0
+  quire D, bifolium D1     f25r 0:0 | f25v 0:0
+  quire D, bifolium D3     f27r 1:0 | f27v 1:2
+  quire D, bifolium D4     f28r 0:0 | f28v 0:0
+  quire D, bifolium D4     f29r 1:0 | f29v 0:0
+  quire D, bifolium D3     f30r 2:0 | f30v 1:0
+  quire D, bifolium D1     f32r 2:1 | f32v 1:0
+  quire E, bifolium E3     f35r 0:0 | f35v 0:0
+  quire E, bifolium E4     f36r 0:0 | f36v 0:0
+  quire E, bifolium E4     f37r 0:0 | f37v 0:0
+  quire E, bifolium E3     f38r 0:0 | f38v 1:0
+  quire F, bifolium F2     f42r 0:0 | f42v 0:0
+  quire F, bifolium F4     f44r 0:0 | f44v 1:0
+  quire F, bifolium F4     f45r 0:0 | f45v 0:0
+  quire F, bifolium F2     f47r 0:0 | f47v 0:0
+  quire G, bifolium G1     f49r 1:0 | f49v 6:0
+  quire G, bifolium G3     f51r 8:1 | f51v 5:0
+  quire G, bifolium G4     f52r 0:1 | f52v 1:0
+  quire G, bifolium G4     f53r 2:0 | f53v 6:0
+  quire G, bifolium G3     f54r 3:0 | f54v 3:0
+  quire G, bifolium G1     f56r 0:1 | f56v 0:0
+  quire O, bifolium O1     f87r 13:1 | f87v 6:0
+  quire O, bifolium O2     f88r 5:0 | f88v 22:3
+  quire O, bifolium O2     f89r1 9:3 | f89r2 8:5 | f89v2 7:0 | f89v1 3:0
+  quire O, bifolium O1     f90r1 1:1 | f90r2 3:0 | f90v2 5:2 | f90v1 9:0
+  quire Q, bifolium Q1     f93r 9:0 | f93v 6:0
+  quire Q, bifolium Q1     f96r 9:0 | f96v 7:0
+  quire S, bifolium S1     f99r 5:0 | f99v 4:1
+  quire S, bifolium S2     f100r 7:1 | f100v 2:1
+  quire S, bifolium S2     f101r 5:0 | f101v 12:1
+  quire S, bifolium S1     f102r1 9:1 | f102r2 12:0 | f102v2 6:0 | f102v1 14:0
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 10 leaves): the shares with o lie apart by a median of 0.08, at most 0.32; leaves apart by 0.3 or more: 1
+
+== hand 3: 1 leaves, the 1 with the most words with the sign; the pages of a leaf beside each other, with o : without (share with o)
+  quire H, bifolium H2     f58r 5:2 | f58v 4:5
+  recto against verso of a leaf (both sides with at least 5 words with the sign, 1 leaves): the shares with o lie apart by a median of 0.27, at most 0.27; leaves apart by 0.3 or more: 0
+
+== the paragraphs of every page of hand 5

@@ -1,0 +1,36 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+==== language B: 83 pages
+
+== runs of e outside the sign: followed by o : not (share), beside the sign with o : without of the same unit
+  hand -   outside the sign 50:61 (0.45); the sign 17:94 (0.15)
+  hand 2   outside the sign 325:1835 (0.15); the sign 100:2472 (0.04)
+  hand 3   outside the sign 689:2101 (0.25); the sign 280:2044 (0.12)
+  hand 4   outside the sign 2:8 (0.20); the sign 0:5 (0.00)
+  hand 5   outside the sign 65:178 (0.27); the sign 76:176 (0.30)
+  f41r     outside the sign 3:27 (0.10); the sign 4:42 (0.09)
+     paragraph 1 (f41r.1) outside the sign 2:13 (0.13); the sign 0:16 (0.00)
+     paragraph 2 (f41r.6) outside the sign 1:14 (0.07); the sign 4:26 (0.13)
+  f41v     outside the sign 10:13 (0.43); the sign 8:9 (0.47)
+  f48r     outside the sign 13:22 (0.37); the sign 7:14 (0.33)
+  f48v     outside the sign 2:16 (0.11); the sign 4:34 (0.11)
+     paragraph 1 (f48v.1) outside the sign 1:9 (0.10); the sign 2:18 (0.10)
+     paragraph 2 (f48v.7) outside the sign 1:7 (0.12); the sign 2:16 (0.11)
+  f57r     outside the sign 9:21 (0.30); the sign 17:15 (0.53)
+     paragraph 1 (f57r.1) outside the sign 6:9 (0.40); the sign 15:0 (1.00)
+     paragraph 2 (f57r.6) outside the sign 3:12 (0.20); the sign 2:15 (0.12)
+  f66r     outside the sign 22:53 (0.29); the sign 26:48 (0.35)
+     paragraph 1 (f66r.50) outside the sign 3:13 (0.19); the sign 8:13 (0.38)
+     paragraph 2 (f66r.57) outside the sign 0:10 (0.00); the sign 3:6 (0.33)
+     paragraph 3 (f66r.63) outside the sign 3:5 (0.38); the sign 2:6 (0.25)
+     paragraph 4 (f66r.67) outside the sign 1:2 (0.33); the sign 3:2 (0.60)
+     paragraph 5 (f66r.70) outside the sign 15:23 (0.39); the sign 10:21 (0.32)
+  f66v     outside the sign 6:26 (0.19); the sign 10:14 (0.42)
+     paragraph 1 (f66v.1) outside the sign 1:11 (0.08); the sign 3:6 (0.33)
+     paragraph 2 (f66v.6) outside the sign 4:5 (0.44); the sign 4:3 (0.57)
+     paragraph 3 (f66v.9) outside the sign 1:10 (0.09); the sign 3:5 (0.38)
+
+==== language A (beside): 114 pages
+
+== runs of e outside the sign: followed by o : not (share), beside the sign with o : without of the same unit
+  hand 1   outside the sign 922:1506 (0.38); the sign 275:27 (0.91)
+  hand 3   outside the sign 50:120 (0.29); the sign 9:7 (0.56)
