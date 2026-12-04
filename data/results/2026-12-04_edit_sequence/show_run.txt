@@ -1,0 +1,80 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+B: 23179 words. LETTERS of the S1 symbols (runs of e / ending) by frequency in B:
+  a = -/- (7461), b = 1/dy (3020), c = -/aiin (1752), d = 1/y (1709), e = -/y (1616), f = 1/- (1552), g = 2/y (1243), h = 2/dy (1191), i = -/ain (1126), j = -/dy (1002), k = 2/- (556), l = 1/aiin (152), m = 3/y (132), n = 1/ain (114), o = 1,1/y (104), p = 1,1/dy (84), q = 3/dy (64), r = 3/- (46), s = 2/aiin (40), t = 1,2/y (37), u = 1,1/- (36), v = 2/ain (32), w = 2,1/y (26), x = 1,2/dy (15), y = 2,2/y (13), z = 2,1/dy (11), A = 1,2/- (8), B = 1,3/y (5), C = 2,2/dy (5), ? = other (27)
+
+WORDS: per word written | stem | S1 symbol | letter
+  f66r.50 (first line of a paragraph)
+    word   pdaiin   oteedy  opchedy  chap    chefchy      shddy   ypches    cholpchd       okedals   
+    stem   p d ain  t y     p ch y   ch a p  ch e p ch y  sh d y  p ch e s  ch o l p ch d  k e d al s
+    S1     -/aiin   2/dy    1/dy     -/-     1/y          -/dy    1/-       -/-            1/-       
+    letter c        h       b        a       d            j       f         a              f         
+    chain  chbadjfaf
+  f66r.51
+    word   sair   shekey    qokeedar  okal  okedy  qokeedy  qokal  okedy  qokshd
+    stem   s air  sh e k y  k e d ar  k al  k y    k y      k al   k y    k sh d
+    S1     -/-    1,1/y     2/-       -/-   1/dy   2/dy     -/-    1/dy   -/-   
+    letter a      o         k         a     b      h        a      b      a     
+    chain  aokabhaba
+  f66r.52
+    word   ykshedy  chady   cthdy  qokees  cheeo   okchody   chekeey   chedy  chckhy  
+    stem   k sh y   ch a y  cth y  k e s   ch e o  k ch o y  ch e k y  ch y   ch ckh y
+    S1     1/dy     -/dy    -/dy   2/-     2/-     -/dy      1,2/y     1/dy   -/y     
+    letter b        j       j      k       k       j         t         b      e       
+    chain  bjjkkjtbe
+  f66r.53
+    word   shdy  qotedy  chdy  chedy  qotedal   chcpheor      ykady  dar   qotey  kolar   
+    stem   sh y  t y     ch y  ch y   t e d al  ch cph e o r  k a y  d ar  t y    k o l ar
+    S1     -/dy  1/dy    -/dy  1/dy   1/-       1/-           -/dy   -/-   1/y    -/-     
+    letter j     b       j     b      f         f             j      a     d      a       
+    chain  jbjbffjada
+  f66r.54
+    word   qokeeody  qokeody  qokeody  qokar  sheky     qokeeody  okedy  kodary    
+    stem   k e o y   k e o y  k e o y  k ar   sh e k y  k e o y   k y    k o d ar y
+    S1     2/dy      1/dy     1/dy     -/-    1/y       2/dy      1/dy   -/y       
+    letter h         b        b        a      d         h         b      e         
+    chain  hbbadhbe
+  f66r.55
+    word   ykeeody  choekeey    okeody   chekeody      qokeey  dyky     chctho    rotaiin  
+    stem   k e o y  ch o e k y  k e o y  ch e k e o y  k y     d y k y  ch cth o  r o t ain
+    S1     2/dy     1,2/y       1/dy     1,1/dy        2/y     -/y      -/-       -/aiin   
+    letter h        t           b        p             g       e        a         c        
+    chain  htbpgeac
+  f66r.56
+    word   dsheol      okaiin  sheodaiin   
+    stem   d sh e o l  k ain   sh e o d ain
+    S1     1/-         -/aiin  1/aiin      
+    letter f           c       l           
+    chain  fcl
+  f76r.1 (first line of a paragraph)
+    word   potchokor         chcfhdy   opshdy  qolp     chcphy    chcphdy   opshey  qofshy  opchdy  sain   as   y  
+    stem   p o t ch o k o r  ch cph y  p sh y  q o l p  ch cph y  ch cph y  p sh y  p sh y  p ch y  s ain  a s  y  
+    S1     -/-               -/dy      -/dy    -/-      -/y       -/dy      1/y     -/y     -/dy    -/ain  -/-  -/-
+    letter a                 j         j       a        e         j         d       e       j       i      a    a  
+    chain  ajjaejdejiaa
+
+PAIRS of neighbouring S1 symbols in B (20701 pairs inside lines), the 10 most frequent: count, mean and sd of null a (200 draws), z
+       -/- -> -/-      (aa)   2593  null a  2593.0 sd   0.0  fixed by the stems
+       -/- -> 1/dy     (ab)    796  null a   784.6 sd  13.5  z +0.8
+      1/dy -> -/-      (ba)    708  null a   736.2 sd  15.3  z -1.8
+      1/dy -> 1/dy     (bb)    559  null a   461.9 sd  15.7  z +6.2
+    -/aiin -> -/-      (ca)    540  null a   535.6 sd   9.2  z +0.5
+       1/- -> -/-      (fa)    467  null a   464.7 sd   4.0  z +0.6
+       -/- -> 1/y      (ad)    448  null a   478.7 sd  12.1  z -2.5
+       1/y -> -/-      (da)    437  null a   423.8 sd  12.0  z +1.1
+       -/- -> -/y      (ae)    422  null a   412.4 sd   8.2  z +1.2
+       -/- -> 1/-      (af)    400  null a   401.2 sd   3.4  z -0.4
+  pairs of the same symbol: 4118 of 20701; null a 3889.4 sd 26.9, z +8.5
+
+RUNS of consecutive words of one stem in B: 566 runs, 640 pairs; by length: 2 words 510, 3 words 42, 4 words 11, 5 words 2, 6 words 1
+  mean length 2.13; the 5 longest (adjustment = prefix/e/ending):
+  f81v.11, stem k y, 6 words: qokeey okeey oky ykeey qoky oky
+      qo/2/y  o/2/y  o/-/y  y/2/y  qo/-/y  o/-/y
+  f75r.13, stem k y, 5 words: keedy qokedy qokedy qokedy qokedy
+      -/2/dy  qo/1/dy  qo/1/dy  qo/1/dy  qo/1/dy
+  f75r.38, stem k y, 5 words: qokeedy qokeedy qokedy qokedy qokeedy
+      qo/2/dy  qo/2/dy  qo/1/dy  qo/1/dy  qo/2/dy
+  f103r.4, stem k y, 4 words: qokedy okedy qokeey okey
+      qo/1/dy  o/1/dy  qo/2/y  o/1/y
+  f104v.44, stem k y, 4 words: okeeey qokeeey okeey okeey
+      o/3/y  qo/3/y  o/2/y  o/2/y

@@ -1,0 +1,122 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_baldo_novus_esopus.txt 291f2909e26c (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_de_mirabilibus_mundi.txt 0d1223118799 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_oresme_de_monetis.txt 8b0172462352 (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: chain_common.py sha256 af0ec9442598341b111e8052c417b62c9e2a4876010d2b41b095f831dc7dc837, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: edit_sequence
+registered 2026-12-04T05:16:42Z before any measurement; rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "84760d64a4a27b7f6d82e90f494afa2a0c8809513a87a6edcbf275f6af10d56a",
+ "name": "edit_sequence",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.",
+  "checks": [
+   {
+    "candidates": [
+     "message"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "message seen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "memoryless"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "memoryless silent",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "environment",
+     "previous"
+    ],
+    "condition": "window 3 p s <= 0.01",
+    "name": "surroundings silent",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "in range >= 1",
+  "power": null,
+  "prediction": "window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).",
+  "show": [
+   "symbols",
+   "base",
+   "window 1",
+   "window 2",
+   "window 3",
+   "window 3 mean a",
+   "window 3 p a",
+   "window 3 p b",
+   "beyond 3"
+  ]
+ },
+ "script": "chain_sequence.py",
+ "script sha256": "223623dbb3d2b0255d53556d488b3a2ac6f1d2b64fe8b4aaa6d8d23d94de97a1",
+ "seed": 120402,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).
+changes of the tool after an earlier look (known before this run):
+  built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.
+
+PART plants-2
+PLANTS on the words and stems of a hand; S1, lines other than the first of a paragraph. B hand 2: 10843 words, 0.572 of them of a carrying stem, plug-in H(S1 | stem) 0.937 bits per word
+  message          B hand 2, latin_kalila_et_dimna                              H(S1 | stem) 0.717  symbols 8249, base 1.375; window 1 / 2 / 3 +0.0063 / +0.0074 / +0.0065, same 3 +0.0007, beyond 3 +0.0058
+      null a: window 1 +0.0052 sd 0.0011 p 0.158, window 2 +0.0055 sd 0.0015 p 0.109, window 3 +0.0051 sd 0.0019 p 0.218, beyond 3 +0.0051 sd 0.0018 p 0.337
+      null b: window 1 +0.0059 sd 0.0007 p 0.327, window 2 +0.0062 sd 0.0010 p 0.139, window 3 +0.0044 sd 0.0013 p 0.059, beyond 3 +0.0044 sd 0.0013 p 0.168
+  message          B hand 2, latin_kempis_imitatio_christi                      H(S1 | stem) 0.718  symbols 8249, base 1.366; window 1 / 2 / 3 +0.0033 / +0.0069 / +0.0086, same 3 +0.0009, beyond 3 +0.0077
+      null a: window 1 +0.0044 sd 0.0011 p 0.891, window 2 +0.0057 sd 0.0016 p 0.188, window 3 +0.0063 sd 0.0022 p 0.149, beyond 3 +0.0065 sd 0.0021 p 0.297
+      null b: window 1 +0.0028 sd 0.0006 p 0.238, window 2 +0.0057 sd 0.0010 p 0.139, window 3 +0.0058 sd 0.0012 p 0.030, beyond 3 +0.0059 sd 0.0012 p 0.079
+  message          B hand 2, latin_legenda_aurea                                H(S1 | stem) 0.711  symbols 8249, base 1.358; window 1 / 2 / 3 +0.0063 / +0.0067 / +0.0072, same 3 +0.0017, beyond 3 +0.0055
+      null a: window 1 +0.0052 sd 0.0012 p 0.208, window 2 +0.0059 sd 0.0014 p 0.267, window 3 +0.0059 sd 0.0021 p 0.327, beyond 3 +0.0054 sd 0.0020 p 0.485
+      null b: window 1 +0.0054 sd 0.0007 p 0.109, window 2 +0.0049 sd 0.0010 p 0.040, window 3 +0.0056 sd 0.0011 p 0.099, beyond 3 +0.0039 sd 0.0010 p 0.050
+  message          B hand 2, latin_libellus_de_ingenio_bonae_nativitatis        H(S1 | stem) 0.722  symbols 8249, base 1.341; window 1 / 2 / 3 +0.0067 / +0.0059 / +0.0051, same 3 +0.0007, beyond 3 +0.0043
+      null a: window 1 +0.0055 sd 0.0011 p 0.149, window 2 +0.0056 sd 0.0017 p 0.436, window 3 +0.0056 sd 0.0021 p 0.574, beyond 3 +0.0054 sd 0.0019 p 0.703
+      null b: window 1 +0.0068 sd 0.0007 p 0.535, window 2 +0.0062 sd 0.0009 p 0.604, window 3 +0.0053 sd 0.0011 p 0.554, beyond 3 +0.0047 sd 0.0010 p 0.584
+  message          B hand 2, latin_macer_floridus                               H(S1 | stem) 0.718  symbols 8249, base 1.355; window 1 / 2 / 3 +0.0036 / +0.0027 / +0.0024, same 3 -0.0002, beyond 3 +0.0025
+      null a: window 1 +0.0052 sd 0.0011 p 0.970, window 2 +0.0054 sd 0.0016 p 0.970, window 3 +0.0049 sd 0.0019 p 0.950, beyond 3 +0.0046 sd 0.0018 p 0.891
+      null b: window 1 +0.0052 sd 0.0007 p 0.990, window 2 +0.0042 sd 0.0009 p 0.960, window 3 +0.0034 sd 0.0011 p 0.822, beyond 3 +0.0034 sd 0.0011 p 0.762
+  message          B hand 2, latin_michael_scot_liber_introductorius            H(S1 | stem) 0.730  symbols 8249, base 1.391; window 1 / 2 / 3 +0.0064 / +0.0072 / +0.0057, same 3 +0.0005, beyond 3 +0.0052
+      null a: window 1 +0.0044 sd 0.0010 p 0.050, window 2 +0.0058 sd 0.0017 p 0.208, window 3 +0.0061 sd 0.0022 p 0.554, beyond 3 +0.0060 sd 0.0020 p 0.634
+      null b: window 1 +0.0061 sd 0.0005 p 0.257, window 2 +0.0068 sd 0.0009 p 0.356, window 3 +0.0054 sd 0.0012 p 0.376, beyond 3 +0.0052 sd 0.0011 p 0.436
+  message          B hand 2, latin_oresme_de_monetis                            H(S1 | stem) 0.715  symbols 8249, base 1.330; window 1 / 2 / 3 +0.0080 / +0.0100 / +0.0089, same 3 +0.0030, beyond 3 +0.0060
+      null a: window 1 +0.0055 sd 0.0009 p 0.010, window 2 +0.0064 sd 0.0013 p 0.020, window 3 +0.0058 sd 0.0019 p 0.079, beyond 3 +0.0052 sd 0.0019 p 0.327
+      null b: window 1 +0.0066 sd 0.0007 p 0.059, window 2 +0.0086 sd 0.0011 p 0.158, window 3 +0.0073 sd 0.0014 p 0.158, beyond 3 +0.0055 sd 0.0012 p 0.366
+  message          B hand 2, latin_petrarch_contra_medicum                      H(S1 | stem) 0.718  symbols 8249, base 1.372; window 1 / 2 / 3 +0.0046 / +0.0060 / +0.0047, same 3 +0.0007, beyond 3 +0.0040
+      null a: window 1 +0.0042 sd 0.0011 p 0.356, window 2 +0.0047 sd 0.0017 p 0.248, window 3 +0.0049 sd 0.0022 p 0.505, beyond 3 +0.0049 sd 0.0021 p 0.644
+      null b: window 1 +0.0043 sd 0.0006 p 0.287, window 2 +0.0036 sd 0.0012 p 0.020, window 3 +0.0029 sd 0.0013 p 0.099, beyond 3 +0.0025 sd 0.0012 p 0.119
+  message          B hand 2, latin_platearius_practica                          H(S1 | stem) 0.714  symbols 8249, base 1.353; window 1 / 2 / 3 +0.0071 / +0.0068 / +0.0084, same 3 +0.0021, beyond 3 +0.0063
+      null a: window 1 +0.0054 sd 0.0009 p 0.059, window 2 +0.0046 sd 0.0015 p 0.079, window 3 +0.0043 sd 0.0018 p 0.020, beyond 3 +0.0041 sd 0.0018 p 0.129
+      null b: window 1 +0.0069 sd 0.0006 p 0.356, window 2 +0.0053 sd 0.0010 p 0.089, window 3 +0.0061 sd 0.0013 p 0.030, beyond 3 +0.0047 sd 0.0012 p 0.089
+  message          B hand 2, latin_poggio_facetiae                              H(S1 | stem) 0.720  symbols 8249, base 1.366; window 1 / 2 / 3 +0.0065 / +0.0098 / +0.0089, same 3 +0.0031, beyond 3 +0.0058
+      null a: window 1 +0.0048 sd 0.0010 p 0.050, window 2 +0.0053 sd 0.0015 p 0.010, window 3 +0.0056 sd 0.0019 p 0.059, beyond 3 +0.0050 sd 0.0017 p 0.317
+      null b: window 1 +0.0052 sd 0.0006 p 0.020, window 2 +0.0082 sd 0.0011 p 0.050, window 3 +0.0082 sd 0.0012 p 0.297, beyond 3 +0.0052 sd 0.0011 p 0.317
+
+==============================================================================================================
+CONTROL TABLE (edit_sequence): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    symbols                       base                   window 1                   window 2                   window 3            window 3 mean a               window 3 p a               window 3 p b                   beyond 3
+  message                         20           8249 [8249 8249]        1.358 [1.330 1.391]     0.0062 [0.0033 0.0087]     0.0069 [0.0027 0.0123]     0.0072 [0.0024 0.0138]     0.0052 [0.0032 0.0063]     0.2178 [0.0099 0.9505]     0.2376 [0.0297 0.8218]     0.0058 [0.0025 0.0116]
+
+CHECKS (fixed in the registration)
+  message seen window 3 p a <= 0.01 over message (at least 0.9): 1 of 20 satisfy it  -> FAIL
+  memoryless silent window 3 p a <= 0.01 over memoryless (at most 0.1): no rows  -> FAIL
+  surroundings silent window 3 p s <= 0.01 over environment, previous (at most 0.1): no rows  -> FAIL
+
+VERDICT (rule: in range >= 1 per unit)
+  VERDICT: control failed (checks failed: message seen, memoryless silent, surroundings silent; the units' words are not a verdict)
+  rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257, registered 2026-12-04T05:16:42Z; 20 rows, 470 s
+

@@ -1,0 +1,20 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+TEXT planted message (message on B hand 2): 10843 symbols in 1228 lines of 46 pages; 23 S1 symbols on 17 places
+BATTERY against its null `inside` (6 draws; A 40): 197 s
+  A_best     A trigram navarro                        value -4999.5611  null mean -5508.8777  z +2.83
+  A_latin    A trigram latin                          value -6354.7796  null mean -6302.4540  z -0.28
+  C_latin    C Latin bits per letter                  value    -4.4943  null mean    -4.4991  z +0.23
+  d1         d1 isomorphs in the dictionary           value    +0.3015  null mean    +0.3077  z -0.55
+  d1_forms   d1 mean log10 forms per isomorph         value    +1.3092  null mean    +1.3030  z +0.08
+  d2         d2 alphagrams in the dictionary          value    +0.0855  null mean    +0.0849  z -0.34
+  d3         d3 repeat counts in the dictionary       value    +0.7782  null mean    +0.7782  z +nan
+  E_covered  E letters inside Latin forms             value    +0.4741  null mean    +0.4481  z +0.95
+  E_bits     E split bits per letter                  value    -5.8860  null mean    -5.8122  z -0.27
+  best language by z: navarro; the substitution: 1:a 2:p 3:c 4:p 5:u 6:r 7:h 8:m 9:i 10:b 11:o 12:d 13:l 14:n 15:e 16:t 17:s
+  the first forms of the split of the first page: uie iu uii u uter a a sui tu u u s si is iii e c se s h t i ianue e istae e sua i e id c iiii usi tue d iii e ea uue uio
+AGAINST NULL a (stems kept; 40 dealings for A, 4 for C)
+  A best language  sicilian       value   -3092.99  null mean   -3184.74  z +0.92
+  A latin          latin          value   -6354.78  null mean   -6321.84  z -0.25
+  C Latin bits per letter: value -4.4943  null a -4.4926 (each -4.4871, -4.5318, -4.4684, -4.4831)  z -0.19
+  111 s

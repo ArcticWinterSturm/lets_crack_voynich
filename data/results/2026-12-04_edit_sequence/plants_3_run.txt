@@ -1,0 +1,147 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_baldo_novus_esopus.txt 291f2909e26c (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_de_mirabilibus_mundi.txt 0d1223118799 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_oresme_de_monetis.txt 8b0172462352 (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: chain_common.py sha256 af0ec9442598341b111e8052c417b62c9e2a4876010d2b41b095f831dc7dc837, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: edit_sequence
+registered 2026-12-04T05:24:35Z before any measurement; rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "84760d64a4a27b7f6d82e90f494afa2a0c8809513a87a6edcbf275f6af10d56a",
+ "name": "edit_sequence",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.",
+  "checks": [
+   {
+    "candidates": [
+     "message"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "message seen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "memoryless"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "memoryless silent",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "environment",
+     "previous"
+    ],
+    "condition": "window 3 p s <= 0.01",
+    "name": "surroundings silent",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "in range >= 1",
+  "power": null,
+  "prediction": "window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).",
+  "show": [
+   "symbols",
+   "base",
+   "window 1",
+   "window 2",
+   "window 3",
+   "window 3 mean a",
+   "window 3 p a",
+   "window 3 p b",
+   "beyond 3"
+  ]
+ },
+ "script": "chain_sequence.py",
+ "script sha256": "223623dbb3d2b0255d53556d488b3a2ac6f1d2b64fe8b4aaa6d8d23d94de97a1",
+ "seed": 120402,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).
+changes of the tool after an earlier look (known before this run):
+  built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.
+
+PART plants-3
+PLANTS on the words and stems of a hand; S1, lines other than the first of a paragraph. B hand 2: 10843 words, 0.572 of them of a carrying stem, plug-in H(S1 | stem) 0.937 bits per word
+  memoryless       B hand 2, draw 0                                             H(S1 | stem) 0.917  symbols 8249, base 1.665; window 1 / 2 / 3 +0.0045 / +0.0029 / +0.0016, same 3 +0.0013, beyond 3 +0.0004
+      null a: window 1 +0.0037 sd 0.0011 p 0.218, window 2 +0.0034 sd 0.0019 p 0.624, window 3 +0.0024 sd 0.0022 p 0.683, beyond 3 +0.0019 sd 0.0021 p 0.792
+  memoryless       B hand 2, draw 1                                             H(S1 | stem) 0.893  symbols 8249, base 1.620; window 1 / 2 / 3 +0.0026 / +0.0002 / +0.0008, same 3 +0.0007, beyond 3 +0.0001
+      null a: window 1 +0.0037 sd 0.0012 p 0.832, window 2 +0.0032 sd 0.0019 p 0.980, window 3 +0.0029 sd 0.0023 p 0.822, beyond 3 +0.0026 sd 0.0022 p 0.871
+  memoryless       B hand 2, draw 2                                             H(S1 | stem) 0.918  symbols 8249, base 1.666; window 1 / 2 / 3 +0.0018 / -0.0017 / -0.0023, same 3 -0.0015, beyond 3 -0.0008
+      null a: window 1 +0.0035 sd 0.0011 p 0.950, window 2 +0.0025 sd 0.0020 p 0.980, window 3 +0.0017 sd 0.0024 p 0.941, beyond 3 +0.0017 sd 0.0022 p 0.901
+  memoryless       B hand 2, draw 3                                             H(S1 | stem) 0.897  symbols 8249, base 1.623; window 1 / 2 / 3 +0.0036 / +0.0038 / +0.0045, same 3 +0.0003, beyond 3 +0.0042
+      null a: window 1 +0.0034 sd 0.0011 p 0.386, window 2 +0.0024 sd 0.0018 p 0.218, window 3 +0.0015 sd 0.0019 p 0.059, beyond 3 +0.0011 sd 0.0017 p 0.050
+  memoryless       B hand 2, draw 4                                             H(S1 | stem) 0.898  symbols 8249, base 1.623; window 1 / 2 / 3 +0.0048 / +0.0022 / +0.0007, same 3 +0.0003, beyond 3 +0.0004
+      null a: window 1 +0.0033 sd 0.0010 p 0.079, window 2 +0.0022 sd 0.0016 p 0.475, window 3 +0.0013 sd 0.0022 p 0.594, beyond 3 +0.0014 sd 0.0020 p 0.653
+  memoryless       B hand 2, draw 5                                             H(S1 | stem) 0.894  symbols 8249, base 1.640; window 1 / 2 / 3 +0.0052 / +0.0048 / +0.0059, same 3 +0.0015, beyond 3 +0.0045
+      null a: window 1 +0.0041 sd 0.0012 p 0.168, window 2 +0.0033 sd 0.0018 p 0.208, window 3 +0.0024 sd 0.0021 p 0.050, beyond 3 +0.0022 sd 0.0020 p 0.139
+  memoryless       B hand 2, draw 6                                             H(S1 | stem) 0.896  symbols 8249, base 1.632; window 1 / 2 / 3 +0.0038 / +0.0015 / -0.0015, same 3 -0.0010, beyond 3 -0.0005
+      null a: window 1 +0.0048 sd 0.0012 p 0.792, window 2 +0.0043 sd 0.0020 p 0.931, window 3 +0.0026 sd 0.0023 p 0.941, beyond 3 +0.0026 sd 0.0020 p 0.921
+  memoryless       B hand 2, draw 7                                             H(S1 | stem) 0.892  symbols 8249, base 1.623; window 1 / 2 / 3 +0.0049 / +0.0057 / +0.0056, same 3 -0.0002, beyond 3 +0.0058
+      null a: window 1 +0.0048 sd 0.0013 p 0.436, window 2 +0.0045 sd 0.0019 p 0.267, window 3 +0.0034 sd 0.0023 p 0.188, beyond 3 +0.0032 sd 0.0021 p 0.069
+  memoryless       B hand 2, draw 8                                             H(S1 | stem) 0.901  symbols 8249, base 1.666; window 1 / 2 / 3 +0.0040 / +0.0048 / +0.0055, same 3 +0.0006, beyond 3 +0.0049
+      null a: window 1 +0.0032 sd 0.0012 p 0.257, window 2 +0.0016 sd 0.0017 p 0.050, window 3 +0.0011 sd 0.0023 p 0.040, beyond 3 +0.0016 sd 0.0021 p 0.089
+  memoryless       B hand 2, draw 9                                             H(S1 | stem) 0.896  symbols 8249, base 1.626; window 1 / 2 / 3 +0.0030 / +0.0027 / +0.0037, same 3 -0.0007, beyond 3 +0.0044
+      null a: window 1 +0.0036 sd 0.0010 p 0.723, window 2 +0.0034 sd 0.0015 p 0.693, window 3 +0.0021 sd 0.0020 p 0.208, beyond 3 +0.0018 sd 0.0018 p 0.089
+  memoryless       B hand 2, draw 10                                            H(S1 | stem) 0.897  symbols 8249, base 1.616; window 1 / 2 / 3 +0.0042 / +0.0027 / +0.0016, same 3 -0.0015, beyond 3 +0.0031
+      null a: window 1 +0.0036 sd 0.0011 p 0.327, window 2 +0.0027 sd 0.0017 p 0.525, window 3 +0.0025 sd 0.0020 p 0.653, beyond 3 +0.0027 sd 0.0020 p 0.436
+  memoryless       B hand 2, draw 11                                            H(S1 | stem) 0.898  symbols 8249, base 1.653; window 1 / 2 / 3 +0.0040 / +0.0063 / +0.0068, same 3 +0.0000, beyond 3 +0.0068
+      null a: window 1 +0.0034 sd 0.0011 p 0.337, window 2 +0.0031 sd 0.0020 p 0.059, window 3 +0.0030 sd 0.0024 p 0.069, beyond 3 +0.0028 sd 0.0023 p 0.069
+  memoryless       B hand 2, draw 12                                            H(S1 | stem) 0.911  symbols 8249, base 1.652; window 1 / 2 / 3 +0.0063 / +0.0060 / +0.0025, same 3 -0.0001, beyond 3 +0.0027
+      null a: window 1 +0.0033 sd 0.0012 p 0.010, window 2 +0.0025 sd 0.0017 p 0.040, window 3 +0.0015 sd 0.0020 p 0.297, beyond 3 +0.0016 sd 0.0019 p 0.257
+  memoryless       B hand 2, draw 13                                            H(S1 | stem) 0.908  symbols 8249, base 1.644; window 1 / 2 / 3 +0.0043 / +0.0029 / +0.0002, same 3 +0.0005, beyond 3 -0.0003
+      null a: window 1 +0.0039 sd 0.0011 p 0.327, window 2 +0.0033 sd 0.0016 p 0.604, window 3 +0.0028 sd 0.0020 p 0.931, beyond 3 +0.0027 sd 0.0019 p 0.921
+  memoryless       B hand 2, draw 14                                            H(S1 | stem) 0.897  symbols 8249, base 1.612; window 1 / 2 / 3 +0.0029 / +0.0027 / -0.0004, same 3 -0.0007, beyond 3 +0.0004
+      null a: window 1 +0.0034 sd 0.0012 p 0.663, window 2 +0.0030 sd 0.0018 p 0.574, window 3 +0.0017 sd 0.0022 p 0.842, beyond 3 +0.0020 sd 0.0020 p 0.802
+  memoryless       B hand 2, draw 15                                            H(S1 | stem) 0.910  symbols 8249, base 1.664; window 1 / 2 / 3 +0.0040 / +0.0022 / +0.0003, same 3 -0.0009, beyond 3 +0.0012
+      null a: window 1 +0.0044 sd 0.0012 p 0.624, window 2 +0.0038 sd 0.0018 p 0.792, window 3 +0.0027 sd 0.0023 p 0.851, beyond 3 +0.0029 sd 0.0022 p 0.762
+  memoryless       B hand 2, draw 16                                            H(S1 | stem) 0.905  symbols 8249, base 1.646; window 1 / 2 / 3 +0.0047 / +0.0044 / +0.0063, same 3 -0.0001, beyond 3 +0.0063
+      null a: window 1 +0.0037 sd 0.0012 p 0.178, window 2 +0.0024 sd 0.0018 p 0.109, window 3 +0.0017 sd 0.0022 p 0.030, beyond 3 +0.0019 sd 0.0022 p 0.030
+  memoryless       B hand 2, draw 17                                            H(S1 | stem) 0.906  symbols 8249, base 1.667; window 1 / 2 / 3 +0.0010 / -0.0012 / -0.0033, same 3 -0.0012, beyond 3 -0.0021
+      null a: window 1 +0.0038 sd 0.0013 p 1.000, window 2 +0.0033 sd 0.0021 p 1.000, window 3 +0.0025 sd 0.0024 p 1.000, beyond 3 +0.0026 sd 0.0022 p 0.990
+  memoryless       B hand 2, draw 18                                            H(S1 | stem) 0.904  symbols 8249, base 1.661; window 1 / 2 / 3 +0.0042 / +0.0033 / +0.0030, same 3 -0.0001, beyond 3 +0.0032
+      null a: window 1 +0.0032 sd 0.0011 p 0.158, window 2 +0.0024 sd 0.0018 p 0.386, window 3 +0.0017 sd 0.0022 p 0.277, beyond 3 +0.0017 sd 0.0021 p 0.238
+  memoryless       B hand 2, draw 19                                            H(S1 | stem) 0.885  symbols 8249, base 1.612; window 1 / 2 / 3 +0.0021 / +0.0023 / +0.0016, same 3 -0.0011, beyond 3 +0.0027
+      null a: window 1 +0.0031 sd 0.0011 p 0.822, window 2 +0.0025 sd 0.0018 p 0.554, window 3 +0.0018 sd 0.0021 p 0.535, beyond 3 +0.0019 sd 0.0021 p 0.366
+  environment      B hand 2, draw 0                                             H(S1 | stem) 0.787  symbols 8249, base 0.469; window 1 / 2 / 3 +0.0157 / +0.0260 / +0.0378, same 3 +0.0015, beyond 3 +0.0363
+      null a: window 1 +0.0076 sd 0.0009 p 0.010, window 2 +0.0099 sd 0.0014 p 0.010, window 3 +0.0117 sd 0.0018 p 0.010, beyond 3 +0.0114 sd 0.0017 p 0.010
+      null s: window 1 +0.0157 sd 0.0000 p 1.000, window 2 +0.0260 sd 0.0000 p 1.000, window 3 +0.0378 sd 0.0000 p 1.000, beyond 3 +0.0363 sd 0.0000 p 1.000
+  environment      B hand 2, draw 1                                             H(S1 | stem) 0.919  symbols 8249, base 0.484; window 1 / 2 / 3 +0.0185 / +0.0316 / +0.0444, same 3 +0.0026, beyond 3 +0.0418
+      null a: window 1 +0.0062 sd 0.0012 p 0.010, window 2 +0.0088 sd 0.0019 p 0.010, window 3 +0.0106 sd 0.0024 p 0.010, beyond 3 +0.0104 sd 0.0023 p 0.010
+      null s: window 1 +0.0185 sd 0.0000 p 1.000, window 2 +0.0316 sd 0.0000 p 1.000, window 3 +0.0444 sd 0.0000 p 1.000, beyond 3 +0.0418 sd 0.0000 p 1.000
+  previous         B hand 2, draw 0                                             H(S1 | stem) 0.775  symbols 8249, base 0.714; window 1 / 2 / 3 +0.0480 / +0.0522 / +0.0530, same 3 +0.0050, beyond 3 +0.0480
+      null a: window 1 +0.0122 sd 0.0010 p 0.010, window 2 +0.0141 sd 0.0016 p 0.010, window 3 +0.0138 sd 0.0022 p 0.010, beyond 3 +0.0133 sd 0.0021 p 0.010
+      null s: window 1 +0.0468 sd 0.0004 p 0.010, window 2 +0.0508 sd 0.0004 p 0.010, window 3 +0.0516 sd 0.0005 p 0.010, beyond 3 +0.0468 sd 0.0004 p 0.010
+  previous         B hand 2, draw 1                                             H(S1 | stem) 0.826  symbols 8249, base 0.787; window 1 / 2 / 3 +0.0684 / +0.0700 / +0.0704, same 3 +0.0035, beyond 3 +0.0669
+      null a: window 1 +0.0190 sd 0.0015 p 0.010, window 2 +0.0199 sd 0.0019 p 0.010, window 3 +0.0186 sd 0.0021 p 0.010, beyond 3 +0.0178 sd 0.0020 p 0.010
+      null s: window 1 +0.0682 sd 0.0003 p 0.505, window 2 +0.0698 sd 0.0003 p 0.505, window 3 +0.0701 sd 0.0003 p 0.505, beyond 3 +0.0667 sd 0.0003 p 0.505
+
+==============================================================================================================
+CONTROL TABLE (edit_sequence): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    symbols                       base                   window 1                   window 2                   window 3            window 3 mean a               window 3 p a               window 3 p b                   beyond 3
+  message                         20           8249 [8249 8249]        1.358 [1.330 1.391]     0.0062 [0.0033 0.0087]     0.0069 [0.0027 0.0123]     0.0072 [0.0024 0.0138]     0.0052 [0.0032 0.0063]     0.2178 [0.0099 0.9505]     0.2376 [0.0297 0.8218]     0.0058 [0.0025 0.0116]
+  memoryless                      20           8249 [8249 8249]        1.642 [1.612 1.667]     0.0040 [0.0010 0.0063]    0.0028 [-0.0017 0.0063]    0.0016 [-0.0033 0.0068]     0.0022 [0.0011 0.0034]      0.5644 [0.0297 1.000]                          -    0.0027 [-0.0021 0.0068]
+  environment                      2           8249 [8249 8249]     0.4766 [0.4693 0.4839]     0.0171 [0.0157 0.0185]     0.0288 [0.0260 0.0316]     0.0411 [0.0378 0.0444]     0.0111 [0.0106 0.0117]     0.0099 [0.0099 0.0099]                          -     0.0391 [0.0363 0.0418]
+  previous                         2           8249 [8249 8249]     0.7505 [0.7142 0.7868]     0.0582 [0.0480 0.0684]     0.0611 [0.0522 0.0700]     0.0617 [0.0530 0.0704]     0.0162 [0.0138 0.0186]     0.0099 [0.0099 0.0099]                          -     0.0575 [0.0480 0.0669]
+
+CHECKS (fixed in the registration)
+  message seen window 3 p a <= 0.01 over message (at least 0.9): 1 of 20 satisfy it  -> FAIL
+  memoryless silent window 3 p a <= 0.01 over memoryless (at most 0.1): 0 of 20 satisfy it  -> pass
+  surroundings silent window 3 p s <= 0.01 over environment, previous (at most 0.1): 1 of 4 satisfy it  -> FAIL
+
+VERDICT (rule: in range >= 1 per unit)
+  VERDICT: control failed (checks failed: message seen, surroundings silent; the units' words are not a verdict)
+  rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257, registered 2026-12-04T05:24:35Z; 44 rows, 692 s
+

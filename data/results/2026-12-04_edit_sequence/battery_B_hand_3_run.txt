@@ -1,0 +1,20 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+TEXT B hand 3 (B hand 3): 10967 symbols in 1100 lines of 28 pages; 28 S1 symbols on 17 places
+BATTERY against its null `inside` (6 draws; A 40): 149 s
+  A_best     A trigram romansh                        value +1214.0479  null mean  +769.4102  z +2.55
+  A_latin    A trigram latin                          value -7536.8071  null mean -7088.3551  z -2.51
+  C_latin    C Latin bits per letter                  value    -4.7740  null mean    -4.7425  z -0.97
+  d1         d1 isomorphs in the dictionary           value    +0.1971  null mean    +0.2039  z -0.84
+  d1_forms   d1 mean log10 forms per isomorph         value    +1.3649  null mean    +1.3212  z +0.86
+  d2         d2 alphagrams in the dictionary          value    +0.0484  null mean    +0.0519  z -1.01
+  d3         d3 repeat counts in the dictionary       value    +0.7409  null mean    +0.7409  z +nan
+  E_covered  E letters inside Latin forms             value    +0.3934  null mean    +0.4341  z -0.91
+  E_bits     E split bits per letter                  value    -6.0606  null mean    -5.9622  z -0.59
+  best language by z: romansh; the substitution: 1:n 2:p 3:c 4:o 5:a 6:m 7:b 8:r 9:i 10:o 11:d 12:l 13:e 14:s 15:e 16:t 17:u
+  the first forms of the split of the first page: a i m c n m uiia uiii si ii uisi l s lti sic il c l m iiii un ua u ei c ius l s ais ui in uni iii te i sui l se l ii
+AGAINST NULL a (stems kept; 40 dealings for A, 4 for C)
+  A best language  piedmontese    value   +5364.39  null mean   +5220.79  z +1.93
+  A latin          latin          value   -7536.81  null mean   -7388.76  z -1.39
+  C Latin bits per letter: value -4.7740  null a -4.7410 (each -4.7626, -4.7430, -4.7311, -4.7275)  z -2.55
+  85 s

@@ -1,0 +1,162 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_baldo_novus_esopus.txt 291f2909e26c (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_de_mirabilibus_mundi.txt 0d1223118799 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_oresme_de_monetis.txt 8b0172462352 (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: chain_common.py sha256 af0ec9442598341b111e8052c417b62c9e2a4876010d2b41b095f831dc7dc837, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: edit_sequence
+registered 2026-12-04T05:57:23Z before any measurement; rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "84760d64a4a27b7f6d82e90f494afa2a0c8809513a87a6edcbf275f6af10d56a",
+ "name": "edit_sequence",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.",
+  "checks": [
+   {
+    "candidates": [
+     "message"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "message seen",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "memoryless"
+    ],
+    "condition": "window 3 p a <= 0.01",
+    "name": "memoryless silent",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "environment",
+     "previous"
+    ],
+    "condition": "window 3 p s <= 0.01",
+    "name": "surroundings silent",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "in range >= 1",
+  "power": null,
+  "prediction": "window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).",
+  "show": [
+   "symbols",
+   "base",
+   "window 1",
+   "window 2",
+   "window 3",
+   "window 3 mean a",
+   "window 3 p a",
+   "window 3 p b",
+   "beyond 3"
+  ]
+ },
+ "script": "chain_sequence.py",
+ "script sha256": "223623dbb3d2b0255d53556d488b3a2ac6f1d2b64fe8b4aaa6d8d23d94de97a1",
+ "seed": 120402,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  window w = held-out bits per symbol that the adjustments 1..w words back in the line take off a base that knows the stem of the word, its place in the line, the seam (last unit of the word before) and the stem one back (chain_common.py). Registered: windows 1, 2 and 3 on S1 = (runs of e, ending), lines other than the first of a paragraph, all words; main value window 3. Nulls by the same code: a = adjustments dealt among words of the same stem within the page, b = within the line, s = as a but only among words of the same place in the line and the same seam before (shown beside for the manuscript; the check of texts made from place and seam stands on it); p = (1 + nulls >= value) / (1 + draws), 200 draws for the manuscript, 100 for planted texts. The cheaper explanation to be excluded first: the scribe picks the run of e and the ending without memory. Planted main message: Latin as ternary digits of e x ending without state, a letter over three words, in order, 5 % local slips, on the words and stems of the hand. Verdict per unit (B hand 2, B hand 3) from the range [min, max] of window 3 of the 20 planted messages of that hand: NOT A STATELESS MESSAGE IN ORDER when the unit is under the range and p a > 0.05 and p b > 0.05; ORDER LIKE THE PLANTED TEXT when in the range; UNDECIDED otherwise. A word only with the control passed: the planted message over null a at p <= 0.01 in 18 of 20 texts, memoryless texts over null a and texts made from place and seam over null s in at most 1 of 10. Beside, no verdict: the same with p of the first brief ('has order' when window 3 is over nulls a and b at p < 0.01 in both hands; 'memoryless' when p > 0.1), chains S2 to S5, first lines, words with the stem of an item of the wheel against random sets of stems of the same frequencies, runs of words of one stem, the step over the line break against the lines of the page dealt (null c), A, f66r. beyond 3 = window 3 minus what 'the same symbol as k back' alone gives: repetition (I394) is known and is not a text. Expected before the run: the stream of ternary digits of Latin has 0.009 to 0.014 bits between two digits at any lag (measured on the plain text, no manuscript), so the stateless digit message is expected to be nearly invisible in order and the control check 'message seen' to FAIL; then the verdict is UNDECIDED by construction and what remains is the comparison of the manuscript with nulls a and b and with the planted class-per-word message (`reduced`, 0.124 bits at lag 1 in the plain stream).
+changes of the tool after an earlier look (known before this run):
+  built on planted texts only; no order of the manuscript was measured by this code before (only the counts of symbols per unit and the stem inventories the plants are drawn from). Looks at planted texts on B hand 2 changed the tool three times: the smoothing of the tables went from 1 to 20 and the sweeps from 3 to 2 (a class-per-word message stood at z 6 over null a, then at 18); one table [place and seam][symbol] shared by all stems was added to the base after texts made from place and seam stood at z 15 to 69 over null a; they still stood at 11 to 70, tables by the shape of the stem helped little (seam 0.073 to 0.062 bits) and were taken out again, and null s (what place and seam decide stays where it is) was added instead: the measure does report a rule of place or seam that holds across stems, so a value over nulls a and b is read together with null s. The brief was made sharper before the registration: windows 1 to 3 registered instead of lag 1 alone, the main planted message is the stateless digit message, the verdict comes from its range instead of a fixed p.
+
+PART manuscript_B_hand_3
+UNIT B hand 3: 10967 words, 28 pages, 1100 lines, 2089 stems; plug-in H(S1 | stem) 0.913 bits per word; range of window 3 of the planted message [-0.0041, +0.0055]
+  MAIN B hand 3 S1 other lines, all words
+    symbols 7121, base 1.840; window 1 / 2 / 3 +0.0108 / +0.0122 / +0.0083, same 3 +0.0045, beyond 3 +0.0038
+      null a: window 1 +0.0050 sd 0.0017 p 0.005, window 2 +0.0050 sd 0.0024 p 0.005, window 3 +0.0034 sd 0.0030 p 0.075, beyond 3 +0.0019 sd 0.0028 p 0.244
+      null b: window 1 +0.0094 sd 0.0010 p 0.095, window 2 +0.0120 sd 0.0015 p 0.448, window 3 +0.0109 sd 0.0017 p 0.915, beyond 3 +0.0065 sd 0.0015 p 0.945
+      null s: window 1 +0.0068 sd 0.0013 p 0.010, window 2 +0.0082 sd 0.0017 p 0.015, window 3 +0.0086 sd 0.0022 p 0.572, beyond 3 +0.0058 sd 0.0021 p 0.806
+  S2 other lines
+    symbols 7121, base 2.789; window 1 / 2 / 3 +0.0134 / +0.0129 / +0.0085, same 3 +0.0030, beyond 3 +0.0055
+      null a: window 1 +0.0028 sd 0.0019 p 0.005, window 2 +0.0010 sd 0.0027 p 0.005, window 3 +0.0006 sd 0.0034 p 0.020, beyond 3 -0.0009 sd 0.0033 p 0.025
+      null b: window 1 +0.0107 sd 0.0012 p 0.015, window 2 +0.0110 sd 0.0018 p 0.124, window 3 +0.0094 sd 0.0021 p 0.687, beyond 3 +0.0063 sd 0.0020 p 0.682
+  S3 other lines
+    symbols 7121, base 0.967; window 1 / 2 / 3 +0.0035 / +0.0070 / +0.0063, same 3 +0.0022, beyond 3 +0.0041
+      null a: window 1 +0.0020 sd 0.0007 p 0.020, window 2 +0.0036 sd 0.0011 p 0.005, window 3 +0.0033 sd 0.0012 p 0.010, beyond 3 +0.0024 sd 0.0011 p 0.055
+      null b: window 1 +0.0033 sd 0.0006 p 0.318, window 2 +0.0067 sd 0.0007 p 0.353, window 3 +0.0068 sd 0.0008 p 0.776, beyond 3 +0.0045 sd 0.0006 p 0.716
+  S4 other lines
+    symbols 7121, base 0.827; window 1 / 2 / 3 +0.0098 / +0.0116 / +0.0119, same 3 +0.0066, beyond 3 +0.0052
+      null a: window 1 +0.0049 sd 0.0008 p 0.005, window 2 +0.0062 sd 0.0013 p 0.005, window 3 +0.0063 sd 0.0016 p 0.005, beyond 3 +0.0024 sd 0.0012 p 0.020
+      null b: window 1 +0.0085 sd 0.0008 p 0.080, window 2 +0.0098 sd 0.0009 p 0.030, window 3 +0.0110 sd 0.0011 p 0.194, beyond 3 +0.0048 sd 0.0007 p 0.249
+  S5 other lines
+    symbols 7121, base 0.753; window 1 / 2 / 3 +0.0042 / +0.0081 / +0.0085, same 3 +0.0045, beyond 3 +0.0040
+      null a: window 1 +0.0031 sd 0.0008 p 0.119, window 2 +0.0035 sd 0.0011 p 0.005, window 3 +0.0034 sd 0.0013 p 0.005, beyond 3 +0.0010 sd 0.0009 p 0.005
+      null b: window 1 +0.0045 sd 0.0004 p 0.786, window 2 +0.0066 sd 0.0007 p 0.020, window 3 +0.0073 sd 0.0007 p 0.050, beyond 3 +0.0029 sd 0.0005 p 0.015
+  S1 first lines
+    symbols 2746, base 2.291; window 1 / 2 / 3 +0.0109 / +0.0116 / +0.0168, same 3 +0.0037, beyond 3 +0.0131
+      null a: window 1 +0.0064 sd 0.0031 p 0.085, window 2 +0.0032 sd 0.0048 p 0.045, window 3 -0.0015 sd 0.0058 p 0.005, beyond 3 -0.0043 sd 0.0053 p 0.005
+      null b: window 1 +0.0125 sd 0.0018 p 0.816, window 2 +0.0110 sd 0.0023 p 0.408, window 3 +0.0135 sd 0.0028 p 0.129, beyond 3 +0.0097 sd 0.0026 p 0.109
+  S1 words with the stem of an item
+    symbols 1379, base 1.705; window 1 / 2 / 3 +0.0019 / -0.0024 / -0.0039, same 3 +0.0002, beyond 3 -0.0041
+      null a: window 1 -0.0065 sd 0.0040 p 0.035, window 2 -0.0099 sd 0.0059 p 0.119, window 3 -0.0114 sd 0.0066 p 0.144, beyond 3 -0.0096 sd 0.0058 p 0.164
+      null b: window 1 -0.0017 sd 0.0035 p 0.194, window 2 -0.0059 sd 0.0039 p 0.164, window 3 -0.0060 sd 0.0049 p 0.343, beyond 3 -0.0063 sd 0.0045 p 0.299
+  MATCHED STEMS B hand 3: 44 stems of items, chain of 1379 symbols, window 3 over the mean of null a +0.0056; 30 random sets of other stems of the nearest frequencies (chains of 688 to 1324 symbols): median +0.0114, range [-0.0176, +0.0384], 19 of 30 at or over the stems of items
+  S1 runs of one stem
+    symbols 287, base 3.125; window 1 / 2 / 3 +0.0843 / +0.1104 / +0.1307, same 3 +0.0753, beyond 3 +0.0554
+      null a: window 1 +0.0442 sd 0.0129 p 0.010, window 2 +0.0689 sd 0.0144 p 0.010, window 3 +0.0854 sd 0.0147 p 0.010, beyond 3 +0.0439 sd 0.0111 p 0.169
+      null b: window 1 +0.0537 sd 0.0108 p 0.005, window 2 +0.0770 sd 0.0119 p 0.005, window 3 +0.0928 sd 0.0126 p 0.005, beyond 3 +0.0420 sd 0.0099 p 0.119
+  S1 over the line break
+    symbols 1072, base 2.351; window 1 / 2 / 3 +0.0036 / -0.0056 / -0.0072, same 3 +0.0059, beyond 3 -0.0131
+      null a: window 1 -0.0002 sd 0.0036 p 0.134, window 2 -0.0017 sd 0.0058 p 0.716, window 3 -0.0033 sd 0.0076 p 0.647, beyond 3 -0.0046 sd 0.0070 p 0.871
+      null c: window 1 -0.0005 sd 0.0051 p 0.214, window 2 -0.0038 sd 0.0075 p 0.582, window 3 -0.0085 sd 0.0096 p 0.443, beyond 3 -0.0086 sd 0.0090 p 0.692
+
+==============================================================================================================
+CONTROL TABLE (edit_sequence): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    symbols                       base                   window 1                   window 2                   window 3            window 3 mean a               window 3 p a               window 3 p b                   beyond 3
+  message                         20           8249 [8249 8249]        1.358 [1.330 1.391]     0.0062 [0.0033 0.0087]     0.0069 [0.0027 0.0123]     0.0072 [0.0024 0.0138]     0.0052 [0.0032 0.0063]     0.2178 [0.0099 0.9505]     0.2376 [0.0297 0.8218]     0.0058 [0.0025 0.0116]
+  memoryless                      20           8249 [8249 8249]        1.642 [1.612 1.667]     0.0040 [0.0010 0.0063]    0.0028 [-0.0017 0.0063]    0.0016 [-0.0033 0.0068]     0.0022 [0.0011 0.0034]      0.5644 [0.0297 1.000]                          -    0.0027 [-0.0021 0.0068]
+  environment                      2           8249 [8249 8249]     0.4766 [0.4693 0.4839]     0.0171 [0.0157 0.0185]     0.0288 [0.0260 0.0316]     0.0411 [0.0378 0.0444]     0.0111 [0.0106 0.0117]     0.0099 [0.0099 0.0099]                          -     0.0391 [0.0363 0.0418]
+  previous                         2           8249 [8249 8249]     0.7505 [0.7142 0.7868]     0.0582 [0.0480 0.0684]     0.0611 [0.0522 0.0700]     0.0617 [0.0530 0.0704]     0.0162 [0.0138 0.0186]     0.0099 [0.0099 0.0099]                          -     0.0575 [0.0480 0.0669]
+  message hand 3                  20           7121 [7121 7121]        1.493 [1.472 1.538]    0.0030 [-0.0008 0.0087]    0.0017 [-0.0009 0.0093]    0.0010 [-0.0041 0.0055]                          -                          -                          -   -0.0014 [-0.0054 0.0026]
+  reduced                          5           8249 [8249 8249]        1.414 [1.391 1.436]     0.0074 [0.0060 0.0240]     0.0068 [0.0062 0.0252]     0.0060 [0.0046 0.0267]     0.0046 [0.0027 0.0052]     0.0891 [0.0099 0.5149]     0.2277 [0.0099 0.4653]     0.0042 [0.0029 0.0195]
+  reduced 0.7                      5           8249 [8249 8249]        1.574 [1.564 1.625]     0.0062 [0.0017 0.0080]     0.0035 [0.0011 0.0099]    0.0025 [-0.0010 0.0106]     0.0020 [0.0015 0.0029]     0.3564 [0.0099 0.9208]                          -    0.0011 [-0.0009 0.0049]
+  reduced 0.5                      5           8249 [8249 8249]        1.624 [1.601 1.643]     0.0041 [0.0032 0.0065]     0.0028 [0.0005 0.0056]    0.0025 [-0.0025 0.0054]     0.0024 [0.0018 0.0036]     0.4950 [0.1386 0.9901]                          -    0.0013 [-0.0024 0.0049]
+  reduced 0.35                     5           8249 [8249 8249]        1.645 [1.612 1.665]     0.0036 [0.0033 0.0053]     0.0025 [0.0009 0.0046]     0.0015 [0.0012 0.0030]     0.0018 [0.0008 0.0021]     0.4653 [0.3366 0.6040]                          -     0.0019 [0.0012 0.0039]
+  B hand 2                         1                       8249                      1.737                     0.0145                     0.0219                     0.0273                     0.0099                     0.0050                     0.0299                     0.0171
+  B hand 3                         1                       7121                      1.840                     0.0108                     0.0122                     0.0083                     0.0034                     0.0746                     0.9154                     0.0038
+  B hand 2 S2 other lines (beside)     1                       8249                      2.617                     0.0194                     0.0240                     0.0291                     0.0064                     0.0050                     0.0348                     0.0251
+  B hand 2 S3 other lines (beside)     1                       8249                     0.9151                     0.0033                     0.0056                     0.0083                     0.0031                     0.0050                     0.0597                     0.0040
+  B hand 2 S4 other lines (beside)     1                       8249                     0.7991                     0.0087                     0.0123                     0.0156                     0.0055                     0.0050                     0.0249                     0.0076
+  B hand 2 S5 other lines (beside)     1                       8249                     0.7382                     0.0064                     0.0102                     0.0120                     0.0065                     0.0050                     0.0149                     0.0046
+  B hand 2 S1 first lines (beside)     1                       1366                      2.168                     0.0258                     0.0323                     0.0306                     0.0112                     0.0100                     0.2040                     0.0173
+  B hand 2 S1 words with the stem of an item (beside)     1                       1747                      1.550                     0.0233                     0.0190                     0.0166                    -0.0060                     0.0050                     0.5224                    -0.0026
+  B hand 2 S1 runs of one stem (beside)     1                        324                      2.537                     0.0913                     0.1077                     0.1188                     0.0596                     0.0050                     0.0796                     0.0439
+  B hand 2 S1 over the line break (beside)     1                       1182                      2.137                    -0.0003                    -0.0089                    -0.0031                    -0.0098                     0.1891                          -                    -0.0055
+  B hand 3 S2 other lines (beside)     1                       7121                      2.789                     0.0134                     0.0129                     0.0085                     0.0006                     0.0199                     0.6866                     0.0055
+  B hand 3 S3 other lines (beside)     1                       7121                     0.9675                     0.0035                     0.0070                     0.0063                     0.0033                     0.0100                     0.7761                     0.0041
+  B hand 3 S4 other lines (beside)     1                       7121                     0.8266                     0.0098                     0.0116                     0.0119                     0.0063                     0.0050                     0.1940                     0.0052
+  B hand 3 S5 other lines (beside)     1                       7121                     0.7527                     0.0042                     0.0081                     0.0085                     0.0034                     0.0050                     0.0498                     0.0040
+  B hand 3 S1 first lines (beside)     1                       2746                      2.291                     0.0109                     0.0116                     0.0168                    -0.0015                     0.0050                     0.1294                     0.0131
+  B hand 3 S1 words with the stem of an item (beside)     1                       1379                      1.705                     0.0019                    -0.0024                    -0.0039                    -0.0114                     0.1443                     0.3433                    -0.0041
+  B hand 3 S1 runs of one stem (beside)     1                        287                      3.125                     0.0843                     0.1104                     0.1307                     0.0854                     0.0100                     0.0050                     0.0554
+  B hand 3 S1 over the line break (beside)     1                       1072                      2.351                     0.0036                    -0.0056                    -0.0072                    -0.0033                     0.6468                          -                    -0.0131
+
+CHECKS (fixed in the registration)
+  message seen window 3 p a <= 0.01 over message (at least 0.9): 1 of 20 satisfy it  -> FAIL
+  memoryless silent window 3 p a <= 0.01 over memoryless (at most 0.1): 0 of 20 satisfy it  -> pass
+  surroundings silent window 3 p s <= 0.01 over environment, previous (at most 0.1): 1 of 4 satisfy it  -> FAIL
+
+VERDICT (rule: in range >= 1 per unit)
+  B hand 2             value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  B hand 3             value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: control failed (checks failed: message seen, surroundings silent; the units' words are not a verdict)
+  rule sha256 6858a06ccac99773251c6d5dec2789fcdae391d561b7fac20240737c0b4d4257, registered 2026-12-04T05:57:23Z; 102 rows, 653 s
+GATE B hand 2: window 3 +0.0273, planted message [+0.0024, +0.0138], null a +0.0099 (p 0.005), null b +0.0240 (p 0.030): UNDECIDED (the control failed: the range of the planted message says nothing)
+GATE B hand 3: window 3 +0.0083, planted message [-0.0041, +0.0055], null a +0.0034 (p 0.075), null b +0.0109 (p 0.915): UNDECIDED (the control failed: the range of the planted message says nothing)
+  beside, null s (place and seam held): +0.0184, p 0.005
+  beside, null s (place and seam held): +0.0086, p 0.572
+BESIDE, by the p of the first brief (both hands, nulls a and b): largest p 0.915, smallest 0.005: UNDECIDED BY P

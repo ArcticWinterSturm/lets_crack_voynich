@@ -1,0 +1,20 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+TEXT B hand 2 (B hand 2): 10843 symbols in 1228 lines of 46 pages; 25 S1 symbols on 17 places
+BATTERY against its null `inside` (6 draws; A 40): 193 s
+  A_best     A trigram friulian                       value +2308.6372  null mean +2052.5771  z +3.09
+  A_latin    A trigram latin                          value -7263.3528  null mean -6909.2787  z -2.44
+  C_latin    C Latin bits per letter                  value    -4.6416  null mean    -4.6487  z +0.24
+  d1         d1 isomorphs in the dictionary           value    +0.2799  null mean    +0.2832  z -0.74
+  d1_forms   d1 mean log10 forms per isomorph         value    +1.2432  null mean    +1.2813  z -1.50
+  d2         d2 alphagrams in the dictionary          value    +0.0756  null mean    +0.0685  z +1.15
+  d3         d3 repeat counts in the dictionary       value    +0.7542  null mean    +0.7542  z +nan
+  E_covered  E letters inside Latin forms             value    +0.4509  null mean    +0.4291  z +1.90
+  E_bits     E split bits per letter                  value    -5.9197  null mean    -6.0053  z +0.38
+  best language by z: friulian; the substitution: 1:s 2:l 3:e 4:l 5:u 6:m 7:p 8:o 9:i 10:m 11:d 12:c 13:e 14:r 15:a 16:n 17:t
+  the first forms of the split of the first page: sitis uii m s a r m u ut mi at ut r uii c iii un u uum a ii ea ur r i taurus u uiui n n iiii sui au r dii iu rus e uti t
+AGAINST NULL a (stems kept; 40 dealings for A, 4 for C)
+  A best language  enhg           value   -1325.79  null mean   -1466.23  z +1.08
+  A latin          latin          value   -7263.35  null mean   -7065.98  z -1.57
+  C Latin bits per letter: value -4.6416  null a -4.6228 (each -4.6258, -4.6330, -4.6047, -4.6275)  z -0.71
+  109 s
