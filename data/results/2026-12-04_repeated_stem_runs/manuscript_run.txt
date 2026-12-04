@@ -1,0 +1,475 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period), data/period/latin_torrella_imaginibus_astrologicis.txt d41efd07e5f8 (period), data/period/latin_trotula.txt 14120e32649f (period), data/period/latin_vita_caroli_iv.txt 97d04fd6079c (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: phrase_common.py sha256 a71323a57bbf7a072ff3dd639449f664fb3dfc68f69788fa32daa05379dbaaaa, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: repeated_stem_runs
+registered 2026-12-04T08:31:42Z before any measurement; rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "3f28a08b4bdc3e96a7ce6a2fbab24d3ef74394d5339bd45acd111d4d01e8219c",
+ "name": "repeated_stem_runs",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.",
+  "checks": [
+   {
+    "candidates": [
+     "H2 chunk"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H2 seen, runs of 2",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L3 p both <= 0.01",
+    "name": "H1 silent, runs of 3",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H1 silent, runs of 2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "L3 p both <= 0.01",
+  "power": null,
+  "prediction": "Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.",
+  "show": [
+   "L3 pairs other pages",
+   "L3 other pages whole positions",
+   "L3 other pages whole positions mean a",
+   "L3 p both",
+   "L2 pairs other pages",
+   "L2 other pages whole positions",
+   "L2 p both"
+  ]
+ },
+ "script": "phrase_runs.py",
+ "script sha256": "04305aec5ffa203a1d164f648e8249892ba27fbe2c97f9a5abee47d036444ff0",
+ "seed": 120404,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.
+changes of the tool after an earlier look (known before this run):
+  built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.
+
+PART manuscript
+
+UNIT B hands 2 and 3, stem N4: 21810 words, 74 pages
+  runs of 2: 8867 places, 1714 runs on two pages or more; left out as fixed 136 runs (3895 pairs); movable a 0.90, s 0.29, n 0.28, p 0.85
+    other pages: 119116 pairs
+      whole   positions 0.2310   nulls: a 0.2091 (p 0.002), s 0.2282 (p 0.008), n 0.2268 (p 0.002), p 0.2115 (p 0.002)
+      whole   phrases   0.0626   nulls: a 0.0505 (p 0.002), s 0.0608 (p 0.008), n 0.0590 (p 0.002), p 0.0524 (p 0.002)
+      prefix  positions 0.6340   nulls: a 0.5827 (p 0.002), s 0.6331 (p 0.313), n 0.6184 (p 0.002), p 0.5858 (p 0.002)
+      prefix  phrases   0.4141   nulls: a 0.3423 (p 0.002), s 0.4138 (p 0.471), n 0.3912 (p 0.002), p 0.3471 (p 0.002)
+      e       positions 0.5623   nulls: a 0.5497 (p 0.006), s 0.5559 (p 0.002), n 0.5653 (p 0.978), p 0.5529 (p 0.022)
+      e       phrases   0.3311   nulls: a 0.3153 (p 0.004), s 0.3234 (p 0.008), n 0.3311 (p 0.501), p 0.3189 (p 0.008)
+      ending  positions 0.5581   nulls: a 0.5481 (p 0.002), s 0.5546 (p 0.002), n 0.5582 (p 0.565), p 0.5500 (p 0.002)
+      ending  phrases   0.3249   nulls: a 0.3037 (p 0.002), s 0.3148 (p 0.002), n 0.3188 (p 0.004), p 0.3061 (p 0.002)
+    same page other line: 4090 pairs
+      whole   positions 0.2962   nulls: a 0.2589 (p 0.002), s 0.2948 (p 0.339), n 0.2868 (p 0.002), p 0.2628 (p 0.002)
+      whole   phrases   0.0983   nulls: a 0.0761 (p 0.002), s 0.0997 (p 0.681), n 0.0929 (p 0.042), p 0.0792 (p 0.002)
+    same quire other page: 48545 pairs
+      whole   positions 0.2575   nulls: a 0.2304 (p 0.002), s 0.2538 (p 0.004), n 0.2507 (p 0.002), p 0.2329 (p 0.002)
+      whole   phrases   0.0754   nulls: a 0.0612 (p 0.002), s 0.0731 (p 0.020), n 0.0711 (p 0.002), p 0.0632 (p 0.002)
+    other quires: 70571 pairs
+      whole   positions 0.2128   nulls: a 0.1945 (p 0.002), s 0.2105 (p 0.022), n 0.2105 (p 0.014), p 0.1968 (p 0.002)
+      whole   phrases   0.0538   nulls: a 0.0431 (p 0.002), s 0.0524 (p 0.020), n 0.0508 (p 0.002), p 0.0449 (p 0.002)
+  runs of 3: 1880 places, 608 runs on two pages or more; left out as fixed 14 runs (36 pairs); movable a 0.97, s 0.51, n 0.50, p 0.94
+    other pages: 4552 pairs
+      whole   positions 0.2354   nulls: a 0.2029 (p 0.002), s 0.2268 (p 0.028), n 0.2275 (p 0.028), p 0.2059 (p 0.002)
+      whole   phrases   0.0264   nulls: a 0.0144 (p 0.002), s 0.0210 (p 0.006), n 0.0215 (p 0.010), p 0.0154 (p 0.002)
+      prefix  positions 0.6525   nulls: a 0.5790 (p 0.002), s 0.6500 (p 0.393), n 0.6247 (p 0.006), p 0.5823 (p 0.002)
+      prefix  phrases   0.3049   nulls: a 0.2069 (p 0.002), s 0.2997 (p 0.357), n 0.2636 (p 0.002), p 0.2136 (p 0.002)
+      e       positions 0.5537   nulls: a 0.5348 (p 0.040), s 0.5403 (p 0.040), n 0.5557 (p 0.591), p 0.5413 (p 0.126)
+      e       phrases   0.1922   nulls: a 0.1719 (p 0.016), s 0.1833 (p 0.094), n 0.1942 (p 0.609), p 0.1772 (p 0.052)
+      ending  positions 0.5620   nulls: a 0.5433 (p 0.006), s 0.5520 (p 0.016), n 0.5565 (p 0.128), p 0.5474 (p 0.016)
+      ending  phrases   0.2120   nulls: a 0.1670 (p 0.002), s 0.1815 (p 0.002), n 0.1881 (p 0.004), p 0.1706 (p 0.002)
+    same page other line: 214 pairs
+      whole   positions 0.3302   nulls: a 0.2454 (p 0.002), s 0.3030 (p 0.044), n 0.2896 (p 0.010), p 0.2530 (p 0.002)
+      whole   phrases   0.0514   nulls: a 0.0215 (p 0.008), s 0.0422 (p 0.242), n 0.0378 (p 0.120), p 0.0238 (p 0.014)
+    same quire other page: 2060 pairs
+      whole   positions 0.2675   nulls: a 0.2242 (p 0.002), s 0.2537 (p 0.018), n 0.2514 (p 0.008), p 0.2265 (p 0.002)
+      whole   phrases   0.0379   nulls: a 0.0178 (p 0.002), s 0.0268 (p 0.004), n 0.0266 (p 0.004), p 0.0192 (p 0.002)
+    other quires: 2492 pairs
+      whole   positions 0.2089   nulls: a 0.1854 (p 0.002), s 0.2046 (p 0.174), n 0.2078 (p 0.417), p 0.1888 (p 0.002)
+      whole   phrases   0.0169   nulls: a 0.0115 (p 0.006), s 0.0162 (p 0.377), n 0.0173 (p 0.639), p 0.0122 (p 0.028)
+  runs of 4: 189 places, 70 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 0.98, s 0.74, n 0.73, p 0.97
+    other pages: 233 pairs
+      whole   positions 0.1867   nulls: a 0.1605 (p 0.042), s 0.1773 (p 0.236), n 0.1807 (p 0.309), p 0.1646 (p 0.052)
+      whole   phrases   0.0043   nulls: a 0.0022 (p 0.393), s 0.0019 (p 0.369), n 0.0012 (p 0.216), p 0.0023 (p 0.425)
+      prefix  positions 0.6105   nulls: a 0.5250 (p 0.006), s 0.6072 (p 0.457), n 0.5757 (p 0.078), p 0.5250 (p 0.008)
+      prefix  phrases   0.2060   nulls: a 0.0920 (p 0.002), s 0.1754 (p 0.158), n 0.1389 (p 0.008), p 0.0993 (p 0.002)
+      e       positions 0.4968   nulls: a 0.4830 (p 0.299), s 0.4684 (p 0.076), n 0.4872 (p 0.293), p 0.5003 (p 0.559)
+      e       phrases   0.0944   nulls: a 0.0706 (p 0.130), s 0.0774 (p 0.180), n 0.0816 (p 0.230), p 0.0785 (p 0.220)
+      ending  positions 0.5064   nulls: a 0.5314 (p 0.914), s 0.5118 (p 0.637), n 0.5269 (p 0.912), p 0.5362 (p 0.950)
+      ending  phrases   0.1330   nulls: a 0.0828 (p 0.020), s 0.0920 (p 0.050), n 0.1013 (p 0.084), p 0.0878 (p 0.032)
+    same page other line: 17 pairs
+      whole   positions 0.4265   nulls: a 0.1899 (p 0.002), s 0.2764 (p 0.006), n 0.2761 (p 0.010), p 0.1949 (p 0.002)
+      whole   phrases   0.0000   nulls: a 0.0013 (p 1.000), s 0.0054 (p 1.000), n 0.0064 (p 1.000), p 0.0026 (p 1.000)
+    same quire other page: 116 pairs
+      whole   positions 0.2263   nulls: a 0.1806 (p 0.022), s 0.2078 (p 0.194), n 0.2106 (p 0.176), p 0.1824 (p 0.022)
+      whole   phrases   0.0086   nulls: a 0.0034 (p 0.321), s 0.0030 (p 0.297), n 0.0016 (p 0.158), p 0.0034 (p 0.337)
+    other quires: 117 pairs
+      whole   positions 0.1474   nulls: a 0.1405 (p 0.347), s 0.1469 (p 0.505), n 0.1511 (p 0.625), p 0.1469 (p 0.503)
+      whole   phrases   0.0000   nulls: a 0.0009 (p 1.000), s 0.0008 (p 1.000), n 0.0007 (p 1.000), p 0.0012 (p 1.000)
+
+UNIT B hands 2 and 3, stem N3: 21810 words, 74 pages
+  runs of 2: 7990 places, 1748 runs on two pages or more; left out as fixed 136 runs (3895 pairs); movable a 0.89, s 0.24, n 0.23, p 0.84
+    other pages: 50018 pairs
+      whole   positions 0.3735   nulls: a 0.3447 (p 0.002), s 0.3730 (p 0.335), n 0.3698 (p 0.006), p 0.3502 (p 0.002)
+      whole   phrases   0.1491   nulls: a 0.1253 (p 0.002), s 0.1493 (p 0.573), n 0.1450 (p 0.004), p 0.1297 (p 0.002)
+      prefix  positions 0.6515   nulls: a 0.5994 (p 0.002), s 0.6515 (p 0.515), n 0.6396 (p 0.002), p 0.6063 (p 0.002)
+      prefix  phrases   0.4370   nulls: a 0.3614 (p 0.002), s 0.4365 (p 0.399), n 0.4172 (p 0.002), p 0.3702 (p 0.002)
+      e       positions 0.6301   nulls: a 0.6207 (p 0.004), s 0.6285 (p 0.126), n 0.6324 (p 0.994), p 0.6240 (p 0.040)
+      e       phrases   0.4169   nulls: a 0.4051 (p 0.008), s 0.4148 (p 0.096), n 0.4177 (p 0.683), p 0.4084 (p 0.030)
+      ending  positions 0.8281   nulls: a 0.8092 (p 0.002), s 0.8234 (p 0.002), n 0.8298 (p 0.902), p 0.8177 (p 0.006)
+      ending  phrases   0.6876   nulls: a 0.6567 (p 0.002), s 0.6797 (p 0.004), n 0.6889 (p 0.675), p 0.6702 (p 0.012)
+    same page other line: 1893 pairs
+      whole   positions 0.4472   nulls: a 0.4111 (p 0.002), s 0.4524 (p 0.950), n 0.4427 (p 0.108), p 0.4193 (p 0.002)
+      whole   phrases   0.2124   nulls: a 0.1763 (p 0.002), s 0.2209 (p 0.960), n 0.2109 (p 0.401), p 0.1821 (p 0.002)
+    same quire other page: 20838 pairs
+      whole   positions 0.4115   nulls: a 0.3769 (p 0.002), s 0.4116 (p 0.521), n 0.4054 (p 0.002), p 0.3834 (p 0.002)
+      whole   phrases   0.1757   nulls: a 0.1505 (p 0.002), s 0.1766 (p 0.691), n 0.1706 (p 0.006), p 0.1556 (p 0.002)
+    other quires: 29180 pairs
+      whole   positions 0.3464   nulls: a 0.3216 (p 0.002), s 0.3454 (p 0.244), n 0.3444 (p 0.074), p 0.3264 (p 0.002)
+      whole   phrases   0.1301   nulls: a 0.1074 (p 0.002), s 0.1299 (p 0.387), n 0.1267 (p 0.008), p 0.1112 (p 0.002)
+  runs of 3: 1109 places, 415 runs on two pages or more; left out as fixed 14 runs (36 pairs); movable a 0.97, s 0.44, n 0.43, p 0.94
+    other pages: 1192 pairs
+      whole   positions 0.4055   nulls: a 0.3540 (p 0.002), s 0.3960 (p 0.064), n 0.4042 (p 0.427), p 0.3605 (p 0.002)
+      whole   phrases   0.1007   nulls: a 0.0583 (p 0.002), s 0.0929 (p 0.114), n 0.0854 (p 0.008), p 0.0621 (p 0.002)
+      prefix  positions 0.6834   nulls: a 0.6058 (p 0.002), s 0.6759 (p 0.202), n 0.6665 (p 0.036), p 0.6103 (p 0.002)
+      prefix  phrases   0.3532   nulls: a 0.2395 (p 0.002), s 0.3426 (p 0.182), n 0.3141 (p 0.002), p 0.2455 (p 0.002)
+      e       positions 0.6258   nulls: a 0.6032 (p 0.010), s 0.6139 (p 0.034), n 0.6324 (p 0.864), p 0.6102 (p 0.066)
+      e       phrases   0.2819   nulls: a 0.2518 (p 0.012), s 0.2740 (p 0.184), n 0.2793 (p 0.405), p 0.2565 (p 0.030)
+      ending  positions 0.8744   nulls: a 0.8350 (p 0.002), s 0.8485 (p 0.002), n 0.8641 (p 0.046), p 0.8496 (p 0.018)
+      ending  phrases   0.6913   nulls: a 0.5909 (p 0.002), s 0.6194 (p 0.002), n 0.6588 (p 0.026), p 0.6234 (p 0.012)
+    same page other line: 81 pairs
+      whole   positions 0.5226   nulls: a 0.4087 (p 0.002), s 0.4691 (p 0.018), n 0.4643 (p 0.008), p 0.4176 (p 0.002)
+      whole   phrases   0.1358   nulls: a 0.0749 (p 0.024), s 0.1127 (p 0.263), n 0.1028 (p 0.138), p 0.0743 (p 0.028)
+    same quire other page: 554 pairs
+      whole   positions 0.4507   nulls: a 0.3822 (p 0.002), s 0.4337 (p 0.042), n 0.4410 (p 0.164), p 0.3907 (p 0.002)
+      whole   phrases   0.1408   nulls: a 0.0724 (p 0.002), s 0.1215 (p 0.068), n 0.1096 (p 0.002), p 0.0787 (p 0.002)
+    other quires: 638 pairs
+      whole   positions 0.3662   nulls: a 0.3295 (p 0.002), s 0.3633 (p 0.361), n 0.3722 (p 0.762), p 0.3343 (p 0.006)
+      whole   phrases   0.0658   nulls: a 0.0461 (p 0.008), s 0.0681 (p 0.721), n 0.0645 (p 0.473), p 0.0478 (p 0.030)
+  runs of 4: 60 places, 22 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 0.99, s 0.66, n 0.65, p 0.97
+    other pages: 34 pairs
+      whole   positions 0.3456   nulls: a 0.3001 (p 0.118), s 0.3149 (p 0.198), n 0.3471 (p 0.575), p 0.3163 (p 0.232)
+      whole   phrases   0.0294   nulls: a 0.0191 (p 0.503), s 0.0072 (p 0.214), n 0.0054 (p 0.176), p 0.0218 (p 0.569)
+      prefix  positions 0.6176   nulls: a 0.5320 (p 0.060), s 0.5807 (p 0.210), n 0.6107 (p 0.463), p 0.5420 (p 0.062)
+      prefix  phrases   0.2647   nulls: a 0.1019 (p 0.014), s 0.1848 (p 0.096), n 0.1736 (p 0.066), p 0.1139 (p 0.014)
+      e       positions 0.5956   nulls: a 0.5428 (p 0.108), s 0.5438 (p 0.080), n 0.5763 (p 0.305), p 0.5651 (p 0.271)
+      e       phrases   0.0882   nulls: a 0.1218 (p 0.862), s 0.1136 (p 0.878), n 0.1209 (p 0.918), p 0.1319 (p 0.878)
+      ending  positions 0.9338   nulls: a 0.8653 (p 0.042), s 0.8833 (p 0.020), n 0.9174 (p 0.309), p 0.8960 (p 0.146)
+      ending  phrases   0.7941   nulls: a 0.5636 (p 0.016), s 0.6138 (p 0.020), n 0.7021 (p 0.198), p 0.6424 (p 0.080)
+    same page other line: 9 pairs
+      whole   positions 0.5556   nulls: a 0.3223 (p 0.006), s 0.3901 (p 0.034), n 0.3628 (p 0.020), p 0.3305 (p 0.008)
+      whole   phrases   0.0000   nulls: a 0.0087 (p 1.000), s 0.0120 (p 1.000), n 0.0180 (p 1.000), p 0.0107 (p 1.000)
+    same quire other page: 14 pairs
+      whole   positions 0.4643   nulls: a 0.3744 (p 0.060), s 0.4185 (p 0.263), n 0.4257 (p 0.257), p 0.3887 (p 0.138)
+      whole   phrases   0.0714   nulls: a 0.0389 (p 0.451), s 0.0169 (p 0.206), n 0.0114 (p 0.160), p 0.0424 (p 0.501)
+    other quires: 20 pairs
+      whole   positions 0.2625   nulls: a 0.2481 (p 0.413), s 0.2424 (p 0.359), n 0.2921 (p 0.806), p 0.2656 (p 0.603)
+      whole   phrases   0.0000   nulls: a 0.0052 (p 1.000), s 0.0004 (p 1.000), n 0.0012 (p 1.000), p 0.0074 (p 1.000)
+
+UNIT B hand 2, stem N4: 10843 words, 46 pages
+  runs of 2: 4304 places, 842 runs on two pages or more; left out as fixed 74 runs (1308 pairs); movable a 0.91, s 0.33, n 0.32, p 0.86
+    other pages: 35818 pairs
+      whole   positions 0.2803   nulls: a 0.2577 (p 0.002), s 0.2777 (p 0.072), n 0.2748 (p 0.002), p 0.2601 (p 0.002)
+      whole   phrases   0.0879   nulls: a 0.0731 (p 0.002), s 0.0858 (p 0.066), n 0.0841 (p 0.014), p 0.0756 (p 0.002)
+      prefix  positions 0.6750   nulls: a 0.6329 (p 0.002), s 0.6761 (p 0.649), n 0.6588 (p 0.002), p 0.6339 (p 0.002)
+      prefix  phrases   0.4735   nulls: a 0.4084 (p 0.002), s 0.4738 (p 0.493), n 0.4480 (p 0.002), p 0.4123 (p 0.002)
+      e       positions 0.5769   nulls: a 0.5675 (p 0.018), s 0.5744 (p 0.128), n 0.5793 (p 0.932), p 0.5715 (p 0.110)
+      e       phrases   0.3473   nulls: a 0.3372 (p 0.034), s 0.3459 (p 0.297), n 0.3482 (p 0.669), p 0.3412 (p 0.116)
+      ending  positions 0.6025   nulls: a 0.5890 (p 0.002), s 0.5959 (p 0.008), n 0.6033 (p 0.673), p 0.5938 (p 0.040)
+      ending  phrases   0.3772   nulls: a 0.3487 (p 0.002), s 0.3631 (p 0.002), n 0.3717 (p 0.062), p 0.3546 (p 0.002)
+    same page other line: 1877 pairs
+      whole   positions 0.3348   nulls: a 0.3097 (p 0.002), s 0.3318 (p 0.214), n 0.3285 (p 0.034), p 0.3140 (p 0.006)
+      whole   phrases   0.1263   nulls: a 0.1057 (p 0.004), s 0.1239 (p 0.325), n 0.1210 (p 0.150), p 0.1102 (p 0.018)
+    same quire other page: 25148 pairs
+      whole   positions 0.2950   nulls: a 0.2704 (p 0.002), s 0.2917 (p 0.068), n 0.2882 (p 0.002), p 0.2725 (p 0.002)
+      whole   phrases   0.0969   nulls: a 0.0817 (p 0.002), s 0.0936 (p 0.028), n 0.0919 (p 0.010), p 0.0841 (p 0.002)
+    other quires: 10670 pairs
+      whole   positions 0.2456   nulls: a 0.2276 (p 0.002), s 0.2449 (p 0.323), n 0.2433 (p 0.086), p 0.2310 (p 0.006)
+      whole   phrases   0.0666   nulls: a 0.0526 (p 0.002), s 0.0674 (p 0.750), n 0.0655 (p 0.232), p 0.0555 (p 0.002)
+  runs of 3: 873 places, 296 runs on two pages or more; left out as fixed 7 runs (16 pairs); movable a 0.97, s 0.54, n 0.53, p 0.95
+    other pages: 1344 pairs
+      whole   positions 0.2986   nulls: a 0.2607 (p 0.002), s 0.2832 (p 0.016), n 0.2877 (p 0.080), p 0.2624 (p 0.002)
+      whole   phrases   0.0476   nulls: a 0.0254 (p 0.002), s 0.0351 (p 0.010), n 0.0352 (p 0.008), p 0.0267 (p 0.002)
+      prefix  positions 0.6962   nulls: a 0.6351 (p 0.002), s 0.6870 (p 0.228), n 0.6734 (p 0.060), p 0.6320 (p 0.004)
+      prefix  phrases   0.3832   nulls: a 0.2796 (p 0.002), s 0.3639 (p 0.112), n 0.3348 (p 0.016), p 0.2820 (p 0.002)
+      e       positions 0.5702   nulls: a 0.5568 (p 0.114), s 0.5534 (p 0.026), n 0.5722 (p 0.609), p 0.5644 (p 0.303)
+      e       phrases   0.2061   nulls: a 0.1936 (p 0.146), s 0.2000 (p 0.281), n 0.2087 (p 0.611), p 0.1995 (p 0.295)
+      ending  positions 0.6104   nulls: a 0.5937 (p 0.098), s 0.5987 (p 0.116), n 0.6134 (p 0.617), p 0.6021 (p 0.269)
+      ending  phrases   0.2887   nulls: a 0.2129 (p 0.002), s 0.2318 (p 0.002), n 0.2490 (p 0.008), p 0.2214 (p 0.002)
+    same page other line: 91 pairs
+      whole   positions 0.4139   nulls: a 0.3068 (p 0.002), s 0.3524 (p 0.006), n 0.3432 (p 0.006), p 0.3171 (p 0.002)
+      whole   phrases   0.0879   nulls: a 0.0371 (p 0.024), s 0.0589 (p 0.098), n 0.0523 (p 0.066), p 0.0386 (p 0.012)
+    same quire other page: 1099 pairs
+      whole   positions 0.3048   nulls: a 0.2645 (p 0.002), s 0.2897 (p 0.040), n 0.2898 (p 0.044), p 0.2647 (p 0.002)
+      whole   phrases   0.0519   nulls: a 0.0255 (p 0.002), s 0.0353 (p 0.006), n 0.0358 (p 0.004), p 0.0271 (p 0.002)
+    other quires: 245 pairs
+      whole   positions 0.2707   nulls: a 0.2433 (p 0.044), s 0.2541 (p 0.080), n 0.2783 (p 0.776), p 0.2520 (p 0.134)
+      whole   phrases   0.0286   nulls: a 0.0250 (p 0.401), s 0.0343 (p 0.972), n 0.0325 (p 0.884), p 0.0248 (p 0.405)
+  runs of 4: 70 places, 27 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 0.99, s 0.76, n 0.74, p 0.97
+    other pages: 79 pairs
+      whole   positions 0.2373   nulls: a 0.1954 (p 0.080), s 0.2274 (p 0.345), n 0.2411 (p 0.577), p 0.2029 (p 0.094)
+      whole   phrases   0.0127   nulls: a 0.0041 (p 0.277), s 0.0059 (p 0.383), n 0.0026 (p 0.178), p 0.0053 (p 0.343)
+      prefix  positions 0.6108   nulls: a 0.5408 (p 0.098), s 0.6155 (p 0.553), n 0.6044 (p 0.463), p 0.5493 (p 0.112)
+      prefix  phrases   0.2785   nulls: a 0.1221 (p 0.012), s 0.2188 (p 0.104), n 0.1758 (p 0.020), p 0.1392 (p 0.004)
+      e       positions 0.4842   nulls: a 0.4773 (p 0.419), s 0.4785 (p 0.405), n 0.4869 (p 0.567), p 0.4955 (p 0.627)
+      e       phrases   0.1013   nulls: a 0.0676 (p 0.154), s 0.0882 (p 0.383), n 0.0893 (p 0.373), p 0.0773 (p 0.248)
+      ending  positions 0.5063   nulls: a 0.5704 (p 0.978), s 0.5392 (p 0.876), n 0.5751 (p 0.994), p 0.5845 (p 0.984)
+      ending  phrases   0.2152   nulls: a 0.1094 (p 0.022), s 0.1142 (p 0.016), n 0.1616 (p 0.190), p 0.1207 (p 0.044)
+    same page other line: 7 pairs
+      whole   positions 0.6071   nulls: a 0.2154 (p 0.002), s 0.3058 (p 0.008), n 0.2841 (p 0.004), p 0.2386 (p 0.002)
+      whole   phrases   0.0000   nulls: a 0.0034 (p 1.000), s 0.0074 (p 1.000), n 0.0077 (p 1.000), p 0.0063 (p 1.000)
+    same quire other page: 66 pairs
+      whole   positions 0.2424   nulls: a 0.1993 (p 0.094), s 0.2386 (p 0.455), n 0.2461 (p 0.575), p 0.2051 (p 0.104)
+      whole   phrases   0.0152   nulls: a 0.0048 (p 0.269), s 0.0058 (p 0.319), n 0.0030 (p 0.170), p 0.0062 (p 0.335)
+    other quires: 13 pairs
+      whole   positions 0.2115   nulls: a 0.1757 (p 0.261), s 0.1706 (p 0.230), n 0.2157 (p 0.625), p 0.1921 (p 0.377)
+      whole   phrases   0.0000   nulls: a 0.0008 (p 1.000), s 0.0062 (p 1.000), n 0.0006 (p 1.000), p 0.0011 (p 1.000)
+
+UNIT B hand 2, stem N3: 10843 words, 46 pages
+  runs of 2: 3841 places, 878 runs on two pages or more; left out as fixed 75 runs (1309 pairs); movable a 0.91, s 0.27, n 0.26, p 0.86
+    other pages: 18165 pairs
+      whole   positions 0.4036   nulls: a 0.3789 (p 0.002), s 0.4037 (p 0.519), n 0.3985 (p 0.006), p 0.3836 (p 0.002)
+      whole   phrases   0.1732   nulls: a 0.1523 (p 0.002), s 0.1751 (p 0.796), n 0.1701 (p 0.076), p 0.1573 (p 0.002)
+      prefix  positions 0.6855   nulls: a 0.6395 (p 0.002), s 0.6873 (p 0.772), n 0.6728 (p 0.002), p 0.6459 (p 0.002)
+      prefix  phrases   0.4874   nulls: a 0.4167 (p 0.002), s 0.4883 (p 0.611), n 0.4655 (p 0.002), p 0.4254 (p 0.002)
+      e       positions 0.6263   nulls: a 0.6193 (p 0.088), s 0.6241 (p 0.124), n 0.6274 (p 0.790), p 0.6217 (p 0.186)
+      e       phrases   0.4102   nulls: a 0.4038 (p 0.142), s 0.4093 (p 0.375), n 0.4115 (p 0.699), p 0.4055 (p 0.196)
+      ending  positions 0.8214   nulls: a 0.8031 (p 0.004), s 0.8141 (p 0.006), n 0.8230 (p 0.776), p 0.8102 (p 0.056)
+      ending  phrases   0.6787   nulls: a 0.6479 (p 0.006), s 0.6676 (p 0.012), n 0.6797 (p 0.575), p 0.6594 (p 0.044)
+    same page other line: 1019 pairs
+      whole   positions 0.4622   nulls: a 0.4427 (p 0.040), s 0.4658 (p 0.838), n 0.4587 (p 0.255), p 0.4504 (p 0.132)
+      whole   phrases   0.2326   nulls: a 0.2065 (p 0.016), s 0.2367 (p 0.752), n 0.2291 (p 0.335), p 0.2127 (p 0.058)
+    same quire other page: 12187 pairs
+      whole   positions 0.4370   nulls: a 0.4075 (p 0.002), s 0.4371 (p 0.531), n 0.4306 (p 0.004), p 0.4122 (p 0.002)
+      whole   phrases   0.1999   nulls: a 0.1780 (p 0.002), s 0.2017 (p 0.750), n 0.1955 (p 0.078), p 0.1830 (p 0.002)
+    other quires: 5978 pairs
+      whole   positions 0.3356   nulls: a 0.3205 (p 0.022), s 0.3354 (p 0.473), n 0.3331 (p 0.172), p 0.3253 (p 0.070)
+      whole   phrases   0.1189   nulls: a 0.1000 (p 0.002), s 0.1208 (p 0.818), n 0.1183 (p 0.413), p 0.1048 (p 0.008)
+  runs of 3: 480 places, 180 runs on two pages or more; left out as fixed 7 runs (16 pairs); movable a 0.97, s 0.47, n 0.47, p 0.94
+    other pages: 501 pairs
+      whole   positions 0.4291   nulls: a 0.3669 (p 0.004), s 0.3992 (p 0.006), n 0.4149 (p 0.118), p 0.3720 (p 0.002)
+      whole   phrases   0.1277   nulls: a 0.0693 (p 0.002), s 0.1098 (p 0.058), n 0.1049 (p 0.030), p 0.0715 (p 0.002)
+      prefix  positions 0.7013   nulls: a 0.6241 (p 0.002), s 0.6823 (p 0.102), n 0.6799 (p 0.086), p 0.6251 (p 0.002)
+      prefix  phrases   0.3832   nulls: a 0.2689 (p 0.002), s 0.3695 (p 0.251), n 0.3330 (p 0.020), p 0.2701 (p 0.002)
+      e       positions 0.6267   nulls: a 0.5816 (p 0.010), s 0.5943 (p 0.008), n 0.6182 (p 0.236), p 0.5920 (p 0.028)
+      e       phrases   0.2914   nulls: a 0.2378 (p 0.006), s 0.2670 (p 0.060), n 0.2735 (p 0.122), p 0.2422 (p 0.018)
+      ending  positions 0.8749   nulls: a 0.8175 (p 0.002), s 0.8342 (p 0.004), n 0.8560 (p 0.020), p 0.8353 (p 0.020)
+      ending  phrases   0.6906   nulls: a 0.5565 (p 0.002), s 0.5910 (p 0.002), n 0.6359 (p 0.016), p 0.5946 (p 0.028)
+    same page other line: 47 pairs
+      whole   positions 0.5674   nulls: a 0.4225 (p 0.002), s 0.4864 (p 0.008), n 0.4743 (p 0.008), p 0.4376 (p 0.006)
+      whole   phrases   0.1702   nulls: a 0.0912 (p 0.046), s 0.1242 (p 0.164), n 0.1090 (p 0.066), p 0.0907 (p 0.052)
+    same quire other page: 373 pairs
+      whole   positions 0.4647   nulls: a 0.3897 (p 0.002), s 0.4339 (p 0.014), n 0.4419 (p 0.042), p 0.3958 (p 0.002)
+      whole   phrases   0.1528   nulls: a 0.0790 (p 0.002), s 0.1291 (p 0.058), n 0.1209 (p 0.012), p 0.0823 (p 0.002)
+    other quires: 128 pairs
+      whole   positions 0.3255   nulls: a 0.3004 (p 0.158), s 0.2979 (p 0.056), n 0.3361 (p 0.743), p 0.3025 (p 0.174)
+      whole   phrases   0.0547   nulls: a 0.0410 (p 0.230), s 0.0536 (p 0.607), n 0.0580 (p 0.725), p 0.0402 (p 0.200)
+  runs of 4: 29 places, 9 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 0.98, s 0.69, n 0.66, p 0.97
+    other pages: 19 pairs
+      whole   positions 0.4211   nulls: a 0.3258 (p 0.022), s 0.3573 (p 0.118), n 0.3824 (p 0.180), p 0.3425 (p 0.088)
+      whole   phrases   0.0526   nulls: a 0.0262 (p 0.449), s 0.0106 (p 0.184), n 0.0067 (p 0.126), p 0.0283 (p 0.443)
+      prefix  positions 0.6711   nulls: a 0.5448 (p 0.044), s 0.5925 (p 0.112), n 0.6440 (p 0.371), p 0.5537 (p 0.058)
+      prefix  phrases   0.3158   nulls: a 0.1158 (p 0.018), s 0.2019 (p 0.118), n 0.1914 (p 0.110), p 0.1360 (p 0.026)
+      e       positions 0.6316   nulls: a 0.5242 (p 0.050), s 0.5752 (p 0.160), n 0.5942 (p 0.210), p 0.5583 (p 0.114)
+      e       phrases   0.1579   nulls: a 0.1097 (p 0.313), s 0.1776 (p 0.776), n 0.1624 (p 0.707), p 0.1227 (p 0.403)
+      ending  positions 0.9737   nulls: a 0.8543 (p 0.010), s 0.8861 (p 0.012), n 0.9349 (p 0.194), p 0.8979 (p 0.072)
+      ending  phrases   0.8947   nulls: a 0.5237 (p 0.010), s 0.5835 (p 0.012), n 0.7395 (p 0.194), p 0.6409 (p 0.078)
+    same page other line: 7 pairs
+      whole   positions 0.6071   nulls: a 0.3150 (p 0.004), s 0.4079 (p 0.026), n 0.3614 (p 0.018), p 0.3643 (p 0.012)
+      whole   phrases   0.0000   nulls: a 0.0103 (p 1.000), s 0.0214 (p 1.000), n 0.0166 (p 1.000), p 0.0177 (p 1.000)
+    same quire other page: 12 pairs
+      whole   positions 0.4792   nulls: a 0.3897 (p 0.094), s 0.4385 (p 0.301), n 0.4318 (p 0.232), p 0.4063 (p 0.154)
+      whole   phrases   0.0833   nulls: a 0.0413 (p 0.449), s 0.0168 (p 0.184), n 0.0093 (p 0.110), p 0.0447 (p 0.441)
+    other quires: 7 pairs
+      whole   positions 0.3214   nulls: a 0.2164 (p 0.120), s 0.2180 (p 0.124), n 0.2978 (p 0.493), p 0.2331 (p 0.176)
+      whole   phrases   0.0000   nulls: a 0.0003 (p 1.000), s 0.0000 (p 1.000), n 0.0023 (p 1.000), p 0.0003 (p 1.000)
+
+UNIT B hand 3, stem N4: 10967 words, 28 pages
+  runs of 2: 3518 places, 822 runs on two pages or more; left out as fixed 65 runs (742 pairs); movable a 0.92, s 0.31, n 0.30, p 0.88
+    other pages: 24933 pairs
+      whole   positions 0.2144   nulls: a 0.1853 (p 0.002), s 0.2107 (p 0.032), n 0.2079 (p 0.002), p 0.1881 (p 0.002)
+      whole   phrases   0.0516   nulls: a 0.0388 (p 0.002), s 0.0503 (p 0.144), n 0.0481 (p 0.010), p 0.0403 (p 0.002)
+      prefix  positions 0.6059   nulls: a 0.5417 (p 0.002), s 0.6011 (p 0.082), n 0.5883 (p 0.002), p 0.5469 (p 0.002)
+      prefix  phrases   0.3721   nulls: a 0.2895 (p 0.002), s 0.3708 (p 0.413), n 0.3495 (p 0.006), p 0.2964 (p 0.002)
+      e       positions 0.6034   nulls: a 0.5650 (p 0.002), s 0.5918 (p 0.010), n 0.6016 (p 0.313), p 0.5702 (p 0.002)
+      e       phrases   0.3675   nulls: a 0.3276 (p 0.004), s 0.3508 (p 0.002), n 0.3639 (p 0.279), p 0.3325 (p 0.004)
+      ending  positions 0.5396   nulls: a 0.5338 (p 0.042), s 0.5395 (p 0.431), n 0.5375 (p 0.038), p 0.5334 (p 0.022)
+      ending  phrases   0.3009   nulls: a 0.2874 (p 0.004), s 0.2962 (p 0.032), n 0.2940 (p 0.004), p 0.2870 (p 0.002)
+    same page other line: 2212 pairs
+      whole   positions 0.2631   nulls: a 0.2150 (p 0.002), s 0.2635 (p 0.539), n 0.2517 (p 0.012), p 0.2191 (p 0.002)
+      whole   phrases   0.0741   nulls: a 0.0501 (p 0.002), s 0.0789 (p 0.870), n 0.0696 (p 0.168), p 0.0521 (p 0.002)
+    same quire other page: 23396 pairs
+      whole   positions 0.2171   nulls: a 0.1870 (p 0.002), s 0.2133 (p 0.028), n 0.2104 (p 0.002), p 0.1899 (p 0.002)
+      whole   phrases   0.0523   nulls: a 0.0391 (p 0.002), s 0.0510 (p 0.170), n 0.0488 (p 0.010), p 0.0406 (p 0.002)
+    other quires: 1537 pairs
+      whole   positions 0.1724   nulls: a 0.1589 (p 0.114), s 0.1718 (p 0.437), n 0.1699 (p 0.250), p 0.1604 (p 0.126)
+      whole   phrases   0.0403   nulls: a 0.0338 (p 0.114), s 0.0389 (p 0.275), n 0.0381 (p 0.192), p 0.0346 (p 0.134)
+  runs of 3: 576 places, 193 runs on two pages or more; left out as fixed 5 runs (5 pairs); movable a 0.97, s 0.57, n 0.56, p 0.96
+    other pages: 992 pairs
+      whole   positions 0.2238   nulls: a 0.1778 (p 0.002), s 0.2122 (p 0.090), n 0.2057 (p 0.016), p 0.1811 (p 0.002)
+      whole   phrases   0.0212   nulls: a 0.0090 (p 0.004), s 0.0167 (p 0.092), n 0.0155 (p 0.032), p 0.0098 (p 0.002)
+      prefix  positions 0.6354   nulls: a 0.5395 (p 0.002), s 0.6256 (p 0.279), n 0.5900 (p 0.008), p 0.5482 (p 0.002)
+      prefix  phrases   0.2651   nulls: a 0.1603 (p 0.002), s 0.2604 (p 0.389), n 0.2164 (p 0.012), p 0.1698 (p 0.002)
+      e       positions 0.6048   nulls: a 0.5509 (p 0.032), s 0.5867 (p 0.156), n 0.6027 (p 0.441), p 0.5583 (p 0.022)
+      e       phrases   0.2379   nulls: a 0.1750 (p 0.020), s 0.2089 (p 0.078), n 0.2278 (p 0.317), p 0.1805 (p 0.014)
+      ending  positions 0.5470   nulls: a 0.5263 (p 0.036), s 0.5369 (p 0.132), n 0.5337 (p 0.044), p 0.5256 (p 0.018)
+      ending  phrases   0.1663   nulls: a 0.1515 (p 0.112), s 0.1655 (p 0.467), n 0.1647 (p 0.431), p 0.1501 (p 0.080)
+    same page other line: 123 pairs
+      whole   positions 0.2683   nulls: a 0.2003 (p 0.004), s 0.2647 (p 0.431), n 0.2502 (p 0.180), p 0.2035 (p 0.008)
+      whole   phrases   0.0244   nulls: a 0.0106 (p 0.126), s 0.0306 (p 0.812), n 0.0265 (p 0.768), p 0.0112 (p 0.170)
+    same quire other page: 961 pairs
+      whole   positions 0.2248   nulls: a 0.1793 (p 0.002), s 0.2128 (p 0.092), n 0.2068 (p 0.016), p 0.1827 (p 0.002)
+      whole   phrases   0.0219   nulls: a 0.0092 (p 0.004), s 0.0169 (p 0.076), n 0.0160 (p 0.030), p 0.0100 (p 0.002)
+    other quires: 31 pairs
+      whole   positions 0.1935   nulls: a 0.1310 (p 0.066), s 0.1916 (p 0.531), n 0.1736 (p 0.307), p 0.1329 (p 0.058)
+      whole   phrases   0.0000   nulls: a 0.0020 (p 1.000), s 0.0106 (p 1.000), n 0.0009 (p 1.000), p 0.0019 (p 1.000)
+  runs of 4: 60 places, 19 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 1.00, s 0.80, n 0.79, p 0.99
+    other pages: 50 pairs
+      whole   positions 0.2050   nulls: a 0.1558 (p 0.050), s 0.1727 (p 0.142), n 0.1612 (p 0.026), p 0.1567 (p 0.056)
+      whole   phrases   0.0000   nulls: a 0.0008 (p 1.000), s 0.0004 (p 1.000), n 0.0000 (p 1.000), p 0.0009 (p 1.000)
+      prefix  positions 0.6400   nulls: a 0.5156 (p 0.012), s 0.5991 (p 0.162), n 0.5743 (p 0.064), p 0.5139 (p 0.004)
+      prefix  phrases   0.2800   nulls: a 0.0673 (p 0.002), s 0.1367 (p 0.024), n 0.1138 (p 0.010), p 0.0711 (p 0.002)
+      e       positions 0.6200   nulls: a 0.5374 (p 0.082), s 0.5596 (p 0.104), n 0.5497 (p 0.058), p 0.5430 (p 0.072)
+      e       phrases   0.1800   nulls: a 0.0848 (p 0.050), s 0.1021 (p 0.058), n 0.0933 (p 0.036), p 0.0890 (p 0.066)
+      ending  positions 0.5100   nulls: a 0.5077 (p 0.473), s 0.4981 (p 0.409), n 0.4930 (p 0.311), p 0.5108 (p 0.545)
+      ending  phrases   0.0400   nulls: a 0.0695 (p 0.856), s 0.0703 (p 0.860), n 0.0734 (p 0.912), p 0.0693 (p 0.880)
+    same page other line: 10 pairs
+      whole   positions 0.3000   nulls: a 0.1675 (p 0.028), s 0.2487 (p 0.253), n 0.2634 (p 0.349), p 0.1660 (p 0.036)
+      whole   phrases   0.0000   nulls: a 0.0002 (p 1.000), s 0.0024 (p 1.000), n 0.0038 (p 1.000), p 0.0012 (p 1.000)
+    same quire other page: 50 pairs
+      whole   positions 0.2050   nulls: a 0.1558 (p 0.050), s 0.1727 (p 0.142), n 0.1612 (p 0.026), p 0.1567 (p 0.056)
+      whole   phrases   0.0000   nulls: a 0.0008 (p 1.000), s 0.0004 (p 1.000), n 0.0000 (p 1.000), p 0.0009 (p 1.000)
+    other quires: 0 pairs
+      whole   positions nan   nulls: a nan (p nan), s nan (p nan), n nan (p nan), p nan (p nan)
+      whole   phrases   nan   nulls: a nan (p nan), s nan (p nan), n nan (p nan), p nan (p nan)
+
+UNIT B hand 3, stem N3: 10967 words, 28 pages
+  runs of 2: 3074 places, 807 runs on two pages or more; left out as fixed 65 runs (742 pairs); movable a 0.92, s 0.26, n 0.25, p 0.88
+    other pages: 9352 pairs
+      whole   positions 0.3684   nulls: a 0.3292 (p 0.002), s 0.3684 (p 0.513), n 0.3630 (p 0.008), p 0.3374 (p 0.002)
+      whole   phrases   0.1375   nulls: a 0.1092 (p 0.002), s 0.1368 (p 0.411), n 0.1317 (p 0.034), p 0.1142 (p 0.002)
+      prefix  positions 0.6264   nulls: a 0.5676 (p 0.002), s 0.6243 (p 0.152), n 0.6118 (p 0.002), p 0.5780 (p 0.002)
+      prefix  phrases   0.3982   nulls: a 0.3185 (p 0.002), s 0.3982 (p 0.509), n 0.3781 (p 0.002), p 0.3300 (p 0.002)
+      e       positions 0.6676   nulls: a 0.6480 (p 0.010), s 0.6684 (p 0.621), n 0.6703 (p 0.868), p 0.6523 (p 0.020)
+      e       phrases   0.4571   nulls: a 0.4325 (p 0.008), s 0.4537 (p 0.220), n 0.4564 (p 0.429), p 0.4370 (p 0.018)
+      ending  positions 0.8536   nulls: a 0.8326 (p 0.002), s 0.8519 (p 0.146), n 0.8541 (p 0.667), p 0.8411 (p 0.016)
+      ending  phrases   0.7275   nulls: a 0.6943 (p 0.002), s 0.7241 (p 0.110), n 0.7272 (p 0.435), p 0.7084 (p 0.024)
+    same page other line: 873 pairs
+      whole   positions 0.4290   nulls: a 0.3747 (p 0.002), s 0.4356 (p 0.916), n 0.4233 (p 0.164), p 0.3827 (p 0.002)
+      whole   phrases   0.1879   nulls: a 0.1401 (p 0.002), s 0.2009 (p 0.956), n 0.1889 (p 0.587), p 0.1458 (p 0.002)
+    same quire other page: 8649 pairs
+      whole   positions 0.3755   nulls: a 0.3342 (p 0.002), s 0.3753 (p 0.465), n 0.3697 (p 0.006), p 0.3426 (p 0.002)
+      whole   phrases   0.1415   nulls: a 0.1115 (p 0.002), s 0.1409 (p 0.437), n 0.1355 (p 0.034), p 0.1167 (p 0.002)
+    other quires: 703 pairs
+      whole   positions 0.2817   nulls: a 0.2684 (p 0.188), s 0.2840 (p 0.868), n 0.2814 (p 0.495), p 0.2744 (p 0.331)
+      whole   phrases   0.0882   nulls: a 0.0811 (p 0.279), s 0.0860 (p 0.361), n 0.0853 (p 0.303), p 0.0832 (p 0.351)
+  runs of 3: 301 places, 110 runs on two pages or more; left out as fixed 5 runs (5 pairs); movable a 0.97, s 0.47, n 0.47, p 0.95
+    other pages: 192 pairs
+      whole   positions 0.4149   nulls: a 0.3582 (p 0.012), s 0.4271 (p 0.860), n 0.4282 (p 0.846), p 0.3708 (p 0.020)
+      whole   phrases   0.1094   nulls: a 0.0576 (p 0.002), s 0.1011 (p 0.303), n 0.0786 (p 0.022), p 0.0650 (p 0.014)
+      prefix  positions 0.6788   nulls: a 0.5947 (p 0.002), s 0.6792 (p 0.551), n 0.6686 (p 0.240), p 0.6092 (p 0.004)
+      prefix  phrases   0.3698   nulls: a 0.2214 (p 0.002), s 0.3415 (p 0.116), n 0.3260 (p 0.046), p 0.2406 (p 0.002)
+      e       positions 0.6562   nulls: a 0.6344 (p 0.162), s 0.6648 (p 0.731), n 0.6930 (p 0.994), p 0.6408 (p 0.250)
+      e       phrases   0.3125   nulls: a 0.2666 (p 0.086), s 0.3064 (p 0.425), n 0.3209 (p 0.701), p 0.2718 (p 0.134)
+      ending  positions 0.9132   nulls: a 0.8829 (p 0.012), s 0.9105 (p 0.409), n 0.9089 (p 0.271), p 0.8901 (p 0.040)
+      ending  phrases   0.7812   nulls: a 0.6975 (p 0.008), s 0.7636 (p 0.228), n 0.7643 (p 0.076), p 0.7163 (p 0.026)
+    same page other line: 34 pairs
+      whole   positions 0.4608   nulls: a 0.3825 (p 0.046), s 0.4453 (p 0.383), n 0.4550 (p 0.479), p 0.3887 (p 0.062)
+      whole   phrases   0.0882   nulls: a 0.0542 (p 0.273), s 0.1005 (p 0.739), n 0.0963 (p 0.752), p 0.0560 (p 0.283)
+    same quire other page: 181 pairs
+      whole   positions 0.4217   nulls: a 0.3681 (p 0.014), s 0.4353 (p 0.868), n 0.4373 (p 0.876), p 0.3803 (p 0.024)
+      whole   phrases   0.1160   nulls: a 0.0608 (p 0.002), s 0.1054 (p 0.248), n 0.0832 (p 0.020), p 0.0686 (p 0.014)
+    other quires: 11 pairs
+      whole   positions 0.3030   nulls: a 0.1961 (p 0.132), s 0.2908 (p 0.517), n 0.2789 (p 0.411), p 0.2136 (p 0.178)
+      whole   phrases   0.0000   nulls: a 0.0058 (p 1.000), s 0.0309 (p 1.000), n 0.0025 (p 1.000), p 0.0060 (p 1.000)
+  runs of 4: 8 places, 2 runs on two pages or more; left out as fixed 0 runs (0 pairs); movable a 1.00, s 0.78, n 0.84, p 0.97
+    other pages: 2 pairs
+      whole   positions 0.3750   nulls: a 0.2450 (p 0.289), s 0.3285 (p 0.539), n 0.3638 (p 0.641), p 0.2570 (p 0.327)
+      whole   phrases   0.0000   nulls: a 0.0030 (p 1.000), s 0.0000 (p 1.000), n 0.0000 (p 1.000), p 0.0060 (p 1.000)
+      prefix  positions 0.7500   nulls: a 0.5082 (p 0.132), s 0.6375 (p 0.367), n 0.6438 (p 0.379), p 0.5250 (p 0.152)
+      prefix  phrases   0.5000   nulls: a 0.0540 (p 0.106), s 0.1490 (p 0.275), n 0.1340 (p 0.269), p 0.0720 (p 0.140)
+      e       positions 0.6250   nulls: a 0.4800 (p 0.315), s 0.4500 (p 0.194), n 0.6302 (p 0.665), p 0.4945 (p 0.331)
+      e       phrases   0.0000   nulls: a 0.0500 (p 1.000), s 0.0000 (p 1.000), n 0.1340 (p 1.000), p 0.0560 (p 1.000)
+      ending  positions 1.0000   nulls: a 0.9792 (p 0.846), s 1.0000 (p 1.000), n 1.0000 (p 1.000), p 0.9825 (p 0.860)
+      ending  phrases   1.0000   nulls: a 0.9170 (p 0.846), s 1.0000 (p 1.000), n 1.0000 (p 1.000), p 0.9300 (p 0.860)
+    same page other line: 2 pairs
+      whole   positions 0.3750   nulls: a 0.3332 (p 0.547), s 0.3262 (p 0.557), n 0.3767 (p 0.683), p 0.2527 (p 0.289)
+      whole   phrases   0.0000   nulls: a 0.0030 (p 1.000), s 0.0000 (p 1.000), n 0.0300 (p 1.000), p 0.0000 (p 1.000)
+    same quire other page: 2 pairs
+      whole   positions 0.3750   nulls: a 0.2450 (p 0.289), s 0.3285 (p 0.539), n 0.3638 (p 0.641), p 0.2570 (p 0.327)
+      whole   phrases   0.0000   nulls: a 0.0030 (p 1.000), s 0.0000 (p 1.000), n 0.0000 (p 1.000), p 0.0060 (p 1.000)
+    other quires: 0 pairs
+      whole   positions nan   nulls: a nan (p nan), s nan (p nan), n nan (p nan), p nan (p nan)
+      whole   phrases   nan   nulls: a nan (p nan), s nan (p nan), n nan (p nan), p nan (p nan)
+
+==============================================================================================================
+CONTROL TABLE (repeated_stem_runs): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts       L3 pairs other pagesL3 other pages whole positionsL3 other pages whole positions mean a                  L3 p both       L2 pairs other pagesL2 other pages whole positions                  L2 p both
+  H1 uniform                      20           1344 [1344 1344]     0.1290 [0.1248 0.1369]     0.1301 [0.1286 0.1315]     0.6393 [0.2488 0.9751]        35822 [35821 35822]     0.1236 [0.1220 0.1250]     0.4602 [0.0448 0.9801]
+  H1 drawn                        20           1344 [1343 1344]     0.2483 [0.2376 0.2798]     0.2484 [0.2391 0.2598]     0.6468 [0.1343 0.9552]        35814 [35807 35818]     0.2492 [0.2432 0.2616]     0.6592 [0.1990 0.9801]
+  H1 line state                   20           1344 [1343 1344]     0.2553 [0.2388 0.2703]     0.2515 [0.2429 0.2565]     0.4403 [0.0299 0.9453]        35814 [35810 35818]     0.2495 [0.2422 0.2586]     0.6642 [0.1443 0.9552]
+  H2 chunk                        20          308 [88.000 1551]     0.9007 [0.8229 0.9406]     0.5408 [0.4158 0.5925]     0.0050 [0.0050 0.1592]           4474 [3175 8396]     0.5090 [0.4051 0.6902]     0.0050 [0.0050 0.0050]
+  mix chunk                       20          308 [88.000 1551]     0.5856 [0.4924 0.6710]     0.4902 [0.3702 0.5563]     0.0995 [0.0050 0.8905]           4480 [3183 8406]     0.3772 [0.3098 0.4981]     0.0323 [0.0050 0.7264]
+  H2 word                         20          335 [35.000 2008]     0.8049 [0.5787 0.9469]     0.5551 [0.3976 0.8156]     0.0050 [0.0050 0.1095]         11258 [1827 66128]     0.4966 [0.3450 0.8105]     0.0075 [0.0050 0.6617]
+  mix word                        20          335 [35.000 2008]     0.5507 [0.4000 0.7326]     0.4966 [0.3413 0.6745]     0.2985 [0.0100 0.9851]         11256 [1827 66125]     0.3769 [0.3168 0.5110]     0.4602 [0.0100 0.9453]
+  H2 chunk at 100 pairs           20           100 [88.000 100]     0.8867 [0.7967 0.9800]     0.5433 [0.4442 0.6926]     0.0075 [0.0050 0.6716]                          -                          -                          -
+  H2 chunk at 50 pairs            20     50.000 [50.000 50.000]     0.8900 [0.7933 0.9533]     0.5665 [0.4405 0.6749]     0.0597 [0.0050 0.6418]                          -                          -                          -
+  H2 chunk at 25 pairs            20     25.000 [25.000 25.000]     0.9067 [0.8000 0.9867]     0.5510 [0.4519 0.7017]      0.2040 [0.0249 1.000]                          -                          -                          -
+  H2 chunk at 10 pairs            20     10.000 [10.000 10.000]     0.9000 [0.6000 0.9667]     0.5540 [0.4320 0.6943]       1.000 [0.0498 1.000]                          -                          -                          -
+  copied 3 at 0.02                20           1344 [1343 1344]     0.2569 [0.2445 0.2807]     0.2506 [0.2411 0.2616]     0.1791 [0.0199 0.7711]        35813 [35804 35818]     0.2495 [0.2432 0.2633]     0.6219 [0.0299 0.9254]
+  copied 3 at 0.05                20           1344 [1343 1344]     0.2761 [0.2545 0.2964]     0.2517 [0.2408 0.2610]     0.0274 [0.0100 0.2985]        35813 [35804 35818]     0.2514 [0.2417 0.2623]     0.6244 [0.0199 0.9502]
+  copied 3 at 0.1                 20           1344 [1343 1344]     0.2890 [0.2703 0.3251]     0.2512 [0.2416 0.2612]     0.0050 [0.0050 0.0149]        35813 [35804 35818]     0.2536 [0.2428 0.2653]     0.4328 [0.0249 0.8408]
+  copied 3 at 0.2                 20           1344 [1343 1344]     0.3247 [0.3018 0.3495]     0.2526 [0.2463 0.2651]     0.0050 [0.0050 0.0050]        35813 [35804 35818]     0.2567 [0.2442 0.2735]     0.2886 [0.0050 0.9950]
+  copied 2 at 0.02                20           1344 [1343 1344]     0.2521 [0.2365 0.2750]     0.2517 [0.2419 0.2628]     0.5423 [0.0498 0.9701]        35812 [35804 35818]     0.2514 [0.2434 0.2656]     0.6045 [0.0199 0.9851]
+  copied 2 at 0.05                20           1344 [1343 1344]     0.2553 [0.2360 0.2780]     0.2501 [0.2440 0.2582]      0.3682 [0.0498 1.000]        35813 [35804 35817]     0.2531 [0.2440 0.2626]     0.4627 [0.0398 0.9005]
+  copied 2 at 0.1                 20           1344 [1343 1344]     0.2596 [0.2427 0.2867]     0.2506 [0.2448 0.2634]     0.3259 [0.0100 0.8557]        35812 [35804 35817]     0.2582 [0.2468 0.2678]     0.1592 [0.0100 0.8955]
+  copied 2 at 0.2                 20           1344 [1343 1344]     0.2646 [0.2438 0.2870]     0.2519 [0.2424 0.2672]     0.2239 [0.0398 0.7811]        35812 [35804 35817]     0.2627 [0.2535 0.2741]     0.0647 [0.0050 0.8657]
+  B hands 2 and 3 N4               1                       4552                     0.2354                     0.2029                     0.0279                     119116                     0.2310                     0.0080
+  B hands 2 and 3 N3 (beside)      1                       1192                     0.4055                     0.3540                     0.0639                      50018                     0.3735                     0.3353
+  B hand 2 N4 (beside)             1                       1344                     0.2986                     0.2607                     0.0160                      35818                     0.2803                     0.0719
+  B hand 2 N3 (beside)             1                        501                     0.4291                     0.3669                     0.0060                      18165                     0.4036                     0.5190
+  B hand 3 N4 (beside)             1                        992                     0.2238                     0.1778                     0.0898                      24933                     0.2144                     0.0319
+  B hand 3 N3 (beside)             1                        192                     0.4149                     0.3582                     0.8603                       9352                     0.3684                     0.5130
+
+CHECKS (fixed in the registration)
+  H2 seen, runs of 2 L2 p both <= 0.01 over H2 chunk (at least 0.9): 20 of 20 satisfy it  -> pass
+  H1 silent, runs of 3 L3 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+  H1 silent, runs of 2 L2 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+
+VERDICT (rule: L3 p both <= 0.01 per unit)
+  B hands 2 and 3 N4   value +0.02794  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8, registered 2026-12-04T08:31:42Z; 386 rows, 376 s
+GATE power: planted H2 chunk seen in 16 of 20 at runs of 3, 20 of 20 at runs of 2
+GATE B hands 2 and 3 N4, runs of 2, 119116 pairs of places on different pages: positions 0.2310, null a 0.2091 (p 0.002), null s 0.2282 (p 0.008); beside null n 0.2268 (p 0.002), null p 0.2115 (p 0.002)
+  smaller excess over nulls a and s: B hand 2 N4 +0.0025, B hand 3 N4 +0.0036, B hands 2 and 3 N3 +0.0005
+  beside, the other length: runs of 3, 4552 pairs of places on different pages: positions 0.2354, null a 0.2029 (p 0.002), null s 0.2268 (p 0.028); beside null n 0.2275 (p 0.028), null p 0.2059 (p 0.002)
+GATE: H2: THE ADJUSTMENTS COME BACK WITH THE STEMS

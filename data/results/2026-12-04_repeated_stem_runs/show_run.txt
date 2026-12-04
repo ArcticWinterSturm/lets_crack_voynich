@@ -1,0 +1,253 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+THE 10 MOST FREQUENT REPEATED RUNS OF 3 STEMS, language B (all hands, 23179 words), stem N4; runs on two pages or more, runs all of single-adjustment stems left out. Adjustment = prefix/runs of e/ending.
+
+1. stems `k y` | `k y` | `k y`: 54 places on 21 pages; 48 different ways written, the most frequent qokedy qokedy qokedy 3 times; over 1358 pairs of places on different pages the same adjustment at 0.123 of the positions, the whole run the same at 0.004 of the pairs
+   f31r.10    word  3 of 8   okedy        okedy        qokedy       |  o/1/dy       o/1/dy       qo/1/dy     
+   f31r.10    word  4 of 8   okedy        qokedy       qokeedy      |  o/1/dy       qo/1/dy      qo/2/dy     
+   f41r.10    word  5 of 8   ykedy        qokeedy      qokedy       |  y/1/dy       qo/2/dy      qo/1/dy     
+   f75r.13    word  2 of 8   keedy        qokedy       qokedy       |  -/2/dy       qo/1/dy      qo/1/dy     
+   f75r.13    word  3 of 8   qokedy       qokedy       qokedy       |  qo/1/dy      qo/1/dy      qo/1/dy     
+   f75r.13    word  4 of 8   qokedy       qokedy       qokedy       |  qo/1/dy      qo/1/dy      qo/1/dy     
+   f75r.36    word  2 of 7   keedy        qokeedy      qokey        |  -/2/dy       qo/2/dy      qo/1/y      
+   f75r.38    word  1 of 6   qokeedy      qokeedy      qokedy       |  qo/2/dy      qo/2/dy      qo/1/dy     
+   f75r.38    word  2 of 6   qokeedy      qokedy       qokedy       |  qo/2/dy      qo/1/dy      qo/1/dy     
+   f75r.38    word  3 of 6   qokedy       qokedy       qokeedy      |  qo/1/dy      qo/1/dy      qo/2/dy     
+   f76r.52    word  2 of 9   qokedy       qokeedy      qokedy       |  qo/1/dy      qo/2/dy      qo/1/dy     
+   f77r.21    word  3 of 8   qokeedy      qokedy       qokeey       |  qo/2/dy      qo/1/dy      qo/2/y      
+   f77r.42    word  3 of 8   qokeedy      qokeedy      qokeey       |  qo/2/dy      qo/2/dy      qo/2/y      
+   f78r.24    word  1 of 5   qokeedy      kedy         qokeey       |  qo/2/dy      -/1/dy       qo/2/y      
+   f78r.24    word  2 of 5   kedy         qokeey       qokedy       |  -/1/dy       qo/2/y       qo/1/dy     
+   f79v.14    word  1 of 8   qokeey       qokedy       okeey        |  qo/2/y       qo/1/dy      o/2/y       
+   f79v.19    word  5 of 10  qokedy       qokedy       qokedy       |  qo/1/dy      qo/1/dy      qo/1/dy     
+   f81v.11    word  2 of 11  qokeey       okeey        oky          |  qo/2/y       o/2/y        o/-/y       
+   f81v.11    word  3 of 11  okeey        oky          ykeey        |  o/2/y        o/-/y        y/2/y       
+   f81v.11    word  4 of 11  oky          ykeey        qoky         |  o/-/y        y/2/y        qo/-/y      
+   f81v.11    word  5 of 11  ykeey        qoky         oky          |  y/2/y        qo/-/y       o/-/y       
+   f83r.30    word  2 of 5   okeedy       qokeedy      qoky         |  o/2/dy       qo/2/dy      qo/-/y      
+   f84r.15    word  4 of 12  qokedy       qokeedy      qokedy       |  qo/1/dy      qo/2/dy      qo/1/dy     
+   f84r.22    word  6 of 13  qokedy       qokeedy      qokeedy      |  qo/1/dy      qo/2/dy      qo/2/dy     
+   f84v.7     word  3 of 7   kedy         okedy        qoky         |  -/1/dy       o/1/dy       qo/-/y      
+   f84v.8     word  1 of 6   qokedy       okedy        qokeedy      |  qo/1/dy      o/1/dy       qo/2/dy     
+   f84v.8     word  2 of 6   okedy        qokeedy      okeedy       |  o/1/dy       qo/2/dy      o/2/dy      
+   f84v.14    word  6 of 13  okedy        okedy        qokedy       |  o/1/dy       o/1/dy       qo/1/dy     
+   f103r.4    word  2 of 9   qokedy       okedy        qokeey       |  qo/1/dy      o/1/dy       qo/2/y      
+   f103r.4    word  3 of 9   okedy        qokeey       okey         |  o/1/dy       qo/2/y       o/1/y       
+   f103r.17   word  3 of 10  qokey        keedy        qokeey       |  qo/1/y       -/2/dy       qo/2/y      
+   f103r.36   word  3 of 8   okeedy       qokeedy      qokeey       |  o/2/dy       qo/2/dy      qo/2/y      
+   f104v.44   word  5 of 8   okeeey       qokeeey      okeey        |  o/3/y        qo/3/y       o/2/y       
+   f104v.44   word  6 of 8   qokeeey      okeey        okeey        |  qo/3/y       o/2/y        o/2/y       
+   f106v.43   word  2 of 12  okeey        qokeedy      okeey        |  o/2/y        qo/2/dy      o/2/y       
+   f107v.47   word  5 of 11  qokey        qokey        qokeey       |  qo/1/y       qo/1/y       qo/2/y      
+   f108r.6    word  4 of 13  qokeey       qokeey       qokeedy      |  qo/2/y       qo/2/y       qo/2/dy     
+   f108r.42   word  1 of 10  okeey        qokeey       qokeedy      |  o/2/y        qo/2/y       qo/2/dy     
+   f108r.42   word  2 of 10  qokeey       qokeedy      qokeey       |  qo/2/y       qo/2/dy      qo/2/y      
+   f108r.48   word  9 of 12  qokedy       qokeedy      qokeedy      |  qo/1/dy      qo/2/dy      qo/2/dy     
+   f108v.8    word  4 of 10  qokeedy      okeedy       okeedy       |  qo/2/dy      o/2/dy       o/2/dy      
+   f108v.13   word  3 of 11  qokeey       qokeedy      qokeey       |  qo/2/y       qo/2/dy      qo/2/y      
+   f108v.40   word  3 of 10  qokeedy      qokeedy      qokeedy      |  qo/2/dy      qo/2/dy      qo/2/dy     
+   f108v.42   word  6 of 10  qokeedy      okeedy       qokey        |  qo/2/dy      o/2/dy       qo/1/y      
+   f108v.42   word  7 of 10  okeedy       qokey        qokeedy      |  o/2/dy       qo/1/y       qo/2/dy     
+   f108v.45   word  6 of 11  qokeedy      qokeedy      qokey        |  qo/2/dy      qo/2/dy      qo/1/y      
+   f111r.20   word  8 of 14  okeedy       qokeedy      okeey        |  o/2/dy       qo/2/dy      o/2/y       
+   f111v.9    word  8 of 12  okeey        qokeey       qokey        |  o/2/y        qo/2/y       qo/1/y      
+   f112r.19   word  9 of 12  qokey        qokeey       qoky         |  qo/1/y       qo/2/y       qo/-/y      
+   f112r.37   word  4 of 10  okedy        okeey        okeedy       |  o/1/dy       o/2/y        o/2/dy      
+   f112v.4    word  5 of 9   qokeedy      okeey        qokeedy      |  qo/2/dy      o/2/y        qo/2/dy     
+   f112v.4    word  6 of 9   okeey        qokeedy      qoky         |  o/2/y        qo/2/dy      qo/-/y      
+   f112v.28   word  7 of 11  ykeey        qokeeey      ykeey        |  y/2/y        qo/3/y       y/2/y       
+   f112v.33   word  3 of 10  okeedy       qokedy       qokeedy      |  o/2/dy       qo/1/dy      qo/2/dy     
+
+2. stems `ch y` | `k y` | `k y`: 24 places on 16 pages; 20 different ways written, the most frequent chedy qokeey qokeey 3 times; over 264 pairs of places on different pages the same adjustment at 0.197 of the positions, the whole run the same at 0.019 of the pairs
+   f75v.10    word  2 of 12  chedy        ky           okedy        |  -/1/dy       -/-/y        o/1/dy      
+   f77r.22    word  8 of 10  cheey        okedy        qoky         |  -/2/y        o/1/dy       qo/-/y      
+   f78v.13    word  2 of 8   chedy        qokedy       qokey        |  -/1/dy       qo/1/dy      qo/1/y      
+   f82r.17    word  3 of 8   chedy        qokeeey      qokedy       |  -/1/dy       qo/3/y       qo/1/dy     
+   f82v.8     word  4 of 10  chedy        qokey        qokedy       |  -/1/dy       qo/1/y       qo/1/dy     
+   f82v.21    word  2 of 10  chey         qokeeey      qoky         |  -/1/y        qo/3/y       qo/-/y      
+   f103r.4    word  1 of 9   ychedy       qokedy       okedy        |  y/1/dy       qo/1/dy      o/1/dy      
+   f103r.36   word  2 of 8   chedy        okeedy       qokeedy      |  -/1/dy       o/2/dy       qo/2/dy     
+   f103r.50   word  6 of 11  chey         qokeey       okeey        |  -/1/y        qo/2/y       o/2/y       
+   f103r.53   word  6 of 10  chedy        qokeey       qokeey       |  -/1/dy       qo/2/y       qo/2/y      
+   f103v.4    word  2 of 8   cheey        qokeey       okeey        |  -/2/y        qo/2/y       o/2/y       
+   f104v.44   word  4 of 8   chey         okeeey       qokeeey      |  -/1/y        o/3/y        qo/3/y      
+   f105r.8    word  6 of 11  chey         qokeedy      qokedy       |  -/1/y        qo/2/dy      qo/1/dy     
+   f106v.43   word  1 of 12  chedy        okeey        qokeedy      |  -/1/dy       o/2/y        qo/2/dy     
+   f108r.50   word  4 of 10  chdy         qokey        okedy        |  -/-/dy       qo/1/y       o/1/dy      
+   f108v.35   word  6 of 10  chey         qokeey       qokeedy      |  -/1/y        qo/2/y       qo/2/dy     
+   f108v.38   word  4 of 10  chey         qokeedy      qokedy       |  -/1/y        qo/2/dy      qo/1/dy     
+   f108v.46   word  8 of 11  chedy        qokeey       qokeey       |  -/1/dy       qo/2/y       qo/2/y      
+   f111r.8    word  5 of 12  cheedy       qokeey       qokedy       |  -/2/dy       qo/2/y       qo/1/dy     
+   f111v.5    word  6 of 12  chedy        qokeey       qokeedy      |  -/1/dy       qo/2/y       qo/2/dy     
+   f111v.38   word  8 of 11  chedy        qokeey       okeedy       |  -/1/dy       qo/2/y       o/2/dy      
+   f112v.16   word  6 of 9   chedy        qokeey       qokeey       |  -/1/dy       qo/2/y       qo/2/y      
+   f112v.18   word  4 of 10  chey         qokeedy      qokeeey      |  -/1/y        qo/2/dy      qo/3/y      
+   f116r.17   word  2 of 8   chey         qokeey       okeey        |  -/1/y        qo/2/y       o/2/y       
+
+3. stems `t y` | `k y` | `k y`: 20 places on 13 pages; 19 different ways written, the most frequent otedy qokedy qokedy 2 times; over 180 pairs of places on different pages the same adjustment at 0.189 of the positions, the whole run the same at 0.006 of the pairs
+   f26r.8     word  8 of 10  ytedy        qokeedy      qokedy       |  y/1/dy       qo/2/dy      qo/1/dy     
+   f77r.42    word  2 of 8   qotedy       qokeedy      qokeedy      |  qo/1/dy      qo/2/dy      qo/2/dy     
+   f78r.7     word  2 of 9   otedy        qokedy       qokedy       |  o/1/dy       qo/1/dy      qo/1/dy     
+   f83r.20    word  2 of 9   qoteedy      qokeey       qokedy       |  qo/2/dy      qo/2/y       qo/1/dy     
+   f84r.17    word  6 of 13  qotedy       qokeedy      qokeey       |  qo/1/dy      qo/2/dy      qo/2/y      
+   f84v.14    word  5 of 13  otedy        okedy        okedy        |  o/1/dy       o/1/dy       o/1/dy      
+   f105r.3    word  9 of 12  otedy        qokeedy      qokeey       |  o/1/dy       qo/2/dy      qo/2/y      
+   f107v.48   word  1 of 10  oteedy       qokey        qokeedy      |  o/2/dy       qo/1/y       qo/2/dy     
+   f108r.31   word  7 of 10  otedy        qokedy       qokedy       |  o/1/dy       qo/1/dy      qo/1/dy     
+   f108r.48   word  8 of 12  otedy        qokedy       qokeedy      |  o/1/dy       qo/1/dy      qo/2/dy     
+   f108v.8    word  3 of 10  oteedy       qokeedy      okeedy       |  o/2/dy       qo/2/dy      o/2/dy      
+   f108v.33   word  7 of 12  oteey        qokedy       qokeedy      |  o/2/y        qo/1/dy      qo/2/dy     
+   f108v.40   word  6 of 10  qotey        qokeey       qokeey       |  qo/1/y       qo/2/y       qo/2/y      
+   f111r.18   word  7 of 12  teey         qokeedy      qokeedy      |  -/2/y        qo/2/dy      qo/2/dy     
+   f111r.20   word  7 of 14  teedy        okeedy       qokeedy      |  -/2/dy       o/2/dy       qo/2/dy     
+   f111r.38   word  8 of 12  otedy        qokeedy      key          |  o/1/dy       qo/2/dy      -/1/y       
+   f112r.6    word  2 of 6   oteedy       okeey        qokeedy      |  o/2/dy       o/2/y        qo/2/dy     
+   f112r.11   word  5 of 8   otey         qokeey       qokedy       |  o/1/y        qo/2/y       qo/1/dy     
+   f112r.15   word  4 of 8   otedy        qokeedy      okedy        |  o/1/dy       qo/2/dy      o/1/dy      
+   f112v.4    word  4 of 9   oteey        qokeedy      okeey        |  o/2/y        qo/2/dy      o/2/y       
+
+4. stems `sh y` | `k y` | `k y`: 20 places on 14 pages; 17 different ways written, the most frequent shedy qokedy qokeedy 3 times; over 183 pairs of places on different pages the same adjustment at 0.197 of the positions, the whole run the same at 0.016 of the pairs
+   f75r.39    word  1 of 6   yshedy       qokeedy      qokeedy      |  y/1/dy       qo/2/dy      qo/2/dy     
+   f75v.47    word  6 of 11  shedy        qokedy       qokeedy      |  -/1/dy       qo/1/dy      qo/2/dy     
+   f76r.3     word  1 of 13  yshey        qokeey       qokey        |  y/1/y        qo/2/y       qo/1/y      
+   f76v.8     word  4 of 11  sheedy       qokeedy      okeedy       |  -/2/dy       qo/2/dy      o/2/dy      
+   f77r.21    word  2 of 8   shedy        qokeedy      qokedy       |  -/1/dy       qo/2/dy      qo/1/dy     
+   f78v.7     word  5 of 9   shedy        qokeedy      qokedy       |  -/1/dy       qo/2/dy      qo/1/dy     
+   f79v.19    word  4 of 10  shey         qokedy       qokedy       |  -/1/y        qo/1/dy      qo/1/dy     
+   f80v.24    word  1 of 10  yshedy       qokeey       qokey        |  y/1/dy       qo/2/y       qo/1/y      
+   f81v.11    word  1 of 11  yshey        qokeey       okeey        |  y/1/y        qo/2/y       o/2/y       
+   f81v.18    word  6 of 10  shedy        qokedy       qokedy       |  -/1/dy       qo/1/dy      qo/1/dy     
+   f84r.15    word  3 of 12  shedy        qokedy       qokeedy      |  -/1/dy       qo/1/dy      qo/2/dy     
+   f84r.22    word  5 of 13  shedy        qokedy       qokeedy      |  -/1/dy       qo/1/dy      qo/2/dy     
+   f84v.16    word  6 of 13  shey         qokedy       qokey        |  -/1/y        qo/1/dy      qo/1/y      
+   f84v.33    word  1 of 8   shedy        qokey        qokedy       |  -/1/dy       qo/1/y       qo/1/dy     
+   f103r.17   word  2 of 10  shey         qokey        keedy        |  -/1/y        qo/1/y       -/2/dy      
+   f103r.46   word  6 of 11  shedy        qokeey       qokeey       |  -/1/dy       qo/2/y       qo/2/y      
+   f103v.3    word  9 of 12  shdy         okeedy       qokeey       |  -/-/dy       o/2/dy       qo/2/y      
+   f103v.12   word  3 of 13  shedy        okeedy       qokeey       |  -/1/dy       o/2/dy       qo/2/y      
+   f103v.35   word  2 of 10  shey         ykeey        okeey        |  -/1/y        y/2/y        o/2/y       
+   f116r.25   word  3 of 13  shedy        qokeey       qokeedy      |  -/1/dy       qo/2/y       qo/2/dy     
+
+5. stems `k y` | `ch y` | `k y`: 17 places on 12 pages; 17 different ways written, the most frequent keedy chy kedy 1 times; over 128 pairs of places on different pages the same adjustment at 0.161 of the positions, the whole run the same at 0.000 of the pairs
+   f34v.7     word  4 of 13  keedy        chy          kedy         |  -/2/dy       -/-/y        -/1/dy      
+   f41r.7     word  7 of 9   qokedy       chedy        qokedy       |  qo/1/dy      -/1/dy       qo/1/dy     
+   f43v.3     word  6 of 12  oky          chdy         okedy        |  o/-/y        -/-/dy       o/1/dy      
+   f46v.5     word  3 of 13  qokedy       chdy         okedy        |  qo/1/dy      -/-/dy       o/1/dy      
+   f76v.20    word  7 of 11  qokeedy      cheedy       qokeedy      |  qo/2/dy      -/2/dy       qo/2/dy     
+   f79v.33    word  8 of 12  qoky         chey         okeey        |  qo/-/y       -/1/y        o/2/y       
+   f84v.35    word  7 of 10  okeedy       chedy        okedy        |  o/2/dy       -/1/dy       o/1/dy      
+   f103r.8    word  2 of 13  okey         chedy        okey         |  o/1/y        -/1/dy       o/1/y       
+   f103r.53   word  5 of 10  qokeey       chedy        qokeey       |  qo/2/y       -/1/dy       qo/2/y      
+   f107r.9    word  5 of 11  okeey        chedy        okeedy       |  o/2/y        -/1/dy       o/2/dy      
+   f108v.35   word  5 of 10  qokeedy      chey         qokeey       |  qo/2/dy      -/1/y        qo/2/y      
+   f108v.38   word  3 of 10  qokeedy      chey         qokeedy      |  qo/2/dy      -/1/y        qo/2/dy     
+   f108v.50   word 10 of 12  okeey        chey         qokey        |  o/2/y        -/1/y        qo/1/y      
+   f108v.52   word  4 of 11  qokeedy      chedy        qokeey       |  qo/2/dy      -/1/dy       qo/2/y      
+   f111v.5    word  5 of 12  qokedy       chedy        qokeey       |  qo/1/dy      -/1/dy       qo/2/y      
+   f111v.41   word  7 of 11  okedy        chedy        qokeey       |  o/1/dy       -/1/dy       qo/2/y      
+   f112v.16   word  5 of 9   qokey        chedy        qokeey       |  qo/1/y       -/1/dy       qo/2/y      
+
+6. stems `k y` | `k y` | `ch y`: 17 places on 12 pages; 16 different ways written, the most frequent qokeedy qokeedy chedy 2 times; over 127 pairs of places on different pages the same adjustment at 0.255 of the positions, the whole run the same at 0.008 of the pairs
+   f31r.7     word  5 of 8   qokedy       ykeedy       chedy        |  qo/1/dy      y/2/dy       -/1/dy      
+   f76r.19    word  3 of 11  qokeey       qokeey       chedy        |  qo/2/y       qo/2/y       -/1/dy      
+   f76v.5     word  7 of 11  kedy         okedy        chedy        |  -/1/dy       o/1/dy       -/1/dy      
+   f77r.21    word  4 of 8   qokedy       qokeey       chedy        |  qo/1/dy      qo/2/y       -/1/dy      
+   f82v.18    word  1 of 10  ykeedy       qokeedy      chedy        |  y/2/dy       qo/2/dy      -/1/dy      
+   f83r.25    word  3 of 6   qokeey       qokedy       chedy        |  qo/2/y       qo/1/dy      -/1/dy      
+   f84r.15    word  5 of 12  qokeedy      qokedy       chedy        |  qo/2/dy      qo/1/dy      -/1/dy      
+   f84r.22    word  7 of 13  qokeedy      qokeedy      chedy        |  qo/2/dy      qo/2/dy      -/1/dy      
+   f84r.31    word  9 of 12  qokedy       qoky         chedy        |  qo/1/dy      qo/-/y       -/1/dy      
+   f84r.36    word  9 of 14  okedy        qoky         chedy        |  o/1/dy       qo/-/y       -/1/dy      
+   f84v.33    word  2 of 8   qokey        qokedy       chey         |  qo/1/y       qo/1/dy      -/1/y       
+   f95r1.8    word  4 of 9   qokeedy      qoky         chey         |  qo/2/dy      qo/-/y       -/1/y       
+   f108r.45   word  6 of 11  okeey        qokedy       chedy        |  o/2/y        qo/1/dy      -/1/dy      
+   f108v.33   word  8 of 12  qokedy       qokeedy      cheedy       |  qo/1/dy      qo/2/dy      -/2/dy      
+   f108v.38   word  2 of 10  qokeedy      qokeedy      chey         |  qo/2/dy      qo/2/dy      -/1/y       
+   f108v.52   word  3 of 11  qokeedy      qokeedy      chedy        |  qo/2/dy      qo/2/dy      -/1/dy      
+   f116r.24   word  8 of 11  okey         kedy         chey         |  o/1/y        -/1/dy       -/1/y       
+
+7. stems `o l` | `sh y` | `k y`: 15 places on 11 pages; 10 different ways written, the most frequent ol shedy qokedy 5 times; over 101 pairs of places on different pages the same adjustment at 0.541 of the positions, the whole run the same at 0.109 of the pairs
+   f75v.41    word  8 of 15  ol           shey         qoky         |  -/-/-        -/1/y        qo/-/y      
+   f75v.47    word  5 of 11  ol           shedy        qokedy       |  -/-/-        -/1/dy       qo/1/dy     
+   f76r.56    word  2 of 6   ol           shedy        qokeey       |  -/-/-        -/1/dy       qo/2/y      
+   f77v.9     word  8 of 11  ol           sheedy       qokedy       |  -/-/-        -/2/dy       qo/1/dy     
+   f77v.30    word  2 of 9   ol           sheey        qokedy       |  -/-/-        -/2/y        qo/1/dy     
+   f78v.23    word  6 of 9   ol           shedy        qokedy       |  -/-/-        -/1/dy       qo/1/dy     
+   f79v.9     word  2 of 6   ol           sheey        qokeedy      |  -/-/-        -/2/y        qo/2/dy     
+   f81r.12    word  3 of 6   ol           sheedy       qokeey       |  -/-/-        -/2/dy       qo/2/y      
+   f81r.18    word  3 of 6   ol           shedy        okeedy       |  -/-/-        -/1/dy       o/2/dy      
+   f81v.18    word  5 of 10  ol           shedy        qokedy       |  -/-/-        -/1/dy       qo/1/dy     
+   f84r.22    word  4 of 13  ol           shedy        qokedy       |  -/-/-        -/1/dy       qo/1/dy     
+   f84v.16    word 11 of 13  ol           shedy        qokedy       |  -/-/-        -/1/dy       qo/1/dy     
+   f84v.36    word  8 of 11  ol           shedy        qokeey       |  -/-/-        -/1/dy       qo/2/y      
+   f86v4.6    word  3 of 13  ol           sheey        qokey        |  -/-/-        -/2/y        qo/1/y      
+   f108r.22   word  6 of 12  ol           shedy        qokey        |  -/-/-        -/1/dy       qo/1/y      
+
+8. stems `k y` | `k y` | `t y`: 14 places on 10 pages; 14 different ways written, the most frequent qokedy qokeedy qoteey 1 times; over 84 pairs of places on different pages the same adjustment at 0.151 of the positions, the whole run the same at 0.000 of the pairs
+   f75r.42    word  2 of 6   qokedy       qokeedy      qoteey       |  qo/1/dy      qo/2/dy      qo/2/y      
+   f75r.44    word  3 of 12  okedy        qokedy       otedy        |  o/1/dy       qo/1/dy      o/1/dy      
+   f75v.45    word  8 of 12  qokeey       qokeey       otey         |  qo/2/y       qo/2/y       o/1/y       
+   f76v.11    word  5 of 10  qokeey       qokedy       oteedy       |  qo/2/y       qo/1/dy      o/2/dy      
+   f79v.30    word  4 of 9   okey         qokey        tedy         |  o/1/y        qo/1/y       -/1/dy      
+   f80v.24    word  2 of 10  qokeey       qokey        qoty         |  qo/2/y       qo/1/y       qo/-/y      
+   f103r.52   word  4 of 10  keedy        qokeey       qoty         |  -/2/dy       qo/2/y       qo/-/y      
+   f105r.8    word  7 of 11  qokeedy      qokedy       oteedy       |  qo/2/dy      qo/1/dy      o/2/dy      
+   f108v.35   word  7 of 10  qokeey       qokeedy      oteedy       |  qo/2/y       qo/2/dy      o/2/dy      
+   f108v.40   word  4 of 10  qokeedy      qokeedy      qotey        |  qo/2/dy      qo/2/dy      qo/1/y      
+   f108v.40   word  7 of 10  qokeey       qokeey       otedy        |  qo/2/y       qo/2/y       o/1/dy      
+   f108v.42   word  8 of 10  qokey        qokeedy      qoteedy      |  qo/1/y       qo/2/dy      qo/2/dy     
+   f111r.29   word 10 of 13  qokeedy      qokedy       qoteedy      |  qo/2/dy      qo/1/dy      qo/2/dy     
+   f115v.22   word  6 of 9   qokeedy      qokeedy      qotedy       |  qo/2/dy      qo/2/dy      qo/1/dy     
+
+9. stems `k y` | `t y` | `k y`: 13 places on 10 pages; 13 different ways written, the most frequent qokeedy oteedy qoky 1 times; over 74 pairs of places on different pages the same adjustment at 0.131 of the positions, the whole run the same at 0.000 of the pairs
+   f75r.41    word  2 of 7   qokeedy      oteedy       qoky         |  qo/2/dy      o/2/dy       qo/-/y      
+   f75v.45    word  9 of 12  qokeey       otey         qoky         |  qo/2/y       o/1/y        qo/-/y      
+   f76r.46    word  3 of 10  okedy        otedy        okedy        |  o/1/dy       o/1/dy       o/1/dy      
+   f76v.7     word  7 of 11  okeedy       otedy        qokedy       |  o/2/dy       o/1/dy       qo/1/dy     
+   f77r.42    word  1 of 8   qokeedy      qotedy       qokeedy      |  qo/2/dy      qo/1/dy      qo/2/dy     
+   f79v.12    word  3 of 8   qokedy       qoteedy      qokedy       |  qo/1/dy      qo/2/dy      qo/1/dy     
+   f79v.24    word  7 of 10  qokeey       oteey        qokeey       |  qo/2/y       o/2/y        qo/2/y      
+   f108r.46   word  4 of 11  qokey        otedy        okedy        |  qo/1/y       o/1/dy       o/1/dy      
+   f108v.8    word  2 of 10  okeedy       oteedy       qokeedy      |  o/2/dy       o/2/dy       qo/2/dy     
+   f108v.33   word  6 of 12  qokeedy      oteey        qokedy       |  qo/2/dy      o/2/y        qo/1/dy     
+   f108v.40   word  5 of 10  qokeedy      qotey        qokeey       |  qo/2/dy      qo/1/y       qo/2/y      
+   f111r.25   word  3 of 14  okeedy       oteeey       qokeey       |  o/2/dy       o/3/y        qo/2/y      
+   f112r.11   word  4 of 8   qokeey       otey         qokeey       |  qo/2/y       o/1/y        qo/2/y      
+
+10. stems `k ain` | `sh y` | `k ain`: 13 places on 10 pages; 13 different ways written, the most frequent okain shey qokaiin 1 times; over 74 pairs of places on different pages the same adjustment at 0.243 of the positions, the whole run the same at 0.000 of the pairs
+   f76r.45    word  5 of 13  okain        shey         qokaiin      |  o/-/ain      -/1/y        qo/-/aiin   
+   f77r.35    word  4 of 8   qokain       sheedy       qokaiin      |  qo/-/ain     -/2/dy       qo/-/aiin   
+   f80r.30    word  4 of 8   qokain       shedy        okaiin       |  qo/-/ain     -/1/dy       o/-/aiin    
+   f80v.6     word  4 of 9   kain         shedy        qokaiin      |  -/-/ain      -/1/dy       qo/-/aiin   
+   f80v.8     word  2 of 9   qokaiin      shedy        qokain       |  qo/-/aiin    -/1/dy       qo/-/ain    
+   f80v.12    word  2 of 9   kain         shey         qokain       |  -/-/ain      -/1/y        qo/-/ain    
+   f82v.30    word  4 of 10  qokain       shedy        qokaiin      |  qo/-/ain     -/1/dy       qo/-/aiin   
+   f83r.39    word  1 of 4   qokain       shey         kain         |  qo/-/ain     -/1/y        -/-/ain     
+   f95r1.2    word  4 of 12  qokaiin      shdy         qokaiin      |  qo/-/aiin    -/-/dy       qo/-/aiin   
+   f103r.20   word  3 of 7   qokaiin      shey         qokaiin      |  qo/-/aiin    -/1/y        qo/-/aiin   
+   f106r.25   word  5 of 11  qokaiin      shedy        okain        |  qo/-/aiin    -/1/dy       o/-/ain     
+   f111v.17   word  3 of 12  okaiin       sheey        qokain       |  o/-/aiin     -/2/y        qo/-/ain    
+   f111v.19   word  4 of 11  qokain       shey         qokain       |  qo/-/ain     -/1/y        qo/-/ain    
+
+THE 5 LONGEST RUNS OF STEMS OF THE BOOK THAT STAND IN TWO LINES OR MORE (all pages of paragraph text, 35050 words; stem N4; any length; a run inside a longer one already shown is left out)
+
+1. 5 stems: `k ain` | `sh y` | `k ain` | `ch y` | `k o l`; 2 places
+   f80v.12    word  2 of 9   kain         shey         qokain       chedy        qokol        |  -/-/ain      -/1/y        qo/-/ain     -/1/dy       qo/-/-      
+   f95r1.2    word  4 of 12  qokaiin      shdy         qokaiin      chdy         kol          |  qo/-/aiin    -/-/dy       qo/-/aiin    -/-/dy       -/-/-       
+
+2. 5 stems: `t y` | `k y` | `ch y` | `k y` | `k y`; 2 places
+   f111v.5    word  4 of 12  otedy        qokedy       chedy        qokeey       qokeedy      |  o/1/dy       qo/1/dy      -/1/dy       qo/2/y       qo/2/dy     
+   f112v.16   word  4 of 9   qoteedy      qokey        chedy        qokeey       qokeey       |  qo/2/dy      qo/1/y       -/1/dy       qo/2/y       qo/2/y      
+
+3. 5 stems: `sh y` | `k y` | `k y` | `k y` | `ch y`; 3 places
+   f77r.21    word  2 of 8   shedy        qokeedy      qokedy       qokeey       chedy        |  -/1/dy       qo/2/dy      qo/1/dy      qo/2/y       -/1/dy      
+   f84r.15    word  3 of 12  shedy        qokedy       qokeedy      qokedy       chedy        |  -/1/dy       qo/1/dy      qo/2/dy      qo/1/dy      -/1/dy      
+   f84r.22    word  5 of 13  shedy        qokedy       qokeedy      qokeedy      chedy        |  -/1/dy       qo/1/dy      qo/2/dy      qo/2/dy      -/1/dy      
+
+4. 5 stems: `ch y` | `k y` | `k y` | `k y` | `sh y`; 2 places
+   f103r.36   word  2 of 8   chedy        okeedy       qokeedy      qokeey       shdy         |  -/1/dy       o/2/dy       qo/2/dy      qo/2/y       -/-/dy      
+   f106v.43   word  1 of 12  chedy        okeey        qokeedy      okeey        sheey        |  -/1/dy       o/2/y        qo/2/dy      o/2/y        -/2/y       
+
+5. 5 stems: `ch y` | `k y` | `k y` | `k y` | `k y`; 2 places
+   f103r.4    word  1 of 9   ychedy       qokedy       okedy        qokeey       okey         |  y/1/dy       qo/1/dy      o/1/dy       qo/2/y       o/1/y       
+   f104v.44   word  4 of 8   chey         okeeey       qokeeey      okeey        okeey        |  -/1/y        o/3/y        qo/3/y       o/2/y        o/2/y       

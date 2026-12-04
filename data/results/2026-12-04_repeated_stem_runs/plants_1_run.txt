@@ -1,0 +1,154 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period), data/period/latin_torrella_imaginibus_astrologicis.txt d41efd07e5f8 (period), data/period/latin_trotula.txt 14120e32649f (period), data/period/latin_vita_caroli_iv.txt 97d04fd6079c (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: phrase_common.py sha256 a71323a57bbf7a072ff3dd639449f664fb3dfc68f69788fa32daa05379dbaaaa, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: repeated_stem_runs
+registered 2026-12-04T07:49:37Z before any measurement; rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "3f28a08b4bdc3e96a7ce6a2fbab24d3ef74394d5339bd45acd111d4d01e8219c",
+ "name": "repeated_stem_runs",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.",
+  "checks": [
+   {
+    "candidates": [
+     "H2 chunk"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H2 seen, runs of 2",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L3 p both <= 0.01",
+    "name": "H1 silent, runs of 3",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H1 silent, runs of 2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "L3 p both <= 0.01",
+  "power": null,
+  "prediction": "Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.",
+  "show": [
+   "L3 pairs other pages",
+   "L3 other pages whole positions",
+   "L3 other pages whole positions mean a",
+   "L3 p both",
+   "L2 pairs other pages",
+   "L2 other pages whole positions",
+   "L2 p both"
+  ]
+ },
+ "script": "phrase_runs.py",
+ "script sha256": "04305aec5ffa203a1d164f648e8249892ba27fbe2c97f9a5abee47d036444ff0",
+ "seed": 120404,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.
+changes of the tool after an earlier look (known before this run):
+  built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.
+
+PART plants-1
+PLANTS on the words, stems and shape of B hand 2: 10843 words; stem N4; 200 draws a null; seen = p both <= 0.01
+  H1 uniform             draw 0                                       L3: pairs 1344, positions 0.1295, null a 0.1293 (p 0.537), null s 0.1298 (p 0.582) | L2: pairs 35821, positions 0.1246, null a 0.1231 (p 0.045), null s 0.1239 (p 0.060)
+  H1 drawn               draw 0                                       L3: pairs 1344, positions 0.2468, null a 0.2461 (p 0.458), null s 0.2517 (p 0.746) | L2: pairs 35811, positions 0.2491, null a 0.2467 (p 0.274), null s 0.2474 (p 0.159)
+  H1 line state          draw 0                                       L3: pairs 1344, positions 0.2560, null a 0.2530 (p 0.388), null s 0.2611 (p 0.791) | L2: pairs 35815, positions 0.2557, null a 0.2513 (p 0.134), null s 0.2547 (p 0.294)
+  H1 uniform             draw 1                                       L3: pairs 1344, positions 0.1344, null a 0.1302 (p 0.144), null s 0.1328 (p 0.249) | L2: pairs 35822, positions 0.1250, null a 0.1236 (p 0.040), null s 0.1249 (p 0.353)
+  H1 drawn               draw 1                                       L3: pairs 1344, positions 0.2798, null a 0.2598 (p 0.020), null s 0.2820 (p 0.617) | L2: pairs 35810, positions 0.2616, null a 0.2573 (p 0.149), null s 0.2625 (p 0.706)
+  H1 line state          draw 1                                       L3: pairs 1343, positions 0.2703, null a 0.2565 (p 0.070), null s 0.2666 (p 0.294) | L2: pairs 35810, positions 0.2575, null a 0.2558 (p 0.303), null s 0.2580 (p 0.637)
+  H1 uniform             draw 2                                       L3: pairs 1344, positions 0.1312, null a 0.1299 (p 0.343), null s 0.1287 (p 0.209) | L2: pairs 35822, positions 0.1239, null a 0.1232 (p 0.249), null s 0.1239 (p 0.517)
+  H1 drawn               draw 2                                       L3: pairs 1344, positions 0.2475, null a 0.2391 (p 0.174), null s 0.2446 (p 0.368) | L2: pairs 35814, positions 0.2443, null a 0.2429 (p 0.358), null s 0.2429 (p 0.179)
+  H1 line state          draw 2                                       L3: pairs 1344, positions 0.2388, null a 0.2523 (p 0.945), null s 0.2438 (p 0.751) | L2: pairs 35817, positions 0.2481, null a 0.2518 (p 0.816), null s 0.2473 (p 0.303)
+  H1 uniform             draw 3                                       L3: pairs 1344, positions 0.1277, null a 0.1295 (p 0.701), null s 0.1299 (p 0.791) | L2: pairs 35822, positions 0.1231, null a 0.1233 (p 0.642), null s 0.1231 (p 0.592)
+  H1 drawn               draw 3                                       L3: pairs 1343, positions 0.2492, null a 0.2455 (p 0.338), null s 0.2461 (p 0.313) | L2: pairs 35816, positions 0.2435, null a 0.2435 (p 0.512), null s 0.2446 (p 0.756)
+  H1 line state          draw 3                                       L3: pairs 1344, positions 0.2562, null a 0.2543 (p 0.408), null s 0.2514 (p 0.279) | L2: pairs 35818, positions 0.2493, null a 0.2509 (p 0.672), null s 0.2501 (p 0.642)
+  H1 uniform             draw 4                                       L3: pairs 1344, positions 0.1270, null a 0.1303 (p 0.846), null s 0.1312 (p 0.925) | L2: pairs 35822, positions 0.1234, null a 0.1229 (p 0.239), null s 0.1232 (p 0.294)
+  H1 drawn               draw 4                                       L3: pairs 1344, positions 0.2406, null a 0.2441 (p 0.677), null s 0.2421 (p 0.587) | L2: pairs 35814, positions 0.2432, null a 0.2457 (p 0.756), null s 0.2428 (p 0.363)
+  H1 line state          draw 4                                       L3: pairs 1344, positions 0.2512, null a 0.2504 (p 0.463), null s 0.2503 (p 0.418) | L2: pairs 35818, positions 0.2519, null a 0.2527 (p 0.577), null s 0.2530 (p 0.736)
+  H1 uniform             draw 5                                       L3: pairs 1344, positions 0.1285, null a 0.1296 (p 0.637), null s 0.1286 (p 0.547) | L2: pairs 35822, positions 0.1235, null a 0.1228 (p 0.184), null s 0.1234 (p 0.408)
+  H1 drawn               draw 5                                       L3: pairs 1343, positions 0.2398, null a 0.2443 (p 0.731), null s 0.2377 (p 0.373) | L2: pairs 35816, positions 0.2458, null a 0.2446 (p 0.353), null s 0.2446 (p 0.194)
+  H1 line state          draw 5                                       L3: pairs 1343, positions 0.2658, null a 0.2473 (p 0.030), null s 0.2445 (p 0.005) | L2: pairs 35814, positions 0.2482, null a 0.2444 (p 0.149), null s 0.2474 (p 0.353)
+  H1 uniform             draw 6                                       L3: pairs 1344, positions 0.1270, null a 0.1286 (p 0.642), null s 0.1262 (p 0.413) | L2: pairs 35822, positions 0.1248, null a 0.1234 (p 0.050), null s 0.1244 (p 0.159)
+  H1 drawn               draw 6                                       L3: pairs 1344, positions 0.2604, null a 0.2592 (p 0.458), null s 0.2560 (p 0.269) | L2: pairs 35810, positions 0.2543, null a 0.2555 (p 0.612), null s 0.2540 (p 0.423)
+  H1 line state          draw 6                                       L3: pairs 1343, positions 0.2522, null a 0.2443 (p 0.204), null s 0.2446 (p 0.154) | L2: pairs 35816, positions 0.2455, null a 0.2429 (p 0.229), null s 0.2456 (p 0.542)
+  H1 uniform             draw 7                                       L3: pairs 1344, positions 0.1285, null a 0.1309 (p 0.776), null s 0.1263 (p 0.224) | L2: pairs 35822, positions 0.1230, null a 0.1236 (p 0.726), null s 0.1233 (p 0.861)
+  H1 drawn               draw 7                                       L3: pairs 1344, positions 0.2465, null a 0.2504 (p 0.682), null s 0.2562 (p 0.920) | L2: pairs 35812, positions 0.2540, null a 0.2507 (p 0.189), null s 0.2533 (p 0.303)
+  H1 line state          draw 7                                       L3: pairs 1343, positions 0.2579, null a 0.2496 (p 0.174), null s 0.2496 (p 0.100) | L2: pairs 35813, positions 0.2446, null a 0.2472 (p 0.801), null s 0.2428 (p 0.065)
+  H1 uniform             draw 8                                       L3: pairs 1344, positions 0.1305, null a 0.1293 (p 0.363), null s 0.1294 (p 0.343) | L2: pairs 35822, positions 0.1237, null a 0.1227 (p 0.139), null s 0.1233 (p 0.149)
+  H1 drawn               draw 8                                       L3: pairs 1344, positions 0.2376, null a 0.2501 (p 0.940), null s 0.2459 (p 0.935) | L2: pairs 35814, positions 0.2493, null a 0.2511 (p 0.687), null s 0.2494 (p 0.522)
+  H1 line state          draw 8                                       L3: pairs 1343, positions 0.2440, null a 0.2526 (p 0.871), null s 0.2494 (p 0.831) | L2: pairs 35813, positions 0.2477, null a 0.2537 (p 0.955), null s 0.2496 (p 0.910)
+  H1 uniform             draw 9                                       L3: pairs 1344, positions 0.1250, null a 0.1299 (p 0.915), null s 0.1281 (p 0.861) | L2: pairs 35822, positions 0.1232, null a 0.1228 (p 0.264), null s 0.1231 (p 0.368)
+  H1 drawn               draw 9                                       L3: pairs 1344, positions 0.2406, null a 0.2483 (p 0.811), null s 0.2465 (p 0.826) | L2: pairs 35814, positions 0.2446, null a 0.2473 (p 0.746), null s 0.2471 (p 0.925)
+  H1 line state          draw 9                                       L3: pairs 1343, positions 0.2601, null a 0.2522 (p 0.194), null s 0.2570 (p 0.333) | L2: pairs 35817, positions 0.2497, null a 0.2493 (p 0.453), null s 0.2498 (p 0.493)
+  H1 uniform             draw 10                                      L3: pairs 1344, positions 0.1248, null a 0.1308 (p 0.960), null s 0.1300 (p 0.975) | L2: pairs 35822, positions 0.1226, null a 0.1232 (p 0.806), null s 0.1234 (p 0.980)
+  H1 drawn               draw 10                                      L3: pairs 1343, positions 0.2460, null a 0.2489 (p 0.627), null s 0.2532 (p 0.905) | L2: pairs 35814, positions 0.2495, null a 0.2503 (p 0.572), null s 0.2515 (p 0.920)
+  H1 line state          draw 10                                      L3: pairs 1343, positions 0.2561, null a 0.2509 (p 0.284), null s 0.2606 (p 0.731) | L2: pairs 35810, positions 0.2553, null a 0.2529 (p 0.249), null s 0.2559 (p 0.592)
+  H1 uniform             draw 11                                      L3: pairs 1344, positions 0.1302, null a 0.1307 (p 0.577), null s 0.1289 (p 0.303) | L2: pairs 35821, positions 0.1239, null a 0.1231 (p 0.199), null s 0.1238 (p 0.378)
+  H1 drawn               draw 11                                      L3: pairs 1344, positions 0.2502, null a 0.2544 (p 0.687), null s 0.2512 (p 0.587) | L2: pairs 35815, positions 0.2467, null a 0.2551 (p 0.980), null s 0.2483 (p 0.876)
+  H1 line state          draw 11                                      L3: pairs 1343, positions 0.2427, null a 0.2429 (p 0.488), null s 0.2356 (p 0.124) | L2: pairs 35813, positions 0.2496, null a 0.2454 (p 0.124), null s 0.2477 (p 0.144)
+  H1 uniform             draw 12                                      L3: pairs 1344, positions 0.1305, null a 0.1299 (p 0.473), null s 0.1289 (p 0.289) | L2: pairs 35822, positions 0.1228, null a 0.1231 (p 0.607), null s 0.1226 (p 0.259)
+  H1 drawn               draw 12                                      L3: pairs 1343, positions 0.2556, null a 0.2481 (p 0.204), null s 0.2559 (p 0.498) | L2: pairs 35807, positions 0.2518, null a 0.2499 (p 0.303), null s 0.2522 (p 0.582)
+  H1 line state          draw 12                                      L3: pairs 1344, positions 0.2547, null a 0.2558 (p 0.532), null s 0.2538 (p 0.418) | L2: pairs 35818, positions 0.2506, null a 0.2522 (p 0.657), null s 0.2512 (p 0.627)
+  H1 uniform             draw 13                                      L3: pairs 1344, positions 0.1314, null a 0.1300 (p 0.363), null s 0.1284 (p 0.139) | L2: pairs 35822, positions 0.1246, null a 0.1234 (p 0.100), null s 0.1247 (p 0.607)
+  H1 drawn               draw 13                                      L3: pairs 1343, positions 0.2559, null a 0.2446 (p 0.109), null s 0.2508 (p 0.239) | L2: pairs 35814, positions 0.2502, null a 0.2471 (p 0.199), null s 0.2471 (p 0.050)
+  H1 line state          draw 13                                      L3: pairs 1344, positions 0.2644, null a 0.2521 (p 0.095), null s 0.2582 (p 0.174) | L2: pairs 35810, positions 0.2586, null a 0.2556 (p 0.179), null s 0.2585 (p 0.433)
+  H1 uniform             draw 14                                      L3: pairs 1344, positions 0.1300, null a 0.1304 (p 0.572), null s 0.1330 (p 0.866) | L2: pairs 35821, positions 0.1242, null a 0.1235 (p 0.184), null s 0.1247 (p 0.910)
+  H1 drawn               draw 14                                      L3: pairs 1344, positions 0.2490, null a 0.2534 (p 0.667), null s 0.2550 (p 0.786) | L2: pairs 35818, positions 0.2572, null a 0.2554 (p 0.299), null s 0.2595 (p 0.910)
+  H1 line state          draw 14                                      L3: pairs 1344, positions 0.2433, null a 0.2456 (p 0.627), null s 0.2476 (p 0.761) | L2: pairs 35818, positions 0.2460, null a 0.2464 (p 0.572), null s 0.2483 (p 0.920)
+  H1 uniform             draw 15                                      L3: pairs 1344, positions 0.1282, null a 0.1315 (p 0.831), null s 0.1316 (p 0.881) | L2: pairs 35822, positions 0.1225, null a 0.1233 (p 0.851), null s 0.1228 (p 0.856)
+  H1 drawn               draw 15                                      L3: pairs 1344, positions 0.2574, null a 0.2476 (p 0.134), null s 0.2466 (p 0.050) | L2: pairs 35816, positions 0.2462, null a 0.2473 (p 0.617), null s 0.2421 (p 0.005)
+  H1 line state          draw 15                                      L3: pairs 1344, positions 0.2458, null a 0.2563 (p 0.900), null s 0.2474 (p 0.592) | L2: pairs 35811, positions 0.2538, null a 0.2549 (p 0.587), null s 0.2545 (p 0.677)
+  H1 uniform             draw 16                                      L3: pairs 1344, positions 0.1262, null a 0.1295 (p 0.841), null s 0.1289 (p 0.821) | L2: pairs 35822, positions 0.1230, null a 0.1230 (p 0.512), null s 0.1227 (p 0.204)
+  H1 drawn               draw 16                                      L3: pairs 1344, positions 0.2378, null a 0.2532 (p 0.955), null s 0.2479 (p 0.945) | L2: pairs 35818, positions 0.2529, null a 0.2543 (p 0.632), null s 0.2530 (p 0.498)
+  H1 line state          draw 16                                      L3: pairs 1343, positions 0.2539, null a 0.2473 (p 0.259), null s 0.2510 (p 0.328) | L2: pairs 35813, positions 0.2539, null a 0.2490 (p 0.104), null s 0.2532 (p 0.318)
+  H1 uniform             draw 17                                      L3: pairs 1344, positions 0.1369, null a 0.1309 (p 0.060), null s 0.1358 (p 0.373) | L2: pairs 35822, positions 0.1247, null a 0.1233 (p 0.045), null s 0.1238 (p 0.015)
+  H1 drawn               draw 17                                      L3: pairs 1344, positions 0.2416, null a 0.2430 (p 0.597), null s 0.2360 (p 0.174) | L2: pairs 35812, positions 0.2432, null a 0.2450 (p 0.711), null s 0.2440 (p 0.697)
+  H1 line state          draw 17                                      L3: pairs 1343, positions 0.2507, null a 0.2498 (p 0.473), null s 0.2443 (p 0.149) | L2: pairs 35810, positions 0.2439, null a 0.2458 (p 0.701), null s 0.2444 (p 0.632)
+  H1 uniform             draw 18                                      L3: pairs 1344, positions 0.1352, null a 0.1311 (p 0.174), null s 0.1354 (p 0.567) | L2: pairs 35822, positions 0.1244, null a 0.1231 (p 0.065), null s 0.1241 (p 0.254)
+  H1 drawn               draw 18                                      L3: pairs 1344, positions 0.2592, null a 0.2520 (p 0.244), null s 0.2562 (p 0.284) | L2: pairs 35808, positions 0.2532, null a 0.2506 (p 0.239), null s 0.2520 (p 0.269)
+  H1 line state          draw 18                                      L3: pairs 1344, positions 0.2577, null a 0.2554 (p 0.418), null s 0.2521 (p 0.214) | L2: pairs 35815, positions 0.2466, null a 0.2490 (p 0.776), null s 0.2483 (p 0.891)
+  H1 uniform             draw 19                                      L3: pairs 1344, positions 0.1270, null a 0.1308 (p 0.886), null s 0.1281 (p 0.672) | L2: pairs 35822, positions 0.1220, null a 0.1229 (p 0.881), null s 0.1225 (p 0.920)
+  H1 drawn               draw 19                                      L3: pairs 1343, positions 0.2566, null a 0.2484 (p 0.194), null s 0.2505 (p 0.244) | L2: pairs 35812, positions 0.2447, null a 0.2468 (p 0.736), null s 0.2474 (p 0.955)
+  H1 line state          draw 19                                      L3: pairs 1344, positions 0.2579, null a 0.2486 (p 0.129), null s 0.2509 (p 0.169) | L2: pairs 35813, positions 0.2422, null a 0.2452 (p 0.826), null s 0.2434 (p 0.791)
+
+==============================================================================================================
+CONTROL TABLE (repeated_stem_runs): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts       L3 pairs other pagesL3 other pages whole positionsL3 other pages whole positions mean a                  L3 p both       L2 pairs other pagesL2 other pages whole positions                  L2 p both
+  H1 uniform                      20           1344 [1344 1344]     0.1290 [0.1248 0.1369]     0.1301 [0.1286 0.1315]     0.6393 [0.2488 0.9751]        35822 [35821 35822]     0.1236 [0.1220 0.1250]     0.4602 [0.0448 0.9801]
+  H1 drawn                        20           1344 [1343 1344]     0.2483 [0.2376 0.2798]     0.2484 [0.2391 0.2598]     0.6468 [0.1343 0.9552]        35814 [35807 35818]     0.2492 [0.2432 0.2616]     0.6592 [0.1990 0.9801]
+  H1 line state                   20           1344 [1343 1344]     0.2553 [0.2388 0.2703]     0.2515 [0.2429 0.2565]     0.4403 [0.0299 0.9453]        35814 [35810 35818]     0.2495 [0.2422 0.2586]     0.6642 [0.1443 0.9552]
+
+CHECKS (fixed in the registration)
+  H2 seen, runs of 2 L2 p both <= 0.01 over H2 chunk (at least 0.9): no rows  -> FAIL
+  H1 silent, runs of 3 L3 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+  H1 silent, runs of 2 L2 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+
+VERDICT (rule: L3 p both <= 0.01 per unit)
+  VERDICT: control failed (checks failed: H2 seen, runs of 2; the units' words are not a verdict)
+  rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8, registered 2026-12-04T07:49:37Z; 60 rows, 470 s

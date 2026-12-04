@@ -1,0 +1,266 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period), data/period/latin_legenda_aurea.txt d3bc527986c3 (period), data/period/latin_libellus_de_ingenio_bonae_nativitatis.txt 7ffe909153fe (period), data/period/latin_macer_floridus.txt 8cb72fdf4cc3 (period), data/period/latin_michael_scot_liber_introductorius.txt e28f3b87919f (period), data/period/latin_petrarch_contra_medicum.txt 4fd7c055d8da (period), data/period/latin_platearius_practica.txt 9724b0849a50 (period), data/period/latin_poggio_facetiae.txt cb478d59ac4e (period), data/period/latin_torrella_imaginibus_astrologicis.txt d41efd07e5f8 (period), data/period/latin_trotula.txt 14120e32649f (period), data/period/latin_vita_caroli_iv.txt 97d04fd6079c (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: phrase_common.py sha256 a71323a57bbf7a072ff3dd639449f664fb3dfc68f69788fa32daa05379dbaaaa, edit_common.py sha256 428b81210ce44773672900c7871da26e2a69bdba724824591ce9a4263ffc4609
+CONTROL box.control 0.1: repeated_stem_runs
+registered 2026-12-04T08:06:59Z before any measurement; rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "3f28a08b4bdc3e96a7ce6a2fbab24d3ef74394d5339bd45acd111d4d01e8219c",
+ "name": "repeated_stem_runs",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.",
+  "checks": [
+   {
+    "candidates": [
+     "H2 chunk"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H2 seen, runs of 2",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L3 p both <= 0.01",
+    "name": "H1 silent, runs of 3",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "H1 uniform",
+     "H1 drawn",
+     "H1 line state"
+    ],
+    "condition": "L2 p both <= 0.01",
+    "name": "H1 silent, runs of 2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "L3 p both <= 0.01",
+  "power": null,
+  "prediction": "Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.",
+  "show": [
+   "L3 pairs other pages",
+   "L3 other pages whole positions",
+   "L3 other pages whole positions mean a",
+   "L3 p both",
+   "L2 pairs other pages",
+   "L2 other pages whole positions",
+   "L2 p both"
+  ]
+ },
+ "script": "phrase_runs.py",
+ "script sha256": "04305aec5ffa203a1d164f648e8249892ba27fbe2c97f9a5abee47d036444ff0",
+ "seed": 120404,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: when the same run of consecutive stems of a line stands at two places on different pages, do the adjustments (prefix, runs of e, ending) agree there over chance? H1: the stem is a carrier and the message sits in the adjustment independently of it: agreement at chance. H2: a letter is carried by stem and adjustment together, a repeated phrase is a repeated text: the adjustments come back with the stems. Main value (one, fixed here): `positions` = the share of the positions with the same whole adjustment over all pairs of places of the same run of stems on different pages, runs not all of single-adjustment stems; unit B hands 2 and 3, stem N4, runs of 3 stems; runs of 2 when the planted H2 is seen at runs of 3 in fewer than 18 of 20 texts (that fallback is the rule, so runs of 3 are not a check of the control). Two places on the same page are not counted. Nulls by the same code: a = the adjustments dealt among the words of the same stem within the page, s = the same only among words with the same stem before in the line; 500 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws); `p both` = the larger of p a and p s. Verdict in words: 'H2: THE ADJUSTMENTS COME BACK WITH THE STEMS' when p both < 0.01 at the main variant and the excess over both nulls is positive in B hand 2 (N4), in B hand 3 (N4) and at N3 (B hands 2 and 3), at the same length; 'H1: THE ADJUSTMENTS DO NOT COME BACK WITH THE STEMS' when p a > 0.1 and p s > 0.1 and the planted H2 is seen in at least 18 of 20 texts at that length; UNDECIDED otherwise; 'THE TEST HAS NO POWER' when the planted H2 is seen in fewer than 18 of 20 at both lengths. Control on the words, stems and shape of B hand 2, 5 % local slips: H1 uniform, H1 drawn (the stems stay, the adjustment is independent of the place) and H1 line state (a wanted word per stem held along the line at 0.3, no repeated text) seen in at most 10 % of 60 texts; H2 chunk (Latin cut into pieces of three letters, a table piece -> word of the hand by rank of frequency) seen in at least 18 of 20 at runs of 2; at runs of 3 it decides the main length. Planted texts are measured at runs of 3 and 2. Shown, no check: H2 word (the piece is a Latin word), the mix (half of the words of H2 redrawn), H2 chunk thinned to 100 / 50 / 25 / 10 pairs, and `copied`: on the very stems of B hand 2 with independent adjustments, a share 0.02 to 0.2 of the places of repeated runs of 3, and apart of runs of 2, copied from another page (the smallest share of repeated text the test sees at the size of the manuscript). Beside, no verdict: `phrases`, each component alone, N3, runs of 2 and 4, the hands apart, A hand 1, same page other line, pages of the same quire against other quires, nulls n (same stem after) and p (same place in the line), Latin itself cut into stem and ending. Variants printed for the manuscript: 2 levels x 3 lengths x 4 units x 4 components x 2 measures x 4 scopes = 768 values; one p decides. Expected before the run (stems counted, no adjustment of the manuscript looked at): B hand 2 has more repeated runs of stems than the encoded Latin (runs of 3: 1344 pairs of places against about 200), because a few stems are very frequent; the planted H2 stands at positions 0.89 against 0.50 at runs of 3, the mix at 0.57 against 0.49. From the first registration (below): the main length is expected to be 2. `phrases` is lifted over null a by a state held along a line (I413) without any repeated text, `positions` is not, hence the verdict on `positions`. An adjustment that depends on the neighbouring stem (seam) lifts `positions` over null a without H2; null s holds the stem before, null n (beside) the stem after.
+changes of the tool after an earlier look (known before this run):
+  built on planted texts and on counts of stems only; no agreement of adjustments of the manuscript was measured by this code before. After the first look at the counts and at one planted text the nulls n and p were added beside and the `copied` text was added for the power at the size of the manuscript; after a probe of 12 planted texts with a state held along the line (positions over null a at p <= 0.01 in 0 of 12 at hold 0.3 and 0.6, phrases in 2 of 12 at 0.6) that text was added to the checks. The measure, the main variant and the verdict were not changed. A first registration (rule sha256 04870804...) measured the planted texts only, no manuscript (kept as first_plants_*_run.txt): H1 seen in 0 of 60 texts at both lengths; H2 chunk seen in 20 of 20 at runs of 2 and in 16 of 20 at runs of 3 (against null a alone 20 of 20; null s can move 0.22 of the positions of the planted text, which has a median of 308 pairs). That registration listed 'H2 seen, runs of 3' among the checks of the box, against its own rule, which falls back to runs of 2 in that case: the box would have called the control failed whatever the manuscript says. The check was taken out; the rule of the verdict is word for word the same. Also since then: planted texts are measured at runs of 3 and 2 only (4 dropped), `copied` was added for runs of 2 (part plants-4), and the gate prints the other length beside.
+
+PART plants-3
+PLANTS on the words, stems and shape of B hand 2: 10843 words; stem N4; 200 draws a null; seen = p both <= 0.01
+  H2 chunk at 100 pairs  latin_aegidius_corboliensis_medicaminum      L3: pairs 100, positions 0.8767, null a 0.5244 (p 0.005), null s 0.8329 (p 0.005)
+  H2 chunk at 50 pairs   latin_aegidius_corboliensis_medicaminum      L3: pairs 50, positions 0.8400, null a 0.4969 (p 0.005), null s 0.7984 (p 0.015)
+  H2 chunk at 25 pairs   latin_aegidius_corboliensis_medicaminum      L3: pairs 25, positions 0.8800, null a 0.5317 (p 0.005), null s 0.8877 (p 1.000)
+  H2 chunk at 10 pairs   latin_aegidius_corboliensis_medicaminum      L3: pairs 10, positions 0.9333, null a 0.4468 (p 0.005), null s 0.9442 (p 1.000)
+  copied 3 at 0.02       draw 0                                       L3: pairs 1343, positions 0.2537, null a 0.2490 (p 0.338), null s 0.2429 (p 0.040) | L2: pairs 35817, positions 0.2482, null a 0.2490 (p 0.542), null s 0.2486 (p 0.577)
+  copied 3 at 0.05       draw 0                                       L3: pairs 1343, positions 0.2628, null a 0.2472 (p 0.055), null s 0.2486 (p 0.035) | L2: pairs 35817, positions 0.2451, null a 0.2477 (p 0.776), null s 0.2457 (p 0.642)
+  copied 3 at 0.1        draw 0                                       L3: pairs 1343, positions 0.2869, null a 0.2497 (p 0.005), null s 0.2642 (p 0.005) | L2: pairs 35817, positions 0.2517, null a 0.2505 (p 0.388), null s 0.2520 (p 0.602)
+  copied 3 at 0.2        draw 0                                       L3: pairs 1343, positions 0.3413, null a 0.2609 (p 0.005), null s 0.2948 (p 0.005) | L2: pairs 35817, positions 0.2682, null a 0.2581 (p 0.005), null s 0.2656 (p 0.100)
+  H2 chunk at 100 pairs  latin_alphita                                L3: pairs 100, positions 0.9333, null a 0.5200 (p 0.005), null s 0.8918 (p 0.005)
+  H2 chunk at 50 pairs   latin_alphita                                L3: pairs 50, positions 0.9000, null a 0.5716 (p 0.005), null s 0.8716 (p 0.050)
+  H2 chunk at 25 pairs   latin_alphita                                L3: pairs 25, positions 0.9867, null a 0.6599 (p 0.005), null s 0.9490 (p 0.040)
+  H2 chunk at 10 pairs   latin_alphita                                L3: pairs 10, positions 0.9667, null a 0.6943 (p 0.005), null s 0.9847 (p 1.000)
+  copied 3 at 0.02       draw 1                                       L3: pairs 1344, positions 0.2540, null a 0.2453 (p 0.159), null s 0.2457 (p 0.095) | L2: pairs 35808, positions 0.2517, null a 0.2487 (p 0.239), null s 0.2513 (p 0.433)
+  copied 3 at 0.05       draw 1                                       L3: pairs 1344, positions 0.2639, null a 0.2442 (p 0.050), null s 0.2501 (p 0.030) | L2: pairs 35808, positions 0.2530, null a 0.2474 (p 0.055), null s 0.2522 (p 0.308)
+  copied 3 at 0.1        draw 1                                       L3: pairs 1344, positions 0.2929, null a 0.2450 (p 0.005), null s 0.2607 (p 0.005) | L2: pairs 35808, positions 0.2526, null a 0.2470 (p 0.080), null s 0.2505 (p 0.119)
+  copied 3 at 0.2        draw 1                                       L3: pairs 1344, positions 0.3286, null a 0.2477 (p 0.005), null s 0.2793 (p 0.005) | L2: pairs 35808, positions 0.2584, null a 0.2506 (p 0.025), null s 0.2559 (p 0.080)
+  H2 chunk at 100 pairs  latin_bacon_secretum_secretorum              L3: pairs 100, positions 0.8367, null a 0.5358 (p 0.005), null s 0.8117 (p 0.010)
+  H2 chunk at 50 pairs   latin_bacon_secretum_secretorum              L3: pairs 50, positions 0.8467, null a 0.5699 (p 0.005), null s 0.8344 (p 0.204)
+  H2 chunk at 25 pairs   latin_bacon_secretum_secretorum              L3: pairs 25, positions 0.9600, null a 0.7017 (p 0.005), null s 0.9443 (p 0.164)
+  H2 chunk at 10 pairs   latin_bacon_secretum_secretorum              L3: pairs 10, positions 0.6000, null a 0.4320 (p 0.005), null s 0.5472 (p 0.104)
+  copied 3 at 0.02       draw 2                                       L3: pairs 1344, positions 0.2778, null a 0.2506 (p 0.010), null s 0.2665 (p 0.065) | L2: pairs 35813, positions 0.2558, null a 0.2507 (p 0.109), null s 0.2538 (p 0.114)
+  copied 3 at 0.05       draw 2                                       L3: pairs 1344, positions 0.2912, null a 0.2527 (p 0.005), null s 0.2730 (p 0.025) | L2: pairs 35813, positions 0.2595, null a 0.2523 (p 0.045), null s 0.2566 (p 0.040)
+  copied 3 at 0.1        draw 2                                       L3: pairs 1344, positions 0.3108, null a 0.2545 (p 0.005), null s 0.2864 (p 0.005) | L2: pairs 35813, positions 0.2599, null a 0.2531 (p 0.045), null s 0.2581 (p 0.154)
+  copied 3 at 0.2        draw 2                                       L3: pairs 1344, positions 0.3403, null a 0.2569 (p 0.005), null s 0.2946 (p 0.005) | L2: pairs 35813, positions 0.2640, null a 0.2541 (p 0.010), null s 0.2603 (p 0.015)
+  H2 chunk at 100 pairs  latin_bernard_gordon_de_crisi                L3: pairs 100, positions 0.9067, null a 0.5855 (p 0.005), null s 0.9070 (p 0.672)
+  H2 chunk at 50 pairs   latin_bernard_gordon_de_crisi                L3: pairs 50, positions 0.9133, null a 0.5699 (p 0.005), null s 0.9033 (p 0.313)
+  H2 chunk at 25 pairs   latin_bernard_gordon_de_crisi                L3: pairs 25, positions 0.9067, null a 0.5722 (p 0.005), null s 0.8873 (p 0.269)
+  H2 chunk at 10 pairs   latin_bernard_gordon_de_crisi                L3: pairs 10, positions 0.9667, null a 0.5750 (p 0.005), null s 0.9667 (p 1.000)
+  copied 3 at 0.02       draw 3                                       L3: pairs 1344, positions 0.2669, null a 0.2443 (p 0.020), null s 0.2506 (p 0.015) | L2: pairs 35817, positions 0.2459, null a 0.2408 (p 0.070), null s 0.2433 (p 0.045)
+  copied 3 at 0.05       draw 3                                       L3: pairs 1344, positions 0.2748, null a 0.2475 (p 0.010), null s 0.2590 (p 0.030) | L2: pairs 35817, positions 0.2472, null a 0.2429 (p 0.109), null s 0.2447 (p 0.060)
+  copied 3 at 0.1        draw 3                                       L3: pairs 1344, positions 0.2803, null a 0.2416 (p 0.005), null s 0.2578 (p 0.005) | L2: pairs 35817, positions 0.2428, null a 0.2383 (p 0.100), null s 0.2403 (p 0.075)
+  copied 3 at 0.2        draw 3                                       L3: pairs 1344, positions 0.3457, null a 0.2500 (p 0.005), null s 0.2888 (p 0.005) | L2: pairs 35817, positions 0.2567, null a 0.2450 (p 0.010), null s 0.2527 (p 0.015)
+  H2 chunk at 100 pairs  latin_carpini_historia_mongalorum            L3: pairs 100, positions 0.8400, null a 0.4859 (p 0.005), null s 0.7971 (p 0.005)
+  H2 chunk at 50 pairs   latin_carpini_historia_mongalorum            L3: pairs 50, positions 0.9533, null a 0.6749 (p 0.005), null s 0.9335 (p 0.040)
+  H2 chunk at 25 pairs   latin_carpini_historia_mongalorum            L3: pairs 25, positions 0.9333, null a 0.5524 (p 0.005), null s 0.9287 (p 0.512)
+  H2 chunk at 10 pairs   latin_carpini_historia_mongalorum            L3: pairs 10, positions 0.9667, null a 0.5432 (p 0.005), null s 0.9242 (p 0.129)
+  copied 3 at 0.02       draw 4                                       L3: pairs 1344, positions 0.2592, null a 0.2514 (p 0.169), null s 0.2509 (p 0.075) | L2: pairs 35806, positions 0.2507, null a 0.2521 (p 0.637), null s 0.2495 (p 0.234)
+  copied 3 at 0.05       draw 4                                       L3: pairs 1344, positions 0.2795, null a 0.2519 (p 0.015), null s 0.2558 (p 0.005) | L2: pairs 35806, positions 0.2530, null a 0.2525 (p 0.433), null s 0.2504 (p 0.055)
+  copied 3 at 0.1        draw 4                                       L3: pairs 1344, positions 0.2842, null a 0.2517 (p 0.005), null s 0.2609 (p 0.005) | L2: pairs 35806, positions 0.2531, null a 0.2522 (p 0.403), null s 0.2505 (p 0.075)
+  copied 3 at 0.2        draw 4                                       L3: pairs 1344, positions 0.3180, null a 0.2497 (p 0.005), null s 0.2732 (p 0.005) | L2: pairs 35806, positions 0.2511, null a 0.2498 (p 0.373), null s 0.2490 (p 0.065)
+  H2 chunk at 100 pairs  latin_de_bury_philobiblon                    L3: pairs 100, positions 0.8433, null a 0.4993 (p 0.005), null s 0.8356 (p 0.139)
+  H2 chunk at 50 pairs   latin_de_bury_philobiblon                    L3: pairs 50, positions 0.8267, null a 0.4630 (p 0.005), null s 0.8145 (p 0.119)
+  H2 chunk at 25 pairs   latin_de_bury_philobiblon                    L3: pairs 25, positions 0.8533, null a 0.5379 (p 0.005), null s 0.8567 (p 1.000)
+  H2 chunk at 10 pairs   latin_de_bury_philobiblon                    L3: pairs 10, positions 0.7667, null a 0.4357 (p 0.005), null s 0.7667 (p 1.000)
+  copied 3 at 0.02       draw 5                                       L3: pairs 1343, positions 0.2445, null a 0.2510 (p 0.771), null s 0.2427 (p 0.358) | L2: pairs 35809, positions 0.2475, null a 0.2511 (p 0.861), null s 0.2473 (p 0.418)
+  copied 3 at 0.05       draw 5                                       L3: pairs 1343, positions 0.2599, null a 0.2502 (p 0.164), null s 0.2500 (p 0.055) | L2: pairs 35809, positions 0.2490, null a 0.2499 (p 0.637), null s 0.2482 (p 0.294)
+  copied 3 at 0.1        draw 5                                       L3: pairs 1343, positions 0.2703, null a 0.2503 (p 0.015), null s 0.2563 (p 0.015) | L2: pairs 35809, positions 0.2486, null a 0.2498 (p 0.602), null s 0.2485 (p 0.488)
+  copied 3 at 0.2        draw 5                                       L3: pairs 1343, positions 0.3157, null a 0.2514 (p 0.005), null s 0.2768 (p 0.005) | L2: pairs 35809, positions 0.2540, null a 0.2502 (p 0.109), null s 0.2509 (p 0.010)
+  H2 chunk at 100 pairs  latin_gesta_romanorum                        L3: pairs 100, positions 0.8767, null a 0.5596 (p 0.005), null s 0.8653 (p 0.144)
+  H2 chunk at 50 pairs   latin_gesta_romanorum                        L3: pairs 50, positions 0.8600, null a 0.5577 (p 0.005), null s 0.8296 (p 0.015)
+  H2 chunk at 25 pairs   latin_gesta_romanorum                        L3: pairs 25, positions 0.8400, null a 0.5695 (p 0.005), null s 0.8313 (p 0.493)
+  H2 chunk at 10 pairs   latin_gesta_romanorum                        L3: pairs 10, positions 0.8667, null a 0.4782 (p 0.005), null s 0.8073 (p 0.129)
+  copied 3 at 0.02       draw 6                                       L3: pairs 1344, positions 0.2468, null a 0.2498 (p 0.632), null s 0.2485 (p 0.627) | L2: pairs 35815, positions 0.2479, null a 0.2519 (p 0.841), null s 0.2485 (p 0.617)
+  copied 3 at 0.05       draw 6                                       L3: pairs 1344, positions 0.2617, null a 0.2529 (p 0.124), null s 0.2557 (p 0.179) | L2: pairs 35815, positions 0.2514, null a 0.2537 (p 0.736), null s 0.2510 (p 0.428)
+  copied 3 at 0.1        draw 6                                       L3: pairs 1344, positions 0.2711, null a 0.2495 (p 0.005), null s 0.2570 (p 0.005) | L2: pairs 35815, positions 0.2467, null a 0.2506 (p 0.841), null s 0.2470 (p 0.572)
+  copied 3 at 0.2        draw 6                                       L3: pairs 1344, positions 0.3135, null a 0.2538 (p 0.005), null s 0.2835 (p 0.005) | L2: pairs 35815, positions 0.2515, null a 0.2532 (p 0.692), null s 0.2517 (p 0.532)
+  H2 chunk at 100 pairs  latin_herbarium_egerton747                   L3: pairs 100, positions 0.9000, null a 0.6071 (p 0.005), null s 0.8770 (p 0.010)
+  H2 chunk at 50 pairs   latin_herbarium_egerton747                   L3: pairs 50, positions 0.9333, null a 0.5786 (p 0.005), null s 0.9085 (p 0.030)
+  H2 chunk at 25 pairs   latin_herbarium_egerton747                   L3: pairs 25, positions 0.9200, null a 0.5307 (p 0.005), null s 0.8863 (p 0.030)
+  H2 chunk at 10 pairs   latin_herbarium_egerton747                   L3: pairs 10, positions 0.9000, null a 0.6090 (p 0.005), null s 0.9000 (p 1.000)
+  copied 3 at 0.02       draw 7                                       L3: pairs 1343, positions 0.2688, null a 0.2508 (p 0.025), null s 0.2584 (p 0.055) | L2: pairs 35813, positions 0.2561, null a 0.2488 (p 0.035), null s 0.2539 (p 0.114)
+  copied 3 at 0.05       draw 7                                       L3: pairs 1343, positions 0.2862, null a 0.2521 (p 0.005), null s 0.2680 (p 0.010) | L2: pairs 35813, positions 0.2608, null a 0.2499 (p 0.010), null s 0.2581 (p 0.070)
+  copied 3 at 0.1        draw 7                                       L3: pairs 1343, positions 0.3035, null a 0.2514 (p 0.005), null s 0.2750 (p 0.005) | L2: pairs 35813, positions 0.2586, null a 0.2486 (p 0.020), null s 0.2551 (p 0.025)
+  copied 3 at 0.2        draw 7                                       L3: pairs 1343, positions 0.3301, null a 0.2484 (p 0.005), null s 0.2841 (p 0.005) | L2: pairs 35813, positions 0.2590, null a 0.2462 (p 0.005), null s 0.2555 (p 0.010)
+  H2 chunk at 100 pairs  latin_kalila_et_dimna                        L3: pairs 100, positions 0.9800, null a 0.6926 (p 0.005), null s 0.9764 (p 0.219)
+  H2 chunk at 50 pairs   latin_kalila_et_dimna                        L3: pairs 50, positions 0.8733, null a 0.5489 (p 0.005), null s 0.8326 (p 0.025)
+  H2 chunk at 25 pairs   latin_kalila_et_dimna                        L3: pairs 25, positions 0.9467, null a 0.6735 (p 0.005), null s 0.9269 (p 0.134)
+  H2 chunk at 10 pairs   latin_kalila_et_dimna                        L3: pairs 10, positions 0.7333, null a 0.4818 (p 0.005), null s 0.6613 (p 0.050)
+  copied 3 at 0.02       draw 8                                       L3: pairs 1344, positions 0.2483, null a 0.2536 (p 0.731), null s 0.2426 (p 0.159) | L2: pairs 35807, positions 0.2481, null a 0.2519 (p 0.866), null s 0.2477 (p 0.393)
+  copied 3 at 0.05       draw 8                                       L3: pairs 1344, positions 0.2688, null a 0.2523 (p 0.020), null s 0.2500 (p 0.005) | L2: pairs 35807, positions 0.2506, null a 0.2521 (p 0.612), null s 0.2497 (p 0.289)
+  copied 3 at 0.1        draw 8                                       L3: pairs 1344, positions 0.2850, null a 0.2538 (p 0.005), null s 0.2582 (p 0.005) | L2: pairs 35807, positions 0.2541, null a 0.2539 (p 0.473), null s 0.2529 (p 0.274)
+  copied 3 at 0.2        draw 8                                       L3: pairs 1344, positions 0.3326, null a 0.2559 (p 0.005), null s 0.2798 (p 0.005) | L2: pairs 35807, positions 0.2599, null a 0.2538 (p 0.065), null s 0.2561 (p 0.035)
+  H2 chunk at 100 pairs  latin_kempis_imitatio_christi                L3: pairs 100, positions 0.8500, null a 0.5215 (p 0.005), null s 0.8336 (p 0.010)
+  H2 chunk at 50 pairs   latin_kempis_imitatio_christi                L3: pairs 50, positions 0.8800, null a 0.5482 (p 0.005), null s 0.8631 (p 0.159)
+  H2 chunk at 25 pairs   latin_kempis_imitatio_christi                L3: pairs 25, positions 0.9067, null a 0.4627 (p 0.005), null s 0.8735 (p 0.114)
+  H2 chunk at 10 pairs   latin_kempis_imitatio_christi                L3: pairs 10, positions 0.9333, null a 0.6665 (p 0.005), null s 0.9333 (p 1.000)
+  copied 3 at 0.02       draw 9                                       L3: pairs 1344, positions 0.2465, null a 0.2482 (p 0.557), null s 0.2444 (p 0.368) | L2: pairs 35814, positions 0.2454, null a 0.2465 (p 0.607), null s 0.2451 (p 0.413)
+  copied 3 at 0.05       draw 9                                       L3: pairs 1344, positions 0.2617, null a 0.2485 (p 0.065), null s 0.2522 (p 0.080) | L2: pairs 35814, positions 0.2464, null a 0.2477 (p 0.642), null s 0.2465 (p 0.522)
+  copied 3 at 0.1        draw 9                                       L3: pairs 1344, positions 0.2865, null a 0.2497 (p 0.005), null s 0.2612 (p 0.005) | L2: pairs 35814, positions 0.2480, null a 0.2479 (p 0.463), null s 0.2465 (p 0.124)
+  copied 3 at 0.2        draw 9                                       L3: pairs 1344, positions 0.3083, null a 0.2497 (p 0.005), null s 0.2754 (p 0.005) | L2: pairs 35814, positions 0.2460, null a 0.2479 (p 0.701), null s 0.2466 (p 0.677)
+  H2 chunk at 100 pairs  latin_legenda_aurea                          L3: pairs 100, positions 0.8867, null a 0.5597 (p 0.005), null s 0.8822 (p 0.234)
+  H2 chunk at 50 pairs   latin_legenda_aurea                          L3: pairs 50, positions 0.9200, null a 0.5792 (p 0.005), null s 0.9168 (p 0.517)
+  H2 chunk at 25 pairs   latin_legenda_aurea                          L3: pairs 25, positions 0.8000, null a 0.5496 (p 0.005), null s 0.8077 (p 1.000)
+  H2 chunk at 10 pairs   latin_legenda_aurea                          L3: pairs 10, positions 0.9667, null a 0.6738 (p 0.005), null s 0.9667 (p 1.000)
+  copied 3 at 0.02       draw 10                                      L3: pairs 1343, positions 0.2482, null a 0.2476 (p 0.483), null s 0.2502 (p 0.667) | L2: pairs 35810, positions 0.2591, null a 0.2498 (p 0.010), null s 0.2578 (p 0.264)
+  copied 3 at 0.05       draw 10                                      L3: pairs 1343, positions 0.2633, null a 0.2469 (p 0.055), null s 0.2546 (p 0.104) | L2: pairs 35810, positions 0.2598, null a 0.2496 (p 0.005), null s 0.2577 (p 0.149)
+  copied 3 at 0.1        draw 10                                      L3: pairs 1343, positions 0.2914, null a 0.2498 (p 0.005), null s 0.2727 (p 0.010) | L2: pairs 35810, positions 0.2653, null a 0.2509 (p 0.005), null s 0.2630 (p 0.159)
+  copied 3 at 0.2        draw 10                                      L3: pairs 1343, positions 0.3125, null a 0.2484 (p 0.005), null s 0.2842 (p 0.005) | L2: pairs 35810, positions 0.2676, null a 0.2500 (p 0.005), null s 0.2660 (p 0.204)
+  H2 chunk at 100 pairs  latin_libellus_de_ingenio_bonae_nativitatis  L3: pairs 100, positions 0.9233, null a 0.5632 (p 0.005), null s 0.9070 (p 0.025)
+  H2 chunk at 50 pairs   latin_libellus_de_ingenio_bonae_nativitatis  L3: pairs 50, positions 0.8267, null a 0.5632 (p 0.005), null s 0.8020 (p 0.030)
+  H2 chunk at 25 pairs   latin_libellus_de_ingenio_bonae_nativitatis  L3: pairs 25, positions 0.9067, null a 0.5431 (p 0.005), null s 0.8698 (p 0.119)
+  H2 chunk at 10 pairs   latin_libellus_de_ingenio_bonae_nativitatis  L3: pairs 10, positions 0.7000, null a 0.4677 (p 0.005), null s 0.6870 (p 0.557)
+  copied 3 at 0.02       draw 11                                      L3: pairs 1344, positions 0.2532, null a 0.2472 (p 0.264), null s 0.2461 (p 0.100) | L2: pairs 35812, positions 0.2448, null a 0.2469 (p 0.731), null s 0.2467 (p 0.910)
+  copied 3 at 0.05       draw 11                                      L3: pairs 1344, positions 0.2545, null a 0.2506 (p 0.299), null s 0.2497 (p 0.254) | L2: pairs 35812, positions 0.2449, null a 0.2479 (p 0.786), null s 0.2470 (p 0.905)
+  copied 3 at 0.1        draw 11                                      L3: pairs 1344, positions 0.2788, null a 0.2518 (p 0.005), null s 0.2586 (p 0.005) | L2: pairs 35812, positions 0.2470, null a 0.2472 (p 0.522), null s 0.2480 (p 0.761)
+  copied 3 at 0.2        draw 11                                      L3: pairs 1344, positions 0.3207, null a 0.2569 (p 0.005), null s 0.2799 (p 0.005) | L2: pairs 35812, positions 0.2521, null a 0.2512 (p 0.393), null s 0.2522 (p 0.478)
+  H2 chunk at 100 pairs  latin_macer_floridus                         L3: pairs 100, positions 0.8867, null a 0.5486 (p 0.005), null s 0.8554 (p 0.005)
+  H2 chunk at 50 pairs   latin_macer_floridus                         L3: pairs 50, positions 0.9533, null a 0.4405 (p 0.005), null s 0.8724 (p 0.015)
+  H2 chunk at 25 pairs   latin_macer_floridus                         L3: pairs 25, positions 0.9200, null a 0.5714 (p 0.005), null s 0.8893 (p 0.065)
+  H2 chunk at 10 pairs   latin_macer_floridus                         L3: pairs 10, positions 0.9667, null a 0.6737 (p 0.005), null s 0.9667 (p 1.000)
+  copied 3 at 0.02       draw 12                                      L3: pairs 1344, positions 0.2547, null a 0.2505 (p 0.308), null s 0.2526 (p 0.378) | L2: pairs 35818, positions 0.2439, null a 0.2456 (p 0.716), null s 0.2457 (p 0.915)
+  copied 3 at 0.05       draw 12                                      L3: pairs 1344, positions 0.2785, null a 0.2515 (p 0.005), null s 0.2624 (p 0.015) | L2: pairs 35818, positions 0.2461, null a 0.2461 (p 0.493), null s 0.2472 (p 0.761)
+  copied 3 at 0.1        draw 12                                      L3: pairs 1344, positions 0.2902, null a 0.2509 (p 0.005), null s 0.2682 (p 0.005) | L2: pairs 35818, positions 0.2467, null a 0.2467 (p 0.502), null s 0.2483 (p 0.826)
+  copied 3 at 0.2        draw 12                                      L3: pairs 1344, positions 0.3018, null a 0.2477 (p 0.005), null s 0.2652 (p 0.005) | L2: pairs 35818, positions 0.2442, null a 0.2426 (p 0.328), null s 0.2448 (p 0.662)
+  H2 chunk at 100 pairs  latin_michael_scot_liber_introductorius      L3: pairs 100, positions 0.9133, null a 0.5420 (p 0.005), null s 0.8887 (p 0.005)
+  H2 chunk at 50 pairs   latin_michael_scot_liber_introductorius      L3: pairs 50, positions 0.9467, null a 0.6297 (p 0.005), null s 0.9356 (p 0.075)
+  H2 chunk at 25 pairs   latin_michael_scot_liber_introductorius      L3: pairs 25, positions 0.9600, null a 0.6180 (p 0.005), null s 0.9491 (p 0.328)
+  H2 chunk at 10 pairs   latin_michael_scot_liber_introductorius      L3: pairs 10, positions 0.9667, null a 0.6160 (p 0.005), null s 0.9287 (p 0.129)
+  copied 3 at 0.02       draw 13                                      L3: pairs 1344, positions 0.2793, null a 0.2571 (p 0.015), null s 0.2644 (p 0.040) | L2: pairs 35813, positions 0.2535, null a 0.2540 (p 0.517), null s 0.2535 (p 0.537)
+  copied 3 at 0.05       draw 13                                      L3: pairs 1344, positions 0.2882, null a 0.2574 (p 0.010), null s 0.2693 (p 0.005) | L2: pairs 35813, positions 0.2543, null a 0.2536 (p 0.438), null s 0.2539 (p 0.393)
+  copied 3 at 0.1        draw 13                                      L3: pairs 1344, positions 0.3251, null a 0.2605 (p 0.005), null s 0.2844 (p 0.005) | L2: pairs 35813, positions 0.2590, null a 0.2563 (p 0.269), null s 0.2587 (p 0.398)
+  copied 3 at 0.2        draw 13                                      L3: pairs 1344, positions 0.3373, null a 0.2579 (p 0.005), null s 0.2950 (p 0.005) | L2: pairs 35813, positions 0.2576, null a 0.2547 (p 0.199), null s 0.2572 (p 0.408)
+  H2 chunk at 100 pairs  latin_petrarch_contra_medicum                L3: pairs 88, positions 0.8409, null a 0.5584 (p 0.005), null s 0.8327 (p 0.224)
+  H2 chunk at 50 pairs   latin_petrarch_contra_medicum                L3: pairs 50, positions 0.8600, null a 0.5742 (p 0.005), null s 0.8600 (p 0.642)
+  H2 chunk at 25 pairs   latin_petrarch_contra_medicum                L3: pairs 25, positions 0.8533, null a 0.5562 (p 0.005), null s 0.8265 (p 0.239)
+  H2 chunk at 10 pairs   latin_petrarch_contra_medicum                L3: pairs 10, positions 0.9000, null a 0.5475 (p 0.005), null s 0.8827 (p 0.483)
+  copied 3 at 0.02       draw 14                                      L3: pairs 1344, positions 0.2693, null a 0.2584 (p 0.134), null s 0.2623 (p 0.154) | L2: pairs 35804, positions 0.2548, null a 0.2556 (p 0.572), null s 0.2576 (p 0.925)
+  copied 3 at 0.05       draw 14                                      L3: pairs 1344, positions 0.2852, null a 0.2588 (p 0.010), null s 0.2682 (p 0.005) | L2: pairs 35804, positions 0.2577, null a 0.2561 (p 0.333), null s 0.2595 (p 0.846)
+  copied 3 at 0.1        draw 14                                      L3: pairs 1344, positions 0.3093, null a 0.2571 (p 0.005), null s 0.2778 (p 0.005) | L2: pairs 35804, positions 0.2565, null a 0.2560 (p 0.473), null s 0.2575 (p 0.682)
+  copied 3 at 0.2        draw 14                                      L3: pairs 1344, positions 0.3336, null a 0.2580 (p 0.005), null s 0.2896 (p 0.005) | L2: pairs 35804, positions 0.2568, null a 0.2569 (p 0.493), null s 0.2606 (p 0.995)
+  H2 chunk at 100 pairs  latin_platearius_practica                    L3: pairs 100, positions 0.9200, null a 0.5445 (p 0.005), null s 0.8937 (p 0.005)
+  H2 chunk at 50 pairs   latin_platearius_practica                    L3: pairs 50, positions 0.9467, null a 0.6192 (p 0.005), null s 0.9403 (p 0.388)
+  H2 chunk at 25 pairs   latin_platearius_practica                    L3: pairs 25, positions 0.9467, null a 0.5451 (p 0.005), null s 0.8982 (p 0.025)
+  H2 chunk at 10 pairs   latin_platearius_practica                    L3: pairs 10, positions 0.8667, null a 0.6372 (p 0.005), null s 0.8817 (p 1.000)
+  copied 3 at 0.02       draw 15                                      L3: pairs 1344, positions 0.2664, null a 0.2578 (p 0.189), null s 0.2579 (p 0.114) | L2: pairs 35809, positions 0.2527, null a 0.2538 (p 0.617), null s 0.2538 (p 0.731)
+  copied 3 at 0.05       draw 15                                      L3: pairs 1344, positions 0.2808, null a 0.2584 (p 0.035), null s 0.2638 (p 0.020) | L2: pairs 35809, positions 0.2514, null a 0.2532 (p 0.692), null s 0.2528 (p 0.766)
+  copied 3 at 0.1        draw 15                                      L3: pairs 1344, positions 0.2822, null a 0.2567 (p 0.005), null s 0.2653 (p 0.010) | L2: pairs 35809, positions 0.2549, null a 0.2541 (p 0.408), null s 0.2561 (p 0.746)
+  copied 3 at 0.2        draw 15                                      L3: pairs 1344, positions 0.3026, null a 0.2599 (p 0.005), null s 0.2742 (p 0.005) | L2: pairs 35809, positions 0.2562, null a 0.2558 (p 0.458), null s 0.2567 (p 0.587)
+  H2 chunk at 100 pairs  latin_poggio_facetiae                        L3: pairs 100, positions 0.8200, null a 0.4829 (p 0.005), null s 0.7833 (p 0.005)
+  H2 chunk at 50 pairs   latin_poggio_facetiae                        L3: pairs 50, positions 0.8000, null a 0.4668 (p 0.005), null s 0.7705 (p 0.045)
+  H2 chunk at 25 pairs   latin_poggio_facetiae                        L3: pairs 25, positions 0.8000, null a 0.5245 (p 0.005), null s 0.7839 (p 0.169)
+  H2 chunk at 10 pairs   latin_poggio_facetiae                        L3: pairs 10, positions 0.8333, null a 0.5250 (p 0.005), null s 0.8082 (p 0.249)
+  copied 3 at 0.02       draw 16                                      L3: pairs 1343, positions 0.2460, null a 0.2411 (p 0.289), null s 0.2474 (p 0.607) | L2: pairs 35816, positions 0.2432, null a 0.2441 (p 0.607), null s 0.2450 (p 0.891)
+  copied 3 at 0.05       draw 16                                      L3: pairs 1343, positions 0.2616, null a 0.2408 (p 0.010), null s 0.2511 (p 0.050) | L2: pairs 35816, positions 0.2417, null a 0.2438 (p 0.711), null s 0.2440 (p 0.950)
+  copied 3 at 0.1        draw 16                                      L3: pairs 1343, positions 0.2879, null a 0.2454 (p 0.005), null s 0.2663 (p 0.005) | L2: pairs 35816, positions 0.2474, null a 0.2469 (p 0.453), null s 0.2489 (p 0.816)
+  copied 3 at 0.2        draw 16                                      L3: pairs 1343, positions 0.3155, null a 0.2463 (p 0.005), null s 0.2772 (p 0.005) | L2: pairs 35816, positions 0.2502, null a 0.2465 (p 0.164), null s 0.2501 (p 0.468)
+  H2 chunk at 100 pairs  latin_torrella_imaginibus_astrologicis       L3: pairs 100, positions 0.8900, null a 0.5093 (p 0.005), null s 0.8644 (p 0.005)
+  H2 chunk at 50 pairs   latin_torrella_imaginibus_astrologicis       L3: pairs 50, positions 0.9267, null a 0.5077 (p 0.005), null s 0.9051 (p 0.005)
+  H2 chunk at 25 pairs   latin_torrella_imaginibus_astrologicis       L3: pairs 25, positions 0.9067, null a 0.5582 (p 0.005), null s 0.8870 (p 0.154)
+  H2 chunk at 10 pairs   latin_torrella_imaginibus_astrologicis       L3: pairs 10, positions 0.9333, null a 0.5605 (p 0.005), null s 0.9333 (p 1.000)
+  copied 3 at 0.02       draw 17                                      L3: pairs 1343, positions 0.2609, null a 0.2487 (p 0.114), null s 0.2525 (p 0.144) | L2: pairs 35812, positions 0.2467, null a 0.2476 (p 0.587), null s 0.2477 (p 0.766)
+  copied 3 at 0.05       draw 17                                      L3: pairs 1343, positions 0.2775, null a 0.2507 (p 0.005), null s 0.2616 (p 0.025) | L2: pairs 35812, positions 0.2510, null a 0.2503 (p 0.423), null s 0.2519 (p 0.672)
+  copied 3 at 0.1        draw 17                                      L3: pairs 1343, positions 0.3050, null a 0.2509 (p 0.005), null s 0.2726 (p 0.005) | L2: pairs 35812, positions 0.2549, null a 0.2501 (p 0.085), null s 0.2536 (p 0.254)
+  copied 3 at 0.2        draw 17                                      L3: pairs 1343, positions 0.3122, null a 0.2509 (p 0.005), null s 0.2773 (p 0.005) | L2: pairs 35812, positions 0.2520, null a 0.2490 (p 0.229), null s 0.2520 (p 0.483)
+  H2 chunk at 100 pairs  latin_trotula                                L3: pairs 100, positions 0.9000, null a 0.5682 (p 0.005), null s 0.8743 (p 0.005)
+  H2 chunk at 50 pairs   latin_trotula                                L3: pairs 50, positions 0.9133, null a 0.6048 (p 0.005), null s 0.8961 (p 0.070)
+  H2 chunk at 25 pairs   latin_trotula                                L3: pairs 25, positions 0.8800, null a 0.4519 (p 0.005), null s 0.8522 (p 0.264)
+  H2 chunk at 10 pairs   latin_trotula                                L3: pairs 10, positions 0.8333, null a 0.4558 (p 0.005), null s 0.8155 (p 0.468)
+  copied 3 at 0.02       draw 18                                      L3: pairs 1343, positions 0.2738, null a 0.2616 (p 0.100), null s 0.2639 (p 0.104) | L2: pairs 35815, positions 0.2633, null a 0.2578 (p 0.075), null s 0.2595 (p 0.015)
+  copied 3 at 0.05       draw 18                                      L3: pairs 1343, positions 0.2899, null a 0.2610 (p 0.010), null s 0.2726 (p 0.010) | L2: pairs 35815, positions 0.2623, null a 0.2580 (p 0.109), null s 0.2597 (p 0.065)
+  copied 3 at 0.1        draw 18                                      L3: pairs 1343, positions 0.2949, null a 0.2612 (p 0.005), null s 0.2692 (p 0.005) | L2: pairs 35815, positions 0.2625, null a 0.2579 (p 0.109), null s 0.2595 (p 0.050)
+  copied 3 at 0.2        draw 18                                      L3: pairs 1343, positions 0.3495, null a 0.2651 (p 0.005), null s 0.3030 (p 0.005) | L2: pairs 35815, positions 0.2735, null a 0.2603 (p 0.005), null s 0.2674 (p 0.005)
+  H2 chunk at 100 pairs  latin_vita_caroli_iv                         L3: pairs 100, positions 0.7967, null a 0.4442 (p 0.005), null s 0.7653 (p 0.005)
+  H2 chunk at 50 pairs   latin_vita_caroli_iv                         L3: pairs 50, positions 0.7933, null a 0.4909 (p 0.005), null s 0.7776 (p 0.149)
+  H2 chunk at 25 pairs   latin_vita_caroli_iv                         L3: pairs 25, positions 0.8133, null a 0.5134 (p 0.005), null s 0.7987 (p 0.259)
+  H2 chunk at 10 pairs   latin_vita_caroli_iv                         L3: pairs 10, positions 0.9000, null a 0.6792 (p 0.005), null s 0.9142 (p 1.000)
+  copied 3 at 0.02       draw 19                                      L3: pairs 1343, positions 0.2807, null a 0.2527 (p 0.005), null s 0.2677 (p 0.025) | L2: pairs 35813, positions 0.2600, null a 0.2518 (p 0.030), null s 0.2569 (p 0.025)
+  copied 3 at 0.05       draw 19                                      L3: pairs 1343, positions 0.2964, null a 0.2525 (p 0.005), null s 0.2714 (p 0.015) | L2: pairs 35813, positions 0.2596, null a 0.2510 (p 0.020), null s 0.2560 (p 0.015)
+  copied 3 at 0.1        draw 19                                      L3: pairs 1343, positions 0.2949, null a 0.2520 (p 0.005), null s 0.2700 (p 0.005) | L2: pairs 35813, positions 0.2574, null a 0.2516 (p 0.035), null s 0.2549 (p 0.055)
+  copied 3 at 0.2        draw 19                                      L3: pairs 1343, positions 0.3410, null a 0.2579 (p 0.005), null s 0.3003 (p 0.005) | L2: pairs 35813, positions 0.2684, null a 0.2552 (p 0.005), null s 0.2638 (p 0.005)
+
+==============================================================================================================
+CONTROL TABLE (repeated_stem_runs): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts       L3 pairs other pagesL3 other pages whole positionsL3 other pages whole positions mean a                  L3 p both       L2 pairs other pagesL2 other pages whole positions                  L2 p both
+  H1 uniform                      20           1344 [1344 1344]     0.1290 [0.1248 0.1369]     0.1301 [0.1286 0.1315]     0.6393 [0.2488 0.9751]        35822 [35821 35822]     0.1236 [0.1220 0.1250]     0.4602 [0.0448 0.9801]
+  H1 drawn                        20           1344 [1343 1344]     0.2483 [0.2376 0.2798]     0.2484 [0.2391 0.2598]     0.6468 [0.1343 0.9552]        35814 [35807 35818]     0.2492 [0.2432 0.2616]     0.6592 [0.1990 0.9801]
+  H1 line state                   20           1344 [1343 1344]     0.2553 [0.2388 0.2703]     0.2515 [0.2429 0.2565]     0.4403 [0.0299 0.9453]        35814 [35810 35818]     0.2495 [0.2422 0.2586]     0.6642 [0.1443 0.9552]
+  H2 chunk                        20          308 [88.000 1551]     0.9007 [0.8229 0.9406]     0.5408 [0.4158 0.5925]     0.0050 [0.0050 0.1592]           4474 [3175 8396]     0.5090 [0.4051 0.6902]     0.0050 [0.0050 0.0050]
+  mix chunk                       20          308 [88.000 1551]     0.5856 [0.4924 0.6710]     0.4902 [0.3702 0.5563]     0.0995 [0.0050 0.8905]           4480 [3183 8406]     0.3772 [0.3098 0.4981]     0.0323 [0.0050 0.7264]
+  H2 word                         20          335 [35.000 2008]     0.8049 [0.5787 0.9469]     0.5551 [0.3976 0.8156]     0.0050 [0.0050 0.1095]         11258 [1827 66128]     0.4966 [0.3450 0.8105]     0.0075 [0.0050 0.6617]
+  mix word                        20          335 [35.000 2008]     0.5507 [0.4000 0.7326]     0.4966 [0.3413 0.6745]     0.2985 [0.0100 0.9851]         11256 [1827 66125]     0.3769 [0.3168 0.5110]     0.4602 [0.0100 0.9453]
+  H2 chunk at 100 pairs           20           100 [88.000 100]     0.8867 [0.7967 0.9800]     0.5433 [0.4442 0.6926]     0.0075 [0.0050 0.6716]                          -                          -                          -
+  H2 chunk at 50 pairs            20     50.000 [50.000 50.000]     0.8900 [0.7933 0.9533]     0.5665 [0.4405 0.6749]     0.0597 [0.0050 0.6418]                          -                          -                          -
+  H2 chunk at 25 pairs            20     25.000 [25.000 25.000]     0.9067 [0.8000 0.9867]     0.5510 [0.4519 0.7017]      0.2040 [0.0249 1.000]                          -                          -                          -
+  H2 chunk at 10 pairs            20     10.000 [10.000 10.000]     0.9000 [0.6000 0.9667]     0.5540 [0.4320 0.6943]       1.000 [0.0498 1.000]                          -                          -                          -
+  copied 3 at 0.02                20           1344 [1343 1344]     0.2569 [0.2445 0.2807]     0.2506 [0.2411 0.2616]     0.1791 [0.0199 0.7711]        35813 [35804 35818]     0.2495 [0.2432 0.2633]     0.6219 [0.0299 0.9254]
+  copied 3 at 0.05                20           1344 [1343 1344]     0.2761 [0.2545 0.2964]     0.2517 [0.2408 0.2610]     0.0274 [0.0100 0.2985]        35813 [35804 35818]     0.2514 [0.2417 0.2623]     0.6244 [0.0199 0.9502]
+  copied 3 at 0.1                 20           1344 [1343 1344]     0.2890 [0.2703 0.3251]     0.2512 [0.2416 0.2612]     0.0050 [0.0050 0.0149]        35813 [35804 35818]     0.2536 [0.2428 0.2653]     0.4328 [0.0249 0.8408]
+  copied 3 at 0.2                 20           1344 [1343 1344]     0.3247 [0.3018 0.3495]     0.2526 [0.2463 0.2651]     0.0050 [0.0050 0.0050]        35813 [35804 35818]     0.2567 [0.2442 0.2735]     0.2886 [0.0050 0.9950]
+
+CHECKS (fixed in the registration)
+  H2 seen, runs of 2 L2 p both <= 0.01 over H2 chunk (at least 0.9): 20 of 20 satisfy it  -> pass
+  H1 silent, runs of 3 L3 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+  H1 silent, runs of 2 L2 p both <= 0.01 over H1 uniform, H1 drawn, H1 line state (at most 0.1): 0 of 60 satisfy it  -> pass
+
+VERDICT (rule: L3 p both <= 0.01 per unit)
+  VERDICT: undecided
+  rule sha256 af4d7bf0fcf178d3040f5a7cd6a84bfb9fed61944904bb1a59d82b20e5100dd8, registered 2026-12-04T08:06:59Z; 300 rows, 832 s

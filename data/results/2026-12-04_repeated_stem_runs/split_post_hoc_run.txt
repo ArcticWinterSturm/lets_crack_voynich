@@ -1,0 +1,140 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), data/period/latin_aegidius_corboliensis_medicaminum.txt 12a6201cd999 (period), data/period/latin_alphita.txt 578dddb0f139 (period), data/period/latin_bacon_secretum_secretorum.txt e3d7f093e29e (period), data/period/latin_bernard_gordon_de_crisi.txt 6b56ae67aaff (period), data/period/latin_carpini_historia_mongalorum.txt 5a7234e76024 (period), data/period/latin_de_bury_philobiblon.txt 841a9995b3f5 (period), data/period/latin_gesta_romanorum.txt f50b9021f4f9 (period), data/period/latin_herbarium_egerton747.txt e3ea3f6de425 (period), data/period/latin_kalila_et_dimna.txt 93cdceda3ac0 (period), data/period/latin_kempis_imitatio_christi.txt 7f531c8bcf78 (period) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+POST HOC (after the look at phrase_runs.py; no registration, no verdict). Nulls: x = the prefix dealt with the stem before held and (runs of e, ending) dealt with the stem after held, independently; sn = the whole adjustment dealt with both neighbouring stems held. p = (1 + nulls >= value) / (1 + draws).
+
+PLANTS on the words, stems and shape of B hand 2, stem N4, 10 texts each, 200 draws a null; seen = positions over the null at p <= 0.01
+  H1 drawn         runs of 2: null x: seen 0 of 10, median excess +0.0024, movable 0.32; null sn: seen 0 of 10, median excess -0.0000, movable 0.05
+  H1 drawn         runs of 3: null x: seen 0 of 10, median excess -0.0027, movable 0.53; null sn: seen 0 of 10, median excess -0.0006, movable 0.13
+  H2 chunk         runs of 2: null x: seen 10 of 10, median excess +0.0168, movable 0.14; null sn: seen 0 of 10, median excess +0.0000, movable 0.03
+  H2 chunk         runs of 3: null x: seen 10 of 10, median excess +0.0317, movable 0.22; null sn: seen 0 of 10, median excess +0.0004, movable 0.10
+  copied 3 at 0.1  runs of 2: null x: seen 3 of 10, median excess +0.0030, movable 0.32; null sn: seen 0 of 10, median excess -0.0000, movable 0.05
+  copied 3 at 0.1  runs of 3: null x: seen 7 of 10, median excess +0.0258, movable 0.53; null sn: seen 0 of 10, median excess +0.0010, movable 0.13
+  copied 3 at 0.2  runs of 2: null x: seen 5 of 10, median excess +0.0048, movable 0.32; null sn: seen 0 of 10, median excess -0.0000, movable 0.05
+  copied 3 at 0.2  runs of 3: null x: seen 10 of 10, median excess +0.0420, movable 0.53; null sn: seen 0 of 10, median excess +0.0034, movable 0.13
+
+UNIT B hands 2 and 3, stem N4: 21810 words; 500 draws a null
+  runs of 2: movable x 0.28 (the smaller of its two dealings), sn 0.04
+    other pages            119116 pairs  positions 0.2310   nulls: x 0.2316 (sd 0.0013, p 0.675), sn 0.2310 (sd 0.0000, p 1.000)
+    other pages            119116 pairs  phrases   0.0626   nulls: x 0.0622 (sd 0.0007, p 0.277), sn 0.0623 (sd 0.0003, p 0.102)
+    same quire other page   48545 pairs  positions 0.2575   nulls: x 0.2566 (sd 0.0018, p 0.315), sn 0.2575 (sd 0.0000, p 1.000)
+    same quire other page   48545 pairs  phrases   0.0754   nulls: x 0.0753 (sd 0.0012, p 0.465), sn 0.0753 (sd 0.0005, p 0.369)
+    other quires            70571 pairs  positions 0.2128   nulls: x 0.2144 (sd 0.0013, p 0.882), sn 0.2128 (sd 0.0000, p 1.000)
+    other quires            70571 pairs  phrases   0.0538   nulls: x 0.0531 (sd 0.0008, p 0.194), sn 0.0533 (sd 0.0003, p 0.060)
+  runs of 3: movable x 0.50 (the smaller of its two dealings), sn 0.12
+    other pages              4552 pairs  positions 0.2354   nulls: x 0.2347 (sd 0.0046, p 0.421), sn 0.2347 (sd 0.0015, p 0.311)
+    other pages              4552 pairs  phrases   0.0264   nulls: x 0.0234 (sd 0.0018, p 0.066), sn 0.0240 (sd 0.0010, p 0.014)
+    same quire other page    2060 pairs  positions 0.2675   nulls: x 0.2605 (sd 0.0060, p 0.146), sn 0.2662 (sd 0.0021, p 0.285)
+    same quire other page    2060 pairs  phrases   0.0379   nulls: x 0.0293 (sd 0.0030, p 0.004), sn 0.0339 (sd 0.0019, p 0.028)
+    other quires             2492 pairs  positions 0.2089   nulls: x 0.2133 (sd 0.0053, p 0.796), sn 0.2086 (sd 0.0018, p 0.445)
+    other quires             2492 pairs  phrases   0.0169   nulls: x 0.0186 (sd 0.0019, p 0.850), sn 0.0159 (sd 0.0007, p 0.154)
+
+UNIT B hands 2 and 3, stem N3: 21810 words; 500 draws a null
+  runs of 2: movable x 0.23 (the smaller of its two dealings), sn 0.02
+    other pages             50018 pairs  positions 0.3735   nulls: x 0.3759 (sd 0.0014, p 0.954), sn 0.3735 (sd 0.0000, p 1.000)
+    other pages             50018 pairs  phrases   0.1491   nulls: x 0.1512 (sd 0.0014, p 0.922), sn 0.1490 (sd 0.0003, p 0.369)
+    same quire other page   20838 pairs  positions 0.4115   nulls: x 0.4142 (sd 0.0021, p 0.916), sn 0.4115 (sd 0.0000, p 1.000)
+    same quire other page   20838 pairs  phrases   0.1757   nulls: x 0.1797 (sd 0.0022, p 0.970), sn 0.1759 (sd 0.0004, p 0.703)
+    other quires            29180 pairs  positions 0.3464   nulls: x 0.3486 (sd 0.0016, p 0.918), sn 0.3464 (sd 0.0000, p 1.000)
+    other quires            29180 pairs  phrases   0.1301   nulls: x 0.1308 (sd 0.0015, p 0.665), sn 0.1298 (sd 0.0004, p 0.208)
+  runs of 3: movable x 0.43 (the smaller of its two dealings), sn 0.09
+    other pages              1192 pairs  positions 0.4055   nulls: x 0.4100 (sd 0.0065, p 0.752), sn 0.4038 (sd 0.0023, p 0.259)
+    other pages              1192 pairs  phrases   0.1007   nulls: x 0.0941 (sd 0.0061, p 0.146), sn 0.0978 (sd 0.0026, p 0.188)
+    same quire other page     554 pairs  positions 0.4507   nulls: x 0.4531 (sd 0.0103, p 0.605), sn 0.4497 (sd 0.0045, p 0.441)
+    same quire other page     554 pairs  phrases   0.1408   nulls: x 0.1238 (sd 0.0101, p 0.072), sn 0.1377 (sd 0.0047, p 0.347)
+    other quires              638 pairs  positions 0.3662   nulls: x 0.3725 (sd 0.0081, p 0.772), sn 0.3639 (sd 0.0019, p 0.140)
+    other quires              638 pairs  phrases   0.0658   nulls: x 0.0683 (sd 0.0063, p 0.701), sn 0.0632 (sd 0.0023, p 0.206)
+
+UNIT B hand 2, stem N4: 10843 words; 500 draws a null
+  runs of 2: movable x 0.32 (the smaller of its two dealings), sn 0.05
+    other pages             35818 pairs  positions 0.2803   nulls: x 0.2803 (sd 0.0020, p 0.477), sn 0.2803 (sd 0.0000, p 1.000)
+    other pages             35818 pairs  phrases   0.0879   nulls: x 0.0882 (sd 0.0015, p 0.561), sn 0.0874 (sd 0.0006, p 0.206)
+    same quire other page   25148 pairs  positions 0.2950   nulls: x 0.2950 (sd 0.0025, p 0.485), sn 0.2950 (sd 0.0000, p 1.000)
+    same quire other page   25148 pairs  phrases   0.0969   nulls: x 0.0971 (sd 0.0020, p 0.535), sn 0.0966 (sd 0.0007, p 0.317)
+    other quires            10670 pairs  positions 0.2456   nulls: x 0.2455 (sd 0.0021, p 0.497), sn 0.2456 (sd 0.0000, p 1.000)
+    other quires            10670 pairs  phrases   0.0666   nulls: x 0.0674 (sd 0.0014, p 0.703), sn 0.0659 (sd 0.0007, p 0.160)
+  runs of 3: movable x 0.53 (the smaller of its two dealings), sn 0.13
+    other pages              1344 pairs  positions 0.2986   nulls: x 0.2906 (sd 0.0074, p 0.142), sn 0.2952 (sd 0.0025, p 0.092)
+    other pages              1344 pairs  phrases   0.0476   nulls: x 0.0381 (sd 0.0041, p 0.018), sn 0.0441 (sd 0.0027, p 0.114)
+    same quire other page    1099 pairs  positions 0.3048   nulls: x 0.2957 (sd 0.0083, p 0.138), sn 0.3011 (sd 0.0029, p 0.118)
+    same quire other page    1099 pairs  phrases   0.0519   nulls: x 0.0396 (sd 0.0049, p 0.014), sn 0.0479 (sd 0.0032, p 0.140)
+    other quires              245 pairs  positions 0.2707   nulls: x 0.2679 (sd 0.0122, p 0.433), sn 0.2686 (sd 0.0031, p 0.337)
+    other quires              245 pairs  phrases   0.0286   nulls: x 0.0312 (sd 0.0048, p 0.846), sn 0.0270 (sd 0.0024, p 0.565)
+
+UNIT B hand 2, stem N3: 10843 words; 500 draws a null
+  runs of 2: movable x 0.26 (the smaller of its two dealings), sn 0.03
+    other pages             18165 pairs  positions 0.4036   nulls: x 0.4056 (sd 0.0019, p 0.844), sn 0.4036 (sd 0.0000, p 1.000)
+    other pages             18165 pairs  phrases   0.1732   nulls: x 0.1769 (sd 0.0021, p 0.962), sn 0.1732 (sd 0.0005, p 0.495)
+    same quire other page   12187 pairs  positions 0.4370   nulls: x 0.4396 (sd 0.0025, p 0.854), sn 0.4370 (sd 0.0000, p 1.000)
+    same quire other page   12187 pairs  phrases   0.1999   nulls: x 0.2048 (sd 0.0028, p 0.970), sn 0.2001 (sd 0.0005, p 0.711)
+    other quires             5978 pairs  positions 0.3356   nulls: x 0.3363 (sd 0.0026, p 0.605), sn 0.3356 (sd 0.0000, p 1.000)
+    other quires             5978 pairs  phrases   0.1189   nulls: x 0.1201 (sd 0.0023, p 0.701), sn 0.1184 (sd 0.0009, p 0.395)
+  runs of 3: movable x 0.47 (the smaller of its two dealings), sn 0.11
+    other pages               501 pairs  positions 0.4291   nulls: x 0.4211 (sd 0.0124, p 0.259), sn 0.4240 (sd 0.0052, p 0.210)
+    other pages               501 pairs  phrases   0.1277   nulls: x 0.1166 (sd 0.0105, p 0.164), sn 0.1243 (sd 0.0055, p 0.351)
+    same quire other page     373 pairs  positions 0.4647   nulls: x 0.4548 (sd 0.0137, p 0.238), sn 0.4603 (sd 0.0062, p 0.287)
+    same quire other page     373 pairs  phrases   0.1528   nulls: x 0.1373 (sd 0.0134, p 0.144), sn 0.1492 (sd 0.0072, p 0.395)
+    other quires              128 pairs  positions 0.3255   nulls: x 0.3229 (sd 0.0207, p 0.447), sn 0.3183 (sd 0.0053, p 0.144)
+    other quires              128 pairs  phrases   0.0547   nulls: x 0.0563 (sd 0.0079, p 0.727), sn 0.0518 (sd 0.0046, p 0.573)
+
+UNIT B hand 3, stem N4: 10967 words; 500 draws a null
+  runs of 2: movable x 0.30 (the smaller of its two dealings), sn 0.05
+    other pages             24933 pairs  positions 0.2144   nulls: x 0.2124 (sd 0.0024, p 0.218), sn 0.2144 (sd 0.0000, p 1.000)
+    other pages             24933 pairs  phrases   0.0516   nulls: x 0.0509 (sd 0.0013, p 0.331), sn 0.0517 (sd 0.0006, p 0.567)
+    same quire other page   23396 pairs  positions 0.2171   nulls: x 0.2151 (sd 0.0026, p 0.226), sn 0.2171 (sd 0.0000, p 1.000)
+    same quire other page   23396 pairs  phrases   0.0523   nulls: x 0.0517 (sd 0.0014, p 0.359), sn 0.0525 (sd 0.0006, p 0.593)
+    other quires             1537 pairs  positions 0.1724   nulls: x 0.1715 (sd 0.0040, p 0.427), sn 0.1724 (sd 0.0000, p 1.000)
+    other quires             1537 pairs  phrases   0.0403   nulls: x 0.0383 (sd 0.0028, p 0.259), sn 0.0395 (sd 0.0004, p 0.130)
+  runs of 3: movable x 0.56 (the smaller of its two dealings), sn 0.18
+    other pages               992 pairs  positions 0.2238   nulls: x 0.2194 (sd 0.0084, p 0.317), sn 0.2256 (sd 0.0033, p 0.705)
+    other pages               992 pairs  phrases   0.0212   nulls: x 0.0171 (sd 0.0031, p 0.140), sn 0.0169 (sd 0.0020, p 0.038)
+    same quire other page     961 pairs  positions 0.2248   nulls: x 0.2205 (sd 0.0086, p 0.331), sn 0.2264 (sd 0.0034, p 0.687)
+    same quire other page     961 pairs  phrases   0.0219   nulls: x 0.0177 (sd 0.0032, p 0.140), sn 0.0175 (sd 0.0020, p 0.038)
+    other quires               31 pairs  positions 0.1935   nulls: x 0.1864 (sd 0.0337, p 0.467), sn 0.2003 (sd 0.0107, p 0.878)
+    other quires               31 pairs  phrases   0.0000   nulls: x 0.0006 (sd 0.0043, p 1.000), sn 0.0000 (sd 0.0000, p 1.000)
+
+UNIT B hand 3, stem N3: 10967 words; 500 draws a null
+  runs of 2: movable x 0.25 (the smaller of its two dealings), sn 0.02
+    other pages              9352 pairs  positions 0.3684   nulls: x 0.3715 (sd 0.0030, p 0.850), sn 0.3684 (sd 0.0000, p 1.000)
+    other pages              9352 pairs  phrases   0.1375   nulls: x 0.1397 (sd 0.0030, p 0.766), sn 0.1378 (sd 0.0005, p 0.731)
+    same quire other page    8649 pairs  positions 0.3755   nulls: x 0.3783 (sd 0.0032, p 0.814), sn 0.3755 (sd 0.0000, p 1.000)
+    same quire other page    8649 pairs  phrases   0.1415   nulls: x 0.1439 (sd 0.0033, p 0.770), sn 0.1418 (sd 0.0005, p 0.731)
+    other quires              703 pairs  positions 0.2817   nulls: x 0.2886 (sd 0.0058, p 0.900), sn 0.2817 (sd 0.0000, p 1.000)
+    other quires              703 pairs  phrases   0.0882   nulls: x 0.0886 (sd 0.0061, p 0.585), sn 0.0882 (sd 0.0000, p 1.000)
+  runs of 3: movable x 0.47 (the smaller of its two dealings), sn 0.11
+    other pages               192 pairs  positions 0.4149   nulls: x 0.4412 (sd 0.0145, p 0.976), sn 0.4206 (sd 0.0044, p 0.930)
+    other pages               192 pairs  phrases   0.1094   nulls: x 0.0918 (sd 0.0134, p 0.154), sn 0.1069 (sd 0.0026, p 0.517)
+    same quire other page     181 pairs  positions 0.4217   nulls: x 0.4501 (sd 0.0153, p 0.978), sn 0.4277 (sd 0.0047, p 0.930)
+    same quire other page     181 pairs  phrases   0.1160   nulls: x 0.0971 (sd 0.0142, p 0.146), sn 0.1133 (sd 0.0028, p 0.517)
+    other quires               11 pairs  positions 0.3030   nulls: x 0.2942 (sd 0.0627, p 0.515), sn 0.3030 (sd 0.0000, p 1.000)
+    other quires               11 pairs  phrases   0.0000   nulls: x 0.0058 (sd 0.0223, p 1.000), sn 0.0000 (sd 0.0000, p 1.000)
+
+UNIT A hand 1, stem N4: 10573 words; 500 draws a null
+  runs of 2: movable x 0.08 (the smaller of its two dealings), sn 0.01
+    other pages              5586 pairs  positions 0.6015   nulls: x 0.6016 (sd 0.0024, p 0.535), sn 0.6015 (sd 0.0000, p 1.000)
+    other pages              5586 pairs  phrases   0.3863   nulls: x 0.3852 (sd 0.0044, p 0.397), sn 0.3863 (sd 0.0003, p 0.535)
+    same quire other page     730 pairs  positions 0.6007   nulls: x 0.5971 (sd 0.0028, p 0.132), sn 0.6007 (sd 0.0000, p 1.000)
+    same quire other page     730 pairs  phrases   0.3904   nulls: x 0.3783 (sd 0.0050, p 0.012), sn 0.3897 (sd 0.0007, p 0.489)
+    other quires             4856 pairs  positions 0.6016   nulls: x 0.6023 (sd 0.0025, p 0.621), sn 0.6016 (sd 0.0000, p 1.000)
+    other quires             4856 pairs  phrases   0.3857   nulls: x 0.3863 (sd 0.0047, p 0.573), sn 0.3857 (sd 0.0003, p 0.774)
+  runs of 3: movable x 0.20 (the smaller of its two dealings), sn 0.05
+    other pages                76 pairs  positions 0.6272   nulls: x 0.6223 (sd 0.0109, p 0.413), sn 0.6249 (sd 0.0022, p 0.487)
+    other pages                76 pairs  phrases   0.3158   nulls: x 0.3181 (sd 0.0175, p 0.689), sn 0.3158 (sd 0.0000, p 1.000)
+    same quire other page      15 pairs  positions 0.8000   nulls: x 0.7844 (sd 0.0185, p 0.405), sn 0.8000 (sd 0.0000, p 1.000)
+    same quire other page      15 pairs  phrases   0.6000   nulls: x 0.5101 (sd 0.0641, p 0.184), sn 0.6000 (sd 0.0000, p 1.000)
+    other quires               61 pairs  positions 0.5847   nulls: x 0.5824 (sd 0.0127, p 0.513), sn 0.5819 (sd 0.0027, p 0.487)
+    other quires               61 pairs  phrases   0.2459   nulls: x 0.2708 (sd 0.0152, p 1.000), sn 0.2459 (sd 0.0000, p 1.000)
+
+UNIT A hand 1, stem N3: 10573 words; 500 draws a null
+  runs of 2: movable x 0.08 (the smaller of its two dealings), sn 0.00
+    other pages              4252 pairs  positions 0.6992   nulls: x 0.6980 (sd 0.0029, p 0.365), sn 0.6992 (sd 0.0000, p 1.000)
+    other pages              4252 pairs  phrases   0.5068   nulls: x 0.5042 (sd 0.0056, p 0.307), sn 0.5067 (sd 0.0001, p 0.505)
+    same quire other page     613 pairs  positions 0.6648   nulls: x 0.6603 (sd 0.0030, p 0.104), sn 0.6648 (sd 0.0000, p 1.000)
+    same quire other page     613 pairs  phrases   0.4649   nulls: x 0.4540 (sd 0.0053, p 0.036), sn 0.4641 (sd 0.0008, p 0.505)
+    other quires             3639 pairs  positions 0.7050   nulls: x 0.7044 (sd 0.0031, p 0.453), sn 0.7050 (sd 0.0000, p 1.000)
+    other quires             3639 pairs  phrases   0.5139   nulls: x 0.5127 (sd 0.0060, p 0.453), sn 0.5139 (sd 0.0000, p 1.000)
+  runs of 3: movable x 0.16 (the smaller of its two dealings), sn 0.03
+    other pages                55 pairs  positions 0.7333   nulls: x 0.7261 (sd 0.0138, p 0.369), sn 0.7333 (sd 0.0000, p 1.000)
+    other pages                55 pairs  phrases   0.4364   nulls: x 0.4432 (sd 0.0198, p 0.802), sn 0.4364 (sd 0.0000, p 1.000)
+    same quire other page      15 pairs  positions 0.8000   nulls: x 0.7887 (sd 0.0111, p 0.493), sn 0.8000 (sd 0.0000, p 1.000)
+    same quire other page      15 pairs  phrases   0.6000   nulls: x 0.5339 (sd 0.0474, p 0.257), sn 0.6000 (sd 0.0000, p 1.000)
+    other quires               40 pairs  positions 0.7083   nulls: x 0.7026 (sd 0.0184, p 0.447), sn 0.7083 (sd 0.0000, p 1.000)
+    other quires               40 pairs  phrases   0.3750   nulls: x 0.4092 (sd 0.0219, p 1.000), sn 0.3750 (sd 0.0000, p 1.000)
