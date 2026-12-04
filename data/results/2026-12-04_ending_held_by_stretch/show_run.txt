@@ -1,0 +1,253 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+ending_show: stem N4; families y / dy, ain / aiin
+
+== f66r, his reading from paper (box.sources.f66r.lines('paper'))
+  P f66r.50    pdaiin[aiin] oteedy[dy] opchedy[dy] chap chefchy[y] shddy[dy] ypches cholpchd okedals   | dy:y 3:1, aiin:ain 1:0, -eody:-edy 0:2
+    f66r.51    sair shekey[y] qokeedar okal okedy[dy] qokeedy[dy] qokal okedy[dy] qokshd   | dy:y 3:1, aiin:ain 0:0, -eody:-edy 0:3
+    f66r.52    ykshedy[dy] chady[dy] cthdy[dy] qokees cheeo okchody[dy] chekeey[y] chedy[dy] chckhy[y]   | dy:y 5:2, aiin:ain 0:0, -eody:-edy 0:2
+    f66r.53    shdy[dy] qotedy[dy] chdy[dy] chedy[dy] qotedal chcpheor ykady[dy] dar *qotey[y] kolar   | dy:y 5:1, aiin:ain 0:0, -eody:-edy 0:2
+    f66r.54    qokeeody[dy] qokeody[dy] qokeody[dy] qokar sheky[y] qokeeody[dy] okedy[dy] kodary[y]   | dy:y 5:2, aiin:ain 0:0, -eody:-edy 4:1
+    f66r.55    ykeeody[dy] choekeey[y] okeody[dy] chekeody[dy] *qokeey[y] dyky[y] chctho rotaiin[aiin]   | dy:y 3:3, aiin:ain 1:0, -eody:-edy 3:0
+    f66r.56    dsheol okaiin[aiin] sheodaiin[aiin]   | dy:y 0:0, aiin:ain 2:0, -eody:-edy 0:0
+  P f66r.57    tocpheey[y] dol kaody[dy] qokeody[dy] *qokshy[y] qopaiin[aiin] dair yko das okyd   | dy:y 2:2, aiin:ain 1:0, -eody:-edy 1:0
+    f66r.58    dsholdaiir dalky[y] shky[y] qoky[y] shekair choty[y] dar okeey[y] shdy[dy] ykol   | dy:y 1:5, aiin:ain 0:0, -eody:-edy 0:0
+    f66r.59    qocheky[y] shcthy[y] dalal shedy[dy] chetar sheod shokaiir chckhey[y] dard   | dy:y 1:3, aiin:ain 0:0, -eody:-edy 0:1
+    f66r.60    shor sheodal sholdy[dy] qokchedy[dy] *qopchy[y] qoty[y] chedaiir chees kardy[dy]   | dy:y 3:2, aiin:ain 0:0, -eody:-edy 0:1
+    f66r.61    *qokchey[y] qokaiir cheky[y] daly[y] daiin[aiin] dalshedy[dy] chedy[dy] lkarol *okedy[dy]   | dy:y 3:3, aiin:ain 1:0, -eody:-edy 0:3
+    f66r.62    ol cheeky[y] daiir chky[y] axor akar sh y daiin[aiin]   | dy:y 0:2, aiin:ain 1:0, -eody:-edy 0:0
+  P f66r.63    pchof sholfosdaiin[aiin] qotar otalor fchedys chedy[dy] dar odair ofaram   | dy:y 1:0, aiin:ain 1:0, -eody:-edy 0:1
+    f66r.64    dalcheeeky[y] sheol dairody[dy] chekchy[y] shed ykesho l lor sheor cheal   | dy:y 1:2, aiin:ain 0:0, -eody:-edy 0:0
+    f66r.65    dorshedy[dy] okar shedy[dy] kcheody[dy] chxar daly[y] fchdar cheor aly[y] ry[y]   | dy:y 3:3, aiin:ain 0:0, -eody:-edy 1:2
+    f66r.66    shor shckheody[dy] dal shedy[dy] qokor al shes   | dy:y 2:0, aiin:ain 0:0, -eody:-edy 1:1
+  P f66r.67    psheody[dy] cfhol shofol okeody[dy] qokaldy[dy] ytarody[dy] shedy[dy] shedy[dy] dair   | dy:y 6:0, aiin:ain 0:0, -eody:-edy 2:2
+    f66r.68    sair ol daiin[aiin] daiin[aiin] dal dol cheody[dy] dairaly[y] dairal dolarshydor   | dy:y 1:1, aiin:ain 2:0, -eody:-edy 1:0
+    f66r.69    tosheo qokaldy[dy] *oky[y] ol kcheeky[y] qoky[y] dary[y] okees oly[y]   | dy:y 1:5, aiin:ain 0:0, -eody:-edy 0:0
+  P f66r.70    todeeey[y] keody[dy] chdy[dy] keody[dy] shedy[dy] shekeefy[y] chdy[dy] sheol shol *kedy[dy] daly[y]   | dy:y 6:3, aiin:ain 0:0, -eody:-edy 2:2
+    f66r.71    raiir cheol kal sheody[dy] chcthedy[dy] dal shol qokeody[dy] chody[dy] kechody[dy]   | dy:y 5:0, aiin:ain 0:0, -eody:-edy 2:1
+    f66r.72    sshedy[dy] *oteedy[dy] ykeeody[dy] sheocthy[y] ol ld lshedy[dy] chokeey[y] chekey[y] *chey[y]   | dy:y 4:4, aiin:ain 0:0, -eody:-edy 1:3
+    f66r.73    ysheeod qoteeod qotol *qoky[y] *chckhedy[dy] *shey[y] dcheol cheky[y] cheo dor   | dy:y 1:3, aiin:ain 0:0, -eody:-edy 0:1
+    f66r.74    ydaiin[aiin] *shedy[dy] otchedy[dy] oteochey[y] tolchedy[dy] lsheody[dy] qoky[y] daiin[aiin] otam   | dy:y 4:2, aiin:ain 2:0, -eody:-edy 1:3
+    f66r.75    tcheo sheor oteody[dy] lpchees ol ar alkey[y] *otey[y] ltsholy[y] shecthy[y] rol   | dy:y 1:4, aiin:ain 0:0, -eody:-edy 1:0
+    f66r.76    daiin[aiin] sheol qocthedy[dy] *qokedy[dy] lchey[y] *qokaly[y] shcthy[y] qotal otchdy[dy]   | dy:y 3:3, aiin:ain 1:0, -eody:-edy 0:2
+    f66r.77    *qokey[y] ar olkeol qokal cheoky[y] *ykchdy[dy] chody[dy] sheody[dy] qoky[y] ldy[dy]   | dy:y 4:3, aiin:ain 0:0, -eody:-edy 1:0
+    f66r.78    dor aiin sheeol lshedy[dy] *lchedy[dy] *cheedy[dy] shekol dalol lodaiin[aiin]   | dy:y 3:0, aiin:ain 1:0, -eody:-edy 0:3
+    f66r.79    sheol oteey[y] ldaiin[aiin] okalchedy[dy] *pchedy[dy] kody[dy] qotchedy[dy] cphedy[dy]   | dy:y 5:1, aiin:ain 1:0, -eody:-edy 0:4
+    f66r.80    daiin[aiin] *shey[y] qoteoly[y] raiin[aiin] *sheedy[dy] shcthy[y] lkeol qokol dkar   | dy:y 1:3, aiin:ain 2:0, -eody:-edy 0:1
+    f66r.81    *lchey[y] lkeedy[dy] chety[y] shekaly[y] shckhar   | dy:y 1:3, aiin:ain 0:0, -eody:-edy 0:1
+
+== f75r (box.sources)
+  P f75r.1     kchedykary[y] okeey[y] qokar shyk chedy[dy] qotar shedy[dy]   | dy:y 2:2, aiin:ain 0:0
+    f75r.2     dain[ain] *shey[y] ly[y] ssheol qolchhdy[dy] chedykar chekeedy[dy] ror   | dy:y 2:2, aiin:ain 0:1
+    f75r.3     qokain[ain] chal orchey[y] qey[y] kain[ain] sheeky[y] ltain[ain] olkar or   | dy:y 0:3, aiin:ain 0:3
+    f75r.4     dackhy[y] lkamo ykeey[y] lshey[y] kal dy[y] shey[y] ok shey[y] *qokeedy[dy]   | dy:y 1:6, aiin:ain 0:0
+    f75r.5     shey[y] kar *chey[y] ckhey[y] r ain ol olsheedy[dy] *qokeey[y] qoky[y]   | dy:y 1:5, aiin:ain 0:0
+    f75r.6     pcheykeeor olky[y] dar okey[y] qokain[ain] chcthy[y] *qokeedy[dy] *qoky[y]   | dy:y 1:4, aiin:ain 0:1
+    f75r.7     pchedy[dy] qokshdy[dy] ytain[ain] *chedy[dy] qokar *chy[y] lol *chedy[dy] qoky[y]   | dy:y 4:2, aiin:ain 0:1
+    f75r.8     sor *chey[y] qokardy[dy] dsheckhy[y] qokain[ain] chckhy[y] *lshedy[dy] *okeedy[dy]   | dy:y 3:3, aiin:ain 0:1
+    f75r.9     qokchdy[dy] chcthy[y] lo qokedy[dy] qokan checkhy[y] qokar olchedy[dy] sal   | dy:y 3:2, aiin:ain 0:0
+    f75r.10    dshor qotar *chdy[dy] shey[y] qokain[ain] chckhy[y] dy[y] otey[y] *tedy[dy] lchedy[dy]   | dy:y 3:4, aiin:ain 0:1
+    f75r.11    qokeedy[dy] qokair oly[y] qokeedy[dy] dy[y] qokal okar *shedy[dy] dor chekam   | dy:y 3:2, aiin:ain 0:0
+    f75r.12    ssheckhy[y] qokal oly[y] *shey[y] r ol *cheey[y] shey[y] dy[y] olshedy[dy] *qoky[y]   | dy:y 1:7, aiin:ain 0:0
+    f75r.13    pchedy[dy] *keedy[dy] qokedy[dy] qokedy[dy] qokedy[dy] qokedy[dy] qokain[ain] olshedy[dy]   | dy:y 7:0, aiin:ain 0:1
+    f75r.14    sain[ain] al keishy[y] qokain[ain] dy[y] olshedy[dy] qokain[ain] chckhy[y] qokain[ain] otar aly[y]   | dy:y 1:4, aiin:ain 0:4
+    f75r.15    sain[ain] qokain[ain] qolkeeoly[y] *saiin[aiin] *chedy[dy] sol or *shedy[dy] okchdy[dy] *qoky[y]   | dy:y 3:2, aiin:ain 1:2
+    f75r.16    dshedy[dy] qokar sheedy[dy] lch shokain[ain] *chy[y] okshedy[dy] qokain[ain] *chedy[dy]   | dy:y 4:1, aiin:ain 0:2
+    f75r.17    pchedar shepchy[y] lshedary[y] dal shal *shy[y] kol *shedy[dy] qokam   | dy:y 1:3, aiin:ain 0:0
+    f75r.18    sol sheedy[dy] qol shedy[dy] qol otain[ain] char sar oly[y]   | dy:y 2:1, aiin:ain 0:1
+    f75r.19    qokshedy[dy] qol *shey[y] qoky[y] shey[y] ithey[y] qokain[ain] ar   | dy:y 1:4, aiin:ain 0:1
+    f75r.20    ry[y] shey[y] qor *chey[y] *lchey[y] lo ydain[ain] shey[y] qokain[ain]   | dy:y 0:5, aiin:ain 0:2
+    f75r.21    oqokain[ain] chey[y] qckhsy[y] or ysheor ol lor am   | dy:y 0:2, aiin:ain 0:1
+    f75r.22    odar shey[y] qokain[ain] *chedy[dy] or shey[y] kar chedy[dy] sar   | dy:y 2:2, aiin:ain 0:1
+    f75r.23    *pchey[y] *kshey[y] qokeey[y] qokal sshey[y] qol chedyqokam   | dy:y 0:4, aiin:ain 0:0
+    f75r.24    qokain[ain] olkeey[y] qolkary[y] *sain[ain] checthy[y] lor ol   | dy:y 0:3, aiin:ain 0:2
+    f75r.25    sain[ain] shckhy[y] *qokeedy[dy] shy[y] dy[y] qokeedy[dy] *lchedy[dy] ram   | dy:y 3:3, aiin:ain 0:1
+    f75r.26    dain[ain] ol sheol dain[ain] ol qoly[y] dar ajy[dy]   | dy:y 1:1, aiin:ain 0:2
+  P f75r.27    pdalshor shtol *qoty[y] pshar *shedy[dy] okaldy[dy] dar otar otody[dy] dy[y] rol   | dy:y 3:2, aiin:ain 0:0
+    f75r.28    tchedy[dy] *pchedy[dy] *qokeey[y] sol oldair shecthy[y] qol l sheedy[dy] *qokeedy[dy] lolchedy[dy]   | dy:y 5:2, aiin:ain 0:0
+    f75r.29    dain[ain] chkal dy[y] lo lkaiin[aiin] ol okeedyqol dain[ain] *olchey[y] qokeedy[dy] chedy[dy] qotan   | dy:y 2:2, aiin:ain 1:2
+    f75r.30    qo dain[ain] *cheeky[y] *qokey[y] qokain[ain] cheky[y] qokal dain[ain] chedy[dy] o kalol shedy[dy] okar olom   | dy:y 2:3, aiin:ain 0:3
+    f75r.31    dshedy[dy] qokey[y] chckhy[y] qokar shedy[dy] *chey[y] qoked *qokedy[dy] daldy[dy]   | dy:y 4:3, aiin:ain 0:0
+  P f75r.32    polshy[y] dal shedy[dy] qokain[ain] dar chsdy[dy] shedy[dy] qotar shedy[dy] *ldy[dy]   | dy:y 5:1, aiin:ain 0:1
+    f75r.33    *qokeey[y] l shedy[dy] qo l *chedy[dy] qokain[ain] *chcthedy[dy] ltedy[dy] darom   | dy:y 4:1, aiin:ain 0:1
+    f75r.34    s *olkedy[dy] okal dar oty[y] okar otar ol kain[ain] oltedy[dy]   | dy:y 2:1, aiin:ain 0:1
+    f75r.35    qokain[ain] sheety[y] qokain[ain] dar dar shedy[dy] qokain[ain] *oldy[dy]   | dy:y 2:1, aiin:ain 0:3
+    f75r.36    sol *keedy[dy] qokeedy[dy] *qokey[y] okar otar dardardy[dy]   | dy:y 3:1, aiin:ain 0:0
+    f75r.37    *qokedy[dy] dy[y] sheety[y] qokedy[dy] qokeedy[dy] qokechdy[dy] lol   | dy:y 4:2, aiin:ain 0:0
+    f75r.38    qokeedy[dy] qokeedy[dy] qokedy[dy] qokedy[dy] qokeedy[dy] ldy[dy]   | dy:y 6:0, aiin:ain 0:0
+    f75r.39    yshedy[dy] qokeedy[dy] qokeedy[dy] olkeedy[dy] otey[y] koldy[dy]   | dy:y 5:1, aiin:ain 0:0
+    f75r.40    dar shedy[dy] qokain[ain] shedy[dy] dal keedy[dy] rshedy[dy]   | dy:y 4:0, aiin:ain 0:1
+    f75r.41    sokeedy[dy] qokeedy[dy] *oteedy[dy] *qoky[y] dy[y] *keedy[dy] sy[y]   | dy:y 4:3, aiin:ain 0:0
+    f75r.42    dshedy[dy] qokedy[dy] qokeedy[dy] *qoteey[y] *qoteedy[dy] dor   | dy:y 4:1, aiin:ain 0:0
+    f75r.43    yshedy[dy] chekar oldy[dy] qokain[ain] chkar otar oldy[dy]   | dy:y 3:0, aiin:ain 0:1
+    f75r.44    dchedy[dy] sain[ain] okedy[dy] qokedy[dy] otedy[dy] okoldy[dy] otar otam olaiin[aiin] ch dar dy[y]   | dy:y 5:1, aiin:ain 1:1
+    f75r.45    *sshedy[dy] shckhy[y] *qokey[y] *okedy[dy] sarol *oty[y] *otedy[dy] qotedy[dy] otedy[dy] *okaiin[aiin]   | dy:y 5:3, aiin:ain 1:0
+    f75r.46    *qokey[y] *qokedy[dy] sheol qokedy[dy] dain[ain] shedy[dy] otol chedy[dy] olor   | dy:y 4:1, aiin:ain 0:1
+  P f75r.47    sal okeedy[dy]   | dy:y 1:0, aiin:ain 0:0
+    f75r.48    *daly[y] *ychey[y]   | dy:y 0:2, aiin:ain 0:0
+    f75r.49    sols dara   | dy:y 0:0, aiin:ain 0:0
+    f75r.50    ychty[y]   | dy:y 0:1, aiin:ain 0:0
+    f75r.51    saino   | dy:y 0:0, aiin:ain 0:0
+    f75r.52    saldy[dy]   | dy:y 1:0, aiin:ain 0:0
+    f75r.53    dainy[y]   | dy:y 0:1, aiin:ain 0:0
+
+== family y: the 10 longest stretches of one stem with one ending, language B
+   17 words, stem `k y`, ending y (long in B 0.55), f103v.20 to f103v.35: 12 lines, 4 paragraphs: qokeey qokey keey ykeey qokeey qokeey okeey okeey ykeey qokeey okeey qokeey qokeey qokeeey okey ykeey okeey
+   15 words, stem `t y`, ending dy (long in B 0.58), f76v.5 to f76v.22: 8 lines, 3 paragraphs: otedy oteedy otedy otedy oteedy qoteedy qotedy qoteedy otedy otedy qoteedy otedy qoteedy qotedy teedy
+   14 words, stem `sh y`, ending dy (long in B 0.61), f75r.27 to f75r.46: 11 lines, 2 paragraphs: shedy sheedy shedy shedy shedy shedy shedy shedy shedy yshedy shedy shedy yshedy shedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f76v.2 to f76v.8: 6 lines, 1 paragraphs: keedy qokeedy qokeedy qokeedy kedy okedy okeedy okeedy qokedy qokeedy qokeedy okeedy okeedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f76v.11 to f76v.23: 10 lines, 2 paragraphs: qokedy qokedy qokeedy okeeedy qokeedy qokedy qokedy qokedy qokedy qokeedy qokeedy qokedy qokeedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f78r.11 to f78r.24: 8 lines, 1 paragraphs: okeedy qokedy kedy okedy kedy kedy qokedy okedy kedy okeedy okeedy qokeedy kedy
+   13 words, stem `k y`, ending y (long in B 0.55), f103r.24 to f103r.32: 8 lines, 3 paragraphs: oky okeeey okeey okeey qokeey qokeey qokeey okeey qokeeey qokeey qokeey qokey okeey
+   12 words, stem `k y`, ending dy (long in B 0.55), f26r.3 to f26r.9: 7 lines, 2 paragraphs: ykeedy qokedy qokedy qokeedy qokedy qokedy qokedy qokeedy qokeedy qokedy okedy okeedy
+   12 words, stem `k e o y`, ending dy (long in B 0.95), f66r.54 to f66r.72: 7 lines, 4 paragraphs: qokeeody qokeody qokeody qokeeody ykeeody okeody qokeody okeody keody keody qokeody ykeeody
+   12 words, stem `k y`, ending dy (long in B 0.55), f75r.37 to f75r.41: 5 lines, 1 paragraphs: qokedy qokedy qokeedy qokeedy qokeedy qokedy qokedy qokeedy qokeedy qokeedy keedy qokeedy
+
+== family y: the same among stems whose rarer ending has 25% of their words or more
+   17 words, stem `k y`, ending y (long in B 0.55), f103v.20 to f103v.35: 12 lines, 4 paragraphs: qokeey qokey keey ykeey qokeey qokeey okeey okeey ykeey qokeey okeey qokeey qokeey qokeeey okey ykeey okeey
+   15 words, stem `t y`, ending dy (long in B 0.58), f76v.5 to f76v.22: 8 lines, 3 paragraphs: otedy oteedy otedy otedy oteedy qoteedy qotedy qoteedy otedy otedy qoteedy otedy qoteedy qotedy teedy
+   14 words, stem `sh y`, ending dy (long in B 0.61), f75r.27 to f75r.46: 11 lines, 2 paragraphs: shedy sheedy shedy shedy shedy shedy shedy shedy shedy yshedy shedy shedy yshedy shedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f76v.2 to f76v.8: 6 lines, 1 paragraphs: keedy qokeedy qokeedy qokeedy kedy okedy okeedy okeedy qokedy qokeedy qokeedy okeedy okeedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f76v.11 to f76v.23: 10 lines, 2 paragraphs: qokedy qokedy qokeedy okeeedy qokeedy qokedy qokedy qokedy qokedy qokeedy qokeedy qokedy qokeedy
+   13 words, stem `k y`, ending dy (long in B 0.55), f78r.11 to f78r.24: 8 lines, 1 paragraphs: okeedy qokedy kedy okedy kedy kedy qokedy okedy kedy okeedy okeedy qokeedy kedy
+   13 words, stem `k y`, ending y (long in B 0.55), f103r.24 to f103r.32: 8 lines, 3 paragraphs: oky okeeey okeey okeey qokeey qokeey qokeey okeey qokeeey qokeey qokeey qokey okeey
+   12 words, stem `k y`, ending dy (long in B 0.55), f26r.3 to f26r.9: 7 lines, 2 paragraphs: ykeedy qokedy qokedy qokeedy qokedy qokedy qokedy qokeedy qokeedy qokedy okedy okeedy
+   12 words, stem `k y`, ending dy (long in B 0.55), f75r.37 to f75r.41: 5 lines, 1 paragraphs: qokedy qokedy qokeedy qokeedy qokeedy qokedy qokedy qokeedy qokeedy qokeedy keedy qokeedy
+   12 words, stem `ch y`, ending dy (long in B 0.61), f77v.7 to f77v.13: 6 lines, 1 paragraphs: ycheedy chedy chedy chedy chdy chedy chedy chedy chdy chdy chedy chedy
+
+== family y: where the ending switches between two consecutive words of one stem on a page
+  both in one line               591 switches of  1559 neighbours (0.379)
+  a line's break between        1073 switches of  2710 neighbours (0.396)
+  a paragraph's break between    844 switches of  2173 neighbours (0.388)
+
+== family y: the 10 switches between the longest stretches
+  stem `sh y`: 7 x y (f75r.19 to f75r.25), then 14 x dy (f75r.27 to f75r.46); last word before `shy`, first word after `shedy`
+      between them: 2 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph yes; its line opens with a tall sign yes (pdalshor)
+      before f75r.26    dain ol sheol dain ol qoly dar ajy
+      switch f75r.27    pdalshor shtol qoty pshar >>shedy<< okaldy dar otar otody dy rol
+      after  f75r.28    tchedy pchedy qokeey sol oldair shecthy qol l [sheedy] qokeedy lolchedy
+  stem `k y`: 7 x y (f81v.11 to f81v.11), then 7 x dy (f81v.12 to f81v.18); last word before `ky`, first word after `qokedy`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (qol)
+      before f81v.11    yshey [qokeey] [okeey] [oky] [ykeey] [qoky] [oky] lky olchy [ky] dsholyd
+      switch f81v.12    qol ol chdy shedy >>qokedy<< ytedy chetedy lkedey ytedy
+      after  f81v.13    ykeshey dchsed ytedy ytedy dar ykedaiphy qoty [ykedy] okal
+  stem `ch y`: 9 x dy (f104v.7 to f104v.16), then 6 x y (f104v.17 to f104v.25); last word before `chdy`, first word after `cheey`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (ycheechy)
+      before f104v.16   dcheedy qockheey chdor as aiin chcthhy dchdar [chdy] qokchedy olkchy qokain dadam
+      switch f104v.17   ycheechy >>cheey<< cheos ais otkchedy cholkchy qotchdy qotol sheedy or ain cheol
+      after  f104v.18   dcheeoy qokaiiin qokaiin lkar ytaiin otcheochy sarain
+  stem `ch y`: 9 x dy (f111v.38 to f111v.42), then 6 x y (f111v.46 to f111v.50); last word before `chedy`, first word after `chey`
+      between them: 4 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (sol)
+      before f111v.45   pollaiin okain sheal pchedain opchey polshy okshey opchedy qopchair alky
+      switch f111v.46   sol >>chey<< lkeey rolkeey chckhy okeeey lchedy lkeain checthy qotainaly
+      after  f111v.47   sain [cheey] qokeey cheytain olain ykeeedy chekain chckhey lchar
+  stem `k y`: 6 x y (f108v.18 to f108v.28), then 7 x dy (f108v.29 to f108v.33); last word before `qokey`, first word after `qokeedy`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (dar)
+      before f108v.28   paror aiin shedy [qokey] qol eees aiin lal lkeeedy otain sheey chol tan al
+      switch f108v.29   dar chey o cheol chedeey >>qokeedy<< chea?
+      after  f108v.30   polshedaiin qokeoy keol chokeol qotedy qoteedy dar raiin shedy qotain oteedy
+  stem `t y`: 6 x y (f79r.4 to f79r.28), then 6 x dy (f79r.32 to f79r.41); last word before `yteey`, first word after `qoteedy`
+      between them: 4 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (sol)
+      before f79r.31    polshey oltshedy sheol ykeey okeey cheor sheedy ol
+      switch f79r.32    sol cheedy >>qoteedy<< okaiin ol olaiin shey daiin ch?y ol
+      after  f79r.33    daiin shedy qotshedy [oteeedy] [oteedy] chey qokain ol
+  stem `t y`: 6 x y (f81r.3 to f81r.8), then 6 x dy (f81r.9 to f81r.19); last word before `oteey`, first word after `qotedy`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (qoteesy)
+      before f81r.8     pchedy qokeey [oty] [qotey] [oteey] oly
+      switch f81r.9     qoteesy >>qotedy<< qokeedy chcphey
+      after  f81r.10    chol dain [otedy] cheey qotain ly
+  stem `ch y`: 5 x y (f111v.32 to f111v.38), then 9 x dy (f111v.38 to f111v.42); last word before `ycheey`, first word after `chedy`
+      between them: 0 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (ycheey)
+      before f111v.37   polchey lkarshar ykain qokain shalky dy tor [chey] keedy lteedy r aldl
+      switch f111v.38   [ycheey] o aiin checkhey otain qotl chear >>chedy<< qokeey okeedy lkeey
+      after  f111v.39   dsheey qokal [chedy] chcthy qokain [chedy] lkeey shey qokain [chedy] lchdy
+  stem `ch y`: 7 x dy (f76r.17 to f76r.24), then 5 x y (f76r.25 to f76r.26); last word before `chedy`, first word after `chey`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (qoloin)
+      before f76r.24    dalshedy qol sheedy qokaldy chepy dain alolor olain [chedy] shecthy qokey lor
+      switch f76r.25    qoloin >>chey<< qokeey lchedy chckhy [chey] ky [chey] qolal lklchey lchedy [chey] llaiir y
+      after  f76r.26    shedal shey qokey qolchedy qolain ain [chey] qokaiin okain [cheedy] lchey l oly dy
+  stem `k y`: 5 x dy (f115r.4 to f115r.10), then 6 x y (f115r.20 to f115r.32); last word before `keedy`, first word after `qoky`
+      between them: 10 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (lcheod)
+      before f115r.19   pcheodain qokchey qotchedy darailchedy polchedy chol pchody qotchedy qofchedy ram
+      switch f115r.20   lcheod lkchedy chockhy chedy qokchedy >>qoky<< chor al alor cheey qol keo r shey
+      after  f115r.21   yches oaiin or al chy cheody rodaiin cheockhy oeeody
+
+== family ain: the 10 longest stretches of one stem with one ending, language B
+   24 words, stem `k ain`, ending ain (long in B 0.53), f75r.3 to f75r.43: 19 lines, 3 paragraphs: qokain kain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain kain qokain qokain qokain qokain qokain
+   18 words, stem `t ain`, ending ain (long in B 0.58), f111v.15 to f111v.50: 15 lines, 6 paragraphs: otain otain otain otain otain tain qotain qotain qotain otain otain otain otain tain otain otain tain otain
+   16 words, stem `k ain`, ending aiin (long in B 0.53), f107r.21 to f107r.46: 14 lines, 8 paragraphs: okaiin qokaiin kaiin ykaiin qokaiin okaiin qokaiin kaiin okaiin qokaiin okaiin qokaiin qokaiin kaiin qokaiin qokaiin
+   16 words, stem `t ain`, ending aiin (long in B 0.58), f114v.6 to f114v.40: 14 lines, 8 paragraphs: qotaiin otaiin qotaiin qotaiin qotaiin qotaiin qotaiin qotaiin otaiin qotaiin otaiin otaiin otaiin otaiin otaiin qotaiin
+   15 words, stem `t ain`, ending aiin (long in B 0.58), f105v.2 to f105v.36: 14 lines, 7 paragraphs: otaiin qotaiin otaiin otaiin otaiin taiin otaiin otaiin otaiin otaiin otaiin otaiin taiin otaiin ytaiin
+   13 words, stem `k ain`, ending aiin (long in B 0.53), f105v.1 to f105v.37: 13 lines, 8 paragraphs: ykaiin ykaiin kaiin okaiin okaiin qokaiin okaiin okaiin kaiin qokaiin qokaiin okaiin okaiin
+   13 words, stem `d ain`, ending aiin (long in B 0.73), f105v.5 to f105v.34: 11 lines, 8 paragraphs: daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin
+   13 words, stem `k ain`, ending ain (long in B 0.53), f116r.1 to f116r.25: 12 lines, 4 paragraphs: qokain okain qokain qokain qokain okain qokain okain qokain okain qokain okain qokain
+   12 words, stem `k ain`, ending ain (long in B 0.53), f75v.3 to f75v.42: 9 lines, 4 paragraphs: qokain kain qokain qokain qokain ykain qokain okain qokain qokain qokain qokain
+   12 words, stem `k ain`, ending ain (long in B 0.53), f80r.38 to f80r.47: 7 lines, 3 paragraphs: qokain qokain qokain qokain qokain okain qokain qokain okain qokain qokain okain
+
+== family ain: the same among stems whose rarer ending has 25% of their words or more
+   24 words, stem `k ain`, ending ain (long in B 0.53), f75r.3 to f75r.43: 19 lines, 3 paragraphs: qokain kain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain qokain kain qokain qokain qokain qokain qokain
+   18 words, stem `t ain`, ending ain (long in B 0.58), f111v.15 to f111v.50: 15 lines, 6 paragraphs: otain otain otain otain otain tain qotain qotain qotain otain otain otain otain tain otain otain tain otain
+   16 words, stem `k ain`, ending aiin (long in B 0.53), f107r.21 to f107r.46: 14 lines, 8 paragraphs: okaiin qokaiin kaiin ykaiin qokaiin okaiin qokaiin kaiin okaiin qokaiin okaiin qokaiin qokaiin kaiin qokaiin qokaiin
+   16 words, stem `t ain`, ending aiin (long in B 0.58), f114v.6 to f114v.40: 14 lines, 8 paragraphs: qotaiin otaiin qotaiin qotaiin qotaiin qotaiin qotaiin qotaiin otaiin qotaiin otaiin otaiin otaiin otaiin otaiin qotaiin
+   15 words, stem `t ain`, ending aiin (long in B 0.58), f105v.2 to f105v.36: 14 lines, 7 paragraphs: otaiin qotaiin otaiin otaiin otaiin taiin otaiin otaiin otaiin otaiin otaiin otaiin taiin otaiin ytaiin
+   13 words, stem `k ain`, ending aiin (long in B 0.53), f105v.1 to f105v.37: 13 lines, 8 paragraphs: ykaiin ykaiin kaiin okaiin okaiin qokaiin okaiin okaiin kaiin qokaiin qokaiin okaiin okaiin
+   13 words, stem `d ain`, ending aiin (long in B 0.73), f105v.5 to f105v.34: 11 lines, 8 paragraphs: daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin daiin
+   13 words, stem `k ain`, ending ain (long in B 0.53), f116r.1 to f116r.25: 12 lines, 4 paragraphs: qokain okain qokain qokain qokain okain qokain okain qokain okain qokain okain qokain
+   12 words, stem `k ain`, ending ain (long in B 0.53), f75v.3 to f75v.42: 9 lines, 4 paragraphs: qokain kain qokain qokain qokain ykain qokain okain qokain qokain qokain qokain
+   12 words, stem `k ain`, ending ain (long in B 0.53), f80r.38 to f80r.47: 7 lines, 3 paragraphs: qokain qokain qokain qokain qokain okain qokain qokain okain qokain qokain okain
+
+== family ain: where the ending switches between two consecutive words of one stem on a page
+  both in one line               121 switches of   331 neighbours (0.366)
+  a line's break between         291 switches of   828 neighbours (0.351)
+  a paragraph's break between    291 switches of   820 neighbours (0.355)
+
+== family ain: the 10 switches between the longest stretches
+  stem `k ain`: 12 x ain (f80r.38 to f80r.47), then 4 x aiin (f80r.47 to f80r.49); last word before `okain`, first word after `okaiin`
+      between them: 0 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph yes; its line opens with a tall sign yes (polchy)
+      before f80r.46    [qokain] cheey olkain shedy [qokain] orol s
+      switch f80r.47    polchy efaloir [okain] >>okaiin<< cheey [kaiin] ylor olkeey qokal
+      after  f80r.48    sal shy loiin cheey qotl shety sheoky [qokaiin] cheey ram
+  stem `k ain`: 8 x aiin (f104v.18 to f104v.34), then 4 x ain (f104v.34 to f104v.43); last word before `okaiin`, first word after `okain`
+      between them: 0 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (ycheo)
+      before f104v.33   yteeey cheeod ykeey [kaiin] [qokaiin] cheey or ol ar odar chedain etar ar air ary
+      switch f104v.34   ycheo lkeed qotain [okaiin] chokain >>okain<< cheol olcho
+      after  f104v.35   psheodar sheedy qotchedar oteedy qotaiin okaifhhy sheody qokedy topaiin am
+  stem `k ain`: 5 x aiin (f83r.2 to f83r.14), then 4 x ain (f83r.16 to f83r.39); last word before `qokaiin`, first word after `qokain`
+      between them: 2 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign yes (tchedy)
+      before f83r.15    saiin shedal shecthy chey tal shcthy dalchdy qotchedy lchedy
+      switch f83r.16    tchedy qokchdy cheedar chldaiin chedy >>qokain<< checthy chealror
+      after  f83r.17    dcheokedy lkeed shckhey ytaiin shechy schety
+  stem `k ain`: 4 x ain (f103r.22 to f103r.25), then 5 x aiin (f103r.28 to f103r.31); last word before `okain`, first word after `okaiin`
+      between them: 3 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (deshedy)
+      before f103r.27   qokechy okeey qokeey lkeeody sheey qokeey lkeol tchey qokeey okeey qokaly
+      switch f103r.28   deshedy qokeeey dalkain >>okaiin<< chedy qokeey otain ain ol cheey lkeedy
+      after  f103r.29   qokeeechy shokeey qochey qokeey chal chedy
+  stem `k ain`: 4 x aiin (f77v.30 to f77v.33), then 4 x ain (f77v.35 to f77v.38); last word before `qokaiin`, first word after `qokain`
+      between them: 2 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign yes (tchor)
+      before f77v.34    solkchedy shar ytal dy dychedy lkchey qokedy rched
+      switch f77v.35    tchor sheey >>qokain<< [qokain] sheol qokeedy qokal dary
+      after  f77v.36    qotchy qokal shedy qokedy lchedy qokedy qol raiin chey
+  stem `k ain`: 7 x ain (f111v.7 to f111v.11), then 3 x aiin (f111v.12 to f111v.13); last word before `qokain`, first word after `qokaiin`
+      between them: 1 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (qear)
+      before f111v.11   y lcheey shear aiin sheear otain otedy [qokain] chedkain shedaitain shalg
+      switch f111v.12   qear ain shey okeeey >>qokaiin<< checkhy sho lchal sheey shckhey kshartar
+      after  f111v.13   sheaiin [okaiin] shckhy cheol kedy chetar [okaiin] shal lchdal tedy tar amd
+  stem `k ain`: 6 x ain (f84v.18 to f84v.35), then 3 x aiin (f84v.37 to f84v.40); last word before `okain`, first word after `qokaiin`
+      between them: 2 line breaks, a paragraph's break no; the word after opens its line no; its line is the first of a paragraph no; its line opens with a tall sign no (chckhy)
+      before f84v.36    qokey sol kedy okey lkain shey shes ol shedy qokeey ror
+      switch f84v.37    chckhy >>qokaiin<< shey dain qokeey daiin [okaiin] qokal dys
+      after  f84v.38    qokchey qokeedy okedy dolor ol chedy oteol olol
+  stem `k ain`: 3 x aiin (f106r.33 to f106r.40), then 4 x ain (f106r.42 to f106r.45); last word before `okaiin`, first word after `kain`
+      between them: 2 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph yes; its line opens with a tall sign yes (pcheodar)
+      before f106r.41   dair alsheod shedy cholchedy cheol shory
+      switch f106r.42   pcheodar shol >>kain<< okeechedy qoteey shotchy qoty lpaiin shedy lar
+      after  f106r.43   daiiral sheol daiin otedy [qokain] okar cheor al taiin chekal otaras
+  stem `k ain`: 4 x ain (f106v.4 to f106v.7), then 3 x aiin (f106v.11 to f106v.13); last word before `kain`, first word after `kaiin`
+      between them: 4 line breaks, a paragraph's break yes; the word after opens its line no; its line is the first of a paragraph yes; its line opens with a tall sign yes (tchdys)
+      before f106v.10   ysheody cheol oteey qodaiin ytain ychdy oltydy
+      switch f106v.11   tchdys arshedy oteeody kshedy qotchdy qotar shedy qotedy opchy >>kaiin<< sham
+      after  f106v.12   ycheey qoeeda chodain otalchdy [qokaiin] chokaiin chody qokal otal otam
+  stem `s ain`: 4 x ain (f108v.11 to f108v.39), then 3 x aiin (f108v.46 to f108v.52); last word before `sain`, first word after `saiin`
+      between them: 7 line breaks, a paragraph's break no; the word after opens its line yes; its line is the first of a paragraph no; its line opens with a tall sign no (saiin)
+      before f108v.45   sheol shedy qokeey chedar sheal qokeedy qokeedy qokey sheey qokeal aral
+      switch f108v.46   >>saiin<< sheeain qkain okeey qokalor cheol keol chedy qokeey qokeey ral
+      after  f108v.47   ycheey qokeeey shedain qokeedy qokeey okeedal okeol lkeey lchedy lchedy

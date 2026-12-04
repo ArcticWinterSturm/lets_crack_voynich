@@ -1,0 +1,268 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: ending_common.py sha256 4f72b5eeca1540caf8a709b4fffdfca95ffcf26b782ac20bcc4c6cf41a3c36f6, meze_line_unit.py sha256 2ec5722a132cf559c8d56964413dc126411f2ed4c170902d9a411881e710a3dd
+CONTROL box.control 0.1: ending_held_by_stretch
+registered 2026-12-04T09:47:22Z before any measurement; rule sha256 e0dfa77575fa0a54e80fb9b2af5a88145a5cf68d7884910154e965aa0583e31d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "1807ec26b7c57715ef3e45a781450a9ec23075a0787cac2a6deb74a99d7d47ae",
+ "name": "ending_held_by_stretch",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts and on counts of stems and pairs only; no agreement of endings of the manuscript was measured by this code before. Two probes of one planted text of each kind (100 draws) and three pilots of the 140 registered planted texts came first. After the first probe the paragraph drop was moved from distances 1 to 10 (103 pairs across a paragraph's break) to 1 to 30 in steps of 3, and a fall with distance inside classes of breaks, which did not see the planted drifts, was replaced by the fall between 2 to 10 and 21 to 60 words. After the second the two drops were joined into one test. Pilot 1 (drops over null n, p <= 0.01 for a jump, p > 0.1 for a drift): jump 3 lines read as a jump in 15 of 20, the drifts as drifts in 12 to 15 of 20; a threshold could not mend it (at 0.05 a drift of one line was a jump in 4 of 20), because what is held clusters the agreements and a dealing of endings shows a drop narrower than it is. So the drops got their own null b (shifted breaks). Pilot 2: jumps 20 of 20 each, drifts as jumps 0 to 1 of 20, drifts as drifts 17, 17, 19 (their drops leaned up: pairs in a line and across a break are not of the same stems). The drops were moved to the agreement over the page's own (own_page of the tool). Pilot 3: the same counts, the p of the drops of the drifts now spread evenly; the band 0.01 to 0.05 between jump and drift, which takes 1 to 2 texts of 20 by chance alone, was dropped, and the limit of the choice moved from 0.1 to 0.05 (18 of 20 is what a true null gives at 0.1). The families of endings were split before the registration: the main variant is y / dy, ain / aiin is a row beside.",
+  "checks": [
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "choice >= 1",
+    "name": "choice is a choice",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "held >= 1",
+    "name": "choice is not held",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "jump line"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump line is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "jump 3 lines"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump 3 lines is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "jump paragraph"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump paragraph is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift line"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift line is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift 3 lines"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift 3 lines is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift paragraph"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift paragraph is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift line"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift line is not a jump",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "drift 3 lines"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift 3 lines is not a jump",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "drift paragraph"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift paragraph is not a jump",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "jump >= 1",
+  "power": null,
+  "prediction": "Question: is the ending of a word (dy against y) a choice per word, or a setting held along a stretch of text and switched by a jump? Hypothesis under test: a setting, held along a stretch and switched by a jump, not by a drift. The cheaper reading that has to fall first: the ending goes with the stem of the word after (I414), a stretch is a stretch of the same neighbours; so what is held is read over null n. Main variant (one, fixed here): unit B hand 2, stem N4, family y (stems written with both y and dy), pairs of words of the same stem on one page 1 to 10 words apart, in the table of meze_line_unit.py (I394) with the stem as a condition. Values: hold = the share of pairs with the same ending at distances 2 to 10; line drop = meze_line_unit.pooled(one line, across a line's break, own_page), paragraph drop = the same call (across a line's break, across a paragraph's break) on distances 1 to 30 in steps of 3, both of the agreement over what two words of that stem drawn from the page would have; drops = the larger of the two in spreads of the null; distance fall = the share at 2 to 10 minus the share at 21 to 60 words on the page. Nulls by the same code. Endings dealt among the words of the same stem within the page: a no more held, n the same stem after, s the same place in the line and the same first unit of the word after, sn the same stem before and after. Null b for the drops: nothing dealt, the breaks of lines and paragraphs of every page shifted along its words by a random number of words (it keeps what is held and takes away only where the breaks stand). 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A CHOICE PER WORD' when hold has p > 0.05 over null n; 'HELD ALONG A STRETCH WITH A JUMP' when hold has p <= 0.01 over null n and drops has p <= 0.01 over null b; 'A DRIFT' when hold has p <= 0.01 over null n, drops has p > 0.01 over null b and distance fall has p <= 0.05 over null n; UNDECIDED otherwise. What the words do not say: a jump whose stretches do not start with a line, and a setting followed too loosely for its drop to be seen, are read as a drift (shown as `hidden` and as the jumps at hold 0.5 and 0.3): 'jump' means a jump at a line's or a paragraph's start, 'drift' means held, local and not dropping at the breaks. Beside, no verdict: nulls a, s and sn (if the main word says held and null sn or s takes the hold, the report says so), the drops over null n, B hand 3, B hands 2 and 3, A hand 1, stem N3, the family ain / aiin apart, pairs without the first and last words of lines, pairs without first lines of paragraphs (I395: the first line of a paragraph is another regime, a paragraph drop can be that), near (neighbours in a line), unanimous groups of five. Control on the words, stems and shape of B hand 2, 20 texts of each: choice (a word of null n, then the ending of the word before repeated at 0.1, over the strength of I413) read as a choice in at least 18 and held in at most 2; jump line, jump 3 lines, jump paragraph (hold 1, 5 % local slips) each read as a jump in at least 18; drift line, drift 3 lines, drift paragraph (the logit of the share of the long ending walks with a memory of one line, three lines, one paragraph of words, spread 2, 5 % slips) each read as a drift in at least 18 and as a jump in at most 2. Shown, no check: choice at repeat 0.3 and 0, hidden (stretches of 25 words blind to the lines), jumps at hold 0.5 and 0.3, drifts at spread 1, and the six jumps and drifts on every 2nd and every 4th page (the size the measure needs). Counts first: a unit is measured only when it has at least as many pairs as the smallest size at which all six are read right in 18 of 20; otherwise it is not measured and the report says so. Expected before the run (planted texts and counts only): hand 2 has 2377 pairs, 103 of them across a paragraph's break within 10 words and 944 within 30; lines with five words of one stem are 8 in hand 2, so a line cannot be judged by its unanimity and the pairs carry the measure; a planted jump stands at hold 0.67 to 0.93 against 0.61 to 0.80 of null n, which can move the ending of 46 % of the words; I413 and I394 say the manuscript holds the ending weakly (about one point of agreement), so the expected word is A CHOICE PER WORD or A DRIFT, and a setting followed at 0.3 is expected to be under the reach of the measure.",
+  "show": [
+   "pairs",
+   "hold",
+   "hold mean n",
+   "hold p n",
+   "drops b",
+   "drops p b",
+   "distance fall p n",
+   "jump",
+   "drift"
+  ]
+ },
+ "script": "ending_held.py",
+ "script sha256": "5817abe1a0e623821ae19617af1c52603ce4fafd33c0b13687ccae292e325287",
+ "seed": 120405,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: is the ending of a word (dy against y) a choice per word, or a setting held along a stretch of text and switched by a jump? Hypothesis under test: a setting, held along a stretch and switched by a jump, not by a drift. The cheaper reading that has to fall first: the ending goes with the stem of the word after (I414), a stretch is a stretch of the same neighbours; so what is held is read over null n. Main variant (one, fixed here): unit B hand 2, stem N4, family y (stems written with both y and dy), pairs of words of the same stem on one page 1 to 10 words apart, in the table of meze_line_unit.py (I394) with the stem as a condition. Values: hold = the share of pairs with the same ending at distances 2 to 10; line drop = meze_line_unit.pooled(one line, across a line's break, own_page), paragraph drop = the same call (across a line's break, across a paragraph's break) on distances 1 to 30 in steps of 3, both of the agreement over what two words of that stem drawn from the page would have; drops = the larger of the two in spreads of the null; distance fall = the share at 2 to 10 minus the share at 21 to 60 words on the page. Nulls by the same code. Endings dealt among the words of the same stem within the page: a no more held, n the same stem after, s the same place in the line and the same first unit of the word after, sn the same stem before and after. Null b for the drops: nothing dealt, the breaks of lines and paragraphs of every page shifted along its words by a random number of words (it keeps what is held and takes away only where the breaks stand). 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A CHOICE PER WORD' when hold has p > 0.05 over null n; 'HELD ALONG A STRETCH WITH A JUMP' when hold has p <= 0.01 over null n and drops has p <= 0.01 over null b; 'A DRIFT' when hold has p <= 0.01 over null n, drops has p > 0.01 over null b and distance fall has p <= 0.05 over null n; UNDECIDED otherwise. What the words do not say: a jump whose stretches do not start with a line, and a setting followed too loosely for its drop to be seen, are read as a drift (shown as `hidden` and as the jumps at hold 0.5 and 0.3): 'jump' means a jump at a line's or a paragraph's start, 'drift' means held, local and not dropping at the breaks. Beside, no verdict: nulls a, s and sn (if the main word says held and null sn or s takes the hold, the report says so), the drops over null n, B hand 3, B hands 2 and 3, A hand 1, stem N3, the family ain / aiin apart, pairs without the first and last words of lines, pairs without first lines of paragraphs (I395: the first line of a paragraph is another regime, a paragraph drop can be that), near (neighbours in a line), unanimous groups of five. Control on the words, stems and shape of B hand 2, 20 texts of each: choice (a word of null n, then the ending of the word before repeated at 0.1, over the strength of I413) read as a choice in at least 18 and held in at most 2; jump line, jump 3 lines, jump paragraph (hold 1, 5 % local slips) each read as a jump in at least 18; drift line, drift 3 lines, drift paragraph (the logit of the share of the long ending walks with a memory of one line, three lines, one paragraph of words, spread 2, 5 % slips) each read as a drift in at least 18 and as a jump in at most 2. Shown, no check: choice at repeat 0.3 and 0, hidden (stretches of 25 words blind to the lines), jumps at hold 0.5 and 0.3, drifts at spread 1, and the six jumps and drifts on every 2nd and every 4th page (the size the measure needs). Counts first: a unit is measured only when it has at least as many pairs as the smallest size at which all six are read right in 18 of 20; otherwise it is not measured and the report says so. Expected before the run (planted texts and counts only): hand 2 has 2377 pairs, 103 of them across a paragraph's break within 10 words and 944 within 30; lines with five words of one stem are 8 in hand 2, so a line cannot be judged by its unanimity and the pairs carry the measure; a planted jump stands at hold 0.67 to 0.93 against 0.61 to 0.80 of null n, which can move the ending of 46 % of the words; I413 and I394 say the manuscript holds the ending weakly (about one point of agreement), so the expected word is A CHOICE PER WORD or A DRIFT, and a setting followed at 0.3 is expected to be under the reach of the measure.
+changes of the tool after an earlier look (known before this run):
+  built on planted texts and on counts of stems and pairs only; no agreement of endings of the manuscript was measured by this code before. Two probes of one planted text of each kind (100 draws) and three pilots of the 140 registered planted texts came first. After the first probe the paragraph drop was moved from distances 1 to 10 (103 pairs across a paragraph's break) to 1 to 30 in steps of 3, and a fall with distance inside classes of breaks, which did not see the planted drifts, was replaced by the fall between 2 to 10 and 21 to 60 words. After the second the two drops were joined into one test. Pilot 1 (drops over null n, p <= 0.01 for a jump, p > 0.1 for a drift): jump 3 lines read as a jump in 15 of 20, the drifts as drifts in 12 to 15 of 20; a threshold could not mend it (at 0.05 a drift of one line was a jump in 4 of 20), because what is held clusters the agreements and a dealing of endings shows a drop narrower than it is. So the drops got their own null b (shifted breaks). Pilot 2: jumps 20 of 20 each, drifts as jumps 0 to 1 of 20, drifts as drifts 17, 17, 19 (their drops leaned up: pairs in a line and across a break are not of the same stems). The drops were moved to the agreement over the page's own (own_page of the tool). Pilot 3: the same counts, the p of the drops of the drifts now spread evenly; the band 0.01 to 0.05 between jump and drift, which takes 1 to 2 texts of 20 by chance alone, was dropped, and the limit of the choice moved from 0.1 to 0.05 (18 of 20 is what a true null gives at 0.1). The families of endings were split before the registration: the main variant is y / dy, ain / aiin is a row beside.
+
+PART manuscript
+COUNTS GATE: the size the measure needs (planted texts, every kind read right in at least 18 of 20)
+  every page: 2376 pairs; read right of 20: jump line 20, jump 3 lines 20, jump paragraph 20, drift line 19, drift 3 lines 19, drift paragraph 19
+  every 2. page: 1210 pairs; read right of 20: jump line 19, jump 3 lines 20, jump paragraph 20, drift line 16, drift 3 lines 19, drift paragraph 16
+  every 4. page: 602 pairs; read right of 20: jump line 13, jump 3 lines 6, jump paragraph 20, drift line 7, drift 3 lines 11, drift paragraph 7
+COUNTS GATE: a unit is measured when it has at least 2376 pairs
+
+UNIT B hand 2 N4 y (the main variant): UNDECIDED
+  pairs near 2377 (1038 / 1236 / 103), beyond 7080; groups of 5+: line 8, paragraph 204, page 204; movable a 1.00, n 0.46, s 0.79, sn 0.10
+    near                 +0.6680   nulls: a +0.5858 (p 0.004), n +0.6455 (p 0.170), s +0.6239 (p 0.049), sn +0.6733 (p 0.869)
+    hold                 +0.6012   nulls: a +0.5835 (p 0.049), n +0.5849 (p 0.014), s +0.5869 (p 0.062), sn +0.6000 (p 0.363)
+    line drop            -0.0096   nulls: a -0.0005 (p 0.638), n -0.0301 (p 0.136), s +0.0134 (p 0.832), sn -0.0062 (p 0.663)
+    paragraph drop       +0.0031   nulls: a +0.0012 (p 0.459), n -0.0100 (p 0.165), s -0.0141 (p 0.154), sn +0.0012 (p 0.340)
+    distance fall        +0.0128   nulls: a +0.0028 (p 0.203), n -0.0036 (p 0.015), s +0.0069 (p 0.275), sn +0.0110 (p 0.319)
+    unanimous line       +0.3750   nulls: a +0.0945 (p 0.029), n +0.0988 (p 0.013), s +0.1321 (p 0.067), sn +0.3139 (p 0.507)
+    unanimous paragraph  +0.1373   nulls: a +0.1207 (p 0.181), n +0.1299 (p 0.317), s +0.1189 (p 0.117), sn +0.1325 (p 0.273)
+    unanimous page       +0.1225   nulls: a +0.1225 (p 1.000), n +0.1225 (p 1.000), s +0.1225 (p 1.000), sn +0.1225 (p 1.000)
+    drops                          nulls: a +0.10 (p 0.724), n +1.07 (p 0.263), s +1.05 (p 0.271), sn +0.44 (p 0.607), b +0.33 (p 0.616)
+    over null b (breaks shifted): line drop -0.0034 (p 0.584), paragraph drop -0.0034 (p 0.362)
+    share of pairs with the same ending by distance (steps of 1): share, null n, pairs
+      line      0.67/0.65/247 0.67/0.61/227 0.60/0.57/174 0.62/0.57/145 0.55/0.57/93 0.71/0.63/75 0.39/0.44/41 0.50/0.50/20 0.46/0.40/13 0.67/0.56/3
+      break     0.60/0.59/10 0.54/0.55/37 0.58/0.58/62 0.67/0.63/110 0.57/0.59/118 0.59/0.57/152 0.60/0.62/174 0.55/0.57/184 0.65/0.62/188 0.59/0.58/201
+      paragraph 0.00/0.48/1 0.50/0.50/2 0.80/0.71/5 0.25/0.23/8 0.47/0.51/15 0.75/0.82/8 0.64/0.54/11 0.46/0.41/13 0.47/0.50/17 0.65/0.65/23
+    share of pairs with the same ending by distance (steps of 3): share, null n, pairs
+      line      0.65/0.61/648 0.62/0.58/313 0.43/0.45/74 0.40/0.43/5 - - - - - -
+      break     0.57/0.57/109 0.61/0.60/380 0.60/0.60/546 0.59/0.58/569 0.62/0.59/549 0.63/0.63/486 0.58/0.58/518 0.65/0.63/461 0.59/0.59/445 0.54/0.57/423
+      paragraph 0.62/0.65/8 0.48/0.52/31 0.51/0.48/41 0.62/0.60/71 0.60/0.63/88 0.57/0.56/101 0.61/0.61/127 0.57/0.59/155 0.59/0.62/150 0.56/0.59/172
+
+UNIT B hand 3 N4 y: 1776 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hands 2 and 3 N4 y: A DRIFT
+  pairs near 4155 (1959 / 1938 / 258), beyond 12798; groups of 5+: line 18, paragraph 309, page 373; movable a 1.00, n 0.46, s 0.81, sn 0.11
+    near                 +0.6499   nulls: a +0.5626 (p 0.001), n +0.6094 (p 0.005), s +0.5900 (p 0.002), sn +0.6423 (p 0.256)
+    hold                 +0.5845   nulls: a +0.5642 (p 0.004), n +0.5670 (p 0.001), s +0.5677 (p 0.010), sn +0.5858 (p 0.718)
+    line drop            +0.0027   nulls: a +0.0013 (p 0.464), n -0.0034 (p 0.331), s +0.0057 (p 0.559), sn +0.0129 (p 0.943)
+    paragraph drop       -0.0112   nulls: a +0.0008 (p 0.826), n -0.0061 (p 0.723), s -0.0084 (p 0.591), sn -0.0099 (p 0.614)
+    distance fall        +0.0110   nulls: a +0.0026 (p 0.175), n -0.0045 (p 0.001), s +0.0054 (p 0.254), sn +0.0121 (p 0.650)
+    unanimous line       +0.2778   nulls: a +0.1031 (p 0.025), n +0.1476 (p 0.055), s +0.0992 (p 0.024), sn +0.2739 (p 0.650)
+    unanimous paragraph  +0.1133   nulls: a +0.0954 (p 0.094), n +0.1023 (p 0.147), s +0.0929 (p 0.039), sn +0.1094 (p 0.243)
+    unanimous page       +0.1072   nulls: a +0.1072 (p 1.000), n +0.1072 (p 1.000), s +0.1072 (p 1.000), sn +0.1072 (p 1.000)
+    drops                          nulls: a +0.06 (p 0.714), n +0.39 (p 0.590), s -0.16 (p 0.808), sn -0.31 (p 0.875), b +0.12 (p 0.710)
+    over null b (breaks shifted): line drop +0.0002 (p 0.456), paragraph drop -0.0050 (p 0.685)
+    share of pairs with the same ending by distance (steps of 1): share, null n, pairs
+      line      0.65/0.61/477 0.64/0.60/410 0.60/0.57/320 0.58/0.55/258 0.57/0.56/175 0.66/0.65/156 0.44/0.49/85 0.53/0.53/43 0.60/0.49/25 0.60/0.48/10
+      break     0.50/0.52/12 0.56/0.56/50 0.61/0.59/83 0.64/0.59/162 0.57/0.58/184 0.56/0.56/233 0.59/0.58/278 0.52/0.53/273 0.60/0.58/321 0.57/0.56/342
+      paragraph 0.33/0.49/3 0.50/0.45/4 0.89/0.74/9 0.38/0.37/16 0.50/0.55/38 0.61/0.62/33 0.65/0.55/34 0.53/0.50/38 0.53/0.50/38 0.60/0.56/45
+    share of pairs with the same ending by distance (steps of 3): share, null n, pairs
+      line      0.63/0.59/1207 0.60/0.58/589 0.49/0.50/153 0.50/0.45/12 0.00/0.35/1 - - - - -
+      break     0.59/0.57/145 0.59/0.58/579 0.57/0.56/872 0.57/0.56/989 0.60/0.58/904 0.61/0.61/786 0.57/0.57/786 0.63/0.60/693 0.57/0.57/669 0.54/0.56/597
+      paragraph 0.69/0.62/16 0.52/0.54/87 0.56/0.51/110 0.58/0.57/156 0.64/0.61/199 0.56/0.55/280 0.61/0.58/336 0.57/0.55/369 0.61/0.60/410 0.56/0.58/451
+
+UNIT A hand 1 N4 y: 469 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 2 N3 y: 1410 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 3 N3 y: 582 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hands 2 and 3 N3 y: 1998 pairs, fewer than 2376: NOT MEASURED
+
+UNIT A hand 1 N3 y: 191 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 2 N4 ain: 439 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 3 N4 ain: 446 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hands 2 and 3 N4 ain: 885 pairs, fewer than 2376: NOT MEASURED
+
+UNIT A hand 1 N4 ain: 472 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 2 N4 y without edge words: 1771 pairs, fewer than 2376: NOT MEASURED
+
+UNIT B hand 2 N4 y without first lines: 1998 pairs, fewer than 2376: NOT MEASURED
+
+==============================================================================================================
+CONTROL TABLE (ending_held_by_stretch): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       hold                hold mean n                   hold p n                    drops b                  drops p b          distance fall p n                       jump                      drift
+  choice                          20           2377 [2375 2377]     0.5850 [0.5772 0.5956]     0.5838 [0.5752 0.5889]     0.3284 [0.0348 0.9154]     -0.4425 [-1.290 1.153]      0.8905 [0.2438 1.000]     0.4055 [0.0448 0.9701]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]
+  jump line                       20           2377 [2375 2377]     0.6689 [0.6366 0.6986]     0.6062 [0.5893 0.6273]     0.0050 [0.0050 0.0050]     12.706 [10.866 14.737]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0050]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  jump 3 lines                    20           2377 [2373 2377]     0.8510 [0.8377 0.8764]     0.7182 [0.6949 0.7382]     0.0050 [0.0050 0.0050]        5.248 [4.023 6.572]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0050]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  jump paragraph                  20           2376 [2373 2377]     0.9268 [0.9145 0.9424]     0.8021 [0.7671 0.8372]     0.0050 [0.0050 0.0050]     12.621 [10.462 14.671]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0050]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  drift line                      20           2376 [2373 2377]     0.6114 [0.5820 0.6449]     0.5755 [0.5560 0.5990]     0.0050 [0.0050 0.0050]      0.9289 [-1.501 2.897]      0.3209 [0.0100 1.000]     0.0050 [0.0050 0.0050]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  drift 3 lines                   20           2376 [2374 2377]     0.6543 [0.6281 0.6805]     0.6043 [0.5847 0.6300]     0.0050 [0.0050 0.0050]      0.8330 [-1.800 2.696]      0.3607 [0.0100 1.000]     0.0050 [0.0050 0.0498]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  drift paragraph                 20           2376 [2368 2377]     0.6764 [0.6374 0.7227]     0.6251 [0.6009 0.6800]     0.0050 [0.0050 0.0050]      0.6165 [-1.934 2.739]     0.4900 [0.0100 0.9950]     0.0050 [0.0050 0.0348]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  choice at repeat 0.3            20           2377 [2375 2377]     0.5849 [0.5531 0.5989]     0.5789 [0.5609 0.5909]     0.4204 [0.0249 0.9005]    -0.3191 [-1.503 0.6456]     0.8706 [0.4478 0.9950]     0.2662 [0.0100 0.9204]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]
+  choice at repeat 0.0            20           2377 [2377 2377]     0.5847 [0.5776 0.5970]     0.5846 [0.5839 0.5859]     0.5348 [0.0498 0.8657]     0.1725 [-0.7414 1.183]     0.6841 [0.1891 0.9602]     0.5647 [0.0348 0.8806]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]
+  hidden 25                       20           2376 [2375 2377]     0.8579 [0.8385 0.8778]     0.7277 [0.6990 0.7452]     0.0050 [0.0050 0.0050]     0.4642 [-0.7917 1.826]     0.5398 [0.0746 0.9502]     0.0050 [0.0050 0.0050]     0.0000 [0.0000 0.0000]        1.000 [1.000 1.000]
+  jump line at hold 0.5           20           2377 [2375 2377]     0.5628 [0.5368 0.5909]     0.5467 [0.5357 0.5587]     0.0274 [0.0050 0.5075]        3.601 [2.227 5.309]     0.0050 [0.0050 0.0398]     0.0498 [0.0050 0.6318]      0.0000 [0.0000 1.000]      0.0000 [0.0000 1.000]
+  jump line at hold 0.3           20           2376 [2371 2377]     0.5446 [0.5234 0.5757]     0.5407 [0.5185 0.5611]     0.2313 [0.0050 0.9552]      1.198 [-0.2955 3.906]     0.2313 [0.0050 0.8259]     0.1940 [0.0149 0.9055]     0.0000 [0.0000 0.0000]      0.0000 [0.0000 1.000]
+  jump 3 lines at hold 0.5        20           2376 [2374 2377]     0.6109 [0.5909 0.6333]     0.5758 [0.5598 0.5964]     0.0050 [0.0050 0.0050]       1.318 [0.2809 4.523]     0.1716 [0.0050 0.6567]     0.0050 [0.0050 0.0149]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  jump 3 lines at hold 0.3        20           2376 [2373 2377]     0.5666 [0.5378 0.5855]     0.5518 [0.5364 0.5753]     0.0199 [0.0050 0.8060]       1.446 [0.2964 3.667]     0.1468 [0.0050 0.6020]     0.0174 [0.0050 0.6667]      0.0000 [0.0000 1.000]      0.0000 [0.0000 1.000]
+  jump paragraph at hold 0.5      20           2377 [2374 2377]     0.6203 [0.5918 0.6687]     0.5895 [0.5583 0.6532]     0.0050 [0.0050 0.0547]        4.931 [2.936 7.360]     0.0050 [0.0050 0.0100]     0.0647 [0.0050 0.3383]       1.000 [0.0000 1.000]     0.0000 [0.0000 0.0000]
+  jump paragraph at hold 0.3      20           2376 [2374 2377]     0.5708 [0.5517 0.5993]     0.5613 [0.5351 0.5844]     0.0796 [0.0050 0.5423]       1.853 [0.3259 3.616]     0.0672 [0.0050 0.6318]     0.3657 [0.0050 0.7662]      0.0000 [0.0000 1.000]      0.0000 [0.0000 1.000]
+  drift line at spread 1.0        20           2375 [2364 2377]     0.5823 [0.5580 0.6081]     0.5641 [0.5388 0.5788]     0.0224 [0.0050 0.7612]     0.4185 [-0.8233 1.401]     0.5647 [0.1592 0.9701]     0.0149 [0.0050 0.8358]     0.0000 [0.0000 0.0000]      0.0000 [0.0000 1.000]
+  drift 3 lines at spread 1.0     20           2372 [2361 2377]     0.5914 [0.5650 0.6534]     0.5677 [0.5487 0.6319]     0.0075 [0.0050 0.3582]     0.5522 [-0.5299 2.674]     0.5199 [0.0100 0.8905]     0.0174 [0.0050 0.4726]     0.0000 [0.0000 0.0000]       1.000 [0.0000 1.000]
+  drift paragraph at spread 1.0    20           2374 [2363 2377]     0.5986 [0.5626 0.6330]     0.5792 [0.5528 0.6186]     0.0149 [0.0050 0.2239]      0.5053 [-1.872 2.494]      0.5398 [0.0149 1.000]     0.0871 [0.0050 0.5721]     0.0000 [0.0000 0.0000]      0.0000 [0.0000 1.000]
+  jump line on every 2. page      20           1210 [1209 1211]     0.6690 [0.6115 0.7131]     0.6052 [0.5707 0.6543]     0.0050 [0.0050 0.0149]       8.350 [7.346 10.019]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0697]       1.000 [0.0000 1.000]     0.0000 [0.0000 0.0000]
+  jump 3 lines on every 2. page    20           1210 [1208 1211]     0.8532 [0.8147 0.8775]     0.7195 [0.6883 0.7344]     0.0050 [0.0050 0.0050]        3.679 [2.955 5.517]     0.0050 [0.0050 0.0100]     0.0050 [0.0050 0.0050]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  jump paragraph on every 2. page    20           1210 [1209 1211]     0.9294 [0.8936 0.9614]     0.8191 [0.7687 0.8709]     0.0050 [0.0050 0.0050]       8.626 [7.026 11.383]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0050]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  drift line on every 2. page     20           1210 [1202 1211]     0.6116 [0.5556 0.6443]     0.5728 [0.5325 0.6081]     0.0050 [0.0050 0.1940]      0.7925 [-1.045 2.509]     0.3756 [0.0249 0.9652]     0.0050 [0.0050 0.3383]     0.0000 [0.0000 0.0000]       1.000 [0.0000 1.000]
+  drift 3 lines on every 2. page    20           1209 [1207 1211]     0.6504 [0.6284 0.7210]     0.6100 [0.5775 0.6300]     0.0050 [0.0050 0.0149]     0.8883 [-0.2582 2.813]     0.3408 [0.0149 0.8408]     0.0050 [0.0050 0.0498]     0.0000 [0.0000 0.0000]       1.000 [0.0000 1.000]
+  drift paragraph on every 2. page    20           1210 [1201 1211]     0.6792 [0.6298 0.7175]     0.6276 [0.5950 0.6600]     0.0050 [0.0050 0.0100]     0.9971 [-0.7854 2.691]     0.2985 [0.0050 0.9652]     0.0100 [0.0050 0.2488]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  jump line on every 4. page      20              603 [601 603]     0.6440 [0.6057 0.7051]     0.5994 [0.5684 0.6259]     0.0050 [0.0050 0.3284]        4.076 [3.094 5.491]     0.0050 [0.0050 0.0100]     0.0050 [0.0050 0.2935]       1.000 [0.0000 1.000]     0.0000 [0.0000 0.0000]
+  jump 3 lines on every 4. page    20              602 [601 604]     0.8366 [0.7996 0.9038]     0.6998 [0.6333 0.7563]     0.0050 [0.0050 0.0050]        2.462 [1.538 3.776]     0.0174 [0.0050 0.1095]     0.0050 [0.0050 0.0050]      0.0000 [0.0000 1.000]       1.000 [0.0000 1.000]
+  jump paragraph on every 4. page    20              602 [600 603]     0.9337 [0.8868 0.9698]     0.8023 [0.7319 0.8878]     0.0050 [0.0050 0.0050]        6.776 [3.251 8.901]     0.0050 [0.0050 0.0050]     0.0050 [0.0050 0.0249]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0000]
+  drift line on every 4. page     20              602 [601 604]     0.5921 [0.5208 0.6377]     0.5572 [0.5264 0.6070]     0.0274 [0.0050 0.8458]     0.5603 [-0.5830 2.401]     0.4751 [0.0199 0.9154]     0.0299 [0.0050 0.6766]     0.0000 [0.0000 0.0000]      0.0000 [0.0000 1.000]
+  drift 3 lines on every 4. page    20              603 [597 604]     0.6402 [0.5943 0.6925]     0.5989 [0.5625 0.6280]     0.0100 [0.0050 0.1592]      0.3330 [-1.185 1.794]     0.6095 [0.0746 0.9801]     0.0299 [0.0050 0.3532]     0.0000 [0.0000 0.0000]       1.000 [0.0000 1.000]
+  drift paragraph on every 4. page    20              602 [600 604]     0.6651 [0.6200 0.7094]     0.6224 [0.5873 0.6955]     0.0149 [0.0050 0.6368]      0.6355 [-1.028 2.426]     0.4478 [0.0249 0.9751]     0.1194 [0.0050 0.4279]     0.0000 [0.0000 0.0000]      0.0000 [0.0000 1.000]
+  B hand 2 N4 y                    1                       2377                     0.6012                     0.5849                     0.0140                     0.3300                     0.6164                     0.0150                     0.0000                     0.0000
+  B hands 2 and 3 N4 y (beside)     1                       4155                     0.5845                     0.5670                     0.0010                     0.1208                     0.7103                     0.0010                     0.0000                      1.000
+
+CHECKS (fixed in the registration)
+  choice is a choice choice >= 1 over choice (at least 0.9): 19 of 20 satisfy it  -> pass
+  choice is not held held >= 1 over choice (at most 0.1): 0 of 20 satisfy it  -> pass
+  jump line is a jump jump >= 1 over jump line (at least 0.9): 20 of 20 satisfy it  -> pass
+  jump 3 lines is a jump jump >= 1 over jump 3 lines (at least 0.9): 20 of 20 satisfy it  -> pass
+  jump paragraph is a jump jump >= 1 over jump paragraph (at least 0.9): 20 of 20 satisfy it  -> pass
+  drift line is a drift drift >= 1 over drift line (at least 0.9): 19 of 20 satisfy it  -> pass
+  drift 3 lines is a drift drift >= 1 over drift 3 lines (at least 0.9): 19 of 20 satisfy it  -> pass
+  drift paragraph is a drift drift >= 1 over drift paragraph (at least 0.9): 19 of 20 satisfy it  -> pass
+  drift line is not a jump jump >= 1 over drift line (at most 0.1): 1 of 20 satisfy it  -> pass
+  drift 3 lines is not a jump jump >= 1 over drift 3 lines (at most 0.1): 1 of 20 satisfy it  -> pass
+  drift paragraph is not a jump jump >= 1 over drift paragraph (at most 0.1): 1 of 20 satisfy it  -> pass
+
+VERDICT (rule: jump >= 1 per unit)
+  B hand 2 N4 y        value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 e0dfa77575fa0a54e80fb9b2af5a88145a5cf68d7884910154e965aa0583e31d, registered 2026-12-04T09:47:22Z; 622 rows, 49 s
+GATE B hand 2 N4 y, 2377 pairs: hold 0.6012 against 0.5849 of null n (p 0.014); drops +0.33 over null b (p 0.616): line drop -0.0096 against -0.0034 (p 0.584), paragraph drop +0.0031 against -0.0034 (p 0.362); distance fall +0.0128 against -0.0036 of null n (p 0.015)
+  beside, the hold and the fall over the other nulls: a: hold 0.5835 (p 0.049), fall p 0.203; s: hold 0.5869 (p 0.062), fall p 0.275; sn: hold 0.6000 (p 0.363), fall p 0.319
+GATE: UNDECIDED

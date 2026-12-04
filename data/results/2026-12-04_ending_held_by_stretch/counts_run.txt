@@ -1,0 +1,190 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: ending_common.py sha256 4f72b5eeca1540caf8a709b4fffdfca95ffcf26b782ac20bcc4c6cf41a3c36f6, meze_line_unit.py sha256 2ec5722a132cf559c8d56964413dc126411f2ed4c170902d9a411881e710a3dd
+CONTROL box.control 0.1: ending_held_by_stretch
+registered 2026-12-04T09:31:06Z before any measurement; rule sha256 e0dfa77575fa0a54e80fb9b2af5a88145a5cf68d7884910154e965aa0583e31d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "1807ec26b7c57715ef3e45a781450a9ec23075a0787cac2a6deb74a99d7d47ae",
+ "name": "ending_held_by_stretch",
+ "plant": null,
+ "rule": {
+  "changes": "built on planted texts and on counts of stems and pairs only; no agreement of endings of the manuscript was measured by this code before. Two probes of one planted text of each kind (100 draws) and three pilots of the 140 registered planted texts came first. After the first probe the paragraph drop was moved from distances 1 to 10 (103 pairs across a paragraph's break) to 1 to 30 in steps of 3, and a fall with distance inside classes of breaks, which did not see the planted drifts, was replaced by the fall between 2 to 10 and 21 to 60 words. After the second the two drops were joined into one test. Pilot 1 (drops over null n, p <= 0.01 for a jump, p > 0.1 for a drift): jump 3 lines read as a jump in 15 of 20, the drifts as drifts in 12 to 15 of 20; a threshold could not mend it (at 0.05 a drift of one line was a jump in 4 of 20), because what is held clusters the agreements and a dealing of endings shows a drop narrower than it is. So the drops got their own null b (shifted breaks). Pilot 2: jumps 20 of 20 each, drifts as jumps 0 to 1 of 20, drifts as drifts 17, 17, 19 (their drops leaned up: pairs in a line and across a break are not of the same stems). The drops were moved to the agreement over the page's own (own_page of the tool). Pilot 3: the same counts, the p of the drops of the drifts now spread evenly; the band 0.01 to 0.05 between jump and drift, which takes 1 to 2 texts of 20 by chance alone, was dropped, and the limit of the choice moved from 0.1 to 0.05 (18 of 20 is what a true null gives at 0.1). The families of endings were split before the registration: the main variant is y / dy, ain / aiin is a row beside.",
+  "checks": [
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "choice >= 1",
+    "name": "choice is a choice",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "choice"
+    ],
+    "condition": "held >= 1",
+    "name": "choice is not held",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "jump line"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump line is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "jump 3 lines"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump 3 lines is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "jump paragraph"
+    ],
+    "condition": "jump >= 1",
+    "name": "jump paragraph is a jump",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift line"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift line is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift 3 lines"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift 3 lines is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift paragraph"
+    ],
+    "condition": "drift >= 1",
+    "name": "drift paragraph is a drift",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "drift line"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift line is not a jump",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "drift 3 lines"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift 3 lines is not a jump",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "drift paragraph"
+    ],
+    "condition": "jump >= 1",
+    "name": "drift paragraph is not a jump",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "jump >= 1",
+  "power": null,
+  "prediction": "Question: is the ending of a word (dy against y) a choice per word, or a setting held along a stretch of text and switched by a jump? Hypothesis under test: a setting, held along a stretch and switched by a jump, not by a drift. The cheaper reading that has to fall first: the ending goes with the stem of the word after (I414), a stretch is a stretch of the same neighbours; so what is held is read over null n. Main variant (one, fixed here): unit B hand 2, stem N4, family y (stems written with both y and dy), pairs of words of the same stem on one page 1 to 10 words apart, in the table of meze_line_unit.py (I394) with the stem as a condition. Values: hold = the share of pairs with the same ending at distances 2 to 10; line drop = meze_line_unit.pooled(one line, across a line's break, own_page), paragraph drop = the same call (across a line's break, across a paragraph's break) on distances 1 to 30 in steps of 3, both of the agreement over what two words of that stem drawn from the page would have; drops = the larger of the two in spreads of the null; distance fall = the share at 2 to 10 minus the share at 21 to 60 words on the page. Nulls by the same code. Endings dealt among the words of the same stem within the page: a no more held, n the same stem after, s the same place in the line and the same first unit of the word after, sn the same stem before and after. Null b for the drops: nothing dealt, the breaks of lines and paragraphs of every page shifted along its words by a random number of words (it keeps what is held and takes away only where the breaks stand). 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A CHOICE PER WORD' when hold has p > 0.05 over null n; 'HELD ALONG A STRETCH WITH A JUMP' when hold has p <= 0.01 over null n and drops has p <= 0.01 over null b; 'A DRIFT' when hold has p <= 0.01 over null n, drops has p > 0.01 over null b and distance fall has p <= 0.05 over null n; UNDECIDED otherwise. What the words do not say: a jump whose stretches do not start with a line, and a setting followed too loosely for its drop to be seen, are read as a drift (shown as `hidden` and as the jumps at hold 0.5 and 0.3): 'jump' means a jump at a line's or a paragraph's start, 'drift' means held, local and not dropping at the breaks. Beside, no verdict: nulls a, s and sn (if the main word says held and null sn or s takes the hold, the report says so), the drops over null n, B hand 3, B hands 2 and 3, A hand 1, stem N3, the family ain / aiin apart, pairs without the first and last words of lines, pairs without first lines of paragraphs (I395: the first line of a paragraph is another regime, a paragraph drop can be that), near (neighbours in a line), unanimous groups of five. Control on the words, stems and shape of B hand 2, 20 texts of each: choice (a word of null n, then the ending of the word before repeated at 0.1, over the strength of I413) read as a choice in at least 18 and held in at most 2; jump line, jump 3 lines, jump paragraph (hold 1, 5 % local slips) each read as a jump in at least 18; drift line, drift 3 lines, drift paragraph (the logit of the share of the long ending walks with a memory of one line, three lines, one paragraph of words, spread 2, 5 % slips) each read as a drift in at least 18 and as a jump in at most 2. Shown, no check: choice at repeat 0.3 and 0, hidden (stretches of 25 words blind to the lines), jumps at hold 0.5 and 0.3, drifts at spread 1, and the six jumps and drifts on every 2nd and every 4th page (the size the measure needs). Counts first: a unit is measured only when it has at least as many pairs as the smallest size at which all six are read right in 18 of 20; otherwise it is not measured and the report says so. Expected before the run (planted texts and counts only): hand 2 has 2377 pairs, 103 of them across a paragraph's break within 10 words and 944 within 30; lines with five words of one stem are 8 in hand 2, so a line cannot be judged by its unanimity and the pairs carry the measure; a planted jump stands at hold 0.67 to 0.93 against 0.61 to 0.80 of null n, which can move the ending of 46 % of the words; I413 and I394 say the manuscript holds the ending weakly (about one point of agreement), so the expected word is A CHOICE PER WORD or A DRIFT, and a setting followed at 0.3 is expected to be under the reach of the measure.",
+  "show": [
+   "pairs",
+   "hold",
+   "hold mean n",
+   "hold p n",
+   "drops b",
+   "drops p b",
+   "distance fall p n",
+   "jump",
+   "drift"
+  ]
+ },
+ "script": "ending_held.py",
+ "script sha256": "5817abe1a0e623821ae19617af1c52603ce4fafd33c0b13687ccae292e325287",
+ "seed": 120405,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Question: is the ending of a word (dy against y) a choice per word, or a setting held along a stretch of text and switched by a jump? Hypothesis under test: a setting, held along a stretch and switched by a jump, not by a drift. The cheaper reading that has to fall first: the ending goes with the stem of the word after (I414), a stretch is a stretch of the same neighbours; so what is held is read over null n. Main variant (one, fixed here): unit B hand 2, stem N4, family y (stems written with both y and dy), pairs of words of the same stem on one page 1 to 10 words apart, in the table of meze_line_unit.py (I394) with the stem as a condition. Values: hold = the share of pairs with the same ending at distances 2 to 10; line drop = meze_line_unit.pooled(one line, across a line's break, own_page), paragraph drop = the same call (across a line's break, across a paragraph's break) on distances 1 to 30 in steps of 3, both of the agreement over what two words of that stem drawn from the page would have; drops = the larger of the two in spreads of the null; distance fall = the share at 2 to 10 minus the share at 21 to 60 words on the page. Nulls by the same code. Endings dealt among the words of the same stem within the page: a no more held, n the same stem after, s the same place in the line and the same first unit of the word after, sn the same stem before and after. Null b for the drops: nothing dealt, the breaks of lines and paragraphs of every page shifted along its words by a random number of words (it keeps what is held and takes away only where the breaks stand). 1000 draws for the manuscript, 200 for planted texts; p = (1 + nulls >= value) / (1 + draws). Verdict in words at the main variant: 'A CHOICE PER WORD' when hold has p > 0.05 over null n; 'HELD ALONG A STRETCH WITH A JUMP' when hold has p <= 0.01 over null n and drops has p <= 0.01 over null b; 'A DRIFT' when hold has p <= 0.01 over null n, drops has p > 0.01 over null b and distance fall has p <= 0.05 over null n; UNDECIDED otherwise. What the words do not say: a jump whose stretches do not start with a line, and a setting followed too loosely for its drop to be seen, are read as a drift (shown as `hidden` and as the jumps at hold 0.5 and 0.3): 'jump' means a jump at a line's or a paragraph's start, 'drift' means held, local and not dropping at the breaks. Beside, no verdict: nulls a, s and sn (if the main word says held and null sn or s takes the hold, the report says so), the drops over null n, B hand 3, B hands 2 and 3, A hand 1, stem N3, the family ain / aiin apart, pairs without the first and last words of lines, pairs without first lines of paragraphs (I395: the first line of a paragraph is another regime, a paragraph drop can be that), near (neighbours in a line), unanimous groups of five. Control on the words, stems and shape of B hand 2, 20 texts of each: choice (a word of null n, then the ending of the word before repeated at 0.1, over the strength of I413) read as a choice in at least 18 and held in at most 2; jump line, jump 3 lines, jump paragraph (hold 1, 5 % local slips) each read as a jump in at least 18; drift line, drift 3 lines, drift paragraph (the logit of the share of the long ending walks with a memory of one line, three lines, one paragraph of words, spread 2, 5 % slips) each read as a drift in at least 18 and as a jump in at most 2. Shown, no check: choice at repeat 0.3 and 0, hidden (stretches of 25 words blind to the lines), jumps at hold 0.5 and 0.3, drifts at spread 1, and the six jumps and drifts on every 2nd and every 4th page (the size the measure needs). Counts first: a unit is measured only when it has at least as many pairs as the smallest size at which all six are read right in 18 of 20; otherwise it is not measured and the report says so. Expected before the run (planted texts and counts only): hand 2 has 2377 pairs, 103 of them across a paragraph's break within 10 words and 944 within 30; lines with five words of one stem are 8 in hand 2, so a line cannot be judged by its unanimity and the pairs carry the measure; a planted jump stands at hold 0.67 to 0.93 against 0.61 to 0.80 of null n, which can move the ending of 46 % of the words; I413 and I394 say the manuscript holds the ending weakly (about one point of agreement), so the expected word is A CHOICE PER WORD or A DRIFT, and a setting followed at 0.3 is expected to be under the reach of the measure.
+changes of the tool after an earlier look (known before this run):
+  built on planted texts and on counts of stems and pairs only; no agreement of endings of the manuscript was measured by this code before. Two probes of one planted text of each kind (100 draws) and three pilots of the 140 registered planted texts came first. After the first probe the paragraph drop was moved from distances 1 to 10 (103 pairs across a paragraph's break) to 1 to 30 in steps of 3, and a fall with distance inside classes of breaks, which did not see the planted drifts, was replaced by the fall between 2 to 10 and 21 to 60 words. After the second the two drops were joined into one test. Pilot 1 (drops over null n, p <= 0.01 for a jump, p > 0.1 for a drift): jump 3 lines read as a jump in 15 of 20, the drifts as drifts in 12 to 15 of 20; a threshold could not mend it (at 0.05 a drift of one line was a jump in 4 of 20), because what is held clusters the agreements and a dealing of endings shows a drop narrower than it is. So the drops got their own null b (shifted breaks). Pilot 2: jumps 20 of 20 each, drifts as jumps 0 to 1 of 20, drifts as drifts 17, 17, 19 (their drops leaned up: pairs in a line and across a break are not of the same stems). The drops were moved to the agreement over the page's own (own_page of the tool). Pilot 3: the same counts, the p of the drops of the drifts now spread evenly; the band 0.01 to 0.05 between jump and drift, which takes 1 to 2 texts of 20 by chance alone, was dropped, and the limit of the choice moved from 0.1 to 0.05 (18 of 20 is what a true null gives at 0.1). The families of endings were split before the registration: the main variant is y / dy, ain / aiin is a row beside.
+
+PART counts
+COUNTS (stems only; which stems are free is read from the list of endings a stem takes, no ending is compared). segments with 5 words or more of one stem: segments / (segment, stem) groups. pairs = words of the same free stem on a page; near = 1 to 10 words apart, wide = 1 to 30, beyond = 21 to 60; by kind: one line / across a line's break / across a paragraph's break.
+
+B hand 2, stem N4: 10843 words, 1228 lines, 169 paragraphs, 46 pages
+  segments with 5+ words of one stem: line 8 / 8, paragraph 113 / 335, page 46 / 423
+  family y: 129 free stems, 4619 words; pairs near 2377 (1038 / 1236 / 103), wide 1040 / 4486 / 944, beyond 7080; groups of 5+ free words of one stem: line 8, paragraph 204, page 204
+  family ain: 44 free stems, 1181 words; pairs near 439 (178 / 240 / 21), wide 180 / 840 / 202, beyond 1318; groups of 5+ free words of one stem: line 0, paragraph 64, page 71
+
+B hand 2, stem N3: 10843 words, 1228 lines, 169 paragraphs, 46 pages
+  segments with 5+ words of one stem: line 3 / 3, paragraph 101 / 293, page 46 / 451
+  family y: 98 free stems, 3360 words; pairs near 1410 (628 / 730 / 52), wide 628 / 2638 / 513, beyond 4008; groups of 5+ free words of one stem: line 3, paragraph 143, page 171
+  family ain: 44 free stems, 1181 words; pairs near 439 (178 / 240 / 21), wide 180 / 840 / 202, beyond 1318; groups of 5+ free words of one stem: line 0, paragraph 64, page 71
+
+B hand 3, stem N4: 10967 words, 1100 lines, 285 paragraphs, 28 pages
+  segments with 5+ words of one stem: line 11 / 11, paragraph 84 / 149, page 26 / 397
+  family y: 123 free stems, 3680 words; pairs near 1776 (921 / 700 / 155), wide 922 / 2526 / 1468, beyond 5700; groups of 5+ free words of one stem: line 10, paragraph 105, page 166
+  family ain: 71 free stems, 1601 words; pairs near 446 (206 / 213 / 27), wide 207 / 677 / 336, beyond 1531; groups of 5+ free words of one stem: line 1, paragraph 30, page 75
+
+B hand 3, stem N3: 10967 words, 1100 lines, 285 paragraphs, 28 pages
+  segments with 5+ words of one stem: line 3 / 3, paragraph 58 / 116, page 26 / 422
+  family y: 89 free stems, 2308 words; pairs near 582 (316 / 210 / 56), wide 316 / 770 / 549, beyond 1847; groups of 5+ free words of one stem: line 0, paragraph 37, page 125
+  family ain: 71 free stems, 1601 words; pairs near 446 (206 / 213 / 27), wide 207 / 677 / 336, beyond 1531; groups of 5+ free words of one stem: line 1, paragraph 30, page 75
+
+B hands 2 and 3, stem N4: 21810 words, 2328 lines, 454 paragraphs, 74 pages
+  segments with 5+ words of one stem: line 19 / 19, paragraph 197 / 484, page 72 / 820
+  family y: 214 free stems, 8603 words; pairs near 4155 (1959 / 1938 / 258), wide 1962 / 7020 / 2414, beyond 12798; groups of 5+ free words of one stem: line 18, paragraph 309, page 373
+  family ain: 94 free stems, 2855 words; pairs near 885 (384 / 453 / 48), wide 387 / 1517 / 538, beyond 2849; groups of 5+ free words of one stem: line 1, paragraph 94, page 146
+
+B hands 2 and 3, stem N3: 21810 words, 2328 lines, 454 paragraphs, 74 pages
+  segments with 5+ words of one stem: line 6 / 6, paragraph 159 / 409, page 72 / 873
+  family y: 171 free stems, 6039 words; pairs near 1998 (946 / 944 / 108), wide 946 / 3421 / 1066, beyond 5880; groups of 5+ free words of one stem: line 3, paragraph 180, page 300
+  family ain: 94 free stems, 2855 words; pairs near 885 (384 / 453 / 48), wide 387 / 1517 / 538, beyond 2849; groups of 5+ free words of one stem: line 1, paragraph 94, page 146
+
+A hand 1, stem N4: 10573 words, 1477 lines, 227 paragraphs, 112 pages
+  segments with 5+ words of one stem: line 1 / 1, paragraph 73 / 93, page 87 / 195
+  family y: 55 free stems, 1947 words; pairs near 469 (222 / 236 / 11), wide 229 / 730 / 182, beyond 919; groups of 5+ free words of one stem: line 0, paragraph 28, page 57
+  family ain: 39 free stems, 1139 words; pairs near 472 (153 / 301 / 18), wide 160 / 759 / 254, beyond 928; groups of 5+ free words of one stem: line 1, paragraph 36, page 59
+
+A hand 1, stem N3: 10573 words, 1477 lines, 227 paragraphs, 112 pages
+  segments with 5+ words of one stem: line 1 / 1, paragraph 68 / 84, page 83 / 175
+  family y: 52 free stems, 1306 words; pairs near 191 (73 / 114 / 4), wide 73 / 314 / 59, beyond 341; groups of 5+ free words of one stem: line 0, paragraph 9, page 19
+  family ain: 39 free stems, 1139 words; pairs near 472 (153 / 301 / 18), wide 160 / 759 / 254, beyond 928; groups of 5+ free words of one stem: line 1, paragraph 36, page 59
+
+B hand 2 (every 2. page), stem N4: 5583 words, 622 lines, 84 paragraphs, 23 pages
+  segments with 5+ words of one stem: line 4 / 4, paragraph 53 / 155, page 23 / 219
+  family y: 83 free stems, 2276 words; pairs near 1211 (536 / 623 / 52), wide 538 / 2320 / 474, beyond 3679; groups of 5+ free words of one stem: line 4, paragraph 98, page 104
+  family ain: 22 free stems, 581 words; pairs near 206 (86 / 112 / 8), wide 88 / 403 / 77, beyond 645; groups of 5+ free words of one stem: line 0, paragraph 28, page 36
+
+B hand 2 (every 4. page), stem N4: 2973 words, 350 lines, 48 paragraphs, 12 pages
+  segments with 5+ words of one stem: line 2 / 2, paragraph 28 / 73, page 12 / 116
+  family y: 56 free stems, 1114 words; pairs near 604 (242 / 333 / 29), wide 242 / 1152 / 243, beyond 1744; groups of 5+ free words of one stem: line 2, paragraph 48, page 50
+  family ain: 13 free stems, 287 words; pairs near 94 (38 / 55 / 1), wide 38 / 196 / 33, beyond 308; groups of 5+ free words of one stem: line 0, paragraph 11, page 19
