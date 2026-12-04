@@ -119,6 +119,7 @@ Testy: `tests/box/test_control_rule.py` (pravidlo předem nejde přepsat, síla,
 | `information` | `conditional_mi` (I(hodnota; stránka \| slovo)), `conditional_entropy`, `cross_word_correlation` | `page_e_given_skeleton.py` |
 | `page_value` | hodnota tokenu jako vlastnost stránky: `Token`, `groups_of`, `options`, nula `deal`, plant `page_plant`, písařské `slips` (`ERRORS`) | `bench_shape_page.py` |
 | `null_readings` | nula `permuted` (slova míchaná uvnitř stránky mezi slovy se stejnými okraji), kterou předepisuje skill | `null_readings.py` (archiv) |
+| `dealt_values` | nuly „hodnota rozdaná mezi slovy téže skupiny (kmen, tělo) s drženým sousedem“: `Words.of`, `groups` (uvnitř stránky / odstavce / řádku; drží kmen před, kmen za, oba, polohu v řádku, vlastní sloupec jako šev), `dealt`, `turned` (otočené dávky), `shifted_breaks` (posunuté hranice řádku a odstavce), `movable`; každý los nese `moved` | `workbench/b0/2026-12-04_{uprava,retez,fraze,konec,vlozene_o}` (kopie, 4. 12. 2026) |
 | `seam_shuffle` | nula `seam_shuffle` (drží šev: slova míchaná uvnitř stránky se stejným prvním a posledním glyfem) | `order_beyond_seam.py` (archiv) |
 
 Příklad: `from box.control.seam_shuffle import seam_shuffle; null = seam_shuffle(pages, random.Random(seed))`.

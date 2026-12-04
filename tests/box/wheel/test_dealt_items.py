@@ -95,6 +95,9 @@ def test_install_at_source_deals_the_wheel_the_thread_and_the_envelope_read():
         "from box.sources import wheel\n"
         "assert [item.text for item in cut.items(1)] == [item.text for item in wheel.glyphs(1)]\n"
         "assert [item.text for item in thread.glyph_items(1)] == [item.text for item in cut.items(1)]\n"
+        "from box.wheel import envelope\n"
+        "whole = {where.place: where.item for found in envelope.index().values() for where in found if where.ring == 1 and where.whole}\n"
+        "assert [whole[place] for place in sorted(whole)] == [item.text for item in cut.items(1)]\n"
         "print('|'.join(item.text for item in cut.items(1)))\n"
         "print('|'.join(item.text for item in cut.items(2)))\n"
     )
