@@ -8,12 +8,12 @@ otazka = "Je mezi dvojicemi po sobě jdoucích slov řádku, která obě mají k
 mira = "Kmen slova i položky kola jedním pravidlem ve čtyřech úrovních (N1 předpona `qo` / `o` / `y` před vysokým znakem nebo `ch` / `sh` pryč; N2 navíc běh `e` = jedno `e`; N3 navíc `f` = `p`, `aiin` = `ain`, konec `-edy` / `-dy` → `y`; N4 navíc `-ey` → `y`). Slovu množina položek prstence se stejným kmenem; dvojici po sobě jdoucích slov řádku, která obě položku mají, nejbližší krok. Hodnota = podíl dvojic, které stojí nebo jdou o jednu položku po směru čtení prstence (a totéž proti směru). Vedle: krok o jednu sám, krok v ±1 a ±2, nejdelší běh v řádku."
 nula = "Stejným kódem: (a) kolo rozdané `matched` (`box.wheel.dealt_items`), 9 999 losů; (b) položky prstence v náhodném pořadí, 9 999 losů; (c) slova zamíchaná v řádku, 200 losů. Verdikt proti (a) a (b); obě drží množiny slov, tedy i každou dvojici, která stojí."
 kontrola = "`box.control`, registrace před měřením rukopisu (sha256 pravidla ve `walk_run.txt`). Zasazené texty tvaru f66r a tvaru ostatních řádků B, psané z prstence 3: prst stojí (0,3) nebo jde o položku dál, řádek začíná na náhodné položce, položka dostane předponu, počty `e` a konec v četnostech B, 5 % slov je místo toho slovo knihy. PROŠLA: chůze u všech slov nalezena ve 20 z 20 v obou tvarech, u poloviny slov 20 z 20, u třetiny slov 20 z 20; náhodné položky 0 z 80."
-skript = "workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p"
+skript = "workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), stem_language_a.py (navazující zkouška C: jazyk A), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p"
 commit = "viz git log"
 verdikt = "Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic)."
 vysledek = "Po opravě na 72 variant žádná jednotka neprojde (p opravené 1,000 všude). Nejlepší varianta všech tří jednotek je prstenec 3, N4, PROTI směru čtení: ostatní řádky B 0,363 na 311 dvojicích, (a) 0,303 (p 0,049), (b) 0,297 (p 0,034); první řádky odstavců B 0,496 na 113 dvojicích, (a) 0,367 (p 0,015), (b) 0,362 (p 0,004); f66r 0,400 na 5 dvojicích. Zasazená chůze dává 0,50 až 1,00 (mediány 0,73 až 0,99). Nejdelší chůze v celé knize má 2 pohyby přes 3 slova."
 fakta = ["I411"]
-soubory = ["probe_run.txt", "walk_run.txt", "beside_run.txt", "show_run.txt", "slope_probe_run.txt", "slope_run.txt", "divider_probe_run.txt", "divider_run.txt"]
+soubory = ["probe_run.txt", "walk_run.txt", "beside_run.txt", "show_run.txt", "slope_probe_run.txt", "slope_run.txt", "divider_probe_run.txt", "divider_run.txt", "language_a_probe_run.txt", "language_a_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (worktree kmen_1204), 4. 12. 2026"
 ```
@@ -254,6 +254,39 @@ Oddělovač = slovo s kmenem položky `daiin` nebo `aiin` (`daiin`, `dain`, `aii
 
 **Meze B:** Skupina, kvůli které zkouška vznikla (sousedé s kmenem `otey` / `ofchey`), má v celém B 2 dvojice; registrovaná míra (1) proto stojí na všech slovech. Úpravy slov s různým kmenem se liší skoro vždy (0,90), míra má málo místa nahoru. Záporný rozdíl u konce a předpony (sousedé `daiin` jsou si podobnější) není registrovaný směr a jde s tabulkou (2): šev nutí před `daiin` konec `-y` a za něj `o` / `ch` / `sh`. Nula losuje polohy rovnoměrně po řádku, polohu `daiin` v řádku nedrží. Zasazený text je umělý (čtyři složky slova, které se drží spolu), ne slova rukopisu.
 
+### C. Píše hnízdo prstence 3 i jazyk A? (`language_a_probe_run.txt`, `language_a_run.txt`)
+
+Materiál, na kterém hypotéza nevznikla. JEDNA varianta zapsaná před během, bez opravy na počet: prstenec 3, N4, přesná shoda, podíl sousedních dvojic slov s položkou, které jdou o jednu položku PROTI směru čtení, první řádky odstavců A. Nuly (a) kolo rozdané `matched`, (b) položky v náhodném pořadí (po 9 999 losech), (d) slova zamíchaná uvnitř třetin řádku (1 000 losů); platí, když p < 0,01 proti (b) i (d). Hnízdní dvojice = sousední slova s kmeny `daiin` a `otey`, nebo `otey` a `ofchey`, v kterémkoli pořadí. Verdikt předem jeden ze tří; „nerozhodnutelné“, když první řádky A mají méně hnízdních dvojic než medián nejslabšího zasazeného textu nalezeného aspoň v 18 z 20.
+
+**Výsledek C: A trojici skoro nemá, nerozhodnutelné (kontrola prošla, test nemá sílu).** První řádky A mají 7 hnízdních dvojic, potřeba je 34. Proti směru jde 9 z 35 dvojic (0,257): proti (b) 0,044 (p 0,003), proti (d) 0,140 (p 0,015), proti (a) 0,053 (p 0,004). Práh proti (d) nepřekročen.
+
+| A | řádků, slov | dvojic s položkou | proti směru | (a) | (b) | (d) | po směru | (b) | (d) |
+|---|---|---|---|---|---|---|---|---|---|
+| první řádky (verdikt) | 234, 1 937 | 35 | 0,257 | 0,053 (0,004) | 0,044 (0,003) | 0,140 (0,015) | 0,029 | 0,043 (0,655) | 0,140 (0,992) |
+| ostatní řádky | 1 323, 9 384 | 163 | 0,123 | 0,050 (0,050) | 0,045 (0,044) | 0,093 (0,064) | 0,067 | 0,045 (0,221) | 0,086 (0,865) |
+| ruka 1, první řádky | 227, 1 874 | 35 | 0,257 | 0,053 (0,004) | 0,044 (0,003) | 0,136 (0,020) | 0,029 | 0,043 (0,655) | 0,138 (0,990) |
+| ruka 1, ostatní řádky | 1 250, 8 699 | 156 | 0,122 | 0,052 (0,057) | 0,045 (0,049) | 0,093 (0,059) | 0,071 | 0,046 (0,214) | 0,086 (0,836) |
+| ruka 3, ostatní řádky | 73, 685 | 7 | 0,143 | 0,022 (0,083) | 0,032 (0,156) | 0,081 (0,210) | 0,000 | | |
+
+Ruka 3 má v A 7 prvních řádků a žádnou dvojici. p proti (d) v řádku verdiktu je z registrovaného losu (0,015); tabulka STEP ve výpisu má z jiného losu 0,025.
+
+**Počty (N4):**
+
+| A | slov | kmen `daiin` | kmen `otey` | kmen `ofchey` | `otey` pak `daiin` / `daiin` pak `otey` | `ofchey` pak `otey` / `otey` pak `ofchey` |
+|---|---|---|---|---|---|---|
+| první řádky | 1 937 | 68 | 28 | 36 | 4 / 1 | 2 / 0 |
+| ostatní řádky | 9 384 | 529 | 117 | 3 | 9 / 3 | 0 / 0 |
+
+- Kmen `ofchey` má A skoro jen v prvních řádcích (36 slov, v ostatních 3), takže dvojice `ofchey`–`otey`, která nese první řádky B (14 proti 4), jsou v celém A dvě.
+- `otey` před `daiin` píše A 13× proti 4× obráceně (první i ostatní řádky dohromady); ostatní řádky B to píšou 9 proti 10.
+- Pořadí `p`/`f` proti `t` u sousedních dvojic: první řádky A dvojice s kmeny 2 / 0, ostatní dvojice 54 / 58 (0,482), přesný test p 0,239; ostatní řádky A dvojice s kmeny žádná, ostatní 20 / 27. Spád `p`/`f` před `t`, který mají první řádky B (0,557), v A není.
+
+**Kontrola** (20 textů od každého, tvar prvních řádků A, slova z prvních řádků A; za slovem s kmenem `ofchey` je s pravděpodobností q upravené `otey`, za slovem s kmenem `otey` je `daiin`): q 0,5 nalezeno ve 20 z 20 (medián 34 hnízdních dvojic), q 0,25 v 17 z 20 (16 dvojic), q 0,1 v 7 z 20 (8 dvojic); bez dvojice 0 z 20 (2 dvojice).
+
+**Všechny hnízdní dvojice A.** První řádky (7): f10v.1 slova 4 a 5 z 9 `pcheey qoty` a 5 a 6 `qoty daiin`; f16r.5 slova 7 a 8 z 9 `opchy ty`; f28v.4 slova 9 a 10 z 10 `daiin qoty` (po směru); f44r.5 slova 7 a 8 z 8 `ytey daiin`; f99v.10 slova 9 a 10 z 10 `oteey dain`; f100v.14 slova 7 a 8 z 9 `oteey daiin`. Ostatní řádky (12): f4r.4 `yty daiin`, f10r.7 `yty daiin`, f19v.5 `qoteey daiin`, f20r.12 `qoteey daiin`, f22r.8 `oty daiin`, f38v.5 `qoty daiin`, f38v.6 `tey daiin`, f56v.2 `qoteey daiin` a hned `daiin qoteey` (po směru), f89v1.6 `dain yteey` (po směru), f93v.3 `oty daiin`, f99v.12 `daiin oty` (po směru).
+
+**Meze C:** 7 hnízdních dvojic je méně, než má zasazený text při q 0,1 (medián 8, nalezen v 7 z 20); rozhodnutí by chtělo aspoň 34, tedy asi pětkrát víc prvních řádků, než A má. Míra počítá kroky proti směru přes všechny položky prstence (z 9 kroků prvních řádků je 6 hnízdních). Zasazený text nemá spád po řádku. Celé A je ZL. První sonda spadla na chybě v počítání hnízdních dvojic (slovo bez kmene) dřív, než se cokoli změřilo; rukopis se touto mírou měřil jednou.
+
 ## Jak to pustit
 
 Z `data/`; `stem_common.py` bere nuly z `workbench/b0/2026-11-25_poradi/order_common.py`, takže obě složky musí být v `PYTHONPATH`:
@@ -264,4 +297,4 @@ PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-
 PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-04_kmen/stem_walk.py > results/2026-12-04_carrier_stem_walk/walk_run.txt
 ```
 
-Stejně `stem_walk.py --only-plants` (→ `probe_run.txt`), `stem_beside.py` (→ `beside_run.txt`), `stem_show.py` (→ `show_run.txt`), `stem_slope.py --only-plants` (→ `slope_probe_run.txt`), `stem_slope.py` (→ `slope_run.txt`), `stem_divider.py --only-plants` (→ `divider_probe_run.txt`), `stem_divider.py` (→ `divider_run.txt`). Hlavní běh trvá asi 8 minut, `stem_divider.py` 7, ostatní do 2 minut, vše na jednom jádru.
+Stejně `stem_walk.py --only-plants` (→ `probe_run.txt`), `stem_beside.py` (→ `beside_run.txt`), `stem_show.py` (→ `show_run.txt`), `stem_slope.py --only-plants` (→ `slope_probe_run.txt`), `stem_slope.py` (→ `slope_run.txt`), `stem_divider.py --only-plants` (→ `divider_probe_run.txt`), `stem_divider.py` (→ `divider_run.txt`), `stem_language_a.py --only-plants` (→ `language_a_probe_run.txt`), `stem_language_a.py` (→ `language_a_run.txt`). Hlavní běh trvá asi 8 minut, `stem_divider.py` 7, ostatní do 2 minut, vše na jednom jádru.

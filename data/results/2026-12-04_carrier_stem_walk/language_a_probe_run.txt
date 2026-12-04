@@ -1,0 +1,83 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b, stem_slope.py sha256 1c22fc9c3bad503330d20a0ec9a8eae7b709cb154ae18bf60b27e0e346b84e25
+CONTROL box.control 0.1: carrier_stem_language_a
+registered 2026-12-04T02:36:25Z before any measurement; rule sha256 6ef60274e82c5dc33148032b86d057849626548966235c3bb084844f90baeda0
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "9093345960bb054766f03e70440ed8e9a372521494a64345e184a9114b070ec2",
+ "name": "carrier_stem_language_a",
+ "plant": null,
+ "rule": {
+  "changes": "nothing of language A was measured by this code before",
+  "checks": [
+   {
+    "candidates": "pair of the wheel at 0.5",
+    "condition": "p both < 0.01",
+    "name": "pair of the wheel found",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "no pair of the wheel",
+    "condition": "p both < 0.01",
+    "name": "no pair not found",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p both < 0.01",
+  "power": null,
+  "prediction": "one variant: ring 3, N4, the share of pairs that step one item backward, the first lines of paragraphs of A; p both is the larger of the tail p against null b and null d. It holds when p both < 0.01. The plant at q 0.5 is found in at least 0.9 of the texts, the text with no pair in at most 0.1; q 0.25 and 0.1 are shown. The verdict, in words: A WRITES IT TOO when it holds; NOT DECIDABLE when the first lines of A have fewer nest pairs than the median of the weakest plant found in at least 18 of 20; else A DOES NOT WRITE IT. Expected: NOT DECIDABLE. A writes `daiin` often but hardly any `-edy`, and its first lines are 234; the stems of `otey` and `ofchey` next to each other should be a handful.",
+  "show": [
+   "p both",
+   "backward",
+   "pairs",
+   "nest pairs",
+   "a mean",
+   "p a",
+   "b mean",
+   "p b",
+   "d mean",
+   "p d"
+  ]
+ },
+ "script": "stem_language_a.py",
+ "script sha256": "55ff397d92bc9d88d2b3a237a7207993742666683b85a3381f47a37c9d0a15ba",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  one variant: ring 3, N4, the share of pairs that step one item backward, the first lines of paragraphs of A; p both is the larger of the tail p against null b and null d. It holds when p both < 0.01. The plant at q 0.5 is found in at least 0.9 of the texts, the text with no pair in at most 0.1; q 0.25 and 0.1 are shown. The verdict, in words: A WRITES IT TOO when it holds; NOT DECIDABLE when the first lines of A have fewer nest pairs than the median of the weakest plant found in at least 18 of 20; else A DOES NOT WRITE IT. Expected: NOT DECIDABLE. A writes `daiin` often but hardly any `-edy`, and its first lines are 234; the stems of `otey` and `ofchey` next to each other should be a handful.
+changes of the tool after an earlier look (known before this run):
+  nothing of language A was measured by this code before
+  no pair of the wheel: found in 0 of 20; nest pairs 0 to 7 (median 2), pairs 13 to 31 (median 22), backward 0.000 to 0.200 (median 0.056), b mean 0.032 to 0.054 (median 0.046), d mean 0.025 to 0.135 (median 0.077)
+  pair of the wheel at 0.5: found in 20 of 20; nest pairs 19 to 49 (median 34), pairs 35 to 66 (median 52), backward 0.500 to 0.800 (median 0.658), b mean 0.044 to 0.055 (median 0.049), d mean 0.217 to 0.306 (median 0.262)
+  pair of the wheel at 0.25: found in 17 of 20; nest pairs 11 to 27 (median 16), pairs 24 to 51 (median 36), backward 0.243 to 0.571 (median 0.424), b mean 0.044 to 0.056 (median 0.049), d mean 0.133 to 0.248 (median 0.182)
+  pair of the wheel at 0.1: found in 7 of 20; nest pairs 4 to 12 (median 8), pairs 18 to 37 (median 28), backward 0.108 to 0.417 (median 0.288), b mean 0.036 to 0.061 (median 0.048), d mean 0.089 to 0.211 (median 0.137)
+  nest pairs needed (the median of the weakest plant found in at least 18 of 20): 34.0
+
+==============================================================================================================
+CONTROL TABLE (carrier_stem_language_a): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     p both                   backward                      pairs                 nest pairs                     a mean                        p a                     b mean                        p b                     d mean                        p d
+  no pair of the wheel            20      0.6968 [0.0350 1.000]     0.0563 [0.0000 0.2000]     22.500 [13.000 31.000]       2.500 [0.0000 7.000]     0.0442 [0.0235 0.0757]      0.5450 [0.0407 1.000]     0.0456 [0.0321 0.0536]      0.5152 [0.0122 1.000]     0.0766 [0.0250 0.1353]      0.6728 [0.0350 1.000]
+  pair of the wheel at 0.5        20     0.0026 [0.0010 0.0026]     0.6579 [0.5000 0.8000]     52.500 [35.000 66.000]     34.000 [19.000 49.000]     0.0716 [0.0571 0.0873]     0.0252 [0.0002 0.0252]     0.0492 [0.0439 0.0546]     0.0026 [0.0005 0.0026]     0.2617 [0.2170 0.3063]     0.0010 [0.0010 0.0010]
+  pair of the wheel at 0.25       20     0.0026 [0.0011 0.0669]     0.4242 [0.2432 0.5714]     35.500 [24.000 51.000]     15.500 [11.000 27.000]     0.0641 [0.0465 0.0812]     0.0252 [0.0073 0.0382]     0.0488 [0.0442 0.0560]     0.0026 [0.0011 0.0112]     0.1823 [0.1333 0.2477]     0.0010 [0.0010 0.0669]
+  pair of the wheel at 0.1        20     0.0185 [0.0010 0.5644]     0.2877 [0.1081 0.4167]     28.000 [18.000 37.000]       8.500 [4.000 12.000]     0.0551 [0.0313 0.0799]     0.0254 [0.0001 0.3229]     0.0484 [0.0356 0.0609]     0.0059 [0.0001 0.3283]     0.1368 [0.0892 0.2112]     0.0185 [0.0010 0.5644]
+
+CHECKS (fixed in the registration)
+  pair of the wheel found p both < 0.01 over pair of the wheel at 0.5 (at least 0.9): 20 of 20 satisfy it  -> pass
+  no pair not found p both < 0.01 over no pair of the wheel (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p both < 0.01 per unit)
+  VERDICT: undecided
+  rule sha256 6ef60274e82c5dc33148032b86d057849626548966235c3bb084844f90baeda0, registered 2026-12-04T02:36:25Z; 80 rows, 80 s
