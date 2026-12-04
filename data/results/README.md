@@ -2,13 +2,19 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-834 běhů, 45 obalů rodin; výsledek zapsaný u 524, „nezapsáno“ u 310.
+835 běhů, 45 obalů rodin; výsledek zapsaný u 525, „nezapsáno“ u 310.
+
+## 2026-12-04
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [carrier_stem_walk](2026-12-04_carrier_stem_walk/README.md) | — | Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic). | I411 | `workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p` |
 
 ## 2026-12-02
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408, I409, I410 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně)` |
+| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408, I409, I410 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py` |
 
 ## 2026-11-30
 

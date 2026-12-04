@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 4. 12. 2026
+
+- 03:06 · **Kmeny po sobě jdoucích slov řádku nejdou po sousedních položkách žádného prstence kola; brána postupu „nosný kmen a úprava“ v podobě „prst jde po prstenci“ neprošla.** 72 variant (tři prstence, čtyři úrovně kmene, oba směry, f66r a jazyk B zvlášť první a ostatní řádky odstavců), po opravě žádná; zasazenou chůzi test najde ve 20 textech z 20, i když jde jen třetina slov. Nejblíž je prstenec 3 proti směru čtení (0,363 proti 0,30 na 311 dvojicích) a stojí to na trojici `daiin` · `otey` · `ofchey`, kterou text píše oběma směry. Nejdelší chůze v knize má tři slova. Úpravu kmene test nesoudí. Na f66r jen 5 dvojic. → `data/results/2026-12-04_carrier_stem_walk/`, FAKTA I411
+
 ## 2. 12. 2026
 
 - 02:07 · **Podíl `k` proti `t` se zrcadlí po dvojlistech v jazyce A i B; nerozhodnuto, od průběhu souměrného kolem středu složky to nejde odlišit.** A +0,418 na 17 dvojlistech (p 0,0061 proti rozdaným listům, 0,030 s posunem v kruhu), B +0,596 (0,0045 a 0,033, víc ta nula v B dát neumí). Sousedstvím listů to není. → `data/results/2026-12-02_bifolio_i_bench/`, FAKTA I410
