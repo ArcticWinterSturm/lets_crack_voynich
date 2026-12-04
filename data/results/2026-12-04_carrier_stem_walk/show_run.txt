@@ -1,0 +1,465 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+a description, no registration; null b 200 wheels per ring, seed 1204
+
+LARGEST WALKS of the book at N2 (exact match, every item a place): lines with a walk per moving steps, over 4 rings x 2 directions: {1: 199, 2: 3}
+  f107v.14: ring 1 N2 exact all forward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 0.10, wheels with at least one 0.10
+      qokar          qo/e-/-          stem k ar           -> 39:qokar      start
+      qokal          qo/e-/-          stem k al           -> 40:okal       +1
+      qokal          qo/e-/-          stem k al           -> 41:okal       +1
+      the line: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal  (outside the walk: 7 words)
+  f13v.4: ring 4 N2 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.26, wheels with at least one 0.17
+      o              -/e-/-           stem o              -> 0:o          start
+      l              -/e-/-           stem l              -> 35:l          -1
+      s              -/e-/-           stem s              -> 34:s          -1
+      the line: o l s chey okos oaiin okshy qocky  (outside the walk: 5 words)
+  f67r1.4: ring 4 N2 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.26, wheels with at least one 0.17
+      s              -/e-/-           stem s              -> 20:s          start
+      o              -/e-/-           stem o              -> 19:o          -1
+      ar             -/e-/-           stem ar             -> 18:ar         -1
+      the line: cheodaiin chekeey s ar air s o ar cheey dair cthey  (outside the walk: 8 words)
+  f56v.2: ring 3 N2 exact all backward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 0.46, wheels with at least one 0.33
+      qoteeey        qo/e3/eeey       stem t e y          -> 1:otey       start
+      qoteey         qo/e2/eey        stem t e y          -> 1:otey       +0
+      daiin          -/e-/aiin        stem d aiin         -> 0:daiin      -1
+      the line: shodshey qoteeey qoteey daiin qoteey cthar  (outside the walk: 3 words)
+  f1v.1: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      o              -/e-/-           stem o              -> 43:o          start
+      l              -/e-/-           stem l              -> 44:l          +1
+      the line: kchsy chydaiin ol o l tchey char cfhar am  (outside the walk: 7 words)
+  f7v.3: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      o              -/e-/-           stem o              -> 43:o          start
+      l              -/e-/-           stem l              -> 44:l          +1
+      the line: qokchy dykchy chkeey kshy ky ty dor cheey o l cheol dy  (outside the walk: 10 words)
+  f11r.6: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      s              -/e-/-           stem s              -> 22:s          start
+      y              -/e-/-           stem y              -> 23:y          +1
+      the line: odl d s y otol chaiin ykchor dair chody cthy s daiin  (outside the walk: 10 words)
+  f13r.2: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      s              -/e-/-           stem s              -> 22:s          start
+      y              -/e-/-           stem y              -> 23:y          +1
+      the line: dchol chol dol shkchy ydal shy ykchy qot?y daiin s y  (outside the walk: 9 words)
+  f13r.3: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      s              -/e-/-           stem s              -> 22:s          start
+      y              -/e-/-           stem y              -> 23:y          +1
+      the line: s y dchor shaiin oeees ykor chor ytshy ykchy kchy dar  (outside the walk: 9 words)
+  f13v.4: ring 1 N2 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 42, null b mean 22.43, wheels with at least one 1.00
+      o              -/e-/-           stem o              -> 43:o          start
+      l              -/e-/-           stem l              -> 44:l          +1
+      the line: o l s chey okos oaiin okshy qocky  (outside the walk: 6 words)
+
+LARGEST WALKS of the book at N3 (exact match, every item a place): lines with a walk per moving steps, over 4 rings x 2 directions: {1: 216, 2: 3}
+  f107v.14: ring 1 N3 exact all forward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 0.10, wheels with at least one 0.10
+      qokar          qo/e-/-          stem k ar           -> 39:qokar      start
+      qokal          qo/e-/-          stem k al           -> 40:okal       +1
+      qokal          qo/e-/-          stem k al           -> 41:okal       +1
+      the line: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal  (outside the walk: 7 words)
+  f13v.4: ring 4 N3 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.30, wheels with at least one 0.20
+      o              -/e-/-           stem o              -> 0:o          start
+      l              -/e-/-           stem l              -> 35:l          -1
+      s              -/e-/-           stem s              -> 34:s          -1
+      the line: o l s chey okos oaiin okshy qocky  (outside the walk: 5 words)
+  f67r1.4: ring 4 N3 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.30, wheels with at least one 0.20
+      s              -/e-/-           stem s              -> 20:s          start
+      o              -/e-/-           stem o              -> 19:o          -1
+      ar             -/e-/-           stem ar             -> 18:ar         -1
+      the line: cheodaiin chekeey s ar air s o ar cheey dair cthey  (outside the walk: 8 words)
+  f39r.13: ring 1 N3 exact all forward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 1.68, wheels with at least one 0.71
+      otedy          o/e1/edy         stem t y            -> 21:yty        start
+      tedy           -/e1/edy         stem t y            -> 21:yty        +0
+      s              -/e-/-           stem s              -> 22:s          +1
+      the line: ytor chdar shey qokaiin chor kar sheolkedy otedy tedy s aiin  (outside the walk: 8 words)
+  f84r.35: ring 3 N3 exact all forward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 0.83, wheels with at least one 0.54
+      daiin          -/e-/aiin        stem d ain          -> 0:daiin      start
+      dain           -/e-/ain         stem d ain          -> 0:daiin      +0
+      otey           o/e1/ey          stem t e y          -> 1:otey       +1
+      the line: qokal daiin dain otey cheor air shckhy or air oro  (outside the walk: 7 words)
+  f56v.2: ring 3 N3 exact all backward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.89, wheels with at least one 0.54
+      qoteeey        qo/e3/eeey       stem t e y          -> 1:otey       start
+      qoteey         qo/e2/eey        stem t e y          -> 1:otey       +0
+      daiin          -/e-/aiin        stem d ain          -> 0:daiin      -1
+      the line: shodshey qoteeey qoteey daiin qoteey cthar  (outside the walk: 3 words)
+  f95v1.10: ring 3 N3 exact all backward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.89, wheels with at least one 0.54
+      k              -/e-/-           stem k              -> 16:k          start
+      chedain        -/e1/ain         stem ch e d ain     -> 15:chedaiin   -1
+      chedaiin       -/e1/aiin        stem ch e d ain     -> 15:chedaiin   +0
+      the line: sain sheyk chody k chedain chedaiin otain daiin  (outside the walk: 5 words)
+  f1v.1: ring 1 N3 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 44, null b mean 28.27, wheels with at least one 1.00
+      o              -/e-/-           stem o              -> 43:o          start
+      l              -/e-/-           stem l              -> 44:l          +1
+      the line: kchsy chydaiin ol o l tchey char cfhar am  (outside the walk: 7 words)
+  f7v.3: ring 1 N3 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 44, null b mean 28.27, wheels with at least one 1.00
+      o              -/e-/-           stem o              -> 43:o          start
+      l              -/e-/-           stem l              -> 44:l          +1
+      the line: qokchy dykchy chkeey kshy ky ty dor cheey o l cheol dy  (outside the walk: 10 words)
+  f11r.6: ring 1 N3 exact all forward, 1 moving steps over 2 words; lines of the book with a walk at least as large: drawn 44, null b mean 28.27, wheels with at least one 1.00
+      s              -/e-/-           stem s              -> 22:s          start
+      y              -/e-/-           stem y              -> 23:y          +1
+      the line: odl d s y otol chaiin ykchor dair chody cthy s daiin  (outside the walk: 10 words)
+
+LARGEST WALKS of the book at N4 (exact match, every item a place): lines with a walk per moving steps, over 4 rings x 2 directions: {1: 272, 2: 7}
+  f107v.14: ring 1 N4 exact all forward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 0.43, wheels with at least one 0.22
+      qokar          qo/e-/-          stem k ar           -> 39:qokar      start
+      qokal          qo/e-/-          stem k al           -> 40:okal       +1
+      qokal          qo/e-/-          stem k al           -> 41:okal       +1
+      the line: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal  (outside the walk: 7 words)
+  f66r.50 (one of the three lines the hypothesis was read from): ring 3 N4 exact all forward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.17, wheels with at least one 0.15
+      pdaiin         -/e-/aiin        stem d ain          -> 0:daiin      start
+      oteedy         o/e2/eedy        stem t y            -> 1:otey       +1
+      opchedy        o/e1/edy         stem p ch y         -> 2:ofchey     +1
+      the line: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals  (outside the walk: 6 words)
+  f86v5.7 (one of the three lines the hypothesis was read from): ring 3 N4 exact all forward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.17, wheels with at least one 0.15
+      pdaiin         -/e-/aiin        stem d ain          -> 0:daiin      start
+      qoteedy        qo/e2/eedy       stem t y            -> 1:otey       +1
+      opchey         o/e1/ey          stem p ch y         -> 2:ofchey     +1
+      the line: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy  (outside the walk: 6 words)
+  f10v.1: ring 3 N4 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.13, wheels with at least one 0.11
+      pcheey         -/e2/eey         stem p ch y         -> 2:ofchey     start
+      qoty           qo/e-/y          stem t y            -> 1:otey       -1
+      daiin          -/e-/aiin        stem d ain          -> 0:daiin      -1
+      the line: paiin daiin sheo pcheey qoty daiin cthor otydy sain  (outside the walk: 6 words)
+  f86v5.33: ring 3 N4 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.13, wheels with at least one 0.11
+      qopcheey       qo/e2/eey        stem p ch y         -> 2:ofchey     start
+      oty            o/e-/y           stem t y            -> 1:otey       -1
+      daiin          -/e-/aiin        stem d ain          -> 0:daiin      -1
+      the line: qokeey ol kaiin ol kain olkeedy qopcheey oty daiin otam  (outside the walk: 7 words)
+  f13v.4: ring 4 N4 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.32, wheels with at least one 0.20
+      o              -/e-/-           stem o              -> 0:o          start
+      l              -/e-/-           stem l              -> 35:l          -1
+      s              -/e-/-           stem s              -> 34:s          -1
+      the line: o l s chey okos oaiin okshy qocky  (outside the walk: 5 words)
+  f67r1.4: ring 4 N4 exact all backward, 2 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 0.32, wheels with at least one 0.20
+      s              -/e-/-           stem s              -> 20:s          start
+      o              -/e-/-           stem o              -> 19:o          -1
+      ar             -/e-/-           stem ar             -> 18:ar         -1
+      the line: cheodaiin chekeey s ar air s o ar cheey dair cthey  (outside the walk: 8 words)
+  f26v.5: ring 3 N4 exact all forward, 1 moving steps over 4 words; lines of the book with a walk at least as large: drawn 3, null b mean 0.20, wheels with at least one 0.17
+      qotedy         qo/e1/edy        stem t y            -> 1:otey       start
+      qotedy         qo/e1/edy        stem t y            -> 1:otey       +0
+      opchedy        o/e1/edy         stem p ch y         -> 2:ofchey     +1
+      ofchy          o/e-/y           stem p ch y         -> 2:ofchey     +0
+      the line: deeol cheody qoteedy qokody qotedy qotedy opchedy ofchy chs ar  (outside the walk: 6 words)
+  f39r.13: ring 1 N4 exact all forward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 2, null b mean 9.39, wheels with at least one 0.89
+      otedy          o/e1/edy         stem t y            -> 21:yty        start
+      tedy           -/e1/edy         stem t y            -> 21:yty        +0
+      s              -/e-/-           stem s              -> 22:s          +1
+      the line: ytor chdar shey qokaiin chor kar sheolkedy otedy tedy s aiin  (outside the walk: 8 words)
+  f40v.16: ring 1 N4 exact all backward, 1 moving steps over 3 words; lines of the book with a walk at least as large: drawn 1, null b mean 9.85, wheels with at least one 0.93
+      qoky           qo/e-/y          stem k y            -> 37:okeey      start
+      kedy           -/e1/edy         stem k y            -> 37:okeey      +0
+      r              -/e-/-           stem r              -> 36:r          -1
+      the line: shol kedy lor ar okar qoky kedy r yteey qokam  (outside the walk: 7 words)
+
+LONGEST RUN of steps of 0 or one in a line, f66r (31 lines): words in the run, drawn; null b mean and the share of wheels with a run at least as long
+  ring      1 N1: forward 0 (b 0.09, 1.00)  backward 0 (b 0.06, 1.00)
+  ring      1 N2: forward 0 (b 0.11, 1.00)  backward 0 (b 0.13, 1.00)
+  ring      1 N3: forward 0 (b 0.11, 1.00)  backward 0 (b 0.13, 1.00)
+  ring      1 N4: forward 2 (b 2.13, 1.00)  backward 2 (b 2.13, 1.00)
+  ring      3 N1: forward 2 (b 2.06, 1.00)  backward 2 (b 2.06, 1.00)
+  ring      3 N2: forward 2 (b 2.06, 1.00)  backward 2 (b 2.06, 1.00)
+  ring      3 N3: forward 2 (b 2.06, 1.00)  backward 2 (b 2.06, 1.00)
+  ring      3 N4: forward 2 (b 2.06, 1.00)  backward 2 (b 2.06, 1.00)
+  ring      4 N1: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring      4 N2: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring      4 N3: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring      4 N4: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N1: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N2: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N3: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N4: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+
+LONGEST RUN of steps of 0 or one in a line, B other lines (1990 lines): words in the run, drawn; null b mean and the share of wheels with a run at least as long
+  ring      1 N1: forward 3 (b 3.00, 1.00)  backward 3 (b 3.00, 1.00)
+  ring      1 N2: forward 4 (b 4.00, 1.00)  backward 4 (b 4.00, 1.00)
+  ring      1 N3: forward 4 (b 4.00, 1.00)  backward 4 (b 4.00, 1.00)
+  ring      1 N4: forward 6 (b 6.00, 1.00)  backward 6 (b 6.00, 1.00)
+  ring      3 N1: forward 2 (b 2.15, 1.00)  backward 2 (b 2.13, 1.00)
+  ring      3 N2: forward 2 (b 2.20, 1.00)  backward 2 (b 2.17, 1.00)
+  ring      3 N3: forward 3 (b 2.40, 0.41)  backward 3 (b 2.36, 0.36)
+  ring      3 N4: forward 4 (b 4.00, 1.00)  backward 4 (b 4.00, 1.00)
+  ring      4 N1: forward 2 (b 2.08, 1.00)  backward 2 (b 2.04, 1.00)
+  ring      4 N2: forward 2 (b 2.08, 1.00)  backward 2 (b 2.04, 1.00)
+  ring      4 N3: forward 2 (b 2.12, 1.00)  backward 2 (b 2.08, 1.00)
+  ring      4 N4: forward 2 (b 2.12, 1.00)  backward 2 (b 2.09, 1.00)
+  ring centre N1: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N2: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N3: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N4: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+
+LONGEST RUN of steps of 0 or one in a line, B first lines (485 lines): words in the run, drawn; null b mean and the share of wheels with a run at least as long
+  ring      1 N1: forward 2 (b 2.02, 1.00)  backward 2 (b 2.02, 1.00)
+  ring      1 N2: forward 2 (b 2.06, 1.00)  backward 2 (b 2.06, 1.00)
+  ring      1 N3: forward 2 (b 2.10, 1.00)  backward 2 (b 2.12, 1.00)
+  ring      1 N4: forward 4 (b 4.00, 1.00)  backward 4 (b 4.00, 1.00)
+  ring      3 N1: forward 0 (b 0.86, 1.00)  backward 2 (b 0.77, 0.38)
+  ring      3 N2: forward 2 (b 2.01, 1.00)  backward 2 (b 2.00, 1.00)
+  ring      3 N3: forward 2 (b 2.01, 1.00)  backward 2 (b 2.00, 1.00)
+  ring      3 N4: forward 3 (b 3.00, 1.00)  backward 3 (b 3.00, 1.00)
+  ring      4 N1: forward 2 (b 2.10, 1.00)  backward 2 (b 2.12, 1.00)
+  ring      4 N2: forward 2 (b 2.10, 1.00)  backward 2 (b 2.12, 1.00)
+  ring      4 N3: forward 2 (b 2.10, 1.00)  backward 2 (b 2.12, 1.00)
+  ring      4 N4: forward 2 (b 2.10, 1.00)  backward 2 (b 2.12, 1.00)
+  ring centre N1: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N2: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N3: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+  ring centre N4: forward 0 (b 0.00, 1.00)  backward 0 (b 0.00, 1.00)
+
+NEIGHBOURS f66r, ring 3 N2 exact all: 4 pairs of consecutive words with an item, 0 step one item; per pair of items in the order written
+
+NEIGHBOURS f66r, ring 3 N4 exact all: 5 pairs of consecutive words with an item, 1 step one item; per pair of items in the order written
+  2:ofchey -> 1:otey (backward): 1 (the other order 0); qopchy qoty x1
+
+NEIGHBOURS B other lines, ring 3 N2 exact all: 160 pairs of consecutive words with an item, 21 step one item; per pair of items in the order written
+  8:o -> 7:l (backward): 12 (the other order 0); o l x12
+  1:otey -> 0:daiin (backward): 3 (the other order 1); otey daiin x1, qoteey daiin x1, oteeey daiin x1
+  4:o -> 5:d (forward): 1 (the other order 0); o d x1
+  27:aiin -> 26:daiin (backward): 1 (the other order 0); aiin daiin x1
+  15:chedaiin -> 14:y (backward): 1 (the other order 0); chedaiin y x1
+  27:aiin -> 28:otal (forward): 1 (the other order 0); aiin otal x1
+  0:daiin -> 1:otey (forward): 1 (the other order 3); daiin oteey x1
+  16:k -> 15:chedaiin (backward): 1 (the other order 0); yk chedaiin x1
+
+NEIGHBOURS B other lines, ring 3 N4 exact all: 311 pairs of consecutive words with an item, 49 step one item; per pair of items in the order written
+  8:o -> 7:l (backward): 12 (the other order 0); o l x12
+  0:daiin -> 1:otey (forward): 10 (the other order 9); dain oty x2, dain yteey x1, dain oteey x1, dain otedy x1, dain otey x1, daiin yteedy x1
+  1:otey -> 0:daiin (backward): 9 (the other order 10); ytedy daiin x2, qotedy daiin x1, otey daiin x1, oty daiin x1, qoty daiin x1, qoteey daiin x1
+  2:ofchey -> 1:otey (backward): 6 (the other order 5); ofchdy otedy x1, qopchy qoty x1, opchedy qotedy x1, pchey ty x1, yfchedy tedy x1, qopcheey oty x1
+  1:otey -> 2:ofchey (forward): 5 (the other order 6); qotedy opchedy x1, otedy opcheey x1, qotedy opchdy x1, oteedy qopchedy x1, tedy qopchdy x1
+  27:aiin -> 28:otal (forward): 2 (the other order 0); ain otal x1, aiin otal x1
+  16:k -> 15:chedaiin (backward): 2 (the other order 0); k chedain x1, yk chedaiin x1
+  4:o -> 5:d (forward): 1 (the other order 0); o d x1
+  27:aiin -> 26:daiin (backward): 1 (the other order 0); aiin daiin x1
+  15:chedaiin -> 14:y (backward): 1 (the other order 0); chedaiin y x1
+
+NEIGHBOURS B first lines, ring 3 N2 exact all: 20 pairs of consecutive words with an item, 2 step one item; per pair of items in the order written
+  1:otey -> 0:daiin (backward): 1 (the other order 0); yteey daiin x1
+  8:o -> 7:l (backward): 1 (the other order 0); o l x1
+
+NEIGHBOURS B first lines, ring 3 N4 exact all: 113 pairs of consecutive words with an item, 24 step one item; per pair of items in the order written
+  2:ofchey -> 1:otey (backward): 14 (the other order 4); opchedy ytedy x1, ypchedy teedy x1, ypchedy otedy x1, opcheey yteey x1, opcheey oty x1, ofchdy otedy x1
+  1:otey -> 2:ofchey (forward): 4 (the other order 14); qotedy yfchdy x1, oty opchedy x1, qotedy opchy x1, qotedy qopchedy x1
+  1:otey -> 0:daiin (backward): 3 (the other order 1); ytedy daiin x1, yteey daiin x1, otey dain x1
+  26:daiin -> 27:aiin (forward): 1 (the other order 0); dain aiin x1
+  0:daiin -> 1:otey (forward): 1 (the other order 3); dain oteey x1
+  8:o -> 7:l (backward): 1 (the other order 0); o l x1
+
+LINE f66r.50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  ring 3 N1: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d aiin           -> 0:daiin 26:daiin         start
+    oteedy         o/e2/eedy        t e e d y        -> no item                  
+    opchedy        o/e1/edy         p ch e d y       -> no item                  
+    chap           -/e-/-           ch a p           -> no item                  
+    chefchy        -/e1/y           ch e f ch y      -> no item                  
+    shddy          -/e-/dy          sh d d y         -> no item                  
+    ypches         y/e1/-           p ch e s         -> no item                  
+    cholpchd       -/e-/-           ch o l p ch d    -> no item                  
+    okedals        o/e1/-           k e d al s       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N2: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d aiin           -> 0:daiin 26:daiin         start
+    oteedy         o/e2/eedy        t e d y          -> no item                  
+    opchedy        o/e1/edy         p ch e d y       -> no item                  
+    chap           -/e-/-           ch a p           -> no item                  
+    chefchy        -/e1/y           ch e f ch y      -> no item                  
+    shddy          -/e-/dy          sh d d y         -> no item                  
+    ypches         y/e1/-           p ch e s         -> no item                  
+    cholpchd       -/e-/-           ch o l p ch d    -> no item                  
+    okedals        o/e1/-           k e d al s       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N3: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d ain            -> 0:daiin 26:daiin         start
+    oteedy         o/e2/eedy        t y              -> no item                  
+    opchedy        o/e1/edy         p ch y           -> no item                  
+    chap           -/e-/-           ch a p           -> no item                  
+    chefchy        -/e1/y           ch e p ch y      -> no item                  
+    shddy          -/e-/dy          sh d y           -> no item                  
+    ypches         y/e1/-           p ch e s         -> no item                  
+    cholpchd       -/e-/-           ch o l p ch d    -> no item                  
+    okedals        o/e1/-           k e d al s       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N4: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d ain            -> 0:daiin 26:daiin         start
+    oteedy         o/e2/eedy        t y              -> 1:otey                   +1
+    opchedy        o/e1/edy         p ch y           -> 2:ofchey                 +1
+    chap           -/e-/-           ch a p           -> no item                  
+    chefchy        -/e1/y           ch e p ch y      -> no item                  
+    shddy          -/e-/dy          sh d y           -> no item                  
+    ypches         y/e1/-           p ch e s         -> no item                  
+    cholpchd       -/e-/-           ch o l p ch d    -> no item                  
+    okedals        o/e1/-           k e d al s       -> no item                  
+    the walk forward: pdaiin oteedy opchedy (2 moving steps over 3 words), breaks at chap
+  ring 1: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: oteedy=yty/oty; best walk none (no two consecutive words with an item) | N4: oteedy=yty/otey/oty; best walk none (no two consecutive words with an item)
+  ring 4: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: no word with an item; best walk none (no two consecutive words with an item) | N4: no word with an item; best walk none (no two consecutive words with an item)
+  ring centre: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: no word with an item; best walk none (no two consecutive words with an item) | N4: no word with an item; best walk none (no two consecutive words with an item)
+
+LINE f86v5.7: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+  ring 3 N1: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d aiin           -> 0:daiin 26:daiin         start
+    qoteedy        qo/e2/eedy       t e e d y        -> no item                  
+    opchey         o/e1/ey          p ch e y         -> no item                  
+    qopor          qo/e-/-          p o r            -> no item                  
+    otol           o/e-/-           t o l            -> no item                  
+    kshdy          -/e-/dy          k sh d y         -> no item                  
+    qopcheey       qo/e2/eey        p ch e e y       -> no item                  
+    shdar          -/e-/-           sh d ar          -> no item                  
+    fchcfhy        -/e-/y           f ch cfh y       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N2: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d aiin           -> 0:daiin 26:daiin         start
+    qoteedy        qo/e2/eedy       t e d y          -> no item                  
+    opchey         o/e1/ey          p ch e y         -> no item                  
+    qopor          qo/e-/-          p o r            -> no item                  
+    otol           o/e-/-           t o l            -> no item                  
+    kshdy          -/e-/dy          k sh d y         -> no item                  
+    qopcheey       qo/e2/eey        p ch e y         -> no item                  
+    shdar          -/e-/-           sh d ar          -> no item                  
+    fchcfhy        -/e-/y           f ch cfh y       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N3: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d ain            -> 0:daiin 26:daiin         start
+    qoteedy        qo/e2/eedy       t y              -> no item                  
+    opchey         o/e1/ey          p ch e y         -> 2:ofchey                 start
+    qopor          qo/e-/-          p o r            -> no item                  
+    otol           o/e-/-           t o l            -> no item                  
+    kshdy          -/e-/dy          k sh y           -> no item                  
+    qopcheey       qo/e2/eey        p ch e y         -> 2:ofchey                 start
+    shdar          -/e-/-           sh d ar          -> no item                  
+    fchcfhy        -/e-/y           p ch cph y       -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N4: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    pdaiin         -/e-/aiin        d ain            -> 0:daiin 26:daiin         start
+    qoteedy        qo/e2/eedy       t y              -> 1:otey                   +1
+    opchey         o/e1/ey          p ch y           -> 2:ofchey                 +1
+    qopor          qo/e-/-          p o r            -> no item                  
+    otol           o/e-/-           t o l            -> no item                  
+    kshdy          -/e-/dy          k sh y           -> no item                  
+    qopcheey       qo/e2/eey        p ch y           -> 2:ofchey                 start
+    shdar          -/e-/-           sh d ar          -> no item                  
+    fchcfhy        -/e-/y           p ch cph y       -> no item                  
+    the walk forward: pdaiin qoteedy opchey (2 moving steps over 3 words), breaks at qopor
+  ring 1: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: qoteedy=yty/oty; best walk none (no two consecutive words with an item) | N4: qoteedy=yty/otey/oty; best walk none (no two consecutive words with an item)
+  ring 4: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: no word with an item; best walk none (no two consecutive words with an item) | N4: no word with an item; best walk none (no two consecutive words with an item)
+  ring centre: N1: no word with an item; best walk none (no two consecutive words with an item) | N2: no word with an item; best walk none (no two consecutive words with an item) | N3: no word with an item; best walk none (no two consecutive words with an item) | N4: no word with an item; best walk none (no two consecutive words with an item)
+
+LINE f108v.20: polkeedal sheo kchey lotedaiin otedy opchedaiin otshedy qotey r aiin ol
+  ring 3 N1: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    polkeedal      -/e2/-           p o l k e e d al -> no item                  
+    sheo           -/e1/-           sh e o           -> no item                  
+    kchey          -/e1/ey          k ch e y         -> no item                  
+    lotedaiin      -/e1/aiin        l o t e d aiin   -> no item                  
+    otedy          o/e1/edy         t e d y          -> no item                  
+    opchedaiin     o/e1/aiin        p ch e d aiin    -> no item                  
+    otshedy        o/e1/edy         t sh e d y       -> no item                  
+    qotey          qo/e1/ey         t e y            -> 1:otey                   start
+    r              -/e-/-           r                -> no item                  
+    aiin           -/e-/-           aiin             -> 27:aiin                  start
+    ol             -/e-/-           o l              -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N2: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    polkeedal      -/e2/-           p o l k e d al   -> no item                  
+    sheo           -/e1/-           sh e o           -> no item                  
+    kchey          -/e1/ey          k ch e y         -> no item                  
+    lotedaiin      -/e1/aiin        l o t e d aiin   -> no item                  
+    otedy          o/e1/edy         t e d y          -> no item                  
+    opchedaiin     o/e1/aiin        p ch e d aiin    -> no item                  
+    otshedy        o/e1/edy         t sh e d y       -> no item                  
+    qotey          qo/e1/ey         t e y            -> 1:otey                   start
+    r              -/e-/-           r                -> no item                  
+    aiin           -/e-/-           aiin             -> 27:aiin                  start
+    ol             -/e-/-           o l              -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N3: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    polkeedal      -/e2/-           p o l k e d al   -> no item                  
+    sheo           -/e1/-           sh e o           -> no item                  
+    kchey          -/e1/ey          k ch e y         -> no item                  
+    lotedaiin      -/e1/aiin        l o t e d ain    -> no item                  
+    otedy          o/e1/edy         t y              -> no item                  
+    opchedaiin     o/e1/aiin        p ch e d ain     -> no item                  
+    otshedy        o/e1/edy         t sh y           -> no item                  
+    qotey          qo/e1/ey         t e y            -> 1:otey                   start
+    r              -/e-/-           r                -> no item                  
+    aiin           -/e-/-           ain              -> 27:aiin                  start
+    ol             -/e-/-           o l              -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 3 N4: word, adjustment, stem -> items of ring 3 (place:item) -> step from the word before
+    polkeedal      -/e2/-           p o l k e d al   -> no item                  
+    sheo           -/e1/-           sh e o           -> no item                  
+    kchey          -/e1/ey          k ch y           -> no item                  
+    lotedaiin      -/e1/aiin        l o t e d ain    -> no item                  
+    otedy          o/e1/edy         t y              -> 1:otey                   start
+    opchedaiin     o/e1/aiin        p ch e d ain     -> no item                  
+    otshedy        o/e1/edy         t sh y           -> no item                  
+    qotey          qo/e1/ey         t y              -> 1:otey                   start
+    r              -/e-/-           r                -> no item                  
+    aiin           -/e-/-           ain              -> 27:aiin                  start
+    ol             -/e-/-           o l              -> no item                  
+    the walk forward: none (no two consecutive words with an item)
+  ring 1: N1: qotey=otey, r=r/r; best walk none (no two consecutive words with an item) | N2: qotey=otey, r=r/r; best walk none (no two consecutive words with an item) | N3: otedy=yty/oty, qotey=otey, r=r/r; best walk none (no two consecutive words with an item) | N4: otedy=yty/otey/oty, qotey=yty/otey/oty, r=r/r; best walk none (no two consecutive words with an item)
+  ring 4: N1: r=r/r, aiin=aiin; best walk none (no two consecutive words with an item) | N2: r=r/r, aiin=aiin; best walk none (no two consecutive words with an item) | N3: r=r/r, aiin=aiin; best walk none (no two consecutive words with an item) | N4: r=r/r, aiin=aiin; best walk none (no two consecutive words with an item)
+  ring centre: N1: polkeedal=olkeedal; best walk none (no two consecutive words with an item) | N2: polkeedal=olkeedal; best walk none (no two consecutive words with an item) | N3: polkeedal=olkeedal; best walk none (no two consecutive words with an item) | N4: polkeedal=olkeedal; best walk none (no two consecutive words with an item)
+
+ADJUSTMENTS on f66r (paper, every line), ring 3 N2 exact all: item of ring 3 x adjustment (prefix/runs of e/ending); 31 word-item matches, a word with the stem of two items counts under both
+  0:daiin (stem d aiin): 8 words, 1 adjustments
+      -/e-/aiin          8  daiin pdaiin
+  1:otey (stem t e y): 3 words, 3 adjustments
+      qo/e1/ey           1  qotey
+      o/e1/ey            1  otey
+      o/e2/eey           1  oteey
+  3:shes (stem sh e s): 1 words, 1 adjustments
+      -/e1/-             1  shes
+  7:l (stem l): 1 words, 1 adjustments
+      -/e-/-             1  l
+  9:lkeeol (stem l k e o l): 1 words, 1 adjustments
+      -/e1/-             1  lkeol
+  14:y (stem y): 1 words, 1 adjustments
+      -/e-/-             1  y
+  17:chety (stem ch e t y): 1 words, 1 adjustments
+      -/e1/y             1  chety
+  22:sh (stem sh): 1 words, 1 adjustments
+      -/e-/-             1  sh
+  23:kedar (stem k e d ar): 1 words, 1 adjustments
+      qo/e2/-            1  qokeedar
+  24:dal (stem d al): 3 words, 1 adjustments
+      -/e-/-             3  dal
+  26:daiin (stem d aiin): 8 words, 1 adjustments
+      -/e-/aiin          8  daiin pdaiin
+  27:aiin (stem aiin): 1 words, 1 adjustments
+      -/e-/-             1  aiin
+  28:otal (stem t al): 1 words, 1 adjustments
+      qo/e-/-            1  qotal
+
+ADJUSTMENTS on f66r (paper, every line), ring 3 N4 exact all: item of ring 3 x adjustment (prefix/runs of e/ending); 38 word-item matches, a word with the stem of two items counts under both
+  0:daiin (stem d ain): 8 words, 1 adjustments
+      -/e-/aiin          8  daiin pdaiin
+  1:otey (stem t y): 7 words, 6 adjustments
+      o/e2/eedy          2  oteedy
+      qo/e1/edy          1  qotedy
+      qo/e1/ey           1  qotey
+      qo/e-/y            1  qoty
+      o/e1/ey            1  otey
+      o/e2/eey           1  oteey
+  2:ofchey (stem p ch y): 3 words, 3 adjustments
+      o/e1/edy           1  opchedy
+      qo/e-/y            1  qopchy
+      -/e1/edy           1  pchedy
+  3:shes (stem sh e s): 1 words, 1 adjustments
+      -/e1/-             1  shes
+  7:l (stem l): 1 words, 1 adjustments
+      -/e-/-             1  l
+  9:lkeeol (stem l k e o l): 1 words, 1 adjustments
+      -/e1/-             1  lkeol
+  14:y (stem y): 1 words, 1 adjustments
+      -/e-/-             1  y
+  17:chety (stem ch e t y): 1 words, 1 adjustments
+      -/e1/y             1  chety
+  22:sh (stem sh): 1 words, 1 adjustments
+      -/e-/-             1  sh
+  23:kedar (stem k e d ar): 1 words, 1 adjustments
+      qo/e2/-            1  qokeedar
+  24:dal (stem d al): 3 words, 1 adjustments
+      -/e-/-             3  dal
+  26:daiin (stem d ain): 8 words, 1 adjustments
+      -/e-/aiin          8  daiin pdaiin
+  27:aiin (stem ain): 1 words, 1 adjustments
+      -/e-/-             1  aiin
+  28:otal (stem t al): 1 words, 1 adjustments
+      qo/e-/-            1  qotal

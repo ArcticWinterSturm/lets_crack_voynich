@@ -1,0 +1,396 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+a description beside the gate, no verdict; null a and b 999 wheels each, null c 200 draws, seed 1204
+  null wheels of ring 1 built
+  null wheels of ring 3 built
+  null wheels of ring 4 built
+  null wheels of ring centre built
+
+TABLE f66r, match loose, places all: 31 lines, 278 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items    41 pairs     5
+      forward  0.000  a 0.034 (1.0000)  b 0.024 (1.0000)  c 0.168 (1.0000)  | alone 0.000 / 0.034 / 0.024
+      backward 0.200  a 0.026 (0.1220)  b 0.026 (0.1230)  c 0.195 (0.5300)  | alone 0.200 / 0.026 / 0.026
+      within 1 0.200  a 0.059 (0.2710)  b 0.050 (0.2270)  c 0.267 (0.6600)
+      within 2 0.200  a 0.092 (0.3950)  b 0.099 (0.4090)  c 0.325 (0.7600)
+  ring      1 N2: items    42 pairs     5
+      forward  0.000  a 0.038 (1.0000)  b 0.031 (1.0000)  c 0.200 (1.0000)  | alone 0.000 / 0.038 / 0.031
+      backward 0.200  a 0.054 (0.2440)  b 0.034 (0.1560)  c 0.183 (0.4826)  | alone 0.200 / 0.054 / 0.034
+      within 1 0.200  a 0.092 (0.3850)  b 0.065 (0.2800)  c 0.255 (0.6318)
+      within 2 0.200  a 0.160 (0.6000)  b 0.129 (0.5090)  c 0.287 (0.6866)
+  ring      1 N3: items    44 pairs     5
+      forward  0.000  a 0.038 (1.0000)  b 0.031 (1.0000)  c 0.145 (1.0000)  | alone 0.000 / 0.038 / 0.031
+      backward 0.200  a 0.054 (0.2440)  b 0.034 (0.1560)  c 0.149 (0.3881)  | alone 0.200 / 0.054 / 0.034
+      within 1 0.200  a 0.092 (0.3850)  b 0.065 (0.2800)  c 0.210 (0.5672)
+      within 2 0.200  a 0.160 (0.6000)  b 0.129 (0.5090)  c 0.266 (0.7114)
+  ring      1 N4: items    58 pairs    11
+      forward  0.091  a 0.171 (1.0000)  b 0.147 (1.0000)  c 0.224 (0.8856)  | alone 0.000 / 0.080 / 0.056
+      backward 0.182  a 0.175 (0.5670)  b 0.152 (0.4210)  c 0.228 (0.6567)  | alone 0.091 / 0.084 / 0.061
+      within 1 0.182  a 0.246 (0.7730)  b 0.205 (0.5860)  c 0.262 (0.7463)
+      within 2 0.182  a 0.328 (0.8860)  b 0.304 (0.8380)  c 0.300 (0.8259)
+  ring      3 N1: items    35 pairs     7
+      forward  0.143  a 0.314 (1.0000)  b 0.189 (1.0000)  c 0.224 (0.5939)  | alone 0.000 / 0.171 / 0.046
+      backward 0.143  a 0.232 (1.0000)  b 0.189 (1.0000)  c 0.224 (0.6142)  | alone 0.000 / 0.089 / 0.046
+      within 1 0.143  a 0.403 (1.0000)  b 0.234 (1.0000)  c 0.254 (0.6548)
+      within 2 0.571  a 0.500 (0.6810)  b 0.329 (0.2640)  c 0.508 (0.3858)
+  ring      3 N2: items    46 pairs     9
+      forward  0.333  a 0.466 (1.0000)  b 0.369 (1.0000)  c 0.375 (0.7015)  | alone 0.000 / 0.133 / 0.036
+      backward 0.333  a 0.403 (1.0000)  b 0.369 (1.0000)  c 0.383 (0.7065)  | alone 0.000 / 0.069 / 0.036
+      within 1 0.333  a 0.536 (1.0000)  b 0.404 (1.0000)  c 0.401 (0.7463)
+      within 2 0.667  a 0.611 (0.6810)  b 0.478 (0.2640)  c 0.592 (0.3532)
+  ring      3 N3: items    34 pairs     7
+      forward  0.143  a 0.314 (1.0000)  b 0.189 (1.0000)  c 0.136 (0.4550)  | alone 0.000 / 0.171 / 0.046
+      backward 0.143  a 0.232 (1.0000)  b 0.189 (1.0000)  c 0.148 (0.4600)  | alone 0.000 / 0.089 / 0.046
+      within 1 0.143  a 0.403 (1.0000)  b 0.234 (1.0000)  c 0.171 (0.5250)
+      within 2 0.571  a 0.500 (0.6810)  b 0.329 (0.2640)  c 0.472 (0.3050)
+  ring      3 N4: items    39 pairs     8
+      forward  0.125  a 0.285 (1.0000)  b 0.169 (1.0000)  c 0.210 (0.6150)  | alone 0.000 / 0.160 / 0.044
+      backward 0.250  a 0.207 (0.5880)  b 0.168 (0.2570)  c 0.213 (0.4500)  | alone 0.125 / 0.082 / 0.043
+      within 1 0.250  a 0.367 (0.6670)  b 0.211 (0.3720)  c 0.276 (0.5750)
+      within 2 0.625  a 0.464 (0.3720)  b 0.303 (0.1300)  c 0.509 (0.2950)
+  ring      4 N1: items     7 pairs     0
+  ring      4 N2: items     8 pairs     0
+  ring      4 N3: items     8 pairs     0
+  ring      4 N4: items     9 pairs     0
+  ring centre N1: items     6 pairs     0
+  ring centre N2: items     6 pairs     0
+  ring centre N3: items     6 pairs     0
+  ring centre N4: items     6 pairs     0
+
+
+TABLE B other lines, match loose, places all: 1990 lines, 18302 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items  2656 pairs   387
+      forward  0.243  a 0.211 (0.0600)  b 0.212 (0.0820)  c 0.194 (0.0100)  | alone 0.067 / 0.035 / 0.037
+      backward 0.220  a 0.217 (0.4080)  b 0.212 (0.3270)  c 0.193 (0.1045)  | alone 0.044 / 0.041 / 0.037
+      within 1 0.284  a 0.250 (0.1240)  b 0.247 (0.1090)  c 0.241 (0.0199)
+      within 2 0.341  a 0.314 (0.2380)  b 0.311 (0.2040)  c 0.293 (0.0199)
+  ring      1 N2: items  2861 pairs   451
+      forward  0.275  a 0.253 (0.1300)  b 0.254 (0.1440)  c 0.213 (0.0050)  | alone 0.062 / 0.040 / 0.041
+      backward 0.257  a 0.258 (0.4880)  b 0.254 (0.4020)  c 0.213 (0.0149)  | alone 0.044 / 0.045 / 0.041
+      within 1 0.317  a 0.296 (0.2460)  b 0.292 (0.2070)  c 0.258 (0.0050)
+      within 2 0.386  a 0.365 (0.3130)  b 0.362 (0.2680)  c 0.319 (0.0050)
+  ring      1 N3: items  3354 pairs   581
+      forward  0.269  a 0.264 (0.3950)  b 0.259 (0.3020)  c 0.204 (0.0050)  | alone 0.050 / 0.045 / 0.041
+      backward 0.256  a 0.268 (0.6850)  b 0.259 (0.5490)  c 0.203 (0.0050)  | alone 0.038 / 0.049 / 0.041
+      within 1 0.305  a 0.310 (0.5660)  b 0.298 (0.3990)  c 0.241 (0.0050)
+      within 2 0.372  a 0.374 (0.4850)  b 0.369 (0.4620)  c 0.305 (0.0050)
+  ring      1 N4: items  4326 pairs  1063
+      forward  0.358  a 0.381 (0.6480)  b 0.372 (0.5510)  c 0.288 (0.0050)  | alone 0.035 / 0.057 / 0.049
+      backward 0.357  a 0.383 (0.6880)  b 0.372 (0.5770)  c 0.288 (0.0050)  | alone 0.034 / 0.059 / 0.048
+      within 1 0.391  a 0.434 (0.6600)  b 0.417 (0.5700)  c 0.322 (0.0050)
+      within 2 0.449  a 0.499 (0.6710)  b 0.496 (0.6790)  c 0.381 (0.0050)
+  ring      3 N1: items  1759 pairs   194
+      forward  0.119  a 0.111 (0.3310)  b 0.094 (0.1660)  c 0.232 (1.0000)  | alone 0.067 / 0.059 / 0.043
+      backward 0.155  a 0.102 (0.0850)  b 0.091 (0.0430)  c 0.234 (1.0000)  | alone 0.103 / 0.050 / 0.040
+      within 1 0.222  a 0.159 (0.1290)  b 0.133 (0.0720)  c 0.302 (1.0000)
+      within 2 0.351  a 0.230 (0.0680)  b 0.212 (0.0660)  c 0.420 (0.9851)
+  ring      3 N2: items  2018 pairs   254
+      forward  0.146  a 0.138 (0.3260)  b 0.127 (0.1820)  c 0.229 (1.0000)  | alone 0.059 / 0.052 / 0.040
+      backward 0.173  a 0.133 (0.0920)  b 0.124 (0.0520)  c 0.230 (1.0000)  | alone 0.087 / 0.046 / 0.038
+      within 1 0.232  a 0.183 (0.1280)  b 0.164 (0.0760)  c 0.294 (0.9851)
+      within 2 0.331  a 0.251 (0.0930)  b 0.239 (0.0920)  c 0.385 (0.9801)
+  ring      3 N3: items  2171 pairs   288
+      forward  0.149  a 0.141 (0.3170)  b 0.132 (0.1990)  c 0.235 (0.9950)  | alone 0.059 / 0.051 / 0.042
+      backward 0.170  a 0.137 (0.1070)  b 0.130 (0.0630)  c 0.236 (1.0000)  | alone 0.080 / 0.046 / 0.039
+      within 1 0.229  a 0.186 (0.1390)  b 0.171 (0.0930)  c 0.309 (1.0000)
+      within 2 0.344  a 0.257 (0.0750)  b 0.248 (0.0790)  c 0.420 (0.9950)
+  ring      3 N4: items  2726 pairs   427
+      forward  0.272  a 0.250 (0.1670)  b 0.241 (0.0860)  c 0.286 (0.7861)  | alone 0.066 / 0.044 / 0.035
+      backward 0.286  a 0.247 (0.0620)  b 0.239 (0.0260)  c 0.284 (0.4826)  | alone 0.080 / 0.041 / 0.033
+      within 1 0.351  a 0.288 (0.0620)  b 0.274 (0.0360)  c 0.366 (0.8060)
+      within 2 0.433  a 0.355 (0.0590)  b 0.340 (0.0460)  c 0.444 (0.6866)
+  ring      4 N1: items  1136 pairs   159
+      forward  0.126  a 0.147 (0.5700)  b 0.158 (0.5880)  c 0.259 (1.0000)  | alone 0.082 / 0.103 / 0.113
+      backward 0.208  a 0.148 (0.1700)  b 0.156 (0.2230)  c 0.261 (0.8905)  | alone 0.164 / 0.104 / 0.112
+      within 1 0.239  a 0.225 (0.3000)  b 0.250 (0.4700)  c 0.319 (0.9751)
+      within 2 0.421  a 0.320 (0.2130)  b 0.394 (0.4150)  c 0.433 (0.6269)
+  ring      4 N2: items  1185 pairs   166
+      forward  0.120  a 0.144 (0.5990)  b 0.157 (0.6430)  c 0.242 (1.0000)  | alone 0.078 / 0.101 / 0.115
+      backward 0.199  a 0.146 (0.1820)  b 0.156 (0.2380)  c 0.240 (0.8607)  | alone 0.157 / 0.104 / 0.114
+      within 1 0.229  a 0.221 (0.3430)  b 0.250 (0.5200)  c 0.295 (0.9552)
+      within 2 0.416  a 0.318 (0.2070)  b 0.396 (0.4310)  c 0.406 (0.4378)
+  ring      4 N3: items  1273 pairs   196
+      forward  0.112  a 0.138 (0.6110)  b 0.153 (0.6650)  c 0.234 (1.0000)  | alone 0.066 / 0.092 / 0.107
+      backward 0.179  a 0.137 (0.1940)  b 0.151 (0.2750)  c 0.235 (0.9602)  | alone 0.133 / 0.091 / 0.105
+      within 1 0.204  a 0.207 (0.3670)  b 0.240 (0.5720)  c 0.283 (0.9701)
+      within 2 0.418  a 0.295 (0.1760)  b 0.379 (0.3930)  c 0.397 (0.3333)
+  ring      4 N4: items  1283 pairs   199
+      forward  0.111  a 0.137 (0.6230)  b 0.151 (0.6680)  c 0.233 (1.0000)  | alone 0.065 / 0.092 / 0.106
+      backward 0.176  a 0.135 (0.1940)  b 0.149 (0.2750)  c 0.234 (0.9303)  | alone 0.131 / 0.090 / 0.104
+      within 1 0.201  a 0.205 (0.3740)  b 0.237 (0.5780)  c 0.281 (0.9701)
+      within 2 0.417  a 0.293 (0.1760)  b 0.375 (0.3780)  c 0.396 (0.3134)
+  ring centre N1: items   592 pairs    19
+      forward  0.684  b 0.679 (0.3730)  c 0.761 (0.8408)  | alone 0.053 / 0.047
+      backward 0.895  b 0.674 (0.1120)  c 0.755 (0.0547)  | alone 0.263 / 0.043
+      within 1 0.947  b 0.722 (0.0600)  c 0.923 (0.3632)
+      within 2 0.947  b 0.819 (0.3590)  c 0.963 (0.7164)
+  ring centre N2: items   602 pairs    19
+      forward  0.684  b 0.679 (0.3730)  c 0.731 (0.7214)  | alone 0.053 / 0.047
+      backward 0.895  b 0.674 (0.1120)  c 0.743 (0.0448)  | alone 0.263 / 0.043
+      within 1 0.947  b 0.722 (0.0600)  c 0.907 (0.2736)
+      within 2 0.947  b 0.819 (0.3590)  c 0.948 (0.5323)
+  ring centre N3: items   606 pairs    19
+      forward  0.684  b 0.679 (0.3730)  c 0.733 (0.7214)  | alone 0.053 / 0.047
+      backward 0.895  b 0.674 (0.1120)  c 0.744 (0.0299)  | alone 0.263 / 0.043
+      within 1 0.947  b 0.722 (0.0600)  c 0.905 (0.2388)
+      within 2 0.947  b 0.819 (0.3590)  c 0.944 (0.5323)
+  ring centre N4: items   606 pairs    19
+      forward  0.684  b 0.679 (0.3730)  c 0.746 (0.8010)  | alone 0.053 / 0.047
+      backward 0.895  b 0.674 (0.1120)  c 0.745 (0.0348)  | alone 0.263 / 0.043
+      within 1 0.947  b 0.722 (0.0600)  c 0.914 (0.2786)
+      within 2 0.947  b 0.819 (0.3590)  c 0.952 (0.6020)
+
+
+TABLE B first lines, match loose, places all: 485 lines, 4848 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items   541 pairs    78
+      forward  0.179  a 0.188 (0.7160)  b 0.190 (0.7440)  c 0.176 (0.4826)  | alone 0.026 / 0.034 / 0.036
+      backward 0.167  a 0.196 (0.9480)  b 0.188 (0.9270)  c 0.175 (0.5821)  | alone 0.013 / 0.042 / 0.035
+      within 1 0.192  a 0.229 (0.9060)  b 0.223 (0.8980)  c 0.205 (0.6070)
+      within 2 0.321  a 0.285 (0.2550)  b 0.284 (0.2410)  c 0.276 (0.1990)
+  ring      1 N2: items   584 pairs    92
+      forward  0.196  a 0.201 (0.6380)  b 0.202 (0.6510)  c 0.178 (0.3134)  | alone 0.033 / 0.038 / 0.039
+      backward 0.185  a 0.208 (0.8970)  b 0.201 (0.8460)  c 0.177 (0.4378)  | alone 0.022 / 0.045 / 0.038
+      within 1 0.217  a 0.244 (0.8180)  b 0.238 (0.7710)  c 0.205 (0.4080)
+      within 2 0.337  a 0.307 (0.2850)  b 0.306 (0.2780)  c 0.273 (0.0796)
+  ring      1 N3: items   800 pairs   136
+      forward  0.213  a 0.226 (0.7700)  b 0.221 (0.6920)  c 0.161 (0.0448)  | alone 0.029 / 0.043 / 0.037
+      backward 0.199  a 0.230 (0.9640)  b 0.220 (0.9380)  c 0.161 (0.1294)  | alone 0.015 / 0.046 / 0.036
+      within 1 0.228  a 0.270 (0.9210)  b 0.255 (0.8600)  c 0.181 (0.0746)
+      within 2 0.309  a 0.326 (0.6780)  b 0.322 (0.6490)  c 0.238 (0.0299)
+  ring      1 N4: items   986 pairs   227
+      forward  0.317  a 0.343 (0.7130)  b 0.334 (0.6590)  c 0.235 (0.0050)  | alone 0.031 / 0.057 / 0.048
+      backward 0.295  a 0.344 (0.9920)  b 0.334 (0.9820)  c 0.235 (0.0199)  | alone 0.009 / 0.057 / 0.047
+      within 1 0.326  a 0.395 (0.9170)  b 0.378 (0.8790)  c 0.264 (0.0149)
+      within 2 0.388  a 0.454 (0.7970)  b 0.456 (0.8140)  c 0.318 (0.0100)
+  ring      3 N1: items   391 pairs    32
+      forward  0.156  a 0.097 (0.1170)  b 0.102 (0.1490)  c 0.218 (0.8209)  | alone 0.094 / 0.035 / 0.040
+      backward 0.156  a 0.118 (0.2460)  b 0.099 (0.1120)  c 0.210 (0.8109)  | alone 0.094 / 0.055 / 0.037
+      within 1 0.250  a 0.151 (0.0770)  b 0.138 (0.0410)  c 0.268 (0.6119)
+      within 2 0.344  a 0.223 (0.0760)  b 0.208 (0.0450)  c 0.420 (0.8557)
+  ring      3 N2: items   462 pairs    45
+      forward  0.156  a 0.118 (0.1720)  b 0.105 (0.1060)  c 0.205 (0.8109)  | alone 0.089 / 0.051 / 0.039
+      backward 0.156  a 0.116 (0.1780)  b 0.103 (0.0780)  c 0.203 (0.8209)  | alone 0.089 / 0.049 / 0.037
+      within 1 0.244  a 0.165 (0.0840)  b 0.142 (0.0310)  c 0.248 (0.4925)
+      within 2 0.311  a 0.240 (0.1760)  b 0.212 (0.0570)  c 0.354 (0.7562)
+  ring      3 N3: items   518 pairs    57
+      forward  0.158  a 0.109 (0.1130)  b 0.092 (0.0410)  c 0.170 (0.5920)  | alone 0.105 / 0.056 / 0.040
+      backward 0.140  a 0.096 (0.1220)  b 0.090 (0.0610)  c 0.168 (0.7264)  | alone 0.088 / 0.043 / 0.037
+      within 1 0.246  a 0.150 (0.0530)  b 0.129 (0.0100)  c 0.222 (0.2886)
+      within 2 0.298  a 0.231 (0.1700)  b 0.201 (0.0530)  c 0.353 (0.8557)
+  ring      3 N4: items   842 pairs   161
+      forward  0.317  a 0.293 (0.2080)  b 0.277 (0.0510)  c 0.268 (0.0945)  | alone 0.068 / 0.045 / 0.029
+      backward 0.366  a 0.281 (0.0240)  b 0.276 (0.0040)  c 0.267 (0.0050)  | alone 0.118 / 0.033 / 0.028
+      within 1 0.435  a 0.325 (0.0240)  b 0.305 (0.0030)  c 0.342 (0.0149)
+      within 2 0.484  a 0.401 (0.0940)  b 0.361 (0.0220)  c 0.430 (0.0697)
+  ring      4 N1: items   225 pairs    25
+      forward  0.080  a 0.132 (1.0000)  b 0.164 (1.0000)  c 0.178 (0.7960)  | alone 0.000 / 0.052 / 0.084
+      backward 0.120  a 0.140 (0.7570)  b 0.161 (0.8120)  c 0.173 (0.6816)  | alone 0.040 / 0.060 / 0.081
+      within 1 0.120  a 0.184 (0.9320)  b 0.237 (0.9860)  c 0.202 (0.7512)
+      within 2 0.400  a 0.284 (0.1060)  b 0.370 (0.4620)  c 0.346 (0.3483)
+  ring      4 N2: items   245 pairs    28
+      forward  0.071  a 0.157 (1.0000)  b 0.162 (1.0000)  c 0.167 (0.8955)  | alone 0.000 / 0.085 / 0.090
+      backward 0.107  a 0.146 (0.8500)  b 0.157 (0.8920)  c 0.162 (0.7612)  | alone 0.036 / 0.074 / 0.086
+      within 1 0.107  a 0.216 (0.9640)  b 0.237 (0.9990)  c 0.184 (0.8358)
+      within 2 0.357  a 0.307 (0.3220)  b 0.373 (0.6380)  c 0.308 (0.3035)
+  ring      4 N3: items   263 pairs    30
+      forward  0.067  a 0.150 (1.0000)  b 0.157 (1.0000)  c 0.157 (0.8806)  | alone 0.000 / 0.084 / 0.090
+      backward 0.100  a 0.140 (0.8500)  b 0.152 (0.8920)  c 0.163 (0.8109)  | alone 0.033 / 0.073 / 0.086
+      within 1 0.100  a 0.209 (0.9640)  b 0.232 (0.9990)  c 0.181 (0.8756)
+      within 2 0.367  a 0.297 (0.2150)  b 0.369 (0.5720)  c 0.295 (0.2189)
+  ring      4 N4: items   264 pairs    30
+      forward  0.067  a 0.150 (1.0000)  b 0.157 (1.0000)  c 0.163 (0.8806)  | alone 0.000 / 0.084 / 0.090
+      backward 0.100  a 0.140 (0.8500)  b 0.152 (0.8920)  c 0.161 (0.8060)  | alone 0.033 / 0.073 / 0.086
+      within 1 0.100  a 0.209 (0.9640)  b 0.232 (0.9990)  c 0.186 (0.8607)
+      within 2 0.367  a 0.297 (0.2150)  b 0.369 (0.5720)  c 0.305 (0.2587)
+  ring centre N1: items   129 pairs     5
+      forward  0.600  b 0.474 (0.2370)  c 0.757 (0.7879)  | alone 0.200 / 0.074
+      backward 0.800  b 0.468 (0.1120)  c 0.714 (0.4293)  | alone 0.400 / 0.068
+      within 1 1.000  b 0.542 (0.0250)  c 1.000 (1.0000)
+      within 2 1.000  b 0.699 (0.1980)  c 1.000 (1.0000)
+  ring centre N2: items   132 pairs     5
+      forward  0.600  b 0.474 (0.2370)  c 0.729 (0.7900)  | alone 0.200 / 0.074
+      backward 0.800  b 0.468 (0.1120)  c 0.715 (0.3950)  | alone 0.400 / 0.068
+      within 1 1.000  b 0.542 (0.0250)  c 1.000 (1.0000)
+      within 2 1.000  b 0.699 (0.1980)  c 1.000 (1.0000)
+  ring centre N3: items   135 pairs     6
+      forward  0.500  b 0.417 (0.3390)  c 0.689 (0.8806)  | alone 0.167 / 0.083
+      backward 0.833  b 0.412 (0.0150)  c 0.672 (0.2388)  | alone 0.500 / 0.079
+      within 1 1.000  b 0.496 (0.0030)  c 1.000 (1.0000)
+      within 2 1.000  b 0.663 (0.0690)  c 1.000 (1.0000)
+  ring centre N4: items   135 pairs     6
+      forward  0.500  b 0.417 (0.3390)  c 0.682 (0.8756)  | alone 0.167 / 0.083
+      backward 0.833  b 0.412 (0.0150)  c 0.686 (0.2388)  | alone 0.500 / 0.079
+      within 1 1.000  b 0.496 (0.0030)  c 1.000 (1.0000)
+      within 2 1.000  b 0.663 (0.0690)  c 1.000 (1.0000)
+
+
+TABLE f66r, match exact, places words: 31 lines, 278 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items    20 pairs     0
+  ring      1 N2: items    21 pairs     0
+  ring      1 N3: items    23 pairs     0
+  ring      1 N4: items    36 pairs     4
+      forward  0.250  a 0.336 (1.0000)  b 0.348 (1.0000)  c 0.362 (0.7164)  | alone 0.000 / 0.086 / 0.098
+      backward 0.250  a 0.338 (1.0000)  b 0.352 (1.0000)  c 0.362 (0.7164)  | alone 0.000 / 0.088 / 0.102
+      within 1 0.250  a 0.415 (1.0000)  b 0.441 (1.0000)  c 0.362 (0.7164)
+      within 2 0.250  a 0.559 (1.0000)  b 0.585 (1.0000)  c 0.408 (0.7811)
+  ring      3 N1: items    17 pairs     2
+      forward  0.500  a 0.757 (1.0000)  b 0.554 (1.0000)  c 0.348 (0.4121)  | alone 0.000 / 0.257 / 0.054
+      backward 1.000  a 0.626 (0.2530)  b 0.548 (0.0970)  c 0.309 (0.1697)  | alone 0.500 / 0.126 / 0.048
+      within 1 1.000  a 0.840 (0.6810)  b 0.600 (0.2010)  c 0.510 (0.3152)
+      within 2 1.000  a 0.840 (0.6810)  b 0.707 (0.4140)  c 0.659 (0.4788)
+  ring      3 N2: items    20 pairs     2
+      forward  0.500  a 0.757 (1.0000)  b 0.554 (1.0000)  c 0.278 (0.3293)  | alone 0.000 / 0.257 / 0.054
+      backward 1.000  a 0.626 (0.2530)  b 0.548 (0.0970)  c 0.273 (0.1557)  | alone 0.500 / 0.126 / 0.048
+      within 1 1.000  a 0.840 (0.6810)  b 0.600 (0.2010)  c 0.401 (0.2275)
+      within 2 1.000  a 0.840 (0.6810)  b 0.707 (0.4140)  c 0.539 (0.3413)
+  ring      3 N3: items    20 pairs     2
+      forward  0.500  a 0.757 (1.0000)  b 0.554 (1.0000)  c 0.286 (0.3438)  | alone 0.000 / 0.257 / 0.054
+      backward 1.000  a 0.626 (0.2530)  b 0.548 (0.0970)  c 0.259 (0.1187)  | alone 0.500 / 0.126 / 0.048
+      within 1 1.000  a 0.840 (0.6810)  b 0.600 (0.2010)  c 0.436 (0.2375)
+      within 2 1.000  a 0.840 (0.6810)  b 0.707 (0.4140)  c 0.613 (0.4188)
+  ring      3 N4: items    25 pairs     3
+      forward  0.333  a 0.531 (1.0000)  b 0.385 (1.0000)  c 0.403 (0.6304)  | alone 0.000 / 0.198 / 0.052
+      backward 1.000  a 0.450 (0.0350)  b 0.383 (0.0090)  c 0.388 (0.1685)  | alone 0.667 / 0.117 / 0.050
+      within 1 1.000  a 0.619 (0.1250)  b 0.434 (0.0170)  c 0.598 (0.3043)
+      within 2 1.000  a 0.645 (0.1830)  b 0.543 (0.0900)  c 0.693 (0.4293)
+  ring      4 N1: items     4 pairs     0
+  ring      4 N2: items     5 pairs     0
+  ring      4 N3: items     5 pairs     0
+  ring      4 N4: items     6 pairs     0
+  ring centre N1: items     0 pairs     0
+  ring centre N2: items     0 pairs     0
+  ring centre N3: items     0 pairs     0
+  ring centre N4: items     0 pairs     0
+
+
+TABLE B other lines, match exact, places words: 1990 lines, 18302 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items  1456 pairs   124
+      forward  0.435  a 0.451 (0.8090)  b 0.452 (0.7810)  c 0.342 (0.0149)  | alone 0.016 / 0.032 / 0.033
+      backward 0.468  a 0.453 (0.2890)  b 0.451 (0.2720)  c 0.341 (0.0100)  | alone 0.048 / 0.034 / 0.032
+      within 1 0.484  a 0.484 (0.4870)  b 0.483 (0.4650)  c 0.382 (0.0100)
+      within 2 0.540  a 0.548 (0.5600)  b 0.541 (0.5040)  c 0.445 (0.0199)
+  ring      1 N2: items  1651 pairs   162
+      forward  0.506  a 0.533 (0.8950)  b 0.534 (0.8830)  c 0.379 (0.0050)  | alone 0.012 / 0.039 / 0.040
+      backward 0.531  a 0.535 (0.5490)  b 0.533 (0.4970)  c 0.379 (0.0050)  | alone 0.037 / 0.042 / 0.039
+      within 1 0.543  a 0.572 (0.7130)  b 0.571 (0.6780)  c 0.410 (0.0050)
+      within 2 0.642  a 0.643 (0.4990)  b 0.637 (0.4360)  c 0.507 (0.0050)
+  ring      1 N3: items  2133 pairs   267
+      forward  0.423  a 0.468 (0.9640)  b 0.465 (0.9450)  c 0.330 (0.0050)  | alone 0.007 / 0.052 / 0.049
+      backward 0.446  a 0.468 (0.7360)  b 0.464 (0.6830)  c 0.329 (0.0050)  | alone 0.030 / 0.052 / 0.049
+      within 1 0.453  a 0.516 (0.8820)  b 0.510 (0.8490)  c 0.352 (0.0050)
+      within 2 0.607  a 0.602 (0.4720)  b 0.593 (0.3960)  c 0.473 (0.0050)
+  ring      1 N4: items  3109 pairs   655
+      forward  0.507  a 0.572 (0.9540)  b 0.570 (0.9490)  c 0.423 (0.0050)  | alone 0.005 / 0.070 / 0.068
+      backward 0.524  a 0.573 (0.7390)  b 0.570 (0.6960)  c 0.423 (0.0050)  | alone 0.021 / 0.070 / 0.068
+      within 1 0.528  a 0.632 (0.8610)  b 0.628 (0.8420)  c 0.436 (0.0050)
+      within 2 0.608  a 0.724 (0.7450)  b 0.722 (0.7300)  c 0.521 (0.0050)
+  ring      3 N1: items   945 pairs    29
+      forward  0.345  a 0.324 (0.4890)  b 0.276 (0.1960)  c 0.486 (0.9950)  | alone 0.138 / 0.117 / 0.069
+      backward 0.379  a 0.327 (0.2520)  b 0.275 (0.0700)  c 0.490 (0.9801)  | alone 0.172 / 0.120 / 0.068
+      within 1 0.517  a 0.422 (0.2470)  b 0.342 (0.0720)  c 0.640 (0.9851)
+      within 2 0.724  a 0.521 (0.0410)  b 0.468 (0.0210)  c 0.824 (0.9900)
+  ring      3 N2: items  1112 pairs    56
+      forward  0.357  a 0.351 (0.4310)  b 0.326 (0.2450)  c 0.435 (0.9204)  | alone 0.089 / 0.083 / 0.058
+      backward 0.393  a 0.350 (0.2020)  b 0.325 (0.0980)  c 0.440 (0.8408)  | alone 0.125 / 0.082 / 0.057
+      within 1 0.482  a 0.420 (0.1890)  b 0.382 (0.1100)  c 0.572 (0.9701)
+      within 2 0.589  a 0.523 (0.2560)  b 0.490 (0.1690)  c 0.701 (0.9801)
+  ring      3 N3: items  1330 pairs    78
+      forward  0.385  a 0.351 (0.2420)  b 0.330 (0.1210)  c 0.455 (0.9403)  | alone 0.115 / 0.082 / 0.061
+      backward 0.372  a 0.350 (0.3340)  b 0.330 (0.1620)  c 0.458 (0.9652)  | alone 0.103 / 0.081 / 0.060
+      within 1 0.487  a 0.421 (0.1860)  b 0.389 (0.1030)  c 0.606 (0.9950)
+      within 2 0.628  a 0.530 (0.1870)  b 0.502 (0.1060)  c 0.738 (1.0000)
+  ring      3 N4: items  1885 pairs   187
+      forward  0.545  a 0.496 (0.0900)  b 0.482 (0.0350)  c 0.497 (0.0597)  | alone 0.107 / 0.058 / 0.043
+      backward 0.540  a 0.497 (0.1180)  b 0.481 (0.0470)  c 0.493 (0.0697)  | alone 0.102 / 0.058 / 0.043
+      within 1 0.647  a 0.548 (0.0460)  b 0.524 (0.0180)  c 0.637 (0.3184)
+      within 2 0.711  a 0.629 (0.1410)  b 0.606 (0.0520)  c 0.709 (0.4577)
+  ring      4 N1: items   556 pairs    32
+      forward  0.281  a 0.249 (0.2300)  b 0.368 (0.3860)  c 0.713 (1.0000)  | alone 0.062 / 0.030 / 0.149
+      backward 0.906  a 0.393 (0.2300)  b 0.349 (0.0330)  c 0.709 (0.0050)  | alone 0.688 / 0.174 / 0.131
+      within 1 0.969  a 0.423 (0.2300)  b 0.498 (0.1490)  c 0.960 (0.3731)
+      within 2 1.000  a 0.619 (0.4920)  b 0.757 (0.2050)  c 1.000 (1.0000)
+  ring      4 N2: items   595 pairs    33
+      forward  0.303  a 0.256 (0.2300)  b 0.361 (0.2660)  c 0.671 (1.0000)  | alone 0.091 / 0.044 / 0.149
+      backward 0.879  a 0.396 (0.2300)  b 0.343 (0.0330)  c 0.654 (0.0100)  | alone 0.667 / 0.184 / 0.131
+      within 1 0.970  a 0.440 (0.2300)  b 0.493 (0.0770)  c 0.922 (0.1592)
+      within 2 1.000  a 0.630 (0.4920)  b 0.754 (0.2050)  c 0.986 (0.6368)
+  ring      4 N3: items   683 pairs    43
+      forward  0.326  a 0.254 (0.2300)  b 0.359 (0.2660)  c 0.670 (1.0000)  | alone 0.116 / 0.045 / 0.150
+      backward 0.860  a 0.383 (0.2300)  b 0.342 (0.0330)  c 0.658 (0.0100)  | alone 0.651 / 0.173 / 0.133
+      within 1 0.977  a 0.427 (0.2300)  b 0.492 (0.0770)  c 0.919 (0.0597)
+      within 2 1.000  a 0.622 (0.4920)  b 0.754 (0.2050)  c 0.989 (0.6468)
+  ring      4 N4: items   693 pairs    45
+      forward  0.311  a 0.243 (0.2300)  b 0.351 (0.2660)  c 0.653 (1.0000)  | alone 0.111 / 0.043 / 0.151
+      backward 0.822  a 0.366 (0.2300)  b 0.335 (0.0700)  c 0.657 (0.0149)  | alone 0.622 / 0.166 / 0.135
+      within 1 0.933  a 0.408 (0.2300)  b 0.485 (0.1490)  c 0.908 (0.3234)
+      within 2 1.000  a 0.638 (0.4920)  b 0.750 (0.0670)  c 0.991 (0.6816)
+  ring centre N1: items    11 pairs     0
+  ring centre N2: items    18 pairs     0
+  ring centre N3: items    18 pairs     0
+  ring centre N4: items    18 pairs     0
+
+
+TABLE B first lines, match exact, places words: 485 lines, 4848 words. Per ring, level: words with an item, pairs; per direction the main value, null a, b, c as mean (tail p); then forward-or-backward alone as value / a mean / b mean; within 1; within 2
+  ring      1 N1: items   264 pairs    27
+      forward  0.296  a 0.299 (0.5910)  b 0.301 (0.6020)  c 0.312 (0.5821)  | alone 0.037 / 0.040 / 0.041
+      backward 0.259  a 0.310 (1.0000)  b 0.299 (1.0000)  c 0.312 (0.7512)  | alone 0.000 / 0.051 / 0.040
+      within 1 0.296  a 0.348 (0.8680)  b 0.339 (0.8690)  c 0.348 (0.7164)
+      within 2 0.407  a 0.425 (0.6430)  b 0.415 (0.5810)  c 0.504 (0.8308)
+  ring      1 N2: items   299 pairs    35
+      forward  0.314  a 0.332 (0.6740)  b 0.333 (0.6810)  c 0.303 (0.4925)  | alone 0.029 / 0.046 / 0.048
+      backward 0.286  a 0.342 (1.0000)  b 0.332 (1.0000)  c 0.301 (0.5622)  | alone 0.000 / 0.056 / 0.046
+      within 1 0.314  a 0.385 (0.9280)  b 0.377 (0.9200)  c 0.330 (0.6070)
+      within 2 0.429  a 0.471 (0.6940)  b 0.462 (0.6800)  c 0.487 (0.7612)
+  ring      1 N3: items   442 pairs    59
+      forward  0.339  a 0.375 (0.9340)  b 0.371 (0.8770)  c 0.300 (0.2637)  | alone 0.017 / 0.053 / 0.049
+      backward 0.322  a 0.379 (1.0000)  b 0.370 (1.0000)  c 0.299 (0.3532)  | alone 0.000 / 0.057 / 0.048
+      within 1 0.339  a 0.428 (0.9760)  b 0.416 (0.9550)  c 0.314 (0.3582)
+      within 2 0.525  a 0.519 (0.4670)  b 0.503 (0.3990)  c 0.464 (0.1493)
+  ring      1 N4: items   631 pairs   129
+      forward  0.465  a 0.534 (0.9700)  b 0.530 (0.9600)  c 0.392 (0.0348)  | alone 0.008 / 0.077 / 0.073
+      backward 0.457  a 0.533 (1.0000)  b 0.530 (1.0000)  c 0.392 (0.0498)  | alone 0.000 / 0.076 / 0.072
+      within 1 0.465  a 0.598 (0.9950)  b 0.592 (0.9880)  c 0.400 (0.0597)
+      within 2 0.543  a 0.696 (0.8690)  b 0.694 (0.8600)  c 0.495 (0.1244)
+  ring      3 N1: items   199 pairs     6
+      forward  0.167  a 0.065 (0.3670)  b 0.069 (0.3570)  c 0.301 (0.8259)  | alone 0.167 / 0.065 / 0.069
+      backward 0.000  a 0.122 (1.0000)  b 0.058 (1.0000)  c 0.283 (1.0000)  | alone 0.000 / 0.122 / 0.058
+      within 1 0.167  a 0.173 (0.7840)  b 0.126 (0.5830)  c 0.395 (0.9254)
+      within 2 0.333  a 0.291 (0.5720)  b 0.255 (0.4930)  c 0.547 (0.8955)
+  ring      3 N2: items   242 pairs    11
+      forward  0.182  a 0.178 (0.6730)  b 0.153 (0.5230)  c 0.272 (0.8458)  | alone 0.091 / 0.087 / 0.062
+      backward 0.182  a 0.190 (0.7460)  b 0.149 (0.5030)  c 0.272 (0.8109)  | alone 0.091 / 0.099 / 0.058
+      within 1 0.273  a 0.267 (0.6490)  b 0.211 (0.3990)  c 0.341 (0.7662)
+      within 2 0.364  a 0.374 (0.6820)  b 0.332 (0.5430)  c 0.444 (0.7761)
+  ring      3 N3: items   304 pairs    18
+      forward  0.222  a 0.161 (0.3120)  b 0.125 (0.1250)  c 0.266 (0.6716)  | alone 0.167 / 0.106 / 0.070
+      backward 0.222  a 0.166 (0.3100)  b 0.121 (0.1190)  c 0.277 (0.7214)  | alone 0.167 / 0.111 / 0.065
+      within 1 0.389  a 0.262 (0.1580)  b 0.189 (0.0320)  c 0.393 (0.5274)
+      within 2 0.444  a 0.359 (0.2960)  b 0.319 (0.1820)  c 0.496 (0.7015)
+  ring      3 N4: items   628 pairs    99
+      forward  0.455  a 0.439 (0.2930)  b 0.423 (0.1630)  c 0.419 (0.2289)  | alone 0.071 / 0.055 / 0.040
+      backward 0.556  a 0.437 (0.0420)  b 0.422 (0.0130)  c 0.417 (0.0100)  | alone 0.172 / 0.054 / 0.038
+      within 1 0.626  a 0.491 (0.0980)  b 0.461 (0.0280)  c 0.533 (0.0597)
+      within 2 0.677  a 0.572 (0.1640)  b 0.538 (0.0890)  c 0.607 (0.0846)
+  ring      4 N1: items   136 pairs     7
+      forward  0.286  a 0.321 (1.0000)  b 0.417 (1.0000)  c 0.526 (0.8607)  | alone 0.000 / 0.036 / 0.131
+      backward 0.714  a 0.384 (0.2300)  b 0.402 (0.1660)  c 0.521 (0.1841)  | alone 0.429 / 0.098 / 0.116
+      within 1 0.714  a 0.420 (0.2300)  b 0.533 (0.3620)  c 0.747 (0.6617)
+      within 2 0.857  a 0.712 (0.4920)  b 0.770 (0.6170)  c 0.846 (0.4876)
+  ring      4 N2: items   150 pairs     9
+      forward  0.333  a 0.361 (1.0000)  b 0.359 (0.6130)  c 0.460 (0.7761)  | alone 0.111 / 0.139 / 0.137
+      backward 0.667  a 0.410 (0.2300)  b 0.347 (0.0980)  c 0.476 (0.2090)  | alone 0.444 / 0.188 / 0.125
+      within 1 0.778  a 0.549 (0.2300)  b 0.484 (0.0770)  c 0.683 (0.2836)
+      within 2 0.889  a 0.776 (0.4920)  b 0.744 (0.3550)  c 0.864 (0.4080)
+  ring      4 N3: items   161 pairs     9
+      forward  0.333  a 0.361 (1.0000)  b 0.359 (0.6130)  c 0.466 (0.8458)  | alone 0.111 / 0.139 / 0.137
+      backward 0.667  a 0.410 (0.2300)  b 0.347 (0.0980)  c 0.504 (0.2289)  | alone 0.444 / 0.188 / 0.125
+      within 1 0.778  a 0.549 (0.2300)  b 0.484 (0.0770)  c 0.722 (0.3930)
+      within 2 0.889  a 0.776 (0.4920)  b 0.744 (0.3550)  c 0.890 (0.5423)
+  ring      4 N4: items   162 pairs     9
+      forward  0.333  a 0.361 (1.0000)  b 0.359 (0.6130)  c 0.483 (0.8109)  | alone 0.111 / 0.139 / 0.137
+      backward 0.667  a 0.410 (0.2300)  b 0.347 (0.0980)  c 0.472 (0.1294)  | alone 0.444 / 0.188 / 0.125
+      within 1 0.778  a 0.549 (0.2300)  b 0.484 (0.0770)  c 0.717 (0.4030)
+      within 2 0.889  a 0.776 (0.4920)  b 0.744 (0.3550)  c 0.894 (0.5473)
+  ring centre N1: items     1 pairs     0
+  ring centre N2: items     3 pairs     0
+  ring centre N3: items     3 pairs     0
+  ring centre N4: items     3 pairs     0
+

@@ -1,0 +1,107 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: stem_common.py sha256 609108ec2c160067ee1a619447790f591f0a2529b4d84ca2131f4aa03f0ff164, order_common.py sha256 e1ea124cf4eab8f08c4fa726e61234f337e21b2e7a4938443f41b975fc5d0e0f
+CONTROL box.control 0.1: carrier_stem_walk
+registered 2026-12-04T01:42:06Z before any measurement; rule sha256 29bfce9fb159cfc200959f7a5b04d6f4cc0bb0328ef72f2957dc240975b83e25
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "b59c48655b74513ab09eb668eb4a8cb4ddc60bb2ae717e40592b8099976ab6c3",
+ "name": "carrier_stem_walk",
+ "plant": null,
+ "rule": {
+  "changes": "nothing of the manuscript was measured by this code before. A probe with --only-plants ran first; its counts are in the README of the result",
+  "checks": [
+   {
+    "candidates": [
+     "P1 walk, f66r",
+     "P1 walk, B other lines"
+    ],
+    "condition": "p corrected <= 0.01",
+    "name": "walk found",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "P2 random items, f66r",
+     "P2 random items, B other lines",
+     "P2 random items at a third, f66r",
+     "P2 random items at a third, B other lines"
+    ],
+    "condition": "p corrected <= 0.01",
+    "name": "random items not found",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p corrected <= 0.01",
+  "power": null,
+  "prediction": "p corrected is 72 times the smallest, over rings 1, 3, 4 x levels N1 to N4 x 2 directions, of the larger of the tail p against null a (the ring dealt matched) and null b (its items in a random order), of the share of pairs of consecutive words with an item that stand or step one item on. P1 (every word from the finger, 0.3 standing, 0.05 errors) holds in at least 0.9 of the plants of both shapes, P2 (random items) in at most 0.1; the walks at a half and a third of the words are shown without a check: they say how weak a walk is still seen. The gate, in words: WALK when f66r or the other lines of B hold AND the best variant of that unit has its value above the means of both nulls on at least 3 of the 5 other pages; WEAK when a unit holds and the pages do not follow; ONLY FIRST LINES when only the first lines of paragraphs of B hold; NO when no unit holds and the control passed (a NO reaches only as weak a walk as the plants show is seen); UNDECIDED when the control fails. Expected: NO. The wheel behaves as a sample of the words of the book, so many words have the stem of an item; but ring 1 has been walked by word starts with no result, and the words that share a stem with an item of one ring are few kinds (`daiin`, `aiin`, `dal`, `ar`, the `ot` and `ok` words), which mostly repeat (a pair that stands, kept by both nulls) or stand far apart.",
+  "show": [
+   "p corrected",
+   "value",
+   "pairs",
+   "a mean",
+   "p a",
+   "b mean",
+   "p b",
+   "ring",
+   "level",
+   "direction"
+  ]
+ },
+ "script": "stem_walk.py",
+ "script sha256": "8499d656a57923c6a6d35a2b1213d32d173925d0e18cfc4238a0ab5cc1e7eeae",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  p corrected is 72 times the smallest, over rings 1, 3, 4 x levels N1 to N4 x 2 directions, of the larger of the tail p against null a (the ring dealt matched) and null b (its items in a random order), of the share of pairs of consecutive words with an item that stand or step one item on. P1 (every word from the finger, 0.3 standing, 0.05 errors) holds in at least 0.9 of the plants of both shapes, P2 (random items) in at most 0.1; the walks at a half and a third of the words are shown without a check: they say how weak a walk is still seen. The gate, in words: WALK when f66r or the other lines of B hold AND the best variant of that unit has its value above the means of both nulls on at least 3 of the 5 other pages; WEAK when a unit holds and the pages do not follow; ONLY FIRST LINES when only the first lines of paragraphs of B hold; NO when no unit holds and the control passed (a NO reaches only as weak a walk as the plants show is seen); UNDECIDED when the control fails. Expected: NO. The wheel behaves as a sample of the words of the book, so many words have the stem of an item; but ring 1 has been walked by word starts with no result, and the words that share a stem with an item of one ring are few kinds (`daiin`, `aiin`, `dal`, `ar`, the `ot` and `ok` words), which mostly repeat (a pair that stands, kept by both nulls) or stand far apart.
+changes of the tool after an earlier look (known before this run):
+  nothing of the manuscript was measured by this code before. A probe with --only-plants ran first; its counts are in the README of the result
+verdict family: 72 variants; null a and b 9999 wheels each, null c 200 draws, beside variants 999 wheels; plants written from ring 3, standing 0.3, errors 0.05
+  null wheels of ring 1 built
+  null wheels of ring 3 built
+  null wheels of ring 4 built
+  null wheels of ring centre built
+  P1 walk, f66r: found in 20 of 20; value 0.971 to 1.000 (median 0.993), a mean 0.364 to 0.526 (median 0.447), pairs 126 to 156 (median 144), best ring 3x20, level 1x20
+  P3 walk at a half, f66r: found in 20 of 20; value 0.733 to 0.953 (median 0.877), a mean 0.322 to 0.520 (median 0.408), pairs 24 to 60 (median 45), best ring 3x20, level 1x20
+  P3 walk at a third, f66r: found in 20 of 20; value 0.500 to 0.913 (median 0.750), a mean 0.229 to 0.612 (median 0.352), pairs 17 to 33 (median 24), best ring 3x20, level 1x14/2x4/3x2
+  P2 random items, f66r: found in 0 of 20; value 0.070 to 0.394 (median 0.257), a mean 0.050 to 0.289 (median 0.180), pairs 23 to 185 (median 32), best ring 1x12/3x2/4x6, level 1x15/2x1/3x4
+  P2 random items at a third, f66r: found in 0 of 20; value 0.057 to 0.500 (median 0.153), a mean 0.031 to 0.206 (median 0.075), pairs 2 to 53 (median 28), best ring 1x5/3x13/4x2, level 1x5/2x2/3x5/4x8
+  P1 walk, B other lines: found in 20 of 20; value 0.990 to 0.994 (median 0.992), a mean 0.431 to 0.448 (median 0.439), pairs 9205 to 9456 (median 9317), best ring 3x20, level 1x20
+  P3 walk at a half, B other lines: found in 20 of 20; value 0.819 to 0.861 (median 0.851), a mean 0.370 to 0.403 (median 0.385), pairs 2656 to 2847 (median 2742), best ring 3x20, level 1x20
+  P3 walk at a third, B other lines: found in 20 of 20; value 0.711 to 0.753 (median 0.735), a mean 0.320 to 0.361 (median 0.336), pairs 1323 to 1516 (median 1433), best ring 3x20, level 1x20
+  P2 random items, B other lines: found in 0 of 20; value 0.188 to 0.300 (median 0.271), a mean 0.157 to 0.264 (median 0.233), pairs 1859 to 2088 (median 1976), best ring 1x9/4x11, level 1x19/3x1
+  P2 random items at a third, B other lines: found in 0 of 20; value 0.088 to 0.296 (median 0.239), a mean 0.081 to 0.242 (median 0.197), pairs 348 to 2824 (median 407), best ring 1x1/3x7/4x12, level 1x11/3x2/4x7
+
+==============================================================================================================
+CONTROL TABLE (carrier_stem_walk): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                p corrected                      value                      pairs                     a mean                        p a                     b mean                        p b                       ring                      level                  direction
+  P1 walk, f66r                   20     0.0072 [0.0072 0.0072]      0.9930 [0.9706 1.000]              144 [126 156]     0.4472 [0.3643 0.5265]     0.0001 [0.0001 0.0001]     0.3680 [0.2825 0.4490]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  P3 walk at a half, f66r         20     0.0072 [0.0072 0.0072]     0.8765 [0.7333 0.9535]     45.000 [24.000 60.000]     0.4079 [0.3221 0.5203]     0.0001 [0.0001 0.0001]     0.3401 [0.2527 0.4594]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  P3 walk at a third, f66r        20     0.0072 [0.0072 0.0072]     0.7500 [0.5000 0.9130]     23.500 [17.000 33.000]     0.3520 [0.2286 0.6122]     0.0001 [0.0001 0.0001]     0.2626 [0.1596 0.4998]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 3.000]        1.000 [1.000 1.000]
+  P2 random items, f66r           20        1.000 [1.000 1.000]     0.2574 [0.0703 0.3939]        32.500 [23.000 185]     0.1803 [0.0499 0.2889]     0.0643 [0.0075 0.3491]     0.1744 [0.0519 0.2828]     0.0403 [0.0074 0.3946]        1.000 [1.000 4.000]        1.000 [1.000 3.000]      0.0000 [-1.000 1.000]
+  P2 random items at a third, f66r    20        1.000 [1.000 1.000]     0.1527 [0.0566 0.5000]      28.500 [2.000 53.000]     0.0751 [0.0310 0.2057]     0.1943 [0.0204 0.7718]     0.0760 [0.0416 0.2020]     0.1693 [0.0063 0.7344]        3.000 [1.000 4.000]        3.000 [1.000 4.000]      -1.000 [-1.000 1.000]
+  P1 walk, B other lines          20     0.0072 [0.0072 0.0072]     0.9917 [0.9901 0.9944]           9317 [9205 9456]     0.4389 [0.4311 0.4476]     0.0001 [0.0001 0.0001]     0.3567 [0.3462 0.3661]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  P3 walk at a half, B other lines    20     0.0072 [0.0072 0.0072]     0.8512 [0.8194 0.8609]           2742 [2656 2847]     0.3847 [0.3699 0.4033]     0.0001 [0.0001 0.0001]     0.3147 [0.3029 0.3319]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  P3 walk at a third, B other lines    20     0.0072 [0.0072 0.0072]     0.7346 [0.7106 0.7535]           1433 [1323 1516]     0.3364 [0.3204 0.3607]     0.0001 [0.0001 0.0001]     0.2772 [0.2591 0.3015]     0.0001 [0.0001 0.0001]        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]
+  P2 random items, B other lines    20       1.000 [0.3312 1.000]     0.2710 [0.1875 0.3002]           1976 [1859 2088]     0.2328 [0.1569 0.2636]     0.0180 [0.0046 0.0371]     0.2209 [0.1493 0.2512]     0.0066 [0.0005 0.0282]        4.000 [1.000 4.000]        1.000 [1.000 3.000]       1.000 [-1.000 1.000]
+  P2 random items at a third, B other lines    20       1.000 [0.0144 1.000]     0.2386 [0.0877 0.2965]             407 [348 2824]     0.1975 [0.0810 0.2419]     0.0376 [0.0002 0.1302]     0.1932 [0.0806 0.2372]     0.0227 [0.0001 0.1653]        4.000 [1.000 4.000]        1.000 [1.000 4.000]      -1.000 [-1.000 1.000]
+
+CHECKS (fixed in the registration)
+  walk found p corrected <= 0.01 over P1 walk, f66r, P1 walk, B other lines (at least 0.9): 40 of 40 satisfy it  -> pass
+  random items not found p corrected <= 0.01 over P2 random items, f66r, P2 random items, B other lines, P2 random items at a third, f66r, P2 random items at a third, B other lines (at most 0.1): 0 of 80 satisfy it  -> pass
+
+VERDICT (rule: p corrected <= 0.01 per unit)
+  VERDICT: undecided
+  rule sha256 29bfce9fb159cfc200959f7a5b04d6f4cc0bb0328ef72f2957dc240975b83e25, registered 2026-12-04T01:42:06Z; 200 rows, 426 s
