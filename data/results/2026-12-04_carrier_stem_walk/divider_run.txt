@@ -1,0 +1,172 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b, stem_slope.py sha256 1c22fc9c3bad503330d20a0ec9a8eae7b709cb154ae18bf60b27e0e346b84e25
+CONTROL box.control 0.1: carrier_stem_divider
+registered 2026-12-04T02:24:05Z before any measurement; rule sha256 b26ee7f5056cc6c6e00900ad48d9d277e365bc4a61d593b2b5303d4376540538
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "29e65bf166449763bd6878ff468213d948661f87071f7b1b0d3afac826c5a86f",
+ "name": "carrier_stem_divider",
+ "plant": null,
+ "rule": {
+  "changes": "nothing of the manuscript was measured by this code before",
+  "checks": [
+   {
+    "candidates": "D changes at a divider at 0.5",
+    "condition": "p worst < 0.01",
+    "name": "change at a divider found by both",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "N dividers scattered",
+    "condition": "p best < 0.01",
+    "name": "scattered dividers found by neither",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p adjustment < 0.01",
+  "power": null,
+  "prediction": "the value of a feature is the share of flank pairs that differ across a divider minus the share across any other word; p its upper tail against the dividers of every line placed again. p worst is the larger and p best the smaller of p adjustment and p tall. DIVIDES for the adjustment (1) when p adjustment < 0.01, for the tall sign (3) when p tall < 0.01, each only with the control passed: D at 0.5 found by both in at least 0.9 of the plants, N by either in at most 0.1. Expected: no for both. `daiin` stands where the seam puts it; nothing known says the words on its two sides differ more than the words on the two sides of any other word.",
+  "show": [
+   "p adjustment",
+   "adjustment",
+   "p tall",
+   "tall",
+   "p e run",
+   "e run",
+   "middles",
+   "dividers"
+  ]
+ },
+ "script": "stem_divider.py",
+ "script sha256": "2e81a6551b14b3a69f3d2bad56833eacae9e8ead46bb7493975ef7793e4064d3",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the value of a feature is the share of flank pairs that differ across a divider minus the share across any other word; p its upper tail against the dividers of every line placed again. p worst is the larger and p best the smaller of p adjustment and p tall. DIVIDES for the adjustment (1) when p adjustment < 0.01, for the tall sign (3) when p tall < 0.01, each only with the control passed: D at 0.5 found by both in at least 0.9 of the plants, N by either in at most 0.1. Expected: no for both. `daiin` stands where the seam puts it; nothing known says the words on its two sides differ more than the words on the two sides of any other word.
+changes of the tool after an earlier look (known before this run):
+  nothing of the manuscript was measured by this code before
+  N dividers scattered: found by the adjustment in 0 of 20, by the tall sign in 0; adjustment -0.032 to +0.052 (median +0.007), tall -0.032 to +0.038 (median +0.006)
+  D changes at a divider at 0.5: found by the adjustment in 20 of 20, by the tall sign in 20; adjustment +0.166 to +0.228 (median +0.194), tall +0.293 to +0.356 (median +0.327)
+  D changes at a divider at 0.25: found by the adjustment in 20 of 20, by the tall sign in 20; adjustment +0.073 to +0.115 (median +0.093), tall +0.127 to +0.186 (median +0.157)
+
+==============================================================================================================
+CONTROL TABLE (carrier_stem_divider): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts               p adjustment                 adjustment                     p tall                       tall                    p e run                      e run                    middles                   dividers
+  N dividers scattered            20     0.3666 [0.0150 0.9301]    0.0071 [-0.0321 0.0518]     0.4575 [0.0729 0.9810]    0.0061 [-0.0317 0.0379]     0.5220 [0.0300 0.9161]    0.0028 [-0.0231 0.0287]        23150 [23150 23150]              882 [882 882]
+  D changes at a divider at 0.5    20     0.0010 [0.0010 0.0010]     0.1943 [0.1656 0.2282]     0.0010 [0.0010 0.0010]     0.3270 [0.2926 0.3559]     0.0010 [0.0010 0.0010]     0.1434 [0.1099 0.1758]        23150 [23150 23150]              882 [882 882]
+  D changes at a divider at 0.25    20     0.0010 [0.0010 0.0030]     0.0928 [0.0731 0.1148]     0.0010 [0.0010 0.0010]     0.1566 [0.1272 0.1860]     0.0035 [0.0010 0.1528]     0.0659 [0.0264 0.0922]        23150 [23150 23150]              882 [882 882]
+  B                                1                      1.000                    -0.0514                     0.2178                     0.0239                     0.5105                     0.0039                      23150                        882
+  B hand 2 (beside)                1                     0.9970                    -0.0694                     0.6933                    -0.0359                     0.5524                    -0.0280                      10834                        407
+  B hand 3 (beside)                1                     0.9640                    -0.0341                     0.0819                     0.0692                     0.3786                     0.0368                      10956                        437
+  B hand 5 (beside)                1                     0.6893                    -0.0353                     0.2547                     0.1375                     0.4765                    -0.0162                        860                     26.000
+  f66r (beside)                    1                     0.5130                     0.0792                     0.2390                     0.5921                     0.2490                     0.0726                        278                      8.000
+
+CHECKS (fixed in the registration)
+  change at a divider found by both p worst < 0.01 over D changes at a divider at 0.5 (at least 0.9): 20 of 20 satisfy it  -> pass
+  scattered dividers found by neither p best < 0.01 over N dividers scattered (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p adjustment < 0.01 per unit)
+  B                    value +1  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 b26ee7f5056cc6c6e00900ad48d9d277e365bc4a61d593b2b5303d4376540538, registered 2026-12-04T02:24:05Z; 65 rows, 376 s
+GATE 1 (adjustment), B: value -0.0514, p 1.0000: NO
+GATE 3 (tall), B: value +0.0239, p 0.2178: NO
+
+VIEWS B: 882 dividers among 23150 words; per feature the share of flank pairs that differ across a divider / across another word, pairs across a divider, the difference, p upper, p lower
+  adjustment                         0.848 / 0.900  pairs   673  -0.0514  p 0.9990  lower 0.0020
+  tall                               0.489 / 0.466  pairs   141  +0.0239  p 0.2218  lower 0.7802
+  e run                              0.550 / 0.546  pairs   673  +0.0039  p 0.4815  lower 0.5195
+  prefix                             0.409 / 0.495  pairs   673  -0.0860  p 1.0000  lower 0.0010
+  ending                             0.626 / 0.756  pairs   673  -0.1300  p 1.0000  lower 0.0010
+  adjustment, otey/ofchey flanks     1.000 / 0.802  pairs     2  +0.1975  p 0.3827  lower 0.8519
+  adjustment, other flanks           0.839 / 0.892  pairs   623  -0.0524  p 0.9990  lower 0.0020
+
+VIEWS B hand 2: 407 dividers among 10834 words; per feature the share of flank pairs that differ across a divider / across another word, pairs across a divider, the difference, p upper, p lower
+  adjustment                         0.819 / 0.888  pairs   309  -0.0694  p 0.9950  lower 0.0060
+  tall                               0.413 / 0.449  pairs    63  -0.0359  p 0.6973  lower 0.3087
+  e run                              0.498 / 0.526  pairs   309  -0.0280  p 0.5864  lower 0.4146
+  prefix                             0.427 / 0.480  pairs   309  -0.0533  p 0.8232  lower 0.1778
+  ending                             0.621 / 0.756  pairs   309  -0.1349  p 0.9990  lower 0.0020
+  adjustment, otey/ofchey flanks     nan / nan  pairs     0  +nan  p 1.0000  lower 1.0000
+  adjustment, other flanks           0.808 / 0.880  pairs   286  -0.0719  p 0.9910  lower 0.0100
+
+VIEWS B hand 3: 437 dividers among 10956 words; per feature the share of flank pairs that differ across a divider / across another word, pairs across a divider, the difference, p upper, p lower
+  adjustment                         0.876 / 0.910  pairs   338  -0.0341  p 0.9590  lower 0.0420
+  tall                               0.549 / 0.480  pairs    71  +0.0692  p 0.0839  lower 0.9171
+  e run                              0.598 / 0.561  pairs   338  +0.0368  p 0.3536  lower 0.6474
+  prefix                             0.391 / 0.511  pairs   338  -0.1204  p 0.9990  lower 0.0020
+  ending                             0.630 / 0.760  pairs   338  -0.1301  p 1.0000  lower 0.0010
+  adjustment, otey/ofchey flanks     1.000 / 0.806  pairs     2  +0.1944  p 0.2482  lower 0.9496
+  adjustment, other flanks           0.868 / 0.902  pairs   311  -0.0343  p 0.9331  lower 0.0679
+
+VIEWS B hand 5: 26 dividers among 860 words; per feature the share of flank pairs that differ across a divider / across another word, pairs across a divider, the difference, p upper, p lower
+  adjustment                         0.895 / 0.930  pairs    19  -0.0353  p 0.6923  lower 0.3357
+  tall                               0.571 / 0.434  pairs     7  +0.1375  p 0.2567  lower 0.7772
+  e run                              0.579 / 0.595  pairs    19  -0.0162  p 0.5115  lower 0.5015
+  prefix                             0.368 / 0.480  pairs    19  -0.1113  p 0.6763  lower 0.3447
+  ending                             0.632 / 0.735  pairs    19  -0.1034  p 0.8881  lower 0.1169
+  adjustment, otey/ofchey flanks     nan / nan  pairs     0  +nan  p 1.0000  lower 1.0000
+  adjustment, other flanks           0.895 / 0.923  pairs    19  -0.0286  p 0.6553  lower 0.3556
+
+VIEWS f66r: 8 dividers among 278 words; per feature the share of flank pairs that differ across a divider / across another word, pairs across a divider, the difference, p upper, p lower
+  adjustment                         1.000 / 0.921  pairs     3  +0.0792  p 0.5260  lower 0.5720
+  tall                               1.000 / 0.408  pairs     1  +0.5921  p 0.2368  lower 0.9577
+  e run                              0.667 / 0.594  pairs     3  +0.0726  p 0.2300  lower 0.8110
+  prefix                             0.333 / 0.421  pairs     3  -0.0875  p 0.4190  lower 0.6500
+  ending                             0.667 / 0.743  pairs     3  -0.0759  p 0.7640  lower 0.2800
+  adjustment, otey/ofchey flanks     nan / nan  pairs     0  +nan  p 1.0000  lower 1.0000
+  adjustment, other flanks           1.000 / 0.916  pairs     3  +0.0842  p 0.5260  lower 0.5720
+
+SEAM B: the last unit of the word BEFORE; count and share before daiin / dain, before aiin / ain, before another word starting with d, before any word
+    daiin, dain (292)  aiin, ain (461)  other d- word (869)  any word (20675)
+    y        170  0.582  0.046  0.601  0.454
+    al        28  0.096  0.017  0.099  0.058
+    l         27  0.092  0.065  0.063  0.086
+    o         19  0.065  0.022  0.030  0.024
+    aiin      16  0.055  0.009  0.092  0.105
+    ain        8  0.027  0.030  0.041  0.061
+    ar         7  0.024  0.223  0.031  0.084
+    r          6  0.021  0.293  0.008  0.045
+    p          2  0.007  0.000  0.000  0.001
+    n          2  0.007  0.002  0.002  0.005
+  the first tall sign of the word BEFORE, the same columns
+    daiin, dain (292)  aiin, ain (461)  other d- word (869)  any word (20675)
+    none     122  0.418  0.768  0.360  0.463
+    k        109  0.373  0.100  0.383  0.318
+    t         47  0.161  0.087  0.188  0.164
+    p         12  0.041  0.035  0.056  0.045
+    f          2  0.007  0.011  0.013  0.010
+  the first unit of the word AFTER; count and share after a divider, after another word ending -aiin / -ain, after any word
+    a divider (821)  other -aiin / -ain word (2606)  any word (20675)
+    o        269  0.328  0.335  0.238
+    ch       217  0.264  0.270  0.161
+    sh       123  0.150  0.140  0.093
+    d         44  0.054  0.037  0.056
+    y         38  0.046  0.045  0.030
+    q         32  0.039  0.079  0.186
+    al        27  0.033  0.020  0.016
+    ar        18  0.022  0.018  0.018
+    s          8  0.010  0.007  0.016
+    t          6  0.007  0.004  0.017
+
+CASES f66r: the word before a divider, the divider, the word after; adjustment as prefix/runs of e/ending
+  f66r.61    daly         -/e-/y         | daiin  | dalshedy     -/e1/edy       changes; tall - -> -
+  f66r.74    qoky         qo/e-/y        | daiin  | otam         o/e-/-         changes; tall k -> t
+  f66r.78    dor          -/e-/-         | aiin   | sheeol       -/e2/-         changes; tall - -> -
+
+CASES B, both flanks with the stem of otey / ofchey: the word before a divider, the divider, the word after; adjustment as prefix/runs of e/ending
+  f103r.24   otey         o/e1/ey        | dain   | oteey        o/e2/eey       changes; tall t -> t
+  f114v.40   oteeey       o/e3/eeey      | daiin  | oteey        o/e2/eey       changes; tall t -> t

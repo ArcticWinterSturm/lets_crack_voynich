@@ -1,0 +1,81 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b, order_common.py sha256 e1ea124cf4eab8f08c4fa726e61234f337e21b2e7a4938443f41b975fc5d0e0f
+CONTROL box.control 0.1: carrier_stem_slope
+registered 2026-12-04T02:14:50Z before any measurement; rule sha256 0b31b670386c8e5a080e2d864230598e50421d8be873ecd1e8309823f0c4a534
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a459308a569329e5b08999850adc4e07d5abc29bd983ae91352a76a7eb52b29f",
+ "name": "carrier_stem_slope",
+ "plant": null,
+ "rule": {
+  "changes": "a probe with --only-plants ran first, then the manuscript once (p fisher 0.0536, p thirds 0.0030, gate UNDECIDED); after that the file was only reformatted (black), no line of the measure, the rule or the plants changed, and this run repeats that one under the sha256 of the file as committed",
+  "checks": [
+   {
+    "candidates": "W slope and item pair at 0.5",
+    "condition": "p both < 0.01",
+    "name": "item pair found",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "S slope",
+    "condition": "p both < 0.01",
+    "name": "slope alone not found",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p both < 0.01",
+  "power": null,
+  "prediction": "p both is the larger of p fisher (measure 1) and p thirds (measure 3). MORE THAN SLOPE when both are under 0.01; SLOPE when p fisher > 0.1 or p thirds > 0.05; else undecided. S (the pf words pulled to the start, key of the place times 0.5) says more than slope in at most 0.1 of the plants, W at q 0.5 in at least 0.9; W at the smaller q are shown. Expected: SLOPE. The first lines write `p` at their start and `t` later whatever the word, so the pairs with the stems of the two items should be written `p` first as often as the other pairs.",
+  "show": [
+   "p both",
+   "p fisher",
+   "p thirds",
+   "stem pairs",
+   "stem share",
+   "rest pairs",
+   "rest share",
+   "backward",
+   "thirds mean"
+  ]
+ },
+ "script": "stem_slope.py",
+ "script sha256": "1c22fc9c3bad503330d20a0ec9a8eae7b709cb154ae18bf60b27e0e346b84e25",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  p both is the larger of p fisher (measure 1) and p thirds (measure 3). MORE THAN SLOPE when both are under 0.01; SLOPE when p fisher > 0.1 or p thirds > 0.05; else undecided. S (the pf words pulled to the start, key of the place times 0.5) says more than slope in at most 0.1 of the plants, W at q 0.5 in at least 0.9; W at the smaller q are shown. Expected: SLOPE. The first lines write `p` at their start and `t` later whatever the word, so the pairs with the stems of the two items should be written `p` first as often as the other pairs.
+changes of the tool after an earlier look (known before this run):
+  a probe with --only-plants ran first, then the manuscript once (p fisher 0.0536, p thirds 0.0030, gate UNDECIDED); after that the file was only reformatted (black), no line of the measure, the rule or the plants changed, and this run repeats that one under the sha256 of the file as committed
+  S slope: more than slope in 0 of 20, slope in 20; stem pairs 9 to 20 (median 14), stem share 0.333 to 0.812 (median 0.600), rest share 0.523 to 0.610 (median 0.545), backward 0.084 to 0.167 (median 0.124), thirds mean 0.092 to 0.143 (median 0.124)
+  W slope and item pair at 0.5: more than slope in 20 of 20, slope in 0; stem pairs 100 to 142 (median 122), stem share 0.852 to 0.928 (median 0.901), rest share 0.467 to 0.577 (median 0.503), backward 0.520 to 0.656 (median 0.592), thirds mean 0.231 to 0.301 (median 0.260)
+  W slope and item pair at 0.25: more than slope in 20 of 20, slope in 0; stem pairs 47 to 85 (median 64), stem share 0.760 to 0.957 (median 0.872), rest share 0.495 to 0.593 (median 0.528), backward 0.374 to 0.504 (median 0.446), thirds mean 0.174 to 0.241 (median 0.212)
+  W slope and item pair at 0.1: more than slope in 11 of 20, slope in 1; stem pairs 25 to 47 (median 36), stem share 0.667 to 0.882 (median 0.788), rest share 0.536 to 0.602 (median 0.556), backward 0.222 to 0.380 (median 0.276), thirds mean 0.137 to 0.191 (median 0.163)
+
+==============================================================================================================
+CONTROL TABLE (carrier_stem_slope): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     p both                   p fisher                   p thirds                 stem pairs                 stem share                 rest pairs                 rest share                   backward                thirds mean
+  S slope                         20     0.5865 [0.1818 0.9677]     0.4508 [0.0461 0.9677]     0.4525 [0.0879 0.8332]      13.500 [9.000 20.000]     0.6000 [0.3333 0.8125]              291 [261 328]     0.5450 [0.5226 0.6097]     0.1236 [0.0842 0.1667]     0.1236 [0.0916 0.1428]
+  W slope and item pair at 0.5    20     0.0010 [0.0010 0.0010]     0.0000 [0.0000 0.0000]     0.0010 [0.0010 0.0010]              122 [100 142]     0.9012 [0.8521 0.9279]              290 [257 323]     0.5034 [0.4671 0.5775]     0.5918 [0.5202 0.6561]     0.2598 [0.2309 0.3011]
+  W slope and item pair at 0.25    20     0.0010 [0.0010 0.0010]     0.0000 [0.0000 0.0002]     0.0010 [0.0010 0.0010]     64.000 [47.000 85.000]     0.8719 [0.7600 0.9574]              286 [248 331]     0.5276 [0.4952 0.5927]     0.4457 [0.3741 0.5036]     0.2122 [0.1739 0.2408]
+  W slope and item pair at 0.1    20     0.0069 [0.0010 0.1855]     0.0055 [0.0000 0.1855]     0.0010 [0.0010 0.0300]     35.500 [25.000 47.000]     0.7877 [0.6667 0.8824]              292 [260 322]     0.5561 [0.5356 0.6022]     0.2759 [0.2222 0.3800]     0.1633 [0.1368 0.1907]
+
+CHECKS (fixed in the registration)
+  item pair found p both < 0.01 over W slope and item pair at 0.5 (at least 0.9): 20 of 20 satisfy it  -> pass
+  slope alone not found p both < 0.01 over S slope (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p both < 0.01 per unit)
+  VERDICT: undecided
+  rule sha256 0b31b670386c8e5a080e2d864230598e50421d8be873ecd1e8309823f0c4a534, registered 2026-12-04T02:14:50Z; 80 rows, 82 s

@@ -8,12 +8,12 @@ otazka = "Je mezi dvojicemi po sobě jdoucích slov řádku, která obě mají k
 mira = "Kmen slova i položky kola jedním pravidlem ve čtyřech úrovních (N1 předpona `qo` / `o` / `y` před vysokým znakem nebo `ch` / `sh` pryč; N2 navíc běh `e` = jedno `e`; N3 navíc `f` = `p`, `aiin` = `ain`, konec `-edy` / `-dy` → `y`; N4 navíc `-ey` → `y`). Slovu množina položek prstence se stejným kmenem; dvojici po sobě jdoucích slov řádku, která obě položku mají, nejbližší krok. Hodnota = podíl dvojic, které stojí nebo jdou o jednu položku po směru čtení prstence (a totéž proti směru). Vedle: krok o jednu sám, krok v ±1 a ±2, nejdelší běh v řádku."
 nula = "Stejným kódem: (a) kolo rozdané `matched` (`box.wheel.dealt_items`), 9 999 losů; (b) položky prstence v náhodném pořadí, 9 999 losů; (c) slova zamíchaná v řádku, 200 losů. Verdikt proti (a) a (b); obě drží množiny slov, tedy i každou dvojici, která stojí."
 kontrola = "`box.control`, registrace před měřením rukopisu (sha256 pravidla ve `walk_run.txt`). Zasazené texty tvaru f66r a tvaru ostatních řádků B, psané z prstence 3: prst stojí (0,3) nebo jde o položku dál, řádek začíná na náhodné položce, položka dostane předponu, počty `e` a konec v četnostech B, 5 % slov je místo toho slovo knihy. PROŠLA: chůze u všech slov nalezena ve 20 z 20 v obou tvarech, u poloviny slov 20 z 20, u třetiny slov 20 z 20; náhodné položky 0 z 80."
-skript = "workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p"
+skript = "workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p"
 commit = "viz git log"
 verdikt = "Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic)."
 vysledek = "Po opravě na 72 variant žádná jednotka neprojde (p opravené 1,000 všude). Nejlepší varianta všech tří jednotek je prstenec 3, N4, PROTI směru čtení: ostatní řádky B 0,363 na 311 dvojicích, (a) 0,303 (p 0,049), (b) 0,297 (p 0,034); první řádky odstavců B 0,496 na 113 dvojicích, (a) 0,367 (p 0,015), (b) 0,362 (p 0,004); f66r 0,400 na 5 dvojicích. Zasazená chůze dává 0,50 až 1,00 (mediány 0,73 až 0,99). Nejdelší chůze v celé knize má 2 pohyby přes 3 slova."
 fakta = ["I411"]
-soubory = ["probe_run.txt", "walk_run.txt", "beside_run.txt", "show_run.txt"]
+soubory = ["probe_run.txt", "walk_run.txt", "beside_run.txt", "show_run.txt", "slope_probe_run.txt", "slope_run.txt", "divider_probe_run.txt", "divider_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (worktree kmen_1204), 4. 12. 2026"
 ```
@@ -176,3 +176,92 @@ Kmen některé položky prstence 3 má při N4 30 z 287 slov f66r (38 shod slovo
 - Ukázka, rozpad na sousedy a tabulka úprav jsou popis po pohledu; hypotéza z nich není změřená.
 
 **Soubory:** `probe_run.txt` (sonda síly, jen zasazené texty, před rukopisem), `walk_run.txt` (registrace, kontrola, rukopis, brána, tabulky všech jednotek, stránek a rukou), `beside_run.txt` (volná shoda a místa jen přes slovní položky), `show_run.txt` (největší chůze knihy, nejdelší běhy, sousedé, tři výchozí místa, úpravy na f66r).
+
+## Navazující zkoušky (4. 12. 2026, každá s vlastní registrací před během)
+
+Čísla výš se nemění. Obě zkoušky stojí na N4, prstenci 3 a na B bez tří výchozích řádků.
+
+### A. Je „`op…` před `ot…`“ v prvních řádcích kolo, nebo spád po řádku? (`slope_probe_run.txt`, `slope_run.txt`)
+
+Třída slova = jeho první vysoký znak, lavice podle svého znaku (`cph` je `p`): `p`/`f`, nebo `t`. Verdikt předem: „spád po řádku“, když přesný test (1) dá p > 0,1 nebo nula (3) p > 0,05; „víc než spád“, když obě p < 0,01; jinak nerozhodnuto.
+
+**Výsledek A: nerozhodnuto (kontrola prošla).** Přesný test p 0,054, nula držící polohu p 0,003: převaha `op…` před `ot…` je větší, než dá spád, ale 18 dvojic na registrovaný práh nestačí.
+
+| | dvojice s kmeny `ofchey` / `otey`: `p`/`f` první / `t` první | ostatní dvojice `p`/`f` s `t` | přesný test (jednostranně) |
+|---|---|---|---|
+| první řádky B | 14 / 4 (0,778) | 142 / 113 (0,557) | p 0,054 |
+| první řádky, ruka 2 | 3 / 1 (0,750) | 45 / 32 (0,584) | p 0,460 |
+| první řádky, ruka 3 | 9 / 3 (0,750) | 89 / 72 (0,553) | p 0,152 |
+| ostatní řádky B | 6 / 5 (0,545) | 37 / 38 (0,493) | p 0,500 |
+
+- **(2) Poloha v řádku** (0 první slovo, 1 poslední): v prvních řádcích slova s `p`/`f` 0,440 (1 037 slov), s `t` 0,512 (894). Bez prvního slova řádku 0,599 (762) proti 0,593 (773): celý spád je první slovo řádku, uvnitř řádku `p`/`f` před `t` nestojí. V ostatních řádcích 0,479 proti 0,531, bez prvního slova 0,592 proti 0,594.
+- **(3) Krok o jednu proti směru** (prstenec 3, N4), nula = slova zamíchaná jen uvnitř třetin řádku, 1 000 losů: první řádky 0,159 proti 0,085 (p 0,003); ruka 3 0,162 proti 0,085 (p 0,008), ruka 2 0,125 proti 0,078 (p 0,125); ostatní řádky 0,100 proti 0,090 (p 0,232).
+- **Kontrola** (20 textů od každého, tvar prvních řádků B, slova z prvních řádků B): zasazený spád bez vazby na položky hlásí „víc než spád“ v 0 z 20 (ve 20 z 20 „spád“); spád a dvojice z kola (za slovem s kmenem `ofchey` je s pravděpodobností q upravené `otey`) ve 20 z 20 při q 0,5, 20 z 20 při q 0,25 a 11 z 20 při q 0,1.
+- **Ukázka** (18 dvojic prvních řádků, `slope_run.txt`, oddíl PAIRS): f46v.1 slova 5 a 6 z 12 `opchedy ytedy`, f48v.7 slova 3 a 4 z 11 `ypchedy otedy`, f76v.34 slova 6 a 7 z 9 `opcheey oty`, f103v.30 slova 5 a 6 z 10 `fchedy otedy`, f108r.5 slova 10 a 11 z 12 `pchedy qotedy`; obráceně f43r.10 `qotedy yfchdy`, f103r.24 `oty opchedy`, f106v.11 `qotedy opchy`, f108r.21 `qotedy qopchedy`. Žádná z 18 dvojic nezačíná prvním slovem řádku.
+
+**Meze A:** 18 dvojic je méně, než kolik má zasazený text při q 0,1 (25 až 47), kde míra hlásí jen v 11 z 20; test (1) na skutečné velikosti sílu nemá. Zasazený spád má u ostatních dvojic podíl 0,52 až 0,61, rukopis 0,557. Běh se po prvním změření opakoval beze změny míry (soubor byl jen přeformátován, registrace to uvádí; čísla jsou táž). Po rukou a ostatní řádky jsou vedle, bez verdiktu.
+
+### B. `daiin` jako oddělovač? (`divider_probe_run.txt`, `divider_run.txt`)
+
+Oddělovač = slovo s kmenem položky `daiin` nebo `aiin` (`daiin`, `dain`, `aiin`, `ain`). Pro každé slovo řádku se slovem po obou stranách se porovnají obě sousední slova (soused, který je sám oddělovač, se vynechá). Hodnota = podíl dvojic sousedů, které se liší, když uprostřed stojí oddělovač, minus tentýž podíl, když tam stojí jiné slovo. Nula: polohy oddělovačů v řádku přelosované (stejný počet na řádek), 1 000 losů, p horní. Registrované míry: (1) úprava = předpona, nejdelší běh `e`, konec, všechna slova; (3) první vysoký znak (oba sousedé ho musí mít). Verdikt předem: „dělí“, když p < 0,01 a kontrola projde.
+
+**Výsledek B: nedělí, ani (1), ani (3) (kontrola prošla).** Úprava se přes `daiin` mění řidčeji než přes jiné slovo (0,848 proti 0,900, p horní 0,999), vysoký znak stejně často (0,489 proti 0,466, p 0,22).
+
+| B, 882 oddělovačů ve 23 150 slovech | liší se přes oddělovač / přes jiné slovo | dvojic přes oddělovač | rozdíl | p horní | p dolní |
+|---|---|---|---|---|---|
+| (1) úprava | 0,848 / 0,900 | 673 | −0,051 | 0,999 | 0,002 |
+| (3) vysoký znak | 0,489 / 0,466 | 141 | +0,024 | 0,222 | 0,780 |
+| běh `e` | 0,550 / 0,546 | 673 | +0,004 | 0,482 | 0,520 |
+| předpona | 0,409 / 0,495 | 673 | −0,086 | 1,000 | 0,001 |
+| konec | 0,626 / 0,756 | 673 | −0,130 | 1,000 | 0,001 |
+| úprava, oba sousedé s kmenem `otey` / `ofchey` | 1,000 / 0,802 | 2 | +0,198 | 0,383 | 0,852 |
+| úprava, ostatní sousedé | 0,839 / 0,892 | 623 | −0,052 | 0,999 | 0,002 |
+
+Řádek brány ve výpisu má pro (1) p 1,000 a pro (3) 0,218 (jiný los téže nuly).
+
+- **Po rukou a f66r** (úprava; vysoký znak): ruka 2 −0,069 (p 0,995); −0,036 (p 0,697). Ruka 3 −0,034 (p 0,959); +0,069 (p 0,084). Ruka 5 −0,035; +0,138 na 7 dvojicích. f66r má 8 oddělovačů a 3 dvojice, neříká nic.
+- **Kontrola** (20 textů od každého, tvar B se stejným počtem oddělovačů na řádek; slovo = předpona + vysoký znak + běh `e` + konec, drží se od slova před s pravděpodobností 0,6): změna právě na oddělovači u poloviny výskytů nalezena oběma mírami ve 20 z 20, u čtvrtiny ve 20 z 20; oddělovače jen rozházené 0 z 20.
+- **(2) Co stojí kolem** (B, podíly; `divider_run.txt`, oddíl SEAM):
+
+| poslední jednotka slova PŘED | před `daiin` / `dain` (292) | před `aiin` / `ain` (461) | před jiným slovem na `d` (869) | před kterýmkoli slovem (20 675) |
+|---|---|---|---|---|
+| `y` | 0,582 | 0,046 | 0,601 | 0,454 |
+| `al` | 0,096 | 0,017 | 0,099 | 0,058 |
+| `l` | 0,092 | 0,065 | 0,063 | 0,086 |
+| `o` | 0,065 | 0,022 | 0,030 | 0,024 |
+| `aiin` | 0,055 | 0,009 | 0,092 | 0,105 |
+| `ain` | 0,027 | 0,030 | 0,041 | 0,061 |
+| `ar` | 0,024 | 0,223 | 0,031 | 0,084 |
+| `r` | 0,021 | 0,293 | 0,008 | 0,045 |
+| `p` | 0,007 | 0,000 | 0,000 | 0,001 |
+| `n` | 0,007 | 0,002 | 0,002 | 0,005 |
+
+| první jednotka slova ZA | za oddělovačem (821) | za jiným slovem na `-aiin` / `-ain` (2 606) | za kterýmkoli slovem |
+|---|---|---|---|
+| `o` | 0,328 | 0,335 | 0,238 |
+| `ch` | 0,264 | 0,270 | 0,161 |
+| `sh` | 0,150 | 0,140 | 0,093 |
+| `d` | 0,054 | 0,037 | 0,056 |
+| `y` | 0,046 | 0,045 | 0,030 |
+| `q` | 0,039 | 0,079 | 0,186 |
+| `al` | 0,033 | 0,020 | 0,016 |
+| `ar` | 0,022 | 0,018 | 0,018 |
+| `s` | 0,010 | 0,007 | 0,016 |
+| `t` | 0,007 | 0,004 | 0,017 |
+
+  První vysoký znak slova před `daiin` / `dain`: žádný 0,418, `k` 0,373, `t` 0,161, `p` 0,041 (před jiným slovem na `d` 0,360 / 0,383 / 0,188 / 0,056). Okolí oddělovače je skoro celé známý šev: před `daiin` stojí totéž co před jiným slovem na `d` (`-y` 0,582 proti 0,601), před `aiin` stojí `-r` a `-ar` (dohromady 0,516, šev `-s` / `-r` → `aiin` z I145), a za oddělovačem totéž co za jiným slovem na `-aiin` (jen `q` řidčeji, 0,039 proti 0,079).
+- **Ukázka** (`divider_run.txt`, oddíl CASES): f66r.61 `daly` (–/–/y) | `daiin` | `dalshedy` (–/1/edy); f66r.74 `qoky` (qo/–/y) | `daiin` | `otam` (o/–/–), vysoký znak `k` → `t`; f66r.78 `dor` | `aiin` | `sheeol`. Oba sousedé s kmenem `otey` jsou v B jen dvakrát: f103r.24 `otey` (o/1/ey) | `dain` | `oteey` (o/2/eey) a f114v.40 `oteeey` (o/3/eeey) | `daiin` | `oteey` (o/2/eey); mění se jen počet `e`.
+
+**Meze B:** Skupina, kvůli které zkouška vznikla (sousedé s kmenem `otey` / `ofchey`), má v celém B 2 dvojice; registrovaná míra (1) proto stojí na všech slovech. Úpravy slov s různým kmenem se liší skoro vždy (0,90), míra má málo místa nahoru. Záporný rozdíl u konce a předpony (sousedé `daiin` jsou si podobnější) není registrovaný směr a jde s tabulkou (2): šev nutí před `daiin` konec `-y` a za něj `o` / `ch` / `sh`. Nula losuje polohy rovnoměrně po řádku, polohu `daiin` v řádku nedrží. Zasazený text je umělý (čtyři složky slova, které se drží spolu), ne slova rukopisu.
+
+## Jak to pustit
+
+Z `data/`; `stem_common.py` bere nuly z `workbench/b0/2026-11-25_poradi/order_common.py`, takže obě složky musí být v `PYTHONPATH`:
+
+```
+cd data
+PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest ../workbench/b0/2026-12-04_kmen/test_stem_common.py ../workbench/b0/2026-12-04_kmen/test_stem_slope.py -q
+PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-04_kmen/stem_walk.py > results/2026-12-04_carrier_stem_walk/walk_run.txt
+```
+
+Stejně `stem_walk.py --only-plants` (→ `probe_run.txt`), `stem_beside.py` (→ `beside_run.txt`), `stem_show.py` (→ `show_run.txt`), `stem_slope.py --only-plants` (→ `slope_probe_run.txt`), `stem_slope.py` (→ `slope_run.txt`), `stem_divider.py --only-plants` (→ `divider_probe_run.txt`), `stem_divider.py` (→ `divider_run.txt`). Hlavní běh trvá asi 8 minut, `stem_divider.py` 7, ostatní do 2 minut, vše na jednom jádru.

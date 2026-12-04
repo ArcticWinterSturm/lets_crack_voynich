@@ -1,0 +1,78 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)), scripts/box/sources/data/f57v_glyph_angles.tsv 43df036ceb7f (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+family modules: stem_common.py sha256 d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b, stem_slope.py sha256 1c22fc9c3bad503330d20a0ec9a8eae7b709cb154ae18bf60b27e0e346b84e25
+CONTROL box.control 0.1: carrier_stem_divider
+registered 2026-12-04T02:17:56Z before any measurement; rule sha256 b26ee7f5056cc6c6e00900ad48d9d277e365bc4a61d593b2b5303d4376540538
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "29e65bf166449763bd6878ff468213d948661f87071f7b1b0d3afac826c5a86f",
+ "name": "carrier_stem_divider",
+ "plant": null,
+ "rule": {
+  "changes": "nothing of the manuscript was measured by this code before",
+  "checks": [
+   {
+    "candidates": "D changes at a divider at 0.5",
+    "condition": "p worst < 0.01",
+    "name": "change at a divider found by both",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "N dividers scattered",
+    "condition": "p best < 0.01",
+    "name": "scattered dividers found by neither",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "p adjustment < 0.01",
+  "power": null,
+  "prediction": "the value of a feature is the share of flank pairs that differ across a divider minus the share across any other word; p its upper tail against the dividers of every line placed again. p worst is the larger and p best the smaller of p adjustment and p tall. DIVIDES for the adjustment (1) when p adjustment < 0.01, for the tall sign (3) when p tall < 0.01, each only with the control passed: D at 0.5 found by both in at least 0.9 of the plants, N by either in at most 0.1. Expected: no for both. `daiin` stands where the seam puts it; nothing known says the words on its two sides differ more than the words on the two sides of any other word.",
+  "show": [
+   "p adjustment",
+   "adjustment",
+   "p tall",
+   "tall",
+   "p e run",
+   "e run",
+   "middles",
+   "dividers"
+  ]
+ },
+ "script": "stem_divider.py",
+ "script sha256": "2e81a6551b14b3a69f3d2bad56833eacae9e8ead46bb7493975ef7793e4064d3",
+ "seed": 1204,
+ "sources": {
+  "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+  },
+  "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the value of a feature is the share of flank pairs that differ across a divider minus the share across any other word; p its upper tail against the dividers of every line placed again. p worst is the larger and p best the smaller of p adjustment and p tall. DIVIDES for the adjustment (1) when p adjustment < 0.01, for the tall sign (3) when p tall < 0.01, each only with the control passed: D at 0.5 found by both in at least 0.9 of the plants, N by either in at most 0.1. Expected: no for both. `daiin` stands where the seam puts it; nothing known says the words on its two sides differ more than the words on the two sides of any other word.
+changes of the tool after an earlier look (known before this run):
+  nothing of the manuscript was measured by this code before
+  N dividers scattered: found by the adjustment in 0 of 20, by the tall sign in 0; adjustment -0.032 to +0.052 (median +0.007), tall -0.032 to +0.038 (median +0.006)
+  D changes at a divider at 0.5: found by the adjustment in 20 of 20, by the tall sign in 20; adjustment +0.166 to +0.228 (median +0.194), tall +0.293 to +0.356 (median +0.327)
+  D changes at a divider at 0.25: found by the adjustment in 20 of 20, by the tall sign in 20; adjustment +0.073 to +0.115 (median +0.093), tall +0.127 to +0.186 (median +0.157)
+
+==============================================================================================================
+CONTROL TABLE (carrier_stem_divider): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts               p adjustment                 adjustment                     p tall                       tall                    p e run                      e run                    middles                   dividers
+  N dividers scattered            20     0.3666 [0.0150 0.9301]    0.0071 [-0.0321 0.0518]     0.4575 [0.0729 0.9810]    0.0061 [-0.0317 0.0379]     0.5220 [0.0300 0.9161]    0.0028 [-0.0231 0.0287]        23150 [23150 23150]              882 [882 882]
+  D changes at a divider at 0.5    20     0.0010 [0.0010 0.0010]     0.1943 [0.1656 0.2282]     0.0010 [0.0010 0.0010]     0.3270 [0.2926 0.3559]     0.0010 [0.0010 0.0010]     0.1434 [0.1099 0.1758]        23150 [23150 23150]              882 [882 882]
+  D changes at a divider at 0.25    20     0.0010 [0.0010 0.0030]     0.0928 [0.0731 0.1148]     0.0010 [0.0010 0.0010]     0.1566 [0.1272 0.1860]     0.0035 [0.0010 0.1528]     0.0659 [0.0264 0.0922]        23150 [23150 23150]              882 [882 882]
+
+CHECKS (fixed in the registration)
+  change at a divider found by both p worst < 0.01 over D changes at a divider at 0.5 (at least 0.9): 20 of 20 satisfy it  -> pass
+  scattered dividers found by neither p best < 0.01 over N dividers scattered (at most 0.1): 0 of 20 satisfy it  -> pass
+
+VERDICT (rule: p adjustment < 0.01 per unit)
+  VERDICT: undecided
+  rule sha256 b26ee7f5056cc6c6e00900ad48d9d277e365bc4a61d593b2b5303d4376540538, registered 2026-12-04T02:17:56Z; 60 rows, 359 s
