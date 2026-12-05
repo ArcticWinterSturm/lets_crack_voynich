@@ -29,10 +29,12 @@ Každý filtr zvlášť, na prvním čtení `box.sources`; text 12 stran každé
 | filtr | co vybírá | ruka 2: slov / typů | ruka 3: slov / typů |
 |---|---|---|---|
 | `qo` | slovo začíná `q o` | 1 070 / 157 | 964 / 234 |
-| `gallows` | slovo má `k t p f` (lavice s vysokým znakem je jiná jednotka a nepočítá se); prvnímu slovu odstavce se úvodní vysoký znak napřed odřízne | 1 956 / 569 | 2 784 / 1 055 |
+| `gallows` | slovo má `k t p f` (lavice s vysokým znakem je jiná jednotka a nepočítá se); prvnímu slovu odstavce se úvodní vysoký znak napřed odřízne | 1 956 / 571 | 2 784 / 1 057 |
 | `bench` | slovo má `ch`, `sh`, `cth`, `ckh`, `cph` nebo `cfh` | 1 675 / 570 | 2 144 / 952 |
 | `dy` | slovo končí `d y` | 1 249 / 241 | 1 128 / 313 |
 | `after` | slovo stojí v řádku hned za `daiin`, `dal`, `ol`, `ar` nebo `aiin` | 250 / 125 | 305 / 191 |
+
+Počty slov jsou rukopisné u všech filtrů. Počty typů jsou rukopisné jen u šibenic (`manuscript_run.txt`); u ostatních čtyř filtrů, které na rukopisu neběžely, jsou z řádků brány K48 (`gate.jsonl`), tedy z textu s plantem, kde tváře tříd pár typů slijí (u šibenic tam vychází 569 a 1 055 místo 571 a 1 057).
 
 Proud = vybraná slova v pořadí, po řádcích a stránkách; čtečka ho čte jako text (třídy = K nejčastějších mezi vybranými slovy učicích stránek).
 
