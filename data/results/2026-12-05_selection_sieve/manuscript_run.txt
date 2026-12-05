@@ -1,0 +1,4 @@
+chosen 1956 types 571 moved 0.725 | manuscript | hand 2 12 pages | gallows | K48 pair drop | latin | manuscript | words 4481 held letters 550 | order -1.166 [order -1.207 z +0.2 over 15 subset -1.219 z +0.3 over 13] | c -4.731 [order -4.652 z -0.8 over 1 subset -4.626 z -0.6 over 4] | e 0.336 [order 0.399 z -1.2 over 0 subset 0.405 z -1.1 over 0] | read False
+chosen 2784 types 1057 moved 0.79 | manuscript | hand 3 12 pages | gallows | K48 pair drop | latin | manuscript | words 5589 held letters 565 | order -1.239 [order -1.294 z +0.3 over 13 subset -1.256 z +0.1 over 11] | c -4.606 [order -4.672 z +0.5 over 16 subset -4.711 z +0.8 over 16] | e 0.375 [order 0.401 z -0.4 over 4 subset 0.386 z -0.3 over 5] | read False
+family of 1 views: median lowest z -1.19, robust sd 0.00
+  gallows | K48 pair drop      lowest z  -1.19  family z  +nan  READ in both hands False  reads False

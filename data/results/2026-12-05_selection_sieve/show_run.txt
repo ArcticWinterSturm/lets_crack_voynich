@@ -1,0 +1,38 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== key of manuscript | hand 2 12 pages | gallows | K48 pair drop | latin | manuscript
+   manuscript lowest z -1.19, READ False; the null is draw 0 of `order` of the same cell
+
+f66r.54
+  word          read by the filter  class                         key  null
+  qokeeody      yes                 keoy + qo/e2/dy               .    .
+  qokeody       yes                 keoy + qo/e1/dy               .    .
+  qokeody       yes                 keoy + qo/e1/dy               .    .
+  qokar         yes                 kar + qo/e-/-                 s    u
+  sheky         yes                 sheky + -/e1/y                n    f
+  qokeeody      yes                 keoy + qo/e2/dy               .    .
+  okedy         yes                 ky + o/e1/edy                 c    d
+  kodary        yes                 kodary + -/e-/y               .    .
+  key : ...sn.c.
+  null: ...uf.d.
+
+f66r.55
+  word          read by the filter  class                         key  null
+  ykeeody       yes                 keoy + y/e2/dy                .    .
+  choekeey      yes                 choeky + -/e1,2/eey           .    .
+  okeody        yes                 keoy + o/e1/dy                .    .
+  chekeody      yes                 chekeoy + -/e1,1/dy           .    .
+  qokeey        yes                 ky + qo/e2/eey                s    u
+  dyky          yes                 dyky + -/e-/y                 .    .
+  chctho        no (step)           chctho + -/e-/-               -    -
+  rotaiin       yes                 rotain + -/e-/aiin            .    .
+  key : ....s.-.
+  null: ....u.-.
+
+f66r.56
+  word          read by the filter  class                         key  null
+  dsheol        no (step)           dsheol + -/e1/-               -    -
+  okaiin        yes                 kain + o/e-/aiin              r    u
+  sheodaiin     no (step)           sheodain + -/e1/aiin          -    -
+  key : -r-
+  null: -u-

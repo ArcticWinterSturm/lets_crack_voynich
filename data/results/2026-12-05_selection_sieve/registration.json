@@ -1,0 +1,99 @@
+{
+ "sha256": "3b0f2b1fcf552a7de7206465d23754abddb898815e14999ae01cc3c10560f278",
+ "registration": {
+  "name": "selection_sieve",
+  "origin": "zadání převzaté přes vnější čtenářku, znění neověřeno",
+  "axis": "against the standing assumption `no filler`: only a subset of the words is read, the rest are guiding steps",
+  "question": "Is only a subset of the words read, each chosen word carrying one letter by its class (K most frequent classes many to one into 17 letters)?",
+  "note": "Only 12 pages a hand, the axis drop, K48 and K64 (as the coordinator narrowed it after the reader). The gate read the plant in both hands for ONE view only: gallows K48. qo, bench, dy fail (345 to 490 held-out letters; mostly E against the null order), after fails outright (250 and 305 chosen words, the key does not come back). So one view is run. A family of one view has no spread: the family criterion cannot be met, so the verdict can only be no (not READ in both hands) or undecided (READ in both hands, family too small to call it an outlier). Limit of the null subset, seen on the gate before the manuscript: the most frequent types have counts no other type has, so the draw takes them from the filter itself; the null keeps 42 to 75 percent of the tokens of the filter (65 to 70 for gallows). It still holds the number of types and their counts exactly; it is harder to beat than a disjoint subset, and no gate cell failed on it alone.",
+  "filters": {
+   "qo": "starts with q o",
+   "gallows": "has k t p f, the paragraph's first tall sign cut",
+   "bench": "has ch sh cth ckh cph cfh",
+   "dy": "ends on d y",
+   "after": "right after daiin dal ol ar aiin in the line"
+  },
+  "texts": "the first 12 pages of each hand of homofon_common.UNITS, split by pages alternately",
+  "axes": [
+   "K48 pair drop",
+   "K64 pair drop"
+  ],
+  "axes_note": "narrowed to the two plain `drop` axes: the gate of the reader passed only with `drop`; unit pair and type give nearly the same classes, merge moves nothing among the K most frequent",
+  "search": {
+   "restarts": 20,
+   "heats": 100,
+   "moves": 40,
+   "hot": 6.0,
+   "cold": 0.3,
+   "kicks": 10,
+   "kick": 3,
+   "sweeps": 30,
+   "draws": 20,
+   "seed": 20261205
+  },
+  "nulls": {
+   "order": "the chosen words of every line in a new order",
+   "subset": "a random set of types with as many types and the same profile of counts, in the same mode; read anew"
+  },
+  "read": "C and E above all 20 draws of each of the two nulls",
+  "verdict": {
+   "family": "10 views (filter x K), 20 cells; said before the run",
+   "reads": "a view READ against both nulls in both hands AND the lower of its two hands' lowest z at least 3.5 robust sd (median / MAD) above the family of all views run",
+   "no": "not so, and the gate read the plant of that view in both hands",
+   "undecided": "the gate did not read the plant of the view in both hands; such views are not run on the manuscript",
+   "not picked": "the best filter is not chosen after looking; one reading view among the family is reported with the size of the family"
+  },
+  "gate_passed": [
+   "gate | hand 2 12 pages | gallows | K48 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | gallows | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | dy | K48 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | gallows | K48 pair drop | latin | plant free"
+  ],
+  "gate_failed": [
+   "gate | hand 2 12 pages | after | K48 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | after | K64 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | bench | K48 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | bench | K64 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | dy | K48 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | dy | K64 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | qo | K48 pair drop | latin | plant free",
+   "gate | hand 2 12 pages | qo | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | after | K48 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | after | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | bench | K48 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | bench | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | dy | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | gallows | K64 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | qo | K48 pair drop | latin | plant free",
+   "gate | hand 3 12 pages | qo | K64 pair drop | latin | plant free"
+  ],
+  "manuscript": [
+   {
+    "filter": "gallows",
+    "k": 48
+   }
+  ],
+  "files": {
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-05_homofon/homofon_run.py": "3512b464b7e51a3206113c7095515bdf5d0ada843354678833234a764e54c5f9",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/decrypt.py": "eaf937bfbade4868c810d95cc7d7953c2f8f6fe2e8a37f4c26a1961e9f29e25c",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1",
+   "workbench/b0/2026-12-05_homofon/sieve_common.py": "8e948ea9afeb903951d310d06224d75b38af6c1086128b7c1600596fa70f3cd4",
+   "workbench/b0/2026-12-05_homofon/sieve_run.py": "48afa309ff630c8bc891de7ca1c58170426a1ce55f0f9a1716f08073a5075092"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-05T06:38:44+00:00"
+ }
+}
