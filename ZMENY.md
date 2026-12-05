@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 5. 12. 2026
+
+- 07:50 · **Jedna pevná záměna tříd slov za písmena dvanáct stran ruky 2 ani ruky 3 nečte, ani když se čte jen část slov.** Čtečka mnoho-na-1 (třída slova → jedno ze 17 písmen, 48 nebo 64 tříd, jeden klíč na úsek): 0 z 11 pohledů, obě ruce v nulách, zasazenou latinu brána poznala 16× ze 16. Bránou prošla jen osa, kde se polovina slov zahazuje; osa bez zahazování a f57r + f66r jsou nerozhodnuté. Síto: proud slov se šibenicí nečte; `qo-`, lavice, `-dy` a slova za `daiin` nerozhodnuto (krátké proudy). Zadání převzaté přes vnější čtenářku, znění neověřeno. → `data/results/2026-12-05_homofon_reader/`, `data/results/2026-12-05_selection_sieve/`, FAKTA I419, I420
+
 ## 4. 12. 2026
 
 - 14:08 · **Slova prvního odstavce f57r na `-eody` jsou společný slovník A i B; tatáž kombinace leží ještě v A na f88v.15 až .20.** `cheody` je na tisíc slov v A 2,4krát a v B 2,2krát; B má navíc dvojčata bez `o` (`chedy` 1 : 490). Na f57r je hustota slov s `e` + `d` v obou odstavcích stejná a mění se jen `o`. Odstavec f88v.15 až .20 (ruka 1, A) má 13 slov ze 14 s `o` při hustotě jako B a nese tatáž slova. Linie od I411 se tím zavírá. → `data/results/2026-12-04_f57r_two_knobs/`, FAKTA I418

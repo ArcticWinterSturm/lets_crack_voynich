@@ -2,7 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-842 běhů, 45 obalů rodin; výsledek zapsaný u 532, „nezapsáno“ u 310.
+844 běhů, 45 obalů rodin; výsledek zapsaný u 534, „nezapsáno“ u 310.
+
+## 2026-12-05
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [homofon_reader](2026-12-05_homofon_reader/README.md) | — | ne (na 12 stranách ruky 2 a ruky 3, osa „vynechat“, latina; italština, okcitánština a středohornoněmčina na K64): žádný z 11 registrovaných pohledů nečte, obě ruce leží v nulách; f57r + f66r a délky 1 000 až 1 500 slov nerozhodnuto (brána tam neprošla, neměřeno) | I419 | `workbench/b0/2026-12-05_homofon/homofon_run.py (společné homofon_common.py; ukázka homofon_show.py); komponenty scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py` |
+| [selection_sieve](2026-12-05_selection_sieve/README.md) | — | ne pro filtr „šibenice“ (K48, 12 stran, obě ruce); nerozhodnuto pro `qo-`, lavici, `-dy` a „za `daiin` …“ (brána neprošla, na rukopisu neměřeno) | I420 | `workbench/b0/2026-12-05_homofon/sieve_run.py (společné sieve_common.py, čtečka homofon_common.py; ukázka sieve_show.py); nula `subset_like` v scripts/box/control/line_nulls.py` |
 
 ## 2026-12-04
 
