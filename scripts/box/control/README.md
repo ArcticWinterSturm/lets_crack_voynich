@@ -120,6 +120,7 @@ Testy: `tests/box/test_control_rule.py` (pravidlo předem nejde přepsat, síla,
 | `page_value` | hodnota tokenu jako vlastnost stránky: `Token`, `groups_of`, `options`, nula `deal`, plant `page_plant`, písařské `slips` (`ERRORS`) | `bench_shape_page.py` |
 | `null_readings` | nula `permuted` (slova míchaná uvnitř stránky mezi slovy se stejnými okraji), kterou předepisuje skill | `null_readings.py` (archiv) |
 | `dealt_values` | nuly „hodnota rozdaná mezi slovy téže skupiny (kmen, tělo) s drženým sousedem“: `Words.of`, `groups` (uvnitř stránky / odstavce / řádku; drží kmen před, kmen za, oba, polohu v řádku, vlastní sloupec jako šev), `dealt`, `turned` (otočené dávky), `shifted_breaks` (posunuté hranice řádku a odstavce), `movable`; každý los nese `moved` | `workbench/b0/2026-12-04_{uprava,retez,fraze,konec,vlozene_o}` (kopie, 4. 12. 2026) |
+| `line_nulls` | nuly pro čtečku „slovo = jedna hodnota“: `inner_order` (slova řádku v novém pořadí, první a poslední na místě), `dealt_classes` (třídy rozdané mezi typy slov, velikosti tříd drží; říká, jestli na řezu do tříd něco stojí), `subset_like` (náhodná podmnožina typů se stejným počtem typů a profilem četností jako vybraná; pro síto, které vybírá slova podle rysu) | `tests/box/test_control_line_nulls.py`; 5. 12. 2026 |
 | `seam_shuffle` | nula `seam_shuffle` (drží šev: slova míchaná uvnitř stránky se stejným prvním a posledním glyfem) | `order_beyond_seam.py` (archiv) |
 
 Příklad: `from box.control.seam_shuffle import seam_shuffle; null = seam_shuffle(pages, random.Random(seed))`.

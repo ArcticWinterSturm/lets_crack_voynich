@@ -48,6 +48,10 @@ Nula `words` je slepá k šifře bez stavu, která drží slovo otevřeného tex
 - Vynechané texty: `latin_bacon_secretum_secretorum` (plant) a `enhg_bergrecht_johann_von_gelnhausen_ubersetzer`, jako modely `f58r_blind`.
 - Stavba: `cd data && PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m box.battery build` (~2 min).
 
+## Klíč mnoho-na-1 (`many_to_one.py`, od 5. 12. 2026)
+
+Hledání klíče symbol → písmeno, kde víc symbolů (tříd slov, homofonů) smí nést totéž písmeno ze sedmnácti (`box.plaintext.folded17`). Skóre = log₂ P(písmena) trigramem jazyka + kanál homofonů (symbol podle své četnosti mezi symboly písmene); bez kanálu vyhraje klíč, který všechno slije do pár písmen. Hledání má pevný rozpočet (`Budget`: starty, žíhání po jednom tahu, stoupání, kopance) a jádro v C (`many_to_one_native.c` přes `box.native`, po změně zdroje `many_to_one.build()`); `Stream.score` a `Stream.candidates` jsou referenční numpy, proti kterému testy C drží. `apply(key, chains)` přečte jiný úsek nalezeným klíčem, `order_gain` je trigram minus unigram na písmeno (klíč mnoho-na-1 srovná četnosti písmen s jazykem zadarmo, číst se smí jen to, co stojí na dvojicích a výš). Konec je pořád baterie: přečtená písmena jako `Reading` (slovo = jedno místo) do `solve` a `segment`. Zasazená latina s 34 homofony se na 2 000 písmenech vrátí z > 0,9 (`tests/box/battery/test_many_to_one.py`).
+
 ## Meze
 
 - Slovník a řešič jsou jen latina; ostatní jazyky vidí jen test A.

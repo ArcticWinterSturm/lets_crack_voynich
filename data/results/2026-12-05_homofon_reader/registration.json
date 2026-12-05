@@ -1,0 +1,277 @@
+{
+ "sha256": "e424f716bf1db2418f14f15030fc33a7435d3d2ed962fd1640669d95baf45ea4",
+ "registration": {
+  "name": "homofon_reader",
+  "origin": "zadání převzaté přes vnější čtenářku, znění neověřeno",
+  "question": "Does a stretch of one hand read as a language when every word carries one letter given by its class (stem N4 + adjustment, or the word type), the K most frequent classes many to one into 17 letters?",
+  "note": "Texts: hand 2 = f75r to f80v (12 pages of the bath quire, 4481 words), hand 3 = f103r to f108v (12 pages of the star section, 5589 words; hand 3 has no page in the bath quire). The brief asked 1000 to 1500 words a hand; the power probe (probe.jsonl) and the gate (gate.jsonl) passed no axis at 3 pages (1303, 1434 words) nor at 376 words (f57r + f66r), so by the corrected brief the verdict is given only at the length the gate passed. f57r + f66r is not run as a text of its own. The axis \"class\" (words outside K as one class) never passed the probe or the gate and is not run. Other languages than Latin were gated on the two plain axes only. The show on words reads f66r.54 and f57r.1 to 5 with the keys of the hands, without a search on those pages. registration_void_1.json is void: the shell ate a word of its note; rule, cells and file prints are the same, no run on the manuscript was made under it.",
+  "split": "pages of the text alternately: 1st, 3rd, ... learning, 2nd, 4th, ... held out; classes = the K most frequent of the learning pages; a held-out word of another class is outside K (dropped, or the common class, by the axis)",
+  "search": {
+   "restarts": 20,
+   "heats": 100,
+   "moves": 40,
+   "hot": 6.0,
+   "cold": 0.3,
+   "kicks": 10,
+   "kick": 3,
+   "sweeps": 30,
+   "draws": 20,
+   "seed": 20261205
+  },
+  "nulls": {
+   "line": "inner words of every line in a new order, first and last word in place; main",
+   "deal": "classes dealt among word types, class sizes kept",
+   "all": "whole text in a new order; beside only (Latin cells), no verdict stands on it; it shows what the frequencies of the K classes give without any order",
+   "same path": "every draw of every null: key searched anew on its learning pages, held-out pages read, battery solver and split"
+  },
+  "battery": "decrypt.Reading of the held-out pages (a section per page, every read word one place), decrypt.solve(shifts=False) and decrypt.segment: C_latin, E_covered; on the text also decrypt.measure(null='words', shifts=False). With one place per word the null `words` deals single letters, so it is not blind as in I386/I397 (no word of the plain text survives it) but lenient (any order passes it, I386 `dealt`); the verdict therefore stands on the nulls of this file, which keep the words of every line and go through the same solver.",
+  "read": "C and E above all 20 draws of each of the two nulls (`line` and `deal`)",
+  "read_first": "the rule coded before the gate asked also z >= 5.0 of C and E against each null; replaced after the gate on planted texts and before any run on the manuscript, because E stands above all draws at a small z; kept in the rows as read_z5",
+  "weakest_plant_z": {
+   "hand 2": {
+    "c line": 3.9,
+    "e line": 1.42,
+    "c deal": 2.39,
+    "e deal": 1.71
+   },
+   "hand 3": {
+    "c line": 5.17,
+    "e line": 1.55,
+    "c deal": 2.98,
+    "e deal": 1.12
+   }
+  },
+  "verdict": {
+   "reads": "an axis and language READ in both hands, and in each hand every z (C and E against `line` and `deal`) at least the lowest z a planted text read by the gate has there on that hand and length (weakest_plant_z)",
+   "no": "the hands are not read and the gate read the plant of that axis, language, hand and length",
+   "undecided": "the gate did not read the plant there; such axes, languages and lengths are not run on the manuscript",
+   "views": "11 views (axis x language), each needs both hands; a view that reads is reported with the count of views beside it, not picked as the best"
+  },
+  "gate_passed": [
+   "gate | hand 2 12 pages | K48 pair drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | italian | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | latin | plant near errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | latin | plant near errors 0.05 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | mhg | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | occitan | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 type drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | italian | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | latin | plant free errors 0.05 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | latin | plant near errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | latin | plant near errors 0.05 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | mhg | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 pair drop | occitan | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K64 type drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | latin | plant free errors 0.05 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | latin | plant near errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | latin | plant near errors 0.05 seed 1",
+   "gate | hand 3 12 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 type drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | italian | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | latin | plant free errors 0.05 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | latin | plant near errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | latin | plant near errors 0.05 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | mhg | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 pair drop | occitan | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K64 type drop | latin | plant free errors 0.0 seed 1"
+  ],
+  "gate_failed": [
+   "gate | f57r+f66r 2 pages | K48 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1",
+   "gate | hand 2 12 pages | K48 pair drop | latin | plant free errors 0.05 seed 1",
+   "gate | hand 2 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | italian | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | mhg | plant free errors 0.0 seed 1",
+   "gate | hand 3 12 pages | K48 pair drop | occitan | plant free errors 0.0 seed 1",
+   "gate | hand 3 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1"
+  ],
+  "manuscript": [
+   {
+    "axis": {
+     "k": 48,
+     "unit": "pair",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 48,
+     "unit": "pair",
+     "other": "drop",
+     "merge": true
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 48,
+     "unit": "type",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 48,
+     "unit": "type",
+     "other": "drop",
+     "merge": true
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "pair",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "pair",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "italian",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "pair",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "occitan",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "pair",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "mhg",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "pair",
+     "other": "drop",
+     "merge": true
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "type",
+     "other": "drop",
+     "merge": false
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
+     "k": 64,
+     "unit": "type",
+     "other": "drop",
+     "merge": true
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   }
+  ],
+  "f57r+f66r": "run on the manuscript only if its gate cell is among gate_passed",
+  "files": {
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-05_homofon/homofon_run.py": "3512b464b7e51a3206113c7095515bdf5d0ada843354678833234a764e54c5f9",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/decrypt.py": "eaf937bfbade4868c810d95cc7d7953c2f8f6fe2e8a37f4c26a1961e9f29e25c",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-05T03:47:48+00:00"
+ }
+}
