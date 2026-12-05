@@ -58,7 +58,7 @@ Proud = vybraná slova v pořadí, po řádcích a stránkách; čtečka ho čte
 | `bench` 64 | 2 / 3 | 425 / 457 | 0,81 / 0,66 | 20 / 20 a 20 / 20 | 19 / 17 a 20 / 19 | ne / ne |
 | `dy` 48 | 2 / 3 | 478 / 345 | 0,71 / 0,92 | 20 / 20 a 20 / 20 | 18 / 16 a 20 / 20 | ne / ano |
 | `dy` 64 | 2 / 3 | 490 / 367 | 0,83 / 0,79 | 20 / 20 a 20 / 20 | 19 / 18 a 14 / 11 | ne / ne |
-| `after` 48 a 64 | 2 / 3 | 65 až 74 | 0,00 až 0,20 | 4 až 17 | 9 až 20 | ne |
+| `after` 48 a 64 | 2 / 3 | 65 až 74 | 0,00 až 0,20 | 3 až 17 | 9 až 20 | ne |
 
 - Hledání klíč vrací skoro všude (0,66 až 0,93), kromě `after`. Brána padá na baterii: 345 až 490 odložených písmen je pro E málo (u čtečky prošla až na ~1 000 písmenech). **Měřidlo je na délce proudů `qo`, `bench`, `dy` a `after` slepé**; ty filtry se na rukopisu nepouštějí a verdikt pro ně je „nerozhodnuto“.
 - V obou rukou projde jen `gallows` K48. Rodina, kterou jsem chtěla soudit jako celek (5 filtrů × 2 K = 10 pohledů), se tím smrskla na jeden pohled.
@@ -108,7 +108,7 @@ Filtr „šibenice“ na `f66r.54` vybere všech osm slov, takže tam nic nepros
 ## Kde se to láme a jedna hypotéza z místa textu
 
 - Síto stojí na tom, že vybraná slova jsou řídká a zbytek kroky. Na `f66r.54` a `.55` má šibenici 15 slov ze 16: v žvatlavých řádcích filtr „šibenice“ žádným sítem není, a `f66r.56` (`dsheol okaiin sheodaiin`) naopak nechá jedno slovo ze tří. Výběr se tedy po řádcích mění od „všechno“ po „skoro nic“.
-- > ?? Hypotéza (moje, neměřená): jediné slovo bez šibenice v `f66r.55` je `chctho`, a je to zároveň jediné slovo řádku s lavicí s vysokým znakem. Lavice s vysokým znakem by pak nebyla „slovo bez šibenice“, ale tatáž šibenice v jiném stavu (jiný disk nebo kvadrant), a řádek `.55` by měl šibenici v každém slově kromě posledního `rotaiin`… které ji má taky (`t`). Zkouška na místě: projít řádky f66r, kde šibenici (včetně té v lavici) nese každé slovo, a podívat se, jestli slova bez ní (`dsheol`, `sheodaiin` na `.56`) stojí vždy na kraji řádku nebo u švu odstavce; kdyby ano, „slovo bez šibenice“ je značka místa v řádku, ne krok ani písmeno.
+- > ?? Hypotéza (moje, neměřená): jediné slovo `f66r.55`, které filtr nečte, je `chctho`, a to šibenici má, jen vepsanou do lavice (`cth`). Počítá-li se i ta, nese šibenici každé slovo řádků `.54` a `.55`; lavice s vysokým znakem by pak nebyla „slovo bez šibenice“, ale tatáž šibenice v jiném stavu (jiný disk nebo kvadrant). Zkouška na místě: projít řádky f66r a zapsat, kde stojí slova úplně bez šibenice (`dsheol` a `sheodaiin` na `.56`). Kdyby stála jen na kraji řádku nebo u švu odstavce, je „slovo bez šibenice“ značka místa v řádku, ne krok ani písmeno; kdyby stála kdekoli, hypotéza padá.
 
 ## Co jsem neudělala nebo zúžila
 
