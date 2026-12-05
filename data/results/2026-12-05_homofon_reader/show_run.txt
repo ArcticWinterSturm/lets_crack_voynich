@@ -1,0 +1,165 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+== key of manuscript | hand 2 12 pages | K48 pair drop | latin | manuscript
+   manuscript low z 0.69, read False; the null is draw 0 of `line` of the same cell
+
+f66r.54
+  word          class                         key  null
+  qokeeody      keoy + qo/e2/dy               .    .
+  qokeody       keoy + qo/e1/dy               .    .
+  qokeody       keoy + qo/e1/dy               .    .
+  qokar         kar + qo/e-/-                 u    n
+  sheky         sheky + -/e1/y                .    .
+  qokeeody      keoy + qo/e2/dy               .    .
+  okedy         ky + o/e1/edy                 .    .
+  kodary        kodary + -/e-/y               .    .
+  key : ...u....
+  null: ...n....
+
+f57r.1
+  word          class                         key  null
+  poeeockhey    poeockhy + -/e2,1/ey          .    .
+  odain         odain + -/e-/ain              .    .
+  cheop         cheop + -/e1/-                .    .
+  sheody        sheoy + -/e1/dy               .    .
+  shocfhey      shocphy + -/e1/ey             .    .
+  dy            dy + -/e-/y                   t    r
+  sheep         shep + -/e2/-                 .    .
+  sheody        sheoy + -/e1/dy               .    .
+  eodam         eodam + -/e1/-                .    .
+  key : .....t...
+  null: .....r...
+
+f57r.2
+  word          class                         key  null
+  daiir         daiir + -/e-/-                .    .
+  air           air + -/e-/-                  .    .
+  chety         chety + -/e1/y                .    .
+  cheo          cheo + -/e1/-                 .    .
+  ckhy          ckhy + -/e-/y                 .    .
+  chockhy       chockhy + -/e-/y              .    .
+  cheotey       cheoty + -/e1,1/ey            .    .
+  sh            sh + -/e-/-                   .    .
+  kchey         kchy + -/e1/ey                .    .
+  s             s + -/e-/-                    .    .
+  odaiin        odain + -/e-/aiin             .    .
+  shey          shy + -/e1/ey                 i    e
+  key : ...........i
+  null: ...........e
+
+f57r.3
+  word          class                         key  null
+  qokeeody      keoy + qo/e2/dy               .    .
+  cheooky       cheooky + -/e1/y              .    .
+  qokeody       keoy + qo/e1/dy               .    .
+  sheey         shy + -/e2/eey                m    d
+  okeody        keoy + o/e1/dy                .    .
+  cheody        cheoy + -/e1/dy               .    .
+  cheeody       cheoy + -/e2/dy               .    .
+  cheekeody     chekeoy + -/e2,1/dy           .    .
+  key : ...m....
+  null: ...d....
+
+f57r.4
+  word          class                         key  null
+  dchos         dchos + -/e-/-                .    .
+  cheocthy      cheocthy + -/e1/y             .    .
+  cheody        cheoy + -/e1/dy               .    .
+  qoteeody      teoy + qo/e2/dy               .    .
+  octhody       octhoy + -/e-/dy              .    .
+  okeeody       keoy + o/e2/dy                .    .
+  chteody       chteoy + -/e1/dy              .    .
+  cheody        cheoy + -/e1/dy               .    .
+  s             s + -/e-/-                    .    .
+  key : .........
+  null: .........
+
+f57r.5
+  word          class                         key  null
+  qokcho        kcho + qo/e-/-                .    .
+  daiin         dain + -/e-/aiin              e    i
+  cheeodam      cheodam + -/e2/-              .    .
+  key : .e.
+  null: .i.
+
+== key of manuscript | hand 3 12 pages | K48 type drop merge | latin | manuscript
+   manuscript low z 0.07, read False; the null is draw 0 of `line` of the same cell
+
+f66r.54
+  word          class                         key  null
+  qokeeody      qokeedy                       t    o
+  qokeody       qokedy                        s    r
+  qokeody       qokedy                        s    r
+  qokar         qokar                         r    o
+  sheky         sheky                         .    .
+  qokeeody      qokeedy                       t    o
+  okedy         okedy                         u    u
+  kodary        kodary                        .    .
+  key : tssr.tu.
+  null: orro.ou.
+
+f57r.1
+  word          class                         key  null
+  poeeockhey    poeeockhey                    .    .
+  odain         odain                         .    .
+  cheop         cheop                         .    .
+  sheody        shedy                         e    e
+  shocfhey      shocfhey                      .    .
+  dy            dy                            .    .
+  sheep         sheep                         .    .
+  sheody        shedy                         e    e
+  eodam         eodam                         .    .
+  key : ...e...e.
+  null: ...e...e.
+
+f57r.2
+  word          class                         key  null
+  daiir         daiir                         .    .
+  air           air                           .    .
+  chety         chety                         .    .
+  cheo          cheo                          .    .
+  ckhy          ckhy                          .    .
+  chockhy       chockhy                       .    .
+  cheotey       cheotey                       .    .
+  sh            sh                            .    .
+  kchey         kchey                         .    .
+  s             s                             .    .
+  odaiin        odaiin                        .    .
+  shey          shey                          e    e
+  key : ...........e
+  null: ...........e
+
+f57r.3
+  word          class                         key  null
+  qokeeody      qokeedy                       t    o
+  cheooky       cheooky                       .    .
+  qokeody       qokedy                        s    r
+  sheey         sheey                         u    t
+  okeody        okedy                         u    u
+  cheody        chedy                         e    i
+  cheeody       cheedy                        .    .
+  cheekeody     cheekedy                      .    .
+  key : t.suue..
+  null: o.rtui..
+
+f57r.4
+  word          class                         key  null
+  dchos         dchos                         .    .
+  cheocthy      cheocthy                      .    .
+  cheody        chedy                         e    i
+  qoteeody      qoteedy                       .    .
+  octhody       octhody                       .    .
+  okeeody       okeedy                        s    p
+  chteody       chtedy                        .    .
+  cheody        chedy                         e    i
+  s             s                             .    .
+  key : ..e..s.e.
+  null: ..i..p.i.
+
+f57r.5
+  word          class                         key  null
+  qokcho        qokcho                        .    .
+  daiin         daiin                         d    t
+  cheeodam      cheeodam                      .    .
+  key : .d.
+  null: .t.
