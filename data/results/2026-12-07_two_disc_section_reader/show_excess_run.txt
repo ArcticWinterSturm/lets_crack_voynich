@@ -1,0 +1,8 @@
+
+== b row cut: head.row + tail.row r3|4, dial drawn, reach 0: words written at the best turn of their stretch, drawn 62, matched mean 54.4 ==
+more on the drawn wheel: shedy 5 / 0.7, qoky 3 / 0.8, sheor 2 / 0.1, qokal 2 / 0.1, sheo 2 / 0.3, qokar 1 / 0.0, shol 2 / 1.0, shdy 2 / 1.1, dyky 1 / 0.1, lor 1 / 0.1, ar 2 / 1.1, dar 4 / 3.3, dal 5 / 4.3, dkar 1 / 0.3, al 2 / 1.4, ld 1 / 0.4, sheody 2 / 1.5, shky 1 / 0.7, oky 1 / 0.7, dy 3 / 2.9
+more on the matched wheels: dor 1 / 1.9, okal 0 / 0.8, dain 0 / 0.8, ry 0 / 0.8, das 0 / 0.7, sar 0 / 0.7, ol 5 / 5.7, shey 1 / 1.6, dol 0 / 0.6, shor 0 / 0.6, okar 0 / 0.6, keody 0 / 0.5
+
+== b row cut: head.row + tail.row r3|4, dial drawn, reach 1: words written at the best turn of their stretch, drawn 97, matched mean 87.1 ==
+more on the drawn wheel: qokeody 7 / 0.2, shedy 4 / 0.5, qoky 5 / 2.1, qokeeody 3 / 0.1, qokal 2 / 0.1, sheo 2 / 0.3, sheey 1 / 0.1, sheol 4 / 3.1, sheor 1 / 0.1, sheodal 1 / 0.1, shed 1 / 0.1, qoty 1 / 0.2, raiin 1 / 0.4, saiin 1 / 0.6, kal 1 / 0.6, shey 3 / 2.6, key 1 / 0.7, shor 2 / 1.7, kody 1 / 0.7, dol 2 / 1.8
+more on the matched wheels: sheody 1 / 3.6, okeody 0 / 2.0, dain 0 / 1.7, keody 0 / 1.3, daiin 11 / 12.3, okal 0 / 0.9, dair 0 / 0.8, shes 0 / 0.7, okar 0 / 0.7, lor 0 / 0.7, shdy 1 / 1.6, sheod 0 / 0.6

@@ -1,0 +1,57 @@
+
+== b row cut: head.row + tail.row r3|4, dial drawn, reach 0 ==
+stretch f57r.1-5: turn 2 = the dial on `d` of quarter 1 (9.8 deg), writes 3 of 41 words
+  f57r.1: poeeockhey[-] odain[-] cheop[-] sheody[@169;v q4: r1 shkeal + r4 oteeody] shocfhey[-] dy[@170; q2: r1 daiir + r3 y] sheep[-] sheody[@169;v q4: r1 shkeal + r4 oteeody] eodam[-]
+  f57r.2: daiir[-] air[-] chety[-] cheo[-] ckhy[-] chockhy[-] cheotey[-] sh[-] kchey[-] s[-] odaiin[-] shey[-]
+  f57r.3: qokeeody[-] cheooky[-] qokeody[-] sheey[-] okeody[-] cheody[-] cheeody[-] cheekeody[-]
+  f57r.4: dchos[-] cheocthy[-] cheody[-] qoteeody[-] octhody[-] okeeody[-] chteody[-] cheody[-] s[-]
+  f57r.5: qokcho[-] daiin[-] cheeodam[-]
+stretch f57r.6-11: turn 6 = the dial on `k` of quarter 1 (31.3 deg), writes 4 of 46 words
+  f57r.6: tcheodal[-] okam[-] chckhey[-] okchdy[-] doctho[-] opchey[-] dy[s q4: r1 dydas + r4 sheky] kedaiin[-] oforam[-]
+stretch f66r.50-51 rary: turn 12 = the dial on `@170;` of quarter 1 (67.5 deg), writes 1 of 18 words
+  f66r.50: pdaiin[-] oteedy[-] opchedy[-] chap[-] chefchy[-] shddy[-] ypches[-] cholpchd[-] okedals[-]
+  f66r.51: sair[-] shekey[-] qokeedar[-] okal[-] okedy[-] qokeedy[-] qokal[r q4: r1 qokar + r3 deeodal] okedy[-] qokshd[-]
+stretch f66r.52-53 sals: turn 5 = the dial on `x` of quarter 1 (26.2 deg), writes 2 of 19 words
+  f66r.52: ykshedy[-] chady[-] cthdy[-] qokees[-] cheeo[-] okchody[-] chekeey[-] chedy[-] chckhy[-]
+  f66r.53: shdy[y q4: r1 sher + r4 oteeody] qotedy[-] chdy[-] chedy[-] qotedal[-] chcpheor[-] ykady[-] dar[m q2: r1 ddal + r3 dkedar] qotey[-] kolar[-]
+stretch f66r.54-56 qor: turn 8 = the dial on `f` of quarter 1 (40.7 deg), writes 2 of 19 words
+  f66r.54: qokeeody[-] qokeody[-] qokeody[-] qokar[r q4: r1 qokar + r4 teodar] sheky[-] qokeeody[-] okedy[-] kodary[-]
+  f66r.55: ykeeody[-] choekeey[-] okeody[-] chekeody[-] qokeey[-] dyky[@170; q4: r1 dydas + r4 sheky] chctho[-] rotaiin[-]
+
+== b row cut: head.row + tail.row r3|4, dial drawn, reach 1 ==
+stretch f57r.1-5: turn 65 = the dial on `y` of quarter 4 (341.6 deg), writes 6 of 41 words
+  f57r.1: poeeockhey[-] odain[-] cheop[-] sheody[-] shocfhey[-] dy[k q2: r1 ddal + r3 y] sheep[-] sheody[-] eodam[-]
+  f57r.2: daiir[-] air[-] chety[-] cheo[-] ckhy[-] chockhy[-] cheotey[-] sh[-] kchey[-] s[-] odaiin[-] shey[e q4: r1 sher + r3 otey]
+  f57r.3: qokeeody[r q4: r1 qokar + r4 oteeody] cheooky[-] qokeody[v q4: r1 qokar + r4 oteeody] sheey[@172; q4: r1 sher + r3 ofchey] okeody[-] cheody[-] cheeody[-] cheekeody[-]
+  f57r.4: dchos[-] cheocthy[-] cheody[-] qoteeody[-] octhody[-] okeeody[-] chteody[-] cheody[-] s[-]
+  f57r.5: qokcho[-] daiin[m q2: r1 ddal + r3 chedaiin] cheeodam[-]
+stretch f57r.6-11: turn 6 = the dial on `k` of quarter 1 (31.3 deg), writes 5 of 46 words
+  f57r.6: tcheodal[-] okam[-] chckhey[-] okchdy[-] doctho[-] opchey[-] dy[@169;v q1: r1 d + r3 otey] kedaiin[-] oforam[-]
+stretch f66r.50-51 rary: turn 2 = the dial on `d` of quarter 1 (9.8 deg), writes 1 of 18 words
+  f66r.50: pdaiin[-] oteedy[-] opchedy[-] chap[-] chefchy[-] shddy[-] ypches[-] cholpchd[-] okedals[-]
+  f66r.51: sair[-] shekey[-] qokeedar[-] okal[-] okedy[-] qokeedy[-] qokal[r q4: r1 qokar + r3 dal] okedy[-] qokshd[-]
+stretch f66r.52-53 sals: turn 0 = the dial on `o` of quarter 1 (0.0 deg), writes 2 of 19 words
+  f66r.52: ykshedy[-] chady[-] cthdy[-] qokees[-] cheeo[-] okchody[-] chekeey[-] chedy[-] chckhy[-]
+  f66r.53: shdy[@169;v q4: r1 shkeal + r4 oteeody] qotedy[-] chdy[-] chedy[-] qotedal[-] chcpheor[-] ykady[-] dar[s q3: r1 dal + r4 teodar] qotey[-] kolar[-]
+stretch f66r.54-56 qor: turn 65 = the dial on `y` of quarter 4 (341.6 deg), writes 4 of 19 words
+  f66r.54: qokeeody[r q4: r1 qokar + r4 oteeody] qokeody[v q4: r1 qokar + r4 oteeody] qokeody[v q4: r1 qokar + r4 oteeody] qokar[-] sheky[-] qokeeody[r q4: r1 qokar + r4 oteeody] okedy[-] kodary[-]
+  f66r.55: ykeeody[-] choekeey[-] okeody[-] chekeody[-] qokeey[-] dyky[-] chctho[-] rotaiin[-]
+
+== b line cut (I290): head.without + tail.with r3|4, dial v3, reach 0 ==
+stretch f57r.1-5: turn 26 = the dial on `@169;v` of quarter 2 (156.3 deg), writes 2 of 41 words
+  f57r.1: poeeockhey[-] odain[-] cheop[-] sheody[-] shocfhey[-] dy[o q3: r1 dkals + r3 ofchey] sheep[-] sheody[-] eodam[-]
+  f57r.2: daiir[-] air[-] chety[-] cheo[-] ckhy[-] chockhy[-] cheotey[-] sh[-] kchey[-] s[-] odaiin[-] shey[-]
+  f57r.3: qokeeody[-] cheooky[-] qokeody[-] sheey[-] okeody[-] cheody[-] cheeody[-] cheekeody[-]
+  f57r.4: dchos[-] cheocthy[-] cheody[-] qoteeody[-] octhody[-] okeeody[-] chteody[-] cheody[-] s[-]
+  f57r.5: qokcho[-] daiin[o q3: r1 dkals + r4 aiin] cheeodam[-]
+stretch f57r.6-11: turn 2 = the dial on `d` of quarter 1 (25.2 deg), writes 2 of 46 words
+  f57r.6: tcheodal[-] okam[-] chckhey[-] okchdy[-] doctho[-] opchey[-] dy[-] kedaiin[-] oforam[-]
+stretch f66r.50-51 rary: turn 55 = the dial on `v` of quarter 4 (301.5 deg), writes 2 of 18 words
+  f66r.50: pdaiin[-] oteedy[-] opchedy[-] chap[-] chefchy[-] shddy[-] ypches[-] cholpchd[-] okedals[-]
+  f66r.51: sair[-] shekey[-] qokeedar[-] okal[-] okedy[y q3: r1 okeey + r4 oteeody] qokeedy[-] qokal[-] okedy[y q3: r1 okeey + r4 oteeody] qokshd[-]
+stretch f66r.52-53 sals: turn 8 = the dial on `f` of quarter 1 (56.1 deg), writes 1 of 19 words
+  f66r.52: ykshedy[-] chady[-] cthdy[-] qokees[-] cheeo[-] okchody[-] chekeey[-] chedy[-] chckhy[-]
+  f66r.53: shdy[-] qotedy[-] chdy[-] chedy[-] qotedal[-] chcpheor[-] ykady[-] dar[s q4: r1 dydas + r3 kedar] qotey[-] kolar[-]
+stretch f66r.54-56 qor: turn 47 = the dial on `@171;` of quarter 3 (267.0 deg), writes 2 of 19 words
+  f66r.54: qokeeody[-] qokeody[-] qokeody[-] qokar[r q4: r1 qokar + r4 r] sheky[-] qokeeody[-] okedy[-] kodary[-]
+  f66r.55: ykeeody[-] choekeey[-] okeody[-] chekeody[-] qokeey[-] dyky[-] chctho[-] rotaiin[-]
