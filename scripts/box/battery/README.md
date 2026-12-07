@@ -66,3 +66,7 @@ Zvláštní případ klíče mnoho-na-1: slovo je krátký řádek parametrů (k
 - Slovník a řešič jsou jen latina; ostatní jazyky vidí jen test A.
 - d3 nerozlišuje nic (všechny tvary počtů opakování krátkých slov latina má).
 - Nulové rozdání drží složení míst odstavce, takže co nese jen složení (frekvence znaků), nula odečte.
+
+## Číslice z úpravy slova (`edit_digits.py`, od 7. 12. 2026)
+
+Slovo → kmen N4 a úprava (předpona, počet `e`, konec bez `e`), úprava → malá číslice, k číslic sousedních slov → jeden symbol pro `many_to_one` (čtení „kmen je nosič, písmeno je rozložené přes úpravy k slov“). `stem`, `edit` jsou pravidlo N4 ze sondy `2026-12-04_kmen` napsané znovu, aby ho směla importovat úloha v poolu. `balanced_bins` dá hodnoty složky do b košů co nejvyrovnaněji podle četností textu (u počtu `e` jen řezy, které drží pořadí). `views(edits)` postaví deset pohledů (`VIEWS`: k = 2 se 4, 6, 8 stavy jako součin košů složek; k = 3 se třemi koši předpony, počtu `e`, konce a součtem mod 3; k = 4 dvojkově) z úprav jednoho textu; pohled je pak pevná funkce slova. `grouped(segments, k, states, phase)` seskupí číslice úseku (řádek, odstavec, stránka) od fáze po k a vrátí i počet slov, která nic nenesou. Testy `tests/box/battery/test_edit_digits.py`.
