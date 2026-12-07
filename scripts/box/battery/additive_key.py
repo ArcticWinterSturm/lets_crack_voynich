@@ -9,6 +9,8 @@ Score     the same as many_to_one: log2 P(letters) under the padded trigram of a
           homophones, sum n_c log2(n_c / N_letter(c)) over the classes c (distinct rows).
 Key       theta: a value 0..16 per parameter; sigma: the letter (0..16 of box.plaintext.folded17) at every place of
           the row. A parameter has a reach (`spans`): its value is one of -span .. span mod 17; 8 is every value.
+          A parameter may be FIXED (`fixed`: its value, -1 for a searched one): it is given, not searched (the
+          place of a sign on the row of the wheel), no move touches it and no start draws it.
 Alphabet  the order of the alphabet on the row is searched WITH the values (a move = two places swapped). The score
           is a language model over letters, so some order has to be held while the values are searched; and with a
           limited reach the order is part of the hypothesis itself (which letters lie within reach of a stem), which
@@ -164,11 +166,13 @@ class Stream:
     Args:
         chains: Per chain an array (words, parts) of parameter numbers 0..len(spans)-1.
         spans: Per parameter its reach (FREE: every value).
+        fixed: Per parameter its given value, -1 for a searched one; left out, every parameter is searched.
     """
 
-    def __init__(self, chains: list[np.ndarray], spans: np.ndarray) -> None:
+    def __init__(self, chains: list[np.ndarray], spans: np.ndarray, fixed: np.ndarray | None = None) -> None:
         self.spans = np.asarray(spans, dtype=np.int64)
         self.n_params = len(self.spans)
+        self.fixed = np.full(self.n_params, -1, dtype=np.int64) if fixed is None else np.asarray(fixed, dtype=np.int64)
         chains = [np.asarray(chain, dtype=np.int64) for chain in chains if len(chain)]
         self.n_parts = chains[0].shape[1] if chains else 1
         rows = np.concatenate(chains) if chains else np.zeros((0, self.n_parts), dtype=np.int64)
@@ -209,7 +213,7 @@ class Stream:
             "pc": np.array([number for found in classes_of for number in found] + [0]),
             "pw_start": np.cumsum([0, *map(len, windows)]),
             "pw": np.concatenate([*windows, np.zeros(1, dtype=np.int64)]),
-            "span": self.spans,
+            "span": np.where(self.fixed >= 0, -1, self.spans),
         }
         self.arrays = {name: np.ascontiguousarray(found, dtype=np.int32) for name, found in self.arrays.items()}
         self.xlog = np.ascontiguousarray(many_to_one.xlog(np.arange(self.letters + 1, dtype=np.float64)))
@@ -234,11 +238,14 @@ class Stream:
 
     def random_values(self, params: np.ndarray, rng: np.random.Generator) -> np.ndarray:
         spans = self.spans[params]
-        return np.where(spans >= FREE, rng.integers(0, LETTERS, len(params)), rng.integers(-spans, spans + 1) % LETTERS)
+        drawn = np.where(
+            spans >= FREE, rng.integers(0, LETTERS, len(params)), rng.integers(-spans, spans + 1) % LETTERS
+        )
+        return np.where(self.fixed[params] >= 0, self.fixed[params], drawn)
 
     def in_reach(self, key: Key) -> bool:
         value = np.minimum(key.theta, LETTERS - key.theta)
-        return bool((value <= self.spans).all())
+        return bool(np.where(self.fixed >= 0, key.theta == self.fixed, value <= self.spans).all())
 
     def context(self, key: Key, model: folded17.Model) -> tuple[Ctx, dict[str, np.ndarray]]:
         """The C context of a key and the arrays it points into (kept alive by the caller)."""
@@ -286,7 +293,7 @@ class Stream:
         """
         ctx, held = self.context(key, model)
         if frozen is not None:
-            held["span"] = np.ascontiguousarray(np.where(frozen, -1, self.spans), dtype=np.int32)
+            held["span"] = np.ascontiguousarray(np.where(frozen | (self.fixed >= 0), -1, self.spans), dtype=np.int32)
             ctx.span = held["span"].ctypes.data
         expo = np.ascontiguousarray(-np.log2(1.0 - rng.random(many_to_one.EXPO)))
         state = ctypes.c_uint64(int(rng.integers(1, 2**63 - 1)))
@@ -354,12 +361,13 @@ def fitted(stream: Stream, wanted: np.ndarray, rng: np.random.Generator, tries: 
     """
     Stage 2: `keep` keys whose classes carry the wanted letters as far as an additive key can (-1: no wish), each
     the best of `tries` random starts by the number of words that agree (the C core: exact single moves until none
-    gains). Parameters of no wished class stay random.
+    gains). Parameters of no wished class stay random, fixed parameters stay as given.
     """
     wished = np.flatnonzero(wanted >= 0)
     ints = functools.partial(np.ascontiguousarray, dtype=np.int32)
     rows = stream.classes[wished]
     used = np.unique(rows)
+    used = used[stream.fixed[used] < 0]
     of_param = [np.flatnonzero((rows == param).any(1)) for param in used]
     out = []
     for _ in range(keep):

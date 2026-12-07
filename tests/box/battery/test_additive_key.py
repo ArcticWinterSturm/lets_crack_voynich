@@ -143,3 +143,17 @@ def test_frozen_parameters_and_the_alphabet_stay_where_they_are():
     assert (climbed.sigma == key.sigma).all()
     assert (climbed.theta[~frozen] != key.theta[~frozen]).any()
     assert stream.score(climbed, model()) > stream.score(key, model())
+
+
+def test_fixed_parameters_are_given_and_the_rest_comes_back():
+    rng = np.random.default_rng(9)
+    letters = folded17.plain("latin", 2600)
+    rows, key = written(letters, rng)
+    fixed = np.concatenate([key.theta[:STEMS], np.full(SHIFTS, -1)])
+    stream = additive_key.Stream([rows[:2000]], np.full(STEMS + SHIFTS, additive_key.FREE), fixed)
+    start = stream.random_key(rng)
+    assert (start.theta[:STEMS] == key.theta[:STEMS]).all() and stream.in_reach(start)
+    found = additive_key.search(stream, model(), many_to_one.Budget(restarts=2), rng, additive_key.Stages(fits=2000))
+    assert (found.key.theta[:STEMS] == key.theta[:STEMS]).all()
+    read = additive_key.apply(found.key, [rows[2000:]])[0]
+    assert (read == letters[2000:]).mean() > 0.9
