@@ -52,6 +52,15 @@ Nula `words` je slepá k šifře bez stavu, která drží slovo otevřeného tex
 
 Hledání klíče symbol → písmeno, kde víc symbolů (tříd slov, homofonů) smí nést totéž písmeno ze sedmnácti (`box.plaintext.folded17`). Skóre = log₂ P(písmena) trigramem jazyka + kanál homofonů (symbol podle své četnosti mezi symboly písmene); bez kanálu vyhraje klíč, který všechno slije do pár písmen. Hledání má pevný rozpočet (`Budget`: starty, žíhání po jednom tahu, stoupání, kopance) a jádro v C (`many_to_one_native.c` přes `box.native`, po změně zdroje `many_to_one.build()`); `Stream.score` a `Stream.candidates` jsou referenční numpy, proti kterému testy C drží. `apply(key, chains)` přečte jiný úsek nalezeným klíčem, `order_gain` je trigram minus unigram na písmeno (klíč mnoho-na-1 srovná četnosti písmen s jazykem zadarmo, číst se smí jen to, co stojí na dvojicích a výš). Konec je pořád baterie: přečtená písmena jako `Reading` (slovo = jedno místo) do `solve` a `segment`. Zasazená latina s 34 homofony se na 2 000 písmenech vrátí z > 0,9 (`tests/box/battery/test_many_to_one.py`).
 
+## Sčítací klíč (`additive_key.py`, od 7. 12. 2026)
+
+Zvláštní případ klíče mnoho-na-1: slovo je krátký řádek parametrů (kmen a úprava; nebo kmen, předpona, běhy `e`, konec), místo slova na řadě sedmnácti je součet hodnot jeho parametrů mod 17 a písmeno je to, které má abeceda na tom místě. Parametrů je tolik, kolik je kmenů a úprav, ne kolik je tříd slov, takže klíč přečte i dvojici (kmen, úprava), kterou v učení neviděl; slovo s neviděným parametrem vrací `apply` jako −1. Parametr má dosah (`spans`: hodnota −dosah až +dosah, 8 = libovolná).
+
+- Skóre je stejné jako u `many_to_one` (trigram jazyka nad písmeny + kanál homofonů přes třídy = různé řádky parametrů).
+- **Pořadí abecedy na řadě se hledá s hodnotami** (tah = prohození dvou míst). Skóre je jazykový model nad písmeny, takže nějaké pořadí hledání držet musí; s omezeným dosahem je pořadí navíc součást hypotézy (která písmena leží v dosahu kmene) a přeznačení hotového čtení ho nevrátí. Řešič baterie pak sedmnáct písmen hotového čtení přeznačí volně jako po `many_to_one`.
+- **Hledání má tři stupně** (`Stages`): volný klíč `many_to_one` nad všemi třídami, proložení sčítacího klíče na jeho písmena (C, z tisíců startů přesné jednotlivé tahy), stoupání na plném skóre s kopanci. Žíhání sčítacího klíče z náhodného startu zasazený klíč nenajde (tah jedné hodnoty hne stovkami slov, hledání zamrzne ve směsi); test `test_a_planted_key_comes_back_and_reads_pairs_it_never_saw`.
+- Jádro `additive_key_native.c` přes `box.native` (po změně zdroje `additive_key.build()`), `Stream.score` a `agreement` jsou numpy reference pro testy (`tests/box/battery/test_additive_key.py`).
+
 ## Meze
 
 - Slovník a řešič jsou jen latina; ostatní jazyky vidí jen test A.
