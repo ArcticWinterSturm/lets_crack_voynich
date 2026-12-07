@@ -2,14 +2,16 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-846 běhů, 45 obalů rodin; výsledek zapsaný u 536, „nezapsáno“ u 310.
+848 běhů, 45 obalů rodin; výsledek zapsaný u 538, „nezapsáno“ u 310.
 
 ## 2026-12-07
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [anchor_over_words](2026-12-07_anchor_over_words/README.md) | — | ne (B: 19 pohledů, C: 6 pohledů, 12, 6 a 3 strany ruky 2 a ruky 3, latina): žádný z 25 pohledů, které brána poznala, nečte. A nepostaveno: běhy na jedné kotvě nejsou nad zamíchaným řádkem (ruka 2 je pod ním, ruka 3 o 1 až 2 procentní body nad). 41 pohledů nerozhodnuto (plant nepřečten), mezi nimi celé f57r + f66r | — | `workbench/b0/2026-12-07_spoj/spoj_run.py (společné spoj_common.py a spoj_text.py; běhy run_lengths.py, mez entropie ring_entropy.py, ukázka spoj_show.py, díly pro pool spoj_pool.py); komponenty scripts/box/battery/stem_runs.py a scripts/box/wheel/rays.py` |
 | [anchor_shift_reader](2026-12-07_anchor_shift_reader/README.md) | — | ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí | I422 | `workbench/b0/2026-12-07_kotva/anchor_run.py (společné anchor_common.py; ukázka anchor_show.py, strop anchor_ceiling.py, díly pro pool anchor_pool.py); komponenta scripts/box/battery/additive_key.py` |
 | [grouped_edit_reader](2026-12-07_grouped_edit_reader/README.md) | — | ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno) | I421 | `workbench/b0/2026-12-07_skupiny/grouped_run.py (ukázka grouped_show.py, popis grouped_repeats.py); komponenta scripts/box/battery/edit_digits.py; dále box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17` |
+| [section_setting_reader](2026-12-07_section_setting_reader/README.md) | — | ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant nenalezen), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v | I423 | `workbench/b0/2026-12-07_usek/section_run.py (společné section_common.py; ukázka section_show.py, díly pro pool section_pool.py); komponenty scripts/box/battery/section_key.py a scripts/box/control/section_nulls.py` |
 
 ## 2026-12-05
 

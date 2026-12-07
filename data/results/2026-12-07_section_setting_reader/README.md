@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-07_usek/section_run.py (společné section_common
 commit = "viz git log"
 verdikt = "ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant nenalezen), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v"
 vysledek = "rukopis: C i E nad všemi 20 losy všech nul v 0 z 36 buněk, samotné C v 0 z 36. Rukopis C −4,28 až −5,13 a E 0,35 až 0,47 uprostřed svých nul (z −3,2 až +3,4), planty C −3,15 až −3,99 a E 0,55 až 0,82. Čtečka na rukopisu žádné nastavení nedrží: po stránkách dá všem jedno, po odstavcích dá ruce 2 jeden posun v 90 % odstavců a sousední odstavce ho nesdílejí častěji než losované"
-fakta = []
+fakta = ["I423"]
 soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "show_special_sign_place_run.txt", "show_hand2_shift_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev usek_1207), 7. 12. 2026"
