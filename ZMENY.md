@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 7. 12. 2026
+
+- 11:18 · **Baterie počítá z v jednotkách σ nul, ne σ·√2.** Měřítko bylo medián znaménkových párových rozdílů nul, tedy σ·√2, a slabě záleželo na pořadí nul; teď medián absolutních párových rozdílů děleno √2 (Shamosův odhad σ), na pořadí nezávislý. Z ve FAKTA a v README výsledků z dřívějška jsou ve starém měřítku: novému odpovídají asi 1,41× větší. Chyba byla opatrná (falešné „neprošlo“, ne falešné „ano“); volba nejlepšího jazyka se nemění. → `scripts/box/battery/decrypt.py` (`z_against`), `tests/box/battery/test_z_against.py`
+
 ## 5. 12. 2026
 
 - 07:50 · **Jedna pevná záměna tříd slov za písmena dvanáct stran ruky 2 ani ruky 3 nečte, ani když se čte jen část slov.** Čtečka mnoho-na-1 (třída slova → jedno ze 17 písmen, 48 nebo 64 tříd, jeden klíč na úsek): 0 z 11 pohledů, obě ruce v nulách, zasazenou latinu brána poznala 16× ze 16. Bránou prošla jen osa, kde se polovina slov zahazuje; osa bez zahazování a f57r + f66r jsou nerozhodnuté. Síto: proud slov se šibenicí nečte; `qo-`, lavice, `-dy` a slova za `daiin` nerozhodnuto (krátké proudy). Zadání převzaté přes vnější čtenářku, znění neověřeno. → `data/results/2026-12-05_homofon_reader/`, `data/results/2026-12-05_selection_sieve/`, FAKTA I419, I420

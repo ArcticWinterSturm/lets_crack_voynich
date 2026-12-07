@@ -589,11 +589,15 @@ class Measured:
 
 
 def z_against(value: float, nulls: np.ndarray) -> float:
-    """The gain over the nulls' median in units of the spread of the nulls' pairwise differences (MAD)."""
+    """
+    The gain over the nulls' median in units of the nulls' sigma, estimated from the median of their absolute
+    pairwise differences (Shamos): a difference of two draws spreads sigma times sqrt(2), so that is divided out, and
+    the absolute value makes it independent of the order of the nulls.
+    """
     if len(nulls) < 2:
         return float("nan")
-    diffs = np.array([a - b for a, b in itertools.combinations(nulls, 2)])
-    scale = MAD * float(np.median(np.abs(diffs - np.median(diffs))))
+    diffs = np.array([abs(a - b) for a, b in itertools.combinations(nulls, 2)])
+    scale = MAD * float(np.median(diffs)) / np.sqrt(2)
     return (value - float(np.median(nulls))) / scale if scale > 0 else float("nan")
 
 

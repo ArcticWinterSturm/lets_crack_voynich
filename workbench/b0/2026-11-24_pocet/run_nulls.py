@@ -4,7 +4,7 @@ import sys
 import subprocess
 from pathlib import Path
 
-DATA = Path.home() / ".cache/voynich_worktrees/pocet_1124/data"
+DATA = Path(__file__).resolve().parents[3] / "data"
 OUT = DATA / "results/2026-11-24_count_cuts"
 
 
