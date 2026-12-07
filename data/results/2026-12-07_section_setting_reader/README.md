@@ -10,7 +10,7 @@ nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním klí
 kontrola = "sonda síly a brána se zasazeným textem před rukopisem: latina psaná týmž pravidlem včetně přepínání nastavení po úsecích, na tvar rukopisu. Čtečka plant najde ve 48 ze 75 buněk, brána jich pozná 40 ze 43 (bez zkřížených a chybových); posun po řádcích, posun mimo hlavní osu a na 3 stranách, režim M = 4 a skoro celé f57r + f66r + f88v plant nenajdou"
 skript = "workbench/b0/2026-12-07_usek/section_run.py (společné section_common.py; ukázka section_show.py, díly pro pool section_pool.py); komponenty scripts/box/battery/section_key.py a scripts/box/control/section_nulls.py"
 commit = "viz git log"
-verdikt = "ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant nenalezen), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v"
+verdikt = "ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant čtečka nenašla, nebo ho nepřečetla brána: u režimu M = 2 po stránkách a na 6 stranách byl plant nalezen a brána neprošla), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v"
 vysledek = "rukopis: C i E nad všemi 20 losy všech nul v 0 z 36 buněk, samotné C v 0 z 36. Rukopis C −4,28 až −5,13 a E 0,35 až 0,47 uprostřed svých nul (z −3,2 až +3,4), planty C −3,15 až −3,99 a E 0,55 až 0,82. Čtečka na rukopisu žádné nastavení nedrží: po stránkách dá všem jedno, po odstavcích dá ruce 2 jeden posun v 90 % odstavců a sousední odstavce ho nesdílejí častěji než losované"
 fakta = ["I423"]
 soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "show_special_sign_place_run.txt", "show_hand2_shift_run.txt"]
@@ -20,9 +20,9 @@ vyplneno = "stavitelka (větev usek_1207), 7. 12. 2026"
 
 **Odkud zadání.** Linie vnější čtenářky ze 4. 12. 2026 (`remotefox/remotefox_otoceni_a_uprava.md`); RemoteFox k ní 7. 12. večer: „jo, zkus vsechno co chtela zkusit“. Hypotéza je její, ne jeho: význam úpravy není stálý, řídí ho nastavení úseku. Opora: I417, I418 (první odstavec f57r má `-eody` 15 z 15, druhý `-edy`), I290, I371. Navazuje na `2026-12-07_anchor_shift_reader` (I422), kde byl jeden klíč na 12 stran.
 
-**Výsledek:** ne. Žádný z 20 pohledů, jejichž plant brána poznala, na rukopisu nečte: C ani E nestojí nad nulami v žádné z 36 buněk (losů pod textem je medián 9 a 10 z 20), přitom planty téhož tvaru s přepínáním čtečka vrací z 0,54 až 1,00 písmen a nastavení odložených úseků trefí z 0,93 až 1,00. Nastavení, která čtečka na rukopisu dohledá, nejsou nastavení: stejná rozdá i otočeným úsekům.
+**Výsledek:** ne. Žádný z 20 pohledů, jejichž plant brána poznala, na rukopisu nečte: C ani E nestojí nad nulami v žádné z 36 buněk (losů pod textem je medián 9 a 10 z 20), přitom planty téhož tvaru s přepínáním čtečka vrací z 0,54 až 1,00 písmen a nastavení odložených úseků trefí z 0,93 až 1,00 na 12 stranách a z 0,67 až 0,89 u posunu ze znaku na 6 a 3 stranách. Nastavení, která čtečka na rukopisu dohledá, nejsou nastavení: stejná rozdá i otočeným úsekům.
 
-**Meze:** kotva z kola a dosah `near` (volná kotva tu není); kmen N4 a úprava podle `stem_common`; první čtení slova z `box.sources`; jedno semínko na buňku, jeden plant na buňku; posun po řádcích, posun s `whole near`, s kotvou `first` / `last`, na 6 a 3 stranách, režim M = 4 a f57r + f66r + f88v (kromě jednoho pohledu) jsou nerozhodnuté, protože čtečka nenajde ani plant; plant s 5 % chyb najde jen režim M = 2 na ruce 2; baterie je latinská.
+**Meze:** kotva z kola a dosah `near` (volná kotva tu není); kmen N4 a úprava podle `stem_common`; první čtení slova z `box.sources`; jedno semínko na buňku, jeden plant na buňku; posun po řádcích, posun s `whole near`, s kotvou `first` / `last`, na 6 a 3 stranách, režim M = 4 a f57r + f66r + f88v (kromě jednoho pohledu) jsou nerozhodnuté, protože čtečka nenajde ani plant, a režim M = 2 po stránkách a na 6 stranách proto, že nalezený plant nepřečetla brána; plant s 5 % chyb najde jen režim M = 2 na ruce 2; baterie je latinská.
 
 ## Jak se čte
 
@@ -43,7 +43,7 @@ vyplneno = "stavitelka (větev usek_1207), 7. 12. 2026"
 
 ## Sonda síly a brána
 
-`plant.jsonl`, `gate_run.txt`. Sonda = jen text každého plantu (75 buněk); brána = všechny nuly tam, kde se vrátila aspoň polovina písmen (48 buněk, 205 běhů). Písmen zpět = podíl přečtených odložených slov přečtených jako písmeno plantu (ruka 2 / ruka 3).
+`plant.jsonl`, `gate_run.txt`. Sonda = jen text každého plantu (75 buněk); brána = všechny nuly tam, kde se vrátila aspoň polovina písmen (48 buněk, 210 dílů nul: 48 × 4 a 18 dílů `signs`; poznámka v registraci má 205). Písmen zpět = podíl přečtených odložených slov přečtených jako písmeno plantu (ruka 2 / ruka 3).
 
 | nastavení | osa, délka | písmen zpět | nastavení odložených úseků | brána (C i E nad všemi losy) |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ vyplneno = "stavitelka (větev usek_1207), 7. 12. 2026"
 - **5 % chyb:** posun po odstavcích čtečka nenajde (0,08), režim M = 2 jen na ruce 2 (1,00; ruka 3 0,18). Základ je plant bez chyb.
 - **Posun po řádcích** nejde najít ani na plantu: řádek má kolem osmi slov a 17 možností posunu.
 
-> ?? Vedlejší nález o měřidle: zarovnat úseky otáčením četností kotev (`section_key.aligned`, „odtáčeč“) zasazené posuny nenajde, trefí 0,24 a 0,11 slov. Kotvy `tall` stojí jen na devíti místech řady a otočení se chytá na ten vzor míst, ne na posun; na četnostech skutečných míst (kotva + úprava) drží. Věta „rozložení kmenů se mezi odstavci neposouvá“ (`remotefox_otoceni_a_uprava.md`, oddíl 6) stojí na témž otáčení četností kmenů; jestli by posun viděla, tady změřené není.
+> ?? Vedlejší nález o měřidle: zarovnat úseky otáčením četností kotev (`section_key.aligned`, „odtáčeč“) zasazené posuny nenajde, trefí 0,24 a 0,11 slov (ta dvě čísla výpis ve složce nemají). Kotvy `tall` stojí jen na devíti místech řady a otočení se chytá na ten vzor míst, ne na posun; na četnostech skutečných míst (kotva + úprava) drží. Věta „rozložení kmenů se mezi odstavci neposouvá“ (`remotefox_otoceni_a_uprava.md`, oddíl 6) stojí na témž otáčení četností kmenů; jestli by posun viděla, tady změřené není.
 
 ## Registrace
 
@@ -92,7 +92,7 @@ vyplneno = "stavitelka (větev usek_1207), 7. 12. 2026"
 | režim M = 2 po řádcích | −4,55, 11 | −4,71, 5 | 2, 0,55 / 0,52 (0,55); 2, 0,51 / 0,52 (0,56) |
 | režim daný `o` `half`, `any` | | −5,02, 0; −4,96, 8 | dané |
 | posun ze znaku `char`, `anchor` | −4,81, 2; −4,80, 3 | −4,85, 12; −4,94, 1 | 2 a 1; 1 a 1: všem znakům totéž |
-| posun daný místem znaku | −5,14, 1 | −4,94, 13 | dané |
+| posun daný místem znaku | −5,13, 1 | −4,94, 13 | dané |
 | režim ze znaku | −5,00, 2 | −5,11, 0 | dané |
 | f66r + f57r + f88v, posun daný místem znaku | −4,47, 8 (E 0,41, 6) | | dané |
 
