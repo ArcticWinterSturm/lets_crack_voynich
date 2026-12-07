@@ -18,7 +18,7 @@ data_v_gitu = true
 vyplneno = "stavitelka (větev skupiny_1207), 7. 12. 2026"
 ```
 
-**Odkud zadání.** RemoteFox 7. 12. 2026, `remotefox/remotefox_otoceni_a_uprava.md`, oddíl 7: kolo dává nosný kmen, zpráva sedí v úpravě; úprava unese asi 1,8 bitu na slovo (I412), takže písmeno je rozložené přes 2 až 4 sousední slova; čtečka po jednom slově je k tomu slepá (I413). Vnější čtenářka to zkusila sondou mimo repo; její čísla tu nejsou použita, tohle je nezávislá stavba. Navazuje na I419 (stejných 12 + 12 stran, stejné hledání klíče a pravidlo brány).
+**Odkud zadání.** Hypotéza vnější čtenářky, zapsaná v `remotefox/remotefox_otoceni_a_uprava.md`, oddíl 7; není to teze RemoteFoxe, ten 7. 12. 2026 dal slovo ji zkusit („mno, muzeme teda zkusit tohle? a to co psala ona“). Vychází z jeho věty „kolo dává nosný kmen, zpráva sedí v jeho úpravě“ a rozvádí ji: úprava unese asi 1,8 bitu na slovo (I412), takže písmeno je rozložené přes 2 až 4 sousední slova; čtečka po jednom slově je k tomu slepá (I413). Vnější čtenářka to zkusila sondou mimo repo; její čísla tu nejsou použita, tohle je nezávislá stavba. Navazuje na I419 (stejných 12 + 12 stran, stejné hledání klíče a pravidlo brány).
 
 ## Jak se čte
 
