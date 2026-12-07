@@ -45,7 +45,7 @@ Jak moc se plant liší od rukopisu (`profiles_run.txt`; rukopis / plant, 12 str
 
 Plant má méně tříd (vzácné dvojice se losují s vracením) a o 0,2 až 0,3 bitu nižší entropii; s kotvou z kola a úzkým dosahem součty na písmeno nesedí o 7 % slov (klíč některá písmena píše málo).
 
-> ?? Nález o rukopisu, vedlejší: knoflík „prst zůstane na kmeni“ vyšel 0,01 až 0,16. Sousední slova mají stejný kmen N4 jen ve 3,6 % (ruka 2) a 3,1 % (ruka 3), skoro tolik, kolik dají samotné četnosti kmenů. Představa, že písař drží prst na kmeni a mění jen úpravu, na úrovni kmene N4 v těchto dvou úsecích oporu nemá.
+> ?? Nález o rukopisu, vedlejší: knoflík „prst zůstane na kmeni“ vyšel na 12 stranách 0,004 až 0,254 (`profiles_run.txt`). Sousední slova mají stejný kmen N4 jen ve 3,6 % (ruka 2) a 3,1 % (ruka 3); zasazený text s četnostmi kmenů rukopisu má 2,9 až 4,4 % a 2,6 až 4,1 %, tedy stejně. Srovnání se samotnými četnostmi kmenů (zamíchaný text) tu spočítané není. Představa, že písař drží prst na kmeni a mění jen úpravu, na úrovni kmene N4 v těchto dvou úsecích oporu nemá.
 
 ## Sonda síly a brána
 
