@@ -1,14 +1,914 @@
-in2sign . out4arc | none k0 | cell any | quarters free line both | hands 3 | readback amb2 0.098 pass
-in3sign . out2below | word k9 | cell one | quarters hands line input | hands 1 | readback amb2 0.035 pass
-in1sign . out2below | letter k8 | cell one | quarters free line input | hands 3 | readback amb2 0.38 FAIL
-in1sign . out2below | line k9 | cell beak | quarters free line output | hands 1 | readback amb2 0.611 FAIL
-in4sign . out3arc | none k0 | cell beak | quarters inscriptions char input | hands 1+3 | readback amb2 0.317 FAIL
-in3sign . out3arc | word k5 | cell beak | quarters free char input | hands 1+2 | readback amb2 0.0 pass
-in1item . out2above | prevword k9 | cell beak | quarters hands char output | hands 3 | readback amb2 0.611 FAIL
-in1unit . out3spoke | letter k3 | cell beak | quarters hands word both | hands 1 | readback amb2 0.866 FAIL
-in2item . out3below | none k0 | cell beak | quarters free line output | hands 1 | readback amb2 0.877 FAIL
-in4sign . out3arc | prevword k12 | cell one | quarters free line both | hands 1 | readback amb2 0.45 FAIL
-in1sign . out1arc | line k4 | cell beak | quarters hands line input | hands 3 | readback amb2 0.0 pass
-in3item . out4arc | line k3 | cell beak | quarters views char input | hands 1+3 | readback amb2 0.139 FAIL
-in2unit . out1spoke | letter k9 | cell beak | quarters free char both | hands 1 | readback amb2 0.535 FAIL
-in1sign . out1arc | letter k3 | cell one | quarters hands word both | hands 1 | readback amb2 0.546 FAIL
+in3sign . out3below | prevfirst k3 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | letter/w1-k k12 | cell one | quarters views line input | hands 2 | readback amb2 0.016 pass
+in2unit . out2arc | line k12 | cell one | quarters inscriptions line input | hands 3 | readback amb2 0.0 pass
+in3sign . out3below | prevfirst k2 | cell one | quarters views char input | hands 1 | readback amb2 0.0 pass
+in3item . out3spoke | autokey k9 | cell beak | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | prevfirst k14 | cell beak | quarters views line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3below | prevfirst k1 | cell any | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3item . out3spoke | autokey k8 | cell one | quarters hands char input | hands 2 | readback amb2 0.093 pass
+in1sign . out1spoke | prevfirst k13 | cell one | quarters views line input | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | word k10 | cell one | quarters none | hands 2 | readback amb2 0.0 pass
+in3item . out3below | autokey k6 | cell any | quarters none | hands 2 | readback amb2 0.092 pass
+in4sign . out4spoke | word k2 | cell beak | quarters hands word input | hands 1 | readback amb2 0.0 pass
+in3item . out3below | letter/w1-k k2 | cell any | quarters free word input | hands 2 | readback amb2 0.023 pass
+in1sign . out1spoke | prevfirst k12 | cell any | quarters views line input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | letter/w1-k k13 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1-1 k1 | cell any | quarters free word input | hands 3 | readback amb2 0.0 pass
+in1sign . out1arc | prevfirst k13 | cell beak | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | line k4 | cell one | quarters views char input | hands 1 | readback amb2 0.0 pass
+in4unit . out4spoke | letter/w1-1 k4 | cell one | quarters none | hands 2 | readback amb2 0.034 pass
+in1sign . out1arc | prevfirst k12 | cell one | quarters hands word input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | line k3 | cell any | quarters views char input | hands 1+2 | readback amb2 0.0 pass
+in2sign . out2spoke | letter/w1-k k14 | cell one | quarters free line input | hands 3 | readback amb2 0.0 pass
+in1sign . out1arc | prevfirst k11 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | line k4 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in3item . out1arc | letter/w1+1 k4 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.054 pass
+in2sign . out2arc | letter/w1-k k15 | cell any | quarters views word output | hands 1+3 | readback amb2 0.0 pass
+in3sign . out4arc | prevword k13 | cell any | quarters views word input | hands 3 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k15 | cell one | quarters inscriptions char input | hands 3 | readback amb2 0.0 pass
+in1item . out1arc | prevword k15 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in1item . out1arc | prevword k14 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | letter/w1-k k3 | cell one | quarters views word input | hands 2+3 | readback amb2 0.027 pass
+in1sign . out2arc | letter/w1-1 k14 | cell one | quarters hands char output | hands 1+2 | readback amb2 0.0 pass
+in1sign . out2arc | indicator k11 | cell one | quarters views char input | hands 1+2 | readback amb2 0.0 pass
+in1sign . out1arc | letter/w1-1 k15 | cell any | quarters views line input | hands 1+2+3 | readback amb2 0.0 pass
+in3sign . out3below | autokey k10 | cell one | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in3item . out3spoke | autokey k0 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.044 pass
+in4sign . out4arc | autokey k3 | cell beak | quarters free word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k12 | cell beak | quarters none | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | indicator k4 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in4item . out4arc | letter k9 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.04 pass
+in3sign . out3below | autokey k9 | cell any | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in3item . out3spoke | indicator k16 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.084 pass
+in1sign . out1spoke | prevfirst k4 | cell one | quarters views word input | hands 2 | readback amb2 0.0 pass
+in4item . out1arc | letter k0 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.099 pass
+in3item . out1spoke | line k5 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.095 pass
+in2sign . out2arc | prevword k12 | cell beak | quarters hands word both | hands 1 | readback amb2 0.0 pass
+in2item . out2spoke | letter/w1+1 k7 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | autokey k16 | cell one | quarters free line input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1-k k7 | cell beak | quarters hands word input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | word k0 | cell one | quarters free word input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | letter/w1-k k3 | cell any | quarters views line input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | letter/w1-k k7 | cell one | quarters views char output | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1-1 k9 | cell beak | quarters inscriptions line both | hands 2 | readback amb2 0.0 pass
+in4item . out3arc | line k0 | cell beak | quarters none | hands 1 | readback amb2 0.03 pass
+in3item . out4above | letter k12 | cell beak | quarters hands char input | hands 1 | readback amb2 0.021 pass
+in1sign . out1below | letter/w1-k k13 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4item . out4spoke | letter/w1-1 k11 | cell any | quarters hands line input | hands 2 | readback amb2 0.051 pass
+in3item . out4arc | letter/w1+1 k1 | cell beak | quarters free word input | hands 2 | readback amb2 0.064 pass
+in1item . out1spoke | prevword k5 | cell any | quarters free char input | hands 2 | readback amb2 0.048 pass
+in4item . out4spoke | letter k2 | cell beak | quarters hands char input | hands 2 | readback amb2 0.046 pass
+in3sign . out3arc | word k0 | cell beak | quarters views char input | hands 1+2+3 | readback amb2 0.0 pass
+in1item . out1arc | letter/w1-k k3 | cell any | quarters views word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | letter/w1-k k11 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3item . out1arc | prevfirst k9 | cell beak | quarters none | hands 1+2 | readback amb2 0.014 pass
+in3sign . out3arc | line k15 | cell any | quarters views char input | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | letter/w1+1 k2 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in4item . out3below | indicator k0 | cell one | quarters free word input | hands 2 | readback amb2 0.072 pass
+in4item . out4above | letter/w1-k k15 | cell one | quarters views line input | hands 2 | readback amb2 0.069 pass
+in1sign . out1spoke | autokey k13 | cell beak | quarters views char input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | word k12 | cell beak | quarters inscriptions char output | hands 2 | readback amb2 0.0 pass
+in4item . out4above | letter/w1-k k14 | cell any | quarters views line input | hands 2 | readback amb2 0.085 pass
+in3sign . out4arc | letter/w1+k k10 | cell beak | quarters views word input | hands 1 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k16 | cell one | quarters views line input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | indicator k9 | cell any | quarters free char input | hands 1 | readback amb2 0.0 pass
+in4item . out4above | prevword k16 | cell one | quarters views char input | hands 2 | readback amb2 0.072 pass
+in1item . out1spoke | letter/w1+k k10 | cell one | quarters free word input | hands 1 | readback amb2 0.072 pass
+in3sign . out3spoke | line k9 | cell beak | quarters free char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1-1 k2 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | autokey k12 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in4item . out4spoke | letter/w1-1 k4 | cell beak | quarters hands word input | hands 2 | readback amb2 0.06 pass
+in1item . out1spoke | letter k15 | cell beak | quarters views line input | hands 1 | readback amb2 0.0 pass
+in4item . out4arc | word k13 | cell beak | quarters free line input | hands 2 | readback amb2 0.05 pass
+in3sign . out3spoke | line k8 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1-1 k1 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | letter k14 | cell beak | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+1 k10 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevword k8 | cell beak | quarters free line both | hands 1+2 | readback amb2 0.0 pass
+in1sign . out1arc | letter k5 | cell one | quarters views char input | hands 1 | readback amb2 0.0 pass
+in4item . out4spoke | letter/w1-1 k3 | cell one | quarters hands word input | hands 2 | readback amb2 0.056 pass
+in2unit . out2spoke | autokey k11 | cell any | quarters hands line input | hands 3 | readback amb2 0.06 pass
+in3sign . out3spoke | line k7 | cell any | quarters free char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | word k8 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in4item . out3below | letter/w1-k k8 | cell beak | quarters free line input | hands 1 | readback amb2 0.092 pass
+in3item . out4above | letter/w1-1 k12 | cell any | quarters hands word input | hands 2 | readback amb2 0.094 pass
+in1sign . out1arc | autokey k10 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | prevfirst k15 | cell any | quarters views word input | hands 1+2 | readback amb2 0.0 pass
+in4item . out4spoke | word k10 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.056 pass
+in2unit . out2arc | autokey k11 | cell one | quarters inscriptions word input | hands 3 | readback amb2 0.0 pass
+in3sign . out2below | letter/w1-1 k15 | cell beak | quarters hands line input | hands 2 | readback amb2 0.025 pass
+in3item . out4arc | prevfirst k6 | cell any | quarters free char input | hands 2+3 | readback amb2 0.0 pass
+in4item . out4spoke | word k8 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.088 pass
+in1item . out1arc | prevfirst k0 | cell beak | quarters free word input | hands 2 | readback amb2 0.0 pass
+in3item . out1arc | letter k14 | cell one | quarters hands char input | hands 3 | readback amb2 0.055 pass
+in3item . out3spoke | letter/w1-k k13 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.036 pass
+in4item . out4above | letter/w1-k k6 | cell one | quarters views word input | hands 2 | readback amb2 0.093 pass
+in2unit . out2spoke | autokey k6 | cell one | quarters hands word output | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | autokey k3 | cell one | quarters hands line input | hands 3 | readback amb2 0.0 pass
+in4item . out4above | prevword k8 | cell beak | quarters hands line input | hands 1+2 | readback amb2 0.075 pass
+in1item . out1spoke | letter/w1+k k2 | cell beak | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k8 | cell one | quarters free word input | hands 2 | readback amb2 0.0 pass
+in4item . out3arc | autokey k9 | cell quarter | quarters none | hands 2 | readback amb2 0.081 pass
+in2item . out2spoke | prevfirst k5 | cell one | quarters free word both | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | autokey k2 | cell any | quarters hands line input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k7 | cell any | quarters free word input | hands 2 | readback amb2 0.0 pass
+in2unit . out2spoke | autokey k4 | cell beak | quarters hands word input | hands 1 | readback amb2 0.059 pass
+in1sign . out2arc | word k0 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | autokey k3 | cell beak | quarters inscriptions word input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out3arc | prevfirst k8 | cell beak | quarters views char input | hands 1+2 | readback amb2 0.0 pass
+in4item . out4arc | word k4 | cell beak | quarters free word input | hands 2 | readback amb2 0.066 pass
+in1sign . out2arc | letter/w1+1 k8 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | prevfirst k7 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | letter k5 | cell one | quarters views word input | hands 1 | readback amb2 0.0 pass
+in2sign . out2spoke | letter/w1-1 k16 | cell one | quarters views line input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | word k1 | cell beak | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k3 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | autokey k15 | cell one | quarters free word input | hands 1+3 | readback amb2 0.045 pass
+in4item . out1arc | line k13 | cell beak | quarters none | hands 2 | readback amb2 0.097 pass
+in3sign . out3arc | page k0 | cell beak | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in3item . out3arc | letter/w1-k k8 | cell one | quarters free word input | hands 2 | readback amb2 0.017 pass
+in2sign . out2spoke | letter k6 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | line k14 | cell one | quarters free line output | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | prevfirst k1 | cell any | quarters free word output | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | prevword k11 | cell beak | quarters free line input | hands 1+2+3 | readback amb2 0.0 pass
+in3sign . out4arc | letter k3 | cell any | quarters hands word input | hands 1+2 | readback amb2 0.0 pass
+in1item . out1arc | letter k5 | cell beak | quarters hands char input | hands 1 | readback amb2 0.0 pass
+in3item . out3arc | prevword k10 | cell beak | quarters views line input | hands 2 | readback amb2 0.002 pass
+in4sign . out4arc | letter/w1-k k9 | cell beak | quarters free char input | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k15 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in3item . out3spoke | letter/w1-k k5 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.07 pass
+in3item . out3arc | prevword k9 | cell one | quarters views line input | hands 2 | readback amb2 0.035 pass
+in3sign . out2below | letter/w1-1 k5 | cell one | quarters hands word input | hands 2 | readback amb2 0.033 pass
+in4sign . out4spoke | prevword k9 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1+1 k3 | cell one | quarters inscriptions char output | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | indicator k0 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1item . out1arc | autokey k16 | cell one | quarters free word input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k8 | cell beak | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in4item . out3arc | letter/w1+k k2 | cell beak | quarters views char input | hands 2+3 | readback amb2 0.087 pass
+in4sign . out4arc | letter/w1-k k7 | cell any | quarters free char input | hands 3 | readback amb2 0.0 pass
+in4sign . out4arc | prevword k10 | cell beak | quarters views word input | hands 1 | readback amb2 0.0 pass
+in1sign . out1below | letter/w1+k k4 | cell beak | quarters free line input | hands 1+2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1+1 k2 | cell any | quarters inscriptions char output | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | prevword k16 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1-k k5 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | prevword k9 | cell one | quarters views word input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out2below | word k11 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.031 pass
+in4item . out4arc | letter/w1+1 k5 | cell beak | quarters free line input | hands 2 | readback amb2 0.01 pass
+in3sign . out3spoke | autokey k16 | cell one | quarters free char input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | letter/w1-1 k7 | cell beak | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | letter/w1-1 k7 | cell one | quarters views line input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | prevfirst k16 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in2sign . out2spoke | prevfirst k0 | cell beak | quarters inscriptions char output | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | letter/w1-k k2 | cell any | quarters hands word both | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | letter/w1-1 k6 | cell any | quarters views line input | hands 1 | readback amb2 0.0 pass
+in1sign . out1below | letter k7 | cell one | quarters free char input | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | word k14 | cell beak | quarters views char input | hands 2 | readback amb2 0.091 pass
+in1item . out1spoke | word k13 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in2sign . out2spoke | letter/w1-1 k7 | cell one | quarters views word input | hands 1 | readback amb2 0.0 pass
+in1item . out1arc | letter/w1-1 k6 | cell one | quarters hands word input | hands 2+3 | readback amb2 0.061 pass
+in1item . out1spoke | word k12 | cell any | quarters views char input | hands 2 | readback amb2 0.065 pass
+in2sign . out2arc | letter/w1-1 k8 | cell any | quarters hands char output | hands 2 | readback amb2 0.0 pass
+in3item . out3spoke | prevword k0 | cell any | quarters free line input | hands 2 | readback amb2 0.059 pass
+in2sign . out2arc | word k16 | cell beak | quarters inscriptions word output | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | indicator k8 | cell quarter | quarters none | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | prevword k2 | cell beak | quarters free word input | hands 3 | readback amb2 0.0 pass
+in2unit . out2arc | indicator k9 | cell beak | quarters free line output | hands 2 | readback amb2 0.028 pass
+in3sign . out3arc | letter/w1-k k6 | cell beak | quarters inscriptions char input | hands 1+2 | readback amb2 0.0 pass
+in1sign . out2arc | prevfirst k12 | cell one | quarters none | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | line k3 | cell beak | quarters free word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | prevword k0 | cell any | quarters free word input | hands 1+2+3 | readback amb2 0.0 pass
+in2sign . out4arc | none k0 | cell any | quarters free line both | hands 2 | readback amb2 0.071 pass
+in1item . out1arc | word k11 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.063 pass
+in1sign . out2arc | prevfirst k9 | cell beak | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | word k13 | cell beak | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in2item . out2spoke | autokey k6 | cell any | quarters free char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | prevfirst k8 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k7 | cell beak | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | prevfirst k7 | cell any | quarters free line both | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter k16 | cell any | quarters views char input | hands 2 | readback amb2 0.0 pass
+in4item . out4above | letter k6 | cell one | quarters hands char input | hands 2 | readback amb2 0.065 pass
+in1sign . out1below | letter/w1-1 k8 | cell any | quarters free word input | hands 1 | readback amb2 0.0 pass
+in3item . out3spoke | letter/w1+k k6 | cell one | quarters none | hands 2 | readback amb2 0.074 pass
+in1sign . out2arc | prevfirst k6 | cell beak | quarters free line output | hands 2 | readback amb2 0.0 pass
+in4item . out4arc | prevfirst k10 | cell any | quarters free word input | hands 3 | readback amb2 0.075 pass
+in4item . out4spoke | prevfirst k9 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.015 pass
+in3sign . out3arc | autokey k7 | cell beak | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | word k15 | cell one | quarters views line input | hands 1+2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k9 | cell beak | quarters free line input | hands 3 | readback amb2 0.0 pass
+in4item . out4spoke | prevfirst k8 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.071 pass
+in4item . out1arc | prevfirst k3 | cell one | quarters none | hands 1 | readback amb2 0.09 pass
+in3sign . out3arc | autokey k6 | cell one | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | autokey k5 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | prevfirst k3 | cell beak | quarters free line input | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | autokey k0 | cell any | quarters views line output | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k12 | cell one | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in4sign . out4spoke | letter k9 | cell one | quarters free char input | hands 2+3 | readback amb2 0.0 pass
+in2unit . out2spoke | letter/w1-k k12 | cell one | quarters hands char output | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | autokey k7 | cell beak | quarters free char input | hands 1+2 | readback amb2 0.028 pass
+in2item . out2spoke | prevword k4 | cell one | quarters inscriptions line both | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | line k16 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | letter/w1-k k5 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k4 | cell one | quarters views word input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out3below | letter k16 | cell one | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in4item . out4above | letter/w1-1 k8 | cell one | quarters hands word input | hands 2 | readback amb2 0.068 pass
+in3sign . out2below | letter/w1+1 k2 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.022 pass
+in3sign . out2below | line k11 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.036 pass
+in4item . out3arc | letter/w1-k k13 | cell beak | quarters free line input | hands 2 | readback amb2 0.084 pass
+in1sign . out2arc | autokey k16 | cell one | quarters free word both | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3below | letter k15 | cell any | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | prevword k10 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | letter/w1+1 k16 | cell one | quarters free char input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | letter/w1+1 k5 | cell beak | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in3sign . out1spoke | prevfirst k12 | cell one | quarters free char input | hands 2 | readback amb2 0.087 pass
+in1sign . out1spoke | prevword k9 | cell any | quarters inscriptions line input | hands 3 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k6 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in4item . out4above | word k14 | cell one | quarters inscriptions line input | hands 1+2 | readback amb2 0.068 pass
+in3sign . out2below | line k9 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.025 pass
+in1sign . out1arc | letter/w1-k k7 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in4item . out4arc | prevfirst k1 | cell any | quarters free char input | hands 1+2 | readback amb2 0.008 pass
+in4item . out4spoke | prevfirst k0 | cell beak | quarters inscriptions char input | hands 1 | readback amb2 0.094 pass
+in4item . out1arc | autokey k11 | cell beak | quarters free line input | hands 2 | readback amb2 0.089 pass
+in1item . out1spoke | line k13 | cell beak | quarters hands word input | hands 2 | readback amb2 0.055 pass
+in3item . out3spoke | letter/w1-1 k10 | cell any | quarters free line input | hands 2 | readback amb2 0.067 pass
+in1sign . out1arc | letter/w1-k k6 | cell quarter | quarters none | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1-1 k12 | cell beak | quarters free word input | hands 1 | readback amb2 0.0 pass
+in3item . out3below | line k0 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | line k12 | cell one | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1-1 k11 | cell one | quarters free word input | hands 2 | readback amb2 0.0 pass
+in3item . out1spoke | prevword k14 | cell one | quarters free line input | hands 2 | readback amb2 0.095 pass
+in1sign . out1spoke | letter/w1-1 k8 | cell one | quarters free line input | hands 2 | readback amb2 0.0 pass
+in4item . out3below | letter/w1+1 k16 | cell one | quarters views word input | hands 2 | readback amb2 0.036 pass
+in4sign . out4spoke | letter k1 | cell beak | quarters views line input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k13 | cell beak | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2sign . out2spoke | line k12 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k11 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3item . out4above | prevfirst k6 | cell beak | quarters none | hands 2 | readback amb2 0.1 pass
+in1sign . out1arc | prevword k5 | cell beak | quarters free word input | hands 1 | readback amb2 0.0 pass
+in4item . out4spoke | autokey k13 | cell beak | quarters none | hands 2 | readback amb2 0.1 pass
+in2unit . out2spoke | prevword k6 | cell any | quarters inscriptions char both | hands 1 | readback amb2 0.036 pass
+in3sign . out3below | letter/w1+k k2 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k14 | cell one | quarters hands char input | hands 1 | readback amb2 0.0 pass
+in2item . out2arc | indicator k8 | cell one | quarters hands char output | hands 1 | readback amb2 0.0 pass
+in2unit . out2arc | letter/w1-k k3 | cell one | quarters free line input | hands 2 | readback amb2 0.0 pass
+in1item . out1arc | line k10 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | autokey k8 | cell beak | quarters free char both | hands 2 | readback amb2 0.0 pass
+in3item . out1spoke | letter/w1+k k2 | cell one | quarters views line input | hands 1 | readback amb2 0.082 pass
+in1item . out1spoke | autokey k12 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.003 pass
+in1sign . out1spoke | prevword k1 | cell one | quarters inscriptions word input | hands 2+3 | readback amb2 0.0 pass
+in3item . out1spoke | letter/w1-k k7 | cell quarter | quarters none | hands 2 | readback amb2 0.092 pass
+in3sign . out4arc | prevfirst k12 | cell beak | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | word k15 | cell any | quarters hands word input | hands 2+3 | readback amb2 0.0 pass
+in1item . out1spoke | prevfirst k12 | cell one | quarters hands line input | hands 1 | readback amb2 0.075 pass
+in1item . out1arc | line k7 | cell one | quarters none | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | letter k3 | cell beak | quarters free line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | none k0 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | line k14 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | prevfirst k10 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in3sign . out1arc | prevfirst k3 | cell beak | quarters hands word input | hands 2 | readback amb2 0.071 pass
+in3sign . out4arc | line k3 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in3item . out4arc | letter/w1-k k12 | cell one | quarters views char input | hands 1+2 | readback amb2 0.099 pass
+in1sign . out1arc | letter/w1+k k9 | cell beak | quarters free line input | hands 1 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1-1 k2 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3item . out4arc | prevword k14 | cell beak | quarters hands word input | hands 1+3 | readback amb2 0.058 pass
+in3item . out1spoke | prevword k5 | cell one | quarters free word input | hands 2 | readback amb2 0.091 pass
+in3sign . out3below | letter/w1-1 k10 | cell beak | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | autokey k2 | cell beak | quarters free char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1-1 k1 | cell any | quarters free char input | hands 3 | readback amb2 0.0 pass
+in4sign . out4spoke | word k9 | cell beak | quarters views word input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out2below | autokey k5 | cell any | quarters free char input | hands 1+2+3 | readback amb2 0.017 pass
+in3item . out3arc | word k8 | cell beak | quarters hands word input | hands 2 | readback amb2 0.062 pass
+in1sign . out1spoke | letter/w1+k k6 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k2 | cell beak | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | word k8 | cell one | quarters views word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1-k k14 | cell beak | quarters views word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k8 | cell any | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | autokey k0 | cell any | quarters free char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k1 | cell one | quarters hands line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out2below | prevfirst k1 | cell one | quarters inscriptions char input | hands 1+3 | readback amb2 0.006 pass
+in3item . out4above | autokey k12 | cell one | quarters free line input | hands 2 | readback amb2 0.092 pass
+in2unit . out2arc | letter/w1+k k8 | cell one | quarters free word input | hands 1 | readback amb2 0.0 pass
+in4item . out4spoke | autokey k2 | cell one | quarters free line input | hands 2 | readback amb2 0.007 pass
+in3sign . out3below | letter/w1-1 k7 | cell quarter | quarters none | hands 1+2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k4 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in4sign . out4arc | word k8 | cell beak | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in3sign . out4arc | none k0 | cell one | quarters none | hands 3 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1-k k12 | cell any | quarters views word input | hands 1 | readback amb2 0.0 pass
+in2unit . out2arc | letter/w1+k k7 | cell any | quarters free word input | hands 1 | readback amb2 0.057 pass
+in1sign . out1below | prevfirst k15 | cell beak | quarters views word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k15 | cell beak | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | indicator k15 | cell one | quarters views line both | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k1 | cell beak | quarters free word output | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | autokey k16 | cell quarter | quarters none | hands 2 | readback amb2 0.03 pass
+in3sign . out1spoke | autokey k12 | cell beak | quarters views word input | hands 2 | readback amb2 0.084 pass
+in3sign . out3arc | letter/w1-k k3 | cell quarter | quarters none | hands 2 | readback amb2 0.0 pass
+in2unit . out2spoke | letter/w1-1 k9 | cell beak | quarters free word input | hands 2 | readback amb2 0.086 pass
+in1sign . out1spoke | letter k9 | cell one | quarters inscriptions char input | hands 1+2 | readback amb2 0.0 pass
+in3item . out3spoke | letter/w1+1 k10 | cell beak | quarters free char input | hands 2 | readback amb2 0.072 pass
+in3sign . out4arc | prevfirst k3 | cell beak | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3arc | letter/w1-k k12 | cell one | quarters hands char input | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | autokey k14 | cell one | quarters none | hands 1 | readback amb2 0.028 pass
+in4item . out4arc | autokey k0 | cell any | quarters views word input | hands 1+2 | readback amb2 0.071 pass
+in1item . out2above | letter/w1-k k8 | cell beak | quarters hands word input | hands 2 | readback amb2 0.097 pass
+in1sign . out1spoke | word k14 | cell one | quarters free char input | hands 2 | readback amb2 0.0 pass
+in2unit . out2spoke | word k16 | cell any | quarters views line output | hands 2 | readback amb2 0.053 pass
+in4sign . out4spoke | letter/w1+1 k1 | cell any | quarters hands line input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out4arc | autokey k8 | cell beak | quarters free word input | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | line k12 | cell any | quarters none | hands 2 | readback amb2 0.0 pass
+in4item . out4above | line k1 | cell one | quarters free char input | hands 1+2 | readback amb2 0.055 pass
+in2unit . out2spoke | letter/w1-1 k7 | cell any | quarters free word input | hands 2 | readback amb2 0.06 pass
+in2item . out2spoke | letter/w1+k k10 | cell any | quarters hands word input | hands 1 | readback amb2 0.0 pass
+in3sign . out4arc | autokey k7 | cell one | quarters free word input | hands 1 | readback amb2 0.0 pass
+in2item . out2spoke | letter k16 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | word k14 | cell beak | quarters hands line input | hands 1+2 | readback amb2 0.0 pass
+in2unit . out2arc | letter/w1-1 k8 | cell beak | quarters views char input | hands 1 | readback amb2 0.023 pass
+in2unit . out2spoke | letter/w1-1 k6 | cell beak | quarters free char both | hands 2 | readback amb2 0.077 pass
+in1sign . out2arc | letter/w1-k k15 | cell one | quarters views char both | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+1 k1 | cell one | quarters inscriptions word input | hands 1+2 | readback amb2 0.0 pass
+in4sign . out4spoke | line k8 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in4sign . out1spoke | line k1 | cell beak | quarters hands line input | hands 2 | readback amb2 0.097 pass
+in3sign . out3spoke | letter/w1+k k11 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | letter/w1-1 k7 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in3item . out1arc | letter k5 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.064 pass
+in2item . out2arc | letter/w1+k k10 | cell one | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | prevfirst k16 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+k k10 | cell any | quarters hands char input | hands 1+2 | readback amb2 0.0 pass
+in2unit . out2arc | letter/w1-1 k6 | cell any | quarters views char input | hands 2 | readback amb2 0.039 pass
+in3sign . out3arc | prevword k0 | cell any | quarters free word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k16 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in3item . out4arc | letter k11 | cell beak | quarters none | hands 2 | readback amb2 0.034 pass
+in1sign . out2arc | letter/w1-k k13 | cell beak | quarters views char output | hands 2 | readback amb2 0.0 pass
+in1item . out1spoke | autokey k5 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.019 pass
+in1sign . out1spoke | letter/w1+k k2 | cell any | quarters none | hands 1+2+3 | readback amb2 0.0 pass
+in4sign . out4spoke | letter/w1+1 k12 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in4item . out4above | letter/w1+1 k4 | cell one | quarters none | hands 2 | readback amb2 0.099 pass
+in3sign . out2below | autokey k14 | cell any | quarters free word input | hands 1 | readback amb2 0.038 pass
+in1sign . out2arc | letter/w1-k k12 | cell one | quarters views char output | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | prevword k15 | cell any | quarters hands word both | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | autokey k14 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1-k k11 | cell any | quarters views char output | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+1 k3 | cell any | quarters views line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3below | line k12 | cell beak | quarters views char input | hands 1 | readback amb2 0.0 pass
+in3item . out1spoke | letter/w1-1 k8 | cell one | quarters views word input | hands 2 | readback amb2 0.098 pass
+in3item . out3spoke | prevfirst k8 | cell any | quarters hands line input | hands 1 | readback amb2 0.075 pass
+in1sign . out2arc | prevword k13 | cell one | quarters hands word output | hands 2 | readback amb2 0.0 pass
+in3item . out3spoke | line k0 | cell one | quarters hands char input | hands 2 | readback amb2 0.017 pass
+in1sign . out1below | line k6 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | prevfirst k9 | cell one | quarters hands word input | hands 2+3 | readback amb2 0.0 pass
+in4sign . out4arc | line k3 | cell one | quarters free line input | hands 1+2 | readback amb2 0.0 pass
+in1sign . out1arc | letter/w1+1 k14 | cell one | quarters views char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | line k2 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | letter/w1+k k5 | cell one | quarters free line input | hands 1 | readback amb2 0.0 pass
+in1item . out1arc | autokey k1 | cell one | quarters views line output | hands 1+2 | readback amb2 0.091 pass
+in1sign . out2arc | prevword k10 | cell one | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | prevfirst k9 | cell beak | quarters inscriptions char input | hands 1 | readback amb2 0.0 pass
+in2item . out2arc | letter k8 | cell any | quarters free word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4spoke | line k0 | cell one | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in3sign . out3arc | letter/w1+k k4 | cell any | quarters free line input | hands 1 | readback amb2 0.0 pass
+in2sign . out2arc | autokey k2 | cell beak | quarters views word output | hands 1 | readback amb2 0.0 pass
+in4item . out4arc | letter/w1-k k10 | cell beak | quarters hands word input | hands 2 | readback amb2 0.025 pass
+in3sign . out3spoke | letter/w1+k k2 | cell one | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in2sign . out2arc | prevfirst k6 | cell beak | quarters free char both | hands 1 | readback amb2 0.0 pass
+in4item . out4spoke | prevword k11 | cell one | quarters views char input | hands 2 | readback amb2 0.084 pass
+in3sign . out3arc | letter k9 | cell one | quarters free char input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | word k6 | cell any | quarters hands char output | hands 1 | readback amb2 0.063 pass
+in2unit . out2spoke | word k4 | cell any | quarters views word input | hands 1 | readback amb2 0.098 pass
+in1sign . out2arc | prevword k8 | cell beak | quarters hands char both | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | word k3 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | autokey k7 | cell beak | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in3sign . out3arc | letter k8 | cell any | quarters free char input | hands 1 | readback amb2 0.0 pass
+in4item . out3arc | letter/w1+1 k15 | cell beak | quarters hands word input | hands 2+3 | readback amb2 0.033 pass
+in3sign . out3below | prevfirst k12 | cell beak | quarters views word input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | prevword k7 | cell one | quarters hands char both | hands 1 | readback amb2 0.0 pass
+in4sign . out4arc | prevfirst k6 | cell quarter | quarters none | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k6 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | indicator k6 | cell beak | quarters views word input | hands 2 | readback amb2 0.033 pass
+in2unit . out2arc | letter/w1+1 k11 | cell one | quarters hands word both | hands 3 | readback amb2 0.0 pass
+in1sign . out1below | autokey k5 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in4item . out4arc | prevword k10 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.095 pass
+in1sign . out1spoke | letter k6 | cell one | quarters free word input | hands 1 | readback amb2 0.0 pass
+in3item . out3spoke | prevfirst k0 | cell one | quarters hands word input | hands 2 | readback amb2 0.025 pass
+in2sign . out2arc | indicator k15 | cell one | quarters views word input | hands 2 | readback amb2 0.0 pass
+in4item . out3arc | word k5 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.059 pass
+in3sign . out3below | line k3 | cell beak | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in3item . out3below | letter/w1-k k12 | cell one | quarters free line input | hands 2+3 | readback amb2 0.037 pass
+in2item . out2spoke | letter/w1-1 k11 | cell one | quarters inscriptions line output | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | prevfirst k4 | cell one | quarters none | hands 2 | readback amb2 0.0 pass
+in4item . out4above | autokey k10 | cell beak | quarters free char input | hands 1+2 | readback amb2 0.058 pass
+in1sign . out2arc | letter/w1+k k15 | cell beak | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in3item . out3below | letter/w1-k k11 | cell any | quarters free line input | hands 2 | readback amb2 0.042 pass
+in2item . out2arc | letter/w1-1 k11 | cell one | quarters free line input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | line k14 | cell beak | quarters views word input | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1+k k14 | cell one | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in1sign . out1arc | letter/w1+1 k6 | cell beak | quarters hands line input | hands 1+2 | readback amb2 0.0 pass
+in4sign . out4spoke | prevfirst k0 | cell one | quarters hands char input | hands 1 | readback amb2 0.0 pass
+in1sign . out1spoke | line k13 | cell one | quarters views word input | hands 1+3 | readback amb2 0.0 pass
+in3item . out4arc | letter/w1-1 k6 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1+k k13 | cell any | quarters hands line input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | line k12 | cell any | quarters views word input | hands 1+2+3 | readback amb2 0.0 pass
+in2unit . out2arc | line k16 | cell beak | quarters inscriptions line output | hands 3 | readback amb2 0.048 pass
+in3item . out3arc | autokey k15 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.008 pass
+in4item . out4spoke | letter/w1+k k14 | cell any | quarters views word input | hands 2 | readback amb2 0.06 pass
+in3sign . out3spoke | letter/w1-1 k9 | cell beak | quarters inscriptions word input | hands 1+2 | readback amb2 0.0 pass
+in3item . out1arc | word k5 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.08 pass
+in1sign . out2arc | prevword k0 | cell any | quarters hands char input | hands 1 | readback amb2 0.0 pass
+in1item . out2arc | prevfirst k12 | cell one | quarters views word input | hands 2 | readback amb2 0.063 pass
+in1sign . out1arc | line k12 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in4item . out4arc | letter/w1+k k15 | cell beak | quarters hands char input | hands 1 | readback amb2 0.055 pass
+in3sign . out3spoke | letter/w1-1 k8 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in2item . out2spoke | word k13 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in1item . out1arc | indicator k6 | cell one | quarters views word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2spoke | prevfirst k4 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in1sign . out1arc | letter/w1-1 k16 | cell one | quarters views line input | hands 2+3 | readback amb2 0.0 pass
+in3sign . out3spoke | none k0 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | page k0 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | line k0 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k0 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k1 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k2 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k3 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k4 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k5 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k6 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k7 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k8 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k9 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k10 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k11 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k12 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k13 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k14 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k15 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | autokey k16 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k0 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k1 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k2 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k3 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k4 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k5 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k6 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k7 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k8 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k9 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k10 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k11 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k12 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k13 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k14 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k15 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevfirst k16 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k1 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k2 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k3 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k4 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k5 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k6 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k7 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k8 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k9 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k10 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k12 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter/w1+1 k13 | cell one | quarters none | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k8 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k9 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k10 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k11 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k12 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k13 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k14 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k15 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k16 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k0 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k1 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k2 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k3 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k4 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k5 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k7 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k8 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k9 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k10 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k11 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k12 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k13 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k14 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k15 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k16 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k8 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k9 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k10 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k11 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k12 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k13 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k14 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k15 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | letter k16 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k0 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k1 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k2 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k3 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k4 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k5 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k6 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k7 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k8 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k9 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k10 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k11 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k12 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k13 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k14 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k15 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3spoke | prevword k16 | cell one | quarters free char input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+1 k14 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+1 k15 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+1 k16 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k1 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k2 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k3 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k4 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k5 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k6 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k7 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k8 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k9 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k10 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k11 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k12 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k13 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k14 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k15 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-1 k16 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k3 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k4 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k5 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k6 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k7 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k8 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k9 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k10 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k11 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k12 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k13 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k14 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1+k k15 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k2 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k3 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k4 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k5 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k6 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k7 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k8 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k9 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k10 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k11 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k12 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k13 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k14 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in3sign . out3below | letter/w1-k k15 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.0 pass
+in4item . out4arc | letter k8 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k9 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k10 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k11 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k12 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k13 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k14 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k15 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | letter k16 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k0 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k1 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k2 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k3 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k4 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k5 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k6 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k7 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k8 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k9 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k10 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k11 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k12 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k13 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k14 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k15 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in4item . out4arc | prevword k16 | cell one | quarters none | hands 1+2+3 | readback amb2 0.081 pass
+in1sign . out1spoke | letter/w1+1 k14 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+1 k15 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+1 k16 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k1 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k2 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k3 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k4 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k5 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k6 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k7 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k8 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k9 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k10 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k11 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k12 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k13 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k14 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k15 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-1 k16 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k2 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k3 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k4 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k5 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k6 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k7 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k8 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k9 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k10 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k11 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k12 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k13 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1+k k15 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k2 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k3 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k4 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k5 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k6 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k7 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k8 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k9 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k10 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k11 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k12 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k13 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k14 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1spoke | letter/w1-k k15 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+1 k14 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+1 k15 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+1 k16 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k1 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k2 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k3 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k4 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k5 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k6 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k7 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k8 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k9 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k10 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k11 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k12 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k13 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k14 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k15 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-1 k16 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k2 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k3 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k4 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k5 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k6 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k7 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k8 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k9 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k10 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k11 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k12 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k13 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k14 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1+k k15 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k2 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k3 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k4 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k5 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k6 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k7 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k8 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k9 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k10 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k11 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k12 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k13 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k14 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in4sign . out4arc | letter/w1-k k15 | cell any | quarters inscriptions word input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k0 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k1 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k2 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k3 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k4 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k5 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k6 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k7 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k8 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k9 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k10 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k11 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k12 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k13 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k14 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k15 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k16 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k0 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k1 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k2 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k3 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k4 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k5 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k6 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k7 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k8 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k9 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k10 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k11 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k12 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k13 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k14 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k15 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k16 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k1 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k2 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k3 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k4 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k5 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k6 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k7 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k8 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k9 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k10 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k11 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k12 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k13 | cell one | quarters free line both | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k0 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k1 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k2 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k3 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k4 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k5 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k6 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k7 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k8 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k9 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k10 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k11 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k12 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k13 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k14 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k15 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | autokey k16 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k0 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k1 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k2 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k3 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k4 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k5 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k6 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k7 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k8 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k9 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k10 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k11 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k12 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k13 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k14 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k15 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | prevfirst k16 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k1 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k2 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k3 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k4 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k5 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k6 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k7 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k8 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k9 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k10 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k11 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k12 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2item . out2arc | letter/w1+1 k13 | cell any | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | prevword k11 | cell beak | quarters inscriptions word output | hands 1 | readback amb2 0.0 pass
+in2sign . out2arc | none k0 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | page k0 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k0 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k1 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k2 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k3 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k4 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k5 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k6 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k7 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k8 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k9 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k10 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k11 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k12 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k13 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k14 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k15 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2sign . out2arc | line k16 | cell any | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k0 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k2 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k7 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k8 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k10 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k14 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | autokey k15 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.0 pass
+in2unit . out2arc | prevfirst k2 | cell one | quarters inscriptions line input | hands 1 | readback amb2 0.0 pass
+in2unit . out2arc | letter k10 | cell beak | quarters views word both | hands 2 | readback amb2 0.082 pass
+in3sign . out2above | prevword k7 | cell beak | quarters views line input | hands 2 | readback amb2 0.079 pass
+in3item . out4above | autokey k4 | cell beak | quarters free word input | hands 2 | readback amb2 0.0 pass
+in4item . out3arc | letter/w1-1 k14 | cell one | quarters views line input | hands 2 | readback amb2 0.079 pass
+in3sign . out2below | autokey k5 | cell beak | quarters free line input | hands 2+3 | readback amb2 0.025 pass
+in3sign . out2below | autokey k4 | cell one | quarters free line input | hands 2+3 | readback amb2 0.048 pass
+in3sign . out2below | autokey k3 | cell any | quarters free line input | hands 2 | readback amb2 0.037 pass
+in1sign . out2arc | prevword k15 | cell beak | quarters views char both | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | autokey k14 | cell beak | quarters hands line input | hands 1 | readback amb2 0.0 pass
+in2unit . out2spoke | word k10 | cell beak | quarters free char both | hands 1 | readback amb2 0.08 pass
+in4sign . out1arc | none k0 | cell beak | quarters hands char input | hands 1+2 | readback amb2 0.091 pass
+in4item . out3arc | word k12 | cell beak | quarters hands line input | hands 2 | readback amb2 0.084 pass
+in2unit . out2spoke | word k7 | cell beak | quarters free char output | hands 1 | readback amb2 0.072 pass
+in3item . out3below | letter/w1-k k15 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.04 pass
+in3item . out1arc | word k10 | cell any | quarters hands char input | hands 2 | readback amb2 0.054 pass
+in2unit . out2spoke | letter/w1+1 k8 | cell beak | quarters free word output | hands 1 | readback amb2 0.056 pass
+in4item . out3arc | letter/w1+1 k12 | cell one | quarters views char input | hands 2 | readback amb2 0.076 pass
+in3item . out1spoke | letter/w1+1 k14 | cell beak | quarters views line input | hands 2 | readback amb2 0.072 pass
+in1sign . out2arc | prevword k3 | cell beak | quarters hands line output | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | indicator k2 | cell any | quarters free char input | hands 2 | readback amb2 0.024 pass
+in3item . out1spoke | word k4 | cell beak | quarters views char input | hands 2 | readback amb2 0.083 pass
+in3item . out3below | prevword k10 | cell any | quarters free line input | hands 2 | readback amb2 0.093 pass
+in1sign . out2arc | letter/w1+k k10 | cell beak | quarters views char both | hands 1 | readback amb2 0.0 pass
+in1sign . out2arc | letter k14 | cell beak | quarters hands word both | hands 2 | readback amb2 0.0 pass
+in3item . out3below | letter/w1-k k5 | cell any | quarters inscriptions char input | hands 2 | readback amb2 0.013 pass
+in1sign . out1below | indicator k13 | cell beak | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in1sign . out2arc | letter/w1+k k7 | cell beak | quarters views char output | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | letter/w1-k k10 | cell one | quarters free word input | hands 2 | readback amb2 0.034 pass
+in3sign . out1spoke | prevword k9 | cell one | quarters hands char input | hands 2 | readback amb2 0.052 pass
+in3sign . out2below | prevword k11 | cell one | quarters views line input | hands 2 | readback amb2 0.043 pass
+in3item . out4above | letter/w1+k k15 | cell beak | quarters views line input | hands 2 | readback amb2 0.094 pass
+in1sign . out2arc | letter k8 | cell beak | quarters hands word input | hands 2 | readback amb2 0.0 pass
+in3item . out1spoke | line k10 | cell any | quarters hands line input | hands 2 | readback amb2 0.086 pass
+in3sign . out2below | letter/w1-k k2 | cell beak | quarters free char input | hands 2 | readback amb2 0.039 pass
+in4item . out3arc | prevfirst k11 | cell beak | quarters hands word input | hands 2 | readback amb2 0.088 pass
+in3sign . out1spoke | prevword k0 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.085 pass
+in3item . out1spoke | prevfirst k11 | cell one | quarters views char input | hands 2 | readback amb2 0.055 pass
+in3item . out3below | letter/w1+k k5 | cell any | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3item . out1spoke | line k2 | cell one | quarters hands word input | hands 2 | readback amb2 0.1 pass
+in3item . out1arc | prevfirst k10 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.066 pass
+in1sign . out2arc | letter/w1-1 k7 | cell beak | quarters hands word both | hands 1 | readback amb2 0.0 pass
+in3item . out1arc | prevfirst k9 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.069 pass
+in1sign . out2arc | letter/w1-1 k4 | cell beak | quarters hands word output | hands 2 | readback amb2 0.0 pass
+in4item . out3arc | prevfirst k1 | cell one | quarters hands char input | hands 2 | readback amb2 0.084 pass
+in3sign . out2below | letter k11 | cell beak | quarters views char input | hands 2 | readback amb2 0.033 pass
+in2unit . out2arc | autokey k13 | cell beak | quarters hands char output | hands 1 | readback amb2 0.064 pass
+in3sign . out2above | prevfirst k12 | cell one | quarters hands word input | hands 2 | readback amb2 0.086 pass
+in3item . out1arc | prevfirst k2 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.039 pass
+in1sign . out2arc | letter/w1+1 k14 | cell beak | quarters hands char both | hands 2 | readback amb2 0.0 pass
+in2unit . out2spoke | autokey k8 | cell beak | quarters views char both | hands 1 | readback amb2 0.091 pass
+in1sign . out1below | prevword k3 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | letter/w1-1 k11 | cell any | quarters views word input | hands 2 | readback amb2 0.025 pass
+in3item . out3below | letter/w1-1 k3 | cell one | quarters free char input | hands 2 | readback amb2 0.044 pass
+in3sign . out2below | letter k1 | cell one | quarters hands line input | hands 2 | readback amb2 0.033 pass
+in3sign . out2below | letter k0 | cell any | quarters hands line input | hands 2 | readback amb2 0.031 pass
+in1sign . out1below | letter k16 | cell beak | quarters none | hands 2 | readback amb2 0.0 pass
+in4item . out1spoke | prevfirst k15 | cell one | quarters views word input | hands 2 | readback amb2 0.092 pass
+in4item . out3arc | autokey k1 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.08 pass
+in3item . out3below | word k1 | cell beak | quarters views char input | hands 2 | readback amb2 0.0 pass
+in1sign . out1below | letter k6 | cell beak | quarters free line input | hands 2 | readback amb2 0.0 pass
+in3item . out4above | letter/w1+1 k10 | cell beak | quarters hands word input | hands 2 | readback amb2 0.05 pass
+in1sign . out2arc | prevfirst k12 | cell beak | quarters inscriptions word both | hands 1+2 | readback amb2 0.0 pass
+in4item . out1spoke | prevfirst k7 | cell beak | quarters views char input | hands 2 | readback amb2 0.085 pass
+in4unit . out1spoke | autokey k6 | cell one | quarters none | hands 2 | readback amb2 0.097 pass
+in4item . out1spoke | none k0 | cell beak | quarters hands word input | hands 1 | readback amb2 0.044 pass
+in4item . out1arc | prevfirst k6 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.083 pass
+in3item . out4spoke | autokey k1 | cell one | quarters inscriptions char input | hands 2 | readback amb2 0.086 pass
+in3sign . out2below | letter/w1+1 k9 | cell any | quarters hands line input | hands 2 | readback amb2 0.024 pass
+in3sign . out2below | word k0 | cell one | quarters hands char input | hands 3 | readback amb2 0.037 pass
+in1sign . out2arc | none k0 | cell beak | quarters free line both | hands 2 | readback amb2 0.0 pass
+in3item . out3below | prevfirst k16 | cell any | quarters views word input | hands 1+2 | readback amb2 0.068 pass
+in3item . out4above | line k7 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.094 pass
+in4item . out1arc | autokey k14 | cell beak | quarters inscriptions word input | hands 2 | readback amb2 0.094 pass
+in3sign . out2below | line k9 | cell beak | quarters inscriptions line input | hands 1+2 | readback amb2 0.028 pass
+in1sign . out1below | letter/w1+1 k15 | cell beak | quarters free line input | hands 1 | readback amb2 0.0 pass
+in3sign . out2below | line k8 | cell one | quarters inscriptions line input | hands 2 | readback amb2 0.029 pass
+in3item . out1spoke | indicator k0 | cell one | quarters inscriptions word input | hands 1+2 | readback amb2 0.055 pass
+in3sign . out2below | line k7 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.047 pass
+in3sign . out1arc | prevfirst k9 | cell one | quarters views word input | hands 2 | readback amb2 0.083 pass
+in3item . out4above | page k0 | cell beak | quarters inscriptions char input | hands 3 | readback amb2 0.09 pass
+in4item . out1spoke | autokey k6 | cell beak | quarters hands word input | hands 2+3 | readback amb2 0.088 pass
+in4item . out1arc | autokey k5 | cell beak | quarters inscriptions char input | hands 1+2 | readback amb2 0.097 pass
+in4item . out3arc | letter/w1-k k4 | cell quarter | quarters none | hands 2 | readback amb2 0.065 pass
+in3sign . out1spoke | prevfirst k2 | cell beak | quarters free word input | hands 2 | readback amb2 0.096 pass
+in3sign . out1arc | prevfirst k1 | cell beak | quarters views char input | hands 2 | readback amb2 0.096 pass
+in3item . out4above | autokey k14 | cell any | quarters inscriptions word input | hands 1 | readback amb2 0.085 pass
+in1item . out2arc | letter/w1-1 k15 | cell beak | quarters inscriptions line both | hands 2 | readback amb2 0.032 pass
+in3sign . out2below | prevfirst k0 | cell beak | quarters inscriptions line input | hands 2 | readback amb2 0.004 pass
+in4item . out3below | line k13 | cell beak | quarters views char input | hands 2+3 | readback amb2 0.099 pass
+in4item . out3below | line k12 | cell one | quarters views char input | hands 1+2 | readback amb2 0.06 pass
+in1sign . out2arc | indicator k14 | cell beak | quarters free word both | hands 2 | readback amb2 0.0 pass
+in3sign . out2below | autokey k15 | cell any | quarters inscriptions line input | hands 2 | readback amb2 0.026 pass
+in2unit . out2spoke | letter/w1-1 k13 | cell beak | quarters inscriptions line output | hands 1+2 | readback amb2 0.044 pass
+in3sign . out2below | autokey k7 | cell one | quarters inscriptions word input | hands 2 | readback amb2 0.015 pass
+in2unit . out2spoke | word k16 | cell beak | quarters inscriptions char input | hands 1 | readback amb2 0.037 pass
+in4item . out3arc | letter k1 | cell one | quarters views line input | hands 2 | readback amb2 0.073 pass
+in4item . out1spoke | letter/w1-k k11 | cell one | quarters hands char input | hands 2 | readback amb2 0.1 pass
+in3sign . out2below | indicator k16 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.04 pass
+in3item . out1arc | letter/w1-1 k11 | cell any | quarters views line input | hands 2 | readback amb2 0.077 pass
+in3sign . out2below | indicator k15 | cell one | quarters inscriptions char input | hands 1 | readback amb2 0.042 pass
+in3sign . out2below | indicator k12 | cell beak | quarters none | hands 2 | readback amb2 0.036 pass
+in4sign . out4arc | prevfirst k9 | cell one | quarters hands word input | hands 2+3 | readback amb2 0.0 pass
+in1item . out1arc | autokey k5 | cell beak | quarters inscriptions char input | hands 2 | readback amb2 0.019 pass
+in2unit . out2arc | letter/w1-k k12 | cell one | quarters hands char output | hands 1 | readback amb2 0.0 pass
+in1sign . out1arc | letter/w1-k k15 | cell one | quarters hands char input | hands 2 | readback amb2 0.0 pass
+in3sign . out3arc | prevword k1 | cell any | quarters inscriptions line input | hands 1+2 | readback amb2 0.0 pass
