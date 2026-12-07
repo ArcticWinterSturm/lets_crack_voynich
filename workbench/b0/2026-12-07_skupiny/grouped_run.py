@@ -41,6 +41,12 @@ Read      a text is READ when C and E both stand above every one of the DRAWS dr
           I419). z (decrypt.z_against, in units of the nulls' sigma) is printed beside and decides nothing.
 Probe     planted texts only, at 3, 6 and 12 pages: search and the null `stem`, no battery. A view passes where
           the plant's `order` stands above all draws. A view the probe does not find is not run on the manuscript.
+Added     two more axes, with their own gate and their own registration (registration_addition.json), run after
+          the base: (1) language: the key is searched under the letter model of Italian, Occitan or Middle High
+          German instead of Latin, the plant is a text of that language (the battery stays Latin, as in I419), on
+          LANGUAGE_VIEWS; (2) `carriers`, an axis WITH SKIPPED WORDS: only a word whose stem has at least two
+          different edits on the learning pages gives a digit, the other words are skipped and do not move the
+          phase (the carrying stems of I413). The plant of that axis (form `words`) writes only into such words.
 Merged    what the stem level N4 and the edit say (edit_digits); nothing else.
 
 Run from data/ (cells append to the .jsonl of the stage; a cell already there is skipped; --minutes stops):
@@ -50,6 +56,7 @@ Run from data/ (cells append to the .jsonl of the stage; a cell already there is
     env $X ~/voynich_venv/bin/python3 $R register --note '...'
     env $X ~/voynich_venv/bin/python3 $R manuscript
     env $X ~/voynich_venv/bin/python3 $R verdict > results/2026-12-07_grouped_edit_reader/verdict_run.txt
+    then gate, register, manuscript and verdict again with --addition
 As a pool try the rows go to stdout (`--rows`) and the cells are given by name (`--names "a;b"`); `collect <file>`
 appends the rows of a try's printout to the .jsonl of their stage. The manuscript run on the pool takes `--expect`,
 the print of the registration, and refuses when its own files or reading layer give another.
@@ -85,6 +92,7 @@ HERE = Path(__file__).resolve().parent
 RESULTS = "results/2026-12-07_grouped_edit_reader"
 OUT = HERE.parents[2] / "data" / RESULTS if HERE.name == "2026-12-07_skupiny" else Path(RESULTS)
 REGISTRATION = OUT / "registration.json"
+ADDITION = OUT / "registration_addition.json"
 HANDS = {
     "hand 2": ("f75r", "f75v", "f76r", "f76v", "f77r", "f77v", "f78r", "f78v", "f79r", "f79v", "f80r", "f80v"),
     "hand 3": ("f103r", "f103v", "f104r", "f104v", "f105r", "f105v", "f106r", "f106v", "f107r", "f107v", "f108r", "f108v"),
@@ -96,6 +104,10 @@ NULLS = ("stem", "line")
 FORMS = ("edits", "words")
 GATE_PLANTS = ((0.0, "words"), (0.0, "edits"), (0.05, "edits"))
 LANGUAGE = "latin"
+ADDED_LANGUAGES = ("italian", "occitan", "mhg")
+LANGUAGE_VIEWS = ("k2s4", "k3sum", "k4e")
+CARRIER_VIEWS = tuple(view for view in edit_digits.VIEWS if view != "k4ending")
+CARRIER_EDITS = 2
 BUDGET = many_to_one.Budget(restarts=20, heats=100, moves=40, hot=6.0, cold=0.3, kicks=10, kick=3, sweeps=30)
 SEED = 20261207
 DRAWS = 20
@@ -104,6 +116,13 @@ LATIN_SHOWN = 400
 READ_RULE = f"C and E above all {DRAWS} draws of each of the two nulls"
 MEASURES = ("c", "e")
 ROW_MARK = "ROW "
+ADDITION_NOTE = (
+    "axes added after the base registration, on the controller's word and before any run of them on the manuscript: "
+    "the key searched under Italian, Occitan and Middle High German on LANGUAGE_VIEWS (the plant is of that language, "
+    "the battery stays Latin); `carriers`, an axis with skipped words: only words whose stem has at least two edits "
+    "on the learning pages give a digit, the rest are skipped and do not move the phase. A view is registered when "
+    "the gate read its clean plant of the form `words` in both hands."
+)
 MODULES = (edit_digits, many_to_one, decrypt, line_nulls, dealt_values, folded17)
 
 
@@ -166,6 +185,7 @@ class Plant:
     text: Text
     code: np.ndarray
     truth: np.ndarray
+    starts: np.ndarray
     foreign: float
 
 
@@ -179,6 +199,8 @@ class Cell:
     errors: float = -1.0
     form: str = "edits"
     seed: int = 1
+    language: str = LANGUAGE
+    carrier: bool = False
 
     @property
     def planted(self) -> bool:
@@ -187,17 +209,20 @@ class Cell:
     @property
     def name(self) -> str:
         what = f"plant {self.form} errors {self.errors} seed {self.seed}" if self.planted else "manuscript"
-        return f"{self.stage} | {self.hand} {self.pages} pages | {self.view} {self.reset} | {what}"
+        added = (f" | {self.language}" if self.language != LANGUAGE else "") + (" | carriers" if self.carrier else "")
+        return f"{self.stage} | {self.hand} {self.pages} pages | {self.view} {self.reset} | {what}{added}"
 
     @classmethod
     def named(cls, name: str) -> Cell:
         """The cell of a name (a pool try gets its cells by name: it has no file of the stage before)."""
-        stage, text, view, what = name.split(" | ")
+        stage, text, view, what, *added = name.split(" | ")
         hand, pages, _ = text.rsplit(" ", 2)
+        carrier = "carriers" in added
+        language = next((found for found in added if found != "carriers"), LANGUAGE)
         if what == "manuscript":
-            return cls(stage, hand, int(pages), *view.split())
+            return cls(stage, hand, int(pages), *view.split(), language=language, carrier=carrier)
         _, form, _, errors, _, seed = what.split()
-        return cls(stage, hand, int(pages), *view.split(), float(errors), form, int(seed))
+        return cls(stage, hand, int(pages), *view.split(), float(errors), form, int(seed), language, carrier)
 
 
 def main() -> None:
@@ -219,6 +244,7 @@ def main() -> None:
         "--only", default="", help="probe / gate: only cells whose name holds this (several parts joined by +)"
     )
     parser.add_argument("--note", default="")
+    parser.add_argument("--addition", action="store_true", help="the added axes: other languages and carrying stems")
     args = parser.parse_args()
 
     named = [Cell.named(name) for name in args.names.split(";") if name]
@@ -228,16 +254,17 @@ def main() -> None:
     if args.what == "probe":
         run(named or pieced(only(probe_cells(), args.only), args.piece), "probe", ("stem",), False, args)
     elif args.what == "gate":
-        run(named or pieced(only(gate_cells(), args.only), args.piece), "gate", NULLS, True, args)
+        cells = addition_gate_cells() if args.addition else gate_cells()
+        run(named or pieced(only(cells, args.only), args.piece), "gate", NULLS, True, args)
     elif args.what == "manuscript":
-        expect = args.expect or registered()["print"]
+        expect = args.expect or registered(args.addition)["print"]
         if expect != environment_print():
             raise ValueError("the files or the reading layer are not those of the registration")
-        run(named or pieced(registered_cells(), args.piece), "manuscript", NULLS, True, args)
+        run(named or pieced(registered_cells(args.addition), args.piece), "manuscript", NULLS, True, args)
     elif args.what == "register":
-        register(args.note)
+        register(args.note, args.addition)
     elif args.what == "verdict":
-        verdict()
+        verdict(args.addition)
     elif args.what == "collect":
         collect(Path(args.file))
     elif args.what == "profile":
@@ -274,12 +301,36 @@ def gate_cells() -> list[Cell]:
     return out
 
 
-def registered_cells() -> list[Cell]:
-    return [
-        Cell("manuscript", hand, PAGES, entry["view"], entry["reset"])
-        for entry in registered()["manuscript"]
-        for hand in HANDS
+def addition_entries() -> list[dict]:
+    """The views of the added axes (module, Added): three languages on LANGUAGE_VIEWS, carrying stems on CARRIER_VIEWS."""
+    out = [
+        {"view": view, "reset": reset, "language": language, "carrier": False}
+        for language in ADDED_LANGUAGES
+        for view in LANGUAGE_VIEWS
+        for reset in RESETS
     ]
+    out += [
+        {"view": view, "reset": reset, "language": LANGUAGE, "carrier": True}
+        for view in CARRIER_VIEWS
+        for reset in RESETS
+    ]
+    return out
+
+
+def entry_cell(stage: str, hand: str, entry: dict, errors: float = -1.0, form: str = "edits") -> Cell:
+    language = entry.get("language", LANGUAGE)
+    return Cell(
+        stage, hand, PAGES, entry["view"], entry["reset"], errors, form, 1, language, entry.get("carrier", False)
+    )
+
+
+def addition_gate_cells() -> list[Cell]:
+    """The gate of the added axes: the clean plant of the form `words` (the one that keeps the text's profile)."""
+    return [entry_cell("gate", hand, entry, 0.0, "words") for entry in addition_entries() for hand in HANDS]
+
+
+def registered_cells(addition: bool = False) -> list[Cell]:
+    return [entry_cell("manuscript", hand, entry) for entry in registered(addition)["manuscript"] for hand in HANDS]
 
 
 def only(cells: list[Cell], part: str) -> list[Cell]:
@@ -324,14 +375,14 @@ def measured(cell: Cell, kinds: tuple[str, ...], battery: bool) -> dict:
     """One cell: the text and DRAWS draws of every null, each searched anew over all phases (module, Nulls)."""
     shape = manuscript(cell.hand, cell.pages)
     view = hand_views(cell.hand)[cell.view]
-    model = folded17.trained(LANGUAGE, folded17.held_out_text(LANGUAGE))
+    model = folded17.trained(cell.language, folded17.held_out_text(cell.language))
     text = shape
     plant = None
     if cell.planted:
-        plant = planted(shape, view, cell.reset, cell.errors, cell.seed, cell.form)
+        plant = planted(shape, view, cell.reset, cell.errors, cell.seed, cell.form, cell.language, cell.carrier)
         text = plant.text
 
-    found = read(text, view, cell.reset, model, streams.np_rng(SEED, cell.name, "text"))
+    found = read(text, view, cell.reset, model, streams.np_rng(SEED, cell.name, "text"), carrier=cell.carrier)
     row: dict = {
         "cell": cell.name,
         "stage": cell.stage,
@@ -347,7 +398,7 @@ def measured(cell: Cell, kinds: tuple[str, ...], battery: bool) -> dict:
         "key": found.key.tolist(),
     }
     if plant is not None:
-        row["back"] = round(letters_back(found, plant, text, view, cell.reset), 3)
+        row["back"] = round(letters_back(found, plant, text, view, cell.reset, cell.carrier), 3)
         row["foreign"] = round(plant.foreign, 3)
     if battery:
         judge = judged(found)
@@ -358,7 +409,14 @@ def measured(cell: Cell, kinds: tuple[str, ...], battery: bool) -> dict:
         values: dict[str, list[float]] = {"order": [], "c": [], "e": []}
         for draw in range(DRAWS):
             null = null_text(text, kind, streams.np_rng(SEED, cell.name, kind, draw))
-            drawn = read(null, view, cell.reset, model, streams.np_rng(SEED, cell.name, kind, draw, "search"))
+            drawn = read(
+                null,
+                view,
+                cell.reset,
+                model,
+                streams.np_rng(SEED, cell.name, kind, draw, "search"),
+                carrier=cell.carrier,
+            )
             values["order"].append(round(drawn.order, 4))
             if battery:
                 judge = judged(drawn)
@@ -413,16 +471,36 @@ def hand_views(hand: str) -> dict[str, edit_digits.View]:
 VIEW_CACHE: dict[str, dict[str, edit_digits.View]] = {}
 
 
-def page_symbols(text: Text, view: edit_digits.View, reset: str, phase: int) -> tuple[list[np.ndarray], int]:
+def carriers(text: Text) -> np.ndarray:
+    """Per word whether its stem has at least CARRIER_EDITS different edits on the learning pages (module, Added)."""
+    seen: dict = collections.defaultdict(set)
+    for stem, edit, learning in zip(text.stems, text.edits, text.learning()):
+        if learning:
+            seen[stem].add(edit)
+    return np.array([len(seen.get(stem, ())) >= CARRIER_EDITS for stem in text.stems])
+
+
+def kept_segments(text: Text, reset: str, carrier: bool) -> list[list[np.ndarray]]:
+    """Per page its segments as the indices of the words that give a digit: all, or the carrying ones (skipped words)."""
+    segments = text.segments(reset)
+    if not carrier:
+        return segments
+    mask = carriers(text)
+    return [[found[mask[found]] for found in page] for page in segments]
+
+
+def page_symbols(
+    text: Text, view: edit_digits.View, reset: str, phase: int, carrier: bool = False
+) -> tuple[list[np.ndarray], int]:
     """Per page the chain of symbols at a phase, and the number of words that carry nothing."""
     digits = view.digits(text.edits)
     chains = []
-    left = 0
-    for segments in text.segments(reset):
-        chain, over = edit_digits.grouped([digits[found] for found in segments], view.k, view.states, phase)
+    carrying = 0
+    for segments in kept_segments(text, reset, carrier):
+        chain, _ = edit_digits.grouped([digits[found] for found in segments], view.k, view.states, phase)
         chains.append(chain)
-        left += over
-    return chains, left
+        carrying += len(chain) * view.k
+    return chains, len(text) - carrying
 
 
 def read(
@@ -432,11 +510,12 @@ def read(
     model: folded17.Model,
     rng: np.random.Generator,
     budget: many_to_one.Budget = BUDGET,
+    carrier: bool = False,
 ) -> Read:
     """The key found on the learning pages at the best phase, and the held-out pages read with it (module, Reader)."""
     best = None
     for phase in range(view.k):
-        chains, left = page_symbols(text, view, reset, phase)
+        chains, left = page_symbols(text, view, reset, phase, carrier)
         found = many_to_one.search(many_to_one.Stream(chains[0::2], view.size), model, budget, rng)
         if best is None or found.per_letter > best[1].per_letter:
             best = (phase, found, chains, left)
@@ -501,9 +580,18 @@ def letters_given(counts: np.ndarray, shares: np.ndarray) -> np.ndarray:
     return out
 
 
-def planted(shape: Text, view: edit_digits.View, reset: str, errors: float, seed: int, form: str = "edits") -> Plant:
+def planted(
+    shape: Text,
+    view: edit_digits.View,
+    reset: str,
+    errors: float,
+    seed: int,
+    form: str = "edits",
+    language: str = LANGUAGE,
+    carrier: bool = False,
+) -> Plant:
     """
-    Latin written into a text by a view, phase 0 (module, Plant).
+    A text of a language written into a text by a view, phase 0 (module, Plant, Added).
 
     Raises:
         ValueError: An unknown form.
@@ -511,23 +599,30 @@ def planted(shape: Text, view: edit_digits.View, reset: str, errors: float, seed
     if form not in FORMS:
         raise ValueError(f"unknown form {form!r}: one of {', '.join(FORMS)}")
 
-    rng = streams.np_rng(SEED, "plant", shape.name, view.name, reset, form, seed)
-    slips = streams.np_rng(SEED, "slips", shape.name, view.name, reset, form, errors, seed)
-    model = folded17.trained(LANGUAGE, folded17.held_out_text(LANGUAGE))
+    added = ([language] if language != LANGUAGE else []) + (["carriers"] if carrier else [])
+    rng = streams.np_rng(SEED, "plant", shape.name, view.name, reset, form, seed, *added)
+    slips = streams.np_rng(SEED, "slips", shape.name, view.name, reset, form, errors, seed, *added)
+    model = folded17.trained(language, folded17.held_out_text(language))
     digits = view.digits(shape.edits)
     share = np.bincount(digits, minlength=view.states) / len(digits)
     symbol_digits = np.array([edit_digits.digits_of(symbol, view.k, view.states) for symbol in range(view.size)])
     code = letters_given(share[symbol_digits].prod(1), np.exp2(model.uni))
     symbols_of = {letter: np.flatnonzero(code == letter) for letter in np.unique(code)}
     groups = [
-        found for segments in shape.segments(reset) for segment in segments for found in grouped_words(segment, view.k)
+        found
+        for segments in kept_segments(shape, reset, carrier)
+        for segment in segments
+        for found in grouped_words(segment, view.k)
     ]
-    plain = folded17.plain(LANGUAGE, len(groups) * 3, skip=500 + (seed * 1511) % 6000)
+    plain = folded17.plain(language, len(groups) * 3, skip=500 + (seed * 1511) % 6000)
     plain = plain[np.isin(plain, list(symbols_of))][: len(groups)]
+    starts = np.array([group[0] for group in groups], dtype=np.int64)
     if form == "words":
-        order, foreign = dealt_words(shape, digits, groups, plain, symbols_of, symbol_digits, rng)
+        order, foreign = dealt_words(shape, digits, groups, plain, symbols_of, symbol_digits, rng, carrier)
         edits = [shape.edits[at] for at in order]
-        return slipped(shape, order, edits, errors, slips, form, code, plain, foreign / max(1, len(groups) * view.k))
+        return slipped(
+            shape, order, edits, errors, slips, form, code, plain, starts, foreign / max(1, len(groups) * view.k)
+        )
 
     stem_digits: dict = collections.defaultdict(lambda: np.zeros(view.states))
     stem_edits: dict = collections.defaultdict(collections.Counter)
@@ -551,15 +646,27 @@ def planted(shape: Text, view: edit_digits.View, reset: str, errors: float, seed
             edits[at] = drawn(own or all_edits[digit], rng)
 
     return slipped(
-        shape, np.arange(len(shape)), edits, errors, slips, form, code, plain, foreign / max(1, len(groups) * view.k)
+        shape,
+        np.arange(len(shape)),
+        edits,
+        errors,
+        slips,
+        form,
+        code,
+        plain,
+        starts,
+        foreign / max(1, len(groups) * view.k),
     )
 
 
 def dealt_words(
     shape: Text, digits: np.ndarray, groups: list[np.ndarray], plain: np.ndarray, symbols_of: dict, symbol_digits: np.ndarray,
-    rng: np.random.Generator,
+    rng: np.random.Generator, carrier: bool = False,
 ) -> tuple[np.ndarray, int]:  # fmt: skip
-    """Per place the word of the text that stands there in a plant of the form `words`, and how many are foreign."""
+    """
+    Per place the word of the text that stands there in a plant of the form `words`, and how many are foreign. With
+    `carrier` a foreign word is drawn among the words of the groups only, so that it is a carrying one as well.
+    """
     states = symbol_digits.max() + 1
     in_group = np.zeros(len(shape), dtype=bool)
     in_group[np.concatenate(groups)] = True
@@ -567,7 +674,8 @@ def dealt_words(
     for at in rng.permutation(len(shape)):
         if in_group[at]:
             free[int(shape.page[at]), int(digits[at])].append(int(at))
-    every = [np.flatnonzero(digits == digit) for digit in range(states)]
+    allowed = in_group if carrier else np.ones(len(shape), dtype=bool)
+    every = [np.flatnonzero((digits == digit) & allowed) for digit in range(states)]
 
     order = np.arange(len(shape))
     foreign = 0
@@ -589,7 +697,7 @@ def dealt_words(
 
 def slipped(
     shape: Text, order: np.ndarray, edits: list, errors: float, slips: np.random.Generator, form: str, code: np.ndarray,
-    plain: np.ndarray, foreign: float,
+    plain: np.ndarray, starts: np.ndarray, foreign: float,
 ) -> Plant:  # fmt: skip
     """The plant with its local slips: a share errors / 2 of random edits and as many swaps of two neighbours of a line."""
     every = collections.Counter(shape.edits)
@@ -602,7 +710,7 @@ def slipped(
             order[at], order[at + 1] = order[at + 1], order[at]
             edits[at], edits[at + 1] = edits[at + 1], edits[at]
     text = shape.with_words(f"plant {form} errors {errors} on {shape.name}", order, tuple(edits))
-    return Plant(text, code, plain, foreign)
+    return Plant(text, code, plain, starts, foreign)
 
 
 def grouped_words(segment: np.ndarray, k: int) -> list[np.ndarray]:
@@ -616,18 +724,22 @@ def drawn(counts: collections.Counter, rng: np.random.Generator) -> edit_digits.
     return found[int(rng.choice(len(found), p=odds / odds.sum()))]
 
 
-def letters_back(found: Read, plant: Plant, text: Text, view: edit_digits.View, reset: str) -> float:
-    """Of the held-out groups of the plant, the share read as the letter written; 0 when another phase was taken."""
-    if found.phase != 0:
-        return 0.0
-
-    sizes = [len(chain) for chain in page_symbols(text, view, reset, 0)[0]]
-    truth = np.split(plant.truth[: sum(sizes)], np.cumsum(sizes)[:-1])[1::2]
-    good = total = 0
-    for letters, symbols in zip(truth, found.held_symbols):
-        total += len(symbols)
-        good += int((found.key[np.maximum(symbols, 0)][symbols >= 0] == letters[symbols >= 0]).sum())
-    return good / max(1, total)
+def letters_back(
+    found: Read, plant: Plant, text: Text, view: edit_digits.View, reset: str, carrier: bool = False
+) -> float:
+    """
+    Of the held-out groups of the plant, the share the reader has as a group at the same place and reads as the
+    letter written.
+    """
+    written = dict(zip(plant.starts.tolist(), plant.truth.tolist()))
+    held = text.page[plant.starts[: len(plant.truth)]] % 2 == 1
+    good = 0
+    pages = kept_segments(text, reset, carrier)[1::2]
+    for segments, symbols in zip(pages, found.held_symbols):
+        starts = [at for segment in segments for at in grouped_words(segment[found.phase :], view.k)]
+        for group, symbol in zip(starts, symbols):
+            good += symbol >= 0 and written.get(int(group[0])) == int(found.key[symbol])
+    return good / max(1, int(held.sum()))
 
 
 def profile(text: Text, view: edit_digits.View) -> dict:
@@ -734,7 +846,7 @@ def environment_print() -> str:
     return rule.registration_sha({"files": file_shas(), "sources": sources.fingerprint()})
 
 
-def register(note: str) -> None:
+def register(note: str, addition: bool = False) -> None:
     """
     The registration before the manuscript: the rule, the views with their bins, what the gate read, the cells to
     run and the prints of the files and the reading layer.
@@ -742,23 +854,32 @@ def register(note: str) -> None:
     Raises:
         ValueError: A registration is already there.
     """
-    if REGISTRATION.exists():
-        raise ValueError(f"{REGISTRATION} exists: move it aside as void with its reason, then register again")
+    path = ADDITION if addition else REGISTRATION
+    if path.exists():
+        raise ValueError(f"{path} exists: move it aside as void with its reason, then register again")
 
     gate = done(OUT / "gate.jsonl")
     probe = done(OUT / "probe.jsonl")
     entries = []
     undecided = []
-    for view in edit_digits.VIEWS:
-        for reset in RESETS:
-            clean = [Cell("gate", hand, PAGES, view, reset, 0.0, form).name for hand in HANDS for form in FORMS]
-            if all(gate.get(name, {}).get("read", False) for name in clean):
-                entries.append({"view": view, "reset": reset})
-            else:
-                undecided.append(f"{view} {reset}")
+    wanted = (
+        addition_entries()
+        if addition
+        else [{"view": view, "reset": reset} for view in edit_digits.VIEWS for reset in RESETS]
+    )
+    forms = ("words",) if addition else FORMS
+    for entry in wanted:
+        clean = [entry_cell("gate", hand, entry, 0.0, form).name for hand in HANDS for form in forms]
+        if all(gate.get(name, {}).get("read", False) for name in clean):
+            entries.append(entry)
+        else:
+            added = (" " + entry["language"] if addition else "") + (" carriers" if entry.get("carrier") else "")
+            undecided.append(f"{entry['view']} {entry['reset']}{added}")
 
     body = {
-        "name": "grouped_edit_reader",
+        "name": "grouped_edit_reader" + (" addition" if addition else ""),
+        "addition": ADDITION_NOTE if addition else "",
+        "gate_plants": list(forms),
         "origin": "RemoteFox 7. 12. 2026, remotefox/remotefox_otoceni_a_uprava.md section 7: the stem is a carrier, a plain letter is spread over the edits of 2 to 4 neighbouring words",
         "question": "Does a hand read as a language when the edit of every word gives a small digit and k digits of neighbouring words (k = 2, 3, 4) give one of 17 letters by a many-to-one key?",
         "note": note,
@@ -790,30 +911,31 @@ def register(note: str) -> None:
         "print": environment_print(),
         "time_utc": datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds"),
     }
-    REGISTRATION.write_text(
+    path.write_text(
         json.dumps({"sha256": rule.registration_sha(body), "registration": body}, ensure_ascii=False, indent=1) + "\n"
     )
-    print(f"registered {rule.registration_sha(body)}: {len(entries)} views, print {body['print']} -> {REGISTRATION}")
+    print(f"registered {rule.registration_sha(body)}: {len(entries)} views, print {body['print']} -> {path}")
 
 
-def registered() -> dict:
+def registered(addition: bool = False) -> dict:
     """
-    The registration, checked against itself.
+    The registration (of the base, or of the added axes), checked against itself.
 
     Raises:
         ValueError: No registration, or one edited after it was written.
     """
-    if not REGISTRATION.exists():
-        raise ValueError("no registration: run `register` after the gate")
-    stored = json.loads(REGISTRATION.read_text())
+    path = ADDITION if addition else REGISTRATION
+    if not path.exists():
+        raise ValueError(f"no {path.name}: run `register` after the gate")
+    stored = json.loads(path.read_text())
     if rule.registration_sha(stored["registration"]) != stored["sha256"]:
         raise ValueError("the registration was edited after it was written")
     return stored["registration"]
 
 
-def verdict() -> None:
+def verdict(addition: bool = False) -> None:
     """The verdict by the registration, view by view."""
-    registration = registered()
+    registration = registered(addition)
     rows = done(OUT / "manuscript.jsonl")
     print(
         f"registration {rule.registration_sha(registration)}; {len(registration['manuscript'])} views; rule: {registration['read']}"
@@ -823,7 +945,7 @@ def verdict() -> None:
         words = []
         both = True
         for hand in HANDS:
-            row = rows.get(Cell("manuscript", hand, PAGES, entry["view"], entry["reset"]).name)
+            row = rows.get(entry_cell("manuscript", hand, entry).name)
             if row is None:
                 words.append(f"{hand}: not run")
                 both = False
@@ -836,7 +958,8 @@ def verdict() -> None:
             )
             words.append(f"{hand}: READ {row['read']} phase {row['phase']} C {row['c']:.3f} E {row['e']:.3f} [{cells}]")
         reads += both
-        print(f"{entry['view']:<9}{entry['reset']:<10}{'reads' if both else 'no':<6}| " + " | ".join(words))
+        added = (entry.get("language", LANGUAGE) + (" carriers" if entry.get("carrier") else "")) if addition else ""
+        print(f"{entry['view']:<9}{entry['reset']:<10}{added:<16}{'reads' if both else 'no':<6}| " + " | ".join(words))
     print(f"views that read: {reads} of {len(registration['manuscript'])}")
     print(f"undecided (not run on the manuscript): {', '.join(registration['undecided']) or 'none'}")
 
