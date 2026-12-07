@@ -16,6 +16,11 @@ Control   plant: Latin written by the same rule with the settings switched (sect
           plants: one written with one key read with a setting per section, and the reverse. A text is READ when C
           and E both stand above every one of the DRAWS draws of every null of its cell (READ_RULE); z is beside.
           The manuscript is run after `register`, on the views whose plant the gate READ in every unit.
+          Beside, registered before the manuscript: THE CUT CARRIES when C of the text stands at least CUT_GAP bits
+          above the median C of the draws of `sections`. A plant written with ONE key is read whole by the readers
+          with a setting per section and its `sections` draws come out within 0.015 bits of it, yet a hair under
+          (the turn leaves a seam), so the rank against `sections` alone passed 1 of 4 such plants; the plants with
+          switched settings that the gate READ stand 0.17 bits and more above that median.
 Merged    nothing (section_common, Merged).
 
 Rows are appended to the .jsonl, one per text and one per null of a cell; what is there is skipped; --minutes stops.
@@ -58,6 +63,7 @@ HANDS = ("hand 2", "hand 3")
 SPECIAL = "special"
 MEASURES = ("c", "e")
 FOUND = 0.5
+CUT_GAP = 0.1
 READ_RULE = f"C and E above all {section.DRAWS} draws of each of the nulls of the cell"
 LATIN_SHOWN = 500
 TALL = anchor.Axis("sum", "near", False, "tall")
@@ -285,6 +291,8 @@ def verdict_of(parts: dict[str, dict], cell: Cell) -> dict:
         out["read"] = all(out["above"][found] == section.DRAWS for found in names)
     elif cell.plant and text.get("back", 1.0) < FOUND:
         out["read"] = False
+    if "sections" in parts:
+        out["cut_gap"] = round(text["c"] - float(np.median(parts["sections"]["c"])), 3)
     return out
 
 
@@ -420,8 +428,9 @@ def register(note: str) -> None:
         },
         "battery": "decrypt.Reading of the held-out runs of sections (a read word one place, an unread word a slip), decrypt.solve(shifts=False), decrypt.segment: C_latin, E_covered",
         "read": READ_RULE + "; z (decrypt.z_against, in units of the nulls' sigma) is shown beside and decides nothing",
+        "cut": f"beside the rule, written before the manuscript: THE CUT CARRIES in a cell when C of the text is at least {CUT_GAP} bits above the median C of the draws of `sections`. On the planted texts: written with one key and read with a setting per section 0.005 to 0.015 bits (and READ_RULE passed 1 of the 4, by a hair over every draw); written with switched settings and READ by the gate 0.17 bits and more. A view that is READ without the cut carrying in every unit reads as a one-key text would: it says nothing for a setting of the section",
         "verdict": {
-            "reads": "a view (length x axis x setting) READ in every unit it needs (both hands; hand 3 alone for o_regime; the unit special alone)",
+            "reads": "a view (length x axis x setting) READ in every unit it needs (both hands; hand 3 alone for o_regime; the unit special alone); `with the cut` when the cut carries in every unit as well",
             "no": "a registered view not READ in every unit",
             "undecided": "a view left out of `manuscript` here: its plant was not found by the reader or not READ by the gate in every unit; it is not run on the manuscript",
             "views": f"{len(entries)} views run; a view that reads is reported with the count of views beside it, not picked as the best",
@@ -511,7 +520,7 @@ def verdict() -> None:
     reads = 0
     for entry in registration["manuscript"]:
         axis, setting = anchor.Axis(**entry["axis"]), section.Setting(**entry["setting"])
-        words, every = [], True
+        words, every, cut = [], True, True
         for unit in entry["units"]:
             cell = Cell(unit, entry["pages"], axis, setting)
             parts = rows.get(cell.name, {})
@@ -521,6 +530,7 @@ def verdict() -> None:
                 every = False
                 continue
             every &= found["read"]
+            cut &= found.get("cut_gap", 0.0) >= CUT_GAP
             cells = " ".join(
                 f"{name} over {found['above'][name]} z {found['z'][name]:+.1f}"
                 for name in found["above"]
@@ -528,9 +538,10 @@ def verdict() -> None:
             )
             together = parts["text"]["together"]
             kept = f"settings {together['distinct']} next {together['same_next']} chance {together['by_chance']}"
+            kept += f" cut gap {found.get('cut_gap', float('nan')):+.3f}"
             words.append(f"{unit}: READ {found['read']} unread {parts['text']['unread']:.3f} {kept} [{cells}]")
         reads += every
-        said = "reads" if every else "no"
+        said = ("reads with the cut" if cut else "reads, the cut does not carry") if every else "no"
         print(f"{entry['pages']:>2} pages | {str(axis):<34} | {str(setting):<30} {said} | " + " | ".join(words))
     print(
         f"views that read: {reads} of {len(registration['manuscript'])}; undecided (not run): {len(registration['undecided'])}"
