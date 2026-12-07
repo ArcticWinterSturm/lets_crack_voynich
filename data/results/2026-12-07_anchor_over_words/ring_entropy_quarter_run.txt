@@ -1,0 +1,40 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+letters of Latin: 3.845 bits
+
+stretch | axis | bits of the classes (place, value, value) | highest bits of the signs over 576 | reaches Latin
+hand 2 12 pages | Q ring by prefix quarter by e rule tall | 4.952 | 4.096 | True
+hand 2 12 pages | Q ring by prefix quarter by ending rule tall | 5.368 | 4.195 | True
+hand 2 12 pages | Q ring by e quarter by prefix rule tall | 4.952 | 3.947 | True
+hand 2 12 pages | Q ring by e quarter by ending rule tall | 5.513 | 4.257 | True
+hand 2 12 pages | Q ring by ending quarter by prefix rule tall | 5.368 | 4.144 | True
+hand 2 12 pages | Q ring by ending quarter by e rule tall | 5.513 | 4.106 | True
+hand 2 12 pages | Q ring by prefix quarter by e rule first | 4.877 | 4.047 | True
+hand 2 12 pages | Q ring by prefix quarter by ending rule first | 5.328 | 4.208 | True
+hand 2 12 pages | Q ring by e quarter by prefix rule first | 4.877 | 3.949 | True
+hand 2 12 pages | Q ring by e quarter by ending rule first | 5.600 | 4.262 | True
+hand 2 12 pages | Q ring by ending quarter by prefix rule first | 5.328 | 4.172 | True
+hand 2 12 pages | Q ring by ending quarter by e rule first | 5.600 | 4.121 | True
+hand 2 12 pages | Q ring by prefix quarter by e rule last | 4.470 | 3.787 | False
+hand 2 12 pages | Q ring by prefix quarter by ending rule last | 4.281 | 3.648 | False
+hand 2 12 pages | Q ring by e quarter by prefix rule last | 4.470 | 3.693 | False
+hand 2 12 pages | Q ring by e quarter by ending rule last | 4.239 | 3.672 | False
+hand 2 12 pages | Q ring by ending quarter by prefix rule last | 4.281 | 3.622 | False
+hand 2 12 pages | Q ring by ending quarter by e rule last | 4.239 | 3.722 | False
+hand 3 12 pages | Q ring by prefix quarter by e rule tall | 5.234 | 4.175 | True
+hand 3 12 pages | Q ring by prefix quarter by ending rule tall | 5.612 | 4.176 | True
+hand 3 12 pages | Q ring by e quarter by prefix rule tall | 5.234 | 4.095 | True
+hand 3 12 pages | Q ring by e quarter by ending rule tall | 5.675 | 4.221 | True
+hand 3 12 pages | Q ring by ending quarter by prefix rule tall | 5.612 | 4.209 | True
+hand 3 12 pages | Q ring by ending quarter by e rule tall | 5.675 | 4.183 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule first | 5.216 | 4.196 | True
+hand 3 12 pages | Q ring by prefix quarter by ending rule first | 5.613 | 4.218 | True
+hand 3 12 pages | Q ring by e quarter by prefix rule first | 5.216 | 4.097 | True
+hand 3 12 pages | Q ring by e quarter by ending rule first | 5.822 | 4.261 | True
+hand 3 12 pages | Q ring by ending quarter by prefix rule first | 5.613 | 4.254 | True
+hand 3 12 pages | Q ring by ending quarter by e rule first | 5.822 | 4.209 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule last | 5.162 | 4.043 | True
+hand 3 12 pages | Q ring by prefix quarter by ending rule last | 4.884 | 3.896 | True
+hand 3 12 pages | Q ring by e quarter by prefix rule last | 5.162 | 3.937 | True
+hand 3 12 pages | Q ring by e quarter by ending rule last | 4.788 | 3.896 | True
+hand 3 12 pages | Q ring by ending quarter by prefix rule last | 4.884 | 3.896 | True
+hand 3 12 pages | Q ring by ending quarter by e rule last | 4.788 | 3.941 | True
