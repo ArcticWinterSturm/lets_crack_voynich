@@ -50,8 +50,9 @@ Run from data/ (cells append to the .jsonl of the stage; a cell already there is
     env $X ~/voynich_venv/bin/python3 $R register --note '...'
     env $X ~/voynich_venv/bin/python3 $R manuscript
     env $X ~/voynich_venv/bin/python3 $R verdict > results/2026-12-07_grouped_edit_reader/verdict_run.txt
-As a pool try the rows go to stdout (`--rows`), one piece of the cells per try (`--piece 0/8`); `collect <file>`
-appends them to the .jsonl of their stage.
+As a pool try the rows go to stdout (`--rows`) and the cells are given by name (`--names "a;b"`); `collect <file>`
+appends the rows of a try's printout to the .jsonl of their stage. The manuscript run on the pool takes `--expect`,
+the print of the registration, and refuses when its own files or reading layer give another.
 """
 
 from __future__ import annotations
@@ -81,7 +82,8 @@ from box.control import dealt_values
 from box.plaintext import folded17
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parents[2] / "data" / "results" / "2026-12-07_grouped_edit_reader"
+RESULTS = "results/2026-12-07_grouped_edit_reader"
+OUT = HERE.parents[2] / "data" / RESULTS if HERE.name == "2026-12-07_skupiny" else Path(RESULTS)
 REGISTRATION = OUT / "registration.json"
 HANDS = {
     "hand 2": ("f75r", "f75v", "f76r", "f76v", "f77r", "f77v", "f78r", "f78v", "f79r", "f79v", "f80r", "f80v"),
@@ -92,7 +94,7 @@ LADDER = (12, 6, 3)
 RESETS = ("line", "paragraph", "page")
 NULLS = ("stem", "line")
 FORMS = ("edits", "words")
-GATE_PLANTS = ((0.0, "words"), (0.0, "edits"), (0.05, "words"), (0.05, "edits"))
+GATE_PLANTS = ((0.0, "words"), (0.0, "edits"), (0.05, "edits"))
 LANGUAGE = "latin"
 BUDGET = many_to_one.Budget(restarts=20, heats=100, moves=40, hot=6.0, cold=0.3, kicks=10, kick=3, sweeps=30)
 SEED = 20261207
@@ -187,6 +189,16 @@ class Cell:
         what = f"plant {self.form} errors {self.errors} seed {self.seed}" if self.planted else "manuscript"
         return f"{self.stage} | {self.hand} {self.pages} pages | {self.view} {self.reset} | {what}"
 
+    @classmethod
+    def named(cls, name: str) -> Cell:
+        """The cell of a name (a pool try gets its cells by name: it has no file of the stage before)."""
+        stage, text, view, what = name.split(" | ")
+        hand, pages, _ = text.rsplit(" ", 2)
+        if what == "manuscript":
+            return cls(stage, hand, int(pages), *view.split())
+        _, form, _, errors, _, seed = what.split()
+        return cls(stage, hand, int(pages), *view.split(), float(errors), form, int(seed))
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
@@ -195,28 +207,33 @@ def main() -> None:
     )
     parser.add_argument("file", nargs="?", default="")
     parser.add_argument("--minutes", type=float, default=25.0)
-    parser.add_argument("--piece", default="0/1", help="i/n: every n-th cell from the i-th")
+    parser.add_argument(
+        "--piece", default="0/1", help="i/n: every n-th cell from the i-th; or the places of the cells, 3,17,40"
+    )
     parser.add_argument("--rows", action="store_true", help="print the rows instead of appending them (pool try)")
     parser.add_argument(
         "--expect", default="", help="the print of files and reading layer the manuscript run must match"
     )
+    parser.add_argument("--names", default="", help="the cells to run by name, joined by `;` (pool try)")
     parser.add_argument(
-        "--views", default="", help="manuscript on the pool: the registered views as hand:view:reset,..."
+        "--only", default="", help="probe / gate: only cells whose name holds this (several parts joined by +)"
     )
-    parser.add_argument("--only", default="", help="probe / gate: only cells whose name holds this")
     parser.add_argument("--note", default="")
     args = parser.parse_args()
 
+    named = [Cell.named(name) for name in args.names.split(";") if name]
+    if any(cell.stage != args.what for cell in named):
+        raise ValueError(f"--names holds a cell of another stage than {args.what}")
+
     if args.what == "probe":
-        run(pieced(only(probe_cells(), args.only), args.piece), "probe", ("stem",), False, args)
+        run(named or pieced(only(probe_cells(), args.only), args.piece), "probe", ("stem",), False, args)
     elif args.what == "gate":
-        run(pieced(only(gate_cells(), args.only), args.piece), "gate", NULLS, True, args)
+        run(named or pieced(only(gate_cells(), args.only), args.piece), "gate", NULLS, True, args)
     elif args.what == "manuscript":
-        cells = manuscript_cells(args.views) if args.views else registered_cells()
         expect = args.expect or registered()["print"]
         if expect != environment_print():
             raise ValueError("the files or the reading layer are not those of the registration")
-        run(pieced(cells, args.piece), "manuscript", NULLS, True, args)
+        run(named or pieced(registered_cells(), args.piece), "manuscript", NULLS, True, args)
     elif args.what == "register":
         register(args.note)
     elif args.what == "verdict":
@@ -244,7 +261,7 @@ def probe_cells() -> list[Cell]:
 
 
 def gate_cells() -> list[Cell]:
-    """The gate at 12 pages, on the views the probe found there: per form the clean plant and the one with 5 % slips."""
+    """The gate at 12 pages on the views the probe found there: the clean plant of both forms, `edits` with 5 % slips."""
     probe = done(OUT / "probe.jsonl")
     out = []
     for errors, form in GATE_PLANTS:
@@ -257,13 +274,6 @@ def gate_cells() -> list[Cell]:
     return out
 
 
-def manuscript_cells(views: str) -> list[Cell]:
-    return [
-        Cell("manuscript", hand, PAGES, view, reset)
-        for hand, view, reset in (found.split(":") for found in views.split(","))
-    ]
-
-
 def registered_cells() -> list[Cell]:
     return [
         Cell("manuscript", hand, PAGES, entry["view"], entry["reset"])
@@ -273,10 +283,13 @@ def registered_cells() -> list[Cell]:
 
 
 def only(cells: list[Cell], part: str) -> list[Cell]:
-    return [cell for cell in cells if part in cell.name]
+    return [cell for cell in cells if all(found in cell.name for found in part.split("+"))]
 
 
 def pieced(cells: list[Cell], piece: str) -> list[Cell]:
+    """Every n-th cell from the i-th (`i/n`), or the cells at the places named (`3,17,40`)."""
+    if "/" not in piece:
+        return [cells[int(at)] for at in piece.split(",")]
     first, step = map(int, piece.split("/"))
     return cells[first::step]
 
@@ -358,6 +371,11 @@ def measured(cell: Cell, kinds: tuple[str, ...], battery: bool) -> dict:
 def manuscript(hand: str, pages: int = PAGES) -> Text:
     """The first `pages` pages of a hand from box.sources as columns (module, Text)."""
     names = HANDS[hand][:pages]
+    return text_of(f"{hand} {len(names)} pages", names)
+
+
+def text_of(title: str, names: tuple[str, ...]) -> Text:
+    """Pages of box.sources as columns, first reading of every word."""
     stems, edits, written, loci, page_of, paragraph_of, line_of_word = [], [], [], [], [], [], []
     paragraph = line = 0
     for number, name in enumerate(names):
@@ -377,7 +395,7 @@ def manuscript(hand: str, pages: int = PAGES) -> Text:
                 line += 1
             paragraph += 1
     return Text(
-        f"{hand} {len(names)} pages", names, tuple(stems), tuple(edits), tuple(written), tuple(loci),
+        title, names, tuple(stems), tuple(edits), tuple(written), tuple(loci),
         np.array(page_of), np.array(paragraph_of), np.array(line_of_word),
     )  # fmt: skip
 
@@ -732,9 +750,8 @@ def register(note: str) -> None:
     undecided = []
     for view in edit_digits.VIEWS:
         for reset in RESETS:
-            cells = [Cell("gate", hand, PAGES, view, reset, errors) for hand in HANDS for errors in (0.0, 0.05)]
-            clean = [gate.get(cell.name, {}).get("read", False) for cell in cells if cell.errors == 0.0]
-            if all(clean):
+            clean = [Cell("gate", hand, PAGES, view, reset, 0.0, form).name for hand in HANDS for form in FORMS]
+            if all(gate.get(name, {}).get("read", False) for name in clean):
                 entries.append({"view": view, "reset": reset})
             else:
                 undecided.append(f"{view} {reset}")
@@ -758,8 +775,8 @@ def register(note: str) -> None:
         "read": READ_RULE + "; z (in the nulls' sigma) beside, it decides nothing",
         "verdict": {
             "reads": "a view (view x reset) READ in both hands",
-            "no": "the hands are not read and the gate read the clean plant of that view in both hands at 12 pages",
-            "undecided": "the probe or the gate did not read the clean plant of the view in both hands; such views are not run on the manuscript",
+            "no": "the hands are not read and the gate read the clean plants of that view (both forms, `words` and `edits`) in both hands at 12 pages",
+            "undecided": "the probe or the gate did not read a clean plant of the view (either form, either hand); such views are not run on the manuscript",
             "views": f"{len(entries)} views, each needs both hands; a view that reads is reported with the count of views beside it",
         },
         "gate_read": sorted(name for name, row in gate.items() if row.get("read")),
