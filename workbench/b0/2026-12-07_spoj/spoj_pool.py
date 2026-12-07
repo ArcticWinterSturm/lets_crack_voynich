@@ -28,6 +28,7 @@ import sys
 import json
 import base64
 import argparse
+import functools
 import dataclasses
 from pathlib import Path
 
@@ -152,8 +153,12 @@ def missing(mode: str) -> list[tuple[spoj_run.Cell, str]]:
 
 
 def work_of(cell: spoj_run.Cell, part: str) -> float:
-    words = len(spoj_text.manuscript(cell.unit, cell.pages))
-    return words * (1 if part == "text" else spoj.DRAWS) * FAMILY_WORK[cell.axis.family]
+    return words_of(cell.unit, cell.pages) * (1 if part == "text" else spoj.DRAWS) * FAMILY_WORK[cell.axis.family]
+
+
+@functools.cache
+def words_of(unit: str, pages: int) -> int:
+    return len(spoj_text.manuscript(unit, pages))
 
 
 def shards_of(parts: list[tuple[spoj_run.Cell, str]], count: int) -> list[list[tuple[spoj_run.Cell, str]]]:
