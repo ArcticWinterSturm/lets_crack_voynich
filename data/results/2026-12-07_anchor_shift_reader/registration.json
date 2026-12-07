@@ -1,0 +1,967 @@
+{
+ "sha256": "5f9e455c391369e4dabeb176f72352886b8ea392b82668cf131d980fe1d7638d",
+ "registration": {
+  "name": "anchor_shift_reader",
+  "origin": "hypothesis of an outside reader, taken up on RemoteFox's word of 7 Dec 2026; not his sentence",
+  "question": "Does a stretch of one hand read as a language when every word carries one letter, letter = alphabet[(pos(stem N4) + delta(adjustment)) mod 17], the order of the alphabet unknown, no word dropped?",
+  "anchor": "pos(stem) is a searched value per stem (free: the envelope) or GIVEN by the place on the row of ring 2 of f57v (box.sources.wheel.row) of one sign of the stem: tall = its first tall sign, else its first sign on the row; first; last. A stem with no sign of the row: one common searched place (bare common) or unread (bare unread). Rules written before any run of them.",
+  "sum": "the three parts of a summed shift are the edit of box.battery.edit_digits (prefix, number of e capped at 3, ending without e)",
+  "note": "Registered after the gate on planted texts and before any run on the manuscript. Additions of 7 Dec before this registration: the anchor from the wheel with the null r2_order, the clean parts of a summed shift, the side rule for f57r + f66r. C_RULE and ORDER_RULE are side readings, the verdict stands on READ_RULE alone.",
+  "split": "pages of the text alternately: 1st, 3rd, ... learning, 2nd, 4th, ... held out; a held-out word is read when every parameter of it was seen in learning, else unread (a slip for the battery)",
+  "search": {
+   "restarts": 8,
+   "heats": 100,
+   "moves": 40,
+   "hot": 6.0,
+   "cold": 0.3,
+   "kicks": 10,
+   "kick": 3,
+   "sweeps": 30,
+   "classes": null,
+   "fits": 10000,
+   "polish": 3,
+   "runs": 1,
+   "warm": 0.0,
+   "draws": 20,
+   "seed": 20261207
+  },
+  "nulls": {
+   "line": "inner words of every line in a new order, first and last word in place",
+   "adjust": "adjustments dealt among the words of the same stem within the page, stems in place",
+   "r2_order": "only for an anchor from the wheel: the text as it is, read with the seventeen places of the row in a random order before the sum",
+   "all": "whole text in a new order; beside only (Latin cells of the free anchor), no verdict stands on it",
+   "same path": "every draw of every null: key searched anew on its learning pages, held-out pages read, battery solver and split"
+  },
+  "battery": "decrypt.Reading of the held-out pages (a section per page, a read word one place, an unread word a slip), decrypt.solve(shifts=False), decrypt.segment: C_latin, E_covered",
+  "read": "C and E above all 20 draws of each of the nulls of the axis (`line` and `adjust`); z (decrypt.z_against, in units of the nulls' sigma since ef029ab7, about 1.41 times the z of the results up to I420) is shown beside and decides nothing",
+  "beside": "C above all 20 draws of each of the nulls of the axis: the weaker reading, registered because on the planted texts E passes or fails by one or two draws; never the verdict",
+  "verdict": {
+   "reads": "a view (axis x language) READ in both hands whose plant the gate READ in both hands (gate_read)",
+   "no": "a view with gate_read whose hands are not both READ",
+   "undecided": "a view without gate_read: the gate did not read its plant in both hands by the rule. Such a view is run only for the weaker reading beside: `C stands` when C of both hands is above all draws of both nulls, `C does not stand` otherwise; its plant passed that in both hands",
+   "views": "41 views (axis x language x length), each needs every unit of its length (both hands; f57r + f66r alone); a view that reads is reported with the count of views beside it, not picked as the best"
+  },
+  "gate_passed": [
+   "hand 2 12 pages | sum free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor first bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor last bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | italian | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | latin | plant errors 0.05 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | occitan | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | italian | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | mhg | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor first bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor last bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | italian | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | latin | plant errors 0.05 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | occitan | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | mhg | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | occitan | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near merge | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1"
+  ],
+  "gate_failed": [
+   "f57r+f66r 2 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "f57r+f66r 2 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "f57r+f66r 2 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "f57r+f66r 2 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "f57r+f66r 2 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "f57r+f66r 2 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | mhg | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | latin | plant errors 0.05 seed 1",
+   "hand 2 12 pages | sum near | occitan | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | mhg | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | italian | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | latin | plant errors 0.05 seed 1",
+   "hand 3 12 pages | whole free merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole free | latin | plant errors 0.0 seed 1"
+  ],
+  "gate_c_passed": [
+   "hand 2 12 pages | sum free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum free | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor first bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor last bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | italian | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | latin | plant errors 0.05 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare common | occitan | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near anchor tall bare unread | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | italian | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | latin | plant errors 0.05 seed 1",
+   "hand 2 12 pages | sum near | mhg | plant errors 0.0 seed 1",
+   "hand 2 12 pages | sum near | occitan | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near merge | latin | plant errors 0.0 seed 1",
+   "hand 2 12 pages | whole near | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 3 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 2 6 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum free | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor first bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor last bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | italian | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | latin | plant errors 0.05 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | mhg | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare common | occitan | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near anchor tall bare unread | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | mhg | plant errors 0.0 seed 1",
+   "hand 3 12 pages | sum near | occitan | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near merge | latin | plant errors 0.0 seed 1",
+   "hand 3 12 pages | whole near | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 3 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole free | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1",
+   "hand 3 6 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1"
+  ],
+  "side_rule": {
+   "what": "only for f57r + f66r (2 pages: the key and the alphabet are searched on f66r, f57r is read), named a SIDE rule: `order` above all 20 draws of each of the nulls of the axis. It does not go through the battery (on the 87 held-out words of f57r the battery's solver does not read even a plant that is returned whole), so standing by it means `worth a second run`, never `reads`; under the main rule the stretch stays undecided. Run only on the axes whose plant it knows.",
+   "plants_known": [
+    "f57r+f66r 2 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1",
+    "f57r+f66r 2 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1"
+   ],
+   "false_pass": "6 of 360 draws"
+  },
+  "manuscript": [
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "free",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "free",
+     "merge": true,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": true,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "free",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "free",
+     "merge": true,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "occitan",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "mhg",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": true,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "free",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "free",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "italian",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "occitan",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "free",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "free",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "free",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "unread"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "unread"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "unread"
+    },
+    "language": "latin",
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "free",
+     "merge": false,
+     "anchor": "free",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": false,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 6,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 3,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "gate_read": true,
+    "side_order": false
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 2,
+    "units": [
+     "f57r+f66r"
+    ],
+    "gate_read": false,
+    "side_order": true
+   },
+   {
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "language": "latin",
+    "pages": 2,
+    "units": [
+     "f57r+f66r"
+    ],
+    "gate_read": false,
+    "side_order": true
+   }
+  ],
+  "files": {
+   "workbench/b0/2026-12-07_kotva/anchor_common.py": "2d4fadcd01f88d005882a46ff5ac8a006f58c09360edea7003c4d97584d60c8f",
+   "workbench/b0/2026-12-07_kotva/anchor_run.py": "ca5843584dfde7ba221ca2bc2698444aebf76c761ead9c7c24062d4644774b6c",
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "scripts/box/battery/additive_key.py": "c3e4c69931808e90796d0c39a1adaddc9eca98d2e3a133f2ad06376744c1748b",
+   "scripts/box/battery/edit_digits.py": "f6699ae4426a2fb37da15d299e07a36babfc80e211628f79297202804742c71f",
+   "scripts/box/battery/additive_key_native.c": "bb7179e9745e549aaa0ae169b3c223a55c03640a59b2e83188cec72158284a63",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/decrypt.py": "4e873441dddc316f0410440fe76ead1641647efa9cb2cb073b7d651248b4ce79",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/control/dealt_values.py": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-07T17:16:18+00:00"
+ }
+}
