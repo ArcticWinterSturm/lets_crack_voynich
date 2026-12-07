@@ -81,6 +81,7 @@ FILES = (
     "workbench/b0/2026-12-05_homofon/homofon_common.py",
     "workbench/b0/2026-12-04_kmen/stem_common.py",
     "scripts/box/battery/additive_key.py",
+    "scripts/box/battery/edit_digits.py",
     "scripts/box/battery/additive_key_native.c",
     "scripts/box/battery/many_to_one.py",
     "scripts/box/battery/many_to_one_native.c",
