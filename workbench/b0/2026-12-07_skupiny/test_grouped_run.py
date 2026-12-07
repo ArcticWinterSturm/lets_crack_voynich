@@ -95,3 +95,26 @@ def test_piece_and_cells():
     cells = grouped.probe_cells()
     assert len(cells) == len({cell.name for cell in cells}) == 3 * 2 * 2 * 10 * 3
     assert grouped.pieced(cells, "1/4") == cells[1::4]
+
+
+def test_carriers_skip_words_and_the_plant_writes_only_into_them(shape):
+    view = grouped.hand_views("hand 2")["k2s4"]
+    mask = grouped.carriers(shape)
+    assert 0.3 < mask.mean() < 0.9
+    chains, left = grouped.page_symbols(shape, view, "line", 0, carrier=True)
+    assert sum(len(chain) for chain in chains) * view.k + left == len(shape) and left > (~mask).sum()
+    plant = grouped.planted(shape, view, "line", 0.0, 1, "words", carrier=True)
+    assert all(plant.text.stems[at] == shape.stems[at] for at in np.flatnonzero(~mask))
+    model = folded17.trained(grouped.LANGUAGE, folded17.held_out_text(grouped.LANGUAGE))
+    found = grouped.read(plant.text, view, "line", model, np.random.default_rng(1), SMALL, carrier=True)
+    assert grouped.letters_back(found, plant, plant.text, view, "line", True) > 0.7
+
+
+def test_added_cells_have_names_that_read_back():
+    cells = grouped.addition_gate_cells()
+    assert len(cells) == (3 * 3 * 3 + 9 * 3) * 2
+    assert all(grouped.Cell.named(cell.name) == cell for cell in cells)
+    assert (
+        grouped.Cell("manuscript", "hand 2", 12, "k3e", "line").name
+        == "manuscript | hand 2 12 pages | k3e line | manuscript"
+    )

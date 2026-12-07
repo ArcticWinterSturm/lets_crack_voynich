@@ -1,0 +1,3328 @@
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by line, phase 0
+   held-out pages: C -4.553 E 0.389; draws under the text {'order stem': 16, 'c stem': 12, 'e stem': 4, 'order line': 15, 'c line': 11, 'e line': 3}; read False
+   solver on the held-out pages: uilttnuuttunuiseesiuesiummttecstorciitiameeutuusilessepaueetutiiuueaeleemeiuueacteecpotciaaeiuutmasutcciemnuunuiuuasuert
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      l.s.i.i..     solver: o.s.e.e..
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      t.i.u.e..     solver: t.e.i.u..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      u.s.e.i..     solver: i.s.u.e..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      u.u.i.s.a.     solver: i.i.e.s.a.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      u.s.i.r.     solver: i.s.e.m.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      r.u.c.n.     solver: m.i.c.r.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      u.e.c.e..     solver: i.u.c.u..
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      i.a.c.a.a.e.     solver: e.a.c.a.a.u.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      r.r.u.u.     solver: m.m.i.i.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      t.u.u.u..     solver: t.i.i.i..
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      n..     solver: r..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      i.i.t.u..     solver: e.e.t.i..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      e.s.i.c.m.i.     solver: u.s.e.c.l.e.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      s.i.d.e.i.t.     solver: s.e.p.u.e.t.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      c.a.r.u.t.e..     solver: c.a.m.i.t.u..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      r.i.i.i.u.s..     solver: m.e.e.e.i.s..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      e.u.m.t..     solver: u.i.l.t..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      t.o.e.e.t..     solver: t.n.u.u.t..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      t.e.o.e.u..     solver: t.u.n.u.i..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      s.i.i.s.u..     solver: s.e.e.s.i..
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by paragraph, phase 1
+   held-out pages: C -4.457 E 0.409; draws under the text {'order stem': 7, 'c stem': 19, 'e stem': 4, 'order line': 11, 'c line': 17, 'e line': 7}; read False
+   solver on the held-out pages: iiuuiscuuiisitseientieniuuueasinaaineiutasaeeanicsnnsduassiuatunneseuseueueasuresseiunrateseunnaresnrrraiiscisinieunesme
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      .e.i.t.s.     solver: .i.e.n.s.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      i.s.e.i.i     solver: e.s.i.e.e
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      .e.s.n.n.     solver: .i.s.t.t.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      e.e.s.t.u.     solver: i.i.s.n.u.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      e.t.c.n.     solver: i.n.a.t.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      n.e.a.m.     solver: t.i.r.m.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      .u.n.u.t.     solver: .u.t.u.n.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      s.u.a.u.u.o.     solver: s.u.r.u.u.a.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      n.n.e.e.     solver: t.t.i.i.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      i.e.e.e.s     solver: e.i.i.i.s
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      .u.     solver: .u.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      .i.t.a.u.     solver: .e.n.r.u.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      .e.i.n.c.u.i     solver: .i.e.t.a.u.e
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      .s.m.u.t.s.a     solver: .s.m.u.n.s.r
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      .a.i.c.t.u.n.     solver: .r.e.a.n.u.t.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      n.s.s.c.e.t.i     solver: t.s.s.a.i.n.e
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      .e.e.u.u.     solver: .i.i.u.u.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      .e.s.d.u.u.     solver: .i.s.c.u.u.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      .e.e.s.e.n.     solver: .i.i.s.i.t.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      .s.i.e.i.t.     solver: .s.e.i.e.n.
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by page, phase 0
+   held-out pages: C -4.596 E 0.366; draws under the text {'order stem': 8, 'c stem': 6, 'e stem': 1, 'order line': 13, 'c line': 6, 'e line': 1}; read False
+   solver on the held-out pages: iilaeoeluuandiiseaiisissiittaaeusacruiiestiusruulsiidiiernrseeanaioiieueleeteoeluaauueeuprsustaeadsssuiesuuunioeloeisiiu
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      r.e.e.i.i     solver: c.s.s.u.u
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      .u.a.e.e.     solver: .a.e.s.s.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      t.e.a.e.e     solver: i.s.e.s.s
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      .t.e.a.s.a     solver: .i.s.e.i.e
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .t.s.t.e     solver: .i.i.i.s
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      .e.n.u.c     solver: .s.t.a.m
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      m.a.u.a.i     solver: o.e.a.e.u
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .s.s.u.s.l.e     solver: .i.i.a.i.t.s
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      .e.e.t.e     solver: .s.s.i.s
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      .e.t.t.e.     solver: .s.i.i.s.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      l.i     solver: t.u
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      .s.e.u.c.     solver: .i.s.a.m.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      a.e.e.u.d.i.     solver: e.s.s.a.r.u.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      e.i.p.a.i.s.     solver: s.u.l.e.u.i.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      u.u.n.t.s.a.e     solver: a.a.t.i.i.e.s
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .u.i.s.t.t.i.     solver: .a.u.i.i.i.u.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      a.t.d.s.i     solver: e.i.r.i.u
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      .m.i.d.u.u.     solver: .o.u.r.a.a.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      s.o.c.a.t.e     solver: i.n.m.e.i.s
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      .i.s.t.a.e.     solver: .u.i.i.e.s.
+
+== k3prefix (product of 3): prefix: - | qo | o y; reset by line, phase 0
+   held-out pages: C -4.329 E 0.425; draws under the text {'order stem': 19, 'c stem': 19, 'e stem': 4, 'order line': 18, 'c line': 12, 'e line': 2}; read False
+   solver on the held-out pages: rcuuaiieuoinsairsiiusunuoeiuliisinsieiriiesseiiuuiisiimtusiisiicncccoslicstuaniaioneaciasissesgiaap / prpiremunittapetpi
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 2 0 0 0 2 0 2
+   key      d..i..t..     solver: p..i..r..
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 2 2 1 1 2 1
+   key      e..p..g..     solver: u..m..d..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 0 0 1 0 2 0 0 0
+   key      a..d..i..     solver: a..p..i..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 2 0 1 0
+   key      s..s..u...     solver: e..e..s...
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 2 0
+   key      m..r....     solver: c..l....
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 0 2 0 1 0 0 0
+   key      t..s....     solver: r..e....
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      i..i..i..     solver: i..i..i..
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      i..i..i..i..     solver: i..i..i..i..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 2 0 0 0
+   key      r..o....     solver: l..t....
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 2 0 0 0
+   key      i..d..i..     solver: i..p..i..
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      u..     solver: s..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 2 0 2 0 2 0 0 2
+   key      o..t..n..     solver: t..r..n..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 2 0 0 0 2 1 2 0 0 0
+   key      n..i..b..i..     solver: n..i..g..i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 2 1 0 0 0 0 1
+   key      s..n..u..e..     solver: e..n..s..u..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   2 1 1 1 2 0 1 2 0 1 0 0 0
+   key      r..a..a..u...     solver: l..a..a..s...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 2 1 0 0 1 1 0
+   key      c..i..m..l...     solver: o..i..c..n...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 1 2 1 0 0 0 1
+   key      t..m..e..     solver: r..c..u..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 2 0 0 0 0 0 0 0
+   key      e..a..i....     solver: u..a..i....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      i..s..e....     solver: i..e..u....
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 2 1 2
+   key      c..i..n....     solver: o..i..n....
+
+== k3prefix (product of 3): prefix: - | qo | o y; reset by paragraph, phase 0
+   held-out pages: C -4.276 E 0.410; draws under the text {'order stem': 13, 'c stem': 17, 'e stem': 3, 'order line': 18, 'c line': 20, 'e line': 3}; read False
+   solver on the held-out pages: neeetiiuetiostinsiieouumiteuiauieieosiuiliiussuiieisiuiiemesiisiieoteetsusassmetoitieautasoeieeinantooiu / adniaeiceotoo
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 2 0 0 0 2 0 2
+   key      o..i..p..     solver: a..i..l..
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 2 2 1 1 2 1
+   key      s..f..m..     solver: e..p..n..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 0 0 1 0 2 0 0 0
+   key      u..l..i..     solver: t..n..i..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 2 0 1 0
+   key      e..e..d..r     solver: u..u..d..a
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 2 0
+   key      ..u..o..     solver: ..t..a..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 0 2 0 1 0 0 0
+   key      p..e..i.     solver: l..u..i.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      i..i..i..     solver: i..i..i..
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      i..i..i..i..     solver: i..i..i..i..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 2 0 0 0
+   key      a..c..i.     solver: c..m..i.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 2 0 0 0
+   key      .s..c..s.     solver: .e..m..e.
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 2 0 2 0 2 0 0 2
+   key      c..p..n..     solver: m..l..o..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 2 0 0 0 2 1 2 0 0 0
+   key      n..i..b..i..     solver: o..i..b..i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 2 1 0 0 0 0 1
+   key      e..n..t..s..     solver: u..o..s..e..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   2 1 1 1 2 0 1 2 0 1 0 0 0
+   key      t..o..o..t..r     solver: s..a..a..s..a
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 2 1 0 0 1 1 0
+   key      ..i..m..s..t.     solver: ..i..n..e..s.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 1 2 1 0 0 0 1
+   key      m..s..s..     solver: n..e..e..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 2 0 0 0 0 0 0 0
+   key      s..u..i....     solver: e..t..i....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      i..e..s....     solver: i..u..e....
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 2 1 2
+   key      u..i..n....     solver: t..i..o....
+
+== k3prefix (product of 3): prefix: - | qo | o y; reset by page, phase 1
+   held-out pages: C -4.395 E 0.469; draws under the text {'order stem': 7, 'c stem': 11, 'e stem': 17, 'order line': 8, 'c line': 8, 'e line': 15}; read False
+   solver on the held-out pages: musaiiitiuainoniiuiiiscuuetasuiauisisriiunciiltiuiistiiuiianiaiisiiriuoreststasnirieciiaesenuntittioerennis / mpciasirsn
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 2 0 0 0 2 0 2
+   key      .c..n..o.     solver: .a..n..c.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 2 2 1 1 2 1
+   key      .m..e..f.     solver: .a..u..m.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 0 0 1 0 2 0 0 0
+   key      .s..o..i.     solver: .t..c..i.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 2 0 1 0
+   key      .e..b..u..     solver: .u..o..s..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 2 0
+   key      p..l..a.     solver: d..l..e.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 0 2 0 1 0 0 0
+   key      .o..e..n     solver: .c..u..n
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      .i..i..i.     solver: .i..i..i.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      .i..i..i..s.     solver: .i..i..i..t.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 2 0 0 0
+   key      .u..t..i     solver: .s..e..i
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 2 0 0 0
+   key      ..u..t..u     solver: ..s..e..s
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      ..n     solver: ..n
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 2 0 2 0 2 0 0 2
+   key      ..o..t..t     solver: ..c..e..e
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 2 0 0 0 2 1 2 0 0 0
+   key      .o..n..r..i.     solver: .c..n..r..i.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 2 1 0 0 0 0 1
+   key      .e..r..i..m.     solver: .u..r..i..a.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   2 1 1 1 2 0 1 2 0 1 0 0 0
+   key      .p..d..d..i..     solver: .d..p..p..i..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 2 1 0 0 1 1 0
+   key      c..i..m..a..s     solver: a..i..a..e..t
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 1 2 1 0 0 0 1
+   key      .f..e..u.     solver: .m..u..s.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 2 0 0 0 0 0 0 0
+   key      .m..i..i..i     solver: .a..i..i..i
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      ..s..i..e..     solver: ..t..i..u..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 2 1 2
+   key      c..i..n..g.     solver: a..i..n..o.
+
+== k3e (product of 3): e: 0 | 1 | 2 3; reset by line, phase 2
+   held-out pages: C -4.449 E 0.398; draws under the text {'order stem': 19, 'c stem': 13, 'e stem': 5, 'order line': 19, 'c line': 17, 'e line': 4}; read False
+   solver on the held-out pages: suiaiecmcusucuectinusseuciiecietureaioneeaemulaatracmaaidenniueiinsciett / aamdelmaaidudqarmsotauumomaddolalmdamumquomst
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 1 0 1 0 1 0 1
+   key      ..n..i...     solver: ..t..e...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 2 2 0 1 2 0 1 0
+   key      ..o..o...     solver: ..o..o...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 2 2 0 2 1 0
+   key      ..o..p...     solver: ..o..r...
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      ..a..e....     solver: ..u..a....
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 0 1 2 1 0
+   key      ..n..d..     solver: ..t..m..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 2 1 2 2 0 0 0
+   key      ..c..s..     solver: ..l..i..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   2 0 1 1 1 0 2 1 1
+   key      ..e..p...     solver: ..a..r...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 2 0 1 0 0 1
+   key      ..t..a..e...     solver: ..s..u..a...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 1 2 1 1 2 2
+   key      ..d..c..     solver: ..m..l..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 2 0 2 1 1 0
+   key      ..u..c...     solver: ..c..l...
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 2
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      ..e..n...     solver: ..a..t...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      ..s..i..s...     solver: ..i..e..i...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 2
+   key      ..i..a..u...     solver: ..e..u..c...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 2 1 2 1 0 1 1 0 0 0 1 0
+   key      ..d..a..s....     solver: ..m..u..i....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 2 0 0 0 0 1 1 1 0 0 0 0
+   key      ..s..a..e....     solver: ..i..u..a....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      ..t..a...     solver: ..s..u...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      ..s..e..s..     solver: ..i..a..i..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 2 1 0
+   key      ..i..u..d..     solver: ..e..c..m..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      ..u..a..t..     solver: ..c..u..s..
+
+== k3e (product of 3): e: 0 | 1 | 2 3; reset by paragraph, phase 2
+   held-out pages: C -4.564 E 0.436; draws under the text {'order stem': 3, 'c stem': 16, 'e stem': 14, 'order line': 10, 'c line': 18, 'e line': 14}; read False
+   solver on the held-out pages: risuseatairiaieotsoiauaassresuslaasetioueuesdustaeieusimuiuturuateaueuieiuusaieiesiscieuuessduaiemir / cuauienmtoeessaea
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 1 0 1 0 1 0 1
+   key      ..t..i..p     solver: ..c..t..m
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 2 2 0 1 2 0 1 0
+   key      ..i..i..i     solver: ..t..t..t
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 2 2 0 2 1 0
+   key      ..g..d..u     solver: ..n..u..a
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      ..a..s..p.     solver: ..e..s..m.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 0 1 2 1 0
+   key      .r..c..g     solver: .r..n..n
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 2 1 2 2 0 0 0
+   key      ..b..e..     solver: ..d..i..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   2 0 1 1 1 0 2 1 1
+   key      ..u..d..s     solver: ..a..u..s
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 2 0 1 0 0 1
+   key      ..r..a..s..c     solver: ..r..e..s..n
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 1 2 1 1 2 2
+   key      ..c..b..     solver: ..n..d..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 2 0 2 1 1 0
+   key      a..n..r..     solver: e..o..r..
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 2
+   key      m..     solver: u..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      ..s..t..m     solver: ..s..c..u
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      ..e..i..e..i     solver: ..i..t..i..t
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 2
+   key      ..i..a..u..l     solver: ..t..e..a..u
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 2 1 2 1 0 1 1 0 0 0 1 0
+   key      ..c..a..e..t.     solver: ..n..e..i..c.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 2 0 0 0 0 1 1 1 0 0 0 0
+   key      .i..u..r..e..     solver: .t..a..r..i..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      ..r..a...     solver: ..r..e...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      ..e..s..e..     solver: ..i..s..i..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 2 1 0
+   key      ..i..u..t..     solver: ..t..a..c..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      ..u..a..r..     solver: ..a..e..r..
+
+== k3e (product of 3): e: 0 | 1 | 2 3; reset by page, phase 0
+   held-out pages: C -4.604 E 0.444; draws under the text {'order stem': 12, 'c stem': 6, 'e stem': 16, 'order line': 11, 'c line': 11, 'e line': 16}; read False
+   solver on the held-out pages: uantuiiuiiiusnentnnectuscuuntiuaauiurttuaetusduiaieruttasaeicinettuutlnusnutuaeassieueuasiriercaatiileustusn / ecimeotoo
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 2 1 0 1 0 1 0 1
+   key      o..s..e..     solver: c..t..u..
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 2 2 0 1 2 0 1 0
+   key      o..c..s..     solver: c..r..t..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 2 2 0 2 1 0
+   key      i..e..e..     solver: e..u..u..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      s..r..a..o     solver: t..e..a..c
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 0 1 2 1 0
+   key      ..e..e..     solver: ..u..u..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 2 1 2 2 0 0 0
+   key      n..e..a.     solver: n..u..a.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   2 0 1 1 1 0 2 1 1
+   key      d..n..r..     solver: l..n..e..
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 2 0 1 0 0 1
+   key      a..i..d..a..     solver: a..e..l..a..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 1 2 1 1 2 2
+   key      r..r..e.     solver: e..e..u.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 2 0 2 1 1 0
+   key      .b..o..i.     solver: .o..c..e.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 2
+   key      .o.     solver: .c.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      .s..s..i.     solver: .t..t..e.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      u..u..i..u..     solver: i..i..e..i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 2
+   key      i..i..n..c..     solver: e..e..n..r..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 2 1 2 1 0 1 1 0 0 0 1 0
+   key      u..e..n..a..c     solver: i..u..n..a..r
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 2 0 0 0 0 1 1 1 0 0 0 0
+   key      ..u..t..i..a.     solver: ..i..s..e..a.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      r..i..n..     solver: e..e..n..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      s..a..u..u.     solver: t..a..i..i.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 2 1 0
+   key      .a..u..u..u     solver: .a..i..i..i
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      ..a..t..n..     solver: ..a..s..n..
+
+== k3ending (product of 3): ending: - | y aiin | dy ain; reset by line, phase 2
+   held-out pages: C -4.559 E 0.459; draws under the text {'order stem': 16, 'c stem': 11, 'e stem': 14, 'order line': 10, 'c line': 3, 'e line': 18}; read False
+   solver on the held-out pages: uieetruitccesstiatieciilorciicatrieiaitltiiacecutreineueusouacteucacieii / neiunecietcsciaeuestituituceisucuuisiouecorni
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 2 2 0 1 2 0 0 0
+   key      ..e..a...     solver: ..i..e...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      ..l..i...     solver: ..u..t...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      ..a..c...     solver: ..e..r...
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      ..u..e....     solver: ..c..i....
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      ..e..t..     solver: ..i..i..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 1
+   key      ..t..u..     solver: ..i..c..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      ..e..m...     solver: ..i..o...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      ..u..e..u...     solver: ..c..i..c...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      ..c..r..     solver: ..r..u..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      ..r..r...     solver: ..u..u...
+   f57r.5   qokcho daiin cheeodam
+   digits   0 1 0
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 1 0
+   key      ..d..o...     solver: ..u..n...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 2 0 0
+   key      ..e..a..u...     solver: ..i..e..c...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 2 2 0 2 0 0 0 1
+   key      ..l..i..s...     solver: ..u..t..a...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      ..m..a..i....     solver: ..o..e..t....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      ..s..c..r....     solver: ..a..r..u....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 2 0 1 0
+   key      ..r..e...     solver: ..u..i...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 2 0 0 2 1 1 0 1 0
+   key      ..a..a..i..     solver: ..e..e..t..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 2 0 0 2 2 2 1
+   key      ..c..l..t..     solver: ..r..u..i..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      ..i..u..u..     solver: ..t..c..c..
+
+== k3ending (product of 3): ending: - | y aiin | dy ain; reset by paragraph, phase 2
+   held-out pages: C -4.622 E 0.488; draws under the text {'order stem': 5, 'c stem': 5, 'e stem': 20, 'order line': 4, 'c line': 2, 'e line': 20}; read False
+   solver on the held-out pages: iiustritseeiaatudsesiuiidimaniuecticaursuuacusutsitciliimcneupuiadinanaeeiicmesauiuiaimamuaiadtuuiil / auilasiseiiumciii
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 2 2 0 1 2 0 0 0
+   key      ..t..i..a     solver: ..i..s..i
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      ..u..c..e     solver: ..u..c..e
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      ..i..n..u     solver: ..s..l..u
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      ..m..a..u.     solver: ..a..i..u.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .m..u..e     solver: .a..u..e
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 1
+   key      ..s..b..     solver: ..t..m..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      ..i..u..r     solver: ..s..u..a
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      ..b..l..b..e     solver: ..m..r..m..e
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      ..n..t..     solver: ..l..i..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      i..t..m..     solver: s..i..a..
+   f57r.5   qokcho daiin cheeodam
+   digits   0 1 0
+   key      s..     solver: t..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 1 0
+   key      ..o..e..u     solver: ..d..e..u
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 2 0 0
+   key      ..t..a..m..a     solver: ..i..i..a..i
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 2 2 0 2 0 0 0 1
+   key      ..u..c..r..e     solver: ..u..c..a..e
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      ..u..u..s..n.     solver: ..u..u..t..l.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .i..a..t..i..     solver: .s..i..i..s..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 2 0 1 0
+   key      ..t..t...     solver: ..i..i...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 2 0 0 2 1 1 0 1 0
+   key      ..i..a..s..     solver: ..s..i..t..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 2 0 0 2 2 2 1
+   key      ..n..u..s..     solver: ..l..u..t..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      ..a..m..m..     solver: ..i..a..a..
+
+== k3ending (product of 3): ending: - | y aiin | dy ain; reset by page, phase 2
+   held-out pages: C -4.753 E 0.414; draws under the text {'order stem': 7, 'c stem': 0, 'e stem': 10, 'order line': 8, 'c line': 0, 'e line': 11}; read False
+   solver on the held-out pages: scaeutiumcsomeommiteuaiuseonuetmuseastuesiicleemsuaetautsusiittaalineuiitetesmullaiaetseccectrurtacnustccci / ieesmuouic
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 2 2 0 1 2 0 0 0
+   key      ..t..i..m     solver: ..c..e..a
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      ..i..d..n     solver: ..e..a..m
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      ..i..t..p     solver: ..e..c..o
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      ..s..l..b.     solver: ..i..l..n.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .s..p..r     solver: .i..o..i
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 1
+   key      ..a..a..     solver: ..t..t..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      ..e..b..u     solver: ..u..n..s
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      ..a..c..a..r     solver: ..t..r..t..i
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      ..t..u..     solver: ..c..s..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      r..u..s..     solver: i..s..i..
+   f57r.5   qokcho daiin cheeodam
+   digits   0 1 0
+   key      a..     solver: t..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 1 0
+   key      m..t..c..     solver: a..c..r..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 2 0 0
+   key      ..t..o..s..l     solver: ..c..u..i..l
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 2 2 0 2 0 0 0 1
+   key      ..i..d..u..s     solver: ..e..a..s..i
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      ..b..p..a..t.     solver: ..n..o..t..c.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .i..m..u..i..     solver: .e..a..s..e..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 2 0 1 0
+   key      ..u..t..m     solver: ..s..c..a
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 2 0 0 2 1 1 0 1 0
+   key      ..i..o..a..     solver: ..e..u..t..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 2 0 0 2 2 2 1
+   key      r..e..n..t.     solver: i..u..m..c.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      .u..p..n..i     solver: .s..o..m..e
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by line, phase 2
+   held-out pages: C -4.568 E 0.400; draws under the text {'order stem': 13, 'c stem': 6, 'e stem': 8, 'order line': 15, 'c line': 5, 'e line': 7}; read False
+   solver on the held-out pages: eonestitutoenuntieeiicutiuiisesotusiisinntinastiiiiaciiiuseaeeetaedcdtau / tsuumaiosieuausuueuiiiiaremaesteetessceeanits
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..m..u...     solver: ..d..i...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..n..p...     solver: ..a..o...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..m..i...     solver: ..d..e...
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..m..t....     solver: ..d..s....
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      ..c..e..     solver: ..c..t..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..u..r..     solver: ..i..e..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..t..i...     solver: ..s..e...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..u..i..e...     solver: ..i..e..t...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..t..r..     solver: ..s..e..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..n..s...     solver: ..a..i...
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..u..c...     solver: ..i..c...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..r..p..i...     solver: ..e..o..e...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..a..i..n...     solver: ..u..e..a...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..a..c..o....     solver: ..u..c..n....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      ..s..r..o....     solver: ..i..e..n....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..i..p...     solver: ..e..o...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..o..r..t..     solver: ..n..e..s..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..e..s..e..     solver: ..t..i..t..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      ..a..e..p..     solver: ..u..t..o..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by paragraph, phase 2
+   held-out pages: C -4.473 E 0.399; draws under the text {'order stem': 9, 'c stem': 18, 'e stem': 7, 'order line': 2, 'c line': 18, 'e line': 4}; read False
+   solver on the held-out pages: imuueoatstmiusuoicnlsanrismiiuatcmuemoseniaaeaassuaesaunturaanatpnnrartioitimcuaioutetlsteesmieusrue / oerirmmurustaanal
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..l..n..s     solver: ..l..r..a
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..i..c..e     solver: ..u..m..e
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..l..t..o     solver: ..l..i..c
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..l..r..u.     solver: ..l..n..s.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      .p..u..t     solver: .d..s..i
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..r..o..     solver: ..n..c..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..c..t..t     solver: ..m..i..i
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..r..t..a..u     solver: ..n..i..t..s
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..c..i..     solver: ..m..u..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      i..d..s..     solver: u..o..a..
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      m..     solver: p..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..t..m..a     solver: ..i..p..t
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..o..c..t..a     solver: ..c..m..i..t
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..e..t..a..p     solver: ..e..i..t..d
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..u..m..i..i.     solver: ..s..p..u..u.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      .t..a..c..e..     solver: .i..t..m..e..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..t..c...     solver: ..i..m...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..i..i..e..     solver: ..u..u..e..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..d..s..a..     solver: ..o..a..t..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      ..u..a..c..     solver: ..s..t..m..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by page, phase 1
+   held-out pages: C -4.579 E 0.377; draws under the text {'order stem': 4, 'c stem': 10, 'e stem': 1, 'order line': 8, 'c line': 12, 'e line': 0}; read False
+   solver on the held-out pages: muauclcrioeitstsiouiuedseeusuioatseieeollusioiuiiciiieuecieaieoaeiiiicpeieiecartcsuluniatertatamnormitsusie / scaeauaurs
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      .n..c..i.     solver: .a..r..i.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      .u..t..p.     solver: .s..o..m.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      .c..r..s.     solver: .r..a..t.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      .u..i..i..     solver: .s..i..i..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      i..i..r.     solver: i..i..a.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      .e..a..a     solver: .u..e..e
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      .r..p..a.     solver: .a..m..e.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      .e..a..n..i.     solver: .u..e..a..i.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      .r..t..e     solver: .a..o..u
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..i..i..l     solver: ..i..i..n
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ..p     solver: ..m
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..r..d..t     solver: ..a..p..o
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      .r..g..p..i.     solver: .a..d..m..i.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      .o..p..i..t.     solver: .l..m..i..o.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      .s..i..e..m..     solver: .t..i..u..c..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      a..i..a..t..u     solver: e..i..e..o..s
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      .p..e..r.     solver: .m..u..a.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      .e..m..o..m     solver: .u..c..l..c
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..c..i..t..     solver: ..r..i..o..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      a..i..s..u.     solver: e..i..t..s.
+
+== k4e (product of 2): e: 0 | 1 2 3; reset by line, phase 3
+   held-out pages: C -4.406 E 0.369; draws under the text {'order stem': 8, 'c stem': 7, 'e stem': 6, 'order line': 5, 'c line': 3, 'e line': 6}; read False
+   solver on the held-out pages: rctesesauueesraenimusinrrireiacuossomie / mumictaisissariiuuisiiiatstaeiatutitmuimmumusneeearuea / nsicsatemmaeeutseaaec
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 1 0 1 0 1
+   key      ...i.....     solver: ...e.....
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 1 0 1 1 0 1 0
+   key      ...u.....     solver: ...u.....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 1 0 1 1 0
+   key      ...a.....     solver: ...a.....
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      ...m......     solver: ...s......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 0 1 1 1 0
+   key      ...e....     solver: ...t....
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 1 1 1 1 0 0 0
+   key      ...a....     solver: ...a....
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 0 1 1 1 0 1 1 1
+   key      ...a.....     solver: ...a.....
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 1 0 1 0 0 1
+   key      ...n...r....     solver: ...r...i....
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 1 1 1 1 1 1 1
+   key      ...o....     solver: ...i....
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 1 0 1 1 1 0
+   key      ...u.....     solver: ...u.....
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 1
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      ...s.....     solver: ...c.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      ...d...e....     solver: ...n...t....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 1
+   key      ...n...n....     solver: ...r...r....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 0 0 1 0
+   key      ...a...i.....     solver: ...a...e.....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 1 0 0 0 0
+   key      ...d...a.....     solver: ...n...a.....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      ...n.....     solver: ...r.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      ...s...e...     solver: ...c...t...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 1 1 0
+   key      ...i...m...     solver: ...e...s...
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      ...i...m...     solver: ...e...s...
+
+== k4e (product of 2): e: 0 | 1 2 3; reset by paragraph, phase 1
+   held-out pages: C -4.486 E 0.409; draws under the text {'order stem': 17, 'c stem': 16, 'e stem': 8, 'order line': 14, 'c line': 18, 'e line': 8}; read False
+   solver on the held-out pages: iseeemioreacusuioetsuetaueeaimtitsuuetesriiuaiuitoeamanttuaoeumereetitecoo / seoraiiatttsiiiomirosstrisiiiicoiuiiiiirioc
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 1 0 1 0 1
+   key      .d...s...     solver: .c...u...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 1 0 1 1 0 1 0
+   key      r...d...a     solver: s...c...u
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 1 0 1 1 0
+   key      ...d...u.     solver: ...c...t.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      ..n...i...     solver: ..o...e...
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 0 1 1 1 0
+   key      e...e...     solver: i...i...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 1 1 1 1 0 0 0
+   key      e...i...     solver: i...e...
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 0 1 1 1 0 1 1 1
+   key      .n...n...     solver: .o...o...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 1 0 1 0 0 1
+   key      t...i...u...     solver: m...e...t...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 1 1 1 1 1 1 1
+   key      e...e...     solver: i...i...
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 1 0 1 1 1 0
+   key      n...n...e     solver: o...o...i
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 1
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      .a...m...     solver: .u...a...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      .u...a...e..     solver: .t...u...i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 1
+   key      .i...r...n..     solver: .e...s...o..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 0 0 1 0
+   key      .e...r...i...     solver: .i...s...e...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 1 0 0 0 0
+   key      c...t...i...n     solver: n...m...e...o
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      .e...r...     solver: .i...s...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      .i...i.....     solver: .e...e.....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 1 1 0
+   key      .i...t.....     solver: .e...m.....
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      .e...n.....     solver: .i...o.....
+
+== k4e (product of 2): e: 0 | 1 2 3; reset by page, phase 0
+   held-out pages: C -4.639 E 0.404; draws under the text {'order stem': 0, 'c stem': 3, 'e stem': 6, 'order line': 3, 'c line': 6, 'e line': 12}; read False
+   solver on the held-out pages: rittaeeeeocmucutneceusaensesieiuoiennittisiiacrestrsriontiteiaursumeaetennamscuiu / isiiiorusnaiorriiriccistricrrccurior
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 1 0 1 0 1
+   key      n...e...o     solver: m...t...c
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 1 0 1 1 0 1 0
+   key      ...n...e.     solver: ...m...t.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 1 0 1 1 0
+   key      ..n...a..     solver: ..m...e..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      .o...t...l     solver: .c...i...o
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 0 1 1 1 0
+   key      ...l...l     solver: ...o...o
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 1 1 1 1 0 0 0
+   key      ...a...i     solver: ...e...u
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 0 1 1 1 0 1 1 1
+   key      o...o...t     solver: c...c...i
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 1 0 1 0 0 1
+   key      ...t...u...c     solver: ...i...s...r
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 1 1 1 1 1 1 1
+   key      ...c...o     solver: ...r...c
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 1 0 1 1 1 0
+   key      ...o...r.     solver: ...c...n.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 1
+   key      ..d     solver: ..i
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      ...e...t.     solver: ...t...i.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      s...e...s...     solver: a...t...a...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 1
+   key      t...m...m...     solver: i...i...i...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 0 0 1 0
+   key      c...o...a...n     solver: r...c...e...m
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 1 0 0 0 0
+   key      ...a...a...m.     solver: ...e...e...i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      c...m...e     solver: r...i...t
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      ...e...s...     solver: ...t...a...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 1 1 0
+   key      a...a...a..     solver: e...e...e..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      .a...l...o.     solver: .e...o...c.
+
+== k4prefix (product of 2): prefix: - | qo o y; reset by line, phase 3
+   held-out pages: C -4.300 E 0.417; draws under the text {'order stem': 12, 'c stem': 10, 'e stem': 6, 'order line': 9, 'c line': 8, 'e line': 5}; read False
+   solver on the held-out pages: scittincuiiatsetccutuaiiiaideicieseustd / escateteieodciinssderctteiutiiccleiiciaiietruislitauic / uoditiaactteiceiinssi
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 0 0 1 0 1
+   key      ...u.....     solver: ...u.....
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 1 1 1 1 1 1
+   key      ...m.....     solver: ...s.....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 0 1 0 0 0
+   key      ...a.....     solver: ...e.....
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 1 0 1 0
+   key      ...u......     solver: ...u......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 1 0
+   key      ...o....     solver: ...r....
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 0 1 0 1 0 0 0
+   key      ...e....     solver: ...t....
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      ...i.....     solver: ...i.....
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      ...i...i....     solver: ...i...i....
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 1 0 0 0
+   key      ...e....     solver: ...t....
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 1 0 0 0
+   key      ...a.....     solver: ...e.....
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 1 0 1 0 1 0 0 1
+   key      ...a.....     solver: ...e.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 1 0 0 0 1 1 1 0 0 0
+   key      ...u...m....     solver: ...u...s....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 1 1 0 0 0 0 1
+   key      ...l...i....     solver: ...e...i....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 1 0 0 0
+   key      ...a...a.....     solver: ...e...e.....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 0 1 1 0
+   key      ...u...t.....     solver: ...u...l.....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 1 1 1 1 0 0 0 1
+   key      ...m.....     solver: ...s.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 1 0 0 0 0 0 0 0
+   key      ...s...i...     solver: ...c...i...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      ...e...e...     solver: ...t...t...
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 1 1 1
+   key      ...i...d...     solver: ...i...n...
+
+== k4prefix (product of 2): prefix: - | qo o y; reset by paragraph, phase 0
+   held-out pages: C -4.344 E 0.461; draws under the text {'order stem': 13, 'c stem': 11, 'e stem': 17, 'order line': 19, 'c line': 16, 'e line': 13}; read False
+   solver on the held-out pages: eeuiieoiaiueintatnouilitiaesteiussinnitiisainiioerluterssaneiauuesetscarntn / eueasutanteltuesumlauiitiiuunaenuuceieniai
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 0 0 1 0 1
+   key      a...n...a     solver: a...t...a
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 1 1 1 1 1 1
+   key      ...u...c.     solver: ...u...r.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 0 1 0 0 0
+   key      ..r...i..     solver: ..c...i..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 1 0 1 0
+   key      .a...r...p     solver: .a...c...e
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 1 0
+   key      ...m...r     solver: ...m...c
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 0 1 0 1 0 0 0
+   key      ...t...n     solver: ...s...t
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      i...i...i     solver: i...i...i
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      ...i...i...r     solver: ...i...i...c
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 1 0 0 0
+   key      ...t...i     solver: ...s...i
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 1 0 0 0
+   key      ...u...n.     solver: ...u...t.
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 1 0 1 0 1 0 0 1
+   key      r...t...a     solver: c...s...a
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 1 0 0 0 1 1 1 0 0 0
+   key      n...u...e...     solver: t...u...e...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 1 1 0 0 0 0 1
+   key      t...a...s...     solver: s...a...n...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 1 0 0 0
+   key      u...m...t...a     solver: u...m...s...a
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 0 1 1 0
+   key      ...s...a...a.     solver: ...n...a...a.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 1 1 1 1 0 0 0 1
+   key      p...e....     solver: e...e....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 1 0 0 0 0 0 0 0
+   key      u...i......     solver: u...i......
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      i...e......     solver: i...e......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 1 1 1
+   key      d...i......     solver: o...i......
+
+== k4prefix (product of 2): prefix: - | qo o y; reset by page, phase 1
+   held-out pages: C -4.483 E 0.540; draws under the text {'order stem': 2, 'c stem': 1, 'e stem': 20, 'order line': 1, 'c line': 1, 'e line': 20}; read False
+   solver on the held-out pages: ceaiieeaianteniinuniouiateiunituieuttissiuienetiuiaeclatuaneetuuiaauatutsuuaoese / cuintaunsueuuuitrrlauiisiiauenteuuuti
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 0 0 1 0 1
+   key      .a...u...     solver: .n...u...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 1 1 1 1 1 1 1
+   key      n...d...a     solver: a...c...n
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 0 1 0 0 0
+   key      ...u...e.     solver: ...u...e.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 1 0 1 0 1 0
+   key      ..m...u...     solver: ..s...u...
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 1 0 1 1 0
+   key      d...o...     solver: c...a...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 0 1 0 1 0 0 0
+   key      u...t...     solver: u...t...
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 0 0 0 0 0 0 0 0
+   key      .i...i...     solver: .i...i...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 0 0 0 0 0 0 0 0 0 0
+   key      i...i...i...     solver: i...i...i...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 0 1 0 1 0 0 0
+   key      u...t...     solver: u...t...
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 0 0 1 0 1 0 0 0
+   key      e...s...s     solver: e...u...u
+   f57r.5   qokcho daiin cheeodam
+   digits   1 0 0
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 1 0 1 0 1 0 0 1
+   key      u...s...a     solver: u...u...n
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 1 0 0 0 1 1 1 0 0 0
+   key      .s...p...i..     solver: .u...r...i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 0 0 1 1 0 0 0 0 1
+   key      .t...a...n..     solver: .t...n...a..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 1 0 0 0
+   key      .d...o...t...     solver: .c...a...t...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 0 1 1 0
+   key      a...n...n...n     solver: n...a...a...a
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 1 1 1 1 0 0 0 1
+   key      .d...e...     solver: .c...e...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 0 1 1 0 0 0 0 0 0 0
+   key      n...i...i..     solver: a...i...i..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 0 1 0 0 0 1 0 0
+   key      .e...e...n.     solver: .e...e...a.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 0 0 0 0 0 0 1 1 1
+   key      ..i...n...a     solver: ..i...a...n
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by line, phase 1
+   held-out pages: C -4.540 E 0.442; draws under the text {'order stem': 17, 'c stem': 19, 'e stem': 17, 'order line': 20, 'c line': 18, 'e line': 16}; read False
+   solver on the held-out pages: nntraailliauiiaaesuicetilllaiauilitaleeelpiieieestaiauarituuaaiuelaiilaasluaasimdiaaittisuummtnauauiueisuuaatuaealitstaa
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 5 5 0 1 2 3 0 3
+   key      .l.a.i.b.     solver: .n.a.u.r.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 3 3 5 5 3 5 3
+   key      .o.u.i.i.     solver: .r.e.u.u.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 2 2 3 0 5 1 2 1
+   key      .u.a.s.e.     solver: .e.a.t.i.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 3 0 5 0 4 0
+   key      .r.i.p.n..     solver: .c.u.s.o..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   5 5 5 3 1 5 5 1
+   key      .l.u.l..     solver: .n.e.n..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   5 1 5 2 4 1 0 1
+   key      .a.n.t..     solver: .a.o.l..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      .s.e.t.s.     solver: .t.i.l.t.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      .a.a.c.a.a..     solver: .a.a.m.a.a..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   5 1 5 1 5 2 2 2
+   key      .a.a.u..     solver: .a.a.e..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 5 2 5 2 2 0
+   key      .e.r.r.s.     solver: .i.c.c.t.
+   f57r.5   qokcho daiin cheeodam
+   digits   3 1 0
+   key      .t.     solver: .l.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 3 1 5 0 4 1 1 3
+   key      .u.e.u.o.     solver: .e.i.e.r.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 5 0 1 2 4 4 5 2 0 0
+   key      .e.a.n.d.s..     solver: .i.a.o.d.t..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 3 0 0 2 5 3 2 0 0 0 4
+   key      .a.u.i.s.i..     solver: .a.e.u.t.u..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 1 5 5 0 4 0 2 1
+   key      .c.u.a.e.m.e.     solver: .m.e.a.i.s.i.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 0 0 0 0 4 5 2 2 5 3 0
+   key      .m.i.n.r.e.a.     solver: .s.u.o.c.i.a.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 5 5 5 5 2 0 1 3
+   key      .l.l.s.o.     solver: .n.n.t.r.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 5 3 0 2 1 1 0 1 0
+   key      .a.a.e.t.t.     solver: .a.a.i.l.l.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 5 0 0 2 5 2 1
+   key      .e.a.i.e.e.     solver: .i.a.u.i.i.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 0 0 1 2 2 0 5 5 3
+   key      .a.a.u.p.i.     solver: .a.a.e.s.u.
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by paragraph, phase 1
+   held-out pages: C -4.590 E 0.452; draws under the text {'order stem': 20, 'c stem': 18, 'e stem': 18, 'order line': 19, 'c line': 16, 'e line': 14}; read False
+   solver on the held-out pages: ccenuoeiiuusieoauttemeeiiiiauoutenieacdiuseiireuisetsciaosunueettaoerseiarersiiassaudrapeasareeuiistiiircusiusituiiretaa
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 5 5 0 1 2 3 0 3
+   key      .m.e.c.o.     solver: .c.a.t.t.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 3 3 5 5 3 5 3
+   key      e.o.m.i.i     solver: a.t.c.e.e
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 2 2 3 0 5 1 2 1
+   key      .a.p.n.i.     solver: .u.o.r.e.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 3 0 5 0 4 0
+   key      u.a.p.n.b.     solver: i.u.o.r.d.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   5 5 5 3 1 5 5 1
+   key      m.c.a.n.     solver: c.t.u.r.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   5 1 5 2 4 1 0 1
+   key      n.l.a.e.     solver: r.m.u.a.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      .i.i.t.i.     solver: .e.e.i.e.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      s.t.e.t.t.e.     solver: s.i.a.i.i.a.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   5 1 5 1 5 2 2 2
+   key      n.n.l.a.     solver: r.r.m.u.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 5 2 5 2 2 0
+   key      e.u.u.a.o     solver: a.i.i.u.t
+   f57r.5   qokcho daiin cheeodam
+   digits   3 1 0
+   key      .t.     solver: .i.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 3 1 5 0 4 1 1 3
+   key      .s.n.a.r.     solver: .s.r.u.n.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 5 0 1 2 4 4 5 2 0 0
+   key      .u.e.u.d.i.i     solver: .i.a.i.p.e.e
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 3 0 0 2 5 3 2 0 0 0 4
+   key      .p.i.c.i.s.t     solver: .o.e.t.e.s.i
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 1 5 5 0 4 0 2 1
+   key      .t.i.a.n.b.i.     solver: .i.e.u.r.d.e.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 0 0 0 0 4 5 2 2 5 3 0
+   key      e.s.s.d.a.c.i     solver: a.s.s.p.u.t.e
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 5 5 5 5 2 0 1 3
+   key      .m.m.i.r.     solver: .c.c.e.n.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 5 3 0 2 1 1 0 1 0
+   key      .a.p.i.t.t.     solver: .u.o.e.i.i.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 5 0 0 2 5 2 1
+   key      .a.a.s.u.i.     solver: .u.u.s.i.e.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 0 0 1 2 2 0 5 5 3
+   key      .p.e.a.o.c.     solver: .o.a.u.t.t.
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by page, phase 1
+   held-out pages: C -4.564 E 0.456; draws under the text {'order stem': 7, 'c stem': 14, 'e stem': 16, 'order line': 13, 'c line': 20, 'e line': 20}; read False
+   solver on the held-out pages: mmadeouuesetseioseamxiluaeriiieenttipeaemnatsiairacesatsmiuanstdeiattenuisuieiursiaessetneealiistuueiiairiertriuriumitii
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 5 5 0 1 2 3 0 3
+   key      .o.e.m.u.     solver: .m.e.t.i.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 3 3 5 5 3 5 3
+   key      e.p.o.a.a     solver: e.x.m.u.u
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 2 2 3 0 5 1 2 1
+   key      .l.n.c.t.     solver: .c.n.r.i.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 3 0 5 0 4 0
+   key      e.l.n.u.n.     solver: e.c.n.i.n.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   5 5 5 3 1 5 5 1
+   key      o.b.m.c.     solver: m.o.t.r.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   5 1 5 2 4 1 0 1
+   key      c.r.e.e.     solver: r.l.e.e.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 2 0 2 1 1 0 2 0
+   key      .i.t.t.i.     solver: .a.i.i.a.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 1 1
+   key      s.t.a.t.t.a.     solver: s.i.u.i.i.u.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   5 1 5 1 5 2 2 2
+   key      c.c.r.l.     solver: r.r.l.c.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 5 2 5 2 2 0
+   key      e.e.e.l.u     solver: e.e.e.c.i
+   f57r.5   qokcho daiin cheeodam
+   digits   3 1 0
+   key      .t.     solver: .i.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 3 1 5 0 4 1 1 3
+   key      u.m.i.a.n     solver: i.t.a.u.n
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 5 0 1 2 4 4 5 2 0 0
+   key      .e.e.i.c.i.a     solver: .e.e.a.r.a.u
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 3 0 0 2 5 3 2 0 0 0 4
+   key      .n.a.b.i.s.u     solver: .n.u.o.a.s.i
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 1 5 5 0 4 0 2 1
+   key      .u.a.m.u.n.t.     solver: .i.u.t.i.n.i.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 0 0 0 0 4 5 2 2 5 3 0
+   key      r.s.s.c.l.b.a     solver: l.s.s.r.c.o.u
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 5 5 5 5 2 0 1 3
+   key      .o.o.i.d.     solver: .m.m.a.d.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 5 3 0 2 1 1 0 1 0
+   key      e.b.a.a.e.s     solver: e.o.u.u.e.s
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 1 5 0 0 2 5 2 1
+   key      .e.m.s.e.t.     solver: .e.t.s.e.i.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 0 0 1 2 2 0 5 5 3
+   key      b.s.e.i.o.p     solver: o.s.e.a.m.x
+
+== k2s8 (product of 2 x 4): prefix: - | qo o y; ending: - | y | dy | ain aiin; reset by line, phase 1
+   held-out pages: C -4.767 E 0.387; draws under the text {'order stem': 11, 'c stem': 2, 'e stem': 2, 'order line': 7, 'c line': 0, 'e line': 3}; read False
+   solver on the held-out pages: eetidasiildutmainommueatiiiiuaeoitaccereisiundeeaceuaudiuteeiadueiidiiiiiiuiddstbmiidaauuumnncedudutmnmoueadauinactaolii
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 6 6 0 1 2 4 0 4
+   key      .e.a.e.s.     solver: .e.i.e.i.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 4 4 6 6 4 6 4
+   key      .a.e.l.l.     solver: .i.e.m.m.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   6 2 2 4 0 6 1 2 1
+   key      .d.m.r.l.     solver: .n.a.s.m.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 6 2 2 4 0 6 0 5 0
+   key      .i.e.c.t..     solver: .u.e.o.a..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   6 6 6 4 1 6 6 1
+   key      .e.u.e..     solver: .e.t.e..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   6 1 6 2 5 1 0 3
+   key      .o.t.s..     solver: .c.a.i..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      .u.l.s.t.     solver: .t.m.i.a.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .a.a.u.a.e..     solver: .i.i.t.i.e..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   6 1 6 1 6 2 2 2
+   key      .o.o.d..     solver: .c.c.n..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 6 2 6 2 2 0
+   key      .i.i.i.t.     solver: .u.u.u.a.
+   f57r.5   qokcho daiin cheeodam
+   digits   4 3 0
+   key      .u.     solver: .t.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 4 1 6 0 5 1 3 4
+   key      .u.r.f.n.     solver: .t.s.r.d.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 6 0 1 2 5 5 6 3 0 0
+   key      .u.a.t.g.u..     solver: .t.i.a.b.t..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 4 0 0 3 7 4 2 0 0 0 5
+   key      .m.e.n.t.i..     solver: .a.e.d.a.u..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   5 5 5 4 6 1 6 6 0 5 0 2 1
+   key      .d.e.o.r.a.l.     solver: .n.e.c.s.i.m.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   6 5 0 0 0 0 5 6 2 2 6 4 0
+   key      .a.i.t.i.u.m.     solver: .i.u.a.u.t.a.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 6 6 6 6 3 0 1 4
+   key      .e.e.u.a.     solver: .e.e.t.i.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 7 4 0 2 3 1 0 1 0
+   key      .n.m.r.s.s.     solver: .d.a.s.i.i.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 7 0 0 2 6 2 1
+   key      .p.n.i.u.l.     solver: .l.d.u.t.m.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   6 4 0 0 1 2 2 0 6 6 4
+   key      .m.a.d.c.l.     solver: .a.i.n.o.m.
+
+== k2s8 (product of 2 x 4): prefix: - | qo o y; ending: - | y | dy | ain aiin; reset by paragraph, phase 0
+   held-out pages: C -4.778 E 0.443; draws under the text {'order stem': 6, 'c stem': 4, 'e stem': 13, 'order line': 1, 'c line': 0, 'e line': 15}; read False
+   solver on the held-out pages: lacssuaissiiatuermauimiatmssedssumtiteitalueuuiraiiaainaerpesaoiaauiieieedeneiussiueedutsttuuenaasdumliiliimiaaiaausdles
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 6 6 0 1 2 4 0 4
+   key      n.s.l.a.a     solver: t.u.r.i.i
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 4 4 6 6 4 6 4
+   key      .a.p.s.s.     solver: .i.p.u.u.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   6 2 2 4 0 6 1 2 1
+   key      n.t.o.l.l     solver: t.s.l.r.r
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 6 2 2 4 0 6 0 5 0
+   key      .n.t.o.t.o     solver: .t.s.l.s.l
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   6 6 6 4 1 6 6 1
+   key      .i.b.i.u     solver: .a.o.a.i
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   6 1 6 2 5 1 0 3
+   key      .u.s.s.u     solver: .i.u.u.i
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      i.i.r.i.e     solver: a.a.d.a.e
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .t.t.r.t.e.u     solver: .s.s.d.s.e.i
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   6 1 6 1 6 2 2 2
+   key      .u.u.u.c     solver: .i.i.i.m
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 6 2 6 2 2 0
+   key      .l.n.n.c.     solver: .r.t.t.m.
+   f57r.5   qokcho daiin cheeodam
+   digits   4 3 0
+   key      c..     solver: m..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 4 1 6 0 5 1 3 4
+   key      p.u.t.i.a     solver: p.i.s.a.i
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 6 0 1 2 5 5 6 3 0 0
+   key      i.s.l.a.f.e.     solver: a.u.r.i.c.e.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 4 0 0 3 7 4 2 0 0 0 5
+   key      t.e.r.m.e.t.     solver: s.e.d.u.e.s.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   5 5 5 4 6 1 6 6 0 5 0 2 1
+   key      a.s.c.i.t.i.u     solver: i.u.m.a.s.a.i
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   6 5 0 0 0 0 5 6 2 2 6 4 0
+   key      .a.e.t.n.u.a.     solver: .i.e.s.t.i.i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 6 6 6 6 3 0 1 4
+   key      o.i.f.t..     solver: l.a.c.s..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 7 4 0 2 3 1 0 1 0
+   key      t.m.i.u.t..     solver: s.u.a.i.s..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 7 0 0 2 6 2 1
+   key      t.u.u.i.n..     solver: s.i.i.a.t..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   6 4 0 0 1 2 2 0 6 6 4
+   key      s.e.l.c.i..     solver: u.e.r.m.a..
+
+== k2s8 (product of 2 x 4): prefix: - | qo o y; ending: - | y | dy | ain aiin; reset by page, phase 0
+   held-out pages: C -4.710 E 0.419; draws under the text {'order stem': 17, 'c stem': 17, 'e stem': 14, 'order line': 14, 'c line': 11, 'e line': 11}; read False
+   solver on the held-out pages: itaeoeoeuueuntiioeeirrieetoueesiuemuueisiotarcuinatenttouicanseiteptroisnssasesnueemussiecribaeseneeaursrmmuitesnesareru
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 6 6 0 1 2 4 0 4
+   key      n.n.d.m.m     solver: r.r.a.o.o
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 4 4 6 6 4 6 4
+   key      .t.f.n.n.     solver: .i.d.r.r.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   6 2 2 4 0 6 1 2 1
+   key      a.u.t.d.d     solver: i.u.i.a.a
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 6 2 2 4 0 6 0 5 0
+   key      .a.u.t.t.t     solver: .i.u.i.i.i
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   6 6 6 4 1 6 6 1
+   key      .e.e.e.a     solver: .t.t.t.i
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   6 1 6 2 5 1 0 3
+   key      .a.c.u.t     solver: .i.n.u.i
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      p.e.a.e.s     solver: p.t.i.t.s
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .i.i.a.i.l.a     solver: .e.e.i.e.c.i
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   6 1 6 1 6 2 2 2
+   key      .a.a.i.i     solver: .i.i.e.e
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 6 2 6 2 2 0
+   key      .d.a.a.i.     solver: .a.i.i.e.
+   f57r.5   qokcho daiin cheeodam
+   digits   4 3 0
+   key      u.s     solver: u.s
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 4 1 6 0 5 1 3 4
+   key      .e.n.d.l.     solver: .t.r.a.c.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 6 0 1 2 5 5 6 3 0 0
+   key      e.n.d.r.o.s.     solver: t.r.a.m.a.s.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 4 0 0 3 7 4 2 0 0 0 5
+   key      u.s.i.n.s.t.     solver: u.s.e.r.s.i.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   5 5 5 4 6 1 6 6 0 5 0 2 1
+   key      r.a.u.e.t.e.a     solver: m.i.u.t.i.t.i
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   6 5 0 0 0 0 5 6 2 2 6 4 0
+   key      .r.s.t.a.o.m.     solver: .m.s.i.i.a.o.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 6 6 6 6 3 0 1 4
+   key      t.e.o.i.m     solver: i.t.a.e.o
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 7 4 0 2 3 1 0 1 0
+   key      .i.m.i.u.u.     solver: .e.o.e.u.u.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 7 0 0 2 6 2 1
+   key      i.u.c.e.a.a     solver: e.u.n.t.i.i
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   6 4 0 0 1 2 2 0 6 6 4
+   key      .m.i.i.t.n.     solver: .o.e.e.i.r.
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by line, phase 0, key under italian
+   held-out pages: C -4.734 E 0.358; draws under the text {'order stem': 6, 'c stem': 1, 'e stem': 0, 'order line': 8, 'c line': 3, 'e line': 1}; read False
+   solver on the held-out pages: uamttructtcruaieiiauiiausstteoittnoaatassiectuciameiielsceetctaduuesemeeseducesoteeolttoasseduutssiutoodisrucruauusiuent
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      i.e.e.u..     solver: t.i.i.e..
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      i.u.c.s..     solver: t.e.a.u..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      c.e.s.e..     solver: a.i.u.i..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      c.c.u.e.a.     solver: a.a.e.i.s.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      c.e.e.a.     solver: a.i.i.s.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      a.c.t.n.     solver: s.a.o.n.
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      d.s.t.s..     solver: d.u.o.u..
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      u.a.t.a.a.l.     solver: e.s.o.s.s.c.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      a.a.c.c.     solver: s.s.a.a.
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      i.c.c.c..     solver: t.a.a.a..
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      n..     solver: n..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      u.e.i.d..     solver: e.i.t.d..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      s.e.e.t.r.u.     solver: u.i.i.o.m.e.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      e.u.m.s.u.i.     solver: i.e.l.u.e.t.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      t.a.a.c.i.s..     solver: o.s.s.a.t.u..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      a.u.u.e.c.e..     solver: s.e.e.i.a.i..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      s.c.r.i..     solver: u.a.m.t..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      i.o.s.l.i..     solver: t.r.u.c.t..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      i.l.o.s.c..     solver: t.c.r.u.a..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      e.u.e.e.c..     solver: i.e.i.i.a..
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by paragraph, phase 0, key under italian
+   held-out pages: C -4.622 E 0.397; draws under the text {'order stem': 17, 'c stem': 14, 'e stem': 5, 'order line': 16, 'c line': 12, 'e line': 8}; read False
+   solver on the held-out pages: eideeneieeineiturtiertiesseeustecosiiursestoaadreineeuoioruueieiieeuauduusuiudaeeaauuslcesiaauieeesateessirsneineietseut
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      r.n.s.u.u     solver: c.t.r.u.u
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      .a.o.n.n.     solver: .a.e.t.t.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      e.n.o.s.s     solver: i.t.e.r.r
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      .e.n.o.l.o     solver: .i.t.e.e.e
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .e.l.e.s     solver: .i.e.i.r
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      .s.i.a.c     solver: .r.s.a.n
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      e.o.i.o.u     solver: i.e.s.e.u
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .l.l.i.l.t.s     solver: .e.e.s.e.o.r
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      .s.s.e.n     solver: .r.r.i.t
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      .s.e.e.n.     solver: .r.i.i.t.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      t..     solver: o..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      u.s.l.e.u     solver: u.r.e.i.u
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      o.n.s.i.d.u.     solver: e.t.r.s.d.u.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      n.u.m.o.u.l.     solver: t.u.l.e.u.e.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      i.a.i.e.l.o.s     solver: s.a.s.i.e.e.r
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .a.u.l.e.e.u.     solver: .a.u.e.i.i.u.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      o.e.d.l..     solver: e.i.d.e..
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      l.c.o.e.l..     solver: e.n.e.i.e..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      l.e.c.o.e..     solver: e.i.n.e.i..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      n.u.s.n.e..     solver: t.u.r.t.i..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by line, phase 2, key under italian
+   held-out pages: C -4.492 E 0.418; draws under the text {'order stem': 4, 'c stem': 11, 'e stem': 10, 'order line': 3, 'c line': 12, 'e line': 8}; read False
+   solver on the held-out pages: noaeruiusuonasautenttosutatiuerouaitiriaauialiutiiieoctiauaeneeueanonuls / ursseltoriaslaussaaitiilmaelarunnuarioeeeatuu
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..c..a...     solver: ..n..t...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..n..d...     solver: ..l..o...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..c..s...     solver: ..n..a...
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..c..e....     solver: ..n..i....
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      ..m..r..     solver: ..o..u..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..p..i..     solver: ..c..e..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..l..c...     solver: ..u..n...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..p..s..r...     solver: ..c..a..u...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..l..i..     solver: ..u..e..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..n..e...     solver: ..l..i...
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..a..m...     solver: ..t..o...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..i..d..c...     solver: ..e..o..n...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..o..c..i...     solver: ..a..n..e...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..u..m..o....     solver: ..s..o..a....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      ..e..i..o....     solver: ..i..e..a....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..c..d...     solver: ..n..o...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..o..i..t..     solver: ..a..e..r..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..l..e..r..     solver: ..u..i..u..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      ..u..r..d..     solver: ..s..u..o..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by page, phase 1, key under italian
+   held-out pages: C -4.575 E 0.454; draws under the text {'order stem': 17, 'c stem': 15, 'e stem': 16, 'order line': 20, 'c line': 16, 'e line': 17}; read False
+   solver on the held-out pages: sudsioieaeuuiliiassuuuelcculuasdiicarreooumaenuaaiaaacsciacturetcaanaiprncacidesileoutadiceiditstsesuslsmac / mitutudsei
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      .o..u..i.     solver: .t..e..a.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      .t..e..e.     solver: .i..s..s.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      .u..d..a.     solver: .e..d..i.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      .p..g..i..     solver: .l..n..a..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      g..n..d.     solver: n..u..d.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      .r..l..l     solver: .u..r..r
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      .d..e..r.     solver: .d..s..u.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      .r..l..o..n.     solver: .u..r..t..u.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      .d..u..u     solver: .d..e..e
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..n..i..o     solver: ..u..a..t
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ..e     solver: ..s
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..d..f..u     solver: ..d..p..e
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      .d..u..e..i.     solver: .d..e..s..a.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      .s..e..i..e.     solver: .o..s..a..s.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      .e..g..e..a..     solver: .s..n..s..i..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      l..i..l..u..t     solver: r..a..r..e..i
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      .e..r..d.     solver: .s..u..d.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      .e..a..s..a     solver: .s..i..o..i
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..u..i..u..     solver: ..e..a..e..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      r..n..a..p.     solver: u..u..i..l.
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by line, phase 1, key under occitan
+   held-out pages: C -4.783 E 0.422; draws under the text {'order stem': 0, 'c stem': 0, 'e stem': 7, 'order line': 1, 'c line': 0, 'e line': 16}; read False
+   solver on the held-out pages: ttmiuiliiuuitsiatuestuetiiiarieirtersucniilrtmuuninriiuirmeeaimiuiamliaaiiiaumecrsaameeruieccituiuitetsuieiueiatisteulaa
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      .r.s.e.a.     solver: .t.a.e.i.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      .i.u.e.e.     solver: .i.u.e.e.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      .r.a.n.n.     solver: .t.i.s.s.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      .r.e.u.s..     solver: .t.e.u.a..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .r.s.r..     solver: .t.a.t..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      .t.n.i..     solver: .r.s.i..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      .m.n.i.e.     solver: .m.s.i.e.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .s.s.l.s.d..     solver: .a.a.c.a.n..
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      .t.t.r..     solver: .r.r.t..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      .t.r.r.e.     solver: .r.t.t.e.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      .m.     solver: .m.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      .s.e.l.m.     solver: .a.e.c.m.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      .r.s.n.t.m..     solver: .t.a.s.r.m..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      .a.d.m.e.a..     solver: .i.n.m.e.i..
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      .l.u.t.e.i.n.     solver: .c.u.r.e.i.s.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .i.a.s.r.r.a.     solver: .i.i.a.t.t.i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      .r.r.m.i.     solver: .t.t.m.i.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      .o.a.c.i.i.     solver: .u.i.l.i.i.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      .o.o.a.r.n.     solver: .u.u.i.t.s.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      .a.s.r.u.e.     solver: .i.a.t.u.e.
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by page, phase 0, key under occitan
+   held-out pages: C -4.546 E 0.426; draws under the text {'order stem': 5, 'c stem': 13, 'e stem': 14, 'order line': 7, 'c line': 16, 'e line': 11}; read False
+   solver on the held-out pages: eioautuossarneieuaieteetiessaauctapiciiuesectissoeeineeuirieuuaraiteeusuouusutuosaassuucmitcesauantteceutcccrituotuities
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   3 2 2 0 1 2 0 0 0
+   key      n.s.e.i.i     solver: p.t.e.u.u
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 0 0 2 2 0 2 0
+   key      .a.e.s.s.     solver: .s.e.t.t.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 0 2 1 2 1
+   key      t.s.e.e.e     solver: i.t.e.e.e
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 0 0 2 0 1 0
+   key      .t.s.e.l.e     solver: .i.t.e.a.e
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 2 2 0 1 2 2 1
+   key      .t.l.t.e     solver: .i.a.i.e
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   2 1 2 2 1 1 0 3
+   key      .e.a.a.c     solver: .e.s.s.n
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 3 0 2 1 1 0 2 0
+   key      s.e.u.e.i     solver: t.e.c.e.u
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 0 1 1 1 0 1 0 3 1
+   key      .l.l.u.l.r.e     solver: .a.a.c.a.i.e
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 1 2 1 2 2 2 2
+   key      .e.e.t.s     solver: .e.e.i.t
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 2 2 2 2 2 2 0
+   key      .e.t.t.s.     solver: .e.i.i.t.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 3 0
+   key      r.i     solver: i.u
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   0 0 1 2 0 1 1 3 0
+   key      .l.s.u.c.     solver: .a.t.c.n.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 2 0 1 2 1 1 2 3 0 0
+   key      e.s.e.u.p.i.     solver: e.t.e.c.o.u.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 0 0 0 3 3 0 2 0 0 0 1
+   key      s.i.m.e.i.l.     solver: t.u.m.e.u.a.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 1 2 2 0 1 0 2 1
+   key      u.a.a.t.l.e.e     solver: c.s.s.i.a.e.e
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 0 0 0 0 1 2 2 2 2 0 0
+   key      .a.i.l.t.t.i.     solver: .s.u.a.i.i.u.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   0 2 2 2 2 3 0 1 0
+   key      e.t.p.l.i     solver: e.i.o.a.u
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 3 0 0 2 3 1 0 1 0
+   key      .s.i.p.a.a.     solver: .t.u.o.s.s.
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 3 1 3 0 0 2 2 2 1
+   key      l.o.c.e.t.e     solver: a.r.n.e.i.e
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 0 0 1 2 2 0 2 2 0
+   key      .i.l.t.e.s.     solver: .u.a.i.e.t.
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by line, phase 2, key under occitan
+   held-out pages: C -4.539 E 0.416; draws under the text {'order stem': 5, 'c stem': 14, 'e stem': 10, 'order line': 3, 'c line': 13, 'e line': 3}; read False
+   solver on the held-out pages: rcunciieeecrueuiuiruuoeeuluiincciltuiciuuiiumteuiiisoauiliasrinisanoneme / iceedmucciaemlieealiuiimpadmacerriactonnsuuei
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..l..a...     solver: ..n..u...
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..m..t...     solver: ..m..c...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..l..i...     solver: ..n..a...
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..l..r....     solver: ..n..t....
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      ..b..e..     solver: ..o..e..
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..i..u..     solver: ..a..i..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..u..c...     solver: ..i..r...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..i..i..e...     solver: ..a..a..e...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..u..l..     solver: ..i..n..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..m..s...     solver: ..m..i...
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..a..b...     solver: ..u..o...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..u..t..c...     solver: ..i..c..r...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..o..c..n...     solver: ..l..r..s...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..e..b..a....     solver: ..e..o..u....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      ..s..l..a....     solver: ..i..n..u....
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..c..t...     solver: ..r..c...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..a..l..t..     solver: ..u..n..c..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..u..s..e..     solver: ..i..i..e..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      ..e..e..t..     solver: ..e..e..c..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by paragraph, phase 2, key under occitan
+   held-out pages: C -4.628 E 0.413; draws under the text {'order stem': 9, 'c stem': 7, 'e stem': 10, 'order line': 11, 'c line': 5, 'e line': 10}; read False
+   solver on the held-out pages: duiseceatauditicisnatentituadseusiseuctroieeeeettseetesoaiteeneunontetuicaudisseicsuuuamallmuiriatie / cetatuistimaeeoea
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..a..s..i     solver: ..a..t..e
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..u..e..g     solver: ..s..u..l
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..a..a..o     solver: ..a..a..r
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..a..r..s.     solver: ..a..o..t.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      .e..a..a     solver: .u..a..a
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..d..u..     solver: ..n..s..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..l..m..a     solver: ..i..d..a
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..d..a..a..a     solver: ..n..a..a..a
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..l..u..     solver: ..i..s..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      c..n..i..     solver: i..c..e..
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      p..     solver: n..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..l..p..a     solver: ..i..n..a
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..u..e..m..e     solver: ..s..u..d..u
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..o..m..e..e     solver: ..r..d..u..u
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..s..p..c..u.     solver: ..t..n..i..s.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      .a..e..l..i..     solver: .a..u..i..e..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..m..e...     solver: ..d..u...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..c..u..i..     solver: ..i..s..e..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..n..i..a..     solver: ..c..e..a..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      ..s..a..e..     solver: ..t..a..u..
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by page, phase 2, key under occitan
+   held-out pages: C -4.617 E 0.377; draws under the text {'order stem': 1, 'c stem': 10, 'e stem': 0, 'order line': 1, 'c line': 12, 'e line': 2}; read False
+   solver on the held-out pages: ulautsoceseadcuueluaeuieeticeeleurtiuattslaeoaettstteertsetcdasetteattdamtetoaetteiseaeeiecieueumleddieraei / asceclarcu
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      ..i..t..s     solver: ..e..c..t
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      ..c..d..e     solver: ..r..l..i
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      ..i..i..o     solver: ..e..e..d
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      ..i..n..u.     solver: ..e..a..e.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      .p..u..i     solver: .n..e..e
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      ..e..a..     solver: ..i..u..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      ..r..a..i     solver: ..a..u..e
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      ..e..i..i..u     solver: ..i..e..e..e
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      ..r..s..     solver: ..a..t..
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      a..r..s..     solver: u..a..t..
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      g..     solver: m..
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      e..a..e..     solver: i..u..i..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      ..a..d..a..e     solver: ..u..l..u..i
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      ..m..a..e..p     solver: ..o..u..i..n
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      ..u..g..a..s.     solver: ..e..m..u..t.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      .i..e..r..l..     solver: .e..i..a..s..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      ..a..d..r     solver: ..u..l..a
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      ..a..s..l..     solver: ..u..t..s..
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      m..t..u..l.     solver: o..c..e..s.
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      .i..r..o..t     solver: .e..a..d..c
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by line, phase 0, only carrying stems (other words skipped)
+   held-out pages: C -4.525 E 0.414; draws under the text {'order stem': 17, 'c stem': 13, 'e stem': 9, 'order line': 14, 'c line': 10, 'e line': 7}; read False
+   solver on the held-out pages: saeisreuortsieeuiasaauouencuouruerisiiieeiiasustsnimudeerounitmesliasiuabeeionumstosiicinsiareo / ieeiuieutseaiaaimsssus
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 5 5 - - - - - -
+   key      .e.......     solver: .s.......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 3 5 5 3 5 -
+   key      .i..e.u..     solver: .i..s.e..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 - - - - - 1 2 1
+   key      i......a.     solver: i......u.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 - - - - 4 -
+   key      a.u.......     solver: u.e.......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 3 1 - 5 -
+   key      ...i....     solver: ...i....
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 4 1 - -
+   key      ....s...     solver: ....t...
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ..e.....e...     solver: ..s.....s...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 5 - 4 1 - -
+   key      ..u..s...     solver: ..e..t...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 5 - 1 2 4 4 5 2 - -
+   key      .a..c.i.t...     solver: .u..r.i.a...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 2 5 3 2 - - - 4
+   key      u....r.m....     solver: e....o.c....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 - 5 5 - 4 - 2 -
+   key      i.r.e..l.....     solver: i.o.s..n.....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 - - - - 4 5 2 2 5 3 -
+   key      l.....d.u.r..     solver: n.....m.e.o..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 5 5 5 - 2 - 1 -
+   key      .e.t.....     solver: .s.a.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 5 3 - 2 1 1 - 1 -
+   key      .u.i..e....     solver: .e.i..s....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 1 5 - - 2 5 - -
+   key      .c.u...a...     solver: .r.e...u...
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 - - 1 2 2 0 5 5 3
+   key      r...c.s.e..     solver: o...r.t.s..
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by paragraph, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.507 E 0.402; draws under the text {'order stem': 20, 'c stem': 17, 'e stem': 7, 'order line': 20, 'c line': 16, 'e line': 9}; read False
+   solver on the held-out pages: ieneietuulnetumictuneaeeiaalsautpiitsctunnctitaiaimltoiteusnoolaiuesenuetuittnsesiaaiunuasmsituuea / auuatiitnlsteeutosu
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 5 5 - - - - - -
+   key      ..t......     solver: ..a......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 3 5 5 3 5 -
+   key      ...i.c.e.     solver: ...s.n.i.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 - - - - - 1 2 1
+   key      ......s.s     solver: ......t.t
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 - - - - 4 -
+   key      .s.n......     solver: .t.u......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 3 1 - 5 -
+   key      ...a..m.     solver: ...u..m.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 4 1 - -
+   key      .....r..     solver: .....l..
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ..e.....e...     solver: ..i.....i...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ...e....     solver: ...i....
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 5 - 4 1 - -
+   key      ...m..s..     solver: ...m..t..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 5 - 1 2 4 4 5 2 - -
+   key      ..t..n.i.a..     solver: ..a..u.s.u..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 2 5 3 2 - - - 4
+   key      ....u.i....l     solver: ....e.s....o
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 - 5 5 - 4 - 2 -
+   key      .l.i..e..t...     solver: .o.s..i..a...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 - - - - 4 5 2 2 5 3 -
+   key      m.....i.a.c..     solver: m.....s.u.n..
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 5 5 5 - 2 - 1 -
+   key      ..e..u...     solver: ..i..e...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 5 3 - 2 1 1 - 1 -
+   key      ..c..u.e...     solver: ..n..e.i...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 1 5 - - 2 5 - -
+   key      ..u.s......     solver: ..e.t......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 - - 1 2 2 0 5 5 3
+   key      .a...a.r.c.     solver: .u...u.l.n.
+
+== k2s6 (product of 2 x 3): prefix: - | qo o y; ending: - | y aiin | dy ain; reset by page, phase 0, only carrying stems (other words skipped)
+   held-out pages: C -4.602 E 0.400; draws under the text {'order stem': 11, 'c stem': 6, 'e stem': 6, 'order line': 10, 'c line': 5, 'e line': 3}; read False
+   solver on the held-out pages: isecuetiicthirusauerettilasiuiuditiareetiatattaseseeceuenumiatdimncniitesiiaitoiaeianinecueotaciuiitoauu / naaieieiionia
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 5 5 - - - - - -
+   key      .e.......     solver: .i.......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 3 5 5 3 5 -
+   key      .t..e.t..     solver: .a..i.a..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   5 - - - - - 1 2 1
+   key      i......u.     solver: e......u.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 5 2 2 - - - - 4 -
+   key      s.t.....d.     solver: i.a.....d.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 3 1 - 5 -
+   key      ....e...     solver: ....i...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 4 1 - -
+   key      ....r...     solver: ....c...
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .....i...     solver: .....e...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ....i......i     solver: ....e......e
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      .i.     solver: .e.
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 5 - 4 1 - -
+   key      ...u..a..     solver: ...u..t..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 5 - 1 2 4 4 5 2 - -
+   key      .s..a.m.o...     solver: .i..t.n.s...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 2 5 3 2 - - - 4
+   key      t....r.e....     solver: a....c.i....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   4 4 4 3 5 - 5 5 - 4 - 2 -
+   key      m.d.e..u...s.     solver: n.d.i..u...i.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   5 4 - - - - 4 5 2 2 5 3 -
+   key      .m.....o.s.s.     solver: .n.....s.i.i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 5 5 5 - 2 - 1 -
+   key      .e.o...i.     solver: .i.s...e.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 5 3 - 2 1 1 - 1 -
+   key      ..r..u.i...     solver: ..c..u.e...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 1 5 - - 2 5 - -
+   key      .a.e...s...     solver: .t.i...i...
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   5 3 - - 1 2 2 0 5 5 3
+   key      r...a.f.e.n     solver: c...t.h.i.r
+
+== k2s8 (product of 2 x 4): prefix: - | qo o y; ending: - | y | dy | ain aiin; reset by line, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.560 E 0.435; draws under the text {'order stem': 6, 'c stem': 13, 'e stem': 13, 'order line': 3, 'c line': 10, 'e line': 13}; read False
+   solver on the held-out pages: amicumottuseetauestniteatiesomissisiiiessursiesoeesuusausestuinoaliisdeermter / tteuamesuoeeueptaaeautcoaeeeetaeeeatteee
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 6 6 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 4 6 6 4 6 -
+   key      ...c.e...     solver: ...o.s...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   6 - - - - - 1 2 1
+   key      ......e..     solver: ......s..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 6 2 2 - - - - 5 -
+   key      .i.r......     solver: .e.r......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 4 1 - 6 -
+   key      ....s...     solver: ....u...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 5 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ....s.......     solver: ....u.......
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 3 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 6 - 5 1 - -
+   key      ...u.....     solver: ...a.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 6 - 1 2 5 5 6 3 - -
+   key      ..a..r.u....     solver: ..i..r.a....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 3 7 4 2 - - - 5
+   key      ....m.i.....     solver: ....t.e.....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   5 5 5 4 6 - 6 6 - 5 - 2 -
+   key      .n.c..u..o...     solver: .u.o..a..t...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   6 5 - - - - 5 6 2 2 6 4 -
+   key      .n.....i.i...     solver: .u.....e.e...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 6 6 6 - 3 - 1 -
+   key      ..u..d...     solver: ..a..m...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 7 4 - 2 3 1 - 1 -
+   key      ..a..p.s...     solver: ..i..c.u...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 3 1 7 - - 2 6 - -
+   key      ..d.c......     solver: ..m.o......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   6 4 - - 1 2 2 0 6 6 4
+   key      .o...m.s.e.     solver: .t...t.u.s.
+
+== k3prefix (product of 3): prefix: - | qo | o y; reset by paragraph, phase 0, only carrying stems (other words skipped)
+   held-out pages: C -4.643 E 0.377; draws under the text {'order stem': 0, 'c stem': 0, 'e stem': 2, 'order line': 0, 'c line': 0, 'e line': 1}; read False
+   solver on the held-out pages: oauutmuoidoiussslttetuioualustisiseiiuiaaaccaesaulnldabiiuiiatoddua / nusedaecaolaacrinuiuenimiuctacuiiusalueesusisuaueu
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 2 - - - - - -
+   key      .p.......     solver: .n.......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 0 - 2 2 1 1 2 -
+   key      ...b..p..     solver: ...e..n..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 0 0 0
+   key      ......i..     solver: ......u..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 - - - - 1 -
+   key      u..a......     solver: s..t......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 1 0 - 2 -
+   key      ....o...     solver: ....o...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 0 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 0 - - -
+   key      .....i...     solver: .....u...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 0 - 0 - - - 0 - - 0
+   key      ........i...     solver: ........u...
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 0 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 0 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 0 2 - 2 0 - -
+   key      ..g...e..     solver: ..b...e..
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 0 2 - 0 0 2 1 2 0 - -
+   key      .r...o..c...     solver: .l...o..d...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 - - - 0 2 1 0 - - - 1
+   key      ....o..n....     solver: ....o..a....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   2 1 1 1 2 - 1 2 - 1 - 0 -
+   key      .t..o....a...     solver: .a..o....t...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 - - - - 2 1 0 0 1 1 -
+   key      .b......e..a.     solver: .e......e..t.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 1 2 - 0 - 0 -
+   key      .o.......     solver: .o.......
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 0 1 2 - 0 0 0 - 0 -
+   key      .n...i.....     solver: .a...u.....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 0 0 0 1 - - 0 1 - -
+   key      .i..a......     solver: .u..t......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 - - 0 0 0 0 2 1 2
+   key      d....i..o..     solver: m....u..o..
+
+== k3e (product of 3): e: 0 | 1 | 2 3; reset by line, phase 2, only carrying stems (other words skipped)
+   held-out pages: C -4.359 E 0.510; draws under the text {'order stem': 2, 'c stem': 7, 'e stem': 17, 'order line': 7, 'c line': 4, 'e line': 17}; read False
+   solver on the held-out pages: asaatotesutacisstnitmiusetcobisir / umpteaeeipbseuumautueetcusuasssauieenobot / tcimeousimouiniabliiiiiosistabscis / itb
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 1 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 2 - 0 1 2 0 1 -
+   key      ....l....     solver: ....n....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 - - - - - 2 1 0
+   key      .........     solver: .........
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 - - - - 1 -
+   key      ..s.......     solver: ..o.......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 1 -
+   key      ........     solver: ........
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 2 0 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 0 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 0 - - - 1 - - 1
+   key      ............     solver: ............
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 2 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 0 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 0 - 1 0 - -
+   key      .........     solver: .........
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 0 0 - 0 0 1 0 0 0 - -
+   key      ....t..i....     solver: ....c..i....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 - - - 0 0 1 1 - - - 2
+   key      .....s......     solver: .....o......
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 2 1 2 1 - 1 1 - 0 - 1 -
+   key      ..f...a......     solver: ..e...i......
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 2 - - - - 1 1 1 0 0 0 -
+   key      ......c..i...     solver: ......t..i...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 1 1 1 - 0 - 1 -
+   key      ...u.....     solver: ...a.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 0 0 - 1 0 0 - 0 -
+   key      ...e.......     solver: ...s.......
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 0 0 1 0 - - 1 2 - -
+   key      ...u.......     solver: ...a.......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 - - 1 0 1 1 1 1 0
+   key      ....u..c...     solver: ....a..t...
+
+== k3e (product of 3): e: 0 | 1 | 2 3; reset by paragraph, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.548 E 0.442; draws under the text {'order stem': 7, 'c stem': 11, 'e stem': 12, 'order line': 10, 'c line': 11, 'e line': 12}; read False
+   solver on the held-out pages: srattuiucilleusuuuasrrieieuttumusstcsodreuientereoammsuualaasiu / uunocearuodiisstuuliuttetutuossuoinssuonsusucrcmuterau
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 1 - - - - - -
+   key      ..u......     solver: ..e......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 2 - 0 1 2 0 1 -
+   key      ....u..o.     solver: ....e..c.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 - - - - - 2 1 0
+   key      .......e.     solver: .......u.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 - - - - 1 -
+   key      .i......i.     solver: .i......i.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 1 -
+   key      ......u.     solver: ......e.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 2 0 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 0 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 0 - - - 1 - - 1
+   key      ..i........u     solver: ..i........e
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 2 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 0 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 0 - 1 0 - -
+   key      ...a.....     solver: ...t.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 0 0 - 0 0 1 0 0 0 - -
+   key      ..t...e..a..     solver: ..a...u..t..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 - - - 0 0 1 1 - - - 2
+   key      .....u.....m     solver: .....e.....o
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 2 1 2 1 - 1 1 - 0 - 1 -
+   key      ..l...r....o.     solver: ..s...s....c.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 2 - - - - 1 1 1 0 0 0 -
+   key      ......e..t...     solver: ......u..a...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 1 1 1 - 0 - 1 -
+   key      ..r......     solver: ..s......
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 0 0 - 1 0 0 - 0 -
+   key      ..s...t....     solver: ..r...a....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 0 0 1 0 - - 1 2 - -
+   key      ..a........     solver: ..t........
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 - - 1 0 1 1 1 1 0
+   key      .a....e....     solver: .t....u....
+
+== k3ending (product of 3): ending: - | y aiin | dy ain; reset by line, phase 2, only carrying stems (other words skipped)
+   held-out pages: C -4.166 E 0.436; draws under the text {'order stem': 3, 'c stem': 13, 'e stem': 11, 'order line': 5, 'c line': 10, 'e line': 9}; read False
+   solver on the held-out pages: useedeislairtracetemesubmeninboaa / iaiiuxiiuensiiiiruaeetitumrlelurauesierti / ieubiditiistiascresrxuuesoniamtest / uit
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 2 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 0 2 2 0 2 -
+   key      ....m....     solver: ....b....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 1 2 1
+   key      .........     solver: .........
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 - - - - 1 -
+   key      ..s.......     solver: ..u.......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 2 -
+   key      ........     solver: ........
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ............     solver: ............
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 2 - 1 1 - -
+   key      .........     solver: .........
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 2 - 1 2 1 1 2 2 - -
+   key      ....u..i....     solver: ....t..e....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 2 2 0 2 - - - 1
+   key      .....p......     solver: .....n......
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 - 2 2 - 1 - 2 -
+   key      ..u...s......     solver: ..t...u......
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 - - - - 1 2 2 2 2 0 -
+   key      ......i..m...     solver: ......e..b...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 2 2 - 2 - 1 -
+   key      ...s.....     solver: ...u.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 2 0 - 2 1 1 - 1 -
+   key      ...a.......     solver: ...s.......
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 1 2 - - 2 2 - -
+   key      ...i.......     solver: ...e.......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 - - 1 2 2 0 2 2 0
+   key      ....i..o...     solver: ....e..d...
+
+== k3ending (product of 3): ending: - | y aiin | dy ain; reset by paragraph, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.611 E 0.405; draws under the text {'order stem': 2, 'c stem': 0, 'e stem': 4, 'order line': 5, 'c line': 2, 'e line': 7}; read False
+   solver on the held-out pages: ittustuinsspeddundiodsrsicauittrslsdlottuoditdoaieeutsnadauiaeu / eiuisotiiddnuiiidissiecuiiiiiiuiuuautrileuriiadtuittur
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 2 - - - - - -
+   key      ..b......     solver: ..l......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 0 2 2 0 2 -
+   key      ....c..a.     solver: ....o..d.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 1 2 1
+   key      .......e.     solver: .......u.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 - - - - 1 -
+   key      .i......i.     solver: .i......i.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 2 -
+   key      ......e.     solver: ......u.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ..s........s     solver: ..t........t
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 2 - 1 1 - -
+   key      ...e.....     solver: ...u.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 2 - 1 2 1 1 2 2 - -
+   key      ..e...t..i..     solver: ..u...s..i..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 2 2 0 2 - - - 1
+   key      .....s.....s     solver: .....t.....t
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 - 2 2 - 1 - 2 -
+   key      ..o...a....a.     solver: ..a...d....d.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 - - - - 1 2 2 2 2 0 -
+   key      ......r..c...     solver: ......e..o...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 2 2 - 2 - 1 -
+   key      ..i......     solver: ..i......
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 2 0 - 2 1 1 - 1 -
+   key      ..s...s....     solver: ..t...t....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 1 2 - - 2 2 - -
+   key      ..e........     solver: ..u........
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 - - 1 2 2 0 2 2 0
+   key      .t....s....     solver: .s....t....
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by line, phase 2, only carrying stems (other words skipped)
+   held-out pages: C -4.197 E 0.605; draws under the text {'order stem': 8, 'c stem': 13, 'e stem': 20, 'order line': 11, 'c line': 15, 'e line': 20}; read False
+   solver on the held-out pages: oialituonautsitrarcomiccercessruu / uaauiiatemstusommeaasetsciiuitumeutaeatut / euersnuiuatamestriiaeiumusimiinseu / ate
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 0 2 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 0 - 2 2 2 1 2 -
+   key      ....u....     solver: ....u....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 0 0 1
+   key      .........     solver: .........
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 - - - - 0 -
+   key      ..a.......     solver: ..a.......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 1 2 - 2 -
+   key      ........     solver: ........
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 2 - 1 - - - 2 - - 2
+   key      ............     solver: ............
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 0 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 2 1 - 1 1 - -
+   key      .........     solver: .........
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 1 - 1 2 1 2 1 2 - -
+   key      ....n..i....     solver: ....i..e....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 - - - 2 1 2 0 - - - 1
+   key      .....t......     solver: .....t......
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 - 1 2 - 2 - 0 -
+   key      ..u...s......     solver: ..u...r......
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 - - - - 1 1 0 2 0 1 -
+   key      ......r..e...     solver: ......m..i...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 1 2 - 2 - 2 -
+   key      ...p.....     solver: ...o.....
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 2 0 2 - 0 1 1 - 1 -
+   key      ...e.......     solver: ...i.......
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 2 0 - - 0 2 - -
+   key      ...a.......     solver: ...a.......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 - - 2 2 0 1 2 1 2
+   key      ....d..n...     solver: ....l..i...
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by paragraph, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.459 E 0.390; draws under the text {'order stem': 5, 'c stem': 10, 'e stem': 3, 'order line': 3, 'c line': 10, 'e line': 3}; read False
+   solver on the held-out pages: isoriuutmtosceluaereprdriitatmccisstetoiiauetnedapeipeiamtaeers / cadsmuarscutteisutooeuaerniinaurarscauidtadauttriiilid
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 0 2 - - - - - -
+   key      ..a......     solver: ..e......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 0 - 2 2 2 1 2 -
+   key      ....e..t.     solver: ....a..r.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 0 0 1
+   key      .......u.     solver: .......u.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 - - - - 0 -
+   key      .s......u.     solver: .s......u.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 1 2 - 2 -
+   key      ......c.     solver: ......i.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 2 - 1 - - - 2 - - 2
+   key      ..p........o     solver: ..d........n
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 0 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 1 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 2 1 - 1 1 - -
+   key      ...b.....     solver: ...o.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 1 - 1 2 1 2 1 2 - -
+   key      ..r...i..a..     solver: ..l...t..e..
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 - - - 2 1 2 0 - - - 1
+   key      .....s.....b     solver: .....s.....o
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 - 1 2 - 2 - 0 -
+   key      ..u...n....a.     solver: ..u...i....e.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 - - - - 1 1 0 2 0 1 -
+   key      ......t..o...     solver: ......r..n...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 1 2 - 2 - 2 -
+   key      ..n......     solver: ..i......
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 2 0 2 - 0 1 1 - 1 -
+   key      ..s...b....     solver: ..s...o....
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 2 2 0 - - 0 2 - -
+   key      ..t........     solver: ..r........
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 - - 2 2 0 1 2 1 2
+   key      .n....u....     solver: .i....u....
+
+== k4e (product of 2): e: 0 | 1 2 3; reset by paragraph, phase 0, only carrying stems (other words skipped)
+   held-out pages: C -4.377 E 0.397; draws under the text {'order stem': 14, 'c stem': 12, 'e stem': 5, 'order line': 9, 'c line': 11, 'e line': 5}; read False
+   solver on the held-out pages: eillisiiuediuenoiauueeddisdeisdiasanddnaientsiui / iiuistiiesiiiuliiadiiiiieesididiiisiuiansiiadsaaesosuineeessi / diudi
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 1 1 - - - - - -
+   key      .e.......     solver: .e.......
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 0 1 1 0 1 -
+   key      ....u....     solver: ....s....
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 - - - - - 1 1 0
+   key      e........     solver: e........
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 - - - - 1 -
+   key      a.......n.     solver: a.......d.
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 1 -
+   key      ........     solver: ........
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 0 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 0 - - -
+   key      .....a...     solver: .....a...
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 0 - - - 1 - - 1
+   key      ............     solver: ............
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 0 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 0 - 1 0 - -
+   key      ..s......     solver: ..u......
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 0 0 - 0 0 1 0 0 0 - -
+   key      .o....r.....     solver: .t....n.....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 - - - 0 0 1 1 - - - 1
+   key      i......i....     solver: i......i....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 - 1 1 - 0 - 1 -
+   key      ..i....n.....     solver: ..i....d.....
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 - - - - 1 1 1 0 0 0 -
+   key      .i.......m...     solver: .i.......m...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 1 1 1 - 0 - 1 -
+   key      .e.......     solver: .e.......
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 0 0 - 1 0 0 - 0 -
+   key      .i.........     solver: .i.........
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 0 0 1 0 - - 1 1 - -
+   key      .t.........     solver: .l.........
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 - - 1 0 1 1 1 1 0
+   key      t.....i....     solver: l.....i....
+
+== k4prefix (product of 2): prefix: - | qo o y; reset by paragraph, phase 2, only carrying stems (other words skipped)
+   held-out pages: C -4.483 E 0.447; draws under the text {'order stem': 11, 'c stem': 1, 'e stem': 12, 'order line': 11, 'c line': 4, 'e line': 10}; read False
+   solver on the held-out pages: eisesemuoeraaetsttiaatasraiouieimimeemiimsi / seuiitieeaaossntueniieisetsetstuatauuaaseeacuerctenstieee / aaeisuumuueuis
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 1 1 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 0 - 1 1 1 1 1 -
+   key      .n....l..     solver: .o....c..
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 - - - - - 0 0 0
+   key      .......a.     solver: .......a.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 0 - - - - 1 -
+   key      ..o.......     solver: ..n.......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 1 0 - 1 -
+   key      ....u...     solver: ....u...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 0 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 0 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 0 - 0 - - - 0 - - 0
+   key      ....e.......     solver: ....s.......
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 0 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 0 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 0 1 - 1 0 - -
+   key      .....c...     solver: .....m...
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 0 1 - 0 0 1 1 1 0 - -
+   key      ....o...r...     solver: ....n...e...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 - - - 0 1 1 0 - - - 1
+   key      .....m......     solver: .....r......
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 - 1 1 - 1 - 0 -
+   key      a...a......n.     solver: a...a......o.
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 - - - - 1 1 0 0 1 1 -
+   key      .......c...s.     solver: .......m...i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 1 1 1 - 0 - 0 -
+   key      .........     solver: .........
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 0 1 1 - 0 0 0 - 0 -
+   key      ...r.......     solver: ...e.......
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 0 0 0 1 - - 0 1 - -
+   key      ...s.......     solver: ...i.......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   1 1 - - 0 0 0 0 1 1 1
+   key      ....e......     solver: ....s......
+
+== k4e (product of 2): e: 0 | 1 2 3; reset by page, phase 0, key under occitan
+   held-out pages: C -4.575 E 0.462; draws under the text {'order stem': 4, 'c stem': 9, 'e stem': 20, 'order line': 6, 'c line': 5, 'e line': 16}; read False
+   solver on the held-out pages: uiuuellnlossisiutnsnraentalamlmiomnttiuumamiesulauuaumotuiunmeiuarslenunttesasier / iaieeouiateiouuimuessiauumsuussiueou
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   0 1 1 0 1 0 1 0 1
+   key      a...i...a     solver: s...u...s
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 1 1 0 1 1 0 1 0
+   key      ...a...i.     solver: ...s...u.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   1 0 0 1 1 0 1 1 0
+   key      ..a...n..     solver: ..s...n..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   0 1 0 1 1 1 0 0 1 0
+   key      .a...t...m     solver: .s...m...o
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   1 1 1 0 1 1 1 0
+   key      ...m...m     solver: ...o...o
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   1 1 1 1 1 0 0 0
+   key      ...n...e     solver: ...n...i
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   1 0 1 1 1 0 1 1 1
+   key      a...a...t     solver: s...s...m
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 1 1 0 0 1 0 1 0 0 1
+   key      ...t...u...c     solver: ...m...a...u
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   1 1 1 1 1 1 1 1
+   key      ...c...a     solver: ...u...s
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 1 1 1 0 1 1 1 0
+   key      ...a...l.     solver: ...s...t.
+   f57r.5   qokcho daiin cheeodam
+   digits   0 0 1
+   key      ..s     solver: ..e
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 0 1 0 0 1 0 1 0
+   key      ...i...t.     solver: ...u...m.
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 0 0 0 0 0 1 0 0 0 0 0
+   key      s...i...s...     solver: e...u...e...
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   1 0 0 1 0 0 1 1 0 0 1 1
+   key      t...e...e...     solver: m...i...i...
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 1 1 0 1 1 0 0 0 1 0
+   key      c...a...r...a     solver: u...s...l...s
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 1 0 0 0 0
+   key      ...r...n...e.     solver: ...l...n...i.
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 1 1 1 0 0 1 1 0
+   key      c...e...i     solver: u...i...u
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 1 0 0 0 1 0 0 0 0 0
+   key      ...i...s...     solver: ...u...e...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 0 0 1 0 0 0 1 1 1 0
+   key      r...r...n..     solver: l...l...n..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 0 0 0 1 0 1 1 1 1 0
+   key      .r...m...a.     solver: .l...o...s.
+
+== k3sum (sum of 3 x 3 x 3): prefix: - | qo | o y; e: 0 | 1 | 2 3; ending: - | y aiin | dy ain; reset by page, phase 1, key under mhg
+   held-out pages: C -4.570 E 0.397; draws under the text {'order stem': 9, 'c stem': 6, 'e stem': 5, 'order line': 16, 'c line': 12, 'e line': 9}; read False
+   solver on the held-out pages: auticuctiouistseiaiiuumteeutuiatseeirrouuunioruiiciiieieciesiroseiiricprreiecttactduulitsetstssalataeatinie / ncsusutite
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   1 0 2 0 2 2 0 0 0
+   key      .s..t..e.     solver: .s..t..i.
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   0 0 0 2 2 2 1 2 1
+   key      .u..n..n.     solver: .e..a..a.
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 2 2 0 2 1 0 0 1
+   key      .t..c..s.     solver: .t..t..s.
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 1 2 0 2 1 1 0 0 0
+   key      .t..a..e..     solver: .t..r..i..
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   2 1 1 1 2 2 2 1
+   key      a..u..c.     solver: r..e..t.
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   0 0 2 1 1 1 0 1
+   key      .i..a..a     solver: .u..r..r
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   0 2 1 0 2 1 2 0 1
+   key      .c..n..i.     solver: .t..a..u.
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   0 0 2 1 1 1 0 0 2 0 1 2
+   key      .i..a..s..u.     solver: .u..r..s..e.
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   2 2 1 0 2 0 1 1
+   key      .c..m..o     solver: .t..o..d
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   0 2 0 2 2 0 0 0 0
+   key      ..e..e..l     solver: ..i..i..l
+   f57r.5   qokcho daiin cheeodam
+   digits   1 1 2
+   key      ..n     solver: ..a
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   1 2 2 1 0 1 1 2 2
+   key      ..c..b..m     solver: ..t..p..o
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   0 2 1 0 1 2 1 2 1 2 0 0
+   key      .c..g..n..e.     solver: .t..m..a..i.
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   0 1 0 1 2 1 2 0 0 0 1 1
+   key      .i..n..e..r.     solver: .u..a..i..n.
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 0 0 2 1 1 2 0 2 0 0 1
+   key      .n..a..e..d..     solver: .a..r..i..c..
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   1 1 0 0 0 0 1 1 0 2 0 1 0
+   key      a..e..a..m..u     solver: r..i..r..o..e
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   1 2 1 2 0 2 1 2 1
+   key      .n..i..c.     solver: .a..u..t.
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   0 2 0 2 0 0 1 1 0 1 0
+   key      .e..d..i..d     solver: .i..c..u..c
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   0 1 2 2 0 0 0 0 2 0 1
+   key      ..t..e..m..     solver: ..t..i..o..
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   0 1 0 0 2 2 0 1 2 1 2
+   key      i..e..s..t.     solver: u..i..s..t.
+
+== k2s4 (product of 4): ending: - | y | dy | ain aiin; reset by line, phase 1, only carrying stems (other words skipped)
+   held-out pages: C -4.445 E 0.517; draws under the text {'order stem': 7, 'c stem': 12, 'e stem': 20, 'order line': 6, 'c line': 7, 'e line': 20}; read False
+   solver on the held-out pages: iamtearnilosiisenundeiiiuelaracucauooascaeeceiarsloeeaimcioiuodruteauacieanss / uiieiaioeriiusuiiiiieitaiiilliiiiiiiiiii
+   f66r.50  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   digits   - 2 2 - - - - - -
+   key      .........     solver: .........
+   f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   digits   - 1 - 0 2 2 0 2 -
+   key      ...d.r...     solver: ...l.o...
+   f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   digits   2 - - - - - 1 2 1
+   key      ......u..     solver: ......u..
+   f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   digits   2 2 2 2 - - - - 1 -
+   key      .e.c......     solver: .i.s......
+   f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   digits   - - - 0 1 - 2 -
+   key      ....u...     solver: ....u...
+   f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   digits   - - - - 1 1 - -
+   key      ........     solver: ........
+   f57r.1   poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+   digits   - - - - - 1 - - -
+   key      .........     solver: .........
+   f57r.2   daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+   digits   - - 1 - 1 - - - 1 - - 1
+   key      ....a.......     solver: ....e.......
+   f57r.3   qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+   digits   - - - 1 - - - -
+   key      ........     solver: ........
+   f57r.4   dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+   digits   - - - - - - - - -
+   key      .........     solver: .........
+   f57r.5   qokcho daiin cheeodam
+   digits   - 3 -
+   key      ...     solver: ...
+   f57r.6   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+   digits   - - 1 2 - 1 1 - -
+   key      ...c.....     solver: ...s.....
+   f76r.1   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   digits   - 2 2 - 1 2 1 1 2 3 - -
+   key      ..c..c.u....     solver: ..s..s.u....
+   f76r.2   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   digits   2 - - - 3 3 0 2 - - - 1
+   key      ....i.d.....     solver: ....a.l.....
+   f76r.3   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   digits   1 1 1 0 2 - 2 2 - 1 - 2 -
+   key      .a.d..e..u...     solver: .e.l..i..u...
+   f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   digits   2 1 - - - - 1 2 2 2 2 0 -
+   key      .a.....e.e...     solver: .e.....i.i...
+   f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+   digits   - 2 2 2 - 3 - 1 -
+   key      ..e..i...     solver: ..i..a...
+   f75v.3   sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom
+   digits   - 1 3 0 - 2 3 1 - 1 -
+   key      ..l..o.a...     solver: ..m..t.e...
+   f75v.5   dl shckhy kain olchey qokain dalyrd dl shedy qoteedy cthedy loly
+   digits   - 1 3 1 3 - - 2 2 - -
+   key      ..i.t......     solver: ..a.r......
+   f75v.7   qokchdy qokal dal ol chety lchdy shedy ched otedy qotedy otar
+   digits   2 0 - - 1 2 2 0 2 2 0
+   key      .s...e.d.r.     solver: .n...i.l.o.
+
