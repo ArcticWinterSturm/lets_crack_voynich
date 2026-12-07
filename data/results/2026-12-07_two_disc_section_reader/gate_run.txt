@@ -26,61 +26,177 @@ hand 2 12 pages | head.row + tail.row r3|4 | dial drawn reach 0 gaps skip | plan
 
 hand 2 12 pages | whole + whole r3|4 | dial v4 reach 0 gaps break | plant full seed 0
     words 4481 read 0.996 letters 4464 C -3.182 E 0.807 | letters back 0.996 true turns 1.000 left out 0.002
-    -> incomplete
+    line     C -4.807 (max -4.730) above 20 | E 0.395 (max 0.443) above 20 | read 0.996
+    matched  C -3.823 (max -3.611) above 20 | E 0.011 (max 0.038) above 20 | read 0.182
+    borders  C -3.264 (max -3.180) above 19 | E 0.768 (max 0.795) above 20 | read 0.716
+    -> not read
     latin: ereuereprincepsmundipoteritnominarinecdesperetcuispropterdifficultatemcuoniamsinaturasrerumcognoueritscienciamperspectiueetastronomiamistasecretanonpoterunteuml
 
 hand 2 12 pages | head.without + tail.with r3|4 | dial v3 reach 0 gaps break | plant full seed 0
     words 4481 read 0.994 letters 4453 C -3.405 E 0.713 | letters back 0.994 true turns 1.000 left out 0.073
-    -> incomplete
+    line     C -4.739 (max -4.637) above 20 | E 0.395 (max 0.427) above 20 | read 0.994
+    matched  C -3.711 (max -3.517) above 20 | E 0.012 (max 0.034) above 20 | read 0.187
+    borders  C -3.437 (max -3.390) above 18 | E 0.674 (max 0.691) above 20 | read 0.732
+    -> not read
     latin: ereuererincesmundioteritnominarinecdeseretcuisroterdifficultatemcuoniamsinaturasrerumcognoueritscienciamersectiueetastronomiamistasecretanonoterunteumlatereetae
 
 hand 2 12 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps break | plant full seed 0
     words 4481 read 1.000 letters 4481 C -3.170 E 0.815 | letters back 1.000 true turns 1.000 left out 0.000
-    -> incomplete
+    line     C -4.810 (max -4.760) above 20 | E 0.399 (max 0.443) above 20 | read 1.000
+    matched  C -3.578 (max -3.488) above 20 | E 0.183 (max 0.306) above 20 | read 0.498
+    borders  C -3.216 (max -3.187) above 20 | E 0.755 (max 0.779) above 20 | read 0.775
+    -> READ
     latin: ereuereprincepsmundipoteritnominarinecdesperetcuispropterdifficultatemcuoniamsinaturasrerumcognoueritscienciamperspectiueetastronomiamistasecretanonpoterunteuml
 
 hand 2 12 pages | head.row + tail.row r3|4 | dial drawn reach 1 gaps break | plant full seed 0
     words 4481 read 0.985 letters 4414 C -3.187 E 0.789 | letters back 0.985 true turns 1.000 left out 0.000
-    -> incomplete
+    line     C -4.814 (max -4.747) above 20 | E 0.389 (max 0.417) above 20 | read 0.985
+    matched  C -4.195 (max -4.123) above 20 | E 0.029 (max 0.044) above 20 | read 0.276
+    borders  C -3.275 (max -3.231) above 20 | E 0.734 (max 0.760) above 20 | read 0.764
+    -> READ
     latin: ereuereprincepsmundipoteritnominarinecdesperetcuispropterdifficultatemcuoniamsinaturasrerumcognoueritscienciamperspectiueetastronomiamistasecretanonpoterunteuml
 
 hand 2 12 pages | whole + whole r3|4 | dial v4 reach 0 gaps break | plant thin seed 0
     words 4481 read 0.046 letters 206 C -3.830 E 0.000 | letters back 0.846 true turns 0.661 left out 0.000
-    -> incomplete
+    line     C -3.836 (max -3.815) above 13 | E 0.004 (max 0.015) above  0 | read 0.046
+    matched  C -3.622 (max -3.481) above  1 | E 0.009 (max 0.028) above  0 | read 0.028
+    borders  C -3.843 (max -3.717) above 12 | E 0.003 (max 0.018) above  0 | read 0.039
+    -> not read
     latin: ?????????e?????????????????????u????????e??????????????????????????????u???????????????????????????????o????????????????????????????????????????????????????????
 
 hand 2 12 pages | whole + whole r3|4 | dial v4 reach 0 gaps skip | plant thin seed 0
     words 4481 read 0.045 letters 203 C -3.894 E 0.182 | letters back 0.856 true turns 0.629 left out 0.000
-    -> incomplete
+    line     C -3.979 (max -3.781) above 17 | E 0.255 (max 0.360) above  2 | read 0.045
+    matched  C -4.025 (max -3.839) above 18 | E 0.184 (max 0.326) above 11 | read 0.028
+    borders  C -4.029 (max -3.839) above 18 | E 0.238 (max 0.315) above  2 | read 0.039
+    -> not read
     latin: ereeteered / ae / ncdmi / t / nl / a / do / se / rasno / ianu / ran / eclemde / re / oo / ccc / d / rod / si / to / a / mmi / act / bi / suse / iei / iiioniiu /
 
 hand 2 12 pages | head.without + tail.with r3|4 | dial v3 reach 0 gaps break | plant thin seed 0
     words 4481 read 0.109 letters 487 C -3.913 E 0.000 | letters back 0.980 true turns 0.903 left out 0.078
-    -> incomplete
+    line     C -3.924 (max -3.905) above 15 | E 0.008 (max 0.031) above  0 | read 0.109
+    matched  C -3.646 (max -3.427) above  0 | E 0.005 (max 0.017) above  0 | read 0.069
+    borders  C -3.999 (max -3.954) above 20 | E 0.005 (max 0.016) above  0 | read 0.088
+    -> not read
     latin: ?e??????r?????????????????????e?n?e?????r????????????????????????????????????????e???????????????????i?r?a??????????????????????????????????????????????????????
 
 hand 2 12 pages | head.without + tail.with r3|4 | dial v3 reach 0 gaps skip | plant thin seed 0
     words 4481 read 0.111 letters 496 C -3.870 E 0.393 | letters back 0.984 true turns 0.919 left out 0.041
-    -> incomplete
+    line     C -4.311 (max -4.204) above 20 | E 0.366 (max 0.448) above 16 | read 0.111
+    matched  C -4.468 (max -4.133) above 20 | E 0.309 (max 0.434) above 16 | read 0.068
+    borders  C -4.302 (max -4.043) above 20 | E 0.345 (max 0.425) above 19 | read 0.088
+    -> not read
     latin: ereeuereprienepsemunedipso / teritnco / minarineadespe / r / e / a / au / isp / ro / pterrd / iiaultsastse / mauonia / m / sinsat / urasrerumaobnooueritsaienaia
 
 hand 2 12 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps break | plant thin seed 0
     words 4481 read 0.094 letters 421 C -3.831 E 0.000 | letters back 0.955 true turns 0.742 left out 0.000
-    -> incomplete
+    line     C -3.853 (max -3.818) above 19 | E 0.005 (max 0.021) above  0 | read 0.094
+    matched  C -3.770 (max -3.707) above  1 | E 0.007 (max 0.021) above  0 | read 0.066
+    borders  C -3.834 (max -3.788) above 10 | E 0.000 (max 0.008) above  0 | read 0.080
+    -> not read
     latin: ???????????????????????i????ni?????u????i??????????????????????????????a????????????n???????i??????????l??n??????????????t????????????c?????????????????????????
 
 hand 2 12 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
     words 4481 read 0.095 letters 425 C -3.721 E 0.513 | letters back 0.997 true turns 0.887 left out 0.000
-    -> incomplete
+    line     C -4.159 (max -4.065) above 20 | E 0.360 (max 0.452) above 20 | read 0.095
+    matched  C -4.259 (max -4.130) above 20 | E 0.295 (max 0.363) above 20 | read 0.066
+    borders  C -4.033 (max -3.864) above 20 | E 0.390 (max 0.462) above 20 | read 0.080
+    -> READ
     latin: tereiuetnreprinicrtepsmundipo / iterit / nominarinecd / eb / si / pe / re / tcu / isprolipt / terdilli / cuitatemcu / oniams / inaturasrerumc / ognou / eriitscs
 
 hand 2 12 pages | head.row + tail.row r3|4 | dial drawn reach 1 gaps break | plant thin seed 0
     words 4481 read 0.132 letters 591 C -4.042 E 0.027 | letters back 0.923 true turns 0.806 left out 0.000
-    -> incomplete
+    line     C -4.044 (max -4.015) above 10 | E 0.012 (max 0.030) above 19 | read 0.132
+    matched  C -3.984 (max -3.844) above  4 | E 0.002 (max 0.008) above 20 | read 0.084
+    borders  C -4.042 (max -4.000) above 11 | E 0.016 (max 0.034) above 18 | read 0.113
+    -> not read
     latin: ??e?????s?????????????????????e?u?e????????s???e???d????s???ir?????????c???e?????d??????????????n????a???u??r????????????????????????????l?i???????????d????????
 
 hand 2 12 pages | head.row + tail.row r3|4 | dial drawn reach 1 gaps skip | plant thin seed 0
     words 4481 read 0.132 letters 592 C -4.176 E 0.424 | letters back 0.903 true turns 0.790 left out 0.000
-    -> incomplete
+    line     C -4.447 (max -4.363) above 20 | E 0.345 (max 0.438) above 19 | read 0.132
+    matched  C -4.570 (max -4.429) above 20 | E 0.299 (max 0.404) above 20 | read 0.080
+    borders  C -4.426 (max -4.277) above 20 | E 0.343 (max 0.405) above 20 | read 0.114
+    -> not read
     latin: ereaereprincepsuandipiioiteritnouini / irine / cdespemretcaiustpr / o / nip / c / gu / mmict / ialtiiteu / ccaoniiusui / nitarris / p / erautcogno / aetritescie
+
+hand 3 12 pages | head.row + tail.row r3|4 | dial drawn reach 0 gaps break | plant thin seed 0
+    words 5589 read 0.121 letters 679 C -4.032 E 0.009 | letters back 0.774 true turns 0.612 left out 0.005
+    line     C -4.036 (max -4.003) above 11 | E 0.007 (max 0.013) above 11 | read 0.122
+    matched  C -4.003 (max -3.894) above  5 | E 0.002 (max 0.012) above 19 | read 0.088
+    borders  C -4.085 (max -4.050) above 20 | E 0.010 (max 0.019) above  8 | read 0.110
+    -> not read
+    latin: ?i?????????????????s?????????????s???s???????c?s?? / ??p?????i????????mp??????????e????dt / ?n?n??????????m???????o????r??????o?o???a??????????????????s?? / ???
+
+hand 3 12 pages | head.row + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 5589 read 0.118 letters 659 C -4.101 E 0.287 | letters back 0.781 true turns 0.612 left out 0.003
+    line     C -4.422 (max -4.367) above 20 | E 0.242 (max 0.282) above 20 | read 0.118
+    matched  C -4.470 (max -4.376) above 20 | E 0.178 (max 0.219) above 20 | read 0.086
+    borders  C -4.466 (max -4.337) above 20 | E 0.240 (max 0.285) above 20 | read 0.107
+    -> READ
+    latin: puiriu / reprin / aacepsmund / ipote / ritn / pipi / nar / inencde / lu / eenu / etp / nm / ui / spro / pter / di / nuuicu / ii / ngpugpu / onia / msui / naitnu
+
+hand 2 12 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 1
+    words 4481 read 0.094 letters 420 C -3.979 E 0.357 | letters back 0.982 true turns 0.758 left out 0.000
+    line     C -4.124 (max -4.017) above 20 | E 0.342 (max 0.433) above 13 | read 0.094
+    matched  C -4.173 (max -4.014) above 20 | E 0.298 (max 0.414) above 18 | read 0.067
+    borders  C -4.092 (max -3.954) above 19 | E 0.358 (max 0.445) above 12 | read 0.081
+    -> not read
+    latin: disnoumumountiunanescierbiu / mdita / sadittimnetoe / a / mu / un / ti / une / ttuetiom / uuntiunet / intuncutia / nestur / mennetubeneuusanu / ncete / ciiismst
+
+hand 2 6 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 2345 read 0.080 letters 188 C -3.847 E 0.308 | letters back 0.983 true turns 0.733 left out 0.000
+    line     C -3.915 (max -3.849) above 20 | E 0.395 (max 0.489) above  0 | read 0.080
+    matched  C -3.929 (max -3.720) above 17 | E 0.335 (max 0.421) above  5 | read 0.059
+    borders  C -3.872 (max -3.678) above 14 | E 0.372 (max 0.475) above  1 | read 0.069
+    -> not read
+    latin: cinieinianumatiacremquao / sinus / morumenumitq / il / ca / ai / ni / ste / ucanona / sinquffu / tepsesirtae / oamuearc / umesenecninert / olamoe / inusct / uim
+
+hand 3 3 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 1434 read 0.070 letters 101 C -3.666 E 0.178 | letters back 0.936 true turns 0.386 left out 0.011
+    line     C -3.698 (max -3.637) above 15 | E 0.169 (max 0.346) above 12 | read 0.070
+    matched  C -3.633 (max -3.547) above  7 | E 0.118 (max 0.200) above 16 | read 0.057
+    borders  C -3.592 (max -3.493) above  1 | E 0.143 (max 0.250) above 15 | read 0.063
+    -> not read
+    latin: iuisi / u / ireu / ec / ttr / p / nsc / ieri / o / a / i / u / ea / co / ne / ueeiu / ci / td / ipr / iu / iat / sep / ur / uo / era / iu / deff / ets / b / ama
+
+hand 3 12 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 5589 read 0.069 letters 383 C -3.830 E 0.175 | letters back 0.933 true turns 0.420 left out 0.003
+    line     C -3.959 (max -3.898) above 20 | E 0.183 (max 0.245) above  8 | read 0.069
+    matched  C -3.981 (max -3.913) above 20 | E 0.129 (max 0.226) above 18 | read 0.058
+    borders  C -3.921 (max -3.855) above 20 | E 0.151 (max 0.226) above 14 | read 0.065
+    -> not read
+    latin: iniui / n / acon / ar / edu / s / mur / lacu / o / t / i / n / at / ro / ma / rena / ri / dl / isc / in / itd / uas / pc / nos / uct / in / laff / adu / b / tet
+
+hand 2 3 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 1303 read 0.092 letters 120 C -3.588 E 0.600 | letters back 0.991 true turns 0.778 left out 0.000
+    line     C -3.827 (max -3.698) above 20 | E 0.409 (max 0.533) above 20 | read 0.092
+    matched  C -3.748 (max -3.540) above 19 | E 0.351 (max 0.454) above 20 | read 0.067
+    borders  C -3.739 (max -3.588) above 19 | E 0.374 (max 0.495) above 20 | read 0.076
+    -> not read
+    latin: eereueoreprincepumundipo / terit / nominarinecd / en / s / pe / re / tcu / iuspropp / sterdissi / cultpatsemcu / oniamu / irnaturuaureruumc / ognou / erituc / i
+
+hand 3 6 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 2689 read 0.074 letters 198 C -3.926 E 0.263 | letters back 0.929 true turns 0.429 left out 0.000
+    line     C -3.981 (max -3.897) above 16 | E 0.207 (max 0.298) above 18 | read 0.074
+    matched  C -3.927 (max -3.837) above  8 | E 0.159 (max 0.283) above 19 | read 0.063
+    borders  C -3.895 (max -3.802) above  4 | E 0.182 (max 0.242) above 20 | read 0.070
+    -> not read
+    latin: umuau / m / ouim / er / ani / c / lar / idei / o / t / u / m / et / ro / le / rassme / ru / nd / uci / um / utn / aei / i / moe / it / um / dess / eana / p / ta
+
+tutorial 3 pages | sign + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 0
+    words 507 read 0.087 letters 44 C -3.259 E 0.182 | letters back 0.972 true turns 0.350 left out 0.000
+    line     C -3.344 (max -3.188) above 18 | E 0.261 (max 0.409) above  1 | read 0.087
+    matched  C -3.298 (max -3.204) above 13 | E 0.161 (max 0.333) above 13 | read 0.069
+    borders  C -3.358 (max -3.249) above 19 | E 0.183 (max 0.488) above 14 | read 0.080
+    -> not read
+    latin: it / ici / st / ist / quan / i / sq / oca / de / us / mill / tura / mou / lap / te / us / ar
+
+hand 3 12 pages | head.row + tail.row r3|4 | dial drawn reach 0 gaps skip | plant thin seed 1
+    words 5589 read 0.120 letters 671 C -4.460 E 0.230 | letters back 0.768 true turns 0.560 left out 0.003
+    line     C -4.543 (max -4.489) above 20 | E 0.258 (max 0.337) above  2 | read 0.120
+    matched  C -4.467 (max -4.365) above  9 | E 0.175 (max 0.240) above 19 | read 0.086
+    borders  C -4.509 (max -4.414) above 17 | E 0.240 (max 0.292) above  7 | read 0.108
+    -> not read
+    latin: apnser / rsuise / sinttaidp / aromim / ronr / tutp / rsi / dubiere / sd / aa / ab / tt / iu / mire / obi / sa / uisue / occ / euidesi / tbett / ruis / siiup / i
 

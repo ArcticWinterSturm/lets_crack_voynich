@@ -7,10 +7,10 @@ co = "Kolo o dvou discích s geometrií: prstence 1 a 2 stojí, vnitřní disk (
 otazka = "Napíše jedno natočení vnitřního disku na úsek slova úseku z jednotlivých paprsků, dělá to nakreslená geometrie (co leží pod čím), nebo by to udělalo každé kolo s těmito položkami, a dá se tak úsek rukopisu přečíst?"
 mira = "popis: součet přes úseky z počtu slov, která napíše nejlepší natočení úseku, pro tvar opisu a značku disku; čtečka: C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech)"
 nula = "týmž kódem, 20 losů každá: `matched` (položky prstenců 1, 3 a 4 rozdané mezi místa položek se stejným počtem znaků, položky se značkou stojí), hranice úseků posunuté po stránce (`shift`) a slova stránky rozdaná mezi úseky (`deal`); u čtečky `line` (vnitřní slova řádku v novém pořadí), `matched` (týž text čtený rozdaným kolem) a `borders` (posunuté hranice úseků)"
-kontrola = "komponenta drží tabulku kola a řádek f66r.54 (I290) v testech; plant: latina psaná týmž šifrovačem na tvar rukopisu, natočení losované pro každý úsek. Plný plant (každé slovo je slovo šifrovače) je přečten (ruka 2, 12 stran: 62 z 62 natočení nalezeno, 0,99 písmen zpět, C i E nad všemi 20 losy tří nul). Řídký plant (šifrovač píše jen tolik slov úseku, kolik jich čtečka v rukopisu čte, 15 %) přečten není, ani když se nepřečtená slova přeskočí"
+kontrola = "komponenta drží tabulku kola a řádek f66r.54 (I290) v testech; plant: latina psaná týmž šifrovačem na tvar rukopisu, natočení losované pro každý úsek. Plný plant (každé slovo je slovo šifrovače): ruka 2, 12 stran, v pěti pohledech 62 z 62 natočení nalezeno a 0,985 až 1,000 písmen zpět, přečten ve třech pohledech, ve dvou chybí jeden a dva losy jedné nuly. Řídký plant (šifrovač píše jen tolik slov úseku, kolik jich čtečka v rukopisu čte, 5 až 16 %): z 20 buněk přečteny 2 (každá na jiné ruce a v jiném pohledu, obě jen s přeskočenými nepřečtenými slovy), s druhým semínkem ani jedna"
 skript = "workbench/b0/2026-12-07_disky/disc_describe.py (popis), disc_show.py (ukázka, zlomy), disc_reader.py (čtečka, plant, nuly), disc_pool.py (díly pro pool), společné disc_common.py; komponenta scripts/box/wheel/two_discs.py"
 commit = "viz git log"
-verdikt = "jako celý postup ne: šifrovač napíše při jednom natočení na úsek 12 % slov (s hnízdem 19 %), kolo s rozdanými položkami 11 % (17 %), posunuté hranice úseků totéž; čtení rukopisu nerozhodnuto a nepuštěno, protože na podílu slov, který šifrovač v rukopisu umí, čtečka nenajde ani zasazenou latinu"
+verdikt = "jako celý postup ne: šifrovač napíše při jednom natočení na úsek 12 % slov (s hnízdem 19 %), kolo s rozdanými položkami 11 % (17 %), posunuté hranice úseků totéž; čtení rukopisu nerozhodnuto a nepuštěno, protože na podílu slov, který šifrovač v rukopisu umí (5 až 16 %), čtečka zasazenou latinu spolehlivě nenajde: z 20 řídkých plantů prošly dva a ani jeden se nezopakoval s druhým semínkem"
 vysledek = "f57r + f88v + f66r (507 slov, 20 úseků), tvar hlava prstence 1 + konec prstence 3 nebo 4 měřené počtem znaků řady: 62 slov proti 55,7 na rozdaném kole (nejvýš 62, nad 19 z 20) a 61,2 při posunutých hranicích; s hnízdem jedné sousední položky 98 proti 87,8 (nejvýš 93, nad 20 z 20), rozdíl nesou `qokeody` a `qokeeody` z `qokar` + `oteeody` (I290). Bez ohledu na geometrii má hlavu na prstenci 1 a konec na prstenci 3 nebo 4 jen 40 až 47 % slov"
 fakta = []
 soubory = ["describe_run.txt", "show_lines_run.txt", "show_breaks_run.txt", "show_excess_run.txt", "profile_run.txt", "plant.jsonl", "gate_run.txt"]
@@ -20,9 +20,9 @@ vyplneno = "stavitelka (větev disky_1207), 7. 12. 2026"
 
 **Odkud zadání.** Hypotéza vnější čtenářky ze 4. a 5. 12. 2026 (`remotefox/remotefox_otoceni_a_uprava.md`), není to teze RemoteFoxe. Jeho věta, ze které vychází (4. 12. 2026): „mno pokud hlavni cast zpravy vybira zaklad slova tak je to rotace na disku ne?“; 7. 12. večer k tomu, co čtenářka navrhla: „jo, zkus vsechno co chtela zkusit“. Všechno ostatní (dva disky `12|34`, natočení drží po úseku, co se z paprsku opíše) je osa. Navazuje na I290 (jedna poloha kola složí řádek `f66r.54`), I296 (tvar I290 není pravidlo řádku), I402 (postupy čtoucí položku jednoho kruhu podle znaku jiného), I417 a I418 (přepnutí `-eody` / `-edy`). Souběžně měřená tabulková podoba téže hypotézy (posun po úseku bez geometrie) je jiný výsledek; tady je jen to, co tabulka neumí: co leží pod čím při kterém natočení.
 
-**Výsledek:** jako celý postup ne. Při jednom natočení vnitřního disku na úsek napíše šifrovač nejvýš 62 slov z 507 (12 %), kolo s rozdanými položkami 55,7 (nejvýš 62) a týž text s posunutými hranicemi úseků 61,2: úsek jako jednotka natočení v textu vidět není a nakreslená geometrie dává o šest slov víc než náhodná. S hnízdem (i sousední položka před a za paprskem) 98 slov proti 87,8 (nejvýš 93); ten rozdíl stojí nad všemi 20 rozdanými koly a nesou ho `qokeody` (7 proti 0,2) a `qokeeody` (3 proti 0,1), tedy `qok` z `qokar` + `eody` / `eeody` z `oteeody`: ukázka I290, tentokrát i na `f57r.1–5` a `f88v.15–20`. Čtení rukopisu nerozhodnuto a nepuštěno (sonda síly neprošla).
+**Výsledek:** jako celý postup ne. Při jednom natočení vnitřního disku na úsek napíše šifrovač nejvýš 62 slov z 507 (12 %), kolo s rozdanými položkami 55,7 (nejvýš 62) a týž text s posunutými hranicemi úseků 61,2: úsek jako jednotka natočení v textu vidět není a nakreslená geometrie dává o šest slov víc než náhodná. S hnízdem (i sousední položka před a za paprskem) 98 slov proti 87,8 (nejvýš 93); ten rozdíl stojí nad všemi 20 rozdanými koly a nesou ho `qokeody` (7 proti 0,2) a `qokeeody` (3 proti 0,1), tedy `qok` z `qokar` + `eody` / `eeody` z `oteeody`: ukázka I290, tentokrát i na `f57r.1–5` a `f88v.15–20`. Čtení rukopisu nerozhodnuto a nepuštěno: z 20 řídkých plantů (šifrovač píše jen tolik slov, kolik jich v rukopisu umí) čtečka přečetla dva a ani jeden s druhým semínkem.
 
-**Meze:** jen kolo `12|34` (prstenec 2 se proti prstenci 1 netočí); slovo nejvýš ze dvou kusů jednoho paprsku (tři kusy r1 + r3 + r4 jsou spočítané jen jako strop bez geometrie); první čtení slova z `box.sources`; lavice s vysokým znakem na kole není, slovo s ní šifrovač nenapíše; popis stojí na třech stránkách (507 slov), čtečka na ruce 2 (12 stran); nuly po 20 losech, jedno semínko plantu; pravidlo „nad všemi 20 losy“ má u jedné míry z mnoha slabou váhu (tady 21 řádků tvar × hnízdo).
+**Meze:** jen kolo `12|34` (prstenec 2 se proti prstenci 1 netočí); slovo nejvýš ze dvou kusů jednoho paprsku (tři kusy r1 + r3 + r4 jsou spočítané jen jako strop bez geometrie); první čtení slova z `box.sources`; lavice s vysokým znakem na kole není, slovo s ní šifrovač nenapíše; popis stojí na třech stránkách (507 slov), sonda čtečky na ruce 2 (12 stran), brána na obou rukou; nuly po 20 losech, jedno semínko plantu na buňku (dvě u jediné buňky, která prošla); plant jen latinou; pravidlo „nad všemi 20 losy“ má u jedné míry z mnoha slabou váhu (tady 21 řádků tvar × hnízdo).
 
 ## Šifrovač a dešifrovač
 
@@ -132,17 +132,48 @@ Jak se plant liší od rukopisu (ruka 2, 12 stran, 4 481 slov, 1 138 různých, 
 
 Plant téhož šifrovače se knize nepodobá: jen 2 až 22 % jeho slov jsou slova textu, 11 až 39 % nese znak, který text nikdy nepíše, a slova jsou krátká (3,3 znaku) nebo dlouhá (7,5) proti 4,9.
 
-Sonda, ruka 2, 12 stran, pohled (b) počtem na řadě, `drawn`:
+Dva planty. **Plný**: každé slovo textu je slovo šifrovače (zkouška nástroje). **Řídký**: slovem šifrovače je jen tolik slov úseku, kolik jich čtečka v rukopisu na tom úseku čte, ostatní zůstanou slova rukopisu; to je síla, kterou čtečka na rukopisu má. Nepřečtené slovo buď trhá běh písmen (jak to baterie dělá vždy), nebo se přeskočí a přečtená písmena úseku jdou za sebou (pak by zbytek textu byl výplň, což projekt nepředpokládá; vedeno vedle jako nejlepší případ).
 
-| plant | slov přečtených | písmen zpět | natočení nalezeno | C | E | `line` C / E nad | `matched` C / E nad | `borders` C / E nad | verdikt |
+Sonda, ruka 2, 12 stran (`gate_run.txt`; počet losů z 20, nad kterými text stojí, v pořadí `line` / `matched` / `borders`):
+
+| pohled | plant | slov přečtených | písmen zpět | natočení nalezeno | C | C nad | E | E nad | verdikt |
 |---|---|---|---|---|---|---|---|---|---|
-| plný | 0,992 | 0,992 | 62 z 62 | −3,198 | 0,789 | 20 / 20 | 20 / 20 | 20 / 20 | přečteno |
-| řídký, nepřečtené slovo trhá běh | 0,156 | 0,986 | 0,919 | −4,039 | 0,014 | 8 / 11 | 9 / 20 | 20 / 12 | nepřečteno |
-| řídký, nepřečtená slova přeskočena | 0,151 | 0,925 | 0,823 | −4,451 | 0,406 | 20 / 15 | 20 / 20 | 19 / 14 | nepřečteno |
+| (a) celá + celá, `v4` | plný | 0,996 | 0,996 | 1,000 | −3,182 | 20 / 20 / 19 | 0,807 | 20 / 20 / 20 | o jeden los ne |
+| | řídký, trhá | 0,046 | 0,846 | 0,661 | −3,830 | 13 / 1 / 12 | 0,000 | 0 / 0 / 0 | ne |
+| | řídký, přeskočí | 0,045 | 0,856 | 0,629 | −3,894 | 17 / 18 / 18 | 0,182 | 2 / 11 / 2 | ne |
+| (b) počtem na řadě, `drawn` | plný | 0,992 | 0,992 | 1,000 | −3,198 | 20 / 20 / 20 | 0,789 | 20 / 20 / 20 | přečteno |
+| | řídký, trhá | 0,156 | 0,986 | 0,919 | −4,039 | 8 / 9 / 20 | 0,014 | 11 / 20 / 12 | ne |
+| | řídký, přeskočí | 0,151 | 0,925 | 0,823 | −4,451 | 20 / 20 / 19 | 0,406 | 15 / 20 / 14 | ne |
+| (b) znak pod paprskem, `v3` | plný | 0,994 | 0,994 | 1,000 | −3,405 | 20 / 20 / 18 | 0,713 | 20 / 20 / 20 | o dva losy ne |
+| | řídký, trhá | 0,109 | 0,980 | 0,903 | −3,913 | 15 / 0 / 20 | 0,000 | 0 / 0 / 0 | ne |
+| | řídký, přeskočí | 0,111 | 0,984 | 0,919 | −3,870 | 20 / 20 / 20 | 0,393 | 16 / 16 / 19 | ne |
+| (c) znak řady + konec, `drawn` | plný | 1,000 | 1,000 | 1,000 | −3,170 | 20 / 20 / 20 | 0,815 | 20 / 20 / 20 | přečteno |
+| | řídký, trhá | 0,094 | 0,955 | 0,742 | −3,831 | 19 / 1 / 10 | 0,000 | 0 / 0 / 0 | ne |
+| | řídký, přeskočí | 0,095 | 0,997 | 0,887 | −3,721 | 20 / 20 / 20 | 0,513 | 20 / 20 / 20 | přečteno |
+| (b) počtem na řadě, hnízdo ± 1 | plný | 0,985 | 0,985 | 1,000 | −3,187 | 20 / 20 / 20 | 0,789 | 20 / 20 / 20 | přečteno |
+| | řídký, trhá | 0,132 | 0,923 | 0,806 | −4,042 | 10 / 4 / 11 | 0,027 | 19 / 20 / 18 | ne |
+| | řídký, přeskočí | 0,132 | 0,903 | 0,790 | −4,176 | 20 / 20 / 20 | 0,424 | 19 / 20 / 20 | o jeden los ne |
 
-Čtečka sama pracuje: natočení úseku najde i v řídkém plantu (92 % úseků) a zasazená písmena vrátí. Baterie z nich ale jazyk nepozná, protože 15 % přečtených slov dává 698 písmen v bězích po jednom až dvou. Při podílu slov, který šifrovač v rukopisu umí napsat, tedy tahle čtečka nenajde ani zasazenou latinu: **čtení rukopisu je nerozhodnuté a nepouštělo se**, registrace nevznikla. Na rukopis čtečka sáhla jen pro podíl přečtených slov (sloupec výš) a pro místa, kam řídký plant píše; C ani E rukopisu spočítané nejsou.
+Čtečka sama pracuje: natočení úseku najde ve všech plných plantech (62 z 62) a i v řídkých vrátí 85 až 100 % zasazených písmen. Baterie z nich ale jazyk nepozná: když nepřečtené slovo trhá běh, zbydou běhy po jednom až dvou písmenech a E je nula; když se nepřečtená slova přeskočí, C nad nulami většinou stojí, E ne. Jediná řídká buňka sondy, která prošla, je (c) znak řady + konec s přeskakováním.
 
-Ostatní čtyři pohledy mají řádky textu v `plant.jsonl` (plné planty čtou 62 z 62 natočení, 0,985 až 1,000 písmen zpět, C −3,17 až −3,40, E 0,71 až 0,82); řídké planty s trháním běhu mají E 0,000 (tři pohledy) a 0,027 a nad nulami stát nemohou. Jejich nuly: `gate_run.txt`.
+Brána pro ten jediný pohled (druhé semínko na témže textu a ostatní texty):
+
+| text, řídký plant, (c) znak řady + konec, přeskočí | slov přečtených | písmen | písmen zpět | natočení nalezeno | C | C nad | E | E nad | verdikt |
+|---|---|---|---|---|---|---|---|---|---|
+| ruka 2, 12 stran, semínko 0 (sonda) | 0,095 | 425 | 0,997 | 0,887 | −3,721 | 20 / 20 / 20 | 0,513 | 20 / 20 / 20 | přečteno |
+| ruka 2, 12 stran, semínko 1 | 0,094 | 420 | 0,982 | 0,758 | −3,979 | 20 / 20 / 19 | 0,357 | 13 / 18 / 12 | ne |
+| ruka 3, 12 stran | 0,069 | 383 | 0,933 | 0,420 | −3,830 | 20 / 20 / 20 | 0,175 | 8 / 18 / 14 | ne |
+| ruka 2, 6 stran | 0,080 | 188 | 0,983 | 0,733 | −3,847 | 20 / 17 / 14 | 0,308 | 0 / 5 / 1 | ne |
+| ruka 3, 6 stran | 0,074 | 198 | 0,929 | 0,429 | −3,926 | 16 / 8 / 4 | 0,263 | 18 / 19 / 20 | ne |
+| ruka 2, 3 strany | 0,092 | 120 | 0,991 | 0,778 | −3,588 | 20 / 19 / 19 | 0,600 | 20 / 20 / 20 | o dva losy ne |
+| ruka 3, 3 strany | 0,070 | 101 | 0,936 | 0,386 | −3,666 | 15 / 7 / 1 | 0,178 | 12 / 16 / 15 | ne |
+| `f57r` + `f88v` + `f66r` | 0,087 | 44 | 0,972 | 0,350 | −3,259 | 18 / 13 / 19 | 0,182 | 1 / 13 / 14 | ne |
+
+Průchod se nezopakoval ani s druhým semínkem na témže textu.
+
+Vedle, pohled (b) počtem na řadě na ruce 3 (12 stran, 5 589 slov, 12 % přečtených): řídký plant s trháním běhu ne (C −4,032 nad 11 / 5 / 20, E 0,009 nad 11 / 19 / 8); s přeskakováním semínko 0 přečteno (C −4,101 a E 0,287 nad všemi 60 losy), semínko 1 ne (C −4,460 nad 20 / 9 / 17, E 0,230 nad 2 / 19 / 7). Na ruce 2 týž pohled s přeskakováním neprošel (tabulka sondy).
+
+Dohromady 20 řídkých plantů: přečteny 2, každý na jiné ruce a v jiném pohledu, oba s přeskakováním a ani jeden s druhým semínkem. **Čtení rukopisu je proto nerozhodnuté a nepouštělo se**, registrace nevznikla (`disc_reader.py register` by zapsal nula textů: text se pod pohledem pouští jen tehdy, když jsou přečtené řídké planty obou semínek). Na rukopis čtečka sáhla jen pro podíl přečtených slov (tabulka výš) a pro místa, kam řídký plant píše; C ani E rukopisu spočítané nejsou. Pravidlo „nad všemi 20 losy tří nul“ je přísné: dva plné planty na něm padají o jeden a dva losy nuly `borders`, která u plného plantu zůstává z velké části čitelná (72 až 78 % slov přečtených i po posunu hranic).
 
 ## Co z toho plyne (hypotézy stavitelky, neměřeno)
 

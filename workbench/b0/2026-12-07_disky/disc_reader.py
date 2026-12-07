@@ -26,6 +26,12 @@ Plant     Latin (folded to seventeen letters, the letters laid on the row in a s
             thin  only as many words of every stretch as the reader reads there in the manuscript are words of the
                   cipher (at the positions it reads), the rest stay the manuscript's words: the power the reader
                   has on the manuscript, where the cipher writes a small share of the words
+Order     probe: hand 2 over 12 pages, every view, full and thin (hand3: the row cut on hand 3 too). gate: for
+          every view whose thin plant of the probe was READ, a thin plant on hand 3 over 12 pages, both hands over
+          6 and 3 pages and the three pages of the tutorial; and for every thin plant that was READ, whatever its
+          text, a second seed on that text. register: the texts of the manuscript to run, each under a view only
+          when the thin plants of both seeds of the view on that text were READ, with the prints of the files and
+          of the reading layer. manuscript: those texts, once.
 Merged    nothing (disc_common, Word).
 
 Rows are appended to the .jsonl, one per text and one per null of a cell; what is there is skipped.
@@ -33,7 +39,11 @@ Run from data/:
     X="PYTHONPATH=../scripts:../workbench/b0/2026-12-07_disky"
     env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py profile
     env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py plant --set probe
+    env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py plant --set gate
     env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py table
+    env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py register --note '...'
+    env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py manuscript
+    env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_disky/disc_reader.py verdict
 """
 
 from __future__ import annotations
@@ -41,7 +51,9 @@ from __future__ import annotations
 import sys
 import json
 import time
+import hashlib
 import argparse
+import datetime
 import functools
 import collections
 import dataclasses
@@ -51,6 +63,8 @@ from dataclasses import dataclass
 import numpy as np
 
 import disc_common as common
+from box import sources
+from box.control import rule
 from box.wheel import two_discs
 from box.battery import decrypt
 from box.control import streams
@@ -67,6 +81,15 @@ NULLS = ("line", "matched", "borders")
 GAPS = ("break", "skip")
 PLANTS = ("full", "thin")
 READ_RULE = f"C and E above all {common.DRAWS} draws of each of the nulls"
+REGISTRATION = OUT / "registration.json"
+FILES = (
+    "scripts/box/wheel/two_discs.py",
+    "workbench/b0/2026-12-07_disky/disc_common.py",
+    "workbench/b0/2026-12-07_disky/disc_reader.py",
+)
+PROBE_TEXT = ("hand 2", 12)
+GATE_TEXTS = (("hand 3", 12), ("hand 2", 6), ("hand 3", 6), ("hand 2", 3), ("hand 3", 3), ("tutorial", 3))
+SECOND_SEED = 1
 LATIN_SHOWN = 400
 UNREAD = -1
 
@@ -403,25 +426,115 @@ def plant_cells(which: str) -> list[Cell]:
             out.append(Cell("hand 2", 12, view, "thin"))
             out.append(Cell("hand 2", 12, dataclasses.replace(view, gaps="skip"), "thin"))
         return out
+    if which == "hand3":
+        row_cut = views()[1]
+        return [
+            Cell("hand 3", 12, row_cut, "thin"),
+            Cell("hand 3", 12, dataclasses.replace(row_cut, gaps="skip"), "thin"),
+        ]
     if which != "gate":
-        raise ValueError(f"a set of plants is probe or gate, not {which!r}")
-    return [
-        Cell(unit, pages, view, "thin")
-        for view in views()
-        for unit, pages in (
-            ("hand 2", 12),
-            ("hand 3", 12),
-            ("hand 2", 6),
-            ("hand 3", 6),
-            ("hand 2", 3),
-            ("hand 3", 3),
-            ("tutorial", 3),
-        )
-    ]
+        raise ValueError(f"a set of plants is probe, hand3 or gate, not {which!r}")
+    have = stored(OUT / "plant.jsonl")
+    other_texts = [Cell(unit, pages, view, "thin") for view in probe_read() for unit, pages in GATE_TEXTS]
+    again = [dataclasses.replace(cell, seed=SECOND_SEED) for cell in first_seed_cells() if is_read(cell, have)]
+    return other_texts + again
+
+
+def probe_read() -> list[View]:
+    """The views, each with its way of the unread words, whose thin plant of the probe was READ."""
+    have = stored(OUT / "plant.jsonl")
+    return [cell.view for cell in plant_cells("probe") if cell.plant == "thin" and is_read(cell, have)]
+
+
+def first_seed_cells() -> list[Cell]:
+    """Every thin plant of the first seed the sets hold: the probe, hand 3 under the row cut, the gate's other texts."""
+    thin = [cell for cell in plant_cells("probe") + plant_cells("hand3") if cell.plant == "thin"]
+    return thin + [Cell(unit, pages, view, "thin") for view in probe_read() for unit, pages in GATE_TEXTS]
+
+
+def is_read(cell: Cell, have: dict[str, dict[str, dict]]) -> bool:
+    return "text" in have.get(cell.name, {}) and verdict_of(have[cell.name])["read"]
 
 
 def cells_of(which: str) -> list[Cell]:
-    return plant_cells(which)
+    return manuscript_cells(registered()) if which == "manuscript" else plant_cells(which)
+
+
+def manuscript_cells(registration: dict) -> list[Cell]:
+    return [Cell(entry["unit"], entry["pages"], View(**entry["view"])) for entry in registration["manuscript"]]
+
+
+def file_shas() -> dict[str, str]:
+    return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in FILES}
+
+
+def register(note: str) -> None:
+    """
+    The registration before the manuscript: the rule, what the probe and the gate read, the cells to run and the
+    prints of the files and of the reading layer. A text of the manuscript is run under a view only when the thin
+    plants of both seeds of that view on that text were READ.
+
+    Raises:
+        ValueError: A registration is already there (a new one is a new file by hand, the old kept as void).
+    """
+    if REGISTRATION.exists():
+        raise ValueError(f"{REGISTRATION} exists: move it aside as void with its reason, then register again")
+
+    plants = stored(OUT / "plant.jsonl")
+    judged = {name: verdict_of(parts) for name, parts in plants.items() if "text" in parts}
+    entries = []
+    for cell in first_seed_cells():
+        second = dataclasses.replace(cell, seed=SECOND_SEED)
+        if is_read(cell, plants) and is_read(second, plants):
+            entries.append(
+                {
+                    "unit": cell.unit,
+                    "pages": cell.pages,
+                    "view": dataclasses.asdict(cell.view),
+                    "plants_read": [cell.name, second.name],
+                }
+            )
+    body = {
+        "name": "two_disc_section_reader",
+        "origin": "hypothesis of an outside reader (remotefox/remotefox_otoceni_a_uprava.md), taken up on RemoteFox's word of 7 Dec 2026; not his sentence",
+        "question": "does a stretch of the manuscript read as a language when the inner disc of the wheel stands at one turn per paragraph and a word is what lies on the spoke of one sign of the row?",
+        "rule": READ_RULE,
+        "nulls": list(NULLS),
+        "draws": common.DRAWS,
+        "plant": "thin: only as many words of every stretch as the reader reads there in the manuscript are words of the cipher; the power the reader has at the share of words the cipher writes",
+        "note": note,
+        "plants_read": sorted(name for name, found in judged.items() if found["read"]),
+        "plants_not_read": sorted(name for name, found in judged.items() if found["complete"] and not found["read"]),
+        "plants_incomplete": sorted(name for name, found in judged.items() if not found["complete"]),
+        "manuscript": entries,
+        "files": file_shas(),
+        "sources": sources.fingerprint(),
+        "time_utc": datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds"),
+    }
+    REGISTRATION.write_text(
+        json.dumps({"sha256": rule.registration_sha(body), "registration": body}, ensure_ascii=False, indent=1) + "\n"
+    )
+    print(f"registered {rule.registration_sha(body)}: {len(entries)} texts of the manuscript -> {REGISTRATION}")
+
+
+def registered() -> dict:
+    """
+    The registration, checked against the files as they are now.
+
+    Raises:
+        ValueError: No registration, an edited one, or a file or the reading layer changed since.
+    """
+    if not REGISTRATION.exists():
+        raise ValueError("no registration: run `register` after the gate")
+    kept = json.loads(REGISTRATION.read_text())
+    if rule.registration_sha(kept["registration"]) != kept["sha256"]:
+        raise ValueError("the registration was edited after it was written")
+    changed = [name for name, sha in file_shas().items() if kept["registration"]["files"].get(name) != sha]
+    if changed:
+        raise ValueError(f"changed since the registration: {', '.join(changed)}")
+    if kept["registration"]["sources"] != sources.fingerprint():
+        raise ValueError("the reading layer changed since the registration")
+    return kept["registration"]
 
 
 def path_of(which: str) -> Path:
@@ -506,21 +619,41 @@ def profile() -> None:
         print("  a line: " + " ".join(token.written for token in plant.text.tokens[:12]))
 
 
+def verdict() -> None:
+    """The registered texts of the manuscript against their nulls, and the count that decides."""
+    registration = registered()
+    have = stored(path_of("manuscript"))
+    cells = manuscript_cells(registration)
+    print(f"registered {registration['time_utc']}; rule: READ = {READ_RULE}\n")
+    table(path_of("manuscript"))
+    done = [cell for cell in cells if "text" in have.get(cell.name, {}) and verdict_of(have[cell.name])["complete"]]
+    read_cells = [cell for cell in done if verdict_of(have[cell.name])["read"]]
+    print(f"registered texts {len(cells)}, complete {len(done)}, READ {len(read_cells)}")
+    for cell in read_cells:
+        print(f"  READ: {cell.name}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("what", choices=("profile", "plant", "table"))
+    parser.add_argument("what", choices=("profile", "plant", "table", "register", "manuscript", "verdict"))
     parser.add_argument("--set", default="probe")
     parser.add_argument("--minutes", type=float, default=25.0)
     parser.add_argument("--only", type=int, help="only the cell of this number of the set")
+    parser.add_argument("--note", default="")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     if args.what == "profile":
         profile()
     elif args.what == "table":
         table(OUT / "plant.jsonl")
+    elif args.what == "register":
+        register(args.note)
+    elif args.what == "verdict":
+        verdict()
     else:
-        cells = plant_cells(args.set)
-        run(cells if args.only is None else [cells[args.only]], OUT / "plant.jsonl", args.minutes)
+        which = "manuscript" if args.what == "manuscript" else args.set
+        cells = cells_of(which)
+        run(cells if args.only is None else [cells[args.only]], path_of(which), args.minutes)
 
 
 if __name__ == "__main__":
