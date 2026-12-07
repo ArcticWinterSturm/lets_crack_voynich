@@ -720,12 +720,13 @@ def line_of(row: dict) -> str:
 
 
 def file_shas() -> dict[str, str]:
-    """The sha256 of this file and of the box modules the reader stands on, wherever they are installed."""
+    """
+    The sha256 of this file and of the box modules the reader stands on, wherever they are installed. The C source
+    of many_to_one is not among them: a pool machine holds only its build.
+    """
     found = {"grouped_run.py": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
     for module in MODULES:
         found[module.__name__] = hashlib.sha256(Path(module.__file__).read_bytes()).hexdigest()
-    native = Path(many_to_one.__file__).with_name("many_to_one_native.c")
-    found["many_to_one_native.c"] = hashlib.sha256(native.read_bytes()).hexdigest()
     return found
 
 

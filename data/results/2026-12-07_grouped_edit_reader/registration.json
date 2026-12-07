@@ -1,10 +1,10 @@
 {
- "sha256": "f77c15f4a8e3c4c4f8f8634083696e035b6a9efb7ffccbcda6f0c25dd4abbc7c",
+ "sha256": "5539f0f4d178a3c66513ecf7b5f9415fb0871d94d88ae184df5ece632ee3d5e2",
  "registration": {
   "name": "grouped_edit_reader",
   "origin": "RemoteFox 7. 12. 2026, remotefox/remotefox_otoceni_a_uprava.md section 7: the stem is a carrier, a plain letter is spread over the edits of 2 to 4 neighbouring words",
   "question": "Does a hand read as a language when the edit of every word gives a small digit and k digits of neighbouring words (k = 2, 3, 4) give one of 17 letters by a many-to-one key?",
-  "note": "Probe: plant found in 351 of 360 cells (3, 6, 12 pages, both forms); the 9 not found are k4ending of hand 2 in the form words, where the digit is fixed by the stem N4 and the null stem equals the text. Gate at 12 pages: clean plants read in 117 of 117 cells, with 5 % slips in 58 of 60. Registered before any run of the reader on the manuscript; the views of each hand were built from the edit frequencies of its learning pages (no order).",
+  "note": "Probe: plant found in 351 of 360 cells (3, 6, 12 pages, both forms); the 9 not found are k4ending of hand 2 in the form words, where the digit is fixed by the stem N4 and the null stem equals the text. Gate at 12 pages: clean plants read in 117 of 117 cells, with 5 % slips in 58 of 60. Registered before any run of the reader on the manuscript; the views of each hand were built from the edit frequencies of its learning pages (no order). Second registration: registration_void_1.json counted the C source of many_to_one into the print of the files, which a pool machine does not hold; rules, views and cells are the same, only file_shas() of grouped_run.py changed, and nothing ran on the manuscript under the first.",
   "text": {
    "hand 2": [
     "f75r",
@@ -397,14 +397,13 @@
    }
   ],
   "files": {
-   "grouped_run.py": "a127d21a90eb86a2240c8426d317ccc644bddad979cdc05dc02c25cd4c86954d",
+   "grouped_run.py": "dacbe47097cdbbc3c260d94f263dda72512af09a36b0cae361145c6839cc1618",
    "box.battery.edit_digits": "f6699ae4426a2fb37da15d299e07a36babfc80e211628f79297202804742c71f",
    "box.battery.many_to_one": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
    "box.battery.decrypt": "4e873441dddc316f0410440fe76ead1641647efa9cb2cb073b7d651248b4ce79",
    "box.control.line_nulls": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
    "box.control.dealt_values": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
-   "box.plaintext.folded17": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1",
-   "many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b"
+   "box.plaintext.folded17": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1"
   },
   "sources": {
    "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
@@ -415,7 +414,7 @@
    "files": 22,
    "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
   },
-  "print": "a524842fe975a1dfdd04bc47a1e502fe0f63236233b43757e2232a62734c1610",
-  "time_utc": "2026-12-07T15:08:19+00:00"
+  "print": "fcf475ae99d32b2d20f3b907bcd111ab3ea6b05e26d71e921e774a7b91d55585",
+  "time_utc": "2026-12-07T15:19:04+00:00"
  }
 }
