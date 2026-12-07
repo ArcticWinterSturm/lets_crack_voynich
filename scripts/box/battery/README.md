@@ -61,6 +61,18 @@ Zvláštní případ klíče mnoho-na-1: slovo je krátký řádek parametrů (k
 - **Hledání má tři stupně** (`Stages`): volný klíč `many_to_one` nad všemi třídami, proložení sčítacího klíče na jeho písmena (C, z tisíců startů přesné jednotlivé tahy), stoupání na plném skóre s kopanci. Žíhání sčítacího klíče z náhodného startu zasazený klíč nenajde (tah jedné hodnoty hne stovkami slov, hledání zamrzne ve směsi); test `test_a_planted_key_comes_back_and_reads_pairs_it_never_saw`.
 - Jádro `additive_key_native.c` přes `box.native` (po změně zdroje `additive_key.build()`), `Stream.score` a `agreement` jsou numpy reference pro testy (`tests/box/battery/test_additive_key.py`).
 
+
+## Nastavení úseku při zmrazeném klíči (`section_key.py`, od 7. 12. 2026)
+
+Vedle `additive_key`: čtenář, který má klíč, ale nezná nastavení odstavce (posun řady, jedna z několika tabulek), zkusí každé a nechá to, pod kterým se úsek čte nejlíp.
+
+- `settled(chains, groups, count, model)`: každá skupina slov (úsek, nebo úseky téhož znaku) vezme jedno z K nastavení; vstup jsou písmena slov pod každým nastavením (K řádků, −1 nepřečtené slovo), hodnota je trigram jazyka přes běhy přečtených slov, nepřečtené slovo stojí `UNREAD` (dvě písmena losovaná ze sedmnácti; při ceně jednoho vyhrávalo na plantech nastavení, které nečte nic). Start po skupinách zvlášť, pak obchůzky do ustálení.
+- `language_bits(letters, model)`: ta hodnota pro jeden řetěz.
+- `aligned(counts)`: první odhad posunů skupin otáčením četností míst proti součtu ostatních. Na četnostech kotev z kola zasazené posuny nenajde (kotvy stojí na devíti místech řady a otočení se chytá na ten vzor); drží na četnostech skutečných míst.
+- `polished(stream, key, model, budget, rng)`: třetí stupeň `additive_key.search` sám, z klíče v ruce (stoupání a kopance).
+
+Testy `tests/box/battery/test_section_key.py`. Používá sonda `workbench/b0/2026-12-07_usek/`.
+
 ## Meze
 
 - Slovník a řešič jsou jen latina; ostatní jazyky vidí jen test A.

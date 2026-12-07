@@ -120,7 +120,7 @@ def main() -> None:
         new = "|" if span[0] == first_of[number] else " "
         sign = "".join(cut.sections[number].sign)
         print(f"\n{loci[at]} {mark}{new} section {number} (sign word {sign}) setting {settings[number]}")
-        print(f"    {'word':<14}{'stem':<10}{'adjustment':<14}key  solver  null")
+        print(f"    {'stem+adjustment':<38}key  solver  null")
         key, solved, beside = [], [], []
         for word in span:
             stem, adjustment = lines[at][word - span[0]]
