@@ -11,8 +11,9 @@ Null      the key searched on draw 0 of the null `line` of the same cell, by the
 Control   none here (anchor_run.py).
 Merged    what the axis says (anchor_common, Word).
 
-The key is searched again with the seeds of anchor_run.py, so it is the key of the run. f66r is not a page of the
-hands the keys were searched on: a word is read when its stem and its adjustment were both seen on the learning
+The key is searched again with the seeds of anchor_run.py, so it is the key of the run. With --unit f57r+f66r
+--pages 2 the key is the one searched on f66r (f57r is its held-out page). f66r is not a page of the hands the keys
+were searched on: a word is read when its stem and its adjustment were both seen on the learning
 pages of the hand, else it is unread (`.`).
 
 Run from data/:
@@ -93,6 +94,7 @@ def shown(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--unit", default="hand 2")
+    parser.add_argument("--pages", type=int, default=12)
     parser.add_argument("--delta", default="whole", choices=anchor.DELTA_AXIS)
     parser.add_argument("--reach", default="free", choices=anchor.REACH_AXIS)
     parser.add_argument("--merge", action="store_true")
@@ -101,7 +103,7 @@ def main() -> None:
     parser.add_argument("--language", default="latin")
     args = parser.parse_args()
     axis = anchor.Axis(args.delta, args.reach, args.merge, args.anchor, args.bare)
-    cell = anchor_run.Cell(args.unit, 12, axis, args.language)
+    cell = anchor_run.Cell(args.unit, args.pages, axis, args.language)
     print(sources.banner(sources.pages(language="B")))
     print(f"cell: {cell.name}")
     found, null = key_of(cell, False), key_of(cell, True)
@@ -126,10 +128,10 @@ def main() -> None:
         "shifts (value on the row, 0..16), the most used first by name: "
         + " ".join(f"{part[1]!s}={value}" for part, value in shifts[:SHIFTS_SHOWN])
     )
-    print("\nf66r, lines 50 to 55 (not a page of the hand):")
+    print("\nf66r, lines 50 to 55:")
     for tokens in lines_of("f66r", F66R_LOCI, 0):
         shown(tokens, cell, found, null, latin)
-    print("\nf57r, lines 1 to 6 (not a page of the hand):")
+    print("\nf57r, lines 1 to 6:")
     for tokens in lines_of("f57r", F57R_LOCI, 0):
         shown(tokens, cell, found, null, latin)
     print("\nf75v, a HELD-OUT page of hand 2 (the key was not searched on it); its first lines:")

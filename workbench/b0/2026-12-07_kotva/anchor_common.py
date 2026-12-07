@@ -97,6 +97,7 @@ DRAWS = 20
 BALANCE_MOVES = 40000
 STAY_STEPS = 7
 DRY_WORDS = 3000
+PLAIN_STOCK = 3
 
 
 @dataclass(frozen=True)
@@ -424,7 +425,7 @@ def planted(shape: Marked, axis: Axis, language: str, errors: float, seed: int) 
     model = folded17.trained(language, folded17.held_out_text(language))
     key, balance = balanced_key(rows, weights, numbering, np.exp2(model.uni), rng)
     letter_of = key.letters(rows)
-    plain = folded17.plain(language, max(len(labels), DRY_WORDS), skip=500 + (seed * 1511) % 6000)
+    plain = plain_stock(language, max(len(labels), DRY_WORDS), 500 + (seed * 1511) % 6000)
     writer = Writer(classes, weights, letter_of, plain)
 
     def dry(*parts: object) -> np.random.Generator:
@@ -465,6 +466,23 @@ def planted(shape: Marked, axis: Axis, language: str, errors: float, seed: int) 
         letters.append(np.array(page_truth, dtype=np.int64))
     name = f"plant {language} errors {errors} on {shape.name}"
     return Plant(Marked(name, tuple(pages)), tuple(letters), numbering, key, knobs, balance)
+
+
+def plain_stock(language: str, letters: int, skip: int) -> np.ndarray:
+    """
+    The plain text of a plant: PLAIN_STOCK times the letters needed when the held-out text has them (a key that
+    cannot write some letter skips it and uses more of the text), else as many times as it has; the start is the
+    same either way.
+
+    Raises:
+        ValueError: The held-out text is shorter than `skip + letters`.
+    """
+    for times in range(PLAIN_STOCK, 1, -1):
+        try:
+            return folded17.plain(language, times * letters, skip)
+        except ValueError:
+            continue
+    return folded17.plain(language, letters, skip)
 
 
 def carried_or_kept(label: Label, written: bool, carried, classes: list[Label]) -> tuple[Label, int]:

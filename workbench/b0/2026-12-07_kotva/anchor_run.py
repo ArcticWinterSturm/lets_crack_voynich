@@ -43,6 +43,7 @@ import argparse
 import datetime
 import dataclasses
 from pathlib import Path
+from collections.abc import Callable
 
 import numpy as np
 
@@ -67,10 +68,12 @@ MEASURES = ("c", "e")
 PLAIN_AXES = (anchor.Axis("whole", "free", False), anchor.Axis("sum", "near", False))
 READ_RULE = f"C and E above all {anchor.DRAWS} draws of each of the nulls of the axis"
 C_RULE = f"C above all {anchor.DRAWS} draws of each of the nulls of the axis"
+ORDER_RULE = f"`order` above all {anchor.DRAWS} draws of each of the nulls of the axis"
+SHORT_PAGES = 2
 SHORT_FIXED = tuple(
     anchor.Axis(delta, "near", False, rule) for rule in anchor.ANCHOR_AXIS for delta in anchor.DELTA_AXIS
 )
-SIDE_AXES: tuple[anchor.Axis, ...] = ()
+SIDE_AXES = (anchor.Axis("sum", "near", False), anchor.Axis("sum", "near", False, "tall"))
 LATIN_SHOWN = 700
 FILES = (
     "workbench/b0/2026-12-07_kotva/anchor_common.py",
@@ -146,8 +149,11 @@ def text_row(cell: Cell) -> dict:
     return row
 
 
-def null_row(cell: Cell, kind: str) -> dict:
-    """DRAWS draws of one null of a cell, each searched anew and put through the battery (module, Null)."""
+def null_row(cell: Cell, kind: str, tick: Callable[[], None] | None = None) -> dict:
+    """
+    DRAWS draws of one null of a cell, each searched anew and put through the battery (module, Null); `tick` is
+    called after every draw.
+    """
     text, _ = text_of(cell)
     model = model_of(cell)
     values: dict[str, list[float]] = {"order": [], "c": [], "e": [], "unread": []}
@@ -163,6 +169,8 @@ def null_row(cell: Cell, kind: str) -> dict:
         values["c"].append(round(judged.c, 4))
         values["e"].append(round(judged.e, 4))
         values["unread"].append(round(found.unread, 4))
+        if tick is not None:
+            tick()
     return values
 
 
@@ -173,6 +181,25 @@ def stored(path: Path) -> dict[str, dict[str, dict]]:
         for row in map(json.loads, path.read_text().splitlines()):
             out.setdefault(row["cell"], {})[row["part"]] = row
     return out
+
+
+def part_row(cell: Cell, part: str, tick: Callable[[], None] | None = None) -> dict:
+    """One row of the file: the text of a cell or one of its nulls, with its name and the time it took."""
+    began = time.monotonic()
+    row = text_row(cell) if part == "text" else null_row(cell, part, tick)
+    return {"cell": cell.name, "part": part} | row | {"seconds": round(time.monotonic() - began, 1)}
+
+
+def worth_running(cell: Cell, part: str, have: dict[str, dict]) -> bool:
+    """
+    False for a null after `line` of a plant whose C does not stand above every draw of `line` (it passes neither
+    READ_RULE nor C_RULE); the short stretch of SHORT_PAGES pages is always run whole, ORDER_RULE needs every null.
+    """
+    if not cell.plant or part in ("text", "line") or cell.pages == SHORT_PAGES:
+        return True
+    if "text" not in have or "line" not in have:
+        return True
+    return verdict_of(have, cell.name)["above"]["c line"] == anchor.DRAWS
 
 
 def main_nulls(name: str) -> tuple[str, ...]:
@@ -206,15 +233,9 @@ def run(cells: list[Cell], path: Path, mode: str, minutes: float) -> None:
         have = stored(path).get(cell.name, {})
         if part in have:
             continue
-        if (
-            cell.plant
-            and part not in ("text", "line")
-            and verdict_of(have, cell.name)["above"].get("c line") != anchor.DRAWS
-        ):
+        if not worth_running(cell, part, have):
             continue
-        began = time.monotonic()
-        row = text_row(cell) if part == "text" else null_row(cell, part)
-        row = {"cell": cell.name, "part": part} | row | {"seconds": round(time.monotonic() - began, 1)}
+        row = part_row(cell, part)
         with path.open("a") as out:
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
         have = stored(path)[cell.name]
@@ -237,8 +258,9 @@ def verdict_of(parts: dict[str, dict], name: str) -> dict:
     if all(found in out["above"] for found in names):
         out["read"] = all(out["above"][found] == anchor.DRAWS for found in names)
         out["c_read"] = all(out["above"][f"c {kind}"] == anchor.DRAWS for kind in main_nulls(name))
+        out["order_read"] = all(out["above"][f"order {kind}"] == anchor.DRAWS for kind in main_nulls(name))
     elif out["above"].get("c line", anchor.DRAWS) != anchor.DRAWS:
-        out["read"] = out["c_read"] = False
+        out["read"] = out["c_read"] = out["order_read"] = False
     if all(f"{key} line" in out["above"] for key in MEASURES):
         out["over_line"] = all(out["above"][f"{key} line"] == anchor.DRAWS for key in MEASURES)
     return out
@@ -310,12 +332,15 @@ def register(note: str) -> None:
     judged = {name: verdict_of(parts, name) for name, parts in plants.items() if "text" in parts}
     passed = sorted(name for name, found in judged.items() if found.get("read"))
     c_passed = sorted(name for name, found in judged.items() if found.get("c_read"))
+    order_passed = sorted(name for name, found in judged.items() if found.get("order_read"))
+    short = {name: parts for name, parts in plants.items() if f" {SHORT_PAGES} pages |" in name and "text" in parts}
     entries = []
     for pages, units in GROUPS.items():
         for axis in anchor.all_axes():
             for language in LANGUAGES:
                 names = [Cell(unit, pages, axis, language, True).name for unit in units]
-                if all(name in c_passed for name in names):
+                side = pages == SHORT_PAGES and all(name in order_passed for name in names)
+                if all(name in c_passed for name in names) or side:
                     gate = all(name in passed for name in names)
                     entries.append(
                         {
@@ -324,6 +349,7 @@ def register(note: str) -> None:
                             "pages": pages,
                             "units": list(units),
                             "gate_read": gate,
+                            "side_order": side,
                         }
                     )
 
@@ -359,6 +385,13 @@ def register(note: str) -> None:
         "gate_passed": passed,
         "gate_failed": sorted(name for name, found in judged.items() if "read" in found and not found["read"]),
         "gate_c_passed": c_passed,
+        "side_rule": {
+            "what": f"only for f57r + f66r ({SHORT_PAGES} pages: the key and the alphabet are searched on f66r, f57r is read), named a SIDE rule: "
+            + ORDER_RULE
+            + ". It does not go through the battery (on the 87 held-out words of f57r the battery's solver does not read even a plant that is returned whole), so standing by it means `worth a second run`, never `reads`; under the main rule the stretch stays undecided. Run only on the axes whose plant it knows.",
+            "plants_known": [name for name in order_passed if name in short],
+            "false_pass": false_pass(short),
+        },
         "manuscript": entries,
         "files": file_shas(),
         "sources": sources.fingerprint(),
@@ -368,6 +401,23 @@ def register(note: str) -> None:
         json.dumps({"sha256": rule.registration_sha(body), "registration": body}, ensure_ascii=False, indent=1) + "\n"
     )
     print(f"registered {rule.registration_sha(body)}: {len(entries)} views -> {REGISTRATION}")
+
+
+def false_pass(cells: dict[str, dict[str, dict]]) -> str:
+    """
+    How often ORDER_RULE passes a text with no order of its own: every draw of every null of the given cells taken
+    as the text, against the other draws of its own null and all draws of the other nulls of its cell.
+    """
+    passed = total = 0
+    for name, parts in cells.items():
+        nulls = {kind: parts[kind]["order"] for kind in main_nulls(name) if kind in parts}
+        for kind, values in nulls.items():
+            for at, value in enumerate(values):
+                others = [found for k, found in enumerate(values) if k != at]
+                rest = [found for other, drawn in nulls.items() if other != kind for found in drawn]
+                passed += all(value > found for found in others + rest)
+                total += 1
+    return f"{passed} of {total} draws"
 
 
 def registered() -> dict:
@@ -396,6 +446,27 @@ def table(path: Path) -> None:
             print(line_of(name, parts))
 
 
+def summary(path: Path) -> None:
+    """
+    A line per cell: unread share, letters back (plants), C and E with the lowest number of draws under them over
+    the main nulls of the cell and the lowest z, and the two rules.
+    """
+    print("cell | unread | back | C (draws under, lowest z) | E (draws under, lowest z) | C rule | read")
+    for name, parts in stored(path).items():
+        if "text" not in parts:
+            continue
+        text, found = parts["text"], verdict_of(parts, name)
+        cells = []
+        for key in MEASURES:
+            have = [kind for kind in main_nulls(name) if f"{key} {kind}" in found["above"]]
+            under = min((found["above"][f"{key} {kind}"] for kind in have), default=-1)
+            z = min((found["z"][f"{key} {kind}"] for kind in have), default=float("nan"))
+            cells.append(f"{text[key]:.3f} ({under}, {z:+.1f})")
+        back = f"{text['back']:.2f}" if "back" in text else "-"
+        rules = f"{found.get('c_read', '?')} | {found.get('read', '?')}"
+        print(f"{name} | {text['unread']:.3f} | {back} | {cells[0]} | {cells[1]} | {rules}")
+
+
 def profiles(path: Path) -> None:
     """How far every plant is from the manuscript it is written on."""
     keys = ("classes", "class_bits", "stem_bits", "adjustment_bits", "same_class", "same_stem", "unread")
@@ -418,17 +489,18 @@ def verdict() -> None:
     for entry in registration["manuscript"]:
         axis = anchor.Axis(**entry["axis"])
         words = []
-        both = c_both = True
+        both = c_both = order_both = True
         for unit in entry["units"]:
             cell = Cell(unit, entry["pages"], axis, entry["language"])
             parts = rows.get(cell.name, {})
             found = verdict_of(parts, cell.name) if "text" in parts else {}
             if "read" not in found:
                 words.append(f"{unit}: not run")
-                both = c_both = False
+                both = c_both = order_both = False
                 continue
             both &= found["read"]
             c_both &= found["c_read"]
+            order_both &= found["order_read"]
             cells = " ".join(
                 f"{name} over {found['above'][name]} z {found['z'][name]:+.1f}"
                 for name in found["above"]
@@ -442,6 +514,8 @@ def verdict() -> None:
             said = "undecided (gate)"
         stands += c_both
         beside = "C stands" if c_both else "C does not stand"
+        if entry.get("side_order"):
+            beside += "; side rule: `order` " + ("stands" if order_both else "does not stand")
         print(
             f"{entry['pages']:>2} pages | {str(axis):<40}{entry['language']:<8} {said}; {beside} | " + " | ".join(words)
         )
@@ -461,7 +535,7 @@ def verdict() -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("what", choices=("plant", "register", "manuscript", "table", "profiles", "verdict"))
+    parser.add_argument("what", choices=("plant", "register", "manuscript", "table", "summary", "profiles", "verdict"))
     parser.add_argument("--set", choices=("probe", "gate"), default="probe")
     parser.add_argument("--units", nargs="*", default=list(HANDS))
     parser.add_argument("--minutes", type=float, default=25.0)
@@ -484,6 +558,8 @@ def main() -> None:
             run([cell for cell in cells if cell.language != "latin"], OUT / "manuscript.jsonl", "manuscript", left)
     elif args.what == "verdict":
         verdict()
+    elif args.what == "summary":
+        summary(OUT / f"{args.file}.jsonl")
     elif args.what == "profiles":
         profiles(OUT / f"{args.file}.jsonl")
     else:
