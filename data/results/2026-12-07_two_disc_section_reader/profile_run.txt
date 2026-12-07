@@ -1,0 +1,34 @@
+how a plant differs from the manuscript, hand 2 over 12 pages; `read` = the share of words read as one letter at the stretch's best turn
+
+manuscript: words 4481, distinct 1138, mean length 4.94 letters of EVA
+  most frequent: ol 155, shedy 148, qokain 132, chedy 128, qokeedy 103, qokedy 103, qol 75, shey 69, qokal 64, chey 54, qokaiin 52, or 51, qokeey 50, daiin 42, dar 41
+
+view whole + whole r3|4 | dial v4 reach 0 gaps break
+  manuscript: read 0.044 at the best turn of every stretch; words some turn writes 0.094; words the cipher writes over all turns 1447
+  plant: distinct 850, mean length 7.53, words that are words of this manuscript text 0.021, words with a sign the text never writes 0.173, letters left out 0.002
+  most frequent: okeeyvo 34, ytydkedar 33, okeeyteodar 30, qokarar 30, shery 27, ytyteodar 26, oteys 26, ytyar 26, vchedaiin 25, soefcheesofchey 25, arotey 24, ytyr 23, sherx 23, ytyl 23, dshdyaiin 23
+  a line: sherokeeod dshdykedar sherf sardeeodal sherf dshdyotodal sherf okalr dshdykedar ytyteodar okeychedaiin aryf
+
+view head.row + tail.row r3|4 | dial drawn reach 0 gaps break
+  manuscript: read 0.129 at the best turn of every stretch; words some turn writes 0.343; words the cipher writes over all turns 1031
+  plant: distinct 619, mean length 3.28, words that are words of this manuscript text 0.221, words with a sign the text never writes 0.108, letters left out 0.008
+  most frequent: shel 57, sr 47, oy 47, ds 47, oin 45, ss 43, of 41, sy 41, so 41, on 41, do 40, al 39, sher 39, dr 38, dy 37
+  a line: dr oodar dr ak dr oodar dar dd oodar dkodal vl l@1171;
+
+view head.without + tail.with r3|4 | dial v3 reach 0 gaps break
+  manuscript: read 0.100 at the best turn of every stretch; words some turn writes 0.281; words the cipher writes over all turns 1492
+  plant: distinct 814, mean length 5.04, words that are words of this manuscript text 0.124, words with a sign the text never writes 0.121, letters left out 0.073
+  most frequent: os 61, dydal 48, okey 46, ol 40, od 39, oken 39, oked 38, okr 36, al 36, darchey 34, sn 33, opo 30, sr 29, dkall 29, okk 29
+  a line: okteeody dty aes dydal okteeody dty okteeody dty dkalx opo dardal okteeody
+
+view sign + tail.row r3|4 | dial drawn reach 0 gaps break
+  manuscript: read 0.085 at the best turn of every stretch; words some turn writes 0.159; words the cipher writes over all turns 900
+  plant: distinct 648, mean length 3.97, words that are words of this manuscript text 0.148, words with a sign the text never writes 0.392, letters left out 0.000
+  most frequent: @172;l 60, @171;y 54, @171;s 50, sl 49, @171;n 43, @172;r 42, @171;r 40, @171;o 39, ol 39, @172;in 39, @171;l 37, ll 36, sn 34, @172;x 33, ly 33
+  a line: @171;o dsh @171;n sf @171;ody dt @171;n tin dsh @172;iin mx yeodar
+
+view head.row + tail.row r3|4 | dial drawn reach 1 gaps break
+  manuscript: read 0.110 at the best turn of every stretch; words some turn writes 0.353; words the cipher writes over all turns 1340
+  plant: distinct 823, mean length 3.49, words that are words of this manuscript text 0.162, words with a sign the text never writes 0.139, letters left out 0.000
+  most frequent: dol 62, ool 40, vd 33, dody 32, oty 29, vr 28, shear 27, oas 27, sky 26, aiin 25, dys 25, aar 25, ml 24, ody 24, oodal 24
+  a line: oor ain so@1171; aiin oar dddar pchn dty ot oaiin fal ool

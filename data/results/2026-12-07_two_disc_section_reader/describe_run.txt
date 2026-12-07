@@ -1,0 +1,242 @@
+stretches 20, words 507, distinct readings 365
+shapes 197, dials 3, turns 68, matched wheels 20
+
+== words some standing and shape writes (any turn, any shape, any dial; the ceiling of the family) ==
+drawn 219 of 507 (0.432); matched mean 199.8, max 221, drawn above 18 of 20
+most frequent words no standing writes: cheody 8, chedy 6, sheedy 4, cheor 4, qokeey 4, chody 4, dair 3, chdy 3, shcthy 3, cheo 2, ckhy 2, chockhy 2, chckhey 2, qokeedy 2, shekey 2, kedy 2, cheos 2, qokeo 2, chckhy 2, qotody 2, cheedy 2, cheockhy 2, dain 2, oteedy 2, sair 2
+most frequent words some standing writes: daiin 13, qokeody 10, shedy 8, qoky 7, ol 6, sheody 5, dal 5, sheol 5, s 4, aiin 4, dar 4, sheor 4, okedy 4, dy 3, shey 3, qokeeody 3, okeody 3, shor 3, lchey 3, chees 3, oteody 3, daly 3, dor 3, daiir 2, chety 2
+
+== total: sum over the 20 stretches of the most words one turn writes, of 507 words ==
+shape                                  dial  drawn | matched mean max above | shift mean max above | deal mean max above
+a whole+whole: whole + whole r3|4      v4       25 |   19.5   28  14/20 |   23.5   25  15/20 |   23.5   26  13/20
+b row cut: head.row + tail.row r3|4    drawn    62 |   55.7   62  19/20 |   61.2   64  13/20 |   57.8   61  20/20
+b line cut (I290): head.without + tail.with r3|4 v3       43 |   45.8   51   3/20 |   43.8   46   3/20 |   45.2   50   3/20
+c sign+tail: sign + tail.row r3|4      drawn    36 |   35.3   41  11/20 |   35.0   37  13/20 |   35.0   38  12/20
+c sign+whole: sign + whole r3|4        v4       32 |   34.2   36   1/20 |   31.5   33  12/20 |   31.0   34  13/20
+outer item alone: whole + none         drawn    14 |   19.0   25   2/20 |   14.0   14   0/20 |   14.0   14   0/20
+inner item alone: none + whole r3|4    drawn    40 |   40.0   40   0/20 |   40.0   40   0/20 |   40.0   40   0/20
+
+the twelve shapes with the largest total on the drawn wheel (each at its best dial; matched = the same shape, its best dial):
+  head.row + tail.row r3|4               drawn    62 | matched   55.7 max   62 above  19/20
+  none + tail.with r3|4                  drawn    58 | matched   58.0 max   58 above   0/20
+  head.row + tail.with r3|4              drawn    58 | matched   57.1 max   62 above  12/20
+  head.row + tail.without r3|4           v4       57 | matched   49.8 max   56 above  20/20
+  none + tail.row r3|4                   drawn    53 | matched   46.3 max   53 above  16/20
+  none + tail.with r3                    drawn    53 | matched   53.0 max   53 above   0/20
+  head.row + tail.row r3                 v3       51 | matched   45.5 max   51 above  19/20
+  none + tail.without r3|4               drawn    50 | matched   49.8 max   50 above   4/20
+  none + tail.row r3                     v3       49 | matched   42.5 max   49 above  14/20
+  head.row + tail.without r3             v4       48 | matched   43.7 max   48 above  19/20
+  head.with + tail.row r3|4              drawn    48 | matched   48.8 max   54 above   4/20
+  head.without + tail.row r3|4           drawn    48 | matched   47.7 max   58 above   9/20
+
+best of all shapes and dials: drawn 62; matched wheels, each its own best: mean 58.7, max 62, drawn above 19 of 20
+  borders shift, each draw its own best shape and dial: mean 61.3, max 64, drawn above 12 of 20
+  borders deal, each draw its own best shape and dial: mean 59.6, max 63, drawn above 17 of 20
+
+== per stretch, shape best total: head.row + tail.row r3|4, dial drawn ==
+stretch                words best turn(s)             written  share  signs | matched mean max above
+f57r.1-5                  41 2,30                           3  0.073  0.066 |  3.00   4   4/20
+f57r.6-11                 46 6,20                           4  0.087  0.037 |  4.10   5   3/20
+f88v.6-10                 39 10,42,53                       3  0.077  0.024 |  3.10   4   2/20
+f88v.15-20                46 36,50                          5  0.109  0.054 |  3.85   5  16/20
+f88v.21-26                46 19                             6  0.130  0.090 |  4.80   7  15/20
+f66r.50-51 rary           18 12,14,23,25,35                 1  0.056  0.046 |  1.25   3   1/20
+f66r.52-53 sals           19 5                              2  0.105  0.059 |  1.45   2  11/20
+f66r.54-56 qor            19 8,65                           2  0.105  0.076 |  1.15   2  17/20
+f66r.57-58 dary           20 5                              3  0.150  0.099 |  3.00   4   2/20
+f66r.59-60 ykeol          18 6,7,9,13,16,18…                1  0.056  0.053 |  1.10   2   0/20
+f66r.61-62 saly           18 19                             3  0.167  0.097 |  2.95   4   1/20
+f66r.63-64 salf           19 34,48,53                       2  0.105  0.062 |  1.55   2   9/20
+f66r.65-66 fary           17 6                              4  0.235  0.177 |  3.20   4  14/20
+f66r.67-68 qotesy         21 6                              5  0.238  0.184 |  4.70   6   7/20
+f66r.69-71 ykaly          30 47                             6  0.200  0.136 |  4.70   6  17/20
+f66r.72-73 doly           20 47                             4  0.200  0.121 |  2.65   4  19/20
+f66r.74-75 saiin          20 16,19,47                       3  0.150  0.081 |  2.65   4   8/20
+f66r.76-77 qokal          19 12,16,47,51,62                 2  0.105  0.062 |  1.85   3   4/20
+f66r.78-79 qolsa          17 4,5,10,11,15,17…               1  0.059  0.053 |  1.65   2   0/20
+f66r.80-81 raral          14 10,55,56                       2  0.143  0.105 |  1.65   2   7/20
+sum                      507                               62  0.122        |  54.3  62  19/20
+
+== per stretch, shape a whole+whole: whole + whole r3|4, dial v4 ==
+stretch                words best turn(s)             written  share  signs | matched mean max above
+f57r.1-5                  41 16                             2  0.049  0.027 |  1.20   2  16/20
+f57r.6-11                 46 16,22,25,43,49,50…             1  0.022  0.011 |  0.90   2   4/20
+f88v.6-10                 39 29,49,50,65,66,67              1  0.026  0.012 |  0.55   1   9/20
+f88v.15-20                46 16                             2  0.043  0.022 |  1.40   2  12/20
+f88v.21-26                46 49                             4  0.087  0.045 |  2.00   4  18/20
+f66r.50-51 rary           18                                0  0.000  0.000 |  0.00   0   0/20
+f66r.52-53 sals           19 29                             1  0.053  0.024 |  0.55   1   9/20
+f66r.54-56 qor            19                                0  0.000  0.000 |  0.00   0   0/20
+f66r.57-58 dary           20 13,14,29                       1  0.050  0.037 |  0.55   1   9/20
+f66r.59-60 ykeol          18                                0  0.000  0.000 |  0.00   0   0/20
+f66r.61-62 saly           18 49,50,65,66,67                 2  0.111  0.065 |  1.90   3   6/20
+f66r.63-64 salf           19 29                             1  0.053  0.025 |  0.55   1   9/20
+f66r.65-66 fary           17 22,25,43                       1  0.059  0.016 |  1.05   2   1/20
+f66r.67-68 qotesy         21 49                             3  0.143  0.079 |  1.80   3  16/20
+f66r.69-71 ykaly          30 0,3,20,51                      1  0.033  0.016 |  1.25   2   0/20
+f66r.72-73 doly           20 0,1,3,19,20,38…                1  0.050  0.022 |  1.20   2   0/20
+f66r.74-75 saiin          20 0,3,20,36,49,50…               1  0.050  0.023 |  1.35   2   0/20
+f66r.76-77 qokal          19 36,49,50,65,66,67              1  0.053  0.012 |  0.80   2   5/20
+f66r.78-79 qolsa          17 0,1,2,10,11,21…                1  0.059  0.039 |  0.65   1   7/20
+f66r.80-81 raral          14 49,50,65,66,67                 1  0.071  0.035 |  0.95   2   3/20
+sum                      507                               25  0.049        |  18.6  28  16/20
+
+== per stretch, shape b row cut: head.row + tail.row r3|4, dial drawn ==
+stretch                words best turn(s)             written  share  signs | matched mean max above
+f57r.1-5                  41 2,30                           3  0.073  0.066 |  3.00   4   4/20
+f57r.6-11                 46 6,20                           4  0.087  0.037 |  4.10   5   3/20
+f88v.6-10                 39 10,42,53                       3  0.077  0.024 |  3.10   4   2/20
+f88v.15-20                46 36,50                          5  0.109  0.054 |  3.85   5  16/20
+f88v.21-26                46 19                             6  0.130  0.090 |  4.80   7  15/20
+f66r.50-51 rary           18 12,14,23,25,35                 1  0.056  0.046 |  1.25   3   1/20
+f66r.52-53 sals           19 5                              2  0.105  0.059 |  1.45   2  11/20
+f66r.54-56 qor            19 8,65                           2  0.105  0.076 |  1.15   2  17/20
+f66r.57-58 dary           20 5                              3  0.150  0.099 |  3.00   4   2/20
+f66r.59-60 ykeol          18 6,7,9,13,16,18…                1  0.056  0.053 |  1.10   2   0/20
+f66r.61-62 saly           18 19                             3  0.167  0.097 |  2.95   4   1/20
+f66r.63-64 salf           19 34,48,53                       2  0.105  0.062 |  1.55   2   9/20
+f66r.65-66 fary           17 6                              4  0.235  0.177 |  3.20   4  14/20
+f66r.67-68 qotesy         21 6                              5  0.238  0.184 |  4.70   6   7/20
+f66r.69-71 ykaly          30 47                             6  0.200  0.136 |  4.70   6  17/20
+f66r.72-73 doly           20 47                             4  0.200  0.121 |  2.65   4  19/20
+f66r.74-75 saiin          20 16,19,47                       3  0.150  0.081 |  2.65   4   8/20
+f66r.76-77 qokal          19 12,16,47,51,62                 2  0.105  0.062 |  1.85   3   4/20
+f66r.78-79 qolsa          17 4,5,10,11,15,17…               1  0.059  0.053 |  1.65   2   0/20
+f66r.80-81 raral          14 10,55,56                       2  0.143  0.105 |  1.65   2   7/20
+sum                      507                               62  0.122        |  54.3  62  19/20
+
+== per stretch, shape b line cut (I290): head.without + tail.with r3|4, dial v3 ==
+stretch                words best turn(s)             written  share  signs | matched mean max above
+f57r.1-5                  41 26,27,46                       2  0.049  0.022 |  2.70   3   0/20
+f57r.6-11                 46 2,26,27,29,31,36…              2  0.043  0.016 |  2.80   4   0/20
+f88v.6-10                 39 3,11,31                        2  0.051  0.012 |  2.55   4   0/20
+f88v.15-20                46 3,14,15,16,18,27…              2  0.043  0.018 |  3.05   5   0/20
+f88v.21-26                46 0,2,26,27,31                   3  0.065  0.034 |  4.60   6   0/20
+f66r.50-51 rary           18 55                             2  0.111  0.115 |  1.75   3   6/20
+f66r.52-53 sals           19 8,10,11,12,31,37…              1  0.053  0.024 |  1.05   2   0/20
+f66r.54-56 qor            19 47                             2  0.105  0.067 |  1.50   3  12/20
+f66r.57-58 dary           20 12,16                          2  0.100  0.086 |  2.05   3   1/20
+f66r.59-60 ykeol          18 3,8,10,12,33,38…               1  0.056  0.053 |  0.50   1  10/20
+f66r.61-62 saly           18 0,27                           3  0.167  0.097 |  3.15   4   1/20
+f66r.63-64 salf           19 8,10,11,12,21,31…              1  0.053  0.025 |  1.15   2   0/20
+f66r.65-66 fary           17 3                              3  0.176  0.177 |  2.15   3  15/20
+f66r.67-68 qotesy         21 0,3,27,56                      3  0.143  0.079 |  3.55   5   0/20
+f66r.69-71 ykaly          30 36                             4  0.133  0.096 |  3.05   4  17/20
+f66r.72-73 doly           20 12,33,46,56,63                 2  0.100  0.055 |  1.60   2   8/20
+f66r.74-75 saiin          20 0                              3  0.150  0.058 |  2.65   3   7/20
+f66r.76-77 qokal          19 0,31,49                        2  0.105  0.037 |  2.30   4   0/20
+f66r.78-79 qolsa          17 3,12,44,56                     1  0.059  0.013 |  1.05   2   0/20
+f66r.80-81 raral          14 27                             2  0.143  0.070 |  1.35   2  13/20
+sum                      507                               43  0.085        |  44.5  51   4/20
+
+== per stretch, shape c sign+tail: sign + tail.row r3|4, dial drawn ==
+stretch                words best turn(s)             written  share  signs | matched mean max above
+f57r.1-5                  41 21                             2  0.049  0.027 |  1.75   2   5/20
+f57r.6-11                 46 9                              3  0.065  0.032 |  2.50   3  10/20
+f88v.6-10                 39 0,1,4,7,8,14…                  1  0.026  0.012 |  1.75   2   0/20
+f88v.15-20                46 66                             3  0.065  0.027 |  2.85   3   3/20
+f88v.21-26                46 8,22,40,60                     3  0.065  0.034 |  2.80   4   4/20
+f66r.50-51 rary           18                                0  0.000  0.000 |  0.00   0   0/20
+f66r.52-53 sals           19 0,7,19,24,31,37…               1  0.053  0.024 |  1.00   1   0/20
+f66r.54-56 qor            19                                0  0.000  0.000 |  0.00   0   0/20
+f66r.57-58 dary           20 19                             2  0.100  0.062 |  1.45   2  11/20
+f66r.59-60 ykeol          18                                0  0.000  0.000 |  0.00   0   0/20
+f66r.61-62 saly           18 22                             3  0.167  0.097 |  2.25   3  11/20
+f66r.63-64 salf           19 0,6,7,19,23,24…                1  0.053  0.025 |  1.45   2   0/20
+f66r.65-66 fary           17 2,54,66                        2  0.118  0.065 |  1.95   2   1/20
+f66r.67-68 qotesy         21 22                             3  0.143  0.079 |  2.60   4   9/20
+f66r.69-71 ykaly          30 52                             4  0.133  0.112 |  3.25   4  13/20
+f66r.72-73 doly           20 7                              3  0.150  0.077 |  2.10   3  18/20
+f66r.74-75 saiin          20 20,22,55                       2  0.100  0.058 |  2.00   3   1/20
+f66r.76-77 qokal          19 8,10,14,22,28,40…              1  0.053  0.025 |  1.10   2   0/20
+f66r.78-79 qolsa          17 7,15,24,32,42,50…              1  0.059  0.039 |  1.20   2   0/20
+f66r.80-81 raral          14 8,9,14,22,23,40…               1  0.071  0.035 |  1.10   2   0/20
+sum                      507                               36  0.071        |  33.1  41  14/20
+
+== what the best turn of a stretch writes, shape head.row + tail.row r3|4, dial drawn ==
+f57r.1-5: -eody 13, -edy 0; turn 2 (d q1, 9.8 deg): dy @29:@170; q2 [r1:24 daiir | r3:14 y]; dy @58:m q4 [r1:42 d | r4:31 sheky]; sheody @60:@169;v q4 [r1:45 shkeal | r4:32 oteeody]
+f57r.6-11: -eody 0, -edy 11; turn 6 (k q1, 31.3 deg): daiin @34:o q3 [r1:27 dkals | r3:15 chedaiin]; al @39:x q3 [r1:30 a | r4:23 l]; dal @58:m q4 [r1:42 d | r4:30 otodal]; dy @62:s q4 [r1:46 dydas | r4:31 sheky]
+f88v.6-10: -eody 2, -edy 0; turn 10 (t q1, 54.4 deg): dar @29:@170; q2 [r1:24 daiir | r3:10 dkedar]; aiin @39:x q3 [r1:30 a | r3:15 chedaiin]
+f88v.15-20: -eody 11, -edy 1; turn 36 (d q3, 196.8 deg): ol @21:v q2 [r1:18 ofol | r3:24 dal]; dy @24:m q2 [r1:20 ddal | r4:31 sheky]; dal @29:@170; q2 [r1:24 daiir | r3:28 otal]; ol @30:@171; q2 [r1:25 otey | r3:28 otal]; ol @55:v q4 [r1:40 okal | r4:12 l]; sheo @66:e q4 [r1:49 sher | r4:19 o]
+f88v.21-26: -eody 3, -edy 2; turn 19 (d q2, 107.5 deg): daiin @50:@172; q3 [r1:38 daram | r3:15 chedaiin]; shy @60:@169;v q4 [r1:45 shkeal | r4:26 y]; sheor @66:e q4 [r1:49 sher | r3:21 tchor]
+f66r.50-51 rary: -eody 0, -edy 5; turn 12 (@170; q1, 67.5 deg): qokal @54:r q4 [r1:39 qokar | r3:19 deeodal]
+f66r.52-53 sals: -eody 0, -edy 4; turn 5 (x q1, 26.2 deg): dar @24:m q2 [r1:20 ddal | r3:10 dkedar]; shdy @65:y q4 [r1:49 sher | r4:32 oteeody]
+f66r.54-56 qor: -eody 7, -edy 1; turn 8 (f q1, 40.7 deg): qokar @54:r q4 [r1:39 qokar | r4:29 teodar]; dyky @63:@170; q4 [r1:46 dydas | r4:31 sheky]
+f66r.57-58 dary: -eody 1, -edy 0; turn 5 (x q1, 26.2 deg): dar @24:m q2 [r1:20 ddal | r3:10 dkedar]; shky @60:@169;v q4 [r1:45 shkeal | r4:31 sheky]; shky @61:t q4 [r1:45 shkeal | r4:31 sheky]; shdy @65:y q4 [r1:49 sher | r4:32 oteeody]
+f66r.59-60 ykeol: -eody 0, -edy 2; turn 6 (k q1, 31.3 deg): shedy @66:e q4 [r1:49 sher | r4:32 oteeody]
+f66r.61-62 saly: -eody 0, -edy 3; turn 19 (d q2, 107.5 deg): ol @13:@171; q1 [r1:12 okey | r3:28 otal]; ol @36:d q3 [r1:28 oty | r4:12 l]; ol @41:m q3 [r1:32 opaiin | r4:15 l]; daiin @50:@172; q3 [r1:38 daram | r3:15 chedaiin]; ol @55:v q4 [r1:40 okal | r4:23 l]
+f66r.63-64 salf: -eody 0, -edy 1; turn 34 (o q3, 186.9 deg): lor @11:s q1 [r1:9 l | r3:21 tchor]; dar @62:s q4 [r1:46 dydas | r4:18 ar]
+f66r.65-66 fary: -eody 2, -edy 3; turn 6 (k q1, 31.3 deg): al @39:x q3 [r1:30 a | r4:23 l]; dal @58:m q4 [r1:42 d | r4:30 otodal]; shedy @66:e q4 [r1:49 sher | r4:32 oteeody]
+f66r.67-68 qotesy: -eody 3, -edy 2; turn 6 (k q1, 31.3 deg): daiin @34:o q3 [r1:27 dkals | r3:15 chedaiin]; dal @58:m q4 [r1:42 d | r4:30 otodal]; shedy @66:e q4 [r1:49 sher | r4:32 oteeody]
+f66r.69-71 ykaly: -eody 4, -edy 3; turn 47 (@171; q3, 251.6 deg): oky @8:f q1 [r1:5 okees | r3:14 y]; dal @29:@170; q2 [r1:24 daiir | r4:30 otodal]; ol @30:@171; q2 [r1:25 otey | r4:30 otodal]; ol @48:y q3 [r1:37 okeey | r4:2 l]; qoky @54:r q4 [r1:39 qokar | r3:2 ofchey]; shol @65:y q4 [r1:49 sher | r3:9 lkeeol]
+f66r.72-73 doly: -eody 1, -edy 4; turn 47 (@171; q3, 251.6 deg): dor @24:m q2 [r1:20 ddal | r3:21 tchor]; ol @30:@171; q2 [r1:25 otey | r4:30 otodal]; ol @48:y q3 [r1:37 okeey | r4:2 l]; qoky @54:r q4 [r1:39 qokar | r3:2 ofchey]; ld @59:p q4 [r1:44 l | r3:5 d]
+f66r.74-75 saiin: -eody 2, -edy 3; turn 16 (@172; q1, 92.3 deg): ol @30:@171; q2 [r1:25 otey | r3:7 l]; ar @39:x q3 [r1:30 a | r4:16 r]; qoky @54:r q4 [r1:39 qokar | r3:17 chety]
+f66r.76-77 qokal: -eody 1, -edy 2; turn 12 (@170; q1, 67.5 deg): ar @39:x q3 [r1:30 a | r4:18 ar]; qokal @54:r q4 [r1:39 qokar | r3:19 deeodal]
+f66r.78-79 qolsa: -eody 0, -edy 7; turn 4 (v q1, 20.4 deg): sheol @19:d q2 [r1:17 sh | r3:9 lkeeol]
+f66r.80-81 raral: -eody 0, -edy 2; turn 10 (t q1, 54.4 deg): dkar @35:l q3 [r1:27 dkals | r4:18 ar]; shey @66:e q4 [r1:49 sher | r4:31 sheky]
+
+== the marginal word of a block of f66r and the best turn of the block (shape head.row + tail.row r3|4, dial drawn) ==
+f66r.50-51 rary        best turns [12, 14, 23, 25, 35] | no item is it or its head | a best turn among them: no
+f66r.52-53 sals        best turns [5] | no item is it or its head | a best turn among them: no
+f66r.54-56 qor         best turns [8, 65] | no item is it or its head | a best turn among them: no
+f66r.57-58 dary        best turns [5] | no item is it or its head | a best turn among them: no
+f66r.59-60 ykeol       best turns [6, 7, 9, 13, 16, 18, 42, 54] | no item is it or its head | a best turn among them: no
+f66r.61-62 saly        best turns [19] | r1:1 saly at places [1, 2] | a best turn among them: no
+f66r.63-64 salf        best turns [34, 48, 53] | no item is it or its head | a best turn among them: no
+f66r.65-66 fary        best turns [6] | no item is it or its head | a best turn among them: no
+f66r.67-68 qotesy      best turns [6] | no item is it or its head | a best turn among them: no
+f66r.69-71 ykaly       best turns [47] | no item is it or its head | a best turn among them: no
+f66r.72-73 doly        best turns [47] | no item is it or its head | a best turn among them: no
+f66r.74-75 saiin       best turns [16, 19, 47] | r1:50 saiin at places [67] | a best turn among them: no
+f66r.76-77 qokal       best turns [12, 16, 47, 51, 62] | no item is it or its head | a best turn among them: no
+f66r.78-79 qolsa       best turns [4, 5, 10, 11, 15, 17, 33, 43] | no item is it or its head | a best turn among them: no
+f66r.80-81 raral       best turns [10, 55, 56] | no item is it or its head | a best turn among them: no
+
+== nests: the named shapes with the neighbouring items met too (reach 1, 2); total as above ==
+shape                                  reach drawn  share | matched mean max above | ambiguous words per table, drawn (mean share)
+a whole+whole: whole + whole r3|4          0    25  0.049 |   19.5   28  14/20 | 0.133
+b row cut: head.row + tail.row r3|4        0    62  0.122 |   55.7   62  19/20 | 0.079
+b line cut (I290): head.without + tail.with r3|4     0    43  0.085 |   45.8   51   3/20 | 0.014
+c sign+tail: sign + tail.row r3|4          0    36  0.071 |   35.3   41  11/20 | 0.000
+c sign+whole: sign + whole r3|4            0    32  0.063 |   34.2   36   1/20 | 0.000
+outer item alone: whole + none             0    14  0.028 |   19.0   25   2/20 | 0.400
+inner item alone: none + whole r3|4        0    40  0.079 |   40.0   40   0/20 | 0.720
+a whole+whole: whole + whole r3|4          1    42  0.083 |   42.5   44   2/20 | 0.775
+b row cut: head.row + tail.row r3|4        1    98  0.193 |   87.8   93  20/20 | 0.670
+b line cut (I290): head.without + tail.with r3|4     1    82  0.162 |   79.4   84  14/20 | 0.291
+c sign+tail: sign + tail.row r3|4          1    44  0.087 |   44.9   49   6/20 | 0.000
+c sign+whole: sign + whole r3|4            1    37  0.073 |   37.0   37   1/20 | 0.000
+outer item alone: whole + none             1    26  0.051 |   26.0   26   0/20 | 1.000
+inner item alone: none + whole r3|4        1    40  0.079 |   40.0   40   0/20 | 1.000
+a whole+whole: whole + whole r3|4          2    44  0.087 |   44.2   45   4/20 | 0.887
+b row cut: head.row + tail.row r3|4        2   115  0.227 |   98.3  107  20/20 | 0.791
+b line cut (I290): head.without + tail.with r3|4     2    93  0.183 |   89.1   96  18/20 | 0.488
+c sign+tail: sign + tail.row r3|4          2    49  0.097 |   49.9   54   6/20 | 0.000
+c sign+whole: sign + whole r3|4            2    37  0.073 |   37.0   37   0/20 | 0.000
+outer item alone: whole + none             2    26  0.051 |   26.0   26   0/20 | 1.000
+inner item alone: none + whole r3|4        2    40  0.079 |   40.0   40   0/20 | 1.000
+
+== per stretch with the nest: b row cut: head.row + tail.row r3|4, dial drawn, reach 1 ==
+stretch                words -eody  -edy best turn(s)         written  share | matched mean max above | what the first best turn writes
+f57r.1-5                  41    13     0 65                         6  0.146 |  5.50   6   9/20 | dy shey qokeeody qokeody sheey daiin
+f57r.6-11                 46     0    11 6,7,16,18,19…              5  0.109 |  5.40   6   0/20 | dy dal sar al daiin
+f88v.6-10                 39     2     0 42                         5  0.128 |  5.15   6   0/20 | aiin×2 shor key dar
+f88v.15-20                46    11     1 1,67                       9  0.196 |  5.15   7  20/20 | sheo×2 sheody qokeody×3 dal ol dy
+f88v.21-26                46     3     2 16,19,20                   8  0.174 |  8.75  11   3/20 | ain qoky daiin×3 aiin saiin shy
+f66r.50-51 rary           18     0     5 2,3,4,12,13…               1  0.056 |  1.35   3   1/20 | qokal
+f66r.52-53 sals           19     0     4 0,5,27,28,29…              2  0.105 |  2.00   2   0/20 | shdy dar
+f66r.54-56 qor            19     7     1 65                         4  0.211 |  2.05   4  19/20 | qokeeody×2 qokeody×2
+f66r.57-58 dary           20     1     0 1,62,67                    5  0.250 |  4.95   6   5/20 | dol qokeody das shky dar
+f66r.59-60 ykeol          18     0     2 18                         3  0.167 |  1.70   3  19/20 | shor sheodal qoty
+f66r.61-62 saly           18     0     3 6,7,8,16,18…               3  0.167 |  3.05   4   0/20 | daiin×2 ol
+f66r.63-64 salf           19     0     1 51                         3  0.158 |  2.55   4  10/20 | dar sheol shed
+f66r.65-66 fary           17     2     3 6,7,8,14,15…               5  0.294 |  5.15   7   2/20 | shedy×2 ry dal al
+f66r.67-68 qotesy         21     3     2 6,7                        9  0.429 |  7.75   9  18/20 | shedy×2 ol daiin×2 dal dol shy dor
+f66r.69-71 ykaly          30     4     3 4,5,6,49                   8  0.267 |  8.15  10   5/20 | oky ol qoky sheol shol×2 kal dal
+f66r.72-73 doly           20     1     4 4,15,16,36,37…             5  0.250 |  4.15   5  17/20 | ol ld qoky shey dor
+f66r.74-75 saiin          20     2     3 22                         6  0.300 |  4.50   5  20/20 | qoky daiin sheor ol ar rol
+f66r.76-77 qokal          19     1     2 4,6,19,20,48…              4  0.211 |  3.90   6   5/20 | sheol ar qokal qoky
+f66r.78-79 qolsa          17     0     7 5,6,7,8,10…                3  0.176 |  2.95   4   5/20 | dor sheol kody
+f66r.80-81 raral          14     0     2 18,58                      3  0.214 |  2.95   4   3/20 | daiin shey raiin
+sum                      507                                       97  0.191 |  87.1  93  20/20
