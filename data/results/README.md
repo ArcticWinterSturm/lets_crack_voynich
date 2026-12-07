@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-845 běhů, 45 obalů rodin; výsledek zapsaný u 535, „nezapsáno“ u 310.
+846 běhů, 45 obalů rodin; výsledek zapsaný u 536, „nezapsáno“ u 310.
 
 ## 2026-12-07
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [anchor_shift_reader](2026-12-07_anchor_shift_reader/README.md) | — | ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí | I422 | `workbench/b0/2026-12-07_kotva/anchor_run.py (společné anchor_common.py; ukázka anchor_show.py, strop anchor_ceiling.py, díly pro pool anchor_pool.py); komponenta scripts/box/battery/additive_key.py` |
 | [grouped_edit_reader](2026-12-07_grouped_edit_reader/README.md) | — | ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno) | I421 | `workbench/b0/2026-12-07_skupiny/grouped_run.py (ukázka grouped_show.py, popis grouped_repeats.py); komponenta scripts/box/battery/edit_digits.py; dále box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17` |
 
 ## 2026-12-05

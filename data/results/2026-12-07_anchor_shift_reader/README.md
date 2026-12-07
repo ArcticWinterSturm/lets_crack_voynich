@@ -12,13 +12,13 @@ skript = "workbench/b0/2026-12-07_kotva/anchor_run.py (společné anchor_common.
 commit = "viz git log"
 verdikt = "ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí"
 vysledek = "rukopis: C nad všemi 20 losy všech nul v 0 z 80 buněk, C i E v 0 z 80; ani slabší čtení (jen C) nestojí v žádném ze 41 pohledů. Planty kotvy z kola mají C −3,15 až −3,92 a E 0,52 až 0,82, rukopis C −4,14 až −5,05 a E 0,21 až 0,57, uprostřed svých nul"
-fakta = []
+fakta = ["I422"]
 soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "ceiling_run.txt", "show_hand2_sum_near_tall_run.txt", "show_f66r_sum_near_tall_run.txt", "plant_sum_doubled_e.jsonl"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev kotva_1207), 7. 12. 2026"
 ```
 
-**Odkud zadání.** Hypotéza vnější čtenářky; RemoteFox dal 7. 12. slovo ji zkusit, není to jeho věta. Navazuje na `2026-12-05_homofon_reader` (I419): tam měla každá dvojice (kmen, úprava) volné písmeno a 41 až 59 % slov se zahazovalo. Sčítací klíč je její zvláštní případ s málo parametry, takže čte každé slovo, jehož kmen i úprava se v učení vyskytly. Před registrací přibyla na návrh dohledu pevná kotva z kola, nula `r2_order`, čisté složky součtu a vedlejší pravidlo pro f57r + f66r.
+**Odkud zadání.** Hypotéza vnější čtenářky; RemoteFox dal 7. 12. slovo ji zkusit, není to jeho věta. Navazuje na `2026-12-05_homofon_reader` (I419): tam měla každá dvojice (kmen, úprava) volné písmeno a 41 až 59 % slov se zahazovalo. Sčítací klíč je její zvláštní případ s málo parametry, takže čte každé slovo, jehož kmen i úprava se v učení vyskytly. Před registrací přibyla na návrh vnější čtenářky pevná kotva z kola, nula `r2_order`, čisté složky součtu a vedlejší pravidlo pro f57r + f66r.
 
 **Výsledek:** ne. Rukopis nestojí nad nulami v žádné z 80 buněk (C nad všemi 20 losy všech nul: 0; počet losů pod textem má medián 8 až 17 z 20), přitom planty téhož tvaru čtečka s kotvou z kola vrací z 0,79 až 1,00 písmen a brána je pozná. Podíl nepřečtených slov je malý, jak měl být: 0 až 2,5 % s kotvou z kola (7,5 % u ruky 3, když se kmen bez znaku řady nečte), 13 až 20 % s volnou kotvou.
 
