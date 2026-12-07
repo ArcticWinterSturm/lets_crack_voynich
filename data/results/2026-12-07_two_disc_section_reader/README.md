@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-07_disky/disc_describe.py (popis), disc_show.py (
 commit = "viz git log"
 verdikt = "jako celý postup ne: šifrovač napíše při jednom natočení na úsek 12 % slov (s hnízdem 19 %), kolo s rozdanými položkami 11 % (17 %), posunuté hranice úseků totéž; čtení rukopisu nerozhodnuto a nepuštěno, protože na podílu slov, který šifrovač v rukopisu umí (5 až 16 %), čtečka zasazenou latinu spolehlivě nenajde: z 20 řídkých plantů prošly dva a ani jeden se nezopakoval s druhým semínkem"
 vysledek = "f57r + f88v + f66r (507 slov, 20 úseků), tvar hlava prstence 1 + konec prstence 3 nebo 4 měřené počtem znaků řady: 62 slov proti 55,7 na rozdaném kole (nejvýš 62, nad 19 z 20) a 61,2 při posunutých hranicích; s hnízdem jedné sousední položky 98 proti 87,8 (nejvýš 93, nad 20 z 20), rozdíl nesou `qokeody` a `qokeeody` z `qokar` + `oteeody` (I290). Bez ohledu na geometrii má hlavu na prstenci 1 a konec na prstenci 3 nebo 4 jen 40 až 47 % slov"
-fakta = []
+fakta = ["I424"]
 soubory = ["describe_run.txt", "show_lines_run.txt", "show_breaks_run.txt", "show_excess_run.txt", "profile_run.txt", "plant.jsonl", "gate_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev disky_1207), 7. 12. 2026"
@@ -50,8 +50,8 @@ Komponenta `scripts/box/wheel/two_discs.py`, testy `tests/box/wheel/test_two_dis
 | jen položka prstence 1 | `drawn` | 14 | 19,0 / 25 | 2 | 14,0 |
 | jen položka prstence 3 nebo 4 | `drawn` | 40 | 40,0 / 40 | 0 | 40,0 |
 | nejlepší ze všech 197 tvarů a 3 značek (každé kolo své) | | 62 | 58,7 / 62 | 19 | 61,3 |
-| (b) počtem na řadě, hnízdo ± 1 | `drawn` | 98 | 87,8 / 93 | 20 | |
-| (b) počtem na řadě, hnízdo ± 2 | `drawn` | 115 | 98,3 / 107 | 20 | |
+| (b) počtem na řadě, hnízdo ± 1 | nejlepší ze tří (se značkou `drawn` 97 proti 87,1, tabulka níž) | 98 | 87,8 / 93 | 20 | |
+| (b) počtem na řadě, hnízdo ± 2 | nejlepší ze tří | 115 | 98,3 / 107 | 20 | |
 | (b) znak pod paprskem, hnízdo ± 1 / ± 2 | `v3` | 82 / 93 | 79,4 / 84 a 89,1 / 96 | 14 a 18 | |
 | (a) celá + celá, hnízdo ± 1 / ± 2 | `v4` | 42 / 44 | 42,5 / 44 a 44,2 / 45 | 2 a 4 | |
 
@@ -85,7 +85,7 @@ Strop rodiny (kterékoli natočení, tvar a značka pro každé slovo zvlášť)
 
 Odpovědi na otázky zadání:
 
-- **Jiné natočení pro `-eody` než pro sousední `-edy`?** Bez hnízda ne v ničem, co by šlo číst: nejlepší natočení úseku píše 1 až 6 krátkých slov (`dy`, `dal`, `ol`, `daiin`) a rozdané kolo stejně. S hnízdem ano, ale úzce: všechny tři úseky režimu `-eody` (`f57r.1–5`, blok `qor` na `f66r`, `f88v.15–20`) berou natočení, při kterém `oteeody` leží pod `qokar` nebo hned vedle (značka na `y` čtvrté čtvrtiny, tedy vnitřní disk o tři znaky řady zpět: natočení 65, 65 a 67 / 1), sousední úseky s `-edy` jinde (6, 7, 16 až 20). To natočení ale napíše jen `qokeody` a `qokeeody`: 2 ze 13 slov na `-eody` v `f57r.1–5`, 4 ze 7 v bloku `qor`, 4 z 11 v `f88v.15–20`. `sheody`, `cheody`, `okeody`, `oteody`, `cheeody` nenapíše; `sheody` a `okeody` píše rozdané kolo dokonce častěji než nakreslené (3,6 proti 1 a 2,0 proti 0, `show_excess_run.txt`).
+- **Jiné natočení pro `-eody` než pro sousední `-edy`?** Bez hnízda ne v ničem, co by šlo číst: nejlepší natočení úseku píše 1 až 6 krátkých slov (`dy`, `dal`, `ol`, `daiin`) a rozdané kolo stejně. S hnízdem ano, ale úzce: všechny tři úseky režimu `-eody` (`f57r.1–5`, blok `qor` na `f66r`, `f88v.15–20`) berou natočení, při kterém `oteeody` leží pod `qokar` nebo hned vedle (značka na `y` čtvrté čtvrtiny, tedy vnitřní disk o tři znaky řady zpět: natočení 65, 65 a 67 / 1), sousední úseky s `-edy` jinde (6, 7, 16 až 20). To natočení ale ze slov na `-eody` napíše jen `qokeody` a `qokeeody` a jedno `sheody`: 2 ze 13 slov na `-eody` v `f57r.1–5`, 4 ze 7 v bloku `qor`, 4 z 11 v `f88v.15–20` (`qokeody` třikrát a `sheody`). `cheody`, `okeody`, `oteody`, `cheeody` nenapíše; `sheody` a `okeody` píše rozdané kolo dokonce častěji než nakreslené (3,6 proti 1 a 2,0 proti 0, `show_excess_run.txt`).
 - **Leží při něm `oteeody` v dráze čtení?** Ano, každý napsaný konec `-eody` / `-eeody` je z `oteeody` (prstenec 4). Jenže z téže položky je i `dy` slov `shedy` a `shdy` v blocích bez `-eody` (`she|r` + `oteeo|dy`): `oteeody` je v dráze v obou režimech a režim nerozlišuje.
 - **Souvisí natočení bloku `f66r` s okrajovým slovem?** Ne. Položkou kola jsou jen dvě okrajová slova (`saly`, prstenec 1 nad `l d` první čtvrtiny; `saiin`, prstenec 1 nad `172` čtvrté čtvrtiny) a nejlepší natočení jejich bloků (19; 16, 19, 47) na ta místa nepadne. Ostatních třináct není položkou ani hlavou položky.
 - **Hranice úseků:** posunuté hranice dají 61,2 proti 62 (nejlepší tvar a značka pro každý los zvlášť: 61,3 proti 62). Že by slova psaná jedním natočením ležela pohromadě právě v úsecích, text neukazuje.
