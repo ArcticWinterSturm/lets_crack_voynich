@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-07_skupiny/grouped_run.py (ukázka grouped_show.p
 commit = "viz git log"
 verdikt = "ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno)"
 vysledek = "rukopis: C i E nad všemi 20 losy obou nul v 0 z 54 buněk základu a v 0 z 50 buněk dodatku; C −4,28 až −4,90 (nuly kolem −4,6, planty −3,2 až −3,5), E 0,36 až 0,54 (nuly 0,42, planty 0,67 až 0,85); z proti nulám u C −2,5 až +2,3, u E −2,0 až +3,1 (nejslabší přečtený plant: C 4,0, E 2,5)"
-fakta = []
+fakta = ["I421"]
 soubory = ["registration.json", "registration_void_1.json", "registration_addition.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "verdict_addition_run.txt", "show_run.txt", "repeats_run.txt", "profile_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev skupiny_1207), 7. 12. 2026"
@@ -105,7 +105,7 @@ Platí pro 12 stran každé ruky, latinu, jeden klíč na úsek a úpravu vymeze
 
 ## Dodatek: jiné jazyky a osa s přeskakovanými slovy
 
-Přidáno na slovo controllera po základní registraci, s vlastní bránou (`gate.jsonl`, 108 buněk, čistý plant `words`) a vlastní registrací před během (`registration_addition.json`, `verdict_addition_run.txt`).
+Přidáno po základní registraci a před během na rukopisu, na návrh vnější čtenářky (jazyky, osa nesoucích kmenů), s vlastní bránou (`gate.jsonl`, 108 buněk, čistý plant `words`) a vlastní registrací před během (`registration_addition.json`, `verdict_addition_run.txt`). Pole `addition` v `registration_addition.json` mluví o „controller's word“ a míní se tím tento návrh.
 
 - **Jazyky.** Hledání klíče stojí na trigramu cílového jazyka a řešič baterie je latinský, základ je tedy „jen latinský model“. Dodatek hledá klíč pod italštinou, okcitánštinou a středohornoněmčinou (plant je text toho jazyka, baterie zůstává latinská jako u I419) na užším výběru `k2s4`, `k3sum`, `k4e` × tři resety. Klíč se u plantu vrací celý (písmen zpět 0,98 až 1,00), ale latinská baterie plant cizího jazyka pozná v obou rukou jen u 11 z 27 pohledů (italština 4, okcitánština 6, středohornoněmčina 1); zbylých 16 je nerozhodnuto.
 - **Osa `carriers`, s přeskakovanými slovy.** Číslici dává jen slovo, jehož kmen má v učení aspoň dvě různé úpravy (nesoucí kmen jako v I413); ostatní slova se přeskočí a fázi neposouvají. Nesoucích slov je 64 % (ruka 2) a 58 % (ruka 3). Je to osa, která část slov nečte; RemoteFox výplň nepředpokládá, proto stojí vedle základu, ne místo něj. Brána ji pozná v obou rukou u 14 z 27 pohledů, hlavně při resetu po řádku a odstavci; po stránce jen u `k2s6`. Důvod je vidět na plantu: čtenář určuje nesoucí kmeny z textu, a kde se o jedno slovo neshodne s pisatelem, rozhodí se zbytek úseku (písmen zpět na stránku 0,00 až 1,00).

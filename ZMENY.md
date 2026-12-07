@@ -6,6 +6,8 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 7. 12. 2026
 
+- 18:06 · **Písmeno rozložené do úprav dvou až čtyř sousedních slov (kmen jen jako nosič) dvanáct stran ruky 2 ani ruky 3 nečte.** Úprava slova dá číslici, k číslic sousedních slov symbol, klíč symbol → jedno ze 17 písmen: 0 z 27 pohledů, obě ruce v nulách; zasazenou latinu brána poznala 117× ze 117, s 5 % chyb 58× z 60. Dodatek (italština, okcitánština, středohornoněmčina; osa, kde číslici nesou jen slova s kmenem o aspoň dvou úpravách): 0 z 25. Nerozhodnuto: čtyři slova z konce (koše konce jsou vlastnost kmene) a 29 pohledů dodatku, kde brána zasazený text nepoznala. Vedle registrace: stejná skupina dvakrát za sebou je v rukopisu ve 4 až 16 % sousedů, v nulách skoro stejně, v latině psané týmž kódem v 1 až 3 %; opakování dělají četnosti úprav, ne pořadí slov. Hypotéza vnější čtenářky, ne teze RemoteFoxe; jeden klíč na 12 stran, klíč měněný po stránce čtečka nevidí. → `data/results/2026-12-07_grouped_edit_reader/`, FAKTA I421
+
 - 11:18 · **Baterie počítá z v jednotkách σ nul, ne σ·√2.** Měřítko bylo medián znaménkových párových rozdílů nul, tedy σ·√2, a slabě záleželo na pořadí nul; teď medián absolutních párových rozdílů děleno √2 (Shamosův odhad σ), na pořadí nezávislý. Z ve FAKTA a v README výsledků z dřívějška jsou ve starém měřítku: novému odpovídají asi 1,41× větší. Chyba byla opatrná (falešné „neprošlo“, ne falešné „ano“); volba nejlepšího jazyka se nemění. → `scripts/box/battery/decrypt.py` (`z_against`), `tests/box/battery/test_z_against.py`
 
 ## 5. 12. 2026
