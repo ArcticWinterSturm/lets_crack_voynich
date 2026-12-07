@@ -1,0 +1,894 @@
+{
+ "sha256": "3115bd89beab72d168286df33f261fea2da589a2d28f9b84200d04a1c9b398bc",
+ "registration": {
+  "name": "section_setting_reader",
+  "origin": "hypothesis of an outside reader of 4 Dec 2026 (the meaning of the adjustment is not constant, a setting of the section governs it), taken up on RemoteFox's word of 7 Dec 2026; not his sentence",
+  "question": "Does a stretch of one hand read as a language when a word carries one letter at the place (pos(stem N4) + delta(adjustment)) mod 17, pos given by the row of ring 2 of f57v, and a setting of the section (a shift of the row, or one of a few tables of delta) is searched, given by the inserted o of the section, or read from its first word?",
+  "settings": "axis `kind`:\n            none         one key for the whole text: the reader of 7 Dec (I422), here for the crossed plants\n            shift        letter = alphabet[(pos + delta + s(section)) mod 17], one s per section. s of a learning\n                         section is searched with the key; s of a held-out section is found FROM THE SECTION ITSELF\n                         with the rest of the key frozen (section_key.settled), as a reader who was not told the\n                         setting would\n            regime       `modes` tables of delta (2, 3, 4), a section belongs to one, searched; on a held-out section\n                         found with the tables frozen\n            o_regime     two tables of delta, the table of a section is GIVEN by its inserted `o`: of its words that\n                         end on `e d y` or `e o d y` (the sign of workbench/b0/2026-12-04_vlozene_o) the share with\n                         the `o` is at least a half (`half`), or at least one has it (`any`)\n            sign_shift   s is read from the text: one searched s per SIGN of the section, the sign being the first\n                         unit of the first word of the section (`char`) or the place on the row of the anchor of the\n                         first word (`anchor`); on f66r the word of the margin stands for the first word. A held-out\n                         section with a sign the learning part has not seen is unread\n            sign_place   s is GIVEN: the place on the row of the anchor sign of the first word (the word of the\n                         margin on f66r), by the same rule as the anchor of a stem; no sign of the row = unread\n            sign_regime  four tables of delta, the table GIVEN by the first unit of the first word: `p` or `f`, `t`,\n                         `k`, any other\n          The o's and signs of the sections are taken from the manuscript once and stay with the sections (a\n          plant and a null keep them, the null `signs` deals them).\n",
+  "o_rule": "a word has the sign when it ends on `e d y` (no o) or `e o d y` (with o); `half`: the section has a word with the o and at least half of its words with the sign have it; `any`: at least one word has it. Written before any run. Hand 2 (f75r to f80v) has no word with the o, the rule gives one table there, so `o_regime` is run on hand 3 and on the unit `special` only",
+  "split": "hands: pages alternately, 1st, 3rd, ... learning, 2nd, 4th, ... held out. Unit `special` (f66r, f57r, f88v; hands and languages as box.sources has them): SECTIONS alternately over the three pages (the fifteen blocks of f66r, then the paragraphs of f57r and f88v), 1st, 3rd, ... learning",
+  "held_out": "the setting of a held-out section is found from the section itself with the key frozen (shift, regime), looked up by its sign (sign_shift; an unseen sign = unread), or given; never taken from the plant or from the learning part",
+  "note": "probe: the text of all 75 plant cells; gate: every null on the 48 cells whose plant came back (205 parts); the side rule of the cut written after the crossed plants and before the manuscript",
+  "search": {
+   "restarts": 8,
+   "heats": 100,
+   "moves": 40,
+   "hot": 6.0,
+   "cold": 0.3,
+   "kicks": 10,
+   "kick": 3,
+   "sweeps": 30,
+   "classes": null,
+   "fits": 10000,
+   "polish": 3,
+   "runs": 1,
+   "warm": 0.0,
+   "draws": 20,
+   "seed": 20261208,
+   "rounds": 3,
+   "mode_starts": 6,
+   "profile_starts": 12,
+   "cluster_starts": 10,
+   "cluster_tries": 3
+  },
+  "nulls": {
+   "line": "inner words of every line in a new order, first and last word in place",
+   "adjust": "adjustments dealt among the words of the same stem within the page, stems in place",
+   "r2_order": "the text as it is, read with the seventeen places of the row in a random order before the sum",
+   "sections": "the words of every page turned along its sections by a number of words that leaves the sections least like they were (box.control.section_nulls.turned; of the whole text when the sections are pages): sizes and places of the sections kept, order of the words kept, gone is which words stand in which section. The only null that says whether the cut into sections carries",
+   "signs": "kinds that read a sign of the section: the signs (first word or word of the margin, the counts of the o) dealt among the sections, the words in place",
+   "same path": "every draw of every null: key and settings searched anew on its learning part, held-out sections settled and read, battery solver and split"
+  },
+  "battery": "decrypt.Reading of the held-out runs of sections (a read word one place, an unread word a slip), decrypt.solve(shifts=False), decrypt.segment: C_latin, E_covered",
+  "read": "C and E above all 20 draws of each of the nulls of the cell; z (decrypt.z_against, in units of the nulls' sigma) is shown beside and decides nothing",
+  "cut": "beside the rule, written before the manuscript: THE CUT CARRIES in a cell when C of the text is at least 0.1 bits above the median C of the draws of `sections`. On the planted texts: written with one key and read with a setting per section 0.005 to 0.015 bits (and READ_RULE passed 1 of the 4, by a hair over every draw); written with switched settings and READ by the gate 0.17 bits and more. A view that is READ without the cut carrying in every unit reads as a one-key text would: it says nothing for a setting of the section",
+  "verdict": {
+   "reads": "a view (length x axis x setting) READ in every unit it needs (both hands; hand 3 alone for o_regime; the unit special alone); `with the cut` when the cut carries in every unit as well",
+   "no": "a registered view not READ in every unit",
+   "undecided": "a view left out of `manuscript` here: its plant was not found by the reader or not READ by the gate in every unit; it is not run on the manuscript",
+   "views": "20 views run; a view that reads is reported with the count of views beside it, not picked as the best"
+  },
+  "manuscript": [
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 3,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "o_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "half"
+    },
+    "units": [
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "o_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "any"
+    },
+    "units": [
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "char"
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "anchor"
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_place",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "page",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "line",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "char"
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "o_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "any"
+    },
+    "units": [
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 6,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "char"
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "char"
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_place",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ]
+   }
+  ],
+  "undecided": [
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 4,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1": true,
+     "hand 3 12 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "line",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | sum near anchor tall bare common | shift by line | latin | plant errors 0.0 seed 1": false,
+     "hand 3 12 pages | sum near anchor tall bare common | shift by line | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "page",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | sum near anchor tall bare common | regime2 by page | latin | plant errors 0.0 seed 1": false,
+     "hand 3 12 pages | sum near anchor tall bare common | regime2 by page | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "whole",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | whole near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false,
+     "hand 3 12 pages | whole near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "first",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1": true,
+     "hand 3 12 pages | sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 12,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "last",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 12 pages | sum near anchor last bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false,
+     "hand 3 12 pages | sum near anchor last bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 6,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 6 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": true,
+     "hand 3 6 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 6,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 6 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1": true,
+     "hand 3 6 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "plants": {
+     "hand 2 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false,
+     "hand 3 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 2,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 3,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | regime3 by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "regime",
+     "grain": "paragraph",
+     "modes": 4,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "o_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "half"
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "o_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "any"
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "char"
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_shift",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": "anchor"
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | sign_shift anchor by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   },
+   {
+    "pages": 3,
+    "axis": {
+     "delta": "sum",
+     "reach": "near",
+     "merge": false,
+     "anchor": "tall",
+     "bare": "common"
+    },
+    "setting": {
+     "kind": "sign_regime",
+     "grain": "paragraph",
+     "modes": 1,
+     "sign": ""
+    },
+    "units": [
+     "special"
+    ],
+    "plants": {
+     "special 3 pages | sum near anchor tall bare common | sign_regime by paragraph | latin | plant errors 0.0 seed 1": false
+    }
+   }
+  ],
+  "files": {
+   "workbench/b0/2026-12-07_usek/section_common.py": "44e3d3a91f20b8d6e153fd99474ad6413c687bcccf9afadbc843f58dc1b20f66",
+   "workbench/b0/2026-12-07_usek/section_run.py": "2da01f0f088b088f73a4ec97ed0e4b2e7efd1c1513b3225732d9a1a4afb733ed",
+   "workbench/b0/2026-12-07_kotva/anchor_common.py": "2d4fadcd01f88d005882a46ff5ac8a006f58c09360edea7003c4d97584d60c8f",
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "scripts/box/battery/section_key.py": "b9b4ea6d4a4516bf7e1ae1529130f88242c963142023e180be5a69344b902a17",
+   "scripts/box/battery/additive_key.py": "c3e4c69931808e90796d0c39a1adaddc9eca98d2e3a133f2ad06376744c1748b",
+   "scripts/box/battery/edit_digits.py": "f6699ae4426a2fb37da15d299e07a36babfc80e211628f79297202804742c71f",
+   "scripts/box/battery/additive_key_native.c": "bb7179e9745e549aaa0ae169b3c223a55c03640a59b2e83188cec72158284a63",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/decrypt.py": "4e873441dddc316f0410440fe76ead1641647efa9cb2cb073b7d651248b4ce79",
+   "scripts/box/control/section_nulls.py": "039076b9cca01ee0fd0725892a21836f70c960af911391249726178c75695beb",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/control/dealt_values.py": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-07T21:50:33+00:00"
+ }
+}

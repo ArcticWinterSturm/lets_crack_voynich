@@ -1,0 +1,155 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+special 3 pages | sum near anchor tall bare common | sign_place by paragraph | latin | manuscript: key and settings searched as section_run.py does (same seed), one draw of `sections` beside
+settings of the sections in reading order: 3 11 0 2 6 11 8 8 10 6 2 11 6 0 3 8 10 10 6 10
+distinct 7, neighbours of a page with the same setting 0.059, by chance 0.155
+
+f57r.1 *| section 15 (sign word poeeockhey) setting 8
+    stem+adjustment                       key  solver  null
+    poeockhy+-/e3/ey                      g    l       n
+    odain+-/e-/ain                        .    .       t
+    cheop+-/e1/-                          p    d       n
+    sheoy+-/e1/dy                         t    i       t
+    shocphy+-/e1/ey                       b    u       g
+    dy+-/e-/y                             b    u       t
+    shep+-/e2/-                           g    l       g
+    sheoy+-/e1/dy                         t    i       l
+    eodam+-/e1/-                          t    i       g
+    key: g.ptbbgtt   solver: l.diuulii   null (its own words there): ntntgtglg
+
+f57r.2 *  section 15 (sign word poeeockhey) setting 8
+    stem+adjustment                       key  solver  null
+    daiir+-/e-/-                          e    a       a
+    air+-/e-/-                            .    .       t
+    chety+-/e1/y                          a    p       p
+    cheo+-/e1/-                           t    i       .
+    ckhy+-/e-/y                           d    t       r
+    chockhy+-/e-/y                        r    u       f
+    cheoty+-/e2/ey                        s    r       g
+    sh+-/e-/-                             .    .       t
+    kchy+-/e1/ey                          m    m       t
+    s+-/e-/-                              a    p       m
+    odain+-/e-/aiin                       r    u       i
+    shy+-/e1/ey                           i    s       a
+    key: e.atdrs.mari   solver: a.pitur.mpus   null (its own words there): atp.rfgttmia
+
+f57r.3 *  section 15 (sign word poeeockhey) setting 8
+    stem+adjustment                       key  solver  null
+    keoy+qo/e2/dy                         n    i       p
+    cheooky+-/e1/y                        m    m       a
+    keoy+qo/e1/dy                         m    m       u
+    shy+-/e2/eey                          d    t       p
+    keoy+o/e1/dy                          s    r       b
+    cheoy+-/e1/dy                         t    i       e
+    cheoy+-/e2/dy                         i    s       t
+    chekeoy+-/e3/dy                       m    m       a
+    key: nmmdstim   solver: immtrism   null (its own words there): paupbeta
+
+f57r.4 *  section 15 (sign word poeeockhey) setting 8
+    stem+adjustment                       key  solver  null
+    dchos+-/e-/-                          e    a       i
+    cheocthy+-/e1/y                       r    u       e
+    cheoy+-/e1/dy                         t    i       m
+    teoy+qo/e2/dy                         s    r       d
+    octhoy+-/e-/dy                        t    i       a
+    keoy+o/e2/dy                          m    m       e
+    chteoy+-/e1/dy                        f    e       m
+    cheoy+-/e1/dy                         t    i       d
+    s+-/e-/-                              a    p       a
+    key: ertstmfta   solver: auirimeip   null (its own words there): iemdaemda
+
+f57r.5 *  section 15 (sign word poeeockhey) setting 8
+    stem+adjustment                       key  solver  null
+    kcho+qo/e-/-                          n    i       g
+    dain+-/e-/aiin                        b    u       .
+    cheodam+-/e2/-                        i    s       m
+    key: nbi   solver: ius   null (its own words there): g.m
+
+f57r.6  | section 16 (sign word tcheodal) setting 10
+    stem+adjustment                       key  solver  null
+    tcheodal+-/e1/-                       o    n       f
+    kam+o/e-/-                            s    r       a
+    chckhy+-/e1/ey                        t    i       e
+    kchy+o/e-/dy                          s    r       s
+    doctho+-/e-/-                         u    e       a
+    pchy+o/e1/ey                          f    e       u
+    dy+-/e-/y                             c    c       d
+    kedain+-/e1/aiin                      s    r       g
+    poram+o/e-/-                          a    p       d
+    key: ostsufcsa   solver: nrireecrp   null (its own words there): faesaudgd
+
+f66r.50  | section 0 (sign word rary) setting 3
+    stem+adjustment                       key  solver  null
+    pdain+-/e-/aiin                       e    a       o
+    ty+o/e2/eedy                          l    o       t
+    pchy+o/e1/edy                         l    o       a
+    chap+-/e-/-                           c    c       t
+    chepchy+-/e1/y                        u    e       m
+    shdy+-/e-/dy                          o    n       r
+    pches+y/e1/-                          n    i       a
+    cholpchd+-/e-/-                       c    c       t
+    kedals+o/e1/-                         u    e       o
+    key: ellcuoncu   solver: aoocenice   null (its own words there): otatmrato
+
+f66r.51    section 0 (sign word rary) setting 3
+    stem+adjustment                       key  solver  null
+    sair+-/e-/-                           l    o       a
+    sheky+-/e2/ey                         t    i       f
+    kedar+qo/e2/-                         t    i       e
+    kal+o/e-/-                            e    a       r
+    ky+o/e1/edy                           u    e       i
+    ky+qo/e2/eedy                         t    i       s
+    kal+qo/e-/-                           t    i       a
+    ky+o/e1/edy                           u    e       l
+    kshd+qo/e-/-                          t    i       l
+    key: ltteuttut   solver: oiiaeiiei   null (its own words there): aferisall
+
+f66r.52 *| section 1 (sign word sals) setting 11
+    stem+adjustment                       key  solver  null
+    kshy+y/e1/edy                         a    p       p
+    chay+-/e-/dy                          t    i       p
+    cthy+-/e-/dy                          t    i       n
+    kes+qo/e2/-                           g    l       o
+    cheo+-/e2/-                           b    u       u
+    kchoy+o/e-/dy                         p    d       l
+    cheky+-/e3/eey                        s    r       s
+    chy+-/e1/edy                          e    a       u
+    chckhy+-/e-/y                         r    u       e
+    key: attgbpser   solver: piiludrau   null (its own words there): ppnoulsue
+
+f66r.53 *  section 1 (sign word sals) setting 11
+    stem+adjustment                       key  solver  null
+    shy+-/e-/dy                           t    i       i
+    ty+qo/e1/edy                          o    n       c
+    chy+-/e-/dy                           t    i       e
+    chy+-/e1/edy                          e    a       b
+    tedal+qo/e1/-                         o    n       i
+    chcpheor+-/e1/-                       c    c       i
+    kay+y/e-/dy                           s    r       e
+    dar+-/e-/-                            n    i       e
+    ty+qo/e1/ey                           d    t       l
+    kolar+-/e-/-                          s    r       m
+    key: toteocsnds   solver: iniancritr   null (its own words there): icebiieelm
+
+f66r.54  | section 2 (sign word qor) setting 0
+    stem+adjustment                       key  solver  null
+    keoy+qo/e2/dy                         o    n       i
+    keoy+qo/e1/dy                         r    u       d
+    keoy+qo/e1/dy                         r    u       a
+    kar+qo/e-/-                           o    n       s
+    sheky+-/e1/y                          r    u       e
+    keoy+qo/e2/dy                         o    n       c
+    ky+o/e1/edy                           b    u       i
+    kodary+-/e-/y                         o    n       n
+    key: orrorobo   solver: nuununun   null (its own words there): idasecin
+
+f66r.55    section 2 (sign word qor) setting 0
+    stem+adjustment                       key  solver  null
+    keoy+y/e2/dy                          i    s       s
+    choeky+-/e3/eey                       i    s       u
+    keoy+o/e1/dy                          b    u       p
+    chekeoy+-/e2/dy                       i    s       i
+    ky+qo/e2/eey                          d    t       d
+    dyky+-/e-/y                           o    n       e
+    chctho+-/e-/-                         s    r       c
+    rotain+-/e-/aiin                      b    u       o
+    key: iibidosb   solver: ssustnru   null (its own words there): supideco
