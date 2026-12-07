@@ -1,0 +1,34 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+latin: letters 3.845 bits, top shares 0.116 0.109 0.093 0.089
+italian: letters 3.812 bits, top shares 0.136 0.105 0.104 0.097
+occitan: letters 3.803 bits, top shares 0.140 0.128 0.103 0.070
+mhg: letters 3.755 bits, top shares 0.170 0.101 0.099 0.092
+
+stretch | axis | bits of the classes (place, value) | bits of the signs, lowest .. highest over 96 | top classes
+hand 2 12 pages | C ring by prefix rule tall | 3.757 | 2.648 .. 3.596 | 0.158 0.158 0.132
+hand 2 12 pages | C ring by prefix rule first | 3.682 | 2.581 .. 3.521 | 0.165 0.159 0.158
+hand 2 12 pages | C ring by prefix rule last | 3.440 | 2.566 .. 3.120 | 0.352 0.112 0.107
+hand 2 12 pages | C ring by e rule tall | 4.223 | 3.055 .. 3.755 | 0.148 0.110 0.100
+hand 2 12 pages | C ring by e rule first | 4.302 | 3.110 .. 3.752 | 0.127 0.126 0.101
+hand 2 12 pages | C ring by e rule last | 3.449 | 2.274 .. 3.281 | 0.268 0.124 0.123
+hand 2 12 pages | C ring by ending rule tall | 4.638 | 3.312 .. 3.792 | 0.093 0.085 0.084
+hand 2 12 pages | C ring by ending rule first | 4.753 | 3.343 .. 3.857 | 0.098 0.085 0.073
+hand 2 12 pages | C ring by ending rule last | 3.224 | 2.020 .. 3.097 | 0.270 0.244 0.121
+hand 3 12 pages | C ring by prefix rule tall | 3.991 | 2.994 .. 3.751 | 0.110 0.110 0.109
+hand 3 12 pages | C ring by prefix rule first | 3.971 | 2.877 .. 3.730 | 0.138 0.109 0.101
+hand 3 12 pages | C ring by prefix rule last | 4.045 | 2.991 .. 3.524 | 0.246 0.083 0.082
+hand 3 12 pages | C ring by e rule tall | 4.286 | 3.246 .. 3.779 | 0.136 0.091 0.090
+hand 3 12 pages | C ring by e rule first | 4.420 | 3.287 .. 3.823 | 0.110 0.102 0.077
+hand 3 12 pages | C ring by e rule last | 3.972 | 2.702 .. 3.652 | 0.175 0.135 0.103
+hand 3 12 pages | C ring by ending rule tall | 4.663 | 3.380 .. 3.880 | 0.092 0.081 0.070
+hand 3 12 pages | C ring by ending rule first | 4.817 | 3.490 .. 3.917 | 0.077 0.072 0.069
+hand 3 12 pages | C ring by ending rule last | 3.648 | 2.420 .. 3.471 | 0.213 0.201 0.082
+f57r+f66r 2 pages | C ring by prefix rule tall | 3.832 | 2.825 .. 3.644 | 0.138 0.125 0.125
+f57r+f66r 2 pages | C ring by prefix rule first | 3.767 | 2.717 .. 3.538 | 0.176 0.149 0.125
+f57r+f66r 2 pages | C ring by prefix rule last | 3.396 | 2.552 .. 3.081 | 0.383 0.125 0.085
+f57r+f66r 2 pages | C ring by e rule tall | 4.184 | 3.176 .. 3.751 | 0.122 0.120 0.114
+f57r+f66r 2 pages | C ring by e rule first | 4.221 | 3.106 .. 3.715 | 0.133 0.130 0.106
+f57r+f66r 2 pages | C ring by e rule last | 3.647 | 2.622 .. 3.354 | 0.269 0.170 0.101
+f57r+f66r 2 pages | C ring by ending rule tall | 4.515 | 3.248 .. 3.803 | 0.112 0.101 0.085
+f57r+f66r 2 pages | C ring by ending rule first | 4.614 | 3.331 .. 3.837 | 0.104 0.082 0.080
+f57r+f66r 2 pages | C ring by ending rule last | 3.045 | 1.733 .. 2.986 | 0.303 0.245 0.096

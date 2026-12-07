@@ -1,0 +1,97 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+cell: hand 2 12 pages | B k2s4 line anchors first rule tall | latin | manuscript
+held-out units unread 0.000, words that carry nothing 0.054; C -4.738 E 0.457
+view: k2s4 (product of 4): ending: - | y | dy | ain aiin
+the solver's letter for each letter of the reader: a>e b>p c>a d>n e>t f>a g>l i>i l>r m>m n>o o>u p>d r>c s>u t>s u>e
+
+what the solver writes from the held-out pages (first 240 letters): rinrcimtlaiimsiscuseuenmmeeeueiaaeerseitectneeienaiuittrreseilttaeusursuessuiusneeuntueussauraaecsnaleesneidiiaidesuaumeiaimuiiusututainclaoettemaseuouiui / orsoorteuattoistreneruieiurisiuiisiiiiiatoprsuurtetusicsdeeraiuniuusiseoruscisniati
+
+f66r.54 and f57r.3-4, read with the key of the cell:
+f66r.54
+  word        stem        edit        place  takes                             key  solver  null
+  qokeeody    keoy        qo/2/dy         7  digit 2, 7 + shift 11 -> 1        i    i       i
+  qokeody     keoy        qo/1/dy         7  digit 2                                         
+  qokeody     keoy        qo/1/dy         7  digit 2, 7 + shift 11 -> 1        i    i       r
+  qokar       kar         qo/0/-          7  digit 0                                         
+  sheky       sheky       -/1/y           7  digit 1, 7 + shift 13 -> 3        o    u       e
+  qokeeody    keoy        qo/2/dy         7  digit 2                                         
+  okedy       ky          o/1/dy          7  digit 2, 7 + shift 6 -> 13        u    e       s
+  kodary      kodary      -/0/y           7  digit 1                                         
+  key:    iiou
+  solver: iiue
+  null:   ires
+f57r.3
+  word        stem        edit        place  takes                             key  solver  null
+  qokeeody    keoy        qo/2/dy         7  digit 2, 7 + shift 6 -> 13        u    e       s
+  cheooky     cheooky     -/1/y           7  digit 1                                         
+  qokeody     keoy        qo/1/dy         7  digit 2, 7 + shift 6 -> 13        u    e       s
+  sheey       shy         -/2/y          15  digit 1                                         
+  okeody      keoy        o/1/dy          7  digit 2, 7 + shift 11 -> 1        i    i       i
+  cheody      cheoy       -/1/dy         16  digit 2                                         
+  cheeody     cheoy       -/2/dy         16  digit 2, 16 + shift 11 -> 10      f    a       t
+  cheekeody   chekeoy     -/3/dy          7  digit 2                                         
+  key:    uuif
+  solver: eeia
+  null:   ssit
+f57r.4
+  word        stem        edit        place  takes                             key  solver  null
+  dchos       dchos       -/0/-           3  digit 0, 3 + shift 12 -> 15       c    a       u
+  cheocthy    cheocthy    -/1/y          16  digit 1                                         
+  cheody      cheoy       -/1/dy         16  digit 2, 16 + shift 11 -> 10      f    a       t
+  qoteeody    teoy        qo/2/dy        11  digit 2                                         
+  octhody     octhoy      -/0/dy          1  digit 2, 1 + shift 11 -> 12       d    n       f
+  okeeody     keoy        o/2/dy          7  digit 2                                         
+  chteody     chteoy      -/1/dy         11  digit 2, 11 + shift 11 -> 5       t    s       u
+  cheody      cheoy       -/1/dy         16  digit 2                                         
+  s           s           -/0/-          12  digit 0                                         
+  key:    cfdt
+  solver: aans
+  null:   utfu
+
+f75v, a held-out page of the cell (the key was not searched on it), its first lines:
+f75v.1
+  word        stem        edit        place  takes                             key  solver  null
+  pchedar     pchedar     -/1/-           9  digit 0, 9 + shift 14 -> 6        l    r       b
+  opchedy     pchy        o/1/dy          9  digit 2                                         
+  qokedy      ky          qo/1/dy         7  digit 2, 7 + shift 11 -> 1        i    i       i
+  opchedy     pchy        o/1/dy          9  digit 2                                         
+  qopdy       py          qo/0/dy         9  digit 2, 9 + shift 3 -> 12        d    n       c
+  dain        dain        -/0/ain         3  digit 3                                         
+  chetas      chetas      -/1/-          11  digit 0, 11 + shift 12 -> 6       l    r       c
+  chcphhy     chcphy      -/1/y          15  digit 1                                         
+  qotam       tam         qo/0/-         11  digit 0                                         
+  key:    lidl
+  solver: rinr
+  null:   bicc
+f75v.3
+  word        stem        edit        place  takes                             key  solver  null
+  sor         sor         -/0/-          12  digit 0, 12 + shift 12 -> 7       r    c       e
+  sheky       sheky       -/1/y           7  digit 1                                         
+  qokain      kain        qo/0/ain        7  digit 3, 7 + shift 11 -> 1        i    i       i
+  okal        kal         o/0/-           7  digit 0                                         
+  dal         dal         -/0/-           3  digit 0, 3 + shift 14 -> 17       m    m       d
+  olchedy     olchy       -/1/dy          1  digit 2                                         
+  daiin       dain        -/0/aiin        3  digit 3, 3 + shift 11 -> 14       e    t       e
+  chckhy      chckhy      -/0/y          15  digit 1                                         
+  lkar        lkar        -/0/-           7  digit 0, 7 + shift 12 -> 2        g    l       s
+  chckhy      chckhy      -/0/y          15  digit 1                                         
+  rom         rom         -/0/-           4  digit 0                                         
+  key:    rimeg
+  solver: cimtl
+  null:   eides
+f75v.5
+  word        stem        edit        place  takes                             key  solver  null
+  dl          dl          -/0/-           3  digit 0, 3 + shift 12 -> 15       c    a       u
+  shckhy      shckhy      -/0/y          15  digit 1                                         
+  kain        kain        -/0/ain         7  digit 3, 7 + shift 11 -> 1        i    i       i
+  olchey      olchy       -/1/y           1  digit 1                                         
+  qokain      kain        qo/0/ain        7  digit 3, 7 + shift 11 -> 1        i    i       i
+  dalyrd      dalyrd      -/0/-           3  digit 0                                         
+  dl          dl          -/0/-           3  digit 0, 3 + shift 14 -> 17       m    m       d
+  shedy       shy         -/1/dy         15  digit 2                                         
+  qoteedy     ty          qo/2/dy        11  digit 2, 11 + shift 11 -> 5       t    s       u
+  cthedy      cthy        -/1/dy         15  digit 2                                         
+  loly        loly        -/0/y           2  digit 1                                         
+  key:    ciimt
+  solver: aiims
+  null:   uiidu

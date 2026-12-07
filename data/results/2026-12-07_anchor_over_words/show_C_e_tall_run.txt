@@ -1,0 +1,97 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+cell: hand 2 12 pages | C ring by e rule tall | latin | manuscript
+held-out units unread 0.000, words that carry nothing 0.000; C -4.594 E 0.413
+found: ring by e {'0': 1, '1': 2, '2': 3, '3': 4}, quarter 4
+the solver's letter for each letter of the reader: a>a b>x c>l d>n e>e f>p g>r i>i l>n m>c n>d o>o p>u r>m s>s t>t u>u
+
+what the solver writes from the held-out pages (first 240 letters): lltleausistiiacadidaadiciaascsoiiaeuosnuuiusiteaeuacuitresesustatiaenniauipuuuienttissiiiseetciisiioeceiimeseuisniinosdeuiateticitutuientniesiemuiaeeennaeniessiseesesienoeneonciieeuenpuutsiaeaenieseseucnsiceeuuuuuiasintteiaiciciaestuicetsda
+
+f66r.54 and f57r.3-4, read with the key of the cell:
+f66r.54
+  word        stem        edit        place  takes                             key  solver  null
+  qokeeody    keoy        qo/2/dy         7  ring 3 sign d                     u    u       n
+  qokeody     keoy        qo/1/dy         7  ring 2 sign k                     t    t       u
+  qokeody     keoy        qo/1/dy         7  ring 2 sign k                     t    t       u
+  qokar       kar         qo/0/-          7  ring 1 sign al                    i    i       s
+  sheky       sheky       -/1/y           7  ring 2 sign k                     t    t       u
+  qokeeody    keoy        qo/2/dy         7  ring 3 sign d                     u    u       n
+  okedy       ky          o/1/dy          7  ring 2 sign k                     t    t       u
+  kodary      kodary      -/0/y           7  ring 1 sign al                    i    i       s
+  key:    uttituti
+  solver: uttituti
+  null:   nuusunus
+f57r.3
+  word        stem        edit        place  takes                             key  solver  null
+  qokeeody    keoy        qo/2/dy         7  ring 3 sign d                     u    u       n
+  cheooky     cheooky     -/1/y           7  ring 2 sign k                     t    t       u
+  qokeody     keoy        qo/1/dy         7  ring 2 sign k                     t    t       u
+  sheey       shy         -/2/y          15  ring 3 sign v                     l    n       s
+  okeody      keoy        o/1/dy          7  ring 2 sign k                     t    t       u
+  cheody      cheoy       -/1/dy         16  ring 2 sign e                     d    n       e
+  cheeody     cheoy       -/2/dy         16  ring 3 sign v                     l    n       e
+  cheekeody   chekeoy     -/3/dy          7  ring 4 sign y                     s    s       p
+  key:    uttltdls
+  solver: uttntnns
+  null:   nuusueep
+f57r.4
+  word        stem        edit        place  takes                             key  solver  null
+  dchos       dchos       -/0/-           3  ring 1 sign ar                    a    a       e
+  cheocthy    cheocthy    -/1/y          16  ring 2 sign e                     d    n       e
+  cheody      cheoy       -/1/dy         16  ring 2 sign e                     d    n       e
+  qoteeody    teoy        qo/2/dy        11  ring 3 sign o                     m    c       m
+  octhody     octhoy      -/0/dy          1  ring 1 sign am                    e    e       u
+  okeeody     keoy        o/2/dy          7  ring 3 sign d                     u    u       n
+  chteody     chteoy      -/1/dy         11  ring 2 sign t                     p    u       o
+  cheody      cheoy       -/1/dy         16  ring 2 sign e                     d    n       e
+  s           s           -/0/-          12  ring 1 sign y                     s    s       i
+  key:    addmeupds
+  solver: annceuuns
+  null:   eeemunoei
+
+f75v, a held-out page of the cell (the key was not searched on it), its first lines:
+f75v.1
+  word        stem        edit        place  takes                             key  solver  null
+  pchedar     pchedar     -/1/-           9  ring 2 sign f                     c    l       i
+  opchedy     pchy        o/1/dy          9  ring 2 sign f                     c    l       i
+  qokedy      ky          qo/1/dy         7  ring 2 sign k                     t    t       u
+  opchedy     pchy        o/1/dy          9  ring 2 sign f                     c    l       i
+  qopdy       py          qo/0/dy         9  ring 1 sign l                     e    e       l
+  dain        dain        -/0/ain         3  ring 1 sign ar                    a    a       e
+  chetas      chetas      -/1/-          11  ring 2 sign t                     p    u       o
+  chcphhy     chcphy      -/1/y          15  ring 2 sign y                     s    s       i
+  qotam       tam         qo/0/-         11  ring 1 sign al                    i    i       a
+  key:    cctceapsi
+  solver: lltleausi
+  null:   iiuileoia
+f75v.3
+  word        stem        edit        place  takes                             key  solver  null
+  sor         sor         -/0/-          12  ring 1 sign y                     s    s       i
+  sheky       sheky       -/1/y           7  ring 2 sign k                     t    t       u
+  qokain      kain        qo/0/ain        7  ring 1 sign al                    i    i       s
+  okal        kal         o/0/-           7  ring 1 sign al                    i    i       s
+  dal         dal         -/0/-           3  ring 1 sign ar                    a    a       e
+  olchedy     olchy       -/1/dy          1  ring 2 sign o                     m    c       s
+  daiin       dain        -/0/aiin        3  ring 1 sign ar                    a    a       e
+  chckhy      chckhy      -/0/y          15  ring 1 sign sh                    n    d       t
+  lkar        lkar        -/0/-           7  ring 1 sign al                    i    i       s
+  chckhy      chckhy      -/0/y          15  ring 1 sign sh                    n    d       t
+  rom         rom         -/0/-           4  ring 1 sign ar                    a    a       r
+  key:    stiiamanina
+  solver: stiiacadida
+  null:   iussesetstr
+f75v.5
+  word        stem        edit        place  takes                             key  solver  null
+  dl          dl          -/0/-           3  ring 1 sign ar                    a    a       e
+  shckhy      shckhy      -/0/y          15  ring 1 sign sh                    n    d       t
+  kain        kain        -/0/ain         7  ring 1 sign al                    i    i       s
+  olchey      olchy       -/1/y           1  ring 2 sign o                     m    c       s
+  qokain      kain        qo/0/ain        7  ring 1 sign al                    i    i       s
+  dalyrd      dalyrd      -/0/-           3  ring 1 sign ar                    a    a       e
+  dl          dl          -/0/-           3  ring 1 sign ar                    a    a       e
+  shedy       shy         -/1/dy         15  ring 2 sign y                     s    s       i
+  qoteedy     ty          qo/2/dy        11  ring 3 sign o                     m    c       m
+  cthedy      cthy        -/1/dy         15  ring 2 sign y                     s    s       i
+  loly        loly        -/0/y           2  ring 1 sign q                     o    o       t
+  key:    animiaasmso
+  solver: adiciaascso
+  null:   etssseeimit

@@ -1,0 +1,13 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  anchor tall  places 7 7 7 7 7 7 7 7   runs of 8
+  anchor first places 7 7 7 7 16 7 7 7   runs of 4 1 3
+  anchor last  places 15 15 15 7 15 15 15 15   runs of 3 1 4
+f57r.3  qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+  anchor tall  places 7 7 7 15 7 16 16 7   runs of 3 1 1 2 1
+  anchor first places 7 16 7 15 7 16 16 16   runs of 1 1 1 1 1 3
+  anchor last  places 15 15 15 15 15 15 15 15   runs of 8
+f57r.4  dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+  anchor tall  places 3 16 16 11 1 7 11 16 12   runs of 1 2 1 1 1 1 1 1
+  anchor first places 3 16 16 11 1 7 11 16 12   runs of 1 2 1 1 1 1 1 1
+  anchor last  places 12 15 15 15 15 15 15 15 12   runs of 1 7 1
