@@ -116,10 +116,6 @@ def measured(cell: anchor_run.Cell, seed: int) -> str:
     )
 
 
-if __name__ == "__main__":
-    main()
-
-
 def plants() -> dict[tuple[str, str], dict[int, bool]]:
     """Per split and rule of the anchor, per seed, whether special_plant_run.txt says the plant was READ."""
     out: dict = collections.defaultdict(dict)
@@ -218,3 +214,7 @@ def show(cell: anchor_run.Cell) -> None:
         print(f"\n{page} ({'HELD OUT' if page == held else 'a learning page: read with the key searched on it'})")
         for tokens in anchor_show.lines_of(page, None, 10**6):
             anchor_show.shown(tokens, cell, found, null, latin)
+
+
+if __name__ == "__main__":
+    main()
