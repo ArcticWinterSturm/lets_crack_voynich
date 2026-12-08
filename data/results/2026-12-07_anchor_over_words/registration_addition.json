@@ -1,12 +1,12 @@
 {
- "sha256": "7f0e6728159d81ab343dba5cd6ba529d368b130c7744d2f03610b8ac37e0e3c2",
+ "sha256": "2e897ba1027b1b1c96c17ad756ace9f7a998fc093f8ad9453edb3f7e38ab28a6",
  "registration": {
   "name": "anchor_over_words, addition",
   "origin": "the same picture of an outside reader of 7 Dec 2026 as the first registration; family A on the coordinator's word that its condition (runs above shuffled lines) was hers and wrongly put; the streams from anchor_lags_run.txt; not RemoteFox's sentences",
   "question": "Does a stretch of one hand read as a language when (A) a run of neighbouring words on one anchor is one letter, letter = alphabet[(place of the anchor + shift(symbol of the run)) mod 17], with the runs cut in the line, over the page or inside two interleaved streams; (S) the words i and i + 2 are one letter as in family B; (Q) a word is the sign on the ray of its anchor with the ring and the quarter both named by parts of its edit?",
   "families": "\nThe addition to spoj_common.py: four more readers of \"the stem is an anchor on the wheel and the adjustments of the\nwords say where to go from it\". spoj_common.py and spoj_run.py carry the first registration and stay as they are;\nwhat is shared is imported from them.\n\nFamily A  THE RUN ON A STEM. The words of a segment are cut into runs of neighbours with the same anchor\n          (box.battery.stem_runs; a bare stem is always a run of its own) and a run is ONE letter:\n          letter = alphabet[(place of the anchor + shift(symbol)) mod 17]. The anchor is always in it; axis\n          `symbol` is what of the run says the shift:\n            first      the edit of its first word (prefix, number of `e`, ending: 80 values)\n            last       the edit of its last word\n            digits_e   the numbers of `e` (0..3) of all its words in order, of the first three of a longer run\n            length     the length of the run (4 and more together) and the edit of its first word\n          Axis `segment` with one stream: \"line\", or \"page\" (a run goes on over the end of a line). Axis `streams`\n          = 2: the words of a segment (a line or a paragraph, the phase zero at its start) at even and at odd\n          places are two interleaved streams and a run is cut inside a stream (the neighbour of a word is the word\n          two on); axis `keys`: the two streams share one key, or each has its own. No word is left out. \"A run of\n          n words is n - 1 letters\" is not built: runs of one word (three quarters of the words) would carry nothing.\nFamily S  ANCHOR AND GROUP IN TWO STREAMS: family B of spoj_common with k = 2, the group being the words i and\n          i + 2 of the segment instead of i and i + 1 (two neighbours inside a stream); view, anchors (`first`: the\n          first word's; `sum`: both) and `keys` as above. A word left at the end of a stream carries nothing.\nFamily Q  WHICH RING AND WHICH QUARTER. Family C of spoj_common, with the quarter of the wheel said by a second\n          part of the edit instead of being one for the stretch. Two tables are searched, value -> ring and\n          value -> quarter (24 x 24), by turns: with the quarters as numbered every table of rings by a quick\n          search, with the best every table of quarters, and both once more; then the full search for the\n          FULL_SEARCHES best seen. The score is counted over the classes (place, value, value) as in C.\nFamily R  family C itself (spoj_common.read_ringed, unchanged), with the corrected plant below.\nFamily P  family B of spoj_common itself (k neighbouring words a letter), with the PHASE searched: the first group of\n          a segment starts at word 0 .. k - 1, one phase for the whole text, the one with the best score per letter\n          of the learning pages; every draw of every null searches it the same way. Axis `phases` > 1 does the same\n          for S (0 .. 3: the two streams and the pairing inside them). For family A a phase only renames the streams.\nVariant   axis `variant`, what the anchor is taken from, any of these joined by `+`:\n            own   `ch` and `sh` are signs of an anchor too, each with ONE searched place of its own (a stem that\n                  starts `ch` / `sh` and has no tall sign otherwise falls on its last `y`); in Q they have no ray\n            noe   `e` is not a sign of an anchor (it is counted in the edit)\n            cut   the tall sign that opens the first word of a paragraph is cut off as a setting: stem and edit of\n                  that word are those of the rest (`pdaiin` is read as `daiin`)\n          Joining the inserted `o` of `-eody` (the axis `merge` of the readers of 5 and 7 Dec) is not an axis here:\n          it moves the anchor of 0 % of the words of hand 2 and 0.6 % of hand 3 (anchor_places_run.txt).\nLetters   the chains of letters are per page and stream: a stream is read on from segment to segment of its page.\nNulls     `line`, `adjust`, `r2_order` and for Q and R `matched`, as in spoj_common.\nPlant     Latin written by the same rule with the manuscript's own words on its shape.\n          A: the stock is the runs of the text; a key of the reader's kind is fitted (anchor_common.balanced_key);\n          every stream writes its own stretch of the plain text; a letter is written by a run of the stock the key\n          reads as it, drawn among those that fit the places left to the stream in the segment and do not stand on\n          the anchor of the run before (two such runs would be read as one). A letter no such run can write is\n          skipped (counted); after SKIPS skipped in a row any run that fits is taken and the letter it means is\n          the truth there (counted as forced).\n          S: the stock is the groups; a group that the key reads as the letter, drawn by count.\n          Q, R: random tables (R: a table and a quarter) and a key sign -> letter; two corrections against the plant\n          of family C of the first run: (1) the signs are given to the letters so that every letter has a sign\n          when there are seventeen signs in use (spread_letters; the greedy rule left letters with none, and the\n          writer dropped them from the Latin); (2) the scribe's knob \"the finger stays\" is set on the anchor, the\n          thing the reader takes from the stem (it was set on the whole stem N4). No slips.\nMerged    what spoj_common merges.\n",
   "family R": "family C of the first registration with the same reader; only its plant is corrected (every letter has a sign, the finger stays on the anchor). A view of R the first registration ran as C is not run again (r_views_already_run); a view it did not have is run here; a view it had whose corrected plant the gate does not read is listed in r_views_no_longer_gated: its `no` of the first run stands on a gate with the first plant only",
-  "note": "Addition to registration.json (bb586ed0...): families A (runs on one anchor, one stream or two interleaved), S (pairs two apart), P (family B with the phase searched), Q (ring and quarter named by the edit), R (family C with a corrected plant), and the variants of the anchor own / noe / cut. Probe and gate in plant_addition.jsonl / gate_addition_run.txt. Only Latin, no slips. The axis merge is not run (anchor_places_run.txt); Q with all three variants is not run (ring_entropy_quarter_run.txt).",
+  "note": "Addition to registration.json (bb586ed0...): families A (runs on one anchor, one stream or two interleaved), S (pairs two apart), P (family B with the phase searched), Q (ring and quarter named by the edit), R (family C with a corrected plant), and the variants of the anchor own / noe / cut. Probe and gate in plant_addition.jsonl / gate_addition_run.txt. Only Latin, no slips. The axis merge is not run (anchor_places_run.txt); Q with all three variants is not run (ring_entropy_quarter_run.txt). registration_addition_void_1.json is void: it took the view R with the variant cut for one the first registration had run as C; nothing was run on the manuscript under it.",
   "split": "pages of the text alternately: 1st, 3rd, ... learning, 2nd, 4th, ... held out; a held-out unit with a symbol or sign the learning pages did not have is unread",
   "search": {
    "A, S": {
@@ -61,7 +61,7 @@
    "reads": "a view (axis x length) READ in every unit of its length (both hands; f57r + f66r alone)",
    "no": "a registered view whose units are not all READ",
    "undecided": "a view whose plant the probe or the gate did not read in every unit of its length: not run",
-   "views": "93 views; a view that reads is reported with the count of views beside it"
+   "views": "94 views; a view that reads is reported with the count of views beside it"
   },
   "gate_passed": [
    "hand 2 12 pages | A digits_e line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1",
@@ -404,7 +404,6 @@
   ],
   "r_views_already_run": [
    "12 pages | R ring by ending rule first",
-   "12 pages | R ring by e rule tall variant cut",
    "6 pages | R ring by e rule tall"
   ],
   "r_views_no_longer_gated": [
@@ -2075,6 +2074,27 @@
    },
    {
     "axis": {
+     "family": "R",
+     "rule": "tall",
+     "symbol": "",
+     "segment": "",
+     "streams": 1,
+     "keys": "shared",
+     "view": "",
+     "anchors": "",
+     "part": "e",
+     "quarter": "",
+     "phases": 1,
+     "variant": "cut"
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ]
+   },
+   {
+    "axis": {
      "family": "P",
      "rule": "tall",
      "symbol": "",
@@ -2388,7 +2408,7 @@
    "scripts/box/control/dealt_values.py": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
    "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1",
    "workbench/b0/2026-12-07_spoj/spoj_more.py": "81878f9641f7ac93a7d3c6f0c59a358c3f1e825676268ad16d84f5fd1d99684a",
-   "workbench/b0/2026-12-07_spoj/spoj_more_run.py": "4f1f890e5a4c7d0ee5e7427e2ea64d0f3cbe9deb9ecead4567ca974b7c970c0b"
+   "workbench/b0/2026-12-07_spoj/spoj_more_run.py": "e4620b25320bd1ea4f5bd32d1c5422b276bc45e6966838c44adff3779f53e98c"
   },
   "sources": {
    "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
@@ -2399,6 +2419,6 @@
    "files": 22,
    "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
   },
-  "time_utc": "2026-12-08T01:38:22+00:00"
+  "time_utc": "2026-12-08T01:38:38+00:00"
  }
 }

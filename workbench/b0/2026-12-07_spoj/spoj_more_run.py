@@ -245,7 +245,7 @@ def register(note: str) -> None:
                 continue
 
             every = all(name in passed for name in names)
-            ran = axis.family == "R" and (pages, axis.part, axis.rule) in already
+            ran = axis.family == "R" and not axis.variant and (pages, axis.part, axis.rule) in already
             if every and ran:
                 ring_again.append(f"{pages} pages | {axis}")
             elif every:
