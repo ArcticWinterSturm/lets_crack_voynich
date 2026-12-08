@@ -1,0 +1,223 @@
+== b row cut: o section, dial drawn, mode slack: every spoke that writes the word ==
+word | place, sign of the row, quarter | what the spoke lies on in rings 1, 3, 4 | piece<item + piece<item | how
+
+==== A. every stretch at its own best turn ====
+
+-- f57r.1-5: turn 8 (dial on f q1, 40.7 deg) --
+  f57r.3
+    qokeeody     [-] has o
+    cheooky      [-] 
+    qokeody      [-] has o
+    sheey        [-] 
+    okeody       [-] has o
+    cheody       [-] has o
+    cheeody      [-] has o
+    cheekeody    [-] has o
+  f57r.4
+    dchos        [-] 
+    cheocthy     [-] 
+    cheody       [-] has o
+    qoteeody     [-] has o
+    octhody      [-] 
+    okeeody      [-] has o
+    chteody      [-] has o
+    cheody       [-] has o
+    s            [-] 
+  f57r.5
+    qokcho       [-] 
+    daiin        @35      l q3 | r1:dkals r3:- r4:o                   | d<dkals + aiin<chedaiin r3             | o kept 
+    cheeodam     [-] 
+
+-- f57r.6-11: turn 7 (dial on m q1, 35.7 deg) --
+  f57r.6
+    tcheodal     [-] 
+    okam         [-] 
+    chckhey      [-] 
+    okchdy       [-] 
+    doctho       [-] 
+    opchey       [-] 
+    dy           @33  @172; q2 | r1:- r3:- r4:-                       | d<dshdy + y<y r3                       | o kept 
+    dy           @33  @172; q2 | r1:- r3:- r4:-                       | d<dkals + y<y r3                       | o kept 
+    dy           @34      o q3 | r1:dkals r3:- r4:o                   | d<dkals + y<y r3                       | o kept 
+    dy           @42      p q3 | r1:- r3:chety r4:-                   | d<dal + y<chety r3                     | o kept 
+    dy           @62      s q4 | r1:dydas r3:- r4:sheky               | d<dydas + y<sheky r4                   | o kept 
+    dy           @63  @170; q4 | r1:dydas r3:daiin r4:sheky           | d<dydas + y<sheky r4                   | o kept 
+    kedaiin      [-] 
+    oforam       [-] 
+
+-- f66r.50-51 rary: turn 2 (dial on d q1, 9.8 deg) --
+  f66r.50
+    pdaiin       [-] 
+    oteedy       [-] no o
+    opchedy      [-] no o
+    chap         [-] 
+    chefchy      [-] 
+    shddy        [-] 
+    ypches       [-] 
+    cholpchd     [-] 
+    okedals      [-] 
+  f66r.51
+    sair         [-] 
+    shekey       [-] 
+    qokeedar     [-] 
+    okal         [-] 
+    okedy        [-] no o
+    qokeedy      [-] no o
+    qokal        @54      r q4 | r1:qokar r3:- r4:otodal              | qok<qokar + al<dal r3                  | o kept 
+    okedy        [-] no o
+    qokshd       [-] 
+
+-- f66r.52-53 sals: turn 0 (dial on o q1, 0.0 deg) --
+  f66r.52
+    ykshedy      [-] no o
+    chady        [-] 
+    cthdy        [-] 
+    qokees       [-] 
+    cheeo        [-] 
+    okchody      [-] 
+    chekeey      [-] 
+    chedy        [-] no o
+    chckhy       [-] 
+  f66r.53
+    shdy         @60 @169;v q4 | r1:shkeal r3:aiin r4:oteeody         | sh<shkeal + dy<oteeody r4              | o kept 
+    qotedy       [-] no o
+    chdy         [-] 
+    chedy        [-] no o
+    qotedal      [-] 
+    chcpheor     [-] 
+    ykady        [-] 
+    dar          @49      e q3 | r1:- r3:kedar r4:otodal              | d<daram + ar<kedar r3                  | o kept 
+    qotey        [-] 
+    kolar        [-] 
+
+-- f66r.54-56 qor: turn 65 (dial on y q4, 341.6 deg) --
+  f66r.54
+    qokeeody     @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o kept has o
+    qokeody      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eody<oteeody r4            | o kept has o
+    qokeody      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eody<oteeody r4            | o kept has o
+    qokar        [-] 
+    sheky        [-] 
+    qokeeody     @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o kept has o
+    okedy        [-] no o
+    kodary       [-] 
+  f66r.55
+    ykeeody      [-] has o
+    choekeey     [-] 
+    okeody       [-] has o
+    chekeody     [-] has o
+    qokeey       [-] 
+    dyky         [-] 
+    chctho       [-] 
+    rotaiin      [-] 
+
+==== B. every stretch at the turn that writes qokeody (65) ====
+
+-- f57r.1-5: turn 65 (dial on y q4, 341.6 deg) --
+  f57r.3
+    qokeeody     @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o kept has o
+    cheooky      [-] 
+    qokeody      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eody<oteeody r4            | o kept has o
+    sheey        [-] 
+    okeody       [-] has o
+    cheody       [-] has o
+    cheeody      [-] has o
+    cheekeody    [-] has o
+  f57r.4
+    dchos        [-] 
+    cheocthy     [-] 
+    cheody       [-] has o
+    qoteeody     [-] has o
+    octhody      [-] 
+    okeeody      [-] has o
+    chteody      [-] has o
+    cheody       [-] has o
+    s            [-] 
+  f57r.5
+    qokcho       [-] 
+    daiin        @25      f q2 | r1:ddal r3:chedaiin r4:-             | d<ddal + aiin<chedaiin r3              | o kept 
+    cheeodam     [-] 
+
+-- f57r.6-11: turn 65 (dial on y q4, 341.6 deg) --
+  f57r.6
+    tcheodal     [-] 
+    okam         [-] 
+    chckhey      [-] 
+    okchdy       [-] 
+    doctho       [-] 
+    opchey       [-] 
+    dy           @24      m q2 | r1:ddal r3:y r4:o                    | d<ddal + y<y r3                        | o kept 
+    dy           @30  @171; q2 | r1:otey r3:chety r4:-                | d<daiir + y<chety r3                   | o kept 
+    dy           @31      y q2 | r1:- r3:chety r4:s                   | d<dshdy + y<chety r3                   | o kept 
+    dy           @33  @172; q2 | r1:- r3:x r4:-                       | d<dshdy + y<y r4                       | o kept 
+    dy           @33  @172; q2 | r1:- r3:x r4:-                       | d<dkals + y<y r4                       | o kept 
+    dy           @34      o q3 | r1:dkals r3:deeodal r4:-             | d<dkals + y<y r4                       | o kept 
+    dy           @51      o q4 | r1:- r3:- r4:sheky                   | d<daram + y<sheky r4                   | o kept 
+    dy           @58      m q4 | r1:d r3:- r4:oteeody                 | d<d + y<oteeody r4                     | o kept 
+    kedaiin      [-] 
+    oforam       [-] 
+
+-- f66r.50-51 rary: turn 65 (dial on y q4, 341.6 deg) --
+  f66r.50
+    pdaiin       [-] 
+    oteedy       [-] no o
+    opchedy      [-] no o
+    chap         [-] 
+    chefchy      [-] 
+    shddy        [-] 
+    ypches       [-] 
+    cholpchd     [-] 
+    okedals      [-] 
+  f66r.51
+    sair         [-] 
+    shekey       [-] 
+    qokeedar     [-] 
+    okal         [-] 
+    okedy        [-] no o
+    qokeedy      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o out no o
+    qokal        [-] 
+    okedy        [-] no o
+    qokshd       [-] 
+
+-- f66r.52-53 sals: turn 65 (dial on y q4, 341.6 deg) --
+  f66r.52
+    ykshedy      [-] no o
+    chady        [-] 
+    cthdy        [-] 
+    qokees       [-] 
+    cheeo        [-] 
+    okchody      [-] 
+    chekeey      [-] 
+    chedy        [-] no o
+    chckhy       [-] 
+  f66r.53
+    shdy         [-] 
+    qotedy       [-] no o
+    chdy         [-] 
+    chedy        [-] no o
+    qotedal      [-] 
+    chcpheor     [-] 
+    ykady        [-] 
+    dar          @14      y q1 | r1:- r3:- r4:k                       | d<defo + ar<dkedar r3                  | o kept 
+    dar          @15      e q1 | r1:- r3:dkedar r4:x                  | d<defo + ar<dkedar r3                  | o kept 
+    qotey        [-] 
+    kolar        [-] 
+
+-- f66r.54-56 qor: turn 65 (dial on y q4, 341.6 deg) --
+  f66r.54
+    qokeeody     @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o kept has o
+    qokeody      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eody<oteeody r4            | o kept has o
+    qokeody      @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eody<oteeody r4            | o kept has o
+    qokar        [-] 
+    sheky        [-] 
+    qokeeody     @54      r q4 | r1:qokar r3:daiin r4:oteeody         | qok<qokar + eeody<oteeody r4           | o kept has o
+    okedy        [-] no o
+    kodary       [-] 
+  f66r.55
+    ykeeody      [-] has o
+    choekeey     [-] 
+    okeody       [-] has o
+    chekeody     [-] has o
+    qokeey       [-] 
+    dyky         [-] 
+    chctho       [-] 
+    rotaiin      [-] 

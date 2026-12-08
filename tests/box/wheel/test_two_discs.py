@@ -50,19 +50,69 @@ def test_a_piece_is_cut_by_the_count_on_the_row_or_by_the_sign_under_the_spoke()
         lying.piece("middle")
 
 
-def test_one_standing_writes_the_line_of_f66r_that_one_position_of_the_wheel_spells(drawn):
-    """I290: qok of qokar (ring 1) and eeody / eody of oteeody (ring 4) over the d and r of the fourth quarter."""
-    wanted = {"qokeeody", "qokeody"}
-    found = collections.defaultdict(set)
-    for turn in range(two_discs.PLACES):
-        standing = drawn.standing(turn)
-        for shape in (two_discs.Shape("head.without", "tail.with", 4), two_discs.Shape("head.row", "tail.row", 4)):
-            for word in wanted & standing.table(shape).vocabulary():
-                found[word].add((turn, standing.table(shape).places(word)))
+def written_at_turns(drawn, shape, word, dial="drawn", turns=range(58, two_discs.PLACES), **wide):
+    """(turn, places...) of every turn given whose table writes the word."""
+    found = []
+    for turn in turns:
+        places = drawn.standing(turn, dial, **wide).table(shape).places(word)
+        if places:
+            found.append((turn, *places))
+    return found
 
-    assert set(found) == wanted
-    assert all(place in (53, 54) for hits in found.values() for _, places in hits for place in places)
-    assert all(61 <= turn <= 66 for hits in found.values() for turn, _ in hits)
+
+def test_the_two_words_of_f66r_54_per_shape_and_per_width_of_the_spoke(drawn):
+    """
+    I290: qok of qokar (ring 1) and eeody / eody of oteeody (ring 4) over the d and r of the fourth quarter. No
+    shape writes both words from spokes alone; the cut by the sign under the spoke never writes qokeeody.
+    """
+    by_row = two_discs.Shape("head.row", "tail.row")
+    by_sign = two_discs.Shape("head.without", "tail.with")
+
+    assert written_at_turns(drawn, by_row, "qokeeody") == [(65, 54)]
+    assert written_at_turns(drawn, by_row, "qokeody") == []
+    assert written_at_turns(drawn, by_sign, "qokeody") == [(63, 53)]
+    for dial in two_discs.DIALS:
+        assert written_at_turns(drawn, by_sign, "qokeeody", dial, turns=range(two_discs.PLACES)) == []
+    assert written_at_turns(drawn, by_row, "qokeody", slack=0.5) == [(65, 54)], "one spoke, half a place of slack"
+    assert written_at_turns(drawn, by_row, "qokeody", slack=0.5, nest="outer") == []
+    assert written_at_turns(drawn, by_sign, "qokeeody", "v3", slack=0.5) == [(61, 53, 54)]
+    assert (65, 55) in written_at_turns(drawn, by_row, "qokeody", reach=1), "the nest of 7 Dec: qok of a neighbour"
+    assert written_at_turns(drawn, by_row, "qokeody", reach=1, count="edge") == []
+
+
+def test_a_neighbour_of_the_nest_counts_the_row_over_itself_or_one_sign(drawn):
+    by_item = {"".join(lying.signs): lying for lying in drawn.standing(0, reach=1).outer[50]}
+    by_edge = {"".join(lying.signs): lying for lying in drawn.standing(0, reach=1, count="edge").outer[50]}
+
+    assert by_item["qokar"].off == 1 and (by_item["qokar"].row_before, by_item["qokar"].row_after) == (0, 3)
+    assert (by_item["qokar"].piece("head.row"), by_item["qokar"].piece("tail.row")) == ("q", "kar")
+    assert (by_edge["qokar"].piece("head.row"), by_edge["qokar"].piece("tail.row")) == ("q", "r")
+    assert by_edge["daram"] == by_item["daram"], "the item on the spoke is counted as ever"
+    assert by_edge["qokar"].piece("tail.with") == "qokar", "the cut by the sign is not a count on the row"
+
+
+def test_the_nest_and_the_slack_can_be_on_one_part_of_the_wheel_only(drawn):
+    inner = drawn.standing(0, reach=1, nest="inner")
+    outer = drawn.standing(0, slack=0.5, nest="outer")
+
+    assert [lying.off for lying in inner.outer[53]] == [0] and [lying.off for lying in inner.inner[4][53]] == [-1, 1]
+    assert all(lying.on_spoke for ring in (3, 4) for found in outer.inner[ring] for lying in found)
+    assert any(not lying.on_spoke for found in outer.outer for lying in found)
+    with pytest.raises(ValueError):
+        drawn.standing(0, nest="middle")
+    with pytest.raises(ValueError):
+        drawn.standing(0, slack=0.75)
+
+
+def test_a_slid_spoke_meets_the_item_half_a_place_of_the_row_aside(drawn):
+    on, before, after = drawn.standing(0, slack=0.5).outer[54]
+
+    assert on.on_spoke and "".join(on.signs) == "qokar" and on.signs[on.under] == "r" and on.piece("head.row") == "qok"
+    assert before.slid == -0.5 and "".join(before.signs) == "qokar" and before.signs[before.under] == "a"
+    assert before.piece("head.row") == "qo" and not before.on_spoke
+    assert after.slid == 0.5 and "".join(after.signs) == "okal" and after.off == 0
+    assert drawn.standing(0).outer[54] == (on,)
+    assert drawn.standing(0, slack=0.5).on_spoke(54)[1] == on
 
 
 def test_the_table_writes_and_reads_back_the_same_letter(drawn):
@@ -132,3 +182,67 @@ def test_the_shapes_are_all_different_and_none_copies_nothing():
         two_discs.Shape("none", "none")
     with pytest.raises(ValueError):
         two_discs.Shape("whole", "whole", 2)
+
+
+def test_a_skip_leaves_signs_of_the_piece_out_and_no_sign_outside_it():
+    lying = two_discs.Lying(
+        4, 32, ("o", "t", "e", "e", "o", "d", "y"), under=4, row_before=5, row_after=4, beaked=(1, 5)
+    )
+
+    assert lying.piece("tail.row") == "eody"
+    assert lying.piece("tail.row", "o") == "edy" and lying.piece("whole", "o") == "teedy"
+    assert lying.piece("tail.row", "first") == "ody" and lying.piece("tail.row", "under") == "edy"
+    assert lying.piece("tail.row", "beak") == "eoy", "the t under the other beak is not in the piece"
+    assert lying.piece("tail.row", "row", "d") == "eoy" and lying.piece("tail.row", "row", "k") == "eody"
+    assert lying.left_out("head.row", "under", "") == {4} and lying.left_out("head.without", "under", "") == set()
+    assert two_discs.Lying(4, 0, ("o",), 0, 1, 1).piece("whole", "o") is None, "nothing left is no piece"
+    with pytest.raises(ValueError):
+        lying.piece("tail.row", "last")
+    with pytest.raises(ValueError):
+        two_discs.Skip("o", "on2")
+
+
+def test_the_standing_that_writes_qokeody_writes_qokedy_with_the_o_left_out(drawn):
+    """Turn 65, the spoke of v of the fourth quarter: qok of qokar beside it, eody of oteeody; ring 3 has a gap there."""
+    standing = drawn.standing(65, reach=1)
+    shape = two_discs.Shape("head.row", "tail.row")
+
+    assert standing.on_spoke(55)[3] is None and "".join(standing.on_spoke(55)[4].signs) == "oteeody"
+    assert "qokeody" in standing.words_at(55, shape) and "qokedy" not in standing.words_at(55, shape)
+    left_out = standing.words_at(55, shape, two_discs.Skip("o"))
+    assert "qokedy" in left_out and "qokeody" not in left_out
+    assert "qokeedy" in standing.words_at(54, shape, two_discs.Skip("o"))
+    assert "qokedy" in standing.words_at(55, shape, two_discs.Skip("o", "off3"))
+    assert standing.words_at(55, shape, two_discs.Skip("o", "on3")) == standing.words_at(55, shape)
+    assert standing.words_at(55, shape, two_discs.Skip("o", "on4")) == left_out
+    assert standing.table(shape, two_discs.Skip("o")).places("qokedy") == (55,)
+    assert len(two_discs.skips()) == len(set(two_discs.skips())) == 35
+
+
+def test_a_sign_lies_under_the_beak_of_another_ring_as_the_discs_stand(drawn):
+    standing = drawn.standing(0)
+
+    assert standing.on_spoke(4)[4].signs == ("m",) and standing.on_spoke(4)[4].beaked == (0,), "under v of the row"
+    assert (
+        standing.on_spoke(0)[1].signs == ("v",) and standing.on_spoke(0)[1].beaked == ()
+    ), "its own v is no beak over it"
+    turned = drawn.standing(65).on_spoke(54)[4]
+    assert "".join(turned.signs) == "oteeody" and turned.beaked == (1,), "v of the row, quarter 4, over its t"
+
+
+def test_the_nulls_that_move_the_one_item_of_seven_signs():
+    drawn = two_discs.Discs.drawn()
+    place = drawn.items(4).index(tuple("oteeody"))
+
+    assert all(two_discs.Discs.dealt(seed).items(4).index(tuple("oteeody")) == place for seed in range(6))
+    free = [two_discs.Discs.dealt(seed, matched=False) for seed in range(6)]
+    assert any(wheel.items(4).index(tuple("oteeody")) != place for wheel in free)
+    assert all(collections.Counter(wheel.items(4)) == collections.Counter(drawn.items(4)) for wheel in free)
+    matched = two_discs.Discs.dealt(3)
+    slipped = two_discs.Discs.dealt(3, slip=True)
+    assert slipped.items(4) == matched.items(4) and slipped.items(3) == matched.items(3)
+    assert slipped.atoms[3] == matched.atoms[3] and slipped.atoms[1] == matched.atoms[1]
+    by = (slipped.atoms[4][place][0].start - matched.atoms[4][place][0].start) % 360
+    assert 0 < by < 360 and slipped.dial_angle("v4") == pytest.approx((matched.dial_angle("v4") + by) % 360)
+    width = [(span[-1].end - span[0].start) % 360 for span in slipped.atoms[4]]
+    assert width == pytest.approx([(span[-1].end - span[0].start) % 360 for span in matched.atoms[4]])

@@ -1,0 +1,35 @@
+== b row cut: o always, dial drawn, mode slack: tokens on -edy written by the best turn of their stretch ==
+
+-- tutorial: 56 tokens on -edy; turns the stretches take (turn x stretches): 6x5, 0x4, 2x2, 21x2, 7x1, 42x1, 8x1, 9x1
+word         in text  drawn | matched mean of 5 | slip mean of 5
+shedy              8      7 |      5.6 |      5.0
+sheedy             4      0 |      1.0 |      1.4
+okedy              4      0 |      3.0 |      3.2
+all on -edy       56      7 |     10.0 |     10.2
+
+-- hand 2: 1071 tokens on -edy; turns the stretches take (turn x stretches): 65x16, 30x10, 2x9, 6x5, 51x3, 16x2, 17x2, 10x2
+word         in text  drawn | matched mean of 5 | slip mean of 5
+shedy            148     89 |    115.8 |    121.2
+qokeedy          103     57 |      0.0 |      0.0
+qokedy           103     64 |      0.0 |      0.0
+sheedy            29      0 |      8.0 |      5.4
+okeedy            24      0 |      2.4 |      4.8
+okedy             20      0 |      5.0 |      5.2
+kedy              13      1 |      1.2 |      2.0
+pchedy            11      2 |      0.0 |      0.0
+dedy               2      0 |      1.0 |      0.8
+oeedy              1      1 |      0.2 |      0.2
+all on -edy     1071    214 |    134.0 |    140.4
+
+-- hand 3: 828 tokens on -edy; turns the stretches take (turn x stretches): 2x19, 6x19, 65x14, 10x13, 17x11, 23x10, 44x8, 16x6
+word         in text  drawn | matched mean of 5 | slip mean of 5
+qokeedy           80     43 |      0.0 |      0.0
+shedy             72     54 |     42.4 |     42.4
+qokedy            40     20 |      0.0 |      0.0
+otedy             38      0 |      2.2 |      0.6
+okeedy            24      0 |      5.6 |      7.2
+okedy             22      0 |      9.2 |     13.2
+sheedy            10      0 |      3.0 |      2.6
+kedy               5      1 |      0.6 |      0.6
+oedy               1      1 |      0.4 |      0.8
+all on -edy      828    119 |     64.8 |     68.4
