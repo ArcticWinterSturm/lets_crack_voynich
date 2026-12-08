@@ -1,0 +1,25 @@
+== hand 2 12 pages | A split head_p2 order 21 cut | latin | manuscript | search 1
+   unread 0.061, not decomposed 0.000, order +0.029
+
+f75v.1 (held-out page):
+   pchedar        chedar | --                        -> i g
+   opchedy        pch | oedy                         -> m a
+   qokedy         k | qoedy                          -> n i
+   opchedy        pch | oedy                         -> m a
+   qopdy          p | qody                           -> b n
+   dain           d | -ain                           -> o r
+   chetas         chetas | --                        -> i ?
+   chcphhy        chcph | -ey                        -> e t
+   qotam          tam | qo-                          -> c c
+   read: igmanimabnori?etcc
+
+f75v.2: no such line in the text
+
+-- held-out pages, the manuscript, as the solver writes them (400 letters):
+   igmanimabnori?etccitatlisuinusoratipati?i?aloieslii?i?umseubapbecuininamasumilmenesucuusaimiusitaculitusmetinieminesinesiuideiaruicuitanr?escuoramtiumuemeuei?inatninituitustia?b?ininoneri?tucuusliaeatinu?ala?liidicumi?eic?inispiliatirocaluti?cuiti?igeeriessuaturuie?orinemcuemcuicescuinipu?liininininemesicinemliibinumliemi?ineminemtiinesilici?icidemellidii?ririicaseppineuresiuarini?inatliinusinusin
+
+-- held-out pages, the plant of the same axis (letters back 0.94):
+   tetalibinecnonpisupiomnesmeri?nitatepisopiepreditiutaristotilesuuicennaptomeusetomnesuliiferaciterpis?ntessettameniuueriiudicutoresdidunturmatematiciumatesimediaproductacu?etiaeraspiracionemscribiturecmatesisestdo?trinalatineueldiscillinasicutcassiodorusdicetinli?ridisci?nciusse?ularibusete?matematicuntinetcuatuorscienciasscilicetleometriamarismetricammusicumastriliamisu?cuagstrilia?strinomiaiudic
+
+-- held-out pages, the manuscript under the null `halves`, its first draw:
+   ifiiceticnfmo?ituusuipeeriscinumarefire?i?ireeonuer?i?inuatiureofiscidiresanuliacatisostueeecsusitamusinuacemettusitudituoidieumeeuisside?mtaismoleemtuauacau?isireetetimuituem?e?flididotu?iimistueraemaci?uba?aermisinu?iea?slicienerrepilaremu?iissi?iriouemnuispemueu?atosinaisnaissituisdigi?uercisisidinatasidinaeruilinuernu?idinudinuemsitagisi?itifinabueren?iemelsitenuerattutuuimesi?idireerditusitus
