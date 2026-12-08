@@ -1,0 +1,375 @@
+
+==== the composition, window on the spoke of qokar, free order ====
+     width 1 | first line in | bench none | order free | third window | anchor 54
+
+f57r.3 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 4 of 8
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    cheooky                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    sheey                        C | -      | not here; outer at turns 61,62,64; outer without o at turns 61,62,64
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    cheeody                      C | window | ch + eeody<oteeody r4
+    cheekeody                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.4 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 3 of 9
+    dchos                        A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheocthy (read cheoy)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    qoteeody                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    octhody (read oody)          A | outer  | o<okal + ody<oteeody r4 on v q4 (+1 more ways)
+    okeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chteody                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    s                            A | -      | not here; window at turns 11,16,23,27,28,38..; window without o at turns 11,16,23,27,28,38..
+f57r.5 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 1 of 3
+    qokcho                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    daiin                        A | outer  | d<ddal + aiin<chedaiin r3 on f q2
+    cheeodam                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.6 | stretch f57r.6-11 | turn 65 (dial on y q4), o left out | window shows daiin oteeody | written 1 of 9 | FIRST LINE of its paragraph
+    tcheodal                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okam                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chckhey (read chey)          C | -      | not here; window at turns 47,48,49,50,51,52; window without o at turns 47,48,49,50,51,52
+    okchdy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    doctho (read doo)            A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | outer  | d<d + y<oteeody r4 on m q4 (+7 more ways)
+    kedaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oforam                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f66r.50 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows otodal | written 1 of 10 | FIRST LINE of its paragraph
+    pdaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oteedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chap                         C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chefchy                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shddy                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ypches                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chol                         C | -      | not here; window at turns 34,35,36
+    pchd                         T | outer  | pch<pchchy + d<d r4 on v q3
+    okedals                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.51 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows otodal | written 1 of 9
+    sair                         A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shekey                       C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedar                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okal                         T | -      | not here; outer at turns 14,23,25,26,27,35..; outer without o at turns 14,23,25,26,27,35..
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedy                      T | -      | not here; outer without o at turns 65
+    qokal                        T | outer  | qok<qokar + al<dal r3 on r q4
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokshd                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.52 | stretch f66r.52-53 sals | turn 62 (dial on s q4), o left out | window shows oteeody | written 3 of 9
+    ykshedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chady                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cthdy (read dy)              A | outer  | d<daiir + y<chety r3 on @170; q2 (+4 more ways)
+    qokees                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheeo                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okchody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeey                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chedy                        C | window | ch + edy<oteeody r4
+    chckhy (read chy)            C | window | ch + y<oteeody r4
+f66r.53 | stretch f66r.52-53 sals | turn 62 (dial on s q4), o left out | window shows oteeody | written 5 of 11
+    shdy                         C | window | sh + dy<oteeody r4 (+1 more ways)
+    qotedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chdy                         C | window | ch + dy<oteeody r4 (+1 more ways)
+    chedy                        C | window | ch + edy<oteeody r4
+    qotedal                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chcpheor (read cheor)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ykady                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dar                          A | outer  | d<dal + ar<kedar r3 on p q3
+    qotey                        T | -      | not here; outer at turns 52; outer without o at turns 52
+    kol                          T | -      | not here; outer at turns 26,27,28,29
+    ar                           A | outer  | a<a + r<tchor r3 on x q3 (+1 more ways)
+f66r.54 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 4 of 8
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qokar                        T | -      | not here; outer at turns 3,4,8,32; outer without o at turns 3,4,8,32
+    sheky                        C | -      | not here; window at turns 0,67; window without o at turns 0,67; outer at turns 6,7,8,11,12,33..; outer without o at turns 6,7,8,11,12,33..
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    kodary                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.55 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 0 of 8
+    ykeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    choekeey                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeody                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dyky                         T | -      | not here; outer at turns 8,9; outer without o at turns 8,9
+    chctho (read cho)            C | -      | not here; window at turns 10,24,56,59
+    rotaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.56 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 0 of 3
+    dsheol                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheodaiin                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f88v.15 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 4 of 10 | FIRST LINE of its paragraph
+    koshol                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | outer  | d<d + y<oteeody r4 on m q4 (+7 more ways)
+    qotody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opykey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ol                           A | outer  | o<o + l<l r4 on @172; q1 (+12 more ways)
+    daiin                        A | outer  | d<ddal + aiin<chedaiin r3 on f q2
+    qoteody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    yfol                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    aiin                         A | window | (bare) + aiin<daiin r3
+    oraiin                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f88v.16 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 5 of 9
+    ysheod                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheo                         C | -      | not here; outer at turns 1,2,3,21,22,36..
+    sheody                       C | window | sh + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qoky                         T | -      | not here; outer at turns 0,14,16,21,22,24..; outer without o at turns 0,14,16,21,22,24..
+    chees                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    dal                          A | outer  | d<dkals + al<deeodal r3 on l q3 (+1 more ways)
+
+==== the same, the beats take turns (the better start of a line) ====
+     width 1 | first line in | bench none | order searched | third window | anchor 54
+
+f57r.3 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 3 of 8
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    cheooky                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    sheey                        C | -      | not here; outer at turns 61,62,64; outer without o at turns 61,62,64
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    cheeody                      C | -      | the window beat writes it, but it is the turn of the outer beat
+    cheekeody                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.4 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 2 of 9
+    dchos                        A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheocthy (read cheoy)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | -      | the window beat writes it, but it is the turn of the outer beat
+    qoteeody                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    octhody (read oody)          A | outer  | o<okal + ody<oteeody r4 on v q4 (+1 more ways)
+    okeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chteody                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    s                            A | -      | not here; window at turns 11,16,23,27,28,38..; window without o at turns 11,16,23,27,28,38..
+f57r.5 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 1 of 3
+    qokcho                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    daiin                        A | window | (bare) + daiin<daiin r3
+    cheeodam                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.6 | stretch f57r.6-11 | turn 65 (dial on y q4), o left out | window shows daiin oteeody | written 1 of 9 | FIRST LINE of its paragraph
+    tcheodal                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okam                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chckhey (read chey)          C | -      | not here; window at turns 47,48,49,50,51,52; window without o at turns 47,48,49,50,51,52
+    okchdy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    doctho (read doo)            A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | outer  | d<d + y<oteeody r4 on m q4 (+7 more ways)
+    kedaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oforam                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f66r.50 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows otodal | written 1 of 10 | FIRST LINE of its paragraph
+    pdaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oteedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chap                         C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chefchy                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shddy                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ypches                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chol                         C | -      | not here; window at turns 34,35,36
+    pchd                         T | outer  | pch<pchchy + d<d r4 on v q3
+    okedals                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.51 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows otodal | written 1 of 9
+    sair                         A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shekey                       C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedar                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okal                         T | -      | not here; outer at turns 14,23,25,26,27,35..; outer without o at turns 14,23,25,26,27,35..
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedy                      T | -      | not here; outer without o at turns 65
+    qokal                        T | outer  | qok<qokar + al<dal r3 on r q4
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokshd                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.52 | stretch f66r.52-53 sals | turn 62 (dial on s q4), o kept | window shows oteeody | written 2 of 9
+    ykshedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chady                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cthdy (read dy)              A | window | (bare) + dy<oteeody r4
+    qokees                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheeo                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okchody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeey                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chedy                        C | -      | not here; window without o at turns 62,63,64,65
+    chckhy (read chy)            C | window | ch + y<oteeody r4
+f66r.53 | stretch f66r.52-53 sals | turn 62 (dial on s q4), o kept | window shows oteeody | written 3 of 11
+    shdy                         C | window | sh + dy<oteeody r4
+    qotedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chdy                         C | window | ch + dy<oteeody r4
+    chedy                        C | -      | not here; window without o at turns 62,63,64,65
+    qotedal                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chcpheor (read cheor)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ykady                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dar                          A | outer  | d<dal + ar<kedar r3 on p q3
+    qotey                        T | -      | not here; outer at turns 52; outer without o at turns 52
+    kol                          T | -      | not here; outer at turns 26,27,28,29
+    ar                           A | -      | the outer beat writes it, but it is the turn of the window beat
+f66r.54 | stretch f66r.54-56 qor | turn 8 (dial on f q1), o kept | window shows tchor teodar | written 1 of 8
+    qokeeody                     T | -      | not here; outer at turns 65
+    qokeody                      T | -      | not here; outer at turns 65
+    qokeody                      T | -      | not here; outer at turns 65
+    qokar                        T | -      | the outer beat writes it, but it is the turn of the window beat
+    sheky                        C | outer  | sh<shkeal + eky<sheky r4 on t q4
+    qokeeody                     T | -      | not here; outer at turns 65
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    kodary                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.55 | stretch f66r.54-56 qor | turn 8 (dial on f q1), o kept | window shows tchor teodar | written 1 of 8
+    ykeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    choekeey                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeody                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dyky                         T | outer  | dy<dydas + ky<sheky r4 on @170; q4
+    chctho (read cho)            C | -      | not here; window at turns 10,24,56,59
+    rotaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.56 | stretch f66r.54-56 qor | turn 8 (dial on f q1), o kept | window shows tchor teodar | written 0 of 3
+    dsheol                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheodaiin                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f88v.15 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 3 of 10 | FIRST LINE of its paragraph
+    koshol                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | window | (bare) + dy<oteeody r4
+    qotody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opykey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ol                           A | outer  | o<o + l<l r4 on @172; q1 (+12 more ways)
+    daiin                        A | window | (bare) + daiin<daiin r3
+    qoteody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    yfol                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    aiin                         A | -      | the window beat writes it, but it is the turn of the outer beat
+    oraiin                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f88v.16 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 4 of 9
+    ysheod                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheo                         C | -      | not here; outer at turns 1,2,3,21,22,36..
+    sheody                       C | window | sh + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qoky                         T | -      | not here; outer at turns 0,14,16,21,22,24..; outer without o at turns 0,14,16,21,22,24..
+    chees                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    dal                          A | -      | the outer beat writes it, but it is the turn of the window beat
+
+==== the same, free order, window of 3 items and whole items of ring 1 ====
+     width 3 | first line in | bench none | order free | third window | anchor 54 | whole
+
+f57r.3 | stretch f57r.1-5 | turn 64 (dial on @171; q4), o kept | window shows daiin aiin sheky oteeody x | written 3 of 8
+    qokeeody                     T | -      | not here; outer at turns 65
+    cheooky                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeody                      T | -      | not here; outer at turns 65
+    sheey                        C | outer  | she<sher + ey<otey r3 on e q4
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    cheeody                      C | window | ch + eeody<oteeody r4
+    cheekeody                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.4 | stretch f57r.1-5 | turn 64 (dial on @171; q4), o kept | window shows daiin aiin sheky oteeody x | written 4 of 9
+    dchos                        A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheocthy (read cheoy)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    qoteeody                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    octhody (read oody)          A | outer  | o<okal + ody<oteeody r4 on r q4
+    okeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chteody                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    s                            A | outer  | the whole item of ring 1
+f57r.5 | stretch f57r.1-5 | turn 64 (dial on @171; q4), o kept | window shows daiin aiin sheky oteeody x | written 1 of 3
+    qokcho                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    daiin                        A | window | (bare) + daiin<daiin r3
+    cheeodam                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f57r.6 | stretch f57r.6-11 | turn 63 (dial on @170; q4), o left out | window shows daiin aiin otal sheky oteeody x | written 1 of 9 | FIRST LINE of its paragraph
+    tcheodal                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okam                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chckhey (read chey)          C | -      | not here; window at turns 45,46,47,48,49,50..; window without o at turns 45,46,47,48,49,50..
+    okchdy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    doctho (read doo)            A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | outer  | d<daiir + y<chety r3 on @170; q2 (+4 more ways)
+    kedaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oforam                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f66r.50 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows kedar dal teodar otodal sheky | written 1 of 10 | FIRST LINE of its paragraph
+    pdaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    oteedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opchedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chap                         C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chefchy                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shddy                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ypches                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chol                         C | -      | not here; window at turns 31,32,33,34,35,36..
+    pchd                         T | outer  | pch<pchchy + d<d r4 on v q3
+    okedals                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.51 | stretch f66r.50-51 rary | turn 2 (dial on d q1), o kept | window shows kedar dal teodar otodal sheky | written 2 of 9
+    sair                         A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    shekey                       C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedar                     T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okal                         T | outer  | the whole item of ring 1
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeedy                      T | -      | not here; outer without o at turns 65
+    qokal                        T | outer  | qok<qokar + al<dal r3 on r q4
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokshd                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.52 | stretch f66r.52-53 sals | turn 0 (dial on o q1), o left out | window shows dal @172; otodal sheky oteeody | written 3 of 9
+    ykshedy                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chady                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cthdy (read dy)              A | outer  | d<daiir + y<y r4 on @171; q2 (+5 more ways)
+    qokees                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheeo                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okchody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeey                      C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chedy                        C | window | ch + edy<oteeody r4
+    chckhy (read chy)            C | window | ch + y<sheky r4 (+1 more ways)
+f66r.53 | stretch f66r.52-53 sals | turn 0 (dial on o q1), o left out | window shows dal @172; otodal sheky oteeody | written 5 of 11
+    shdy                         C | outer  | sh<shkeal + dy<oteeody r4 on @169;v q4
+    qotedy                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chdy                         C | window | ch + dy<oteeody r4 (+1 more ways)
+    chedy                        C | window | ch + edy<oteeody r4
+    qotedal                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chcpheor (read cheor)        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ykady                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dar                          A | outer  | d<daram + ar<kedar r3 on e q3
+    qotey                        T | -      | not here; outer at turns 52; outer without o at turns 52
+    kol                          T | -      | not here; outer at turns 26,27,28,29
+    ar                           A | outer  | the whole item of ring 1
+f66r.54 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows @172; daiin aiin sheky oteeody x | written 6 of 8
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qokar                        T | outer  | the whole item of ring 1
+    sheky                        C | window | (bare) + sheky<sheky r4 (+1 more ways)
+    qokeeody                     T | outer  | qok<qokar + eeody<oteeody r4 on r q4
+    okedy                        T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    kodary                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.55 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows @172; daiin aiin sheky oteeody x | written 0 of 8
+    ykeeody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    choekeey                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okeody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    chekeody                     C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    qokeey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dyky                         T | -      | not here; outer at turns 8,9; outer without o at turns 8,9
+    chctho (read cho)            C | -      | not here; window at turns 7,8,9,10,11,12..
+    rotaiin                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f66r.56 | stretch f66r.54-56 qor | turn 65 (dial on y q4), o kept | window shows @172; daiin aiin sheky oteeody x | written 0 of 3
+    dsheol                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    okaiin                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheodaiin                    C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+
+f88v.15 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows @172; daiin aiin sheky oteeody x | written 4 of 10 | FIRST LINE of its paragraph
+    koshol                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    dy                           A | outer  | d<d + y<oteeody r4 on m q4 (+7 more ways)
+    qotody                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    opykey                       T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    ol                           A | outer  | o<o + l<l r4 on @172; q1 (+12 more ways)
+    daiin                        A | outer  | d<ddal + aiin<chedaiin r3 on f q2
+    qoteody                      T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    yfol                         T | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    aiin                         A | window | (bare) + aiin<daiin r3 (+1 more ways)
+    oraiin                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+f88v.16 | stretch f88v.15-20 | turn 65 (dial on y q4), o kept | window shows @172; daiin aiin sheky oteeody x | written 5 of 9
+    ysheod                       A | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    sheo                         C | -      | not here; outer at turns 1,2,3,21,22,36..
+    sheody                       C | window | sh + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    qoky                         T | -      | not here; outer at turns 0,14,16,21,22,24..; outer without o at turns 0,14,16,21,22,24..
+    chees                        C | -      | in no table: no head of ring 1 with a piece under it and no tail of an inner item spell it
+    cheody                       C | window | ch + eody<oteeody r4
+    qokeody                      T | outer  | qok<qokar + eody<oteeody r4 on r q4
+    dal                          A | outer  | d<dkals + al<deeodal r3 on l q3 (+1 more ways)

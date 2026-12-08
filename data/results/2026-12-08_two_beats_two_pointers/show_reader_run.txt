@@ -1,0 +1,38 @@
+== f57r.1-5: 41 words, 6 with a bench; the first line counted ==
+   static: the most words one setting writes; step: the most a start turn and one step at every bench write
+   (68 turns by 68 steps by 2 settings of the skip searched on this one stretch, on every wheel alike)
+
+  anchor 54 width 1: static 12; with a step 12 (start turn 65, step 0), gain +0
+    the reader's pair, turn 4 and step 66: 8; the best start with step 66: 8
+    matched        static  10.5 (max 12, drawn above 16/20) | with a step  10.6 (max 12, above 16/20) | gain  +0.1 (max +1, above 0/20)
+    slip           static  10.3 (max 12, drawn above 17/20) | with a step  10.3 (max 12, above 17/20) | gain  +0.0 (max +0, above 0/20)
+    ring           static   8.2 (max 11, drawn above 20/20) | with a step   8.2 (max 11, above 20/20) | gain  +0.1 (max +1, above 0/20)
+    inner matched  static  12.6 (max 14, drawn above 1/20) | with a step  12.6 (max 14, above 1/20) | gain  +0.0 (max +0, above 0/20)
+    inner slip     static  11.6 (max 13, drawn above 10/20) | with a step  11.6 (max 13, above 10/20) | gain  +0.0 (max +0, above 0/20)
+    benches        static  12.0 (max 12, drawn above 0/20) | with a step  12.0 (max 12, above 0/20) | gain  +0.0 (max +0, above 0/20)
+
+  anchor 54 width 3 whole: static 16; with a step 16 (start turn 64, step 0), gain +0
+    the reader's pair, turn 4 and step 66: 14; the best start with step 66: 14
+    matched        static  15.2 (max 16, drawn above 12/20) | with a step  15.2 (max 17, above 12/20) | gain  +0.1 (max +1, above 0/20)
+    slip           static  14.9 (max 16, drawn above 14/20) | with a step  15.0 (max 16, above 14/20) | gain  +0.1 (max +1, above 0/20)
+    ring           static  13.4 (max 15, drawn above 20/20) | with a step  13.4 (max 15, above 20/20) | gain  +0.0 (max +0, above 0/20)
+    inner matched  static  16.8 (max 18, drawn above 0/20) | with a step  17.0 (max 18, above 0/20) | gain  +0.2 (max +1, above 0/20)
+    inner slip     static  15.8 (max 17, drawn above 7/20) | with a step  16.1 (max 17, above 5/20) | gain  +0.2 (max +1, above 0/20)
+    benches        static  16.0 (max 16, drawn above 0/20) | with a step  16.0 (max 16, above 0/20) | gain  +0.0 (max +0, above 0/20)
+
+  anchor 0 width 1: static 9; with a step 9 (start turn 8, step 0), gain +0
+    the reader's pair, turn 4 and step 66: 6; the best start with step 66: 7
+    matched        static  10.3 (max 13, drawn above 0/20) | with a step  10.3 (max 13, above 0/20) | gain  +0.0 (max +0, above 0/20)
+    slip           static  10.1 (max 12, drawn above 0/20) | with a step  10.1 (max 12, above 0/20) | gain  +0.0 (max +0, above 0/20)
+    ring           static   7.8 (max 10, drawn above 11/20) | with a step   8.0 (max 10, above 11/20) | gain  +0.2 (max +1, above 0/20)
+    inner matched  static   9.8 (max 11, drawn above 0/20) | with a step   9.8 (max 11, above 0/20) | gain  +0.0 (max +0, above 0/20)
+    inner slip     static   9.5 (max 12, drawn above 1/20) | with a step   9.5 (max 12, above 1/20) | gain  +0.0 (max +0, above 0/20)
+    benches        static   9.0 (max 9, drawn above 0/20) | with a step   9.2 (max 11, above 0/20) | gain  +0.2 (max +2, above 0/20)
+
+== f66r.54-56 (block qor): 19 words; turn 65, o kept ==
+  anchor 54 width 1: 4 of 19: qokeeody qokeody qokeody qokeeody | not written: qokar sheky okedy kodary ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin dsheol okaiin sheodaiin | the best setting writes 4
+      the best setting of `inner slip` wheels: mean 3.5, max 5
+  anchor 54 width 3 whole: 6 of 19: qokeeody qokeody qokeody qokar sheky qokeeody | not written: okedy kodary ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin dsheol okaiin sheodaiin | the best setting writes 6
+      the best setting of `inner slip` wheels: mean 5.1, max 7
+  anchor 0 width 1: 4 of 19: qokeeody qokeody qokeody qokeeody | not written: qokar sheky okedy kodary ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin dsheol okaiin sheodaiin | the best setting writes 4
+      the best setting of `inner slip` wheels: mean 3.5, max 5

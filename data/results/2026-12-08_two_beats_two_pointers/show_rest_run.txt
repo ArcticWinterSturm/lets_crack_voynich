@@ -1,0 +1,50 @@
+
+== the learning pages: words written by the step of the bench (one for the book; every stretch its best start) ==
+  learned anchor (anchor 48): 57 stretches with a bench, 3215 words, 172 of them with a bench
+    no step 1191; the best other steps: step 67: 1025, step 1: 1007, step 66: 992, step 34: 989, step 51: 987; step 66: 992; mean over the 67 steps 952.8, least 921
+  anchor 54 (anchor 54): 57 stretches with a bench, 3215 words, 172 of them with a bench
+    no step 1109; the best other steps: step 1: 997, step 67: 996, step 34: 982, step 66: 977, step 51: 971; step 66: 977; mean over the 67 steps 942.4, least 913
+  learned anchor, beats take turns (anchor 48): 57 stretches with a bench, 3215 words, 172 of them with a bench
+    no step 888; the best other steps: step 67: 780, step 1: 772, step 34: 757, step 66: 752, step 51: 751; step 66: 752; mean over the 67 steps 725.6, least 704
+
+== hand 2 (12 pages, l-words cut): a word on q- after a word on -y, pairs inside a line ==
+  pairs 4503; after -y: 2079; -y then q-: 855, expected by the shares 448.3 (ratio 1.91)
+  the word before                 pairs  then q-  share
+  class C (ch / sh), on -y          960      448  0.467
+  class C, not on -y                256       40  0.156
+  class T (tall sign), on -y        904      336  0.372
+  class T, not on -y                838       37  0.044
+  class A (neither), on -y          215       71  0.330
+  class A, not on -y               1330       39  0.029
+
+== the held-out pages, every stretch at its best setting: what the written words read back as ==
+  learned anchor, free order (anchor 48) | hand 2: 1934 words, written 796 (0.412)
+    outer  beat: writes 437, of them one symbol 165; 13 different symbols, 2.62 bits a word
+    window beat: writes 413, of them one symbol 362; 19 different symbols, 3.10 bits a word
+    written by both beats (which beat it was is not readable without the order): 54
+    the commonest cuts of the window: ch+3@r4 97, (bare)+3@r3 76, sh+3@r4 73, sh+2@r4 23, ch+6@r4 17
+  learned anchor, free order (anchor 48) | hand 3: 2180 words, written 642 (0.294)
+    outer  beat: writes 390, of them one symbol 204; 15 different symbols, 3.36 bits a word
+    window beat: writes 294, of them one symbol 265; 35 different symbols, 4.25 bits a word
+    written by both beats (which beat it was is not readable without the order): 42
+    the commonest cuts of the window: (bare)+3@r3 46, (bare)+2@r3 29, ch+3@r4 23, (bare)+1@r3 20, (bare)+0@r4 18
+  learned anchor, beats take turns (anchor 48) | hand 2: 1934 words, written 579 (0.299)
+    outer  beat: writes 344, of them one symbol 137; 14 different symbols, 2.80 bits a word
+    window beat: writes 305, of them one symbol 271; 23 different symbols, 3.34 bits a word
+    written by both beats (which beat it was is not readable without the order): 70
+    the commonest cuts of the window: ch+3@r4 68, sh+3@r4 51, (bare)+3@r3 42, (bare)+4@r3 24, sh+2@r4 20
+  learned anchor, beats take turns (anchor 48) | hand 3: 2180 words, written 495 (0.227)
+    outer  beat: writes 312, of them one symbol 147; 14 different symbols, 3.27 bits a word
+    window beat: writes 272, of them one symbol 252; 29 different symbols, 4.09 bits a word
+    written by both beats (which beat it was is not readable without the order): 89
+    the commonest cuts of the window: (bare)+3@r3 44, ch+3@r4 30, (bare)+2@r3 30, (bare)+4@r3 23, (bare)+0@r3 13
+  anchor 54, free order (anchor 54) | hand 2: 1934 words, written 737 (0.381)
+    outer  beat: writes 474, of them one symbol 214; 15 different symbols, 2.37 bits a word
+    window beat: writes 318, of them one symbol 282; 20 different symbols, 3.16 bits a word
+    written by both beats (which beat it was is not readable without the order): 55
+    the commonest cuts of the window: ch+3@r4 92, sh+3@r4 61, (bare)+0@r3 21, (bare)+4@r3 20, sh+2@r4 17
+  anchor 54, free order (anchor 54) | hand 3: 2180 words, written 634 (0.291)
+    outer  beat: writes 406, of them one symbol 212; 17 different symbols, 3.16 bits a word
+    window beat: writes 262, of them one symbol 242; 34 different symbols, 4.33 bits a word
+    written by both beats (which beat it was is not readable without the order): 34
+    the commonest cuts of the window: (bare)+0@r4 35, (bare)+5@r4 26, ch+3@r4 21, (bare)+0@r3 19, (bare)+1@r3 17

@@ -1,0 +1,9 @@
+== f57r.1-5 without the window beat: two_discs alone, a nest of 2 items each way, 4 shapes ==
+  static 14 of 41; with a step 16 (start turn 65, step 16), gain +2
+  the reader's pair, turn 4 and step 66: 12
+  written with the step: sheody dy sheody daiir chety ckhy sh kchey s odaiin shey sheey octhody okeeody s daiin
+    matched        static  14.3 (max 16, drawn above 2/20) | with a step  15.4 (max 16, above 12/20) | gain  +1.1 (max +2, above 17/20)
+    slip           static  14.2 (max 15, drawn above 3/20) | with a step  15.3 (max 16, above 12/20) | gain  +1.1 (max +2, above 15/20)
+    inner matched  static  14.8 (max 15, drawn above 0/20) | with a step  15.9 (max 17, above 3/20) | gain  +1.2 (max +2, above 13/20)
+    inner slip     static  14.6 (max 15, drawn above 0/20) | with a step  16.1 (max 17, above 4/20) | gain  +1.4 (max +2, above 10/20)
+    benches        static  14.0 (max 14, drawn above 0/20) | with a step  16.4 (max 18, above 0/20) | gain  +2.4 (max +4, above 0/20)
