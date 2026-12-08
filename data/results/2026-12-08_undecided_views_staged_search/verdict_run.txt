@@ -1,0 +1,103 @@
+registration 5ad3ebf4b4dcbc9b1dc1bfd1bd0e4a67ec62ab9495eff7de274512d7f1946854; 20 views; rule: C and E above all 20 draws of every null of the axis, in every unit of the view, under both seeds
+I428  | 12 pages | C ring by e rule first                            no
+        hand 2 seed 1: C -4.507 E 0.404 letters 2072 | line 19/8 | adjust 14/10 | r2_order 15/6 | matched 15/9 | READ False
+        hand 2 seed 2: C -4.515 E 0.393 letters 2072 | line 19/1 | adjust 17/6 | r2_order 15/3 | matched 13/6 | READ False
+        hand 3 seed 1: C -4.599 E 0.374 letters 2817 | line 19/3 | adjust 15/2 | r2_order 16/2 | matched 18/1 | READ False
+        hand 3 seed 2: C -4.646 E 0.424 letters 2817 | line 13/13 | adjust 11/18 | r2_order 18/15 | matched 14/16 | READ False
+I428  | 12 pages | C ring by e rule last                             no
+        hand 2 seed 1: C -4.522 E 0.452 letters 2070 | line 1/15 | adjust 0/9 | r2_order 1/16 | matched 0/9 | READ False
+        hand 2 seed 2: C -4.443 E 0.452 letters 2072 | line 9/12 | adjust 4/8 | r2_order 11/13 | matched 3/11 | READ False
+        hand 3 seed 1: C -4.672 E 0.457 letters 2816 | line 10/19 | adjust 13/16 | r2_order 14/18 | matched 6/17 | READ False
+        hand 3 seed 2: C -4.815 E 0.465 letters 2816 | line 2/18 | adjust 1/19 | r2_order 0/20 | matched 1/20 | READ False
+I428  | 12 pages | C ring by ending rule tall                        no
+        hand 2 seed 1: C -4.548 E 0.447 letters 2072 | line 19/19 | adjust 7/17 | r2_order 13/19 | matched 16/19 | READ False
+        hand 2 seed 2: C -4.551 E 0.362 letters 2072 | line 15/0 | adjust 4/0 | r2_order 12/0 | matched 11/0 | READ False
+        hand 3 seed 1: C -4.708 E 0.398 letters 2817 | line 15/10 | adjust 7/9 | r2_order 16/12 | matched 10/9 | READ False
+        hand 3 seed 2: C -4.707 E 0.420 letters 2817 | line 13/16 | adjust 9/13 | r2_order 14/15 | matched 11/16 | READ False
+I428  | 12 pages | C ring by prefix rule tall                        no
+        hand 2 seed 1: C -4.524 E 0.470 letters 2072 | line 19/20 | adjust 15/20 | r2_order 4/20 | matched 8/18 | READ False
+        hand 2 seed 2: C -4.400 E 0.353 letters 2072 | line 20/1 | adjust 18/0 | r2_order 15/0 | matched 19/1 | READ False
+        hand 3 seed 1: C -4.665 E 0.393 letters 2817 | line 14/8 | adjust 10/6 | r2_order 10/7 | matched 7/11 | READ False
+        hand 3 seed 2: C -4.681 E 0.394 letters 2817 | line 14/8 | adjust 7/5 | r2_order 6/7 | matched 8/7 | READ False
+I428  | 3 pages | C ring by e rule tall                              no
+        hand 2 seed 1: C -4.066 E 0.407 letters 324 | line 19/5 | adjust 16/3 | r2_order 19/6 | matched 20/3 | READ False
+        hand 2 seed 2: C -4.108 E 0.512 letters 324 | line 16/18 | adjust 14/19 | r2_order 20/19 | matched 20/19 | READ False
+        hand 3 seed 1: C -4.345 E 0.423 letters 454 | line 15/5 | adjust 16/6 | r2_order 13/9 | matched 13/6 | READ False
+        hand 3 seed 2: C -4.367 E 0.460 letters 454 | line 14/16 | adjust 8/15 | r2_order 10/13 | matched 14/12 | READ False
+I428  | 3 pages | C ring by ending rule tall                         no
+        hand 2 seed 1: C -4.165 E 0.417 letters 324 | line 18/4 | adjust 16/3 | r2_order 15/4 | matched 16/2 | READ False
+        hand 2 seed 2: C -4.185 E 0.463 letters 324 | line 18/11 | adjust 11/14 | r2_order 10/12 | matched 13/10 | READ False
+        hand 3 seed 1: C -4.352 E 0.399 letters 454 | line 15/1 | adjust 13/3 | r2_order 10/4 | matched 8/1 | READ False
+        hand 3 seed 2: C -4.270 E 0.474 letters 454 | line 20/14 | adjust 13/15 | r2_order 20/17 | matched 18/13 | READ False
+I428+ | 12 pages | A digits_e paragraph streams 2 keys shared rule last no
+        hand 2 seed 1: C -4.207 E 0.439 letters 1385 | line 11/4 | adjust 16/3 | r2_order 16/4 | READ False
+        hand 2 seed 2: C -4.274 E 0.417 letters 1385 | line 2/1 | adjust 7/0 | r2_order 12/1 | READ False
+        hand 3 seed 1: C -4.449 E 0.452 letters 2162 | line 14/13 | adjust 7/15 | r2_order 8/9 | READ False
+        hand 3 seed 2: C -4.461 E 0.453 letters 2162 | line 13/15 | adjust 9/13 | r2_order 4/10 | READ False
+I428+ | 12 pages | A length line streams 1 keys shared rule last     no
+        hand 2 seed 1: C -4.306 E 0.499 letters 1433 | line 19/20 | adjust 15/19 | r2_order 12/20 | READ False
+        hand 2 seed 2: C -4.241 E 0.406 letters 1433 | line 20/6 | adjust 18/2 | r2_order 15/1 | READ False
+        hand 3 seed 1: C -4.792 E 0.396 letters 2118 | line 3/11 | adjust 3/6 | r2_order 0/5 | READ False
+        hand 3 seed 2: C -4.634 E 0.419 letters 2118 | line 15/15 | adjust 16/11 | r2_order 15/14 | READ False
+I428+ | 12 pages | Q ring by e quarter by prefix rule tall           no
+        hand 2 seed 1: C -4.584 E 0.407 letters 2072 | line 18/15 | adjust 11/2 | r2_order 10/11 | matched 11/8 | READ False
+        hand 2 seed 2: C -4.607 E 0.443 letters 2072 | line 14/19 | adjust 8/17 | r2_order 1/19 | matched 8/15 | READ False
+        hand 3 seed 1: C -4.779 E 0.402 letters 2817 | line 6/12 | adjust 2/8 | r2_order 6/11 | matched 0/13 | READ False
+        hand 3 seed 2: C -4.798 E 0.331 letters 2817 | line 3/0 | adjust 4/0 | r2_order 6/0 | matched 2/0 | READ False
+I428+ | 12 pages | Q ring by ending quarter by e rule first          no
+        hand 2 seed 1: C -4.676 E 0.417 letters 2070 | line 9/15 | adjust 1/10 | r2_order 3/10 | matched 8/10 | READ False
+        hand 2 seed 2: C -4.463 E 0.438 letters 2072 | line 20/18 | adjust 20/16 | r2_order 20/16 | matched 20/17 | READ False
+        hand 3 seed 1: C -4.638 E 0.399 letters 2816 | line 15/7 | adjust 18/8 | r2_order 19/8 | matched 18/7 | READ False
+        hand 3 seed 2: C -4.799 E 0.440 letters 2817 | line 0/19 | adjust 2/19 | r2_order 3/19 | matched 4/19 | READ False
+I428+ | 12 pages | R ring by e rule last                             no
+        hand 2 seed 1: C -4.453 E 0.447 letters 2070 | line 11/16 | adjust 2/8 | r2_order 10/10 | matched 5/9 | READ False
+        hand 2 seed 2: C -4.443 E 0.452 letters 2072 | line 13/16 | adjust 4/9 | r2_order 12/13 | matched 7/15 | READ False
+        hand 3 seed 1: C -4.765 E 0.426 letters 2816 | line 5/15 | adjust 7/10 | r2_order 4/16 | matched 2/9 | READ False
+        hand 3 seed 2: C -4.672 E 0.421 letters 2816 | line 16/12 | adjust 13/13 | r2_order 12/12 | matched 8/11 | READ False
+I428+ | 12 pages | R ring by e rule tall                             no
+        hand 2 seed 1: C -4.649 E 0.402 letters 2072 | line 11/9 | adjust 1/3 | r2_order 3/7 | matched 4/6 | READ False
+        hand 2 seed 2: C -4.543 E 0.427 letters 2072 | line 20/17 | adjust 8/13 | r2_order 14/14 | matched 15/13 | READ False
+        hand 3 seed 1: C -4.792 E 0.393 letters 2817 | line 1/8 | adjust 0/8 | r2_order 2/9 | matched 1/4 | READ False
+        hand 3 seed 2: C -4.767 E 0.391 letters 2817 | line 1/5 | adjust 3/3 | r2_order 6/6 | matched 7/5 | READ False
+I428+ | 12 pages | R ring by ending rule last                        no
+        hand 2 seed 1: C -4.345 E 0.429 letters 2072 | line 11/5 | adjust 4/12 | r2_order 13/12 | matched 12/12 | READ False
+        hand 2 seed 2: C -4.382 E 0.418 letters 2072 | line 3/2 | adjust 1/6 | r2_order 6/10 | matched 4/14 | READ False
+        hand 3 seed 1: C -4.601 E 0.371 letters 2817 | line 6/4 | adjust 7/2 | r2_order 14/1 | matched 6/1 | READ False
+        hand 3 seed 2: C -4.727 E 0.368 letters 2817 | line 0/1 | adjust 0/0 | r2_order 0/1 | matched 0/0 | READ False
+I428+ | 12 pages | R ring by prefix rule first                       no
+        hand 2 seed 1: C -4.549 E 0.454 letters 2072 | line 14/19 | adjust 5/15 | r2_order 6/16 | matched 3/11 | READ False
+        hand 2 seed 2: C -4.526 E 0.411 letters 2072 | line 19/10 | adjust 11/5 | r2_order 8/11 | matched 7/6 | READ False
+        hand 3 seed 1: C -4.574 E 0.409 letters 2817 | line 18/10 | adjust 17/12 | r2_order 19/14 | matched 16/13 | READ False
+        hand 3 seed 2: C -4.702 E 0.431 letters 2817 | line 5/15 | adjust 4/17 | r2_order 4/16 | matched 4/17 | READ False
+I428+ | 12 pages | R ring by prefix rule last                        no
+        hand 2 seed 1: C -4.283 E 0.436 letters 2072 | line 20/3 | adjust 15/1 | r2_order 3/1 | matched 6/2 | READ False
+        hand 2 seed 2: C -4.168 E 0.477 letters 2069 | line 20/16 | adjust 20/5 | r2_order 20/11 | matched 20/5 | READ False
+        hand 3 seed 1: C -4.682 E 0.369 letters 2817 | line 8/3 | adjust 5/0 | r2_order 2/1 | matched 3/1 | READ False
+        hand 3 seed 2: C -4.513 E 0.415 letters 2817 | line 20/9 | adjust 19/1 | r2_order 19/10 | matched 18/5 | READ False
+I428+ | 12 pages | R ring by prefix rule tall                        no
+        hand 2 seed 1: C -4.392 E 0.376 letters 2072 | line 20/2 | adjust 19/0 | r2_order 19/4 | matched 18/2 | READ False
+        hand 2 seed 2: C -4.533 E 0.383 letters 2072 | line 18/3 | adjust 8/1 | r2_order 4/3 | matched 8/3 | READ False
+        hand 3 seed 1: C -4.630 E 0.453 letters 2817 | line 16/20 | adjust 14/20 | r2_order 17/20 | matched 17/19 | READ False
+        hand 3 seed 2: C -4.630 E 0.453 letters 2817 | line 19/19 | adjust 10/20 | r2_order 12/20 | matched 14/20 | READ False
+I428+ | 3 pages | A first line streams 2 keys shared rule tall       no
+        hand 2 seed 1: C -4.339 E 0.410 letters 266 | line 3/7 | adjust 5/7 | r2_order 4/6 | READ False
+        hand 2 seed 2: C -4.201 E 0.380 letters 266 | line 14/2 | adjust 13/0 | r2_order 15/1 | READ False
+        hand 3 seed 1: C -4.365 E 0.450 letters 387 | line 16/10 | adjust 17/16 | r2_order 17/14 | READ False
+        hand 3 seed 2: C -4.518 E 0.395 letters 387 | line 5/3 | adjust 1/2 | r2_order 7/2 | READ False
+I428+ | 3 pages | R ring by ending rule tall                         no
+        hand 2 seed 1: C -4.134 E 0.506 letters 324 | line 19/16 | adjust 20/17 | r2_order 16/19 | matched 16/16 | READ False
+        hand 2 seed 2: C -4.153 E 0.451 letters 324 | line 18/14 | adjust 13/8 | r2_order 14/11 | matched 11/10 | READ False
+        hand 3 seed 1: C -4.245 E 0.474 letters 454 | line 20/17 | adjust 17/18 | r2_order 18/16 | matched 15/11 | READ False
+        hand 3 seed 2: C -4.505 E 0.386 letters 454 | line 0/5 | adjust 1/1 | r2_order 0/1 | matched 1/4 | READ False
+I428+ | 6 pages | R ring by ending rule tall                         no
+        hand 2 seed 1: C -4.384 E 0.454 letters 1044 | line 20/18 | adjust 9/15 | r2_order 18/15 | matched 19/15 | READ False
+        hand 2 seed 2: C -4.424 E 0.437 letters 1044 | line 18/16 | adjust 14/13 | r2_order 17/14 | matched 16/16 | READ False
+        hand 3 seed 1: C -4.610 E 0.468 letters 1328 | line 12/20 | adjust 12/19 | r2_order 18/19 | matched 14/18 | READ False
+        hand 3 seed 2: C -4.638 E 0.347 letters 1330 | line 11/1 | adjust 7/0 | r2_order 14/0 | matched 15/1 | READ False
+I428+ | 6 pages | R ring by prefix rule tall                         no
+        hand 2 seed 1: C -4.519 E 0.409 letters 1045 | line 15/8 | adjust 2/5 | r2_order 2/4 | matched 2/3 | READ False
+        hand 2 seed 2: C -4.436 E 0.477 letters 1044 | line 20/19 | adjust 12/15 | r2_order 14/17 | matched 15/20 | READ False
+        hand 3 seed 1: C -4.673 E 0.391 letters 1330 | line 11/3 | adjust 12/6 | r2_order 9/7 | matched 6/7 | READ False
+        hand 3 seed 2: C -4.643 E 0.432 letters 1330 | line 10/18 | adjust 11/15 | r2_order 16/15 | matched 11/15 | READ False
+views that read: 0 of 20
+undecided (not unlocked, not run): 105

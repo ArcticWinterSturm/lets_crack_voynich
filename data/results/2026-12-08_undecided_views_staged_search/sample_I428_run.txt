@@ -1,0 +1,45 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+back = held-out letters read as planted; C, E = the battery on the held-out part; found / planted = bits per letter of the learning part (staged_common, Planted); as planted = learning words the found key reads as planted; consistent = learning words written as the letter of their class
+
+== I428 | hand 2 12 pages | B k3sum line anchors sum rule tall | latin | plant errors 0.0 seed 1 | stored back 0.112
+   old    seed 1 | back 0.112 | C -4.839 E 0.415 | found -10.118 planted -8.834 (-1.284) as planted 0.11 consistent 1.00 | letters 705 / 615 | 11 s
+   staged seed 1 | back 0.091 | C -4.793 E 0.376 | found -9.948 planted -8.834 (-1.114) as planted 0.07 consistent 1.00 | letters 705 / 615 | 11 s
+   staged seed 2 | back 0.089 | C -4.888 E 0.457 | found -9.982 planted -8.834 (-1.147) as planted 0.11 consistent 1.00 | letters 705 / 615 | 11 s
+   direct seed 1 | back 0.984 | C -3.346 E 0.776 | found -8.828 planted -8.834 (+0.007) as planted 0.99 consistent 1.00 | letters 705 / 615 | 25 s
+   direct seed 2 | back 0.984 | C -3.346 E 0.776 | found -8.828 planted -8.834 (+0.007) as planted 0.99 consistent 1.00 | letters 705 / 615 | 26 s
+
+== I428 | hand 3 12 pages | B k2s8 line anchors sum rule tall | latin | plant errors 0.0 seed 1 | stored back 0.138
+   old    seed 1 | back 0.138 | C -4.999 E 0.405 | found -10.890 planted -9.767 (-1.123) as planted 0.15 consistent 1.00 | letters 1320 / 1341 | 14 s
+   staged seed 1 | back 0.049 | C -4.968 E 0.446 | found -10.909 planted -9.767 (-1.142) as planted 0.07 consistent 1.00 | letters 1320 / 1341 | 13 s
+   staged seed 2 | back 0.133 | C -4.957 E 0.448 | found -10.950 planted -9.767 (-1.183) as planted 0.15 consistent 1.00 | letters 1320 / 1341 | 14 s
+   direct seed 1 | back 0.229 | C -4.985 E 0.476 | found -10.677 planted -9.767 (-0.910) as planted 0.25 consistent 1.00 | letters 1320 / 1341 | 35 s
+   direct seed 2 | back 0.072 | C -4.933 E 0.465 | found -10.723 planted -9.767 (-0.956) as planted 0.07 consistent 1.00 | letters 1320 / 1341 | 34 s
+
+== I428 | hand 3 6 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1 | stored back 0.258
+   old    seed 1 | back 0.258 | C -4.554 E 0.438 | found -8.800 planted -8.115 (-0.685) as planted 0.26 consistent 1.00 | letters 405 / 400 | 7 s
+   staged seed 1 | back 0.237 | C -4.689 E 0.455 | found -8.965 planted -8.115 (-0.851) as planted 0.22 consistent 1.00 | letters 405 / 400 | 8 s
+   staged seed 2 | back 0.145 | C -4.555 E 0.385 | found -8.750 planted -8.115 (-0.635) as planted 0.14 consistent 1.00 | letters 405 / 400 | 8 s
+   direct seed 1 | back 0.253 | C -4.321 E 0.440 | found -8.588 planted -8.115 (-0.473) as planted 0.24 consistent 1.00 | letters 405 / 400 | 12 s
+   direct seed 2 | back 0.188 | C -4.328 E 0.463 | found -8.684 planted -8.115 (-0.569) as planted 0.19 consistent 1.00 | letters 405 / 400 | 13 s
+
+== I428 | hand 3 12 pages | C ring by e rule first | latin | plant errors 0.0 seed 1 | stored back 0.537
+   old    seed 1 | back 0.537 | C -3.608 E 0.621 | found -11.615 planted -10.770 (-0.844) as planted 0.54 consistent 1.00 | letters 2772 / 2817 | 13 s
+   staged seed 1 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 49 s
+   staged seed 2 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 50 s
+   direct seed 1 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 49 s
+   direct seed 2 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 50 s
+
+== I428 | f57r+f66r 2 pages | C ring by e rule tall | latin | plant errors 0.0 seed 1 | stored back 0.276
+   old    seed 1 | back 0.276 | C -3.681 E 0.322 | found -8.198 planted -7.958 (-0.239) as planted 0.21 consistent 1.00 | letters 289 / 87 | 3 s
+   staged seed 1 | back 0.805 | C -3.638 E 0.460 | found -7.958 planted -7.958 (+0.000) as planted 1.00 consistent 1.00 | letters 289 / 87 | 8 s
+   staged seed 2 | back 1.000 | C -3.444 E 0.563 | found -7.958 planted -7.958 (+0.000) as planted 1.00 consistent 1.00 | letters 289 / 87 | 8 s
+   direct seed 1 | back 0.805 | C -3.638 E 0.460 | found -7.958 planted -7.958 (+0.000) as planted 1.00 consistent 1.00 | letters 289 / 87 | 8 s
+   direct seed 2 | back 1.000 | C -3.444 E 0.563 | found -7.958 planted -7.958 (+0.000) as planted 1.00 consistent 1.00 | letters 289 / 87 | 8 s
+
+== I428 | f57r+f66r 2 pages | B k2s4 line anchors first rule tall | latin | plant errors 0.0 seed 1 | stored back 0.049
+   old    seed 1 | back 0.049 | C -3.330 E 0.683 | found -6.722 planted -6.890 (+0.168) as planted 0.14 consistent 1.00 | letters 135 / 41 | 5 s
+   staged seed 1 | back 0.073 | C -3.263 E 0.634 | found -6.956 planted -6.890 (-0.065) as planted 0.18 consistent 1.00 | letters 135 / 41 | 5 s
+   staged seed 2 | back 0.073 | C -3.204 E 0.561 | found -6.843 planted -6.890 (+0.047) as planted 0.28 consistent 1.00 | letters 135 / 41 | 5 s
+   direct seed 1 | back 0.122 | C -3.553 E 0.561 | found -6.724 planted -6.890 (+0.166) as planted 0.15 consistent 1.00 | letters 135 / 41 | 7 s
+   direct seed 2 | back 0.000 | C -3.532 E 0.585 | found -6.792 planted -6.890 (+0.098) as planted 0.04 consistent 1.00 | letters 135 / 41 | 7 s
+

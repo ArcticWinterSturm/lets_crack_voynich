@@ -1,0 +1,45 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+back = held-out letters read as planted; C, E = the battery on the held-out part; found / planted = bits per letter of the learning part (staged_common, Planted); as planted = learning words the found key reads as planted; consistent = learning words written as the letter of their class
+
+== I423 | hand 2 12 pages | sum near anchor tall bare common | shift by line | latin | plant errors 0.0 seed 1 | stored back 0.072
+   old    seed 1 | back 0.072 | C -4.141 E 0.432 | found - planted - as planted - consistent - | letters 2409 / 2069 | 50 s
+   staged seed 1 | back 0.091 | C -4.142 E 0.423 | found - planted - as planted - consistent - | letters 2409 / 2070 | 59 s
+   staged seed 2 | back 0.084 | C -4.320 E 0.374 | found - planted - as planted - consistent - | letters 2409 / 2062 | 58 s
+   direct seed 1 | back 0.090 | C -4.178 E 0.417 | found - planted - as planted - consistent - | letters 2409 / 2068 | 138 s
+   direct seed 2 | back 0.075 | C -4.210 E 0.415 | found - planted - as planted - consistent - | letters 2409 / 2068 | 139 s
+
+== I423 | hand 2 12 pages | whole near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1 | stored back 0.094
+   old    seed 1 | back 0.094 | C -4.889 E 0.405 | found - planted - as planted - consistent - | letters 2409 / 2059 | 21 s
+   staged seed 1 | back 0.066 | C -4.906 E 0.369 | found - planted - as planted - consistent - | letters 2409 / 2047 | 29 s
+   staged seed 2 | back 0.094 | C -4.789 E 0.410 | found - planted - as planted - consistent - | letters 2409 / 2039 | 28 s
+   direct seed 1 | back 0.113 | C -4.756 E 0.410 | found - planted - as planted - consistent - | letters 2409 / 2000 | 79 s
+   direct seed 2 | back 0.092 | C -4.723 E 0.412 | found - planted - as planted - consistent - | letters 2409 / 2052 | 82 s
+
+== I423 | hand 3 12 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1 | stored back 0.157
+   old    seed 1 | back 0.157 | C -4.558 E 0.414 | found - planted - as planted - consistent - | letters 2772 / 2815 | 50 s
+   staged seed 1 | back 0.167 | C -4.225 E 0.479 | found - planted - as planted - consistent - | letters 2772 / 2815 | 57 s
+   staged seed 2 | back 0.152 | C -4.447 E 0.464 | found - planted - as planted - consistent - | letters 2772 / 2815 | 56 s
+   direct seed 1 | back 0.112 | C -4.521 E 0.416 | found - planted - as planted - consistent - | letters 2772 / 2815 | 197 s
+   direct seed 2 | back 0.113 | C -4.519 E 0.487 | found - planted - as planted - consistent - | letters 2772 / 2815 | 210 s
+
+== I423 | hand 3 6 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1 | stored back 0.094
+   old    seed 1 | back 0.094 | C -4.524 E 0.401 | found - planted - as planted - consistent - | letters 1359 / 1317 | 24 s
+   staged seed 1 | back 0.106 | C -4.818 E 0.426 | found - planted - as planted - consistent - | letters 1359 / 1325 | 31 s
+   staged seed 2 | back 0.079 | C -4.900 E 0.409 | found - planted - as planted - consistent - | letters 1359 / 1327 | 31 s
+   direct seed 1 | back 0.081 | C -4.805 E 0.386 | found - planted - as planted - consistent - | letters 1359 / 1315 | 79 s
+   direct seed 2 | back 0.094 | C -4.687 E 0.480 | found - planted - as planted - consistent - | letters 1359 / 1326 | 83 s
+
+== I423 | special 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1 | stored back 0.057
+   old    seed 1 | back 0.057 | C -4.187 E 0.489 | found - planted - as planted - consistent - | letters 240 / 264 | 12 s
+   staged seed 1 | back 0.093 | C -4.149 E 0.409 | found - planted - as planted - consistent - | letters 240 / 259 | 16 s
+   staged seed 2 | back 0.099 | C -4.194 E 0.391 | found - planted - as planted - consistent - | letters 240 / 253 | 17 s
+   direct seed 1 | back 0.092 | C -4.242 E 0.434 | found - planted - as planted - consistent - | letters 240 / 251 | 26 s
+   direct seed 2 | back 0.118 | C -4.090 E 0.433 | found - planted - as planted - consistent - | letters 240 / 245 | 28 s
+
+== I423 | special 3 pages | sum near anchor tall bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1 | stored back 0.053
+   old    seed 1 | back 0.053 | C -4.223 E 0.474 | found - planted - as planted - consistent - | letters 240 / 209 | 12 s
+   staged seed 1 | back 0.048 | C -4.227 E 0.464 | found - planted - as planted - consistent - | letters 240 / 209 | 15 s
+   staged seed 2 | back 0.057 | C -4.079 E 0.402 | found - planted - as planted - consistent - | letters 240 / 209 | 15 s
+   direct seed 1 | back 0.120 | C -4.232 E 0.421 | found - planted - as planted - consistent - | letters 240 / 209 | 27 s
+   direct seed 2 | back 0.053 | C -4.326 E 0.392 | found - planted - as planted - consistent - | letters 240 / 209 | 26 s
+

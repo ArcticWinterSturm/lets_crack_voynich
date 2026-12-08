@@ -1,0 +1,24 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+back = held-out letters read as planted; C, E = the battery on the held-out part; found / planted = bits per letter of the learning part (staged_common, Planted); as planted = learning words the found key reads as planted; consistent = learning words written as the letter of their class
+
+== I421 | gate | hand 2 12 pages | k2s8 page | plant words errors 0.0 seed 1 | carriers | stored back 0.422
+   old    seed 1 | back 0.422 | C -4.334 E 0.463 | found - planted - as planted - consistent - | letters 776 / 643 | 8 s
+   staged seed 1 | back 0.363 | C -4.407 E 0.462 | found - planted - as planted - consistent - | letters 776 / 643 | 20 s
+   staged seed 2 | back 0.488 | C -4.323 E 0.442 | found - planted - as planted - consistent - | letters 776 / 643 | 20 s
+   direct seed 1 | back 0.363 | C -4.407 E 0.462 | found - planted - as planted - consistent - | letters 776 / 643 | 20 s
+   direct seed 2 | back 0.488 | C -4.323 E 0.442 | found - planted - as planted - consistent - | letters 776 / 643 | 19 s
+
+== I421 | gate | hand 3 12 pages | k3sum page | plant words errors 0.0 seed 1 | carriers | stored back 0.242
+   old    seed 1 | back 0.242 | C -4.091 E 0.443 | found - planted - as planted - consistent - | letters 547 / 524 | 7 s
+   staged seed 1 | back 0.288 | C -3.967 E 0.481 | found - planted - as planted - consistent - | letters 547 / 524 | 19 s
+   staged seed 2 | back 0.309 | C -3.838 E 0.494 | found - planted - as planted - consistent - | letters 547 / 524 | 18 s
+   direct seed 1 | back 0.288 | C -3.967 E 0.481 | found - planted - as planted - consistent - | letters 547 / 524 | 17 s
+   direct seed 2 | back 0.309 | C -3.838 E 0.494 | found - planted - as planted - consistent - | letters 547 / 524 | 18 s
+
+== I421 | gate | hand 3 12 pages | k4e page | plant words errors 0.0 seed 1 | carriers | stored back 0.0
+   old    seed 1 | back 0.000 | C -4.441 E 0.431 | found - planted - as planted - consistent - | letters 400 / 383 | 6 s
+   staged seed 1 | back 0.000 | C -4.418 E 0.451 | found - planted - as planted - consistent - | letters 402 / 384 | 17 s
+   staged seed 2 | back 0.005 | C -4.462 E 0.480 | found - planted - as planted - consistent - | letters 400 / 383 | 16 s
+   direct seed 1 | back 0.000 | C -4.418 E 0.451 | found - planted - as planted - consistent - | letters 402 / 384 | 16 s
+   direct seed 2 | back 0.005 | C -4.462 E 0.480 | found - planted - as planted - consistent - | letters 400 / 383 | 16 s
+

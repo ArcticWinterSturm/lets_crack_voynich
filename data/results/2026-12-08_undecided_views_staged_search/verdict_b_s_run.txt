@@ -1,0 +1,83 @@
+registration 620c75fb158fbc7689b7c8a561e3731a89f9e3273c9952bae74f22561ea0a462; 16 views; rule: C and E above all 20 draws of every null of the axis, in every unit of the view, under both seeds
+I428  | 12 pages | B k2s6 line anchors sum rule tall                 no
+        hand 2 seed 1: C -4.981 E 0.401 letters 979 | line 5/3 | adjust 3/7 | r2_order 7/3 | READ False
+        hand 2 seed 2: C -4.944 E 0.457 letters 979 | line 13/20 | adjust 9/19 | r2_order 15/19 | READ False
+        hand 3 seed 1: C -5.009 E 0.422 letters 1341 | line 9/12 | adjust 10/12 | r2_order 11/15 | READ False
+        hand 3 seed 2: C -5.050 E 0.341 letters 1341 | line 8/0 | adjust 2/0 | r2_order 3/0 | READ False
+I428  | 12 pages | B k2s6 paragraph anchors sum rule tall            no
+        hand 2 seed 1: C -5.035 E 0.451 letters 1027 | line 4/19 | adjust 2/17 | r2_order 2/19 | READ False
+        hand 2 seed 2: C -4.893 E 0.449 letters 1027 | line 18/17 | adjust 18/18 | r2_order 18/18 | READ False
+        hand 3 seed 1: C -5.004 E 0.415 letters 1391 | line 13/14 | adjust 13/12 | r2_order 15/15 | READ False
+        hand 3 seed 2: C -4.992 E 0.415 letters 1391 | line 15/12 | adjust 13/14 | r2_order 15/16 | READ False
+I428  | 12 pages | B k3e line anchors sum rule tall                  no
+        hand 2 seed 1: C -4.890 E 0.390 letters 615 | line 14/4 | adjust 16/5 | r2_order 16/3 | READ False
+        hand 2 seed 2: C -4.929 E 0.471 letters 615 | line 12/20 | adjust 10/18 | r2_order 6/18 | READ False
+        hand 3 seed 1: C -5.058 E 0.436 letters 843 | line 1/18 | adjust 7/16 | r2_order 4/13 | READ False
+        hand 3 seed 2: C -5.031 E 0.414 letters 843 | line 3/11 | adjust 6/13 | r2_order 6/11 | READ False
+I428  | 12 pages | B k3e paragraph anchors sum rule tall             no
+        hand 2 seed 1: C -5.018 E 0.416 letters 680 | line 2/11 | adjust 3/11 | r2_order 0/10 | READ False
+        hand 2 seed 2: C -4.946 E 0.382 letters 680 | line 11/3 | adjust 12/2 | r2_order 11/2 | READ False
+        hand 3 seed 1: C -5.084 E 0.378 letters 913 | line 1/5 | adjust 1/4 | r2_order 2/5 | READ False
+        hand 3 seed 2: C -5.043 E 0.390 letters 913 | line 3/8 | adjust 5/7 | r2_order 9/3 | READ False
+I428  | 12 pages | B k3ending line anchors sum rule tall             no
+        hand 2 seed 1: C -4.947 E 0.400 letters 615 | line 6/6 | adjust 5/6 | r2_order 1/4 | READ False
+        hand 2 seed 2: C -4.891 E 0.408 letters 615 | line 16/8 | adjust 14/5 | r2_order 15/4 | READ False
+        hand 3 seed 1: C -5.039 E 0.412 letters 843 | line 5/8 | adjust 6/5 | r2_order 11/10 | READ False
+        hand 3 seed 2: C -5.009 E 0.432 letters 843 | line 5/12 | adjust 7/17 | r2_order 13/15 | READ False
+I428  | 12 pages | B k3ending paragraph anchors sum rule tall        no
+        hand 2 seed 1: C -4.968 E 0.409 letters 680 | line 5/9 | adjust 7/10 | r2_order 6/5 | READ False
+        hand 2 seed 2: C -4.997 E 0.425 letters 680 | line 6/15 | adjust 5/14 | r2_order 2/14 | READ False
+        hand 3 seed 1: C -5.036 E 0.389 letters 913 | line 7/2 | adjust 5/3 | r2_order 10/3 | READ False
+        hand 3 seed 2: C -5.029 E 0.408 letters 913 | line 7/7 | adjust 9/13 | r2_order 11/14 | READ False
+I428  | 12 pages | B k3prefix paragraph anchors sum rule tall        no
+        hand 2 seed 1: C -4.941 E 0.390 letters 680 | line 10/2 | adjust 8/6 | r2_order 16/3 | READ False
+        hand 2 seed 2: C -4.950 E 0.435 letters 680 | line 7/14 | adjust 4/11 | r2_order 8/14 | READ False
+        hand 3 seed 1: C -5.073 E 0.399 letters 913 | line 2/11 | adjust 4/6 | r2_order 2/4 | READ False
+        hand 3 seed 2: C -4.985 E 0.433 letters 913 | line 15/18 | adjust 15/19 | r2_order 14/15 | READ False
+I428  | 12 pages | B k3sum line anchors first rule first             no
+        hand 2 seed 1: C -4.815 E 0.429 letters 615 | line 6/15 | adjust 1/14 | r2_order 8/10 | READ False
+        hand 2 seed 2: C -4.825 E 0.381 letters 615 | line 3/4 | adjust 4/2 | r2_order 7/3 | READ False
+        hand 3 seed 1: C -4.815 E 0.392 letters 843 | line 15/5 | adjust 13/4 | r2_order 15/6 | READ False
+        hand 3 seed 2: C -4.784 E 0.427 letters 843 | line 17/9 | adjust 17/17 | r2_order 14/13 | READ False
+I428  | 12 pages | B k3sum line anchors first rule tall              no
+        hand 2 seed 1: C -4.863 E 0.437 letters 615 | line 0/13 | adjust 1/14 | r2_order 1/15 | READ False
+        hand 2 seed 2: C -4.708 E 0.428 letters 615 | line 14/12 | adjust 15/12 | r2_order 17/13 | READ False
+        hand 3 seed 1: C -4.997 E 0.388 letters 843 | line 0/3 | adjust 0/7 | r2_order 0/1 | READ False
+        hand 3 seed 2: C -4.878 E 0.382 letters 843 | line 5/4 | adjust 5/5 | r2_order 6/2 | READ False
+I428  | 12 pages | B k3sum line anchors sum rule first               no
+        hand 2 seed 1: C -4.953 E 0.446 letters 615 | line 6/16 | adjust 8/15 | r2_order 4/14 | READ False
+        hand 2 seed 2: C -4.886 E 0.462 letters 615 | line 15/20 | adjust 17/20 | r2_order 14/18 | READ False
+        hand 3 seed 1: C -5.011 E 0.438 letters 843 | line 15/16 | adjust 15/18 | r2_order 15/16 | READ False
+        hand 3 seed 2: C -5.081 E 0.365 letters 843 | line 4/1 | adjust 4/0 | r2_order 5/1 | READ False
+I428  | 12 pages | B k3sum line anchors sum rule last                no
+        hand 2 seed 1: C -4.723 E 0.431 letters 615 | line 15/9 | adjust 17/11 | r2_order 19/13 | READ False
+        hand 2 seed 2: C -4.834 E 0.392 letters 615 | line 8/5 | adjust 6/6 | r2_order 13/2 | READ False
+        hand 3 seed 1: C -4.929 E 0.416 letters 843 | line 14/15 | adjust 12/8 | r2_order 16/11 | READ False
+        hand 3 seed 2: C -4.897 E 0.421 letters 843 | line 19/12 | adjust 13/12 | r2_order 20/11 | READ False
+I428  | 12 pages | B k3sum line anchors sum rule tall                no
+        hand 2 seed 1: C -5.034 E 0.403 letters 615 | line 0/5 | adjust 0/3 | r2_order 0/5 | READ False
+        hand 2 seed 2: C -4.861 E 0.415 letters 615 | line 18/5 | adjust 14/11 | r2_order 19/10 | READ False
+        hand 3 seed 1: C -5.032 E 0.362 letters 843 | line 6/0 | adjust 2/2 | r2_order 7/0 | READ False
+        hand 3 seed 2: C -5.035 E 0.408 letters 843 | line 6/11 | adjust 8/8 | r2_order 10/6 | READ False
+I428  | 12 pages | B k3sum paragraph anchors sum rule tall           no
+        hand 2 seed 1: C -4.917 E 0.447 letters 680 | line 17/15 | adjust 14/16 | r2_order 17/15 | READ False
+        hand 2 seed 2: C -4.853 E 0.418 letters 680 | line 20/5 | adjust 20/10 | r2_order 18/9 | READ False
+        hand 3 seed 1: C -5.051 E 0.437 letters 913 | line 6/18 | adjust 6/17 | r2_order 11/16 | READ False
+        hand 3 seed 2: C -5.157 E 0.434 letters 913 | line 0/18 | adjust 0/16 | r2_order 1/17 | READ False
+I428  | 6 pages | B k2s4 line anchors sum rule tall                  no
+        hand 2 seed 1: C -4.733 E 0.433 letters 492 | line 12/8 | adjust 14/12 | r2_order 17/11 | READ False
+        hand 2 seed 2: C -4.767 E 0.419 letters 492 | line 9/9 | adjust 15/6 | r2_order 15/8 | READ False
+        hand 3 seed 1: C -4.870 E 0.439 letters 634 | line 7/9 | adjust 4/16 | r2_order 6/11 | READ False
+        hand 3 seed 2: C -4.799 E 0.413 letters 634 | line 16/5 | adjust 19/11 | r2_order 15/7 | READ False
+I428+ | 12 pages | S k2s4 paragraph anchors sum keys own rule tall   no
+        hand 2 seed 1: C -4.995 E 0.428 letters 1016 | line 11/18 | adjust 9/14 | r2_order 5/11 | READ False
+        hand 2 seed 2: C -5.026 E 0.382 letters 1016 | line 2/5 | adjust 7/3 | r2_order 8/4 | READ False
+        hand 3 seed 1: C -5.056 E 0.396 letters 1376 | line 3/10 | adjust 8/7 | r2_order 10/8 | READ False
+        hand 3 seed 2: C -5.042 E 0.377 letters 1376 | line 7/5 | adjust 10/3 | r2_order 7/6 | READ False
+I428+ | 12 pages | S k2s6 line anchors sum keys shared rule tall     no
+        hand 2 seed 1: C -4.780 E 0.370 letters 911 | line 20/2 | adjust 19/2 | r2_order 20/2 | READ False
+        hand 2 seed 2: C -4.985 E 0.395 letters 911 | line 2/6 | adjust 4/6 | r2_order 5/9 | READ False
+        hand 3 seed 1: C -5.038 E 0.403 letters 1270 | line 5/9 | adjust 6/10 | r2_order 8/10 | READ False
+        hand 3 seed 2: C -5.018 E 0.392 letters 1270 | line 3/9 | adjust 8/8 | r2_order 12/7 | READ False
+views that read: 0 of 16
+undecided (not unlocked, not run): 109

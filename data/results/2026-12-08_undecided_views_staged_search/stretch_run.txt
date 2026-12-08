@@ -1,0 +1,24 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+f66r learning, f57r held out, the pair laid `times` times; over = draws of `line` (of 20) under C / E
+
+x1 | sum near anchor tall bare common | seed 1 | held-out letters   87 | back 1.00 | C -3.567 E 0.563 | over 20 / 14 | READ False
+x1 | sum near anchor tall bare common | seed 2 | held-out letters   87 | back 1.00 | C -3.567 E 0.563 | over 19 / 14 | READ False
+x1 | sum near anchor first bare common | seed 1 | held-out letters   87 | back 1.00 | C -3.567 E 0.563 | over 20 / 11 | READ False
+x1 | sum near anchor first bare common | seed 2 | held-out letters   87 | back 1.00 | C -3.567 E 0.563 | over 19 / 13 | READ False
+x2 | sum near anchor tall bare common | seed 1 | held-out letters  174 | back 1.00 | C -3.244 E 0.713 | over 20 / 20 | READ True
+x2 | sum near anchor tall bare common | seed 2 | held-out letters  174 | back 1.00 | C -3.244 E 0.713 | over 20 / 20 | READ True
+x2 | sum near anchor first bare common | seed 1 | held-out letters  174 | back 1.00 | C -3.244 E 0.713 | over 20 / 20 | READ True
+x2 | sum near anchor first bare common | seed 2 | held-out letters  174 | back 1.00 | C -3.244 E 0.713 | over 20 / 20 | READ True
+x3 | sum near anchor tall bare common | seed 1 | held-out letters  261 | back 1.00 | C -3.177 E 0.820 | over 20 / 20 | READ True
+x3 | sum near anchor tall bare common | seed 2 | held-out letters  261 | back 1.00 | C -3.177 E 0.820 | over 20 / 20 | READ True
+x3 | sum near anchor first bare common | seed 1 | held-out letters  261 | back 1.00 | C -3.177 E 0.820 | over 20 / 20 | READ True
+x3 | sum near anchor first bare common | seed 2 | held-out letters  261 | back 1.00 | C -3.177 E 0.820 | over 20 / 20 | READ True
+x4 | sum near anchor tall bare common | seed 1 | held-out letters  348 | back 1.00 | C -3.199 E 0.793 | over 20 / 20 | READ True
+x4 | sum near anchor tall bare common | seed 2 | held-out letters  348 | back 1.00 | C -3.199 E 0.793 | over 20 / 20 | READ True
+x4 | sum near anchor first bare common | seed 1 | held-out letters  348 | back 1.00 | C -3.230 E 0.790 | over 20 / 20 | READ True
+x4 | sum near anchor first bare common | seed 2 | held-out letters  348 | back 1.00 | C -3.230 E 0.790 | over 20 / 20 | READ True
+x6 | sum near anchor tall bare common | seed 1 | held-out letters  522 | back 1.00 | C -3.257 E 0.783 | over 20 / 20 | READ True
+x6 | sum near anchor tall bare common | seed 2 | held-out letters  522 | back 1.00 | C -3.257 E 0.783 | over 20 / 20 | READ True
+x6 | sum near anchor first bare common | seed 1 | held-out letters  522 | back 1.00 | C -3.257 E 0.783 | over 20 / 20 | READ True
+x8 | sum near anchor tall bare common | seed 1 | held-out letters  696 | back 1.00 | C -3.215 E 0.807 | over 20 / 20 | READ True
+x8 | sum near anchor tall bare common | seed 2 | held-out letters  696 | back 1.00 | C -3.215 E 0.807 | over 20 / 20 | READ True

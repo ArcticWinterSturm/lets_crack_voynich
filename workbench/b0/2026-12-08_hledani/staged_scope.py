@@ -10,7 +10,12 @@ Control   as staged_gate.py: only a view whose plant is READ in every unit under
 Merged    what each reader merges.
 
 Run from data/ (W=../workbench/b0, X as in staged_gate.py):
-    env $X ~/voynich_venv/bin/python3 $W/2026-12-08_hledani/staged_scope.py --families A C R Q
+    env $X ~/voynich_venv/bin/python3 $W/2026-12-08_hledani/staged_scope.py register --families A C R Q
+    env $X ~/voynich_venv/bin/python3 $W/2026-12-08_hledani/staged_scope.py register --families B S --file registration_b_s.json
+    env $X ~/voynich_venv/bin/python3 $W/2026-12-08_hledani/staged_scope.py bundle --file registration_b_s.json --out <folder>
+    env $X ~/voynich_venv/bin/python3 $W/2026-12-08_hledani/staged_scope.py verdict --file registration_b_s.json > results/2026-12-08_undecided_views_staged_search/verdict_b_s_run.txt
+A second part gets a registration file of its own (--file); `bundle` and `verdict` are those of staged_pool.py and
+staged_gate.py read with that file.
 """
 
 from __future__ import annotations
@@ -19,7 +24,9 @@ import json
 import argparse
 import datetime
 import dataclasses
+from pathlib import Path
 
+import staged_pool
 import staged_gate as gate
 import staged_common as staged
 from box import sources
@@ -31,9 +38,20 @@ OPEN = ("not run", "in progress")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--families", nargs="+", required=True, help="the families of I428 the registration is for")
+    parser.add_argument("what", choices=("register", "bundle", "verdict"))
+    parser.add_argument("--families", nargs="+", help="the families of I428 the registration is for")
+    parser.add_argument("--file", default=gate.REGISTRATION.name, help="the registration file of the part")
+    parser.add_argument("--out", type=Path, help="bundle: the folder of the packed script")
+    parser.add_argument("--name", default="hledani_rukopis_2", help="bundle: the name of the packed script")
+    parser.add_argument("--minutes", type=float, default=40.0)
     args = parser.parse_args()
-    register(tuple(args.families))
+    gate.REGISTRATION = gate.OUT / args.file
+    if args.what == "register":
+        register(tuple(args.families))
+    elif args.what == "bundle":
+        staged_pool.bundle("manuscript", args.minutes, "", list(gate.FACTS), [], args.out / f"{args.name}.py", None)
+    else:
+        gate.verdict()
 
 
 def family_of(view: gate.View) -> str:

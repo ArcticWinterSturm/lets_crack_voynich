@@ -1,0 +1,419 @@
+unread plants of the readers of 5 and 7 Dec 2026; back = share of held-out letters read as planted
+key found = back >= 0.9; `over` = draws of `line` (of 20) under the plant's C / E
+
+== I419 2026-12-05_homofon_reader: 157 plants, 97 unread
+   back 0.087 | numbers   48 classes None | learned  119 held   23 | over C    6 E    6 | many_to_one.search | gate | f57r+f66r 2 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.206 | numbers   48 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.031 | numbers   48 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.040 | numbers   48 classes None | learned  130 held   25 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned  119 held   23 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.118 | numbers   48 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.062 | numbers   48 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.208 | numbers   48 classes None | learned  124 held   24 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.100 | numbers   48 classes None | learned  120 held   20 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K48 type drop | latin | plant free errors 0.0 seed 1
+   back 0.057 | numbers   64 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.088 | numbers   64 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.087 | numbers   64 classes None | learned  150 held   23 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.160 | numbers   64 classes None | learned  140 held   25 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.083 | numbers   64 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   64 classes None | learned  289 held   87 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.348 | numbers   64 classes None | learned  143 held   23 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.080 | numbers   64 classes None | learned  142 held   25 | over C None E None | many_to_one.search | probe | f57r+f66r 2 pages | K64 type drop | latin | plant free errors 0.0 seed 1
+   back 0.216 | numbers   48 classes None | learned 2409 held 2072 | over C   18 E   16 | many_to_one.search | gate | hand 2 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.948 | numbers   48 classes None | learned 1181 held  945 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | K48 pair drop | latin | plant free errors 0.05 seed 1
+   back 0.008 | numbers   48 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.278 | numbers   48 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.333 | numbers   48 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.266 | numbers   64 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.202 | numbers   64 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.330 | numbers   64 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.133 | numbers   64 classes None | learned 2409 held 2072 | over C None E None | many_to_one.search | probe | hand 2 12 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.918 | numbers   48 classes None | learned  550 held  149 | over C   18 E    3 | many_to_one.search | gate | hand 2 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.298 | numbers   48 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.791 | numbers   48 classes None | learned  540 held  159 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.891 | numbers   48 classes None | learned  550 held  149 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.006 | numbers   48 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.161 | numbers   48 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.913 | numbers   48 classes None | learned  542 held  151 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.870 | numbers   48 classes None | learned  539 held  155 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K48 type drop | latin | plant free errors 0.0 seed 1
+   back 0.016 | numbers   64 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.280 | numbers   64 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.693 | numbers   64 classes None | learned  601 held  166 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.108 | numbers   64 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.341 | numbers   64 classes None | learned  979 held  324 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.819 | numbers   64 classes None | learned  606 held  171 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.785 | numbers   64 classes None | learned  604 held  164 | over C None E None | many_to_one.search | probe | hand 2 3 pages | K64 type drop | latin | plant free errors 0.0 seed 1
+   back 0.065 | numbers   48 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.084 | numbers   48 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.707 | numbers   48 classes None | learned  700 held  502 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.008 | numbers   48 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.131 | numbers   64 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.148 | numbers   64 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.817 | numbers   64 classes None | learned  778 held  540 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.095 | numbers   64 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.017 | numbers   64 classes None | learned 1300 held 1045 | over C None E None | many_to_one.search | probe | hand 2 6 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.073 | numbers   48 classes None | learned 2772 held 2817 | over C   15 E   16 | many_to_one.search | gate | hand 3 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.962 | numbers   48 classes None | learned 1014 held 1010 | over C   20 E   19 | many_to_one.search | gate | hand 3 12 pages | K48 pair drop | italian | plant free errors 0.0 seed 1
+   back 0.973 | numbers   48 classes None | learned 1002 held 1013 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | K48 pair drop | mhg | plant free errors 0.0 seed 1
+   back 1.000 | numbers   48 classes None | learned 1006 held 1010 | over C   20 E   19 | many_to_one.search | gate | hand 3 12 pages | K48 pair drop | occitan | plant free errors 0.0 seed 1
+   back 0.142 | numbers   48 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.068 | numbers   48 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.094 | numbers   48 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.153 | numbers   64 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.070 | numbers   64 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.014 | numbers   64 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.187 | numbers   64 classes None | learned 2772 held 2817 | over C None E None | many_to_one.search | probe | hand 3 12 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.175 | numbers   48 classes None | learned  399 held  182 | over C   19 E   14 | many_to_one.search | gate | hand 3 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.027 | numbers   48 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.018 | numbers   48 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.714 | numbers   48 classes None | learned  404 held  193 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.243 | numbers   48 classes None | learned  399 held  182 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.115 | numbers   48 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.028 | numbers   48 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.418 | numbers   48 classes None | learned  400 held  184 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.593 | numbers   48 classes None | learned  399 held  187 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K48 type drop | latin | plant free errors 0.0 seed 1
+   back 0.020 | numbers   64 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.066 | numbers   64 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.324 | numbers   64 classes None | learned  459 held  220 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.606 | numbers   64 classes None | learned  443 held  219 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.020 | numbers   64 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.112 | numbers   64 classes None | learned  980 held  454 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.451 | numbers   64 classes None | learned  451 held  219 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.360 | numbers   64 classes None | learned  451 held  208 | over C None E None | many_to_one.search | probe | hand 3 3 pages | K64 type drop | latin | plant free errors 0.0 seed 1
+   back 0.063 | numbers   48 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.021 | numbers   48 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 pair class | latin | plant free errors 0.0 seed 1
+   back 0.500 | numbers   48 classes None | learned  495 held  437 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.000 | numbers   48 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.159 | numbers   48 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 type class | latin | plant free errors 0.0 seed 1
+   back 0.677 | numbers   48 classes None | learned  497 held  418 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.219 | numbers   48 classes None | learned  490 held  418 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K48 type drop | latin | plant free errors 0.0 seed 1
+   back 0.060 | numbers   64 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 pair class merge | latin | plant free errors 0.0 seed 1
+   back 0.015 | numbers   64 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 pair class | latin | plant free errors 0.0 seed 1
+   back 0.649 | numbers   64 classes None | learned  583 held  491 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 pair drop merge | latin | plant free errors 0.0 seed 1
+   back 0.325 | numbers   64 classes None | learned  571 held  478 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 pair drop | latin | plant free errors 0.0 seed 1
+   back 0.038 | numbers   64 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 type class merge | latin | plant free errors 0.0 seed 1
+   back 0.044 | numbers   64 classes None | learned 1359 held 1330 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 type class | latin | plant free errors 0.0 seed 1
+   back 0.600 | numbers   64 classes None | learned  570 held  475 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 type drop merge | latin | plant free errors 0.0 seed 1
+   back 0.675 | numbers   64 classes None | learned  564 held  488 | over C None E None | many_to_one.search | probe | hand 3 6 pages | K64 type drop | latin | plant free errors 0.0 seed 1
+
+== I421 2026-12-07_grouped_edit_reader: 645 plants, 53 unread
+   back 1.000 | numbers   16 classes None | learned 1141 held  979 | over C   20 E   16 | many_to_one.search | gate | hand 2 12 pages | k2s4 line | plant words errors 0.0 seed 1 | mhg
+   back 0.699 | numbers   16 classes None | learned  770 held  637 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k2s4 page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned 1203 held 1035 | over C   20 E    2 | many_to_one.search | gate | hand 2 12 pages | k2s4 page | plant words errors 0.0 seed 1 | mhg
+   back 0.543 | numbers   16 classes None | learned  756 held  620 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k2s4 paragraph | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned 1199 held 1027 | over C   20 E   19 | many_to_one.search | gate | hand 2 12 pages | k2s4 paragraph | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned 1199 held 1027 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k2s4 paragraph | plant words errors 0.0 seed 1 | occitan
+   back 0.422 | numbers   64 classes None | learned  776 held  643 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k2s8 page | plant words errors 0.0 seed 1 | carriers
+   back 0.447 | numbers   64 classes None | learned  770 held  634 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k2s8 paragraph | plant words errors 0.0 seed 1 | carriers
+   back 0.047 | numbers   27 classes None | learned  513 held  423 | over C   19 E    0 | many_to_one.search | gate | hand 2 12 pages | k3ending page | plant words errors 0.0 seed 1 | carriers
+   back 0.894 | numbers   27 classes None | learned  431 held  352 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k3prefix line | plant words errors 0.0 seed 1 | carriers
+   back 0.590 | numbers   27 classes None | learned  516 held  426 | over C   17 E    5 | many_to_one.search | gate | hand 2 12 pages | k3prefix page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   27 classes None | learned  705 held  615 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k3sum line | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   27 classes None | learned  794 held  680 | over C   20 E   17 | many_to_one.search | gate | hand 2 12 pages | k3sum paragraph | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   27 classes None | learned  794 held  680 | over C   20 E   19 | many_to_one.search | gate | hand 2 12 pages | k3sum paragraph | plant words errors 0.0 seed 1 | mhg
+   back 0.876 | numbers   16 classes None | learned  512 held  427 | over C   20 E   18 | many_to_one.search | gate | hand 2 12 pages | k4e line | plant edits errors 0.05 seed 1
+   back 0.864 | numbers   16 classes None | learned  279 held  227 | over C    0 E   13 | many_to_one.search | gate | hand 2 12 pages | k4e line | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned  512 held  427 | over C   20 E   16 | many_to_one.search | gate | hand 2 12 pages | k4e line | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  512 held  427 | over C   20 E   15 | many_to_one.search | gate | hand 2 12 pages | k4e line | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned  512 held  427 | over C   20 E   17 | many_to_one.search | gate | hand 2 12 pages | k4e line | plant words errors 0.0 seed 1 | occitan
+   back 0.155 | numbers   16 classes None | learned  385 held  319 | over C   20 E    8 | many_to_one.search | gate | hand 2 12 pages | k4e page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned  600 held  517 | over C   20 E   18 | many_to_one.search | gate | hand 2 12 pages | k4e page | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  600 held  517 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k4e page | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned  593 held  503 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k4e paragraph | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  593 held  503 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k4e paragraph | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned  593 held  503 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k4e paragraph | plant words errors 0.0 seed 1 | occitan
+   back 0.759 | numbers   16 classes None | learned  512 held  427 | over C   20 E   20 | many_to_one.search | gate | hand 2 12 pages | k4ending line | plant edits errors 0.05 seed 1
+   back 0.970 | numbers   16 classes None | learned  284 held  236 | over C   12 E   15 | many_to_one.search | gate | hand 2 12 pages | k4prefix line | plant words errors 0.0 seed 1 | carriers
+   back 0.627 | numbers   16 classes None | learned  387 held  321 | over C   18 E   10 | many_to_one.search | gate | hand 2 12 pages | k4prefix page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned  512 held  427 | over C None E None | many_to_one.search | probe | hand 2 12 pages | k4ending line | plant words errors 0.0 seed 1
+   back 1.000 | numbers   16 classes None | learned  600 held  517 | over C None E None | many_to_one.search | probe | hand 2 12 pages | k4ending page | plant words errors 0.0 seed 1
+   back 1.000 | numbers   16 classes None | learned  593 held  503 | over C None E None | many_to_one.search | probe | hand 2 12 pages | k4ending paragraph | plant words errors 0.0 seed 1
+   back 0.866 | numbers   16 classes None | learned  209 held   67 | over C None E None | many_to_one.search | probe | hand 2 3 pages | k4ending line | plant words errors 0.0 seed 1
+   back 0.852 | numbers   16 classes None | learned  244 held   81 | over C None E None | many_to_one.search | probe | hand 2 3 pages | k4ending page | plant words errors 0.0 seed 1
+   back 0.853 | numbers   16 classes None | learned  242 held   75 | over C None E None | many_to_one.search | probe | hand 2 3 pages | k4ending paragraph | plant words errors 0.0 seed 1
+   back 0.948 | numbers   16 classes None | learned  278 held  210 | over C None E None | many_to_one.search | probe | hand 2 6 pages | k4ending line | plant words errors 0.0 seed 1
+   back 1.000 | numbers   16 classes None | learned  324 held  261 | over C None E None | many_to_one.search | probe | hand 2 6 pages | k4ending page | plant words errors 0.0 seed 1
+   back 0.929 | numbers   16 classes None | learned  321 held  252 | over C None E None | many_to_one.search | probe | hand 2 6 pages | k4ending paragraph | plant words errors 0.0 seed 1
+   back 1.000 | numbers   16 classes None | learned 1320 held 1341 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k2s4 line | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned 1385 held 1407 | over C   20 E   19 | many_to_one.search | gate | hand 3 12 pages | k2s4 page | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned 1385 held 1407 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k2s4 page | plant words errors 0.0 seed 1 | mhg
+   back 0.725 | numbers   16 classes None | learned  784 held  753 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k2s4 paragraph | plant words errors 0.0 seed 1 | carriers
+   back 0.496 | numbers   64 classes None | learned  819 held  782 | over C   20 E   18 | many_to_one.search | gate | hand 3 12 pages | k2s8 page | plant words errors 0.0 seed 1 | carriers
+   back 0.217 | numbers   27 classes None | learned  541 held  517 | over C   19 E   15 | many_to_one.search | gate | hand 3 12 pages | k3e page | plant words errors 0.0 seed 1 | carriers
+   back 0.520 | numbers   27 classes None | learned  544 held  523 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k3ending page | plant words errors 0.0 seed 1 | carriers
+   back 0.242 | numbers   27 classes None | learned  547 held  524 | over C   20 E    9 | many_to_one.search | gate | hand 3 12 pages | k3sum page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   27 classes None | learned  898 held  913 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k3sum paragraph | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  576 held  595 | over C   20 E   18 | many_to_one.search | gate | hand 3 12 pages | k4e line | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  576 held  595 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k4e line | plant words errors 0.0 seed 1 | occitan
+   back 0.000 | numbers   16 classes None | learned  400 held  383 | over C   10 E   16 | many_to_one.search | gate | hand 3 12 pages | k4e page | plant words errors 0.0 seed 1 | carriers
+   back 1.000 | numbers   16 classes None | learned  691 held  702 | over C   20 E   19 | many_to_one.search | gate | hand 3 12 pages | k4e page | plant words errors 0.0 seed 1 | italian
+   back 1.000 | numbers   16 classes None | learned  663 held  681 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k4e paragraph | plant words errors 0.0 seed 1 | mhg
+   back 1.000 | numbers   16 classes None | learned  663 held  681 | over C   20 E   20 | many_to_one.search | gate | hand 3 12 pages | k4e paragraph | plant words errors 0.0 seed 1 | occitan
+   back 0.153 | numbers   16 classes None | learned  407 held  389 | over C   12 E   15 | many_to_one.search | gate | hand 3 12 pages | k4prefix page | plant words errors 0.0 seed 1 | carriers
+
+== I422 2026-12-07_anchor_shift_reader: 114 plants, 37 unread
+   back 0.483 | numbers   25 classes  192 | learned  289 held   87 | over C    8 E    8 | additive_key.search | f57r+f66r 2 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers   26 classes  191 | learned  289 held   87 | over C   19 E   17 | additive_key.search | f57r+f66r 2 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers   24 classes  190 | learned  289 held   87 | over C   20 E   12 | additive_key.search | f57r+f66r 2 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1
+   back 0.391 | numbers   55 classes  188 | learned  289 held   87 | over C   11 E   15 | additive_key.search | f57r+f66r 2 pages | whole near anchor first bare common | latin | plant errors 0.0 seed 1
+   back 0.321 | numbers   51 classes  175 | learned  289 held   81 | over C   19 E    3 | additive_key.search | f57r+f66r 2 pages | whole near anchor last bare common | latin | plant errors 0.0 seed 1
+   back 0.212 | numbers   54 classes  190 | learned  289 held   80 | over C   17 E    7 | additive_key.search | f57r+f66r 2 pages | whole near anchor tall bare common | latin | plant errors 0.0 seed 1
+   back 0.552 | numbers  454 classes  811 | learned 2409 held 1904 | over C   20 E   20 | additive_key.search | hand 2 12 pages | sum free | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers   24 classes  793 | learned 2409 held 2072 | over C   20 E   15 | additive_key.search | hand 2 12 pages | sum near anchor tall bare common | mhg | plant errors 0.0 seed 1
+   back 0.580 | numbers  462 classes  825 | learned 2409 held 1909 | over C   20 E   19 | additive_key.search | hand 2 12 pages | sum near merge | latin | plant errors 0.0 seed 1
+   back 0.623 | numbers  429 classes  815 | learned 2409 held 1884 | over C   20 E   20 | additive_key.search | hand 2 12 pages | sum near | latin | plant errors 0.05 seed 1
+   back 0.690 | numbers  452 classes  835 | learned 2409 held 1911 | over C   20 E   18 | additive_key.search | hand 2 12 pages | sum near | occitan | plant errors 0.0 seed 1
+   back 0.861 | numbers   78 classes  828 | learned 2409 held 2055 | over C   20 E   20 | additive_key.search | hand 2 12 pages | whole free anchor last bare common | latin | plant errors 0.0 seed 1
+   back 0.617 | numbers  502 classes  832 | learned 2409 held 1888 | over C   20 E   19 | additive_key.search | hand 2 12 pages | whole near merge | latin | plant errors 0.0 seed 1
+   back 0.672 | numbers  498 classes  823 | learned 2409 held 1886 | over C   20 E   18 | additive_key.search | hand 2 12 pages | whole near | latin | plant errors 0.0 seed 1
+   back 0.474 | numbers  218 classes  337 | learned  979 held  293 | over C   19 E   11 | additive_key.search | hand 2 3 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.296 | numbers  226 classes  329 | learned  979 held  297 | over C   20 E   16 | additive_key.search | hand 2 3 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.502 | numbers  250 classes  328 | learned  979 held  299 | over C   20 E   17 | additive_key.search | hand 2 3 pages | whole free | latin | plant errors 0.0 seed 1
+   back 0.593 | numbers  284 classes  525 | learned 1300 held  942 | over C   20 E   15 | additive_key.search | hand 2 6 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.566 | numbers  308 classes  533 | learned 1300 held  952 | over C   20 E   11 | additive_key.search | hand 2 6 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.560 | numbers  340 classes  526 | learned 1300 held  937 | over C   20 E   13 | additive_key.search | hand 2 6 pages | whole free | latin | plant errors 0.0 seed 1
+   back 0.474 | numbers  684 classes 1317 | learned 2772 held 2438 | over C   20 E    9 | additive_key.search | hand 3 12 pages | sum free merge | latin | plant errors 0.0 seed 1
+   back 0.502 | numbers  682 classes 1317 | learned 2772 held 2448 | over C   20 E   19 | additive_key.search | hand 3 12 pages | sum free merge | latin | plant errors 0.0 seed 1
+   back 0.384 | numbers  694 classes 1338 | learned 2772 held 2425 | over C   20 E   19 | additive_key.search | hand 3 12 pages | sum free | latin | plant errors 0.0 seed 1
+   back 0.438 | numbers  710 classes 1371 | learned 2772 held 2420 | over C   20 E    2 | additive_key.search | hand 3 12 pages | sum free | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers   25 classes 1313 | learned 2772 held 2817 | over C   20 E   20 | additive_key.search | hand 3 12 pages | sum near anchor tall bare common | mhg | plant errors 0.0 seed 1
+   back 0.586 | numbers  677 classes 1293 | learned 2772 held 2434 | over C   20 E   19 | additive_key.search | hand 3 12 pages | sum near merge | latin | plant errors 0.0 seed 1
+   back 0.317 | numbers  677 classes 1363 | learned 2772 held 2413 | over C   20 E    6 | additive_key.search | hand 3 12 pages | sum near | italian | plant errors 0.0 seed 1
+   back 0.332 | numbers  672 classes 1346 | learned 2772 held 2396 | over C   20 E    3 | additive_key.search | hand 3 12 pages | sum near | latin | plant errors 0.05 seed 1
+   back 0.460 | numbers  769 classes 1328 | learned 2772 held 2424 | over C   20 E   12 | additive_key.search | hand 3 12 pages | whole free merge | latin | plant errors 0.0 seed 1
+   back 0.403 | numbers  802 classes 1380 | learned 2772 held 2419 | over C   20 E   19 | additive_key.search | hand 3 12 pages | whole free | latin | plant errors 0.0 seed 1
+   back 0.558 | numbers  748 classes 1334 | learned 2772 held 2388 | over C   20 E   15 | additive_key.search | hand 3 12 pages | whole near | latin | plant errors 0.0 seed 1
+   back 0.327 | numbers  299 classes  472 | learned  980 held  373 | over C   19 E    1 | additive_key.search | hand 3 3 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.204 | numbers  299 classes  470 | learned  980 held  383 | over C   14 E    0 | additive_key.search | hand 3 3 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.268 | numbers  358 classes  476 | learned  980 held  385 | over C   16 E   13 | additive_key.search | hand 3 3 pages | whole free | latin | plant errors 0.0 seed 1
+   back 0.242 | numbers  444 classes  835 | learned 1359 held 1091 | over C   19 E    7 | additive_key.search | hand 3 6 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.186 | numbers  441 classes  845 | learned 1359 held 1090 | over C   10 E   11 | additive_key.search | hand 3 6 pages | sum near | latin | plant errors 0.0 seed 1
+   back 0.291 | numbers  503 classes  817 | learned 1359 held 1056 | over C   20 E   16 | additive_key.search | hand 3 6 pages | whole free | latin | plant errors 0.0 seed 1
+
+== I423 2026-12-07_section_setting_reader: 75 plants, 33 unread
+   back 0.081 | numbers   33 classes  729 | learned 2409 held 2066 | over C None E None | additive_key.search + settings | hand 2 12 pages | sum near anchor last bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.460 | numbers   24 classes  801 | learned 2409 held 2072 | over C None E None | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | none | latin | plant written regime2 by paragraph errors 0.0 seed 1
+   back 0.068 | numbers   24 classes  816 | learned 2409 held 2072 | over C None E None | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | none | latin | plant written shift by paragraph errors 0.0 seed 1
+   back 1.000 | numbers   37 classes  758 | learned 2409 held 2072 | over C   20 E   20 | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | regime2 by page | latin | plant errors 0.0 seed 1
+   back 0.072 | numbers   39 classes  767 | learned 2409 held 2069 | over C None E None | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | shift by line | latin | plant errors 0.0 seed 1
+   back 0.076 | numbers   31 classes  817 | learned 2409 held 2067 | over C None E None | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.05 seed 1
+   back 1.000 | numbers   24 classes  812 | learned 2409 held 2072 | over C   20 E   20 | additive_key.search + settings | hand 2 12 pages | sum near anchor tall bare common | shift by paragraph | latin | plant written none errors 0.0 seed 1
+   back 0.094 | numbers   83 classes  821 | learned 2409 held 2059 | over C None E None | additive_key.search + settings | hand 2 12 pages | whole near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.053 | numbers   26 classes  336 | learned  979 held  321 | over C None E None | additive_key.search + settings | hand 2 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.084 | numbers   35 classes 1298 | learned 2772 held 2811 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.074 | numbers   38 classes 1285 | learned 2772 held 2814 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor last bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.259 | numbers   26 classes 1397 | learned 2772 held 2817 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | none | latin | plant written regime2 by paragraph errors 0.0 seed 1
+   back 0.076 | numbers   25 classes 1294 | learned 2772 held 2816 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | none | latin | plant written shift by paragraph errors 0.0 seed 1
+   back 1.000 | numbers   39 classes 1336 | learned 2772 held 2817 | over C   20 E   20 | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | regime2 by page | latin | plant errors 0.0 seed 1
+   back 0.179 | numbers   39 classes 1401 | learned 2772 held 2817 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.05 seed 1
+   back 1.000 | numbers   37 classes 1348 | learned 2772 held 2816 | over C   20 E   20 | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant written none errors 0.0 seed 1
+   back 0.157 | numbers   64 classes 1352 | learned 2772 held 2815 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1
+   back 0.084 | numbers   43 classes 1306 | learned 2772 held 2809 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | shift by line | latin | plant errors 0.0 seed 1
+   back 0.079 | numbers   39 classes 1317 | learned 2772 held 2814 | over C None E None | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.05 seed 1
+   back 1.000 | numbers   24 classes 1348 | learned 2772 held 2816 | over C   20 E   20 | additive_key.search + settings | hand 3 12 pages | sum near anchor tall bare common | shift by paragraph | latin | plant written none errors 0.0 seed 1
+   back 0.076 | numbers  129 classes 1287 | learned 2772 held 2777 | over C None E None | additive_key.search + settings | hand 3 12 pages | whole near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.075 | numbers   36 classes  460 | learned  980 held  451 | over C None E None | additive_key.search + settings | hand 3 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.728 | numbers   38 classes  827 | learned 1359 held 1329 | over C   20 E   20 | additive_key.search + settings | hand 3 6 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1
+   back 0.094 | numbers   34 classes  789 | learned 1359 held 1317 | over C None E None | additive_key.search + settings | hand 3 6 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.065 | numbers   36 classes  229 | learned  240 held  263 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1
+   back 0.210 | numbers   38 classes  234 | learned  240 held  267 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1
+   back 0.037 | numbers   38 classes  240 | learned  240 held  267 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1
+   back 0.038 | numbers   46 classes  230 | learned  240 held  264 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | regime3 by paragraph | latin | plant errors 0.0 seed 1
+   back 0.142 | numbers   59 classes  242 | learned  240 held  261 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1
+   back 0.057 | numbers   25 classes  236 | learned  240 held  264 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1
+   back 0.216 | numbers   47 classes  239 | learned  240 held  199 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | sign_regime by paragraph | latin | plant errors 0.0 seed 1
+   back 0.111 | numbers   23 classes  223 | learned  240 held  207 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | sign_shift anchor by paragraph | latin | plant errors 0.0 seed 1
+   back 0.053 | numbers   25 classes  220 | learned  240 held  209 | over C None E None | additive_key.search + settings | special 3 pages | sum near anchor tall bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1
+
+== I428 2026-12-07_anchor_over_words: 422 plants, 133 unread
+   back 0.667 | numbers None classes  183 | learned  244 held   69 | over C   13 E   14 | additive_key.search | f57r+f66r 2 pages | A digits_e line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.301 | numbers None classes  184 | learned  248 held   73 | over C   20 E   15 | additive_key.search | f57r+f66r 2 pages | A first line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.352 | numbers None classes  182 | learned  255 held   71 | over C   11 E    8 | additive_key.search | f57r+f66r 2 pages | A first line streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.383 | numbers None classes  190 | learned  253 held   81 | over C    4 E   17 | additive_key.search | f57r+f66r 2 pages | A length line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.049 | numbers None classes  183 | learned  135 held   41 | over C    8 E   15 | additive_key.search | f57r+f66r 2 pages | B k2s4 line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.025 | numbers None classes  199 | learned  135 held   40 | over C    5 E    5 | additive_key.search | f57r+f66r 2 pages | B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.200 | numbers None classes  192 | learned   89 held   25 | over C   20 E   10 | additive_key.search | f57r+f66r 2 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.208 | numbers None classes  210 | learned   89 held   24 | over C    8 E    9 | additive_key.search | f57r+f66r 2 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.276 | numbers None classes  178 | learned  289 held   87 | over C   18 E   17 | many_to_one.search x ring tables | f57r+f66r 2 pages | C ring by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.989 | numbers None classes  195 | learned  289 held   87 | over C   19 E   13 | many_to_one.search x ring tables | f57r+f66r 2 pages | C ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.419 | numbers None classes  180 | learned  289 held   86 | over C   20 E   11 | many_to_one.search x ring tables | f57r+f66r 2 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.333 | numbers None classes  194 | learned  289 held   87 | over C   12 E   17 | many_to_one.search x ring tables | f57r+f66r 2 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers None classes  182 | learned  289 held   87 | over C   19 E   11 | many_to_one.search x ring tables | f57r+f66r 2 pages | R ring by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.805 | numbers None classes  180 | learned  289 held   87 | over C   10 E   11 | many_to_one.search x ring tables | f57r+f66r 2 pages | R ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.345 | numbers None classes  163 | learned  289 held   87 | over C   20 E   17 | many_to_one.search x ring tables | f57r+f66r 2 pages | R ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.100 | numbers None classes  207 | learned  126 held   40 | over C   16 E    5 | additive_key.search | f57r+f66r 2 pages | S k2s4 line anchors first keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.056 | numbers None classes  831 | learned 1700 held 1491 | over C   20 E   14 | additive_key.search | hand 2 12 pages | A digits_e paragraph streams 2 keys shared rule last | latin | plant errors 0.0 seed 1
+   back 0.778 | numbers None classes  835 | learned 1725 held 1507 | over C   20 E   20 | additive_key.search | hand 2 12 pages | A first paragraph streams 2 keys own rule last | latin | plant errors 0.0 seed 1
+   back 0.777 | numbers None classes  827 | learned 1963 held 1638 | over C   20 E   20 | additive_key.search | hand 2 12 pages | A length line streams 1 keys shared rule last | latin | plant errors 0.0 seed 1
+   back 0.172 | numbers None classes  855 | learned 1141 held  979 | over C   20 E   15 | additive_key.search | hand 2 12 pages | B k2s6 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.149 | numbers None classes  834 | learned 1199 held 1027 | over C   20 E    4 | additive_key.search | hand 2 12 pages | B k2s6 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.336 | numbers None classes  857 | learned 1141 held  975 | over C   20 E   12 | additive_key.search | hand 2 12 pages | B k2s8 line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.094 | numbers None classes  832 | learned 1141 held  979 | over C   20 E    0 | additive_key.search | hand 2 12 pages | B k2s8 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.366 | numbers None classes  834 | learned 1199 held 1024 | over C   20 E   18 | additive_key.search | hand 2 12 pages | B k2s8 paragraph anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.183 | numbers None classes  799 | learned 1199 held 1027 | over C   20 E    7 | additive_key.search | hand 2 12 pages | B k2s8 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.054 | numbers None classes  847 | learned  705 held  615 | over C   16 E   17 | additive_key.search | hand 2 12 pages | B k3e line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.270 | numbers None classes  838 | learned  705 held  615 | over C    7 E   16 | additive_key.search | hand 2 12 pages | B k3ending line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.055 | numbers None classes  843 | learned  705 held  615 | over C    7 E    2 | additive_key.search | hand 2 12 pages | B k3ending line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.088 | numbers None classes  825 | learned  794 held  680 | over C    4 E    7 | additive_key.search | hand 2 12 pages | B k3ending paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.720 | numbers None classes  855 | learned  705 held  615 | over C   20 E   20 | additive_key.search | hand 2 12 pages | B k3sum line anchors first rule last | latin | plant errors 0.0 seed 1
+   back 0.265 | numbers None classes  867 | learned  705 held  615 | over C   19 E    1 | additive_key.search | hand 2 12 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.317 | numbers None classes  862 | learned  705 held  615 | over C   20 E   19 | additive_key.search | hand 2 12 pages | B k3sum line anchors first rule tall | latin | plant errors 0.05 seed 1
+   back 0.124 | numbers None classes  869 | learned  705 held  615 | over C   20 E    5 | additive_key.search | hand 2 12 pages | B k3sum line anchors sum rule last | latin | plant errors 0.0 seed 1
+   back 0.112 | numbers None classes  848 | learned  705 held  615 | over C   19 E   12 | additive_key.search | hand 2 12 pages | B k3sum line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.087 | numbers None classes  826 | learned  794 held  680 | over C   18 E   20 | additive_key.search | hand 2 12 pages | B k3sum paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.819 | numbers None classes  795 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | C ring by e rule last | latin | plant errors 0.0 seed 1
+   back 0.755 | numbers None classes  626 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | C ring by ending rule last | latin | plant errors 0.0 seed 1
+   back 0.578 | numbers None classes  815 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | C ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.773 | numbers None classes  818 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | C ring by ending rule tall | latin | plant errors 0.05 seed 1
+   back 0.884 | numbers None classes  814 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | C ring by prefix rule tall | latin | plant errors 0.05 seed 1
+   back 0.617 | numbers None classes  824 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by e quarter by ending rule first | latin | plant errors 0.0 seed 1
+   back 0.452 | numbers None classes  835 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by e quarter by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.020 | numbers None classes  804 | learned 2409 held 2072 | over C   20 E    8 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by ending quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.519 | numbers None classes  800 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by ending quarter by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.857 | numbers None classes  799 | learned 2409 held 2070 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by e rule first | latin | plant errors 0.0 seed 1
+   back 0.309 | numbers None classes  840 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by e rule tall variant cut | latin | plant errors 0.0 seed 1
+   back 0.867 | numbers None classes  825 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by e rule tall variant noe | latin | plant errors 0.0 seed 1
+   back 0.861 | numbers None classes  844 | learned 2409 held 2071 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by e rule tall variant own | latin | plant errors 0.0 seed 1
+   back 0.838 | numbers None classes  838 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.008 | numbers None classes  826 | learned 2409 held 2072 | over C   20 E   19 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by ending rule first | latin | plant errors 0.0 seed 1
+   back 0.091 | numbers None classes  865 | learned 2409 held 2072 | over C   15 E   14 | many_to_one.search x ring tables | hand 2 12 pages | Q ring by prefix quarter by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.689 | numbers None classes  721 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | R ring by e rule last | latin | plant errors 0.0 seed 1
+   back 0.870 | numbers None classes  828 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | R ring by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.881 | numbers None classes  684 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | R ring by ending rule last | latin | plant errors 0.0 seed 1
+   back 0.739 | numbers None classes  821 | learned 2409 held 2072 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 12 pages | R ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.479 | numbers None classes  841 | learned 1079 held  911 | over C   20 E    7 | additive_key.search | hand 2 12 pages | S k2s4 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.331 | numbers None classes  818 | learned 1190 held 1016 | over C   20 E    4 | additive_key.search | hand 2 12 pages | S k2s4 paragraph anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.188 | numbers None classes  860 | learned 1079 held  911 | over C   20 E   11 | additive_key.search | hand 2 12 pages | S k2s6 line anchors first keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.103 | numbers None classes  859 | learned 1079 held  911 | over C   16 E   14 | additive_key.search | hand 2 12 pages | S k2s6 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.239 | numbers None classes  875 | learned 1079 held  911 | over C   19 E    4 | additive_key.search | hand 2 12 pages | S k2s6 line anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.160 | numbers None classes  823 | learned 1190 held 1016 | over C   19 E   20 | additive_key.search | hand 2 12 pages | S k2s6 paragraph anchors first keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.088 | numbers None classes  811 | learned 1190 held 1016 | over C   10 E   17 | additive_key.search | hand 2 12 pages | S k2s6 paragraph anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.993 | numbers None classes  330 | learned  827 held  276 | over C   20 E   18 | additive_key.search | hand 2 3 pages | A digits_e line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.110 | numbers None classes  334 | learned  466 held  154 | over C   12 E   19 | additive_key.search | hand 2 3 pages | B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.253 | numbers None classes  332 | learned  295 held   99 | over C   16 E    4 | additive_key.search | hand 2 3 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.061 | numbers None classes  334 | learned  295 held   99 | over C   16 E    1 | additive_key.search | hand 2 3 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.704 | numbers None classes  302 | learned  979 held  324 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 3 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.849 | numbers None classes  334 | learned  979 held  324 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 3 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.238 | numbers None classes  334 | learned  438 held  143 | over C   19 E   13 | additive_key.search | hand 2 3 pages | S k2s4 line anchors first keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.586 | numbers None classes  537 | learned  385 held  307 | over C   20 E   20 | additive_key.search | hand 2 6 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.052 | numbers None classes  551 | learned  385 held  310 | over C    9 E    2 | additive_key.search | hand 2 6 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.879 | numbers None classes  551 | learned 1300 held 1045 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 6 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.816 | numbers None classes  528 | learned 1300 held 1045 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 6 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.354 | numbers None classes  515 | learned 1300 held 1045 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 6 pages | R ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.786 | numbers None classes  506 | learned 1300 held 1045 | over C   20 E   20 | many_to_one.search x ring tables | hand 2 6 pages | R ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.138 | numbers None classes 1394 | learned 1320 held 1341 | over C   19 E    9 | additive_key.search | hand 3 12 pages | B k2s8 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.140 | numbers None classes 1389 | learned 1365 held 1388 | over C   20 E   17 | additive_key.search | hand 3 12 pages | B k2s8 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.113 | numbers None classes 1439 | learned  825 held  843 | over C   18 E    8 | additive_key.search | hand 3 12 pages | B k3e line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.145 | numbers None classes 1380 | learned  898 held  913 | over C   20 E   14 | additive_key.search | hand 3 12 pages | B k3e paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.085 | numbers None classes 1430 | learned  825 held  843 | over C   20 E   18 | additive_key.search | hand 3 12 pages | B k3ending line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.073 | numbers None classes 1334 | learned  898 held  913 | over C   19 E   17 | additive_key.search | hand 3 12 pages | B k3prefix paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.112 | numbers None classes 1441 | learned  825 held  843 | over C   19 E    2 | additive_key.search | hand 3 12 pages | B k3sum line anchors first rule first | latin | plant errors 0.0 seed 1
+   back 0.148 | numbers None classes 1409 | learned  825 held  843 | over C   20 E   16 | additive_key.search | hand 3 12 pages | B k3sum line anchors first rule tall | latin | plant errors 0.05 seed 1
+   back 0.153 | numbers None classes 1420 | learned  825 held  843 | over C   20 E   11 | additive_key.search | hand 3 12 pages | B k3sum line anchors sum rule first | latin | plant errors 0.0 seed 1
+   back 0.116 | numbers None classes 1439 | learned  825 held  843 | over C   12 E    7 | additive_key.search | hand 3 12 pages | B k3sum line anchors sum rule last | latin | plant errors 0.0 seed 1
+   back 0.089 | numbers None classes 1449 | learned  825 held  843 | over C   20 E   16 | additive_key.search | hand 3 12 pages | B k3sum line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.061 | numbers None classes 1391 | learned  898 held  913 | over C   10 E   12 | additive_key.search | hand 3 12 pages | B k3sum paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.537 | numbers None classes 1336 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | C ring by e rule first | latin | plant errors 0.0 seed 1
+   back 0.725 | numbers None classes 1311 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | C ring by e rule tall | latin | plant errors 0.05 seed 1
+   back 0.951 | numbers None classes 1285 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | C ring by ending rule last | latin | plant errors 0.0 seed 1
+   back 0.914 | numbers None classes 1386 | learned 2772 held 2815 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.858 | numbers None classes 1393 | learned 2772 held 2815 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | C ring by prefix rule tall | latin | plant errors 0.05 seed 1
+   back 0.539 | numbers None classes 1383 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by e quarter by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.026 | numbers None classes 1359 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by e quarter by prefix rule first | latin | plant errors 0.0 seed 1
+   back 0.715 | numbers None classes 1406 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by e quarter by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.491 | numbers None classes 1343 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by ending quarter by e rule first | latin | plant errors 0.0 seed 1
+   back 0.375 | numbers None classes 1386 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by ending quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.274 | numbers None classes 1385 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by ending quarter by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.185 | numbers None classes 1335 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by e rule first | latin | plant errors 0.0 seed 1
+   back 0.272 | numbers None classes 1353 | learned 2772 held 2816 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by e rule tall variant cut | latin | plant errors 0.0 seed 1
+   back 0.206 | numbers None classes 1351 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by e rule tall variant noe | latin | plant errors 0.0 seed 1
+   back 0.072 | numbers None classes 1359 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by e rule tall variant own | latin | plant errors 0.0 seed 1
+   back 0.059 | numbers None classes 1370 | learned 2772 held 2817 | over C   20 E   19 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.092 | numbers None classes 1379 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by ending rule first | latin | plant errors 0.0 seed 1
+   back 0.149 | numbers None classes 1336 | learned 2772 held 2817 | over C   20 E   18 | many_to_one.search x ring tables | hand 3 12 pages | Q ring by prefix quarter by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.314 | numbers None classes 1307 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | R ring by e rule last | latin | plant errors 0.0 seed 1
+   back 0.968 | numbers None classes 1217 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | R ring by ending rule last | latin | plant errors 0.0 seed 1
+   back 0.655 | numbers None classes 1394 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | R ring by prefix rule first | latin | plant errors 0.0 seed 1
+   back 0.792 | numbers None classes 1209 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | R ring by prefix rule last | latin | plant errors 0.0 seed 1
+   back 0.807 | numbers None classes 1349 | learned 2772 held 2817 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 12 pages | R ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.132 | numbers None classes 1456 | learned 1236 held 1270 | over C   19 E   18 | additive_key.search | hand 3 12 pages | S k2s4 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.126 | numbers None classes 1425 | learned 1236 held 1269 | over C   19 E    1 | additive_key.search | hand 3 12 pages | S k2s6 line anchors first keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.096 | numbers None classes 1449 | learned 1236 held 1270 | over C   10 E   15 | additive_key.search | hand 3 12 pages | S k2s6 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.166 | numbers None classes 1373 | learned 1346 held 1375 | over C   20 E   12 | additive_key.search | hand 3 12 pages | S k2s6 paragraph anchors first keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.063 | numbers None classes 1384 | learned 1346 held 1376 | over C   17 E    7 | additive_key.search | hand 3 12 pages | S k2s6 paragraph anchors sum keys own rule tall | latin | plant errors 0.0 seed 1
+   back 0.574 | numbers None classes  496 | learned  850 held  392 | over C   20 E   18 | additive_key.search | hand 3 3 pages | A first line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.633 | numbers None classes  468 | learned  867 held  390 | over C   20 E   14 | additive_key.search | hand 3 3 pages | A first line streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.506 | numbers None classes  470 | learned  857 held  407 | over C   20 E   20 | additive_key.search | hand 3 3 pages | A length line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 1.000 | numbers None classes  472 | learned  466 held  217 | over C   20 E   19 | additive_key.search | hand 3 3 pages | B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.185 | numbers None classes  474 | learned  291 held  135 | over C    8 E    0 | additive_key.search | hand 3 3 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.081 | numbers None classes  509 | learned  291 held  135 | over C    7 E    2 | additive_key.search | hand 3 3 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.545 | numbers None classes  459 | learned  980 held  453 | over C   20 E   19 | many_to_one.search x ring tables | hand 3 3 pages | C ring by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.240 | numbers None classes  472 | learned  980 held  454 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 3 pages | C ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.769 | numbers None classes  461 | learned  980 held  454 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 3 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.229 | numbers None classes  477 | learned  980 held  454 | over C   20 E   18 | many_to_one.search x ring tables | hand 3 3 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.628 | numbers None classes  487 | learned  980 held  454 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 3 pages | R ring by ending rule tall | latin | plant errors 0.0 seed 1
+   back 0.543 | numbers None classes  828 | learned 1171 held 1121 | over C   20 E   20 | additive_key.search | hand 3 6 pages | A length line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1
+   back 0.211 | numbers None classes  839 | learned  647 held  634 | over C   20 E   20 | additive_key.search | hand 3 6 pages | B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1
+   back 0.258 | numbers None classes  869 | learned  405 held  400 | over C   14 E   12 | additive_key.search | hand 3 6 pages | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.177 | numbers None classes  897 | learned  405 held  400 | over C    2 E   16 | additive_key.search | hand 3 6 pages | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1
+   back 0.841 | numbers None classes  832 | learned 1359 held 1330 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 6 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1
+   back 0.776 | numbers None classes  818 | learned 1359 held 1330 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 6 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1
+   back 0.532 | numbers None classes  752 | learned 1359 held 1330 | over C   20 E   20 | many_to_one.search x ring tables | hand 3 6 pages | R ring by prefix rule tall | latin | plant errors 0.0 seed 1
+
+== summary: unread plants by fact, stretch and whether the key was found
+   I419 | f57r+f66r        | many_to_one.search                 | key not found          | 17
+   I419 | hand 2 12 pages  | many_to_one.search                 | key found, unread      | 1
+   I419 | hand 2 12 pages  | many_to_one.search                 | key not found          | 9
+   I419 | hand 2 3 pages   | many_to_one.search                 | key found, unread      | 2
+   I419 | hand 2 3 pages   | many_to_one.search                 | key not found          | 14
+   I419 | hand 2 6 pages   | many_to_one.search                 | key not found          | 10
+   I419 | hand 3 12 pages  | many_to_one.search                 | key found, unread      | 3
+   I419 | hand 3 12 pages  | many_to_one.search                 | key not found          | 9
+   I419 | hand 3 3 pages   | many_to_one.search                 | key not found          | 17
+   I419 | hand 3 6 pages   | many_to_one.search                 | key not found          | 15
+   I421 | hand 2 12 pages  | many_to_one.search                 | key found, unread      | 19
+   I421 | hand 2 12 pages  | many_to_one.search                 | key not found          | 12
+   I421 | hand 2 3 pages   | many_to_one.search                 | key not found          | 3
+   I421 | hand 2 6 pages   | many_to_one.search                 | key found, unread      | 3
+   I421 | hand 3 12 pages  | many_to_one.search                 | key found, unread      | 9
+   I421 | hand 3 12 pages  | many_to_one.search                 | key not found          | 7
+   I422 | f57r+f66r        | additive_key.search                | key found, unread      | 2
+   I422 | f57r+f66r        | additive_key.search                | key not found          | 4
+   I422 | hand 2 12 pages  | additive_key.search                | key found, unread      | 1
+   I422 | hand 2 12 pages  | additive_key.search                | key not found          | 7
+   I422 | hand 2 3 pages   | additive_key.search                | key not found          | 3
+   I422 | hand 2 6 pages   | additive_key.search                | key not found          | 3
+   I422 | hand 3 12 pages  | additive_key.search                | key found, unread      | 1
+   I422 | hand 3 12 pages  | additive_key.search                | key not found          | 10
+   I422 | hand 3 3 pages   | additive_key.search                | key not found          | 3
+   I422 | hand 3 6 pages   | additive_key.search                | key not found          | 3
+   I423 | hand 2 12 pages  | additive_key.search + settings     | key found, unread      | 2
+   I423 | hand 2 12 pages  | additive_key.search + settings     | key not found          | 6
+   I423 | hand 2 3 pages   | additive_key.search + settings     | key not found          | 1
+   I423 | hand 3 12 pages  | additive_key.search + settings     | key found, unread      | 3
+   I423 | hand 3 12 pages  | additive_key.search + settings     | key not found          | 9
+   I423 | hand 3 3 pages   | additive_key.search + settings     | key not found          | 1
+   I423 | hand 3 6 pages   | additive_key.search + settings     | key not found          | 2
+   I423 | special          | additive_key.search + settings     | key not found          | 9
+   I428 | f57r+f66r        | additive_key.search                | key not found          | 9
+   I428 | f57r+f66r        | many_to_one.search x ring tables   | key found, unread      | 2
+   I428 | f57r+f66r        | many_to_one.search x ring tables   | key not found          | 5
+   I428 | hand 2 12 pages  | additive_key.search                | key not found          | 26
+   I428 | hand 2 12 pages  | many_to_one.search x ring tables   | key not found          | 20
+   I428 | hand 2 3 pages   | additive_key.search                | key found, unread      | 1
+   I428 | hand 2 3 pages   | additive_key.search                | key not found          | 4
+   I428 | hand 2 3 pages   | many_to_one.search x ring tables   | key not found          | 2
+   I428 | hand 2 6 pages   | additive_key.search                | key not found          | 2
+   I428 | hand 2 6 pages   | many_to_one.search x ring tables   | key not found          | 4
+   I428 | hand 3 12 pages  | additive_key.search                | key not found          | 17
+   I428 | hand 3 12 pages  | many_to_one.search x ring tables   | key found, unread      | 3
+   I428 | hand 3 12 pages  | many_to_one.search x ring tables   | key not found          | 20
+   I428 | hand 3 3 pages   | additive_key.search                | key found, unread      | 1
+   I428 | hand 3 3 pages   | additive_key.search                | key not found          | 5
+   I428 | hand 3 3 pages   | many_to_one.search x ring tables   | key not found          | 5
+   I428 | hand 3 6 pages   | additive_key.search                | key not found          | 4
+   I428 | hand 3 6 pages   | many_to_one.search x ring tables   | key not found          | 3

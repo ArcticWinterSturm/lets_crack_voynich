@@ -1,0 +1,52 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+back = held-out letters read as planted; C, E = the battery on the held-out part; found / planted = bits per letter of the learning part (staged_common, Planted); as planted = learning words the found key reads as planted; consistent = learning words written as the letter of their class
+
+== I419 | gate | hand 2 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1 | stored back 0.918
+   old    seed 1 | back 0.918 | C -3.856 E 0.403 | found -8.813 planted -8.893 (+0.080) as planted 0.90 consistent 1.00 | letters 550 / 149 | 2 s
+   staged seed 1 | back 0.891 | C -3.760 E 0.517 | found -8.813 planted -8.898 (+0.084) as planted 0.89 consistent 1.00 | letters 550 / 149 | 6 s
+   staged seed 2 | back 0.918 | C -3.856 E 0.403 | found -8.813 planted -8.893 (+0.080) as planted 0.90 consistent 1.00 | letters 550 / 149 | 6 s
+   direct seed 1 | back 0.891 | C -3.760 E 0.517 | found -8.813 planted -8.898 (+0.084) as planted 0.89 consistent 1.00 | letters 550 / 149 | 6 s
+   direct seed 2 | back 0.918 | C -3.856 E 0.403 | found -8.813 planted -8.893 (+0.080) as planted 0.90 consistent 1.00 | letters 550 / 149 | 6 s
+
+== I419 | gate | hand 3 3 pages | K48 pair drop | latin | plant free errors 0.0 seed 1 | stored back 0.175
+   old    seed 1 | back 0.175 | C -4.051 E 0.522 | found -8.350 planted -8.836 (+0.486) as planted 0.19 consistent 1.00 | letters 399 / 182 | 2 s
+   staged seed 1 | back 0.141 | C -4.195 E 0.511 | found -8.353 planted -8.788 (+0.435) as planted 0.17 consistent 1.00 | letters 399 / 182 | 6 s
+   staged seed 2 | back 0.130 | C -4.145 E 0.478 | found -8.404 planted -8.791 (+0.387) as planted 0.13 consistent 1.00 | letters 399 / 182 | 6 s
+   direct seed 1 | back 0.141 | C -4.195 E 0.511 | found -8.353 planted -8.788 (+0.435) as planted 0.17 consistent 1.00 | letters 399 / 182 | 6 s
+   direct seed 2 | back 0.130 | C -4.145 E 0.478 | found -8.404 planted -8.791 (+0.387) as planted 0.13 consistent 1.00 | letters 399 / 182 | 6 s
+
+== I419 | probe | hand 3 6 pages | K64 pair drop | latin | plant free errors 0.0 seed 1 | stored back 0.325
+   old    seed 1 | back 0.325 | C -4.166 E 0.456 | found -8.823 planted -9.200 (+0.377) as planted 0.34 consistent 1.00 | letters 571 / 478 | 4 s
+   staged seed 1 | back 0.412 | C -4.136 E 0.487 | found -8.846 planted -9.137 (+0.290) as planted 0.40 consistent 1.00 | letters 571 / 478 | 9 s
+   staged seed 2 | back 0.513 | C -4.276 E 0.525 | found -8.842 planted -9.158 (+0.316) as planted 0.50 consistent 1.00 | letters 571 / 478 | 8 s
+   direct seed 1 | back 0.412 | C -4.136 E 0.487 | found -8.846 planted -9.137 (+0.290) as planted 0.40 consistent 1.00 | letters 571 / 478 | 9 s
+   direct seed 2 | back 0.513 | C -4.276 E 0.525 | found -8.842 planted -9.158 (+0.316) as planted 0.50 consistent 1.00 | letters 571 / 478 | 8 s
+
+== I419 | probe | hand 2 12 pages | K64 pair class | latin | plant free errors 0.0 seed 1 | stored back 0.202
+   old    seed 1 | back 0.202 | C -4.460 E 0.512 | found -12.218 planted -12.527 (+0.309) as planted 0.23 consistent 1.00 | letters 2409 / 2072 | 9 s
+   staged seed 1 | back 0.189 | C -4.439 E 0.493 | found -12.220 planted -12.531 (+0.310) as planted 0.22 consistent 1.00 | letters 2409 / 2072 | 22 s
+   staged seed 2 | back 0.104 | C -4.421 E 0.549 | found -12.230 planted -12.534 (+0.303) as planted 0.11 consistent 1.00 | letters 2409 / 2072 | 21 s
+   direct seed 1 | back 0.189 | C -4.439 E 0.493 | found -12.220 planted -12.531 (+0.310) as planted 0.22 consistent 1.00 | letters 2409 / 2072 | 22 s
+   direct seed 2 | back 0.104 | C -4.421 E 0.549 | found -12.230 planted -12.534 (+0.303) as planted 0.11 consistent 1.00 | letters 2409 / 2072 | 22 s
+
+== I419 | probe | hand 3 12 pages | K48 pair class | latin | plant free errors 0.0 seed 1 | stored back 0.068
+   old    seed 1 | back 0.068 | C -4.317 E 0.612 | found -13.183 planted -13.521 (+0.338) as planted 0.04 consistent 1.00 | letters 2772 / 2817 | 8 s
+   staged seed 1 | back 0.081 | C -4.284 E 0.616 | found -13.191 planted -13.513 (+0.323) as planted 0.07 consistent 1.00 | letters 2772 / 2817 | 19 s
+   staged seed 2 | back 0.045 | C -4.322 E 0.611 | found -13.185 planted -13.508 (+0.324) as planted 0.02 consistent 1.00 | letters 2772 / 2817 | 20 s
+   direct seed 1 | back 0.081 | C -4.284 E 0.616 | found -13.191 planted -13.513 (+0.323) as planted 0.07 consistent 1.00 | letters 2772 / 2817 | 20 s
+   direct seed 2 | back 0.045 | C -4.322 E 0.611 | found -13.185 planted -13.508 (+0.324) as planted 0.02 consistent 1.00 | letters 2772 / 2817 | 19 s
+
+== I419 | gate | f57r+f66r 2 pages | K48 pair drop | latin | plant free errors 0.0 seed 1 | stored back 0.087
+   old    seed 1 | back 0.087 | C -3.122 E 0.522 | found -5.960 planted -7.960 (+2.001) as planted 0.03 consistent 1.00 | letters 119 / 23 | 1 s
+   staged seed 1 | back 0.130 | C -3.128 E 0.783 | found -5.990 planted -7.329 (+1.339) as planted 0.08 consistent 1.00 | letters 119 / 23 | 3 s
+   staged seed 2 | back 0.130 | C -3.077 E 0.826 | found -6.015 planted -7.785 (+1.770) as planted 0.18 consistent 1.00 | letters 119 / 23 | 3 s
+   direct seed 1 | back 0.130 | C -3.128 E 0.783 | found -5.990 planted -7.329 (+1.339) as planted 0.08 consistent 1.00 | letters 119 / 23 | 3 s
+   direct seed 2 | back 0.130 | C -3.077 E 0.826 | found -6.015 planted -7.785 (+1.770) as planted 0.18 consistent 1.00 | letters 119 / 23 | 3 s
+
+== I419 | probe | f57r+f66r 2 pages | K48 pair class | latin | plant free errors 0.0 seed 1 | stored back 0.031
+   old    seed 1 | back 0.031 | C -3.858 E 0.655 | found -9.210 planted -9.978 (+0.768) as planted 0.00 consistent 1.00 | letters 289 / 87 | 1 s
+   staged seed 1 | back 0.031 | C -3.839 E 0.747 | found -9.214 planted -9.989 (+0.775) as planted 0.03 consistent 1.00 | letters 289 / 87 | 4 s
+   staged seed 2 | back 0.031 | C -3.829 E 0.736 | found -9.226 planted -10.033 (+0.807) as planted 0.00 consistent 1.00 | letters 289 / 87 | 4 s
+   direct seed 1 | back 0.031 | C -3.839 E 0.747 | found -9.214 planted -9.989 (+0.775) as planted 0.03 consistent 1.00 | letters 289 / 87 | 4 s
+   direct seed 2 | back 0.031 | C -3.829 E 0.736 | found -9.226 planted -10.033 (+0.807) as planted 0.00 consistent 1.00 | letters 289 / 87 | 4 s
+

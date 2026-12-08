@@ -1,0 +1,28 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+over = draws (of 20) under the text's C / E, null by null
+
+f57r+f88v>f66r 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 218 learned 286 held | back 0.84 | C -3.297 E 0.832 unread 0.010 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f57r+f88v>f66r 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 218 learned 286 held | back 0.84 | C -3.297 E 0.832 unread 0.010 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f57r+f88v>f66r 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 218 learned 289 held | back 0.97 | C -3.184 E 0.917 unread 0.000 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f66r>f88v 2 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 289 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/17 | READ False
+f66r>f88v 2 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 289 learned 131 held | back 0.20 | C -3.922 E 0.511 unread 0.000 | over line 17/16 | READ False
+f66r>f88v 2 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 289 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/20 adjust 19/10 | READ False
+f66r>f88v 2 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 289 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/19 | READ False
+f66r>f88v 2 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 289 learned 131 held | back 0.69 | C -3.709 E 0.542 unread 0.000 | over line 20/14 | READ False
+f66r>f88v 2 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 289 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/19 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/16 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/20 adjust 18/12 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/16 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/19 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/20 adjust 13/12 | READ False
+f66r+f57r>f88v 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 376 learned 131 held | back 1.00 | C -3.651 E 0.588 unread 0.000 | over line 20/19 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 420 learned 87 held | back 1.00 | C -3.567 E 0.563 unread 0.000 | over line 19/13 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor tall bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 420 learned 87 held | back 1.00 | C -3.567 E 0.563 unread 0.000 | over line 20/12 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 420 learned 87 held | back 1.00 | C -3.567 E 0.563 unread 0.000 | over line 20/13 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 420 learned 87 held | back 1.00 | C -3.567 E 0.563 unread 0.000 | over line 18/15 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 420 learned 86 held | back 1.00 | C -3.346 E 0.686 unread 0.011 | over line 20/20 adjust 20/18 | READ False
+f66r+f88v>f57r 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 420 learned 86 held | back 1.00 | C -3.346 E 0.686 unread 0.011 | over line 20/19 | READ False
+f57r+f88v>f66r 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 218 learned 289 held | back 0.97 | C -3.184 E 0.917 unread 0.000 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f57r+f88v>f66r 3 pages | sum near anchor first bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 218 learned 289 held | back 0.97 | C -3.184 E 0.917 unread 0.000 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f57r+f88v>f66r 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 1 | letters 218 learned 289 held | back 0.97 | C -3.184 E 0.917 unread 0.000 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True
+f57r+f88v>f66r 3 pages | sum near anchor last bare common | latin | plant errors 0.0 seed 1 | seed 2 | letters 218 learned 289 held | back 0.97 | C -3.184 E 0.917 unread 0.000 | over line 20/20 adjust 20/20 r2_order 20/20 | READ True

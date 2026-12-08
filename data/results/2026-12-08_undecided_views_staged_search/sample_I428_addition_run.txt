@@ -1,0 +1,38 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+back = held-out letters read as planted; C, E = the battery on the held-out part; found / planted = bits per letter of the learning part (staged_common, Planted); as planted = learning words the found key reads as planted; consistent = learning words written as the letter of their class
+
+== I428+ | hand 3 12 pages | Q ring by prefix quarter by e rule tall | latin | plant errors 0.0 seed 1 | stored back 0.059
+   old    seed 1 | back 0.059 | C -4.412 E 0.464 | found -12.166 planted -12.124 (-0.042) as planted 0.06 consistent 0.74 | letters 2772 / 2817 | 12 s
+   staged seed 1 | back 0.568 | C -4.148 E 0.502 | found -11.792 planted -12.124 (+0.332) as planted 0.58 consistent 0.74 | letters 2772 / 2817 | 44 s
+   staged seed 2 | back 0.600 | C -4.290 E 0.424 | found -11.978 planted -12.124 (+0.146) as planted 0.59 consistent 0.74 | letters 2772 / 2817 | 33 s
+   direct seed 1 | back 0.568 | C -4.148 E 0.502 | found -11.792 planted -12.124 (+0.332) as planted 0.58 consistent 0.74 | letters 2772 / 2817 | 40 s
+   direct seed 2 | back 0.600 | C -4.290 E 0.424 | found -11.978 planted -12.124 (+0.146) as planted 0.59 consistent 0.74 | letters 2772 / 2817 | 34 s
+
+== I428+ | hand 2 12 pages | S k2s6 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1 | stored back 0.103
+   old    seed 1 | back 0.103 | C -4.988 E 0.410 | found - planted - as planted - consistent - | letters 1079 / 911 | 16 s
+   staged seed 1 | back 0.068 | C -4.966 E 0.403 | found - planted - as planted - consistent - | letters 1079 / 911 | 19 s
+   staged seed 2 | back 0.119 | C -4.969 E 0.367 | found - planted - as planted - consistent - | letters 1079 / 911 | 19 s
+   direct seed 1 | back 0.982 | C -3.332 E 0.769 | found - planted - as planted - consistent - | letters 1079 / 911 | 34 s
+   direct seed 2 | back 0.982 | C -3.332 E 0.769 | found - planted - as planted - consistent - | letters 1079 / 911 | 35 s
+
+== I428+ | hand 2 12 pages | A digits_e paragraph streams 2 keys shared rule last | latin | plant errors 0.0 seed 1 | stored back 0.056
+   old    seed 1 | back 0.056 | C -4.263 E 0.459 | found -11.060 planted -10.139 (-0.922) as planted 0.06 consistent 1.00 | letters 1700 / 1491 | 13 s
+   staged seed 1 | back 0.983 | C -3.318 E 0.754 | found -10.122 planted -10.139 (+0.016) as planted 0.98 consistent 1.00 | letters 1700 / 1491 | 17 s
+   staged seed 2 | back 0.983 | C -3.318 E 0.754 | found -10.122 planted -10.139 (+0.016) as planted 0.98 consistent 1.00 | letters 1700 / 1491 | 19 s
+   direct seed 1 | back 0.983 | C -3.318 E 0.754 | found -10.122 planted -10.139 (+0.016) as planted 0.98 consistent 1.00 | letters 1700 / 1491 | 30 s
+   direct seed 2 | back 0.983 | C -3.318 E 0.754 | found -10.122 planted -10.139 (+0.016) as planted 0.98 consistent 1.00 | letters 1700 / 1491 | 29 s
+
+== I428+ | hand 3 12 pages | R ring by e rule last | latin | plant errors 0.0 seed 1 | stored back 0.314
+   old    seed 1 | back 0.314 | C -3.814 E 0.539 | found -11.881 planted -10.770 (-1.111) as planted 0.32 consistent 1.00 | letters 2772 / 2817 | 14 s
+   staged seed 1 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 52 s
+   staged seed 2 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 52 s
+   direct seed 1 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 52 s
+   direct seed 2 | back 1.000 | C -3.152 E 0.817 | found -10.770 planted -10.770 (+0.000) as planted 1.00 consistent 1.00 | letters 2772 / 2817 | 52 s
+
+== I428+ | f57r+f66r 2 pages | A first line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1 | stored back 0.301
+   old    seed 1 | back 0.301 | C -3.476 E 0.603 | found -7.685 planted -7.503 (-0.182) as planted 0.38 consistent 1.00 | letters 248 / 73 | 4 s
+   staged seed 1 | back 0.027 | C -3.706 E 0.479 | found -7.675 planted -7.503 (-0.172) as planted 0.06 consistent 1.00 | letters 248 / 73 | 6 s
+   staged seed 2 | back 0.329 | C -3.569 E 0.479 | found -7.706 planted -7.503 (-0.203) as planted 0.44 consistent 1.00 | letters 248 / 73 | 6 s
+   direct seed 1 | back 0.123 | C -3.509 E 0.603 | found -7.455 planted -7.503 (+0.048) as planted 0.10 consistent 1.00 | letters 248 / 73 | 9 s
+   direct seed 2 | back 0.274 | C -3.425 E 0.644 | found -7.404 planted -7.503 (+0.099) as planted 0.38 consistent 1.00 | letters 248 / 73 | 9 s
+

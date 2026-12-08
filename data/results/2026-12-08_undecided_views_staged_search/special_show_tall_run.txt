@@ -1,0 +1,600 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+over = draws (of 20) under the text's C / E, null by null
+
+cell: f57r+f88v>f66r 3 pages | sum near anchor tall bare common | latin | manuscript; learned on 218 words, 24 parameters
+alphabet on the row, places 1..17: o f b n p s l t u r d g c e m a i
+
+f66r (HELD OUT)
+f66r.50
+  word        stem      adjustment    place  key  solver  null
+  pdaiin      pdain     -/e-/aiin         7  l    a       n
+  oteedy      ty        o/e2/eedy        12  g    p       d
+  opchedy     pchy      o/e1/edy         11  d    t       o
+  chap        chap      -/e-/-            6  s    i       m
+  chefchy     chepchy   -/e1/y            8  t    o       n
+  shddy       shdy      -/e-/dy           2  f    d       p
+  ypches      pches     y/e1/-            8  t    o       g
+  cholpchd    cholpchd  -/e-/-            6  s    i       m
+  okedals     kedals    o/e1/-            7  l    a       i
+  key:    lgdstftsl
+  solver: aptiodoia
+  null:   ndomnpgmi
+f66r.51
+  word        stem      adjustment    place  key  solver  null
+  sair        sair      -/e-/-            9  u    s       b
+  shekey      sheky     -/e1,1/ey         5  p    t       g
+  qokeedar    kedar     qo/e2/-           6  s    i       o
+  okal        kal       o/e-/-            6  s    i       o
+  okedy       ky        o/e1/edy          9  u    s       s
+  qokeedy     ky        qo/e2/eedy        8  t    o       i
+  qokal       kal       qo/e-/-           6  s    i       o
+  okedy       ky        o/e1/edy          9  u    s       s
+  qokshd      kshd      qo/e-/-           6  s    i       o
+  key:    upssutsus
+  solver: stiisoisi
+  null:   bgoosioso
+f66r.52
+  word        stem      adjustment    place  key  solver  null
+  ykshedy     kshy      y/e1/edy          8  t    o       s
+  chady       chay      -/e-/dy          14  e    e       e
+  cthdy       cthy      -/e-/dy          14  e    e       e
+  qokees      kes       qo/e2/-           6  s    i       o
+  cheeo       cheo      -/e2/-           13  c    n       a
+  okchody     kchoy     o/e-/dy           8  t    o       i
+  chekeey     cheky     -/e1,2/eey        7  l    a       n
+  chedy       chy       -/e1/edy         15  m    u       l
+  chckhy      chckhy    -/e-/y           13  c    n       e
+  key:    teesctlmc
+  solver: oeeinoaun
+  null:   seeoainle
+f66r.53
+  word        stem      adjustment    place  key  solver  null
+  shdy        shy       -/e-/dy          14  e    e       e
+  qotedy      ty        qo/e1/edy        13  c    n       n
+  chdy        chy       -/e-/dy          14  e    e       e
+  chedy       chy       -/e1/edy         15  m    u       l
+  qotedal     tedal     qo/e1/-          11  d    t       d
+  chcpheor    chcpheor  -/e1/-           14  e    e       r
+  ykady       kay       y/e-/dy           7  l    a       i
+  dar         dar       -/e-/-           17  i    i       s
+  qotey       ty        qo/e1/ey         12  g    p       n
+  kolar       kolar     -/e-/-            4  n    r       n
+  key:    ecemdelign
+  solver: eneuteaipr
+  null:   eneldrisnn
+f66r.54
+  word        stem      adjustment    place  key  solver  null
+  qokeeody    keoy      qo/e2/dy          8  t    o       i
+  qokeody     keoy      qo/e1/dy          9  u    s       s
+  qokeody     keoy      qo/e1/dy          9  u    s       s
+  qokar       kar       qo/e-/-           6  s    i       o
+  sheky       sheky     -/e1/y            6  s    i       o
+  qokeeody    keoy      qo/e2/dy          8  t    o       i
+  okedy       ky        o/e1/edy          9  u    s       s
+  kodary      kodary    -/e-/y            5  p    t       g
+  key:    tuusstup
+  solver: ossiiost
+  null:   issooisg
+f66r.55
+  word        stem      adjustment    place  key  solver  null
+  ykeeody     keoy      y/e2/dy           7  l    a       i
+  choekeey    choeky    -/e1,2/eey        7  l    a       n
+  okeody      keoy      o/e1/dy           9  u    s       s
+  chekeody    chekeoy   -/e1,1/dy         6  s    i       g
+  qokeey      ky        qo/e2/eey         7  l    a       i
+  dyky        dyky      -/e-/y            5  p    t       g
+  chctho      chctho    -/e-/-           15  m    u       c
+  rotaiin     rotain    -/e-/aiin         9  u    s       m
+  key:    lluslpmu
+  solver: aasiatus
+  null:   insgigcm
+f66r.56
+  word        stem      adjustment    place  key  solver  null
+  dsheol      dsheol    -/e1/-            1  o    c       p
+  okaiin      kain      o/e-/aiin         7  l    a       s
+  sheodaiin   sheodain  -/e1/aiin        15  m    u       l
+  key:    olm
+  solver: cau
+  null:   psl
+f66r.57
+  word        stem      adjustment    place  key  solver  null
+  tocpheey    tocphy    -/e2/eey          9  u    s       u
+  dol         dol       -/e-/-           17  i    i       s
+  kaody       kaoy      -/e-/dy           6  s    i       g
+  qokeody     keoy      qo/e1/dy          9  u    s       s
+  qokshy      kshy      qo/e-/y           7  l    a       i
+  qopaiin     pain      qo/e-/aiin        9  u    s       o
+  dair        dair      -/e-/-           17  i    i       s
+  yko         ko        y/e-/-            5  p    t       o
+  das         das       -/e-/-           17  i    i       s
+  okyd        kyd       o/e-/-            6  s    i       o
+  key:    uisuluipis
+  solver: siisasitii
+  null:   usgsiososo
+f66r.58
+  word        stem      adjustment    place  key  solver  null
+  dsholdaiir  dsholdaiir-/e-/-           17  i    i       s
+  dalky       dalky     -/e-/y            5  p    t       g
+  shky        shky      -/e-/y            5  p    t       g
+  qoky        ky        qo/e-/y           7  l    a       i
+  shekair     shekair   -/e1/-            5  p    t       g
+  choty       choty     -/e-/y            9  u    s       u
+  dar         dar       -/e-/-           17  i    i       s
+  okeey       ky        o/e2/eey          7  l    a       i
+  shdy        shy       -/e-/dy          14  e    e       e
+  ykol        kol       y/e-/-            5  p    t       o
+  key:    ipplpuilep
+  solver: ittatsiaet
+  null:   sggigusieo
+f66r.59
+  word        stem      adjustment    place  key  solver  null
+  qocheky     cheky     qo/e1/y           8  t    o       s
+  shcthy      shcthy    -/e-/y           13  c    n       e
+  dalal       dalal     -/e-/-           17  i    i       s
+  shedy       shy       -/e1/edy         15  m    u       l
+  chetar      chetar    -/e1/-            9  u    s       u
+  sheod       sheod     -/e1/-           14  e    e       r
+  shokaiir    shokaiir  -/e-/-            4  n    r       n
+  chckhey     chckhy    -/e1/ey          14  e    e       l
+  dard        dard      -/e-/-           17  i    i       s
+  key:    tcimuenei
+  solver: oniuserei
+  null:   seslurnls
+f66r.60
+  word        stem      adjustment    place  key  solver  null
+  shor        shor      -/e-/-           15  m    u       c
+  sheodal     sheodal   -/e1/-           14  e    e       r
+  sholdy      sholy     -/e-/dy          17  i    i       t
+  qokchedy    kchy      qo/e1/edy         9  u    s       s
+  qopchy      pchy      qo/e-/y           9  u    s       g
+  qoty        ty        qo/e-/y          11  d    t       d
+  chedaiir    chedaiir  -/e1/-           14  e    e       r
+  chees       ches      -/e2/-           13  c    n       a
+  kardy       kary      -/e-/dy           6  s    i       g
+  key:    meiuudecs
+  solver: ueissteni
+  null:   crtsgdrag
+f66r.61
+  word        stem      adjustment    place  key  solver  null
+  qokchey     kchy      qo/e1/ey          8  t    o       s
+  qokaiir     kaiir     qo/e-/-           6  s    i       o
+  cheky       cheky     -/e1/y            6  s    i       o
+  daly        daly      -/e-/y            1  o    c       p
+  daiin       dain      -/e-/aiin         1  o    c       c
+  dalshedy    dalshy    -/e1/edy          3  b    x       c
+  chedy       chy       -/e1/edy         15  m    u       l
+  lkarol      lkarol    -/e-/-            4  n    r       n
+  okedy       ky        o/e1/edy          9  u    s       s
+  key:    tssoobmnu
+  solver: oiiccxurs
+  null:   soopcclns
+f66r.62
+  word        stem      adjustment    place  key  solver  null
+  ol          ol        -/e-/-           15  m    u       c
+  cheeky      cheky     -/e2/y            5  p    t       g
+  daiir       daiir     -/e-/-           17  i    i       s
+  chky        chky      -/e-/y            5  p    t       g
+  axor        axor      -/e-/-            .  .    .       .
+  akar        akar      -/e-/-            4  n    r       n
+  sh          sh        -/e-/-           14  e    e       a
+  y           y         -/e-/-           12  g    p       r
+  daiin       dain      -/e-/aiin         1  o    c       c
+  key:    mpip.nego
+  solver: utit.repc
+  null:   cgsg.narc
+f66r.63
+  word        stem      adjustment    place  key  solver  null
+  pchof       pchop     -/e-/-            6  s    i       m
+  sholfosdaiinsholposdain-/e-/aiin         7  l    a       n
+  qotar       tar       qo/e-/-          10  r    l       m
+  otalor      talor     o/e-/-           10  r    l       m
+  fchedys     pchedys   -/e1/-            7  l    a       d
+  chedy       chy       -/e1/edy         15  m    u       l
+  dar         dar       -/e-/-           17  i    i       s
+  odair       odair     -/e-/-           15  m    u       c
+  ofaram      param     o/e-/-            8  t    o       n
+  key:    slrrlmimt
+  solver: iallauiuo
+  null:   mnmmdlscn
+f66r.64
+  word        stem      adjustment    place  key  solver  null
+  dalcheeeky  dalcheky  -/e3/y            7  l    a       n
+  sheol       sheol     -/e1/-           14  e    e       r
+  dairody     dairoy    -/e-/dy           2  f    d       p
+  chekchy     chekchy   -/e1/y            6  s    i       o
+  shed        shed      -/e1/-           14  e    e       r
+  ykesho      kesho     y/e1/-            6  s    i       i
+  l           l         -/e-/-           16  a    m       p
+  lor         lor       -/e-/-           16  a    m       p
+  sheor       sheor     -/e1/-           14  e    e       r
+  cheal       cheal     -/e1/-           14  e    e       r
+  key:    lefsesaaee
+  solver: aedieimmee
+  null:   nrporipprr
+f66r.65
+  word        stem      adjustment    place  key  solver  null
+  dorshedy    dorshy    -/e1/edy          3  b    x       c
+  okar        kar       o/e-/-            6  s    i       o
+  shedy       shy       -/e1/edy         15  m    u       l
+  kcheody     kcheoy    -/e1/dy           7  l    a       o
+  chxar       chxar     -/e-/-            .  .    .       .
+  daly        daly      -/e-/y            1  o    c       p
+  fchdar      pchdar    -/e-/-            6  s    i       m
+  cheor       cheor     -/e1/-           14  e    e       r
+  aly         aly       -/e-/y           13  c    n       e
+  ry          ry        -/e-/y            2  f    d       s
+  key:    bsml.osecf
+  solver: xiua.ciend
+  null:   colo.pmres
+f66r.66
+  word        stem      adjustment    place  key  solver  null
+  shor        shor      -/e-/-           15  m    u       c
+  shckheody   shckheoy  -/e1/dy          16  a    m       e
+  dal         dal       -/e-/-           17  i    i       s
+  shedy       shy       -/e1/edy         15  m    u       l
+  qokor       kor       qo/e-/-           6  s    i       o
+  al          al        -/e-/-           14  e    e       a
+  shes        shes      -/e1/-           14  e    e       r
+  key:    maimsee
+  solver: umiuiee
+  null:   cesloar
+f66r.67
+  word        stem      adjustment    place  key  solver  null
+  psheody     psheoy    -/e1/dy           9  u    s       n
+  cfhol       cphol     -/e-/-           15  m    u       c
+  shofol      shopol    -/e-/-            6  s    i       m
+  okeody      keoy      o/e1/dy           9  u    s       s
+  qokaldy     kaly      qo/e-/dy          8  t    o       i
+  ytarody     taroy     y/e-/dy          11  d    t       d
+  shedy       shy       -/e1/edy         15  m    u       l
+  shedy       shy       -/e1/edy         15  m    u       l
+  dair        dair      -/e-/-           17  i    i       s
+  key:    umsutdmmi
+  solver: suisotuui
+  null:   ncmsidlls
+f66r.68
+  word        stem      adjustment    place  key  solver  null
+  sair        sair      -/e-/-            9  u    s       b
+  ol          ol        -/e-/-           15  m    u       c
+  daiin       dain      -/e-/aiin         1  o    c       c
+  daiin       dain      -/e-/aiin         1  o    c       c
+  dal         dal       -/e-/-           17  i    i       s
+  dol         dol       -/e-/-           17  i    i       s
+  cheody      cheoy     -/e1/dy          16  a    m       e
+  dairaly     dairaly   -/e-/y            1  o    c       p
+  dairal      dairal    -/e-/-           17  i    i       s
+  dolar       dolar     -/e-/-           17  i    i       s
+  shy         shy       -/e-/y           13  c    n       e
+  dor         dor       -/e-/-           17  i    i       s
+  key:    umooiiaoiici
+  solver: succiimciini
+  null:   bcccssepsses
+f66r.69
+  word        stem      adjustment    place  key  solver  null
+  tosheo      tosheo    -/e1/-            9  u    s       u
+  qokaldy     kaly      qo/e-/dy          8  t    o       i
+  oky         ky        o/e-/y            7  l    a       i
+  ol          ol        -/e-/-           15  m    u       c
+  kcheeky     kcheky    -/e2/y            5  p    t       g
+  qoky        ky        qo/e-/y           7  l    a       i
+  dary        dary      -/e-/y            1  o    c       p
+  okees       kes       o/e2/-            6  s    i       o
+  oly         oly       -/e-/y           16  a    m       t
+  key:    utlmplosa
+  solver: soautacim
+  null:   uiicgipot
+f66r.70
+  word        stem      adjustment    place  key  solver  null
+  todeeey     tody      -/e3/eeey        11  d    t       f
+  keody       keoy      -/e1/dy           7  l    a       o
+  chdy        chy       -/e-/dy          14  e    e       e
+  keody       keoy      -/e1/dy           7  l    a       o
+  shedy       shy       -/e1/edy         15  m    u       l
+  shekeefy    shekepy   -/e1,2/y          7  l    a       n
+  chdy        chy       -/e-/dy          14  e    e       e
+  sheol       sheol     -/e1/-           14  e    e       r
+  shol        shol      -/e-/-           15  m    u       c
+  kedy        ky        -/e1/edy          7  l    a       o
+  daly        daly      -/e-/y            1  o    c       p
+  key:    dlelmleemlo
+  solver: taeauaeeuac
+  null:   foeolnercop
+f66r.71
+  word        stem      adjustment    place  key  solver  null
+  raiir       raiir     -/e-/-            1  o    c       i
+  cheol       cheol     -/e1/-           14  e    e       r
+  kal         kal       -/e-/-            4  n    r       n
+  sheody      sheoy     -/e1/dy          16  a    m       e
+  chcthedy    chcthy    -/e1/edy         15  m    u       l
+  dal         dal       -/e-/-           17  i    i       s
+  shol        shol      -/e-/-           15  m    u       c
+  qokeody     keoy      qo/e1/dy          9  u    s       s
+  chody       choy      -/e-/dy          17  i    i       t
+  kechody     kechoy    -/e1/dy           7  l    a       o
+  key:    oenamimuil
+  solver: cermuiusia
+  null:   irnelscsto
+f66r.72
+  word        stem      adjustment    place  key  solver  null
+  sshedy      sshy      -/e1/edy         12  g    p       u
+  oteedy      ty        o/e2/eedy        12  g    p       d
+  ykeeody     keoy      y/e2/dy           7  l    a       i
+  sheocthy    sheocthy  -/e1/y           15  m    u       e
+  ol          ol        -/e-/-           15  m    u       c
+  ld          ld        -/e-/-           16  a    m       p
+  lshedy      lshy      -/e1/edy          2  f    d       t
+  chokeey     choky     -/e2/eey          5  p    t       g
+  chekey      cheky     -/e1,1/ey         5  p    t       g
+  chey        chy       -/e1/ey          14  e    e       l
+  key:    gglmmafppe
+  solver: ppauumdtte
+  null:   udiecptggl
+f66r.73
+  word        stem      adjustment    place  key  solver  null
+  ysheeod     sheod     y/e2/-           14  e    e       e
+  qoteeod     teod      qo/e2/-          10  r    l       m
+  qotol       tol       qo/e-/-          10  r    l       m
+  qoky        ky        qo/e-/y           7  l    a       i
+  chckhedy    chckhy    -/e1/edy         15  m    u       l
+  shey        shy       -/e1/ey          14  e    e       l
+  dcheol      dcheol    -/e1/-            1  o    c       p
+  cheky       cheky     -/e1/y            6  s    i       o
+  cheo        cheo      -/e1/-           14  e    e       r
+  dor         dor       -/e-/-           17  i    i       s
+  key:    errlmeosei
+  solver: ellaueciei
+  null:   emmillpors
+f66r.74
+  word        stem      adjustment    place  key  solver  null
+  ydaiin      ydain     -/e-/aiin        13  c    n       l
+  shedy       shy       -/e1/edy         15  m    u       l
+  otchedy     tchy      o/e1/edy         13  c    n       n
+  oteochey    teochy    o/e1,1/ey        11  d    t       d
+  tolchedy    tolchy    -/e1/edy         11  d    t       m
+  lsheody     lsheoy    -/e1/dy           2  f    d       t
+  qoky        ky        qo/e-/y           7  l    a       i
+  daiin       dain      -/e-/aiin         1  o    c       c
+  otam        tam       o/e-/-           10  r    l       m
+  key:    cmcddflor
+  solver: nunttdacl
+  null:   llndmticm
+f66r.75
+  word        stem      adjustment    place  key  solver  null
+  tcheo       tcheo     -/e1/-            9  u    s       u
+  sheor       sheor     -/e1/-           14  e    e       r
+  oteody      teoy      o/e1/dy          13  c    n       n
+  lpchees     lpches    -/e2/-            6  s    i       m
+  ol          ol        -/e-/-           15  m    u       c
+  ar          ar        -/e-/-           14  e    e       a
+  alkey       alky      -/e1/ey           6  s    i       o
+  otey        ty        o/e1/ey          12  g    p       n
+  ltsholy     ltsholy   -/e-/y            9  u    s       u
+  shecthy     shecthy   -/e1/y           15  m    u       e
+  rol         rol       -/e-/-            1  o    c       i
+  key:    uecsmesgumo
+  solver: seniueipsuc
+  null:   urnmcaonuei
+f66r.76
+  word        stem      adjustment    place  key  solver  null
+  daiin       dain      -/e-/aiin         1  o    c       c
+  sheol       sheol     -/e1/-           14  e    e       r
+  qocthedy    qocthy    -/e1/edy          1  o    c       a
+  qokedy      ky        qo/e1/edy         9  u    s       s
+  lchey       lchy      -/e1/ey           1  o    c       t
+  qokaly      kaly      qo/e-/y           7  l    a       i
+  shcthy      shcthy    -/e-/y           13  c    n       e
+  qotal       tal       qo/e-/-          10  r    l       m
+  otchdy      tchy      o/e-/dy          12  g    p       d
+  key:    oeouolcrg
+  solver: cecscanlp
+  null:   crastiemd
+f66r.77
+  word        stem      adjustment    place  key  solver  null
+  qokey       ky        qo/e1/ey          8  t    o       s
+  ar          ar        -/e-/-           14  e    e       a
+  olkeol      olkeol    -/e1/-            5  p    t       g
+  qokal       kal       qo/e-/-           6  s    i       o
+  cheoky      cheoky    -/e1/y            6  s    i       o
+  ykchdy      kchy      y/e-/dy           7  l    a       i
+  chody       choy      -/e-/dy          17  i    i       t
+  sheody      sheoy     -/e1/dy          16  a    m       e
+  qoky        ky        qo/e-/y           7  l    a       i
+  ldy         ly        -/e-/dy           1  o    c       c
+  key:    tepsslialo
+  solver: oetiiaimac
+  null:   sagooiteic
+f66r.78
+  word        stem      adjustment    place  key  solver  null
+  dor         dor       -/e-/-           17  i    i       s
+  aiin        ain       -/e-/-           14  e    e       a
+  sheeol      sheol     -/e2/-           13  c    n       a
+  lshedy      lshy      -/e1/edy          2  f    d       t
+  lchedy      lchy      -/e1/edy          2  f    d       t
+  cheedy      chy       -/e2/eedy        14  e    e       e
+  shekol      shekol    -/e1/-            5  p    t       g
+  dalol       dalol     -/e-/-           17  i    i       s
+  lodaiin     lodain    -/e-/aiin        17  i    i       t
+  key:    iecffepii
+  solver: ienddetii
+  null:   saattegst
+f66r.79
+  word        stem      adjustment    place  key  solver  null
+  sheol       sheol     -/e1/-           14  e    e       r
+  oteey       ty        o/e2/eey         11  d    t       d
+  ldaiin      ldain     -/e-/aiin        17  i    i       t
+  okalchedy   kalchy    o/e1/edy          9  u    s       s
+  pchedy      pchy      -/e1/edy          9  u    s       n
+  kody        koy       -/e-/dy           6  s    i       g
+  qotchedy    tchy      qo/e1/edy        13  c    n       n
+  cphedy      cphy      -/e1/edy         15  m    u       l
+  key:    ediuuscm
+  solver: etissinu
+  null:   rdtsngnl
+f66r.80
+  word        stem      adjustment    place  key  solver  null
+  daiin       dain      -/e-/aiin         1  o    c       c
+  shey        shy       -/e1/ey          14  e    e       l
+  qoteoly     teoly     qo/e1/y          12  g    p       n
+  raiin       rain      -/e-/aiin         2  f    d       p
+  sheedy      shy       -/e2/eedy        14  e    e       e
+  shcthy      shcthy    -/e-/y           13  c    n       e
+  lkeol       lkeol     -/e1/-            5  p    t       g
+  qokol       kol       qo/e-/-           6  s    i       o
+  dkar        dkar      -/e-/-            4  n    r       n
+  key:    oegfecpsn
+  solver: cepdentir
+  null:   clnpeegon
+f66r.81
+  word        stem      adjustment    place  key  solver  null
+  lchey       lchy      -/e1/ey           1  o    c       t
+  lkeedy      lky       -/e2/eedy         6  s    i       g
+  chety       chety     -/e1/y           10  r    l       m
+  shekaly     shekaly   -/e1/y            6  s    i       o
+  shckhar     shckhar   -/e-/-           14  e    e       a
+  key:    osrse
+  solver: cilie
+  null:   tgmoa
+
+f57r (a learning page: read with the key searched on it)
+f57r.1
+  word        stem      adjustment    place  key  solver  null
+  poeeockhey  poeockhy  -/e2,1/ey         9  u    s       m
+  odain       odain     -/e-/ain         15  m    u       t
+  cheop       cheop     -/e1/-            7  l    a       d
+  sheody      sheoy     -/e1/dy          16  a    m       e
+  shocfhey    shocphy   -/e1/ey          17  i    i       a
+  dy          dy        -/e-/y            1  o    c       p
+  sheep       shep      -/e2/-            6  s    i       m
+  sheody      sheoy     -/e1/dy          16  a    m       e
+  eodam       eodam     -/e1/-           14  e    e       r
+  key:    umlaiosae
+  solver: suamicime
+  null:   mtdeapmer
+f57r.2
+  word        stem      adjustment    place  key  solver  null
+  daiir       daiir     -/e-/-           17  i    i       s
+  air         air       -/e-/-           14  e    e       a
+  chety       chety     -/e1/y           10  r    l       m
+  cheo        cheo      -/e1/-           14  e    e       r
+  ckhy        ckhy      -/e-/y           13  c    n       e
+  chockhy     chockhy   -/e-/y           16  a    m       t
+  cheotey     cheoty    -/e1,1/ey         9  u    s       u
+  sh          sh        -/e-/-           14  e    e       a
+  kchey       kchy      -/e1/ey           6  s    i       o
+  s           s         -/e-/-            9  u    s       b
+  odaiin      odain     -/e-/aiin        16  a    m       a
+  shey        shy       -/e1/ey          14  e    e       l
+  key:    ierecauesuae
+  solver: ielenmseisme
+  null:   samretuaobal
+f57r.3
+  word        stem      adjustment    place  key  solver  null
+  qokeeody    keoy      qo/e2/dy          8  t    o       i
+  cheooky     cheooky   -/e1/y            6  s    i       o
+  qokeody     keoy      qo/e1/dy          9  u    s       s
+  sheey       shy       -/e2/eey         13  c    n       e
+  okeody      keoy      o/e1/dy           9  u    s       s
+  cheody      cheoy     -/e1/dy          16  a    m       e
+  cheeody     cheoy     -/e2/dy          15  m    u       r
+  cheekeody   chekeoy   -/e2,1/dy         8  t    o       n
+  key:    tsucuamt
+  solver: oisnsmuo
+  null:   iosesern
+f57r.4
+  word        stem      adjustment    place  key  solver  null
+  dchos       dchos     -/e-/-           17  i    i       s
+  cheocthy    cheocthy  -/e1/y           15  m    u       e
+  cheody      cheoy     -/e1/dy          16  a    m       e
+  qoteeody    teoy      qo/e2/dy         12  g    p       d
+  octhody     octhoy    -/e-/dy          17  i    i       t
+  okeeody     keoy      o/e2/dy           8  t    o       i
+  chteody     chteoy    -/e1/dy          11  d    t       m
+  cheody      cheoy     -/e1/dy          16  a    m       e
+  s           s         -/e-/-            9  u    s       b
+  key:    imagitdau
+  solver: iumpiotms
+  null:   seedtimeb
+f57r.5
+  word        stem      adjustment    place  key  solver  null
+  qokcho      kcho      qo/e-/-           6  s    i       o
+  daiin       dain      -/e-/aiin         1  o    c       c
+  cheeodam    cheodam   -/e2/-           13  c    n       a
+  key:    soc
+  solver: icn
+  null:   oca
+f57r.6
+  word        stem      adjustment    place  key  solver  null
+  tcheodal    tcheodal  -/e1/-            9  u    s       u
+  okam        kam       o/e-/-            6  s    i       o
+  chckhey     chckhy    -/e1/ey          14  e    e       l
+  okchdy      kchy      o/e-/dy           8  t    o       i
+  doctho      doctho    -/e-/-           17  i    i       s
+  opchey      pchy      o/e1/ey          10  r    l       o
+  dy          dy        -/e-/y            1  o    c       p
+  kedaiin     kedain    -/e1/aiin         6  s    i       i
+  oforam      poram     o/e-/-            8  t    o       n
+  key:    usetirost
+  solver: sieoilcio
+  null:   uolisopin
+f57r.7
+  word        stem      adjustment    place  key  solver  null
+  daiis       dais      -/e-/-           17  i    i       s
+  sheedy      shy       -/e2/eedy        14  e    e       e
+  qokeedy     ky        qo/e2/eedy        8  t    o       i
+  chetey      chety     -/e1,1/ey         9  u    s       u
+  oteeod      teod      o/e2/-           10  r    l       m
+  shekey      sheky     -/e1,1/ey         5  p    t       g
+  tedy        ty        -/e1/edy         11  d    t       m
+  okaldg      kaldm     o/e-/-            6  s    i       o
+  key:    ieturpds
+  solver: ieosltti
+  null:   seiumgmo
+f57r.8
+  word        stem      adjustment    place  key  solver  null
+  tair        tair      -/e-/-            8  t    o       f
+  sheedy      shy       -/e2/eedy        14  e    e       e
+  ochedy      chy       o/e1/edy         17  i    i       f
+  ckhhhdy     ckhy      -/e2/eedy        14  e    e       e
+  okchy       kchy      o/e-/y            7  l    a       i
+  chedy       chy       -/e1/edy         15  m    u       l
+  dal         dal       -/e-/-           17  i    i       s
+  qokedam     kedam     qo/e1/-           7  l    a       i
+  key:    teielmil
+  solver: oeieauia
+  null:   fefeilsi
+f57r.9
+  word        stem      adjustment    place  key  solver  null
+  adair       adair     -/e-/-           17  i    i       s
+  sheeo       sheo      -/e2/-           13  c    n       a
+  ckhy        ckhy      -/e-/y           13  c    n       e
+  sar         sar       -/e-/-            9  u    s       b
+  al          al        -/e-/-           14  e    e       a
+  daiidy      daiy      -/e-/dy           2  f    d       p
+  dcheckhey   dcheckhy  -/e1,1/ey         1  o    c       p
+  daiin       dain      -/e-/aiin         1  o    c       c
+  chedy       chy       -/e1/edy         15  m    u       l
+  cthedy      cthy      -/e1/edy         15  m    u       l
+  key:    iccuefoomm
+  solver: innsedccuu
+  null:   saebappcll
+f57r.10
+  word        stem      adjustment    place  key  solver  null
+  qoetchey    qoetchy   -/e1,1/ey         9  u    s       u
+  kedy        ky        -/e1/edy          7  l    a       o
+  shedaiin    shedain   -/e1/aiin        15  m    u       l
+  s           s         -/e-/-            9  u    s       b
+  cheos       cheos     -/e1/-           14  e    e       r
+  ykeos       keos      y/e1/-            6  s    i       i
+  qcthhy      qcthy     -/e1/ey          14  e    e       l
+  tcfhy       tcphy     -/e-/y            9  u    s       u
+  key:    ulmueseu
+  solver: sauseies
+  null:   uolbrilu
+f57r.11
+  word        stem      adjustment    place  key  solver  null
+  dshedy      dshy      -/e1/edy          3  b    x       c
+  ctechy      ctechy    -/e1/y           15  m    u       e
+  cphedam     cphedam   -/e1/-           14  e    e       r
+  key:    bme
+  solver: xue
+  null:   cer

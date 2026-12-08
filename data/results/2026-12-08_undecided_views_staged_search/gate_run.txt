@@ -1,0 +1,593 @@
+search direct, seeds (1, 2); rule: C and E above all 20 draws of every null of the axis, in every unit of the view, under both seeds; key found = letters back >= 0.9
+per cell: letters back, C, E, held-out letters, key score found / planted, per null draws under C/E
+
+I422  | 12 pages | sum free                                                      key not found
+        hand 2 12 seed 1: back 0.28 | C -4.554 E 0.382 letters 1904 | key -10.803 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.43 | C -4.535 E 0.343 letters 1904 | key -10.791 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.08 | C -4.540 E 0.296 letters 2425 | key -10.816 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.14 | C -4.596 E 0.307 letters 2425 | key -10.838 planted -10.770 | READ False
+I422  | 12 pages | sum free merge                                                key not found
+        hand 2 12 seed 1: back 0.21 | C -4.374 E 0.395 letters 1878 | key -10.876 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.20 | C -4.333 E 0.363 letters 1878 | key -10.847 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.14 | C -4.526 E 0.356 letters 2438 | key -10.877 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.15 | C -4.669 E 0.308 letters 2438 | key -10.898 planted -10.770 | READ False
+I422  | 12 pages | whole free                                                    key not found
+        hand 2 12 seed 1: back 0.59 | C -4.210 E 0.405 letters 1882 | key -10.601 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.41 | C -4.379 E 0.405 letters 1882 | key -10.645 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.27 | C -4.551 E 0.296 letters 2419 | key -10.721 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.23 | C -4.652 E 0.318 letters 2419 | key -10.731 planted -10.770 | READ False
+I422  | 12 pages | whole free anchor last bare common                            key not found
+        hand 2 12 seed 1: back 0.87 | C -3.614 E 0.618 letters 2055 | key -10.867 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.91 | C -3.461 E 0.662 letters 2055 | key -10.826 planted -10.570
+        hand 3 12 seed 1: back 0.92 | C -3.415 E 0.675 letters 2791 | key -10.902 planted -10.770
+        hand 3 12 seed 2: back 0.93 | C -3.362 E 0.698 letters 2791 | key -10.830 planted -10.770
+I422  | 12 pages | whole free merge                                              key not found
+        hand 2 12 seed 1: back 0.34 | C -4.321 E 0.361 letters 1879 | key -10.703 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.27 | C -4.233 E 0.369 letters 1879 | key -10.737 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.40 | C -4.321 E 0.329 letters 2424 | key -10.696 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.38 | C -4.330 E 0.348 letters 2424 | key -10.704 planted -10.770 | READ False
+I422  | 12 pages | whole near                                                    key not found
+        hand 2 12 seed 1: back 0.37 | C -4.107 E 0.404 letters 1886 | key -10.668 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.45 | C -4.262 E 0.380 letters 1886 | key -10.679 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.37 | C -4.365 E 0.308 letters 2388 | key -10.735 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.31 | C -4.388 E 0.309 letters 2388 | key -10.730 planted -10.770 | READ False
+I422  | 12 pages | whole near merge                                              key not found
+        hand 2 12 seed 1: back 0.55 | C -4.162 E 0.402 letters 1888 | key -10.606 planted -10.570 | READ False
+        hand 2 12 seed 2: back 0.54 | C -4.145 E 0.424 letters 1888 | key -10.676 planted -10.570 | READ False
+        hand 3 12 seed 1: back 0.31 | C -4.314 E 0.335 letters 2449 | key -10.760 planted -10.770 | READ False
+        hand 3 12 seed 2: back 0.30 | C -4.497 E 0.336 letters 2449 | key -10.761 planted -10.770 | READ False
+I422  | 2 pages | sum near anchor first bare common                              found, under line
+        f57r+f66r 2 seed 1: back 0.98 | C -3.561 E 0.517 letters 87 | key -7.721 planted -7.760 | line 19/8 | READ False
+        f57r+f66r 2 seed 2: back 0.98 | C -3.561 E 0.517 letters 87 | key -7.721 planted -7.760 | line 20/11 | READ False
+I422  | 2 pages | sum near anchor last bare common                               found, under line
+        f57r+f66r 2 seed 1: back 1.00 | C -3.567 E 0.563 letters 87 | key -7.691 planted -7.693 | line 20/11 | READ False
+        f57r+f66r 2 seed 2: back 1.00 | C -3.567 E 0.563 letters 87 | key -7.691 planted -7.693 | line 20/9 | READ False
+I422  | 2 pages | sum near anchor tall bare common                               found, under line
+        f57r+f66r 2 seed 1: back 0.92 | C -3.616 E 0.506 letters 87 | key -7.739 planted -7.693 | line 18/6 | READ False
+        f57r+f66r 2 seed 2: back 1.00 | C -3.567 E 0.563 letters 87 | key -7.693 planted -7.693 | line 18/12 | READ False
+I422  | 2 pages | whole near anchor first bare common                            key not found
+        f57r+f66r 2 seed 1: back 0.56 | C -3.721 E 0.517 letters 87 | key -7.571 planted -7.693 | READ False
+        f57r+f66r 2 seed 2: back 0.34 | C -3.765 E 0.609 letters 87 | key -7.738 planted -7.693 | READ False
+I422  | 2 pages | whole near anchor last bare common                             key not found
+        f57r+f66r 2 seed 1: back 0.36 | C -3.750 E 0.420 letters 81 | key -7.716 planted -7.693 | READ False
+        f57r+f66r 2 seed 2: back 0.40 | C -3.659 E 0.407 letters 81 | key -7.640 planted -7.693 | READ False
+I422  | 2 pages | whole near anchor tall bare common                             key not found
+        f57r+f66r 2 seed 1: back 0.39 | C -3.769 E 0.463 letters 80 | key -7.841 planted -7.693 | READ False
+        f57r+f66r 2 seed 2: back 0.40 | C -3.701 E 0.400 letters 80 | key -7.636 planted -7.693 | READ False
+I422  | 3 pages | sum near                                                       key not found
+        hand 2 3 seed 1: back 0.20 | C -4.160 E 0.410 letters 293 | key -9.399 planted -9.363 | READ False
+        hand 2 3 seed 2: back 0.06 | C -4.325 E 0.365 letters 293 | key -9.459 planted -9.363 | READ False
+        hand 3 3 seed 1: back 0.24 | C -4.177 E 0.327 letters 373 | key -9.104 planted -9.352 | READ False
+        hand 3 3 seed 2: back 0.19 | C -4.215 E 0.351 letters 373 | key -9.153 planted -9.352 | READ False
+I422  | 3 pages | whole free                                                     key not found
+        hand 2 3 seed 1: back 0.32 | C -4.098 E 0.462 letters 299 | key -9.214 planted -9.363 | READ False
+        hand 2 3 seed 2: back 0.34 | C -4.249 E 0.375 letters 299 | key -9.227 planted -9.363 | READ False
+        hand 3 3 seed 1: back 0.26 | C -4.304 E 0.322 letters 385 | key -9.031 planted -9.352 | READ False
+        hand 3 3 seed 2: back 0.28 | C -4.345 E 0.309 letters 385 | key -9.001 planted -9.352 | READ False
+I422  | 6 pages | sum near                                                       key not found
+        hand 2 6 seed 1: back 0.19 | C -4.417 E 0.386 letters 942 | key -9.781 planted -9.766 | READ False
+        hand 2 6 seed 2: back 0.32 | C -4.353 E 0.330 letters 942 | key -9.761 planted -9.766 | READ False
+        hand 3 6 seed 1: back 0.31 | C -4.201 E 0.346 letters 1091 | key -9.575 planted -9.818 | READ False
+        hand 3 6 seed 2: back 0.37 | C -4.215 E 0.359 letters 1091 | key -9.545 planted -9.818 | READ False
+I422  | 6 pages | whole free                                                     key not found
+        hand 2 6 seed 1: back 0.26 | C -4.384 E 0.379 letters 937 | key -9.693 planted -9.766 | READ False
+        hand 2 6 seed 2: back 0.33 | C -4.394 E 0.314 letters 937 | key -9.621 planted -9.766 | READ False
+        hand 3 6 seed 1: back 0.12 | C -4.550 E 0.241 letters 1056 | key -9.533 planted -9.818 | READ False
+        hand 3 6 seed 2: back 0.27 | C -4.530 E 0.292 letters 1056 | key -9.541 planted -9.818 | READ False
+I423  | 12 pages | sum near anchor first bare common | shift by paragraph        not run
+        hand 2 12 seed 1: not run
+        hand 2 12 seed 2: not run
+        hand 3 12 seed 1: not run
+        hand 3 12 seed 2: not run
+I423  | 12 pages | sum near anchor last bare common | shift by paragraph         not run
+        hand 2 12 seed 1: not run
+        hand 2 12 seed 2: not run
+        hand 3 12 seed 1: not run
+        hand 3 12 seed 2: not run
+I423  | 12 pages | sum near anchor tall bare common | regime2 by page            not run
+        hand 2 12 seed 1: not run
+        hand 2 12 seed 2: not run
+        hand 3 12 seed 1: not run
+        hand 3 12 seed 2: not run
+I423  | 12 pages | sum near anchor tall bare common | regime4 by paragraph       not run
+        hand 2 12 seed 1: not run
+        hand 2 12 seed 2: back 0.72 | C -3.891 E 0.648 letters 2072 | READ False
+        hand 3 12 seed 1: back 0.11 | C -4.521 E 0.416 letters 2815 | READ False
+        hand 3 12 seed 2: back 0.11 | C -4.519 E 0.487 letters 2815 | READ False
+I423  | 12 pages | sum near anchor tall bare common | shift by line              key not found
+        hand 2 12 seed 1: back 0.09 | C -4.178 E 0.417 letters 2068 | READ False
+        hand 2 12 seed 2: back 0.07 | C -4.210 E 0.415 letters 2068 | READ False
+        hand 3 12 seed 1: back 0.08 | C -4.174 E 0.451 letters 2809 | READ False
+        hand 3 12 seed 2: back 0.09 | C -4.295 E 0.424 letters 2816 | READ False
+I423  | 12 pages | whole near anchor tall bare common | shift by paragraph       key not found
+        hand 2 12 seed 1: back 0.11 | C -4.756 E 0.410 letters 2000 | READ False
+        hand 2 12 seed 2: back 0.09 | C -4.723 E 0.412 letters 2052 | READ False
+        hand 3 12 seed 1: back 0.08 | C -4.924 E 0.417 letters 2793 | READ False
+        hand 3 12 seed 2: back 0.07 | C -4.909 E 0.411 letters 2764 | READ False
+I423  | 3 pages | sum near anchor tall bare common | o_regime any by paragraph   key not found
+        special 3 seed 1: back 0.87 | C -3.399 E 0.662 letters 263 | READ False
+        special 3 seed 2: back 0.95 | C -3.364 E 0.715 letters 263
+I423  | 3 pages | sum near anchor tall bare common | o_regime half by paragraph  key not found
+        special 3 seed 1: back 0.17 | C -4.193 E 0.442 letters 267 | READ False
+        special 3 seed 2: back 0.03 | C -4.374 E 0.419 letters 267 | READ False
+I423  | 3 pages | sum near anchor tall bare common | regime2 by paragraph        key not found
+        hand 2 3 seed 1: back 0.99 | C -3.232 E 0.759 letters 324
+        hand 2 3 seed 2: back 1.00 | C -3.222 E 0.762 letters 324
+        hand 3 3 seed 1: back 0.72 | C -4.141 E 0.496 letters 454 | READ False
+        hand 3 3 seed 2: back 0.19 | C -4.442 E 0.456 letters 454 | READ False
+        special 3 seed 1: back 0.08 | C -4.316 E 0.429 letters 266 | READ False
+        special 3 seed 2: back 1.00 | C -3.273 E 0.804 letters 265
+I423  | 3 pages | sum near anchor tall bare common | regime3 by paragraph        key not found
+        special 3 seed 1: back 0.09 | C -4.197 E 0.418 letters 263 | READ False
+        special 3 seed 2: back 0.10 | C -4.438 E 0.430 letters 265 | READ False
+I423  | 3 pages | sum near anchor tall bare common | regime4 by paragraph        key not found
+        special 3 seed 1: back 0.09 | C -4.279 E 0.359 letters 245 | READ False
+        special 3 seed 2: back 0.10 | C -4.204 E 0.484 letters 250 | READ False
+I423  | 3 pages | sum near anchor tall bare common | shift by paragraph          key not found
+        hand 2 3 seed 1: back 0.05 | C -4.237 E 0.430 letters 321 | READ False
+        hand 2 3 seed 2: back 0.04 | C -4.160 E 0.418 letters 313 | READ False
+        hand 3 3 seed 1: back 0.07 | C -4.466 E 0.469 letters 414 | READ False
+        hand 3 3 seed 2: back 0.10 | C -4.351 E 0.425 letters 447 | READ False
+        special 3 seed 1: back 0.09 | C -4.242 E 0.434 letters 251 | READ False
+        special 3 seed 2: back 0.12 | C -4.090 E 0.433 letters 245 | READ False
+I423  | 3 pages | sum near anchor tall bare common | sign_regime by paragraph    key not found
+        special 3 seed 1: back 0.38 | C -4.134 E 0.301 letters 199 | READ False
+        special 3 seed 2: back 0.22 | C -4.174 E 0.362 letters 199 | READ False
+I423  | 3 pages | sum near anchor tall bare common | sign_shift anchor by paragraph key not found
+        special 3 seed 1: back 0.16 | C -3.985 E 0.420 letters 207 | READ False
+        special 3 seed 2: back 0.07 | C -4.250 E 0.377 letters 207 | READ False
+I423  | 3 pages | sum near anchor tall bare common | sign_shift char by paragraph key not found
+        hand 2 3 seed 1: back 1.00 | C -3.307 E 0.724 letters 239
+        hand 2 3 seed 2: back 1.00 | C -3.307 E 0.724 letters 239
+        hand 3 3 seed 1: back 0.99 | C -3.279 E 0.756 letters 365
+        hand 3 3 seed 2: back 0.99 | C -3.279 E 0.756 letters 365
+        special 3 seed 1: back 0.12 | C -4.232 E 0.421 letters 209 | READ False
+        special 3 seed 2: back 0.05 | C -4.326 E 0.392 letters 209 | READ False
+I423  | 6 pages | sum near anchor tall bare common | regime2 by paragraph        in progress
+        hand 2 6 seed 1: back 1.00 | C -3.216 E 0.812 letters 1045
+        hand 2 6 seed 2: back 0.94 | C -3.471 E 0.689 letters 1045
+        hand 3 6 seed 1: back 1.00 | C -3.195 E 0.792 letters 1329
+        hand 3 6 seed 2: back 1.00 | C -3.195 E 0.792 letters 1329
+I423  | 6 pages | sum near anchor tall bare common | shift by paragraph          key not found
+        hand 2 6 seed 1: back 0.99 | C -3.273 E 0.764 letters 1034
+        hand 2 6 seed 2: back 0.99 | C -3.273 E 0.764 letters 1034
+        hand 3 6 seed 1: back 0.08 | C -4.805 E 0.386 letters 1315 | READ False
+        hand 3 6 seed 2: back 0.09 | C -4.687 E 0.480 letters 1326 | READ False
+I428  | 12 pages | B k2s6 line anchors sum rule tall                             unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.196 E 0.830 letters 979 | key -9.591 planted -9.594 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.196 E 0.830 letters 979 | key -9.591 planted -9.594 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.204 E 0.846 letters 1341 | key -9.767 planted -9.767 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.204 E 0.846 letters 1341 | key -9.767 planted -9.767 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k2s6 paragraph anchors sum rule tall                        unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.192 E 0.835 letters 1027 | key -9.651 planted -9.651 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.192 E 0.835 letters 1027 | key -9.651 planted -9.651 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 0.98 | C -3.298 E 0.818 letters 1391 | key -9.780 planted -9.781 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 0.98 | C -3.298 E 0.818 letters 1391 | key -9.780 planted -9.781 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k2s8 line anchors first rule tall                           key not found
+        hand 2 12 seed 1: back 0.20 | C -4.480 E 0.401 letters 975 | key -10.125 planted -9.594 | READ False
+        hand 2 12 seed 2: back 0.24 | C -4.390 E 0.456 letters 975 | key -10.160 planted -9.594 | READ False
+        hand 3 12 seed 1: back 0.36 | C -4.421 E 0.485 letters 1338 | key -10.400 planted -9.767 | READ False
+        hand 3 12 seed 2: back 0.14 | C -4.747 E 0.419 letters 1338 | key -10.598 planted -9.767 | READ False
+I428  | 12 pages | B k2s8 line anchors sum rule tall                             key not found
+        hand 2 12 seed 1: back 0.07 | C -4.723 E 0.479 letters 979 | key -10.400 planted -9.594 | READ False
+        hand 2 12 seed 2: back 0.12 | C -5.001 E 0.422 letters 979 | key -10.470 planted -9.594 | READ False
+        hand 3 12 seed 1: back 0.23 | C -4.985 E 0.476 letters 1341 | key -10.677 planted -9.767 | READ False
+        hand 3 12 seed 2: back 0.07 | C -4.933 E 0.465 letters 1341 | key -10.723 planted -9.767 | READ False
+I428  | 12 pages | B k2s8 paragraph anchors first rule tall                      key not found
+        hand 2 12 seed 1: back 0.99 | C -3.191 E 0.834 letters 1024 | key -9.644 planted -9.651
+        hand 2 12 seed 2: back 0.48 | C -4.409 E 0.480 letters 1024 | key -10.227 planted -9.651 | READ False
+        hand 3 12 seed 1: back 0.42 | C -4.358 E 0.418 letters 1391 | key -10.496 planted -9.781 | READ False
+        hand 3 12 seed 2: back 0.99 | C -3.253 E 0.823 letters 1391 | key -9.778 planted -9.781
+I428  | 12 pages | B k2s8 paragraph anchors sum rule tall                        key not found
+        hand 2 12 seed 1: back 0.99 | C -3.245 E 0.817 letters 1027 | key -9.646 planted -9.651
+        hand 2 12 seed 2: back 0.22 | C -4.734 E 0.452 letters 1027 | key -10.437 planted -9.651 | READ False
+        hand 3 12 seed 1: back 0.15 | C -4.986 E 0.416 letters 1388 | key -10.766 planted -9.781 | READ False
+        hand 3 12 seed 2: back 0.99 | C -3.283 E 0.807 letters 1388 | key -9.776 planted -9.781
+I428  | 12 pages | B k3e line anchors sum rule tall                              unlocked
+        hand 2 12 seed 1: back 0.99 | C -3.351 E 0.774 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 0.99 | C -3.351 E 0.774 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3e paragraph anchors sum rule tall                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.323 E 0.800 letters 680 | key -9.034 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.323 E 0.800 letters 680 | key -9.034 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3ending line anchors first rule tall                       key not found
+        hand 2 12 seed 1: back 0.14 | C -4.739 E 0.441 letters 615 | key -9.733 planted -8.834 | READ False
+        hand 2 12 seed 2: back 0.30 | C -4.582 E 0.411 letters 615 | key -9.621 planted -8.834 | READ False
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118
+I428  | 12 pages | B k3ending line anchors sum rule tall                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3ending paragraph anchors sum rule tall                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.299 E 0.812 letters 680 | key -9.042 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.299 E 0.812 letters 680 | key -9.042 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3prefix paragraph anchors sum rule tall                    unlocked
+        hand 2 12 seed 1: back 0.99 | C -3.330 E 0.784 letters 676 | key -9.030 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 0.99 | C -3.330 E 0.784 letters 676 | key -9.030 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum line anchors first rule first                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum line anchors first rule last                          key not found
+        hand 2 12 seed 1: back 0.72 | C -4.069 E 0.558 letters 615 | key -9.362 planted -8.834 | READ False
+        hand 2 12 seed 2: back 0.57 | C -4.243 E 0.496 letters 615 | key -9.440 planted -8.834 | READ False
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118
+I428  | 12 pages | B k3sum line anchors first rule tall                          unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum line anchors sum rule first                           unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum line anchors sum rule last                            unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.295 E 0.792 letters 615 | key -8.834 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum line anchors sum rule tall                            unlocked
+        hand 2 12 seed 1: back 0.98 | C -3.346 E 0.776 letters 615 | key -8.828 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 0.98 | C -3.346 E 0.776 letters 615 | key -8.828 planted -8.834 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.229 E 0.835 letters 843 | key -9.118 planted -9.118 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | B k3sum paragraph anchors sum rule tall                       unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.299 E 0.812 letters 680 | key -9.042 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.299 E 0.812 letters 680 | key -9.042 planted -9.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.210 E 0.837 letters 913 | key -9.251 planted -9.251 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 12 pages | C ring by e rule first                                        unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.210 E 0.774 letters 2072 | key -10.761 planted -10.761 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.210 E 0.774 letters 2072 | key -10.761 planted -10.761 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 12 pages | C ring by e rule last                                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.353 E 0.695 letters 2072 | key -11.031 planted -11.037 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.353 E 0.695 letters 2072 | key -11.031 planted -11.037 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.218 E 0.724 letters 2817 | key -11.075 planted -11.077 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.218 E 0.724 letters 2817 | key -11.075 planted -11.077 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 12 pages | C ring by ending rule last                                    found, under a null
+        hand 2 12 seed 1: back 0.97 | C -3.493 E 0.635 letters 2072 | key -11.164 planted -11.187 | line 20/20 | adjust 0/0 | r2_order 20/20 | matched 20/20 | READ False
+        hand 2 12 seed 2: back 0.97 | C -3.493 E 0.635 letters 2072 | key -11.164 planted -11.187 | line 20/20 | adjust 0/0 | r2_order 20/20 | matched 20/20 | READ False
+        hand 3 12 seed 1: back 0.99 | C -3.198 E 0.752 letters 2817 | key -10.925 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 0.99 | C -3.198 E 0.752 letters 2817 | key -10.925 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 12 pages | C ring by ending rule tall                                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.176 E 0.785 letters 2072 | key -10.670 planted -10.670 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.176 E 0.785 letters 2072 | key -10.670 planted -10.670 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.183 E 0.758 letters 2817 | key -10.924 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.183 E 0.758 letters 2817 | key -10.924 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 12 pages | C ring by prefix rule tall                                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.207 E 0.776 letters 2072 | key -10.761 planted -10.761 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.207 E 0.776 letters 2072 | key -10.761 planted -10.761 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.187 E 0.755 letters 2815 | key -10.930 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.187 E 0.755 letters 2815 | key -10.930 planted -10.931 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 2 pages | B k2s4 line anchors first rule tall                            key not found
+        f57r+f66r 2 seed 1: back 0.12 | C -3.553 E 0.561 letters 41 | key -6.724 planted -6.890 | READ False
+        f57r+f66r 2 seed 2: back 0.00 | C -3.532 E 0.585 letters 41 | key -6.792 planted -6.890 | READ False
+I428  | 2 pages | B k2s4 line anchors sum rule tall                              key not found
+        f57r+f66r 2 seed 1: back 0.28 | C -3.216 E 0.675 letters 40 | key -6.570 planted -6.821 | READ False
+        f57r+f66r 2 seed 2: back 0.03 | C -3.129 E 0.575 letters 40 | key -6.626 planted -6.821 | READ False
+I428  | 2 pages | B k3e line anchors first rule tall                             key not found
+        f57r+f66r 2 seed 1: back 0.00 | C -3.083 E 0.680 letters 25 | key -5.768 planted -6.462 | READ False
+        f57r+f66r 2 seed 2: back 0.00 | C -2.983 E 0.680 letters 25 | key -5.776 planted -6.462 | READ False
+I428  | 2 pages | B k3sum line anchors first rule tall                           key not found
+        f57r+f66r 2 seed 1: back 0.00 | C -2.870 E 0.625 letters 24 | key -5.587 planted -6.462 | READ False
+        f57r+f66r 2 seed 2: back 0.38 | C -2.965 E 0.292 letters 24 | key -5.633 planted -6.462 | READ False
+I428  | 2 pages | C ring by e rule tall                                          key not found
+        f57r+f66r 2 seed 1: back 0.81 | C -3.638 E 0.460 letters 87 | key -7.958 planted -7.958 | READ False
+        f57r+f66r 2 seed 2: back 1.00 | C -3.444 E 0.563 letters 87 | key -7.958 planted -7.958
+I428  | 2 pages | C ring by ending rule tall                                     found, under line
+        f57r+f66r 2 seed 1: back 0.99 | C -3.662 E 0.598 letters 87 | key -7.758 planted -7.783 | line 17/16 | READ False
+        f57r+f66r 2 seed 2: back 0.99 | C -3.662 E 0.598 letters 87 | key -7.758 planted -7.783 | line 17/18 | READ False
+I428  | 2 pages | C ring by prefix rule tall                                     key not found
+        f57r+f66r 2 seed 1: back 0.99 | C -3.636 E 0.563 letters 87 | key -8.031 planted -8.078
+        f57r+f66r 2 seed 2: back 0.48 | C -3.452 E 0.609 letters 87 | key -8.031 planted -8.078 | READ False
+I428  | 3 pages | B k2s4 line anchors sum rule tall                              found, under line
+        hand 2 3 seed 1: back 1.00 | C -3.108 E 0.955 letters 154 | key -8.267 planted -8.267 | line 20/20
+        hand 2 3 seed 2: back 1.00 | C -3.108 E 0.955 letters 154 | key -8.267 planted -8.267 | line 20/20
+        hand 3 3 seed 1: back 1.00 | C -3.687 E 0.590 letters 217 | key -8.228 planted -8.228 | line 20/19 | READ False
+        hand 3 3 seed 2: back 1.00 | C -3.687 E 0.590 letters 217 | key -8.228 planted -8.228 | line 20/19 | READ False
+I428  | 3 pages | B k3e line anchors first rule tall                             key not found
+        hand 2 3 seed 1: back 0.24 | C -3.485 E 0.495 letters 99 | key -7.902 planted -7.673 | READ False
+        hand 2 3 seed 2: back 0.94 | C -3.384 E 0.525 letters 99 | key -7.599 planted -7.673
+        hand 3 3 seed 1: back 0.16 | C -4.049 E 0.489 letters 135 | key -8.018 planted -7.695 | READ False
+        hand 3 3 seed 2: back 0.12 | C -4.102 E 0.496 letters 135 | key -7.940 planted -7.695 | READ False
+I428  | 3 pages | B k3sum line anchors first rule tall                           key not found
+        hand 2 3 seed 1: back 0.23 | C -3.796 E 0.535 letters 99 | key -7.968 planted -7.673 | READ False
+        hand 2 3 seed 2: back 0.06 | C -3.915 E 0.596 letters 99 | key -8.069 planted -7.673 | READ False
+        hand 3 3 seed 1: back 0.05 | C -4.132 E 0.430 letters 135 | key -7.976 planted -7.695 | READ False
+        hand 3 3 seed 2: back 0.14 | C -4.121 E 0.474 letters 135 | key -8.011 planted -7.695 | READ False
+I428  | 3 pages | C ring by e rule tall                                          unlocked
+        hand 2 3 seed 1: back 1.00 | C -3.282 E 0.735 letters 324 | key -9.531 planted -9.546 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 3 seed 2: back 1.00 | C -3.282 E 0.735 letters 324 | key -9.531 planted -9.546 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 1: back 1.00 | C -3.279 E 0.698 letters 454 | key -9.517 planted -9.526 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 2: back 1.00 | C -3.279 E 0.698 letters 454 | key -9.517 planted -9.526 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 3 pages | C ring by ending rule tall                                     unlocked
+        hand 2 3 seed 1: back 1.00 | C -3.245 E 0.725 letters 323 | key -9.479 planted -9.479 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 3 seed 2: back 1.00 | C -3.245 E 0.725 letters 323 | key -9.479 planted -9.479 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 1: back 1.00 | C -3.236 E 0.731 letters 454 | key -9.452 planted -9.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 2: back 1.00 | C -3.236 E 0.731 letters 454 | key -9.452 planted -9.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428  | 3 pages | C ring by prefix rule tall                                     found, under a null
+        hand 2 3 seed 1: back 0.97 | C -3.398 E 0.633 letters 324 | key -9.988 planted -10.019 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/17 | READ False
+        hand 2 3 seed 2: back 0.97 | C -3.398 E 0.633 letters 324 | key -9.988 planted -10.019 | line 20/20 | adjust 20/20 | r2_order 20/19 | matched 20/15 | READ False
+        hand 3 3 seed 1: back 0.99 | C -3.278 E 0.700 letters 454 | key -9.647 planted -9.659 | line 20/20 | adjust 20/20 | r2_order 20/19 | matched 20/20 | READ False
+        hand 3 3 seed 2: back 0.99 | C -3.278 E 0.700 letters 454 | key -9.647 planted -9.659 | line 20/20 | adjust 20/20 | r2_order 20/19 | matched 20/20 | READ False
+I428  | 6 pages | B k2s4 line anchors sum rule tall                              unlocked
+        hand 2 6 seed 1: back 1.00 | C -3.112 E 0.837 letters 492 | key -8.711 planted -8.711 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 6 seed 2: back 1.00 | C -3.112 E 0.837 letters 492 | key -8.711 planted -8.711 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 6 seed 1: back 1.00 | C -3.276 E 0.838 letters 634 | key -8.716 planted -8.716 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 6 seed 2: back 1.00 | C -3.276 E 0.838 letters 634 | key -8.716 planted -8.716 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428  | 6 pages | B k3e line anchors first rule tall                             key not found
+        hand 2 6 seed 1: back 0.35 | C -4.218 E 0.440 letters 307 | key -8.498 planted -7.931 | READ False
+        hand 2 6 seed 2: back 0.30 | C -4.245 E 0.476 letters 307 | key -8.507 planted -7.931 | READ False
+        hand 3 6 seed 1: back 0.25 | C -4.321 E 0.440 letters 400 | key -8.588 planted -8.115 | READ False
+        hand 3 6 seed 2: back 0.19 | C -4.328 E 0.463 letters 400 | key -8.684 planted -8.115 | READ False
+I428  | 6 pages | B k3sum line anchors first rule tall                           key not found
+        hand 2 6 seed 1: back 0.46 | C -4.114 E 0.477 letters 310 | key -8.442 planted -7.931 | READ False
+        hand 2 6 seed 2: back 0.12 | C -4.520 E 0.368 letters 310 | key -8.493 planted -7.931 | READ False
+        hand 3 6 seed 1: back 0.33 | C -4.503 E 0.407 letters 400 | key -8.502 planted -8.115 | READ False
+        hand 3 6 seed 2: back 0.22 | C -4.451 E 0.480 letters 400 | key -8.669 planted -8.115 | READ False
+I428  | 6 pages | C ring by prefix rule tall                                     key not found
+        hand 2 6 seed 1: back 1.00 | C -3.282 E 0.741 letters 1045 | key -10.086 planted -10.086
+        hand 2 6 seed 2: back 1.00 | C -3.282 E 0.741 letters 1045 | key -10.086 planted -10.086
+        hand 3 6 seed 1: back 0.99 | C -3.465 E 0.632 letters 1330 | key -10.395 planted -10.426
+        hand 3 6 seed 2: back 0.80 | C -3.773 E 0.464 letters 1330 | key -10.521 planted -10.426 | READ False
+I428+ | 12 pages | A digits_e paragraph streams 2 keys shared rule last          unlocked
+        hand 2 12 seed 1: back 0.98 | C -3.318 E 0.754 letters 1491 | key -10.122 planted -10.139 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 0.98 | C -3.318 E 0.754 letters 1491 | key -10.122 planted -10.139 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 0.98 | C -3.275 E 0.795 letters 2217 | key -10.463 planted -10.477 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 0.98 | C -3.275 E 0.795 letters 2217 | key -10.463 planted -10.477 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428+ | 12 pages | A first paragraph streams 2 keys own rule last                key not found
+        hand 2 12 seed 1: back 0.87 | C -3.586 E 0.641 letters 1507 | READ False
+        hand 2 12 seed 2: back 0.89 | C -3.520 E 0.658 letters 1507 | READ False
+        hand 3 12 seed 1: back 0.94 | C -3.494 E 0.688 letters 2229
+        hand 3 12 seed 2: back 0.87 | C -3.568 E 0.649 letters 2229 | READ False
+I428+ | 12 pages | A length line streams 1 keys shared rule last                 unlocked
+        hand 2 12 seed 1: back 0.95 | C -3.393 E 0.690 letters 1638 | key -10.230 planted -10.266 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 0.95 | C -3.399 E 0.685 letters 1638 | key -10.229 planted -10.266 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 0.95 | C -3.324 E 0.709 letters 2312 | key -10.494 planted -10.526 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 0.96 | C -3.296 E 0.738 letters 2312 | key -10.494 planted -10.526 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428+ | 12 pages | Q ring by e quarter by ending rule first                      key not found
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570
+        hand 2 12 seed 2: back 0.69 | C -3.905 E 0.514 letters 2072 | key -11.556 planted -11.610 | READ False
+        hand 3 12 seed 1: back 1.00 | C -3.155 E 0.811 letters 2817 | key -10.769 planted -10.770
+        hand 3 12 seed 2: back 1.00 | C -3.155 E 0.811 letters 2817 | key -10.769 planted -10.770
+I428+ | 12 pages | Q ring by e quarter by ending rule tall                       key not found
+        hand 2 12 seed 1: back 0.58 | C -4.038 E 0.475 letters 2072 | key -11.598 planted -11.718 | READ False
+        hand 2 12 seed 2: back 0.66 | C -4.109 E 0.499 letters 2072 | key -11.601 planted -11.718 | READ False
+        hand 3 12 seed 1: back 0.56 | C -4.234 E 0.447 letters 2817 | key -11.730 planted -11.915 | READ False
+        hand 3 12 seed 2: back 0.63 | C -4.387 E 0.450 letters 2817 | key -11.742 planted -12.176 | READ False
+I428+ | 12 pages | Q ring by e quarter by prefix rule first                      key not found
+        hand 2 12 seed 1: back 1.00 | C -3.165 E 0.818 letters 2072 | key -10.568 planted -10.570
+        hand 2 12 seed 2: back 1.00 | C -3.165 E 0.818 letters 2072 | key -10.568 planted -10.570
+        hand 3 12 seed 1: back 0.64 | C -4.227 E 0.482 letters 2817 | key -11.781 planted -11.854 | READ False
+        hand 3 12 seed 2: back 0.64 | C -4.227 E 0.482 letters 2817 | key -11.781 planted -12.684 | READ False
+I428+ | 12 pages | Q ring by e quarter by prefix rule tall                       unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.154 E 0.814 letters 2813 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.154 E 0.814 letters 2813 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | Q ring by ending quarter by e rule first                      unlocked
+        hand 2 12 seed 1: back 0.99 | C -3.185 E 0.805 letters 2072 | key -10.569 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 0.99 | C -3.185 E 0.805 letters 2072 | key -10.569 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.151 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.151 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | Q ring by ending quarter by e rule tall                       key not found
+        hand 2 12 seed 1: back 1.00 | C -3.173 E 0.809 letters 2072 | key -10.567 planted -10.570
+        hand 2 12 seed 2: back 0.79 | C -3.836 E 0.541 letters 2072 | key -11.300 planted -11.309 | READ False
+        hand 3 12 seed 1: back 0.57 | C -4.245 E 0.456 letters 2817 | key -11.856 planted -11.972 | READ False
+        hand 3 12 seed 2: back 0.39 | C -4.171 E 0.476 letters 2817 | key -11.888 planted -11.972 | READ False
+I428+ | 12 pages | Q ring by ending quarter by prefix rule tall                  key not found
+        hand 2 12 seed 1: back 0.38 | C -4.219 E 0.510 letters 2072 | key -11.618 planted -11.641 | READ False
+        hand 2 12 seed 2: back 0.69 | C -4.008 E 0.506 letters 2072 | key -11.572 planted -11.964 | READ False
+        hand 3 12 seed 1: back 1.00 | C -3.155 E 0.815 letters 2814 | key -10.770 planted -10.770
+        hand 3 12 seed 2: back 1.00 | C -3.155 E 0.815 letters 2814 | key -10.770 planted -10.770
+I428+ | 12 pages | Q ring by prefix quarter by e rule first                      key not found
+        hand 2 12 seed 1: back 0.88 | C -3.565 E 0.655 letters 2072 | key -11.018 planted -11.059 | READ False
+        hand 2 12 seed 2: back 0.88 | C -3.565 E 0.655 letters 2072 | key -11.018 planted -11.059 | READ False
+        hand 3 12 seed 1: back 1.00 | C -3.154 E 0.817 letters 2817 | key -10.770 planted -10.770
+        hand 3 12 seed 2: back 1.00 | C -3.154 E 0.817 letters 2817 | key -10.770 planted -10.770
+I428+ | 12 pages | Q ring by prefix quarter by e rule tall                       key not found
+        hand 2 12 seed 1: back 0.88 | C -3.939 E 0.602 letters 2072 | key -11.263 planted -11.280 | READ False
+        hand 2 12 seed 2: back 1.00 | C -3.176 E 0.808 letters 2072 | key -10.569 planted -10.570
+        hand 3 12 seed 1: back 0.57 | C -4.148 E 0.502 letters 2817 | key -11.792 planted -12.124 | READ False
+        hand 3 12 seed 2: back 0.60 | C -4.290 E 0.424 letters 2817 | key -11.978 planted -12.124 | READ False
+I428+ | 12 pages | Q ring by prefix quarter by e rule tall variant cut           key not found
+        hand 2 12 seed 1: back 0.88 | C -3.683 E 0.612 letters 2069 | key -11.102 planted -11.208 | READ False
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570
+        hand 3 12 seed 1: back 0.62 | C -4.125 E 0.443 letters 2816 | key -11.821 planted -12.068 | READ False
+        hand 3 12 seed 2: back 0.62 | C -4.125 E 0.443 letters 2816 | key -11.821 planted -12.068 | READ False
+I428+ | 12 pages | Q ring by prefix quarter by e rule tall variant noe           key not found
+        hand 2 12 seed 1: back 0.84 | C -3.548 E 0.583 letters 2072 | key -11.183 planted -11.143 | READ False
+        hand 2 12 seed 2: back 0.91 | C -3.440 E 0.679 letters 2072 | key -10.946 planted -10.974
+        hand 3 12 seed 1: back 0.65 | C -4.054 E 0.508 letters 2817 | key -11.771 planted -12.065 | READ False
+        hand 3 12 seed 2: back 0.65 | C -4.054 E 0.508 letters 2817 | key -11.771 planted -12.065 | READ False
+I428+ | 12 pages | Q ring by prefix quarter by e rule tall variant own           key not found
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2071 | key -10.570 planted -10.570
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2071 | key -10.570 planted -10.570
+        hand 3 12 seed 1: back 0.52 | C -4.010 E 0.543 letters 2817 | key -11.735 planted -11.904 | READ False
+        hand 3 12 seed 2: back 0.52 | C -4.010 E 0.543 letters 2817 | key -11.735 planted -11.941 | READ False
+I428+ | 12 pages | Q ring by prefix quarter by ending rule first                 key not found
+        hand 2 12 seed 1: back 0.85 | C -3.702 E 0.610 letters 2072 | key -11.098 planted -11.134 | READ False
+        hand 2 12 seed 2: back 0.50 | C -4.195 E 0.491 letters 2072 | key -11.613 planted -11.706 | READ False
+        hand 3 12 seed 1: back 0.20 | C -4.180 E 0.482 letters 2817 | key -11.982 planted -12.264 | READ False
+        hand 3 12 seed 2: back 0.67 | C -4.147 E 0.480 letters 2817 | key -11.706 planted -11.996 | READ False
+I428+ | 12 pages | Q ring by prefix quarter by ending rule tall                  key not found
+        hand 2 12 seed 1: back 0.80 | C -3.942 E 0.544 letters 2072 | key -11.527 planted -11.572 | READ False
+        hand 2 12 seed 2: back 1.00 | C -3.164 E 0.811 letters 2072 | key -10.566 planted -10.570
+        hand 3 12 seed 1: back 0.60 | C -4.185 E 0.486 letters 2817 | key -11.946 planted -12.104 | READ False
+        hand 3 12 seed 2: back 0.60 | C -4.185 E 0.486 letters 2817 | key -11.946 planted -12.104 | READ False
+I428+ | 12 pages | R ring by e rule last                                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | R ring by e rule tall                                         unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | R ring by ending rule last                                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.171 E 0.803 letters 2072 | key -10.610 planted -10.610 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.171 E 0.803 letters 2072 | key -10.610 planted -10.610 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.153 E 0.793 letters 2817 | key -10.812 planted -10.812 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.153 E 0.793 letters 2817 | key -10.812 planted -10.812 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | R ring by prefix rule first                                   unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.171 E 0.803 letters 2072 | key -10.610 planted -10.610 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.171 E 0.803 letters 2072 | key -10.610 planted -10.610 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.152 E 0.817 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | R ring by prefix rule last                                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.163 E 0.818 letters 2072 | key -10.570 planted -10.570 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.161 E 0.809 letters 2817 | key -10.768 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.161 E 0.809 letters 2817 | key -10.768 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | R ring by prefix rule tall                                    unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.176 E 0.785 letters 2072 | key -10.670 planted -10.670 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.176 E 0.785 letters 2072 | key -10.670 planted -10.670 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.154 E 0.816 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.154 E 0.816 letters 2817 | key -10.770 planted -10.770 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 12 pages | S k2s4 line anchors sum keys own rule tall                    key not found
+        hand 2 12 seed 1: back 1.00 | C -3.268 E 0.811 letters 911
+        hand 2 12 seed 2: back 1.00 | C -3.268 E 0.811 letters 911
+        hand 3 12 seed 1: back 0.57 | C -4.462 E 0.496 letters 1270 | READ False
+        hand 3 12 seed 2: back 0.59 | C -4.312 E 0.525 letters 1270 | READ False
+I428+ | 12 pages | S k2s4 paragraph anchors sum keys own rule tall               unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.230 E 0.800 letters 1016 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.230 E 0.800 letters 1016 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.273 E 0.810 letters 1376 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.273 E 0.810 letters 1376 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428+ | 12 pages | S k2s6 line anchors first keys own rule tall                  key not found
+        hand 2 12 seed 1: back 0.17 | C -4.554 E 0.409 letters 911 | READ False
+        hand 2 12 seed 2: back 0.35 | C -4.586 E 0.431 letters 911 | READ False
+        hand 3 12 seed 1: back 0.63 | C -4.012 E 0.584 letters 1269 | READ False
+        hand 3 12 seed 2: back 0.22 | C -4.722 E 0.456 letters 1269 | READ False
+I428+ | 12 pages | S k2s6 line anchors sum keys own rule tall                    key not found
+        hand 2 12 seed 1: back 0.98 | C -3.332 E 0.769 letters 911
+        hand 2 12 seed 2: back 0.98 | C -3.332 E 0.769 letters 911
+        hand 3 12 seed 1: back 0.56 | C -4.408 E 0.536 letters 1270 | READ False
+        hand 3 12 seed 2: back 0.58 | C -4.391 E 0.489 letters 1270 | READ False
+I428+ | 12 pages | S k2s6 line anchors sum keys shared rule tall                 unlocked
+        hand 2 12 seed 1: back 1.00 | C -3.268 E 0.811 letters 911 | key -9.482 planted -9.482 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 12 seed 2: back 1.00 | C -3.268 E 0.811 letters 911 | key -9.482 planted -9.482 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 1: back 1.00 | C -3.228 E 0.821 letters 1270 | key -9.686 planted -9.686 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 12 seed 2: back 1.00 | C -3.228 E 0.821 letters 1270 | key -9.686 planted -9.686 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428+ | 12 pages | S k2s6 paragraph anchors first keys own rule tall             key not found
+        hand 2 12 seed 1: back 0.31 | C -4.456 E 0.469 letters 1016 | READ False
+        hand 2 12 seed 2: back 0.31 | C -4.586 E 0.447 letters 1016 | READ False
+        hand 3 12 seed 1: back 0.27 | C -4.646 E 0.484 letters 1375 | READ False
+        hand 3 12 seed 2: back 0.55 | C -4.155 E 0.564 letters 1375 | READ False
+I428+ | 12 pages | S k2s6 paragraph anchors sum keys own rule tall               key not found
+        hand 2 12 seed 1: back 0.56 | C -4.341 E 0.538 letters 1016 | READ False
+        hand 2 12 seed 2: back 0.14 | C -4.902 E 0.414 letters 1016 | READ False
+        hand 3 12 seed 1: back 0.09 | C -4.959 E 0.403 letters 1376 | READ False
+        hand 3 12 seed 2: back 0.57 | C -4.382 E 0.512 letters 1376 | READ False
+I428+ | 2 pages | A digits_e line streams 1 keys shared rule tall                key not found
+        f57r+f66r 2 seed 1: back 0.80 | C -3.394 E 0.667 letters 69 | key -7.404 planted -7.502 | READ False
+        f57r+f66r 2 seed 2: back 0.80 | C -3.394 E 0.667 letters 69 | key -7.404 planted -7.502 | READ False
+I428+ | 2 pages | A first line streams 1 keys shared rule tall                   key not found
+        f57r+f66r 2 seed 1: back 0.12 | C -3.509 E 0.603 letters 73 | key -7.455 planted -7.503 | READ False
+        f57r+f66r 2 seed 2: back 0.27 | C -3.425 E 0.644 letters 73 | key -7.404 planted -7.503 | READ False
+I428+ | 2 pages | A first line streams 2 keys shared rule tall                   key not found
+        f57r+f66r 2 seed 1: back 0.61 | C -3.560 E 0.394 letters 71 | key -7.500 planted -7.503 | READ False
+        f57r+f66r 2 seed 2: back 0.66 | C -3.526 E 0.592 letters 71 | key -7.487 planted -7.503 | READ False
+I428+ | 2 pages | A length line streams 1 keys shared rule tall                  key not found
+        f57r+f66r 2 seed 1: back 0.18 | C -3.638 E 0.444 letters 81 | key -7.439 planted -7.539 | READ False
+        f57r+f66r 2 seed 2: back 0.11 | C -3.694 E 0.617 letters 81 | key -7.403 planted -7.539 | READ False
+I428+ | 2 pages | Q ring by prefix quarter by e rule tall                        key not found
+        f57r+f66r 2 seed 1: back 0.24 | C -3.688 E 0.563 letters 87 | key -8.308 planted -8.871 | READ False
+        f57r+f66r 2 seed 2: back 0.57 | C -3.728 E 0.632 letters 87 | key -8.209 planted -8.405 | READ False
+I428+ | 2 pages | R ring by e rule tall                                          found, under line
+        f57r+f66r 2 seed 1: back 1.00 | C -3.648 E 0.552 letters 87 | key -7.760 planted -7.760 | line 16/15 | READ False
+        f57r+f66r 2 seed 2: back 1.00 | C -3.648 E 0.552 letters 87 | key -7.760 planted -7.760 | line 16/12 | READ False
+I428+ | 2 pages | R ring by ending rule tall                                     found, under line
+        f57r+f66r 2 seed 1: back 1.00 | C -3.567 E 0.563 letters 87 | key -7.693 planted -7.693 | line 18/14 | READ False
+        f57r+f66r 2 seed 2: back 1.00 | C -3.567 E 0.563 letters 87 | key -7.693 planted -7.693 | line 18/14 | READ False
+I428+ | 2 pages | R ring by prefix rule tall                                     key not found
+        f57r+f66r 2 seed 1: back 0.42 | C -3.669 E 0.552 letters 87 | key -7.965 planted -7.958 | READ False
+        f57r+f66r 2 seed 2: back 0.42 | C -3.669 E 0.552 letters 87 | key -7.965 planted -7.958 | READ False
+I428+ | 2 pages | S k2s4 line anchors first keys shared rule tall                key not found
+        f57r+f66r 2 seed 1: back 0.00 | C -3.046 E 0.725 letters 40 | key -6.493 planted -6.567 | READ False
+        f57r+f66r 2 seed 2: back 0.12 | C -3.166 E 0.675 letters 40 | key -6.522 planted -6.567 | READ False
+I428+ | 3 pages | A digits_e line streams 1 keys shared rule tall                found, under line
+        hand 2 3 seed 1: back 0.99 | C -3.532 E 0.514 letters 276 | key -9.049 planted -9.058 | line 20/16 | READ False
+        hand 2 3 seed 2: back 0.99 | C -3.532 E 0.514 letters 276 | key -9.049 planted -9.058 | line 20/18 | READ False
+        hand 3 3 seed 1: back 0.99 | C -3.259 E 0.735 letters 396 | key -9.119 planted -9.152 | line 20/20
+        hand 3 3 seed 2: back 0.99 | C -3.259 E 0.735 letters 396 | key -9.119 planted -9.152 | line 20/20
+I428+ | 3 pages | A first line streams 1 keys shared rule tall                   key not found
+        hand 2 3 seed 1: back 0.88 | C -3.479 E 0.706 letters 275 | key -9.141 planted -9.067 | READ False
+        hand 2 3 seed 2: back 0.97 | C -3.327 E 0.756 letters 275 | key -9.041 planted -9.067
+        hand 3 3 seed 1: back 0.97 | C -3.337 E 0.699 letters 392 | key -9.147 planted -9.178
+        hand 3 3 seed 2: back 0.44 | C -4.252 E 0.418 letters 392 | key -9.597 planted -9.178 | READ False
+I428+ | 3 pages | A first line streams 2 keys shared rule tall                   unlocked
+        hand 2 3 seed 1: back 0.96 | C -3.423 E 0.752 letters 286 | key -9.118 planted -9.143 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 2 3 seed 2: back 0.91 | C -3.585 E 0.671 letters 286 | key -9.290 planted -9.143 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 3 seed 1: back 0.97 | C -3.493 E 0.764 letters 390 | key -9.104 planted -9.126 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        hand 3 3 seed 2: back 0.97 | C -3.493 E 0.764 letters 390 | key -9.104 planted -9.126 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+I428+ | 3 pages | A length line streams 1 keys shared rule tall                  key not found
+        hand 2 3 seed 1: back 0.58 | C -4.326 E 0.415 letters 270 | key -9.472 planted -9.123 | READ False
+        hand 2 3 seed 2: back 0.89 | C -3.472 E 0.719 letters 270 | key -9.187 planted -9.123 | READ False
+        hand 3 3 seed 1: back 0.43 | C -4.214 E 0.482 letters 407 | key -9.437 planted -9.186 | READ False
+        hand 3 3 seed 2: back 0.71 | C -3.941 E 0.457 letters 407 | key -9.333 planted -9.186 | READ False
+I428+ | 3 pages | Q ring by prefix quarter by e rule tall                        found, under a null
+        hand 2 3 seed 1: back 0.95 | C -3.372 E 0.636 letters 324 | key -9.564 planted -9.564 | line 20/20 | adjust 20/20 | r2_order 16/13 | matched 15/9 | READ False
+        hand 2 3 seed 2: back 0.95 | C -3.372 E 0.636 letters 324 | key -9.564 planted -9.564 | line 20/20 | adjust 20/20 | r2_order 18/12 | matched 15/9 | READ False
+        hand 3 3 seed 1: back 1.00 | C -3.244 E 0.758 letters 454 | key -9.350 planted -9.352 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 2: back 1.00 | C -3.244 E 0.758 letters 454 | key -9.350 planted -9.352 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 3 pages | R ring by ending rule tall                                     unlocked
+        hand 2 3 seed 1: back 1.00 | C -3.227 E 0.758 letters 323 | key -9.363 planted -9.363 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 3 seed 2: back 1.00 | C -3.227 E 0.758 letters 323 | key -9.363 planted -9.363 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 1: back 1.00 | C -3.233 E 0.764 letters 454 | key -9.352 planted -9.352 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 3 seed 2: back 1.00 | C -3.233 E 0.764 letters 454 | key -9.352 planted -9.352 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 3 pages | S k2s4 line anchors first keys shared rule tall                key not found
+        hand 2 3 seed 1: back 0.47 | C -3.594 E 0.469 letters 143 | key -8.750 planted -8.254 | READ False
+        hand 2 3 seed 2: back 1.00 | C -3.264 E 0.881 letters 143 | key -8.254 planted -8.254
+        hand 3 3 seed 1: back 0.30 | C -3.815 E 0.524 letters 204 | key -8.806 planted -8.265 | READ False
+        hand 3 3 seed 2: back 0.38 | C -3.809 E 0.500 letters 204 | key -8.798 planted -8.265 | READ False
+I428+ | 6 pages | A length line streams 1 keys shared rule tall                  key not found
+        hand 2 6 seed 1: back 0.96 | C -3.453 E 0.700 letters 926 | key -9.472 planted -9.536
+        hand 2 6 seed 2: back 0.96 | C -3.453 E 0.700 letters 926 | key -9.472 planted -9.536
+        hand 3 6 seed 1: back 0.80 | C -3.918 E 0.534 letters 1121 | key -9.711 planted -9.617 | READ False
+        hand 3 6 seed 2: back 0.95 | C -3.525 E 0.646 letters 1121 | key -9.525 planted -9.617
+I428+ | 6 pages | Q ring by prefix quarter by e rule tall                        key not found
+        hand 2 6 seed 1: back 0.89 | C -3.543 E 0.644 letters 1045 | key -10.113 planted -10.116 | READ False
+        hand 2 6 seed 2: back 0.89 | C -3.543 E 0.644 letters 1045 | key -10.113 planted -10.116 | READ False
+        hand 3 6 seed 1: back 0.99 | C -3.208 E 0.789 letters 1330 | key -9.814 planted -9.818
+        hand 3 6 seed 2: back 0.99 | C -3.208 E 0.789 letters 1330 | key -9.814 planted -9.818
+I428+ | 6 pages | R ring by ending rule tall                                     unlocked
+        hand 2 6 seed 1: back 1.00 | C -3.216 E 0.812 letters 1045 | key -9.766 planted -9.766 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 6 seed 2: back 1.00 | C -3.216 E 0.812 letters 1045 | key -9.766 planted -9.766 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 6 seed 1: back 1.00 | C -3.193 E 0.795 letters 1329 | key -9.816 planted -9.818 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 6 seed 2: back 1.00 | C -3.193 E 0.795 letters 1329 | key -9.816 planted -9.818 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+I428+ | 6 pages | R ring by prefix rule tall                                     unlocked
+        hand 2 6 seed 1: back 1.00 | C -3.223 E 0.789 letters 1045 | key -9.885 planted -9.885 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 2 6 seed 2: back 1.00 | C -3.223 E 0.789 letters 1045 | key -9.885 planted -9.885 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 6 seed 1: back 1.00 | C -3.194 E 0.794 letters 1330 | key -9.818 planted -9.818 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        hand 3 6 seed 2: back 1.00 | C -3.194 E 0.794 letters 1330 | key -9.818 planted -9.818 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+
+views by reader and state
+   I422   found, under line    3
+   I422   key not found        14
+   I423   in progress          1
+   I423   key not found        12
+   I423   not run              4
+   I428   found, under a null  2
+   I428   found, under line    2
+   I428   key not found        17
+   I428   unlocked             20
+   I428+  found, under a null  1
+   I428+  found, under line    3
+   I428+  key not found        30
+   I428+  unlocked             16
