@@ -28,6 +28,7 @@ Run from data/ (W=../workbench/b0, X as in state_run.py):
 from __future__ import annotations
 
 import re
+import ast
 import sys
 import json
 import time
@@ -113,6 +114,7 @@ def main() -> None:
     parser.add_argument("--minutes", type=float, default=30.0, help="the work of one shard, by the estimate")
     parser.add_argument("--only", default="", help="only the cells whose name holds this text")
     parser.add_argument("--without", nargs="*", default=[], help="not the cells whose name holds one of these")
+    parser.add_argument("--skip", nargs="*", default=[], type=Path, help="packed scripts whose parts are on their way")
     parser.add_argument("--name", default="stav_parts", help="the name of the packed script")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--local", type=int)
@@ -121,7 +123,8 @@ def main() -> None:
     parser.add_argument("--timeout", type=int, default=5400, help="seconds a shard may take on a machine")
     args = parser.parse_args()
     if args.what == "bundle":
-        bundle(args.mode, args.minutes, args.only, args.without, args.out / f"{args.name}.py", args.local)
+        script = args.out / f"{args.name}.py"
+        bundle(args.mode, args.minutes, args.only, args.without, args.skip, script, args.local)
     elif args.what == "submit":
         submit(args.out / f"{args.name}.py", args.api, args.timeout)
     elif args.what == "wait":
@@ -160,11 +163,14 @@ def missing(mode: str) -> list[tuple[state_run.Cell, str]]:
     return parts
 
 
-def bundle(mode: str, minutes: float, only: str, without: list[str], script: Path, local: int | None) -> None:
+def bundle(
+    mode: str, minutes: float, only: str, without: list[str], skip: list[Path], script: Path, local: int | None
+) -> None:
+    sent = {found for path in skip for found in sent_parts(path)}
     parts = [
         (cell, part)
         for cell, part in missing(mode)
-        if only in cell.name and not any(found in cell.name for found in without)
+        if only in cell.name and not any(found in cell.name for found in without) and (cell.name, part) not in sent
     ]
     seconds = sum(work_of(cell, part) for cell, part in parts)
     shards = shards_of(parts, max(1, round(seconds / (minutes * 60) + 0.5)))
@@ -180,6 +186,12 @@ def bundle(mode: str, minutes: float, only: str, without: list[str], script: Pat
 
         sys.argv = [str(script), str(local)]
         runpy.run_path(str(script), run_name="__main__")
+
+
+def sent_parts(script: Path) -> set[tuple[str, str]]:
+    """The parts (name of the cell, part) a packed script holds."""
+    shards = re.search(r"^SHARDS = (.*)$", script.read_text(), re.MULTILINE).group(1)
+    return {(state_run.cell_of(cell).name, part) for shard in ast.literal_eval(shards) for cell, part in shard}
 
 
 def work_of(cell: state_run.Cell, part: str) -> float:

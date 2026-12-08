@@ -281,3 +281,11 @@ def test_a_plant_the_rule_cannot_write_is_a_row_and_decides_the_cell() -> None:
     after = np.zeros((2, 3), dtype=np.int64)
     with pytest.raises(st.Unwritable):
         st.written(view, cols, unit_of, after, np.ones(3), np.ones(50, dtype=np.int64), rng("unwritable"))
+
+
+def test_a_packed_script_says_which_parts_it_holds(tmp_path) -> None:
+    view = V("S1A", "end7")
+    parts = [(state_run.Cell("hand 2", 12, view, view), "text"), (state_run.Cell("hand 3", 12, view), "seam")]
+    script = tmp_path / "packed.py"
+    script.write_text(state_pool.packed([parts[:1], parts[1:]]))
+    assert state_pool.sent_parts(script) == {(cell.name, part) for cell, part in parts}
