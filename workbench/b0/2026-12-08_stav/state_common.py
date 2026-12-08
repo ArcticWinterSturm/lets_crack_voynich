@@ -9,6 +9,13 @@ Word      the first reading of box.sources (`ch`, `sh` signs of the wheel, a ben
           stem N4 and its edit (prefix, number of `e`, ending) by box.battery.edit_digits.
 Text      "hand 2" f75r .. f80v and "hand 3" f103r .. f108v (12 or 6 pages), "f57r+f88v>f66r" (pages f57r, f66r,
           f88v). Pages alternately: the 1st, 3rd, ... learning, the 2nd, 4th, ... held out (f66r is held out).
+Clean     axis `clean` of the text, beside the raw one (an outside reader's, after facts I374, I396, I385):
+            clean        every word cut after a unit ending in `l` unless the next unit begins with `k`, `s` or
+                         `y` (the joints of workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py, cut_after_l,
+                         written again here so that a pool job can import it; a test holds it to the original):
+                         an uncut `l`-word swallows a seam and moves every state after it by one word. And the
+                         first line of every paragraph left out (it is another kind of text, a setting).
+            clean+bench  the same with a bench read as `e` + its tall sign + `e` (sources.BENCH_BEFORE_9NOV).
 State     what word i is read in. Observable (families S1 to S3): a feature of word i - 1, by the grain
             last    its last unit
             end7    its ending: dy / y / n (`aiin`, `ain`, `n`) / l / r / s / other
@@ -21,7 +28,9 @@ State     what word i is read in. Observable (families S1 to S3): a feature of w
                     rule), a stem with no sign of the row its own state
           Axis `reset`: the state is set anew (to the state START) at every line, or only at every paragraph (it
           then runs over the ends of lines). Axis `opening`: the first word after a reset is `read` in the state
-          START, or it is a `setting`: it carries nothing and only hands its state on.
+          START, or it is a `setting`: it carries nothing and only hands its state on. Axis `bench`: a word that
+          holds a bench with a tall sign (`cth ckh cph cfh`) sets the state anew: `zero` = it is read in the state
+          START whatever stood before it; `step` (additive families) = a searched value per bench is added.
 Edit      axis `edit` of S1, S2K, S4E, S4WE: `whole` = one searched value per edit (prefix, number of `e`, ending
           together), `parts` = the sum of a value per prefix, per number of `e` and per ending (fewer numbers; with
           `whole` the searches of S1, S2K and S4WE did not return a planted key on 12 pages).
@@ -162,6 +171,10 @@ SEGMENTED = ("S3", "S3W", "S1A", "S2A")
 SEGMENT = 4
 SEGMENT_TRIES = 30
 BENCHES = ("cth", "ckh", "cph", "cfh")
+CLEAN = ("raw", "clean", "clean+bench")
+INSIDE_AFTER_L = ("k", "s", "y")
+WHOLE_SIGNS = ("ch", "sh", *BENCHES)
+BARE_OF_BENCH = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
 AFTER_LIQUID = ("n", "r", "s")
 AFTER_VOWEL = ("y", "o")
 
@@ -177,9 +190,12 @@ class View:
     opening: str = "read"
     rule: str = "tall"
     edit: str = "whole"
+    bench: str = ""
 
     def __str__(self) -> str:
         words = [self.family]
+        if self.bench:
+            words.append(f"bench {self.bench}")
         if self.edit != "whole":
             words.append(f"edit {self.edit}")
         if self.state:
@@ -218,6 +234,7 @@ class Columns:
     state: tuple[Hashable, ...]
     opens: np.ndarray
     page: np.ndarray
+    bench: tuple[str, ...] = ()
 
     def __len__(self) -> int:
         return len(self.stem)
@@ -259,31 +276,72 @@ class WalkBudget:
 WALK = WalkBudget()
 
 
-def manuscript(unit: str, pages: int | None = None) -> pair.Text:
-    """The first `pages` pages of a unit (UNITS) from box.sources, the first reading of every word."""
+def manuscript(unit: str, pages: int | None = None, clean: str = "raw") -> pair.Text:
+    """
+    The first `pages` pages of a unit (UNITS) from box.sources, the first reading of every word (module, Clean).
+
+    Raises:
+        ValueError: Another axis of the text.
+    """
+    if clean not in CLEAN:
+        raise ValueError(f"clean {clean!r}: one of {', '.join(CLEAN)}")
+
     names = UNITS[unit][:pages]
+    alphabet = sources.BENCH_BEFORE_9NOV if clean == "clean+bench" else sources.CANON
     units, written, loci, page_of, paragraph_of, line_of = [], [], [], [], [], []
     paragraph = line = 0
     for number, name in enumerate(names):
-        for lines in sources.page(name)[0].paragraphs:
-            for words in lines:
+        for lines in sources.page(name, alphabet=alphabet)[0].paragraphs:
+            for at, words in enumerate(lines):
+                if clean != "raw" and at == 0:
+                    continue
                 for word in words:
-                    found = tuple(word.readings()[0])
-                    if not found:
-                        continue
+                    found = word_units(word)
+                    for piece in cut_after_l(found) if clean != "raw" else [found]:
+                        if not piece:
+                            continue
 
-                    units.append(found)
-                    written.append(word.written)
-                    loci.append(word.locus)
-                    page_of.append(number)
-                    paragraph_of.append(paragraph)
-                    line_of.append(line)
+                        units.append(piece)
+                        written.append(word.written)
+                        loci.append(word.locus)
+                        page_of.append(number)
+                        paragraph_of.append(paragraph)
+                        line_of.append(line)
                 line += 1
             paragraph += 1
+    title = f"{unit} {len(names)} pages" + ("" if clean == "raw" else f" {clean}")
     return pair.Text(
-        f"{unit} {len(names)} pages", names, tuple(units), tuple(written), tuple(loci),
+        title, names, tuple(units), tuple(written), tuple(loci),
         np.array(page_of), np.array(paragraph_of), np.array(line_of),
     )  # fmt: skip
+
+
+def word_units(word: sources.Word) -> edit_digits.Units:
+    """A word in its units: a unit with one reading as it is, a bench with three orders as `e`, its sign, `e`."""
+    out: list[str] = []
+    for readings in word.units:
+        out += readings[0] if len(readings) == 1 else next(one for one in readings if one[0] == one[-1] == "e")
+    return tuple(out)
+
+
+def cut_after_l(units: edit_digits.Units) -> list[edit_digits.Units]:
+    """A word cut at its joints after `l` (module, Clean)."""
+    pieces, piece = [], []
+    for unit, after in zip(units, [*units[1:], None]):
+        piece.append(unit)
+        if after is None or unit[-1] != "l":
+            continue
+
+        first = after if after in WHOLE_SIGNS else after[0]
+        if BARE_OF_BENCH.get(first, first) not in INSIDE_AFTER_L:
+            pieces.append(tuple(piece))
+            piece = []
+    return [*pieces, tuple(piece)]
+
+
+def bench_of(units: edit_digits.Units) -> str:
+    """The first bench with a tall sign of a word, `` for a word with none."""
+    return next((unit for unit in units if unit in BENCHES), "")
 
 
 @functools.cache
@@ -374,15 +432,20 @@ def states_of(handed: tuple[Hashable, ...], opens: np.ndarray) -> tuple[Hashable
 def columns_of(text: pair.Text, view: View) -> Columns:
     opens = resets(text, view.reset)
     handed = tuple(handed_on(units, view.state, view.rule) for units in text.units)
+    bench = tuple(bench_of(units) if view.bench else "" for units in text.units)
+    states = states_of(handed, opens) if view.state else ("",) * len(text)
+    if view.bench == "zero":
+        states = tuple(START if held else state for state, held in zip(states, bench))
     return Columns(
         text.name,
         len(text.pages),
         tuple(edit_digits.stem(units) for units in text.units),
         tuple(edit_digits.edit(units) for units in text.units),
         tuple(start_of(units, view.start) for units in text.units),
-        states_of(handed, opens) if view.state else ("",) * len(text),
+        states,
         opens,
         text.page,
+        bench,
     )
 
 
@@ -407,15 +470,22 @@ def edit_labels(edit: edit_digits.Edit, how: str, *beside: Hashable) -> tuple:
     return (("prefix", edit.prefix, *beside), ("e", edit.e, *beside), ("ending", edit.ending, *beside))
 
 
-def labels_of(view: View, stem: Hashable, edit: edit_digits.Edit, start: Hashable, state: Hashable) -> tuple:
+def labels_of(
+    view: View, stem: Hashable, edit: edit_digits.Edit, start: Hashable, state: Hashable, bench: str = ""
+) -> tuple:
     """
     A word in a state as the reader of a view takes it: per letter of the word the labels of its parameters (an
     additive letter or a step: several, their values are summed; a free letter: one, the class).
 
     Raises:
-        ValueError: A family with no labels.
+        ValueError: A family with no labels, or the bench as a step in a family that sums nothing.
     """
     family = view.family
+    if view.bench == "step":
+        if view.kind != "additive":
+            raise ValueError(f"bench step needs an additive family, not {family}")
+        plain = labels_of(dataclasses.replace(view, bench=""), stem, edit, start, state)
+        return ((*plain[0], ("bench", bench)),)
     if family == "S1":
         return ((row_label(stem, view.rule), *edit_labels(edit, view.edit), ("state", state)),)
     if family == "S1A":
@@ -444,10 +514,9 @@ def labels_of(view: View, stem: Hashable, edit: edit_digits.Edit, start: Hashabl
 
 
 def word_labels(cols: Columns, view: View) -> list[tuple]:
-    table = {
-        key: labels_of(view, *key) for key in set(zip(cols.stem, cols.edit, cols.start, cols.state))
-    }  # fmt: skip
-    return [table[key] for key in zip(cols.stem, cols.edit, cols.start, cols.state)]
+    bench = cols.bench or ("",) * len(cols)
+    table = {key: labels_of(view, *key) for key in set(zip(cols.stem, cols.edit, cols.start, cols.state, bench))}
+    return [table[key] for key in zip(cols.stem, cols.edit, cols.start, cols.state, bench)]
 
 
 def idle(cols: Columns, view: View) -> np.ndarray:
@@ -719,7 +788,7 @@ def seam_source(text: pair.Text, view: View, rng: np.random.Generator) -> np.nda
         return segment_source(text, view, rng)
 
     keys = [
-        (int(page), units[0], units[-1], handed_on(units, view.state, view.rule))
+        (int(page), units[0], units[-1], handed_on(units, view.state, view.rule), bench_of(units) if view.bench else "")
         for page, units in zip(text.page, text.units)
     ]
     number: dict[tuple, int] = {}
@@ -738,7 +807,10 @@ def segment_source(text: pair.Text, view: View, rng: np.random.Generator) -> np.
     if view.start:
         start = [start_of(units, view.start) for units in text.units]
     else:
-        start = [row_label(edit_digits.stem(units), view.rule) for units in text.units]
+        start = [
+            (row_label(edit_digits.stem(units), view.rule), bench_of(units) if view.bench else "")
+            for units in text.units
+        ]
     handed = [handed_on(units, view.state, view.rule) for units in text.units]
     line, page = text.line, text.page
     bounds = {int(number): np.flatnonzero(page == number)[[0, -1]] for number in np.unique(page)}
@@ -967,10 +1039,18 @@ def planted(shape: pair.Text, view: View, language: str, seed: int) -> Plant:
     states = list(range(LETTERS)) if walks else [START, *sorted(set(handed), key=str)]
     state_number = {state: number for number, state in enumerate(states)}
 
+    held = [bench_of(units) if view.bench else "" for units in types]
     grid = [
         [
-            labels_of(view, edit_digits.stem(units), edit_digits.edit(units), start_of(units, view.start), state)
-            for units in types
+            labels_of(
+                view,
+                edit_digits.stem(units),
+                edit_digits.edit(units),
+                start_of(units, view.start),
+                START if view.bench == "zero" and bench else state,
+                bench,
+            )
+            for units, bench in zip(types, held)
         ]
         for state in ([""] if walks else states)
     ]

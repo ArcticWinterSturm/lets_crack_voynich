@@ -43,6 +43,7 @@ import hashlib
 import argparse
 import datetime
 import functools
+import collections
 import dataclasses
 from pathlib import Path
 from collections.abc import Callable
@@ -60,8 +61,9 @@ from box.control import streams
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 OUT = REPO / "data" / "results" / "2026-12-08_state_across_seam"
-REGISTRATION = OUT / "registration.json"
 HANDS = ("hand 2", "hand 3")
+SEAMS_LISTED = 24
+LEAST = 8
 SPECIAL = "f57r+f88v>f66r"
 GROUPS = (("12 pages", 12, HANDS), (SPECIAL, 3, (SPECIAL,)))
 MEASURES = ("c", "e")
@@ -69,6 +71,7 @@ SEARCHES = (1, 2)
 READ_RULE = f"C and E above all {st.DRAWS} draws of each of the nulls of the family"
 LATIN_SHOWN = 700
 V = st.View
+SEAM_SHOWN = (V("S2A", "last"), V("S1A", "last"), V("S1A", "end7"))
 VIEWS = (
     V("S1A", "end7"),
     V("S1A", "last"),
@@ -101,6 +104,26 @@ VIEWS = (
     V("S4WE", edit="parts"),
     V("S4WE", edit="parts", reset="paragraph"),
 )
+PASSED_PROBE = (
+    V("S1A", "end7"),
+    V("S1A", "last"),
+    V("S1A", "mask"),
+    V("S1A", "end7", reset="paragraph"),
+    V("S1A", "end7", opening="setting"),
+    V("S2A", "end7"),
+    V("S2A", "last"),
+    V("S2A", "end3"),
+    V("S2K", "end3", edit="parts"),
+    V("S2E", "end3"),
+    V("S2E", "end6"),
+)
+BENCH_STATE = (V("S1A", "end7", bench="zero"), V("S1A", "end7", bench="step"), V("S2A", "end7", bench="zero"))
+PLANS = (
+    ("raw", VIEWS),
+    ("clean", (*PASSED_PROBE, *BENCH_STATE)),
+    ("clean+bench", (V("S1A", "end7"), V("S2A", "end7"))),
+)
+NOT_REGISTERED = ("S3", "S3W", "S4W", "S4E", "S4WE")
 STATELESS = (V("K0"), V("A0"))
 CROSS = (
     V("S1A", "end7"),
@@ -145,11 +168,13 @@ class Cell:
     seed: int = 1
     search: int = 1
     language: str = "latin"
+    clean: str = "raw"
 
     @property
     def name(self) -> str:
         what = "manuscript" if self.writer is None else f"plant by {self.writer} seed {self.seed}"
-        return f"{self.unit} {self.pages} pages | {self.view} | {self.language} | {what} | search {self.search}"
+        text = f"{self.unit} {self.pages} pages" + ("" if self.clean == "raw" else f" {self.clean}")
+        return f"{text} | {self.view} | {self.language} | {what} | search {self.search}"
 
     @property
     def crossed(self) -> bool:
@@ -158,7 +183,10 @@ class Cell:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("what", choices=("plant", "cross", "manuscript", "summary", "profiles", "register", "verdict"))
+    parser.add_argument(
+        "what", choices=("plant", "cross", "manuscript", "summary", "profiles", "seams", "register", "verdict")
+    )
+    parser.add_argument("--addition", action="store_true", help="the registration of the cleaned texts")
     parser.add_argument("--file", choices=("plant", "manuscript", "cross"), default="plant")
     parser.add_argument("--only", default="", help="only the cells whose name holds this text")
     parser.add_argument("--minutes", type=float, default=25.0)
@@ -169,25 +197,29 @@ def main() -> None:
     elif args.what == "cross":
         run([cell for cell in cross_cells() if args.only in cell.name], OUT / "cross.jsonl", args.minutes)
     elif args.what == "manuscript":
-        cells = [cell for cell in manuscript_cells(registered()) if args.only in cell.name]
+        cells = [cell for cell in manuscript_cells(registered(args.addition)) if args.only in cell.name]
         run(cells, OUT / "manuscript.jsonl", args.minutes)
     elif args.what == "summary":
         summary(OUT / f"{args.file}.jsonl")
     elif args.what == "profiles":
         profiles()
+    elif args.what == "seams":
+        seams()
     elif args.what == "register":
-        register(args.note)
+        register(args.note, args.addition)
     else:
-        verdict()
+        verdict(args.addition)
 
 
 def plant_cells() -> list[Cell]:
     return [
-        Cell(unit, pages, view, view, search=search)
+        Cell(unit, pages, view, view, search=search, clean=clean)
         for search in SEARCHES
+        for clean, views in PLANS
         for _, pages, units in GROUPS
         for unit in units
-        for view in VIEWS
+        for view in views
+        if clean == "raw" or unit != SPECIAL
     ]
 
 
@@ -203,7 +235,7 @@ def cross_cells() -> list[Cell]:
 
 def manuscript_cells(registration: dict) -> list[Cell]:
     return [
-        Cell(unit, entry["pages"], st.View(**entry["view"]), search=search)
+        Cell(unit, entry["pages"], st.View(**entry["view"]), search=search, clean=entry.get("clean", "raw"))
         for entry in registration["manuscript"]
         for unit in entry["units"]
         for search in SEARCHES
@@ -336,17 +368,17 @@ def null_row(cell: Cell, kind: str, tick: Callable[[], None] | None = None) -> d
 
 
 def text_of(cell: Cell) -> tuple[pair.Text, st.Plant | None]:
-    shape = st.manuscript(cell.unit, cell.pages)
+    shape = st.manuscript(cell.unit, cell.pages, cell.clean)
     if cell.writer is None:
         return shape, None
 
-    plant = planted(cell.unit, cell.pages, cell.writer, cell.language, cell.seed)
+    plant = planted(cell.unit, cell.pages, cell.writer, cell.language, cell.seed, cell.clean)
     return plant.text, plant
 
 
 @functools.cache
-def planted(unit: str, pages: int, writer: st.View, language: str, seed: int) -> st.Plant:
-    return st.planted(st.manuscript(unit, pages), writer, language, seed)
+def planted(unit: str, pages: int, writer: st.View, language: str, seed: int, clean: str = "raw") -> st.Plant:
+    return st.planted(st.manuscript(unit, pages, clean), writer, language, seed)
 
 
 def stored(path: Path) -> dict[str, dict[str, dict]]:
@@ -446,10 +478,12 @@ def summary(path: Path) -> None:
         )
         print(f"probe failed: {name} | back {text['back']:.2f} | found - planted {gap:+.3f} | {why}")
     if path.name == "plant.jsonl":
-        entries, undecided = passed_views(judged)
-        print(f"views READ in every unit under both searches: {len(entries)}; others run: {len(undecided)}")
-        for entry in entries:
-            print(f"  passes: {entry['length']} | {st.View(**entry['view'])}")
+        for addition in (False, True):
+            entries, undecided = passed_views(judged, addition)
+            what = "cleaned texts" if addition else "raw text"
+            print(f"{what}: views READ in every unit under both searches: {len(entries)}; others run: {len(undecided)}")
+            for entry in entries:
+                print(f"  passes: {entry['length']} | {st.View(**entry['view'])}")
 
 
 def profiles() -> None:
@@ -465,47 +499,109 @@ def profiles() -> None:
         with path.open("a") as out:
             out.write(f"{head} | {made if isinstance(made, str) else json.dumps(made)}\n")
 
-    for _, pages, units in GROUPS:
-        for unit in units:
-            shape = st.manuscript(unit, pages)
-            if f"{unit} {pages} pages | manuscript" not in have:
-                put(f"{unit} {pages} pages | manuscript", st.profile(shape))
-            for view in (*VIEWS, *STATELESS):
-                head = f"{unit} {pages} pages | plant by {view}"
-                if head in have:
-                    continue
-                try:
-                    plant = planted(unit, pages, view, "latin", 1)
-                except st.Unwritable:
-                    put(head, "UNWRITABLE")
-                    continue
+    for clean, pages, unit, views in profiled():
+        shape = st.manuscript(unit, pages, clean)
+        if f"{shape.name} | manuscript" not in have:
+            put(f"{shape.name} | manuscript", st.profile(shape))
+        for view in views:
+            head = f"{shape.name} | plant by {view}"
+            if head in have:
+                continue
+            try:
+                plant = planted(unit, pages, view, "latin", 1, clean)
+            except st.Unwritable:
+                put(head, "UNWRITABLE")
+                continue
 
-                made = {key: round(getattr(plant, key), 4) for key in ("balance", "skipped", "depends")}
-                put(head, made | st.profile(plant.text, shape))
+            made = {key: round(getattr(plant, key), 4) for key in ("balance", "skipped", "depends")}
+            put(head, made | st.profile(plant.text, shape))
+
+
+def profiled() -> list[tuple[str, int, str, tuple[st.View, ...]]]:
+    """The texts of profiles(): every stretch raw with every view and the readers without a state, then the plans."""
+    out = [("raw", pages, unit, (*VIEWS, *STATELESS)) for _, pages, units in GROUPS for unit in units]
+    return out + [(clean, 12, unit, views) for clean, views in PLANS[1:] for unit in HANDS]
+
+
+def seams() -> None:
+    """
+    Which seams the book has and a plant has not: per stretch the pairs (last unit of the word before, first unit of
+    the word) inside lines that stand most above chance in the manuscript (count at least LEAST, by their bits:
+    share x log2 of the lift), with the lift of the same pair in the plants of SEAM_SHOWN.
+    """
+    for unit in HANDS:
+        shape = st.manuscript(unit, 12)
+        texts = {"manuscript": shape} | {str(view): planted(unit, 12, view, "latin", 1).text for view in SEAM_SHOWN}
+        tables = {name: seam_table(text) for name, text in texts.items()}
+        own = tables["manuscript"]
+        top = sorted((pair for pair, found in own.items() if found[0] >= LEAST), key=lambda pair: -own[pair][2])
+        print(
+            f"{unit} 12 pages: pair | manuscript count, lift, bits | "
+            + " | ".join(f"{name} count, lift" for name in SEAM_SHOWN)
+        )
+        for found in top[:SEAMS_LISTED]:
+            count, lift, bits = own[found]
+            others = " | ".join(
+                f"{tables[str(view)].get(found, (0, 0.0, 0.0))[0]}, {tables[str(view)].get(found, (0, 0.0, 0.0))[1]:.2f}"
+                for view in SEAM_SHOWN
+            )
+            print(f"  -{found[0]} > {found[1]}- | {count}, {lift:.2f}, {bits:+.4f} | {others}")
+
+
+def seam_table(text: pair.Text) -> dict[tuple[str, str], tuple[int, float, float]]:
+    """Per pair (last unit, first unit) of neighbours inside lines: its count, its lift over chance and its bits."""
+    inside = np.flatnonzero(text.line[1:] == text.line[:-1])
+    pairs = [(text.units[at][-1], text.units[at + 1][0]) for at in inside]
+    last, first, both = (collections.Counter(found) for found in (*zip(*pairs), pairs))
+    out = {}
+    for found, count in both.items():
+        lift = count * len(pairs) / (last[found[0]] * first[found[1]])
+        out[found] = (count, lift, count / len(pairs) * float(np.log2(lift)))
+    return out
 
 
 def file_shas() -> dict[str, str]:
     return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in FILES}
 
 
-def passed_views(judged: dict[str, dict]) -> tuple[list[dict], list[str]]:
-    """The views whose plant is READ in every unit under both searches, and the others that were run."""
+def passed_views(judged: dict[str, dict], addition: bool) -> tuple[list[dict], list[str]]:
+    """
+    The views whose plant is READ in every unit under both searches, and the others that were run; of the raw text,
+    or (the addition) of the cleaned texts. A family of NOT_REGISTERED is never run on the manuscript.
+    """
     entries, undecided = [], []
-    for label, pages, units in GROUPS:
-        for view in VIEWS:
-            names = [Cell(unit, pages, view, view, search=search).name for unit in units for search in SEARCHES]
-            if not any(name in judged for name in names):
-                continue
-            if all(judged.get(name, {}).get("read") for name in names):
-                entries.append(
-                    {"view": dataclasses.asdict(view), "pages": pages, "units": list(units), "length": label}
-                )
-            else:
-                undecided.append(f"{label} | {view}")
+    for clean, views in PLANS[1:] if addition else PLANS[:1]:
+        for label, pages, units in GROUPS:
+            for view in views:
+                names = [
+                    Cell(unit, pages, view, view, search=search, clean=clean).name
+                    for unit in units
+                    for search in SEARCHES
+                ]
+                if not any(name in judged for name in names):
+                    continue
+
+                title = label if clean == "raw" else f"{label} {clean}"
+                if view.family not in NOT_REGISTERED and all(judged.get(name, {}).get("read") for name in names):
+                    entries.append(
+                        {
+                            "view": dataclasses.asdict(view),
+                            "pages": pages,
+                            "units": list(units),
+                            "length": title,
+                            "clean": clean,
+                        }
+                    )
+                else:
+                    undecided.append(f"{title} | {view}")
     return entries, undecided
 
 
-def register(note: str) -> None:
+def registration_path(addition: bool) -> Path:
+    return OUT / ("registration_addition.json" if addition else "registration.json")
+
+
+def register(note: str, addition: bool = False) -> None:
     """
     The registration before the manuscript: the rule, what the probe and the gate said, the cells to run and the
     prints of the files and of the reading layer.
@@ -513,14 +609,21 @@ def register(note: str) -> None:
     Raises:
         ValueError: A registration is already there (a new one is a new file by hand, the old kept as void).
     """
-    if REGISTRATION.exists():
-        raise ValueError(f"{REGISTRATION.name} exists: move it aside as void with its reason, then register again")
+    path = registration_path(addition)
+    if path.exists():
+        raise ValueError(f"{path.name} exists: move it aside as void with its reason, then register again")
 
     plants = stored(OUT / "plant.jsonl")
     judged = {name: verdict_of(parts, name) for name, parts in plants.items() if "text" in parts}
-    entries, undecided = passed_views(judged)
+    entries, undecided = passed_views(judged, addition)
     body = {
-        "name": "state_across_seam",
+        "name": "state_across_seam" + (" addition: cleaned texts" if addition else ""),
+        "text": (
+            "clean = every word cut after a unit ending in l unless the next begins with k, s, y (fact I374), and the first line of every paragraph left out (I396); clean+bench = the same with a bench read as e + tall sign + e (I385); state_common.py, Clean"
+            if addition
+            else "raw: the first reading of every word of box.sources"
+        ),
+        "not registered": "families S3, S3W (the seam as a symbol was measured with a plant, fact I368; a stricter null cannot make its `no` a reading) and S4W, S4E, S4WE (a walk on the row: facts I338, I358, I366; no plant of theirs passed the probe in both hands) are not run on the manuscript whatever their gate says",
         "origin": "hypothesis from the break of I430 and of an outside reader; not a thesis of RemoteFox",
         "question": "Does a stretch of one hand read as a language when every word is read in a state the word before left behind (the end of word i - 1 sets the wheel for word i)?",
         "families": {
@@ -574,23 +677,24 @@ def register(note: str) -> None:
         "sources": sources.fingerprint(),
         "time_utc": datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds"),
     }
-    REGISTRATION.write_text(
+    path.write_text(
         json.dumps({"sha256": rule.registration_sha(body), "registration": body}, ensure_ascii=False, indent=1) + "\n"
     )
     print(f"registered {rule.registration_sha(body)}: {len(entries)} views, {len(undecided)} undecided")
 
 
-def registered() -> dict:
+def registered(addition: bool = False) -> dict:
     """
     The registration, checked against the files as they are now.
 
     Raises:
         ValueError: No registration, an edited one, or a file or the reading layer changed since.
     """
-    if not REGISTRATION.exists():
-        raise ValueError("no registration: run `register` after the gate")
+    path = registration_path(addition)
+    if not path.exists():
+        raise ValueError(f"no {path.name}: run `register` after the gate")
 
-    kept = json.loads(REGISTRATION.read_text())
+    kept = json.loads(path.read_text())
     if rule.registration_sha(kept["registration"]) != kept["sha256"]:
         raise ValueError("the registration was edited after it was written")
 
@@ -602,9 +706,9 @@ def registered() -> dict:
     return kept["registration"]
 
 
-def verdict() -> None:
+def verdict(addition: bool = False) -> None:
     """The verdict by the registration, view by view."""
-    registration = registered()
+    registration = registered(addition)
     rows = stored(OUT / "manuscript.jsonl")
     print(
         f"registration {rule.registration_sha(registration)}; {len(registration['manuscript'])} views; rule: {registration['read']}"
@@ -616,7 +720,7 @@ def verdict() -> None:
         every = True
         for unit in entry["units"]:
             for search in SEARCHES:
-                cell = Cell(unit, entry["pages"], view, search=search)
+                cell = Cell(unit, entry["pages"], view, search=search, clean=entry.get("clean", "raw"))
                 parts = rows.get(cell.name, {})
                 found = verdict_of(parts, cell.name)
                 if "read" not in found:
@@ -635,7 +739,7 @@ def verdict() -> None:
                     f"{unit} search {search}: READ {found['read']} C {text['c']:.3f} E {text['e']:.3f} unread {text['unread']:.3f} [{cells}]"
                 )
         reads += every
-        print(f"{entry['length']:<15} | {view!s:<44} {'reads' if every else 'no'} | " + " | ".join(words))
+        print(f"{entry['length']:<20} | {view!s:<44} {'reads' if every else 'no'} | " + " | ".join(words))
     print(f"views that read: {reads} of {len(registration['manuscript'])}")
     print(f"undecided (plant not read, not run): {len(registration['undecided'])}")
 

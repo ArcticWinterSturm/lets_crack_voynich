@@ -289,3 +289,54 @@ def test_a_packed_script_says_which_parts_it_holds(tmp_path) -> None:
     script = tmp_path / "packed.py"
     script.write_text(state_pool.packed([parts[:1], parts[1:]]))
     assert state_pool.sent_parts(script) == {(cell.name, part) for cell, part in parts}
+
+
+def test_clean_text_cuts_l_words_as_the_original_and_drops_first_lines() -> None:
+    import sys
+
+    sys.path[:0] = [str(state_run.HERE.parent / "2026-11-24_slovo"), str(state_run.HERE.parent / "2026-11-24_zdi")]
+    import slovo_wordwise_null as original
+
+    raw, clean = st.manuscript("hand 2", 2), st.manuscript("hand 2", 2, "clean")
+    for units in set(raw.units):
+        assert st.cut_after_l(units) == original.cut_after_l(units)
+    assert st.cut_after_l(("o", "l", "ch", "e", "d", "y")) == [("o", "l"), ("ch", "e", "d", "y")]
+    assert st.cut_after_l(("o", "l", "k", "e", "e", "d", "y")) == [("o", "l", "k", "e", "e", "d", "y")]
+    assert len(clean) != len(raw) and clean.name.endswith(" clean")
+    assert len(set(clean.paragraph.tolist())) <= len(set(raw.paragraph.tolist()))
+    split = st.manuscript("hand 2", 2, "clean+bench")
+    assert not any(unit in st.BENCHES for units in split.units for unit in units)
+    assert any(unit in st.BENCHES for units in clean.units for unit in units)
+    with pytest.raises(ValueError):
+        st.manuscript("hand 2", 2, "cleaner")
+
+
+def test_a_word_with_a_bench_sets_the_state_anew() -> None:
+    text = hand()
+    plain = st.columns_of(text, V("S1A", "end7"))
+    zero = st.columns_of(text, V("S1A", "end7", bench="zero"))
+    held = [bool(st.bench_of(units)) for units in text.units]
+    assert any(held)
+    for at, bench in enumerate(held):
+        assert zero.state[at] == (st.START if bench else plain.state[at])
+    step = V("S1A", "end7", bench="step")
+    labels = st.word_labels(st.columns_of(text, step), step)
+    assert all(found[0][-1] == ("bench", st.bench_of(units)) for found, units in zip(labels, text.units))
+    with pytest.raises(ValueError):
+        st.labels_of(V("S2A", "end7", bench="step"), ("k",), st.edit_digits.edit(("k", "y")), "", "y", "")
+
+
+@pytest.mark.parametrize(
+    "view", (V("S1A", "end7", bench="zero"), V("S1A", "end7", bench="step"), V("S2A", "end7", bench="zero"))
+)
+def test_a_plant_with_the_bench_axis_is_written_as_it_is_read(view: st.View) -> None:
+    test_a_plant_is_written_by_the_classes_its_reader_reads(view)
+
+
+def test_plans_and_names_of_clean_cells() -> None:
+    view = V("S1A", "end7")
+    assert state_run.Cell("hand 2", 12, view, clean="clean").name.startswith("hand 2 12 pages clean | S1A")
+    assert state_run.Cell("hand 2", 12, view).name.startswith("hand 2 12 pages | S1A")
+    names = [cell.name for cell in state_run.plant_cells()]
+    assert len(names) == len(set(names))
+    assert not any("f57r" in name and "clean" in name.split(" | ")[0] for name in names)

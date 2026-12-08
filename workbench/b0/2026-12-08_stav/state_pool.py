@@ -137,7 +137,12 @@ def missing(mode: str) -> list[tuple[state_run.Cell, str]]:
     """The parts of a round (module, Rounds) the result file does not have yet; nothing of the stretch with f66r."""
     rows = state_run.stored(state_run.OUT / f"{FILE_OF[mode]}.jsonl")
     if mode == "manuscript":
-        cells = state_run.manuscript_cells(state_run.registered())
+        cells = [
+            cell
+            for addition in (False, True)
+            if state_run.registration_path(addition).exists()
+            for cell in state_run.manuscript_cells(state_run.registered(addition))
+        ]
     elif mode == "cross":
         cells = state_run.cross_cells()
     else:
