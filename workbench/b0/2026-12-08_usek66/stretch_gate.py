@@ -22,6 +22,11 @@ Control   the plant of the same axis and unit, written the way the reader's own 
           A plant is not run further once it does not stand above every draw of a null under one seed (the cell
           cannot be READ any more); the manuscript stops so seed by seed, so `line` is there under both seeds.
           A job computes its texts again (the search is seeded, so they are the same rows).
+Machines  the rows are computed on the pool. A text row comes out the same on another machine; single draws of a
+          null do not (a trial part: 2 of 40 draws of `line` differed by 0.02 to 0.09 in C between two machines).
+          So `texts` computes the text row of every registered manuscript cell again here and compares it with
+          the row of the pool, and a manuscript cell that reads, or stands above 19 of 20 draws of `line` in both C
+          and E, is to be computed again here whole (`run --round manuscript --only ...` into a file of its own).
 Merged    what each reader merges.
 
 Run from data/ (W=../workbench/b0):
@@ -112,7 +117,7 @@ BOX_FILES = (
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("what", choices=("run", "table", "register", "verdict"))
+    parser.add_argument("what", choices=("run", "table", "register", "verdict", "texts"))
     parser.add_argument("--round", choices=ROUNDS, default="probe")
     parser.add_argument("--split", choices=units.SPLITS, default=MAIN)
     parser.add_argument("--times", type=int, default=1, help="the stretch laid that many times (plants only)")
@@ -126,6 +131,8 @@ def main() -> None:
         run(jobs, args.minutes)
     elif args.what == "table":
         table(args.split, args.times, args.families)
+    elif args.what == "texts":
+        texts(args.families, args.split)
     elif args.what == "register":
         for name in args.families:
             register(name, args.split)
@@ -232,7 +239,8 @@ def jobs_of(mode: str, split: str, times: int, names: list[str]) -> list[Job]:
             if mode == "probe" and not probed:
                 out.append(Job(name, unit, cell, ("line",), False, LEAST_BACK))
             through = all(state.get("probe") for state in states)
-            if mode == "gate" and through and any("read" not in state for state in states):
+            decided = any(state.get("read") is False for state in states) or all("read" in state for state in states)
+            if mode == "gate" and through and not decided:
                 out.append(Job(name, unit, cell, tuple(kind for kind in nulls if kind != "line")))
     return out
 
@@ -306,6 +314,30 @@ def run(jobs: list[Job], minutes: float) -> None:
                 flush=True,
             )
     print("all jobs of this round done", flush=True)
+
+
+def texts(names: list[str], split: str) -> None:
+    """The text row of every registered manuscript cell computed here, beside the row the file has (module, Machines)."""
+    unit = units.unit_of(split)
+    rows = stored(MANUSCRIPT)
+    same = other = 0
+    for name in names:
+        family = families.FAMILIES[name]
+        for cell in registered(name, split)["manuscript"]:
+            real = family.manuscript(cells_of(name, unit)[cell])
+            for seed in SEEDS:
+                here = family.text(real, seed)
+                there = rows.get((name, real.name, seed, "text"))
+                agree = there is not None and all(here[key] == there[key] for key in MEASURES)
+                same += agree
+                other += not agree
+                had = "not in the file" if there is None else f"C {there['c']:.4f} E {there['e']:.4f}"
+                print(
+                    f"{name:<15}| {shown_name(real.name):<96} seed {seed} | here C {here['c']:.4f} E {here['e']:.4f}"
+                    f" | file {had} | {'same' if agree else 'OTHER'}",
+                    flush=True,
+                )
+    print(f"text rows the same here and in the file: {same}; other: {other}")
 
 
 def diagnosis(text: dict) -> str:
@@ -439,6 +471,7 @@ def register(name: str, split: str) -> None:
         "draws": DRAWS,
         "nulls": {cell: list(family.nulls(cells_of(name, unit)[cell])) for cell in passed},
         "read": READ_RULE,
+        "machines": "the rows of the manuscript are computed on the pool; the text row of every cell is computed again on the building machine and compared (`texts`); a cell that reads or stands above 19 of 20 draws of `line` in both C and E is computed again there whole and both are reported (single draws of a null differ between machines)",
         "gate": f"a cell is run on the manuscript only when its plant is READ under both seeds; `line` of a plant is run when at least {LEAST_BACK} of its held-out letters came back under both seeds; under a seed a null is not run after one the text does not stand above",
         "verdict": {
             "reads": "a registered cell READ under both seeds",
