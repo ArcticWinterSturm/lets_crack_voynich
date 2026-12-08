@@ -7,12 +7,12 @@ co = "Nerozhodnuté pohledy čteček z 5. a 7. 12. (I419, I421, I422, I423, I428
 otazka = "Byly ty buňky nerozhodnuté kvůli slabému hledání, nebo kvůli mezi (málo textu, příliš tříd)? A čte rukopis pod pohledy, které se novým hledáním stanou rozhodnutelnými, hlavně na úseku f57r + f66r (+ f88v)?"
 mira = "plant: písmen zpět na odložené části, skóre nalezeného klíče proti skóre zasazeného na učicí části (bity na písmeno; záporný rozdíl = hledání klíč nenašlo, kladný = mez textu nebo skóre); plant i rukopis: C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložené části"
 nula = "nuly os hotových čteček týmž kódem, 20 losů každá, každý los s vlastním hledáním (týmž, vyměněným): `line`, `adjust`, `r2_order`, u prstenců `matched`"
-kontrola = "plant téhož pohledu v každé jednotce pod dvěma semínky hledání; staré hledání se semínkem 1 vrací uložený řádek hotového výsledku (tentýž plant); zkušební díl na poolu = lokální řádek; registrace před rukopisem jako vlastní soubory s otisky"
+kontrola = "plant téhož pohledu v každé jednotce pod dvěma semínky hledání; staré hledání se semínkem 1 vrací uložený podíl písmen zpět hotového výsledku ve 33 buňkách vzorku z 35 (tentýž plant; dvě buňky I422 ruky 3 se liší); zkušební díl na poolu = lokální řádek; registrace před rukopisem jako vlastní soubory s otisky"
 skript = "workbench/b0/2026-12-08_hledani/staged_gate.py (výměna hledání staged_common.py, adaptéry čteček staged_readers.py, inventura inventory.py, vzorek staged_sample.py, úsek s f66r staged_special.py a staged_stretch.py, registrace po částech staged_scope.py, díly pro pool staged_pool.py)"
 commit = "viz git log"
 verdikt = "ne: ze 125 nerozhodnutých pohledů I422 / I423 / I428 je po výměně hledání rozhodnutelných 36 (všechny I428: A 3, B 14, C 6, Q 2, R 9, S 2; 12, 6 a 3 strany ruky 2 a ruky 3) a žádný nečte; úsek s f66r je poprvé rozhodnutý (čtečka I422 s kotvou z kola, učit f57r + f88v, číst f66r: 3 buňky) a nečte. 89 pohledů zůstává nerozhodnuto: 61 klíč nevrací (volná kotva I422 a B `k2s8` hledáním, ostatní mezí textu nebo neurčeno), 11 klíč vrací a plant neprojde nulami (z toho 6 na 87 písmenech f57r), 17 jsou pohledy I423, které se nehnuly. I419, I421 a I423 jsou podle vzorku mez, ne hledání"
 vysledek = "rukopis, 36 pohledů, 144 buněk (jednotka × semínko): C i E nad všemi 20 losy všech nul v 0 ze 144; C rukopisu −4,07 až −5,16, E 0,33 až 0,51 (nuly C −3,95 až −5,18, E 0,31 až 0,63; planty týchž pohledů C −3,11 až −3,58, E 0,67 až 0,85, zpět 0,91 až 1,00). Úsek s f66r: C −4,22 až −4,69, E 0,39 až 0,52, nad `line` nejvýš 19 z 20 v C a 19 v E, nikdy obojí (plant C −3,18 až −3,30). Hledání: dva stupně z I431 odemykají klíče mnoho-na-jedno nad znaky kola, sčítací klíč odemyká přímé horké žíhání, na krátkém úseku dva stupně škodí"
-fakta = []
+fakta = ["I432", "I433", "I434"]
 soubory = ["inventory_run.txt", "sample_I419_run.txt", "sample_I421_run.txt", "sample_I422_run.txt", "sample_I423_run.txt", "sample_I428_run.txt", "sample_I428_addition_run.txt", "plant.jsonl", "gate_run.txt", "registration.json", "registration_b_s.json", "manuscript.jsonl", "verdict_run.txt", "verdict_b_s_run.txt", "stretch_run.txt", "special_plant_run.txt", "registration_special.json", "special_manuscript_run.txt", "special_show_tall_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev hledani_1208), 8. 12. 2026"
@@ -42,7 +42,7 @@ Nerozhodnutých pohledů (délka × osa, plant nepřečten aspoň v jedné jedno
 
 `staged_common.py` dá pod jména `many_to_one.search` a `additive_key.search` jinou funkci na dobu jednoho čtení; staré zdroje se nemění.
 
-- **`old`**: hledání hotových čteček (start žíhání 6 bitů). Se semínkem 1 vrací ve všech 35 buňkách vzorku uložený řádek.
+- **`old`**: hledání hotových čteček (start žíhání 6 bitů). Se semínkem 1 vrací uložený podíl písmen zpět ve 33 buňkách vzorku z 35; dvě buňky I422 ruky 3 se liší (12 stran `sum free` 0,384 proti uloženým 0,438, 6 stran `sum near` 0,242 proti 0,186).
 - **`staged`** (I431): `many_to_one_groups.staged_search` s jednou skupinou, start 300 bitů, konec 0,1, trojnásobek teplot; u sčítacího klíče jako první stupeň (volná písmena tříd), pak `fitted` a výstup, jak je skládá `wheel_search` z I430.
 - **`direct`** (nové tady): sčítací klíč žíhaný přímo z náhodného klíče z 300 bitů (`Stream.climb`), bez stupně volných písmen; klíč mnoho-na-jedno jako `staged`.
 
@@ -88,11 +88,11 @@ Pravidlo, které z toho plyne: stupeň volných písmen má smysl, jen když je 
 
 Odemčené pohledy mají planty se zpět 0,91 až 1,00, C −3,11 až −3,58 a E 0,67 až 0,85. I422 a I423 po prvním kole dál neběžely (podle vzorku mez nebo hledání, které výměna neřeší); čtyři pohledy I423 a jeden s nalezeným klíčem jsou proto vedeny, jak zůstaly. Pohledy, kde se klíč nevrací, nejsou tím rozhodnuté: u Q (14) a u B / S s první kotvou a `k2s8` je nalezený klíč dílem pod zasazeným (hledání), dílem nad ním (mez), po buňkách v `gate_run.txt` (`key` / `planted`).
 
-**Registrace.** Dvě, obě po bráně a před prvním během na rukopisu, vlastní soubory s otisky 31 souborů a čtecí vrstvy: `registration.json` (sha256 `5ad3ebf4…`, rodiny A, C, Q, R: 20 pohledů) a `registration_b_s.json` (sha256 `620c75fb…`, rodiny B, S: 16 pohledů). Pravidlo čtení jako u původních výsledků a navíc obě semínka: C i E nad všemi 20 losy každé nuly osy, v každé jednotce pohledu. Předpověď před oběma běhy: žádný pohled nečte.
+**Registrace.** Dvě, obě po bráně a před prvním během na rukopisu, vlastní soubory s otisky 31 souborů a čtecí vrstvy: `registration.json` (sha256 `5ad3ebf4…`, rodiny A, C, Q, R: 20 pohledů) a `registration_b_s.json` (sha256 `620c75fb…`, rodiny B, S: 16 pohledů). Pravidlo čtení jako u původních výsledků a navíc obě semínka: C i E nad všemi 20 losy každé nuly osy, v každé jednotce pohledu. Předpověď stavitelky před oběma běhy: žádný pohled nečte (v registračních souborech zapsaná není).
 
 **Rukopis** (`verdict_run.txt`, `verdict_b_s_run.txt`, `manuscript.jsonl`): **ne, 0 z 20 a 0 ze 16 pohledů.** Žádná ze 144 buněk (jednotka × semínko) není přečtena.
 
-| rodina | buněk | C rukopisu | E rukopisu | C nuly | buněk s C nad všemi 20 losy `line` | medián losů `line` pod C / E |
+| rodina | buněk | C rukopisu | E rukopisu | C nuly | buněk s C nad všemi 20 losy `line` | horní medián losů `line` pod C / E |
 |---|---|---|---|---|---|---|
 | A | 12 | −4,20 až −4,79 | 0,38 až 0,50 | −4,04 až −4,90 | 1 | 14 / 10 |
 | B | 56 | −4,71 až −5,16 | 0,34 až 0,47 | −4,53 až −5,18 | 1 | 7 / 9 |
@@ -101,15 +101,15 @@ Odemčené pohledy mají planty se zpět 0,91 až 1,00, C −3,11 až −3,58 a 
 | R | 36 | −4,13 až −4,79 | 0,35 až 0,51 | −3,95 až −4,89 | 8 | 15 / 12 |
 | S | 8 | −4,78 až −5,06 | 0,37 až 0,43 | −4,77 až −5,18 | 1 | 5 / 9 |
 
-Rukopis leží v nulách a o bit a víc pod planty týchž pohledů. R stojí v C nad všemi losy `line` v 8 z 36 buněk, ale proti `adjust` jen ve 2 a proti `matched` v 1 (medián 9 a 8 losů): co tam je, nese pořadí slov v řádku spolu s úpravou na kmeni, ne kolo.
+Rukopis leží v nulách a o bit a víc pod planty týchž pohledů. R stojí v C nad všemi losy `line` v 8 z 36 buněk, ale proti `adjust` jen ve 2 a proti `matched` v 1 (horní medián 9 a 8 losů): co tam je, nese pořadí slov v řádku spolu s úpravou na kmeni, ne kolo.
 
 **Cena:** řádky brány a rukopisu dohromady 210 jádro-hodin (plant 112, rukopis 98, x86 i aarch64), k tomu asi 15 jádro-hodin dílů, jejichž výstup se uřízl nebo zdvojil; krátké úseky a úsek s f66r lokálně asi 4 hodiny jednoho jádra.
 
 ## f57r + f66r (+ f88v): klíč se najde, text nestačí; s obráceným dělením plant čte a rukopis ne
 
-**Dělení jako dosud (učit f66r, číst f57r), 22 nerozhodnutých pohledů.** Klíč se nově vrátí celý (zpět 0,98 až 1,00 pod oběma semínky) v šesti: I422 `sum near` s kotvou `first`, `last`, `tall`; I428 C podle konce; R podle `e` a podle konce. Žádný z nich plant nepřečte: 87 odložených písmen dá C nad 16 až 20 z 20 losů `line` a E jen nad 6 až 18 (C −3,56 až −3,66, E 0,51 až 0,60). Zbylých 16 klíč nevrací a nalezený klíč má skóre nad zasazeným nebo u něj (B, S: 24 až 41 jednotek; A: 69 až 81; `whole near`: 80 až 87): mez textu. Síla sondy na 87 písmenech tedy nestačí a žádný z těch pohledů na rukopis nešel.
+**Dělení jako dosud (učit f66r, číst f57r), 22 nerozhodnutých pohledů.** Klíč se nově vrátí celý (zpět 0,92 až 1,00 pod oběma semínky) v šesti: I422 `sum near` s kotvou `first`, `last`, `tall`; I428 C podle konce; R podle `e` a podle konce. Žádný z nich plant nepřečte: 87 odložených písmen dá C nad 16 až 20 z 20 losů `line` a E jen nad 6 až 18 (C −3,56 až −3,66, E 0,51 až 0,60). Zbylých 16 klíč nevrací a nalezený klíč má skóre nad zasazeným nebo u něj (B, S: 24 až 41 jednotek; A: 69 až 81; `whole near`: 80 až 87): mez textu. Síla sondy na 87 písmenech tedy nestačí a žádný z těch pohledů na rukopis nešel.
 
-**Kolik textu by stačilo** (`stretch_run.txt`, `staged_stretch.py`): týž plant na úseku položeném k-krát za sebou (stejné strany, stejná slova jako zásoba, delší latinský text), osy `sum near tall` a `sum near first`, jen nula `line`:
+**Kolik textu by stačilo** (`stretch_run.txt`, `staged_stretch.py`): týž plant na úseku položeném k-krát za sebou (stejné strany, stejná slova jako zásoba, delší latinský text), osy `sum near tall` a `sum near first`, jen nula `line` (u 6× běželo `first` jen semínkem 1, u 8× jen `tall`):
 
 | úsek | odložených písmen | C | E | nad `line` (C / E z 20), semínka 1 a 2 |
 |---|---|---|---|---|
@@ -129,11 +129,11 @@ Stačí dvojnásobek: mezi 87 a 174 odloženými písmeny.
 | učit f57r + f88v, číst f66r | 218 / 286 až 289 | 0,84 (`tall`), 0,97 (`first`, `last`) | −3,18 až −3,30; 0,83 až 0,92 | `line` 20 / 20, `adjust` 20 / 20, `r2_order` 20 / 20, obě semínka, všechny tři kotvy | přečten |
 | učit f66r, číst f88v | 289 / 131 | 0,20 až 1,00 | −3,65 až −3,92; 0,51 až 0,59 | `line` 17 až 20 / 14 až 20; `adjust` 19 / 10 | nepřečten |
 | učit f66r + f57r, číst f88v | 376 / 131 | 1,00 | −3,65; 0,59 | `line` 20 / 16 až 20; `adjust` 13 až 18 / 12 | nepřečten |
-| učit f66r + f88v, číst f57r | 420 / 87 | 1,00 | −3,57; 0,56 | `line` 19 až 20 / 12 až 13 | nepřečten |
+| učit f66r + f88v, číst f57r | 420 / 86 až 87 | 1,00 | −3,35 až −3,57; 0,56 až 0,69 | `line` 18 až 20 / 12 až 20; `adjust` 20 / 18 (`last`) | nepřečten |
 
 Klíč naučený a čtený na týchž stranách tu není (není to odložené čtení). Dělení s 131 odloženými písmeny (f88v) je ještě pod hranou, s 286 (f66r) nad ní s rezervou: plant stojí nad všemi 20 losy všech tří nul pod oběma semínky u všech tří kotev.
 
-**Registrace a rukopis.** `registration_special.json` (sha256 `86128134…`), zapsaná po plantech a před rukopisem, s otisky souborů a čtecí vrstvy: buňka = dělení × pravidlo kotvy, na rukopis jde jen buňka s plantem přečteným pod oběma semínky, tedy tři (učit f57r + f88v, číst f66r; `first`, `last`, `tall`). Dělení stojí místo dvou rukou delších úseků; je to jiná volba učicích stran, ne jiný text. Předpověď před během: ne.
+**Registrace a rukopis.** `registration_special.json` (sha256 `86128134…`), zapsaná po plantech a před rukopisem, s otisky souborů a čtecí vrstvy: buňka = dělení × pravidlo kotvy, na rukopis jde jen buňka s plantem přečteným pod oběma semínky, tedy tři (učit f57r + f88v, číst f66r; `first`, `last`, `tall`). Dělení stojí místo dvou rukou delších úseků; je to jiná volba učicích stran, ne jiný text. Předpověď stavitelky před během: ne (v registraci zapsaná není).
 
 `special_manuscript_run.txt`, 287 odložených písmen f66r, klíč z 218 slov f57r + f88v:
 
