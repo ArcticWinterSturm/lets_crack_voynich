@@ -1,0 +1,12 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+axis A split stem order 12, 12 pages, plant latin; bits per letter of the learning pages, share of letters as planted
+
+== hand 2: 488 classes, 4818 letters; the planted key -5.406
+   all classes at once, start 6 bits (budget of 5 and 7 Dec): score -5.578 -5.643 -5.607 | as planted 0.14 0.10 0.15
+   all classes at once, start 300 bits, 16 restarts: score -5.260 -5.260 -5.463 | as planted 0.90 0.89 0.47
+   staged: the 80 most frequent classes first (the probe): score -5.260 -5.260 -5.261 | as planted 0.89 0.89 0.89
+
+== hand 3: 700 classes, 5544 letters; the planted key -5.577
+   all classes at once, start 6 bits (budget of 5 and 7 Dec): score -5.844 -5.812 -5.782 | as planted 0.10 0.03 0.05
+   all classes at once, start 300 bits, 16 restarts: score -5.847 -5.844 -5.827 | as planted 0.13 0.08 0.05
+   staged: the 80 most frequent classes first (the probe): score -5.499 -5.438 -5.501 | as planted 0.76 0.88 0.76

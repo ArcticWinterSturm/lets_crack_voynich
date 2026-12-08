@@ -1,0 +1,22 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 2, 12 pages, 4481 words; plain text latin
+the most frequent letters of the language: i 0.116, e 0.109, u 0.093, t 0.089, a 0.087, s 0.079
+
+== B split stem order 12 rule tall
+   pairs of letters with a word: 152 of 289; share of the plain text's pairs with no word: 0.277
+   the most frequent pairs with no word (share): tu 0.0156, si 0.0139, re 0.0135, li 0.0105, de 0.0096, di 0.0093, ur 0.0086, ac 0.0081, ar 0.0075, ne 0.0074, as 0.0062, ss 0.0060, un 0.0059, pe 0.0059, le 0.0054
+   the anchors of the words (share of words; each is ONE letter as L1): k 0.288, o 0.132, t 0.124, d 0.075, bare sh 0.067, bare ch 0.058, l 0.050, e 0.048; 57 kinds
+
+== B split stem order 12 rule first
+   pairs of letters with a word: 155 of 289; share of the plain text's pairs with no word: 0.221
+   the most frequent pairs with no word (share): nt 0.0127, li 0.0105, or 0.0104, de 0.0096, ni 0.0078, sc 0.0072, sa 0.0070, al 0.0069, as 0.0062, ss 0.0060, pe 0.0059, le 0.0054, au 0.0053, la 0.0048, po 0.0045
+   the anchors of the words (share of words; each is ONE letter as L1): k 0.233, o 0.165, t 0.110, d 0.079, e 0.069, bare sh 0.067, l 0.060, bare ch 0.058; 57 kinds
+
+== B split stem order 12 rule last
+   pairs of letters with a word: 178 of 289; share of the plain text's pairs with no word: 0.159
+   the most frequent pairs with no word (share): nt 0.0127, li 0.0105, de 0.0096, di 0.0093, ni 0.0078, le 0.0054, na 0.0054, la 0.0048, no 0.0048, pr 0.0045, ol 0.0041, ll 0.0037, ns 0.0037, nc 0.0035, du 0.0035
+   the anchors of the words (share of words; each is ONE letter as L1): k 0.260, l 0.188, t 0.104, d 0.084, bare sh 0.067, r 0.063, bare ch 0.058, s 0.041; 58 kinds
+
+== A split stem order 12
+   pairs of letters with a word: 215 of 289; share of the plain text's pairs with no word: 0.041
+   the most frequent pairs with no word (share): an 0.0088, ib 0.0041, sd 0.0018, ag 0.0018, pl 0.0017, ng 0.0017, eg 0.0017, ef 0.0016, gn 0.0016, rb 0.0013, lt 0.0013, sf 0.0012, tf 0.0011, rd 0.0011, sn 0.0011

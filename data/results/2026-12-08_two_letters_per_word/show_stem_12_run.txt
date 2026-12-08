@@ -1,0 +1,25 @@
+== hand 2 12 pages | A split stem order 12 | latin | manuscript | search 1
+   unread 0.067, not decomposed 0.000, order +0.069
+
+f75v.1 (held-out page):
+   pchedar        pchedar | -/1/-                    -> r e
+   opchedy        pchy | o/1/dy                      -> a m
+   qokedy         ky | qo/1/dy                       -> e t
+   opchedy        pchy | o/1/dy                      -> a m
+   qopdy          py | qo/0/dy                       -> ? c
+   dain           dain | -/0/ain                     -> a s
+   chetas         chetas | -/1/-                     -> ? e
+   chcphhy        chcphy | -/1/y                     -> g a
+   qotam          tam | qo/0/-                       -> b o
+   read: reametam?cas?egabo
+
+f75v.2: no such line in the text
+
+-- held-out pages, the manuscript, as the solver writes them (400 letters):
+   reametam?cas?egabonicainmedicuamtebite?i?ireiscain?i?ituutruteocmodisigalutuneumutdeodcueeemludipumudicuumeretralicasicaoesieareeumodide??comoascaerpuuuumuu?ilisaetetornicuer?e?clisiasnaneorpocuinuemuli?uiu?uinmisitu?ieo?olideininsa?iammemu?emodi?etioaiscapecarueu?aeslitouctomosicaposili?uindililisitocadisitainnilituinta?isitasitaerlicadisi?elibitaiainis?i?setsi?agaerutnucamireli?esisainsiculiculi
+
+-- held-out pages, the plant of the same axis (letters back 0.90):
+   dinomeliisdeopapiadiaputte?a?ilinecnon?ilosotiumneediglitate?ilosoliopreditiutaristotidita?inennaptocoreusetomne?abiiuerocitersilosopandessestamenuiueriiudicatoreicantuumatumaticiamamatemime?iaproductacueetiamperastiralionumscribitureatesisestdoctrinalatineuel?iscaplicaticuocasti?derus?ocibinlro?esciencuissecularusetecmatematicacontinetcuatuo?ncienciasscilicet?eometriamarismetricam?utitamastrolo?i
+
+-- held-out pages, the manuscript under the null `halves`, its first draw:
+   mitaestn?ssx?tsarsteniasiotalistuesuui?u?iiiaultas?o?iuiitruituuixtesiriosurntiaisanmacpeteuosmtainrmtliitesectnascisscimsrbeieseuitmeui?uc?imsenteescititis?taimiesentntcciet?c?unxsirirtostaicceatiouuar?imt?raruosiui?tei?mnebiaaacmo?suioeuu?tiame?ilauiaslaisnaeset?tueatuimmunimseciissepi?iattoaiaisiuicmmesiuiaemoniuiatuo?ssiuissuiesaccisesi?ilaaiuimeasao?t?ietsa?iusesiarnctiseiau?isbmiassociatciat

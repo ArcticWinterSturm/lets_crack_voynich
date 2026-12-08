@@ -1,0 +1,99 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+the aim: both halves near 3.5 to 4 bits; a half under 2.5 bits = weak
+text | split | merge cut | words | undecomposed | classes first second | bits first second second-given-first | mark
+hand 2 12 pages | stem | - - | 4481 | 0.000 | 762 55 | 7.00 4.29 1.39 | 
+hand 2 12 pages | stem | merge - | 4481 | 0.000 | 762 55 | 7.00 4.29 1.39 | 
+hand 2 12 pages | stem | - cut | 4481 | 0.000 | 752 55 | 6.97 4.29 1.39 | 
+hand 2 12 pages | head_p1 | - - | 4481 | 0.000 | 771 11 | 7.05 2.77 1.35 | 
+hand 2 12 pages | head_p1 | merge - | 4481 | 0.000 | 771 11 | 7.05 2.77 1.35 | 
+hand 2 12 pages | head_p1 | - cut | 4481 | 0.000 | 763 11 | 7.02 2.77 1.36 | 
+hand 2 12 pages | head_p2 | - - | 4481 | 0.000 | 689 42 | 6.58 3.96 1.82 | 
+hand 2 12 pages | head_p2 | merge - | 4481 | 0.000 | 689 42 | 6.58 3.96 1.82 | 
+hand 2 12 pages | head_p2 | - cut | 4481 | 0.000 | 682 42 | 6.55 3.96 1.83 | 
+hand 2 12 pages | mask | - - | 4481 | 0.530 | 20 21 | 3.17 3.29 2.77 | 
+hand 2 12 pages | mask | merge - | 4481 | 0.530 | 20 21 | 3.17 3.29 2.77 | 
+hand 2 12 pages | mask | - cut | 4481 | 0.529 | 20 21 | 3.17 3.29 2.77 | 
+hand 3 12 pages | stem | - - | 5589 | 0.000 | 1346 70 | 8.06 4.63 1.38 | 
+hand 3 12 pages | stem | merge - | 5589 | 0.000 | 1333 70 | 7.98 4.63 1.41 | 
+hand 3 12 pages | stem | - cut | 5589 | 0.000 | 1308 70 | 8.02 4.63 1.38 | 
+hand 3 12 pages | head_p1 | - - | 5589 | 0.000 | 1435 12 | 8.30 2.71 1.17 | 
+hand 3 12 pages | head_p1 | merge - | 5589 | 0.000 | 1417 12 | 8.22 2.70 1.19 | 
+hand 3 12 pages | head_p1 | - cut | 5589 | 0.000 | 1391 12 | 8.24 2.71 1.18 | 
+hand 3 12 pages | head_p2 | - - | 5589 | 0.000 | 1244 43 | 7.71 4.07 1.76 | 
+hand 3 12 pages | head_p2 | merge - | 5589 | 0.000 | 1233 43 | 7.64 4.06 1.78 | 
+hand 3 12 pages | head_p2 | - cut | 5589 | 0.000 | 1208 43 | 7.67 4.07 1.76 | 
+hand 3 12 pages | mask | - - | 5589 | 0.580 | 22 29 | 3.49 3.77 3.26 | 
+hand 3 12 pages | mask | merge - | 5589 | 0.580 | 22 27 | 3.49 3.65 3.15 | 
+hand 3 12 pages | mask | - cut | 5589 | 0.579 | 22 29 | 3.48 3.78 3.27 | 
+hand 2 6 pages | stem | - - | 2345 | 0.000 | 489 53 | 6.75 4.27 1.32 | 
+hand 2 6 pages | stem | merge - | 2345 | 0.000 | 489 53 | 6.75 4.27 1.32 | 
+hand 2 6 pages | stem | - cut | 2345 | 0.000 | 485 53 | 6.74 4.27 1.32 | 
+hand 2 6 pages | head_p1 | - - | 2345 | 0.000 | 488 11 | 6.76 2.78 1.33 | 
+hand 2 6 pages | head_p1 | merge - | 2345 | 0.000 | 488 11 | 6.76 2.78 1.33 | 
+hand 2 6 pages | head_p1 | - cut | 2345 | 0.000 | 483 11 | 6.75 2.78 1.34 | 
+hand 2 6 pages | head_p2 | - - | 2345 | 0.000 | 447 39 | 6.38 3.92 1.72 | 
+hand 2 6 pages | head_p2 | merge - | 2345 | 0.000 | 447 39 | 6.38 3.92 1.72 | 
+hand 2 6 pages | head_p2 | - cut | 2345 | 0.000 | 442 39 | 6.36 3.92 1.72 | 
+hand 2 6 pages | mask | - - | 2345 | 0.492 | 19 21 | 3.17 3.29 2.70 | 
+hand 2 6 pages | mask | merge - | 2345 | 0.492 | 19 21 | 3.17 3.29 2.70 | 
+hand 2 6 pages | mask | - cut | 2345 | 0.491 | 19 21 | 3.17 3.29 2.70 | 
+hand 3 6 pages | stem | - - | 2689 | 0.000 | 837 62 | 7.92 4.58 1.24 | 
+hand 3 6 pages | stem | merge - | 2689 | 0.000 | 826 62 | 7.83 4.58 1.28 | 
+hand 3 6 pages | stem | - cut | 2689 | 0.000 | 818 62 | 7.89 4.58 1.24 | 
+hand 3 6 pages | head_p1 | - - | 2689 | 0.000 | 886 12 | 8.15 2.70 1.04 | 
+hand 3 6 pages | head_p1 | merge - | 2689 | 0.000 | 871 12 | 8.07 2.69 1.06 | 
+hand 3 6 pages | head_p1 | - cut | 2689 | 0.000 | 862 12 | 8.10 2.70 1.05 | 
+hand 3 6 pages | head_p2 | - - | 2689 | 0.000 | 778 43 | 7.61 4.04 1.57 | 
+hand 3 6 pages | head_p2 | merge - | 2689 | 0.000 | 766 43 | 7.53 4.02 1.60 | 
+hand 3 6 pages | head_p2 | - cut | 2689 | 0.000 | 759 43 | 7.58 4.04 1.57 | 
+hand 3 6 pages | mask | - - | 2689 | 0.610 | 21 27 | 3.50 3.81 3.15 | 
+hand 3 6 pages | mask | merge - | 2689 | 0.610 | 21 25 | 3.50 3.68 3.04 | 
+hand 3 6 pages | mask | - cut | 2689 | 0.607 | 21 27 | 3.49 3.81 3.16 | 
+hand 2 3 pages | stem | - - | 1303 | 0.000 | 311 47 | 6.50 4.22 1.24 | 
+hand 2 3 pages | stem | merge - | 1303 | 0.000 | 311 47 | 6.50 4.22 1.24 | 
+hand 2 3 pages | stem | - cut | 1303 | 0.000 | 309 47 | 6.49 4.22 1.25 | 
+hand 2 3 pages | head_p1 | - - | 1303 | 0.000 | 311 10 | 6.52 2.72 1.24 | 
+hand 2 3 pages | head_p1 | merge - | 1303 | 0.000 | 311 10 | 6.52 2.72 1.24 | 
+hand 2 3 pages | head_p1 | - cut | 1303 | 0.000 | 308 10 | 6.51 2.72 1.25 | 
+hand 2 3 pages | head_p2 | - - | 1303 | 0.000 | 277 35 | 6.11 3.91 1.65 | 
+hand 2 3 pages | head_p2 | merge - | 1303 | 0.000 | 277 35 | 6.11 3.91 1.65 | 
+hand 2 3 pages | head_p2 | - cut | 1303 | 0.000 | 274 35 | 6.09 3.91 1.66 | 
+hand 2 3 pages | mask | - - | 1303 | 0.487 | 19 19 | 3.15 3.31 2.63 | 
+hand 2 3 pages | mask | merge - | 1303 | 0.487 | 19 19 | 3.15 3.31 2.63 | 
+hand 2 3 pages | mask | - cut | 1303 | 0.486 | 19 19 | 3.15 3.31 2.63 | 
+hand 3 3 pages | stem | - - | 1434 | 0.000 | 481 56 | 7.26 4.62 1.24 | 
+hand 3 3 pages | stem | merge - | 1434 | 0.000 | 470 56 | 7.17 4.62 1.27 | 
+hand 3 3 pages | stem | - cut | 1434 | 0.000 | 470 56 | 7.22 4.62 1.24 | 
+hand 3 3 pages | head_p1 | - - | 1434 | 0.000 | 507 12 | 7.45 2.82 1.06 | 
+hand 3 3 pages | head_p1 | merge - | 1434 | 0.000 | 493 12 | 7.38 2.80 1.09 | 
+hand 3 3 pages | head_p1 | - cut | 1434 | 0.000 | 492 12 | 7.41 2.82 1.07 | 
+hand 3 3 pages | head_p2 | - - | 1434 | 0.000 | 446 41 | 6.94 4.16 1.57 | 
+hand 3 3 pages | head_p2 | merge - | 1434 | 0.000 | 432 41 | 6.85 4.14 1.62 | 
+hand 3 3 pages | head_p2 | - cut | 1434 | 0.000 | 434 41 | 6.90 4.16 1.57 | 
+hand 3 3 pages | mask | - - | 1434 | 0.548 | 19 24 | 3.37 3.64 2.91 | 
+hand 3 3 pages | mask | merge - | 1434 | 0.548 | 19 22 | 3.37 3.54 2.84 | 
+hand 3 3 pages | mask | - cut | 1434 | 0.545 | 19 24 | 3.37 3.65 2.92 | 
+f66r+f57r 2 pages | stem | - - | 376 | 0.000 | 218 40 | 7.19 4.28 0.71 | 
+f66r+f57r 2 pages | stem | merge - | 376 | 0.000 | 211 40 | 6.97 4.28 0.82 | 
+f66r+f57r 2 pages | stem | - cut | 376 | 0.000 | 216 40 | 7.17 4.28 0.71 | 
+f66r+f57r 2 pages | head_p1 | - - | 376 | 0.000 | 232 10 | 7.39 2.54 0.52 | 
+f66r+f57r 2 pages | head_p1 | merge - | 376 | 0.000 | 220 10 | 7.16 2.54 0.63 | 
+f66r+f57r 2 pages | head_p1 | - cut | 376 | 0.000 | 229 10 | 7.36 2.54 0.53 | 
+f66r+f57r 2 pages | head_p2 | - - | 376 | 0.000 | 206 29 | 7.08 3.67 0.83 | 
+f66r+f57r 2 pages | head_p2 | merge - | 376 | 0.000 | 197 30 | 6.82 3.67 0.97 | 
+f66r+f57r 2 pages | head_p2 | - cut | 376 | 0.000 | 203 29 | 7.05 3.67 0.83 | 
+f66r+f57r 2 pages | mask | - - | 376 | 0.652 | 14 20 | 3.22 3.83 2.52 | 
+f66r+f57r 2 pages | mask | merge - | 376 | 0.652 | 14 18 | 3.22 3.41 2.20 | 
+f66r+f57r 2 pages | mask | - cut | 376 | 0.646 | 14 20 | 3.21 3.82 2.51 | 
+f66r+f57r+f88v 3 pages | stem | - - | 507 | 0.000 | 274 45 | 7.42 4.36 0.73 | 
+f66r+f57r+f88v 3 pages | stem | merge - | 507 | 0.000 | 267 45 | 7.21 4.36 0.83 | 
+f66r+f57r+f88v 3 pages | stem | - cut | 507 | 0.000 | 271 45 | 7.40 4.37 0.73 | 
+f66r+f57r+f88v 3 pages | head_p1 | - - | 507 | 0.000 | 291 10 | 7.59 2.57 0.57 | 
+f66r+f57r+f88v 3 pages | head_p1 | merge - | 507 | 0.000 | 278 10 | 7.38 2.59 0.66 | 
+f66r+f57r+f88v 3 pages | head_p1 | - cut | 507 | 0.000 | 288 10 | 7.57 2.57 0.58 | 
+f66r+f57r+f88v 3 pages | head_p2 | - - | 507 | 0.000 | 255 33 | 7.28 3.69 0.88 | 
+f66r+f57r+f88v 3 pages | head_p2 | merge - | 507 | 0.000 | 248 34 | 7.06 3.71 0.99 | 
+f66r+f57r+f88v 3 pages | head_p2 | - cut | 507 | 0.000 | 251 33 | 7.25 3.70 0.90 | 
+f66r+f57r+f88v 3 pages | mask | - - | 507 | 0.639 | 15 23 | 3.21 3.95 2.72 | 
+f66r+f57r+f88v 3 pages | mask | merge - | 507 | 0.639 | 15 21 | 3.21 3.56 2.43 | 
+f66r+f57r+f88v 3 pages | mask | - cut | 507 | 0.635 | 15 23 | 3.21 3.94 2.71 | 

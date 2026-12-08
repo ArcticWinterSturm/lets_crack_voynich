@@ -1,0 +1,63 @@
+== f66r+f57r 2 pages | A split stem order 12 | latin | manuscript | search 1
+   unread 0.287, not decomposed 0.000, order -0.180
+
+f66r.54 (learning page):
+   qokeeody       keoy | qo/2/dy                     -> i l
+   qokeody        keoy | qo/1/dy                     -> i s
+   qokeody        keoy | qo/1/dy                     -> i s
+   qokar          kar | qo/0/-                       -> o r
+   sheky          sheky | -/1/y                      -> u t
+   qokeeody       keoy | qo/2/dy                     -> i l
+   okedy          ky | o/1/dy                        -> o u
+   kodary         kodary | -/0/y                     -> c a
+   read: ilisisorutilouca
+
+f57r.3 (held-out page):
+   qokeeody       keoy | qo/2/dy                     -> i l
+   cheooky        cheooky | -/1/y                    -> ? t
+   qokeody        keoy | qo/1/dy                     -> i s
+   sheey          shy | -/2/y                        -> s u
+   okeody         keoy | o/1/dy                      -> i u
+   cheody         cheoy | -/1/dy                     -> s e
+   cheeody        cheoy | -/2/dy                     -> s s
+   cheekeody      chekeoy | -/3/dy                   -> i ?
+   read: il?tissuiusessi?
+
+f57r.4 (held-out page):
+   dchos          dchos | -/0/-                      -> ? i
+   cheocthy       cheocthy | -/1/y                   -> ? t
+   cheody         cheoy | -/1/dy                     -> s e
+   qoteeody       teoy | qo/2/dy                     -> a l
+   octhody        octhoy | -/0/dy                    -> ? t
+   okeeody        keoy | o/2/dy                      -> i n
+   chteody        chteoy | -/1/dy                    -> ? e
+   cheody         cheoy | -/1/dy                     -> s e
+   s              s | -/0/-                          -> ? i
+   read: ?i?tseal?tin?ese?i
+
+f57r.5 (held-out page):
+   qokcho         kcho | qo/0/-                      -> ? r
+   daiin          dain | -/0/aiin                    -> l o
+   cheeodam       cheodam | -/2/-                    -> ? o
+   read: ?rlo?o
+
+f57r.6 (held-out page):
+   tcheodal       tcheodal | -/1/-                   -> ? o
+   okam           kam | o/0/-                        -> ? n
+   chckhey        chckhy | -/1/y                     -> c t
+   okchdy         kchy | o/0/dy                      -> a p
+   doctho         doctho | -/0/-                     -> ? i
+   opchey         pchy | o/1/y                       -> i m
+   dy             dy | -/0/y                         -> ? a
+   kedaiin        kedain | -/1/aiin                  -> ? d
+   oforam         poram | o/0/-                      -> ? n
+   read: ?o?nctap?iim?a?d?n
+
+-- held-out pages, the manuscript, as the solver writes them (400 letters):
+   ?c???ore?t?a?ore?oui?ietlo?a?a?uniat?i?ostil?tissuiusessi??i?tseal?tin?ese?i?rlo?o?o?nctap?iim?a?d?n?issoleutquuee?n?isscu?sasceni?q?i?o?a?ibi?t?ulocene?uoe?d?i?o?q?t?a?e?t?o
+
+-- held-out pages, the plant of the same axis (letters back 0.11):
+   ?tntauasno?aadas?ornae??tion?mrraetc?ionuerruetniapistaadm?conue?aurquia?epiliummoracostrimssa?tiatste?ida?iri?asu?m?reocomnes?tes?tcocoriaitp?itemton?s??ummaroones??irae?rae
+
+-- held-out pages, the manuscript under the null `adjust`, its first draw:
+   ?a?d?smo?n?r?umo?spi?iinos?t?r?aliem?i??ntef?neanaescocog??i?nctus?rec?oco?i?etd?u?s?eonem?irm?r?p?e?innssiamfraro?e?intio?reniomi?l?i?u?r?ifi?r?atdiffo?aso?p?i?s?t?n?r?o?n?s
