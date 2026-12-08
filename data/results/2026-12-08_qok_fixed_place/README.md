@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-08_qok/qok_measure.py (součty), qok_describe.py 
 commit = "viz git log"
 verdikt = "ne jako postup: že má slovo na `qok-` aspoň jedno natočení, říká jen, že jeho konec je konec některé položky prstence 3 nebo 4 (kolo s rozdaným vnitřním diskem dá na slovo stejný počet, jiné kmeny stejný podíl); natočení sousedních slov se nedrží ani nechodí po malých krocích víc než v zamíchaném textu nebo na rozdaném kole; s tolerancí neurčí natočení jednoznačně žádné slovo. Nad nulami nestojí nic v obou rukou"
 vysledek = "slova na `qok-` s aspoň jedním natočením (tolerance, krok vynechání, konec položky): ruka 2 458 ze 706, ruka 3 337 ze 609, f57r + f88v + f66r 31 ze 49; kolo s rozdaným vnitřním diskem (`inner matched`, `inner ring`) 458,0 / 337,0 / 31,0, `inner slip` 373,7 / 290,7 / 23,3 (rozdíl je `qokeedy` a `qokedy` nad `oteeody`). Jiné kmeny týmž testem: `qok` 0,60, `ok` 0,53, `sh` 0,62, `she` 0,85, `sa` 0,75, `ka` 0,69. Z ničeho nejdou `-ain` (174) a `-eey` (149). Sousední q-slova s natočením do 2 míst: ruka 2 0,83 proti 0,79 (`q places`) a 0,80 (`inner matched`); ruka 3 0,70 proti 0,66 a 0,73. Cesta s krokem ≤ 1 po řádku: ruka 2 0,385 slov proti 0,387 (`order`) a 0,384 (`page`); ruka 3 0,296 proti 0,297 a 0,297. Jediné natočení: s tolerancí 0 z 635 q-slov ruky 2, holý paprsek 88 z 381"
-fakta = []
+fakta = ["I426", "I427"]
 soubory = ["describe_run.txt", "show_lines_run.txt", "sums.npz", "mask_run.txt", "paths_unwritten_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev vynech_1208), 8. 12. 2026"
@@ -107,7 +107,7 @@ Napsat jde 32 konců ze 120 (843 tokenů z 1 364). **Konce, které pod paprsky `
 
 U `qo-`: nejdou `-tedy` (42), `-tain` (32), `-taiin` (30), `-tar` (24), `-pchedy` (16); jdou `-l` (86, `dal`, `otodal`, `l` …), `-teedy` (47, `oteeody` `o−` při 64), `-ty` (32, `chety` při 16), `-tal` (26, `otal` při 61).
 
-**Ze kterých položek slova na `qok-` jdou** (oddíl 1d; tolerance, konec, krok; slovo se počítá u každé položky, která ho píše): `oteeody` 24 / 245 / 138 (natočení 62 až 65: `qokeedy qokedy qokeody qokeeody qokdy qoky qokody`), `aiin` a `daiin` a `chedaiin` 0 / 52 / 74 (`qokaiin`), `otey` a `ofchey` 8 až 9 / 67 až 68 / 37 až 45 (`qokey`, `qoky`, `qokchey`), `dal` `otal` `otodal` `deeodal` 2 / 67 / 32 až 35 (`qokal`), `kedar` `dkedar` `teodar` 1 / 36 / 21 (`qokar`). Polovina napsaných slov ruky 2 stojí na jedné položce a čtyřech sousedních natočeních.
+**Ze kterých položek slova na `qok-` jdou** (oddíl 1d; tolerance, konec, krok; slovo se počítá u každé položky, která ho píše): `oteeody` 24 / 245 / 138 (natočení 62 až 65: `qokeedy qokedy qokeody qokeeody qokdy qoky qokody`), `aiin` a `daiin` 0 / 52 / 74 (`qokaiin`), `chedaiin` 0 / 52 / 75 (i `qokedaiin`), `otey` a `ofchey` 8 až 9 / 67 až 68 / 37 až 45 (`qokey`, `qoky`, `qokchey`), `dal` `otal` `otodal` `deeodal` 2 / 67 / 32 až 35 (`qokal`), `kedar` `dkedar` `teodar` 1 / 36 / 21 (`qokar`). Polovina napsaných slov ruky 2 stojí na jedné položce a čtyřech sousedních natočeních.
 
 ## 2. Natočení jako zpráva, nebo jako stav
 
@@ -227,7 +227,7 @@ Kde to drží: `f66r.54` a `f57r.3`, slova na `qok-` + konec `oteeody`, natočen
 
 `mask_run.txt`, `paths_unwritten_run.txt`, skript `qok_mask.py`, testy `test_qok_mask.py` (8). Měří hypotézu z oddílu výš (stavitelky, ne RemoteFoxe): konec slova po kmeni je to, které z pěti znaků `e e o d y` položky `oteeody` se opíšou, nebo jeden znak rodiny `a`, nezávisle na kmeni. Popis s nulami, bez čtečky.
 
-**Výsledek dodatku:** zčásti. `oteeody` je mezi položkami kola pro takovou masku první s odstupem a nakreslené pořadí pěti znaků je z 60 pořadí nejlepší; maska a rodina `a` ale dohromady píšou jen 35 až 48 % konců všech slov (u kmenů s vysokým znakem 65 až 87 %), žádná sada položek kola nedojde na 0,9 (všechny položky prstenců 3 a 4 dohromady 0,63) a kmen a konec nezávislé nejsou: jsou to tři třídy kmenů.
+**Výsledek dodatku:** zčásti. `oteeody` je mezi položkami kola pro takovou masku první s odstupem a nakreslené pořadí pěti znaků je z 60 pořadí nejlepší; maska a rodina `a` ale dohromady píšou jen 35 až 48 % konců všech slov (u kmenů s vysokým znakem v rukou 2 a 3 65 až 87 %, na f57r + f88v + f66r 56 až 65 %, `lk` tam má 4 slova), žádná sada položek kola nedojde na 0,9 (všechny položky prstenců 3 a 4 dohromady 0,63) a kmen a konec nezávislé nejsou: jsou to tři třídy kmenů.
 
 **Jak se dělí slovo** (osa stavitelky): slovo po jednotkách prvního čtení (`ch`, `sh`, `ain`, lavice = jedna jednotka), kmen = nejdelší z 24 začátků (`qok qot qop qof qo ok ot op of lk lt ch sh d s l r y k t p f q o`), konec = zbytek. Slovo bez kmene je celé konec; slovo, které je jen kmen, má konec prázdný a maska ho nepíše. Maska „s `y`“: znaky v pořadí, poslední vždy ponechán (12 tvarů); „volná“: aspoň jeden znak (23 tvarů).
 
@@ -293,7 +293,7 @@ Vzájemná informace kmen × konec (bity; slova s kmenem, jejichž konec píše 
 |---|---|---|---|---|---|---|---|
 | ruka 2 | 2 108 | 0,513 | 0,108 (200) | 0,089 (200) | 0,055 (1 083 slov) | 0,039 (200) | 0,040 (197) |
 | ruka 3 | 2 347 | 0,514 | 0,166 (200) | 0,136 (200) | 0,082 (1 275 slov) | 0,061 (200) | 0,053 (200) |
-| 507 slov | 183 | 1,222 | 0,876 (200) | 0,805 (200) | 0,561 (71 slov) | 0,559 (108) | 0,551 (110) |
+| 507 slov | 183 | 1,222 | 0,869 (200) | 0,808 (200) | 0,561 (71 slov) | 0,559 (108) | 0,551 (110) |
 
 Půl bitu z 3,3 až 3,8 bitu entropie konce. Nese ho dělení kmenů na tři třídy (ruka 2, podíl slov kmene s daným koncem):
 
