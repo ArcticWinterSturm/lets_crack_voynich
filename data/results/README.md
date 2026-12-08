@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-851 běhů, 45 obalů rodin; výsledek zapsaný u 541, „nezapsáno“ u 310.
+852 běhů, 45 obalů rodin; výsledek zapsaný u 542, „nezapsáno“ u 310.
 
 ## 2026-12-08
 
@@ -10,6 +10,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 |---|---|---|---|---|
 | [qok_fixed_place](2026-12-08_qok_fixed_place/README.md) | — | ne jako postup: že má slovo na `qok-` aspoň jedno natočení, říká jen, že jeho konec je konec některé položky prstence 3 nebo 4 (kolo s rozdaným vnitřním diskem dá na slovo stejný počet, jiné kmeny stejný podíl); natočení sousedních slov se nedrží ani nechodí po malých krocích víc než v zamíchaném textu nebo na rozdaném kole; s tolerancí neurčí natočení jednoznačně žádné slovo. Nad nulami nestojí nic v obou rukou | I426, I427 | `workbench/b0/2026-12-08_qok/qok_measure.py (součty), qok_describe.py (tabulky), qok_show.py (řádky slovo po slovu), qok_mask.py (dodatek: maska nad položkou, cesta u nenapsatelného slova), společné qok_common.py; komponenta scripts/box/wheel/two_discs.py beze změny` |
 | [skip_step_two_discs](2026-12-08_skip_step_two_discs/README.md) | — | krok jako pravidlo ne: natočení, které píše `qokeody` a `qokeeody`, s vynechaným `o` píše `qokedy` a `qokeedy` (z téhož paprsku), jiná slova na `-edy` ne; sousední úseky `-eody` a `-edy` společné natočení nesdílejí lépe než kolo s rozdanými položkami a než posunuté hranice; ze stavu kola se `o` předpovědět nedá, obě podoby píše tentýž paprsek. Na rukou 2 a 3 píše nakreslené kolo s krokem víc slov na `-edy` než rozdaná kola, ale celý rozdíl jsou `qokedy` a `qokeedy`, tedy jeden řez `qok|ar` nad `oteeody` (I290) spočítaný stokrát | I425 | `workbench/b0/2026-12-08_vynech/skip_measure.py (součty), skip_describe.py (tabulky), skip_show.py (ukázky), two_pointers.py (dva ukazatele, lavice), skip_extra.py (kmeny, dvojznačnost, součty s nejvyšším losem), společné skip_common.py; komponenta scripts/box/wheel/two_discs.py` |
+| [two_letters_per_word](2026-12-08_two_letters_per_word/README.md) | — | ne (A: 23 pohledů, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. 47 pohledů nerozhodnuto (plant nepřečten), mezi nimi celá osa B, kratší úseky a úseky s f66r. Slepá skvrna na plantech existuje a čtečka ji zavírá; rukopis v ní není | I430, I431 | `workbench/b0/2026-12-08_dvojice/pair_run.py (společné pair_common.py; díly pro pool pair_pool.py, ukázka pair_show.py, dvojice bez slova pair_describe.py, kontrola hledání pair_search_check.py); komponenta scripts/box/battery/many_to_one_groups.py` |
 
 ## 2026-12-07
 

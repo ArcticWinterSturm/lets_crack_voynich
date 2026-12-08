@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-08_dvojice/pair_run.py (společné pair_common.py
 commit = "viz git log"
 verdikt = "ne (A: 23 pohledů, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. 47 pohledů nerozhodnuto (plant nepřečten), mezi nimi celá osa B, kratší úseky a úseky s f66r. Slepá skvrna na plantech existuje a čtečka ji zavírá; rukopis v ní není"
 vysledek = "rukopis: C i E nad všemi 20 losy všech nul ve 2 z 92 buněk, každá jen pod jedním semínkem a v jedné ruce; C samo nad všemi nulami ve 3 z 92, E samo v 6 z 92. C −3,46 až −4,04, E 0,18 až 0,52 (nuly C −3,48 až −4,48, E 0,21 až 0,49; planty C −3,32 až −3,65, E 0,28 až 0,66, zpět 0,73 až 1,00 písmen). Proti `halves` stojí C celých 20 losů ve 31 z 92 buněk, proti `adjust` v 6 z 92"
-fakta = []
+fakta = ["I430", "I431"]
 soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "entropy_run.txt", "search_check_run.txt", "gate_run.txt", "profiles_run.txt", "unwritten_pairs_run.txt", "manuscript_run.txt", "verdict_run.txt", "show_stem_21_merge_run.txt", "show_stem_12_run.txt", "show_head_p2_21_cut_run.txt", "show_f66r_f57r_stem_12_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev dvojice_1208), 8. 12. 2026"
@@ -192,7 +192,7 @@ A head_p2, pořadí 21, cut
   halves   ifiiceticnfmo?ituusuipeeriscinumarefire?i?ireeonuer?i?inuatiureofiscidiresanuliacatisostueeecsusitamusinuacemettusitudituoidieumeeuisside?mtaismoleemtuauacau?isireet
 ```
 
-V plantu je vidět latina i s chybami čtení (`…reditiut aristotiles auicenna ptolomeus et omnes alii ueraciter filosofantes…`). Z rukopisu řešič skládá slabiky latiny (`…ininenesumen…`, `…inesinesa…`, dál v témž výpisu `cuininininem`, `cuinusinusin`): je to opakování týchž dvojic, žvatlání přepsané do písmen, a nula `halves` dává totéž.
+V plantu je vidět latina i s chybami čtení (`…reditiutauistotilesauicanng?tolomeunesomnesaliiueraciterfilosofantes…`, ve třetím pohledu `…reditiutaristotilesuuicennaptomeusetomnes…`; čte se jako „…aristotiles auicenna ptolomeus et omnes alii ueraciter filosofantes…“). Z rukopisu řešič skládá slabiky latiny (`…ininenesumen…`, `…inesinesa…`, dál v témž výpisu `cuininininem`, `cuinusinusin`): je to opakování týchž dvojic, žvatlání přepsané do písmen, a nula `halves` dává totéž.
 
 ## Kde se to láme
 
