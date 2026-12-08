@@ -1,0 +1,109 @@
+{
+ "sha256": "195656738d2e6f09e8a9265bc1e7d35d77a3a7ebb2cc03363c496e099a86ca4d",
+ "registration": {
+  "name": "f66r_stretch_all_readers, family C",
+  "origin": "the stretch with f66r in the split that passed the gate on 8 Dec",
+  "fact_of_the_reader": "I428",
+  "reader": "which ring: the edit names the ring on the ray of the stem's anchor; the finished modules as they are (stretch_families.py)",
+  "question": "Does the stretch read under this reader in the split f66r>f57r+f88v?",
+  "unit": {
+   "name": "f66r>f57r+f88v",
+   "pages": [
+    "f66r",
+    "f57r",
+    "f88v"
+   ],
+   "numbers": [
+    0,
+    1,
+    1
+   ]
+  },
+  "split": "the key is searched on the pages numbered 0, 2, ... and the pages numbered 1, 3, ... are read with it",
+  "search": "staged_common, kind direct; seed n searches with a generator seeded by one draw of the reader's and n",
+  "seeds": [
+   1,
+   2
+  ],
+  "draws": 20,
+  "nulls": {
+   "f66r>f57r+f88v 3 pages | C ring by e rule tall | latin | plant errors 0.0 seed 1": [
+    "line",
+    "adjust",
+    "r2_order",
+    "matched"
+   ]
+  },
+  "read": "C and E above all 20 draws of every null of the axis, under both seeds of the search",
+  "machines": "the rows of the manuscript are computed on the pool; the text row of every cell is computed again on the building machine and compared (`texts`); a cell that reads or stands above 19 of 20 draws of `line` in both C and E is computed again there whole and both are reported (single draws of a null differ between machines)",
+  "gate": "a cell is run on the manuscript only when its plant is READ under both seeds; `line` of a plant is run when at least 0.5 of its held-out letters came back under both seeds; under a seed a null is not run after one the text does not stand above",
+  "verdict": {
+   "reads": "a registered cell READ under both seeds",
+   "no": "a registered cell not READ so",
+   "undecided": "a cell whose plant is not READ: not run on the manuscript",
+   "count": "every registered cell is reported, with the number of cells run; none is picked as the best"
+  },
+  "manuscript": [
+   "f66r>f57r+f88v 3 pages | C ring by e rule tall | latin | plant errors 0.0 seed 1"
+  ],
+  "undecided": {
+   "f66r>f57r+f88v 3 pages | C ring by prefix rule tall | latin | plant errors 0.0 seed 1": "plant not back",
+   "f66r>f57r+f88v 3 pages | C ring by prefix rule first | latin | plant errors 0.0 seed 1": "under line",
+   "f66r>f57r+f88v 3 pages | C ring by prefix rule last | latin | plant errors 0.0 seed 1": "plant not back",
+   "f66r>f57r+f88v 3 pages | C ring by e rule first | latin | plant errors 0.0 seed 1": "plant not back",
+   "f66r>f57r+f88v 3 pages | C ring by e rule last | latin | plant errors 0.0 seed 1": "under line",
+   "f66r>f57r+f88v 3 pages | C ring by ending rule tall | latin | plant errors 0.0 seed 1": "under line",
+   "f66r>f57r+f88v 3 pages | C ring by ending rule first | latin | plant errors 0.0 seed 1": "under a null",
+   "f66r>f57r+f88v 3 pages | C ring by ending rule last | latin | plant errors 0.0 seed 1": "under line"
+  },
+  "files": {
+   "workbench/b0/2026-11-25_poradi/order_common.py": "e1ea124cf4eab8f08c4fa726e61234f337e21b2e7a4938443f41b975fc5d0e0f",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-05_homofon/homofon_run.py": "3512b464b7e51a3206113c7095515bdf5d0ada843354678833234a764e54c5f9",
+   "workbench/b0/2026-12-07_skupiny/grouped_run.py": "d2313d411e6def5170a1861a383b00cec915ccdef217a8e5333d2bf1c3d14873",
+   "workbench/b0/2026-12-07_kotva/anchor_common.py": "2d4fadcd01f88d005882a46ff5ac8a006f58c09360edea7003c4d97584d60c8f",
+   "workbench/b0/2026-12-07_kotva/anchor_run.py": "ca5843584dfde7ba221ca2bc2698444aebf76c761ead9c7c24062d4644774b6c",
+   "workbench/b0/2026-12-07_usek/section_common.py": "44e3d3a91f20b8d6e153fd99474ad6413c687bcccf9afadbc843f58dc1b20f66",
+   "workbench/b0/2026-12-07_usek/section_run.py": "2da01f0f088b088f73a4ec97ed0e4b2e7efd1c1513b3225732d9a1a4afb733ed",
+   "workbench/b0/2026-12-07_spoj/spoj_text.py": "6a5b62bd21b97dde90014844466273c8cb9f89ac0e08c2f4f54be3fe58827bc6",
+   "workbench/b0/2026-12-07_spoj/spoj_common.py": "33e3c2d4de261a1bd8eceaaf738f9d6463ef6b5b16838248fba43d5bd13319f9",
+   "workbench/b0/2026-12-07_spoj/spoj_run.py": "228d73912ae1300a4c3c9acea3a524e2a6a8dfcb5d84835a91481b46bfcb9544",
+   "workbench/b0/2026-12-07_spoj/spoj_more.py": "81878f9641f7ac93a7d3c6f0c59a358c3f1e825676268ad16d84f5fd1d99684a",
+   "workbench/b0/2026-12-07_spoj/spoj_more_run.py": "e4620b25320bd1ea4f5bd32d1c5422b276bc45e6966838c44adff3779f53e98c",
+   "workbench/b0/2026-12-08_dvojice/pair_common.py": "51c131613ff2aa606190e4e01d70fbd32bf15344aaa0b4c241208e25f0b729ae",
+   "workbench/b0/2026-12-08_dvojice/pair_run.py": "1168f734c0bb6dfc838e5081fa3ffaed8c05e58d05f320355afb7e49b185b6c2",
+   "workbench/b0/2026-12-08_hledani/staged_common.py": "c42404dbd24e6cf7d04adb87c93829f4ca0eb5012c79f0fa1a5a49f91b216939",
+   "workbench/b0/2026-12-08_hledani/staged_readers.py": "dc9ebf61ab67256c1f83206892b03159608846120f5f1b926550e17cf792c19c",
+   "workbench/b0/2026-12-08_usek66/stretch_units.py": "cb6a00c482dbc1388f3a9e34790814b91a3826228f21feb79692316b5725f5af",
+   "workbench/b0/2026-12-08_usek66/stretch_families.py": "5e15950ec782b4132f61382a16181a669ef81b141bc9f14e2d3b58f2ee489a13",
+   "workbench/b0/2026-12-08_usek66/stretch_gate.py": "32b28fc9940977a22339a82777e9224c021b809895932e55ee513a4839bff6dd",
+   "scripts/box/battery/many_to_one_groups.py": "f76a8ba0852fe56990124f49d0ad02e71bfb41fae79057588e1be61bba4186f2",
+   "scripts/box/battery/many_to_one_groups_native.c": "6fc41768e534bd185419e44b70c5839254d51dc0e8a7e9d293250d6606e3955d",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/additive_key.py": "c3e4c69931808e90796d0c39a1adaddc9eca98d2e3a133f2ad06376744c1748b",
+   "scripts/box/battery/additive_key_native.c": "bb7179e9745e549aaa0ae169b3c223a55c03640a59b2e83188cec72158284a63",
+   "scripts/box/battery/section_key.py": "b9b4ea6d4a4516bf7e1ae1529130f88242c963142023e180be5a69344b902a17",
+   "scripts/box/battery/stem_runs.py": "482a870a573478767c94cf16577e417735342fd1d3295d3e6223bdc23f79ab6a",
+   "scripts/box/battery/edit_digits.py": "f6699ae4426a2fb37da15d299e07a36babfc80e211628f79297202804742c71f",
+   "scripts/box/battery/decrypt.py": "4e873441dddc316f0410440fe76ead1641647efa9cb2cb073b7d651248b4ce79",
+   "scripts/box/control/section_nulls.py": "039076b9cca01ee0fd0725892a21836f70c960af911391249726178c75695beb",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/control/dealt_values.py": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1",
+   "scripts/box/wheel/rays.py": "7907935d1746ed6ed68da3f340f9224965c8fbd5a8d9ae2ff5c9416bc21fa718",
+   "scripts/box/wheel/dealt_items.py": "e9ab35e91e2e8b3c8a00e193d3dd6f3a27dc64cf293464055bd5c2fc43bcd7ae"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-08T19:23:40+00:00"
+ }
+}

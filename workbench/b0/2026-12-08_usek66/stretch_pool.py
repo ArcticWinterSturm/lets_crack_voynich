@@ -71,6 +71,9 @@ def main() -> None:
     import stretch_gate
     from box import report
 
+    if "stretch_more.py" in MODULES:
+        import stretch_more  # noqa: F401
+
     work = [
         stretch_gate.Job(**(fields | {{"nulls": tuple(fields["nulls"]), "seeds": tuple(fields["seeds"])}}))
         for fields in SHARDS[int(sys.argv[1])]
@@ -97,6 +100,7 @@ def main() -> None:
     parser.add_argument("--times", type=int, default=1)
     parser.add_argument("--families", nargs="*", default=list(families.FAMILIES))
     parser.add_argument("--only", nargs="*", default=[""], help="only the cells whose name holds one of these")
+    parser.add_argument("--more", action="store_true", help="with the family of stretch_more.py (its own registration)")
     parser.add_argument("--first", type=int, help="only the first so many jobs (a trial shard)")
     parser.add_argument("--minutes", type=float, default=30.0, help="the work of one shard, by the estimate")
     parser.add_argument("--name", default="usek66_parts", help="the name of the packed script")
@@ -106,6 +110,8 @@ def main() -> None:
     parser.add_argument("--results", type=Path, help="the folder the outputs of quick runs are gathered in")
     parser.add_argument("--timeout", type=int, default=5400, help="seconds a shard may take on a machine")
     args = parser.parse_args()
+    if args.more:
+        import stretch_more  # noqa: F401
     if args.what == "bundle":
         jobs = [
             job

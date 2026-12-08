@@ -1,0 +1,49 @@
+C              | C ring by e rule tall | latin | manuscript                                                       seed 1 | here C -4.2969 E 0.4495 | file C -4.2969 E 0.4495 | same
+C              | C ring by e rule tall | latin | manuscript                                                       seed 2 | here C -4.4123 E 0.3426 | file C -4.4123 E 0.3426 | same
+C              | C ring by e rule last | latin | manuscript                                                       seed 1 | here C -4.0215 E 0.5070 | file C -4.0215 E 0.5070 | same
+C              | C ring by e rule last | latin | manuscript                                                       seed 2 | here C -3.9464 E 0.5965 | file C -3.9464 E 0.5965 | same
+C              | C ring by ending rule first | latin | manuscript                                                 seed 1 | here C -4.4399 E 0.3902 | file C -4.4399 E 0.3902 | same
+C              | C ring by ending rule first | latin | manuscript                                                 seed 2 | here C -4.4906 E 0.3910 | file C -4.4906 E 0.3910 | same
+R-anchor       | R ring by prefix rule last variant own | latin | manuscript                                      seed 1 | here C -4.1588 E 0.4931 | file C -4.1588 E 0.4931 | same
+R-anchor       | R ring by prefix rule last variant own | latin | manuscript                                      seed 2 | here C -4.1740 E 0.4722 | file C -4.1740 E 0.4722 | same
+R-anchor       | R ring by e rule last variant own | latin | manuscript                                           seed 1 | here C -4.0432 E 0.4271 | file C -4.0432 E 0.4271 | same
+R-anchor       | R ring by e rule last variant own | latin | manuscript                                           seed 2 | here C -4.0215 E 0.5070 | file C -4.0215 E 0.5070 | same
+R-anchor       | R ring by ending rule last variant own | latin | manuscript                                      seed 1 | here C -4.3075 E 0.4580 | file C -4.3075 E 0.4580 | same
+R-anchor       | R ring by ending rule last variant own | latin | manuscript                                      seed 2 | here C -4.2866 E 0.5069 | file C -4.2866 E 0.5069 | same
+R-anchor       | R ring by prefix rule tall variant noe | latin | manuscript                                      seed 1 | here C -4.3566 E 0.4526 | file C -4.3566 E 0.4526 | same
+R-anchor       | R ring by prefix rule tall variant noe | latin | manuscript                                      seed 2 | here C -4.3757 E 0.4533 | file C -4.3757 E 0.4533 | same
+R-anchor       | R ring by prefix rule last variant noe | latin | manuscript                                      seed 1 | here C -4.0926 E 0.5486 | file C -4.0926 E 0.5486 | same
+R-anchor       | R ring by prefix rule last variant noe | latin | manuscript                                      seed 2 | here C -4.1080 E 0.5347 | file C -4.1050 E 0.5382 | OTHER
+R-anchor       | R ring by e rule last variant noe | latin | manuscript                                           seed 1 | here C -4.1480 E 0.5754 | file C -4.1480 E 0.5754 | same
+R-anchor       | R ring by e rule last variant noe | latin | manuscript                                           seed 2 | here C -4.0737 E 0.4331 | file C -4.0737 E 0.4331 | same
+R-anchor       | R ring by prefix rule last variant own+noe | latin | manuscript                                  seed 1 | here C -4.0853 E 0.5694 | file C -4.0853 E 0.5694 | same
+R-anchor       | R ring by prefix rule last variant own+noe | latin | manuscript                                  seed 2 | here C -4.1158 E 0.3507 | file C -4.1158 E 0.3507 | same
+R-anchor       | R ring by e rule last variant own+noe | latin | manuscript                                       seed 1 | here C -4.1480 E 0.5754 | file C -4.1480 E 0.5754 | same
+R-anchor       | R ring by e rule last variant own+noe | latin | manuscript                                       seed 2 | here C -3.9691 E 0.4526 | file C -3.9691 E 0.4526 | same
+R-anchor       | [merge] R ring by prefix rule last | latin | manuscript                                          seed 1 | here C -4.0448 E 0.4965 | file C -4.0448 E 0.4965 | same
+R-anchor       | [merge] R ring by prefix rule last | latin | manuscript                                          seed 2 | here C -4.0448 E 0.4965 | file C -4.0448 E 0.4965 | same
+R-anchor       | [merge] R ring by e rule tall | latin | manuscript                                               seed 1 | here C -4.2460 E 0.4460 | file C -4.2460 E 0.4460 | same
+R-anchor       | [merge] R ring by e rule tall | latin | manuscript                                               seed 2 | here C -4.4037 E 0.4340 | file C -4.4037 E 0.4340 | same
+R-anchor       | [merge] R ring by e rule first | latin | manuscript                                              seed 1 | here C -4.2555 E 0.5614 | file C -4.2555 E 0.5614 | same
+R-anchor       | [merge] R ring by e rule first | latin | manuscript                                              seed 2 | here C -4.2869 E 0.3916 | file C -4.2869 E 0.3916 | same
+R-anchor       | [merge] R ring by e rule last | latin | manuscript                                               seed 1 | here C -4.0756 E 0.4896 | file C -4.0756 E 0.4896 | same
+R-anchor       | [merge] R ring by e rule last | latin | manuscript                                               seed 2 | here C -4.0432 E 0.4271 | file C -4.0432 E 0.4271 | same
+R-anchor       | [merge] R ring by ending rule tall | latin | manuscript                                          seed 1 | here C -4.1635 E 0.3627 | file C -4.1635 E 0.3627 | same
+R-anchor       | [merge] R ring by ending rule tall | latin | manuscript                                          seed 2 | here C -4.3812 E 0.3357 | file C -4.3812 E 0.3357 | same
+R-anchor       | [merge] R ring by ending rule first | latin | manuscript                                         seed 1 | here C -4.3511 E 0.4533 | file C -4.3511 E 0.4533 | same
+R-anchor       | [merge] R ring by ending rule first | latin | manuscript                                         seed 2 | here C -4.2984 E 0.3945 | file C -4.2984 E 0.3945 | same
+R-anchor       | [merge] R ring by prefix rule last variant own+noe | latin | manuscript                          seed 1 | here C -4.1056 E 0.3889 | file C -4.1056 E 0.3889 | same
+R-anchor       | [merge] R ring by prefix rule last variant own+noe | latin | manuscript                          seed 2 | here C -4.1588 E 0.4931 | file C -4.1588 E 0.4931 | same
+R-anchor       | [merge] R ring by e rule last variant own+noe | latin | manuscript                               seed 1 | here C -3.9276 E 0.4366 | file C -3.9276 E 0.4366 | same
+R-anchor       | [merge] R ring by e rule last variant own+noe | latin | manuscript                               seed 2 | here C -4.0215 E 0.5070 | file C -4.0215 E 0.5070 | same
+section-anchor | [merge] sum near anchor tall bare common | o_regime any by paragraph | latin | manuscript        seed 1 | here C -4.5196 E 0.4281 | file C -4.5196 E 0.4281 | same
+section-anchor | [merge] sum near anchor tall bare common | o_regime any by paragraph | latin | manuscript        seed 2 | here C -4.5556 E 0.5088 | file C -4.5556 E 0.5088 | same
+section-anchor | [merge] sum near anchor tall bare common | sign_place by paragraph | latin | manuscript          seed 1 | here C -4.5081 E 0.4008 | file C -4.5081 E 0.4008 | same
+section-anchor | [merge] sum near anchor tall bare common | sign_place by paragraph | latin | manuscript          seed 2 | here C -4.5330 E 0.3840 | file C -4.5330 E 0.3840 | same
+section-anchor | [merge] sum near anchor first bare common | sign_place by paragraph | latin | manuscript         seed 1 | here C -4.5995 E 0.4805 | file C -4.5995 E 0.4805 | same
+section-anchor | [merge] sum near anchor first bare common | sign_place by paragraph | latin | manuscript         seed 2 | here C -4.4718 E 0.3359 | file C -4.4718 E 0.3359 | same
+section-anchor | [noe] sum near anchor tall bare common | sign_place by paragraph | latin | manuscript            seed 1 | here C -4.6433 E 0.4906 | file C -4.6433 E 0.4906 | same
+section-anchor | [noe] sum near anchor tall bare common | sign_place by paragraph | latin | manuscript            seed 2 | here C -4.7511 E 0.4232 | file C -4.7511 E 0.4232 | same
+section-anchor | [noe] sum near anchor first bare common | o_regime any by paragraph | latin | manuscript         seed 1 | here C -4.5871 E 0.4702 | file C -4.5871 E 0.4702 | same
+section-anchor | [noe] sum near anchor first bare common | o_regime any by paragraph | latin | manuscript         seed 2 | here C -4.5491 E 0.4211 | file C -4.5491 E 0.4211 | same
+text rows the same here and in the file: 47; other: 1

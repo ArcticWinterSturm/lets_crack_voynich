@@ -1,0 +1,11 @@
+2026-12-08T19:23:51+00:00 written after the registrations of C, R-anchor, section-anchor (learn f57r + f88v, read f66r) and of C, R, A
+(learn f66r, read f57r + f88v), before any run of them on the manuscript.
+Prediction of the builder: no registered cell reads. C of the manuscript will lie in its nulls, about a bit under
+the plant of the same cell; the cells with the anchor taken otherwise (merge, noe, own) will not differ from the
+others.
+
+2026-12-08T20:00:03+00:00 written after the registrations of R, A and grouped (learn f57r + f88v, read f66r), before any run of
+them on the manuscript. Prediction of the builder: no registered cell reads.
+
+2026-12-08T21:00:39+00:00 written after the registration of section (learn f57r + f88v, read f66r), before its run on the
+manuscript. Prediction of the builder: the registered cell does not read.
