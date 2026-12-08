@@ -59,8 +59,8 @@ COMPONENTS = {
 }
 SCRIPT_NAME = "spoj_parts.py"
 ROW_MARK = "ROW "
-FAMILY_WORK = {"B": 1.0, "C": 2.0, "A": 1.6, "S": 1.3, "Q": 2.5, "R": 2.5}
-ADDITION = "ASQR"
+FAMILY_WORK = {"B": 1.0, "C": 2.0, "A": 1.6, "S": 1.3, "P": 1.3, "Q": 2.5, "R": 2.5}
+ADDITION = "ASPQR"
 PACKED = '''"""
 Parts of the readers of workbench/b0/2026-12-07_spoj/spoj_run.py, packed by spoj_pool.py: the modules of the probe
 and its two new components travel inside this file, the parts to compute are in SHARDS. Usage: spoj_parts.py <shard>.
@@ -167,7 +167,8 @@ def missing(mode: str, addition: bool) -> list[tuple[spoj_run.Cell, str]]:
 
 
 def work_of(cell: spoj_run.Cell, part: str) -> float:
-    return words_of(cell.unit, cell.pages) * (1 if part == "text" else spoj.DRAWS) * FAMILY_WORK[cell.axis.family]
+    draws = 1 if part == "text" else spoj.DRAWS
+    return words_of(cell.unit, cell.pages) * draws * FAMILY_WORK[cell.axis.family] * getattr(cell.axis, "phases", 1)
 
 
 @functools.cache

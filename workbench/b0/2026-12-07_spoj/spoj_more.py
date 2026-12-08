@@ -25,6 +25,18 @@ Family Q  WHICH RING AND WHICH QUARTER. Family C of spoj_common, with the quarte
           search, with the best every table of quarters, and both once more; then the full search for the
           FULL_SEARCHES best seen. The score is counted over the classes (place, value, value) as in C.
 Family R  family C itself (spoj_common.read_ringed, unchanged), with the corrected plant below.
+Family P  family B of spoj_common itself (k neighbouring words a letter), with the PHASE searched: the first group of
+          a segment starts at word 0 .. k - 1, one phase for the whole text, the one with the best score per letter
+          of the learning pages; every draw of every null searches it the same way. Axis `phases` > 1 does the same
+          for S (0 .. 3: the two streams and the pairing inside them). For family A a phase only renames the streams.
+Variant   axis `variant`, what the anchor is taken from, any of these joined by `+`:
+            own   `ch` and `sh` are signs of an anchor too, each with ONE searched place of its own (a stem that
+                  starts `ch` / `sh` and has no tall sign otherwise falls on its last `y`); in Q they have no ray
+            noe   `e` is not a sign of an anchor (it is counted in the edit)
+            cut   the tall sign that opens the first word of a paragraph is cut off as a setting: stem and edit of
+                  that word are those of the rest (`pdaiin` is read as `daiin`)
+          Joining the inserted `o` of `-eody` (the axis `merge` of the readers of 5 and 7 Dec) is not an axis here:
+          it moves the anchor of 0 % of the words of hand 2 and 0.6 % of hand 3 (anchor_places_run.txt).
 Letters   the chains of letters are per page and stream: a stream is read on from segment to segment of its page.
 Nulls     `line`, `adjust`, `r2_order` and for Q and R `matched`, as in spoj_common.
 Plant     Latin written by the same rule with the manuscript's own words on its shape.
@@ -45,7 +57,9 @@ Merged    what spoj_common merges.
 
 from __future__ import annotations
 
+import functools
 import collections
+import dataclasses
 from dataclasses import dataclass
 
 import numpy as np
@@ -53,6 +67,7 @@ import numpy as np
 import spoj_text
 import spoj_common as spoj
 import anchor_common as anchor
+from box import sources
 from box.wheel import rays
 from box.battery import stem_runs
 from box.battery import edit_digits
@@ -72,6 +87,7 @@ LENGTH_CAP = 4
 NULLS = {
     "A": ("line", "adjust", "r2_order"),
     "S": ("line", "adjust", "r2_order"),
+    "P": ("line", "adjust", "r2_order"),
     "Q": ("line", "adjust", "r2_order", "matched"),
     "R": ("line", "adjust", "r2_order", "matched"),
 }
@@ -80,6 +96,8 @@ FULL_SEARCHES = 4
 SWEEPS = 2
 SKIPS = 30
 STREAM_PLAIN = 7000
+OWN_PARAMS = {"ch": spoj.ZERO_PARAM + 1, "sh": spoj.ZERO_PARAM + 2}
+VARIANTS = ("own", "noe", "cut", "own+noe+cut")
 
 
 @dataclass(frozen=True)
@@ -96,15 +114,30 @@ class Axis:
     anchors: str = ""
     part: str = ""
     quarter: str = ""
+    phases: int = 1
+    variant: str = ""
 
     def __str__(self) -> str:
+        more = (f" phases {self.phases}" if self.phases > 1 else "") + (
+            f" variant {self.variant}" if self.variant else ""
+        )
         if self.family == "A":
-            return f"A {self.symbol} {self.segment} streams {self.streams} keys {self.keys} rule {self.rule}"
+            return f"A {self.symbol} {self.segment} streams {self.streams} keys {self.keys} rule {self.rule}{more}"
         if self.family == "S":
-            return f"S {self.view} {self.segment} anchors {self.anchors} keys {self.keys} rule {self.rule}"
+            return f"S {self.view} {self.segment} anchors {self.anchors} keys {self.keys} rule {self.rule}{more}"
+        if self.family == "P":
+            return f"P {self.view} {self.segment} anchors {self.anchors} rule {self.rule}{more}"
         if self.family == "Q":
-            return f"Q ring by {self.part} quarter by {self.quarter} rule {self.rule}"
-        return f"R ring by {self.part} rule {self.rule}"
+            return f"Q ring by {self.part} quarter by {self.quarter} rule {self.rule}{more}"
+        return f"R ring by {self.part} rule {self.rule}{more}"
+
+    def has(self, what: str) -> bool:
+        return what in self.variant.split("+")
+
+    @property
+    def group(self) -> int:
+        """The words of a group of families S and P: the k of the view."""
+        return int(self.view[1])
 
 
 @dataclass(frozen=True)
@@ -163,8 +196,105 @@ def axes_r() -> list[Axis]:
     return [Axis("R", rule, part=part) for part in spoj.RING_VALUES for rule in stem_runs.RULES]
 
 
+def axes_varied() -> list[Axis]:
+    """
+    The second batch: the variants of the anchor on a few axes of every family, and the searched phase with the
+    anchor as it was and with all three variants. R takes only `cut` (its reader is that of the first run); Q does
+    not take all three at once (its signs then stay under the letters of Latin, ring_entropy_quarter_run.txt).
+    """
+    stream = {"segment": "line", "streams": 2, "view": "k2s4", "anchors": "first"}
+    base = [
+        Axis("A", "tall", "first", "line"),
+        Axis("A", "tall", "digits_e", "line"),
+        Axis("A", "first", "first", "line"),
+        Axis("A", "tall", "first", "line", 2),
+        Axis("S", "tall", **stream),
+        Axis("Q", "tall", part="prefix", quarter="e"),
+    ]
+    out = [
+        dataclasses.replace(axis, variant=variant)
+        for variant in VARIANTS
+        for axis in base
+        if not (axis.family == "Q" and variant == VARIANTS[-1])
+    ]
+    out.append(Axis("R", "tall", part="e", variant="cut"))
+    phased = [
+        Axis("P", "tall", segment="line", view="k2s4", anchors="first", phases=2),
+        Axis("P", "tall", segment="line", view="k2s4", anchors="sum", phases=2),
+        Axis("P", "tall", segment="line", view="k3e", anchors="first", phases=3),
+        Axis("S", "tall", phases=4, **stream),
+    ]
+    return out + [dataclasses.replace(axis, variant=variant) for variant in ("", VARIANTS[-1]) for axis in phased]
+
+
 def all_axes() -> list[Axis]:
-    return axes_a() + axes_s() + axes_q() + axes_r()
+    return axes_a() + axes_s() + axes_q() + axes_r() + axes_varied()
+
+
+def anchor_ids(text: spoj_text.Text, axis: Axis) -> np.ndarray:
+    """
+    Per word the parameter of its anchor: a place of the row, BARE_PARAM, or under the variant `own` CH_PARAM /
+    SH_PARAM (module, Variant). With no variant of the rule it is spoj_common.anchors_of.
+    """
+    own, noe = axis.has("own"), axis.has("noe")
+    if not own and not noe:
+        return spoj.anchors_of(text, axis.rule)
+
+    table = {stem: varied_anchor(stem, axis.rule, own, noe) for stem in set(text.stems)}
+    return np.array([table[stem] for stem in text.stems], dtype=np.int64)
+
+
+def varied_anchor(stem: tuple[str, ...], rule: str, own: bool, noe: bool) -> int:
+    """The anchor of a stem by a rule of box.battery.stem_runs over the signs the variant counts (module, Variant)."""
+    places = stem_runs.row_places()
+    signs = [unit for unit in stem if (unit in places and not (noe and unit == "e")) or (own and unit in OWN_PARAMS)]
+    if not signs:
+        return spoj.BARE_PARAM
+
+    tall = [unit for unit in signs if unit in edit_digits.TALL]
+    sign = signs[-1] if rule == "last" else tall[0] if rule == "tall" and tall else signs[0]
+    return OWN_PARAMS[sign] if sign in OWN_PARAMS else places[sign]
+
+
+def ray_places(text: spoj_text.Text, axis: Axis) -> np.ndarray:
+    """Families Q and R: the place of the ray of every word, BARE_PARAM where its anchor has none."""
+    return np.minimum(anchor_ids(text, axis), spoj.BARE_PARAM)
+
+
+@functools.cache
+def units_by_written() -> dict[str, tuple[str, ...]]:
+    """The units (first reading) of every written word of the pages of spoj_text.UNITS."""
+    out: dict[str, tuple[str, ...]] = {}
+    for name in sorted({name for names in spoj_text.UNITS.values() for name in names}):
+        for lines in sources.page(name)[0].paragraphs:
+            for words in lines:
+                for word in words:
+                    if word.readings()[0]:
+                        out.setdefault(word.written, tuple(word.readings()[0]))
+    return out
+
+
+def varied(text: spoj_text.Text, variant: str) -> spoj_text.Text:
+    """The text under the variant `cut` (module, Variant): the other variants change the anchor, not the text."""
+    if "cut" not in variant.split("+"):
+        return text
+
+    stems, edits = list(text.stems), list(text.edits)
+    opens = np.flatnonzero(np.diff(text.paragraph, prepend=-1))
+    for at in opens:
+        units = units_by_written()[text.written[at]]
+        if len(units) > 1 and units[0] in edit_digits.TALL:
+            stems[at], edits[at] = edit_digits.stem(units[1:]), edit_digits.edit(units[1:])
+    return dataclasses.replace(text, stems=tuple(stems), edits=tuple(edits))
+
+
+def reach_of(axis: Axis, size: int) -> spoj.Reach:
+    """The reach of the parameters of a row: spoj_common's, with two more searched places under the variant `own`."""
+    if not axis.has("own"):
+        return spoj.reach_of(size)
+
+    fixed = np.concatenate([np.arange(spoj.PLACES), [-1, 0, -1, -1], np.full(size, -1)]).astype(np.int64)
+    return spoj.Reach(np.full(len(fixed), additive_key.FREE, dtype=np.int64), fixed)
 
 
 def segments_of(text: spoj_text.Text, segment: str) -> list[list[np.ndarray]]:
@@ -174,18 +304,22 @@ def segments_of(text: spoj_text.Text, segment: str) -> list[list[np.ndarray]]:
     return text.segments(segment)
 
 
-def units_of(text: spoj_text.Text, axis: Axis) -> Units:
-    """The units of families A and S (module): runs on one anchor, or pairs, inside the streams of the segments."""
-    places = np.array([stem_runs.anchor(stem, axis.rule) for stem in text.stems])
+def units_of(text: spoj_text.Text, axis: Axis, phase: int = 0) -> Units:
+    """
+    The units of families A, S and P (module): runs on one anchor, or groups, inside the streams of the segments;
+    the first `phase` words of every segment are left out.
+    """
+    ids = anchor_ids(text, axis)
+    places = np.where(ids == spoj.BARE_PARAM, stem_runs.BARE, ids)
     members, stream, page = [], [], []
     for number, segments in enumerate(segments_of(text, axis.segment)):
         for one in range(axis.streams):
             for segment in segments:
-                mine = segment[one :: axis.streams]
+                mine = segment[phase:][one :: axis.streams]
                 if axis.family == "A":
                     found = [mine[start:end] for start, end in stem_runs.runs(places[mine].tolist())]
                 else:
-                    found = list(mine[: len(mine) // 2 * 2].reshape(-1, 2))
+                    found = list(mine[: len(mine) // axis.group * axis.group].reshape(-1, axis.group))
                 members += found
                 stream += [one] * len(found)
                 page += [number] * len(found)
@@ -204,7 +338,7 @@ def edit_numbers(text: spoj_text.Text) -> np.ndarray:
 
 
 def symbol_size(axis: Axis, views: dict[str, edit_digits.View]) -> int:
-    if axis.family == "S":
+    if axis.family in ("S", "P"):
         return views[axis.view].size
     if axis.symbol in ("first", "last"):
         return EDITS
@@ -215,10 +349,10 @@ def symbol_size(axis: Axis, views: dict[str, edit_digits.View]) -> int:
 
 def unit_symbols(text: spoj_text.Text, axis: Axis, views: dict[str, edit_digits.View], units: Units) -> np.ndarray:
     """Per unit the number of its symbol (module: axis `symbol` of A, the two digits of the view of S)."""
-    if axis.family == "S":
+    if axis.family in ("S", "P"):
         view = views[axis.view]
-        digits = view.digits(text.edits)
-        return np.array([digits[pair[0]] * view.states + digits[pair[1]] for pair in units.members], dtype=np.int64)
+        words = np.array(units.members, dtype=np.int64).reshape(-1, view.k)
+        return view.digits(text.edits)[words] @ (view.states ** np.arange(view.k - 1, -1, -1))
 
     edits = edit_numbers(text)
     if axis.symbol == "first":
@@ -238,23 +372,29 @@ def unit_symbols(text: spoj_text.Text, axis: Axis, views: dict[str, edit_digits.
 
 
 def unit_rows(
-    text: spoj_text.Text, axis: Axis, views: dict[str, edit_digits.View], order: np.ndarray | None = None
+    text: spoj_text.Text,
+    axis: Axis,
+    views: dict[str, edit_digits.View],
+    order: np.ndarray | None = None,
+    phase: int = 0,
 ) -> tuple[np.ndarray, Units]:
     """
     Per unit its row of parameters: the given place (of the run's anchor; of the first word's anchor; or the sum
-    mod 17 of both words' places), per word counted in it BARE_PARAM for a bare stem or ZERO_PARAM, and the symbol.
-    `order` is the place every place of the row is taken for (the null r2_order).
+    mod 17 of the places of all words of the group), per word counted in it the searched place of its anchor
+    (BARE_PARAM, or under `own` CH_PARAM / SH_PARAM) or ZERO_PARAM, and the symbol. `order` is the place every place
+    of the row is taken for (the null r2_order).
     """
-    units = units_of(text, axis)
-    counted = 2 if axis.family == "S" and axis.anchors == "sum" else 1
+    units = units_of(text, axis, phase)
+    counted = axis.group if axis.family in ("S", "P") and axis.anchors == "sum" else 1
     words = np.array([unit[:counted] for unit in units.members], dtype=np.int64).reshape(-1, counted)
-    places = spoj.anchors_of(text, axis.rule)[words]
-    bare = places == spoj.BARE_PARAM
+    ids = anchor_ids(text, axis)[words]
+    searched = ids >= spoj.PLACES
     given = np.arange(spoj.PLACES) if order is None else np.asarray(order, dtype=np.int64)
-    total = np.where(bare, 0, np.append(given, 0)[places]).sum(1) % spoj.PLACES
+    given = np.concatenate([given, np.zeros(1 + max(OWN_PARAMS.values()) - spoj.PLACES, dtype=np.int64)])
+    total = np.where(searched, 0, given[ids]).sum(1) % spoj.PLACES
+    first_symbol = 1 + max(OWN_PARAMS.values()) if axis.has("own") else spoj.FIRST_SYMBOL
     symbols = unit_symbols(text, axis, views, units)
-    rows = np.column_stack([total, np.where(bare, spoj.BARE_PARAM, spoj.ZERO_PARAM), spoj.FIRST_SYMBOL + symbols])
-    return rows, units
+    return np.column_stack([total, np.where(searched, ids, spoj.ZERO_PARAM), first_symbol + symbols]), units
 
 
 def read_units(
@@ -266,11 +406,26 @@ def read_units(
     order: np.ndarray | None = None,
 ) -> spoj.Read:
     """
-    Families A and S: the key (or a key per stream) searched on the units of the learning pages, the units of the
-    held-out pages read with it; the chains are per page and stream.
+    Families A, S and P: the key (or a key per stream) searched on the units of the learning pages, the units of the
+    held-out pages read with it; the chains are per page and stream. With `phases` > 1 every phase is searched and
+    the one with the best score per letter of the learning pages is taken (module, Family P).
     """
-    rows, units = unit_rows(text, axis, views, order)
-    reach = spoj.reach_of(symbol_size(axis, views))
+    found = [read_units_at(text, axis, views, model, rng, order, phase) for phase in range(axis.phases)]
+    return max(found, key=lambda one: one.learned)
+
+
+def read_units_at(
+    text: spoj_text.Text,
+    axis: Axis,
+    views: dict[str, edit_digits.View],
+    model: folded17.Model,
+    rng: np.random.Generator,
+    order: np.ndarray | None,
+    phase: int,
+) -> spoj.Read:
+    """read_units at one phase."""
+    rows, units = unit_rows(text, axis, views, order, phase)
+    reach = reach_of(axis, symbol_size(axis, views))
     learned = units.page % 2 == 0
     groups = [units.stream == one for one in range(axis.streams)] if axis.keys == "own" else [np.ones(len(rows), bool)]
     read = np.full(len(rows), -1, dtype=np.int64)
@@ -299,7 +454,12 @@ def read_units(
     ]
     covered = sum(len(unit) for unit in units.members)
     return spoj.read_of(
-        sections, 1 - covered / max(1, len(text)), score / max(1.0, letters), int(letters), model, {"keys": keys}
+        sections,
+        1 - covered / max(1, len(text)),
+        score / max(1.0, letters),
+        int(letters),
+        model,
+        {"keys": keys, "phase": phase},
     )
 
 
@@ -323,7 +483,7 @@ def read_quartered(
     rings: rays.Rings | None = None,
 ) -> spoj.Read:
     """Family Q: the two tables and the key searched on the learning pages (module), the held-out pages read."""
-    places = spoj.anchors_of(text, axis.rule)
+    places = ray_places(text, axis)
     if order is not None:
         places = np.append(np.asarray(order, dtype=np.int64), spoj.BARE_PARAM)[places]
     ring_values = spoj.ring_values(text, axis.part)
@@ -387,7 +547,7 @@ def read(
     order: np.ndarray | None = None,
     rings: rays.Rings | None = None,
 ) -> spoj.Read:
-    if axis.family in ("A", "S"):
+    if axis.family in ("A", "S", "P"):
         return read_units(text, axis, views, model, rng, order)
     if axis.family == "Q":
         return read_quartered(text, axis, model, rng, order, rings)
@@ -421,7 +581,7 @@ def planted(
     rng = streams.np_rng(spoj.SEED, "plant more", shape.name, str(axis), language, seed)
     model = folded17.trained(language, folded17.held_out_text(language))
     shares = np.exp2(model.uni)
-    if axis.family in ("A", "S"):
+    if axis.family in ("A", "S", "P"):
         return planted_units(shape, axis, views, language, seed, shares, rng)
     return planted_signs(shape, axis, language, seed, shares, rng)
 
@@ -439,10 +599,11 @@ def planted_units(
     rows, units = unit_rows(shape, axis, views)
     classes, of_unit, counts = np.unique(rows, axis=0, return_inverse=True, return_counts=True)
     key, balance = anchor.balanced_key(
-        classes, counts.astype(float), spoj.reach_of(symbol_size(axis, views)), shares, rng
+        classes, counts.astype(float), reach_of(axis, symbol_size(axis, views)), shares, rng
     )
     letter = key.letters(classes)[of_unit.reshape(-1)]
-    place = np.where(rows[:, 1] == spoj.BARE_PARAM, -1, rows[:, 0])
+    ids = anchor_ids(shape, axis)[[unit[0] for unit in units.members]]
+    place = np.where(ids == spoj.BARE_PARAM, -1, ids)
     length = np.array([len(unit) for unit in units.members])
     stock = {int(one): np.flatnonzero(letter == one) for one in np.unique(letter)}
     plains = []
@@ -459,7 +620,7 @@ def planted_units(
         for one in range(axis.streams):
             for segment in segments:
                 mine = segment[one :: axis.streams]
-                room = len(mine) if axis.family == "A" else len(mine) // 2 * 2
+                room = len(mine) if axis.family == "A" else len(mine) // axis.group * axis.group
                 at, before, missed = 0, -2, 0
                 while at < room:
                     wanted = int(next(plains[one]))
@@ -515,7 +676,7 @@ def planted_signs(
     """Families Q and R: words of the stock whose sign carries the letter (module, Plant)."""
     signs, names = spoj.sign_table()
     ring_table = spoj.TABLES[int(rng.integers(len(spoj.TABLES)))]
-    places = spoj.anchors_of(shape, axis.rule)
+    places = ray_places(shape, axis)
     ring_values = spoj.ring_values(shape, axis.part)
     if axis.family == "Q":
         quarter_table = spoj.TABLES[int(rng.integers(len(spoj.TABLES)))]
@@ -564,7 +725,7 @@ def planted_signs(
 
 def letters_back(found: spoj.Read, plant: spoj.Plant, axis: Axis, views: dict[str, edit_digits.View]) -> float:
     """Of the held-out units that were read, the share read as the letter the plant wrote there."""
-    held = (units_of(plant.text, axis).page if axis.family in ("A", "S") else plant.text.page) % 2 == 1
+    held = (units_of(plant.text, axis).page if axis.family in ("A", "S", "P") else plant.text.page) % 2 == 1
     wrote = plant.truth[0][held]
     read = np.concatenate(found.letters) if found.letters else np.zeros(0, dtype=np.int64)
     if len(read) != len(wrote):
@@ -575,7 +736,7 @@ def letters_back(found: spoj.Read, plant: spoj.Plant, axis: Axis, views: dict[st
 def sign_bits(text: spoj_text.Text, axis: Axis) -> tuple[float, float]:
     """Family Q: the entropy of the classes (place, value, value) and the highest entropy of the signs over all tables."""
     signs, _ = spoj.sign_table()
-    places = spoj.anchors_of(text, axis.rule)
+    places = ray_places(text, axis)
     ring_values, quarter_values = spoj.ring_values(text, axis.part), spoj.ring_values(text, axis.quarter)
     classes = (places * len(rays.RINGS) + ring_values) * rays.QUARTERS + quarter_values
     highest = max(
@@ -594,7 +755,7 @@ def profile(text: spoj_text.Text, axis: Axis, views: dict[str, edit_digits.View]
     """
     word_class = dealt_values.numbered(list(zip(text.stems, text.edits)))
     stem = dealt_values.numbered(list(text.stems))
-    places = spoj.anchors_of(text, axis.rule)
+    places = anchor_ids(text, axis)
     out = {
         "words": len(text),
         "classes": len(np.unique(word_class)),
@@ -607,7 +768,7 @@ def profile(text: spoj_text.Text, axis: Axis, views: dict[str, edit_digits.View]
         same = (places[lag:] == places[:-lag]) & (places[lag:] != spoj.BARE_PARAM) & inside
         out[f"same_class{name}"] = round(float(((word_class[lag:] == word_class[:-lag]) & inside).sum()) / pairs, 4)
         out[f"same_anchor{name}"] = round(float(same.sum()) / pairs, 4)
-    if axis.family in ("A", "S"):
+    if axis.family in ("A", "S", "P"):
         rows, units = unit_rows(text, axis, views)
         out["unit_bits"] = round(spoj.entropy(dealt_values.numbered_rows(rows)), 3)
         out["units"] = len(rows)

@@ -6,7 +6,8 @@ Question  family Q of spoj_more.py: a word is the sign on the ray of its anchor,
           the entropy of the letters of Latin (ring_entropy_run.txt: 3.845 bits)?
 Measure   per stretch and axis the entropy (bits per word) of the classes (place, value, value) and the highest
           entropy of the signs over the 24 x 24 pairs of tables. An axis is run only under a rule of the anchor
-          whose every pair of parts reaches the letters of Latin in both hands.
+          whose every pair of parts reaches the letters of Latin in both hands; a variant of the anchor (spoj_more,
+          Variant) only when it does so on its one axis.
 Null      none: a bound, not a test.
 Control   none.
 Merged    what spoj_common says.
@@ -46,6 +47,10 @@ def main() -> None:
                     axis = more.Axis("Q", rule, part=part, quarter=quarter)
                     classes, highest = more.sign_bits(text, axis)
                     print(f"{text.name} | {axis} | {classes:.3f} | {highest:.3f} | {highest >= LATIN_BITS}")
+        for variant in more.VARIANTS:
+            axis = more.Axis("Q", "tall", part="prefix", quarter="e", variant=variant)
+            classes, highest = more.sign_bits(more.varied(text, variant), axis)
+            print(f"{text.name} | {axis} | {classes:.3f} | {highest:.3f} | {highest >= LATIN_BITS}")
 
 
 if __name__ == "__main__":

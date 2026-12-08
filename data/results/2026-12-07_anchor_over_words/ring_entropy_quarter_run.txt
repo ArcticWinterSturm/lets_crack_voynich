@@ -20,6 +20,10 @@ hand 2 12 pages | Q ring by e quarter by prefix rule last | 4.470 | 3.693 | Fals
 hand 2 12 pages | Q ring by e quarter by ending rule last | 4.239 | 3.672 | False
 hand 2 12 pages | Q ring by ending quarter by prefix rule last | 4.281 | 3.622 | False
 hand 2 12 pages | Q ring by ending quarter by e rule last | 4.239 | 3.722 | False
+hand 2 12 pages | Q ring by prefix quarter by e rule tall variant own | 4.816 | 3.846 | True
+hand 2 12 pages | Q ring by prefix quarter by e rule tall variant noe | 4.916 | 4.032 | True
+hand 2 12 pages | Q ring by prefix quarter by e rule tall variant cut | 4.925 | 4.086 | True
+hand 2 12 pages | Q ring by prefix quarter by e rule tall variant own+noe+cut | 4.785 | 3.835 | False
 hand 3 12 pages | Q ring by prefix quarter by e rule tall | 5.234 | 4.175 | True
 hand 3 12 pages | Q ring by prefix quarter by ending rule tall | 5.612 | 4.176 | True
 hand 3 12 pages | Q ring by e quarter by prefix rule tall | 5.234 | 4.095 | True
@@ -38,3 +42,7 @@ hand 3 12 pages | Q ring by e quarter by prefix rule last | 5.162 | 3.937 | True
 hand 3 12 pages | Q ring by e quarter by ending rule last | 4.788 | 3.896 | True
 hand 3 12 pages | Q ring by ending quarter by prefix rule last | 4.884 | 3.896 | True
 hand 3 12 pages | Q ring by ending quarter by e rule last | 4.788 | 3.941 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule tall variant own | 5.053 | 3.868 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule tall variant noe | 5.253 | 4.133 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule tall variant cut | 5.191 | 4.154 | True
+hand 3 12 pages | Q ring by prefix quarter by e rule tall variant own+noe+cut | 4.992 | 3.838 | False

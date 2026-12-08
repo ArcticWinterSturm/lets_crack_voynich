@@ -169,7 +169,7 @@ def text_row(cell: spoj_run.Cell) -> dict:
     if cell.axis.family in ("Q", "R"):
         row["found"] = found.found
     if plant is not None:
-        shape = spoj_text.manuscript(cell.unit, cell.pages)
+        shape = more.varied(spoj_text.manuscript(cell.unit, cell.pages), cell.axis.variant)
         row["back"] = round(more.letters_back(found, plant, cell.axis, views), 3)
         row["profile_manuscript"] = more.profile(shape, cell.axis, views)
         secret = {key: value for key, value in plant.secret.items() if key not in ("theta", "sigma")}
@@ -201,7 +201,7 @@ def null_row(cell: spoj_run.Cell, kind: str, tick: Callable[[], None] | None = N
 
 
 def text_of(cell: spoj_run.Cell) -> tuple[spoj_text.Text, spoj.Plant | None]:
-    shape = spoj_text.manuscript(cell.unit, cell.pages)
+    shape = more.varied(spoj_text.manuscript(cell.unit, cell.pages), cell.axis.variant)
     if not cell.plant:
         return shape, None
 
