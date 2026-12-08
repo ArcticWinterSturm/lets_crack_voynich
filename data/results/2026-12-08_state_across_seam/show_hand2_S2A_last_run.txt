@@ -1,0 +1,11 @@
+== hand 2 12 pages | S2A state last reset line | latin | manuscript | search 1
+   unread 0.027, order -0.870
+
+-- held-out pages, the manuscript, as the solver writes them (400 letters):
+   maiuuenptnniaaeeoicuuliuiamltmusiaesulestts?iiueaeeatisuesesi?neiiaacdiaaitttttruiiitoitineaaeuicinuereii??beninruamu?curnaccniuiceisiulibieoiacuiaeaalnealiuncice?leliesuadrtleiaamaedtitintaereuiuseseneediaeeeiuitiestmiiuianasuiaaliitaesclestrsiatambideasi?tanuisinsiiutusut?ssieaaeresieeneoisusaaupesctiusinnr?ltsusiiessete / mc?tuuuso?niitnbnieliuiteoiiulistdea??telu?nladtpiinttrrienerocurepoteiti
+
+-- held-out pages, the plant of the same view (letters back 0.93):
+   oina?abicumposteainlatinumesalaot?angt?meruntsacu?istetpnsgatoretpfuisaliideleceruntpro?tercuo?aficuaiocgubr?olocu??usdamesgosicioniusillustraremanciauerofreiest?i?inacioratinecuamariciacmatematiciutuntusecundumcuodicnominamatematicaet?atematicusdeuanturamatesime?iacorebtacuematesisestmaticainponensnecessitatemrefuscontinp / urdecuibusscienciiscassio?odusuimsubiunpiddinsassciencascuatuorium?olicit
+
+-- held-out pages, the manuscript under the null `seam`, its first draw:
+   lst?rabiueamuiiieilsoiamui?emarsteeariiiucsaruaiadiciessaaiissucniccdoiiaeucimue?emiseruaeotiseiauueaediuiseisieneiie?diatemilitbocssiiiaeuimetoo??ruuamameo?ecinsaroisiupudeetieptlruertiprastearum?aaattrciobeatliicediiatislitsiiplureitmsiaeicmualeila?meusearmecesiestuuitsiadnsaiisuaarigtearceasiicccstiprsieaetearistrtiscta / lncuetuna?eiiiete??ulotiulio?uissrueairiis?epinortodcuaorimeiitialcu?niuu
