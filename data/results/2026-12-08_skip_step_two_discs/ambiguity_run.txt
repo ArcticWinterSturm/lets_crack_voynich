@@ -1,0 +1,10 @@
+== the words of the table of a turn that places of more than one letter write (head.row + tail.row r3|4, dial drawn) ==
+mode          words of a table  ambiguous  share   (means over the 68 turns)
+bare                      62.2        4.8  0.077
+nest item                283.1      190.8  0.674
+nest edge                263.7      126.6  0.480
+nest inner               184.3       33.0  0.179
+nest outer               173.0       38.7  0.224
+slack                    164.4       65.0  0.396
+slack inner              116.5       16.2  0.140
+slack outer              112.2       19.4  0.174

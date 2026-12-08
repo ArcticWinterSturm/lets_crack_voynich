@@ -1,0 +1,18 @@
+== the stems of the row cut (head.row + tail.row r3|4) round the row ==
+
+bare: drawn wheel, 25 different stems: a d dd dk dy k ka l o ok p pch q qo qok r rk s sa sh she shk so v y
+  matched  20 wheels: 23.0 stems (least 21, most 26); `q` on 20, `qo` on 11, `qok` on 1, `sh` on 20, `she` on 3
+  ring     20 wheels: 19.9 stems (least 16, most 23); `q` on 17, `qo` on 5, `qok` on 1, `sh` on 19, `she` on 5
+  slip     20 wheels: 23.0 stems (least 21, most 26); `q` on 20, `qo` on 11, `qok` on 1, `sh` on 20, `she` on 3
+
+slack: drawn wheel, 27 different stems: a d dd dk dy f k ka l m o ok p pch q qo qok r rk s sa sh she shk so v y
+  matched  20 wheels: 24.2 stems (least 22, most 26); `q` on 20, `qo` on 11, `qok` on 1, `sh` on 20, `she` on 3
+  ring     20 wheels: 20.8 stems (least 16, most 24); `q` on 20, `qo` on 5, `qok` on 1, `sh` on 20, `she` on 5
+  slip     20 wheels: 24.2 stems (least 22, most 26); `q` on 20, `qo` on 11, `qok` on 1, `sh` on 20, `she` on 3
+
+== the words that begin with a stem, per unit ==
+  `q-`: tutorial 74 of 507, hand 2 1094 of 4481, hand 3 985 of 5589
+  `qo-`: tutorial 73 of 507, hand 2 1070 of 4481, hand 3 964 of 5589
+  `qok-`: tutorial 49 of 507, hand 2 706 of 4481, hand 3 609 of 5589
+  `sh-`: tutorial 74 of 507, hand 2 504 of 4481, hand 3 433 of 5589
+  `she-`: tutorial 50 of 507, hand 2 414 of 4481, hand 3 281 of 5589
