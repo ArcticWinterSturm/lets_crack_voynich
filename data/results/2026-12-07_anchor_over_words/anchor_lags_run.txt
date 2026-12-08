@@ -5,8 +5,6 @@ pairs of words of a line, LAG apart; nulls: 500 draws each; z in sigma of the dr
 stem N4       lag 1: text 0.0382 | null line 0.0366 sd 0.0024 over 370 z +0.7 | null inner 0.0409 sd 0.0024 over 55 z -1.1 | null column 0.0337 sd 0.0026 over 476 z +1.7 | null class 0.0338 sd 0.0021 over 492 z +2.1
 stem N4       lag 2: text 0.0474 | null line 0.0367 sd 0.0026 over 500 z +4.2 | null inner 0.0397 sd 0.0028 over 498 z +2.7 | null column 0.0325 sd 0.0028 over 500 z +5.2 | null class 0.0421 sd 0.0024 over 492 z +2.2
 stem N4       lag 3: text 0.0418 | null line 0.0367 sd 0.0029 over 479 z +1.8 | null inner 0.0383 sd 0.0029 over 432 z +1.2 | null column 0.0309 sd 0.0029 over 500 z +3.8 | null class 0.0395 sd 0.0028 over 390 z +0.8
-/home/bystrousak/.cache/voynich_worktrees/spoj_1207/data/../workbench/b0/2026-12-07_spoj/anchor_lags.py:86: RuntimeWarning: invalid value encountered in scalar divide
-  z = (found[at] - mine.mean()) / mine.std()
 class         lag 1: text 0.3214 | null line 0.3559 sd 0.0068 over 0 z -5.1 | null inner 0.3526 sd 0.0062 over 0 z -5.0 | null column 0.3499 sd 0.0074 over 0 z -3.9 | null class 0.3214 sd 0.0000 over 0 z +nan
 class         lag 2: text 0.3721 | null line 0.3557 sd 0.0073 over 492 z +2.2 | null inner 0.3518 sd 0.0070 over 497 z +2.9 | null column 0.3506 sd 0.0080 over 499 z +2.7 | null class 0.3721 sd 0.0000 over 0 z +1.0
 class         lag 3: text 0.3611 | null line 0.3551 sd 0.0081 over 370 z +0.7 | null inner 0.3525 sd 0.0082 over 418 z +1.0 | null column 0.3501 sd 0.0078 over 464 z +1.4 | null class 0.3611 sd 0.0000 over 0 z +nan

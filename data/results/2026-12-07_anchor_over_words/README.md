@@ -215,7 +215,7 @@ Výpočet: sonda a brána 16,4 jádro-hodiny, rukopis 5,8; celkem 22,2 jádro-ho
 
 ## Dodatek (8. 12. 2026): běh na kotvě, dva proložené proudy, čtvrť z úpravy, opravený plant C
 
-Přidáno po prvním běhu na slovo koordinátorky a z dohledu vnější čtenářky; žádný bod není věta RemoteFoxe. Vlastní registrace `registration_addition.json` (sha256 `2e897ba1…`), první registrace a její soubory zůstaly beze změny. Kód: `spoj_more.py`, `spoj_more_run.py`, ukázka `spoj_more_show.py`; popisy `anchor_lags.py`, `anchor_places.py`, `ring_entropy_quarter.py`.
+Přidáno po prvním běhu podle doplněného zadání a z dohledu vnější čtenářky; žádný bod není věta RemoteFoxe. Vlastní registrace `registration_addition.json` (sha256 `2e897ba1…`), první registrace a její soubory zůstaly beze změny. Kód: `spoj_more.py`, `spoj_more_run.py`, ukázka `spoj_more_show.py`; popisy `anchor_lags.py`, `anchor_places.py`, `ring_entropy_quarter.py`.
 
 **Výsledek dodatku:** ne. Čte 0 z 94 pohledů (188 buněk); C i E nad všemi losy všech nul v žádné buňce, C samo v žádné, E samo ve dvou. Planty týchž os čtečky vrací z 0,77 až 1,00 písmen.
 
@@ -248,7 +248,7 @@ Sedmnáct rovnoměrně obsazených míst by dalo 4,09 bitu; kotva jich nese 2,3 
 
 ### Stejná kotva ob slovo (popis, bez verdiktu)
 
-`anchor_lags_run.txt`. Dvojice slov řádku vzdálených o 1, 2, 3; nuly po 500 losech: `inner` (vnitřní slova řádku v novém pořadí), `column` (slovo zůstane na svém pořadí v řádku a jde do jiného řádku stránky), `class` (slova řádku si mění místa jen uvnitř své třídy: kmen začíná vysokým znakem / `ch`, `sh` / jinak).
+`anchor_lags_run.txt` (z výpisu bylo odstraněno varování interpretu s místní cestou, čísla jsou beze změny). Dvojice slov řádku vzdálených o 1, 2, 3; nuly po 500 losech: `inner` (vnitřní slova řádku v novém pořadí), `column` (slovo zůstane na svém pořadí v řádku a jde do jiného řádku stránky), `class` (slova řádku si mění místa jen uvnitř své třídy: kmen začíná vysokým znakem / `ch`, `sh` / jinak).
 
 | kotva `tall` | text | `inner` | z | `column` | z | `class` | z |
 |---|---|---|---|---|---|---|---|
