@@ -1,0 +1,55 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 2 12 pages: 4481 words, 2072 on the held-out pages
+  U canon: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'units_per_word': 3.968, 'two_to_four': 0.632, 'unit_classes': 85, 'unit_bits': 4.441}
+  U slots: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'units_per_word': 1.955, 'two_to_four': 0.72, 'unit_classes': 702, 'unit_bits': 5.932}
+  U fewest: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'units_per_word': 2.264, 'two_to_four': 0.848, 'unit_classes': 285, 'unit_bits': 6.142}
+  U greedy: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'units_per_word': 2.264, 'two_to_four': 0.848, 'unit_classes': 277, 'unit_bits': 5.995}
+  U pairs: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'units_per_word': 2.202, 'two_to_four': 0.8, 'unit_classes': 430, 'unit_bits': 5.956}
+  K tall: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'bare': 0.183, 'top_anchor': 0.2879, 'anchor_bits': 3.302, 'places_used': 27}
+  K first: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'bare': 0.183, 'top_anchor': 0.2325, 'anchor_bits': 3.393, 'places_used': 27}
+  K last: {'words': 4481, 'word_classes': 1129, 'same_word': 0.0133, 'bare': 0.183, 'top_anchor': 0.26, 'anchor_bits': 3.291, 'places_used': 28}
+hand 3 12 pages: 5589 words, 2817 on the held-out pages
+  U canon: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'units_per_word': 4.012, 'two_to_four': 0.544, 'unit_classes': 93, 'unit_bits': 4.6}
+  U slots: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'units_per_word': 1.92, 'two_to_four': 0.678, 'unit_classes': 1258, 'unit_bits': 6.62}
+  U fewest: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'units_per_word': 2.285, 'two_to_four': 0.843, 'unit_classes': 379, 'unit_bits': 6.656}
+  U greedy: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'units_per_word': 2.285, 'two_to_four': 0.843, 'unit_classes': 356, 'unit_bits': 6.57}
+  U pairs: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'units_per_word': 2.263, 'two_to_four': 0.802, 'unit_classes': 585, 'unit_bits': 6.489}
+  K tall: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'bare': 0.1714, 'top_anchor': 0.3038, 'anchor_bits': 3.348, 'places_used': 29}
+  K first: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'bare': 0.1714, 'top_anchor': 0.2383, 'anchor_bits': 3.484, 'places_used': 29}
+  K last: {'words': 5589, 'word_classes': 1925, 'same_word': 0.0105, 'bare': 0.1714, 'top_anchor': 0.2407, 'anchor_bits': 3.562, 'places_used': 29}
+hand 2 6 pages: 2345 words, 1045 on the held-out pages
+  U canon: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'units_per_word': 3.998, 'two_to_four': 0.617, 'unit_classes': 79, 'unit_bits': 4.392}
+  U slots: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'units_per_word': 1.954, 'two_to_four': 0.729, 'unit_classes': 460, 'unit_bits': 5.81}
+  U fewest: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'units_per_word': 2.29, 'two_to_four': 0.861, 'unit_classes': 241, 'unit_bits': 6.04}
+  U greedy: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'units_per_word': 2.29, 'two_to_four': 0.861, 'unit_classes': 232, 'unit_bits': 5.896}
+  U pairs: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'units_per_word': 2.218, 'two_to_four': 0.798, 'unit_classes': 329, 'unit_bits': 5.823}
+  K tall: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'bare': 0.2102, 'top_anchor': 0.2695, 'anchor_bits': 3.374, 'places_used': 26}
+  K first: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'bare': 0.2102, 'top_anchor': 0.2269, 'anchor_bits': 3.446, 'places_used': 26}
+  K last: {'words': 2345, 'word_classes': 715, 'same_word': 0.0163, 'bare': 0.2102, 'top_anchor': 0.2435, 'anchor_bits': 3.34, 'places_used': 27}
+hand 3 6 pages: 2689 words, 1330 on the held-out pages
+  U canon: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'units_per_word': 3.996, 'two_to_four': 0.547, 'unit_classes': 88, 'unit_bits': 4.628}
+  U slots: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'units_per_word': 1.897, 'two_to_four': 0.665, 'unit_classes': 792, 'unit_bits': 6.61}
+  U fewest: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'units_per_word': 2.278, 'two_to_four': 0.837, 'unit_classes': 321, 'unit_bits': 6.707}
+  U greedy: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'units_per_word': 2.278, 'two_to_four': 0.837, 'unit_classes': 301, 'unit_bits': 6.605}
+  U pairs: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'units_per_word': 2.246, 'two_to_four': 0.793, 'unit_classes': 463, 'unit_bits': 6.504}
+  K tall: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'bare': 0.1781, 'top_anchor': 0.2562, 'anchor_bits': 3.435, 'places_used': 27}
+  K first: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'bare': 0.1781, 'top_anchor': 0.2012, 'anchor_bits': 3.532, 'places_used': 27}
+  K last: {'words': 2689, 'word_classes': 1170, 'same_word': 0.0099, 'bare': 0.1781, 'top_anchor': 0.199, 'anchor_bits': 3.634, 'places_used': 27}
+f57r+f88v>f66r 3 pages: 507 words, 289 on the held-out pages
+  U canon: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 4.28, 'two_to_four': 0.515, 'unit_classes': 66, 'unit_bits': 4.475}
+  U slots: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 1.86, 'two_to_four': 0.688, 'unit_classes': 267, 'unit_bits': 6.375}
+  U fewest: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.391, 'two_to_four': 0.895, 'unit_classes': 198, 'unit_bits': 6.49}
+  U greedy: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.391, 'two_to_four': 0.895, 'unit_classes': 190, 'unit_bits': 6.432}
+  U pairs: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.385, 'two_to_four': 0.852, 'unit_classes': 220, 'unit_bits': 6.225}
+  K tall: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.2959, 'anchor_bits': 3.257, 'places_used': 21}
+  K first: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.2189, 'anchor_bits': 3.338, 'places_used': 21}
+  K last: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.1972, 'anchor_bits': 3.361, 'places_used': 22}
+f66r>f57r+f88v 3 pages: 507 words, 218 on the held-out pages
+  U canon: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 4.28, 'two_to_four': 0.515, 'unit_classes': 66, 'unit_bits': 4.475}
+  U slots: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 1.86, 'two_to_four': 0.688, 'unit_classes': 267, 'unit_bits': 6.375}
+  U fewest: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.391, 'two_to_four': 0.895, 'unit_classes': 198, 'unit_bits': 6.49}
+  U greedy: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.391, 'two_to_four': 0.895, 'unit_classes': 190, 'unit_bits': 6.432}
+  U pairs: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'units_per_word': 2.385, 'two_to_four': 0.852, 'unit_classes': 220, 'unit_bits': 6.225}
+  K tall: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.2959, 'anchor_bits': 3.257, 'places_used': 21}
+  K first: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.2189, 'anchor_bits': 3.338, 'places_used': 21}
+  K last: {'words': 507, 'word_classes': 357, 'same_word': 0.0067, 'bare': 0.1302, 'top_anchor': 0.1972, 'anchor_bits': 3.361, 'places_used': 22}
