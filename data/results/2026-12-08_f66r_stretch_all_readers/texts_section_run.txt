@@ -1,0 +1,3 @@
+section        | sum near anchor first bare common | sign_place by paragraph | latin | manuscript                 seed 1 | here C -4.5273 E 0.3867 | file C -4.5273 E 0.3867 | same
+section        | sum near anchor first bare common | sign_place by paragraph | latin | manuscript                 seed 2 | here C -4.6215 E 0.3477 | file C -4.6215 E 0.3477 | same
+text rows the same here and in the file: 2; other: 0

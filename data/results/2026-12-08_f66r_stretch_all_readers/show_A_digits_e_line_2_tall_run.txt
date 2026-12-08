@@ -1,0 +1,165 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox)
+
+cell: f57r+f88v>f66r 3 pages | A digits_e line streams 2 keys shared rule tall | latin | manuscript
+held out: f66r; C -3.971 E 0.419; the plant of the cell C -3.495 E 0.749
+the solver's letter for each letter of the reader: a>n b>r c>d d>s e>c f>h g>p i>e l>a m>l n>o o>i p>i r>b s>t t>u u>m
+what the solver writes from the held-out page (first 240 letters): ?nd?netpehomor?irespiu?uenuomultembuaniu?tutibutpuerera?teiume?maudieueo?uitsiusmaliciictiareedmidinisucieinimutinrerbouob?iot / stut?emaoaeum??imuntppim?eaenitm?m?etiaiebre?ueseatiniaiami??encubsercasmanuasiuertoee?itpertibus?aasemd
+the same from the plant: ancianeccelimancianecncantaciunescarmennecbeneson?ntece?uiusmo?isecundumoacioneni?ideirestumenpilos?picecuasaristotilesintellesiga / urmatemadiciamatesimediaproductac?etiamperaspiruciunemscribiturecmatesisestooctrinul??ineueldisciplinasicut
+
+== f66r.50 (HELD OUT) | block rary begins
+f66r.50
+  word        edit        place  takes                                   key  solver  null
+  pdaiin      -/0/aiin        9  run of 4 stream 1, 9 + shift 5 -> 14    f    h       u
+  oteedy      o/2/dy         11  run of 1 stream 2, 11 + shift 11 -> 5   d    s       s
+  opchedy     o/1/dy          9                                                        
+  chap        -/0/-           9  run of 1 stream 2, 9 + shift 1 -> 10    s    t       u
+  chefchy     -/1/y           9                                                        
+  shddy       -/0/dy          3  run of 1 stream 2, 3 + shift 1 -> 4     t    u       t
+  ypches      y/1/-           9                                                        
+  cholpchd    -/0/-           9  run of 1 stream 2, 9 + shift 1 -> 10    s    t       u
+  okedals     o/1/-           7  run of 1 stream 1, 7 + shift 0 -> 7     a    n       a
+  key:    fdstsa
+  solver: hstutn
+  null:   usutua
+  plant words:  qokeody shedy otchdy shor cheeo qotody tcheo chotam oteody
+  plant key:    aunrcmi
+  plant solver: aunrcmi
+
+== f66r.51 (HELD OUT)
+f66r.51
+  word        edit        place  takes                                   key  solver  null
+  sair        -/0/-          12  run of 1 stream 1, 12 + shift 1 -> 13   c    d       s
+  shekey      -/2/y           7  run of 4 stream 2, 7 + shift 2 -> 9     r    b       d
+  qokeedar    qo/2/-          7  run of 4 stream 1, 7 + shift 1 -> 8     u    m       r
+  okal        o/0/-           7                                                        
+  okedy       o/1/dy          7                                                        
+  qokeedy     qo/2/dy         7                                                        
+  qokal       qo/0/-          7                                                        
+  okedy       o/1/dy          7                                                        
+  qokshd      qo/0/-          7                                                        
+  key:    cru
+  solver: dbm
+  null:   sdr
+  plant words:  qokeo kchey ltsholy oteody dor dain ysheeod ydaiin pchof
+  plant key:    aanteecmc
+  plant solver: aanteecmc
+
+== f66r.52 (HELD OUT) | block sals begins
+f66r.52
+  word        edit        place  takes                                   key  solver  null
+  ykshedy     y/1/dy          7  run of 1 stream 1, 7 + shift 0 -> 7     a    n       a
+  chady       -/0/dy         15  run of 1 stream 2, 15 + shift 1 -> 16   i    e       r
+  cthdy       -/0/dy         15  run of 1 stream 1, 15 + shift 1 -> 16   i    e       r
+  qokees      qo/2/-          7  run of 2 stream 2, 7 + shift 1 -> 8     u    m       o
+  cheeo       -/2/-          16  run of 1 stream 1, 16 + shift 11 -> 10  s    t       a
+  okchody     o/0/dy          7                                                        
+  chekeey     -/3/y           7  run of 1 stream 1, 7 + shift 16 -> 6    g    p       s
+  chedy       -/1/dy         15  run of 1 stream 2, 15 + shift 0 -> 15   l    a       i
+  chckhy      -/0/y          15  run of 1 stream 1, 15 + shift 1 -> 16   i    e       r
+  key:    aiiusgli
+  solver: neemtpae
+  null:   arroasir
+  plant words:  daiis sqokeodaiin sh sheor cheody checkhy y cheos qokeody
+  plant key:    ealdima
+  plant solver: ealdima
+
+== f66r.53 (HELD OUT)
+f66r.53
+  word        edit        place  takes                                   key  solver  null
+  shdy        -/0/dy         15  run of 2 stream 1, 15 + shift 16 -> 14  f    h       a
+  qotedy      qo/1/dy        11  run of 1 stream 2, 11 + shift 0 -> 11   n    o       m
+  chdy        -/0/dy         15                                                        
+  chedy       -/1/dy         15  run of 1 stream 2, 15 + shift 0 -> 15   l    a       i
+  qotedal     qo/1/-         11  run of 1 stream 1, 11 + shift 0 -> 11   n    o       m
+  chcpheor    -/1/-          16  run of 1 stream 2, 16 + shift 0 -> 16   i    e       u
+  ykady       y/0/dy          7  run of 1 stream 1, 7 + shift 1 -> 8     u    m       c
+  dar         -/0/-           3  run of 1 stream 2, 3 + shift 1 -> 4     t    u       t
+  qotey       qo/1/y         11  run of 1 stream 1, 11 + shift 0 -> 11   n    o       m
+  kolar       -/0/-           7  run of 1 stream 2, 7 + shift 1 -> 8     u    m       c
+  key:    fnlniutnu
+  solver: hoaoemuom
+  null:   amimuctmc
+  plant words:  toairchy cheor cheeodam dcheol otchedy chor tolchedy qockhol cheky sqokeodaiin
+  plant key:    nicciiaa
+  plant solver: nicciiaa
+
+== f66r.54 (HELD OUT) | block qor begins
+f66r.54
+  word        edit        place  takes                                   key  solver  null
+  qokeeody    qo/2/dy         7  run of 4 stream 1, 7 + shift 13 -> 3    b    r       g
+  qokeody     qo/1/dy         7  run of 4 stream 2, 7 + shift 10 -> 17   m    l       m
+  qokeody     qo/1/dy         7                                                        
+  qokar       qo/0/-          7                                                        
+  sheky       -/1/y           7                                                        
+  qokeeody    qo/2/dy         7                                                        
+  okedy       o/1/dy          7                                                        
+  kodary      -/0/y           7                                                        
+  key:    bm
+  solver: rl
+  null:   gm
+  plant words:  toairchy opchey daraly qocheky chees chety rotaiin dar
+  plant key:    nmeactne
+  plant solver: nmeactne
+
+== f66r.55 (HELD OUT)
+f66r.55
+  word        edit        place  takes                                   key  solver  null
+  ykeeody     y/2/dy          7  run of 3 stream 1, 7 + shift 6 -> 13    c    d       p
+  choekeey    -/3/y           7  run of 3 stream 2, 7 + shift 8 -> 15    l    a       t
+  okeody      o/1/dy          7                                                        
+  chekeody    -/2/dy          7                                                        
+  qokeey      qo/2/y          7                                                        
+  dyky        -/0/y           7                                                        
+  chctho      -/0/-           1  run of 1 stream 1, 1 + shift 1 -> 2     o    i       e
+  rotaiin     -/0/aiin       11  run of 1 stream 2, 11 + shift 1 -> 12   p    i       d
+  key:    clop
+  solver: daii
+  null:   pted
+  plant words:  ysheeod chokar okeody eodam qotody shdy okeeody dam
+  plant key:    csainmte
+  plant solver: csainmte
+
+== f66r.56 (HELD OUT)
+f66r.56
+  word        edit        place  takes                                   key  solver  null
+  dsheol      -/1/-           3  run of 1 stream 1, 3 + shift 0 -> 3     b    r       f
+  okaiin      o/0/aiin        7  run of 1 stream 2, 7 + shift 1 -> 8     u    m       c
+  sheodaiin   -/1/aiin       16  run of 1 stream 1, 16 + shift 0 -> 16   i    e       u
+  key:    bui
+  solver: rme
+  null:   fcu
+  plant words:  okeody saldy chap
+  plant key:    adc
+  plant solver: adc
+
+== f57r.5 (a learning page: read with the key searched on it)
+f57r.5
+  word        edit        place  takes                                   key  solver  null
+  qokcho      qo/0/-          7  run of 1 stream 1, 7 + shift 1 -> 8     u    m       c
+  daiin       -/0/aiin        3  run of 1 stream 2, 3 + shift 1 -> 4     t    u       t
+  cheeodam    -/2/-          16  run of 1 stream 1, 16 + shift 11 -> 10  s    t       a
+  key:    uts
+  solver: mut
+  null:   cta
+  plant words:  oraiin daiin chetey
+  plant key:    reu
+  plant solver: reu
+
+== f57r.6 (a learning page: read with the key searched on it) | second paragraph begins
+f57r.6
+  word        edit        place  takes                                   key  solver  null
+  tcheodal    -/1/-          11  run of 1 stream 1, 11 + shift 0 -> 11   n    o       m
+  okam        o/0/-           7  run of 2 stream 2, 7 + shift 16 -> 6    g    p       u
+  chckhey     -/1/y          15  run of 1 stream 1, 15 + shift 0 -> 15   l    a       i
+  okchdy      o/0/dy          7                                                        
+  doctho      -/0/-           3  run of 2 stream 1, 3 + shift 16 -> 2    o    i       o
+  opchey      o/1/y           9  run of 1 stream 2, 9 + shift 0 -> 9     r    b       l
+  dy          -/0/y           3                                                        
+  kedaiin     -/1/aiin        7  run of 1 stream 2, 7 + shift 0 -> 7     a    n       a
+  oforam      o/0/-           9  run of 1 stream 1, 9 + shift 1 -> 10    s    t       u
+  key:    ngloras
+  solver: opaibnt
+  null:   muiolau
+  plant words:  y chekchy ykeeody ykesho okeody otchedy qokeey tolchedy eodam
+  plant key:    mrfii
+  plant solver: mruii

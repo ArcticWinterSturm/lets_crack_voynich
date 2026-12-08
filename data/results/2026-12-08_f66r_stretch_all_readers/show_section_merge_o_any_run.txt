@@ -1,0 +1,156 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox)
+
+cell: f57r+f88v>f66r merge 3 pages | sum near anchor tall bare common | o_regime any by paragraph | latin | manuscript
+held out: f66r; C -4.520 E 0.428; the plant of the cell C -3.290 E 0.779
+the setting of every section (its sign word : its table): poeeockhey:1 tcheodal:0 rary:0 sals:0 qor:1 dary:1 ykeol:0 saly:0 salf:0 fary:1 qotesy:1 ykaly:1 doly:1 saiin:1 qokal:1 qolsa:0 raral:0 teodal:1 kosholdy:1 toairchy:1
+what the solver writes from the held-out page (first 240 letters): citctuscimsesessesennemt?annrnacaterssttiustesetiieasdiosnitisninineeiusnioieneacasaeualermamteseuelaseuset?snmecciisaeuc?aueaillaaliae?nioidaanaimotaitsiaantannnnannnintsiaeiniaseoeaeooaendoeaanatneiisoamueemacciamduoniamcruinctomiamursodn
+the same from the plant: es??antec?tui?smodisecundumraci?nenifideirestamenpilosopicecuacaristotilesistellesitabent?eritatempil?s?pieu?detranslat?resarist?tilisnescientesperfebtepotestatemcciesciarumnecscientessufficienterlinguamgrecamnecuocabulalatinascienciarumpro
+
+== f66r.50 (HELD OUT) | block rary begins | section 2, sign word rary, setting 0
+    stem+adjustment                       key  solver  null
+    pdain+-/e-/aiin                       g    c       a
+    ty+o/e2/eedy                          c    i       n
+    pchy+o/e1/edy                         u    t       n
+    chap+-/e-/-                           g    c       e
+    chepchy+-/e1/y                        u    t       a
+    shdy+-/e-/dy                          n    u       p
+    pches+y/e1/-                          o    s       a
+    cholpchd+-/e-/-                       g    c       f
+    kedals+o/e1/-                         t    i       s
+  key:    gcugunogt
+  solver: citctusci
+  null:   anneapafs
+  plant words:  chy ty dain keor dain chkeor qockhol chy ty
+  plant key:    es..antec
+  plant solver: es..antec
+
+== f66r.51 (HELD OUT) | section 2, sign word rary, setting 0
+    stem+adjustment                       key  solver  null
+    sair+-/e-/-                           m    m       e
+    sheky+-/e2/ey                         o    s       m
+    kedar+qo/e2/-                         l    e       n
+    kal+o/e-/-                            o    s       s
+    ky+o/e1/edy                           l    e       a
+    ky+qo/e2/eedy                         o    s       a
+    kal+qo/e-/-                           o    s       s
+    ky+o/e1/edy                           l    e       n
+    kshd+qo/e-/-                          o    s       s
+  key:    mololoolo
+  solver: msesesses
+  null:   emnsaasns
+  plant words:  ydain ol ky sheodal kedain cheky kcho dairoy choy
+  plant key:    .tui.smof
+  plant solver: .tui.smod
+
+== f66r.52 (HELD OUT) | block sals begins | section 3, sign word sals, setting 0
+    stem+adjustment                       key  solver  null
+    kshy+y/e1/edy                         l    e       a
+    chay+-/e-/dy                          i    n       c
+    cthy+-/e-/dy                          i    n       u
+    kes+qo/e2/-                           l    e       d
+    cheo+-/e2/-                           r    m       m
+    kchoy+o/e-/dy                         u    t       i
+    cheky+-/e3/eey                        .    .       .
+    chy+-/e1/edy                          a    a       u
+    chckhy+-/e-/y                         i    n       u
+  key:    liilru.ai
+  solver: ennemt.an
+  null:   acudmi.uu
+  plant words:  chcpheor kodary chy tchy kes lkarol octhoy kol kol
+  plant key:    isecunfum
+  plant solver: isecundum
+
+== f66r.53 (HELD OUT) | section 3, sign word sals, setting 0
+    stem+adjustment                       key  solver  null
+    shy+-/e-/dy                           i    n       u
+    ty+qo/e1/edy                          p    r       c
+    chy+-/e-/dy                           i    n       o
+    chy+-/e1/edy                          a    a       c
+    tedal+qo/e1/-                         g    c       d
+    chcpheor+-/e1/-                       a    a       u
+    kay+y/e-/dy                           u    t       i
+    dar+-/e-/-                            e    e       r
+    ty+qo/e1/ey                           p    r       r
+    kolar+-/e-/-                          o    s       m
+  key:    ipiagauepo
+  solver: nrnacaters
+  null:   ucocduirrm
+  plant words:  daly lchy tal ckhy dain cheokam chy shekol ches sorshy
+  plant key:    raci.nenib
+  plant solver: raci.nenif
+
+== f66r.54 (HELD OUT) | block qor begins | section 4, sign word qor, setting 1
+    stem+adjustment                       key  solver  null
+    ky+qo/e2/eedy                         o    s       c
+    ky+qo/e1/edy                          u    t       a
+    ky+qo/e1/edy                          u    t       s
+    kar+qo/e-/-                           t    i       a
+    sheky+-/e1/y                          n    u       a
+    ky+qo/e2/eedy                         o    s       c
+    ky+o/e1/edy                           u    t       a
+    kodary+-/e-/y                         e    e       n
+  key:    ouutnoue
+  solver: sttiuste
+  null:   casaacan
+  plant words:  chay sheodain sairal shy chockhy sair ky ckhy
+  plant key:    ifeirest
+  plant solver: ideirest
+
+== f66r.55 (HELD OUT) | section 4, sign word qor, setting 1
+    stem+adjustment                       key  solver  null
+    ky+y/e2/eedy                          o    s       a
+    choeky+-/e3/eey                       e    e       c
+    ky+o/e1/edy                           u    t       n
+    cheky+-/e2/edy                        t    i       a
+    ky+qo/e2/eey                          t    i       n
+    dyky+-/e-/y                           e    e       b
+    chctho+-/e-/-                         a    a       n
+    rotain+-/e-/aiin                      o    s       c
+  key:    oeutteao
+  solver: setiieas
+  null:   acnanbnc
+  plant words:  ol lchy sair keo ty shy lpches odain
+  plant key:    amenpilo
+  plant solver: amenpilo
+
+== f66r.56 (HELD OUT) | section 4, sign word qor, setting 1
+    stem+adjustment                       key  solver  null
+    dsheol+-/e1/-                         d    d       o
+    kain+o/e-/aiin                        t    i       n
+    sheodain+-/e1/aiin                    s    o       d
+  key:    dts
+  solver: dio
+  null:   ond
+  plant words:  kosholy olchy ty
+  plant key:    sop
+  plant solver: sop
+
+== f57r.5 (a learning page: read with the key searched on it) | section 0, sign word poeeockhey, setting 1
+    stem+adjustment                       key  solver  null
+    kcho+qo/e-/-                          t    i       a
+    dain+-/e-/aiin                        i    n       o
+    cheodam+-/e2/-                        m    m       u
+  key:    tim
+  solver: inm
+  null:   aou
+  plant words:  tocphy cheockhy dal
+  plant key:    eom
+  plant solver: eom
+
+== f57r.6 (a learning page: read with the key searched on it) | second paragraph begins | section 1, sign word tcheodal, setting 0
+    stem+adjustment                       key  solver  null
+    tcheodal+-/e1/-                       g    c       a
+    kam+o/e-/-                            o    s       m
+    chckhy+-/e1/ey                        a    a       i
+    kchy+o/e-/dy                          u    t       n
+    doctho+-/e-/-                         e    e       p
+    pchy+o/e1/ey                          u    t       e
+    dy+-/e-/y                             n    u       c
+    kedain+-/e1/aiin                      t    i       o
+    poram+o/e-/-                          g    c       c
+  key:    goaueuntg
+  solver: csatetuic
+  null:   aminpecoc
+  plant words:  dal shekol tedal sheol dar chokar chy teod cheky
+  plant key:    ancianecc
+  plant solver: ancianecc

@@ -1,0 +1,166 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox)
+
+cell: f57r+f88v>f66r noe 3 pages | R ring by e rule tall | latin | manuscript
+held out: f66r; C -4.363 E 0.458; the plant of the cell C -3.186 E 0.920
+found: ring by e {'0': 4, '1': 2, '2': 1, '3': 3}, quarter 1
+the solver's letter for each letter of the reader: a>s b>b c>i d>l e>a f>f g>x i>e l>b m>n n>r o>o p>b r>m s>t t>u u>c
+what the solver writes from the held-out page (first 240 letters): eonensneuemmeumeueuiimaeiiiiciictescemuueumuemiummealcetoseueeseseseeeulsmieuisicteisatauelcaeueusscieuamse?eriseellnisaeitsucuaat?ceiu?setisatsierrnaeueliiseasssstsssisceeamesmacuiuiiitausstetisauauromtaaammiaoleiicutsiicocaeslctcrarucliss
+the same from the plant: esonantecetuiusmodisecundumracionenifideirestamenpilosopicecuasaristotilesintellesitadentueritatempilosopieundetranslatoresaristotilisnescientesperfectepotestatemscienciarumnecscientessufficienterlinguamgrecamnecuocadulalatinascienciarumpro
+
+== f66r.50 (HELD OUT) | block rary begins
+f66r.50
+  word        stem        edit        place  takes                             key  solver  null
+  pdaiin      pdain       -/0/aiin        9  ring 4 sign aiin                  i    e       e
+  oteedy      ty          o/2/dy         11  ring 1 sign ch                    o    o       d
+  opchedy     pchy        o/1/dy          9  ring 2 sign f                     m    n       i
+  chap        chap        -/0/-           9  ring 4 sign aiin                  i    e       e
+  chefchy     chpchy      -/1/y           9  ring 2 sign f                     m    n       i
+  shddy       shdy        -/0/dy          3  ring 4 sign r                     a    s       t
+  ypches      pchs        y/1/-           9  ring 2 sign f                     m    n       i
+  cholpchd    cholpchd    -/0/-           9  ring 4 sign aiin                  i    e       e
+  okedals     kdals       o/1/-           7  ring 2 sign k                     t    u       i
+  key:    iomimamit
+  solver: eonensneu
+  null:   edieitiei
+  plant words:  chekey shol ckhhhdy saiin akar s qoteody qokeeody al
+  plant key:    esonantec
+  plant solver: esonantec
+
+== f66r.51 (HELD OUT)
+f66r.51
+  word        stem        edit        place  takes                             key  solver  null
+  sair        sair        -/0/-          12  ring 4 sign e                     i    e       c
+  shekey      shky        -/2/y           7  ring 1 sign ar                    r    m       r
+  qokeedar    kdar        qo/2/-          7  ring 1 sign ar                    r    m       r
+  okal        kal         o/0/-           7  ring 4 sign aiin                  i    e       e
+  okedy       ky          o/1/dy          7  ring 2 sign k                     t    u       i
+  qokeedy     ky          qo/2/dy         7  ring 1 sign ar                    r    m       r
+  qokal       kal         qo/0/-          7  ring 4 sign aiin                  i    e       e
+  okedy       ky          o/1/dy          7  ring 2 sign k                     t    u       i
+  qokshd      kshd        qo/0/-          7  ring 4 sign aiin                  i    e       e
+  key:    irritriti
+  solver: emmeumeue
+  null:   crreireie
+  plant words:  cheocthy chdy okeody dalal okedy sshedy pchedy ckhhhdy shekeefy
+  plant key:    etuiusmod
+  plant solver: etuiusmod
+
+== f66r.52 (HELD OUT) | block sals begins
+f66r.52
+  word        stem        edit        place  takes                             key  solver  null
+  ykshedy     kshy        y/1/dy          7  ring 2 sign k                     t    u       i
+  chady       chay        -/0/dy         15  ring 4 sign y                     c    i       a
+  cthdy       cthy        -/0/dy         15  ring 4 sign y                     c    i       a
+  qokees      ks          qo/2/-          7  ring 1 sign ar                    r    m       r
+  cheeo       cho         -/2/-           1  ring 1 sign v                     e    a       u
+  okchody     kchoy       o/0/dy          7  ring 4 sign aiin                  i    e       e
+  chekeey     chky        -/3/y           7  ring 3 sign y                     c    i       a
+  chedy       chy         -/1/dy         15  ring 2 sign y                     c    i       a
+  chckhy      chckhy      -/0/y          15  ring 4 sign y                     c    i       a
+  key:    tccreiccc
+  solver: uiimaeiii
+  null:   iaarueaaa
+  plant words:  daiir ol cheos aiin ykshedy saldy choekeey okedy opchey
+  plant key:    isecundum
+  plant solver: isecundum
+
+== f66r.53 (HELD OUT)
+f66r.53
+  word        stem        edit        place  takes                             key  solver  null
+  shdy        shy         -/0/dy         15  ring 4 sign y                     c    i       a
+  qotedy      ty          qo/1/dy        11  ring 2 sign t                     u    c       o
+  chdy        chy         -/0/dy         15  ring 4 sign y                     c    i       a
+  chedy       chy         -/1/dy         15  ring 2 sign y                     c    i       a
+  qotedal     tdal        qo/1/-         11  ring 2 sign t                     u    c       o
+  chcpheor    chcphor     -/1/-           1  ring 2 sign o                     s    t       s
+  ykady       kay         y/0/dy          7  ring 4 sign aiin                  i    e       e
+  dar         dar         -/0/-           3  ring 4 sign r                     a    s       t
+  qotey       ty          qo/1/y         11  ring 2 sign t                     u    c       o
+  kolar       kolar       -/0/-           7  ring 4 sign aiin                  i    e       e
+  key:    cuccusiaui
+  solver: iciictesce
+  null:   aoaaosetoe
+  plant words:  shedy ykady al dorshedy sheedy qoteeody okeey sair chees cheal
+  plant key:    racionenif
+  plant solver: racionenif
+
+== f66r.54 (HELD OUT) | block qor begins
+f66r.54
+  word        stem        edit        place  takes                             key  solver  null
+  qokeeody    koy         qo/2/dy         7  ring 1 sign ar                    r    m       r
+  qokeody     koy         qo/1/dy         7  ring 2 sign k                     t    u       i
+  qokeody     koy         qo/1/dy         7  ring 2 sign k                     t    u       i
+  qokar       kar         qo/0/-          7  ring 4 sign aiin                  i    e       e
+  sheky       shky        -/1/y           7  ring 2 sign k                     t    u       i
+  qokeeody    koy         qo/2/dy         7  ring 1 sign ar                    r    m       r
+  okedy       ky          o/1/dy          7  ring 2 sign k                     t    u       i
+  kodary      kodary      -/0/y           7  ring 4 sign aiin                  i    e       e
+  key:    rttitrti
+  solver: muueumue
+  null:   riieirie
+  plant words:  otalor shekeefy chekey doctho shedy cheockhy ol chteody
+  plant key:    ideirest
+  plant solver: ideirest
+
+== f66r.55 (HELD OUT)
+f66r.55
+  word        stem        edit        place  takes                             key  solver  null
+  ykeeody     koy         y/2/dy          7  ring 1 sign ar                    r    m       r
+  choekeey    choky       -/3/y           7  ring 3 sign y                     c    i       a
+  okeody      koy         o/1/dy          7  ring 2 sign k                     t    u       i
+  chekeody    chkoy       -/2/dy          7  ring 1 sign ar                    r    m       r
+  qokeey      ky          qo/2/y          7  ring 1 sign ar                    r    m       r
+  dyky        dyky        -/0/y           7  ring 4 sign aiin                  i    e       e
+  chctho      chctho      -/0/-           1  ring 4 sign v                     e    a       u
+  rotaiin     rotain      -/0/aiin       11  ring 4 sign @170;                 d    l       n
+  key:    rctrried
+  solver: miummeal
+  null:   rairreun
+  plant words:  kody cheop sheody sar sheep axor lsheody sheedy
+  plant key:    amenpilo
+  plant solver: amenpilo
+
+== f66r.56 (HELD OUT)
+f66r.56
+  word        stem        edit        place  takes                             key  solver  null
+  dsheol      dshol       -/1/-           3  ring 2 sign d                     u    c       e
+  okaiin      kain        o/0/aiin        7  ring 4 sign aiin                  i    e       e
+  sheodaiin   shodain     -/1/aiin        1  ring 2 sign o                     s    t       s
+  key:    uis
+  solver: cet
+  null:   ees
+  plant words:  lchdy sheedy lpchees
+  plant key:    sop
+  plant solver: sop
+
+== f57r.5 (a learning page: read with the key searched on it)
+f57r.5
+  word        stem        edit        place  takes                             key  solver  null
+  qokcho      kcho        qo/0/-          7  ring 4 sign aiin                  i    e       e
+  daiin       dain        -/0/aiin        3  ring 4 sign r                     a    s       t
+  cheeodam    chodam      -/2/-           1  ring 1 sign v                     e    a       u
+  key:    iae
+  solver: esa
+  null:   etu
+  plant words:  qocthedy sheedy psheody
+  plant key:    eom
+  plant solver: eom
+
+== f57r.6 (a learning page: read with the key searched on it) | second paragraph begins
+f57r.6
+  word        stem        edit        place  takes                             key  solver  null
+  tcheodal    tchodal     -/1/-          11  ring 2 sign t                     u    c       o
+  okam        kam         o/0/-           7  ring 4 sign aiin                  i    e       e
+  chckhey     chckhy      -/1/y          15  ring 2 sign y                     c    i       a
+  okchdy      kchy        o/0/dy          7  ring 4 sign aiin                  i    e       e
+  doctho      doctho      -/0/-           3  ring 4 sign r                     a    s       t
+  opchey      pchy        o/1/y           9  ring 2 sign f                     m    n       i
+  dy          dy          -/0/y           3  ring 4 sign r                     a    s       t
+  kedaiin     kdain       -/1/aiin        7  ring 2 sign k                     t    u       i
+  oforam      poram       o/0/-           9  ring 4 sign aiin                  i    e       e
+  key:    uiciamati
+  solver: ceiesnsue
+  null:   oeaetitie
+  plant words:  ykchdy cheotey ar daiin chky oteeody ysheod aiin air
+  plant key:    ancianecc
+  plant solver: ancianecc

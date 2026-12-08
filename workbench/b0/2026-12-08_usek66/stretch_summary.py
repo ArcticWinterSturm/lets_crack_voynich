@@ -6,7 +6,7 @@ and the seconds the stored rows took. Nothing is computed here but counts and ra
 Question  none of its own.
 Measure   counts of cells by state (stretch_gate.state_of); for plants not back the share where the found key
           scores under the planted one (search) or not (limit); ranges of C, E, letters back; for the manuscript
-          per cell the draws of `line` under its C and E and the range of the draws.
+          per cell the draws of its first null (`line`; `stem` for grouped) under its C and E and their range.
 Null      as stretch_gate.py.
 Control   as stretch_gate.py.
 Merged    what each reader merges.
@@ -43,7 +43,7 @@ def main() -> None:
     for split in units.SPLITS:
         unit = units.unit_of(split)
         print(
-            f"== {unit}: the manuscript, cell by cell (C, E; draws of `line` of 20 under them; the range of the draws)"
+            f"== {unit}: the manuscript, cell by cell (C, E; draws of the first null of 20 under them; the range of the draws)"
         )
         for name in families.FAMILIES:
             judged_manuscript(name, unit, plants, manuscript)
@@ -104,7 +104,8 @@ def judged_manuscript(name: str, unit: str, plants: dict, manuscript: dict) -> N
         real = family.manuscript(plant).name
         words = []
         for seed in gate.SEEDS:
-            text, line = manuscript.get((name, real, seed, "text")), manuscript.get((name, real, seed, "line"))
+            first = family.nulls(plant)[0]
+            text, line = manuscript.get((name, real, seed, "text")), manuscript.get((name, real, seed, first))
             if text is None or line is None:
                 words.append(f"seed {seed}: not run")
                 continue
@@ -112,7 +113,7 @@ def judged_manuscript(name: str, unit: str, plants: dict, manuscript: dict) -> N
             planted = plants[name, cell, seed, "text"]
             words.append(
                 f"seed {seed}: C {text['c']:.3f} E {text['e']:.3f} over {over[0]}/{over[1]}"
-                f" (line C {min(line['c']):.2f} to {max(line['c']):.2f}, E {min(line['e']):.2f} to {max(line['e']):.2f};"
+                f" ({first} C {min(line['c']):.2f} to {max(line['c']):.2f}, E {min(line['e']):.2f} to {max(line['e']):.2f};"
                 f" plant C {planted['c']:.2f} E {planted['e']:.2f})"
             )
         print(f"{name:<15}| {gate.shown_name(real):<82} {' | '.join(words)}")

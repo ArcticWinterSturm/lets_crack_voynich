@@ -1,0 +1,106 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox)
+
+cell: gate | f57r+f88v>f66r 3 pages | k2s4 paragraph | manuscript (the plant: gate | f57r+f88v>f66r 3 pages | k2s4 paragraph | plant edits errors 0.0 seed 1)
+view: k2s4 (product of 2 x 2): e: 0 | 1 2 3; ending: - aiin ain | dy y; groups of 2 words, phase 0, reset by paragraph
+held out: f66r; C -4.289 E 0.472; the plant of the cell C -3.417 E 0.681
+what the solver writes from the held-out page (first 240 letters): atuoorattuprseurraasasessueeteuiicerauuabairuprtuatttuiiiiniarroenaturuttetaesiiiauceeaersespauosiusstasroerrissuibriseinsectoueeinsoetsetsapiss
+the same from the plant: onessecimonsianesinsantasionersopmenneseneronontesetuiurmodiresundumposioneniideipertamendicorodisesuorapirtoticerintecceritaentuepitotemdicorod
+
+== f66r.50 (HELD OUT) | block rary begins
+  words:   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  edits:   -/0/aiin o/2/dy o/1/dy -/0/- -/1/y -/0/dy y/1/- -/0/- o/1/-
+  digits:  0 3 3 0 3 1 2 0 2
+  key:    cdass
+  solver: atuoo
+  null:   recr
+  plant edits:  -/1/- qo/0/y o/1/y -/0/y -/0/- -/1/dy -/0/- qo/1/- -/0/-
+  plant key:    anecc
+  plant solver: oness
+
+== f66r.51 (HELD OUT)
+  words:   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  edits:   -/0/- -/2/y qo/2/- o/0/- o/1/dy qo/2/dy qo/0/- o/1/dy qo/0/-
+  digits:  0 3 2 0 3 3 0 3 0
+  key:    ecdd
+  solver: ratt
+  null:   sdaia
+  plant edits:  y/1/ain -/0/aiin -/1/dy -/0/dy -/0/- o/1/dy -/2/dy -/0/- -/0/y
+  plant key:    epim
+  plant solver: ecim
+
+== f66r.52 (HELD OUT) | block sals begins
+  words:   ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  edits:   y/1/dy -/0/dy -/0/dy qo/2/- -/2/- o/0/dy -/3/y -/1/dy -/0/y
+  digits:  3 1 1 2 2 1 3 3 1
+  key:    aleio
+  solver: uprse
+  null:   d.d.
+  plant edits:  -/1/- -/0/dy -/1/dy o/0/dy -/0/- qo/1/- -/1/y -/2/dy -/1/-
+  plant key:    ancio
+  plant solver: onsia
+
+== f66r.53 (HELD OUT)
+  words:   shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+  edits:   -/0/dy qo/1/dy -/0/dy -/1/dy qo/1/- -/1/- y/0/dy -/0/- qo/1/y -/0/-
+  digits:  1 3 1 3 2 2 1 0 3 0
+  key:    aeecc
+  solver: urraa
+  null:   nioce
+  plant edits:  -/2/dy qo/1/dy -/0/dy -/0/aiin -/2/y -/0/- -/1/aiin -/2/dy -/1/dy qo/2/dy
+  plant key:    necin
+  plant solver: nesin
+
+== f66r.54 (HELD OUT) | block qor begins
+  words:   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  edits:   qo/2/dy qo/1/dy qo/1/dy qo/0/- -/1/y qo/2/dy o/1/dy -/0/y
+  digits:  3 3 3 0 3 3 3 1
+  key:    icit
+  solver: sase
+  null:   iiar
+  plant edits:  -/0/y qo/0/- -/1/- y/2/- -/2/y qo/2/dy o/0/y -/0/-
+  plant key:    cont
+  plant solver: sant
+
+== f66r.55 (HELD OUT)
+  words:   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  edits:   y/2/dy -/3/y o/1/dy -/2/dy qo/2/y -/0/y -/0/- -/0/aiin
+  digits:  3 3 3 3 3 1 0 0
+  key:    iino
+  solver: ssue
+  null:   raie
+  plant edits:  -/0/- -/2/aiin o/1/dy -/0/- -/1/- -/1/dy -/1/y -/1/-
+  plant key:    ocia
+  plant solver: asio
+
+== f66r.56 (HELD OUT)
+  words:   dsheol okaiin sheodaiin
+  edits:   -/1/- o/0/aiin -/1/aiin
+  digits:  2 0 2
+  key:    o
+  solver: e
+  null:   u
+  plant edits:  -/0/- -/3/y -/0/y
+  plant key:    n
+  plant solver: n
+
+== f57r.5 (a learning page: read with the key searched on it)
+  words:   qokcho daiin cheeodam
+  edits:   qo/0/- -/0/aiin -/2/-
+  digits:  0 0 2
+  key:    u
+  solver: i
+  null:   t
+  plant edits:  o/0/dy -/1/dy -/2/-
+  plant key:    r
+  plant solver: p
+
+== f57r.6 (a learning page: read with the key searched on it) | second paragraph begins
+  words:   tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+  edits:   -/1/- o/0/- -/1/y o/0/dy -/0/- o/1/y -/0/y -/1/aiin o/0/-
+  digits:  2 0 3 1 0 3 1 2 0
+  key:    saclu
+  solver: ouapi
+  null:   cleu
+  plant edits:  -/3/dy o/0/- -/0/- y/0/dy -/0/dy -/2/- qo/2/dy -/1/dy -/0/y
+  plant key:    umlip
+  plant solver: umdic

@@ -9,3 +9,7 @@ them on the manuscript. Prediction of the builder: no registered cell reads.
 
 2026-12-08T21:00:39+00:00 written after the registration of section (learn f57r + f88v, read f66r), before its run on the
 manuscript. Prediction of the builder: the registered cell does not read.
+
+2026-12-08T21:42:07+00:00 written after the registration of R-noe (learn f57r + f88v, read f66r), before its run on the
+manuscript. Prediction of the builder: no registered cell reads; the axes ring by e with the anchor last will
+again stand high in C against line (18 to 20 of 20) and not in E.

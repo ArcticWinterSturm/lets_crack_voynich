@@ -1,0 +1,1211 @@
+unit f57r+f88v>f66r; search direct (pair: its own), seeds (1, 2); rule: C and E above all 20 draws of every null of the axis, under both seeds of the search
+per cell and seed: letters back, C, E, held-out and learning letters, key score found / planted; where under 0.9 of the letters came back: search = found under planted by more than 0.02, limit = not so; per null the draws under C / E
+
+C              | C ring by prefix rule tall | latin | plant errors 0.0 seed 1                                         under line
+          seed 1: back 0.99 | C -3.765 E 0.420 held 286 learned 218 | key -7.760 planted -7.800 | line 20/8 | READ False
+          seed 2: back 0.62 | C -3.997 E 0.471 held 289 learned 218 | key -7.833 planted -7.800 (search)
+C              | C ring by prefix rule first | latin | plant errors 0.0 seed 1                                        under line
+          seed 1: back 0.70 | C -3.388 E 0.760 held 287 learned 218 | key -7.550 planted -7.609 (limit) | line 20/20
+          seed 2: back 0.81 | C -3.688 E 0.502 held 287 learned 218 | key -7.550 planted -7.609 (limit) | line 20/17 | READ False
+C              | C ring by prefix rule last | latin | plant errors 0.0 seed 1                                         plant not back
+          seed 1: back 0.38 | C -3.921 E 0.597 held 288 learned 218 | key -7.729 planted -7.800 (limit) | READ False
+          seed 2: back 0.38 | C -3.921 E 0.597 held 288 learned 218 | key -7.729 planted -7.800 (limit) | READ False
+C              | C ring by e rule tall | latin | plant errors 0.0 seed 1                                              READ
+          seed 1: back 0.99 | C -3.382 E 0.758 held 289 learned 218 | key -7.583 planted -7.609 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.99 | C -3.382 E 0.758 held 289 learned 218 | key -7.551 planted -7.609 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+C              | C ring by e rule first | latin | plant errors 0.0 seed 1                                             under a null
+          seed 1: back 0.99 | C -3.329 E 0.792 held 289 learned 218 | key -7.415 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 19/20 | READ False
+          seed 2: back 0.99 | C -3.329 E 0.792 held 289 learned 218 | key -7.415 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20
+C              | C ring by e rule last | latin | plant errors 0.0 seed 1                                              READ
+          seed 1: back 0.68 | C -3.569 E 0.654 held 289 learned 218 | key -7.758 planted -7.800 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.93 | C -3.572 E 0.664 held 289 learned 218 | key -7.727 planted -7.800 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+C              | C ring by ending rule tall | latin | plant errors 0.0 seed 1                                         under a null
+          seed 1: back 0.96 | C -3.374 E 0.761 held 289 learned 218 | key -7.425 planted -7.458 | line 20/20 | adjust 18/18 | READ False
+          seed 2: back 0.96 | C -3.374 E 0.761 held 289 learned 218 | key -7.425 planted -7.458 | line 20/20
+C              | C ring by ending rule first | latin | plant errors 0.0 seed 1                                        READ
+          seed 1: back 0.76 | C -3.309 E 0.806 held 288 learned 218 | key -7.524 planted -7.458 (search) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.96 | C -3.319 E 0.806 held 288 learned 218 | key -7.424 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+C              | C ring by ending rule last | latin | plant errors 0.0 seed 1                                         plant not back
+          seed 1: back 0.81 | C -3.756 E 0.484 held 289 learned 218 | key -7.810 planted -7.800 (limit)
+          seed 2: back 0.46 | C -3.914 E 0.434 held 288 learned 218 | key -7.808 planted -7.800 (limit) | READ False
+R              | R ring by prefix rule tall | latin | plant errors 0.0 seed 1                                         READ
+          seed 1: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by prefix rule first | latin | plant errors 0.0 seed 1                                        READ
+          seed 1: back 0.91 | C -3.254 E 0.872 held 289 learned 218 | key -7.391 planted -7.429 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.73 | C -3.255 E 0.844 held 289 learned 218 | key -7.391 planted -7.429 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by prefix rule last | latin | plant errors 0.0 seed 1                                         READ
+          seed 1: back 0.65 | C -3.290 E 0.872 held 289 learned 218 | key -7.346 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.209 E 0.910 held 289 learned 218 | key -7.338 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by e rule tall | latin | plant errors 0.0 seed 1                                              READ
+          seed 1: back 0.97 | C -3.275 E 0.844 held 289 learned 218 | key -7.424 planted -7.440 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.275 E 0.844 held 289 learned 218 | key -7.424 planted -7.440 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by e rule first | latin | plant errors 0.0 seed 1                                             READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by e rule last | latin | plant errors 0.0 seed 1                                              under a null
+          seed 1: back 0.59 | C -3.252 E 0.869 held 289 learned 218 | key -7.414 planted -7.429 (limit) | line 20/20 | adjust 19/20 | READ False
+          seed 2: back 0.59 | C -3.252 E 0.869 held 289 learned 218 | key -7.471 planted -7.429 (search) | line 20/20
+R              | R ring by ending rule tall | latin | plant errors 0.0 seed 1                                         READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R              | R ring by ending rule first | latin | plant errors 0.0 seed 1                                        plant not back
+          seed 1: back 0.18 | C -3.293 E 0.778 held 289 learned 218 | key -7.413 planted -7.378 (search) | READ False
+          seed 2: back 0.78 | C -3.238 E 0.872 held 289 learned 218 | key -7.409 planted -7.378 (search)
+R              | R ring by ending rule last | latin | plant errors 0.0 seed 1                                         under a null
+          seed 1: back 0.91 | C -3.329 E 0.727 held 289 learned 218 | key -7.457 planted -7.429 | line 20/20 | adjust 11/5 | READ False
+          seed 2: back 0.98 | C -3.254 E 0.872 held 289 learned 218 | key -7.391 planted -7.429 | line 20/20
+A              | A first line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.25 | C -3.999 E 0.451 held 235 learned 189 | key -7.026 planted -7.030 (limit) | READ False
+          seed 2: back 0.15 | C -4.182 E 0.468 held 235 learned 189 | key -7.078 planted -7.030 (search) | READ False
+A              | A first page streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.03 | C -3.991 E 0.543 held 221 learned 188 | key -7.089 planted -7.013 (search) | READ False
+          seed 2: back 0.01 | C -4.163 E 0.376 held 221 learned 188 | key -7.071 planted -7.013 (search) | READ False
+A              | A last line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.10 | C -4.291 E 0.455 held 231 learned 179 | key -6.920 planted -6.980 (limit) | READ False
+          seed 2: back 0.01 | C -4.294 E 0.355 held 231 learned 179 | key -6.914 planted -6.980 (limit) | READ False
+A              | A last page streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.26 | C -4.239 E 0.567 held 217 learned 184 | key -7.037 planted -6.998 (search) | READ False
+          seed 2: back 0.39 | C -3.949 E 0.493 held 217 learned 184 | key -7.015 planted -6.998 (limit) | READ False
+A              | A digits_e line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                    under a null
+          seed 1: back 0.76 | C -3.805 E 0.627 held 225 learned 182 | key -6.886 planted -7.006 (limit) | line 20/20 | adjust 17/20 | READ False
+          seed 2: back 0.76 | C -3.805 E 0.627 held 225 learned 182 | key -6.886 planted -7.006 (limit) | line 20/20
+A              | A digits_e page streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.31 | C -4.011 E 0.552 held 230 learned 164 | key -6.914 planted -6.833 (search) | READ False
+          seed 2: back 0.45 | C -3.877 E 0.556 held 230 learned 164 | key -6.900 planted -6.833 (search) | READ False
+A              | A length line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.09 | C -4.271 E 0.407 held 226 learned 196 | key -6.908 planted -7.136 (limit) | READ False
+          seed 2: back 0.02 | C -4.164 E 0.416 held 226 learned 196 | key -7.018 planted -7.136 (limit) | READ False
+A              | A length page streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.11 | C -4.083 E 0.408 held 201 learned 172 | key -6.618 planted -6.952 (limit) | READ False
+          seed 2: back 0.09 | C -4.078 E 0.293 held 201 learned 172 | key -6.556 planted -6.952 (limit) | READ False
+A              | A first line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.14 | C -4.110 E 0.508 held 252 learned 186 | key -7.038 planted -7.090 (limit) | READ False
+          seed 2: back 0.07 | C -4.301 E 0.389 held 252 learned 186 | key -7.023 planted -7.090 (limit) | READ False
+A              | A first page streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.10 | C -4.103 E 0.465 held 228 learned 170 | key -6.853 planted -6.899 (limit) | READ False
+          seed 2: back 0.00 | C -4.019 E 0.517 held 228 learned 170 | key -6.874 planted -6.899 (limit) | READ False
+A              | A last line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.14 | C -4.160 E 0.464 held 248 learned 201 | key -7.177 planted -7.173 (limit) | READ False
+          seed 2: back 0.14 | C -4.211 E 0.452 held 248 learned 201 | key -7.133 planted -7.173 (limit) | READ False
+A              | A last page streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.19 | C -4.017 E 0.455 held 224 learned 192 | key -6.988 planted -7.053 (limit) | READ False
+          seed 2: back 0.23 | C -4.141 E 0.429 held 224 learned 192 | key -7.034 planted -7.053 (limit) | READ False
+A              | A digits_e line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                   plant not back
+          seed 1: back 0.85 | C -3.784 E 0.489 held 237 learned 187 | key -7.053 planted -7.157 (limit)
+          seed 2: back 0.41 | C -3.744 E 0.460 held 237 learned 187 | key -7.203 planted -7.157 (search) | READ False
+A              | A digits_e page streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                   plant not back
+          seed 1: back 0.45 | C -3.894 E 0.525 held 244 learned 171 | key -6.817 planted -6.901 (limit) | READ False
+          seed 2: back 0.12 | C -3.876 E 0.512 held 244 learned 171 | key -6.934 planted -6.901 (search) | READ False
+A              | A length line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                     plant not back
+          seed 1: back 0.10 | C -4.079 E 0.407 held 221 learned 182 | key -6.766 planted -7.021 (limit) | READ False
+          seed 2: back 0.08 | C -4.069 E 0.453 held 221 learned 182 | key -6.787 planted -7.021 (limit) | READ False
+A              | A length page streams 1 keys shared rule first | latin | plant errors 0.0 seed 1                     plant not back
+          seed 1: back 0.05 | C -4.292 E 0.414 held 210 learned 184 | key -6.714 planted -7.006 (limit) | READ False
+          seed 2: back 0.07 | C -4.223 E 0.424 held 210 learned 184 | key -6.811 planted -7.006 (limit) | READ False
+A              | A first line streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.01 | C -4.061 E 0.505 held 210 learned 175 | key -6.872 planted -6.951 (limit) | READ False
+          seed 2: back 0.57 | C -3.789 E 0.567 held 210 learned 175 | key -6.782 planted -6.951 (limit)
+A              | A first page streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.42 | C -4.016 E 0.382 held 173 learned 162 | key -6.625 planted -6.877 (limit) | READ False
+          seed 2: back 0.30 | C -3.833 E 0.526 held 173 learned 162 | key -6.646 planted -6.877 (limit) | READ False
+A              | A last line streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.49 | C -3.871 E 0.412 held 204 learned 165 | key -6.750 planted -6.899 (limit) | READ False
+          seed 2: back 0.07 | C -3.973 E 0.456 held 204 learned 165 | key -6.737 planted -6.899 (limit) | READ False
+A              | A last page streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.01 | C -4.037 E 0.476 held 164 learned 142 | key -6.510 planted -6.743 (limit) | READ False
+          seed 2: back 0.27 | C -3.842 E 0.378 held 164 learned 142 | key -6.476 planted -6.743 (limit) | READ False
+A              | A digits_e line streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                    under line
+          seed 1: back 0.78 | C -3.476 E 0.640 held 222 learned 181 | key -6.834 planted -6.989 (limit) | line 20/20
+          seed 2: back 0.76 | C -3.717 E 0.473 held 222 learned 181 | key -6.820 planted -6.989 (limit) | line 20/14 | READ False
+A              | A digits_e page streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.17 | C -3.651 E 0.615 held 200 learned 164 | key -6.867 planted -6.858 (limit) | READ False
+          seed 2: back 0.87 | C -3.584 E 0.575 held 200 learned 164 | key -6.688 planted -6.858 (limit)
+A              | A length line streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.06 | C -4.077 E 0.505 held 198 learned 161 | key -6.473 planted -6.900 (limit) | READ False
+          seed 2: back 0.39 | C -3.965 E 0.419 held 198 learned 161 | key -6.441 planted -6.900 (limit) | READ False
+A              | A length page streams 1 keys shared rule last | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.13 | C -4.114 E 0.418 held 170 learned 139 | key -6.313 planted -6.596 (limit) | READ False
+          seed 2: back 0.08 | C -3.990 E 0.412 held 170 learned 139 | key -6.277 planted -6.596 (limit) | READ False
+A              | A first line streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.16 | C -4.242 E 0.418 held 237 learned 204 | key -7.206 planted -7.133 (search) | READ False
+          seed 2: back 0.19 | C -4.182 E 0.502 held 237 learned 204 | key -7.167 planted -7.133 (search) | READ False
+A              | A first line streams 2 keys own rule tall | latin | plant errors 0.0 seed 1                          plant not back
+          seed 1: back 0.21 | C -4.306 E 0.535 held 245 learned 190 | READ False
+          seed 2: back 0.04 | C -4.249 E 0.392 held 245 learned 190 | READ False
+A              | A first paragraph streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.04 | C -4.281 E 0.449 held 243 learned 174 | key -6.839 planted -6.870 (limit) | READ False
+          seed 2: back 0.16 | C -4.173 E 0.473 held 243 learned 174 | key -6.780 planted -6.870 (limit) | READ False
+A              | A first paragraph streams 2 keys own rule tall | latin | plant errors 0.0 seed 1                     plant not back
+          seed 1: back 0.10 | C -4.188 E 0.302 held 205 learned 183 | READ False
+          seed 2: back 0.13 | C -4.156 E 0.405 held 205 learned 183 | READ False
+A              | A digits_e line streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1                    READ
+          seed 1: back 0.96 | C -3.495 E 0.749 held 239 learned 189 | key -6.963 planted -7.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+          seed 2: back 0.96 | C -3.517 E 0.749 held 239 learned 189 | key -6.968 planted -7.042 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+A              | A digits_e line streams 2 keys own rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.09 | C -3.773 E 0.470 held 236 learned 189 | READ False
+          seed 2: back 0.31 | C -3.741 E 0.415 held 236 learned 189 | READ False
+A              | A digits_e paragraph streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1               under line
+          seed 1: back 0.68 | C -3.651 E 0.716 held 218 learned 176 | key -6.839 planted -6.965 (limit) | line 20/20
+          seed 2: back 0.60 | C -3.807 E 0.477 held 218 learned 176 | key -6.908 planted -6.965 (limit) | line 20/11 | READ False
+A              | A digits_e paragraph streams 2 keys own rule tall | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.47 | C -3.716 E 0.577 held 222 learned 175 | READ False
+          seed 2: back 0.38 | C -3.901 E 0.559 held 222 learned 175 | READ False
+A              | A first line streams 2 keys shared rule first | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.00 | C -4.312 E 0.419 held 260 learned 201 | key -7.109 planted -7.158 (limit) | READ False
+          seed 2: back 0.00 | C -4.113 E 0.462 held 260 learned 201 | key -7.153 planted -7.158 (limit) | READ False
+A              | A first line streams 2 keys own rule first | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.03 | C -4.193 E 0.444 held 239 learned 193 | READ False
+          seed 2: back 0.08 | C -4.161 E 0.431 held 239 learned 193 | READ False
+A              | A first paragraph streams 2 keys shared rule first | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.21 | C -4.098 E 0.394 held 241 learned 188 | key -6.950 planted -7.024 (limit) | READ False
+          seed 2: back 0.29 | C -3.875 E 0.610 held 241 learned 188 | key -6.990 planted -7.024 (limit) | READ False
+A              | A first paragraph streams 2 keys own rule first | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.18 | C -4.015 E 0.420 held 219 learned 189 | READ False
+          seed 2: back 0.18 | C -4.146 E 0.310 held 219 learned 189 | READ False
+A              | A digits_e line streams 2 keys shared rule first | latin | plant errors 0.0 seed 1                   under line
+          seed 1: back 0.83 | C -3.617 E 0.550 held 258 learned 202 | key -7.099 planted -7.136 (limit) | line 20/20
+          seed 2: back 0.57 | C -3.637 E 0.523 held 258 learned 202 | key -7.268 planted -7.136 (search) | line 20/19 | READ False
+A              | A digits_e line streams 2 keys own rule first | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.40 | C -3.962 E 0.457 held 245 learned 192 | READ False
+          seed 2: back 0.62 | C -3.879 E 0.498 held 245 learned 192
+A              | A digits_e paragraph streams 2 keys shared rule first | latin | plant errors 0.0 seed 1              READ
+          seed 1: back 0.91 | C -3.379 E 0.800 held 245 learned 188 | key -6.899 planted -7.022 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+          seed 2: back 0.90 | C -3.401 E 0.808 held 245 learned 188 | key -6.904 planted -7.022 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+A              | A digits_e paragraph streams 2 keys own rule first | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.36 | C -4.140 E 0.426 held 223 learned 174 | READ False
+          seed 2: back 0.28 | C -3.897 E 0.426 held 223 learned 174 | READ False
+A              | A first line streams 2 keys shared rule last | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.26 | C -4.109 E 0.378 held 249 learned 181 | key -6.922 planted -7.004 (limit) | READ False
+          seed 2: back 0.20 | C -3.823 E 0.574 held 249 learned 181 | key -6.867 planted -7.004 (limit) | READ False
+A              | A first line streams 2 keys own rule last | latin | plant errors 0.0 seed 1                          plant not back
+          seed 1: back 0.05 | C -4.132 E 0.380 held 200 learned 180 | READ False
+          seed 2: back 0.10 | C -4.018 E 0.265 held 200 learned 180 | READ False
+A              | A first paragraph streams 2 keys shared rule last | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.17 | C -4.030 E 0.502 held 217 learned 171 | key -6.849 planted -6.872 (limit) | READ False
+          seed 2: back 0.39 | C -3.876 E 0.442 held 217 learned 171 | key -6.698 planted -6.872 (limit) | READ False
+A              | A first paragraph streams 2 keys own rule last | latin | plant errors 0.0 seed 1                     plant not back
+          seed 1: back 0.12 | C -3.897 E 0.318 held 189 learned 162 | READ False
+          seed 2: back 0.10 | C -4.004 E 0.259 held 189 learned 162 | READ False
+A              | A digits_e line streams 2 keys shared rule last | latin | plant errors 0.0 seed 1                    under a null
+          seed 1: back 0.83 | C -3.569 E 0.669 held 248 learned 185 | key -6.936 planted -7.121 (limit) | line 20/20 | adjust 17/20 | READ False
+          seed 2: back 0.83 | C -3.569 E 0.669 held 248 learned 185 | key -6.936 planted -7.121 (limit) | line 20/20
+A              | A digits_e line streams 2 keys own rule last | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.33 | C -3.660 E 0.500 held 224 learned 179 | READ False
+          seed 2: back 0.25 | C -3.937 E 0.420 held 224 learned 179 | READ False
+A              | A digits_e paragraph streams 2 keys shared rule last | latin | plant errors 0.0 seed 1               under line
+          seed 1: back 0.66 | C -3.603 E 0.443 held 228 learned 174 | key -6.819 planted -6.889 (limit) | line 20/13 | READ False
+          seed 2: back 0.68 | C -3.493 E 0.697 held 228 learned 174 | key -6.789 planted -6.889 (limit)
+A              | A digits_e paragraph streams 2 keys own rule last | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.29 | C -4.067 E 0.403 held 201 learned 169 | READ False
+          seed 2: back 0.21 | C -3.884 E 0.463 held 201 learned 169 | READ False
+B              | B k2s4 line anchors first rule tall | latin | plant errors 0.0 seed 1                                plant not back
+          seed 1: back 0.14 | C -3.992 E 0.526 held 135 learned 102 | key -6.088 planted -6.328 (limit) | READ False
+          seed 2: back 0.10 | C -3.975 E 0.393 held 135 learned 102 | key -6.113 planted -6.328 (limit) | READ False
+B              | B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.01 | C -4.216 E 0.478 held 134 learned 102 | key -6.016 planted -6.196 (limit) | READ False
+          seed 2: back 0.09 | C -4.248 E 0.381 held 134 learned 102 | key -6.066 planted -6.196 (limit) | READ False
+B              | B k2s4 paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                           plant not back
+          seed 1: back 0.04 | C -3.877 E 0.563 held 142 learned 108 | key -6.298 planted -6.319 (limit) | READ False
+          seed 2: back 0.01 | C -4.006 E 0.563 held 142 learned 108 | key -6.313 planted -6.319 (limit) | READ False
+B              | B k2s4 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.15 | C -4.264 E 0.482 held 143 learned 108 | key -6.164 planted -6.319 (limit) | READ False
+          seed 2: back 0.20 | C -4.151 E 0.441 held 143 learned 108 | key -6.129 planted -6.319 (limit) | READ False
+B              | B k2s6 line anchors first rule tall | latin | plant errors 0.0 seed 1                                plant not back
+          seed 1: back 0.09 | C -4.030 E 0.488 held 121 learned 102 | key -5.782 planted -6.196 (limit) | READ False
+          seed 2: back 0.17 | C -3.933 E 0.331 held 121 learned 102 | key -5.733 planted -6.196 (limit) | READ False
+B              | B k2s6 line anchors sum rule tall | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.10 | C -3.889 E 0.564 held 126 learned 102 | key -5.716 planted -6.196 (limit) | READ False
+          seed 2: back 0.06 | C -4.117 E 0.452 held 126 learned 102 | key -5.766 planted -6.196 (limit) | READ False
+B              | B k2s6 paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                           plant not back
+          seed 1: back 0.07 | C -4.062 E 0.452 held 135 learned 108 | key -5.913 planted -6.319 (limit) | READ False
+          seed 2: back 0.09 | C -4.058 E 0.430 held 135 learned 108 | key -5.943 planted -6.319 (limit) | READ False
+B              | B k2s6 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.12 | C -3.988 E 0.364 held 129 learned 108 | key -5.834 planted -6.319 (limit) | READ False
+          seed 2: back 0.09 | C -4.229 E 0.380 held 129 learned 108 | key -5.930 planted -6.319 (limit) | READ False
+B              | B k2s8 line anchors first rule tall | latin | plant errors 0.0 seed 1                                plant not back
+          seed 1: back 0.12 | C -4.174 E 0.331 held 121 learned 102 | key -5.625 planted -6.196 (limit) | READ False
+          seed 2: back 0.04 | C -3.924 E 0.430 held 121 learned 102 | key -5.692 planted -6.196 (limit) | READ False
+B              | B k2s8 line anchors sum rule tall | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.02 | C -3.909 E 0.357 held 98 learned 102 | key -5.761 planted -6.196 (limit) | READ False
+          seed 2: back 0.04 | C -3.837 E 0.296 held 98 learned 102 | key -5.802 planted -6.196 (limit) | READ False
+B              | B k2s8 paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                           plant not back
+          seed 1: back 0.09 | C -3.962 E 0.402 held 117 learned 108 | key -5.785 planted -6.319 (limit) | READ False
+          seed 2: back 0.09 | C -3.962 E 0.256 held 117 learned 108 | key -5.792 planted -6.319 (limit) | READ False
+B              | B k2s8 paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.09 | C -4.117 E 0.508 held 130 learned 108 | key -5.835 planted -6.319 (limit) | READ False
+          seed 2: back 0.12 | C -3.941 E 0.315 held 130 learned 108 | key -5.827 planted -6.319 (limit) | READ False
+B              | B k3prefix line anchors first rule tall | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.06 | C -3.538 E 0.398 held 83 learned 64 | key -4.987 planted -5.614 (limit) | READ False
+          seed 2: back 0.23 | C -3.583 E 0.470 held 83 learned 64 | key -5.009 planted -5.614 (limit) | READ False
+B              | B k3prefix line anchors sum rule tall | latin | plant errors 0.0 seed 1                              plant not back
+          seed 1: back 0.06 | C -3.687 E 0.456 held 79 learned 64 | key -5.161 planted -5.614 (limit) | READ False
+          seed 2: back 0.14 | C -3.740 E 0.342 held 79 learned 64 | key -5.129 planted -5.614 (limit) | READ False
+B              | B k3prefix paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.02 | C -3.669 E 0.466 held 88 learned 71 | key -5.345 planted -5.804 (limit) | READ False
+          seed 2: back 0.01 | C -3.808 E 0.534 held 88 learned 71 | key -5.396 planted -5.804 (limit) | READ False
+B              | B k3prefix paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.19 | C -3.631 E 0.511 held 88 learned 71 | key -5.283 planted -5.804 (limit) | READ False
+          seed 2: back 0.07 | C -3.901 E 0.545 held 88 learned 71 | key -5.299 planted -5.804 (limit) | READ False
+B              | B k3e line anchors first rule tall | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.10 | C -3.715 E 0.518 held 81 learned 64 | key -5.012 planted -5.614 (limit) | READ False
+          seed 2: back 0.09 | C -3.661 E 0.457 held 81 learned 64 | key -5.068 planted -5.614 (limit) | READ False
+B              | B k3e line anchors sum rule tall | latin | plant errors 0.0 seed 1                                   plant not back
+          seed 1: back 0.01 | C -3.979 E 0.577 held 85 learned 64 | key -5.009 planted -5.614 (limit) | READ False
+          seed 2: back 0.11 | C -3.614 E 0.588 held 85 learned 64 | key -4.974 planted -5.614 (limit) | READ False
+B              | B k3e paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.00 | C -3.672 E 0.477 held 86 learned 71 | key -5.238 planted -5.804 (limit) | READ False
+          seed 2: back 0.01 | C -3.699 E 0.407 held 86 learned 71 | key -5.290 planted -5.804 (limit) | READ False
+B              | B k3e paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                              plant not back
+          seed 1: back 0.06 | C -3.857 E 0.461 held 89 learned 71 | key -5.277 planted -5.804 (limit) | READ False
+          seed 2: back 0.15 | C -3.640 E 0.483 held 89 learned 71 | key -5.327 planted -5.804 (limit) | READ False
+B              | B k3ending line anchors first rule tall | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.06 | C -3.779 E 0.429 held 84 learned 64 | key -4.901 planted -5.614 (limit) | READ False
+          seed 2: back 0.17 | C -3.815 E 0.548 held 84 learned 64 | key -4.949 planted -5.614 (limit) | READ False
+B              | B k3ending line anchors sum rule tall | latin | plant errors 0.0 seed 1                              plant not back
+          seed 1: back 0.05 | C -3.530 E 0.488 held 84 learned 64 | key -4.877 planted -5.614 (limit) | READ False
+          seed 2: back 0.02 | C -4.025 E 0.286 held 84 learned 64 | key -4.969 planted -5.614 (limit) | READ False
+B              | B k3ending paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.16 | C -3.655 E 0.546 held 86 learned 71 | key -5.154 planted -5.804 (limit) | READ False
+          seed 2: back 0.13 | C -3.668 E 0.454 held 86 learned 71 | key -5.208 planted -5.804 (limit) | READ False
+B              | B k3ending paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.04 | C -3.883 E 0.447 held 85 learned 71 | key -5.146 planted -5.804 (limit) | READ False
+          seed 2: back 0.12 | C -3.667 E 0.553 held 85 learned 71 | key -5.243 planted -5.804 (limit) | READ False
+B              | B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1                               plant not back
+          seed 1: back 0.07 | C -3.696 E 0.500 held 84 learned 64 | key -4.821 planted -5.614 (limit) | READ False
+          seed 2: back 0.06 | C -3.761 E 0.571 held 84 learned 64 | key -4.844 planted -5.614 (limit) | READ False
+B              | B k3sum line anchors sum rule tall | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.07 | C -3.826 E 0.548 held 84 learned 64 | key -4.890 planted -5.614 (limit) | READ False
+          seed 2: back 0.12 | C -3.838 E 0.607 held 84 learned 64 | key -4.811 planted -5.614 (limit) | READ False
+B              | B k3sum paragraph anchors first rule tall | latin | plant errors 0.0 seed 1                          plant not back
+          seed 1: back 0.05 | C -3.630 E 0.329 held 76 learned 71 | key -5.251 planted -5.804 (limit) | READ False
+          seed 2: back 0.08 | C -3.673 E 0.355 held 76 learned 71 | key -5.290 planted -5.804 (limit) | READ False
+B              | B k3sum paragraph anchors sum rule tall | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.08 | C -3.514 E 0.534 held 73 learned 71 | key -5.294 planted -5.804 (limit) | READ False
+          seed 2: back 0.06 | C -3.729 E 0.233 held 73 learned 71 | key -5.164 planted -5.804 (limit) | READ False
+B              | B k2s4 line anchors first rule first | latin | plant errors 0.0 seed 1                               plant not back
+          seed 1: back 0.09 | C -4.164 E 0.507 held 134 learned 102 | key -6.041 planted -6.232 (limit) | READ False
+          seed 2: back 0.26 | C -4.179 E 0.425 held 134 learned 102 | key -6.063 planted -6.232 (limit) | READ False
+B              | B k2s4 line anchors sum rule first | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.02 | C -4.063 E 0.355 held 124 learned 102 | key -6.125 planted -6.196 (limit) | READ False
+          seed 2: back 0.07 | C -3.952 E 0.355 held 124 learned 102 | key -6.085 planted -6.196 (limit) | READ False
+B              | B k3sum line anchors first rule first | latin | plant errors 0.0 seed 1                              plant not back
+          seed 1: back 0.00 | C -3.657 E 0.506 held 81 learned 64 | key -4.966 planted -5.614 (limit) | READ False
+          seed 2: back 0.05 | C -3.769 E 0.506 held 81 learned 64 | key -4.940 planted -5.614 (limit) | READ False
+B              | B k3sum line anchors sum rule first | latin | plant errors 0.0 seed 1                                plant not back
+          seed 1: back 0.19 | C -3.998 E 0.409 held 88 learned 64 | key -4.898 planted -5.614 (limit) | READ False
+          seed 2: back 0.10 | C -3.994 E 0.625 held 88 learned 64 | key -4.964 planted -5.614 (limit) | READ False
+B              | B k2s4 line anchors first rule last | latin | plant errors 0.0 seed 1                                plant not back
+          seed 1: back 0.24 | C -3.790 E 0.467 held 135 learned 102 | key -6.091 planted -6.408 (limit) | READ False
+          seed 2: back 0.40 | C -3.810 E 0.467 held 135 learned 102 | key -6.109 planted -6.408 (limit) | READ False
+B              | B k2s4 line anchors sum rule last | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.21 | C -3.873 E 0.458 held 131 learned 102 | key -6.063 planted -6.334 (limit) | READ False
+          seed 2: back 0.11 | C -4.016 E 0.458 held 131 learned 102 | key -6.109 planted -6.334 (limit) | READ False
+B              | B k3sum line anchors first rule last | latin | plant errors 0.0 seed 1                               plant not back
+          seed 1: back 0.02 | C -3.669 E 0.647 held 85 learned 64 | key -4.949 planted -5.614 (limit) | READ False
+          seed 2: back 0.00 | C -3.821 E 0.647 held 85 learned 64 | key -4.968 planted -5.614 (limit) | READ False
+B              | B k3sum line anchors sum rule last | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.05 | C -3.680 E 0.667 held 81 learned 64 | key -4.879 planted -5.614 (limit) | READ False
+          seed 2: back 0.10 | C -3.723 E 0.469 held 81 learned 64 | key -4.907 planted -5.614 (limit) | READ False
+S              | S k2s4 line anchors first keys shared rule tall | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.21 | C -4.027 E 0.524 held 126 learned 101 | key -6.091 planted -6.261 (limit) | READ False
+          seed 2: back 0.06 | C -3.914 E 0.548 held 126 learned 101 | key -6.086 planted -6.261 (limit) | READ False
+S              | S k2s4 line anchors first keys own rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.20 | C -3.783 E 0.411 held 112 learned 101 | READ False
+          seed 2: back 0.13 | C -3.946 E 0.393 held 112 learned 101 | READ False
+S              | S k2s4 line anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.08 | C -4.131 E 0.344 held 122 learned 101 | key -5.967 planted -6.261 (limit) | READ False
+          seed 2: back 0.04 | C -4.088 E 0.541 held 122 learned 101 | key -6.120 planted -6.261 (limit) | READ False
+S              | S k2s4 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.06 | C -3.845 E 0.431 held 109 learned 101 | READ False
+          seed 2: back 0.10 | C -3.835 E 0.450 held 109 learned 101 | READ False
+S              | S k2s4 paragraph anchors first keys shared rule tall | latin | plant errors 0.0 seed 1               plant not back
+          seed 1: back 0.07 | C -3.947 E 0.582 held 141 learned 105 | key -6.087 planted -6.269 (limit) | READ False
+          seed 2: back 0.12 | C -4.043 E 0.425 held 141 learned 105 | key -6.081 planted -6.269 (limit) | READ False
+S              | S k2s4 paragraph anchors first keys own rule tall | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.11 | C -3.951 E 0.336 held 128 learned 105 | READ False
+          seed 2: back 0.06 | C -4.070 E 0.430 held 128 learned 105 | READ False
+S              | S k2s4 paragraph anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.07 | C -4.125 E 0.507 held 142 learned 105 | key -6.220 planted -6.269 (limit) | READ False
+          seed 2: back 0.05 | C -4.084 E 0.486 held 142 learned 105 | key -6.091 planted -6.269 (limit) | READ False
+S              | S k2s4 paragraph anchors sum keys own rule tall | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.07 | C -4.064 E 0.543 held 127 learned 105 | READ False
+          seed 2: back 0.06 | C -4.063 E 0.354 held 127 learned 105 | READ False
+S              | S k2s6 line anchors first keys shared rule tall | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.10 | C -4.036 E 0.529 held 121 learned 101 | key -5.801 planted -6.261 (limit) | READ False
+          seed 2: back 0.15 | C -4.025 E 0.421 held 121 learned 101 | key -5.678 planted -6.261 (limit) | READ False
+S              | S k2s6 line anchors first keys own rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.06 | C -3.767 E 0.343 held 99 learned 101 | READ False
+          seed 2: back 0.09 | C -3.875 E 0.364 held 99 learned 101 | READ False
+S              | S k2s6 line anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.09 | C -4.058 E 0.328 held 116 learned 101 | key -5.783 planted -6.261 (limit) | READ False
+          seed 2: back 0.06 | C -4.070 E 0.440 held 116 learned 101 | key -5.770 planted -6.261 (limit) | READ False
+S              | S k2s6 line anchors sum keys own rule tall | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.06 | C -3.908 E 0.168 held 101 learned 101 | READ False
+          seed 2: back 0.08 | C -3.918 E 0.356 held 101 learned 101 | READ False
+S              | S k2s6 paragraph anchors first keys shared rule tall | latin | plant errors 0.0 seed 1               plant not back
+          seed 1: back 0.17 | C -4.164 E 0.449 held 138 learned 105 | key -5.787 planted -6.269 (limit) | READ False
+          seed 2: back 0.16 | C -4.028 E 0.427 held 138 learned 105 | key -5.843 planted -6.269 (limit) | READ False
+S              | S k2s6 paragraph anchors first keys own rule tall | latin | plant errors 0.0 seed 1                  plant not back
+          seed 1: back 0.05 | C -4.014 E 0.460 held 124 learned 105 | READ False
+          seed 2: back 0.03 | C -3.981 E 0.435 held 124 learned 105 | READ False
+S              | S k2s6 paragraph anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.02 | C -3.995 E 0.409 held 132 learned 105 | key -5.865 planted -6.269 (limit) | READ False
+          seed 2: back 0.04 | C -4.137 E 0.409 held 132 learned 105 | key -5.717 planted -6.269 (limit) | READ False
+S              | S k2s6 paragraph anchors sum keys own rule tall | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.05 | C -3.743 E 0.200 held 95 learned 105 | READ False
+          seed 2: back 0.06 | C -3.773 E 0.379 held 95 learned 105 | READ False
+S              | S k2s4 line anchors first keys shared rule first | latin | plant errors 0.0 seed 1                   plant not back
+          seed 1: back 0.00 | C -3.949 E 0.492 held 126 learned 101 | key -6.061 planted -6.261 (limit) | READ False
+          seed 2: back 0.10 | C -4.314 E 0.436 held 126 learned 101 | key -6.080 planted -6.261 (limit) | READ False
+S              | S k2s4 line anchors first keys shared rule last | latin | plant errors 0.0 seed 1                    plant not back
+          seed 1: back 0.49 | C -3.599 E 0.561 held 123 learned 101 | key -6.061 planted -6.261 (limit) | READ False
+          seed 2: back 0.07 | C -3.822 E 0.455 held 123 learned 101 | key -6.141 planted -6.261 (limit) | READ False
+pair           | A split stem order 12 | latin | plant by A split stem order 12 errors 0.0 seed 1 | search 1          plant not back
+          seed 1: back 0.62 | C -3.691 E 0.289 held 456 learned 436 | key -4.400 planted -5.083 (limit)
+          seed 2: back 0.13 | C -3.976 E 0.333 held 456 learned 436 | key -4.433 planted -5.083 (limit) | READ False
+pair           | A split stem order 12 cut | latin | plant by A split stem order 12 cut errors 0.0 seed 1 | search 1  plant not back
+          seed 1: back 0.21 | C -4.054 E 0.407 held 484 learned 436 | key -4.520 planted -5.098 (limit) | READ False
+          seed 2: back 0.13 | C -4.046 E 0.329 held 484 learned 436 | key -4.518 planted -5.098 (limit) | READ False
+pair           | A split stem order 12 merge | latin | plant by A split stem order 12 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.40 | C -3.871 E 0.332 held 476 learned 436 | key -4.345 planted -4.896 (limit) | READ False
+          seed 2: back 0.23 | C -3.846 E 0.414 held 476 learned 436 | key -4.328 planted -4.896 (limit) | READ False
+pair           | A split stem order 12 merge cut | latin | plant by A split stem order 12 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.37 | C -3.970 E 0.240 held 441 learned 436 | key -4.247 planted -4.934 (limit) | READ False
+          seed 2: back 0.43 | C -3.834 E 0.213 held 441 learned 436 | key -4.268 planted -4.934 (limit) | READ False
+pair           | A split stem order 21 | latin | plant by A split stem order 21 errors 0.0 seed 1 | search 1          plant not back
+          seed 1: back 0.24 | C -3.973 E 0.420 held 479 learned 436 | key -4.374 planted -4.983 (limit) | READ False
+          seed 2: back 0.35 | C -3.990 E 0.326 held 479 learned 436 | key -4.394 planted -4.983 (limit) | READ False
+pair           | A split stem order 21 cut | latin | plant by A split stem order 21 cut errors 0.0 seed 1 | search 1  plant not back
+          seed 1: back 0.14 | C -4.069 E 0.337 held 484 learned 436 | key -4.558 planted -5.170 (limit) | READ False
+          seed 2: back 0.06 | C -3.957 E 0.378 held 484 learned 436 | key -4.560 planted -5.170 (limit) | READ False
+pair           | A split stem order 21 merge | latin | plant by A split stem order 21 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.21 | C -3.930 E 0.460 held 472 learned 436 | key -4.409 planted -4.944 (limit) | READ False
+          seed 2: back 0.43 | C -3.773 E 0.381 held 472 learned 436 | key -4.368 planted -4.944 (limit) | READ False
+pair           | A split stem order 21 merge cut | latin | plant by A split stem order 21 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.38 | C -3.959 E 0.354 held 461 learned 436 | key -4.339 planted -4.782 (limit) | READ False
+          seed 2: back 0.13 | C -4.074 E 0.299 held 461 learned 436 | key -4.359 planted -4.782 (limit) | READ False
+pair           | A split head_p1 order 12 | latin | plant by A split head_p1 order 12 errors 0.0 seed 1 | search 1    plant not back
+          seed 1: back 0.43 | C -3.577 E 0.317 held 480 learned 436 | key -4.234 planted -4.942 (limit) | READ False
+          seed 2: back 0.17 | C -3.806 E 0.360 held 480 learned 436 | key -4.326 planted -4.942 (limit) | READ False
+pair           | A split head_p1 order 12 cut | latin | plant by A split head_p1 order 12 cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.03 | C -3.587 E 0.333 held 466 learned 436 | key -4.194 planted -4.658 (limit) | READ False
+          seed 2: back 0.44 | C -3.611 E 0.345 held 466 learned 436 | key -4.112 planted -4.658 (limit) | READ False
+pair           | A split head_p1 order 12 merge | latin | plant by A split head_p1 order 12 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.14 | C -3.811 E 0.347 held 490 learned 436 | key -4.183 planted -4.694 (limit) | READ False
+          seed 2: back 0.15 | C -3.707 E 0.274 held 490 learned 436 | key -4.240 planted -4.694 (limit) | READ False
+pair           | A split head_p1 order 12 merge cut | latin | plant by A split head_p1 order 12 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.30 | C -3.594 E 0.395 held 501 learned 436 | key -4.266 planted -4.681 (limit) | READ False
+          seed 2: back 0.23 | C -3.770 E 0.485 held 501 learned 436 | key -4.253 planted -4.681 (limit) | READ False
+pair           | A split head_p1 order 21 | latin | plant by A split head_p1 order 21 errors 0.0 seed 1 | search 1    plant not back
+          seed 1: back 0.29 | C -3.836 E 0.422 held 493 learned 436 | key -4.134 planted -4.830 (limit) | READ False
+          seed 2: back 0.33 | C -3.596 E 0.430 held 493 learned 436 | key -4.158 planted -4.830 (limit) | READ False
+pair           | A split head_p1 order 21 cut | latin | plant by A split head_p1 order 21 cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.02 | C -3.861 E 0.385 held 502 learned 436 | key -4.213 planted -4.873 (limit) | READ False
+          seed 2: back 0.24 | C -3.689 E 0.410 held 502 learned 436 | key -4.361 planted -4.873 (limit) | READ False
+pair           | A split head_p1 order 21 merge | latin | plant by A split head_p1 order 21 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.08 | C -3.721 E 0.411 held 501 learned 436 | key -4.271 planted -4.704 (limit) | READ False
+          seed 2: back 0.04 | C -3.860 E 0.349 held 501 learned 436 | key -4.178 planted -4.704 (limit) | READ False
+pair           | A split head_p1 order 21 merge cut | latin | plant by A split head_p1 order 21 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.20 | C -3.940 E 0.307 held 499 learned 436 | key -4.188 planted -4.732 (limit) | READ False
+          seed 2: back 0.29 | C -3.905 E 0.341 held 499 learned 436 | key -4.192 planted -4.732 (limit) | READ False
+pair           | A split head_p2 order 12 | latin | plant by A split head_p2 order 12 errors 0.0 seed 1 | search 1    plant not back
+          seed 1: back 0.20 | C -4.091 E 0.328 held 503 learned 436 | key -4.217 planted -4.898 (limit) | READ False
+          seed 2: back 0.27 | C -4.017 E 0.437 held 503 learned 436 | key -4.275 planted -4.898 (limit) | READ False
+pair           | A split head_p2 order 12 cut | latin | plant by A split head_p2 order 12 cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.17 | C -4.101 E 0.325 held 508 learned 436 | key -4.346 planted -4.782 (limit) | READ False
+          seed 2: back 0.20 | C -4.117 E 0.439 held 508 learned 436 | key -4.313 planted -4.782 (limit) | READ False
+pair           | A split head_p2 order 12 merge | latin | plant by A split head_p2 order 12 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.36 | C -3.922 E 0.349 held 493 learned 436 | key -4.241 planted -4.830 (limit) | READ False
+          seed 2: back 0.33 | C -3.988 E 0.387 held 493 learned 436 | key -4.240 planted -4.830 (limit) | READ False
+pair           | A split head_p2 order 12 merge cut | latin | plant by A split head_p2 order 12 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.36 | C -3.822 E 0.331 held 492 learned 436 | key -4.258 planted -4.755 (limit) | READ False
+          seed 2: back 0.30 | C -3.881 E 0.378 held 492 learned 436 | key -4.284 planted -4.755 (limit) | READ False
+pair           | A split head_p2 order 21 | latin | plant by A split head_p2 order 21 errors 0.0 seed 1 | search 1    plant not back
+          seed 1: back 0.33 | C -4.038 E 0.417 held 506 learned 436 | key -4.272 planted -4.795 (limit) | READ False
+          seed 2: back 0.36 | C -4.045 E 0.378 held 506 learned 436 | key -4.293 planted -4.795 (limit) | READ False
+pair           | A split head_p2 order 21 cut | latin | plant by A split head_p2 order 21 cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.24 | C -4.046 E 0.362 held 503 learned 436 | key -4.346 planted -4.803 (limit) | READ False
+          seed 2: back 0.42 | C -3.869 E 0.392 held 503 learned 436 | key -4.279 planted -4.803 (limit) | READ False
+pair           | A split head_p2 order 21 merge | latin | plant by A split head_p2 order 21 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.40 | C -3.823 E 0.287 held 463 learned 436 | key -4.205 planted -4.789 (limit) | READ False
+          seed 2: back 0.46 | C -3.904 E 0.352 held 463 learned 436 | key -4.170 planted -4.789 (limit) | READ False
+pair           | A split head_p2 order 21 merge cut | latin | plant by A split head_p2 order 21 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.25 | C -4.010 E 0.443 held 499 learned 436 | key -4.282 planted -4.825 (limit) | READ False
+          seed 2: back 0.49 | C -4.006 E 0.295 held 499 learned 436 | key -4.202 planted -4.825 (limit) | READ False
+pair           | A split mask order 12 | latin | plant by A split mask order 12 errors 0.0 seed 1 | search 1          plant not back
+          seed 1: back 0.10 | C -3.560 E 0.291 held 199 learned 166 | key -3.497 planted -3.747 (limit) | READ False
+          seed 2: back 0.16 | C -3.671 E 0.116 held 199 learned 166 | key -3.451 planted -3.747 (limit) | READ False
+pair           | A split mask order 12 cut | latin | plant by A split mask order 12 cut errors 0.0 seed 1 | search 1  plant not back
+          seed 1: back 0.16 | C -3.686 E 0.214 held 201 learned 166 | key -3.499 planted -4.152 (limit) | READ False
+          seed 2: back 0.17 | C -3.621 E 0.289 held 201 learned 166 | key -3.483 planted -4.152 (limit) | READ False
+pair           | A split mask order 12 merge | latin | plant by A split mask order 12 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.08 | C -3.565 E 0.170 held 188 learned 166 | key -3.482 planted -3.735 (limit) | READ False
+          seed 2: back 0.20 | C -3.645 E 0.165 held 188 learned 166 | key -3.409 planted -3.735 (limit) | READ False
+pair           | A split mask order 12 merge cut | latin | plant by A split mask order 12 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.23 | C -3.627 E 0.218 held 197 learned 166 | key -3.432 planted -3.825 (limit) | READ False
+          seed 2: back 0.04 | C -3.651 E 0.178 held 197 learned 166 | key -3.440 planted -3.825 (limit) | READ False
+pair           | A split mask order 21 | latin | plant by A split mask order 21 errors 0.0 seed 1 | search 1          plant not back
+          seed 1: back 0.29 | C -3.610 E 0.175 held 200 learned 166 | key -3.511 planted -3.840 (limit) | READ False
+          seed 2: back 0.08 | C -3.756 E 0.205 held 200 learned 166 | key -3.611 planted -3.840 (limit) | READ False
+pair           | A split mask order 21 cut | latin | plant by A split mask order 21 cut errors 0.0 seed 1 | search 1  plant not back
+          seed 1: back 0.20 | C -3.709 E 0.155 held 200 learned 166 | key -3.484 planted -3.737 (limit) | READ False
+          seed 2: back 0.01 | C -3.738 E 0.215 held 200 learned 166 | key -3.518 planted -3.737 (limit) | READ False
+pair           | A split mask order 21 merge | latin | plant by A split mask order 21 merge errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.01 | C -3.472 E 0.174 held 195 learned 166 | key -3.409 planted -3.876 (limit) | READ False
+          seed 2: back 0.00 | C -3.692 E 0.185 held 195 learned 166 | key -3.395 planted -3.876 (limit) | READ False
+pair           | A split mask order 21 merge cut | latin | plant by A split mask order 21 merge cut errors 0.0 seed 1 | search 1 plant not back
+          seed 1: back 0.12 | C -3.834 E 0.163 held 203 learned 166 | key -3.337 planted -3.903 (limit) | READ False
+          seed 2: back 0.13 | C -3.758 E 0.217 held 203 learned 166 | key -3.395 planted -3.903 (limit) | READ False
+section        | sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1              plant not back
+          seed 1: back 0.06 | C -4.124 E 0.369 held 236 learned 218 | settings hit 0.39 / 0.00 | READ False
+          seed 2: back 0.08 | C -4.150 E 0.276 held 239 learned 218 | settings hit 0.39 / 0.07 | READ False
+section        | sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.12 | C -4.330 E 0.491 held 279 learned 218 | settings hit 0.79 / 0.36 | READ False
+          seed 2: back 0.18 | C -4.134 E 0.425 held 282 learned 218 | settings hit 1.00 / 0.74 | READ False
+section        | sum near anchor tall bare common | regime3 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.06 | C -4.300 E 0.385 held 283 learned 218 | settings hit 0.79 / 0.37 | READ False
+          seed 2: back 0.10 | C -4.355 E 0.500 held 280 learned 218 | settings hit 0.79 / 0.62 | READ False
+section        | sum near anchor tall bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.04 | C -4.293 E 0.510 held 286 learned 218 | settings hit 0.81 / 0.33 | READ False
+          seed 2: back 0.07 | C -4.398 E 0.432 held 289 learned 218 | settings hit 0.60 / 0.25 | READ False
+section        | sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1       under a null
+          seed 1: back 0.70 | C -4.060 E 0.587 held 286 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 19/20 | READ False
+          seed 2: back 0.96 | C -3.201 E 0.871 held 286 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20
+section        | sum near anchor tall bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.13 | C -4.321 E 0.466 held 281 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.54 | C -4.049 E 0.544 held 281 learned 218 | settings hit 1.00 / 1.00
+section        | sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1      under line
+          seed 1: back 0.58 | C -4.025 E 0.452 held 283 learned 218 | settings hit 1.00 / 1.00 | line 20/9 | READ False
+          seed 2: back 0.62 | C -4.073 E 0.406 held 283 learned 218 | settings hit 1.00 / 1.00
+section        | sum near anchor tall bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+          seed 2: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+section        | sum near anchor tall bare common | sign_shift anchor by paragraph | latin | plant errors 0.0 seed 1  plant not back
+          seed 1: back 0.04 | C -4.079 E 0.548 held 124 learned 218 | settings hit 0.60 / 0.07 | READ False
+          seed 2: back 0.07 | C -4.130 E 0.613 held 124 learned 218 | settings hit 0.60 / 0.07 | READ False
+section        | sum near anchor tall bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1         under a null
+          seed 1: back 0.90 | C -3.693 E 0.689 held 280 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 18/20 | READ False
+          seed 2: back 0.90 | C -3.693 E 0.689 held 280 learned 218 | settings hit 1.00 / 1.00 | line 20/20
+section        | sum near anchor tall bare common | sign_regime by paragraph | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.88 | C -2.552 E 0.812 held 16 learned 218 | settings hit 1.00 / 0.06
+          seed 2: back 0.25 | C -2.783 E 0.438 held 16 learned 218 | settings hit 1.00 / 0.06 | READ False
+section        | sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1             plant not back
+          seed 1: back 0.09 | C -4.220 E 0.303 held 244 learned 218 | settings hit 0.40 / 0.00 | READ False
+          seed 2: back 0.06 | C -4.234 E 0.298 held 235 learned 218 | settings hit 0.40 / 0.00 | READ False
+section        | sum near anchor first bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.13 | C -4.412 E 0.512 held 289 learned 218 | settings hit 0.79 / 0.46 | READ False
+          seed 2: back 0.10 | C -4.311 E 0.526 held 289 learned 218 | settings hit 0.79 / 0.46 | READ False
+section        | sum near anchor first bare common | regime3 by paragraph | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.11 | C -4.428 E 0.421 held 285 learned 218 | settings hit 1.00 / 0.46 | READ False
+          seed 2: back 0.33 | C -4.517 E 0.359 held 287 learned 218 | settings hit 1.00 / 0.69 | READ False
+section        | sum near anchor first bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.08 | C -4.274 E 0.381 held 273 learned 218 | settings hit 0.60 / 0.42 | READ False
+          seed 2: back 0.12 | C -4.307 E 0.381 held 268 learned 218 | settings hit 0.79 / 0.36 | READ False
+section        | sum near anchor first bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1      under line
+          seed 1: back 0.79 | C -3.590 E 0.589 held 282 learned 218 | settings hit 1.00 / 1.00 | line 20/20
+          seed 2: back 0.77 | C -3.772 E 0.528 held 282 learned 218 | settings hit 1.00 / 1.00 | line 20/19 | READ False
+section        | sum near anchor first bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.18 | C -4.308 E 0.446 held 287 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.20 | C -4.508 E 0.411 held 287 learned 218 | settings hit 1.00 / 1.00 | READ False
+section        | sum near anchor first bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.36 | C -4.268 E 0.530 held 285 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.28 | C -4.283 E 0.446 held 285 learned 218 | settings hit 1.00 / 1.00 | READ False
+section        | sum near anchor first bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1   plant not back
+          seed 1: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+          seed 2: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+section        | sum near anchor first bare common | sign_shift anchor by paragraph | latin | plant errors 0.0 seed 1 under a null
+          seed 1: back 0.97 | C -3.469 E 0.757 held 103 learned 218 | settings hit 1.00 / 0.36 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 19/20 | READ False
+          seed 2: back 0.97 | C -3.469 E 0.757 held 103 learned 218 | settings hit 1.00 / 0.36 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20
+section        | sum near anchor first bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1        READ
+          seed 1: back 0.94 | C -3.230 E 0.859 held 283 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.94 | C -3.230 E 0.859 held 283 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section        | sum near anchor first bare common | sign_regime by paragraph | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.00 | C -2.373 E 0.800 held 15 learned 218 | settings hit 1.00 / 0.06 | READ False
+          seed 2: back 0.07 | C -2.948 E 0.400 held 15 learned 218 | settings hit 1.00 / 0.06 | READ False
+section        | sum near anchor last bare common | shift by paragraph | latin | plant errors 0.0 seed 1              plant not back
+          seed 1: back 0.06 | C -4.269 E 0.395 held 266 learned 218 | settings hit 0.58 / 0.00 | READ False
+          seed 2: back 0.09 | C -4.179 E 0.333 held 255 learned 218 | settings hit 0.58 / 0.06 | READ False
+section        | sum near anchor last bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.10 | C -4.101 E 0.514 held 288 learned 218 | settings hit 0.82 / 0.73 | READ False
+          seed 2: back 0.17 | C -4.029 E 0.427 held 288 learned 218 | settings hit 0.60 / 0.55 | READ False
+section        | sum near anchor last bare common | regime3 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.28 | C -4.136 E 0.459 held 283 learned 218 | settings hit 1.00 / 0.51 | READ False
+          seed 2: back 0.13 | C -4.228 E 0.465 held 282 learned 218 | settings hit 0.79 / 0.55 | READ False
+section        | sum near anchor last bare common | regime4 by paragraph | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.17 | C -4.220 E 0.411 held 287 learned 218 | settings hit 0.61 / 0.18 | READ False
+          seed 2: back 0.20 | C -4.293 E 0.390 held 272 learned 218 | settings hit 1.00 / 0.18 | READ False
+section        | sum near anchor last bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.45 | C -4.229 E 0.401 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.59 | C -3.978 E 0.486 held 284 learned 218 | settings hit 1.00 / 1.00
+section        | sum near anchor last bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.25 | C -4.283 E 0.431 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.16 | C -3.999 E 0.470 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+section        | sum near anchor last bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.53 | C -4.118 E 0.532 held 284 learned 218 | settings hit 1.00 / 1.00
+          seed 2: back 0.24 | C -4.216 E 0.437 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+section        | sum near anchor last bare common | sign_shift char by paragraph | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+          seed 2: back 0.00 | C nan E nan held 0 learned 218 | settings hit 0.60 / 0.00 | READ False
+section        | sum near anchor last bare common | sign_shift anchor by paragraph | latin | plant errors 0.0 seed 1  plant not back
+          seed 1: back 0.10 | C -3.687 E 0.622 held 143 learned 218 | settings hit 0.61 / 0.50 | READ False
+          seed 2: back 0.02 | C -3.952 E 0.545 held 143 learned 218 | settings hit 0.61 / 0.50 | READ False
+section        | sum near anchor last bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1         under a null
+          seed 1: back 0.97 | C -3.232 E 0.786 held 267 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | READ False
+          seed 2: back 0.97 | C -3.232 E 0.786 held 267 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | READ False
+section        | sum near anchor last bare common | sign_regime by paragraph | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.18 | C -2.659 E 0.824 held 17 learned 218 | settings hit 1.00 / 0.06 | READ False
+          seed 2: back 0.18 | C -2.813 E 0.529 held 17 learned 218 | settings hit 1.00 / 0.06 | READ False
+R-anchor       | R ring by prefix rule tall variant own | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.40 | C -3.901 E 0.481 held 289 learned 218 | key -7.755 planted -7.799 (limit) | READ False
+          seed 2: back 0.16 | C -3.885 E 0.474 held 289 learned 218 | key -7.708 planted -7.799 (limit) | READ False
+R-anchor       | R ring by prefix rule first variant own | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.11 | C -3.855 E 0.490 held 288 learned 218 | key -7.785 planted -8.242 (limit) | READ False
+          seed 2: back 0.56 | C -3.891 E 0.517 held 288 learned 218 | key -7.788 planted -8.242 (limit)
+R-anchor       | R ring by prefix rule last variant own | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by e rule tall variant own | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.40 | C -3.871 E 0.503 held 288 learned 218 | key -7.846 planted -8.381 (limit) | READ False
+          seed 2: back 0.62 | C -3.689 E 0.561 held 289 learned 218 | key -7.840 planted -8.381 (limit)
+R-anchor       | R ring by e rule first variant own | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.13 | C -4.182 E 0.429 held 289 learned 218 | key -7.801 planted -8.392 (limit) | READ False
+          seed 2: back 0.11 | C -4.154 E 0.488 held 289 learned 218 | key -7.831 planted -8.392 (limit) | READ False
+R-anchor       | R ring by e rule last variant own | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.78 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by ending rule tall variant own | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.09 | C -3.839 E 0.588 held 289 learned 218 | key -7.702 planted -8.514 (limit) | READ False
+          seed 2: back 0.11 | C -3.829 E 0.588 held 289 learned 218 | key -7.689 planted -8.514 (limit) | READ False
+R-anchor       | R ring by ending rule first variant own | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.01 | C -4.094 E 0.471 held 289 learned 218 | key -7.875 planted -8.693 (limit) | READ False
+          seed 2: back 0.01 | C -4.182 E 0.550 held 289 learned 218 | key -7.877 planted -8.693 (limit) | READ False
+R-anchor       | R ring by ending rule last variant own | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.77 | C -3.275 E 0.837 held 289 learned 218 | key -7.553 planted -7.458 (search) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by prefix rule tall variant noe | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.97 | C -3.408 E 0.789 held 289 learned 218 | key -7.462 planted -7.486 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.408 E 0.789 held 289 learned 218 | key -7.462 planted -7.486 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by prefix rule first variant noe | latin | plant errors 0.0 seed 1                            under a null
+          seed 1: back 0.75 | C -3.701 E 0.623 held 289 learned 218 | key -7.588 planted -7.886 (limit) | line 20/20 | adjust 20/20
+          seed 2: back 0.75 | C -3.701 E 0.623 held 289 learned 218 | key -7.588 planted -7.886 (limit) | line 20/20 | adjust 20/19 | READ False
+R-anchor       | R ring by prefix rule last variant noe | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.98 | C -3.196 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.196 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by e rule tall variant noe | latin | plant errors 0.0 seed 1                                  plant not back
+          seed 1: back 0.57 | C -3.955 E 0.477 held 289 learned 218 | key -7.745 planted -7.856 (limit)
+          seed 2: back 0.44 | C -3.910 E 0.339 held 289 learned 218 | key -7.759 planted -7.856 (limit) | READ False
+R-anchor       | R ring by e rule first variant noe | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.07 | C -3.845 E 0.516 held 289 learned 218 | key -7.829 planted -8.840 (limit) | READ False
+          seed 2: back 0.34 | C -3.819 E 0.505 held 289 learned 218 | key -7.815 planted -8.840 (limit) | READ False
+R-anchor       | R ring by e rule last variant noe | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.349 planted -7.416 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.349 planted -7.416 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by ending rule tall variant noe | latin | plant errors 0.0 seed 1                             under line
+          seed 1: back 0.79 | C -3.929 E 0.540 held 289 learned 218 | key -7.615 planted -7.700 (limit) | line 20/19 | READ False
+          seed 2: back 0.52 | C -3.683 E 0.644 held 289 learned 218 | key -7.683 planted -7.700 (limit)
+R-anchor       | R ring by ending rule first variant noe | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.23 | C -4.037 E 0.450 held 289 learned 218 | key -7.674 planted -8.022 (limit) | READ False
+          seed 2: back 0.04 | C -4.119 E 0.557 held 289 learned 218 | key -7.674 planted -8.022 (limit) | READ False
+R-anchor       | R ring by ending rule last variant noe | latin | plant errors 0.0 seed 1                             under a null
+          seed 1: back 0.96 | C -3.291 E 0.837 held 289 learned 218 | key -7.436 planted -7.452 | line 20/20 | adjust 19/20 | READ False
+          seed 2: back 0.96 | C -3.291 E 0.837 held 289 learned 218 | key -7.436 planted -7.452 | line 20/20
+R-anchor       | R ring by prefix rule tall variant own+noe | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.06 | C -3.861 E 0.574 held 289 learned 218 | key -7.865 planted -8.356 (limit) | READ False
+          seed 2: back 0.30 | C -3.958 E 0.358 held 288 learned 218 | key -7.888 planted -8.356 (limit) | READ False
+R-anchor       | R ring by prefix rule first variant own+noe | latin | plant errors 0.0 seed 1                        under line
+          seed 1: back 0.51 | C -3.861 E 0.505 held 289 learned 218 | key -7.592 planted -7.571 (search) | line 20/18 | READ False
+          seed 2: back 0.53 | C -3.834 E 0.689 held 289 learned 218 | key -7.547 planted -7.571 (limit)
+R-anchor       | R ring by prefix rule last variant own+noe | latin | plant errors 0.0 seed 1                         READ
+          seed 1: back 0.98 | C -3.194 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.179 E 0.775 held 289 learned 218 | key -7.373 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by e rule tall variant own+noe | latin | plant errors 0.0 seed 1                              plant not back
+          seed 1: back 0.18 | C -3.857 E 0.529 held 289 learned 218 | key -8.006 planted -9.279 (limit) | READ False
+          seed 2: back 0.23 | C -3.882 E 0.453 held 289 learned 218 | key -8.018 planted -9.279 (limit) | READ False
+R-anchor       | R ring by e rule first variant own+noe | latin | plant errors 0.0 seed 1                             plant not back
+          seed 1: back 0.00 | C -4.143 E 0.543 held 289 learned 218 | key -8.017 planted -8.667 (limit) | READ False
+          seed 2: back 0.24 | C -3.785 E 0.488 held 289 learned 218 | key -7.958 planted -8.667 (limit) | READ False
+R-anchor       | R ring by e rule last variant own+noe | latin | plant errors 0.0 seed 1                              READ
+          seed 1: back 0.80 | C -3.238 E 0.837 held 289 learned 218 | key -7.409 planted -7.395 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.281 E 0.799 held 289 learned 218 | key -7.369 planted -7.395 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | R ring by ending rule tall variant own+noe | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.53 | C -3.914 E 0.578 held 289 learned 218 | key -7.762 planted -8.484 (limit)
+          seed 2: back 0.20 | C -4.089 E 0.384 held 281 learned 218 | key -7.762 planted -8.484 (limit) | READ False
+R-anchor       | R ring by ending rule first variant own+noe | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.00 | C -4.098 E 0.482 held 284 learned 218 | key -7.865 planted -8.460 (limit) | READ False
+          seed 2: back 0.24 | C -4.011 E 0.435 held 283 learned 218 | key -7.934 planted -8.460 (limit) | READ False
+R-anchor       | R ring by ending rule last variant own+noe | latin | plant errors 0.0 seed 1                         under a null
+          seed 1: back 0.82 | C -3.352 E 0.765 held 289 learned 218 | key -7.581 planted -7.609 (limit) | line 20/20 | adjust 18/19 | READ False
+          seed 2: back 0.71 | C -3.352 E 0.765 held 289 learned 218 | key -7.581 planted -7.609 (limit) | line 20/20
+R-anchor       | [merge] R ring by prefix rule tall | latin | plant errors 0.0 seed 1                                 under a null
+          seed 1: back 0.98 | C -3.254 E 0.872 held 289 learned 218 | key -7.391 planted -7.429 | line 20/20 | adjust 20/20 | r2_order 20/20
+          seed 2: back 0.96 | C -3.262 E 0.841 held 289 learned 218 | key -7.451 planted -7.429 | line 20/20 | adjust 20/20 | r2_order 19/20 | READ False
+R-anchor       | [merge] R ring by prefix rule first | latin | plant errors 0.0 seed 1                                under a null
+          seed 1: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 20/20
+          seed 2: back 0.70 | C -3.630 E 0.671 held 289 learned 218 | key -7.458 planted -7.458 (limit) | line 20/20 | adjust 20/20 | r2_order 19/18 | READ False
+R-anchor       | [merge] R ring by prefix rule last | latin | plant errors 0.0 seed 1                                 READ
+          seed 1: back 0.97 | C -3.234 E 0.920 held 289 learned 218 | key -7.313 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.234 E 0.920 held 289 learned 218 | key -7.313 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by e rule tall | latin | plant errors 0.0 seed 1                                      READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by e rule first | latin | plant errors 0.0 seed 1                                     READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by e rule last | latin | plant errors 0.0 seed 1                                      READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by ending rule tall | latin | plant errors 0.0 seed 1                                 READ
+          seed 1: back 0.91 | C -3.188 E 0.924 held 289 learned 218 | key -7.337 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.79 | C -3.194 E 0.907 held 289 learned 218 | key -7.384 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by ending rule first | latin | plant errors 0.0 seed 1                                READ
+          seed 1: back 0.98 | C -3.192 E 0.913 held 288 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.192 E 0.913 held 288 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by ending rule last | latin | plant errors 0.0 seed 1                                 plant not back
+          seed 1: back 0.36 | C -3.609 E 0.634 held 287 learned 218 | key -7.715 planted -7.725 (limit) | READ False
+          seed 2: back 0.95 | C -3.435 E 0.744 held 289 learned 218 | key -7.704 planted -7.725
+R-anchor       | [merge] R ring by prefix rule tall variant own+noe | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.27 | C -3.724 E 0.592 held 289 learned 218 | key -7.729 planted -8.145 (limit) | READ False
+          seed 2: back 0.39 | C -3.731 E 0.502 held 289 learned 218 | key -7.741 planted -8.145 (limit) | READ False
+R-anchor       | [merge] R ring by prefix rule first variant own+noe | latin | plant errors 0.0 seed 1                plant not back
+          seed 1: back 0.29 | C -3.740 E 0.535 held 288 learned 218 | key -7.769 planted -8.098 (limit) | READ False
+          seed 2: back 0.52 | C -3.787 E 0.503 held 288 learned 218 | key -7.757 planted -8.098 (limit)
+R-anchor       | [merge] R ring by prefix rule last variant own+noe | latin | plant errors 0.0 seed 1                 READ
+          seed 1: back 0.94 | C -3.181 E 0.775 held 289 learned 218 | key -7.377 planted -7.418 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.181 E 0.775 held 289 learned 218 | key -7.377 planted -7.418 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by e rule tall variant own+noe | latin | plant errors 0.0 seed 1                      plant not back
+          seed 1: back 0.23 | C -3.697 E 0.443 held 287 learned 218 | key -7.748 planted -8.320 (limit) | READ False
+          seed 2: back 0.31 | C -4.040 E 0.418 held 287 learned 218 | key -7.685 planted -8.320 (limit) | READ False
+R-anchor       | [merge] R ring by e rule first variant own+noe | latin | plant errors 0.0 seed 1                     plant not back
+          seed 1: back 0.43 | C -3.962 E 0.574 held 289 learned 218 | key -7.888 planted -8.345 (limit) | READ False
+          seed 2: back 0.43 | C -3.962 E 0.574 held 289 learned 218 | key -7.859 planted -8.345 (limit) | READ False
+R-anchor       | [merge] R ring by e rule last variant own+noe | latin | plant errors 0.0 seed 1                      READ
+          seed 1: back 0.98 | C -3.186 E 0.903 held 289 learned 218 | key -7.312 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.77 | C -3.344 E 0.782 held 289 learned 218 | key -7.320 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-anchor       | [merge] R ring by ending rule tall variant own+noe | latin | plant errors 0.0 seed 1                 plant not back
+          seed 1: back 0.25 | C -3.945 E 0.526 held 289 learned 218 | key -7.763 planted -7.974 (limit) | READ False
+          seed 2: back 0.25 | C -3.945 E 0.526 held 289 learned 218 | key -7.763 planted -7.974 (limit) | READ False
+R-anchor       | [merge] R ring by ending rule first variant own+noe | latin | plant errors 0.0 seed 1                plant not back
+          seed 1: back 0.30 | C -3.730 E 0.606 held 289 learned 218 | key -7.766 planted -8.176 (limit) | READ False
+          seed 2: back 0.30 | C -3.730 E 0.606 held 289 learned 218 | key -7.766 planted -8.176 (limit) | READ False
+R-anchor       | [merge] R ring by ending rule last variant own+noe | latin | plant errors 0.0 seed 1                 under a null
+          seed 1: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20 | r2_order 19/20 | READ False
+          seed 2: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20 | adjust 20/20
+A-anchor       | A first line streams 1 keys shared rule tall variant own | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.10 | C -4.273 E 0.502 held 225 learned 191 | key -7.106 planted -7.035 (search) | READ False
+          seed 2: back 0.19 | C -4.350 E 0.413 held 225 learned 191 | key -7.088 planted -7.035 (search) | READ False
+A-anchor       | A digits_e line streams 1 keys shared rule tall variant own | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.50 | C -3.882 E 0.439 held 230 learned 188 | key -7.037 planted -7.100 (limit) | READ False
+          seed 2: back 0.59 | C -3.850 E 0.400 held 230 learned 188 | key -7.041 planted -7.100 (limit)
+A-anchor       | A first line streams 1 keys shared rule first variant own | latin | plant errors 0.0 seed 1          plant not back
+          seed 1: back 0.05 | C -4.554 E 0.436 held 241 learned 191 | key -7.117 planted -7.066 (search) | READ False
+          seed 2: back 0.11 | C -4.345 E 0.361 held 241 learned 191 | key -7.020 planted -7.066 (limit) | READ False
+A-anchor       | A first line streams 2 keys shared rule tall variant own | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.05 | C -4.308 E 0.376 held 245 learned 192 | key -7.103 planted -7.037 (search) | READ False
+          seed 2: back 0.20 | C -4.250 E 0.416 held 245 learned 192 | key -7.139 planted -7.037 (search) | READ False
+A-anchor       | A first line streams 1 keys shared rule tall variant noe | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.47 | C -3.900 E 0.462 held 223 learned 187 | key -7.005 planted -7.059 (limit) | READ False
+          seed 2: back 0.30 | C -4.138 E 0.426 held 223 learned 187 | key -7.026 planted -7.059 (limit) | READ False
+A-anchor       | A digits_e line streams 1 keys shared rule tall variant noe | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.78 | C -3.724 E 0.522 held 230 learned 178 | key -6.791 planted -6.945 (limit)
+          seed 2: back 0.39 | C -3.689 E 0.478 held 230 learned 178 | key -6.940 planted -6.945 (limit) | READ False
+A-anchor       | A first line streams 1 keys shared rule first variant noe | latin | plant errors 0.0 seed 1          plant not back
+          seed 1: back 0.09 | C -4.340 E 0.488 held 248 learned 194 | key -7.133 planted -7.082 (search) | READ False
+          seed 2: back 0.11 | C -4.283 E 0.524 held 248 learned 194 | key -7.068 planted -7.082 (limit) | READ False
+A-anchor       | A first line streams 2 keys shared rule tall variant noe | latin | plant errors 0.0 seed 1           plant not back
+          seed 1: back 0.04 | C -4.241 E 0.410 held 239 learned 184 | key -6.987 planted -6.994 (limit) | READ False
+          seed 2: back 0.13 | C -4.162 E 0.439 held 239 learned 184 | key -6.925 planted -6.994 (limit) | READ False
+A-anchor       | A first line streams 1 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.11 | C -4.166 E 0.452 held 237 learned 192 | key -7.040 planted -7.050 (limit) | READ False
+          seed 2: back 0.14 | C -4.274 E 0.384 held 237 learned 192 | key -7.115 planted -7.050 (search) | READ False
+A-anchor       | A digits_e line streams 1 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.29 | C -4.097 E 0.485 held 235 learned 188 | key -7.174 planted -7.002 (search) | READ False
+          seed 2: back 0.32 | C -3.863 E 0.532 held 235 learned 188 | key -7.250 planted -7.002 (search) | READ False
+A-anchor       | A first line streams 1 keys shared rule first variant own+noe | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.18 | C -4.332 E 0.506 held 249 learned 181 | key -6.949 planted -7.010 (limit) | READ False
+          seed 2: back 0.08 | C -4.320 E 0.349 held 249 learned 181 | key -6.936 planted -7.010 (limit) | READ False
+A-anchor       | A first line streams 2 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.02 | C -4.316 E 0.306 held 242 learned 201 | key -7.184 planted -7.083 (search) | READ False
+          seed 2: back 0.11 | C -4.357 E 0.368 held 242 learned 201 | key -7.199 planted -7.083 (search) | READ False
+A-anchor       | [merge] A first line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1               plant not back
+          seed 1: back 0.35 | C -4.185 E 0.477 held 241 learned 190 | key -6.969 planted -7.039 (limit) | READ False
+          seed 2: back 0.14 | C -4.226 E 0.390 held 241 learned 190 | key -6.970 planted -7.039 (limit) | READ False
+A-anchor       | [merge] A digits_e line streams 1 keys shared rule tall | latin | plant errors 0.0 seed 1            under line
+          seed 1: back 0.61 | C -3.503 E 0.534 held 232 learned 175 | key -6.900 planted -6.922 (limit) | line 20/18 | READ False
+          seed 2: back 0.78 | C -3.377 E 0.793 held 232 learned 175 | key -6.783 planted -6.922 (limit)
+A-anchor       | [merge] A first line streams 1 keys shared rule first | latin | plant errors 0.0 seed 1              plant not back
+          seed 1: back 0.12 | C -4.401 E 0.457 held 265 learned 200 | key -7.080 planted -7.227 (limit) | READ False
+          seed 2: back 0.15 | C -4.398 E 0.460 held 265 learned 200 | key -7.067 planted -7.227 (limit) | READ False
+A-anchor       | [merge] A first line streams 2 keys shared rule tall | latin | plant errors 0.0 seed 1               plant not back
+          seed 1: back 0.14 | C -4.022 E 0.384 held 237 learned 195 | key -7.132 planted -7.052 (search) | READ False
+          seed 2: back 0.05 | C -4.174 E 0.468 held 237 learned 195 | key -7.142 planted -7.052 (search) | READ False
+A-anchor       | [merge] A first line streams 1 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.12 | C -4.367 E 0.461 held 243 learned 178 | key -6.925 planted -6.996 (limit) | READ False
+          seed 2: back 0.08 | C -4.189 E 0.527 held 243 learned 178 | key -6.992 planted -6.996 (limit) | READ False
+A-anchor       | [merge] A digits_e line streams 1 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.01 | C -4.143 E 0.357 held 244 learned 179 | key -7.123 planted -7.207 (limit) | READ False
+          seed 2: back 0.09 | C -4.249 E 0.471 held 244 learned 179 | key -7.087 planted -7.207 (limit) | READ False
+A-anchor       | [merge] A first line streams 1 keys shared rule first variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.18 | C -4.309 E 0.415 held 246 learned 193 | key -7.045 planted -7.053 (limit) | READ False
+          seed 2: back 0.19 | C -4.354 E 0.480 held 246 learned 193 | key -7.032 planted -7.053 (limit) | READ False
+A-anchor       | [merge] A first line streams 2 keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.05 | C -4.181 E 0.445 held 238 learned 193 | key -7.147 planted -7.045 (search) | READ False
+          seed 2: back 0.07 | C -4.360 E 0.416 held 238 learned 193 | key -7.163 planted -7.045 (search) | READ False
+S-anchor       | S k2s4 line anchors first keys shared rule tall variant own | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.10 | C -3.890 E 0.537 held 123 learned 101 | key -6.129 planted -6.261 (limit) | READ False
+          seed 2: back 0.14 | C -3.991 E 0.512 held 123 learned 101 | key -6.115 planted -6.261 (limit) | READ False
+S-anchor       | S k2s4 line anchors sum keys shared rule tall variant own | latin | plant errors 0.0 seed 1          plant not back
+          seed 1: back 0.04 | C -3.900 E 0.553 held 114 learned 101 | key -6.125 planted -6.261 (limit) | READ False
+          seed 2: back 0.05 | C -3.941 E 0.386 held 114 learned 101 | key -6.068 planted -6.261 (limit) | READ False
+S-anchor       | S k2s4 line anchors first keys shared rule tall variant noe | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.10 | C -4.012 E 0.488 held 125 learned 101 | key -6.034 planted -6.261 (limit) | READ False
+          seed 2: back 0.14 | C -4.035 E 0.448 held 125 learned 101 | key -6.089 planted -6.261 (limit) | READ False
+S-anchor       | S k2s4 line anchors sum keys shared rule tall variant noe | latin | plant errors 0.0 seed 1          plant not back
+          seed 1: back 0.09 | C -4.114 E 0.421 held 126 learned 101 | key -6.025 planted -6.261 (limit) | READ False
+          seed 2: back 0.03 | C -3.949 E 0.556 held 126 learned 101 | key -6.077 planted -6.261 (limit) | READ False
+S-anchor       | S k2s4 line anchors first keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.05 | C -3.811 E 0.436 held 126 learned 101 | key -5.967 planted -6.261 (limit) | READ False
+          seed 2: back 0.02 | C -3.963 E 0.484 held 126 learned 101 | key -5.996 planted -6.261 (limit) | READ False
+S-anchor       | S k2s4 line anchors sum keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.04 | C -3.961 E 0.354 held 113 learned 101 | key -6.155 planted -6.261 (limit) | READ False
+          seed 2: back 0.11 | C -3.962 E 0.407 held 113 learned 101 | key -6.136 planted -6.261 (limit) | READ False
+S-anchor       | [merge] S k2s4 line anchors first keys shared rule tall | latin | plant errors 0.0 seed 1            plant not back
+          seed 1: back 0.11 | C -3.941 E 0.548 held 126 learned 101 | key -6.062 planted -6.261 (limit) | READ False
+          seed 2: back 0.05 | C -4.011 E 0.405 held 126 learned 101 | key -6.137 planted -6.261 (limit) | READ False
+S-anchor       | [merge] S k2s4 line anchors sum keys shared rule tall | latin | plant errors 0.0 seed 1              plant not back
+          seed 1: back 0.07 | C -4.001 E 0.404 held 114 learned 101 | key -6.172 planted -6.261 (limit) | READ False
+          seed 2: back 0.03 | C -3.989 E 0.439 held 114 learned 101 | key -6.118 planted -6.261 (limit) | READ False
+S-anchor       | [merge] S k2s4 line anchors first keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.18 | C -3.940 E 0.471 held 119 learned 101 | key -6.140 planted -6.261 (limit) | READ False
+          seed 2: back 0.03 | C -3.944 E 0.378 held 119 learned 101 | key -6.090 planted -6.261 (limit) | READ False
+S-anchor       | [merge] S k2s4 line anchors sum keys shared rule tall variant own+noe | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.02 | C -3.983 E 0.460 held 113 learned 101 | key -6.104 planted -6.261 (limit) | READ False
+          seed 2: back 0.02 | C -3.944 E 0.425 held 113 learned 101 | key -6.109 planted -6.261 (limit) | READ False
+B-merge        | [merge] B k2s4 line anchors first rule tall | latin | plant errors 0.0 seed 1                        plant not back
+          seed 1: back 0.06 | C -4.061 E 0.405 held 126 learned 102 | key -6.202 planted -6.565 (limit) | READ False
+          seed 2: back 0.05 | C -4.079 E 0.484 held 126 learned 102 | key -6.083 planted -6.565 (limit) | READ False
+B-merge        | [merge] B k2s4 line anchors sum rule tall | latin | plant errors 0.0 seed 1                          plant not back
+          seed 1: back 0.10 | C -4.056 E 0.622 held 135 learned 102 | key -6.115 planted -6.335 (limit) | READ False
+          seed 2: back 0.10 | C -4.246 E 0.385 held 135 learned 102 | key -6.120 planted -6.335 (limit) | READ False
+B-merge        | [merge] B k3sum line anchors first rule tall | latin | plant errors 0.0 seed 1                       plant not back
+          seed 1: back 0.01 | C -3.629 E 0.453 held 75 learned 64 | key -5.005 planted -5.614 (limit) | READ False
+          seed 2: back 0.07 | C -3.572 E 0.360 held 75 learned 64 | key -5.004 planted -5.614 (limit) | READ False
+B-merge        | [merge] B k3sum line anchors sum rule tall | latin | plant errors 0.0 seed 1                         plant not back
+          seed 1: back 0.08 | C -3.921 E 0.435 held 85 learned 64 | key -4.912 planted -5.614 (limit) | READ False
+          seed 2: back 0.05 | C -3.861 E 0.541 held 85 learned 64 | key -4.934 planted -5.614 (limit) | READ False
+section-anchor | [merge] sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.10 | C -4.453 E 0.389 held 275 learned 218 | settings hit 0.21 / 0.06 | READ False
+          seed 2: back 0.09 | C -4.279 E 0.359 held 273 learned 218 | settings hit 0.21 / 0.00 | READ False
+section-anchor | [merge] sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1    plant not back
+          seed 1: back 0.27 | C -4.117 E 0.452 held 281 learned 218 | settings hit 0.79 / 0.68 | READ False
+          seed 2: back 0.51 | C -4.045 E 0.566 held 281 learned 218 | settings hit 1.00 / 0.75
+section-anchor | [merge] sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 READ
+          seed 1: back 0.93 | C -3.290 E 0.779 held 276 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.63 | C -3.840 E 0.674 held 276 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section-anchor | [merge] sum near anchor tall bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.18 | C -4.369 E 0.466 held 275 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.21 | C -4.374 E 0.476 held 275 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge] sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.12 | C -4.323 E 0.435 held 276 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.13 | C -4.231 E 0.543 held 276 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge] sum near anchor tall bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1 READ
+          seed 1: back 0.90 | C -3.303 E 0.793 held 266 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.93 | C -3.303 E 0.793 held 266 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section-anchor | [merge] sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.07 | C -4.261 E 0.397 held 257 learned 218 | settings hit 0.21 / 0.16 | READ False
+          seed 2: back 0.09 | C -4.212 E 0.448 held 259 learned 218 | settings hit 0.21 / 0.07 | READ False
+section-anchor | [merge] sum near anchor first bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1   plant not back
+          seed 1: back 0.34 | C -4.127 E 0.519 held 285 learned 218 | settings hit 1.00 / 0.74 | READ False
+          seed 2: back 0.52 | C -4.001 E 0.546 held 284 learned 218 | settings hit 1.00 / 0.76
+section-anchor | [merge] sum near anchor first bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.42 | C -4.326 E 0.451 held 277 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.05 | C -4.453 E 0.379 held 277 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge] sum near anchor first bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.29 | C -4.373 E 0.379 held 280 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.91 | C -3.507 E 0.764 held 280 learned 218 | settings hit 1.00 / 1.00
+section-anchor | [merge] sum near anchor first bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.89 | C -3.538 E 0.645 held 276 learned 218 | settings hit 1.00 / 1.00
+          seed 2: back 0.09 | C -4.193 E 0.471 held 276 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge] sum near anchor first bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1 READ
+          seed 1: back 0.94 | C -3.442 E 0.799 held 288 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.56 | C -3.828 E 0.632 held 288 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section-anchor | [noe] sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.13 | C -4.173 E 0.378 held 249 learned 218 | settings hit 0.40 / 0.00 | READ False
+          seed 2: back 0.06 | C -4.283 E 0.387 held 261 learned 218 | settings hit 0.40 / 0.00 | READ False
+section-anchor | [noe] sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.26 | C -3.881 E 0.542 held 288 learned 218 | settings hit 1.00 / 0.94 | READ False
+          seed 2: back 0.26 | C -4.279 E 0.433 held 282 learned 218 | settings hit 0.61 / 0.41 | READ False
+section-anchor | [noe] sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 under line
+          seed 1: back 0.83 | C -3.463 E 0.656 held 288 learned 218 | settings hit 1.00 / 1.00 | line 20/20
+          seed 2: back 0.56 | C -3.983 E 0.510 held 288 learned 218 | settings hit 1.00 / 1.00 | line 20/16 | READ False
+section-anchor | [noe] sum near anchor tall bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 under line
+          seed 1: back 0.79 | C -4.185 E 0.502 held 289 learned 218 | settings hit 1.00 / 1.00 | line 20/18 | READ False
+          seed 2: back 0.94 | C -3.436 E 0.882 held 289 learned 218 | settings hit 1.00 / 1.00
+section-anchor | [noe] sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.25 | C -4.294 E 0.406 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.11 | C -4.487 E 0.502 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [noe] sum near anchor tall bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1   READ
+          seed 1: back 0.99 | C -3.294 E 0.860 held 285 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.97 | C -3.269 E 0.863 held 285 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section-anchor | [noe] sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.06 | C -4.218 E 0.380 held 250 learned 218 | settings hit 0.39 / 0.23 | READ False
+          seed 2: back 0.05 | C -4.177 E 0.306 held 261 learned 218 | settings hit 0.39 / 0.00 | READ False
+section-anchor | [noe] sum near anchor first bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.09 | C -4.250 E 0.467 held 289 learned 218 | settings hit 0.81 / 0.76 | READ False
+          seed 2: back 0.78 | C -3.450 E 0.715 held 288 learned 218 | settings hit 1.00 / 0.94
+section-anchor | [noe] sum near anchor first bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 READ
+          seed 1: back 0.97 | C -3.227 E 0.861 held 281 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+          seed 2: back 0.68 | C -3.681 E 0.658 held 281 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/20 | READ True
+section-anchor | [noe] sum near anchor first bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.89 | C -3.686 E 0.692 held 286 learned 218 | settings hit 1.00 / 1.00
+          seed 2: back 0.29 | C -4.122 E 0.535 held 286 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [noe] sum near anchor first bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.31 | C -4.278 E 0.434 held 267 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.15 | C -4.234 E 0.352 held 267 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [noe] sum near anchor first bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1  plant not back
+          seed 1: back 0.22 | C -4.009 E 0.321 held 268 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.97 | C -3.218 E 0.702 held 268 learned 218 | settings hit 1.00 / 1.00
+section-anchor | [own] sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1        plant not back
+          seed 1: back 0.07 | C -4.145 E 0.413 held 230 learned 218 | settings hit 0.39 / 0.00 | READ False
+          seed 2: back 0.07 | C -4.267 E 0.316 held 247 learned 218 | settings hit 0.39 / 0.07 | READ False
+section-anchor | [own] sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1      plant not back
+          seed 1: back 0.10 | C -4.407 E 0.465 held 282 learned 218 | settings hit 0.79 / 0.55 | READ False
+          seed 2: back 0.08 | C -4.258 E 0.479 held 282 learned 218 | settings hit 0.79 / 0.55 | READ False
+section-anchor | [own] sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.10 | C -4.610 E 0.437 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.09 | C -4.522 E 0.391 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor tall bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.04 | C -4.352 E 0.502 held 285 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.08 | C -4.416 E 0.453 held 285 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.07 | C -4.279 E 0.459 held 279 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.12 | C -4.230 E 0.448 held 279 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor tall bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1   under a null
+          seed 1: back 0.92 | C -3.562 E 0.493 held 231 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20 | signs 20/19 | READ False
+          seed 2: back 0.92 | C -3.562 E 0.493 held 231 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20 | r2_order 20/20 | sections 20/20
+section-anchor | [own] sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1       plant not back
+          seed 1: back 0.08 | C -4.089 E 0.373 held 249 learned 218 | settings hit 0.21 / 0.00 | READ False
+          seed 2: back 0.10 | C -4.207 E 0.464 held 265 learned 218 | settings hit 0.21 / 0.00 | READ False
+section-anchor | [own] sum near anchor first bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1     plant not back
+          seed 1: back 0.16 | C -4.275 E 0.381 held 286 learned 218 | settings hit 0.81 / 0.51 | READ False
+          seed 2: back 0.11 | C -4.334 E 0.458 held 288 learned 218 | settings hit 0.82 / 0.55 | READ False
+section-anchor | [own] sum near anchor first bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.18 | C -4.208 E 0.426 held 279 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.12 | C -4.386 E 0.430 held 279 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor first bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.03 | C -4.334 E 0.537 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.11 | C -4.331 E 0.350 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor first bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.16 | C -4.151 E 0.469 held 286 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.19 | C -4.341 E 0.521 held 286 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [own] sum near anchor first bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1  under a null
+          seed 1: back 0.85 | C -3.494 E 0.533 held 242 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/20
+          seed 2: back 0.85 | C -3.494 E 0.533 held 242 learned 218 | settings hit 1.00 / 1.00 | line 20/20 | adjust 20/19 | READ False
+section-anchor | [merge+noe+own] sum near anchor tall bare common | shift by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.07 | C -4.358 E 0.302 held 255 learned 218 | settings hit 0.21 / 0.12 | READ False
+          seed 2: back 0.10 | C -4.252 E 0.381 held 268 learned 218 | settings hit 0.21 / 0.07 | READ False
+section-anchor | [merge+noe+own] sum near anchor tall bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.17 | C -4.554 E 0.396 held 288 learned 218 | settings hit 0.63 / 0.56 | READ False
+          seed 2: back 0.09 | C -4.403 E 0.535 held 288 learned 218 | settings hit 0.63 / 0.56 | READ False
+section-anchor | [merge+noe+own] sum near anchor tall bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.74 | C -3.943 E 0.637 held 289 learned 218 | settings hit 1.00 / 1.00
+          seed 2: back 0.18 | C -4.266 E 0.484 held 289 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor tall bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.09 | C -3.977 E 0.443 held 280 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.55 | C -3.900 E 0.493 held 280 learned 218 | settings hit 1.00 / 1.00
+section-anchor | [merge+noe+own] sum near anchor tall bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.18 | C -4.312 E 0.473 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.06 | C -4.405 E 0.399 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor tall bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.02 | C -4.215 E 0.331 held 245 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.02 | C -4.142 E 0.416 held 245 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | shift by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.09 | C -4.291 E 0.423 held 267 learned 218 | settings hit 0.21 / 0.14 | READ False
+          seed 2: back 0.11 | C -4.308 E 0.430 held 251 learned 218 | settings hit 0.21 / 0.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | regime2 by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.13 | C -4.223 E 0.450 held 289 learned 218 | settings hit 0.79 / 0.55 | READ False
+          seed 2: back 0.16 | C -4.213 E 0.477 held 289 learned 218 | settings hit 0.79 / 0.31 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | o_regime any by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.09 | C -4.246 E 0.430 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.12 | C -4.374 E 0.437 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | o_regime third by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.19 | C -4.155 E 0.468 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.26 | C -4.280 E 0.426 held 284 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | o_regime half by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.05 | C -4.295 E 0.399 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.08 | C -4.356 E 0.463 held 283 learned 218 | settings hit 1.00 / 1.00 | READ False
+section-anchor | [merge+noe+own] sum near anchor first bare common | sign_place by paragraph | latin | plant errors 0.0 seed 1 plant not back
+          seed 1: back 0.12 | C -4.045 E 0.453 held 214 learned 218 | settings hit 1.00 / 1.00 | READ False
+          seed 2: back 0.87 | C -3.746 E 0.360 held 214 learned 218 | settings hit 1.00 / 1.00
+grouped        | k2s4 line | plant words errors 0.0 seed 1                                                            under line
+          seed 1: back 0.55 | C -3.332 E 0.574 held 129 learned 102 | key -6.282 planted -6.256 (search) | line 20/17 | READ False
+          seed 2: back 0.96 | C -3.339 E 0.473 held 129 learned 102 | key -6.256 planted -6.256
+grouped        | k2s4 paragraph | plant words errors 0.0 seed 1                                                       under line
+          seed 1: back 0.80 | C -3.540 E 0.597 held 144 learned 108 | key -6.311 planted -6.354 (limit) | line 20/20
+          seed 2: back 0.84 | C -3.735 E 0.556 held 144 learned 108 | key -6.307 planted -6.354 (limit) | line 20/17 | READ False
+grouped        | k2s4 page | plant words errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.30 | C -3.482 E 0.451 held 144 learned 108 | key -6.393 planted -6.354 (search) | READ False
+          seed 2: back 0.38 | C -3.481 E 0.479 held 144 learned 108 | key -6.443 planted -6.354 (search) | READ False
+grouped        | k2s6 line | plant words errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.21 | C -3.803 E 0.680 held 125 learned 102 | key -5.740 planted -6.196 (limit) | READ False
+          seed 2: back 0.02 | C -3.873 E 0.544 held 125 learned 102 | key -5.686 planted -6.196 (limit) | READ False
+grouped        | k2s6 paragraph | plant words errors 0.0 seed 1                                                       plant not back
+          seed 1: back 0.00 | C -4.020 E 0.529 held 140 learned 105 | key -5.888 planted -6.319 (limit) | READ False
+          seed 2: back 0.00 | C -4.059 E 0.500 held 140 learned 105 | key -5.893 planted -6.319 (limit) | READ False
+grouped        | k2s6 page | plant words errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.21 | C -4.131 E 0.539 held 141 learned 108 | key -5.973 planted -6.319 (limit) | READ False
+          seed 2: back 0.22 | C -3.636 E 0.525 held 141 learned 108 | key -5.881 planted -6.319 (limit) | READ False
+grouped        | k2s8 line | plant words errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.14 | C -3.753 E 0.521 held 121 learned 102 | key -5.417 planted -6.196 (limit) | READ False
+          seed 2: back 0.04 | C -3.656 E 0.537 held 121 learned 102 | key -5.407 planted -6.196 (limit) | READ False
+grouped        | k2s8 paragraph | plant words errors 0.0 seed 1                                                       plant not back
+          seed 1: back 0.00 | C -4.084 E 0.403 held 124 learned 105 | key -5.640 planted -6.319 (limit) | READ False
+          seed 2: back 0.00 | C -3.929 E 0.524 held 124 learned 105 | key -5.581 planted -6.319 (limit) | READ False
+grouped        | k2s8 page | plant words errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.04 | C -3.858 E 0.489 held 133 learned 108 | key -5.650 planted -6.319 (limit) | READ False
+          seed 2: back 0.08 | C -3.989 E 0.466 held 133 learned 108 | key -5.656 planted -6.319 (limit) | READ False
+grouped        | k3prefix line | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.573 E 0.672 held 61 learned 51 | key -5.170 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.561 E 0.639 held 61 learned 51 | key -5.152 planted -5.725 (limit) | READ False
+grouped        | k3prefix paragraph | plant words errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.20 | C -3.513 E 0.522 held 90 learned 71 | key -5.444 planted -5.800 (limit) | READ False
+          seed 2: back 0.29 | C -3.500 E 0.689 held 90 learned 71 | key -5.355 planted -5.800 (limit) | READ False
+grouped        | k3prefix page | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.44 | C -3.496 E 0.483 held 91 learned 72 | key -5.515 planted -5.793 (limit) | READ False
+          seed 2: back 0.43 | C -3.421 E 0.582 held 91 learned 72 | key -5.556 planted -5.793 (limit) | READ False
+grouped        | k3e line | plant words errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.543 E 0.603 held 63 learned 51 | key -4.978 planted -5.614 (limit) | READ False
+          seed 2: back 0.00 | C -3.403 E 0.540 held 63 learned 51 | key -4.913 planted -5.614 (limit) | READ False
+grouped        | k3e paragraph | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.07 | C -3.568 E 0.532 held 94 learned 71 | key -5.324 planted -5.804 (limit) | READ False
+          seed 2: back 0.13 | C -3.617 E 0.596 held 94 learned 71 | key -5.327 planted -5.804 (limit) | READ False
+grouped        | k3e page | plant words errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.10 | C -3.422 E 0.645 held 93 learned 72 | key -5.478 planted -5.843 (limit) | READ False
+          seed 2: back 0.47 | C -3.517 E 0.516 held 93 learned 72 | key -5.451 planted -5.843 (limit) | READ False
+grouped        | k3ending line | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.611 E 0.383 held 60 learned 51 | key -4.650 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.447 E 0.567 held 60 learned 51 | key -4.726 planted -5.725 (limit) | READ False
+grouped        | k3ending paragraph | plant words errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.40 | C -3.513 E 0.717 held 92 learned 71 | key -5.292 planted -5.800 (limit) | READ False
+          seed 2: back 0.37 | C -3.488 E 0.446 held 92 learned 71 | key -5.283 planted -5.800 (limit) | READ False
+grouped        | k3ending page | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.12 | C -3.655 E 0.438 held 89 learned 72 | key -5.185 planted -5.793 (limit) | READ False
+          seed 2: back 0.00 | C -3.654 E 0.628 held 78 learned 71 | key -5.398 planted -5.793 (limit) | READ False
+grouped        | k3sum line | plant words errors 0.0 seed 1                                                           plant not back
+          seed 1: back 0.00 | C -3.480 E 0.459 held 61 learned 51 | key -4.707 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.620 E 0.689 held 61 learned 51 | key -4.687 planted -5.725 (limit) | READ False
+grouped        | k3sum paragraph | plant words errors 0.0 seed 1                                                      plant not back
+          seed 1: back 0.00 | C -3.795 E 0.500 held 76 learned 67 | key -5.236 planted -5.800 (limit) | READ False
+          seed 2: back 0.00 | C -3.742 E 0.618 held 76 learned 67 | key -5.190 planted -5.800 (limit) | READ False
+grouped        | k3sum page | plant words errors 0.0 seed 1                                                           plant not back
+          seed 1: back 0.27 | C -3.663 E 0.559 held 84 learned 72 | key -5.317 planted -5.793 (limit) | READ False
+          seed 2: back 0.10 | C -3.643 E 0.559 held 84 learned 72 | key -5.312 planted -5.793 (limit) | READ False
+grouped        | k4ending line | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.211 E 0.344 held 32 learned 24 | key -3.936 planted -5.504 (limit) | READ False
+          seed 2: back 0.00 | C -3.179 E 0.641 held 39 learned 25 | key -3.888 planted -5.504 (limit) | READ False
+grouped        | k4ending paragraph | plant words errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.00 | C -3.651 E 0.500 held 66 learned 48 | key -5.092 planted -5.367 (limit) | READ False
+          seed 2: back 0.00 | C -3.547 E 0.606 held 66 learned 48 | key -5.110 planted -5.367 (limit) | READ False
+grouped        | k4ending page | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.472 E 0.676 held 71 learned 53 | key -5.339 planted -5.491 (limit) | READ False
+          seed 2: back 0.58 | C -3.251 E 0.574 held 68 learned 53 | key -5.177 planted -5.491 (limit)
+grouped        | k4e line | plant words errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.256 E 0.821 held 39 learned 25 | key -3.887 planted -5.504 (limit) | READ False
+          seed 2: back 0.00 | C -3.003 E 0.667 held 39 learned 25 | key -3.983 planted -5.504 (limit) | READ False
+grouped        | k4e paragraph | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.04 | C -3.126 E 0.328 held 67 learned 52 | key -5.240 planted -5.367 (limit) | READ False
+          seed 2: back 0.62 | C -3.131 E 0.612 held 67 learned 52 | key -5.205 planted -5.367 (limit)
+grouped        | k4e page | plant words errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.422 E 0.578 held 71 learned 53 | key -5.290 planted -5.491 (limit) | READ False
+          seed 2: back 0.00 | C -3.542 E 0.465 held 71 learned 53 | key -5.250 planted -5.491 (limit) | READ False
+grouped        | k4prefix line | plant words errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.190 E 0.579 held 38 learned 25 | key -4.168 planted -5.412 (limit) | READ False
+          seed 2: back 0.00 | C -3.096 E 0.806 held 31 learned 24 | key -4.091 planted -5.412 (limit) | READ False
+grouped        | k4prefix paragraph | plant words errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.00 | C -3.330 E 0.627 held 67 learned 52 | key -5.329 planted -5.464 (limit) | READ False
+          seed 2: back 0.24 | C -3.070 E 0.638 held 69 learned 52 | key -5.338 planted -5.464 (limit) | READ False
+grouped        | k4prefix page | plant words errors 0.0 seed 1                                                        READ
+          seed 1: back 0.74 | C -3.125 E 0.826 held 69 learned 53 | key -5.354 planted -5.475 (limit) | stem 20/20 | line 20/20 | READ True
+          seed 2: back 0.74 | C -3.125 E 0.826 held 69 learned 53 | key -5.354 planted -5.475 (limit) | stem 20/20 | line 20/20 | READ True
+grouped        | k2s4 line | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.93 | C -3.358 E 0.756 held 135 learned 102 | key -6.230 planted -6.256
+          seed 2: back 0.12 | C -3.373 E 0.630 held 135 learned 102 | key -6.295 planted -6.256 (search) | READ False
+grouped        | k2s4 paragraph | plant edits errors 0.0 seed 1                                                       READ
+          seed 1: back 0.83 | C -3.417 E 0.681 held 144 learned 108 | key -6.383 planted -6.354 (search) | stem 20/20 | line 20/20 | READ True
+          seed 2: back 0.77 | C -3.455 E 0.688 held 144 learned 108 | key -6.386 planted -6.354 (search) | stem 20/20 | line 20/20 | READ True
+grouped        | k2s4 page | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.15 | C -3.494 E 0.708 held 144 learned 108 | key -6.458 planted -6.354 (search) | READ False
+          seed 2: back 0.78 | C -3.565 E 0.479 held 144 learned 108 | key -6.318 planted -6.354 (limit)
+grouped        | k2s6 line | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.00 | C -3.857 E 0.580 held 100 learned 88 | key -5.790 planted -6.196 (limit) | READ False
+          seed 2: back 0.00 | C -3.836 E 0.580 held 100 learned 88 | key -5.742 planted -6.196 (limit) | READ False
+grouped        | k2s6 paragraph | plant edits errors 0.0 seed 1                                                       plant not back
+          seed 1: back 0.00 | C -4.167 E 0.453 held 128 learned 105 | key -5.918 planted -6.319 (limit) | READ False
+          seed 2: back 0.00 | C -4.009 E 0.508 held 128 learned 105 | key -5.915 planted -6.319 (limit) | READ False
+grouped        | k2s6 page | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.17 | C -3.648 E 0.603 held 141 learned 108 | key -5.951 planted -6.319 (limit) | READ False
+          seed 2: back 0.15 | C -3.894 E 0.546 held 141 learned 108 | key -5.924 planted -6.319 (limit) | READ False
+grouped        | k2s8 line | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.00 | C -4.049 E 0.556 held 108 learned 88 | key -5.446 planted -6.196 (limit) | READ False
+          seed 2: back 0.00 | C -4.008 E 0.528 held 108 learned 88 | key -5.458 planted -6.196 (limit) | READ False
+grouped        | k2s8 paragraph | plant edits errors 0.0 seed 1                                                       plant not back
+          seed 1: back 0.12 | C -3.857 E 0.542 held 131 learned 108 | key -5.691 planted -6.319 (limit) | READ False
+          seed 2: back 0.08 | C -3.867 E 0.466 held 131 learned 108 | key -5.671 planted -6.319 (limit) | READ False
+grouped        | k2s8 page | plant edits errors 0.0 seed 1                                                            plant not back
+          seed 1: back 0.06 | C -3.963 E 0.492 held 128 learned 108 | key -5.833 planted -6.319 (limit) | READ False
+          seed 2: back 0.13 | C -3.779 E 0.633 held 128 learned 108 | key -5.726 planted -6.319 (limit) | READ False
+grouped        | k3prefix line | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.561 E 0.554 held 56 learned 51 | key -5.125 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.622 E 0.482 held 56 learned 51 | key -5.061 planted -5.725 (limit) | READ False
+grouped        | k3prefix paragraph | plant edits errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.17 | C -3.650 E 0.630 held 81 learned 71 | key -5.454 planted -5.800 (limit) | READ False
+          seed 2: back 0.24 | C -3.502 E 0.654 held 81 learned 71 | key -5.431 planted -5.800 (limit) | READ False
+grouped        | k3prefix page | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.05 | C -3.587 E 0.562 held 89 learned 72 | key -5.503 planted -5.793 (limit) | READ False
+          seed 2: back 0.14 | C -3.624 E 0.742 held 89 learned 72 | key -5.397 planted -5.793 (limit) | READ False
+grouped        | k3e line | plant edits errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.388 E 0.480 held 50 learned 47 | key -4.964 planted -5.614 (limit) | READ False
+          seed 2: back 0.00 | C -3.590 E 0.585 held 65 learned 51 | key -5.011 planted -5.614 (limit) | READ False
+grouped        | k3e paragraph | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.21 | C -3.227 E 0.589 held 90 learned 71 | key -5.288 planted -5.804 (limit) | READ False
+          seed 2: back 0.47 | C -3.342 E 0.700 held 90 learned 71 | key -5.276 planted -5.804 (limit) | READ False
+grouped        | k3e page | plant edits errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.07 | C -3.688 E 0.649 held 94 learned 72 | key -5.323 planted -5.843 (limit) | READ False
+          seed 2: back 0.50 | C -3.552 E 0.638 held 94 learned 72 | key -5.364 planted -5.843 (limit)
+grouped        | k3ending line | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.196 E 0.578 held 45 learned 47 | key -4.681 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.100 E 0.533 held 45 learned 47 | key -4.643 planted -5.725 (limit) | READ False
+grouped        | k3ending paragraph | plant edits errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.22 | C -3.384 E 0.544 held 90 learned 71 | key -5.380 planted -5.800 (limit) | READ False
+          seed 2: back 0.01 | C -3.705 E 0.622 held 90 learned 71 | key -5.315 planted -5.800 (limit) | READ False
+grouped        | k3ending page | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.15 | C -3.542 E 0.533 held 90 learned 72 | key -5.345 planted -5.793 (limit) | READ False
+          seed 2: back 0.00 | C -3.812 E 0.604 held 91 learned 71 | key -5.367 planted -5.793 (limit) | READ False
+grouped        | k3sum line | plant edits errors 0.0 seed 1                                                           plant not back
+          seed 1: back 0.00 | C -3.350 E 0.600 held 50 learned 47 | key -4.611 planted -5.725 (limit) | READ False
+          seed 2: back 0.00 | C -3.308 E 0.480 held 50 learned 47 | key -4.639 planted -5.725 (limit) | READ False
+grouped        | k3sum paragraph | plant edits errors 0.0 seed 1                                                      plant not back
+          seed 1: back 0.13 | C -3.588 E 0.622 held 90 learned 71 | key -5.157 planted -5.800 (limit) | READ False
+          seed 2: back 0.00 | C -3.506 E 0.378 held 90 learned 71 | key -5.221 planted -5.800 (limit) | READ False
+grouped        | k3sum page | plant edits errors 0.0 seed 1                                                           plant not back
+          seed 1: back 0.03 | C -3.502 E 0.568 held 81 learned 72 | key -5.328 planted -5.793 (limit) | READ False
+          seed 2: back 0.18 | C -3.766 E 0.457 held 81 learned 72 | key -5.328 planted -5.793 (limit) | READ False
+grouped        | k4ending line | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -2.936 E 0.478 held 23 learned 24 | key -4.224 planted -5.504 (limit) | READ False
+          seed 2: back 0.00 | C -2.882 E 0.652 held 23 learned 24 | key -4.185 planted -5.504 (limit) | READ False
+grouped        | k4ending paragraph | plant edits errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.69 | C -3.300 E 0.687 held 67 learned 52 | key -5.162 planted -5.367 (limit)
+          seed 2: back 0.37 | C -3.212 E 0.403 held 67 learned 52 | key -5.203 planted -5.367 (limit) | READ False
+grouped        | k4ending page | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.500 E 0.479 held 71 learned 53 | key -5.275 planted -5.491 (limit) | READ False
+          seed 2: back 0.00 | C -3.482 E 0.521 held 71 learned 53 | key -5.279 planted -5.491 (limit) | READ False
+grouped        | k4e line | plant edits errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.200 E 0.615 held 26 learned 24 | key -3.880 planted -5.504 (limit) | READ False
+          seed 2: back 0.00 | C -3.328 E 0.359 held 39 learned 25 | key -3.983 planted -5.504 (limit) | READ False
+grouped        | k4e paragraph | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.477 E 0.478 held 67 learned 48 | key -5.091 planted -5.367 (limit) | READ False
+          seed 2: back 0.00 | C -3.235 E 0.612 held 67 learned 52 | key -5.132 planted -5.367 (limit) | READ False
+grouped        | k4e page | plant edits errors 0.0 seed 1                                                             plant not back
+          seed 1: back 0.00 | C -3.463 E 0.521 held 71 learned 53 | key -5.287 planted -5.491 (limit) | READ False
+          seed 2: back 0.00 | C -3.561 E 0.549 held 71 learned 53 | key -5.306 planted -5.491 (limit) | READ False
+grouped        | k4prefix line | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.00 | C -3.087 E 0.645 held 31 learned 24 | key -3.923 planted -5.412 (limit) | READ False
+          seed 2: back 0.00 | C -3.053 E 0.816 held 38 learned 25 | key -3.994 planted -5.412 (limit) | READ False
+grouped        | k4prefix paragraph | plant edits errors 0.0 seed 1                                                   plant not back
+          seed 1: back 0.24 | C -3.052 E 0.657 held 67 learned 52 | key -5.176 planted -5.464 (limit) | READ False
+          seed 2: back 0.00 | C -3.103 E 0.656 held 64 learned 51 | key -5.230 planted -5.464 (limit) | READ False
+grouped        | k4prefix page | plant edits errors 0.0 seed 1                                                        plant not back
+          seed 1: back 0.72 | C -3.151 E 0.586 held 70 learned 53 | key -5.338 planted -5.475 (limit)
+          seed 2: back 0.00 | C -3.487 E 0.578 held 71 learned 53 | key -5.353 planted -5.475 (limit) | READ False
+R-noe          | [noe] R ring by prefix rule tall | latin | plant errors 0.0 seed 1                                   under a null
+          seed 1: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/19 | READ False
+          seed 2: back 0.74 | C -3.308 E 0.875 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20
+R-noe          | [noe] R ring by prefix rule first | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.82 | C -3.352 E 0.765 held 289 learned 218 | key -7.581 planted -7.609 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.82 | C -3.352 E 0.765 held 289 learned 218 | key -7.581 planted -7.609 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by prefix rule last | latin | plant errors 0.0 seed 1                                   READ
+          seed 1: back 0.82 | C -3.252 E 0.869 held 289 learned 218 | key -7.391 planted -7.429 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.73 | C -3.255 E 0.844 held 289 learned 218 | key -7.391 planted -7.429 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by e rule tall | latin | plant errors 0.0 seed 1                                        READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by e rule first | latin | plant errors 0.0 seed 1                                       READ
+          seed 1: back 0.71 | C -3.184 E 0.917 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.349 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by e rule last | latin | plant errors 0.0 seed 1                                        READ
+          seed 1: back 0.97 | C -3.292 E 0.841 held 289 learned 218 | key -7.322 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.292 E 0.841 held 289 learned 218 | key -7.322 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by ending rule tall | latin | plant errors 0.0 seed 1                                   READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by ending rule first | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.74 | C -3.308 E 0.875 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [noe] R ring by ending rule last | latin | plant errors 0.0 seed 1                                   under a null
+          seed 1: back 0.88 | C -3.309 E 0.813 held 289 learned 218 | key -7.531 planted -7.458 (search) | line 20/20 | adjust 17/15 | READ False
+          seed 2: back 1.00 | C -3.275 E 0.837 held 289 learned 218 | key -7.458 planted -7.458 | line 20/20
+R-noe          | [merge+noe] R ring by prefix rule tall | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.97 | C -3.275 E 0.844 held 289 learned 218 | key -7.424 planted -7.440 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.97 | C -3.275 E 0.844 held 289 learned 218 | key -7.424 planted -7.440 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by prefix rule first | latin | plant errors 0.0 seed 1                            plant not back
+          seed 1: back 0.81 | C -3.886 E 0.488 held 289 learned 218 | key -7.619 planted -7.725 (limit)
+          seed 2: back 0.30 | C -3.811 E 0.533 held 289 learned 218 | key -7.651 planted -7.725 (limit) | READ False
+R-noe          | [merge+noe] R ring by prefix rule last | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.74 | C -3.308 E 0.875 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.74 | C -3.308 E 0.875 held 289 learned 218 | key -7.341 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by e rule tall | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.349 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.74 | C -3.308 E 0.875 held 289 learned 218 | key -7.419 planted -7.378 (search) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by e rule first | latin | plant errors 0.0 seed 1                                 READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.94 | C -3.238 E 0.872 held 289 learned 218 | key -7.349 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by e rule last | latin | plant errors 0.0 seed 1                                  READ
+          seed 1: back 0.89 | C -3.187 E 0.775 held 289 learned 218 | key -7.320 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.68 | C -3.283 E 0.754 held 289 learned 218 | key -7.398 planted -7.378 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by ending rule tall | latin | plant errors 0.0 seed 1                             READ
+          seed 1: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by ending rule first | latin | plant errors 0.0 seed 1                            READ
+          seed 1: back 0.85 | C -3.186 E 0.920 held 289 learned 218 | key -7.424 planted -7.378 (search) | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+          seed 2: back 0.98 | C -3.186 E 0.920 held 289 learned 218 | key -7.341 planted -7.378 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+R-noe          | [merge+noe] R ring by ending rule last | latin | plant errors 0.0 seed 1                             under a null
+          seed 1: back 0.57 | C -3.275 E 0.844 held 289 learned 218 | key -7.496 planted -7.440 (search) | line 20/20 | adjust 10/18 | READ False
+          seed 2: back 0.97 | C -3.275 E 0.844 held 289 learned 218 | key -7.424 planted -7.440 | line 20/20
+
+cells by family and state
+   A        READ             2
+   A        plant not back   40
+   A        under a null     2
+   A        under line       4
+   A-anchor plant not back   19
+   A-anchor under line       1
+   B        plant not back   36
+   B-merge  plant not back   4
+   C        READ             3
+   C        plant not back   2
+   C        under a null     2
+   C        under line       2
+   R        READ             6
+   R        plant not back   1
+   R        under a null     2
+   R-anchor READ             16
+   R-anchor plant not back   21
+   R-anchor under a null     6
+   R-anchor under line       2
+   R-noe    READ             14
+   R-noe    plant not back   1
+   R-noe    under a null     3
+   S        plant not back   18
+   S-anchor plant not back   10
+   grouped  READ             2
+   grouped  plant not back   56
+   grouped  under line       2
+   pair     plant not back   32
+   section  READ             1
+   section  plant not back   26
+   section  under a null     4
+   section  under line       2
+   section-anchor READ             5
+   section-anchor plant not back   39
+   section-anchor under a null     2
+   section-anchor under line       2

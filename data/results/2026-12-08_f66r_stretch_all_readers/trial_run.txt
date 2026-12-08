@@ -1,0 +1,7 @@
+a trial part (two jobs of family R, text and the null `line` under seeds 1 and 2) computed on the building machine and on a machine of the pool; x86_64 both
+per row: the same or the draws that differ (draw: C here / C there, E here / E there)
+
+seed 1 text: here C -3.2749 E 0.8374 | there C -3.2749 E 0.8374 | same
+seed 1 line: 19 of 20 draws the same; draw 11: C -4.331 / -4.2453, E 0.4286 / 0.446
+seed 2 text: here C -3.2749 E 0.8374 | there C -3.2749 E 0.8374 | same
+seed 2 line: 19 of 20 draws the same; draw 0: C -4.1845 / -4.2029, E 0.4146 / 0.4599
