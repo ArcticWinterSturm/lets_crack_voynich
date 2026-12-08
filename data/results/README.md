@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-849 běhů, 45 obalů rodin; výsledek zapsaný u 539, „nezapsáno“ u 310.
+850 běhů, 45 obalů rodin; výsledek zapsaný u 540, „nezapsáno“ u 310.
+
+## 2026-12-08
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [skip_step_two_discs](2026-12-08_skip_step_two_discs/README.md) | — | krok jako pravidlo ne: natočení, které píše `qokeody` a `qokeeody`, s vynechaným `o` píše `qokedy` a `qokeedy` (z téhož paprsku), jiná slova na `-edy` ne; sousední úseky `-eody` a `-edy` společné natočení nesdílejí lépe než kolo s rozdanými položkami a než posunuté hranice; ze stavu kola se `o` předpovědět nedá, obě podoby píše tentýž paprsek. Na rukou 2 a 3 píše nakreslené kolo s krokem víc slov na `-edy` než rozdaná kola, ale celý rozdíl jsou `qokedy` a `qokeedy`, tedy jeden řez `qok|ar` nad `oteeody` (I290) spočítaný stokrát | I425 | `workbench/b0/2026-12-08_vynech/skip_measure.py (součty), skip_describe.py (tabulky), skip_show.py (ukázky), two_pointers.py (dva ukazatele, lavice), společné skip_common.py; komponenta scripts/box/wheel/two_discs.py` |
 
 ## 2026-12-07
 
