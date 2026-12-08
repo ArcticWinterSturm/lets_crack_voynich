@@ -1,0 +1,49 @@
+unit f66r>f57r+f88v; rule: C and E above all 20 draws of every null of the axis, under both seeds of the search
+
+C: registration 195656738d2e6f09e8a9265bc1e7d35d77a3a7ebb2cc03363c496e099a86ca4d, 1 cells
+   f66r>f57r+f88v 3 pages | C ring by e rule tall | latin | manuscript                              no
+        seed 1: C -4.185 E 0.358 held 218 learned 289 | line 12/1 | READ False
+        plant  : back 1.00 | C -3.530 E 0.706 held 218 learned 289 | key -7.958 planted -7.958 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        seed 2: C -4.155 E 0.468 held 218 learned 289 | line 10/10 | READ False
+        plant  : back 1.00 | C -3.530 E 0.706 held 218 learned 289 | key -7.958 planted -7.958 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+
+R: registration 1288b682d2c9048fc6ba95ec7cff52f6687d68cb357bada14b4b5326c6225c2c, 4 cells
+   f66r>f57r+f88v 3 pages | R ring by prefix rule first | latin | manuscript                        no
+        seed 1: C -4.120 E 0.486 held 218 learned 289 | line 18/10 | READ False
+        plant  : back 1.00 | C -3.357 E 0.739 held 218 learned 289 | key -7.760 planted -7.760 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        seed 2: C -4.166 E 0.459 held 218 learned 289 | line 14/6 | READ False
+        plant  : back 1.00 | C -3.357 E 0.739 held 218 learned 289 | key -7.760 planted -7.760 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+   f66r>f57r+f88v 3 pages | R ring by prefix rule last | latin | manuscript                         no
+        seed 1: C -4.089 E 0.406 held 217 learned 289 | line 12/1 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.693 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        seed 2: C -4.025 E 0.388 held 214 learned 289 | line 16/1 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.693 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+   f66r>f57r+f88v 3 pages | R ring by e rule tall | latin | manuscript                              no
+        seed 1: C -4.093 E 0.472 held 218 learned 289 | line 19/7 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.693 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        seed 2: C -3.950 E 0.505 held 218 learned 289 | line 20/16 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.693 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+   f66r>f57r+f88v 3 pages | R ring by ending rule tall | latin | manuscript                         no
+        seed 1: C -4.126 E 0.527 held 218 learned 289 | line 18/20 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.681 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+        seed 2: C -4.373 E 0.527 held 218 learned 289 | line 3/18 | READ False
+        plant  : back 1.00 | C -3.304 E 0.817 held 218 learned 289 | key -7.681 planted -7.693 | line 20/20 | adjust 20/20 | r2_order 20/20 | matched 20/20 | READ True
+
+A: registration 92e6bdcc3f0f31bc4ce0555d5ff3a7eb6f7912dda1bee0d70fbdd1710af44495, 3 cells
+   f66r>f57r+f88v 3 pages | A digits_e page streams 1 keys shared rule first | latin | manuscript   no
+        seed 1: C -4.129 E 0.451 held 175 learned 233 | line 1/8 | READ False
+        plant  : back 0.80 | C -3.655 E 0.646 held 161 learned 237 | key -7.283 planted -7.450 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        seed 2: C -3.916 E 0.554 held 175 learned 233 | line 17/15 | READ False
+        plant  : back 0.90 | C -3.451 E 0.652 held 161 learned 237 | key -7.287 planted -7.450 | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+   f66r>f57r+f88v 3 pages | A digits_e line streams 1 keys shared rule last | latin | manuscript    no
+        seed 1: C -4.028 E 0.472 held 144 learned 191 | line 3/15 | READ False
+        plant  : back 0.80 | C -3.473 E 0.643 held 171 learned 236 | key -7.293 planted -7.449 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        seed 2: C -3.797 E 0.451 held 144 learned 191 | line 19/11 | READ False
+        plant  : back 0.77 | C -3.473 E 0.690 held 171 learned 236 | key -7.290 planted -7.449 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+   f66r>f57r+f88v 3 pages | A digits_e paragraph streams 2 keys shared rule first | latin | manuscript no
+        seed 1: C -4.033 E 0.469 held 179 learned 236 | line 7/7 | READ False
+        plant  : back 0.90 | C -3.376 E 0.776 held 183 learned 229 | key -7.309 planted -7.439 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+        seed 2: C -4.057 E 0.508 held 179 learned 236 | line 3/18 | READ False
+        plant  : back 0.88 | C -3.422 E 0.639 held 183 learned 229 | key -7.286 planted -7.439 (limit) | line 20/20 | adjust 20/20 | r2_order 20/20 | READ True
+
+cells that read: 0 of 8

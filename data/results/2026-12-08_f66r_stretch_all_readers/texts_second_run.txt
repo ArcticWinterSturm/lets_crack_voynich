@@ -1,0 +1,21 @@
+R              | R ring by prefix rule tall | latin | manuscript                                                  seed 1 | here C -4.4283 E 0.4325 | file C -4.4283 E 0.4325 | same
+R              | R ring by prefix rule tall | latin | manuscript                                                  seed 2 | here C -4.2804 E 0.4948 | file C -4.2804 E 0.4948 | same
+R              | R ring by prefix rule first | latin | manuscript                                                 seed 1 | here C -4.2732 E 0.4456 | file C -4.2732 E 0.4456 | same
+R              | R ring by prefix rule first | latin | manuscript                                                 seed 2 | here C -4.2733 E 0.4464 | file C -4.2733 E 0.4464 | same
+R              | R ring by prefix rule last | latin | manuscript                                                  seed 1 | here C -4.1056 E 0.3889 | file C -4.1056 E 0.3889 | same
+R              | R ring by prefix rule last | latin | manuscript                                                  seed 2 | here C -4.0448 E 0.4965 | file C -4.0448 E 0.4965 | same
+R              | R ring by e rule tall | latin | manuscript                                                       seed 1 | here C -4.3942 E 0.3519 | file C -4.3942 E 0.3519 | same
+R              | R ring by e rule tall | latin | manuscript                                                       seed 2 | here C -4.4317 E 0.5017 | file C -4.4317 E 0.5017 | same
+R              | R ring by e rule first | latin | manuscript                                                      seed 1 | here C -4.3946 E 0.3965 | file C -4.3946 E 0.3965 | same
+R              | R ring by e rule first | latin | manuscript                                                      seed 2 | here C -4.3190 E 0.3965 | file C -4.3190 E 0.3965 | same
+R              | R ring by ending rule tall | latin | manuscript                                                  seed 1 | here C -4.2809 E 0.4437 | file C -4.2809 E 0.4437 | same
+R              | R ring by ending rule tall | latin | manuscript                                                  seed 2 | here C -4.2809 E 0.4437 | file C -4.2809 E 0.4437 | same
+A              | A digits_e line streams 2 keys shared rule tall | latin | manuscript                             seed 1 | here C -3.9710 E 0.4190 | file C -3.9710 E 0.4190 | same
+A              | A digits_e line streams 2 keys shared rule tall | latin | manuscript                             seed 2 | here C -4.0460 E 0.3857 | file C -4.0460 E 0.3857 | same
+A              | A digits_e paragraph streams 2 keys shared rule first | latin | manuscript                       seed 1 | here C -4.0862 E 0.4279 | file C -4.0862 E 0.4279 | same
+A              | A digits_e paragraph streams 2 keys shared rule first | latin | manuscript                       seed 2 | here C -4.0838 E 0.5270 | file C -4.0838 E 0.5270 | same
+grouped        | k4prefix page | manuscript                                                                       seed 1 | here C -3.6102 E 0.4677 | file C -3.6102 E 0.4677 | same
+grouped        | k4prefix page | manuscript                                                                       seed 2 | here C -3.6556 E 0.6129 | file C -3.6556 E 0.6129 | same
+grouped        | k2s4 paragraph | manuscript                                                                      seed 1 | here C -4.2894 E 0.4722 | file C -4.2894 E 0.4722 | same
+grouped        | k2s4 paragraph | manuscript                                                                      seed 2 | here C -4.0841 E 0.5571 | file C -4.0841 E 0.5571 | same
+text rows the same here and in the file: 20; other: 0

@@ -1,0 +1,30 @@
+the rows of the manuscript of R-noe were computed on the building machine (the parts sent to the pool had not come back after an hour), so this file compares that machine with itself
+R-noe          | [noe] R ring by prefix rule first | latin | manuscript                                           seed 1 | here C -4.2264 E 0.4111 | file C -4.2264 E 0.4111 | same
+R-noe          | [noe] R ring by prefix rule first | latin | manuscript                                           seed 2 | here C -4.3454 E 0.3895 | file C -4.3454 E 0.3895 | same
+R-noe          | [noe] R ring by prefix rule last | latin | manuscript                                            seed 1 | here C -4.1030 E 0.5502 | file C -4.1030 E 0.5502 | same
+R-noe          | [noe] R ring by prefix rule last | latin | manuscript                                            seed 2 | here C -4.0585 E 0.5052 | file C -4.0585 E 0.5052 | same
+R-noe          | [noe] R ring by e rule tall | latin | manuscript                                                 seed 1 | here C -4.3633 E 0.4580 | file C -4.3633 E 0.4580 | same
+R-noe          | [noe] R ring by e rule tall | latin | manuscript                                                 seed 2 | here C -4.3545 E 0.3706 | file C -4.3545 E 0.3706 | same
+R-noe          | [noe] R ring by e rule first | latin | manuscript                                                seed 1 | here C -4.3670 E 0.4028 | file C -4.3670 E 0.4028 | same
+R-noe          | [noe] R ring by e rule first | latin | manuscript                                                seed 2 | here C -4.3109 E 0.3873 | file C -4.3109 E 0.3873 | same
+R-noe          | [noe] R ring by e rule last | latin | manuscript                                                 seed 1 | here C -3.9715 E 0.5775 | file C -3.9715 E 0.5775 | same
+R-noe          | [noe] R ring by e rule last | latin | manuscript                                                 seed 2 | here C -4.0702 E 0.4276 | file C -4.0702 E 0.4276 | same
+R-noe          | [noe] R ring by ending rule tall | latin | manuscript                                            seed 1 | here C -4.2489 E 0.3566 | file C -4.2489 E 0.3566 | same
+R-noe          | [noe] R ring by ending rule tall | latin | manuscript                                            seed 2 | here C -4.4395 E 0.4632 | file C -4.4395 E 0.4632 | same
+R-noe          | [noe] R ring by ending rule first | latin | manuscript                                           seed 1 | here C -4.2407 E 0.5035 | file C -4.2407 E 0.5035 | same
+R-noe          | [noe] R ring by ending rule first | latin | manuscript                                           seed 2 | here C -4.2342 E 0.4410 | file C -4.2342 E 0.4410 | same
+R-noe          | [merge+noe] R ring by prefix rule tall | latin | manuscript                                      seed 1 | here C -4.2772 E 0.3737 | file C -4.2772 E 0.3737 | same
+R-noe          | [merge+noe] R ring by prefix rule tall | latin | manuscript                                      seed 2 | here C -4.2289 E 0.4406 | file C -4.2289 E 0.4406 | same
+R-noe          | [merge+noe] R ring by prefix rule last | latin | manuscript                                      seed 1 | here C -4.1452 E 0.5779 | file C -4.1452 E 0.5779 | same
+R-noe          | [merge+noe] R ring by prefix rule last | latin | manuscript                                      seed 2 | here C -4.0667 E 0.5848 | file C -4.0667 E 0.5848 | same
+R-noe          | [merge+noe] R ring by e rule tall | latin | manuscript                                           seed 1 | here C -4.3076 E 0.4441 | file C -4.3076 E 0.4441 | same
+R-noe          | [merge+noe] R ring by e rule tall | latin | manuscript                                           seed 2 | here C -4.3447 E 0.4161 | file C -4.3447 E 0.4161 | same
+R-noe          | [merge+noe] R ring by e rule first | latin | manuscript                                          seed 1 | here C -4.2701 E 0.3521 | file C -4.2701 E 0.3521 | same
+R-noe          | [merge+noe] R ring by e rule first | latin | manuscript                                          seed 2 | here C -4.3080 E 0.5282 | file C -4.3080 E 0.5282 | same
+R-noe          | [merge+noe] R ring by e rule last | latin | manuscript                                           seed 1 | here C -4.0626 E 0.4965 | file C -4.0626 E 0.4965 | same
+R-noe          | [merge+noe] R ring by e rule last | latin | manuscript                                           seed 2 | here C -4.0702 E 0.4276 | file C -4.0702 E 0.4276 | same
+R-noe          | [merge+noe] R ring by ending rule tall | latin | manuscript                                      seed 1 | here C -4.3905 E 0.4007 | file C -4.3905 E 0.4007 | same
+R-noe          | [merge+noe] R ring by ending rule tall | latin | manuscript                                      seed 2 | here C -4.2678 E 0.4790 | file C -4.2678 E 0.4790 | same
+R-noe          | [merge+noe] R ring by ending rule first | latin | manuscript                                     seed 1 | here C -4.3240 E 0.4390 | file C -4.3240 E 0.4390 | same
+R-noe          | [merge+noe] R ring by ending rule first | latin | manuscript                                     seed 2 | here C -4.3223 E 0.4056 | file C -4.3223 E 0.4056 | same
+text rows the same here and in the file: 28; other: 0

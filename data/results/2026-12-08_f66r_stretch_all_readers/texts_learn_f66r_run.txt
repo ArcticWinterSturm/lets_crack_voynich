@@ -1,0 +1,17 @@
+C              | C ring by e rule tall | latin | manuscript                                                       seed 1 | here C -4.1879 E 0.4495 | file C -4.1847 E 0.3578 | OTHER
+C              | C ring by e rule tall | latin | manuscript                                                       seed 2 | here C -4.1552 E 0.4679 | file C -4.1552 E 0.4679 | same
+R              | R ring by prefix rule first | latin | manuscript                                                 seed 1 | here C -4.1197 E 0.4862 | file C -4.1197 E 0.4862 | same
+R              | R ring by prefix rule first | latin | manuscript                                                 seed 2 | here C -4.1660 E 0.4587 | file C -4.1660 E 0.4587 | same
+R              | R ring by prefix rule last | latin | manuscript                                                  seed 1 | here C -4.0890 E 0.4055 | file C -4.0890 E 0.4055 | same
+R              | R ring by prefix rule last | latin | manuscript                                                  seed 2 | here C -4.0254 E 0.3879 | file C -4.0254 E 0.3879 | same
+R              | R ring by e rule tall | latin | manuscript                                                       seed 1 | here C -4.0929 E 0.4725 | file C -4.0929 E 0.4725 | same
+R              | R ring by e rule tall | latin | manuscript                                                       seed 2 | here C -3.9564 E 0.5321 | file C -3.9495 E 0.5046 | OTHER
+R              | R ring by ending rule tall | latin | manuscript                                                  seed 1 | here C -4.1261 E 0.5275 | file C -4.1261 E 0.5275 | same
+R              | R ring by ending rule tall | latin | manuscript                                                  seed 2 | here C -4.3732 E 0.5275 | file C -4.3732 E 0.5275 | same
+A              | A digits_e page streams 1 keys shared rule first | latin | manuscript                            seed 1 | here C -4.1288 E 0.4514 | file C -4.1288 E 0.4514 | same
+A              | A digits_e page streams 1 keys shared rule first | latin | manuscript                            seed 2 | here C -3.9162 E 0.5543 | file C -3.9162 E 0.5543 | same
+A              | A digits_e line streams 1 keys shared rule last | latin | manuscript                             seed 1 | here C -4.0279 E 0.4722 | file C -4.0279 E 0.4722 | same
+A              | A digits_e line streams 1 keys shared rule last | latin | manuscript                             seed 2 | here C -3.7970 E 0.4514 | file C -3.7970 E 0.4514 | same
+A              | A digits_e paragraph streams 2 keys shared rule first | latin | manuscript                       seed 1 | here C -4.0328 E 0.4693 | file C -4.0328 E 0.4693 | same
+A              | A digits_e paragraph streams 2 keys shared rule first | latin | manuscript                       seed 2 | here C -4.0574 E 0.5084 | file C -4.0574 E 0.5084 | same
+text rows the same here and in the file: 14; other: 2
