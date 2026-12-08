@@ -43,18 +43,25 @@ Battery   the read letters as decrypt.Reading (a section per page, a unit a word
 Nulls     each through the same reader, searched anew:
             line      the inner words of every line in a new order
             adjust    the words dealt among the places of the words with the same stem N4 within the page
-            slots     U: the units of position p moved on by p words within the page (every position keeps its
-                      stream, gone is which units stand in one word)
+            slots     U: within the page, for every place of a unit in its word apart (the slot, else the index
+                      from the start), the units at that place dealt in a new random order among the words that
+                      have one there (every place keeps its stock, gone is which units stand in one word)
             sections  U shift / modes: box.control.section_nulls.turned
             items     U fewest / greedy: the signs of the items of rings 1, 3, 4 dealt among the items, every item
                       keeps its length (box.wheel.dealt_items `matched` moves whole items and leaves the pieces of
                       a word as they are, so it is no null here)
             r2_order  K: the seventeen places of the row in a random order
 Plant     Latin written by the rule of an axis on the shape of a stretch (its pages, lines, sections) with the
-          stretch's OWN words, no filler, no slips. U: a key of the axis' kind (letters dealt to the units so that
-          every map comes near the language's letter shares); a word is drawn among the words whose units spell the
-          next letters, the longest such words (most words of the stretch spell no Latin, so a draw by the
-          manuscript's lengths ends on the short ones). K: a random order of the alphabet,
+          stretch's OWN words where they can write it, no filler, no slips. U: a key of the axis' kind (letters dealt
+          to the units so that every map comes near the language's letter shares and can write every letter); every
+          word is written with as many units as it has in the manuscript, its n units carry the next n letters; a
+          word of the stretch that spells them is taken, else the word is put together unit by unit (planted_units).
+          The plant of a view goes to the gate only when its units per word, its number of word types and the
+          entropy of its units are within PROFILE_REACH of the manuscript's (profile_fits).
+          (Until 8 Dec 2026 18:40 the writer took only words of the stretch, the longest that spelled the next
+          letters: most long words spell no Latin, the plant fell to short words (1.5 units per word against 4.0
+          under `canon`) and skipped a tenth of the letters. Those rows are kept beside as plant_own_words.jsonl.)
+          K: a random order of the alphabet,
           places of the bare stems and shifts of the edits (the best of KEY_TRIES by the letters a dry run skips);
           a word is drawn among those whose anchor makes the step. A letter no word can write is skipped.
 Merged    what the split says; `p` and `f` one place of the row (stem_runs).
@@ -108,6 +115,12 @@ DIRECT = many_to_one.Budget(restarts=4, heats=150, moves=40, hot=300.0, cold=0.1
 DIRECT_EDIT = many_to_one.Budget(restarts=8, heats=300, moves=40, hot=300.0, cold=0.1, kicks=4, kick=3, sweeps=30)
 ROUNDS = 3
 FITS = 10000
+COMPOSE_TRIES = 40
+PROFILE_KEYS = ("units_per_word", "word_classes", "unit_bits")
+PROFILE_REACH = 0.1
+SHAPE_KEYS = ("units_per_word",)
+MOST_SKIPPED = 0.01
+MOST_BROKEN = 0.05
 KEY_TRIES = 20
 DRY_LETTERS = 2000
 
@@ -174,6 +187,7 @@ class Plant:
     truth: np.ndarray
     skipped: float
     settings: np.ndarray
+    how: dict[str, float] = field(default_factory=dict)
 
 
 def manuscript(unit: str, pages: int | None = None) -> pair.Text:
@@ -292,8 +306,7 @@ def pieces_of(
     else:
         raise ValueError(f"unknown split {split!r}: one of {', '.join(SPLITS)}")
 
-    last = len(found) - 1
-    return tuple((0 if at == 0 else 2 if at == last else 1, piece) for at, piece in enumerate(found))
+    return positioned(found)
 
 
 def cut(text: pair.Text, split: str, known: frozenset[tuple[str, ...]] | None = None) -> Cut:
@@ -679,17 +692,34 @@ def null_source(text: pair.Text, kind: str, rng: np.random.Generator, grain: str
     raise ValueError(f"the null {kind!r} does not move words")
 
 
-def moved_slots(found: Cut) -> Cut:
-    """The null `slots`: the units of position p of word i are those of the word p places on within the page."""
+def positioned(pieces: tuple[Hashable, ...]) -> tuple[tuple[int, Hashable], ...]:
+    """Units in a row with the positions first / inner / last (a word of one unit: first)."""
+    last = len(pieces) - 1
+    return tuple((0 if at == 0 else 2 if at == last else 1, piece) for at, piece in enumerate(pieces))
+
+
+def moved_slots(found: Cut, split: str, rng: np.random.Generator) -> Cut:
+    """
+    The null `slots`: within every page, for every place of a unit in its word apart (the slot under `slots`, else
+    the index of the unit from the start of the word), the units at that place are dealt in a new random order among
+    the words that have a unit there. Every word keeps its number of units and every place its stock of units; gone
+    is which units stand in one word. The positions first / inner / last are set anew from the new row.
+    """
     text = found.text
-    pieces = list(found.pieces)
+    by_slot = split == "slots"
+    rows = [[list(unit) for unit in pieces] for pieces in found.pieces]
     for number in range(len(text.pages)):
-        mine = np.flatnonzero(text.page == number)
-        for at, word in enumerate(mine):
-            pieces[word] = tuple(
-                unit for place in range(3) for unit in found.pieces[mine[(at + place) % len(mine)]] if unit[0] == place
-            )
-    return Cut(text, tuple(pieces))
+        where: dict[int, list[tuple[int, int]]] = collections.defaultdict(list)
+        for word in np.flatnonzero(text.page == number):
+            for at, unit in enumerate(rows[word]):
+                where[unit[0] if by_slot else at].append((int(word), at))
+        for spots in where.values():
+            labels = [rows[word][at][1] for word, at in spots]
+            for (word, at), source in zip(spots, rng.permutation(len(spots))):
+                rows[word][at][1] = labels[source]
+    if by_slot:
+        return Cut(text, tuple(tuple((place, label) for place, label in row) for row in rows))
+    return Cut(text, tuple(positioned(tuple(label for _, label in row)) for row in rows))
 
 
 def null_read(
@@ -706,7 +736,7 @@ def null_read(
     if kind == "items":
         return read(cut(text, axis.split, dealt_items(drawn)), axis, model, search)
     if kind == "slots":
-        return read(moved_slots(cut(text, axis.split)), axis, model, search)
+        return read(moved_slots(cut(text, axis.split), axis.split, drawn), axis, model, search)
 
     moved = text.with_words(f"{text.name} null {kind}", null_source(text, kind, drawn, axis.grain))
     return read(moved if axis.family == "K" else cut(moved, axis.split), axis, model, search)
@@ -725,7 +755,9 @@ def nulls_of(axis: Axis) -> tuple[str, ...]:
 def dealt_letters(counts: np.ndarray, group: np.ndarray, shares: np.ndarray, rng: np.random.Generator) -> np.ndarray:
     """
     A letter per symbol so that in every group the tokens of each letter come near the language's share: the symbols
-    from the most frequent, each to a letter drawn by how many tokens the letter still lacks.
+    from the most frequent, each to a letter drawn by how many tokens the letter still lacks; then, in a group of
+    seventeen symbols or more, a letter no symbol got takes the rarest symbol of a letter that has two (so that the
+    group can write every letter).
     """
     letters = np.zeros(len(counts), dtype=np.int64)
     for mine in np.unique(group):
@@ -735,6 +767,13 @@ def dealt_letters(counts: np.ndarray, group: np.ndarray, shares: np.ndarray, rng
             weights = np.maximum(lacking, 1e-9)
             letters[symbol] = rng.choice(LETTERS, p=weights / weights.sum())
             lacking[letters[symbol]] -= counts[symbol]
+        rarest = symbols[np.argsort(counts[symbols], kind="stable")]
+        for letter in range(LETTERS):
+            if (letters[symbols] == letter).any():
+                continue
+            spare = [symbol for symbol in rarest if (letters[symbols] == letters[symbol]).sum() > 1]
+            if spare:
+                letters[spare[0]] = letter
     return letters
 
 
@@ -761,10 +800,21 @@ def planted(shape: pair.Text, writer: Axis, language: str, seed: int) -> Plant:
 def planted_units(
     shape: pair.Text, writer: Axis, plain: np.ndarray, shares: np.ndarray, rng: np.random.Generator
 ) -> Plant:
-    """Family U (module, Plant)."""
+    """
+    Family U (module, Plant): every word of the stretch is written again with as many units, at the same places
+    (slots, or positions), as it has in the manuscript, and its n units carry the next n letters. A word of the
+    stretch that spells those letters with that row of places is taken when there is one (drawn by count); else the
+    word is put together unit by unit, each unit drawn among the units of its map that carry the letter, by how
+    often it follows the unit before in the words of the stretch, and tried again until the split cuts the new word
+    into those very units. A unit is put only at a place (slot, position) it stands at in the stretch. When the
+    word's own row of places cannot write the next letters (the prefix slot has a handful of units), another row
+    of places of the stretch that can is drawn by count (`reshaped`); a letter no row can write is skipped. A word
+    no try gives (`broken`) is written as the last try and carries what its units say.
+    """
     found = cut(shape, writer.split)
     units = flat(found, writer.maps)
     symbol = dealt_values.numbered(list(units.label))
+    label_of = dict(zip(symbol.tolist(), units.label))
     counts = np.bincount(symbol).astype(float)
     group = np.zeros(len(counts), dtype=np.int64)
     group[symbol] = units.group
@@ -777,44 +827,111 @@ def planted_units(
     place = np.argsort(sigma)[keys[0]]
 
     starts = np.concatenate([[0], np.cumsum([len(pieces) for pieces in found.pieces])])
-    forms: dict[tuple[int, ...], list[int]] = collections.defaultdict(list)
-    for word in range(len(shape)):
-        forms[tuple(symbol[starts[word] : starts[word + 1]])].append(word)
-    spelled = list(forms)
-    weight = np.array([len(forms[form]) for form in spelled], dtype=float)
-    sizes = np.array([len(form) for form in spelled])
-    longest = int(sizes.max())
+    rows = [tuple(symbol[starts[word] : starts[word + 1]].tolist()) for word in range(len(shape))]
+    spots = [tuple(spot for spot, _ in pieces) for pieces in found.pieces]
+    forms = collections.Counter(zip(spots, rows))
+    follows: collections.Counter = collections.Counter()
+    for row in rows:
+        follows.update(zip((-1, *row), row))
+    number = {label: mine for mine, label in label_of.items()}
 
     @functools.cache
-    def stock(mine: int) -> dict[tuple[int, ...], np.ndarray]:
-        table = sigma[(place + mine) % LETTERS] if writer.key == "shift" else keys[mine if tables > 1 else 0]
-        out: dict[tuple[int, ...], list[int]] = collections.defaultdict(list)
-        for number, form in enumerate(spelled):
-            out[tuple(table[list(form)])].append(number)
-        return {letters: np.array(numbers) for letters, numbers in out.items()}
+    def table_of(mine: int) -> np.ndarray:
+        return sigma[(place + mine) % LETTERS] if writer.key == "shift" else keys[mine if tables > 1 else 0]
 
-    source = np.arange(len(shape))
-    truth: list[np.ndarray] = []
-    at = skipped = 0
+    @functools.cache
+    def spelled(mine: int) -> dict[tuple, tuple[list[tuple[int, ...]], np.ndarray]]:
+        out: dict[tuple, list] = collections.defaultdict(list)
+        for (spot, row), count in forms.items():
+            out[spot, tuple(table_of(mine)[list(row)].tolist())].append((row, count))
+        return {
+            key: ([row for row, _ in rows], np.array([count for _, count in rows], dtype=float))
+            for key, rows in out.items()
+        }
+
+    stands = np.zeros((len(counts), 3), dtype=bool)
+    stands[symbol, [spot_of for row in spots for spot_of in row]] = True
+    patterns = collections.Counter(spots)
+    shapes = list(patterns)
+    shape_counts = np.array([patterns[spot] for spot in shapes], dtype=float)
+
+    @functools.cache
+    def carriers(mine: int, spot_of: int, letter: int) -> np.ndarray:
+        of_group = spot_of if writer.maps == "position" else 0
+        return np.flatnonzero((group == of_group) & stands[:, spot_of] & (table_of(mine) == letter))
+
+    def writes(mine: int, spot: tuple[int, ...], start: int) -> bool:
+        letters = plain[start : start + len(spot)]
+        return len(letters) == len(spot) and all(
+            len(carriers(mine, spot_of, int(letter))) for spot_of, letter in zip(spot, letters)
+        )
+
+    def recut(row: tuple[int, ...]) -> tuple[edit_digits.Units, tuple[tuple[int, Hashable], ...]]:
+        word = tuple(
+            sign
+            for mine in row
+            for sign in (label_of[mine][1] if isinstance(label_of[mine][1], tuple) else (label_of[mine][1],))
+        )
+        return word, pieces_of(word, writer.split)
+
+    words, truth = [], []
+    at = skipped = composed = broken = reshaped = 0
     for word in range(len(shape)):
-        table = stock(int(setting[section[word]]))
-        chosen = None
-        while chosen is None:
-            lengths = [size for size in range(1, longest + 1) if tuple(plain[at : at + size]) in table]
-            if not lengths:
-                at, skipped = at + 1, skipped + 1
-                if at >= len(plain):
-                    raise ValueError("the plain text ran out")
-                continue
+        mine = int(setting[section[word]])
+        spot, table = spots[word], table_of(mine)
+        while not writes(mine, spot, at):
+            able = np.array([writes(mine, other, at) for other in shapes])
+            if able.any():
+                spot = shapes[int(rng.choice(len(shapes), p=shape_counts * able / (shape_counts * able).sum()))]
+                reshaped += 1
+                break
+            at, skipped = at + 1, skipped + 1
+            if at >= len(plain):
+                raise ValueError("the plain text ran out")
+        groups = [spot_of if writer.maps == "position" else 0 for spot_of in spot]
+        letters = tuple(plain[at : at + len(spot)].tolist())
+        at += len(spot)
+        known = spelled(mine).get((spot, letters))
+        if known is not None:
+            row = known[0][int(rng.choice(len(known[0]), p=known[1] / known[1].sum()))]
+            words.append(recut(row)[0])
+            truth.append(np.array(letters))
+            continue
 
-            size = max(lengths)
-            among = table[tuple(plain[at : at + size])]
-            chosen = int(rng.choice(among, p=weight[among] / weight[among].sum()))
-            truth.append(plain[at : at + size])
-            at += size
-        source[word] = forms[spelled[chosen]][int(rng.integers(len(forms[spelled[chosen]])))]
-    name = f"plant on {shape.name}"
-    return Plant(shape.with_words(name, source), np.concatenate(truth), skipped / max(1, at), setting)
+        composed += 1
+        for _ in range(COMPOSE_TRIES):
+            row, before = [], -1
+            for spot_of, letter in zip(spot, letters):
+                among = carriers(mine, spot_of, letter)
+                weights = np.array([follows[before, int(unit)] + 0.01 * counts[unit] for unit in among])
+                before = int(rng.choice(among, p=weights / weights.sum()))
+                row.append(before)
+            made, pieces = recut(tuple(row))
+            if tuple(spot_of for spot_of, _ in pieces) == spot and all(
+                number.get((of_group, label)) == unit for of_group, (_, label), unit in zip(groups, pieces, row)
+            ):
+                break
+        else:
+            broken += 1
+            groups = [spot_of if writer.maps == "position" else 0 for spot_of, _ in pieces]
+            letters = tuple(
+                int(table[number[of_group, label]]) if (of_group, label) in number else -1
+                for of_group, (_, label) in zip(groups, pieces)
+            )
+        words.append(made)
+        truth.append(np.array(letters))
+    text = pair.Text(
+        f"plant on {shape.name}", shape.pages, tuple(words), tuple("".join(word) for word in words), shape.loci,
+        shape.page, shape.paragraph, shape.line,
+    )  # fmt: skip
+    words_written = max(1, len(shape))
+    how = {
+        "skipped": skipped / max(1, at),
+        "composed": composed / words_written,
+        "broken": broken / words_written,
+        "reshaped": reshaped / words_written,
+    }
+    return Plant(text, np.concatenate(truth), how["skipped"], setting, how)
 
 
 def planted_step(shape: pair.Text, writer: Axis, plain: np.ndarray, rng: np.random.Generator) -> Plant:
@@ -923,6 +1040,21 @@ def key_fit(text: pair.Text, axis: Axis, letters: np.ndarray, settings: np.ndarr
     ).items():
         bits += count * float(np.log2(count / total[mine_group, letter]))
     return bits / int(read.sum())
+
+
+def profile_fits(plant: dict[str, float], manuscript: dict[str, float]) -> bool:
+    """Whether a plant of family U keeps the shape of the manuscript: every PROFILE_KEYS within PROFILE_REACH of it."""
+    return all(abs(plant[key] / manuscript[key] - 1) <= PROFILE_REACH for key in PROFILE_KEYS if key in manuscript)
+
+
+def shape_fits(plant: dict[str, float], manuscript: dict[str, float], how: dict[str, float]) -> bool:
+    """
+    The weaker rule of the shape of a plant of family U: its units per word within PROFILE_REACH of the manuscript's,
+    next to no letter skipped and few words broken. The number of word types and the entropy of the units cannot
+    be held with it: Latin written unit by unit needs words the stretch does not have.
+    """
+    near = all(abs(plant[key] / manuscript[key] - 1) <= PROFILE_REACH for key in SHAPE_KEYS)
+    return near and how.get("skipped", 0.0) <= MOST_SKIPPED and how.get("broken", 0.0) <= MOST_BROKEN
 
 
 def profile(text: pair.Text, axis: Axis) -> dict[str, float]:

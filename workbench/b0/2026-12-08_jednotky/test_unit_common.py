@@ -101,7 +101,25 @@ def test_nulls_keep_what_they_say() -> None:
     sections = unit.null_source(text, "sections", rng, "paragraph")
     assert sorted(sections) == list(range(len(text))) and (text.page[sections] == text.page).all()
     found = unit.cut(text, "slots")
-    moved = unit.moved_slots(found)
+    moved = unit.moved_slots(found, "slots", np.random.default_rng(1))
+    assert moved.pieces != unit.moved_slots(found, "slots", np.random.default_rng(2)).pieces
+    canon = unit.cut(text, "canon")
+    dealt = unit.moved_slots(canon, "canon", np.random.default_rng(1))
+    assert [len(pieces) for pieces in dealt.pieces] == [len(pieces) for pieces in canon.pieces]
+    assert all(pieces == unit.positioned(tuple(label for _, label in pieces)) for pieces in dealt.pieces)
+
+    def inner(pieces: tuple) -> tuple:
+        return tuple(label for place, label in pieces if place == 1)
+
+    runs = {inner(pieces) for pieces in canon.pieces if len(inner(pieces)) >= 3}
+    once = [inner(pieces) for pieces in dealt.pieces if len(inner(pieces)) >= 3]
+    twice = [
+        inner(pieces)
+        for pieces in unit.moved_slots(dealt, "canon", np.random.default_rng(5)).pieces
+        if len(inner(pieces)) >= 3
+    ]
+    kept, by_chance = sum(run in runs for run in once) / len(once), sum(run in runs for run in twice) / len(twice)
+    assert kept < 0.5 and kept < by_chance + 0.1
     for place in range(3):
         assert sorted(unit for pieces in moved.pieces for unit in pieces if unit[0] == place) == sorted(
             unit for pieces in found.pieces for unit in pieces if unit[0] == place
@@ -123,11 +141,14 @@ def test_plants_read_back_by_their_own_rule() -> None:
         plant = unit.planted(shape, axis, "latin", 1)
         found = unit.cut(plant.text, axis.split)
         units = unit.flat(found, axis.maps)
-        assert len(units.word) == len(plant.truth) and plant.skipped < 0.1
+        assert len(units.word) == len(plant.truth) and plant.skipped <= unit.MOST_SKIPPED
+        assert plant.how["broken"] <= unit.MOST_BROKEN
+        if axis.split == "fewest":
+            assert unit.shape_fits(unit.profile(plant.text, axis), unit.profile(shape, axis), plant.how)
         section = units.of_words(unit.sections_of(plant.text, axis.grain or "page"))
         seen: dict[tuple, int] = {}
         for label, where, letter in zip(units.label, plant.settings[section], plant.truth):
-            assert seen.setdefault((label, int(where)), int(letter)) == letter
+            assert letter < 0 or seen.setdefault((label, int(where)), int(letter)) == letter
     axis = unit.Axis("K", rule="first", lag=2, bare="break")
     plant = unit.planted(shape, axis, "latin", 1)
     read = unit.read(plant.text, axis, model(), np.random.default_rng(1))

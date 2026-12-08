@@ -163,9 +163,16 @@ def bundle(mode: str, stage: str, minutes: float, only: str, skip: str, script: 
         runpy.run_path(str(script), run_name="__main__")
 
 
-def wanted(cell: unit_run.Cell, part: str, stage: str) -> bool:
-    """The stages of the plants: `probe` = the text and the null `line` of the first search; `gate` = everything."""
-    return stage != "probe" or (part in ("text", "line") and cell.search == 1)
+def wanted(cell: unit_run.Cell, part: str, stage: str, have: dict[str, dict[str, dict]]) -> bool:
+    """
+    The stages of the plants: `probe` = the text and the null `line` of the first search; `gate` = the other nulls
+    of the views whose plant keeps the shape and passed the probe in every unit, and the second search of the views
+    READ in every unit (nothing a probe still under way would compute).
+    """
+    probe = part in ("text", "line") and cell.search == 1
+    if stage == "probe" or cell.writer is None or cell.foreign:
+        return probe or stage != "probe"
+    return not probe and unit_run.view_stands(cell, have, "probe")
 
 
 def missing(mode: str, stage: str = "gate") -> list[tuple[unit_run.Cell, str]]:
@@ -177,7 +184,7 @@ def missing(mode: str, stage: str = "gate") -> list[tuple[unit_run.Cell, str]]:
     for cell in cells:
         mine = have.get(cell.name, {})
         for part in unit_run.parts_of(cell):
-            if part in mine or not unit_run.worth_running(cell, part, mine) or not wanted(cell, part, stage):
+            if part in mine or not unit_run.worth_running(cell, part, mine) or not wanted(cell, part, stage, have):
                 continue
             out.append((cell, part))
     return out
@@ -199,10 +206,12 @@ def seconds_per_reading(cell: unit_run.Cell) -> float:
     if cell.foreign.startswith("reader"):
         return 30.0
     if axis.family == "K":
-        return 6.0 if axis.keyless else 110.0 if axis.edit else 30.0
+        return 6.0 if axis.keyless else 110.0 if axis.edit else 22.0
     if axis.key == "modes":
-        return 45.0 * axis.modes
-    return {"canon": 60.0, "slots": 30.0}.get(axis.split, 40.0) * (2.0 if axis.key == "shift" else 1.0)
+        return 10.0 + 15.0 * axis.modes
+    if axis.key == "shift":
+        return 50.0
+    return 35.0 if axis.split == "canon" else 25.0
 
 
 @functools.cache
@@ -263,8 +272,13 @@ def wait(folder: Path, results: Path) -> None:
 
 
 def collect(files: list[Path]) -> None:
-    """The rows of the outputs appended to the result files; a part the file already has is left out."""
+    """
+    The rows of the outputs appended to the result files; a part the file already has is left out. A row of a plant
+    that is no cell of unit_run any more (the plants of family U written with words of the stretch only, until
+    8 Dec 2026 18:40) goes to plant_own_words.jsonl.
+    """
     added = 0
+    known = {cell.name for cell in unit_run.plant_cells()}
     for path in files:
         for line in path.read_text().splitlines():
             if not line.startswith(ROW_MARK):
@@ -272,6 +286,8 @@ def collect(files: list[Path]) -> None:
 
             row = json.loads(line[len(ROW_MARK) :])
             target = unit_run.OUT / ("plant.jsonl" if "| plant by " in row["cell"] else "manuscript.jsonl")
+            if target.name == "plant.jsonl" and row["cell"] not in known:
+                target = unit_run.OUT / "plant_own_words.jsonl"
             if row["part"] in unit_run.stored(target).get(row["cell"], {}):
                 continue
 

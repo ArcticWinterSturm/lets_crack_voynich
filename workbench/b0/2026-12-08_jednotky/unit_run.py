@@ -71,6 +71,7 @@ MEASURES = ("c", "e")
 SEARCHES = (1, 2)
 READ_RULE = f"C and E above all {unit.DRAWS} draws of each of the nulls of the axis"
 LATIN_SHOWN = 400
+SHAPE_RULE = "shape_fits"
 LANGUAGE = "latin"
 FOREIGN_READERS = {"S": pair.Axis("S"), "K1": pair.Axis("K", rule="tall"), "A": pair.Axis("A", "stem", "12")}
 FOREIGN_WRITERS = {"K1": pair.Axis("K", rule="tall"), "A": pair.Axis("A", "stem", "12")}
@@ -128,7 +129,7 @@ class Cell:
         if self.foreign.startswith("writer"):
             what = f"plant by {self.foreign} seed {self.seed}"
         elif self.writer is not None:
-            what = f"plant by {self.writer} seed {self.seed}"
+            what = f"plant by {self.writer}{' unit by unit' * (self.writer.family == 'U')} seed {self.seed}"
         reader = self.foreign if self.foreign.startswith("reader") else str(self.axis)
         return f"{self.unit} {self.pages} pages | {reader} | {LANGUAGE} | {what} | search {self.search}"
 
@@ -234,10 +235,25 @@ def plant_cells() -> list[Cell]:
         for name in HANDS
     ]
     have = stored(OUT / "plant.jsonl")
-    again = [
-        dataclasses.replace(cell, search=2) for cell in base if verdict_of(have.get(cell.name, {}), cell).get("read")
-    ]
+    again = [dataclasses.replace(cell, search=2) for cell in base if view_stands(cell, have, "read")]
     return base + crossed + again
+
+
+def siblings(cell: Cell) -> list[Cell]:
+    """The cells of the view of a plain plant cell: one per unit of its length, under the first search."""
+    units = next(units for _, pages, units in GROUPS if pages == cell.pages and cell.unit in units)
+    return [dataclasses.replace(cell, unit=name, search=1) for name in units]
+
+
+def keeps_shape(parts: dict[str, dict]) -> bool:
+    """Whether the plant of a cell keeps the shape of the manuscript by the rule in force (SHAPE_RULE); a plant of family K has no such rule."""
+    return parts.get("text", {}).get(SHAPE_RULE, True)
+
+
+def view_stands(cell: Cell, have: dict[str, dict[str, dict]], key: str) -> bool:
+    """Whether every unit of the view of a plant cell has `key` (probe, read) true under the first search and a plant that keeps the shape."""
+    mine = [(have.get(other.name, {}), other) for other in siblings(cell)]
+    return all(keeps_shape(parts) and verdict_of(parts, other).get(key) for parts, other in mine)
 
 
 def manuscript_cells(registration: dict) -> list[Cell]:
@@ -306,13 +322,13 @@ def text_of(
     if foreign.startswith("writer"):
         shape = pair.manuscript(cell_unit, pages, False, False)
         plant = pair.planted(shape, FOREIGN_WRITERS[foreign.split()[1]], LANGUAGE, 0.0, seed)
-        return plant.text, None, plant.skipped, none
+        return plant.text, None, plant.skipped, none, {}
     shape = unit.manuscript(cell_unit, pages)
     if writer is None:
-        return shape, None, 0.0, none
+        return shape, None, 0.0, none, {}
 
     found = unit.planted(shape, writer, LANGUAGE, seed)
-    return found.text, found.truth, found.skipped, found.settings
+    return found.text, found.truth, found.skipped, found.settings, found.how
 
 
 def reading(
@@ -334,7 +350,7 @@ def reading(
 
 def text_row(cell: Cell) -> dict:
     """The text of a cell read and put through the battery."""
-    text, truth, skipped, settings = text_of(cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed)
+    text, truth, skipped, settings, how = text_of(cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed)
     found = reading(cell, text, "text", None, streams.np_rng(unit.SEED, cell.name, "text"))
     judged = spoj.judged(found)
     row: dict = {
@@ -361,6 +377,10 @@ def text_row(cell: Cell) -> dict:
             row["fit_found"] = round(unit.key_fit(text, cell.axis, found.every, found.settings, model()), 4)
             row["fit_planted"] = round(unit.key_fit(text, cell.axis, truth, settings, model()), 4)
         row["profile_manuscript"] = unit.profile(unit.manuscript(cell.unit, cell.pages), cell.axis)
+        if cell.axis.family == "U":
+            row["how"] = {key: round(value, 4) for key, value in how.items()}
+            row["profile_fits"] = unit.profile_fits(row["profile"], row["profile_manuscript"])
+            row["shape_fits"] = unit.shape_fits(row["profile"], row["profile_manuscript"], how)
     return row
 
 
@@ -506,14 +526,14 @@ def file_shas() -> dict[str, str]:
     return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in FILES}
 
 
-def passed_views(judged: dict[str, dict]) -> tuple[list[dict], list[str]]:
+def passed_views(judged: dict[str, dict], plants: dict[str, dict[str, dict]]) -> tuple[list[dict], list[str]]:
     """The views whose plant is READ in every unit under both searches, and the others that were run."""
     entries, undecided = [], []
     for label, pages, units, axis in view_axes():
         names = [Cell(name, pages, axis, axis, search=search).name for name in units for search in SEARCHES]
         if not any(name in judged for name in names):
             continue
-        if all(judged.get(name, {}).get("read") for name in names):
+        if all(judged.get(name, {}).get("read") and keeps_shape(plants[name]) for name in names):
             entries.append({"axis": dataclasses.asdict(axis), "pages": pages, "units": list(units), "length": label})
         else:
             undecided.append(f"{label} | {axis}")
@@ -527,7 +547,7 @@ def gate() -> None:
     judged = {
         name: verdict_of(parts, cells[name]) for name, parts in plants.items() if "text" in parts and name in cells
     }
-    entries, undecided = passed_views(judged)
+    entries, undecided = passed_views(judged, plants)
     print(f"views whose plant is READ in every unit under both searches: {len(entries)}; undecided: {len(undecided)}")
     for label, pages, units, axis in view_axes():
         words = []
@@ -561,7 +581,7 @@ def register(note: str) -> None:
     judged = {
         name: verdict_of(parts, cells[name]) for name, parts in plants.items() if "text" in parts and name in cells
     }
-    entries, undecided = passed_views(judged)
+    entries, undecided = passed_views(judged, plants)
     body = {
         "name": "units_per_word_and_step",
         "origin": "hypothesis of an outside reader (two older probes of hers, not measured with today's tools) and the task as it was added to; not a thesis of RemoteFox. His own words on how many signs a word carries, verbatim (remotefox/remotefox_loupani_obalky_skrtani.md, 10 Nov 2026, ~19:45): 'me se zda jeden znak hrozne malo, to by byl cely voynich realne par stranek textu. cekal bych spis 2-4'",
