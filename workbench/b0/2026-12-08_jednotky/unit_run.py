@@ -141,14 +141,34 @@ class Cell:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument(
-        "what", choices=("shapes", "plant", "register", "manuscript", "table", "summary", "profiles", "verdict", "gate")
+        "what",
+        choices=(
+            "shapes",
+            "anchors",
+            "stock",
+            "plant",
+            "register",
+            "manuscript",
+            "table",
+            "summary",
+            "profiles",
+            "verdict",
+            "gate",
+        ),
     )
     parser.add_argument("--minutes", type=float, default=25.0)
     parser.add_argument("--note", default="")
+    parser.add_argument("--languages", nargs="*", default=["latin", "italian", "occitan", "mhg"])
     parser.add_argument("--file", default="plant")
     parser.add_argument("--only", default="", help="run only the cells whose name holds this text")
     args = parser.parse_args()
-    if args.what == "shapes":
+    if args.what == "anchors":
+        print(sources.banner(sources.pages(language="B")))
+        anchors()
+    elif args.what == "stock":
+        print(sources.banner(sources.pages(language="B")))
+        stock(args.languages)
+    elif args.what == "shapes":
         print(sources.banner(sources.pages(language="B")))
         shapes()
     elif args.what == "plant":
@@ -201,6 +221,33 @@ def axes_k(edit: bool) -> list[unit.Axis]:
     return out
 
 
+def axes_k_clean() -> list[unit.Axis]:
+    """
+    Family K on the cleaned stretch, the step over two words the main axis: every rule, a bare stem a break or a
+    place of its own, the step over the line end; the text with the `l` words cut, without the first lines, both,
+    both without the words with a bench (the beats change places there), and both with a bench word a reset; the
+    step from the word before on the text cleaned of both.
+    """
+    cleaned = (
+        ("ljoint", ""),
+        ("nofirst", ""),
+        ("ljoint nofirst", ""),
+        ("ljoint nofirst nobench", ""),
+        ("ljoint nofirst", "reset"),
+    )
+    out = [
+        unit.Axis("K", rule=anchor, lag=2, bare=bare, text=text, bench=bench)
+        for anchor in ("tall", "first", "last")
+        for bare in ("break", "own")
+        for text, bench in cleaned
+    ]
+    return out + [
+        unit.Axis("K", rule=anchor, lag=1, bare=bare, text="ljoint nofirst")
+        for anchor in ("tall", "first", "last")
+        for bare in ("break", "own")
+    ]
+
+
 def view_axes() -> list[tuple[str, int, tuple[str, ...], unit.Axis]]:
     """Every view: a length (GROUPS) and an axis that is run on it."""
     full = (
@@ -216,6 +263,7 @@ def view_axes() -> list[tuple[str, int, tuple[str, ...], unit.Axis]]:
     for label, pages, units in GROUPS:
         sectional = full if label == "12 pages" else () if label == "6 pages" else short
         out += [(label, pages, units, axis) for axis in axes_u(sectional) + axes_k(label != "6 pages")]
+        out += [(label, pages, units, axis) for axis in axes_k_clean() if label != "6 pages"]
     return out
 
 
@@ -315,7 +363,7 @@ def model() -> folded17.Model:
 
 @functools.cache
 def text_of(
-    cell_unit: str, pages: int, writer: unit.Axis | None, foreign: str, seed: int
+    cell_unit: str, pages: int, writer: unit.Axis | None, foreign: str, seed: int, clean: str = ""
 ) -> tuple[pair.Text, np.ndarray | None, float, np.ndarray]:
     """The text of a cell (the manuscript or a plant), the letters the plant wrote, the share it skipped and its settings."""
     none = np.zeros(0, dtype=np.int64)
@@ -323,7 +371,7 @@ def text_of(
         shape = pair.manuscript(cell_unit, pages, False, False)
         plant = pair.planted(shape, FOREIGN_WRITERS[foreign.split()[1]], LANGUAGE, 0.0, seed)
         return plant.text, None, plant.skipped, none, {}
-    shape = unit.manuscript(cell_unit, pages)
+    shape = unit.manuscript(cell_unit, pages, clean)
     if writer is None:
         return shape, None, 0.0, none, {}
 
@@ -350,7 +398,9 @@ def reading(
 
 def text_row(cell: Cell) -> dict:
     """The text of a cell read and put through the battery."""
-    text, truth, skipped, settings, how = text_of(cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed)
+    text, truth, skipped, settings, how = text_of(
+        cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed, cell.axis.text
+    )
     found = reading(cell, text, "text", None, streams.np_rng(unit.SEED, cell.name, "text"))
     judged = spoj.judged(found)
     row: dict = {
@@ -376,7 +426,7 @@ def text_row(cell: Cell) -> dict:
         if not cell.axis.keyless:
             row["fit_found"] = round(unit.key_fit(text, cell.axis, found.every, found.settings, model()), 4)
             row["fit_planted"] = round(unit.key_fit(text, cell.axis, truth, settings, model()), 4)
-        row["profile_manuscript"] = unit.profile(unit.manuscript(cell.unit, cell.pages), cell.axis)
+        row["profile_manuscript"] = unit.profile(unit.manuscript(cell.unit, cell.pages, cell.axis.text), cell.axis)
         if cell.axis.family == "U":
             row["how"] = {key: round(value, 4) for key, value in how.items()}
             row["profile_fits"] = unit.profile_fits(row["profile"], row["profile_manuscript"])
@@ -386,7 +436,7 @@ def text_row(cell: Cell) -> dict:
 
 def null_row(cell: Cell, kind: str, tick: Callable[[], None] | None = None) -> dict:
     """DRAWS draws of one null of a cell, each searched anew and put through the battery; `tick` after every draw."""
-    text = text_of(cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed)[0]
+    text = text_of(cell.unit, cell.pages, cell.writer, cell.foreign, cell.seed, cell.axis.text)[0]
     values: dict[str, list[float]] = {"order": [], "c": [], "e": [], "unread": []}
     for draw in range(unit.DRAWS):
         drawn = streams.np_rng(unit.SEED, cell.name, kind, draw)
@@ -522,6 +572,82 @@ def shapes() -> None:
                 print(f"  K {anchor}: {unit.profile(text, unit.Axis('K', rule=anchor, bare='own'))}")
 
 
+def stock(languages: list[str]) -> None:
+    """
+    Can the words of a stretch write a language when a unit is a letter? Per hand, split, maps and language the
+    profile of the plant written unit by unit against the manuscript (units per word, word types, entropy of the
+    units), the share of words that had to be put together because the stretch has no word for their letters, and
+    the shares reshaped, broken and skipped. No reader is run. Below, from plant_own_words.jsonl, the other
+    direction for Latin: a scribe held to the words of the stretch (the longest word that spells the next letters),
+    the share of letters he cannot write and the units per word he ends on.
+    """
+    print(
+        "stretch | split maps | language | manuscript / plant: units per word, word types, unit bits | composed reshaped broken skipped | shape_fits profile_fits"
+    )
+    for name in HANDS:
+        shape = unit.manuscript(name, 12)
+        for split in unit.SPLITS:
+            for maps in ("one", "position"):
+                axis = unit.Axis("U", split, maps, "text")
+                mine = unit.profile(shape, axis)
+                for language in languages:
+                    try:
+                        plant = unit.planted(shape, axis, language, 1)
+                    except ValueError as error:
+                        print(f"{name} | {split} {maps} | {language} | not written: {error}", flush=True)
+                        continue
+
+                    made = unit.profile(plant.text, axis)
+                    shown = ", ".join(f"{mine[key]} / {made[key]}" for key in unit.PROFILE_KEYS)
+                    how = " ".join(f"{plant.how[key]:.3f}" for key in ("composed", "reshaped", "broken", "skipped"))
+                    print(
+                        f"{name} | {split} {maps} | {language} | {shown} | {how} | {unit.shape_fits(made, mine, plant.how)} {unit.profile_fits(made, mine)}",
+                        flush=True,
+                    )
+    print(
+        "\nheld to the words of the stretch (Latin, the writer until 8 Dec 2026 18:40): cell | letters skipped | units per word manuscript / plant | word types manuscript / plant"
+    )
+    for name, parts in stored(OUT / "plant_own_words.jsonl").items():
+        text = parts.get("text", {})
+        if "12 pages" in name and "key text" in name and "profile_manuscript" in text:
+            was, made = text["profile_manuscript"], text["profile"]
+            print(
+                f"{name.split(' | latin')[0]} | {text['skipped']:.3f} | {was['units_per_word']} / {made['units_per_word']} | {was['word_classes']} / {made['word_classes']}"
+            )
+
+
+def anchors(draws: int = 500) -> None:
+    """
+    No reader: the share of pairs of words of a line, one to three words apart, that stand on the same anchor (rule
+    tall; a bare stem shares no anchor), on every stretch as it is and cleaned, against the inner words of every
+    line in a new order (`draws` draws, z in their sigma). The excess two words apart is I429; the question is
+    whether cutting the `l` words and leaving out the first lines makes it larger.
+    """
+    print("stretch | text | words | apart 1: share, null, z | apart 2: share, null, z | apart 3: share, null, z")
+    for name, pages in (("hand 2", 12), ("hand 3", 12), ("f57r+f88v>f66r", 3)):
+        for clean in ("", "ljoint", "nofirst", "ljoint nofirst", "ljoint nofirst nobench"):
+            text = unit.manuscript(name, pages, clean)
+            own = unit.steps_of(text, unit.Axis("K", rule="tall", bare="break"), np.ones(len(text), dtype=bool)).own
+            found = same_anchor(text, own)
+            rng = streams.np_rng(unit.SEED, "anchors", name, clean)
+            nulls = np.array([same_anchor(text, own[unit.null_source(text, "line", rng)]) for _ in range(draws)])
+            shown = " | ".join(
+                f"{value:.3f}, {nulls[:, at].mean():.3f}, {(value - nulls[:, at].mean()) / max(1e-9, nulls[:, at].std()):+.1f}"
+                for at, value in enumerate(found)
+            )
+            print(f"{name} {pages} pages | {clean or 'as it is'} | {len(text)} | {shown}", flush=True)
+
+
+def same_anchor(text: pair.Text, own: np.ndarray) -> list[float]:
+    """Per distance 1, 2, 3 the share of pairs of words of a line that far apart with the same anchor."""
+    out = []
+    for apart in (1, 2, 3):
+        inside = text.line[apart:] == text.line[:-apart]
+        same = (own[apart:] == own[:-apart]) & (own[apart:] >= 0)
+        out.append(float((same & inside).sum() / max(1, inside.sum())))
+    return out
+
+
 def file_shas() -> dict[str, str]:
     return {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest() for name in FILES}
 
@@ -619,6 +745,12 @@ def register(note: str) -> None:
             "views": f"{len(entries)} views; a view that reads is reported with the count of views beside it, not picked as the best",
         },
         "prediction": "no registered view reads",
+        "plant shape": {
+            "rule": SHAPE_RULE,
+            "shape_fits": f"family U: units per word of the plant within {unit.PROFILE_REACH} of the manuscript's, at most {unit.MOST_SKIPPED} of the letters skipped and {unit.MOST_BROKEN} of the words broken; a view whose plant does not keep it is undecided because of the plant",
+            "profile_fits": f"the stricter rule, written beside and deciding nothing: {', '.join(unit.PROFILE_KEYS)} all within {unit.PROFILE_REACH}; no split meets it (word_stock_run.txt)",
+            "family K": "written with the words of the stretch; no rule of shape, the profile is reported",
+        },
         "gate_passed": sorted(name for name, found in judged.items() if found.get("read")),
         "gate_failed": sorted(name for name, found in judged.items() if found.get("read") is False),
         "undecided": undecided,

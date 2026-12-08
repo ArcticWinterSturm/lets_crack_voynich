@@ -38,7 +38,7 @@ def main() -> None:
     args = parser.parse_args()
     axis = unit.Axis(**json.loads(args.axis))
     cell = unit_run.Cell(args.unit, args.pages, axis, search=args.search)
-    text = unit_run.text_of(cell.unit, cell.pages, None, "", 1)[0]
+    text = unit_run.text_of(cell.unit, cell.pages, None, "", 1, axis.text)[0]
     found = unit_run.reading(cell, text, "text", None, streams.np_rng(unit.SEED, cell.name, "text"))
     print(f"{cell.name}")
     print(f"learning pages: {', '.join(name for name, held in zip(text.pages, unit.held_pages(text)) if not held)}")
@@ -48,7 +48,7 @@ def main() -> None:
     print(f"\nwhat the solver writes from the held-out part (the first {SHOWN} letters)")
     print(f"  manuscript  {spoj.judged(found).latin[:SHOWN]}")
     plant = unit_run.Cell(args.unit, args.pages, axis, axis, search=args.search)
-    planted = unit_run.text_of(plant.unit, plant.pages, axis, "", 1)[0]
+    planted = unit_run.text_of(plant.unit, plant.pages, axis, "", 1, axis.text)[0]
     read = unit_run.reading(plant, planted, "text", None, streams.np_rng(unit.SEED, plant.name, "text"))
     print(f"  plant       {spoj.judged(read).latin[:SHOWN]}")
     drawn = streams.np_rng(unit.SEED, cell.name, args.null, 0)

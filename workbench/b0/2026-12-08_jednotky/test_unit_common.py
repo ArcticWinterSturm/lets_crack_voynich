@@ -170,3 +170,33 @@ def test_cells_have_distinct_names_and_parts() -> None:
     assert crossed and all(unit_run.parts_of(cell) == ("text", "line") for cell in crossed)
     views = unit_run.view_axes()
     assert len({(label, str(axis)) for label, _, _, axis in views}) == len(views)
+
+
+def test_cleaned_text_cuts_l_words_and_drops_first_lines_and_benches() -> None:
+    assert unit.cut_after_l(("o", "l", "ch", "e", "d", "y")) == [("o", "l"), ("ch", "e", "d", "y")]
+    assert unit.cut_after_l(("o", "l", "k", "e", "d", "y")) == [("o", "l", "k", "e", "d", "y")]
+    assert unit.cut_after_l(("d", "al")) == [("d", "al")]
+    raw = unit.manuscript("hand 2", 3)
+    cut = unit.manuscript("hand 2", 3, "ljoint")
+    assert len(cut) > len(raw) and sum(map(len, cut.units)) == sum(map(len, raw.units))
+    first = unit.manuscript("hand 2", 3, "nofirst")
+    assert len(set(raw.line.tolist())) - len(set(first.line.tolist())) == len(set(raw.paragraph.tolist()))
+    bare = unit.manuscript("hand 2", 3, "ljoint nofirst nobench")
+    assert not any(set(word) & set(unit.BENCHES) for word in bare.units)
+    assert unit.held_pages(bare).tolist() == [False, True, False]
+    axis = unit.Axis("K", rule="tall", lag=2, bare="own", bench="reset")
+    reset = unit.steps_of(raw, axis, np.ones(len(raw), dtype=bool))
+    benched = np.flatnonzero([bool(set(word) & set(unit.BENCHES)) for word in raw.units])
+    after = np.minimum(benched + 2, len(raw) - 1)
+    assert len(benched) and (reset.rows[benched] == -1).all() and (reset.rows[after] == -1).all()
+
+
+def test_cut_after_l_is_the_rule_of_the_earlier_probe() -> None:
+    import sys
+
+    import pytest
+
+    sys.path.insert(0, str(unit_run.HERE.parent / "2026-11-24_slovo"))
+    earlier = pytest.importorskip("slovo_wordwise_null")
+    for word in set(unit.manuscript("hand 2", 12).units) | set(unit.manuscript("hand 3", 12).units):
+        assert unit.cut_after_l(word) == earlier.cut_after_l(word)

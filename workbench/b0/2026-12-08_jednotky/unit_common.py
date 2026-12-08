@@ -8,6 +8,12 @@ Shared by unit_run.py, unit_show.py and the tests.
 Word      the first reading of box.sources (`ch`, `sh` signs of the wheel, a bench with a tall sign one unit).
 Text      "hand 2" f75r .. f80v and "hand 3" f103r .. f108v (12 or 6 pages; the 1st, 3rd, ... page learning, the
           2nd, 4th, ... held out), "f57r+f88v>f66r" (learning f57r and f88v, held out f66r) and "f66r>f57r+f88v".
+Clean     what is taken out of a stretch before it is read (family K; a plant is written on the cleaned shape):
+            ljoint   a word cut after a unit ending in `l` where the next sign does not follow `l` inside an item
+                     of the wheel (I374: such a word is two words written without a space; `olchedy` = `ol` `chedy`)
+            nofirst  the first line of every paragraph out (I396: a setting, not text)
+            nobench  the words with a bench (`cth ckh cph cfh`) out: with a step over two words the two beats
+                     change places after every such word
 Split     family U, how a word is cut into units; every unit has a POSITION 0 / 1 / 2:
             canon    the units of the canon as they are; first / inner / last (a word of one unit: first)
             slots    prefix | head | run of `e` and ending (box.battery.edit_digits.split_prefix, split_ending);
@@ -35,6 +41,8 @@ Family K  the anchor of the stem N4 on the row (box.battery.stem_runs: tall / fi
                     `sh`, a sign of the family of `a`, a bench), `break` = the word carries nothing and breaks
             lines   whether a step runs over the end of a line (never over the end of a page)
             edit    + a searched shift per edit (box.battery.edit_digits.edit) of word i
+            text    the stretch cleaned before anything is read (Clean)
+            bench   `reset` = a word with a bench carries nothing and breaks the chain (the beat starts anew)
           An additive key over rows [param of word i, sixteen times the param of word i - lag, edit]: sixteen times
           a place is minus that place mod 17, so the place of a bare stem is ONE number on both sides of the step.
           With nothing to search (bare break, no edit) the reader has no key and reads every page.
@@ -113,6 +121,8 @@ BUDGET = many_to_one.Budget(restarts=8, heats=300, moves=40, hot=300.0, cold=0.1
 STAGED = many_to_one_groups.Staged(top=80, warm=10.0, heats=100, runs=2)
 DIRECT = many_to_one.Budget(restarts=4, heats=150, moves=40, hot=300.0, cold=0.1, kicks=4, kick=3, sweeps=30)
 DIRECT_EDIT = many_to_one.Budget(restarts=8, heats=300, moves=40, hot=300.0, cold=0.1, kicks=4, kick=3, sweeps=30)
+CLEAN = ("ljoint", "nofirst", "nobench")
+BENCHES = {"cth": "t", "ckh": "k", "cph": "p", "cfh": "f"}
 ROUNDS = 3
 FITS = 10000
 COMPOSE_TRIES = 40
@@ -140,6 +150,8 @@ class Axis:
     lines: bool = True
     bare: str = ""
     edit: bool = False
+    text: str = ""
+    bench: str = ""
 
     def __str__(self) -> str:
         if self.family == "U":
@@ -147,7 +159,10 @@ class Axis:
             words += [f"per {self.grain}"] * bool(self.grain) + [f"M {self.modes}"] * bool(self.modes)
             return " ".join(words)
         words = ["K", self.rule, f"lag {self.lag}", "over lines" if self.lines else "within lines", f"bare {self.bare}"]
-        return " ".join(words + ["edit"] * self.edit)
+        words += (
+            ["edit"] * self.edit + [f"text {self.text}"] * bool(self.text) + [f"bench {self.bench}"] * bool(self.bench)
+        )
+        return " ".join(words)
 
     @property
     def keyless(self) -> bool:
@@ -190,31 +205,67 @@ class Plant:
     how: dict[str, float] = field(default_factory=dict)
 
 
-def manuscript(unit: str, pages: int | None = None) -> pair.Text:
-    """The first `pages` pages of a unit (UNITS) from box.sources, the first reading of every word."""
+def manuscript(unit: str, pages: int | None = None, clean: str = "") -> pair.Text:
+    """
+    The first `pages` pages of a unit (UNITS) from box.sources, the first reading of every word; `clean` names what
+    is taken out before anything is read (module, Clean): ljoint, nofirst, nobench, in any set.
+
+    Raises:
+        ValueError: An unknown word in `clean`.
+    """
+    wanted = set(clean.split())
+    if wanted - set(CLEAN):
+        raise ValueError(f"unknown clean {clean!r}: words of {', '.join(CLEAN)}")
+
     names = UNITS[unit][:pages]
     units, written, loci, page_of, paragraph_of, line_of = [], [], [], [], [], []
     paragraph = line = 0
     for number, name in enumerate(names):
         for lines in sources.page(name)[0].paragraphs:
-            for words in lines:
-                for word in words:
+            for at, words in enumerate(lines):
+                for word in words if at or "nofirst" not in wanted else ():
                     found = tuple(word.readings()[0])
-                    if not found:
-                        continue
+                    for piece in cut_after_l(found) if "ljoint" in wanted else [found]:
+                        if not piece or ("nobench" in wanted and set(piece) & set(BENCHES)):
+                            continue
 
-                    units.append(found)
-                    written.append(word.written)
-                    loci.append(word.locus)
-                    page_of.append(number)
-                    paragraph_of.append(paragraph)
-                    line_of.append(line)
+                        units.append(piece)
+                        written.append(word.written if piece == found else "".join(piece))
+                        loci.append(word.locus)
+                        page_of.append(number)
+                        paragraph_of.append(paragraph)
+                        line_of.append(line)
                 line += 1
             paragraph += 1
     return pair.Text(
-        f"{unit} {len(names)} pages", names, tuple(units), tuple(written), tuple(loci),
+        f"{unit} {len(names)} pages{' ' + clean if clean else ''}", names, tuple(units), tuple(written), tuple(loci),
         np.array(page_of), np.array(paragraph_of), np.array(line_of),
     )  # fmt: skip
+
+
+@functools.cache
+def joined_after_l() -> frozenset[str]:
+    """The signs that follow `l` inside an item of the wheel (rings 1 to 4)."""
+    return frozenset(run[1] for run in windows.inside_runs((1, 2, 3, 4)) if len(run) == 2 and run[0] == "l")
+
+
+def cut_after_l(word: edit_digits.Units) -> list[edit_digits.Units]:
+    """
+    A word cut after every unit that ends in `l` (`l`, `al`) when the sign after it does not follow `l` inside an
+    item of the wheel: the rule `ljoint` of workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py (I374), written
+    over box.wheel.windows so that a pool job can import it; a test holds it to the original.
+    """
+    pieces, piece = [], []
+    for unit, after in zip(word, [*word[1:], None]):
+        piece.append(unit)
+        if after is None or not unit.endswith("l"):
+            continue
+
+        first = BENCHES.get(after, "a" if after in pair.A_FAMILY else after)
+        if first not in joined_after_l():
+            pieces.append(tuple(piece))
+            piece = []
+    return [*pieces, tuple(piece)]
 
 
 def held_pages(text: pair.Text) -> np.ndarray:
@@ -622,6 +673,7 @@ def steps_of(text: pair.Text, axis: Axis, seen: np.ndarray, order: np.ndarray | 
     stems = [edit_digits.stem(word) for word in text.units]
     place = np.array([stem_runs.anchor(pair.anchor_head(stem), axis.rule) for stem in stems], dtype=np.int64)
     is_bare = place == stem_runs.BARE
+    benched = np.array([axis.bench == "reset" and bool(set(word) & set(BENCHES)) for word in text.units], dtype=bool)
     first_bare = PLACES + 1
     bare, bares = np.full(len(text), -1, dtype=np.int64), 0
     if axis.bare == "own":
@@ -629,6 +681,7 @@ def steps_of(text: pair.Text, axis: Axis, seen: np.ndarray, order: np.ndarray | 
             tuple(bare_sign(stem) if mine else None for stem, mine in zip(stems, is_bare)), seen & is_bare
         )
     own = np.where(is_bare, np.where(bare >= 0, first_bare + bare, -1), place)
+    own = np.where(benched, -1, own)
     edit, edits = np.full(len(text), ZERO_PARAM, dtype=np.int64), 0
     if axis.edit:
         found, edits = pair.numbered_seen(tuple(edit_digits.edit(word) for word in text.units), seen)
