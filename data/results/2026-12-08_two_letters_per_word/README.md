@@ -45,6 +45,8 @@ vyplneno = "stavitelka (větev dvojice_1208), 8. 12. 2026"
 | `per_page_unit_decoder.py`, `positional_slot_decoder.py` (`remotefox/remotefox_otoceni_a_uprava.md`) | 2 až 4 písmena na slovo po jednotkách s klíčem na stránku; tři poziční abecedy | kód mimo `main`, bez složky výsledků a bez brány C + E; jednotky slova, ne kmen N4 proti úpravě |
 | I336, I337, I420, I424 až I427 | čtveřice na číselníku, výběr slov, dva disky, popisy | netýká se |
 
+Zpřesnění 8. 12. 2026 k řádku `per_page_unit_decoder.py`: „bez brány C + E“ není přesné. Sonda C a E přes `box.battery.decrypt` počítá a proti nulám je srovnává; chybí jí pravidlo „nad všemi losy“ (hlásí z a počet losů), 20 losů na nulu (výchozí je 12) a registrace před během na rukopisu.
+
 ## Entropie půlek slova
 
 `entropy_run.txt` (`pair_run.py entropy`). Cíl ze zadání: obě půlky kolem 3,5 až 4 bitů; půlka pod 2,5 bitu = slabé členění, označené předem.
