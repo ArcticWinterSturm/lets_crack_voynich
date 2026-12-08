@@ -1,0 +1,96 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+cell: hand 2 12 pages | A digits_e line streams 1 keys shared rule tall | latin | manuscript
+held-out units unread 0.005, words that carry nothing 0.000; C -4.575 E 0.501
+the solver's letter for each letter of the reader: a>t b>d c>n d>i e>s f>l g>p i>a l>m m>i n>i o>r p>o r>i s>c t>e u>u
+
+what the solver writes from the held-out pages (first 240 letters): iiitusiietotreritreoetsuscetuucsalisrnturoueiiususiiitctuasetacsuapiseieiuioeseicupeausuaiaeacirnuetiucordiausiseuseuadettituseuisesususeuscuaucsoeuniuaciuisitulaeususuioaseuiuetsiainetioeoetussipidtsiuseitnsesairuuisiipnicaciuittiuusiucute
+
+f66r.54 and f57r.3-4, read with the key of the cell:
+f66r.54
+  word        edit        place  takes                                   key  solver  null
+  qokeeody    qo/2/dy         7  run of 8, 7 + shift 11 -> 1             f    l       a
+  qokeody     qo/1/dy         7                                                        
+  qokeody     qo/1/dy         7                                                        
+  qokar       qo/0/-          7                                                        
+  sheky       -/1/y           7                                                        
+  qokeeody    qo/2/dy         7                                                        
+  okedy       o/1/dy          7                                                        
+  kodary      -/0/y           7                                                        
+  key:    f
+  solver: l
+  null:   a
+f57r.3
+  word        edit        place  takes                                   key  solver  null
+  qokeeody    qo/2/dy         7  run of 3, 7 + shift 11 -> 1             f    l       a
+  cheooky     -/1/y           7                                                        
+  qokeody     qo/1/dy         7                                                        
+  sheey       -/2/y          15  run of 1, 15 + shift 8 -> 6             e    s       o
+  okeody      o/1/dy          7  run of 1, 7 + shift 8 -> 15             r    i       s
+  cheody      -/1/dy         16  run of 2, 16 + shift 16 -> 15           r    i       r
+  cheeody     -/2/dy         16                                                        
+  cheekeody   -/3/dy          7  run of 1, 7 + shift 0 -> 7              i    a       n
+  key:    ferri
+  solver: lsiia
+  null:   aosrn
+f57r.4
+  word        edit        place  takes                                   key  solver  null
+  dchos       -/0/-           3  run of 1, 3 + shift 1 -> 4              a    t       u
+  cheocthy    -/1/y          16  run of 2, 16 + shift 6 -> 5             d    i       a
+  cheody      -/1/dy         16                                                        
+  qoteeody    qo/2/dy        11  run of 1, 11 + shift 8 -> 2             u    u       m
+  octhody     -/0/dy          1  run of 1, 1 + shift 1 -> 2              u    u       t
+  okeeody     o/2/dy          7  run of 1, 7 + shift 8 -> 15             r    i       r
+  chteody     -/1/dy         11  run of 1, 11 + shift 8 -> 2             u    u       i
+  cheody      -/1/dy         16  run of 1, 16 + shift 8 -> 7             i    a       a
+  s           -/0/-          12  run of 1, 12 + shift 1 -> 13            m    i       o
+  key:    aduuruim
+  solver: tiuuiuai
+  null:   uamtriao
+
+f75v, a held-out page of the cell (the key was not searched on it), its first lines:
+f75v.1
+  word        edit        place  takes                                   key  solver  null
+  pchedar     -/1/-           9  run of 2, 9 + shift 6 -> 15             r    i       l
+  opchedy     o/1/dy          9                                                        
+  qokedy      qo/1/dy         7  run of 1, 7 + shift 8 -> 15             r    i       s
+  opchedy     o/1/dy          9  run of 2, 9 + shift 13 -> 5             d    i       l
+  qopdy       qo/0/dy         9                                                        
+  dain        -/0/ain         3  run of 1, 3 + shift 1 -> 4              a    t       u
+  chetas      -/1/-          11  run of 1, 11 + shift 8 -> 2             u    u       i
+  chcphhy     -/1/y          15  run of 1, 15 + shift 8 -> 6             e    s       e
+  qotam       qo/0/-         11  run of 1, 11 + shift 1 -> 12            n    i       i
+  key:    rrdauen
+  solver: iiitusi
+  null:   lsluiei
+f75v.3
+  word        edit        place  takes                                   key  solver  null
+  sor         -/0/-          12  run of 1, 12 + shift 1 -> 13            m    i       o
+  sheky       -/1/y           7  run of 3, 7 + shift 1 -> 8              t    e       c
+  qokain      qo/0/ain        7                                                        
+  okal        o/0/-           7                                                        
+  dal         -/0/-           3  run of 1, 3 + shift 1 -> 4              a    t       u
+  olchedy     -/1/dy          1  run of 1, 1 + shift 8 -> 9              p    o       t
+  daiin       -/0/aiin        3  run of 1, 3 + shift 1 -> 4              a    t       u
+  chckhy      -/0/y          15  run of 1, 15 + shift 1 -> 16            o    r       e
+  lkar        -/0/-           7  run of 1, 7 + shift 1 -> 8              t    e       s
+  chckhy      -/0/y          15  run of 1, 15 + shift 1 -> 16            o    r       e
+  rom         -/0/-           4  run of 1, 4 + shift 1 -> 5              d    i       r
+  key:    mtapaotod
+  solver: ietotreri
+  null:   ocutueser
+f75v.5
+  word        edit        place  takes                                   key  solver  null
+  dl          -/0/-           3  run of 1, 3 + shift 1 -> 4              a    t       u
+  shckhy      -/0/y          15  run of 1, 15 + shift 1 -> 16            o    r       e
+  kain        -/0/ain         7  run of 1, 7 + shift 1 -> 8              t    e       s
+  olchey      -/1/y           1  run of 1, 1 + shift 8 -> 9              p    o       t
+  qokain      qo/0/ain        7  run of 1, 7 + shift 1 -> 8              t    e       s
+  dalyrd      -/0/-           3  run of 2, 3 + shift 1 -> 4              a    t       c
+  dl          -/0/-           3                                                        
+  shedy       -/1/dy         15  run of 1, 15 + shift 8 -> 6             e    s       e
+  qoteedy     qo/2/dy        11  run of 1, 11 + shift 8 -> 2             u    u       m
+  cthedy      -/1/dy         15  run of 1, 15 + shift 8 -> 6             e    s       e
+  loly        -/0/y           2  run of 1, 2 + shift 1 -> 3              s    c       c
+  key:    aotptaeues
+  solver: treoetsusc
+  null:   uestscemec

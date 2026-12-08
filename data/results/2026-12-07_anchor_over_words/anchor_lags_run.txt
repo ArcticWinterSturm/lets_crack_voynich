@@ -1,0 +1,65 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+pairs of words of a line, LAG apart; nulls: 500 draws each; z in sigma of the draws
+
+== hand 2 12 pages: 4481 words, 501 lines
+stem N4       lag 1: text 0.0382 | null line 0.0366 sd 0.0024 over 370 z +0.7 | null inner 0.0409 sd 0.0024 over 55 z -1.1 | null column 0.0337 sd 0.0026 over 476 z +1.7 | null class 0.0338 sd 0.0021 over 492 z +2.1
+stem N4       lag 2: text 0.0474 | null line 0.0367 sd 0.0026 over 500 z +4.2 | null inner 0.0397 sd 0.0028 over 498 z +2.7 | null column 0.0325 sd 0.0028 over 500 z +5.2 | null class 0.0421 sd 0.0024 over 492 z +2.2
+stem N4       lag 3: text 0.0418 | null line 0.0367 sd 0.0029 over 479 z +1.8 | null inner 0.0383 sd 0.0029 over 432 z +1.2 | null column 0.0309 sd 0.0029 over 500 z +3.8 | null class 0.0395 sd 0.0028 over 390 z +0.8
+/home/bystrousak/.cache/voynich_worktrees/spoj_1207/data/../workbench/b0/2026-12-07_spoj/anchor_lags.py:86: RuntimeWarning: invalid value encountered in scalar divide
+  z = (found[at] - mine.mean()) / mine.std()
+class         lag 1: text 0.3214 | null line 0.3559 sd 0.0068 over 0 z -5.1 | null inner 0.3526 sd 0.0062 over 0 z -5.0 | null column 0.3499 sd 0.0074 over 0 z -3.9 | null class 0.3214 sd 0.0000 over 0 z +nan
+class         lag 2: text 0.3721 | null line 0.3557 sd 0.0073 over 492 z +2.2 | null inner 0.3518 sd 0.0070 over 497 z +2.9 | null column 0.3506 sd 0.0080 over 499 z +2.7 | null class 0.3721 sd 0.0000 over 0 z +1.0
+class         lag 3: text 0.3611 | null line 0.3551 sd 0.0081 over 370 z +0.7 | null inner 0.3525 sd 0.0082 over 418 z +1.0 | null column 0.3501 sd 0.0078 over 464 z +1.4 | null class 0.3611 sd 0.0000 over 0 z +nan
+anchor tall   lag 1: text 0.1658 | null line 0.1727 sd 0.0050 over 42 z -1.4 | null inner 0.1806 sd 0.0047 over 0 z -3.2 | null column 0.1692 sd 0.0056 over 131 z -0.6 | null class 0.1593 sd 0.0038 over 477 z +1.7
+anchor tall   lag 2: text 0.1978 | null line 0.1717 sd 0.0056 over 500 z +4.7 | null inner 0.1788 sd 0.0054 over 500 z +3.5 | null column 0.1689 sd 0.0059 over 500 z +4.9 | null class 0.1851 sd 0.0044 over 498 z +2.9
+anchor tall   lag 3: text 0.1839 | null line 0.1717 sd 0.0060 over 488 z +2.0 | null inner 0.1758 sd 0.0061 over 447 z +1.3 | null column 0.1635 sd 0.0060 over 500 z +3.4 | null class 0.1781 sd 0.0050 over 434 z +1.2
+anchor first  lag 1: text 0.1445 | null line 0.1535 sd 0.0053 over 19 z -1.7 | null inner 0.1604 sd 0.0049 over 0 z -3.2 | null column 0.1494 sd 0.0053 over 91 z -0.9 | null class 0.1412 sd 0.0034 over 410 z +1.0
+anchor first  lag 2: text 0.1754 | null line 0.1540 sd 0.0054 over 500 z +4.0 | null inner 0.1587 sd 0.0051 over 500 z +3.3 | null column 0.1499 sd 0.0055 over 500 z +4.7 | null class 0.1656 sd 0.0039 over 496 z +2.5
+anchor first  lag 3: text 0.1632 | null line 0.1535 sd 0.0058 over 471 z +1.7 | null inner 0.1569 sd 0.0056 over 434 z +1.1 | null column 0.1463 sd 0.0060 over 497 z +2.8 | null class 0.1577 sd 0.0044 over 450 z +1.2
+anchor last   lag 1: text 0.2997 | null line 0.3158 sd 0.0047 over 0 z -3.4 | null inner 0.3199 sd 0.0044 over 0 z -4.6 | null column 0.3187 sd 0.0053 over 0 z -3.6 | null class 0.3105 sd 0.0045 over 2 z -2.4
+anchor last   lag 2: text 0.3285 | null line 0.3148 sd 0.0056 over 490 z +2.5 | null inner 0.3185 sd 0.0052 over 489 z +1.9 | null column 0.3177 sd 0.0057 over 487 z +1.9 | null class 0.3250 sd 0.0051 over 370 z +0.7
+anchor last   lag 3: text 0.3216 | null line 0.3137 sd 0.0062 over 450 z +1.3 | null inner 0.3176 sd 0.0059 over 379 z +0.7 | null column 0.3137 sd 0.0061 over 457 z +1.3 | null class 0.3176 sd 0.0056 over 380 z +0.7
+triples A . B . A' (outer words on one anchor `tall`, the middle on another): 544 of 3483 triples
+   by class: tall . ch/sh . tall 0.197; ch/sh . tall . ch/sh 0.132; tall . other . tall 0.123; ch/sh . other . ch/sh 0.085; other . ch/sh . other 0.083; tall . tall . tall 0.074
+   most frequent: shey qokain chedy x2; shedy qokain shey x2; ol chedy qol x2; qol chedy qol x2; qokain olshey qokain x2; sheedy qokedy chedy x2; chedy qokain chckhy x2; shedy qol shedy x2; qokal chcthy qokain x2; chedy qotar shedy x1; sheeky ltain olkar x1; ykeey lshey kal x1
+
+== hand 3 12 pages: 5589 words, 561 lines
+stem N4       lag 1: text 0.0334 | null line 0.0280 sd 0.0019 over 499 z +2.8 | null inner 0.0315 sd 0.0020 over 421 z +1.0 | null column 0.0245 sd 0.0020 over 500 z +4.5 | null class 0.0288 sd 0.0017 over 497 z +2.7
+stem N4       lag 2: text 0.0363 | null line 0.0279 sd 0.0022 over 500 z +3.7 | null inner 0.0312 sd 0.0021 over 495 z +2.4 | null column 0.0239 sd 0.0021 over 500 z +6.0 | null class 0.0319 sd 0.0020 over 490 z +2.2
+stem N4       lag 3: text 0.0299 | null line 0.0280 sd 0.0023 over 384 z +0.8 | null inner 0.0304 sd 0.0024 over 217 z -0.2 | null column 0.0233 sd 0.0021 over 499 z +3.2 | null class 0.0294 sd 0.0021 over 280 z +0.2
+class         lag 1: text 0.3755 | null line 0.3738 sd 0.0059 over 302 z +0.3 | null inner 0.3737 sd 0.0057 over 313 z +0.3 | null column 0.3613 sd 0.0065 over 492 z +2.2 | null class 0.3755 sd 0.0000 over 0 z +1.0
+class         lag 2: text 0.3927 | null line 0.3737 sd 0.0063 over 500 z +3.0 | null inner 0.3727 sd 0.0059 over 500 z +3.4 | null column 0.3620 sd 0.0070 over 500 z +4.4 | null class 0.3927 sd 0.0000 over 0 z +nan
+class         lag 3: text 0.3743 | null line 0.3732 sd 0.0070 over 285 z +0.2 | null inner 0.3708 sd 0.0065 over 347 z +0.5 | null column 0.3601 sd 0.0069 over 488 z +2.1 | null class 0.3743 sd 0.0000 over 0 z -1.0
+anchor tall   lag 1: text 0.1979 | null line 0.1809 sd 0.0043 over 500 z +4.0 | null inner 0.1878 sd 0.0043 over 494 z +2.3 | null column 0.1704 sd 0.0045 over 500 z +6.1 | null class 0.1836 sd 0.0039 over 499 z +3.6
+anchor tall   lag 2: text 0.2035 | null line 0.1802 sd 0.0046 over 500 z +5.1 | null inner 0.1866 sd 0.0047 over 500 z +3.6 | null column 0.1715 sd 0.0046 over 500 z +6.9 | null class 0.1899 sd 0.0041 over 500 z +3.3
+anchor tall   lag 3: text 0.1824 | null line 0.1802 sd 0.0048 over 345 z +0.5 | null inner 0.1838 sd 0.0052 over 190 z -0.3 | null column 0.1644 sd 0.0051 over 500 z +3.5 | null class 0.1777 sd 0.0042 over 429 z +1.1
+anchor first  lag 1: text 0.1595 | null line 0.1470 sd 0.0040 over 499 z +3.1 | null inner 0.1518 sd 0.0044 over 482 z +1.7 | null column 0.1404 sd 0.0045 over 500 z +4.3 | null class 0.1486 sd 0.0033 over 500 z +3.3
+anchor first  lag 2: text 0.1668 | null line 0.1469 sd 0.0045 over 500 z +4.5 | null inner 0.1516 sd 0.0046 over 500 z +3.3 | null column 0.1405 sd 0.0049 over 500 z +5.4 | null class 0.1584 sd 0.0040 over 488 z +2.1
+anchor first  lag 3: text 0.1491 | null line 0.1463 sd 0.0048 over 348 z +0.6 | null inner 0.1485 sd 0.0049 over 277 z +0.1 | null column 0.1362 sd 0.0051 over 497 z +2.6 | null class 0.1465 sd 0.0039 over 374 z +0.7
+anchor last   lag 1: text 0.2593 | null line 0.2425 sd 0.0042 over 500 z +4.0 | null inner 0.2492 sd 0.0040 over 497 z +2.5 | null column 0.2383 sd 0.0044 over 500 z +4.8 | null class 0.2476 sd 0.0040 over 500 z +2.9
+anchor last   lag 2: text 0.2581 | null line 0.2417 sd 0.0046 over 500 z +3.6 | null inner 0.2476 sd 0.0044 over 495 z +2.4 | null column 0.2370 sd 0.0047 over 500 z +4.5 | null class 0.2458 sd 0.0042 over 500 z +2.9
+anchor last   lag 3: text 0.2346 | null line 0.2411 sd 0.0047 over 33 z -1.4 | null inner 0.2447 sd 0.0047 over 7 z -2.1 | null column 0.2325 sd 0.0054 over 320 z +0.4 | null class 0.2441 sd 0.0049 over 11 z -1.9
+triples A . B . A' (outer words on one anchor `tall`, the middle on another): 623 of 4467 triples
+   by class: tall . ch/sh . tall 0.222; tall . other . tall 0.136; tall . tall . tall 0.117; ch/sh . tall . ch/sh 0.061; ch/sh . other . ch/sh 0.053; tall . ch/sh . other 0.040
+   most frequent: shedy qokaiin chedy x2; otey ?lshey qoteey x1; dain okal daldy x1; shek chcphhdy daloky x1; sal lkeey sar x1; sheek cheoty eeokal x1; ot kar otar x1; yt??? rkar ota? x1; rkar ota? okdy x1; okey shedy qokealdy x1; shedy qokealdy shcthy x1; saiin chey shs x1
+
+== f57r+f66r 2 pages: 376 words, 43 lines
+stem N4       lag 1: text 0.0210 | null line 0.0195 sd 0.0063 over 260 z +0.2 | null inner 0.0215 sd 0.0062 over 190 z -0.1 | null column 0.0127 sd 0.0063 over 437 z +1.3 | null class 0.0164 sd 0.0054 over 366 z +0.9
+stem N4       lag 2: text 0.0207 | null line 0.0192 sd 0.0066 over 250 z +0.2 | null inner 0.0210 sd 0.0067 over 200 z -0.0 | null column 0.0104 sd 0.0057 over 458 z +1.8 | null class 0.0244 sd 0.0057 over 92 z -0.6
+stem N4       lag 3: text 0.0243 | null line 0.0187 sd 0.0077 over 343 z +0.7 | null inner 0.0205 sd 0.0079 over 316 z +0.5 | null column 0.0106 sd 0.0063 over 476 z +2.2 | null class 0.0167 sd 0.0069 over 397 z +1.1
+class         lag 1: text 0.3514 | null line 0.3923 sd 0.0222 over 19 z -1.8 | null inner 0.3901 sd 0.0219 over 11 z -1.8 | null column 0.3354 sd 0.0246 over 349 z +0.6 | null class 0.3514 sd 0.0000 over 0 z -1.0
+class         lag 2: text 0.4276 | null line 0.3919 sd 0.0253 over 460 z +1.4 | null inner 0.3935 sd 0.0231 over 460 z +1.5 | null column 0.3299 sd 0.0272 over 500 z +3.6 | null class 0.4276 sd 0.0000 over 0 z -1.0
+class         lag 3: text 0.3846 | null line 0.3938 sd 0.0267 over 170 z -0.3 | null inner 0.3943 sd 0.0259 over 164 z -0.4 | null column 0.3327 sd 0.0287 over 471 z +1.8 | null class 0.3846 sd 0.0000 over 0 z -1.0
+anchor tall   lag 1: text 0.2342 | null line 0.2270 sd 0.0169 over 314 z +0.4 | null inner 0.2363 sd 0.0161 over 210 z -0.1 | null column 0.1634 sd 0.0186 over 500 z +3.8 | null class 0.2146 sd 0.0142 over 449 z +1.4
+anchor tall   lag 2: text 0.2414 | null line 0.2284 sd 0.0187 over 362 z +0.7 | null inner 0.2314 sd 0.0182 over 346 z +0.5 | null column 0.1650 sd 0.0194 over 500 z +3.9 | null class 0.2405 sd 0.0155 over 226 z +0.1
+anchor tall   lag 3: text 0.1943 | null line 0.2282 sd 0.0203 over 14 z -1.7 | null inner 0.2319 sd 0.0206 over 15 z -1.8 | null column 0.1625 sd 0.0203 over 465 z +1.6 | null class 0.2233 sd 0.0167 over 13 z -1.7
+anchor first  lag 1: text 0.1892 | null line 0.1864 sd 0.0165 over 262 z +0.2 | null inner 0.1923 sd 0.0163 over 205 z -0.2 | null column 0.1462 sd 0.0183 over 493 z +2.3 | null class 0.1713 sd 0.0132 over 446 z +1.4
+anchor first  lag 2: text 0.1966 | null line 0.1860 sd 0.0188 over 336 z +0.6 | null inner 0.1905 sd 0.0183 over 295 z +0.3 | null column 0.1394 sd 0.0179 over 500 z +3.2 | null class 0.2092 sd 0.0149 over 75 z -0.8
+anchor first  lag 3: text 0.1417 | null line 0.1879 sd 0.0215 over 8 z -2.1 | null inner 0.1905 sd 0.0206 over 3 z -2.4 | null column 0.1372 sd 0.0207 over 275 z +0.2 | null class 0.1676 sd 0.0152 over 17 z -1.7
+anchor last   lag 1: text 0.3994 | null line 0.3483 sd 0.0164 over 499 z +3.1 | null inner 0.3683 sd 0.0152 over 482 z +2.0 | null column 0.3524 sd 0.0178 over 496 z +2.6 | null class 0.3615 sd 0.0156 over 495 z +2.4
+anchor last   lag 2: text 0.3379 | null line 0.3464 sd 0.0187 over 146 z -0.5 | null inner 0.3601 sd 0.0169 over 42 z -1.3 | null column 0.3560 sd 0.0195 over 82 z -0.9 | null class 0.3505 sd 0.0167 over 93 z -0.8
+anchor last   lag 3: text 0.3603 | null line 0.3479 sd 0.0213 over 352 z +0.6 | null inner 0.3562 sd 0.0189 over 268 z +0.2 | null column 0.3490 sd 0.0195 over 350 z +0.6 | null class 0.3453 sd 0.0192 over 384 z +0.8
+triples A . B . A' (outer words on one anchor `tall`, the middle on another): 38 of 290 triples
+   by class: tall . ch/sh . tall 0.237; ch/sh . tall . ch/sh 0.105; tall . other . tall 0.105; ch/sh . other . ch/sh 0.079; tall . tall . tall 0.053; ch/sh . ch/sh . tall 0.053
+   most frequent: pdaiin oteedy opchedy x1; chefchy shddy ypches x1; qokees cheeo okchody x1; shdy qotedy chdy x1; dair yko das x1; yko das okyd x1; okeey shdy ykol x1; shcthy dalal shedy x1; shor sheodal sholdy x1; cheeky daiir chky x1; chky axor akar x1; chekchy shed ykesho x1
+
