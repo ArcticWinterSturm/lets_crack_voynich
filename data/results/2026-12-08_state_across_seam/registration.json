@@ -1,0 +1,483 @@
+{
+ "sha256": "aded9b75b7f9c2baaead9018aff451a63d2c2f1c3fd9ddeb249fec56fb0fd0f9",
+ "registration": {
+  "name": "state_across_seam",
+  "text": "raw: the first reading of every word of box.sources",
+  "not registered": "families S3, S3W (the seam as a symbol was measured with a plant, fact I368; a stricter null cannot make its `no` a reading) and S4W, S4E, S4WE (a walk on the row: facts I338, I358, I366; no plant of theirs passed the probe in both hands) are not run on the manuscript whatever their gate says",
+  "origin": "hypothesis from the break of I430 and of an outside reader; not a thesis of RemoteFox",
+  "question": "Does a stretch of one hand read as a language when every word is read in a state the word before left behind (the end of word i - 1 sets the wheel for word i)?",
+  "families": {
+   "S1": "L = alphabet[(pos(stem) + delta(edit) + s(state)) mod 17]; edit whole = one value per edit, parts = a value per prefix + per number of e + per ending",
+   "S1A": "L = alphabet[(pos(stem) + s(state)) mod 17], the edit carries no letter and hands the state on",
+   "S2A": "L = g(anchor of the stem, state), a free table",
+   "S2K": "L = alphabet[(pos(stem) + delta(edit, state)) mod 17]",
+   "S2P": "two letters per word: L1 = f(stem), L2 = g(edit, state)",
+   "S2M": "two letters per word: L1 = f(stem, state), L2 = g(edit)",
+   "S2E": "L = g(edit, state)",
+   "S3": "one letter per seam: L = g(state, start of the word)",
+   "S3W": "g(state, start of the word), then f(stem), interleaved",
+   "S4W": "pos_i = (pos_(i-1) + place of the anchor of the stem) mod 17, L_i = alphabet[pos_i]",
+   "S4E": "pos_i = (pos_(i-1) + delta(edit)) mod 17",
+   "S4WE": "pos_i = (pos_(i-1) + place of the anchor + delta(edit)) mod 17",
+   "state": "a feature of the word before (last unit, ending in 7 / 6 / 3 / 2 classes, the end the mask writes, the anchor of its stem), set anew at every line or paragraph; state_common.py, State"
+  },
+  "note": "Raw text. Registered after the probe of power and the gate on planted Latin (12 pages of hand 2 and of hand 3, two seeds of the search) and before any reader of this probe was run on the manuscript. The rows of the probe and of the gate were computed by the pool with state_common.py and state_run.py as they were before the axes clean and bench were added (commits 090f09e6 and 8428fb08); those axes do not touch a raw view, the prints below are of the files as they are now (commit cb367ea3). Looked at on the manuscript before this registration, without any reader: the profile of the stretches (types, neighbours, seam in bits, bench after an ending) and the table of seams (pairs last unit > first unit). The stretch f57r + f88v > f66r: no plant of any view passed the probe there, it is undecided and not run. Families S3 and S4 are not run on the manuscript (see not registered). Prediction: no registered view reads.",
+  "prediction": "no registered view reads the manuscript; the null a reading of the hypothesis has to clear is `seam`",
+  "split": "pages of the text alternately: 1st, 3rd, ... learning, 2nd, 4th, ... held out (of f57r, f66r, f88v: f66r held out); a held-out word with a parameter or class the learning pages did not have is unread (a slip for the battery; in a walk the rest of its stretch too)",
+  "search": {
+   "budget": {
+    "restarts": 8,
+    "heats": 300,
+    "moves": 40,
+    "hot": 300.0,
+    "cold": 0.1,
+    "kicks": 4,
+    "kick": 3,
+    "sweeps": 30
+   },
+   "staged": {
+    "top": 80,
+    "warm": 10.0,
+    "heats": 100,
+    "runs": 2
+   },
+   "additive": {
+    "classes": null,
+    "fits": 10000,
+    "polish": 3,
+    "runs": 1,
+    "warm": 0.0
+   },
+   "walk": {
+    "restarts": 6,
+    "moves": 30000,
+    "hot": 60.0,
+    "cold": 0.1,
+    "sweeps": 12
+   },
+   "draws": 20,
+   "seed": 20261208,
+   "searches": [
+    1,
+    2
+   ]
+  },
+  "nulls": {
+   "line": "inner words of every line in a new order, the states derived anew",
+   "seam": "the words of a page dealt among the places of the words with the same first unit, last unit and state handed on; for S3, S3W, S1A, S2A segments of one to four words inside a line exchanged within the page when their first words have the same start (anchor) and their last words hand on the same state",
+   "adjust": "the edits dealt among the words of a page with the same stem and the same state, the states as they were",
+   "halves": "the states moved on by one word within the page",
+   "r2_order": "S4W: the seventeen places of the row in a random order",
+   "same path": "every draw of every null: key searched anew on its learning pages, held-out pages read, battery solver and split"
+  },
+  "battery": "decrypt.Reading of the held-out pages (a section per page, a letter one place, an unread letter a slip), decrypt.solve(shifts=False), decrypt.segment: C_latin, E_covered",
+  "read": "C and E above all 20 draws of each of the nulls of the family; z (decrypt.z_against, in units of the nulls' sigma) is shown beside and decides nothing",
+  "verdict": {
+   "reads": "a view (family x axes x length) READ in every unit of its length (both hands; the stretch with f66r alone) under both searches",
+   "no": "a registered view whose units are not all READ under both searches",
+   "undecided": "a view whose plant the probe or the gate did not read in every unit of its length under both searches: not run on the manuscript",
+   "views": "10 views; a view that reads is reported with the count of views beside it, not picked as the best"
+  },
+  "gate_passed": [
+   "hand 2 12 pages | S1 edit parts state end7 reset line | latin | plant by S1 edit parts state end7 reset line seed 1 | search 2",
+   "hand 2 12 pages | S1A state end7 reset line opening setting | latin | plant by S1A state end7 reset line opening setting seed 1 | search 1",
+   "hand 2 12 pages | S1A state end7 reset line opening setting | latin | plant by S1A state end7 reset line opening setting seed 1 | search 2",
+   "hand 2 12 pages | S1A state end7 reset line | latin | plant by S1A state end7 reset line seed 1 | search 1",
+   "hand 2 12 pages | S1A state end7 reset line | latin | plant by S1A state end7 reset line seed 1 | search 2",
+   "hand 2 12 pages | S1A state end7 reset paragraph | latin | plant by S1A state end7 reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S1A state end7 reset paragraph | latin | plant by S1A state end7 reset paragraph seed 1 | search 2",
+   "hand 2 12 pages | S1A state last reset line | latin | plant by S1A state last reset line seed 1 | search 1",
+   "hand 2 12 pages | S1A state last reset line | latin | plant by S1A state last reset line seed 1 | search 2",
+   "hand 2 12 pages | S1A state mask reset line | latin | plant by S1A state mask reset line seed 1 | search 1",
+   "hand 2 12 pages | S1A state mask reset line | latin | plant by S1A state mask reset line seed 1 | search 2",
+   "hand 2 12 pages | S2A state end3 reset line | latin | plant by S2A state end3 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2A state end3 reset line | latin | plant by S2A state end3 reset line seed 1 | search 2",
+   "hand 2 12 pages | S2A state end7 reset line | latin | plant by S2A state end7 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2A state end7 reset line | latin | plant by S2A state end7 reset line seed 1 | search 2",
+   "hand 2 12 pages | S2A state last reset line | latin | plant by S2A state last reset line seed 1 | search 1",
+   "hand 2 12 pages | S2A state last reset line | latin | plant by S2A state last reset line seed 1 | search 2",
+   "hand 2 12 pages | S2E state end3 reset line | latin | plant by S2E state end3 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2E state end3 reset line | latin | plant by S2E state end3 reset line seed 1 | search 2",
+   "hand 2 12 pages | S2E state end6 reset line | latin | plant by S2E state end6 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2K edit parts state end3 reset line | latin | plant by S2K edit parts state end3 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2K edit parts state end3 reset line | latin | plant by S2K edit parts state end3 reset line seed 1 | search 2",
+   "hand 2 12 pages | S3 state last start fine reset line opening setting | latin | plant by S3 state last start fine reset line opening setting seed 1 | search 1",
+   "hand 2 12 pages | S3 state last start fine reset line opening setting | latin | plant by S3 state last start fine reset line opening setting seed 1 | search 2",
+   "hand 2 12 pages | S3 state last start fine reset paragraph | latin | plant by S3 state last start fine reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S3 state last start fine reset paragraph | latin | plant by S3 state last start fine reset paragraph seed 1 | search 2",
+   "hand 2 12 pages | S3 state mask start fine reset paragraph | latin | plant by S3 state mask start fine reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S3 state mask start fine reset paragraph | latin | plant by S3 state mask start fine reset paragraph seed 1 | search 2",
+   "hand 3 12 pages | S1A state end7 reset line opening setting | latin | plant by S1A state end7 reset line opening setting seed 1 | search 1",
+   "hand 3 12 pages | S1A state end7 reset line opening setting | latin | plant by S1A state end7 reset line opening setting seed 1 | search 2",
+   "hand 3 12 pages | S1A state end7 reset line | latin | plant by S1A state end7 reset line seed 1 | search 1",
+   "hand 3 12 pages | S1A state end7 reset line | latin | plant by S1A state end7 reset line seed 1 | search 2",
+   "hand 3 12 pages | S1A state end7 reset paragraph | latin | plant by S1A state end7 reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S1A state end7 reset paragraph | latin | plant by S1A state end7 reset paragraph seed 1 | search 2",
+   "hand 3 12 pages | S1A state last reset line | latin | plant by S1A state last reset line seed 1 | search 1",
+   "hand 3 12 pages | S1A state last reset line | latin | plant by S1A state last reset line seed 1 | search 2",
+   "hand 3 12 pages | S1A state mask reset line | latin | plant by S1A state mask reset line seed 1 | search 1",
+   "hand 3 12 pages | S1A state mask reset line | latin | plant by S1A state mask reset line seed 1 | search 2",
+   "hand 3 12 pages | S2A state end3 reset line | latin | plant by S2A state end3 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2A state end3 reset line | latin | plant by S2A state end3 reset line seed 1 | search 2",
+   "hand 3 12 pages | S2A state end7 reset line | latin | plant by S2A state end7 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2A state end7 reset line | latin | plant by S2A state end7 reset line seed 1 | search 2",
+   "hand 3 12 pages | S2A state last reset line | latin | plant by S2A state last reset line seed 1 | search 1",
+   "hand 3 12 pages | S2A state last reset line | latin | plant by S2A state last reset line seed 1 | search 2",
+   "hand 3 12 pages | S2E state end3 reset line | latin | plant by S2E state end3 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2E state end3 reset line | latin | plant by S2E state end3 reset line seed 1 | search 2",
+   "hand 3 12 pages | S2E state end6 reset line | latin | plant by S2E state end6 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2E state end6 reset line | latin | plant by S2E state end6 reset line seed 1 | search 2",
+   "hand 3 12 pages | S2K edit parts state end2 reset line | latin | plant by S2K edit parts state end2 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2K edit parts state end3 reset line | latin | plant by S2K edit parts state end3 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2K edit parts state end3 reset line | latin | plant by S2K edit parts state end3 reset line seed 1 | search 2",
+   "hand 3 12 pages | S3 state last start fine reset line opening setting | latin | plant by S3 state last start fine reset line opening setting seed 1 | search 1",
+   "hand 3 12 pages | S3 state last start fine reset line opening setting | latin | plant by S3 state last start fine reset line opening setting seed 1 | search 2",
+   "hand 3 12 pages | S3 state last start fine reset paragraph | latin | plant by S3 state last start fine reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S3 state last start fine reset paragraph | latin | plant by S3 state last start fine reset paragraph seed 1 | search 2"
+  ],
+  "gate_failed": [
+   "f57r+f88v>f66r 3 pages | S1 edit parts state end7 reset line | latin | plant by S1 edit parts state end7 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1 state end7 reset line | latin | plant by S1 state end7 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state anchor reset line | latin | plant by S1A state anchor reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state end7 reset line opening setting | latin | plant by S1A state end7 reset line opening setting seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state end7 reset line | latin | plant by S1A state end7 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state end7 reset paragraph | latin | plant by S1A state end7 reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state last reset line | latin | plant by S1A state last reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S1A state mask reset line | latin | plant by S1A state mask reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2A state end3 reset line | latin | plant by S2A state end3 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2A state end7 reset line | latin | plant by S2A state end7 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2A state last reset line | latin | plant by S2A state last reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2E state end3 reset line | latin | plant by S2E state end3 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2E state end6 reset line | latin | plant by S2E state end6 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2K edit parts state end2 reset line | latin | plant by S2K edit parts state end2 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2K edit parts state end3 reset line | latin | plant by S2K edit parts state end3 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2K edit parts state end6 reset line | latin | plant by S2K edit parts state end6 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2K state end3 reset line | latin | plant by S2K state end3 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2M state end2 reset line | latin | plant by S2M state end2 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2P state end2 reset line | latin | plant by S2P state end2 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S2P state end3 reset line | latin | plant by S2P state end3 reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3 state end7 start start3 reset paragraph | latin | plant by S3 state end7 start start3 reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3 state last start fine reset line opening setting | latin | plant by S3 state last start fine reset line opening setting seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3 state last start fine reset paragraph | latin | plant by S3 state last start fine reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3 state mask start fine reset paragraph | latin | plant by S3 state mask start fine reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3W state end7 start start3 reset paragraph | latin | plant by S3W state end7 start start3 reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S3W state last start fine reset paragraph | latin | plant by S3W state last start fine reset paragraph seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S4E edit parts reset line | latin | plant by S4E edit parts reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S4W reset line | latin | plant by S4W reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S4WE edit parts reset line | latin | plant by S4WE edit parts reset line seed 1 | search 1",
+   "f57r+f88v>f66r 3 pages | S4WE edit parts reset paragraph | latin | plant by S4WE edit parts reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S1 state end7 reset line | latin | plant by S1 state end7 reset line seed 1 | search 1",
+   "hand 2 12 pages | S1A state anchor reset line | latin | plant by S1A state anchor reset line seed 1 | search 1",
+   "hand 2 12 pages | S2E state end6 reset line | latin | plant by S2E state end6 reset line seed 1 | search 2",
+   "hand 2 12 pages | S2K edit parts state end2 reset line | latin | plant by S2K edit parts state end2 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2K edit parts state end6 reset line | latin | plant by S2K edit parts state end6 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2K state end3 reset line | latin | plant by S2K state end3 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2M state end2 reset line | latin | plant by S2M state end2 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2P state end2 reset line | latin | plant by S2P state end2 reset line seed 1 | search 1",
+   "hand 2 12 pages | S2P state end3 reset line | latin | plant by S2P state end3 reset line seed 1 | search 1",
+   "hand 2 12 pages | S3 state end7 start start3 reset paragraph | latin | plant by S3 state end7 start start3 reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S3W state end7 start start3 reset paragraph | latin | plant by S3W state end7 start start3 reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S3W state last start fine reset paragraph | latin | plant by S3W state last start fine reset paragraph seed 1 | search 1",
+   "hand 2 12 pages | S3W state last start fine reset paragraph | latin | plant by S3W state last start fine reset paragraph seed 1 | search 2",
+   "hand 2 12 pages | S4E edit parts reset line | latin | plant by S4E edit parts reset line seed 1 | search 1",
+   "hand 2 12 pages | S4W reset line | latin | plant by S4W reset line seed 1 | search 1",
+   "hand 2 12 pages | S4WE edit parts reset line | latin | plant by S4WE edit parts reset line seed 1 | search 1",
+   "hand 2 12 pages | S4WE edit parts reset paragraph | latin | plant by S4WE edit parts reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S1 edit parts state end7 reset line | latin | plant by S1 edit parts state end7 reset line seed 1 | search 1",
+   "hand 3 12 pages | S1 state end7 reset line | latin | plant by S1 state end7 reset line seed 1 | search 1",
+   "hand 3 12 pages | S1A state anchor reset line | latin | plant by S1A state anchor reset line seed 1 | search 1",
+   "hand 3 12 pages | S2K edit parts state end6 reset line | latin | plant by S2K edit parts state end6 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2K state end3 reset line | latin | plant by S2K state end3 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2M state end2 reset line | latin | plant by S2M state end2 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2P state end2 reset line | latin | plant by S2P state end2 reset line seed 1 | search 1",
+   "hand 3 12 pages | S2P state end3 reset line | latin | plant by S2P state end3 reset line seed 1 | search 1",
+   "hand 3 12 pages | S3 state end7 start start3 reset paragraph | latin | plant by S3 state end7 start start3 reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S3 state mask start fine reset paragraph | latin | plant by S3 state mask start fine reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S3W state end7 start start3 reset paragraph | latin | plant by S3W state end7 start start3 reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S3W state last start fine reset paragraph | latin | plant by S3W state last start fine reset paragraph seed 1 | search 1",
+   "hand 3 12 pages | S4E edit parts reset line | latin | plant by S4E edit parts reset line seed 1 | search 1",
+   "hand 3 12 pages | S4W reset line | latin | plant by S4W reset line seed 1 | search 1",
+   "hand 3 12 pages | S4W reset line | latin | plant by S4W reset line seed 1 | search 2",
+   "hand 3 12 pages | S4WE edit parts reset line | latin | plant by S4WE edit parts reset line seed 1 | search 1",
+   "hand 3 12 pages | S4WE edit parts reset paragraph | latin | plant by S4WE edit parts reset paragraph seed 1 | search 1"
+  ],
+  "undecided": [
+   "12 pages | S1A state anchor reset line",
+   "12 pages | S1 edit parts state end7 reset line",
+   "12 pages | S1 state end7 reset line",
+   "12 pages | S2K edit parts state end2 reset line",
+   "12 pages | S2K edit parts state end6 reset line",
+   "12 pages | S2K state end3 reset line",
+   "12 pages | S2P state end2 reset line",
+   "12 pages | S2P state end3 reset line",
+   "12 pages | S2M state end2 reset line",
+   "12 pages | S2E state end6 reset line",
+   "12 pages | S3 state end7 start start3 reset paragraph",
+   "12 pages | S3 state last start fine reset paragraph",
+   "12 pages | S3 state mask start fine reset paragraph",
+   "12 pages | S3 state last start fine reset line opening setting",
+   "12 pages | S3W state end7 start start3 reset paragraph",
+   "12 pages | S3W state last start fine reset paragraph",
+   "12 pages | S4W reset line",
+   "12 pages | S4E edit parts reset line",
+   "12 pages | S4WE edit parts reset line",
+   "12 pages | S4WE edit parts reset paragraph",
+   "f57r+f88v>f66r | S1A state end7 reset line",
+   "f57r+f88v>f66r | S1A state last reset line",
+   "f57r+f88v>f66r | S1A state mask reset line",
+   "f57r+f88v>f66r | S1A state anchor reset line",
+   "f57r+f88v>f66r | S1A state end7 reset paragraph",
+   "f57r+f88v>f66r | S1A state end7 reset line opening setting",
+   "f57r+f88v>f66r | S2A state end7 reset line",
+   "f57r+f88v>f66r | S2A state last reset line",
+   "f57r+f88v>f66r | S2A state end3 reset line",
+   "f57r+f88v>f66r | S1 edit parts state end7 reset line",
+   "f57r+f88v>f66r | S1 state end7 reset line",
+   "f57r+f88v>f66r | S2K edit parts state end2 reset line",
+   "f57r+f88v>f66r | S2K edit parts state end3 reset line",
+   "f57r+f88v>f66r | S2K edit parts state end6 reset line",
+   "f57r+f88v>f66r | S2K state end3 reset line",
+   "f57r+f88v>f66r | S2P state end2 reset line",
+   "f57r+f88v>f66r | S2P state end3 reset line",
+   "f57r+f88v>f66r | S2M state end2 reset line",
+   "f57r+f88v>f66r | S2E state end3 reset line",
+   "f57r+f88v>f66r | S2E state end6 reset line",
+   "f57r+f88v>f66r | S3 state end7 start start3 reset paragraph",
+   "f57r+f88v>f66r | S3 state last start fine reset paragraph",
+   "f57r+f88v>f66r | S3 state mask start fine reset paragraph",
+   "f57r+f88v>f66r | S3 state last start fine reset line opening setting",
+   "f57r+f88v>f66r | S3W state end7 start start3 reset paragraph",
+   "f57r+f88v>f66r | S3W state last start fine reset paragraph",
+   "f57r+f88v>f66r | S4W reset line",
+   "f57r+f88v>f66r | S4E edit parts reset line",
+   "f57r+f88v>f66r | S4WE edit parts reset line",
+   "f57r+f88v>f66r | S4WE edit parts reset paragraph"
+  ],
+  "manuscript": [
+   {
+    "view": {
+     "family": "S1A",
+     "state": "end7",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S1A",
+     "state": "last",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S1A",
+     "state": "mask",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S1A",
+     "state": "end7",
+     "start": "",
+     "reset": "paragraph",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S1A",
+     "state": "end7",
+     "start": "",
+     "reset": "line",
+     "opening": "setting",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S2A",
+     "state": "end7",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S2A",
+     "state": "last",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S2A",
+     "state": "end3",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S2K",
+     "state": "end3",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "parts",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   },
+   {
+    "view": {
+     "family": "S2E",
+     "state": "end3",
+     "start": "",
+     "reset": "line",
+     "opening": "read",
+     "rule": "tall",
+     "edit": "whole",
+     "bench": ""
+    },
+    "pages": 12,
+    "units": [
+     "hand 2",
+     "hand 3"
+    ],
+    "length": "12 pages",
+    "clean": "raw"
+   }
+  ],
+  "files": {
+   "workbench/b0/2026-12-08_stav/state_common.py": "c9aef02181a8dda8232901193511ddd80b1cbd5bad1b9d2da345baf6acc6fe31",
+   "workbench/b0/2026-12-08_stav/state_run.py": "d4faf9ad79e24bc5ddadd0a9defc12961ca5a32d28ecf9481f684c052ee6d714",
+   "workbench/b0/2026-12-08_hledani/staged_common.py": "c42404dbd24e6cf7d04adb87c93829f4ca0eb5012c79f0fa1a5a49f91b216939",
+   "workbench/b0/2026-12-08_dvojice/pair_common.py": "51c131613ff2aa606190e4e01d70fbd32bf15344aaa0b4c241208e25f0b729ae",
+   "workbench/b0/2026-12-07_spoj/spoj_text.py": "6a5b62bd21b97dde90014844466273c8cb9f89ac0e08c2f4f54be3fe58827bc6",
+   "workbench/b0/2026-12-07_spoj/spoj_common.py": "33e3c2d4de261a1bd8eceaaf738f9d6463ef6b5b16838248fba43d5bd13319f9",
+   "workbench/b0/2026-12-07_kotva/anchor_common.py": "2d4fadcd01f88d005882a46ff5ac8a006f58c09360edea7003c4d97584d60c8f",
+   "workbench/b0/2026-12-05_homofon/homofon_common.py": "a6560d41e9d1c2ca7ad40c191e9c10d16179d1c57ae2edc21b83c5ffa270fd96",
+   "workbench/b0/2026-12-04_kmen/stem_common.py": "d94d53427239b59d18499b0841e37a3a6c517ec2a48eceb9f33e85f985f5f47b",
+   "scripts/box/battery/many_to_one_groups.py": "f76a8ba0852fe56990124f49d0ad02e71bfb41fae79057588e1be61bba4186f2",
+   "scripts/box/battery/many_to_one_groups_native.c": "6fc41768e534bd185419e44b70c5839254d51dc0e8a7e9d293250d6606e3955d",
+   "scripts/box/battery/many_to_one_groups_native_lib.py": "611f2f1ee474eb5a8c48396fb39e54fbab536460ff035245a45200bbf0b23af9",
+   "scripts/box/battery/many_to_one.py": "c274472976a72b8ff8b6b31e116dc1938193582155f7fe516556d1addbeb9711",
+   "scripts/box/battery/many_to_one_native.c": "43ce015c42a83c2c5ecc7e2da99f435eda6140f248a4872f6fc76b85ffd0140b",
+   "scripts/box/battery/additive_key.py": "c3e4c69931808e90796d0c39a1adaddc9eca98d2e3a133f2ad06376744c1748b",
+   "scripts/box/battery/additive_key_native.c": "bb7179e9745e549aaa0ae169b3c223a55c03640a59b2e83188cec72158284a63",
+   "scripts/box/battery/stem_runs.py": "482a870a573478767c94cf16577e417735342fd1d3295d3e6223bdc23f79ab6a",
+   "scripts/box/battery/edit_digits.py": "f6699ae4426a2fb37da15d299e07a36babfc80e211628f79297202804742c71f",
+   "scripts/box/battery/decrypt.py": "4e873441dddc316f0410440fe76ead1641647efa9cb2cb073b7d651248b4ce79",
+   "scripts/box/control/line_nulls.py": "b7518b9143a0d1a5fb8ff5d0708563106cb23055759e36adb92779bb338e6b53",
+   "scripts/box/control/dealt_values.py": "159e88ebe580ab87bf652c08d792a26b35980905a1b77f5181e1909ce49d1e3f",
+   "scripts/box/plaintext/folded17.py": "1946d21f38e30a7a28daa22507158b28a2b2d0a541e02fce18e64e410c70d3b1"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  },
+  "time_utc": "2026-12-08T21:18:09+00:00"
+ }
+}
