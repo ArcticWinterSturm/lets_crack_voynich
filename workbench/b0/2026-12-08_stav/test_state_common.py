@@ -298,8 +298,10 @@ def test_clean_text_cuts_l_words_as_the_original_and_drops_first_lines() -> None
     import slovo_wordwise_null as original
 
     raw, clean = st.manuscript("hand 2", 2), st.manuscript("hand 2", 2, "clean")
-    for units in set(raw.units):
-        assert st.cut_after_l(units) == original.cut_after_l(units)
+    shapes = {units for unit in st.UNITS for units in st.manuscript(unit).units}
+    assert len(shapes) > 2500
+    assert [units for units in shapes if st.cut_after_l(units) != original.cut_after_l(units)] == []
+    assert st.joined_after_l() == {after for sign, after in original.pairs_inside_items() if sign == "l"}
     assert st.cut_after_l(("o", "l", "ch", "e", "d", "y")) == [("o", "l"), ("ch", "e", "d", "y")]
     assert st.cut_after_l(("o", "l", "k", "e", "e", "d", "y")) == [("o", "l", "k", "e", "e", "d", "y")]
     assert len(clean) != len(raw) and clean.name.endswith(" clean")
@@ -340,3 +342,21 @@ def test_plans_and_names_of_clean_cells() -> None:
     names = [cell.name for cell in state_run.plant_cells()]
     assert len(names) == len(set(names))
     assert not any("f57r" in name and "clean" in name.split(" | ")[0] for name in names)
+
+
+def test_a_held_bench_stays_until_the_next_bench_or_reset() -> None:
+    opens = np.array([True, False, False, False, False, True, False])
+    assert st.held_benches(("", "cth", "", "ckh", "", "cph", ""), opens) == ["", "", "cth", "cth", "ckh", "", "cph"]
+    text = hand()
+    view = V("S1A", "end7", bench="held")
+    cols, plain = st.columns_of(text, view), st.columns_of(text, V("S1A", "end7"))
+    assert [state[0] for state in cols.state] == list(plain.state)
+    assert {state[1] for state in cols.state} > {""}
+    assert all(state == (st.START, "") for state, first in zip(cols.state, cols.opens) if first)
+    source = st.seam_source(text, view, rng("held seam"))
+    assert st.columns_of(text.with_words(text.name, source), view).state == cols.state
+
+
+@pytest.mark.parametrize("view", (V("S1A", "end7", bench="held"), V("S2A", "end7", bench="held")))
+def test_a_plant_with_a_held_bench_is_written_as_it_is_read(view: st.View) -> None:
+    test_a_plant_is_written_by_the_classes_its_reader_reads(view)

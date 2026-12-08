@@ -10,9 +10,10 @@ Word      the first reading of box.sources (`ch`, `sh` signs of the wheel, a ben
 Text      "hand 2" f75r .. f80v and "hand 3" f103r .. f108v (12 or 6 pages), "f57r+f88v>f66r" (pages f57r, f66r,
           f88v). Pages alternately: the 1st, 3rd, ... learning, the 2nd, 4th, ... held out (f66r is held out).
 Clean     axis `clean` of the text, beside the raw one (an outside reader's, after facts I374, I396, I385):
-            clean        every word cut after a unit ending in `l` unless the next unit begins with `k`, `s` or
-                         `y` (the joints of workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py, cut_after_l,
-                         written again here so that a pool job can import it; a test holds it to the original):
+            clean        every word cut after a unit ending in `l` unless the pair (`l`, the first sign of the
+                         next unit) stands inside an item of the wheel (box.wheel.windows.ring_items, rings 1 to 4;
+                         the joints of workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py, cut_after_l, written
+                         again here so that a pool job can import it; a test holds it to the original):
                          an uncut `l`-word swallows a seam and moves every state after it by one word. And the
                          first line of every paragraph left out (it is another kind of text, a setting).
             clean+bench  the same with a bench read as `e` + its tall sign + `e` (sources.BENCH_BEFORE_9NOV).
@@ -30,7 +31,10 @@ State     what word i is read in. Observable (families S1 to S3): a feature of w
           then runs over the ends of lines). Axis `opening`: the first word after a reset is `read` in the state
           START, or it is a `setting`: it carries nothing and only hands its state on. Axis `bench`: a word that
           holds a bench with a tall sign (`cth ckh cph cfh`) sets the state anew: `zero` = it is read in the state
-          START whatever stood before it; `step` (additive families) = a searched value per bench is added.
+          START whatever stood before it; `step` (additive families) = a searched value per bench is added. Both
+          act on the word with the bench alone. `held` = the bench changes the setting for the words AFTER it: the
+          state of a word is the pair (what the word before hands on, the last bench written since the reset, none
+          before the first), until the next bench or the next reset.
 Edit      axis `edit` of S1, S2K, S4E, S4WE: `whole` = one searched value per edit (prefix, number of `e`, ending
           together), `parts` = the sum of a value per prefix, per number of `e` and per ending (fewer numbers; with
           `whole` the searches of S1, S2K and S4WE did not return a planted key on 12 pages).
@@ -73,7 +77,9 @@ Nulls     each through the same reader and battery, searched anew:
                       and S2A, where the letter is a function of the seam alone (state and start, or state and
                       anchor), instead SEGMENTS of one to four words inside a line change places within the page
                       when their first words have the same start (anchor) and their last words hand on the same
-                      state: the pairs stay as a multiset, their order goes.
+                      state: the pairs stay as a multiset, their order goes. (With a held bench a moved
+                      segment would change the states after it, so there the words are dealt one by one, a bench
+                      only for the same bench.)
             adjust    the edits dealt among the words of a page with the same stem AND the same state; the states
                       stay as they were
             halves    the states moved on by one word within the page: word i is read in the state of word i - 1
@@ -109,6 +115,7 @@ import pair_common as pair
 import anchor_common as anchor
 import staged_common as staged
 from box import sources
+from box.wheel import windows
 from box.battery import stem_runs
 from box.battery import edit_digits
 from box.battery import additive_key
@@ -172,7 +179,6 @@ SEGMENT = 4
 SEGMENT_TRIES = 30
 BENCHES = ("cth", "ckh", "cph", "cfh")
 CLEAN = ("raw", "clean", "clean+bench")
-INSIDE_AFTER_L = ("k", "s", "y")
 WHOLE_SIGNS = ("ch", "sh", *BENCHES)
 BARE_OF_BENCH = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
 AFTER_LIQUID = ("n", "r", "s")
@@ -324,6 +330,13 @@ def word_units(word: sources.Word) -> edit_digits.Units:
     return tuple(out)
 
 
+@functools.cache
+def joined_after_l() -> frozenset[str]:
+    """The signs that follow `l` inside an item of the wheel (rings 1 to 4): no joint of two words there."""
+    items = [item for ring in (1, 2, 3, 4) for item in windows.ring_items(ring)]
+    return frozenset(after for item in items for sign, after in zip(item, item[1:]) if sign == "l")
+
+
 def cut_after_l(units: edit_digits.Units) -> list[edit_digits.Units]:
     """A word cut at its joints after `l` (module, Clean)."""
     pieces, piece = [], []
@@ -333,7 +346,7 @@ def cut_after_l(units: edit_digits.Units) -> list[edit_digits.Units]:
             continue
 
         first = after if after in WHOLE_SIGNS else after[0]
-        if BARE_OF_BENCH.get(first, first) not in INSIDE_AFTER_L:
+        if BARE_OF_BENCH.get(first, first) not in joined_after_l():
             pieces.append(tuple(piece))
             piece = []
     return [*pieces, tuple(piece)]
@@ -436,6 +449,8 @@ def columns_of(text: pair.Text, view: View) -> Columns:
     states = states_of(handed, opens) if view.state else ("",) * len(text)
     if view.bench == "zero":
         states = tuple(START if held else state for state, held in zip(states, bench))
+    if view.bench == "held":
+        states, bench = tuple(zip(states, held_benches(bench, opens))), ("",) * len(text)
     return Columns(
         text.name,
         len(text.pages),
@@ -447,6 +462,16 @@ def columns_of(text: pair.Text, view: View) -> Columns:
         text.page,
         bench,
     )
+
+
+def held_benches(bench: tuple[str, ...], opens: np.ndarray) -> list[str]:
+    """Per word the last bench of the words before it since the reset, `` before the first."""
+    out, held = [], ""
+    for mine, first in zip(bench, opens):
+        held = "" if first else held
+        out.append(held)
+        held = mine or held
+    return out
 
 
 def row_label(stem: edit_digits.Units, rule: str) -> tuple[str, Hashable]:
@@ -784,7 +809,7 @@ def line_source(text: pair.Text, rng: np.random.Generator) -> np.ndarray:
 
 def seam_source(text: pair.Text, view: View, rng: np.random.Generator) -> np.ndarray:
     """The null `seam` (module, Nulls): per place the word that stands there."""
-    if view.family in SEGMENTED:
+    if view.family in SEGMENTED and view.bench != "held":
         return segment_source(text, view, rng)
 
     keys = [
@@ -1037,9 +1062,13 @@ def planted(shape: pair.Text, view: View, language: str, seed: int) -> Plant:
     walks = view.kind == "walk"
     handed = [handed_on(units, view.state, view.rule) for units in types]
     states = list(range(LETTERS)) if walks else [START, *sorted(set(handed), key=str)]
+    holds = view.bench == "held"
+    if holds:
+        benches = ["", *sorted({bench_of(units) for units in types} - {""})]
+        states = [(START, ""), *((state, bench) for state in states[1:] for bench in benches)]
     state_number = {state: number for number, state in enumerate(states)}
 
-    held = [bench_of(units) if view.bench else "" for units in types]
+    held = [bench_of(units) if view.bench in ("zero", "step") else "" for units in types]
     grid = [
         [
             labels_of(
@@ -1068,6 +1097,12 @@ def planted(shape: pair.Text, view: View, language: str, seed: int) -> Plant:
     unit_of = key.units()
     if walks:
         after = key.places()
+    elif holds:
+        own = [bench_of(units) for units in types]
+        after = np.array(
+            [[state_number[found, bench or state[1]] for found, bench in zip(handed, own)] for state in states],
+            dtype=np.int64,
+        )
     else:
         after = np.tile(np.array([state_number[state] for state in handed], dtype=np.int64), (len(states), 1))
     letters = anchor.plain_stock(language, per_word * max(len(shape), anchor.DRY_WORDS), 500 + (seed * 1511) % 6000)

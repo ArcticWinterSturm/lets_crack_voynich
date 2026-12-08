@@ -117,7 +117,13 @@ PASSED_PROBE = (
     V("S2E", "end3"),
     V("S2E", "end6"),
 )
-BENCH_STATE = (V("S1A", "end7", bench="zero"), V("S1A", "end7", bench="step"), V("S2A", "end7", bench="zero"))
+BENCH_STATE = (
+    V("S1A", "end7", bench="zero"),
+    V("S1A", "end7", bench="step"),
+    V("S2A", "end7", bench="zero"),
+    V("S1A", "end7", bench="held"),
+    V("S2A", "end7", bench="held"),
+)
 PLANS = (
     ("raw", VIEWS),
     ("clean", (*PASSED_PROBE, *BENCH_STATE)),
