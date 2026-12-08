@@ -1,0 +1,862 @@
+== the fixed place: the spokes of qokar and the stems they give (slack 0.5)
+  place 52 sign l q4 slid +0.0  under `q`  head.row=q head.with=q head.without=None
+  place 52 sign l q4 slid +0.5  under `k`  head.row=q head.with=qok head.without=qo
+  place 53 sign d q4 slid +0.0  under `a`  head.row=qo head.with=qoka head.without=qok
+  place 53 sign d q4 slid -0.5  under `k`  head.row=q head.with=qok head.without=qo
+  place 53 sign d q4 slid +0.5  under `a`  head.row=qo head.with=qoka head.without=qok
+  place 54 sign r q4 slid +0.0  under `r`  head.row=qok head.with=qokar head.without=qoka
+  place 54 sign r q4 slid -0.5  under `a`  head.row=qo head.with=qoka head.without=qok
+
+== 1. q-words with at least one turn of the inner disc that writes them from the spokes of qokar
+   tokens (types); nulls: tokens, mean of the draws (how many of 20 the drawn wheel stands above)
+
+  tutorial: words on `q-` (not on a longer cut): 1 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                         0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+    bare, tail, skip                   0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+    slack, tail                        0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+    slack, tail, skip                  0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+    slack, skip, + inside              0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+    everything, stem by sign too       0 ( 0)     0 ( 0)       0       0 |        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)        0.0 ( 0)
+
+  tutorial: words on `qo-` (not on a longer cut): 24 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                         5 ( 5)     5 ( 5)       4       1 |        5.0 ( 0)        3.9 (15)        5.0 ( 0)        3.5 (11)        1.2 (20)        3.5 (11)
+    bare, tail, skip                   5 ( 5)     5 ( 5)       4       1 |        5.0 ( 0)        3.9 (15)        5.0 ( 0)        3.5 (11)        1.2 (20)        3.5 (11)
+    slack, tail                        5 ( 5)     5 ( 5)       4       2 |        5.0 ( 0)        5.0 ( 0)        5.0 ( 0)        4.1 ( 9)        2.8 (17)        4.1 ( 9)
+    slack, tail, skip                  5 ( 5)     5 ( 5)       4       2 |        5.0 ( 0)        5.0 ( 0)        5.0 ( 0)        4.1 ( 9)        2.8 (17)        4.1 ( 9)
+    slack, skip, + inside              7 ( 7)     7 ( 7)       4       4 |        7.0 ( 0)        6.9 ( 2)        7.0 ( 0)        5.7 ( 9)        4.5 (16)        5.7 ( 9)
+    everything, stem by sign too       7 ( 7)     7 ( 7)       4       4 |        7.0 ( 0)        6.9 ( 2)        7.0 ( 0)        6.8 ( 1)        5.2 (11)        6.8 ( 1)
+
+  tutorial: words on `qok-`: 49 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                        18 ( 9)    18 ( 9)      14      14 |       17.9 ( 2)       16.2 (17)       27.9 ( 0)        4.4 (19)        1.4 (20)        4.9 (19)
+    bare, tail, skip                  20 (10)    20 (10)      14      16 |       19.9 ( 2)       17.3 (17)       30.9 ( 0)        4.5 (19)        1.4 (20)        5.0 (19)
+    slack, tail                       28 (10)    28 (10)      14      24 |       28.0 ( 0)       21.4 (16)       28.0 ( 0)        4.9 (19)        1.9 (20)        4.9 (19)
+    slack, tail, skip                 31 (12)    31 (12)      14      27 |       31.0 ( 0)       23.3 (16)       31.0 ( 0)        5.0 (19)        2.0 (20)        5.0 (19)
+    slack, skip, + inside             34 (14)    34 (14)      17      29 |       34.0 ( 0)       26.3 (16)       34.0 ( 0)        5.2 (19)        2.1 (20)        5.2 (19)
+    everything, stem by sign too      34 (14)    34 (14)      17      29 |       34.0 ( 0)       31.5 ( 4)       34.0 ( 0)       32.6 ( 1)       21.0 (13)       32.6 ( 1)
+
+  hand 2: words on `q-` (not on a longer cut): 24 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                         3 ( 3)     3 ( 3)       3       2 |        3.5 ( 0)        3.5 ( 0)        3.5 ( 0)        3.8 ( 0)        3.0 ( 5)        3.8 ( 0)
+    bare, tail, skip                   6 ( 5)     6 ( 5)       3       5 |        6.5 ( 0)        4.1 (17)        6.5 ( 0)        6.2 ( 5)        4.0 (15)        6.6 ( 1)
+    slack, tail                        4 ( 4)     4 ( 4)       4       2 |        4.0 ( 0)        4.0 ( 0)        4.0 ( 0)        4.0 ( 0)        4.0 ( 1)        4.0 ( 0)
+    slack, tail, skip                  7 ( 6)     7 ( 6)       4       5 |        7.0 ( 0)        6.1 (11)        7.0 ( 0)        7.0 ( 0)        6.0 ( 9)        7.0 ( 0)
+    slack, skip, + inside              9 ( 8)     9 ( 8)       5       7 |        9.0 ( 0)        8.1 (11)        9.0 ( 0)        9.0 ( 0)        7.8 (11)        9.0 ( 0)
+    everything, stem by sign too       9 ( 8)     9 ( 8)       5       7 |        9.0 ( 0)        8.1 (11)        9.0 ( 0)        9.0 ( 0)        7.8 (11)        9.0 ( 0)
+
+  hand 2: words on `qo-` (not on a longer cut): 364 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                       124 (11)   137 (12)     135      97 |      136.9 ( 4)      128.9 (12)      137.2 ( 5)      121.3 (11)       82.4 (18)      121.3 (11)
+    bare, tail, skip                 156 (13)   169 (14)     135     129 |      168.9 ( 4)      138.7 (16)      169.2 ( 5)      138.9 (11)       83.9 (20)      138.8 (12)
+    slack, tail                      125 (12)   138 (13)     136      98 |      138.0 ( 0)      137.9 ( 2)      138.0 ( 0)      127.2 ( 9)      117.0 (17)      127.2 ( 9)
+    slack, tail, skip                157 (14)   170 (15)     136     130 |      170.0 ( 0)      166.7 ( 6)      170.0 ( 0)      144.8 ( 9)      123.2 (19)      144.8 ( 9)
+    slack, skip, + inside            158 (15)   171 (16)     136     131 |      171.0 ( 0)      170.7 ( 3)      171.0 ( 0)      145.3 ( 9)      127.8 (18)      145.3 ( 9)
+    everything, stem by sign too     158 (15)   171 (16)     136     131 |      171.0 ( 0)      170.9 ( 1)      171.0 ( 0)      168.2 ( 1)      139.3 (13)      168.2 ( 1)
+
+  hand 2: words on `qok-`: 706 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                       241 (11)   241 (11)     240     192 |      240.9 ( 2)      227.7 (17)      242.2 ( 0)       31.9 (19)       16.0 (20)       32.0 (19)
+    bare, tail, skip                 352 (14)   353 (15)     249     297 |      352.9 ( 2)      297.2 (17)      457.2 ( 0)       40.0 (19)       17.2 (20)       45.3 (19)
+    slack, tail                      243 (12)   243 (12)     240     194 |      243.0 ( 0)      242.7 ( 5)      243.0 ( 0)       32.1 (19)       16.4 (19)       32.1 (19)
+    slack, tail, skip                458 (17)   458 (17)     249     402 |      458.0 ( 0)      373.7 (18)      458.0 ( 0)       45.4 (19)       22.9 (20)       45.4 (19)
+    slack, skip, + inside            460 (19)   460 (19)     251     411 |      460.0 ( 0)      377.4 (14)      460.0 ( 0)       48.5 (19)       24.8 (20)       48.5 (19)
+    everything, stem by sign too     460 (19)   460 (19)     251     411 |      460.0 ( 0)      434.2 ( 4)      460.0 ( 0)      439.5 ( 1)      293.6 (15)      439.5 ( 1)
+
+  hand 3: words on `q-` (not on a longer cut): 21 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                         3 ( 3)     3 ( 3)       2       2 |        2.5 ( 9)        2.5 ( 7)        2.8 ( 4)        2.5 ( 9)        1.9 (15)        2.6 ( 7)
+    bare, tail, skip                   3 ( 3)     3 ( 3)       2       2 |        2.5 ( 9)        2.5 ( 7)        2.8 ( 4)        2.5 ( 9)        1.9 (15)        2.6 ( 7)
+    slack, tail                        3 ( 3)     3 ( 3)       2       2 |        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        2.9 ( 2)        3.0 ( 0)
+    slack, tail, skip                  3 ( 3)     3 ( 3)       2       2 |        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        2.9 ( 2)        3.0 ( 0)
+    slack, skip, + inside              3 ( 3)     3 ( 3)       3       2 |        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        2.9 ( 2)        3.0 ( 0)
+    everything, stem by sign too       3 ( 3)     3 ( 3)       3       2 |        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        3.0 ( 0)        2.9 ( 2)        3.0 ( 0)
+
+  hand 3: words on `qo-` (not on a longer cut): 355 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                        79 (19)    80 (20)      73      30 |       76.8 (17)       68.3 (20)       76.7 (17)       55.4 (17)       27.7 (20)       55.3 (18)
+    bare, tail, skip                 103 (22)   104 (23)      73      54 |      100.8 (17)       76.5 (20)      100.7 (17)       68.5 (17)       28.8 (20)       68.1 (18)
+    slack, tail                       79 (19)    80 (20)      73      33 |       80.0 ( 0)       79.4 ( 6)       80.0 ( 0)       61.1 ( 9)       44.7 (20)       61.1 ( 9)
+    slack, tail, skip                103 (22)   104 (23)      73      57 |      104.0 ( 0)      100.8 (11)      104.0 ( 0)       74.3 ( 9)       48.9 (20)       74.3 ( 9)
+    slack, skip, + inside            110 (28)   111 (29)      76      62 |      111.0 ( 0)      109.2 (13)      111.0 ( 0)       78.6 ( 9)       54.8 (19)       78.6 ( 9)
+    everything, stem by sign too     110 (28)   111 (29)      76      62 |      111.0 ( 0)      110.0 (10)      111.0 ( 0)      107.4 ( 1)       69.5 (18)      107.4 ( 1)
+
+  hand 3: words on `qok-`: 609 tokens
+    level                             own cut    any cut  ring 3  ring 4 |   inner matched      inner slip      inner ring         matched            ring            slip
+    bare, tail                       201 (15)   204 (17)     200     145 |      203.3 ( 2)      184.8 (20)      204.0 ( 5)       18.4 (19)       11.7 (20)       18.7 (19)
+    bare, tail, skip                 292 (19)   295 (21)     211     226 |      294.3 ( 2)      235.3 (17)      335.0 ( 0)       26.0 (19)       13.2 (20)       28.2 (19)
+    slack, tail                      203 (17)   205 (18)     200     146 |      205.0 ( 0)      202.3 (18)      205.0 ( 0)       18.8 (19)       12.2 (20)       18.8 (19)
+    slack, tail, skip                335 (23)   337 (24)     212     267 |      337.0 ( 0)      290.7 (19)      337.0 ( 0)       28.4 (19)       15.9 (20)       28.4 (19)
+    slack, skip, + inside            349 (28)   351 (29)     226     290 |      351.0 ( 0)      306.3 (18)      351.0 ( 0)       39.0 (19)       25.9 (20)       39.0 (19)
+    everything, stem by sign too     349 (28)   351 (29)     226     290 |      351.0 ( 0)      338.2 ( 9)      351.0 ( 0)      335.1 ( 3)      236.1 (15)      335.1 ( 3)
+
+== 1b. the same test for every stem of ring 1: words that begin with the stem and are written with it
+    from the item that gives it; hand 2 + hand 3 + tutorial; against ring 1 as drawn, rings 3 and 4 dealt
+  stem    begun |            slack, tail, skip share inner matched    inner slip | everything, stem by sign too share inner matched    inner slip  items of ring 1
+  a         590 |                          376  0.64    376.0 ( 0)    376.0 ( 0) |                          376  0.64    376.0 ( 0)    376.0 ( 0)  a ar
+  ar         42 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                           27  0.64     27.0 ( 0)     25.3 ( 8)  ar
+  d         651 |                          349  0.54    349.0 ( 0)    349.0 ( 0) |                          351  0.54    351.0 ( 0)    351.0 ( 0)  d daiir dal daram ddal defo dkals dshdy dydas
+  da        435 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          324  0.74    324.0 ( 0)    324.0 ( 0)  dal daram
+  daii      131 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          126  0.96    126.0 ( 0)    126.0 ( 0)  daiir
+  k         308 |                          149  0.48    149.0 ( 0)    140.1 (13) |                          152  0.49    152.0 ( 0)    143.1 (13)  karody
+  ka        115 |                           79  0.69     79.0 ( 0)     78.4 (12) |                           79  0.69     79.0 ( 0)     78.5 ( 9)  karody
+  l         600 |                          143  0.24    143.0 ( 0)    140.8 ( 9) |                          146  0.24    146.0 ( 0)    144.4 ( 4)  l
+  o        2343 |                          578  0.25    578.0 ( 0)    578.0 ( 0) |                          594  0.25    594.0 ( 0)    594.0 ( 0)  o ofol okal okees okeey okey opaiin otey oty
+  ok        652 |                          346  0.53    346.0 ( 0)    301.1 (20) |                          353  0.54    353.0 ( 0)    352.9 ( 1)  okal okees okeey okey
+  oka       270 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          232  0.86    232.0 ( 0)    232.0 ( 0)  okal
+  oke       286 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          239  0.84    239.0 ( 0)    236.2 ( 2)  okees okeey okey
+  okee      169 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          153  0.91    153.0 ( 0)    152.7 ( 2)  okees okeey
+  op        113 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                           30  0.27     30.0 ( 0)     29.7 ( 3)  opaiin
+  ot        628 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          379  0.60    379.0 ( 0)    353.6 ( 9)  otey oty
+  ote       259 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          226  0.87    226.0 ( 0)    200.4 (18)  otey
+  p         190 |                           35  0.18     35.0 ( 0)     34.1 ( 3) |                           35  0.18     35.0 ( 0)     34.1 ( 3)  pchchy
+  pch        77 |                           53  0.69     53.0 ( 0)     36.8 (20) |                           55  0.71     55.0 ( 0)     48.2 (11)  pchchy
+  q        2153 |                          165  0.08    165.0 ( 0)    160.4 (18) |                          180  0.08    180.0 ( 0)    177.6 (14)  qokar
+  qo       2093 |                          340  0.16    340.0 ( 0)    329.9 (12) |                          366  0.17    366.0 ( 0)    364.8 (10)  qokar
+  qok      1362 |                          824  0.60    824.0 ( 0)    685.2 (19) |                          843  0.62    843.0 ( 0)    801.9 ( 9)  qokar
+  qoka      509 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                          472  0.93    472.0 ( 0)    472.0 ( 0)  qokar
+  r         154 |                           89  0.58     89.0 ( 0)     88.7 ( 1) |                           90  0.58     90.0 ( 0)     89.6 ( 2)  r rkedam
+  s        1292 |                          130  0.10    130.0 ( 0)    130.0 ( 0) |                          131  0.10    131.0 ( 0)    131.0 ( 0)  s saiin saly sar soefchees soeos sos
+  sa        159 |                          119  0.75    119.0 ( 0)    119.0 ( 1) |                          119  0.75    119.0 ( 0)    119.0 ( 0)  saly sar
+  saii       41 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                           41  1.00     41.0 ( 0)     41.0 ( 0)  saiin
+  sh       1006 |                          628  0.62    628.0 ( 0)    589.6 ( 6) |                          652  0.65    652.0 ( 0)    615.8 ( 4)  sh sher shkeal
+  she       745 |                          630  0.85    629.9 ( 2)    568.5 (19) |                          636  0.85    636.0 ( 0)    603.6 (15)  sher
+  so         87 |                           47  0.54     47.0 ( 0)     47.0 ( 0) |                           47  0.54     47.0 ( 0)     47.0 ( 0)  soefchees soeos sos
+  y         275 |                           35  0.13     35.0 ( 0)     33.2 (13) |                           40  0.15     40.0 ( 0)     39.8 ( 3)  yty
+  yt         65 |                            0  0.00      0.0 ( 0)      0.0 ( 0) |                           37  0.57     37.0 ( 0)     33.6 (10)  yty
+
+== 1c. the ends of the words on `qok-`: end -> the item and the cut it comes from -> the turns
+    tokens: tutorial / hand 2 / hand 3; the first level of qok_common.LEVELS that writes the end, and
+    every item, kind of piece and turn at that level (o- = the `o` of the piece left out)
+  -eedy          2/103/80  level 1 `bare, tail, skip`
+      oteeody r4 o-  [tail.row tail.without]  turns 64,65
+  -edy           1/103/40  level 3 `slack, tail, skip`
+      oteeody r4 o-  [tail.row tail.with]  turns 63,64,65
+  -aiin           0/52/74  level 0 `bare, tail`
+      aiin r4  [tail.with]  turns 47
+      chedaiin r3  [tail.row tail.with]  turns 22,23
+      daiin r3  [tail.with]  turns 54,66
+  -al             2/64/30  level 0 `bare, tail`
+      dal r3  [tail.with]  turns 1
+      deeodal r3  [tail.row tail.with]  turns 12
+      otal r3  [tail.with]  turns 61
+      otodal r4  [tail.without]  turns 3
+  -y              7/38/13  level 0 `bare, tail`
+      chety r3  [tail.row tail.without]  turns 16
+      ofchey r3  [tail.row tail.with]  turns 47
+      oteeody r4  [tail.row tail.with]  turns 62
+      otey r3  [tail.row tail.with]  turns 50
+      sheky r4  [tail.row tail.with]  turns 67
+  -ar             1/34/20  level 0 `bare, tail`
+      dkedar r3  [tail.with]  turns 31
+      kedar r3  [tail.row tail.with tail.without]  turns 3,4
+      teodar r4  [tail.row tail.with]  turns 8
+  -ey             1/29/24  level 0 `bare, tail`
+      otey r3  [tail.row tail.without]  turns 51
+  -ol             1/16/10  level 0 `bare, tail`
+      lkeeol r3  [tail.row tail.without]  turns 35
+  -eody            10/0/1  level 2 `slack, tail`
+      oteeody r4  [tail.row tail.with]  turns 63,64,65
+  -chey             1/1/8  level 0 `bare, tail`
+      ofchey r3  [tail.row tail.without]  turns 48,49
+  -eed              0/4/6  level 1 `bare, tail, skip`
+      okeeod r3 o-  [tail.with tail.without]  turns 40,41
+  -or               1/1/7  level 0 `bare, tail`
+      tchor r3  [tail.row tail.with]  turns 8
+  -eeo              0/1/8  level 5 `slack, skip, + inside`
+      deeodal r3  [inside]  turns 12,13
+      lkeeol r3  [inside]  turns 34,35
+      okeeod r3  [inside]  turns 40,41
+      oteeody r4  [inside]  turns 63,64
+  -ed               0/4/3  level 1 `bare, tail, skip`
+      okeeod r3 o-  [tail.row tail.without]  turns 40,41
+  -eeody            3/0/3  level 0 `bare, tail`
+      oteeody r4  [tail.row tail.without]  turns 64,65
+  -eol              0/0/6  level 0 `bare, tail`
+      lkeeol r3  [tail.row tail.with]  turns 35,36
+  -eo               2/0/3  level 5 `slack, skip, + inside`
+      deeodal r3  [inside]  turns 12,13
+      lkeeol r3  [inside]  turns 34,35
+      okeeod r3  [inside]  turns 40
+      oteeody r4  [inside]  turns 63,64
+      teodar r4  [inside]  turns 9
+  -l                0/3/2  level 0 `bare, tail`
+      dal r3  [tail.row tail.without]  turns 1
+      deeodal r3  [tail.without]  turns 12
+      l r4  [tail.row tail.with]  turns 18,35,53,59
+      lkeeol r3  [tail.row tail.with]  turns 34
+      otal r3  [tail.row tail.without]  turns 61
+      otodal r4  [tail.row tail.with]  turns 2
+  -edar             0/2/1  level 0 `bare, tail`
+      dkedar r3  [tail.row tail.with]  turns 32,33
+  -cho              1/0/1  level 5 `slack, skip, + inside`
+      tchor r3  [inside]  turns 8,9
+  -as               0/2/0  level 2 `slack, tail`
+      as r4  [tail.row tail.with]  turns 11,12
+  -dy               0/1/1  level 0 `bare, tail`
+      oteeody r4  [tail.row tail.without]  turns 63
+  -eedal            0/0/2  level 1 `bare, tail, skip`
+      deeodal r3 o-  [tail.without]  turns 13
+  written at some level: [ 34 460 349] tokens of [ 49 706 609], 32 ends of 120
+  ends that come from nothing under the spokes of qokar at any turn and level (88 ends):
+    -ain           0/132/42
+    -eey            4/50/95
+    -chdy             0/7/7
+    -chedy           1/1/11
+    -am               0/5/7
+    -eeey            0/1/10
+    -chy              0/3/7
+    -air              0/2/7
+    -aly              1/4/3
+    -eor              0/3/3
+    -eedar            1/0/4
+    -shy              1/0/4
+    -aldy             2/2/1
+    -an               0/4/1
+    -shedy            0/5/0
+    -ear              0/2/2
+    -shdy             0/1/2
+    -eechy            0/0/3
+    -echy             0/0/3
+    -chd              0/0/3
+    -shd              1/0/1
+    -ees              1/1/0
+    -aiir             1/0/1
+    -(nothing)        0/0/2
+    -eeor             0/0/2
+    -edain            0/0/2
+    -edam             1/0/0
+    -eom              1/0/0
+    -ardy             0/1/0
+    -echdy            0/1/0
+    -ydy              0/1/0
+    -alom             0/1/0
+    -aloro            0/1/0
+    -chsdy            0/1/0
+    -alchey           0/1/0
+    -chdyl            0/1/0
+    -alchedy          0/1/0
+    -ededy            0/1/0
+    -ychdy            0/1/0
+    -e?dy             0/1/0
+    -shey             0/1/0
+    -echey            0/1/0
+    -oin              0/1/0
+    -echckhy          0/1/0
+    -alkeol           0/1/0
+
+== 1c. the ends of the words on `qo-`: end -> the item and the cut it comes from -> the turns
+    tokens: tutorial / hand 2 / hand 3; the first level of qok_common.LEVELS that writes the end, and
+    every item, kind of piece and turn at that level (o- = the `o` of the piece left out)
+  -l              0/75/11  level 0 `bare, tail`
+      dal r3  [tail.row tail.without]  turns 0
+      deeodal r3  [tail.row tail.without]  turns 11
+      l r3  [tail.row tail.with]  turns 37
+      l r4  [tail.row tail.with]  turns 17,30,34,35,51,58
+      lkeeol r3  [tail.row tail.with]  turns 33
+      otal r3  [tail.row tail.without]  turns 60
+      otodal r4  [tail.row tail.with]  turns 1
+  -teedy          0/30/17  level 1 `bare, tail, skip`
+      oteeody r4 o-  [tail.with]  turns 64
+  -ty             1/19/12  level 0 `bare, tail`
+      chety r3  [tail.row tail.without]  turns 16
+  -tal            1/14/11  level 0 `bare, tail`
+      otal r3  [tail.without]  turns 61
+  -tey              1/4/7  level 0 `bare, tail`
+      otey r3  [tail.with]  turns 50
+  -daiin           0/0/12  level 0 `bare, tail`
+      daiin r3  [tail.with]  turns 65
+  -eedy             0/2/6  level 1 `bare, tail, skip`
+      oteeody r4 o-  [tail.without]  turns 64
+  -r                0/6/1  level 0 `bare, tail`
+      ar r4  [tail.row tail.with]  turns 25
+      dkedar r3  [tail.row tail.with]  turns 30
+      kedar r3  [tail.row tail.without]  turns 2
+      r r4  [tail.row tail.with]  turns 29,49
+      tchor r3  [tail.row tail.with tail.without]  turns 6,7
+      teodar r4  [tail.row tail.with tail.without]  turns 6,7
+  -dy               0/1/5  level 0 `bare, tail`
+      oteeody r4  [tail.row tail.without]  turns 62
+  -aiin             1/1/3  level 0 `bare, tail`
+      aiin r3  [tail.with]  turns 63
+      chedaiin r3  [tail.row tail.with]  turns 21,22
+      daiin r3  [tail.with tail.without]  turns 53,65
+  -chey             0/1/3  level 0 `bare, tail`
+      ofchey r3  [tail.with]  turns 47
+  -in               0/1/2  level 0 `bare, tail`
+      aiin r3  [tail.row]  turns 63
+      aiin r4  [tail.row tail.without]  turns 46
+      chedaiin r3  [tail.row tail.with]  turns 20
+      daiin r3  [tail.row]  turns 53,65
+  -ar               0/0/3  level 0 `bare, tail`
+      dkedar r3  [tail.row]  turns 31
+      kedar r3  [tail.with tail.without]  turns 2,3
+      teodar r4  [tail.row tail.with tail.without]  turns 7,8
+  -teed             0/1/1  level 4 `slack, skip, + head, whole`
+      oteeody r4 o-  [head.with head.without]  turns 61,62,63
+  -y                0/0/2  level 0 `bare, tail`
+      chety r3  [tail.row tail.with]  turns 15
+      ofchey r3  [tail.row tail.with]  turns 46
+      otey r3  [tail.row tail.with]  turns 49
+      sheky r4  [tail.row tail.with]  turns 66
+      y r3  [tail.row tail.with]  turns 24
+      y r4  [tail.row tail.with]  turns 13
+  -eeda             0/0/2  level 5 `slack, skip, + inside`
+      deeodal r3 o-  [inside]  turns 11,12,13
+  written at some level: [  7 158 110] tokens of [ 24 364 355], 34 ends of 219
+  ends that come from nothing under the spokes of qokar at any turn and level (185 ends):
+    -tedy           1/25/16
+    -tain           0/18/14
+    -taiin          0/10/20
+    -tar            1/11/12
+    -pchedy          0/6/10
+    -(nothing)       0/13/1
+    -teey            0/3/10
+    -tol              1/5/6
+    -pchdy            0/1/8
+    -tchdy            0/1/7
+    -lchedy           0/7/0
+    -tchedy           1/1/4
+    -ly               0/6/0
+    -tchy             0/4/2
+    -eey              1/0/4
+    -lchey            0/5/0
+    -ckhey            0/2/3
+    -teody            1/0/3
+    -paiin            1/0/3
+    -tam              0/1/3
+    -lkeedy           0/4/0
+    -pshedy           0/3/1
+    -tor              0/1/3
+    -pchy             1/0/2
+    -taly             0/1/2
+    -eeedy            0/2/1
+    -ckhy             0/1/2
+    -tshdy            0/1/2
+    -tair             0/1/2
+    -dain             0/0/3
+    -tody             2/0/0
+    -lshey            0/2/0
+    -rain             0/1/1
+    -tes              0/1/1
+    -lal              0/2/0
+    -lain             0/2/0
+    -pchey            0/1/1
+    -laiin            0/1/1
+    -ckhedy           0/1/1
+    -deey             0/1/1
+    -deedy            0/1/1
+    -lcheedy          0/1/1
+    -lkain            0/2/0
+    -lky              0/2/0
+    -tas              0/2/0
+
+== 1d. the items of rings 3 and 4 the words on `qok-` are written from (cut `qok`, level `slack, tail, skip`)
+    words per unit (a word counts at every item that writes it) and the turns that bring the item there
+  item           tutorial / hand 2 / hand 3  turns | words
+  oteeody   r4               24 / 245 / 138  62,63,64,65 | qokdy qokedy qokeedy qokeeody qokeody qokody qoky
+  chedaiin  r3                  0 / 52 / 75  22,23,24 | qokaiin qokedaiin
+  aiin      r3                  0 / 52 / 74  64 | qokaiin
+  aiin      r4                  0 / 52 / 74  47 | qokaiin
+  daiin     r3                  0 / 52 / 74  54,55,66,67 | qokaiin
+  ofchey    r3                  9 / 68 / 45  47,48,49 | qokchey qokey qoky
+  otey      r3                  8 / 67 / 37  50,51,52 | qokey qoky
+  deeodal   r3                  2 / 67 / 35  11,12,13 | qokal qokedal qokeedal qokl
+  dal       r3                  2 / 67 / 32  0,1,2 | qokal qokl
+  otal      r3                  2 / 67 / 32  60,61,62 | qokal qokl
+  otodal    r4                  2 / 67 / 32  2,3 | qokal qokl
+  chety     r3                  7 / 38 / 13  16 | qoky
+  dkedar    r3                  1 / 36 / 21  31,32,33 | qokar qokedar
+  kedar     r3                  1 / 36 / 21  3,4,5 | qokar qokedar
+  sheky     r4                  7 / 38 / 13  66,67 | qoky
+  teodar    r4                  1 / 36 / 21  8,9,10 | qokar qokedar
+  y         r3                  7 / 38 / 13  24,25 | qoky
+  y         r4                  7 / 38 / 13  14,21,22,36,37 | qoky
+  ar        r4                  1 / 34 / 20  26,27 | qokar
+  daro      r3                  1 / 34 / 20  59,60 | qokar
+  lkeeol    r3                  1 / 20 / 19  34,35,36 | qokeel qokeeol qokeol qokl qokol
+  okeeod    r3                   0 / 8 / 10  40,41 | qoked qokeed qokeod
+  tchor     r3                    1 / 1 / 7  8,9 | qokor
+  l         r3                    0 / 3 / 2  38,39 | qokl
+  l         r4                    0 / 3 / 2  18,31,35,36,52,53,59 | qokl
+  as        r4                    0 / 2 / 0  11,12 | qokas
+
+== 2a. q-words with 1 to 3 fixed turns that follow each other: the least distance of their turns
+    pairs per bin ('0', '1-2', '3-4', '5+') places; `q places` = the q-words of a page dealt among their places (mean)
+  tutorial  bare, tail                     line      all pairs              1    0    0    0  held or within 2: 1.00 | q places 0.15 (19), pairs 2 | inner matched 0.59 ( 9), pairs 2 | inner ring 0.23 (17), pairs 2
+  tutorial  bare, tail                     paragraph all pairs              2    0    0    1  held or within 2: 0.67 | q places 0.26 (18), pairs 3 | inner matched 0.53 ( 9), pairs 4 | inner ring 0.24 (18), pairs 3
+  tutorial  bare, tail                     paragraph two different words    1    0    0    1  held or within 2: 0.50 | q places 0.25 (14), pairs 3 | inner matched 0.44 ( 8), pairs 3 | inner ring 0.20 (14), pairs 3
+  tutorial  bare, tail, skip               line      all pairs              1    0    0    0  held or within 2: 1.00 | q places 0.24 (20), pairs 2 | inner matched 0.78 ( 5), pairs 1 | inner ring 0.30 (17), pairs 2
+  tutorial  bare, tail, skip               paragraph all pairs              2    0    0    1  held or within 2: 0.67 | q places 0.39 (17), pairs 4 | inner matched 0.61 ( 5), pairs 3 | inner ring 0.27 (18), pairs 4
+  tutorial  bare, tail, skip               paragraph two different words    1    0    0    1  held or within 2: 0.50 | q places 0.38 (12), pairs 4 | inner matched 0.49 ( 5), pairs 3 | inner ring 0.19 (15), pairs 3
+  tutorial  slack, tail                    line      all pairs              6    0    0    0  held or within 2: 1.00 | q places 0.62 (15), pairs 4 | inner matched 1.00 ( 0), pairs 6 | inner ring 0.85 ( 3), pairs 3
+  tutorial  slack, tail                    line      two different words    4    0    0    0  held or within 2: 1.00 | q places 0.50 (15), pairs 3 | inner matched 1.00 ( 0), pairs 4 | inner ring 0.45 (11), pairs 1
+  tutorial  slack, tail                    paragraph all pairs              8    0    0    0  held or within 2: 1.00 | q places 0.75 (19), pairs 8 | inner matched 1.00 ( 0), pairs 8 | inner ring 0.86 ( 4), pairs 4
+  tutorial  slack, tail                    paragraph two different words    5    0    0    0  held or within 2: 1.00 | q places 0.64 (19), pairs 5 | inner matched 1.00 ( 0), pairs 5 | inner ring 0.85 ( 4), pairs 2
+  tutorial  slack, tail, skip              line      all pairs              6    1    0    0  held or within 2: 1.00 | q places 0.64 (18), pairs 5 | inner matched 0.89 (16), pairs 7 | inner ring 0.82 (11), pairs 3
+  tutorial  slack, tail, skip              line      two different words    4    1    0    0  held or within 2: 1.00 | q places 0.57 (18), pairs 4 | inner matched 0.84 (16), pairs 5 | inner ring 0.31 (20), pairs 2
+  tutorial  slack, tail, skip              paragraph all pairs              8    1    0    0  held or within 2: 1.00 | q places 0.75 (20), pairs 10 | inner matched 0.91 (16), pairs 9 | inner ring 0.82 (12), pairs 5
+  tutorial  slack, tail, skip              paragraph two different words    5    1    0    0  held or within 2: 1.00 | q places 0.67 (20), pairs 7 | inner matched 0.87 (16), pairs 6 | inner ring 0.77 (12), pairs 3
+  tutorial  slack, skip, + inside          line      all pairs              6    0    0    0  held or within 2: 1.00 | q places 0.61 (18), pairs 4 | inner matched 1.00 ( 0), pairs 6 | inner ring 0.87 ( 5), pairs 3
+  tutorial  slack, skip, + inside          line      two different words    4    0    0    0  held or within 2: 1.00 | q places 0.54 (18), pairs 4 | inner matched 1.00 ( 0), pairs 4 | inner ring 0.40 (14), pairs 1
+  tutorial  slack, skip, + inside          paragraph all pairs              7    0    0    2  held or within 2: 0.78 | q places 0.58 (20), pairs 10 | inner matched 0.79 ( 0), pairs 9 | inner ring 0.64 (14), pairs 5
+  tutorial  slack, skip, + inside          paragraph two different words    4    0    0    2  held or within 2: 0.67 | q places 0.45 (18), pairs 7 | inner matched 0.69 ( 0), pairs 6 | inner ring 0.48 (14), pairs 3
+  tutorial  everything, stem by sign too   line      all pairs              1    0    0    0  held or within 2: 1.00 | q places 0.35 (13), pairs 0 | inner matched 1.00 ( 0), pairs 1 | inner ring 0.93 ( 3), pairs 4
+  tutorial  everything, stem by sign too   paragraph all pairs              1    0    0    0  held or within 2: 1.00 | q places 0.47 (15), pairs 1 | inner matched 0.72 (11), pairs 2 | inner ring 0.77 (17), pairs 7
+  hand 2    bare, tail                     line      all pairs              0    0    0    9  held or within 2: 0.00 | q places 0.30 ( 0), pairs 8 | inner matched 0.19 ( 0), pairs 15 | inner ring 0.33 ( 0), pairs 28
+  hand 2    bare, tail                     line      two different words    0    0    0    9  held or within 2: 0.00 | q places 0.10 ( 0), pairs 6 | inner matched 0.14 ( 0), pairs 14 | inner ring 0.20 ( 0), pairs 23
+  hand 2    bare, tail                     paragraph all pairs             15    3    0   35  held or within 2: 0.34 | q places 0.32 (12), pairs 53 | inner matched 0.38 ( 7), pairs 81 | inner ring 0.48 ( 1), pairs 132
+  hand 2    bare, tail                     paragraph two different words    0    3    0   35  held or within 2: 0.08 | q places 0.09 ( 6), pairs 39 | inner matched 0.14 ( 6), pairs 57 | inner ring 0.23 ( 3), pairs 90
+  hand 2    bare, tail, skip               line      all pairs             26    0    2   26  held or within 2: 0.48 | q places 0.46 (14), pairs 51 | inner matched 0.52 ( 6), pairs 62 | inner ring 0.38 (15), pairs 58
+  hand 2    bare, tail, skip               line      two different words    7    0    2   26  held or within 2: 0.20 | q places 0.24 ( 4), pairs 37 | inner matched 0.29 ( 4), pairs 42 | inner ring 0.19 (13), pairs 43
+  hand 2    bare, tail, skip               paragraph all pairs             77    2   15   95  held or within 2: 0.42 | q places 0.44 ( 7), pairs 187 | inner matched 0.48 ( 5), pairs 212 | inner ring 0.46 ( 8), pairs 200
+  hand 2    bare, tail, skip               paragraph two different words   21    2   15   95  held or within 2: 0.17 | q places 0.22 ( 0), pairs 136 | inner matched 0.27 ( 4), pairs 153 | inner ring 0.22 (11), pairs 138
+  hand 2    slack, tail                    line      all pairs              0    0    0    2  held or within 2: 0.00 | q places 0.16 ( 0), pairs 2 | inner matched 0.09 ( 0), pairs 3 | inner ring 0.19 ( 0), pairs 5
+  hand 2    slack, tail                    line      two different words    0    0    0    2  held or within 2: 0.00 | q places 0.07 ( 0), pairs 2 | inner matched 0.09 ( 0), pairs 3 | inner ring 0.18 ( 0), pairs 5
+  hand 2    slack, tail                    paragraph all pairs              6    0    0   13  held or within 2: 0.32 | q places 0.21 (19), pairs 16 | inner matched 0.31 (11), pairs 26 | inner ring 0.33 (10), pairs 37
+  hand 2    slack, tail                    paragraph two different words    1    0    0   13  held or within 2: 0.07 | q places 0.04 (11), pairs 13 | inner matched 0.11 ( 7), pairs 20 | inner ring 0.15 ( 6), pairs 28
+  hand 2    slack, tail, skip              line      all pairs             70    4    0   15  held or within 2: 0.83 | q places 0.79 (18), pairs 74 | inner matched 0.80 (17), pairs 91 | inner ring 0.65 (18), pairs 54
+  hand 2    slack, tail, skip              line      two different words   32    4    0   15  held or within 2: 0.71 | q places 0.69 (15), pairs 51 | inner matched 0.65 (17), pairs 53 | inner ring 0.41 (19), pairs 31
+  hand 2    slack, tail, skip              paragraph all pairs            175   19    0   48  held or within 2: 0.80 | q places 0.79 (17), pairs 242 | inner matched 0.75 (16), pairs 250 | inner ring 0.58 (20), pairs 176
+  hand 2    slack, tail, skip              paragraph two different words   92   19    0   48  held or within 2: 0.70 | q places 0.69 (13), pairs 166 | inner matched 0.62 (16), pairs 166 | inner ring 0.36 (20), pairs 114
+  hand 2    slack, skip, + inside          line      all pairs             60    0    0    9  held or within 2: 0.87 | q places 0.83 (17), pairs 52 | inner matched 0.86 ( 9), pairs 70 | inner ring 0.72 (18), pairs 49
+  hand 2    slack, skip, + inside          line      two different words   22    0    0    9  held or within 2: 0.71 | q places 0.70 (11), pairs 29 | inner matched 0.70 ( 9), pairs 32 | inner ring 0.48 (18), pairs 25
+  hand 2    slack, skip, + inside          paragraph all pairs            167    0    0   27  held or within 2: 0.86 | q places 0.84 (18), pairs 191 | inner matched 0.84 (15), pairs 202 | inner ring 0.66 (19), pairs 161
+  hand 2    slack, skip, + inside          paragraph two different words   76    0    0   27  held or within 2: 0.74 | q places 0.71 (17), pairs 108 | inner matched 0.71 (14), pairs 110 | inner ring 0.43 (18), pairs 94
+  hand 2    everything, stem by sign too   line      all pairs             18    0    0    1  held or within 2: 0.95 | q places 0.93 (13), pairs 14 | inner matched 0.88 (11), pairs 21 | inner ring 0.85 (17), pairs 59
+  hand 2    everything, stem by sign too   line      two different words    1    0    0    1  held or within 2: 0.50 | q places 0.51 ( 6), pairs 2 | inner matched 0.50 (11), pairs 4 | inner ring 0.65 ( 4), pairs 28
+  hand 2    everything, stem by sign too   paragraph all pairs             73    0    0    5  held or within 2: 0.94 | q places 0.93 (13), pairs 76 | inner matched 0.86 (16), pairs 88 | inner ring 0.81 (18), pairs 179
+  hand 2    everything, stem by sign too   paragraph two different words    6    0    0    5  held or within 2: 0.55 | q places 0.57 (11), pairs 12 | inner matched 0.44 (12), pairs 21 | inner ring 0.63 ( 5), pairs 99
+  hand 3    bare, tail                     line      all pairs              3    2    0    8  held or within 2: 0.38 | q places 0.34 (12), pairs 14 | inner matched 0.37 (10), pairs 18 | inner ring 0.43 ( 8), pairs 30
+  hand 3    bare, tail                     line      two different words    0    2    0    8  held or within 2: 0.20 | q places 0.18 (11), pairs 11 | inner matched 0.20 ( 9), pairs 14 | inner ring 0.27 ( 7), pairs 24
+  hand 3    bare, tail                     paragraph all pairs              9    8    2   28  held or within 2: 0.36 | q places 0.32 (16), pairs 43 | inner matched 0.40 ( 8), pairs 62 | inner ring 0.46 ( 4), pairs 87
+  hand 3    bare, tail                     paragraph two different words    0    8    2   28  held or within 2: 0.21 | q places 0.18 (14), pairs 36 | inner matched 0.24 ( 8), pairs 47 | inner ring 0.25 ( 7), pairs 62
+  hand 3    bare, tail, skip               line      all pairs             24    4    0   29  held or within 2: 0.49 | q places 0.42 (17), pairs 51 | inner matched 0.52 (12), pairs 63 | inner ring 0.44 (16), pairs 53
+  hand 3    bare, tail, skip               line      two different words    8    4    0   29  held or within 2: 0.29 | q places 0.25 (16), pairs 39 | inner matched 0.34 (12), pairs 47 | inner ring 0.27 (13), pairs 40
+  hand 3    bare, tail, skip               paragraph all pairs             44    9    4   79  held or within 2: 0.39 | q places 0.41 ( 6), pairs 128 | inner matched 0.44 ( 7), pairs 150 | inner ring 0.44 ( 5), pairs 130
+  hand 3    bare, tail, skip               paragraph two different words   15    9    4   79  held or within 2: 0.22 | q places 0.24 ( 7), pairs 100 | inner matched 0.29 ( 8), pairs 117 | inner ring 0.24 (11), pairs 96
+  hand 3    slack, tail                    line      all pairs              2    1    0    4  held or within 2: 0.43 | q places 0.38 (12), pairs 4 | inner matched 0.32 (16), pairs 6 | inner ring 0.41 (11), pairs 8
+  hand 3    slack, tail                    line      two different words    1    1    0    4  held or within 2: 0.33 | q places 0.18 (14), pairs 3 | inner matched 0.18 (16), pairs 5 | inner ring 0.27 (11), pairs 6
+  hand 3    slack, tail                    paragraph all pairs              5    1    1   14  held or within 2: 0.29 | q places 0.29 ( 8), pairs 16 | inner matched 0.32 ( 6), pairs 23 | inner ring 0.36 ( 5), pairs 29
+  hand 3    slack, tail                    paragraph two different words    3    1    1   14  held or within 2: 0.21 | q places 0.15 (17), pairs 14 | inner matched 0.23 (10), pairs 21 | inner ring 0.23 (11), pairs 24
+  hand 3    slack, tail, skip              line      all pairs             39    1    0   17  held or within 2: 0.70 | q places 0.66 (14), pairs 51 | inner matched 0.73 ( 3), pairs 58 | inner ring 0.62 (13), pairs 41
+  hand 3    slack, tail, skip              line      two different words   21    1    0   17  held or within 2: 0.56 | q places 0.56 (11), pairs 39 | inner matched 0.60 ( 2), pairs 40 | inner ring 0.44 (16), pairs 27
+  hand 3    slack, tail, skip              paragraph all pairs             81    5    2   41  held or within 2: 0.67 | q places 0.65 (15), pairs 125 | inner matched 0.66 (11), pairs 133 | inner ring 0.52 (19), pairs 103
+  hand 3    slack, tail, skip              paragraph two different words   43    5    2   41  held or within 2: 0.53 | q places 0.54 ( 8), pairs 95 | inner matched 0.53 ( 9), pairs 95 | inner ring 0.34 (19), pairs 73
+  hand 3    slack, skip, + inside          line      all pairs             31    0    0    7  held or within 2: 0.82 | q places 0.75 (15), pairs 36 | inner matched 0.82 ( 4), pairs 39 | inner ring 0.69 (16), pairs 36
+  hand 3    slack, skip, + inside          line      two different words   13    0    0    7  held or within 2: 0.65 | q places 0.62 (11), pairs 24 | inner matched 0.67 ( 4), pairs 21 | inner ring 0.52 (13), pairs 22
+  hand 3    slack, skip, + inside          paragraph all pairs             70    1    0   23  held or within 2: 0.76 | q places 0.73 (17), pairs 95 | inner matched 0.76 ( 6), pairs 97 | inner ring 0.61 (17), pairs 88
+  hand 3    slack, skip, + inside          paragraph two different words   28    1    0   23  held or within 2: 0.56 | q places 0.58 ( 4), pairs 63 | inner matched 0.57 ( 7), pairs 55 | inner ring 0.43 (15), pairs 59
+  hand 3    everything, stem by sign too   line      all pairs             14    0    0    0  held or within 2: 1.00 | q places 0.92 (14), pairs 13 | inner matched 0.99 ( 1), pairs 15 | inner ring 0.84 (18), pairs 37
+  hand 3    everything, stem by sign too   line      two different words    1    0    0    0  held or within 2: 1.00 | q places 0.62 (14), pairs 3 | inner matched 0.96 ( 1), pairs 2 | inner ring 0.67 (19), pairs 21
+  hand 3    everything, stem by sign too   paragraph all pairs             34    0    0    2  held or within 2: 0.94 | q places 0.91 (16), pairs 41 | inner matched 0.85 (20), pairs 44 | inner ring 0.76 (19), pairs 88
+  hand 3    everything, stem by sign too   paragraph two different words    1    0    0    2  held or within 2: 0.33 | q places 0.65 ( 0), pairs 10 | inner matched 0.28 (13), pairs 10 | inner ring 0.58 ( 2), pairs 52
+
+== 2b. the turn of the inner disc as a path: words on the best path of a line / a paragraph when the disc
+    moves by at most `step` places between two words; any stem of ring 1 on the spoke of the piece
+    share of all words of the unit; nulls: mean share (how many of 20 the drawn wheel stands above)
+
+  tutorial, line (507 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0    101  0.199    0.199 ( 0)   0.198 (10)   0.185 (20)   0.186 (19)   0.159 (20)
+    bare, tail                         1    124  0.245    0.242 (15)   0.242 (10)   0.213 (20)   0.215 (20)   0.182 (20)
+    bare, tail                         2    134  0.264    0.254 (20)   0.257 (17)   0.223 (20)   0.225 (20)   0.189 (20)
+    bare, tail                         4    141  0.278    0.271 (20)   0.273 (13)   0.234 (20)   0.234 (20)   0.196 (20)
+    bare, tail                      free    152  0.300    0.300 ( 0)   0.300 ( 0)   0.250 (20)   0.250 (20)   0.207 (20)
+    bare, tail, skip                   0    108  0.213    0.213 ( 0)   0.211 (11)   0.204 (18)   0.205 (17)   0.168 (20)
+    bare, tail, skip                   1    130  0.256    0.261 ( 0)   0.261 ( 3)   0.235 (20)   0.238 (19)   0.194 (20)
+    bare, tail, skip                   2    142  0.280    0.276 (18)   0.278 (10)   0.250 (20)   0.250 (20)   0.202 (20)
+    bare, tail, skip                   4    155  0.306    0.298 (19)   0.298 (18)   0.265 (20)   0.264 (20)   0.210 (20)
+    bare, tail, skip                free    167  0.329    0.329 ( 0)   0.329 ( 0)   0.289 (20)   0.289 (20)   0.226 (20)
+    slack, tail                        0    123  0.243    0.243 ( 0)   0.247 ( 4)   0.218 (20)   0.217 (20)   0.199 (20)
+    slack, tail                        1    137  0.270    0.267 (16)   0.270 ( 8)   0.235 (20)   0.235 (20)   0.213 (20)
+    slack, tail                        2    143  0.282    0.279 (14)   0.282 ( 7)   0.242 (20)   0.242 (20)   0.220 (20)
+    slack, tail                        4    148  0.292    0.296 ( 2)   0.296 ( 3)   0.249 (20)   0.248 (20)   0.226 (20)
+    slack, tail                     free    162  0.320    0.320 ( 0)   0.320 ( 0)   0.259 (20)   0.259 (20)   0.237 (20)
+    slack, tail, skip                  0    131  0.258    0.258 ( 0)   0.263 ( 2)   0.244 (17)   0.244 (18)   0.216 (20)
+    slack, tail, skip                  1    147  0.290    0.289 ( 9)   0.290 (11)   0.265 (20)   0.265 (20)   0.232 (20)
+    slack, tail, skip                  2    154  0.304    0.305 ( 4)   0.303 ( 8)   0.275 (19)   0.273 (19)   0.241 (20)
+    slack, tail, skip                  4    165  0.325    0.324 (10)   0.321 (16)   0.284 (20)   0.283 (20)   0.250 (20)
+    slack, tail, skip               free    178  0.351    0.351 ( 0)   0.351 ( 0)   0.298 (20)   0.298 (20)   0.268 (20)
+    slack, skip, + inside              0    140  0.276    0.276 ( 0)   0.279 ( 6)   0.256 (19)   0.256 (19)   0.229 (20)
+    slack, skip, + inside              1    155  0.306    0.307 ( 5)   0.304 (13)   0.276 (19)   0.276 (20)   0.244 (20)
+    slack, skip, + inside              2    163  0.321    0.322 ( 7)   0.318 (11)   0.285 (19)   0.285 (19)   0.252 (20)
+    slack, skip, + inside              4    173  0.341    0.340 (10)   0.336 (18)   0.295 (20)   0.293 (20)   0.261 (20)
+    slack, skip, + inside           free    186  0.367    0.367 ( 0)   0.367 ( 0)   0.309 (20)   0.309 (20)   0.278 (20)
+    everything, stem by sign too       0    163  0.321    0.321 ( 0)   0.319 (11)   0.335 ( 2)   0.335 ( 1)   0.287 (20)
+    everything, stem by sign too       1    178  0.351    0.355 ( 2)   0.348 (13)   0.367 ( 1)   0.365 ( 1)   0.317 (18)
+    everything, stem by sign too       2    190  0.375    0.370 (17)   0.363 (18)   0.378 ( 3)   0.378 ( 3)   0.328 (20)
+    everything, stem by sign too       4    196  0.387    0.388 ( 7)   0.381 (17)   0.393 ( 4)   0.391 ( 4)   0.343 (19)
+    everything, stem by sign too    free    210  0.414    0.414 ( 0)   0.414 ( 0)   0.423 ( 4)   0.423 ( 4)   0.376 (17)
+
+  tutorial, paragraph (507 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0     76  0.150    0.150 ( 0)   0.147 (10)   0.140 (18)   0.139 (18)   0.121 (20)
+    bare, tail                         1    117  0.231    0.223 (20)   0.221 (19)   0.199 (20)   0.199 (20)   0.170 (20)
+    bare, tail                         2    128  0.252    0.244 (19)   0.245 (19)   0.215 (20)   0.216 (20)   0.183 (20)
+    bare, tail                         4    138  0.272    0.265 (19)   0.268 (14)   0.230 (20)   0.230 (20)   0.194 (20)
+    bare, tail                      free    152  0.300    0.300 ( 0)   0.300 ( 0)   0.250 (20)   0.250 (20)   0.207 (20)
+    bare, tail, skip                   0     84  0.166    0.166 ( 0)   0.157 (17)   0.154 (18)   0.155 (19)   0.126 (20)
+    bare, tail, skip                   1    122  0.241    0.240 (10)   0.237 (13)   0.219 (20)   0.220 (20)   0.181 (20)
+    bare, tail, skip                   2    133  0.262    0.263 ( 6)   0.265 ( 5)   0.238 (20)   0.240 (20)   0.195 (20)
+    bare, tail, skip                   4    151  0.298    0.291 (18)   0.292 (17)   0.260 (20)   0.260 (20)   0.207 (20)
+    bare, tail, skip                free    167  0.329    0.329 ( 0)   0.329 ( 0)   0.289 (20)   0.289 (20)   0.226 (20)
+    slack, tail                        0    104  0.205    0.205 ( 0)   0.202 (11)   0.185 (20)   0.182 (20)   0.168 (20)
+    slack, tail                        1    132  0.260    0.255 (18)   0.252 (19)   0.222 (20)   0.222 (20)   0.203 (20)
+    slack, tail                        2    139  0.274    0.272 ( 9)   0.272 (13)   0.234 (20)   0.234 (20)   0.213 (20)
+    slack, tail                        4    146  0.288    0.292 ( 1)   0.291 ( 6)   0.246 (20)   0.245 (20)   0.225 (20)
+    slack, tail                     free    162  0.320    0.320 ( 0)   0.320 ( 0)   0.259 (20)   0.259 (20)   0.237 (20)
+    slack, tail, skip                  0    112  0.221    0.221 ( 0)   0.217 (14)   0.207 (20)   0.205 (20)   0.179 (20)
+    slack, tail, skip                  1    139  0.274    0.272 (14)   0.271 (15)   0.248 (19)   0.249 (20)   0.220 (20)
+    slack, tail, skip                  2    148  0.292    0.294 ( 2)   0.293 ( 7)   0.266 (20)   0.265 (20)   0.233 (20)
+    slack, tail, skip                  4    161  0.318    0.319 ( 5)   0.316 (12)   0.280 (20)   0.279 (20)   0.247 (20)
+    slack, tail, skip               free    178  0.351    0.351 ( 0)   0.351 ( 0)   0.298 (20)   0.298 (20)   0.268 (20)
+    slack, skip, + inside              0    119  0.235    0.235 ( 0)   0.233 (12)   0.219 (20)   0.219 (20)   0.191 (20)
+    slack, skip, + inside              1    146  0.288    0.288 ( 9)   0.287 (10)   0.261 (19)   0.261 (19)   0.231 (20)
+    slack, skip, + inside              2    157  0.310    0.310 ( 6)   0.308 (11)   0.277 (20)   0.277 (19)   0.245 (20)
+    slack, skip, + inside              4    170  0.335    0.334 (11)   0.331 (15)   0.292 (20)   0.290 (20)   0.259 (20)
+    slack, skip, + inside           free    186  0.367    0.367 ( 0)   0.367 ( 0)   0.309 (20)   0.309 (20)   0.278 (20)
+    everything, stem by sign too       0    135  0.266    0.266 ( 0)   0.265 (10)   0.276 ( 2)   0.277 ( 2)   0.235 (20)
+    everything, stem by sign too       1    168  0.331    0.327 (16)   0.324 (18)   0.338 ( 2)   0.336 ( 5)   0.293 (19)
+    everything, stem by sign too       2    179  0.353    0.350 (14)   0.347 (15)   0.361 ( 2)   0.360 ( 3)   0.314 (19)
+    everything, stem by sign too       4    190  0.375    0.378 ( 4)   0.375 ( 7)   0.384 ( 2)   0.383 ( 3)   0.336 (19)
+    everything, stem by sign too    free    210  0.414    0.414 ( 0)   0.414 ( 0)   0.423 ( 4)   0.423 ( 4)   0.376 (17)
+
+  hand 2, line (4481 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0   1127  0.252    0.252 ( 0)   0.252 ( 8)   0.219 (20)   0.219 (20)   0.202 (20)
+    bare, tail                         1   1373  0.306    0.307 ( 5)   0.309 ( 3)   0.254 (20)   0.253 (20)   0.231 (20)
+    bare, tail                         2   1457  0.325    0.327 ( 1)   0.327 ( 5)   0.263 (20)   0.263 (20)   0.240 (20)
+    bare, tail                         4   1548  0.345    0.346 ( 4)   0.345 (10)   0.272 (20)   0.272 (20)   0.249 (20)
+    bare, tail                      free   1657  0.370    0.370 ( 0)   0.370 ( 0)   0.282 (20)   0.282 (20)   0.260 (20)
+    bare, tail, skip                   0   1268  0.283    0.283 ( 0)   0.279 (20)   0.249 (20)   0.249 (19)   0.215 (20)
+    bare, tail, skip                   1   1554  0.347    0.347 ( 9)   0.346 (12)   0.296 (20)   0.295 (20)   0.250 (20)
+    bare, tail, skip                   2   1658  0.370    0.373 ( 0)   0.371 ( 7)   0.312 (20)   0.311 (20)   0.262 (20)
+    bare, tail, skip                   4   1791  0.400    0.399 (10)   0.397 (18)   0.327 (20)   0.327 (20)   0.274 (20)
+    bare, tail, skip                free   1953  0.436    0.436 ( 0)   0.436 ( 0)   0.352 (20)   0.352 (20)   0.292 (20)
+    slack, tail                        0   1346  0.300    0.300 ( 0)   0.302 ( 3)   0.257 (20)   0.256 (20)   0.243 (20)
+    slack, tail                        1   1465  0.327    0.328 ( 3)   0.330 ( 1)   0.271 (20)   0.271 (20)   0.259 (20)
+    slack, tail                        2   1522  0.340    0.341 ( 1)   0.343 ( 0)   0.277 (20)   0.277 (20)   0.265 (20)
+    slack, tail                        4   1576  0.352    0.353 ( 1)   0.354 ( 1)   0.282 (20)   0.282 (20)   0.271 (20)
+    slack, tail                     free   1669  0.372    0.372 ( 0)   0.372 ( 0)   0.290 (20)   0.290 (20)   0.280 (20)
+    slack, tail, skip                  0   1560  0.348    0.348 ( 0)   0.344 (19)   0.300 (20)   0.298 (20)   0.271 (20)
+    slack, tail, skip                  1   1726  0.385    0.387 ( 4)   0.384 (15)   0.323 (20)   0.322 (19)   0.295 (20)
+    slack, tail, skip                  2   1811  0.404    0.406 ( 3)   0.404 ( 7)   0.333 (20)   0.332 (20)   0.306 (20)
+    slack, tail, skip                  4   1913  0.427    0.428 ( 3)   0.427 ( 8)   0.344 (20)   0.343 (20)   0.317 (20)
+    slack, tail, skip               free   2069  0.462    0.462 ( 0)   0.462 ( 0)   0.361 (20)   0.361 (20)   0.337 (20)
+    slack, skip, + inside              0   1596  0.356    0.356 ( 0)   0.353 (18)   0.306 (20)   0.305 (19)   0.277 (20)
+    slack, skip, + inside              1   1756  0.392    0.394 ( 2)   0.392 ( 9)   0.328 (20)   0.328 (19)   0.300 (20)
+    slack, skip, + inside              2   1837  0.410    0.412 ( 1)   0.411 ( 8)   0.337 (20)   0.337 (19)   0.311 (20)
+    slack, skip, + inside              4   1939  0.433    0.434 ( 3)   0.433 ( 9)   0.348 (20)   0.348 (20)   0.321 (20)
+    slack, skip, + inside           free   2082  0.465    0.465 ( 0)   0.465 ( 0)   0.365 (20)   0.365 (20)   0.342 (20)
+    everything, stem by sign too       0   1920  0.428    0.428 ( 0)   0.424 (20)   0.425 (13)   0.426 (13)   0.371 (20)
+    everything, stem by sign too       1   2099  0.468    0.469 ( 5)   0.469 ( 7)   0.464 (12)   0.465 (13)   0.410 (20)
+    everything, stem by sign too       2   2188  0.488    0.489 ( 6)   0.489 ( 6)   0.483 (12)   0.484 (14)   0.429 (20)
+    everything, stem by sign too       4   2292  0.511    0.513 ( 2)   0.512 ( 6)   0.503 (16)   0.503 (15)   0.450 (20)
+    everything, stem by sign too    free   2447  0.546    0.546 ( 0)   0.546 ( 0)   0.540 ( 7)   0.540 ( 7)   0.491 (20)
+
+  hand 2, paragraph (4481 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0    750  0.167    0.167 ( 0)   0.166 (18)   0.151 (19)   0.150 (19)   0.138 (20)
+    bare, tail                         1   1249  0.279    0.278 (15)   0.279 ( 7)   0.234 (20)   0.234 (20)   0.212 (20)
+    bare, tail                         2   1383  0.309    0.310 ( 1)   0.310 ( 2)   0.253 (20)   0.253 (20)   0.230 (20)
+    bare, tail                         4   1522  0.340    0.339 (11)   0.339 (13)   0.268 (20)   0.268 (20)   0.245 (20)
+    bare, tail                      free   1657  0.370    0.370 ( 0)   0.370 ( 0)   0.282 (20)   0.282 (20)   0.260 (20)
+    bare, tail, skip                   0    871  0.194    0.194 ( 0)   0.191 (19)   0.169 (20)   0.171 (19)   0.144 (20)
+    bare, tail, skip                   1   1405  0.314    0.312 (16)   0.310 (18)   0.268 (20)   0.268 (19)   0.226 (20)
+    bare, tail, skip                   2   1577  0.352    0.352 (12)   0.350 (18)   0.296 (20)   0.295 (19)   0.249 (20)
+    bare, tail, skip                   4   1755  0.392    0.390 (16)   0.387 (20)   0.321 (20)   0.320 (20)   0.269 (20)
+    bare, tail, skip                free   1953  0.436    0.436 ( 0)   0.436 ( 0)   0.352 (20)   0.352 (20)   0.292 (20)
+    slack, tail                        0   1010  0.225    0.225 ( 0)   0.225 (14)   0.203 (20)   0.202 (20)   0.186 (20)
+    slack, tail                        1   1361  0.304    0.306 ( 0)   0.307 ( 0)   0.256 (20)   0.256 (20)   0.242 (20)
+    slack, tail                        2   1467  0.327    0.329 ( 0)   0.330 ( 1)   0.269 (20)   0.270 (20)   0.257 (20)
+    slack, tail                        4   1560  0.348    0.349 ( 5)   0.350 ( 3)   0.280 (20)   0.280 (20)   0.269 (20)
+    slack, tail                     free   1669  0.372    0.372 ( 0)   0.372 ( 0)   0.290 (20)   0.290 (20)   0.280 (20)
+    slack, tail, skip                  0   1165  0.260    0.260 ( 0)   0.257 (18)   0.234 (20)   0.232 (19)   0.202 (20)
+    slack, tail, skip                  1   1598  0.357    0.358 ( 3)   0.355 (18)   0.299 (20)   0.299 (19)   0.271 (20)
+    slack, tail, skip                  2   1742  0.389    0.389 ( 7)   0.387 (17)   0.320 (20)   0.320 (19)   0.292 (20)
+    slack, tail, skip                  4   1887  0.421    0.421 ( 9)   0.420 (15)   0.339 (20)   0.339 (20)   0.312 (20)
+    slack, tail, skip               free   2069  0.462    0.462 ( 0)   0.462 ( 0)   0.361 (20)   0.361 (20)   0.337 (20)
+    slack, skip, + inside              0   1210  0.270    0.270 ( 0)   0.266 (19)   0.242 (20)   0.240 (19)   0.211 (20)
+    slack, skip, + inside              1   1631  0.364    0.365 ( 4)   0.364 (10)   0.305 (20)   0.306 (19)   0.277 (20)
+    slack, skip, + inside              2   1769  0.395    0.396 ( 5)   0.395 (10)   0.325 (20)   0.326 (19)   0.298 (20)
+    slack, skip, + inside              4   1912  0.427    0.427 ( 9)   0.426 (14)   0.344 (20)   0.344 (20)   0.317 (20)
+    slack, skip, + inside           free   2082  0.465    0.465 ( 0)   0.465 ( 0)   0.365 (20)   0.365 (20)   0.342 (20)
+    everything, stem by sign too       0   1504  0.336    0.336 ( 0)   0.332 (19)   0.335 (11)   0.336 (11)   0.285 (20)
+    everything, stem by sign too       1   1973  0.440    0.440 (12)   0.439 (14)   0.434 (14)   0.433 (17)   0.377 (20)
+    everything, stem by sign too       2   2113  0.472    0.472 ( 6)   0.470 (13)   0.465 (13)   0.463 (17)   0.409 (20)
+    everything, stem by sign too       4   2261  0.505    0.504 (11)   0.504 (14)   0.495 (18)   0.494 (17)   0.441 (20)
+    everything, stem by sign too    free   2447  0.546    0.546 ( 0)   0.546 ( 0)   0.540 ( 7)   0.540 ( 7)   0.491 (20)
+
+  hand 3, line (5589 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0   1122  0.201    0.201 ( 0)   0.198 (20)   0.178 (20)   0.178 (20)   0.162 (20)
+    bare, tail                         1   1380  0.247    0.247 ( 8)   0.247 ( 7)   0.215 (20)   0.214 (20)   0.193 (20)
+    bare, tail                         2   1461  0.261    0.262 ( 4)   0.262 ( 4)   0.225 (20)   0.225 (20)   0.203 (20)
+    bare, tail                         4   1550  0.277    0.277 (13)   0.276 (13)   0.234 (20)   0.234 (20)   0.211 (20)
+    bare, tail                      free   1648  0.295    0.295 ( 0)   0.295 ( 0)   0.244 (20)   0.244 (20)   0.222 (20)
+    bare, tail, skip                   0   1209  0.216    0.216 ( 0)   0.215 (16)   0.195 (20)   0.195 (20)   0.170 (20)
+    bare, tail, skip                   1   1531  0.274    0.273 (16)   0.272 (16)   0.240 (20)   0.239 (20)   0.206 (20)
+    bare, tail, skip                   2   1631  0.292    0.292 ( 9)   0.292 ( 9)   0.254 (20)   0.254 (20)   0.218 (20)
+    bare, tail, skip                   4   1746  0.312    0.312 ( 8)   0.312 (14)   0.267 (20)   0.267 (20)   0.229 (20)
+    bare, tail, skip                free   1912  0.342    0.342 ( 0)   0.342 ( 0)   0.285 (20)   0.285 (20)   0.244 (20)
+    slack, tail                        0   1331  0.238    0.238 ( 0)   0.239 ( 3)   0.217 (20)   0.216 (20)   0.203 (20)
+    slack, tail                        1   1464  0.262    0.264 ( 1)   0.264 ( 1)   0.234 (20)   0.234 (20)   0.221 (20)
+    slack, tail                        2   1529  0.274    0.274 ( 9)   0.274 (10)   0.239 (20)   0.239 (20)   0.228 (20)
+    slack, tail                        4   1583  0.283    0.283 (12)   0.283 (11)   0.244 (20)   0.244 (20)   0.233 (20)
+    slack, tail                     free   1655  0.296    0.296 ( 0)   0.296 ( 0)   0.251 (20)   0.251 (20)   0.240 (20)
+    slack, tail, skip                  0   1476  0.264    0.264 ( 0)   0.264 (10)   0.242 (20)   0.241 (20)   0.219 (20)
+    slack, tail, skip                  1   1656  0.296    0.297 ( 6)   0.297 ( 8)   0.264 (20)   0.264 (20)   0.243 (20)
+    slack, tail, skip                  2   1746  0.312    0.312 (18)   0.311 (17)   0.272 (20)   0.273 (20)   0.252 (20)
+    slack, tail, skip                  4   1822  0.326    0.327 ( 4)   0.327 ( 3)   0.281 (20)   0.281 (20)   0.261 (20)
+    slack, tail, skip               free   1965  0.352    0.352 ( 0)   0.352 ( 0)   0.293 (20)   0.293 (20)   0.274 (20)
+    slack, skip, + inside              0   1562  0.279    0.279 ( 0)   0.278 (16)   0.254 (20)   0.253 (20)   0.232 (20)
+    slack, skip, + inside              1   1727  0.309    0.309 ( 9)   0.309 (11)   0.275 (20)   0.275 (19)   0.254 (20)
+    slack, skip, + inside              2   1812  0.324    0.323 (19)   0.322 (19)   0.283 (20)   0.283 (20)   0.263 (20)
+    slack, skip, + inside              4   1881  0.337    0.338 ( 1)   0.338 ( 2)   0.291 (20)   0.292 (20)   0.271 (20)
+    slack, skip, + inside           free   2018  0.361    0.361 ( 0)   0.361 ( 0)   0.304 (20)   0.304 (20)   0.284 (20)
+    everything, stem by sign too       0   1980  0.354    0.354 ( 0)   0.352 (17)   0.351 (14)   0.351 (13)   0.309 (20)
+    everything, stem by sign too       1   2167  0.388    0.387 (18)   0.386 (18)   0.385 (13)   0.385 (12)   0.345 (20)
+    everything, stem by sign too       2   2251  0.403    0.402 (15)   0.401 (17)   0.400 (12)   0.399 (13)   0.361 (20)
+    everything, stem by sign too       4   2325  0.416    0.418 ( 0)   0.418 ( 1)   0.416 ( 9)   0.415 (10)   0.377 (20)
+    everything, stem by sign too    free   2489  0.445    0.445 ( 0)   0.445 ( 0)   0.443 ( 6)   0.443 ( 6)   0.404 (20)
+
+  hand 3, paragraph (5589 words)
+    level                           step  words  share          order          page       matched          slip          ring
+    bare, tail                         0    811  0.145    0.145 ( 0)   0.141 (19)   0.131 (20)   0.131 (20)   0.120 (20)
+    bare, tail                         1   1272  0.228    0.228 ( 9)   0.228 ( 7)   0.201 (20)   0.200 (20)   0.181 (20)
+    bare, tail                         2   1403  0.251    0.252 ( 6)   0.252 ( 6)   0.219 (20)   0.219 (20)   0.196 (20)
+    bare, tail                         4   1528  0.273    0.273 (15)   0.273 (15)   0.232 (20)   0.232 (20)   0.209 (20)
+    bare, tail                      free   1648  0.295    0.295 ( 0)   0.295 ( 0)   0.244 (20)   0.244 (20)   0.222 (20)
+    bare, tail, skip                   0    882  0.158    0.158 ( 0)   0.152 (20)   0.143 (20)   0.143 (20)   0.126 (20)
+    bare, tail, skip                   1   1404  0.251    0.250 (14)   0.249 (20)   0.222 (20)   0.222 (20)   0.191 (20)
+    bare, tail, skip                   2   1548  0.277    0.278 ( 5)   0.279 ( 3)   0.245 (20)   0.245 (20)   0.210 (20)
+    bare, tail, skip                   4   1720  0.308    0.306 (16)   0.306 (17)   0.264 (20)   0.264 (20)   0.226 (20)
+    bare, tail, skip                free   1912  0.342    0.342 ( 0)   0.342 ( 0)   0.285 (20)   0.285 (20)   0.244 (20)
+    slack, tail                        0   1083  0.194    0.194 ( 0)   0.192 (16)   0.181 (19)   0.180 (19)   0.168 (20)
+    slack, tail                        1   1381  0.247    0.249 ( 0)   0.250 ( 0)   0.224 (20)   0.224 (20)   0.212 (20)
+    slack, tail                        2   1485  0.266    0.266 ( 9)   0.266 ( 6)   0.235 (20)   0.235 (20)   0.223 (20)
+    slack, tail                        4   1570  0.281    0.280 (16)   0.281 (12)   0.243 (20)   0.243 (20)   0.232 (20)
+    slack, tail                     free   1655  0.296    0.296 ( 0)   0.296 ( 0)   0.251 (20)   0.251 (20)   0.240 (20)
+    slack, tail, skip                  0   1197  0.214    0.214 ( 0)   0.210 (20)   0.199 (19)   0.198 (19)   0.179 (20)
+    slack, tail, skip                  1   1552  0.278    0.278 (11)   0.278 ( 9)   0.250 (20)   0.251 (19)   0.230 (20)
+    slack, tail, skip                  2   1686  0.302    0.300 (17)   0.300 (14)   0.266 (20)   0.267 (20)   0.246 (20)
+    slack, tail, skip                  4   1802  0.322    0.322 (11)   0.323 ( 8)   0.278 (20)   0.279 (20)   0.259 (20)
+    slack, tail, skip               free   1965  0.352    0.352 ( 0)   0.352 ( 0)   0.293 (20)   0.293 (20)   0.274 (20)
+    slack, skip, + inside              0   1297  0.232    0.232 ( 0)   0.225 (20)   0.212 (19)   0.211 (20)   0.191 (20)
+    slack, skip, + inside              1   1631  0.292    0.291 (16)   0.290 (16)   0.262 (20)   0.262 (19)   0.242 (20)
+    slack, skip, + inside              2   1761  0.315    0.313 (20)   0.312 (19)   0.276 (20)   0.277 (20)   0.257 (20)
+    slack, skip, + inside              4   1864  0.334    0.334 ( 7)   0.334 ( 9)   0.289 (20)   0.289 (20)   0.269 (20)
+    slack, skip, + inside           free   2018  0.361    0.361 ( 0)   0.361 ( 0)   0.304 (20)   0.304 (20)   0.284 (20)
+    everything, stem by sign too       0   1650  0.295    0.295 ( 0)   0.290 (20)   0.292 (15)   0.292 (14)   0.251 (20)
+    everything, stem by sign too       1   2047  0.366    0.366 (14)   0.364 (17)   0.364 (12)   0.365 (12)   0.323 (20)
+    everything, stem by sign too       2   2176  0.389    0.389 (11)   0.388 (14)   0.388 ( 9)   0.388 (11)   0.349 (20)
+    everything, stem by sign too       4   2301  0.412    0.413 ( 1)   0.414 ( 2)   0.411 (10)   0.411 (11)   0.372 (20)
+    everything, stem by sign too    free   2489  0.445    0.445 ( 0)   0.445 ( 0)   0.443 ( 6)   0.443 ( 6)   0.404 (20)
+
+== 2c. the same paths as a share of the words that have a turn at all (step free), so that a wheel is not
+    ahead only because it has more stems; nulls of the wheel: mean share (drawn above how many of 20)
+
+  tutorial, line
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.664    0.664 ( 0)   0.660 (10)   0.743 ( 0)   0.743 ( 0)   0.770 ( 0)
+    bare, tail                         1  0.816    0.807 (15)   0.808 (10)   0.853 ( 1)   0.861 ( 3)   0.884 ( 1)
+    bare, tail                         2  0.882    0.849 (20)   0.856 (17)   0.894 ( 5)   0.899 ( 5)   0.917 ( 2)
+    bare, tail                         4  0.928    0.904 (20)   0.911 (13)   0.937 ( 6)   0.937 (10)   0.950 ( 4)
+    bare, tail, skip                   0  0.647    0.647 ( 0)   0.641 (11)   0.707 ( 0)   0.713 ( 0)   0.749 ( 0)
+    bare, tail, skip                   1  0.778    0.792 ( 0)   0.792 ( 3)   0.815 ( 0)   0.825 ( 1)   0.863 ( 0)
+    bare, tail, skip                   2  0.850    0.838 (18)   0.845 (10)   0.865 ( 6)   0.868 ( 4)   0.897 ( 1)
+    bare, tail, skip                   4  0.928    0.906 (19)   0.904 (18)   0.919 (12)   0.917 (13)   0.931 (12)
+    slack, tail                        0  0.759    0.759 ( 0)   0.772 ( 4)   0.841 ( 0)   0.841 ( 0)   0.841 ( 0)
+    slack, tail                        1  0.846    0.836 (16)   0.846 ( 8)   0.906 ( 1)   0.910 ( 0)   0.901 ( 2)
+    slack, tail                        2  0.883    0.874 (14)   0.884 ( 7)   0.936 ( 1)   0.935 ( 2)   0.928 ( 2)
+    slack, tail                        4  0.914    0.926 ( 2)   0.926 ( 3)   0.960 ( 0)   0.957 ( 1)   0.957 ( 2)
+    slack, tail, skip                  0  0.736    0.736 ( 0)   0.748 ( 2)   0.821 ( 0)   0.820 ( 0)   0.810 ( 0)
+    slack, tail, skip                  1  0.826    0.823 ( 9)   0.825 (11)   0.888 ( 0)   0.891 ( 0)   0.870 ( 2)
+    slack, tail, skip                  2  0.865    0.868 ( 4)   0.864 ( 8)   0.923 ( 1)   0.918 ( 0)   0.902 ( 2)
+    slack, tail, skip                  4  0.927    0.922 (10)   0.915 (16)   0.954 ( 3)   0.949 ( 5)   0.935 ( 7)
+    slack, skip, + inside              0  0.753    0.753 ( 0)   0.759 ( 6)   0.831 ( 0)   0.831 ( 0)   0.825 ( 0)
+    slack, skip, + inside              1  0.833    0.838 ( 5)   0.830 (13)   0.894 ( 0)   0.896 ( 0)   0.881 ( 3)
+    slack, skip, + inside              2  0.876    0.877 ( 7)   0.866 (11)   0.925 ( 1)   0.923 ( 1)   0.909 ( 1)
+    slack, skip, + inside              4  0.930    0.926 (10)   0.916 (18)   0.955 ( 2)   0.951 ( 6)   0.942 ( 5)
+    everything, stem by sign too       0  0.776    0.776 ( 0)   0.771 (11)   0.794 ( 4)   0.792 ( 5)   0.766 (12)
+    everything, stem by sign too       1  0.848    0.857 ( 2)   0.840 (13)   0.868 ( 2)   0.863 ( 6)   0.847 ( 8)
+    everything, stem by sign too       2  0.905    0.893 (17)   0.876 (18)   0.895 (14)   0.894 (14)   0.874 (17)
+    everything, stem by sign too       4  0.933    0.936 ( 7)   0.920 (17)   0.931 (11)   0.926 (14)   0.914 (16)
+
+  tutorial, paragraph
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.500    0.500 ( 0)   0.492 (10)   0.561 ( 1)   0.558 ( 0)   0.591 ( 0)
+    bare, tail                         1  0.770    0.743 (20)   0.738 (19)   0.797 ( 6)   0.798 ( 5)   0.823 ( 3)
+    bare, tail                         2  0.842    0.814 (19)   0.816 (19)   0.860 ( 7)   0.865 ( 4)   0.887 ( 3)
+    bare, tail                         4  0.908    0.885 (19)   0.894 (14)   0.922 ( 5)   0.922 ( 6)   0.938 ( 2)
+    bare, tail, skip                   0  0.503    0.503 ( 0)   0.478 (17)   0.534 ( 2)   0.538 ( 3)   0.562 ( 3)
+    bare, tail, skip                   1  0.731    0.729 (10)   0.719 (13)   0.757 ( 5)   0.762 ( 3)   0.802 ( 0)
+    bare, tail, skip                   2  0.796    0.797 ( 6)   0.804 ( 5)   0.826 ( 2)   0.832 ( 2)   0.863 ( 0)
+    bare, tail, skip                   4  0.904    0.884 (18)   0.885 (17)   0.901 (10)   0.901 (12)   0.918 ( 7)
+    slack, tail                        0  0.642    0.642 ( 0)   0.633 (11)   0.717 ( 0)   0.706 ( 1)   0.711 ( 0)
+    slack, tail                        1  0.815    0.799 (18)   0.789 (19)   0.857 ( 1)   0.860 ( 2)   0.858 ( 4)
+    slack, tail                        2  0.858    0.852 ( 9)   0.850 (13)   0.906 ( 1)   0.906 ( 4)   0.901 ( 2)
+    slack, tail                        4  0.901    0.913 ( 1)   0.910 ( 6)   0.949 ( 1)   0.948 ( 3)   0.949 ( 1)
+    slack, tail, skip                  0  0.629    0.629 ( 0)   0.617 (14)   0.696 ( 1)   0.689 ( 1)   0.669 ( 2)
+    slack, tail, skip                  1  0.781    0.775 (14)   0.771 (15)   0.832 ( 1)   0.837 ( 2)   0.822 ( 2)
+    slack, tail, skip                  2  0.831    0.838 ( 2)   0.834 ( 7)   0.892 ( 1)   0.889 ( 2)   0.873 ( 1)
+    slack, tail, skip                  4  0.904    0.908 ( 5)   0.899 (12)   0.941 ( 2)   0.938 ( 4)   0.924 ( 2)
+    slack, skip, + inside              0  0.640    0.640 ( 0)   0.635 (12)   0.712 ( 1)   0.709 ( 2)   0.690 ( 2)
+    slack, skip, + inside              1  0.785    0.784 ( 9)   0.781 (10)   0.845 ( 0)   0.848 ( 0)   0.833 ( 2)
+    slack, skip, + inside              2  0.844    0.846 ( 6)   0.840 (11)   0.899 ( 2)   0.899 ( 0)   0.884 ( 2)
+    slack, skip, + inside              4  0.914    0.910 (11)   0.902 (15)   0.945 ( 2)   0.941 ( 4)   0.933 ( 3)
+    everything, stem by sign too       0  0.643    0.643 ( 0)   0.641 (10)   0.654 ( 5)   0.656 ( 6)   0.628 (13)
+    everything, stem by sign too       1  0.800    0.789 (16)   0.783 (18)   0.800 ( 8)   0.796 (14)   0.782 (15)
+    everything, stem by sign too       2  0.852    0.845 (14)   0.839 (15)   0.854 (10)   0.853 (11)   0.837 (15)
+    everything, stem by sign too       4  0.905    0.912 ( 4)   0.906 ( 7)   0.909 ( 8)   0.906 (10)   0.897 (11)
+
+  hand 2, line
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.680    0.680 ( 0)   0.681 ( 8)   0.778 ( 0)   0.777 ( 0)   0.781 ( 0)
+    bare, tail                         1  0.829    0.830 ( 5)   0.834 ( 3)   0.900 ( 0)   0.898 ( 0)   0.892 ( 0)
+    bare, tail                         2  0.879    0.883 ( 1)   0.884 ( 5)   0.933 ( 0)   0.932 ( 0)   0.925 ( 0)
+    bare, tail                         4  0.934    0.937 ( 4)   0.934 (10)   0.963 ( 1)   0.963 ( 2)   0.958 ( 2)
+    bare, tail, skip                   0  0.649    0.649 ( 0)   0.641 (20)   0.709 ( 0)   0.709 ( 0)   0.741 ( 0)
+    bare, tail, skip                   1  0.796    0.797 ( 9)   0.794 (12)   0.842 ( 1)   0.840 ( 0)   0.859 ( 0)
+    bare, tail, skip                   2  0.849    0.855 ( 0)   0.851 ( 7)   0.887 ( 1)   0.884 ( 0)   0.899 ( 2)
+    bare, tail, skip                   4  0.917    0.916 (10)   0.910 (18)   0.931 ( 1)   0.928 ( 3)   0.939 ( 2)
+    slack, tail                        0  0.806    0.806 ( 0)   0.811 ( 3)   0.888 ( 0)   0.885 ( 0)   0.869 ( 0)
+    slack, tail                        1  0.878    0.880 ( 3)   0.886 ( 1)   0.937 ( 1)   0.936 ( 1)   0.925 ( 0)
+    slack, tail                        2  0.912    0.916 ( 1)   0.921 ( 0)   0.955 ( 1)   0.955 ( 2)   0.947 ( 2)
+    slack, tail                        4  0.944    0.949 ( 1)   0.951 ( 1)   0.974 ( 1)   0.975 ( 2)   0.969 ( 0)
+    slack, tail, skip                  0  0.754    0.754 ( 0)   0.745 (19)   0.832 ( 0)   0.827 ( 0)   0.804 ( 1)
+    slack, tail, skip                  1  0.834    0.837 ( 4)   0.831 (15)   0.895 ( 0)   0.892 ( 0)   0.875 ( 2)
+    slack, tail, skip                  2  0.875    0.880 ( 3)   0.876 ( 7)   0.922 ( 0)   0.920 ( 0)   0.907 ( 2)
+    slack, tail, skip                  4  0.925    0.926 ( 3)   0.925 ( 8)   0.952 ( 1)   0.951 ( 1)   0.940 ( 3)
+    slack, skip, + inside              0  0.767    0.767 ( 0)   0.760 (18)   0.841 ( 0)   0.837 ( 0)   0.814 ( 1)
+    slack, skip, + inside              1  0.843    0.847 ( 2)   0.843 ( 9)   0.900 ( 0)   0.898 ( 0)   0.881 ( 2)
+    slack, skip, + inside              2  0.882    0.887 ( 1)   0.884 ( 8)   0.925 ( 0)   0.925 ( 0)   0.910 ( 2)
+    slack, skip, + inside              4  0.931    0.933 ( 3)   0.932 ( 9)   0.954 ( 1)   0.954 ( 1)   0.941 ( 3)
+    everything, stem by sign too       0  0.785    0.785 ( 0)   0.777 (20)   0.789 ( 9)   0.790 (11)   0.757 (17)
+    everything, stem by sign too       1  0.858    0.859 ( 5)   0.859 ( 7)   0.861 ( 8)   0.863 (12)   0.835 (18)
+    everything, stem by sign too       2  0.894    0.896 ( 6)   0.896 ( 6)   0.896 ( 9)   0.896 (13)   0.874 (17)
+    everything, stem by sign too       4  0.937    0.939 ( 2)   0.938 ( 6)   0.933 (15)   0.932 (14)   0.916 (18)
+
+  hand 2, paragraph
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.453    0.453 ( 0)   0.448 (18)   0.536 ( 0)   0.533 ( 0)   0.534 ( 0)
+    bare, tail                         1  0.754    0.752 (15)   0.756 ( 7)   0.829 ( 0)   0.829 ( 0)   0.818 ( 0)
+    bare, tail                         2  0.835    0.839 ( 1)   0.839 ( 2)   0.898 ( 0)   0.897 ( 0)   0.886 ( 0)
+    bare, tail                         4  0.919    0.918 (11)   0.916 (13)   0.951 ( 1)   0.951 ( 2)   0.944 ( 3)
+    bare, tail, skip                   0  0.446    0.446 ( 0)   0.439 (19)   0.483 ( 1)   0.486 ( 1)   0.495 ( 2)
+    bare, tail, skip                   1  0.719    0.715 (16)   0.712 (18)   0.762 ( 1)   0.761 ( 1)   0.776 ( 2)
+    bare, tail, skip                   2  0.807    0.807 (12)   0.802 (18)   0.841 ( 1)   0.839 ( 1)   0.853 ( 2)
+    bare, tail, skip                   4  0.899    0.896 (16)   0.889 (20)   0.912 ( 2)   0.910 ( 4)   0.921 ( 2)
+    slack, tail                        0  0.605    0.605 ( 0)   0.603 (14)   0.701 ( 0)   0.697 ( 0)   0.667 ( 0)
+    slack, tail                        1  0.815    0.820 ( 0)   0.824 ( 0)   0.886 ( 1)   0.886 ( 0)   0.865 ( 2)
+    slack, tail                        2  0.879    0.884 ( 0)   0.887 ( 1)   0.931 ( 1)   0.932 ( 1)   0.918 ( 2)
+    slack, tail                        4  0.935    0.936 ( 5)   0.938 ( 3)   0.966 ( 1)   0.967 ( 2)   0.960 ( 0)
+    slack, tail, skip                  0  0.563    0.563 ( 0)   0.557 (18)   0.649 ( 0)   0.643 ( 0)   0.601 ( 1)
+    slack, tail, skip                  1  0.772    0.774 ( 3)   0.769 (18)   0.830 ( 0)   0.830 ( 0)   0.803 ( 3)
+    slack, tail, skip                  2  0.842    0.843 ( 7)   0.839 (17)   0.888 ( 1)   0.887 ( 0)   0.868 ( 3)
+    slack, tail, skip                  4  0.912    0.912 ( 9)   0.909 (15)   0.940 ( 3)   0.938 ( 2)   0.925 ( 4)
+    slack, skip, + inside              0  0.581    0.581 ( 0)   0.573 (19)   0.666 ( 0)   0.660 ( 0)   0.618 ( 1)
+    slack, skip, + inside              1  0.783    0.786 ( 4)   0.783 (10)   0.838 ( 0)   0.839 ( 0)   0.812 ( 3)
+    slack, skip, + inside              2  0.850    0.853 ( 5)   0.850 (10)   0.893 ( 1)   0.894 ( 0)   0.873 ( 3)
+    slack, skip, + inside              4  0.918    0.919 ( 9)   0.916 (14)   0.943 ( 2)   0.942 ( 1)   0.927 ( 4)
+    everything, stem by sign too       0  0.615    0.615 ( 0)   0.608 (19)   0.621 (10)   0.623 ( 8)   0.580 (18)
+    everything, stem by sign too       1  0.806    0.806 (12)   0.803 (14)   0.804 (11)   0.802 (13)   0.767 (20)
+    everything, stem by sign too       2  0.864    0.864 ( 6)   0.862 (13)   0.862 (11)   0.859 (14)   0.832 (20)
+    everything, stem by sign too       4  0.924    0.924 (11)   0.923 (14)   0.917 (15)   0.916 (14)   0.899 (19)
+
+  hand 3, line
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.681    0.681 ( 0)   0.671 (20)   0.731 ( 2)   0.732 ( 1)   0.729 ( 2)
+    bare, tail                         1  0.837    0.837 ( 8)   0.838 ( 7)   0.882 ( 0)   0.880 ( 1)   0.870 ( 2)
+    bare, tail                         2  0.887    0.889 ( 4)   0.889 ( 4)   0.924 ( 1)   0.925 ( 0)   0.912 ( 2)
+    bare, tail                         4  0.941    0.939 (13)   0.937 (13)   0.961 ( 3)   0.961 ( 1)   0.951 ( 4)
+    bare, tail, skip                   0  0.632    0.632 ( 0)   0.627 (16)   0.686 ( 1)   0.687 ( 0)   0.700 ( 2)
+    bare, tail, skip                   1  0.801    0.797 (16)   0.795 (16)   0.841 ( 2)   0.840 ( 1)   0.846 ( 2)
+    bare, tail, skip                   2  0.853    0.854 ( 9)   0.852 ( 9)   0.891 ( 1)   0.892 ( 0)   0.894 ( 3)
+    bare, tail, skip                   4  0.913    0.913 ( 8)   0.912 (14)   0.936 ( 1)   0.937 ( 0)   0.939 ( 4)
+    slack, tail                        0  0.804    0.804 ( 0)   0.809 ( 3)   0.867 ( 0)   0.863 ( 0)   0.850 ( 3)
+    slack, tail                        1  0.885    0.890 ( 1)   0.893 ( 1)   0.933 ( 1)   0.933 ( 0)   0.923 ( 2)
+    slack, tail                        2  0.924    0.924 ( 9)   0.924 (10)   0.956 ( 2)   0.956 ( 2)   0.950 ( 2)
+    slack, tail                        4  0.956    0.956 (12)   0.957 (11)   0.976 ( 2)   0.976 ( 2)   0.972 ( 2)
+    slack, tail, skip                  0  0.751    0.751 ( 0)   0.751 (10)   0.824 ( 0)   0.822 ( 0)   0.802 ( 2)
+    slack, tail, skip                  1  0.843    0.844 ( 6)   0.843 ( 8)   0.900 ( 0)   0.901 ( 0)   0.887 ( 2)
+    slack, tail, skip                  2  0.889    0.886 (18)   0.883 (17)   0.929 ( 0)   0.930 ( 0)   0.921 ( 2)
+    slack, tail, skip                  4  0.927    0.929 ( 4)   0.929 ( 3)   0.958 ( 0)   0.959 ( 0)   0.953 ( 2)
+    slack, skip, + inside              0  0.774    0.774 ( 0)   0.769 (16)   0.837 ( 0)   0.835 ( 0)   0.816 ( 2)
+    slack, skip, + inside              1  0.856    0.856 ( 9)   0.854 (11)   0.906 ( 0)   0.907 ( 0)   0.895 ( 2)
+    slack, skip, + inside              2  0.898    0.895 (19)   0.891 (19)   0.932 ( 0)   0.933 ( 0)   0.926 ( 2)
+    slack, skip, + inside              4  0.932    0.935 ( 1)   0.936 ( 2)   0.960 ( 0)   0.961 ( 0)   0.956 ( 2)
+    everything, stem by sign too       0  0.796    0.796 ( 0)   0.791 (17)   0.793 (13)   0.793 (13)   0.765 (18)
+    everything, stem by sign too       1  0.871    0.868 (18)   0.866 (18)   0.870 (12)   0.870 (11)   0.853 (17)
+    everything, stem by sign too       2  0.904    0.902 (15)   0.900 (17)   0.903 ( 9)   0.903 (12)   0.893 (14)
+    everything, stem by sign too       4  0.934    0.938 ( 0)   0.940 ( 1)   0.939 ( 5)   0.938 ( 7)   0.933 (10)
+
+  hand 3, paragraph
+    level                           step  share          order          page       matched          slip          ring
+    bare, tail                         0  0.492    0.492 ( 0)   0.479 (19)   0.538 ( 3)   0.541 ( 2)   0.542 ( 2)
+    bare, tail                         1  0.772    0.772 ( 9)   0.773 ( 7)   0.826 ( 0)   0.824 ( 0)   0.814 ( 2)
+    bare, tail                         2  0.851    0.853 ( 6)   0.855 ( 6)   0.898 ( 0)   0.900 ( 0)   0.885 ( 2)
+    bare, tail                         4  0.927    0.924 (15)   0.925 (15)   0.953 ( 2)   0.954 ( 1)   0.943 ( 4)
+    bare, tail, skip                   0  0.461    0.461 ( 0)   0.444 (20)   0.503 ( 2)   0.505 ( 2)   0.517 ( 2)
+    bare, tail, skip                   1  0.734    0.732 (14)   0.727 (20)   0.778 ( 2)   0.780 ( 2)   0.786 ( 2)
+    bare, tail, skip                   2  0.810    0.812 ( 5)   0.814 ( 3)   0.861 ( 0)   0.860 ( 0)   0.863 ( 2)
+    bare, tail, skip                   4  0.900    0.896 (16)   0.896 (17)   0.925 ( 1)   0.927 ( 1)   0.929 ( 4)
+    slack, tail                        0  0.654    0.654 ( 0)   0.648 (16)   0.726 ( 0)   0.721 ( 0)   0.703 ( 3)
+    slack, tail                        1  0.834    0.839 ( 0)   0.843 ( 0)   0.897 ( 1)   0.896 ( 0)   0.885 ( 1)
+    slack, tail                        2  0.897    0.898 ( 9)   0.899 ( 6)   0.939 ( 2)   0.940 ( 1)   0.933 ( 2)
+    slack, tail                        4  0.949    0.946 (16)   0.948 (12)   0.971 ( 2)   0.971 ( 2)   0.967 ( 2)
+    slack, tail, skip                  0  0.609    0.609 ( 0)   0.598 (20)   0.681 ( 0)   0.676 ( 0)   0.653 ( 3)
+    slack, tail, skip                  1  0.790    0.790 (11)   0.790 ( 9)   0.855 ( 0)   0.856 ( 0)   0.842 ( 2)
+    slack, tail, skip                  2  0.858    0.854 (17)   0.854 (14)   0.907 ( 0)   0.909 ( 0)   0.898 ( 2)
+    slack, tail, skip                  4  0.917    0.916 (11)   0.917 ( 8)   0.949 ( 0)   0.952 ( 0)   0.945 ( 2)
+    slack, skip, + inside              0  0.643    0.643 ( 0)   0.623 (20)   0.701 ( 1)   0.697 ( 1)   0.675 ( 3)
+    slack, skip, + inside              1  0.808    0.806 (16)   0.804 (16)   0.863 ( 0)   0.864 ( 0)   0.852 ( 2)
+    slack, skip, + inside              2  0.873    0.866 (20)   0.864 (19)   0.911 ( 0)   0.913 ( 0)   0.904 ( 2)
+    slack, skip, + inside              4  0.924    0.924 ( 7)   0.925 ( 9)   0.952 ( 0)   0.954 ( 0)   0.949 ( 2)
+    everything, stem by sign too       0  0.663    0.663 ( 0)   0.651 (20)   0.660 (12)   0.659 (13)   0.622 (18)
+    everything, stem by sign too       1  0.822    0.821 (14)   0.817 (17)   0.823 ( 9)   0.824 ( 9)   0.801 (16)
+    everything, stem by sign too       2  0.874    0.874 (11)   0.872 (14)   0.878 ( 8)   0.878 ( 6)   0.864 (13)
+    everything, stem by sign too       4  0.924    0.927 ( 1)   0.929 ( 2)   0.929 ( 5)   0.928 ( 7)   0.922 (11)
+
+== 3. does a reader who knows the rule get the turn back from the word?
+    fixed: q-words with a fixed turn, of them with one turn only; any: words with a turn by any stem,
+    with one turn, with one pair of turn and letter (the sign of the row on the spoke)
+  tutorial  bare, tail                     fixed   23, one turn    7 (inner matched   22.9,   5.8) | any   152, one turn   16, one turn and letter   16 (inner matched   151.2,   16.8,   16.5)
+  tutorial  bare, tail, skip               fixed   25, one turn    7 (inner matched   24.9,   5.8) | any   167, one turn   20, one turn and letter   20 (inner matched   166.2,   20.8,   20.5)
+  tutorial  slack, tail                    fixed   33, one turn    0 (inner matched   33.0,   0.0) | any   162, one turn    3, one turn and letter    3 (inner matched   162.0,    4.6,    4.6)
+  tutorial  slack, tail, skip              fixed   36, one turn    0 (inner matched   36.0,   0.0) | any   178, one turn    7, one turn and letter    7 (inner matched   178.0,    8.6,    8.6)
+  tutorial  slack, skip, + inside          fixed   41, one turn    0 (inner matched   41.0,   0.1) | any   186, one turn    7, one turn and letter    7 (inner matched   186.0,    8.7,    8.7)
+  tutorial  everything, stem by sign too   fixed   41, one turn    0 (inner matched   41.0,   0.0) | any   210, one turn    0, one turn and letter    0 (inner matched   210.0,    0.1,    0.1)
+  hand 2    bare, tail                     fixed  381, one turn   88 (inner matched  381.4,  61.1) | any  1657, one turn  135, one turn and letter  134 (inner matched  1659.9,  117.6,  112.4)
+  hand 2    bare, tail, skip               fixed  528, one turn  121 (inner matched  528.4,  95.7) | any  1953, one turn  215, one turn and letter  215 (inner matched  1957.0,  198.8,  194.7)
+  hand 2    slack, tail                    fixed  385, one turn    0 (inner matched  385.0,   0.0) | any  1669, one turn    8, one turn and letter    8 (inner matched  1669.0,   12.1,   12.1)
+  hand 2    slack, tail, skip              fixed  635, one turn    0 (inner matched  635.0,   0.0) | any  2069, one turn   29, one turn and letter   29 (inner matched  2068.9,   32.6,   32.6)
+  hand 2    slack, skip, + inside          fixed  640, one turn    0 (inner matched  640.0,   0.0) | any  2082, one turn   28, one turn and letter   28 (inner matched  2082.0,   31.6,   31.6)
+  hand 2    everything, stem by sign too   fixed  640, one turn    0 (inner matched  640.0,   0.0) | any  2447, one turn    1, one turn and letter    1 (inner matched  2447.0,    0.9,    0.9)
+  hand 3    bare, tail                     fixed  287, one turn   99 (inner matched  282.6,  76.0) | any  1648, one turn  160, one turn and letter  155 (inner matched  1640.8,  155.7,  147.6)
+  hand 3    bare, tail, skip               fixed  402, one turn  118 (inner matched  397.6,  98.0) | any  1912, one turn  225, one turn and letter  225 (inner matched  1907.3,  226.6,  223.5)
+  hand 3    slack, tail                    fixed  288, one turn    0 (inner matched  288.0,   0.6) | any  1655, one turn   16, one turn and letter   16 (inner matched  1654.9,   17.6,   17.6)
+  hand 3    slack, tail, skip              fixed  444, one turn    3 (inner matched  444.0,   2.2) | any  1965, one turn   46, one turn and letter   46 (inner matched  1964.9,   45.8,   45.8)
+  hand 3    slack, skip, + inside          fixed  465, one turn    3 (inner matched  465.0,   2.1) | any  2018, one turn   45, one turn and letter   45 (inner matched  2018.0,   45.1,   45.1)
+  hand 3    everything, stem by sign too   fixed  465, one turn    0 (inner matched  465.0,   0.0) | any  2489, one turn    0, one turn and letter    0 (inner matched  2489.0,    0.2,    0.1)
+
+== 5. a count for the hypothesis of the break (no null): the end of a word after its stem as the signs
+    `e e o d y` of oteeody with some left out and the `y` kept (12 forms), or one sign of the
+    family of `a` (aiin ain al ar am air); words of hand 2 + hand 3 + tutorial that begin with the stem
+  stem    begun  masked eeody  family of a   both  share  the commonest other ends
+  qok      1362           612          472   1084   0.80  -ol 27 -chdy 14 -chedy 13 -eeey 11 -chey 10 -eed 10 -chy 10 -or 9 -eeo 9 -aly 8 -ed 7 -eor 6 -eol 6 -eo 5 -eed
+  qot       382           153          119    272   0.71  -ol 12 -chdy 8 -chedy 6 -chy 6 -or 4 -aly 3 -shdy 3 -es 2 -eed 2 -as 2 -chey 2 -echy 2 -ched 2 -cheo 2 -eo 1 -
+  ok        652           204          237    441   0.68  -eol 13 -ol 10 -chey 10 -chedy 7 -eeey 7 -ees 5 -eeo 5 -chdy 4 -or 4 -aly 4 -shey 4 -chy 3 -eedal 3 -eed 3 -eo
+  ot        628           230          206    436   0.69  -ol 14 -chedy 10 -or 7 -chdy 6 -chy 6 -chey 6 -eol 5 -aly 4 -alor 3 -aram 3 -shedy 3 -eal 3 -edar 3 -arain 2 -
+  ch       1440           551           47    598   0.42  -ckhy 49 -eol 44 -ol 42 -cthy 26 -eckhy 25 -eor 17 -ckhey 15 -edaiin 15 -eo 14 -ecthy 14 -ees 13 -edal 12 -eda
+  sh       1006           493           28    521   0.52  -eol 39 -ckhy 29 -ol 27 -eckhy 21 -eor 19 -eky 16 -cthy 16 -ecthy 12 -ed 11 -eo 10 -or 9 -o 9 -eeky 8 -ear 8 -
+  lk        195            62           75    137   0.70  -l 5 -eol 4 -eo 2 -chedy 2 -ol 2 -eed 2 -aiir 2 -shedy 2 -eeey 2 -arol 1 -amo 1 -lchey 1 -odol 1 -chey 1 -eor 
+  ol        394            36           22     58   0.15  -kain 22 -keey 19 -chedy 17 -kedy 14 -keedy 14 -or 14 -shedy 13 -chey 12 -ky 11 -shey 11 -kaiin 11 -keeey 7 -k
+  che       922           494           14    508   0.55  -ol 44 -ckhy 25 -or 17 -daiin 15 -o 14 -cthy 14 -es 13 -dal 12 -dar 12 -ky 11 -s 11 -eo 10 -eky 10 -os 7 -d 7 
+  she       745           460           16    476   0.64  -ol 39 -ckhy 21 -or 19 -ky 16 -cthy 12 -d 11 -o 10 -eky 8 -eol 7 -ety 7 -eo 5 -ty 5 -oky 4 -k 4 -daiin 3 -od 3
+  d         651            54          336    390   0.60  -ol 20 -shedy 16 -or 11 -aly 10 -chedy 10 -l 7 -cheol 6 -aiir 4 -ary 4 -sheol 3 -alshedy 3 -aldy 3 -sheey 3 -a
+  s        1291             5          126    131   0.10  -hedy 228 -hey 116 -heey 56 -heedy 43 -heol 39 -hckhy 29 -hol 27 -ol 24 -heckhy 21 -heor 19 -heky 16 -hcthy 16
+  l         600            15           14     29   0.05  -chedy 69 -kaiin 34 -chey 26 -ol 25 -shedy 22 -kar 17 -keedy 16 -kedy 15 -kain 15 -keey 15 -or 14 -chdy 11 -sh
+

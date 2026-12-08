@@ -1,0 +1,226 @@
+==== level `slack, tail, skip`, a step of at most 2 places between two words
+
+f66r.50: 9 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  pdaiin       -                        7,8,9,36,37,38,39,48,49,50,51,52           48        p<pchchy + tail.with<daiin r3 @36 d q3 slid
+  oteedy       -                        0,1,16,17,18,23,24,25,26,27,28,30,.. (34)   48    +0  o<oty + tail.with o-<oteeody r4 @36 d q3 slid
+  opchedy      -                        -                                          48    +0  -
+  chap         -                        -                                          48    +0  -
+  chefchy      -                        -                                          48    +0  -
+  shddy        -                        -                                          48    +0  -
+  ypches       -                        -                                          48    +0  -
+  cholpchd     -                        -                                          48    +0  -
+  okedals      -                        -                                          48    +0  -
+
+f66r.51: 9 words, 5 with a turn, 3 on the path
+  word         fixed turns              any turns                                path  step  written as
+  sair         -                        -                                          14        -
+  shekey       -                        -                                          14    +0  -
+  qokeedar     -                        -                                          14    +0  -
+  okal         -                        13,14,22,23,24,25,26,27,33,34,35,36        14    +0  ok<okees + tail.row<otal r3 @8 f q1
+  okedy        -                        16                                         16    +2  ok<okees + tail.with o-<oteeody r4 @8 f q1
+  qokeedy      64,65                    64,65                                      16    +0  -
+  qokal        1,2,3,12,13,61,62        1,2,3,12,13,61,62                          16    +0  -
+  okedy        -                        16                                         16    +0  ok<okees + tail.with o-<oteeody r4 @8 f q1
+  qokshd       -                        -                                          16    +0  -
+
+f66r.52: 9 words, 0 with a turn, 0 on the path
+  word         fixed turns              any turns                                path  step  written as
+  ykshedy      -                        -                                           0        -
+  chady        -                        -                                           0    +0  -
+  cthdy        -                        -                                           0    +0  -
+  qokees       -                        -                                           0    +0  -
+  cheeo        -                        -                                           0    +0  -
+  okchody      -                        -                                           0    +0  -
+  chekeey      -                        -                                           0    +0  -
+  chedy        -                        -                                           0    +0  -
+  chckhy       -                        -                                           0    +0  -
+
+f66r.53: 10 words, 3 with a turn, 3 on the path
+  word         fixed turns              any turns                                path  step  written as
+  shdy         -                        0,1,2,3,4,5,6,7,8,9,28,29,.. (13)           0        sh<shkeal + tail.row<oteeody r4 @60 @169;v q4
+  qotedy       -                        -                                          66    -2  -
+  chdy         -                        -                                          64    -2  -
+  chedy        -                        -                                          62    -2  -
+  qotedal      -                        -                                          60    -2  -
+  chcpheor     -                        -                                          58    -2  -
+  ykady        -                        -                                          56    -2  -
+  dar          -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (64)          54    -2  d<daiir + tail.row<teodar r4 @29 @170; q2
+  qotey        50,51,52                 50,51,52                                   52    -2  qo<qokar + tail.row<otey r3 @54 r q4 slid
+  kolar        -                        -                                          52    +0  -
+
+f66r.54: 8 words, 7 with a turn, 4 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokeeody     64,65                    64,65                                      64        qok<qokar + tail.without<oteeody r4 @54 r q4
+  qokeody      63,64,65                 63,64,65                                   64    +0  qok<qokar + tail.with<oteeody r4 @54 r q4 slid
+  qokeody      63,64,65                 63,64,65                                   64    +0  qok<qokar + tail.with<oteeody r4 @54 r q4 slid
+  qokar        3,4,8,9,26,27,31,32,59,60 3,4,8,9,26,27,31,32,59,60                  64    +0  -
+  sheky        -                        4,5,6,7,8,10,11,12,32,33,34                64    +0  -
+  qokeeody     64,65                    64,65                                      64    +0  qok<qokar + tail.without<oteeody r4 @54 r q4
+  okedy        -                        16                                         64    +0  -
+  kodary       -                        -                                          64    +0  -
+
+f66r.55: 8 words, 2 with a turn, 1 on the path
+  word         fixed turns              any turns                                path  step  written as
+  ykeeody      -                        -                                           7        -
+  choekeey     -                        -                                           7    +0  -
+  okeody       -                        16                                          7    +0  -
+  chekeody     -                        -                                           7    +0  -
+  qokeey       -                        -                                           7    +0  -
+  dyky         -                        7,8,9                                       7    +0  dy<dydas + tail.with<sheky r4 @63 @170; q4 slid
+  chctho       -                        -                                           7    +0  -
+  rotaiin      -                        -                                           7    +0  -
+
+f57r.3: 8 words, 4 with a turn, 3 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokeeody     64,65                    64,65                                      64        qok<qokar + tail.without<oteeody r4 @54 r q4
+  cheooky      -                        -                                          64    +0  -
+  qokeody      63,64,65                 63,64,65                                   64    +0  qok<qokar + tail.with<oteeody r4 @54 r q4 slid
+  sheey        -                        61,62,63,64                                64    +0  she<sher + tail.row<otey r3 @66 e q4
+  okeody       -                        16                                         64    +0  -
+  cheody       -                        -                                          64    +0  -
+  cheeody      -                        -                                          64    +0  -
+  cheekeody    -                        -                                          64    +0  -
+
+f57r.4: 9 words, 2 with a turn, 1 on the path
+  word         fixed turns              any turns                                path  step  written as
+  dchos        -                        -                                          16        -
+  cheocthy     -                        -                                          16    +0  -
+  cheody       -                        -                                          16    +0  -
+  qoteeody     63,64,65                 63,64,65                                   16    +0  -
+  octhody      -                        -                                          16    +0  -
+  okeeody      -                        16,17                                      16    +0  ok<okees + tail.without<oteeody r4 @8 f q1 slid
+  chteody      -                        -                                          16    +0  -
+  cheody       -                        -                                          16    +0  -
+  s            -                        -                                          16    +0  -
+
+f57r.5: 3 words, 1 with a turn, 1 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokcho       -                        -                                           0        -
+  daiin        -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (65)           0    +0  d<daiir + tail.with<chedaiin r3 @29 @170; q2 slid
+  cheeodam     -                        -                                           0    +0  -
+
+f57r.6: 9 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  tcheodal     -                        -                                          13        -
+  okam         -                        -                                          13    +0  -
+  chckhey      -                        -                                          13    +0  -
+  okchdy       -                        -                                          13    +0  -
+  doctho       -                        -                                          13    +0  -
+  opchey       -                        -                                          13    +0  -
+  dy           -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (68)          13    +0  d<daiir + tail.row<y r4 @29 @170; q2
+  kedaiin      -                        13,14,15                                   13    +0  k<karody + tail.without<chedaiin r3 @43 @169;v q3 slid
+  oforam       -                        -                                          13    +0  -
+==== level `everything, stem by sign too`, a step of at most 2 places between two words
+
+f66r.50: 9 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  pdaiin       -                        7,8,9,35,36,37,38,39,47,48,49,50,.. (14)   37        p<pchchy + whole<daiin r3 @37 r q3
+  oteedy       -                        0,1,13,14,15,16,17,18,20,21,22,23,.. (52)   37    +0  o<otey + head.with o-<oteeody r4 @30 @171; q2 slid
+  opchedy      -                        -                                          37    +0  -
+  chap         -                        -                                          37    +0  -
+  chefchy      -                        -                                          37    +0  -
+  shddy        -                        -                                          37    +0  -
+  ypches       -                        -                                          37    +0  -
+  cholpchd     -                        -                                          37    +0  -
+  okedals      -                        -                                          37    +0  -
+
+f66r.51: 9 words, 5 with a turn, 5 on the path
+  word         fixed turns              any turns                                path  step  written as
+  sair         -                        -                                          64        -
+  shekey       -                        -                                          64    +0  -
+  qokeedar     -                        -                                          64    +0  -
+  okal         -                        1,2,3,4,5,6,7,8,9,12,13,14,.. (52)         64    +0  ok<okal + tail.row<otal r3 @57 k q4
+  okedy        -                        14,15,16,17,18,21,22,23,24,25,26,58,.. (19)   64    +0  ok<okal + tail.with o-<oteeody r4 @55 v q4 slid
+  qokeedy      63,64,65                 63,64,65                                   64    +0  qok<qokar + tail.without o-<oteeody r4 @53 d q4
+  qokal        0,1,2,3,11,12,13,60,61,62 0,1,2,3,11,12,13,17,18,30,31,33,.. (26)    62    -2  qok<qokar + tail.row<otal r3 @54 r q4 slid
+  okedy        -                        14,15,16,17,18,21,22,23,24,25,26,58,.. (19)   61    -1  ok<okeey + tail.row o-<oteeody r4 @48 y q3 slid
+  qokshd       -                        -                                          61    +0  -
+
+f66r.52: 9 words, 0 with a turn, 0 on the path
+  word         fixed turns              any turns                                path  step  written as
+  ykshedy      -                        -                                           0        -
+  chady        -                        -                                           0    +0  -
+  cthdy        -                        -                                           0    +0  -
+  qokees       -                        -                                           0    +0  -
+  cheeo        -                        -                                           0    +0  -
+  okchody      -                        -                                           0    +0  -
+  chekeey      -                        -                                           0    +0  -
+  chedy        -                        -                                           0    +0  -
+  chckhy       -                        -                                           0    +0  -
+
+f66r.53: 10 words, 3 with a turn, 3 on the path
+  word         fixed turns              any turns                                path  step  written as
+  shdy         -                        0,1,2,3,4,5,6,7,8,9,28,29,.. (13)           0        sh<shkeal + tail.row<oteeody r4 @60 @169;v q4
+  qotedy       -                        -                                          66    -2  -
+  chdy         -                        -                                          64    -2  -
+  chedy        -                        -                                          62    -2  -
+  qotedal      -                        -                                          60    -2  -
+  chcpheor     -                        -                                          58    -2  -
+  ykady        -                        -                                          56    -2  -
+  dar          -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (67)          54    -2  d<daiir + tail.row<teodar r4 @29 @170; q2
+  qotey        48,49,50,51,52           48,49,50,51,52                             52    -2  qo<qokar + tail.row<otey r3 @54 r q4 slid
+  kolar        -                        -                                          52    +0  -
+
+f66r.54: 8 words, 7 with a turn, 6 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokeeody     63,64,65                 63,64,65                                   63        qok<qokar + tail.without<oteeody r4 @52 l q4 slid
+  qokeody      62,63,64,65              62,63,64,65                                63    +0  qok<qokar + tail.with<oteeody r4 @53 d q4
+  qokeody      62,63,64,65              62,63,64,65                                62    -1  qok<qokar + tail.with<oteeody r4 @52 l q4 slid
+  qokar        2,3,4,6,7,8,9,24,25,26,27,28,.. (19) 2,3,4,6,7,8,9,24,25,26,27,28,.. (23)       60    -2  qok<qokar + tail.without o-<daro r3 @54 r q4 slid
+  sheky        -                        4,5,6,7,8,9,10,11,12,32,33,34              62    +2  -
+  qokeeody     63,64,65                 63,64,65                                   64    +2  qok<qokar + tail.without<oteeody r4 @53 d q4
+  okedy        -                        14,15,16,17,18,21,22,23,24,25,26,58,.. (19)   64    +0  ok<okal + tail.with o-<oteeody r4 @55 v q4 slid
+  kodary       -                        -                                          64    +0  -
+
+f66r.55: 8 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  ykeeody      -                        -                                          14        -
+  choekeey     -                        -                                          14    +0  -
+  okeody       -                        14,15,16,17,18,22,23,24,25,26,58,59,.. (18)   14    +0  oke<okees + tail.with<oteeody r4 @7 m q1 slid
+  chekeody     -                        -                                          13    -1  -
+  qokeey       -                        -                                          11    -2  -
+  dyky         -                        6,7,8,9                                     9    -2  dy<dydas + tail.row<sheky r4 @63 @170; q4 slid
+  chctho       -                        -                                           9    +0  -
+  rotaiin      -                        -                                           9    +0  -
+
+f57r.3: 8 words, 4 with a turn, 4 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokeeody     63,64,65                 63,64,65                                   64        qok<qokar + tail.without<oteeody r4 @53 d q4
+  cheooky      -                        -                                          64    +0  -
+  qokeody      62,63,64,65              62,63,64,65                                64    +0  qok<qokar + tail.row<oteeody r4 @53 d q4
+  sheey        -                        60,61,62,63,64                             64    +0  she<sher + tail.row<otey r3 @66 e q4
+  okeody       -                        14,15,16,17,18,22,23,24,25,26,58,59,.. (18)   64    +0  ok<okal + tail.with<oteeody r4 @55 v q4 slid
+  cheody       -                        -                                          64    +0  -
+  cheeody      -                        -                                          64    +0  -
+  cheekeody    -                        -                                          64    +0  -
+
+f57r.4: 9 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  dchos        -                        -                                          61        -
+  cheocthy     -                        -                                          61    +0  -
+  cheody       -                        -                                          61    +0  -
+  qoteeody     61,62,63,64,65           61,62,63,64,65                             61    +0  q<qokar + whole<oteeody r4 @52 l q4
+  octhody      -                        -                                          61    +0  -
+  okeeody      -                        14,15,16,17,18,22,23,24,25,59,60,61,.. (15)   61    +0  ok<okeey + tail.row<oteeody r4 @48 y q3 slid
+  chteody      -                        -                                          61    +0  -
+  cheody       -                        -                                          61    +0  -
+  s            -                        -                                          61    +0  -
+
+f57r.5: 3 words, 2 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  qokcho       6,7,8,9                  6,7,8,9                                     6        qok<qokar + inside<tchor r3 @52 l q4 slid
+  daiin        -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (68)           6    +0  d<dkals + tail.row<chedaiin r3 @34 o q3
+  cheeodam     -                        -                                           6    +0  -
+
+f57r.6: 9 words, 4 with a turn, 2 on the path
+  word         fixed turns              any turns                                path  step  written as
+  tcheodal     -                        -                                          13        -
+  okam         -                        49,50,51,52,53,54                          13    +0  -
+  chckhey      -                        -                                          13    +0  -
+  okchdy       -                        -                                          13    +0  -
+  doctho       -                        -                                          13    +0  -
+  opchey       -                        34,35,36                                   13    +0  -
+  dy           -                        0,1,2,3,4,5,6,7,8,9,10,11,.. (68)          13    +0  d<daiir + tail.row<y r4 @29 @170; q2
+  kedaiin      -                        13,14,15                                   13    +0  k<karody + tail.without<chedaiin r3 @43 @169;v q3 slid
+  oforam       -                        -                                          13    +0  -
