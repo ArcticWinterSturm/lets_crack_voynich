@@ -55,6 +55,10 @@ SLACK = 0.5
 FEW = 3
 FREE = -1
 STEPS = (0, 1, 2, 4, FREE)
+MOVES = "moves"
+STANDS = "stands"
+BREAKS = "breaks"
+UNWRITTEN = (MOVES, STANDS, BREAKS)
 STEM_KINDS = ("head.row", "head.with", "head.without")
 INSIDE = "inside"
 KINDS = ("tail.row", "tail.with", "tail.without", "head.row", "head.with", "head.without", two_discs.WHOLE, INSIDE)
@@ -406,10 +410,18 @@ def sequences(fixed: np.ndarray, frame: Frame, order: np.ndarray | None = None) 
     return out
 
 
-def paths(turns: np.ndarray, frame: Frame, order: np.ndarray | None = None) -> np.ndarray:
+def paths(turns: np.ndarray, frame: Frame, order: np.ndarray | None = None, unwritten: str = MOVES) -> np.ndarray:
     """
     [unit][level][context][step of STEPS] the words on the best path (module, Path). `turns` is [level][word][turn].
+    `unwritten` says what the disc does at a word no turn writes: it "moves" like at any word, it "stands" (a step
+    is taken only at a word with a turn) or the path "breaks" there and goes on from any turn.
+
+    Raises:
+        ValueError: An unknown `unwritten`.
     """
+    if unwritten not in UNWRITTEN:
+        raise ValueError(f"at an unwritten word the disc does one of {UNWRITTEN}, not {unwritten!r}")
+
     if order is not None:
         turns = turns[:, order]
     padded_turns = np.concatenate([turns, np.zeros_like(turns[:, :1])], axis=1)
@@ -419,6 +431,7 @@ def paths(turns: np.ndarray, frame: Frame, order: np.ndarray | None = None) -> n
         state = np.zeros((len(STEPS), len(LEVELS), numbers.shape[0], two_discs.PLACES), dtype=np.int16)
         for position in range(numbers.shape[1]):
             here = padded_turns[:, numbers[:, position]]
+            blank = ~here.any(axis=-1, keepdims=True)
             for s, step in enumerate(STEPS):
                 if step == FREE:
                     reached = state[s].max(axis=-1, keepdims=True)
@@ -426,6 +439,10 @@ def paths(turns: np.ndarray, frame: Frame, order: np.ndarray | None = None) -> n
                     reached = state[s]
                 else:
                     reached = ndimage.maximum_filter1d(state[s], size=2 * step + 1, axis=-1, mode="wrap")
+                if unwritten == STANDS:
+                    reached = np.where(blank, state[s], reached)
+                elif unwritten == BREAKS:
+                    reached = np.where(blank, state[s].max(axis=-1, keepdims=True), reached)
                 state[s] = reached + here
         best = state.max(axis=-1)
         units = frame.group_units(context)

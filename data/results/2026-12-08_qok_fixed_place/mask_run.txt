@@ -1,0 +1,452 @@
+== 1. the share of the words whose end the mask over `e e o d y` writes, and the same mask elsewhere
+   tokens (types of ends); `last` = the last sign of the row always kept, `any` = at least one sign kept
+   the mask can write 12 ends (`last`) or 23 (`any`)
+
+  tutorial, every word: 507 words, 230 different ends
+    last mask 0.235 (10 of its 12 forms used), family of a 0.112, both 0.347
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.235, deeodal r3 [e o d a l] 0.079, chedaiin r3 [d a i i n] 0.061, daiin r3 [d a i i n] 0.061
+         (b) random rows: mean 0.017, highest 0.140, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.221, e o d e y 0.199, o e e d y 0.158
+    any  mask 0.268 (17 of its 23 forms used), family of a 0.112, both 0.381
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.268, deeodal r3 [e o d a l] 0.103, lkeeol r3 [k e e o l] 0.077, teodar r4 [e o d a r] 0.077
+         (b) random rows: mean 0.056, highest 0.187, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.245, e o d e y 0.223, e o d y e 0.207
+         (d) ends dealt among the words of a stem: the share is the same: True
+         forms and their words: -eody 32 -edy 23 -y 15 -eedy 11 -ody 8 -eey 8 -eo 8 -ey 8 -eeody 7 -dy 6 -eeod 3 -eeo 2 -eod 1 -o 1 -d 1 -eoy 1 -ed 1 -ee 0 -od 0 -e 0 -eed 0 -oy 0 -eeoy 0
+
+  tutorial, ch: 96 words, 65 different ends
+    last mask 0.271 (8 of its 12 forms used), family of a 0.000, both 0.271
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.271, teodar r4 [e o d a r] 0.052, lkeeol r3 [l k e e o] 0.042, okeeod r3 [o k e e o] 0.042
+         (b) random rows: mean 0.017, highest 0.146, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.260, e o d e y 0.240, o e e d y 0.177
+    any  mask 0.312 (11 of its 23 forms used), family of a 0.000, both 0.312
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.312, teodar r4 [e o d a r] 0.083, lkeeol r3 [k e e o l] 0.062, deeodal r3 [e o d a l] 0.052
+         (b) random rows: mean 0.035, highest 0.271, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.292, e o d y e 0.271, e o d e y 0.271
+
+  tutorial, sh: 74 words, 41 different ends
+    last mask 0.338 (7 of its 12 forms used), family of a 0.000, both 0.338
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.338, deeodal r3 [e o d a l] 0.108, lkeeol r3 [k e e o l] 0.108, teodar r4 [e o d a r] 0.095
+         (b) random rows: mean 0.019, highest 0.108, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.338, e o d e y 0.284, o e e d y 0.270
+    any  mask 0.405 (11 of its 23 forms used), family of a 0.000, both 0.405
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.405, deeodal r3 [e o d a l] 0.162, lkeeol r3 [k e e o l] 0.149, teodar r4 [e o d a r] 0.149
+         (b) random rows: mean 0.058, highest 0.243, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.392, e o d e y 0.338, e o d y e 0.324
+
+  tutorial, d: 70 words, 40 different ends
+    last mask 0.043 (1 of its 12 forms used), family of a 0.400, both 0.443
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.214, daiin r3 [d a i i n] 0.214, deeodal r3 [e o d a l] 0.100, otodal r4 [t o d a l] 0.100
+         (b) random rows: mean 0.037, highest 0.186, drawn above 112 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.043, o e d e y 0.043, o d e e y 0.043
+    any  mask 0.043 (1 of its 23 forms used), family of a 0.400, both 0.443
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.214, daiin r3 [d a i i n] 0.214, deeodal r3 [e o d a l] 0.100, otodal r4 [t o d a l] 0.100
+         (b) random rows: mean 0.175, highest 0.386, drawn above 8 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: y o e e d 0.043, y o e d e 0.043, y o d e e 0.043
+
+  tutorial, qok: 49 words, 25 different ends
+    last mask 0.592 (8 of its 12 forms used), family of a 0.061, both 0.653
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.592, ofchey r3 [o f ch e y] 0.184, deeodal r3 [e o d a l] 0.061, otodal r4 [t o d a l] 0.061
+         (b) random rows: mean 0.062, highest 0.408, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.531, e o d e y 0.490, o e e d y 0.327
+    any  mask 0.633 (9 of its 23 forms used), family of a 0.061, both 0.694
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.633, ofchey r3 [o f ch e y] 0.184, deeodal r3 [e o d a l] 0.102, teodar r4 [e o d a r] 0.082
+         (b) random rows: mean 0.166, highest 0.449, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.571, e o d e y 0.531, e o d y e 0.449
+
+  tutorial, ok: 24 words, 19 different ends
+    last mask 0.417 (5 of its 12 forms used), family of a 0.167, both 0.583
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.417, deeodal r3 [e o d a l] 0.083, ofchey r3 [o f ch e y] 0.083, otodal r4 [t o d a l] 0.083
+         (b) random rows: mean 0.033, highest 0.250, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.375, e o d e y 0.375, o e e d y 0.250
+    any  mask 0.417 (5 of its 23 forms used), family of a 0.167, both 0.583
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.417, deeodal r3 [e o d a l] 0.083, ofchey r3 [o f ch e y] 0.083, otodal r4 [t o d a l] 0.083
+         (b) random rows: mean 0.085, highest 0.292, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.375, e o d e y 0.375, e o d y e 0.333
+
+  tutorial, qot: 15 words, 14 different ends
+    last mask 0.467 (6 of its 12 forms used), family of a 0.133, both 0.600
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.467, deeodal r3 [e o d a l] 0.200, ofchey r3 [o f ch e y] 0.133, otodal r4 [t o d a l] 0.133
+         (b) random rows: mean 0.049, highest 0.333, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.400, e o d e y 0.400, o e e d y 0.333
+    any  mask 0.600 (8 of its 23 forms used), family of a 0.133, both 0.733
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.600, deeodal r3 [e o d a l] 0.267, lkeeol r3 [k e e o l] 0.133, ofchey r3 [o f ch e y] 0.133
+         (b) random rows: mean 0.133, highest 0.467, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.467, e o d y e 0.467, e o d e y 0.467
+
+  tutorial, ot: 16 words, 13 different ends
+    last mask 0.500 (5 of its 12 forms used), family of a 0.062, both 0.562
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.500, deeodal r3 [e o d a l] 0.125, lkeeol r3 [k e e o l] 0.125, ofchey r3 [o f ch e y] 0.062
+         (b) random rows: mean 0.028, highest 0.500, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.438, e o d e y 0.312, o e e d y 0.250
+    any  mask 0.562 (6 of its 23 forms used), family of a 0.062, both 0.625
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.562, deeodal r3 [e o d a l] 0.125, lkeeol r3 [k e e o l] 0.125, ofchey r3 [o f ch e y] 0.062
+         (b) random rows: mean 0.045, highest 0.562, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.438, e o d e y 0.312, o e e d y 0.250
+
+  tutorial, lk: 4 words, 4 different ends
+    last mask 0.250 (1 of its 12 forms used), family of a 0.000, both 0.250
+         (a) best row of five per item, of 11 items: deeodal r3 [e o d a l] 0.250, lkeeol r3 [l k e e o] 0.250, okeeod r3 [o k e e o] 0.250, oteeody r4 [o t e e o] 0.250
+         (b) random rows: mean 0.059, highest 0.500, drawn above 154 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: y e e d o 0.250, y e d e o 0.250, y d e e o 0.250
+    any  mask 0.500 (2 of its 23 forms used), family of a 0.000, both 0.500
+         (a) best row of five per item, of 11 items: deeodal r3 [e o d a l] 0.500, lkeeol r3 [k e e o l] 0.500, oteeody r4 [e e o d y] 0.500, okeeod r3 [o k e e o] 0.250
+         (b) random rows: mean 0.133, highest 0.750, drawn above 179 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.500, e e d y o 0.500, e e d o y 0.500
+
+  hand 2, every word: 4481 words, 594 different ends
+    last mask 0.277 (7 of its 12 forms used), family of a 0.205, both 0.482
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.277, deeodal r3 [e o d a l] 0.139, otodal r4 [t o d a l] 0.131, chedaiin r3 [d a i i n] 0.119
+         (b) random rows: mean 0.030, highest 0.276, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.277, e o e d y 0.277, e e d o y 0.276
+    any  mask 0.284 (15 of its 23 forms used), family of a 0.205, both 0.489
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.284, deeodal r3 [e o d a l] 0.145, otodal r4 [t o d a l] 0.133, chedaiin r3 [d a i i n] 0.121
+         (b) random rows: mean 0.093, highest 0.282, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.284, o e e d y 0.284, e e d y o 0.283
+         (d) ends dealt among the words of a stem: the share is the same: True
+         forms and their words: -edy 482 -eedy 254 -ey 177 -y 154 -eey 141 -dy 30 -ed 13 -eed 9 -o 5 -ee 2 -ody 2 -od 1 -eeo 1 -eo 1 -d 1 -eody 0 -eeody 0 -eeod 0 -e 0 -eod 0 -oy 0 -eeoy 0 -eoy 0
+
+  hand 2, ok: 202 words, 47 different ends
+    last mask 0.337 (5 of its 12 forms used), family of a 0.406, both 0.743
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.337, chedaiin r3 [d a i i n] 0.257, daiin r3 [d a i i n] 0.257, teodar r4 [e o d a r] 0.109
+         (b) random rows: mean 0.037, highest 0.342, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.337, e o e d y 0.337, e e d o y 0.337
+    any  mask 0.347 (6 of its 23 forms used), family of a 0.406, both 0.752
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.347, chedaiin r3 [d a i i n] 0.257, daiin r3 [d a i i n] 0.257, teodar r4 [e o d a r] 0.109
+         (b) random rows: mean 0.150, highest 0.495, drawn above 198 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.347, e o e d y 0.347, e e d y o 0.347
+
+  hand 2, qok: 706 words, 58 different ends
+    last mask 0.459 (6 of its 12 forms used), family of a 0.409, both 0.868
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.459, chedaiin r3 [d a i i n] 0.266, daiin r3 [d a i i n] 0.266, deeodal r3 [e o d a l] 0.118
+         (b) random rows: mean 0.066, highest 0.460, drawn above 198 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.459, e o e d y 0.459, e e d o y 0.459
+    any  mask 0.472 (9 of its 23 forms used), family of a 0.409, both 0.881
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.472, chedaiin r3 [d a i i n] 0.266, daiin r3 [d a i i n] 0.266, deeodal r3 [e o d a l] 0.123
+         (b) random rows: mean 0.195, highest 0.508, drawn above 197 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e e d y o 0.472, e e d o y 0.472, o e e d y 0.470
+
+  hand 2, sh: 504 words, 89 different ends
+    last mask 0.571 (7 of its 12 forms used), family of a 0.024, both 0.595
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.571, ofchey r3 [o f ch e y] 0.153, deeodal r3 [e o d a l] 0.075, lkeeol r3 [k e e o l] 0.063
+         (b) random rows: mean 0.083, highest 0.569, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.571, e o e d y 0.571, e e d o y 0.569
+    any  mask 0.585 (10 of its 23 forms used), family of a 0.024, both 0.609
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.585, ofchey r3 [o f ch e y] 0.153, deeodal r3 [e o d a l] 0.085, lkeeol r3 [k e e o l] 0.065
+         (b) random rows: mean 0.152, highest 0.583, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.585, e o e d y 0.585, e e d y o 0.583
+
+  hand 2, ch: 520 words, 123 different ends
+    last mask 0.475 (6 of its 12 forms used), family of a 0.019, both 0.494
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.475, ofchey r3 [o f ch e y] 0.117, deeodal r3 [e o d a l] 0.065, lkeeol r3 [k e e o l] 0.054
+         (b) random rows: mean 0.058, highest 0.587, drawn above 195 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.475, e o e d y 0.475, e e d o y 0.475
+    any  mask 0.485 (9 of its 23 forms used), family of a 0.019, both 0.504
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.485, ofchey r3 [o f ch e y] 0.117, deeodal r3 [e o d a l] 0.073, lkeeol r3 [k e e o l] 0.058
+         (b) random rows: mean 0.125, highest 0.598, drawn above 196 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.485, e e d y o 0.485, e e d o y 0.485
+
+  hand 2, qot: 171 words, 37 different ends
+    last mask 0.474 (5 of its 12 forms used), family of a 0.322, both 0.795
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.474, chedaiin r3 [d a i i n] 0.170, daiin r3 [d a i i n] 0.170, ofchey r3 [o f ch e y] 0.170
+         (b) random rows: mean 0.059, highest 0.474, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.474, e o e d y 0.474, e e d o y 0.474
+    any  mask 0.480 (6 of its 23 forms used), family of a 0.322, both 0.801
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.480, chedaiin r3 [d a i i n] 0.170, daiin r3 [d a i i n] 0.170, ofchey r3 [o f ch e y] 0.170
+         (b) random rows: mean 0.174, highest 0.480, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.480, e o e d y 0.480, e e d y o 0.480
+
+  hand 2, d: 344 words, 88 different ends
+    last mask 0.128 (4 of its 12 forms used), family of a 0.480, both 0.608
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.227, daiin r3 [d a i i n] 0.227, deeodal r3 [e o d a l] 0.172, otodal r4 [t o d a l] 0.172
+         (b) random rows: mean 0.062, highest 0.142, drawn above 189 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.128, e o e d y 0.128, e e d o y 0.128
+    any  mask 0.128 (4 of its 23 forms used), family of a 0.480, both 0.608
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.233, daiin r3 [d a i i n] 0.233, deeodal r3 [e o d a l] 0.177, otodal r4 [t o d a l] 0.177
+         (b) random rows: mean 0.234, highest 0.509, drawn above 41 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.128, e o e d y 0.128, e e d y o 0.128
+
+  hand 2, lk: 32 words, 15 different ends
+    last mask 0.344 (5 of its 12 forms used), family of a 0.438, both 0.781
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.344, chedaiin r3 [d a i i n] 0.312, daiin r3 [d a i i n] 0.312, ofchey r3 [o f ch e y] 0.156
+         (b) random rows: mean 0.057, highest 0.219, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.344, e o e d y 0.344, e e d o y 0.344
+    any  mask 0.344 (5 of its 23 forms used), family of a 0.438, both 0.781
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.344, chedaiin r3 [d a i i n] 0.312, daiin r3 [d a i i n] 0.312, ofchey r3 [o f ch e y] 0.156
+         (b) random rows: mean 0.238, highest 0.531, drawn above 169 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.344, e o e d y 0.344, e e d y o 0.344
+
+  hand 2, ot: 199 words, 46 different ends
+    last mask 0.432 (6 of its 12 forms used), family of a 0.302, both 0.734
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.432, ofchey r3 [o f ch e y] 0.161, chedaiin r3 [d a i i n] 0.131, daiin r3 [d a i i n] 0.131
+         (b) random rows: mean 0.064, highest 0.432, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.432, e o e d y 0.432, e e d o y 0.427
+    any  mask 0.437 (7 of its 23 forms used), family of a 0.302, both 0.739
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.437, ofchey r3 [o f ch e y] 0.161, chedaiin r3 [d a i i n] 0.131, daiin r3 [d a i i n] 0.131
+         (b) random rows: mean 0.177, highest 0.523, drawn above 198 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.437, e o e d y 0.437, e e d y o 0.432
+
+  hand 3, every word: 5589 words, 1053 different ends
+    last mask 0.214 (12 of its 12 forms used), family of a 0.235, both 0.449
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.214, chedaiin r3 [d a i i n] 0.133, daiin r3 [d a i i n] 0.133, deeodal r3 [e o d a l] 0.100
+         (b) random rows: mean 0.024, highest 0.207, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.209, o e e d y 0.202, e e d o y 0.199
+    any  mask 0.237 (23 of its 23 forms used), family of a 0.235, both 0.472
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.237, chedaiin r3 [d a i i n] 0.134, daiin r3 [d a i i n] 0.134, deeodal r3 [e o d a l] 0.115
+         (b) random rows: mean 0.080, highest 0.259, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.227, e e d o y 0.221, e e d y o 0.220
+         (d) ends dealt among the words of a stem: the share is the same: True
+         forms and their words: -edy 305 -eey 292 -eedy 215 -ey 175 -y 77 -dy 40 -eody 39 -eeo 34 -o 28 -eo 25 -eeody 23 -ody 21 -eed 16 -ed 14 -od 4 -eod 4 -oy 3 -eoy 3 -e 2 -d 2 -ee 1 -eeod 1 -eeoy 1
+
+  hand 3, sh: 433 words, 136 different ends
+    last mask 0.416 (9 of its 12 forms used), family of a 0.037, both 0.453
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.416, ofchey r3 [o f ch e y] 0.113, deeodal r3 [e o d a l] 0.111, lkeeol r3 [k e e o l] 0.085
+         (b) random rows: mean 0.059, highest 0.390, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.416, o e e d y 0.395, e o d e y 0.393
+    any  mask 0.494 (18 of its 23 forms used), family of a 0.037, both 0.531
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.494, deeodal r3 [e o d a l] 0.176, lkeeol r3 [k e e o l] 0.136, ofchey r3 [o f ch e y] 0.134
+         (b) random rows: mean 0.110, highest 0.450, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.487, e o d e y 0.460, e e d o y 0.450
+
+  hand 3, ot: 419 words, 112 different ends
+    last mask 0.325 (10 of its 12 forms used), family of a 0.346, both 0.671
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.325, chedaiin r3 [d a i i n] 0.153, daiin r3 [d a i i n] 0.153, deeodal r3 [e o d a l] 0.103
+         (b) random rows: mean 0.032, highest 0.232, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.317, o e e d y 0.308, e e d o y 0.305
+    any  mask 0.339 (14 of its 23 forms used), family of a 0.346, both 0.685
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.339, chedaiin r3 [d a i i n] 0.155, daiin r3 [d a i i n] 0.155, deeodal r3 [e o d a l] 0.112
+         (b) random rows: mean 0.117, highest 0.267, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.327, e e d o y 0.320, e e d y o 0.315
+
+  hand 3, qot: 196 words, 59 different ends
+    last mask 0.332 (6 of its 12 forms used), family of a 0.316, both 0.648
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.332, chedaiin r3 [d a i i n] 0.173, daiin r3 [d a i i n] 0.173, ofchey r3 [o f ch e y] 0.107
+         (b) random rows: mean 0.041, highest 0.316, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.332, o e e d y 0.316, e e d o y 0.316
+    any  mask 0.347 (9 of its 23 forms used), family of a 0.316, both 0.663
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.347, chedaiin r3 [d a i i n] 0.173, daiin r3 [d a i i n] 0.173, ofchey r3 [o f ch e y] 0.107
+         (b) random rows: mean 0.127, highest 0.388, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.342, e e d y o 0.337, e e d o y 0.337
+
+  hand 3, d: 242 words, 80 different ends
+    last mask 0.029 (2 of its 12 forms used), family of a 0.591, both 0.620
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.355, daiin r3 [d a i i n] 0.355, teodar r4 [e o d a r] 0.103, deeodal r3 [e o d a l] 0.099
+         (b) random rows: mean 0.074, highest 0.281, drawn above 104 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: o e e d y 0.029, e o e d y 0.029, e e d o y 0.029
+    any  mask 0.029 (2 of its 23 forms used), family of a 0.591, both 0.620
+         (a) best row of five per item, of 11 items: chedaiin r3 [d a i i n] 0.355, daiin r3 [d a i i n] 0.355, teodar r4 [e o d a r] 0.103, deeodal r3 [e o d a l] 0.099
+         (b) random rows: mean 0.245, highest 0.500, drawn above 12 of 200
+         (c) other orders of the five signs: 1 of 59 write more; the best: o e e d y 0.033, y o e e d 0.029, y o e d e 0.029
+
+  hand 3, ok: 427 words, 109 different ends
+    last mask 0.295 (8 of its 12 forms used), family of a 0.354, both 0.649
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.295, chedaiin r3 [d a i i n] 0.213, daiin r3 [d a i i n] 0.213, deeodal r3 [e o d a l] 0.112
+         (b) random rows: mean 0.036, highest 0.283, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.283, o e e d y 0.279, e e d o y 0.279
+    any  mask 0.309 (10 of its 23 forms used), family of a 0.354, both 0.663
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.309, chedaiin r3 [d a i i n] 0.213, daiin r3 [d a i i n] 0.213, deeodal r3 [e o d a l] 0.112
+         (b) random rows: mean 0.113, highest 0.351, drawn above 197 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e e d y o 0.293, e e d o y 0.293, e o e d y 0.286
+
+  hand 3, ch: 828 words, 259 different ends
+    last mask 0.336 (9 of its 12 forms used), family of a 0.045, both 0.380
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.336, deeodal r3 [e o d a l] 0.126, ofchey r3 [o f ch e y] 0.098, lkeeol r3 [k e e o l] 0.080
+         (b) random rows: mean 0.035, highest 0.301, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.331, e o d e y 0.316, o e e d y 0.308
+    any  mask 0.379 (17 of its 23 forms used), family of a 0.045, both 0.424
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.379, deeodal r3 [e o d a l] 0.155, lkeeol r3 [k e e o l] 0.114, ofchey r3 [o f ch e y] 0.107
+         (b) random rows: mean 0.076, highest 0.342, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.362, e o d e y 0.345, e e d y o 0.339
+
+  hand 3, lk: 159 words, 52 different ends
+    last mask 0.314 (7 of its 12 forms used), family of a 0.384, both 0.698
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.314, chedaiin r3 [d a i i n] 0.245, daiin r3 [d a i i n] 0.245, teodar r4 [e o d a r] 0.088
+         (b) random rows: mean 0.047, highest 0.289, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.308, o e e d y 0.289, e e d o y 0.289
+    any  mask 0.340 (10 of its 23 forms used), family of a 0.384, both 0.723
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.340, chedaiin r3 [d a i i n] 0.245, daiin r3 [d a i i n] 0.245, teodar r4 [e o d a r] 0.094
+         (b) random rows: mean 0.142, highest 0.346, drawn above 198 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.327, e e d y o 0.314, e e d o y 0.314
+
+  hand 3, qok: 609 words, 89 different ends
+    last mask 0.425 (10 of its 12 forms used), family of a 0.296, both 0.721
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.425, chedaiin r3 [d a i i n] 0.192, daiin r3 [d a i i n] 0.192, ofchey r3 [o f ch e y] 0.087
+         (b) random rows: mean 0.052, highest 0.437, drawn above 199 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e o e d y 0.420, o e e d y 0.419, e e d o y 0.419
+    any  mask 0.460 (15 of its 23 forms used), family of a 0.296, both 0.755
+         (a) best row of five per item, of 11 items: oteeody r4 [e e o d y] 0.460, chedaiin r3 [d a i i n] 0.195, daiin r3 [d a i i n] 0.195, deeodal r3 [e o d a l] 0.095
+         (b) random rows: mean 0.130, highest 0.452, drawn above 200 of 200
+         (c) other orders of the five signs: 0 of 59 write more; the best: e e d o y 0.452, e e d y o 0.448, e o e d y 0.442
+
+== 2. the commonest ends the mask over `e e o d y` (any) and the family of a do not write
+   tokens: tutorial / hand 2 / hand 3; the items of the wheel whose signs, some left out, spell the end
+   outside: [ 314 2289 2949] words of [ 507 4481 5589], 1437 ends of 1466
+  -l               6/246/97  dal r1, ddal r1, dkals r1, ofol r1, okal r1, saly r1, shkeal r1, dal r3, deeodal r3, lkeeol r3, otal r3, otodal r4
+  -(empty)       10/126/130  no item
+  -ol            10/127/101  ofol r1, okal r1, deeodal r3, lkeeol r3, otal r3, otodal r4
+  -chedy          7/104/116  no item
+  -eol              8/37/77  deeodal r3, lkeeol r3
+  -r                0/61/49  ar r1, daiir r1, daram r1, karody r1, qokar r1, rkedam r1, sar r1, sher r1, aros r3, daro r3, dkedar r3, kedar r3, tchor r3, ar r4, teodar r4
+  -chey             6/46/49  chety r3, ofchey r3
+  -or               9/44/41  qokar r1, tchor r3, teodar r4
+  -ckhy             4/49/34  no item
+  -chdy             3/22/52  no item
+  -shedy            4/54/19  no item
+  -eor              8/18/23  teodar r4
+  -cthy             3/25/19  no item
+  -eckhy            1/30/15  no item
+  -chy              2/19/23  pchchy r1, chety r3, ofchey r3
+  -aly              6/22/15  saly r1
+  -shey             0/27/16  sheky r4
+  -daiin             5/1/30  chedaiin r3, daiin r3
+  -eeey              0/2/34  no item
+  -ly                1/27/4  saly r1
+  -ees              5/12/11  okees r1, soefchees r1
+  -eky               3/16/9  sheky r4
+  -cheol            1/12/14  no item
+  -aiiin             0/9/18  no item
+  -cheey             0/8/19  no item
+  -ckhey            2/12/12  no item
+  -ecthy             1/23/2  no item
+  -edar              0/7/19  dkedar r3, kedar r3, teodar r4
+  -edaiin            2/6/17  chedaiin r3
+  -aiir              4/0/20  daiir r1
+
+== 2b. the fewest items of the wheel whose masks (any, over the whole item) write 0.9 of the ends
+    all three texts together; nulls: wheels of as many items of the same lengths, the signs of the items
+    dealt among them (`dealt`) or every sign drawn from the units of the ends (`random`)
+
+  rings 3 and 4: 25 different items of more than one sign; all of them write 0.626
+     1. oteeody    ( 91 forms)  0.263
+     2. chedaiin   ( 95 forms)  0.395
+     3. deeodal    ( 91 forms)  0.515
+     4. teodar     ( 63 forms)  0.589
+     5. chety      ( 15 forms)  0.605
+     6. sheky      ( 15 forms)  0.614
+     7. aros       ( 15 forms)  0.617
+     8. lkeeol     ( 46 forms)  0.620
+     9. tchor      ( 15 forms)  0.622
+    10. shes       (  7 forms)  0.623
+    11. otodal     ( 55 forms)  0.624
+    12. dkedar     ( 59 forms)  0.625
+    13. ofchey     ( 31 forms)  0.626
+    14. okeeod     ( 45 forms)  0.626
+    dealt : the first item writes 0.125 (highest 0.217; drawn 0.263, above 100 of 100); 14 items write 0.262 (highest 0.404; drawn 0.626, above 100 of 100); 0 wheels reach 0.9
+    random: the first item writes 0.217 (highest 0.333; drawn 0.263, above 83 of 100); 14 items write 0.491 (highest 0.617; drawn 0.626, above 100 of 100); 0 wheels reach 0.9
+
+  rings 1, 3 and 4: 53 different items of more than one sign; all of them write 0.676
+     1. oteeody    ( 91 forms)  0.263
+     2. chedaiin   ( 95 forms)  0.395
+     3. deeodal    ( 91 forms)  0.515
+     4. teodar     ( 63 forms)  0.589
+     5. chety      ( 15 forms)  0.605
+     6. daiir      ( 23 forms)  0.617
+     7. rkedam     ( 63 forms)  0.627
+     8. sheky      ( 15 forms)  0.637
+     9. saly       ( 15 forms)  0.645
+    10. soefchees  (174 forms)  0.651
+    11. karody     ( 63 forms)  0.656
+    12. okeey      ( 23 forms)  0.659
+    13. dkals      ( 31 forms)  0.661
+    14. lkeeol     ( 46 forms)  0.664
+    15. dshdy      ( 13 forms)  0.666
+    16. opaiin     ( 47 forms)  0.668
+    17. tchor      ( 15 forms)  0.670
+    18. daram      ( 27 forms)  0.671
+    19. otodal     ( 55 forms)  0.672
+    20. soeos      ( 26 forms)  0.673
+    21. qokar      ( 31 forms)  0.674
+    22. saiin      ( 23 forms)  0.674
+    23. pchchy     ( 11 forms)  0.674
+    24. dydas      ( 27 forms)  0.674
+    25. ofchey     ( 31 forms)  0.675
+    26. ofol       ( 13 forms)  0.675
+    27. okal       ( 15 forms)  0.675
+    28. shes       (  7 forms)  0.675
+    29. aros       ( 15 forms)  0.675
+    30. dkedar     ( 59 forms)  0.675
+    31. okeeod     ( 45 forms)  0.676
+    32. okees      ( 23 forms)  0.676
+    33. yty        (  6 forms)  0.676
+    dealt : the first item writes 0.143 (highest 0.250; drawn 0.263, above 100 of 100); 33 items write 0.321 (highest 0.467; drawn 0.676, above 100 of 100); 0 wheels reach 0.9
+    random: the first item writes 0.222 (highest 0.354; drawn 0.263, above 83 of 100); 33 items write 0.559 (highest 0.661; drawn 0.676, above 100 of 100); 0 wheels reach 0.9
+
+== 3. is the end free of the stem? the mutual information of stem and end, in bits, over the words with
+   a stem whose end the mask (any) or the family of a writes; nulls: the ends of those words dealt within
+   a line / a page, 200 draws: mean, highest (drawn above how many)
+  tutorial  only the stems qok qot ok ot lk:    71 words, 14 ends: 0.5605 bits | line 0.5592, 0.7460 (108) | page 0.5511, 0.8373 (110)
+  hand 2    only the stems qok qot ok ot lk:  1083 words, 16 ends: 0.0547 bits | line 0.0385, 0.0542 (200) | page 0.0398, 0.0566 (197)
+  hand 3    only the stems qok qot ok ot lk:  1275 words, 23 ends: 0.0818 bits | line 0.0609, 0.0816 (200) | page 0.0528, 0.0767 (200)
+  tutorial    183 words, 15 stems, 23 ends, H(end) 3.947: 1.2222 bits | line 0.8694, 1.0349 (200) | page 0.8075, 0.9443 (200)
+    stem   words  -eody   -edy  -aiin     -y  -eedy    -al    -eo    -ey   -eey    -ar   (share of the words of the stem)
+    qok       34   0.29   0.03   0.00   0.21   0.06   0.06   0.06   0.03   0.12   0.03
+    qot       11   0.09   0.09   0.00   0.09   0.00   0.09   0.09   0.09   0.00   0.09
+    ok        14   0.21   0.29   0.07   0.07   0.00   0.07   0.00   0.00   0.07   0.07
+    ot        10   0.30   0.00   0.00   0.00   0.20   0.00   0.00   0.10   0.10   0.00
+    lk         2   0.00   0.00   0.00   0.00   0.50   0.00   0.50   0.00   0.00   0.00
+    ch        30   0.27   0.20   0.00   0.00   0.07   0.00   0.07   0.03   0.00   0.00
+    sh        30   0.17   0.27   0.00   0.07   0.13   0.00   0.07   0.10   0.03   0.00
+    d         31   0.00   0.00   0.42   0.10   0.00   0.16   0.00   0.00   0.00   0.13
+  hand 2     2108 words, 20 stems, 21 ends, H(end) 3.290: 0.5134 bits | line 0.1077, 0.1321 (200) | page 0.0886, 0.1077 (200)
+    stem   words   -edy   -ain  -eedy    -al  -aiin    -ey    -ar     -y   -eey    -dy   (share of the words of the stem)
+    qok      622   0.17   0.21   0.17   0.10   0.08   0.05   0.05   0.06   0.08   0.00
+    qot      137   0.18   0.13   0.22   0.10   0.07   0.03   0.08   0.14   0.02   0.00
+    ok       152   0.13   0.19   0.16   0.09   0.14   0.03   0.11   0.05   0.07   0.00
+    ot       147   0.20   0.12   0.14   0.10   0.05   0.08   0.12   0.11   0.05   0.00
+    lk        25   0.12   0.20   0.12   0.00   0.20   0.04   0.16   0.12   0.04   0.00
+    ch       262   0.49   0.00   0.07   0.02   0.00   0.21   0.01   0.03   0.10   0.05
+    sh       307   0.48   0.00   0.09   0.02   0.00   0.22   0.02   0.03   0.09   0.01
+    d        209   0.01   0.17   0.01   0.20   0.20   0.00   0.20   0.19   0.00   0.00
+  hand 3     2347 words, 22 stems, 29 ends, H(end) 3.776: 0.5143 bits | line 0.1642, 0.1917 (200) | page 0.1361, 0.1620 (200)
+    stem   words  -aiin   -edy   -eey  -eedy    -ar   -ain    -ey    -al     -y   -air   (share of the words of the stem)
+    qok      460   0.16   0.09   0.21   0.17   0.04   0.09   0.05   0.07   0.03   0.02
+    qot      130   0.15   0.12   0.08   0.13   0.09   0.11   0.05   0.08   0.09   0.02
+    ok       283   0.19   0.08   0.20   0.08   0.07   0.13   0.04   0.10   0.02   0.02
+    ot       287   0.16   0.13   0.13   0.11   0.10   0.06   0.03   0.10   0.04   0.05
+    lk       115   0.25   0.10   0.12   0.10   0.11   0.09   0.02   0.03   0.05   0.03
+    ch       351   0.00   0.26   0.12   0.03   0.05   0.01   0.22   0.03   0.01   0.00
+    sh       230   0.02   0.31   0.11   0.04   0.02   0.00   0.19   0.02   0.02   0.00
+    d        150   0.43   0.00   0.00   0.01   0.16   0.13   0.00   0.11   0.04   0.07
+
+== 3b. what changes between the stretches of a page: of the words with a masked end (any), how many keep
+    the `o`, the `d`, both `e`, an `e`; and of the words with a masked end or one of the family, how many
+    are of the family. chi-square over the stretches of a page, summed over pages; null: the ends dealt
+    among those words of the page, 200 draws: mean (drawn above how many)
+  tutorial  keeps o                63 of   136: chi-square    25.2 | null    17.0, highest    33.6 (187)
+  tutorial  keeps d                93 of   136: chi-square    15.0 | null    17.3, highest    36.7 ( 67)
+  tutorial  keeps both e           31 of   136: chi-square    25.6 | null    17.2, highest    36.0 (190)
+  tutorial  keeps an e            105 of   136: chi-square    11.9 | null    17.2, highest    37.4 ( 31)
+  tutorial  of the family of a     57 of   193: chi-square    29.6 | null    16.3, highest    31.9 (197)
+  hand 2    keeps o                10 of  1273: chi-square    19.1 | null    14.3, highest    62.5 (173)
+  hand 2    keeps d               792 of  1273: chi-square   108.0 | null    49.6, highest    81.8 (200)
+  hand 2    keeps both e          407 of  1273: chi-square    55.1 | null    49.2, highest    78.6 (146)
+  hand 2    keeps an e           1080 of  1273: chi-square    69.2 | null    48.4, highest    88.8 (192)
+  hand 2    of the family of a    919 of  2192: chi-square   104.5 | null    50.3, highest    84.8 (200)
+  hand 3    keeps o               186 of  1325: chi-square   205.5 | null   146.8, highest   186.2 (200)
+  hand 3    keeps d               684 of  1325: chi-square   209.5 | null   145.8, highest   190.2 (200)
+  hand 3    keeps both e          583 of  1325: chi-square   212.6 | null   145.5, highest   194.8 (200)
+  hand 3    keeps an e           1150 of  1325: chi-square   191.0 | null   145.2, highest   197.7 (199)
+  hand 3    of the family of a   1315 of  2640: chi-square   250.9 | null   145.4, highest   193.1 (200)
+
+  the stretches of f57r, f88v and f66r: words with a masked end, keeping o / d / both e; of the family
+    f57r.1-5                41 words, masked  15:  12  11   5 | family  2 | -eody 7 -eeody 4 -y 1 -eo 1 -ey 1
+    f57r.6-11               46 words, masked  10:   2   8   5 | family  6 | -edy 4 -eedy 3 -y 1 -eeod 1 -eeo 1
+    f88v.6-10               39 words, masked  10:   7   3   3 | family  5 | -eo 2 -eey 2 -eody 1 -eoy 1 -o 1
+    f88v.15-20              46 words, masked  22:  17  16   3 | family  1 | -eody 11 -ody 4 -eo 2 -y 2 -eey 2
+    f88v.21-26              46 words, masked   8:   4   4   2 | family 10 | -eo 2 -y 2 -eeody 1 -edy 1 -eedy 1
+    f66r.50-51 rary         18 words, masked   4:   0   4   2 | family  3 | -eedy 2 -edy 2
+    f66r.52-53 sals         19 words, masked   7:   1   5   1 | family  1 | -edy 3 -dy 2 -eeo 1 -ey 1
+    f66r.54-56 qor          19 words, masked   7:   5   6   3 | family  2 | -eody 3 -eeody 2 -edy 1 -eey 1
+    f66r.57-58 dary         20 words, masked   4:   1   2   1 | family  3 | -eody 1 -y 1 -eey 1 -dy 1
+    f66r.59-60 ykeol        18 words, masked   3:   1   2   0 | family  0 | -edy 1 -eod 1 -y 1
+    f66r.61-62 saly         18 words, masked   2:   0   2   0 | family  2 | -edy 2
+    f66r.63-64 salf         19 words, masked   2:   0   2   0 | family  2 | -edy 1 -ed 1
+    f66r.65-66 fary         17 words, masked   3:   0   2   0 | family  3 | -edy 2 -y 1
+    f66r.67-68 qotesy       21 words, masked   5:   2   4   0 | family  5 | -eody 2 -edy 2 -y 1
+    f66r.69-71 ykaly        30 words, masked  11:   5   9   0 | family  2 | -eody 4 -y 2 -dy 2 -edy 2 -ody 1
+    f66r.72-73 doly         20 words, masked   7:   2   3   2 | family  0 | -ey 2 -eedy 1 -d 1 -eeod 1 -y 1
+    f66r.74-75 saiin        20 words, masked   4:   1   2   0 | family  3 | -edy 1 -y 1 -eody 1 -ey 1
+    f66r.76-77 qokal        19 words, masked   6:   2   4   0 | family  4 | -edy 1 -ey 1 -ody 1 -eody 1 -y 1
+    f66r.78-79 qolsa        17 words, masked   3:   1   2   2 | family  1 | -eedy 1 -eey 1 -ody 1
+    f66r.80-81 raral        14 words, masked   3:   0   2   2 | family  2 | -eedy 2 -ey 1
+
