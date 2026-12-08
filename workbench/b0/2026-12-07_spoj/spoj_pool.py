@@ -123,15 +123,16 @@ def main() -> None:
     parser.add_argument("--shards", type=int, default=12)
     parser.add_argument("--out", type=Path)
     parser.add_argument("--local", type=int)
+    parser.add_argument("--only", nargs="*", default=[""], help="only the cells whose name holds one of these texts")
     args = parser.parse_args()
     if args.what == "bundle":
-        bundle(args.mode, args.addition, args.shards, args.out, args.local)
+        bundle(args.mode, args.addition, args.shards, args.out, args.local, args.only)
     else:
         collect(args.files)
 
 
-def bundle(mode: str, addition: bool, count: int, out: Path, local: int | None) -> None:
-    parts = missing(mode, addition)
+def bundle(mode: str, addition: bool, count: int, out: Path, local: int | None, only: list[str]) -> None:
+    parts = [(cell, part) for cell, part in missing(mode, addition) if any(text in cell.name for text in only)]
     shards = shards_of(parts, count)
     out.mkdir(parents=True, exist_ok=True)
     script = out / SCRIPT_NAME
