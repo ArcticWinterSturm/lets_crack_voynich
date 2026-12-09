@@ -1,0 +1,991 @@
+hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 3: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f57r+f88v+f66r: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 1: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 3: box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+inner words = words with a word before them in their line. I(prefix; X) in bits over a null (50 draws): for a feature of the word before the lines shuffled, for a feature of the word itself the prefixes dealt among the words of the page. `guessed` = the share of inner words of a page left out whose prefix is the most frequent one, in the other pages, after that feature.
+== hand 2, raw: 12 pages, 4481 words, 3980 pairs inside lines
+  cut q: 0.244 of inner words prefixed, H(prefix) 0.802 bits, 2 prefixes
+    word before, last unit              |    27 values | I +0.135
+    word before, end7                   |     7 values | I +0.139
+    word before, mask                   |    21 values | I +0.077
+    word before, edit                   |    54 values | I +0.150
+    word before, word                   |   993 values | I +0.141
+    word itself, first unit of the core |    28 values | I +0.313
+    word itself, class of the core      |     5 values | I +0.210
+    word itself, whole core             |   902 values | I +0.298
+    I(prefix; last unit before | first unit of the core) +0.101; I(prefix; first unit of the core | last unit before) +0.253
+    guessed on a page left out: most frequent 0.756, after the last unit before 0.756, by the first unit of the core 0.733, by both 0.878, after the last unit before, prefixed words only 0.000
+    inner words: 3980 words: - 0.756, q 0.244
+    first word of a paragraph: 62 words: - 0.887, q 0.113 | apart from the inner words 0.131, random inner words 0.045 (max 0.163), above 191 of 200
+    first word of another line: 439 words: - 0.736, q 0.264 | apart from the inner words 0.020, random inner words 0.015 (max 0.059), above 147 of 200
+  cut qo: 0.244 of inner words prefixed, H(prefix) 0.854 bits, 3 prefixes
+    word before, last unit              |    27 values | I +0.135
+    word before, end7                   |     7 values | I +0.139
+    word before, mask                   |    21 values | I +0.078
+    word before, edit                   |    54 values | I +0.151
+    word before, word                   |   993 values | I +0.138
+    word itself, first unit of the core |    28 values | I +0.532
+    word itself, class of the core      |     5 values | I +0.443
+    word itself, whole core             |   897 values | I +0.457
+    I(prefix; last unit before | first unit of the core) +0.018; I(prefix; first unit of the core | last unit before) +0.397
+    guessed on a page left out: most frequent 0.756, after the last unit before 0.756, by the first unit of the core 0.911, by both 0.917, after the last unit before, prefixed words only 0.000
+    inner words: 3980 words: - 0.756, qo 0.236, q 0.008
+    first word of a paragraph: 62 words: - 0.887, qo 0.081, q 0.032 | apart from the inner words 0.155, random inner words 0.045 (max 0.151), above 200 of 200
+    first word of another line: 439 words: - 0.736, qo 0.260, q 0.005 | apart from the inner words 0.024, random inner words 0.018 (max 0.056), above 149 of 200
+  cut qo o: 0.471 of inner words prefixed, H(prefix) 1.521 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.139
+    word before, end7                   |     7 values | I +0.143
+    word before, mask                   |    21 values | I +0.079
+    word before, edit                   |    54 values | I +0.152
+    word before, word                   |   993 values | I +0.149
+    word itself, first unit of the core |    29 values | I +0.671
+    word itself, class of the core      |     5 values | I +0.552
+    word itself, whole core             |   786 values | I +0.574
+    I(prefix; last unit before | first unit of the core) +0.113; I(prefix; first unit of the core | last unit before) +0.611
+    guessed on a page left out: most frequent 0.529, after the last unit before 0.500, by the first unit of the core 0.734, by both 0.798, after the last unit before, prefixed words only 0.075
+    inner words: 3980 words: - 0.529, qo 0.236, o 0.227, q 0.008
+    first word of a paragraph: 62 words: - 0.855, qo 0.081, o 0.032, q 0.032 | apart from the inner words 0.350, random inner words 0.076 (max 0.181), above 200 of 200
+    first word of another line: 439 words: - 0.658, qo 0.260, o 0.077, q 0.005 | apart from the inner words 0.154, random inner words 0.026 (max 0.069), above 200 of 200
+  cut qo o l y: 0.537 of inner words prefixed, H(prefix) 2.106 bits, 8 prefixes
+    word before, last unit              |    27 values | I +0.177
+    word before, end7                   |     7 values | I +0.185
+    word before, mask                   |    21 values | I +0.103
+    word before, edit                   |    54 values | I +0.189
+    word before, word                   |   993 values | I +0.163
+    word itself, first unit of the core |    29 values | I +0.738
+    word itself, class of the core      |     5 values | I +0.548
+    word itself, whole core             |   680 values | I +0.617
+    I(prefix; last unit before | first unit of the core) +0.146; I(prefix; first unit of the core | last unit before) +0.660
+    guessed on a page left out: most frequent 0.463, after the last unit before 0.491, by the first unit of the core 0.672, by both 0.717, after the last unit before, prefixed words only 0.366
+    inner words: 3980 words: - 0.463, qo 0.223, o 0.170, ol 0.058, l 0.055, qol 0.013, y 0.010
+    first word of a paragraph: 62 words: - 0.855, qo 0.081, o 0.032, q 0.032 | apart from the inner words 0.415, random inner words 0.103 (max 0.261), above 200 of 200
+    first word of another line: 439 words: - 0.535, qo 0.251, y 0.075, l 0.048, o 0.046, ol 0.032, qol 0.009 | apart from the inner words 0.165, random inner words 0.036 (max 0.076), above 200 of 200
+  cut qo o l y a: 0.568 of inner words prefixed, H(prefix) 2.396 bits, 32 prefixes
+    word before, last unit              |    27 values | I +0.211
+    word before, end7                   |     7 values | I +0.214
+    word before, mask                   |    21 values | I +0.113
+    word before, edit                   |    54 values | I +0.194
+    word before, word                   |   993 values | I +0.186
+    word itself, first unit of the core |    24 values | I +0.878
+    word itself, class of the core      |     5 values | I +0.585
+    word itself, whole core             |   655 values | I +0.692
+    I(prefix; last unit before | first unit of the core) +0.159; I(prefix; first unit of the core | last unit before) +0.761
+    guessed on a page left out: most frequent 0.432, after the last unit before 0.461, by the first unit of the core 0.649, by both 0.694, after the last unit before, prefixed words only 0.347
+    inner words: 3980 words: - 0.432, qo 0.223, o 0.170, ol 0.055, l 0.053, qol 0.011, y 0.010
+    first word of a paragraph: 62 words: - 0.855, qo 0.081, o 0.032, q 0.032 | apart from the inner words 0.447, random inner words 0.131 (max 0.283), above 200 of 200
+    first word of another line: 439 words: - 0.535, qo 0.246, y 0.075, l 0.048, o 0.046, ol 0.030, qol 0.009 | apart from the inner words 0.197, random inner words 0.049 (max 0.088), above 200 of 200
+  cut edit: 0.317 of inner words prefixed, H(prefix) 1.246 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.109
+    word before, end7                   |     7 values | I +0.113
+    word before, mask                   |    21 values | I +0.063
+    word before, edit                   |    54 values | I +0.121
+    word before, word                   |   993 values | I +0.104
+    word itself, first unit of the core |    29 values | I +0.702
+    word itself, class of the core      |     5 values | I +0.685
+    word itself, whole core             |   857 values | I +0.513
+    I(prefix; last unit before | first unit of the core) +0.056; I(prefix; first unit of the core | last unit before) +0.601
+    guessed on a page left out: most frequent 0.683, after the last unit before 0.683, by the first unit of the core 0.853, by both 0.880, after the last unit before, prefixed words only 0.000
+    inner words: 3980 words: - 0.683, qo 0.201, o 0.107, y 0.009
+    first word of a paragraph: 62 words: - 0.903, qo 0.065, o 0.032 | apart from the inner words 0.220, random inner words 0.062 (max 0.171), above 200 of 200
+    first word of another line: 439 words: - 0.681, qo 0.216, y 0.075, o 0.027 | apart from the inner words 0.082, random inner words 0.025 (max 0.059), above 200 of 200
+== hand 2, clean: 12 pages, 4367 words, 3928 pairs inside lines
+  cut q: 0.217 of inner words prefixed, H(prefix) 0.754 bits, 2 prefixes
+    word before, last unit              |    27 values | I +0.156
+    word before, end7                   |     7 values | I +0.159
+    word before, mask                   |    20 values | I +0.101
+    word before, edit                   |    53 values | I +0.173
+    word before, word                   |   673 values | I +0.177
+    word itself, first unit of the core |    29 values | I +0.302
+    word itself, class of the core      |     5 values | I +0.215
+    word itself, whole core             |   613 values | I +0.332
+    I(prefix; last unit before | first unit of the core) +0.104; I(prefix; first unit of the core | last unit before) +0.226
+    guessed on a page left out: most frequent 0.783, after the last unit before 0.783, by the first unit of the core 0.773, by both 0.895, after the last unit before, prefixed words only 0.000
+    inner words: 3928 words: - 0.783, q 0.217
+    first word of another line: 439 words: - 0.736, q 0.264 | apart from the inner words 0.047, random inner words 0.014 (max 0.050), above 198 of 200
+  cut qo: 0.217 of inner words prefixed, H(prefix) 0.802 bits, 3 prefixes
+    word before, last unit              |    27 values | I +0.155
+    word before, end7                   |     7 values | I +0.159
+    word before, mask                   |    20 values | I +0.101
+    word before, edit                   |    53 values | I +0.173
+    word before, word                   |   673 values | I +0.175
+    word itself, first unit of the core |    29 values | I +0.510
+    word itself, class of the core      |     5 values | I +0.420
+    word itself, whole core             |   610 values | I +0.450
+    I(prefix; last unit before | first unit of the core) +0.026; I(prefix; first unit of the core | last unit before) +0.361
+    guessed on a page left out: most frequent 0.783, after the last unit before 0.783, by the first unit of the core 0.920, by both 0.929, after the last unit before, prefixed words only 0.000
+    inner words: 3928 words: - 0.783, qo 0.209, q 0.008
+    first word of another line: 439 words: - 0.736, qo 0.260, q 0.005 | apart from the inner words 0.050, random inner words 0.016 (max 0.057), above 198 of 200
+  cut qo o: 0.434 of inner words prefixed, H(prefix) 1.468 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.162
+    word before, end7                   |     7 values | I +0.166
+    word before, mask                   |    20 values | I +0.102
+    word before, edit                   |    53 values | I +0.177
+    word before, word                   |   673 values | I +0.185
+    word itself, first unit of the core |    31 values | I +0.700
+    word itself, class of the core      |     5 values | I +0.581
+    word itself, whole core             |   536 values | I +0.607
+    I(prefix; last unit before | first unit of the core) +0.112; I(prefix; first unit of the core | last unit before) +0.617
+    guessed on a page left out: most frequent 0.566, after the last unit before 0.542, by the first unit of the core 0.769, by both 0.815, after the last unit before, prefixed words only 0.075
+    inner words: 3928 words: - 0.566, o 0.217, qo 0.209, q 0.008
+    first word of another line: 439 words: - 0.658, qo 0.260, o 0.077, q 0.005 | apart from the inner words 0.142, random inner words 0.025 (max 0.065), above 200 of 200
+  cut qo o l y: 0.451 of inner words prefixed, H(prefix) 1.737 bits, 8 prefixes
+    word before, last unit              |    27 values | I +0.169
+    word before, end7                   |     7 values | I +0.177
+    word before, mask                   |    20 values | I +0.109
+    word before, edit                   |    53 values | I +0.184
+    word before, word                   |   673 values | I +0.188
+    word itself, first unit of the core |    31 values | I +0.751
+    word itself, class of the core      |     5 values | I +0.600
+    word itself, whole core             |   495 values | I +0.633
+    I(prefix; last unit before | first unit of the core) +0.118; I(prefix; first unit of the core | last unit before) +0.647
+    guessed on a page left out: most frequent 0.549, after the last unit before 0.518, by the first unit of the core 0.737, by both 0.780, after the last unit before, prefixed words only 0.185
+    inner words: 3928 words: - 0.549, qo 0.205, o 0.192, ol 0.024, l 0.009, y 0.008, q 0.008
+    first word of another line: 439 words: - 0.583, qo 0.255, y 0.075, o 0.068, ol 0.009, q 0.005, qol 0.005 | apart from the inner words 0.151, random inner words 0.032 (max 0.082), above 200 of 200
+  cut qo o l y a: 0.490 of inner words prefixed, H(prefix) 2.041 bits, 20 prefixes
+    word before, last unit              |    27 values | I +0.207
+    word before, end7                   |     7 values | I +0.212
+    word before, mask                   |    20 values | I +0.122
+    word before, edit                   |    53 values | I +0.192
+    word before, word                   |   673 values | I +0.214
+    word itself, first unit of the core |    24 values | I +0.927
+    word itself, class of the core      |     5 values | I +0.632
+    word itself, whole core             |   479 values | I +0.749
+    I(prefix; last unit before | first unit of the core) +0.128; I(prefix; first unit of the core | last unit before) +0.773
+    guessed on a page left out: most frequent 0.510, after the last unit before 0.484, by the first unit of the core 0.706, by both 0.749, after the last unit before, prefixed words only 0.202
+    inner words: 3928 words: - 0.510, qo 0.205, o 0.192, ol 0.024, aiin 0.010, al 0.009, l 0.009
+    first word of another line: 439 words: - 0.583, qo 0.251, y 0.075, o 0.068, ol 0.009, q 0.005, qol 0.005 | apart from the inner words 0.190, random inner words 0.043 (max 0.091), above 200 of 200
+  cut edit: 0.271 of inner words prefixed, H(prefix) 1.131 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.136
+    word before, end7                   |     7 values | I +0.139
+    word before, mask                   |    20 values | I +0.085
+    word before, edit                   |    53 values | I +0.144
+    word before, word                   |   673 values | I +0.148
+    word itself, first unit of the core |    30 values | I +0.669
+    word itself, class of the core      |     5 values | I +0.648
+    word itself, whole core             |   564 values | I +0.551
+    I(prefix; last unit before | first unit of the core) +0.051; I(prefix; first unit of the core | last unit before) +0.538
+    guessed on a page left out: most frequent 0.729, after the last unit before 0.729, by the first unit of the core 0.878, by both 0.891, after the last unit before, prefixed words only 0.000
+    inner words: 3928 words: - 0.729, qo 0.176, o 0.088, y 0.007
+    first word of another line: 439 words: - 0.681, qo 0.216, y 0.075, o 0.027 | apart from the inner words 0.109, random inner words 0.022 (max 0.060), above 200 of 200
+== hand 3, raw: 12 pages, 5589 words, 5028 pairs inside lines
+  cut q: 0.190 of inner words prefixed, H(prefix) 0.702 bits, 2 prefixes
+    word before, last unit              |    30 values | I +0.078
+    word before, end7                   |     7 values | I +0.078
+    word before, mask                   |    30 values | I +0.046
+    word before, edit                   |    69 values | I +0.082
+    word before, word                   |  1686 values | I +0.061
+    word itself, first unit of the core |    31 values | I +0.251
+    word itself, class of the core      |     5 values | I +0.168
+    word itself, whole core             |  1549 values | I +0.191
+    I(prefix; last unit before | first unit of the core) +0.054; I(prefix; first unit of the core | last unit before) +0.199
+    guessed on a page left out: most frequent 0.810, after the last unit before 0.810, by the first unit of the core 0.808, by both 0.855, after the last unit before, prefixed words only 0.000
+    inner words: 5028 words: - 0.810, q 0.190
+    first word of a paragraph: 157 words: - 0.955, q 0.045 | apart from the inner words 0.146, random inner words 0.024 (max 0.122), above 200 of 200
+    first word of another line: 404 words: - 0.946, q 0.054 | apart from the inner words 0.136, random inner words 0.014 (max 0.052), above 200 of 200
+  cut qo: 0.190 of inner words prefixed, H(prefix) 0.731 bits, 3 prefixes
+    word before, last unit              |    30 values | I +0.078
+    word before, end7                   |     7 values | I +0.078
+    word before, mask                   |    30 values | I +0.046
+    word before, edit                   |    69 values | I +0.083
+    word before, word                   |  1686 values | I +0.057
+    word itself, first unit of the core |    32 values | I +0.433
+    word itself, class of the core      |     5 values | I +0.372
+    word itself, whole core             |  1561 values | I +0.316
+    I(prefix; last unit before | first unit of the core) +0.026; I(prefix; first unit of the core | last unit before) +0.370
+    guessed on a page left out: most frequent 0.810, after the last unit before 0.810, by the first unit of the core 0.917, by both 0.924, after the last unit before, prefixed words only 0.000
+    inner words: 5028 words: - 0.810, qo 0.186, q 0.004
+    first word of a paragraph: 157 words: - 0.955, qo 0.045 | apart from the inner words 0.146, random inner words 0.027 (max 0.084), above 200 of 200
+    first word of another line: 404 words: - 0.946, qo 0.052, q 0.002 | apart from the inner words 0.136, random inner words 0.017 (max 0.047), above 200 of 200
+  cut qo o: 0.439 of inner words prefixed, H(prefix) 1.452 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.100
+    word before, end7                   |     7 values | I +0.091
+    word before, mask                   |    30 values | I +0.057
+    word before, edit                   |    69 values | I +0.093
+    word before, word                   |  1686 values | I +0.078
+    word itself, first unit of the core |    33 values | I +0.553
+    word itself, class of the core      |     5 values | I +0.482
+    word itself, whole core             |  1382 values | I +0.423
+    I(prefix; last unit before | first unit of the core) +0.102; I(prefix; first unit of the core | last unit before) +0.527
+    guessed on a page left out: most frequent 0.561, after the last unit before 0.558, by the first unit of the core 0.724, by both 0.766, after the last unit before, prefixed words only 0.016
+    inner words: 5028 words: - 0.561, o 0.249, qo 0.186, q 0.004
+    first word of a paragraph: 157 words: - 0.930, qo 0.045, o 0.025 | apart from the inner words 0.369, random inner words 0.041 (max 0.100), above 200 of 200
+    first word of another line: 404 words: - 0.740, o 0.205, qo 0.052, q 0.002 | apart from the inner words 0.179, random inner words 0.026 (max 0.063), above 200 of 200
+  cut qo o l y: 0.524 of inner words prefixed, H(prefix) 1.985 bits, 8 prefixes
+    word before, last unit              |    30 values | I +0.133
+    word before, end7                   |     7 values | I +0.122
+    word before, mask                   |    30 values | I +0.076
+    word before, edit                   |    69 values | I +0.119
+    word before, word                   |  1686 values | I +0.079
+    word itself, first unit of the core |    33 values | I +0.585
+    word itself, class of the core      |     5 values | I +0.488
+    word itself, whole core             |  1225 values | I +0.423
+    I(prefix; last unit before | first unit of the core) +0.118; I(prefix; first unit of the core | last unit before) +0.530
+    guessed on a page left out: most frequent 0.476, after the last unit before 0.459, by the first unit of the core 0.648, by both 0.680, after the last unit before, prefixed words only 0.071
+    inner words: 5028 words: - 0.476, o 0.224, qo 0.185, l 0.066, ol 0.025, y 0.018, q 0.004
+    first word of a paragraph: 157 words: - 0.904, qo 0.038, y 0.019, o 0.019, ol 0.006, l 0.006, qol 0.006 | apart from the inner words 0.435, random inner words 0.061 (max 0.143), above 200 of 200
+    first word of another line: 404 words: - 0.512, y 0.213, o 0.156, qo 0.052, ol 0.050, l 0.015, q 0.002 | apart from the inner words 0.256, random inner words 0.036 (max 0.083), above 200 of 200
+  cut qo o l y a: 0.614 of inner words prefixed, H(prefix) 2.636 bits, 43 prefixes
+    word before, last unit              |    30 values | I +0.216
+    word before, end7                   |     7 values | I +0.200
+    word before, mask                   |    30 values | I +0.096
+    word before, edit                   |    69 values | I +0.137
+    word before, word                   |  1686 values | I +0.120
+    word itself, first unit of the core |    29 values | I +0.884
+    word itself, class of the core      |     5 values | I +0.613
+    word itself, whole core             |  1153 values | I +0.564
+    I(prefix; last unit before | first unit of the core) +0.153; I(prefix; first unit of the core | last unit before) +0.737
+    guessed on a page left out: most frequent 0.386, after the last unit before 0.378, by the first unit of the core 0.585, by both 0.621, after the last unit before, prefixed words only 0.167
+    inner words: 5028 words: - 0.386, o 0.223, qo 0.183, l 0.065, aiin 0.023, al 0.022, ol 0.022
+    first word of a paragraph: 157 words: - 0.904, qo 0.038, y 0.019, o 0.019, ol 0.006, l 0.006, qol 0.006 | apart from the inner words 0.525, random inner words 0.095 (max 0.165), above 200 of 200
+    first word of another line: 404 words: - 0.510, y 0.208, o 0.151, qo 0.052, ol 0.050, l 0.012, o+ain 0.002 | apart from the inner words 0.352, random inner words 0.059 (max 0.102), above 200 of 200
+  cut edit: 0.361 of inner words prefixed, H(prefix) 1.385 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.087
+    word before, end7                   |     7 values | I +0.081
+    word before, mask                   |    30 values | I +0.054
+    word before, edit                   |    69 values | I +0.084
+    word before, word                   |  1686 values | I +0.039
+    word itself, first unit of the core |    32 values | I +0.682
+    word itself, class of the core      |     5 values | I +0.669
+    word itself, whole core             |  1460 values | I +0.428
+    I(prefix; last unit before | first unit of the core) +0.057; I(prefix; first unit of the core | last unit before) +0.588
+    guessed on a page left out: most frequent 0.639, after the last unit before 0.638, by the first unit of the core 0.796, by both 0.818, after the last unit before, prefixed words only 0.000
+    inner words: 5028 words: - 0.639, o 0.179, qo 0.165, y 0.017
+    first word of a paragraph: 157 words: - 0.930, qo 0.038, y 0.019, o 0.013 | apart from the inner words 0.293, random inner words 0.045 (max 0.127), above 200 of 200
+    first word of another line: 404 words: - 0.641, y 0.203, o 0.106, qo 0.050 | apart from the inner words 0.188, random inner words 0.026 (max 0.077), above 200 of 200
+== hand 3, clean: 12 pages, 4179 words, 3775 pairs inside lines
+  cut q: 0.165 of inner words prefixed, H(prefix) 0.646 bits, 2 prefixes
+    word before, last unit              |    27 values | I +0.089
+    word before, end7                   |     7 values | I +0.086
+    word before, mask                   |    30 values | I +0.054
+    word before, edit                   |    68 values | I +0.096
+    word before, word                   |  1022 values | I +0.090
+    word itself, first unit of the core |    30 values | I +0.232
+    word itself, class of the core      |     5 values | I +0.161
+    word itself, whole core             |   944 values | I +0.215
+    I(prefix; last unit before | first unit of the core) +0.057; I(prefix; first unit of the core | last unit before) +0.168
+    guessed on a page left out: most frequent 0.835, after the last unit before 0.835, by the first unit of the core 0.834, by both 0.873, after the last unit before, prefixed words only 0.000
+    inner words: 3775 words: - 0.835, q 0.165
+    first word of another line: 404 words: - 0.946, q 0.054 | apart from the inner words 0.111, random inner words 0.012 (max 0.036), above 200 of 200
+  cut qo: 0.165 of inner words prefixed, H(prefix) 0.672 bits, 3 prefixes
+    word before, last unit              |    27 values | I +0.089
+    word before, end7                   |     7 values | I +0.085
+    word before, mask                   |    30 values | I +0.054
+    word before, edit                   |    68 values | I +0.096
+    word before, word                   |  1022 values | I +0.089
+    word itself, first unit of the core |    31 values | I +0.407
+    word itself, class of the core      |     5 values | I +0.353
+    word itself, whole core             |   954 values | I +0.316
+    I(prefix; last unit before | first unit of the core) +0.032; I(prefix; first unit of the core | last unit before) +0.334
+    guessed on a page left out: most frequent 0.835, after the last unit before 0.835, by the first unit of the core 0.929, by both 0.937, after the last unit before, prefixed words only 0.000
+    inner words: 3775 words: - 0.835, qo 0.161, q 0.004
+    first word of another line: 404 words: - 0.946, qo 0.052, q 0.002 | apart from the inner words 0.111, random inner words 0.015 (max 0.045), above 200 of 200
+  cut qo o: 0.410 of inner words prefixed, H(prefix) 1.401 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.113
+    word before, end7                   |     7 values | I +0.098
+    word before, mask                   |    30 values | I +0.065
+    word before, edit                   |    68 values | I +0.104
+    word before, word                   |  1022 values | I +0.100
+    word itself, first unit of the core |    32 values | I +0.571
+    word itself, class of the core      |     5 values | I +0.498
+    word itself, whole core             |   836 values | I +0.447
+    I(prefix; last unit before | first unit of the core) +0.100; I(prefix; first unit of the core | last unit before) +0.520
+    guessed on a page left out: most frequent 0.590, after the last unit before 0.592, by the first unit of the core 0.736, by both 0.786, after the last unit before, prefixed words only 0.030
+    inner words: 3775 words: - 0.590, o 0.245, qo 0.161, q 0.004
+    first word of another line: 404 words: - 0.740, o 0.205, qo 0.052, q 0.002 | apart from the inner words 0.150, random inner words 0.026 (max 0.079), above 200 of 200
+  cut qo o l y: 0.456 of inner words prefixed, H(prefix) 1.751 bits, 7 prefixes
+    word before, last unit              |    27 values | I +0.127
+    word before, end7                   |     7 values | I +0.108
+    word before, mask                   |    30 values | I +0.072
+    word before, edit                   |    68 values | I +0.114
+    word before, word                   |  1022 values | I +0.086
+    word itself, first unit of the core |    32 values | I +0.632
+    word itself, class of the core      |     5 values | I +0.556
+    word itself, whole core             |   766 values | I +0.459
+    I(prefix; last unit before | first unit of the core) +0.104; I(prefix; first unit of the core | last unit before) +0.537
+    guessed on a page left out: most frequent 0.544, after the last unit before 0.543, by the first unit of the core 0.691, by both 0.744, after the last unit before, prefixed words only 0.027
+    inner words: 3775 words: - 0.544, o 0.232, qo 0.161, l 0.029, y 0.017, ol 0.013, q 0.004
+    first word of another line: 404 words: - 0.522, y 0.213, o 0.186, qo 0.052, ol 0.020, l 0.005, q 0.002 | apart from the inner words 0.203, random inner words 0.033 (max 0.072), above 200 of 200
+  cut qo o l y a: 0.554 of inner words prefixed, H(prefix) 2.427 bits, 27 prefixes
+    word before, last unit              |    27 values | I +0.208
+    word before, end7                   |     7 values | I +0.179
+    word before, mask                   |    30 values | I +0.088
+    word before, edit                   |    68 values | I +0.128
+    word before, word                   |  1022 values | I +0.123
+    word itself, first unit of the core |    28 values | I +0.978
+    word itself, class of the core      |     5 values | I +0.669
+    word itself, whole core             |   724 values | I +0.650
+    I(prefix; last unit before | first unit of the core) +0.130; I(prefix; first unit of the core | last unit before) +0.784
+    guessed on a page left out: most frequent 0.446, after the last unit before 0.450, by the first unit of the core 0.617, by both 0.676, after the last unit before, prefixed words only 0.035
+    inner words: 3775 words: - 0.446, o 0.230, qo 0.159, l 0.029, aiin 0.026, al 0.025, ar 0.020
+    first word of another line: 404 words: - 0.520, y 0.208, o 0.181, qo 0.052, ol 0.020, l 0.005, o+ain 0.002 | apart from the inner words 0.281, random inner words 0.052 (max 0.092), above 200 of 200
+  cut edit: 0.314 of inner words prefixed, H(prefix) 1.283 bits, 4 prefixes
+    word before, last unit              |    27 values | I +0.099
+    word before, end7                   |     7 values | I +0.090
+    word before, mask                   |    30 values | I +0.062
+    word before, edit                   |    68 values | I +0.093
+    word before, word                   |  1022 values | I +0.073
+    word itself, first unit of the core |    31 values | I +0.685
+    word itself, class of the core      |     5 values | I +0.673
+    word itself, whole core             |   887 values | I +0.471
+    I(prefix; last unit before | first unit of the core) +0.050; I(prefix; first unit of the core | last unit before) +0.559
+    guessed on a page left out: most frequent 0.686, after the last unit before 0.686, by the first unit of the core 0.833, by both 0.856, after the last unit before, prefixed words only 0.000
+    inner words: 3775 words: - 0.686, o 0.160, qo 0.139, y 0.015
+    first word of another line: 404 words: - 0.641, y 0.203, o 0.106, qo 0.050 | apart from the inner words 0.188, random inner words 0.024 (max 0.072), above 200 of 200
+== f57r+f88v+f66r, raw: 3 pages, 507 words, 447 pairs inside lines
+  cut q: 0.145 of inner words prefixed, H(prefix) 0.598 bits, 2 prefixes
+    word before, last unit              |    16 values | I +0.008
+    word before, end7                   |     7 values | I +0.020
+    word before, mask                   |    24 values | I +0.004
+    word before, edit                   |    44 values | I +0.014
+    word before, word                   |   311 values | I -0.046
+    word itself, first unit of the core |    24 values | I +0.276
+    word itself, class of the core      |     5 values | I +0.204
+    word itself, whole core             |   300 values | I +0.071
+    I(prefix; last unit before | first unit of the core) +0.004; I(prefix; first unit of the core | last unit before) +0.202
+    guessed on a page left out: most frequent 0.855, after the last unit before 0.855, by the first unit of the core 0.834, by both 0.846, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.855, q 0.145
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.145, random inner words 0.087 (max 0.355), above 132 of 200
+    first word of another line: 50 words: - 0.820, q 0.180 | apart from the inner words 0.035, random inner words 0.039 (max 0.135), above 91 of 200
+  cut qo: 0.145 of inner words prefixed, H(prefix) 0.615 bits, 3 prefixes
+    word before, last unit              |    16 values | I +0.017
+    word before, end7                   |     7 values | I +0.030
+    word before, mask                   |    24 values | I +0.004
+    word before, edit                   |    44 values | I +0.019
+    word before, word                   |   311 values | I -0.044
+    word itself, first unit of the core |    24 values | I +0.384
+    word itself, class of the core      |     5 values | I +0.359
+    word itself, whole core             |   309 values | I +0.128
+    I(prefix; last unit before | first unit of the core) -0.023; I(prefix; first unit of the core | last unit before) +0.287
+    guessed on a page left out: most frequent 0.855, after the last unit before 0.855, by the first unit of the core 0.924, by both 0.924, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.855, qo 0.143, q 0.002
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.145, random inner words 0.092 (max 0.357), above 134 of 200
+    first word of another line: 50 words: - 0.820, qo 0.180 | apart from the inner words 0.037, random inner words 0.038 (max 0.137), above 98 of 200
+  cut qo o: 0.282 of inner words prefixed, H(prefix) 1.156 bits, 4 prefixes
+    word before, last unit              |    16 values | I +0.008
+    word before, end7                   |     7 values | I +0.021
+    word before, mask                   |    24 values | I +0.005
+    word before, edit                   |    44 values | I +0.008
+    word before, word                   |   311 values | I -0.029
+    word itself, first unit of the core |    23 values | I +0.491
+    word itself, class of the core      |     5 values | I +0.464
+    word itself, whole core             |   285 values | I +0.169
+    I(prefix; last unit before | first unit of the core) -0.022; I(prefix; first unit of the core | last unit before) +0.397
+    guessed on a page left out: most frequent 0.718, after the last unit before 0.718, by the first unit of the core 0.765, by both 0.758, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.718, qo 0.143, o 0.136, q 0.002
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.282, random inner words 0.142 (max 0.420), above 190 of 200
+    first word of another line: 50 words: - 0.780, qo 0.180, o 0.040 | apart from the inner words 0.099, random inner words 0.062 (max 0.180), above 166 of 200
+  cut qo o l y: 0.349 of inner words prefixed, H(prefix) 1.599 bits, 7 prefixes
+    word before, last unit              |    16 values | I +0.010
+    word before, end7                   |     7 values | I +0.036
+    word before, mask                   |    24 values | I +0.020
+    word before, edit                   |    44 values | I +0.005
+    word before, word                   |   311 values | I -0.043
+    word itself, first unit of the core |    24 values | I +0.514
+    word itself, class of the core      |     5 values | I +0.490
+    word itself, whole core             |   269 values | I +0.149
+    I(prefix; last unit before | first unit of the core) -0.037; I(prefix; first unit of the core | last unit before) +0.402
+    guessed on a page left out: most frequent 0.651, after the last unit before 0.651, by the first unit of the core 0.729, by both 0.714, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.651, qo 0.143, o 0.125, l 0.040, y 0.027, ol 0.011, q 0.002
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.349, random inner words 0.212 (max 0.405), above 191 of 200
+    first word of another line: 50 words: - 0.620, qo 0.180, y 0.140, o 0.040, l 0.020 | apart from the inner words 0.150, random inner words 0.091 (max 0.211), above 185 of 200
+  cut qo o l y a: 0.383 of inner words prefixed, H(prefix) 1.878 bits, 14 prefixes
+    word before, last unit              |    16 values | I +0.035
+    word before, end7                   |     7 values | I +0.056
+    word before, mask                   |    24 values | I +0.001
+    word before, edit                   |    44 values | I -0.011
+    word before, word                   |   311 values | I -0.038
+    word itself, first unit of the core |    20 values | I +0.626
+    word itself, class of the core      |     4 values | I +0.521
+    word itself, whole core             |   262 values | I +0.162
+    I(prefix; last unit before | first unit of the core) -0.023; I(prefix; first unit of the core | last unit before) +0.469
+    guessed on a page left out: most frequent 0.617, after the last unit before 0.604, by the first unit of the core 0.698, by both 0.680, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.617, qo 0.143, o 0.125, l 0.040, y 0.027, al 0.009, ol 0.009
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.383, random inner words 0.244 (max 0.601), above 188 of 200
+    first word of another line: 50 words: - 0.600, qo 0.160, y 0.140, o 0.040, a 0.020, l 0.020, qo+aiin 0.020 | apart from the inner words 0.166, random inner words 0.118 (max 0.203), above 181 of 200
+  cut edit: 0.264 of inner words prefixed, H(prefix) 1.192 bits, 4 prefixes
+    word before, last unit              |    16 values | I -0.002
+    word before, end7                   |     7 values | I +0.017
+    word before, mask                   |    24 values | I +0.013
+    word before, edit                   |    44 values | I -0.009
+    word before, word                   |   311 values | I -0.021
+    word itself, first unit of the core |    25 values | I +0.522
+    word itself, class of the core      |     5 values | I +0.577
+    word itself, whole core             |   289 values | I +0.158
+    I(prefix; last unit before | first unit of the core) -0.032; I(prefix; first unit of the core | last unit before) +0.390
+    guessed on a page left out: most frequent 0.736, after the last unit before 0.736, by the first unit of the core 0.817, by both 0.805, after the last unit before, prefixed words only 0.000
+    inner words: 447 words: - 0.736, qo 0.134, o 0.103, y 0.027
+    first word of a paragraph: 10 words: - 1.000 | apart from the inner words 0.264, random inner words 0.156 (max 0.370), above 175 of 200
+    first word of another line: 50 words: - 0.740, qo 0.140, y 0.120 | apart from the inner words 0.103, random inner words 0.067 (max 0.216), above 173 of 200
+== f57r+f88v+f66r, clean: 3 pages, 448 words, 398 pairs inside lines
+  cut q: 0.146 of inner words prefixed, H(prefix) 0.599 bits, 2 prefixes
+    word before, last unit              |    13 values | I +0.012
+    word before, end7                   |     7 values | I +0.026
+    word before, mask                   |    22 values | I +0.015
+    word before, edit                   |    40 values | I +0.013
+    word before, word                   |   244 values | I -0.024
+    word itself, first unit of the core |    22 values | I +0.293
+    word itself, class of the core      |     5 values | I +0.223
+    word itself, whole core             |   235 values | I +0.118
+    I(prefix; last unit before | first unit of the core) +0.005; I(prefix; first unit of the core | last unit before) +0.211
+    guessed on a page left out: most frequent 0.854, after the last unit before 0.854, by the first unit of the core 0.879, by both 0.879, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.854, q 0.146
+    first word of another line: 50 words: - 0.820, q 0.180 | apart from the inner words 0.034, random inner words 0.034 (max 0.134), above 102 of 200
+  cut qo: 0.146 of inner words prefixed, H(prefix) 0.617 bits, 3 prefixes
+    word before, last unit              |    13 values | I +0.023
+    word before, end7                   |     7 values | I +0.039
+    word before, mask                   |    22 values | I +0.013
+    word before, edit                   |    40 values | I +0.024
+    word before, word                   |   244 values | I -0.031
+    word itself, first unit of the core |    23 values | I +0.397
+    word itself, class of the core      |     5 values | I +0.366
+    word itself, whole core             |   241 values | I +0.182
+    I(prefix; last unit before | first unit of the core) -0.012; I(prefix; first unit of the core | last unit before) +0.298
+    guessed on a page left out: most frequent 0.854, after the last unit before 0.854, by the first unit of the core 0.932, by both 0.932, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.854, qo 0.143, q 0.003
+    first word of another line: 50 words: - 0.820, qo 0.180 | apart from the inner words 0.037, random inner words 0.040 (max 0.137), above 92 of 200
+  cut qo o: 0.264 of inner words prefixed, H(prefix) 1.112 bits, 4 prefixes
+    word before, last unit              |    13 values | I +0.012
+    word before, end7                   |     7 values | I +0.030
+    word before, mask                   |    22 values | I +0.006
+    word before, edit                   |    40 values | I -0.003
+    word before, word                   |   244 values | I -0.022
+    word itself, first unit of the core |    22 values | I +0.494
+    word itself, class of the core      |     5 values | I +0.460
+    word itself, whole core             |   223 values | I +0.191
+    I(prefix; last unit before | first unit of the core) -0.003; I(prefix; first unit of the core | last unit before) +0.405
+    guessed on a page left out: most frequent 0.736, after the last unit before 0.736, by the first unit of the core 0.786, by both 0.779, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.736, qo 0.143, o 0.118, q 0.003
+    first word of another line: 50 words: - 0.780, qo 0.180, o 0.040 | apart from the inner words 0.081, random inner words 0.059 (max 0.179), above 149 of 200
+  cut qo o l y: 0.289 of inner words prefixed, H(prefix) 1.323 bits, 7 prefixes
+    word before, last unit              |    13 values | I +0.023
+    word before, end7                   |     7 values | I +0.035
+    word before, mask                   |    22 values | I +0.019
+    word before, edit                   |    40 values | I +0.005
+    word before, word                   |   244 values | I -0.042
+    word itself, first unit of the core |    22 values | I +0.509
+    word itself, class of the core      |     5 values | I +0.490
+    word itself, whole core             |   219 values | I +0.177
+    I(prefix; last unit before | first unit of the core) -0.002; I(prefix; first unit of the core | last unit before) +0.395
+    guessed on a page left out: most frequent 0.711, after the last unit before 0.711, by the first unit of the core 0.764, by both 0.751, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.711, qo 0.143, o 0.113, y 0.018, l 0.008, ol 0.005, q 0.003
+    first word of another line: 50 words: - 0.640, qo 0.180, y 0.140, o 0.040 | apart from the inner words 0.159, random inner words 0.078 (max 0.196), above 196 of 200
+  cut qo o l y a: 0.334 of inner words prefixed, H(prefix) 1.671 bits, 13 prefixes
+    word before, last unit              |    13 values | I +0.061
+    word before, end7                   |     7 values | I +0.058
+    word before, mask                   |    22 values | I -0.019
+    word before, edit                   |    40 values | I -0.016
+    word before, word                   |   244 values | I -0.053
+    word itself, first unit of the core |    18 values | I +0.657
+    word itself, class of the core      |     4 values | I +0.529
+    word itself, whole core             |   212 values | I +0.210
+    I(prefix; last unit before | first unit of the core) +0.010; I(prefix; first unit of the core | last unit before) +0.474
+    guessed on a page left out: most frequent 0.666, after the last unit before 0.651, by the first unit of the core 0.721, by both 0.706, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.666, qo 0.143, o 0.113, y 0.018, al 0.013, ar 0.013, aiin 0.010
+    first word of another line: 50 words: - 0.620, qo 0.160, y 0.140, o 0.040, a 0.020, qo+aiin 0.020 | apart from the inner words 0.174, random inner words 0.103 (max 0.234), above 192 of 200
+  cut edit: 0.234 of inner words prefixed, H(prefix) 1.082 bits, 4 prefixes
+    word before, last unit              |    13 values | I +0.011
+    word before, end7                   |     7 values | I +0.026
+    word before, mask                   |    22 values | I +0.004
+    word before, edit                   |    40 values | I -0.004
+    word before, word                   |   244 values | I -0.015
+    word itself, first unit of the core |    23 values | I +0.502
+    word itself, class of the core      |     5 values | I +0.547
+    word itself, whole core             |   226 values | I +0.194
+    I(prefix; last unit before | first unit of the core) -0.018; I(prefix; first unit of the core | last unit before) +0.346
+    guessed on a page left out: most frequent 0.766, after the last unit before 0.766, by the first unit of the core 0.849, by both 0.834, after the last unit before, prefixed words only 0.000
+    inner words: 398 words: - 0.766, qo 0.133, o 0.083, y 0.018
+    first word of another line: 50 words: - 0.740, qo 0.140, y 0.120 | apart from the inner words 0.109, random inner words 0.060 (max 0.146), above 183 of 200
+== book hand 1, raw: 112 pages, 10573 words, 9096 pairs inside lines
+  cut q: 0.090 of inner words prefixed, H(prefix) 0.435 bits, 2 prefixes
+    word before, last unit              |    31 values | I +0.013
+    word before, end7                   |     7 values | I +0.013
+    word before, mask                   |    29 values | I +0.005
+    word before, edit                   |    66 values | I +0.018
+    word before, word                   |  2584 values | I +0.018
+    word itself, first unit of the core |    36 values | I +0.183
+    word itself, class of the core      |     5 values | I +0.103
+    word itself, whole core             |  2428 values | I +0.141
+    I(prefix; last unit before | first unit of the core) +0.014; I(prefix; first unit of the core | last unit before) +0.167
+    guessed on a page left out: most frequent 0.910, after the last unit before 0.910, by the first unit of the core 0.910, by both 0.908, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.910, q 0.090
+    first word of a paragraph: 227 words: - 0.960, q 0.040 | apart from the inner words 0.050, random inner words 0.014 (max 0.043), above 200 of 200
+    first word of another line: 1250 words: - 0.845, q 0.155 | apart from the inner words 0.066, random inner words 0.006 (max 0.020), above 200 of 200
+  cut qo: 0.090 of inner words prefixed, H(prefix) 0.459 bits, 3 prefixes
+    word before, last unit              |    31 values | I +0.013
+    word before, end7                   |     7 values | I +0.014
+    word before, mask                   |    29 values | I +0.005
+    word before, edit                   |    66 values | I +0.019
+    word before, word                   |  2584 values | I +0.016
+    word itself, first unit of the core |    36 values | I +0.173
+    word itself, class of the core      |     5 values | I +0.153
+    word itself, whole core             |  2388 values | I +0.114
+    I(prefix; last unit before | first unit of the core) +0.009; I(prefix; first unit of the core | last unit before) +0.164
+    guessed on a page left out: most frequent 0.910, after the last unit before 0.910, by the first unit of the core 0.909, by both 0.920, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.910, qo 0.086, q 0.004
+    first word of a paragraph: 227 words: - 0.960, qo 0.040 | apart from the inner words 0.050, random inner words 0.017 (max 0.055), above 198 of 200
+    first word of another line: 1250 words: - 0.845, qo 0.145, q 0.010 | apart from the inner words 0.066, random inner words 0.006 (max 0.020), above 200 of 200
+  cut qo o: 0.243 of inner words prefixed, H(prefix) 1.054 bits, 4 prefixes
+    word before, last unit              |    31 values | I +0.018
+    word before, end7                   |     7 values | I +0.017
+    word before, mask                   |    29 values | I +0.008
+    word before, edit                   |    66 values | I +0.021
+    word before, word                   |  2584 values | I +0.021
+    word itself, first unit of the core |    38 values | I +0.394
+    word itself, class of the core      |     5 values | I +0.290
+    word itself, whole core             |  2195 values | I +0.287
+    I(prefix; last unit before | first unit of the core) +0.048; I(prefix; first unit of the core | last unit before) +0.415
+    guessed on a page left out: most frequent 0.757, after the last unit before 0.757, by the first unit of the core 0.802, by both 0.829, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.757, o 0.153, qo 0.086, q 0.004
+    first word of a paragraph: 227 words: - 0.934, qo 0.040, o 0.026 | apart from the inner words 0.177, random inner words 0.028 (max 0.088), above 200 of 200
+    first word of another line: 1250 words: - 0.649, o 0.196, qo 0.145, q 0.010 | apart from the inner words 0.108, random inner words 0.012 (max 0.034), above 200 of 200
+  cut qo o l y: 0.288 of inner words prefixed, H(prefix) 1.392 bits, 8 prefixes
+    word before, last unit              |    31 values | I +0.026
+    word before, end7                   |     7 values | I +0.022
+    word before, mask                   |    29 values | I +0.010
+    word before, edit                   |    66 values | I +0.022
+    word before, word                   |  2584 values | I +0.016
+    word itself, first unit of the core |    38 values | I +0.420
+    word itself, class of the core      |     5 values | I +0.335
+    word itself, whole core             |  2010 values | I +0.304
+    I(prefix; last unit before | first unit of the core) +0.057; I(prefix; first unit of the core | last unit before) +0.435
+    guessed on a page left out: most frequent 0.712, after the last unit before 0.712, by the first unit of the core 0.749, by both 0.771, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.712, o 0.139, qo 0.085, y 0.040, ol 0.014, l 0.005, q 0.004
+    first word of a paragraph: 227 words: - 0.916, qo 0.040, o 0.026, y 0.013, l 0.004 | apart from the inner words 0.204, random inner words 0.040 (max 0.089), above 200 of 200
+    first word of another line: 1250 words: - 0.481, o 0.186, y 0.162, qo 0.145, q 0.010, ol 0.010, l 0.006 | apart from the inner words 0.236, random inner words 0.017 (max 0.041), above 200 of 200
+  cut qo o l y a: 0.309 of inner words prefixed, H(prefix) 1.618 bits, 31 prefixes
+    word before, last unit              |    31 values | I +0.047
+    word before, end7                   |     7 values | I +0.039
+    word before, mask                   |    29 values | I +0.013
+    word before, edit                   |    66 values | I +0.025
+    word before, word                   |  2584 values | I +0.015
+    word itself, first unit of the core |    32 values | I +0.551
+    word itself, class of the core      |     5 values | I +0.377
+    word itself, whole core             |  1977 values | I +0.361
+    I(prefix; last unit before | first unit of the core) +0.063; I(prefix; first unit of the core | last unit before) +0.521
+    guessed on a page left out: most frequent 0.691, after the last unit before 0.691, by the first unit of the core 0.736, by both 0.759, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.691, o 0.138, qo 0.084, y 0.039, ol 0.013, aiin 0.008, l 0.005
+    first word of a paragraph: 227 words: - 0.916, qo 0.035, o 0.026, y 0.013, qo+ar 0.004, l 0.004 | apart from the inner words 0.229, random inner words 0.055 (max 0.107), above 200 of 200
+    first word of another line: 1250 words: - 0.480, o 0.177, y 0.160, qo 0.142, q 0.010, ol 0.008, l 0.006 | apart from the inner words 0.238, random inner words 0.023 (max 0.042), above 200 of 200
+  cut edit: 0.196 of inner words prefixed, H(prefix) 1.006 bits, 4 prefixes
+    word before, last unit              |    31 values | I +0.016
+    word before, end7                   |     7 values | I +0.015
+    word before, mask                   |    29 values | I +0.006
+    word before, edit                   |    66 values | I +0.016
+    word before, word                   |  2584 values | I +0.010
+    word itself, first unit of the core |    37 values | I +0.459
+    word itself, class of the core      |     5 values | I +0.463
+    word itself, whole core             |  2228 values | I +0.292
+    I(prefix; last unit before | first unit of the core) +0.031; I(prefix; first unit of the core | last unit before) +0.429
+    guessed on a page left out: most frequent 0.804, after the last unit before 0.804, by the first unit of the core 0.828, by both 0.845, after the last unit before, prefixed words only 0.000
+    inner words: 9096 words: - 0.804, o 0.096, qo 0.065, y 0.036
+    first word of a paragraph: 227 words: - 0.943, qo 0.035, o 0.018, y 0.004 | apart from the inner words 0.139, random inner words 0.029 (max 0.081), above 200 of 200
+    first word of another line: 1250 words: - 0.619, y 0.134, qo 0.131, o 0.115 | apart from the inner words 0.184, random inner words 0.011 (max 0.035), above 200 of 200
+== book hand 1, clean: 112 pages, 9017 words, 7767 pairs inside lines
+  cut q: 0.084 of inner words prefixed, H(prefix) 0.417 bits, 2 prefixes
+    word before, last unit              |    29 values | I +0.013
+    word before, end7                   |     7 values | I +0.014
+    word before, mask                   |    28 values | I +0.006
+    word before, edit                   |    63 values | I +0.019
+    word before, word                   |  1870 values | I +0.023
+    word itself, first unit of the core |    34 values | I +0.177
+    word itself, class of the core      |     5 values | I +0.101
+    word itself, whole core             |  1743 values | I +0.147
+    I(prefix; last unit before | first unit of the core) +0.016; I(prefix; first unit of the core | last unit before) +0.162
+    guessed on a page left out: most frequent 0.916, after the last unit before 0.916, by the first unit of the core 0.916, by both 0.918, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.916, q 0.084
+    first word of another line: 1250 words: - 0.845, q 0.155 | apart from the inner words 0.071, random inner words 0.006 (max 0.022), above 200 of 200
+  cut qo: 0.084 of inner words prefixed, H(prefix) 0.437 bits, 3 prefixes
+    word before, last unit              |    29 values | I +0.014
+    word before, end7                   |     7 values | I +0.015
+    word before, mask                   |    28 values | I +0.006
+    word before, edit                   |    63 values | I +0.019
+    word before, word                   |  1870 values | I +0.021
+    word itself, first unit of the core |    34 values | I +0.166
+    word itself, class of the core      |     5 values | I +0.149
+    word itself, whole core             |  1708 values | I +0.116
+    I(prefix; last unit before | first unit of the core) +0.011; I(prefix; first unit of the core | last unit before) +0.158
+    guessed on a page left out: most frequent 0.916, after the last unit before 0.916, by the first unit of the core 0.916, by both 0.926, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.916, qo 0.081, q 0.003
+    first word of another line: 1250 words: - 0.845, qo 0.145, q 0.010 | apart from the inner words 0.071, random inner words 0.006 (max 0.023), above 200 of 200
+  cut qo o: 0.232 of inner words prefixed, H(prefix) 1.022 bits, 4 prefixes
+    word before, last unit              |    29 values | I +0.019
+    word before, end7                   |     7 values | I +0.018
+    word before, mask                   |    28 values | I +0.008
+    word before, edit                   |    63 values | I +0.020
+    word before, word                   |  1870 values | I +0.020
+    word itself, first unit of the core |    35 values | I +0.382
+    word itself, class of the core      |     5 values | I +0.279
+    word itself, whole core             |  1551 values | I +0.288
+    I(prefix; last unit before | first unit of the core) +0.049; I(prefix; first unit of the core | last unit before) +0.400
+    guessed on a page left out: most frequent 0.768, after the last unit before 0.767, by the first unit of the core 0.809, by both 0.838, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.768, o 0.148, qo 0.081, q 0.003
+    first word of another line: 1250 words: - 0.649, o 0.196, qo 0.145, q 0.010 | apart from the inner words 0.119, random inner words 0.011 (max 0.036), above 200 of 200
+  cut qo o l y: 0.270 of inner words prefixed, H(prefix) 1.266 bits, 8 prefixes
+    word before, last unit              |    29 values | I +0.022
+    word before, end7                   |     7 values | I +0.020
+    word before, mask                   |    28 values | I +0.009
+    word before, edit                   |    63 values | I +0.020
+    word before, word                   |  1870 values | I +0.012
+    word itself, first unit of the core |    35 values | I +0.422
+    word itself, class of the core      |     5 values | I +0.328
+    word itself, whole core             |  1449 values | I +0.312
+    I(prefix; last unit before | first unit of the core) +0.056; I(prefix; first unit of the core | last unit before) +0.433
+    guessed on a page left out: most frequent 0.730, after the last unit before 0.729, by the first unit of the core 0.769, by both 0.799, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.730, o 0.146, qo 0.081, y 0.037, q 0.003, ol 0.002, l 0.001
+    first word of another line: 1250 words: - 0.486, o 0.194, y 0.162, qo 0.145, q 0.010, ol 0.002 | apart from the inner words 0.245, random inner words 0.014 (max 0.037), above 200 of 200
+  cut qo o l y a: 0.294 of inner words prefixed, H(prefix) 1.498 bits, 26 prefixes
+    word before, last unit              |    29 values | I +0.043
+    word before, end7                   |     7 values | I +0.036
+    word before, mask                   |    28 values | I +0.010
+    word before, edit                   |    63 values | I +0.023
+    word before, word                   |  1870 values | I +0.012
+    word itself, first unit of the core |    29 values | I +0.564
+    word itself, class of the core      |     5 values | I +0.372
+    word itself, whole core             |  1428 values | I +0.384
+    I(prefix; last unit before | first unit of the core) +0.058; I(prefix; first unit of the core | last unit before) +0.530
+    guessed on a page left out: most frequent 0.706, after the last unit before 0.705, by the first unit of the core 0.756, by both 0.786, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.706, o 0.145, qo 0.080, y 0.037, aiin 0.010, ar 0.005, al 0.003
+    first word of another line: 1250 words: - 0.486, o 0.185, y 0.160, qo 0.142, q 0.010, o+aiin 0.005, o+ain 0.002 | apart from the inner words 0.246, random inner words 0.020 (max 0.044), above 200 of 200
+  cut edit: 0.184 of inner words prefixed, H(prefix) 0.961 bits, 4 prefixes
+    word before, last unit              |    29 values | I +0.018
+    word before, end7                   |     7 values | I +0.016
+    word before, mask                   |    28 values | I +0.007
+    word before, edit                   |    63 values | I +0.017
+    word before, word                   |  1870 values | I +0.012
+    word itself, first unit of the core |    35 values | I +0.440
+    word itself, class of the core      |     5 values | I +0.445
+    word itself, whole core             |  1580 values | I +0.297
+    I(prefix; last unit before | first unit of the core) +0.030; I(prefix; first unit of the core | last unit before) +0.404
+    guessed on a page left out: most frequent 0.816, after the last unit before 0.816, by the first unit of the core 0.835, by both 0.856, after the last unit before, prefixed words only 0.000
+    inner words: 7767 words: - 0.816, o 0.088, qo 0.062, y 0.033
+    first word of another line: 1250 words: - 0.619, y 0.134, qo 0.131, o 0.115 | apart from the inner words 0.197, random inner words 0.011 (max 0.027), above 200 of 200
+== book hand 2, raw: 46 pages, 10843 words, 9615 pairs inside lines
+  cut q: 0.196 of inner words prefixed, H(prefix) 0.715 bits, 2 prefixes
+    word before, last unit              |    31 values | I +0.086
+    word before, end7                   |     7 values | I +0.088
+    word before, mask                   |    29 values | I +0.050
+    word before, edit                   |    65 values | I +0.099
+    word before, word                   |  2122 values | I +0.102
+    word itself, first unit of the core |    33 values | I +0.266
+    word itself, class of the core      |     5 values | I +0.182
+    word itself, whole core             |  1926 values | I +0.255
+    I(prefix; last unit before | first unit of the core) +0.066; I(prefix; first unit of the core | last unit before) +0.230
+    guessed on a page left out: most frequent 0.804, after the last unit before 0.804, by the first unit of the core 0.804, by both 0.868, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.804, q 0.196
+    first word of a paragraph: 169 words: - 0.923, q 0.077 | apart from the inner words 0.119, random inner words 0.026 (max 0.117), above 200 of 200
+    first word of another line: 1059 words: - 0.794, q 0.206 | apart from the inner words 0.009, random inner words 0.009 (max 0.040), above 123 of 200
+  cut qo: 0.196 of inner words prefixed, H(prefix) 0.752 bits, 3 prefixes
+    word before, last unit              |    31 values | I +0.087
+    word before, end7                   |     7 values | I +0.089
+    word before, mask                   |    29 values | I +0.050
+    word before, edit                   |    65 values | I +0.099
+    word before, word                   |  2122 values | I +0.100
+    word itself, first unit of the core |    33 values | I +0.446
+    word itself, class of the core      |     5 values | I +0.378
+    word itself, whole core             |  1920 values | I +0.386
+    I(prefix; last unit before | first unit of the core) +0.018; I(prefix; first unit of the core | last unit before) +0.369
+    guessed on a page left out: most frequent 0.804, after the last unit before 0.804, by the first unit of the core 0.916, by both 0.922, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.804, qo 0.191, q 0.006
+    first word of a paragraph: 169 words: - 0.923, qo 0.065, q 0.012 | apart from the inner words 0.126, random inner words 0.026 (max 0.099), above 200 of 200
+    first word of another line: 1059 words: - 0.794, qo 0.203, q 0.003 | apart from the inner words 0.012, random inner words 0.009 (max 0.037), above 149 of 200
+  cut qo o: 0.432 of inner words prefixed, H(prefix) 1.454 bits, 4 prefixes
+    word before, last unit              |    31 values | I +0.092
+    word before, end7                   |     7 values | I +0.093
+    word before, mask                   |    29 values | I +0.052
+    word before, edit                   |    65 values | I +0.101
+    word before, word                   |  2122 values | I +0.105
+    word itself, first unit of the core |    34 values | I +0.615
+    word itself, class of the core      |     5 values | I +0.500
+    word itself, whole core             |  1710 values | I +0.539
+    I(prefix; last unit before | first unit of the core) +0.096; I(prefix; first unit of the core | last unit before) +0.601
+    guessed on a page left out: most frequent 0.568, after the last unit before 0.567, by the first unit of the core 0.743, by both 0.781, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.568, o 0.236, qo 0.191, q 0.006
+    first word of a paragraph: 169 words: - 0.864, qo 0.065, o 0.059, q 0.012 | apart from the inner words 0.302, random inner words 0.042 (max 0.095), above 200 of 200
+    first word of another line: 1059 words: - 0.700, qo 0.203, o 0.094, q 0.003 | apart from the inner words 0.144, random inner words 0.015 (max 0.044), above 200 of 200
+  cut qo o l y: 0.504 of inner words prefixed, H(prefix) 2.064 bits, 8 prefixes
+    word before, last unit              |    31 values | I +0.118
+    word before, end7                   |     7 values | I +0.119
+    word before, mask                   |    29 values | I +0.068
+    word before, edit                   |    65 values | I +0.126
+    word before, word                   |  2122 values | I +0.114
+    word itself, first unit of the core |    34 values | I +0.660
+    word itself, class of the core      |     5 values | I +0.520
+    word itself, whole core             |  1480 values | I +0.562
+    I(prefix; last unit before | first unit of the core) +0.123; I(prefix; first unit of the core | last unit before) +0.638
+    guessed on a page left out: most frequent 0.496, after the last unit before 0.495, by the first unit of the core 0.664, by both 0.692, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.496, o 0.185, qo 0.182, ol 0.051, l 0.041, y 0.031, qol 0.008
+    first word of a paragraph: 169 words: - 0.864, qo 0.065, o 0.059, q 0.012 | apart from the inner words 0.374, random inner words 0.063 (max 0.146), above 200 of 200
+    first word of another line: 1059 words: - 0.537, qo 0.196, y 0.124, o 0.071, l 0.039, ol 0.024, qol 0.007 | apart from the inner words 0.148, random inner words 0.024 (max 0.054), above 200 of 200
+  cut qo o l y a: 0.559 of inner words prefixed, H(prefix) 2.510 bits, 40 prefixes
+    word before, last unit              |    31 values | I +0.185
+    word before, end7                   |     7 values | I +0.182
+    word before, mask                   |    29 values | I +0.085
+    word before, edit                   |    65 values | I +0.147
+    word before, word                   |  2122 values | I +0.134
+    word itself, first unit of the core |    33 values | I +0.886
+    word itself, class of the core      |     5 values | I +0.596
+    word itself, whole core             |  1414 values | I +0.693
+    I(prefix; last unit before | first unit of the core) +0.137; I(prefix; first unit of the core | last unit before) +0.779
+    guessed on a page left out: most frequent 0.441, after the last unit before 0.440, by the first unit of the core 0.626, by both 0.656, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.441, o 0.185, qo 0.182, ol 0.047, l 0.039, y 0.031, aiin 0.016
+    first word of a paragraph: 169 words: - 0.864, qo 0.065, o 0.059, q 0.012 | apart from the inner words 0.429, random inner words 0.086 (max 0.177), above 200 of 200
+    first word of another line: 1059 words: - 0.534, qo 0.193, y 0.122, o 0.066, l 0.038, ol 0.023, qol 0.007 | apart from the inner words 0.206, random inner words 0.037 (max 0.060), above 200 of 200
+  cut edit: 0.313 of inner words prefixed, H(prefix) 1.317 bits, 4 prefixes
+    word before, last unit              |    31 values | I +0.081
+    word before, end7                   |     7 values | I +0.081
+    word before, mask                   |    29 values | I +0.041
+    word before, edit                   |    65 values | I +0.087
+    word before, word                   |  2122 values | I +0.078
+    word itself, first unit of the core |    34 values | I +0.671
+    word itself, class of the core      |     5 values | I +0.660
+    word itself, whole core             |  1809 values | I +0.499
+    I(prefix; last unit before | first unit of the core) +0.054; I(prefix; first unit of the core | last unit before) +0.603
+    guessed on a page left out: most frequent 0.687, after the last unit before 0.687, by the first unit of the core 0.817, by both 0.839, after the last unit before, prefixed words only 0.000
+    inner words: 9615 words: - 0.687, qo 0.163, o 0.120, y 0.030
+    first word of a paragraph: 169 words: - 0.888, o 0.059, qo 0.053 | apart from the inner words 0.201, random inner words 0.041 (max 0.118), above 200 of 200
+    first word of another line: 1059 words: - 0.678, qo 0.171, y 0.115, o 0.036 | apart from the inner words 0.093, random inner words 0.016 (max 0.035), above 200 of 200
+== book hand 2, clean: 46 pages, 10162 words, 9103 pairs inside lines
+  cut q: 0.179 of inner words prefixed, H(prefix) 0.677 bits, 2 prefixes
+    word before, last unit              |    30 values | I +0.100
+    word before, end7                   |     7 values | I +0.102
+    word before, mask                   |    29 values | I +0.068
+    word before, edit                   |    64 values | I +0.115
+    word before, word                   |  1417 values | I +0.129
+    word itself, first unit of the core |    32 values | I +0.255
+    word itself, class of the core      |     5 values | I +0.182
+    word itself, whole core             |  1289 values | I +0.276
+    I(prefix; last unit before | first unit of the core) +0.071; I(prefix; first unit of the core | last unit before) +0.211
+    guessed on a page left out: most frequent 0.821, after the last unit before 0.821, by the first unit of the core 0.821, by both 0.882, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.821, q 0.179
+    first word of another line: 1059 words: - 0.794, q 0.206 | apart from the inner words 0.027, random inner words 0.010 (max 0.043), above 193 of 200
+  cut qo: 0.179 of inner words prefixed, H(prefix) 0.712 bits, 3 prefixes
+    word before, last unit              |    30 values | I +0.100
+    word before, end7                   |     7 values | I +0.102
+    word before, mask                   |    29 values | I +0.068
+    word before, edit                   |    64 values | I +0.115
+    word before, word                   |  1417 values | I +0.129
+    word itself, first unit of the core |    32 values | I +0.426
+    word itself, class of the core      |     5 values | I +0.356
+    word itself, whole core             |  1285 values | I +0.384
+    I(prefix; last unit before | first unit of the core) +0.023; I(prefix; first unit of the core | last unit before) +0.340
+    guessed on a page left out: most frequent 0.821, after the last unit before 0.821, by the first unit of the core 0.921, by both 0.930, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.821, qo 0.173, q 0.005
+    first word of another line: 1059 words: - 0.794, qo 0.203, q 0.003 | apart from the inner words 0.030, random inner words 0.009 (max 0.029), above 200 of 200
+  cut qo o: 0.409 of inner words prefixed, H(prefix) 1.415 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.108
+    word before, end7                   |     7 values | I +0.109
+    word before, mask                   |    29 values | I +0.070
+    word before, edit                   |    64 values | I +0.118
+    word before, word                   |  1417 values | I +0.136
+    word itself, first unit of the core |    33 values | I +0.621
+    word itself, class of the core      |     5 values | I +0.509
+    word itself, whole core             |  1136 values | I +0.556
+    I(prefix; last unit before | first unit of the core) +0.100; I(prefix; first unit of the core | last unit before) +0.597
+    guessed on a page left out: most frequent 0.591, after the last unit before 0.590, by the first unit of the core 0.762, by both 0.795, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.591, o 0.230, qo 0.173, q 0.005
+    first word of another line: 1059 words: - 0.700, qo 0.203, o 0.094, q 0.003 | apart from the inner words 0.138, random inner words 0.015 (max 0.052), above 200 of 200
+  cut qo o l y: 0.444 of inner words prefixed, H(prefix) 1.765 bits, 8 prefixes
+    word before, last unit              |    30 values | I +0.119
+    word before, end7                   |     7 values | I +0.120
+    word before, mask                   |    29 values | I +0.074
+    word before, edit                   |    64 values | I +0.128
+    word before, word                   |  1417 values | I +0.139
+    word itself, first unit of the core |    33 values | I +0.675
+    word itself, class of the core      |     5 values | I +0.561
+    word itself, whole core             |  1037 values | I +0.590
+    I(prefix; last unit before | first unit of the core) +0.108; I(prefix; first unit of the core | last unit before) +0.631
+    guessed on a page left out: most frequent 0.556, after the last unit before 0.555, by the first unit of the core 0.712, by both 0.745, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.556, o 0.207, qo 0.170, y 0.027, ol 0.023, l 0.008, q 0.005
+    first word of another line: 1059 words: - 0.574, qo 0.200, y 0.124, o 0.086, ol 0.008, qol 0.003, q 0.003 | apart from the inner words 0.145, random inner words 0.022 (max 0.051), above 200 of 200
+  cut qo o l y a: 0.503 of inner words prefixed, H(prefix) 2.200 bits, 24 prefixes
+    word before, last unit              |    30 values | I +0.184
+    word before, end7                   |     7 values | I +0.183
+    word before, mask                   |    29 values | I +0.093
+    word before, edit                   |    64 values | I +0.147
+    word before, word                   |  1417 values | I +0.165
+    word itself, first unit of the core |    31 values | I +0.920
+    word itself, class of the core      |     5 values | I +0.624
+    word itself, whole core             |   997 values | I +0.753
+    I(prefix; last unit before | first unit of the core) +0.119; I(prefix; first unit of the core | last unit before) +0.792
+    guessed on a page left out: most frequent 0.497, after the last unit before 0.497, by the first unit of the core 0.671, by both 0.706, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.497, o 0.207, qo 0.169, y 0.027, ol 0.023, aiin 0.018, ar 0.016
+    first word of another line: 1059 words: - 0.571, qo 0.196, y 0.122, o 0.081, ol 0.008, qol 0.003, q 0.003 | apart from the inner words 0.206, random inner words 0.031 (max 0.055), above 200 of 200
+  cut edit: 0.279 of inner words prefixed, H(prefix) 1.227 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.103
+    word before, end7                   |     7 values | I +0.101
+    word before, mask                   |    29 values | I +0.057
+    word before, edit                   |    64 values | I +0.105
+    word before, word                   |  1417 values | I +0.114
+    word itself, first unit of the core |    33 values | I +0.644
+    word itself, class of the core      |     5 values | I +0.631
+    word itself, whole core             |  1182 values | I +0.535
+    I(prefix; last unit before | first unit of the core) +0.053; I(prefix; first unit of the core | last unit before) +0.555
+    guessed on a page left out: most frequent 0.721, after the last unit before 0.720, by the first unit of the core 0.837, by both 0.855, after the last unit before, prefixed words only 0.000
+    inner words: 9103 words: - 0.721, qo 0.147, o 0.107, y 0.026
+    first word of another line: 1059 words: - 0.678, qo 0.171, y 0.115, o 0.036 | apart from the inner words 0.114, random inner words 0.015 (max 0.042), above 200 of 200
+== book hand 3, raw: 31 pages, 11760 words, 10574 pairs inside lines
+  cut q: 0.176 of inner words prefixed, H(prefix) 0.671 bits, 2 prefixes
+    word before, last unit              |    30 values | I +0.066
+    word before, end7                   |     7 values | I +0.068
+    word before, mask                   |    30 values | I +0.042
+    word before, edit                   |    74 values | I +0.075
+    word before, word                   |  2918 values | I +0.069
+    word itself, first unit of the core |    33 values | I +0.245
+    word itself, class of the core      |     5 values | I +0.163
+    word itself, whole core             |  2649 values | I +0.195
+    I(prefix; last unit before | first unit of the core) +0.046; I(prefix; first unit of the core | last unit before) +0.208
+    guessed on a page left out: most frequent 0.824, after the last unit before 0.824, by the first unit of the core 0.824, by both 0.860, after the last unit before, prefixed words only 0.000
+    inner words: 10574 words: - 0.824, q 0.176
+    first word of a paragraph: 294 words: - 0.973, q 0.027 | apart from the inner words 0.149, random inner words 0.019 (max 0.062), above 200 of 200
+    first word of another line: 892 words: - 0.923, q 0.077 | apart from the inner words 0.099, random inner words 0.010 (max 0.035), above 200 of 200
+  cut qo: 0.176 of inner words prefixed, H(prefix) 0.702 bits, 3 prefixes
+    word before, last unit              |    30 values | I +0.065
+    word before, end7                   |     7 values | I +0.068
+    word before, mask                   |    30 values | I +0.042
+    word before, edit                   |    74 values | I +0.075
+    word before, word                   |  2918 values | I +0.065
+    word itself, first unit of the core |    33 values | I +0.407
+    word itself, class of the core      |     5 values | I +0.358
+    word itself, whole core             |  2676 values | I +0.316
+    I(prefix; last unit before | first unit of the core) +0.030; I(prefix; first unit of the core | last unit before) +0.365
+    guessed on a page left out: most frequent 0.824, after the last unit before 0.824, by the first unit of the core 0.919, by both 0.931, after the last unit before, prefixed words only 0.000
+    inner words: 10574 words: - 0.824, qo 0.171, q 0.005
+    first word of a paragraph: 294 words: - 0.973, qo 0.027 | apart from the inner words 0.149, random inner words 0.020 (max 0.071), above 200 of 200
+    first word of another line: 892 words: - 0.923, qo 0.072, q 0.006 | apart from the inner words 0.100, random inner words 0.011 (max 0.037), above 200 of 200
+  cut qo o: 0.418 of inner words prefixed, H(prefix) 1.421 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.080
+    word before, end7                   |     7 values | I +0.077
+    word before, mask                   |    30 values | I +0.049
+    word before, edit                   |    74 values | I +0.081
+    word before, word                   |  2918 values | I +0.094
+    word itself, first unit of the core |    34 values | I +0.547
+    word itself, class of the core      |     5 values | I +0.482
+    word itself, whole core             |  2350 values | I +0.435
+    I(prefix; last unit before | first unit of the core) +0.099; I(prefix; first unit of the core | last unit before) +0.551
+    guessed on a page left out: most frequent 0.582, after the last unit before 0.581, by the first unit of the core 0.729, by both 0.772, after the last unit before, prefixed words only 0.001
+    inner words: 10574 words: - 0.582, o 0.242, qo 0.171, q 0.005
+    first word of a paragraph: 294 words: - 0.952, qo 0.027, o 0.020 | apart from the inner words 0.370, random inner words 0.030 (max 0.091), above 200 of 200
+    first word of another line: 892 words: - 0.760, o 0.163, qo 0.072, q 0.006 | apart from the inner words 0.179, random inner words 0.017 (max 0.043), above 200 of 200
+  cut qo o l y: 0.501 of inner words prefixed, H(prefix) 1.954 bits, 8 prefixes
+    word before, last unit              |    30 values | I +0.109
+    word before, end7                   |     7 values | I +0.105
+    word before, mask                   |    30 values | I +0.063
+    word before, edit                   |    74 values | I +0.105
+    word before, word                   |  2918 values | I +0.101
+    word itself, first unit of the core |    34 values | I +0.577
+    word itself, class of the core      |     5 values | I +0.489
+    word itself, whole core             |  2088 values | I +0.443
+    I(prefix; last unit before | first unit of the core) +0.116; I(prefix; first unit of the core | last unit before) +0.559
+    guessed on a page left out: most frequent 0.499, after the last unit before 0.498, by the first unit of the core 0.650, by both 0.683, after the last unit before, prefixed words only 0.001
+    inner words: 10574 words: - 0.499, o 0.217, qo 0.170, l 0.065, ol 0.025, y 0.019, q 0.005
+    first word of a paragraph: 294 words: - 0.932, qo 0.024, y 0.017, o 0.017, ol 0.003, l 0.003, qol 0.003 | apart from the inner words 0.435, random inner words 0.043 (max 0.091), above 200 of 200
+    first word of another line: 892 words: - 0.561, y 0.185, o 0.129, qo 0.072, ol 0.034, l 0.015, q 0.006 | apart from the inner words 0.237, random inner words 0.024 (max 0.053), above 200 of 200
+  cut qo o l y a: 0.593 of inner words prefixed, H(prefix) 2.628 bits, 51 prefixes
+    word before, last unit              |    30 values | I +0.186
+    word before, end7                   |     7 values | I +0.179
+    word before, mask                   |    30 values | I +0.084
+    word before, edit                   |    74 values | I +0.130
+    word before, word                   |  2918 values | I +0.130
+    word itself, first unit of the core |    32 values | I +0.902
+    word itself, class of the core      |     5 values | I +0.637
+    word itself, whole core             |  1978 values | I +0.614
+    I(prefix; last unit before | first unit of the core) +0.141; I(prefix; first unit of the core | last unit before) +0.789
+    guessed on a page left out: most frequent 0.407, after the last unit before 0.406, by the first unit of the core 0.584, by both 0.622, after the last unit before, prefixed words only 0.023
+    inner words: 10574 words: - 0.407, o 0.214, qo 0.169, l 0.062, al 0.025, ar 0.022, ol 0.021
+    first word of a paragraph: 294 words: - 0.932, qo 0.020, y 0.017, o 0.017, ol 0.003, l 0.003, qol 0.003 | apart from the inner words 0.531, random inner words 0.071 (max 0.120), above 200 of 200
+    first word of another line: 892 words: - 0.556, y 0.180, o 0.120, qo 0.070, ol 0.030, l 0.013, q 0.006 | apart from the inner words 0.337, random inner words 0.042 (max 0.079), above 200 of 200
+  cut edit: 0.346 of inner words prefixed, H(prefix) 1.358 bits, 4 prefixes
+    word before, last unit              |    30 values | I +0.071
+    word before, end7                   |     7 values | I +0.071
+    word before, mask                   |    30 values | I +0.043
+    word before, edit                   |    74 values | I +0.075
+    word before, word                   |  2918 values | I +0.066
+    word itself, first unit of the core |    34 values | I +0.673
+    word itself, class of the core      |     5 values | I +0.659
+    word itself, whole core             |  2471 values | I +0.465
+    I(prefix; last unit before | first unit of the core) +0.057; I(prefix; first unit of the core | last unit before) +0.615
+    guessed on a page left out: most frequent 0.654, after the last unit before 0.654, by the first unit of the core 0.797, by both 0.821, after the last unit before, prefixed words only 0.000
+    inner words: 10574 words: - 0.654, o 0.175, qo 0.153, y 0.018
+    first word of a paragraph: 294 words: - 0.952, qo 0.020, y 0.017, o 0.010 | apart from the inner words 0.298, random inner words 0.031 (max 0.080), above 200 of 200
+    first word of another line: 892 words: - 0.697, y 0.173, o 0.075, qo 0.055 | apart from the inner words 0.198, random inner words 0.016 (max 0.046), above 200 of 200
+== book hand 3, clean: 31 pages, 9343 words, 8451 pairs inside lines
+  cut q: 0.151 of inner words prefixed, H(prefix) 0.613 bits, 2 prefixes
+    word before, last unit              |    28 values | I +0.072
+    word before, end7                   |     7 values | I +0.072
+    word before, mask                   |    30 values | I +0.048
+    word before, edit                   |    74 values | I +0.082
+    word before, word                   |  1774 values | I +0.087
+    word itself, first unit of the core |    32 values | I +0.225
+    word itself, class of the core      |     5 values | I +0.154
+    word itself, whole core             |  1596 values | I +0.213
+    I(prefix; last unit before | first unit of the core) +0.046; I(prefix; first unit of the core | last unit before) +0.181
+    guessed on a page left out: most frequent 0.849, after the last unit before 0.848, by the first unit of the core 0.849, by both 0.876, after the last unit before, prefixed words only 0.000
+    inner words: 8451 words: - 0.849, q 0.151
+    first word of another line: 892 words: - 0.923, q 0.077 | apart from the inner words 0.074, random inner words 0.009 (max 0.030), above 200 of 200
+  cut qo: 0.151 of inner words prefixed, H(prefix) 0.639 bits, 3 prefixes
+    word before, last unit              |    28 values | I +0.072
+    word before, end7                   |     7 values | I +0.072
+    word before, mask                   |    30 values | I +0.048
+    word before, edit                   |    74 values | I +0.082
+    word before, word                   |  1774 values | I +0.085
+    word itself, first unit of the core |    32 values | I +0.378
+    word itself, class of the core      |     5 values | I +0.335
+    word itself, whole core             |  1614 values | I +0.313
+    I(prefix; last unit before | first unit of the core) +0.033; I(prefix; first unit of the core | last unit before) +0.332
+    guessed on a page left out: most frequent 0.849, after the last unit before 0.848, by the first unit of the core 0.929, by both 0.943, after the last unit before, prefixed words only 0.000
+    inner words: 8451 words: - 0.849, qo 0.148, q 0.004
+    first word of another line: 892 words: - 0.923, qo 0.072, q 0.006 | apart from the inner words 0.076, random inner words 0.010 (max 0.037), above 200 of 200
+  cut qo o: 0.387 of inner words prefixed, H(prefix) 1.363 bits, 4 prefixes
+    word before, last unit              |    28 values | I +0.088
+    word before, end7                   |     7 values | I +0.083
+    word before, mask                   |    30 values | I +0.055
+    word before, edit                   |    74 values | I +0.087
+    word before, word                   |  1774 values | I +0.106
+    word itself, first unit of the core |    33 values | I +0.559
+    word itself, class of the core      |     5 values | I +0.491
+    word itself, whole core             |  1402 values | I +0.466
+    I(prefix; last unit before | first unit of the core) +0.098; I(prefix; first unit of the core | last unit before) +0.550
+    guessed on a page left out: most frequent 0.613, after the last unit before 0.610, by the first unit of the core 0.739, by both 0.796, after the last unit before, prefixed words only 0.000
+    inner words: 8451 words: - 0.613, o 0.236, qo 0.148, q 0.004
+    first word of another line: 892 words: - 0.760, o 0.163, qo 0.072, q 0.006 | apart from the inner words 0.149, random inner words 0.017 (max 0.053), above 200 of 200
+  cut qo o l y: 0.434 of inner words prefixed, H(prefix) 1.720 bits, 8 prefixes
+    word before, last unit              |    28 values | I +0.103
+    word before, end7                   |     7 values | I +0.096
+    word before, mask                   |    30 values | I +0.064
+    word before, edit                   |    74 values | I +0.103
+    word before, word                   |  1774 values | I +0.103
+    word itself, first unit of the core |    33 values | I +0.633
+    word itself, class of the core      |     5 values | I +0.553
+    word itself, whole core             |  1283 values | I +0.496
+    I(prefix; last unit before | first unit of the core) +0.103; I(prefix; first unit of the core | last unit before) +0.586
+    guessed on a page left out: most frequent 0.566, after the last unit before 0.565, by the first unit of the core 0.692, by both 0.748, after the last unit before, prefixed words only 0.003
+    inner words: 8451 words: - 0.566, o 0.223, qo 0.147, l 0.029, y 0.018, ol 0.013, q 0.004
+    first word of another line: 892 words: - 0.572, y 0.185, o 0.146, qo 0.072, ol 0.017, q 0.006, l 0.003 | apart from the inner words 0.178, random inner words 0.022 (max 0.052), above 200 of 200
+  cut qo o l y a: 0.539 of inner words prefixed, H(prefix) 2.437 bits, 32 prefixes
+    word before, last unit              |    28 values | I +0.177
+    word before, end7                   |     7 values | I +0.164
+    word before, mask                   |    30 values | I +0.086
+    word before, edit                   |    74 values | I +0.126
+    word before, word                   |  1774 values | I +0.130
+    word itself, first unit of the core |    31 values | I +1.009
+    word itself, class of the core      |     5 values | I +0.692
+    word itself, whole core             |  1220 values | I +0.732
+    I(prefix; last unit before | first unit of the core) +0.123; I(prefix; first unit of the core | last unit before) +0.867
+    guessed on a page left out: most frequent 0.461, after the last unit before 0.463, by the first unit of the core 0.609, by both 0.678, after the last unit before, prefixed words only 0.029
+    inner words: 8451 words: - 0.461, o 0.220, qo 0.146, l 0.029, al 0.028, aiin 0.025, ar 0.024
+    first word of another line: 892 words: - 0.567, y 0.180, o 0.137, qo 0.070, ol 0.017, q 0.006, o+ain 0.003 | apart from the inner words 0.288, random inner words 0.036 (max 0.063), above 200 of 200
+  cut edit: 0.302 of inner words prefixed, H(prefix) 1.260 bits, 4 prefixes
+    word before, last unit              |    28 values | I +0.084
+    word before, end7                   |     7 values | I +0.082
+    word before, mask                   |    30 values | I +0.052
+    word before, edit                   |    74 values | I +0.082
+    word before, word                   |  1774 values | I +0.087
+    word itself, first unit of the core |    33 values | I +0.672
+    word itself, class of the core      |     5 values | I +0.658
+    word itself, whole core             |  1495 values | I +0.515
+    I(prefix; last unit before | first unit of the core) +0.055; I(prefix; first unit of the core | last unit before) +0.594
+    guessed on a page left out: most frequent 0.698, after the last unit before 0.698, by the first unit of the core 0.829, by both 0.856, after the last unit before, prefixed words only 0.000
+    inner words: 8451 words: - 0.698, o 0.155, qo 0.129, y 0.017
+    first word of another line: 892 words: - 0.697, y 0.173, o 0.075, qo 0.055 | apart from the inner words 0.156, random inner words 0.017 (max 0.053), above 200 of 200
