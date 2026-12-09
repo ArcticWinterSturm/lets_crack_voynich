@@ -1,0 +1,136 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+raw text. Per word: the word | prefix | core | its last unit | after the last unit of the word before (^ = the start of the line): the prefix expected (its share there), the share of the prefix that stands | hit | before the first unit of the core: the prefix expected (its share), hit. The shares come from every other page of the same language of the manuscript.
+== cut qo o
+  f57r.3
+    qokeeody     | qo     | keeody     | -y     | after ^    : -     (0.77), stands 0.12 | miss | before k   : qo    (0.54), hit
+    cheooky      | -      | cheooky    | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    sheey        | -      | sheey      | -y     | after y    : -     (0.48), stands 0.48 | hit  | before sh  : -     (0.99), hit
+    okeody       | o      | keody      | -y     | after y    : -     (0.48), stands 0.20 | miss | before k   : qo    (0.54), miss
+    cheody       | -      | cheody     | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    cheeody      | -      | cheeody    | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    cheekeody    | -      | cheekeody  | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+  f57r.4
+    dchos        | -      | dchos      | -s     | after ^    : -     (0.77), stands 0.77 | hit  | before d   : -     (0.89), hit
+    cheocthy     | -      | cheocthy   | -y     | after s    : -     (0.72), stands 0.72 | hit  | before ch  : -     (0.99), hit
+    cheody       | -      | cheody     | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    qoteeody     | qo     | teeody     | -y     | after y    : -     (0.48), stands 0.31 | miss | before t   : o     (0.50), miss
+    octhody      | o      | cthody     | -y     | after y    : -     (0.48), stands 0.20 | miss | before cth : -     (0.61), miss
+    okeeody      | o      | keeody     | -y     | after y    : -     (0.48), stands 0.20 | miss | before k   : qo    (0.54), miss
+    chteody      | -      | chteody    | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    cheody       | -      | cheody     | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    s            | -      | s          | -s     | after y    : -     (0.48), stands 0.48 | hit  | before s   : -     (0.96), hit
+  f57r.5
+    qokcho       | qo     | kcho       | -o     | after ^    : -     (0.77), stands 0.12 | miss | before k   : qo    (0.54), hit
+    d+aiin       | -      | d+aiin     | -aiin  | after o    : -     (0.84), stands 0.84 | hit  | before d   : -     (0.89), hit
+    cheeod+am    | -      | cheeod+am  | -am    | after aiin : -     (0.59), stands 0.59 | hit  | before ch  : -     (0.99), hit
+  f57r.6
+    tcheod+al    | -      | tcheod+al  | -al    | after ^    : -     (0.77), stands 0.77 | hit  | before t   : o     (0.50), miss
+    ok+am        | o      | k+am       | -am    | after al   : -     (0.69), stands 0.23 | miss | before k   : qo    (0.54), miss
+    chckhey      | -      | chckhey    | -y     | after am   : -     (0.58), stands 0.58 | hit  | before ch  : -     (0.99), hit
+    okchdy       | o      | kchdy      | -y     | after y    : -     (0.48), stands 0.20 | miss | before k   : qo    (0.54), miss
+    doctho       | -      | doctho     | -o     | after y    : -     (0.48), stands 0.48 | hit  | before d   : -     (0.89), hit
+    opchey       | o      | pchey      | -y     | after o    : -     (0.84), stands 0.08 | miss | before p   : -     (0.53), miss
+    dy           | -      | dy         | -y     | after y    : -     (0.48), stands 0.48 | hit  | before d   : -     (0.89), hit
+    ked+aiin     | -      | ked+aiin   | -aiin  | after y    : -     (0.48), stands 0.48 | hit  | before k   : qo    (0.54), miss
+    ofor+am      | o      | for+am     | -am    | after aiin : -     (0.59), stands 0.35 | miss | before f   : -     (0.48), miss
+  f66r.54
+    qokeeody     | qo     | keeody     | -y     | after ^    : -     (0.77), stands 0.12 | miss | before k   : qo    (0.54), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    qok+ar       | qo     | k+ar       | -ar    | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    sheky        | -      | sheky      | -y     | after ar   : -     (0.64), stands 0.64 | hit  | before sh  : -     (0.99), hit
+    qokeeody     | qo     | keeody     | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    okedy        | o      | kedy       | -y     | after y    : -     (0.48), stands 0.20 | miss | before k   : qo    (0.54), miss
+    kod+ary      | -      | kod+ary    | -y     | after y    : -     (0.48), stands 0.48 | hit  | before k   : qo    (0.54), miss
+  f66r.55
+    ykeeody      | -      | ykeeody    | -y     | after ^    : -     (0.77), stands 0.77 | hit  | before y   : -     (0.98), hit
+    choekeey     | -      | choekeey   | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    okeody       | o      | keody      | -y     | after y    : -     (0.48), stands 0.20 | miss | before k   : qo    (0.54), miss
+    chekeody     | -      | chekeody   | -y     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    qokeey       | qo     | keey       | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    dyky         | -      | dyky       | -y     | after y    : -     (0.48), stands 0.48 | hit  | before d   : -     (0.88), hit
+    chctho       | -      | chctho     | -o     | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    rot+aiin     | -      | rot+aiin   | -aiin  | after o    : -     (0.84), stands 0.84 | hit  | before r   : -     (0.49), hit
+  f76r.28
+    soin         | -      | soin       | -n     | after ^    : -     (0.77), stands 0.77 | hit  | before s   : -     (0.96), hit
+    sheey        | -      | sheey      | -y     | after n    : -     (0.50), stands 0.50 | hit  | before sh  : -     (0.99), hit
+    che+ar       | -      | che+ar     | -ar    | after y    : -     (0.48), stands 0.48 | hit  | before ch  : -     (0.99), hit
+    ol           | o      | l          | -l     | after ar   : -     (0.63), stands 0.31 | miss | before l   : -     (0.47), miss
+    aiin         | -      | aiin       | -aiin  | after l    : -     (0.71), stands 0.71 | hit  | before aiin: -     (0.94), hit
+    chod+aiin    | -      | chod+aiin  | -aiin  | after aiin : -     (0.59), stands 0.59 | hit  | before ch  : -     (0.99), hit
+    qok+aiin     | qo     | k+aiin     | -aiin  | after aiin : -     (0.59), stands 0.06 | miss | before k   : qo    (0.54), hit
+    chey         | -      | chey       | -y     | after aiin : -     (0.59), stands 0.59 | hit  | before ch  : -     (0.99), hit
+    qok+alchey   | qo     | k+alchey   | -y     | after y    : -     (0.48), stands 0.31 | miss | before k   : qo    (0.54), hit
+    d+al         | -      | d+al       | -al    | after y    : -     (0.48), stands 0.48 | hit  | before d   : -     (0.88), hit
+    chdy         | -      | chdy       | -y     | after al   : -     (0.68), stands 0.68 | hit  | before ch  : -     (0.99), hit
+    d+al         | -      | d+al       | -al    | after y    : -     (0.48), stands 0.48 | hit  | before d   : -     (0.88), hit
+    yt+al        | -      | yt+al      | -al    | after al   : -     (0.68), stands 0.68 | hit  | before y   : -     (0.98), hit
+  the prefix expected after the end of the word before stands: 36 of 58 words; the prefix expected before the first unit of the core: 44 of 58; the most frequent prefix alone: 36 of 58
+== cut qo o l y a
+  f57r.3
+    qokeeody     | qo     | keeody     | -y     | after ^    : -     (0.62), stands 0.12 | miss | before k   : qo    (0.44), hit
+    cheooky      | -      | cheooky    | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    sheey        | -      | sheey      | -y     | after y    : -     (0.37), stands 0.37 | hit  | before sh  : -     (0.88), hit
+    okeody       | o      | keody      | -y     | after y    : -     (0.37), stands 0.17 | miss | before k   : qo    (0.44), miss
+    cheody       | -      | cheody     | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    cheeody      | -      | cheeody    | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    cheekeody    | -      | cheekeody  | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+  f57r.4
+    dchos        | -      | dchos      | -s     | after ^    : -     (0.62), stands 0.62 | hit  | before d   : -     (0.83), hit
+    cheocthy     | -      | cheocthy   | -y     | after s    : -     (0.24), stands 0.24 | hit  | before ch  : -     (0.84), hit
+    cheody       | -      | cheody     | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    qoteeody     | qo     | teeody     | -y     | after y    : -     (0.37), stands 0.30 | miss | before t   : o     (0.45), miss
+    octhody      | o      | cthody     | -y     | after y    : -     (0.37), stands 0.17 | miss | before cth : -     (0.59), miss
+    okeeody      | o      | keeody     | -y     | after y    : -     (0.37), stands 0.17 | miss | before k   : qo    (0.44), miss
+    chteody      | -      | chteody    | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    cheody       | -      | cheody     | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    s            | -      | s          | -s     | after y    : -     (0.37), stands 0.37 | hit  | before s   : -     (0.90), hit
+  f57r.5
+    qokcho       | qo     | kcho       | -o     | after ^    : -     (0.62), stands 0.12 | miss | before k   : qo    (0.44), hit
+    d+aiin       | -      | d+aiin     | -aiin  | after o    : -     (0.57), stands 0.57 | hit  | before d   : -     (0.83), hit
+    cheeod+am    | -      | cheeod+am  | -am    | after aiin : -     (0.49), stands 0.49 | hit  | before ch  : -     (0.84), hit
+  f57r.6
+    tcheod+al    | -      | tcheod+al  | -al    | after ^    : -     (0.62), stands 0.62 | hit  | before t   : o     (0.45), miss
+    ok+am        | o      | k+am       | -am    | after al   : -     (0.58), stands 0.19 | miss | before k   : qo    (0.44), miss
+    chckhey      | -      | chckhey    | -y     | after am   : -     (0.49), stands 0.49 | hit  | before ch  : -     (0.84), hit
+    okchdy       | o      | kchdy      | -y     | after y    : -     (0.37), stands 0.17 | miss | before k   : qo    (0.44), miss
+    doctho       | -      | doctho     | -o     | after y    : -     (0.37), stands 0.37 | hit  | before d   : -     (0.83), hit
+    opchey       | o      | pchey      | -y     | after o    : -     (0.57), stands 0.06 | miss | before p   : -     (0.48), miss
+    dy           | -      | dy         | -y     | after y    : -     (0.37), stands 0.37 | hit  | before d   : -     (0.83), hit
+    ked+aiin     | -      | ked+aiin   | -aiin  | after y    : -     (0.37), stands 0.37 | hit  | before k   : qo    (0.44), miss
+    ofor+am      | o      | for+am     | -am    | after aiin : -     (0.49), stands 0.30 | miss | before f   : -     (0.39), miss
+  f66r.54
+    qokeeody     | qo     | keeody     | -y     | after ^    : -     (0.62), stands 0.12 | miss | before k   : qo    (0.44), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    qokeody      | qo     | keody      | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    qok+ar       | qo     | k+ar       | -ar    | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    sheky        | -      | sheky      | -y     | after ar   : -     (0.36), stands 0.36 | hit  | before sh  : -     (0.88), hit
+    qokeeody     | qo     | keeody     | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    okedy        | o      | kedy       | -y     | after y    : -     (0.37), stands 0.17 | miss | before k   : qo    (0.44), miss
+    kod+ary      | -      | kod+ary    | -y     | after y    : -     (0.37), stands 0.37 | hit  | before k   : qo    (0.44), miss
+  f66r.55
+    ykeeody      | y      | keeody     | -y     | after ^    : -     (0.62), stands 0.12 | miss | before k   : qo    (0.44), miss
+    choekeey     | -      | choekeey   | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    okeody       | o      | keody      | -y     | after y    : -     (0.37), stands 0.17 | miss | before k   : qo    (0.44), miss
+    chekeody     | -      | chekeody   | -y     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    qokeey       | qo     | keey       | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.44), hit
+    dyky         | -      | dyky       | -y     | after y    : -     (0.37), stands 0.37 | hit  | before d   : -     (0.83), hit
+    chctho       | -      | chctho     | -o     | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    rot+aiin     | -      | rot+aiin   | -aiin  | after o    : -     (0.57), stands 0.57 | hit  | before r   : -     (0.48), hit
+  f76r.28
+    soin         | -      | soin       | -n     | after ^    : -     (0.62), stands 0.62 | hit  | before s   : -     (0.90), hit
+    sheey        | -      | sheey      | -y     | after n    : -     (0.42), stands 0.42 | hit  | before sh  : -     (0.88), hit
+    che+ar       | -      | che+ar     | -ar    | after y    : -     (0.37), stands 0.37 | hit  | before ch  : -     (0.84), hit
+    ol           | o      | l          | -l     | after ar   : -     (0.36), stands 0.26 | miss | before l   : o     (0.59), hit
+    aiin         | aiin   | -          | -aiin  | after l    : -     (0.61), stands 0.01 | miss | before -   : aiin  (0.29), hit
+    chod+aiin    | -      | chod+aiin  | -aiin  | after aiin : -     (0.49), stands 0.49 | hit  | before ch  : -     (0.84), hit
+    qok+aiin     | qo     | k+aiin     | -aiin  | after aiin : -     (0.49), stands 0.06 | miss | before k   : qo    (0.43), hit
+    chey         | -      | chey       | -y     | after aiin : -     (0.49), stands 0.49 | hit  | before ch  : -     (0.84), hit
+    qok+alchey   | qo     | k+alchey   | -y     | after y    : -     (0.37), stands 0.30 | miss | before k   : qo    (0.43), hit
+    d+al         | -      | d+al       | -al    | after y    : -     (0.37), stands 0.37 | hit  | before d   : -     (0.83), hit
+    chdy         | -      | chdy       | -y     | after al   : -     (0.58), stands 0.58 | hit  | before ch  : -     (0.84), hit
+    d+al         | -      | d+al       | -al    | after y    : -     (0.37), stands 0.37 | hit  | before d   : -     (0.83), hit
+    yt+al        | y      | t+al       | -al    | after al   : -     (0.58), stands 0.02 | miss | before t   : o     (0.45), miss
+  the prefix expected after the end of the word before stands: 33 of 58 words; the prefix expected before the first unit of the core: 43 of 58; the most frequent prefix alone: 33 of 58

@@ -1,0 +1,151 @@
+hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 3: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f57r+f88v+f66r: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 1: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 3: box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+words of two units and more that begin with `o` once a first `q` is cut. Rows: the ending of the word before (^ = first word of a line); columns: the unit after the `o` (a tall sign / l / r / d / ch, sh / other) and all; a cell: the share of the words with `q` (words). Then, over the inner words, the bits the `q` shares with each of the two, alone and with the other known, over the `q` dealt inside the page (50 draws).
+== hand 2, raw: 12 pages, 4481 words, 3980 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.88 (  112)   | 0.42 (   26)   | 0.80 (    5)   | 0.00 (    4)   | 0.00 (    1)   | 0.71 (    7)   | 0.77 (  155)  
+    dy     | 0.78 (  546)   | 0.51 (  119)   | 0.23 (   13)   | 1.00 (    3)   | 0.33 (    3)   | 0.71 (    7)   | 0.72 (  691)  
+    y      | 0.75 (  366)   | 0.43 (  100)   | 0.11 (   19)   | 1.00 (    1)   | 1.00 (    1)   | 0.83 (    6)   | 0.66 (  493)  
+    n      | 0.17 (  112)   | 0.04 (  103)   | 0.00 (   10)   | 0.00 (    1)   |                | 0.00 (    4)   | 0.10 (  230)  
+    l      | 0.48 (   95)   | 0.11 (   81)   | 0.00 (   20)   | 0.00 (    1)   |                | 0.20 (    5)   | 0.28 (  202)  
+    r      | 0.21 (   70)   | 0.01 (   74)   | 0.00 (   12)   | 0.00 (    1)   | 0.00 (    2)   | 0.00 (    6)   | 0.10 (  165)  
+    s      | 0.12 (    8)   | 0.00 (   15)   |                |                |                | 0.00 (    1)   | 0.04 (   24)  
+    other  | 0.64 (   22)   | 0.17 (   12)   | 0.00 (    3)   |                |                | 0.00 (    1)   | 0.42 (   38)  
+    all    | 0.67 ( 1331)   | 0.25 (  530)   | 0.11 (   82)   | 0.36 (   11)   | 0.29 (    7)   | 0.43 (   37)   | 0.53 ( 1998)  
+    1843 inner words, 0.509 with `q`, H(q) 1.000 bits | I(q; ending before) +0.214 | I(q; unit after o) +0.185 | I(q; ending before | unit after o) +0.139 | I(q; unit after o | ending before) +0.109
+== hand 2, clean: 12 pages, 4367 words, 3928 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.90 (  106)   | 0.42 (   26)   | 0.80 (    5)   | 0.00 (    4)   | 0.00 (    1)   | 0.67 (    6)   | 0.77 (  148)  
+    dy     | 0.78 (  466)   | 0.53 (  108)   | 0.27 (   11)   | 1.00 (    3)   | 0.50 (    2)   | 0.67 (    6)   | 0.73 (  596)  
+    y      | 0.77 (  316)   | 0.43 (   92)   | 0.11 (   18)   | 1.00 (    1)   | 1.00 (    1)   | 0.83 (    6)   | 0.67 (  434)  
+    n      | 0.20 (   94)   | 0.04 (   95)   | 0.00 (   10)   |                |                | 0.00 (    2)   | 0.11 (  201)  
+    l      | 0.48 (   77)   | 0.08 (  110)   | 0.00 (   52)   | 0.00 (    1)   |                | 0.00 (   17)   | 0.18 (  257)  
+    r      | 0.22 (   54)   | 0.02 (   63)   | 0.00 (    9)   |                | 0.00 (    1)   | 0.00 (    6)   | 0.10 (  133)  
+    s      | 0.17 (    6)   | 0.00 (   12)   |                |                |                | 0.00 (    1)   | 0.05 (   19)  
+    other  | 0.68 (   19)   | 0.18 (   11)   | 0.00 (    2)   |                |                | 0.00 (    1)   | 0.45 (   33)  
+    all    | 0.69 ( 1138)   | 0.24 (  517)   | 0.08 (  107)   | 0.44 (    9)   | 0.40 (    5)   | 0.29 (   45)   | 0.51 ( 1821)  
+    1673 inner words, 0.491 with `q`, H(q) 1.000 bits | I(q; ending before) +0.233 | I(q; unit after o) +0.223 | I(q; ending before | unit after o) +0.131 | I(q; unit after o | ending before) +0.122
+== hand 3, raw: 12 pages, 5589 words, 5028 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.38 (   69)   | 0.07 (   29)   | 0.00 (    8)   | 0.00 (    1)   | 0.00 (    2)   | 0.00 (    6)   | 0.24 (  115)  
+    dy     | 0.64 (  564)   | 0.05 (   22)   | 0.00 (    5)   | 0.69 (   16)   | 1.00 (    1)   | 0.82 (   33)   | 0.62 (  641)  
+    y      | 0.59 (  432)   | 0.29 (   42)   | 0.07 (   14)   | 0.75 (   12)   | 0.43 (    7)   | 0.69 (   32)   | 0.56 (  539)  
+    n      | 0.21 (  307)   | 0.02 (   49)   | 0.00 (   15)   | 0.19 (   16)   | 0.67 (    3)   | 0.18 (   17)   | 0.18 (  407)  
+    l      | 0.41 (  155)   | 0.04 (   28)   | 0.00 (    8)   | 0.43 (    7)   | 0.33 (    3)   | 0.22 (   18)   | 0.33 (  219)  
+    r      | 0.21 (  180)   | 0.00 (   48)   | 0.00 (   20)   | 0.09 (   11)   |                | 0.21 (   14)   | 0.15 (  273)  
+    s      | 0.25 (   12)   | 0.00 (    6)   | 0.00 (    3)   | 0.00 (    4)   |                | 0.50 (    2)   | 0.15 (   27)  
+    other  | 0.56 (   64)   | 0.00 (    5)   | 0.25 (    4)   | 0.50 (    2)   | 0.00 (    1)   | 0.40 (    5)   | 0.49 (   81)  
+    all    | 0.48 ( 1783)   | 0.07 (  229)   | 0.03 (   77)   | 0.41 (   69)   | 0.41 (   17)   | 0.49 (  127)   | 0.42 ( 2302)  
+    2187 inner words, 0.428 with `q`, H(q) 0.985 bits | I(q; ending before) +0.119 | I(q; unit after o) +0.111 | I(q; ending before | unit after o) +0.089 | I(q; unit after o | ending before) +0.081
+== hand 3, clean: 12 pages, 4179 words, 3775 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.32 (   62)   | 0.04 (   27)   | 0.00 (    7)   | 0.00 (    1)   | 0.00 (    1)   | 0.00 (    6)   | 0.20 (  104)  
+    dy     | 0.63 (  345)   | 0.00 (   14)   | 0.00 (    3)   | 0.70 (   10)   | 1.00 (    1)   | 0.84 (   25)   | 0.62 (  398)  
+    y      | 0.61 (  287)   | 0.28 (   39)   | 0.08 (   12)   | 0.75 (   12)   | 0.50 (    6)   | 0.70 (   23)   | 0.57 (  379)  
+    n      | 0.20 (  208)   | 0.02 (   42)   | 0.00 (   13)   | 0.21 (   14)   | 0.50 (    2)   | 0.14 (   14)   | 0.16 (  293)  
+    l      | 0.34 (  112)   | 0.00 (   35)   | 0.00 (   21)   | 0.25 (   12)   | 0.33 (    3)   | 0.11 (   28)   | 0.21 (  211)  
+    r      | 0.22 (  113)   | 0.00 (   32)   | 0.00 (   16)   | 0.00 (    6)   |                | 0.22 (    9)   | 0.15 (  176)  
+    s      | 0.12 (    8)   | 0.00 (    6)   | 0.00 (    3)   | 0.00 (    3)   |                | 1.00 (    1)   | 0.10 (   21)  
+    other  | 0.52 (   42)   | 0.00 (    3)   | 0.25 (    4)   | 0.50 (    2)   | 0.00 (    1)   | 0.67 (    3)   | 0.47 (   55)  
+    all    | 0.46 ( 1177)   | 0.07 (  198)   | 0.03 (   79)   | 0.38 (   60)   | 0.43 (   14)   | 0.43 (  109)   | 0.38 ( 1637)  
+    1533 inner words, 0.397 with `q`, H(q) 0.969 bits | I(q; ending before) +0.134 | I(q; unit after o) +0.146 | I(q; ending before | unit after o) +0.084 | I(q; unit after o | ending before) +0.096
+== f57r+f88v+f66r, raw: 3 pages, 507 words, 447 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 1.00 (    6)   | 0.00 (    1)   |                | 0.00 (    1)   | 1.00 (    1)   | 1.00 (    2)   | 0.82 (   11)  
+    dy     | 0.70 (   44)   |                |                |                | 0.00 (    1)   | 0.67 (    3)   | 0.69 (   48)  
+    y      | 0.59 (   22)   | 0.00 (    5)   |                | 0.00 (    1)   |                | 1.00 (    1)   | 0.48 (   29)  
+    n      | 0.50 (    8)   |                | 0.00 (    1)   |                |                |                | 0.44 (    9)  
+    l      | 0.40 (   15)   |                |                |                |                | 1.00 (    1)   | 0.44 (   16)  
+    r      | 0.33 (    9)   | 0.00 (    2)   |                | 0.00 (    1)   |                |                | 0.25 (   12)  
+    s      | 0.00 (    1)   | 0.00 (    2)   |                | 0.00 (    1)   |                |                | 0.00 (    4)  
+    other  | 0.50 (    6)   | 0.00 (    1)   |                |                |                |                | 0.43 (    7)  
+    all    | 0.59 (  111)   | 0.00 (   11)   | 0.00 (    1)   | 0.00 (    4)   | 0.50 (    2)   | 0.86 (    7)   | 0.54 (  136)  
+    125 inner words, 0.512 with `q`, H(q) 1.000 bits | I(q; ending before) +0.057 | I(q; unit after o) +0.118 | I(q; ending before | unit after o) -0.043 | I(q; unit after o | ending before) +0.018
+== f57r+f88v+f66r, clean: 3 pages, 448 words, 398 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 1.00 (    6)   | 0.00 (    1)   |                | 0.00 (    1)   | 1.00 (    1)   | 1.00 (    2)   | 0.82 (   11)  
+    dy     | 0.71 (   38)   |                |                |                | 0.00 (    1)   | 0.67 (    3)   | 0.69 (   42)  
+    y      | 0.63 (   19)   | 0.00 (    4)   |                |                |                | 1.00 (    1)   | 0.54 (   24)  
+    n      | 0.50 (    4)   |                |                |                |                |                | 0.50 (    4)  
+    l      | 0.46 (   13)   | 0.00 (    1)   | 0.00 (    1)   | 0.00 (    1)   |                | 1.00 (    1)   | 0.41 (   17)  
+    r      | 0.43 (    7)   | 0.00 (    2)   |                |                |                |                | 0.33 (    9)  
+    s      |                | 0.00 (    2)   |                | 0.00 (    1)   |                |                | 0.00 (    3)  
+    other  | 0.75 (    4)   | 0.00 (    1)   |                |                |                |                | 0.60 (    5)  
+    all    | 0.65 (   91)   | 0.00 (   11)   | 0.00 (    1)   | 0.00 (    3)   | 0.50 (    2)   | 0.86 (    7)   | 0.57 (  115)  
+    104 inner words, 0.548 with `q`, H(q) 0.993 bits | I(q; ending before) +0.031 | I(q; unit after o) +0.137 | I(q; ending before | unit after o) -0.068 | I(q; unit after o | ending before) +0.038
+== book hand 1, raw: 112 pages, 10573 words, 9096 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.59 (  290)   | 0.00 (   25)   | 0.09 (   22)   | 0.29 (   17)   | 0.03 (   30)   | 0.19 (   57)   | 0.43 (  441)  
+    dy     | 0.51 (  143)   | 0.00 (    5)   | 0.00 (    2)   | 0.50 (    8)   | 1.00 (    1)   | 0.86 (   22)   | 0.54 (  181)  
+    y      | 0.52 (  461)   | 0.08 (   26)   | 0.00 (   14)   | 0.65 (   23)   | 0.75 (    4)   | 0.67 (   55)   | 0.51 (  583)  
+    n      | 0.38 (  230)   | 0.03 (   40)   | 0.12 (   17)   | 0.35 (   17)   | 0.33 (    3)   | 0.60 (   30)   | 0.34 (  337)  
+    l      | 0.33 (  239)   | 0.02 (   59)   | 0.05 (   21)   | 0.38 (   24)   | 0.50 (    2)   | 0.58 (   45)   | 0.30 (  390)  
+    r      | 0.27 (  214)   | 0.00 (   53)   | 0.03 (   37)   | 0.26 (   23)   | 0.25 (    4)   | 0.23 (   47)   | 0.20 (  378)  
+    s      | 0.11 (   36)   | 0.06 (   18)   | 0.00 (   17)   | 0.00 (   10)   |                | 0.11 (   27)   | 0.07 (  108)  
+    other  | 0.37 (  123)   | 0.14 (   21)   | 0.08 (   13)   | 0.27 (   11)   | 1.00 (    3)   | 0.61 (   23)   | 0.36 (  194)  
+    all    | 0.43 ( 1736)   | 0.03 (  247)   | 0.05 (  143)   | 0.36 (  133)   | 0.23 (   47)   | 0.45 (  306)   | 0.37 ( 2612)  
+    2171 inner words, 0.358 with `q`, H(q) 0.941 bits | I(q; ending before) +0.055 | I(q; unit after o) +0.113 | I(q; ending before | unit after o) +0.024 | I(q; unit after o | ending before) +0.081
+== book hand 1, clean: 112 pages, 9017 words, 7767 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.59 (  278)   | 0.00 (   25)   | 0.09 (   22)   | 0.31 (   16)   | 0.03 (   30)   | 0.18 (   55)   | 0.42 (  426)  
+    dy     | 0.53 (  110)   | 0.00 (    3)   | 0.00 (    1)   | 0.57 (    7)   |                | 0.87 (   15)   | 0.55 (  136)  
+    y      | 0.53 (  361)   | 0.11 (   18)   | 0.00 (   12)   | 0.75 (   16)   | 0.67 (    3)   | 0.69 (   42)   | 0.53 (  452)  
+    n      | 0.41 (  181)   | 0.03 (   31)   | 0.08 (   13)   | 0.43 (   14)   | 0.50 (    2)   | 0.61 (   23)   | 0.37 (  264)  
+    l      | 0.31 (  202)   | 0.02 (   64)   | 0.00 (   31)   | 0.26 (   34)   | 0.33 (    3)   | 0.42 (   48)   | 0.25 (  382)  
+    r      | 0.27 (  166)   | 0.00 (   41)   | 0.04 (   28)   | 0.24 (   21)   | 0.25 (    4)   | 0.19 (   36)   | 0.20 (  296)  
+    s      | 0.10 (   31)   | 0.07 (   14)   | 0.00 (   17)   | 0.00 (    9)   |                | 0.15 (   20)   | 0.08 (   91)  
+    other  | 0.39 (  103)   | 0.20 (   15)   | 0.08 (   12)   | 0.22 (    9)   | 1.00 (    2)   | 0.59 (   17)   | 0.37 (  158)  
+    all    | 0.45 ( 1432)   | 0.04 (  211)   | 0.04 (  136)   | 0.34 (  126)   | 0.18 (   44)   | 0.41 (  256)   | 0.37 ( 2205)  
+    1779 inner words, 0.353 with `q`, H(q) 0.937 bits | I(q; ending before) +0.065 | I(q; unit after o) +0.117 | I(q; ending before | unit after o) +0.030 | I(q; unit after o | ending before) +0.082
+== book hand 2, raw: 46 pages, 10843 words, 9615 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.82 (  230)   | 0.39 (   51)   | 0.31 (   13)   | 0.22 (    9)   | 0.12 (    8)   | 0.40 (   25)   | 0.67 (  336)  
+    dy     | 0.72 ( 1169)   | 0.43 (  213)   | 0.08 (   36)   | 0.79 (   14)   | 0.50 (    4)   | 0.67 (   27)   | 0.66 ( 1463)  
+    y      | 0.66 (  701)   | 0.32 (  174)   | 0.07 (   46)   | 0.43 (   14)   | 0.33 (    3)   | 0.72 (   29)   | 0.57 (  967)  
+    n      | 0.19 (  320)   | 0.03 (  199)   | 0.00 (   30)   | 0.26 (   19)   |                | 0.20 (   20)   | 0.13 (  588)  
+    l      | 0.45 (  214)   | 0.10 (  148)   | 0.00 (   41)   | 0.00 (    7)   | 0.00 (    2)   | 0.17 (   18)   | 0.27 (  430)  
+    r      | 0.25 (  208)   | 0.02 (  162)   | 0.00 (   66)   | 0.17 (   12)   | 0.00 (    3)   | 0.30 (   20)   | 0.13 (  471)  
+    s      | 0.32 (   22)   | 0.00 (   24)   | 0.00 (    7)   | 0.00 (    2)   | 0.00 (    1)   | 0.00 (    2)   | 0.12 (   58)  
+    other  | 0.56 (   78)   | 0.23 (   26)   | 0.00 (   10)   | 0.25 (    4)   | 1.00 (    1)   | 0.25 (    4)   | 0.43 (  123)  
+    all    | 0.60 ( 2942)   | 0.20 (  997)   | 0.04 (  249)   | 0.33 (   81)   | 0.23 (   22)   | 0.43 (  145)   | 0.46 ( 4436)  
+    4100 inner words, 0.447 with `q`, H(q) 0.992 bits | I(q; ending before) +0.156 | I(q; unit after o) +0.159 | I(q; ending before | unit after o) +0.111 | I(q; unit after o | ending before) +0.114
+== book hand 2, clean: 46 pages, 10162 words, 9103 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.85 (  212)   | 0.39 (   51)   | 0.31 (   13)   | 0.12 (    8)   | 0.00 (    7)   | 0.38 (   24)   | 0.68 (  315)  
+    dy     | 0.73 (  964)   | 0.44 (  191)   | 0.11 (   27)   | 0.85 (   13)   | 0.67 (    3)   | 0.72 (   18)   | 0.67 ( 1216)  
+    y      | 0.67 (  612)   | 0.34 (  155)   | 0.07 (   42)   | 0.46 (   13)   | 0.50 (    2)   | 0.78 (   27)   | 0.58 (  851)  
+    n      | 0.20 (  278)   | 0.03 (  188)   | 0.00 (   27)   | 0.29 (   17)   |                | 0.25 (   16)   | 0.13 (  526)  
+    l      | 0.44 (  184)   | 0.08 (  189)   | 0.00 (   93)   | 0.00 (   12)   | 0.00 (    4)   | 0.02 (   43)   | 0.18 (  525)  
+    r      | 0.25 (  174)   | 0.02 (  142)   | 0.00 (   57)   | 0.11 (    9)   | 0.00 (    2)   | 0.29 (   17)   | 0.13 (  401)  
+    s      | 0.35 (   20)   | 0.00 (   20)   | 0.00 (    7)   | 0.00 (    2)   | 0.00 (    1)   | 0.00 (    2)   | 0.13 (   52)  
+    other  | 0.56 (   61)   | 0.26 (   23)   | 0.00 (    8)   | 0.33 (    3)   | 1.00 (    1)   | 0.33 (    3)   | 0.43 (   99)  
+    all    | 0.60 ( 2505)   | 0.19 (  959)   | 0.04 (  274)   | 0.32 (   77)   | 0.20 (   20)   | 0.36 (  150)   | 0.45 ( 3985)  
+    3670 inner words, 0.429 with `q`, H(q) 0.985 bits | I(q; ending before) +0.174 | I(q; unit after o) +0.176 | I(q; ending before | unit after o) +0.115 | I(q; unit after o | ending before) +0.117
+== book hand 3, raw: 31 pages, 11760 words, 10574 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.46 (  115)   | 0.07 (   45)   | 0.12 (   17)   | 0.00 (    5)   | 0.20 (   10)   | 0.39 (   31)   | 0.32 (  223)  
+    dy     | 0.63 ( 1070)   | 0.05 (   39)   | 0.00 (   10)   | 0.69 (   26)   | 0.75 (    4)   | 0.84 (   50)   | 0.62 ( 1199)  
+    y      | 0.58 (  836)   | 0.25 (   88)   | 0.25 (   28)   | 0.59 (   17)   | 0.33 (    9)   | 0.61 (   61)   | 0.54 ( 1039)  
+    n      | 0.23 (  649)   | 0.02 (  110)   | 0.00 (   30)   | 0.14 (   22)   | 0.67 (    3)   | 0.28 (   40)   | 0.20 (  854)  
+    l      | 0.40 (  324)   | 0.05 (   56)   | 0.00 (   16)   | 0.33 (   12)   | 0.25 (    4)   | 0.28 (   39)   | 0.33 (  451)  
+    r      | 0.22 (  386)   | 0.01 (   89)   | 0.03 (   37)   | 0.07 (   14)   | 0.00 (    2)   | 0.16 (   32)   | 0.16 (  560)  
+    s      | 0.28 (   40)   | 0.07 (   15)   | 0.00 (    9)   | 0.17 (    6)   |                | 0.11 (    9)   | 0.18 (   79)  
+    other  | 0.49 (  142)   | 0.00 (   14)   | 0.20 (    5)   | 0.57 (    7)   | 0.00 (    1)   | 0.25 (   16)   | 0.43 (  185)  
+    all    | 0.47 ( 3562)   | 0.07 (  456)   | 0.07 (  152)   | 0.38 (  109)   | 0.33 (   33)   | 0.44 (  278)   | 0.41 ( 4590)  
+    4367 inner words, 0.415 with `q`, H(q) 0.979 bits | I(q; ending before) +0.107 | I(q; unit after o) +0.100 | I(q; ending before | unit after o) +0.084 | I(q; unit after o | ending before) +0.077
+== book hand 3, clean: 31 pages, 9343 words, 8451 pairs inside lines
+            tall           | l              | r              | d              | ch sh          | other          | all           
+    ^      | 0.44 (  107)   | 0.05 (   43)   | 0.12 (   16)   | 0.00 (    5)   | 0.22 (    9)   | 0.38 (   29)   | 0.31 (  209)  
+    dy     | 0.61 (  689)   | 0.04 (   26)   | 0.00 (    7)   | 0.76 (   17)   | 0.75 (    4)   | 0.87 (   38)   | 0.61 (  781)  
+    y      | 0.59 (  613)   | 0.24 (   83)   | 0.24 (   25)   | 0.60 (   15)   | 0.50 (    6)   | 0.64 (   47)   | 0.54 (  789)  
+    n      | 0.22 (  467)   | 0.02 (   94)   | 0.00 (   26)   | 0.16 (   19)   | 0.50 (    2)   | 0.26 (   31)   | 0.19 (  639)  
+    l      | 0.37 (  242)   | 0.03 (   76)   | 0.00 (   55)   | 0.14 (   21)   | 0.25 (    4)   | 0.14 (   65)   | 0.23 (  463)  
+    r      | 0.21 (  258)   | 0.01 (   67)   | 0.03 (   31)   | 0.00 (    9)   | 0.00 (    1)   | 0.16 (   19)   | 0.15 (  385)  
+    s      | 0.23 (   31)   | 0.08 (   12)   | 0.00 (    7)   | 0.20 (    5)   |                | 0.17 (    6)   | 0.16 (   61)  
+    other  | 0.51 (   88)   | 0.00 (   11)   | 0.20 (    5)   | 0.57 (    7)   | 0.00 (    1)   | 0.33 (   12)   | 0.44 (  124)  
+    all    | 0.45 ( 2495)   | 0.07 (  412)   | 0.06 (  172)   | 0.34 (   98)   | 0.37 (   27)   | 0.40 (  247)   | 0.38 ( 3451)  
+    3242 inner words, 0.385 with `q`, H(q) 0.961 bits | I(q; ending before) +0.114 | I(q; unit after o) +0.125 | I(q; ending before | unit after o) +0.086 | I(q; unit after o | ending before) +0.097

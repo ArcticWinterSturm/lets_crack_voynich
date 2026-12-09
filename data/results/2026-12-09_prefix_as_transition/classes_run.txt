@@ -1,0 +1,721 @@
+hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 3: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f57r+f88v+f66r: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 1: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 3: box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+per cut: (1) per class of the core's first unit, unprefixed and prefixed words apart: words | what stands after the first unit of the core: mask (a subsequence of `e e o d y` that keeps `y`), a (one unit of the family of `a`), none, other; (2) I(prefix; end kind | class) over the prefixes dealt inside page and class; (3) the share of pairs of words of a line with the same label at lag 1, 2, 3: text, null inner (200 draws), z; labels: the three classes (tall / ch, sh / other) of the first unit of the core, the prefix, prefixed or not
+== hand 2, raw: 12 pages, 4481 words, 3980 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   261 | mask 0.215, a 0.172, none 0.004, other 0.609
+    (1) chsh  unprefixed |  1024 | mask 0.522, a 0.021, none 0.003, other 0.453
+    (1) d     unprefixed |   344 | mask 0.128, a 0.483, none 0.012, other 0.378
+    (1) a     unprefixed |   123 | mask 0.073, a 0.024, none 0.707, other 0.195
+    (1) other unprefixed |  2729 | mask 0.015, a 0.041, none 0.038, other 0.907
+    (3) three classes   | lag 1 0.5043 / 0.5473 (z -8.7); lag 2 0.5731 / 0.5486 (z +4.3); lag 3 0.5657 / 0.5508 (z +2.2)
+  cut edit
+    (1) tall  unprefixed |   261 | mask 0.215, a 0.172, none 0.004, other 0.609
+    (1) tall  prefixed   |  1371 | mask 0.425, a 0.369, none 0.003, other 0.204
+    (1) chsh  unprefixed |  1024 | mask 0.522, a 0.021, none 0.003, other 0.453
+    (1) chsh  prefixed   |    35 | mask 0.657, a 0.000, none 0.000, other 0.343
+    (1) d     unprefixed |   344 | mask 0.128, a 0.483, none 0.012, other 0.378
+    (1) a     unprefixed |   123 | mask 0.073, a 0.024, none 0.707, other 0.195
+    (1) other unprefixed |  1323 | mask 0.030, a 0.084, none 0.078, other 0.808
+    (2) I(prefix; end kind | class) +0.033
+    (3) three classes   | lag 1 0.3214 / 0.3528 (z -5.0); lag 2 0.3721 / 0.3519 (z +2.7); lag 3 0.3611 / 0.3525 (z +1.2)
+    (3) prefix          | lag 1 0.5281 / 0.5281 (z +0.0); lag 2 0.5343 / 0.5306 (z +0.6); lag 3 0.5202 / 0.5327 (z -2.1)
+    (3) prefixed or not | lag 1 0.5794 / 0.5748 (z +0.8); lag 2 0.5805 / 0.5768 (z +0.6); lag 3 0.5657 / 0.5776 (z -1.6)
+  cut qo o
+    (1) tall  unprefixed |   261 | mask 0.215, a 0.172, none 0.004, other 0.609
+    (1) tall  prefixed   |  1332 | mask 0.421, a 0.372, none 0.003, other 0.204
+    (1) chsh  unprefixed |  1024 | mask 0.522, a 0.021, none 0.003, other 0.453
+    (1) d     unprefixed |   344 | mask 0.128, a 0.483, none 0.012, other 0.378
+    (1) a     unprefixed |   123 | mask 0.073, a 0.024, none 0.707, other 0.195
+    (1) other unprefixed |   694 | mask 0.042, a 0.157, none 0.148, other 0.653
+    (1) other prefixed   |   681 | mask 0.082, a 0.041, none 0.443, other 0.433
+    (2) I(prefix; end kind | class) +0.067
+    (3) three classes   | lag 1 0.3246 / 0.3550 (z -5.0); lag 2 0.3741 / 0.3529 (z +3.1); lag 3 0.3634 / 0.3549 (z +1.2)
+    (3) prefix          | lag 1 0.3980 / 0.4071 (z -1.4); lag 2 0.4175 / 0.4098 (z +1.1); lag 3 0.4109 / 0.4088 (z +0.3)
+    (3) prefixed or not | lag 1 0.4917 / 0.5058 (z -2.0); lag 2 0.5122 / 0.5077 (z +0.6); lag 3 0.5162 / 0.5050 (z +1.3)
+  cut qo o l y
+    (1) tall  unprefixed |   261 | mask 0.215, a 0.172, none 0.004, other 0.609
+    (1) tall  prefixed   |  1535 | mask 0.425, a 0.366, none 0.003, other 0.206
+    (1) chsh  unprefixed |  1024 | mask 0.522, a 0.021, none 0.003, other 0.453
+    (1) chsh  prefixed   |   247 | mask 0.806, a 0.004, none 0.008, other 0.182
+    (1) d     unprefixed |   344 | mask 0.128, a 0.483, none 0.012, other 0.378
+    (1) d     prefixed   |    33 | mask 0.606, a 0.182, none 0.030, other 0.182
+    (1) a     unprefixed |   123 | mask 0.073, a 0.024, none 0.707, other 0.195
+    (1) a     prefixed   |    30 | mask 0.033, a 0.000, none 0.933, other 0.033
+    (1) other unprefixed |   380 | mask 0.045, a 0.268, none 0.271, other 0.416
+    (1) other prefixed   |   504 | mask 0.048, a 0.024, none 0.683, other 0.246
+    (2) I(prefix; end kind | class) +0.109
+    (3) three classes   | lag 1 0.3234 / 0.3535 (z -5.1); lag 2 0.3701 / 0.3527 (z +2.4); lag 3 0.3587 / 0.3504 (z +1.2)
+    (3) prefix          | lag 1 0.3015 / 0.3178 (z -3.0); lag 2 0.3279 / 0.3182 (z +1.5); lag 3 0.3223 / 0.3179 (z +0.6)
+    (3) prefixed or not | lag 1 0.4799 / 0.5008 (z -3.6); lag 2 0.5148 / 0.5022 (z +1.7); lag 3 0.5122 / 0.5000 (z +1.3)
+  cut qo o l y a
+    (1) tall  unprefixed |   261 | mask 0.215, a 0.172, none 0.004, other 0.609
+    (1) tall  prefixed   |  1536 | mask 0.424, a 0.367, none 0.003, other 0.206
+    (1) chsh  unprefixed |  1024 | mask 0.522, a 0.021, none 0.003, other 0.453
+    (1) chsh  prefixed   |   253 | mask 0.802, a 0.004, none 0.008, other 0.186
+    (1) d     unprefixed |   344 | mask 0.128, a 0.483, none 0.012, other 0.378
+    (1) d     prefixed   |    35 | mask 0.629, a 0.171, none 0.029, other 0.171
+    (1) other unprefixed |   380 | mask 0.045, a 0.268, none 0.271, other 0.416
+    (1) other prefixed   |   644 | mask 0.037, a 0.019, none 0.734, other 0.210
+    (2) I(prefix; end kind | class) +0.120
+    (3) three classes   | lag 1 0.3236 / 0.3534 (z -4.7); lag 2 0.3712 / 0.3525 (z +2.4); lag 3 0.3597 / 0.3507 (z +1.1)
+    (3) prefix          | lag 1 0.2698 / 0.2905 (z -4.4); lag 2 0.3026 / 0.2902 (z +2.0); lag 3 0.2925 / 0.2885 (z +0.6)
+    (3) prefixed or not | lag 1 0.4721 / 0.5007 (z -4.5); lag 2 0.5168 / 0.5007 (z +2.4); lag 3 0.5089 / 0.5011 (z +1.0)
+== hand 2, clean: 12 pages, 4367 words, 3928 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   201 | mask 0.289, a 0.259, none 0.005, other 0.448
+    (1) chsh  unprefixed |  1186 | mask 0.587, a 0.016, none 0.004, other 0.393
+    (1) d     unprefixed |   337 | mask 0.199, a 0.487, none 0.015, other 0.300
+    (1) a     unprefixed |   152 | mask 0.059, a 0.013, none 0.855, other 0.072
+    (1) other unprefixed |  2491 | mask 0.012, a 0.041, none 0.118, other 0.830
+    (3) three classes   | lag 1 0.4448 / 0.5212 (z -12.2); lag 2 0.5679 / 0.5226 (z +6.8); lag 3 0.5320 / 0.5250 (z +1.0)
+  cut edit
+    (1) tall  unprefixed |   201 | mask 0.289, a 0.259, none 0.005, other 0.448
+    (1) tall  prefixed   |  1170 | mask 0.441, a 0.395, none 0.002, other 0.162
+    (1) chsh  unprefixed |  1186 | mask 0.587, a 0.016, none 0.004, other 0.393
+    (1) chsh  prefixed   |    33 | mask 0.667, a 0.000, none 0.000, other 0.333
+    (1) d     unprefixed |   337 | mask 0.199, a 0.487, none 0.015, other 0.300
+    (1) a     unprefixed |   152 | mask 0.059, a 0.013, none 0.855, other 0.072
+    (1) other unprefixed |  1288 | mask 0.023, a 0.078, none 0.227, other 0.672
+    (2) I(prefix; end kind | class) +0.015
+    (3) three classes   | lag 1 0.2999 / 0.3426 (z -6.9); lag 2 0.3686 / 0.3430 (z +3.8); lag 3 0.3536 / 0.3446 (z +1.1)
+    (3) prefix          | lag 1 0.5838 / 0.5753 (z +1.8); lag 2 0.5739 / 0.5781 (z -0.8); lag 3 0.5703 / 0.5806 (z -1.7)
+    (3) prefixed or not | lag 1 0.6240 / 0.6109 (z +2.3); lag 2 0.6074 / 0.6133 (z -0.9); lag 3 0.6072 / 0.6153 (z -1.2)
+  cut qo o
+    (1) tall  unprefixed |   201 | mask 0.289, a 0.259, none 0.005, other 0.448
+    (1) tall  prefixed   |  1138 | mask 0.438, a 0.398, none 0.002, other 0.163
+    (1) chsh  unprefixed |  1186 | mask 0.587, a 0.016, none 0.004, other 0.393
+    (1) d     unprefixed |   337 | mask 0.199, a 0.487, none 0.015, other 0.300
+    (1) a     unprefixed |   152 | mask 0.059, a 0.013, none 0.855, other 0.072
+    (1) other unprefixed |   638 | mask 0.031, a 0.155, none 0.459, other 0.354
+    (1) other prefixed   |   697 | mask 0.065, a 0.016, none 0.726, other 0.194
+    (2) I(prefix; end kind | class) +0.046
+    (3) three classes   | lag 1 0.3045 / 0.3467 (z -6.3); lag 2 0.3714 / 0.3462 (z +3.6); lag 3 0.3565 / 0.3466 (z +1.3)
+    (3) prefix          | lag 1 0.4198 / 0.4298 (z -1.6); lag 2 0.4476 / 0.4309 (z +2.6); lag 3 0.4294 / 0.4345 (z -0.7)
+    (3) prefixed or not | lag 1 0.4911 / 0.5154 (z -3.8); lag 2 0.5349 / 0.5153 (z +2.6); lag 3 0.5176 / 0.5164 (z +0.1)
+  cut qo o l y
+    (1) tall  unprefixed |   201 | mask 0.289, a 0.259, none 0.005, other 0.448
+    (1) tall  prefixed   |  1287 | mask 0.443, a 0.393, none 0.002, other 0.162
+    (1) chsh  unprefixed |  1186 | mask 0.587, a 0.016, none 0.004, other 0.393
+    (1) chsh  prefixed   |    33 | mask 0.667, a 0.000, none 0.000, other 0.333
+    (1) d     unprefixed |   337 | mask 0.199, a 0.487, none 0.015, other 0.300
+    (1) a     unprefixed |   152 | mask 0.059, a 0.013, none 0.855, other 0.072
+    (1) other unprefixed |   537 | mask 0.028, a 0.184, none 0.546, other 0.242
+    (1) other prefixed   |   620 | mask 0.031, a 0.019, none 0.874, other 0.076
+    (2) I(prefix; end kind | class) +0.053
+    (3) three classes   | lag 1 0.2996 / 0.3414 (z -6.7); lag 2 0.3674 / 0.3412 (z +3.7); lag 3 0.3526 / 0.3419 (z +1.5)
+    (3) prefix          | lag 1 0.3831 / 0.3964 (z -2.2); lag 2 0.4135 / 0.3965 (z +2.4); lag 3 0.3954 / 0.3984 (z -0.4)
+    (3) prefixed or not | lag 1 0.4852 / 0.5094 (z -3.3); lag 2 0.5309 / 0.5105 (z +2.7); lag 3 0.5114 / 0.5114 (z +0.0)
+  cut qo o l y a
+    (1) tall  unprefixed |   201 | mask 0.289, a 0.259, none 0.005, other 0.448
+    (1) tall  prefixed   |  1288 | mask 0.443, a 0.394, none 0.002, other 0.162
+    (1) chsh  unprefixed |  1186 | mask 0.587, a 0.016, none 0.004, other 0.393
+    (1) chsh  prefixed   |    33 | mask 0.667, a 0.000, none 0.000, other 0.333
+    (1) d     unprefixed |   337 | mask 0.199, a 0.487, none 0.015, other 0.300
+    (1) other unprefixed |   537 | mask 0.028, a 0.184, none 0.546, other 0.242
+    (1) other prefixed   |   772 | mask 0.025, a 0.016, none 0.891, other 0.069
+    (2) I(prefix; end kind | class) +0.062
+    (3) three classes   | lag 1 0.3002 / 0.3420 (z -6.5); lag 2 0.3674 / 0.3421 (z +3.7); lag 3 0.3529 / 0.3414 (z +1.5)
+    (3) prefix          | lag 1 0.3424 / 0.3568 (z -2.6); lag 2 0.3751 / 0.3565 (z +3.0); lag 3 0.3559 / 0.3581 (z -0.3)
+    (3) prefixed or not | lag 1 0.4725 / 0.4994 (z -3.9); lag 2 0.5200 / 0.4993 (z +2.7); lag 3 0.5000 / 0.5008 (z -0.1)
+== hand 3, raw: 12 pages, 5589 words, 5028 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   452 | mask 0.104, a 0.201, none 0.002, other 0.692
+    (1) chsh  unprefixed |  1261 | mask 0.363, a 0.042, none 0.003, other 0.592
+    (1) d     unprefixed |   242 | mask 0.029, a 0.603, none 0.004, other 0.364
+    (1) a     unprefixed |   453 | mask 0.038, a 0.044, none 0.698, other 0.221
+    (1) other unprefixed |  3181 | mask 0.013, a 0.038, none 0.038, other 0.912
+    (3) three classes   | lag 1 0.5257 / 0.5468 (z -3.9); lag 2 0.5588 / 0.5464 (z +2.2); lag 3 0.5508 / 0.5455 (z +0.9)
+  cut edit
+    (1) tall  unprefixed |   452 | mask 0.104, a 0.201, none 0.002, other 0.692
+    (1) tall  prefixed   |  1888 | mask 0.328, a 0.314, none 0.003, other 0.355
+    (1) chsh  unprefixed |  1261 | mask 0.363, a 0.042, none 0.003, other 0.592
+    (1) chsh  prefixed   |    82 | mask 0.463, a 0.024, none 0.000, other 0.512
+    (1) d     unprefixed |   242 | mask 0.029, a 0.603, none 0.004, other 0.364
+    (1) a     unprefixed |   453 | mask 0.038, a 0.044, none 0.698, other 0.221
+    (1) other unprefixed |  1211 | mask 0.034, a 0.099, none 0.099, other 0.768
+    (2) I(prefix; end kind | class) +0.027
+    (3) three classes   | lag 1 0.3755 / 0.3737 (z +0.3); lag 2 0.3927 / 0.3722 (z +3.0); lag 3 0.3743 / 0.3713 (z +0.4)
+    (3) prefix          | lag 1 0.5072 / 0.4885 (z +4.1); lag 2 0.4923 / 0.4874 (z +0.9); lag 3 0.4784 / 0.4860 (z -1.4)
+    (3) prefixed or not | lag 1 0.5835 / 0.5595 (z +4.4); lag 2 0.5637 / 0.5585 (z +0.8); lag 3 0.5436 / 0.5585 (z -2.3)
+  cut qo o
+    (1) tall  unprefixed |   452 | mask 0.104, a 0.201, none 0.002, other 0.692
+    (1) tall  prefixed   |  1786 | mask 0.328, a 0.317, none 0.003, other 0.351
+    (1) chsh  unprefixed |  1261 | mask 0.363, a 0.042, none 0.003, other 0.592
+    (1) d     unprefixed |   242 | mask 0.029, a 0.603, none 0.004, other 0.364
+    (1) d     prefixed   |    69 | mask 0.174, a 0.696, none 0.014, other 0.116
+    (1) a     unprefixed |   453 | mask 0.038, a 0.044, none 0.698, other 0.221
+    (1) a     prefixed   |    21 | mask 0.000, a 0.048, none 0.905, other 0.048
+    (1) other unprefixed |   857 | mask 0.027, a 0.128, none 0.140, other 0.705
+    (1) other prefixed   |   430 | mask 0.140, a 0.086, none 0.316, other 0.458
+    (2) I(prefix; end kind | class) +0.055
+    (3) three classes   | lag 1 0.3747 / 0.3734 (z +0.2); lag 2 0.3889 / 0.3712 (z +2.8); lag 3 0.3748 / 0.3712 (z +0.5)
+    (3) prefix          | lag 1 0.4517 / 0.4373 (z +3.0); lag 2 0.4385 / 0.4376 (z +0.2); lag 3 0.4316 / 0.4385 (z -1.1)
+    (3) prefixed or not | lag 1 0.5459 / 0.5254 (z +3.8); lag 2 0.5207 / 0.5252 (z -0.6); lag 3 0.5088 / 0.5250 (z -2.4)
+  cut qo o l y
+    (1) tall  unprefixed |   452 | mask 0.104, a 0.201, none 0.002, other 0.692
+    (1) tall  prefixed   |  2148 | mask 0.325, a 0.318, none 0.003, other 0.353
+    (1) chsh  unprefixed |  1261 | mask 0.363, a 0.042, none 0.003, other 0.592
+    (1) chsh  prefixed   |   215 | mask 0.581, a 0.023, none 0.000, other 0.395
+    (1) d     unprefixed |   242 | mask 0.029, a 0.603, none 0.004, other 0.364
+    (1) d     prefixed   |    73 | mask 0.192, a 0.671, none 0.014, other 0.123
+    (1) a     unprefixed |   453 | mask 0.038, a 0.044, none 0.698, other 0.221
+    (1) a     prefixed   |    48 | mask 0.042, a 0.021, none 0.896, other 0.042
+    (1) other unprefixed |   334 | mask 0.060, a 0.296, none 0.359, other 0.284
+    (1) other prefixed   |   363 | mask 0.168, a 0.074, none 0.438, other 0.320
+    (2) I(prefix; end kind | class) +0.061
+    (3) three classes   | lag 1 0.3982 / 0.3930 (z +0.9); lag 2 0.4090 / 0.3910 (z +3.0); lag 3 0.3896 / 0.3888 (z +0.1)
+    (3) prefix          | lag 1 0.3582 / 0.3406 (z +3.4); lag 2 0.3470 / 0.3405 (z +1.2); lag 3 0.3326 / 0.3407 (z -1.4)
+    (3) prefixed or not | lag 1 0.5402 / 0.5199 (z +3.3); lag 2 0.5191 / 0.5191 (z +0.0); lag 3 0.5063 / 0.5175 (z -1.6)
+  cut qo o l y a
+    (1) tall  unprefixed |   452 | mask 0.104, a 0.201, none 0.002, other 0.692
+    (1) tall  prefixed   |  2173 | mask 0.325, a 0.320, none 0.003, other 0.352
+    (1) chsh  unprefixed |  1261 | mask 0.363, a 0.042, none 0.003, other 0.592
+    (1) chsh  prefixed   |   226 | mask 0.575, a 0.022, none 0.000, other 0.403
+    (1) d     unprefixed |   242 | mask 0.029, a 0.603, none 0.004, other 0.364
+    (1) d     prefixed   |    80 | mask 0.200, a 0.650, none 0.013, other 0.138
+    (1) a     prefixed   |    24 | mask 0.042, a 0.000, none 0.875, other 0.083
+    (1) other unprefixed |   334 | mask 0.060, a 0.296, none 0.359, other 0.284
+    (1) other prefixed   |   797 | mask 0.089, a 0.036, none 0.668, other 0.207
+    (2) I(prefix; end kind | class) +0.105
+    (3) three classes   | lag 1 0.3984 / 0.3937 (z +0.8); lag 2 0.4103 / 0.3923 (z +2.9); lag 3 0.3917 / 0.3897 (z +0.3)
+    (3) prefix          | lag 1 0.2715 / 0.2618 (z +1.9); lag 2 0.2769 / 0.2616 (z +3.4); lag 3 0.2558 / 0.2600 (z -0.7)
+    (3) prefixed or not | lag 1 0.5324 / 0.5282 (z +0.8); lag 2 0.5344 / 0.5265 (z +1.3); lag 3 0.5157 / 0.5246 (z -1.3)
+== hand 3, clean: 12 pages, 4179 words, 3775 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   185 | mask 0.162, a 0.395, none 0.000, other 0.443
+    (1) chsh  unprefixed |  1087 | mask 0.413, a 0.044, none 0.001, other 0.542
+    (1) d     unprefixed |   211 | mask 0.095, a 0.569, none 0.009, other 0.327
+    (1) a     unprefixed |   374 | mask 0.024, a 0.032, none 0.794, other 0.150
+    (1) other unprefixed |  2322 | mask 0.016, a 0.038, none 0.102, other 0.843
+    (3) three classes   | lag 1 0.5142 / 0.5484 (z -5.9); lag 2 0.5648 / 0.5494 (z +2.5); lag 3 0.5620 / 0.5527 (z +1.3)
+  cut edit
+    (1) tall  unprefixed |   185 | mask 0.162, a 0.395, none 0.000, other 0.443
+    (1) tall  prefixed   |  1253 | mask 0.354, a 0.359, none 0.005, other 0.282
+    (1) chsh  unprefixed |  1087 | mask 0.413, a 0.044, none 0.001, other 0.542
+    (1) chsh  prefixed   |    77 | mask 0.455, a 0.026, none 0.000, other 0.519
+    (1) d     unprefixed |   211 | mask 0.095, a 0.569, none 0.009, other 0.327
+    (1) a     unprefixed |   374 | mask 0.024, a 0.032, none 0.794, other 0.150
+    (1) other unprefixed |   992 | mask 0.038, a 0.090, none 0.240, other 0.632
+    (2) I(prefix; end kind | class) +0.010
+    (3) three classes   | lag 1 0.3613 / 0.3587 (z +0.4); lag 2 0.3824 / 0.3567 (z +3.3); lag 3 0.3603 / 0.3540 (z +0.7)
+    (3) prefix          | lag 1 0.5542 / 0.5284 (z +4.7); lag 2 0.5331 / 0.5271 (z +1.0); lag 3 0.5091 / 0.5261 (z -2.7)
+    (3) prefixed or not | lag 1 0.6175 / 0.5858 (z +5.2); lag 2 0.5880 / 0.5851 (z +0.4); lag 3 0.5646 / 0.5841 (z -2.6)
+  cut qo o
+    (1) tall  unprefixed |   185 | mask 0.162, a 0.395, none 0.000, other 0.443
+    (1) tall  prefixed   |  1180 | mask 0.355, a 0.364, none 0.005, other 0.276
+    (1) chsh  unprefixed |  1087 | mask 0.413, a 0.044, none 0.001, other 0.542
+    (1) d     unprefixed |   211 | mask 0.095, a 0.569, none 0.009, other 0.327
+    (1) d     prefixed   |    60 | mask 0.183, a 0.683, none 0.033, other 0.100
+    (1) a     unprefixed |   374 | mask 0.024, a 0.032, none 0.794, other 0.150
+    (1) other unprefixed |   670 | mask 0.033, a 0.121, none 0.355, other 0.491
+    (1) other prefixed   |   382 | mask 0.107, a 0.055, none 0.539, other 0.298
+    (2) I(prefix; end kind | class) +0.035
+    (3) three classes   | lag 1 0.3619 / 0.3602 (z +0.2); lag 2 0.3818 / 0.3590 (z +3.1); lag 3 0.3609 / 0.3577 (z +0.4)
+    (3) prefix          | lag 1 0.4657 / 0.4563 (z +1.5); lag 2 0.4637 / 0.4576 (z +1.0); lag 3 0.4465 / 0.4596 (z -1.8)
+    (3) prefixed or not | lag 1 0.5441 / 0.5325 (z +1.7); lag 2 0.5357 / 0.5321 (z +0.5); lag 3 0.5162 / 0.5321 (z -2.1)
+  cut qo o l y
+    (1) tall  unprefixed |   185 | mask 0.162, a 0.395, none 0.000, other 0.443
+    (1) tall  prefixed   |  1420 | mask 0.346, a 0.364, none 0.004, other 0.286
+    (1) chsh  unprefixed |  1087 | mask 0.413, a 0.044, none 0.001, other 0.542
+    (1) chsh  prefixed   |    77 | mask 0.455, a 0.026, none 0.000, other 0.519
+    (1) d     unprefixed |   211 | mask 0.095, a 0.569, none 0.009, other 0.327
+    (1) d     prefixed   |    61 | mask 0.180, a 0.689, none 0.033, other 0.098
+    (1) a     unprefixed |   374 | mask 0.024, a 0.032, none 0.794, other 0.150
+    (1) other unprefixed |   409 | mask 0.049, a 0.193, none 0.582, other 0.176
+    (1) other prefixed   |   337 | mask 0.119, a 0.068, none 0.632, other 0.181
+    (2) I(prefix; end kind | class) +0.029
+    (3) three classes   | lag 1 0.3735 / 0.3623 (z +1.7); lag 2 0.3883 / 0.3611 (z +4.1); lag 3 0.3620 / 0.3576 (z +0.6)
+    (3) prefix          | lag 1 0.4019 / 0.3914 (z +1.9); lag 2 0.3945 / 0.3903 (z +0.7); lag 3 0.3741 / 0.3880 (z -1.9)
+    (3) prefixed or not | lag 1 0.5317 / 0.5195 (z +1.6); lag 2 0.5191 / 0.5197 (z -0.1); lag 3 0.5054 / 0.5185 (z -1.7)
+  cut qo o l y a
+    (1) tall  unprefixed |   185 | mask 0.162, a 0.395, none 0.000, other 0.443
+    (1) tall  prefixed   |  1435 | mask 0.344, a 0.369, none 0.004, other 0.283
+    (1) chsh  unprefixed |  1087 | mask 0.413, a 0.044, none 0.001, other 0.542
+    (1) chsh  prefixed   |    80 | mask 0.463, a 0.025, none 0.000, other 0.512
+    (1) d     unprefixed |   211 | mask 0.095, a 0.569, none 0.009, other 0.327
+    (1) d     prefixed   |    63 | mask 0.175, a 0.698, none 0.032, other 0.095
+    (1) other unprefixed |   409 | mask 0.049, a 0.193, none 0.582, other 0.176
+    (1) other prefixed   |   696 | mask 0.063, a 0.034, none 0.770, other 0.132
+    (2) I(prefix; end kind | class) +0.067
+    (3) three classes   | lag 1 0.3732 / 0.3620 (z +1.6); lag 2 0.3886 / 0.3610 (z +3.8); lag 3 0.3623 / 0.3573 (z +0.6)
+    (3) prefix          | lag 1 0.3078 / 0.2992 (z +1.5); lag 2 0.3106 / 0.2974 (z +2.1); lag 3 0.2828 / 0.2953 (z -1.7)
+    (3) prefixed or not | lag 1 0.5245 / 0.5168 (z +1.3); lag 2 0.5209 / 0.5145 (z +0.8); lag 3 0.5003 / 0.5135 (z -1.5)
+== f57r+f88v+f66r, raw: 3 pages, 507 words, 447 pairs inside lines
+  cut word
+    (1) tall  unprefixed |    40 | mask 0.175, a 0.050, none 0.000, other 0.775
+    (1) chsh  unprefixed |   170 | mask 0.300, a 0.000, none 0.012, other 0.688
+    (1) d     unprefixed |    70 | mask 0.043, a 0.429, none 0.000, other 0.529
+    (1) other unprefixed |   211 | mask 0.043, a 0.028, none 0.038, other 0.891
+    (3) three classes   | lag 1 0.4474 / 0.4723 (z -1.5); lag 2 0.4599 / 0.4703 (z -0.6); lag 3 0.4832 / 0.4697 (z +0.6)
+  cut edit
+    (1) tall  unprefixed |    40 | mask 0.175, a 0.050, none 0.000, other 0.775
+    (1) tall  prefixed   |   127 | mask 0.449, a 0.094, none 0.000, other 0.457
+    (1) chsh  unprefixed |   170 | mask 0.300, a 0.000, none 0.012, other 0.688
+    (1) d     unprefixed |    70 | mask 0.043, a 0.429, none 0.000, other 0.529
+    (1) other unprefixed |    80 | mask 0.113, a 0.075, none 0.100, other 0.713
+    (2) I(prefix; end kind | class) +0.030
+    (3) three classes   | lag 1 0.3289 / 0.3765 (z -2.6); lag 2 0.4031 / 0.3751 (z +1.3); lag 3 0.3792 / 0.3818 (z -0.1)
+    (3) prefix          | lag 1 0.5794 / 0.5991 (z -1.7); lag 2 0.6150 / 0.6018 (z +0.9); lag 3 0.5963 / 0.6036 (z -0.4)
+    (3) prefixed or not | lag 1 0.6107 / 0.6481 (z -2.5); lag 2 0.6822 / 0.6514 (z +1.8); lag 3 0.6453 / 0.6524 (z -0.3)
+  cut qo o
+    (1) tall  unprefixed |    40 | mask 0.175, a 0.050, none 0.000, other 0.775
+    (1) tall  prefixed   |   111 | mask 0.486, a 0.108, none 0.000, other 0.405
+    (1) chsh  unprefixed |   170 | mask 0.300, a 0.000, none 0.012, other 0.688
+    (1) d     unprefixed |    70 | mask 0.043, a 0.429, none 0.000, other 0.529
+    (1) other unprefixed |    74 | mask 0.122, a 0.081, none 0.108, other 0.689
+    (2) I(prefix; end kind | class) +0.041
+    (3) three classes   | lag 1 0.3423 / 0.3737 (z -1.8); lag 2 0.3824 / 0.3698 (z +0.6); lag 3 0.3731 / 0.3724 (z +0.0)
+    (3) prefix          | lag 1 0.5861 / 0.5956 (z -0.7); lag 2 0.5891 / 0.5998 (z -0.6); lag 3 0.6086 / 0.5993 (z +0.5)
+    (3) prefixed or not | lag 1 0.6264 / 0.6375 (z -0.7); lag 2 0.6408 / 0.6424 (z -0.1); lag 3 0.6422 / 0.6450 (z -0.1)
+  cut qo o l y
+    (1) tall  unprefixed |    40 | mask 0.175, a 0.050, none 0.000, other 0.775
+    (1) tall  prefixed   |   134 | mask 0.433, a 0.090, none 0.000, other 0.478
+    (1) chsh  unprefixed |   170 | mask 0.300, a 0.000, none 0.012, other 0.688
+    (1) d     unprefixed |    70 | mask 0.043, a 0.429, none 0.000, other 0.529
+    (1) other unprefixed |    36 | mask 0.222, a 0.167, none 0.222, other 0.389
+    (2) I(prefix; end kind | class) +0.086
+    (3) three classes   | lag 1 0.3423 / 0.3774 (z -2.1); lag 2 0.3953 / 0.3746 (z +1.0); lag 3 0.3731 / 0.3742 (z -0.0)
+    (3) prefix          | lag 1 0.4966 / 0.4961 (z +0.0); lag 2 0.4858 / 0.4975 (z -0.8); lag 3 0.4832 / 0.5017 (z -1.0)
+    (3) prefixed or not | lag 1 0.5884 / 0.5890 (z -0.0); lag 2 0.5943 / 0.5912 (z +0.2); lag 3 0.5627 / 0.5891 (z -1.2)
+  cut qo o l y a
+    (1) tall  unprefixed |    40 | mask 0.175, a 0.050, none 0.000, other 0.775
+    (1) tall  prefixed   |   136 | mask 0.434, a 0.096, none 0.000, other 0.471
+    (1) chsh  unprefixed |   170 | mask 0.300, a 0.000, none 0.012, other 0.688
+    (1) d     unprefixed |    70 | mask 0.043, a 0.429, none 0.000, other 0.529
+    (1) other unprefixed |    36 | mask 0.222, a 0.167, none 0.222, other 0.389
+    (1) other prefixed   |    31 | mask 0.129, a 0.032, none 0.645, other 0.194
+    (2) I(prefix; end kind | class) +0.102
+    (3) three classes   | lag 1 0.3378 / 0.3726 (z -1.9); lag 2 0.3953 / 0.3679 (z +1.3); lag 3 0.3670 / 0.3758 (z -0.4)
+    (3) prefix          | lag 1 0.4497 / 0.4466 (z +0.2); lag 2 0.4444 / 0.4497 (z -0.3); lag 3 0.4312 / 0.4498 (z -0.9)
+    (3) prefixed or not | lag 1 0.5570 / 0.5578 (z -0.0); lag 2 0.5736 / 0.5592 (z +0.7); lag 3 0.5321 / 0.5586 (z -1.2)
+== f57r+f88v+f66r, clean: 3 pages, 448 words, 398 pairs inside lines
+  cut word
+    (1) tall  unprefixed |    25 | mask 0.160, a 0.080, none 0.000, other 0.760
+    (1) chsh  unprefixed |   158 | mask 0.348, a 0.000, none 0.013, other 0.639
+    (1) d     unprefixed |    68 | mask 0.074, a 0.471, none 0.015, other 0.441
+    (1) other unprefixed |   178 | mask 0.039, a 0.039, none 0.129, other 0.792
+    (3) three classes   | lag 1 0.4397 / 0.4640 (z -1.2); lag 2 0.4626 / 0.4587 (z +0.2); lag 3 0.4698 / 0.4631 (z +0.3)
+  cut edit
+    (1) tall  unprefixed |    25 | mask 0.160, a 0.080, none 0.000, other 0.760
+    (1) tall  prefixed   |   102 | mask 0.500, a 0.118, none 0.000, other 0.382
+    (1) chsh  unprefixed |   158 | mask 0.348, a 0.000, none 0.013, other 0.639
+    (1) d     unprefixed |    68 | mask 0.074, a 0.471, none 0.015, other 0.441
+    (1) other unprefixed |    72 | mask 0.097, a 0.097, none 0.319, other 0.486
+    (2) I(prefix; end kind | class) +0.023
+    (3) three classes   | lag 1 0.3191 / 0.3624 (z -2.0); lag 2 0.3908 / 0.3656 (z +1.1); lag 3 0.3691 / 0.3668 (z +0.1)
+    (3) prefix          | lag 1 0.6106 / 0.6281 (z -1.5); lag 2 0.6351 / 0.6315 (z +0.2); lag 3 0.6577 / 0.6305 (z +2.0)
+    (3) prefixed or not | lag 1 0.6307 / 0.6680 (z -2.2); lag 2 0.6954 / 0.6693 (z +1.5); lag 3 0.6980 / 0.6712 (z +1.4)
+  cut qo o
+    (1) tall  unprefixed |    25 | mask 0.160, a 0.080, none 0.000, other 0.760
+    (1) tall  prefixed   |    91 | mask 0.527, a 0.132, none 0.000, other 0.341
+    (1) chsh  unprefixed |   158 | mask 0.348, a 0.000, none 0.013, other 0.639
+    (1) d     unprefixed |    68 | mask 0.074, a 0.471, none 0.015, other 0.441
+    (1) other unprefixed |    62 | mask 0.113, a 0.113, none 0.371, other 0.403
+    (2) I(prefix; end kind | class) +0.043
+    (3) three classes   | lag 1 0.3266 / 0.3673 (z -2.1); lag 2 0.3793 / 0.3640 (z +0.7); lag 3 0.3725 / 0.3674 (z +0.2)
+    (3) prefix          | lag 1 0.5879 / 0.6014 (z -0.9); lag 2 0.5891 / 0.6016 (z -0.8); lag 3 0.6443 / 0.6019 (z +2.3)
+    (3) prefixed or not | lag 1 0.6181 / 0.6369 (z -1.2); lag 2 0.6408 / 0.6409 (z -0.0); lag 3 0.6779 / 0.6412 (z +1.9)
+  cut qo o l y
+    (1) tall  unprefixed |    25 | mask 0.160, a 0.080, none 0.000, other 0.760
+    (1) tall  prefixed   |   106 | mask 0.491, a 0.113, none 0.000, other 0.396
+    (1) chsh  unprefixed |   158 | mask 0.348, a 0.000, none 0.013, other 0.639
+    (1) d     unprefixed |    68 | mask 0.074, a 0.471, none 0.015, other 0.441
+    (1) other unprefixed |    45 | mask 0.156, a 0.156, none 0.511, other 0.178
+    (2) I(prefix; end kind | class) +0.045
+    (3) three classes   | lag 1 0.3241 / 0.3642 (z -2.1); lag 2 0.3879 / 0.3629 (z +1.1); lag 3 0.3658 / 0.3656 (z +0.0)
+    (3) prefix          | lag 1 0.5327 / 0.5493 (z -1.1); lag 2 0.5460 / 0.5500 (z -0.2); lag 3 0.6040 / 0.5508 (z +2.8)
+    (3) prefixed or not | lag 1 0.5779 / 0.6064 (z -1.6); lag 2 0.6236 / 0.6034 (z +1.0); lag 3 0.6644 / 0.6068 (z +2.5)
+  cut qo o l y a
+    (1) tall  unprefixed |    25 | mask 0.160, a 0.080, none 0.000, other 0.760
+    (1) tall  prefixed   |   108 | mask 0.491, a 0.120, none 0.000, other 0.389
+    (1) chsh  unprefixed |   158 | mask 0.348, a 0.000, none 0.013, other 0.639
+    (1) d     unprefixed |    68 | mask 0.074, a 0.471, none 0.015, other 0.441
+    (1) other unprefixed |    45 | mask 0.156, a 0.156, none 0.511, other 0.178
+    (1) other prefixed   |    34 | mask 0.118, a 0.000, none 0.765, other 0.118
+    (2) I(prefix; end kind | class) +0.052
+    (3) three classes   | lag 1 0.3191 / 0.3610 (z -2.2); lag 2 0.3822 / 0.3555 (z +1.3); lag 3 0.3624 / 0.3586 (z +0.1)
+    (3) prefix          | lag 1 0.4698 / 0.4787 (z -0.7); lag 2 0.4828 / 0.4801 (z +0.2); lag 3 0.5268 / 0.4805 (z +2.5)
+    (3) prefixed or not | lag 1 0.5352 / 0.5554 (z -1.0); lag 2 0.5805 / 0.5547 (z +1.1); lag 3 0.6007 / 0.5553 (z +1.7)
+== book hand 1, raw: 112 pages, 10573 words, 9096 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   922 | mask 0.094, a 0.061, none 0.009, other 0.836
+    (1) chsh  unprefixed |  2987 | mask 0.178, a 0.048, none 0.004, other 0.770
+    (1) d     unprefixed |  1613 | mask 0.081, a 0.542, none 0.022, other 0.355
+    (1) a     unprefixed |   193 | mask 0.036, a 0.026, none 0.782, other 0.155
+    (1) other unprefixed |  4858 | mask 0.073, a 0.037, none 0.091, other 0.799
+    (3) three classes   | lag 1 0.4881 / 0.4998 (z -3.5); lag 2 0.5091 / 0.5029 (z +1.5); lag 3 0.5150 / 0.5070 (z +1.6)
+  cut edit
+    (1) tall  unprefixed |   922 | mask 0.094, a 0.061, none 0.009, other 0.836
+    (1) tall  prefixed   |  2122 | mask 0.196, a 0.114, none 0.013, other 0.678
+    (1) chsh  unprefixed |  2987 | mask 0.178, a 0.048, none 0.004, other 0.770
+    (1) chsh  prefixed   |   154 | mask 0.214, a 0.058, none 0.006, other 0.721
+    (1) d     unprefixed |  1613 | mask 0.081, a 0.542, none 0.022, other 0.355
+    (1) a     unprefixed |   193 | mask 0.036, a 0.026, none 0.782, other 0.155
+    (1) other unprefixed |  2582 | mask 0.138, a 0.070, none 0.170, other 0.621
+    (2) I(prefix; end kind | class) +0.007
+    (3) three classes   | lag 1 0.3558 / 0.3631 (z -1.9); lag 2 0.3708 / 0.3646 (z +1.4); lag 3 0.3716 / 0.3649 (z +1.2)
+    (3) prefix          | lag 1 0.6570 / 0.6532 (z +1.8); lag 2 0.6433 / 0.6487 (z -1.9); lag 3 0.6433 / 0.6449 (z -0.5)
+    (3) prefixed or not | lag 1 0.6869 / 0.6838 (z +1.1); lag 2 0.6767 / 0.6797 (z -0.8); lag 3 0.6753 / 0.6755 (z -0.1)
+  cut qo o
+    (1) tall  unprefixed |   922 | mask 0.094, a 0.061, none 0.009, other 0.836
+    (1) tall  prefixed   |  1752 | mask 0.197, a 0.116, none 0.013, other 0.674
+    (1) chsh  unprefixed |  2987 | mask 0.178, a 0.048, none 0.004, other 0.770
+    (1) chsh  prefixed   |    48 | mask 0.208, a 0.062, none 0.021, other 0.708
+    (1) d     unprefixed |  1613 | mask 0.081, a 0.542, none 0.022, other 0.355
+    (1) d     prefixed   |   133 | mask 0.128, a 0.586, none 0.068, other 0.218
+    (1) a     unprefixed |   193 | mask 0.036, a 0.026, none 0.782, other 0.155
+    (1) a     prefixed   |    42 | mask 0.000, a 0.024, none 0.857, other 0.119
+    (1) other unprefixed |  2196 | mask 0.151, a 0.073, none 0.200, other 0.576
+    (1) other prefixed   |   687 | mask 0.124, a 0.049, none 0.384, other 0.443
+    (2) I(prefix; end kind | class) +0.020
+    (3) three classes   | lag 1 0.3706 / 0.3774 (z -1.8); lag 2 0.3845 / 0.3794 (z +1.1); lag 3 0.3827 / 0.3800 (z +0.5)
+    (3) prefix          | lag 1 0.6140 / 0.6144 (z -0.1); lag 2 0.6052 / 0.6102 (z -1.4); lag 3 0.6034 / 0.6070 (z -1.0)
+    (3) prefixed or not | lag 1 0.6422 / 0.6470 (z -1.5); lag 2 0.6417 / 0.6426 (z -0.3); lag 3 0.6357 / 0.6394 (z -0.8)
+  cut qo o l y
+    (1) tall  unprefixed |   922 | mask 0.094, a 0.061, none 0.009, other 0.836
+    (1) tall  prefixed   |  2161 | mask 0.197, a 0.113, none 0.012, other 0.677
+    (1) chsh  unprefixed |  2987 | mask 0.178, a 0.048, none 0.004, other 0.770
+    (1) chsh  prefixed   |   207 | mask 0.246, a 0.058, none 0.005, other 0.691
+    (1) d     unprefixed |  1613 | mask 0.081, a 0.542, none 0.022, other 0.355
+    (1) d     prefixed   |   205 | mask 0.151, a 0.580, none 0.063, other 0.205
+    (1) a     unprefixed |   193 | mask 0.036, a 0.026, none 0.782, other 0.155
+    (1) a     prefixed   |    60 | mask 0.017, a 0.017, none 0.850, other 0.117
+    (1) other unprefixed |  1574 | mask 0.205, a 0.099, none 0.280, other 0.417
+    (1) other prefixed   |   651 | mask 0.123, a 0.048, none 0.438, other 0.392
+    (2) I(prefix; end kind | class) +0.025
+    (3) three classes   | lag 1 0.3531 / 0.3609 (z -2.2); lag 2 0.3694 / 0.3629 (z +1.4); lag 3 0.3698 / 0.3630 (z +1.3)
+    (3) prefix          | lag 1 0.5389 / 0.5404 (z -0.5); lag 2 0.5302 / 0.5336 (z -0.9); lag 3 0.5215 / 0.5264 (z -1.2)
+    (3) prefixed or not | lag 1 0.6007 / 0.6069 (z -1.7); lag 2 0.6056 / 0.6014 (z +1.0); lag 3 0.5885 / 0.5942 (z -1.3)
+  cut qo o l y a
+    (1) tall  unprefixed |   922 | mask 0.094, a 0.061, none 0.009, other 0.836
+    (1) tall  prefixed   |  2163 | mask 0.197, a 0.113, none 0.012, other 0.677
+    (1) chsh  unprefixed |  2987 | mask 0.178, a 0.048, none 0.004, other 0.770
+    (1) chsh  prefixed   |   212 | mask 0.259, a 0.057, none 0.005, other 0.679
+    (1) d     unprefixed |  1613 | mask 0.081, a 0.542, none 0.022, other 0.355
+    (1) d     prefixed   |   213 | mask 0.164, a 0.568, none 0.066, other 0.202
+    (1) other unprefixed |  1574 | mask 0.205, a 0.099, none 0.280, other 0.417
+    (1) other prefixed   |   882 | mask 0.095, a 0.035, none 0.560, other 0.310
+    (2) I(prefix; end kind | class) +0.050
+    (3) three classes   | lag 1 0.3525 / 0.3611 (z -2.0); lag 2 0.3693 / 0.3625 (z +1.4); lag 3 0.3696 / 0.3624 (z +1.2)
+    (3) prefix          | lag 1 0.5132 / 0.5153 (z -0.8); lag 2 0.5061 / 0.5079 (z -0.5); lag 3 0.4935 / 0.4991 (z -1.5)
+    (3) prefixed or not | lag 1 0.5877 / 0.5948 (z -1.9); lag 2 0.5938 / 0.5893 (z +1.1); lag 3 0.5730 / 0.5818 (z -1.7)
+== book hand 1, clean: 112 pages, 9017 words, 7767 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   632 | mask 0.120, a 0.087, none 0.009, other 0.783
+    (1) chsh  unprefixed |  2536 | mask 0.187, a 0.049, none 0.004, other 0.760
+    (1) d     unprefixed |  1536 | mask 0.111, a 0.533, none 0.031, other 0.325
+    (1) a     unprefixed |   185 | mask 0.022, a 0.027, none 0.838, other 0.114
+    (1) other unprefixed |  4128 | mask 0.077, a 0.039, none 0.107, other 0.777
+    (3) three classes   | lag 1 0.4993 / 0.5128 (z -3.5); lag 2 0.5251 / 0.5192 (z +1.3); lag 3 0.5350 / 0.5236 (z +2.4)
+  cut edit
+    (1) tall  unprefixed |   632 | mask 0.120, a 0.087, none 0.009, other 0.783
+    (1) tall  prefixed   |  1757 | mask 0.201, a 0.125, none 0.014, other 0.660
+    (1) chsh  unprefixed |  2536 | mask 0.187, a 0.049, none 0.004, other 0.760
+    (1) chsh  prefixed   |   147 | mask 0.224, a 0.061, none 0.007, other 0.707
+    (1) d     unprefixed |  1536 | mask 0.111, a 0.533, none 0.031, other 0.325
+    (1) a     unprefixed |   185 | mask 0.022, a 0.027, none 0.838, other 0.114
+    (1) other unprefixed |  2224 | mask 0.143, a 0.072, none 0.198, other 0.586
+    (2) I(prefix; end kind | class) +0.005
+    (3) three classes   | lag 1 0.3626 / 0.3673 (z -1.0); lag 2 0.3784 / 0.3702 (z +1.7); lag 3 0.3789 / 0.3709 (z +1.4)
+    (3) prefix          | lag 1 0.6676 / 0.6631 (z +2.0); lag 2 0.6520 / 0.6581 (z -2.1); lag 3 0.6495 / 0.6529 (z -1.0)
+    (3) prefixed or not | lag 1 0.6954 / 0.6909 (z +1.5); lag 2 0.6817 / 0.6867 (z -1.3); lag 3 0.6797 / 0.6822 (z -0.6)
+  cut qo o
+    (1) tall  unprefixed |   632 | mask 0.120, a 0.087, none 0.009, other 0.783
+    (1) tall  prefixed   |  1442 | mask 0.202, a 0.129, none 0.015, other 0.655
+    (1) chsh  unprefixed |  2536 | mask 0.187, a 0.049, none 0.004, other 0.760
+    (1) chsh  prefixed   |    45 | mask 0.244, a 0.067, none 0.022, other 0.667
+    (1) d     unprefixed |  1536 | mask 0.111, a 0.533, none 0.031, other 0.325
+    (1) d     prefixed   |   126 | mask 0.198, a 0.524, none 0.079, other 0.198
+    (1) a     unprefixed |   185 | mask 0.022, a 0.027, none 0.838, other 0.114
+    (1) a     prefixed   |    33 | mask 0.030, a 0.000, none 0.909, other 0.061
+    (1) other unprefixed |  1884 | mask 0.152, a 0.075, none 0.234, other 0.539
+    (1) other prefixed   |   598 | mask 0.104, a 0.035, none 0.575, other 0.286
+    (2) I(prefix; end kind | class) +0.034
+    (3) three classes   | lag 1 0.3793 / 0.3841 (z -1.1); lag 2 0.3949 / 0.3872 (z +1.6); lag 3 0.3934 / 0.3888 (z +0.8)
+    (3) prefix          | lag 1 0.6171 / 0.6191 (z -0.7); lag 2 0.6132 / 0.6153 (z -0.6); lag 3 0.6043 / 0.6109 (z -1.7)
+    (3) prefixed or not | lag 1 0.6425 / 0.6492 (z -2.1); lag 2 0.6476 / 0.6454 (z +0.5); lag 3 0.6361 / 0.6419 (z -1.2)
+  cut qo o l y
+    (1) tall  unprefixed |   632 | mask 0.120, a 0.087, none 0.009, other 0.783
+    (1) tall  prefixed   |  1777 | mask 0.203, a 0.125, none 0.014, other 0.657
+    (1) chsh  unprefixed |  2536 | mask 0.187, a 0.049, none 0.004, other 0.760
+    (1) chsh  prefixed   |   148 | mask 0.223, a 0.061, none 0.007, other 0.709
+    (1) d     unprefixed |  1536 | mask 0.111, a 0.533, none 0.031, other 0.325
+    (1) d     prefixed   |   159 | mask 0.182, a 0.535, none 0.075, other 0.208
+    (1) a     unprefixed |   185 | mask 0.022, a 0.027, none 0.838, other 0.114
+    (1) a     prefixed   |    37 | mask 0.027, a 0.000, none 0.919, other 0.054
+    (1) other unprefixed |  1386 | mask 0.203, a 0.100, none 0.318, other 0.379
+    (1) other prefixed   |   621 | mask 0.093, a 0.042, none 0.580, other 0.285
+    (2) I(prefix; end kind | class) +0.030
+    (3) three classes   | lag 1 0.3619 / 0.3660 (z -0.9); lag 2 0.3773 / 0.3693 (z +1.6); lag 3 0.3784 / 0.3696 (z +1.6)
+    (3) prefix          | lag 1 0.5522 / 0.5545 (z -0.7); lag 2 0.5458 / 0.5481 (z -0.6); lag 3 0.5329 / 0.5405 (z -1.8)
+    (3) prefixed or not | lag 1 0.6042 / 0.6117 (z -2.0); lag 2 0.6106 / 0.6066 (z +0.9); lag 3 0.5934 / 0.5998 (z -1.2)
+  cut qo o l y a
+    (1) tall  unprefixed |   632 | mask 0.120, a 0.087, none 0.009, other 0.783
+    (1) tall  prefixed   |  1778 | mask 0.203, a 0.125, none 0.014, other 0.657
+    (1) chsh  unprefixed |  2536 | mask 0.187, a 0.049, none 0.004, other 0.760
+    (1) chsh  prefixed   |   150 | mask 0.233, a 0.060, none 0.007, other 0.700
+    (1) d     unprefixed |  1536 | mask 0.111, a 0.533, none 0.031, other 0.325
+    (1) d     prefixed   |   159 | mask 0.182, a 0.535, none 0.075, other 0.208
+    (1) other unprefixed |  1386 | mask 0.203, a 0.100, none 0.318, other 0.379
+    (1) other prefixed   |   834 | mask 0.072, a 0.031, none 0.668, other 0.229
+    (2) I(prefix; end kind | class) +0.051
+    (3) three classes   | lag 1 0.3617 / 0.3665 (z -1.1); lag 2 0.3771 / 0.3688 (z +1.5); lag 3 0.3778 / 0.3693 (z +1.4)
+    (3) prefix          | lag 1 0.5244 / 0.5271 (z -0.9); lag 2 0.5191 / 0.5198 (z -0.2); lag 3 0.5035 / 0.5103 (z -1.8)
+    (3) prefixed or not | lag 1 0.5919 / 0.5996 (z -1.9); lag 2 0.5987 / 0.5929 (z +1.3); lag 3 0.5785 / 0.5856 (z -1.3)
+== book hand 2, raw: 46 pages, 10843 words, 9615 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   752 | mask 0.172, a 0.195, none 0.004, other 0.629
+    (1) chsh  unprefixed |  2451 | mask 0.466, a 0.017, none 0.002, other 0.514
+    (1) d     unprefixed |   915 | mask 0.111, a 0.526, none 0.009, other 0.354
+    (1) a     unprefixed |   528 | mask 0.053, a 0.027, none 0.759, other 0.161
+    (1) other unprefixed |  6197 | mask 0.020, a 0.035, none 0.041, other 0.904
+    (3) three classes   | lag 1 0.5126 / 0.5451 (z -9.7); lag 2 0.5628 / 0.5458 (z +4.2); lag 3 0.5573 / 0.5476 (z +2.5)
+  cut edit
+    (1) tall  unprefixed |   752 | mask 0.172, a 0.195, none 0.004, other 0.629
+    (1) tall  prefixed   |  3290 | mask 0.380, a 0.355, none 0.004, other 0.261
+    (1) chsh  unprefixed |  2451 | mask 0.466, a 0.017, none 0.002, other 0.514
+    (1) chsh  prefixed   |    81 | mask 0.667, a 0.000, none 0.000, other 0.333
+    (1) d     unprefixed |   915 | mask 0.111, a 0.526, none 0.009, other 0.354
+    (1) a     unprefixed |   528 | mask 0.053, a 0.027, none 0.759, other 0.161
+    (1) other unprefixed |  2826 | mask 0.044, a 0.077, none 0.090, other 0.789
+    (2) I(prefix; end kind | class) +0.028
+    (3) three classes   | lag 1 0.3404 / 0.3572 (z -4.0); lag 2 0.3761 / 0.3572 (z +4.5); lag 3 0.3570 / 0.3567 (z +0.0)
+    (3) prefix          | lag 1 0.5273 / 0.5263 (z +0.3); lag 2 0.5337 / 0.5284 (z +1.5); lag 3 0.5191 / 0.5307 (z -2.9)
+    (3) prefixed or not | lag 1 0.5834 / 0.5772 (z +1.7); lag 2 0.5843 / 0.5785 (z +1.4); lag 3 0.5672 / 0.5806 (z -2.9)
+  cut qo o
+    (1) tall  unprefixed |   752 | mask 0.172, a 0.195, none 0.004, other 0.629
+    (1) tall  prefixed   |  2944 | mask 0.386, a 0.357, none 0.004, other 0.253
+    (1) chsh  unprefixed |  2451 | mask 0.466, a 0.017, none 0.002, other 0.514
+    (1) chsh  prefixed   |    22 | mask 0.818, a 0.000, none 0.000, other 0.182
+    (1) d     unprefixed |   915 | mask 0.111, a 0.526, none 0.009, other 0.354
+    (1) d     prefixed   |    81 | mask 0.333, a 0.494, none 0.025, other 0.148
+    (1) a     unprefixed |   528 | mask 0.053, a 0.027, none 0.759, other 0.161
+    (1) other unprefixed |  1701 | mask 0.050, a 0.123, none 0.150, other 0.677
+    (1) other prefixed   |  1431 | mask 0.097, a 0.055, none 0.419, other 0.429
+    (2) I(prefix; end kind | class) +0.055
+    (3) three classes   | lag 1 0.3430 / 0.3629 (z -4.7); lag 2 0.3844 / 0.3633 (z +4.3); lag 3 0.3647 / 0.3630 (z +0.4)
+    (3) prefix          | lag 1 0.4297 / 0.4390 (z -2.7); lag 2 0.4516 / 0.4411 (z +2.4); lag 3 0.4434 / 0.4440 (z -0.1)
+    (3) prefixed or not | lag 1 0.5106 / 0.5211 (z -2.4); lag 2 0.5321 / 0.5216 (z +2.7); lag 3 0.5256 / 0.5229 (z +0.5)
+  cut qo o l y
+    (1) tall  unprefixed |   752 | mask 0.172, a 0.195, none 0.004, other 0.629
+    (1) tall  prefixed   |  3646 | mask 0.385, a 0.351, none 0.005, other 0.260
+    (1) chsh  unprefixed |  2451 | mask 0.466, a 0.017, none 0.002, other 0.514
+    (1) chsh  prefixed   |   442 | mask 0.760, a 0.007, none 0.005, other 0.229
+    (1) d     unprefixed |   915 | mask 0.111, a 0.526, none 0.009, other 0.354
+    (1) d     prefixed   |   142 | mask 0.423, a 0.415, none 0.035, other 0.127
+    (1) a     unprefixed |   528 | mask 0.053, a 0.027, none 0.759, other 0.161
+    (1) a     prefixed   |    81 | mask 0.025, a 0.000, none 0.963, other 0.012
+    (1) other unprefixed |   835 | mask 0.073, a 0.228, none 0.305, other 0.394
+    (1) other prefixed   |  1051 | mask 0.083, a 0.038, none 0.650, other 0.229
+    (2) I(prefix; end kind | class) +0.081
+    (3) three classes   | lag 1 0.3438 / 0.3576 (z -3.4); lag 2 0.3720 / 0.3565 (z +3.4); lag 3 0.3563 / 0.3555 (z +0.2)
+    (3) prefix          | lag 1 0.3293 / 0.3403 (z -3.0); lag 2 0.3507 / 0.3414 (z +2.5); lag 3 0.3429 / 0.3430 (z -0.0)
+    (3) prefixed or not | lag 1 0.4964 / 0.5045 (z -1.8); lag 2 0.5147 / 0.5046 (z +2.2); lag 3 0.5069 / 0.5050 (z +0.4)
+  cut qo o l y a
+    (1) tall  unprefixed |   752 | mask 0.172, a 0.195, none 0.004, other 0.629
+    (1) tall  prefixed   |  3653 | mask 0.385, a 0.351, none 0.005, other 0.260
+    (1) chsh  unprefixed |  2451 | mask 0.466, a 0.017, none 0.002, other 0.514
+    (1) chsh  prefixed   |   457 | mask 0.753, a 0.011, none 0.004, other 0.232
+    (1) d     unprefixed |   915 | mask 0.111, a 0.526, none 0.009, other 0.354
+    (1) d     prefixed   |   157 | mask 0.433, a 0.389, none 0.045, other 0.134
+    (1) other unprefixed |   835 | mask 0.073, a 0.228, none 0.305, other 0.394
+    (1) other prefixed   |  1606 | mask 0.058, a 0.025, none 0.742, other 0.175
+    (2) I(prefix; end kind | class) +0.108
+    (3) three classes   | lag 1 0.3436 / 0.3568 (z -3.4); lag 2 0.3722 / 0.3569 (z +3.2); lag 3 0.3572 / 0.3563 (z +0.2)
+    (3) prefix          | lag 1 0.2785 / 0.2920 (z -4.3); lag 2 0.3038 / 0.2932 (z +2.9); lag 3 0.2965 / 0.2936 (z +0.7)
+    (3) prefixed or not | lag 1 0.4938 / 0.5068 (z -2.9); lag 2 0.5154 / 0.5071 (z +1.7); lag 3 0.5113 / 0.5071 (z +0.8)
+== book hand 2, clean: 46 pages, 10162 words, 9103 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   570 | mask 0.230, a 0.279, none 0.004, other 0.488
+    (1) chsh  unprefixed |  2594 | mask 0.526, a 0.015, none 0.003, other 0.456
+    (1) d     unprefixed |   883 | mask 0.179, a 0.523, none 0.018, other 0.280
+    (1) a     unprefixed |   539 | mask 0.045, a 0.019, none 0.848, other 0.089
+    (1) other unprefixed |  5576 | mask 0.018, a 0.036, none 0.104, other 0.842
+    (3) three classes   | lag 1 0.4763 / 0.5306 (z -14.1); lag 2 0.5610 / 0.5323 (z +6.6); lag 3 0.5466 / 0.5352 (z +2.3)
+  cut edit
+    (1) tall  unprefixed |   570 | mask 0.230, a 0.279, none 0.004, other 0.488
+    (1) tall  prefixed   |  2802 | mask 0.392, a 0.393, none 0.003, other 0.212
+    (1) chsh  unprefixed |  2594 | mask 0.526, a 0.015, none 0.003, other 0.456
+    (1) chsh  prefixed   |    79 | mask 0.671, a 0.000, none 0.000, other 0.329
+    (1) d     unprefixed |   883 | mask 0.179, a 0.523, none 0.018, other 0.280
+    (1) a     unprefixed |   539 | mask 0.045, a 0.019, none 0.848, other 0.089
+    (1) other unprefixed |  2695 | mask 0.037, a 0.074, none 0.214, other 0.674
+    (2) I(prefix; end kind | class) +0.015
+    (3) three classes   | lag 1 0.3286 / 0.3512 (z -5.5); lag 2 0.3717 / 0.3519 (z +4.2); lag 3 0.3583 / 0.3511 (z +1.4)
+    (3) prefix          | lag 1 0.5705 / 0.5634 (z +2.4); lag 2 0.5615 / 0.5646 (z -0.9); lag 3 0.5577 / 0.5675 (z -2.4)
+    (3) prefixed or not | lag 1 0.6176 / 0.6049 (z +3.4); lag 2 0.6031 / 0.6063 (z -0.8); lag 3 0.5984 / 0.6083 (z -2.4)
+  cut qo o
+    (1) tall  unprefixed |   570 | mask 0.230, a 0.279, none 0.004, other 0.488
+    (1) tall  prefixed   |  2505 | mask 0.399, a 0.396, none 0.003, other 0.202
+    (1) chsh  unprefixed |  2594 | mask 0.526, a 0.015, none 0.003, other 0.456
+    (1) chsh  prefixed   |    20 | mask 0.850, a 0.000, none 0.000, other 0.150
+    (1) d     unprefixed |   883 | mask 0.179, a 0.523, none 0.018, other 0.280
+    (1) d     prefixed   |    77 | mask 0.338, a 0.506, none 0.039, other 0.117
+    (1) a     unprefixed |   539 | mask 0.045, a 0.019, none 0.848, other 0.089
+    (1) other unprefixed |  1538 | mask 0.041, a 0.124, none 0.376, other 0.459
+    (1) other prefixed   |  1417 | mask 0.077, a 0.025, none 0.677, other 0.221
+    (2) I(prefix; end kind | class) +0.044
+    (3) three classes   | lag 1 0.3323 / 0.3578 (z -6.3); lag 2 0.3807 / 0.3584 (z +4.9); lag 3 0.3677 / 0.3595 (z +1.7)
+    (3) prefix          | lag 1 0.4385 / 0.4522 (z -3.5); lag 2 0.4666 / 0.4540 (z +2.9); lag 3 0.4552 / 0.4557 (z -0.1)
+    (3) prefixed or not | lag 1 0.5041 / 0.5252 (z -5.1); lag 2 0.5426 / 0.5260 (z +3.3); lag 3 0.5271 / 0.5272 (z -0.0)
+  cut qo o l y
+    (1) tall  unprefixed |   570 | mask 0.230, a 0.279, none 0.004, other 0.488
+    (1) tall  prefixed   |  3063 | mask 0.398, a 0.389, none 0.003, other 0.209
+    (1) chsh  unprefixed |  2594 | mask 0.526, a 0.015, none 0.003, other 0.456
+    (1) chsh  prefixed   |    79 | mask 0.671, a 0.000, none 0.000, other 0.329
+    (1) d     unprefixed |   883 | mask 0.179, a 0.523, none 0.018, other 0.280
+    (1) d     prefixed   |    85 | mask 0.341, a 0.506, none 0.035, other 0.118
+    (1) a     unprefixed |   539 | mask 0.045, a 0.019, none 0.848, other 0.089
+    (1) a     prefixed   |    21 | mask 0.000, a 0.000, none 0.952, other 0.048
+    (1) other unprefixed |  1085 | mask 0.047, a 0.174, none 0.533, other 0.246
+    (1) other prefixed   |  1243 | mask 0.059, a 0.030, none 0.824, other 0.088
+    (2) I(prefix; end kind | class) +0.044
+    (3) three classes   | lag 1 0.3314 / 0.3495 (z -4.4); lag 2 0.3690 / 0.3505 (z +3.9); lag 3 0.3547 / 0.3505 (z +0.8)
+    (3) prefix          | lag 1 0.3859 / 0.3985 (z -3.3); lag 2 0.4087 / 0.3993 (z +2.3); lag 3 0.4003 / 0.4016 (z -0.3)
+    (3) prefixed or not | lag 1 0.4953 / 0.5111 (z -3.7); lag 2 0.5250 / 0.5124 (z +2.6); lag 3 0.5121 / 0.5138 (z -0.3)
+  cut qo o l y a
+    (1) tall  unprefixed |   570 | mask 0.230, a 0.279, none 0.004, other 0.488
+    (1) tall  prefixed   |  3069 | mask 0.398, a 0.390, none 0.003, other 0.209
+    (1) chsh  unprefixed |  2594 | mask 0.526, a 0.015, none 0.003, other 0.456
+    (1) chsh  prefixed   |    81 | mask 0.667, a 0.012, none 0.000, other 0.321
+    (1) d     unprefixed |   883 | mask 0.179, a 0.523, none 0.018, other 0.280
+    (1) d     prefixed   |    92 | mask 0.359, a 0.478, none 0.033, other 0.130
+    (1) other unprefixed |  1085 | mask 0.047, a 0.174, none 0.533, other 0.246
+    (1) other prefixed   |  1776 | mask 0.043, a 0.021, none 0.861, other 0.075
+    (2) I(prefix; end kind | class) +0.062
+    (3) three classes   | lag 1 0.3313 / 0.3503 (z -4.9); lag 2 0.3688 / 0.3502 (z +4.0); lag 3 0.3550 / 0.3503 (z +1.0)
+    (3) prefix          | lag 1 0.3310 / 0.3433 (z -3.3); lag 2 0.3546 / 0.3443 (z +2.6); lag 3 0.3469 / 0.3445 (z +0.5)
+    (3) prefixed or not | lag 1 0.4910 / 0.5069 (z -3.6); lag 2 0.5174 / 0.5073 (z +2.0); lag 3 0.5087 / 0.5084 (z +0.0)
+== book hand 3, raw: 31 pages, 11760 words, 10574 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   976 | mask 0.130, a 0.184, none 0.004, other 0.681
+    (1) chsh  unprefixed |  2759 | mask 0.319, a 0.045, none 0.003, other 0.633
+    (1) d     unprefixed |   558 | mask 0.038, a 0.573, none 0.004, other 0.385
+    (1) a     unprefixed |   974 | mask 0.035, a 0.055, none 0.706, other 0.203
+    (1) other unprefixed |  6493 | mask 0.013, a 0.038, none 0.047, other 0.901
+    (3) three classes   | lag 1 0.5135 / 0.5347 (z -7.6); lag 2 0.5513 / 0.5352 (z +4.3); lag 3 0.5414 / 0.5341 (z +1.9)
+  cut edit
+    (1) tall  unprefixed |   976 | mask 0.130, a 0.184, none 0.004, other 0.681
+    (1) tall  prefixed   |  3800 | mask 0.295, a 0.328, none 0.005, other 0.372
+    (1) chsh  unprefixed |  2759 | mask 0.319, a 0.045, none 0.003, other 0.633
+    (1) chsh  prefixed   |   140 | mask 0.407, a 0.029, none 0.000, other 0.564
+    (1) d     unprefixed |   558 | mask 0.038, a 0.573, none 0.004, other 0.385
+    (1) a     unprefixed |   974 | mask 0.035, a 0.055, none 0.706, other 0.203
+    (1) other unprefixed |  2553 | mask 0.034, a 0.098, none 0.121, other 0.748
+    (2) I(prefix; end kind | class) +0.021
+    (3) three classes   | lag 1 0.3647 / 0.3663 (z -0.4); lag 2 0.3829 / 0.3657 (z +4.4); lag 3 0.3679 / 0.3653 (z +0.6)
+    (3) prefix          | lag 1 0.5147 / 0.5004 (z +4.2); lag 2 0.5043 / 0.5004 (z +1.1); lag 3 0.4919 / 0.5002 (z -2.3)
+    (3) prefixed or not | lag 1 0.5844 / 0.5651 (z +5.0); lag 2 0.5702 / 0.5649 (z +1.4); lag 3 0.5528 / 0.5649 (z -2.5)
+  cut qo o
+    (1) tall  unprefixed |   976 | mask 0.130, a 0.184, none 0.004, other 0.681
+    (1) tall  prefixed   |  3565 | mask 0.297, a 0.333, none 0.004, other 0.365
+    (1) chsh  unprefixed |  2759 | mask 0.319, a 0.045, none 0.003, other 0.633
+    (1) chsh  prefixed   |    36 | mask 0.500, a 0.083, none 0.000, other 0.417
+    (1) d     unprefixed |   558 | mask 0.038, a 0.573, none 0.004, other 0.385
+    (1) d     prefixed   |   109 | mask 0.174, a 0.661, none 0.018, other 0.147
+    (1) a     unprefixed |   974 | mask 0.035, a 0.055, none 0.706, other 0.203
+    (1) a     prefixed   |    54 | mask 0.000, a 0.056, none 0.889, other 0.056
+    (1) other unprefixed |  1849 | mask 0.030, a 0.120, none 0.167, other 0.684
+    (1) other prefixed   |   880 | mask 0.128, a 0.100, none 0.314, other 0.458
+    (2) I(prefix; end kind | class) +0.041
+    (3) three classes   | lag 1 0.3664 / 0.3658 (z +0.2); lag 2 0.3807 / 0.3656 (z +3.9); lag 3 0.3669 / 0.3659 (z +0.2)
+    (3) prefix          | lag 1 0.4624 / 0.4528 (z +2.8); lag 2 0.4536 / 0.4531 (z +0.1); lag 3 0.4528 / 0.4550 (z -0.6)
+    (3) prefixed or not | lag 1 0.5460 / 0.5323 (z +3.4); lag 2 0.5305 / 0.5322 (z -0.4); lag 3 0.5271 / 0.5320 (z -1.0)
+  cut qo o l y
+    (1) tall  unprefixed |   976 | mask 0.130, a 0.184, none 0.004, other 0.681
+    (1) tall  prefixed   |  4312 | mask 0.298, a 0.325, none 0.004, other 0.372
+    (1) chsh  unprefixed |  2759 | mask 0.319, a 0.045, none 0.003, other 0.633
+    (1) chsh  prefixed   |   400 | mask 0.557, a 0.043, none 0.000, other 0.400
+    (1) d     unprefixed |   558 | mask 0.038, a 0.573, none 0.004, other 0.385
+    (1) d     prefixed   |   129 | mask 0.217, a 0.628, none 0.023, other 0.132
+    (1) a     unprefixed |   974 | mask 0.035, a 0.055, none 0.706, other 0.203
+    (1) a     prefixed   |   127 | mask 0.039, a 0.039, none 0.866, other 0.055
+    (1) other unprefixed |   785 | mask 0.055, a 0.252, none 0.392, other 0.301
+    (1) other prefixed   |   740 | mask 0.150, a 0.078, none 0.436, other 0.335
+    (2) I(prefix; end kind | class) +0.050
+    (3) three classes   | lag 1 0.3850 / 0.3814 (z +1.0); lag 2 0.3973 / 0.3801 (z +3.8); lag 3 0.3810 / 0.3798 (z +0.3)
+    (3) prefix          | lag 1 0.3674 / 0.3553 (z +3.4); lag 2 0.3594 / 0.3547 (z +1.2); lag 3 0.3542 / 0.3542 (z +0.0)
+    (3) prefixed or not | lag 1 0.5306 / 0.5163 (z +3.7); lag 2 0.5178 / 0.5155 (z +0.5); lag 3 0.5137 / 0.5143 (z -0.1)
+  cut qo o l y a
+    (1) tall  unprefixed |   976 | mask 0.130, a 0.184, none 0.004, other 0.681
+    (1) tall  prefixed   |  4364 | mask 0.297, a 0.327, none 0.004, other 0.371
+    (1) chsh  unprefixed |  2759 | mask 0.319, a 0.045, none 0.003, other 0.633
+    (1) chsh  prefixed   |   419 | mask 0.551, a 0.043, none 0.000, other 0.406
+    (1) d     unprefixed |   558 | mask 0.038, a 0.573, none 0.004, other 0.385
+    (1) d     prefixed   |   144 | mask 0.222, a 0.604, none 0.035, other 0.139
+    (1) a     prefixed   |    74 | mask 0.068, a 0.027, none 0.797, other 0.108
+    (1) other unprefixed |   785 | mask 0.055, a 0.252, none 0.392, other 0.301
+    (1) other prefixed   |  1681 | mask 0.077, a 0.036, none 0.687, other 0.200
+    (2) I(prefix; end kind | class) +0.096
+    (3) three classes   | lag 1 0.3849 / 0.3835 (z +0.4); lag 2 0.3988 / 0.3823 (z +4.0); lag 3 0.3826 / 0.3805 (z +0.5)
+    (3) prefix          | lag 1 0.2816 / 0.2746 (z +2.1); lag 2 0.2855 / 0.2744 (z +3.1); lag 3 0.2759 / 0.2731 (z +0.7)
+    (3) prefixed or not | lag 1 0.5289 / 0.5242 (z +1.2); lag 2 0.5309 / 0.5231 (z +1.8); lag 3 0.5197 / 0.5210 (z -0.3)
+== book hand 3, clean: 31 pages, 9343 words, 8451 pairs inside lines
+  cut word
+    (1) tall  unprefixed |   473 | mask 0.207, a 0.323, none 0.002, other 0.467
+    (1) chsh  unprefixed |  2460 | mask 0.363, a 0.052, none 0.002, other 0.583
+    (1) d     unprefixed |   511 | mask 0.108, a 0.599, none 0.012, other 0.282
+    (1) a     unprefixed |   893 | mask 0.029, a 0.032, none 0.815, other 0.123
+    (1) other unprefixed |  5006 | mask 0.015, a 0.039, none 0.115, other 0.831
+    (3) three classes   | lag 1 0.5075 / 0.5408 (z -8.4); lag 2 0.5597 / 0.5426 (z +3.9); lag 3 0.5540 / 0.5439 (z +2.1)
+  cut edit
+    (1) tall  unprefixed |   473 | mask 0.207, a 0.323, none 0.002, other 0.467
+    (1) tall  prefixed   |  2688 | mask 0.316, a 0.381, none 0.006, other 0.298
+    (1) chsh  unprefixed |  2460 | mask 0.363, a 0.052, none 0.002, other 0.583
+    (1) chsh  prefixed   |   130 | mask 0.408, a 0.031, none 0.000, other 0.562
+    (1) d     unprefixed |   511 | mask 0.108, a 0.599, none 0.012, other 0.282
+    (1) a     unprefixed |   893 | mask 0.029, a 0.032, none 0.815, other 0.123
+    (1) other unprefixed |  2188 | mask 0.035, a 0.089, none 0.262, other 0.614
+    (2) I(prefix; end kind | class) +0.007
+    (3) three classes   | lag 1 0.3562 / 0.3543 (z +0.4); lag 2 0.3794 / 0.3542 (z +5.5); lag 3 0.3572 / 0.3536 (z +0.7)
+    (3) prefix          | lag 1 0.5606 / 0.5405 (z +6.6); lag 2 0.5419 / 0.5400 (z +0.5); lag 3 0.5253 / 0.5398 (z -3.4)
+    (3) prefixed or not | lag 1 0.6186 / 0.5928 (z +6.9); lag 2 0.5955 / 0.5926 (z +0.6); lag 3 0.5776 / 0.5928 (z -3.1)
+  cut qo o
+    (1) tall  unprefixed |   473 | mask 0.207, a 0.323, none 0.002, other 0.467
+    (1) tall  prefixed   |  2498 | mask 0.321, a 0.388, none 0.005, other 0.286
+    (1) chsh  unprefixed |  2460 | mask 0.363, a 0.052, none 0.002, other 0.583
+    (1) chsh  prefixed   |    27 | mask 0.593, a 0.074, none 0.000, other 0.333
+    (1) d     unprefixed |   511 | mask 0.108, a 0.599, none 0.012, other 0.282
+    (1) d     prefixed   |    98 | mask 0.204, a 0.633, none 0.041, other 0.122
+    (1) a     unprefixed |   893 | mask 0.029, a 0.032, none 0.815, other 0.123
+    (1) a     prefixed   |    48 | mask 0.021, a 0.062, none 0.875, other 0.042
+    (1) other unprefixed |  1518 | mask 0.030, a 0.113, none 0.378, other 0.480
+    (1) other prefixed   |   817 | mask 0.100, a 0.055, none 0.543, other 0.301
+    (2) I(prefix; end kind | class) +0.025
+    (3) three classes   | lag 1 0.3603 / 0.3586 (z +0.4); lag 2 0.3816 / 0.3580 (z +5.3); lag 3 0.3572 / 0.3579 (z -0.1)
+    (3) prefix          | lag 1 0.4785 / 0.4720 (z +1.7); lag 2 0.4761 / 0.4731 (z +0.7); lag 3 0.4675 / 0.4743 (z -1.4)
+    (3) prefixed or not | lag 1 0.5481 / 0.5401 (z +1.9); lag 2 0.5434 / 0.5404 (z +0.6); lag 3 0.5322 / 0.5406 (z -1.6)
+  cut qo o l y
+    (1) tall  unprefixed |   473 | mask 0.207, a 0.323, none 0.002, other 0.467
+    (1) tall  prefixed   |  3043 | mask 0.315, a 0.376, none 0.005, other 0.303
+    (1) chsh  unprefixed |  2460 | mask 0.363, a 0.052, none 0.002, other 0.583
+    (1) chsh  prefixed   |   130 | mask 0.408, a 0.031, none 0.000, other 0.562
+    (1) d     unprefixed |   511 | mask 0.108, a 0.599, none 0.012, other 0.282
+    (1) d     prefixed   |   101 | mask 0.198, a 0.644, none 0.040, other 0.119
+    (1) a     unprefixed |   893 | mask 0.029, a 0.032, none 0.815, other 0.123
+    (1) a     prefixed   |    52 | mask 0.019, a 0.058, none 0.885, other 0.038
+    (1) other unprefixed |   958 | mask 0.044, a 0.174, none 0.599, other 0.183
+    (1) other prefixed   |   722 | mask 0.104, a 0.066, none 0.643, other 0.187
+    (2) I(prefix; end kind | class) +0.022
+    (3) three classes   | lag 1 0.3661 / 0.3580 (z +1.9); lag 2 0.3813 / 0.3574 (z +4.8); lag 3 0.3590 / 0.3556 (z +0.6)
+    (3) prefix          | lag 1 0.4138 / 0.4058 (z +2.0); lag 2 0.4094 / 0.4055 (z +0.9); lag 3 0.3976 / 0.4057 (z -1.8)
+    (3) prefixed or not | lag 1 0.5308 / 0.5219 (z +1.8); lag 2 0.5249 / 0.5220 (z +0.6); lag 3 0.5174 / 0.5208 (z -0.6)
+  cut qo o l y a
+    (1) tall  unprefixed |   473 | mask 0.207, a 0.323, none 0.002, other 0.467
+    (1) tall  prefixed   |  3077 | mask 0.314, a 0.379, none 0.005, other 0.302
+    (1) chsh  unprefixed |  2460 | mask 0.363, a 0.052, none 0.002, other 0.583
+    (1) chsh  prefixed   |   135 | mask 0.407, a 0.030, none 0.000, other 0.563
+    (1) d     unprefixed |   511 | mask 0.108, a 0.599, none 0.012, other 0.282
+    (1) d     prefixed   |   104 | mask 0.192, a 0.644, none 0.048, other 0.115
+    (1) a     prefixed   |    38 | mask 0.079, a 0.026, none 0.842, other 0.053
+    (1) other unprefixed |   958 | mask 0.044, a 0.174, none 0.599, other 0.183
+    (1) other prefixed   |  1587 | mask 0.055, a 0.031, none 0.798, other 0.117
+    (2) I(prefix; end kind | class) +0.061
+    (3) three classes   | lag 1 0.3656 / 0.3582 (z +1.6); lag 2 0.3808 / 0.3574 (z +4.9); lag 3 0.3584 / 0.3561 (z +0.4)
+    (3) prefix          | lag 1 0.3153 / 0.3085 (z +1.9); lag 2 0.3161 / 0.3077 (z +2.4); lag 3 0.3020 / 0.3065 (z -1.0)
+    (3) prefixed or not | lag 1 0.5270 / 0.5193 (z +1.6); lag 2 0.5229 / 0.5184 (z +1.0); lag 3 0.5117 / 0.5173 (z -1.1)

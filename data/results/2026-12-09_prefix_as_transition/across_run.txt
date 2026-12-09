@@ -1,0 +1,68 @@
+hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+hand 3: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+f57r+f88v+f66r: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 1: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 2: box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+book hand 3: box.sources: remotefox/cteni/f58r.txt bee3d4660041 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+bits over the mean of the null `lines` (50 draws)
+columns: tail / cut | unit to unit | tail to prefix | (body end, tail) to (prefix, core start) | beyond the two marks
+== hand 2, raw: 12 pages, 4481 words, 3980 pairs inside lines
+  dy y          / qo o        | +0.300 | +0.133 | +0.284 | +0.151
+  dy y n l r s  / qo o        | +0.300 | +0.141 | +0.267 | +0.126
+  dy y n l r s  / qo o l y    | +0.298 | +0.182 | +0.240 | +0.058
+  dy y n l r s  / qo o l y a  | +0.299 | +0.211 | +0.247 | +0.036
+== hand 2, clean: 12 pages, 4367 words, 3928 pairs inside lines
+  dy y          / qo o        | +0.322 | +0.156 | +0.323 | +0.167
+  dy y n l r s  / qo o        | +0.322 | +0.164 | +0.314 | +0.150
+  dy y n l r s  / qo o l y    | +0.323 | +0.173 | +0.308 | +0.135
+  dy y n l r s  / qo o l y a  | +0.322 | +0.206 | +0.309 | +0.102
+== hand 3, raw: 12 pages, 5589 words, 5028 pairs inside lines
+  dy y          / qo o        | +0.273 | +0.078 | +0.277 | +0.198
+  dy y n l r s  / qo o        | +0.272 | +0.098 | +0.270 | +0.172
+  dy y n l r s  / qo o l y    | +0.272 | +0.129 | +0.241 | +0.111
+  dy y n l r s  / qo o l y a  | +0.273 | +0.211 | +0.249 | +0.038
+== hand 3, clean: 12 pages, 4179 words, 3775 pairs inside lines
+  dy y          / qo o        | +0.280 | +0.087 | +0.287 | +0.199
+  dy y n l r s  / qo o        | +0.282 | +0.110 | +0.288 | +0.179
+  dy y n l r s  / qo o l y    | +0.283 | +0.121 | +0.261 | +0.139
+  dy y n l r s  / qo o l y a  | +0.282 | +0.199 | +0.267 | +0.068
+== f57r+f88v+f66r, raw: 3 pages, 507 words, 447 pairs inside lines
+  dy y          / qo o        | +0.059 | +0.020 | +0.042 | +0.022
+  dy y n l r s  / qo o        | +0.068 | +0.020 | -0.037 | -0.057
+  dy y n l r s  / qo o l y    | +0.061 | +0.031 | -0.053 | -0.084
+  dy y n l r s  / qo o l y a  | +0.065 | +0.068 | -0.063 | -0.130
+== f57r+f88v+f66r, clean: 3 pages, 448 words, 398 pairs inside lines
+  dy y          / qo o        | +0.115 | +0.029 | +0.062 | +0.032
+  dy y n l r s  / qo o        | +0.111 | +0.023 | +0.012 | -0.011
+  dy y n l r s  / qo o l y    | +0.113 | +0.026 | -0.012 | -0.038
+  dy y n l r s  / qo o l y a  | +0.109 | +0.073 | -0.039 | -0.112
+== book hand 1, raw: 112 pages, 10573 words, 9096 pairs inside lines
+  dy y          / qo o        | +0.142 | +0.012 | +0.146 | +0.134
+  dy y n l r s  / qo o        | +0.143 | +0.018 | +0.133 | +0.116
+  dy y n l r s  / qo o l y    | +0.143 | +0.023 | +0.126 | +0.103
+  dy y n l r s  / qo o l y a  | +0.143 | +0.041 | +0.128 | +0.087
+== book hand 1, clean: 112 pages, 9017 words, 7767 pairs inside lines
+  dy y          / qo o        | +0.156 | +0.013 | +0.163 | +0.150
+  dy y n l r s  / qo o        | +0.154 | +0.018 | +0.152 | +0.134
+  dy y n l r s  / qo o l y    | +0.156 | +0.021 | +0.142 | +0.121
+  dy y n l r s  / qo o l y a  | +0.155 | +0.040 | +0.142 | +0.102
+== book hand 2, raw: 46 pages, 10843 words, 9615 pairs inside lines
+  dy y          / qo o        | +0.260 | +0.085 | +0.264 | +0.179
+  dy y n l r s  / qo o        | +0.260 | +0.092 | +0.262 | +0.169
+  dy y n l r s  / qo o l y    | +0.260 | +0.118 | +0.247 | +0.128
+  dy y n l r s  / qo o l y a  | +0.260 | +0.183 | +0.250 | +0.067
+== book hand 2, clean: 46 pages, 10162 words, 9103 pairs inside lines
+  dy y          / qo o        | +0.270 | +0.100 | +0.284 | +0.185
+  dy y n l r s  / qo o        | +0.270 | +0.110 | +0.291 | +0.182
+  dy y n l r s  / qo o l y    | +0.270 | +0.121 | +0.288 | +0.168
+  dy y n l r s  / qo o l y a  | +0.271 | +0.185 | +0.290 | +0.105
+== book hand 3, raw: 31 pages, 11760 words, 10574 pairs inside lines
+  dy y          / qo o        | +0.253 | +0.068 | +0.266 | +0.198
+  dy y n l r s  / qo o        | +0.253 | +0.080 | +0.267 | +0.187
+  dy y n l r s  / qo o l y    | +0.253 | +0.108 | +0.255 | +0.147
+  dy y n l r s  / qo o l y a  | +0.254 | +0.185 | +0.265 | +0.080
+== book hand 3, clean: 31 pages, 9343 words, 8451 pairs inside lines
+  dy y          / qo o        | +0.254 | +0.073 | +0.272 | +0.198
+  dy y n l r s  / qo o        | +0.254 | +0.088 | +0.280 | +0.192
+  dy y n l r s  / qo o l y    | +0.254 | +0.102 | +0.266 | +0.164
+  dy y n l r s  / qo o l y a  | +0.254 | +0.174 | +0.271 | +0.097
