@@ -1,0 +1,59 @@
+f57r+f88v>f66r 3 pages | U greedy maps one key text | latin | manuscript | search 1
+learning pages: f57r, f88v
+
+f66r.54 (held-out page, paragraph 5)
+   qokeeody     q o k | e e o d y            -> ns
+   qokeody      q o k | e o d y              -> no
+   qokeody      q o k | e o d y              -> no
+   qokar        q o k | ar                   -> ni
+   sheky        sh e k y                     -> ?
+   qokeeody     q o k | e e o d y            -> ns
+   okedy        o k e | d y                  -> lo
+   kodary       k | o d | ar | y             -> tsie
+   reads: ns no no ni ? ns lo tsie
+
+f57r.3 (learning page, paragraph 0)
+   qokeeody     q o k | e e o d y            -> ns
+   cheooky      ch e | o | o k | y           -> tame
+   qokeody      q o k | e o d y              -> no
+   sheey        sh e | e y                   -> ma
+   okeody       o k e | o d y                -> li
+   cheody       ch e | o d y                 -> ti
+   cheeody      ch e e | o d y               -> ni
+   cheekeody    ch e e | k e | o d y         -> nti
+   reads: ns tame no ma li ti ni nti
+
+f57r.4 (learning page, paragraph 0)
+   dchos        d | ch o | s                 -> ssu
+   cheocthy     ch e | o | cth | y           -> tale
+   cheody       ch e | o d y                 -> ti
+   qoteeody     q o | t e e o d y            -> ng
+   octhody      o | cth | o d y              -> ali
+   okeeody      o k e e o d | y              -> ce
+   chteody      ch | t e o d | y             -> pre
+   cheody       ch e | o d y                 -> ti
+   s            s                            -> u
+   reads: ssu tale ti ng ali ce pre ti u
+
+f57r.5 (learning page, paragraph 0)
+   qokcho       q o k | ch o                 -> ns
+   daiin        d | aiin                     -> si
+   cheeodam     ch e e | o d | am            -> nse
+   reads: ns si nse
+
+f57r.6 (learning page, paragraph 1)
+   tcheodal     t ch | e o d | al            -> nda
+   okam         o k | am                     -> me
+   chckhey      ch | ckh | e y               -> pra
+   okchdy       o k | ch | d y               -> mpo
+   doctho       d | o | cth | o              -> sala
+   opchey       o p | ch e y                 -> bi
+   dy           d y                          -> o
+   kedaiin      k e d | aiin                 -> ni
+   oforam       o f o | r | am               -> fue
+   reads: nda me pra mpo sala bi o ni fue
+
+what the solver writes from the held-out part (the first 160 letters)
+  manuscript  atu?adreonal?e?ae??ta?tmtiiiipisrtunimasrasimas?elnaonamas?sintalpreope?sraoaresrtiophie?atus?liustsasasu?stmaltueepethlmulluslaeomitpuninuntumplti?usascesautie
+  plant       nipraptercuarari??adeicrilrauapacdirusdemespasicaaniddsillustroremonciaieragre?eestdauan?ciabaounecdamogi?iasmotemodicautuntursecunddmtuadecnamin?motemodicoetmo
+  items       humdenutdhasta?han?teuutthanesrhauosseereantionulosostionutiosostioeuiestaetoutionearosutaantastaateutidestautastidessaerietulidentcrliorutiocutiocutioleatiorut

@@ -1,0 +1,49 @@
+f57r+f88v>f66r 3 pages | K tall lag 2 over lines bare own text ljoint nofirst | latin | manuscript | search 1
+learning pages: f57r, f88v
+
+f66r.54 (held-out page, paragraph 5)
+   qokeeody     place 7     -> a
+   qokeody      place 7     -> f
+   qokeody      place 7     -> a
+   qokar        place 7     -> a
+   sheky        place 7     -> a
+   qokeeody     place 7     -> a
+   okedy        place 7     -> a
+   kodary       place 7     -> a
+   reads: afaaaaaa
+
+f57r.3 (learning page, paragraph 0)
+   qokeeody     place 7     -> t
+   cheooky      place 7     -> l
+   qokeody      place 7     -> a
+   sheey        place bare  -> m
+   okeody       place 7     -> a
+   cheody       place 16    -> b
+   cheeody      place 16    -> u
+   cheekeody    place 7     -> c
+   reads: tlamabuc
+
+f57r.4 (learning page, paragraph 0)
+   dchos        place 3     -> i
+   cheocthy     place 16    -> u
+   cheody       place 16    -> s
+   qoteeody     place 11    -> p
+   octhody      place 1     -> o
+   okeeody      place 7     -> s
+   chteody      place 11    -> m
+   cheody       place 16    -> u
+   s            place 12    -> n
+   reads: iusposmun
+
+f57r.5 (learning page, paragraph 0)
+   qokcho       place 7     -> c
+   daiin        place 3     -> c
+   cheeodam     place 16    -> u
+   reads: ccu
+
+f57r.6: not in the stretch
+
+what the solver writes from the held-out part (the first 160 letters)
+  manuscript  ??uiiiiiiiueosituulatraaesssliciiiiiiiiiiiiusneeesssiiseeciraecccleneieisoosrettiieeicarouinimiutmeseeteimulcastcioemeeesuntscdantniieisircausdiaioeiacamiusisii
+  plant       ??eadrstiunusmiiauitasastteaarodolisudeisaruinimniususrimetiiueeelraremuticcl?e?atotucelcrtieeaiacidedeuolanupercerriemutiperuiealilctuaeslerdraoresstuamartrada
+  r2_order    ??siiiiiiiaceuiraautortlauelliuiiiiiiiiiiiinesaemulliiemasisemusluammeeiuutelerriimmistsenisiciacellemreiuscorursiemueaepsselutotesiieiuiesscluieiumieoruiauelii
