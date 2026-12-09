@@ -12,7 +12,7 @@ skript = "workbench/b0/2026-12-09_sev/seam_run.py (společné seam_common.py, te
 commit = "viz git log"
 verdikt = "zčásti (popis, bez verdiktu o čtení): na předponě `qo` + `o` leží polovina švu ruky 2 a třetina švu ruky 3, s `l`, `y` 0,64 a 0,50, a celá ta část je `q`; `o` šev nenese. Předpona ale není funkce konce předchozího slova: ten o ní ví 0,14 z 1,52 bitu, vlastní jádro 0,67. V ruce 1 na předponě neleží skoro nic"
 vysledek = "12 stran, syrový text, řez `qo` + `o`: šev ruka 2 +0,300 = na předponě +0,139 a na jádře při známé předponě +0,148; ruka 3 +0,274 = +0,100 a +0,173. Samo `q`: +0,135 a +0,078, kontrolní sady jiných prvních jednotek +0,066 a +0,050 (pod `q` 20 z 20). `qo` + `o` proti kontrole: +0,139 proti +0,149 (pod řezem 2 z 20), +0,100 proti +0,106 (6 z 20). Celá ruka 1: šev +0,143, na předponě +0,018. Předponu uhodne na odložené stránce: vždy „žádná“ 0,529, konec slova před 0,500, první jednotka jádra 0,734, obojí 0,798 (ruka 2)"
-fakta = []
+fakta = ["I441"]
 soubory = ["decompose_run.txt", "decompose_tail_run.txt", "across_run.txt", "pairs_run.txt", "function_run.txt", "q_mark_run.txt", "classes_run.txt", "vocabulary_run.txt", "show_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev sev_1209), 9. 12. 2026"
@@ -144,8 +144,8 @@ Předponu určuje vlastní slovo pětkrát víc než slovo před (v ruce 1 dvace
 | ruka 3, první slovo odstavce (157) | 0,930 | 0,045 | 0,025 | 0,369 (0,041; nad 200 z 200) |
 | ruka 3, první slovo jiného řádku (404) | 0,740 | 0,052 | 0,205 | 0,179 (0,026; nad 200 z 200) |
 
-- První slovo odstavce předponu skoro nemá (0,86 až 0,95 bez), jak čeká I396.
-- Na začátku řádku, kde žádné slovo před není, stojí `qo` v ruce 2 stejně často jako uvnitř řádku (0,260 proti 0,236) a chybí `o` (0,077 proti 0,227); v ruce 3 naopak chybí `qo` (0,052 proti 0,186) a `o` zůstává (0,205). S předponou `y` (řez s `l`, `y`): u prvního slova řádku mimo první řádek odstavce 0,075 v ruce 2 a 0,208 v ruce 3, uvnitř řádku 0,010 a 0,018.
+- První slovo odstavce předponu skoro nemá (0,86 až 0,93 bez), jak čeká I396.
+- Na začátku řádku, kde žádné slovo před není, stojí `qo` v ruce 2 stejně často jako uvnitř řádku (0,260 proti 0,236) a chybí `o` (0,077 proti 0,227); v ruce 3 naopak chybí `qo` (0,052 proti 0,186) a `o` zůstává (0,205). S předponou `y` (řez s `l`, `y`): u prvního slova řádku mimo první řádek odstavce 0,075 v ruce 2 a 0,213 v ruce 3, uvnitř řádku 0,010 a 0,018.
 
 ## 3. Tři třídy (I427) a střídání (I429) na jádrech
 
@@ -159,7 +159,7 @@ Předponu určuje vlastní slovo pětkrát víc než slovo před (v ruce 1 dvace
 | `ch` / `sh`, s předponou (`l`, `y`) | 247; 0,806; 0,004 | 215; 0,581; 0,023 |
 | `d`, bez předpony | 344; 0,128; 0,483 | 242; 0,029; 0,603 |
 
-- **Rozdíl mezi třídou s vysokým znakem a třídou `ch` / `sh` zůstává:** je to vlastnost jádra, ne předpony. Jádra na vysoký znak berou rodinu `a` v 0,37 a 0,32, jádra na `ch` / `sh` v 0,02 a 0,04, ať předponu mají, nebo ne.
+- **Rozdíl mezi třídou s vysokým znakem a třídou `ch` / `sh` zůstává:** je to vlastnost jádra, ne předpony. Jádra na vysoký znak berou rodinu `a` v 0,37 a 0,32 s předponou a v 0,17 a 0,20 bez ní, jádra na `ch` / `sh` v 0,02 a 0,04 bez předpony a v 0,00 a 0,02 s ní.
 - Předpona do toho mluví uvnitř třídy: I(předpona; druh konce | třída) +0,109 a +0,061 (řez `qo` + `o` +0,067 a +0,055; očištěný text zhruba polovina). Slova na vysoký znak bez předpony (`k-`, `t-`, `p-`) mají jiné konce než s předponou (maska 0,215 proti 0,425).
 
 Střídání tříd (vysoký znak / `ch`, `sh` / jinak) podle první jednotky jádra; podíl dvojic slov řádku se stejnou třídou, text / nula `inner` (z), 200 losů:
@@ -231,7 +231,7 @@ Na f57r.3 až f57r.6 totéž (`qokeeody` první v řádku, `qokeody` a `okeody` 
 - **Zvláštní je jen `q`, a to jen v rukou 2 a 3**, a ani `q` není funkce stavu: řídí ho stejnou měrou konec slova před a to, co stojí za `o` (vysoký znak 0,67, `l` 0,25 v ruce 2); 0,68 až 0,79 jeho bitu neurčí nic z obojího.
 - **Začátek řádku.** V ruce 2 má první slovo řádku na `o` + vysoký znak `q` v 0,88, víc než po `-y` (0,75), ačkoli žádné slovo před není; v ruce 3 v 0,38, jako po `-l`. Stav „po `-y`“ a „začátek řádku“ jsou si v ruce 2 rovny, v ruce 3 ne.
 - **Polovina švu zůstává na jádře** a je v ní táž dvojice: po `-y` stojí častěji jádro na `k` / `t` (1,44× a 1,28×), po `-ain` / `-aiin` jádro na `ch` / `sh` (1,7 až 2,2×), po `-al` na `d`, po `-o` na `l`. Konec slova před tedy vybírá třídu jádra, ne jen předponu.
-- **Ruka 1** má šev +0,14 a na předponě nic: šev společný všem rukám leží na jádrech; `-y` → `q-` je přídavek rukou 2 a 3.
+- **Ruka 1** má šev +0,14 a na předponě nic: šev společný všem rukám leží na jádrech; `-y` → `q-` nese šev jen v rukou 2 a 3. Dvojice `-y` → `qo` je v ruce 1 nad náhodou stejně (392 dvojic, 1,60×; ruka 2 1,68×, ruka 3 1,78×), ale slov s `q` je tam 0,096 a její člen je +0,029 bitu.
 - **Rodina `a`** po `-s`, `-r` je celé slovo (`aiin`, `ar`), ne předpona před jádrem.
 
 > ?? Hypotéza z lomu (stavitelka, neměřená): šev má dvě vrstvy a ani jedna není předpona psaná stavem. První vrstva je společná všem rukám a leží na jádře: konec slova před rozhoduje, jestli další slovo začíná znovu, nebo pokračuje. Po `-y`, `-o` a na začátku řádku se začíná znovu (jádro na vysoký znak, žádná lavice, I330); po `-n`, `-r`, `-s` a z půlky po `-l` se pokračuje (`ch` / `sh`, lavice, rodina `a`), a mezera tam je jako u `l`-slov z I374 jen zvyk psaní, ne hranice jednotky. Druhá vrstva je `q`: značka nového nasazení, kterou ruce 2 a 3 píšou před `o` + vysoký znak tam, kde se začíná znovu, a ruka 1 skoro ne. Nositel písmena pak není slovo ani jádro, ale úsek od jednoho nového nasazení k dalšímu. Zkouška týmiž komponentami: (1) šev zúžený na dva stavy konce (znovu / pokračuje) musí podržet většinu z +0,17 bitu, které zbývají na jádrech; (2) první slova řádků musí mít rozdělení začátků jako slova po `-y`, ne jako po `-n`, a ruka 3, kde `q` na začátku řádku chybí (0,38), je místo, kde se to zlomí první; (3) text rozřezaný jen na nových nasazeních (slova po `-n -r -s` přilepená ke slovu před) musí mít míň typů a slabší šev než text s mezerami a než týž počet slepení na náhodných místech.

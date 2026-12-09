@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-856 běhů, 45 obalů rodin; výsledek zapsaný u 546, „nezapsáno“ u 310.
+857 běhů, 45 obalů rodin; výsledek zapsaný u 547, „nezapsáno“ u 310.
+
+## 2026-12-09
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [prefix_as_transition](2026-12-09_prefix_as_transition/README.md) | — | zčásti (popis, bez verdiktu o čtení): na předponě `qo` + `o` leží polovina švu ruky 2 a třetina švu ruky 3, s `l`, `y` 0,64 a 0,50, a celá ta část je `q`; `o` šev nenese. Předpona ale není funkce konce předchozího slova: ten o ní ví 0,14 z 1,52 bitu, vlastní jádro 0,67. V ruce 1 na předponě neleží skoro nic | I441 | `workbench/b0/2026-12-09_sev/seam_run.py (společné seam_common.py, testy test_seam_common.py; texty a očištění z workbench/b0/2026-12-08_stav/state_common.py)` |
 
 ## 2026-12-08
 
