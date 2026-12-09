@@ -1,0 +1,63 @@
+== f57r+f88v>f66r 3 pages | S1A state end7 reset line | latin | manuscript | search 1
+   unread 0.003, order -1.208
+
+f66r.54 (held-out page):
+   qokeeody       keoy | qo/2/dy             in ^        -> c
+   qokeody        keoy | qo/1/dy             in dy       -> i
+   qokeody        keoy | qo/1/dy             in dy       -> i
+   qokar          kar | qo/0/-               in dy       -> i
+   sheky          sheky | -/1/y              in r        -> s
+   qokeeody       keoy | qo/2/dy             in y        -> u
+   okedy          ky | o/1/dy                in dy       -> i
+   kodary         kodary | -/0/y             in dy       -> i
+   read: ciiisuii
+
+f57r.3 (learning page):
+   qokeeody       keoy | qo/2/dy             in ^        -> c
+   cheooky        cheooky | -/1/y            in dy       -> i
+   qokeody        keoy | qo/1/dy             in y        -> u
+   sheey          shy | -/2/y                in dy       -> l
+   okeody         keoy | o/1/dy              in y        -> u
+   cheody         cheoy | -/1/dy             in dy       -> s
+   cheeody        cheoy | -/2/dy             in dy       -> s
+   cheekeody      chekeoy | -/3/dy           in dy       -> i
+   read: ciulussi
+
+f57r.4 (learning page):
+   dchos          dchos | -/0/-              in ^        -> e
+   cheocthy       cheocthy | -/1/y           in s        -> t
+   cheody         cheoy | -/1/dy             in y        -> e
+   qoteeody       teoy | qo/2/dy             in dy       -> u
+   octhody        octhoy | -/0/dy            in dy       -> m
+   okeeody        keoy | o/2/dy              in dy       -> i
+   chteody        chteoy | -/1/dy            in dy       -> u
+   cheody         cheoy | -/1/dy             in dy       -> s
+   s              s | -/0/-                  in dy       -> o
+   read: eteumiuso
+
+f57r.5 (learning page):
+   qokcho         kcho | qo/0/-              in ^        -> c
+   daiin          dain | -/0/aiin            in other    -> i
+   cheeodam       cheodam | -/2/-            in n        -> u
+   read: ciu
+
+f57r.6 (learning page):
+   tcheodal       tcheodal | -/1/-           in ^        -> n
+   okam           kam | o/0/-                in l        -> t
+   chckhey        chckhy | -/1/y             in other    -> o
+   okchdy         kchy | o/0/dy              in y        -> u
+   doctho         doctho | -/0/-             in dy       -> e
+   opchey         pchy | o/1/y               in other    -> a
+   dy             dy | -/0/y                 in y        -> i
+   kedaiin        kedain | -/1/aiin          in dy       -> i
+   oforam         poram | o/0/-              in n        -> a
+   read: ntoueaiia
+
+-- held-out pages, the manuscript, as the solver writes them (400 letters):
+   anttaitcuisustiiticruituiorturrumseauciiisuiiciuiiudeetunitiiaesisesuuuaismicmisutumiateiteetscusiieritatispsiciaanacmeuccedieunatteiiinaataratesiamamutiulleiudeedmeidiinuidtuiuunuriliosetesttmreetmiiuisdaniuoueetoliteiptuueciinneatusseeereueicumeacmsttumsineauacridauanctiu?etertluttluuum
+
+-- held-out pages, the plant of the same view (letters back 0.32):
+   elstaaucieegeeetileinuagaolaocuironeratauelametutmaugeaauntinuonaaitpueiunoaitscorlceuartu?ionintiuutpernatoauititcaainumaciinasnoniusasnaitrouuanematoiiinmuaclanuuggramauiiumutietiomueriineniepictutiaitueannuareesseesnatiemiieognocmetsintulnnneanlsumitneati?trauononreiiuelutsanumatetlali
+
+-- held-out pages, the manuscript under the null `seam`, its first draw:
+   asiatutmettumieccrmeaabiiculiditeimmemcueatmimscrotruiienerameasieiametcemtimueerusrabusisul?umsesuisdubituraeelauasermaemeceterecficeimeiacibieeieeatuluiiiitfictiauumuaneesiuitcnoiceuemeeiusciilaasutmesimiteecumeauodeiusuiiceaintreuctseiiiemmeistumsueiiiestileuueicaceriirmiiciitiuaeoieet
