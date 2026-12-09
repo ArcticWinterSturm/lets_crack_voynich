@@ -11,8 +11,8 @@ kontrola = "sonda síly a brána se zasazenou latinou před rukopisem, dvě sem�
 skript = "workbench/b0/2026-12-08_jednotky/unit_run.py (společné unit_common.py; díly pro pool unit_pool.py, ukázka unit_show.py)"
 commit = "viz git log"
 verdikt = "ne (100 registrovaných pohledů, latina, dvě semínka): žádný pohled nečte, žádná z 374 buněk nestojí nad všemi losy všech svých nul. 232 pohledů nerozhodnuto nebo mimo rozsah (plant nepřečten, plant nedrží tvar, krok s posunem úpravy nepuštěn kvůli stropu). Vedle: slovy úseku „jednotka = písmeno“ jazyk napsat nejde; přebytek „stejná kotva ob jedno“ je střídání tříd slov a po rozříznutí `l`-slov zesílí"
-vysledek = "rukopis: K (298 buněk) C −3,84 až −5,01, E 0,13 až 0,55; nad všemi 20 losy `line` v C v 61 buňkách, nad `r2_order` v 6, v C i E nad oběma v žádné (planty C −3,16 až −3,51). U (76 buněk) C −3,42 až −4,45, E 0,39 až 0,62; nad `slots` v C ve všech 76 (medián z +11,4), nad `items` v žádné z 52 (medián z −1,2), nad `adjust` v 6 (planty C −3,14 až −3,92)"
-fakta = []
+vysledek = "rukopis: K (298 buněk) C −3,84 až −5,01, E 0,13 až 0,55; nad všemi 20 losy `line` v C v 61 buňkách, nad `r2_order` v 6, v C i E nad oběma v žádné (planty C −3,16 až −3,51). U (76 buněk) C −3,42 až −4,45, E 0,39 až 0,62; nad `slots` v C ve všech 76 (medián z +11,4), nad `items` v žádné z 52 (medián z −1,2), nad `adjust` v 6 (planty C −3,14 až −3,98)"
+fakta = ["I442", "I443", "I444"]
 soubory = ["registration.json", "plant.jsonl", "plant_own_words.jsonl", "manuscript.jsonl", "word_stock_run.txt", "anchors_run.txt", "shapes_run.txt", "gate_run.txt", "plant_summary_run.txt", "profiles_run.txt", "manuscript_run.txt", "verdict_run.txt", "show_f66r_units_greedy_run.txt", "show_f66r_step_two_words_run.txt", "show_hand2_units_greedy_run.txt", "show_hand2_step_two_words_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev jednotky_1208), 8. 12. 2026"
@@ -57,7 +57,7 @@ vyplneno = "stavitelka (větev jednotky_1208), 8. 12. 2026"
 - **Sloty.** Slot předpony má hrstku tříd, většinu písmen nenapíše; dvě pětiny slov by musely mít jiný vzor slotů, než mají, a slova vyjdou o čtvrtinu kratší.
 - **Opačný směr** (písař smí jen slova úseku, bere nejdelší, které napíše další písmena; latina, `plant_own_words.jsonl`): zapíše skoro všechno, vynechá 0 až 1,7 % písmen (sloty do 4,8 %, kánon 6 až 15 %), ale použije jen 16 až 51 % typů slov úseku (kánon 176 a 192 z 1 129, 302 a 316 z 1 925; položky kola 457 až 541 z 1 129 a 843 až 871 z 1 925) a slova mu vyjdou kratší (kánon 1,5 až 1,8 jednotky na slovo proti 4,0; položky kola 1,9 až 2,2 proti 2,26 až 2,29). Latina se tedy slovy úseku napsat dá, jen ne tak, aby vyšel úsek: většina jeho slov zůstane nepoužitá.
 - **Co číslo neříká.** Je to jeden náhodný vyvážený klíč na jazyk, ne nejlepší možný: klíč vybraný tak, aby slova úseku psala co nejvíc jazyka, sonda nehledala (hledá ho čtečka na rukopisu samém, oddíl Rukopis). K větě o počtu písmen na slovo a k „žádné výplni“: homofony na úrovni jednotek slovník nezmenší (každá n-tice písmen potřebuje své slovo), kdežto pevný seznam výstupních slov, ze kterého písař vybírá, ano; číslo říká jen to, že mezi těmito dvěma rukopis vypadá jako to druhé, ne kolik písmen slovo nese.
-- **Pravidlo tvaru plantu.** Do brány jde plant rodiny U, který drží jednotky na slovo do desetiny rukopisu, vynechá nejvýš 1 % písmen a zlomí nejvýš 5 % slov (`shape_fits`, v registraci předem). Přísné pravidlo (jednotky na slovo, typy slov i entropie jednotek do desetiny, `profile_fits`) se zapisuje vedle a nesplní ho žádné členění. Sloty neprojdou ani slabším: nerozhodnuté kvůli plantu.
+- **Pravidlo tvaru plantu.** Do brány jde plant rodiny U, který drží jednotky na slovo do desetiny rukopisu, vynechá nejvýš 1 % písmen a zlomí nejvýš 5 % slov (`shape_fits`, v registraci předem). Přísné pravidlo (jednotky na slovo, typy slov i entropie jednotek do desetiny, `profile_fits`) se zapisuje vedle a v latině ho nesplní žádné členění (ze 76 napsaných buněk čtyř jazyků jedna: ruka 3, chamtivý rozklad po pozici, okcitánština). Sloty neprojdou ani slabším: nerozhodnuté kvůli plantu.
 - Planty do 8. 12. 18:40 psal pisatel jen slovy úseku; jejich sonda síly leží vedle v `plant_own_words.jsonl` a do verdiktu nejde.
 
 ## Popis bez čtečky: přebytek „ob jedno slovo“ je střídání tříd slov a po rozříznutí `l`-slov zesílí
@@ -81,7 +81,7 @@ vyplneno = "stavitelka (větev jednotky_1208), 8. 12. 2026"
 
 - **Kotva I429 se reprodukuje** (ruka 2 ob jedno 0,198 proti 0,179, z +3,6; sousedé 0,166 proti 0,181) **a předpověď vnější čtenářky platí:** po rozříznutí `l`-slov přebytek ob jedno zesílí (ruka 2 +3,6 → +4,6, dvě třídy +3,4 → +4,8; ruka 3 +3,7 → +4,5 a +3,9 → +4,2) a úbytek u sousedů v ruce 2 také (−2,8 → −4,7). Vyhození prvních řádků odstavců samo nepřidá nic.
 - **Kde přebytek je:** ve střídání tříd slov (kmen s vysokým znakem proti kmeni `ch` / `sh`), ne v místě vysokého znaku na řadě. Kotva I429 dává všem kmenům `ch…y` a `sh…y` totéž místo `y`, chová se tedy jako třída. S kotvou, jak ji berou čtečky této sondy (z kmene bez `y`, holý kmen kotvu nesdílí), zbude u ruky 2 polovina (+2,1) a rozříznutí s ní nehne (+2,3).
-- Ruka 3 má u přímých sousedů přebytek kotvy (z +2,5 až +4,8), ne úbytek jako ruka 2. Úsek s f66r: nic nad z +1,7.
+- Ruka 3 má u přímých sousedů přebytek kotvy (kotva I429 z +1,9 až +2,6, kotva čteček +3,3 až +4,8), ne úbytek jako ruka 2. Úsek s f66r: nic nad z +1,7.
 - Do 8. 12. 21:10 stálo v hlášení této sondy, že přebytek po očištění nezesílí; platilo to jen pro kotvu čteček a je to tímto opraveno.
 - **Osa `clean` pro další stavbu:** `unit_common.manuscript(unit, pages, clean)`, `clean` je libovolná sada slov `ljoint` (řez po `l`, pravidlo I374), `nofirst` (první řádek odstavce ven), `nobench` (slova s lavicí ven); vrací text ve tvaru `pair_common.Text`.
 
@@ -138,8 +138,8 @@ Brána (`gate_run.txt`, `plant_summary_run.txt`; pohled = osa × délka; přečt
 | U, 6 stran | 15 | 9 | 10 | 6 | 6 | 6 |
 | U, úsek s f66r, oba směry | 50 | 31 | 13 | 3 | 0 | 0 |
 
-- **Přečtené planty:** K s hledaným místem holého kmene C −3,16 až −3,51, E 0,48 až 0,82, klíč zpět 0,99 až 1,00; U položky kola, dvojznaky po pozici a kánon s módy C −3,14 až −3,43, E 0,71 až 0,83, zpět 0,94 až 1,00; vlastní klíč na stránku (tvar její sondy) projde u kánonu (C −3,27 až −3,31, zpět 0,99) a u nejlevnějšího rozkladu jen těsně (C −3,84 až −3,92, zpět 0,70).
-- **Nerozhodnuté, hledání** (nalezený klíč má na učicí části horší skóre než zasazený): posun po úseku ve všech členěních kromě chamtivého rozkladu po stránce (13 buněk na 12 stranách, rozdíl 0,3 až 0,9 bitu na písmeno); módy po odstavci a M = 3 u dvojznaků a slotů; polovina buněk kroku s posunem z úpravy.
+- **Přečtené planty:** K s hledaným místem holého kmene C −3,16 až −3,51, E 0,48 až 0,82, klíč zpět 0,99 až 1,00; U položky kola, dvojznaky po pozici a kánon s módy na 12 stranách C −3,14 až −3,39, E 0,72 až 0,83, zpět 0,94 až 1,00 (na 6 stranách C −3,25 až −3,49, E 0,65 až 0,79, zpět 0,90 až 0,98); vlastní klíč na stránku (tvar její sondy) projde u kánonu (C −3,27 až −3,31, zpět 0,99) a u nejlevnějšího rozkladu jen těsně (C −3,84 až −3,98, zpět 0,58 až 0,71).
+- **Nerozhodnuté, hledání** (nalezený klíč má na učicí části horší skóre než zasazený): posun po úseku u slotů, dvojznaků, nejlevnějšího rozkladu (kromě ruky 2 po stránce) a chamtivého rozkladu po odstavci (13 z 20 buněk na 12 stranách, rozdíl 0,3 až 1,0 bitu na písmeno; u kánonu se klíč vrátí a pohled je nerozhodnutý kvůli plantu ruky 2, který vynechá přes 1 % písmen); módy po odstavci a M = 3 u dvojznaků a slotů; polovina buněk kroku s posunem z úpravy.
 - **Nerozhodnuté, mez** (nalezený klíč má skóre stejné nebo lepší než zasazený, a plant se nečte): jednotky na úseku s f66r (text klíč o stovkách tříd neurčí), klíč na stránku na 6 stranách a u dvojznaků.
 - **Nerozhodnuté, plant:** sloty (tvar nedrží, oddíl o slovníku), u kánonu a dvojznaků ty osy, kde plant vynechá přes 1 % písmen nebo zlomí přes 5 % slov.
 - Druhé semínko odstavilo 2 pohledy K na 12 stranách, 2 na 6 stranách, 13 na úseku s f66r a 1 pohled U na 12 stranách a 3 na úseku s f66r. Sloupce „přečteno“ u rodiny U počítají jen pohledy, jejichž plant drží tvar.
@@ -174,7 +174,7 @@ Text psaný po jednotkách čtečky jednoho ani dvou písmen na slovo nevidí a 
 
 - **Přečteno 0 ze 100 pohledů, 0 z 374 buněk.** Nejblíž: ruka 2, krok ob slovo, `tall`, holý kmen = místo, `l`-slova rozříznutá, semínko 2: C nad 20 losy `line` a 18 `r2_order`, E nad 20 a 19 (C −4,67; planty kroku s hledaným místem −3,1 až −3,5); pod semínkem 1 a v ruce 3 pravidlo nesplní.
 - **Očištění nepomohlo čtení.** Krok ob slovo přes řádky, 12 stran, C nad všemi 20 losy `line` / `r2_order` (buněk): text jak je 5 / 2 z 20; `l` rozříznutá 10 / 0 z 24; bez prvních řádků 3 / 1 z 16; obojí 7 / 0 z 20; obojí bez slov s lavicí (přepnutí taktu) 3 / 0 z 24; obojí s lavicí jako resetem 10 / 0 z 24. Medián z v C proti `line` +0,5 až +1,5, proti `r2_order` −0,5 až +0,1 ve všech šesti podobách; v E kolem nuly. Rozříznutí `l`-slov tedy přidá proti zamíchanému řádku (stejně jako v popisu bez čtečky), proti přeházené řadě nic.
-- Planty týchž pohledů: K s hledaným místem C −3,16 až −3,51, U −3,14 až −3,43; rukopis leží o 0,6 až 1,5 bitu na písmeno níž, mezi svými nulami.
+- Planty týchž pohledů: K s hledaným místem C −3,16 až −3,51, U na 12 stranách −3,14 až −3,39; rukopis leží pod plantem téhož pohledu o 0,17 až 1,09 bitu na písmeno (U) a o −0,06 až 1,88 (K; planty s holým kmenem jako zlomem jsou děravá latina), mezi svými nulami.
 
 ## Ukázka
 
@@ -234,11 +234,11 @@ V plantech je latina vidět (`…aristotiles auicenna ptolomeus et omnes alii ue
 
 ## Kde se to láme
 
-- **Krok je na dlouhých bězích nula.** Na `f66r.54` stojí všech osm slov na `k`; krok ob slovo je sedmkrát nula a klíč píše jedno písmeno dokola. Z odložené strany leze běh `iiiiiiii` o 8 a pak o 13 písmenech, a s řadou v náhodném pořadí tentýž (běh nuly je nula v každém pořadí řady). Jazyk tak dlouhé běhy jednoho písmene nemá; pisatel plantu se jim vyhýbá jen tím, že bere slova, která rukopis používá zřídka (nejčastější kotva 12 % místo 35 %).
+- **Krok je na dlouhých bězích nula.** Na `f66r.54` stojí všech osm slov na `k`; krok ob slovo je sedmkrát nula a klíč píše jedno písmeno dokola. Z odložené strany leze běh `iiiiiii` o 7 a pak o 12 písmenech, a s řadou v náhodném pořadí tentýž (běh nuly je nula v každém pořadí řady). Jazyk tak dlouhé běhy jednoho písmene nemá; pisatel plantu se jim vyhýbá jen tím, že bere slova, která rukopis používá zřídka (nejčastější kotva 12 % místo 35 %).
 - **Proti řadě v náhodném pořadí rukopis nestojí** (6 z 298 buněk v C, žádná v C i E), ač nad zamíchaným řádkem stojí v pětině buněk. Co čtečka vidí, je pořadí slov podle tříd (druhý oddíl), a to na místech řady nezávisí.
 - **Jednotky: nad `slots` vždy, nad `items` nikdy.** Které jednotky stojí spolu v jednom slově, text nese silně (z +11); ale rozklad podle pravých položek kola nečte líp než podle položek s rozdanými znaky (medián z −1,2; klíč na stránku −3,2) a proti `adjust` (slova rozdaná mezi výskyty téhož kmene) rukopis nestojí. Je to tuhá stavba slova, ne písmena: stejný obraz jako u I398 a I430.
 - **Slovník** (první oddíl): psát latinu po jednotkách znamená psát slova, která úsek nemá. Čtečka na rukopisu hledá právě ten klíč, pod kterým by to šlo, a nenajde ho.
-- **Posun po úseku se hledat nedá** (nalezený klíč je o 0,3 až 0,9 bitu na písmeno pod zasazeným i se dvěma starty); jediný pohled, kde plant prošel (chamtivý rozklad, posun po stránce), na rukopisu nečte a nad nulou `sections` nestojí (klíč po úseku celkem: 1 z 24 buněk).
+- **Posun po úseku se hledat nedá** (nalezený klíč je o 0,3 až 1,0 bitu na písmeno pod zasazeným i se dvěma starty); jediný pohled, kde plant prošel (chamtivý rozklad, posun po stránce), na rukopisu nečte a nad nulou `sections` nestojí (klíč po úseku celkem: 1 z 24 buněk).
 
 > ?? Hypotéza z lomu (stavitelka, neměřená): na `f66r.54` se osm slov na téže kotvě liší jen úpravou (`qokeeody qokeody qokeody qokar …`). Krok kotvy tam nenese nic; nese-li řádek text, je v tom, jak se úprava změní proti slovu před UVNITŘ běhu téže kotvy, a změna kotvy je hranice jednotky zprávy, ne písmeno. Zkouška týmiž komponentami: sčítací klíč nad řádky [úprava slova i, šestnáctkrát úprava slova i − 1] jen uvnitř běhů stejné kotvy, běh jako řetěz, nula `adjust` uvnitř běhu. A15 a I412 mluví proti kroku v počtu `e` přes všechny sousedy; uvnitř běhů téže kotvy to změřeno není.
 
