@@ -341,8 +341,11 @@ def parts_of(cell: Cell) -> tuple[str, ...]:
 
 
 def worth_running(cell: Cell, part: str, have: dict[str, dict]) -> bool:
-    """The probe of power: for a plant a null after `line` is run only when its C and E stand above every draw of `line`."""
-    if cell.writer is None and not cell.foreign or part in ("text", "line"):
+    """
+    The probe of power: for a plant a null after `line` is run only when its C and E stand above every draw of
+    `line`. The second search of a plant runs every part at once: its view is READ under the first already.
+    """
+    if cell.writer is None and not cell.foreign or part in ("text", "line") or cell.search > 1:
         return True
     if "text" not in have or "line" not in have:
         return False
@@ -619,23 +622,42 @@ def stock(languages: list[str]) -> None:
 def anchors(draws: int = 500) -> None:
     """
     No reader: the share of pairs of words of a line, one to three words apart, that stand on the same anchor (rule
-    tall; a bare stem shares no anchor), on every stretch as it is and cleaned, against the inner words of every
+    tall; two bare stems share no anchor), on every stretch as it is and cleaned, against the inner words of every
     line in a new order (`draws` draws, z in their sigma). The excess two words apart is I429; the question is
-    whether cutting the `l` words and leaving out the first lines makes it larger.
+    whether cutting the `l` words and leaving out the first lines makes it larger. Two anchors: `head`, the one the
+    readers of this probe take (on the stem N4 without the `y` that stands for its ending, so `chedy` is bare), and
+    `stem`, the one of I429 (workbench/b0/2026-12-07_spoj/anchor_lags.py: on the whole stem N4, `chedy` stands on
+    `y`). And two measures of the CLASS of the word instead of its anchor: `class 3` (the first sign of the stem N4
+    is a tall sign, `ch` / `sh`, or anything else; I429) and `class 2` (only the first two classes; a word of the
+    third shares nothing).
     """
-    print("stretch | text | words | apart 1: share, null, z | apart 2: share, null, z | apart 3: share, null, z")
+    print(
+        "stretch | text | anchor | words | apart 1: share, null, z | apart 2: share, null, z | apart 3: share, null, z"
+    )
     for name, pages in (("hand 2", 12), ("hand 3", 12), ("f57r+f88v>f66r", 3)):
         for clean in ("", "ljoint", "nofirst", "ljoint nofirst", "ljoint nofirst nobench"):
             text = unit.manuscript(name, pages, clean)
-            own = unit.steps_of(text, unit.Axis("K", rule="tall", bare="break"), np.ones(len(text), dtype=bool)).own
-            found = same_anchor(text, own)
-            rng = streams.np_rng(unit.SEED, "anchors", name, clean)
-            nulls = np.array([same_anchor(text, own[unit.null_source(text, "line", rng)]) for _ in range(draws)])
-            shown = " | ".join(
-                f"{value:.3f}, {nulls[:, at].mean():.3f}, {(value - nulls[:, at].mean()) / max(1e-9, nulls[:, at].std()):+.1f}"
-                for at, value in enumerate(found)
-            )
-            print(f"{name} {pages} pages | {clean or 'as it is'} | {len(text)} | {shown}", flush=True)
+            stems = [unit.edit_digits.stem(word) for word in text.units]
+            kinds = {
+                "head": np.array([unit.stem_runs.anchor(pair.anchor_head(stem), "tall") for stem in stems]),
+                "stem": np.array([unit.stem_runs.anchor(stem, "tall") for stem in stems]),
+                "class 3": np.array([word_class(stem) for stem in stems]),
+                "class 2": np.array([word_class(stem) if word_class(stem) < 2 else -1 for stem in stems]),
+            }
+            for kind, own in kinds.items():
+                found = same_anchor(text, own)
+                rng = streams.np_rng(unit.SEED, "anchors", name, clean, kind)
+                nulls = np.array([same_anchor(text, own[unit.null_source(text, "line", rng)]) for _ in range(draws)])
+                shown = " | ".join(
+                    f"{value:.3f}, {nulls[:, at].mean():.3f}, {(value - nulls[:, at].mean()) / max(1e-9, nulls[:, at].std()):+.1f}"
+                    for at, value in enumerate(found)
+                )
+                print(f"{name} {pages} pages | {clean or 'as it is'} | {kind} | {len(text)} | {shown}", flush=True)
+
+
+def word_class(stem: tuple[str, ...]) -> int:
+    """The class of a stem N4 by its first sign, as I429 takes it: 0 a tall sign, 1 `ch` / `sh`, 2 anything else."""
+    return 0 if stem[0] in unit.edit_digits.TALL else 1 if stem[0] in ("ch", "sh") else 2
 
 
 def same_anchor(text: pair.Text, own: np.ndarray) -> list[float]:
@@ -654,16 +676,31 @@ def file_shas() -> dict[str, str]:
 
 def passed_views(judged: dict[str, dict], plants: dict[str, dict[str, dict]]) -> tuple[list[dict], list[str]]:
     """The views whose plant is READ in every unit under both searches, and the others that were run."""
-    entries, undecided = [], []
+    entries, undecided, left_out = [], [], []
     for label, pages, units, axis in view_axes():
         names = [Cell(name, pages, axis, axis, search=search).name for name in units for search in SEARCHES]
         if not any(name in judged for name in names):
             continue
-        if all(judged.get(name, {}).get("read") and keeps_shape(plants[name]) for name in names):
+        if not in_scope(axis):
+            left_out.append(f"{label} | {axis}")
+        elif all(judged.get(name, {}).get("read") and keeps_shape(plants[name]) for name in names):
             entries.append({"axis": dataclasses.asdict(axis), "pages": pages, "units": list(units), "length": label})
         else:
             undecided.append(f"{label} | {axis}")
-    return entries, undecided
+    return entries, undecided + [f"{name} (out of scope)" for name in left_out]
+
+
+def in_scope(axis: unit.Axis) -> bool:
+    """
+    What is run on the manuscript of family U (the word stock is its main result, word_stock_run.txt): a key per
+    section (page, shift, modes) under any split, and one key for the stretch only where a unit is a piece of an
+    item of the wheel or a pair of signs. Family K whole but for the step with a shift per edit: its three views
+    whose plant is READ cost a quarter of what the manuscript may cost under the cap of core-hours of this probe
+    and the task names the shift as optional; they are left for a run of their own.
+    """
+    if axis.family == "K":
+        return not axis.edit
+    return axis.key != "text" or axis.split in ("fewest", "greedy", "pairs")
 
 
 def gate() -> None:
@@ -745,6 +782,7 @@ def register(note: str) -> None:
             "views": f"{len(entries)} views; a view that reads is reported with the count of views beside it, not picked as the best",
         },
         "prediction": "no registered view reads",
+        "scope": "family K but for the step with a shift per edit (not run: the cap of core-hours), the step over two words on the cleaned stretch the main axis; family U only the views whose plant keeps the shape and is READ, with a key per section under any split or one key for the stretch under fewest / greedy / pairs (in_scope)",
         "plant shape": {
             "rule": SHAPE_RULE,
             "shape_fits": f"family U: units per word of the plant within {unit.PROFILE_REACH} of the manuscript's, at most {unit.MOST_SKIPPED} of the letters skipped and {unit.MOST_BROKEN} of the words broken; a view whose plant does not keep it is undecided because of the plant",
