@@ -1,0 +1,104 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+stretch | split maps | language | manuscript / plant: units per word, word types, unit bits | composed reshaped broken skipped | shape_fits profile_fits
+hand 2 | canon one | latin | 3.968 / 3.911, 1129 / 3396, 4.441 / 5.749 | 0.890 0.033 0.000 0.009 | True False
+hand 2 | canon one | italian | 3.968 / 3.968, 1129 / 3423, 4.441 / 5.783 | 0.905 0.000 0.000 0.000 | True False
+hand 2 | canon one | occitan | not written: the plain text ran out
+hand 2 | canon one | mhg | 3.968 / 3.917, 1129 / 3363, 4.441 / 5.652 | 0.898 0.040 0.000 0.010 | True False
+hand 2 | canon position | latin | 3.968 / 3.968, 1129 / 3454, 4.441 / 5.755 | 0.891 0.000 0.000 0.000 | True False
+hand 2 | canon position | italian | 3.968 / 3.968, 1129 / 3432, 4.441 / 5.669 | 0.894 0.000 0.000 0.000 | True False
+hand 2 | canon position | occitan | not written: the plain text ran out
+hand 2 | canon position | mhg | 3.968 / 3.968, 1129 / 3461, 4.441 / 5.707 | 0.900 0.000 0.000 0.000 | True False
+hand 2 | slots one | latin | 1.955 / 1.44, 1129 / 798, 5.932 / 6.96 | 0.066 0.431 0.014 0.051 | False False
+hand 2 | slots one | italian | 1.955 / 1.467, 1129 / 761, 5.932 / 6.515 | 0.188 0.401 0.008 0.040 | False False
+hand 2 | slots one | occitan | 1.955 / 1.484, 1129 / 867, 5.932 / 6.517 | 0.246 0.384 0.014 0.032 | False False
+hand 2 | slots one | mhg | 1.955 / 1.518, 1129 / 865, 5.932 / 6.491 | 0.135 0.364 0.019 0.000 | False False
+hand 2 | slots position | latin | 1.955 / 1.479, 1129 / 891, 5.932 / 7.121 | 0.123 0.388 0.001 0.000 | False False
+hand 2 | slots position | italian | 1.955 / 1.507, 1129 / 971, 5.932 / 6.972 | 0.181 0.376 0.000 0.000 | False False
+hand 2 | slots position | occitan | 1.955 / 1.596, 1129 / 1010, 5.932 / 6.892 | 0.119 0.329 0.000 0.000 | False False
+hand 2 | slots position | mhg | 1.955 / 1.538, 1129 / 924, 5.932 / 6.836 | 0.153 0.362 0.001 0.000 | False False
+hand 2 | fewest one | latin | 2.264 / 2.243, 1129 / 1715, 6.142 / 6.759 | 0.424 0.012 0.015 0.000 | True False
+hand 2 | fewest one | italian | 2.264 / 2.258, 1129 / 1777, 6.142 / 6.835 | 0.439 0.029 0.002 0.000 | True False
+hand 2 | fewest one | occitan | 2.264 / 2.242, 1129 / 1737, 6.142 / 6.799 | 0.416 0.085 0.000 0.000 | True False
+hand 2 | fewest one | mhg | 2.264 / 2.251, 1129 / 1781, 6.142 / 6.836 | 0.398 0.042 0.001 0.000 | True False
+hand 2 | fewest position | latin | 2.264 / 2.249, 1129 / 1695, 6.142 / 6.691 | 0.434 0.000 0.029 0.000 | True False
+hand 2 | fewest position | italian | 2.264 / 2.256, 1129 / 1685, 6.142 / 6.751 | 0.392 0.000 0.015 0.000 | True False
+hand 2 | fewest position | occitan | 2.264 / 2.262, 1129 / 1766, 6.142 / 6.761 | 0.428 0.000 0.004 0.000 | True False
+hand 2 | fewest position | mhg | 2.264 / 2.262, 1129 / 1684, 6.142 / 6.724 | 0.368 0.000 0.010 0.000 | True False
+hand 2 | greedy one | latin | 2.264 / 2.251, 1129 / 1798, 5.995 / 6.795 | 0.405 0.085 0.000 0.000 | True False
+hand 2 | greedy one | italian | 2.264 / 2.26, 1129 / 1756, 5.995 / 6.923 | 0.388 0.014 0.004 0.000 | True False
+hand 2 | greedy one | occitan | 2.264 / 2.264, 1129 / 1721, 5.995 / 6.708 | 0.414 0.000 0.000 0.000 | True False
+hand 2 | greedy one | mhg | 2.264 / 2.242, 1129 / 1671, 5.995 / 6.723 | 0.374 0.051 0.018 0.000 | True False
+hand 2 | greedy position | latin | 2.264 / 2.26, 1129 / 1789, 5.995 / 6.755 | 0.419 0.000 0.007 0.000 | True False
+hand 2 | greedy position | italian | 2.264 / 2.263, 1129 / 1688, 5.995 / 6.694 | 0.384 0.000 0.010 0.000 | True False
+hand 2 | greedy position | occitan | 2.264 / 2.254, 1129 / 1735, 5.995 / 6.733 | 0.415 0.000 0.012 0.000 | True False
+hand 2 | greedy position | mhg | 2.264 / 2.262, 1129 / 1773, 5.995 / 6.664 | 0.402 0.000 0.003 0.000 | True False
+hand 2 | pairs one | latin | 2.202 / 2.116, 1129 / 1712, 5.956 / 7.195 | 0.338 0.081 0.045 0.009 | True False
+hand 2 | pairs one | italian | 2.202 / 2.087, 1129 / 1646, 5.956 / 7.112 | 0.420 0.077 0.099 0.003 | False False
+hand 2 | pairs one | occitan | 2.202 / 2.193, 1129 / 1940, 5.956 / 7.173 | 0.409 0.053 0.000 0.009 | True False
+hand 2 | pairs one | mhg | 2.202 / 2.04, 1129 / 1602, 5.956 / 6.941 | 0.403 0.149 0.125 0.000 | False False
+hand 2 | pairs position | latin | 2.202 / 2.202, 1129 / 1857, 5.956 / 7.144 | 0.375 0.000 0.000 0.000 | True False
+hand 2 | pairs position | italian | 2.202 / 2.202, 1129 / 1859, 5.956 / 7.198 | 0.381 0.000 0.000 0.000 | True False
+hand 2 | pairs position | occitan | 2.202 / 2.202, 1129 / 1918, 5.956 / 7.178 | 0.396 0.000 0.000 0.000 | True False
+hand 2 | pairs position | mhg | 2.202 / 2.202, 1129 / 1825, 5.956 / 7.098 | 0.348 0.000 0.000 0.000 | True False
+hand 3 | canon one | latin | 4.012 / 4.009, 1925 / 4240, 4.6 / 5.769 | 0.877 0.038 0.000 0.002 | True False
+hand 3 | canon one | italian | 4.012 / 3.817, 1925 / 3945, 4.6 / 5.755 | 0.833 0.091 0.000 0.000 | True False
+hand 3 | canon one | occitan | not written: the plain text ran out
+hand 3 | canon one | mhg | 4.012 / 3.639, 1925 / 3850, 4.6 / 5.93 | 0.787 0.144 0.000 0.002 | True False
+hand 3 | canon position | latin | 4.012 / 4.012, 1925 / 4229, 4.6 / 5.814 | 0.837 0.000 0.000 0.000 | True False
+hand 3 | canon position | italian | 4.012 / 4.012, 1925 / 4217, 4.6 / 5.735 | 0.826 0.000 0.000 0.000 | True False
+hand 3 | canon position | occitan | not written: the plain text ran out
+hand 3 | canon position | mhg | 4.012 / 4.012, 1925 / 4245, 4.6 / 5.758 | 0.856 0.000 0.000 0.000 | True False
+hand 3 | slots one | latin | 1.92 / 1.381, 1925 / 1133, 6.62 / 7.616 | 0.063 0.429 0.005 0.000 | False False
+hand 3 | slots one | italian | 1.92 / 1.423, 1925 / 1181, 6.62 / 7.422 | 0.074 0.409 0.013 0.020 | False False
+hand 3 | slots one | occitan | 1.92 / 1.426, 1925 / 1245, 6.62 / 7.401 | 0.080 0.406 0.013 0.016 | False False
+hand 3 | slots one | mhg | 1.92 / 1.487, 1925 / 1243, 6.62 / 7.207 | 0.204 0.396 0.073 0.022 | False False
+hand 3 | slots position | latin | 1.92 / 1.529, 1925 / 1405, 6.62 / 7.473 | 0.129 0.327 0.001 0.000 | False False
+hand 3 | slots position | italian | 1.92 / 1.533, 1925 / 1410, 6.62 / 7.618 | 0.097 0.323 0.000 0.000 | False False
+hand 3 | slots position | occitan | 1.92 / 1.561, 1925 / 1461, 6.62 / 7.457 | 0.132 0.306 0.005 0.000 | False False
+hand 3 | slots position | mhg | 1.92 / 1.486, 1925 / 1259, 6.62 / 7.612 | 0.067 0.354 0.000 0.000 | False False
+hand 3 | fewest one | latin | 2.285 / 2.285, 1925 / 2314, 6.656 / 7.258 | 0.339 0.000 0.000 0.000 | True False
+hand 3 | fewest one | italian | 2.285 / 2.266, 1925 / 2324, 6.656 / 7.232 | 0.370 0.011 0.001 0.000 | True False
+hand 3 | fewest one | occitan | 2.285 / 2.285, 1925 / 2242, 6.656 / 7.31 | 0.349 0.023 0.001 0.000 | True False
+hand 3 | fewest one | mhg | 2.285 / 2.285, 1925 / 2285, 6.656 / 7.184 | 0.329 0.007 0.000 0.000 | True False
+hand 3 | fewest position | latin | 2.285 / 2.278, 1925 / 2264, 6.656 / 7.106 | 0.326 0.000 0.010 0.000 | True False
+hand 3 | fewest position | italian | 2.285 / 2.285, 1925 / 2187, 6.656 / 7.088 | 0.332 0.000 0.001 0.000 | True False
+hand 3 | fewest position | occitan | 2.285 / 2.259, 1925 / 2126, 6.656 / 7.08 | 0.345 0.000 0.029 0.000 | True False
+hand 3 | fewest position | mhg | 2.285 / 2.282, 1925 / 2238, 6.656 / 7.052 | 0.369 0.000 0.004 0.000 | True False
+hand 3 | greedy one | latin | 2.285 / 2.285, 1925 / 2231, 6.57 / 7.16 | 0.335 0.008 0.001 0.000 | True False
+hand 3 | greedy one | italian | 2.285 / 2.271, 1925 / 2176, 6.57 / 7.125 | 0.348 0.032 0.000 0.004 | True False
+hand 3 | greedy one | occitan | 2.285 / 2.284, 1925 / 2286, 6.57 / 7.195 | 0.349 0.000 0.001 0.000 | True False
+hand 3 | greedy one | mhg | 2.285 / 2.28, 1925 / 2259, 6.57 / 7.062 | 0.341 0.021 0.000 0.000 | True False
+hand 3 | greedy position | latin | 2.285 / 2.282, 1925 / 2206, 6.57 / 7.068 | 0.306 0.000 0.005 0.000 | True False
+hand 3 | greedy position | italian | 2.285 / 2.28, 1925 / 2143, 6.57 / 7.024 | 0.308 0.000 0.006 0.000 | True False
+hand 3 | greedy position | occitan | 2.285 / 2.278, 1925 / 2076, 6.57 / 6.815 | 0.307 0.000 0.009 0.000 | True True
+hand 3 | greedy position | mhg | 2.285 / 2.272, 1925 / 2219, 6.57 / 7.07 | 0.313 0.000 0.015 0.000 | True False
+hand 3 | pairs one | latin | 2.263 / 2.165, 1925 / 2457, 6.489 / 7.59 | 0.407 0.038 0.118 0.000 | False False
+hand 3 | pairs one | italian | 2.263 / 2.097, 1925 / 2152, 6.489 / 7.661 | 0.306 0.087 0.076 0.000 | False False
+hand 3 | pairs one | occitan | 2.263 / 2.078, 1925 / 2133, 6.489 / 7.43 | 0.300 0.106 0.052 0.000 | False False
+hand 3 | pairs one | mhg | 2.263 / 2.104, 1925 / 2255, 6.489 / 7.589 | 0.335 0.086 0.082 0.000 | False False
+hand 3 | pairs position | latin | 2.263 / 2.263, 1925 / 2496, 6.489 / 7.521 | 0.348 0.000 0.000 0.000 | True False
+hand 3 | pairs position | italian | 2.263 / 2.263, 1925 / 2478, 6.489 / 7.354 | 0.355 0.000 0.000 0.000 | True False
+hand 3 | pairs position | occitan | 2.263 / 2.263, 1925 / 2372, 6.489 / 7.402 | 0.328 0.000 0.000 0.000 | True False
+hand 3 | pairs position | mhg | 2.263 / 2.263, 1925 / 2416, 6.489 / 7.346 | 0.324 0.000 0.000 0.000 | True False
+
+held to the words of the stretch (Latin, the writer until 8 Dec 2026 18:40): cell | letters skipped | units per word manuscript / plant | word types manuscript / plant
+hand 2 12 pages | U slots maps one key text | 0.048 | 1.955 / 1.733 | 1129 / 724
+hand 3 12 pages | U slots maps one key text | 0.000 | 1.92 / 1.674 | 1925 / 1062
+hand 2 12 pages | U slots maps position key text | 0.012 | 1.955 / 1.697 | 1129 / 647
+hand 3 12 pages | U slots maps position key text | 0.013 | 1.92 / 1.894 | 1925 / 960
+hand 3 12 pages | U canon maps one key text | 0.153 | 4.012 / 1.72 | 1925 / 302
+hand 3 12 pages | U fewest maps position key text | 0.006 | 2.285 / 2.214 | 1925 / 843
+hand 3 12 pages | U canon maps position key text | 0.056 | 4.012 / 1.779 | 1925 / 316
+hand 3 12 pages | U fewest maps one key text | 0.001 | 2.285 / 2.183 | 1925 / 865
+hand 2 12 pages | U fewest maps position key text | 0.010 | 2.264 / 2.008 | 1129 / 501
+hand 2 12 pages | U canon maps position key text | 0.152 | 3.968 / 1.647 | 1129 / 176
+hand 3 12 pages | U greedy maps one key text | 0.006 | 2.285 / 2.212 | 1925 / 871
+hand 2 12 pages | U canon maps one key text | 0.124 | 3.968 / 1.519 | 1129 / 192
+hand 2 12 pages | U greedy maps one key text | 0.004 | 2.264 / 1.896 | 1129 / 457
+hand 2 12 pages | U fewest maps one key text | 0.006 | 2.264 / 1.997 | 1129 / 541
+hand 2 12 pages | U pairs maps one key text | 0.017 | 2.202 / 1.963 | 1129 / 571
+hand 3 12 pages | U greedy maps position key text | 0.000 | 2.285 / 2.202 | 1925 / 862
+hand 3 12 pages | U pairs maps one key text | 0.012 | 2.263 / 2.057 | 1925 / 891
+hand 3 12 pages | U pairs maps position key text | 0.000 | 2.263 / 2.141 | 1925 / 894
+hand 2 12 pages | U greedy maps position key text | 0.009 | 2.264 / 1.976 | 1129 / 516
+hand 2 12 pages | U pairs maps position key text | 0.002 | 2.202 / 2.016 | 1129 / 577

@@ -1,0 +1,62 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+stretch | text | anchor | words | apart 1: share, null, z | apart 2: share, null, z | apart 3: share, null, z
+hand 2 12 pages | as it is | head | 4481 | 0.154, 0.153, +0.2 | 0.161, 0.151, +2.1 | 0.152, 0.148, +0.7
+hand 2 12 pages | as it is | stem | 4481 | 0.166, 0.181, -2.8 | 0.198, 0.179, +3.6 | 0.184, 0.176, +1.4
+hand 2 12 pages | as it is | class 3 | 4481 | 0.321, 0.353, -5.1 | 0.372, 0.353, +2.8 | 0.361, 0.352, +1.2
+hand 2 12 pages | as it is | class 2 | 4481 | 0.173, 0.206, -7.8 | 0.220, 0.203, +3.4 | 0.209, 0.200, +1.7
+hand 2 12 pages | ljoint | head | 5004 | 0.133, 0.131, +0.6 | 0.140, 0.131, +2.3 | 0.131, 0.129, +0.5
+hand 2 12 pages | ljoint | stem | 5004 | 0.148, 0.169, -4.7 | 0.193, 0.169, +4.6 | 0.176, 0.168, +1.6
+hand 2 12 pages | ljoint | class 3 | 5004 | 0.306, 0.346, -6.4 | 0.366, 0.346, +2.9 | 0.358, 0.347, +1.5
+hand 2 12 pages | ljoint | class 2 | 5004 | 0.161, 0.197, -8.3 | 0.219, 0.195, +4.8 | 0.200, 0.193, +1.4
+hand 2 12 pages | nofirst | head | 3919 | 0.148, 0.151, -0.6 | 0.157, 0.148, +1.8 | 0.149, 0.146, +0.5
+hand 2 12 pages | nofirst | stem | 3919 | 0.161, 0.181, -3.6 | 0.196, 0.179, +3.1 | 0.184, 0.175, +1.4
+hand 2 12 pages | nofirst | class 3 | 3919 | 0.312, 0.348, -5.5 | 0.371, 0.347, +3.2 | 0.352, 0.347, +0.6
+hand 2 12 pages | nofirst | class 2 | 3919 | 0.160, 0.196, -7.9 | 0.213, 0.193, +3.9 | 0.195, 0.189, +1.0
+hand 2 12 pages | ljoint nofirst | head | 4367 | 0.131, 0.131, -0.0 | 0.137, 0.130, +1.8 | 0.130, 0.129, +0.2
+hand 2 12 pages | ljoint nofirst | stem | 4367 | 0.147, 0.172, -4.9 | 0.194, 0.171, +4.2 | 0.180, 0.170, +1.8
+hand 2 12 pages | ljoint nofirst | class 3 | 4367 | 0.300, 0.343, -6.7 | 0.369, 0.343, +3.7 | 0.354, 0.344, +1.3
+hand 2 12 pages | ljoint nofirst | class 2 | 4367 | 0.150, 0.190, -8.1 | 0.215, 0.187, +5.4 | 0.189, 0.185, +0.7
+hand 2 12 pages | ljoint nofirst nobench | head | 4181 | 0.146, 0.141, +1.1 | 0.145, 0.140, +0.9 | 0.142, 0.138, +0.7
+hand 2 12 pages | ljoint nofirst nobench | stem | 4181 | 0.159, 0.176, -3.4 | 0.194, 0.175, +3.5 | 0.186, 0.173, +2.1
+hand 2 12 pages | ljoint nofirst nobench | class 3 | 4181 | 0.321, 0.351, -4.5 | 0.370, 0.351, +2.5 | 0.359, 0.351, +1.1
+hand 2 12 pages | ljoint nofirst nobench | class 2 | 4181 | 0.160, 0.187, -6.0 | 0.205, 0.185, +4.1 | 0.186, 0.180, +0.9
+hand 3 12 pages | as it is | head | 5589 | 0.191, 0.175, +3.9 | 0.190, 0.175, +3.5 | 0.171, 0.172, -0.2
+hand 3 12 pages | as it is | stem | 5589 | 0.198, 0.188, +2.5 | 0.203, 0.187, +3.7 | 0.182, 0.184, -0.3
+hand 3 12 pages | as it is | class 3 | 5589 | 0.375, 0.374, +0.3 | 0.393, 0.372, +3.1 | 0.374, 0.372, +0.4
+hand 3 12 pages | as it is | class 2 | 5589 | 0.246, 0.255, -2.1 | 0.270, 0.253, +3.9 | 0.256, 0.251, +1.0
+hand 3 12 pages | ljoint | head | 6022 | 0.174, 0.156, +4.8 | 0.171, 0.155, +4.1 | 0.155, 0.154, +0.2
+hand 3 12 pages | ljoint | stem | 6022 | 0.182, 0.171, +2.6 | 0.190, 0.171, +4.5 | 0.169, 0.168, +0.2
+hand 3 12 pages | ljoint | class 3 | 6022 | 0.367, 0.367, -0.1 | 0.389, 0.367, +3.6 | 0.375, 0.366, +1.5
+hand 3 12 pages | ljoint | class 2 | 6022 | 0.232, 0.243, -2.5 | 0.260, 0.241, +4.2 | 0.249, 0.239, +2.0
+hand 3 12 pages | nofirst | head | 3884 | 0.182, 0.168, +3.3 | 0.182, 0.167, +3.0 | 0.166, 0.164, +0.5
+hand 3 12 pages | nofirst | stem | 3884 | 0.192, 0.182, +2.0 | 0.200, 0.181, +3.6 | 0.178, 0.177, +0.1
+hand 3 12 pages | nofirst | class 3 | 3884 | 0.366, 0.360, +0.8 | 0.379, 0.357, +2.9 | 0.359, 0.356, +0.5
+hand 3 12 pages | nofirst | class 2 | 3884 | 0.219, 0.224, -1.0 | 0.238, 0.221, +3.3 | 0.222, 0.217, +0.7
+hand 3 12 pages | ljoint nofirst | head | 4179 | 0.167, 0.150, +3.9 | 0.166, 0.149, +3.5 | 0.151, 0.147, +0.8
+hand 3 12 pages | ljoint nofirst | stem | 4179 | 0.177, 0.168, +1.9 | 0.191, 0.168, +4.5 | 0.168, 0.165, +0.6
+hand 3 12 pages | ljoint nofirst | class 3 | 4179 | 0.361, 0.357, +0.6 | 0.382, 0.356, +3.6 | 0.360, 0.355, +0.7
+hand 3 12 pages | ljoint nofirst | class 2 | 4179 | 0.208, 0.215, -1.4 | 0.231, 0.212, +3.5 | 0.216, 0.208, +1.5
+hand 3 12 pages | ljoint nofirst nobench | head | 4062 | 0.176, 0.156, +4.5 | 0.169, 0.155, +2.8 | 0.156, 0.153, +0.5
+hand 3 12 pages | ljoint nofirst nobench | stem | 4062 | 0.185, 0.172, +2.6 | 0.190, 0.171, +3.6 | 0.170, 0.168, +0.3
+hand 3 12 pages | ljoint nofirst nobench | class 3 | 4062 | 0.368, 0.362, +0.9 | 0.384, 0.360, +3.4 | 0.362, 0.357, +0.7
+hand 3 12 pages | ljoint nofirst nobench | class 2 | 4062 | 0.213, 0.217, -0.9 | 0.231, 0.214, +3.0 | 0.218, 0.210, +1.4
+f57r+f88v>f66r 3 pages | as it is | head | 507 | 0.188, 0.205, -1.4 | 0.212, 0.202, +0.6 | 0.180, 0.205, -1.6
+f57r+f88v>f66r 3 pages | as it is | stem | 507 | 0.210, 0.222, -0.9 | 0.227, 0.219, +0.5 | 0.190, 0.225, -1.9
+f57r+f88v>f66r 3 pages | as it is | class 3 | 507 | 0.329, 0.378, -2.7 | 0.403, 0.375, +1.4 | 0.379, 0.380, -0.0
+f57r+f88v>f66r 3 pages | as it is | class 2 | 507 | 0.235, 0.266, -2.2 | 0.284, 0.263, +1.3 | 0.245, 0.261, -0.9
+f57r+f88v>f66r 3 pages | ljoint | head | 545 | 0.163, 0.183, -1.6 | 0.198, 0.180, +1.3 | 0.156, 0.182, -1.8
+f57r+f88v>f66r 3 pages | ljoint | stem | 545 | 0.188, 0.201, -1.1 | 0.214, 0.199, +1.0 | 0.175, 0.203, -1.6
+f57r+f88v>f66r 3 pages | ljoint | class 3 | 545 | 0.328, 0.370, -2.2 | 0.393, 0.369, +1.2 | 0.375, 0.370, +0.2
+f57r+f88v>f66r 3 pages | ljoint | class 2 | 545 | 0.221, 0.252, -2.2 | 0.273, 0.247, +1.7 | 0.236, 0.245, -0.6
+f57r+f88v>f66r 3 pages | nofirst | head | 418 | 0.201, 0.210, -0.6 | 0.220, 0.208, +0.8 | 0.175, 0.211, -2.2
+f57r+f88v>f66r 3 pages | nofirst | stem | 418 | 0.226, 0.229, -0.2 | 0.233, 0.226, +0.4 | 0.187, 0.231, -2.3
+f57r+f88v>f66r 3 pages | nofirst | class 3 | 418 | 0.318, 0.372, -2.7 | 0.393, 0.372, +0.9 | 0.384, 0.376, +0.3
+f57r+f88v>f66r 3 pages | nofirst | class 2 | 418 | 0.212, 0.253, -2.5 | 0.267, 0.248, +1.1 | 0.235, 0.245, -0.5
+f57r+f88v>f66r 3 pages | ljoint nofirst | head | 448 | 0.178, 0.187, -0.6 | 0.201, 0.184, +1.2 | 0.168, 0.187, -1.2
+f57r+f88v>f66r 3 pages | ljoint nofirst | stem | 448 | 0.206, 0.208, -0.1 | 0.216, 0.205, +0.6 | 0.191, 0.207, -0.9
+f57r+f88v>f66r 3 pages | ljoint nofirst | class 3 | 448 | 0.319, 0.364, -2.3 | 0.391, 0.363, +1.3 | 0.369, 0.366, +0.1
+f57r+f88v>f66r 3 pages | ljoint nofirst | class 2 | 448 | 0.204, 0.241, -2.5 | 0.261, 0.238, +1.4 | 0.221, 0.233, -0.6
+f57r+f88v>f66r 3 pages | ljoint nofirst nobench | head | 414 | 0.187, 0.199, -0.8 | 0.213, 0.200, +0.8 | 0.196, 0.205, -0.5
+f57r+f88v>f66r 3 pages | ljoint nofirst nobench | stem | 414 | 0.201, 0.209, -0.6 | 0.223, 0.212, +0.6 | 0.219, 0.218, +0.0
+f57r+f88v>f66r 3 pages | ljoint nofirst nobench | class 3 | 414 | 0.321, 0.357, -1.6 | 0.392, 0.357, +1.4 | 0.366, 0.362, +0.1
+f57r+f88v>f66r 3 pages | ljoint nofirst nobench | class 2 | 414 | 0.201, 0.233, -2.1 | 0.258, 0.229, +1.6 | 0.223, 0.225, -0.1

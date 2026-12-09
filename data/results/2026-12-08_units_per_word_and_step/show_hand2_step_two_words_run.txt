@@ -1,0 +1,7 @@
+hand 2 12 pages | K tall lag 2 over lines bare own text ljoint | latin | manuscript | search 1
+learning pages: f75r, f76r, f77r, f78r, f79r, f80r
+
+what the solver writes from the held-out part (the first 160 letters)
+  manuscript  ??uieaesiuerieaseisiuepseiteeencnluteanpelmtrieeiiripaieuscieualiituiniseaetneisusdiioutniuirastpatstemtniisradeisteuaiiettauurnmrscaonmaesiuitaitieisiautiieita
+  plant       ??rabicotranstuleruntsicutistetranslatoretpluresaliidefeceruntproptercuodalicuadeoclibrouolocuibusdamesposicionibusillustraremanciauerogreceestdiuinaciolatinecu
+  r2_order    ??ciomaaimtoitualieianneiesntraeetnstuacioumsitiitaeauilramttauliismidietuamlnieceuiiuusliceouesmusssursleiiauoiiissuueiissuceolraasiurtetairisuesttieiuusiiiesu
