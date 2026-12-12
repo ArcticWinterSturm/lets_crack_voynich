@@ -1,186 +1,186 @@
-# Nezávislá recenze zápisů I77 až I81 a ranního souhrnu (8. 10. 2026, 7:35 až 7:50)
+# Independent review of the write-ups I77 to I81 and the morning summary (8 Oct 2026, 7:35 to 7:50)
 
-Zadání: hledat, co je špatně. Četla jsem řádky I77 až I81 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, oddíl 8. 10. 2026 v `ZMENY.md`, seznam odkazů v `EXPERIMENTY.md`, souhrn „Kde to stojí (8. 10. ráno)“ a zbytek stránky `remotefox_analyza_spojeni_dokumentu.md`, skripty a výpisy. Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
+Task: look for what is wrong. I read the rows I77 to I81 in `docs/FAKTA.md`, their write-ups in `remotefox_analyza_kola_pokusy.md`, the section of 8 Oct 2026 in `ZMENY.md`, the list of links in `EXPERIMENTY.md`, the summary "Where it stands (8 Oct, morning)" and the rest of the page `remotefox_analyza_spojeni_dokumentu.md`, scripts and printouts. I touched no scripts, printouts or documents; this file is the only one that I wrote.
 
-**Čísla řádků platí pro commit `cc014b0`** (7:44). Ten přišel během recenze: přepočítal teorie 9 a 10 skriptem (I82), přidal teorie 20 a 21 (I83) a v souhrnu založil skupinu „Stopy na hraně“. Dvě věci, které jsem do té doby měla jako nálezy (číslované znaky jako druhé znaky odstavců bez znaku 195; stopa ruky 1 vedená pod „Co testy nevidí“), tím byly opravené a v nálezech nejsou. I82 a I83 jsem nerecenzovala.
+**The line numbers hold for commit `cc014b0`** (7:44). It came during the review: it recounted theories 9 and 10 with a script (I82), added theories 20 and 21 (I83) and in the summary founded the group "Cracks on the edge". Two things that I had until then as findings (numbered signs as second signs of paragraphs without sign 195; the crack of hand 1 listed under "What the tests do not see") were thereby corrected and are not in the findings. I did not review I82 and I83.
 
-Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_*.py`; importují funkce skriptů, nic nepřepisují) jsou označené **„vlastní počet“**. Co je jen ze čtení kódu a výpisu, je označené **„čtením“**.
+My own check counts (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check2_*.py`; they import functions of the scripts, they overwrite nothing) are marked **"own count"**. What is only from reading the code and the printout is marked **"by reading"**.
 
-## Krátce
+## In brief
 
-- **Jedna špatná nula, která mění výsledek:** I77, teorie 18 („slov sloupce psaných položkami kola je tolik, kolik dá četnost“). Čekaný počet je vzatý z podílu běžícího textu, a patnáct slov sloupce jsou skoro samá vzácná slova. Proti stejně častým slovům knihy jsou to 3 slova proti 0,5 až 0,7 čekaným (0,8 až 1,8 %).
-- **I79 unese „jeden tvar“, ne „a to `r`“.** Kontrola pro samostatně stojící `s` jsou dvě dlaždice a jedna z nich má ocásek. Pro I70 z toho plyne totéž, co zápis tvrdí (7 slov z 15 při kterémkoli jednotném čtení); pro I81, I80 a souhrn ne.
-- **Stopa I81 nestojí na pravidle čtení, ale na jediné položce prstence:** slovo `teodar` dvě místa za `y`. Bez něj 6,7 a 12,2 %. Chybu v kódu jsem nenašla, oprava nuly je správná.
-- **V souhrnu mají dvě odrážky „Co drží“ víc, než nese zápis** (háčky jako `r`; šablona bez „vybráno po prohlédnutí“) a tři odrážky „Co padlo“ říkají „nic“ za testy bez kontroly, bez výhrady o ruce 1 nebo o znacích s jediným řádkem.
-- **I80 a I78:** v tom, co jsem přečetla, chyba není; u I80 je síla podaná o kousek lépe, než ji nesou pravidla, na kterých se míra nevybírala (3 ze 4, ne 6 ze 7). Kód I80 jsem celý nečetla.
+- **One wrong null that changes the result:** I77, theory 18 ("words of the column written with items of the wheel are as many as frequency gives"). The expected count is taken from the share of running text, and the fifteen words of the column are almost all rare words. Against equally frequent words of the book it is 3 words against 0.5 to 0.7 expected (0.8 to 1.8 %).
+- **I79 bears "one shape", not "and that is `r`".** The check for a standing `s` is two tiles and one of them has a tail. For I70 the same follows as the write-up claims (7 words of 15 under any uniform reading); for I81, I80 and the summary not.
+- **The crack of I81 stands not on a rule of reading, but on a single item of the ring:** the word `teodar` two places after `y`. Without it 6.7 and 12.2 %. I found no error in the code, the correction of the null is right.
+- **In the summary two bullets of "What holds" have more than the write-up carries** (hooks as `r`; the template without "chosen after looking") and three bullets of "What failed" say "nothing" for tests without a check, without a caveat about hand 1 or about signs with a single line.
+- **I80 and I78:** in what I read there is no error; for I80 the power is given a little better than the rules on which the measure was not chosen bear (3 of 4, not 6 of 7). I did not read the code of I80 whole.
 
-## Nálezy od nejzávažnějšího
+## Findings, from the most serious
 
-### 1. Souhrn „Kde to stojí (8. 10. ráno)“ proti zápisům (vážný, protože se čte jako první)
+### 1. The summary "Where it stands (8 Oct, morning)" against the write-ups (serious, because it is read first)
 
-**Kde.** `remotefox_analyza_spojeni_dokumentu.md:9` až `:36`.
+**Where.** `remotefox_analyza_spojeni_dokumentu.md:9` to `:36`.
 
-| odrážka souhrnu | řádek | opora | co je navíc nebo chybí |
+| bullet of the summary | line | basis | what is extra or missing |
 |---|---|---|---|
-| Co drží: zvláštní znaky 169, 172, `sh` | `:13` | I71 | drobnost: 169 ve třetím prstenci je čtení z téže noci, ne údaj přepisu (`docs/FAKTA.md:302`); souhrn to neříká |
-| Co drží: sedm slov je jedna šablona, „každé stojí právě u dvou znaků a pět z nich má svou poslední souhlásku mezi nimi“ | `:14` | I77 | chybí „vybráno po prohlédnutí“ a „slabé“, které má FAKTA; druhá půlka je z větší části I25; nález 5 |
-| Co drží: tři řádky na `sair` jsou druhé řádky odstavců | `:15` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:36`, `:40`) | sedí s výpisem; vzor vybraný po prohlédnutí na třech řádcích, což souhrn neříká |
-| Co drží: dvojice značek jsou běžné sousední dvojice písma, „u každé ruky“ | `:16` | I76 | drží; u ruky 3 p až 0,068 a ruka 5 p nemá (`remotefox_analyza_kola_pokusy.md:2324`, `:2325`) |
-| Co drží: háčky „jsou jeden znak, `r`“ | `:17` | I79 | „jeden tvar“ ano, „`r`“ ne; nález 2 |
-| Co padlo: sloupec slov na čtvrtém prstenci | `:21` | I70, I79 | drží (vlastní počet v nálezu 2) |
-| Co padlo: znak před řádkem jako nastavení | `:22` | I72 | devět ze šestnácti znaků f66r má jediný řádek a tam test nevidí nic (stránka `:77`); „padlo“ platí jen pro znaky s více řádky |
-| Co padlo: šev jako krok po prstenci nebo řada a čtvrtý prstenec proti sobě | `:23` | I75, I80 | bez „u rukou 2, 3 a 5“ a bez „od desetiny až pětiny slov“; o pět řádků níž (`:28`) stojí krok po prstenci u ruky 1 jako stopa |
-| Co padlo: řádky jako varianty věty, znaky jako varianty slova, sloupec jako běžící text, čtvrtiny, nápisy středu, paprsky: „nic“ | `:24` | I78, I77, I73; paprsky jen rychlé počty teorií 6 a 7 | I77 a I78 nemají kontrolu se známou odpovědí (oba zápisy to říkají a mají „slabé“); podle pravidel projektu „padlo slabě“. Teorie 6 a 7 nemají skript ani výpis. Sílu teorie 15 jsem dopočítala (nález 5): asi polovina |
-| Stopy na hraně: krok o dvě místa u ruky 1, „jen když se slovo prstence čte svým prvním glyfem“ | `:28` | I81 | stojí na jednom slově prstence, ne na pravidle čtení; nález 4 |
-| Stopy na hraně: znak jako počet | `:29` | I83 | nerecenzováno |
-| Stopy na hraně: 169 a 172 u druhých řádků odstavců na `t`, 195 ne (0,60 %) | `:30` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:28`) | sedí s výpisem |
-| Co testy nevidí: pootočení pod desetinu slov | `:34` | I80 | drží; nález 6 |
-| Co testy nevidí: záměna podle stavu | `:35` | I76 | drží |
-| Co testy nevidí: stav jinde než v řádku, stránce a prvním znaku řádku | `:36` | I80 (meze) | drží |
-| **chybí:** slova sloupce psaná položkami kola | – | I77, teorie 18 | po opravě nuly patří mezi „Stopy na hraně“; nález 3 |
+| What holds: peculiar signs 169, 172, `sh` | `:13` | I71 | a trifle: 169 in the third ring is a reading of the same night, not a datum of the transcription (`docs/FAKTA.md:302`); the summary does not say it |
+| What holds: seven words are one template, "each stands at exactly two signs and five of them have their last consonant between them" | `:14` | I77 | missing "chosen after looking" and "weak", which FAKTA has; the second half is largely I25; finding 5 |
+| What holds: three lines at `sair` are second lines of paragraphs | `:15` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:36`, `:40`) | fits the printout; a pattern chosen after looking on three lines, which the summary does not say |
+| What holds: pairs of marks are common neighbouring pairs of writing, "for every hand" | `:16` | I76 | holds; for hand 3 p up to 0.068 and hand 5 has no p (`remotefox_analyza_kola_pokusy.md:2324`, `:2325`) |
+| What holds: hooks "are one sign, `r`" | `:17` | I79 | "one shape" yes, "`r`" no; finding 2 |
+| What failed: the column of words on the fourth ring | `:21` | I70, I79 | holds (own count in finding 2) |
+| What failed: the sign before a line as a setting | `:22` | I72 | nine of sixteen signs of f66r have a single line and there the test sees nothing (page `:77`); "failed" holds only for signs with more lines |
+| What failed: the seam as a step along a ring or the row and the fourth ring against each other | `:23` | I75, I80 | without "for hands 2, 3 and 5" and without "from a tenth to a fifth of words"; five lines lower (`:28`) a step along a ring for hand 1 stands as a crack |
+| What failed: lines as variants of a sentence, signs as variants of a word, the column as running text, quadrants, inscriptions of the centre, rays: "nothing" | `:24` | I78, I77, I73; rays only quick counts of theories 6 and 7 | I77 and I78 have no check with a known answer (both write-ups say so and have "weak"); by the rules of the project "failed weakly". Theories 6 and 7 have neither script nor printout. The power of theory 15 I computed (finding 5): about half |
+| Cracks on the edge: a step of two places for hand 1, "only when a word of a ring is read by its first glyph" | `:28` | I81 | stands on one word of a ring, not on a rule of reading; finding 4 |
+| Cracks on the edge: a sign as a count | `:29` | I83 | not reviewed |
+| Cracks on the edge: 169 and 172 at second lines of paragraphs on `t`, 195 not (0.60 %) | `:30` | I82 (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:28`) | fits the printout |
+| What the tests do not see: a turn below a tenth of the words | `:34` | I80 | holds; finding 6 |
+| What the tests do not see: substitution by state | `:35` | I76 | holds |
+| What the tests do not see: a state elsewhere than in the line, page and first sign of the line | `:36` | I80 (limits) | holds |
+| **missing:** words of the column written with items of the wheel | – | I77, theory 18 | after the correction of the null it belongs among "Cracks on the edge"; finding 3 |
 
-**Jak opravit.** U háčků „jeden tvar“ bez „`r`“. K šabloně dopsat „vybráno po prohlédnutí“. K „Co padlo“ u švu dopsat „u rukou 2, 3 a 5, od desetiny slov“, u znaku před řádkem „u znaků s více řádky“. „Nic“ u I77 a I78 nahradit „nic, bez kontroly“. Do „Stopy na hraně“ přidat teorii 18.
+**How to fix.** For the hooks "one shape" without "`r`". To the template add "chosen after looking". To "What failed" at the seam add "for hands 2, 3 and 5, from a tenth of words", at the sign before a line "for signs with more lines". Replace "nothing" at I77 and I78 with "nothing, without a check". Add theory 18 to "Cracks on the edge".
 
-**Jak moc to mění závěr.** První věta souhrnu (pravidlo nenalezeno) drží. Z pěti věcí „Co drží“ zůstávají bez výhrady dvě (zvláštní znaky; dvojice jako běžné písmo), `sair` s výhradou výběru po prohlédnutí.
+**How much it changes the conclusion.** The first sentence of the summary (rule not found) holds. Of the five things of "What holds" two remain without a caveat (peculiar signs; pairs as ordinary writing), `sair` with the caveat of choice after looking.
 
-### 2. I79: čtenáři nesou „jeden tvar“; „a to `r`“ kontrola nenese (vážný až střední)
+### 2. I79: readers carry "one shape"; "and that is `r`" the check does not carry (serious to medium)
 
-**Kde.** `docs/FAKTA.md:310` (nadpis „jsou jeden tvar, a to `r`“); `remotefox_analyza_kola_pokusy.md:2254` (tučný výsledek, „kontrola prošla“); `ZMENY.md:17`; `EXPERIMENTY.md:586` („ano, `r`; … kontrola na známých znacích prošla“, bez výhrady); stránka `:17`, `:52`, `:118`, `:119`.
+**Where.** `docs/FAKTA.md:310` (title "are one shape, and that is `r`"); `remotefox_analyza_kola_pokusy.md:2254` (the bold result, "check passed"); `ZMENY.md:17`; `EXPERIMENTY.md:586` ("yes, `r`; … the check on known signs passed", without a caveat); page `:17`, `:52`, `:118`, `:119`.
 
-**Arch okem (vlastní pohled na `images/teorie/f57v_hacky_naslepo.jpg`).** S kódováním souhlasím u všech 24 dlaždic; M (106°) je vybledlá šikmá čára s kaňkou a dala bych jí „nejde říct“ (čtenáři si u ní sami dali jistotu 2, 2, 2, 1; `data/f57v_hook_shapes_raters.tsv:14`, `:38`, `:62`, `:86`). Háčky E, R, S, U (282°, 70°, 24°, 137°) jsou si navzájem podobné k nerozeznání: hladký oblouk dolů doleva zakončený kaňkou. Že je to jeden tvar, beru.
+**The sheet by eye (my own look at `images/teorie/f57v_hacky_naslepo.jpg`).** I agree with the coding for all 24 tiles; M (106°) is a faded slanted line with a blot and I would give it "cannot tell" (the readers gave themselves certainty 2, 2, 2, 1 at it; `data/f57v_hook_shapes_raters.tsv:14`, `:38`, `:62`, `:86`). The hooks E, R, S, U (282°, 70°, 24°, 137°) are indistinguishably similar to each other: a smooth arc down to the left ended with a blot. That it is one shape I accept.
 
-**Co je špatně.**
+**What is wrong.**
 
-- **Rys „ocásek, nebo miska“ odděluje `s` na začátku slova od znaků, které stojí samy, ne `s` od `r`.** Ze sedmi misek stojí šest na začátku slova, napojené na další znak (D, F, L, O, P, Q). Samostatně stojící `s` se známým čtením jsou na archu dvě: C (miska) a A (ocásek, všichni čtyři; `data/results/2026-10-08_f57v_hook_shapes/f57v_hook_shapes_run.txt:5`, `:7`). Kontrola pro otázku, o kterou jde (samostatný znak: `r`, nebo `s`?), je tedy 1 ze 2. Zápis to má v mezích (`remotefox_analyza_kola_pokusy.md:2269`), tučný výsledek a čtyři další místa říkají „kontrola prošla“ a „je to `r`“.
-- **Stránka kontrolu podává výběrem:** „`s` z prvního prstence misku (C, D, F, L, O, P, Q)“ (`:119`). Dlaždice A, jediné další samostatné `s`, je ze třetího prstence a ve větě chybí.
-- **A vypadá jako háčky čtvrtého prstence** (stejný oblouk s malým zakončením dole). Zápis z toho vyvozuje, že `s y` ve třetím prstenci je `r y` (`remotefox_analyza_kola_pokusy.md:2266`). Stejně dobře z toho plyne opak: samostatné `s` na kole má ocásek a háčky čtvrtého prstence můžou být všechny `s`. Mezi těmi dvěma čteními arch nerozhoduje.
-- **Druhý rys, na který se nikdo neptal:** `r` řady mají většinou ostrý lomený ocásek se zpětným tahem (H, K, N, V, W, X), háčky čtvrtého prstence hladký oblouk s kaňkou (E, R, S, U; podobně A a T). To je můj dojem z jednoho archu, ne měření; říká ale, že „jako `r` řady“ otázka nezměřila.
-- **Čtyři čtenáři jsou jeden čtenář čtyřikrát** (běhy jednoho modelu s rysem zadaným předem); „shoda 24 z 24“ je opakovatelnost, ne nezávislost. FAKTA to říká, souhrn a `EXPERIMENTY.md:586` uvádějí shodu jako doklad.
+- **The feature "tail or bowl" separates `s` at the start of a word from signs that stand alone, not `s` from `r`.** Of seven bowls six stand at the start of a word, joined to the next sign (D, F, L, O, P, Q). The standing `s` with a known reading are on the sheet two: C (bowl) and A (tail, all four; `data/results/2026-10-08_f57v_hook_shapes/f57v_hook_shapes_run.txt:5`, `:7`). The check for the question that matters (a standalone sign: `r` or `s`?) is thus 1 of 2. The write-up has it in the limits (`remotefox_analyza_kola_pokusy.md:2269`), the bold result and four other places say "check passed" and "it is `r`".
+- **The page gives the check by selection:** "`s` from the first ring a bowl (C, D, F, L, O, P, Q)" (`:119`). Tile A, the only other standalone `s`, is from the third ring and is missing in the sentence.
+- **A looks like the hooks of the fourth ring** (the same arc with a small ending at the bottom). The write-up infers from it that `s y` in the third ring is `r y` (`remotefox_analyza_kola_pokusy.md:2266`). Equally well the opposite follows: the standalone `s` on the wheel has a tail and the hooks of the fourth ring may all be `s`. Between those two readings the sheet does not decide.
+- **A second feature that nobody asked about:** the `r` of the row mostly have a sharp broken tail with a back stroke (H, K, N, V, W, X), the hooks of the fourth ring a smooth arc with a blot (E, R, S, U; similarly A and T). That is my impression from one sheet, not a measurement; but it says that "like the `r` of the row" was not what the question measured.
+- **Four readers are one reader four times** (runs of one model with a feature given in advance); "agreement 24 of 24" is repeatability, not independence. FAKTA says so, the summary and `EXPERIMENTY.md:586` give the agreement as evidence.
 
-**Plyne z toho, co zápis tvrdí o I70? Ano (vlastní počet).** Pro I70 stačí „jeden tvar“. Sloupec slov proti čtvrtému prstenci, nejlepší začátek, 20 000 přeházení, funkcemi `f66r_wheel_match`:
+**Does what the write-up claims about I70 follow? Yes (own count).** For I70 "one shape" is enough. The column of words against the fourth ring, best start, 20,000 shufflings, with the functions of `f66r_wheel_match`:
 
-| čtení háčků | proti směru hodin | přeházení | stejně nebo víc | po směru hodin |
+| reading of the hooks | counterclockwise | shufflings | equal or more | clockwise |
 |---|---|---|---|---|
-| jako v přepisu | 8 z 15 (od 70°) | 4,47 | 0,035 % | 5 z 15 |
-| tři háčky `s` čtené `r` (I79) | 7 z 15 (od 70°) | 4,25 | 0,280 % | 5 z 15 |
-| tři háčky `r` čtené `s` | 7 z 15 (od 70°) | 4,56 | 0,760 % | 4 z 15 |
+| as in the transcription | 8 of 15 (from 70°) | 4.47 | 0.035 % | 5 of 15 |
+| three hooks `s` read `r` (I79) | 7 of 15 (from 70°) | 4.25 | 0.280 % | 5 of 15 |
+| three hooks `r` read `s` | 7 of 15 (from 70°) | 4.56 | 0.760 % | 4 of 15 |
 
-Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 %“ v I79 ale z výpisu I79 není:** je z kalibrace pro dva háčky (`data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt:30`, 0,477 %), ne pro tři, které I79 našel; pro tři je to 0,28 % (vlastní počet; `data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt:50` má pro příbuzné čtení 0,20 %). Závěr se tím nemění.
+Times 388 comparisons it is nothing in both uniform readings. **The number "0.48 %" in I79 is however not from the printout of I79:** it is from the calibration for two hooks (`data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt:30`, 0.477 %), not for three, which I79 found; for three it is 0.28 % (own count; `data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt:50` has 0.20 % for a related reading). The conclusion does not change thereby.
 
-**Kam se „`r`“ propisuje.** Do I81 (řádek „háčky jako `r`“ je podaný jako opravené čtení; nález 4), do mezí I80 („které jsou podle I79 `r`“, `remotefox_analyza_kola_pokusy.md:2396`) a do souhrnu.
+**Where "`r`" propagates.** Into I81 (the row "hooks as `r`" is given as a corrected reading; finding 4), into the limits of I80 ("which according to I79 are `r`", `remotefox_analyza_kola_pokusy.md:2396`) and into the summary.
 
-**Jak opravit.** Všude „jeden tvar; přepis je čte třikrát `r` a třikrát `s` a arch mezi `r` a `s` nerozhodl (ze dvou samostatných `s` má jedno ocásek)“. Kontrola, která by rozhodla: samostatně stojící `s` a `r`, jejichž čtení sporné není, od téže ruky (sloupec znaků f66r má `s` dvakrát a `r` jednou; samostatné znaky na f49v), aspoň po šesti, a k otázce na spodek přidat otázku na zakončení (lomený tah, nebo oblouk).
+**How to fix.** Everywhere "one shape; the transcription reads them three times `r` and three times `s` and the sheet did not decide between `r` and `s` (of two standalone `s` one has a tail)". A check that would decide: standalone `s` and `r` whose reading is not disputed, by the same hand (the column of signs of f66r has `s` twice and `r` once; standalone signs on f49v), at least six each, and to the question about the bottom add a question about the ending (a broken stroke, or an arc).
 
-**Jak moc to mění závěr.** I70 nic (nález to není při obou čteních). Padá „a to `r`“ jako změřený fakt a s ním pořadí „opravené čtení“ v I81.
+**How much it changes the conclusion.** For I70 nothing (it is not a finding under both readings). "And that is `r`" falls as a measured fact and with it the order "corrected reading" in I81.
 
-### 3. I77, teorie 18: „tolik, kolik dá četnost“ je ze špatné nuly (střední; mění výsledek zkoušky)
+### 3. I77, theory 18: "as many as frequency gives" is from a wrong null (medium; changes the result of the try)
 
-**Kde.** `scripts/archive/analysis/f66r_column_alone.py:350` až `:357`; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:119` až `:122`; `docs/FAKTA.md:308` („čekáno 2,5 (47,8 %)“); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` („tolik dá četnost“); `EXPERIMENTY.md:584` (teorii 18 nezmiňuje); stránka `:67` a `:229`.
+**Where.** `scripts/archive/analysis/f66r_column_alone.py:350` to `:357`; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:119` to `:122`; `docs/FAKTA.md:308` ("expected 2.5 (47.8 %)"); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` ("frequency gives that much"); `EXPERIMENTY.md:584` (does not mention theory 18); page `:67` and `:229`.
 
-**Co je špatně (čtením).** Čekaný počet je `15 × podíl slov běžícího textu psaných položkami kola` (12,6 % jednou položkou, 4,3 % dvěma až čtyřmi). Ten podíl nesou běžná slova (`ol` 554krát, `or` 390krát, `dy`, `dol`, `saiin`, `ar`). Slova sloupce běžná nejsou: pět z patnácti v knize vůbec není (`salf`, `fary`, `qotesy`, `qolsa`, `raral`), šest dalších stojí nejvýš šestkrát. Výpis sám uvádí o řádek výš, že z různých slov knihy je položkami kola psáno 0,6 % a 0,5 % (`:119`), tedy desetkrát až dvacetkrát míň, a zápis bere to větší číslo.
+**What is wrong (by reading).** The expected count is `15 × the share of words of running text written with items of the wheel` (12.6 % by one item, 4.3 % by two to four). That share is carried by common words (`ol` 554 times, `or` 390 times, `dy`, `dol`, `saiin`, `ar`). The words of the column are not common: five of fifteen are not in the book at all (`salf`, `fary`, `qotesy`, `qolsa`, `raral`), six others stand at most six times. The printout itself states one line above that of different words of the book 0.6 % and 0.5 % are written with items of the wheel (`:119`), i.e. ten to twenty times fewer, and the write-up takes the larger number.
 
-**Vlastní počet.** Pro každé slovo sloupce podíl slov knihy stejně častých (polovina až dvojnásobek výskytů; slova, která v knize nejsou, proti slovům s jedním výskytem), která jdou složit z položek kola stejným hledáním jako ve skriptu:
+**Own count.** For each word of the column the share of equally frequent words of the book (half to twice the occurrences; words that are not in the book against words with one occurrence) that can be composed of items of the wheel by the same search as in the script:
 
-| srovnatelná slova | jednou položkou (viděno 1) | dvěma až čtyřmi položkami (viděno 2) | jakkoli (viděno 3) |
+| comparable words | by one item (seen 1) | by two to four items (seen 2) | in any way (seen 3) |
 |---|---|---|---|
-| stejně častá a o nejvýš jeden glyf jinak dlouhá | čekáno 0,40 (35 %) | čekáno 0,11 (0,46 %) | čekáno 0,51 (0,82 %) |
-| jen stejně častá | čekáno 0,52 (43 %) | čekáno 0,17 (1,13 %) | čekáno 0,69 (1,84 %) |
-| skript (podíl běžícího textu) | 1,9 (86,7 %) | 0,6 (13,4 %) | 2,5 (47,8 %) |
+| equally frequent and at most one glyph different in length | expected 0.40 (35 %) | expected 0.11 (0.46 %) | expected 0.51 (0.82 %) |
+| only equally frequent | expected 0.52 (43 %) | expected 0.17 (1.13 %) | expected 0.69 (1.84 %) |
+| script (share of running text) | 1.9 (86.7 %) | 0.6 (13.4 %) | 2.5 (47.8 %) |
 
-`saiin` jako položka prvního prstence překvapivé není (běžné slovo). Nezvyklé jsou `saly` (v knize třikrát, `sa` `l` `y`) a `dary` (`dar` `y` pozpátku) naráz.
+`saiin` as an item of the first ring is not surprising (a common word). Unusual are `saly` (in the book three times, `sa` `l` `y`) and `dary` (`dar` `y` backwards) at once.
 
-**Jak opravit.** Nulu vzít ze slov stejné četnosti (nebo z různých slov knihy) a výsledek teorie 18 přepsat: „3 slova proti 0,5 až 0,7 čekaným (asi 1 až 2 %); `saiin` a `sa l y` byly vidět předem (postřeh RemoteFox), takže stopa, ne nález; patnáct slov“. Věty „tolik dá četnost“ na čtyřech místech stáhnout.
+**How to fix.** Take the null from words of the same frequency (or from different words of the book) and rewrite the result of theory 18: "3 words against 0.5 to 0.7 expected (about 1 to 2 %); `saiin` and `sa l y` were seen in advance (an observation of RemoteFox), so a crack, not a finding; fifteen words". Withdraw the sentences "frequency gives that much" in four places.
 
-**Jak moc to mění závěr.** Z „ne“ na „stopa na hraně, viděná předem“. Je to jediná ze zkoušek I77 až I81, kde postřeh RemoteFox („v kruhu máme totiž taky `sa l y`“) zamítla nula, ne data. Definice srovnatelných slov je moje a zvolená po prohlédnutí; proto dvě.
+**How much it changes the conclusion.** From "no" to "a crack on the edge, seen in advance". It is the only one of the tries I77 to I81 where the observation of RemoteFox ("in the circle we also have `sa l y`") was rejected by the null, not by the data. The definition of comparable words is mine and chosen after looking; hence two.
 
-### 4. I81: stopa stojí na jedné položce prstence, ne na pravidle čtení; „odpovídá dvanáctině švů“ je hrubý přesun (střední)
+### 4. I81: the crack stands on one item of the ring, not on a rule of reading; "corresponds to a twelfth of seams" is a coarse shift (medium)
 
-**Kde.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; stránka `:28` a `:89`.
+**Where.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; page `:28` and `:89`.
 
-**Kód (čtením a přepočtem).** Chybu jsem nenašla. Oprava nuly je správná: `orders` se losují jednou na čtení a jdou přes všech šest podob (`scripts/archive/analysis/wheel_ring4_step.py:81`, `:85`, `:88`); totéž u rukou 2 a 3 (`:106`, `:108`). Kroky −17 až +17 jsou všech 34 posunů na prstenci o 35 místech, výběr kroku je tedy zaplacený celý. Čísla ve FAKTA, `remotefox_analyza_kola_pokusy.md` a `ZMENY.md` sedí s výpisem (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:12` až `:15`, `:25` až `:27`, `:33` až `:40`, `:46`).
+**The code (by reading and recount).** I found no error. The correction of the null is right: `orders` are drawn once per reading and go through all six forms (`scripts/archive/analysis/wheel_ring4_step.py:81`, `:85`, `:88`); the same for hands 2 and 3 (`:106`, `:108`). Steps −17 to +17 are all 34 shifts on a ring of 35 places, so the choice of the step is paid in full. The numbers in FAKTA, `remotefox_analyza_kola_pokusy.md` and `ZMENY.md` fit the printout (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:12` to `:15`, `:25` to `:27`, `:33` to `:40`, `:46`).
 
-**Vlastní počet** (funkce skriptu, 2 000 rozdání, jiné semínko, průměr šesti podob, krok vždy +2):
+**Own count** (functions of the script, 2,000 dealings, a different seed, the average of six forms, the step always +2):
 
-| čtení (slovo prstence dává první glyf) | průměr skóre | zamíchané prstence stejně nebo líp | výpis |
+| reading (a word of a ring gives its first glyph) | average score | shuffled rings equal or better | printout |
 |---|---|---|---|
-| háčky jako v přepisu | 14,46 | 1,05 % | 0,75 % |
-| tři háčky `s` jako `r` | 13,25 | 1,40 % | 2,25 % |
-| všech šest háčků jako `s` | 15,45 | 0,10 % | – |
-| jako v přepisu, jen slovo `teodar` nedává nic | 12,51 | 6,70 % | – |
-| háčky jako `r`, jen slovo `teodar` nedává nic | 11,48 | 12,20 % | – |
+| hooks as in the transcription | 14.46 | 1.05 % | 0.75 % |
+| three hooks `s` as `r` | 13.25 | 1.40 % | 2.25 % |
+| all six hooks as `s` | 15.45 | 0.10 % | – |
+| as in the transcription, only the word `teodar` gives nothing | 12.51 | 6.70 % | – |
+| hooks as `r`, only the word `teodar` gives nothing | 11.48 | 12.20 % | – |
 
-**Co z toho plyne.**
+**What follows.**
 
-- **Stopa pod 5 % stojí na jediné položce prstence.** Slovo `teodar` stojí dvě místa za `y` a dává `y`→`t` (126 proti 61,3). Ostatní slova prstence (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) čtená prvním glyfem tam můžou zůstat a číslo je stejně 6,7 %, s háčky jako `r` 12,2 %. Zápis říká „stojí na jednom pravidle čtení“; přesněji stojí na jednom slově.
-- **Dvě ze čtyř nesoucích dvojic jsou jedna známá věc.** `y`→`k` a `y`→`t` je vysoký znak po `-y` (D18), a `k` s `t` jsou volné tvary. Prstenec má `y` dvakrát, jednou dvě místa před `k`, jednou dvě místa před `teodar`. Nula to započítává (rozdává tytéž položky), takže procento je v pořádku; věta „krok říká šev ruky 1“ ale znamená „prstenec má `y` dvakrát dvě místa před vysokým znakem a `l` dvě místa před `d`“.
-- **„S háčky jako `r` je to slabší“ čísla nenesou.** 0,75 a 2,25 % ve výpisu, 1,05 a 1,40 % u mě: při 2 000 rozdáních je nejistota každého čísla asi ±0,4 až 0,6 bodu a obě čtení se neliší. Se všemi šesti háčky jako `s`, což arch I79 nevylučuje (nález 2), je to 0,10 %. Čtení háčků tedy číslem hýbe mezi 0,1 a 2 %; to je další volba, kterou nikdo neřekl předem.
-- **„Odpovídá pravidlu, které by řídilo zhruba dvanáctinu švů“ (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, stránka `:89`).** Skutečný přebytek je 1 046 − 682,2 = 364 švů z 9 004, tedy 4,0 % (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:46`; počet švů vlastní počet). Kontrola při 4,2 % přesunutých švů dává medián 40,7 % a vidí 1 kolo z 10 (`:25`). Ruka 1 má tedy číslo, jaké zasazené pravidlo dává až při dvojnásobném přesunu, protože její přebytek sedí v několika těžkých políčkách švu, ne rovnoměrně. `planted` navíc počítá přesun hrubě, i s tím, co už na cíli stálo (`scripts/archive/analysis/wheel_ring4_step.py:168` až `:171`). Kontrola říká, od kdy test vidí; neříká, kolik švů by pravidlo u ruky 1 řídilo.
-- **„Jsou to nejsilnější dvojice švu ruky 1 vůbec“ (`remotefox_analyza_kola_pokusy.md:2359`) sedí zhruba** (vlastní počet): podle přebytku jsou `l`→`d`, `y`→`k`, `y`→`t` druhá, třetí a pátá; první je `y`→`q` (405 proti 256,1), které na kole být nemůže.
+- **A crack under 5 % stands on a single item of the ring.** The word `teodar` stands two places after `y` and gives `y`→`t` (126 against 61.3). The other words of the ring (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) read by the first glyph can stay there and the number is still 6.7 %, with hooks as `r` 12.2 %. The write-up says "stands on one rule of reading"; more exactly it stands on one word.
+- **Two of the four carrying pairs are one known thing.** `y`→`k` and `y`→`t` is a gallows after `-y` (D18), and `k` with `t` are free forms. The ring has `y` twice, once two places before `k`, once two places before `teodar`. The null counts this (it redeals the same items), so the percentage is fine; but the sentence "the step says the seam of hand 1" means "the ring has `y` twice two places before a gallows and `l` two places before `d`".
+- **"With hooks as `r` it is weaker" the numbers do not carry.** 0.75 and 2.25 % in the printout, 1.05 and 1.40 % for me: with 2,000 dealings the uncertainty of each number is about ±0.4 to 0.6 points and the two readings do not differ. With all six hooks as `s`, which the sheet of I79 does not exclude (finding 2), it is 0.10 %. The reading of the hooks thus moves the number between 0.1 and 2 %; that is another choice that nobody stated in advance.
+- **"Corresponds to a rule that would drive roughly a twelfth of seams" (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, page `:89`).** The real surplus is 1,046 − 682.2 = 364 seams of 9,004, i.e. 4.0 % (`data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt:46`; the count of seams own count). The check at 4.2 % of shifted seams gives a median 40.7 % and sees 1 wheel of 10 (`:25`). Hand 1 thus has the number that a planted rule gives only at double the shift, because its surplus sits in a few heavy cells of the seam, not evenly. `planted` moreover counts the shift coarsely, including what already stood at the target (`scripts/archive/analysis/wheel_ring4_step.py:168` to `:171`). The check says from when the test sees; it does not say how many seams the rule would drive for hand 1.
+- **"They are the strongest pairs of the seam of hand 1 at all" (`remotefox_analyza_kola_pokusy.md:2359`) fits roughly** (own count): by surplus `l`→`d`, `y`→`k`, `y`→`t` are second, third and fifth; first is `y`→`q` (405 against 256.1), which cannot be on the wheel.
 
-**Jak opravit.** „Stopa stojí na slově `teodar` dvě místa za `y` (bez něj 7 až 12 %) a na tom, že prstenec má `l` dvě místa před `d`; `y`→`k` a `y`→`t` jsou D18. Čtení háčků číslem hýbe mezi 0,1 a 2 %.“ Větu o dvanáctině švů nahradit „test vidí zasazený krok od 8 % přesunutých švů; přebytek u ruky 1 je 4 % švů“.
+**How to fix.** "The crack stands on the word `teodar` two places after `y` (without it 7 to 12 %) and on the ring having `l` two places before `d`; `y`→`k` and `y`→`t` are D18. The reading of the hooks moves the number between 0.1 and 2 %." Replace the sentence about a twelfth of seams with "the test sees a planted step from 8 % of shifted seams; the surplus for hand 1 is 4 % of seams".
 
-**Jak moc to mění závěr.** Směr ne (stopa na hraně, jedno políčko rodiny I75). Zužuje se, na čem stojí: z „pravidla čtení“ na jedno slovo. Otázka, která by rozhodla, pak není „proč má slovo prstence dávat první glyf“, ale „proč právě `teodar`“.
+**How much it changes the conclusion.** Not the direction (a crack on the edge, one cell of the family I75). What it stands on narrows: from a "rule of reading" to one word. The question that would decide is then not "why should a word of a ring give its first glyph", but "why precisely `teodar`".
 
-### 5. I77, teorie 16 a 17: dvě věci, které „drží“, jsou jedna tabulka viděná předem; jedna z nich je z větší části I25; „počet znaků = počet řádků“ nesedí s výpisy (menší až střední)
+### 5. I77, theories 16 and 17: two things that "hold" are one table seen in advance; one of them is largely I25; "the count of signs = the count of lines" does not fit the printouts (minor to medium)
 
-**Kde.** `docs/FAKTA.md:308`; `remotefox_analyza_kola_pokusy.md:2302`, `:2306`, `:2307`, `:2310`; `ZMENY.md:20`; `EXPERIMENTY.md:584`; stránka `:14` (souhrn), `:65`, `:66`, `:226`, `:227`.
+**Where.** `docs/FAKTA.md:308`; `remotefox_analyza_kola_pokusy.md:2302`, `:2306`, `:2307`, `:2310`; `ZMENY.md:20`; `EXPERIMENTY.md:584`; page `:14` (summary), `:65`, `:66`, `:226`, `:227`.
 
-**Co je špatně (čtením).**
+**What is wrong (by reading).**
 
-- **„Poslední souhláska mezi znaky u 5 ze 7 (0,4 %)“ je z větší části I25.** Čtyři z těch pěti slov (`rary`, `sals`, `salf`, `fary`) končí znakem, u kterého stojí; to je I25 (4 z 15), známé před nocí. Nové je jedno slovo (`saly`, `y` pod ním). 0,4 % vzniká omezením I25 na podmnožinu vybranou po prohlédnutí (šablona) a je to jedno z deseti čísel té tabulky (pět měr × všechna slova a slova se šablonou; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:95` až `:99`); přes všech 15 slov je to 5,2 % (`:95`). FAKTA má „slabé, viděno předem“ a „navazuje na I25“; souhrn (`:14`) to podává jako druhou samostatnou věc, která drží.
-- **„Všech sedm má právě dva znaky (0,56 %)“:** statistika „právě dva“ je zvolená podle tabulky; jako rozdíl průměrů je to 19,0 % (`:84`). Zápis to říká, souhrn ne.
-- **„Počet znaků u slova je zároveň počet řádků, které slovo zabírá“ (`docs/FAKTA.md:308`, `remotefox_analyza_kola_pokusy.md:2310`, `ZMENY.md:20`) neplatí u dvou slov, a obě mají šablonu.** Znaků je 34, řádků 32. Řádky podle slova sloupce: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_lines_alike/f66r_lines_alike_run.txt:34`); znaky: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:5` až `:19`). Bez řádku jsou `o` u `fary` a `t` u `doly` (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:11`). V řádcích má sedm slov se šablonou 2, 2, 2, 2, 2, 1, 1. „Právě dva znaky“ je tedy vlastnost sloupce znaků, ne počtu řádků, a výhrada „může to být rozvržení listu“ je podaná větou, která neplatí.
+- **"The last consonant between the signs at 5 of 7 (0.4 %)" is largely I25.** Four of those five words (`rary`, `sals`, `salf`, `fary`) end with a sign at which they stand; that is I25 (4 of 15), known before the night. New is one word (`saly`, `y` under it). 0.4 % arises by restricting I25 to a subset chosen after looking (the template) and it is one of ten numbers of that table (five measures × all words and words with the template; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:95` to `:99`); over all 15 words it is 5.2 % (`:95`). FAKTA has "weak, seen in advance" and "follows I25"; the summary (`:14`) gives it as a second independent thing that holds.
+- **"All seven have exactly two signs (0.56 %)":** the statistic "exactly two" is chosen by the table; as a difference of averages it is 19.0 % (`:84`). The write-up says so, the summary does not.
+- **"The count of signs at a word is also the count of lines that the word occupies" (`docs/FAKTA.md:308`, `remotefox_analyza_kola_pokusy.md:2310`, `ZMENY.md:20`) does not hold for two words, and both have the template.** There are 34 signs, 32 lines. Lines by word of the column: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_lines_alike/f66r_lines_alike_run.txt:34`); signs: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:5` to `:19`). Without a line are `o` at `fary` and `t` at `doly` (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:11`). In lines the seven words with the template have 2, 2, 2, 2, 2, 1, 1. "Exactly two signs" is thus a property of the column of signs, not of the count of lines, and the caveat "it may be the layout of the folio" is given by a sentence that does not hold.
 
-**Teorie 15 (běžící text): síla (vlastní počet).** Zápis kontrolu nemá. Stejné skóre švu na patnácti slovech knihy jdoucích za sebou (dva sousední řádky; 163 vzorků) vyjde pod 5 % v 51 % případů, na osmi slovech jednoho řádku ve 33 %. Skutečný běžící text by tedy test poznal asi v polovině případů; „sloupec není běžící text“ (71,8 %) je „padlo slabě“, jak má zápis, ne „nic“ bez výhrady, jak má souhrn (`:24`).
+**Theory 15 (running text): power (own count).** The write-up has no check. The same seam score on fifteen words of the book in a row (two neighbouring lines; 163 samples) comes out under 5 % in 51 % of cases, on eight words of one line in 33 %. Real running text would thus be recognized by the test in about half of cases; "the column is not running text" (71.8 %) is "failed weakly", as the write-up has it, not "nothing" without a caveat, as the summary has it (`:24`).
 
-**Vyhlazení (`scorer`, `scripts/archive/analysis/f66r_column_alone.py:210` až `:224`).** Pět přičtených k viděnému i čekanému počtu: dvojice dvou vzácných glyfů dává skóre u nuly (`f`→`f` −0,01, `a`→`x` 0,26; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:73`, `:78`). Artefakt první verze je pryč; čtením sedí.
+**Smoothing (`scorer`, `scripts/archive/analysis/f66r_column_alone.py:210` to `:224`).** Five added to the seen and expected count: a pair of two rare glyphs gives a score near zero (`f`→`f` −0.01, `a`→`x` 0.26; `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt:73`, `:78`). The artefact of the first version is gone; by reading it fits.
 
-**Jak opravit.** V souhrnu a na stránce: „sedm slov má jednu šablonu (drží i po recenzi); že mají právě dva znaky a že pět z nich končí jedním ze svých znaků, je vybráno po prohlédnutí a to druhé je z větší části I25“. Větu o počtu řádků opravit podle výpisů.
+**How to fix.** In the summary and on the page: "seven words have one template (holds even after review); that they have exactly two signs and that five of them end with one of their signs is chosen after looking and the latter is largely I25". Correct the sentence about the count of lines according to the printouts.
 
-**Jak moc to mění závěr.** Šablona sama (první recenze, 7 slov u žádné ze 116 patnáctic) drží. Z „drží tři věci o šabloně“ zbývá jedna a dvě stopy.
+**How much it changes the conclusion.** The template itself (the first review, 7 words in none of 116 fifteens) holds. Of "three things hold about the template" one and two cracks remain.
 
-### 6. I80: síla je podaná včetně pravidel, na kterých se vybírala míra; každý řádek kontroly je jeden zasazený text (menší)
+### 6. I80: the power is given including the rules on which the measure was selected; every row of the check is one planted text (minor)
 
-**Kde.** `docs/FAKTA.md:311`; `remotefox_analyza_kola_pokusy.md:2376`, `:2390`; `ZMENY.md:16`; stránka `:88`.
+**Where.** `docs/FAKTA.md:311`; `remotefox_analyza_kola_pokusy.md:2376`, `:2390`; `ZMENY.md:16`; page `:88`.
 
-**Co je špatně (čtením výpisu a docstringu; kód jen zčásti).**
+**What is wrong (by reading the printout and docstring; the code only partly).**
 
-- **„Od 10 % slov u 6 pravidel ze 7“ míchá tři pravidla, na kterých se míra vybírala ze čtrnácti, se čtyřmi odloženými.** Docstring říká, že síla se čte z odložených (`scripts/archive/analysis/wheel_two_rings.py`, oddíl „Changed“). Z těch vidí test při 10 % tři ze čtyř (`data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt:62`: 42,6 %, nevidí; `:66`, `:70`, `:74` vidí, poslední s 3,6 %) a při 20 % všechny čtyři. Nadpis FAKTA („od 10 až 20 % slov“) to unese; „6 ze 7“ ne.
-- **Jedna realizace na řádek, jen ruka 1, jen text, jak je psán;** zamíchaný text je taky jeden na každou část (14,4 / 35,4 / 85,0 / 27,0 / 8,8 %; `:101` až `:105`). Totéž vytkla první recenze u I75. Zápis to v mezích má.
-- **Při 5 % slov hlásí míra vzácnost pod 5 % u tří zasazených textů ze sedmi, ale s jiným pravidlem, než bylo zasazeno** (`:49` 4,9 %, `:57` 3,7 %, `:69` 0,8 %). Zápis to čte přísně („při 5 % žádné“), což je v pořádku; znamená to ale, že „pod desetinou nevidí“ je opatrný odhad, ne ostrá mez.
-- **90 políček nezávislých není** (šest podob jednoho textu); „náhodou 4,5“ je horní odhad. Na závěru to nic nemění.
+- **"From 10 % of words at 6 rules of 7" mixes three rules on which the measure was selected from fourteen with four deferred ones.** The docstring says that the power is read from the deferred (`scripts/archive/analysis/wheel_two_rings.py`, section "Changed"). Of those the test sees at 10 % three of four (`data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt:62`: 42.6 %, does not see; `:66`, `:70`, `:74` sees, the last with 3.6 %) and at 20 % all four. The title of FAKTA ("from 10 to 20 % of words") bears that; "6 of 7" does not.
+- **One realization per row, only hand 1, only text as written;** the shuffled text is also one per part (14.4 / 35.4 / 85.0 / 27.0 / 8.8 %; `:101` to `:105`). The first review pointed out the same at I75. The write-up has it in the limits.
+- **At 5 % of words the measure reports a rarity under 5 % at three planted texts of seven, but with a different rule than was planted** (`:49` 4.9 %, `:57` 3.7 %, `:69` 0.8 %). The write-up reads that strictly ("at 5 % none"), which is fine; but it means that "below a tenth it does not see" is a cautious estimate, not a sharp limit.
+- **90 cells are not independent** (six forms of one text); "by chance 4.5" is an upper estimate. It changes nothing in the conclusion.
 
-**Čísla ve FAKTA proti výpisu:** sedí (`:149` až `:153`; 3 a 4 % u kroku ruky 2, 10,3 % přes šest podob).
+**The numbers in FAKTA against the printout:** they fit (`:149` to `:153`; 3 and 4 % at the step of hand 2, 10.3 % over six forms).
 
-**Jak opravit.** „U 3 ze 4 pravidel, na kterých se míra nevybírala (u všech 4 od 20 %); jeden zasazený text na řádek.“
+**How to fix.** "At 3 of 4 rules on which the measure was not selected (at all 4 from 20 %); one planted text per row."
 
-**Jak moc to mění závěr.** Nemění; „od 10 až 20 % slov platí, pod tím otevřené“ drží.
+**How much it changes the conclusion.** It does not; "from 10 to 20 % of words holds, below that open" holds.
 
-### 7. Drobnosti
+### 7. Trifles
 
-- **`EXPERIMENTY.md:586`** je nejsilnější znění I79 v repozitáři („ano, `r`; … kontrola na známých znacích prošla“) a nemá žádnou z mezí zápisu.
-- **`remotefox_analyza_kola_pokusy.md:2396` a `docs/FAKTA.md:311`** berou „háčky jsou `r`“ jako dané („které jsou podle I79 `r`“).
-- **Řádky I77, I78, I79 a I80 v `docs/FAKTA.md` nemají značku výhrady,** ačkoli I77 a I78 mají v nadpisu „slabé“ a všechny „bez recenze“. I81 ji má.
-- **I78, počet slov:** poslední řádek při novém naplnění bere všechna zbylá slova (`scripts/archive/analysis/f66r_lines_alike.py`, `filled`), což může rozptyl naplnění zvedat a poměr tlačit pod 1 (předpověď, která nevyšla, 0,73 až 0,77). Mezi stránkami se měří stejně, takže pořadí f66r (20. až 56. z 90) to neovlivní. Nepřepočítáno.
+- **`EXPERIMENTY.md:586`** is the strongest wording of I79 in the repository ("yes, `r`; … the check on known signs passed") and has none of the limits of the write-up.
+- **`remotefox_analyza_kola_pokusy.md:2396` and `docs/FAKTA.md:311`** take "the hooks are `r`" as given ("which according to I79 are `r`").
+- **The rows I77, I78, I79 and I80 in `docs/FAKTA.md` have no caveat mark,** although I77 and I78 have "weak" in the title and all "no review". I81 has it.
+- **I78, number of words:** the last line at a new filling takes all the remaining words (`scripts/archive/analysis/f66r_lines_alike.py`, `filled`), which may raise the spread of the filling and push the ratio below 1 (a prediction that did not come out, 0.73 to 0.77). Between pages it is measured the same, so the rank of f66r (20th to 56th of 90) is not affected. Not recounted.
 
-## Co se nepotvrdilo (podezření, která jsem prověřila)
+## What was not confirmed (suspicions that I checked)
 
-- **I81, nula:** podezření, že průměr přes podoby pořád míchá nezávislá rozdání, neplatí; opravený běh jsem reprodukovala (1,05 a 1,40 % proti 0,75 a 2,25 %, v mezích šumu 2 000 rozdání).
-- **I81, rozdávání slov prstence:** skutečný prstenec má slova pohromadě, rozdaný rozptýlená; samostatných znaků, které mají o dvě místa dál slovo, je ve skutečném prstenci 4 a v rozdaném se čeká kolem 5,8. Nulu to nezvýhodňuje.
-- **I79 → I70:** podezření, že se třemi háčky jako `r` najde hledání jiný, lepší začátek, neplatí (nejvýš 7 z 15 proti směru, 5 po směru).
-- **I77, vyhlazení skóre švu:** po opravě sedí.
-- **I78:** míra místa, nula (pořadí slov uvnitř řádku), pořadí mezi stránkami, bloky podle `paired_off`: čtením sedí; čísla FAKTA sedí s výpisem do posledního. Že je na f66r místo v řádku vidět (0,2 až 1,2 %), je vlastnost skoro každé stránky, jak zápis říká.
-- **I80:** nula (znaky řady rozdané mezi 17 míst stejně ve všech čtvrtinách, položky čtvrtého prstence mezi místa), oříznutá míra a pojmenování pravidla (`near`): v přečtené části chyba není.
+- **I81, the null:** the suspicion that the average over forms still mixes independent dealings does not hold; I reproduced the corrected run (1.05 and 1.40 % against 0.75 and 2.25 %, within the noise of 2,000 dealings).
+- **I81, dealing of words of the ring:** the real ring has words together, the redealt one scattered; standalone signs that have a word two places further are 4 in the real ring and in the redealt about 5.8 are expected. It does not favour the null.
+- **I79 → I70:** the suspicion that with three hooks as `r` the search finds another, better start does not hold (at most 7 of 15 counterclockwise, 5 clockwise).
+- **I77, smoothing of the seam score:** after the correction it fits.
+- **I78:** measure of place, null (order of words inside a line), rank among pages, blocks by `paired_off`: by reading it fits; the numbers of FAKTA fit the printout to the last. That the place in the line is visible on f66r (0.2 to 1.2 %) is a property of almost every page, as the write-up says.
+- **I80:** null (signs of the row dealt among 17 places the same in all quadrants, items of the fourth ring among places), the clipped measure and naming of the rule (`near`): in the part read there is no error.
 
-## Co jsem prošla jak hluboko
+## How deep I went in what
 
-| co | hloubka |
+| what | depth |
 |---|---|
-| souhrn na pracovní stránce | každá odrážka proti zápisům I61 až I83 a proti výpisům I77 až I82; zbytek stránky přečten ve stavu před `cc014b0`, změny z něj v diffu |
-| I81 | celý kód, oba výpisy, zápisy na všech místech; vlastní počet (reprodukce, tři další čtení, tabulka švu ruky 1) |
-| I79 | celý kód, výpis, tabulka čtenářů, arch okem; vlastní počet k I70 (tři čtení háčků, oba směry) |
-| I77 | celý kód a výpis; vlastní počet k teorii 18 (dvě definice srovnatelných slov) a k síle teorie 15. Teorie 14 jen čtením |
-| I80 | docstring, výpis celý, čísla FAKTA proti výpisu; z kódu `framed`, `seams_of`, `planted_texts`, `over_wheels`, `labelled`, `turn_masks`, `Fixed`. **Nečteno:** `rewritten`, `ByPage`, `ByLine`, `Stepped`, `ByState`, `show_*` (asi 600 řádků); bez vlastního počtu |
-| I78 | celý kód a výpis, `paired_off` čtením; bez vlastního počtu. Rozdíl proti verzi `paired_off` před refaktorem jsem neporovnávala |
+| the summary on the working page | every bullet against the write-ups I61 to I83 and against the printouts I77 to I82; the rest of the page read in the state before `cc014b0`, changes from it in the diff |
+| I81 | the whole code, both printouts, write-ups in all places; own count (reproduction, three more readings, seam table of hand 1) |
+| I79 | the whole code, printout, table of readers, the sheet by eye; own count for I70 (three readings of the hooks, both directions) |
+| I77 | the whole code and printout; own count for theory 18 (two definitions of comparable words) and for the power of theory 15. Theory 14 only by reading |
+| I80 | docstring, the printout whole, the numbers of FAKTA against the printout; from the code `framed`, `seams_of`, `planted_texts`, `over_wheels`, `labelled`, `turn_masks`, `Fixed`. **Not read:** `rewritten`, `ByPage`, `ByLine`, `Stepped`, `ByState`, `show_*` (about 600 lines); without own count |
+| I78 | the whole code and printout, `paired_off` by reading; without own count. The difference against the version of `paired_off` before the refactor I did not compare |
 
-Nedošlo na: přepočet I80 vlastním počtem; `docs/pozorovani/spojeni_dva_prstence.md` (jen výpis a zápis); teorie 6 a 7 (rychlé počty bez skriptu, zkontrolovat nejdou); I82 a I83 z commitu `cc014b0` (z I82 jen výpis proti souhrnu, kód nečtený; I83 vůbec).
+Not reached: recount of I80 by own count; `docs/pozorovani/spojeni_dva_prstence.md` (only the printout and write-up); theories 6 and 7 (quick counts without a script, cannot be checked); I82 and I83 from commit `cc014b0` (of I82 only the printout against the summary, code not read; I83 not at all).

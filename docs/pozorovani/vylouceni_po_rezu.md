@@ -1,121 +1,121 @@
-# Čtyři vyloučení šifer po rozdělení slitých slov
+# Four exclusions of ciphers after splitting fused words
 
-*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../distributed/korpusy/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/results/2026-10-04_recheck/`.*
+*Observation, 5 Oct 2026. In the table "What is excluded as a cipher" in `SIFRA.md` four classes kept the note "not remeasured": all exclusions arose on the text as written, and fused words are a habit of writing spaces ([cast corpus](odlity_korpus.md), [corpora](../distributed/korpusy/korpusy.md)). Here those four are remeasured on the split text, with a careful and a free cut. Script `scripts/archive/analysis/recheck_exclusions.py`, printouts in `data/results/2026-10-04_recheck/`.*
 
-## Krátce
+## In brief
 
-| třída | verdikt | jednou větou |
+| class | verdict | in one sentence |
 |---|---|---|
-| přeskládání slov a sloupců (E7, E8, E15) | **drží** | slova navazují vedle sebe ještě víc než dřív (sousedé 283 až 332 tisícin bitu místo 138), pod sebou nic (nejvýš 0,008 bitu proti 0,068 a víc u textů psaných po sloupcích) |
-| výplň a rozvláčná záměna (A10) | **drží** | skoro jistých znaků je 9,6 % před řezem i po něm; řez přidává jen mezery, znaky uvnitř slov nemění |
-| hesla ve zkratce | **drží stejně slabě jako dřív, ale jen mezi plnými slovy**; na celém rozděleném textu **test nemá sílu** | bez odříznutých kusů má rukopis 0,000 až 0,003 bitu a šifra medián 0,040; s kusy přestane míra měřit pořadí (šifra se zamíchanými slovy dá po řezu medián 0,065) |
-| klíč po stránkách nebo arších (H17) | **drží pro klíč, který přejmenuje sadu koncovek nebo jader; „přesunuto 0“ už neplatí** | zasazené pootočení osmi koncovek test vidí pořád (z nad +90); po řezu si ale mezi stranami obliby vymění místa dvě až pět podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`), u volného řezu nad nulou |
+| reshuffling of words and columns (E7, E8, E15) | **holds** | words link next to each other even more than before (neighbours 283 to 332 thousandths of a bit instead of 138), below each other nothing (at most 0.008 bits against 0.068 and more for texts written by columns) |
+| filler and verbose substitution (A10) | **holds** | almost certain signs are 9.6 % before the cut and after it; the cut adds only spaces, it does not change signs inside words |
+| entries in abbreviation | **holds as weakly as before, but only among full words**; on the whole split text **the test has no power** | without the cut-off pieces the manuscript has 0.000 to 0.003 bits and the cipher a median of 0.040; with the pieces the measure stops measuring the order (the cipher with shuffled words gives after the cut a median of 0.065) |
+| key by pages or sheets (H17) | **holds for a key that renames a set of endings or cores; "moved 0" no longer holds** | a planted turn of eight endings the test still sees (from above +90); but after the cut two to five similar endings (`al`, `am`, `ar`, `ol`, `or`, `aiin`) swap places between sides of preference, for the free cut above zero |
 
-Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 27 786 slov (opatrně) a 28 975 (volně) místo 23 188, u rukou 1 / 2 / 3 11 915 / 12 783 / 14 265 a 12 423 / 13 238 / 14 907 místo 10 481 / 10 806 / 11 703. Každý výpis ten počet nese v prvním řádku. Běh na textu, jak je psán, dal u všech starých skriptů stará čísla (u `group_keys.py` do znaku stejný výpis jako `data/results/2026-10-03_group_keys/group_keys_run.txt`).
+The split text was really read: the old readers of the transcription see in form B 27,786 words (careful) and 28,975 (free) instead of 23,188, for hands 1 / 2 / 3 11,915 / 12,783 / 14,265 and 12,423 / 13,238 / 14,907 instead of 10,481 / 10,806 / 11,703. Every printout carries that count in the first line. A run on the text as written gave for all old scripts the old numbers (for `group_keys.py` to the sign the same printout as `data/results/2026-10-03_group_keys/group_keys_run.txt`).
 
-## 1. Přeskládání slov a sloupců
+## 1. Reshuffling of words and columns
 
-| míra | jak je psán | opatrně | volně | kontrola |
+| measure | as written | careful | free | check |
 |---|---|---|---|---|
-| E8, podoba B: vazba slov vedle sebe / pod sebou (tisíciny bitu) | 178 / 20 | 372 / 40 | 435 / 39 | latina v řádcích 207 / 4, latina zapsaná po sloupcích 8 / 166 |
-| E15: slovo nad → slovo pod, posun 0, celé slovo, A / B (bity) | 0,002 / 0,003 | 0,001 / 0,008 | 0,001 / 0,006 | 517 textů po sloupcích: 5 % 0,068, medián 0,186; tytéž texty po řádcích: 95 % 0,019 |
-| E15: všechny posuny −3 až 3, slova i jádra, od začátku řádku | −0,009 až 0,008 | −0,015 až 0,012 | −0,006 až 0,008 | |
-| E7, podoba B: vazba slov v řádku na vzdálenost 1 / 2 / 3 / 4 | 138 / 23 / 10 / −1 | 283 / 38 / 3 / −3 | 332 / 41 / 12 / −4 | tentýž text se slovy zamíchanými v řádku: 8 až 25 na všech vzdálenostech |
-| E7, podoba A | 87 / 28 / −4 / 13 | 179 / 15 / −2 / −18 | 179 / 10 / −14 / −12 | zamíchaný v řádku 12 až 31 |
-| E7, podoba B bez odříznutých kusů | 141 / 22 / 12 / 4 | | | |
+| E8, form B: link of words next to each other / below each other (thousandths of a bit) | 178 / 20 | 372 / 40 | 435 / 39 | Latin in lines 207 / 4, Latin written by columns 8 / 166 |
+| E15: word above → word below, shift 0, whole word, A / B (bits) | 0.002 / 0.003 | 0.001 / 0.008 | 0.001 / 0.006 | 517 texts by columns: 5 % 0.068, median 0.186; the same texts by lines: 95 % 0.019 |
+| E15: all shifts −3 to 3, words and cores, from the start of the line | −0.009 to 0.008 | −0.015 to 0.012 | −0.006 to 0.008 | |
+| E7, form B: link of words in a line at distance 1 / 2 / 3 / 4 | 138 / 23 / 10 / −1 | 283 / 38 / 3 / −3 | 332 / 41 / 12 / −4 | the same text with words shuffled in the line: 8 to 25 at all distances |
+| E7, form A | 87 / 28 / −4 / 13 | 179 / 15 / −2 / −18 | 179 / 10 / −14 / −12 | shuffled in the line 12 to 31 |
+| E7, form B without cut-off pieces | 141 / 22 / 12 / 4 | | | |
 
-**Co to říká.** Přeházené pořadí slov v řádku by křivku srovnalo naplocho (zamíchaný rukopis 8 až 25 na všech vzdálenostech; latina 13 / 0 / 13 / 24 místo 205 / 37 / 17 / 9). Rukopis má po řezu vrchol u sousedů dvakrát vyšší. Polovinu toho vrcholu dělá řez sám: z jednoho slova udělá dvojici sousedů, která se k sobě hodí. Bez odříznutých kusů je křivka stejná jako na psaném textu (141 / 22 / 12 proti 138 / 23 / 10), takže pořadí plných slov řez nezměnil. Pod sebou se nečte: vazba je aspoň osmkrát menší než u nejslabších pěti procent textů zapsaných po sloupcích.
+**What it says.** A reshuffled order of words in a line would flatten the curve (a shuffled manuscript 8 to 25 at all distances; Latin 13 / 0 / 13 / 24 instead of 205 / 37 / 17 / 9). After the cut the manuscript has a peak at neighbours twice as high. Half of that peak is made by the cut itself: from one word it makes a pair of neighbours that fit together. Without cut-off pieces the curve is the same as on the written text (141 / 22 / 12 against 138 / 23 / 10), so the order of full words was not changed by the cut. Below each other nothing is read: the link is at least eight times smaller than for the weakest five percent of texts written by columns.
 
-**Síla testu.** Kontroly E8 a E15 jsou na latině a na 517 srovnávacích textech; rukopis nečtou, takže jsou stejné jako dřív (sken textů běžel znovu, jednou pro všechny tři podoby). U E7 je kontrola nová a jede na rozděleném textu samém (slova zamíchaná v řádku).
+**The power of the test.** The checks of E8 and E15 are on Latin and on 517 comparison texts; they do not read the manuscript, so they are the same as before (the scan of the texts ran again, once for all three forms). For E7 the check is new and runs on the split text itself (words shuffled in the line).
 
-**Co se nepodařilo a co test nevidí.**
-- E7 nemá skript (první noc, jen `docs/archiv/log_08.md`). Změřila jsem ho znovu vlastní mírou: informace mezi 200 nejčastějšími slovy nad slovy zamíchanými ve stránce, začátky `qo-`, `o-`, `q-` před vysokým znakem sejmuté. Stará čísla 146 / 45 / 33 a poměr 0,31 to přesně nedá (138 / 23 / 10, poměr 0,17): původní míra nejspíš nedržela stránku, takže jí na větších vzdálenostech zůstávalo téma stránky. Jazyky stejnou mírou: latina 205 / 37, čeština 247 / 40, italština 489 / 98.
-- Svislá vazba v E8 po řezu vzrostla z 20 na 40. Nula tam míchá slova po stránce a nedrží místo slova v řádku; po řezu stojí krátké kusy na určitých místech řádku častěji. `grid_order.py`, který míchá uvnitř řádku, žádnou svislou vazbu nevidí. Samostatně jsem to nerozebírala.
-- Kdyby byl text zapsaný po sloupcích tak, že políčkem je slovo, jak je psáno, řez políčka posune (v řádku přibude slovo zhruba na každém pátém místě). To pokrývá starý běh na psaném textu a posuny −3 až 3.
-- Přeskládání písmen uvnitř slova tyhle tři testy neměří; to stojí na pevných místech znaků ve slově (A1, A2).
-- Jako dřív: míra E15 ukazuje asi pětinu skutečné vazby, platí jen srovnání stejnou mírou; profil „od konce řádku“ nemá sílu.
+**What did not work and what the test does not see.**
+- E7 has no script (first night, only `docs/archiv/log_08.md`). I measured it again with my own measure: information between the 200 most frequent words above words shuffled in a page, starts `qo-`, `o-`, `q-` before a gallows taken off. The old numbers 146 / 45 / 33 and the ratio 0.31 it does not give exactly (138 / 23 / 10, ratio 0.17): the original measure probably did not hold the page, so the topic of the page stayed in it at greater distances. Languages by the same measure: Latin 205 / 37, Czech 247 / 40, Italian 489 / 98.
+- The vertical link in E8 rose after the cut from 20 to 40. The null there shuffles words across a page and does not hold the place of a word in a line; after the cut short pieces stand more often at certain places of a line. `grid_order.py`, which shuffles inside a line, sees no vertical link. I did not analyse it separately.
+- If the text were written by columns so that the cell is a word as written, the cut shifts the cell (a word is added in a line at roughly every fifth place). That is covered by the old run on the written text and shifts −3 to 3.
+- Reshuffling of letters inside a word these three tests do not measure; that stands on the fixed places of signs in a word (A1, A2).
+- As before: the measure E15 shows about a fifth of the real link, only comparison by the same measure holds; the profile "from the end of the line" has no power.
 
-## 2. Výplň a rozvláčná záměna
+## 2. Filler and verbose substitution
 
-| míra | jak je psán | opatrně | volně | kontrola |
+| measure | as written | careful | free | check |
 |---|---|---|---|---|
-| skoro jisté znaky (pod 0,5 bitu z předchozího znaku), podoba B | 9,6 % | 9,6 % | 9,6 % | latina 1,8 %, němčina 3,1 %, italština 1,0 %, španělština 2,6 %, čeština 0,0 % |
-| totéž po písmenech EVA | 8,7 % | 8,7 % | 8,7 % | |
-| bity na znak (s mezerou) | 2,12 | 2,06 | 2,08 | latina 3,29, italština 3,14, čeština 3,52 |
-| `slot_info.py`: znak ze zbytku slova, `i` / `n` / `q` (bity) | 0,03 / 0,20 / 0,30 | 0,03 / 0,21 / 0,28 | 0,07 / 0,24 / 0,30 | výplň la/ma 0,00, obsah 0,70 |
-| totéž `l` / `r` | 1,62 / 1,91 | 1,07 / 1,79 | 1,09 / 1,80 | |
-| totéž, začátek slova / průměr | 1,25 / 0,85 | 1,14 / 0,84 | 1,29 / 0,87 | latina průměr 0,35 |
-| `padding.py`: bez `qo-` a `-ey` ubude znaků; bity na znak před → po | 13 %; 1,95 → 2,08 | 13 %; 1,89 → 1,99 | 13 %; 1,91 → 1,98 | čistá výplň by dala asi 2,24 |
+| almost certain signs (under 0.5 bits from the previous sign), form B | 9.6 % | 9.6 % | 9.6 % | Latin 1.8 %, German 3.1 %, Italian 1.0 %, Spanish 2.6 %, Czech 0.0 % |
+| the same by EVA letters | 8.7 % | 8.7 % | 8.7 % | |
+| bits per sign (with a space) | 2.12 | 2.06 | 2.08 | Latin 3.29, Italian 3.14, Czech 3.52 |
+| `slot_info.py`: a sign from the rest of the word, `i` / `n` / `q` (bits) | 0.03 / 0.20 / 0.30 | 0.03 / 0.21 / 0.28 | 0.07 / 0.24 / 0.30 | filler la/ma 0.00, content 0.70 |
+| the same `l` / `r` | 1.62 / 1.91 | 1.07 / 1.79 | 1.09 / 1.80 | |
+| the same, start of a word / average | 1.25 / 0.85 | 1.14 / 0.84 | 1.29 / 0.87 | Latin average 0.35 |
+| `padding.py`: without `qo-` and `-ey` signs drop away; bits per sign before → after | 13 %; 1.95 → 2.08 | 13 %; 1.89 → 1.99 | 13 %; 1.91 → 1.98 | pure filler would give about 2.24 |
 
-**Co to říká.** Poznámka v `SIFRA.md` byla správně: řez přidává mezery a znaky uvnitř slov nechává, takže podíl skoro jistých znaků se nehnul ani o desetinu procenta (`q`→`o` 98 %, `ii`→`n` 95 %, `sh`→`e` 71 %). Na úroveň jazyka by jich muselo být asi 40 %; ten odhad je z první noci a přebírám ho. Znaky, které nesou informaci, ji nesou dál: jen `l` spadlo z 1,62 na 1,07, protože `l` jako samostatné slovo se hádá snáz.
+**What it says.** The note in `SIFRA.md` was right: the cut adds spaces and leaves signs inside words, so the share of almost certain signs did not move even by a tenth of a percent (`q`→`o` 98 %, `ii`→`n` 95 %, `sh`→`e` 71 %). To the level of a language there would have to be about 40 % of them; that estimate is from the first night and I take it over. Signs that carry information carry it still: only `l` fell from 1.62 to 1.07, because `l` as a separate word is guessed more easily.
 
-**Síla testu.** Kontrola la/ma je na češtině a rukopis nečte; přebírám ji (ve výpisech je znovu, 0,00 a 0,70).
+**The power of the test.** The check la/ma is on Czech and does not read the manuscript; I take it over (it is in the printouts again, 0.00 and 0.70).
 
-**Co se nepodařilo a co test nevidí.**
-- Číslo 8 % nemá skript. Změřila jsem ho znovu: znaky podle `lines.GLYPHS` dají 9,6 %, písmena EVA 8,7 % (starých 8 % bylo nejspíš tohle). Bity na znak vyšly u rukopisu i u jazyků na setinu stejně jako v `docs/archiv/log_08.md` (2,12; latina 3,29; italština 3,14), takže míra je táž.
-- Míra hlídá výplň po znacích. Rozvláčnou záměnu, kde jednotkou je celý krátký kus (`ol`, `ar`) nebo celé slovo, nevidí; to je věc řádků „slovo za slovo“ a „slabika na slovo“.
+**What did not work and what the test does not see.**
+- The number 8 % has no script. I measured it again: signs by `lines.GLYPHS` give 9.6 %, EVA letters 8.7 % (the old 8 % was probably this). Bits per sign came out for the manuscript and for languages to the hundredth the same as in `docs/archiv/log_08.md` (2.12; Latin 3.29; Italian 3.14), so the measure is the same.
+- The measure watches filler by signs. A verbose substitution where the unit is a whole short piece (`ol`, `ar`) or a whole word it does not see; that is a matter of the rows "word for word" and "syllable per word".
 
-## 3. Hesla ve zkratce
+## 3. Entries in abbreviation
 
-Míra je táž jako v páté recenzi (`scripts/archive/analysis/core_gain.py` nad `scripts/archive/keyword_cipher.py`): kolik říká jádro slova o jádru dalšího slova. 63 textů (první z každé jazykové skupiny), běžná slova psaná osmi značkami. Šifra se zapsala jako dřív (stejné tabulky, stejná semínka) a pak rozřízla stejnou funkcí jako stroje v `scripts/archive/analysis/unglued_machines.py`: kusy rukopisu, slova z vlastního výstupu.
+The measure is the same as in the fifth review (`scripts/archive/analysis/core_gain.py` over `scripts/archive/keyword_cipher.py`): how much the core of a word says about the core of the next word. 63 texts (the first of each language group), common words written by eight marks. The cipher was written as before (the same tables, the same seeds) and then cut by the same function as the machines in `scripts/archive/analysis/unglued_machines.py`: pieces of the manuscript, words from its own output.
 
-| co se srovnává | rukopis A / B / ruce 1, 2, 3 | šifra, skutečné pořadí: nejméně / medián | šifra, slova před zápisem zamíchaná: nejméně / medián | textů nejvýš na úrovni B |
+| what is compared | manuscript A / B / hands 1, 2, 3 | cipher, real order: least / median | cipher, words shuffled before writing: least / median | texts at most at the level of B |
 |---|---|---|---|---|
-| jak je psán; šifra, jak ji zapsala | 0,000 / 0,003 / 0,000, 0,001, 0,001 | 0,009 / 0,047 | 0,000 / 0,000 | 0 z 63 |
-| opatrný řez obojího | 0,002 / 0,011 / 0,002, 0,005, 0,003 | 0,084 / 0,150 | 0,007 / 0,065 | 0 z 63 |
-| volný řez obojího | 0,001 / 0,012 / 0,000, 0,006, 0,002 | 0,106 / 0,164 | 0,089 / 0,138 | 0 z 63 |
-| opatrný řez, odříznuté kusy vynechané | 0,001 / 0,003 / 0,000, 0,002, 0,001 | 0,005 / 0,040 | 0,000 / 0,000 | 0 z 63 |
-| šifra psaná s tabulkami opatrně rozděleného textu (neřezaná) proti opatrně rozdělenému rukopisu | 0,002 / 0,011 | 0,011 / 0,044 | 0,000 / 0,000 | 1 z 63 |
-| totéž, volný řez | 0,001 / 0,012 | 0,009 / 0,046 | 0,000 / 0,000 | 2 z 63 |
+| as written; cipher as it wrote | 0.000 / 0.003 / 0.000, 0.001, 0.001 | 0.009 / 0.047 | 0.000 / 0.000 | 0 of 63 |
+| careful cut of both | 0.002 / 0.011 / 0.002, 0.005, 0.003 | 0.084 / 0.150 | 0.007 / 0.065 | 0 of 63 |
+| free cut of both | 0.001 / 0.012 / 0.000, 0.006, 0.002 | 0.106 / 0.164 | 0.089 / 0.138 | 0 of 63 |
+| careful cut, cut-off pieces left out | 0.001 / 0.003 / 0.000, 0.002, 0.001 | 0.005 / 0.040 | 0.000 / 0.000 | 0 of 63 |
+| cipher written with the tables of the carefully split text (uncut) against the carefully split manuscript | 0.002 / 0.011 | 0.011 / 0.044 | 0.000 / 0.000 | 1 of 63 |
+| the same, free cut | 0.001 / 0.012 | 0.009 / 0.046 | 0.000 / 0.000 | 2 of 63 |
 
-Slabší podoba hesel (200 nejčastějších slov vynecháno, 62 textů): jak je psán nejméně 0,004 a medián 0,034; bez odříznutých kusů nejméně 0,003 a medián 0,023, tři texty z 62 nejvýš na úrovni podoby B; šifra s tabulkami rozděleného textu má na úrovni rozděleného rukopisu osm textů z 62.
+A weaker form of the entries (200 most frequent words left out, 62 texts): as written least 0.004 and median 0.034; without cut-off pieces least 0.003 and median 0.023, three texts of 62 at most at the level of form B; the cipher with the tables of the split text has at the level of the split manuscript eight texts of 62.
 
-**Co to říká.**
-- **Doslova zadaná cesta (šifra rozříznutá stejně jako rukopis) rukopis od šifry odliší, ale ne pořadím hesel.** Rukopis má 0,011 až 0,012, šifra nejméně 0,084. Jenže šifra, která žádné pořadí nemá (slova zamíchaná před zápisem), dá po řezu medián 0,065 a pod rukopisem leží jeden text z 63. Řez dělá z jednoho slova dvojici sousedních jader, která k sobě patří, a míra pak měří tohle, ne pořadí hesel. Na celém rozděleném textu tedy test sílu nemá. Že je šifra o tolik výš než rukopis, říká jen, že se její slova řezem rozpadají jinak (značková podoba 17 % slov opatrně a 64 % volně, podoba s vynechanými slovy 43 % a 60 %; rukopis 18 % a 24 %).
-- **Mezi plnými slovy vyloučení drží jako dřív.** Když se odříznuté kusy vynechají, má rukopis 0,000 až 0,003 (podoba B 0,003, stejně jako před řezem) a šifra medián 0,040, nejméně 0,005; zamíchaná šifra 0,000 až 0,002, takže tady míra pořadí měří. Vzrůst rukopisu z 0,003 na 0,011 dělají jen odříznuté kusy.
-- **Rukopis už neleží pod všemi jen v jednom srovnání**, a to v tom, které mu nadržuje nejmíň: šifra psaná rovnou tabulkami rozděleného textu žádné kusy neodřezává, takže jí chybí to, co rukopisu návaznost zvedlo. I tak je pod rukopisem nebo na jeho úrovni jeden až dva texty z 63.
+**What it says.**
+- **The literally specified route (a cipher cut the same way as the manuscript) tells the manuscript from the cipher, but not by the order of entries.** The manuscript has 0.011 to 0.012, the cipher at least 0.084. But a cipher that has no order (words shuffled before writing) gives after the cut a median of 0.065 and below the manuscript lies one text of 63. The cut makes of one word a pair of neighbouring cores that belong together, and the measure then measures this, not the order of entries. On the whole split text the test thus has no power. That the cipher is so far above the manuscript says only that its words fall apart differently by the cut (the mark form 17 % of words carefully and 64 % freely, the form with words left out 43 % and 60 %; the manuscript 18 % and 24 %).
+- **Among full words the exclusion holds as before.** When cut-off pieces are left out, the manuscript has 0.000 to 0.003 (form B 0.003, the same as before the cut) and the cipher a median of 0.040, least 0.005; the shuffled cipher 0.000 to 0.002, so here the measure measures the order. The rise of the manuscript from 0.003 to 0.011 is made only by the cut-off pieces.
+- **The manuscript no longer lies below all only in one comparison**, and that is the one that favours it least: a cipher written straight with the tables of the split text cuts off no pieces, so it lacks what raised the linkage of the manuscript. Even so one to two texts of 63 are below the manuscript or at its level.
 
-Vyloučení je tedy stejně silné jako před řezem („padlo slabě“): drží u značkové podoby, u podoby s vynechanými slovy je rukopis na dolním okraji (tři texty z 62).
+The exclusion is thus as strong as before the cut ("failed weakly"): it holds for the mark form, for the form with words left out the manuscript is at the lower edge (three texts of 62).
 
-**Síla testu.** Kontrola (zamíchaná slova) běžela znovu na všech podobách; právě ona ukázala, že na rozděleném textu s kusy míra neplatí.
+**The power of the test.** The check (shuffled words) ran again on all forms; it is exactly what showed that on the split text with pieces the measure does not hold.
 
-**Co test nevidí.**
-- Tabulky šifry jsou z rukopisu (z psaného, v posledních dvou řádcích z rozděleného); to je stejný kruh jako dřív.
-- Šifra sama nic neslévá. Hesla psaná písařem, který by krátké kusy slíval stejným zvykem jako rukopis, jsem nestavěla; řádek „kusy vynechané“ je k tomu nejblíž.
-- Druhý starý důvod (zkratka píše slova, která v rukopisu nejsou) jsem nepřeměřovala.
+**What the test does not see.**
+- The tables of the cipher are from the manuscript (from the written one, in the last two rows from the split one); that is the same circle as before.
+- The cipher itself fuses nothing. Entries written by a scribe who would fuse short pieces by the same habit as the manuscript I did not build; the row "pieces left out" is the closest to it.
+- The second old reason (the abbreviation writes words that are not in the manuscript) I did not remeasure.
 
-## 4. Klíč po stránkách nebo arších (H17)
+## 4. Key by pages or sheets (H17)
 
-`scripts/archive/analysis/group_keys.py` beze změny, všechny oddíly; ruce 1 / 2 / 3. Koncovky se párují mezi dvěma sadami řádků podle toho, s jakými jádry stojí; „přesunuto“ je počet koncovek spárovaných s jinou než se sebou.
+`scripts/archive/analysis/group_keys.py` unchanged, all sections; hands 1 / 2 / 3. Endings are paired between two sets of lines by the cores with which they stand; "moved" is the number of endings paired with another than themselves.
 
-| míra | jak je psán | opatrně | volně | bez odříznutých kusů | kontrola |
+| measure | as written | careful | free | without cut-off pieces | check |
 |---|---|---|---|---|---|
-| strany obliby uvnitř ruky: přesunuto koncovek | 0 / 0 / 0 | 2 / 5 / 2 | 2 / 5 / 3 | 0 / 0 / 3 | zamíchané sady přesunou 1 až 3 |
-| totéž, zisk párování | 0,000 / 0,000 / 0,000 | 0,006 / 0,041 / 0,000 | 0,013 / 0,104 / 0,046 | 0,000 / 0,000 / 0,047 | zasazené pootočení osmi koncovek: zisk 3,4 až 5,2 |
-| totéž, z proti zamíchaným sadám | −0,9 / −0,5 / −0,6 | −0,2 / +1,3 / −0,8 | +0,8 / **+4,7** / **+7,9** | −0,7 / −0,8 / +2,2 | zasazené: z +112 až +737 |
-| strany obliby: přesunuto jader | 0 / 0 / 0 | 0 / 0 / 2 | 0 / 0 / 4 (z +4,1) | 0 / 0 / 0 | zasazené z +68 až +1 406 |
-| arch proti ostatním, koncovky: srovnání, medián z, nad +3 | 20; −0,2; M3 a T3 | 22; −0,2; T3 (+6,9) | 23; −0,1; T3 (+4,4) | 20; −0,1; M3 a T1 | zasazené z nejméně +13 / +91 / +67 |
-| ruka 1 proti 2 a 3, koncovky: přesunuto, z | 6; +17,9 | 5; +12,8 | 5; +26,0 | 6; +11,4 | |
-| ostrost koncovek po arších proti rozdání | +12,3 / +16,5 / +12,5 % | +11,8 / +15,1 / +12,2 % | +10,1 / +15,2 / +10,8 % | | |
-| ostrost koncovek podle prvního znaku řádku | −0,1 / +0,8 / +1,0 % | −0,1 / +0,5 / +0,8 % | −0,3 / +0,8 / +0,7 % | | |
+| sides of preference inside a hand: endings moved | 0 / 0 / 0 | 2 / 5 / 2 | 2 / 5 / 3 | 0 / 0 / 3 | shuffled sets move 1 to 3 |
+| the same, gain of pairing | 0.000 / 0.000 / 0.000 | 0.006 / 0.041 / 0.000 | 0.013 / 0.104 / 0.046 | 0.000 / 0.000 / 0.047 | planted turn of eight endings: gain 3.4 to 5.2 |
+| the same, z against shuffled sets | −0.9 / −0.5 / −0.6 | −0.2 / +1.3 / −0.8 | +0.8 / **+4.7** / **+7.9** | −0.7 / −0.8 / +2.2 | planted: z +112 to +737 |
+| sides of preference: cores moved | 0 / 0 / 0 | 0 / 0 / 2 | 0 / 0 / 4 (z +4.1) | 0 / 0 / 0 | planted z +68 to +1,406 |
+| sheet against the rest, endings: comparisons, median z, above +3 | 20; −0.2; M3 and T3 | 22; −0.2; T3 (+6.9) | 23; −0.1; T3 (+4.4) | 20; −0.1; M3 and T1 | planted z at least +13 / +91 / +67 |
+| hand 1 against 2 and 3, endings: moved, z | 6; +17.9 | 5; +12.8 | 5; +26.0 | 6; +11.4 | |
+| sharpness of endings by sheets against dealing | +12.3 / +16.5 / +12.5 % | +11.8 / +15.1 / +12.2 % | +10.1 / +15.2 / +10.8 % | | |
+| sharpness of endings by the first sign of the line | −0.1 / +0.8 / +1.0 % | −0.1 / +0.5 / +0.8 % | −0.3 / +0.8 / +0.7 % | | |
 
-Jen stránky bez kreseb (oddíly S a T, ruka 3): strany obliby, koncovky, z −0,0 → **+10,7** (opatrně) → **+8,5** (volně); bez kusů +3,9. Přesunují se `al` ↔ `am`.
+Only pages without drawings (sections S and T, hand 3): sides of preference, endings, z −0.0 → **+10.7** (careful) → **+8.5** (free); without pieces +3.9. `al` ↔ `am` are moved.
 
-**Co to říká.**
-- **Klíč, který by přejmenoval sadu koncovek nebo jader, v rozděleném textu není.** Zasazené pootočení osmi koncovek o krok dá zisk 3,4 až 5,2; rukopis má nejvýš 0,104, tedy nejvýš třicetinu. Jádra se u rukou 1 a 2 nepřesouvají vůbec, u ruky 3 dvě až čtyři (`cheo` ↔ `cho`, `ai` ↔ `kai`, `cheo` ↔ `keeo`). Arch proti ostatním: medián z kolem nuly, vyskakuje jen známý arch T3.
-- **„Přesunuto 0“ ale po řezu neplatí.** Mezi stranami obliby si vymění místa `al` ↔ `am` (ruka 1), `aiin` → `al` → `am` a `ol` ↔ `or` (ruka 2), `al` ↔ `ar` (ruka 3). U opatrného řezu je to v mezích zamíchaných sad (z −0,8 až +1,3), u volného řezu u rukou 2 a 3 nad nimi (z +4,7 a +7,9), na stránkách bez kreseb u ruky 3 i u opatrného (+10,7).
-- **Je to stejný druh posunu jako známé `ain` ↔ `aiin` a `or` ↔ `ol`, ne otočený kotouč.** Vyměňují se jen koncovky, jejichž profily jsou skoro stejné (shoda 0,95 až 1,00 se sebou i s tou druhou), a jsou to zrovna ty, které řez odřezává jako samostatná slova (`al`, `ar`, `am`, `ol`, `or`). Bez odříznutých kusů zmizí u rukou 1 a 2 úplně a u ruky 3 zůstane slabé (z +2,2; na stránkách bez kreseb +3,9). Nejspíš se mezi stránkami liší, jak často který kus stojí sám; to je obliba, ne změna významu. Ověřeno 5. 10. ([Koncovky, které si mění strany obliby](koncovky_strany_obliby.md)): obliba to je, ale ne v tom, jak často kus stojí sám (samotné `al` je na obou stranách stejně časté, 30,7 a 29,1 na tisíc), nýbrž v delších slovech na `-al` (64,6 proti 25,5). Čísla „nad náhodou“ výš jsou proti nule, která rozdává jednotlivé řádky; proti textu se zasazenou oblibou vychází ruka 3 na +0,4 až +1,2 odchylky a ruka 2 u volného řezu na +3,2.
-- Obliba archu (ostrost koncovek po arších) drží skoro beze změny.
+**What it says.**
+- **A key that would rename a set of endings or cores is not in the split text.** A planted turn of eight endings by one step gives a gain of 3.4 to 5.2; the manuscript has at most 0.104, i.e. at most a thirtieth. Cores are not moved at all for hands 1 and 2, for hand 3 two to four (`cheo` ↔ `cho`, `ai` ↔ `kai`, `cheo` ↔ `keeo`). Sheet against the rest: median z around zero, only the known sheet T3 jumps out.
+- **But "moved 0" does not hold after the cut.** Between sides of preference `al` ↔ `am` swap places (hand 1), `aiin` → `al` → `am` and `ol` ↔ `or` (hand 2), `al` ↔ `ar` (hand 3). For the careful cut it is within the limits of shuffled sets (z −0.8 to +1.3), for the free cut for hands 2 and 3 above them (z +4.7 and +7.9), on pages without drawings for hand 3 even for the careful one (+10.7).
+- **It is the same kind of shift as the known `ain` ↔ `aiin` and `or` ↔ `ol`, not a turned disc.** Only endings swap whose profiles are almost the same (agreement 0.95 to 1.00 with themselves and with the other), and those are exactly the ones that the cut cuts off as separate words (`al`, `ar`, `am`, `ol`, `or`). Without cut-off pieces it disappears entirely for hands 1 and 2 and for hand 3 it stays weak (z +2.2; on pages without drawings +3.9). Probably pages differ in how often which piece stands alone; that is preference, not a change of meaning. Verified on 5 Oct ([Endings that change sides of preference](koncovky_strany_obliby.md)): it is preference, but not in how often a piece stands alone (`al` alone is on both sides equally frequent, 30.7 and 29.1 per thousand), but in longer words in `-al` (64.6 against 25.5). The numbers "above chance" above are against a null that deals single lines; against a text with planted preference hand 3 comes out at +0.4 to +1.2 deviations and hand 2 for the free cut at +3.2.
+- The preference of the sheet (sharpness of endings by sheets) holds almost unchanged.
 
-**Síla testu.** Zasazená kontrola je součást skriptu a běžela na každé podobě textu znovu; vidí pootočení všude (nejslabší případ: jeden arch proti ostatním, z +13 na psaném textu, +91 a +67 na rozděleném).
+**The power of the test.** The planted check is part of the script and ran on every form of the text again; it sees the turn everywhere (the weakest case: one sheet against the rest, z +13 on the written text, +91 and +67 on the split one).
 
-**Co test nevidí.**
-- Jako dřív: klíč nad celými slovy.
-- Nově je vidět mez z druhé strany: přejmenování dvou tří koncovek s podobným profilem test od obliby neodliší. Zasazená kontrola otáčí osm koncovek naráz; kontrola, která by prohodila jen `al` a `am`, chybí.
+**What the test does not see.**
+- As before: a key over whole words.
+- Newly visible is a limit from the other side: a renaming of two or three endings with a similar profile the test does not tell from preference. The planted check turns eight endings at once; a check that would swap only `al` and `am` is missing.
 
-## Co se pouštělo a jak
+## What was run and how
 
-- `scripts/archive/analysis/recheck_exclusions.py` pustí staré skripty `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` a `group_keys.py` beze změny, s přepisem podstrčeným přes `unglued.read_as_manuscript`, a jejich výpisy uloží do `data/results/2026-10-04_recheck/<skript>_<podoba>.txt` (podoby `written`, `careful`, `loose`, u klíčů i `rest`). Tři nové míry (E7, skoro jisté znaky, hesla) píše do `line_order.txt`, `certain_glyphs.txt` a `keyword_cores.txt` (jednotlivé texty v `keyword_cores.jsonl`).
-- **Mezipaměti:** žádný z těch pěti skriptů ani čtenáři přepisu, které používají, si výsledky neukládá (prošla jsem je), takže nebylo co přesměrovat. Sledovaný soubor se nezměnil žádný.
-- `grid_order.py` má `Pool(4)`; skript mu podstrčí vlastní, který srovnávací texty projde jednou se dvěma procesy a výsledek dá všem třem podobám. `core_gain.py` má `Pool(3)` a čte rukopis jen jak je psán, takže jeho `main` nepouštím a volám jeho funkce (`gain`, `cores`, `mixed`) se dvěma procesy.
-- Nepodařilo se: E7 a podíl skoro jistých znaků nemají původní skript (viz výš); obojí je změřené znovu a rozdíl proti starým číslům je popsaný.
+- `scripts/archive/analysis/recheck_exclusions.py` runs the old scripts `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` and `group_keys.py` unchanged, with the transcription slipped in through `unglued.read_as_manuscript`, and stores their printouts in `data/results/2026-10-04_recheck/<script>_<form>.txt` (forms `written`, `careful`, `loose`, for keys also `rest`). Three new measures (E7, almost certain signs, entries) it writes into `line_order.txt`, `certain_glyphs.txt` and `keyword_cores.txt` (single texts in `keyword_cores.jsonl`).
+- **Caches:** none of those five scripts nor the readers of the transcription that they use stores results (I went through them), so there was nothing to redirect. No watched file changed.
+- `grid_order.py` has `Pool(4)`; the script slips it its own, which goes through the comparison texts once with two processes and gives the result to all three forms. `core_gain.py` has `Pool(3)` and reads the manuscript only as written, so I do not run its `main` and call its functions (`gain`, `cores`, `mixed`) with two processes.
+- What did not work: E7 and the share of almost certain signs have no original script (see above); both are measured again and the difference against the old numbers is described.

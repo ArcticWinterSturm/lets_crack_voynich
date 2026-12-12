@@ -1,117 +1,117 @@
-# Pátá nezávislá recenze: mezery v inkoustu u I85 a I87
+# Fifth independent review: gaps in the ink at I85 and I87
 
-8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [čtvrtou recenzi](spojeni_recenze_4.md), jejíž nález 3 chtěl změřit mezery uvnitř slov stejným metrem. Nic jsem neměnila, jen četla, přepočítávala a dívala se na sken. Vlastní počty jsou ad hoc přes funkce `unrolled` a `gaps_of` ze `scripts/archive/analysis/f57v_ring1_gaps.py`; obrázky jsem si vykreslila mimo repozitář.
+8 Oct 2026, task "look for what is wrong". It follows the [fourth review](spojeni_recenze_4.md), whose finding 3 wanted the gaps inside words measured by the same yardstick. I changed nothing, I only read, recounted and looked at the scan. My own counts are ad hoc through the functions `unrolled` and `gaps_of` from `scripts/archive/analysis/f57v_ring1_gaps.py`; I drew the pictures outside the repository.
 
-**Verdikt.** Tvrzení o `sal` nedrží: 9,0 bodu je vzdálenost od `a` ke špičce dlouhého tahu `l`, ne mezera mezi písmeny, a ve výšce těl písmen je tam 18,5 bodu, tedy dvakrát až třikrát víc, než kolik je mezi `a` a `l` ve slovech téhož prstence. `sa`–`l` i `l`–`y` jsou obě na hraně a měření mezi `sal,y` a `sa` `l` `y` nerozhodne. I87 drží s výhradou: značky skupin stojí dál od sebe než písmena slova (to vyjde i při férovém srovnání), ale ne „jako položky“ (stojí blíž než položky se slovem) a obě „výjimky psané těsně jako jedno slovo“ jsou chyba míry, ne písaře.
+**Verdict.** The claim about `sal` does not hold: 9.0 points is the distance from `a` to the tip of the long stroke of `l`, not a gap between letters, and at the height of the bodies of the letters there it is 18.5 points, two to three times more than between `a` and `l` in words of the same ring. `sa`–`l` and `l`–`y` are both at the edge and the measurement does not decide between `sal,y` and `sa` `l` `y`. I87 holds with a caveat: the marks of groups stand further apart than the letters of a word (that comes out even under a fair comparison), but not "like items" (they stand closer than items with a word) and both "exceptions written close as one word" are an error of the measure, not of the scribe.
 
-## Nálezy od nejzávažnějšího
+## Findings, from the most serious
 
-### 1. `sa`–`l` 9,0 je mezera ke špičce ocasu `l`; ve výšce těl písmen je 18,5 a `sal` jako „jeden kus“ z měření neplyne
+### 1. `sa`–`l` 9.0 is the gap to the tip of the tail of `l`; at the height of the bodies of the letters it is 18.5 and `sal` as "one piece" does not follow from the measurement
 
-**Co je špatně.** Mezera se počítá přes celou výšku pásu (poloměry 1078 až 1172). `l` má dlouhý tah, který běží doleva dolů pod `a`; sloupce pod `a` tedy mají inkoust a mezera se zkrátí. Tohle projekt sám ví: docstring `scripts/f57v_reading.py` (ř. 9 až 12) říká „the long stroke of l that runs under a hid the first gap in the count of ink over the whole height of the line“ a dává ve výšce těl 17 bodů. Nové měření se k počtu přes celou výšku vrátilo a závěr postavilo na něm.
+**What is wrong.** The gap is counted over the whole height of the band (radii 1078 to 1172). `l` has a long stroke that runs left and down under `a`; the columns under `a` thus have ink and the gap shortens. The project knows this itself: the docstring of `scripts/f57v_reading.py` (lines 9 to 12) says "the long stroke of l that runs under a hid the first gap in the count of ink over the whole height of the line" and gives at the height of the bodies 17 points. The new measurement returned to the count over the whole height and built the conclusion on it.
 
-**Důkaz.**
+**Evidence.**
 
-- Stejný skript, jen jiný pás (maska beze změny):
+- The same script, only another band (the mask unchanged):
 
-| pás (poloměry) | `sa`–`l` | `l`–`y` | uvnitř slov: počet, medián, 9 z 10 do |
+| band (radii) | `sa`–`l` | `l`–`y` | inside words: count, median, 9 of 10 up to |
 |---|---|---|---|
-| 1078 až 1172 (výpis) | 9,0 | 21,6 | 63; 7,1; 12,2 |
-| 1085 až 1160 | 13,0 | 21,6 | 68; 7,5; – |
-| 1092 až 1122 (těla písmen) | 18,5 | 25,5 | 124; 9,0; 16,1 |
-| 1095 až 1120, `DARKER` 18 | 20,8 | 25,9 | 117; 8,2; – |
+| 1078 to 1172 (printout) | 9.0 | 21.6 | 63; 7.1; 12.2 |
+| 1085 to 1160 | 13.0 | 21.6 | 68; 7.5; – |
+| 1092 to 1122 (bodies of letters) | 18.5 | 25.5 | 124; 9.0; 16.1 |
+| 1095 to 1120, `DARKER` 18 | 20.8 | 25.9 | 117; 8.2; – |
 
-- Ve výšce těl je `sa`–`l` 18,5: stejně velkých nebo větších mezer uvnitř slov je 10 ze 124, nejširší mezeru na slovo má takovou nebo větší 8 slov z 29, a mezi 53 dvojicemi položek je to nejmenší mezera vůbec (druhá `l g` 19,2, třetí `l`–`y` 25,5, čtvrtá `okal` `okal` 26,7; medián 46,7). `l`–`y` 25,5: stejně velkých nebo větších mezer uvnitř slov 6 ze 124. Obě mezery leží na stejné hraně; rozdíl „jedna je uvnitř slova, druhá na hraně“ dělá jen ocas `l`.
-- Srovnání stejného se stejným: `al` stojí v prvním prstenci šestkrát uvnitř slova (`okal` dvakrát, `dal`, `ddal`, `dkals`, `shkeal`). Na skenu se tam `l` dotýká `a` nebo k němu těsně přiléhá; ve výšce těl má `dal` dvě mezery na dva spoje, 4,7 a 5,9, `ddal` 9,8 a 5,5. U `sa` `l` je mezi těly 18,5. `l` je tam od `a` odsazené dvakrát až třikrát víc než v `dal`, `ddal` a `okal`.
-- Úhly `sa` (311,60 až 315,35) a `l` (316,20 až 318,20) nejsou změřené, jsou dosazené ručně (`SPLIT`, `scripts/f57v_reading.py` ř. 29; tabulka `f57v_prstence.tsv` má jen `sal` 311,60 až 318,20). Mezera mezi nimi, 0,85°, je přesně těch 16,7 bodu ze starého měření ve výšce těl. Samotné číslo 9,0 dosazené není (změřila jsem nejširší úsek bez inkoustu mezi středy `sa` a `l`: 9,0 v celém pásu, 18,5 ve výšce těl), ale řádek I85 teď nese pro totéž místo 16,7 i 9,0 a závěr si vybral menší.
-- „Tolik jako největší mezera uvnitř `saiin` (9,8)“: `saiin` má v masce pět mezer na tři spoje glyfů (4,7; 4,7; 9,8; 5,1; 3,5). Slovo je bledé, `s` a `a` v masce skoro chybějí (je to vidět i na `images/teorie/f57v_prstenec1_mezery.jpg` vlevo: z písmen zbyly tečky). Mezery v `saiin` jsou výpadky masky, ne mezery mezi písmeny; jako metr pro `sa`–`l` se nehodí.
+- At the height of the bodies `sa`–`l` is 18.5: equally large or larger gaps inside words are 10 of 124, the widest gap per word has this size or larger in 8 words of 29, and among 53 pairs of items it is the smallest gap at all (second `l g` 19.2, third `l`–`y` 25.5, fourth `okal` `okal` 26.7; median 46.7). `l`–`y` 25.5: equally large or larger gaps inside words 6 of 124. Both gaps lie on the same edge; the difference "one is inside a word, the other at the edge" is made only by the tail of `l`.
+- A like-for-like comparison: `al` stands in the first ring six times inside a word (`okal` twice, `dal`, `ddal`, `dkals`, `shkeal`). On the scan `l` touches `a` there or fits closely to it; at the height of the bodies `dal` has two gaps for two joins, 4.7 and 5.9, `ddal` 9.8 and 5.5. For `sa` `l` it is 18.5 between the bodies. `l` is there set off from `a` two to three times more than in `dal`, `ddal` and `okal`.
+- The angles of `sa` (311.60 to 315.35) and `l` (316.20 to 318.20) are not measured, they are entered by hand (`SPLIT`, `scripts/f57v_reading.py` line 29; the table `f57v_prstence.tsv` has only `sal` 311.60 to 318.20). The gap between them, 0.85°, is exactly those 16.7 points of the old measurement at the height of the bodies. The number 9.0 itself is not entered (I measured the widest stretch without ink between the centres of `sa` and `l`: 9.0 in the whole band, 18.5 at the height of the bodies), but the row I85 now carries for the same place 16.7 and 9.0 and the conclusion chose the smaller.
+- "As much as the largest gap inside `saiin` (9.8)": `saiin` has in the mask five gaps for three joins of glyphs (4.7; 4.7; 9.8; 5.1; 3.5). The word is pale, `s` and `a` almost missing in the mask (visible also on `images/teorie/f57v_prstenec1_mezery.jpg` at left: only dots remain of the letters). The gaps in `saiin` are dropouts of the mask, not gaps between letters; as a yardstick for `sa`–`l` it is not suitable.
 
-**Jak opravit.** Větu „`sal` je psané jako jeden kus a naše dělení mezery nepodporují“ a „přepis `sal,y` to popisuje přesně“ stáhnout ze `remotefox_analyza_kola_pokusy.md` (odrážka „Mezery změřené v inkoustu“), z FAKTA I85, ze stránky `remotefox_analyza_spojeni_dokumentu.md` (ř. 30 a 263) a z deníku 09:00. Co lze říct: „přes celou výšku řádku je mezi `a` a špičkou tahu `l` 9 bodů, mezi těly písmen 18,5; mezi `l` a `y` 21,6 a 25,5. Ve slovech prstence se `l` k `a` přimyká (do 6 až 10 bodů). Obě mezery jsou větší než uvnitř slov a menší než mezi položkami; čtení nerozhodnou.“ To je věta, kterou řádek I85 už má („mezery čtení nerozhodnou“). Kdyby se mělo měřit dál: mezery brát mezi těly glyfů na ručně označených spojích, ne z průmětu.
+**How to fix.** Withdraw the sentence "`sal` is written as one piece and our division is not supported by the gaps" and "the transcription `sal,y` describes it exactly" from `remotefox_analyza_kola_pokusy.md` (bullet "Gaps measured in the ink"), from FAKTA I85, from the page `remotefox_analyza_spojeni_dokumentu.md` (lines 30 and 263) and from the diary 09:00. What can be said: "over the whole height of the line it is 9 points between `a` and the tip of the stroke of `l`, 18.5 between the bodies of the letters; between `l` and `y` 21.6 and 25.5. In the words of the ring `l` clings to `a` (to 6 to 10 points). Both gaps are larger than inside words and smaller than between items; they do not decide the reading." That is the sentence that the row I85 already has ("the gaps do not decide the reading"). If it were to be measured further: take the gaps between the bodies of glyphs at hand-marked joins, not from a projection.
 
-**Jak moc to mění závěr.** Obrací ho. Z „měření říká, že přepis má pravdu a dělení bylo naše“ zbývá „nerozhodnuto“, jako po čtvrté recenzi. Otázka pro RemoteFox „jestli dělení vrátit“ nemá v měření oporu ani jedním směrem.
+**How much it changes the conclusion.** It reverses it. From "the measurement says that the transcription is right and the division was ours" there remains "undecided", as after the fourth review. The question for RemoteFox "whether to return the division" has no support in the measurement in either direction.
 
-### 2. I87: `l g` a `f o` nejsou „psané těsně jako jedno slovo“; je to ocas `g` a rameno `f`
+### 2. I87: `l g` and `f o` are not "written close as one word"; it is the tail of `g` and the shoulder of `f`
 
-**Co je špatně.** Stejná chyba míry jako v nálezu 1. `g` má tah, který běží doleva pod `l`; `f` má kličku, která přesahuje doprava nad `o`. Mezi těly znaků jsou mezery jako u ostatních dvojic. `d o` (13,4) dělá tečka v masce mezi znaky.
+**What is wrong.** The same error of the measure as in finding 1. `g` has a stroke that runs left under `l`; `f` has a loop that overhangs to the right above `o`. Between the bodies of the signs there are gaps as for the other pairs. `d o` (13.4) is made by a dot in the mask between the signs.
 
-**Důkaz.** Nejširší úsek bez inkoustu mezi středy obou značek, první prstenec:
+**Evidence.** The widest stretch without ink between the centres of both marks, first ring:
 
-| dvojice | celý pás (výpis) | výška těl (1092 až 1122) |
+| pair | whole band (printout) | height of bodies (1092 to 1122) |
 |---|---|---|
-| `l g` | 3,9 | 19,2 |
-| `f o` | 6,3 | 36,5 |
-| `d o` | 13,4 | 28,3 |
-| `l y` | 21,6 | 25,5 |
-| `v r` | 26,3 | 28,7 |
-| `o d` | 27,5 | 27,9 |
-| `s y` | 29,1 | 31,0 |
-| `o l` | 30,6 | 33,0 |
-| `o k` | 31,4 | 31,4 |
-| `a r` | 45,2 | 48,3 |
+| `l g` | 3.9 | 19.2 |
+| `f o` | 6.3 | 36.5 |
+| `d o` | 13.4 | 28.3 |
+| `l y` | 21.6 | 25.5 |
+| `v r` | 26.3 | 28.7 |
+| `o d` | 27.5 | 27.9 |
+| `s y` | 29.1 | 31.0 |
+| `o l` | 30.6 | 33.0 |
+| `o k` | 31.4 | 31.4 |
+| `a r` | 45.2 | 48.3 |
 
-Na skenu (pás 5° až 21° a 35° až 44°) stojí `l` a `g` i `f` a `o` zřetelně od sebe; pod `l` běží jen spodní tah `g`. Totéž platí pro „značku těsně u slova“: `okal` `d` 7,5 je úlomek mezery rozdělené tečkami (ve výpisu `f57v_ring1_gaps_run.txt` jsou mezi `okal` a `d` tři mezery: 4,7, 7,5, 7,5); podle tabulky úhlů je mezi nimi 21,6 bodu.
+On the scan (band 5° to 21° and 35° to 44°) `l` and `g` and `f` and `o` stand visibly apart; under `l` runs only the lower stroke of `g`. The same holds for "a mark close to a word": `okal` `d` 7.5 is a fragment of a gap divided by dots (in the printout `f57v_ring1_gaps_run.txt` there are between `okal` and `d` three gaps: 4.7, 7.5, 7.5); by the table of angles there are 21.6 points between them.
 
-**Jak opravit.** Větu o výjimkách vyškrtnout ze zápisu (tučný výsledek, odrážka „Proti I76“), z FAKTA I87 („`l g` a `f o` jsou psané těsně“), ze stránky (ř. 16 a 201) a ze `ZMENY.md` (ř. 13). Náhrada: „žádná dvojice značek není na skenu psaná jako jedno slovo; tři malé hodnoty (`l g`, `f o`, `d o`) dělá spodní tah, rameno a tečka v masce“. Do skriptu doplnit druhý sloupec s pásem ve výšce těl.
+**How to fix.** Strike the sentence about exceptions from the write-up (bold result, bullet "Against I76"), from FAKTA I87 ("`l g` and `f o` are written close"), from the page (lines 16 and 201) and from `ZMENY.md` (line 13). Replacement: "no pair of marks is written on the scan as one word; three small values (`l g`, `f o`, `d o`) are made by a lower stroke, a shoulder and a dot in the mask". Add to the script a second column with the band at the height of the bodies.
 
-**Jak moc to mění závěr.** Hlavní větu I87 posiluje (deset dvojic z deseti má mezi těly 19 až 48 bodů), ale věta „čtení ‚skupina značek je kus slova psaný s mezerami‘ platí nanejvýš pro `l g`, `f o` a možná `d o`“ padá celá. Zároveň je to přímá ukázka, že hodnotám pod 15 bodů z téhle míry se u jedné dvojice věřit nedá, a `sa`–`l` 9,0 je přesně taková hodnota.
+**How much it changes the conclusion.** It strengthens the main sentence of I87 (ten pairs of ten have between the bodies 19 to 48 points), but the sentence "the reading 'a group of marks is a piece of a word written with spaces' holds at most for `l g`, `f o` and maybe `d o`" falls whole. At the same time it is a direct demonstration that values under 15 points from this measure cannot be trusted for one pair, and `sa`–`l` 9.0 is exactly such a value.
 
-### 3. I87: „stojí od sebe jako samostatné položky“ říká víc než čísla; značky skupin stojí blíž než položky se slovem
+### 3. I87: "stand apart like separate items" says more than the numbers; marks of groups stand closer than items with a word
 
-**Co je špatně.** Nadpis, tučný výsledek, FAKTA I87 a souhrn stránky říkají „jako samostatné položky“. Čísla říkají „mezi obojím, blíž k položkám“, což je přesně předpověď z docstringu.
+**What is wrong.** The title, the bold result, FAKTA I87 and the summary of the page say "like separate items". The numbers say "between both, closer to items", which is exactly the prediction from the docstring.
 
-**Důkaz.**
+**Evidence.**
 
-- První prstenec: dvě značky medián 26,9, značka a slovo 41,4, dvě slova 38,9. Devět z deseti dvojic značek leží pod mediánem dvojic slov; Mannův–Whitneyho test dvojic značek proti dvojicím se slovem 0,3 %, proti dvojicím slov 0,6 %. Ve výšce těl totéž (29,8 proti 55,8 a 47,1; jedna dvojice značek z deseti nad mediánem dvojic slov).
-- Třetí prstenec: tři dvojice (15,8; 25,2; 29,0) proti 32,5 a 30,7; test 27 %, tedy nic neříká žádným směrem. „Prstenců 1 a 3“ v zápisu stojí na prvním.
-- Proti slovům rozdíl drží i při férovém srovnání (viz nález 4): sedm z deseti dvojic je nad hranicí, pod kterou leží devět z deseti nejširších mezer slov (15,3); zbylé tři jsou ty z nálezu 2.
+- First ring: two marks median 26.9, a mark and a word 41.4, two words 38.9. Nine of ten pairs of marks lie below the median of pairs of words; the Mann–Whitney test of pairs of marks against pairs with a word 0.3 %, against pairs of words 0.6 %. At the height of the bodies the same (29.8 against 55.8 and 47.1; one pair of marks of ten above the median of pairs of words).
+- Third ring: three pairs (15.8; 25.2; 29.0) against 32.5 and 30.7; test 27 %, i.e. it says nothing in either direction. "Rings 1 and 3" in the write-up stands on the first.
+- Against words the difference holds even under a fair comparison (see finding 4): seven of ten pairs are above the limit below which nine of ten of the widest gaps of words lie (15.3); the remaining three are those from finding 2.
 
-**Jak opravit.** „Značky ve skupinách stojí od sebe dál než písmena slova (27 proti 9 bodům, nejširší mezera na slovo) a blíž než položky, z nichž aspoň jedna je slovo (39 až 41); předpověď vyšla.“ Třetí prstenec uvést jako tři dvojice bez síly.
+**How to fix.** "Marks in groups stand further apart than the letters of a word (27 against 9 points, widest gap per word) and closer than items of which at least one is a word (39 to 41); the prediction came out." State the third ring as three pairs without power.
 
-**Jak moc to mění závěr.** Směr proti I76 („na kole jako slovo psané nejsou“) drží. Padá silnější čtení, že skupina značek je řada položek jako každá jiná: jsou k sobě staženější, což se dá číst oběma směry (skupina, nebo volně psané slovo).
+**How much it changes the conclusion.** The direction against I76 ("on the wheel they are not written as a word") holds. The stronger reading falls, that a group of marks is a row of items like any other: they are drawn closer to each other, which can be read both ways (a group, or a freely written word).
 
-### 4. Srovnání 26,9 proti 7,1 není stejnou mírou; „medián 7,1 uvnitř slov“ je medián jen těch mezer, které jsou vidět
+### 4. The comparison 26.9 against 7.1 is not the same measure; "median 7.1 inside words" is a median only of those gaps that are visible
 
-**Co je špatně.** Mezi dvěma položkami se bere nejširší úsek, uvnitř slov všechny úseky od 3 bodů. A těch 63 mezer není „mezery mezi písmeny“: první prstenec má 29 slov o třech a více glyfech (ne 37) s 98 spoji glyfů; mezer je 63, pět slov nemá žádnou (`defo`, `ofol`, `sar`, `oty`, `pchchy`), a část těch 63 jsou výpadky bledého inkoustu.
+**What is wrong.** Between two items the widest stretch is taken, inside words all stretches from 3 points. And those 63 gaps are not "gaps between letters": the first ring has 29 words of three or more glyphs (not 37) with 98 joins of glyphs; there are 63 gaps, five words have none (`defo`, `ofol`, `sar`, `oty`, `pchchy`), and a part of those 63 are dropouts of pale ink.
 
-**Důkaz.**
+**Evidence.**
 
-- Nejširší mezera na slovo: první prstenec medián 9,0 (29 slov, pět s nulou), třetí 7,1 (18 slov). Proti 26,9 a 25,2 rozdíl zůstává (test 0,3 % a 0,8 %). Závěr se nemění, číslo „7“ ve větách „27 proti 7“ má být „9“.
-- Největší mezery uvnitř slov jsou výpadky masky: `daram` 30,2 a 12,2, `okeey` 21,6 a 13,0 jsou bledá slova, kterým maska nechala dvě třetiny šířky (inkoust v 65 a 67 % sloupců; u `defo` 100 %). Na vykresleném pásu z `daram` zbylo `d`, kousek `r` a `m`. `rkedam` má čtyři mezery, z toho dvě v rozpadlém `k`. „Devět z deseti do 12,2“ a „největší 30,2“ tedy popisují masku, ne písmo.
-- Kolik mezer je, záleží na prahu, medián skoro ne: `DARKER` 14 / 18 / 26 / 34 dá 41 / 51 / 63 / 81 mezer uvnitř slov, medián 5,9 / 6,3 / 7,1 / 7,1. Ve výšce těl je mezer 124 na 98 spojů, tedy i mezery mezi tahy jednoho glyfu.
-- Spodní mez 3 body (`LEAST`) zahazuje vše menší; nejméně 35 spojů z 98 nemá mezeru žádnou. Typický spoj písmen má mezeru 0 až 7, ne 7.
+- The widest gap per word: first ring median 9.0 (29 words, five with zero), third 7.1 (18 words). Against 26.9 and 25.2 the difference remains (test 0.3 % and 0.8 %). The conclusion does not change, the number "7" in the sentences "27 against 7" should be "9".
+- The largest gaps inside words are dropouts of the mask: `daram` 30.2 and 12.2, `okeey` 21.6 and 13.0 are pale words to which the mask left two thirds of the width (ink in 65 and 67 % of columns; for `defo` 100 %). On the drawn band of `daram` remained `d`, a bit of `r` and `m`. `rkedam` has four gaps, of them two in the disintegrated `k`. "Nine of ten up to 12.2" and "the largest 30.2" thus describe the mask, not the writing.
+- How many gaps there are depends on the threshold, the median hardly: `DARKER` 14 / 18 / 26 / 34 gives 41 / 51 / 63 / 81 gaps inside words, median 5.9 / 6.3 / 7.1 / 7.1. At the height of the bodies there are 124 gaps for 98 joins, i.e. also gaps between strokes of one glyph.
+- The lower limit of 3 points (`LEAST`) discards everything smaller; at least 35 joins of 98 have no gap at all. A typical join of letters has a gap of 0 to 7, not 7.
 
-**Jak opravit.** Do obou výpisů řádek „nejširší mezera na slovo“ a počet slov a spojů; ve větách psát „kde je mezi písmeny mezera vidět, má kolem 7 bodů; třetina spojů žádnou nemá“. Bledá slova (`daram`, `okeey`, `saiin`, `shkeal`) buď vynechat, nebo říct, že jejich mezery jsou výpadky.
+**How to fix.** Add to both printouts a row "widest gap per word" and the number of words and joins; in sentences write "where a gap between letters is visible, it has about 7 points; a third of joins have none". Pale words (`daram`, `okeey`, `saiin`, `shkeal`) either leave out, or say that their gaps are dropouts.
 
-**Jak moc to mění závěr.** Mediány málo. Mění to čtení horního konce: „21,6 je větší než 61 ze 63 mezer uvnitř slov“ je pravda, ale dvě větší (`daram`, `okeey`) mezerami nejsou; bez nich je `l`–`y` nad vším, co je uvnitř slov vidět.
+**How much it changes the conclusion.** Medians little. It changes the reading of the upper end: "21.6 is larger than 61 of 63 gaps inside words" is true, but the two larger (`daram`, `okeey`) are not gaps; without them `l`–`y` is above everything that is visible inside words.
 
-### 5. „Mezi položkami medián 32,2“ je křehký: 62 mezer na 53 dvojic, úlomky ho stahují
+### 5. "Between items median 32.2" is fragile: 62 gaps for 53 pairs, fragments pull it down
 
-**Důkaz.** Devět mezer navíc jsou úlomky mezi tečkami (`okal` a `d` třikrát, `shkeal` a `dydas`, `l` a `shkeal`, `d` a `o` dvakrát). Jiná maska: `SPECK` 3 dá 78 mezer a medián 21,6, `DARKER` 14 dá 75 a 23,2, `DARKER` 34 dá 57 a 38,5. Nejširší úsek na dvojici (jak to počítá `f57v_mark_gaps.py`) je stabilní: medián mezi položkami je skoro přesně vzdálenost z tabulky úhlů (dvě značky 26,9 proti 27,0; značka a slovo 41,4 proti 42,2; dvě slova 38,9 proti 39,3).
+**Evidence.** Nine extra gaps are fragments between dots (`okal` and `d` three times, `shkeal` and `dydas`, `l` and `shkeal`, `d` and `o` twice). Another mask: `SPECK` 3 gives 78 gaps and median 21.6, `DARKER` 14 gives 75 and 23.2, `DARKER` 34 gives 57 and 38.5. The widest stretch per pair (as `f57v_mark_gaps.py` counts it) is stable: the median between items is almost exactly the distance from the table of angles (two marks 26.9 against 27.0; a mark and a word 41.4 against 42.2; two words 38.9 against 39.3).
 
-**Jak opravit.** V I85 uvádět nejširší úsek na dvojici (53 dvojic, medián 37,7; čtvrtá recenze měla ze starého měření 37,3), ne 32,2 z úlomků. Věty „menší než 45 ze 62 mezer mezi položkami“ přepočítat na 53 dvojic (`l`–`y` 21,6: menší nebo stejných 8 z 53).
+**How to fix.** In I85 give the widest stretch per pair (53 pairs, median 37.7; the fourth review had from the old measurement 37.3), not 32.2 from fragments. Recount the sentences "smaller than 45 of 62 gaps between items" to 53 pairs (`l`–`y` 21.6: smaller or equal 8 of 53).
 
-**Jak moc to mění závěr.** Málo; `l`–`y` zůstává na dolním okraji mezer mezi položkami.
+**How much it changes the conclusion.** Little; `l`–`y` stays at the lower edge of gaps between items.
 
-### 6. Míra I87 neměří nic navíc proti tabulce úhlů; druh položky a dvě dvojice stojí na ručním dělení
+### 6. The measure of I87 measures nothing extra against the table of angles; the kind of item and two pairs stand on a manual division
 
-Nejširší mezera mezi dvěma položkami vychází na desetiny stejně jako rozdíl úhlů z `f57v_prstence.tsv` (viz nález 5), kromě míst, kde je v mezeře tečka nebo přesah tahu. Nové je v I87 jen srovnání s mezerami uvnitř slov. Dvojice `l y` (ve „dvou značkách“) a `sa` `l` (ve „značce a slově“) existují jen díky `SPLIT`; bez něj je dvojic značek v prvním prstenci devět a medián se nezmění (27,5). Zápis to v mezích říká („druh položky podle našeho čtení“), ale `l y` v seznamu dvojic uvádí bez toho.
+The widest gap between two items comes out to tenths the same as the difference of angles from `f57v_prstence.tsv` (see finding 5), except where there is a dot in the gap or an overhang of a stroke. New in I87 is only the comparison with gaps inside words. The pairs `l y` (in "two marks") and `sa` `l` (in "a mark and a word") exist only thanks to `SPLIT`; without it there are nine pairs of marks in the first ring and the median does not change (27.5). The write-up says so in the limits ("the kind of item by our reading"), but the list of pairs states `l y` without it.
 
-## Čísla v dokumentech proti výpisům
+## Numbers in the documents against the printouts
 
-Sedí: `remotefox_analyza_kola_pokusy.md` (odrážka „Mezery změřené v inkoustu“ i tabulka a seznamy I87), FAKTA I85 a I87, stránka (ř. 16, 30, 201, 263; zaokrouhleno), `ZMENY.md` ř. 13. Pořadí dvojic „v pořadí zápisu“ odpovídá výpisu. Počet slov prstence v dokumentech uveden není; je jich 29 o třech a více glyfech.
+They fit: `remotefox_analyza_kola_pokusy.md` (bullet "Gaps measured in the ink" and also the table and lists of I87), FAKTA I85 and I87, the page (lines 16, 30, 201, 263; rounded), `ZMENY.md` line 13. The order of pairs "in the order of the write-up" corresponds to the printout. The number of words of the ring is not given in the documents; there are 29 of three or more glyphs.
 
-## Co se nepotvrdilo
+## What was not confirmed
 
-- **Maska jako taková `sa`–`l` a `l`–`y` nemění.** `DARKER` 14 až 34, `AROUND` 12 a 40, `SPECK` 3, `FILLED` 1 a 4: `sa`–`l` 6,3 až 11,0, `l`–`y` 20,8 až 22,4. Citlivý je výsledek na pás (výšku), ne na prahy.
-- **Zařazení mezer podle středu neškodí.** Žádná mezera zařazená „uvnitř slova“ nepřesahuje přes hranu položky (0 ze 63); úhly položek z tabulky sedí na inkoust.
-- **Nakreslené kružnice v pásu prvního prstence nejsou.** Inkoust po řádcích pásu nemá řádek, který by běžel dokola; podíl sloupců s inkoustem je ve všech dvanácti výsečích 54 až 66 %.
-- **Na tmavém inkoustu červené úseky sedí na sken** (začátek prstence, `qokar`, `okal`, `defo`). Nesedí jen u bledých slov.
-- **Hlavní směr I87 nepadl** ani při nejširší mezeře na slovo, ani ve výšce těl.
+- **The mask as such does not change `sa`–`l` and `l`–`y`.** `DARKER` 14 to 34, `AROUND` 12 and 40, `SPECK` 3, `FILLED` 1 and 4: `sa`–`l` 6.3 to 11.0, `l`–`y` 20.8 to 22.4. The result is sensitive to the band (height), not to thresholds.
+- **Classifying gaps by the centre does no harm.** No gap classified "inside a word" extends over the edge of an item (0 of 63); the angles of items from the table fit the ink.
+- **Drawn circles in the band of the first ring there are not.** The ink by rows of the band has no row that would run all round; the share of columns with ink is in all twelve sectors 54 to 66 %.
+- **On dark ink the red stretches fit the scan** (start of the ring, `qokar`, `okal`, `defo`). They do not fit only for pale words.
+- **The main direction of I87 did not fall** neither at the widest gap per word nor at the height of the bodies.
 
-## Co jsem prošla a jak hluboko
+## What I went through and how deeply
 
-- Oba skripty řádek po řádku, oba výpisy, `f57v_reading.py`, `ring_items` ve `f57v_turntable.py`; věty v `remotefox_analyza_kola_pokusy.md`, FAKTA I85 a I87, na stránce a v `ZMENY.md` proti výpisům.
-- Přepočet prvního prstence: mezery po slovech, dvanáct nastavení masky a pásu, pořadí `sa`–`l` a `l`–`y` v každém rozdělení, dvojice značek mezi středy položek ve dvou pásech, Mannův–Whitneyho test.
-- Očima: oba obrázky z `images/teorie/`, tři výseče pásu pod skenem (30°, 210°, 300°) a osm výřezů skenu (`sa l y`, `l g`, `f o`, `dal`, `ddal`, `okal okal d o`, `shkeal`, `dkals`).
-- Třetí prstenec jen přepočtem (medián, nejširší mezera na slovo, test); na sken jsem se u něj nedívala a pás ve výšce těl jsem pro něj nezkoušela.
-- Neprošla jsem: jak vznikla tabulka `f57v_prstence.tsv` (kdo a z čeho měřil úhly), čtvrtý prstenec, starý skript `f57v_ring1_start`. Pás ve výšce těl (1092 až 1122) jsem zvolila od oka podle vykresleného pásu; je to hrubší míra než ruční označení spojů a má vlastní vadu (mezery mezi tahy jednoho glyfu, 124 mezer na 98 spojů), takže čísla 18,5 a 25,5 jsou odhad, ne nová pravda.
+- Both scripts line by line, both printouts, `f57v_reading.py`, `ring_items` in `f57v_turntable.py`; sentences in `remotefox_analyza_kola_pokusy.md`, FAKTA I85 and I87, on the page and in `ZMENY.md` against the printouts.
+- A recount of the first ring: gaps by words, twelve settings of the mask and band, the order of `sa`–`l` and `l`–`y` in every distribution, pairs of marks between the centres of items in two bands, the Mann–Whitney test.
+- By eye: both pictures from `images/teorie/`, three sectors of the band under the scan (30°, 210°, 300°) and eight crops of the scan (`sa l y`, `l g`, `f o`, `dal`, `ddal`, `okal okal d o`, `shkeal`, `dkals`).
+- The third ring only by recount (median, widest gap per word, test); I did not look at its scan and I did not try the band at the height of the bodies for it.
+- I did not go through: how the table `f57v_prstence.tsv` arose (who measured the angles and from what), the fourth ring, the old script `f57v_ring1_start`. The band at the height of the bodies (1092 to 1122) I chose by eye according to the drawn band; it is a coarser measure than a manual marking of joins and has its own flaw (gaps between strokes of one glyph, 124 gaps for 98 joins), so the numbers 18.5 and 25.5 are an estimate, not a new truth.

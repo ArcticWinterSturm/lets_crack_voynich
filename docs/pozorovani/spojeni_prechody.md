@@ -1,146 +1,146 @@
-# Přechody v textu jednoho písaře, položené vedle kola f57v (8. 10. 2026)
+# Transitions in the text of one scribe, laid next to the wheel of f57v (8 Oct 2026)
 
-Podklad k dívání k hypotéze 7 ze stránky `remotefox_analyza_kola.md` (RemoteFox: „sjet výstup stejného písaře a udělat statistiku přechodů, pak to zkusit najít v těch kolech“). Není to test: jsou to tabulky, co za čím v textu následuje, jako obrázky, a tytéž tabulky s osami v pořadí kola. Jediné číslo s nulou je u úhlopříčky, na konci.
+Material for looking, for hypothesis 7 from the page `remotefox_analyza_kola.md` (RemoteFox: "pull the output of the same scribe and make statistics of transitions, then try to find it in those wheels"). It is not a test: these are tables of what follows what in the text, as pictures, and the same tables with axes in the order of the wheel. The only number with a null is for the diagonal, at the end.
 
-Skript `scripts/figures/scribe_transitions.py`, výpis `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt` (všechny tabulky čísly, všechna jádra s počty), obrázky `images/spojeni/`. Čísla jsou opsaná z výpisu. Běh trvá asi dvě minuty. Bez nezávislé recenze.
+The script `scripts/figures/scribe_transitions.py`, the printout `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt` (all tables as numbers, all cores with counts), the pictures `images/spojeni/`. The numbers are copied from the printout. A run takes about two minutes. No independent review.
 
-## Jak obrázky číst
+## How to read the pictures
 
-- **Text:** odstavce jedné ruky bez stránek f57v a f66r a bez prvního řádku každého odstavce. Ruka 1 (psala kolo) má 8 646 slov, ruka 2 má 9 277, ruka 3 má 8 613, ruka 5 (psala f66r) jen 476. Obrázky ruky 5 jsou proto skoro prázdné.
-- **Barva políčka:** kolikrát častěji dvojice stojí, než dá součin četností jejího řádku a sloupce. Červená víc, modrá míň, šedobílá jak se čeká; škála končí na osminásobku. **Číslo v políčku** je počet dvojic v textu. Tečka nebo prázdné místo znamená, že dvojice byla viděna i čekána méně než pětkrát.
-- **Pořadí řádků a sloupců** je spočítané tak, aby řádky, které jdou se stejnými sloupci, stály u sebe. Stavba je pak vidět jako bloky.
-- `∅` je část slova, která chybí (slovo bez začátku, bez jádra, bez koncovky).
-- **Dvě podoby textu:** jak je psán (soubory `…_psan.png`) a samostatná slova, tedy po sejmutí znaku před řádkem a rozříznutí slitých slov (`…_rez.png`).
-- Nic se neslučuje, `k` a `t` i `ch` a `sh` jsou zvlášť. Jen v obrázcích v pořadí kola jsou `f` a `p` jeden znak (deváté místo řady má dvakrát `f` a dvakrát `p`).
+- **Text:** paragraphs of one hand without the pages f57v and f66r and without the first line of each paragraph. Hand 1 (wrote the wheel) has 8,646 words, hand 2 has 9,277, hand 3 has 8,613, hand 5 (wrote f66r) only 476. The pictures of hand 5 are therefore almost empty.
+- **The colour of a cell:** how many times more often the pair stands than the product of the frequencies of its row and column gives. Red more, blue fewer, grey-white as expected; the scale ends at eight times. **The number in a cell** is the count of pairs in the text. A dot or an empty place means that the pair was seen and expected fewer than five times.
+- **The order of rows and columns** is computed so that rows that go with the same columns stand together. The construction is then visible as blocks.
+- `∅` is the part of a word that is missing (a word without a prefix, without a core, without an ending).
+- **Two forms of the text:** as written (files `…_psan.png`) and separate words, i.e. after taking off the sign before a line and cutting fused words (`…_rez.png`).
+- Nothing is merged, `k` and `t` and `ch` and `sh` are separate. Only in the pictures in the order of the wheel are `f` and `p` one sign (the ninth place of the row has twice `f` and twice `p`).
 
-## Jak silná je která vazba
+## How strong each link is
 
-![Bity, které o sobě říkají dvě části slova nebo dvě sousední slova, čtyři ruce, dvě podoby textu](../../images/spojeni/souhrn_vazeb.png)
+![Bits that two parts of a word or two neighbouring words say about each other, four hands, two forms of the text](../../images/spojeni/souhrn_vazeb.png)
 
-Nejsilnější vazby jsou uvnitř slova: u rukou 1 až 3 sousední glyfy 1,42 až 1,74 bitu a jádro s koncovkou 0,84 až 0,90. Šev mezi slovy je řádově slabší a u ruky 1 nejslabší (0,15 bitu proti 0,27 a 0,25 u rukou 2 a 3); přes konec řádku není nic (do 0,02). Po rozříznutí slitých slov všechno o něco zesílí. Nic z toho není nové (`docs/FAKTA.md` D1, D19, E1, H11, A19); čísla sedí na dřívější měření, což je kontrola, že tabulky počítám správně.
+The strongest links are inside a word: for hands 1 to 3 neighbouring glyphs 1.42 to 1.74 bits and core with ending 0.84 to 0.90. The seam between words is an order of magnitude weaker and for hand 1 the weakest (0.15 bits against 0.27 and 0.25 for hands 2 and 3); across the end of a line there is nothing (up to 0.02). After cutting fused words everything strengthens a little. None of this is new (`docs/FAKTA.md` D1, D19, E1, H11, A19); the numbers fit the earlier measurements, which is a check that I count the tables correctly.
 
-## Z čeho se slova skládají
+## What words are composed of
 
-![Ruka 1: začátky, třicet nejčastějších jader a koncovky s počty](../../images/spojeni/casti_r1.png)
+![Hand 1: starts, the thirty most common cores and endings with counts](../../images/spojeni/casti_r1.png)
 
-Ruka 1: sedm začátků (polovina slov žádný nemá), 18 koncovek, jader 1 069 různých, ale deset nejčastějších dělá polovinu slov. Modrý sloupec je text, jak je psán, oranžová tečka totéž po rozříznutí slitých slov: jader pak zbude 503 a přibude slov bez jádra. Všechna jádra s počty jsou ve výpisu.
+Hand 1: seven starts (half the words have none), 18 endings, 1,069 different cores, but the ten most common make half of the words. The blue column is the text as written, the orange dot the same after cutting fused words: cores then remain 503 and words without a core are added. All cores with counts are in the printout.
 
-![Ruka 5: začátky, jádra a koncovky](../../images/spojeni/casti_r5.png)
+![Hand 5: starts, cores and endings](../../images/spojeni/casti_r5.png)
 
-Ruka 5 z 476 slov. Nejčastější koncovky má `-dy` a `-edy`, tedy koncovky rukou 2 a 3; ruka 1 má nahoře `-y`, `-ol`, `-aiin` a `-edy` píše pětkrát.
+Hand 5 of 476 words. The most common endings are `-dy` and `-edy`, i.e. the endings of hands 2 and 3; hand 1 has at the top `-y`, `-ol`, `-aiin` and writes `-edy` five times.
 
-Ostatní ruce: [ruka 2](../../images/spojeni/casti_r2.png), [ruka 3](../../images/spojeni/casti_r3.png).
+The other hands: [hand 2](../../images/spojeni/casti_r2.png), [hand 3](../../images/spojeni/casti_r3.png).
 
-## Uvnitř slova: začátek, jádro, koncovka
+## Inside a word: start, core, ending
 
-![Ruka 1: začátek a jádro, jádro a koncovka, začátek a koncovka](../../images/spojeni/uvnitr_r1_psan.png)
+![Hand 1: start and core, core and ending, start and ending](../../images/spojeni/uvnitr_r1_psan.png)
 
-Tři tabulky pod sebou. **Začátek → jádro** jsou dva bloky: `qo`, `o` a `y` jdou s jádry na vysoký znak (`k`, `t`, `kch`, `ke`), žádný začátek jde s jádry na `ch` a `sh`, a `d` jde hlavně s prázdným jádrem (916 z 1 381; `daiin`, `dar`, `dy`). **Jádro → koncovka:** jádra s `e` berou `-ol` a `-or`, prázdné jádro bere `-aiin`, `-l`, `-r`, jádra na `o` berou `-dy` nebo nic. **Začátek → koncovka** je skoro celá bledá: začátek o koncovce neví. To je známé (D2, D3, G10); obrázek je k tomu, aby byly všechny dvojice vidět naráz.
+Three tables one under another. **Start → core** are two blocks: `qo`, `o` and `y` go with cores on a gallows (`k`, `t`, `kch`, `ke`), no start goes with cores on `ch` and `sh`, and `d` goes mainly with the empty core (916 of 1,381; `daiin`, `dar`, `dy`). **Core → ending:** cores with `e` take `-ol` and `-or`, the empty core takes `-aiin`, `-l`, `-r`, cores on `o` take `-dy` or nothing. **Start → ending** is almost entirely pale: the start does not know about the ending. This is known (D2, D3, G10); the picture is there so that all pairs can be seen at once.
 
-Ostatní: ruka 1 po řezu [zde](../../images/spojeni/uvnitr_r1_rez.png); ruka 2 [psán](../../images/spojeni/uvnitr_r2_psan.png), [řez](../../images/spojeni/uvnitr_r2_rez.png); ruka 3 [psán](../../images/spojeni/uvnitr_r3_psan.png), [řez](../../images/spojeni/uvnitr_r3_rez.png); ruka 5 [psán](../../images/spojeni/uvnitr_r5_psan.png), [řez](../../images/spojeni/uvnitr_r5_rez.png).
+The others: hand 1 after the cut [here](../../images/spojeni/uvnitr_r1_rez.png); hand 2 [written](../../images/spojeni/uvnitr_r2_psan.png), [cut](../../images/spojeni/uvnitr_r2_rez.png); hand 3 [written](../../images/spojeni/uvnitr_r3_psan.png), [cut](../../images/spojeni/uvnitr_r3_rez.png); hand 5 [written](../../images/spojeni/uvnitr_r5_psan.png), [cut](../../images/spojeni/uvnitr_r5_rez.png).
 
-## Uvnitř slova: glyf za glyfem a kraje slova
+## Inside a word: glyph after glyph and the edges of a word
 
-![Ruka 1: glyf a další glyf uvnitř slova; první a poslední glyf téhož slova](../../images/spojeni/glyfy_r1_psan.png)
+![Hand 1: a glyph and the next glyph inside a word; the first and last glyph of the same word](../../images/spojeni/glyfy_r1_psan.png)
 
-Nahoře, co stojí hned za čím uvnitř slova. Tabulka je skoro jen tmavě modrá a tmavě červená: většina dvojic se nepíše vůbec a pár se jich píše pořád (`a` před `ii`, `i`, `r`, `l`, `m`; `o` před `r`, `l`, `k`, `t`, `d`; `q` před `o`). To je ta tuhost pod úrovní slova. Dole první glyf slova proti poslednímu: bledé, kraje téhož slova o sobě vědí málo.
+At the top, what stands right after what inside a word. The table is almost only dark blue and dark red: most pairs are not written at all and a few are written all the time (`a` before `ii`, `i`, `r`, `l`, `m`; `o` before `r`, `l`, `k`, `t`, `d`; `q` before `o`). This is the rigidity below the level of the word. At the bottom the first glyph of a word against the last: pale, the edges of the same word know little about each other.
 
-Ostatní: ruka 1 po řezu [zde](../../images/spojeni/glyfy_r1_rez.png); ruka 2 [psán](../../images/spojeni/glyfy_r2_psan.png), [řez](../../images/spojeni/glyfy_r2_rez.png); ruka 3 [psán](../../images/spojeni/glyfy_r3_psan.png), [řez](../../images/spojeni/glyfy_r3_rez.png); ruka 5 [psán](../../images/spojeni/glyfy_r5_psan.png), [řez](../../images/spojeni/glyfy_r5_rez.png).
+The others: hand 1 after the cut [here](../../images/spojeni/glyfy_r1_rez.png); hand 2 [written](../../images/spojeni/glyfy_r2_psan.png), [cut](../../images/spojeni/glyfy_r2_rez.png); hand 3 [written](../../images/spojeni/glyfy_r3_psan.png), [cut](../../images/spojeni/glyfy_r3_rez.png); hand 5 [written](../../images/spojeni/glyfy_r5_psan.png), [cut](../../images/spojeni/glyfy_r5_rez.png).
 
-## Mezi slovy v řádku: koncovka a začátek, šev
+## Between words in a line: ending and start, the seam
 
-![Ruka 1: koncovka a začátek dalšího slova; poslední glyf a první glyf dalšího slova](../../images/spojeni/mezi_r1_psan.png)
+![Hand 1: ending and start of the next word; last glyph and first glyph of the next word](../../images/spojeni/mezi_r1_psan.png)
 
-Ruka 1. Horní tabulka (koncovka → začátek dalšího slova) je bledá. Ve švu dole svítí tři věci: po slově na `-o` začíná další na `r`, `l`, `k`, `t` (`o` → `r` 50krát, čekalo by se 4,8), po `-s` na `a` (50krát proti 8,1), a po `-r` a `-n` další slovo skoro nikdy nezačíná na `r`, `l`, `k`, `t`.
+Hand 1. The upper table (ending → start of the next word) is pale. In the seam below three things light up: after a word in `-o` the next begins with `r`, `l`, `k`, `t` (`o` → `r` 50 times, 4.8 would be expected), after `-s` with `a` (50 times against 8.1), and after `-r` and `-n` the next word almost never begins with `r`, `l`, `k`, `t`.
 
-![Ruka 2: koncovka a začátek dalšího slova; šev](../../images/spojeni/mezi_r2_psan.png)
+![Hand 2: ending and start of the next word; seam](../../images/spojeni/mezi_r2_psan.png)
 
-Ruka 2 má obě tabulky výraznější: po koncovkách na `-y` přijde `qo-` (po `-edy` 508krát, čekalo by se 248), po `-aiin`, `-ar`, `-l`, `-r` ne; ve švu `r` → `a` (244krát proti 64) a `s` → `a`. Soustava je známá (D4, D15); ruka 1 ji má slabší a s jiným těžištěm (`-o`).
+Hand 2 has both tables more pronounced: after endings in `-y` comes `qo-` (after `-edy` 508 times, 248 would be expected), after `-aiin`, `-ar`, `-l`, `-r` not; in the seam `r` → `a` (244 times against 64) and `s` → `a`. The system is known (D4, D15); hand 1 has it weaker and with a different centre of gravity (`-o`).
 
-![Ruka 5: mezi slovy v řádku](../../images/spojeni/mezi_r5_psan.png)
+![Hand 5: between words in a line](../../images/spojeni/mezi_r5_psan.png)
 
-Ruka 5: i z pár set slov je vidět `r` → `a` a `n` → `o`, `sh`, tedy šev rukou 2 a 3, ne ruky 1.
+Hand 5: even from a few hundred words `r` → `a` and `n` → `o`, `sh` are visible, i.e. the seam of hands 2 and 3, not of hand 1.
 
-**Co se změní po řezu** ([ruka 1](../../images/spojeni/mezi_r1_rez.png), [ruka 2](../../images/spojeni/mezi_r2_rez.png)): přibudou řádky pro slova končící na `e` a `ch` (odříznuté kusy jako `che` před `k…`), šev zesílí (ruka 1 z 0,149 na 0,172 bitu), obraz zůstane. Nové řádky jsou kusy jednoho slova stojící vedle sebe, ne nová vazba mezi slovy.
+**What changes after the cut** ([hand 1](../../images/spojeni/mezi_r1_rez.png), [hand 2](../../images/spojeni/mezi_r2_rez.png)): rows are added for words ending in `e` and `ch` (cut-off pieces like `che` before `k…`), the seam strengthens (hand 1 from 0.149 to 0.172 bits), the picture stays. The new rows are pieces of one word standing next to each other, not a new link between words.
 
-Ostatní: ruka 3 [psán](../../images/spojeni/mezi_r3_psan.png), [řez](../../images/spojeni/mezi_r3_rez.png); ruka 5 po řezu [zde](../../images/spojeni/mezi_r5_rez.png).
+The others: hand 3 [written](../../images/spojeni/mezi_r3_psan.png), [cut](../../images/spojeni/mezi_r3_rez.png); hand 5 after the cut [here](../../images/spojeni/mezi_r5_rez.png).
 
-## Přes konec řádku
+## Across the end of a line
 
-![Ruka 1: totéž mezi posledním slovem řádku a prvním slovem dalšího řádku](../../images/spojeni/radek_r1_psan.png)
+![Hand 1: the same between the last word of a line and the first word of the next line](../../images/spojeni/radek_r1_psan.png)
 
-Stejné tabulky, stejné pořadí os, ale poslední slovo řádku proti prvnímu slovu řádku pod ním. Bledé: šev se na konci řádku přetrhne (E1). Dvojic je sedmkrát míň než uvnitř řádku, takže řídká políčka chybějí.
+The same tables, the same order of axes, but the last word of a line against the first word of the line under it. Pale: the seam breaks at the end of a line (E1). There are seven times fewer pairs than inside a line, so sparse cells are missing.
 
-Ostatní: ruka 1 po řezu [zde](../../images/spojeni/radek_r1_rez.png); ruka 2 [psán](../../images/spojeni/radek_r2_psan.png), [řez](../../images/spojeni/radek_r2_rez.png); ruka 3 [psán](../../images/spojeni/radek_r3_psan.png), [řez](../../images/spojeni/radek_r3_rez.png); ruka 5 [psán](../../images/spojeni/radek_r5_psan.png), [řez](../../images/spojeni/radek_r5_rez.png).
+The others: hand 1 after the cut [here](../../images/spojeni/radek_r1_rez.png); hand 2 [written](../../images/spojeni/radek_r2_psan.png), [cut](../../images/spojeni/radek_r2_rez.png); hand 3 [written](../../images/spojeni/radek_r3_psan.png), [cut](../../images/spojeni/radek_r3_rez.png); hand 5 [written](../../images/spojeni/radek_r5_psan.png), [cut](../../images/spojeni/radek_r5_rez.png).
 
-## Kolo: kde ve slově stojí jeho znaky
+## The wheel: where in a word its signs stand
 
-![Ruka 1: znaky řady sedmnácti a čtvrtého prstence v pořadí kola, a kde ve slově je ruka píše](../../images/spojeni/role_r1_psan.png)
+![Hand 1: signs of the row of seventeen and of the fourth ring in the order of the wheel, and where in a word the hand writes them](../../images/spojeni/role_r1_psan.png)
 
-Místa řady sedmnácti a čtvrtého prstence v pořadí, jak stojí na kole; pod každým, jak často ho ruka 1 píše a kde ve slově. Znaky řady se dělí na dva druhy: `l`, `r`, `m`, `y` slovo končí (78 až 97 % výskytů), `o`, `k`, `t` stojí uvnitř (71 až 79 %) a `d` slovo začíná (58 %). Šedá místa jsou číslované znaky, slova a `v`, `x`, `c`, které ruka nepíše.
+The places of the row of seventeen and of the fourth ring in the order in which they stand on the wheel; under each, how often hand 1 writes it and where in a word. The signs of the row divide into two kinds: `l`, `r`, `m`, `y` end a word (78 to 97 % of occurrences), `o`, `k`, `t` stand inside (71 to 79 %) and `d` begins a word (58 %). Grey places are numbered signs, words and `v`, `x`, `c`, which the hand does not write.
 
-Ostatní ruce: [ruka 2](../../images/spojeni/role_r2_psan.png), [ruka 3](../../images/spojeni/role_r3_psan.png), [ruka 5](../../images/spojeni/role_r5_psan.png).
+The other hands: [hand 2](../../images/spojeni/role_r2_psan.png), [hand 3](../../images/spojeni/role_r3_psan.png), [hand 5](../../images/spojeni/role_r5_psan.png).
 
-## Kolo: slova po částech
+## The wheel: words by parts
 
-![Slova kola rozložená na začátek, jádro a koncovku, obarvená podle toho, jak často tu část píše ruka 1](../../images/spojeni/kolo_slova_po_castech.png)
+![Words of the wheel decomposed into start, core and ending, coloured by how often hand 1 writes that part](../../images/spojeni/kolo_slova_po_castech.png)
 
-Každé slovo kola rozložené na začátek, jádro a koncovku; tmavší modrá znamená část, kterou ruka 1 píše častěji, bílé políčko část, kterou nepíše ani jednou. Ze 65 slov kola píše ruka 1 celé slovo u 30 (tučně). U 22 slov je jádro, které v jejím textu není: sedm z devíti slov středu (všechna kromě `ocfhor` a `okear`) a patnáct slov prstenců 1 a 3 (například `rkedam`, `lkeeol`, `dkedar`, `soefchees`). Začátky a koncovky jsou u všech slov kola běžné; zvláštní je jen prostředek.
+Every word of the wheel decomposed into start, core and ending; darker blue means a part that hand 1 writes more often, a white cell a part that it does not write even once. Of the 65 words of the wheel hand 1 writes the whole word for 30 (in bold). For 22 words the core is one that is not in its text: seven of the nine words of the centre (all except `ocfhor` and `okear`) and fifteen words of rings 1 and 3 (for example `rkedam`, `lkeeol`, `dkedar`, `soefchees`). The starts and endings are common for all words of the wheel; only the middle is peculiar.
 
-## Kolo: šev v pořadí řady a čtvrtého prstence
+## The wheel: the seam in the order of the row and the fourth ring
 
-![Šev ruky 1 s osami v pořadí řady sedmnácti](../../images/spojeni/kolo_rada_sev_r1_psan.png)
+![The seam of hand 1 with axes in the order of the row of seventeen](../../images/spojeni/kolo_rada_sev_r1_psan.png)
 
-Šev ruky 1, řádky i sloupce v pořadí míst řady; za mezerou znaky, které na řadě nejsou. Kdyby další slovo začínalo znakem „o stálý počet míst dál po kole“, ležela by červená políčka na jedné šikmé čáře. Neleží: orámovaná políčka jsou nejlepší taková čára (o jedno místo dál) a nese 20,5 % přebytku. Půlka přebytku švu navíc leží mimo řadu, u znaků `q`, `ch`, `sh`, `n`, `s`, `a`.
+The seam of hand 1, rows and columns in the order of the places of the row; after the gap the signs that are not on the row. If the next word began with a sign "a fixed number of places further round the wheel", the red cells would lie on one slanted line. They do not: the framed cells are the best such line (one place further) and it carries 20.5 % of the surplus. Half of the surplus of the seam lies in addition outside the row, at the signs `q`, `ch`, `sh`, `n`, `s`, `a`.
 
-![Šev ruky 1 s osami v pořadí čtvrtého prstence](../../images/spojeni/kolo_prstenec4_sev_r1_psan.png)
+![The seam of hand 1 with axes in the order of the fourth ring](../../images/spojeni/kolo_prstenec4_sev_r1_psan.png)
 
-Totéž v pořadí čtvrtého prstence. Znak, který na prstenci stojí víckrát (`l` pětkrát, `r` třikrát), má víc stejných řádků, proto se vzor opakuje; to není nález. Nejlepší čára nese 7,7 %.
+The same in the order of the fourth ring. A sign that stands on the ring more than once (`l` five times, `r` three times) has more equal rows, so the pattern repeats; that is not a finding. The best line carries 7.7 %.
 
-![Šev ruky 2 s osami v pořadí čtvrtého prstence](../../images/spojeni/kolo_prstenec4_sev_r2_psan.png)
+![The seam of hand 2 with axes in the order of the fourth ring](../../images/spojeni/kolo_prstenec4_sev_r2_psan.png)
 
-Ruka 2 ve stejném pořadí. Kolem míst 20 až 27 (`o r a t l s d y`) je kus červené přímo u úhlopříčky: `o` → `r`, `r` → `a`, `d` → `y`. Číslo k tomu je v posledním oddílu.
+Hand 2 in the same order. Around places 20 to 27 (`o r a t l s d y`) there is a piece of red right at the diagonal: `o` → `r`, `r` → `a`, `d` → `y`. The number for it is in the last section.
 
-Ostatní obrázky v pořadí kola (jméno souboru je `kolo_<pořadí>_<tabulka>_r<ruka>_<podoba>.png`):
+The other pictures in the order of the wheel (the file name is `kolo_<order>_<table>_r<hand>_<form>.png`):
 
-- šev v pořadí řady: ruka 1 [řez](../../images/spojeni/kolo_rada_sev_r1_rez.png); ruka 2 [psán](../../images/spojeni/kolo_rada_sev_r2_psan.png), [řez](../../images/spojeni/kolo_rada_sev_r2_rez.png); ruka 3 [psán](../../images/spojeni/kolo_rada_sev_r3_psan.png), [řez](../../images/spojeni/kolo_rada_sev_r3_rez.png); ruka 5 [psán](../../images/spojeni/kolo_rada_sev_r5_psan.png), [řez](../../images/spojeni/kolo_rada_sev_r5_rez.png)
-- šev v pořadí čtvrtého prstence: ruka 1 [řez](../../images/spojeni/kolo_prstenec4_sev_r1_rez.png); ruka 2 [řez](../../images/spojeni/kolo_prstenec4_sev_r2_rez.png); ruka 3 [psán](../../images/spojeni/kolo_prstenec4_sev_r3_psan.png), [řez](../../images/spojeni/kolo_prstenec4_sev_r3_rez.png); ruka 5 [psán](../../images/spojeni/kolo_prstenec4_sev_r5_psan.png), [řez](../../images/spojeni/kolo_prstenec4_sev_r5_rez.png)
-- šev přes konec řádku: řada [1](../../images/spojeni/kolo_rada_sev_radek_r1_psan.png), [2](../../images/spojeni/kolo_rada_sev_radek_r2_psan.png), [3](../../images/spojeni/kolo_rada_sev_radek_r3_psan.png), [5](../../images/spojeni/kolo_rada_sev_radek_r5_psan.png); čtvrtý prstenec [1](../../images/spojeni/kolo_prstenec4_sev_radek_r1_psan.png), [2](../../images/spojeni/kolo_prstenec4_sev_radek_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_sev_radek_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_sev_radek_r5_psan.png)
+- seam in the order of the row: hand 1 [cut](../../images/spojeni/kolo_rada_sev_r1_rez.png); hand 2 [written](../../images/spojeni/kolo_rada_sev_r2_psan.png), [cut](../../images/spojeni/kolo_rada_sev_r2_rez.png); hand 3 [written](../../images/spojeni/kolo_rada_sev_r3_psan.png), [cut](../../images/spojeni/kolo_rada_sev_r3_rez.png); hand 5 [written](../../images/spojeni/kolo_rada_sev_r5_psan.png), [cut](../../images/spojeni/kolo_rada_sev_r5_rez.png)
+- seam in the order of the fourth ring: hand 1 [cut](../../images/spojeni/kolo_prstenec4_sev_r1_rez.png); hand 2 [cut](../../images/spojeni/kolo_prstenec4_sev_r2_rez.png); hand 3 [written](../../images/spojeni/kolo_prstenec4_sev_r3_psan.png), [cut](../../images/spojeni/kolo_prstenec4_sev_r3_rez.png); hand 5 [written](../../images/spojeni/kolo_prstenec4_sev_r5_psan.png), [cut](../../images/spojeni/kolo_prstenec4_sev_r5_rez.png)
+- seam across the end of a line: row [1](../../images/spojeni/kolo_rada_sev_radek_r1_psan.png), [2](../../images/spojeni/kolo_rada_sev_radek_r2_psan.png), [3](../../images/spojeni/kolo_rada_sev_radek_r3_psan.png), [5](../../images/spojeni/kolo_rada_sev_radek_r5_psan.png); fourth ring [1](../../images/spojeni/kolo_prstenec4_sev_radek_r1_psan.png), [2](../../images/spojeni/kolo_prstenec4_sev_radek_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_sev_radek_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_sev_radek_r5_psan.png)
 
-## Kolo: glyf za glyfem a kraje slova v pořadí kola
+## The wheel: glyph after glyph and the edges of a word in the order of the wheel
 
-![Sousední glyfy uvnitř slova, ruka 1, v pořadí řady sedmnácti](../../images/spojeni/kolo_rada_uvnitr_r1_psan.png)
+![Neighbouring glyphs inside a word, hand 1, in the order of the row of seventeen](../../images/spojeni/kolo_rada_uvnitr_r1_psan.png)
 
-Co stojí hned za čím uvnitř slova, v pořadí řady. Většina dvojic znaků řady se uvnitř slova nepíše vůbec (modrá); červená jsou `o` před `l`, `d`, `r`, `k`, `t`.
+What stands right after what inside a word, in the order of the row. Most pairs of signs of the row are not written inside a word at all (blue); red are `o` before `l`, `d`, `r`, `k`, `t`.
 
-![Sousední glyfy uvnitř slova, ruka 1, v pořadí čtvrtého prstence](../../images/spojeni/kolo_prstenec4_uvnitr_r1_psan.png)
+![Neighbouring glyphs inside a word, hand 1, in the order of the fourth ring](../../images/spojeni/kolo_prstenec4_uvnitr_r1_psan.png)
 
-Totéž v pořadí čtvrtého prstence, kde přibudou `a` a `s`.
+The same in the order of the fourth ring, where `a` and `s` are added.
 
-![První a poslední glyf téhož slova, ruka 1, v pořadí řady sedmnácti](../../images/spojeni/kolo_rada_kraje_r1_psan.png)
+![First and last glyph of the same word, hand 1, in the order of the row of seventeen](../../images/spojeni/kolo_rada_kraje_r1_psan.png)
 
-První glyf slova proti poslednímu glyfu téhož slova v pořadí řady. Tabulka je řídká, protože znaky řady jsou buď znaky začátku, nebo konce, málokdy obojí.
+The first glyph of a word against the last glyph of the same word in the order of the row. The table is sparse, because the signs of the row are either signs of the start or of the end, rarely both.
 
-Ostatní: sousední glyfy v pořadí řady [2](../../images/spojeni/kolo_rada_uvnitr_r2_psan.png), [3](../../images/spojeni/kolo_rada_uvnitr_r3_psan.png), [5](../../images/spojeni/kolo_rada_uvnitr_r5_psan.png), v pořadí čtvrtého prstence [2](../../images/spojeni/kolo_prstenec4_uvnitr_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_uvnitr_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_uvnitr_r5_psan.png); kraje slova v pořadí řady [2](../../images/spojeni/kolo_rada_kraje_r2_psan.png), [3](../../images/spojeni/kolo_rada_kraje_r3_psan.png), [5](../../images/spojeni/kolo_rada_kraje_r5_psan.png), v pořadí čtvrtého prstence [1](../../images/spojeni/kolo_prstenec4_kraje_r1_psan.png), [2](../../images/spojeni/kolo_prstenec4_kraje_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_kraje_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_kraje_r5_psan.png).
+The others: neighbouring glyphs in the order of the row [2](../../images/spojeni/kolo_rada_uvnitr_r2_psan.png), [3](../../images/spojeni/kolo_rada_uvnitr_r3_psan.png), [5](../../images/spojeni/kolo_rada_uvnitr_r5_psan.png), in the order of the fourth ring [2](../../images/spojeni/kolo_prstenec4_uvnitr_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_uvnitr_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_uvnitr_r5_psan.png); edges of a word in the order of the row [2](../../images/spojeni/kolo_rada_kraje_r2_psan.png), [3](../../images/spojeni/kolo_rada_kraje_r3_psan.png), [5](../../images/spojeni/kolo_rada_kraje_r5_psan.png), in the order of the fourth ring [1](../../images/spojeni/kolo_prstenec4_kraje_r1_psan.png), [2](../../images/spojeni/kolo_prstenec4_kraje_r2_psan.png), [3](../../images/spojeni/kolo_prstenec4_kraje_r3_psan.png), [5](../../images/spojeni/kolo_prstenec4_kraje_r5_psan.png).
 
-## Dvojice značek z prstenců 1 a 3
+## Pairs of marks from rings 1 and 3
 
-![Ruka 1: kde v textu leží dvojice značek o d, l o, s y, l g, f o, a r, v r, o k, l y, y f a trojice d o l](../../images/spojeni/dvojice_r1_psan.png)
+![Hand 1: where in the text the pairs of marks o d, l o, s y, l g, f o, a r, v r, o k, l y, y f and the triple d o l lie](../../images/spojeni/dvojice_r1_psan.png)
 
-Každá dvojice značek na čtyřech místech textu ruky 1 (šev, uvnitř slova hned za sebou, kraje téhož slova, šev přes konec řádku), jak stojí na kole a obráceně; v políčku kolikrát je viděna a kolikrát se čeká. Skoro všechny dvojice jsou silné **uvnitř slova**: `od` 712krát proti 231, `ol` (značky `l o` obráceně a `o l` z trojice) 1 586krát proti 460, `ar` 400krát proti 146, `ok` 1 080krát proti 349. Na švu vyčnívají dvě: `o` → `l` (39krát proti 4,1; druhé nejsilnější políčko švu ze 121) a `o` → `k` (70krát proti 23,8; páté). `s y` a `l y` nevyčnívají nikde; `l g`, `f o`, `v r`, `y f` mají v textu tak málo výskytů, že o nich obrázek neříká nic. Pořadí každého políčka mezi ostatními je ve výpisu; jak se dvojice chovají podrobně, měří jiný skript (`scripts/archive/analysis/mark_pairs_in_text.py`).
+Every pair of marks at four places of the text of hand 1 (seam, inside a word right after each other, edges of the same word, seam across the end of a line), as they stand on the wheel and reversed; in a cell how many times it is seen and how many times expected. Almost all pairs are strong **inside a word**: `od` 712 times against 231, `ol` (marks `l o` reversed and `o l` from the triple) 1,586 times against 460, `ar` 400 times against 146, `ok` 1,080 times against 349. At the seam two stand out: `o` → `l` (39 times against 4.1; the second strongest cell of the seam of 121) and `o` → `k` (70 times against 23.8; the fifth). `s y` and `l y` stand out nowhere; `l g`, `f o`, `v r`, `y f` have so few occurrences in the text that the picture says nothing about them. The rank of each cell among the others is in the printout; how the pairs behave in detail is measured by another script (`scripts/archive/analysis/mark_pairs_in_text.py`).
 
-Ostatní ruce: [ruka 2](../../images/spojeni/dvojice_r2_psan.png), [ruka 3](../../images/spojeni/dvojice_r3_psan.png), [ruka 5](../../images/spojeni/dvojice_r5_psan.png).
+The other hands: [hand 2](../../images/spojeni/dvojice_r2_psan.png), [hand 3](../../images/spojeni/dvojice_r3_psan.png), [hand 5](../../images/spojeni/dvojice_r5_psan.png).
 
-## Co je vidět proti kolu a co ne
+## What is visible against the wheel and what is not
 
-**Úhlopříčka není.** Číslo: z přebytku švu mezi znaky řady (váha dvojic, které stojí častěji, než se čeká) leží u ruky 1 na nejlepší posunuté úhlopříčce 20,5 %. Když se tytéž znaky rozdají po řadě náhodně, vyjde průměrně 21,7 % a tolik nebo víc v 54,6 % rozdání. V pořadí čtvrtého prstence 7,7 % proti 8,6 % (tolik nebo víc v 64,8 %). U žádné ruky, tabulky ani podoby textu není nejlepší úhlopříčka vzácnější než 11,8 % rozdání (64 čísel).
+**The diagonal is not there.** The number: of the surplus of the seam between signs of the row (the weight of pairs that stand more often than expected) lies for hand 1 on the best shifted diagonal 20.5 %. When the same signs are dealt randomly along the row, the average is 21.7 % and that much or more in 54.6 % of dealings. In the order of the fourth ring 7.7 % against 8.6 % (that much or more in 64.8 %). For no hand, table or form of the text is the best diagonal rarer than 11.8 % of dealings (64 numbers).
 
-**Co to číslo unese.** Pravidlo „další slovo začíná znakem o čtyři místa dál“, zapsané do švu ruky 1, číslo u řady pojmenuje už od dvacetiny dvojic, ale od náhodného pořadí odliší až od pětiny (4,4 % rozdání). U čtvrtého prstence ho pojmenuje od desetiny, ale od náhodného pořadí neodliší ani při polovině dvojic (9,5 až 14 %), protože znaky tam stojí na víc místech a každé políčko leží na mnoha úhlopříčkách. Je to tedy slabé: silné pravidlo po řadě by bylo vidět, slabé nebo po čtvrtém prstenci ne. Prohledání pravidel a pootočení dělá `scripts/archive/wheel_rotation_search.py`; tohle je jen doprovod k obrázkům.
+**What the number can bear.** The rule "the next word begins with the sign four places further", written into the seam of hand 1, the number for the row names already from a twentieth of pairs, but distinguishes from a random order only from a fifth (4.4 % of dealings). For the fourth ring it names it from a tenth, but does not distinguish from a random order even at half of the pairs (9.5 to 14 %), because the signs stand at more places and every cell lies on many diagonals. So it is weak: a strong rule along the row would be seen, a weak one or one along the fourth ring not. The search of rules and turns is done by `scripts/archive/wheel_rotation_search.py`; this is only a companion to the pictures.
 
-**Šev z velké části na řadě vůbec neleží.** Mezi znaky řady je u ruky 1 jen 46 % přebytku švu, u rukou 2 a 3 jen 22 a 28 %. Nejsilnější dvojice švu (`y` → `q`, `n` → `ch`, `s` → `a`, `r` → `a`) mají aspoň jeden znak, který na řadě není. To sedí s tím, že řada nemá `q`, `ch`, `sh`, `n`.
+**The seam largely does not lie on the row at all.** Between signs of the row there is for hand 1 only 46 % of the surplus of the seam, for hands 2 and 3 only 22 and 28 %. The strongest pairs of the seam (`y` → `q`, `n` → `ch`, `s` → `a`, `r` → `a`) have at least one sign that is not on the row. That fits with the row not having `q`, `ch`, `sh`, `n`.
 
-**Co za pozornost stojí:** v pořadí čtvrtého prstence leží u rukou 2, 3 a 5 těsně u úhlopříčky (nejvýš o jedno místo) asi dvakrát víc přebytku švu než při náhodném pořadí: 14,7 % proti 7,2 % u ruky 2 (tolik nebo víc ve 3,5 % rozdání), u ruky 3 a 5 podobně (5,1 % a 2,4 %). Totéž u sousedních glyfů uvnitř slova (ruka 2 a 3: 3,1 % a 2,8 %). Nesou to dvojice `r` → `a`, `d` → `y`, `a` → `r`, `o` → `l`: úsek `o r a t l s d y` čtvrtého prstence má vedle sebe znaky, které stojí vedle sebe i v textu. U ruky 1, která kolo psala, to není (45 % a 32 %). Meze: je to deset čísel pod 5 % z 64 (devět z nich tenhle pás u čtvrtého prstence), nejsou nezávislá (táž ruka ve dvou podobách), nesou to tři čtyři políčka a pro pás jsem kontrolu se zasazeným pravidlem nedělala. Čtu to jako „sousedé na čtvrtém prstenci jsou zčásti sousedé v písmu“, podobně jako I38 u značek prstenců 1 a 3, ne jako pravidlo posunu.
+**What deserves attention:** in the order of the fourth ring lies for hands 2, 3 and 5 close to the diagonal (at most one place away) about twice as much of the surplus of the seam as in a random order: 14.7 % against 7.2 % for hand 2 (that much or more in 3.5 % of dealings), for hands 3 and 5 similarly (5.1 % and 2.4 %). The same for neighbouring glyphs inside a word (hands 2 and 3: 3.1 % and 2.8 %). It is carried by the pairs `r` → `a`, `d` → `y`, `a` → `r`, `o` → `l`: the stretch `o r a t l s d y` of the fourth ring has next to each other signs that stand next to each other in the text too. For hand 1, which wrote the wheel, it is not there (45 % and 32 %). Limits: it is ten numbers under 5 % of 64 (nine of them this band at the fourth ring), they are not independent (the same hand in two forms), it is carried by three or four cells and for the band I did not do a check with a planted rule. I read it as "neighbours on the fourth ring are partly neighbours in the writing", similarly to I38 for the marks of rings 1 and 3, not as a rule of a shift.
 
-**Dvojice značek vypadají jako kusy běžného písma.** `od`, `ol`, `ar`, `ok` jsou dvojice, které ruka 1 píše uvnitř slov asi třikrát častěji, než dá součin četností, a `o` → `l` a `o` → `k` patří k nejsilnějším políčkům jejího švu.
+**Pairs of marks look like pieces of ordinary writing.** `od`, `ol`, `ar`, `ok` are pairs that hand 1 writes inside words about three times more often than the product of frequencies gives, and `o` → `l` and `o` → `k` belong to the strongest cells of its seam.
 
-**Co vidět není:** žádný pás ani posunutá čára v pořadí řady; nic přes konec řádku; nic, co by odlišilo ruku 1 jako písaře kola (její šev je naopak nejslabší a pás u čtvrtého prstence nemá).
+**What is not visible:** no band or shifted line in the order of the row; nothing across the end of a line; nothing that would distinguish hand 1 as the scribe of the wheel (its seam is on the contrary the weakest and it does not have the band at the fourth ring).

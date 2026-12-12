@@ -1,94 +1,94 @@
-# Slova jako indexy do stromového slovníku
+# Words as indices into a tree dictionary
 
-Hypotéza od kralyka (2. 10. 2026) a co na ni říkají měření. Skript: `scripts/archive/analysis/tree_index.py`.
+A hypothesis by kralyk (2 Oct 2026) and what the measurements say about it. Script: `scripts/archive/analysis/tree_index.py`.
 
-## Hypotéza
+## Hypothesis
 
-Slovo není slovo, ale adresa ve slovníku. Slovník je strom: nejdřív se vybere předpona, pak jádro, pak koncovka, a cesta stromem dává jak tvar slova, tak jeho index.
+A word is not a word but an address in a dictionary. The dictionary is a tree: first a prefix is selected, then a core, then an ending, and the path through the tree gives both the shape of the word and its index.
 
-![strom: předpona, jádro, koncovka, slovo, index](../../images/strom_slovnik.png)
+![tree: prefix, core, ending, word, index](../../images/strom_slovnik.png)
 
-`qokal` je tedy cesta `qo` → `k` → `al`, index 0.0.3. K tomu dva doplňky:
+So `qokal` is the path `qo` → `k` → `al`, index 0.0.3. Plus two additions:
 
-1. Strom je do jisté míry **redundantní**: k jednomu heslu slovníku vede víc cest.
-2. Platí pravidlo typu **„cestu, kterou jsi na řádku už použil, nesmíš použít znovu, vezmi další volnou“**. To by vyrobilo jevy, které se v textu mění podél řádku. Zbytek řádkových zvláštností (značky na začátku a konci řádku, zdobené první řádky odstavců) jsou písařské kudrlinky.
+1. The tree is to some degree **redundant**: more than one path leads to one entry of the dictionary.
+2. A rule of the type **"a path that you have already used on the line you must not use again, take the next free one"** applies. That would produce phenomena that change along the line. The rest of the peculiarities of lines (marks at the start and end of a line, decorated first lines of paragraphs) are scribal flourishes.
 
-Co by to vysvětlovalo: na úrovni slov se text chová jako slova, protože to nakonec slova jsou; na úrovni znaků se chová jako zápis po slabikách (podobnost s čínštinou v pinyinu), protože každý znak je krok ve stromu.
+What it would explain: at the level of words the text behaves like words, because in the end they are words; at the level of signs it behaves like writing by syllables (a similarity to Chinese in pinyin), because every sign is a step in the tree.
 
-## Co z ní plyne a dá se změřit
+## What follows from it and can be measured
 
-Čtyři předpovědi. U každé je vedle rukopisu kontrola: text rukopisu, ve kterém jsem předpony rozdala znovu přesně podle kralykova pravidla (první výskyt hesla na řádku dostane `qo-`, druhý `o-`, třetí nic). Tak je vidět, co by míra ukázala, kdyby pravidlo platilo. Měřeno zvlášť pro [tři hlavní písaře](../../PISARI.md) (asi 10 až 12 tisíc slov každý).
+Four predictions. For each there is next to the manuscript a check: the text of the manuscript in which I redealt the prefixes exactly by kralyk's rule (the first occurrence of an entry on a line gets `qo-`, the second `o-`, the third nothing). That shows what the measure would show if the rule held. Measured separately for the [three main scribes](../../PISARI.md) (about 10 to 12 thousand words each).
 
-### 1. Stejný tvar by se na řádku neměl opakovat
+### 1. The same form should not repeat on a line
 
-Když už použitou cestu nesmím použít znovu, stejné slovo se na jednom řádku objeví nejvýš jednou, nebo aspoň míň často, než dá náhoda.
+When an already used path may not be used again, the same word appears on one line at most once, or at least less often than chance gives.
 
-| stejný tvar podruhé na řádku, na 1000 slov | ruka 1 | ruka 2 | ruka 3 |
+| the same form a second time on a line, per 1000 words | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| rukopis | 35,9 | 46,2 | 30,5 |
-| slova zamíchaná uvnitř stránky (náhoda) | 29,2 ± 1,3 | 36,5 ± 1,6 | 22,8 ± 1,2 |
-| kontrola: cesty rozdané podle pravidla | 31,1 | 31,9 | 18,8 |
+| manuscript | 35.9 | 46.2 | 30.5 |
+| words shuffled inside a page (chance) | 29.2 ± 1.3 | 36.5 ± 1.6 | 22.8 ± 1.2 |
+| check: paths dealt by the rule | 31.1 | 31.9 | 18.8 |
 
-Rukopis má opakování **víc** než náhoda, u všech tří písařů, o pět až šest směrodatných odchylek. Pravidlo by dalo míň. Řádky jako `qokal qokal cheety qokaiin qokar qokain chedy qokam` (f80r.13) jsou v textu běžné.
+The manuscript has repetition **more** than chance, for all three scribes, by five to six standard deviations. The rule would give less. Lines like `qokal qokal cheety qokaiin qokar qokain chedy qokam` (f80r.13) are common in the text.
 
-### 2. Totéž heslo dvakrát na řádku by mělo jít dvěma různými cestami
+### 2. The same entry twice on a line should go by two different paths
 
-Heslo beru jako jádro + koncovku (podle obrázku jsou předpona a volba `k`/`t` ta redundantní část). Když stejné heslo stojí na řádku dvakrát, mají obě slova stejnou předponu?
+I take the entry as core + ending (by the picture the prefix and the choice of `k`/`t` are the redundant part). When the same entry stands twice on a line, do both words have the same prefix?
 
-| totéž heslo dvakrát | ruka 1 | ruka 2 | ruka 3 |
+| the same entry twice | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| na jednom řádku: stejná předpona | 66 % (112 dvojic) | 62 % (430) | 51 % (470) |
-| na různých řádcích stránky: stejná předpona | 55 % | 62 % | 52 % |
-| kontrola podle pravidla, na jednom řádku | 0 % | 3 % | 4 % |
-| na jednom řádku: stejný vysoký znak (`k` nebo `t`) | 68 % | 63 % | 64 % |
-| na různých řádcích: stejný vysoký znak | 68 % | 63 % | 60 % |
+| on one line: the same prefix | 66 % (112 pairs) | 62 % (430) | 51 % (470) |
+| on different lines of a page: the same prefix | 55 % | 62 % | 52 % |
+| check by the rule, on one line | 0 % | 3 % | 4 % |
+| on one line: the same gallows (`k` or `t`) | 68 % | 63 % | 64 % |
+| on different lines: the same gallows | 68 % | 63 % | 60 % |
 
-Na řádku se cesty **nevyhýbají**. Stejná předpona i stejný vysoký znak vycházejí na jednom řádku stejně často jako na různých řádcích; u ruky 1 dokonce častěji. Pravidlo by dalo skoro nulu.
+On a line the paths **do not avoid each other**. The same prefix and the same gallows come out on one line as often as on different lines; for hand 1 even more often. The rule would give almost zero.
 
-### 3. Volba cesty by měla záviset na tom, co už na řádku bylo
+### 3. The choice of a path should depend on what has already been on the line
 
-Zkusila jsem hádat předponu slova (`qo-`, `o-`, nic) na polovině stránek podle toho, co jsem se naučila na druhé polovině.
+I tried to guess the prefix of a word (`qo-`, `o-`, nothing) on half of the pages according to what I had learned on the other half.
 
-| úspěšnost hádání předpony | ruka 1 | ruka 2 | ruka 3 |
+| success of guessing the prefix | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| vždy nejčastější předpona | 59,7 % | 57,6 % | 51,0 % |
-| podle posledního znaku předchozího slova | 58,7 % | 69,7 % | 69,0 % |
-| podle toho a navíc předpon použitých dřív na řádku | 63,0 % | 69,3 % | 68,9 % |
+| always the most frequent prefix | 59.7 % | 57.6 % | 51.0 % |
+| by the last sign of the previous word | 58.7 % | 69.7 % | 69.0 % |
+| by that and in addition by prefixes used earlier on the line | 63.0 % | 69.3 % | 68.9 % |
 
-U rukou 2 a 3 rozhoduje **poslední znak slova těsně před** (po `-y` přijde `qo-`, po `-n` přijde `o-`). Co bylo na řádku dřív, nepřidá nic. U ruky 1, která tuhle vazbu skoro nemá, historie řádku pomůže o tři body, a to směrem k opakování (kdo psal `qo-`, píše ho dál), ne k vyhýbání.
+For hands 2 and 3 it is decided by **the last sign of the word right before** (after `-y` comes `qo-`, after `-n` comes `o-`). What was earlier on the line adds nothing. For hand 1, which has this link hardly at all, the history of the line helps by three points, and toward repetition (whoever wrote `qo-` goes on writing it), not toward avoiding.
 
-Tohle je asi nejdůležitější bod: předpona není patro slovníku. Je to tvar, který slovo dostane [podle svého souseda](../../VLASTNOSTI.md#sev-mezi-slovy), jako když se v češtině píše „v“ nebo „ve“ podle dalšího slova.
+This is probably the most important point: a prefix is not a floor of a dictionary. It is a shape that a word gets [according to its neighbour](../../VLASTNOSTI.md#seam-between-words), as in Czech one writes "v" or "ve" according to the next word.
 
-### 4. Index zachová pořadí toho, co indexuje
+### 4. The index preserves the order of what it indexes
 
-Když je každé slovo index hesla ve slovníku a hesla jdou za sebou jako řeč, zůstane v řadě indexů to, co je v každém jazyce: [znalost předchozího slova pomáhá uhodnout další](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova). Ve všech 503 srovnávacích textech je ten zisk aspoň 0,02 bitu, typicky 0,25.
+When every word is an index of an entry in a dictionary and the entries go one after another like speech, what is in every language stays in the row of indices: [knowing the previous word helps to guess the next](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova). In all 503 comparison texts that gain is at least 0.02 bits, typically 0.25.
 
-| zisk z předchozího slova (bity) | ruka 1 | ruka 2 | ruka 3 |
+| gain from the previous word (bits) | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| celá slova | 0,003 | 0,001 | 0,002 |
-| hesla (jádro + koncovka, `k` a `t` sloučené) | 0,003 | 0,000 | 0,003 |
+| whole words | 0.003 | 0.001 | 0.002 |
+| entries (core + ending, `k` and `t` merged) | 0.003 | 0.000 | 0.003 |
 
-Ani po odstranění redundantních částí cesty na sebe hesla nenavazují.
+Even after removing the redundant parts of the path the entries do not follow each other.
 
-Poznámka ke kontrole: rozdání předpon „podle pravidla“ je jen jedna z možných podob pravidla a změní 15 až 28 % slov, takže u ruky 1 v první tabulce nevychází pod náhodou. [Recenze](../archiv/EXPERIMENTY_do_2026-10-29.md#pata-recenze-hesla-ve-zkratce-strom-zodiak-nazvy) proto přidala přímější srovnání: stejný tvar ve vzdálenosti dvou slov uvnitř řádku proti přes zlom řádku. Uvnitř řádku je opakování víc, ne míň (ruka 1: 11,3 proti 6,4 na tisíc dvojic, ruka 2: 14,7 proti 8,2, ruka 3: 9,1 proti 1,7). I mírnější podoba pravidla („další volná cesta = jiná koncovka téhož jádra“) nesedí: stejná koncovka u stejného jádra je uvnitř řádku častější než přes zlom.
+A note on the check: dealing prefixes "by the rule" is only one of the possible forms of the rule and changes 15 to 28 % of words, so for hand 1 in the first table it does not come out below chance. The [review](../archiv/EXPERIMENTY_do_2026-10-29.md#pata-recenze-hesla-ve-zkratce-strom-zodiak-nazvy) therefore added a more direct comparison: the same form at a distance of two words inside a line against across a line break. Inside a line there is more repetition, not less (hand 1: 11.3 against 6.4 per thousand pairs, hand 2: 14.7 against 8.2, hand 3: 9.1 against 1.7). Even a milder form of the rule ("the next free path = another ending of the same core") does not fit: the same ending at the same core is more frequent inside a line than across a break.
 
-## Co z hypotézy padá a co zůstává
+## What falls from the hypothesis and what stays
 
-**Padá pravidlo o řádku.** Tvary se na řádku neopakují míň, ale víc; cesty se nevyhýbají; a volbu předpony řídí sousední slovo, ne historie řádku.
+**The rule about the line falls.** Forms do not repeat less on a line, but more; paths do not avoid each other; and the choice of a prefix is governed by the neighbouring word, not by the history of the line.
 
-**Padá index do slovníku jazyka psaného v pořadí řeči.** Hesla na sebe nenavazují vůbec. To je stejná potíž, na které padá každý zápis „slovo jazyka → slovo rukopisu“.
+**The index into a dictionary of a language written in the order of speech falls.** Entries do not follow each other at all. That is the same trouble on which every write-up "word of a language → word of the manuscript" falls.
 
-**Zůstává stavba.** Že slovo je cesta přes tři přihrádky, je přesný popis toho, jak slova vypadají: 7 začátků, pár desítek jader, 16 koncovek, a tabulka je skoro plná. Podobnost se zápisem po slabikách z toho opravdu plyne. Jen první patro (předpona) a volba `k`/`t` nenesou nic ze slovníku, takže „index“ má ve skutečnosti dvě patra: jádro a koncovku.
+**The construction stays.** That a word is a path through three compartments is an exact description of how words look: 7 starts, a few tens of cores, 16 endings, and the table is almost full. A similarity to writing by syllables really follows from it. Only the first floor (the prefix) and the choice of `k`/`t` carry nothing from the dictionary, so the "index" has in reality two floors: core and ending.
 
-**Zůstává možnost, že se indexuje něco, co nemá pořadí řeči.** Když písař zapisuje jen hesla a běžná slova vynechává, návaznost zmizí sama (zkoušeli jsme to se zkratkou místo indexu: `EXPERIMENTY.md`, [„Hesla ve zkratce bez míchání“](../archiv/EXPERIMENTY_do_2026-10-29.md#hesla-ve-zkratce-bez-michani-staci-vynechavat-bezna-slova)). Pozdější recenze ale ukázala, že u zkratky návaznost nemizí, jen ji míra na celých slovech přestane vidět; na samotných jádrech vidět je a rukopis ji tam nemá (0,003 bitu). Index do slovníku nad hesly v pořadí, jak jdou, by na tom dopadl stejně.
+**The possibility stays that something is indexed that does not have the order of speech.** When the scribe writes only entries and omits common words, the linkage disappears by itself (we tried this with an abbreviation instead of an index: `EXPERIMENTY.md`, ["Entries in abbreviation without shuffling"](../archiv/EXPERIMENTY_do_2026-10-29.md#hesla-ve-zkratce-bez-michani-staci-vynechavat-bezna-slova)). A later review however showed that for the abbreviation the linkage does not disappear, the measure on whole words just stops seeing it; on the cores themselves it is visible and the manuscript does not have it there (0.003 bits). An index into a dictionary over entries in the order in which they go would end the same.
 
-**Popisky strom nepodpírají.** Vypadalo to, že [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) u jedné kresby jsou obměny jednoho jádra (`okaly okary okar okan okolo` u pěti postav v jedné kádi), tedy sourozenci v jedné větvi. [Spočítáno přes všechny kresby](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) to neplatí: popisky jedné skupiny sdílejí jádro stejně často jako náhodně vybrané popisky oddílu (7,0 % proti 7,1 % v lázních). Jen sousedé v prstenci zodiaku mají stejné jádro dvakrát častěji než náhodou (`scripts/archive/analysis/todo_labels.py`).
+**Labels do not support the tree.** It looked as if the [labels](../../VLASTNOSTI.md#labels-and-pictures) at one drawing are variations of one core (`okaly okary okar okan okolo` at five figures in one tub), i.e. siblings in one branch. [Counted over all drawings](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) it does not hold: labels of one group share a core as often as randomly selected labels of a section (7.0 % against 7.1 % in the baths). Only neighbours in the ring of the zodiac have the same core twice as often as by chance (`scripts/archive/analysis/todo_labels.py`).
 
-**A jedna věc do stromu nezapadá.** Na [jednom archu pergamenu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) jsou oblíbené určité koncovky napříč všemi jádry (na jednom archu všechno na `-edy`, na jiném na `-ol`). Kdyby koncovka byla poslední patro indexu, znamenalo by to, že na daném archu se ze všech větví slovníku berou položky se stejným pořadovým číslem. To dává smysl jen tehdy, když koncovka není položka, ale něco jako druhá souřadnice (tabulka místo stromu, řádek × sloupec) a arch má svůj oblíbený sloupec.
+**And one thing does not fit the tree.** On [one sheet of parchment](../../VLASTNOSTI.md#page-sheet-forms-a-and-b) certain endings are favoured across all cores (on one sheet everything in `-edy`, on another in `-ol`). If the ending were the last floor of the index, it would mean that on a given sheet items with the same ordinal number are taken from all branches of the dictionary. That makes sense only if the ending is not an item but something like a second coordinate (a table instead of a tree, row × column) and the sheet has its favourite column.
 
-## Kde to je v projektu
+## Where it is in the project
 
-- Podobnou myšlenku („kód ze souřadnic“, „kódová kniha s tabulkami po arších“) rozebírá `HYPOTEZY.md`, oddíl „Mnoho tabulek, které se střídají po arších“.
-- Proč zápis v pořadí řeči nejde: `VLASTNOSTI.md`, oddíl [„Pořadí slov“](../../VLASTNOSTI.md#poradi-slov), a `docs/pozorovani/poradi_slov.md`.
-- Jak se začátek slova řídí sousedem: `docs/pozorovani/hranice_slov.md`.
-- Čísla jsou ve `docs/FAKTA.md`, oddíl L.
+- A similar idea ("a code from coordinates", "a codebook with tables by sheets") is discussed by `HYPOTEZY.md`, the section "Many tables that alternate by sheets".
+- Why writing in the order of speech does not work: `VLASTNOSTI.md`, the section ["Word order"](../../VLASTNOSTI.md#poradi-slov), and `docs/pozorovani/poradi_slov.md`.
+- How the start of a word is governed by its neighbour: `docs/pozorovani/hranice_slov.md`.
+- The numbers are in `docs/FAKTA.md`, section L.

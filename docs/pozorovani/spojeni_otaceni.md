@@ -1,219 +1,219 @@
-# Je šev pootočení prstenců kola proti sobě?
+# Is the seam a turn of the rings of the wheel against each other?
 
-Poznámky k noční větvi z 8. 10. 2026. Hledání, ne vyvracení: zadání RemoteFox bylo najít, jak by kolo na f57v dělalo vazbu mezi koncem slova a začátkem dalšího. Čísla jsou opsaná z výpisů `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` a `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt`; kde stojí dvě čísla s lomítkem, je první z prvního výpisu a druhé z druhého (dvě nuly, viz níž). Bez recenze.
+Notes on the night branch of 8 Oct 2026. A search, not a refutation: RemoteFox's task was to find how the wheel on f57v would make a link between the end of a word and the start of the next. The numbers are copied from the printouts `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` and `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt`; where two numbers stand with a slash, the first is from the first printout and the second from the second (two nulls, see below). No review.
 
-> ?? **RemoteFox:** „koukej, co se stane, když najdeš ty písmena v tom kole někde, ať už libovolné z nich, a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova, protože ten víme ze statistik, že s tím nějak souvisí.“
+> ?? **RemoteFox:** "look what happens when you find those letters in that wheel somewhere, whichever of them, and observe what happens when you rotate it so that various things line up, I dunno the current sign and the last one of the previous word, because we know from the statistics that it's somehow connected."
 
-## Výsledek
+## Result
 
-**Šev sám (poslední znak slova → první znak dalšího) nevychází na skutečném kole líp než na kole se znaky rozdanými znovu, ani jako krok po prstenci, ani jako dva prstence proti sobě; krok po řadě by hledání vidělo, kdyby řídil aspoň 7 až 13 % slov. Celé hledání (35 řádků tabulky, 1 050 políček) nedalo vzácných políček víc, než dává náhoda. Zbyly dvě stopy a jedna drobnost, žádná z nich po započtení hledání pevná.**
+**The seam itself (last sign of a word → first sign of the next) does not come out better on the real wheel than on a wheel with signs redealt, neither as a step along a ring nor as two rings against each other; a step along the row would be seen by the search if it drove at least 7 to 13 % of words. The whole search (35 table rows, 1,050 cells) gave no more rare cells than chance gives. Two cracks and one trifle remain, none of them firm after counting the search.**
 
-1. **Začátek slova čtený z řady přes rozdíl míst posledních znaků dvou předchozích slov.** Jediný řádek tabulky, který vyčnívá: průměr přes 30 textů mají stejný nebo menší 2 / 3 zamíchaná kola z 2 000 (0,10 / 0,15 %), po vynásobení 35 řádky 3,5 / 5,3 %. Proti čtení „jedna pomůcka“ mluví, že stálý posun vychází v každé ruce jiný, a že bez krátkého textu ruky 5 zbude 1,55 / 1,85 % (krát 35 řádků přes 50 %).
-2. **Čtvrtý prstenec čtený ob jedno místo říká šev ruky 1**, tedy ruky, která kolo psala: po `y` → `k` nebo `t`, po `l` → `d`, po `r` → `a`, po `o` → `l`, po `s` → `o`. 908 zásahů proti 583 čekaným na 7 396 švech; totéž pravidlo vyhrává ve všech šesti podobách textu ruky 1. Zamíchaná kola jsou stejně dobrá v 1,65 / 2,40 % (průměr šesti podob). Vybráno po prohlédnutí z pěti skupin rukou a 35 řádků, takže samo o sobě nic nenese; u rukou 2 a 3 nevyčnívá (69 %).
-3. **„Nastav kolo tak, aby dva znaky vedle slova stály proti sobě“ na f66r:** když se řada natočí tak, aby jeden ze dvou znaků vedle slova sloupce stál proti druhému ve čtvrtém prstenci, stojí proti položce slova znak, kterým slovo začíná nebo končí, u 7 slov ze 14 (při novém rozdání skupin znaků 4,2; stejně nebo víc v 3,6 / 2,5 %). Jedna ze tří zkoušek toho oddílu a zhruba šedesáti na obou listech.
+1. **The start of a word read from the row through the difference of the places of the last signs of the two previous words.** The only table row that stands out: the average over 30 texts is matched or beaten by 2 / 3 shuffled wheels of 2,000 (0.10 / 0.15 %), after multiplying by 35 rows 3.5 / 5.3 %. Against the reading "one aid" speaks that the fixed shift comes out different in every hand, and that without the short text of hand 5 there remains 1.55 / 1.85 % (times 35 rows over 50 %).
+2. **The fourth ring read every other place says the seam of hand 1**, i.e. of the hand that wrote the wheel: after `y` → `k` or `t`, after `l` → `d`, after `r` → `a`, after `o` → `l`, after `s` → `o`. 908 hits against 583 expected on 7,396 seams; the same rule wins in all six forms of the text of hand 1. Shuffled wheels are equally good in 1.65 / 2.40 % (average of six forms). Chosen after looking from five groups of hands and 35 rows, so by itself it carries nothing; for hands 2 and 3 it does not stand out (69 %).
+3. **"Set the wheel so that two signs next to a word stand against each other" on f66r:** when the row is turned so that one of two signs next to a word of the column stands against the other in the fourth ring, then against the item of the word stands the sign with which the word begins or ends, for 7 words of 14 (at a new dealing of groups of signs 4.2; equal or more in 3.6 / 2.5 %). One of three tries of that section and about sixty on both folios.
 
-## Co se zkoušelo
+## What was tried
 
-Kolo je vzaté tak, jak ho čte RemoteFox (`scripts/f57v_reading.py`), se skutečnými úhly ze skenu (`data/f57v_prstence.tsv`). Každý znak a slovo prstence má střed a buňku (půl mezery k sousedům); „co stojí proti čemu“ je buňka druhého prstence, do které padne střed znaku, při libovolném pootočení.
+The wheel is taken as RemoteFox reads it (`scripts/f57v_reading.py`), with the real angles from the scan (`data/f57v_prstence.tsv`). Every sign and word of a ring has a centre and a cell (half the gap to the neighbours); "what stands against what" is the cell of the other ring into which the centre of the sign falls, at any turn.
 
-- **řada** (17 míst): `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
-- **4. prstenec** (35 míst): `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l`
-- 1. prstenec 55 míst, 3. prstenec 33 míst (slova a značky; skupina značek je rozepsaná po znacích).
+- **row** (17 places): `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
+- **4th ring** (35 places): `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l`
+- 1st ring 55 places, 3rd ring 33 places (words and marks; a group of marks is spelled out by signs).
 
-`f` a `p` jsou jeden znak (deváté místo řady); `169` se svým `v` je jedno místo. Nic jiného se neslučuje (`t` a `k` stojí na různých místech). Vstup se na prstenci hledá jen mezi jednotlivými znaky; výstup přečtený ze slova prstence je jeho první znak, poslední znak, začátek nebo koncovka podle `word_parts`. Znak, který se na prstenci opakuje, dá víc možných výstupů a pravidlo trefí, když skutečný výstup je jeden z nich.
+`f` and `p` are one sign (the ninth place of the row); `169` with its `v` is one place. Nothing else is merged (`t` and `k` stand at different places). The input is looked up on a ring only among single signs; the output read from a word of a ring is its first sign, last sign, start or ending according to `word_parts`. A sign that repeats on a ring gives more possible outputs and the rule hits when the real output is one of them.
 
-| rodina | část | pravidel na jeden vztah | vztahů |
+| family | part | rules per relation | relations |
 |---|---|---|---|
-| jeden vstup | krok po prstenci (výstup o stálý počet míst za vstupem: řada 0 až 16, 4. prstenec 0 až 34, 1. a 3. prstenec ±1 až ±3) | 64 | 9 |
-| jeden vstup | dva prstence, jeden pootočený (12 dvojic prstenců, pootočení po 2°) | 2 160 | 9 |
-| jeden vstup | dva prstence, jak jsou nakreslené (pootočení 0°; podmnožina předchozího) | 12 | 9 |
-| stav a vstup | po místech (místo výstupu = místo čteného znaku ± místo stavu + k, na řadě a ve 4. prstenci) | 104 | 3 |
-| stav a vstup | po úhlech (řada a 4. prstenec jako dva kotouče, stav proti ukazateli) | 720 | 3 |
-| zarovnání, které vydrží | po místech | 104 | 1 |
-| zarovnání, které vydrží | po úhlech | 2 | 1 |
+| one input | step along a ring (output a fixed number of places after the input: row 0 to 16, 4th ring 0 to 34, 1st and 3rd ring ±1 to ±3) | 64 | 9 |
+| one input | two rings, one turned (12 pairs of rings, turns in steps of 2°) | 2,160 | 9 |
+| one input | two rings, as drawn (turn 0°; a subset of the previous) | 12 | 9 |
+| state and input | by places (place of the output = place of the read sign ± place of the state + k, on the row and in the 4th ring) | 104 | 3 |
+| state and input | by angles (row and 4th ring as two discs, state against the pointer) | 720 | 3 |
+| alignment that holds | by places | 104 | 1 |
+| alignment that holds | by angles | 2 | 1 |
 
-Pravidel krát vztahů: **22 594**, na každém z 30 textů.
+Rules times relations: **22,594**, on each of 30 texts.
 
-Vztahy s jedním vstupem: poslední znak předchozího slova → první znak slova (šev), → poslední znak slova, → začátek, → koncovka; první znak řádku → totéž čtvero; první znak slova → jeho poslední znak (bez slov o jednom glyfu). Se stavem: stav první znak řádku a šev čtený přes něj; stav první znak řádku a první znak slova → poslední; stav poslední znak slova o dvě zpět a šev čtený přes něj. „Zarovnání, které vydrží“ je doslovné znění RemoteFox: poslední znak předchozího slova se postaví proti prvnímu znaku slova a první znak dalšího slova je to, co pak stojí proti poslednímu znaku slova.
+Relations with one input: last sign of the previous word → first sign of the word (seam), → last sign of the word, → start, → ending; first sign of the line → the same four; first sign of the word → its last sign (without words of one glyph). With a state: state first sign of the line and the seam read through it; state first sign of the line and first sign of the word → last; state last sign of the word two back and the seam read through it. "Alignment that holds" is the literal wording of RemoteFox: the last sign of the previous word is set against the first sign of the word and the first sign of the next word is what then stands against the last sign of the word.
 
-Texty: ruce 1, 2 a 3 dohromady a každá zvlášť, ruka 5 (list f66r), šest podob korpusu (`metrics.STACKS`), bez prvních řádků odstavců, jen slova uvnitř řádku.
+Texts: hands 1, 2 and 3 together and each separately, hand 5 (folio f66r), six forms of the corpus (`metrics.STACKS`), without the first lines of paragraphs, only words inside a line.
 
-## Na kolika místech se pravidlo dá uplatnit
+## At how many places a rule can be applied
 
-Podíl švů, kde stojí v řadě sedmnácti poslední znak slova, první znak dalšího slova, a oba (v závorce řada a čtvrtý prstenec dohromady). Text, jak je psán:
+The share of seams where the row of seventeen has the last sign of a word, the first sign of the next word, and both (in parentheses the row and the fourth ring together). Text as written:
 
-| ruce | švů | poslední znak | první znak | oba |
+| hands | seams | last sign | first sign | both |
 |---|---|---|---|---|
-| 1, 2 a 3 | 23 335 | 78 % (82 %) | 46 % (54 %) | 36 % (45 %) |
-| 1 | 7 396 | 79 % (84 %) | 46 % (52 %) | 37 % (45 %) |
+| 1, 2 and 3 | 23,335 | 78 % (82 %) | 46 % (54 %) | 36 % (45 %) |
+| 1 | 7,396 | 79 % (84 %) | 46 % (52 %) | 37 % (45 %) |
 | 5 | 646 | 88 % (92 %) | 52 % (58 %) | 45 % (53 %) |
 
-Přes šest podob se čísla hýbou o pár bodů (oba znaky v řadě 34 až 39 % u rukou 1 až 3). Pravidlo nad řadou tedy mluví nejvýš o třetině švů; chybí hlavně `q`, `ch`, `sh` a `a` na začátku a `n`, `s` na konci.
+Over six forms the numbers move by a few points (both signs in the row 34 to 39 % for hands 1 to 3). A rule over the row thus speaks of at most a third of seams; missing are mainly `q`, `ch`, `sh` and `a` at the start and `n`, `s` at the end.
 
-## Jak se měří
+## How it is measured
 
-- **Míra:** pro pravidlo a text zásahy mínus zásahy čekané, kdyby se výstupy rozdaly znovu uvnitř stránky (u pravidel se stavem uvnitř stránky a čteného znaku, takže šev sám zůstává držený), děleno rozptylem. Pro vztah, část rodiny a text se bere nejlepší pravidlo.
-- **Nula:** kolo se znaky rozdanými znovu mezi svá místa (řada: sedmnáct míst, stejně ve všech čtvrtinách; ostatní prstence: položky), 200krát, na každém celé hledání. Podíl zamíchaných kol s nejlepším pravidlem aspoň tak dobrým je odpověď a počet pravidel už v sobě má. Text se nemění, takže nula drží všechno známé (šev, vysoký znak po `-y`, stránku) a ptá se jen, jestli záleží na skutečném pořadí znaků.
-- **Přísnější nula** (druhý výpis, přidaná po prvním plném běhu): znaky se rozdávají jen mezi místa téhož druhu (písmena, která text píše, mezi místa takových písmen; slova mezi místa slov; číslované znaky a `v` stojí). První nula totiž písmena textu i rozhazuje, a ta jsou na skutečné řadě nahloučená na začátku.
-- **Řádek tabulky vcelku:** průměr podílů přes 30 textů, proti témuž průměru u každého zamíchaného kola měřeného proti ostatním. Dva řádky doměřené s 2 000 koly.
-- **Nejsilnější nálezy** jsou přepočítané i s výstupy rozdanými znovu v textu (2 000krát).
+- **Measure:** for a rule and a text the hits minus the expected hits if the outputs were redealt inside the page (for rules with a state inside the page and the read sign, so the seam itself stays held), divided by the spread. For a relation, part of the family and text the best rule is taken.
+- **Null:** the wheel with signs redealt among its places (row: seventeen places, the same in all quadrants; other rings: items), 200 times, on each the whole search. The share of shuffled wheels with the best rule at least as good is the answer and the number of rules is already in it. The text does not change, so the null holds everything known (the seam, gallows after `-y`, the page) and asks only whether the real order of signs matters.
+- **Stricter null** (second printout, added after the first full run): signs are dealt only among places of the same kind (letters that the text writes among places of such letters; words among places of words; numbered signs and `v` stand). The first null namely also scatters the letters of the text, and those are clustered at the start on the real row.
+- **The table row as a whole:** the average of shares over 30 texts, against the same average for every shuffled wheel measured against the others. Two rows re-measured with 2,000 wheels.
+- **The strongest findings** are recomputed also with outputs redealt in the text (2,000 times).
 
-## Kontrola se známou odpovědí
+## Check with a known answer
 
-Text ruky 3 (jak je psán), do kterého je pravidlo vepsané: na daném podílu míst, kde se pravidlo dá uplatnit, je slovo vyměněné za slovo téže stránky, které začíná tak, jak pravidlo říká; zbytek textu i s jeho skutečným švem zůstává. Parametry zasazených pravidel byly řečené před během (krok +5, pootočení 40°, stav +4).
+The text of hand 3 (as written), into which a rule is written: at a given share of places where the rule can be applied, a word is replaced by a word of the same page that begins as the rule says; the rest of the text with its real seam stays. The parameters of the planted rules were stated before the run (step +5, turn 40°, state +4).
 
-| zasazené pravidlo | na podílu použitelných míst | vyměněných slov | pravidlo i parametr nalezeny | zamíchaná kola stejně nebo líp (obě nuly) |
+| planted rule | at a share of usable places | replaced words | rule and parameter found | shuffled wheels equal or better (both nulls) |
 |---|---|---|---|---|
-| řada, krok +5 | 5 % | 3,3 % | ano | 24,0 / 23,0 % |
-| | 10 % | 6,6 % | ano | 5,0 / 5,5 % |
-| | 20 % | 12,8 % | ano | 1,0 / 2,5 % |
-| | 35 % | 22,2 % | ano | pod 0,5 % |
-| | 50 % | 31,2 % | ano | pod 0,5 % |
-| vstup řada, výstup 4. prstenec pootočený o 40° | 5 % | 3,5 % | ne | 49,0 / 44,0 % |
-| | 10 % | 7,4 % | ne | 62,5 / 48,5 % |
-| | 20 % | 15,6 % | ne | 56,0 / 43,5 % |
-| | 35 % | 25,9 % | ano | 27,0 / 23,5 % |
-| | 50 % | 36,9 % | ano | pod 0,5 % |
-| stav první znak řádku, řada: místo čteného znaku + místo stavu + 4 | 5 % | 1,4 % | ano | pod 0,5 % |
-| | 10 až 50 % | 2,8 až 13,8 % | ano | pod 0,5 % |
-| zarovnání, které vydrží, řada | 5 % | 0,7 % | ano | 11,5 / 10,0 % |
-| | 10 až 50 % | 1,6 až 9,6 % | ano | pod 0,5 % |
-| žádné, zamíchaný text: krok po prstenci | | | | 16,5 / 17,0 % |
-| žádné, zamíchaný text: dva prstence, jeden pootočený | | | | 12,0 / 10,0 % |
-| žádné, zamíchaný text: stav a vstup po místech | | | | 4,5 / 0,5 % |
-| žádné, zamíchaný text: zarovnání po místech | | | | 89,0 / 85,5 % |
+| row, step +5 | 5 % | 3.3 % | yes | 24.0 / 23.0 % |
+| | 10 % | 6.6 % | yes | 5.0 / 5.5 % |
+| | 20 % | 12.8 % | yes | 1.0 / 2.5 % |
+| | 35 % | 22.2 % | yes | under 0.5 % |
+| | 50 % | 31.2 % | yes | under 0.5 % |
+| input row, output 4th ring turned by 40° | 5 % | 3.5 % | no | 49.0 / 44.0 % |
+| | 10 % | 7.4 % | no | 62.5 / 48.5 % |
+| | 20 % | 15.6 % | no | 56.0 / 43.5 % |
+| | 35 % | 25.9 % | yes | 27.0 / 23.5 % |
+| | 50 % | 36.9 % | yes | under 0.5 % |
+| state first sign of the line, row: place of the read sign + place of the state + 4 | 5 % | 1.4 % | yes | under 0.5 % |
+| | 10 to 50 % | 2.8 to 13.8 % | yes | under 0.5 % |
+| alignment that holds, row | 5 % | 0.7 % | yes | 11.5 / 10.0 % |
+| | 10 to 50 % | 1.6 to 9.6 % | yes | under 0.5 % |
+| none, shuffled text: step along a ring | | | | 16.5 / 17.0 % |
+| none, shuffled text: two rings, one turned | | | | 12.0 / 10.0 % |
+| none, shuffled text: state and input by places | | | | 4.5 / 0.5 % |
+| none, shuffled text: alignment by places | | | | 89.0 / 85.5 % |
 
-- **Krok po prstenci hledání vidí spolehlivě od 13 % vyměněných slov, na hraně od 7 %.** Parametr trefí už při 3 %.
-- **Dva prstence proti sobě vidí až od 37 % slov.** Rodina má 2 160 pravidel a šev je silný, takže nějaké pootočení nějaké dvojice prstenců ho zčásti chytí i na zamíchaném kole. Tady je záporný výsledek slabý.
-- **Pravidla se stavem vidí od 1,4 % slov** (zarovnání, které vydrží, od 1,6 %), protože nula tam šev drží.
-- **Zamíchaný text:** jedno ze čtyř políček vyšlo vzácně (4,5 / 0,5 %), a to v části, kde leží i nejvzácnější řádek rukopisu. Proto doměření počítá tutéž část na 12 dalších zamíchaných textech: podíly 6 až 92 %, průměr 35 %, pod 5 % žádný z 12 (v obou výpisech). Rychlý počet mimo výpis na 24 zamíchaných textech a 400 kolech dal pro oba vztahy se stavem průměr 46 až 50 % a pod 5 % 0 až 2 z 24. Rodina tedy skutečnou řadu sama od sebe nezvýhodňuje.
+- **A step along a ring the search sees reliably from 13 % of replaced words, at the edge from 7 %.** The parameter it hits already at 3 %.
+- **Two rings against each other it sees only from 37 % of words.** The family has 2,160 rules and the seam is strong, so some turn of some pair of rings partly catches it even on a shuffled wheel. Here the negative result is weak.
+- **Rules with a state it sees from 1.4 % of words** (alignment that holds from 1.6 %), because the null holds the seam there.
+- **Shuffled text:** one of four cells came out rare (4.5 / 0.5 %), in the part where the rarest row of the manuscript lies too. The re-measure therefore counts the same part on 12 more shuffled texts: shares 6 to 92 %, average 35 %, under 5 % none of the 12 (in both printouts). A quick count outside the printout on 24 shuffled texts and 400 wheels gave for both relations with a state an average of 46 to 50 % and under 5 % 0 to 2 of 24. The family thus does not favour the real row by itself.
 
-## Rukopis
+## Manuscript
 
-Políček (vztah × část rodiny × text): 1 050. Pod 5 % jich má skutečné kolo 61 / 59; zamíchaná kola v průměru 51,4 / 50,8 (nejvíc 108 / 97); stejně nebo víc než skutečné kolo jich má 25,5 % zamíchaných kol. Řádků tabulky je 35 a pod 5 % je jich 1 / 2, náhodou by jich bylo asi 1,8.
+Cells (relation × part of family × text): 1,050. Under 5 % the real wheel has 61 / 59 of them; shuffled wheels on average 51.4 / 50.8 (at most 108 / 97); equal or more than the real wheel have 25.5 % of shuffled wheels. The table has 35 rows and under 5 % are 1 / 2 of them, by chance there would be about 1.8.
 
-Řádky švu a tři nejvzácnější (šest čísel v políčku je šest podob textu: jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket; první výpis):
+Rows of the seam and the three rarest (six numbers in a cell are six forms of the text: as written / cleaned / careful cut / free cut / separate words / bucket; first printout):
 
-| vztah | část rodiny | ruce 1, 2 a 3 | ruka 1 | ruka 2 | ruka 3 | ruka 5 | průměr řádku | zamíchaná kola s průměrem stejným nebo menším |
+| relation | part of family | hands 1, 2 and 3 | hand 1 | hand 2 | hand 3 | hand 5 | average of the row | shuffled wheels with an average equal or smaller |
 |---|---|---|---|---|---|---|---|---|
-| šev | krok po prstenci | 20 / 20 / 48 / 89 / 52 / 22 | 2 / 3 / 18 / 32 / 2 / 1 | 55 / 56 / 73 / 83 / 67 / 56 | 52 / 50 / 74 / 84 / 68 / 54 | 16 / 24 / 80 / 46 / 87 / 73 | 47 % | 44,0 % |
-| šev | dva prstence, jeden pootočený | 95 / 96 / 96 / 72 / 100 / 100 | 74 / 37 / 55 / 41 / 96 / 88 | 62 / 64 / 99 / 94 / 99 / 94 | 66 / 51 / 78 / 62 / 62 / 100 | 100 / 100 / 18 / 5 / 100 / 100 | 77 % | 96,5 % |
-| šev | dva prstence, jak jsou nakreslené | 36 / 38 / 27 / 31 / 23 / 36 | 68 / 70 / 72 / 76 / 66 / 73 | 35 / 36 / 24 / 24 / 22 / 32 | 42 / 43 / 36 / 42 / 31 / 50 | 42 / 33 / 21 / 27 / 32 / 44 | 41 % | 36,5 % |
-| stav poslední znak slova o dvě zpět; šev čtený přes něj | po místech | 56 / 72 / 12 / 6 / 0 / 4 | 22 / 33 / 9 / 22 / 2 / 0 | 56 / 20 / 95 / 52 / 88 / 8 | 33 / 40 / 0 / 2 / 1 / 25 | 7 / 8 / 2 / 18 / 2 / 5 | 23 % | méně než 0,5 % |
-| první znak řádku → poslední znak slova | dva prstence, jeden pootočený | 28 / 40 / 44 / 54 / 24 / 32 | 77 / 64 / 27 / 74 / 72 / 48 | 70 / 2 / 10 / 16 / 10 / 1 | 66 / 51 / 10 / 41 / 46 / 100 | 4 / 36 / 32 / 4 / 6 / 3 | 36 % | 9,0 % |
-| zarovnání, které vydrží | po úhlech | 18 / 26 / 4 / 8 / 16 / 66 | 42 / 54 / 47 / 44 / 24 / 72 | 17 / 27 / 9 / 15 / 43 / 75 | 32 / 30 / 5 / 14 / 16 / 33 | 46 / 60 / 15 / 28 / 7 / 64 | 32 % | 11,5 % |
+| seam | step along a ring | 20 / 20 / 48 / 89 / 52 / 22 | 2 / 3 / 18 / 32 / 2 / 1 | 55 / 56 / 73 / 83 / 67 / 56 | 52 / 50 / 74 / 84 / 68 / 54 | 16 / 24 / 80 / 46 / 87 / 73 | 47 % | 44.0 % |
+| seam | two rings, one turned | 95 / 96 / 96 / 72 / 100 / 100 | 74 / 37 / 55 / 41 / 96 / 88 | 62 / 64 / 99 / 94 / 99 / 94 | 66 / 51 / 78 / 62 / 62 / 100 | 100 / 100 / 18 / 5 / 100 / 100 | 77 % | 96.5 % |
+| seam | two rings, as drawn | 36 / 38 / 27 / 31 / 23 / 36 | 68 / 70 / 72 / 76 / 66 / 73 | 35 / 36 / 24 / 24 / 22 / 32 | 42 / 43 / 36 / 42 / 31 / 50 | 42 / 33 / 21 / 27 / 32 / 44 | 41 % | 36.5 % |
+| state last sign of the word two back; seam read through it | by places | 56 / 72 / 12 / 6 / 0 / 4 | 22 / 33 / 9 / 22 / 2 / 0 | 56 / 20 / 95 / 52 / 88 / 8 | 33 / 40 / 0 / 2 / 1 / 25 | 7 / 8 / 2 / 18 / 2 / 5 | 23 % | less than 0.5 % |
+| first sign of the line → last sign of the word | two rings, one turned | 28 / 40 / 44 / 54 / 24 / 32 | 77 / 64 / 27 / 74 / 72 / 48 | 70 / 2 / 10 / 16 / 10 / 1 | 66 / 51 / 10 / 41 / 46 / 100 | 4 / 36 / 32 / 4 / 6 / 3 | 36 % | 9.0 % |
+| alignment that holds | by angles | 18 / 26 / 4 / 8 / 16 / 66 | 42 / 54 / 47 / 44 / 24 / 72 | 17 / 27 / 9 / 15 / 43 / 75 | 32 / 30 / 5 / 14 / 16 / 33 | 46 / 60 / 15 / 28 / 7 / 64 | 32 % | 11.5 % |
 
-Zbylých 29 řádků je ve výpisech; v prvním výpisu žádný nemá poslední sloupec pod 12 %. V druhém (přísnější nula) má řádek „první znak řádku → začátek slova; dva prstence, jak jsou nakreslené“ 3,0 % (v prvním 12,0 %); krát 35 řádků to nic není.
+The remaining 29 rows are in the printouts; in the first printout none has the last column under 12 %. In the second (stricter null) the row "first sign of the line → start of the word; two rings, as drawn" has 3.0 % (in the first 12.0 %); times 35 rows that is nothing.
 
-- **Šev jako pootočení dvou prstenců: nic** (průměr 77 %, tedy spíš hůř než zamíchané kolo; tady ale kontrola vidí až pravidlo ve 37 % slov).
-- **Šev jako krok po prstenci: přes všechny ruce nic** (44 %), u ruky 1 stopa, viz níž.
-- **Doslovné znění RemoteFox („zarovnání, které vydrží“): nic** (15,5 a 11,5 % u obou částí; kontrola by viděla pravidlo v 1,6 % slov).
-- **První znak řádku jako stav: nic** (12 až 65 % u čtyř řádků).
+- **The seam as a turn of two rings: nothing** (average 77 %, thus rather worse than a shuffled wheel; but here the check sees only a rule at 37 % of words).
+- **The seam as a step along a ring: over all hands nothing** (44 %), for hand 1 a crack, see below.
+- **The literal wording of RemoteFox ("alignment that holds"): nothing** (15.5 and 11.5 % for both parts; the check would see a rule at 1.6 % of words).
+- **The first sign of the line as state: nothing** (12 to 65 % for four rows).
 
-### Stopa 1: stav o dvě slova zpět, čtení po místech řady
+### Crack 1: state two words back, reading by places of the row
 
-Doměření s 2 000 koly. Podíl zamíchaných kol s nejlepším pravidlem aspoň tak dobrým (první výpis):
+Re-measure with 2,000 wheels. The share of shuffled wheels with the best rule at least as good (first printout):
 
-| ruce | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket | průměr šesti podob | zamíchaná kola s průměrem stejným nebo menším (obě nuly) |
+| hands | as written | cleaned | careful cut | free cut | separate words | bucket | average of six forms | shuffled wheels with an average equal or smaller (both nulls) |
 |---|---|---|---|---|---|---|---|---|
-| 1, 2 a 3 | 55,20 % | 70,45 % | 11,65 % | 5,25 % | 0,50 % | 5,35 % | 24,7 % | 14,60 / 13,50 % |
-| 1 | 26,90 % | 34,45 % | 8,85 % | 19,85 % | 3,25 % | 1,10 % | 15,7 % | 3,70 / 5,00 % |
-| 2 | 52,15 % | 17,15 % | 92,35 % | 49,90 % | 84,75 % | 5,25 % | 50,3 % | 49,30 / 49,80 % |
-| 3 | 31,05 % | 36,80 % | 0,15 % | 0,55 % | 0,45 % | 28,00 % | 16,2 % | 4,10 / 4,10 % |
-| 5 | 7,15 % | 8,05 % | 0,90 % | 16,75 % | 2,10 % | 3,90 % | 6,5 % | 0,55 / 1,20 % |
+| 1, 2 and 3 | 55.20 % | 70.45 % | 11.65 % | 5.25 % | 0.50 % | 5.35 % | 24.7 % | 14.60 / 13.50 % |
+| 1 | 26.90 % | 34.45 % | 8.85 % | 19.85 % | 3.25 % | 1.10 % | 15.7 % | 3.70 / 5.00 % |
+| 2 | 52.15 % | 17.15 % | 92.35 % | 49.90 % | 84.75 % | 5.25 % | 50.3 % | 49.30 / 49.80 % |
+| 3 | 31.05 % | 36.80 % | 0.15 % | 0.55 % | 0.45 % | 28.00 % | 16.2 % | 4.10 / 4.10 % |
+| 5 | 7.15 % | 8.05 % | 0.90 % | 16.75 % | 2.10 % | 3.90 % | 6.5 % | 0.55 / 1.20 % |
 
-| které texty | průměr | zamíchaná kola s průměrem stejným nebo menším | krát 35 řádků |
+| which texts | average | shuffled wheels with an average equal or smaller | times 35 rows |
 |---|---|---|---|
-| všech 30 | 22,7 / 22,8 % | 0,10 % (2 z 2 000) / 0,15 % (3 z 2 000) | 3,5 / 5,3 % |
-| ruce 1, 2, 3 a 5 zvlášť (bez sjednocení) | 22,2 / 22,4 % | 0 z 2 000 / 0,10 % (2 z 2 000) | pod 1,8 / 3,5 % |
-| ruce 1, 2 a 3 zvlášť | 27,4 / 27,7 % | 1,55 % (31 z 2 000) / 1,85 % (37 z 2 000) | 54 / 65 % |
+| all 30 | 22.7 / 22.8 % | 0.10 % (2 of 2,000) / 0.15 % (3 of 2,000) | 3.5 / 5.3 % |
+| hands 1, 2, 3 and 5 separately (without the union) | 22.2 / 22.4 % | 0 of 2,000 / 0.10 % (2 of 2,000) | under 1.8 / 3.5 % |
+| hands 1, 2 and 3 separately | 27.4 / 27.7 % | 1.55 % (31 of 2,000) / 1.85 % (37 of 2,000) | 54 / 65 % |
 
-- **Co pravidlo říká.** Tvar je skoro všude týž: místo výstupu v řadě = místo posledního znaku předchozího slova − místo posledního znaku slova o dvě zpět + stálý posun. Tedy „o kolik míst řady se liší konce dvou posledních slov, o tolik od pevného místa leží začátek dalšího“.
-- **Posun je v každé ruce jiný.** Ruce dohromady +2 ve všech šesti podobách; ruka 3 +2 ve třech podobách po řezu (v textu, jak je psán, a v očištěném vyhrává tvar se součtem, +5); ruka 1 +13, +13, +15, (součet +4), +15, +7; ruka 2 +11, +11, +10, +10, +10; ruka 5 +8 ve čtyřech podobách. Jedna pomůcka s jedním pravidlem by dala týž posun. Dá se to číst i jako nastavení, které se mezi rukama (oddíly) liší; to je ale výklad vymyšlený nad výsledkem.
-- **Příklad, ruka 3, opatrný řez, posun +2:** zásahů 396, čekaných 315,6 (5,0 odchylky; totéž pravidlo s výstupy rozdanými znovu v textu: méně než 0,05 %). Chytá `y l` → `k` (205 proti 166,5), `r l` → `o` (62 proti 51,5), `y y` → `d` (58 proti 48,0), `l l` → `d` (28 proti 20,9). Jsou to malé přebytky, dohromady 80 zásahů na 9 497 švech.
-- **Je to hlavně v podobách po řezu** (ruka 3: 0,15 / 0,55 / 0,45 % po řezech proti 31 a 37 % v textu, jak je psán, a očištěném). To sedí na I36: po řezu slitých slov říká konec slova o slovo zpět něco o dalším slově, a to v obou směrech, protože kus odříznutý od slova zůstává svázaný se sousedy. Vazbu v textu tedy nejspíš dělá řez; otevřené zůstává jen to, proč na ni pořadí řady sedí líp než zamíchané.
-- **Stojí hodně na ruce 5** (646 švů): bez ní zbude 1,55 / 1,85 %, což 35 řádků neunese.
+- **What the rule says.** The form is nearly everywhere the same: place of the output in the row = place of the last sign of the previous word − place of the last sign of the word two back + a fixed shift. That is, "by how many places of the row the ends of the last two words differ, by that much from a fixed place lies the start of the next".
+- **The shift is different in every hand.** Hands together +2 in all six forms; hand 3 +2 in three forms after the cut (in the text as written and in the cleaned one the form with a sum wins, +5); hand 1 +13, +13, +15, (sum +4), +15, +7; hand 2 +11, +11, +10, +10, +10; hand 5 +8 in four forms. One aid with one rule would give the same shift. It can also be read as a setting that differs between hands (sections); but that is an interpretation invented over the result.
+- **Example, hand 3, careful cut, shift +2:** hits 396, expected 315.6 (5.0 deviations; the same rule with outputs redealt in the text: less than 0.05 %). It catches `y l` → `k` (205 against 166.5), `r l` → `o` (62 against 51.5), `y y` → `d` (58 against 48.0), `l l` → `d` (28 against 20.9). These are small surpluses, together 80 hits on 9,497 seams.
+- **It is mainly in the forms after the cut** (hand 3: 0.15 / 0.55 / 0.45 % after cuts against 31 and 37 % in the text as written and the cleaned one). That fits I36: after a cut of fused words the end of a word one word back says something about the next word, and that in both directions, because a piece cut off from a word stays bound to its neighbours. The linkage in the text is thus probably made by the cut; what stays open is only why the order of the row fits it better than a shuffled one.
+- **It stands much on hand 5** (646 seams): without it there remains 1.55 / 1.85 %, which 35 rows cannot bear.
 
-### Stopa 2: čtvrtý prstenec ob jedno místo a šev ruky 1
+### Crack 2: the fourth ring every other place and the seam of hand 1
 
-| ruce | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket | průměr šesti podob | zamíchaná kola s průměrem stejným nebo menším (obě nuly) |
+| hands | as written | cleaned | careful cut | free cut | separate words | bucket | average of six forms | shuffled wheels with an average equal or smaller (both nulls) |
 |---|---|---|---|---|---|---|---|---|
-| 1, 2 a 3 | 20,60 % | 20,80 % | 50,65 % | 87,95 % | 50,30 % | 21,20 % | 41,9 % | 37,05 / 35,85 % |
-| 1 | 1,20 % | 2,25 % | 11,50 % | 27,95 % | 0,95 % | 0,50 % | 7,4 % | 1,65 / 2,40 % |
-| 2 | 56,65 % | 57,45 % | 74,95 % | 79,40 % | 68,00 % | 56,60 % | 65,5 % | 69,05 / 71,10 % |
-| 3 | 54,10 % | 52,50 % | 73,50 % | 81,30 % | 67,15 % | 55,25 % | 64,0 % | 68,65 / 68,30 % |
-| 5 | 13,55 % | 22,90 % | 81,55 % | 47,55 % | 89,00 % | 70,90 % | 54,2 % | 54,50 / 53,55 % |
+| 1, 2 and 3 | 20.60 % | 20.80 % | 50.65 % | 87.95 % | 50.30 % | 21.20 % | 41.9 % | 37.05 / 35.85 % |
+| 1 | 1.20 % | 2.25 % | 11.50 % | 27.95 % | 0.95 % | 0.50 % | 7.4 % | 1.65 / 2.40 % |
+| 2 | 56.65 % | 57.45 % | 74.95 % | 79.40 % | 68.00 % | 56.60 % | 65.5 % | 69.05 / 71.10 % |
+| 3 | 54.10 % | 52.50 % | 73.50 % | 81.30 % | 67.15 % | 55.25 % | 64.0 % | 68.65 / 68.30 % |
+| 5 | 13.55 % | 22.90 % | 81.55 % | 47.55 % | 89.00 % | 70.90 % | 54.2 % | 54.50 / 53.55 % |
 
-Nejlepší pravidlo je u ruky 1 ve všech šesti podobách „4. prstenec, krok +2“ (výstup je položka o dvě místa dál po směru hodin). Totéž pravidlo vyhrává u rukou dohromady (čtyři podoby ze šesti), u ruky 3 (tři) a u ruky 5 (dvě); u ruky 2 vyhrává krok +1.
+The best rule for hand 1 in all six forms is "4th ring, step +2" (the output is the item two places further clockwise). The same rule wins for the hands together (four forms of six), for hand 3 (three) and for hand 5 (two); for hand 2 step +1 wins.
 
-| ruka, jak je psán | zásahů | čekaných | odchylek | co pravidlo chytá (viděno, čekáno) |
+| hand, as written | hits | expected | deviations | what the rule catches (seen, expected) |
 |---|---|---|---|---|
-| 1, krok +2 | 908 | 582,8 | 14,4 | `l` → `d` 335, 225,2; `y` → `k` 215, 120,1; `y` → `t` 105, 54,2; `o` → `l` 39, 5,3; `r` → `a` 57, 27,1; `s` → `o` 87, 60,6 |
-| 2, krok +1 | 1 361 | 994,5 | 12,9 | `r` → `a` 244, 82,5; `y` → `l` 298, 194,9; `y` → `d` 369, 295,5; `l` → `k` 94, 31,1 |
-| 3, krok +2 | 756 | 443,0 | 15,9 | `r` → `a` 355, 121,0; `o` → `l` 86, 21,0; `y` → `t` 66, 45,5; `l` → `d` 57, 41,3 |
+| 1, step +2 | 908 | 582.8 | 14.4 | `l` → `d` 335, 225.2; `y` → `k` 215, 120.1; `y` → `t` 105, 54.2; `o` → `l` 39, 5.3; `r` → `a` 57, 27.1; `s` → `o` 87, 60.6 |
+| 2, step +1 | 1,361 | 994.5 | 12.9 | `r` → `a` 244, 82.5; `y` → `l` 298, 194.9; `y` → `d` 369, 295.5; `l` → `k` 94, 31.1 |
+| 3, step +2 | 756 | 443.0 | 15.9 | `r` → `a` 355, 121.0; `o` → `l` 86, 21.0; `y` → `t` 66, 45.5; `l` → `d` 57, 41.3 |
 
-- **Na prstenci to stojí takhle:** `y l k` a `y dar teodar` (po `y` o dvě dál `k` a slovo na `t`), `l s d`, `r 171 ar` a `r a t`, `o v l`, `s l o` přes začátek prstence. Obě `y` čtvrtého prstence mají o dvě místa dál vysoký znak; „vysoký znak po `-y`“ je známé pravidlo švu (D18) a u ruky 1 se píše bez `qo-`.
-- **Odchylky jsou velké u všech rukou** (12,9 až 15,9), protože šev je silný a nějaký krok ho zčásti chytí vždy; rozhoduje jen srovnání se zamíchaným kolem, a to vyčnívá jen u ruky 1.
-- **Síla:** 1,65 / 2,40 % pro jednu ruku z pěti skupin a jeden řádek z 35, vybrané po prohlédnutí. Kdyby otázka „šev × krok × ruka, která kolo psala“ byla řečená předem, stálo by to číslo samo; řečená nebyla (moje předpověď byla „nic“).
+- **On the ring it stands like this:** `y l k` and `y dar teodar` (after `y` two further `k` and a word with `t`), `l s d`, `r 171 ar` and `r a t`, `o v l`, `s l o` over the start of the ring. Both `y` of the fourth ring have a gallows two places further; "gallows after `-y`" is a known rule of the seam (D18) and for hand 1 it is written without `qo-`.
+- **The deviations are large for all hands** (12.9 to 15.9), because the seam is strong and some step always partly catches it; only the comparison with a shuffled wheel decides, and that stands out only for hand 1.
+- **Strength:** 1.65 / 2.40 % for one hand of five groups and one row of 35, chosen after looking. If the question "seam × step × the hand that wrote the wheel" had been stated in advance, that number would stand on its own; it was not (my prediction was "nothing").
 
-### Kolo samo: stojí znak proti témuž znaku jiného prstence?
+### The wheel itself: does a sign stand against the same sign of another ring?
 
-Bez textu. Jednotlivé znaky čtvrtého prstence, které mají nad svým středem týž znak řady, jak je nakresleno: 4 z 28 (`l`, `r`, `y`, `d`); s položkami rozdanými znovu 1,5, stejně nebo víc v 5,4 %. Při nejlepším pootočení (174°) 5, což zamíchaný prstenec dá v 91,8 %. Ostatní dvojice prstenců nic (0 až 1 shoda, jak je nakresleno). Prstence tedy nejsou nakreslené ani pootočené tak, aby stejné znaky stály proti sobě.
+Without text. Single signs of the fourth ring that have above their centre the same sign of the row as drawn: 4 of 28 (`l`, `r`, `y`, `d`); with items redealt 1.5, equal or more in 5.4 %. At the best turn (174°) 5, which a shuffled ring gives in 91.8 %. The other pairs of rings nothing (0 to 1 match, as drawn). The rings are thus not drawn or turned so that equal signs stand against each other.
 
-## Listy se sloupcem znaků: f66r a f49v
+## Folios with a column of signs: f66r and f49v
 
-Znak před řádkem jako vstup (→ první slovo řádku nebo slova řádku) nebo jako stav. Dvě nuly: zamíchaná kola, a znaky sloupce rozdané znovu mezi řádky (300krát, na každém rozdání celé hledání). Řádků tabulky je 56; pod 5 % jsou proti zamíchaným kolům 3 / 3 a proti rozdaným znakům 1 / 2, náhodou by jich bylo asi 2,8.
+The sign before a line as input (→ first word of the line or the words of the line) or as state. Two nulls: shuffled wheels, and signs of the column redealt among lines (300 times, on each dealing the whole search). The table has 56 rows; under 5 % are against shuffled wheels 3 / 3 and against redealt signs 1 / 2, by chance there would be about 2.8.
 
-| list a co se čte | vztah | část rodiny | míst | nejlepší pravidlo | zamíchaná kola stejně nebo líp | znaky rozdané znovu stejně nebo líp |
+| folio and what is read | relation | part of family | places | best rule | shuffled wheels equal or better | redealt signs equal or better |
 |---|---|---|---|---|---|---|
-| f66r, slova řádku | znak sloupce → poslední znak slova | dva prstence, jeden pootočený | 234 | vstup 4. prstenec, výstup 3. prstenec pootočený o 298° | 4,5 / 4,0 % | 9,7 / 8,0 % |
-| f49v, slova řádku | stav znak sloupce; první znak slova → jeho poslední znak | po místech | 110 | řada: místo čteného znaku − místo stavu + 2 | 1,5 / 3,5 % | 1,3 / 0,3 % |
-| f49v, první slovo řádku | znak sloupce → začátek slova | krok po prstenci | 26 | 4. prstenec, krok +20 | 3,5 / 4,5 % | 7,7 / 4,7 % |
+| f66r, words of the line | sign of the column → last sign of the word | two rings, one turned | 234 | input 4th ring, output 3rd ring turned by 298° | 4.5 / 4.0 % | 9.7 / 8.0 % |
+| f49v, words of the line | state sign of the column; first sign of the word → its last sign | by places | 110 | row: place of the read sign − place of the state + 2 | 1.5 / 3.5 % | 1.3 / 0.3 % |
+| f49v, first word of the line | sign of the column → start of the word | step along a ring | 26 | 4th ring, step +20 | 3.5 / 4.5 % | 7.7 / 4.7 % |
 
-- **Na listech nic nad náhodu.** Znak před řádkem neříká přes kolo, čím řádek začíná, ani jak začínají jeho slova (první slovo řádku: 32 a 26 míst, všechny řádky s oběma nulami nad 5 % kromě jednoho).
-- Na f49v vyšlo jako nejlepší totéž pravidlo jako ve stopě 1 („místo čteného znaku − místo stavu + 2“), u jiného vztahu. Rodina má 104 pravidel; zapisuji to jako shodu, o kterou se nic neopírá.
+- **Nothing above chance on the folios.** The sign before a line does not say through the wheel how the line begins, nor how its words begin (first word of the line: 32 and 26 places, all rows with both nulls above 5 % except one).
+- On f49v the best came out the same rule as in crack 1 ("place of the read sign − place of the state + 2"), for another relation. The family has 104 rules; I note it as a coincidence on which nothing rests.
 
-**Sloupec slov f66r na čtvrtém prstenci** (slovo leží na položce, na kterou vyšlo v I70; znaky sloupce patří ke slovu, vedle kterého stojí):
+**The column of words of f66r on the fourth ring** (the word lies at the item at which it came out in I70; the signs of the column belong to the word next to which they stand):
 
-| zkouška | vyšlo | při novém rozdání | stejně nebo víc |
+| try | came out | at a new dealing | equal or more |
 |---|---|---|---|
-| jedno pootočení řady, při kterém znaky sloupce stojí proti položkám svých slov (360 pootočení) | 5 z 34 znaků při 208° | 5,7 | 96,3 / 96,0 % |
-| řada natočená tak, aby znak stál proti položce svého slova; výstup pod pevným ukazatelem (180 poloh, tři výstupy, 32 řádků) | 9 zásahů | 9,9 | 93,8 % |
-| „nastav kolo tak, aby dva znaky vedle slova stály proti sobě“; pak znak řady proti položce slova | 7 slov ze 14 | 4,21 / 4,17 | 3,6 / 2,5 % |
+| one turn of the row at which the signs of the column stand against the items of their words (360 turns) | 5 of 34 signs at 208° | 5.7 | 96.3 / 96.0 % |
+| row turned so that a sign stands against the item of its word; output under a fixed pointer (180 positions, three outputs, 32 lines) | 9 hits | 9.9 | 93.8 % |
+| "set the wheel so that two signs next to a word stand against each other"; then a sign of the row against the item of the word | 7 words of 14 | 4.21 / 4.17 | 3.6 / 2.5 % |
 
-Sedm slov poslední zkoušky: `rary` (znaky `y o`), `dary` (`f 169`), `fary` (`y o`), `qotesy` (`d s f`), `ykaly` (`c 172`), `doly` (`x t`), `qokal` (`r t`). Je to jediné místo, kde vyšlo čtení RemoteFox přímo; tři zkoušky v oddílu, čtrnáct slov, a první dva znaky skupiny dávají přes opakované znaky řady několik možných natočení naráz.
+The seven words of the last try: `rary` (signs `y o`), `dary` (`f 169`), `fary` (`y o`), `qotesy` (`d s f`), `ykaly` (`c 172`), `doly` (`x t`), `qokal` (`r t`). It is the only place where RemoteFox's reading came out directly; three tries in the section, fourteen words, and the first two signs of a group give, through repeated signs of the row, several possible turns at once.
 
-## Čím se to liší od I43 a I36
+## How this differs from I43 and I36
 
-- **I43** (šev jako jedno rozdělení začátků posunuté po kruhu) se ptalo bez znalosti pořadí: jsou začátky po každém konci stejně nerovné? Nejsou, a čistý posun celé tabulky tím padl spolehlivě. Mez toho testu byla „kolo, kde se posouvá jen část začátků, nevidí“. Tady je pořadí vzaté z kola a pravidlo nemusí řídit celé rozdělení, stačí část slov. Výsledek I43 neodporuje a tu mez zčásti zavírá: krok po skutečné řadě nebo čtvrtém prstenci není v textu ani u 7 až 13 % slov (s výhradou ruky 1 a čtvrtého prstence). Pro dva prstence pootočené proti sobě je mez pořád otevřená pod 37 % slov.
-- **I36** (tabulka otáčená posledním znakem předchozího slova) měřilo abstraktní tabulku: co říká konec slova o dvě zpět o celém dalším slově, když je slovo mezi nimi známé. U rukou 2 a 3 nic, u ruky 1 nerozhodnuto, po řezech roste v obou směrech. Tady je týž stav (třetí vztah se stavem), ale výstup je jen první znak, podmínka je jen poslední znak slova mezi nimi (ne celé slovo) a čte se přes pořadí řady. Stopa 1 leží přesně tam, kde I36 vidělo růst po řezu, a u ruky 2 není nic; neodporuje si to. Stopa 1 může být táž vazba po řezu, kterou I36 odečítalo podmínkou na celé slovo; to rozhodne až přepočet s celým slovem v podmínce.
+- **I43** (the seam as one distribution of starts shifted round a circle) asked without knowing the order: are the starts after each end equally uneven? They are not, and a pure shift of the whole table thereby failed reliably. The limit of that test was "a wheel where only a part of the starts is shifted does not see". Here the order is taken from the wheel and the rule need not drive the whole distribution, a part of the words is enough. The result of I43 is not contradicted and that limit is partly closed: a step along the real row or fourth ring is not in the text even at 7 to 13 % of words (with a caveat for hand 1 and the fourth ring). For two rings turned against each other the limit is still open below 37 % of words.
+- **I36** (a table turned by the last sign of the previous word) measured an abstract table: what the end of the word two back says about the whole next word, when the word between them is known. For hands 2 and 3 nothing, for hand 1 undecided, after cuts it grows in both directions. Here it is the same state (the third relation with a state), but the output is only the first sign, the condition is only the last sign of the word between (not the whole word) and it is read through the order of the row. Crack 1 lies exactly where I36 saw growth after the cut, and for hand 2 there is nothing; they do not contradict each other. Crack 1 may be the same linkage after the cut that I36 subtracted by the condition on the whole word; that will be decided only by a recount with the whole word in the condition.
 
-## Předpověď
+## Prediction
 
-Před prvním během (docstring skriptu): nic; skutečné pořadí prstenců šev nechytí líp než zamíchané, v žádném vztahu a žádné podobě textu; zasazená pravidla se najdou od pětiny míst výš a pojmenují se správně.
+Before the first run (the docstring of the script): nothing; the real order of the rings does not catch the seam better than shuffled ones, in no relation and no form of the text; planted rules are found from a fifth of places up and named correctly.
 
-Vyšlo: v celku ano (61 vzácných políček proti 51,4; 1 řádek z 35). Nevyšlo ve dvou věcech: jeden řádek vyčnívá na úrovni 0,10 až 0,15 % (stopa 1), a kontrola dopadla jinak, než jsem čekala, na obě strany: pravidla se stavem a krok po řadě hledání najde dřív (od 1,4 a 7 % slov), dva prstence proti sobě až od 37 % slov.
+Came out: as a whole yes (61 rare cells against 51.4; 1 row of 35). Did not come out in two things: one row stands out at the level 0.10 to 0.15 % (crack 1), and the check turned out differently from what I expected, on both sides: rules with a state and a step along the row the search finds earlier (from 1.4 and 7 % of words), two rings against each other only from 37 % of words.
 
-## Meze
+## Limits
 
-- **Kolo je jedno.** Nula jsou jeho zamíchání; půlení textu tu nepomáhá, protože náhodná shoda pořadí se švem se na druhé půlce textu zopakuje.
-- **Hledalo se hodně:** 22 594 pravidel krát vztahů, 35 řádků, 1 050 políček, 56 řádků na listech, 3 zkoušky sloupce slov, 6 dvojic prstenců bez textu. Stopy 1 a 2 jsou vybrané po prohlédnutí. Řez „bez sjednocení rukou“ a „bez ruky 5“ u stopy 1 jsem přidala až po prvním výsledku.
-- **Šest podob textu není šest nezávislých měření** a texty „ruce 1, 2 a 3“ jsou sjednocení tří jiných sloupců.
-- **Dva prstence proti sobě:** záporný výsledek je slabý (viz kontrola). Pootočení po 2°; „proti“ je buňka, do které padne střed znaku.
-- **Čtení kola** je jedno (RemoteFox); druhá čtení přepisu pro čtvrtý prstenec, která měnila výsledek I70, jsem nezkoušela. Stopa 2 stojí celá na čtvrtém prstenci.
-- **Vstup jen jednotlivé znaky.** Slovo prstence jako vstup (svým posledním znakem) se nezkoušelo.
-- **Stav jen jeden znak** (první znak řádku, poslední znak slova o dvě zpět, znak sloupce). Podmínka u pravidel se stavem je poslední znak předchozího slova, ne celé slovo.
-- **Míra** je zjednodušená (rozptyl počítaný po vstupech, bez stránek); proti skutečnému rozdávání sedí na pár desetin odchylky a na obou stranách srovnání je táž.
-- Ruka 5 má 646 švů. f49v 26 řádků, f66r 32.
-- Bez recenze.
+- **The wheel is one.** The null is its shufflings; halving the text does not help here, because a chance match of the order with the seam repeats on the other half of the text.
+- **A lot was searched:** 22,594 rules times relations, 35 rows, 1,050 cells, 56 rows on folios, 3 tries of the column of words, 6 pairs of rings without text. Cracks 1 and 2 are chosen after looking. The cuts "without the union of hands" and "without hand 5" for crack 1 I added only after the first result.
+- **Six forms of the text are not six independent measurements** and the texts "hands 1, 2 and 3" are a union of three other columns.
+- **Two rings against each other:** the negative result is weak (see the check). Turns in steps of 2°; "against" is the cell into which the centre of the sign falls.
+- **The reading of the wheel** is one (RemoteFox); other readings of the transcription for the fourth ring, which changed the result of I70, I did not try. Crack 2 stands entirely on the fourth ring.
+- **Input only single signs.** A word of a ring as input (by its last sign) was not tried.
+- **State only one sign** (first sign of the line, last sign of the word two back, sign of the column). The condition for rules with a state is the last sign of the previous word, not the whole word.
+- **The measure** is simplified (the spread counted by inputs, without pages); against real dealing it fits to a few tenths of a deviation and on both sides of the comparison it is the same.
+- Hand 5 has 646 seams. f49v 26 lines, f66r 32.
+- No review.
 
-## Co bych zkoušela dál
+## What I would try next
 
-1. **Stopa 1 s celým slovem v podmínce** (jako I36): jestli po odečtení toho, co o začátku říká celé předchozí slovo, na pořadí řady ještě něco zbude. A jestli je posun uvnitř ruky stálý po stránkách a arších, nebo se mění (pak by to bylo nastavení, a šlo by ho hledat jako v I50 až I52).
-2. **Stopa 2 řečená předem na jiném textu:** popisky a kruhy ruky 1 a ruky 4, které v hledání nebyly, a druhá čtení čtvrtého prstence. Pravidlo je teď pevné („o dvě místa dál“), takže zkouška nemá žádné hledání.
-3. **Dva prstence proti sobě s menší rodinou:** jen řada a čtvrtý prstenec (360 pravidel místo 2 160), aby test viděl pravidlo pod 37 % slov.
-4. **Sloupec slov f66r:** zkouška „dva znaky proti sobě“ s druhými čteními znaků sloupce (169 jako 170, 195 jako 172) a s pořadím znaků ve skupině pevným, ne v obou směrech.
+1. **Crack 1 with the whole word in the condition** (as I36): whether after subtracting what the whole previous word says about the start, anything is left for the order of the row. And whether the shift inside a hand is fixed by pages and sheets, or changes (then it would be a setting, and could be searched as in I50 to I52).
+2. **Crack 2 stated in advance on another text:** labels and circles of hand 1 and hand 4, which were not in the search, and other readings of the fourth ring. The rule is now fixed ("two places further"), so the try has no search.
+3. **Two rings against each other with a smaller family:** only the row and the fourth ring (360 rules instead of 2,160), so that the test sees a rule below 37 % of words.
+4. **The column of words of f66r:** the try "two signs against each other" with other readings of the signs of the column (169 as 170, 195 as 172) and with the order of signs in a group fixed, not in both directions.
 
-## Soubory
+## Files
 
-`scripts/archive/wheel_rotation_search.py`, `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` (znaky rozdané mezi všechna místa prstence), `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt` (přepínač `--within`: jen mezi místa téhož druhu). Každý běh trvá asi šest minut, bez `Pool`.
+`scripts/archive/wheel_rotation_search.py`, `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` (signs dealt among all places of the ring), `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt` (switch `--within`: only among places of the same kind). Each run takes about six minutes, without `Pool`.

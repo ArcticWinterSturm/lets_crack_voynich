@@ -1,295 +1,295 @@
-# Co dělá znak před řádkem se slovy řádku: f66r a f49v (8. 10. 2026)
+# What the sign before a line does to the words of the line: f66r and f49v (8 Oct 2026)
 
-**Výsledek: slabé. Tabulka „znak → co se stane“ z těch dvou listů nevychází.** Ze 147 měr vyšlo pod 5 % dvanáct (náhodou by jich bylo asi 7,4) a pod 1 % jedna (náhodou asi 1,5); nejvzácnější výsledek má 0,96 % a po vynásobení počtem měr z něj nezbyde nic. Kontrola říká, co to znamená: pravidlo, které by u znaku se čtyřmi řádky měnilo koncovku všech slov, by postup našel v 97 až 100 % běhů, znak přidaný před čtvrtinu slov ve 100 %; pravidlo u znaku s jedním řádkem nenajde nikdy. Teorie 1 („znak z kola říká, co se v řádcích vedle slova nepíše“) má stopu ve správném směru (16 slov proti 27,7), ale jen na 3,7 %.
+**Result: weak. The table "sign → what happens" does not come out from those two folios.** Of 147 measures twelve came out under 5 % (by chance there would be about 7.4) and one under 1 % (by chance about 1.5); the rarest result is 0.96 % and after multiplying by the number of measures nothing is left of it. The check says what that means: a rule that would change the ending of all words at a sign with four lines would be found by the procedure in 97 to 100 % of runs, a sign added before a quarter of the words in 100 %; a rule at a sign with one line it never finds. Theory 1 ("a sign from the wheel says what is not written in the lines next to the word") has a crack in the right direction (16 words against 27.7), but only at 3.7 %.
 
-Teorie 1 pracovní stránky `remotefox_analyza_spojeni_dokumentu.md`. Skript `scripts/archive/analysis/f66r_line_parts.py`, výpis `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run.txt`; první běh s chybou v jedné míře je `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run_first.txt`. Čísla jsou opsaná z výpisu. Běh trvá 2 min 50 s, když stroj nedělá nic jiného. Bez recenze.
+Theory 1 of the working page `remotefox_analyza_spojeni_dokumentu.md`. The script `scripts/archive/analysis/f66r_line_parts.py`, the printout `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run.txt`; the first run with an error in one measure is `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run_first.txt`. The numbers are copied from the printout. A run takes 2 min 50 s when the machine does nothing else. No review.
 
-## Co je co
+## What is what
 
-- **f66r:** 32 řádků, u každého jeden znak sloupce (párování podle výšky z `f66r_figure.transcript`); dva znaky sloupce řádek nemají (`o` mezi třetím a čtvrtým odstavcem, `t` u řádku 24) a vypadly. Znaky s víc řádky: `y`, `o`, `d`, `f` po čtyřech, `x` tři, `s` a `sh` po dvou; devět znaků má jeden řádek (`169`, `air`, `c`, `172`, `195`, `l`, `r`, `t`, `p`).
-- **f49v:** 26 řádků, sloupec jak ho čte `column_f49v.py` (`f` = `p`, `@192` = `r`): `y` 5 řádků, `e` 4, `p`, `o`, `r`, `140` po třech, `k` dva, `s`, `164`, `d` po jednom.
-- **Blok** (jen f66r): řádky, které vlastní slovo sloupce; jeho položka čtvrtého prstence podle I70.
-- **Nula:** znaky rozdané znovu mezi řádky listu (5 000krát v textu, jak je psán, 1 000krát v ostatních podobách); u bloků položky rozdané znovu mezi bloky. Řádky zůstávají celé.
-- **Podoby textu:** všech šest (`metrics.STACKS`), f66r navíc ve slovech přepisu řezaných jen na jistých mezerách (tak počítaly rychlé počty).
-- Pravidlo jednoho znaku jde hledat jen u znaku s aspoň dvěma řádky, tedy u sedmi znaků na každém listu.
+- **f66r:** 32 lines, each with one sign of the column (pairing by height from `f66r_figure.transcript`); two signs of the column have no line (`o` between the third and fourth paragraph, `t` at line 24) and dropped out. Signs with more lines: `y`, `o`, `d`, `f` four each, `x` three, `s` and `sh` two each; nine signs have one line (`169`, `air`, `c`, `172`, `195`, `l`, `r`, `t`, `p`).
+- **f49v:** 26 lines, the column as `column_f49v.py` reads it (`f` = `p`, `@192` = `r`): `y` 5 lines, `e` 4, `p`, `o`, `r`, `140` three each, `k` two, `s`, `164`, `d` one each.
+- **Block** (only f66r): the lines that own a word of the column; its item of the fourth ring according to I70.
+- **Null:** signs redealt among the lines of the folio (5,000 times in the text as written, 1,000 times in the other forms); for blocks the items redealt among blocks. The lines stay whole.
+- **Forms of the text:** all six (`metrics.STACKS`), f66r in addition in words of the transcription cut only at certain spaces (as the quick counts did).
+- A rule of one sign can be searched only for a sign with at least two lines, i.e. for seven signs on each folio.
 
-## Předpověď a jak dopadla
+## Prediction and how it came out
 
-Zapsaná v docstringu před prvním během.
+Written in the docstring before the first run.
 
-| předpověď | dopadla |
+| prediction | how it came out |
 |---|---|
-| žádná celá tabulka ani záměna není po vynásobení počtem měr vzácnější než 5 % | vyšla (nejmenší 7,5 %, záměny od 11 %) |
-| rychlý počet „končí položkou prstence: 11 proti 23“ se při rozdání položek mezi bloky rozplyne nad 5 % | nevyšla: 16 proti 27,7, tolik nebo míň ve 3,7 % rozdání (oba konce 7,4 %); bez položky `y` 12 proti 17,4 (15,5 %) |
-| slova začínající znakem svého řádku zůstanou na f66r v přebytku, f49v to nezopakuje | zčásti: ve vlastním řádku přebytek není (15 proti 16,1); je v řádku pod znakem (25 proti 15,6; 3,4 %) a f49v tam má opak (0 proti 3,5; 1,7 %) |
-| společné znaky neposouvají části na obou listech stejně | skoro: jádro 0,96 % a začátek 2,7 %, obojí táhne znak `s`, který má na f49v jeden řádek |
-| kniha kandidáty z listů neukáže | vyšla (všechno do 2,3 rozptylu, a to největší jde opačným směrem než list) |
-| kontrola: plná záměna u znaku se čtyřmi řádky je vidět skoro vždy, poloviční asi v polovině běhů, u znaku se dvěma řádky zřídka | první dvě vyšly (97 až 100 %; 74 %); třetí ne, plnou záměnu u znaku se dvěma řádky vidí f66r v 90 % běhů |
+| no whole table or substitution is rarer than 5 % after multiplying by the number of measures | came out (the smallest 7.5 %, substitutions from 11 %) |
+| the quick count "ends with a ring item: 11 against 23" dissolves above 5 % when items are redealt among blocks | did not come out: 16 against 27.7, that much or fewer in 3.7 % of dealings (both ends 7.4 %); without the item `y` 12 against 17.4 (15.5 %) |
+| words beginning with the sign of their line stay in surplus on f66r, f49v does not repeat it | partly: in its own line there is no surplus (15 against 16.1); there is in the line under the sign (25 against 15.6; 3.4 %) and f49v has the opposite there (0 against 3.5; 1.7 %) |
+| common signs do not shift parts equally on both folios | nearly: core 0.96 % and start 2.7 %, both pulled by the sign `s`, which has one line on f49v |
+| the book does not show candidates from the folios | came out (everything within 2.3 of spread, and the largest goes the opposite way from the folio) |
+| check: full substitution at a sign with four lines is seen almost always, half about in half of the runs, at a sign with two lines rarely | the first two came out (97 to 100 %; 74 %); the third did not, full substitution at a sign with two lines is seen by f66r in 90 % of runs |
 
-## Co vyšlo
+## What came out
 
-### 1. Znak a části slov: celé tabulky
+### 1. Sign and parts of words: whole tables
 
-V kolika procentech rozdání vyjde tabulka „znak × hodnota části“ stejně nerovná nebo nerovnější (jak je psán; v závorce rozsah přes ostatní podoby):
+In what percentage of dealings the table "sign × value of the part" comes out equally uneven or more uneven (as written; in parentheses the range over the other forms):
 
-| část | f66r | f49v |
+| part | f66r | f49v |
 |---|---|---|
-| začátek | 89,7 % (81,4 až 95,7) | 42,4 % (9,2 až 30,1) |
-| jádro | 78,5 % (53,4 až 89,6) | 33,9 % (15,5 až 67,1) |
-| koncovka | 88,3 % (72,6 až 97,6) | 30,0 % (10,5 až 31,1) |
-| první glyf | 78,9 % (82,5 až 96,0) | 45,5 % (23,1 až 36,8) |
-| poslední glyf | 88,6 % (64,9 až 99,8) | 7,9 % (7,4 až 26,6) |
-| glyf kdekoli ve slově | 99,9 % (99,7 až 100,0) | 11,8 % (6,5 až 8,0) |
-| první glyf řádku | 32,5 % (31,0 až 76,3) | 28,7 % (13,4 až 14,8) |
-| poslední glyf řádku | 24,2 % (23,5 až 29,0) | 7,5 % (1,0 až 1,4) |
+| start | 89.7 % (81.4 to 95.7) | 42.4 % (9.2 to 30.1) |
+| core | 78.5 % (53.4 to 89.6) | 33.9 % (15.5 to 67.1) |
+| ending | 88.3 % (72.6 to 97.6) | 30.0 % (10.5 to 31.1) |
+| first glyph | 78.9 % (82.5 to 96.0) | 45.5 % (23.1 to 36.8) |
+| last glyph | 88.6 % (64.9 to 99.8) | 7.9 % (7.4 to 26.6) |
+| glyph anywhere in a word | 99.9 % (99.7 to 100.0) | 11.8 % (6.5 to 8.0) |
+| first glyph of the line | 32.5 % (31.0 to 76.3) | 28.7 % (13.4 to 14.8) |
+| last glyph of the line | 24.2 % (23.5 to 29.0) | 7.5 % (1.0 to 1.4) |
 
-- **Na f66r znak o žádné části slov neříká nic,** a tabulky jsou dokonce rovnější než náhoda (viz bod 7).
-- **Na f49v vyčnívá poslední glyf řádku** (1 % v pěti podobách z šesti; viz bod 6).
+- **On f66r the sign says nothing about any part of words,** and the tables are even more even than chance (see point 7).
+- **On f49v the last glyph of the line stands out** (1 % in five forms of six; see point 6).
 
-### 2. Tabulka „znak → co chybí a co přebývá“
+### 2. The table "sign → what is missing and what is in surplus"
 
-Nejvzácnější úbytek a přebytek každého znaku (počet slov jeho řádků proti průměru rozdání; v závorce podíl rozdání s tolika nebo míň, u přebytku s tolika nebo víc). Text, jak je psán; 462 políček na f66r a 294 na f49v.
+The rarest deficit and surplus of each sign (the count of words of its lines against the average of the dealings; in parentheses the share of dealings with that many or fewer, for a surplus with that many or more). Text as written; 462 cells on f66r and 294 on f49v.
 
-| list | znak | řádků | chybí | přebývá |
+| folio | sign | lines | missing | in surplus |
 |---|---|---|---|---|
-| f66r | `y` | 4 | koncovka `ol` 0 proti 2,7 (6,7 %) | glyf `f` kdekoli 5 proti 1,0 (4,6 %) |
-| f66r | `o` | 4 | koncovka `dy` 0 proti 5,5 (0,40 %) | koncovka `ol` 6 proti 2,8 (5,4 %) |
-| f66r | `d` | 4 | glyf `s` kdekoli 0 proti 1,5 (16,7 %) | glyf `y` kdekoli 25 proti 21,4 (24,7 %) |
-| f66r | `f` | 4 | koncovka `r` 0 proti 1,9 (16,3 %) | koncovka `y` 11 proti 6,2 (4,2 %) |
-| f66r | `x` | 3 | jádro `k` 0 proti 2,6 (9,3 %) | koncovka `edy` 7 proti 3,4 (5,1 %) |
-| f66r | `s` | 2 | první glyf `sh` 0 proti 3,1 (3,5 %) | začátek `d` 9 proti 2,7 (4,6 %) |
-| f66r | `sh` | 2 | glyf `sh` kdekoli 1 proti 4,1 (4,7 %) | první glyf `a` 3 proti 0,6 (2,9 %) |
-| f49v | `y` | 5 | glyf `l` kdekoli 2 proti 5,8 (7,3 %) | bez jádra 10 proti 4,7 (1,2 %) |
-| f49v | `e` | 4 | poslední glyf `o` 1 proti 3,2 (11,3 %) | jádro `ch` 8 proti 2,8 (1,6 %) |
-| f49v | `p` | 3 | poslední glyf `n` 0 proti 3,1 (3,3 %) | glyf `sh` kdekoli 4 proti 1,9 (14,0 %) |
-| f49v | `o` | 3 | první glyf `ch` 1 proti 6,5 (2,0 %) | první glyf `sh` 4 proti 1,2 (1,8 %) |
-| f49v | `r` | 3 | glyf `a` kdekoli 1 proti 4,3 (6,7 %) | glyf `cth` kdekoli 4 proti 0,6 (0,14 %) |
-| f49v | `140` | 3 | bez jádra 1 proti 2,9 (20,6 %) | glyf `i` kdekoli 3 proti 0,6 (11,4 %) |
-| f49v | `k` | 2 | bez jádra 0 proti 1,9 (15,6 %) | první glyf `ch` 8 proti 4,3 (10,4 %) |
+| f66r | `y` | 4 | ending `ol` 0 against 2.7 (6.7 %) | glyph `f` anywhere 5 against 1.0 (4.6 %) |
+| f66r | `o` | 4 | ending `dy` 0 against 5.5 (0.40 %) | ending `ol` 6 against 2.8 (5.4 %) |
+| f66r | `d` | 4 | glyph `s` anywhere 0 against 1.5 (16.7 %) | glyph `y` anywhere 25 against 21.4 (24.7 %) |
+| f66r | `f` | 4 | ending `r` 0 against 1.9 (16.3 %) | ending `y` 11 against 6.2 (4.2 %) |
+| f66r | `x` | 3 | core `k` 0 against 2.6 (9.3 %) | ending `edy` 7 against 3.4 (5.1 %) |
+| f66r | `s` | 2 | first glyph `sh` 0 against 3.1 (3.5 %) | start `d` 9 against 2.7 (4.6 %) |
+| f66r | `sh` | 2 | glyph `sh` anywhere 1 against 4.1 (4.7 %) | first glyph `a` 3 against 0.6 (2.9 %) |
+| f49v | `y` | 5 | glyph `l` anywhere 2 against 5.8 (7.3 %) | without a core 10 against 4.7 (1.2 %) |
+| f49v | `e` | 4 | last glyph `o` 1 against 3.2 (11.3 %) | core `ch` 8 against 2.8 (1.6 %) |
+| f49v | `p` | 3 | last glyph `n` 0 against 3.1 (3.3 %) | glyph `sh` anywhere 4 against 1.9 (14.0 %) |
+| f49v | `o` | 3 | first glyph `ch` 1 against 6.5 (2.0 %) | first glyph `sh` 4 against 1.2 (1.8 %) |
+| f49v | `r` | 3 | glyph `a` anywhere 1 against 4.3 (6.7 %) | glyph `cth` anywhere 4 against 0.6 (0.14 %) |
+| f49v | `140` | 3 | without a core 1 against 2.9 (20.6 %) | glyph `i` anywhere 3 against 0.6 (11.4 %) |
+| f49v | `k` | 2 | without a core 0 against 1.9 (15.6 %) | first glyph `ch` 8 against 4.3 (10.4 %) |
 
-- **Tabulka existuje, ale není to pravidlo.** Mezi stovkami políček má stejně odlehlé nebo odlehlejší políčko někde v tabulce 32,4 % rozdání na f66r (ostatní podoby 28,9 až 79,6 %) a 15,6 % na f49v (14,8 až 29,5 %).
-- **Nejsilnější políčko f66r:** u znaku `o` (řádky 2, 7, 24, 29) není ani jedno slovo s koncovkou `dy`, kde by jich bylo 5,5. Na f49v u `o` nic takového (tam chybí `ch` na začátku slova).
-- **Stejný znak nedělá na obou listech totéž:** `y` má na f66r navíc `f` a `p` (dva z jeho čtyř řádků otvírají odstavec), na f49v slova bez jádra; `o` na f66r ztrácí `dy`, na f49v `ch`.
+- **The table exists, but it is not a rule.** Among hundreds of cells an equally outlying or more outlying cell somewhere in the table has 32.4 % of dealings on f66r (other forms 28.9 to 79.6 %) and 15.6 % on f49v (14.8 to 29.5 %).
+- **The strongest cell of f66r:** at the sign `o` (lines 2, 7, 24, 29) there is not a single word with the ending `dy`, where 5.5 would be. On f49v nothing like that at `o` (there `ch` is missing at the start of a word).
+- **The same sign does not do the same on both folios:** `y` has on f66r in addition `f` and `p` (two of its four lines open a paragraph), on f49v words without a core; `o` on f66r loses `dy`, on f49v `ch`.
 
-### 3. Nahrazuje se u znaku jedna hodnota jinou?
+### 3. Is one value replaced by another at a sign?
 
-Největší záměna listu (hodnota, která u znaku nejvíc ubyla, a hodnota, která nejvíc přibyla; velikost je menší z obou rozdílů) a jak často ji rozdání dá stejně velkou nebo větší:
+The largest substitution of the folio (the value that decreased most at a sign and the value that increased most; the size is the smaller of the two differences) and how often a dealing gives it equally large or larger:
 
-| list | část | u znaku | ubylo | přibylo | slov | stejně nebo víc (rozsah přes podoby) |
+| folio | part | at sign | decreased | increased | words | equal or more (range over forms) |
 |---|---|---|---|---|---|---|
-| f66r | začátek | `x` | `qo` | bez začátku | 3,0 | 89,6 % (59,6 až 94,9) |
-| f66r | koncovka | `o` | `dy` | `ol` | 3,3 | 48,8 % (36,6 až 95,9) |
-| f66r | první glyf | `s` | `sh` | `d` | 3,1 | 81,4 % (61,8 až 98,4) |
-| f66r | poslední glyf | `o` | `y` | `l` | 2,5 | 86,7 % (64,3 až 84,0) |
-| f49v | začátek | `o` | bez začátku | `qo` | 1,7 | 58,9 % (29,7 až 75,2) |
-| f49v | koncovka | `y` | `ol` | bez koncovky | 2,6 | 31,0 % (20,8 až 63,7) |
-| f49v | první glyf | `o` | `ch` | `sh` | 2,9 | 11,3 % (18,3 až 44,5) |
-| f49v | poslední glyf | `e` | `o` | `l` | 2,2 | 50,0 % (27,9 až 72,3) |
+| f66r | start | `x` | `qo` | without a start | 3.0 | 89.6 % (59.6 to 94.9) |
+| f66r | ending | `o` | `dy` | `ol` | 3.3 | 48.8 % (36.6 to 95.9) |
+| f66r | first glyph | `s` | `sh` | `d` | 3.1 | 81.4 % (61.8 to 98.4) |
+| f66r | last glyph | `o` | `y` | `l` | 2.5 | 86.7 % (64.3 to 84.0) |
+| f49v | start | `o` | without a start | `qo` | 1.7 | 58.9 % (29.7 to 75.2) |
+| f49v | ending | `y` | `ol` | without an ending | 2.6 | 31.0 % (20.8 to 63.7) |
+| f49v | first glyph | `o` | `ch` | `sh` | 2.9 | 11.3 % (18.3 to 44.5) |
+| f49v | last glyph | `e` | `o` | `l` | 2.2 | 50.0 % (27.9 to 72.3) |
 
-- **Žádná záměna není větší, než dá náhoda.** Největší přesouvají dvě až tři slova.
+- **No substitution is larger than chance gives.** The largest move two to three words.
 
-### 4. Znak sám ve slovech řádku (přepočet rychlých počtů)
+### 4. The sign itself in the words of the line (recount of the quick counts)
 
-| co se počítá | f66r: pozorováno / rozdání (míň; víc) | f49v: pozorováno / rozdání (míň; víc) |
+| what is counted | f66r: observed / dealings (fewer; more) | f49v: observed / dealings (fewer; more) |
 |---|---|---|
-| slov, která znakem začínají, vlastní řádek | 15 / 16,1 (48,1 %; 61,9 %) | 6 / 3,6 (95,6 %; 11,3 %) |
-| totéž, řádek nad znakem | 18 / 15,8 (74,6 %; 32,5 %) | 4 / 3,2 (80,0 %; 41,8 %) |
-| totéž, řádek pod znakem | 25 / 15,6 (97,9 %; 3,4 %) | 0 / 3,5 (1,7 %; 100,0 %) |
-| slov, která znakem končí, vlastní řádek | 18 / 25,2 (6,6 %; 96,0 %) | 11 / 11,7 (47,1 %; 66,1 %) |
-| slov, která znak obsahují | 65 / 71,6 (18,5 %; 85,1 %) | 27 / 30,5 (23,8 %; 83,3 %) |
-| řádků, kde znak vůbec není | 12 / 11,2 (82,0 %; 41,7 %) | 10 / 7,7 (95,0 %; 13,7 %) |
-| řádků, jejichž první slovo znakem začíná | 2 / 2,2 | 1 / 0,9 |
-| znak před prvním slovem řádku dá slovo knihy | 4 z 32 / 5,2 (32,4 %; 87,1 %) | 2 z 26 / 2,9 (36,7 %; 87,9 %) |
+| words that begin with the sign, own line | 15 / 16.1 (48.1 %; 61.9 %) | 6 / 3.6 (95.6 %; 11.3 %) |
+| the same, line above the sign | 18 / 15.8 (74.6 %; 32.5 %) | 4 / 3.2 (80.0 %; 41.8 %) |
+| the same, line under the sign | 25 / 15.6 (97.9 %; 3.4 %) | 0 / 3.5 (1.7 %; 100.0 %) |
+| words that end with the sign, own line | 18 / 25.2 (6.6 %; 96.0 %) | 11 / 11.7 (47.1 %; 66.1 %) |
+| words that contain the sign | 65 / 71.6 (18.5 %; 85.1 %) | 27 / 30.5 (23.8 %; 83.3 %) |
+| lines where the sign is not at all | 12 / 11.2 (82.0 %; 41.7 %) | 10 / 7.7 (95.0 %; 13.7 %) |
+| lines whose first word begins with the sign | 2 / 2.2 | 1 / 0.9 |
+| the sign before the first word of the line gives a word of the book | 4 of 32 / 5.2 (32.4 %; 87.1 %) | 2 of 26 / 2.9 (36.7 %; 87.9 %) |
 
-- **Rychlý počet „končí znakem svého řádku 16 proti 23“ sedí** (na jistých mezerách 16 proti 23,5), ale tak málo vyjde v 5,5 až 6,6 % rozdání; na f49v nic.
-- **Rychlý počet „začínají znakem 10 % proti 5 %“ byl řádek pod znakem, ne řádek znaku:** 25 proti 15,6 (3,4 %). Na f49v je tam opak, žádné slovo proti 3,5. Dva listy, dva směry.
-- **Znak není písmeno před prvním slovem řádku napsané stranou:** slovo knihy tak vznikne v 4 řádcích z 32 a 2 z 26, při rozdání znaků stejně.
+- **The quick count "ends with the sign of its line 16 against 23" fits** (at certain spaces 16 against 23.5), but so few comes out in 5.5 to 6.6 % of dealings; on f49v nothing.
+- **The quick count "begin with the sign 10 % against 5 %" was the line under the sign, not the line of the sign:** 25 against 15.6 (3.4 %). On f49v there is the opposite, no word against 3.5. Two folios, two directions.
+- **The sign is not a letter written aside before the first word of the line:** a word of the book arises in 4 lines of 32 and 2 of 26, the same at a dealing of signs.
 
-### 5. Slovo sloupce a jeho položka čtvrtého prstence (teorie 1)
+### 5. A word of the column and its item of the fourth ring (theory 1)
 
-| co se počítá | pozorováno | při rozdání | tolik nebo míň | pořadí mezi posuny sloupce | rozsah „tolik nebo míň“ přes podoby |
+| what is counted | observed | at dealing | that much or fewer | rank among shifts of the column | range of "that much or fewer" over forms |
 |---|---|---|---|---|---|
-| slov bloku, která končí položkou prstence | 16 | 27,7 | 3,7 % | 1. z 15 | 2,7 až 7,0 % |
-| totéž bez položky `y` | 12 | 17,4 | 15,5 % | 1. z 15 | 15,0 až 22,4 % |
-| slov, která položkou začínají | 6 | 8,9 | 27,4 % | 4. z 15 | 28,3 až 53,1 % |
-| slov, která položku obsahují | 40 | 54,4 | 6,6 % | 2. z 15 | 5,4 až 7,3 % |
-| slov se stejným začátkem jako slovo sloupce | 40 | 50,6 | 13,3 % | 2. z 15 | 3,8 až 16,6 % |
-| slov se stejnou koncovkou | 28 | 34,2 | 12,6 % | 2. z 15 | 11,9 až 30,8 % |
-| slov se stejným posledním glyfem | 72 | 86,6 | 4,3 % | 1. z 15 | 5,7 až 14,7 % |
-| slov se stejným jádrem | 10 | 7,6 | 81,5 % | 11. z 15 | |
-| slov se stejným prvním glyfem | 24 | 20,8 | 76,7 % | 11. z 15 | |
-| slov v rámu (začíná položkou, končí znakem řádku, nebo obráceně) | 1 | 2,2 | 36,7 % | | |
+| words of the block that end with a ring item | 16 | 27.7 | 3.7 % | 1st of 15 | 2.7 to 7.0 % |
+| the same without the item `y` | 12 | 17.4 | 15.5 % | 1st of 15 | 15.0 to 22.4 % |
+| words that begin with the item | 6 | 8.9 | 27.4 % | 4th of 15 | 28.3 to 53.1 % |
+| words that contain the item | 40 | 54.4 | 6.6 % | 2nd of 15 | 5.4 to 7.3 % |
+| words with the same start as the word of the column | 40 | 50.6 | 13.3 % | 2nd of 15 | 3.8 to 16.6 % |
+| words with the same ending | 28 | 34.2 | 12.6 % | 2nd of 15 | 11.9 to 30.8 % |
+| words with the same last glyph | 72 | 86.6 | 4.3 % | 1st of 15 | 5.7 to 14.7 % |
+| words with the same core | 10 | 7.6 | 81.5 % | 11th of 15 | |
+| words with the same first glyph | 24 | 20.8 | 76.7 % | 11th of 15 | |
+| words in a frame (begins with the item, ends with the sign of the line, or reversed) | 1 | 2.2 | 36.7 % | | |
 
-- **Stopa teorie 1 drží směr:** slov, která končí položkou prstence svého bloku, je 16 tam, kde rozdání položek dá 27,7 (na jistých mezerách 13 proti 24,7; rychlý počet měl 11 proti 23). Tak málo vyjde ve 3,7 % rozdání a ze všech patnácti posunů sloupce položek je skutečná poloha nejnižší.
-- **Zčásti stojí na jedné položce:** `y` leží na bloku `saly` (řádky 13 a 14, krátký řádek a první řádek odstavce), kde končí na `y` 4 slova z 18. Bez `y` je to 12 proti 17,4 (15,5 %).
-- **Konce slov a slovo sloupce jdou proti sobě obecněji:** slova bloku mají řidčeji stejný poslední glyf (72 proti 86,6), stejnou koncovku i stejný začátek jako slovo sloupce. Jsou to míry, které se překrývají (sedm slov sloupce končí na `y`), ne čtyři nezávislé nálezy.
-- **Kontrola:** pravidlo „slovo, které končí položkou svého bloku, se píše bez ní“ uvidí míra ve 31 % běhů, když platí ve čtvrtině slov, v 70 % v polovině, ve 100 % ve všech; bez pravidla ve 4 %. Úbytek 16 proti 27,7 odpovídá pravidlu ve čtvrtině až polovině slov, nebo náhodě jedné z pětadvaceti.
+- **The crack of theory 1 holds the direction:** words that end with the ring item of their block are 16 where a dealing of items gives 27.7 (at certain spaces 13 against 24.7; the quick count had 11 against 23). So few comes out in 3.7 % of dealings and of all fifteen shifts of the column of items the real position is the lowest.
+- **Partly it stands on one item:** `y` lies on the block `saly` (lines 13 and 14, a short line and the first line of a paragraph), where 4 words of 18 end in `y`. Without `y` it is 12 against 17.4 (15.5 %).
+- **Word ends and the word of the column go against each other more generally:** words of the block less often have the same last glyph (72 against 86.6), the same ending and the same start as the word of the column. These are measures that overlap (seven words of the column end in `y`), not four independent findings.
+- **Check:** the rule "a word that ends with the item of its block is written without it" the measure sees in 31 % of runs when it holds in a quarter of the words, in 70 % at half, in 100 % at all; without a rule in 4 %. The deficit 16 against 27.7 corresponds to the rule in a quarter to a half of the words, or to chance of one in twenty-five.
 
-Po blocích (jak je psán; v závorce jisté mezery):
+By blocks (as written; in parentheses certain spaces):
 
-| slovo sloupce | položka | slov v bloku | končí položkou | kdyby tu ležela jiná položka (průměr) |
+| word of the column | item | words in the block | ends with the item | if another item lay here (average) |
 |---|---|---|---|---|
-| `rary` | `r` | 18 (18) | 2 (2) | 1,5 (1,5) |
-| `sals` | `l` | 21 (18) | 2 (1) | 1,7 (1,5) |
-| `qor` | `x` | 19 (19) | 0 (0) | 1,4 (1,4) |
-| `dary` | `k` | 18 (18) | 0 (0) | 1,7 (1,7) |
-| `ykeol` | `l` | 30 (24) | 3 (2) | 2,7 (2,2) |
-| `saly` | `y` | 18 (16) | 4 (4) | 1,8 (1,7) |
-| `salf` | `s` | 21 (19) | 0 (0) | 2,2 (1,9) |
-| `fary` | `f` | 7 (4) | 0 (0) | 0,9 (0,3) |
-| `qotesy` | `c` | 30 (27) | 0 (0) | 3,1 (2,8) |
-| `ykaly` | `170` | 21 (21) | 0 (0) | 2,3 (2,3) |
-| `doly` | `d` | 10 (8) | 1 (0) | 0,8 (0,5) |
-| `saiin` | `aiin` | 31 (25) | 2 (2) | 2,7 (2,1) |
-| `qokal` | `m` | 19 (19) | 0 (0) | 1,9 (1,9) |
-| `qolsa` | `r` | 26 (25) | 2 (2) | 2,7 (2,6) |
-| `raral` | `l` | 5 (5) | 0 (0) | 0,4 (0,4) |
+| `rary` | `r` | 18 (18) | 2 (2) | 1.5 (1.5) |
+| `sals` | `l` | 21 (18) | 2 (1) | 1.7 (1.5) |
+| `qor` | `x` | 19 (19) | 0 (0) | 1.4 (1.4) |
+| `dary` | `k` | 18 (18) | 0 (0) | 1.7 (1.7) |
+| `ykeol` | `l` | 30 (24) | 3 (2) | 2.7 (2.2) |
+| `saly` | `y` | 18 (16) | 4 (4) | 1.8 (1.7) |
+| `salf` | `s` | 21 (19) | 0 (0) | 2.2 (1.9) |
+| `fary` | `f` | 7 (4) | 0 (0) | 0.9 (0.3) |
+| `qotesy` | `c` | 30 (27) | 0 (0) | 3.1 (2.8) |
+| `ykaly` | `170` | 21 (21) | 0 (0) | 2.3 (2.3) |
+| `doly` | `d` | 10 (8) | 1 (0) | 0.8 (0.5) |
+| `saiin` | `aiin` | 31 (25) | 2 (2) | 2.7 (2.1) |
+| `qokal` | `m` | 19 (19) | 0 (0) | 1.9 (1.9) |
+| `qolsa` | `r` | 26 (25) | 2 (2) | 2.7 (2.6) |
+| `raral` | `l` | 5 (5) | 0 (0) | 0.4 (0.4) |
 
-Pět položek (`x`, `k`, `c`, `170`, `m`) slovo ukončit nemůže a do počtu nepřispívá nikdy; počet nesou `r`, `l`, `y`, `s`, `f`, `d`, `aiin`.
+Five items (`x`, `k`, `c`, `170`, `m`) cannot end a word and never contribute to the count; the count is carried by `r`, `l`, `y`, `s`, `f`, `d`, `aiin`.
 
-### 6. f49v: znak a konec řádku
+### 6. f49v: the sign and the end of the line
 
-Vylezlo to z celé tabulky „poslední glyf řádku“ (7,5 % v textu, jak je psán; 1,0 až 1,4 % v ostatních pěti podobách) a z okrajů řádku vůči sousedům:
+It came out of the whole table "last glyph of the line" (7.5 % in the text as written; 1.0 to 1.4 % in the other five forms) and of the edges of the line against the neighbours:
 
-| co se počítá (f49v) | pozorováno | při rozdání | tolik nebo míň | tolik nebo víc |
+| what is counted (f49v) | observed | at dealing | that much or fewer | that much or more |
 |---|---|---|---|---|
-| řádků, jejichž poslední slovo končí znakem řádku | 0 | 2,2 | 5,5 % | 100,0 % |
-| řádků, jejichž poslední slovo končí znakem řádku pod sebou | 5 | 2,2 | 99,5 % | 2,9 % |
+| lines whose last word ends with the sign of the line | 0 | 2.2 | 5.5 % | 100.0 % |
+| lines whose last word ends with the sign of the line under it | 5 | 2.2 | 99.5 % | 2.9 % |
 
-- **Řádky u `r` končí na `y` všechny tři** (`koddy`, `choky`, `chotchody`), **řádky u `y` na `y` nekončí nikdy** (pět řádků: `dam`, `chokag`, `qokg`, `s`, `daiin`), obě řádky u `k` končí na `n`.
-- **Řádek nad znakem `y` končí na `y` ve čtyřech případech z pěti.** V řadě `p o r y e ɔ` stojí `y` hned za `r`, takže je to tatáž věc jako předchozí odrážka plus jeden řádek.
-- **Co z toho jde poznat:** sloupec je pevná řada opakovaná třikrát, takže znak je totéž co místo v řadě a „tři řádky ze tří“ jsou tři opakování. Samo o sobě 3 až 4 %. Na f66r nic podobného (poslední glyf řádku 24,2 %; řádek nad znakem končí znakem 1 proti 2,3).
+- **The lines at `r` all three end in `y`** (`koddy`, `choky`, `chotchody`), **the lines at `y` never end in `y`** (five lines: `dam`, `chokag`, `qokg`, `s`, `daiin`), both lines at `k` end in `n`.
+- **The line above the sign `y` ends in `y` in four cases of five.** In the row `p o r y e ɔ` the `y` stands right after `r`, so it is the same thing as the previous bullet plus one line.
+- **What can be told from it:** the column is a fixed row repeated three times, so a sign is the same as a place in the row and "three lines of three" are three repetitions. By itself 3 to 4 %. On f66r nothing similar (last glyph of the line 24.2 %; the line above the sign ends with the sign 1 against 2.3).
 
-### 7. f66r: tabulky rovnější než náhoda
+### 7. f66r: tables more even than chance
 
-| co | pozorováno | při rozdání | tolik nebo míň | tolik nebo víc |
+| what | observed | at dealing | that much or fewer | that much or more |
 |---|---|---|---|---|
-| celá tabulka „glyf kdekoli ve slově“ (G) | 287 | 365 | 0,08 % | 99,9 % |
-| zvláštnost řádků: opakované znaky minus jednorázové | 7,0 | 0,0 | 97,7 % | 2,3 % |
-| zvláštnost řádků znaku `y` | 34,9 | 22,3 | 99,1 % | 0,86 % |
-| zvláštnost řádků znaku `s` | 40,6 | 22,3 | 99,1 % | 1,1 % |
-| dvojic slov se stejným jádrem ve dvou řádcích téhož znaku | 50 | 79,4 | 1,3 % | 98,9 % |
-| dvojic stejných slov ve dvou řádcích téhož znaku | 4 | 8,4 | 11,2 % | 95,0 % |
+| the whole table "glyph anywhere in a word" (G) | 287 | 365 | 0.08 % | 99.9 % |
+| peculiarity of lines: repeated signs minus one-off ones | 7.0 | 0.0 | 97.7 % | 2.3 % |
+| peculiarity of the lines of the sign `y` | 34.9 | 22.3 | 99.1 % | 0.86 % |
+| peculiarity of the lines of the sign `s` | 40.6 | 22.3 | 99.1 % | 1.1 % |
+| pairs of words with the same core in two lines of the same sign | 50 | 79.4 | 1.3 % | 98.9 % |
+| pairs of identical words in two lines of the same sign | 4 | 8.4 | 11.2 % | 95.0 % |
 
-- **Na f66r jsou si řádky téhož znaku méně podobné než náhodné řádky.** Tabulka glyfů je rovnější než 99,9 % rozdání a ze všech 32 posunů sloupce je skutečná poloha nejrovnější. Totéž říkal rychlý počet v I71 (0,469 proti 0,494).
-- **Dělá to rozmístění znaků, ne pravidlo ve slovech:** zvláštní řádky (první řádky odstavců, řádek `qokeeody qokeody qokeody`, řádek samých `daiin dal dol`) mají znaky, které se opakují (`y` řádky 1, 5, 14, 17; `s` řádky 3 a 19), a jednorázové znaky (`169`, `172`, `195`, `l`, `r`, `t`, `p`) stojí u běžných řádků dlouhého posledního odstavce.
-- **Proti čtení „znak je stav šifry“:** stav by dělal řádky téhož znaku podobnější (stejné slovo předlohy by se psalo stejně jen u téhož znaku). Na f66r je to obráceně. Na f49v sdílejí řádky téhož znaku jádra víc (70 proti 42,8; 0,96 %), ale jen v textu, jak je psán, a očištěném (ostatní podoby 6,1 až 20,0 %), a nese to jádro `ch` v posledním odstavci, kde se `y` a `e` opakují.
-- Druhý konec tabulek jsem začala číst až po prvním běhu; je to pohled navíc, ne předpověď.
+- **On f66r lines of the same sign are less similar to each other than random lines.** The table of glyphs is more even than 99.9 % of dealings and of all 32 shifts of the column the real position is the most even. The same was said by the quick count in I71 (0.469 against 0.494).
+- **It is done by the distribution of signs, not a rule in words:** peculiar lines (first lines of paragraphs, the line `qokeeody qokeody qokeody`, a line of only `daiin dal dol`) have signs that repeat (`y` lines 1, 5, 14, 17; `s` lines 3 and 19), and one-off signs (`169`, `172`, `195`, `l`, `r`, `t`, `p`) stand at ordinary lines of the long last paragraph.
+- **Against the reading "the sign is the state of a cipher":** a state would make lines of the same sign more similar (the same word of the source would be written the same only at the same sign). On f66r it is the other way round. On f49v lines of the same sign share cores more (70 against 42.8; 0.96 %), but only in the text as written and the cleaned one (other forms 6.1 to 20.0 %), and it is carried by the core `ch` in the last paragraph, where `y` and `e` repeat.
+- I began reading the other end of the tables only after the first run; it is an extra view, not a prediction.
 
-### 8. Dělají stejné znaky na obou listech totéž?
+### 8. Do the same signs do the same on both folios?
 
-Společné znaky (řádků f66r / f49v): `d` 4 / 1, `o` 4 / 3, `p` 5 / 3 (`f` a `p` jako jeden), `r` 1 / 3, `s` 2 / 1, `y` 4 / 5.
+Common signs (lines of f66r / f49v): `d` 4 / 1, `o` 4 / 3, `p` 5 / 3 (`f` and `p` as one), `r` 1 / 3, `s` 2 / 1, `y` 4 / 5.
 
-| část | součet | stejně nebo víc (jak je psán) | ostatní podoby |
+| part | sum | equal or more (as written) | other forms |
 |---|---|---|---|
-| začátek | 0,132 | 2,7 % | 2,1 až 15,8 % |
-| jádro | 0,071 | 0,96 % | 0,40 až 2,9 % |
-| koncovka | 0,010 | 41,3 % | 32,4 až 58,5 % |
-| první glyf | 0,083 | 9,1 % | 3,2 až 10,8 % |
-| poslední glyf | 0,075 | 10,2 % | 10,2 až 22,1 % |
-| první glyf řádku | 0,101 | 31,1 % | 60,2 až 60,6 % |
-| poslední glyf řádku | 0,284 | 21,6 % | 22,5 až 25,9 % |
+| start | 0.132 | 2.7 % | 2.1 to 15.8 % |
+| core | 0.071 | 0.96 % | 0.40 to 2.9 % |
+| ending | 0.010 | 41.3 % | 32.4 to 58.5 % |
+| first glyph | 0.083 | 9.1 % | 3.2 to 10.8 % |
+| last glyph | 0.075 | 10.2 % | 10.2 to 22.1 % |
+| first glyph of the line | 0.101 | 31.1 % | 60.2 to 60.6 % |
+| last glyph of the line | 0.284 | 21.6 % | 22.5 to 25.9 % |
 
-- **Nejvzácnější výsledek celé práce je tady (jádro, 0,96 %), a stojí na jednom řádku.** Táhne ho znak `s`: na f66r má 9 slov z 22 začátek `d` (41 % proti 14 % na listu) a 7 bez jádra, na f49v 2 slova ze 4. Jsou to řádky plné `daiin`, `dal`, `dol`: f66r řádek 19 (`sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor`) a jediný řádek `s` na f49v (`qoteees cheo daiin,dol`).
-- **Kontrola:** stejná záměna zasazená pod `y` na obou listech je touhle mírou vidět v 76 % běhů, když platí ve všech slovech, a v 19 až 22 %, když v polovině. Míra mezi listy tedy vidí jen plné pravidlo.
+- **The rarest result of the whole work is here (core, 0.96 %), and it stands on one line.** It is pulled by the sign `s`: on f66r 9 words of 22 have the start `d` (41 % against 14 % on the folio) and 7 are without a core, on f49v 2 words of 4. These are lines full of `daiin`, `dal`, `dol`: f66r line 19 (`sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor`) and the only line of `s` on f49v (`qoteees cheo daiin,dol`).
+- **Check:** the same substitution planted under `y` on both folios is seen by this measure in 76 % of runs when it holds in all words, and in 19 to 22 % when in half. The measure between folios thus sees only a full rule.
 
-### 9. Kandidáti na řádcích knihy
+### 9. Candidates on the lines of the book
 
-V knize je „znakem“ první glyf řádku (řádky odstavců mimo oba listy, ne první řádek odstavce, první slovo se nepočítá), nula jsou první glyfy rozdané znovu mezi řádky stránky. Odchylka v rozptylech rozdání, šest podob textu (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket):
+In the book the "sign" is the first glyph of a line (lines of paragraphs outside both folios, not the first line of a paragraph, the first word is not counted), the null is first glyphs redealt among the lines of the page. The deviation in spreads of the dealings, six forms of the text (as written / cleaned / careful cut / free cut / separate words / bucket):
 
-| odkud | znak | co | na listu | ruce 2 a 3 | ruka 1 | kdyby hodnoty bylo o čtvrtinu míň (víc) |
+| from | sign | what | on the folio | hands 2 and 3 | hand 1 | if the value were a quarter less (more) |
 |---|---|---|---|---|---|---|
-| f66r | `o` | koncovka `dy` | 0 proti 5,5 | 0,7 / 0,8 / 0,9 / 0,8 / 0,7 / 0,9 | −0,1 / −0,1 / −0,5 / −0,5 / 0,0 / 0,0 | −3,1 / −2,5 |
-| f66r | `o` | poslední glyf `y` | 11 proti 19,5 | 1,7 / 1,7 / 1,6 / 1,7 / 1,6 / 1,6 | −0,3 / −0,6 / −0,4 / −0,6 / −0,3 / −0,3 | −10,5 / −7,3 |
-| f66r | `sh` | první glyf `a` | 3 proti 0,6 | 0,8 / 0,6 / 0,3 / 0,4 / 0,1 / −0,3 | −0,2 / −0,3 / 0,3 / −0,2 / 0,1 / 0,6 | 2,7 / −0,2 |
-| f66r | `s` | první glyf `sh` | 0 proti 3,1 | 2,3 / 2,1 / 1,7 / 1,7 / 1,9 / 0,9 | 0,4 / 0,4 / 0,5 / 0,8 / 0,5 / 0,2 | −2,6 / −1,5 |
-| f66r | `s` | začátek `d` | 9 proti 2,7 | −0,4 / −0,3 / −0,5 / 0,1 / −0,2 / 0,2 | −0,7 / −0,3 / −0,5 / −0,9 / −0,6 / −0,5 | 2,0 / 1,3 |
-| f49v | `y` | bez jádra | 10 proti 4,7 | −0,7 / −0,7 / 1,5 / 1,2 / −0,1 / 0,4 | −0,8 / −0,9 / −0,7 / −0,4 / −0,7 / −0,9 | 6,1 / 6,3 |
-| f49v | `o` | první glyf `sh` | 4 proti 1,2 | −1,2 / −0,9 / −1,0 / −0,8 / −1,1 / −1,0 | 1,0 / 0,9 / 1,1 / 1,1 / 1,0 / 1,0 | 2,9 / 4,6 |
-| f49v | `o` | první glyf `ch` | 1 proti 6,5 | 0,2 / 0,2 / 0,0 / −0,3 / 0,0 / −0,4 | 1,8 / 1,5 / 1,1 / 1,0 / 1,3 / 1,3 | −5,8 / −5,2 |
-| f49v | `p` | poslední glyf `n` | 0 proti 3,1 | −1,2 / −1,0 / −1,1 / −0,8 / −1,0 / −1,0 | 0,3 / 0,4 / 0,2 / 0,3 / 0,3 / 0,3 | −3,4 / 0,3 |
-| f49v | `o` | poslední glyf `l` | 0 proti 3,1 | −0,5 / −0,6 / 0,0 / −0,2 / 0,2 / −1,5 | 0,0 / 0,1 / 0,2 / 0,0 / 0,2 / −0,4 | −4,6 / −5,5 |
-| oba listy | `s` | začátek `d` | 9 z 22; 2 ze 4 | −0,2 / −0,2 / −0,3 / 0,1 / −0,4 / 0,1 | −0,6 / −0,4 / −0,6 / −1,0 / −0,3 / −0,5 | 2,9 / 3,6 |
-| oba listy | `y` | řádek končí `s` | 2 ze 4; 1 z 5 | −1,0 / −1,1 / −1,1 / −1,0 / −1,0 / −1,2 | 1,6 / 1,2 / 1,0 / 1,2 / 1,3 / 1,2 | 0,9 / 3,8 |
-| oba listy | `s` | bez začátku | 8 z 22; 1 ze 4 | −0,1 / −0,3 / −0,1 / −0,4 / −0,3 / −0,6 | 1,1 / 0,8 / 0,4 / 0,7 / −0,1 / 0,6 | −11,8 / −5,8 |
-| oba listy | `y` | řádek končí `y` | 1 ze 4; 0 z 5 | 0,3 / 0,2 / 0,3 / 0,3 / 0,3 / 0,2 | −1,0 / −0,5 / −0,2 / −0,3 / −0,1 / −0,1 | −5,5 / −2,9 |
+| f66r | `o` | ending `dy` | 0 against 5.5 | 0.7 / 0.8 / 0.9 / 0.8 / 0.7 / 0.9 | −0.1 / −0.1 / −0.5 / −0.5 / 0.0 / 0.0 | −3.1 / −2.5 |
+| f66r | `o` | last glyph `y` | 11 against 19.5 | 1.7 / 1.7 / 1.6 / 1.7 / 1.6 / 1.6 | −0.3 / −0.6 / −0.4 / −0.6 / −0.3 / −0.3 | −10.5 / −7.3 |
+| f66r | `sh` | first glyph `a` | 3 against 0.6 | 0.8 / 0.6 / 0.3 / 0.4 / 0.1 / −0.3 | −0.2 / −0.3 / 0.3 / −0.2 / 0.1 / 0.6 | 2.7 / −0.2 |
+| f66r | `s` | first glyph `sh` | 0 against 3.1 | 2.3 / 2.1 / 1.7 / 1.7 / 1.9 / 0.9 | 0.4 / 0.4 / 0.5 / 0.8 / 0.5 / 0.2 | −2.6 / −1.5 |
+| f66r | `s` | start `d` | 9 against 2.7 | −0.4 / −0.3 / −0.5 / 0.1 / −0.2 / 0.2 | −0.7 / −0.3 / −0.5 / −0.9 / −0.6 / −0.5 | 2.0 / 1.3 |
+| f49v | `y` | without a core | 10 against 4.7 | −0.7 / −0.7 / 1.5 / 1.2 / −0.1 / 0.4 | −0.8 / −0.9 / −0.7 / −0.4 / −0.7 / −0.9 | 6.1 / 6.3 |
+| f49v | `o` | first glyph `sh` | 4 against 1.2 | −1.2 / −0.9 / −1.0 / −0.8 / −1.1 / −1.0 | 1.0 / 0.9 / 1.1 / 1.1 / 1.0 / 1.0 | 2.9 / 4.6 |
+| f49v | `o` | first glyph `ch` | 1 against 6.5 | 0.2 / 0.2 / 0.0 / −0.3 / 0.0 / −0.4 | 1.8 / 1.5 / 1.1 / 1.0 / 1.3 / 1.3 | −5.8 / −5.2 |
+| f49v | `p` | last glyph `n` | 0 against 3.1 | −1.2 / −1.0 / −1.1 / −0.8 / −1.0 / −1.0 | 0.3 / 0.4 / 0.2 / 0.3 / 0.3 / 0.3 | −3.4 / 0.3 |
+| f49v | `o` | last glyph `l` | 0 against 3.1 | −0.5 / −0.6 / 0.0 / −0.2 / 0.2 / −1.5 | 0.0 / 0.1 / 0.2 / 0.0 / 0.2 / −0.4 | −4.6 / −5.5 |
+| both folios | `s` | start `d` | 9 of 22; 2 of 4 | −0.2 / −0.2 / −0.3 / 0.1 / −0.4 / 0.1 | −0.6 / −0.4 / −0.6 / −1.0 / −0.3 / −0.5 | 2.9 / 3.6 |
+| both folios | `y` | line ends in `s` | 2 of 4; 1 of 5 | −1.0 / −1.1 / −1.1 / −1.0 / −1.0 / −1.2 | 1.6 / 1.2 / 1.0 / 1.2 / 1.3 / 1.2 | 0.9 / 3.8 |
+| both folios | `s` | without a start | 8 of 22; 1 of 4 | −0.1 / −0.3 / −0.1 / −0.4 / −0.3 / −0.6 | 1.1 / 0.8 / 0.4 / 0.7 / −0.1 / 0.6 | −11.8 / −5.8 |
+| both folios | `y` | line ends in `y` | 1 of 4; 0 of 5 | 0.3 / 0.2 / 0.3 / 0.3 / 0.3 / 0.2 | −1.0 / −0.5 / −0.2 / −0.3 / −0.1 / −0.1 | −5.5 / −2.9 |
 
-(Ve výpisu je patnáct řádků; `s` první glyf `d` je totéž co `s` začátek `d`.)
+(In the printout there are fifteen rows; `s` first glyph `d` is the same as `s` start `d`.)
 
-- **Kniha žádného kandidáta neukazuje.** Největší odchylka (řádky začínající `s` a slova na `sh`, 2,3) jde opačným směrem než list. Úbytek nebo přebytek o čtvrtinu by u většiny kandidátů dal 3 až 12 rozptylů.
-- **Posuny listu proti posunům knihy jako celek:** 20 součtů, pod 5 % dva (f49v proti rukám 2 a 3, poslední glyf, 2,4 %; f66r proti rukám 2 a 3, první glyf, 3,6 %), ostatní 7,2 až 99,6 %. U f66r proti rukám 2 a 3 vychází „řádek končí“ naopak (99,6 %, tedy opačně než kniha); nesou to tři jednorázové znaky (`l`, `t`, `p`), ne pravidlo.
-- **První glyf řádku ve slovech téhož řádku, v knize:** slova, která jím začínají, ruce 2 a 3 1 517 proti 1 511 (0,2 rozptylu), ruka 1 851 proti 807 (1,8; ostatní podoby 1,3 až 2,2). U ruky 1 je to táž slabá stopa, kterou znají I57 a I59, nic nového. V bucket podobě vychází výš (2,7 a 3,5), protože kus prvního slova se tam lepí k druhému; to je vlastnost té podoby, ne nález.
+- **The book shows no candidate.** The largest deviation (lines beginning with `s` and words in `sh`, 2.3) goes in the opposite direction from the folio. A deficit or surplus by a quarter would give for most candidates 3 to 12 spreads.
+- **Shifts of the folio against shifts of the book as a whole:** 20 sums, under 5 % two (f49v against hands 2 and 3, last glyph, 2.4 %; f66r against hands 2 and 3, first glyph, 3.6 %), the others 7.2 to 99.6 %. For f66r against hands 2 and 3 "line ends" comes out the other way (99.6 %, i.e. opposite to the book); it is carried by three one-off signs (`l`, `t`, `p`), not a rule.
+- **The first glyph of a line in the words of the same line, in the book:** words that begin with it, hands 2 and 3 1,517 against 1,511 (0.2 spread), hand 1 851 against 807 (1.8; other forms 1.3 to 2.2). For hand 1 it is the same weak crack that I57 and I59 know, nothing new. In the bucket form it comes out higher (2.7 and 3.5), because a piece of the first word sticks there to the second; that is a property of that form, not a finding.
 
-## Co test vidí a co ne (kontroly)
+## What the test sees and what not (checks)
 
-Znaky rozdané náhodně mezi řádky listu, zasazené pravidlo, tytéž míry; 100 běhů po 200 rozdáních. Podíl běhů, kde míra vyjde pod 5 %:
+Signs dealt randomly among the lines of the folio, a planted rule, the same measures; 100 runs of 200 dealings. The share of runs where the measure comes out under 5 %:
 
-| co je zasazeno (f66r) | celá tabulka koncovek | záměna posledního glyfu | nejodlehlejší políčko | stejná slova u téhož znaku | začínají znakem | končí znakem |
+| what is planted (f66r) | whole table of endings | substitution of the last glyph | the most outlying cell | the same words at the same sign | begin with the sign | end with the sign |
 |---|---|---|---|---|---|---|
-| nic (znaky rozdané znovu) | 5 % | 7 % | 6 % | 2 % | 3 % | 4 % |
-| nic (i slova rozdaná znovu mezi řádky) | 5 % | 7 % | 6 % | 3 % | 5 % | 1 % |
-| u `y` (4 řádky) se `-y` píše `-l`, všechna slova | 85 % | 100 % | 100 % | 8 % | 7 % | 100 % |
-| totéž, polovina slov | 26 % | 74 % | 10 % | 5 % | 3 % | 37 % |
-| u `s` (2 řádky), všechna slova | 32 % | 90 % | 96 % | 6 % | 4 % | 0 % |
-| totéž, polovina slov | 13 % | 10 % | 13 % | 5 % | 6 % | 5 % |
-| u `air` (1 řádek), všechna slova | 9 % | 1 % | 2 % | 6 % | 5 % | 2 % |
-| každý znak má vlastní tabulku koncovek, všechna slova | 100 % | 29 % | 8 % | 78 % | 3 % | 6 % |
-| totéž, polovina slov | 45 % | 8 % | 8 % | 17 % | 2 % | 3 % |
-| slovo bez začátku dostane znak řádku dopředu, polovina slov | 6 % | 5 % | 34 % | 4 % | 100 % | 2 % |
-| totéž, čtvrtina slov | 4 % | 1 % | 12 % | 6 % | 100 % | 4 % |
-| slovo, které znakem končí, se píše bez něj, všechna slova | 65 % | 91 % | 100 % | 17 % | 7 % | 100 % |
-| totéž, polovina slov | 12 % | 36 % | 11 % | 3 % | 5 % | 63 % |
+| nothing (signs redealt) | 5 % | 7 % | 6 % | 2 % | 3 % | 4 % |
+| nothing (words also redealt among lines) | 5 % | 7 % | 6 % | 3 % | 5 % | 1 % |
+| at `y` (4 lines) `-y` is written `-l`, all words | 85 % | 100 % | 100 % | 8 % | 7 % | 100 % |
+| the same, half of the words | 26 % | 74 % | 10 % | 5 % | 3 % | 37 % |
+| at `s` (2 lines), all words | 32 % | 90 % | 96 % | 6 % | 4 % | 0 % |
+| the same, half of the words | 13 % | 10 % | 13 % | 5 % | 6 % | 5 % |
+| at `air` (1 line), all words | 9 % | 1 % | 2 % | 6 % | 5 % | 2 % |
+| every sign has its own table of endings, all words | 100 % | 29 % | 8 % | 78 % | 3 % | 6 % |
+| the same, half of the words | 45 % | 8 % | 8 % | 17 % | 2 % | 3 % |
+| a word without a start gets the sign of the line in front, half of the words | 6 % | 5 % | 34 % | 4 % | 100 % | 2 % |
+| the same, a quarter of the words | 4 % | 1 % | 12 % | 6 % | 100 % | 4 % |
+| a word that ends with the sign is written without it, all words | 65 % | 91 % | 100 % | 17 % | 7 % | 100 % |
+| the same, half of the words | 12 % | 36 % | 11 % | 3 % | 5 % | 63 % |
 
-Na f49v totéž slaběji: plná záměna u `y` (5 řádků) 65 / 75 / 94 % (celá tabulka / záměna / políčko), poloviční 12 / 23 / 11 %; u znaku se dvěma řádky 23 / 4 / 16 %; vlastní tabulka koncovek 100 % a 60 %; znak před čtvrtinou slov 100 %; znak vynechaný na konci 100 % a 54 %; prázdné běhy 1 až 7 %.
+On f49v the same, weaker: full substitution at `y` (5 lines) 65 / 75 / 94 % (whole table / substitution / cell), half 12 / 23 / 11 %; at a sign with two lines 23 / 4 / 16 %; own table of endings 100 % and 60 %; a sign before a quarter of the words 100 %; a sign omitted at the end 100 % and 54 %; empty runs 1 to 7 %.
 
-Co z toho plyne pro oba listy:
+What follows from this for both folios:
 
-- **Padá spolehlivě:** znak se přidává před slova řádku (i jen před čtvrtinu); znak se na konci slov řádku nepíše, ve všech slovech; u znaku se čtyřmi řádky se jedna koncovka píše jinou, ve všech slovech; každý znak má vlastní tabulku koncovek pro všechna slova.
-- **Padá slabě:** totéž v polovině slov (26 až 74 % podle míry).
-- **Otevřené, test nevidí:** cokoli u znaku s jedním řádkem (devět znaků z šestnácti na f66r, mezi nimi všechny číslované); pravidlo ve čtvrtině slov kromě přidaného znaku; pravidlo, které mění význam a tvary slov nechá; pravidlo, které se čte ze dvou znaků bloku dohromady.
+- **It fails reliably:** a sign is added before the words of a line (even before only a quarter); a sign is not written at the end of the words of a line, in all words; at a sign with four lines one ending is written as another, in all words; every sign has its own table of endings for all words.
+- **It fails weakly:** the same in half of the words (26 to 74 % depending on the measure).
+- **Open, the test does not see:** anything at a sign with one line (nine signs of sixteen on f66r, among them all the numbered ones); a rule in a quarter of the words other than an added sign; a rule that changes the meaning and leaves the forms of words; a rule that is read from two signs of a block together.
 
-**Mapa pro hypotézu se stavem:** stav = znak řádku; jednotka = slovo (jeho koncovka, začátek); test = celá tabulka části a sdílená slova. Stav, který přepisuje koncovky všech slov, by testy viděly v 100 % a 78 až 85 % běhů; na f66r je tabulka koncovek na 88,3 % a sdílení jde opačným směrem. Stav řádku, který hýbe koncovkami většiny slov, na f66r tedy není; stav, který tvary nechá, tenhle test nevidí.
+**A map for the hypothesis with a state:** state = the sign of the line; unit = a word (its ending, start); test = the whole table of a part and shared words. A state that rewrites the endings of all words would be seen by the tests in 100 % and 78 to 85 % of runs; on f66r the table of endings is at 88.3 % and the sharing goes the opposite direction. A state of the line that moves the endings of most words is thus not on f66r; a state that leaves the forms this test does not see.
 
-## Chyby, které chytila kontrola
+## Errors that the check caught
 
-- **První běh:** míra „nejvzácnější políčko“ řadila pozorovanou tabulku mezi rozdání bez ní a rozdání mezi rozdání i se sebou; v bězích bez pravidla „viděla pravidlo“ v 65 % (f66r) a 38 % (f49v). Výpis `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run_first.txt`.
-- **Druhý běh:** po srovnání pořadí míra neviděla nic ani tam, kde bylo pravidlo ve všech slovech (pořadí mezi 201 tabulkami se u stovek políček nasytí). Teď se měří vzdálenost počtu od průměru v rozptylech rozdání (po odmocnění); prázdné běhy 2 až 6 %, plné pravidlo u znaku se čtyřmi nebo pěti řádky 94 až 100 %.
+- **The first run:** the measure "the rarest cell" ranked the observed table among the dealings without it and the dealings among the dealings including itself; in runs without a rule it "saw the rule" in 65 % (f66r) and 38 % (f49v). The printout `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run_first.txt`.
+- **The second run:** after aligning the ranking the measure saw nothing even where the rule was in all words (the rank among 201 tables saturates for hundreds of cells). Now the distance of the count from the average is measured in spreads of the dealings (after the square root); empty runs 2 to 6 %, a full rule at a sign with four or five lines 94 to 100 %.
 
-## Kolik věcí jsem zkoušela
+## How many things I tried
 
-147 měr na textu, jak je psán (každá ještě v pěti až šesti dalších podobách, ty se nepočítají): 16 celých tabulek, 16 zvláštností řádků, 2 nejodlehlejší políčka, 8 záměn, 4 sdílená slova, 26 měr „znak sám“, 2 „znak před prvním slovem“, 10 měr bloků, 7 mezi listy, 20 posunů proti knize, 6 „první glyf v řádku knihy“, 30 kandidátů v knize. Pod 5 % dvanáct (čekáno 7,4), pod 1 % jedna (čekáno 1,5). Dvanáct nejvzácnějších:
+147 measures on the text as written (each in five to six other forms, which are not counted): 16 whole tables, 16 peculiarities of lines, 2 most outlying cells, 8 substitutions, 4 shared words, 26 measures "the sign itself", 2 "the sign before the first word", 10 measures of blocks, 7 between folios, 20 shifts against the book, 6 "first glyph in a line of the book", 30 candidates in the book. Under 5 % twelve (expected 7.4), under 1 % one (expected 1.5). The twelve rarest:
 
-| kde | míra | vzácnost |
+| where | measure | rarity |
 |---|---|---|
-| oba listy | stejný posun u společných znaků: jádro | 0,96 % |
-| kniha, ruce 2 a 3 | kandidát z f66r: `s`, první glyf `sh` (opačný směr než list) | 1,0 % |
-| f66r | zvláštnost řádků znaku `y` | 1,7 % |
-| f49v | dvojic slov se stejným jádrem v řádcích téhož znaku | 1,9 % |
-| f66r | zvláštnost řádků znaku `s` | 2,2 % |
-| f49v | posun jako v knize (ruce 2 a 3): poslední glyf | 2,4 % |
-| f66r | dvojic slov se stejným jádrem v řádcích téhož znaku (míň) | 2,5 % |
-| oba listy | stejný posun u společných znaků: začátek | 2,7 % |
-| f49v | slov, která znakem začínají, řádek pod znakem (míň) | 3,5 % |
-| f66r | posun jako v knize (ruce 2 a 3): první glyf | 3,6 % |
-| f66r | zvláštnost řádků: opakované znaky minus jednorázové | 4,6 % |
-| f49v | zvláštnost řádků znaku `e` | 4,9 % |
+| both folios | the same shift at common signs: core | 0.96 % |
+| book, hands 2 and 3 | candidate from f66r: `s`, first glyph `sh` (opposite direction from the folio) | 1.0 % |
+| f66r | peculiarity of the lines of the sign `y` | 1.7 % |
+| f49v | pairs of words with the same core in lines of the same sign | 1.9 % |
+| f66r | peculiarity of the lines of the sign `s` | 2.2 % |
+| f49v | shift as in the book (hands 2 and 3): last glyph | 2.4 % |
+| f66r | pairs of words with the same core in lines of the same sign (fewer) | 2.5 % |
+| both folios | the same shift at common signs: start | 2.7 % |
+| f49v | words that begin with the sign, line under the sign (fewer) | 3.5 % |
+| f66r | shift as in the book (hands 2 and 3): first glyph | 3.6 % |
+| f66r | peculiarity of lines: repeated signs minus one-off ones | 4.6 % |
+| f49v | peculiarity of the lines of the sign `e` | 4.9 % |
 
-Úbytek slov končících položkou prstence (teorie 1) je v tomhle počítání na 7,4 % (oba konce); 3,7 % platí pro směr, který teorie předpovídá. Míry se překrývají (pět z dvanácti je táž věc: opakované znaky f66r u zvláštních řádků), takže „12 místo 7,4“ není přebytek nálezů.
+The deficit of words ending with a ring item (theory 1) is in this count at 7.4 % (both ends); 3.7 % holds for the direction that the theory predicts. The measures overlap (five of the twelve are the same thing: repeated signs of f66r at peculiar lines), so "12 instead of 7.4" is not a surplus of findings.
 
-## Meze
+## Limits
 
-- Dva listy, 32 a 26 řádků, 294 a 143 slov. Sedm znaků na listu má aspoň dva řádky, nejvýš pět.
-- Na f49v je sloupec pevná řada opakovaná třikrát; rozdání znaků mezi řádky tam není úplně fér nula (znak je místo v řadě) a posun sloupce má jen 26 poloh.
-- Na f66r stojí párování znaků a řádků 18 až 32 na výškách ze skenu (znaků je tam o jeden víc než řádků); jiné párování jsem nezkoušela.
-- Slučování `f` = `p` a `@192` = `r` na f49v je převzaté z `column_f49v.py`; podle skenu (`rada_znacek.md`) jsou „dvojka“ a `r` dva tvary.
-- Kandidáty do knihy vybírá text, jak je psán. V knize je „znak“ první glyf řádku, což je předpoklad, ne zjištění.
-- Čtení druhého konce (tabulky rovnější než náhoda, „opačně než kniha“) je pohled po prvním běhu.
-- Položky prstence: pět z patnácti slovo ukončit nemůže, takže míra bloků stojí na deseti blocích.
-- Bez nezávislé recenze.
+- Two folios, 32 and 26 lines, 294 and 143 words. Seven signs per folio have at least two lines, at most five.
+- On f49v the column is a fixed row repeated three times; redealing signs among lines there is not quite a fair null (a sign is a place in the row) and the shift of the column has only 26 positions.
+- On f66r the pairing of signs and lines 18 to 32 stands on heights from the scan (there is one more sign than lines); I did not try another pairing.
+- The merging `f` = `p` and `@192` = `r` on f49v is taken from `column_f49v.py`; by the scan (`rada_znacek.md`) the "two" and `r` are two shapes.
+- Candidates into the book are chosen by the text as written. In the book the "sign" is the first glyph of a line, which is an assumption, not a finding.
+- The reading of the other end (tables more even than chance, "opposite to the book") is a view after the first run.
+- Ring items: five of fifteen cannot end a word, so the measure of blocks stands on ten blocks.
+- No independent review.
 
-## Co bych zkoušela dál
+## What I would try next
 
-1. **Teorii 1 na druhém čtení:** úbytek slov končících položkou prstence přepočítat pro sousední zarovnání sloupce slov s prstencem (I70 má jen jedno) a pro čtení `l` na 315° jako `x`; když stopa drží jen pro jedno zarovnání, je to totéž hledání jako I70 a násobí se jeho 388 pokusy.
-2. **Znaky po dvojicích:** blok má dva až tři znaky; pravidlo může číst dvojici (jako `o d` → `okeeod` ve třetím prstenci). Zkusit slova bloku proti dvojici jeho znaků, s rozdáním skupin mezi bloky.
-3. **f49v, konec řádku a místo v řadě:** jestli řádky na témž místě řady `p o r y e ɔ` končí stejně, jde změřit jen na třech opakováních; stálo by za to podívat se na skenu, jestli poslední slova řádků u `y` (`dam`, `chokag`, `qokg`, `s`) nejsou psaná jinak než zbytek řádku.
-4. **Proč mají zvláštní řádky f66r opakované znaky:** `y` u dvou prvních řádků odstavce a u řádku se třemi `qokeody`; zkusit, jestli znak jde s polohou řádku v odstavci (první, poslední, vnitřní) líp než s jeho slovy.
+1. **Theory 1 on a second reading:** to recount the deficit of words ending with a ring item for neighbouring alignments of the column of words with the ring (I70 has only one) and for the reading of `l` at 315° as `x`; when the crack holds only for one alignment, it is the same search as I70 and is multiplied by its 388 tries.
+2. **Signs by pairs:** a block has two to three signs; a rule may read a pair (like `o d` → `okeeod` in the third ring). To try the words of a block against the pair of its signs, with a dealing of groups among blocks.
+3. **f49v, the end of a line and the place in the row:** whether lines at the same place of the row `p o r y e ɔ` end the same can be measured only on three repetitions; it would be worth looking on the scan whether the last words of the lines at `y` (`dam`, `chokag`, `qokg`, `s`) are not written differently from the rest of the line.
+4. **Why peculiar lines of f66r have repeated signs:** `y` at the first two lines of a paragraph and at the line with three `qokeody`; to try whether the sign goes with the position of the line in the paragraph (first, last, inner) better than with its words.

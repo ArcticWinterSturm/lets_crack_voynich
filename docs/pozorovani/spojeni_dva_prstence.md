@@ -1,163 +1,163 @@
-# Je šev dva prstence kola pootočené proti sobě? Zúžený test
+# Is the seam turned against itself by two rings of the wheel? A narrowed test
 
-Poznámky k větvi z rána 8. 10. 2026. Navazuje na široké hledání (`docs/pozorovani/spojeni_otaceni.md`, FAKTA I75), které rodinu „dva prstence proti sobě“ vidělo až od 37 % slov. Čísla jsou opsaná z `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt`, kde to říkám, z `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`. Bez recenze.
+Notes on the branch from the morning of 8 Oct 2026. It follows the broad search (`docs/pozorovani/spojeni_otaceni.md`, FAKTA I75), which saw the family "two rings against each other" only from 37 % of words. The numbers are copied from `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt`, where I say so, from `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`. No review.
 
-> ?? **RemoteFox:** „koukej, co se stane, když najdeš ty písmena v tom kole … a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova.“
+> ?? **RemoteFox:** "look what happens when you find those letters in that wheel … and observe what happens when you rotate it so that various things line up, I dunno the current sign and the last one of the previous word."
 
-## Výsledek
+## Result
 
-**Řada sedmnácti značek a čtvrtý prstenec pootočené proti sobě šev rukou 1, 2 a 3 nedělají líp než totéž kolo se znaky rozdanými znovu, v žádné z pěti podob pravidla a v žádné ze šesti podob textu: z 90 políček jsou pod 5 % dvě (náhodou 4,5), nejmenší 3,0 %, krát 90 políček nic. Váha: pro jedno stálé pootočení platí od pětiny slov (kontrola vidí 7 zasazených pravidel ze 7) a s výhradou od desetiny (6 ze 7; široké hledání vidělo až od 37 %); pro pootočení nesené jako stav platí od 5 % slov (stav z prvního znaku řádku) a od 10 % (krok po každém slově); pod desetinou slov a pro pootočení volné pro každý řádek, když kolo píše jen roztroušená slova, zůstává otevřené.**
+**The row of seventeen marks and the fourth ring turned against each other do not explain the seam of hands 1, 2 and 3 any better than the same wheel with its signs redealt, in none of the five forms of the rule and in none of the six forms of the text: of 90 cells two are under 5 % (4.5 by chance), the smallest 3.0 %, times 90 cells nothing. Weight: for one fixed turn it holds from a fifth of the words (the check sees 7 planted rules out of 7) and with a caveat from a tenth (6 of 7; the broad search saw it only from 37 %); for a turn carried as state it holds from 5 % of the words (state from the first sign of the line) and from 10 % (a step after every word); below a tenth of the words, and for a turn free for every line when the wheel writes only scattered words, it stays open.**
 
-- **Díra širokého hledání je zavřená do 10 až 20 % slov, ne do 5 %.** Při 5 % slov test nevidí žádné ze sedmi zasazených stálých pootočení (zamíchaná kola stejně nebo líp v 0,8 až 26,3 %, a kde je číslo malé, nepojmenuje správné pravidlo).
-- **Jedna stopa, vybraná po prohlédnutí:** krok po každém slově u ruky 2 ve dvou podobách textu (3,0 a 4,0 % z 300 kol). Pravidlo je v každé podobě jiné a ruka 2 přes šest podob dává 10,3 %. Viz níž.
-- **Vedlejší nález o textu, ne o kole:** první znak slova závisí na místě slova v řádku víc, než dá jeho rozdání při drženém švu (7 políček z 54 pod 5 %, náhodou 2,7). Zamíchaná kola to vidí stejně jako skutečné, takže to o kole nic neříká.
+- **The hole of the broad search is closed down to 10 to 20 % of words, not to 5 %.** At 5 % of words the test sees none of the seven planted fixed turns (shuffled wheels equal or better in 0.8 to 26.3 %, and where the number is small it does not name the right rule).
+- **One crack, chosen after looking:** a step after every word in hand 2 in two forms of the text (3.0 and 4.0 % of 300 wheels). The rule is different in every form and hand 2 over six forms gives 10.3 %. See below.
+- **A side finding about the text, not the wheel:** the first sign of a word depends on the place of the word in the line more than its dealing at a held seam gives (7 cells of 54 under 5 %, by chance 2.7). Shuffled wheels see it the same as the real one, so it says nothing about the wheel.
 
-## Co se zkoušelo
+## What was tried
 
-Jen dva prstence: **řada** (druhý prstenec, sedmnáct míst čtyřikrát dokola, 68 míst) a **4. prstenec** (35 míst). Čtení kola je RemoteFoxovo (`scripts/f57v_reading.py`), úhly ze skenu; tabulku „co stojí proti čemu, jak je nakresleno“ jsem srovnala s výpisem širokého hledání, sedí do položky.
+Only two rings: the **row** (the second ring, seventeen places four times round, 68 places) and the **4th ring** (35 places). The reading of the wheel is RemoteFox's (`scripts/f57v_reading.py`), the angles from the scan; I compared the table "what stands against what, as drawn" with the printout of the broad search, it matches to the item.
 
-- řada: `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
-- 4. prstenec: `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l`
+- row: `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
+- 4th ring: `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l`
 
-Pravidlo: poslední glyf předchozího slova se najde na jednom prstenci, první glyf slova je to, co stojí na stejném úhlu na druhém prstenci po pootočení o φ. Dva směry (řada → 4. prstenec, 4. prstenec → řada), dva zdroje úhlu (skutečná geometrie; pořadí, tedy každé místo prstence stejně široké), pootočení po 2°. Znak, který na prstenci stojí víckrát, dává víc výstupů a pravidlo trefí, když je skutečný výstup jeden z nich; slovo čtvrtého prstence dává svůj první glyf a vstupem není. `f` a `p` jsou jeden znak, nic jiného se neslučuje.
+The rule: the last glyph of the previous word is found on one ring, the first glyph of the word is what stands at the same angle on the other ring after a turn by φ. Two directions (row → 4th ring, 4th ring → row), two sources of the angle (the real geometry; the order, i.e. every place of the ring equally wide), turns in steps of 2°. A sign that stands on a ring more than once gives more outputs and the rule hits when the real output is one of them; a word of the fourth ring gives its first glyph and is not an input. `f` and `p` are one sign, nothing else is merged.
 
-| část rodiny | co je φ | pravidel | nula |
+| part of the family | what φ is | rules | null |
 |---|---|---|---|
-| stálé φ pro celý text | jedno pro text | 720 (různých tabulek na skutečném kole 450) | zamíchané kolo |
-| φ volné pro každou stránku | jedno pro stránku, libovolné | 4 × 180 pootočení na stránku | zamíchané kolo |
-| φ volné pro každý řádek | jedno pro řádek, libovolné | 4 × 90 pootočení na řádek | zamíchané kolo; výstupy rozdané znovu |
-| φ jako stav: krok po každém slově | po každém slově se prstenec pootočí o ±1 až ±3 svá místa, počítáno od začátku řádku nebo stránky | 8 640 | zamíchané kolo; výstupy rozdané znovu |
-| φ nastavené prvním znakem řádku | znak řádku se najde na jednom z prstenců a postaví proti ukazateli | 1 440 | zamíchané kolo; výstupy rozdané znovu |
+| fixed φ for the whole text | one for the text | 720 (different tables on the real wheel 450) | shuffled wheel |
+| φ free for every page | one for the page, arbitrary | 4 × 180 turns per page | shuffled wheel |
+| φ free for every line | one for the line, arbitrary | 4 × 90 turns per line | shuffled wheel; outputs redealt |
+| φ as state: a step after every word | after every word the ring turns by ±1 to ±3 of its places, counted from the start of the line or page | 8,640 | shuffled wheel; outputs redealt |
+| φ set by the first sign of the line | the sign of the line is found on one of the rings and set against the pointer | 1,440 | shuffled wheel; outputs redealt |
 
-Text: odstavcový text bez f57v a f66r, ruce 1, 2 a 3 zvlášť, šest podob korpusu, bez prvních řádků odstavců, jen slova uvnitř řádku (7 213 až 10 133 švů na text). Pravidlo má oba znaky na svých prstencích u 42 až 50 % švů (řada → 4. prstenec) a 35 až 41 % (4. prstenec → řada).
+Text: paragraph text without f57v and f66r, hands 1, 2 and 3 separately, six forms of the corpus, without the first lines of paragraphs, only words inside a line (7,213 to 10,133 seams per text). The rule has both signs on its rings at 42 to 50 % of seams (row → 4th ring) and 35 to 41 % (4th ring → row).
 
-## Jak se měří
+## How it is measured
 
-- **Stálé φ je tabulka poslední znak → první znaky, takže „nad šev“ u něj nic být nemůže.** Dá se ptát jen na to, jestli skutečné pořadí znaků sedí na šev líp než jiné. Míra: pro každé políčko tabulky švu odchylka od rozdání uvnitř stránky, oříznutá na ±3; skóre pravidla je součet přes políčka, která dává. Oříznutí je to, co dalo sílu: prostý součet odchylek (míra širokého hledání, „z“) nese pár těžkých políček švu, která zčásti chytí každé kolo.
-- **Stránka:** totéž po stránkách proti tabulce švu celého textu, nejlepší pootočení každé stránky, součet přes stránky.
-- **Řádek:** zásahy nejlepšího pootočení řádku nad to, co dá tabulka švu jeho stránky, součet přes řádky, mínus týž součet při rozdání výstupů (čtyři rozdání na každém kole), aby se kola dala srovnávat.
-- **Krok a stav:** zásahy nad zásahy čekané při rozdání prvních znaků uvnitř stránky a posledního znaku před nimi (šev každé stránky je tedy držen přesně), děleno odmocninou čekaných; nejlepší pravidlo.
-- **Hlavní nula:** totéž kolo se znaky rozdanými znovu mezi místa prstence (řada: sedmnáct míst, stejně ve všech čtvrtinách; 4. prstenec: jeho položky); text se nemění. Podíl kol se statistikou stejnou nebo větší v sobě už má počet pravidel. 2 000 kol pro celý text, 500 pro stránku a stav, 300 pro krok, 80 pro řádek.
-- **Druhá nula:** první znaky rozdané znovu uvnitř stránky a posledního znaku před nimi, na skutečném kole, 100krát.
-- **`seam_shuffle` ani `null_readings.permuted` tu použít nejdou.** Obě drží na každém místě první i poslední glyf slova, tedy přesně to, co pravidlo téhle rodiny čte; každá statistika by vyšla do jednotky stejně. Proto druhá nula rozdává jen první znaky. U stálého φ a u stránky ani ta nic nemění (drží tabulku švu každé stránky).
+- **A fixed φ is a table last sign → first signs, so "above the seam" cannot exist for it.** One can only ask whether the real order of signs fits the seam better than another one. The measure: for every cell of the seam table the deviation from the dealing inside the page, clipped to ±3; the score of the rule is the sum over the cells it gives. The clipping is what gave the power: a plain sum of deviations (the measure of the broad search, "z") carries a few heavy cells of the seam, which every wheel partly catches.
+- **Page:** the same by pages against the seam table of the whole text, the best turn of each page, the sum over pages.
+- **Line:** the hits of the best turn of the line above what the seam table of its page gives, the sum over lines, minus the same sum at a dealing of the outputs (four dealings on each wheel), so that wheels can be compared.
+- **Step and state:** hits above the hits expected at a dealing of the first signs inside the page and of the last sign before them (the seam of every page is thus held exactly), divided by the square root of the expected; the best rule.
+- **Main null:** the same wheel with its signs redealt among the places of the ring (row: seventeen places, the same in all quadrants; 4th ring: its items); the text does not change. The share of wheels with a statistic equal or greater already includes the number of rules. 2,000 wheels for the whole text, 500 for page and state, 300 for step, 80 for line.
+- **Second null:** first signs redealt inside the page and the last sign before them, on the real wheel, 100 times.
+- **`seam_shuffle` and `null_readings.permuted` cannot be used here.** Both hold the first and the last glyph of a word at every place, i.e. exactly what the rule of this family reads; every statistic would come out the same to the unit. So the second null redeals only the first signs. For fixed φ and for the page not even that changes anything (it holds the seam table of every page).
 
-## Kontrola se známou odpovědí
+## Check with a known answer
 
-Text ruky 1, jak je psán (7 396 švů), do kterého je pravidlo na skutečném kole vepsané: slovo je vyměněné za slovo téže stránky, které začíná tak, jak pravidlo říká; z vyměněných je 80 % podle pravidla a 20 % přepsání (znak sousedního místa prstence). „Vidí“ = zamíchaných kol stejně nebo líp nejvýš 5 % a nejlepší nalezené pravidlo je to zasazené. Čísla v políčkách: podíl zamíchaných kol se statistikou stejnou nebo větší.
+The text of hand 1 as written (7,396 seams), into which the rule is written on the real wheel: a word is replaced by a word of the same page that begins as the rule says; of the replaced ones 80 % are by the rule and 20 % overwrites (a sign of the neighbouring place of the ring). "Sees" = shuffled wheels equal or better at most 5 % and the best rule found is the planted one. Numbers in the cells: share of shuffled wheels with a statistic equal or greater.
 
-| zasazené pravidlo | 5 % slov | 10 % | 20 % | 40 % | vidí od |
+| planted rule | 5 % of words | 10 % | 20 % | 40 % | sees from |
 |---|---|---|---|---|---|
-| stálé φ: řada → 4. prstenec, geometrie, 40° | 4,9 % (jiné pravidlo) | 0,7 % | pod 0,1 % | pod 0,1 % | 10 % |
-| stálé φ: 4. prstenec → řada, geometrie, 130° | 23,6 % | 3,1 % | 0,4 % | 1,3 % (vyměněno jen 23,9 %) | 10 % |
-| stálé φ: řada → 4. prstenec, pořadí, 200° | 3,7 % (jiné pravidlo) | 0,1 % | pod 0,1 % | pod 0,1 % | 10 % |
-| odložené: řada → 4. prstenec, geometrie, 100° | 23,2 % | **42,6 %** | 0,1 % | pod 0,1 % | 20 % |
-| odložené: 4. prstenec → řada, geometrie, 310° | 7,2 % | pod 0,1 % | pod 0,1 % | pod 0,1 % | 10 % |
-| odložené: 4. prstenec → řada, pořadí, 250° | 0,8 % (jiné pravidlo) | pod 0,1 % | pod 0,1 % | pod 0,1 % | 10 % |
-| odložené: řada → 4. prstenec, pořadí, 70° | 26,3 % | 3,6 % | pod 0,1 % | pod 0,1 % | 10 % |
-| φ volné pro stránku, místa rozptýlená po textu | 23,4 % | 29,8 % | pod 0,2 % | pod 0,2 % | 20 % |
-| φ volné pro stránku, psané celé stránky (vyměněno 1,5 / 13,7 / 11,7 / 40,7 % slov) | 12,6 % | pod 0,2 % | pod 0,2 % | pod 0,2 % | 12 % |
-| φ volné pro řádek, místa rozptýlená po textu | 38,8 % | 21,2 % | 7,5 % | pod 1,2 % | 40 % |
-| φ volné pro řádek, psané celé řádky (vyměněno 4,2 / 8,7 / 19,2 / 36,1 % slov) | 17,5 % | pod 1,2 % | pod 1,2 % | pod 1,2 % | 9 % |
-| krok +1 místo 4. prstence po slově, od začátku řádku, 40° | 45,0 % | pod 0,3 % | pod 0,3 % | pod 0,3 % | 10 % |
-| první znak řádku na řadě proti ukazateli na 40° | 0,6 % | pod 0,2 % | pod 0,2 % | pod 0,2 % | 5 % |
+| fixed φ: row → 4th ring, geometry, 40° | 4.9 % (other rule) | 0.7 % | under 0.1 % | under 0.1 % | 10 % |
+| fixed φ: 4th ring → row, geometry, 130° | 23.6 % | 3.1 % | 0.4 % | 1.3 % (only 23.9 % replaced) | 10 % |
+| fixed φ: row → 4th ring, order, 200° | 3.7 % (other rule) | 0.1 % | under 0.1 % | under 0.1 % | 10 % |
+| deferred: row → 4th ring, geometry, 100° | 23.2 % | **42.6 %** | 0.1 % | under 0.1 % | 20 % |
+| deferred: 4th ring → row, geometry, 310° | 7.2 % | under 0.1 % | under 0.1 % | under 0.1 % | 10 % |
+| deferred: 4th ring → row, order, 250° | 0.8 % (other rule) | under 0.1 % | under 0.1 % | under 0.1 % | 10 % |
+| deferred: row → 4th ring, order, 70° | 26.3 % | 3.6 % | under 0.1 % | under 0.1 % | 10 % |
+| φ free for the page, places scattered over the text | 23.4 % | 29.8 % | under 0.2 % | under 0.2 % | 20 % |
+| φ free for the page, whole pages written (replaced 1.5 / 13.7 / 11.7 / 40.7 % of words) | 12.6 % | under 0.2 % | under 0.2 % | under 0.2 % | 12 % |
+| φ free for the line, places scattered over the text | 38.8 % | 21.2 % | 7.5 % | under 1.2 % | 40 % |
+| φ free for the line, whole lines written (replaced 4.2 / 8.7 / 19.2 / 36.1 % of words) | 17.5 % | under 1.2 % | under 1.2 % | under 1.2 % | 9 % |
+| step +1 place of the 4th ring after a word, from the start of the line, 40° | 45.0 % | under 0.3 % | under 0.3 % | under 0.3 % | 10 % |
+| first sign of the line on the row against the pointer at 40° | 0.6 % | under 0.2 % | under 0.2 % | under 0.2 % | 5 % |
 
-Zamíchaný text (slova stránky v náhodném pořadí), kde není co najít: 14,4 % (celý text), 35,4 % (stránka), 85,0 % (řádek), 27,0 % (krok), 8,8 % (stav); druhá nula 84 / 22 / 25 %.
+Shuffled text (the words of a page in random order), where there is nothing to find: 14.4 % (whole text), 35.4 % (page), 85.0 % (line), 27.0 % (step), 8.8 % (state); second null 84 / 22 / 25 %.
 
-- **Stálé φ při 10 % slov: 6 pravidel ze 7, z odložených 3 ze 4; při 20 % všech 7.** Od 10 % slov výš je nejlepší nalezené pravidlo ve všech 21 políčkách to zasazené, i se směrem a zdrojem úhlu (u úhlu z pořadí vyjde pootočení o násobek 90° jinde, tabulka je táž).
-- **Co test při 10 % nevidí:** řada → 4. prstenec o 100° (42,6 %). Pravidlo je nalezeno a pojmenováno, ale jeho skóre (19,10) nevyčnívá nad nejlepší pravidla zamíchaných kol. Proč zrovna tohle, jsem neměřila; nejspíš jeho výstupy leží na políčkách, kde šev sám táhne opačně (domněnka).
-- **Proti širokému hledání:** tam pravidlo řada → 4. prstenec o 40° nebylo vidět při 7 ani 16 % slov a až při 37 % ano (v textu ruky 3; tady je kontrola v textu ruky 1, takže srovnání je jen řádové). Tady ho test vidí při 10,2 %. Část toho dělá menší rodina (720 pravidel místo 2 160; stará míra „z“ ho pak vidí při 19,9 % slov), část oříznutí.
-- **Táž kontrola starou mírou „z“** (z téhož výpisu): při 10 % slov vidí 3 pravidla ze 7 (oba směry 4. prstenec → řada), u směru řada → 4. prstenec 16,8 až 87,2 %; při 20 % všech 7.
-- **Volné φ pro řádek je vidět, jen když kolo píše celé řádky.** Roztroušená slova řádky neshlukují (při 10 % slov má řádek v průměru necelé jedno takové slovo) a test je vidí až od 40 %.
-- **Druhá nula v kontrole nerozlišuje:** u řádku, kroku i stavu je pod 1 % už při 5 % slov, jenže u řádku a kroku je nízko i text bez zasazení (viz níž). Sílu proto čtu jen z hlavní nuly.
+- **Fixed φ at 10 % of words: 6 rules of 7, of the deferred 3 of 4; at 20 % all 7.** From 10 % of words up the best rule found in all 21 cells is the planted one, also with the direction and the source of the angle (for the angle from the order the turn comes out by a multiple of 90° elsewhere, the table is the same).
+- **What the test does not see at 10 %:** row → 4th ring by 100° (42.6 %). The rule is found and named, but its score (19.10) does not stand out above the best rules of the shuffled wheels. Why precisely this one I did not measure; probably its outputs lie on cells where the seam itself pulls the other way (conjecture).
+- **Against the broad search:** there the rule row → 4th ring by 40° was not seen at 7 or 16 % of words and only at 37 % (in the text of hand 3; here the check is in the text of hand 1, so the comparison is only of the order of magnitude). Here the test sees it at 10.2 %. Part of that is done by the smaller family (720 rules instead of 2,160; the old measure "z" then sees it at 19.9 % of words), part by the clipping.
+- **The same check with the old measure "z"** (from the same printout): at 10 % of words it sees 3 rules of 7 (both directions 4th ring → row), for the direction row → 4th ring 16.8 to 87.2 %; at 20 % all 7.
+- **A free φ for the line is visible only when the wheel writes whole lines.** Scattered words do not cluster in lines (at 10 % of words a line has on average under one such word) and the test sees them only from 40 %.
+- **The second null does not discriminate in the check:** for line, step and state it is under 1 % already at 5 % of words, but for line and step the text without planting is low too (see below). I therefore read the power only from the main null.
 
-## Rukopis
+## Manuscript
 
-Podíl kol se znaky rozdanými znovu, která mají statistiku stejnou nebo větší než skutečné kolo (v procentech). Šest čísel je šest podob textu: jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket. V závorce u průměru: kolik zamíchaných kol má týž průměr stejný nebo menší.
+The share of wheels with signs redealt that have a statistic equal or greater than the real wheel (in percent). Six numbers are six forms of the text: as written / cleaned / careful cut / free cut / separate words / bucket. In the parentheses at the average: how many shuffled wheels have the same average equal or smaller.
 
-| část rodiny | kol | ruka 1 | ruka 2 | ruka 3 | průměr šesti podob: ruka 1 | ruka 2 | ruka 3 |
+| part of the family | wheels | hand 1 | hand 2 | hand 3 | average of six forms: hand 1 | hand 2 | hand 3 |
 |---|---|---|---|---|---|---|---|
-| stálé φ pro celý text | 2 000 | 38,4 / 38,6 / 8,5 / 20,5 / 19,6 / 15,4 | 37,6 / 42,2 / 94,5 / 81,3 / 55,8 / 40,1 | 92,1 / 85,7 / 35,9 / 60,7 / 9,4 / 6,4 | 24 % (16,9 %) | 59 % (59,9 %) | 48 % (47,1 %) |
-| φ volné pro každou stránku | 500 | 23 / 33 / 58 / 67 / 42 / 51 | 83 / 85 / 50 / 57 / 75 / 82 | 55 / 48 / 39 / 38 / 29 / 36 | 46 % (45,0 %) | 72 % (73,6 %) | 41 % (40,0 %) |
-| φ volné pro každý řádek | 80 | 98 / 90 / 19 / 85 / 82 / 81 | 51 / 28 / 26 / 51 / 66 / 16 | 14 / 100 / 65 / 92 / 100 / 39 | 76 % (91,2 %) | 40 % (35,0 %) | 68 % (86,2 %) |
-| φ jako stav: krok po každém slově | 300 | 85 / 93 / 45 / 93 / 89 / 19 | 23 / 36 / 3 / 48 / 4 / 54 | 65 / 46 / 27 / 24 / 30 / 13 | 71 % (83,7 %) | 28 % (10,3 %) | 34 % (17,3 %) |
-| φ nastavené prvním znakem řádku | 500 | 59 / 81 / 95 / 63 / 91 / 57 | 19 / 30 / 17 / 17 / 20 / 7 | 70 / 97 / 79 / 88 / 96 / 97 | 74 % (88,0 %) | 18 % (6,2 %) | 88 % (96,6 %) |
+| fixed φ for the whole text | 2,000 | 38.4 / 38.6 / 8.5 / 20.5 / 19.6 / 15.4 | 37.6 / 42.2 / 94.5 / 81.3 / 55.8 / 40.1 | 92.1 / 85.7 / 35.9 / 60.7 / 9.4 / 6.4 | 24 % (16.9 %) | 59 % (59.9 %) | 48 % (47.1 %) |
+| φ free for every page | 500 | 23 / 33 / 58 / 67 / 42 / 51 | 83 / 85 / 50 / 57 / 75 / 82 | 55 / 48 / 39 / 38 / 29 / 36 | 46 % (45.0 %) | 72 % (73.6 %) | 41 % (40.0 %) |
+| φ free for every line | 80 | 98 / 90 / 19 / 85 / 82 / 81 | 51 / 28 / 26 / 51 / 66 / 16 | 14 / 100 / 65 / 92 / 100 / 39 | 76 % (91.2 %) | 40 % (35.0 %) | 68 % (86.2 %) |
+| φ as state: a step after every word | 300 | 85 / 93 / 45 / 93 / 89 / 19 | 23 / 36 / 3 / 48 / 4 / 54 | 65 / 46 / 27 / 24 / 30 / 13 | 71 % (83.7 %) | 28 % (10.3 %) | 34 % (17.3 %) |
+| φ set by the first sign of the line | 500 | 59 / 81 / 95 / 63 / 91 / 57 | 19 / 30 / 17 / 17 / 20 / 7 | 70 / 97 / 79 / 88 / 96 / 97 | 74 % (88.0 %) | 18 % (6.2 %) | 88 % (96.6 %) |
 
-- **Stálé pootočení: nic.** Nejmenší políčko 6,4 % (ruka 3, bucket), ruka 1 přes šest podob 16,9 %. Nejlepší pravidlo skutečného kola je u ruky 1 ve čtyřech podobách „řada → 4. prstenec, geometrie, 116°“ (skóre 11,64 až 17,51); totéž pravidlo vyhrává i u ruky 2 (dvě podoby) a ruky 3 (jedna). Chytá tedy to, co mají švy rukou společné, a zamíchaná kola na to dosáhnou stejně.
-- **Ruka 1, která kolo psala, nevyčnívá** v žádné části (16,9 až 91,2 % přes šest podob).
-- **Stránka, řádek, stav z prvního znaku řádku: nic.** Nejmenší políčka 23 %, 14 % a 7 %.
+- **Fixed turn: nothing.** The smallest cell 6.4 % (hand 3, bucket), hand 1 over six forms 16.9 %. The best rule of the real wheel is for hand 1 in four forms "row → 4th ring, geometry, 116°" (score 11.64 to 17.51); the same rule wins also for hand 2 (two forms) and hand 3 (one). So it catches what the seams of the hands have in common, and shuffled wheels reach that equally.
+- **Hand 1, which wrote the wheel, does not stand out** in any part (16.9 to 91.2 % over six forms).
+- **Page, line, state from the first sign of the line: nothing.** The smallest cells 23 %, 14 % and 7 %.
 
-### Stopa: krok po slově u ruky 2
+### Crack: a step after a word in hand 2
 
-Vybraná po prohlédnutí z 90 políček. Ruka 2, opatrný řez 3,0 % a samostatná slova 4,0 % (z 300 kol); druhá nula v obou pod 1 %. Proti tomu, že by to bylo pravidlo kola: nejlepší pravidlo je v každé podobě jiné (jak je psán a očištěný: −2 místa, 140°; opatrný řez: +2 místa, 190°; volný řez: −1 místo, 56°; samostatná slova: +1 místo, 32°; bucket: −1 místo, 52°; vše 4. prstenec → řada, geometrie, od začátku řádku), statistika je malá (4,04 a 4,35; zasazené pravidlo při 10 % slov dává 6,66) a ruka 2 přes šest podob má 10,3 %. Krát 90 políček z toho nic nezbude.
+Chosen after looking from 90 cells. Hand 2, careful cut 3.0 % and separate words 4.0 % (of 300 wheels); the second null in both under 1 %. Against its being a rule of the wheel: the best rule is different in every form (as written and cleaned: −2 places, 140°; careful cut: +2 places, 190°; free cut: −1 place, 56°; separate words: +1 place, 32°; bucket: −1 place, 52°; all 4th ring → row, geometry, from the start of the line), the statistic is small (4.04 and 4.35; the planted rule at 10 % of words gives 6.66) and hand 2 over six forms has 10.3 %. Times 90 cells nothing is left of it.
 
-### Druhá nula: první znaky rozdané znovu
+### Second null: first signs redealt
 
-Skutečné kolo, 100 rozdání; procento rozdání se statistikou stejnou nebo větší.
+The real wheel, 100 dealings; the percentage of dealings with a statistic equal or greater.
 
-| část rodiny | ruka 1 | ruka 2 | ruka 3 |
+| part of the family | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| φ volné pro každý řádek | 0 / 0 / 24 / 38 / 37 / 10 | 51 / 51 / 44 / 18 / 83 / 33 | 18 / 17 / 44 / 42 / 21 / 7 |
-| φ jako stav: krok po každém slově | 8 / 24 / 3 / 7 / 5 / 0 | 6 / 5 / 0 / 10 / 0 / 3 | 36 / 18 / 8 / 5 / 9 / 10 |
-| φ nastavené prvním znakem řádku | 21 / 49 / 37 / 24 / 46 / 34 | 26 / 19 / 8 / 7 / 35 / 10 | 55 / 90 / 73 / 79 / 88 / 72 |
+| φ free for every line | 0 / 0 / 24 / 38 / 37 / 10 | 51 / 51 / 44 / 18 / 83 / 33 | 18 / 17 / 44 / 42 / 21 / 7 |
+| φ as state: a step after every word | 8 / 24 / 3 / 7 / 5 / 0 | 6 / 5 / 0 / 10 / 0 / 3 | 36 / 18 / 8 / 5 / 9 / 10 |
+| φ set by the first sign of the line | 21 / 49 / 37 / 24 / 46 / 34 | 26 / 19 / 8 / 7 / 35 / 10 | 55 / 90 / 73 / 79 / 88 / 72 |
 
-Pod 5 % je 7 políček z 54 (náhodou 2,7): krok u ruky 1 (opatrný řez, bucket) a ruky 2 (opatrný řez, samostatná slova, bucket), řádek u ruky 1 (jak je psán, očištěný). Tatáž políčka proti zamíchanému kolu: 45, 19, 3, 4, 54, 98 a 90 %. Čtu to tak, že **první znak slova závisí na místě slova v řádku a řádky se v tom liší víc, než dá šev sám, a že to vidí každé kolo stejně**: pravidlo s krokem je totiž tabulka švu, která se mění s pořadím slova, a takovou závislost zachytí s jakýmkoli rozdáním znaků. O kole to nic neříká; o textu to říká to, co už víme jinak (jednotkou je řádek), a tady to není změřené tak, aby se to dalo zapsat jako fakt.
+Under 5 % are 7 cells of 54 (by chance 2.7): the step in hand 1 (careful cut, bucket) and hand 2 (careful cut, separate words, bucket), the line in hand 1 (as written, cleaned). The same cells against the shuffled wheel: 45, 19, 3, 4, 54, 98 and 90 %. I read it as: **the first sign of a word depends on the place of the word in the line and lines differ in that more than the seam alone gives, and every wheel sees that the same**: the rule with a step is namely a seam table that changes with the order of the word, and such a dependence is caught with any dealing of signs. It says nothing about the wheel; about the text it says what we already know otherwise (the unit is the line), and here it is not measured so that it could be written down as a fact.
 
-### Geometrie proti pořadí
+### Geometry against order
 
-Průměr šesti podob každé ruky (ruka 1 / 2 / 3), jen pravidla s úhlem z geometrie a jen s úhlem z pořadí:
+The average of the six forms of each hand (hand 1 / 2 / 3), only rules with the angle from the geometry and only with the angle from the order:
 
-| část rodiny | geometrie | pořadí |
+| part of the family | geometry | order |
 |---|---|---|
-| stálé φ pro celý text | 19 / 61 / 75 % | 27 / 32 / 25 % |
-| φ volné pro každou stránku | 46 / 72 / 41 % | 29 / 45 / 29 % |
-| φ volné pro každý řádek | 80 / 64 / 68 % | 62 / 27 / 66 % |
-| φ jako stav: krok po každém slově | 70 / 23 / 29 % | 50 / 56 / 50 % |
-| φ nastavené prvním znakem řádku | 71 / 9 / 78 % | 49 / 61 / 70 % |
+| fixed φ for the whole text | 19 / 61 / 75 % | 27 / 32 / 25 % |
+| φ free for every page | 46 / 72 / 41 % | 29 / 45 / 29 % |
+| φ free for every line | 80 / 64 / 68 % | 62 / 27 / 66 % |
+| φ as state: a step after every word | 70 / 23 / 29 % | 50 / 56 / 50 % |
+| φ set by the first sign of the line | 71 / 9 / 78 % | 49 / 61 / 70 % |
 
-**Líp nevyšlo ani jedno.** Třicet průměrů, nejmenší 9 % (stav, ruka 2, geometrie), žádný pod 5 %. V kontrole test vidí zasazená pravidla obou druhů stejně a zdroj úhlu pojmenuje správně.
+**Neither came out better.** Thirty averages, the smallest 9 % (state, hand 2, geometry), none under 5 %. In the check the test sees planted rules of both kinds the same and names the source of the angle correctly.
 
-## Kolik se zkoušelo
+## How much was tried
 
-- Pravidel: 720 + 8 640 + 1 440 s parametrem, k tomu volné pootočení pro stránku (4 × 180) a pro řádek (4 × 90). Na každém z 18 textů.
-- **Hlavní nula:** 90 políček (část rodiny × ruka × podoba textu), pod 5 % dvě (náhodou 4,5). Nejmenší 3,00 %, krát 90 políček 270 %, tedy nic. Pět nejmenších: 3,00 a 4,00 % (krok, ruka 2), 6,40 % (celý text, ruka 3, bucket), 7,40 % (stav, ruka 2, bucket), 8,50 % (celý text, ruka 1, opatrný řez).
-- **Druhá nula:** 54 políček, pod 5 % sedm (náhodou 2,7). Nejmenší méně než 1 % ze 100 rozdání, krát 54 políček méně než 54 %; víc počet rozdání nerozliší.
-- Míra pro stálé φ byla vybraná ze čtrnácti zkoušených, na zasazených textech (viz níž); na rukopisu se pustila jen ta jedna.
+- Rules: 720 + 8,640 + 1,440 with a parameter, plus a free turn for the page (4 × 180) and for the line (4 × 90). On each of 18 texts.
+- **Main null:** 90 cells (part of the family × hand × form of the text), under 5 % two (by chance 4.5). The smallest 3.00 %, times 90 cells 270 %, i.e. nothing. The five smallest: 3.00 and 4.00 % (step, hand 2), 6.40 % (whole text, hand 3, bucket), 7.40 % (state, hand 2, bucket), 8.50 % (whole text, hand 1, careful cut).
+- **Second null:** 54 cells, under 5 % seven (by chance 2.7). The smallest under 1 % of 100 dealings, times 54 cells under 54 %; the number of dealings does not resolve more.
+- The measure for the fixed φ was chosen from fourteen tried, on planted texts (see below); on the manuscript only that one was run.
 
-## Předpověď
+## Prediction
 
-Před prvním během (docstring skriptu): rukopis nic, nejmenší podíl krát 90 políček nad 5 %, druhá nula souhlasí; kontrola vidí stálé φ od 10 % slov mírou pořadí (ne „z“) a pojmenuje pootočení; krok a stav od 5 %; stránku od 20 %; řádek ne pod 40 %; geometrie a pořadí se neliší.
+Before the first run (the docstring of the script): manuscript nothing, the smallest share times 90 cells above 5 %, the second null agrees; the check sees the fixed φ from 10 % of words by the order measure (not "z") and names the turn; step and state from 5 %; page from 20 %; line not below 40 %; geometry and order do not differ.
 
-- **Rukopis: vyšlo** (nejmenší 3,00 %, krát 90 políček nic).
-- **Druhá nula souhlasí: nevyšlo.** Vidí závislost prvního znaku na místě v řádku; s kolem to nesouvisí, ale čekala jsem ticho.
-- **Míra pořadí: nevyšlo.** Byla horší než „z“ (první výpis); síla přišla až s oříznutými odchylkami, a od 10 % jen u 6 pravidel ze 7.
-- **Krok od 5 %: nevyšlo** (od 10 %). **Stav od 5 %: vyšlo.** **Stránka od 20 %: vyšlo** (celé stránky od 12 %).
-- **Řádek ne pod 40 %:** pro roztroušená slova vyšlo (od 40 %), pro celé řádky ne (od 9 %); na druhou podobu zasazení jsem před během nepomyslela.
-- **Geometrie a pořadí se neliší: vyšlo.**
+- **Manuscript: came out** (the smallest 3.00 %, times 90 cells nothing).
+- **The second null agrees: did not come out.** It sees the dependence of the first sign on the place in the line; it has nothing to do with the wheel, but I expected silence.
+- **Order measure: did not come out.** It was worse than "z" (the first printout); the power came only with the clipped deviations, and from 10 % only for 6 rules of 7.
+- **Step from 5 %: did not come out** (from 10 %). **State from 5 %: came out.** **Page from 20 %: came out** (whole pages from 12 %).
+- **Line not below 40 %:** for scattered words it came out (from 40 %), for whole lines it did not (from 9 %); I did not think of the second form of planting before the run.
+- **Geometry and order do not differ: came out.**
 
-## První verze, která neměla sílu
+## The first version, which had no power
 
-`data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`: jen zasazené texty, rukopis se nepočítal; 300 kol. Míra pro stálé φ byla průměrné pořadí výstupů pravidla mezi prvními znaky po každém posledním znaku. Zasazená pravidla viděla hůř než „z“: 40° při 10 a 20 % slov 96,3 a 17,0 % („z“ 84,7 a 1,0 %), 130° při 10 % 17,7 % („z“ pod 0,3 %), 200° při 20 % 6,7 % („z“ pod 0,3 %). Strop té míry je nízko, protože pravidlo čte jen asi sedm posledních znaků. Pak jsem na týchž třech pravidlech zkusila čtrnáct měr (bez výpisu, pořád bez rukopisu) a vybrala oříznuté odchylky políček. Protože byla vybraná na těch třech pravidlech, pojmenovala jsem čtyři další dřív, než jsem je zasadila; sílu čtu z nich (3 ze 4 při 10 % slov, 4 ze 4 při 20 %).
+`data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`: only planted texts, the manuscript was not counted; 300 wheels. The measure for the fixed φ was the average rank of the outputs of the rule among the first signs after each last sign. The planted rules saw worse than "z": 40° at 10 and 20 % of words 96.3 and 17.0 % ("z" 84.7 and 1.0 %), 130° at 10 % 17.7 % ("z" under 0.3 %), 200° at 20 % 6.7 % ("z" under 0.3 %). The ceiling of that measure is low because the rule reads only about seven last signs. Then I tried fourteen measures on the same three rules (without a printout, still without the manuscript) and chose the clipped deviations of the cells. Because it was chosen on those three rules, I named four more before I planted them; the power I read from them (3 of 4 at 10 % of words, 4 of 4 at 20 %).
 
-## Meze
+## Limits
 
-- **Pod 10 % slov test stálé pootočení nevidí** a při 10 % jedno pravidlo ze sedmi také ne. Kolo, které by řídilo dvacetinu slov, tímhle vyloučit nejde.
-- **Kontrola je jen v textu ruky 1, jak je psán.** Ostatní texty jsou stejně velké nebo větší, ale mají jiný šev; sílu pro ruce 2 a 3 jsem neměřila.
-- **Zasazené pravidlo dává všechny své výstupy stejně často** a jeho slova jsou rozptýlená po textu. Pravidlo, které by se drželo jen u jednoho dvou posledních znaků, vypadá jako šev sám a test ho nepozná.
-- **Jen řada a čtvrtý prstenec.** První a třetí prstenec proti čtvrtému jsem nezkoušela (rodina by se zdvojnásobila).
-- **Pravidlo mluví nejvýš o 35 až 50 % švů**; chybí `q`, `ch`, `sh` na začátku slova a `n` na konci, na kole nestojí.
-- **Krok jen ±1 až ±3 místa**, počítaný od začátku řádku nebo stránky; stav jen první znak řádku. Stav „poslední znak slova o dvě zpět“ je v širokém hledání (tam stopa 1), tady ne.
-- **Nula rozdává znaky mezi všechna místa prstence.** Přísnější nulu širokého hledání (jen mezi místa téhož druhu) jsem nepouštěla.
-- **Řádek má 80 kol** (rozlišení 1,25 %), krok 300, druhá nula 100 rozdání. Šest podob textu není šest nezávislých měření.
-- **Čtení kola je jedno** (RemoteFox); druhá čtení čtvrtého prstence jsem nezkoušela.
-- Bez recenze.
+- **Below 10 % of words the test does not see a fixed turn** and at 10 % one rule of seven also not. A wheel that drove a twentieth of the words cannot be excluded this way.
+- **The check is only in the text of hand 1, as written.** The other texts are equally large or larger, but have a different seam; the power for hands 2 and 3 I did not measure.
+- **The planted rule gives all its outputs equally often** and its words are scattered over the text. A rule that held only at one or two last signs looks like the seam itself and the test does not recognise it.
+- **Only the row and the fourth ring.** The first and the third ring against the fourth I did not try (the family would double).
+- **The rule speaks of at most 35 to 50 % of seams**; `q`, `ch`, `sh` at the start of a word and `n` at the end are missing, they do not stand on the wheel.
+- **A step only ±1 to ±3 places**, counted from the start of the line or page; state only the first sign of the line. The state "the last sign of the word two back" is in the broad search (there crack 1), not here.
+- **The null deals signs among all places of the ring.** The stricter null of the broad search (only among places of the same kind) I did not run.
+- **Line has 80 wheels** (resolution 1.25 %), step 300, second null 100 dealings. Six forms of the text are not six independent measurements.
+- **The reading of the wheel is one** (RemoteFox); other readings of the fourth ring I did not try.
+- No review.
 
-## Co bych zkoušela dál
+## What I would try next
 
-1. **Sílu pod 10 %** už míra nezvedne; zvedla by ji ještě menší rodina (jeden směr a jeden zdroj úhlu řečený předem: 180 pravidel) nebo test, který nečte tabulku švu, ale to, co by kolo dělalo navíc (například že slova psaná kolem se v řádku drží u sebe).
-2. **Stopa ruky 2 u kroku** s 2 000 koly a s otázkou řečenou předem: drží jedno pravidlo ve všech šesti podobách? Teď nedrží.
-3. **Závislost prvního znaku na místě v řádku** změřit zvlášť a bez kola (které místo řádku, které znaky), ať se ví, co přesně druhá nula vidí.
-4. **Kontrola v rukou 2 a 3** a přísnější nula (`--within` širokého hledání).
+1. **Power below 10 %** the measure no longer raises; it would be raised by a still smaller family (one direction and one source of the angle stated in advance: 180 rules) or a test that does not read the seam table but what the wheel would do in addition (for example that words written round the wheel stay together in the line).
+2. **The crack of hand 2 at the step** with 2,000 wheels and with a question stated in advance: does one rule hold in all six forms? Now it does not.
+3. **The dependence of the first sign on the place in the line** to measure separately and without the wheel (which place of the line, which signs), so that it is known what exactly the second null sees.
+4. **The check in hands 2 and 3** and a stricter null (`--within` of the broad search).
 
-## Soubory
+## Files
 
-`scripts/archive/analysis/wheel_two_rings.py`, `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt` (konečný běh, 294 s, bez `Pool`, BLAS na dvou vláknech), `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt` (první verze, jen kontroly).
+`scripts/archive/analysis/wheel_two_rings.py`, `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt` (final run, 294 s, without `Pool`, BLAS on two threads), `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt` (first version, only checks).

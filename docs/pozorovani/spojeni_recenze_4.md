@@ -1,146 +1,146 @@
-# Čtvrtá nezávislá recenze: I85, I86 a souhrn „Kde to stojí (8. 10. ráno)“
+# Fourth independent review: I85, I86 and the summary "Where it stands (8 Oct, morning)"
 
-8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [třetí recenzi](spojeni_recenze_3.md). Nic jsem neměnila, jen četla a přepočítávala; vlastní počty jsou ad hoc (text, jak je psán, řádky odstavců o aspoň třech slovech, bez f57v a f66r, tedy stejný výběr jako `scripts/archive/analysis/f66r_column_line_edges.py`; zkouška pořadí vlastním semínkem, 1 000 přeházení).
+8 Oct 2026, task "look for what is wrong". It follows the [third review](spojeni_recenze_3.md). I changed nothing, I only read and recounted; my own counts are ad hoc (text as written, lines of paragraphs of at least three words, without f57v and f66r, i.e. the same selection as `scripts/archive/analysis/f66r_column_line_edges.py`; the order test with my own seed, 1,000 shufflings).
 
-**Verdikt.** I86 jako měření drží (čísla sedí, pár slov ho nenese), ale jako nález nedrží: je to A28 řečené jinak a věta „levý sloupec listu nese slova z okrajů řádků“ z čísel neplyne. I85 drží s výhradou: skript je správně a `sa` `l` `y` zkoušku pořadí přežije i po započtení patnácti slov (asi 3 %), ale obě poloviny zápisu stojí na dvou čteních, která se vylučují, a věta „první prstenec začíná slovem `saly` a končí slovem `saiin`“ je čtení, ne měření. Souhrn počítá jedno pozorování (dvě trojice skoro stejných slov ve sloupci) pětkrát pod různými jmény.
+**Verdict.** I86 as a measurement holds (the numbers fit, a few words do not carry it), but as a finding it does not hold: it is A28 said differently and the sentence "the left column of the folio carries words from the edges of lines" does not follow from the numbers. I85 holds with a caveat: the script is right and `sa` `l` `y` survives the order test even after counting fifteen words (about 3 %), but both halves of the write-up stand on two readings that exclude each other, and the sentence "the first ring begins with the word `saly` and ends with the word `saiin`" is a reading, not a measurement. The summary counts one observation (two triples of nearly identical words in the column) five times under different names.
 
-## Nálezy od nejzávažnějšího
+## Findings, from the most serious
 
-### 1. I86: 51 % proti 12 % není férové srovnání; šablona je třída `-ry`/`-ly` z A28 a nad ni nepřidává nic
+### 1. I86: 51 % against 12 % is not a fair comparison; the template is the class `-ry`/`-ly` from A28 and adds nothing above it
 
-**Co je špatně.** Zápis srovnává slova šablony se „čtyřglyfovými slovy obecně“ (12,0 %). Šablona ale ze tří čtvrtin znamená „končí na `ry` nebo `ly`“, a o těch koncích je známo, že stojí na konci řádku (A28: `ry`, `ly`; A33: `a`-kmeny). Správný protějšek jsou jiná slova s týmž koncem, a proti nim šablona nevyčnívá.
+**What is wrong.** The write-up compares the words of the template with "four-glyph words in general" (12.0 %). But the template means in three quarters "ends in `ry` or `ly`", and it is known of those endings that they stand at the end of a line (A28: `ry`, `ly`; A33: `a`-stems). The right counterpart is other words with the same ending, and against them the template does not stand out.
 
-**Důkaz (vlastní počet, text jak je psán).**
+**Evidence (own count, text as written).**
 
-- Ze 182 výskytů šablony končí 138 na `y`, 22 na `s`, 12 na `d`, 4 na `g`, 2 na `r`, 2 na `p`.
-- Všechna slova knihy na `-ry`/`-ly` jakékoli délky: poslední v řádku 266 z 546 (**48,7 %**); bez slov šablony 192 ze 408 (**47,1 %**). Šablona na `-y`: 74 ze 138 (53,6 %).
-- Podle délky slova na `-ry`/`-ly`: tři glyfy 69,4 %, čtyři 53,1 %, pět 40,9 %, šest 26,2 %. Čtyřglyfová šablona leží tam, kde má podle délky ležet.
-- Podle konce (šablona / ostatní slova s týmž koncem): `-ary` 67,7 / 66,1 %, `-aly` 40,5 / 30,9 %, `-ory` 66,7 / 54,8 %, `-oly` 46,5 / 48,7 %.
-- Šablona, která nekončí na `y` (19 ze 44, 43,2 %): všechna slova na `-ls`/`-rs` 35 ze 101 (34,7 %; šablona 7 z 22), na `-ld`/`-rd` 21 z 39 (šablona 6 z 12), na `-lg`/`-rg` 17 z 18. Zase stejně.
-- Nula „ke každému slovu šablony jiné slovo mimo šablonu se stejnými dvěma posledními glyfy a četností od poloviny po dvojnásobek“, 5 000 tažení: šablona 51,4 % (61 slov, která mají s čím srovnat), tažená slova **51,7 %**, stejně nebo víc **53 %**. Se stejnými třemi posledními glyfy 51,7 proti 47,8 % (29 %).
-- Jen stejný poslední glyf a čtyři glyfy: tažená slova 14,3 %, žádné z 5 000 tažení tak vysoko. Poslední glyf sám to tedy nedělá, dělá to dvojice `r`/`l` + poslední glyf, což je přesně A28. D16 (`-y` na konci řádku 20 %) na vysvětlení nestačí.
-- Po rukách je šablona nad ostatními slovy na `-ry`/`-ly` jen u ruky 1 (42 z 89 proti 28 z 94), u ruky 2 stejně (30 ze 47 proti 88 ze 146), u ruky 3 pod nimi (14 z 37 proti 70 ze 151).
+- Of 182 occurrences of the template 138 end in `y`, 22 in `s`, 12 in `d`, 4 in `g`, 2 in `r`, 2 in `p`.
+- All words of the book in `-ry`/`-ly` of any length: last in the line 266 of 546 (**48.7 %**); without the words of the template 192 of 408 (**47.1 %**). The template in `-y`: 74 of 138 (53.6 %).
+- By word length in `-ry`/`-ly`: three glyphs 69.4 %, four 53.1 %, five 40.9 %, six 26.2 %. The four-glyph template lies where by length it should lie.
+- By ending (template / other words with the same ending): `-ary` 67.7 / 66.1 %, `-aly` 40.5 / 30.9 %, `-ory` 66.7 / 54.8 %, `-oly` 46.5 / 48.7 %.
+- The template that does not end in `y` (19 of 44, 43.2 %): all words in `-ls`/`-rs` 35 of 101 (34.7 %; template 7 of 22), in `-ld`/`-rd` 21 of 39 (template 6 of 12), in `-lg`/`-rg` 17 of 18. Again the same.
+- The null "for each word of the template another word outside the template with the same last two glyphs and frequency from half to twice", 5,000 draws: template 51.4 % (61 words that have something to compare with), drawn words **51.7 %**, equal or more **53 %**. With the same last three glyphs 51.7 against 47.8 % (29 %).
+- Only the same last glyph and four glyphs: drawn words 14.3 %, none of 5,000 draws that high. The last glyph alone thus does not do it, it is done by the pair `r`/`l` + last glyph, which is exactly A28. D16 (`-y` at the end of a line 20 %) is not enough as an explanation.
+- By hands the template is above other words in `-ry`/`-ly` only for hand 1 (42 of 89 against 28 of 94), for hand 2 the same (30 of 47 against 88 of 146), for hand 3 below them (14 of 37 against 70 of 151).
 
-**Jak opravit.** V zápisu, ve FAKTA I86 a v souhrnu nahradit „51 % proti 12 %“ větou typu: „slova šablony stojí poslední v řádku v 51 %; jiná slova na `-ry`/`-ly` ve 47 % (A28), takže tvar šablony sám nic nepřidává“. Do skriptu doplnit sloupec „slova mimo šablonu se stejnými dvěma posledními glyfy“. Stav řádku I86: ne nový fakt, ale poznámka k A28 („pět ze sedmi šablonových slov sloupce končí na `-ry`/`-ly`“).
+**How to fix.** In the write-up, in FAKTA I86 and in the summary replace "51 % against 12 %" with a sentence like: "words of the template stand last in the line in 51 %; other words in `-ry`/`-ly` in 47 % (A28), so the shape of the template adds nothing by itself". Add to the script a column "words outside the template with the same last two glyphs". The state of the row I86: not a new fact, but a note to A28 ("five of seven template words of the column end in `-ry`/`-ly`").
 
-**Jak moc to mění závěr.** Hodně. Z „vyšla menší věc“ v první větě souhrnu zbývá: sloupec f66r obsahuje pět slov na `-ry`/`-ly` a taková slova v knize stojí z poloviny na konci řádku, což se ví od 5. 10.
+**How much it changes the conclusion.** A lot. Of "a smaller thing came out" in the first sentence of the summary this remains: the column of f66r contains five words in `-ry`/`-ly` and such words stand in the book half of the time at the end of a line, which is known since 5 Oct.
 
-### 2. I86 a souhrn: věta „levý sloupec listu tedy nese slova z okrajů řádků“ z čísel neplyne
+### 2. I86 and the summary: the sentence "the left column of the folio thus carries words from the edges of lines" does not follow from the numbers
 
-**Co je špatně.** Věta je v souhrnu (ř. 15 pracovní stránky), v tučném výsledku zápisu („sloupec je tedy složený ze slov z obou okrajů řádku“) a v „Jak to číst“. Stojí na jednom slově z konce (`dary`) a jednom častém slově ze začátku (`saiin`), a to druhé je známý jev.
+**What is wrong.** The sentence is in the summary (line 15 of the working page), in the bold result of the write-up ("the column is thus composed of words from both edges of a line") and in "How to read it". It stands on one word from the end (`dary`) and one common word from the start (`saiin`), and the second is a known phenomenon.
 
-**Důkaz.**
+**Evidence.**
 
-- Výpis `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: vzácná slova sloupce poslední v řádku 25,0 % proti 13,8 % (14,51 %; šest podob 4,77 až 18,43 %), první 20,0 % proti 14,5 % (26,16 %). Předpověď (pod 1 %) nevyšla; to zápis říká, souhrn ne.
-- Vlastní počet: bez `dary` je to 5 ze 46 (**10,9 %**, pod průměrem knihy 11,7 %). Ze sedmi šablonových slov stojí v knize pět; bez `dary` mají dohromady 4 konce řádku z 8 výskytů.
-- Oba okraje naráz (poslední nebo první), táž nula jako ve skriptu: 45,0 % proti 28,4 % (stejně nebo víc **10,2 %**); bez `dary` 37,0 proti 28,2 % (26 %).
-- Všech deset slov sloupce, která v odstavcích stojí: 366 výskytů, poslední 36 (9,8 %), první 79 (21,6 %), **uprostřed řádku 251 (69 %)**. Pět slov z patnácti v odstavcích není vůbec.
-- `saiin` první v řádku 54 ze 118 (45,8 %) není vlastnost slova sloupce: slova začínající na `s` jsou první v řádku ve 34,8 %, stejně dlouhá na `s` ve 46,3 %; `sain` 35 z 64, `sol` 37 z 64, `sor` 31 z 50, a `aiin` 1 ze 458. To je E3 a E14 (písmeno navíc před prvním slovem řádku, před `a` je to `s`), také A25. `ykeol` 5 ze 14 (35,7 %) proti slovům na `y` 34,3 %: nic. Jen `qor` (6 z 20) je nad slovy na `q` (10,0 %), a to je jedno slovo ze tří vybraných po prohlédnutí.
-- „Tři častá ze začátku“ („Jak to číst“ v zápisu): `qor` má 20 výskytů a `ykeol` 14; časté je jen `saiin`.
+- The printout `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: rare words of the column last in the line 25.0 % against 13.8 % (14.51 %; six forms 4.77 to 18.43 %), first 20.0 % against 14.5 % (26.16 %). The prediction (under 1 %) did not come out; the write-up says so, the summary does not.
+- Own count: without `dary` it is 5 of 46 (**10.9 %**, below the average of the book 11.7 %). Of the seven template words five stand in the book; without `dary` they have together 4 line ends of 8 occurrences.
+- Both edges at once (last or first), the same null as in the script: 45.0 % against 28.4 % (equal or more **10.2 %**); without `dary` 37.0 against 28.2 % (26 %).
+- All ten words of the column that stand in paragraphs: 366 occurrences, last 36 (9.8 %), first 79 (21.6 %), **in the middle of a line 251 (69 %)**. Five words of fifteen are not in paragraphs at all.
+- `saiin` first in the line 54 of 118 (45.8 %) is not a property of a word of the column: words beginning with `s` are first in the line in 34.8 %, equally long in `s` in 46.3 %; `sain` 35 of 64, `sol` 37 of 64, `sor` 31 of 50, and `aiin` 1 of 458. That is E3 and E14 (an extra letter before the first word of a line, before `a` it is `s`), also A25. `ykeol` 5 of 14 (35.7 %) against words in `y` 34.3 %: nothing. Only `qor` (6 of 20) is above words in `q` (10.0 %), and that is one word of three chosen after looking.
+- "Three common ones from the start" ("How to read it" in the write-up): `qor` has 20 occurrences and `ykeol` 14; common is only `saiin`.
 
-**Jak opravit.** Větu ze souhrnu i ze zápisu vyškrtnout. Co lze říct: „`dary` stojí 10krát ze 14 na konci řádku (slovo na `-ary`, A28); `saiin` a `ykeol` jsou první v řádku tak často jako jiná slova na `s` a `y` (E3, E14); sloupec jako celek se od stejně vzácných slov neliší (10 až 15 %)“.
+**How to fix.** Strike the sentence from the summary and from the write-up. What can be said: "`dary` stands 10 times of 14 at the end of a line (a word in `-ary`, A28); `saiin` and `ykeol` are first in the line as often as other words in `s` and `y` (E3, E14); the column as a whole does not differ from equally rare words (10 to 15 %)".
 
-**Jak moc to mění závěr.** Věta padá celá. V souhrnu je to druhá ze „dvou menších věcí“.
+**How much it changes the conclusion.** The sentence falls whole. In the summary it is the second of the "two smaller things".
 
-### 3. I85: zkouška pořadí a čtení skenu stojí na dvou čteních, která se vylučují; „první prstenec začíná slovem `saly` a končí slovem `saiin`“ je čtení, ne měření
+### 3. I85: the order test and the reading of the scan stand on two readings that exclude each other; "the first ring begins with the word `saly` and ends with the word `saiin`" is a reading, not a measurement
 
-**Co je špatně.**
+**What is wrong.**
 
-- **Tři položky jsou čtení projektu, ne přepisu.** ZL čte začátek prvního prstence `v.sal,y.soeos` a konec `sher.s,aiin` (`data/ZL3b-n.txt`, ř. 2519). `scripts/f57v_reading.py`, ř. 28 a 29: `SPLIT` dělí `sal` na `sa` a `l`, `JOINED` spojuje `s` a `aiin`. Zápis I85 to neříká (říká „tři položky `sa` `l` `y`“).
-- **0,6 % platí jen pro tři položky.** Když je `saly` jedno slovo (jak tvrdí druhá půlka zápisu a souhrn), je to celá položka, přeházení ji zachová a zkouška pořadí o ní říká totéž co o `saiin`: 100 %. Když se čte jako v přepisu (`sal` a `y`), je náhoda řádově 4 % (`y` jsou v prstenci dvě z 52 zbylých položek), ne 0,6 %. Souhrn přitom v jedné větě tvrdí obojí: „drží jen `sa` `l` `y` (0,6 %), a na skenu je to spíš slovo `saly`“.
-- **Totéž u „jen díky značkám psaným vedle sebe“.** Varianta „jen celé položky“ (f57v deváté z 26) je spočítaná se `sa`, `l`, `y` zvlášť. Se `saly` jako jednou položkou stoupne průměrná podoba sloupce s celými položkami kola z 0,612 na **0,672** (vlastní počet; `saly` 0,50 → 1,00, `sals` 0,60 → 0,75, `salf` 0,50 → 0,75), tedy asi o 0,06 nad dnešních 0,017; to je úroveň prvního f73v (0,064). Přesné pořadí jsem nepočítala (slova k porovnání se posunou taky).
-- **„Spíš slovo“ mezery neunesou.** Výpis `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: `sa`–`l` 16,7 a `l`–`y` 20,6 bodu. Mezery uvnitř slov změřené nejsou (docstring skriptu: „Nothing is tested… The gaps inside a word are not measured“; zápis: „odhadem 7 až 10“). 16,7 a 20,6 je dvakrát až třikrát víc než odhad uvnitř slova a polovina mediánu mezi položkami (37,3): leží uprostřed. Mezi deseti nejmenšími mezerami jsou i `soefchees`–`l` 20,6, `okal`–`d` 21,6 a `okees`–`o` 21,6; stejným metrem by to byla slova `soefcheesl`, `okald`, `okeeso`. Nejmenší mezera prstence (`f`–`o` 5,9) je v přepisu jistá mezera, takže metr sám má chybu několika bodů. Na obrázku `images/teorie/f57v_zacatek_prvniho_prstence.jpg` jsou `sa`, `l`, `y` tři skupiny s viditelně širšími mezerami než uvnitř `soeos` vedle a užšími než před `soeos`.
-- **Věta neříká víc než I67 a I77.** I67: „1. začíná `v` `sa`; 1. končí `sher` `saiin`“. I77 (teorie 18): „`saiin` a `sa` `l` `y` stojí v prvním prstenci hned za sebou (298° a 312°)“. Nové je jen slovo „slovem“. Prstenec navíc nezačíná `saly`, ale značkou `v`, a mezera `v`–`sa` (30,4) je menší než medián. `saiin` je jedno z nejčastějších slov knihy a třetí recenze našla, že ho má přesně šest kruhových textů z 26 a `saly` tři (f57v, f73v, f68v1).
+- **Three items are readings of the project, not of the transcription.** ZL reads the start of the first ring `v.sal,y.soeos` and the end `sher.s,aiin` (`data/ZL3b-n.txt`, line 2519). `scripts/f57v_reading.py`, lines 28 and 29: `SPLIT` divides `sal` into `sa` and `l`, `JOINED` joins `s` and `aiin`. The write-up of I85 does not say so (it says "three items `sa` `l` `y`").
+- **0.6 % holds only for three items.** When `saly` is one word (as the second half of the write-up and the summary claim), it is a whole item, the shuffling preserves it and the order test says about it the same as about `saiin`: 100 %. When it is read as in the transcription (`sal` and `y`), the chance is of the order of 4 % (`y` are in the ring two of the 52 remaining items), not 0.6 %. The summary claims both in one sentence: "holds only `sa` `l` `y` (0.6 %), and on the scan it is rather the word `saly`".
+- **The same for "only thanks to marks written next to each other".** The variant "only whole items" (f57v ninth of 26) is computed with `sa`, `l`, `y` separately. With `saly` as one item the average form of the column with whole items of the wheel rises from 0.612 to **0.672** (own count; `saly` 0.50 → 1.00, `sals` 0.60 → 0.75, `salf` 0.50 → 0.75), i.e. by about 0.06 above today's 0.017; that is the level of the first f73v (0.064). The exact rank I did not count (the comparison words move too).
+- **"Rather a word" the gaps do not bear.** The printout `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: `sa`–`l` 16.7 and `l`–`y` 20.6 points. Gaps inside words are not measured (docstring of the script: "Nothing is tested… The gaps inside a word are not measured"; write-up: "estimated 7 to 10"). 16.7 and 20.6 is two to three times more than the estimate inside a word and half of the median between items (37.3): it lies in the middle. Among the ten smallest gaps are also `soefchees`–`l` 20.6, `okal`–`d` 21.6 and `okees`–`o` 21.6; by the same yardstick those would be the words `soefcheesl`, `okald`, `okeeso`. The smallest gap of the ring (`f`–`o` 5.9) is a certain space in the transcription, so the yardstick itself has an error of a few points. On the picture `images/teorie/f57v_zacatek_prvniho_prstence.jpg` `sa`, `l`, `y` are three groups with visibly wider gaps than inside `soeos` next to it and narrower than before `soeos`.
+- **The sentence says no more than I67 and I77.** I67: "1st begins `v` `sa`; 1st ends `sher` `saiin`". I77 (theory 18): "`saiin` and `sa` `l` `y` stand in the first ring right after each other (298° and 312°)". New is only the word "word". Moreover the ring does not begin with `saly` but with the mark `v`, and the gap `v`–`sa` (30.4) is smaller than the median. `saiin` is one of the most common words of the book and the third review found that exactly six circular texts of 26 have it and three have `saly` (f57v, f73v, f68v1).
 
-**Jak opravit.** V zápisu a ve FAKTA I85 říct, že `sa` `l` `y` je čtení projektu (přepis `sal,y`) a `saiin` taky (`s,aiin`), a že 0,6 % platí jen při něm. Větu „`saly` je první slovo prstence, `saiin` poslední“ z FAKTA I85 a ze souhrnu vyškrtnout, nebo ji nahradit popisem („za čárou začátku stojí `v`, pak `sa`, `l`, `y` s mezerami 17 a 21 bodů; přepis čte `sal,y`“). Kdyby se mělo rozhodovat, změřit mezery mezi glyfy uvnitř slov prvního prstence stejným metrem a ukázat obě rozdělení. Variantu „celé položky“ pustit i se `saly` jako položkou.
+**How to fix.** In the write-up and in FAKTA I85 say that `sa` `l` `y` is a reading of the project (transcription `sal,y`) and `saiin` too (`s,aiin`), and that 0.6 % holds only under it. Strike the sentence "`saly` is the first word of the ring, `saiin` the last" from FAKTA I85 and from the summary, or replace it with a description ("after the start line stands `v`, then `sa`, `l`, `y` with gaps of 17 and 21 points; the transcription reads `sal,y`"). If it were to be decided, measure the gaps between glyphs inside words of the first ring by the same yardstick and show both distributions. Run the variant "whole items" also with `saly` as an item.
 
-**Jak moc to mění závěr.** Jádro (jedno místo kola a jedno slovo sloupce) se nemění. Mění se to, že souhrn podává jako dvě po sobě jdoucí potvrzení (pořadí drží; na skenu slovo) dvě věci, z nichž platit může jen jedna.
+**How much it changes the conclusion.** The core (one place of the wheel and one word of the column) does not change. What changes is that the summary gives as two consecutive confirmations (the order holds; on the scan a word) two things of which only one can hold.
 
-### 4. I85: 0,6 % je nejmenší z patnácti; po započtení asi 3 %. Jen po směru zápisu vypadne `dary` a celek zeslábne
+### 4. I85: 0.6 % is the smallest of fifteen; after counting about 3 %. Only along the writing direction `dary` drops out and the whole weakens
 
-**Důkaz (vlastní běh, 1 000 přeházení, jiné semínko).**
+**Evidence (own run, 1,000 shufflings, a different seed).**
 
-| | běhy oběma směry (jako skript) | jen po směru zápisu |
+| | runs in both directions (as the script) | only along the writing direction |
 |---|---|---|
-| průměrná podoba, skutečné kolo / přeházené | 0,757 / 0,681 | 0,705 / 0,654 |
-| přeházení stejně nebo víc | 0,1 % | **1,6 %** |
-| slov psaných přesně, skutečné / průměr přeházení | 3 / 1,15 | 2 / 1,07 |
-| tolik nebo víc | 0,1 % | **7,3 %** |
-| přesně `saly` | 0,7 % | 0,4 % |
-| přesně `dary` | 12,7 % | nejde (nejblíž `daro`, 0,75) |
-| přeházená kola, která mají u některého z 15 slov stejně vzácnou shodu | **2,7 %** | **1,7 %** |
+| average form, real wheel / shuffled | 0.757 / 0.681 | 0.705 / 0.654 |
+| shuffled equal or more | 0.1 % | **1.6 %** |
+| words written exactly, real / average of shufflings | 3 / 1.15 | 2 / 1.07 |
+| that many or more | 0.1 % | **7.3 %** |
+| exactly `saly` | 0.7 % | 0.4 % |
+| exactly `dary` | 12.7 % | not possible (nearest `daro`, 0.75) |
+| shuffled wheels that have for one of the 15 words an equally rare match | **2.7 %** | **1.7 %** |
 
-- Poslední řádek: každé přeházené kolo vzato jako skutečné, pro každé slovo podíl přeházení se stejnou nebo větší podobou, minimum přes 15 slov. Bonferroni by dal 9 %; skutečně to je asi 3 %, protože šest slov má 100 % a hýbat se nemůže.
-- Přímý odhad sedí: `sa` je v prstenci jednou, `l` třikrát, `y` dvakrát z 53 položek; 3/52 × 2/51 = 0,45 %.
-- „Slov psaných přesně tři nebo víc v 0,5 %“ ve výpisu stojí na 5 přeházeních z tisíce; mně vyšlo 1 z tisíce. Řád sedí, číslice ne.
-- „Nese to jediné místo“ je silnější než tabulka: z rozdílu 0,074 nese rodina `saly` (`saly`, `sals`, `salf`) asi 0,039 a rodina `dary` (`dary`, `rary`, `fary`) asi 0,027. `dary` je `y` `dar` v obráceném pořadí položek a po směru zápisu vypadne.
+- The last row: every shuffled wheel taken as the real one, for each word the share of shufflings with an equal or greater form, the minimum over 15 words. Bonferroni would give 9 %; really it is about 3 %, because six words have 100 % and cannot move.
+- The direct estimate fits: `sa` is in the ring once, `l` three times, `y` twice of 53 items; 3/52 × 2/51 = 0.45 %.
+- "Words written exactly three or more in 0.5 %" in the printout stands on 5 shufflings of a thousand; I got 1 of a thousand. The order fits, the digit not.
+- "It is carried by a single place" is stronger than the table: of the difference 0.074 the family `saly` (`saly`, `sals`, `salf`) carries about 0.039 and the family `dary` (`dary`, `rary`, `fary`) about 0.027. `dary` is `y` `dar` with items in reversed order and along the writing direction it drops out.
 
-**Co je v pořádku.** `order_of_items` (`scripts/archive/analysis/f66r_words_from_circles.py`, od ř. 90) rozdává položky uvnitř prstence včetně číslovaných, skutečné i přeházené kolo jdou stejnou `forms_of` s oběma směry a prstenec je v obou uzavřený. Chybu jsem nenašla; čísla výpisu jsem reprodukovala (0,757; 0,68; `saly` 0,7 %; `dary` 12,7 %).
+**What is in order.** `order_of_items` (`scripts/archive/analysis/f66r_words_from_circles.py`, from line 90) deals items inside a ring including numbered ones, the real and the shuffled wheel go through the same `forms_of` with both directions and the ring is closed in both. I found no error; I reproduced the numbers of the printout (0.757; 0.68; `saly` 0.7 %; `dary` 12.7 %).
 
-**Jak opravit.** K „0,6 %“ všude připsat „nejmenší z patnácti slov; po započtení asi 3 %“ a do skriptu přidat řádek jen po směru zápisu.
+**How to fix.** To "0.6 %" write everywhere "the smallest of fifteen words; after counting about 3 %" and add to the script a row only along the writing direction.
 
-**Jak moc to mění závěr.** Málo: `sa` `l` `y` drží i tak (1,7 až 2,7 %). Je to ale stopa na hraně téhož řádu jako ostatní v oddílu „Stopy na hraně“, ne věc jiného druhu.
+**How much it changes the conclusion.** Little: `sa` `l` `y` holds even so (1.7 to 2.7 %). But it is a crack on the edge of the same order as the others in the section "Cracks on the edge", not a thing of a different kind.
 
-### 5. Souhrn: jedno pozorování je v něm pětkrát pod různými jmény
+### 5. The summary: one observation is in it five times under different names
 
-Šest ze sedmi šablonových slov jsou dvě trojice sourozenců: `rary`, `dary`, `fary` a `sals`, `saly`, `salf` (sedmé je `doly`). V souhrnu to stojí jako:
+Six of the seven template words are two triples of siblings: `rary`, `dary`, `fary` and `sals`, `saly`, `salf` (the seventh is `doly`). In the summary it stands as:
 
-1. „Co drží“, první odrážka: „`saly` i `dary` mají ve sloupci po dvou sourozencích o písmeno vedle“.
-2. „Co drží“, třetí odrážka: „sedm slov sloupce je jedna šablona“ a „nezvyklé i proti jiným patnácticím“.
-3. Tamtéž: „a je to tvar slova z konce řádku“ (I86; nález 1).
-4. „Stopy na hraně“, třetí odrážka: „sedm slov se šablonou stojí každé právě u dvou znaků a pět z nich končí jedním ze svých znaků“.
-5. Tamtéž: „čtyři z těch pěti končí přímo znakem, u kterého stojí“ (I25).
+1. "What holds", first bullet: "`saly` and `dary` have in the column two siblings each one letter apart".
+2. "What holds", third bullet: "seven words of the column are one template" and "unusual even against other fifteens".
+3. Same place: "and it is a shape of a word from the end of a line" (I86; finding 1).
+4. "Cracks on the edge", third bullet: "seven words with the template each stand at exactly two signs and five of them end with one of their signs".
+5. Same place: "four of those five end directly with the sign at which they stand" (I25).
 
-Dál: **`saiin` na konci prvního prstence** je v „Co drží“ (tři slova psaná celá) a znovu ve stopě „znak jako počet“ (`o` padne na `saiin`); obojí stojí na spojení `s,aiin`. **Shoda sloupce s kolem** je v jedné odrážce třikrát s číslem (0,6 % tažených sloupců; 0,6 % přeházení; první z 26), a všechna tři čísla nese `saly`. V oddílu teorií 14 až 18 se táž věc jmenuje „stopa na hraně“ (1,8 %), v souhrnu stojí pod „Co drží“.
+Further: **`saiin` at the end of the first ring** is in "What holds" (three words written whole) and again in the crack "a sign as a count" (`o` falls on `saiin`); both stand on the join `s,aiin`. **The match of the column with the wheel** is in one bullet three times with a number (0.6 % of drawn columns; 0.6 % of shufflings; first of 26), and all three numbers are carried by `saly`. In the section of theories 14 to 18 the same thing is called "a crack on the edge" (1.8 %), in the summary it stands under "What holds".
 
-**Jak opravit.** Jedna odrážka „ve sloupci jsou dvě trojice slov lišících se jedním glyfem (`-ary`, `sal-`)“ a pod ní, co se k ní váže. Shodu s kolem přesunout mezi stopy na hraně, nebo u ní napsat sílu (I84: 1 : 15 až 1 : 170; pořadí asi 3 %).
+**How to fix.** One bullet "in the column there are two triples of words differing by one glyph (`-ary`, `sal-`)" and under it what ties to it. Move the match with the wheel among the cracks on the edge, or write its power (I84: 1 : 15 to 1 : 170; order about 3 %).
 
-**Jak moc to mění závěr.** Čtenář souhrnu napočítá pět věcí, které drží nebo jsou na hraně; nezávislé jsou dvě (trojice sourozenců; `sa` `l` `y` na kole) a i ty sdílejí `saly`.
+**How much it changes the conclusion.** A reader of the summary counts five things that hold or are on the edge; independent are two (the triples of siblings; `sa` `l` `y` on the wheel) and even those share `saly`.
 
-### 6. Souhrn: věty, které říkají víc než čísla
+### 6. The summary: sentences that say more than the numbers
 
-- **Ř. 9:** „dvaadvacet teorií“; tabulka teorií má řádek 23 (ř. 73).
-- **Ř. 9:** „první prstenec začíná slovem sloupce“ (nález 3).
-- **Ř. 13:** „List a kolo sdílejí zvláštní znaky: 169 … ve třetím prstenci a `sh` jako samostatný znak (na kole jen v prstencích 1 a 3)“. Ve třetím prstenci přepis nemá ani jedno: 169 je tam vlastní čtení `vo` (FAKTA I71: „čtení z téže noci, ne údaj přepisu“) a `sh` je `READ` z `{ch'}` (`scripts/f57v_reading.py`, ř. 30). Z přepisu je jen `sh` v prvním prstenci a oba znaky v řadě. Souhrn výhradu nemá.
-- **Ř. 15:** „jiná čtyřglyfová slova ve 12 %“: výpis říká „všechna slova o čtyřech glyfech“ (i se šablonou; rozdíl malý), a hlavně nález 1.
-- **Ř. 29:** „každá kolem jedné ku třiceti až sto“; odrážky pod tím uvádějí 0,60 % a 0,20 % (1 : 170 a 1 : 500) a I77 má u „právě dva znaky“ 0,56 %. U číslovaných znaků souhrn bere příznivější číslo: FAKTA I82 má pro „dva ze tří u druhých řádků“ 5,65 % a 0,60 % až po zúžení na odstavce na `t`.
-- **Ř. 12:** „Tolik přesných shod má 0,6 %“ a „drží jen `sa` `l` `y` (0,6 %)“: dvě různé nuly se stejným číslem vedle sebe; čte se to jako jedno číslo dvakrát potvrzené.
+- **Line 9:** "twenty-two theories"; the table of theories has row 23 (line 73).
+- **Line 9:** "the first ring begins with a word of the column" (finding 3).
+- **Line 13:** "The folio and the wheel share peculiar signs: 169 … in the third ring and `sh` as a standalone sign (on the wheel only in rings 1 and 3)". In the third ring the transcription has neither: 169 is there the project's own reading of `vo` (FAKTA I71: "a reading of the same night, not a datum of the transcription") and `sh` is `READ` from `{ch'}` (`scripts/f57v_reading.py`, line 30). From the transcription only `sh` in the first ring and both signs in the row are. The summary has no caveat.
+- **Line 15:** "other four-glyph words in 12 %": the printout says "all words of four glyphs" (including the template; the difference is small), and above all finding 1.
+- **Line 29:** "each about one to thirty up to a hundred"; the bullets under it give 0.60 % and 0.20 % (1 : 170 and 1 : 500) and I77 has for "exactly two signs" 0.56 %. For numbered signs the summary takes the more favourable number: FAKTA I82 has for "two of three at second lines" 5.65 % and 0.60 % only after narrowing to paragraphs at `t`.
+- **Line 12:** "That many exact matches have 0.6 %" and "holds only `sa` `l` `y` (0.6 %)": two different nulls with the same number side by side; it reads as one number confirmed twice.
 
-### 7. I86: „souhláska“ ve skriptu znamená „ne `a`, ne `o`“
+### 7. I86: "consonant" in the script means "not `a`, not `o`"
 
-`scripts/archive/analysis/f66r_column_line_edges.py`, ř. 101: `word[0] not in VOWELS and word[3] not in VOWELS`, kde `VOWELS = ("a", "o")`. Souhláskou je tedy i `y`, `e`, `g`, a čtvrté místo je `y` u 138 ze 182 výskytů. Pojem je převzatý z I77, kde je to stejně. Zápis by měl říct „čtvrtý glyf cokoli kromě `a` a `o`, ve třech čtvrtinách výskytů `y`“; pak je vidět, že jde o konec `-ry`/`-ly`. Přísně (ani jeden konec `y`, `e`, `i`) zbude 38 výskytů v podobě clean a 4 v podobě careful, takže „šest podob“ měří šestkrát slova na `-y`.
+`scripts/archive/analysis/f66r_column_line_edges.py`, line 101: `word[0] not in VOWELS and word[3] not in VOWELS`, where `VOWELS = ("a", "o")`. A consonant is thus also `y`, `e`, `g`, and the fourth place is `y` in 138 of 182 occurrences. The notion is taken from I77, where it is the same. The write-up should say "the fourth glyph anything except `a` and `o`, in three quarters of occurrences `y`"; then it is visible that it is about the ending `-ry`/`-ly`. Strictly (neither end `y`, `e`, `i`) there remain 38 occurrences in the form clean and 4 in the form careful, so "six forms" measure six times words in `-y`.
 
-### 8. I86: seznam „nejčastější“ je vybraný a dvě čísla zápisu nejsou ve výpisu
+### 8. I86: the list "the most frequent" is selected and two numbers of the write-up are not in the printout
 
-- `remotefox_analyza_kola_pokusy.md`, odrážka „Tvar šablony po podobách“: „nejčastější `daly` (12 z 22), `dary` (10 ze 14), `chory` (7 z 11), `qoly` (5 ze 7), `sary` (4 ze 6)“. Podle četnosti je pořadí `daly` 22, `dary` 14, **`choly` 13 (na konci 3)**, `chory` 11, **`dals` 8 (3)**, `qoly` 7, `sary` 6, a **`chaly` 5 (0)**. Vynechaná jsou právě slova s nízkým podílem.
-- Počty po rukách (42 z 89, 30 ze 47, 14 z 37) a tenhle seznam jsou „rychlý počet“ a ve výpisu nejsou. Přepočítala jsem je a sedí; patří do skriptu.
+- `remotefox_analyza_kola_pokusy.md`, bullet "Shape of the template by forms": "the most frequent `daly` (12 of 22), `dary` (10 of 14), `chory` (7 of 11), `qoly` (5 of 7), `sary` (4 of 6)". By frequency the order is `daly` 22, `dary` 14, **`choly` 13 (at the end 3)**, `chory` 11, **`dals` 8 (3)**, `qoly` 7, `sary` 6, and **`chaly` 5 (0)**. Omitted are exactly the words with a low share.
+- The counts by hands (42 of 89, 30 of 47, 14 of 37) and this list are a "quick count" and are not in the printout. I recounted them and they fit; they belong in the script.
 
-## Čísla proti výpisům (úkol 4)
+## Numbers against the printouts (task 4)
 
-Neshodu mezi dokumentem a výpisem jsem nenašla. Prošla jsem po jednom:
+I found no mismatch between a document and a printout. I went through one by one:
 
-- `docs/FAKTA.md` ř. 316 (I85) proti `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` a `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: 0,122; 0,074; 0,004; 0,041; 2,9; 9. z 26 (0,017); 0,019 (29,72 %); 0,683 proti 0,757 (0,2 %); 3 proti 1,17 (0,5 %); 0,6 / 12,9 / 100 %; 16,7; 20,6; 4. a 6. z 53; 37,3; 49,1. Vše sedí.
-- `docs/FAKTA.md` ř. 317 (I86) proti `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: 64; 182; 51,1 %; 49,4 až 54,4 %; 12,0 %; 10 ze 14; 54 ze 118; 5 ze 14; 6 z 20; 8 slov a 60 výskytů; 25,0 proti 13,8 % (14,51 %); 20,0 proti 14,5 % (26,16 %); 18 a 143; 9,1 proti 12,8 %; 17,5 proti 14,2 %. Vše sedí.
-- `remotefox_analyza_kola_pokusy.md`, oba zápisy (končí na ř. 2554 a 2586), tabulky i odrážky: sedí, včetně rozsahů (4,77 až 18,43 %; 1,2 až 2,8 %; 9,6 až 11,8 %; 50,1 až 54,8 %).
-- Pracovní stránka, teorie 22: „6 přeházení z tisíce; `dary` 129“, „17 a 21 bodů, 37, 49“: sedí.
+- `docs/FAKTA.md` line 316 (I85) against `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` and `data/results/2026-10-08_f57v_ring1_start/f57v_ring1_start_run.txt`: 0.122; 0.074; 0.004; 0.041; 2.9; 9th of 26 (0.017); 0.019 (29.72 %); 0.683 against 0.757 (0.2 %); 3 against 1.17 (0.5 %); 0.6 / 12.9 / 100 %; 16.7; 20.6; 4th and 6th of 53; 37.3; 49.1. All fit.
+- `docs/FAKTA.md` line 317 (I86) against `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`: 64; 182; 51.1 %; 49.4 to 54.4 %; 12.0 %; 10 of 14; 54 of 118; 5 of 14; 6 of 20; 8 words and 60 occurrences; 25.0 against 13.8 % (14.51 %); 20.0 against 14.5 % (26.16 %); 18 and 143; 9.1 against 12.8 %; 17.5 against 14.2 %. All fit.
+- `remotefox_analyza_kola_pokusy.md`, both write-ups (ending at lines 2554 and 2586), tables and bullets: they fit, including ranges (4.77 to 18.43 %; 1.2 to 2.8 %; 9.6 to 11.8 %; 50.1 to 54.8 %).
+- The working page, theory 22: "6 shufflings of a thousand; `dary` 129", "17 and 21 points, 37, 49": fits.
 
-Dvě drobnosti, které nejsou neshoda čísla s výpisem:
+Two trifles that are not a mismatch of a number with the printout:
 
-- `remotefox_analyza_kola_pokusy.md` ř. 2545 (a ř. 1484): „mezery 7, 17 a 20 bodů, I71“ u tří položek `sa` `l` `y`; výpis má před `sa` 30,4, pak 16,7 a 20,6. „7“ je nejspíš mezera uvnitř `sa`, ale věta to neříká a ve výpisu to číslo není.
-- `l`–`y` „6. nejmenší“: 20,6 má i `soefchees`–`l`; je to dělené páté a šesté místo.
+- `remotefox_analyza_kola_pokusy.md` line 2545 (and line 1484): "gaps 7, 17 and 20 points, I71" at the three items `sa` `l` `y`; the printout has before `sa` 30.4, then 16.7 and 20.6. "7" is probably the gap inside `sa`, but the sentence does not say so and the number is not in the printout.
+- `l`–`y` "6th smallest": 20.6 has also `soefchees`–`l`; it is a divided fifth and sixth place.
 
-## Co se nepotvrdilo
+## What was not confirmed
 
-- **Že I86 nese pár slov.** Bez `daly` 50,6 %, bez `daly` a `dary` 48,6 %, bez pěti nejčastějších s vysokým podílem 45,1 %, bez sedmi slov sloupce 49,4 %; aspoň jednou na konci řádku stojí 43 z 64 typů a slova s jediným výskytem mají 19 z 35. Měření je pevné, jen měří A28.
-- **Že je zkouška pořadí špatně napsaná.** Není (nález 4).
-- **Že `saly` po směru zápisu vypadne.** Nevypadne (0,4 %; po započtení patnácti slov 1,7 %).
-- **Že čísla v dokumentech nesedí s výpisy.** Sedí.
-- **Že předpověď I85 byla dopsaná.** „f57v mezi třemi nejvyššími“ je v docstringu a zápis poctivě říká, co přibylo po prvním běhu.
+- **That I86 is carried by a few words.** Without `daly` 50.6 %, without `daly` and `dary` 48.6 %, without the five most frequent with a high share 45.1 %, without the seven words of the column 49.4 %; at least once at the end of a line stand 43 of 64 types and words with a single occurrence have 19 of 35. The measurement is firm, it just measures A28.
+- **That the order test is badly written.** It is not (finding 4).
+- **That `saly` along the writing direction drops out.** It does not (0.4 %; after counting fifteen words 1.7 %).
+- **That the numbers in the documents do not fit the printouts.** They fit.
+- **That the prediction of I85 was written in afterwards.** "f57v among the three highest" is in the docstring and the write-up honestly says what was added after the first run.
 
-## Co jsem prošla a jak hluboko
+## What I went through and how deeply
 
-- **Vlastním počtem:** I86 celé (šablona podle posledního glyfu, proti `-ry`/`-ly`, podle délky, podle konce, tři nuly s tažením, bez nejčastějších slov, po rukách, sloupec bez `dary`, oba okraje naráz, první v řádku proti slovům se stejným prvním glyfem); klíčová čísla i v ostatních pěti podobách (šablona na `-y` 49,1 až 54,7 %, všechna slova na `-ry`/`-ly` 48,8 až 51,5 %). I85: zkouška pořadí oběma směry a jen po směru zápisu, minimum přes patnáct slov, celé položky se `saly` jako položkou.
-- **Čtením kódu:** `f66r_column_line_edges.py` celý, `f66r_words_from_circles.py` celý, `f57v_ring1_start.py` celý, z `f66r_words_from_wheel.py` jen `forms_of` a `likeness`, z `f57v_reading.py` jen `JOINED`, `SPLIT`, `READ` a `joined`.
-- **Čtením a jedním pohledem na obrázek:** mezery prvního prstence. Sken jsem neměřila; úsudek o mezerách je z výpisu a z výřezu.
-- **Jen čtením proti FAKTA:** stopy na hraně (I81, I82, I83), I71, I77, I25.
-- **Neprošla jsem:** odrážky „Co padlo“ a „Co testy nevidí“; z „Co drží“ dvojice značek (`o d`, `o l`, `a r`, `o k`) a háčky čtvrtého prstence; tvrzení „u žádné ze 116 patnáctic popisků, u 0,07 % náhodných“ (jen dohledáno, že je připsané recenzi); pořadí 26 kruhových textů jsem znovu nepouštěla (deset minut), jen část o pořadí položek.
+- **By own count:** I86 whole (template by last glyph, against `-ry`/`-ly`, by length, by ending, three nulls with drawing, without the most frequent words, by hands, the column without `dary`, both edges at once, first in the line against words with the same first glyph); the key numbers also in the other five forms (template in `-y` 49.1 to 54.7 %, all words in `-ry`/`-ly` 48.8 to 51.5 %). I85: the order test in both directions and only along the writing direction, the minimum over fifteen words, whole items with `saly` as an item.
+- **By reading code:** `f66r_column_line_edges.py` whole, `f66r_words_from_circles.py` whole, `f57v_ring1_start.py` whole, from `f66r_words_from_wheel.py` only `forms_of` and `likeness`, from `f57v_reading.py` only `JOINED`, `SPLIT`, `READ` and `joined`.
+- **By reading and one look at a picture:** the gaps of the first ring. I did not measure the scan; the judgement about gaps is from the printout and from the crop.
+- **Only by reading against FAKTA:** cracks on the edge (I81, I82, I83), I71, I77, I25.
+- **I did not go through:** the bullets "What failed" and "What the tests do not see"; from "What holds" the pairs of marks (`o d`, `o l`, `a r`, `o k`) and the hooks of the fourth ring; the claim "at none of 116 fifteens of labels, at 0.07 % of random ones" (only looked up that it is attributed to the review); the order of the 26 circular texts I did not run again (ten minutes), only the part about the order of items.
