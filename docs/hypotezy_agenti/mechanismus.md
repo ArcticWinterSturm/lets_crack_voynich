@@ -1377,7 +1377,7 @@ The rules from `docs/gramatika/KATALOG.md` and `docs/gramatika/SYNTEZA.md` and w
 | `che`, `ke`, `kee` take `-ol`, `-or`; `cho`, `cheo`, `keo` nothing or `-dy` | after `e` stands `o` (stop 2) |
 | `ai` + `r` 229 of 258, `i`, `oi` + `n` | the number of `i` and the final sign turn together |
 | `ched`, `ked`, `chd` take `-ain`, `-ar`, `-al`, nothing, not endings with `e` | after `d` there is no `e` |
-| the [occupancy of the grid](../gramatika/KATALOG.md#jak-plna-je-mrizka) prefix × ending: `k` 66%, `ch` 61%, `chckh` 14%, `s` 10% | lists of allowed positions of different lengths for different cores |
+| the [occupancy of the grid](../gramatika/KATALOG.md#how-full-the-grid-is) prefix × ending: `k` 66%, `ch` 61%, `chckh` 14%, `s` 10% | lists of allowed positions of different lengths for different cores |
 
 The table front piece × number of `e` × back piece (17 × 3 × 17 = 867 cells, hands 1 to 3, words that fit the pattern exactly):
 
