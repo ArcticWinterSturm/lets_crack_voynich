@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 What does the sign before a line do with the text of the line on f66r and f49v?
 
-Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
 Files: [f66r_line_parts_run.txt](f66r_line_parts_run.txt), [f66r_line_parts_run_first.txt](f66r_line_parts_run_first.txt).

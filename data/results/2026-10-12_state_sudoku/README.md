@@ -16,7 +16,7 @@ fakta = []
 vyplneno = "auto"
 ```
 
-Envelope of a family: runs of one family of tasks or a series of the same script, each in its own folder.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
 | date | run | verdict | FAKTA |
 |---|---|---|---|

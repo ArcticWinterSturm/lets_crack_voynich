@@ -17,7 +17,7 @@ vysledek = "holds: the fixed reading of a word worsens a plant with benches in a
 fakta = ["I248", "I223", "I238", "I244", "I246", "I247"]
 soubory = ["geo_readback_readings_control_run.txt", "geo_readback_readings_control_plantC3_run.txt", "geo_readback_readings_control_plantC4_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně"
+vyplneno = "by hand"
 ```
 
 Check of the fix of T135 (VM analysis of 30 Oct, `docs/distributed/vm/vm1_rozbor.md`): the unit `letter` of the geometric search took from each word only the first canonical reading (bench always `eet`, `sh` always `d e e`; 85 of the 287 words of f66r have more readings), against the canon "alternatives per occurrence". The fix `--readings all`: reading of a word as a minimal automaton of all its readings, paths weighted by book units (P(word | machine) / P(word | book) summed over the readings), `verbose` weighted mean instead of the maximum, step per word and turn by count per classes of the end of the reading; plants and Timm drawn like the manuscript (e + X + e together as a bench with probability 0.5).

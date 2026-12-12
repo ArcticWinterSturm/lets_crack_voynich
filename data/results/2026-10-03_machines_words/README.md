@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Machines where a written word is a whole word of the text (W1 to W8)
 
-Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
 Files: [curve.json](curve.json), [examples.err](examples.err), [examples.json](examples.json), [examples.txt](examples.txt), [glued.json](glued.json), [lengths.json](lengths.json), [machines.err](machines.err), [machines.txt](machines.txt), [machines_words_run.txt](machines_words_run.txt), [measure.err](measure.err), [measure.txt](measure.txt), [runs.jsonl](runs.jsonl), [summary.txt](summary.txt).

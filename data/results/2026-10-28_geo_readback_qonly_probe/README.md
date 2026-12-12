@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The axis qonly of geo_readback2 / geo_readback3, checked before its power runs.
 
-Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Files: [geo_readback_qonly_probe_run.txt](geo_readback_qonly_probe_run.txt).

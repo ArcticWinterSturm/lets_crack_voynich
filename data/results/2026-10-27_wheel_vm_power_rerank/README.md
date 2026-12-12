@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 1 of wheel_vm reranked by the reading: does a trigram of Latin over the decoded text put the program that READS first, where the excess put a twin that does not (data/results/2026-10-27_wheel_v…
 
-Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Files: [wheel_vm_power_rerank_run.txt](wheel_vm_power_rerank_run.txt).

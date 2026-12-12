@@ -9,7 +9,7 @@ mira = "the same code as I387 (meze_codebook_unit.py, repeated in the script): s
 nula = "words of a line shuffled within the line (20 draws), the same code"
 kontrola = "hand 2 with words shuffled within the line: seam −0.003 (vanishes); generator without linkage with the head fixed per type: seam 0.016, linkage 0.140, 9.979 bits, 3,211 types = the numbers of I387 (0.015, 0.139, 9.98, 3,211); without linkage with the head drawn per occurrence: seam −0.001"
 skript = "workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (word as an edit of the previous one)"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy"
 vysledek = "hands seam 0.144 / 0.261 / 0.253, linkage 0.056 / 0.127 / 0.077, H of type 9.81 / 9.22 / 10.14, length 3.53 / 3.88 / 3.94, H(head | state) 3.25 / 2.99 / 3.08; learned linkage: seam 0.15 to 0.22, with word content 12.1 bits and linkage ~0.00, with syllable content 10.7 to 10.9 bits and linkage 0.05 to 0.07; deterministic linkage seam 0.64 to 1.59 (6× the book); nearest member seam 0.181, linkage 0.060, 10.91 bits, length 3.71, words from spaces 0.769, benches 0.243 / 0.105 / 0.040; content per word estimated H of type − H(head | state) = 6.6 / 6.2 / 7.1 bits"
 fakta = ["I389", "I390"]

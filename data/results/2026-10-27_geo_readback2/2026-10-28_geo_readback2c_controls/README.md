@@ -3,7 +3,7 @@
 ```toml
 jmeno = "geo_readback2c_controls"
 datum = 2026-10-28
-datum_zdroj = "mtime of the oldest file (unversioned)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "geo_readback2"
 co = "Geometric search with read-back, wave 2 on f66r (phases B, B2, C2; I238)"
 otazka = "nezapsáno"

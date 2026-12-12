@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["cut_parallels_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, result not written"
+vyplneno = "auto, výsledek nezapsán"
 ```
 
 Parallel passages after the cut: do more of them line up, and is a glued word here two words there?
 
-Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Files: [cut_parallels_run.txt](cut_parallels_run.txt).

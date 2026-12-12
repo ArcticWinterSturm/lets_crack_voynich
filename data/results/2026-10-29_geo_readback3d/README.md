@@ -17,7 +17,7 @@ vysledek = "weak, page not read; \"no\" for a nearly complete cipher in 67 of 22
 fakta = ["I247"]
 soubory = ["geo_readback3d_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně"
+vyplneno = "by hand"
 ```
 
 Geometric search with read-back, wave 3 on f66r with the input on ring 4 (I247). Experiment write-up: [docs/EXPERIMENTS.md](../../../docs/archiv/EXPERIMENTY_do_2026-10-29.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-se-vstupem-na-prstenci-4-i247).

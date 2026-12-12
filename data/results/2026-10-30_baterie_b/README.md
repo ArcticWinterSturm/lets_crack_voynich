@@ -19,7 +19,7 @@ zdroj_vysledku = "README.md"
 fakta = ["I146", "I161", "I200", "I201", "I203", "I204", "I206", "I207", "I210"]
 soubory = ["2026-10-30_analysis_zl_canon/analysis.md", "2026-10-30_analysis_remotefox_canon/analysis.md"]
 data_v_gitu = true
-vyplneno = "ručně"
+vyplneno = "by hand"
 ```
 
 Two runs of the battery (`run_all.py --only …`, canon, 30 Oct 2026) over the same code: [under ZL](2026-10-30_analysis_zl_canon/analysis.md) and [under his reading](2026-10-30_analysis_remotefox_canon/analysis.md); the printout of each analysis lies alongside as `<name>_run.txt`. The old number is from the printout before the rewrite (`corpus.use_reading("remotefox")`, `sh` as `s`, `r`, `d`, one stream of draws for the whole run).

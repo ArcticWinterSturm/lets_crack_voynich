@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Geometric search with reading back, wave 3 on f66r: the step of the wheel by the count of i (and of e).
 
-Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Soubory: [geo_readback3_show_run.txt](geo_readback3_show_run.txt).

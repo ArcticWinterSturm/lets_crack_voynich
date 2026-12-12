@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Q anchors (theory q_jen_z_qokar, catalogue P-C; RemoteFox 26 Oct 2026: "q is on the wheel once, so it can hardly come from anywhere else", and the axiom "the scribe adds nothing"): the wheel f57v car…
 
-Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Files: [q_anchor_sieve_run.txt](q_anchor_sieve_run.txt).

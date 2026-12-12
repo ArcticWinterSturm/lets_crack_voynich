@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The power of wheel_vm's floor 1 over many draws: does the program first by excess (wheel_vm.ReadBack, the default order since 798f2346) find the settings and READ a planted text back well enough that…
 
-Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment write-up that the files name.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
 Files: [wheel_vm_power_run.txt](wheel_vm_power_run.txt).

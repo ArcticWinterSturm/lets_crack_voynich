@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Machines from the edges of the line and the chain of words (O1 to O10)
 
-Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
 Files: [examples.json](examples.json), [machines.err](machines.err), [machines.txt](machines.txt), [machines_edges_run.txt](machines_edges_run.txt), [marks.err](marks.err), [marks.jsonl](marks.jsonl), [marks.txt](marks.txt), [rates.err](rates.err), [rates.json](rates.json), [rates.txt](rates.txt), [run.err](run.err), [runs.jsonl](runs.jsonl), [summary.json](summary.json).

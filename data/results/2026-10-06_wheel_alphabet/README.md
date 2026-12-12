@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Is the set of signs on the wheel the same as the set of signs that stand at the edge in the book?
 
-Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
 Files: [wheel_alphabet_run.txt](wheel_alphabet_run.txt).

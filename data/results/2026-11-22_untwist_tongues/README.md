@@ -9,7 +9,7 @@ mira = "As untwist_sweep (place in the row = row of the symbol − turn, the row
 nula = "Words of each line in a different order, twice; in the candidate check six times, plus words dealt only among places with the same turn."
 kontrola = "Each piece has its own text of its language on the row in a secret random order (Latin and enhg text outside the models, the other languages texts that the models saw); pieces with at least 0.9 letters back are judged. The first piece of a part goes with planted text all the way through. A verification run of Latin and Italian on all machines gave the same numbers. tests/analysis/test_untwist.py, test_untwist_tongues.py"
 skript = "scripts/analysis/slovo/untwist_tongues.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: v žádném z 27 jazyků nedá žádné pravidlo ani řez z rukopisu text; kusy, které v poolu vyšly 0,25 až 0,35 bitu na symbol nad svými nulami, při opakování se šesti nulami nad nulami nestojí (skóre textu samo se mezi běhy hledání liší až o 0,4) a čtou směs písmen"
 vysledek = "73,276 pieces, 1,275 core-hours; planted text back for 21,760 of 33,652 Latin ones and for 433 to 1,099 of 1,524 in the other languages; above the 0.15 threshold in Latin 83 pieces, elsewhere 0 to 15, at most +0.353; check of the four highest: text inside the range of the nulls for all."
 fakta = ["I360"]
