@@ -1,122 +1,122 @@
-# Rukopis, písmo a přepis
+# The Manuscript, the Script and the Transcription
 
-Pro čtenáře, kteří Voynichův rukopis neznají: co to je, odkud se vzal, jak vypadá jeho písmo a jak se z něj dělá text, se kterým se dá počítat. Historické údaje v téhle kapitole jsou z literatury, v projektu jsme je neověřovali; naše vlastní měření začínají až v `VLASTNOSTI.md`.
+For readers who do not know the Voynich manuscript: what it is, where it came from, what its script looks like and how one makes from it a text that can be computed with. The historical data in this chapter are from the literature, we have not verified them in the project; our own measurements begin only in `VLASTNOSTI.md`.
 
-## Co to je
+## What it is
 
-Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vzácných tisků a rukopisů Yaleovy univerzity (Beinecke Library) pod signaturou MS 408 a celá je naskenovaná a volně k prohlížení. Skeny máme i tady, s přepisem listu pod obrázkem: [jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout).
+A book written in an unknown script that nobody has read. It lies in the library of rare books and manuscripts of Yale University (Beinecke Library) under the shelfmark MS 408 and is entirely scanned and freely viewable. We have the scans here too, with the transcription of the folio under the picture: [how to view the manuscript](#how-to-view-the-manuscript).
 
-- **Materiál:** pergamen, asi 23 × 16 cm, zhruba 240 stran. Část listů chybí (číslování jde do 116, dochovaných listů je kolem stovky) a několik listů je rozkládacích. Chybějí čísla f12, f59 až f64, f74, f91, f92, f97, f98, f109, f110 (přepis ZL, hlavičky stránek). Ze složky H (f57 až f66) zbyl jen vnější dvojlist f57/f66 (kolo a f66r) a f58/f65; tři vnitřní dvojlisty f59 až f64, dvanáct stran mezi kolem a f66r, chybí. Foliátor je ještě očísloval, ztratily se až po něm (předpoklad: čísla nepřeskakoval).
-- **Stáří:** radiokarbonové datování pergamenu (2009) dalo roky 1404–1438. Písmo a číslování složek odpovídají 15. století.
-- **Kde vznikl:** neví se. Kresby (hradby s cimbuřím ve tvaru vlaštovčího ocasu, oblečení) ukazují na severní Itálii nebo její okolí.
-- **Kdo ho psal:** pět písařů; podrobně v `PISARI.md`.
-- **Rozsah textu:** asi 35 tisíc slov. Písmo je plynulé a [skoro bez oprav](docs/pozorovani/opravy.md).
+- **Material:** parchment, about 23 × 16 cm, roughly 240 pages. Part of the folios is missing (the numbering goes up to 116, the preserved folios are around a hundred) and several folios are foldouts. Missing are the numbers f12, f59 to f64, f74, f91, f92, f97, f98, f109, f110 (ZL transcription, page headers). Of quire H (f57 to f66) only the outer double leaf f57/f66 (the wheel and f66r) and f58/f65 remain; three inner double leaves f59 to f64, twelve pages between the wheel and f66r, are missing. The foliator still numbered them, they were lost only after him (assumption: he did not skip numbers).
+- **Age:** radiocarbon dating of the parchment (2009) gave the years 1404–1438. The script and the numbering of the quires correspond to the 15th century.
+- **Where it was made:** unknown. The drawings (walls with swallowtail battlements, clothing) point to northern Italy or its surroundings.
+- **Who wrote it:** five scribes; in detail in `PISARI.md`.
+- **Extent of the text:** about 35 thousand words. The script is fluent and [almost without corrections](docs/pozorovani/opravy.md).
 
-## Co v něm je
+## What is in it
 
-Podle kreseb se kniha dělí na oddíly. Názvy jsou pracovní; co v oddílech opravdu je, nikdo neví.
+By the drawings the book divides into sections. The names are working ones; what is really in the sections, nobody knows.
 
-**Herbář.** Na každé stránce jedna rostlina a kolem ní text. Rostliny většinou nejdou určit; mezi těch pár uznávaných patří violka na f9v.
+**Herbal.** On every page one plant and text around it. The plants mostly cannot be identified; among the few recognized is the violet on f9v.
 
-![f9v, herbář](data/scans/f9v.jpg)
+![f9v, herbal](data/scans/f9v.jpg)
 
-**Lázně.** Nahé postavy v kádích a bazénech propojených trubkami, s [popisky u postav](VLASTNOSTI.md#popisky-a-obrazky).
+**Baths.** Naked figures in tubs and pools connected by pipes, with [labels at the figures](VLASTNOSTI.md#labels-and-pictures).
 
-![f78r, lázně](data/scans/f78r.jpg)
+![f78r, baths](data/scans/f78r.jpg)
 
-**Kruhy: astronomie, zodiak, kosmologie.** Kruhové diagramy s textem po obvodu; u zodiaku znamení uprostřed a kolem postavy s popisky.
+**Circles: astronomy, zodiac, cosmology.** Circular diagrams with text along the perimeter; for the zodiac a sign in the middle and figures with labels around.
 
-![f67r, kruhový diagram](data/scans/f67r.jpg)
+![f67r, circular diagram](data/scans/f67r.jpg)
 
-**Farmacie.** Nádoby a vedle nich kořeny a listy, [u každého kousku slovo](docs/popisky/f88r.md).
+**Pharmacy.** Vessels and next to them roots and leaves, [a word at every piece](docs/popisky/f88r.md).
 
-![f88r, farmacie](data/scans/f88r.jpg)
+![f88r, pharmacy](data/scans/f88r.jpg)
 
-**Recepty.** Konec knihy: stránky jen s textem v krátkých odstavcích, na okraji hvězdičky.
+**Recipes.** The end of the book: pages with text only in short paragraphs, stars at the margin.
 
-![f103r, recepty](data/scans/f103r.jpg)
+![f103r, recipes](data/scans/f103r.jpg)
 
-## Odkud se vzal
+## Where it came from
 
-Co se stalo s knihou prvních dvě stě let, se neví. První jistá stopa vede do Prahy.
+What happened to the book in the first two hundred years is not known. The first certain trace leads to Prague.
 
-- **Kolem 1600, Praha.** Na první stránce je pod ultrafialovým světlem vidět jméno Jakuba Hořčického z Tepence, lékárníka a chemika císaře Rudolfa II. Podle pozdějšího dopisu knihu koupil sám Rudolf za 600 dukátů; to je údaj z druhé ruky.
-- **1639.** Pražský alchymista Jiří Bareš píše do Říma učenci Athanasiu Kircherovi, že má knihu v neznámém písmu, a prosí o pomoc s rozluštěním. Je to první dochovaná zmínka o rukopisu.
-- **1665.** Jan Marek Marci, lékař a rektor pražské univerzity, který knihu po Barešovi zdědil, ji posílá Kircherovi. V průvodním dopise stojí příběh o Rudolfovi a domněnka, že autorem je Roger Bacon.
-- **Do roku 1912** leží u jezuitů v Itálii.
-- **1912.** Kupuje ji antikvář Wilfrid Voynich; odtud jméno. Po něm ji má jeho žena Ethel, pak další majitelé, a roku 1969 ji antikvář H. P. Kraus daruje Yaleově univerzitě.
+- **Around 1600, Prague.** On the first page, under ultraviolet light, the name of Jakub Hořčický of Tepenec is visible, a pharmacist and chemist of Emperor Rudolf II. According to a later letter, Rudolf himself bought the book for 600 ducats; that is a second-hand statement.
+- **1639.** The Prague alchemist Jiří Bareš writes to the scholar Athanasius Kircher in Rome that he has a book in an unknown script and asks for help with deciphering it. It is the first preserved mention of the manuscript.
+- **1665.** Jan Marek Marci, a physician and rector of the Prague university, who inherited the book from Bareš, sends it to Kircher. The cover letter contains the story about Rudolf and a conjecture that the author is Roger Bacon.
+- **Until 1912** it lies with the Jesuits in Italy.
+- **1912.** It is bought by the antiquarian Wilfrid Voynich; hence the name. After him it was held by his wife Ethel, then other owners, and in 1969 the antiquarian H. P. Kraus donated it to Yale University.
 
-Rudolf II. tedy rukopis nanejvýš koupil. Vznikl o 150 let dřív, takže podvrh vyrobený pro císaře to být nemůže.
+Rudolf II thus at most bought the manuscript. It was made 150 years earlier, so a forgery produced for the emperor it cannot be.
 
-## Kdo ho zkoušel přečíst
+## Who tried to read it
 
-Skoro každý, kdo se o šifry zajímal. Filolog William Newbold oznámil roku 1921 rozluštění přes mikroskopické tahy v písmenech; ukázalo se, že četl praskliny v inkoustu. Rukopisem se zabývali přední vojenští kryptologové 20. století (William Friedman, John Tiltman) a nerozlomili ho. Prescott Currier si v 70. letech všiml, že text má dvě podoby, kterým se dodnes říká „jazyk“ A a B. Lisa Fagin Davis roku 2020 rozlišila podle tvaru písma [pět písařů](PISARI.md). Každých pár let někdo ohlásí rozluštění; žádné neprošlo kontrolou ostatních.
+Almost everybody who was interested in ciphers. The philologist William Newbold announced in 1921 a decipherment via microscopic strokes in the letters; it turned out that he read cracks in the ink. The manuscript was dealt with by the leading military cryptologists of the 20th century (William Friedman, John Tiltman) and they did not break it. Prescott Currier noticed in the 1970s that the text has two forms, which are still called "language" A and B. Lisa Fagin Davis in 2020 distinguished by the shape of the script [five scribes](PISARI.md). Every few years somebody announces a decipherment; none has passed the check of others.
 
-Tenhle projekt se ho snaží přečíst: kolo na f57v bere jako šifrovací pomůcku a hledá, jak se jím šifruje; měření textu slouží jako zúžení hledání. Co to být nemůže, je v `HYPOTEZY.md`, jak měříme a luštíme, v `docs/distributed/system.md`.
+This project tries to read it: it takes the wheel on f57v as an enciphering aid and looks for how it is used to encipher; the measurement of the text serves as a narrowing of the search. What it cannot be is in `HYPOTEZY.md`, how we measure and crack in `docs/distributed/system.md`.
 
-## Písmo
+## The script
 
-Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají se žádné známé abecedě, i když jednotlivé tvary připomínají latinské zkratky a číslice té doby. Píše se zleva doprava, v řádcích, se slovy oddělenými mezerou. Mezera ale není všude stejně pevná: krátké kusy jako `l`, `ol`, `r` nebo `ar` se píšou jednou zvlášť a jindy dohromady s dalším slovem (viz [přepis](#prepis)).
+The signs that commonly repeat number about twenty to twenty-five. They resemble no known alphabet, although individual shapes recall Latin abbreviations and numerals of the time. It is written left to right, in lines, with words separated by a space. The space is not equally firm everywhere, though: short pieces such as `l`, `ol`, `r` or `ar` are written once separately and another time together with the next word (see [transcription](#transcription)).
 
-Přehled znaků a písmen, kterými je zapisuje přepis, k tisku na jednu stránku A4: [tabulka písma jako PDF](images/pismo/abeceda_k_tisku.pdf). U každého znaku stojí jeho písmeno, černá kresba (obtažená první ukázka, aby tabulka šla tisknout černobíle), dvě až tři ukázky ze skenů a kolikrát je znak v celém přepisu. Měřítko je v celé tabulce jedno, takže je vidět, jak jsou znaky proti sobě vysoké. Kresby bledých vzácných znaků (`cfh`, `b`, `u`, `z`) jsou hrubé; u nich platí ukázka vedle.
+An overview of the signs and of the letters by which the transcription writes them, for printing on one A4 page: [table of the script as a PDF](images/pismo/abeceda_k_tisku.pdf). For every sign stands its letter, a black drawing (the first sample traced, so that the table can be printed in black and white), two to three samples from the scans and how many times the sign occurs in the whole transcription. The scale is one throughout the table, so one can see how tall the signs are against each other. The drawings of pale rare signs (`cfh`, `b`, `u`, `z`) are rough; for them the sample next to it holds.
 
-![tabulka písma k tisku](images/pismo/abeceda_k_tisku.png)
+![table of the script for printing](images/pismo/abeceda_k_tisku.png)
 
-### Odkud přepis své znaky bere
+### Where the transcription gets its signs
 
-Abecedu přepisu (EVA) a její rozšíření o číslované znaky popisuje web René Zandbergena: [výklad přepisů](https://www.voynich.nu/transcr.html), [tabulka základních znaků](https://www.voynich.nu/img/extra/eva01.gif), [tabulka číslovaných znaků](https://www.voynich.nu/img/extra/eva01x_RZ.gif) a [popis formátu souboru](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf). Tamní tabulky jsou kreslené písmem vyrobeným podle rukopisu; výřezy tady jsou přímo ze skenů.
+The alphabet of the transcription (EVA) and its extension by numbered signs is described by René Zandbergen's website: [explanation of the transcriptions](https://www.voynich.nu/transcr.html), [table of basic signs](https://www.voynich.nu/img/extra/eva01.gif), [table of numbered signs](https://www.voynich.nu/img/extra/eva01x_RZ.gif) and [description of the file format](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf). The tables there are drawn in a script made after the manuscript; the crops here are directly from the scans.
 
-Několik věcí, které jsou na písmu vidět na první pohled:
+Several things that are visible in the script at first glance:
 
-- **Vysoké znaky se smyčkami** (říká se jim gallows, šibenice): čtyři tvary, které vyčnívají nad řádek. Ve slově bývá nejvýš jeden.
-- **Znaky s pevným místem:** [tvar podobný čtyřce stojí jen na začátku slova](docs/archiv/EXPERIMENTY_do_2026-10-29.md#maji-znaky-pevne-misto-ve-slove), tvar podobný devítce hlavně na konci.
-- **Řady krátkých čárek** zakončené obloučkem, na konci slov.
-- **Zdobené první řádky odstavců** s protaženými vysokými znaky.
+- **Tall signs with loops** (they are called gallows): four shapes that protrude above the line. In a word there is at most one.
+- **Signs with a fixed place:** [the shape similar to a four stands only at the start of a word](docs/archiv/EXPERIMENTY_do_2026-10-29.md#maji-znaky-pevne-misto-ve-slove), the shape similar to a nine mainly at the end.
+- **Rows of short strokes** ended by a little arc, at the end of words.
+- **Ornamented first lines of paragraphs** with elongated gallows.
 
-Jeden řádek rukopisu s písmeny přepisu pod každým znakem:
+One line of the manuscript with the letters of the transcription under every sign:
 
-![f82r.6, znaky s přepisem](images/paralely/f82r.6_popis.png)
+![f82r.6, signs with transcription](images/paralely/f82r.6_popis.png)
 
-## Přepis
+## Transcription
 
-Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá se to ručně: člověk se dívá na stránku a každý znak zapíše dohodnutým písmenem latinky.
+For the text to be computed with, the picture must be converted into letters. It is done by hand: a person looks at the page and writes down every sign with an agreed Latin letter.
 
-**EVA.** Nejrozšířenější dohoda se jmenuje EVA a navrhli ji koncem 90. let René Zandbergen a Gabriel Landini. Písmena jsou vybraná tak, aby se znaku trochu podobala a aby se slova dala vyslovit. Nic víc: `qokeedy` není výslovnost, je to jméno pro tvar. Když v tomhle projektu stojí, že slovo „končí na `-y`“, znamená to „končí znakem podobným devítce“.
+**EVA.** The most widespread agreement is called EVA and was proposed in the late 1990s by René Zandbergen and Gabriel Landini. The letters are chosen to resemble the sign a little and so that the words can be pronounced. Nothing more: `qokeedy` is not a pronunciation, it is a name for a shape. When in this project it says that a word "ends in `-y`", it means "ends in a sign similar to a nine".
 
-**Jedno písmeno není vždy jeden znak.** EVA zapisuje jednotlivé tahy, takže některé znaky rukopisu mají v přepisu dvě nebo tři písmena: `ch` a `sh` jsou jeden tvar, `ckh` a `cth` jsou vysoký znak vrostlý do `ch`, řada čárek je `i`, `ii` nebo `iii`. Starší měření tvaru textu proto čtou `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` a běhy `i` jako jeden znak. Lamače a síto čtou rukopis v abecedě kola ([Abeceda](remotefox/remotefox_abeceda.md)): `ch` jsou dvě `e`, znak vepsaný do lavice je `e` + znak + `e`, `sh` je lavice s `s`, `r` nebo `d`, rodina `a` (`aiin`, `ain`, `ar`, `al` …) je jeden znak, `k` a `t` dvě písmena; všechna čtení slova jsou alternativy.
+**One letter is not always one sign.** EVA writes individual strokes, so some signs of the manuscript have two or three letters in the transcription: `ch` and `sh` are one shape, `ckh` and `cth` are a gallows grown into `ch`, a row of strokes is `i`, `ii` or `iii`. The older measurements of the shape of the text therefore read `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` and runs of `i` as one sign. The crackers and the sieve read the manuscript in the wheel alphabet ([Alphabet](remotefox/remotefox_abeceda.md)): `ch` are two `e`, a sign written into a bench is `e` + sign + `e`, `sh` is a bench with `s`, `r` or `d`, family `a` (`aiin`, `ain`, `ar`, `al` …) is one sign, `k` and `t` two letters; all readings of a word are alternatives.
 
-**Soubor, ze kterého měříme.** Přepis Zandbergena a Landiniho, verze 3b z 13. 5. 2025: `data/ZL3b-n.txt`, 227 stránek. Řádek rukopisu v něm vypadá takhle:
+**The file we measure from.** The transcription of Zandbergen and Landini, version 3b of 13 May 2025: `data/ZL3b-n.txt`, 227 pages. A line of the manuscript in it looks like this:
 
 ```
 <f82r.6,+P0>      sar.shedy.qol.shedaiin.sheckhy.okal.sheky.qotaiin.chedol
 ```
 
-- `f82r` je stránka: list 82, přední strana (`r` recto, `v` verso). `.6` je šestý řádek na stránce.
-- `P` znamená řádek odstavce; popisky u obrázků mají `L`, texty v kruzích `C`.
-- Tečka je mezera, kterou přepisovatel považuje za jistou, čárka mezera nejistá. My bereme obojí jako hranici slova a u hlavních výsledků kontrolujeme, že platí i jen s jistými mezerami.
-- U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
-- Jak řádky přepisu sedí na písmo, jde vidět na stránce skenu v galerii: přepis listu je pod obrázkem a na 194 listech se ukáže po najetí myší na řádek ([jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout)).
+- `f82r` is the page: folio 82, front side (`r` recto, `v` verso). `.6` is the sixth line on the page.
+- `P` means a line of a paragraph; labels at pictures have `L`, texts in circles `C`.
+- A full stop is a space that the transcriber considers certain, a comma an uncertain space. We take both as a word boundary and for the main results we check that they hold even with certain spaces only.
+- For every page the header gives the section, the form of the text (A or B), the scribe, the quire and the parchment sheet.
+- How the lines of the transcription fit the script can be seen on the scan page in the gallery: the transcription of the folio is under the picture and on 194 folios it appears on hovering the mouse over a line ([how to view the manuscript](#how-to-view-the-manuscript)).
 
-**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
+**What the transcription cannot do.** The decision what is one sign and where there is a space was made by a person, and everything else stands on it. That is why we verified a part of the things directly on the scans: that `k` and `t` are different signs by shape, that the strokes in `aiin` are real strokes, that [spaces can be largely guessed from the surrounding signs](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, rows B6 and E11; `docs/reserse/glyph_results.md`).
 
-**Mezera a slitá slova.** [Krátký kus se píše dohromady s dalším slovem podle toho, který to je](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` v 90 % případů, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, mají přepisovatelé nejistou mezeru ve 36 až 62 % míst; v celém textu v 8 %. Je to tedy zvyk v psaní mezer, ne chyba přepisu ani písaře, a „slovo“ přepisu jsou dost často dvě slova bez mezery. Slovník rukopisu je tím asi dvakrát větší, než jaký vyjde po rozdělení (`docs/FAKTA.md`, řádky A17 až A19 a A22).
+**The space and glued words.** [A short piece is written together with the next word depending on which it is](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` in 90 % of cases, `ol` in 71 %, `ar` in 31 %. Where such a piece stands separately, transcribers have an uncertain space in 36 to 62 % of places; in the whole text in 8 %. It is thus a habit in the writing of spaces, not an error of the transcription or of the scribe, and a "word" of the transcription is quite often two words without a space. The vocabulary of the manuscript is thereby about twice as large as what comes out after splitting (`docs/FAKTA.md`, rows A17 to A19 and A22).
 
-**Čtyři podoby téhož textu.** Přepis se nikdy nepřepisuje. Každé slovo je v jedné tabulce (`data/corpus/tokens.tsv`, 39 026 slov) s polohou a s tím, co z něj udělá která úprava, a měří se na čtyřech základních podobách: jak je psán, očištěný, opatrně rozdělený a volně rozdělený (další dvě, na samostatná slova a bucket korpus, jsou v `docs/distributed/korpusy/korpusy.md`). Řádek f50r.4 ruky 2:
+**Four forms of the same text.** The transcription is never rewritten. Every word is in one table (`data/corpus/tokens.tsv`, 39,026 words) with its position and with what each edit makes of it, and measurement is done on four basic forms: as written, cleaned, carefully split and freely split (two more, into separate words and the bucket corpus, are in `docs/distributed/korpusy/korpusy.md`). Line f50r.4 of hand 2:
 
-| podoba | text | co se změnilo |
+| form | text | what changed |
 |---|---|---|
-| jak je psán | `tchdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | nic |
-| očištěný | `chdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | pryč je znak navíc před prvním slovem řádku nebo odstavce a slova se vzácným znakem (2,3 % slov) |
-| opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť (17,9 % slov) |
-| volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` | rozdělené každé slovo, které jde složit ze dvou slov běžné stavby (24 % slov); horní mez, řeže i vedle |
+| as written | `tchdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | nothing |
+| cleaned | `chdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | gone are the extra sign before the first word of a line or paragraph and the words with a rare sign (2.3 % of words) |
+| carefully split | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` | glued words split where the manuscript itself writes the piece also separately (17.9 % of words) |
+| freely split | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` | every word that can be composed of two words of ordinary structure is split (24 % of words); an upper bound, it cuts wrongly too |
 
-Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Spolehlivé je pravidlo u `y`, `d` a `s`; u `t` a `p` začátek řádku od vnitřku skoro nerozliší (`docs/FAKTA.md`, řádek A21). A nepatří jen levému okraji stránky: [první slovo za kresbou, která řádek přerušuje](docs/archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), začíná na `d`, `y`, `s` skoro tak často jako první slovo řádku (42 % a 48 %; slovo uvnitř týchž řádků 16 %; řádek A35). Pravidlo znaku navíc zasáhne za kresbou u 10,4 % slov; v témže počtu zasáhne u 18,4 % prvních slov řádků, které nezačínají odstavec, a u 1,0 % druhých slov řádku ([čtvrtá recenze](docs/pozorovani/recenze_2026-10-06_b.md)). Podrobně v `docs/distributed/korpusy/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
+The extra sign is real: the rule that takes it off only when an ordinary word remains after it affects 24.1 % of the first words of a line (`y`, `d`, `t`, `s`, `p`) and 45.5 % of the first words of a paragraph (`p`, `t`, `k`, `f`); of the second words of a line, where it should not be, 2.1 %. The rule is reliable for `y`, `d` and `s`; for `t` and `p` it hardly tells the start of a line from the inside (`docs/FAKTA.md`, row A21). And it does not belong only to the left margin of the page: [the first word after a drawing that interrupts a line](docs/archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku) starts on `d`, `y`, `s` almost as often as the first word of a line (42 % and 48 %; a word inside the same lines 16 %; row A35). The rule of the extra sign affects 10.4 % of words after a drawing; in the same count it affects 18.4 % of the first words of lines that do not start a paragraph and 1.0 % of the second words of a line ([fourth review](docs/pozorovani/recenze_2026-10-06_b.md)). In detail in `docs/distributed/korpusy/korpusy.md` and `docs/pozorovani/normalizovany_korpus.md`; what the splitting does to the properties of the text is in `VLASTNOSTI.md`.
 
-## Dvě podoby textu: A a B
+## Two forms of the text: A and B
 
-Kdo si položí vedle sebe stránku z herbáře a stránku z lázní, vidí stejné písmo, ale jiná slova. V 70. letech si toho všiml Prescott Currier a nazval to „jazyk A“ a „jazyk B“. Slovo jazyk je zavádějící a zůstalo jen ze zvyku; lepší je říkat dvě podoby téhož textu. Přepis má u každé stránky napsáno, ke které podobě patří.
+Whoever puts a page from the herbal beside a page from the baths sees the same script but different words. In the 1970s Prescott Currier noticed it and called it "language A" and "language B". The word language is misleading and stayed only from habit; it is better to say two forms of the same text. The transcription states for every page which form it belongs to.
 
-**Jak to vypadá.** Dva řádky podoby A (herbář, f3r) a dva řádky podoby B (lázně, f78r):
+**What it looks like.** Two lines of form A (herbal, f3r) and two lines of form B (baths, f78r):
 
 ```
 A:  ycheor chor dam qotcham cham
@@ -126,61 +126,61 @@ B:  qokeedy qokedy shedy tchedy otar olkedy dam
     qckhedy cheky dol chedy qokedy qokain olkedy
 ```
 
-V A se pořád vrací `chol`, `chor`, `daiin`. V B `chedy`, `shedy`, `qokeedy`, `qokedy`. Stačí pár řádků a pozná se to od pohledu.
+In A `chol`, `chor`, `daiin` keep returning. In B `chedy`, `shedy`, `qokeedy`, `qokedy`. A few lines are enough and one can tell by sight.
 
-**Kolik čeho je.** Podoba A má 114 stránek a asi 11 tisíc slov běžného textu, podoba B 83 stránek a 23 tisíc slov. Třicet stránek (hlavně kruhy a popisky) určených není.
+**How much of what.** Form A has 114 pages and about 11 thousand words of ordinary text, form B 83 pages and 23 thousand words. Thirty pages (mainly circles and labels) are not assigned.
 
 | | A | B |
 |---|---|---|
-| nejčastější slova | `daiin` 4,4 %, `chol` 2,4 %, `chor` 1,6 % | `chedy` 2,1 %, `ol` 1,8 %, `shedy` 1,8 %, `qokeedy` 1,3 % |
-| slova obsahující `ed` | 0,3 % | 20,7 % |
-| slova končící na `-dy` | 6,6 % | 23,8 % |
-| slova končící na `-ol`, `-or` | 24,3 % | 10,9 % |
-| slova začínající na `qo-` | 9,7 % | 17,6 % |
-| `ch`/`sh` následované `o` (`cho-`, `sho-`) | 14,1 % | 2,9 % |
-| `ch`/`sh` následované `e` (`che-`, `she-`) | 7,9 % | 14,9 % |
-| slova obsahující `lk` | 0,3 % | 4,2 % |
+| most frequent words | `daiin` 4.4 %, `chol` 2.4 %, `chor` 1.6 % | `chedy` 2.1 %, `ol` 1.8 %, `shedy` 1.8 %, `qokeedy` 1.3 % |
+| words containing `ed` | 0.3 % | 20.7 % |
+| words ending in `-dy` | 6.6 % | 23.8 % |
+| words ending in `-ol`, `-or` | 24.3 % | 10.9 % |
+| words starting with `qo-` | 9.7 % | 17.6 % |
+| `ch`/`sh` followed by `o` (`cho-`, `sho-`) | 14.1 % | 2.9 % |
+| `ch`/`sh` followed by `e` (`che-`, `she-`) | 7.9 % | 14.9 % |
+| words containing `lk` | 0.3 % | 4.2 % |
 
-Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji má každé páté slovo.
+The simplest identifying mark is the group `ed`: in A it is almost absent, in B every fifth word has it.
 
-**Kde která je.**
+**Where which is.**
 
-- **A:** většina herbáře a celá farmacie. Píše ji ruka 1.
-- **B:** lázně, recepty na konci knihy, menší část herbáře. Píšou ji ruce 2, 3 a 5.
-- V herbáři jsou stránky A a B promíchané, ale ne nahodile: [celý arch pergamenu je vždy jedna podoba a jedna ruka](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu). Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
-- Ruka 3 napsala hlavně B, ale i 750 slov A.
+- **A:** most of the herbal and the whole pharmacy. Written by hand 1.
+- **B:** baths, the recipes at the end of the book, a smaller part of the herbal. Written by hands 2, 3 and 5.
+- In the herbal pages A and B are mixed, but not at random: [a whole parchment sheet is always one form and one hand](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu). When the sheets were assembled into the book, pages A and B ended up next to each other.
+- Hand 3 wrote mainly B, but also 750 words of A.
 
-**Co to není.** [Dva různé jazyky ani dvě různé šifry.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-a-a-b-dva-jazyky)
+**What it is not.** [Neither two different languages nor two different ciphers.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-a-a-b-dva-jazyky)
 
-- Slovník je z velké části společný. Slova, která se vyskytují v obou podobách, pokrývají tři čtvrtiny textu A a dvě třetiny textu B.
-- Jádra slov jsou stejná a mají stejné oblíbené koncovky. Rozdíl je v tom, která koncovka se zrovna nosí: část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`).
-- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se [síla švu mezi slovy](VLASTNOSTI.md#sev-mezi-slovy) (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“. Po rozdělení slitých slov se liší i návaznost slov: v A zůstane skoro nulová (0,007 bitu), v B stoupne na 0,033. Dělají to odříznuté krátké kusy, kterých je v B víc (opatrný řez dělí u ruky 1 13,0 % slov, u rukou 2 a 3 17,8 a 21,1 %); mezi celými slovy zůstává v B 0,006 bitu (`docs/FAKTA.md`, řádek A19). Kolik z toho vzrůstu vyrábí řez sám, oddělit nejde: text, ve kterém jsou znaky každého slova zamíchané, má po opatrném řezu 0,022 až 0,027 bitu (řádek C13, [pátá recenze](docs/pozorovani/recenze_2026-10-05_e.md)).
-- Vzdálenost mezi A a B je menší než kolísání uvnitř samotné A, a mnohem menší než mezi dvěma příbuznými jazyky.
-- Od 5. 10. je to změřené i druhou cestou, jednou sadou 36 měr: podoba A má v rozsahu podoby B 24 měr a B v rozsahu A 25. Dvanáct dvojic děl v téže skutečné řeči má 14 až 31, příbuzné řeči 13 až 25, vzdálené a nepříbuzné 8 až 20 ([pravítko](docs/distributed/korpusy/srovnani.md#pravitko-mezi-jazyky); `docs/FAKTA.md`, řádek C15). A a B jsou si tedy aspoň tak blízko jako běžná dvojice děl v jedné řeči. Víc z toho neplyne: pásma se překrývají a stejně jako A proti B vyjde hebrejština proti arabštině (23 a 25), dvě příbuzné řeči podobně psané. Pravítko jednu řeč od dvou nerozezná ([pátá recenze](docs/pozorovani/recenze_2026-10-05_e.md)); část měr je navíc šitá na znaky rukopisu a totéž by dal jeden postup psaný dvěma lidmi o dvou věcech.
+- The vocabulary is to a large extent shared. The words that occur in both forms cover three quarters of the text of A and two thirds of the text of B.
+- The cores of words are the same and have the same favourite endings. The difference is in which ending is currently in fashion: part of the endings with `o` in A corresponds to endings with `e` in B (`chol` ↔ `chedy`).
+- All the rules described in `VLASTNOSTI.md` hold in both forms: the fixed places of signs, the word structure, the marks of lines, no word connection. They differ in [the strength of the seam between words](VLASTNOSTI.md#seam-between-words) (strong in B, weak in A) and a few rows in the table "after which ending which start comes". After splitting glued words the word connection differs too: in A it remains almost zero (0.007 bit), in B it rises to 0.033. It is made by the cut-off short pieces, of which there are more in B (the careful cut splits 13.0 % of words for hand 1, 17.8 and 21.1 % for hands 2 and 3); between whole words 0.006 bit remains in B (`docs/FAKTA.md`, row A19). How much of that rise is manufactured by the cut itself cannot be separated: a text in which the signs of every word are shuffled has 0.022 to 0.027 bit after the careful cut (row C13, [fifth review](docs/pozorovani/recenze_2026-10-05_e.md)).
+- The distance between A and B is smaller than the fluctuation inside A alone, and much smaller than between two related languages.
+- Since 5 Oct it is measured in a second way too, by one set of 36 measures: form A has 24 measures in the range of form B and B 25 in the range of A. Twelve pairs of works in the same real language have 14 to 31, related languages 13 to 25, distant and unrelated 8 to 20 ([ruler](docs/distributed/korpusy/srovnani.md#pravitko-mezi-jazyky); `docs/FAKTA.md`, row C15). A and B are thus at least as close as an ordinary pair of works in one language. More does not follow from it: the bands overlap and just like A against B comes out Hebrew against Arabic (23 and 25), two related, similarly written languages. The ruler does not tell one language from two ([fifth review](docs/pozorovani/recenze_2026-10-05_e.md)); part of the measures is moreover tailored to the signs of the manuscript and one procedure written by two people would give the same on two things.
 
-**Co to tedy je.** Jistě se neví. Čísla říkají tohle:
+**What it is then.** It is not known for certain. The numbers say this:
 
-- **[Přechod je plynulý, se dvěma hrby.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
-- **[Jde to za archem a za rukou, ne za obrázkem.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
-- **Styl ruky je silnější než podoba.** Ruka 3 má svůj šev a své zvyky na konci řádku v A i v B.
-- **Šev a délku slova rozvržení stránky nedělá.** Za každou kresbou, která řádek přeruší, se začíná znovu jako na začátku řádku (řádek A35 ve `docs/FAKTA.md`), a podoba A je hlavně na stránkách bylin, kde kresba přeruší třetinu řádků (recepty žádný). Napsaly jsme proto 5. 10., že část rozdílu mezi A a B může být jen tohle. Poctivá zkouška je vzít obě podoby ze stránek se stejným rozvržením, tedy z herbáře (po 3 406 slovech): šev 0,147 proti 0,217 bitu a délka slova 3,76 proti 4,21 znaku se liší i tam. Dvě další míry, které jsme uváděly jako rozdíl A proti B, jsou ale rozdíl oddílů: `qok` po `-y` má herbář A ve 29 % a herbář B ve 35 %, sedmdesát procent mají až lázně a recepty ([krajní korpusy](docs/pozorovani/krajni_korpusy.md#dela-rozdil-a-a-b-rozvrzeni-stranky); řádek A48 po [páté recenzi](docs/pozorovani/recenze_2026-10-05_e.md)). Herbář B je malý vzorek a část řádku po jedné straně kresby se jako samostatný řádek neměřila.
+- **[The transition is smooth, with two humps.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** When for every page the share of `che-` against `cho-` is computed, most pages lie near one of the ends, but a quarter between them (late herbal A, pharmacy, herbal B). Between "pure A" and "pure B" there are intermediate stages.
+- **[It goes with the sheet and the hand, not with the picture.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Pages of the same sheet have the same form, even though they are far from each other in the book.
+- **The style of a hand is stronger than the form.** Hand 3 has its seam and its habits at the end of a line in both A and B.
+- **The seam and the word length are not made by the page layout.** After every drawing that interrupts a line it starts anew as at the start of a line (row A35 in `docs/FAKTA.md`), and form A is mainly on herbal pages, where a drawing interrupts a third of the lines (recipes none). We therefore wrote on 5 Oct that part of the difference between A and B may be just this. An honest test is to take both forms from pages with the same layout, that is from the herbal (3,406 words each): seam 0.147 against 0.217 bit and word length 3.76 against 4.21 signs differ even there. Two other measures that we gave as a difference of A against B are, however, a difference of sections: `qok` after `-y` is 29 % in herbal A and 35 % in herbal B, seventy percent only in the baths and recipes ([extreme corpora](docs/pozorovani/krajni_korpusy.md#dela-rozdil-a-a-b-rozvrzeni-stranky); row A48 after the [fifth review](docs/pozorovani/recenze_2026-10-05_e.md)). Herbal B is a small sample and the part of a line on one side of a drawing was not measured as a separate line.
 
-To sedí na zvyk, který se měnil: buď časem (jedna dílna, která psala nejdřív po svém a pak jinak), nebo mezi lidmi (každý písař měl svou oblibu). Na dva obsahy (jiné téma = jiná slova) to sedí hůř, protože stejné téma podle kreseb, herbář, existuje v obou podobách. Podrobně v `PISARI.md` a ve `docs/FAKTA.md`, řádky H1, H2 a H7; v literatuře to od roku 1998 sleduje René Zandbergen.
+It fits a habit that changed: either in time (one workshop that wrote first in its own way and then differently), or between people (each scribe had his preference). For two contents (another topic = other words) it fits worse, because the same topic according to the drawings, the herbal, exists in both forms. In detail in `PISARI.md` and in `docs/FAKTA.md`, rows H1, H2 and H7; in the literature René Zandbergen has followed it since 1998.
 
-## Jak si rukopis prohlédnout
+## How to view the manuscript
 
-Všechny skeny, které v projektu jsou, má [galerie skenů](data/scans/). Každý sken má vlastní stránku; odkaz na sken odkudkoli z těchhle dokumentů vede na ni, ne na soubor obrázku. Příklad: [f76r](data/scans/f76r.jpg), [f79r](data/scans/f79r.jpg).
+All the scans that are in the project are in the [gallery of scans](data/scans/). Every scan has a page of its own; a link to a scan from anywhere in these documents leads to it, not to the image file. Example: [f76r](data/scans/f76r.jpg), [f79r](data/scans/f79r.jpg).
 
-- **Přepis pod obrázkem.** Pod skenem je oddíl „Přepis“: řádky písma tak, jak je má přepis ZL3b, s označením řádku. Text má 202 skenů z 215; zbytek jsou desky a strany bez textu. U rozkládacích listů je pod jedním skenem víc listů za sebou.
-- **Přepis přímo nad písmem.** Na 194 listech (3 761 z 4 130 řádků odstavcového textu) se po najetí myší nebo klepnutí na řádek písma ukáže jeho přepis a tentýž řádek se zvýrazní v oddílu „Přepis“; funguje to i obráceně. Na 41 listech jsou řádky tak, jak je našel hledač, na 153 po něm něco opravila ruka (řádek, který není, řádek, který chybí, nebo slovo, které rámeček minul); stránka to u nich říká. Na rozkládacích listech má každá stránka svoje řádky na společném snímku. Popisky u kreseb to mají na 48 listech (878 popisků).
-- **Odkaz na řádek a na slovo.** Adresa stránky skenu s kotvou řádku (například `…/f4v.jpg.html#f4v.8`) řádek zvýrazní v obrázku i v oddílu „Přepis“ a dojede na něj v obrázku. Klepnutí na řádek nebo na slovo v přepisu dá jeho odkaz do adresního řádku prohlížeče, a stejně klepnutí na slovo v bublině nad připíchnutým řádkem v obrázku; slovo má adresu řádku a své pořadí v něm (`#f4v.8.1` je první slovo), slovem je to, co stojí mezi tečkami a čárkami. U slova se v obrázku zvýrazní celý jeho řádek a slovo samo jen v bublině s přepisem: kde na skenu slovo stojí, vrstva neví.
-- **Velikost skenu.** Sken se ukazuje až do 130 % výšky okna (dřív 88 %) a přepínač „skutečná velikost skenu“ nad ním ho ukáže bod na bod, z původního souboru; vrstva řádků sedí v obou velikostech. Zpátky se zmenší tímtéž přepínačem nebo tlačítkem „zmenšit sken“, které ve zvětšeném stavu zůstává v pravém horním rohu okna.
-- **Kde to nejde.** Na 32 listech se řádky nehledaly: 20 nemá odstavcový text, 6 má text ve sloupcích, 4 mají text otočený nebo psaný do výsečí kruhu (f67r2, f67v2, f85r2, f86v3) a 2 v kruhu. Jeden list neprošel (f75r, dva sloupce kolem kresby). Stránka to u nich říká a přepis je jen pod obrázkem.
-- **Na co si dát pozor.** Rámeček ukazuje řádek jako celek, ne slova; jeho konce jsou přibližné a může zasáhnout do kresby. Že rámeček drží celý řádek, prošlo 8. 10. třemi zkouškami: řádky přerušené kresbou (299 řádků, doplněno 15), konce řádků a mezery uvnitř řádku podle inkoustu, který neleží v žádném rámečku (441 řádků, doplněno 137), a deset řádků jsem doplnila sama při kontrole. Co ty zkoušky nevidí, a co tedy pořád může někde chybět: vybledlé slovo (f58r.9 měl dvě), slovo s vysokým spřaženým znakem nebo slovo spojené s hvězdou v okraji, samotný první znak řádku a slovo, které leží v rámečku sousedního řádku. Zkouška konců chytí 94 % uměle zkrácených rámečků. Slova doplňovali subagenti podle výřezů; po nich jsem viděla vzorek, asi deset řádků a čtyři celé listy, ne všechno. Párování řádků s přepisem hlídají kontroly počtu, délek a rozestupů; zasazenou chybu (řádky spárované o jeden vedle) chytí v 91 %.
-- **Odkud obrázek je.** Stránka každého obrázku říká nahoře, co to je a čím vznikl, a pod tím, ve kterých dokumentech je použit a zmíněn. Výřez odkazuje na svůj sken a sken má seznam obrázků, které z něj vznikly.
+- **Transcription under the picture.** Under the scan there is the section "Transcription": the lines of the script as the ZL3b transcription has them, with the line label. 202 scans of 215 have text; the rest are covers and pages without text. For foldouts several folios in a row are under one scan.
+- **Transcription right over the script.** On 194 folios (3,761 of 4,130 lines of paragraph text) hovering the mouse over or tapping a line of the script shows its transcription and the same line is highlighted in the section "Transcription"; it works the other way round too. On 41 folios the lines are as the finder found them, on 153 a hand corrected something afterwards (a line that is not there, a line that is missing, or a word that the box missed); the page says so for them. On foldouts each page has its lines on a common image. Labels at drawings have it on 48 folios (878 labels).
+- **A link to a line and to a word.** The address of the scan page with a line anchor (for example `…/f4v.jpg.html#f4v.8`) highlights the line in the picture and in the section "Transcription" and scrolls to it in the picture. Tapping a line or a word in the transcription puts its link into the browser's address bar, and likewise tapping a word in the bubble over a pinned line in the picture; a word has the address of the line and its order in it (`#f4v.8.1` is the first word), a word being what stands between full stops and commas. For a word the whole line of it is highlighted in the picture and the word itself only in the bubble with the transcription: where on the scan the word stands, the layer does not know.
+- **Scan size.** The scan is shown up to 130 % of the window height (formerly 88 %) and the toggle "real size of the scan" above it shows it point for point, from the original file; the layer of lines fits in both sizes. It shrinks back with the same toggle or with the button "shrink the scan", which stays in the upper right corner of the window in the enlarged state.
+- **Where it does not work.** On 32 folios the lines were not searched for: 20 have no paragraph text, 6 have text in columns, 4 have text rotated or written into the sectors of a circle (f67r2, f67v2, f85r2, f86v3) and 2 in a circle. One folio did not pass (f75r, two columns around a drawing). The page says so for them and the transcription is only under the picture.
+- **What to watch out for.** The box shows a line as a whole, not the words; its ends are approximate and it may reach into a drawing. That the box holds the whole line passed three tests on 8 Oct: lines interrupted by a drawing (299 lines, 15 added), line ends and spaces inside a line according to ink that does not lie in any box (441 lines, 137 added), and ten lines I added myself during the check. What those tests do not see, and what may therefore still be missing somewhere: a faded word (f58r.9 had two), a word with a tall conjoined sign or a word joined to a star in the margin, the very first sign of a line and a word that lies in the box of the neighbouring line. The test of the ends catches 94 % of artificially shortened boxes. The words were added by subagents from crops; afterwards I saw a sample, about ten lines and four whole folios, not everything. The pairing of lines with the transcription is guarded by checks of counts, lengths and spacings; a planted error (lines paired one apart) it catches in 91 %.
+- **Where a picture is from.** The page of every picture says at the top what it is and how it was made, and below that in which documents it is used and mentioned. A crop links to its scan and a scan has a list of the pictures made from it.
 
-## Co si přečíst dál
+## What to read next
 
-- **Web voynich.nu** (René Zandbergen): nejúplnější přehled dějin rukopisu, jeho popisu, přepisů a rozborů.
-- **Snímky celého rukopisu** v digitální knihovně Yaleovy univerzity (Beinecke MS 408).
-- **Seznam literatury:** `docs/reserse/LITERATURA.md`, dvě stě položek po tématech (přehledy, rukopis jako předmět, přepisy, statistika textu, šifry a generátory, obrázky, ohlášená rozluštění), s odkazy a s poznámkou, jak je která položka doložená. Úplný není: chybí hlavně starší tisky, práce mimo angličtinu a většina blogů a fór.
+- **The website voynich.nu** (René Zandbergen): the most complete overview of the history of the manuscript, its description, transcriptions and analyses.
+- **Images of the whole manuscript** in the digital library of Yale University (Beinecke MS 408).
+- **The bibliography:** `docs/reserse/LITERATURA.md`, two hundred items by topic (overviews, the manuscript as an object, transcriptions, statistics of the text, ciphers and generators, pictures, announced decipherments), with links and with a note on how each item is documented. It is not complete: missing are mainly older prints, works outside English and most blogs and forums.

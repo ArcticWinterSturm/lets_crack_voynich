@@ -1,124 +1,124 @@
-# Co text dělá
+# What the text does
 
-Hustý souhrn vlastností textu, stav k 29. 10. 2026; plné znění s příklady, kontrolami a výhradami je v `docs/archiv/VLASTNOSTI_2026-10-13.md` (odkazy `#kotva` níž míří tam). Čísla a skripty jsou v `docs/FAKTA.md` (kód v závorce je řádek tamtéž). Čísla jsou přednostně v abecedě kola, číslo z EVA přepisu stojí v závorce nebo je řečeno, že je z EVA. Co z toho plyne, je v `HYPOTEZY.md`; stav šifry a slovníček v `remotefox_sifra_zjisteni.md`.
+A dense summary of the properties of the text, state as of 29 Oct 2026; the full wording with examples, checks and reservations is in `docs/archiv/VLASTNOSTI_2026-10-13.md` (the `#anchor` links below point there). The numbers and scripts are in `docs/FAKTA.md` (the code in brackets is the row there). The numbers are preferably in the wheel alphabet, the number from the EVA transcription stands in brackets or it is said that it is from EVA. What follows from it is in `HYPOTEZY.md`; the state of the cipher and a glossary in `remotefox_sifra_zjisteni.md`.
 
-## Z čeho se měří
+## What is measured on
 
-- Asi 240 stran, 35 tisíc slov, EVA přepis (ZL3b): `qokeedy` je jméno pro sedm tahů, ne výslovnost.
-- Podoby A (`chol`, `daiin`) a B (`chedy`, `qokeedy`); čísla jsou většinou pro B. Hlavní písaři: ruka 1 (herbář, farmacie, A), ruka 2 (lázně, B), ruka 3 (recepty); `RUKOPIS.md`, `PISARI.md`.
-- Pojistky: 675 dobových textů (`docs/distributed/korpusy/jazyky_skupiny.md`) a zamíchaný text.
-- Pět podob korpusu (jak je psán, očištěný, opatrně rozdělený, volně rozdělený, na samostatná slova): `docs/distributed/korpusy/korpusy.md`, míry v `docs/distributed/korpusy/tabulky.md`. Bity na znak, pevná místa, okraje řádku, obliba archu a návrat ob jedno se dělením nemění.
+- About 240 pages, 35 thousand words, EVA transcription (ZL3b): `qokeedy` is a name for seven strokes, not a pronunciation.
+- Forms A (`chol`, `daiin`) and B (`chedy`, `qokeedy`); the numbers are mostly for B. The main scribes: hand 1 (herbal, pharmacy, A), hand 2 (baths, B), hand 3 (recipes); `RUKOPIS.md`, `PISARI.md`.
+- Safeguards: 675 period texts (`docs/distributed/korpusy/jazyky_skupiny.md`) and a shuffled text.
+- Five forms of the corpus (as written, cleaned, carefully split, freely split, into separate words): `docs/distributed/korpusy/korpusy.md`, measures in `docs/distributed/korpusy/tabulky.md`. Bits per sign, fixed places, line edges, sheet preference and return every other word do not change with the splitting.
 
-## Znaky
+## Signs
 
-Kanonická abeceda (lavice `ch` = `ee`, rodina `a` jeden znak, `g` = `m`, `h` = `e`, `b` = `-in`, `u` = `-an`, `j` = `d`, holé `c` načatá lavice) je v `remotefox_abeceda.md`; měření níž jsou počítaná v abecedě kola, kde to není řečeno, v EVA přepisu.
+The canonical alphabet (bench `ch` = `ee`, family `a` one sign, `g` = `m`, `h` = `e`, `b` = `-in`, `u` = `-an`, `j` = `d`, bare `c` a started bench) is in `remotefox_abeceda.md`; the measurements below are counted in the wheel alphabet, where it is not said otherwise, in the EVA transcription.
 
-- Znak nese v abecedě kola 2,06 až 2,12 bitu v B a 2,27 až 2,33 v A (EVA 1,89 a 2,16), hláskové písmo 2,7 až 3,5; jediná výjimka je klasická čínština po slabikách (2,1). (A2, I171)
-- Pevné místo ve slově: `q` začátek (99,4 %), `n` a `m` konec (98,8 %, 96,2 %), `i` a `e` uprostřed; podobně jen čínština a vietnamština. (A1, A3) `q` není volná předpona: závisí na konci předchozího slova a na jednotce za `o` (I160).
-- `k`/`t`, `p`/`f`, `ch`/`sh` se v EVA střídají jako volné tvary; volbu nepředpoví nic, ale ruka má setrvačnost (po `k` spíš `k`). (B1–B3) Kanon je drží zvlášť: `k` a `t` jsou dvě písmena (I96, I106), `sh` je lavice s `s`, `r` nebo `d` (I107), `p`/`f` otevřené.
-- Vysoký znak je ve slově nejvýš jeden; dva zároveň má jedno slovo ze sta. (A7)
-- `p` a `f` nestojí před `e`; po `k` následuje `e` ve 39 %, po `p` skoro nikdy. (A12)
-- Lavice je tvar běhu `e` u vysokého znaku: za lavicí chybí rodina `a`, `q`, `n`, `i` v 87 % proti 63 % za holým vysokým znakem; `ckh` 91 % ≈ `k` + `e`/`ee` 92 %, holé `k` bez `e` 32 % (u `cth` 86 % proti 89 % a 40 %); první znak za lavicí bývá z krajů řady (`y e o`); `sh` má za sebou totéž častěji než holé `s r d`. (I215)
-- Holé `ch` ZL stojí na začátku běhu `e` 9 981× proti 158× dál v běhu (63 : 1); lavicí je běh po začátku slova psán v 99 %, po `p`/`f` v 96 až 100 %, po `k` v 21 až 60 % a po `t` v 39 až 86 % podle ruky. (I173)
-- Lavice, nebo rozepsané `ee` u téhož slova: nejsilněji volí předpona. Podíl lavic po tahu na konci předpony 0,88 / 0,96 / 0,95 (ruce 1 / 2 / 3), po tahu dřív (`cho`, `sho`) 0,81 / 0,50 / 0,49, bez tahu (`qo`, `o`, `y`, `l`) 0,32 / 0,08 / 0,05, na začátku slova 0,91 / 0,50 / 0,28; po stránkách jde volba slabě, pokračování (`y` / `dy`) ji nevolí. (I218)
-- Rodina `a` je uzavřená stavba: za během `i` stojí `n` (85,7 %) nebo `r` (9,7 %), jiný konec pod 1 %, před ním `a` (94,6 %); `n` stojí skoro jen za `i` (98 %). Jsou to dva údaje, počet `i` (1 až 3) a koncovka (EVA odstavce, 34 863 slov, 6 630 běhů `i`). (I225, P52)
-- Znaky `169` a `172` píše celá kniha jen na f57v (4× a 5×) a na f66r (po 1×); z 41 `x` je 12 na těchto dvou stránkách. Kolo a f66r psal podle RemoteFoxe jeden písař, i když ZL vede kolo jako ruku 1 a f66r jako ruku 5. (I228)
-- Kolo pokryje 98,9 % jednotek textu na pěti stránkách a 98,3 / 98,1 / 97,4 % u rukou 1 / 2 / 3 (celá slova 95,1 % a 93,9 / 92,1 / 88,9 %); nepokryté jsou skoro jen `ain`, `air`, `an`, `aiiin`, s rodinou `a` jako jedním znakem zbývá 0,2 až 0,8 %. (I188)
+- A sign carries in the wheel alphabet 2.06 to 2.12 bits in B and 2.27 to 2.33 in A (EVA 1.89 and 2.16), a phonemic script 2.7 to 3.5; the only exception is classical Chinese by syllables (2.1). (A2, I171)
+- A fixed place in the word: `q` start (99.4 %), `n` and `m` end (98.8 %, 96.2 %), `i` and `e` in the middle; similar only Chinese and Vietnamese. (A1, A3) `q` is not a free prefix: it depends on the end of the preceding word and on the unit after `o` (I160).
+- `k`/`t`, `p`/`f`, `ch`/`sh` alternate in EVA as free forms; nothing predicts the choice, but the hand has inertia (after `k` rather `k`). (B1–B3) The canon holds them separately: `k` and `t` are two letters (I96, I106), `sh` is a bench with `s`, `r` or `d` (I107), `p`/`f` open.
+- A gallows is at most one in a word; two at once are had by one word in a hundred. (A7)
+- `p` and `f` do not stand before `e`; after `k` follows `e` in 39 %, after `p` almost never. (A12)
+- The bench is the shape of a run of `e` at a gallows: after a bench family `a`, `q`, `n`, `i` are missing in 87 % against 63 % after a bare gallows; `ckh` 91 % ≈ `k` + `e`/`ee` 92 %, bare `k` without `e` 32 % (for `cth` 86 % against 89 % and 40 %); the first sign after a bench is often from the edges of the row (`y e o`); `sh` has the same after it more often than bare `s r d`. (I215)
+- Bare `ch` ZL stands at the start of a run of `e` 9,981× against 158× further in the run (63 : 1); by a bench is the run written after the start of a word in 99 %, after `p`/`f` in 96 to 100 %, after `k` in 21 to 60 % and after `t` in 39 to 86 % depending on the hand. (I173)
+- A bench, or a spelled-out `ee` in the same word: chosen most strongly by the prefix. The share of benches after a stroke at the end of the prefix 0.88 / 0.96 / 0.95 (hands 1 / 2 / 3), after a stroke earlier (`cho`, `sho`) 0.81 / 0.50 / 0.49, without a stroke (`qo`, `o`, `y`, `l`) 0.32 / 0.08 / 0.05, at the start of a word 0.91 / 0.50 / 0.28; by page the choice goes weakly, a continuation (`y` / `dy`) does not choose it. (I218)
+- Family `a` is a closed structure: after a run of `i` stands `n` (85.7 %) or `r` (9.7 %), another ending under 1 %, before it `a` (94.6 %); `n` stands almost only after `i` (98 %). These are two data, the number of `i` (1 to 3) and the ending (EVA paragraphs, 34,863 words, 6,630 runs of `i`). (I225, P52)
+- The signs `169` and `172` are written by the whole book only on f57v (4× and 5×) and on f66r (1× each); of 41 `x` 12 are on these two pages. The wheel and f66r were written, according to RemoteFox, by one scribe, even though ZL lists the wheel as hand 1 and f66r as hand 5. (I228)
+- The wheel covers 98.9 % of the units of text on five pages and 98.3 / 98.1 / 97.4 % for hands 1 / 2 / 3 (whole words 95.1 % and 93.9 / 92.1 / 88.9 %); uncovered are almost only `ain`, `air`, `an`, `aiiin`, with family `a` as one sign 0.2 to 0.8 % remains. (I188)
 
-## Slovo
+## Word
 
-- Začátek (7: `qo o q d y s` a nic) + jádro + koncovka (16: `edy eedy dy ey eey y ain aiin ol ar or al am n l r`): `qokeedy` = `qo`+`k`+`eedy`. Rozpis `docs/gramatika/KATALOG.md`. (A4)
-- Čtyři jádra (prázdné, `k`, `t`, `e`) dělají v abecedě kola 46 až 49 % slov v B (v A 38 až 43 %), po rozdělení slitých slov 62 až 66 %; v EVA (`k`, prázdné, `ch`, `kch`) 54 a 70 %. 51 jader dělá 80 %; u `k` je obsazeno 74 ze 112 políček. (G11, C6, A19, I171)
-- 11 až 24 koncovek pokryje 90 % slov (texty 26+); jeden kmen bere 2 až 3 koncovky. V abecedě kola je to po rukou 1 / 2 / 3 koncovek 10 / 12 / 12 (EVA 9 / 11 / 11), posledních dvou jednotek 33 / 29 / 40 (EVA 20 / 12 / 14); ruce 2 a 3 tedy nemají koncovek málo, to platilo jen v EVA. (G5, I171)
-- Začátek a koncovka o sobě skoro nevědí; přední a zadní kus (řez s počtem `e`) vědí 0,33 bitu v B. (G10, A19) Šev vysvětlí 7 až 12 % začátku slova (víc než u kteréhokoli latinského textu, ale uvnitř pásma 659 textů), začátek není nezávislý na zbytku slova, konec je zčásti z jádra; vnitřní vazba slotů začátek / jádro / konec je 60 až 80 % latinské; index slova v řádku vysvětlí 2 až 5 % začátku, index řádku nic. (I190)
-- Uvnitř slova nese přechod mezi jednotkami 2,06 až 2,22 bitu (ruce 2,214 / 2,060 / 2,219; jazyky 3,1 až 3,4), gramatičnost nad entropii typu 0,42 / 0,41 / 0,40 bitu na přechod. Slovo jako typ nese 9,05 až 9,96 bitu (latina 10,1 až 12,5) a hláskuje se za 11,3 až 12,2 bitu, tedy 1,22 až 1,25krát víc, což je strop slov z bigramu jednotek (1,216). (I200, I204, I206)
-- Délka slova v B 4,52 ± 2,02 jednotky kola (rozptyl / průměr 0,45; EVA 4,50 ± 1,58, 0,35; zápisy přirozených slov 0,5 až 0,6), v A 4,33 ± 1,91; slova tedy nejsou skoro stejně dlouhá. Častá slova jsou kratší než vzácná jen slabě: dvacet nejčastějších má 0,77 až 0,80 průměrné délky (EVA 0,96; jazyky 0,44 až 0,67), zákon zkratky ale drží jako v latině: Spearman log četnosti × délka −0,31 / −0,24 / −0,27 (ruce 1 / 2 / 3; latina −0,18 až −0,37), rodina `a` po glyfech −0,34 / −0,29 / −0,33. (A6, C5, I170, I171, I207)
-- Slovo není nejmenší jednotka: 4 z 5 běžných delších slov jdou rozříznout na dvě samostatně běžná slova. Slévání je zvyk v psaní mezer, ne chyba: `ol`+`shedy` 24× slitě, 29× zvlášť; `l` se lepí v 90 %, `ar` v 31 %. Opatrný řez dělí 17,9 % slov, volný 24,0 %. Jestli jsou slitá, nebo jen dlouhá, nerozhodnuto. (A17, A18, A19, P4, P48)
-- Stejný kmen na jiném archu má stejný konec jen v 28–35 % (texty 70 %), začátek ve 32–51 % (95 %). (G12)
+- Start (7: `qo o q d y s` and nothing) + core + ending (16: `edy eedy dy ey eey y ain aiin ol ar or al am n l r`): `qokeedy` = `qo`+`k`+`eedy`. Breakdown `docs/gramatika/KATALOG.md`. (A4)
+- Four cores (empty, `k`, `t`, `e`) make in the wheel alphabet 46 to 49 % of words in B (in A 38 to 43 %), after splitting glued words 62 to 66 %; in EVA (`k`, empty, `ch`, `kch`) 54 and 70 %. 51 cores make 80 %; for `k`, 74 of 112 cells are occupied. (G11, C6, A19, I171)
+- 11 to 24 endings cover 90 % of words (texts 26+); one stem takes 2 to 3 endings. In the wheel alphabet the number of endings by hands 1 / 2 / 3 is 10 / 12 / 12 (EVA 9 / 11 / 11), of the last two units 33 / 29 / 40 (EVA 20 / 12 / 14); hands 2 and 3 thus do not have few endings, that held only in EVA. (G5, I171)
+- The start and the ending hardly know about each other; the front and back piece (a cut with the number of `e`) know 0.33 bit in B. (G10, A19) The seam explains 7 to 12 % of the word start (more than for any Latin text, but inside the band of 659 texts), the start is not independent of the rest of the word, the end is partly from the core; the internal link of the slots start / core / end is 60 to 80 % of the Latin one; the index of the word in the line explains 2 to 5 % of the start, the index of the line nothing. (I190)
+- Inside a word the transition between units carries 2.06 to 2.22 bits (hands 2.214 / 2.060 / 2.219; languages 3.1 to 3.4), grammaticality above the entropy of the type 0.42 / 0.41 / 0.40 bit per transition. A word as a type carries 9.05 to 9.96 bits (Latin 10.1 to 12.5) and is spelled out in 11.3 to 12.2 bits, that is 1.22 to 1.25 times more, which is the ceiling of words from a unit bigram (1.216). (I200, I204, I206)
+- Word length in B 4.52 ± 2.02 units of the wheel (variance / mean 0.45; EVA 4.50 ± 1.58, 0.35; records of natural words 0.5 to 0.6), in A 4.33 ± 1.91; words are thus not almost equally long. Frequent words are shorter than rare ones only weakly: the twenty most frequent have 0.77 to 0.80 of the average length (EVA 0.96; languages 0.44 to 0.67), but the law of abbreviation holds as in Latin: Spearman log frequency × length −0.31 / −0.24 / −0.27 (hands 1 / 2 / 3; Latin −0.18 to −0.37), family `a` by glyphs −0.34 / −0.29 / −0.33. (A6, C5, I170, I171, I207)
+- A word is not the smallest unit: 4 of 5 ordinary longer words can be cut into two separately ordinary words. Gluing is a habit in writing spaces, not an error: `ol`+`shedy` 24× glued, 29× separately; `l` sticks in 90 %, `ar` in 31 %. The careful cut splits 17.9 % of words, the free one 24.0 %. Whether they are glued or merely long is undecided. (A17, A18, A19, P4, P48)
+- The same stem on another sheet has the same ending only in 28–35 % (texts 70 %), the start in 32–51 % (95 %). (G12)
 
-## Šev mezi slovy
+## Seam between words
 
-Šev = vazba poslední znak slova → začátek dalšího (to šifra nesmazala).
+Seam = the link last sign of a word → start of the next (which the cipher did not erase).
 
-- Po `-y` začíná další `qo-` v 31 % (1,7× víc než jinde: 1,59 / 1,68 / 1,78× v rukou 1 / 2 / 3, po stránkách se to nemění víc než vzorkováním; po `-e` jen 0,72 / 0,50 / 0,46×; `sh-` po `-y` 0,70 / 0,54 / 0,65×), po `-n` následuje `ch-`/`o-` (75 %), po `-s`/`-r` slovo na `a` 3 až 6× častěji; jádro `k` je po `-y` `qok…`, po `-n` `ok…`, po `-o` `k…`. `docs/pozorovani/hranice_slov.md`. (D1, D2, D15, I232, I234, I243)
-- `q` je v knize na 5 434 slovech z 39 008 (13,9 %), skoro vždy na začátku (A1). Opakování téhož `q`-slova za sebou drží z většiny stránka a šev (nad nulou švu 0,35 / 1,16 / 1,19×). Na f76r.3 jde `qo-` po `-y` třikrát za sebou a řetěz se přetrhne po `-d`: `yshey qokeey qokey qokeed okedy shky qotedy`. (I235, I243)
-- Rozhoduje znak, ne slovo (v jazycích naopak): poslední znak předpoví začátek dalšího slova 1,54 až 1,61krát líp než celé slovo (EVA 1,38; jazyky 0,28 až 0,58); po rozdělení náskok klesá (EVA 1,38× → 1,17×). (D5, D7, I171)
-- Sklon, ne zákon: odhad začátku z 25 na 34 %, nic dalšího nepřidá. (D14)
-- Velikost: 0,24 až 0,26 bitu v abecedě kola (EVA 0,245), medián jazyků 0,077; šest z 83 textů má podobné číslo z jiné příčiny. Rukopisův šev je mělký (druhý znak nese u ruky 1 6 až 18 % toho, co první, u rukou 2 a 3 nic; EVA 15 / 10 / 9 %; jazyky 52–144 %) a rozložený přes slovník (bez 50 nejčastějších slov zbývá v EVA 69 %). (C14, C16–C18, D18, I171)
-- Bez okrajových slov řádku (10 000 tokenů) má šev ruce 1 / 2 / 3 0,106 / 0,221 / 0,240 bitu; latina po záměně písmen 0,031 (0,008 až 0,110), nejvíc latinský text ve verších (Macer floridus) 0,111 a glosář (Alphita) 0,099. (I214) [Archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#sev-mezi-slovy).
-- Po rozdělení slitých slov 0,24 → 0,35 (opatrně) → 0,41 (volně) bitu v B; přes konec řádku nulový. (A19)
-- Slovo bez následníka (konec řádku, popisek) končí 2× častěji na `-y`. (D16, D9)
-- Mezeru z okolních dvou znaků vlevo a vpravo vrátí 94–96 %; nestálá je u krátkých kusů. (E11, A17)
-- V abecedě kola (rodina `a` jedna jednotka, lavice `e`+X+`e`, `k` ≠ `t`, ruce 1 až 3): první jednotka 0,212 bitu, nad nulou 0,190; silné švy drží a zostří se (`-s`>`aiin` 7,53×, `-e`>`k` 4,87×), skupiny značek kola sedí 12 ze 14. Rozdíl mezi `-r` a `-s` stojí na přepisu. (I145)
+- After `-y` the next starts with `qo-` in 31 % (1.7× more than elsewhere: 1.59 / 1.68 / 1.78× in hands 1 / 2 / 3, by page it does not change more than by sampling; after `-e` only 0.72 / 0.50 / 0.46×; `sh-` after `-y` 0.70 / 0.54 / 0.65×), after `-n` follows `ch-`/`o-` (75 %), after `-s`/`-r` a word on `a` 3 to 6× more often; the core `k` is after `-y` `qok…`, after `-n` `ok…`, after `-o` `k…`. `docs/pozorovani/hranice_slov.md`. (D1, D2, D15, I232, I234, I243)
+- `q` is in the book on 5,434 words of 39,008 (13.9 %), almost always at the start (A1). The repetition of the same `q`-word in a row is held for the most part by the page and the seam (above the zero of the seam 0.35 / 1.16 / 1.19×). On f76r.3 `qo-` after `-y` goes three times in a row and the chain breaks off after `-d`: `yshey qokeey qokey qokeed okedy shky qotedy`. (I235, I243)
+- The sign decides, not the word (in languages the opposite): the last sign predicts the start of the next word 1.54 to 1.61 times better than the whole word (EVA 1.38; languages 0.28 to 0.58); after splitting the lead falls (EVA 1.38× → 1.17×). (D5, D7, I171)
+- A tendency, not a law: an estimate of the start from 25 to 34 %, nothing more adds. (D14)
+- Size: 0.24 to 0.26 bit in the wheel alphabet (EVA 0.245), median of languages 0.077; six of 83 texts have a similar number for another reason. The seam of the manuscript is shallow (the second sign carries for hand 1 6 to 18 % of what the first does, for hands 2 and 3 nothing; EVA 15 / 10 / 9 %; languages 52–144 %) and spread over the vocabulary (without the 50 most frequent words 69 % remains in EVA). (C14, C16–C18, D18, I171)
+- Without the edge words of a line (10,000 tokens) the seam of hands 1 / 2 / 3 is 0.106 / 0.221 / 0.240 bit; Latin after a letter substitution 0.031 (0.008 to 0.110), highest a Latin text in verse (Macer floridus) 0.111 and a glossary (Alphita) 0.099. (I214) [Archive](docs/archiv/VLASTNOSTI_2026-10-13.md#sev-mezi-slovy).
+- After splitting glued words 0.24 → 0.35 (carefully) → 0.41 (freely) bit in B; across the end of a line zero. (A19)
+- A word without a successor (end of a line, a label) ends 2× more often on `-y`. (D16, D9)
+- The space is returned from the surrounding two signs to the left and right in 94–96 %; unstable for short pieces. (E11, A17)
+- In the wheel alphabet (family `a` one unit, bench `e`+X+`e`, `k` ≠ `t`, hands 1 to 3): first unit 0.212 bit, above zero 0.190; the strong seams hold and sharpen (`-s`>`aiin` 7.53×, `-e`>`k` 4.87×), the groups of marks of the wheel fit 12 of 14. The difference between `-r` and `-s` rests on the transcription. (I145)
 
-## Řádek a odstavec
+## Line and paragraph
 
-- Šev se na konci řádku přeruší; řádky se lámou podle kresby, zalomená próza si vazbu drží. (E1, E2, E6)
-- První slovo řádku má znak navíc (`y`, `d`, `s`, `o`; před `t` `y` 93 %): pravidlo ho sejme u 24,1 % prvních slov řádku, u druhých 2,1 %; u prvního slova odstavce 45,5 %. Spolehlivé u `y`, `d`, `s`. (E3, E14, A21)
-- Řádek začíná slovem se začátkem: 75 %, uvnitř řádku 51 %; přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc. (A25)
-- Znak navíc: netvoří řadu (zasazená +11, rukopis −1,8), není šev (`n`, `l`, `r` nikdy), nese 2,16 bitu, z toho začátek slova vysvětlí 0,45, není klíč. Stojí tam, kde se začíná psát (i za kresbou), ne u popisků. Mechanismus nerozhodnut. (A23, A24, A35, I34) První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (+0,0045 až +0,0081 bitu na jednotky slov 3 a dál nad nulou švu), v ruce 3 ne. (I159) Za švem a stránkou o slovech od druhého dál znak navíc nic neříká; náznak je jen u první jednotky 2. slova (+0,042 bitu, +3,2 sd, 508 řádků), f66r a f49v jsou na to samy pod rozlišením. (I210) [Archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#radek-a-odstavec).
-- Za kresbou se začíná znovu: `d`/`y`/`s` u 50 % prvních slov za kresbou, 54 % prvních slov řádku, 27 % uvnitř týchž řádků a 22 % uvnitř všech (abeceda kola, `sh` jako `see` / `dee`; EVA 41,7 / 47,9 / 15,9 / 12,1 %). (A35, I171)
-- Začátek řádku se vyhýbá začátku řádku o jeden výš (5,5 % místo 14 %), ob řádek nic. (E12)
-- Okraje jsou zvláštní, vnitřek ne; druhé slovo řádku má míň začátků (33/48/37 % proti 48/56/49 %, ruce 1/2/3). (A26, A27)
-- Konec řádku: `am`, `m`, `ry`, `ly` má 30,8 % posledních a 8,6 % předposledních slov; `-m` končí poslední slovo v 11 % (A) a 20 % (B). Záměna `m` za `r`/`l` neprokázána. (A28–A33, E4)
-- První řádek odstavce je zdobený: začíná `p` (45 %) nebo `t` (23 %), `p` a `f` se hromadí v celém řádku. (E5, E13)
+- The seam breaks off at the end of a line; lines are broken by the drawing, wrapped prose keeps its link. (E1, E2, E6)
+- The first word of a line has an extra sign (`y`, `d`, `s`, `o`; before `t` `y` 93 %): the rule takes it off for 24.1 % of the first words of a line, for the second ones 2.1 %; for the first word of a paragraph 45.5 %. Reliable for `y`, `d`, `s`. (E3, E14, A21)
+- A line starts with a word with a start: 75 %, inside a line 51 %; the excess is made by `d`, `y`, `s`, that is the same quarter of lines with an extra sign. (A25)
+- The extra sign: does not form a row (planted +11, manuscript −1.8), is not a seam (`n`, `l`, `r` never), carries 2.16 bits, of which the word start explains 0.45, is not a key. It stands where writing begins (also after a drawing), not at labels. Mechanism undecided. (A23, A24, A35, I34) The first sign of a line carries a state for the rest of the line in hands 1 and 2 weakly (+0.0045 to +0.0081 bit on units of words 3 onward above the zero of the seam), in hand 3 not. (I159) Beyond the seam and the page the extra sign says nothing about the words from the second on; a hint is only at the first unit of the 2nd word (+0.042 bit, +3.2 sd, 508 lines), f66r and f49v are alone below the resolution for it. (I210) [Archive](docs/archiv/VLASTNOSTI_2026-10-13.md#radek-a-odstavec).
+- After a drawing it starts anew: `d`/`y`/`s` for 50 % of the first words after a drawing, 54 % of the first words of a line, 27 % inside the same lines and 22 % inside all (wheel alphabet, `sh` as `see` / `dee`; EVA 41.7 / 47.9 / 15.9 / 12.1 %). (A35, I171)
+- The start of a line avoids the start of the line one above (5.5 % instead of 14 %), every other line nothing. (E12)
+- The edges are peculiar, the inside is not; the second word of a line has fewer starts (33/48/37 % against 48/56/49 %, hands 1/2/3). (A26, A27)
+- End of line: `am`, `m`, `ry`, `ly` has 30.8 % of the last and 8.6 % of the penultimate words; the last word ends on `-m` in 11 % (A) and 20 % (B). The substitution of `m` for `r`/`l` is not proven. (A28–A33, E4)
+- The first line of a paragraph is ornamented: it starts with `p` (45 %) or `t` (23 %), `p` and `f` pile up in the whole line. (E5, E13)
 
-## Pořadí slov
+## Word order
 
-- Předchozí slovo nenapovídá další: zisk 0,002 až 0,003 bitu v abecedě kola (EVA 0,005; 503 textů typicky 0,25, minimum 0,020; z 83 textů v rozsahu rukopisu ≤ 0,007 žádný), nad šev (bez prvního a posledního slova řádku) 0,012–0,014 / 0,020–0,024 / 0,009–0,011 bitu v rukou 1 / 2 / 3 (EVA 0,021 / 0,042 / 0,023; texty nejméně 0,031). Co mezi sousedy je, je celé ve švu a v nestálých mezerách. Změřený výchozí bod: šifra pořadí smazala. (F1, F4, F16, E15, C14, I169, I171)
-- Po rozdělení vzroste v B na 0,033 / 0,045, ale zčásti to vyrábí řez sám; mezi plnými slovy zbývá 0,006. Slévání slov nulovou návaznost nevysvětlí (žádný z 83 slepených textů nedosáhl rozsahu). (A19, C12, C13, P46)
-- Platí u každého písaře, oddílu i pro vzácná slova. (F2, F13, H12)
-- Sousední slova nesdílejí koncovky víc než náhoda. (G1, G2)
-- Skoro žádné formule: opakované dvojice 1,24× oproti zamíchání (1,13× po rozdělení), čtveřice z tisíce po srovnání mezer 0 až 0,8 / 4,3 až 5,1 / 0 v rukou 1 / 2 / 3 (EVA se sloučenými volnými tvary 1,3 / 29,3 / 0,8; texty nejméně 1,0, 5 % 13,8, medián 87); ruka 2 zůstává i tak pod 5% mezí textů, její pětice a šestice 1,2 (EVA 3,7 a 1,2). Paralelní místa: nejvýš čtyři shodná slova (`docs/gramatika/PARALELY.md`). (F5, F18, E10, I169)
-- Návrat ob jedno (`chedy qokain chedy`) 2,6× častěji než náhodou; do 3 až 4 slov se vrací jádro. (F6)
-- Vazba slovo → slovo v abecedě kola (`word_link`): na pěti stránkách ~0; celá kniha nad nulou, která drží šev, jen slabě (celá slova +0,039 bitu, jazyky +0,09 až +0,65) a nese ji délka slov a šev, který sahá dvě jednotky. (I163) Bez prvního a posledního slova řádku je vazba celých slov 0,071 / 0,130 / 0,067 bitu (ruce 1 / 2 / 3), s okrajovými slovy 0,106 / 0,220 / 0,241 a exces celých slov je záporný (−0,16 / −0,12 / −0,22). (I208)
-- Po odstranění běhů `e` ze slov se vazba mezi slovy vrací (o 1,4 / 3,8 / 5,0 směrodatné odchylky), ale nese ji šev (`-dy` → `qok-`) a slova rozdělená mezerou před `ain` (`or` → `ain`, `s` → `ain`, `r` → `ain`); jádro → jádro se neváže v žádné ruce. (I226)
-- Skoro stejná sousední slova (editační vzdálenost 1 až 2, např. `qokeey qokey qokeed`) tvoří 0,207 / 0,193 / 0,184 sousedních dvojic (f66r 0,169), víc než při přeházení slov ve stránce (0,174 / 0,173 / 0,145 / 0,113); je to místní jev, ne slovník stránky. (I213)
+- The preceding word does not hint at the next: gain 0.002 to 0.003 bit in the wheel alphabet (EVA 0.005; 503 texts typically 0.25, minimum 0.020; of 83 texts in the range of the manuscript ≤ 0.007 none), above the seam (without the first and last word of a line) 0.012–0.014 / 0.020–0.024 / 0.009–0.011 bit in hands 1 / 2 / 3 (EVA 0.021 / 0.042 / 0.023; texts at least 0.031). What is between neighbours is all in the seam and in the unstable spaces. A measured starting point: the cipher erased the order. (F1, F4, F16, E15, C14, I169, I171)
+- After splitting it rises in B to 0.033 / 0.045, but partly the cut itself manufactures it; between full words 0.006 remains. Gluing words does not explain the zero connection (none of the 83 glued texts reached the range). (A19, C12, C13, P46)
+- It holds for every scribe, section and for rare words. (F2, F13, H12)
+- Neighbouring words do not share endings more than by chance. (G1, G2)
+- Almost no formulae: repeated pairs 1.24× against shuffling (1.13× after splitting), fours per thousand after equalizing spaces 0 to 0.8 / 4.3 to 5.1 / 0 in hands 1 / 2 / 3 (EVA with merged free forms 1.3 / 29.3 / 0.8; texts at least 1.0, 5 % 13.8, median 87); hand 2 remains even so under the 5 % limit of texts, its fives and sixes 1.2 (EVA 3.7 and 1.2). Parallel places: at most four identical words (`docs/gramatika/PARALELY.md`). (F5, F18, E10, I169)
+- Return every other word (`chedy qokain chedy`) 2.6× more often than by chance; within 3 to 4 words a core returns. (F6)
+- The word → word link in the wheel alphabet (`word_link`): on five pages ~0; the whole book above the zero that holds the seam only weakly (whole words +0.039 bit, languages +0.09 to +0.65) and it is carried by the length of words and a seam that reaches two units. (I163) Without the first and last word of a line the link of whole words is 0.071 / 0.130 / 0.067 bit (hands 1 / 2 / 3), with the edge words 0.106 / 0.220 / 0.241 and the excess of whole words is negative (−0.16 / −0.12 / −0.22). (I208)
+- After removing the runs of `e` from words the link between words returns (by 1.4 / 3.8 / 5.0 standard deviations), but it is carried by the seam (`-dy` → `qok-`) and by words split by a space before `ain` (`or` → `ain`, `s` → `ain`, `r` → `ain`); core → core does not bind in any hand. (I226)
+- Almost identical neighbouring words (edit distance 1 to 2, e.g. `qokeey qokey qokeed`) make up 0.207 / 0.193 / 0.184 of neighbouring pairs (f66r 0.169), more than when the words in a page are shuffled (0.174 / 0.173 / 0.145 / 0.113); it is a local phenomenon, not the vocabulary of the page. (I213)
 
-## Slovník
+## Vocabulary
 
-- Slovo nese 9,5 bitu (EVA 8,9; jazyky 8,3 až 11,3), různých slov je v prvních 20 000 slovech B 3 884 až 3 967 (EVA 3 290; jazyky medián 3 442); dvě třetiny různých slov jsou jednou, deset nejčastějších dělá 23 % textu. Sám podíl slov jednou jazyk nedokládá (řetěz znaků 69,2 % proti 65,3 %; 27 z 83 jazyků). (C1–C4, C9, A46, I171)
-- Velikost slovníku je věc mezer (prvních 20 000 slov B): různých slov 3 342 (jak je psán), 3 058 (očištěný), 1 708 (opatrně), 1 317 (volně); slov jednou 65 / 65 / 63 / 53 %. (A19, A22)
-- Rozdělený rukopis má slovník velký jako slabiky; liší ho jen pořadí a růst. (C10)
-- Po odečtení pravidel okrajů (začátky sloučené tam, kde je volí konec slova před) má rukopis 1 646 až 2 217 typů na 10 000 slov, zasazená latina pod záměnou 3 549 až 4 253, slabiky 540 až 870; pravidla okrajů dělají asi 17 % typů (horní mez asi 30 %), `d-` je střídání `sh`/`ch` a `daiin`/`aiin` po švu. Slabé. (I196)
-- Slova jednou se hromadí na okrajích řádku (14,8 % prvních, 12,3 % posledních, 5,7 % uvnitř); 55 % jde rozdělit na běžná slova. Slabá kontrola. (A20)
-- Kolik z nich dělá psaní mezer, nerozhodnuto; podíl slov jednou nevylučuje stroj skládající slova z dílů. (A36–A45)
-- Podrobnosti: [archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#slovnik).
+- A word carries 9.5 bits (EVA 8.9; languages 8.3 to 11.3), the number of distinct words in the first 20,000 words of B is 3,884 to 3,967 (EVA 3,290; languages median 3,442); two thirds of the distinct words are once, the ten most frequent make 23 % of the text. The share of words once by itself does not prove a language (character chain 69.2 % against 65.3 %; 27 of 83 languages). (C1–C4, C9, A46, I171)
+- The size of the vocabulary is a matter of spaces (first 20,000 words of B): distinct words 3,342 (as written), 3,058 (cleaned), 1,708 (carefully), 1,317 (freely); words once 65 / 65 / 63 / 53 %. (A19, A22)
+- The split manuscript has a vocabulary as large as syllables; only the order and the growth distinguish it. (C10)
+- After subtracting the rules of the edges (starts merged where they are chosen by the end of the preceding word) the manuscript has 1,646 to 2,217 types per 10,000 words, planted Latin under substitution 3,549 to 4,253, syllables 540 to 870; the rules of the edges make about 17 % of types (upper bound about 30 %), `d-` is the alternation of `sh`/`ch` and `daiin`/`aiin` after the seam. Weak. (I196)
+- Words once pile up at the edges of a line (14.8 % of the first, 12.3 % of the last, 5.7 % inside); 55 % can be split into ordinary words. A weak check. (A20)
+- How much of it is made by the writing of spaces is undecided; the share of words once does not exclude a machine composing words from parts. (A36–A45)
+- Details: [archive](docs/archiv/VLASTNOSTI_2026-10-13.md#slovnik).
 
-## Stránka, arch, podoby A a B
+## Page, sheet, forms A and B
 
-- Častá slova se shlukují, a to rodiny tvarů se stejnou koncovkou. (H3, H4)
-- Jednotkou je arch, ne obrázek: stránky téhož archu jsou si podobné víc než sousední z jiného archu. (H5, H6, A19)
-- Obliba archu je obliba, ne klíč: nepřejmenuje se žádná koncovka ani jádro. (H17)
-- Počet `e` ve slově se mění se stránkou všude, nejen u vysokého znaku, nezávisle na kostře slova a bez vazby na sousedy nad stránku: informace o stránce při dané kostře o 9,9 / 11,0 / 10,3 směrodatné odchylky nad nulou (ruce 1 / 2 / 3). Sousední slova v řádku jsou 1,02 až 1,12× nuly, stránka 1,05 až 1,13×. Autokorelace po stránkách r(1) +0,31 / +0,38 / +0,40, r(2) 0,06 až 0,13, r(16) ≈ 0, sousední stránky jsou podobnější než vzdálené ve všech rukou; nesousedící strany téhož dvojlistu nejsou podobnější než páry jiných dvojlistů (ruce 1 a 2, ruka 3 nerozhodnuto). (I202, I209, I219)
-- Počet `i` v rodině `a` jde po stránkách v rukou 2 a 3 (o 31,8 a 49,1 sd; normovaný efekt 0,137 / 0,119 proti `e` 0,036 / 0,051), ruka 1 nerozhodnuto; ZL počítá čárky `i` spolehlivě (proti jeho čtení f49v a f66r 2 rozdíly ze 415 kusů). Koncovka `n` / `r` se po stránkách posouvá taky, v rukou 2+3 spíš spolu s počtem `i` než zvlášť (slabé); posun počtu `e` a posun počtu `i` spolu skoro nesouvisejí (r +0,16 v rukou 2+3). (I220, I222, I239)
-- Barva stránky (informace o stránce v jednotkách textu) je v rukou 0,13 až 0,19, v jazycích nejvýš 0,05. Leží v rámu i v jádru slova (přebytek rámu +0,042 / +0,022 / +0,034, jádra +0,047 / +0,048 / +0,019): ruka 1 má přední rám a jádro, ruka 2 jádro, ruka 3 zadní rám. Stránka volí hlavně holou šibenici proti šibenici s `e` a počet `e` (jádra `k`, `ke`, `kee`, `eee`, `ee`); zda jako nastavení, nebo slovník stránky, test nerozliší. (I200, I201)
-- Se stránkou se mění i tvar vysokého znaku (holý / lavice / `ee` / `sh`) nad počet `e`, hlavně spojené `ch` proti rozepsanému `ee`; podoby `ckhy` / `kchy` / `keey` téhož jádra se po stránkách rozdělují různě. (I216, I221)
-- A a B jsou jeden slovník ve dvou podobách: stejná jádra a oblíbené koncovky (`chol` ↔ `chedy`), plynulý přechod se dvěma hrby. (H1, H7)
-- Rozdíl A/B zčásti dělá oddíl a rozvržení: v herbáři je šev A 0,110–0,135 proti 0,184–0,208 bitu u B (EVA 0,148 / 0,217), délkou se A a B v herbáři neliší (4,17 / 4,24 jednotky). (A48, I170)
-- A a B jsou si blízko jako dvojice děl v jedné řeči; jednu řeč od dvou nerozliší. (C15)
-- Pevná místa znaků a značky řádků mají všechny ruce stejné, liší se v síle švu. (H11)
+- Frequent words cluster, and that in families of shapes with the same ending. (H3, H4)
+- The unit is the sheet, not the picture: pages of the same sheet are more similar than neighbouring ones from another sheet. (H5, H6, A19)
+- The sheet preference is a preference, not a key: no ending or core is renamed. (H17)
+- The number of `e` in a word changes with the page everywhere, not only at a gallows, independently of the word skeleton and without a link to neighbours above the page: information about the page at a given skeleton 9.9 / 11.0 / 10.3 standard deviations above zero (hands 1 / 2 / 3). Neighbouring words in a line are 1.02 to 1.12× zero, the page 1.05 to 1.13×. Autocorrelation by page r(1) +0.31 / +0.38 / +0.40, r(2) 0.06 to 0.13, r(16) ≈ 0, neighbouring pages are more similar than distant in all hands; non-adjacent sides of the same double leaf are not more similar than pairs of other double leaves (hands 1 and 2, hand 3 undecided). (I202, I209, I219)
+- The number of `i` in family `a` goes by page in hands 2 and 3 (by 31.8 and 49.1 sd; normalized effect 0.137 / 0.119 against `e` 0.036 / 0.051), hand 1 undecided; ZL counts the strokes of `i` reliably (against his reading of f49v and f66r 2 differences of 415 pieces). The ending `n` / `r` shifts by page too, in hands 2+3 rather together with the number of `i` than separately (weak); the shift of the number of `e` and the shift of the number of `i` are hardly related (r +0.16 in hands 2+3). (I220, I222, I239)
+- The colour of a page (information about the page in units of text) is 0.13 to 0.19 in the hands, in languages at most 0.05. It lies in the frame and in the core of the word (excess of the frame +0.042 / +0.022 / +0.034, of the core +0.047 / +0.048 / +0.019): hand 1 has the front frame and the core, hand 2 the core, hand 3 the back frame. The page chooses mainly a bare gallows against a gallows with `e` and the number of `e` (cores `k`, `ke`, `kee`, `eee`, `ee`); whether as a setting or a vocabulary of the page, the test does not tell apart. (I200, I201)
+- With the page the shape of the gallows changes too (bare / bench / `ee` / `sh`) above the number of `e`, mainly joined `ch` against spelled-out `ee`; the forms `ckhy` / `kchy` / `keey` of the same core divide differently by page. (I216, I221)
+- A and B are one vocabulary in two forms: the same cores and favourite endings (`chol` ↔ `chedy`), a smooth transition with two humps. (H1, H7)
+- The A/B difference is partly made by the section and layout: in the herbal the seam of A is 0.110–0.135 against 0.184–0.208 bit for B (EVA 0.148 / 0.217), in length A and B in the herbal do not differ (4.17 / 4.24 units). (A48, I170)
+- A and B are close like a pair of works in one language; one language they do not tell from two. (C15)
+- The fixed places of signs and the marks of lines are the same in all hands, they differ in the strength of the seam. (H11)
 
-## Popisky a obrázky
+## Labels and pictures
 
-Přehled: `docs/popisky/PREHLED.md`.
+Overview: `docs/popisky/PREHLED.md`.
 
-- Popisek je většinou jedno vzácné slovo v podobě `ok-`/`ot-`; 60 % se najde v textu, 16 % na vlastní stránce. (I1, I2, I11)
+- A label is mostly one rare word in the form `ok-`/`ot-`; 60 % are found in the text, 16 % on their own page. (I1, I2, I11)
 
-![Stránka f99v s očíslovanými popisky u nádob a kusů rostlin](images/popisky/f99v.jpg)
+![Page f99v with numbered labels at vessels and pieces of plants](images/popisky/f99v.jpg)
 
-- Druh věci se neprojeví: v lázních tatáž slova u postav i trubek. (I12, I15)
-- Popisek není slovo se znakem navíc: sejmutí dá běžné slovo v 7,9 % (uvnitř řádku 7,3 %, první slovo 33,1 %). (I34)
-- První slovo herbářové stránky není jméno rostliny (`pchor` nad třemi rostlinami). (E9, I16)
-- Táž rostlina dvakrát: podobnost popisku nepotvrzena na osmi předem vybraných párech. (I4, I17)
-- Popisky v `o` (515, z toho ruka 4 333) pokračují jako slova v `o` uprostřed řádku: podíl `l d r k t` hned za `o` 0,765 proti 0,767, první jednotka řádků 0,327; opis od čáry začátku to nepodporuje. (I210)
-- V levém dolním rohu mapy růžic stojí ciferník: osm nápisů oddělených osmi trojicemi čárek po 45°, po směru `or`, `oteoly`, `aiind`, `dar`, `o d`, `opa{sh}efchdy`, `sar`, `odaiin`; jeden otáčivý nápis od `opa{sh}efchdy`. (I237)
-- Stejné slovo u různých věcí stav nedokazuje: rukopis je nejblíž stroji bez stavu, stav po stránce a volba po výskytu vyvráceny. (I161)
+- The kind of thing does not show: in the baths the same words at figures and pipes. (I12, I15)
+- A label is not a word with an extra sign: taking it off gives an ordinary word in 7.9 % (inside a line 7.3 %, first word 33.1 %). (I34)
+- The first word of a herbal page is not the name of the plant (`pchor` over three plants). (E9, I16)
+- The same plant twice: similarity of the label not confirmed on eight pre-selected pairs. (I4, I17)
+- Labels in `o` (515, of which hand 4 333) continue as words in `o` in the middle of a line: the share of `l d r k t` right after `o` 0.765 against 0.767, the first unit of lines 0.327; copying from the line at the start does not support it. (I210)
+- In the lower left corner of the map of rosettes stands a dial: eight inscriptions separated by eight triples of strokes at 45°, clockwise `or`, `oteoly`, `aiind`, `dar`, `o d`, `opa{sh}efchdy`, `sar`, `odaiin`; one rotating inscription starting from `opa{sh}efchdy`. (I237)
+- The same word at different things does not prove a state: the manuscript is closest to a machine without a state, a state per page and a choice per occurrence are refuted. (I161)
 
-## Co se těžko skládá dohromady
+## What is hard to put together
 
-Bohatý slovník jako u jazyka, žádná návaznost slov a tuhá pravidla pod úrovní slova najednou nemá žádný z 503 skutečných textů (nejlepší 9 z 18 měřítek). Žádný zkoušený stroj ani šifra nesedí ani na rozdělený rukopis. [Archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#co-se-tezko-sklada-dohromady). (C12, C14, C16, C17)
+A rich vocabulary as in a language, no word connection and rigid rules below the word level at once, none of the 503 real texts has (the best 9 of 18 criteria). No tested machine or cipher fits even the split manuscript. [Archive](docs/archiv/VLASTNOSTI_2026-10-13.md#co-se-tezko-sklada-dohromady). (C12, C14, C16, C17)
 
-## Co z toho je známé z literatury
+## What of it is known from the literature
 
-Arch, přechod A→B, podobnost slov se slabikami, předvídatelnost mezer, vazba přes mezeru a vlastnosti popisků jsou publikované. Přehled: `docs/FAKTA.md` oddíl O, `docs/reserse/literatura_2026-10-01.md`.
+The sheet, the transition A→B, the similarity of words to syllables, the predictability of spaces, the link across a space and the properties of labels are published. Overview: `docs/FAKTA.md` section O, `docs/reserse/literatura_2026-10-01.md`.

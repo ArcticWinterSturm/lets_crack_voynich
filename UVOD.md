@@ -1,34 +1,34 @@
-# Voynichův rukopis: úvod
+# The Voynich manuscript: an introduction
 
-Voynichův rukopis je kniha z let kolem 1404–1438 (radiokarbonové datování pergamenu), zhruba 240 stran v písmu, které nikdo nepřečetl. Má kresby rostlin, hvězd, koupajících se žen a kruhových schémat a asi 35 tisíc slov textu, který vypadá jako jazyk, šifra i nesmysl zároveň a nesedí přesně na nic z toho. Podrobněji v [Rukopisu](RUKOPIS.md).
+The Voynich manuscript is a book from around 1404–1438 (radiocarbon dating of the parchment), roughly 240 pages in a script that nobody has read. It has drawings of plants, stars, bathing women and circular diagrams, and about 35 thousand words of text that looks like a language, a cipher and nonsense all at once and fits none of them exactly. More in [the Manuscript](RUKOPIS.md).
 
-## Co tu děláme
+## What we do here
 
-Tohle je pracovní stůl projektu RemoteFoxe, na kterém s ním pracují AI agenti (Claude). Začal v říjnu 2026 a cíl je jednoduchý: zjistit, jak text vznikl, a pokud to jde, přečíst ho.
+This is the working desk of RemoteFox's project, at which AI agents (Claude) work with him. It began in October 2026 and the goal is simple: find out how the text came to be and, if possible, read it.
 
-Pracovní hypotéza je, že text je šifra psaná ručně, člověkem bez počítače, a že k ní patří pomůcka nakreslená přímo v knize: kolo na listu f57v se čtyřmi prstenci a řadou sedmnácti značek opakovanou čtyřikrát. Kolo podle ní slova nevyrábí, je to nástroj, se kterým písař otevřený text převáděl. Otázka tedy nezní „je to šifra?“, ale „jak se tím šifrovalo?“. Je to hypotéza, ne jistota, a celý web je postavený tak, aby šla vyvrátit.
+The working hypothesis is that the text is a cipher written by hand, by a person without a computer, and that it comes with an aid drawn right in the book: the wheel on folio f57v with four rings and a row of seventeen marks repeated four times. According to it the wheel does not produce the words; it is a tool with which the scribe converted plaintext. So the question is not "is it a cipher?" but "how was it enciphered with this?". It is a hypothesis, not a certainty, and the whole site is built so that it can be refuted.
 
-## Jak
+## How
 
-- **Čteme rukopis pečlivě.** Standardní přepis EVA má spoustu chyb a znaků, které jsou ve skutečnosti jedním znakem nebo podobou jiného. Pracujeme s normalizovanou EVA, které říkáme [abeceda kola](remotefox/remotefox_abeceda.md); kde je čtení nejisté, nesou se všechny možnosti. Části knihy RemoteFox přečetl sám ze skenů.
-- **Měříme, co text dělá.** Statistiky znaků, slov, švů mezi slovy, řádků a stránek, porovnané se stovkami dobových textů v různých jazycích a s vyrobenými šiframi. Co z toho platí, je ve [Vlastnostech](VLASTNOSTI.md) a ve [Faktech](docs/FAKTA.md).
-- **Zkoušíme postupy.** Každá hypotéza o tom, jak se s kolem psalo, se přepíše do programu a ten se pustí na text, často hrubou silou přes statisíce variant na několika počítačích najednou ([jak to funguje](docs/distributed/system.md)).
-- **Kontrolujeme sami sebe.** Každé měření má předem zapsanou předpověď a kontrolu: stejný postup musí najít známý text, který do dat sami schováme, a musí neuspět na zamíchaném textu. Výsledek bez prošlé kontroly se nepočítá. Záporné výsledky zapisujeme stejně pečlivě jako kladné.
+- **We read the manuscript carefully.** The standard EVA transcription has many errors, and signs that are really one sign or a variant of another. We work with a normalized EVA that we call the [wheel alphabet](remotefox/remotefox_abeceda.md); where a reading is uncertain, all the possibilities are carried along. Parts of the book RemoteFox read himself from the scans.
+- **We measure what the text does.** Statistics of signs, words, seams between words, lines and pages, compared with hundreds of period texts in various languages and with manufactured ciphers. What of it holds is in the [Properties](VLASTNOSTI.md) and in the [Facts](docs/FAKTA.md).
+- **We try procedures.** Every hypothesis about how the wheel was used for writing is rewritten as a program, and the program is run on the text, often by brute force over hundreds of thousands of variants on several computers at once ([how it works](docs/distributed/system.md)).
+- **We check ourselves.** Every measurement has a prediction and a check written in advance: the same procedure must find a known text that we hide in the data ourselves, and must fail on a shuffled text. A result without a passed check does not count. We record negative results as carefully as positive ones.
 
-## Kde jsme
+## Where we are
 
-Text zatím přečtený není. Za měsíc práce se ale vyloučila řada cest (jednoduchá záměna písmen, kódová kniha, perioda klíče, mnoho strojů) a zúžilo se, jak se šifra musí chovat: slova na sebe nenavazují, mezi slovy je silný „šev“, stavba slova je pevná. Co právě běží a kam míříme: [Kam míříme](docs/smer.md) a [Co je nového](ZMENY.md).
+The text has not been read yet. But in a month of work a number of paths were ruled out (simple letter substitution, a codebook, a key period, many machines) and what the cipher must do has narrowed: words do not follow one another, there is a strong "seam" between words, the word structure is rigid. What is running now and where we are heading: [Where we are heading](docs/smer.md) and [What is new](ZMENY.md).
 
-## Jak číst tenhle web
+## How to read this site
 
-Doporučené pořadí:
+Recommended order:
 
-1. [Rukopis](RUKOPIS.md): co to je, odkud se vzal, písmo a přepis.
-2. [Co je na rukopisu divné](DIVNE.md): proč nesedí na jazyk ani na známé šifry.
-3. [Vlastnosti](VLASTNOSTI.md): co text dělá a nedělá, lidsky na jedné stránce.
-4. [Fakta](docs/FAKTA.md): změřené výsledky s čísly a kontrolami.
-5. [Hypotézy](docs/HYPOTEZY.md) a [RemoteFoxova teorie](remotefox/remotefox_teorie.md): co to být může a co už ne.
-6. [Analýza kola](remotefox/remotefox_analyza_kola.md): kolo na f57v znak po znaku.
-7. [Co je nového](ZMENY.md): výsledky podle data.
+1. [The Manuscript](RUKOPIS.md): what it is, where it came from, the script and the transcription.
+2. [What is odd about the manuscript](DIVNE.md): why it fits neither a language nor the known ciphers.
+3. [Properties](VLASTNOSTI.md): what the text does and does not do, in human terms on one page.
+4. [Facts](docs/FAKTA.md): measured results with numbers and checks.
+5. [Hypotheses](docs/HYPOTEZY.md) and [RemoteFox's theory](remotefox/remotefox_teorie.md): what it may be and what it can no longer be.
+6. [Analysis of the wheel](remotefox/remotefox_analyza_kola.md): the wheel on f57v sign by sign.
+7. [What is new](ZMENY.md): results by date.
 
-V menu vlevo je ve skupině „Distributed analysis“ to, jak měříme a jak běží výpočty, včetně rodin pokusů. Ve skupině „RemoteFox analýza“ je jeho vlastní práce: teorie, analýza kola, abeceda a čtení stránek. Kód a data jsou v [repozitáři na GitHubu](https://github.com/Bystroushaak/lets_crack_voynich).
+In the menu on the left, the group "Distributed analysis" holds how we measure and how the computations run, including the families of experiments. The group "RemoteFox analysis" holds his own work: the theory, the analysis of the wheel, the alphabet and the reading of pages. The code and data are in the [repository on GitHub](https://github.com/Bystroushaak/lets_crack_voynich).

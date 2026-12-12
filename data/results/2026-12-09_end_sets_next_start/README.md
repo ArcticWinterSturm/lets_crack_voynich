@@ -3,53 +3,53 @@
 ```toml
 jmeno = "end_sets_next_start"
 datum = 2026-12-09
-co = "Popis s nulami: začátek slova jako stav po slově předchozím, řečený polohami na kole o dvou discích. Ukazatel stojí na položce vnitřního disku (prstence 3, 4), jejíž konec se právě dopsal, a položka prstence 1, která nad ní při natočení úseku leží, začne další slovo. Tabulka předpovědí pro všech 68 natočení, shoda s textem ve čtyřech mírách, šest nul s vlastním hledáním natočení, čtyři dvojice z I441, ukázka slovo po slovu, reprodukce předpovědi vnější čtenářky"
-otazka = "Když se natočení zvolí tak, aby `oteeody` leželo pod `qokar` (po `-y` chodí `q-`), následují při TÉMŽ natočení po ostatních koncích (`-n`, `-l`, `-r`) kmeny těch položek prstence 1, které leží nad jejich položkami vnitřního disku, a to častěji než na kolech s rozdanými položkami?"
-mira = "šev = dvojice sousedních slov řádku, kde konec slova i − 1 je konec položky vnitřního disku (nejdelší, `o` ponechané nebo vynechané) a začátek slova i je začátek položky prstence 1 (nejdelší); DRŽÍ, když položka začátku leží nad položkou konce (bod položky: začátek / střed / konec, ± půl místa řady). (a) podíl držících švů při jednom natočení pro ruku, naučeném na lichých stranách a hlášeném na sudých; (b) při nejlepším natočení každého odstavce; (c) totéž jen na švech bez `-y` → `q-`, a `bound`: natočení nalezené JEN na `-y` → `q-`, podíl ostatních švů držících při něm nad průměrem všech 68 natočení téhož kola; (d) podíl kladného přebytku tabulky poslední jednotka → první jednotka nad zamíchanými řádky, který leží na držících švech, minus podíl všech sousedů, kteří drží"
-nula = "týmž kódem, každý los s vlastním hledáním natočení: kola `matched`, `slip`, `inner matched`, `inner slip` po 20 losech (u reprodukce čtenářky `slip` a `inner slip` po 50); `order` (vnitřní slova řádku v novém pořadí, okraje na místě) a `table` (švy knihy, klíče konců rozdané mezi sebou: každý konec dostane položky jiného konce) po 50 losech"
-kontrola = "bez registrace, bez čtečky a bez zasazeného textu: popis s nulami. Testy `test_above_common.py` (15): natočení proti `box.wheel.two_discs`, „nad“ bez tolerance proti průsečíku `box.wheel.cut`, `oteeody` pod `qokar` při 63 až 65, klíče konců a začátků na slovech, míry na umělé tabulce, dva losy každé nuly se liší a týž los se opakuje"
-skript = "workbench/b0/2026-12-09_lom/above_run.py, dodatek above_more.py (společné above_common.py, testy test_above_common.py; kolo box.wheel.two_discs a two_beats, nuly kol workbench/b0/2026-12-08_slozeni/beat_common.py, text a osa `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, zamíchání řádků workbench/b0/2026-12-09_sev/seam_common.py)"
+co = "Description with nulls: the start of a word as the state after the preceding word, expressed by positions on a wheel with two discs. The pointer stands on the inner-disc item (rings 3, 4) whose ending has just been written, and the ring 1 item that lies above it when the section is turned starts the next word. Prediction table for all 68 turns, agreement with the text in four measures, six nulls each with its own turn search, four pairs from I441, a word-by-word demonstration, reproduction of the outer reader's prediction"
+otazka = "When the turn is chosen so that `oteeody` lies under `qokar` (after `-y` comes `q-`), do the stems of those ring 1 items that lie above their inner-disc items follow the other endings (`-n`, `-l`, `-r`) at the SAME turn, and more often than on wheels with dealt items?"
+mira = "seam = a pair of neighbouring words in a line where the ending of word i − 1 is the ending of an inner-disc item (longest, `o` kept or dropped) and the start of word i is the start of a ring 1 item (longest); it HOLDS when the start item lies above the end item (point of the item: start / middle / end, ± half a row place). (a) share of holding seams at one turn per hand, learned on odd pages and reported on even pages; (b) at the best turn of each paragraph; (c) the same only on seams without `-y` → `q-`, and `bound`: the turn found ONLY on `-y` → `q-`, share of the other seams holding at it above the mean of all 68 turns of the same wheel; (d) share of the positive excess of the table last unit → first unit over shuffled lines that lies on holding seams, minus the share of all neighbours that hold"
+nula = "by the same code, each draw with its own turn search: wheels `matched`, `slip`, `inner matched`, `inner slip`, 20 draws each (50 each of `slip` and `inner slip` for the reproduction of the reader); `order` (inner words of a line in a new order, edges in place) and `table` (seams of the book, end keys dealt among themselves: each ending gets the items of another ending), 50 draws each"
+kontrola = "without registration, without a reader and without planted text: description with nulls. Tests `test_above_common.py` (15): turn against `box.wheel.two_discs`, \"above\" without tolerance against the intersection `box.wheel.cut`, `oteeody` under `qokar` at 63 to 65, keys of endings and starts on words, measures on an artificial table, two draws of each null differ and the same draw repeats"
+skript = "workbench/b0/2026-12-09_lom/above_run.py, addendum above_more.py (shared above_common.py, tests test_above_common.py; wheel box.wheel.two_discs and two_beats, wheel nulls workbench/b0/2026-12-08_slozeni/beat_common.py, text and axis `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, line shuffle workbench/b0/2026-12-09_sev/seam_common.py)"
 commit = "viz git log"
-verdikt = "slabé: v podobě, jak byla hypotéza vyslovena (ukazatel na KONCI dopsané položky), ne; ostatní konce při natočení, které klade `y` pod `q`, drží stejně nebo hůř než na rozdaných kolech. S bodem na ZAČÁTKU položky (natočení 64 až 66) drží ostatní konce častěji než na rozdaných kolech v ruce 3 a po odstavcích i v ruce 2; rozdíl je malý (3 až 6 švů ze sta) a nesou ho hlavně `-n` / `-l` → `she-`. Je to jedna ze tří zkoušených podob bodu; čtečka se nestavěla"
-vysledek = "očištěný text, 12 stran. Podoba „konec“ (vlastní): ruka 2 (a) 0,329, proti `matched` −0,053 (nad 2 z 20), `inner slip` −0,041 (0 z 20); `bound` po ruce −0,052 (−0,031, nad 2 z 20), po odstavcích −0,017 (−0,001, 9 z 20); ruka 3 (a) 0,292 (−0,027, 2 z 20), `bound` po odstavcích +0,011 (+0,017, 17 z 20). Podoba „začátek“: `bound` po odstavcích ruka 2 +0,031 (`matched` +0,038, 17 z 20; `slip` 18; `inner matched` +0,018, 17; `inner slip` +0,038, 20), ruka 3 +0,048 (+0,049, 19; 20; +0,038, 20; +0,054, 20); `bound` po ruce ruka 2 +0,006 (nad 8 až 16 z 20), ruka 3 +0,045 (16 až 20). Reprodukce čtenářky: 3 928 a 3 775 přechodů, po `-n` `ch-` 164 a `sh-` 132, po `-l` 284 a 214 (ruka 2): shodné"
+verdikt = "slabé: in the form in which the hypothesis was stated (pointer at the END of the item just written), no; the other endings at the turn that puts `y` under `q` hold the same or worse than on dealt wheels. With the point at the START of the item (turns 64 to 66) the other endings hold more often than on dealt wheels in hand 3 and, per paragraph, in hand 2 too; the difference is small (3 to 6 seams per hundred) and is carried mainly by `-n` / `-l` → `she-`. It is one of three tested forms of the point; a reader was not built"
+vysledek = "cleaned text, 12 pages. Form \"end\" (own): hand 2 (a) 0.329, against `matched` −0.053 (above 2 of 20), `inner slip` −0.041 (0 of 20); `bound` per hand −0.052 (−0.031, above 2 of 20), per paragraph −0.017 (−0.001, 9 of 20); hand 3 (a) 0.292 (−0.027, 2 of 20), `bound` per paragraph +0.011 (+0.017, 17 of 20). Form \"start\": `bound` per paragraph hand 2 +0.031 (`matched` +0.038, 17 of 20; `slip` 18; `inner matched` +0.018, 17; `inner slip` +0.038, 20), hand 3 +0.048 (+0.049, 19; 20; +0.038, 20; +0.054, 20); `bound` per hand hand 2 +0.006 (above 8 to 16 of 20), hand 3 +0.045 (16 to 20). Reproduction of the reader: 3,928 and 3,775 transitions, after `-n` `ch-` 164 and `sh-` 132, after `-l` 284 and 214 (hand 2): identical"
 fakta = ["I445"]
 soubory = ["table_run.txt", "table_all_run.txt", "measure_run.txt", "carriers_run.txt", "pairs_run.txt", "show_run.txt", "reader_run.txt", "more_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev lom_1209), 12. 12. 2026"
+vyplneno = "builder (branch lom_1209), 12 Dec 2026"
 ```
 
-**Odkud zadání.** RemoteFox 9. 12. 2026 14:00:51 na doporučení vnější čtenářky: „no dobre no“. Doporučení změřit je její. Hypotéza je stavitelky složené stavby (blok `> ??` na konci `data/results/2026-12-08_two_beats_two_pointers/README.md`), ne teze RemoteFoxe. Bod položky (začátek / střed / konec), tolerance, přiřazení konce a začátku slova položkám a všechny míry jsou osy stavitelky.
+**Where the assignment came from.** RemoteFox, 9 Dec 2026 14:00:51, on the recommendation of the outer reader: "well, okay then". The recommendation to measure it is hers. The hypothesis is the builder's, from the composite construction (the `> ??` block at the end of `data/results/2026-12-08_two_beats_two_pointers/README.md`), not a thesis of RemoteFox's. The point of the item (start / middle / end), the tolerance, the assignment of word ending and start to items, and all the measures are the builder's axes.
 
-**Výsledek:** slabé. V podobě, jak byla hypotéza vyslovena (ukazatel stojí na konci položky, kterou dopsal), kolo ostatní konce nepředpovídá: při natočení, které klade konec `oteeody` pod `qokar` (60 až 62), drží švy bez `-y` → `q-` stejně nebo hůř než na kolech s rozdanými položkami (ruka 2 `bound` po ruce −0,052, pod 18 z 20 losů `inner slip`; ruka 3 −0,007, nad 11 z 20). S bodem na začátku položky (natočení 64 až 66, začátek `oteeody` pod `qokar`) drží ostatní konce častěji než na rozdaných kolech: po odstavcích v ruce 2 i 3 (+0,031 a +0,048 nad průměrem natočení, nad 17 až 20 z 20 losů každé nuly kol), po ruce jen v ruce 3 (+0,045, nad 16 až 20). Je to 3 až 6 švů ze sta a jedna ze tří podob bodu; podoba „střed“ leží v ruce 2 pod nulami.
+**Result:** slabé. In the form in which the hypothesis was stated (the pointer stands at the end of the item it has written), the wheel does not predict the other endings: at the turn that puts the end of `oteeody` under `qokar` (60 to 62), the seams without `-y` → `q-` hold the same or worse than on wheels with dealt items (hand 2 `bound` per hand −0.052, under 18 of 20 draws of `inner slip`; hand 3 −0.007, above 11 of 20). With the point at the start of the item (turns 64 to 66, start of `oteeody` under `qokar`) the other endings hold more often than on dealt wheels: per paragraph in both hand 2 and hand 3 (+0.031 and +0.048 above the mean of the turns, above 17 to 20 of 20 draws of each wheel null), per hand only in hand 3 (+0.045, above 16 to 20). That is 3 to 6 seams per hundred and one of three forms of the point; the form "middle" lies below the nulls in hand 2.
 
-**Meze:** jen kolo `12|34`, značka `drawn`; tři podoby bodu se zkoušely všechny a jedna vyšla, takže „nad 20 z 20“ u jedné z nich je slabší, než vypadá; konec slova se přiřazuje nejdelším koncem položky (`-edy` = `oteeody` bez `o`), při shodě všem položkám s tím koncem (konec `-y` má 9 položek, `-l` 11), začátek nejdelším začátkem položky prstence 1; slovo na `ch-`, `e-`, `t-` začátek na prstenci 1 nemá a jeho šev se nepočítá (15 až 23 % sousedů, v očištěném textu 19 až 23 %), takže míry mluví jen o zbylých čtyřech pětinách; první čtení slova z `box.sources` (na f66r čtení RemoteFoxe), lavice s vysokým znakem je znak mimo kolo; 20 losů na nulu kol, 50 na nuly textu; nula `order` má (d) nedefinované (zamíchaný text přebytek nemá); zasazený text nebyl, čtečka není.
+**Limits:** only the wheel `12|34`, mark `drawn`; all three forms of the point were tested and one came out, so "above 20 of 20" for one of them is weaker than it looks; the word ending is assigned the longest ending of an item (`-edy` = `oteeody` without `o`), and on a tie all items with that ending (ending `-y` has 9 items, `-l` 11), the start the longest start of a ring 1 item; a word on `ch-`, `e-`, `t-` has no start on ring 1 and its seam is not counted (15 to 23 % of neighbours, in the cleaned text 19 to 23 %), so the measures speak only about the remaining four fifths; first reading of the word from `box.sources` (on f66r RemoteFox's reading), a bench gallows is a sign outside the wheel; 20 draws per wheel null, 50 per text null; the null `order` has (d) undefined (shuffled text has no excess); there was no planted text, there is no reader.
 
-## Co se měřilo
+## What was measured
 
-`above_common.py`. Při natočení `t` (značka vnitřního disku na místě `t` řady) leží bod vnitřní položky na svém nakresleném úhlu plus úhel natočení; „nad ním“ jsou položky prstence 1, jejichž oblouk je od něj do půl místa řady (2,65°). Šev drží, když některá položka začátku slova leží nad některou položkou konce slova před.
+`above_common.py`. At turn `t` (the inner-disc mark at row place `t`) the point of an inner item lies at its drawn angle plus the turn angle; "above it" are the ring 1 items whose arc is within half a row place (2.65°) of it. A seam holds when some start item of the word lies above some end item of the preceding word.
 
-- **Konec slova:** nejdelší běh posledních znaků, který je koncem položky prstence 3 nebo 4 (`qokeedy` → `-eedy` = `oteeody` s vynechaným `o`; `daiin` → `daiin` na prstenci 3 dvakrát a konec `chedaiin`; `qokain` → `-in`; `qokal` → `-al` = `dal`, `deeodal`, `otodal`, `otal`). Konec má 99,5 % slov.
-- **Začátek slova:** nejdelší běh prvních znaků, který je začátkem položky prstence 1 (`qokeedy` → `qok` = `qokar`; `okeedy` → `okee` = `okees`, `okeey`; `shedy` → `she` = `sher`). Prstenec 1 nemá položku na `ch`, `e` ani `t`.
-- **Texty:** ruka 2 (f75r–f80v), ruka 3 (f103r–f108v), f57r + f88v + f66r (učí se f57r a f88v, hlásí f66r), celé ruce 1, 2, 3; syrový a očištěný text (osa `clean` z `unit_common.py`: `l`-slova rozříznutá, první řádek odstavce ven).
+- **Word ending:** the longest run of final signs that is the ending of a ring 3 or ring 4 item (`qokeedy` → `-eedy` = `oteeody` with `o` dropped; `daiin` → `daiin` on ring 3 twice and the ending of `chedaiin`; `qokain` → `-in`; `qokal` → `-al` = `dal`, `deeodal`, `otodal`, `otal`). 99.5 % of words have an ending.
+- **Word start:** the longest run of initial signs that is the start of a ring 1 item (`qokeedy` → `qok` = `qokar`; `okeedy` → `okee` = `okees`, `okeey`; `shedy` → `she` = `sher`). Ring 1 has no item on `ch`, `e` or `t`.
+- **Texts:** hand 2 (f75r–f80v), hand 3 (f103r–f108v), f57r + f88v + f66r (f57r and f88v are learned, f66r is reported), whole hands 1, 2, 3; raw and cleaned text (axis `clean` from `unit_common.py`: `l`-words cut, first line of the paragraph out).
 
-| text (očištěný) | sousedů v řádcích | s koncem i začátkem | z nich `-y` → `q-` |
+| text (cleaned) | neighbours in lines | with ending and start | of them `-y` → `q-` |
 |---|---|---|---|
-| ruka 2 | 3 928 | 3 183 | 750 |
-| ruka 3 | 3 775 | 2 912 | 469 |
+| hand 2 | 3,928 | 3,183 | 750 |
+| hand 3 | 3,775 | 2,912 | 469 |
 | f57r + f88v + f66r | 398 | 293 | 42 |
-| celá ruka 1 | 7 767 | 5 126 | 321 |
-| celá ruka 2 | 9 103 | 7 273 | 1 344 |
-| celá ruka 3 | 8 451 | 6 438 | 922 |
+| whole hand 1 | 7,767 | 5,126 | 321 |
+| whole hand 2 | 9,103 | 7,273 | 1,344 |
+| whole hand 3 | 8,451 | 6,438 | 922 |
 
-## 1. Tabulka předpovědí
+## 1. Prediction table
 
-`table_run.txt` (natočení 63 až 65 celá), `table_all_run.txt` (všech 68). Výřez pro natočení 65, položky, na které padá nejvíc konců knihy (počty konců ruka 2 / ruka 3):
+`table_run.txt` (turns 63 to 65 in full), `table_all_run.txt` (all 68). Excerpt for turn 65, the items on which most endings of the book fall (counts of endings hand 2 / hand 3):
 
-| vnitřní položka | nad začátkem | nad středem | nad koncem | konce knihy |
+| inner item | above start | above middle | above end | endings of the book |
 |---|---|---|---|---|
 | r4 `oteeody` | `qokar` | `okal okal` | `d o` | `-edy` 647 / 325, `-eedy` 232 / 165, `-dy` 135 / 88 |
-| r3 `daiin` (první) | `k sher` | `sher` | `sher saiin` | `-in` 372 / 258, `-aiin` 177 / 412, `-daiin` 41 / 101 |
-| r3 `daiin` (druhé) | `qokar` | `qokar` | `okal` | totéž |
+| r3 `daiin` (first) | `k sher` | `sher` | `sher saiin` | `-in` 372 / 258, `-aiin` 177 / 412, `-daiin` 41 / 101 |
+| r3 `daiin` (second) | `qokar` | `qokar` | `okal` | the same |
 | r3 `aiin` | `okal` | `okal` | `okal d` | `-in`, `-aiin` |
 | r4 `aiin` | `saly` | `soeos` | `soeos vs` | `-in`, `-aiin` |
 | r3 `chedaiin` | `ddal` | `yty` | `y` | `-in`, `-aiin`, `-daiin` |
@@ -64,83 +64,83 @@ vyplneno = "stavitelka (větev lom_1209), 12. 12. 2026"
 | r3 `ofchey` | `v saly` | `saly` | `saly soeos` | `-ey`, `-chey` 117 / 117 |
 | r4 `sheky` | `okeey daram` | `daram` | `qokar` | `-ky` 65 / 33 |
 
-`oteeody` leží pod `qokar` začátkem při natočeních 64 až 66, středem při 62 a 63, koncem při 60 až 62. Při 63 až 65 je tedy „pod `qokar`“ začátek nebo střed položky, ne její konec; konec je při 65 už v mezeře mezi `d` a `o`.
+`oteeody` lies under `qokar` with its start at turns 64 to 66, with its middle at 62 and 63, with its end at 60 to 62. At 63 to 65, then, "under `qokar`" is the start or middle of the item, not its end; at 65 the end already lies in the gap between `d` and `o`.
 
-## 2. a 3. Shoda s textem proti nulám
+## 2 and 3. Agreement with the text against the nulls
 
-`measure_run.txt` (6 textů × syrový / očištěný × 3 podoby bodu). V buňkách nul: nakreslené kolo minus průměr nuly (nad kolika losy nakreslené kolo stojí). Očištěný text, 12 stran.
+`measure_run.txt` (6 texts × raw / cleaned × 3 forms of the point). In the cells of the nulls: drawn wheel minus the mean of the null (above how many draws the drawn wheel stands). Cleaned text, 12 pages.
 
-**Podoba „konec“ (ta, kterou hypotéza říká):**
+**Form "end" (the one the hypothesis states):**
 
-| ruka, míra | nakreslené | `matched` | `slip` | `inner matched` | `inner slip` | `order` | `table` |
+| hand, measure | drawn | `matched` | `slip` | `inner matched` | `inner slip` | `order` | `table` |
 |---|---|---|---|---|---|---|---|
-| 2 (a) ruka, natočení 60 | 0,329 | −0,053 (2) | −0,043 (1) | −0,051 (0) | −0,041 (0) | +0,041 (50) | +0,049 (45) |
-| 2 (b) odstavec | 0,402 | −0,012 (5) | −0,009 (5) | −0,016 (0) | −0,010 (6) | +0,033 (50) | +0,074 (48) |
-| 2 (c) ruka, bez `-y` → `q-` | 0,210 | −0,049 (4) | −0,050 (2) | −0,033 (3) | −0,048 (0) | −0,013 (5) | −0,020 (16) |
-| 2 (c) `bound` po ruce | −0,052 | −0,036 (4) | −0,037 (2) | −0,024 (1) | −0,031 (2) | −0,035 (0) | −0,044 (2) |
-| 2 (c) `bound` po odstavcích | −0,017 | −0,005 (8) | −0,005 (9) | +0,002 (12) | −0,001 (9) | −0,012 (0) | −0,011 (12) |
-| 2 (d) šev | +0,042 | −0,004 (10) | 0,000 (10) | +0,002 (10) | −0,006 (8) | | +0,042 (49) |
-| 3 (a) ruka, natočení 62 | 0,292 | −0,035 (4) | −0,029 (3) | −0,028 (3) | −0,027 (2) | +0,001 (22) | +0,081 (49) |
-| 3 (b) odstavec | 0,447 | −0,001 (10) | +0,003 (11) | +0,001 (11) | +0,001 (9) | +0,015 (50) | +0,111 (50) |
-| 3 (c) `bound` po ruce | −0,007 | −0,001 (8) | −0,007 (7) | +0,009 (11) | +0,004 (11) | 0,000 (25) | −0,002 (27) |
-| 3 (c) `bound` po odstavcích | +0,011 | +0,015 (14) | +0,013 (15) | +0,024 (19) | +0,017 (17) | +0,011 (50) | +0,016 (48) |
-| 3 (d) šev | +0,070 | +0,020 (15) | +0,025 (15) | +0,013 (14) | +0,012 (13) | | +0,065 (48) |
+| 2 (a) hand, turn 60 | 0.329 | −0.053 (2) | −0.043 (1) | −0.051 (0) | −0.041 (0) | +0.041 (50) | +0.049 (45) |
+| 2 (b) paragraph | 0.402 | −0.012 (5) | −0.009 (5) | −0.016 (0) | −0.010 (6) | +0.033 (50) | +0.074 (48) |
+| 2 (c) hand, without `-y` → `q-` | 0.210 | −0.049 (4) | −0.050 (2) | −0.033 (3) | −0.048 (0) | −0.013 (5) | −0.020 (16) |
+| 2 (c) `bound` per hand | −0.052 | −0.036 (4) | −0.037 (2) | −0.024 (1) | −0.031 (2) | −0.035 (0) | −0.044 (2) |
+| 2 (c) `bound` per paragraph | −0.017 | −0.005 (8) | −0.005 (9) | +0.002 (12) | −0.001 (9) | −0.012 (0) | −0.011 (12) |
+| 2 (d) seam | +0.042 | −0.004 (10) | 0.000 (10) | +0.002 (10) | −0.006 (8) | | +0.042 (49) |
+| 3 (a) hand, turn 62 | 0.292 | −0.035 (4) | −0.029 (3) | −0.028 (3) | −0.027 (2) | +0.001 (22) | +0.081 (49) |
+| 3 (b) paragraph | 0.447 | −0.001 (10) | +0.003 (11) | +0.001 (11) | +0.001 (9) | +0.015 (50) | +0.111 (50) |
+| 3 (c) `bound` per hand | −0.007 | −0.001 (8) | −0.007 (7) | +0.009 (11) | +0.004 (11) | 0.000 (25) | −0.002 (27) |
+| 3 (c) `bound` per paragraph | +0.011 | +0.015 (14) | +0.013 (15) | +0.024 (19) | +0.017 (17) | +0.011 (50) | +0.016 (48) |
+| 3 (d) seam | +0.070 | +0.020 (15) | +0.025 (15) | +0.013 (14) | +0.012 (13) | | +0.065 (48) |
 
-**Podoba „začátek“:**
+**Form "start":**
 
-| ruka, míra | nakreslené | `matched` | `slip` | `inner matched` | `inner slip` | `order` | `table` |
+| hand, measure | drawn | `matched` | `slip` | `inner matched` | `inner slip` | `order` | `table` |
 |---|---|---|---|---|---|---|---|
-| 2 (a) ruka, natočení 65 | 0,386 | +0,003 (12) | +0,014 (12) | −0,015 (5) | +0,004 (12) | +0,075 (50) | +0,102 (49) |
-| 2 (b) odstavec | 0,445 | +0,028 (17) | +0,034 (18) | +0,014 (16) | +0,026 (18) | +0,062 (50) | +0,115 (49) |
-| 2 (c) odstavec, bez `-y` → `q-` | 0,377 | +0,041 (19) | +0,040 (20) | +0,028 (20) | +0,033 (19) | +0,027 (50) | +0,076 (48) |
-| 2 (c) `bound` po ruce | +0,006 | +0,014 (16) | +0,014 (14) | −0,005 (8) | +0,012 (13) | −0,005 (13) | +0,010 (30) |
-| 2 (c) `bound` po odstavcích | +0,031 | +0,038 (17) | +0,038 (18) | +0,018 (17) | +0,038 (20) | +0,011 (50) | +0,035 (49) |
-| 2 (d) šev | +0,062 | +0,011 (13) | +0,019 (16) | +0,019 (18) | +0,026 (17) | | +0,064 (50) |
-| 3 (a) ruka, natočení 66 | 0,337 | +0,001 (13) | +0,018 (13) | +0,008 (11) | +0,018 (15) | +0,039 (50) | +0,121 (50) |
-| 3 (b) odstavec | 0,471 | +0,023 (19) | +0,029 (20) | +0,019 (20) | +0,026 (20) | +0,032 (50) | +0,133 (50) |
-| 3 (c) odstavec, bez `-y` → `q-` | 0,457 | +0,020 (18) | +0,022 (19) | +0,018 (20) | +0,021 (19) | +0,016 (50) | +0,123 (50) |
-| 3 (c) `bound` po ruce | +0,045 | +0,038 (16) | +0,045 (19) | +0,033 (18) | +0,052 (20) | +0,021 (50) | +0,045 (46) |
-| 3 (c) `bound` po odstavcích | +0,048 | +0,049 (19) | +0,052 (20) | +0,038 (20) | +0,054 (20) | +0,032 (50) | +0,047 (50) |
-| 3 (d) šev | +0,075 | +0,019 (14) | +0,027 (17) | +0,019 (15) | +0,025 (18) | | +0,068 (49) |
+| 2 (a) hand, turn 65 | 0.386 | +0.003 (12) | +0.014 (12) | −0.015 (5) | +0.004 (12) | +0.075 (50) | +0.102 (49) |
+| 2 (b) paragraph | 0.445 | +0.028 (17) | +0.034 (18) | +0.014 (16) | +0.026 (18) | +0.062 (50) | +0.115 (49) |
+| 2 (c) paragraph, without `-y` → `q-` | 0.377 | +0.041 (19) | +0.040 (20) | +0.028 (20) | +0.033 (19) | +0.027 (50) | +0.076 (48) |
+| 2 (c) `bound` per hand | +0.006 | +0.014 (16) | +0.014 (14) | −0.005 (8) | +0.012 (13) | −0.005 (13) | +0.010 (30) |
+| 2 (c) `bound` per paragraph | +0.031 | +0.038 (17) | +0.038 (18) | +0.018 (17) | +0.038 (20) | +0.011 (50) | +0.035 (49) |
+| 2 (d) seam | +0.062 | +0.011 (13) | +0.019 (16) | +0.019 (18) | +0.026 (17) | | +0.064 (50) |
+| 3 (a) hand, turn 66 | 0.337 | +0.001 (13) | +0.018 (13) | +0.008 (11) | +0.018 (15) | +0.039 (50) | +0.121 (50) |
+| 3 (b) paragraph | 0.471 | +0.023 (19) | +0.029 (20) | +0.019 (20) | +0.026 (20) | +0.032 (50) | +0.133 (50) |
+| 3 (c) paragraph, without `-y` → `q-` | 0.457 | +0.020 (18) | +0.022 (19) | +0.018 (20) | +0.021 (19) | +0.016 (50) | +0.123 (50) |
+| 3 (c) `bound` per hand | +0.045 | +0.038 (16) | +0.045 (19) | +0.033 (18) | +0.052 (20) | +0.021 (50) | +0.045 (46) |
+| 3 (c) `bound` per paragraph | +0.048 | +0.049 (19) | +0.052 (20) | +0.038 (20) | +0.054 (20) | +0.032 (50) | +0.047 (50) |
+| 3 (d) seam | +0.075 | +0.019 (14) | +0.027 (17) | +0.019 (15) | +0.025 (18) | | +0.068 (49) |
 
-Co z tabulek plyne:
+What follows from the tables:
 
-- **Jedno natočení pro ruku (a) nad rozdanými koly nestojí v žádné podobě** v ruce 2 a v podobě „konec“ leží pod nimi. Podíl držících švů (0,29 až 0,39) dá každé kolo, které si natočení hledá. Výjimka je ruka 3 v podobě „střed“: bere si natočení 48 (pod `qokar` tam leží jiná položka na `-y`) a stojí 0,357, nad 16 / 18 / 20 / 20 z 20 losů; `bound` je při tom −0,025.
-- **Rozhodující míra je `bound`** (natočení se hledá jen na `-y` → `q-`, hlásí se ostatní konce). V podobě „konec“ záporná nebo u nuly (nejvýš ruka 3 po odstavcích +0,011, nad 14 až 19 z 20). V podobě „začátek“ kladná v ruce 3 po ruce i po odstavcích (nad 16 až 20 z 20 losů každé nuly kol) a v ruce 2 po odstavcích (nad 17 až 20); po ruce v ruce 2 ne (nad 8 až 16).
-- **Totéž na jiných textech, podoba „začátek“, `bound` po odstavcích:** f57r + f88v + f66r +0,038 (nad 19, 19, 18, 20 z 20); celá ruka 2 +0,021 (18, 18, 18, 20); celá ruka 3 +0,043 (19, 20, 19, 20); celá ruka 1 −0,008 (10, 11, 8, 16). V ruce 1 dvojice `-y` → `q-` skoro není (321 z 5 126 švů) a vazba tam není.
-- **Podoba „střed“:** ruka 2 pod nulami (`bound` po ruce −0,057, nad 1 až 2 z 20), ruka 3 nic.
-- **Nula `table`** („sedí nějaká tabulka vždycky?“): ne. Nakreslené přiřazení konců položkám stojí nad rozdaným ve (a) a (b) ve 44 až 50 z 50 losů ve všech podobách; to ale dělá hlavně `-edy` → `oteeody` → `qokar`. V `bound` stojí nad ní v ruce 2 jen podoba „začátek“ po odstavcích (49 z 50; po ruce 30, střed a konec 2 až 12); v ruce 3 začátek po ruce i po odstavcích (46 a 50) a po odstavcích i střed a konec (46 a 48), po ruce ne (11 a 27).
-- **(d) šev:** držící švy nesou 0,30 až 0,39 kladného přebytku tabulky konec → začátek a je jich 0,24 až 0,33 všech sousedů; rozdíl +0,04 až +0,08 mají i rozdaná kola (nakreslené nad nimi nejvýš +0,027). Šev knihy tahle mechanika nevysvětluje víc než kolo s rozdanými položkami; i tady je podoba „začátek“ nejvýš (nad 13 až 18 z 20).
+- **One turn per hand (a) does not stand above the dealt wheels in any form** in hand 2, and in the form "end" it lies below them. The share of holding seams (0.29 to 0.39) is produced by every wheel that searches for its turn. The exception is hand 3 in the form "middle": it takes turn 48 (another item on `-y` lies under `qokar` there) and stands at 0.357, above 16 / 18 / 20 / 20 of 20 draws; `bound` there is −0.025.
+- **The decisive measure is `bound`** (the turn is searched only on `-y` → `q-`, the other endings are reported). In the form "end" it is negative or near the null (at most hand 3 per paragraph +0.011, above 14 to 19 of 20). In the form "start" it is positive in hand 3 both per hand and per paragraph (above 16 to 20 of 20 draws of each wheel null) and in hand 2 per paragraph (above 17 to 20); per hand in hand 2 it is not (above 8 to 16).
+- **The same on other texts, form "start", `bound` per paragraph:** f57r + f88v + f66r +0.038 (above 19, 19, 18, 20 of 20); whole hand 2 +0.021 (18, 18, 18, 20); whole hand 3 +0.043 (19, 20, 19, 20); whole hand 1 −0.008 (10, 11, 8, 16). In hand 1 the pair `-y` → `q-` is almost absent (321 of 5,126 seams) and there is no link.
+- **Form "middle":** hand 2 below the nulls (`bound` per hand −0.057, above 1 to 2 of 20), hand 3 nothing.
+- **Null `table`** ("does some table always fit?"): no. The drawn assignment of endings to items stands above the dealt one in (a) and (b) in 44 to 50 of 50 draws in all forms; mainly `-edy` → `oteeody` → `qokar` does that, though. In `bound` it stands above it in hand 2 only in the form "start" per paragraph (49 of 50; per hand 30, middle and end 2 to 12); in hand 3 the start per hand and per paragraph (46 and 50) and per paragraph also the middle and end (46 and 48), not per hand (11 and 27).
+- **(d) seam:** the holding seams carry 0.30 to 0.39 of the positive excess of the table ending → start and make up 0.24 to 0.33 of all neighbours; the dealt wheels also have a difference of +0.04 to +0.08 (the drawn one is above them by at most +0.027). This mechanism does not explain the seam of the book any better than a wheel with dealt items; here too the form "start" is highest (above 13 to 18 of 20).
 
-### Která slova rozdíl nesou
+### Which words carry the difference
 
-`carriers_run.txt`, odložené strany, každé kolo při svém natočení; počet držících švů na nakresleném kole / průměr nuly `inner slip`.
+`carriers_run.txt`, held-out pages, each wheel at its own turn; number of holding seams on the drawn wheel / mean of the null `inner slip`.
 
-| ruka, podoba | víc na nakresleném kole | míň na nakresleném kole |
+| hand, form | more on the drawn wheel | less on the drawn wheel |
 |---|---|---|
-| 2, začátek (65) | `-in` → `she-` 26 / 7,8; `-l` → `she-` 20 / 8,0; `-aiin` → `she-` 14 / 4,2; `-y` → `l-` 12 / 3,6; `-or` → `o-` 11 / 3,9 | `-ey` → `o-` 0 / 14,9; `-ol` → `o-` 0 / 14,4; `-edy` → `o-` 0 / 13,5; `-ol` → `she-` 0 / 6,5 |
-| 3, začátek (66) | `-o` → `l-` 21 / 4,2; `-ar` → `a-` 25 / 13,8; `-in` → `she-` 12 / 3,6; `-daiin` → `she-` 10 / 3,0; `-aiin` → `oka-` 9 / 2,2 | `-ar` → `o-` 0 / 14,0; `-ey` → `o-` 0 / 12,6; `-ey` → `qok-` 0 / 6,8; `-aiin` → `ot-` 0 / 6,3 |
-| 2, konec (60) | `-or` → `o-` 11 / 3,9; `-ey` → `she-` 6 / 0,3 | `-ey` → `o-` 0 / 11,5; `-edy` → `o-` 0 / 10,8; `-ol` → `o-` 0 / 9,6; `-l` → `she-` 0 / 6,0 |
-| 3, konec (62) | `-or` → `a-` 19 / 1,9; `-ey` → `she-` 13 / 0,0; `-o` → `l-` 21 / 8,4 | `-aiin` → `o-` 0 / 23,0; `-in` → `o-` 0 / 22,0; `-ey` → `o-` 0 / 10,8 |
+| 2, start (65) | `-in` → `she-` 26 / 7.8; `-l` → `she-` 20 / 8.0; `-aiin` → `she-` 14 / 4.2; `-y` → `l-` 12 / 3.6; `-or` → `o-` 11 / 3.9 | `-ey` → `o-` 0 / 14.9; `-ol` → `o-` 0 / 14.4; `-edy` → `o-` 0 / 13.5; `-ol` → `she-` 0 / 6.5 |
+| 3, start (66) | `-o` → `l-` 21 / 4.2; `-ar` → `a-` 25 / 13.8; `-in` → `she-` 12 / 3.6; `-daiin` → `she-` 10 / 3.0; `-aiin` → `oka-` 9 / 2.2 | `-ar` → `o-` 0 / 14.0; `-ey` → `o-` 0 / 12.6; `-ey` → `qok-` 0 / 6.8; `-aiin` → `ot-` 0 / 6.3 |
+| 2, end (60) | `-or` → `o-` 11 / 3.9; `-ey` → `she-` 6 / 0.3 | `-ey` → `o-` 0 / 11.5; `-edy` → `o-` 0 / 10.8; `-ol` → `o-` 0 / 9.6; `-l` → `she-` 0 / 6.0 |
+| 3, end (62) | `-or` → `a-` 19 / 1.9; `-ey` → `she-` 13 / 0.0; `-o` → `l-` 21 / 8.4 | `-aiin` → `o-` 0 / 23.0; `-in` → `o-` 0 / 22.0; `-ey` → `o-` 0 / 10.8 |
 
-Zisk podoby „začátek“ je `-n` a `-l` → `she-`: při natočení 65 leží začátek prvního `daiin` prstence 3 a `l` prstence 4 pod `sher`, zároveň začátek `oteeody` a druhého `daiin` pod `qokar`. Co nakreslené kolo v žádné podobě nedrží, je `o-` po `-ey`, `-ol`, `-edy`: holé `o` a kmen `ok` / `ot` po těch koncích na nakresleném kole při natočení ruky nad jejich položkami neleží, na rozdaných kolech někdy ano. Celkový počet držících švů je proto stejný (ruka 2: 551 proti 546,0 z 1 426).
+The gain of the form "start" is `-n` and `-l` → `she-`: at turn 65 the start of the first `daiin` of ring 3 and of `l` of ring 4 lie under `sher`, and the start of `oteeody` and of the second `daiin` under `qokar`. What the drawn wheel holds in no form is `o-` after `-ey`, `-ol`, `-edy`: bare `o` and the stem `ok` / `ot` after those endings do not lie above their items on the drawn wheel at the turn of the hand, while on dealt wheels they sometimes do. The total number of holding seams is therefore the same (hand 2: 551 against 546.0 of 1,426).
 
-## 4. Čtyři dvojice z I441
+## 4. Four pairs from I441
 
-`pairs_run.txt`. Nakreslené kolo, natočení 63 až 65:
+`pairs_run.txt`. Drawn wheel, turns 63 to 65:
 
-| dvojice (I441) | 63 | 64 | 65 | proč |
+| pair (I441) | 63 | 64 | 65 | why |
 |---|---|---|---|---|
-| `-y` → `q-` | střed | začátek | začátek, konec (přes `sheky`) | `qokar` nad `oteeody`; při 65 leží `qokar` i nad koncem `sheky` |
-| `-y` → jádro na `k` (1,44×) | ano | ano | ano | `qokar`, `okeey`, `okal` nad `oteeody` a `sheky`; „ano“ ale platí při 65 až 66 z 68 natočení, položek na `-y` je devět: předpověď bez obsahu |
-| `-ain` → jádro na `ch` (2,07×) | ne | ne | ne | prstenec 1 nemá položku, která začíná na `ch` (jediné `ch` má uvnitř `pchchy` a `soefchees`). Nad `daiin` / `aiin` leží při 65: první `daiin` `k sher`, druhé `daiin` `qokar`, `aiin` r3 `okal`, `aiin` r4 `saly`, `chedaiin` `ddal` (začátky); při 63: `dydas`, `okeey daram`, `qokar`, `v saiin`, `sar` |
-| `-al` → jádro na `d` (2,63×) | ano (`dshdy`, `dkals`) | ano (`dal`, `dshdy`, `dkals`) | ano (`d`, `dkals`, `daram`) | nad `deeodal` leží `dshdy` / `dkals`, nad `otal` `d`; „ano“ platí při 49 až 53 z 68 natočení |
+| `-y` → `q-` | middle | start | start, end (via `sheky`) | `qokar` above `oteeody`; at 65 `qokar` also lies above the end of `sheky` |
+| `-y` → core on `k` (1.44×) | yes | yes | yes | `qokar`, `okeey`, `okal` above `oteeody` and `sheky`; but "yes" holds at 65 to 66 of 68 turns, and there are nine items on `-y`: a prediction without content |
+| `-ain` → core on `ch` (2.07×) | no | no | no | ring 1 has no item that starts on `ch` (the only `ch` it has is inside `pchchy` and `soefchees`). Above `daiin` / `aiin` at 65 lie: first `daiin` `k sher`, second `daiin` `qokar`, `aiin` r3 `okal`, `aiin` r4 `saly`, `chedaiin` `ddal` (starts); at 63: `dydas`, `okeey daram`, `qokar`, `v saiin`, `sar` |
+| `-al` → core on `d` (2.63×) | yes (`dshdy`, `dkals`) | yes (`dal`, `dshdy`, `dkals`) | yes (`d`, `dkals`, `daram`) | above `deeodal` lie `dshdy` / `dkals`, above `otal` `d`; "yes" holds at 49 to 53 of 68 turns |
 
-Jediná ze čtyř dvojic, která natočení váže, je `-y` → `q-` (24 až 26 z 68 natočení, protože pod `qokar` se dostane kterákoli z devíti položek na `-y`). `-ain` → `ch-` kolo předpovědět nemůže v žádném natočení; místo `ch-` klade nad `daiin` při 65 `sher`, a po `-in` / `-aiin` `she-` v textu chodí (nosič rozdílu výš).
+The only one of the four pairs that binds the turn is `-y` → `q-` (24 to 26 of 68 turns, because any of the nine items on `-y` can get under `qokar`). `-ain` → `ch-` cannot be predicted by the wheel at any turn; instead of `ch-` it puts `sher` above `daiin` at 65, and `she-` does occur in the text after `-in` / `-aiin` (the carrier of the difference above).
 
-## 5. Ukázka slovo po slovu
+## 5. Word-by-word demonstration
 
-`show_run.txt` (syrový text; `f66r.50–56`, `f57r.3–6`, `f88v.15–16`, tři podoby). Podoba „začátek“, natočení 65:
+`show_run.txt` (raw text; `f66r.50–56`, `f57r.3–6`, `f88v.15–16`, three forms). Form "start", turn 65:
 
 ```
 f66r.54 | form start | paragraph: best turn 65 keeps 15 of 34
@@ -160,93 +160,93 @@ f88v.15 | form start | paragraph: best turn 65 keeps 12 of 27
     yfolaiin  -aiin  > oraiin    o-     | KEPT | end of aiin chedaiin daiin | above: saly ddal qokar okal k sher
 ```
 
-Odstavec f66r s řádky 50 až 56 si v podobě „začátek“ bere natočení 65 a drží 15 z 34 švů, f88v.15–16 také 65 (12 z 27). f57r.3–5 si bere natočení 9 (7 z 18); při 65 drží také 7, jiných. Z 8 švů řádku `f57r.4` jich 4 nejdou počítat, protože další slovo začíná na `ch`.
+The paragraph of f66r with lines 50 to 56 takes turn 65 in the form "start" and holds 15 of 34 seams; f88v.15–16 also takes 65 (12 of 27). f57r.3–5 takes turn 9 (7 of 18); at 65 it also holds 7, different ones. Of the 8 seams of line `f57r.4`, 4 cannot be counted because the next word starts on `ch`.
 
-## Předpověď vnější čtenářky, reprodukce
+## The outer reader's prediction, reproduction
 
-`reader_run.txt`. Její sonda v repu není; předpověď: po vyloučení `-y` → `q-` leží zisk zbylých konců uprostřed nebo pod nulami (ruka 2 při 61 až 65 nad 26 a 30 z 50 losů, přes všechna natočení nad 4 a 5; ruka 3 nad 13 a 12, přes všechna nad 3 a 0).
+`reader_run.txt`. Her probe is not in the repo; the prediction: after excluding `-y` → `q-` the gain of the remaining endings lies in the middle of or below the nulls (hand 2 at 61 to 65 above 26 and 30 of 50 draws, over all turns above 4 and 5; hand 3 above 13 and 12, over all above 3 and 0).
 
-- **Počty sedí přesně:** 3 928 a 3 775 přechodů v očištěném textu; ruka 2 po `-n` `ch-` 164 a `sh-` 132, po `-l` `ch-` 284 a `sh-` 214 (ruka 3: 225, 93, 218, 81). Její důvod (prstenec 1 nemá položku na `ch-`) platí.
-- **Směr sedí pro bod na konci a ve středu položky, pro bod na začátku ne.** Podíl držících švů bez `-y` → `q-`, nakreslené kolo proti 50 losům (`slip` / `inner slip`), natočení, která kladou `oteeody` pod `qokar` na kole samém:
+- **The counts match exactly:** 3,928 and 3,775 transitions in the cleaned text; hand 2 after `-n` `ch-` 164 and `sh-` 132, after `-l` `ch-` 284 and `sh-` 214 (hand 3: 225, 93, 218, 81). Her reason (ring 1 has no item on `ch-`) holds.
+- **The direction matches for the point at the end and in the middle of the item, not for the point at the start.** Share of holding seams without `-y` → `q-`, drawn wheel against 50 draws (`slip` / `inner slip`), the turns that put `oteeody` under `qokar` on the wheel itself:
 
-| ruka | bod | natočení | nakreslené | nad `slip` | nad `inner slip` |
+| hand | point | turn | drawn | above `slip` | above `inner slip` |
 |---|---|---|---|---|---|
-| 2 | konec | 60 až 62 | 0,217 | 9 z 50 | 13 z 50 |
-| 2 | střed | 62, 63 | 0,209 | 3 | 2 |
-| 2 | začátek | 64 až 66 | 0,280 | 43 | 45 |
-| 3 | konec | 60 až 62 | 0,236 | 26 | 32 |
-| 3 | střed | 62, 63 | 0,217 | 11 | 12 |
-| 3 | začátek | 64 až 66 | 0,293 | 50 | 49 |
+| 2 | end | 60 to 62 | 0.217 | 9 of 50 | 13 of 50 |
+| 2 | middle | 62, 63 | 0.209 | 3 | 2 |
+| 2 | start | 64 to 66 | 0.280 | 43 | 45 |
+| 3 | end | 60 to 62 | 0.236 | 26 | 32 |
+| 3 | middle | 62, 63 | 0.217 | 11 | 12 |
+| 3 | start | 64 to 66 | 0.293 | 50 | 49 |
 
-- **Kde se měřidla liší.** (1) Její okno 61 až 65 míchá tři podoby: při 61 a 62 leží pod `qokar` konec `oteeody`, při 62 a 63 střed, při 64 a 65 začátek. Moje pevné okno 61 až 65 dá v ruce 2 nad 34 až 46 z 50 a v ruce 3 nad 38 až 42 z 50, tedy výš než její 26 / 30 a 13 / 12. (2) Přes všechna natočení mi nakreslené kolo vychází uprostřed nul (ruka 2 nad 16 až 39 z 50, ruka 3 nad 10 až 48 podle podoby), jí u dna (0 až 5 z 50). Rozdíl nejspíš dělá jmenovatel: u mě šev s dalším slovem na `ch-` vypadne (začátek na prstenci 1 nemá, 19 až 23 % sousedů), u ní se podle jejího důvodu počítá jako nesplněný; a moje přiřazení konce bere všechny položky s tím koncem a toleranci ± půl místa. Její sondu nemám, takže to druhé je odhad, ne zjištění.
+- **Where the instruments differ.** (1) Her window 61 to 65 mixes three forms: at 61 and 62 the end of `oteeody` lies under `qokar`, at 62 and 63 the middle, at 64 and 65 the start. My fixed window 61 to 65 gives above 34 to 46 of 50 in hand 2 and above 38 to 42 of 50 in hand 3, that is higher than her 26 / 30 and 13 / 12. (2) Over all turns the drawn wheel comes out in the middle of the nulls for me (hand 2 above 16 to 39 of 50, hand 3 above 10 to 48 depending on the form), at the bottom for her (0 to 5 of 50). The difference is probably made by the denominator: for me a seam with the next word on `ch-` drops out (ring 1 has no start for it, 19 to 23 % of neighbours), for her, going by her reason, it counts as unfulfilled; and my assignment of endings takes all items with that ending and a tolerance of ± half a place. I do not have her probe, so the latter is a guess, not a finding.
 
-## 6. Kde se to láme
+## 6. Where it breaks
 
-- **Ukazatel na konci položky ne.** Kdo dopsal `…y` z `oteeody` a stojí na jeho konci, má při natočení 65 nad sebou mezeru mezi `d` a `o`, ne `qokar`; aby nad koncem leželo `qokar`, musí být natočení 60 až 62, a při něm ostatní konce drží hůř než na rozdaných kolech.
-- **Jedno natočení pro ruku nic nepřidá.** Podíl držících švů při nejlepším natočení má každé kolo stejný (kromě ruky 3 v podobě „střed“ při natočení 48); vazba je vidět jen jako přebytek ostatních konců při natočení nalezeném na `-y` → `q-`, a jen s bodem na začátku položky.
-- **Pětina švů je mimo:** slova na `ch-` (a `e-`, `t-`) na prstenci 1 nezačínají. Po `-n` a `-l` je `ch-` častější než `sh-` (ruka 2: 448 proti 346) a kolo tam klade `sher`.
-- **`o-` po `-ey`, `-ol`, `-edy`:** nejčastější začátek slova (`o`, `ok`, `ot`) po nejčastějších koncích nakreslené kolo při natočení 60 až 66 nedrží vůbec (0 proti 10 až 15 na rozdaných kolech). Při natočení, kde `oteeody` začíná pod `qokar`, leží `okal okal` až nad jeho středem.
-- **Dvojznačné konce:** `-y` má devět položek, `-l` jedenáct, `-in` pět; „drží“ znamená „některá z nich“, a tři ze čtyř dvojic I441 proto platí skoro při každém natočení.
-- **Ruka 1:** nic (`bound` −0,008).
+- **Pointer at the end of the item: no.** Whoever has written the `…y` of `oteeody` and stands at its end has, at turn 65, the gap between `d` and `o` above, not `qokar`; for `qokar` to lie above the end the turn must be 60 to 62, and there the other endings hold worse than on dealt wheels.
+- **One turn per hand adds nothing.** The share of holding seams at the best turn is the same for every wheel (except hand 3 in the form "middle" at turn 48); the link shows only as an excess of the other endings at the turn found on `-y` → `q-`, and only with the point at the start of the item.
+- **A fifth of the seams is outside:** words on `ch-` (and `e-`, `t-`) do not begin on ring 1. After `-n` and `-l`, `ch-` is more common than `sh-` (hand 2: 448 against 346), and the wheel puts `sher` there.
+- **`o-` after `-ey`, `-ol`, `-edy`:** the most common word start (`o`, `ok`, `ot`) after the most common endings is not held at all by the drawn wheel at turns 60 to 66 (0 against 10 to 15 on dealt wheels). At the turn where `oteeody` begins under `qokar`, `okal okal` lies up to above its middle.
+- **Ambiguous endings:** `-y` has nine items, `-l` eleven, `-in` five; "holds" means "some of them", and three of the four pairs from I441 therefore hold at almost every turn.
+- **Hand 1:** nothing (`bound` −0.008).
 
-> ?? Zisk nese `sher` nad `daiin` a nad `l`: po `-n` a `-l` chodí `she-`. Po týchž koncích chodí ještě častěji `che-`, a prstenec 1 položku na `ch` nemá. Čtu to tak, že `ch-` a `sh-` po `-n` / `-l` je JEDEN kmen kola (`sher`, `sh`, `shkeal`), psaný s kličkou nebo bez ní, a klička je druhá volba, kterou natočení neurčuje. Předpověď, kterou jde změřit týmž kódem: když se začátek na `ch` přiřadí položkám na `sh` (`che-` = `sher`, `ch-` = `sh`), musí `bound` v podobě „začátek“ při natočení 64 až 66 vzrůst nad rozdaná kola víc než dnes (dnes +0,03 až +0,05), a to v ruce 2 i po ruce, kde dnes nestojí; na rozdaných kolech vzrůst nesmí. Když nevzroste, je `sher` nad `daiin` náhoda jedné ze tří podob. Hypotéza stavitelky, neměřeno. 12. 12. 2026: měří ji dodatek (1) níž a vyšla ve směru: v podobě „začátek“ `bound` po sloučení vzroste v ruce 2 po odstavcích z +0,031 na +0,053 (nad 18 až 20 z 20 losů nul kol) a po ruce z +0,006 na +0,025 (jen nad 14 až 16 z 20), v ruce 3 z +0,048 na +0,058 a z +0,045 na +0,079 (nad 19 až 20), vzrůst je nad vzrůstem 14 až 20 z 20 losů; ruku 2 po ruce to nad nuly nezvedlo.
+> ?? The gain is carried by `sher` above `daiin` and above `l`: after `-n` and `-l` comes `she-`. After the same endings comes `che-` even more often, and ring 1 has no item on `ch`. I read it as `ch-` and `sh-` after `-n` / `-l` being ONE stem of the wheel (`sher`, `sh`, `shkeal`), written with or without the loop, and the loop being a second choice that the turn does not determine. A prediction measurable with the same code: when a start on `ch` is assigned to the items on `sh` (`che-` = `sher`, `ch-` = `sh`), `bound` in the form "start" at turns 64 to 66 must rise above the dealt wheels more than today (today +0.03 to +0.05), and in hand 2 per hand too, where it does not stand today; on the dealt wheels it must not rise. If it does not rise, `sher` above `daiin` is a coincidence of one of the three forms. The builder's hypothesis, not measured. 12 Dec 2026: the addendum (1) below measures it and it came out in the predicted direction: in the form "start" `bound` after the merge rises in hand 2 per paragraph from +0.031 to +0.053 (above 18 to 20 of 20 draws of the wheel nulls) and per hand from +0.006 to +0.025 (only above 14 to 16 of 20), in hand 3 from +0.048 to +0.058 and from +0.045 to +0.079 (above 19 to 20), the rise is above the rise of 14 to 20 of 20 draws; hand 2 per hand it did not lift above the nulls.
 
-**Stojí to za čtečku?** Ne: vazba dvou párů při jednom natočení je vidět jen v jedné ze tří podob bodu, o 3 až 6 švech ze sta a mimo pětinu textu, takže čtečka na ní stát nemůže; třetí čisté „ne“ pro „co leží nad čím“ to ale není, protože právě ta jedna podoba stojí nad nulami kol ve dvou rukou a v návodu a dá se jedním měřením (`ch-` jako `sh-`) potvrdit nebo shodit.
+**Is it worth a reader?** No: the link of two pairs at one turn is visible only in one of three forms of the point, at 3 to 6 seams per hundred and outside a fifth of the text, so a reader cannot stand on it; but it is not a third clean "no" for "what lies above what", because exactly that one form stands above the wheel nulls in two hands and in the recipe, and it can be confirmed or knocked down by one measurement (`ch-` as `sh-`).
 
-## Dodatek 12. 12. 2026: hypotéza z lomu, cena výběru, kde přebytek leží
+## Addendum 12 Dec 2026: the hypothesis from the break, the cost of the choice, where the excess lies
 
-`more_run.txt` (`above_more.py`), očištěný text, míra `bound`, tytéž nuly. Doplněno po prvním hlášení; předpověď k (1) stojí v bloku `> ??` výš a byla zapsaná před během.
+`more_run.txt` (`above_more.py`), cleaned text, measure `bound`, the same nulls. Added after the first report; the prediction for (1) stands in the `> ??` block above and was written before the run.
 
-**(1) `ch-` jako kmen na `sh`** (slovo na `ch-` dostane začátek téhož slova se `sh`: `che-` = `sher`, `cho-` = `sh`, `sher`, `shkeal`; švů s koncem i začátkem je pak 97 % sousedů místo 77 až 81 %). Předpověď vyšla ve směru: v podobě „začátek“ `bound` na nakresleném kole vzroste a na rozdaných kolech vzroste míň; v podobách „střed“ a „konec“ klesne.
+**(1) `ch-` as a stem on `sh`** (a word on `ch-` gets the start of the same word with `sh`: `che-` = `sher`, `cho-` = `sh`, `sher`, `shkeal`; seams with both ending and start are then 97 % of neighbours instead of 77 to 81 %). The prediction came out in the direction: in the form "start" `bound` rises on the drawn wheel and rises less on dealt wheels; in the forms "middle" and "end" it falls.
 
-| text | míra | bez sloučení | se sloučením | nad nulami kol po sloučení (`matched` / `slip` / `inner matched` / `inner slip`) | vzrůst, a nad vzrůstem kolika losů |
+| text | measure | without merge | with merge | above the wheel nulls after the merge (`matched` / `slip` / `inner matched` / `inner slip`) | rise, and above the rise of how many draws |
 |---|---|---|---|---|---|
-| ruka 2 | po ruce | +0,006 | +0,025 | +0,025 (16) / +0,032 (15) / +0,016 (14) / +0,026 (15) | +0,019 (14 / 17 / 20 / 17) |
-| ruka 2 | po odstavcích | +0,031 | +0,053 | +0,053 (18) / +0,056 (19) / +0,037 (19) / +0,055 (20) | +0,021 (16 / 17 / 19 / 18) |
-| ruka 3 | po ruce | +0,045 | +0,079 | +0,070 (19) / +0,076 (20) / +0,063 (20) / +0,085 (20) | +0,035 (18 / 19 / 19 / 19) |
-| ruka 3 | po odstavcích | +0,048 | +0,058 | +0,058 (19) / +0,061 (20) / +0,045 (20) / +0,061 (20) | +0,011 (15 / 17 / 15 / 17) |
-| f57r + f88v + f66r | po odstavcích | +0,038 | +0,046 | +0,049 (19) / +0,055 (19) / +0,035 (20) / +0,051 (20) | +0,008 (14 / 18 / 18 / 17) |
-| celá ruka 2 | po odstavcích | +0,021 | +0,037 | +0,041 (18) / +0,045 (19) / +0,029 (19) / +0,045 (20) | +0,016 (14 / 17 / 20 / 17) |
-| celá ruka 3 | po ruce | +0,045 | +0,069 | +0,064 (19) / +0,069 (20) / +0,054 (19) / +0,078 (20) | +0,024 (14 / 16 / 18 / 19) |
-| celá ruka 1 | po odstavcích | −0,008 | −0,007 | −0,001 (12) / 0,000 (9) / −0,006 (7) / −0,001 (10) | +0,002 (10 / 10 / 6 / 7) |
+| hand 2 | per hand | +0.006 | +0.025 | +0.025 (16) / +0.032 (15) / +0.016 (14) / +0.026 (15) | +0.019 (14 / 17 / 20 / 17) |
+| hand 2 | per paragraph | +0.031 | +0.053 | +0.053 (18) / +0.056 (19) / +0.037 (19) / +0.055 (20) | +0.021 (16 / 17 / 19 / 18) |
+| hand 3 | per hand | +0.045 | +0.079 | +0.070 (19) / +0.076 (20) / +0.063 (20) / +0.085 (20) | +0.035 (18 / 19 / 19 / 19) |
+| hand 3 | per paragraph | +0.048 | +0.058 | +0.058 (19) / +0.061 (20) / +0.045 (20) / +0.061 (20) | +0.011 (15 / 17 / 15 / 17) |
+| f57r + f88v + f66r | per paragraph | +0.038 | +0.046 | +0.049 (19) / +0.055 (19) / +0.035 (20) / +0.051 (20) | +0.008 (14 / 18 / 18 / 17) |
+| whole hand 2 | per paragraph | +0.021 | +0.037 | +0.041 (18) / +0.045 (19) / +0.029 (19) / +0.045 (20) | +0.016 (14 / 17 / 20 / 17) |
+| whole hand 3 | per hand | +0.045 | +0.069 | +0.064 (19) / +0.069 (20) / +0.054 (19) / +0.078 (20) | +0.024 (14 / 16 / 18 / 19) |
+| whole hand 1 | per paragraph | −0.008 | −0.007 | −0.001 (12) / 0.000 (9) / −0.006 (7) / −0.001 (10) | +0.002 (10 / 10 / 6 / 7) |
 
-Podoby „střed“ a „konec“ sloučením klesnou v rukou 2 a 3, na 12 stranách i v celých rukou (ruka 2 po ruce: střed −0,057 → −0,071, konec −0,052 → −0,060; ruka 3: −0,025 → −0,041, −0,007 → −0,015); na úseku f57r + f88v + f66r střed po ruce vzroste (−0,027 → −0,016) a zůstane záporný. Slabé místo zůstává: v ruce 2 po ruce stojí nakreslené kolo i po sloučení jen nad 14 až 16 z 20 losů. Hypotéza tedy nepadla, ale ruku 2 po ruce nezvedla tam, kde jsem čekala.
+The forms "middle" and "end" fall after the merge in hands 2 and 3, on the 12 pages and in whole hands (hand 2 per hand: middle −0.057 → −0.071, end −0.052 → −0.060; hand 3: −0.025 → −0.041, −0.007 → −0.015); on the span f57r + f88v + f66r the middle per hand rises (−0.027 → −0.016) and stays negative. The weak spot remains: in hand 2 per hand the drawn wheel stands, even after the merge, only above 14 to 16 of 20 draws. The hypothesis therefore did not fall, but it did not lift hand 2 per hand where I expected.
 
-**(2) Cena výběru jedné podoby ze tří.** 50 losů každé nuly kol; každý los vzatý jako „nakreslené kolo“ proti zbylým 49, jeho nejlepší podoba ze tří, a totéž nakreslené kolo. „V obou rukou“ = táž podoba musí stát v ruce 2 i 3 a bere se nižší z obou podílů.
+**(2) The cost of choosing one form of three.** 50 draws of each wheel null; each draw taken as the "drawn wheel" against the remaining 49, its best form of the three, and the same for the drawn wheel. "In both hands" = the same form must stand in hand 2 and hand 3, and the lower of the two shares is taken.
 
-| míra | nula | podíl losů, nad kterými nakreslené kolo stojí (nejlepší podoba = začátek) | rozdaných kol, která stojí aspoň tak vysoko |
+| measure | null | share of draws above which the drawn wheel stands (best form = start) | dealt wheels that stand at least as high |
 |---|---|---|---|
-| po odstavcích, v obou rukou | `matched` / `slip` / `inner matched` / `inner slip` | 0,94 / 0,96 / 0,86 / 0,98 | 2 / 1 / 8 / 1 z 50 |
-| po odstavcích, jen ruka 2 | | 0,94 / 0,96 / 0,86 / 0,98 | 7 / 4 / 14 / 1 z 50 |
-| po odstavcích, jen ruka 3 | | 0,98 / 1,00 / 0,98 / 0,98 | 2 / 3 / 3 / 2 z 50 |
-| po ruce, v obou rukou | | 0,84 / 0,74 / 0,52 / 0,68 | 5 / 16 / 32 / 23 z 50 |
-| po ruce, jen ruka 3 | | 0,90 / 0,98 / 0,92 / 0,96 | 9 / 3 / 9 / 5 z 50 |
+| per paragraph, in both hands | `matched` / `slip` / `inner matched` / `inner slip` | 0.94 / 0.96 / 0.86 / 0.98 | 2 / 1 / 8 / 1 of 50 |
+| per paragraph, hand 2 only | | 0.94 / 0.96 / 0.86 / 0.98 | 7 / 4 / 14 / 1 of 50 |
+| per paragraph, hand 3 only | | 0.98 / 1.00 / 0.98 / 0.98 | 2 / 3 / 3 / 2 of 50 |
+| per hand, in both hands | | 0.84 / 0.74 / 0.52 / 0.68 | 5 / 16 / 32 / 23 of 50 |
+| per hand, hand 3 only | | 0.90 / 0.98 / 0.92 / 0.96 | 9 / 3 / 9 / 5 of 50 |
 
-Po zaplacení výběru zbývá: po odstavcích v obou rukou naráz je nakreslené kolo výš než 42 až 49 z 50 rozdaných kol, která si také směla vybrat nejlepší ze tří podob (2 až 16 %; nejslabší proti `inner matched`, 8 z 50). Po ruce v obou rukou nezbývá nic (5 až 32 z 50). Nad všemi losy naráz s nejlepší podobou stojí v jedné ruce 1 až 3 rozdaná kola z 50, v obou rukou 0 až 2.
+After paying for the choice what remains: per paragraph in both hands at once the drawn wheel is higher than 42 to 49 of 50 dealt wheels that were also allowed to choose the best of three forms (2 to 16 %; weakest against `inner matched`, 8 of 50). Per hand in both hands nothing remains (5 to 32 of 50). Above all draws at once with the best form, 1 to 3 dealt wheels of 50 stand in one hand, 0 to 2 in both hands.
 
-**(3a) Kde přebytek podoby „začátek“ leží.** Rozklad `bound` po odstavcích podle natočení, které si odstavec vzal na `-y` → `q-`:
+**(3a) Where the excess of the form "start" lies.** Decomposition of `bound` per paragraph by the turn the paragraph took on `-y` → `q-`:
 
-| text | celkem | při 64 až 66 | jinde | odstavců při 64 až 66 |
+| text | total | at 64 to 66 | elsewhere | paragraphs at 64 to 66 |
 |---|---|---|---|---|
-| ruka 2 | +0,0313 | +0,0187 | +0,0125 | 42,1 z 55 |
-| ruka 3 | +0,0479 | +0,0328 | +0,0151 | 78,4 z 129 |
-| celá ruka 2 | +0,0213 | +0,0151 | +0,0062 | 116,3 z 145 |
-| celá ruka 3 | +0,0428 | +0,0328 | +0,0100 | 148,7 z 239 |
+| hand 2 | +0.0313 | +0.0187 | +0.0125 | 42.1 of 55 |
+| hand 3 | +0.0479 | +0.0328 | +0.0151 | 78.4 of 129 |
+| whole hand 2 | +0.0213 | +0.0151 | +0.0062 | 116.3 of 145 |
+| whole hand 3 | +0.0428 | +0.0328 | +0.0100 | 148.7 of 239 |
 
-Šedesát až osmdesát procent přebytku leží při 65 a 66 (64 nese v ruce 2 −0,007 a v ruce 3 +0,003); zbytek při 47 až 49, kde pod `qokar` leží jiná položka na `-y`. Přes celý text bez hledání po odstavcích je natočení 65 mezi 68 natočeními podle podílu držících ostatních švů 7. v ruce 2 a 2. v ruce 3 (66: 12. a 4.; 64: 52. a 25.). V ruce 2 je nad ním 60, 67, 48, 7, 25 a 61, v ruce 3 jen 25.
+Sixty to eighty percent of the excess lies at 65 and 66 (64 carries −0.007 in hand 2 and +0.003 in hand 3); the rest at 47 to 49, where another item on `-y` lies under `qokar`. Over the whole text without searching per paragraph, turn 65 is, among the 68 turns by the share of holding other seams, 7th in hand 2 and 2nd in hand 3 (66: 12th and 4th; 64: 52nd and 25th). In hand 2 turns 60, 67, 48, 7, 25 and 61 are above it, in hand 3 only turn 25.
 
-**(3b) Bez `she-` po `-in` / `-aiin`** (švy s koncem na `n` před začátkem na `sh` vyňaté z míry; a přísněji všechny švy před začátkem na `sh`). Podoba „začátek“, `bound` po odstavcích, v závorce nad kolika z 20 losů (`matched` / `slip` / `inner matched` / `inner slip`):
+**(3b) Without `she-` after `-in` / `-aiin`** (seams with an ending on `n` before a start on `sh` taken out of the measure; and, more strictly, all seams before a start on `sh`). Form "start", `bound` per paragraph, in brackets above how many of 20 draws (`matched` / `slip` / `inner matched` / `inner slip`):
 
-| text | všechny švy | bez `-n` → `sh-` | bez všech `sh-` |
+| text | all seams | without `-n` → `sh-` | without all `sh-` |
 |---|---|---|---|
-| ruka 2 | +0,031 (17 / 18 / 17 / 20) | +0,014 (17 / 19 / 16 / 16) | +0,001 (13 / 15 / 6 / 16) |
-| ruka 3 | +0,048 (19 / 20 / 20 / 20) | +0,044 (19 / 20 / 20 / 19) | +0,040 (18 / 20 / 20 / 19) |
-| f57r + f88v + f66r | +0,038 (19 / 19 / 18 / 20) | +0,017 (17 / 18 / 16 / 18) | +0,019 (19 / 19 / 17 / 20) |
-| celá ruka 2 | +0,021 (18 / 18 / 18 / 20) | +0,009 (15 / 18 / 16 / 18) | +0,003 (16 / 15 / 9 / 17) |
-| celá ruka 3 | +0,043 (19 / 20 / 19 / 20) | +0,039 (18 / 20 / 19 / 19) | +0,037 (18 / 20 / 19 / 19) |
+| hand 2 | +0.031 (17 / 18 / 17 / 20) | +0.014 (17 / 19 / 16 / 16) | +0.001 (13 / 15 / 6 / 16) |
+| hand 3 | +0.048 (19 / 20 / 20 / 20) | +0.044 (19 / 20 / 20 / 19) | +0.040 (18 / 20 / 20 / 19) |
+| f57r + f88v + f66r | +0.038 (19 / 19 / 18 / 20) | +0.017 (17 / 18 / 16 / 18) | +0.019 (19 / 19 / 17 / 20) |
+| whole hand 2 | +0.021 (18 / 18 / 18 / 20) | +0.009 (15 / 18 / 16 / 18) | +0.003 (16 / 15 / 9 / 17) |
+| whole hand 3 | +0.043 (19 / 20 / 19 / 20) | +0.039 (18 / 20 / 19 / 19) | +0.037 (18 / 20 / 19 / 19) |
 
-V ruce 2 je to jedna dvojice položek: `daiin` a `l` pod `sher`. Bez `-n` → `sh-` zbude necelá polovina přebytku (+0,014 z +0,031), bez všech `sh-` nic (+0,001, proti `inner matched` nad 6 z 20). V ruce 3 ne: bez `-n` → `sh-` zůstává +0,044 z +0,048 a bez všech `sh-` +0,040, stále nad 18 až 20 z 20 losů; po ruce +0,045 → +0,030 → +0,025 (nad 12 až 20). V ruce 3 přebytek nesou jiné dvojice položek při témž natočení (`-ar` → `a-`: `teodar` pod `pchchy a`; `-o` → `l-`; `-aiin` → `oka-`: `aiin` pod `okal`).
+In hand 2 it is one pair of items: `daiin` and `l` under `sher`. Without `-n` → `sh-` less than half of the excess remains (+0.014 of +0.031), without all `sh-` nothing (+0.001, above 6 of 20 against `inner matched`). In hand 3 not so: without `-n` → `sh-` +0.044 of +0.048 remains and without all `sh-` +0.040, still above 18 to 20 of 20 draws; per hand +0.045 → +0.030 → +0.025 (above 12 to 20). In hand 3 the excess is carried by other pairs of items at the same turn (`-ar` → `a-`: `teodar` under `pchchy a`; `-o` → `l-`; `-aiin` → `oka-`: `aiin` under `okal`).
 
-**Co z dodatku plyne.** Vazba při natočení 65 a 66 s ukazatelem na začátku položky po zaplacení výběru podoby stojí po odstavcích (2 až 16 % rozdaných kol dosáhne téhož) a po ruce ne. V ruce 2 je to jediná dvojice položek (`daiin` / `l` pod `sher`) vedle `oteeody` pod `qokar`, tedy dvě shody, ne tabulka. V ruce 3 přebytek drží i bez ní a nese ho víc položek; tam je to nejbližší věc „tabulce při jednom natočení“, kterou linie „co leží nad čím“ zatím dala, o velikosti 4 až 8 švů ze sta. Verdikt „slabé“ zůstává, čtečka dál ne.
+**What follows from the addendum.** The link at turns 65 and 66 with the pointer at the start of the item stands, after paying for the choice of the form, per paragraph (2 to 16 % of dealt wheels reach the same) and not per hand. In hand 2 it is a single pair of items (`daiin` / `l` under `sher`) next to `oteeody` under `qokar`, that is two matches, not a table. In hand 3 the excess holds even without it and is carried by more items; that is the nearest thing to a "table at one turn" that the "what lies above what" line has given so far, of a size of 4 to 8 seams per hundred. The verdict "weak" stays, a reader still no.
 
-**Soubory:** `more_run.txt` (dodatek: sloučení `ch-` se `sh-`, cena výběru, rozklad po natočeních, míra bez `sh-`; běh 7 minut na jednom jádře), `table_run.txt` (předpovědi pro natočení 63 až 65), `table_all_run.txt` (všech 68 natočení), `measure_run.txt` (míry (a) až (d) proti šesti nulám, 6 textů, syrový a očištěný, 3 podoby), `carriers_run.txt` (které dvojice konec → začátek drží na nakresleném kole a na nulách), `pairs_run.txt` (čtyři dvojice I441 při natočeních 60 až 66 a přes všech 68), `show_run.txt` (ukázka slovo po slovu), `reader_run.txt` (reprodukce předpovědi čtenářky, 50 losů). Celý běh `above_run.py all` 4 minuty na jednom jádře (x86), asi 0,07 jádro-hodiny.
+**Files:** `more_run.txt` (addendum: merge of `ch-` with `sh-`, cost of the choice, decomposition by turns, measure without `sh-`; run of 7 minutes on one core), `table_run.txt` (predictions for turns 63 to 65), `table_all_run.txt` (all 68 turns), `measure_run.txt` (measures (a) to (d) against six nulls, 6 texts, raw and cleaned, 3 forms), `carriers_run.txt` (which pairs ending → start hold on the drawn wheel and on the nulls), `pairs_run.txt` (four pairs from I441 at turns 60 to 66 and over all 68), `show_run.txt` (word-by-word demonstration), `reader_run.txt` (reproduction of the reader's prediction, 50 draws). The whole run `above_run.py all` 4 minutes on one core (x86), about 0.07 core-hours.
