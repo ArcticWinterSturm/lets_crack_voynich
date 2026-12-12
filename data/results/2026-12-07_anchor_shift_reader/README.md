@@ -3,103 +3,103 @@
 ```toml
 jmeno = "anchor_shift_reader"
 datum = 2026-12-07
-co = "Čtečka kotva a posun: každé slovo nese jedno písmeno, kmen N4 říká místo na řadě sedmnácti, úprava posun od něj, písmeno = abeceda[(pos(kmen) + delta(úprava)) mod 17]; žádné slovo se nezahazuje. Kotva volná (místo hledané pro každý kmen) nebo daná řadou prstence 2 kola f57v"
-otazka = "Dá se souvislý úsek jedné ruky přečíst jako jazyk, když slovo nese písmeno na místě (pos(kmen) + delta(úprava)) mod 17 a pořadí abecedy na řadě je neznámé?"
-mira = "C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložených stránkách; vedle vlastní `order` čtečky a podíl nepřečtených slov"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním klíče a vlastním během řešiče: `line` (slova uvnitř řádku v novém pořadí, okrajová na místě), `adjust` (úpravy rozdané mezi slova téhož kmene na stránce), u kotvy z kola navíc `r2_order` (17 míst řady v náhodném pořadí před součtem); `all` (celý text zamíchaný) jen vedle"
-kontrola = "sonda síly a brána se zasazeným textem před rukopisem: latina psaná týmž pravidlem na tvar rukopisu. Kotva z kola: plant přečten na 12, 6 i 3 stranách (59 z 60 buněk), na f57r + f66r ne. Volná kotva: C nad všemi losy v 16 z 16 buněk na 12 stranách, E jen někde; obě ruce projdou jen na ose `sum near`"
-skript = "workbench/b0/2026-12-07_kotva/anchor_run.py (společné anchor_common.py; ukázka anchor_show.py, strop anchor_ceiling.py, díly pro pool anchor_pool.py); komponenta scripts/box/battery/additive_key.py"
-commit = "viz git log"
+co = "Anchor and shift reader: every word carries one letter, the stem N4 says the place on the row of seventeen, the edit the shift from it, letter = alphabet[(pos(stem) + delta(edit)) mod 17]; no word is discarded. The anchor is free (the place searched for each stem) or given by the row of ring 2 of the f57v wheel"
+otazka = "Can a continuous section of one hand be read as a language when a word carries a letter at the place (pos(stem) + delta(edit)) mod 17 and the order of the alphabet on the row is unknown?"
+mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own `order` and the share of unread words"
+nula = "same code, 20 draws each, every draw with its own key search and its own solver run: `line` (words within a line in a new order, the edge ones in place), `adjust` (edits dealt among words of the same stem on a page), for the anchor from the wheel in addition `r2_order` (the 17 places of the row in random order before the sum); `all` (the whole text shuffled) only alongside"
+kontrola = "strength probe and gate with planted text before the manuscript: Latin written by the same rule to the shape of the manuscript. Anchor from the wheel: the plant read on 12, 6 and 3 pages (59 of 60 cells), on f57r + f66r not. Free anchor: C above all draws in 16 of 16 cells on 12 pages, E only in some; both hands pass only on the axis `sum near`"
+skript = "workbench/b0/2026-12-07_kotva/anchor_run.py (shared anchor_common.py; demo anchor_show.py, ceiling anchor_ceiling.py, pieces for the pool anchor_pool.py); component scripts/box/battery/additive_key.py"
+commit = "see git log"
 verdikt = "ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí"
-vysledek = "rukopis: C nad všemi 20 losy všech nul v 0 z 80 buněk, C i E v 0 z 80; ani slabší čtení (jen C) nestojí v žádném ze 41 pohledů. Planty kotvy z kola mají C −3,15 až −3,92 a E 0,52 až 0,82, rukopis C −4,14 až −5,05 a E 0,21 až 0,57, uprostřed svých nul"
+vysledek = "manuscript: C above all 20 draws of all nulls in 0 of 80 cells, C and E in 0 of 80; not even the weaker reading (C only) stands in any of 41 views. Plants of the anchor from the wheel have C −3.15 to −3.92 and E 0.52 to 0.82, the manuscript C −4.14 to −5.05 and E 0.21 to 0.57, in the middle of its nulls"
 fakta = ["I422"]
 soubory = ["registration.json", "plant.jsonl", "manuscript.jsonl", "gate_run.txt", "manuscript_run.txt", "verdict_run.txt", "profiles_run.txt", "ceiling_run.txt", "show_hand2_sum_near_tall_run.txt", "show_f66r_sum_near_tall_run.txt", "plant_sum_doubled_e.jsonl"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev kotva_1207), 7. 12. 2026"
+vyplneno = "builder (branch kotva_1207), 7 Dec 2026"
 ```
 
-**Odkud zadání.** Hypotéza vnější čtenářky; RemoteFox dal 7. 12. slovo ji zkusit, není to jeho věta. Navazuje na `2026-12-05_homofon_reader` (I419): tam měla každá dvojice (kmen, úprava) volné písmeno a 41 až 59 % slov se zahazovalo. Sčítací klíč je její zvláštní případ s málo parametry, takže čte každé slovo, jehož kmen i úprava se v učení vyskytly. Před registrací přibyla na návrh vnější čtenářky pevná kotva z kola, nula `r2_order`, čisté složky součtu a vedlejší pravidlo pro f57r + f66r.
+**Where the assignment came from.** A hypothesis of the outer reader; RemoteFox gave the go-ahead to try it on 7 Dec, it is not his sentence. It follows `2026-12-05_homofon_reader` (I419): there every pair (stem, edit) had a free letter and 41 to 59% of the words were discarded. The additive key is its special case with few parameters, so it reads every word whose stem and edit occurred in training. Before the registration, at the suggestion of the outer reader, there were added a fixed anchor from the wheel, the null `r2_order`, clean components of the sum and a side rule for f57r + f66r.
 
-**Výsledek:** ne. Rukopis nestojí nad nulami v žádné z 80 buněk (C nad všemi 20 losy všech nul: 0; počet losů pod textem má medián 8 až 17 z 20), přitom planty téhož tvaru čtečka s kotvou z kola vrací z 0,79 až 1,00 písmen a brána je pozná. Podíl nepřečtených slov je malý, jak měl být: 0 až 2,5 % s kotvou z kola (7,5 % u ruky 3, když se kmen bez znaku řady nečte), 13 až 20 % s volnou kotvou.
+**Result:** ne. The manuscript does not stand above the nulls in any of the 80 cells (C above all 20 draws of all nulls: 0; the number of draws below the text has a median of 8 to 17 of 20), while plants of the same shape are returned by the reader with the anchor from the wheel from 0.79 to 1.00 letters and the gate recognises them. The share of unread words is small, as it should be: 0 to 2.5% with the anchor from the wheel (7.5% for hand 3 when a stem without a row sign is not read), 13 to 20% with the free anchor.
 
-**Meze:** jeden klíč na 12 stran (klíč, který se mění po stránce, tahle čtečka nevidí); kmen N4 a úprava podle `stem_common`; první čtení slova z `box.sources`; volná kotva má slabé hledání (strop níž) a na obou rukou projde bránou jen na jedné ose; f57r + f66r nerozhodnuto; jedno semínko na buňku.
+**Limits:** one key per 12 pages (a key that changes per page this reader does not see); stem N4 and edit according to `stem_common`; first reading of the word from `box.sources`; the free anchor has a weak search (ceiling below) and in both hands passes the gate only on one axis; f57r + f66r undecided; one seed per cell.
 
-## Jak se čte
+## How it is read
 
-- **Text** z `box.sources`, první čtení slova. Ruka 2 f75r až f80v (4 481 slov), ruka 3 f103r až f108v (5 589 slov), stejných 12 + 12 stran jako I419; krátké úseky jsou prvních 6 a 3 strany a f57r + f66r (376 slov; klíč se učí na f66r, čte se f57r).
-- **Dělení** po stránkách střídavě: 1., 3., … učení, 2., 4., … odložená část. Odložené slovo se čte, když se všechny jeho parametry v učení vyskytly; jinak je nepřečtené (pro baterii skluz, který přeruší běh písmen).
-- **Osy.** `delta`: `whole` (jeden posun na celou úpravu) / `sum` (posun = předpona + počet `e` + konec). `reach`: `free` (posun kterýkoli ze 17) / `near` (celý posun −3 až 3, každá ze tří složek −1 až 1). `merge`: se sjednocením `e o d y` → `e d y` / bez. `anchor`: `free` (pos hledané pro každý kmen, obálka „libovolná kotva“) / `tall`, `first`, `last` (pos dané místem znaku kmene na řadě prstence 2 z `box.sources.wheel.row`: `o l d r v x k m f/p 169v t s 170 171 y e 172`; první vysoký znak kmene, jinak první znak kmene, který na řadě je / první takový / poslední takový). `bare`: kmen bez znaku řady (`ain`, `ar`, `al`, `chal` …; 2,8 % slov ruky 2, 7,3 % ruky 3) má jedno společné hledané místo / je nepřečtený.
-- **Složky součtu jsou čisté.** První podoba osy `sum` brala běhy `e` a konec i s jeho `e` (`qokeedy` = `qo/e2/eedy`), takže `e` počítala dvakrát. Před registrací nahrazeno složkami `box.battery.edit_digits` (předpona, počet `e` nejvýš 3, konec bez `e`); řádky staré podoby jsou odložené v `plant_sum_doubled_e.jsonl` a nic na nich nestojí.
-- **Hledání** (`box.battery.additive_key`): stejné skóre jako `many_to_one` (trigram jazyka + kanál homofonů). Pořadí abecedy na řadě se hledá s hodnotami (tah = prohození dvou míst): skóre je jazykový model nad písmeny, takže nějaké pořadí hledání držet musí, a s omezeným dosahem je pořadí součást hypotézy, kterou přeznačení hotového čtení nevrátí. Řešič baterie pak 17 písmen stejně přeznačí volně. Tři stupně: volný klíč mnoho-na-1 nad všemi třídami, proložení sčítacího klíče na jeho písmena (C, 10 000 startů, třikrát), stoupání na plném skóre s kopanci. Žíhání sčítacího klíče z náhodného startu zasazený klíč nenajde.
-- **Konec je baterie:** odložená písmena jako `decrypt.Reading` (úsek = stránka, přečtené slovo jedno místo, nepřečtené skluz), `decrypt.solve(shifts=False)`, `decrypt.segment`.
-- **Plant** (`anchor_common.planted`): latina psaná týmž pravidlem na tvar rukopisu, písmeno na slovo. Třídy jsou dvojice (kmen, úprava) úseku s četnostmi; klíč téhož druhu (hodnoty v dosahu, kotva z kola daná) se proloží tak, aby součty četností tříd na písmeno seděly na jazyk. Tři knoflíky (opakované písmeno píše táž třída, prst zůstane na kmeni, slovo dvakrát) se nastaví na podíly stejných sousedů rukopisu. Bez chyb písaře; vedle podoba s 5 % lokálních chyb.
+- **Text** from `box.sources`, first reading of the word. Hand 2 f75r to f80v (4,481 words), hand 3 f103r to f108v (5,589 words), the same 12 + 12 pages as I419; the short sections are the first 6 and 3 pages and f57r + f66r (376 words; the key is learned on f66r, f57r is read).
+- **Split** by pages alternately: 1st, 3rd, … training, 2nd, 4th, … held-out part. A held-out word is read when all its parameters occurred in training; otherwise it is unread (for the battery a slip that interrupts the run of letters).
+- **Axes.** `delta`: `whole` (one shift for the whole edit) / `sum` (shift = prefix + number of `e` + ending). `reach`: `free` (shift any of 17) / `near` (whole shift −3 to 3, each of the three components −1 to 1). `merge`: with unification `e o d y` → `e d y` / without. `anchor`: `free` (pos searched for each stem, envelope "any anchor") / `tall`, `first`, `last` (pos given by the place of the stem sign on the row of ring 2 from `box.sources.wheel.row`: `o l d r v x k m f/p 169v t s 170 171 y e 172`; the first gallows of the stem, otherwise the first sign of the stem that is on the row / the first such / the last such). `bare`: a stem without a row sign (`ain`, `ar`, `al`, `chal` …; 2.8% of the words of hand 2, 7.3% of hand 3) has one common searched place / is unread.
+- **The components of the sum are clean.** The first form of the axis `sum` took the runs of `e` and the ending with its `e` (`qokeedy` = `qo/e2/eedy`), so `e` was counted twice. Before the registration it was replaced by the components of `box.battery.edit_digits` (prefix, number of `e` at most 3, ending without `e`); the lines of the old form are set aside in `plant_sum_doubled_e.jsonl` and nothing rests on them.
+- **Search** (`box.battery.additive_key`): the same score as `many_to_one` (trigram of the language + homophone channel). The order of the alphabet on the row is searched with the values (move = swap of two places): the score is a language model over letters, so the search has to hold some order, and with a limited reach the order is part of the hypothesis that relabelling of a finished reading does not return. The battery solver then relabels the 17 letters freely anyway. Three stages: a free many-to-1 key over all classes, interleaving of the additive key onto its letters (C, 10,000 starts, three times), climbing on the full score with kicks. Annealing of the additive key from a random start does not find the planted key.
+- **The end is the battery:** held-out letters as `decrypt.Reading` (section = page, a read word one place, an unread one a slip), `decrypt.solve(shifts=False)`, `decrypt.segment`.
+- **Plant** (`anchor_common.planted`): Latin written by the same rule to the shape of the manuscript, one letter per word. The classes are the pairs (stem, edit) of the section with frequencies; a key of the same kind (values within reach, anchor from the wheel given) is interleaved so that the sums of class frequencies per letter fit the language. Three knobs (a repeated letter is written by the same class, the finger stays on the stem, the word twice) are set to the shares of the same neighbours of the manuscript. Without scribe errors; alongside a form with 5% local errors.
 
-Jak moc se plant liší od rukopisu (`profiles_run.txt`; rukopis / plant, 12 stran):
+How much the plant differs from the manuscript (`profiles_run.txt`; manuscript / plant, 12 pages):
 
-| | tříd | entropie tříd | entropie kmenů | entropie úprav | stejná třída vedle | stejný kmen vedle | nepřečteno | odchylka součtů na písmeno |
+| | classes | entropy of classes | entropy of stems | entropy of edits | same class beside | same stem beside | unread | deviation of sums per letter |
 |---|---|---|---|---|---|---|---|---|
-| ruka 2, volná kotva `whole free` | 1 120 / 803 | 8,39 / 8,11 | 7,00 / 6,80 | 4,46 / 4,43 | 0,012 / 0,013 | 0,036 / 0,037 | 0,138 / 0,092 | 0,001 |
-| ruka 3, volná kotva `whole free` | 1 907 / 1 380 | 9,44 / 9,15 | 8,06 / 7,81 | 4,87 / 4,84 | 0,010 / 0,008 | 0,031 / 0,026 | 0,202 / 0,141 | 0,001 |
-| ruka 2, `sum near` kotva `tall` | 1 120 / 811 | 8,39 / 8,16 | 7,00 / 6,84 | 4,46 / 4,39 | 0,012 / 0,014 | 0,036 / 0,036 | 0,000 / 0,000 | 0,066 |
-| ruka 3, `sum near` kotva `tall` | 1 907 / 1 381 | 9,44 / 9,18 | 8,06 / 7,87 | 4,87 / 4,84 | 0,010 / 0,011 | 0,031 / 0,033 | 0,000 / 0,000 | 0,072 |
+| hand 2, free anchor `whole free` | 1,120 / 803 | 8.39 / 8.11 | 7.00 / 6.80 | 4.46 / 4.43 | 0.012 / 0.013 | 0.036 / 0.037 | 0.138 / 0.092 | 0.001 |
+| hand 3, free anchor `whole free` | 1,907 / 1,380 | 9.44 / 9.15 | 8.06 / 7.81 | 4.87 / 4.84 | 0.010 / 0.008 | 0.031 / 0.026 | 0.202 / 0.141 | 0.001 |
+| hand 2, `sum near` anchor `tall` | 1,120 / 811 | 8.39 / 8.16 | 7.00 / 6.84 | 4.46 / 4.39 | 0.012 / 0.014 | 0.036 / 0.036 | 0.000 / 0.000 | 0.066 |
+| hand 3, `sum near` anchor `tall` | 1,907 / 1,381 | 9.44 / 9.18 | 8.06 / 7.87 | 4.87 / 4.84 | 0.010 / 0.011 | 0.031 / 0.033 | 0.000 / 0.000 | 0.072 |
 
-Plant má méně tříd (vzácné dvojice se losují s vracením) a o 0,2 až 0,3 bitu nižší entropii; s kotvou z kola a úzkým dosahem součty na písmeno nesedí o 7 % slov (klíč některá písmena píše málo).
+The plant has fewer classes (rare pairs are drawn with replacement) and 0.2 to 0.3 bits lower entropy; with the anchor from the wheel and a narrow reach the sums per letter do not fit for 7% of the words (the key writes some letters rarely).
 
-> ?? Nález o rukopisu, vedlejší: knoflík „prst zůstane na kmeni“ vyšel na 12 stranách 0,004 až 0,254 (`profiles_run.txt`). Sousední slova mají stejný kmen N4 jen ve 3,6 % (ruka 2) a 3,1 % (ruka 3); zasazený text s četnostmi kmenů rukopisu má 2,9 až 4,4 % a 2,6 až 4,1 %, tedy stejně. Srovnání se samotnými četnostmi kmenů (zamíchaný text) tu spočítané není. Představa, že písař drží prst na kmeni a mění jen úpravu, na úrovni kmene N4 v těchto dvou úsecích oporu nemá.
+> ?? Finding about the manuscript, side: the knob "finger stays on the stem" came out on 12 pages at 0.004 to 0.254 (`profiles_run.txt`). Neighbouring words have the same stem N4 only in 3.6% (hand 2) and 3.1% (hand 3); a planted text with the stem frequencies of the manuscript has 2.9 to 4.4% and 2.6 to 4.1%, that is the same. A comparison with the stem frequencies alone (shuffled text) is not computed here. The notion that the scribe holds a finger on the stem and changes only the edit has at the level of stem N4 in these two sections no support.
 
-## Sonda síly a brána
+## Strength probe and gate
 
-`plant.jsonl`, `gate_run.txt`. Písmen zpět = podíl přečtených odložených slov přečtených jako písmeno plantu.
+`plant.jsonl`, `gate_run.txt`. Letters back = share of read held-out words read as the letter of the plant.
 
-| kotva | délka | písmen zpět | nepřečteno (plant) | C nad všemi losy | přečteno (C i E) |
+| anchor | length | letters back | unread (plant) | C above all draws | read (C and E) |
 |---|---|---|---|---|---|
-| volná | 12 stran | ruka 2 0,55 až 0,76; ruka 3 0,38 až 0,63 | 8 až 15 % | 16 z 16 | ruka 2 5 z 8, ruka 3 3 z 8; obě ruce jen `sum near` a `sum near merge` |
-| volná | 6 a 3 strany | 0,24 až 0,59 | 8 až 21 % | 4 z 8 | 0 z 8 |
-| z kola | 12 stran | 0,79 až 1,00 | 0 až 1 % (`bare unread` 2,5 a 7,5 %) | 29 z 30 | 29 z 30 (ne: `whole free` kotva `last`, ruka 2, C nad 19 losy `r2_order`) |
-| z kola | 6 a 3 strany | 0,78 až 1,00 | 0 až 2,5 % | 24 z 24 | 24 z 24 |
-| z kola | f57r + f66r | `sum near` `tall` a `last` 1,00; ostatní 0,21 až 0,48 | 0 až 8 % | 0 z 6 | 0 z 6 |
+| free | 12 pages | hand 2 0.55 to 0.76; hand 3 0.38 to 0.63 | 8 to 15% | 16 of 16 | hand 2 5 of 8, hand 3 3 of 8; both hands only `sum near` and `sum near merge` |
+| free | 6 and 3 pages | 0.24 to 0.59 | 8 to 21% | 4 of 8 | 0 of 8 |
+| from the wheel | 12 pages | 0.79 to 1.00 | 0 to 1% (`bare unread` 2.5 and 7.5%) | 29 of 30 | 29 of 30 (no: `whole free` anchor `last`, hand 2, C above 19 draws of `r2_order`) |
+| from the wheel | 6 and 3 pages | 0.78 to 1.00 | 0 to 2.5% | 24 of 24 | 24 of 24 |
+| from the wheel | f57r + f66r | `sum near` `tall` and `last` 1.00; others 0.21 to 0.48 | 0 to 8% | 0 of 6 | 0 of 6 |
 
-- **Volná kotva má málo síly.** C stojí nad nulami vždy (z 2,6 až 11 v σ nul), E prochází nebo neprochází o jeden dva losy. Strop (`ceiling_run.txt`): s pravými posuny a abecedou se kmeny vyžíhají na 0,81 až 0,90 písmen; hledání čtečky končí na 0,47 až 0,73 a se skóre pod povodím pravdy (−7,37 proti −7,13 bitu na slovo). Těžký je malý vnější prostor (posuny + pořadí abecedy); víc startů, teplé dožíhání, vážené kopance, střídání bloků ani vnější hladové hledání ho nepřekonaly.
-- **Kotva z kola sílu má**, i na 3 stranách (1 303 a 1 434 slov), kde I419 ani volná kotva nevidí nic. Nula `r2_order` plant od přeházené řady odliší (C plantu −3,15, nuly −3,7 až −4,5).
-- **f57r + f66r:** čtečka na ose `sum near` vrátí všech 87 písmen, ale řešič baterie na 87 písmenech sílu rozmaže (C nad 14 až 18 losy). Pod hlavním pravidlem je úsek nerozhodnutý.
-- **5 % chyb:** kotva `tall` `sum near` přečtena v obou rukou (0,98 písmen); volná `sum near` ne (ruka 3 0,33 písmen).
-- **Jiné jazyky** (`sum near`): kotva `tall` italština a okcitánština přečteny v obou rukou, středohornoněmčina ne; volná kotva středohornoněmčina v obou, italština a okcitánština jen v jedné ruce.
+- **The free anchor has little strength.** C stands above the nulls always (z 2.6 to 11 in σ of the nulls), E passes or does not pass by one or two draws. Ceiling (`ceiling_run.txt`): with the true shifts and alphabet the stems anneal to 0.81 to 0.90 letters; the search of the reader ends at 0.47 to 0.73 and with a score below the basin of the truth (−7.37 against −7.13 bits per word). What is hard is the small outer space (shifts + order of the alphabet); more starts, warm re-annealing, weighted kicks, alternating blocks and an outer greedy search did not overcome it.
+- **The anchor from the wheel has strength**, even on 3 pages (1,303 and 1,434 words), where I419 and the free anchor see nothing. The null `r2_order` distinguishes the plant from a shuffled row (C of the plant −3.15, of the nulls −3.7 to −4.5).
+- **f57r + f66r:** the reader on the axis `sum near` returns all 87 letters, but the battery solver on 87 letters smears out the strength (C above 14 to 18 draws). Under the main rule the section is undecided.
+- **5% errors:** the anchor `tall` `sum near` read in both hands (0.98 letters); the free `sum near` not (hand 3 0.33 letters).
+- **Other languages** (`sum near`): anchor `tall` Italian and Occitan read in both hands, Middle High German not; free anchor Middle High German in both, Italian and Occitan only in one hand.
 
-> !! **Dvě vedlejší pravidla, registrovaná před rukopisem; verdikt na nich nestojí.** (1) „Jen C nad všemi losy všech nul“: slabší čtení pro osy, kde brána plant na E nepoznala, aby rukopis něco řekl i tam. (2) Jen pro f57r + f66r: vlastní `order` čtečky nad všemi 20 losy každé ze tří nul. Nejde přes baterii, takže průchod by znamenal „stojí za druhý běh“, ne „čte“. Plant ho pozná na osách `sum near` s kotvou `tall` a `last`; odhad falešného průchodu z losů (každý los jako text proti ostatním) je 6 z 360, tedy jeden ze 60 na buňku, víc ta míra nerozliší.
+> !! **Two side rules, registered before the manuscript; the verdict does not rest on them.** (1) "Only C above all draws of all nulls": a weaker reading for the axes where the gate did not recognise the plant on E, so that the manuscript says something there too. (2) Only for f57r + f66r: the reader's own `order` above all 20 draws of each of the three nulls. It does not go through the battery, so a pass would mean "worth a second run", not "reads". The plant recognises it on the axes `sum near` with anchor `tall` and `last`; the estimate of a false pass from the draws (each draw as a text against the others) is 6 of 360, that is one of 60 per cell, the measure does not resolve more.
 
-`z` je `decrypt.z_against` v σ nul (od `ef029ab7`), asi 1,41× větší než z ve FAKTA do I420; s čísly I419 se bez přepočtu nesrovnává a o ničem nerozhoduje.
+`z` is `decrypt.z_against` in σ of the nulls (from `ef029ab7`), about 1.41× larger than z in FAKTA up to I420; it is not compared with the numbers of I419 without recomputation and decides nothing.
 
-## Registrace
+## Registration
 
-`registration.json` (sha256 `5f9e455c…`), zapsaná po bráně a před prvním během na rukopisu, s otisky 13 souborů a čtecí vrstvy (`box.sources.fingerprint`); `anchor_run.py manuscript` a `verdict` ji ověřují a po změně souboru odmítnou. Vlastní soubor s otisky jako u I419, ne `box.control.rule.Registration`: buněk je 80 a každá má vlastní nuly. 41 pohledů (osa × jazyk × délka): 31 s prošlou bránou v každé jednotce (19 na 12 stranách, 6 na 6, 6 na 3), 8 jen pro vedlejší čtení C (volná kotva), 2 pro vedlejší pravidlo f57r + f66r.
+`registration.json` (sha256 `5f9e455c…`), written after the gate and before the first run on the manuscript, with fingerprints of 13 files and of the reading layer (`box.sources.fingerprint`); `anchor_run.py manuscript` and `verdict` verify it and after a change of a file refuse. A separate file with fingerprints as for I419, not `box.control.rule.Registration`: there are 80 cells and each has its own nulls. 41 views (axis × language × length): 31 with a passed gate in every unit (19 on 12 pages, 6 on 6, 6 on 3), 8 only for the side reading C (free anchor), 2 for the side rule f57r + f66r.
 
-## Rukopis
+## Manuscript
 
-`manuscript.jsonl`, `manuscript_run.txt`, `verdict_run.txt`; 80 buněk, jednou.
+`manuscript.jsonl`, `manuscript_run.txt`, `verdict_run.txt`; 80 cells, once.
 
-**Verdikt podle registrace: ne.** Čte 0 z 31 pohledů; vedle: C stojí v 0 ze 41 pohledů; vedlejší pravidlo na f57r + f66r nestojí (`order` nad 0 až 6 z 20 losů).
+**Verdict according to the registration: ne.** Reads 0 of 31 views; alongside: C stands in 0 of 41 views; the side rule on f57r + f66r does not stand (`order` above 0 to 6 of 20 draws).
 
-Kolik z 20 losů každé nuly leží pod rukopisem (nejméně / medián / nejvíc přes osy a nuly) a z:
+How many of the 20 draws of each null lie below the manuscript (least / median / most over axes and nulls) and z:
 
-| kotva, úsek | C | E | nepřečteno |
+| anchor, section | C | E | unread |
 |---|---|---|---|
-| z kola, ruka 2, 12 stran | 0 / 14 / 20, z −2,4 až +3,8 | 0 / 13 / 20, z −2,0 až +2,6 | 0 až 2,5 % |
-| z kola, ruka 3, 12 stran | 0 / 8 / 20, z −2,4 až +3,0 | 0 / 10 / 18, z −1,6 až +1,2 | 0 až 7,5 % |
-| z kola, ruka 2, 6 a 3 strany | 0 / 10 a 11 / 20 | 0 / 8 a 11 / 20 | 0 až 2,2 % |
-| z kola, ruka 3, 6 a 3 strany | 0 / 10 a 15 / 20 | 0 / 7 a 13 / 19 | 0 až 2,4 % |
-| z kola, f57r + f66r | 3 / 4 / 9 | 0 / 1 / 2 | 1,1 a 2,3 % |
-| volná, ruka 2, 12 stran | 1 / 17 / 20, z −2,0 až +2,7 | 1 / 12 / 20 | 13 až 14 % |
-| volná, ruka 3, 12 stran | 3 / 9 / 17, z −0,9 až +1,1 | 1 / 9 / 20 | 20 % |
+| from the wheel, hand 2, 12 pages | 0 / 14 / 20, z −2.4 to +3.8 | 0 / 13 / 20, z −2.0 to +2.6 | 0 to 2.5% |
+| from the wheel, hand 3, 12 pages | 0 / 8 / 20, z −2.4 to +3.0 | 0 / 10 / 18, z −1.6 to +1.2 | 0 to 7.5% |
+| from the wheel, hand 2, 6 and 3 pages | 0 / 10 and 11 / 20 | 0 / 8 and 11 / 20 | 0 to 2.2% |
+| from the wheel, hand 3, 6 and 3 pages | 0 / 10 and 15 / 20 | 0 / 7 and 13 / 19 | 0 to 2.4% |
+| from the wheel, f57r + f66r | 3 / 4 / 9 | 0 / 1 / 2 | 1.1 and 2.3% |
+| free, hand 2, 12 pages | 1 / 17 / 20, z −2.0 to +2.7 | 1 / 12 / 20 | 13 to 14% |
+| free, hand 3, 12 pages | 3 / 9 / 17, z −0.9 to +1.1 | 1 / 9 / 20 | 20% |
 
-Nejslabší latinský plant na 12 stranách, který brána poznala, má nejnižší z 2,5 (C) a 2,1 (E) u kotvy z kola a 4,0 a 2,2 u volné; jednotlivé nuly rukopis občas přeskočí všemi 20 losy (C u kotvy z kola v 7 ze 174 srovnání), nikdy všechny nuly jedné buňky naráz.
+The weakest Latin plant on 12 pages that the gate recognised has the lowest z 2.5 (C) and 2.1 (E) for the anchor from the wheel and 4.0 and 2.2 for the free one; individual nulls are occasionally jumped by the manuscript with all 20 draws (C for the anchor from the wheel in 7 of 174 comparisons), never all nulls of one cell at once.
 
-- **Levnější vysvětlení napřed:** nula `all` (celý text zamíchaný, volná kotva): ruka 2 `whole free` C −4,62 proti `all` −4,66 a `line` −4,70; ruka 3 −4,72 proti −4,63 a −4,68. Co baterie vidí, dají četnosti tříd; pořadí slov nepřidá nic.
-- **Ruka 2 leží při horním kraji nul, ruka 3 uprostřed**, stejně jako u I419: vlastní `order` ruky 2 stojí nad všemi losy jedné nuly v 16 ze 68 srovnání, u ruky 3 v 4 ze 68. Je to pořadí slov uvnitř řádku ruky 2, jazyk podle baterie ne.
-- **Geometrie řady nepomáhá:** proti nule `r2_order` (řada přeházená) rukopis nestojí; s pravou řadou kola se nečte líp než s náhodnou.
+- **The cheaper explanation first:** the null `all` (the whole text shuffled, free anchor): hand 2 `whole free` C −4.62 against `all` −4.66 and `line` −4.70; hand 3 −4.72 against −4.63 and −4.68. What the battery sees is given by the frequencies of the classes; the order of the words adds nothing.
+- **Hand 2 lies at the upper edge of the nulls, hand 3 in the middle**, just like in I419: the own `order` of hand 2 stands above all draws of one null in 16 of 68 comparisons, for hand 3 in 4 of 68. It is the order of words within a line of hand 2, not a language according to the battery.
+- **The geometry of the row does not help:** against the null `r2_order` (row shuffled) the manuscript does not stand; with the true row of the wheel it is not read better than with a random one.
 
-## Ukázka na slovech
+## Demo on words
 
-`show_hand2_sum_near_tall_run.txt` (klíč ruky 2, `sum near`, kotva `tall`), `show_f66r_sum_near_tall_run.txt` (klíč naučený na f66r). Sloupec `place` je místo na řadě (1 až 17), `key` písmeno čtečky, `solver` písmeno po přeznačení řešičem baterie, `null` klíč jednoho losu nuly `line`. Písmena jsou třídy, ne tvrzení, že `a` je a.
+`show_hand2_sum_near_tall_run.txt` (key of hand 2, `sum near`, anchor `tall`), `show_f66r_sum_near_tall_run.txt` (key learned on f66r). The column `place` is the place on the row (1 to 17), `key` the letter of the reader, `solver` the letter after relabelling by the battery solver, `null` the key of one draw of the null `line`. The letters are classes, not a claim that `a` is a.
 
 ```
 f66r.54   word      stem   adjustment  place  key  solver  null     (klíč ruky 2)
@@ -114,9 +114,9 @@ f66r.54   word      stem   adjustment  place  key  solver  null     (klíč ruky
           key: urreiuri   solver: uiietuit   null: rooeoror
 ```
 
-Klíč naučený na f66r čte týž řádek jako `taaectes` (řešič `issrmirn`, nula `ssssssis`) a řádky f66r.50 až .55 jako `amtaebaac / gseseteee / apperasru / pmproutios / taaectes / tseaesno`; odložený f57r.1 až .6 jako `a.eppiapu / iatuunoacgnf / tcauepna / iupfiagpg / eir / tsfaieica` (tečka = nepřečtené `odain`: některá jeho složka se na f66r nevyskytla).
+The key learned on f66r reads the same line as `taaectes` (solver `issrmirn`, null `ssssssis`) and lines f66r.50 to .55 as `amtaebaac / gseseteee / apperasru / pmproutios / taaectes / tseaesno`; the held-out f57r.1 to .6 as `a.eppiapu / iatuunoacgnf / tcauepna / iupfiagpg / eir / tsfaieica` (a dot = unread `odain`: one of its components did not occur on f66r).
 
-Klíč ruky 2, první řádky odložené stránky f75v a učicí f76r (čtečka | řešič | nula):
+Key of hand 2, the first lines of the held-out page f75v and of the training page f76r (reader | solver | null):
 
 ```
 f75v.1   miriiupns     | ltittuori     | crorenfaa
@@ -127,25 +127,25 @@ f76r.2   csimueetaido  | iitlueesatci  | laicneriuisc
 f76r.3   goeorimmasatn | mieiitllaiasr | mcgeoreeuiuis
 ```
 
-Žvatlání `qokeeody qokeody qokeody` se čte jako `u r r`: tři slova téhož kmene jsou tři místa vedle sebe (5, 7, 7), tedy opakované písmeno, a klíč nuly píše totéž jinými písmeny (`r o o`). Pravidlo žvatlání na písmena převede, ale jazyk z nich nevznikne.
+The babble `qokeeody qokeody qokeody` reads as `u r r`: three words of the same stem are three places side by side (5, 7, 7), that is a repeated letter, and the key of the null writes the same with other letters (`r o o`). The rule turns the babble into letters, but a language does not arise from them.
 
-## Kde se to láme a hypotéza z místa
+## Where it breaks and a hypothesis from the place
 
-- Čtečka stojí na tom, že kmen je kotva a úprava posun, obojí stálé na 12 stran. Na `f66r.54` dá `qokeeody qokeody qokeody qokar sheky qokeeody` místa 5 7 7 8 9 5: úprava hýbe místem o jedno dvě, kmen `keoy` / `kar` / `sheky` skoro vůbec (kotva `tall` je u všech `k`, místo 7). Písmeno by tu nesla skoro jen úprava, a ta má v úseku entropii 4,4 až 4,9 bitu při velmi nerovném rozložení (`-/e-/-` čtvrtina slov).
-- > ?? Hypotéza (moje, neměřená): jestli kmen nese místo, není to místo jednoho znaku kmene na řadě, ale položka prstence, ze které se kmen opsal (kmen jako celek, ne jeho první nebo vysoký znak). Zkouška na místě: pro `f66r.54` a `f75r.38` vzít položky prstenců, jejichž kmen N4 se shoduje s kmenem slova, a podívat se, jestli sousední slova řádku stojí na sousedních položkách téhož prstence; kdyby `keoy`, `kar`, `sheky` ležely každé jinde bez pořádku, hypotéza padá. Je to směr sondy `2026-12-04_kmen` (I-kódy tam), ne nový stroj.
+- The reader rests on the stem being an anchor and the edit a shift, both constant over 12 pages. On `f66r.54` the sequence `qokeeody qokeody qokeody qokar sheky qokeeody` gives the places 5 7 7 8 9 5: the edit moves the place by one or two, the stem `keoy` / `kar` / `sheky` hardly at all (the anchor `tall` is `k` for all, place 7). The letter would be carried here almost only by the edit, and that has in the section an entropy of 4.4 to 4.9 bits with a very uneven distribution (`-/e-/-` a quarter of the words).
+- > ?? Hypothesis (mine, not measured): if the stem carries the place, it is not the place of one sign of the stem on the row, but the ring item from which the stem was copied (the stem as a whole, not its first or gallows sign). A test in place: for `f66r.54` and `f75r.38` take the ring items whose stem N4 matches the stem of the word and look whether neighbouring words of the line stand on neighbouring items of the same ring; if `keoy`, `kar`, `sheky` each lay elsewhere without order, the hypothesis fails. It is the direction of the probe `2026-12-04_kmen` (I codes there), not a new machine.
 
-## Co jsem neudělala nebo zúžila
+## What I did not do or narrowed
 
-- Kotva z kola bez sjednocení `e o d y` (osa `merge` jen u volné kotvy); `bare unread` jen na ose `sum near`.
-- Krátké úseky jen s kotvou z kola a dosahem `near` (6 os) a u volné kotvy na dvou osách; na rukopisu z nich volná kotva jen `whole free` na 6 stranách (jen pro čtení C).
-- Jiné jazyky a 5 % chyb jen na ose `sum near` (volná kotva a kotva `tall`); baterie (řešič a slovník) je latinská.
-- V dělení f57r + f66r se klíč učí na f66r a čte se f57r; opačné dělení (klíč z f57r, 87 slov) jsem nepouštěla.
-- Jedno semínko hledání na buňku, jeden plant na buňku brány. Pravidlo „nad všemi 20 losy“ má rozlišení 1 / 21.
-- Volná kotva: hledání nedosáhne povodí pravého klíče (strop výš), její „ne“ je proto slabší než u kotvy z kola.
+- Anchor from the wheel without unification `e o d y` (the axis `merge` only for the free anchor); `bare unread` only on the axis `sum near`.
+- Short sections only with the anchor from the wheel and reach `near` (6 axes) and for the free anchor on two axes; on the manuscript of these the free anchor only `whole free` on 6 pages (only for reading C).
+- Other languages and 5% errors only on the axis `sum near` (free anchor and anchor `tall`); the battery (solver and dictionary) is Latin.
+- In the split of f57r + f66r the key is learned on f66r and f57r is read; the opposite split (key from f57r, 87 words) I did not run.
+- One search seed per cell, one plant per cell of the gate. The rule "above all 20 draws" has a resolution of 1 / 21.
+- Free anchor: the search does not reach the basin of the true key (ceiling above), its "ne" is therefore weaker than for the anchor from the wheel.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`; každý příkaz zpracuje díly, které v `.jsonl` ještě nejsou, a po `--minutes` skončí:
+From `data/`; each command processes the pieces that are not yet in `.jsonl` and ends after `--minutes`:
 
 ```
 X="PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen:../workbench/b0/2026-12-05_homofon:../workbench/b0/2026-12-07_kotva"
@@ -155,11 +155,11 @@ env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_run.py
 env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_run.py manuscript
 env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_run.py verdict > results/2026-12-07_anchor_shift_reader/verdict_run.txt
 env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_show.py --unit "hand 2" --delta sum --reach near --anchor tall
-env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_pool.py bundle --mode gate --shards 30 --out <složka>
+env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_kotva/anchor_pool.py bundle --mode gate --shards 30 --out <folder>
 ```
 
-`anchor_pool.py` zabalí chybějící díly a moduly sondy do jednoho skriptu pro rychlý běh na více strojích a `collect` přilije jeho výstupy; řádek z takového běhu je na číslici stejný jako lokální (ověřeno na jednom dílu).
+`anchor_pool.py` packs the missing pieces and the probe modules into one script for a quick run on several machines and `collect` merges its outputs in; a line from such a run is identical to a local one to the digit (verified on one piece).
 
-Testy: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_additive_key.py -q` z kořene s `PYTHONPATH=scripts` (11) a z `data/` s cestami výš `../workbench/b0/2026-12-07_kotva/` (21). Po změně `additive_key_native.c` znovu postavit: `python -c "from box.battery import additive_key; additive_key.build()"`.
+Tests: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_additive_key.py -q` from the root with `PYTHONPATH=scripts` (11) and from `data/` with the paths above `../workbench/b0/2026-12-07_kotva/` (21). After a change of `additive_key_native.c` rebuild: `python -c "from box.battery import additive_key; additive_key.build()"`.
 
-Výpočet: sonda a brána 13,8 jádro-hodiny, rukopis 11,8, odložená první podoba osy `sum` 1,7; celkem 27,3 jádro-hodiny (x86) podle časů v řádcích; k tomu ladění hledání před sondou, které v řádcích není (odhadem do 2 jádro-hodin).
+Computation: probe and gate 13.8 core-hours, manuscript 11.8, the set-aside first form of the axis `sum` 1.7; total 27.3 core-hours (x86) according to the times in the lines; plus tuning of the search before the probe, which is not in the lines (an estimate of up to 2 core-hours).

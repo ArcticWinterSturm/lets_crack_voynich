@@ -1,90 +1,90 @@
 # 2026-12-05 selection_sieve
 
-**Tohle je osa proti stálému předpokladu projektu „bez výplně“:** zkouší, jestli se čte jen podmnožina slov a zbytek jsou vodicí kroky. Stavěná je jako vědomě odlišná osa, ne jako nový standard.
+**This is the axis against the project's standing "no filler" assumption:** it tests whether only a subset of the words is read and the rest are guiding steps. It is built as a deliberately different axis, not as a new standard.
 
 ```toml
 jmeno = "selection_sieve"
 datum = 2026-12-05
-co = "Výběrové síto: čtečka mnoho-na-1 z `2026-12-05_homofon_reader` jen nad slovy, která projdou filtrem (na `qo-`, se šibenicí, s lavicí, na `-dy`, za `daiin` / `dal` / `ol` / `ar` / `aiin`)"
-otazka = "Čte se jen podmnožina slov (každé vybrané slovo jedno písmeno podle své třídy) a zbytek jsou vodicí kroky?"
-mira = "jako u čtečky: C a E baterie na odložených stránkách proudu vybraných slov"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním a řešičem: `order` (vybraná slova řádku mezi sebou v novém pořadí), `subset` (náhodná množina typů se stejným počtem typů a stejným profilem četností, týž režim)"
-kontrola = "brána na vyfiltrované délce: latina zapsaná jen do vybraných slov, ostatní slova rukopisná. V obou rukou projde jediný pohled z deseti: šibenice, K48"
-skript = "workbench/b0/2026-12-05_homofon/sieve_run.py (společné sieve_common.py, čtečka homofon_common.py; ukázka sieve_show.py); nula `subset_like` v scripts/box/control/line_nulls.py"
-commit = "viz git log"
+co = "Selection sieve: the many-to-1 reader from `2026-12-05_homofon_reader` applied only to the words that pass a filter (starting with `qo-`, with a gallows, with a bench, ending in `-dy`, after `daiin` / `dal` / `ol` / `ar` / `aiin`)"
+otazka = "Is only a subset of the words read (each selected word one letter according to its class) and the rest are guiding steps?"
+mira = "as for the reader: the C and E batteries on held-out pages of the stream of selected words"
+nula = "same code, 20 draws each, every draw with its own search and solver: `order` (the selected words of a line permuted among themselves), `subset` (a random set of types with the same number of types and the same frequency profile, same regime)"
+kontrola = "gate on the filtered length: Latin written only into the selected words, the other words from the manuscript. In both hands only one view out of ten passes: gallows, K48"
+skript = "workbench/b0/2026-12-05_homofon/sieve_run.py (shared sieve_common.py, reader homofon_common.py; demo sieve_show.py); null `subset_like` in scripts/box/control/line_nulls.py"
+commit = "see git log"
 verdikt = "ne pro filtr „šibenice“ (K48, 12 stran, obě ruce); nerozhodnuto pro `qo-`, lavici, `-dy` a „za `daiin` …“ (brána neprošla, na rukopisu neměřeno)"
-vysledek = "šibenice K48: ruka 2 C −4,73 (z −0,8 / −0,6, nad 1 a 4 z 20 losů), E 0,34 (nad 0 a 0); ruka 3 C −4,61 (z +0,5 / +0,8, nad 16 a 16), E 0,38 (nad 4 a 5). Plant téhož pohledu: C −3,80 a −4,00 (z 5,5 / 4,2 a 5,4 / 3,3), E 0,58 a 0,55, vše nad 20 z 20"
+vysledek = "gallows K48: hand 2 C −4.73 (z −0.8 / −0.6, above 1 and 4 of 20 draws), E 0.34 (above 0 and 0); hand 3 C −4.61 (z +0.5 / +0.8, above 16 and 16), E 0.38 (above 4 and 5). Plant of the same view: C −3.80 and −4.00 (z 5.5 / 4.2 and 5.4 / 3.3), E 0.58 and 0.55, all above 20 of 20"
 fakta = ["I420"]
 soubory = ["registration.json", "gate.jsonl", "manuscript.jsonl", "manuscript_run.txt", "show_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev homofon_1205), 5. 12. 2026"
+vyplneno = "builder (branch homofon_1205), 5 Dec 2026"
 ```
 
-**Odkud zadání.** Zadání převzaté přes vnější čtenářku, znění neověřeno.
+**Where the assignment came from.** The assignment was relayed by the outer reader; its wording is unverified.
 
-## Filtry a proud
+## Filters and stream
 
-Každý filtr zvlášť, na prvním čtení `box.sources`; text 12 stran každé ruky jako u čtečky (ruka 2 f75r až f80v, 4 481 slov; ruka 3 f103r až f108v, 5 589 slov), dělení po stránkách střídavě, osa „slova mimo K vynechat“, K48 a K64, jednotka dvojice (kmen N4, úprava), latina.
+Each filter separately, on the first reading of `box.sources`; the text of 12 pages of each hand as for the reader (hand 2 f75r to f80v, 4,481 words; hand 3 f103r to f108v, 5,589 words), pages split alternately, the axis "leave out words outside K", K48 and K64, unit pair (stem N4, edit), Latin.
 
-| filtr | co vybírá | ruka 2: slov / typů | ruka 3: slov / typů |
+| filter | what it selects | hand 2: words / types | hand 3: words / types |
 |---|---|---|---|
-| `qo` | slovo začíná `q o` | 1 070 / 157 | 964 / 234 |
-| `gallows` | slovo má `k t p f` (lavice s vysokým znakem je jiná jednotka a nepočítá se); prvnímu slovu odstavce se úvodní vysoký znak napřed odřízne | 1 956 / 571 | 2 784 / 1 057 |
-| `bench` | slovo má `ch`, `sh`, `cth`, `ckh`, `cph` nebo `cfh` | 1 675 / 570 | 2 144 / 952 |
-| `dy` | slovo končí `d y` | 1 249 / 241 | 1 128 / 313 |
-| `after` | slovo stojí v řádku hned za `daiin`, `dal`, `ol`, `ar` nebo `aiin` | 250 / 125 | 305 / 191 |
+| `qo` | the word starts with `q o` | 1,070 / 157 | 964 / 234 |
+| `gallows` | the word has `k t p f` (a bench gallows is a different unit and is not counted); for the first word of a paragraph the initial gallows is cut off first | 1,956 / 571 | 2,784 / 1,057 |
+| `bench` | the word has `ch`, `sh`, `cth`, `ckh`, `cph` or `cfh` | 1,675 / 570 | 2,144 / 952 |
+| `dy` | the word ends in `d y` | 1,249 / 241 | 1,128 / 313 |
+| `after` | the word stands in the line right after `daiin`, `dal`, `ol`, `ar` or `aiin` | 250 / 125 | 305 / 191 |
 
-Počty slov jsou rukopisné u všech filtrů. Počty typů jsou rukopisné jen u šibenic (`manuscript_run.txt`); u ostatních čtyř filtrů, které na rukopisu neběžely, jsou z řádků brány K48 (`gate.jsonl`), tedy z textu s plantem, kde tváře tříd pár typů slijí (u šibenic tam vychází 569 a 1 055 místo 571 a 1 057).
+The word counts are from the manuscript for all filters. The type counts are from the manuscript only for the gallows (`manuscript_run.txt`); for the other four filters, which did not run on the manuscript, they are from the lines of the K48 gate (`gate.jsonl`), that is from the text with the plant, where the faces of the classes merge a few types (for the gallows it gives 569 and 1,055 instead of 571 and 1,057).
 
-Proud = vybraná slova v pořadí, po řádcích a stránkách; čtečka ho čte jako text (třídy = K nejčastějších mezi vybranými slovy učicích stránek).
+Stream = the selected words in order, by lines and pages; the reader reads it as a text (classes = the K most frequent among the selected words of the training pages).
 
-## Nuly
+## Nulls
 
-- **`order`:** tatáž podmnožina, vybraná slova každého řádku mezi sebou v novém pořadí. Jinde než předtím skončí 52 až 79 % slov (u `after` jen 24 až 27 %: na řádek vychází jedno až dvě vybraná slova).
-- **`subset`:** náhodná množina typů se stejným počtem typů a profilem četností jako množina filtru (`line_nulls.subset_like`), v tomtéž režimu (u `after` pět jiných spouštěcích typů se stejnými četnostmi). Drží počet typů i jejich četnosti a počet tokenů (u `qo`, lavice a `-dy` přesně, u šibenic 1 992 proti 1 956).
-- > !! **Mez nuly `subset`, viděná na bráně před rukopisem.** Nejčastější typy mají četnost, jakou nemá žádný jiný typ, takže los je bere z filtru samého: nula si nechává 42 až 75 % tokenů filtru (u šibenic 65 až 70 %). Je to tedy „zčásti tatáž podmnožina“. Hlídá, co má (filtr nevyhrává tím, že vybere méně nebo častější typy), a je těžší než podmnožina bez překryvu; plant u šibenic ji přesto porazil a žádná buňka brány nepadla jen na ní. Podmnožinu bez překryvu jsem nestavěla (u nejčastějších typů by neseděly četnosti).
+- **`order`:** the same subset, the selected words of each line permuted among themselves. 52 to 79% of the words end up somewhere other than before (for `after` only 24 to 27%: there are one to two selected words per line).
+- **`subset`:** a random set of types with the same number of types and frequency profile as the filter's set (`line_nulls.subset_like`), in the same regime (for `after` five different trigger types with the same frequencies). It keeps the number of types, their frequencies and the number of tokens (for `qo`, the bench and `-dy` exactly, for the gallows 1,992 against 1,956).
+- > !! **Limit of the `subset` null, seen on the gate before the manuscript.** The most frequent types have a frequency that no other type has, so the draw takes them from the filter itself: the null keeps 42 to 75% of the filter's tokens (for the gallows 65 to 70%). So it is "partly the same subset". It guards what it has (the filter does not win by selecting fewer or more frequent types) and is harder than a subset without overlap; the plant at the gallows beat it nevertheless and no cell of the gate failed on it alone. I did not build a subset without overlap (for the most frequent types the frequencies would not match).
 
-## Brána na vyfiltrované délce
+## Gate on the filtered length
 
-`gate.jsonl`: latina zapsaná jen do vybraných slov (`sieve_common.planted`), ostatní slova rukopisná; pravidlo jako u čtečky (C i E nad všemi 20 losy obou nul). Text | z proti `order` / `subset` | nad kolika z 20:
+`gate.jsonl`: Latin written only into the selected words (`sieve_common.planted`), the other words from the manuscript; rule as for the reader (both C and E above all 20 draws of both nulls). Text | z against `order` / `subset` | above how many of 20:
 
-| filtr, K | ruka | odložených písmen | písmen zpět | C | E | přečteno |
+| filter, K | hand | held-out letters | letters back | C | E | read |
 |---|---|---|---|---|---|---|
-| `qo` 48 | 2 | 424 | 0,88 | −4,23 \| +1,6 / +0,8 \| 20 / 19 | 0,52 \| 19 / 20 | ne |
-| `qo` 48 | 3 | 359 | 0,79 | −4,32 \| +0,8 / +0,7 \| 18 / 19 | 0,44 \| 14 / 14 | ne |
-| `qo` 64 | 2 / 3 | 432 / 363 | 0,93 / 0,68 | 17 / 20 a 20 / 20 | 9 / 7 a 9 / 11 | ne / ne |
-| `gallows` 48 | 2 | 542 | 0,84 | −3,80 \| +5,5 / +4,2 \| 20 / 20 | 0,58 \| 20 / 20 | **ano** |
-| `gallows` 48 | 3 | 571 | 0,79 | −4,00 \| +5,4 / +3,3 \| 20 / 20 | 0,55 \| 20 / 20 | **ano** |
-| `gallows` 64 | 2 / 3 | 571 / 661 | 0,89 / 0,77 | 20 / 20 a 20 / 20 | 20 / 20 a 17 / 14 | ano / ne |
-| `bench` 48 | 2 / 3 | 410 / 422 | 0,82 / 0,85 | 20 / 20 a 20 / 20 | 19 / 17 a 19 / 16 | ne / ne |
-| `bench` 64 | 2 / 3 | 425 / 457 | 0,81 / 0,66 | 20 / 20 a 20 / 20 | 19 / 17 a 20 / 19 | ne / ne |
-| `dy` 48 | 2 / 3 | 478 / 345 | 0,71 / 0,92 | 20 / 20 a 20 / 20 | 18 / 16 a 20 / 20 | ne / ano |
-| `dy` 64 | 2 / 3 | 490 / 367 | 0,83 / 0,79 | 20 / 20 a 20 / 20 | 19 / 18 a 14 / 11 | ne / ne |
-| `after` 48 a 64 | 2 / 3 | 65 až 74 | 0,00 až 0,20 | 3 až 17 | 9 až 20 | ne |
+| `qo` 48 | 2 | 424 | 0.88 | −4.23 \| +1.6 / +0.8 \| 20 / 19 | 0.52 \| 19 / 20 | ne |
+| `qo` 48 | 3 | 359 | 0.79 | −4.32 \| +0.8 / +0.7 \| 18 / 19 | 0.44 \| 14 / 14 | ne |
+| `qo` 64 | 2 / 3 | 432 / 363 | 0.93 / 0.68 | 17 / 20 and 20 / 20 | 9 / 7 and 9 / 11 | ne / ne |
+| `gallows` 48 | 2 | 542 | 0.84 | −3.80 \| +5.5 / +4.2 \| 20 / 20 | 0.58 \| 20 / 20 | **ano** |
+| `gallows` 48 | 3 | 571 | 0.79 | −4.00 \| +5.4 / +3.3 \| 20 / 20 | 0.55 \| 20 / 20 | **ano** |
+| `gallows` 64 | 2 / 3 | 571 / 661 | 0.89 / 0.77 | 20 / 20 and 20 / 20 | 20 / 20 and 17 / 14 | ano / ne |
+| `bench` 48 | 2 / 3 | 410 / 422 | 0.82 / 0.85 | 20 / 20 and 20 / 20 | 19 / 17 and 19 / 16 | ne / ne |
+| `bench` 64 | 2 / 3 | 425 / 457 | 0.81 / 0.66 | 20 / 20 and 20 / 20 | 19 / 17 and 20 / 19 | ne / ne |
+| `dy` 48 | 2 / 3 | 478 / 345 | 0.71 / 0.92 | 20 / 20 and 20 / 20 | 18 / 16 and 20 / 20 | ne / ano |
+| `dy` 64 | 2 / 3 | 490 / 367 | 0.83 / 0.79 | 20 / 20 and 20 / 20 | 19 / 18 and 14 / 11 | ne / ne |
+| `after` 48 and 64 | 2 / 3 | 65 to 74 | 0.00 to 0.20 | 3 to 17 | 9 to 20 | ne |
 
-- Hledání klíč vrací skoro všude (0,66 až 0,93), kromě `after`. Brána padá na baterii: 345 až 490 odložených písmen je pro E málo (u čtečky prošla až na ~1 000 písmenech). **Měřidlo je na délce proudů `qo`, `bench`, `dy` a `after` slepé**; ty filtry se na rukopisu nepouštějí a verdikt pro ně je „nerozhodnuto“.
-- V obou rukou projde jen `gallows` K48. Rodina, kterou jsem chtěla soudit jako celek (5 filtrů × 2 K = 10 pohledů), se tím smrskla na jeden pohled.
+- The key search returns almost everywhere (0.66 to 0.93), except for `after`. The gate fails on the battery: 345 to 490 held-out letters are too few for E (for the reader it passed only at ~1,000 letters). **The measure is blind at the stream length of `qo`, `bench`, `dy` and `after`**; those filters are not run on the manuscript and the verdict for them is "nerozhodnuto".
+- Only `gallows` K48 passes in both hands. The family I wanted to judge as a whole (5 filters × 2 K = 10 views) has thereby shrunk to one view.
 
-## Registrace a verdikt předem
+## Registration and the verdict in advance
 
-`registration.json` (sha256 `3b0f2b1f…`, po bráně, před rukopisem, s otisky souborů). Počet pohledů řečený předem: 10 (20 buněk). Čte jen pohled přečtený proti oběma nulám v obou rukou, jehož nejnižší z je navíc odlehlé proti celé rodině (aspoň 3,5 robustní odchylky nad mediánem); nejlepší filtr se po pohledu nevybírá. Protože na rukopis jde jediný pohled, rodina nemá rozptyl a kritérium odlehlosti splnit nejde: verdikt může být jen „ne“ (nepřečteno v obou rukou), nebo „nerozhodnuto“ (přečteno, ale rodina příliš malá). To je v registraci zapsané před během.
+`registration.json` (sha256 `3b0f2b1f…`, after the gate, before the manuscript, with file fingerprints). Number of views stated in advance: 10 (20 cells). Only a view read against both nulls in both hands counts as read, and its lowest z must in addition be an outlier against the whole family (at least 3.5 robust deviations above the median); the best filter is not chosen after seeing the view. Because only a single view goes to the manuscript, the family has no spread and the outlier criterion cannot be met: the verdict can only be "ne" (not read in both hands) or "nerozhodnuto" (read, but the family too small). This is written in the registration before the run.
 
-## Rukopis
+## Manuscript
 
-`manuscript.jsonl`, `manuscript_run.txt`; filtr `gallows`, K48:
+`manuscript.jsonl`, `manuscript_run.txt`; filter `gallows`, K48:
 
-| ruka | vybraných slov / typů | odložených písmen | C \| z `order` / `subset` \| nad | E \| z \| nad | `order` čtečky |
+| hand | selected words / types | held-out letters | C \| z `order` / `subset` \| above | E \| z \| above | reader's `order` |
 |---|---|---|---|---|---|
-| 2 | 1 956 / 571 | 550 | −4,73 \| −0,8 / −0,6 \| 1 / 4 | 0,34 \| −1,2 / −1,1 \| 0 / 0 | z +0,2 / +0,3, nad 15 / 13 |
-| 3 | 2 784 / 1 057 | 565 | −4,61 \| +0,5 / +0,8 \| 16 / 16 | 0,38 \| −0,4 / −0,3 \| 4 / 5 | z +0,3 / +0,1, nad 13 / 11 |
+| 2 | 1,956 / 571 | 550 | −4.73 \| −0.8 / −0.6 \| 1 / 4 | 0.34 \| −1.2 / −1.1 \| 0 / 0 | z +0.2 / +0.3, above 15 / 13 |
+| 3 | 2,784 / 1,057 | 565 | −4.61 \| +0.5 / +0.8 \| 16 / 16 | 0.38 \| −0.4 / −0.3 \| 4 / 5 | z +0.3 / +0.1, above 13 / 11 |
 
-**Verdikt podle registrace: ne** („not so, and the gate read the plant of that view in both hands“) pro slova se šibenicí, K48, 12 stran, obě ruce. Proud slov se šibenicí leží v nulách, v ruce 2 dokonce pod nimi (E pod všemi 40 losy): pořadí slov se šibenicí uvnitř řádku ani výběr právě těchto slov nedává baterii nic, co nedá jiná podmnožina stejného tvaru. Pro `qo-`, lavici, `-dy` a „za `daiin` …“: **nerozhodnuto**, neměřeno.
+**Verdict according to the registration: ne** ("not so, and the gate read the plant of that view in both hands") for the words with a gallows, K48, 12 pages, both hands. The stream of words with a gallows lies within the nulls, in hand 2 even below them (E below all 40 draws): neither the order of the words with a gallows within a line nor the selection of exactly these words gives the battery anything that another subset of the same shape does not give. For `qo-`, the bench, `-dy` and "after `daiin` …": **nerozhodnuto**, not measured.
 
-Co řešič píše (ruka 2): „ueuatostrcdmamdueuccuadaeeuittatccoauocitttutaiimstiiiieuieettteeoiacmereuericuortassre“.
+What the solver writes (hand 2): "ueuatostrcdmamdueuccuadaeeuittatccoauocitttutaiimstiiiieuieettteeoiacmereuericuortassre".
 
-## Ukázka na slovech
+## Demo on words
 
-`show_run.txt`: tři řádky f66r, klíč ruky 2 (šibenice, K48), vedle klíč jednoho losu nuly `order`. `-` = slovo filtr nečte (pod touhle osou vodicí krok), `.` = filtr ho čte, ale jeho třída není mezi 48 třídami klíče. f66r není stránka ruky 2; na f66r se nehledalo.
+`show_run.txt`: three lines of f66r, the key of hand 2 (gallows, K48), next to the key of one draw of the `order` null. `-` = the filter does not read the word (under this axis a guiding step), `.` = the filter reads it, but its class is not among the 48 classes of the key. f66r is not a page of hand 2; no search was run on f66r.
 
 ```
 f66r.54   slovo      čte filtr   třída                  klíč  nula
@@ -105,25 +105,25 @@ f66r.56   dsheol okaiin sheodaiin
           klíč: -r-           nula: -u-
 ```
 
-Filtr „šibenice“ na `f66r.54` vybere všech osm slov, takže tam nic neprosívá; klíč lázní z nich přečte tři a z `f66r.55` jedno ze sedmi vybraných.
+The "gallows" filter selects all eight words on `f66r.54`, so nothing is sieved there; the key of the bath section (hand 2) reads three of them and one of the seven selected words of `f66r.55`.
 
-## Kde se to láme a jedna hypotéza z místa textu
+## Where it breaks and one hypothesis from the place in the text
 
-- Síto stojí na tom, že vybraná slova jsou řídká a zbytek kroky. Na `f66r.54` a `.55` má šibenici 15 slov ze 16: v žvatlavých řádcích filtr „šibenice“ žádným sítem není, a `f66r.56` (`dsheol okaiin sheodaiin`) naopak nechá jedno slovo ze tří. Výběr se tedy po řádcích mění od „všechno“ po „skoro nic“.
-- > ?? Hypotéza (moje, neměřená): jediné slovo `f66r.55`, které filtr nečte, je `chctho`, a to šibenici má, jen vepsanou do lavice (`cth`). Počítá-li se i ta, nese šibenici každé slovo řádků `.54` a `.55`; lavice s vysokým znakem by pak nebyla „slovo bez šibenice“, ale tatáž šibenice v jiném stavu (jiný disk nebo kvadrant). Zkouška na místě: projít řádky f66r a zapsat, kde stojí slova úplně bez šibenice (`dsheol` a `sheodaiin` na `.56`). Kdyby stála jen na kraji řádku nebo u švu odstavce, je „slovo bez šibenice“ značka místa v řádku, ne krok ani písmeno; kdyby stála kdekoli, hypotéza padá.
+- The sieve rests on the selected words being sparse and the rest steps. On `f66r.54` and `.55` 15 words out of 16 have a gallows: in the babbling lines the "gallows" filter is no sieve at all, and `f66r.56` (`dsheol okaiin sheodaiin`) on the contrary leaves one word out of three. So the selection changes from line to line, from "everything" to "almost nothing".
+- > ?? Hypothesis (mine, not measured): the only word of `f66r.55` that the filter does not read is `chctho`, and it does have a gallows, only written into a bench (`cth`). If that one is counted too, every word of lines `.54` and `.55` carries a gallows; the bench gallows would then not be a "word without a gallows" but the same gallows in a different state (another disc or quadrant). A test in place: go through the lines of f66r and write down where the words entirely without a gallows stand (`dsheol` and `sheodaiin` on `.56`). If they stood only at the edge of a line or at the seam of a paragraph, the "word without a gallows" is a mark of place in the line, not a step or a letter; if they stood anywhere, the hypothesis fails.
 
-## Co jsem neudělala nebo zúžila
+## What I did not do or narrowed
 
-- **Délka a osy** podle zúžení koordinátorky po zkoušce 1: jen 12 stran, osa „vynechat“, K48 / K64, jednotka dvojice bez sjednocení, latina. Delší text (20 stran), na kterém by proudy `qo`, `bench` a `dy` měly ~1,7× víc písmen a brána by možná prošla, jsem nepouštěla.
-- **Čtyři filtry z pěti nejsou na rukopisu měřené** (brána). Rodinový verdikt se proto nekonal; zbyl jeden pohled.
-- **Nula `subset` se s filtrem překrývá** (výš).
-- **Plant u `after`:** vybrané slovo, které je samo jedním z pěti spouštěčů, zůstává rukopisné (jeho změna by posunula, co je vybráno za ním) a čte se jako šum.
-- **Plant u šibenic:** tvář třídy, která má šibenici jen na začátku, na místě prvního slova odstavce filtrem neprojde (ztracené písmeno, lokální chyba; pár míst na úsek).
-- Jedno semínko, jeden plant na buňku, jen podoba plantu `free` bez chyb.
+- **Length and axes** according to the coordinator's narrowing after trial 1: only 12 pages, the axis "leave out", K48 / K64, unit pair without unification, Latin. I did not run a longer text (20 pages), on which the streams of `qo`, `bench` and `dy` would have ~1.7× more letters and the gate might have passed.
+- **Four filters out of five are not measured on the manuscript** (the gate). A family verdict therefore did not take place; one view remained.
+- **The `subset` null overlaps with the filter** (above).
+- **Plant for `after`:** a selected word that is itself one of the five triggers stays from the manuscript (changing it would shift what is selected after it) and is read as noise.
+- **Plant for the gallows:** the face of a class that has the gallows only at the beginning does not pass the filter at the place of the first word of a paragraph (a lost letter, a local error; a few places per section).
+- One seed, one plant per cell, only the form of the plant `free` without errors.
 
-## Jak to pustit
+## How to run it
 
-Z `data/`, jeden proces; buňky se připisují do `.jsonl`, hotové se přeskakují, po `--minutes` konec (pustit znovu):
+From `data/`, one process; cells are appended to `.jsonl`, finished ones are skipped, after `--minutes` it ends (run again):
 
 ```
 X="PYTHONPATH=../scripts:../workbench/b0/2026-11-25_poradi:../workbench/b0/2026-12-04_kmen:../workbench/b0/2026-12-05_homofon"
@@ -134,6 +134,6 @@ env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-05_homofon/sieve_run.p
 env $X ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-05_homofon/sieve_show.py > results/2026-12-05_selection_sieve/show_run.txt
 ```
 
-Testy z `data/` s cestami výš: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest ../workbench/b0/2026-12-05_homofon/test_sieve_common.py -q` (7).
+Tests from `data/` with the paths above: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest ../workbench/b0/2026-12-05_homofon/test_sieve_common.py -q` (7).
 
-Výpočet: brána 48 min, rukopis 5,5 min, jeden proces; asi 0,9 jádro-hodiny (x86).
+Computation: gate 48 min, manuscript 5.5 min, one process; about 0.9 core-hours (x86).

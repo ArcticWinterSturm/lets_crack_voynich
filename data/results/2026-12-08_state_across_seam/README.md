@@ -3,225 +3,225 @@
 ```toml
 jmeno = "state_across_seam"
 datum = 2026-12-08
-co = "Čtečky „slovo se nečte pevnou tabulkou, ale ve stavu, který nechalo slovo před: konec slova i − 1 nastaví kolo pro slovo i a šev je otisk toho přechodu“. Čtyři rodiny: stav posouvá klíč (S1, S1A), stav vybírá tabulku (S2A, S2K, S2P, S2M, S2E), písmeno je přechod sám (S3, S3W), skrytý stav s pamětí (S4W, S4E, S4WE); a ke každému pravidlu otázka, jestli text jím psaný má šev knihy"
-otazka = "Dá se souvislý úsek jedné ruky přečíst jako jazyk, když se slovo čte ve stavu daném koncem předchozího slova? A má text psaný takovým pravidlem šev o síle knihy?"
-mira = "C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložených stránkách; u plantu navíc písmena zpět, skóre nalezeného klíče proti zasazenému a profil proti rukopisu: šev v bitech (I(poslední jednotka slova před; první jednotka slova) uvnitř řádků minus totéž po zamíchání řádků) a lavice na začátku slova po `-n -r -s` proti po `-y -o`"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním a vlastním během řešiče: `line` (vnitřní slova řádku v novém pořadí), `seam` (slova stránky rozdaná mezi místa slov se stejnou první jednotkou, poslední jednotkou a předávaným stavem; u S1A, S2A, S3, S3W výměny úseků 1 až 4 slov se stejným začátkem a předávaným stavem), `adjust` (úpravy rozdané mezi slova stránky se stejným kmenem a stejným stavem), `halves` (stavy posunuté o jedno slovo), u S4W `r2_order`"
-kontrola = "plant = latina psaná týmž pravidlem slovy úseku na jeho tvar, bez výplně a bez chyb písaře; sonda síly, brána (všechny nuly, dvě semínka hledání), registrace před rukopisem. Syrový text: plant přečten v obou rukou pod oběma semínky u 10 z 30 pohledů (S1A × 5, S2A × 3, S2K se složkami úpravy, S2E), zpět 0,92 až 1,00; úsek s f66r u žádného. Křížová kontrola: čtečky bez stavu (I422, I430) planty se stavem nepřečtou a naopak. Dodatek na očištěném textu: plant přečten u všech 18 pohledů"
-skript = "workbench/b0/2026-12-08_stav/state_run.py (společné state_common.py; díly pro pool state_pool.py, ukázka state_show.py, testy test_state_common.py)"
-commit = "viz git log"
+co = "Readers \"a word is not read by a fixed table but in a state that the word before left: the ending of word i − 1 sets the wheel for word i and the seam is the imprint of that transition\". Four families: the state shifts the key (S1, S1A), the state selects the table (S2A, S2K, S2P, S2M, S2E), the letter is the transition itself (S3, S3W), a hidden state with memory (S4W, S4E, S4WE); and for each rule the question whether a text written by it has the seam of the book"
+otazka = "Can a continuous section of one hand be read as a language when a word is read in a state given by the ending of the previous word? And does a text written by such a rule have a seam of the strength of the book?"
+mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; for the plant also letters back, the score of the found key against the planted one and the profile against the manuscript: the seam in bits (I(last unit of the word before; first unit of the word) within lines minus the same after shuffling the lines) and the bench at the start of a word after `-n -r -s` against after `-y -o`"
+nula = "same code, 20 draws each, every draw with its own search and its own solver run: `line` (inner words of a line in a new order), `seam` (words of a page dealt among the places of words with the same first unit, last unit and passed state; for S1A, S2A, S3, S3W exchanges of sections of 1 to 4 words with the same start and passed state), `adjust` (edits dealt among words of a page with the same stem and the same state), `halves` (states shifted by one word), for S4W `r2_order`"
+kontrola = "plant = Latin written by the same rule with the words of the section to its shape, without filler and without scribe errors; strength probe, gate (all nulls, two search seeds), registration before the manuscript. Raw text: the plant read in both hands under both seeds for 10 of 30 views (S1A × 5, S2A × 3, S2K with components of the edit, S2E), back 0.92 to 1.00; the section with f66r for none. Cross check: readers without a state (I422, I430) do not read plants with a state and vice versa. Addendum on cleaned text: the plant read for all 18 views"
+skript = "workbench/b0/2026-12-08_stav/state_run.py (shared state_common.py; pieces for the pool state_pool.py, demo state_show.py, tests test_state_common.py)"
+commit = "see git log"
 verdikt = "ne (10 pohledů syrového textu a 18 pohledů dodatku na očištěném textu, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. Žádný plant se stavem nemá šev o síle knihy (nejvýš tři čtvrtiny, na očištěném textu v jedné ruce 0,83) a vazbu lavice na konec `-n -r -s` na syrovém textu nejvýš ze třetiny. Nerozhodnuto: S1 s posunem úpravy, S2P, S2M (plant nepřečten), celý úsek s f66r; S3 a S4 na rukopis nešly"
-vysledek = "rukopis, syrový text: C i E nad všemi 20 losy všech nul v 0 ze 40 buněk; C −4,41 až −4,96, E 0,31 až 0,48 (nuly C −4,29 až −4,91; planty C −3,19 až −3,51, E 0,56 až 0,80). C samo nad všemi 20 losy: `halves` 13 ze 40, `line` 5, `seam` 1, `adjust` 0 z 8. Šev: rukopis +0,297 / +0,272 bitu (ruka 2 / 3), planty S1, S2K, S2E, S2P, S4 do +0,03, S1A +0,02 až +0,20, S2A `last` +0,21 / +0,18; největší kus švu knihy (ruka 2 0,55, ruka 3 0,43) je jediná dvojice `-y` → `q-`, kterou planty nemají (třetina počtu, 0,99 až 1,20× nad náhodou; S1A `last` v ruce 3 1,63× z losu klíče). Dodatek: 0 ze 72 buněk, C −4,03 až −4,89, E 0,32 až 0,47; C nad všemi 20 losy `halves` 36 ze 72, `line` 18, `seam` 3, `adjust` 0 z 12"
+vysledek = "manuscript, raw text: C and E above all 20 draws of all nulls in 0 of 40 cells; C −4.41 to −4.96, E 0.31 to 0.48 (nulls C −4.29 to −4.91; plants C −3.19 to −3.51, E 0.56 to 0.80). C alone above all 20 draws: `halves` 13 of 40, `line` 5, `seam` 1, `adjust` 0 of 8. Seam: manuscript +0.297 / +0.272 bits (hand 2 / 3), plants S1, S2K, S2E, S2P, S4 up to +0.03, S1A +0.02 to +0.20, S2A `last` +0.21 / +0.18; the largest piece of the seam of the book (hand 2 0.55, hand 3 0.43) is the single pair `-y` → `q-`, which the plants do not have (a third of the count, 0.99 to 1.20× above chance; S1A `last` in hand 3 1.63× from the draw of the key). Addendum: 0 of 72 cells, C −4.03 to −4.89, E 0.32 to 0.47; C above all 20 draws `halves` 36 of 72, `line` 18, `seam` 3, `adjust` 0 of 12"
 fakta = ["I438", "I439", "I440"]
 soubory = ["registration.json", "plant.jsonl", "cross.jsonl", "manuscript.jsonl", "profiles_run.txt", "seam_pairs_run.txt", "gate_run.txt", "cross_run.txt", "manuscript_run.txt", "verdict_run.txt", "show_f66r_S1A_end7_run.txt", "show_hand2_S1A_end7_run.txt", "show_hand2_S2A_last_run.txt", "registration_addition.json", "verdict_addition_run.txt", "show_hand2_clean_S2A_last_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev stav_1208), 8. a 9. 12. 2026"
+vyplneno = "builder (branch stav_1208), 8 and 9 Dec 2026"
 ```
 
-**Odkud zadání.** Hypotéza z lomu čtečky dvou písmen na slovo (I430, 8. 12. 2026: rukopis stojí nad nulou `halves` a nad `adjust` ne) a nezávisle vnější čtenářky; není to teze RemoteFoxe. Jeho jsou dvě věty, na kterých hypotéza staví, doslova: 14. 11. 2026 19:41 (chat agentky kola) „sev je ocividne otisk stavu, to uz se merilo nekolikrat.“; a o kole (znění z I338) „otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik“. Že stav nese konec předchozího slova, že posouvá klíč nebo vybírá tabulku a všechny osy níž jsou od stavitelek a čtenářky. Očištěný text jako osa a „lavice přenastaví stav“ jsou návrh čtenářky z dohledu během stavby, předaný zadáním dodatku.
+**Where the assignment came from.** A hypothesis from the break of the reader of two letters per word (I430, 8 Dec 2026: the manuscript stands above the null `halves` and not above `adjust`) and independently of the outer reader; it is not RemoteFox's thesis. Two sentences of his on which the hypothesis builds, verbatim: 14 Nov 2026 19:41 (chat of the wheel agent) "the seam is obviously an imprint of state, that's been measured several times already."; and about the wheel (wording from I338) "turn the wheel after every sign you write … the sign would tell me by how much". That the state is carried by the ending of the previous word, that it shifts the key or selects a table, and all the axes below are from the builders and the reader. The cleaned text as an axis and "the bench resets the state" are a proposal of the reader from the oversight during the build, passed on by the assignment of the addendum.
 
-**Výsledek:** ne. Žádný z 10 registrovaných pohledů syrového textu rukopis nečte (0 ze 40 buněk; planty téhož tvaru čtečky vracejí z 0,92 až 1,00 písmen a čtou jako latinu). Na očištěném textu (dodatek: `l`-slova rozříznutá, první řádek odstavce ven, lavice rozepsaná, lavice jako přenastavení stavu) nečte žádný z 18 pohledů (0 ze 72 buněk). A hlavní zkouška navíc dopadla proti hypotéze v té podobě, jak byla zadaná: **žádný postup se stavem nevyrobí šev o síle knihy**. Rukopis má +0,297 (ruka 2) a +0,272 bitu (ruka 3); planty, kde stav posouvá nebo vybírá tabulku úprav (S1, S2K, S2E, S2P) a kde je stav skrytý (S4), mají do +0,03, tedy nic; nejblíž jsou S2A `last` (+0,214 / +0,182, tedy 0,72 / 0,67 švu rukopisu) a S1A (`last` +0,161 / +0,201, tedy 0,54 / 0,74), nejvýš tři čtvrtiny. **Lavici po `-n -r -s`** (ruka 2: 0,46 proti 0,08 po `-y -o`) nevyrobí žádný v síle knihy; nejvýš třetinu rozdílu mají S2A `end3` (0,23 proti 0,09) a S2A `last` (0,22 proti 0,08), u ostatních je rozdíl malý, žádný, nebo obrácený.
+**Result:** ne. None of the 10 registered views of the raw text reads the manuscript (0 of 40 cells; plants of the same shape are returned by the reader from 0.92 to 1.00 letters and read as Latin). On the cleaned text (addendum: `l`-words cut, the first line of a paragraph out, the bench written out, the bench as a resetting of the state) none of the 18 views reads (0 of 72 cells). And the main test turned out against the hypothesis in the form in which it was given: **no procedure with a state produces a seam of the strength of the book**. The manuscript has +0.297 (hand 2) and +0.272 bits (hand 3); plants where the state shifts or selects the table of edits (S1, S2K, S2E, S2P) and where the state is hidden (S4) have up to +0.03, that is nothing; closest are S2A `last` (+0.214 / +0.182, that is 0.72 / 0.67 of the seam of the manuscript) and S1A (`last` +0.161 / +0.201, that is 0.54 / 0.74), at most three quarters. **The bench after `-n -r -s`** (hand 2: 0.46 against 0.08 after `-y -o`) is produced by none at the strength of the book; at most a third of the difference is had by S2A `end3` (0.23 against 0.09) and S2A `last` (0.22 against 0.08), for the others the difference is small, none, or reversed.
 
-| | šev nad zamíchanými řádky, bity: ruka 2 / ruka 3 | lavice po `-n -r -s` / po `-y -o`, ruka 2 |
+| | seam above shuffled lines, bits: hand 2 / hand 3 | bench after `-n -r -s` / after `-y -o`, hand 2 |
 |---|---|---|
-| **rukopis** | **+0,297 / +0,272** | **0,46 / 0,08** |
-| plant S2A `last` (L = g(kotva kmene, poslední jednotka slova před)) | +0,214 / +0,182 | 0,22 / 0,08 |
-| plant S1A (kotva + posun stavu), stav `last` / `end7` / `mask` / `anchor` | +0,161 / +0,201; +0,090 / +0,127; +0,045 / +0,074; +0,020 / +0,023 | 0,18 / 0,05; 0,15 / 0,05; 0,02 / 0,19; 0,39 / 0,37 |
-| plant S2A `end7`, `end3` | +0,043 / +0,067; +0,070 / +0,102 | 0,25 / 0,13; 0,23 / 0,09 |
-| plant S3 `last` / `fine` (písmeno za šev) | +0,175 / +0,170 | 0,12 / 0,08 |
-| plant S3W `last` / `fine` (šev + kmen) | +0,255 / +0,133 (plant čtečka nevrací) | 0,05 / 0,09 |
-| planty S1 (kotva + posun úpravy + posun stavu) | +0,008 až +0,025 | 0,08 až 0,11 / 0,04 až 0,06 |
-| planty S2K (tabulka posunů úprav podle stavu) | +0,002 až +0,026 | 0,04 až 0,12 / 0,05 až 0,11 |
-| planty S2P, S2M, S2E (úprava nebo kmen čtené švem) | +0,006 až +0,031 | 0,03 až 0,13 / 0,05 až 0,11 |
-| planty S4W, S4E, S4WE (skryté místo na řadě) | −0,004 až +0,007 | 0,03 až 0,08 / 0,04 až 0,07 |
-| planty bez stavu (`K0` = I422, `A0` = I430) | +0,000 až +0,009 | 0,04 až 0,06 / 0,03 až 0,05 |
+| **manuscript** | **+0.297 / +0.272** | **0.46 / 0.08** |
+| plant S2A `last` (L = g(anchor of the stem, last unit of the word before)) | +0.214 / +0.182 | 0.22 / 0.08 |
+| plant S1A (anchor + shift of the state), state `last` / `end7` / `mask` / `anchor` | +0.161 / +0.201; +0.090 / +0.127; +0.045 / +0.074; +0.020 / +0.023 | 0.18 / 0.05; 0.15 / 0.05; 0.02 / 0.19; 0.39 / 0.37 |
+| plant S2A `end7`, `end3` | +0.043 / +0.067; +0.070 / +0.102 | 0.25 / 0.13; 0.23 / 0.09 |
+| plant S3 `last` / `fine` (letter for the seam) | +0.175 / +0.170 | 0.12 / 0.08 |
+| plant S3W `last` / `fine` (seam + stem) | +0.255 / +0.133 (the reader does not return the plant) | 0.05 / 0.09 |
+| plants S1 (anchor + shift of the edit + shift of the state) | +0.008 to +0.025 | 0.08 to 0.11 / 0.04 to 0.06 |
+| plants S2K (table of shifts of edits by state) | +0.002 to +0.026 | 0.04 to 0.12 / 0.05 to 0.11 |
+| plants S2P, S2M, S2E (edit or stem read by the seam) | +0.006 to +0.031 | 0.03 to 0.13 / 0.05 to 0.11 |
+| plants S4W, S4E, S4WE (hidden place on the row) | −0.004 to +0.007 | 0.03 to 0.08 / 0.04 to 0.07 |
+| plants without a state (`K0` = I422, `A0` = I430) | +0.000 to +0.009 | 0.04 to 0.06 / 0.03 to 0.05 |
 
-**Co nejbližším dvěma chybí na slovech** (`seam_pairs_run.txt`, dvojice poslední jednotka → první jednotka uvnitř řádků; počet, kolikrát nad náhodou):
+**What the closest two lack on words** (`seam_pairs_run.txt`, pair last unit → first unit within lines; count, how many times above chance):
 
-| dvojice | rukopis, ruka 2 | plant S2A `last` | plant S1A `last` | rukopis, ruka 3 | plant S2A `last` | plant S1A `last` |
+| pair | manuscript, hand 2 | plant S2A `last` | plant S1A `last` | manuscript, hand 3 | plant S2A `last` | plant S1A `last` |
 |---|---|---|---|---|---|---|
-| `-y` → `q-` | 855, 1,69× (+0,162 bitu z +0,297) | 248, 0,99× | 272, 1,03× | 717, 1,77× (+0,117 z +0,272) | 166, 1,04× | 241, 1,63× |
-| `-y` → `l-` | 199, 1,61× | 82, 0,78× | 65, 0,40× | 204, 1,28× | 87, 0,70× | 84, 0,90× |
-| `-ain` → `ch-` | 95, 2,08× | 45, 0,86× | 37, 0,97× | 71, 1,62× | 43, 0,77× | 28, 0,71× |
-| `-aiin` → `ch-` | 64, 2,19× | 41, 1,06× | 14, 0,50× | 184, 1,73× | 50, 0,53× | 170, 1,38× |
-| `-l` → `k-` | 38, 3,43× | 2, 0,65× | 11, 2,31× | 52, 3,65× | 7, 0,94× | 3, 0,47× |
-| `-o` → `l-` | (pod 8) | | | 65, 5,35× | 15, 1,17× | 8, 0,99× |
-| `-s` → `aiin-` | 8, 15,8× | 2, 1,32× | 0 | 26, 12,4× | 3, 0,84× | 13, 2,25× |
-| `-r` → `aiin-` | 9, 6,52× | 0 | 3, 1,17× | 33, 6,91× | 2, 0,29× | 29, 3,06× |
+| `-y` → `q-` | 855, 1.69× (+0.162 bits of +0.297) | 248, 0.99× | 272, 1.03× | 717, 1.77× (+0.117 of +0.272) | 166, 1.04× | 241, 1.63× |
+| `-y` → `l-` | 199, 1.61× | 82, 0.78× | 65, 0.40× | 204, 1.28× | 87, 0.70× | 84, 0.90× |
+| `-ain` → `ch-` | 95, 2.08× | 45, 0.86× | 37, 0.97× | 71, 1.62× | 43, 0.77× | 28, 0.71× |
+| `-aiin` → `ch-` | 64, 2.19× | 41, 1.06× | 14, 0.50× | 184, 1.73× | 50, 0.53× | 170, 1.38× |
+| `-l` → `k-` | 38, 3.43× | 2, 0.65× | 11, 2.31× | 52, 3.65× | 7, 0.94× | 3, 0.47× |
+| `-o` → `l-` | (below 8) | | | 65, 5.35× | 15, 1.17× | 8, 0.99× |
+| `-s` → `aiin-` | 8, 15.8× | 2, 1.32× | 0 | 26, 12.4× | 3, 0.84× | 13, 2.25× |
+| `-r` → `aiin-` | 9, 6.52× | 0 | 3, 1.17× | 33, 6.91× | 2, 0.29× | 29, 3.06× |
 
-Přes polovinu švu knihy v ruce 2 (0,55) a přes dvě pětiny v ruce 3 (0,43) je jediná dvojice: po slově na `-y` začíná další slovo na `q`. Planty mají slov na `q-` po `-y` třetinu a bez přebytku. Důvod je ve stavbě čtečky: předpona `qo` je v S1A a S2A součást úpravy, která písmeno nenese, a pisatel ji klade podle četnosti slova, ne podle stavu; šev plantu pak leží na náhodných dvojicích, které dal klíč (ruka 3, S1A `last`: `-y` → `q-` 1,63× a `-r` → `aiin-` 3,06× vyšly z klíče samy, v ruce 2 týž pohled ne). Druhá věc, která chybí celá: silné švy před rodinou `a` (`-s`, `-r` → `aiin-`, `ain-`, `ar-`, `al-`) a `l-` po `-y` / `-o`.
+More than half of the seam of the book in hand 2 (0.55) and more than two fifths in hand 3 (0.43) is a single pair: after a word in `-y` the next word begins with `q`. Plants have a third as many words in `q-` after `-y` and without an excess. The reason is in the build of the reader: the prefix `qo` is in S1A and S2A a part of the edit, which does not carry the letter, and the writer places it according to the frequency of the word, not according to the state; the seam of the plant then lies on random pairs that the key gave (hand 3, S1A `last`: `-y` → `q-` 1.63× and `-r` → `aiin-` 3.06× came out of the key itself, in hand 2 the same view does not). The second thing that is missing entirely: the strong seams before the family `a` (`-s`, `-r` → `aiin-`, `ain-`, `ar-`, `al-`) and `l-` after `-y` / `-o`.
 
-**Meze:**
+**Limits:**
 
-- Jen latina (plant, hledání klíče i baterie); první čtení slova z `box.sources`; 12 stran ruky 2 a ruky 3, text ZL.
-- Jeden klíč na úsek, stav jen z jedné vlastnosti slova těsně před; stav z víc slov zpět a klíč měnící se po stránce čtečky nevidí.
-- Kotva kmene jen pravidlem `tall`; kmen bez znaku řady (`ch`, `sh`, rodina `a`, lavice) má jedno hledané místo podle první jednotky.
-- Nerozhodnuté, ne vyvrácené: S1 (posun úpravy i stavu; hledání klíč nevrací ani s pětinásobným rozpočtem, nalezený klíč skóruje 1,2 až 1,4 bitu na písmeno pod zasazeným), S2K s celou úpravou a se stavy `end2`, `end6`, S1A se stavem `anchor` (hledání); S2P a S2M (nalezený klíč skóruje nad zasazeným: mez textu); celý úsek f57r + f88v → f66r (218 učicích slov, žádný plant sondou neprošel).
-- S3, S3W a S4 na rukopis nešly (oddíl níž); o rukopisu tu o nich není nic nového.
-- Míra švu je plug-in odhad na 12 stranách (rukopis +0,297 / +0,272); číslo knihy z I145 (+0,190 na 28 393 dvojicích) je jiný text a jiné čtení lavic, srovnávám jen plant s rukopisem téhož úseku týmž kódem. Jeden plant na pohled; šev plantu závisí na vylosovaném klíči (týž pohled dá v ruce 2 a 3 +0,09 a +0,13).
-- Pisatel plantu nemá vlastní zálibu ve slově po koncovce: losuje podle četnosti. Šev plantu je tedy jen to, co vyrobí pravidlo; plant s pisatelem, který by šev rukopisu napodobil volbou mezi homofony, by šev měl, ale o pravidle by to nic neřeklo.
-- Řádky sondy a brány syrového textu spočítal pool se `state_common.py` před přidáním os `clean` a `bench`; ty se syrového pohledu nedotýkají a registrace nese otisky souborů v konečné podobě.
+- Latin only (plant, key search and battery); first reading of the word from `box.sources`; 12 pages of hand 2 and hand 3, text ZL.
+- One key per section, the state from only one property of the word right before; a state from more words back and a key changing per page the reader does not see.
+- The anchor of the stem only by the rule `tall`; a stem without a row sign (`ch`, `sh`, family `a`, bench) has one searched place by the first unit.
+- Undecided, not refuted: S1 (shift of the edit and of the state; the search does not return the key even with a fivefold budget, the found key scores 1.2 to 1.4 bits per letter below the planted one), S2K with the whole edit and with states `end2`, `end6`, S1A with the state `anchor` (search); S2P and S2M (the found key scores above the planted one: a limit of the text); the whole section f57r + f88v → f66r (218 training words, no plant passed the probe).
+- S3, S3W and S4 did not go to the manuscript (section below); about the manuscript there is nothing new about them here.
+- The measure of the seam is a plug-in estimate on 12 pages (manuscript +0.297 / +0.272); the number of the book from I145 (+0.190 on 28,393 pairs) is another text and another reading of the benches, I compare only the plant with the manuscript of the same section by the same code. One plant per view; the seam of the plant depends on the drawn key (the same view gives in hand 2 and 3 +0.09 and +0.13).
+- The writer of the plant has no liking of its own for a word after an ending: it draws by frequency. The seam of the plant is thus only what the rule produces; a plant with a writer who would imitate the seam of the manuscript by choosing among homophones would have a seam, but that would say nothing about the rule.
+- The lines of the probe and gate of the raw text were computed by the pool with `state_common.py` before the axes `clean` and `bench` were added; they do not touch the raw view and the registration carries the fingerprints of the files in their final form.
 
-## Čím se to liší od změřeného
+## How it differs from what was measured
 
-Čtenáři se stavem padli už 18. až 24. 11. Žádný z nich neměl kmen jako kotvu na řadě prstence 2, bránu C + E s plantem téhož tvaru psaným vlastními slovy úseku, nuly `adjust`, `halves` a nulu, která drží šev, ani hledání z I431 a I434; klíč se tehdy učil a četl na týchž stránkách.
+Readers with a state already failed on 18 to 24 Nov. None of them had the stem as an anchor on the row of ring 2, the gate C + E with a plant of the same shape written with the words of the section itself, the nulls `adjust`, `halves` and a null that keeps the seam, nor the search from I431 and I434; the key was then learned and read on the same pages.
 
-| co | co četlo | čím se liší tahle stavba | co s tím tady |
+| what | what read | how this build differs | what here |
 |---|---|---|---|
-| I369, `2026-11-24_last_orders`; I148, I149 | poloha kola z vlastnosti slova těsně před × krok 1 až 16, pořadí abecedy ze seznamu 191, symbol = řez slova `core` / `front`; plant přečten v 671 dílech ze 672. I148 nerozhodnuto (kontrola neprošla), I149 rám jako stav | tam posun = krok × číselná vlastnost, tady volná hodnota pro každou třídu konce; tam pořadí ze seznamu, tady hledané; tam symbol slova bez kmene, tady kotva kmene na řadě; tam jen nula „slova řádku jinak“ | S1A a S2A zůstaly a šly na rukopis |
-| I358, I359, I360 (`state_sweep`, `untwist_*`) | tabulka pootočená o násobek viditelné vlastnosti slov před; třetina kusů nesouzená | totéž co výš | – |
-| I412 (kapacita úpravy), I421, čtečka `E` v I430 | úprava při známém kmeni nese 1,8 až 1,9 bitu; úprava sama jako písmeno bez stavu | I412 není čtečka; S2E kmen nečte vůbec a úpravu čte ve stavu | S2E zůstalo |
-| I368, řez `across` | koncovka slova + přední kus dalšího slova = jeden symbol, jádro druhý; plant zpět z 1,00; rukopis +0,074 bitu nad slovy řádku v jiném pořadí, „tolik dělá šev“ | to je jádro S3W; nové by byla jen nula, která šev drží, a přísnější nula z „ne“ čtení neudělá | **zaříznuto**: S3 a S3W na rukopis nešly; brána S3 je tu jen jako řádek o plantu |
-| I338, I146, I147, I342, I366, I367 | symbol = posun po řadě, písmeno je místo, kam se došlo (EM, abeceda popořadě, plant zpět 0,98); krok po slově; autoklíč | to je S4, tady s krokem z kotvy nebo ze složek úpravy a s neznámým pořadím abecedy | **zaříznuto**: S4 na rukopis nešlo, a nemělo by s čím (oddíl Sonda) |
-| I340, I423 | nastavení z první značky řádku nebo stránky; nastavení po úseku | stav tam nenese konec předchozího slova | – |
-| I288, `2026-11-06_seam_autokey` | zobáček na napsaný znak, programy staré VM; šev o síle knihy vyrobí, tvar ne | jiné nástroje; odtud otázka „má plant šev“ | míra švu je tu u každého plantu |
-| I422, I430 (čtečky bez stavu) | kotva + posun → 1 písmeno; kmen → L1, úprava → L2 | bez stavu | `K0` a `A0` v křížové kontrole |
-| větev `jednotky_1208`, rodina K | písmeno = rozdíl kotev sousedních slov, bez paměti | S1A se stavem `anchor` je obecnější (volný posun pro každou kotvu slova před; K je případ posun = −místo) a tady ho hledání nevrátilo; S4 je opak (kotva je krok, písmeno součet kroků) | nepřekrývá se |
+| I369, `2026-11-24_last_orders`; I148, I149 | position of the wheel from a property of the word right before × step 1 to 16, order of the alphabet from the list 191, symbol = cut of the word `core` / `front`; plant read in 671 pieces of 672. I148 undecided (the check did not pass), I149 frame as a state | there shift = step × numeric property, here a free value for each class of ending; there the order from a list, here searched; there a symbol of a word without a stem, here the anchor of the stem on the row; there only the null "words of a line otherwise" | S1A and S2A stayed and went to the manuscript |
+| I358, I359, I360 (`state_sweep`, `untwist_*`) | table turned by a multiple of a visible property of the words before; a third of the pieces not judged | the same as above | – |
+| I412 (capacity of the edit), I421, reader `E` in I430 | the edit at a known stem carries 1.8 to 1.9 bits; the edit itself as a letter without a state | I412 is not a reader; S2E does not read the stem at all and reads the edit in a state | S2E stayed |
+| I368, the cut `across` | word ending + front piece of the next word = one symbol, core the second; plant back from 1.00; manuscript +0.074 bits above the words of a line in another order, "that much does the seam do" | that is the core of S3W; only a null that keeps the seam would be new, and a stricter null does not make a reading from a "no" | **cut**: S3 and S3W did not go to the manuscript; the gate of S3 is here only as a row about the plant |
+| I338, I146, I147, I342, I366, I367 | symbol = shift along the row, the letter is the place reached (EM, alphabet in order, plant back 0.98); step per word; autokey | that is S4, here with the step from the anchor or from the components of the edit and with an unknown order of the alphabet | **cut**: S4 did not go to the manuscript, and would have nothing to go with (section Probe) |
+| I340, I423 | setting from the first mark of a line or page; setting per section | the state there is not carried by the ending of the previous word | – |
+| I288, `2026-11-06_seam_autokey` | beak at a written sign, programs of the old VM; it produces a seam of the strength of the book, the shape not | other tools; hence the question "does the plant have a seam" | the measure of the seam is here for every plant |
+| I422, I430 (readers without a state) | anchor + shift → 1 letter; stem → L1, edit → L2 | without a state | `K0` and `A0` in the cross check |
+| branch `jednotky_1208`, family K | letter = difference of the anchors of neighbouring words, without memory | S1A with the state `anchor` is more general (a free shift for every anchor of the word before; K is the case shift = −place) and here the search did not return it; S4 is the opposite (the anchor is a step, the letter a sum of steps) | does not overlap |
 
-## Jak se čte
+## How it is read
 
-- **Text** z `box.sources`, první čtení slova. Ruka 2 f75r až f80v, ruka 3 f103r až f108v (12 stran), a úsek f57r + f88v → f66r (učí se na f57r a f88v, čte se f66r; f66r je čtení RemoteFoxe). Stránky střídavě: liché učení, sudé odložené.
-- **Stav** slova i je vlastnost slova i − 1: jeho poslední jednotka (`last`), třída konce (`end7`: `dy` / `y` / `n` / `l` / `r` / `s` / jiné; `end6`, `end3`, `end2` hrubší), konec, který píše maska nad `e e o d y` (`mask`, I427), nebo kotva jeho kmene na řadě (`anchor`). Na začátku řádku (`reset line`) nebo jen odstavce (`reset paragraph`) je stav `START`. Osa `opening setting`: první slovo po začátku se nečte, jen předá stav.
-- **S1** L = abeceda[(místo kotvy kmene + posun úpravy + posun stavu) mod 17]; **S1A** bez posunu úpravy (úprava nenese písmeno, jen předává stav); **S2K** posun úpravy má pro každý stav vlastní tabulku; **S2A** L = g(kotva, stav) volnou tabulkou. Kotva jako v I422 (`box.battery.stem_runs`, pravidlo `tall`), kmen bez znaku řady má hledané místo podle první jednotky. Osa `edit`: posun celé úpravy, nebo součet posunů předpony, počtu `e` a konce (`parts`). S1A a S2A přibyly po prvních profilech: s posunem úpravy v součtu třídy slov míchají všechny začátky a plant šev nemá.
-- **S2P** dvě písmena na slovo, L1 = f(kmen), L2 = g(úprava, stav), tedy čtečka I430 s druhou půlkou čtenou švem; **S2M** zrcadlo, L1 = f(kmen, stav), L2 = g(úprava); **S2E** jedno písmeno, L = g(úprava, stav).
-- **S3** jedno písmeno na šev: L = g(stav, začátek slova); začátek `start3` (tři třídy kmenů z I427) nebo `fine` (předpona a první jednotka kmene). **S3W** šev dá jedno písmeno a kmen druhé, proloženě.
-- **S4** skryté místo na řadě: pos_i = (pos_(i−1) + krok(slovo i)) mod 17, L_i = abeceda[pos_i], před prvním slovem řádku (odstavce) pos = 0, takže první slovo je nastavení i text. Krok je místo kotvy (**S4W**), součet posunů složek úpravy (**S4E**), nebo obojí (**S4WE**).
-- **Hledání.** Sčítací klíč: dva starty, lepší podle skóre učicích stránek (přímé horké žíhání z I434 a dva stupně z I431). Volné tabulky: `many_to_one_groups.staged_search`. Chůze S4: kroky a pořadí abecedy žíhané společně na trigramu latiny.
-- **Plant.** Klíč se žíhá tak, aby očekávané podíly typů slov pisatele vyšly jako v úseku; u S1 a S1A jsou posuny stavů dané, navzájem různé (žíhané vyjdou všechny stejné a plant je bez stavu). Pisatel jde slovo za slovem, stav zná z posledního napsaného slova a losuje podle četnosti slovo úseku, které v tom stavu píše další písmeno; písmeno bez slova se vynechá. Když se vynechají přes dvě třetiny otevřeného textu, plant se nedá napsat.
-- **Konec je baterie:** odložená písmena jako `decrypt.Reading`, `decrypt.solve(shifts=False)`, `decrypt.segment`. **Přečteno** = C i E nad všemi 20 losy každé nuly rodiny, pod oběma semínky hledání, v obou rukou.
+- **Text** from `box.sources`, first reading of the word. Hand 2 f75r to f80v, hand 3 f103r to f108v (12 pages), and the section f57r + f88v → f66r (learned on f57r and f88v, f66r is read; f66r is RemoteFox's reading). Pages alternately: odd training, even held out.
+- **State** of word i is a property of word i − 1: its last unit (`last`), the class of ending (`end7`: `dy` / `y` / `n` / `l` / `r` / `s` / other; `end6`, `end3`, `end2` coarser), the ending that the mask over `e e o d y` writes (`mask`, I427), or the anchor of its stem on the row (`anchor`). At the start of a line (`reset line`) or only of a paragraph (`reset paragraph`) the state is `START`. Axis `opening setting`: the first word after the start is not read, it only passes on the state.
+- **S1** L = alphabet[(place of the anchor of the stem + shift of the edit + shift of the state) mod 17]; **S1A** without the shift of the edit (the edit does not carry the letter, only passes on the state); **S2K** the shift of the edit has its own table for each state; **S2A** L = g(anchor, state) by a free table. The anchor as in I422 (`box.battery.stem_runs`, rule `tall`), a stem without a row sign has a searched place by the first unit. Axis `edit`: the shift of the whole edit, or the sum of shifts of the prefix, the number of `e` and the ending (`parts`). S1A and S2A were added after the first profiles: with the shift of the edit in the sum the word classes mix all beginnings and the plant has no seam.
+- **S2P** two letters per word, L1 = f(stem), L2 = g(edit, state), that is the reader of I430 with the second half read by the seam; **S2M** the mirror, L1 = f(stem, state), L2 = g(edit); **S2E** one letter, L = g(edit, state).
+- **S3** one letter per seam: L = g(state, beginning of the word); the beginning `start3` (three classes of stems from I427) or `fine` (prefix and first unit of the stem). **S3W** the seam gives one letter and the stem the second, interleaved.
+- **S4** hidden place on the row: pos_i = (pos_(i−1) + step(word i)) mod 17, L_i = alphabet[pos_i], before the first word of a line (paragraph) pos = 0, so the first word is a setting and a text. The step is the place of the anchor (**S4W**), the sum of shifts of the components of the edit (**S4E**), or both (**S4WE**).
+- **Search.** Additive key: two starts, the better by the score of the training pages (the direct hot annealing from I434 and two stages from I431). Free tables: `many_to_one_groups.staged_search`. Walk of S4: steps and order of the alphabet annealed together on the Latin trigram.
+- **Plant.** The key is annealed so that the expected shares of word types of the writer come out as in the section; for S1 and S1A the shifts of states are given, mutually different (annealed ones all come out the same and the plant is without a state). The writer goes word by word, knows the state from the last written word and draws by frequency a word of the section that writes the next letter in that state; a letter without a word is left out. When more than two thirds of the plaintext are left out, the plant cannot be written.
+- **The end is the battery:** held-out letters as `decrypt.Reading`, `decrypt.solve(shifts=False)`, `decrypt.segment`. **Read** = C and E above all 20 draws of each null of the family, under both search seeds, in both hands.
 
-## Mají planty šev? Celá tabulka
+## Do the plants have a seam? The whole table
 
-`profiles_run.txt`. Šev = I(poslední jednotka slova před; první jednotka slova) uvnitř řádků minus průměr 20 zamíchání řádků; „typy mimo rukopis“ = polovina součtu rozdílů podílů typů slov (0 = stejné rozdělení); `·` = neměřeno, „nejde“ = plant se nedá napsat. Očištěný text je popsaný v dodatku.
+`profiles_run.txt`. Seam = I(last unit of the word before; first unit of the word) within lines minus the mean of 20 shufflings of lines; "types outside the manuscript" = half of the sum of differences of the shares of word types (0 = the same distribution); `·` = not measured, "nejde" = the plant cannot be written. The cleaned text is described in the addendum.
 
-| pisatel | šev, syrový text: ruka 2 / ruka 3 | šev, očištěný text: ruka 2 / ruka 3 | šev, očištěný s rozepsanou lavicí | lavice po `-n -r -s` / po `-y -o` (syrový: ruka 2; ruka 3) | typy mimo rukopis (syrový, ruka 2 / 3) | vynecháno písmen (syrový, ruka 2 / 3) |
+| writer | seam, raw text: hand 2 / hand 3 | seam, cleaned text: hand 2 / hand 3 | seam, cleaned with the bench written out | bench after `-n -r -s` / after `-y -o` (raw: hand 2; hand 3) | types outside the manuscript (raw, hand 2 / 3) | letters skipped (raw, hand 2 / 3) |
 |---|---|---|---|---|---|---|
-| **rukopis** | +0,297 / +0,272 | +0,322 / +0,281 | +0,318 / +0,284 | 0,46 / 0,08; 0,12 / 0,05 | · / · | · / · |
-| `S1A state end7 reset line` | +0,090 / +0,127 | +0,211 / +0,111 | +0,117 / +0,101 | 0,15 / 0,05; 0,09 / 0,07 | 0,29 / 0,34 | 0,10 / 0,03 |
-| `S1A state last reset line` | +0,161 / +0,201 | +0,085 / +0,208 | · / · | 0,18 / 0,05; 0,06 / 0,05 | 0,30 / 0,32 | 0,05 / 0,05 |
-| `S1A state mask reset line` | +0,045 / +0,074 | +0,042 / +0,061 | · / · | 0,02 / 0,19; 0,05 / 0,05 | 0,30 / 0,35 | 0,06 / 0,05 |
-| `S1A state anchor reset line` | +0,020 / +0,023 | · / · | · / · | 0,39 / 0,37; 0,15 / 0,08 | 0,30 / 0,37 | 0,26 / 0,23 |
-| `S1A state end7 reset paragraph` | +0,076 / +0,131 | +0,096 / +0,115 | · / · | 0,14 / 0,06; 0,26 / 0,07 | 0,28 / 0,32 | 0,01 / 0,02 |
-| `S1A state end7 reset line opening setting` | +0,115 / +0,101 | +0,109 / +0,110 | · / · | 0,13 / 0,20; 0,31 / 0,05 | 0,28 / 0,28 | 0,05 / 0,04 |
-| `S2A state end7 reset line` | +0,043 / +0,067 | +0,136 / +0,095 | +0,146 / +0,116 | 0,25 / 0,13; 0,06 / 0,05 | 0,27 / 0,29 | 0,04 / 0,03 |
-| `S2A state last reset line` | +0,214 / +0,182 | +0,266 / +0,183 | · / · | 0,22 / 0,08; 0,11 / 0,09 | 0,30 / 0,32 | 0,04 / 0,04 |
-| `S2A state end3 reset line` | +0,070 / +0,102 | +0,206 / +0,185 | · / · | 0,23 / 0,09; 0,05 / 0,06 | 0,31 / 0,31 | 0,03 / 0,09 |
-| `S1 edit parts state end7 reset line` | +0,008 / +0,025 | · / · | · / · | 0,11 / 0,06; 0,06 / 0,04 | 0,15 / 0,18 | 0,00 / 0,00 |
-| `S1 state end7 reset line` | +0,019 / +0,022 | · / · | · / · | 0,08 / 0,04; 0,05 / 0,05 | 0,16 / 0,19 | 0,00 / 0,00 |
-| `S2K edit parts state end2 reset line` | +0,026 / +0,005 | · / · | · / · | 0,04 / 0,06; 0,04 / 0,03 | 0,16 / 0,18 | 0,00 / 0,00 |
-| `S2K edit parts state end3 reset line` | +0,015 / +0,012 | +0,007 / +0,022 | · / · | 0,04 / 0,09; 0,02 / 0,02 | 0,16 / 0,18 | 0,00 / 0,00 |
-| `S2K edit parts state end6 reset line` | +0,011 / +0,025 | · / · | · / · | 0,12 / 0,05; 0,03 / 0,03 | 0,15 / 0,18 | 0,00 / 0,00 |
-| `S2K state end3 reset line` | +0,002 / +0,011 | · / · | · / · | 0,08 / 0,11; 0,04 / 0,03 | 0,15 / 0,18 | 0,00 / 0,00 |
-| `S2P state end2 reset line` | +0,011 / +0,030 | · / · | · / · | 0,13 / 0,06; 0,01 / 0,03 | 0,35 / 0,33 | 0,14 / 0,08 |
-| `S2P state end3 reset line` | +0,031 / +0,019 | · / · | · / · | 0,03 / 0,05; 0,02 / 0,07 | 0,35 / 0,35 | 0,12 / 0,06 |
-| `S2M state end2 reset line` | +0,022 / +0,011 | · / · | · / · | 0,04 / 0,10; 0,04 / 0,02 | 0,35 / 0,42 | 0,25 / 0,15 |
-| `S2E state end3 reset line` | +0,006 / +0,025 | +0,012 / +0,011 | · / · | 0,06 / 0,11; 0,03 / 0,04 | 0,21 / 0,28 | 0,04 / 0,01 |
-| `S2E state end6 reset line` | +0,018 / +0,010 | +0,025 / +0,003 | · / · | 0,04 / 0,09; 0,05 / 0,04 | 0,23 / 0,25 | 0,05 / 0,01 |
-| `S3 state end7 start start3 reset paragraph` | +0,068 / nejde | · / · | · / · | 0,02 / 0,04; nejde / nejde | 0,22 / nejde | 0,63 / nejde |
-| `S3 state last start fine reset paragraph` | +0,175 / +0,170 | · / · | · / · | 0,12 / 0,08; 0,12 / 0,05 | 0,23 / 0,20 | 0,00 / 0,00 |
-| `S3 state mask start fine reset paragraph` | +0,038 / +0,042 | · / · | · / · | 0,07 / 0,07; 0,05 / 0,05 | 0,23 / 0,21 | 0,01 / 0,01 |
-| `S3 state last start fine reset line opening setting` | +0,140 / +0,167 | · / · | · / · | 0,03 / 0,07; 0,02 / 0,12 | 0,20 / 0,21 | 0,02 / 0,01 |
-| `S3W state end7 start start3 reset paragraph` | +0,085 / +0,022 | · / · | · / · | 0,06 / 0,02; 0,04 / 0,02 | 0,49 / 0,43 | 0,38 / 0,35 |
-| `S3W state last start fine reset paragraph` | +0,255 / +0,133 | · / · | · / · | 0,05 / 0,09; 0,08 / 0,06 | 0,45 / 0,38 | 0,05 / 0,02 |
-| `S4W reset line` | −0,004 / +0,001 | · / · | · / · | 0,08 / 0,05; 0,06 / 0,05 | 0,30 / 0,41 | 0,43 / 0,27 |
-| `S4E edit parts reset line` | +0,000 / +0,007 | · / · | · / · | 0,08 / 0,07; 0,05 / 0,04 | 0,32 / 0,32 | 0,24 / 0,25 |
-| `S4WE edit parts reset line` | −0,000 / +0,002 | · / · | · / · | 0,07 / 0,07; 0,02 / 0,03 | 0,20 / 0,23 | 0,00 / 0,00 |
-| `S4WE edit parts reset paragraph` | +0,002 / +0,006 | · / · | · / · | 0,03 / 0,04; 0,04 / 0,05 | 0,21 / 0,23 | 0,00 / 0,00 |
-| `K0` | +0,000 / +0,002 | · / · | · / · | 0,06 / 0,03; 0,05 / 0,03 | 0,16 / 0,19 | 0,00 / 0,00 |
-| `A0` | +0,008 / +0,009 | · / · | · / · | 0,04 / 0,05; 0,02 / 0,02 | 0,36 / 0,31 | 0,04 / 0,00 |
-| `S1A bench zero state end7 reset line` | · / · | +0,097 / +0,127 | · / · | · / ·; · / · | · / · | · / · |
-| `S1A bench step state end7 reset line` | · / · | +0,119 / +0,080 | · / · | · / ·; · / · | · / · | · / · |
-| `S2A bench zero state end7 reset line` | · / · | +0,114 / +0,124 | · / · | · / ·; · / · | · / · | · / · |
-| `S1A bench held state end7 reset line` | · / · | +0,061 / +0,090 | · / · | · / ·; · / · | · / · | · / · |
-| `S2A bench held state end7 reset line` | · / · | +0,073 / +0,059 | · / · | · / ·; · / · | · / · | · / · |
+| **manuscript** | +0.297 / +0.272 | +0.322 / +0.281 | +0.318 / +0.284 | 0.46 / 0.08; 0.12 / 0.05 | · / · | · / · |
+| `S1A state end7 reset line` | +0.090 / +0.127 | +0.211 / +0.111 | +0.117 / +0.101 | 0.15 / 0.05; 0.09 / 0.07 | 0.29 / 0.34 | 0.10 / 0.03 |
+| `S1A state last reset line` | +0.161 / +0.201 | +0.085 / +0.208 | · / · | 0.18 / 0.05; 0.06 / 0.05 | 0.30 / 0.32 | 0.05 / 0.05 |
+| `S1A state mask reset line` | +0.045 / +0.074 | +0.042 / +0.061 | · / · | 0.02 / 0.19; 0.05 / 0.05 | 0.30 / 0.35 | 0.06 / 0.05 |
+| `S1A state anchor reset line` | +0.020 / +0.023 | · / · | · / · | 0.39 / 0.37; 0.15 / 0.08 | 0.30 / 0.37 | 0.26 / 0.23 |
+| `S1A state end7 reset paragraph` | +0.076 / +0.131 | +0.096 / +0.115 | · / · | 0.14 / 0.06; 0.26 / 0.07 | 0.28 / 0.32 | 0.01 / 0.02 |
+| `S1A state end7 reset line opening setting` | +0.115 / +0.101 | +0.109 / +0.110 | · / · | 0.13 / 0.20; 0.31 / 0.05 | 0.28 / 0.28 | 0.05 / 0.04 |
+| `S2A state end7 reset line` | +0.043 / +0.067 | +0.136 / +0.095 | +0.146 / +0.116 | 0.25 / 0.13; 0.06 / 0.05 | 0.27 / 0.29 | 0.04 / 0.03 |
+| `S2A state last reset line` | +0.214 / +0.182 | +0.266 / +0.183 | · / · | 0.22 / 0.08; 0.11 / 0.09 | 0.30 / 0.32 | 0.04 / 0.04 |
+| `S2A state end3 reset line` | +0.070 / +0.102 | +0.206 / +0.185 | · / · | 0.23 / 0.09; 0.05 / 0.06 | 0.31 / 0.31 | 0.03 / 0.09 |
+| `S1 edit parts state end7 reset line` | +0.008 / +0.025 | · / · | · / · | 0.11 / 0.06; 0.06 / 0.04 | 0.15 / 0.18 | 0.00 / 0.00 |
+| `S1 state end7 reset line` | +0.019 / +0.022 | · / · | · / · | 0.08 / 0.04; 0.05 / 0.05 | 0.16 / 0.19 | 0.00 / 0.00 |
+| `S2K edit parts state end2 reset line` | +0.026 / +0.005 | · / · | · / · | 0.04 / 0.06; 0.04 / 0.03 | 0.16 / 0.18 | 0.00 / 0.00 |
+| `S2K edit parts state end3 reset line` | +0.015 / +0.012 | +0.007 / +0.022 | · / · | 0.04 / 0.09; 0.02 / 0.02 | 0.16 / 0.18 | 0.00 / 0.00 |
+| `S2K edit parts state end6 reset line` | +0.011 / +0.025 | · / · | · / · | 0.12 / 0.05; 0.03 / 0.03 | 0.15 / 0.18 | 0.00 / 0.00 |
+| `S2K state end3 reset line` | +0.002 / +0.011 | · / · | · / · | 0.08 / 0.11; 0.04 / 0.03 | 0.15 / 0.18 | 0.00 / 0.00 |
+| `S2P state end2 reset line` | +0.011 / +0.030 | · / · | · / · | 0.13 / 0.06; 0.01 / 0.03 | 0.35 / 0.33 | 0.14 / 0.08 |
+| `S2P state end3 reset line` | +0.031 / +0.019 | · / · | · / · | 0.03 / 0.05; 0.02 / 0.07 | 0.35 / 0.35 | 0.12 / 0.06 |
+| `S2M state end2 reset line` | +0.022 / +0.011 | · / · | · / · | 0.04 / 0.10; 0.04 / 0.02 | 0.35 / 0.42 | 0.25 / 0.15 |
+| `S2E state end3 reset line` | +0.006 / +0.025 | +0.012 / +0.011 | · / · | 0.06 / 0.11; 0.03 / 0.04 | 0.21 / 0.28 | 0.04 / 0.01 |
+| `S2E state end6 reset line` | +0.018 / +0.010 | +0.025 / +0.003 | · / · | 0.04 / 0.09; 0.05 / 0.04 | 0.23 / 0.25 | 0.05 / 0.01 |
+| `S3 state end7 start start3 reset paragraph` | +0.068 / nejde | · / · | · / · | 0.02 / 0.04; nejde / nejde | 0.22 / nejde | 0.63 / nejde |
+| `S3 state last start fine reset paragraph` | +0.175 / +0.170 | · / · | · / · | 0.12 / 0.08; 0.12 / 0.05 | 0.23 / 0.20 | 0.00 / 0.00 |
+| `S3 state mask start fine reset paragraph` | +0.038 / +0.042 | · / · | · / · | 0.07 / 0.07; 0.05 / 0.05 | 0.23 / 0.21 | 0.01 / 0.01 |
+| `S3 state last start fine reset line opening setting` | +0.140 / +0.167 | · / · | · / · | 0.03 / 0.07; 0.02 / 0.12 | 0.20 / 0.21 | 0.02 / 0.01 |
+| `S3W state end7 start start3 reset paragraph` | +0.085 / +0.022 | · / · | · / · | 0.06 / 0.02; 0.04 / 0.02 | 0.49 / 0.43 | 0.38 / 0.35 |
+| `S3W state last start fine reset paragraph` | +0.255 / +0.133 | · / · | · / · | 0.05 / 0.09; 0.08 / 0.06 | 0.45 / 0.38 | 0.05 / 0.02 |
+| `S4W reset line` | −0.004 / +0.001 | · / · | · / · | 0.08 / 0.05; 0.06 / 0.05 | 0.30 / 0.41 | 0.43 / 0.27 |
+| `S4E edit parts reset line` | +0.000 / +0.007 | · / · | · / · | 0.08 / 0.07; 0.05 / 0.04 | 0.32 / 0.32 | 0.24 / 0.25 |
+| `S4WE edit parts reset line` | −0.000 / +0.002 | · / · | · / · | 0.07 / 0.07; 0.02 / 0.03 | 0.20 / 0.23 | 0.00 / 0.00 |
+| `S4WE edit parts reset paragraph` | +0.002 / +0.006 | · / · | · / · | 0.03 / 0.04; 0.04 / 0.05 | 0.21 / 0.23 | 0.00 / 0.00 |
+| `K0` | +0.000 / +0.002 | · / · | · / · | 0.06 / 0.03; 0.05 / 0.03 | 0.16 / 0.19 | 0.00 / 0.00 |
+| `A0` | +0.008 / +0.009 | · / · | · / · | 0.04 / 0.05; 0.02 / 0.02 | 0.36 / 0.31 | 0.04 / 0.00 |
+| `S1A bench zero state end7 reset line` | · / · | +0.097 / +0.127 | · / · | · / ·; · / · | · / · | · / · |
+| `S1A bench step state end7 reset line` | · / · | +0.119 / +0.080 | · / · | · / ·; · / · | · / · | · / · |
+| `S2A bench zero state end7 reset line` | · / · | +0.114 / +0.124 | · / · | · / ·; · / · | · / · | · / · |
+| `S1A bench held state end7 reset line` | · / · | +0.061 / +0.090 | · / · | · / ·; · / · | · / · | · / · |
+| `S2A bench held state end7 reset line` | · / · | +0.073 / +0.059 | · / · | · / ·; · / · | · / · | · / · |
 
-- Úsek f57r + f88v + f66r má 507 slov a jeho vlastní šev touhle mírou je +0,057 (odhad zamíchaných řádků tam žere skoro všechno, 0,37 z 0,42 bitu); na něm se šev plantu soudit nedá.
-- Ruka 3 má vazbu lavice na konec slabou i v rukopisu (0,12 proti 0,05; I330 dává pro jazyk B po `-n` 0,45 na celé knize, tady je to 12 stran a `-n -r -s` dohromady).
-- S4W a S4E nejde napsat ve tvaru rukopisu: krok = místo kotvy potřebuje z každého místa řady všech 17 kroků a kotvy slov je všechny nemají; vynechá se 24 až 43 % písmen a to, co zbude, nemá trigram latiny (skóre zasazeného klíče −4,44 bitu na písmeno, hůř než náhoda).
-- S3 se stavem `end7` a třemi třídami začátků: z jednoho stavu jdou napsat jen tři písmena, ruka 2 vynechá 63 % a v ruce 3 se plant nedá napsat vůbec.
+- The section f57r + f88v + f66r has 507 words and its own seam by this measure is +0.057 (the estimate of shuffled lines eats almost everything there, 0.37 of 0.42 bits); the seam of a plant cannot be judged on it.
+- Hand 3 has the binding of the bench to an ending weak even in the manuscript (0.12 against 0.05; I330 gives for language B after `-n` 0.45 on the whole book, here it is 12 pages and `-n -r -s` together).
+- S4W and S4E cannot be written in the shape of the manuscript: step = place of the anchor needs from every place of the row all 17 steps and the anchors of the words do not have them all; 24 to 43% of the letters are left out and what remains has no Latin trigram (the score of the planted key −4.44 bits per letter, worse than chance).
+- S3 with the state `end7` and three classes of beginnings: from one state only three letters can be written, hand 2 leaves out 63% and in hand 3 the plant cannot be written at all.
 
-## Sonda síly a brána
+## Strength probe and gate
 
-`gate_run.txt` (`state_run.py summary --file plant`), `plant.jsonl`. Syrový text, 12 stran. „Nalezený − zasazený klíč“ je rozdíl skóre na učicích stránkách v bitech na písmeno: záporný = klíč v textu je a hledání ho nenašlo; kladný u nepřečteného plantu = text zasazený klíč neurčuje a žádné hledání by ho nevrátilo (mez).
+`gate_run.txt` (`state_run.py summary --file plant`), `plant.jsonl`. Raw text, 12 pages. "Found − planted key" is the difference of the score on the training pages in bits per letter: negative = the key is in the text and the search did not find it; positive for an unread plant = the text does not determine the planted key and no search would return it (limit).
 
-| pohled | zpět, ruka 2 / ruka 3 | nalezený − zasazený klíč | C plantu | E plantu | sonda (2 / 3) | brána, semínka 1 a 2 (2 / 3) | celkem |
+| view | back, hand 2 / hand 3 | found − planted key | C of the plant | E of the plant | probe (2 / 3) | gate, seeds 1 and 2 (2 / 3) | overall |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | 0,99 / 1,00 | +0,00 / +0,00 | −3,33 / −3,22 | 0,71 / 0,77 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state last reset line` | 0,99 / 1,00 | +0,01 / +0,01 | −3,30 / −3,30 | 0,73 / 0,74 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state mask reset line` | 0,99 / 0,99 | +0,01 / +0,01 | −3,33 / −3,29 | 0,74 / 0,74 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state anchor reset line` | 0,11 / 0,09 | −0,24 / −0,47 | −4,45 / −4,50 | 0,49 / 0,42 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S1A state end7 reset paragraph` | 1,00 / 1,00 | +0,00 / +0,00 | −3,19 / −3,22 | 0,80 / 0,78 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state end7 reset line opening setting` | 0,99 / 1,00 | +0,01 / +0,00 | −3,32 / −3,29 | 0,56 / 0,60 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state end7 reset line` | 0,97 / 0,97 | +0,03 / +0,03 | −3,32 / −3,30 | 0,72 / 0,70 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state last reset line` | 0,93 / 0,93 | +0,09 / +0,10 | −3,51 / −3,45 | 0,62 / 0,61 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state end3 reset line` | 0,99 / 0,97 | +0,01 / +0,04 | −3,27 / −3,45 | 0,72 / 0,63 | ano / ano | ano ano / ano ano | prošel |
-| `S1 edit parts state end7 reset line` | 1,00 / 0,09 | +0,00 / −1,35 | −3,17 / −4,60 | 0,81 / 0,42 | ano / ne | – ano / ne – | nerozhodnuto |
-| `S1 state end7 reset line` | 0,12 / 0,11 | −1,16 / −1,19 | −4,70 / −4,87 | 0,42 / 0,40 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2K edit parts state end2 reset line` | 0,50 / 1,00 | −0,81 / +0,00 | −4,06 / −3,15 | 0,47 / 0,82 | ne / ano | ne – / ano – | nerozhodnuto |
-| `S2K edit parts state end3 reset line` | 0,98 / 0,96 | −0,04 / −0,17 | −3,23 / −3,33 | 0,78 / 0,75 | ano / ano | ano ano / ano ano | prošel |
-| `S2K edit parts state end6 reset line` | 0,11 / 0,08 | −1,04 / −1,13 | −4,79 / −4,90 | 0,40 / 0,40 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2K state end3 reset line` | 0,20 / 0,22 | −0,75 / −0,63 | −4,63 / −4,43 | 0,43 / 0,39 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2P state end2 reset line` | 0,02 / 0,09 | +0,20 / +0,21 | −3,97 / −4,15 | 0,46 / 0,39 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2P state end3 reset line` | 0,29 / 0,19 | +0,19 / +0,21 | −3,88 / −4,06 | 0,43 / 0,41 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2M state end2 reset line` | 0,19 / 0,21 | +0,63 / +0,43 | −3,61 / −3,68 | 0,44 / 0,43 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S2E state end3 reset line` | 0,95 / 0,96 | +0,04 / +0,04 | −3,47 / −3,35 | 0,67 / 0,71 | ano / ano | ano ano / ano ano | prošel |
-| `S2E state end6 reset line` | 0,83 / 0,92 | +0,11 / +0,07 | −3,66 / −3,38 | 0,55 / 0,67 | ano / ano | ano ne / ano ano | nerozhodnuto |
-| `S3 state end7 start start3 reset paragraph` | 0,17 / nejde | +1,82 / – | −4,50 / nejde | 0,42 / nejde | ne / ne | ne – / ne – | nerozhodnuto |
-| `S3 state last start fine reset paragraph` | 0,91 / 0,91 | +0,11 / +0,12 | −3,46 / −3,44 | 0,62 / 0,64 | ano / ano | ano ano / ano ano | prošel |
-| `S3 state mask start fine reset paragraph` | 0,91 / 0,26 | +0,09 / −0,17 | −3,46 / −4,08 | 0,61 / 0,39 | ano / ne | ano ano / ne – | nerozhodnuto |
-| `S3 state last start fine reset line opening setting` | 0,90 / 0,89 | +0,10 / +0,12 | −3,54 / −3,58 | 0,42 / 0,46 | ano / ano | ano ano / ano ano | prošel |
-| `S3W state end7 start start3 reset paragraph` | 0,04 / 0,13 | +0,39 / +0,45 | −3,82 / −4,05 | 0,48 / 0,43 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S3W state last start fine reset paragraph` | 0,11 / 0,15 | +0,22 / +0,17 | −3,98 / −4,44 | 0,48 / 0,38 | ano / ne | ne ne / ne – | nerozhodnuto |
-| `S4W reset line` | 0,00 / 1,00 | +0,01 / +0,00 | −4,50 / −4,09 | 0,44 / 0,52 | ne / ano | ne – / ne ne | nerozhodnuto |
-| `S4E edit parts reset line` | 0,08 / 0,08 | +0,90 / +1,06 | −2,56 / −2,63 | 0,77 / 0,78 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S4WE edit parts reset line` | 0,06 / 0,07 | −1,95 / −1,77 | −4,64 / −4,45 | 0,48 / 0,48 | ne / ne | ne – / ne – | nerozhodnuto |
-| `S4WE edit parts reset paragraph` | 0,05 / 0,06 | −2,13 / −2,18 | −4,65 / −4,78 | 0,47 / 0,45 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S1A state end7 reset line` | 0.99 / 1.00 | +0.00 / +0.00 | −3.33 / −3.22 | 0.71 / 0.77 | ano / ano | ano ano / ano ano | passed |
+| `S1A state last reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.30 / −3.30 | 0.73 / 0.74 | ano / ano | ano ano / ano ano | passed |
+| `S1A state mask reset line` | 0.99 / 0.99 | +0.01 / +0.01 | −3.33 / −3.29 | 0.74 / 0.74 | ano / ano | ano ano / ano ano | passed |
+| `S1A state anchor reset line` | 0.11 / 0.09 | −0.24 / −0.47 | −4.45 / −4.50 | 0.49 / 0.42 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S1A state end7 reset paragraph` | 1.00 / 1.00 | +0.00 / +0.00 | −3.19 / −3.22 | 0.80 / 0.78 | ano / ano | ano ano / ano ano | passed |
+| `S1A state end7 reset line opening setting` | 0.99 / 1.00 | +0.01 / +0.00 | −3.32 / −3.29 | 0.56 / 0.60 | ano / ano | ano ano / ano ano | passed |
+| `S2A state end7 reset line` | 0.97 / 0.97 | +0.03 / +0.03 | −3.32 / −3.30 | 0.72 / 0.70 | ano / ano | ano ano / ano ano | passed |
+| `S2A state last reset line` | 0.93 / 0.93 | +0.09 / +0.10 | −3.51 / −3.45 | 0.62 / 0.61 | ano / ano | ano ano / ano ano | passed |
+| `S2A state end3 reset line` | 0.99 / 0.97 | +0.01 / +0.04 | −3.27 / −3.45 | 0.72 / 0.63 | ano / ano | ano ano / ano ano | passed |
+| `S1 edit parts state end7 reset line` | 1.00 / 0.09 | +0.00 / −1.35 | −3.17 / −4.60 | 0.81 / 0.42 | ano / ne | – ano / ne – | nerozhodnuto |
+| `S1 state end7 reset line` | 0.12 / 0.11 | −1.16 / −1.19 | −4.70 / −4.87 | 0.42 / 0.40 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2K edit parts state end2 reset line` | 0.50 / 1.00 | −0.81 / +0.00 | −4.06 / −3.15 | 0.47 / 0.82 | ne / ano | ne – / ano – | nerozhodnuto |
+| `S2K edit parts state end3 reset line` | 0.98 / 0.96 | −0.04 / −0.17 | −3.23 / −3.33 | 0.78 / 0.75 | ano / ano | ano ano / ano ano | passed |
+| `S2K edit parts state end6 reset line` | 0.11 / 0.08 | −1.04 / −1.13 | −4.79 / −4.90 | 0.40 / 0.40 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2K state end3 reset line` | 0.20 / 0.22 | −0.75 / −0.63 | −4.63 / −4.43 | 0.43 / 0.39 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2P state end2 reset line` | 0.02 / 0.09 | +0.20 / +0.21 | −3.97 / −4.15 | 0.46 / 0.39 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2P state end3 reset line` | 0.29 / 0.19 | +0.19 / +0.21 | −3.88 / −4.06 | 0.43 / 0.41 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2M state end2 reset line` | 0.19 / 0.21 | +0.63 / +0.43 | −3.61 / −3.68 | 0.44 / 0.43 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S2E state end3 reset line` | 0.95 / 0.96 | +0.04 / +0.04 | −3.47 / −3.35 | 0.67 / 0.71 | ano / ano | ano ano / ano ano | passed |
+| `S2E state end6 reset line` | 0.83 / 0.92 | +0.11 / +0.07 | −3.66 / −3.38 | 0.55 / 0.67 | ano / ano | ano ne / ano ano | nerozhodnuto |
+| `S3 state end7 start start3 reset paragraph` | 0.17 / nejde | +1.82 / – | −4.50 / nejde | 0.42 / nejde | ne / ne | ne – / ne – | nerozhodnuto |
+| `S3 state last start fine reset paragraph` | 0.91 / 0.91 | +0.11 / +0.12 | −3.46 / −3.44 | 0.62 / 0.64 | ano / ano | ano ano / ano ano | passed |
+| `S3 state mask start fine reset paragraph` | 0.91 / 0.26 | +0.09 / −0.17 | −3.46 / −4.08 | 0.61 / 0.39 | ano / ne | ano ano / ne – | nerozhodnuto |
+| `S3 state last start fine reset line opening setting` | 0.90 / 0.89 | +0.10 / +0.12 | −3.54 / −3.58 | 0.42 / 0.46 | ano / ano | ano ano / ano ano | passed |
+| `S3W state end7 start start3 reset paragraph` | 0.04 / 0.13 | +0.39 / +0.45 | −3.82 / −4.05 | 0.48 / 0.43 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S3W state last start fine reset paragraph` | 0.11 / 0.15 | +0.22 / +0.17 | −3.98 / −4.44 | 0.48 / 0.38 | ano / ne | ne ne / ne – | nerozhodnuto |
+| `S4W reset line` | 0.00 / 1.00 | +0.01 / +0.00 | −4.50 / −4.09 | 0.44 / 0.52 | ne / ano | ne – / ne ne | nerozhodnuto |
+| `S4E edit parts reset line` | 0.08 / 0.08 | +0.90 / +1.06 | −2.56 / −2.63 | 0.77 / 0.78 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S4WE edit parts reset line` | 0.06 / 0.07 | −1.95 / −1.77 | −4.64 / −4.45 | 0.48 / 0.48 | ne / ne | ne – / ne – | nerozhodnuto |
+| `S4WE edit parts reset paragraph` | 0.05 / 0.06 | −2.13 / −2.18 | −4.65 / −4.78 | 0.47 / 0.45 | ne / ne | ne – / ne – | nerozhodnuto |
 
-- **Prošlo 10 pohledů** (S1A × 5, S2A × 3, S2K `parts` `end3`, S2E `end3`), k tomu dva pohledy S3, které se neregistrovaly.
-- **Hledání, ne text:** S1 (oba tvary úpravy; se složkami se klíč v ruce 2 vrátil celý a v ruce 3 vůbec), S2K s celou úpravou a s `end2`, `end6`, S1A se stavem `anchor`, S4WE. U S1 nepomohl ani pětkrát delší rozpočet přímého žíhání, ani dva stupně (zpět 0,08 až 0,14).
-- **Mez textu:** S2P a S2M (zpět 0,02 až 0,29, nalezený klíč o 0,2 až 0,6 bitu nad zasazeným; plant vynechává 6 až 25 % písmen a má typy slov z třetiny jinde než rukopis), S3W, S4E. U S4E čtečka najde pod každým textem „latinu“ (plant C −2,56, E 0,77 se zpět 0,08, nula `line` stejně): chůze s volnými kroky je past, ne čtení.
-- S2E `end6` prošlo prvním semínkem v obou rukou a druhým v ruce 2 ne (zpět 0,07): bez druhého semínka by šlo na rukopis.
-- **Úsek f57r + f88v → f66r** (lokálně, 30 pohledů): sondou neprošel žádný; zpět 0,02 až 0,32; u 7 pohledů je nalezený klíč pod zasazeným (hledání: S1A `end7` × 3, S1 se složkami úpravy, S2K `parts` `end2`, S4WE × 2), u 23 nad ním (mez; 218 učicích slov).
+- **10 views passed** (S1A × 5, S2A × 3, S2K `parts` `end3`, S2E `end3`), plus two views of S3 that were not registered.
+- **Search, not text:** S1 (both forms of the edit; with components the key returned whole in hand 2 and not at all in hand 3), S2K with the whole edit and with `end2`, `end6`, S1A with the state `anchor`, S4WE. For S1 neither a five times longer budget of the direct annealing nor two stages helped (back 0.08 to 0.14).
+- **Limit of the text:** S2P and S2M (back 0.02 to 0.29, the found key 0.2 to 0.6 bits above the planted one; the plant leaves out 6 to 25% of the letters and has word types a third elsewhere than the manuscript), S3W, S4E. For S4E the reader finds "Latin" under every text (plant C −2.56, E 0.77 with back 0.08, the null `line` the same): a walk with free steps is a trap, not a reading.
+- S2E `end6` passed with the first seed in both hands and with the second in hand 2 not (back 0.07): without the second seed it would have gone to the manuscript.
+- **Section f57r + f88v → f66r** (locally, 30 views): none passed the probe; back 0.02 to 0.32; for 7 views the found key is below the planted one (search: S1A `end7` × 3, S1 with components of the edit, S2K `parts` `end2`, S4WE × 2), for 23 above it (limit; 218 training words).
 
-## Křížová kontrola nové slepé skvrny
+## Cross check of the new blind spot
 
-`cross_run.txt`, 12 stran, proti nule `line`; C textu, v závorce kolik z 20 losů je pod textem v C a v E.
+`cross_run.txt`, 12 pages, against the null `line`; C of the text, in parentheses how many of 20 draws are below the text in C and in E.
 
-| plant psaný | čtečka | ruka 2 | ruka 3 | |
+| plant written | reader | hand 2 | hand 3 | |
 |---|---|---|---|---|
-| bez stavu, `K0` (kotva + posun, I422) | `K0` | −3,49 (20, 20) | −3,21 (20, 20) | přečteno, zpět 0,92 a 0,99 |
-| bez stavu, `A0` (dvě písmena, I430) | `A0` | −3,46 (20, 20) | −3,38 (20, 20) | přečteno, zpět 0,90 a 0,90 |
-| se stavem: S1A `end7`, S2A `end7`, S2K `parts end3`, S3 `last fine` | `K0` | −4,78 až −4,88 | −4,81 až −4,98 | nepřečteno, zpět 0,03 až 0,15 |
-| se stavem (tytéž čtyři) | `A0` | −3,80 až −3,91 | −3,85 až −3,99 | nepřečteno (C i E nad 20 losy v žádné buňce) |
-| bez stavu, `K0` | S1A, S2A, S2K, S3 | −4,58 až −4,83 | −4,64 až −4,76 | nepřečteno, zpět 0,06 až 0,15 |
-| bez stavu, `A0` | S1A, S2A, S2K, S3 | −4,68 až −4,82 | −4,71 až −4,89 | nepřečteno |
+| without a state, `K0` (anchor + shift, I422) | `K0` | −3.49 (20, 20) | −3.21 (20, 20) | read, back 0.92 and 0.99 |
+| without a state, `A0` (two letters, I430) | `A0` | −3.46 (20, 20) | −3.38 (20, 20) | read, back 0.90 and 0.90 |
+| with a state: S1A `end7`, S2A `end7`, S2K `parts end3`, S3 `last fine` | `K0` | −4.78 to −4.88 | −4.81 to −4.98 | unread, back 0.03 to 0.15 |
+| with a state (the same four) | `A0` | −3.80 to −3.91 | −3.85 to −3.99 | unread (C and E above 20 draws in no cell) |
+| without a state, `K0` | S1A, S2A, S2K, S3 | −4.58 to −4.83 | −4.64 to −4.76 | unread, back 0.06 to 0.15 |
+| without a state, `A0` | S1A, S2A, S2K, S3 | −4.68 to −4.82 | −4.71 to −4.89 | unread |
 
-Text psaný se stavem čtečky bez stavu nevidí a naopak; slepá skvrna byla skutečná a tyhle čtečky ji zavírají pro pohledy, které prošly bránou.
+A text written with a state is not seen by readers without a state and vice versa; the blind spot was real and these readers close it for the views that passed the gate.
 
-## Rukopis
+## Manuscript
 
-`verdict_run.txt`, `manuscript_run.txt`. Registrace `aded9b75b7f9c2baaead9018aff451a63d2c2f1c3fd9ddeb249fec56fb0fd0f9` (`registration.json`) po bráně a před prvním čtením rukopisu; 10 pohledů × 2 ruce × 2 semínka = 40 buněk. Předpověď zapsaná v registraci: nečte žádný pohled.
+`verdict_run.txt`, `manuscript_run.txt`. Registration `aded9b75b7f9c2baaead9018aff451a63d2c2f1c3fd9ddeb249fec56fb0fd0f9` (`registration.json`) after the gate and before the first reading of the manuscript; 10 views × 2 hands × 2 seeds = 40 cells. Prediction written in the registration: no view reads.
 
-| pohled | text | C rukopisu (ruka 2 s1, s2 / ruka 3 s1, s2) | E rukopisu | mediány nul C | C nad všemi 20 losy: `line` / `seam` / `adjust` / `halves` (ze 4 buněk) | E nad všemi 20: tytéž | čte |
+| view | text | C of the manuscript (hand 2 s1, s2 / hand 3 s1, s2) | E of the manuscript | medians of nulls C | C above all 20 draws: `line` / `seam` / `adjust` / `halves` (of 4 cells) | E above all 20: the same | reads |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | raw | −4,64, −4,70 / −4,91, −4,96 | 0,42, 0,38 / 0,40, 0,39 | −4,90 až −4,66 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S1A state last reset line` | raw | −4,66, −4,78 / −4,91, −4,86 | 0,37, 0,42 / 0,38, 0,40 | −4,91 až −4,68 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S1A state mask reset line` | raw | −4,52, −4,64 / −4,83, −4,70 | 0,44, 0,40 / 0,37, 0,40 | −4,87 až −4,55 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset paragraph` | raw | −4,66, −4,66 / −4,87, −4,84 | 0,42, 0,45 / 0,37, 0,41 | −4,88 až −4,66 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
-| `S1A state end7 reset line opening setting` | raw | −4,47, −4,42 / −4,70, −4,76 | 0,36, 0,31 / 0,34, 0,31 | −4,72 až −4,51 | 1 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | raw | −4,66, −4,65 / −4,67, −4,66 | 0,43, 0,45 / 0,38, 0,39 | −4,85 až −4,57 | 2 / 0 / · / 2 | 1 / 0 / · / 0 | ne |
-| `S2A state last reset line` | raw | −4,56, −4,57 / −4,70, −4,64 | 0,40, 0,40 / 0,38, 0,38 | −4,80 až −4,52 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S2A state end3 reset line` | raw | −4,59, −4,55 / −4,70, −4,77 | 0,48, 0,39 / 0,36, 0,40 | −4,69 až −4,46 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
-| `S2K edit parts state end3 reset line` | raw | −4,60, −4,66 / −4,87, −4,79 | 0,40, 0,36 / 0,38, 0,43 | −4,91 až −4,68 | 0 / 1 / 0 / 3 | 0 / 1 / 0 / 1 | ne |
-| `S2E state end3 reset line` | raw | −4,51, −4,41 / −4,60, −4,58 | 0,48, 0,40 / 0,44, 0,41 | −4,82 až −4,29 | 0 / 0 / 0 / 3 | 0 / 0 / 0 / 1 | ne |
+| `S1A state end7 reset line` | raw | −4.64, −4.70 / −4.91, −4.96 | 0.42, 0.38 / 0.40, 0.39 | −4.90 to −4.66 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
+| `S1A state last reset line` | raw | −4.66, −4.78 / −4.91, −4.86 | 0.37, 0.42 / 0.38, 0.40 | −4.91 to −4.68 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
+| `S1A state mask reset line` | raw | −4.52, −4.64 / −4.83, −4.70 | 0.44, 0.40 / 0.37, 0.40 | −4.87 to −4.55 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
+| `S1A state end7 reset paragraph` | raw | −4.66, −4.66 / −4.87, −4.84 | 0.42, 0.45 / 0.37, 0.41 | −4.88 to −4.66 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
+| `S1A state end7 reset line opening setting` | raw | −4.47, −4.42 / −4.70, −4.76 | 0.36, 0.31 / 0.34, 0.31 | −4.72 to −4.51 | 1 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
+| `S2A state end7 reset line` | raw | −4.66, −4.65 / −4.67, −4.66 | 0.43, 0.45 / 0.38, 0.39 | −4.85 to −4.57 | 2 / 0 / · / 2 | 1 / 0 / · / 0 | ne |
+| `S2A state last reset line` | raw | −4.56, −4.57 / −4.70, −4.64 | 0.40, 0.40 / 0.38, 0.38 | −4.80 to −4.52 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
+| `S2A state end3 reset line` | raw | −4.59, −4.55 / −4.70, −4.77 | 0.48, 0.39 / 0.36, 0.40 | −4.69 to −4.46 | 0 / 0 / · / 0 | 0 / 1 / · / 0 | ne |
+| `S2K edit parts state end3 reset line` | raw | −4.60, −4.66 / −4.87, −4.79 | 0.40, 0.36 / 0.38, 0.43 | −4.91 to −4.68 | 0 / 1 / 0 / 3 | 0 / 1 / 0 / 1 | ne |
+| `S2E state end3 reset line` | raw | −4.51, −4.41 / −4.60, −4.58 | 0.48, 0.40 / 0.44, 0.41 | −4.82 to −4.29 | 0 / 0 / 0 / 3 | 0 / 0 / 0 / 1 | ne |
 
-- **Přečteno 0 z 10 pohledů, 0 ze 40 buněk.** C i E nad všemi 20 losy aspoň jedné nuly má jediná buňka (ruka 3, S2K, jedno semínko, nula `halves`).
-- Po nulách přes 40 buněk, C nad všemi 20 losy: `line` 5, `seam` 1, `halves` 13, `adjust` 0 z 8; E: `line` 1, `seam` 3, `halves` 2, `adjust` 0.
-- Rukopis leží tam, kde jeho nuly (C −4,4 až −5,0), planty o 1,1 až 1,5 bitu na písmeno výš.
+- **Read 0 of 10 views, 0 of 40 cells.** C and E above all 20 draws of at least one null is had by a single cell (hand 3, S2K, one seed, null `halves`).
+- By nulls over 40 cells, C above all 20 draws: `line` 5, `seam` 1, `halves` 13, `adjust` 0 of 8; E: `line` 1, `seam` 3, `halves` 2, `adjust` 0.
+- The manuscript lies where its nulls lie (C −4.4 to −5.0), plants 1.1 to 1.5 bits per letter higher.
 
-## Ukázka
+## Demo
 
-`show_f66r_S1A_end7_run.txt`: S1A se stavem `end7`, klíč hledaný na f57r a f88v, čtený f66r. Tenhle úsek je **nerozhodnutý** (plant čtečka nevrací, zpět 0,32); řádky ukazují, co klíč dělá, ne čtení, a f57r je učicí stránka.
+`show_f66r_S1A_end7_run.txt`: S1A with the state `end7`, the key searched on f57r and f88v, read f66r. This section is **undecided** (the reader does not return the plant, back 0.32); the lines show what the key does, not a reading, and f57r is a training page.
 
 ```
 f66r.54 (odložená stránka)        kmen | úprava        ve stavu
@@ -242,9 +242,9 @@ f57r.3 až f57r.6 (učicí stránka)
    f57r.6  tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam     n t o u e a i i a
 ```
 
-Na f66r.54 je vidět, co pravidlo od textu žádá: všech osm slov řádku má kotvu `k`, takže písmeno určuje jen stav; pět slov po `-dy` je totéž písmeno (`i i i … i i`), `qokeeody` po `-y` jiné, `sheky` po `-r` třetí a první slovo řádku čtvrté. Řádek o osmi slovech nese čtyři různá písmena.
+On f66r.54 one can see what the rule demands of the text: all eight words of the line have the anchor `k`, so the letter is determined only by the state; five words after `-dy` are the same letter (`i i i … i i`), `qokeeody` after `-y` another, `sheky` after `-r` a third and the first word of the line a fourth. A line of eight words carries four different letters.
 
-Odložené stránky ruky 2, jak je píše řešič, vedle plantu téhož pohledu a prvního losu nuly `seam` (`show_hand2_S2A_last_run.txt`, `show_hand2_S1A_end7_run.txt`; prvních ~150 písmen):
+The held-out pages of hand 2 as the solver writes them, next to the plant of the same view and the first draw of the null `seam` (`show_hand2_S2A_last_run.txt`, `show_hand2_S1A_end7_run.txt`; the first ~150 letters):
 
 ```
 S2A, stav last
@@ -258,68 +258,68 @@ S1A, stav end7
   seam     udeemurnucaaemsasiemuauscuttaoutsuauttueastsagmlcumueatumtusuatictuesiesieuasmnnttenimnascmsueiuertainaaaastctecisseaeasianaeesieisitesearaeeuseuierupsrais
 ```
 
-V plantu je latina i s chybami čtení („… arabicum postea in latinum … transtulerunt sicut iste translator et plures alii … propter quod … locis quibusdam expositionibus illustrare …“). Z rukopisu řešič skládá běhy týchž písmen (`ttttt`, `ssss`, `mmm`): řádek slov se stejnou kotvou ve stejném stavu je pod tímhle pravidlem totéž písmeno několikrát za sebou.
+The plant is Latin even with reading errors ("… arabicum postea in latinum … transtulerunt sicut iste translator et plures alii … propter quod … locis quibusdam expositionibus illustrare …"). From the manuscript the solver composes runs of the same letters (`ttttt`, `ssss`, `mmm`): a line of words with the same anchor in the same state is under this rule the same letter several times in a row.
 
-## Dodatek: očištěný text a lavice jako přenastavení
+## Addendum: cleaned text and the bench as a resetting
 
-Návrh čtenářky z dohledu, vedle syrového textu, ne místo něj. Registrace `ddbc604f92788fef82d215bb578ddfc4f0b186b9522912e001dc0eba6bcdc043` (`registration_addition.json`) po sondě a bráně na plantech psaných na očištěný text a před prvním čtením očištěného rukopisu; výsledek syrového textu byl v té chvíli známý a registrace to říká.
+A proposal of the reader from the oversight, alongside the raw text, not instead of it. Registration `ddbc604f92788fef82d215bb578ddfc4f0b186b9522912e001dc0eba6bcdc043` (`registration_addition.json`) after the probe and gate on plants written to the cleaned text and before the first reading of the cleaned manuscript; the result of the raw text was known at that moment and the registration says so.
 
-- **`clean`**: slovo se řeže po jednotce končící na `l`, pokud dvojice (`l`, první znak další jednotky) neleží uvnitř položky kola (I374; `olchedy` → `ol` · `chedy`, `olkeedy` zůstává; seznam znaků se počítá z položek prstenců 1 až 4, `box.wheel.windows.ring_items`, a test drží řez proti původní `cut_after_l` na všech 2 736 tvarech tří úseků, 0 rozdílů), a první řádek každého odstavce je venku (I396). Ruka 2 4 481 → 4 367 slov, ruka 3 5 589 → 4 179. Důvod: nerozříznuté `l`-slovo spolkne šev a posune stavy za sebou o slovo.
-- **`clean+bench`**: totéž s lavicí rozepsanou jako `e` + vysoký znak + `e` (`sources.BENCH_BEFORE_9NOV`, I385); jen pro S1A a S2A se stavem `end7`.
-- **Osa `bench`** (na očištěném textu, S1A a S2A se stavem `end7`): `zero` = slovo s lavicí `cth ckh cph cfh` se čte ve stavu `START`; `step` = u S1A se přičte hledaná hodnota podle lavice; obě působí jen na slově samém. `held` = lavice mění nastavení pro slova ZA sebou: stav slova je dvojice (co předává slovo před, poslední lavice napsaná od začátku řádku), do další lavice nebo začátku řádku; u pisatele plantu je to část přecházejícího stavu. Podoba „počet přepnutí mod M“ postavená není.
+- **`clean`**: a word is cut after a unit ending in `l` if the pair (`l`, first sign of the next unit) does not lie inside an item of the wheel (I374; `olchedy` → `ol` · `chedy`, `olkeedy` stays; the list of signs is computed from the items of rings 1 to 4, `box.wheel.windows.ring_items`, and the test holds the cut against the original `cut_after_l` on all 2,736 shapes of three sections, 0 differences), and the first line of every paragraph is out (I396). Hand 2 4,481 → 4,367 words, hand 3 5,589 → 4,179. Reason: an uncut `l`-word swallows the seam and shifts the states behind it by one word.
+- **`clean+bench`**: the same with the bench written out as `e` + gallows + `e` (`sources.BENCH_BEFORE_9NOV`, I385); only for S1A and S2A with the state `end7`.
+- **Axis `bench`** (on the cleaned text, S1A and S2A with the state `end7`): `zero` = a word with a bench `cth ckh cph cfh` is read in the state `START`; `step` = for S1A a searched value by the bench is added; both act only on the word itself. `held` = the bench changes the setting for the words AFTER it: the state of a word is a pair (what the word before passes on, the last bench written since the start of the line), until the next bench or the start of the line; for the writer of the plant it is a part of the preceding state. A form "number of switches mod M" is not built.
 
-Brána, všech 18 pohledů prošlo (plant přečten v obou rukou pod oběma semínky; `gate_run.txt`):
+Gate, all 18 views passed (the plant read in both hands under both seeds; `gate_run.txt`):
 
-| pohled | zpět, ruka 2 / ruka 3 | nalezený − zasazený klíč | C plantu | E plantu | sonda (2 / 3) | brána, semínka 1 a 2 (2 / 3) | celkem |
+| view | back, hand 2 / hand 3 | found − planted key | C of the plant | E of the plant | probe (2 / 3) | gate, seeds 1 and 2 (2 / 3) | overall |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | 1,00 / 0,99 | +0,00 / +0,00 | −3,27 / −3,28 | 0,76 / 0,78 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state last reset line` | 0,99 / 0,98 | +0,00 / +0,01 | −3,30 / −3,28 | 0,75 / 0,78 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state mask reset line` | 1,00 / 0,97 | +0,00 / +0,01 | −3,36 / −3,49 | 0,73 / 0,68 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state end7 reset paragraph` | 1,00 / 0,99 | +0,00 / +0,00 | −3,20 / −3,26 | 0,80 / 0,81 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state end7 reset line opening setting` | 1,00 / 1,00 | +0,00 / +0,00 | −3,29 / −3,31 | 0,60 / 0,60 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state end7 reset line` | 0,94 / 0,95 | +0,05 / +0,04 | −3,41 / −3,42 | 0,69 / 0,70 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state last reset line` | 0,89 / 0,86 | +0,12 / +0,13 | −3,54 / −3,70 | 0,59 / 0,57 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state end3 reset line` | 0,99 / 0,99 | +0,02 / +0,03 | −3,32 / −3,32 | 0,73 / 0,75 | ano / ano | ano ano / ano ano | prošel |
-| `S2K edit parts state end3 reset line` | 0,98 / 0,98 | −0,09 / −0,09 | −3,30 / −3,30 | 0,79 / 0,80 | ano / ano | ano ano / ano ano | prošel |
-| `S2E state end3 reset line` | 0,91 / 0,90 | +0,07 / +0,07 | −3,53 / −3,50 | 0,59 / 0,62 | ano / ano | ano ano / ano ano | prošel |
-| `S2E state end6 reset line` | 0,87 / 0,81 | +0,11 / +0,14 | −3,64 / −3,81 | 0,58 / 0,54 | ano / ano | ano ano / ano ano | prošel |
-| `S1A bench zero state end7 reset line` | 0,99 / 1,00 | +0,01 / +0,01 | −3,35 / −3,28 | 0,69 / 0,79 | ano / ano | ano ano / ano ano | prošel |
-| `S1A bench step state end7 reset line` | 1,00 / 1,00 | +0,00 / +0,00 | −3,25 / −3,27 | 0,77 / 0,78 | ano / ano | ano ano / ano ano | prošel |
-| `S2A bench zero state end7 reset line` | 0,97 / 0,94 | +0,05 / +0,04 | −3,39 / −3,41 | 0,68 / 0,66 | ano / ano | ano ano / ano ano | prošel |
-| `S1A bench held state end7 reset line` | 0,99 / 1,00 | +0,01 / +0,01 | −3,28 / −3,32 | 0,77 / 0,75 | ano / ano | ano ano / ano ano | prošel |
-| `S2A bench held state end7 reset line` | 0,84 / 0,80 | +0,13 / +0,13 | −3,62 / −3,75 | 0,57 / 0,56 | ano / ano | ano ano / ano ano | prošel |
-| `S1A state end7 reset line` | 0,99 / 0,99 | +0,00 / +0,01 | −3,32 / −3,29 | 0,76 / 0,76 | ano / ano | ano ano / ano ano | prošel |
-| `S2A state end7 reset line` | 0,97 / 0,94 | +0,03 / +0,03 | −3,34 / −3,47 | 0,70 / 0,66 | ano / ano | ano ano / ano ano | prošel |
+| `S1A state end7 reset line` | 1.00 / 0.99 | +0.00 / +0.00 | −3.27 / −3.28 | 0.76 / 0.78 | ano / ano | ano ano / ano ano | passed |
+| `S1A state last reset line` | 0.99 / 0.98 | +0.00 / +0.01 | −3.30 / −3.28 | 0.75 / 0.78 | ano / ano | ano ano / ano ano | passed |
+| `S1A state mask reset line` | 1.00 / 0.97 | +0.00 / +0.01 | −3.36 / −3.49 | 0.73 / 0.68 | ano / ano | ano ano / ano ano | passed |
+| `S1A state end7 reset paragraph` | 1.00 / 0.99 | +0.00 / +0.00 | −3.20 / −3.26 | 0.80 / 0.81 | ano / ano | ano ano / ano ano | passed |
+| `S1A state end7 reset line opening setting` | 1.00 / 1.00 | +0.00 / +0.00 | −3.29 / −3.31 | 0.60 / 0.60 | ano / ano | ano ano / ano ano | passed |
+| `S2A state end7 reset line` | 0.94 / 0.95 | +0.05 / +0.04 | −3.41 / −3.42 | 0.69 / 0.70 | ano / ano | ano ano / ano ano | passed |
+| `S2A state last reset line` | 0.89 / 0.86 | +0.12 / +0.13 | −3.54 / −3.70 | 0.59 / 0.57 | ano / ano | ano ano / ano ano | passed |
+| `S2A state end3 reset line` | 0.99 / 0.99 | +0.02 / +0.03 | −3.32 / −3.32 | 0.73 / 0.75 | ano / ano | ano ano / ano ano | passed |
+| `S2K edit parts state end3 reset line` | 0.98 / 0.98 | −0.09 / −0.09 | −3.30 / −3.30 | 0.79 / 0.80 | ano / ano | ano ano / ano ano | passed |
+| `S2E state end3 reset line` | 0.91 / 0.90 | +0.07 / +0.07 | −3.53 / −3.50 | 0.59 / 0.62 | ano / ano | ano ano / ano ano | passed |
+| `S2E state end6 reset line` | 0.87 / 0.81 | +0.11 / +0.14 | −3.64 / −3.81 | 0.58 / 0.54 | ano / ano | ano ano / ano ano | passed |
+| `S1A bench zero state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.35 / −3.28 | 0.69 / 0.79 | ano / ano | ano ano / ano ano | passed |
+| `S1A bench step state end7 reset line` | 1.00 / 1.00 | +0.00 / +0.00 | −3.25 / −3.27 | 0.77 / 0.78 | ano / ano | ano ano / ano ano | passed |
+| `S2A bench zero state end7 reset line` | 0.97 / 0.94 | +0.05 / +0.04 | −3.39 / −3.41 | 0.68 / 0.66 | ano / ano | ano ano / ano ano | passed |
+| `S1A bench held state end7 reset line` | 0.99 / 1.00 | +0.01 / +0.01 | −3.28 / −3.32 | 0.77 / 0.75 | ano / ano | ano ano / ano ano | passed |
+| `S2A bench held state end7 reset line` | 0.84 / 0.80 | +0.13 / +0.13 | −3.62 / −3.75 | 0.57 / 0.56 | ano / ano | ano ano / ano ano | passed |
+| `S1A state end7 reset line` | 0.99 / 0.99 | +0.00 / +0.01 | −3.32 / −3.29 | 0.76 / 0.76 | ano / ano | ano ano / ano ano | passed |
+| `S2A state end7 reset line` | 0.97 / 0.94 | +0.03 / +0.03 | −3.34 / −3.47 | 0.70 / 0.66 | ano / ano | ano ano / ano ano | passed |
 
-Rukopis (`verdict_addition_run.txt`; 18 pohledů × 2 ruce × 2 semínka = 72 buněk):
+Manuscript (`verdict_addition_run.txt`; 18 views × 2 hands × 2 seeds = 72 cells):
 
-| pohled | text | C rukopisu (ruka 2 s1, s2 / ruka 3 s1, s2) | E rukopisu | mediány nul C | C nad všemi 20 losy: `line` / `seam` / `adjust` / `halves` (ze 4 buněk) | E nad všemi 20: tytéž | čte |
+| view | text | C of the manuscript (hand 2 s1, s2 / hand 3 s1, s2) | E of the manuscript | medians of nulls C | C above all 20 draws: `line` / `seam` / `adjust` / `halves` (of 4 cells) | E above all 20: the same | reads |
 |---|---|---|---|---|---|---|---|
-| `S1A state end7 reset line` | clean | −4,49, −4,54 / −4,89, −4,81 | 0,46, 0,43 / 0,43, 0,36 | −4,82 až −4,32 | 1 / 0 / · / 0 | 0 / 0 / · / 2 | ne |
-| `S1A state last reset line` | clean | −4,45, −4,53 / −4,70, −4,67 | 0,42, 0,39 / 0,46, 0,39 | −4,85 až −4,47 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state mask reset line` | clean | −4,62, −4,55 / −4,58, −4,65 | 0,41, 0,39 / 0,44, 0,39 | −4,83 až −4,52 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset paragraph` | clean | −4,57, −4,53 / −4,61, −4,78 | 0,44, 0,40 / 0,40, 0,42 | −4,85 až −4,51 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset line opening setting` | clean | −4,27, −4,28 / −4,71, −4,53 | 0,32, 0,35 / 0,33, 0,36 | −4,67 až −4,34 | 0 / 1 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | clean | −4,39, −4,25 / −4,80, −4,59 | 0,44, 0,43 / 0,35, 0,40 | −4,75 až −4,39 | 2 / 1 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S2A state last reset line` | clean | −4,39, −4,30 / −4,63, −4,68 | 0,44, 0,42 / 0,36, 0,39 | −4,79 až −4,32 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S2A state end3 reset line` | clean | −4,24, −4,27 / −4,64, −4,63 | 0,42, 0,43 / 0,37, 0,39 | −4,65 až −4,34 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S2K edit parts state end3 reset line` | clean | −4,42, −4,49 / −4,66, −4,68 | 0,42, 0,42 / 0,44, 0,41 | −4,88 až −4,42 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
-| `S2E state end3 reset line` | clean | −4,03, −4,08 / −4,57, −4,55 | 0,46, 0,42 / 0,42, 0,39 | −4,71 až −4,10 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
-| `S2E state end6 reset line` | clean | −4,17, −4,24 / −4,57, −4,56 | 0,44, 0,41 / 0,41, 0,38 | −4,81 až −4,16 | 1 / 0 / 0 / 4 | 0 / 0 / 0 / 1 | ne |
-| `S1A bench zero state end7 reset line` | clean | −4,54, −4,50 / −4,65, −4,78 | 0,42, 0,43 / 0,43, 0,45 | −4,85 až −4,51 | 0 / 0 / · / 1 | 0 / 1 / · / 1 | ne |
-| `S1A bench step state end7 reset line` | clean | −4,49, −4,55 / −4,68, −4,77 | 0,42, 0,47 / 0,43, 0,39 | −4,83 až −4,38 | 0 / 0 / · / 1 | 0 / 0 / · / 1 | ne |
-| `S2A bench zero state end7 reset line` | clean | −4,31, −4,34 / −4,71, −4,57 | 0,43, 0,44 / 0,40, 0,37 | −4,82 až −4,39 | 2 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
-| `S1A bench held state end7 reset line` | clean | −4,63, −4,69 / −4,79, −4,69 | 0,41, 0,44 / 0,39, 0,42 | −4,90 až −4,47 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
-| `S2A bench held state end7 reset line` | clean | −4,23, −4,15 / −4,61, −4,76 | 0,41, 0,41 / 0,37, 0,39 | −4,77 až −4,34 | 3 / 1 / · / 3 | 0 / 0 / · / 0 | ne |
-| `S1A state end7 reset line` | clean+bench | −4,52, −4,53 / −4,83, −4,72 | 0,46, 0,39 / 0,44, 0,41 | −4,86 až −4,38 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
-| `S2A state end7 reset line` | clean+bench | −4,41, −4,28 / −4,65, −4,64 | 0,42, 0,47 / 0,36, 0,42 | −4,82 až −4,38 | 1 / 0 / · / 4 | 1 / 0 / · / 1 | ne |
+| `S1A state end7 reset line` | clean | −4.49, −4.54 / −4.89, −4.81 | 0.46, 0.43 / 0.43, 0.36 | −4.82 to −4.32 | 1 / 0 / · / 0 | 0 / 0 / · / 2 | ne |
+| `S1A state last reset line` | clean | −4.45, −4.53 / −4.70, −4.67 | 0.42, 0.39 / 0.46, 0.39 | −4.85 to −4.47 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
+| `S1A state mask reset line` | clean | −4.62, −4.55 / −4.58, −4.65 | 0.41, 0.39 / 0.44, 0.39 | −4.83 to −4.52 | 0 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
+| `S1A state end7 reset paragraph` | clean | −4.57, −4.53 / −4.61, −4.78 | 0.44, 0.40 / 0.40, 0.42 | −4.85 to −4.51 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
+| `S1A state end7 reset line opening setting` | clean | −4.27, −4.28 / −4.71, −4.53 | 0.32, 0.35 / 0.33, 0.36 | −4.67 to −4.34 | 0 / 1 / · / 1 | 0 / 0 / · / 0 | ne |
+| `S2A state end7 reset line` | clean | −4.39, −4.25 / −4.80, −4.59 | 0.44, 0.43 / 0.35, 0.40 | −4.75 to −4.39 | 2 / 1 / · / 2 | 0 / 0 / · / 0 | ne |
+| `S2A state last reset line` | clean | −4.39, −4.30 / −4.63, −4.68 | 0.44, 0.42 / 0.36, 0.39 | −4.79 to −4.32 | 1 / 0 / · / 3 | 0 / 0 / · / 0 | ne |
+| `S2A state end3 reset line` | clean | −4.24, −4.27 / −4.64, −4.63 | 0.42, 0.43 / 0.37, 0.39 | −4.65 to −4.34 | 1 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
+| `S2K edit parts state end3 reset line` | clean | −4.42, −4.49 / −4.66, −4.68 | 0.42, 0.42 / 0.44, 0.41 | −4.88 to −4.42 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
+| `S2E state end3 reset line` | clean | −4.03, −4.08 / −4.57, −4.55 | 0.46, 0.42 / 0.42, 0.39 | −4.71 to −4.10 | 2 / 0 / 0 / 4 | 0 / 0 / 0 / 0 | ne |
+| `S2E state end6 reset line` | clean | −4.17, −4.24 / −4.57, −4.56 | 0.44, 0.41 / 0.41, 0.38 | −4.81 to −4.16 | 1 / 0 / 0 / 4 | 0 / 0 / 0 / 1 | ne |
+| `S1A bench zero state end7 reset line` | clean | −4.54, −4.50 / −4.65, −4.78 | 0.42, 0.43 / 0.43, 0.45 | −4.85 to −4.51 | 0 / 0 / · / 1 | 0 / 1 / · / 1 | ne |
+| `S1A bench step state end7 reset line` | clean | −4.49, −4.55 / −4.68, −4.77 | 0.42, 0.47 / 0.43, 0.39 | −4.83 to −4.38 | 0 / 0 / · / 1 | 0 / 0 / · / 1 | ne |
+| `S2A bench zero state end7 reset line` | clean | −4.31, −4.34 / −4.71, −4.57 | 0.43, 0.44 / 0.40, 0.37 | −4.82 to −4.39 | 2 / 0 / · / 1 | 0 / 0 / · / 0 | ne |
+| `S1A bench held state end7 reset line` | clean | −4.63, −4.69 / −4.79, −4.69 | 0.41, 0.44 / 0.39, 0.42 | −4.90 to −4.47 | 1 / 0 / · / 2 | 0 / 0 / · / 0 | ne |
+| `S2A bench held state end7 reset line` | clean | −4.23, −4.15 / −4.61, −4.76 | 0.41, 0.41 / 0.37, 0.39 | −4.77 to −4.34 | 3 / 1 / · / 3 | 0 / 0 / · / 0 | ne |
+| `S1A state end7 reset line` | clean+bench | −4.52, −4.53 / −4.83, −4.72 | 0.46, 0.39 / 0.44, 0.41 | −4.86 to −4.38 | 0 / 0 / · / 0 | 0 / 0 / · / 0 | ne |
+| `S2A state end7 reset line` | clean+bench | −4.41, −4.28 / −4.65, −4.64 | 0.42, 0.47 / 0.36, 0.42 | −4.82 to −4.38 | 1 / 0 / · / 4 | 1 / 0 / · / 1 | ne |
 
-- **Přečteno 0 z 18 pohledů, 0 ze 72 buněk.** Po nulách, C nad všemi 20 losy: `line` 18, `seam` 3, `halves` 36, `adjust` 0 z 12; E: `line` 1, `seam` 1, `halves` 6.
-- Očištění obraz zostří, ale neotočí: proti `halves` stojí C v polovině buněk (syrový text třetina; S2K a obě S2E ve 4 ze 4), takže vazba slova na stav slova před je po rozříznutí `l`-slov čistší; proti nule, která šev drží, nezbude zase nic (3 ze 72).
-- Šev rukopisu po očištění mírně stoupne (+0,322 / +0,281) a planty se mu přiblíží nejvýš na 0,83 (S2A `last`, ruka 2: +0,266) a 0,74 (S1A `last`, ruka 3: +0,208); lavici po `-n -r -s` (0,45 proti 0,08) nevyrobí soustavně ani tam žádný: jednotlivé planty mají rozdíl v jedné ruce a v druhé ne (S2A `bench held` 0,39 proti 0,17 v ruce 2 a 0,18 proti 0,24 v ruce 3; S1A `bench zero` 0,57 proti 0,08 v ruce 3 a 0,17 proti 0,28 v ruce 2), je to tedy los klíče (`profiles_run.txt`).
-- Lavice jako přenastavení stavu (`zero`, `step`, `held`) ani rozepsaná lavice nečtou a od pohledů bez nich se neliší.
+- **Read 0 of 18 views, 0 of 72 cells.** By nulls, C above all 20 draws: `line` 18, `seam` 3, `halves` 36, `adjust` 0 of 12; E: `line` 1, `seam` 1, `halves` 6.
+- Cleaning sharpens the picture but does not turn it: against `halves` C stands in half of the cells (raw text a third; S2K and both S2E in 4 of 4), so the binding of a word to the state of the word before is cleaner after the `l`-words are cut; against the null that keeps the seam nothing is left again (3 of 72).
+- The seam of the manuscript rises slightly after cleaning (+0.322 / +0.281) and plants come closer to it at most to 0.83 (S2A `last`, hand 2: +0.266) and 0.74 (S1A `last`, hand 3: +0.208); the bench after `-n -r -s` (0.45 against 0.08) is not produced consistently by any there either: individual plants have the difference in one hand and in the other not (S2A `bench held` 0.39 against 0.17 in hand 2 and 0.18 against 0.24 in hand 3; S1A `bench zero` 0.57 against 0.08 in hand 3 and 0.17 against 0.28 in hand 2), so it is the draw of the key (`profiles_run.txt`).
+- The bench as a resetting of the state (`zero`, `step`, `held`) and the bench written out do not read and do not differ from the views without them.
 
-Ukázka na očištěném textu (`show_hand2_clean_S2A_last_run.txt`, S2A se stavem `last`; f76r je učicí stránka):
+Demo on the cleaned text (`show_hand2_clean_S2A_last_run.txt`, S2A with the state `last`; f76r is a training page):
 
 ```
 f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam   -> s i e e e t t i i d i i n
@@ -328,25 +328,25 @@ f76r.5   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chd
   seam     sesmisunitietpieuooiileeriareteiutpsueuareuetmratueuieriieuriaiseursatsauaieputissetuteuenersetiiale?auue?utio??earaetontietisciaututintiniueduetiiaeriairc
 ```
 
-## Kde se to láme
+## Where it breaks
 
-- **Na švu, a dřív než u čtečky.** Pravidla, kde stav mění čtení úpravy (S1, S2K, S2E, S2P), šev nevyrobí vůbec: třída slova „kotva + posun úpravy“ míchá všechny začátky slov, takže co stav posune, na první jednotce slova není vidět. Šev vyrobí jen pravidla, kde stav mění čtení začátku slova (kotvy kmene: S1A, S2A; nebo začátku samého: S3), a i ta jen jeho polovinu až tři čtvrtiny.
-- **Chybí právě ten šev, který kniha má.** Polovina švu knihy je `-y` → `q-` (ruka 2 855 dvojic, 1,69×; ruka 3 717, 1,77×). Ve všech čtečkách je `qo` buď v úpravě, která nic nenese (S1A, S2A), nebo jedna ze složek posunu (S2K), a plant ho po `-y` nepíše častěji než jinde. Dál chybí `l-` po `-y` a `-o`, `ch-` po `-ain` / `-aiin`, `k-` po `-l` a rodina `a` po `-s` a `-r`.
-- **Rukopis proti `halves` stojí v C často** (13 ze 40 buněk; S2E 3 ze 4, S2A `last` 3 ze 4), proti `seam` skoro nikdy (1 ze 40) a proti `adjust` nikdy. Je to tentýž obraz jako v I430: čtečka vidí, že slovo a stav k sobě patří (to je šev), a jakmile nula šev drží, nezbude nic. Stav přes šev tedy v téhle podobě jazyk nenese; šev je stavba textu.
-- **Běhy.** Pod S1A a S2A je řádek slov se stejnou kotvou po stejném konci totéž písmeno několikrát (f66r.54: osm slov, čtyři různá písmena). Latina tolik zdvojených písmen nemá; pravidlo „písmeno = kotva ve stavu“ se láme na žvatlání.
-- **S1 s posunem úpravy** zůstává nesouzené: plant se dá napsat přesně (typy mimo rukopis 0,15), šev nemá a hledání klíč nevrací. Kdyby se jednou našlo hledání, které ho vrátí, říkalo by o pravidle, které šev knihy nevyrobí.
+- **On the seam, and earlier than at the reader.** The rules where the state changes the reading of the edit (S1, S2K, S2E, S2P) do not produce a seam at all: the class of a word "anchor + shift of the edit" mixes all beginnings of words, so what the state shifts is not visible on the first unit of the word. A seam is produced only by the rules where the state changes the reading of the beginning of the word (anchors of the stem: S1A, S2A; or the beginning itself: S3), and even those only half of it to three quarters.
+- **Exactly the seam that the book has is missing.** Half of the seam of the book is `-y` → `q-` (hand 2 855 pairs, 1.69×; hand 3 717, 1.77×). In all readers `qo` is either in the edit, which carries nothing (S1A, S2A), or one of the components of the shift (S2K), and the plant does not write it after `-y` more often than elsewhere. Further missing are `l-` after `-y` and `-o`, `ch-` after `-ain` / `-aiin`, `k-` after `-l` and the family `a` after `-s` and `-r`.
+- **The manuscript against `halves` stands in C often** (13 of 40 cells; S2E 3 of 4, S2A `last` 3 of 4), against `seam` almost never (1 of 40) and against `adjust` never. It is the same picture as in I430: the reader sees that a word and a state belong together (that is the seam), and as soon as the null keeps the seam nothing is left. A state across the seam therefore in this form does not carry a language; the seam is the build of the text.
+- **Runs.** Under S1A and S2A a line of words with the same anchor after the same ending is the same letter several times (f66r.54: eight words, four different letters). Latin does not have that many doubled letters; the rule "letter = anchor in a state" breaks on the babble.
+- **S1 with the shift of the edit** stays unjudged: the plant can be written exactly (types outside the manuscript 0.15), has no seam and the search does not return the key. If a search were ever found that returns it, it would say something about a rule that does not produce the seam of the book.
 
-> ?? Hypotéza z lomu (stavitelka, neměřená): předpona není část slova i, ale konec přechodu ze slova i − 1. `q-` po `-y`, `l-` po `-y` a `-o` a rodina `a` po `-s` a `-r` nejsou volby písaře mezi slovy, která nesou totéž, ale to, co kolo napíše samo, když se po slově s tím koncem nastavuje na další písmeno; `-y` + `qo-` je jedna značka přechodu a písmeno slova začíná až kmenem. Šev je pak otisk stavu v doslovném smyslu a nenese nic navíc: čtečka má předponu (a u slov rodiny `a` první jednotku) brát jako funkci stavu, ne jako vstup. Zkouška týmiž komponentami: (1) popisem na rukopisu, kolik z +0,30 bitu švu zmizí, když se předpona `qo` / `o` / `l` odřízne od slova a přičte ke konci slova před (jestli zbytek spadne pod +0,10, šev je předpona); (2) plant S1A / S2A, kde pisatel píše předponu podle stavu v podílech rukopisu a stav slova je (konec slova před, bez předpony), musí vyrobit `-y` → `q-` 1,7× a šev nad +0,25; (3) rukopis proti nule `seam` počítané na slovech bez předpony. Když ani pak rukopis nad `seam` nestojí, šev není stopa klíče se stavem vůbec a zbývá jako pravopis přechodu.
+> ?? Hypothesis from the break (the builder's, not measured): the prefix is not a part of word i but the end of the transition from word i − 1. `q-` after `-y`, `l-` after `-y` and `-o` and the family `a` after `-s` and `-r` are not choices of the scribe between words that carry the same thing, but what the wheel writes by itself when it is set to the next letter after a word with that ending; `-y` + `qo-` is one mark of the transition and the letter of the word begins only with the stem. The seam is then an imprint of the state in the literal sense and carries nothing extra: the reader should take the prefix (and for words of the family `a` the first unit) as a function of the state, not as an input. A test with the same components: (1) by a description on the manuscript, how much of the +0.30 bits of the seam disappears when the prefix `qo` / `o` / `l` is cut off the word and added to the ending of the word before (if the rest falls below +0.10, the seam is the prefix); (2) a plant S1A / S2A where the writer writes the prefix by the state in the shares of the manuscript and the state of the word is (ending of the word before, without the prefix), must produce `-y` → `q-` 1.7× and a seam above +0.25; (3) the manuscript against the null `seam` computed on words without a prefix. If even then the manuscript does not stand above `seam`, the seam is not a trace of a key with a state at all and what remains is the orthography of the transition.
 
-## Shoda poolu s lokálním během
+## Agreement of the pool with the local run
 
-Zkušební díl pod vlastním jménem (plant S2A `end7`, ruka 2, 12 stran: text a 20 losů nuly `line`) spočítaný lokálně a přes pool: řádek textu i všech 20 losů sedí na číslici. Úsek s f66r je spočítaný lokálně (na pár stech písmen řešič baterie rozhoduje remízy a jiný stroj je láme jinak).
+A trial piece under its own name (plant S2A `end7`, hand 2, 12 pages: the text and 20 draws of the null `line`) computed locally and through the pool: the line of the text and of all 20 draws match to the digit. The section with f66r is computed locally (on a few hundred letters the battery solver decides ties and another machine breaks them differently).
 
-## Rozhodnutí, která nejsou moje
+## Decisions that are not mine
 
-- Jestli jít po hypotéze z lomu (předpona jako značka přechodu), napřed popisem (bod 1), který je bez poolu.
-- Jestli má cenu hledat silnější hledání pro S1 (kotva + posun úpravy + posun stavu), když jeho plant šev nemá.
-- Jestli S3 (písmeno za šev) pustit na rukopis s nulou, která šev drží: plant bránou prošel ve dvou pohledech, na rukopis nešel kvůli I368.
-- Jestli úsek s f66r soudit jinak než čtečkou s klíčem učeným na 218 slovech (zůstává nerozhodnutý u všech 30 pohledů).
+- Whether to follow the hypothesis from the break (the prefix as a mark of the transition), first by a description (point 1), which is without the pool.
+- Whether it is worth looking for a stronger search for S1 (anchor + shift of the edit + shift of the state), when its plant has no seam.
+- Whether to run S3 (letter for the seam) on the manuscript with a null that keeps the seam: the plant passed the gate in two views, it did not go to the manuscript because of I368.
+- Whether to judge the section with f66r otherwise than by a reader with a key learned on 218 words (it stays undecided for all 30 views).
 
-**Soubory:** `registration.json` a `registration_addition.json` (registrace před rukopisem s otisky), `plant.jsonl`, `cross.jsonl`, `manuscript.jsonl` (řádek na text a na nulu buňky), `profiles_run.txt` (profily plantů), `seam_pairs_run.txt` (dvojice švu), `gate_run.txt`, `cross_run.txt`, `manuscript_run.txt`, `verdict_run.txt`, `verdict_addition_run.txt`, `show_*_run.txt`. Cena: sonda, brána a křížová kontrola 94,4, rukopis 67,3 (syrový text 28,1, dodatek 39,2), dohromady 162 jádro-hodin přes pool (x86_64 a aarch64), k tomu asi 4 jádro-hodiny lokálně (úsek s f66r 1,5, profily, ukázky, ladění). Z výpisů nebylo nic odstraněno (žádné varování interpretu ani místní cesta v nich není).
+**Files:** `registration.json` and `registration_addition.json` (registrations before the manuscript with fingerprints), `plant.jsonl`, `cross.jsonl`, `manuscript.jsonl` (a line per text and per null of a cell), `profiles_run.txt` (profiles of plants), `seam_pairs_run.txt` (pairs of the seam), `gate_run.txt`, `cross_run.txt`, `manuscript_run.txt`, `verdict_run.txt`, `verdict_addition_run.txt`, `show_*_run.txt`. Cost: probe, gate and cross check 94.4, manuscript 67.3 (raw text 28.1, addendum 39.2), together 162 core-hours through the pool (x86_64 and aarch64), plus about 4 core-hours locally (section with f66r 1.5, profiles, demos, tuning). Nothing was removed from the outputs (there is no interpreter warning or local path in them).

@@ -3,130 +3,130 @@
 ```toml
 jmeno = "two_beats_two_pointers"
 datum = 2026-12-08
-co = "Složení kusů z 4. až 8. 12., které nepadly, do jednoho postupu se dvěma takty a dvěma ukazateli na kole o dvou discích: takt vnějšího kmene (paprsek písmene řady: kus položky prstence 1 + vnitřní kus pod ním), takt okna (`ch` / `sh` + konec položky vnitřního disku z úzkého okna druhého ukazatele), stav úseku (natočení a vynechání `o`) daný na začátku odstavce nebo bloku f66r, lavice jako přenastavení uvnitř řádku, střídání taktů po slovech. Jen krok 1: popis s nulami, bez čtečky"
-otazka = "Napíše složený postup při nejlepším stavu úseku víc slov než totéž hledání na kolech s rozdanými položkami (i těch, která hnou `oteeody`), s posunutými hranicemi úseků a s lavicemi položenými na jiná slova řádku, a to na odložených stranách v ruce 2 i 3? Drží čísla čtenářčiny sondy mimo repo (f57r.1–5: 14 ze 41, s krokem na lavici 17) pod nulou, která hledá stejně?"
-mira = "počet slov, která postup napíše při nejlepším stavu každého úseku, sečtený přes text; parametry knihy (kotva okna, krok lavice) naučené na učicích stranách (1., 3., … strana ruky 2 a 3), počet hlášený na odložených (2., 4., …) a na f57r, f88v, f66r; rozdíl = nakreslené kolo minus průměr nuly, a slova, která rozdíl nesou"
-nula = "týmž kódem a týmž hledáním, 20 losů každá, každý los si učí svou kotvu a svůj krok a bere své nejlepší stavy úseků: kola `matched`, `slip`, `ring` (`two_discs.Discs.dealt`), `inner matched` a `inner slip` (prstenec 1 nakreslený, vnitřní disk rozdaný); `borders` (slova strany posunutá o jeden náhodný posun proti úsekům, řádkům a prvním řádkům); `benches` (značky lavic řádku na náhodných slovech řádku); `order` (vnitřní slova řádku v novém pořadí)"
-kontrola = "komponenta `box.wheel.two_beats` v `tests/box/wheel/test_two_beats.py` (10 testů: okno proti paprsku `two_discs`, pár zápis / čtení, krok na lavici, pořadí taktů); hledání sondy proti komponentě slovo po slovu v pěti kombinacích os, řez `l`-slov proti původní funkci, nuly dávají různé texty a kola (`test_beat_common.py`, 14 testů). Zasazený text nebyl: je to popis, čtečka postavená není"
-skript = "workbench/b0/2026-12-08_slozeni/beat_measure.py (počty), beat_describe.py (tabulky), beat_show.py (ukázky, čísla čtenářky, krok, dvojice `-y` `q-`, čtení zpět), společné beat_common.py; komponenta scripts/box/wheel/two_beats.py"
-commit = "viz git log"
-verdikt = "ne: dva takty v téhle podobě nepíšou víc než kolo s rozdaným vnitřním diskem a lavice jako přenastavení natočení nepřidá nic, na nakresleném kole ani na jediném z 160 losů; čtečka se nestavěla. Tři slova zisku z kroku na lavici v čtenářčině sondě dá stejné hledání i rozdaným kolům a lavicím položeným náhodně"
-vysledek = "základní pohled (okno 1 položka, první řádek odstavce ven, pořadí taktů volné): ruka 2 odložené 796 z 1 934 slov proti 734,2 (`matched`, nad 19 z 20), 748,8 (`slip`, 16), 769,4 (`inner matched`, 15), 806,4 (`inner slip`, 10); ruka 3 odložené 642 z 2 180 proti 638,2 (10), 641,6 (10), 650,8 (6), 662,0 (5). Naučený krok lavice je 0 na nakresleném kole i na všech losech; nejlepší nenulový krok píše na učicích stranách 1 025 slov proti 1 191 bez kroku. f57r.1–5 bez taktu okna: staticky 14 ze 41 proti 14,3, s hledaným krokem 16 proti 15,3 až 16,1, s lavicemi na náhodných slovech 16,4"
+co = "Composition of the pieces of 4 to 8 Dec that did not fail into one procedure with two beats and two pointers on a wheel of two discs: the beat of the outer stem (a ray of a letter of the row: a piece of the item of ring 1 + the inner piece under it), the beat of the window (`ch` / `sh` + the end of an item of the inner disc from the narrow window of the second pointer), the state of a section (turn and skip of `o`) given at the start of a paragraph or of a block of f66r, the bench as a resetting within a line, alternation of beats by words. Only step 1: description with nulls, without a reader"
+otazka = "Does the composed procedure at the best state of the section write more words than the same search on wheels with dealt items (also those that move `oteeody`), with shifted section boundaries and with benches laid on other words of the line, on held-out pages in hand 2 and 3? Do the numbers of the reader's probe outside the repo (f57r.1–5: 14 of 41, with the step on the bench 17) hold below a null that searches the same way?"
+mira = "number of words that the procedure writes at the best state of each section, summed over the text; parameters of the book (anchor of the window, step of the bench) learned on training pages (1st, 3rd, … page of hand 2 and 3), the number reported on held-out (2nd, 4th, …) and on f57r, f88v, f66r; difference = drawn wheel minus mean of the null, and the words that carry the difference"
+nula = "same code and same search, 20 draws each, every draw learns its own anchor and its own step and takes its best states of sections: wheels `matched`, `slip`, `ring` (`two_discs.Discs.dealt`), `inner matched` and `inner slip` (ring 1 drawn, inner disc dealt); `borders` (words of a page shifted by one random shift against sections, lines and first lines); `benches` (marks of benches of a line on random words of the line); `order` (inner words of a line in a new order)"
+kontrola = "component `box.wheel.two_beats` in `tests/box/wheel/test_two_beats.py` (10 tests: window against the ray of `two_discs`, write / read pair, step at a bench, order of beats); the search of the probe against the component word by word in five combinations of axes, cut of `l`-words against the original function, the nulls give different texts and wheels (`test_beat_common.py`, 14 tests). There was no planted text: it is a description, no reader is built"
+skript = "workbench/b0/2026-12-08_slozeni/beat_measure.py (counts), beat_describe.py (tables), beat_show.py (demos, the reader's numbers, step, pairs `-y` `q-`, reading back), shared beat_common.py; component scripts/box/wheel/two_beats.py"
+commit = "see git log"
+verdikt = "ne: two beats in this form do not write more than a wheel with a dealt inner disc and the bench as a resetting of the turn adds nothing, on the drawn wheel or on a single one of 160 draws; the reader was not built. The three words of gain from the step at a bench in the reader's probe are given by the same search also to dealt wheels and to benches laid randomly"
+vysledek = "basic view (window 1 item, first line of a paragraph out, order of beats free): hand 2 held-out 796 of 1,934 words against 734.2 (`matched`, above 19 of 20), 748.8 (`slip`, 16), 769.4 (`inner matched`, 15), 806.4 (`inner slip`, 10); hand 3 held-out 642 of 2,180 against 638.2 (10), 641.6 (10), 650.8 (6), 662.0 (5). The learned step of the bench is 0 on the drawn wheel and on all draws; the best nonzero step writes on training pages 1,025 words against 1,191 without a step. f57r.1–5 without the beat of the window: statically 14 of 41 against 14.3, with a searched step 16 against 15.3 to 16.1, with benches on random words 16.4"
 fakta = ["I435", "I266"]
 soubory = ["describe_run.txt", "show_lines_run.txt", "show_reader_run.txt", "show_plain_run.txt", "show_rest_run.txt", "sums_a.jsonl", "sums_b.jsonl", "sums_a.npz", "sums_b.npz"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev slozeni_1208), 8. 12. 2026"
+vyplneno = "builder (branch slozeni_1208), 8 Dec 2026"
 ```
 
-**Odkud zadání.** RemoteFox 8. 12. 2026 20:59 vnější čtenářce: „no tak to chce udelat“. Věta patří k jejímu výčtu kusů, které z linie 4. až 8. 12. nepadly a nikdo je nesložil dohromady. Výčet i návrh stavby (dva takty, dva ukazatele, stav úseku, lavice jako přenastavení) jsou její, ne jeho. K lavici jeho věta ze 14. 11. 2026 (`remotefox/loupani_obalky_teorie.toml`): „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“; co lavice dělá tady, je osa. Skládá se: I424 a I425 (kolo o dvou discích, natočení 65, kde `oteeody` leží pod `qokar`), I427 (`ch` / `sh` jako první znak konce), I429 (střídání dvou druhů slov), I417 a I418 (přepnutí `-eody` / `-edy` po odstavcích), I396 (první řádek odstavce), I374 (slepená `l`-slova), I330 a I385 (lavice).
+**Where the assignment came from.** RemoteFox on 8 Dec 2026 20:59 to the outer reader: "well then it needs to be done". The sentence belongs to her list of pieces that did not fail from the line of 4 to 8 Dec and that nobody composed together. The list and the proposal of the build (two beats, two pointers, state of the section, the bench as a resetting) are hers, not his. On the bench his sentence of 14 Nov 2026 (`remotefox/loupani_obalky_teorie.toml`): "you keep ignoring cth and other benches; they're telling you something. a setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account"; what the bench does here is an axis. It composes: I424 and I425 (the wheel of two discs, turn 65, where `oteeody` lies under `qokar`), I427 (`ch` / `sh` as the first sign of the ending), I429 (alternation of two kinds of words), I417 and I418 (the switch `-eody` / `-edy` by paragraphs), I396 (the first line of a paragraph), I374 (stuck-together `l`-words), I330 and I385 (the bench).
 
-**Výsledek:** ne. Složený postup napíše 41 % slov odložených stran ruky 2 a 29 % ruky 3, což je stejně jako kolo, které má nakreslený prstenec 1 a vnitřní disk rozdaný (ruka 2: 796 proti 806,4; ruka 3: 642 proti 662,0). Nad koly `matched` stojí jen v ruce 2 (+61,8, nad 19 z 20) a ten rozdíl nesou kusy po řezu `l`-slov (`l` 80 proti 29,4, `qol` 60 proti 28,1), ne slova, kvůli kterým se postup skládal. Lavice jako přenastavení natočení ne: nejlepší krok pro knihu je žádný krok, na nakresleném kole, na všech 100 rozdaných kolech i na 60 losech nul textu. Střídání taktů po slovech stojí čtvrtinu napsaných slov a od zamíchaného pořadí slov v řádku se neliší. Krok 2 (čtečka, zasazený text, pool) se podle zadání nestavěl.
+**Result:** ne. The composed procedure writes 41% of the words of the held-out pages of hand 2 and 29% of hand 3, which is the same as a wheel that has ring 1 drawn and the inner disc dealt (hand 2: 796 against 806.4; hand 3: 642 against 662.0). Above the wheels `matched` it stands only in hand 2 (+61.8, above 19 of 20) and that difference is carried by pieces after the cut of `l`-words (`l` 80 against 29.4, `qol` 60 against 28.1), not by the words for which the procedure was composed. The bench as a resetting of the turn does not: the best step for the book is no step, on the drawn wheel, on all 100 dealt wheels and on the 60 draws of the nulls of the text. Alternation of beats by words stands a quarter of the written words and does not differ from the shuffled order of words in a line. Step 2 (reader, planted text, pool) was not built, as the assignment says.
 
-**Meze:** jen kolo `12|34` a značka `drawn`; takt vnějšího kmene jen řezem podle řady s tolerancí ± půl místa (tvar, který z jednoho paprsku píše `qokeody` i `qokeeody`), druhý tvar (řez podle znaku pod paprskem) jen v pohledu `plain`; první čtení slova z `box.sources` (na f66r čtení RemoteFoxe); slovo s lavicí se čte bez lavice nebo jako `e` + znak + `e` a nové natočení platí od slova s lavicí včetně (od následujícího slova se nezkoušelo); kotva okna se učí staticky a s volným pořadím, krok až po ní (hledání po krocích, ne naráz; stejné pro každé kolo a los); krok podle znaku stoupáním po jednom znaku, dvě kola; 20 losů na nulu; nula `ring` mění šířky znaků a nakreslené kolo nad ní stojí vždy, hlásí se a neváží. Natočení je volné pro každý úsek, takže posun celého prstence 4 (`slip`) hne jen vztahem prstenců 3 a 4, ne tím, co může ležet pod `qokar`: „`oteeody` pod `qokar`“ umí při některém natočení každé kolo s nakresleným prstencem 1 (oddíl Kde se to láme). Zasazený text nebyl.
+**Limits:** only the wheel `12|34` and the mark `drawn`; the beat of the outer stem only by a cut by the row with a tolerance of ± half a place (the shape that writes `qokeody` and `qokeeody` from one ray), the second shape (a cut by the sign under the ray) only in the view `plain`; first reading of the word from `box.sources` (on f66r RemoteFox's reading); a word with a bench is read without the bench or as `e` + sign + `e` and the new turn holds from the word with the bench inclusive (from the following word it was not tried); the anchor of the window is learned statically and with a free order, the step only after it (search by steps, not at once; the same for every wheel and draw); the step by the sign by climbing by one sign, two wheels; 20 draws per null; the null `ring` changes the widths of signs and the drawn wheel stands above it always, it is reported and does not weigh. The turn is free for each section, so a shift of the whole ring 4 (`slip`) moves only the relation of rings 3 and 4, not what may lie under `qokar`: "`oteeody` under `qokar`" can do at some turn every wheel with a drawn ring 1 (section Where it breaks). There was no planted text.
 
-## Postup, který se měřil
+## The procedure that was measured
 
-Komponenta `scripts/box/wheel/two_beats.py` (nový modul nad `two_discs`; `two_discs.py` se neměnil, jeho otisk je v hotových registracích), pár šifrovač / dešifrovač `Cipher.write(beat, symbol, setting)` / `Cipher.read(beat, word, setting)`.
+Component `scripts/box/wheel/two_beats.py` (a new module above `two_discs`; `two_discs.py` was not changed, its fingerprint is in the finished registrations), a pair encipherer / decipherer `Cipher.write(beat, symbol, setting)` / `Cipher.read(beat, word, setting)`.
 
-- **Stav úseku** (`Setting`): natočení vnitřního disku (0 až 67, značka na znaku řady) a jestli se `o` vnitřního kusu vynechává. Platí pro odstavec, na f66r pro blok u okrajového slova. Každý úsek si bere stav, který napíše nejvíc jeho slov.
-- **Takt vnějšího kmene:** tabulka `two_discs` při daném natočení: paprsek znaku řady, hlava položky prstence 1 podle počtu znaků řady + konec položky prstence 3 nebo 4 pod ním. Symbol je písmeno řady.
-- **Takt okna:** druhý ukazatel stojí na místě řady (`anchor`, jedno pro knihu) a vidí položku vnitřního disku, která tam při natočení úseku leží (šířka 1, 2 nebo 3 sousední položky, prstence 3 i 4). Slovo je `ch` nebo `sh` + konec položky řezaný kdekoli; symbol je řez. Při natočení 65 a kotvě na paprsku `qokar` (místo 54, `r` čtvrté čtvrtiny) je v okně `oteeody` a takt píše `cheody sheody cheeody`, s vynechaným `o` `chedy sheedy`; vedle toho týž paprsek píše taktem vnějšího kmene `qokeody qokeeody` / `qokedy qokeedy`.
-- **Osy:** šířka okna 1 / 2 / 3; první řádek odstavce se počítá / nepočítá; lavice nic / jeden krok natočení pro knihu / krok podle vysokého znaku / přepne vynechání `o`; lavice ve slově vynechaná / rozepsaná `e` + znak + `e`; pořadí taktů volné / střídání s hledanou fází řádku / fáze daná třídou prvního slova, lavice fázi drží / otáčí; slova třetí třídy (`daiin`, `ol`, `dal`) jako holý konec položky v okně (berou takt) / stranou (takt neberou); celá položka prstence 1 jako slovo (`qokar`); kotva naučená / 54 / 0.
-- **Text:** f57r a f88v po odstavcích, f66r.50–81 po 15 blocích, 12 stran ruky 2 (f75r–f80v) a ruky 3 (f103r–f108v) po odstavcích; slepená `l`-slova rozříznutá kanonicky (dvojice znaků uvnitř položek kola; test proti původní funkci). 11 571 slov, z toho na prvních řádcích odstavců 2 577.
+- **State of a section** (`Setting`): the turn of the inner disc (0 to 67, mark on a row sign) and whether the `o` of the inner piece is skipped. Holds for a paragraph, on f66r for a block at a margin word. Each section takes the state that writes most of its words.
+- **Beat of the outer stem:** the table of `two_discs` at the given turn: the ray of a row sign, the head of an item of ring 1 by the number of row signs + the end of an item of ring 3 or 4 under it. The symbol is a letter of the row.
+- **Beat of the window:** the second pointer stands at a place of the row (`anchor`, one for the book) and sees the item of the inner disc that lies there at the turn of the section (width 1, 2 or 3 neighbouring items, rings 3 and 4). The word is `ch` or `sh` + the end of an item cut anywhere; the symbol is the cut. At turn 65 and an anchor on the ray `qokar` (place 54, `r` of the fourth quadrant) there is `oteeody` in the window and the beat writes `cheody sheody cheeody`, with `o` skipped `chedy sheedy`; alongside, the same ray writes by the beat of the outer stem `qokeody qokeeody` / `qokedy qokeedy`.
+- **Axes:** width of the window 1 / 2 / 3; the first line of a paragraph counted / not counted; bench nothing / one step of turn for the book / step by the gallows / switches the skip of `o`; bench in a word left out / written out `e` + sign + `e`; order of beats free / alternation with a searched phase of the line / phase given by the class of the first word, the bench holds the phase / turns it; words of the third class (`daiin`, `ol`, `dal`) as a bare end of an item in the window (take a beat) / aside (take no beat); the whole item of ring 1 as a word (`qokar`); anchor learned / 54 / 0.
+- **Text:** f57r and f88v by paragraphs, f66r.50–81 by 15 blocks, 12 pages of hand 2 (f75r–f80v) and hand 3 (f103r–f108v) by paragraphs; stuck-together `l`-words cut canonically (pair of signs inside the items of the wheel; test against the original function). 11,571 words, of which on first lines of paragraphs 2,577.
 
-## Pokrytí proti nulám
+## Coverage against the nulls
 
-`describe_run.txt`. Rozdíl = nakreslené kolo minus průměr nuly, v závorce nad kolika z 20 losů nakreslené kolo stojí. Pohledy bez kroku lavice; s krokem jsou čísla stejná, protože naučený krok je 0.
+`describe_run.txt`. Difference = drawn wheel minus mean of the null, in parentheses above how many of 20 draws the drawn wheel stands. Views without a step of the bench; with the step the numbers are the same, because the learned step is 0.
 
-Odložené strany ruky 2:
+Held-out pages of hand 2:
 
-| pohled | slov | nakreslené | `matched` | `slip` | `ring` | `inner matched` | `inner slip` | hranice | pořadí slov |
+| view | words | drawn | `matched` | `slip` | `ring` | `inner matched` | `inner slip` | boundaries | order of words |
 |---|---|---|---|---|---|---|---|---|---|
-| základní (okno 1, volné pořadí) | 1 934 | 796 | +61,8 (19) | +47,2 (16) | +137,5 (20) | +26,6 (15) | −10,4 (10) | +26,8 (20) | 0 |
-| střídání, fáze hledaná | 1 934 | 579 | +31,3 (18) | +20,3 (14) | +82,1 (19) | +3,5 (10) | −20,5 (8) | +14,8 (20) | +3,2 (13) |
-| střídání, fáze daná prvním slovem | 1 934 | 429 | +22,9 (18) | +12,4 (13) | +63,4 (18) | −0,1 (11) | −25,2 (8) | +2,4 (11) | −6,9 (5) |
-| lavice přepne vynechání `o` | 1 934 | 746 | +54,0 (18) | +39,9 (16) | +125,1 (20) | +21,6 (15) | −9,7 (9) | +20,5 (20) | +1,2 (14) |
-| okno 3 položky | 1 934 | 876 | +35,9 (14) | +53,5 (18) | +114,5 (20) | −11,2 (5) | −8,5 (11) | +25,5 (20) | 0 |
-| první řádek se počítá | 2 314 | 917 | +71,8 (19) | +57,0 (16) | +158,9 (20) | +29,5 (15) | −5,2 (10) | −1,9 (2) | 0 |
-| lavice rozepsaná `e` + znak + `e` | 1 934 | 751 | +65,9 (18) | +47,3 (16) | +132,6 (20) | +28,5 (16) | −12,0 (11) | +25,2 (20) | 0 |
-| třetí třída stranou | 1 934 | 695 | −1,7 (10) | +7,5 (14) | +76,2 (20) | −35,5 (1) | −43,1 (1) | +27,4 (20) | 0 |
-| kotva 54 (paprsek `qokar`) | 1 934 | 737 | +47,8 (19) | +25,7 (16) | +119,0 (20) | −18,7 (5) | −49,0 (4) | +21,1 (20) | 0 |
-| kotva 54, okno 3, celé položky | 1 934 | 935 | +44,2 (19) | +55,4 (18) | +111,1 (20) | −7,3 (9) | −11,1 (10) | +34,2 (20) | 0 |
+| basic (window 1, free order) | 1,934 | 796 | +61.8 (19) | +47.2 (16) | +137.5 (20) | +26.6 (15) | −10.4 (10) | +26.8 (20) | 0 |
+| alternation, searched phase | 1,934 | 579 | +31.3 (18) | +20.3 (14) | +82.1 (19) | +3.5 (10) | −20.5 (8) | +14.8 (20) | +3.2 (13) |
+| alternation, phase given by the first word | 1,934 | 429 | +22.9 (18) | +12.4 (13) | +63.4 (18) | −0.1 (11) | −25.2 (8) | +2.4 (11) | −6.9 (5) |
+| bench switches the skip of `o` | 1,934 | 746 | +54.0 (18) | +39.9 (16) | +125.1 (20) | +21.6 (15) | −9.7 (9) | +20.5 (20) | +1.2 (14) |
+| window 3 items | 1,934 | 876 | +35.9 (14) | +53.5 (18) | +114.5 (20) | −11.2 (5) | −8.5 (11) | +25.5 (20) | 0 |
+| first line counted | 2,314 | 917 | +71.8 (19) | +57.0 (16) | +158.9 (20) | +29.5 (15) | −5.2 (10) | −1.9 (2) | 0 |
+| bench written out `e` + sign + `e` | 1,934 | 751 | +65.9 (18) | +47.3 (16) | +132.6 (20) | +28.5 (16) | −12.0 (11) | +25.2 (20) | 0 |
+| third class aside | 1,934 | 695 | −1.7 (10) | +7.5 (14) | +76.2 (20) | −35.5 (1) | −43.1 (1) | +27.4 (20) | 0 |
+| anchor 54 (ray `qokar`) | 1,934 | 737 | +47.8 (19) | +25.7 (16) | +119.0 (20) | −18.7 (5) | −49.0 (4) | +21.1 (20) | 0 |
+| anchor 54, window 3, whole items | 1,934 | 935 | +44.2 (19) | +55.4 (18) | +111.1 (20) | −7.3 (9) | −11.1 (10) | +34.2 (20) | 0 |
 
-Odložené strany ruky 3:
+Held-out pages of hand 3:
 
-| pohled | slov | nakreslené | `matched` | `slip` | `ring` | `inner matched` | `inner slip` | hranice | pořadí slov |
+| view | words | drawn | `matched` | `slip` | `ring` | `inner matched` | `inner slip` | boundaries | order of words |
 |---|---|---|---|---|---|---|---|---|---|
-| základní | 2 180 | 642 | +3,8 (10) | +0,4 (10) | +72,3 (20) | −8,8 (6) | −20,0 (5) | +36,1 (20) | 0 |
-| střídání, fáze hledaná | 2 180 | 495 | −3,4 (7) | −0,6 (9) | +50,9 (20) | −9,8 (4) | −15,6 (2) | +25,9 (20) | −3,3 (6) |
-| střídání, fáze daná prvním slovem | 2 180 | 411 | +16,7 (18) | +14,0 (15) | +59,1 (20) | +5,4 (16) | −1,2 (10) | +33,1 (20) | +20,8 (20) |
-| okno 3 položky | 2 180 | 752 | +4,6 (10) | +13,5 (15) | +69,5 (19) | −17,9 (2) | −4,9 (10) | +39,0 (20) | 0 |
-| první řádek se počítá | 3 041 | 810 | +0,5 (11) | −3,1 (10) | +90,8 (20) | −12,8 (7) | −29,8 (2) | −6,2 (0) | 0 |
-| kotva 54 | 2 180 | 634 | +23,7 (19) | +14,9 (14) | +90,9 (20) | −11,3 (2) | −15,2 (5) | +48,4 (20) | 0 |
+| basic | 2,180 | 642 | +3.8 (10) | +0.4 (10) | +72.3 (20) | −8.8 (6) | −20.0 (5) | +36.1 (20) | 0 |
+| alternation, searched phase | 2,180 | 495 | −3.4 (7) | −0.6 (9) | +50.9 (20) | −9.8 (4) | −15.6 (2) | +25.9 (20) | −3.3 (6) |
+| alternation, phase given by the first word | 2,180 | 411 | +16.7 (18) | +14.0 (15) | +59.1 (20) | +5.4 (16) | −1.2 (10) | +33.1 (20) | +20.8 (20) |
+| window 3 items | 2,180 | 752 | +4.6 (10) | +13.5 (15) | +69.5 (19) | −17.9 (2) | −4.9 (10) | +39.0 (20) | 0 |
+| first line counted | 3,041 | 810 | +0.5 (11) | −3.1 (10) | +90.8 (20) | −12.8 (7) | −29.8 (2) | −6.2 (0) | 0 |
+| anchor 54 | 2,180 | 634 | +23.7 (19) | +14.9 (14) | +90.9 (20) | −11.3 (2) | −15.2 (5) | +48.4 (20) | 0 |
 
-f57r, f88v, f66r (základní pohled; po řádcích v `describe_run.txt`, oddíl „the tutorial line by line“):
+f57r, f88v, f66r (basic view; by lines in `describe_run.txt`, section "the tutorial line by line"):
 
-| text | slov | nakreslené | `matched` | `slip` | `inner matched` | `inner slip` | hranice |
+| text | words | drawn | `matched` | `slip` | `inner matched` | `inner slip` | boundaries |
 |---|---|---|---|---|---|---|---|
-| f57r.1–11 | 70 | 20 | +0,9 (10) | +0,7 (12) | +0,1 (8) | −0,3 (6) | +2,4 (14) |
-| f88v | 113 | 29 | −2,4 (1) | −2,0 (2) | −2,4 (3) | −2,9 (0) | −2,3 (2) |
-| f66r.50–81 | 265 | 96 | +7,3 (19) | +5,5 (18) | +3,0 (14) | +1,7 (13) | +5,9 (20) |
+| f57r.1–11 | 70 | 20 | +0.9 (10) | +0.7 (12) | +0.1 (8) | −0.3 (6) | +2.4 (14) |
+| f88v | 113 | 29 | −2.4 (1) | −2.0 (2) | −2.4 (3) | −2.9 (0) | −2.3 (2) |
+| f66r.50–81 | 265 | 96 | +7.3 (19) | +5.5 (18) | +3.0 (14) | +1.7 (13) | +5.9 (20) |
 
-Co z tabulek plyne:
+What follows from the tables:
 
-- **Nuly, které nechají prstenec 1 a rozdají vnitřní disk, nakreslené kolo nepřekoná.** Přes všech 20 pohledů bez kroku stojí nakreslené kolo nad `inner slip` nejvýš ve 12 z 20 losů (ruka 2) a 14 z 20 (ruka 3), nad `inner matched` nejvýš v 16 a 18; nad všemi 20 losy nestojí na odložených stranách rukou v žádném pohledu proti žádné nule kol kromě `ring` (na f66r stojí nad `matched` ve 20 z 20 ve čtyřech pohledech: okno 3 položky, první řádek započtený, kotva 0, kotva 54 s oknem 3 a celými položkami; s oknem 3 i nad `slip`; nad `inner` nulami v žádném). Nejblíž je okno o 2 položkách proti `slip`: ruka 2 +54,7 (nad 19), ruka 3 +15,0 (nad 18); totéž okno proti `inner slip` −1,7 a −6,0 (nad 10 a 10). Co nakreslené kolo umí nad `matched` a `slip`, je tedy prstenec 1 (kde leží `qokar` a kolik znaků řady ho řeže), jako v I425.
-- **Hranice úseků:** nakreslený text stojí nad posunutými hranicemi ve všech pohledech, kde první řádek odstavce nepočítám (+26,8 a +36,1), a s prvním řádkem započteným ne (−1,9 a −6,2). Rozdíl dělá to, že posun pošle do těla slova prvních řádků (jiný režim, I396), která postup píše hůř; úsek jako jednotka stavu v tom vidět není. Nula `borders` je poctivá jen s prvním řádkem započteným.
-- **Střídání taktů** (I429 jako dva takty): fáze hledaná po řádku stojí 27 % napsaných slov ruky 2 (579 místo 796) a od zamíchaného pořadí vnitřních slov řádku se neliší (+3,2, nad 13 z 20; ruka 3 −3,3). Fáze daná třídou prvního slova se od zamíchaného pořadí liší v ruce 3 (+20,8, nad 20 z 20) a v ruce 2 má opačné znaménko (−6,9, nad 5). Mezi rukama to nesouhlasí; střídání tříd, které je v textu vidět, tyhle dva takty nenesou.
-- **f66r.54** (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`): nakreslené kolo napíše 4 slova, kola `matched` 0,5, kola s nakresleným prstencem 1 a rozdaným vnitřním diskem 3,9 a 3,3.
+- **Nulls that keep ring 1 and deal the inner disc are not beaten by the drawn wheel.** Over all 20 views without a step the drawn wheel stands above `inner slip` at most in 12 of 20 draws (hand 2) and 14 of 20 (hand 3), above `inner matched` at most in 16 and 18; above all 20 draws it does not stand on the held-out pages of the hands in any view against any null of wheels except `ring` (on f66r it stands above `matched` in 20 of 20 in four views: window 3 items, first line counted, anchor 0, anchor 54 with window 3 and whole items; with window 3 also above `slip`; above the `inner` nulls in none). Closest is the window of 2 items against `slip`: hand 2 +54.7 (above 19), hand 3 +15.0 (above 18); the same window against `inner slip` −1.7 and −6.0 (above 10 and 10). What the drawn wheel can do above `matched` and `slip` is therefore ring 1 (where `qokar` lies and how many row signs cut it), as in I425.
+- **Section boundaries:** the drawn text stands above shifted boundaries in all views where I do not count the first line of a paragraph (+26.8 and +36.1), and with the first line counted not (−1.9 and −6.2). The difference is made by the shift sending into the body of a word the first lines (another regime, I396), which the procedure writes worse; a section as a unit of state is not visible in it. The null `borders` is honest only with the first line counted.
+- **Alternation of beats** (I429 as two beats): a searched phase by line costs 27% of the written words of hand 2 (579 instead of 796) and does not differ from the shuffled order of inner words of a line (+3.2, above 13 of 20; hand 3 −3.3). A phase given by the class of the first word differs from the shuffled order in hand 3 (+20.8, above 20 of 20) and in hand 2 has the opposite sign (−6.9, above 5). Between the hands it disagrees; the alternation of classes that is visible in the text is not carried by these two beats.
+- **f66r.54** (`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`): the drawn wheel writes 4 words, wheels `matched` 0.5, wheels with a drawn ring 1 and a dealt inner disc 3.9 and 3.3.
 
-### Co nese rozdíly
+### What carries the differences
 
-Základní pohled, kolikrát je slovo napsané na nakresleném kole / v průměru nuly:
+Basic view, how many times the word is written on the drawn wheel / on average of the null:
 
-| text, nula | rozdíl | víc na nakresleném kole | míň na nakresleném kole |
+| text, null | difference | more on the drawn wheel | less on the drawn wheel |
 |---|---|---|---|
-| ruka 2, `matched` | +61,8 | `l` 80 / 29,4; `qol` 60 / 28,1; `chedy` 95 / 86,6; `sol` 8 / 3,2 | `chey` 0 / 14,6; `daiin` 2 / 13,3; `dain` 0 / 6,1 |
-| ruka 2, `slip` | +47,3 | `l` 80 / 49,3; `qol` 60 / 31,4; `shey` 35 / 29,5 | `daiin` 2 / 14,7; `dain` 0 / 7,1; `chey` 0 / 5,9 |
-| ruka 2, `inner slip` | −10,4 | `l` 80 / 49,0; `qol` 60 / 46,2 | `qokedy` 0 / 22,1; `qokeedy` 0 / 18,3; `qokal` 0 / 10,1 |
-| ruka 3, `matched` | +3,8 | `qokeedy` 20 / 1,2; `l` 76 / 61,2; `qokedy` 6 / 0,3 | `chey` 15 / 31,4; `chedy` 17 / 25,7; `aiin` 36 / 42,4 |
-| ruka 3, `inner slip` | −20,1 | `qokeedy` 20 / 13,4; `l` 76 / 70,3 | `chedy` 17 / 28,7; `aiin` 36 / 43,3; `ain` 6 / 11,6 |
-| f66r, `matched` | +7,3 | `chedy` 6 / 3,5; `l` 14 / 11,6; `qokeody` 2 / 0,1; `qokeeody` 2 / 0,1 | `daiin` 4 / 6,2; `okedy` 0 / 2,2 |
+| hand 2, `matched` | +61.8 | `l` 80 / 29.4; `qol` 60 / 28.1; `chedy` 95 / 86.6; `sol` 8 / 3.2 | `chey` 0 / 14.6; `daiin` 2 / 13.3; `dain` 0 / 6.1 |
+| hand 2, `slip` | +47.3 | `l` 80 / 49.3; `qol` 60 / 31.4; `shey` 35 / 29.5 | `daiin` 2 / 14.7; `dain` 0 / 7.1; `chey` 0 / 5.9 |
+| hand 2, `inner slip` | −10.4 | `l` 80 / 49.0; `qol` 60 / 46.2 | `qokedy` 0 / 22.1; `qokeedy` 0 / 18.3; `qokal` 0 / 10.1 |
+| hand 3, `matched` | +3.8 | `qokeedy` 20 / 1.2; `l` 76 / 61.2; `qokedy` 6 / 0.3 | `chey` 15 / 31.4; `chedy` 17 / 25.7; `aiin` 36 / 42.4 |
+| hand 3, `inner slip` | −20.1 | `qokeedy` 20 / 13.4; `l` 76 / 70.3 | `chedy` 17 / 28.7; `aiin` 36 / 43.3; `ain` 6 / 11.6 |
+| f66r, `matched` | +7.3 | `chedy` 6 / 3.5; `l` 14 / 11.6; `qokeody` 2 / 0.1; `qokeeody` 2 / 0.1 | `daiin` 4 / 6.2; `okedy` 0 / 2.2 |
 
-Rozdíl v ruce 2 je `l` a `qol`: jednoznakový kus po rozříznutí slepeného `l`-slova, psaný jako holý konec položky v okně, a `q` + `ol`. Slova, kvůli kterým se postup skládal (`chedy`, `shedy`, `sheedy`), píše nakreslené kolo i rozdaná skoro stejně často (95 proti 86,6 až 90,8), protože `ch` / `sh` + konec `oteeody` umí každé kolo, které má `oteeody` v okně. S naučenou kotvou (48) nakreslené kolo v ruce 2 `qokedy` a `qokeedy` vůbec nepíše; s kotvou 54 je píše (`qokeedy` 29, `qokal` 14), a pak ztrácí `l` a `qol` (9 a 19 proti 48,4 a 37,5).
+The difference in hand 2 is `l` and `qol`: a single-sign piece after the cut of a stuck-together `l`-word, written as a bare end of an item in the window, and `q` + `ol`. The words for which the procedure was composed (`chedy`, `shedy`, `sheedy`) are written by the drawn wheel and the dealt ones almost equally often (95 against 86.6 to 90.8), because `ch` / `sh` + the end of `oteeody` can be done by every wheel that has `oteeody` in the window. With the learned anchor (48) the drawn wheel in hand 2 does not write `qokedy` and `qokeedy` at all; with anchor 54 it writes them (`qokeedy` 29, `qokal` 14), and then loses `l` and `qol` (9 and 19 against 48.4 and 37.5).
 
-### Naučené parametry knihy
+### Learned parameters of the book
 
-Kotva okna: nakreslené kolo 48 (`y` třetí čtvrtiny; okno 2: 56, okno 3: 50; s třetí třídou stranou 8). Součet na učicích stranách se s kotvou mění málo (1 345 až 1 561 z 4 432; kotva 54: 1 476, kotva 0: 1 453), kotva tedy z textu určená není. Kola s nakresleným prstencem 1 se učí kotvu 54 častěji než jinou (`inner slip` 8 z 20, `inner matched` 4 z 20).
+Anchor of the window: drawn wheel 48 (`y` of the third quadrant; window 2: 56, window 3: 50; with the third class aside 8). The sum on training pages changes little with the anchor (1,345 to 1,561 of 4,432; anchor 54: 1,476, anchor 0: 1,453), so the anchor is not determined by the text. Wheels with a drawn ring 1 learn anchor 54 more often than another (`inner slip` 8 of 20, `inner matched` 4 of 20).
 
-Krok lavice (jeden pro knihu): 0 na nakresleném kole a na všech 160 losech, ve všech 15 pohledech s krokem. Učicí strany mají 57 úseků s lavicí (3 215 slov, 172 s lavicí); bez kroku 1 191 napsaných slov, nejlepší jiné kroky 67: 1 025, 1: 1 007, 66: 992, 34: 989; průměr přes 67 kroků 952,8 (`show_rest_run.txt`). Slova před lavicí a za ní chtějí totéž natočení. Krok podle vysokého znaku: nakreslené kolo (0, 0, 0, 0); na rozdaných kolech vyjde nenulový u 3 až 12 losů z 20 (v nulách textu u 0 až 8: `borders` 8 a 7, `order` 2 a 6, `benches` 0), se ziskem 1 až 8 slov na učicích stranách, který se na odložené strany nepřenese (−5 až +1 slovo). Lavice přepne vynechání `o`: 746 proti 796 (ruka 2), 626 proti 642 (ruka 3), míň než nic. Lavice na náhodných slovech řádku: u pohledů bez kroku totéž co text (značky nic nedělají), u „lavice přepne `o`“ +0,2 (9 z 20).
+Step of the bench (one for the book): 0 on the drawn wheel and on all 160 draws, in all 15 views with a step. Training pages have 57 sections with a bench (3,215 words, 172 with a bench); without a step 1,191 written words, the best other steps 67: 1,025, 1: 1,007, 66: 992, 34: 989; the mean over 67 steps 952.8 (`show_rest_run.txt`). Words before a bench and after it want the same turn. A step by the gallows: drawn wheel (0, 0, 0, 0); on dealt wheels it comes out nonzero for 3 to 12 draws of 20 (in the nulls of the text for 0 to 8: `borders` 8 and 7, `order` 2 and 6, `benches` 0), with a gain of 1 to 8 words on training pages that does not carry over to held-out pages (−5 to +1 word). Bench switches the skip of `o`: 746 against 796 (hand 2), 626 against 642 (hand 3), less than nothing. Bench on random words of the line: for views without a step the same as the text (the marks do nothing), for "bench switches `o`" +0.2 (9 of 20).
 
-## Čísla čtenářčiny sondy
+## Numbers of the reader's probe
 
-`show_reader_run.txt`, `show_plain_run.txt`. Sonda sama v repu není; reprodukuje se tvarem, který dá její statický počet.
+`show_reader_run.txt`, `show_plain_run.txt`. The probe itself is not in the repo; it is reproduced by the shape that its static count gives.
 
-**f57r.1–5 (41 slov, 6 s lavicí), bez taktu okna** (`two_discs` sám: hnízdo dvou položek na každou stranu, řez podle řady, řez podle znaku pod paprskem, celá položka prstence 1, celá položka vnitřního disku; lavice ve slově vynechaná). Každé kolo hledá svůj začátek a svůj krok (68 × 68 × 2):
+**f57r.1–5 (41 words, 6 with a bench), without the beat of the window** (`two_discs` itself: nest of two items to each side, a cut by the row, a cut by the sign under the ray, the whole item of ring 1, the whole item of the inner disc; bench in a word left out). Each wheel searches its start and its step (68 × 68 × 2):
 
-| | staticky | s krokem na lavici | zisk |
+| | static | with a step at the bench | gain |
 |---|---|---|---|
-| nakreslené kolo | 14 | 16 (začátek 65, krok 16) | +2 |
-| čtenářčin pár (začátek 4, krok 66) | | 12 | |
-| `matched` | 14,3 (nejvýš 16) | 15,4 | +1,1 (nejvýš +2) |
-| `slip` | 14,2 | 15,3 | +1,1 |
-| `inner matched` | 14,8 | 15,9 | +1,2 |
-| `inner slip` | 14,6 | 16,1 | +1,4 |
-| lavice na náhodných slovech řádku | 14,0 | 16,4 (nejvýš 18) | +2,4 (nejvýš +4) |
+| drawn wheel | 14 | 16 (start 65, step 16) | +2 |
+| the reader's pair (start 4, step 66) | | 12 | |
+| `matched` | 14.3 (at most 16) | 15.4 | +1.1 (at most +2) |
+| `slip` | 14.2 | 15.3 | +1.1 |
+| `inner matched` | 14.8 | 15.9 | +1.2 |
+| `inner slip` | 14.6 | 16.1 | +1.4 |
+| bench on random words of the line | 14.0 | 16.4 (at most 18) | +2.4 (at most +4) |
 
-Statických 14 proti 14,3 odpovídá jejím 14 proti 13,8. Zisk z kroku (její 17 proti 14,5) pod nulou, která hledá stejně, nestojí: dva až tři body dá hledání začátku a kroku každému kolu a šest značek položených kamkoli do odstavce dá víc než šest lavic tam, kde jsou. Její pár (4, 66) v tomhle tvaru nevyjde (12 slov); nejlepší krok je jiný v každém tvaru, který jsem při hledání její sondy prošla (16, 17, 32, 33; průzkum mimo výpisy), což je znak dohledaného parametru.
+The static 14 against 14.3 matches her 14 against 13.8. The gain from the step (her 17 against 14.5) does not stand below a null that searches the same way: two to three points are given by the search of the start and the step to every wheel, and six marks laid anywhere in the paragraph give more than six benches where they are. Her pair (4, 66) in this shape does not come out (12 words); the best step is different in every shape that I went through when searching for her probe (16, 17, 32, 33; exploration outside the outputs), which is a sign of a searched parameter.
 
-**Totéž se složeným postupem** (okno na paprsku `qokar`): staticky 12 (okno 3 položky a celé položky prstence 1: 16) proti 10,5 / 10,3 (`matched`, `slip`) a 12,6 / 11,6 (`inner`); nejlepší krok je 0, zisk 0, nuly +0,0 až +0,2.
+**The same with the composed procedure** (window on the ray `qokar`): static 12 (window 3 items and whole items of ring 1: 16) against 10.5 / 10.3 (`matched`, `slip`) and 12.6 / 11.6 (`inner`); the best step is 0, gain 0, nulls +0.0 to +0.2.
 
-**f66r.54–56 při natočení 65** (19 slov): 4 (`qokeeody qokeody qokeody qokeeody`); s oknem 3 položek a celými položkami prstence 1 6 (přibude `qokar` a `sheky`, která leží na prstenci 4 před `oteeody`). Jejích 8 z 19 nedostanu; nenapsaná zůstávají `okedy kodary` a celé řádky 55 a 56. Kola `inner slip` při svém nejlepším stavu 3,5 a 5,1.
+**f66r.54–56 at turn 65** (19 words): 4 (`qokeeody qokeody qokeody qokeeody`); with a window of 3 items and whole items of ring 1 6 (`qokar` and `sheky`, which lies on ring 4 before `oteeody`, are added). Her 8 of 19 I do not get; unwritten remain `okedy kodary` and the whole lines 55 and 56. Wheels `inner slip` at their best state 3.5 and 5.1.
 
-**`cheody sheody` (ř. 1–5) a `chedy sheedy` (ř. 6–11)** takt okna při natočení 65 píše, první bez vynechání `o`, druhé s ním: to je to, co složení přidalo. Píše je ale každé kolo.
+**`cheody sheody` (l. 1–5) and `chedy sheedy` (l. 6–11)** the beat of the window writes at turn 65, the first without the skip of `o`, the second with it: that is what the composition added. But every wheel writes them.
 
-## Ukázka slovo po slovu
+## Demo word by word
 
-`show_lines_run.txt`: f57r.3–6, f66r.50–56, f88v.15–16 ve třech pohledech (kotva 54, první řádek započtený, aby byl vidět): slovo, třída, takt, stav úseku, z čeho je opsané, nebo proč nejde. Výřez, volné pořadí:
+`show_lines_run.txt`: f57r.3–6, f66r.50–56, f88v.15–16 in three views (anchor 54, first line counted so that it is visible): the word, class, beat, state of the section, what it is copied from, or why it cannot be. An excerpt, free order:
 
 ```
 f57r.3 | stretch f57r.1-5 | turn 65 (dial on y q4), o kept | window shows daiin oteeody | written 4 of 8
@@ -145,33 +145,33 @@ f66r.53 | stretch f66r.52-53 sals | turn 62 (dial on s q4), o left out | window 
     chedy      C | window | ch + edy<oteeody r4
 ```
 
-Přes hranici odstavce f57r (ř. 5 → 6) se natočení nemění (65), jen vynechání `o`; ř. 6 je první řádek odstavce a postup z něj napíše 1 slovo z 9 (`dy`). Se střídáním taktů řádek `f66r.54` nejde: `qokeeody qokeody qokeody` jsou tři slova taktu vnějšího kmene za sebou z téhož paprsku, takže blok `qor` si při střídání vezme jiné natočení (8) a napíše 1 slovo z 8.
+Across the boundary of the paragraph of f57r (l. 5 → 6) the turn does not change (65), only the skip of `o`; l. 6 is the first line of a paragraph and the procedure writes from it 1 word of 9 (`dy`). With the alternation of beats the line `f66r.54` does not go: `qokeeody qokeody qokeody` are three words of the beat of the outer stem in a row from the same ray, so the block `qor` takes another turn (8) in the alternation and writes 1 word of 8.
 
-## Čtení zpět
+## Reading back
 
-Podíl slov tabulky jednoho stavu, která padnou na víc symbolů (nakreslené kolo, průměr přes 68 natočení; `describe_run.txt`, konec):
+Share of the words of the table of one state that fall on more symbols (drawn wheel, mean over 68 turns; `describe_run.txt`, end):
 
-| osa | takt vnějšího kmene (písmena) | takt okna (řezy) | slovo v obou tabulkách |
+| axis | beat of the outer stem (letters) | beat of the window (cuts) | a word in both tables |
 |---|---|---|---|
-| okno 1, jen `ch` / `sh` | 0,396 | 0,006 | 0,004 |
-| okno 1, i holé konce (třetí třída) | 0,396 | 0,020 | 0,008 |
-| okno 2 | 0,396 | 0,045 až 0,059 | 0,009 až 0,016 |
-| okno 3 | 0,396 | 0,101 až 0,119 | 0,012 až 0,021 |
+| window 1, only `ch` / `sh` | 0.396 | 0.006 | 0.004 |
+| window 1, also bare ends (third class) | 0.396 | 0.020 | 0.008 |
+| window 2 | 0.396 | 0.045 to 0.059 | 0.009 to 0.016 |
+| window 3 | 0.396 | 0.101 to 0.119 | 0.012 to 0.021 |
 
-Rozpětí v tabulce jsou pro kotvy 48 a 54; kotva 0 dává u taktu okna 0,010 až 0,121 a u slov v obou tabulkách 0,007 až 0,027, obraz se nemění. Takt vnějšího kmene je dvojznačný tolerancí paprsku (I425: bez ní `qokeody` a `qokeeody` z jednoho paprsku nejdou). Na slovech textu (`show_rest_run.txt`, odložené strany, základní pohled): ruka 2 z 1 934 slov napsáno 796; takt vnějšího kmene píše 437, z nich na jedno písmeno padne 165 (13 různých písmen, 2,62 bitu na slovo); takt okna 413, na jeden řez 362 (19 řezů, 3,10 bitu); 54 slov píšou oba takty. Ruka 3: 642 z 2 180; 390 / 204 (3,36 bitu), 294 / 265 (4,25 bitu). Jednoznačně čitelné je tedy asi 27 % slov ruky 2 a 22 % ruky 3, každé nese jeden symbol o 2,6 až 4,3 bitu. To je pod jedním písmenem na slovo a hluboko pod tím, co RemoteFox předpokládá (2 až 4 písmena na slovo).
+The ranges in the table are for anchors 48 and 54; anchor 0 gives for the beat of the window 0.010 to 0.121 and for words in both tables 0.007 to 0.027, the picture does not change. The beat of the outer stem is ambiguous by the tolerance of the ray (I425: without it `qokeody` and `qokeeody` from one ray do not go). On the words of the text (`show_rest_run.txt`, held-out pages, basic view): hand 2 of 1,934 words written 796; the beat of the outer stem writes 437, of those on a single letter fall 165 (13 different letters, 2.62 bits per word); the beat of the window 413, on a single cut 362 (19 cuts, 3.10 bits); 54 words are written by both beats. Hand 3: 642 of 2,180; 390 / 204 (3.36 bits), 294 / 265 (4.25 bits). Unambiguously readable are thus about 27% of the words of hand 2 and 22% of hand 3, each carrying one symbol of 2.6 to 4.3 bits. That is below one letter per word and deep below what RemoteFox assumes (2 to 4 letters per word).
 
-## Čtečka
+## Reader
 
-Nepostavená. Podmínka zadání (pokrytí nad nulami, které hnou i `oteeody`, na odložených stranách v obou rukách) splněná není: v základním pohledu `slip` 16 a 10 z 20, `inner slip` 10 a 5 z 20; v nejlepším ze 37 pohledů (okno 2) `slip` 19 a 18, `inner slip` 10 a 10. Zasazený text, sonda síly, brána, registrace ani rukopis neběžely; z 250 jádro-hodin kroku 2 nic.
+Not built. The condition of the assignment (coverage above nulls that also move `oteeody`, on held-out pages in both hands) is not met: in the basic view `slip` 16 and 10 of 20, `inner slip` 10 and 5 of 20; in the best of 37 views (window 2) `slip` 19 and 18, `inner slip` 10 and 10. Planted text, strength probe, gate, registration and manuscript did not run; of the 250 core-hours of step 2 nothing.
 
-## Kde se to láme
+## Where it breaks
 
-- **Volné natočení spolkne polohu `oteeody`.** Úsek si bere natočení sám, takže to, co se složením mělo vázat (`oteeody` pod `qokar` a zároveň v okně), umí každé kolo, které má `qokar` řezaný za `qok` a někde `oteeody`. Geometrie nakresleného kola by se projevila až ve vazbě DVOU vnitřních položek na DVA kmeny při jednom natočení, a tu postup nemá: v jednom úseku píše z vnitřního disku skoro jen jednu položku.
-- **Lavice natočení nemění.** Slova před lavicí a za ní se nejlíp píšou při tomtéž natočení; každý pevný krok ubere 14 až 23 % slov úseků s lavicí. Po nulovém výsledku „nové volné natočení od lavice“ (I425, 983 proti 998,5) je to druhé „ne“ pro lavici jako přenastavení, tentokrát na rozříznutých `l`-slovech, se třemi tvary toho, co lavice dělá, a s oběma čteními lavice.
-- **Dva takty nejsou střídání.** Návodový řádek `f66r.54` má tři slova téhož taktu za sebou. Třídy slov se v textu střídají (I429), ale takt, který by slovo třídy `ch` / `sh` psal z okna a slovo s vysokým znakem z paprsku, s pořadím slov nesouvisí víc než zamíchaný řádek.
-- **Dvojice „slovo na `-y`, po něm slovo na `q-`“** (ruka 2 po řezu `l`-slov: 855 dvojic z 2 079 po `-y`, 1,91× nad součinem podílů; `show_rest_run.txt`): postup ji nevyrobí. Slovo vybírá písmeno a takt, na konci předchozího slova nezáleží. V textu ji ale nese právě konec předchozího slova, v každé třídě: po `ch` / `sh` slově na `-y` následuje `q-` v 0,467 (bez `-y` 0,156), po slově s vysokým znakem 0,372 (0,044), po ostatních 0,330 (0,029).
-- **Co postup nepíše vůbec:** slova s kmenem `ok` / `ot` nad koncem `oteeody` (`okeody okeeody qoteeody okedy`: `ok` a `ot` nad `oteeody` neleží, když tam leží `qok`), slova s `ch` uprostřed (`okchdy opchey dchos`), slova s `e` + vysoký znak za `ch` (`cheekeody chekeody`), první řádky odstavců (z 9 slov `f57r.6` jedno).
+- **A free turn swallows the position of `oteeody`.** A section takes the turn itself, so what the composition was to bind (`oteeody` under `qokar` and at the same time in the window) can be done by every wheel that has `qokar` cut after `qok` and `oteeody` somewhere. The geometry of the drawn wheel would show only in the binding of TWO inner items to TWO stems at one turn, and the procedure does not have that: in one section it writes from the inner disc almost only one item.
+- **The bench does not change the turn.** Words before a bench and after it are best written at the same turn; every fixed step takes away 14 to 23% of the words of sections with a bench. After the null result of "a new free turn from the bench" (I425, 983 against 998.5) this is the second "no" for the bench as a resetting, this time on cut `l`-words, with three forms of what the bench does and with both readings of the bench.
+- **Two beats are not an alternation.** The tutorial line `f66r.54` has three words of the same beat in a row. The classes of words alternate in the text (I429), but a beat that would write a word of class `ch` / `sh` from the window and a word with a gallows from the ray is no more related to the order of words than a shuffled line.
+- **The pair "a word in `-y`, after it a word in `q-`"** (hand 2 after the cut of `l`-words: 855 pairs of 2,079 after `-y`, 1.91× above the product of shares; `show_rest_run.txt`): the procedure does not produce it. A word chooses a letter and a beat, the end of the previous word does not matter. In the text, however, it is carried exactly by the end of the previous word, in every class: after a `ch` / `sh` word in `-y` there follows `q-` in 0.467 (without `-y` 0.156), after a word with a gallows 0.372 (0.044), after the others 0.330 (0.029).
+- **What the procedure does not write at all:** words with the stem `ok` / `ot` above the ending `oteeody` (`okeody okeeody qoteeody okedy`: `ok` and `ot` do not lie above `oteeody` when `qok` lies there), words with `ch` in the middle (`okchdy opchey dchos`), words with `e` + gallows after `ch` (`cheekeody chekeody`), first lines of paragraphs (of the 9 words of `f57r.6` one).
 
-> ?? Dvojici `-y` → `q-` nese konec předchozího slova, ne takt. Čtu to tak, že začátek slova není volba písmene, ale stav po slově předchozím: kdo dopsal konec `…y` z `oteeody`, stojí ukazatelem na konci té položky, a nad ním při natočení úseku leží položka prstence 1, kterou začne další slovo; při natočení, které píše `qokeody`, je to `qokar`. Předpověď, kterou jde změřit bez čtečky a kterou rozdané kolo nemá: v úseku, kde po slovech na `-y` chodí `q-`, musí po slovech na `-n`, `-l`, `-r` (konce `daiin`, `aiin`, `dal`, `otodal`) chodit kmen té položky prstence 1, která při TÉMŽE natočení leží nad jejich položkou vnitřního disku. Dvě vnitřní položky a dva kmeny při jednom natočení je vazba, kterou volné natočení nespolkne (hne jí `matched` i `inner matched`), a je to pravidlo švu (I330: lavice na začátku slova podle konce předchozího) řečené polohami na kole. Hypotéza stavitelky, neměřeno.
+> ?? The pair `-y` → `q-` is carried by the ending of the previous word, not by the beat. I read it so that the beginning of a word is not a choice of a letter but a state after the previous word: whoever has written the ending `…y` of `oteeody` stands with the pointer at the end of that item, and above it at the turn of the section there lies the item of ring 1 with which the next word begins; at the turn that writes `qokeody` it is `qokar`. A prediction that can be measured without a reader and that a dealt wheel does not have: in a section where after words in `-y` there come `q-`, after words in `-n`, `-l`, `-r` (endings `daiin`, `aiin`, `dal`, `otodal`) there must come the stem of the item of ring 1 that at the SAME turn lies above their item of the inner disc. Two inner items and two stems at one turn is a binding that a free turn does not swallow (`matched` and `inner matched` move it), and it is the rule of the seam (I330: the bench at the start of a word by the ending of the previous) said by positions on the wheel. The builder's hypothesis, not measured.
 
-**Soubory:** `describe_run.txt` (velikosti, rozdíly proti nulám pro 37 pohledů a 6 textů, naučené kotvy a kroky, slova nesoucí rozdíl, f57r + f88v + f66r po řádcích, čtení zpět), `show_lines_run.txt` (ukázka slovo po slovu), `show_reader_run.txt` (f57r.1–5 a f66r.54–56 se složeným postupem), `show_plain_run.txt` (f57r.1–5 tvarem čtenářčiny sondy), `show_rest_run.txt` (krok lavice na učicích stranách, dvojice `-y` `q-`, čtení zpět na slovech), `sums_a.jsonl` + `sums_b.jsonl` (řádek na pohled a los: kotva, krok, počty, stavy úseků f57r + f88v + f66r), `sums_a.npz` + `sums_b.npz` (součty po slovech a po místech). Běh `beat_measure.py` 2 × 35 min, `beat_show.py reader` a `plain` po 10 min, dohromady asi 1,6 jádro-hodiny lokálně.
+**Files:** `describe_run.txt` (sizes, differences against the nulls for 37 views and 6 texts, learned anchors and steps, words carrying the difference, f57r + f88v + f66r by lines, reading back), `show_lines_run.txt` (demo word by word), `show_reader_run.txt` (f57r.1–5 and f66r.54–56 with the composed procedure), `show_plain_run.txt` (f57r.1–5 by the shape of the reader's probe), `show_rest_run.txt` (step of the bench on training pages, pairs `-y` `q-`, reading back on words), `sums_a.jsonl` + `sums_b.jsonl` (a line per view and draw: anchor, step, counts, states of sections of f57r + f88v + f66r), `sums_a.npz` + `sums_b.npz` (sums by words and by places). Run `beat_measure.py` 2 × 35 min, `beat_show.py reader` and `plain` 10 min each, together about 1.6 core-hours locally.

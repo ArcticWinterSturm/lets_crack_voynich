@@ -3,134 +3,134 @@
 ```toml
 jmeno = "grouped_edit_reader"
 datum = 2026-12-07
-co = "Čtečka seskupených úprav: kmen slova je jen nosič, úprava slova (předpona, počet `e`, konec) dá malou číslici a k číslic sousedních slov (k = 2, 3, 4) dá jedno ze 17 písmen klíčem mnoho-na-1; klíč hledaný na lichých stránkách úseku, čtení sudých přes baterii"
-otazka = "Dá se 12 stran ruky 2 a 12 stran ruky 3 přečíst jako jazyk, když je jedno písmeno otevřeného textu rozložené přes úpravy 2, 3 nebo 4 sousedních slov?"
-mira = "C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložených stránkách; vedle vlastní hodnota čtečky `order` (trigram minus unigram na odložené písmeno), která nerozhoduje"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním klíče přes všech k fází a vlastním během řešiče: `stem` (úpravy rozdané mezi slova téhož kmene N4 na stránce), `line` (slova uvnitř řádku v novém pořadí, okrajová na místě)"
-kontrola = "sonda síly a brána se zasazenou latinou před rukopisem, plant ve dvou podobách (kmeny na místě / celá slova rozdaná znovu, která drží profil rukopisu): sonda plant našla ve 351 z 360 buněk (3, 6 i 12 stran), brána přečetla čistý plant ve 117 ze 117 buněk, s 5 % chyb v 58 z 60; `k4ending` nerozhodnuto (v ruce 2 je číslice dána kmenem a nula `stem` je totožná s textem)"
-skript = "workbench/b0/2026-12-07_skupiny/grouped_run.py (ukázka grouped_show.py, popis grouped_repeats.py); komponenta scripts/box/battery/edit_digits.py; dále box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17"
-commit = "viz git log"
+co = "Grouped edit reader: the stem of a word is only a carrier, the edit of a word (prefix, number of `e`, ending) gives a small digit and k digits of neighbouring words (k = 2, 3, 4) give one of 17 letters by a many-to-1 key; the key searched on the odd pages of a section, the even ones read through the battery"
+otazka = "Can 12 pages of hand 2 and 12 pages of hand 3 be read as a language when one letter of the plaintext is spread over the edits of 2, 3 or 4 neighbouring words?"
+mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on held-out pages; alongside the reader's own value `order` (trigram minus unigram per held-out letter), which does not decide"
+nula = "same code, 20 draws each, every draw with its own key search over all k phases and its own solver run: `stem` (edits dealt among words of the same stem N4 on a page), `line` (words within a line in a new order, the edge ones in place)"
+kontrola = "strength probe and gate with planted Latin before the manuscript, the plant in two forms (stems in place / whole words dealt anew, which keep the profile of the manuscript): the probe found the plant in 351 of 360 cells (3, 6 and 12 pages), the gate read the clean plant in 117 of 117 cells, with 5% errors in 58 of 60; `k4ending` undecided (in hand 2 the digit is given by the stem and the null `stem` is identical with the text)"
+skript = "workbench/b0/2026-12-07_skupiny/grouped_run.py (demo grouped_show.py, description grouped_repeats.py); component scripts/box/battery/edit_digits.py; further box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17"
+commit = "see git log"
 verdikt = "ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno)"
-vysledek = "rukopis: C i E nad všemi 20 losy obou nul v 0 z 54 buněk základu a v 0 z 50 buněk dodatku; C −4,28 až −4,90 (nuly kolem −4,6, planty −3,2 až −3,5), E 0,36 až 0,54 (nuly 0,42, planty 0,67 až 0,85); z proti nulám u C −2,5 až +2,3, u E −2,0 až +3,1 (nejslabší přečtený plant: C 4,0, E 2,5)"
+vysledek = "manuscript: C and E above all 20 draws of both nulls in 0 of 54 cells of the base and in 0 of 50 cells of the addendum; C −4.28 to −4.90 (nulls around −4.6, plants −3.2 to −3.5), E 0.36 to 0.54 (nulls 0.42, plants 0.67 to 0.85); z against the nulls for C −2.5 to +2.3, for E −2.0 to +3.1 (weakest read plant: C 4.0, E 2.5)"
 fakta = ["I421"]
 soubory = ["registration.json", "registration_void_1.json", "registration_addition.json", "probe.jsonl", "gate.jsonl", "manuscript.jsonl", "verdict_run.txt", "verdict_addition_run.txt", "show_run.txt", "repeats_run.txt", "profile_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev skupiny_1207), 7. 12. 2026"
+vyplneno = "builder (branch skupiny_1207), 7 Dec 2026"
 ```
 
-**Odkud zadání.** Hypotéza vnější čtenářky, zapsaná v `remotefox/remotefox_otoceni_a_uprava.md`, oddíl 7; není to teze RemoteFoxe, ten 7. 12. 2026 dal slovo ji zkusit („mno, muzeme teda zkusit tohle? a to co psala ona“). Vychází z jeho věty „kolo dává nosný kmen, zpráva sedí v jeho úpravě“ a rozvádí ji: úprava unese asi 1,8 bitu na slovo (I412), takže písmeno je rozložené přes 2 až 4 sousední slova; čtečka po jednom slově je k tomu slepá (I413). Vnější čtenářka to zkusila sondou mimo repo; její čísla tu nejsou použita, tohle je nezávislá stavba. Navazuje na I419 (stejných 12 + 12 stran, stejné hledání klíče a pravidlo brány).
+**Where the assignment came from.** A hypothesis of the outer reader, written in `remotefox/remotefox_otoceni_a_uprava.md`, section 7; it is not RemoteFox's thesis, on 7 Dec 2026 he gave the go-ahead to try it ("well, can we try this then? and what she wrote"). It starts from his sentence "the wheel gives a carrying stem, the message sits in its edit" and develops it: an edit carries about 1.8 bits per word (I412), so a letter is spread over 2 to 4 neighbouring words; a reader one word at a time is blind to that (I413). The outer reader tried it with a probe outside the repo; her numbers are not used here, this is an independent build. It follows I419 (the same 12 + 12 pages, the same key search and gate rule).
 
-## Jak se čte
+## How it is read
 
-- **Text** jen z `box.sources`, první čtení slova. Ruka 2: f75r až f80v (4 481 slov). Ruka 3: f103r až f108v (5 589 slov). Stránky střídavě: 1., 3., … učení, 2., 4., … odložená část.
-- **Kmen a úprava** (`box.battery.edit_digits`): kmen N4 podle sondy `2026-12-04_kmen`; úprava má tři složky, předponu (nic, `o`, `qo`, `y`), počet `e` za předponou (3 a víc je 3) a konec bez `e` (nic, `y`, `dy`, `ain`, `aiin`). `qokeedy` = kmen `k y`, úprava `qo` / 2 / `dy`.
-- **Pravidlo stavů, zapsané předem:** hodnoty složky se dají do b košů tak, aby entropie košů byla největší (u počtu `e` jen řezy držící pořadí 0 < 1 < 2 < 3; shody rozhoduje pevné pořadí). Pohledy se staví zvlášť pro každou ruku z četností úprav jejích učicích stránek a pak jsou pevnou funkcí slova (stejnou pro rukopis, planty i nuly). Plná znění košů obou rukou jsou v `registration.json`, pole `views`.
-- **Pohledy** (10): `k2s4`, `k2s6`, `k2s8` (dvě slova; stavy jsou součin košů složek, ze všech rozkladů ten s nejvyrovnanější číslicí; 16, 36, 64 dvojic), `k3prefix`, `k3e`, `k3ending` (tři slova, tři koše jedné složky; 27 trojic), `k3sum` (součet tří složek mod 3), `k4ending`, `k4e`, `k4prefix` (čtyři slova, dva koše; 16 čtveřic). Ruka 2 například: `k2s4` = konec `-` | `y` | `dy` | `ain aiin`; `k3e` = 0 | 1 | 2 a víc; `k4prefix` = bez předpony | `qo o y`.
-- **Reset a fáze:** fáze seskupení se nuluje na řádku / odstavci / stránce (tři podoby, celkem 30 pohledů). První k-tice úseku začíná na slově 0 až k−1: jedna fáze pro celý text, hledá se všech k a bere se ta s nejlepším skóre na písmeno v učení; stejně pro planty a každý los nul.
-- **Každé slovo se čte.** Slova neúplné k-tice na okraji úseku nic nenesou: u plantů 0 až 16 % slov, u rukopisu 0 až 50 % (nejvíc `k4` po řádcích s fází 3).
-- **Hledání** (`box.battery.many_to_one`): k-tice je symbol, klíč symbol → jedno ze 17 písmen (`box.plaintext.folded17`), trigram latiny + kanál homofonů; 20 startů, 100 teplot, 40 tahů na symbol, 10 kopanců. Symbol, který učení nemělo, se v odložené části nečte.
-- **Konec je baterie:** odložená písmena jako `decrypt.Reading` (úsek = stránka, písmeno = slovo o jednom místě), `decrypt.solve(shifts=False)` a `decrypt.segment`.
-- **Nuly** (20 losů, každý s vlastním hledáním a řešičem): `stem` = úpravy rozdané mezi slova téhož kmene N4 na stránce (`box.control.dealt_values`, nula a; drží kmeny a četnosti úprav, ruší pořadí; pohnout se může 75 % slov ruky 2 a 66 % ruky 3); `line` = slova uvnitř řádku v novém pořadí, okrajová na místě (`box.control.line_nulls`).
-- **Přečteno** = C i E nad všemi 20 losy obou nul (pravidlo I419). z je vedle a nerozhoduje; je v σ nul (novější `z_against`), s čísly I419 se bez přepočtu nesrovnává.
+- **Text** only from `box.sources`, first reading of the word. Hand 2: f75r to f80v (4,481 words). Hand 3: f103r to f108v (5,589 words). Pages alternately: 1st, 3rd, … training, 2nd, 4th, … held-out part.
+- **Stem and edit** (`box.battery.edit_digits`): stem N4 according to the probe `2026-12-04_kmen`; an edit has three components, the prefix (nothing, `o`, `qo`, `y`), the number of `e` after the prefix (3 and more is 3) and the ending without `e` (nothing, `y`, `dy`, `ain`, `aiin`). `qokeedy` = stem `k y`, edit `qo` / 2 / `dy`.
+- **State rule, written in advance:** the values of a component are put into b bins so that the entropy of the bins is the largest (for the number of `e` only cuts that keep the order 0 < 1 < 2 < 3; ties are decided by a fixed order). The views are built separately for each hand from the frequencies of the edits of its training pages and are then a fixed function of the word (the same for the manuscript, plants and nulls). The full wording of the bins of both hands is in `registration.json`, field `views`.
+- **Views** (10): `k2s4`, `k2s6`, `k2s8` (two words; the states are the product of the bins of the components, of all decompositions the one with the most even digit; 16, 36, 64 pairs), `k3prefix`, `k3e`, `k3ending` (three words, three bins of one component; 27 triples), `k3sum` (sum of three components mod 3), `k4ending`, `k4e`, `k4prefix` (four words, two bins; 16 quadruples). Hand 2, for example: `k2s4` = ending `-` | `y` | `dy` | `ain aiin`; `k3e` = 0 | 1 | 2 and more; `k4prefix` = no prefix | `qo o y`.
+- **Reset and phase:** the phase of the grouping is zeroed at a line / paragraph / page (three forms, 30 views in all). The first k-tuple of a section starts at word 0 to k−1: one phase for the whole text, all k are searched and the one with the best score per letter in training is taken; likewise for plants and every draw of the nulls.
+- **Every word is read.** The words of an incomplete k-tuple at the edge of a section carry nothing: for plants 0 to 16% of the words, for the manuscript 0 to 50% (most for `k4` by lines with phase 3).
+- **Search** (`box.battery.many_to_one`): a k-tuple is a symbol, key symbol → one of 17 letters (`box.plaintext.folded17`), Latin trigram + homophone channel; 20 starts, 100 temperatures, 40 moves per symbol, 10 kicks. A symbol that training did not have is not read in the held-out part.
+- **The end is the battery:** held-out letters as `decrypt.Reading` (section = page, letter = word at one place), `decrypt.solve(shifts=False)` and `decrypt.segment`.
+- **Nulls** (20 draws, each with its own search and solver): `stem` = edits dealt among words of the same stem N4 on a page (`box.control.dealt_values`, null a; it keeps the stems and frequencies of edits, destroys the order; 75% of the words of hand 2 and 66% of hand 3 can move); `line` = words within a line in a new order, the edge ones in place (`box.control.line_nulls`).
+- **Read** = C and E above all 20 draws of both nulls (rule of I419). z is alongside and does not decide; it is in σ of the nulls (the newer `z_against`), it is not compared with the numbers of I419 without recomputation.
 
-## Plant a jeho profil
+## The plant and its profile
 
-Latina psaná týmž pravidlem na tvar rukopisu (řádky, odstavce, stránky), fáze 0. Kód dá každému symbolu písmeno (symboly podle očekávané četnosti z číslic rukopisu, největší napřed tomu písmenu, kterému nejvíc chybí). Dvě podoby, protože první profil rukopisu nedrží:
+Latin written by the same rule to the shape of the manuscript (lines, paragraphs, pages), phase 0. The code gives every symbol a letter (symbols by expected frequency from the digits of the manuscript, the largest first to the letter that is most lacking). Two forms, because the first does not keep the profile of the manuscript:
 
-- **`edits`** (zadání: kmeny na místě, úpravy přepsané; symbol písmene se losuje podle podílu číslic uvnitř kmenů k-tice, úprava z úprav téhož kmene, a když kmen takovou nemá, ze všech). Entropie úpravy po kmeni vyjde 1,8 až 2,8 bitu proti 1,39 (ruka 2) a 1,38 (ruka 3) v rukopisu; 19 až 59 % slov dostane úpravu, kterou jejich kmen v textu nemá. Zpráva si číslici vynutí, kmen ji v rukopisu z velké části předurčuje.
-- **`words`** (drží profil: celá slova stránky se rozdají znovu tak, aby číslice nesly zprávu; ruší se pořadí kmenů, ne vazba úpravy na kmen). Entropie úpravy po kmeni 1,34 až 1,52; cizích slov 1 až 11 %; četnosti číslic do 0,03 od rukopisu, kromě předponových pohledů (nejčastější stav `k3prefix` 0,59 proti 0,69, `k4prefix` 0,64 proti 0,69: latina chce symboly vyrovnaněji, než je předpona rozdaná).
-- Podíl stejných sousedních úprav v řádku: rukopis 0,108 a 0,124, planty 0,054 až 0,102. Podíl stejných sousedních číslic je v `profile_run.txt`: rukopis je většinou výš než plant (až o 0,13 u `k3prefix`), u pohledů z počtu `e` zhruba stejně.
-- Vedlejší podoba: 5 % lokálních chyb (půl náhodná úprava, půl prohozená sousední slova řádku).
+- **`edits`** (the assignment: stems in place, edits rewritten; the symbol of a letter is drawn according to the share of digits within the stems of the k-tuple, the edit from the edits of the same stem, and when the stem has none, from all). The entropy of the edit after the stem comes out 1.8 to 2.8 bits against 1.39 (hand 2) and 1.38 (hand 3) in the manuscript; 19 to 59% of the words get an edit that their stem does not have in the text. The message forces the digit, in the manuscript the stem largely predetermines it.
+- **`words`** (keeps the profile: whole words of a page are dealt anew so that the digits carry the message; the order of the stems is destroyed, not the binding of the edit to the stem). The entropy of the edit after the stem 1.34 to 1.52; foreign words 1 to 11%; frequencies of digits within 0.03 of the manuscript, except for the prefix views (the most frequent state of `k3prefix` 0.59 against 0.69, `k4prefix` 0.64 against 0.69: Latin wants the symbols more even than the prefix is dealt).
+- Share of the same neighbouring edits in a line: manuscript 0.108 and 0.124, plants 0.054 to 0.102. The share of the same neighbouring digits is in `profile_run.txt`: the manuscript is mostly higher than the plant (up to 0.13 for `k3prefix`), for the views from the number of `e` about the same.
+- Side form: 5% local errors (half a random edit, half swapped neighbouring words of a line).
 
-## Sonda síly a brána
+## Strength probe and gate
 
-Sonda (`probe.jsonl`, jen planty, hledání a nula `stem`; „nalezen“ = `order` nad všemi 20 losy):
+Probe (`probe.jsonl`, only plants, search and the null `stem`; "found" = `order` above all 20 draws):
 
-| délka | slov (ruka 2 / 3) | nalezeno | písmen zpět | odložených písmen |
+| length | words (hand 2 / 3) | found | letters back | held-out letters |
 |---|---|---|---|---|
-| 3 strany | 1 303 / 1 434 | 117 ze 120 | 0,64 až 1,00, medián 0,95 | 67 až 227 |
-| 6 stran | 2 345 / 2 689 | 117 ze 120 | 0,84 až 1,00, medián 0,97 | 210 až 664 |
-| 12 stran | 4 481 / 5 589 | 117 ze 120 | 0,91 až 1,00, medián 1,00 | 427 až 1 407 |
+| 3 pages | 1,303 / 1,434 | 117 of 120 | 0.64 to 1.00, median 0.95 | 67 to 227 |
+| 6 pages | 2,345 / 2,689 | 117 of 120 | 0.84 to 1.00, median 0.97 | 210 to 664 |
+| 12 pages | 4,481 / 5,589 | 117 of 120 | 0.91 to 1.00, median 1.00 | 427 to 1,407 |
 
-Devět nenalezených buněk je `k4ending` v ruce 2 u podoby `words`: koše jsou `- ain aiin` proti `y dy`, a to je vlastnost kmene N4 (kmen končí na `y`, nebo ne). Nula `stem` takovou číslicí nepohne, losy jsou totožné s textem (klíč se přitom vrací z 0,85 až 1,00). `k4ending` je proto **nerozhodnuto** a na rukopisu se nepouštěl; ten pohled ostatně neříká „úprava“, ale „kmen“.
+The nine cells not found are `k4ending` in hand 2 for the form `words`: the bins are `- ain aiin` against `y dy`, and that is a property of the stem N4 (the stem ends in `y`, or not). The null `stem` does not move such a digit, the draws are identical with the text (while the key returns from 0.85 to 1.00). `k4ending` is therefore **undecided** and was not run on the manuscript; that view in fact does not say "edit" but "stem".
 
-Brána přes baterii (`gate.jsonl`, 12 stran, obě nuly):
+Gate through the battery (`gate.jsonl`, 12 pages, both nulls):
 
-- čistý plant `edits`: přečten 60 ze 60 (C −3,19 až −3,48, E 0,67 až 0,85, písmen zpět 0,94 až 1,00);
-- čistý plant `words`: 57 z 57 (C −3,19 až −3,40, E 0,70 až 0,85, písmen zpět 0,91 až 1,00);
-- `edits` s 5 % chyb: 58 z 60 (písmen zpět 0,76 až 0,93; nepřečteno `k4ending` po řádcích v ruce 2, C nad 19 losy `stem`, a `k4e` po řádcích v ruce 2, E nad 13 a 18 losy);
-- nuly plantů: C kolem −4,5, E kolem 0,42. Nejslabší přečtený plant: z u C 4,0, u E 2,5 (s chybami; čisté planty C 4,0, E 3,6).
+- clean plant `edits`: read 60 of 60 (C −3.19 to −3.48, E 0.67 to 0.85, letters back 0.94 to 1.00);
+- clean plant `words`: 57 of 57 (C −3.19 to −3.40, E 0.70 to 0.85, letters back 0.91 to 1.00);
+- `edits` with 5% errors: 58 of 60 (letters back 0.76 to 0.93; unread `k4ending` by lines in hand 2, C above 19 draws of `stem`, and `k4e` by lines in hand 2, E above 13 and 18 draws);
+- nulls of the plants: C around −4.5, E around 0.42. The weakest read plant: z for C 4.0, for E 2.5 (with errors; clean plants C 4.0, E 3.6).
 
-## Registrace
+## Registration
 
-`registration.json` (sha256 `5539f0f4…`, 27 pohledů, zapsaná po bráně a před prvním během čtečky na rukopisu, s otisky skriptu, šesti modulů boxu a čtecí vrstvy; běh rukopisu dostal otisk prostředí a s jiným by odmítl). Vlastní soubor s otisky jako u I419, ne `box.control.run`: buňky běžely po dílech mimo jeden proces. `registration_void_1.json` je neplatná: do otisku počítala C zdroják hledání, který stroje s výpočtem nemají; pravidla, pohledy i buňky má stejné a rukopis pod ní neběžel. Brána běžela se skriptem, který se od registrovaného liší jen funkcí otisku. `registration_addition.json` (sha256 `3d163a98…`): dodatek níž, zapsaný po své bráně a před svým během.
+`registration.json` (sha256 `5539f0f4…`, 27 views, written after the gate and before the first run of the reader on the manuscript, with fingerprints of the script, six modules of the box and the reading layer; the manuscript run got a fingerprint of the environment and would refuse with another). A separate file with fingerprints as for I419, not `box.control.run`: the cells ran by pieces outside one process. `registration_void_1.json` is void: the fingerprint counted the C source of the search, which machines with the computation do not have; the rules, views and cells are the same and the manuscript did not run under it. The gate ran with a script that differs from the registered one only in the fingerprint function. `registration_addition.json` (sha256 `3d163a98…`): the addendum below, written after its own gate and before its own run.
 
-## Rukopis
+## Manuscript
 
-`manuscript.jsonl`, `verdict_run.txt`. Hodnota | nad kolika z 20 losů `stem` / `line`:
+`manuscript.jsonl`, `verdict_run.txt`. Value | above how many of 20 draws `stem` / `line`:
 
-| pohled | reset | ruka 2 C | ruka 2 E | ruka 3 C | ruka 3 E |
+| view | reset | hand 2 C | hand 2 E | hand 3 C | hand 3 E |
 |---|---|---|---|---|---|
-| `k2s4` | řádek | −4,55 \| 12 / 11 | 0,39 \| 4 / 3 | −4,64 \| 10 / 10 | 0,44 \| 19 / 19 |
-| `k2s4` | odstavec | −4,46 \| 19 / 17 | 0,41 \| 4 / 7 | −4,74 \| 1 / 1 | 0,42 \| 12 / 15 |
-| `k2s4` | stránka | −4,60 \| 6 / 6 | 0,37 \| 1 / 1 | −4,46 \| 20 / 18 | 0,40 \| 7 / 9 |
-| `k2s6` | řádek | −4,54 \| 19 / 18 | 0,44 \| 17 / 16 | −4,75 \| 0 / 5 | 0,43 \| 12 / 16 |
-| `k2s6` | odstavec | −4,59 \| 18 / 16 | 0,45 \| 18 / 14 | −4,75 \| 4 / 6 | 0,37 \| 2 / 1 |
-| `k2s6` | stránka | −4,56 \| 14 / 20 | 0,46 \| 16 / 20 | −4,78 \| 2 / 5 | 0,42 \| 16 / 14 |
-| `k2s8` | řádek | −4,77 \| 2 / 0 | 0,39 \| 2 / 3 | −4,90 \| 0 / 0 | 0,37 \| 3 / 0 |
-| `k2s8` | odstavec | −4,78 \| 4 / 0 | 0,44 \| 13 / 15 | −4,77 \| 7 / 9 | 0,39 \| 8 / 5 |
-| `k2s8` | stránka | −4,71 \| 17 / 11 | 0,42 \| 14 / 11 | −4,82 \| 5 / 8 | 0,42 \| 15 / 12 |
-| `k3prefix` | řádek | −4,33 \| 19 / 12 | 0,42 \| 4 / 2 | −4,47 \| 3 / 9 | 0,39 \| 1 / 3 |
-| `k3prefix` | odstavec | −4,28 \| 17 / 20 | 0,41 \| 3 / 3 | −4,40 \| 11 / 16 | 0,47 \| 13 / 16 |
-| `k3prefix` | stránka | −4,39 \| 11 / 8 | 0,47 \| 17 / 15 | −4,44 \| 8 / 10 | 0,45 \| 11 / 8 |
-| `k3e` | řádek | −4,45 \| 13 / 17 | 0,40 \| 5 / 4 | −4,53 \| 16 / 19 | 0,45 \| 13 / 14 |
-| `k3e` | odstavec | −4,56 \| 16 / 18 | 0,44 \| 14 / 14 | −4,65 \| 6 / 6 | 0,41 \| 6 / 2 |
-| `k3e` | stránka | −4,60 \| 6 / 11 | 0,44 \| 16 / 16 | −4,60 \| 14 / 14 | 0,49 \| 20 / 20 |
-| `k3ending` | řádek | −4,56 \| 11 / 3 | 0,46 \| 14 / 18 | −4,57 \| 8 / 14 | 0,38 \| 1 / 4 |
-| `k3ending` | odstavec | −4,62 \| 5 / 2 | 0,49 \| 20 / 20 | −4,56 \| 17 / 19 | 0,42 \| 15 / 12 |
-| `k3ending` | stránka | −4,75 \| 0 / 0 | 0,41 \| 10 / 11 | −4,64 \| 4 / 8 | 0,36 \| 2 / 0 |
-| `k3sum` | řádek | −4,57 \| 6 / 5 | 0,40 \| 8 / 7 | −4,61 \| 6 / 7 | 0,39 \| 4 / 5 |
-| `k3sum` | odstavec | −4,47 \| 18 / 18 | 0,40 \| 7 / 4 | −4,69 \| 3 / 2 | 0,38 \| 2 / 3 |
-| `k3sum` | stránka | −4,58 \| 10 / 12 | 0,38 \| 1 / 0 | −4,55 \| 14 / 16 | 0,38 \| 3 / 2 |
-| `k4e` | řádek | −4,41 \| 7 / 3 | 0,37 \| 6 / 6 | −4,62 \| 2 / 5 | 0,44 \| 15 / 12 |
-| `k4e` | odstavec | −4,49 \| 16 / 18 | 0,41 \| 8 / 8 | −4,58 \| 10 / 13 | 0,40 \| 7 / 8 |
-| `k4e` | stránka | −4,64 \| 3 / 6 | 0,40 \| 6 / 12 | −4,47 \| 18 / 20 | 0,45 \| 13 / 16 |
-| `k4prefix` | řádek | −4,30 \| 10 / 8 | 0,42 \| 6 / 5 | −4,49 \| 4 / 1 | 0,39 \| 2 / 1 |
-| `k4prefix` | odstavec | −4,34 \| 11 / 16 | 0,46 \| 17 / 13 | −4,40 \| 15 / 14 | 0,44 \| 13 / 11 |
-| `k4prefix` | stránka | −4,48 \| 1 / 1 | 0,54 \| 20 / 20 | −4,56 \| 1 / 1 | 0,36 \| 0 / 1 |
+| `k2s4` | line | −4.55 \| 12 / 11 | 0.39 \| 4 / 3 | −4.64 \| 10 / 10 | 0.44 \| 19 / 19 |
+| `k2s4` | paragraph | −4.46 \| 19 / 17 | 0.41 \| 4 / 7 | −4.74 \| 1 / 1 | 0.42 \| 12 / 15 |
+| `k2s4` | page | −4.60 \| 6 / 6 | 0.37 \| 1 / 1 | −4.46 \| 20 / 18 | 0.40 \| 7 / 9 |
+| `k2s6` | line | −4.54 \| 19 / 18 | 0.44 \| 17 / 16 | −4.75 \| 0 / 5 | 0.43 \| 12 / 16 |
+| `k2s6` | paragraph | −4.59 \| 18 / 16 | 0.45 \| 18 / 14 | −4.75 \| 4 / 6 | 0.37 \| 2 / 1 |
+| `k2s6` | page | −4.56 \| 14 / 20 | 0.46 \| 16 / 20 | −4.78 \| 2 / 5 | 0.42 \| 16 / 14 |
+| `k2s8` | line | −4.77 \| 2 / 0 | 0.39 \| 2 / 3 | −4.90 \| 0 / 0 | 0.37 \| 3 / 0 |
+| `k2s8` | paragraph | −4.78 \| 4 / 0 | 0.44 \| 13 / 15 | −4.77 \| 7 / 9 | 0.39 \| 8 / 5 |
+| `k2s8` | page | −4.71 \| 17 / 11 | 0.42 \| 14 / 11 | −4.82 \| 5 / 8 | 0.42 \| 15 / 12 |
+| `k3prefix` | line | −4.33 \| 19 / 12 | 0.42 \| 4 / 2 | −4.47 \| 3 / 9 | 0.39 \| 1 / 3 |
+| `k3prefix` | paragraph | −4.28 \| 17 / 20 | 0.41 \| 3 / 3 | −4.40 \| 11 / 16 | 0.47 \| 13 / 16 |
+| `k3prefix` | page | −4.39 \| 11 / 8 | 0.47 \| 17 / 15 | −4.44 \| 8 / 10 | 0.45 \| 11 / 8 |
+| `k3e` | line | −4.45 \| 13 / 17 | 0.40 \| 5 / 4 | −4.53 \| 16 / 19 | 0.45 \| 13 / 14 |
+| `k3e` | paragraph | −4.56 \| 16 / 18 | 0.44 \| 14 / 14 | −4.65 \| 6 / 6 | 0.41 \| 6 / 2 |
+| `k3e` | page | −4.60 \| 6 / 11 | 0.44 \| 16 / 16 | −4.60 \| 14 / 14 | 0.49 \| 20 / 20 |
+| `k3ending` | line | −4.56 \| 11 / 3 | 0.46 \| 14 / 18 | −4.57 \| 8 / 14 | 0.38 \| 1 / 4 |
+| `k3ending` | paragraph | −4.62 \| 5 / 2 | 0.49 \| 20 / 20 | −4.56 \| 17 / 19 | 0.42 \| 15 / 12 |
+| `k3ending` | page | −4.75 \| 0 / 0 | 0.41 \| 10 / 11 | −4.64 \| 4 / 8 | 0.36 \| 2 / 0 |
+| `k3sum` | line | −4.57 \| 6 / 5 | 0.40 \| 8 / 7 | −4.61 \| 6 / 7 | 0.39 \| 4 / 5 |
+| `k3sum` | paragraph | −4.47 \| 18 / 18 | 0.40 \| 7 / 4 | −4.69 \| 3 / 2 | 0.38 \| 2 / 3 |
+| `k3sum` | page | −4.58 \| 10 / 12 | 0.38 \| 1 / 0 | −4.55 \| 14 / 16 | 0.38 \| 3 / 2 |
+| `k4e` | line | −4.41 \| 7 / 3 | 0.37 \| 6 / 6 | −4.62 \| 2 / 5 | 0.44 \| 15 / 12 |
+| `k4e` | paragraph | −4.49 \| 16 / 18 | 0.41 \| 8 / 8 | −4.58 \| 10 / 13 | 0.40 \| 7 / 8 |
+| `k4e` | page | −4.64 \| 3 / 6 | 0.40 \| 6 / 12 | −4.47 \| 18 / 20 | 0.45 \| 13 / 16 |
+| `k4prefix` | line | −4.30 \| 10 / 8 | 0.42 \| 6 / 5 | −4.49 \| 4 / 1 | 0.39 \| 2 / 1 |
+| `k4prefix` | paragraph | −4.34 \| 11 / 16 | 0.46 \| 17 / 13 | −4.40 \| 15 / 14 | 0.44 \| 13 / 11 |
+| `k4prefix` | page | −4.48 \| 1 / 1 | 0.54 \| 20 / 20 | −4.56 \| 1 / 1 | 0.36 \| 0 / 1 |
 
-**Verdikt podle registrace: ne.** Čte 0 z 27 pohledů. Žádná z 54 buněk nemá C nad všemi 20 losy obou nul (planty všechny); E nad všemi losy obou nul mají tři buňky a v každé z nich leží C v nulách nebo pod nimi (`k3ending` po odstavci a `k4prefix` po stránce v ruce 2, `k3e` po stránce v ruce 3). Medián počtu losů pod textem je u C 11 (ruka 2) a 8 (ruka 3), u E 9 a 8: rukopis je jeden z losů. Fáze, kterou hledání na rukopisu vezme, je rozházená (ruka 2: fáze 0 devětkrát, 1 devětkrát, 2 sedmkrát, 3 dvakrát); u plantů je vždy 0. Falešný průchod pravidla odhadnutý z uložených losů rukopisu (každý los jako text proti ostatním): 0 z 2 160.
+**Verdict according to the registration: ne.** Reads 0 of 27 views. None of the 54 cells has C above all 20 draws of both nulls (plants all); E above all draws of both nulls is in three cells and in each of them C lies within the nulls or below them (`k3ending` by paragraph and `k4prefix` by page in hand 2, `k3e` by page in hand 3). The median of the number of draws below the text is for C 11 (hand 2) and 8 (hand 3), for E 9 and 8: the manuscript is one of the draws. The phase that the search on the manuscript takes is scattered (hand 2: phase 0 nine times, 1 nine times, 2 seven times, 3 twice); for plants it is always 0. False pass of the rule estimated from the stored draws of the manuscript (each draw as a text against the others): 0 of 2,160.
 
-Platí pro 12 stran každé ruky, latinu, jeden klíč na úsek a úpravu vymezenou N4. `k4ending` nerozhodnuto.
+It holds for 12 pages of each hand, Latin, one key per section and an edit delimited by N4. `k4ending` undecided.
 
-## Dodatek: jiné jazyky a osa s přeskakovanými slovy
+## Addendum: other languages and an axis with skipped words
 
-Přidáno po základní registraci a před během na rukopisu, na návrh vnější čtenářky (jazyky, osa nesoucích kmenů), s vlastní bránou (`gate.jsonl`, 108 buněk, čistý plant `words`) a vlastní registrací před během (`registration_addition.json`, `verdict_addition_run.txt`). Pole `addition` v `registration_addition.json` mluví o „controller's word“ a míní se tím tento návrh.
+Added after the base registration and before the run on the manuscript, at the suggestion of the outer reader (languages, axis of carrying stems), with its own gate (`gate.jsonl`, 108 cells, clean plant `words`) and its own registration before the run (`registration_addition.json`, `verdict_addition_run.txt`). The field `addition` in `registration_addition.json` speaks of "controller's word" and this suggestion is meant.
 
-- **Jazyky.** Hledání klíče stojí na trigramu cílového jazyka a řešič baterie je latinský, základ je tedy „jen latinský model“. Dodatek hledá klíč pod italštinou, okcitánštinou a středohornoněmčinou (plant je text toho jazyka, baterie zůstává latinská jako u I419) na užším výběru `k2s4`, `k3sum`, `k4e` × tři resety. Klíč se u plantu vrací celý (písmen zpět 0,98 až 1,00), ale latinská baterie plant cizího jazyka pozná v obou rukou jen u 11 z 27 pohledů (italština 4, okcitánština 6, středohornoněmčina 1); zbylých 16 je nerozhodnuto.
-- **Osa `carriers`, s přeskakovanými slovy.** Číslici dává jen slovo, jehož kmen má v učení aspoň dvě různé úpravy (nesoucí kmen jako v I413); ostatní slova se přeskočí a fázi neposouvají. Nesoucích slov je 64 % (ruka 2) a 58 % (ruka 3). Je to osa, která část slov nečte; RemoteFox výplň nepředpokládá, proto stojí vedle základu, ne místo něj. Brána ji pozná v obou rukou u 14 z 27 pohledů, hlavně při resetu po řádku a odstavci; po stránce jen u `k2s6`. Důvod je vidět na plantu: čtenář určuje nesoucí kmeny z textu, a kde se o jedno slovo neshodne s pisatelem, rozhodí se zbytek úseku (písmen zpět na stránku 0,00 až 1,00).
-- **Rukopis:** 0 z 25 pohledů čte. Nejblíž je `k2s4` po řádku na ose `carriers`: E nad všemi losy v ruce 2 (0,52) a nad 20 / 19 v ruce 3 (0,50), C ale v nulách (nad 12 / 7 a 12 / 17 losy).
+- **Languages.** The key search rests on the trigram of the target language and the battery solver is Latin, so the base is "only a Latin model". The addendum searches the key under Italian, Occitan and Middle High German (the plant is a text of that language, the battery stays Latin as in I419) on a narrower choice `k2s4`, `k3sum`, `k4e` × three resets. The key returns whole for the plant (letters back 0.98 to 1.00), but the Latin battery recognises the plant of a foreign language in both hands only for 11 of 27 views (Italian 4, Occitan 6, Middle High German 1); the remaining 16 are undecided.
+- **Axis `carriers`, with skipped words.** A digit is given only by a word whose stem has at least two different edits in training (a carrying stem as in I413); the other words are skipped and do not shift the phase. The carrying words are 64% (hand 2) and 58% (hand 3). It is an axis that does not read part of the words; RemoteFox does not assume filler, so it stands beside the base, not instead of it. The gate recognises it in both hands for 14 of 27 views, mainly with reset by line and paragraph; by page only for `k2s6`. The reason is visible on the plant: the reader determines the carrying stems from the text, and where it disagrees with the writer by one word, the rest of the section is thrown off (letters back per page 0.00 to 1.00).
+- **Manuscript:** 0 of 25 views reads. Closest is `k2s4` by line on the axis `carriers`: E above all draws in hand 2 (0.52) and above 20 / 19 in hand 3 (0.50), but C within the nulls (above 12 / 7 and 12 / 17 draws).
 
-## Popis vedle registrace: stejná k-tice dvakrát za sebou
+## Description beside the registration: the same k-tuple twice in a row
 
-`repeats_run.txt` (bez hledání, neregistrováno; k-tice od slova 0 každého řádku). Jak často je k-tice stejná jako k-tice před ní:
+`repeats_run.txt` (without search, not registered; k-tuples from word 0 of each line). How often a k-tuple is the same as the k-tuple before it:
 
-| pohled | ruka 2 rukopis | nula `stem` | nula `line` | plant `words` | ruka 3 rukopis | plant `words` |
+| view | hand 2 manuscript | null `stem` | null `line` | plant `words` | hand 3 manuscript | plant `words` |
 |---|---|---|---|---|---|---|
-| `k2s4` | 0,100 | 0,094 | 0,098 | 0,025 | 0,110 | 0,029 |
-| `k2s8` | 0,043 | 0,037 | 0,040 | 0,010 | 0,047 | 0,010 |
-| `k3prefix` | 0,157 | 0,144 | 0,164 | 0,019 | 0,142 | 0,023 |
-| `k3e` | 0,092 | 0,083 | 0,082 | 0,012 | 0,103 | 0,013 |
-| `k3sum` | 0,064 | 0,055 | 0,053 | 0,013 | 0,054 | 0,014 |
-| `k4prefix` | 0,137 | 0,125 | 0,122 | 0,027 | 0,110 | 0,023 |
+| `k2s4` | 0.100 | 0.094 | 0.098 | 0.025 | 0.110 | 0.029 |
+| `k2s8` | 0.043 | 0.037 | 0.040 | 0.010 | 0.047 | 0.010 |
+| `k3prefix` | 0.157 | 0.144 | 0.164 | 0.019 | 0.142 | 0.023 |
+| `k3e` | 0.092 | 0.083 | 0.082 | 0.012 | 0.103 | 0.013 |
+| `k3sum` | 0.064 | 0.055 | 0.053 | 0.013 | 0.054 | 0.014 |
+| `k4prefix` | 0.137 | 0.125 | 0.122 | 0.027 | 0.110 | 0.023 |
 
-Jazyk psaný kódem dává zdvojený symbol v 1 až 3 % sousedů; rukopis ve 4 až 16 %, tedy tolik, kolik dají samy četnosti číslic bez jakéhokoli pořadí (nuly), a o kousek víc (nad 16 až 20 losy `stem` u 15 z 20 buněk). Proud číslic rukopisu se v tomhle chová jako losování z četností, ne jako kód textu.
+A language written by the code gives a doubled symbol in 1 to 3% of neighbours; the manuscript in 4 to 16%, that is as many as the frequencies of the digits themselves give without any order (the nulls), and a bit more (above 16 to 20 draws of `stem` for 15 of 20 cells). The stream of digits of the manuscript behaves in this like a draw from frequencies, not like a code of a text.
 
-## Ukázka na slovech
+## Demo on words
 
-`show_run.txt` (všechny pohledy; klíč ruky 2, f66r a f57r nejsou stránky ruky, čtou se cizím klíčem; písmena jsou třídy písmen, řešič je přeznačuje). Písmeno stojí pod prvním slovem své k-tice.
+`show_run.txt` (all views; key of hand 2, f66r and f57r are not pages of the hand, they are read with a foreign key; the letters are classes of letters, the solver relabels them). The letter stands under the first word of its k-tuple.
 
-`k2s4` po řádku (konec `-` 0 | `y` 1 | `dy` 2 | `ain aiin` 3), fáze 0:
+`k2s4` by line (ending `-` 0 | `y` 1 | `dy` 2 | `ain aiin` 3), phase 0:
 
 ```
 f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
@@ -150,7 +150,7 @@ f75v.1   pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam   (odlo�
 klíč     e.u.m.t..    řešič: u.i.l.t..
 ```
 
-`k3e` po řádku (počet `e`: 0 | 1 | 2 a víc), fáze 2, a `k4e` po řádku (0 | 1 a víc), fáze 3:
+`k3e` by line (number of `e`: 0 | 1 | 2 and more), phase 2, and `k4e` by line (0 | 1 and more), phase 3:
 
 ```
 f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
@@ -161,28 +161,28 @@ k3e      1 2 1 2 1 0 1 1 0 0 0 1 0   klíč ..d..a..s....   řešič ..m..u..i..
 k4e      1 1 1 1 1 0 1 1 0 0 0 1 0   klíč ...a...i.....   řešič ...a...e.....
 ```
 
-Co řešič píše z odložených stránek ruky 2 (`k2s4` po řádku): „uilttnuuttunuiseesiuesiummttecstorciitiameeutuusilessepaueetutiiuueaeleemeiuueac…“; `k3e`: „suiaiecmcusucuectinusseuciiecietureaioneeaemulaatracmaaidenniueiinsciett…“; `k4e`: „rctesesauueesraenimusinrrireiacuossomie…“. Plant téhož pohledu: „…cuasaristotilesintellesitaentueritatempilosopieundetranslatoresaristotilis…“.
+What the solver writes from the held-out pages of hand 2 (`k2s4` by line): "uilttnuuttunuiseesiuesiummttecstorciitiameeutuusilessepaueetutiiuueaeleemeiuueac…"; `k3e`: "suiaiecmcusucuectinusseuciiecietureaioneeaemulaatracmaaidenniueiinsciett…"; `k4e`: "rctesesauueesraenimusinrrireiacuossomie…". Plant of the same view: "…cuasaristotilesintellesitaentueritatempilosopieundetranslatoresaristotilis…".
 
-## Kde se to láme a jedna hypotéza z místa textu
+## Where it breaks and one hypothesis from the place in the text
 
-- Lom je vidět na `f57r.4` a `f76r.5`: `cheody qoteeody octhody okeeody chteody cheody` má šestkrát konec `dy`, takže tři dvojice za sebou jsou tatáž dvojice a čtou se „u u u“; `or or or chkorol` dá „i i i“. Konec slova se v rukopisu drží po úsecích (popis výš: zdvojený symbol 4 až 16 % proti 1 až 3 % u jazyka). Číslice vzatá z **hodnoty** úpravy proto nese hlavně to, co se drží, ne to, co se mění.
-- > ?? Hypotéza (moje, neměřená): pokud úprava něco nese, nese to **změnou proti slovu před**, ne hodnotou: `qokeeody qokeody qokeody qokar` nejsou číslice 2, 1, 1, 0, ale kroky „o jedno `e` míň, stejně, o jedno míň a jiný konec“. Držený konec je pak nastavení úseku (jako vložené `o` u I419) a čte se jen krok. Zkouška na místě: zapsat `f66r.54` a jeho dvojče z lázní `f75r.38` (`qokeedy qokeedy qokedy qokedy qokeedy ldy`) jako sledy kroků a najít jeden klíč krok → číslice, který čte oba; pak tentýž klíč beze změny o řádek níž (`f66r.55`, `f75r.39`). Když klíč pro druhý řádek nesedí, hypotéza padá. Jako osa téže čtečky je to pohled „číslice = rozdíl stavu proti předchozímu slovu řádku“; tady neběžel, je to nový pohled a patří rozhodnutí RemoteFoxe.
-- Druhé místo lomu je plant sám: zpráva psaná do úprav při kmenech na místě zvedne entropii úpravy po kmeni z 1,4 na 1,8 až 2,8 bitu. Rukopis tu volnost nemá; kmen a úprava v něm nejsou nezávislý nosič a zpráva (I414 totéž z jiné strany).
+- The break is visible on `f57r.4` and `f76r.5`: `cheody qoteeody octhody okeeody chteody cheody` has the ending `dy` six times, so three pairs in a row are the same pair and are read "u u u"; `or or or chkorol` gives "i i i". The word ending holds in the manuscript by stretches (description above: a doubled symbol 4 to 16% against 1 to 3% for a language). A digit taken from the **value** of the edit therefore carries mainly what holds still, not what changes.
+- > ?? Hypothesis (mine, not measured): if the edit carries anything, it carries it by the **change against the word before**, not by the value: `qokeeody qokeody qokeody qokar` are not the digits 2, 1, 1, 0, but the steps "one `e` fewer, the same, one fewer and another ending". A held ending is then a setting of the section (like the inserted `o` in I419) and only the step is read. A test in place: write `f66r.54` and its twin from the bath section `f75r.38` (`qokeedy qokeedy qokedy qokedy qokeedy ldy`) as sequences of steps and find one key step → digit that reads both; then the same key unchanged one line below (`f66r.55`, `f75r.39`). If the key does not fit the second line, the hypothesis fails. As an axis of the same reader it is the view "digit = difference of state against the previous word of the line"; it did not run here, it is a new view and belongs to RemoteFox's decision.
+- The second place of the break is the plant itself: a message written into the edits with the stems in place raises the entropy of the edit after the stem from 1.4 to 1.8 to 2.8 bits. The manuscript does not have that freedom; the stem and the edit in it are not an independent carrier and message (I414 the same from another side).
 
-## Co jsem neudělala nebo zúžila
+## What I did not do or narrowed
 
-- **Jazyky** kromě latiny jen na 3 pohledech × 3 resety a jen tam, kde latinská baterie plant poznala; baterie (řešič, slovník) je latinská.
-- **Brána dodatku** jen na podobě plantu `words`, bez podoby s chybami.
-- **Jedno semínko** hledání a jeden plant na buňku. Pravidlo „nad všemi 20 losy“ má rozlišení 1 / 21.
-- **Jedna fáze na celý text** a jeden klíč na 12 stran. Klíč nebo fázi, které se mění po stránce nebo odstavci, čtečka nevidí.
-- **Stavy** jsou „co nejvyrovnanější koše“; jiné dělení týchž složek (třeba konec `y dy` proti `ain aiin`, nebo počet `e` 0 1 | 2 3) tu neběželo. U `k3sum` je číslování košů (které je 0, 1, 2) volba pravidla.
-- **Délka** jen 12 stran; sonda říká, že čtečka plant najde už na 3 stranách, bránu přes baterii jsem na kratších délkách nepouštěla.
-- **f57r + f66r** jako samostatný text neměřeno; ukázka je čte klíčem ruky 2.
-- Sonda na 12 stranách u podoby `edits` běžela s verzí skriptu před přidáním výběru buněk jménem (měřicí kód stejný).
+- **Languages** other than Latin only on 3 views × 3 resets and only where the Latin battery recognised the plant; the battery (solver, dictionary) is Latin.
+- **Gate of the addendum** only on the plant form `words`, without the form with errors.
+- **One seed** of the search and one plant per cell. The rule "above all 20 draws" has a resolution of 1 / 21.
+- **One phase for the whole text** and one key per 12 pages. A key or phase that changes per page or paragraph the reader does not see.
+- **States** are "the most even bins"; another division of the same components (say the ending `y dy` against `ain aiin`, or number of `e` 0 1 | 2 3) did not run here. For `k3sum` the numbering of the bins (which is 0, 1, 2) is a choice of the rule.
+- **Length** only 12 pages; the probe says that the reader finds the plant already on 3 pages, I did not run the gate through the battery on shorter lengths.
+- **f57r + f66r** not measured as a separate text; the demo reads them with the key of hand 2.
+- The probe on 12 pages for the form `edits` ran with the version of the script before the addition of selecting cells by name (the measuring code the same).
 
-## Jak to pustit
+## How to run it
 
-Z `data/`, jeden proces; každý příkaz zpracuje buňky, které v `.jsonl` ještě nejsou, a po `--minutes` skončí (pustit znovu):
+From `data/`, one process; each command processes the cells that are not yet in `.jsonl` and ends after `--minutes` (run again):
 
 ```
 X="PYTHONPATH=../scripts"; R=../workbench/b0/2026-12-07_skupiny/grouped_run.py
@@ -191,14 +191,14 @@ env $X ~/voynich_venv/bin/python3 $R gate
 env $X ~/voynich_venv/bin/python3 $R register --note '...'
 env $X ~/voynich_venv/bin/python3 $R manuscript
 env $X ~/voynich_venv/bin/python3 $R verdict > results/2026-12-07_grouped_edit_reader/verdict_run.txt
-env $X ~/voynich_venv/bin/python3 $R gate --addition          # pak register, manuscript, verdict s --addition
+env $X ~/voynich_venv/bin/python3 $R gate --addition          # then register, manuscript, verdict with --addition
 env $X ~/voynich_venv/bin/python3 $R profile > results/2026-12-07_grouped_edit_reader/profile_run.txt
 env $X:../workbench/b0/2026-12-07_skupiny ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_skupiny/grouped_show.py > results/2026-12-07_grouped_edit_reader/show_run.txt
 env $X:../workbench/b0/2026-12-07_skupiny ~/voynich_venv/bin/python3 ../workbench/b0/2026-12-07_skupiny/grouped_repeats.py > results/2026-12-07_grouped_edit_reader/repeats_run.txt
 ```
 
-Po dílech jinde: `--rows --names "buňka;buňka"` tiskne řádky na výstup, `collect <výpis>` je přidá do `.jsonl`; běh rukopisu chce `--expect <otisk z registrace>`.
+By pieces elsewhere: `--rows --names "cell;cell"` prints the rows to the output, `collect <output>` adds them to `.jsonl`; the manuscript run wants `--expect <fingerprint from the registration>`.
 
-Testy: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_edit_digits.py -q` z kořene s `PYTHONPATH=scripts` (5), a z `data/` s `PYTHONPATH=../scripts:../workbench/b0/2026-12-07_skupiny` `../workbench/b0/2026-12-07_skupiny/test_grouped_run.py` (9).
+Tests: `timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/box/battery/test_edit_digits.py -q` from the root with `PYTHONPATH=scripts` (5), and from `data/` with `PYTHONPATH=../scripts:../workbench/b0/2026-12-07_skupiny` `../workbench/b0/2026-12-07_skupiny/test_grouped_run.py` (9).
 
-Výpočet: sonda 4,6, brána 14,9, rukopis 4,5, brána dodatku 8,0, rukopis dodatku 3,1; celkem asi 35 jádro-hodin (x86).
+Computation: probe 4.6, gate 14.9, manuscript 4.5, gate of the addendum 8.0, manuscript of the addendum 3.1; about 35 core-hours in total (x86).
