@@ -3,7 +3,7 @@
 ```toml
 jmeno = "fingerprint"
 datum = 2026-10-16
-datum_zdroj = "git: commit b1a1ac72, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b1a1ac72, which added the oldest file"
 rodina = "sito_stateful"
 co = "The sieve with state (RemoteFox, 16 Oct 2026): can a wheel that TURNS while the scribe writes make Old French into a text of the manuscript's shape, where the stateless sieve could not (data/results/…"
 otazka = "For the 200 programs of the sito_check sample, every turning rule of the Stateful Wheel (f66r_stateful_wheel.rules_for(\"words\"): static, +k clicks after every letter, +k after every unit, the input walking a quarter of its ring after every letter or unit, +/- item, row place of the glyph written, length of the piece, alphabet index of the letter), three plaintext units and five rewrites of the word ends: how many of the 36 measures fall in the manuscript's ranges, and how far over the null?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The sieve with state (RemoteFox, 16 Oct 2026): can a wheel that TURNS while the scribe writes make Old French into a text of the manuscript's shape, where the stateless sieve could not (data/results/…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [fingerprint_jobs.txt](fingerprint_jobs.txt).
+Files: [fingerprint_jobs.txt](fingerprint_jobs.txt).

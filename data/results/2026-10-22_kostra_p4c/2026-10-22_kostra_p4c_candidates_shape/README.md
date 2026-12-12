@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p4c_candidates_shape"
 datum = 2026-10-22
-datum_zdroj = "git: commit efc3c828, který přidal nejstarší soubor"
+datum_zdroj = "git: commit efc3c828, which added the oldest file"
 rodina = "kostra_p4c"
 co = "The candidates of the Rosetta run kostra_p4c (22 Oct 2026): the 990 configurations where the manuscript's table composes the inscription of f66r all stand on the devices copy4proj_above of the cut 34."
 otazka = "1 (explain) the Latin reading, the key (letter -> item of the input ring), the program and the pieces of the top hits, set against the target in the alphabet of the wheel; 2 (degeneracy) how free the copy devices are: distinct pieces over all settings, items writing per setting, the share of the target's unit stretches some piece writes (with the table and without), and the share of settings x patterns a key-free split exists for; 3 (nulls) the 8 combinations device x turn with NULL_TABLES fresh relabelled tables (seeds apart from the run's 3), on the configurations with a letter allowed to write nothing (every hit of the run is there); p = (#nulls >= manuscript + 1) / (N + 1) per combinati…"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The candidates of the Rosetta run kostra_p4c (22 Oct 2026): the 990 configurations where the manuscript's table composes the inscription of f66r all stand on the devices copy4proj_above of the cut 34.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p4c_candidates_shape.txt](kostra_p4c_candidates_shape.txt).
+Files: [kostra_p4c_candidates_shape.txt](kostra_p4c_candidates_shape.txt).

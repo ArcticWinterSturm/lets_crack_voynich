@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_inscription_subst"
 datum = 2026-10-17
-datum_zdroj = "git: commit 12026f3a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 12026f3a, which added the oldest file"
 rodina = ""
-co = "Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1 920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…"
+co = "Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1,920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…"
 otazka = "does a configuration of the skeleton (device x turn x step x start x seam variant x empty x pf x rs) write the inscription of f66r `otcheodaiin | chty | ykeeschem` (or `... ykeischem`) from one of the dictated Latin readings, with at most ERRORS slips of the scribe, more often with the manuscript's table than with relabelled tables?"
 mira = "--every N --limit M: every N-th configuration of the device, at most M of them, no checkpoint (the tempo and the hit rate on a sample)."
 nula = "on every configuration, NULL_TABLES tables of random pairs: the graph of the true table with its units relabelled at random among the units the device's pieces and the targets use (same number of pairs, same degrees). A finding is a configuration the manuscript's table composes more often than every null table. With errors the null tables compose more often too: the power is read off the check (kostra_inscription_canon_check.py), never assumed."
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1 920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…
+Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1,920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_inscription_subst_run.txt](kostra_inscription_subst_run.txt).
+Files: [kostra_inscription_subst_run.txt](kostra_inscription_subst_run.txt).

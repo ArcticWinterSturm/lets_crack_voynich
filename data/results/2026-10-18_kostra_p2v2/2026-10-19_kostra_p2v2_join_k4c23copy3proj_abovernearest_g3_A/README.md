@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p2v2_join_k4c23copy3proj_abovernearest_g3_A"
 datum = 2026-10-19
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "kostra_p2v2"
 co = "Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the sha…"
 otazka = "Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the shard joined, unwind into fewer bits per letter on the real wheel than on the null wheels?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the sha…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p2v2_join_k4c23copy3proj_abovernearest_g3_A_run.txt](kostra_p2v2_join_k4c23copy3proj_abovernearest_g3_A_run.txt).
+Files: [kostra_p2v2_join_k4c23copy3proj_abovernearest_g3_A_run.txt](kostra_p2v2_join_k4c23copy3proj_abovernearest_g3_A_run.txt).

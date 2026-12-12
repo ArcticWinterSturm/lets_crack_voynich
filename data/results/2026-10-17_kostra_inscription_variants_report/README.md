@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_inscription_variants_report"
 datum = 2026-10-17
-datum_zdroj = "git: commit 01efbed5, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 01efbed5, which added the oldest file"
 rodina = ""
-co = "Nápis latinkou na f66r kostrou kola, čtení písmeno po písmenu (I131)"
+co = "Latin-letter inscription on f66r by the skeleton of the wheel, reading letter by letter (I131)"
 otazka = "does any configuration of the skeleton encipher one of the 300 readings of the Latin words of f66r to the Voynich inscription above them (either reading of the last word)?"
 mira = "configurations in total, with impossible readings (some readings have more distinct letters than usable items), composing on the manuscript (a key exists for at least one reading x start), searches left open (NODES ran out); controls found / missed / without a plant; the space (input ring, cut, family + output ring, emit, reach, read, turn, step, seam variant, empty, pf, rs)."
 nula = "none here: kostra_inscription.py computes the nulls only for configurations that compose on the manuscript."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_inscription_report.py"
 skripty = ["scripts/archive/kostra_inscription_report.py"]
 commit = "01efbed5"
 verdikt = "ne / platí"
-vysledek = "ne. 0 z 11 801 088 konfigurací (2 sady × 2 módy × 2 950 272) nesloží nápis z žádného vzoru pro žádný cíl, 0 hledání nedokončených; u 548 928 konfigurací se část vzorů nevejde (po slovech 125 796, slitě 148 668 na sadu). Kontrola: zasazený nápis nalezen 55 916×, minut 0×, 3 988 větví bez zasazení; kontrolní úloha 39/39. Slova proti dobovým textům (12 jazyků, jednorázové měření bez scriptu): slovo 1 a 2 existují skoro v každém jazyce, třídí jen slovo 3 (`clef` 12× ve střední francouzštině, „klíč“; ostatní čtení nikde nebo šum). · I131: Kostra kola se stavem nesloží nápis latinkou na f66r ani ze čtení písmeno po písmenu: `[uacdj][ea][nu] m[uv][os] [gca][lI][ea][fp]` 1 920 čtení v 41 vzorech rovnosti, nula jako zkratka za 1 až 3 neznámá písmena 2 880 v 123; po slovech i slitě, `ykeeschem` / `ykeischem`, 384 zařízení: 0 z 11 801 088 konfigurací, 0 nedokončených, 548 928 s nemožným vzorem (kontrola 55 916 nalezeno / 0 minuto / 3 988 bez zasazení, kontrolní úloha 39/39; substituční tabulka z prstenců 1 a 3 se počítá)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nápis latinkou na f66r kostrou kola, čtení písmeno po písmenu (I131); docs/fakta/fakta.toml I131"
+vysledek = "ne. 0 of 11,801,088 configurations (2 sets × 2 modes × 2,950,272) compose the inscription from any pattern for any target, 0 searches unfinished; for 548,928 configurations part of the patterns does not fit (by words 125,796, merged 148,668 per set). Check: the planted inscription found 55,916×, missed 0×, 3,988 branches without planting; check task 39/39. Words against period texts (12 languages, a one-off measurement without a script): words 1 and 2 exist in almost every language, only word 3 sorts (`clef` 12× in Middle French, \"key\"; the other readings nowhere or noise). · I131: The skeleton of the wheel with state does not compose the Latin-letter inscription on f66r even from a reading letter by letter: `[uacdj][ea][nu] m[uv][os] [gca][lI][ea][fp]` 1,920 readings in 41 patterns of equality, null as a shorthand for 1 to 3 unknown letters 2,880 in 123; by words and merged, `ykeeschem` / `ykeischem`, 384 devices: 0 of 11,801,088 configurations, 0 unfinished, 548,928 with an impossible pattern (check 55,916 found / 0 missed / 3,988 without planting, check task 39/39; the substitution table from rings 1 and 3 is being computed)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Latin-letter inscription on f66r by the skeleton of the wheel, reading letter by letter (I131); docs/fakta/fakta.toml I131"
 fakta = ["I131"]
 soubory = ["kostra_inscription_variants_report_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Nápis latinkou na f66r kostrou kola, čtení písmeno po písmenu (I131)
+Latin-letter inscription on f66r by the skeleton of the wheel, reading letter by letter (I131)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_inscription_variants_report_run.txt](kostra_inscription_variants_report_run.txt).
+Files: [kostra_inscription_variants_report_run.txt](kostra_inscription_variants_report_run.txt).

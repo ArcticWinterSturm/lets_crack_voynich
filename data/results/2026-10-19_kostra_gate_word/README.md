@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_gate_word"
 datum = 2026-10-19
-datum_zdroj = "git: commit 83de6129, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 83de6129, which added the oldest file"
 rodina = ""
 co = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker."
 otazka = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker. Two questions per device, answered without a key search, in minutes:"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_gate_word_run.txt](kostra_gate_word_run.txt).
+Files: [kostra_gate_word_run.txt](kostra_gate_word_run.txt).

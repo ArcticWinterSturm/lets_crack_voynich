@@ -3,7 +3,7 @@
 ```toml
 jmeno = "s3b_rank"
 datum = 2026-10-21
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = ""
 co = "nezapsáno"
 otazka = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-Co to je: nezapsáno.
+What it is: not recorded.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [s3b_rank_0243.txt](s3b_rank_0243.txt), [s3b_rank_0342.txt](s3b_rank_0342.txt), [s3b_rank_0442.txt](s3b_rank_0442.txt), [s3b_rank_0527.txt](s3b_rank_0527.txt), [s3b_rank_0627.txt](s3b_rank_0627.txt), [s3b_rank_0728.txt](s3b_rank_0728.txt), [s3b_rank_0827.txt](s3b_rank_0827.txt), [s3b_rank_0927.txt](s3b_rank_0927.txt), [s3b_rank_1037.txt](s3b_rank_1037.txt), [s3b_rank_1137.txt](s3b_rank_1137.txt), [s3b_rank_1237.txt](s3b_rank_1237.txt).
+Files: [s3b_rank_0243.txt](s3b_rank_0243.txt), [s3b_rank_0342.txt](s3b_rank_0342.txt), [s3b_rank_0442.txt](s3b_rank_0442.txt), [s3b_rank_0527.txt](s3b_rank_0527.txt), [s3b_rank_0627.txt](s3b_rank_0627.txt), [s3b_rank_0728.txt](s3b_rank_0728.txt), [s3b_rank_0827.txt](s3b_rank_0827.txt), [s3b_rank_0927.txt](s3b_rank_0927.txt), [s3b_rank_1037.txt](s3b_rank_1037.txt), [s3b_rank_1137.txt](s3b_rank_1137.txt), [s3b_rank_1237.txt](s3b_rank_1237.txt).

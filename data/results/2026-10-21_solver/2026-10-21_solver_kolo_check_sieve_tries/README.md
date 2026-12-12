@@ -3,7 +3,7 @@
 ```toml
 jmeno = "solver_kolo_check_sieve_tries"
 datum = 2026-10-21
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "solver"
 co = "A soft constraint solver over the wheel of f57v (RemoteFox, 21 Oct 2026: describe what is in the text as constraints, run it over the wheel and let the setting fall out)."
 otazka = "Is there a position on the wheel under every word of a line, moving k places a word, starting again on every line, such that the frames of the words show what stands on the wheel there? Which k, which start, which turn of the inner wheel?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 A soft constraint solver over the wheel of f57v (RemoteFox, 21 Oct 2026: describe what is in the text as constraints, run it over the wheel and let the setting fall out).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [solver_kolo_check_sieve_tries.txt](solver_kolo_check_sieve_tries.txt).
+Files: [solver_kolo_check_sieve_tries.txt](solver_kolo_check_sieve_tries.txt).

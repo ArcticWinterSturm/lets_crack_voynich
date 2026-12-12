@@ -3,9 +3,9 @@
 ```toml
 jmeno = "hruba_family_verdict"
 datum = 2026-10-21
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "hruba_old"
-co = "Verdikt s3b pro page a prevword: nic nečte (I148)"
+co = "The s3b verdict for page and prevword: reads nothing (I148)"
 otazka = "A (read): does a top program of a family read the manuscript as the language clearly better than it reads the same text with the words shuffled across the lines, by more than that difference varies among the family's top programs? B (perm, prevword only): does a top program read the text better at the true places of the row than at every one of 20 permutations of them?"
 mira = "A: d = lexicon(text) - lexicon(shuffled), lexicon = share of the output's letters in lexicon words of 5 letters or more, after the second-stage anneal (1e6 moves, 2 chains) of each; bits per letter beside it. A program is READABLE when d > max(D_FLOOR, median + 3 x 1.4826 MAD) of the d of the family x language's programs (the threshold). B: gain_k = bits per piece at permutation k - at the true places, the key annealed anew each time (20000 moves); PASS when every gain_k > 0 (p < 1/21)."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/hruba_family_verdict.py"
 skripty = ["scripts/archive/analysis/hruba_family_verdict.py"]
 commit = "nezapsáno"
 verdikt = "ne / s výhradou"
-vysledek = "ne. Čtení proti zamíchaným slovům (A): z top 20 podle ranku v 27 buňkách rodina × jazyk 13 z 540 nad prahem a čtou běhy jednotlivých písmen; z programů nových v top 20 podle zisku 0 z 93. π-nula míst (B, 20 permutací): planty 36 z 36, rukopis 22 ze 180 a 27 z 244 (11 až 12 %, jak dá výběr programů na pravém kole), zisky 0,0005 až 0,014 proti 0,004 až 0,07 u plantů. · I148: Nerozhodnuto (26. 10., I199: kontrola v režimu rukopisu by od F 0,4 neprošla; „nic nečte“ není informace o kole): Hrubá síla s3b, otočení na stránku (page) a z předchozího slova (prevword k0, k1, km1): žádný program nečte, ani podle ranku, ani podle zisku (A (čtení proti zamíchaným slovům): top 20 podle ranku 13 z 540 programů nad prahem, čtou běhy jednotlivých písmen; nových v top 20 podle zisku 0 z 93; B (π-nula, 20 permutací míst): plánty 36 z 36, rukopis 22 ze 180 (ranní výběr) a 27 z 244 (nové podle zisku), 11 až 12 %, jak dá výběr na pravém kole, zisky 0,0005 až 0,014 proti 0,004 až 0,07 u plantů)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Verdikt s3b pro page a prevword: nic nečte (I148); docs/fakta/fakta.toml I148"
+vysledek = "ne. Reading against shuffled words (A): of the top 20 by rank in 27 cells family × language 13 of 540 are above the threshold and read runs of single letters; of the programs new in the top 20 by gain 0 of 93. The π-null of places (B, 20 permutations): plants 36 of 36, manuscript 22 of 180 and 27 of 244 (11 to 12%, as the selection of programs on the true wheel gives), gains 0.0005 to 0.014 against 0.004 to 0.07 for plants. · I148: Undecided (26 Oct, I199: the check in the manuscript regime would not have passed from F 0.4; \"reads nothing\" is no information about the wheel): Brute force s3b, a turn per page (page) and from the previous word (prevword k0, k1, km1): no program reads, neither by rank nor by gain (A (reading against shuffled words): top 20 by rank 13 of 540 programs above the threshold, they read runs of single letters; new in the top 20 by gain 0 of 93; B (π-null, 20 permutations of places): plants 36 of 36, manuscript 22 of 180 (morning selection) and 27 of 244 (new by gain), 11 to 12%, as the selection on the true wheel gives, gains 0.0005 to 0.014 against 0.004 to 0.07 for plants)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The s3b verdict for page and prevword: reads nothing (I148); docs/fakta/fakta.toml I148"
 fakta = ["I148"]
 soubory = ["hruba_family_verdict_jobs.txt", "hruba_family_verdict_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Verdikt s3b pro page a prevword: nic nečte (I148)
+The s3b verdict for page and prevword: reads nothing (I148)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [hruba_family_verdict_jobs.txt](hruba_family_verdict_jobs.txt), [hruba_family_verdict_run.txt](hruba_family_verdict_run.txt).
+Files: [hruba_family_verdict_jobs.txt](hruba_family_verdict_jobs.txt), [hruba_family_verdict_run.txt](hruba_family_verdict_run.txt).

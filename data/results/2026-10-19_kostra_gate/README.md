@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_gate"
 datum = 2026-10-19
-datum_zdroj = "git: commit f93d88c0, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f93d88c0, which added the oldest file"
 rodina = ""
-co = "Dopředná brána kostry nepustí žádné zařízení (I135)"
+co = "The forward gate of the skeleton lets no device through (I135)"
 otazka = "The forward gate of the skeleton of the wheel (kostra.py), to run before any floor of the stateful breaker. Two questions per device, answered without a key search, in minutes:"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_gate.py"
 skripty = ["scripts/archive/kostra_gate.py"]
 commit = "f93d88c0"
 verdikt = "ne"
-vysledek = "ne. IN 0 z 1 536 běhů, 0 z 384 zařízení. 280 běhů nemá dost píšících položek pro 20 písmen; 1 202 nenapíše 16,2 až 100,0 % slov rukopisu (pokrytí pod prahem); 54 projde pokrytím (0,760 až 0,969), ale tvar má 4 až 9 z 36 při nulách 2 až 10 a stropu rukopisu 36/36. Všech 54 je průmět sousedního prstence (`proj_above`/`proj_below`, řez 3/4): krátký libovolný kus, který napíše cokoli; z nich 26 s pokrytím 0,902 až 0,969 (tvar 4 až 8). Nejlepší tvar vůbec 20/36 (`k4c34copy3last2`, podoba B, sloučeno, nuly 11 a 12) při pokrytí 0,135; tvar ≥ 18 má 8 běhů, všechny s pokrytím nejvýš 0,174. Nad oběma nulami je tvarem 478 z 1 256 běhů se zasazením. Patra 1 až 3 nad těmito zařízeními nemají co měřit; I133 a I134 zůstávají neměřitelné (pokrytí patra 2 nejvýš 0,479). Pokrytí slov je přitom vlastnost tvaru kostry (skupina 2 až 4, kusy, které zařízení píše): u nejlepších zařízení je na zamíchaném kole přesně stejné (I133, přepočet 19. 10.), takže z něj o obsahu kola nic neplyne; uzavřené jsou tyto tvary kostry, ne kolo."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Dopředná brána kostry nepustí žádné zařízení (I135)"
+vysledek = "ne. IN 0 of 1,536 runs, 0 of 384 devices. 280 runs do not have enough writing items for 20 letters; 1,202 do not write 16.2 to 100.0% of the manuscript's words (coverage under the threshold); 54 pass the coverage (0.760 to 0.969), but have a shape of 4 to 9 of 36 at nulls 2 to 10 and a manuscript ceiling of 36/36. All 54 are a projection of the neighbouring ring (`proj_above`/`proj_below`, cut 3/4): a short arbitrary piece that writes anything; of them 26 with coverage 0.902 to 0.969 (shape 4 to 8). The best shape at all 20/36 (`k4c34copy3last2`, form B, merged, nulls 11 and 12) at coverage 0.135; a shape ≥ 18 has 8 runs, all with coverage at most 0.174. Above both nulls by shape are 478 of 1,256 runs with planting. Floors 1 to 3 over these devices have nothing to measure; I133 and I134 remain unmeasurable (coverage of floor 2 at most 0.479). The coverage of words is however a property of the shape of the skeleton (group 2 to 4, the pieces the device writes): for the best devices it is exactly the same on the shuffled wheel (I133, recomputation of 19 Oct), so nothing follows from it about the content of the wheel; it is these shapes of the skeleton that are closed, not the wheel."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The forward gate of the skeleton lets no device through (I135)"
 fakta = []
 soubory = ["kostra_gate_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Dopředná brána kostry nepustí žádné zařízení (I135)
+The forward gate of the skeleton lets no device through (I135)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_gate_run.txt](kostra_gate_run.txt).
+Files: [kostra_gate_run.txt](kostra_gate_run.txt).

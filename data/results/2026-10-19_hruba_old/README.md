@@ -12,9 +12,9 @@ soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-19 | [hruba_units](2026-10-19_hruba_units/README.md) | — | — |
 | 2026-10-20 | [hruba_indicator](2026-10-20_hruba_indicator/README.md) | — | — |

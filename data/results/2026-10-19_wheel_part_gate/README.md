@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_part_gate"
 datum = 2026-10-19
-datum_zdroj = "git: commit 8ea0e3d9, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 8ea0e3d9, which added the oldest file"
 rodina = ""
-co = "Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)"
+co = "Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
 otazka = "every word of the manuscript is cut by word_parts.split into start (prefix), core and ending. For every bin (starts, cores, endings), for every ring and the whole wheel: what share of the types and of the tokens of the bin is the text of some item, at three levels: exact the part equals the text of an item, the free variants merged on both sides (corpus `merged`: t = k, f = p, sh = ch, cth = ckh, cfh = cph, i runs = i, so ain = aiin) canon the same after the canon of the alphabet (canon_alphabet.to_wheel: ch = e e, bench gallows = k e e, g = m, bare c, h, I = e, j = d, b = i n, u = a n), as kostra / fingerprints use it pair canon, or the concatenation of two neighbouring items of one ring (…"
 mira = "word coverage: the share of the tokens of the manuscript whose every non-empty part is in the inventory of the level (per ring all three parts from that ring; wheel = any ring per part). That is the upper bound of what a machine with this unit can write of the book. Also printed: the share of tokens with all three parts non-empty, and the cores the wheel does not hold, by tokens."
 nula = "the same wheel with the glyph units of every ring pooled, shuffled and dealt back into its items with their lengths (units: a-family groups ain / air / ar / al / am whole, bench gallows, ch, sh, i runs, numbered signs, else one glyph), NULLS draws. Chosen over shuffling the glyphs inside each item: the wheel's items are mostly one to three glyphs, and a shuffle inside such an item leaves it as it was or only reverses it, so the null would equal the wheel on exactly the short parts that dominate the tokens. Pooling per ring keeps the ring's glyph frequencies and its distribution of item lengths and asks only whether the particular strings of the items matter."
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/wheel_part_gate.py"
 skripty = ["scripts/archive/analysis/wheel_part_gate.py"]
 commit = "8ea0e3d9"
 verdikt = "ne"
-vysledek = "ne. Celé kolo pokryje slov A 0,334 / 0,336 / 0,485 (přesně / kanon / dvojice) při nule 0,359 / 0,365 / 0,523 (±0,05 až 0,08), B 0,363 / 0,363 / 0,433 při nule 0,402 / 0,406 / 0,477, tedy pod nulou; kontrola 1,000, s 5 % zašuměných glyfů 0,857 až 0,910. Po přihrádkách (kolo, kanon): začátky 4 ze 6 typů (chybí `q`, `qo`), tokenů 0,812 A / 0,673 B; jádra typů 0,032 / 0,026, tokenů 0,431 / 0,601 jen díky jednoznakovým `k`, `ch`=`sh` (nula 0,448 / 0,615); koncovky typů 0,333, tokenů 0,512 / 0,527 (dvojicí 0,880 / 0,689); kolo nenese `kee` (`ckh`, `kch`; 1 206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, koncovky `edy`, `eey`, `ey`. Jediný prstenec nad nulou je 3 (A 0,277 proti 0,151, z 2,2; dvojicí 0,345, z 2,8; B z 1,6), slabé."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)"
+vysledek = "ne. The whole wheel covers words A 0.334 / 0.336 / 0.485 (exact / canon / pairs) at null 0.359 / 0.365 / 0.523 (±0.05 to 0.08), B 0.363 / 0.363 / 0.433 at null 0.402 / 0.406 / 0.477, that is under the null; check 1.000, with 5% noised glyphs 0.857 to 0.910. By bins (wheel, canon): starts 4 of 6 types (`q`, `qo` missing), tokens 0.812 A / 0.673 B; cores types 0.032 / 0.026, tokens 0.431 / 0.601 only thanks to the one-sign `k`, `ch`=`sh` (null 0.448 / 0.615); endings types 0.333, tokens 0.512 / 0.527 (pairs 0.880 / 0.689); the wheel does not carry `kee` (`ckh`, `kch`; 1,206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, endings `edy`, `eey`, `ey`. The only ring above the null is 3 (A 0.277 against 0.151, z 2.2; pairs 0.345, z 2.8; B z 1.6), weak."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
 fakta = []
 soubory = ["wheel_part_gate_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)
+Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_part_gate_run.txt](wheel_part_gate_run.txt).
+Files: [wheel_part_gate_run.txt](wheel_part_gate_run.txt).

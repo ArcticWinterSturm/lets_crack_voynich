@@ -3,7 +3,7 @@
 ```toml
 jmeno = "solverkolo_motion"
 datum = 2026-10-22
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "solverkolo"
 co = "The motion of the wheel between words, learned, not prescribed (RemoteFox 21-22 Oct 2026: describe what is in the text as constraints and let the setting fall out; the seam is the imprint of the mech…"
 otazka = "How does the position on the wheel move from one word to the next? (M1) one learned distribution of the shift, the same after every word; (M2) a learned distribution of the shift for every last unit of the word before (RemoteFox: the turn by the last letter of the word before). Which shifts dominate, and does the last unit choose them?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The motion of the wheel between words, learned, not prescribed (RemoteFox 21-22 Oct 2026: describe what is in the text as constraints and let the setting fall out; the seam is the imprint of the mech…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [solverkolo_motion_jobs.txt](solverkolo_motion_jobs.txt).
+Files: [solverkolo_motion_jobs.txt](solverkolo_motion_jobs.txt).

@@ -12,9 +12,9 @@ soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-21 | [solver_kolo_check](2026-10-21_solver_kolo_check/README.md) | ne / s výhradou | I147 |
 | 2026-10-21 | [solver_kolo_check_frame_tries](2026-10-21_solver_kolo_check_frame_tries/README.md) | — | — |

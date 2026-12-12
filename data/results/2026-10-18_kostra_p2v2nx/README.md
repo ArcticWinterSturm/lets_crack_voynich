@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p2v2nx"
 datum = 2026-10-18
-datum_zdroj = "git: commit f0e2509a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f0e2509a, which added the oldest file"
 rodina = ""
 co = "Floor 2 of the stateful breaker with the skeleton of the wheel (kostra.py): the manuscript unwound onto the places of the wheel, without a key."
 otazka = "Floor 2 of the stateful breaker with the skeleton of the wheel (kostra.py): the manuscript unwound onto the places of the wheel, without a key. Under a configuration that floor 1 left standing, does the manuscript unwind (every word split into the pieces the device writes at the setting the schedule gives it) better than on a shuffled wheel, and do the unwound words run on into each other as the letters of one running text do?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 2 of the stateful breaker with the skeleton of the wheel (kostra.py): the manuscript unwound onto the places of the wheel, without a key.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [parts_20261018T1758.txt](parts_20261018T1758.txt), [write_jobs_run.txt](write_jobs_run.txt).
+Files: [parts_20261018T1758.txt](parts_20261018T1758.txt), [write_jobs_run.txt](write_jobs_run.txt).

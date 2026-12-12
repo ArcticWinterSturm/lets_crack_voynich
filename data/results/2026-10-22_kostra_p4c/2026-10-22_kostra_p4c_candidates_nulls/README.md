@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_p4c_candidates_nulls"
 datum = 2026-10-22
-datum_zdroj = "git: commit efc3c828, který přidal nejstarší soubor"
+datum_zdroj = "git: commit efc3c828, which added the oldest file"
 rodina = "kostra_p4c"
-co = "Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155)"
+co = "Rosetta of f66r in the canon with one scribe's error, running (I155)"
 otazka = "1 (explain) the Latin reading, the key (letter -> item of the input ring), the program and the pieces of the top hits, set against the target in the alphabet of the wheel; 2 (degeneracy) how free the copy devices are: distinct pieces over all settings, items writing per setting, the share of the target's unit stretches some piece writes (with the table and without), and the share of settings x patterns a key-free split exists for; 3 (nulls) the 8 combinations device x turn with NULL_TABLES fresh relabelled tables (seeds apart from the run's 3), on the configurations with a letter allowed to write nothing (every hit of the run is there); p = (#nulls >= manuscript + 1) / (N + 1) per combinati…"
 mira = "configurations composing (pattern x start counted once per configuration), as kostra_p4c's summary."
 nula = "tables of random pairs, kostra_inscription_subst.random_table (same graph, units relabelled)."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_p4c_candidates.py"
 skripty = ["scripts/archive/kostra_p4c_candidates.py"]
 commit = "efc3c828"
 verdikt = ""
-vysledek = "pro zařízení `copy4proj_above` na řezu 34 ne, celek běží. Hotovo 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací. Nápis složí 2 778, všechny na `k2c34copy4proj_above*` (176 + 484 + 484) a `k4c34copy4proj_above*` (718 + 718 + 198); s nulou chyb písaře žádná a s jednou lokální chybou (špatný nebo vynechaný kus) taky žádná. Každý zásah tedy potřebuje uklouznuté otočení, rozhozený stav, který písař udělat nesmí (chyby jen lokální). Zařízení je posuvné okno přes prstenec 3: 317 až 340 různých kusů proti ~10 u ostatních; 30 čerstvých nulových tabulek skládá stejně nebo víc s p 0,26 až 0,58 na kombinaci, součet p 0,77."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155)"
+vysledek = "for the device `copy4proj_above` on cut 34 no, the whole is running. Done 2,082 of 4,005 parts (782 merged), 3,774,773 configurations. The inscription is composed by 2,778, all on `k2c34copy4proj_above*` (176 + 484 + 484) and `k4c34copy4proj_above*` (718 + 718 + 198); with zero scribe errors none and with one local error (a wrong or omitted piece) also none. Every hit thus needs a slipped turn, a disturbed state, which the scribe must not make (errors only local). The device is a sliding window over ring 3: 317 to 340 different pieces against ~10 for the others; 30 fresh null tables compose the same or more with p 0.26 to 0.58 per combination, sum of p 0.77."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta of f66r in the canon with one scribe's error, running (I155)"
 fakta = []
 soubory = ["kostra_p4c_candidates_nulls.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155)
+Rosetta of f66r in the canon with one scribe's error, running (I155)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_p4c_candidates_nulls.txt](kostra_p4c_candidates_nulls.txt).
+Files: [kostra_p4c_candidates_nulls.txt](kostra_p4c_candidates_nulls.txt).

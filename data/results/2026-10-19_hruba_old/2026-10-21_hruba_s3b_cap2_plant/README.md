@@ -3,9 +3,9 @@
 ```toml
 jmeno = "hruba_s3b_cap2_plant"
 datum = 2026-10-21
-datum_zdroj = "git: commit 7083695f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 7083695f, which added the oldest file"
 rodina = "hruba_old"
-co = "Kolo otočené jednou na stránku rukopis nepřečte, skóre s3b (I143)"
+co = "A wheel turned once per page does not read the manuscript, s3b score (I143)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "7083695f"
 verdikt = "ne / s výhradou"
-vysledek = "ne pro otočení jednou na stránku bez homofonů a s pokrytím ≥ 0,4 (kontroly prošly, nic na prahu); pro homofonní šifru jen slabé (její plant při F 0,8 dává +0,145 < +0,15). · I143: Nerozhodnuto (26. 10., I199: hrubá síla po programech zasazený program v režimu rukopisu od F 0,4 nežíhá, kontrola tu prošla jen losováním cizích kusů mimo tabulku; „ne“ není informace o kole): Kolo otočené jednou na stránku (skóre s3b, bez homofonů, programy s pokrytím ≥ 0,4) rukopis nepřečte: žádný program, kterému na otočení záleží, nedosáhne prahu +0,15 (9 jazyků, 899 střípků, 27 016 programů s otočením: medián −0,017, MAD 0,023, p99 +0,055, max +0,145; s tabulkami (na otočení nezáleží) 30 953, max +0,175 a +0,172; kontroly F 0 9 z 9 rank 1, insert F 0,8 rank 1; plant s homofony: hledání cap1 rank 1 z 43 (+0,145), cap2 rank 1 z 43 (+0,121))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Kolo otočené jednou na stránku rukopis nepřečte, skóre s3b (I143); docs/fakta/fakta.toml I143"
+vysledek = "ne for a turn once per page without homophones and with coverage ≥ 0.4 (the checks passed, nothing at the threshold); for a homophonic cipher only weak (its plant at F 0.8 gives +0.145 < +0.15). · I143: Undecided (26 Oct, I199: the brute force by programs does not anneal a planted program in the manuscript regime from F 0.4, the check passed here only by drawing foreign pieces outside the table; the \"no\" is no information about the wheel): A wheel turned once per page (score s3b, without homophones, programs with coverage ≥ 0.4) does not read the manuscript: no program to which the turn matters reaches the threshold +0.15 (9 languages, 899 shards, 27,016 programs with a turn: median −0.017, MAD 0.023, p99 +0.055, max +0.145; with tables (the turn does not matter) 30,953, max +0.175 and +0.172; checks F 0 9 of 9 rank 1, insert F 0.8 rank 1; plant with homophones: search cap1 rank 1 of 43 (+0.145), cap2 rank 1 of 43 (+0.121))"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: A wheel turned once per page does not read the manuscript, s3b score (I143); docs/fakta/fakta.toml I143"
 fakta = ["I143"]
 soubory = ["hruba_s3b_cap2_plant_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Kolo otočené jednou na stránku rukopis nepřečte, skóre s3b (I143)
+A wheel turned once per page does not read the manuscript, s3b score (I143)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [hruba_s3b_cap2_plant_run.txt](hruba_s3b_cap2_plant_run.txt).
+Files: [hruba_s3b_cap2_plant_run.txt](hruba_s3b_cap2_plant_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "ramstav_check"
 datum = 2026-10-21
-datum_zdroj = "git: commit b1a8430e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b1a8430e, which added the oldest file"
 rodina = ""
-co = "Rám je stav, jádro je obsah, cap1 (I149)"
+co = "The frame is the state, the core the content, cap1 (I149)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "b1a8430e"
 verdikt = "ne / platí"
-vysledek = "ne. Kontrola najde zasazený klíč při 30 % výplně v 8 z 8 jazyků, při 50 % v 5 z 8, zamíchaný text nic. Rukopis: zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, všech 9 jazyků v rozpětí nul. · I149: Rám je stav, jádro je obsah (lamač jádro → písmeno v abecedě kola, varianta `cap1`): ne v 9 jazycích (kontrola: zasazený klíč při 30 % výplně 8 z 8 jazyků, při 50 % 5 z 8, zamíchaný text 0; rukopis zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, ve všech 9 jazycích v rozpětí nul)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rám je stav, jádro je obsah, cap1 (I149); docs/fakta/fakta.toml I149"
+vysledek = "ne. The check finds a planted key at 30% filler in 8 of 8 languages, at 50% in 5 of 8, a shuffled text nothing. The manuscript: gain −0.019 to +0.011 at a null range of 0.003 to 0.011, all 9 languages within the null range. · I149: The frame is the state, the core the content (cracker core → letter in the wheel alphabet, variant `cap1`): no in 9 languages (check: a planted key at 30% filler 8 of 8 languages, at 50% 5 of 8, a shuffled text 0; the manuscript gain −0.019 to +0.011 at a null range of 0.003 to 0.011, in all 9 languages within the null range)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The frame is the state, the core the content, cap1 (I149); docs/fakta/fakta.toml I149"
 fakta = ["I149"]
 soubory = ["ramstav_check_0627.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Rám je stav, jádro je obsah, cap1 (I149)
+The frame is the state, the core the content, cap1 (I149)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [ramstav_check_0627.txt](ramstav_check_0627.txt).
+Files: [ramstav_check_0627.txt](ramstav_check_0627.txt).

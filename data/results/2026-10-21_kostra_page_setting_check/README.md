@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_page_setting_check"
 datum = 2026-10-21
-datum_zdroj = "git: commit f9cbc9b7, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f9cbc9b7, which added the oldest file"
 rodina = ""
 co = "Floor 2, measure v3, k 0, seamnone, form B: the true wheel k4c23signs2signrnearest gives d -0.392, its null wheels about -0.05, with the same 59 settings each."
 otazka = "Floor 2, measure v3, k 0, seamnone, form B: the true wheel k4c23signs2signrnearest gives d -0.392, its null wheels about -0.05, with the same 59 settings each. Which of two explanations holds? (a) freedom: the 59 substitution tables of the true wheel differ more among themselves than those of the null wheels, so the free setting per page has more real choice and fits noise; (b) pages: the tables of the true wheel really fit single pages (a page has its own turn)."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 2, measure v3, k 0, seamnone, form B: the true wheel k4c23signs2signrnearest gives d -0.392, its null wheels about -0.05, with the same 59 settings each.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_page_setting_check_run.txt](kostra_page_setting_check_run.txt).
+Files: [kostra_page_setting_check_run.txt](kostra_page_setting_check_run.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_identity_check_seamnone"
 datum = 2026-10-21
-datum_zdroj = "git: commit 7208487c, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 7208487c, which added the oldest file"
 rodina = ""
 co = "Why does floor 2, measure v3, single out k 0 (the wheel does not turn) of k4c23signs2signrnearest and k4c34..."
 otazka = "Why does floor 2, measure v3, single out k 0 (the wheel does not turn) of k4c23signs2signrnearest and k4c34... (d -0.33 to -0.39 against null wheels -0.05 to 0.00)? Hypothesis to test: at k 0 the device is nearly the identity (a sign of ring 4 writes the same sign of the row under it), so the unwound text is nearly the manuscript itself and carries its own seam (I90), which the shuffled words break."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Why does floor 2, measure v3, single out k 0 (the wheel does not turn) of k4c23signs2signrnearest and k4c34...
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_identity_check_seamnone_run.txt](kostra_identity_check_seamnone_run.txt).
+Files: [kostra_identity_check_seamnone_run.txt](kostra_identity_check_seamnone_run.txt).

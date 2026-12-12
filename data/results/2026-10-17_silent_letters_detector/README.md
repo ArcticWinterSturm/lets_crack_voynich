@@ -3,7 +3,7 @@
 ```toml
 jmeno = "silent_letters_detector"
 datum = 2026-10-17
-datum_zdroj = "git: commit 09353142, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 09353142, which added the oldest file"
 rodina = ""
 co = "Fixed silent letters (RemoteFox, 17 Oct 2026): the scribe drops a fixed small set of letters (say the vowels) before enciphering the rest with the wheel."
 otazka = "Fixed silent letters (RemoteFox, 17 Oct 2026): the scribe drops a fixed small set of letters (say the vowels) before enciphering the rest with the wheel. Does our language detector still see such a text as a language?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Fixed silent letters (RemoteFox, 17 Oct 2026): the scribe drops a fixed small set of letters (say the vowels) before enciphering the rest with the wheel.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [silent_letters_detector_run.txt](silent_letters_detector_run.txt).
+Files: [silent_letters_detector_run.txt](silent_letters_detector_run.txt).

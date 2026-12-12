@@ -3,7 +3,7 @@
 ```toml
 jmeno = "hruba_plant_truth"
 datum = 2026-10-20
-datum_zdroj = "git: commit a9e4f08b, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a9e4f08b, which added the oldest file"
 rodina = "hruba_old"
 co = "Why the brute force's anneal beats the truth on its own control (no annealing here, a greedy walk at most): the plant of lamac_hruba (`k3 prev whole + next next proj_above`, latin) built exactly as l…"
 otazka = "Why the brute force's anneal beats the truth on its own control (no annealing here, a greedy walk at most): the plant of lamac_hruba (`k3 prev whole + next next proj_above`, latin) built exactly as lamac_hruba builds it, then"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Why the brute force's anneal beats the truth on its own control (no annealing here, a greedy walk at most): the plant of lamac_hruba (`k3 prev whole + next next proj_above`, latin) built exactly as l…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [hruba_plant_truth_run.txt](hruba_plant_truth_run.txt).
+Files: [hruba_plant_truth_run.txt](hruba_plant_truth_run.txt).

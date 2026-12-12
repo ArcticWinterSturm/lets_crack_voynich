@@ -3,7 +3,7 @@
 ```toml
 jmeno = "hruba_s3b_gain_rerank"
 datum = 2026-10-21
-datum_zdroj = "git: commit c61e1d9e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c61e1d9e, which added the oldest file"
 rodina = "hruba_old"
 co = "The s3b families of the brute force ranked by the gain alone, without the null of the words shuffled across the lines (nsh), and the verdict of scripts/archive/analysis/hruba_family_verdict.py on the programs that on…"
 otazka = "rerank: per family x language, which programs enter the top 20 by gain that were not in the top 20 by the old rank min(gain, gain_diff) (gain_diff = gain - gain_shuffled), and does every plant of hruba_s3 (lamac_hruba --plant) stay rank 1 by gain? verdict: does any of those new programs read (page: test A) or read better at the true places of the row (prevword: test B)?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The s3b families of the brute force ranked by the gain alone, without the null of the words shuffled across the lines (nsh), and the verdict of scripts/hruba_family_verdict.py on the programs that on…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [hruba_s3b_gain_rerank_run.txt](hruba_s3b_gain_rerank_run.txt).
+Files: [hruba_s3b_gain_rerank_run.txt](hruba_s3b_gain_rerank_run.txt).

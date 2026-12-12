@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_p2v2_join"
 datum = 2026-10-18
-datum_zdroj = "git: commit b58a00b9, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b58a00b9, which added the oldest file"
 rodina = "kostra_p2v2"
-co = "Patro 2 kostry, zařízení spojené z kusů (I133)"
+co = "Floor 2 of the skeleton, a device joined from pieces (I133)"
 otazka = "Floor 2, measure v2, of one shard that ran in parts (--part i/n of kostra_unwind, jobs <prefix>_<shard>_<i>of<n>): are the parts complete, and does the manuscript, over every configuration of the shard joined, unwind into fewer bits per letter on the real wheel than on the null wheels?"
 mira = "bits per letter of kostra_unwind.measure_v2 as stored in the parts (nothing is recomputed)."
 nula = "the NULL_WHEELS_V2 = 19 shuffled wheels of the parts (smallest p 0.05)."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_p2v2_join.py"
 skripty = ["scripts/archive/kostra_p2v2_join.py"]
 commit = "b58a00b9"
 verdikt = "neměřitelné"
-vysledek = "neměřitelné. Míra v2 dává nerozsekanému slovu pevnou pokutu a zařízení rozseká nejvýš 0,173 slov rukopisu (medián konfigurací 0,061), takže bity jsou z většiny konstanta stejná na pravém i zamíchaném kole a p i odstup měří šum; kontroly mají pokrytí 1,000 jen proto, že zasazený text šifruje samo zařízení (`data/kostra_p2v2_coverage_run.txt`). Čísla: 336 kusů, 6 032 konfigurací, 58 kroků, žádná nechybí ani není dvakrát. Bez kroku 0: nejlepší konfigurace rukopisu 4,985 bitu na písmeno, nejlepší nuly 4,904 až 5,021, 11 z 19 nul ≤ rukopis, p 0,60, odstup −0,081; s krokem 0 p 0,55, odstup −0,269. Jednotlivě pod všemi svými nulami 30 z 6 032 konfigurací, náhodou se čeká kolem 302. Kontroly 13 ze 13, nejmenší odstup 1,537 bitu, síla 1,00."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Patro 2 kostry, zařízení spojené z kusů (I133)"
+vysledek = "neměřitelné. Measure v2 gives an uncut word a fixed penalty and a device cuts at most 0.173 of the manuscript's words (median of configurations 0.061), so the bits are for the most part a constant the same on the true and the shuffled wheel and p and the margin measure noise; the checks have coverage 1.000 only because the planted text is enciphered by the device itself (`data/kostra_p2v2_coverage_run.txt`). Numbers: 336 pieces, 6,032 configurations, 58 steps, none missing nor twice. Without step 0: the best configuration of the manuscript 4.985 bits per letter, the best nulls 4.904 to 5.021, 11 of 19 nulls ≤ manuscript, p 0.60, margin −0.081; with step 0 p 0.55, margin −0.269. Individually under all their nulls 30 of 6,032 configurations, by chance about 302 are expected. Checks 13 of 13, smallest margin 1.537 bits, power 1.00."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Floor 2 of the skeleton, a device joined from pieces (I133)"
 fakta = []
 soubory = ["kostra_p2v2_join_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Patro 2 kostry, zařízení spojené z kusů (I133)
+Floor 2 of the skeleton, a device joined from pieces (I133)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_p2v2_join_run.txt](kostra_p2v2_join_run.txt).
+Files: [kostra_p2v2_join_run.txt](kostra_p2v2_join_run.txt).

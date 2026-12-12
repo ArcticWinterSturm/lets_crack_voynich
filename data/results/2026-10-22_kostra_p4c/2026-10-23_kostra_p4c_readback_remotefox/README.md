@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p4c_readback_remotefox"
 datum = 2026-10-23
-datum_zdroj = "git: commit a686b759, který přidal nejstarší soubor"
+datum_zdroj = "git: commit a686b759, which added the oldest file"
 rodina = "kostra_p4c"
 co = "Read other text with the configurations that compose the inscription of f66r (kostra_p4c, device k2c34copy4proj_above reach next, mode merged, turn char, empty no): RemoteFox's idea (23 Oct 2026) \"na…"
 otazka = "does a configuration of kostra_p4c that composes the inscription with the manuscript's table of pairs (rings 1 and 3) read the other lines of f66r and the pages f58r, f49v, f85r1, f85r2 better than the configurations that compose it with a relabelled (null) table, and better than random keys?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Read other text with the configurations that compose the inscription of f66r (kostra_p4c, device k2c34copy4proj_above reach next, mode merged, turn char, empty no): RemoteFox's idea (23 Oct 2026) "na…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p4c_readback_remotefox_run.txt](kostra_p4c_readback_remotefox_run.txt).
+Files: [kostra_p4c_readback_remotefox_run.txt](kostra_p4c_readback_remotefox_run.txt).

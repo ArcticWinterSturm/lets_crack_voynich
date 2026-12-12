@@ -3,9 +3,9 @@
 ```toml
 jmeno = "lamac_ramstav_shift"
 datum = 2026-10-26
-datum_zdroj = "git: commit 8b7debc5, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 8b7debc5, which added the oldest file"
 rodina = "lamac_ramstav"
-co = "Rám je stav, jádro čte klíč otočený po třídě rámu (I191)"
+co = "The frame is the state, the core reads a key turned by the frame class (I191)"
 otazka = "Is the sequence of the cores of the words (word order, lines whole) a language under a fixed key?"
 mira = "nezapsáno"
 nula = "the cores shuffled only among the words of one hand with the same front frame and the same place in the line (--place-cap: places past it are one place): the frames, the seam, the place in the line, the pages, the empty cores and the count of every core type (and of every class x core) stay. The run prints the share of cores the shuffle moves and asserts that the counts stay."
@@ -14,16 +14,16 @@ skript = "scripts/archive/lamac_ramstav.py"
 skripty = ["scripts/archive/lamac_ramstav.py"]
 commit = "8b7debc5"
 verdikt = "ne"
-vysledek = "ne do 60 % slov výplně, nad tím je test slepý. Kontrola: shift po řadě čte zasazený text do 60 % slov výplně, se zamíchaným pořadím buněk přečte 1 ze 16 písmen (pořadí nese); prstenec 3 a mřížka na hraně. Rukopis je ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule. Pevný klíč bez posunu (cap1 v téže kostře): nalezený klíč čte zasazený text do 50 % slov výplně (13 ze 16, 88 % písmen, +0,215 nad nulami s rozptylem 0,014), při 70 % ne. · I191: Rám je stav, jádro čte jeden klíč otočený po třídě předního rámu (`lamac_ramstav` shift: jeden klíč + 17 posunů, buňky po řadě / prstenci 3 / mřížce znak × počet `e`): rukopis nic nečte do 60 % slov výplně, nad tím je test slepý (kontrola: shift po řadě čte zasazený text do 60 % slov výplně, zamíchané pořadí buněk 1 ze 16 písmen (pořadí nese); prstenec 3 a mřížka na hraně; rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule; cap1 v téže kostře: nalezený klíč čte zasazený text do 50 % slov výplně (13 ze 16, 88 % písmen, +0,215 nad nulami s rozptylem 0,014), 70 % ne)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rám je stav, jádro čte klíč otočený po třídě rámu (I191); docs/fakta/fakta.toml I191"
+vysledek = "ne up to 60% of filler words, above that the test is blind. Check: shift by row reads the planted text up to 60% of filler words, with a shuffled order of cells it reads 1 of 16 letters (the order carries); ring 3 and the grid on the edge. The manuscript is at null in all 29 runs (hands 1 to 3, hands 2+3 in 9 languages, five pages, pages separately). A fixed key without a shift (cap1 in the same skeleton): the found key reads the planted text up to 50% of filler words (13 of 16, 88% of letters, +0.215 over nulls with a variance of 0.014), at 70% not. · I191: The frame is the state, the core reads one key turned by the class of the front frame (`lamac_ramstav` shift: one key + 17 shifts, cells by row / ring 3 / grid sign × number of `e`): the manuscript reads nothing up to 60% of filler words, above that the test is blind (check: shift by row reads the planted text up to 60% of filler words, shuffled order of cells 1 of 16 letters (the order carries); ring 3 and the grid on the edge; the manuscript in all 29 runs (hands 1 to 3, hands 2+3 in 9 languages, five pages, pages separately) at null; cap1 in the same skeleton: the found key reads the planted text up to 50% of filler words (13 of 16, 88% of letters, +0.215 over nulls with a variance of 0.014), 70% not)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The frame is the state, the core reads a key turned by the frame class (I191); docs/fakta/fakta.toml I191"
 fakta = ["I191"]
 soubory = ["lamac_ramstav_shift_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Rám je stav, jádro čte klíč otočený po třídě rámu (I191)
+The frame is the state, the core reads a key turned by the frame class (I191)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [lamac_ramstav_shift_run.txt](lamac_ramstav_shift_run.txt).
+Files: [lamac_ramstav_shift_run.txt](lamac_ramstav_shift_run.txt).

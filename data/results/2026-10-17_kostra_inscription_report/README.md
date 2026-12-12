@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_inscription_report"
 datum = 2026-10-17
-datum_zdroj = "git: commit 1164673d, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1164673d, which added the oldest file"
 rodina = ""
-co = "Nápis latinkou na f66r kostrou kola se stavem (I130)"
+co = "Latin-letter inscription on f66r by the skeleton of the wheel with state (I130)"
 otazka = "does any configuration of the skeleton encipher one of the 300 readings of the Latin words of f66r to the Voynich inscription above them (either reading of the last word)?"
 mira = "configurations in total, with impossible readings (some readings have more distinct letters than usable items), composing on the manuscript (a key exists for at least one reading x start), searches left open (NODES ran out); controls found / missed / without a plant; the space (input ring, cut, family + output ring, emit, reach, read, turn, step, seam variant, empty, pf, rs)."
 nula = "none here: kostra_inscription.py computes the nulls only for configurations that compose on the manuscript."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_inscription_report.py"
 skripty = ["scripts/archive/kostra_inscription_report.py"]
 commit = "1164673d"
 verdikt = "ne / platí"
-vysledek = "ne. 0 z 2 950 272 konfigurací nápis nesloží z žádného čtení pro žádný cíl, 0 hledání nedokončených; u 64 524 konfigurací se část čtení nevejde (víc různých písmen než položek, které píšou). Kontrola: zasazený nápis nalezen 14 011×, minut 0×, v 1 004 větvích zasadit nešlo. Patro 0 kostry (tabulka švu, `seam_constraints.py`, 30 výpisů × 4 způsoby nastavení): celé slovo jako jednotka odříznuté ve všech 120 rodinách aspoň v 1 z 5 rozdělení (81 v 5 z 5), kontrola prošla 115 ze 120; písmeno 0 ze 120 při slepé kontrole. · I130: Kostra kola se stavem nesloží nápis latinkou na f66r z žádného ze 300 čtení: 0 z 2 950 272 konfigurací (384 zařízení × otočení × krok × 13 švů × prázdná písmena × `p`/`f`, `r`/`s` × start), cíle `ykeeschem` / `ykeischem`; patro 0: celé slovo jako jednotka odříznuté tabulkou švu (120 ze 120 rodin aspoň v 1 z 5 rozdělení, 81 v 5 z 5) (kontrola 14 011 nalezeno / 0 minuto / 1 004 bez zasazení; patro 0 kontrola slova 115 ze 120, písmena slepá)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nápis latinkou na f66r kostrou kola se stavem (I130); docs/fakta/fakta.toml I130"
+vysledek = "ne. 0 of 2,950,272 configurations compose the inscription from any reading for any target, 0 searches unfinished; for 64,524 configurations part of the reading does not fit (more different letters than items that write). Check: the planted inscription found 14,011×, missed 0×, in 1,004 branches planting was not possible. Floor 0 of the skeleton (seam table, `seam_constraints.py`, 30 listings × 4 ways of setting): a whole word as a unit cut off in all 120 families in at least 1 of 5 splits (81 in 5 of 5), the check passed 115 of 120; a letter 0 of 120 in a blind check. · I130: The skeleton of the wheel with state does not compose the Latin-letter inscription on f66r from any of the 300 readings: 0 of 2,950,272 configurations (384 devices × turn × step × 13 seams × empty letters × `p`/`f`, `r`/`s` × start), targets `ykeeschem` / `ykeischem`; floor 0: a whole word as a unit cut off by the seam table (120 of 120 families in at least 1 of 5 splits, 81 in 5 of 5) (check 14,011 found / 0 missed / 1,004 without planting; floor 0 word check 115 of 120, letters blind)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Latin-letter inscription on f66r by the skeleton of the wheel with state (I130); docs/fakta/fakta.toml I130"
 fakta = ["I130"]
 soubory = ["kostra_inscription_report_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Nápis latinkou na f66r kostrou kola se stavem (I130)
+Latin-letter inscription on f66r by the skeleton of the wheel with state (I130)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_inscription_report_run.txt](kostra_inscription_report_run.txt).
+Files: [kostra_inscription_report_run.txt](kostra_inscription_report_run.txt).

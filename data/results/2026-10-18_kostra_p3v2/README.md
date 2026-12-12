@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_p3v2"
 datum = 2026-10-18
-datum_zdroj = "git: commit f0e2509a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f0e2509a, which added the oldest file"
 rodina = ""
-co = "Patro 2 kostry s dosahem nearest nenechá stát nic (I134)"
+co = "Floor 2 of the skeleton with reach nearest leaves nothing standing (I134)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "f0e2509a"
 verdikt = "neměřitelné"
-vysledek = "neměřitelné. Z 358 hotových ze 370 shardů nestojí žádná konfigurace (0 konfigurací, 0 podob švu ke kontrole), ale to neznamená, že patro 3 s dosahem nearest nemá co číst: ze 797 zařízení patra 2 nemá 626 žádnou měřitelnou větev, 62 má nejlepší pokrytí pod 0,05, 63 v 0,05 až 0,15, 31 v 0,15 až 0,30, 15 v 0,30 až 0,50 a žádné 0,50 a víc (`data/kostra_p2v2_coverage_run.txt`), takže míra v2 tu měří hlavně pevnou pokutu za nerozsekaná slova. Patro 3 mírou v2 je zastavené do dopředné brány (`scripts/archive/kostra_gate.py`), ta nepustí žádné zařízení, viz I135. Pro srovnání po patře 1 s dosahem „další položka“ nebo čtením přes kruh 4 (jen zařízení se stavem): ze 575 hotových z 1 090 shardů stojí 124 991 konfigurací, z nich 8 487 „blízko“; patro 3 nad nimi by stálo odhadem 35 804 jádro-hodin na sadu tichých písmen (2 431 jen nad „blízko“), proto napřed patro 2 i nad nimi."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Patro 2 kostry s dosahem nearest nenechá stát nic (I134)"
+vysledek = "neměřitelné. Of the 358 finished of 370 shards no configuration stands (0 configurations, 0 seam forms to check), but that does not mean that floor 3 with reach nearest has nothing to read: of the 797 devices of floor 2, 626 have no measurable branch, 62 have the best coverage under 0.05, 63 in 0.05 to 0.15, 31 in 0.15 to 0.30, 15 in 0.30 to 0.50 and none 0.50 and more (`data/kostra_p2v2_coverage_run.txt`), so measure v2 here mainly measures the fixed penalty for uncut words. Floor 3 by measure v2 is stopped at the forward gate (`scripts/archive/kostra_gate.py`), which lets no device through, see I135. For comparison, after floor 1 with the reach \"next item\" or a reading through circle 4 (only devices with state): of 575 finished of 1,090 shards 124,991 configurations stand, of them 8,487 \"near\"; floor 3 over them would cost an estimated 35,804 core-hours per set of silent letters (2,431 only over \"near\"), hence floor 2 first, over them too."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Floor 2 of the skeleton with reach nearest leaves nothing standing (I134)"
 fakta = []
 soubory = ["estimate_cost.py", "estimate_cost_run.txt", "ready_shards.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Patro 2 kostry s dosahem nearest nenechá stát nic (I134)
+Floor 2 of the skeleton with reach nearest leaves nothing standing (I134)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [estimate_cost.py](estimate_cost.py), [estimate_cost_run.txt](estimate_cost_run.txt), [ready_shards.txt](ready_shards.txt).
+Files: [estimate_cost.py](estimate_cost.py), [estimate_cost_run.txt](estimate_cost_run.txt), [ready_shards.txt](ready_shards.txt).
