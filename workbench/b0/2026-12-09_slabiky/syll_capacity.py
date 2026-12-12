@@ -48,6 +48,7 @@ def main() -> None:
     orders = show_languages()
     show_manuscript(orders)
     show_word_bits()
+    show_neighbours()
 
 
 def show_languages() -> dict[str, float]:
@@ -143,6 +144,29 @@ def show_word_bits() -> None:
             f"{plug_in(texts['nofirst']):.2f} | {plug_in(texts[syll_text.CLEAN]):.2f} ({size} words) | "
             f"{np.mean(random_cut):.2f}, {min(random_cut):.2f}, {max(random_cut):.2f} | {syllables[0]:.2f} | {syllables[1]:.2f}"
         )
+
+
+def show_neighbours() -> None:
+    """
+    The same word next to itself: under a catalogue the same word is the same syllable, so a text written by one
+    cannot have more such neighbours than the language has neighbouring syllables that are the same.
+    """
+    print("\nTHE SAME NEIGHBOUR (share of the pairs of neighbours that are the same; the manuscript inside lines)")
+    for language in LANGUAGES:
+        for across in (True, False):
+            same = pairs = 0
+            for block in syllable_key.language_syllables(language, across, held_out=folded17.held_out_text(language)):
+                same += sum(a == b for a, b in zip(block, block[1:]))
+                pairs += len(block) - 1
+                if pairs >= 1_000_000:
+                    break
+            print(f"{language} syllables {'across' if across else 'words'}: {same / pairs:.4f} of {pairs}")
+    for name in syll_text.STRETCHES:
+        for clean in ("", syll_text.CLEAN):
+            text = syll_text.manuscript(name, clean)
+            inside = np.flatnonzero(text.line[1:] == text.line[:-1])
+            same = sum(text.units[at] == text.units[at + 1] for at in inside)
+            print(f"{name} | {clean or 'raw'}: {same / len(inside):.4f} of {len(inside)}")
 
 
 def plug_in(items: list) -> float:

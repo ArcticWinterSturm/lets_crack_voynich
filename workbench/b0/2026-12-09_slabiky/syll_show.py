@@ -28,6 +28,7 @@ import syll_common as syll
 from box.control import streams
 
 UNREAD = "·"
+MOST = 0
 
 
 def main() -> None:
@@ -43,13 +44,22 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=syll_run.SEEDS[0])
     parser.add_argument("--null", default="seam")
     parser.add_argument("--elsewhere", default="", help="read the lines of this stretch by the key of --stretch")
-    parser.add_argument("--lines", nargs="+", required=True, help="loci, or prefixes of loci (a page)")
+    parser.add_argument("--lines", nargs="*", default=[], help="loci, or prefixes of loci (a page)")
+    parser.add_argument("--held", type=int, default=0, help="this many held-out pages: the first, ..., the last")
+    parser.add_argument(
+        "--most", type=int, default=0, help="of every page asked for, whole lines up to about this many words"
+    )
     args = parser.parse_args()
     clean = "" if args.raw else syll_text.CLEAN
     view = syll.View(args.form, args.language, not args.words, args.model, args.share, args.top, clean)
     shape = syll_text.manuscript(args.stretch, clean)
     other = syll_text.manuscript(args.elsewhere, clean) if args.elsewhere else None
     plant = syll.planted(shape, view, args.seed)
+    if args.held and other is None:
+        held = [shape.pages[number] for number in np.unique(shape.page[~syll_text.learning(shape)])]
+        args.lines += [held[at] for at in np.linspace(0, len(held) - 1, args.held).round().astype(int)]
+    global MOST
+    MOST = args.most
     cells = {
         "manuscript": (syll_run.Cell(args.stretch, view, "manuscript", args.seed), shape, None),
         "plant": (syll_run.Cell(args.stretch, view, "plant", args.seed), plant.text, plant.truth),
@@ -84,9 +94,13 @@ def show(title: str, text, ids: np.ndarray, truth, view: syll.View, wanted: list
     """The lines of a text whose locus is one of `wanted` or begins with one followed by a dot."""
     names = [*syll.models(view)[0].syllables, UNREAD]
     print(f"\n== {title}")
+    shown = dict.fromkeys(wanted, 0)
     for locus in dict.fromkeys(text.loci):
-        if not any(locus == want or locus.startswith(want + ".") for want in wanted):
+        want = next((want for want in wanted if locus == want or locus.startswith(want + ".")), None)
+        if want is None or (MOST and shown[want] >= MOST):
             continue
+
+        shown[want] += sum(found == locus for found in text.loci)
 
         at = [k for k, found in enumerate(text.loci) if found == locus]
         syllables = [names[ids[k]] for k in at]

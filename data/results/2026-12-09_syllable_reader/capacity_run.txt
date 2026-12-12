@@ -26,3 +26,19 @@ hand 2 | 8.40 (4481 words) | 7.70 (523 cuts) | 8.22 | 7.51 (4367 words) | 8.45, 
 hand 3 | 9.47 (5589 words) | 9.00 (433 cuts) | 9.02 | 8.56 (4179 words) | 9.44, 9.42, 9.45 | 7.06 | 6.49
 hand 2 all | 9.13 (10843 words) | 8.49 (1004 cuts) | 8.88 | 8.24 (10162 words) | 9.10, 9.10, 9.12 | 7.17 | 6.54
 hand 3 all | 9.88 (11760 words) | 9.31 (960 cuts) | 9.45 | 8.89 (9343 words) | 9.80, 9.79, 9.81 | 7.15 | 6.54
+
+THE SAME NEIGHBOUR (share of the pairs of neighbours that are the same; the manuscript inside lines)
+latin syllables across: 0.0048 of 1293553
+latin syllables words: 0.0038 of 1293910
+italian syllables across: 0.0062 of 1087851
+italian syllables words: 0.0058 of 1099887
+hand 2 | raw: 0.0133 of 3980
+hand 2 | ljoint nofirst: 0.0183 of 3928
+hand 3 | raw: 0.0105 of 5028
+hand 3 | ljoint nofirst: 0.0130 of 3775
+f57r+f88v>f66r | raw: 0.0067 of 447
+f57r+f88v>f66r | ljoint nofirst: 0.0075 of 398
+hand 2 all | raw: 0.0103 of 9615
+hand 2 all | ljoint nofirst: 0.0138 of 9103
+hand 3 all | raw: 0.0078 of 10574
+hand 3 all | ljoint nofirst: 0.0111 of 8451
