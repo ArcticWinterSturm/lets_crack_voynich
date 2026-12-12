@@ -14,7 +14,7 @@ def a_result(**changes) -> result.Result:
         numbers=(result.Number("bits", 0.19, "bitu", "nad nulou"),),
         null="slova přeházená v řádku",
         check=result.Check(None, "žádná"),
-        verdict="popis",
+        verdict="description",
         facts=("I145",),
     )
     values.update(changes)
@@ -49,8 +49,8 @@ def test_number_by_name():
 
 
 def test_control_words_become_the_words_of_the_documents():
-    assert result.from_control("holds") == "platí"
-    assert result.from_control("control failed") == "kontrola neprošla"
+    assert result.from_control("holds") == "holds"
+    assert result.from_control("control failed") == "check failed"
 
 
 @pytest.mark.parametrize(
@@ -94,3 +94,15 @@ def test_numpy_numbers_become_plain_ones():
     assert type(result.Number("x", np.float64(0.5)).value) is float
     assert type(result.Number("n", np.int64(3)).value) is int
 
+
+
+def test_czech_verdicts_of_old_runs_read_back_as_english():
+    found = a_result(verdict="check failed")
+    data = found.as_dict()
+    data["verdict"] = "kontrola neprošla"
+    data["analysis_verdict"] = "platí"
+    data["check"] = dict(data["check"], standing="s rezervou")
+
+    again = result.Result.from_dict(data)
+
+    assert (again.verdict, again.analysis_verdict, again.check.standing) == ("check failed", "holds", "with margin")

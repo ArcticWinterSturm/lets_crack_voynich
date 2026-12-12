@@ -156,7 +156,7 @@ def run(setting: sources.Sources) -> result.Result:
         for hypothesis in HYPOTHESES
     }
     said = "; ".join(
-        f"{hypothesis} {text}: {found['verdict']}{'' if found['control passed'] else ' (kontrola neprošla)'}"
+        f"{hypothesis} {text}: {found['verdict']}{'' if found['control passed'] else ' (check failed)'}"
         for (text, hypothesis), found in words.items()
     )
     ligature = words[FOUR_PAGES, "ligature"]
@@ -171,7 +171,7 @@ def run(setting: sources.Sources) -> result.Result:
             ligature["control passed"],
             "zasazení písaři (ligatura, otvírák, kanon) na skutečném kole; ligatura vidí jen svého písaře",
         ),
-        verdict=result.from_control(ligature["verdict"]) if ligature["control passed"] else "kontrola neprošla",
+        verdict=result.from_control(ligature["verdict"]) if ligature["control passed"] else result.CHECK_FAILED,
         reads="abeceda kola (sh, ch jako znaky kola), lavice s vysokým znakem jako žeton; čtyři stránky katalogu obálky a kniha",
         banner=found["banner"],
     )

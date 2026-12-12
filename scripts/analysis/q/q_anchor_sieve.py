@@ -734,7 +734,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null=f"slova každého řádku zamíchaná ({NULL_DRAWS} losů)",
         check=result.Check(passed, "zasazené texty (lidský program s krokem +1 a +17 na slovo, stroj vlny 2) musí na L1 udržet pravé B na ≥ 95 % q-řádků a pravá třída umřít nejvýš na 5 %; +17 navíc z ≥ 3 proti nule" + (", prošla." if passed else ", neprošla."), bounds=bounds),
-        verdict="popis" if passed else "kontrola neprošla",
+        verdict=result.DESCRIPTION if passed else result.CHECK_FAILED,
         reads="všechna čtení slov v abecedě běhu, řádky textu po rukou a pět dlouhých stránek; kolo přes geo_readback a wheel_vm",
         banner=banner,
     )

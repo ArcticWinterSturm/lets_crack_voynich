@@ -25,6 +25,16 @@ from box.result.result import alphabet_aware
 from box.result.collector import differences
 from box.result.result import stamped
 from box.result.result import VERDICTS
+from box.result.result import HOLDS
+from box.result.result import NO
+from box.result.result import WEAK
+from box.result.result import PARTLY
+from box.result.result import UNDECIDED
+from box.result.result import DESCRIPTION
+from box.result.result import CHECK_FAILED
+from box.result.result import BORDERLINE
+from box.result.result import UNREPEATED
+from box.result.result import CRASHED
 from box.result.collector import folder_name
 from box.result.result import row_value
 from box.result.result import from_control
@@ -38,6 +48,16 @@ __all__ = [
     "REPEATS",
     "COSTS",
     "VERDICTS",
+    "HOLDS",
+    "NO",
+    "WEAK",
+    "PARTLY",
+    "UNDECIDED",
+    "DESCRIPTION",
+    "CHECK_FAILED",
+    "BORDERLINE",
+    "UNREPEATED",
+    "CRASHED",
     "alphabet_aware",
     "differences",
     "borderline",

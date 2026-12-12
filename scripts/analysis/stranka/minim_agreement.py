@@ -154,7 +154,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="žádná, popis (prahy 5 % a 10 % stanovené předem)",
         check=result.Check(None, "žádná, popis dvou přepisů slovo po slově."),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         facts=("I220",),
         reads="zapsané EVA hlavní podoby slova (abeceda se neuplatní), text odstavců f49v a f66r",
         banner=sources.banner(*(setting.page(p) for p in PAGES), *(sources.page(p, "zl") for p in PAGES)),

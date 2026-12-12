@@ -18,7 +18,7 @@ RUN = {
 }
 
 
-def a_result(name: str, value: float, passed: bool | None = None, verdict: str = "popis") -> result.Result:
+def a_result(name: str, value: float, passed: bool | None = None, verdict: str = "description") -> result.Result:
     return result.Result(
         name,
         name.replace("_", " "),
@@ -45,7 +45,7 @@ def test_write_reads_back_and_the_catalog_header_parses(tmp_path):
     folder = tmp_path / "2026-10-30_analysis_remotefox_canon"
     results = [
         a_result("seam_table_canon", 0.19),
-        a_result("qo_after_y_pages", 1.2, passed=False, verdict="kontrola neprošla"),
+        a_result("qo_after_y_pages", 1.2, passed=False, verdict="check failed"),
     ]
     collector.write(folder, RUN, results, None)
     run, back = result.load(folder / collector.TOML)
@@ -63,15 +63,15 @@ def test_markdown_says_each_analysis_once_and_flags_a_failed_control(tmp_path):
         RUN,
         [
             a_result("seam_table_canon", 0.19),
-            a_result("qo_after_y_pages", 1.2, passed=False, verdict="kontrola neprošla"),
+            a_result("qo_after_y_pages", 1.2, passed=False, verdict="check failed"),
         ],
         None,
     )
     text = (folder / collector.MARKDOWN).read_text(encoding="utf-8")
     lines = [line for line in text.splitlines() if line.startswith("- ")]
     assert len(lines) == 2
-    assert lines[1].startswith("- ⚠ ") and "čísla nejsou fakt" in lines[1]
-    assert "První běh" in text
+    assert lines[1].startswith("- ⚠ ") and "the numbers are not a fact" in lines[1]
+    assert "The first run" in text
 
 
 def test_markdown_puts_what_moved_on_top(tmp_path):
@@ -87,10 +87,10 @@ def test_markdown_puts_what_moved_on_top(tmp_path):
         previous,
     )
     text = (second / collector.MARKDOWN).read_text(encoding="utf-8")
-    moved = text.split("## Co se změnilo proti běhu 2026-10-29_analysis_zl_canon", 1)[1].split("## Výsledky", 1)[0]
+    moved = text.split("## What changed against the run 2026-10-29_analysis_zl_canon", 1)[1].split("## Results", 1)[0]
     assert "nad nulou 0,190 → 0,200 bitu" in moved
-    assert "bench neighbours:** nová v baterii" in moved
-    assert "Beze změny (1): q origin" in moved
+    assert "bench neighbours:** new in the battery" in moved
+    assert "Unchanged (1): q origin" in moved
 
 
 def test_previous_prefers_the_same_setting_then_any(tmp_path):
@@ -125,9 +125,9 @@ def test_previous_goes_by_the_time_of_the_run_not_by_the_name(tmp_path):
 
 
 def test_a_long_list_of_moved_numbers_is_cut(tmp_path):
-    many = lambda value: result.Result("q_origin", "q", "?", "", tuple(result.Number(f"n{k}", value) for k in range(7)), "", result.Check(None, ""), "popis")  # noqa: E731
+    many = lambda value: result.Result("q_origin", "q", "?", "", tuple(result.Number(f"n{k}", value) for k in range(7)), "", result.Check(None, ""), "description")  # noqa: E731
     lines = collector.changes([many(1.0)], [many(2.0)])
-    assert lines[0].count("→") == collector.SHOWN_MOVES and "a 3 dalších čísel" in lines[0]
+    assert lines[0].count("→") == collector.SHOWN_MOVES and "and 3 more numbers" in lines[0]
 
 
 def test_differences_ignore_the_time_and_see_any_other_bit(tmp_path):
@@ -144,7 +144,7 @@ def test_differences_ignore_the_time_and_see_any_other_bit(tmp_path):
 def borderline_result(repeats: list[float] | None, cost_light: bool = True) -> result.Result:
     def drawn(z: float) -> result.Result:
         bound = result.bound("K2 random", z, "< 2", label="nejhorší |z| náhodných lavic", z=True)
-        return dataclasses.replace(a_result("bench_neighbours", 0.4, bound.holds(), "platí" if bound.holds() else "kontrola neprošla"), check=result.Check(bound.holds(), "kontrola", bounds=(bound,)))
+        return dataclasses.replace(a_result("bench_neighbours", 0.4, bound.holds(), "holds" if bound.holds() else "check failed"), check=result.Check(bound.holds(), "kontrola", bounds=(bound,)))
 
     return result.borderline(drawn(1.24), [drawn(z) for z in repeats] if repeats is not None else None)
 
@@ -156,9 +156,9 @@ def test_a_borderline_result_reads_as_not_a_fact_and_round_trips(tmp_path):
     run, back = result.load(folder / collector.TOML)
     assert back == results
     data = tomllib.loads((folder / collector.TOML).read_text(encoding="utf-8"))
-    assert [r["check"]["standing"] for r in data["result"]] == ["hraniční", "hraniční (neopakováno)"]
+    assert [r["check"]["standing"] for r in data["result"]] == ["borderline", "borderline (not repeated)"]
     assert data["result"][0]["check"]["margin"] == results[0].check.margin()
     text = (folder / collector.MARKDOWN).read_text(encoding="utf-8")
-    assert "◐ **bench neighbours** (I145), hraniční, ne fakt:" in text
-    assert "prošla 3×: hraniční, ne fakt" in text and "losy se neopakovaly: hraniční, ne fakt" in text
-    assert "Hraničních 2" in text
+    assert "◐ **bench neighbours** (I145), borderline, not a fact:" in text
+    assert "passed 3×: borderline, not a fact" in text and "the draws were not repeated: borderline, not a fact" in text
+    assert "Borderline 2" in text

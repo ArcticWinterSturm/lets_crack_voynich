@@ -1,118 +1,118 @@
-# Výsledky
+# Results
 
-Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
+Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by `scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: `YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`.
 
-859 běhů, 45 obalů rodin; výsledek zapsaný u 549, „nezapsáno“ u 310.
+859 runs, 45 family envelopes; result written for 549, "not written" for 310.
 
 ## 2026-12-09
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [end_sets_next_start](2026-12-09_end_sets_next_start/README.md) | — | slabé: v podobě, jak byla hypotéza vyslovena (ukazatel na KONCI dopsané položky), ne; ostatní konce při natočení, které klade `y` pod `q`, drží stejně nebo hůř než na rozdaných kolech. S bodem na ZAČÁTKU položky (natočení 64 až 66) drží ostatní konce častěji než na rozdaných kolech v ruce 3 a po odstavcích i v ruce 2; rozdíl je malý (3 až 6 švů ze sta) a nesou ho hlavně `-n` / `-l` → `she-`. Je to jedna ze tří zkoušených podob bodu; čtečka se nestavěla | I445 | `workbench/b0/2026-12-09_lom/above_run.py, dodatek above_more.py (společné above_common.py, testy test_above_common.py; kolo box.wheel.two_discs a two_beats, nuly kol workbench/b0/2026-12-08_slozeni/beat_common.py, text a osa `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, zamíchání řádků workbench/b0/2026-12-09_sev/seam_common.py)` |
-| [prefix_as_transition](2026-12-09_prefix_as_transition/README.md) | — | zčásti (popis, bez verdiktu o čtení): na předponě `qo` + `o` leží polovina švu ruky 2 a třetina švu ruky 3, s `l`, `y` 0,64 a 0,50, a celá ta část je `q`; `o` šev nenese. Předpona ale není funkce konce předchozího slova: ten o ní ví 0,14 z 1,52 bitu, vlastní jádro 0,67. V ruce 1 na předponě neleží skoro nic | I441 | `workbench/b0/2026-12-09_sev/seam_run.py (společné seam_common.py, testy test_seam_common.py; texty a očištění z workbench/b0/2026-12-08_stav/state_common.py)` |
+| [end_sets_next_start](2026-12-09_end_sets_next_start/README.md) | — | slabé: in the form in which the hypothesis was stated (pointer at the END of the item just written), no; the other endings at the turn that puts `y` under `q` hold the same or worse than on dealt wheels. With the point at the START of the item (turns 64 to 66) the other endings hold more often than on dealt wheels in hand 3 and, per paragraph, in hand 2 too; the difference is small (3 to 6 seams per hundred) and is carried mainly by `-n` / `-l` → `she-`. It is one of three tested forms of the point; a reader was not built | I445 | `workbench/b0/2026-12-09_lom/above_run.py, addendum above_more.py (shared above_common.py, tests test_above_common.py; wheel box.wheel.two_discs and two_beats, wheel nulls workbench/b0/2026-12-08_slozeni/beat_common.py, text and axis `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, line shuffle workbench/b0/2026-12-09_sev/seam_common.py)` |
+| [prefix_as_transition](2026-12-09_prefix_as_transition/README.md) | — | zčásti (popis, bez verdiktu o čtení): na předponě `qo` + `o` leží polovina švu ruky 2 a třetina švu ruky 3, s `l`, `y` 0,64 a 0,50, a celá ta část je `q`; `o` šev nenese. Předpona ale není funkce konce předchozího slova: ten o ní ví 0,14 z 1,52 bitu, vlastní jádro 0,67. V ruce 1 na předponě neleží skoro nic | I441 | `workbench/b0/2026-12-09_sev/seam_run.py (common seam_common.py, tests test_seam_common.py; texts and cleaning from workbench/b0/2026-12-08_stav/state_common.py)` |
 
 ## 2026-12-08
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [f66r_stretch_all_readers](2026-12-08_f66r_stretch_all_readers/README.md) | — | ne: bránou prošlo na prvním dělení 49 buněk (prstenec C 3, R 6, R se sloučeným `-eody` 6, R bez kotvy `e` 14, běh A 2, I423 se zadaným nastavením 6, I421 2; k tomu 10 opakování čtečky R pod jiným jménem buňky) a na druhém 8 (C 1, R 4, A 3) a rukopis nečte pod žádnou. Nerozhodnuto: B, S a I430 celé, I423 s hledaným posunem a hledaným režimem (domov hypotézy úseku) a většina os A a I421: plant se z 218 slov nevrátí | I436, I437 | `workbench/b0/2026-12-08_usek66/stretch_gate.py (jednotky stretch_units.py, rodiny stretch_families.py, rodina navíc a výjimka stretch_more.py, díly pro pool stretch_pool.py, ukázka stretch_show.py, souhrn stretch_summary.py)` |
-| [qok_fixed_place](2026-12-08_qok_fixed_place/README.md) | — | ne jako postup: že má slovo na `qok-` aspoň jedno natočení, říká jen, že jeho konec je konec některé položky prstence 3 nebo 4 (kolo s rozdaným vnitřním diskem dá na slovo stejný počet, jiné kmeny stejný podíl); natočení sousedních slov se nedrží ani nechodí po malých krocích víc než v zamíchaném textu nebo na rozdaném kole; s tolerancí neurčí natočení jednoznačně žádné slovo. Nad nulami nestojí nic v obou rukou | I426, I427 | `workbench/b0/2026-12-08_qok/qok_measure.py (součty), qok_describe.py (tabulky), qok_show.py (řádky slovo po slovu), qok_mask.py (dodatek: maska nad položkou, cesta u nenapsatelného slova), společné qok_common.py; komponenta scripts/box/wheel/two_discs.py beze změny` |
-| [skip_step_two_discs](2026-12-08_skip_step_two_discs/README.md) | — | krok jako pravidlo ne: natočení, které píše `qokeody` a `qokeeody`, s vynechaným `o` píše `qokedy` a `qokeedy` (z téhož paprsku), jiná slova na `-edy` ne; sousední úseky `-eody` a `-edy` společné natočení nesdílejí lépe než kolo s rozdanými položkami a než posunuté hranice; ze stavu kola se `o` předpovědět nedá, obě podoby píše tentýž paprsek. Na rukou 2 a 3 píše nakreslené kolo s krokem víc slov na `-edy` než rozdaná kola, ale celý rozdíl jsou `qokedy` a `qokeedy`, tedy jeden řez `qok|ar` nad `oteeody` (I290) spočítaný stokrát | I425 | `workbench/b0/2026-12-08_vynech/skip_measure.py (součty), skip_describe.py (tabulky), skip_show.py (ukázky), two_pointers.py (dva ukazatele, lavice), skip_extra.py (kmeny, dvojznačnost, součty s nejvyšším losem), společné skip_common.py; komponenta scripts/box/wheel/two_discs.py` |
-| [state_across_seam](2026-12-08_state_across_seam/README.md) | — | ne (10 pohledů syrového textu a 18 pohledů dodatku na očištěném textu, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. Žádný plant se stavem nemá šev o síle knihy (nejvýš tři čtvrtiny, na očištěném textu v jedné ruce 0,83) a vazbu lavice na konec `-n -r -s` na syrovém textu nejvýš ze třetiny. Nerozhodnuto: S1 s posunem úpravy, S2P, S2M (plant nepřečten), celý úsek s f66r; S3 a S4 na rukopis nešly | I438, I439, I440 | `workbench/b0/2026-12-08_stav/state_run.py (společné state_common.py; díly pro pool state_pool.py, ukázka state_show.py, testy test_state_common.py)` |
-| [two_beats_two_pointers](2026-12-08_two_beats_two_pointers/README.md) | — | ne: dva takty v téhle podobě nepíšou víc než kolo s rozdaným vnitřním diskem a lavice jako přenastavení natočení nepřidá nic, na nakresleném kole ani na jediném z 160 losů; čtečka se nestavěla. Tři slova zisku z kroku na lavici v čtenářčině sondě dá stejné hledání i rozdaným kolům a lavicím položeným náhodně | I435, I266 | `workbench/b0/2026-12-08_slozeni/beat_measure.py (počty), beat_describe.py (tabulky), beat_show.py (ukázky, čísla čtenářky, krok, dvojice `-y` `q-`, čtení zpět), společné beat_common.py; komponenta scripts/box/wheel/two_beats.py` |
-| [two_letters_per_word](2026-12-08_two_letters_per_word/README.md) | — | ne (A: 23 pohledů, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. 47 pohledů nerozhodnuto (plant nepřečten), mezi nimi celá osa B, kratší úseky a úseky s f66r. Slepá skvrna na plantech existuje a čtečka ji zavírá; rukopis v ní není | I430, I431 | `workbench/b0/2026-12-08_dvojice/pair_run.py (společné pair_common.py; díly pro pool pair_pool.py, ukázka pair_show.py, dvojice bez slova pair_describe.py, kontrola hledání pair_search_check.py); komponenta scripts/box/battery/many_to_one_groups.py` |
-| [undecided_views_staged_search](2026-12-08_undecided_views_staged_search/README.md) | — | ne: ze 125 nerozhodnutých pohledů I422 / I423 / I428 je po výměně hledání rozhodnutelných 36 (všechny I428: A 3, B 14, C 6, Q 2, R 9, S 2; 12, 6 a 3 strany ruky 2 a ruky 3) a žádný nečte; úsek s f66r je poprvé rozhodnutý (čtečka I422 s kotvou z kola, učit f57r + f88v, číst f66r: 3 buňky) a nečte. 89 pohledů zůstává nerozhodnuto: 61 klíč nevrací (volná kotva I422 a B `k2s8` hledáním, ostatní mezí textu nebo neurčeno), 11 klíč vrací a plant neprojde nulami (z toho 6 na 87 písmenech f57r), 17 jsou pohledy I423, které se nehnuly. I419, I421 a I423 jsou podle vzorku mez, ne hledání | I432, I433, I434 | `workbench/b0/2026-12-08_hledani/staged_gate.py (výměna hledání staged_common.py, adaptéry čteček staged_readers.py, inventura inventory.py, vzorek staged_sample.py, úsek s f66r staged_special.py a staged_stretch.py, registrace po částech staged_scope.py, díly pro pool staged_pool.py)` |
-| [units_per_word_and_step](2026-12-08_units_per_word_and_step/README.md) | — | ne (100 registrovaných pohledů, latina, dvě semínka): žádný pohled nečte, žádná z 374 buněk nestojí nad všemi losy všech svých nul. 232 pohledů nerozhodnuto nebo mimo rozsah (plant nepřečten, plant nedrží tvar, krok s posunem úpravy nepuštěn kvůli stropu). Vedle: slovy úseku „jednotka = písmeno“ jazyk napsat nejde; přebytek „stejná kotva ob jedno“ je střídání tříd slov a po rozříznutí `l`-slov zesílí | I442, I443, I444 | `workbench/b0/2026-12-08_jednotky/unit_run.py (společné unit_common.py; díly pro pool unit_pool.py, ukázka unit_show.py)` |
+| [f66r_stretch_all_readers](2026-12-08_f66r_stretch_all_readers/README.md) | — | ne: the gate passed on the first split 49 cells (ring C 3, R 6, R with merged `-eody` 6, R without anchor `e` 14, run A 2, I423 with a given setting 6, I421 2; plus 10 repetitions of reader R under another cell name) and on the second 8 (C 1, R 4, A 3) and the manuscript does not read under any. Undecided: B, S and I430 entirely, I423 with a searched shift and searched regime (the home of the section hypothesis) and most axes of A and I421: the plant does not come back from 218 words | I436, I437 | `workbench/b0/2026-12-08_usek66/stretch_gate.py (units stretch_units.py, families stretch_families.py, an extra family and an exception stretch_more.py, pieces for the pool stretch_pool.py, demo stretch_show.py, summary stretch_summary.py)` |
+| [qok_fixed_place](2026-12-08_qok_fixed_place/README.md) | — | ne as a procedure: that a word in `qok-` has at least one turn says only that its ending is the ending of some item of ring 3 or 4 (a wheel with a dealt inner disc gives the same number per word, other stems the same share); the turns of neighbouring words do not hold or walk in small steps more than in a shuffled text or on a dealt wheel; with tolerance no word determines the turn uniquely. Nothing stands above the nulls in both hands | I426, I427 | `workbench/b0/2026-12-08_qok/qok_measure.py (sums), qok_describe.py (tables), qok_show.py (lines word by word), qok_mask.py (addendum: mask over an item, path at an unwritable word), shared qok_common.py; component scripts/box/wheel/two_discs.py unchanged` |
+| [skip_step_two_discs](2026-12-08_skip_step_two_discs/README.md) | — | the step as a rule ne: the turn that writes `qokeody` and `qokeeody` writes with `o` skipped `qokedy` and `qokeedy` (from the same ray), other words in `-edy` not; neighbouring sections `-eody` and `-edy` do not share a common turn better than a wheel with dealt items and than shifted boundaries; `o` cannot be predicted from the state of the wheel, both forms are written by the same ray. On hands 2 and 3 the drawn wheel with the step writes more words in `-edy` than the dealt wheels, but the whole difference is `qokedy` and `qokeedy`, that is one cut `qok|ar` above `oteeody` (I290) counted a hundred times | I425 | `workbench/b0/2026-12-08_vynech/skip_measure.py (sums), skip_describe.py (tables), skip_show.py (demos), two_pointers.py (two pointers, bench), skip_extra.py (stems, ambiguity, sums with the highest draw), shared skip_common.py; component scripts/box/wheel/two_discs.py` |
+| [state_across_seam](2026-12-08_state_across_seam/README.md) | — | ne (10 pohledů syrového textu a 18 pohledů dodatku na očištěném textu, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. Žádný plant se stavem nemá šev o síle knihy (nejvýš tři čtvrtiny, na očištěném textu v jedné ruce 0,83) a vazbu lavice na konec `-n -r -s` na syrovém textu nejvýš ze třetiny. Nerozhodnuto: S1 s posunem úpravy, S2P, S2M (plant nepřečten), celý úsek s f66r; S3 a S4 na rukopis nešly | I438, I439, I440 | `workbench/b0/2026-12-08_stav/state_run.py (shared state_common.py; pieces for the pool state_pool.py, demo state_show.py, tests test_state_common.py)` |
+| [two_beats_two_pointers](2026-12-08_two_beats_two_pointers/README.md) | — | ne: two beats in this form do not write more than a wheel with a dealt inner disc and the bench as a resetting of the turn adds nothing, on the drawn wheel or on a single one of 160 draws; the reader was not built. The three words of gain from the step at a bench in the reader's probe are given by the same search also to dealt wheels and to benches laid randomly | I435, I266 | `workbench/b0/2026-12-08_slozeni/beat_measure.py (counts), beat_describe.py (tables), beat_show.py (demos, the reader's numbers, step, pairs `-y` `q-`, reading back), shared beat_common.py; component scripts/box/wheel/two_beats.py` |
+| [two_letters_per_word](2026-12-08_two_letters_per_word/README.md) | — | ne (A: 23 pohledů, 12 stran ruky 2 a ruky 3, latina, dvě semínka): žádný pohled nečte. 47 pohledů nerozhodnuto (plant nepřečten), mezi nimi celá osa B, kratší úseky a úseky s f66r. Slepá skvrna na plantech existuje a čtečka ji zavírá; rukopis v ní není | I430, I431 | `workbench/b0/2026-12-08_dvojice/pair_run.py (shared pair_common.py; pieces for the pool pair_pool.py, demo pair_show.py, pairs without a word pair_describe.py, check of the search pair_search_check.py); component scripts/box/battery/many_to_one_groups.py` |
+| [undecided_views_staged_search](2026-12-08_undecided_views_staged_search/README.md) | — | ne: ze 125 nerozhodnutých pohledů I422 / I423 / I428 je po výměně hledání rozhodnutelných 36 (všechny I428: A 3, B 14, C 6, Q 2, R 9, S 2; 12, 6 a 3 strany ruky 2 a ruky 3) a žádný nečte; úsek s f66r je poprvé rozhodnutý (čtečka I422 s kotvou z kola, učit f57r + f88v, číst f66r: 3 buňky) a nečte. 89 pohledů zůstává nerozhodnuto: 61 klíč nevrací (volná kotva I422 a B `k2s8` hledáním, ostatní mezí textu nebo neurčeno), 11 klíč vrací a plant neprojde nulami (z toho 6 na 87 písmenech f57r), 17 jsou pohledy I423, které se nehnuly. I419, I421 a I423 jsou podle vzorku mez, ne hledání | I432, I433, I434 | `workbench/b0/2026-12-08_hledani/staged_gate.py (replacement of the search staged_common.py, reader adapters staged_readers.py, inventory inventory.py, sample staged_sample.py, section with f66r staged_special.py and staged_stretch.py, registration by parts staged_scope.py, parts for the pool staged_pool.py)` |
+| [units_per_word_and_step](2026-12-08_units_per_word_and_step/README.md) | — | ne (100 registrovaných pohledů, latina, dvě semínka): žádný pohled nečte, žádná z 374 buněk nestojí nad všemi losy všech svých nul. 232 pohledů nerozhodnuto nebo mimo rozsah (plant nepřečten, plant nedrží tvar, krok s posunem úpravy nepuštěn kvůli stropu). Vedle: slovy úseku „jednotka = písmeno“ jazyk napsat nejde; přebytek „stejná kotva ob jedno“ je střídání tříd slov a po rozříznutí `l`-slov zesílí | I442, I443, I444 | `workbench/b0/2026-12-08_jednotky/unit_run.py (common unit_common.py; parts for the pool unit_pool.py, demonstration unit_show.py)` |
 
 ## 2026-12-07
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [anchor_over_words](2026-12-07_anchor_over_words/README.md) | — | ne (první běh: B 19 pohledů, C 6 pohledů; dodatek z 8. 12.: A běh na kotvě 64 pohledů, dvojice ob slovo 18, B s hledanou fází 6, C se čtvrtí z úpravy 1, C s opraveným plantem 5; 12, 6 a 3 strany ruky 2 a ruky 3, latina): žádný ze 119 pohledů, které brána poznala, nečte. Nerozhodnuto 41 + 50 pohledů (plant nepřečten), mezi nimi celé f57r + f66r; u čtyř pohledů C z prvního běhu (tři na 12 stranách, jeden na 6) opravený plant bránou neprojde, jejich „ne“ stojí jen na bráně s prvním plantem. Popis vedle čteček: stejná kotva ob jedno slovo je v obou rukou nad zamíchaným řádkem, zčásti (I429) | I428, I429 | `workbench/b0/2026-12-07_spoj/spoj_run.py (společné spoj_common.py a spoj_text.py; běhy run_lengths.py, mez entropie ring_entropy.py, ukázka spoj_show.py, díly pro pool spoj_pool.py); komponenty scripts/box/battery/stem_runs.py a scripts/box/wheel/rays.py` |
-| [anchor_shift_reader](2026-12-07_anchor_shift_reader/README.md) | — | ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí | I422 | `workbench/b0/2026-12-07_kotva/anchor_run.py (společné anchor_common.py; ukázka anchor_show.py, strop anchor_ceiling.py, díly pro pool anchor_pool.py); komponenta scripts/box/battery/additive_key.py` |
-| [grouped_edit_reader](2026-12-07_grouped_edit_reader/README.md) | — | ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno) | I421 | `workbench/b0/2026-12-07_skupiny/grouped_run.py (ukázka grouped_show.py, popis grouped_repeats.py); komponenta scripts/box/battery/edit_digits.py; dále box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17` |
-| [section_setting_reader](2026-12-07_section_setting_reader/README.md) | — | ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant čtečka nenašla, nebo ho nepřečetla brána: u režimu M = 2 po stránkách a na 6 stranách byl plant nalezen a brána neprošla), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v | I423 | `workbench/b0/2026-12-07_usek/section_run.py (společné section_common.py; ukázka section_show.py, díly pro pool section_pool.py); komponenty scripts/box/battery/section_key.py a scripts/box/control/section_nulls.py` |
-| [two_disc_section_reader](2026-12-07_two_disc_section_reader/README.md) | — | jako celý postup ne: šifrovač napíše při jednom natočení na úsek 12 % slov (s hnízdem 19 %), kolo s rozdanými položkami 11 % (17 %), posunuté hranice úseků totéž; čtení rukopisu nerozhodnuto a nepuštěno, protože na podílu slov, který šifrovač v rukopisu umí (5 až 16 %), čtečka zasazenou latinu spolehlivě nenajde: z 20 řídkých plantů prošly dva a ani jeden se nezopakoval s druhým semínkem | I424 | `workbench/b0/2026-12-07_disky/disc_describe.py (popis), disc_show.py (ukázka, zlomy), disc_reader.py (čtečka, plant, nuly), disc_pool.py (díly pro pool), společné disc_common.py; komponenta scripts/box/wheel/two_discs.py` |
+| [anchor_over_words](2026-12-07_anchor_over_words/README.md) | — | ne (první běh: B 19 pohledů, C 6 pohledů; dodatek z 8. 12.: A běh na kotvě 64 pohledů, dvojice ob slovo 18, B s hledanou fází 6, C se čtvrtí z úpravy 1, C s opraveným plantem 5; 12, 6 a 3 strany ruky 2 a ruky 3, latina): žádný ze 119 pohledů, které brána poznala, nečte. Nerozhodnuto 41 + 50 pohledů (plant nepřečten), mezi nimi celé f57r + f66r; u čtyř pohledů C z prvního běhu (tři na 12 stranách, jeden na 6) opravený plant bránou neprojde, jejich „ne“ stojí jen na bráně s prvním plantem. Popis vedle čteček: stejná kotva ob jedno slovo je v obou rukou nad zamíchaným řádkem, zčásti (I429) | I428, I429 | `workbench/b0/2026-12-07_spoj/spoj_run.py (shared spoj_common.py and spoj_text.py; runs run_lengths.py, entropy bound ring_entropy.py, demo spoj_show.py, pieces for the pool spoj_pool.py); components scripts/box/battery/stem_runs.py and scripts/box/wheel/rays.py` |
+| [anchor_shift_reader](2026-12-07_anchor_shift_reader/README.md) | — | ne (12, 6 a 3 strany ruky 2 a ruky 3; kotva z kola ve třech pravidlech i volná kotva na ose `sum near`; latina, na užším výběru italština, okcitánština, středohornoněmčina): žádný z 31 pohledů, které brána poznala, nečte. f57r + f66r nerozhodnuto (brána tam neprošla), vedlejší pravidlo tam nestojí | I422 | `workbench/b0/2026-12-07_kotva/anchor_run.py (shared anchor_common.py; demo anchor_show.py, ceiling anchor_ceiling.py, pieces for the pool anchor_pool.py); component scripts/box/battery/additive_key.py` |
+| [grouped_edit_reader](2026-12-07_grouped_edit_reader/README.md) | — | ne (27 pohledů v latině, každé slovo nese číslici; a 25 pohledů dodatku: italština, okcitánština, středohornoněmčina a osa s přeskakovanými slovy): žádný pohled nečte, obě ruce leží v nulách; `k4ending` a 29 pohledů dodatku nerozhodnuto (brána tam plant nepoznala, neměřeno) | I421 | `workbench/b0/2026-12-07_skupiny/grouped_run.py (demo grouped_show.py, description grouped_repeats.py); component scripts/box/battery/edit_digits.py; further box.battery.many_to_one, box.control.dealt_values, box.control.line_nulls, box.plaintext.folded17` |
+| [section_setting_reader](2026-12-07_section_setting_reader/README.md) | — | ne (ruka 2 od f75r a ruka 3 od f103r, 12, 6 a 3 strany; posun po odstavcích a po stránkách, režim M = 2 a 3 po odstavcích a M = 2 po řádcích, režim daný vloženým `o` na ruce 3, posun a režim čtený z prvního slova odstavce; f57r + f66r + f88v jen posun daný okrajovým / prvním slovem): žádný z 20 pohledů, které brána poznala, nečte. 18 pohledů nerozhodnuto (plant čtečka nenašla, nebo ho nepřečetla brána: u režimu M = 2 po stránkách a na 6 stranách byl plant nalezen a brána neprošla), mezi nimi posun po řádcích a všechno ostatní na f57r + f66r + f88v | I423 | `workbench/b0/2026-12-07_usek/section_run.py (shared section_common.py; demo section_show.py, pieces for the pool section_pool.py); components scripts/box/battery/section_key.py and scripts/box/control/section_nulls.py` |
+| [two_disc_section_reader](2026-12-07_two_disc_section_reader/README.md) | — | as a whole procedure ne: the encipherer writes with one turn per section 12% of the words (with the nest 19%), a wheel with dealt items 11% (17%), shifted section boundaries the same; reading of the manuscript undecided and not run, because at the share of words that the encipherer can do in the manuscript (5 to 16%) the reader does not reliably find planted Latin: of 20 sparse plants two passed and not one repeated with a second seed | I424 | `workbench/b0/2026-12-07_disky/disc_describe.py (description), disc_show.py (demo, breaks), disc_reader.py (reader, plant, nulls), disc_pool.py (pieces for the pool), shared disc_common.py; component scripts/box/wheel/two_discs.py` |
 
 ## 2026-12-05
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [homofon_reader](2026-12-05_homofon_reader/README.md) | — | ne (na 12 stranách ruky 2 a ruky 3, osa „vynechat“, latina; italština, okcitánština a středohornoněmčina na K64): žádný z 11 registrovaných pohledů nečte, obě ruce leží v nulách; f57r + f66r a délky 1 000 až 1 500 slov nerozhodnuto (brána tam neprošla, neměřeno) | I419 | `workbench/b0/2026-12-05_homofon/homofon_run.py (společné homofon_common.py; ukázka homofon_show.py); komponenty scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py` |
-| [selection_sieve](2026-12-05_selection_sieve/README.md) | — | ne pro filtr „šibenice“ (K48, 12 stran, obě ruce); nerozhodnuto pro `qo-`, lavici, `-dy` a „za `daiin` …“ (brána neprošla, na rukopisu neměřeno) | I420 | `workbench/b0/2026-12-05_homofon/sieve_run.py (společné sieve_common.py, čtečka homofon_common.py; ukázka sieve_show.py); nula `subset_like` v scripts/box/control/line_nulls.py` |
+| [homofon_reader](2026-12-05_homofon_reader/README.md) | — | ne (na 12 stranách ruky 2 a ruky 3, osa „vynechat“, latina; italština, okcitánština a středohornoněmčina na K64): žádný z 11 registrovaných pohledů nečte, obě ruce leží v nulách; f57r + f66r a délky 1 000 až 1 500 slov nerozhodnuto (brána tam neprošla, neměřeno) | I419 | `workbench/b0/2026-12-05_homofon/homofon_run.py (common homofon_common.py; example homofon_show.py); components scripts/box/battery/many_to_one.py, scripts/box/control/line_nulls.py, scripts/box/plaintext/folded17.py` |
+| [selection_sieve](2026-12-05_selection_sieve/README.md) | — | ne pro filtr „šibenice“ (K48, 12 stran, obě ruce); nerozhodnuto pro `qo-`, lavici, `-dy` a „za `daiin` …“ (brána neprošla, na rukopisu neměřeno) | I420 | `workbench/b0/2026-12-05_homofon/sieve_run.py (shared sieve_common.py, reader homofon_common.py; demo sieve_show.py); null `subset_like` in scripts/box/control/line_nulls.py` |
 
 ## 2026-12-04
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [carrier_stem_walk](2026-12-04_carrier_stem_walk/README.md) | — | Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic). | I411 | `workbench/b0/2026-12-04_kmen/stem_common.py (kmen, shoda, krok, nuly, chůze v řádku, zasazený text), stem_walk.py (registrace, kontrola, rukopis, brána, tabulky), stem_beside.py (vedlejší varianty bez verdiktu), stem_show.py (ukázka na slovech), test_stem_common.py, stem_slope.py (navazující zkouška A: spád po řádku), stem_divider.py (navazující zkouška B: `daiin` jako oddělovač), stem_language_a.py (navazující zkouška C: jazyk A), test_stem_slope.py; z workbench/b0/2026-11-25_poradi/order_common.py nuly (a), (b) a p` |
-| [e_o_d_by_paragraph](2026-12-04_e_o_d_by_paragraph/README.md) | — | Bez verdiktu (pohled). První odstavec f57r je jediný odstavec jazyka B s aspoň osmi znaky a nejvýš jednou výjimkou ve směru `o`; rozdané `o` takový odstavec nedá. Tabulka na kole lidský vzor pro odstavec neukáže: z 15 slov složí jedna dvojice položek tři. | I417 | `workbench/b0/2026-12-04_odstavec_o/paragraph_common.py (znak, odstavce, druhy odstavce, rozdání `o`, běhy `e` mimo znak), paragraph_show.py (části counts, paragraphs, pages, beyond), wheel_table.py (table, null, dealt), test_paragraph_common.py; do komponenty scripts/box/wheel/dealt_items.py přibylo `install_at_source` s testy v tests/box/wheel/test_dealt_items.py` |
-| [edit_sequence](2026-12-04_edit_sequence/README.md) | — | Nerozhodnuto podle registrace (kontrola neprošla): zpráva v číslicích bez stavu je v pořadí neviditelná, takže ji pořadí nevyloučí ani nepotvrdí. Co data říkají vedle: ruka 2 není „volba bez paměti“ (0,0273 bitu proti 0,0099 u nuly a, p 0,005; proti nule s 0,0184, p 0,005) a leží nad rozsahem zasazené zprávy (0,0024 až 0,0138); ruka 3 má 0,0083 proti 0,0034 (p 0,075) a nad nulami (b) a (s) nic; A nic. Je to 1 % bitů úpravy, ze 40 % opakování téhož symbolu, a přežije rozdání uvnitř řádku (p 0,030 a 0,915): úpravy se drží po řádcích, pořadí uvnitř řádku vidět není. | I413 | `workbench/b0/2026-12-04_retez/chain_common.py (řetězy, rozložení, základ, míra, nuly, zasazené texty), chain_sequence.py (registrace, části běhu, brána), chain_battery.py (baterie), chain_show.py (ukázka na slovech), test_chain_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py` |
-| [ending_held_by_stretch](2026-12-04_ending_held_by_stretch/README.md) | — | Podle registrace NEROZHODNUTO na hlavní variantě (B ruka 2, N4, `y` / `dy`): držení má p 0,014, tedy mezi prahem „drží“ (0,01) a „volba na slovo“ (0,05). Věcně: nastavení držené po řádku nebo odstavci a přepínané skokem to není. Pokles na hranici řádku ani odstavce není (p 0,62; zasazený skok dává 5 až 13 rozptylů nuly, rukopis 0,3) a shoda je o 1,6 bodu nad nulou, ne o 6 až 13 jako u zasazeného nastavení. Vedle, na obou rukou B dohromady: drift (držení p 0,001, pokles p 0,71, místní p 0,001). | I415 | `workbench/b0/2026-12-04_konec/ending_common.py (dvojice, tabulka, hodnoty, nuly, zasazené texty), ending_held.py (registrace, části běhu, tabulky, brána), ending_show.py (ukázka na slovech), ending_beside.py (post hoc řádky), test_ending_common.py; kmen a konec importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py, rozdávání z workbench/b0/2026-12-04_fraze/phrase_common.py, tabulka a `pooled` z workbench/b0/2026-11-24_meze/meze_line_unit.py` |
-| [f57r_two_knobs](2026-12-04_f57r_two_knobs/README.md) | — | Bez verdiktu (pohled). Ukázka podporuje obě čtení zároveň a tím je nerozliší: slova prvního odstavce jsou v A (28 ze 41 je na tisíc slov častějších v A než v B) a jejich dvojčata bez `o` jsou běžná slova B (12 z 15). Kombinace není jediná: stejnou má odstavec f88v.15 až .20 v jazyce A (ruka 1) a těsněji f105r.14 až .16 v B (ruka 3). | I418 | `workbench/b0/2026-12-04_knofliky/two_knobs.py (části show a table); znak a odstavce z workbench/b0/2026-12-04_odstavec_o/paragraph_common.py` |
-| [inserted_o_across_bodies](2026-12-04_inserted_o_across_bodies/README.md) | — | Podle registrace NEROZHODNUTO (NIC SE NEDRŽÍ) na hlavní variantě (B ruce 2 a 3): nastavení přes těla tam není a dávku těla míra také nevidí. Po pohledu, bez verdiktu: na f66r je to dávka jednoho těla (`k y`), přes těla nic; jediné místo v B, kde `o` nesou různá těla pohromadě, je první odstavec f57r, rubu listu s kolem. | I416 | `workbench/b0/2026-12-04_vlozene_o/inserted_common.py (znak, tělo, dvojice, hodnoty, nuly, zasazené texty), inserted_held.py (registrace, části běhu, brány), inserted_probe.py (sondy síly před registrací), inserted_show.py (ukázka na slovech), inserted_beside.py (popis po pohledu), test_inserted_common.py, test_inserted_held.py; z workbench/b0/2026-12-04_konec/ending_common.py tabulka, poklesy a nula posunutých hranic, z workbench/b0/2026-12-04_kmen/stem_common.py kmen, z workbench/b0/2026-12-04_fraze/phrase_common.py rozdávání, z workbench/b0/2026-11-24_meze/meze_line_unit.py `pooled`` |
-| [repeated_stem_runs](2026-12-04_repeated_stem_runs/README.md) | — | Podle registrovaného pravidla „H2: úpravy se opakují s kmeny“, těsně: B ruce 2 a 3, N4, dvojice kmenů, 119 116 dvojic míst, `positions` 0,2310 proti nule a 0,2091 (p 0,002) a nule s 0,2282 (p 0,008); znaménko drží v ruce 2 (+0,0025), v ruce 3 (+0,0036) i při N3 (+0,0005). Jako opakovaný text to ale číst nejde: nad nulou s je to 0,3 procentního bodu, každá složka sama leží na úrovni jedné nuly švu (předpona na nule s, běhy `e` a konec na nule n) a nula držící šev z obou stran (post hoc, x) bere všechno (dvojice p 0,675, trojice p 0,421), přičemž zasazené H2 nad ní stojí v 10 z 10 textů. Co se s kmeny vrací, je šev, ne slova. | I414 | `workbench/b0/2026-12-04_fraze/phrase_common.py (posloupnosti kmenů, dvojice míst, shoda, nuly, zasazené texty), phrase_runs.py (registrace, části běhu, tabulky, brána), phrase_show.py (ukázka na slovech), phrase_split.py (post hoc: šev z obou stran), test_phrase_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py a workbench/b0/2026-12-04_uprava/edit_common.py, složky z scripts/analysis/stranka/bifolio_page_memory.py` |
-| [stem_edit_capacity](2026-12-04_stem_edit_capacity/README.md) | — | Úprava není pravopis okolí: po okolí jí zbývá 96,6 % (ruka 2) a 96,5 % (ruka 3) bitů, po předchozím šifrovém textu 94,8 % a 94,2 %. Brána proti jazyku vyšla po rukou různě (ruka 2 „víc pravopis než jazyk“, z −3,45; ruka 3 „jako jazyk“, z −1,96), tedy podle registrace nerozhodnuto; latina i italština mají podíl přesně 1,000, takže brána měří jen to, že okolí v rukopise bere 3,5 %. Kontrola prošla. | I412 | `workbench/b0/2026-12-04_uprava/edit_common.py (slovo, podmínky, odhad, zasazené texty, řez jazyka), edit_capacity.py (registrace, části běhu, tabulky, brána, žvatlání), edit_show.py (ukázka na slovech), test_edit_common.py; kmen a úprava importem z workbench/b0/2026-12-04_kmen/stem_common.py` |
+| [carrier_stem_walk](2026-12-04_carrier_stem_walk/README.md) | — | Ne (kontrola prošla): kmeny po sobě jdoucích slov po sousedních položkách prstence nechodí, ani v jedné ze 72 variant. Na f66r test nemá sílu (5 dvojic). | I411 | `workbench/b0/2026-12-04_kmen/stem_common.py (stem, match, step, nulls, walk in a line, planted text), stem_walk.py (registration, check, manuscript, gate, tables), stem_beside.py (side variants without a verdict), stem_show.py (example on words), test_stem_common.py, stem_slope.py (follow-up test A: slope along the line), stem_divider.py (follow-up test B: `daiin` as a divider), stem_language_a.py (follow-up test C: language A), test_stem_slope.py; from workbench/b0/2026-11-25_poradi/order_common.py nulls (a), (b) and p` |
+| [e_o_d_by_paragraph](2026-12-04_e_o_d_by_paragraph/README.md) | — | Bez verdiktu (pohled). První odstavec f57r je jediný odstavec jazyka B s aspoň osmi znaky a nejvýš jednou výjimkou ve směru `o`; rozdané `o` takový odstavec nedá. Tabulka na kole lidský vzor pro odstavec neukáže: z 15 slov složí jedna dvojice položek tři. | I417 | `workbench/b0/2026-12-04_odstavec_o/paragraph_common.py (pattern, paragraphs, kinds of paragraphs, dealing `o`, runs of `e` outside the pattern), paragraph_show.py (parts counts, paragraphs, pages, beyond), wheel_table.py (table, null, dealt), test_paragraph_common.py; `install_at_source` was added to the component scripts/box/wheel/dealt_items.py with tests in tests/box/wheel/test_dealt_items.py` |
+| [edit_sequence](2026-12-04_edit_sequence/README.md) | — | Nerozhodnuto podle registrace (kontrola neprošla): zpráva v číslicích bez stavu je v pořadí neviditelná, takže ji pořadí nevyloučí ani nepotvrdí. Co data říkají vedle: ruka 2 není „volba bez paměti“ (0,0273 bitu proti 0,0099 u nuly a, p 0,005; proti nule s 0,0184, p 0,005) a leží nad rozsahem zasazené zprávy (0,0024 až 0,0138); ruka 3 má 0,0083 proti 0,0034 (p 0,075) a nad nulami (b) a (s) nic; A nic. Je to 1 % bitů úpravy, ze 40 % opakování téhož symbolu, a přežije rozdání uvnitř řádku (p 0,030 a 0,915): úpravy se drží po řádcích, pořadí uvnitř řádku vidět není. | I413 | `workbench/b0/2026-12-04_retez/chain_common.py (chains, layout, baseline, measure, nulls, planted texts), chain_sequence.py (registration, parts of the run, gate), chain_battery.py (battery), chain_show.py (example on words), test_chain_common.py; stem and edit by import from workbench/b0/2026-12-04_kmen/stem_common.py and workbench/b0/2026-12-04_uprava/edit_common.py` |
+| [ending_held_by_stretch](2026-12-04_ending_held_by_stretch/README.md) | — | Podle registrace NEROZHODNUTO na hlavní variantě (B ruka 2, N4, `y` / `dy`): držení má p 0,014, tedy mezi prahem „drží“ (0,01) a „volba na slovo“ (0,05). Věcně: nastavení držené po řádku nebo odstavci a přepínané skokem to není. Pokles na hranici řádku ani odstavce není (p 0,62; zasazený skok dává 5 až 13 rozptylů nuly, rukopis 0,3) a shoda je o 1,6 bodu nad nulou, ne o 6 až 13 jako u zasazeného nastavení. Vedle, na obou rukou B dohromady: drift (držení p 0,001, pokles p 0,71, místní p 0,001). | I415 | `workbench/b0/2026-12-04_konec/ending_common.py (pairs, table, values, nulls, planted texts), ending_held.py (registration, parts of the run, tables, gate), ending_show.py (example on words), ending_beside.py (post hoc lines), test_ending_common.py; stem and ending by import from workbench/b0/2026-12-04_kmen/stem_common.py and workbench/b0/2026-12-04_uprava/edit_common.py, dealing from workbench/b0/2026-12-04_fraze/phrase_common.py, table and `pooled` from workbench/b0/2026-11-24_meze/meze_line_unit.py` |
+| [f57r_two_knobs](2026-12-04_f57r_two_knobs/README.md) | — | Bez verdiktu (pohled). Ukázka podporuje obě čtení zároveň a tím je nerozliší: slova prvního odstavce jsou v A (28 ze 41 je na tisíc slov častějších v A než v B) a jejich dvojčata bez `o` jsou běžná slova B (12 z 15). Kombinace není jediná: stejnou má odstavec f88v.15 až .20 v jazyce A (ruka 1) a těsněji f105r.14 až .16 v B (ruka 3). | I418 | `workbench/b0/2026-12-04_knofliky/two_knobs.py (parts show and table); pattern and paragraphs from workbench/b0/2026-12-04_odstavec_o/paragraph_common.py` |
+| [inserted_o_across_bodies](2026-12-04_inserted_o_across_bodies/README.md) | — | Podle registrace NEROZHODNUTO (NIC SE NEDRŽÍ) na hlavní variantě (B ruce 2 a 3): nastavení přes těla tam není a dávku těla míra také nevidí. Po pohledu, bez verdiktu: na f66r je to dávka jednoho těla (`k y`), přes těla nic; jediné místo v B, kde `o` nesou různá těla pohromadě, je první odstavec f57r, rubu listu s kolem. | I416 | `workbench/b0/2026-12-04_vlozene_o/inserted_common.py (pattern, body, pairs, values, nulls, planted texts), inserted_held.py (registration, parts of the run, gates), inserted_probe.py (strength probes before registration), inserted_show.py (example on words), inserted_beside.py (description after looking), test_inserted_common.py, test_inserted_held.py; from workbench/b0/2026-12-04_konec/ending_common.py the table, drops and the null of shifted boundaries, from workbench/b0/2026-12-04_kmen/stem_common.py the stem, from workbench/b0/2026-12-04_fraze/phrase_common.py the dealing, from workbench/b0/2026-11-24_meze/meze_line_unit.py `pooled`` |
+| [repeated_stem_runs](2026-12-04_repeated_stem_runs/README.md) | — | Podle registrovaného pravidla „H2: úpravy se opakují s kmeny“, těsně: B ruce 2 a 3, N4, dvojice kmenů, 119 116 dvojic míst, `positions` 0,2310 proti nule a 0,2091 (p 0,002) a nule s 0,2282 (p 0,008); znaménko drží v ruce 2 (+0,0025), v ruce 3 (+0,0036) i při N3 (+0,0005). Jako opakovaný text to ale číst nejde: nad nulou s je to 0,3 procentního bodu, každá složka sama leží na úrovni jedné nuly švu (předpona na nule s, běhy `e` a konec na nule n) a nula držící šev z obou stran (post hoc, x) bere všechno (dvojice p 0,675, trojice p 0,421), přičemž zasazené H2 nad ní stojí v 10 z 10 textů. Co se s kmeny vrací, je šev, ne slova. | I414 | `workbench/b0/2026-12-04_fraze/phrase_common.py (sequences of stems, pairs of sites, agreement, nulls, planted texts), phrase_runs.py (registration, parts of the run, tables, gate), phrase_show.py (example on words), phrase_split.py (post hoc: seam from both sides), test_phrase_common.py; stem and edit by import from workbench/b0/2026-12-04_kmen/stem_common.py and workbench/b0/2026-12-04_uprava/edit_common.py, quires from scripts/analysis/stranka/bifolio_page_memory.py` |
+| [stem_edit_capacity](2026-12-04_stem_edit_capacity/README.md) | — | Úprava není pravopis okolí: po okolí jí zbývá 96,6 % (ruka 2) a 96,5 % (ruka 3) bitů, po předchozím šifrovém textu 94,8 % a 94,2 %. Brána proti jazyku vyšla po rukou různě (ruka 2 „víc pravopis než jazyk“, z −3,45; ruka 3 „jako jazyk“, z −1,96), tedy podle registrace nerozhodnuto; latina i italština mají podíl přesně 1,000, takže brána měří jen to, že okolí v rukopise bere 3,5 %. Kontrola prošla. | I412 | `workbench/b0/2026-12-04_uprava/edit_common.py (word, conditions, estimate, planted texts, cut of a language), edit_capacity.py (registration, parts of the run, tables, gate, babble), edit_show.py (example on words), test_edit_common.py; stem and edit by import from workbench/b0/2026-12-04_kmen/stem_common.py` |
 
 ## 2026-12-02
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408, I409, I410 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (dodatečně); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py` |
+| [bifolio_i_bench](2026-12-02_bifolio_i_bench/README.md) | — | ch_share: drží v M + T dohromady podle pravidla zapsaného předem, jiná složka B s aspoň 3 dvojlisty není; i_mean těsně ne; nesou to vnější a dnes sousedící dvojlisty, od polohy ve složce to nejde odlišit; jen přepis ZL | I408, I409, I410 | `workbench/b0/2026-12-02_dvojlist/bifolio_mirror.py; bifolio_common.py; bifolio_leave_out.py (added afterwards); bifolio_page_link.py; bifolio_k_share.py; bifolio_position.py` |
 
 ## 2026-11-30
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [wheel_second_reading](2026-11-30_wheel_second_reading/README.md) | — | Čísla druhého čtení sedí ve všech třech. 1: zarovnání není (formálně slabé, síla 0,77). 2: úzké tvrzení (na kole žádné `dy` hned za `e`) platí jako popis; obecné „kolo píše jako A“ ne. 3: okraj není vzorek textu ani popisků (platí); jestli je vzorkem nápisů prstence 1, nerozhodnuto. | I405, I406, I407 | `workbench/b0/2026-11-30_overeni/second_common.py (čtení v abecedě kola, dělení běhu `e`, profil, losy), gallows_over_row.py, wheel_endings.py, margin_as_ring1.py, test_second_common.py` |
+| [wheel_second_reading](2026-11-30_wheel_second_reading/README.md) | — | Čísla druhého čtení sedí ve všech třech. 1: zarovnání není (formálně slabé, síla 0,77). 2: úzké tvrzení (na kole žádné `dy` hned za `e`) platí jako popis; obecné „kolo píše jako A“ ne. 3: okraj není vzorek textu ani popisků (platí); jestli je vzorkem nápisů prstence 1, nerozhodnuto. | I405, I406, I407 | `workbench/b0/2026-11-30_overeni/second_common.py (reading in the wheel alphabet, splitting a run of `e`, profile, draws), gallows_over_row.py, wheel_endings.py, margin_as_ring1.py, test_second_common.py` |
 
 ## 2026-11-25
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [margin_examples](2026-11-25_margin_examples/README.md) | — | Nápis jako výstup kola při nastavení podle znaků bloku: ne (kontrola prošla, síla 1,00). Varianta „nápis = kotva na prstenci 1 + znak řady pod jejím řezem“: slabé, jen náznak (po prohlédnutí, bez zasazené kontroly). | I401 | `workbench/b0/2026-11-25_okraj/margin_common.py (stav kola ze znaků, opis, míra, hledání), margin_test.py (test s kontrolou a ukázka), margin_table.py (tabulka skladeb a tři pozorování okem), margin_name.py (varianta: jméno nastavení); staví na workbench/b0/2026-11-24_sloupec_volba/ring_choice_common.py` |
-| [ring1_word_order](2026-11-25_ring1_word_order/README.md) | — | Ne (kontrola prošla): začátky slov po prstenci 1 nechodí. „Ne“ sahá po chůzi u poloviny slov; chůzi u třetiny slov a slabší míra nevidí. | I404 | `workbench/b0/2026-11-25_poradi/order_common.py (míra, nuly, zasazený text), order_walk.py (registrace, kontrola, rukopis, osy, kroky, řádky), order_break.py (post hoc pohled na lom), test_order_common.py` |
-| [thread_beak_flow](2026-11-25_thread_beak_flow/README.md) | — | Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem): křehké při nezávislých posunech položek (při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42). Svázané překreslení (`redrawn_run.txt`): pootočení celého kruhu zarovnání značkou pohltí (0,00 až 0,04), ale s počtem na řadě se na tuhých kruzích při chvění položky o půl glyfu změní 0,38 až 0,61 slov (měřítko zapsané předem: padá nad 0,30) a s celou položkou 0,23 až 0,26 (křehké). Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu): sonda bez registrace a zasazeného textu, nesouzeno; překreslení se jich z konstrukce netýká, píšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo. | I402 | `workbench/b0/2026-11-25_flow/flow_common.py (kolo jako hodnota, čtení znak proti znaku, řez počtem, tabulky flow, pisatel, čtenář), flow_show.py (jednoznačnost, vzorky, rysy, překreslení), flow_f66r.py (f66r s kontrolou), flow_count.py (sonda flow C a D), flow_redrawn.py (svázané překreslení), test_flow_common.py` |
-| [three_piece_flow](2026-11-25_three_piece_flow/README.md) | — | Ne (kontrola prošla, síla 1,00): prostřední kus není znak řady častěji než na rozdaném kole. Flow E navíc nevypadá jako kniha a tolik slov f66r jako on napíše i rozdané kolo. | I403 | `workbench/b0/2026-11-25_flow/flow_three.py; staví na flow_count.py (pásy, okna) a flow_common.py (kolo jako hodnota, rozdání)` |
+| [margin_examples](2026-11-25_margin_examples/README.md) | — | Nápis jako výstup kola při nastavení podle znaků bloku: ne (kontrola prošla, síla 1,00). Varianta „nápis = kotva na prstenci 1 + znak řady pod jejím řezem“: slabé, jen náznak (po prohlédnutí, bez zasazené kontroly). | I401 | `workbench/b0/2026-11-25_okraj/margin_common.py (state of the wheel from signs, copy, measure, search), margin_test.py (test with a check and a sample), margin_table.py (table of compositions and three observations by eye), margin_name.py (variant: name of a setting); builds on workbench/b0/2026-11-24_sloupec_volba/ring_choice_common.py` |
+| [ring1_word_order](2026-11-25_ring1_word_order/README.md) | — | Ne (kontrola prošla): začátky slov po prstenci 1 nechodí. „Ne“ sahá po chůzi u poloviny slov; chůzi u třetiny slov a slabší míra nevidí. | I404 | `workbench/b0/2026-11-25_poradi/order_common.py (measure, nulls, planted text), order_walk.py (registration, check, manuscript, axes, steps, lines), order_break.py (post hoc view of the break), test_order_common.py` |
+| [thread_beak_flow](2026-11-25_thread_beak_flow/README.md) | — | Flow A, B1 a B2 (zarovnání kruhů na znak a čtení položky nad / pod znakem): křehké při nezávislých posunech položek (při chybě do půl místa řady se změní 0,63 až 0,96 slov, při desetině místa 0,18 až 0,42). Svázané překreslení (`redrawn_run.txt`): pootočení celého kruhu zarovnání značkou pohltí (0,00 až 0,04), ale s počtem na řadě se na tuhých kruzích při chvění položky o půl glyfu změní 0,38 až 0,61 slov (měřítko zapsané předem: padá nad 0,30) a s celou položkou 0,23 až 0,26 (křehké). Zkouška f66r proti rozdanému kolu: nerozhodnuto (kontrola neprošla). Flow C a D (počítání znaků po pásu): sonda bez registrace a zasazeného textu, nesouzeno; překreslení se jich z konstrukce netýká, píšou 0,18 až 0,30 slov f66r stejně jako rozdané kolo. | I402 | `workbench/b0/2026-11-25_flow/flow_common.py (wheel as a value, reading sign against sign, cut by count, flow tables, writer, reader), flow_show.py (unambiguity, samples, features, redrawing), flow_f66r.py (f66r with the check), flow_count.py (probe of flows C and D), flow_redrawn.py (bound redrawing), test_flow_common.py` |
+| [three_piece_flow](2026-11-25_three_piece_flow/README.md) | — | Ne (kontrola prošla, síla 1,00): prostřední kus není znak řady častěji než na rozdaném kole. Flow E navíc nevypadá jako kniha a tolik slov f66r jako on napíše i rozdané kolo. | I403 | `workbench/b0/2026-11-25_flow/flow_three.py; builds on flow_count.py (bands, windows) and flow_common.py (wheel as a value, dealing)` |
 
 ## 2026-11-24
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [battery_limits](2026-11-24_battery_limits/README.md) | — | platí jako mez: s nulou rodin `words` baterie nevidí žádnou šifru bez stavu, která zachová slovo otevřeného textu jako slovo šifry (ani dokonale přečtenou prózu); týká se členů bez stavu souzených touto nulou (untwist_sweep a untwist_tongues s `none`, čtenář `letters` bez otočení, autokey_orders jen s klíčem nulovaným na začátku slova), ne last_orders; vidí jen jazyk, který běží přes hranice slov, a tam čte i maďarštinu a staročeštinu jako „přečteno“; slabičný kód nevidí nikdy | I386 | `workbench/b0/2026-11-24_meze/meze_battery_limits.py (texty, cesty, baterie, čtenář), meze_limits_table.py (tabulka)` |
+| [battery_limits](2026-11-24_battery_limits/README.md) | — | platí jako mez: s nulou rodin `words` baterie nevidí žádnou šifru bez stavu, která zachová slovo otevřeného textu jako slovo šifry (ani dokonale přečtenou prózu); týká se členů bez stavu souzených touto nulou (untwist_sweep a untwist_tongues s `none`, čtenář `letters` bez otočení, autokey_orders jen s klíčem nulovaným na začátku slova), ne last_orders; vidí jen jazyk, který běží přes hranice slov, a tam čte i maďarštinu a staročeštinu jako „přečteno“; slabičný kód nevidí nikdy | I386 | `workbench/b0/2026-11-24_meze/meze_battery_limits.py (texts, paths, battery, reader), meze_limits_table.py (table)` |
 | [bench_choice](2026-11-24_bench_choice/README.md) | — | zčásti: lavice s vysokým znakem je z větší části pravopis okolí a švu, zbývá asi 0,2 bitu volby na výskyt (jazyk A víc, B míň); `ch` proti `ee` je pravopis; chochol `sh` proti `ch` je skoro volná volba. Otvírák ne, ligatura `e`+znak+`e` platí pro knihu a jazyk B; v jazyce A stojí lavice tam, kde holý vysoký znak (žádné `e` nepohltí). Vysoký znak nejblíž místu 16: slabé; nejblíž znaku před: ne. | I383, I384, I385 | `workbench/b0/2026-11-24_lavice/bench_choice.py (entropy, both, opener, nearest)` |
-| [codebook_state](2026-11-24_codebook_state/README.md) | — | ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy | I389, I390 | `workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (slovo jako editace předchozího)` |
+| [codebook_state](2026-11-24_codebook_state/README.md) | — | ne v této rodině: žádný z 54 členů mřížky ani z 18 členů osy obsahu nedá všechny rysy naráz; nejblíž je stav z poslední jednotky, hlava = první jednotka + lavice podle stavu, vazba naučená z rukopisu, reset na řádku a obsah = latinská slabika (5 ze 7: šev, návaznost, délka, mezery F1, lavice), mimo jsou bity na slovo a slova nalezená z mezer; s obsahem = latinské slovo nesedí bity ani návaznost nikdy | I389, I390 | `workbench/b0/2026-11-24_meze/meze_codebook_state.py (run, content, show), meze_neighbour_edit.py (word as an edit of the previous one)` |
 | [codebook_unit](2026-11-24_codebook_unit/README.md) | — | ne: žádný kódovník bez stavu nedá šev a ostatní rysy knihy naráz; šev o síle rukou 2 a 3 dá jen slabičný kódovník, jehož rám a koncovka nesou okrajová písmena slabiky, a ten má návaznost slov 7× až 20× vyšší a o 2 bity méně na slovo | I387 | `workbench/b0/2026-11-24_meze/meze_codebook_unit.py` |
-| [column_ring_choice](2026-11-24_column_ring_choice/README.md) | — | f66r, znak staví prstenec, který ho má, a řádek se píše z paprsku: ne (kontrola prošla, síla 1,00). f66r, znak říká jen prstenec, ze kterého se bere: nerozhodnuto (kontrola neprošla). f49v: nerozhodnuto pro obě rodiny (kontrola neprošla). Nápis bloku jako místo na prstenci 1 (hypotéza z lomu, test s kontrolou): ne (kontrola prošla, síla 1,00). | I399, I400 | `workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (kolo jako hodnota, rodina, stavy), ring_choice_table.py (tabulky), ring_choice_word.py (nápis bloku, po prohlédnutí), ring_choice_word_test.py (nápis bloku s kontrolou); staví na workbench/b0/2026-11-24_sloupec/column_common.py a column_state.py` |
-| [column_state](2026-11-24_column_state/README.md) | — | ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola | I391, I392 | `workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (společné column_common.py; pro běh mimo workbench sloučené make_try.py do jednoho souboru try_sloupec_state.py, s box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); průzkumné sondy, ne komponenty` |
-| [count_cuts](2026-11-24_count_cuts/README.md) | — | slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek stejně nebo víc; konstantní počet píše méně než nit | I370, I371 | `scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); druhy řezu v scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); průzkum ve stroji `two` skripty workbench/b0/2026-11-24_pocet/demo_*.py (jen orientační, viz Meze)` |
-| [e_placeholder](2026-11-24_e_placeholder/README.md) | — | zčásti: v jazyce A platí proti nule (p 0,0016, opraveno 0,004), v B a na jeho stránkách slabé (p 0,10 a 0,044); přímá předpověď V = 0 neplatí nikde (A 0,10, B 0,35); v B se láme na `ch`/`sh` + `e` + `d` | I380 | `workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), popis zlomů e_breaks.py` |
-| [e_placeholder_repeat](2026-11-24_e_placeholder_repeat/README.md) | — | I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé. Po rukách: drží ruka 1 (i s lavicí čtenou jako holý vysoký znak), ruce 2 a 3 ne; uvnitř ruky 3 drží A stránky a B ne, takže vazba jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje: dvě vlastnosti jazyka A, zda jeden mechanismus, otevřené | I380 | `workbench/b0/2026-11-24_znak/e_placeholder.py (beze změny; nové sady textu jen v common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)` |
-| [foreign_circles](2026-11-24_foreign_circles/README.md) | — | kolo se v těchto mírách chová jako vzorek kruhového textu knihy: I344 dá každý kruh i úsek textu (platí); I327 okna na prstenci 1 nejvýš ze 61, ale cizí kruhy dosahují z 2,85 (slabé); f57v je „cizí“ (3. z 227 stránek), ale stejně jako kruhové texty vůbec, ne kvůli čtení ZL (platí) | I373 | ``workbench/b0/2026-11-24_zdi/foreign_circles.py measure | strange | rows` (sonda, ne komponenta); míry z `scripts/analysis/kolo/ring_windows.py` a `joints.py` volané beze změny` |
-| [joint_spaces](2026-11-24_joint_spaces/README.md) | — | spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy | I374, I375, I376 | ``workbench/b0/2026-11-24_zdi/joint_spaces.py pairs | ends | show | plant | matched [--dealt]` (sonda, ne komponenta; bere `spaces_rule.py` vedle)` |
+| [column_ring_choice](2026-11-24_column_ring_choice/README.md) | — | f66r, znak staví prstenec, který ho má, a řádek se píše z paprsku: ne (kontrola prošla, síla 1,00). f66r, znak říká jen prstenec, ze kterého se bere: nerozhodnuto (kontrola neprošla). f49v: nerozhodnuto pro obě rodiny (kontrola neprošla). Nápis bloku jako místo na prstenci 1 (hypotéza z lomu, test s kontrolou): ne (kontrola prošla, síla 1,00). | I399, I400 | `workbench/b0/2026-11-24_sloupec_volba/ring_choice.py (test), ring_choice_common.py (wheel as a value, family, states), ring_choice_table.py (tables), ring_choice_word.py (inscription of a block, after looking), ring_choice_word_test.py (inscription of a block with a check); builds on workbench/b0/2026-11-24_sloupec/column_common.py and column_state.py` |
+| [column_state](2026-11-24_column_state/README.md) | — | ne (H1 slabé ne, H2 ne, výseč ne kde kontrola prošla, H3 ne; f/p na prvním řádku jen s rukou a jazykem): B se skutečným sloupcem +19,5 proti nejlepšímu z rodiny na přeházených sloupcích medián +18,5, max +26,1 (p 0,33) při prošlé kontrole; A skok na zvláštním znaku ne, opak (řádek se zvláštním znakem je předchozímu blíž) slabě a i na rozdaném kole, tedy vlastnost písmen, ne kola | I391, I392 | `workbench/b0/2026-11-24_sloupec/column_where.py, column_first.py, column_state.py (common column_common.py; for a run outside workbench merged by make_try.py into one file try_sloupec_state.py, with box.report), column_carry.py (H1), first_line_fp.py (H3 f/p); exploratory probes, not components` |
+| [count_cuts](2026-11-24_count_cuts/README.md) | — | slabé ne: v tvaru stroje `two` (jedna čtvrtina, role one / next) se láme už ř. 6; s rolemi podle místa ve slově a písmenem na 68 místech ř. 5 projde (8/8, ř. 6 5/8), ale kolo rozdané `matched` píše kotvu stejně a jeho stránek stejně nebo víc; konstantní počet píše méně než nit | I370, I371 | `scripts/bruteforcers/short_programs/count_cuts.py (anchor, show, --matched); kinds of cut in scripts/box/wheel/dialing.py (BY_COUNT, row_count_table); exploration in the machine `two` by the scripts workbench/b0/2026-11-24_pocet/demo_*.py (only indicative, see Limits)` |
+| [e_placeholder](2026-11-24_e_placeholder/README.md) | — | zčásti: v jazyce A platí proti nule (p 0,0016, opraveno 0,004), v B a na jeho stránkách slabé (p 0,10 a 0,044); přímá předpověď V = 0 neplatí nikde (A 0,10, B 0,35); v B se láme na `ch`/`sh` + `e` + `d` | I380 | `workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), description of the breaks e_breaks.py` |
+| [e_placeholder_repeat](2026-11-24_e_placeholder_repeat/README.md) | — | I380 drží na obou půlkách A i po rukách (p 0,0018 a 0,0008), ale naslepo to není: hypotéza vznikla na celém A; mimo A (B) dál slabé. Varianta `ch` drží na sudých stránkách A (p 0,001) a v B zlepší V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 ale nejde: slabé. Po rukách: drží ruka 1 (i s lavicí čtenou jako holý vysoký znak), ruce 2 a 3 ne; uvnitř ruky 3 drží A stránky a B ne, takže vazba jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje: dvě vlastnosti jazyka A, zda jeden mechanismus, otevřené | I380 | `workbench/b0/2026-11-24_znak/e_placeholder.py (unchanged; new text sets only in common.py), workbench/b0/2026-11-24_znak/e_placeholder_ch.py (explore, judge)` |
+| [foreign_circles](2026-11-24_foreign_circles/README.md) | — | kolo se v těchto mírách chová jako vzorek kruhového textu knihy: I344 dá každý kruh i úsek textu (platí); I327 okna na prstenci 1 nejvýš ze 61, ale cizí kruhy dosahují z 2,85 (slabé); f57v je „cizí“ (3. z 227 stránek), ale stejně jako kruhové texty vůbec, ne kvůli čtení ZL (platí) | I373 | ``workbench/b0/2026-11-24_zdi/foreign_circles.py measure | strange | rows` (a probe, not a component); measures from `scripts/analysis/kolo/ring_windows.py` and `joints.py` called unchanged` |
+| [joint_spaces](2026-11-24_joint_spaces/README.md) | — | spoj je zčásti nezapsaná mezera: platí pro spoje za `l` (tabulka jako šev, vzdálenost 0,25), obecně slabé (0,548 proti 0,571 u švů s přeházenými slovy); mezera za dokončenou položkou ne: nakreslené kolo nedává nic navíc proti kolu složenému ze slov knihy | I374, I375, I376 | ``workbench/b0/2026-11-24_zdi/joint_spaces.py pairs | ends | show | plant | matched [--dealt]` (a probe, not a component; takes `spaces_rule.py` alongside)` |
 | [last_orders](2026-11-24_last_orders/README.md) | — | ne: žádný ze 42 784 členů rukopis nečte; nejlepší člen stojí +0,089 nad nulou a +0,049 nad ostatními pořadími, přečtený zasazený text v každé vlastnosti a řezu aspoň třikrát výš; souzeno ve všech sedmi vlastnostech (zasazený text přečten v 671 dílech ze 672) | I369 | `scripts/analysis/slovo/last_orders.py nad state_sweep.py, state_more.py, autokey_orders.py, autokey_reader.py, untwist.py` |
-| [line_centre](2026-11-24_line_centre/README.md) | — | (1) platí: řádek drží vysoký znak a délku běhu `e`, slabě volbu před vysokým znakem a `ch`/`sh`, skoro vůbec první jednotku a koncovku; (2) platí na ZL, slabě: to, co řádek drží, se mění pomalu driftem bez návratu a na hranici odstavce skočí; (3) ne / otevřené: znak sloupce se středem řádku nesouvisí, jen krok znaku po řadě jde slabě s velikostí změny středu (r +0,33 až +0,37, p 0,06 až 0,10, 30 až 32 řádků) | I394 | `workbench/b0/2026-11-24_meze/meze_line_centre.py; meze_line_unit.py a meze_line_state.py (jednotka, stavy)` |
+| [line_centre](2026-11-24_line_centre/README.md) | — | (1) platí: řádek drží vysoký znak a délku běhu `e`, slabě volbu před vysokým znakem a `ch`/`sh`, skoro vůbec první jednotku a koncovku; (2) platí na ZL, slabě: to, co řádek drží, se mění pomalu driftem bez návratu a na hranici odstavce skočí; (3) ne / otevřené: znak sloupce se středem řádku nesouvisí, jen krok znaku po řadě jde slabě s velikostí změny středu (r +0,33 až +0,37, p 0,06 až 0,10, 30 až 32 řádků) | I394 | `workbench/b0/2026-11-24_meze/meze_line_centre.py; meze_line_unit.py and meze_line_state.py (unit, states)` |
 | [line_plan](2026-11-24_line_plan/README.md) | — | zčásti: drift tříd E→A jde po absolutní poloze (počítá slova), drift `k`→`t` po poměrné (délka řádku známá předem); znaky navíc na začátku řádku jsou z 72 % znaky řady a sloupci f66r bližší než znaky navíc uvnitř, ale ne totožné; volba před `k`/`t` nese po poloze a konci předchozího slova ještě 0,99 z 1,13 bitu (platí, kontroly prošly) | I388 | `workbench/b0/2026-11-24_meze/meze_line_plan.py, meze_choice_slot.py, meze_e_run.py` |
-| [paragraph_unit](2026-11-24_paragraph_unit/README.md) | — | (0)/(1) ne: odstavec není jednotka nastavení, předěl vysokého znaku na hranici odstavce je celý v prvním řádku odstavce (hlavička), bez něj zmizí; (2) ne pro první znak a první slovo, slabé ano jen pro mod běhu `e` prvního řádku → zbytek (drift úseku, ne nastavení); (5) za hlavičkou zbude jen slabá hranice obsahu (volba, `ch`/`sh`, první jednotka, celé slovo), ne nastavení | I395, I396 | `workbench/b0/2026-11-24_meze/meze_paragraph_unit.py; meze_first_line_map.py (první řádek přemapovaný)` |
+| [paragraph_unit](2026-11-24_paragraph_unit/README.md) | — | (0)/(1) ne: odstavec není jednotka nastavení, předěl vysokého znaku na hranici odstavce je celý v prvním řádku odstavce (hlavička), bez něj zmizí; (2) ne pro první znak a první slovo, slabé ano jen pro mod běhu `e` prvního řádku → zbytek (drift úseku, ne nastavení); (5) za hlavičkou zbude jen slabá hranice obsahu (volba, `ch`/`sh`, první jednotka, celé slovo), ne nastavení | I395, I396 | `workbench/b0/2026-11-24_meze/meze_paragraph_unit.py; meze_first_line_map.py (first line remapped)` |
 | [reader_table](2026-11-24_reader_table/README.md) | — | ne: na f66r i jeho stránkách se čte jednoznačně 3 až 15 % slov; žádná jedna informace na řádek (čtvrtina, půlka, prstenec, prstenec + čtvrtina, otočení `12|34`, `12|3|4`, `1|2|34`) řádek nepřečte a nic není nad kolem `matched`; se sloupcem nic; jeden jednoznačný kus má jen 20 až 38 % slov, rám jím daný není a proud znaků baterie nečte. Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele. | I377, I378, I379 | `workbench/b0/2026-11-24_ctenar/reader_table.py (table, settings, read, control), reader_turns.py (lines, pages, control; H2), reader_frame.py (frame, stream; H1)` |
-| [ring4_column](2026-11-24_ring4_column/README.md) | — | ne: prstenec 4 není táž posloupnost jako sloupec f66r ani f49v; klíč v pořadí nic neříká (nasycený jednopísmennými značkami) | I393 | `workbench/b0/2026-11-24_sloupec/ring4_column.py (průzkumná sonda, bez box.report)` |
-| [run_length](2026-11-24_run_length/README.md) | — | platí (s mezí): sousedé a místo ve slově řeknou o délce běhu `e` málo (free share 0,84 až 0,96 kanon, 0,74 až 0,88 ee), o počtu `i` víc (0,50 až 0,57); volná je délka za vysokým znakem, za `ch`/`sh` je skoro vždy jedno `e`; v B nese délka stránku, předchozí běh v řádku a začátek řádku | I382 | `workbench/b0/2026-11-24_znak/run_length.py (common.py); první slovo řádku line_start_runs.py` |
-| [spaces_rule](2026-11-24_spaces_rule/README.md) | — | platí z velké části: mezeru vrátí okolí dvou znaků s přesností 0,90 a úplností 0,88 (jazyky ve 17 třídách úplnost 0,38 až 0,78, nula 0,04 a níž); zbytek otevřený, není náhodný (`l` uvnitř slova, `y` před vysokým znakem, nejisté mezery přepisu) | I372 | ``workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (sonda, ne komponenta)` |
-| [wordwise_null](2026-11-24_wordwise_null/README.md) | — | ne: rukopisní členové `none` nejsou nad nulou `chain` tam, kde zasazená latina je; holá E 0,60 je past, dá ji každý text se stejnými dvojicemi symbolů | I397, I386 | `workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py; nuly scripts/box/battery/decrypt.py (Reading.shuffled_inside, Reading.drawn_by_pairs), testy tests/box/battery/test_decrypt.py` |
-| [wordwise_units](2026-11-24_wordwise_units/README.md) | — | ne: rukopis se jako šifra bez stavu slovo za slovo po jednotkách kanonu nečte na žádné ze čtyř os; kandidát není | I398 | `workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py (`--set units`); nuly scripts/box/battery/decrypt.py` |
-| [write_order](2026-11-24_write_order/README.md) | — | slabé: po opravě na výběr začátku z 1,2 až 1,7 (p 0,013 až 0,12), síla na polovičním efektu 0,03 až 0,14; řada f57v mezi nejlepšími pořadími není (stoupání najde 0,74 až 0,87 proti 0,73 až 0,76); začátek `e` je u řady f57v vždy nejlepší | I381 | `workbench/b0/2026-11-24_znak/write_order.py (common.py); položky kola ring_items_order.py` |
+| [ring4_column](2026-11-24_ring4_column/README.md) | — | ne: prstenec 4 není táž posloupnost jako sloupec f66r ani f49v; klíč v pořadí nic neříká (nasycený jednopísmennými značkami) | I393 | `workbench/b0/2026-11-24_sloupec/ring4_column.py (an exploratory probe, without box.report)` |
+| [run_length](2026-11-24_run_length/README.md) | — | platí (s mezí): sousedé a místo ve slově řeknou o délce běhu `e` málo (free share 0,84 až 0,96 kanon, 0,74 až 0,88 ee), o počtu `i` víc (0,50 až 0,57); volná je délka za vysokým znakem, za `ch`/`sh` je skoro vždy jedno `e`; v B nese délka stránku, předchozí běh v řádku a začátek řádku | I382 | `workbench/b0/2026-11-24_znak/run_length.py (common.py); first word of a line line_start_runs.py` |
+| [spaces_rule](2026-11-24_spaces_rule/README.md) | — | platí z velké části: mezeru vrátí okolí dvou znaků s přesností 0,90 a úplností 0,88 (jazyky ve 17 třídách úplnost 0,38 až 0,78, nula 0,04 a níž); zbytek otevřený, není náhodný (`l` uvnitř slova, `y` před vysokým znakem, nejisté mezery přepisu) | I372 | ``workbench/b0/2026-11-24_zdi/spaces_rule.py measure | show | rings` (a probe, not a component)` |
+| [wordwise_null](2026-11-24_wordwise_null/README.md) | — | ne: rukopisní členové `none` nejsou nad nulou `chain` tam, kde zasazená latina je; holá E 0,60 je past, dá ji každý text se stejnými dvojicemi symbolů | I397, I386 | `workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py; nulls scripts/box/battery/decrypt.py (Reading.shuffled_inside, Reading.drawn_by_pairs), tests tests/box/battery/test_decrypt.py` |
+| [wordwise_units](2026-11-24_wordwise_units/README.md) | — | ne: rukopis se jako šifra bez stavu slovo za slovo po jednotkách kanonu nečte na žádné ze čtyř os; kandidát není | I398 | `workbench/b0/2026-11-24_slovo/slovo_wordwise_null.py (`--set units`); nulls scripts/box/battery/decrypt.py` |
+| [write_order](2026-11-24_write_order/README.md) | — | slabé: po opravě na výběr začátku z 1,2 až 1,7 (p 0,013 až 0,12), síla na polovičním efektu 0,03 až 0,14; řada f57v mezi nejlepšími pořadími není (stoupání najde 0,74 až 0,87 proti 0,73 až 0,76); začátek `e` je u řady f57v vždy nejlepší | I381 | `workbench/b0/2026-11-24_znak/write_order.py (common.py); items of the wheel ring_items_order.py` |
 
 ## 2026-11-23
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [untwist_tongues](2026-11-22_untwist_tongues/README.md) | — | ne: v žádném z 27 jazyků nedá žádné pravidlo ani řez z rukopisu text; kusy, které v poolu vyšly 0,25 až 0,35 bitu na symbol nad svými nulami, při opakování se šesti nulami nad nulami nestojí (skóre textu samo se mezi běhy hledání liší až o 0,4) a čtou směs písmen | I360 | `scripts/analysis/slovo/untwist_tongues.py` |
 | [autokey_orders](2026-11-23_autokey_orders/README.md) | — | ne na osmi stránkách, slabé ne na jeho čtyřech: z 12 224 členů žádný nad prahem (nejvýš +0,090, práh 0,15, zasazené od +0,48) a žádný nemá dvě hladiny startů; ZL A a B nezařazeno | I366 | `scripts/analysis/slovo/autokey_orders.py nad scripts/analysis/slovo/autokey_reader.py` |
-| [autokey_probes](2026-11-23_autokey_probes/README.md) | — | pořadí abecedy a tabulku naráz z náhodného startu najít nejde (šest hledání, 0 úspěchů); s daným pořadím tabulku EM najde (0,97 až 0,99 písmen); řez `across` rukopis nečte, ne | I367, I368 | `sondy v této složce (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; nejsou komponenty, pouštěly se z `workbench/b0/2026-11-23_autokey/` větve vlákna); schéma `across` je v `scripts/analysis/slovo/move_reader.py` a `state_sweep.py`; z `given_order.py` vznikl `scripts/analysis/slovo/autokey_reader.py`` |
+| [autokey_probes](2026-11-23_autokey_probes/README.md) | — | pořadí abecedy a tabulku naráz z náhodného startu najít nejde (šest hledání, 0 úspěchů); s daným pořadím tabulku EM najde (0,97 až 0,99 písmen); řez `across` rukopis nečte, ne | I367, I368 | `probes in this folder (`given_order.py`, `soft_em.py`, `window_climb.py`, `pair_rows.py`, `across_pieces.py`; they are not components, they were run from `workbench/b0/2026-11-23_autokey/` of the thread's branch); the scheme `across` is in `scripts/analysis/slovo/move_reader.py` and `state_sweep.py`; `scripts/analysis/slovo/autokey_reader.py` arose from `given_order.py`` |
 
 ## 2026-11-22
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [edy_line](2026-11-22_edy_line/README.md) | — | slabé ne: nejlepší báze `pair` napíše 37 z 80 výskytů `-edy`, všechny jako předpona + `d` + `y` (konec `saly` prstence 1) při jednom T, `matched` 27,8 (2 z 10 losů stejně nebo výš); přes 12 bází je nakreslené kolo nad všemi nebo skoro všemi losy `matched` u 5, u ostatních uvnitř; „při jednom T“ je triviální (týž kus) | I365 | `scripts/analysis/kolo/pair_readable.py` |
 | [envelope_turns_dealt](2026-11-22_envelope_turns_dealt/README.md) | — | proti nule `dealt`: obálka ano (92 ze 106 bází nad všemi 10 losy, všech 92 `pair`), čtení ne (nakreslené minus rozdané +0,008 slov, 54 z 86 členů nad); proti férové nule `matched` je obálka `pair` jen z poloviny (50 z 96, +0,042; `2026-11-22_pair_readable/`). `pairgap` na rukopisu ne: 90 bází, 18 900 členů, latinu vrátí 2 493, nejlíp 0,344 slov jeho stránek, proti rozdanému +0,005 | I362, I364 | `scripts/analysis/kolo/envelope_turns.py` |
@@ -121,7 +121,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-21
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [envelope_turns](2026-11-21_envelope_turns/README.md) | — | ne pro obálku jako míru kola: nakreslené kolo 0,7696 slov jeho stránek, rozdané v průměru 0,761 až 0,768 (2 až 5 z 10 losů stejně nebo výš); obálka `two3one` měří zásobu začátků položek prstenců 3 a 4, ne kde stojí. Jediná báze, kde uspořádání něco dělá, je `pair` (0,541 proti 0,468 ± 0,031, 0 z 10; z poloviny artefakt nuly, viz `2026-11-22_pair_readable/`). Otočení předpovídá jen šev | I363 | `scripts/analysis/kolo/envelope_turns.py` |
 | [round_trip_prefix](2026-11-21_round_trip_prefix/README.md) | — | ne: z 390 096 členů várky `marknear2` vrátí latinu 61, aspoň 0,3 jeho stránek nerozebere nikdo, baterií nikdo; nejlepší 0,228 slov (q-slova 0,307); předpona z prstence 1 + jeden kus nenapíše `-edy` ani začátek `ch`/`sh` | I362 | `scripts/bruteforcers/short_programs/round_trip_prefix.py` |
@@ -129,14 +129,14 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-20
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [round_trip](2026-11-20_round_trip/README.md) | — | ne: z 1 045 580 členů baterií prošli 3 a žádný nestojí (C z 0,5 až 2,7, E z −0,8 až 1,0, latina nečitelná); strop okolo poloviny slov jeho stránek (nejlíp 0,514), slova `qo-` + cokoli jiného než `k` a lavice s vysokým znakem nečte skoro nikdo | I361 | `scripts/bruteforcers/short_programs/round_trip.py` |
 | [untwist_sweep](2026-11-20_untwist_sweep/README.md) | — | ne: žádné pravidlo s viditelným pootočením nedá z rukopisu latinu, ani když se pořadí abecedy na řadě nepředpokládá; u kusů, které prošly baterií, leží ve slovech latinského slovníku nejvýš 0,49 písmen (medián 0,33), u zasazené latiny 0,56 až 0,74 | I359 | `scripts/analysis/slovo/untwist_sweep.py` |
 
 ## 2026-11-19
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [reader_sweep](2026-11-18_reader_sweep/README.md) | — | ne: žádné rozdělení slova na dva symboly pod žádným z pěti čtenářů nedá víc než pár setin bitu na symbol nad textem z vlastního řetězu; zasazená latina dává 0,3 až 0,5 | I341 | `scripts/analysis/slovo/reader_sweep.py` |
 | [bench_sides](2026-11-19_bench_sides/README.md) | — | slabé ne: vliv lavice sahá jen o jedno slovo, řádek před a za lavicí se neliší, `p`/`f` se přes lavici nepřepíná; co se mění na sousedním slově, je známý šev (I330) nebo pravopis slova; jediná nová stopa (po slově s lavicí uvnitř nezačíná `ch`) je jen v jazyce A a na čtyřech stránkách a je vybraná po prohlédnutí | I343 | `scripts/analysis/kolo/bench_sides.py sides | split | same_start` |
@@ -148,7 +148,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-18
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [disc_reader](2026-11-18_disc_reader/README.md) | — | ne: rukopis má pod čtenářem dvou disků +0,021 a +0,022 bitu na symbol, text vylosovaný jen z jeho vlastního řetězu symbolů +0,018 až +0,034; zasazená latina +0,50 a +0,54 | I339 | `scripts/analysis/slovo/disc_reader.py` |
 | [move_reader](2026-11-18_move_reader/README.md) | — | ne: rukopis má pod čtenářem posunů desetinu toho, co zasazená latina, a stejně nebo víc dá text vylosovaný jen z vazby sousedních symbolů rukopisu; smíšený čtenář podle švu nic | I338 | `scripts/analysis/slovo/move_reader.py` |
@@ -156,7 +156,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-17
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bench_battery](2026-11-17_bench_battery/README.md) | — | ne: kandidát rukopis jako jazyk nečte; přečte čtvrtinu slov, míň než tentýž krok s náhodným mířením, a nad nulou celých slov nestojí. Kandidát byl artefakt chyby ve `steps.py` (I331 staženo), takže tohle čtení o kole nic neříká. | I332 | `scripts/bruteforcers/short_programs/bench_sieve.py battery_control | battery` |
 | [dial_foursome](2026-11-17_dial_foursome/README.md) | — | ne (jen pro rodinu jednoho nože na disk): pořadí dokola nepíše víc než pořadí křížem, v žádném ze tří rozvržení a při žádném z obou počítání | I336 | `scripts/analysis/kolo/dial_foursome.py` |
@@ -164,7 +164,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-16
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bench_seam](2026-11-16_bench_seam/README.md) | — | platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B. | I330 | `scripts/analysis/kolo/bench_seam.py shares | within | sieve` |
 | [bench_sieve](2026-11-16_bench_sieve/README.md) | — | staženo pro kandidáta: člen, který pravidlo držel, byl artefakt chyby ve `steps.py` (opravené 17. 11.); rodina jako celek nad nulou nestojí. | I331 | `scripts/bruteforcers/short_programs/bench_sieve.py list | control | run | summary | confirm | jobs` |
@@ -173,13 +173,13 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-15
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [settings](2026-11-15_settings/README.md) | — | ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola | I335 | `scripts/analysis/kolo/line_ways.py settings` |
 
 ## 2026-11-14
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bench_letter](2026-11-14_bench_letter/README.md) | — | slabé ne: znaky z lavic nejsou u žádného postupu a disku mezi nejlepším procentem přiřazení; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. | I323 | `scripts/analysis/kolo/bench_letter.py` |
 | [bench_through](2026-11-14_bench_through/README.md) | — | slabé ne pro oba dotazy v tomhle tvaru solveru; bez zasazeného textu, 53 lavic | I333 | `scripts/analysis/kolo/line_ways.py through` |
@@ -191,78 +191,78 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-13
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [dial_seam](2026-11-13_dial_seam/README.md) | — | ne: kolo, jak je, nedrží sousedství textu líp než značky na vylosovaných úhlech; jediný přebytek nad pootočenými (oba kusy pod jedním nožem) je stejný i se značkami kdekoli | I320 | `scripts/analysis/kolo/dial_seam.py` |
 | [dial_sieve](2026-11-13_dial_sieve/README.md) | — | ne, i s nulou: značky na vylosovaných úhlech dají přes celý tvar totéž co zvláštní znaky jako značky (5 losů), takže čitelné abecedy nejsou nález o značkách; zlom na `ch` na značkách nestojí a platí. Dříve: ne pro tvar „dva disky, jeden nůž a jeden druh kusu na disk“: z 4 198 400 postupů nemá žádný zároveň aspoň 0,7 slov stránek a aspoň 0,5 rozeznatelných písmen; čitelné abecedy napíšou polovinu slov a nepíšou hlavně slova s `ch`. První várka `dial_sieve.py run` (čtvrtina řady pevná pro disk na celý řádek) nejela, běžel jen její zkušební díl: není to výsledek | I314, I315, I316, I317, I318, I319 | `scripts/analysis/kolo/dial_sweep.py (run, jobs, summary, read); scripts/analysis/kolo/dial_sieve.py (line, read, list, run, jobs, summary); scripts/box/wheel/dialing.py` |
-| [forward_sieve](2026-11-13_forward_sieve/README.md) | — | ne pro pevnou tabulku; ne pro roh se stavem (jeden otočný díl, jeden výstupní prstenec) | I299, I300 | `scripts/bruteforcers/short_programs/forward_sieve.py; scripts/bruteforcers/short_programs/seam_autokey.py (pravidlo plain.* ve wheel_rules.py)` |
+| [forward_sieve](2026-11-13_forward_sieve/README.md) | — | ne pro pevnou tabulku; ne pro roh se stavem (jeden otočný díl, jeden výstupní prstenec) | I299, I300 | `scripts/bruteforcers/short_programs/forward_sieve.py; scripts/bruteforcers/short_programs/seam_autokey.py (rule plain.* in wheel_rules.py)` |
 | [practical_today](2026-11-13_practical_today/README.md) | — | beze změny proti 3. 11. | — | `scripts/bruteforcers/short_programs/practical.py` |
 
 ## 2026-11-11
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [autokey](2026-11-11_autokey/README.md) | — | ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`) | I306 | `scripts/analysis/kolo/line_ways.py autokey, modul scripts/box/wheel/ways.py` |
-| [between](2026-11-11_between/README.md) | — | ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá | I310 | `scripts/analysis/kolo/line_ways.py wirings|taken --between, moduly scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)` |
-| [inner](2026-11-11_inner/README.md) | — | autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu) | I311, I312 | `scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on a --on-signs; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)` |
+| [autokey](2026-11-11_autokey/README.md) | — | ne pro tenhle tvar (slabé: bez zasazené kontroly; 80 ze 112 klíčů před `q` je `y`) | I306 | `scripts/analysis/kolo/line_ways.py autokey, module scripts/box/wheel/ways.py` |
+| [between](2026-11-11_between/README.md) | — | ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá | I310 | `scripts/analysis/kolo/line_ways.py wirings|taken --between, modules scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)` |
+| [inner](2026-11-11_inner/README.md) | — | autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu) | I311, I312 | `scripts/analysis/kolo/line_ways.py chain|turns|gain, switches --on and --on-signs; modules scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)` |
 | [layouts](2026-11-11_layouts/README.md) | — | rozvržení ani zapojení záporné výsledky nezpůsobuje; ř. 5 rozvržení nevybírá (čtení, bez nuly) | I307 | `scripts/analysis/kolo/line_ways.py layouts` |
 | [left_out](2026-11-11_left_out/README.md) | — | `ch` a `sh` uvnitř slova se nechovají jako opsaný znak: bez nich je zbytek obyčejné slovo kola (čtení se srovnáním, bez losované nuly a bez zasazené kontroly) | I308 | `scripts/analysis/kolo/line_ways.py left_out` |
-| [marks](2026-11-11_marks/README.md) | — | který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování) | I313 | `scripts/analysis/kolo/line_ways.py marks|beaks, modul scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); sondy v `put_in_probe_run.txt` příkaz nemají` |
+| [marks](2026-11-11_marks/README.md) | — | který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování) | I313 | `scripts/analysis/kolo/line_ways.py marks|beaks, module scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); the probes in `put_in_probe_run.txt` have no command` |
 | [never](2026-11-11_never/README.md) | — | seznam: 161 členů z 1 175 nenapíše žádná kombinace; společné mají hlavně `ch` nebo `sh` uvnitř slova (čtení) | I307 | `scripts/analysis/kolo/line_ways.py never` |
-| [orders](2026-11-11_orders/README.md) | — | ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov) | I305 | `scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/ways.py` |
+| [orders](2026-11-11_orders/README.md) | — | ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov) | I305 | `scripts/analysis/kolo/line_ways.py orders, module scripts/box/wheel/ways.py` |
 | [stepped](2026-11-11_stepped/README.md) | — | nerozhodnuto: tenhle tvar pevný krok nevidí (křivka je plochá, skoro každé otočení napíše skoro totéž) | I309 | `scripts/analysis/kolo/line_ways.py stepped` |
-| [taken](2026-11-11_taken/README.md) | — | nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař | I308 | `scripts/analysis/kolo/line_ways.py taken, moduly scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)` |
+| [taken](2026-11-11_taken/README.md) | — | nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař | I308 | `scripts/analysis/kolo/line_ways.py taken, modules scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)` |
 
 ## 2026-11-10
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [knife_hold](2026-11-10_knife_hold/README.md) | — | ne | I302 | `scripts/analysis/kolo/knife_sieve.py hold, modul scripts/box/wheel/knife.py` |
-| [knife_sieve](2026-11-10_knife_sieve/README.md) | — | ne | I301 | `scripts/analysis/kolo/knife_sieve.py sieve, modul scripts/box/wheel/knife.py` |
-| [line_ways](2026-11-10_line_ways/README.md) | — | nerozhodnuto | I303, I304 | `scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py` |
+| [knife_hold](2026-11-10_knife_hold/README.md) | — | ne | I302 | `scripts/analysis/kolo/knife_sieve.py hold, module scripts/box/wheel/knife.py` |
+| [knife_sieve](2026-11-10_knife_sieve/README.md) | — | ne | I301 | `scripts/analysis/kolo/knife_sieve.py sieve, module scripts/box/wheel/knife.py` |
+| [line_ways](2026-11-10_line_ways/README.md) | — | nerozhodnuto | I303, I304 | `scripts/analysis/kolo/line_ways.py, module scripts/box/wheel/ways.py` |
 
 ## 2026-11-09
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [column_beak](2026-11-09_column_beak/README.md) | — | ne | — | `scripts/analysis/kolo/four_discs.py column (plant, power, f66r), moduly scripts/box/wheel/thread.py a moves.py` |
-| [fewer_discs](2026-11-09_fewer_discs/README.md) | — | ne | — | `scripts/analysis/kolo/column_three_discs.py, scripts/analysis/kolo/lazy_continuity.py, modul scripts/box/wheel/moves.py (kolo 1 four_discs.py lazy)` |
+| [column_beak](2026-11-09_column_beak/README.md) | — | ne | — | `scripts/analysis/kolo/four_discs.py column (plant, power, f66r), modules scripts/box/wheel/thread.py and moves.py` |
+| [fewer_discs](2026-11-09_fewer_discs/README.md) | — | ne | — | `scripts/analysis/kolo/column_three_discs.py, scripts/analysis/kolo/lazy_continuity.py, module scripts/box/wheel/moves.py (round 1 four_discs.py lazy)` |
 
 ## 2026-11-08
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [four_discs](2026-11-08_four_discs/README.md) | — | ne | — | `scripts/analysis/kolo/four_discs.py (data, walk, plant, gate, breaks, probe), modul scripts/box/wheel/moves.py` |
-| [thread_envelope](2026-11-08_thread_envelope/README.md) | — | ne | I296, I297, I298 | `scripts/analysis/kolo/thread_extract.py, scripts/analysis/kolo/thread_tables.py, scripts/bruteforcers/thread_envelope/thread_envelope.py (pool), modul scripts/box/wheel/thread.py` |
+| [four_discs](2026-11-08_four_discs/README.md) | — | ne | — | `scripts/analysis/kolo/four_discs.py (data, walk, plant, gate, breaks, probe), module scripts/box/wheel/moves.py` |
+| [thread_envelope](2026-11-08_thread_envelope/README.md) | — | ne | I296, I297, I298 | `scripts/analysis/kolo/thread_extract.py, scripts/analysis/kolo/thread_tables.py, scripts/bruteforcers/thread_envelope/thread_envelope.py (pool), module scripts/box/wheel/thread.py` |
 
 ## 2026-11-07
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [positions](2026-11-07_positions/README.md) | — | ne | I292 | `scripts/bruteforcers/short_programs/positions.py (`control`, `demo`, `rules-control`, `rules`, `rules-greedy`, `rules-uncovered`, `rules-read`, `rules-demo`, `i290`); čtenáři VM2 reading.py (`blocks_reader`, `offset_reader`, `Coverage.written`), spans.py (`ring_copies_reader`, `offset_span_reader`); střed kola box/wheel/angle_rings.py (`centre`), steps.py (`Wheel(centre=True)`, `thread0`, `ray0`)` |
+| [positions](2026-11-07_positions/README.md) | — | ne | I292 | `scripts/bruteforcers/short_programs/positions.py (`control`, `demo`, `rules-control`, `rules`, `rules-greedy`, `rules-uncovered`, `rules-read`, `rules-demo`, `i290`); readers of VM2 reading.py (`blocks_reader`, `offset_reader`, `Coverage.written`), spans.py (`ring_copies_reader`, `offset_span_reader`); the center of the wheel box/wheel/angle_rings.py (`centre`), steps.py (`Wheel(centre=True)`, `thread0`, `ray0`)` |
 | [ring1_cut_angles](2026-11-07_ring1_cut_angles/README.md) | — | platí | I293 | `scripts/analysis/kolo/ring1_cut_angles.py` |
 | [thread_path](2026-11-07_thread_path/README.md) | — | pozorování | I290 | `scripts/analysis/kolo/thread_path.py` |
-| [thread_point](2026-11-07_thread_point/README.md) | — | ne | I291 | `scripts/bruteforcers/short_programs/thread_point.py (`known`, `measure`, `null`, `structure`); brána scripts/bruteforcers/short_programs/thread_point_gate.py; komponenty steps.py, spans.py, reading.py, sieves.py, box/wheel/angle_rings.py (dealt), box/wheel/geometry_vm.py, vm2/views.py, vm2/program0.py` |
-| [thread_walk](2026-11-07_thread_walk/README.md) | — | ne | I294, I295 | `scripts/bruteforcers/short_programs/thread_walk.py (`control`, `calibrate`, `measure`, `best`, `demo`); čtenář VM2 reading.py (`thread_walk_reader`, `thread_walk_model`)` |
+| [thread_point](2026-11-07_thread_point/README.md) | — | ne | I291 | `scripts/bruteforcers/short_programs/thread_point.py (`known`, `measure`, `null`, `structure`); gate scripts/bruteforcers/short_programs/thread_point_gate.py; components steps.py, spans.py, reading.py, sieves.py, box/wheel/angle_rings.py (dealt), box/wheel/geometry_vm.py, vm2/views.py, vm2/program0.py` |
+| [thread_walk](2026-11-07_thread_walk/README.md) | — | ne | I294, I295 | `scripts/bruteforcers/short_programs/thread_walk.py (`control`, `calibrate`, `measure`, `best`, `demo`); reader of VM2 reading.py (`thread_walk_reader`, `thread_walk_model`)` |
 
 ## 2026-11-06
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [beak](2026-11-06_beak/README.md) | — | ne v prostoru: q1–q4 i `any`, 1–3 kroky, výstup prstenec 1/3/4, zarážka `v` nebo `v` + číslovaný znak | I285 | `scripts/bruteforcers/short_programs/beak_coverage.py; operace steps.py (span_book, BEAKS, SpanRing.stop, gap none)` |
+| [beak](2026-11-06_beak/README.md) | — | ne v prostoru: q1–q4 i `any`, 1–3 kroky, výstup prstenec 1/3/4, zarážka `v` nebo `v` + číslovaný znak | I285 | `scripts/bruteforcers/short_programs/beak_coverage.py; operation steps.py (span_book, BEAKS, SpanRing.stop, gap none)` |
 | [frame_seam_turn](2026-11-06_frame_seam_turn/README.md) | — | ne pro 12|34 (efekt ≥ 6 rámů / ≥ 8 silných švů); slabé pro 1|2|34 a pro menší efekt | I286 | `scripts/analysis/kolo/frame_seam_turn.py` |
-| [instructions](2026-11-06_instructions/README.md) | — | ne v prostoru: q1–q4, 1–3 kroky, výstupy `item`, `sign` a 34 pevných řezů, přepnutí na prstenec 1/3/4 (pro písmeno, nebo stav mezi vlastním a jedním dalším prstencem), lavice se znakem řady | I287 | `scripts/bruteforcers/short_programs/instructions_coverage.py, instructions_check.py; operace scripts/bruteforcers/short_programs/instructions.py` |
+| [instructions](2026-11-06_instructions/README.md) | — | ne v prostoru: q1–q4, 1–3 kroky, výstupy `item`, `sign` a 34 pevných řezů, přepnutí na prstenec 1/3/4 (pro písmeno, nebo stav mezi vlastním a jedním dalším prstencem), lavice se znakem řady | I287 | `scripts/bruteforcers/short_programs/instructions_coverage.py, instructions_check.py; operation scripts/bruteforcers/short_programs/instructions.py` |
 | [null_power](2026-11-06_null_power/README.md) | — | platí: v modelu bez výplně (F = 0) jsou programy vln 1–4 vyloučené, kandidáti floor byli šum; pravidlo floor je slepé vždy | I281 | `scripts/bruteforcers/short_programs/null_power.py, atoms_fit_scan.py` |
 | [ring1_splice](2026-11-06_ring1_splice/README.md) | — | ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla) | I282 | `scripts/analysis/kolo/ring1_splice.py` |
-| [seam_autokey](2026-11-06_seam_autokey/README.md) | — | ne v prostoru: q1–q4, 1–3 kroky (P-A), výstupy `item`, `sign` a 34 pevných řezů, zobáček na tentýž znak řady (8 variant) i na místo kusu na kole | I288 | `scripts/bruteforcers/short_programs/seam_autokey.py; operace scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim, aim_targets, piece_places)` |
-| [seam_shape](2026-11-06_seam_shape/README.md) | — | ne v prostoru (mez pro 19 097 knih, hledání pro 6 ze 124 knih z prstence 1): q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy | I289 | `scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operace scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)` |
-| [spans](2026-11-06_spans/README.md) | — | ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4 | I283 | `scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operace steps.py (span_book), čtení reading.py (read_walking)` |
-| [todo_uklid](2026-11-06_todo_uklid/README.md) | — | — | — | nezapsáno |
+| [seam_autokey](2026-11-06_seam_autokey/README.md) | — | ne v prostoru: q1–q4, 1–3 kroky (P-A), výstupy `item`, `sign` a 34 pevných řezů, zobáček na tentýž znak řady (8 variant) i na místo kusu na kole | I288 | `scripts/bruteforcers/short_programs/seam_autokey.py; operation scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim, aim_targets, piece_places)` |
+| [seam_shape](2026-11-06_seam_shape/README.md) | — | ne v prostoru (mez pro 19 097 knih, hledání pro 6 ze 124 knih z prstence 1): q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy | I289 | `scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operation scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)` |
+| [spans](2026-11-06_spans/README.md) | — | ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4 | I283 | `scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operation steps.py (span_book), reading reading.py (read_walking)` |
+| [todo_uklid](2026-11-06_todo_uklid/README.md) | — | — | — | not written |
 | [word_grammar](2026-11-06_word_grammar/README.md) | — | ne v prostoru: všech 4 962 gramatik `A:B:Z` s q1–q4 a 0–1 krokem, role `first1`/`first2`/`sign`/`item`/`before`/`after` na prstencích 1, 3, 4; pásmo „nic“ na obou stránkách, nad rodinovou nulou na obou 0 gramatik, nejlepší gramatika přečte jen 0,24–0,31 slov | I284 | `scripts/bruteforcers/short_programs/word_grammar.py, word_grammar_control.py, word_grammar_family.py` |
 
 ## 2026-11-05
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [short_programs_w3ei](2026-11-04_short_programs_eiclocks/2026-11-05_short_programs_w3ei/README.md) | — | slabé | I279 | `scripts/bruteforcers/short_programs/short_programs_eiclock.py` |
 | [short_programs_w4rot](2026-11-04_short_programs_tworot/2026-11-05_short_programs_w4rot/README.md) | — | slabé | I280 | `scripts/bruteforcers/short_programs/short_programs_tworot.py` |
@@ -271,7 +271,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-04
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [envelope_ring_offsets](2026-11-04_envelope_ring_offsets/README.md) | — | ne pro kusy slova po jedné niti napříč prstenci (od ~30 % slov); pro programy lamače (kus na písmeno) bez síly; rozdělení disků nezúženo | I273 | `scripts/analysis/kolo/envelope_ring_offsets.py` |
 | [f66r_colops](2026-11-04_f66r_colops/README.md) | — | slabé (kontrola prošla; f66r nic nad náhodu, programy stránku nečtou) | I277 | `scripts/analysis/f66r/colops.py` |
@@ -287,7 +287,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-03
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [ei_wave2](2026-11-03_ei_wave2/README.md) | — | platí | I267 | `scripts/bruteforcers/short_programs/short_programs_ei.py` |
 | [ei_wheel](2026-11-03_ei_wheel/README.md) | — | zčásti | I265, I266 | `scripts/bruteforcers/short_programs/ei_wheel.py` |
@@ -297,7 +297,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-02
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [f58r_blind](2026-11-02_f58r_blind/README.md) | f58r_blind | nerozhodnuto | — | `scripts/bruteforcers/f58r_blind/f58r_blind.py` |
 | [lang_power](2026-11-02_lang_power/README.md) | — | platí | — | `scripts/analysis/lang_power.py` |
@@ -306,7 +306,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-11-01
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bench_flag](2026-11-01_bench_flag/README.md) | — | ne | I251, I252 | `scripts/analysis/kolo/bench_flag.py` |
 | [bench_ligature_opener](2026-11-01_bench_ligature_opener/README.md) | — | ne | I250 | `scripts/analysis/kolo/bench_ligature_opener.py` |
@@ -316,18 +316,18 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-31
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [analysis_remotefox_canon](2026-10-31_analysis_remotefox_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
-| [analysis_zl_canon](2026-10-31_analysis_zl_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_remotefox_canon](2026-10-31_analysis_remotefox_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_zl_canon](2026-10-31_analysis_zl_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
 | [neighbour_swap_steps](2026-10-31_neighbour_swap_steps/README.md) | — | ne | — | `scripts/analysis/slovo/neighbour_swap_steps.py` |
 
 ## 2026-10-30
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [analysis_remotefox_canon](2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
-| [analysis_zl_canon](2026-10-30_analysis_zl_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_remotefox_canon](2026-10-30_analysis_remotefox_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_zl_canon](2026-10-30_analysis_zl_canon/README.md) | — | description | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
 | [baterie_b](2026-10-30_baterie_b/README.md) | baterie_b | popis | I146, I161, I200, I201, I203, I204, I206, I207, I210 | `scripts/analysis/run_all.py` |
 | [analysis_remotefox_canon](2026-10-30_baterie_b/2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |
 | [analysis_zl_canon](2026-10-30_baterie_b/2026-10-30_analysis_zl_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |
@@ -335,7 +335,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-29
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [geo_readback2e](2026-10-29_geo_readback2e/README.md) | — | slabé / s výhradou | I246 | `scripts/bruteforcers/geo_readback/geo_readback2_floor.py` |
 | [geo_readback2e_controls](2026-10-29_geo_readback2e_controls/README.md) | — | slabé / s výhradou | I246 | nezapsáno |
@@ -343,7 +343,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-28
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [geo_readback2c_controls](2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/README.md) | geo_readback2 | ne / s výhradou | I238 | nezapsáno |
 | [geo_readback2c_floor](2026-10-27_geo_readback2/2026-10-28_geo_readback2c_floor/README.md) | geo_readback2 | — | — | nezapsáno |
@@ -361,7 +361,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-27
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bench_switch](2026-10-27_bench_switch/README.md) | — | ne / platí | I241 | `scripts/analysis/lavice/bench_switch.py` |
 | [geo_readback2_floor](2026-10-27_geo_readback2/2026-10-27_geo_readback2_floor/README.md) | geo_readback2 | — | — | `scripts/bruteforcers/geo_readback/geo_readback2_floor.py` |
@@ -381,7 +381,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-26
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [hruba_replace_strength](2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/README.md) | hruba_old | ne | I199 | `scripts/archive/analysis/hruba_replace_strength.py` |
 | [lamac_ramstav_fixed_control](2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/README.md) | lamac_ramstav | ne | I191 | `scripts/archive/lamac_ramstav.py` |
@@ -456,7 +456,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-25
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [lamac_ramstav_shift_control](2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/README.md) | lamac_ramstav | ne | I191 | `scripts/archive/lamac_ramstav.py` |
 | [sieve_survivor_read2](2026-10-24_sieve_survivor_read/2026-10-25_sieve_survivor_read2/README.md) | sieve_survivor_read | ne / s výhradou | I184 | `scripts/archive/sieve_survivor_read.py` |
@@ -473,7 +473,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-24
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [sieve_pool_check_m3](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/archive/sieve_pool.py` |
 | [sieve_pool_check_m3u](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/archive/sieve_pool.py` |
@@ -513,7 +513,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-23
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [kostra_p4c_readback](2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_readback/README.md) | kostra_p4c | slabé | — | `scripts/archive/analysis/kostra_p4c_readback.py` |
 | [kostra_p4c_readback_remotefox](2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_readback_remotefox/README.md) | kostra_p4c | — | — | `scripts/archive/analysis/kostra_p4c_readback.py` |
@@ -567,7 +567,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-22
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [hruba_s3c_prevring](2026-10-19_hruba_old/2026-10-22_hruba_s3c_prevring/README.md) | hruba_old | nerozhodnuto / s výhradou | I153 | nezapsáno |
 | [solver_kolo_motion](2026-10-21_solver/2026-10-22_solver_kolo_motion/README.md) | solver | slabé / s výhradou | I156 | `scripts/archive/solver_kolo_motion.py` |
@@ -601,7 +601,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-21
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [kostra_p2v3_k2c23copy4wholernearest](2026-10-16_kostra/2026-10-21_kostra_p2v3_k2c23copy4wholernearest/README.md) | kostra | ne / s výhradou | I144 | `scripts/archive/kostra.py` |
 | [kostra_p2v4_check](2026-10-16_kostra/2026-10-21_kostra_p2v4_check/README.md) | kostra | — | — | `scripts/archive/kostra.py` |
@@ -650,7 +650,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-20
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [kostra_checks_units](2026-10-16_kostra/2026-10-20_kostra_checks_units/README.md) | kostra | platí | I139 | `scripts/archive/kostra.py` |
 | [kostra_p2v2_rest](2026-10-18_kostra_p2v2/2026-10-20_kostra_p2v2_rest/README.md) | kostra_p2v2 | — | — | `scripts/archive/kostra.py` |
@@ -671,7 +671,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-19
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [sito_lang](2026-10-16_sito/2026-10-19_sito_lang/README.md) | sito | — | — | nezapsáno |
 | [sito_lang_sh](2026-10-16_sito/2026-10-19_sito_lang_sh/README.md) | sito | — | — | nezapsáno |
@@ -719,7 +719,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-18
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [kostra_p2v2nx_weak](2026-10-16_kostra/2026-10-18_kostra_p2v2nx_weak/README.md) | kostra | — | — | `scripts/archive/kostra.py` |
 | [kostra_alphabet_silent_none](2026-10-16_kostra_alphabet/2026-10-18_kostra_alphabet_silent_none/README.md) | kostra_alphabet | platí | — | `scripts/archive/kostra_alphabet.py` |
@@ -733,7 +733,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-17
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [f66r_rosetta_summary](2026-10-17_f66r_rosetta_summary/README.md) | — | rosetta ne / s výhradou | I129 | `scripts/archive/f66r_rosetta_summary.py` |
 | [kostra_inscription_report](2026-10-17_kostra_inscription_report/README.md) | — | ne / platí | I130 | `scripts/archive/kostra_inscription_report.py` |
@@ -747,7 +747,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-16
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [f66r_programs_c23_m5_k2](2026-10-16_f66r_programs_c23_m5_k2/README.md) | — | — | — | nezapsáno |
 | [f66r_programs_c23_m5_k4](2026-10-16_f66r_programs_c23_m5_k4/README.md) | — | — | — | nezapsáno |
@@ -773,7 +773,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-15
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [lamac_sito_plant](2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/README.md) | lamac_sito | ne | I122 | `scripts/archive/lamac_sito.py` |
 | [lamac_sito_summary](2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/README.md) | lamac_sito | ne | I122 | `scripts/archive/lamac_sito.py` |
@@ -781,7 +781,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-14
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [information_budget](2026-10-14_information_budget/README.md) | — | platí | I119 | `scripts/archive/analysis/information_budget.py` |
 | [lamac_teorie_proj_kalibrace](2026-10-14_lamac_teorie_proj_kalibrace/README.md) | — | s výhradou | I120 | `scripts/archive/lamac_teorie.py` |
@@ -789,7 +789,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-13
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [state_sudoku_position_latin](2026-10-12_state_sudoku/2026-10-13_state_sudoku_position_latin/README.md) | state_sudoku | — | — | `scripts/archive/state_sudoku.py` |
 | [state_sudoku_position_ofr](2026-10-12_state_sudoku/2026-10-13_state_sudoku_position_ofr/README.md) | state_sudoku | — | — | `scripts/archive/state_sudoku.py` |
@@ -817,7 +817,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-12
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bare_c_as_e](2026-10-12_bare_c_as_e/README.md) | — | — | — | `scripts/archive/analysis/bare_c_as_e.py` |
 | [bench_gallows_as_e](2026-10-12_bench_gallows_as_e/README.md) | — | sedí se složeninou | — | `scripts/archive/analysis/bench_gallows_as_e.py` |
@@ -866,7 +866,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-11
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [abeceda_table](2026-10-11_abeceda_table/README.md) | — | — | — | `scripts/figures/abeceda_table.py` |
 | [bare_c_figure](2026-10-11_bare_c_figure/README.md) | — | — | — | `scripts/figures/bare_c_figure.py` |
@@ -879,7 +879,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-10
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [f57v_aligned_pair](2026-10-10_f57v_aligned_pair/README.md) | — | — | — | `scripts/archive/analysis/f57v_aligned_pair.py` |
 | [f57v_empty_bands](2026-10-10_f57v_empty_bands/README.md) | — | — | — | `scripts/archive/analysis/f57v_empty_bands.py` |
@@ -905,7 +905,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-09
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [a_family](2026-10-09_a_family/README.md) | — | — | P52 | `scripts/archive/analysis/a_family.py` |
 | [alberti_formula_figure](2026-10-09_alberti_formula_figure/README.md) | — | — | — | `scripts/figures/alberti_formula_figure.py` |
@@ -933,11 +933,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-08
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [f57v_contained_words](2026-10-08_f57v_contained_words/README.md) | — | — | — | `scripts/figures/f57v_contained_words.py` |
 | [f57v_geometry_figure](2026-10-08_f57v_geometry_figure/README.md) | — | — | — | `scripts/archive/f57v_geometry_figure.py` |
-| [f57v_hook_shapes](2026-10-08_f57v_hook_shapes/README.md) | — | jeden tvar; čtení `r`/`s` arch nerozhodl / s výhradou | I79 | `scripts/archive/analysis/f57v_hook_shapes.py` |
+| [f57v_hook_shapes](2026-10-08_f57v_hook_shapes/README.md) | — | one shape; the sheet did not decide the reading `r`/`s` / s výhradou | I79 | `scripts/archive/analysis/f57v_hook_shapes.py` |
 | [f57v_odd_signs_figure](2026-10-08_f57v_odd_signs_figure/README.md) | — | — | — | `scripts/figures/f57v_odd_signs_figure.py` |
 | [f57v_quarter_words](2026-10-08_f57v_quarter_words/README.md) | — | slabé | I73 | `scripts/archive/analysis/f57v_quarter_words.py` |
 | [f57v_quarters](2026-10-08_f57v_quarters/README.md) | — | ne / ano / s výhradou | I62, I63 | `scripts/figures/f57v_quarters.py` |
@@ -980,21 +980,21 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-07
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [alphabet_figure](2026-10-07_alphabet_figure/README.md) | — | — | — | `scripts/figures/alphabet_figure.py` |
 | [doubled_start](2026-10-07_doubled_start/README.md) | — | platí | I47 | `scripts/archive/analysis/doubled_start.py` |
 | [ending_given_state](2026-10-07_ending_given_state/README.md) | — | — | I56 | `scripts/archive/analysis/ending_given_state.py` |
-| [f57v_mark_gaps](2026-10-07_f57v_mark_gaps/README.md) | — | nestojí dál / mezi obojím, blíž k položkám / s výhradou | I60, I87 | `scripts/archive/analysis/f57v_mark_gaps.py` |
+| [f57v_mark_gaps](2026-10-07_f57v_mark_gaps/README.md) | — | do not stand further / between both, closer to the items / s výhradou | I60, I87 | `scripts/archive/analysis/f57v_mark_gaps.py` |
 | [glyph_gaps](2026-10-07_glyph_gaps/README.md) | — | zčásti / s výhradou | I45 | `scripts/archive/analysis/glyph_gaps.py` |
 | [label_first_glyph_key](2026-10-07_label_first_glyph_key/README.md) | — | s výhradou | I48 | `scripts/archive/analysis/label_first_glyph_key.py` |
 | [line_glyph_reach](2026-10-07_line_glyph_reach/README.md) | — | otevřené / s výhradou | I59 | `scripts/archive/analysis/line_glyph_reach.py` |
 | [line_start_under](2026-10-07_line_start_under/README.md) | — | platí | I46 | `scripts/archive/analysis/line_start_under.py` |
 | [parts_given_states](2026-10-07_parts_given_states/README.md) | — | — | I57 | `scripts/archive/analysis/parts_given_states.py` |
 | [start_given_state](2026-10-07_start_given_state/README.md) | — | ne | I55 | `scripts/archive/analysis/start_given_state.py` |
-| [state_groups](2026-10-07_state_groups/README.md) | — | padá slabě | I50 | `scripts/archive/analysis/state_groups.py` |
-| [state_groups_power](2026-10-07_state_groups_power/README.md) | — | padá slabě | I50 | `scripts/archive/analysis/state_groups_power.py` |
-| [state_groups_power2](2026-10-07_state_groups_power2/README.md) | — | padá slabě | I50 | `scripts/archive/analysis/state_groups_power2.py` |
+| [state_groups](2026-10-07_state_groups/README.md) | — | falls weakly | I50 | `scripts/archive/analysis/state_groups.py` |
+| [state_groups_power](2026-10-07_state_groups_power/README.md) | — | falls weakly | I50 | `scripts/archive/analysis/state_groups_power.py` |
+| [state_groups_power2](2026-10-07_state_groups_power2/README.md) | — | falls weakly | I50 | `scripts/archive/analysis/state_groups_power2.py` |
 | [state_groups_search](2026-10-07_state_groups_search/README.md) | — | nerozhodnuto | I52 | `scripts/archive/analysis/state_groups_search.py` |
 | [state_kinds_size](2026-10-07_state_kinds_size/README.md) | — | — | I53 | `scripts/archive/analysis/state_kinds_size.py` |
 | [state_line_cycle](2026-10-07_state_line_cycle/README.md) | — | — | I51 | `scripts/archive/analysis/state_line_cycle.py` |
@@ -1003,11 +1003,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [theory_page_figures](2026-10-07_theory_page_figures/README.md) | — | — | I61 | `scripts/figures/theory_page_figures.py` |
 | [wheel_device_solver2](2026-10-07_wheel_device_solver2/README.md) | — | zčásti | I54 | `scripts/archive/wheel_device_solver2.py` |
 | [wheel_device_solver3](2026-10-07_wheel_device_solver3/README.md) | — | zčásti | I58 | `scripts/archive/wheel_device_solver3.py` |
-| [wheel_device_solver_scale](2026-10-07_wheel_device_solver_scale/README.md) | — | nestačilo | I49 | `scripts/archive/wheel_device_solver_scale.py` |
+| [wheel_device_solver_scale](2026-10-07_wheel_device_solver_scale/README.md) | — | not enough | I49 | `scripts/archive/wheel_device_solver_scale.py` |
 
 ## 2026-10-06
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [audit_korpusu](2026-10-06_audit_korpusu/README.md) | — | — | — | nezapsáno |
 | [f57v_mark_pairs](2026-10-06_f57v_mark_pairs/README.md) | — | — | I37 | `scripts/archive/analysis/f57v_mark_pairs.py` |
@@ -1049,11 +1049,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [wheel_device_step2](2026-10-06_wheel_device_step2/README.md) | — | — | I40 | `scripts/archive/wheel_device_step2.py` |
 | [wheel_device_trial](2026-10-06_wheel_device_trial/README.md) | — | — | I39 | `scripts/archive/wheel_device_trial.py` |
 | [wheel_skeleton](2026-10-06_wheel_skeleton/README.md) | — | — | I35 | `scripts/archive/analysis/wheel_skeleton.py` |
-| [word_bits](2026-10-06_word_bits/README.md) | — | šest desetin | A49 | `scripts/archive/analysis/word_bits.py` |
+| [word_bits](2026-10-06_word_bits/README.md) | — | six tenths | A49 | `scripts/archive/analysis/word_bits.py` |
 
 ## 2026-10-05
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [cut_classes](2026-10-05_cut_classes/README.md) | — | — | — | `scripts/archive/analysis/cut_classes.py` |
 | [cut_endings](2026-10-05_cut_endings/README.md) | — | — | — | `scripts/archive/analysis/cut_endings.py` |
@@ -1080,14 +1080,14 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [readers](2026-10-05_readers/README.md) | — | — | — | `scripts/archive/analysis/readers_1450.py` |
 | [readers_f57v](2026-10-05_readers_f57v/README.md) | — | — | — | `scripts/archive/analysis/readers_f57v.py` |
 | [seam_languages](2026-10-05_seam_languages/README.md) | — | — | — | `scripts/archive/analysis/seam_languages.py` |
-| [words_once](2026-10-05_words_once/README.md) | — | oprava po recenzi: platí užší věta | — | `scripts/archive/analysis/words_once.py` |
+| [words_once](2026-10-05_words_once/README.md) | — | correction after the review: the narrower sentence holds | — | `scripts/archive/analysis/words_once.py` |
 
 ## 2026-10-04
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
-| [line_start](2026-10-04_line_start/README.md) | — | dělá se to u většiny řádků | — | `scripts/archive/analysis/line_start.py` |
-| [marks_order](2026-10-04_marks_order/README.md) | — | řada to není | — | `scripts/archive/analysis/marks_order.py` |
+| [line_start](2026-10-04_line_start/README.md) | — | this is done in most lines | — | `scripts/archive/analysis/line_start.py` |
+| [marks_order](2026-10-04_marks_order/README.md) | — | it is not a sequence | — | `scripts/archive/analysis/marks_order.py` |
 | [marks_page](2026-10-04_marks_page/README.md) | — | — | — | `scripts/archive/analysis/marks_page.py` |
 | [rare_words](2026-10-04_rare_words/README.md) | — | — | — | `scripts/archive/analysis/rare_words.py` |
 | [recheck](2026-10-04_recheck/README.md) | — | — | — | `scripts/archive/analysis/recheck_exclusions.py` |
@@ -1097,7 +1097,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-03
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [cipher_marks](2026-10-03_cipher_marks/README.md) | — | padá | — | `scripts/archive/cipher_marks.py` |
 | [class_seam](2026-10-03_class_seam/README.md) | — | slabé | — | `scripts/archive/analysis/class_seam.py` |
@@ -1111,12 +1111,12 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [line_key_relations](2026-10-03_line_key_relations/README.md) | — | platí | — | `scripts/archive/analysis/line_key_relations.py` |
 | [line_letter](2026-10-03_line_letter/README.md) | — | platí | — | `scripts/archive/analysis/line_letter.py` |
 | [long_discs](2026-10-03_long_discs/README.md) | — | platí | A16 | `scripts/archive/analysis/long_discs.py` |
-| [machine_prism](2026-10-03_machine_prism/README.md) | — | padá | — | `scripts/archive/machine_prism.py` |
+| [machine_prism](2026-10-03_machine_prism/README.md) | — | falls | — | `scripts/archive/machine_prism.py` |
 | [machines_appended](2026-10-03_machines_appended/README.md) | — | — | — | `scripts/archive/machines_appended.py` |
-| [machines_edges](2026-10-03_machines_edges/README.md) | — | padá na slovníku; kostra řetězu sedí | — | `scripts/archive/machines_edges.py` |
+| [machines_edges](2026-10-03_machines_edges/README.md) | — | falls on the vocabulary; the skeleton of the chain fits | — | `scripts/archive/machines_edges.py` |
 | [machines_grille](2026-10-03_machines_grille/README.md) | — | — | — | `scripts/archive/machines_grille.py` |
-| [machines_labels](2026-10-03_machines_labels/README.md) | — | padá jako šifra; dva obstojí jako popis | — | `scripts/archive/machines_labels.py` |
-| [machines_words](2026-10-03_machines_words/README.md) | — | padá na délce slova | — | `scripts/archive/machines_words.py` |
+| [machines_labels](2026-10-03_machines_labels/README.md) | — | falls as a cipher; two hold up as a description | — | `scripts/archive/machines_labels.py` |
+| [machines_words](2026-10-03_machines_words/README.md) | — | falls on word length | — | `scripts/archive/machines_words.py` |
 | [naibbe_tests](2026-10-03_naibbe_tests/README.md) | — | — | — | `scripts/archive/analysis/naibbe_tests.py` |
 | [null_readings](2026-10-03_null_readings/README.md) | — | platí | — | `scripts/archive/analysis/null_readings.py` |
 | [owed_tests](2026-10-03_owed_tests/README.md) | — | platí | — | `scripts/archive/analysis/owed_tests.py` |
@@ -1129,7 +1129,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-02
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [agent_grammar](2026-10-02_agent_grammar/README.md) | — | platí | — | `scripts/archive/agent_samples.py` |
 | [cipher_family](2026-10-02_cipher_family/README.md) | — | padá / sedí ve čtyřech mírách, padá na slovníku | — | `scripts/archive/cipher_family.py` |
@@ -1159,7 +1159,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-10-01
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [gallows_split](2026-10-01_gallows_split/README.md) | — | platí | I9 | `scripts/archive/analysis/gallows_split.py` |
 | [homophone_scan](2026-10-01_homophone_scan/README.md) | — | platí | F12 | `scripts/archive/analysis/homophone_scan.py` |
@@ -1171,14 +1171,14 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 ## 2026-09-30
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [bruteforce](2026-09-30_bruteforce/README.md) | — | platí | — | `scripts/archive/bruteforce.py` |
 | [bruteforce2](2026-09-30_bruteforce2/README.md) | — | platí | — | nezapsáno |
 
 ## 2026-09-29
 
-| běh | rodina | verdikt | FAKTA | skript |
+| run | family | verdict | FAKTA | script |
 |---|---|---|---|---|
 | [forward_results](2026-09-29_forward_results/README.md) | — | platí | — | `scripts/forward.py` |
 | [period_results](2026-09-29_period_results/README.md) | — | — | — | nezapsáno |

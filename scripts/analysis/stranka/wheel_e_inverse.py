@@ -377,7 +377,7 @@ def run(setting: sources.Sources) -> result.Result:
             numbers=tuple(numbers),
             null="krok 2 neběžel",
             check=result.Check(None, "krok 2 neběžel, kontrola se nedělala."),
-            verdict="ne" if both == 0 else "nerozhodnuto",
+            verdict=result.NO if both == 0 else result.UNDECIDED,
             facts=("I224",),
             reads="zapsané EVA hlavní podoby slova (počet `e` vůči kostře, počet `i` v rodině `a`; profil abecedy se neuplatní), délky slov rukou pro tvar plantu; latina z box.sources.corpora",
             banner=found["banner"],

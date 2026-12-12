@@ -122,7 +122,7 @@ def run(setting: box_sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null=f"položky kola rozdané znovu v prstenci, a navíc řada v náhodném pořadí ({DRAWS} losů každá)",
         check=result.Check(True, "vlastní slova prstence 3 vyjdou jako celé položky a rám najde `okeeod` po `o d` a `lkeeol` po `l o` (jinak by skript spadl), prošla.", bounds=(result.bound('own words whole', 1.0, '>= 1', label='vlastní slova prstence 3 celými položkami (bez losu)', sigma=0.0),)),
-        verdict="ne" if all(n.value == 0 for n in numbers if n.name.startswith("rules over 3")) else "nerozhodnuto",
+        verdict=result.NO if all(n.value == 0 for n in numbers if n.name.startswith("rules over 3")) else result.UNDECIDED,
         facts=("I197",),
         reads="200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)",
         banner=box_sources.banner(text),

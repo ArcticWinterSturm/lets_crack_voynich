@@ -28,7 +28,12 @@ from box.result.result import czech
 from box.result.result import Number
 from box.result.result import Result
 from box.result.result import BORDERLINE
+from box.result.result import CHECK_FAILED
+from box.result.result import CRASHED
+from box.result.result import DESCRIPTION
+from box.result.result import NO_DECIDING_NUMBER
 from box.result.result import UNREPEATED
+from box.result.result import WITH_MARGIN
 
 TOML = "analysis_results.toml"
 MARKDOWN = "analysis.md"
@@ -37,7 +42,7 @@ PREFIX = "_analysis_"
 SHOWN_MOVES = 4
 TIMED_RUN = {"started", "seconds", "previous"}
 TIMED_RESULT = {"started", "seconds"}
-TRANSCRIPTION_WORDS = {"remotefox": "jeho čtení tam, kde stránku přečetl (f49v, f66r), jinde ZL", "zl": "ZL všude"}
+TRANSCRIPTION_WORDS = {"remotefox": "his reading where he read the page (f49v, f66r), ZL elsewhere", "zl": "ZL everywhere"}
 
 
 def folder_name(day: datetime.date, transcription: str, alphabet: str) -> str:
@@ -110,21 +115,21 @@ def write(folder: Path, run: dict, results: list[Result], previous: Path | None)
 
 def markdown(run: dict, results: list[Result], old: tuple[dict, list[Result]] | None) -> str:
     lines = [
-        f"# Baterie analýz: {run['transcription']}, abeceda {run['alphabet']}",
+        f"# Battery of analyses: {run['transcription']}, alphabet {run['alphabet']}",
         "",
         header_sentence(run, results),
         "",
     ]
     if run.get("skipped"):
-        lines += [f"Pod abecedou {run['alphabet']} vynechané, protože čtou zapsané EVA nebo atlas v pevném čtení a profil abecedy se jich netýká (jejich čísla jsou v běhu pod canon): {', '.join(run['skipped'])}.", ""]
+        lines += [f"Skipped under the alphabet {run['alphabet']} because they read written EVA or the atlas in a fixed reading and the alphabet profile does not concern them (their numbers are in the run under canon): {', '.join(run['skipped'])}.", ""]
     if old is None:
-        lines += ["První běh baterie: není s čím srovnat.", ""]
+        lines += ["The first run of the battery: nothing to compare with.", ""]
     else:
         against = run["previous"]
-        lines += [f"## Co se změnilo proti běhu {against}", ""]
+        lines += [f"## What changed against the run {against}", ""]
         lines += changes(old[1], results, run.get("skipped", ()))
         lines.append("")
-    lines += ["## Výsledky", ""]
+    lines += ["## Results", ""]
     lines += [said(result) for result in results]
     return "\n".join(lines) + "\n"
 
@@ -132,19 +137,19 @@ def markdown(run: dict, results: list[Result], old: tuple[dict, list[Result]] | 
 def header_sentence(run: dict, results: list[Result]) -> str:
     seconds = sum(r.seconds for r in results if not math.isnan(r.seconds))
     failed = sum(1 for r in results if control_failed(r))
-    broken = sum(1 for r in results if r.verdict == "spadla")
+    broken = sum(1 for r in results if r.verdict == CRASHED)
     sentence = (
-        f"Běh {run['started']} (commit `{run['commit']}`), {len(results)} analýz za {duration(seconds)}"
-        f"{', jen lehké (--fast)' if run.get('fast') else ''}. Text: {TRANSCRIPTION_WORDS.get(run['transcription'], run['transcription'])}; "
-        f"abeceda {run['alphabet']} (sha256 {run['alphabet_sha'][:12]})."
+        f"Run {run['started']} (commit `{run['commit']}`), {len(results)} analyses in {duration(seconds)}"
+        f"{', light ones only (--fast)' if run.get('fast') else ''}. Text: {TRANSCRIPTION_WORDS.get(run['transcription'], run['transcription'])}; "
+        f"alphabet {run['alphabet']} (sha256 {run['alphabet_sha'][:12]})."
     )
     if failed or broken:
-        sentence += f" Kontrola neprošla u {failed}, spadlo {broken}: jejich čísla nejsou fakt."
+        sentence += f" The check failed in {failed}, {broken} crashed: their numbers are not a fact."
     borderline = sum(1 for r in results if r.verdict in (BORDERLINE, UNREPEATED))
     if borderline:
-        sentence += f" Hraničních {borderline}: kontrola stojí blízko svého prahu, jejich výsledek není fakt."
-    sentence += f" Kontrola platí, jen když projde s rezervou (rozhodující číslo aspoň {czech(MARGIN)} σ od prahu), nebo na hranici ve většině z 5 nezávislých losů; to druhé je „hraniční“, ne fakt."
-    return sentence + f" Celý výpis každé analýzy leží vedle jako `<jméno>_run.txt`, čísla pro agenty v `{TOML}`."
+        sentence += f" Borderline {borderline}: the check stands near its threshold, their result is not a fact."
+    sentence += f" A check holds only when it passes with a margin (the deciding number at least {czech(MARGIN)} σ from the threshold), or on the line in most of 5 independent draws; the latter is \"borderline\", not a fact."
+    return sentence + f" The whole printout of every analysis lies beside it as `<name>_run.txt`, the numbers for the agents in `{TOML}`."
 
 
 def changes(old: list[Result], new: list[Result], skipped=()) -> list[str]:
@@ -154,23 +159,23 @@ def changes(old: list[Result], new: list[Result], skipped=()) -> list[str]:
     for result in new:
         was = before.pop(result.name, None)
         if was is None:
-            lines.append(f"- **{result.title}:** nová v baterii.")
+            lines.append(f"- **{result.title}:** new in the battery.")
             continue
 
         moved = moved_numbers(was, result)
         if len(moved) > SHOWN_MOVES:
-            moved = moved[:SHOWN_MOVES] + [f"a {len(moved) - SHOWN_MOVES} dalších čísel (v {TOML})"]
+            moved = moved[:SHOWN_MOVES] + [f"and {len(moved) - SHOWN_MOVES} more numbers (in {TOML})"]
         if was.verdict != result.verdict:
-            moved.append(f"verdikt {was.verdict} → {result.verdict}")
+            moved.append(f"verdict {was.verdict} → {result.verdict}")
         if was.check.passed != result.check.passed:
-            moved.append(f"kontrola {control_word(was.check.passed)} → {control_word(result.check.passed)}")
+            moved.append(f"check {control_word(was.check.passed)} → {control_word(result.check.passed)}")
         if moved:
             lines.append(f"- **{result.title}:** " + "; ".join(moved) + ".")
         else:
             still.append(result.title)
-    lines += [f"- **{result.title}:** v tomto běhu chybí." for result in before.values()]
+    lines += [f"- **{result.title}:** missing from this run." for result in before.values()]
     if still:
-        lines.append(f"- Beze změny ({len(still)}): {', '.join(still)}.")
+        lines.append(f"- Unchanged ({len(still)}): {', '.join(still)}.")
     return lines
 
 
@@ -180,7 +185,7 @@ def moved_numbers(old: Result, new: Result) -> list[str]:
     for number in (*new.numbers, *new.check.numbers):
         before = was.get(number.name)
         if before is None:
-            out.append(f"{number.label or number.name} nově {czech(number.value)}{unit(number)}")
+            out.append(f"{number.label or number.name} now {czech(number.value)}{unit(number)}")
         elif czech(before.value) != czech(number.value):
             out.append(f"{number.label or number.name} {czech(before.value)} → {czech(number.value)}{unit(number)}")
     return out
@@ -189,15 +194,15 @@ def moved_numbers(old: Result, new: Result) -> list[str]:
 def said(result: Result) -> str:
     """The sentence of one analysis: title, FAKTA codes, verdict, the sentence, the control."""
     codes = f" ({', '.join(result.facts)})" if result.facts else ""
-    if result.verdict == "spadla":
-        return f"- ✖ **{result.title}**{codes}: spadla, výsledek není; chyba ve `{result.log}`."
+    if result.verdict == CRASHED:
+        return f"- ✖ **{result.title}**{codes}: crashed, no result; the error is in `{result.log}`."
     check = result.check
     failed = control_failed(result)
     borderline = result.verdict in (BORDERLINE, UNREPEATED)
     mark = "⚠ " if failed else "◐ " if borderline else ""
-    word = f"{result.verdict}, ne fakt" if borderline else result.verdict
-    control = f" Kontrola: {check.what}" if check.what else ""
-    flag = " Kontrola neprošla, čísla nejsou fakt." if failed else ""
+    word = f"{result.verdict}, not a fact" if borderline else result.verdict
+    control = f" Check: {check.what}" if check.what else ""
+    flag = " The check failed, the numbers are not a fact." if failed else ""
     return f"- {mark}**{result.title}**{codes}, {word}: {result.sentence}{control}{margin_said(result)}{flag}"
 
 
@@ -205,26 +210,26 @@ def control_failed(result: Result) -> bool:
     """The control failed: by the borderline rule, or plainly (not near the threshold, or no margin measured)."""
     if result.verdict in (BORDERLINE, UNREPEATED):
         return False
-    return result.verdict == "kontrola neprošla" or result.check.passed is False
+    return result.verdict == CHECK_FAILED or result.check.passed is False
 
 
 def margin_said(result: Result) -> str:
-    """What the battery's borderline rule found, in Czech; empty for a control with a margin or none."""
+    """What the battery's borderline rule found; empty for a control with a margin or none."""
     check = result.check
-    if check.standing == "bez rozhodujícího čísla":
-        return " Rezerva kontroly se neměří (analýza neudává rozhodující číslo)."
-    if check.standing in ("", "s rezervou"):
+    if check.standing == NO_DECIDING_NUMBER:
+        return " The margin of the check is not measured (the analysis gives no deciding number)."
+    if check.standing in ("", WITH_MARGIN):
         return ""
 
     nearest = check.nearest()
-    where = f" Kontrola je na hranici: {nearest.label or nearest.name} {czech(nearest.value)} proti prahu {nearest.op} {czech(nearest.threshold)}, rezerva {czech(check.margin())} σ (s rezervou až od {czech(MARGIN)} σ)"
-    own = f"; v registrovaném losu analýza řekla „{result.analysis_verdict}“"
+    where = f" The check is on the boundary: {nearest.label or nearest.name} {czech(nearest.value)} against the threshold {nearest.op} {czech(nearest.threshold)}, margin {czech(check.margin())} σ (with a margin only from {czech(MARGIN)} σ)"
+    own = f"; in the registered draw the analysis said \"{result.analysis_verdict}\""
     if check.standing == UNREPEATED:
-        return f"{where}; drahá analýza, losy se neopakovaly: hraniční, ne fakt{own}."
+        return f"{where}; an expensive analysis, the draws were not repeated: borderline, not a fact{own}."
     times = sum(check.repeats)
     if check.standing == BORDERLINE:
-        return f"{where}; v {len(check.repeats)} nezávislých losech prošla {times}×: hraniční, ne fakt{own}."
-    return f"{where}; v {len(check.repeats)} nezávislých losech prošla jen {times}×{own}."
+        return f"{where}; in {len(check.repeats)} independent draws it passed {times}×: borderline, not a fact{own}."
+    return f"{where}; in {len(check.repeats)} independent draws it passed only {times}×{own}."
 
 
 def readme(folder: Path, run: dict, results: list[Result]) -> str:
@@ -232,18 +237,18 @@ def readme(folder: Path, run: dict, results: list[Result]) -> str:
     header = {
         "jmeno": folder.name.split("_", 1)[1],
         "datum": run["date"],
-        "datum_zdroj": "běh baterie",
+        "datum_zdroj": "battery run",
         "rodina": "",
-        "co": f"Baterie analýz ({len(results)}), text {run['transcription']}, abeceda {run['alphabet']}",
-        "otazka": "Současný pohled analýzami na rukopis: každá analýza jednou větou s kontrolou, změny proti minulému běhu.",
-        "mira": "každá analýza svou (analysis_results.toml)",
-        "nula": "každá analýza svou",
-        "kontrola": f"u každé analýzy zvlášť; neprošla u {sum(1 for r in results if control_failed(r))} z {len(results)}, hraniční u {sum(1 for r in results if r.verdict in (BORDERLINE, UNREPEATED))}",
+        "co": f"Battery of analyses ({len(results)}), text {run['transcription']}, alphabet {run['alphabet']}",
+        "otazka": "The current view of the manuscript through the analyses: every analysis in one sentence with its check, the changes against the last run.",
+        "mira": "each analysis its own (analysis_results.toml)",
+        "nula": "each analysis its own",
+        "kontrola": f"per analysis; failed in {sum(1 for r in results if control_failed(r))} of {len(results)}, borderline in {sum(1 for r in results if r.verdict in (BORDERLINE, UNREPEATED))}",
         "skript": "scripts/analysis/run_all.py",
         "skripty": ["scripts/analysis/run_all.py", *sorted({result.script for result in results if result.script})],
         "commit": run["commit"],
-        "verdikt": "popis",
-        "vysledek": f"{len(results)} analýz, přehled v {MARKDOWN}",
+        "verdikt": DESCRIPTION,
+        "vysledek": f"{len(results)} analyses, overview in {MARKDOWN}",
         "zdroj_vysledku": MARKDOWN,
         "fakta": facts,
         "soubory": [TOML, MARKDOWN, *(result.log for result in results if result.log)],
@@ -252,7 +257,7 @@ def readme(folder: Path, run: dict, results: list[Result]) -> str:
     }
     body = "\n".join(f"{key} = {toml_value(value)}" for key, value in header.items())
     title = folder.name.replace("_", " ", 1)
-    return f"# {title}\n\n```toml\n{body}\n```\n\nPřehled pro RemoteFoxe: [{MARKDOWN}]({MARKDOWN}). Čísla pro agenty: [{TOML}]({TOML}).\n"
+    return f"# {title}\n\n```toml\n{body}\n```\n\nOverview for RemoteFox: [{MARKDOWN}]({MARKDOWN}). Numbers for the agents: [{TOML}]({TOML}).\n"
 
 
 def to_toml(run: dict, results: list[Result]) -> str:
@@ -297,7 +302,7 @@ def toml_value(value) -> str:
 
 
 def control_word(passed: bool | None) -> str:
-    return "žádná" if passed is None else "prošla" if passed else "neprošla"
+    return "none" if passed is None else "passed" if passed else "failed"
 
 
 def unit(number: Number) -> str:

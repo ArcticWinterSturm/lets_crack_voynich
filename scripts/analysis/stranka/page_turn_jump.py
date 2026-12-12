@@ -134,13 +134,13 @@ def run(setting: sources.Sources) -> result.Result:
     kinds = set(words.values())
     passed = found["passed"]
     if kinds == {"undecided"}:
-        verdict = "nerozhodnuto"
+        verdict = result.UNDECIDED
     elif kinds == {jump}:
-        verdict = "platí"
+        verdict = result.HOLDS
     elif jump not in kinds and "undecided" not in kinds:
-        verdict = "ne"
+        verdict = result.NO
     else:
-        verdict = "zčásti"
+        verdict = result.PARTLY
     czech_word = {"undecided": "nerozhodnuto", jump: "skok (nastavení po stránce)"}
     said = "; ".join(f"ruka {h} {czech_word.get(w, 'spojitost přes obrátku')}" for h, w in words.items())
     zs = " / ".join(result.czech(leaves[f"hand {h}"]["z leaf"]) for h in cu.HANDS)
@@ -152,7 +152,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="dvojice náhodných stránek ruky (20 losů) a slova přeházená přes ruku",
         check=result.Check(passed, "latina s e nastaveným po stránce musí dát skok, se driftem spojitost, po slově nic (list, tvary rukou 1 a 2): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict=verdict if passed else "kontrola neprošla",
+        verdict=verdict if passed else result.CHECK_FAILED,
         facts=(),
         reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem",
         banner=found["banner"],

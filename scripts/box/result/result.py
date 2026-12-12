@@ -18,36 +18,43 @@ from dataclasses import dataclass
 from box.result.margin import Bound
 from box.result.margin import MARGIN
 
-BORDERLINE = "hraniční"
-UNREPEATED = "hraniční (neopakováno)"
-LEGACY = {
-    "platí": "holds",
-    "ne": "no",
-    "slabé": "weak",
-    "zčásti": "partly",
-    "nerozhodnuto": "undecided",
-    "popis": "description",
-    "kontrola neprošla": "check failed",
-    "hraniční": "borderline",
-    "hraniční (neopakováno)": "borderline (not repeated)",
-    "spadla": "crashed",
-    "s rezervou": "with margin",
-    "na hranici, neprošla": "on the line (failed)",
-    "bez rozhodujícího čísla": "no deciding number",
-}
-VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "popis", "kontrola neprošla", BORDERLINE, UNREPEATED, "spadla") + (
-    "holds", "no", "weak", "partly", "undecided", "description", "check failed", "borderline", "borderline (not repeated)", "crashed"
-)
-STANDINGS = ("", "s rezervou", BORDERLINE, UNREPEATED, "na hranici, neprošla", "bez rozhodujícího čísla") + (
-    "with margin", "borderline", "borderline (not repeated)", "on the line (failed)", "no deciding number"
-)
+HOLDS = "holds"
+NO = "no"
+WEAK = "weak"
+PARTLY = "partly"
+UNDECIDED = "undecided"
+DESCRIPTION = "description"
+CHECK_FAILED = "check failed"
+BORDERLINE = "borderline"
+UNREPEATED = "borderline (not repeated)"
+CRASHED = "crashed"
+VERDICTS = (HOLDS, NO, WEAK, PARTLY, UNDECIDED, DESCRIPTION, CHECK_FAILED, BORDERLINE, UNREPEATED, CRASHED)
+WITH_MARGIN = "with margin"
+ON_THE_LINE = "on the line (failed)"
+NO_DECIDING_NUMBER = "no deciding number"
+STANDINGS = ("", WITH_MARGIN, BORDERLINE, UNREPEATED, ON_THE_LINE, NO_DECIDING_NUMBER)
 REPEATS = 5
 CONTROL_VERDICTS = {
-    "holds": "platí",
-    "no": "ne",
-    "weak": "slabé",
-    "undecided": "nerozhodnuto",
-    "control failed": "kontrola neprošla",
+    "holds": HOLDS,
+    "no": NO,
+    "weak": WEAK,
+    "undecided": UNDECIDED,
+    "control failed": CHECK_FAILED,
+}
+LEGACY = {
+    "platí": HOLDS,
+    "ne": NO,
+    "slabé": WEAK,
+    "zčásti": PARTLY,
+    "nerozhodnuto": UNDECIDED,
+    "popis": DESCRIPTION,
+    "kontrola neprošla": CHECK_FAILED,
+    "hraniční": BORDERLINE,
+    "hraniční (neopakováno)": UNREPEATED,
+    "spadla": CRASHED,
+    "s rezervou": WITH_MARGIN,
+    "na hranici, neprošla": ON_THE_LINE,
+    "bez rozhodujícího čísla": NO_DECIDING_NUMBER,
 }
 COSTS = ("light", "heavy")
 
@@ -178,10 +185,13 @@ class Result:
     @classmethod
     def from_dict(cls, data: dict) -> Result:
         values = dict(data)
+        for key in ("verdict", "analysis_verdict"):
+            values[key] = LEGACY.get(values.get(key, ""), values.get(key, ""))
         values["numbers"] = tuple(Number(**number) for number in values.get("numbers", ()))
         check = dict(values["check"])
         check.setdefault("passed", None)
         check.pop("margin", None)
+        check["standing"] = LEGACY.get(check.get("standing", ""), check.get("standing", ""))
         check["numbers"] = tuple(Number(**number) for number in check.get("numbers", ()))
         check["bounds"] = tuple(Bound(**found) for found in check.get("bounds", ()))
         check["repeats"] = tuple(check.get("repeats", ()))
@@ -261,20 +271,20 @@ def borderline(found: Result, repeats: list[Result] | None) -> Result:
     The battery's rule for a control near its threshold (RemoteFox 30 Oct 2026: a control holds only when it passes
     with a margin or in the majority of several independent draws; a borderline result is marked so, not as a fact).
     With a margin (or no control, or a crash) the verdict stays. Near the threshold: repeats are the same analysis in
-    the draws of salts 1 to REPEATS; passed in their majority -> "hraniční", else "kontrola neprošla"; repeats None
-    (a heavy analysis, not repeated) -> "hraniční (neopakováno)". analysis_verdict keeps the analysis's own word.
+    the draws of salts 1 to REPEATS; passed in their majority -> "borderline", else "check failed"; repeats None
+    (a heavy analysis, not repeated) -> "borderline (not repeated)". analysis_verdict keeps the analysis's own word.
 
     Raises:
         ValueError: Repeats whose deciding numbers are all the original's (the salt reached no draw of the control).
     """
     kept = dataclasses.replace(found, analysis_verdict=found.verdict)
     check = found.check
-    if found.verdict == "spadla" or check.passed is None:
+    if found.verdict == CRASHED or check.passed is None:
         return kept
     if not check.bounds:
-        return dataclasses.replace(kept, check=dataclasses.replace(check, standing="bez rozhodujícího čísla"))
+        return dataclasses.replace(kept, check=dataclasses.replace(check, standing=NO_DECIDING_NUMBER))
     if not check.near():
-        return dataclasses.replace(kept, check=dataclasses.replace(check, standing="s rezervou"))
+        return dataclasses.replace(kept, check=dataclasses.replace(check, standing=WITH_MARGIN))
     if repeats is None:
         return dataclasses.replace(kept, verdict=UNREPEATED, check=dataclasses.replace(check, standing=UNREPEATED))
 
@@ -283,6 +293,6 @@ def borderline(found: Result, repeats: list[Result] | None) -> Result:
         raise ValueError(f"{found.name}: the {len(repeats)} draws of other salts gave the very numbers of the control: the salt reached none of its draws")
     passes = tuple(bool(again.check.passed) for again in repeats)
     majority = sum(passes) * 2 > len(passes)
-    standing = BORDERLINE if majority else "na hranici, neprošla"
+    standing = BORDERLINE if majority else ON_THE_LINE
     repeated = dataclasses.replace(check, repeats=passes, repeat_margins=tuple(again.check.margin() for again in repeats), standing=standing)
-    return dataclasses.replace(kept, verdict=BORDERLINE if majority else "kontrola neprošla", check=repeated)
+    return dataclasses.replace(kept, verdict=BORDERLINE if majority else CHECK_FAILED, check=repeated)

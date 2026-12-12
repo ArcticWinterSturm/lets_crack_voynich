@@ -494,7 +494,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers.append(result.Number(f"plant z {group}", result.row_value(control_run, "plant", "z"), "", f"z zasazeného skoku `{group}` (medián)"))
     passed = {group: not v.failed for group, v in verdicts.items()}
     words = {result.from_control(verdicts[group].word) for group in GROUPS if passed[group]}
-    verdict = "kontrola neprošla" if not words else words.pop() if len(words) == 1 else "nerozhodnuto"
+    verdict = result.CHECK_FAILED if not words else words.pop() if len(words) == 1 else result.UNDECIDED
     said = "; ".join(f"`{g}` z " + " / ".join(result.czech(result.row_value(runs[g], f"hand {h}", "z")) for h in HANDS) for g in ("q", "sh"))
     under = ", ".join(f"`{g}`" for g in GROUPS if not passed[g])
     return result.Result(

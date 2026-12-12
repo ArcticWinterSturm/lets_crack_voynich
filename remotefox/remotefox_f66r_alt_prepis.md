@@ -4,7 +4,7 @@ Folio f66r as RemoteFox read it himself from paper, sign by sign, regardless of 
 
 ![Folio f66r, the second half of the sheet with the wheel](images/teorie/f66r_sken.jpg)
 
-## Přepis
+## Transcription
 
 ```
 rary    y     |p|daiin       oteedy      op(ch)edy       (ch)ap      (ch)ef(ch)y   (sh)ddy     yp(ch)es     (ch)olp(ch)d    okedals

@@ -3,9 +3,9 @@ README of every folder of data/results/ and the catalog data/results/README.md.
 
 fill:    a README.md for every leaf folder and every family folder the data move (data_move.py) made, filled by
          machine: the header is the first ```toml block (what, question, measure, null, control from the producing
-         script's docstring, its old data paths rewritten by the move map; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` of
+         script's docstring, its old data paths rewritten by the move map; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` / `**Result:**` of
          docs/archiv/EXPERIMENTY_do_2026-10-29.md / remotefox/remotefox_analyza_kola_pokusy.md sections that name the folder's files;
-         date and commit from git, as the data manifest has them); what cannot be found is "nezapsáno". A README
+         date and commit from git, as the data manifest has them); what cannot be found is "not written" ("nezapsáno" in older READMEs is read the same). A README
          whose header says anything but vyplneno = "auto…" is left alone.
 catalog: data/results/README.md, a table by day built only from the headers of the READMEs, so it serves results
          written later by the protocol too.
@@ -41,10 +41,11 @@ log = logging.getLogger("results_readme")
 
 ROOT = Path(__file__).resolve().parents[3]
 RESULTS = ROOT / "data/results"
-NOT_WRITTEN = "nezapsáno"
-NOT_WRITTEN_FORMS = frozenset({"nezapsáno", "not written"})
-VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo", "holds", "no", "weak", "partly", "undecided", "withdrawn")
-FACT_VERDICT = {"✔": "platí", "✖": "ne", "⚠": "s výhradou"}
+NOT_WRITTEN = "not written"
+NOT_WRITTEN_FORMS = frozenset({NOT_WRITTEN, "nezapsáno"})
+VERDICTS = ("holds", "no", "weak", "partly", "undecided", "withdrawn", "platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo")
+FACT_VERDICT = {"✔": "holds", "✖": "no", "⚠": "with reservations"}
+FILES_LABELS = ("**Files:**", "**Soubory:**")
 RESULT_LABELS = ("**Výsledek:**", "**Result:**")
 RESULT_BOLD_LABELS = ("**Výsledek: ", "**Result: ")
 WRITEUPS = ("docs/archiv/EXPERIMENTY_do_2026-10-29.md", "remotefox/remotefox_analyza_kola_pokusy.md")
@@ -178,10 +179,10 @@ def most_common_script(records: list[dict]) -> str:
 
 def describe_date_source(record: dict) -> str:
     if record["datum_zdroj"] == "git":
-        return f"git: commit {record['commit']}, který přidal nejstarší soubor"
+        return f"git: commit {record['commit']}, which added the oldest file"
     if record["datum_zdroj"] == "mtime":
-        return "mtime nejstaršího souboru (neverzovaný)"
-    return f"mtime nejstaršího souboru (v gitu až od počátečního importu {record['commit']})"
+        return "mtime of the oldest file (not versioned)"
+    return f"mtime of the oldest file (in git only since the initial import {record['commit']})"
 
 
 def read_docstring(script: str) -> dict[str, str]:
@@ -236,7 +237,7 @@ class Writeup:
 
 
 def load_writeups() -> list[Writeup]:
-    """Sections with **Výsledek:** and the paths their **Soubory:** line names in code."""
+    """Sections with **Výsledek:** (or **Result:**) and the paths their **Files:** (or **Soubory:**) line names in code."""
     found = []
     for document in WRITEUPS:
         heading, result = "", ""
@@ -249,7 +250,7 @@ def load_writeups() -> list[Writeup]:
             elif line.startswith(RESULT_BOLD_LABELS):
                 label = next(label for label in RESULT_BOLD_LABELS if line.startswith(label))
                 result = "**" + line[len(label) :].strip()
-            elif line.startswith("**Soubory:**") and result:
+            elif line.startswith(FILES_LABELS) and result:
                 files = {span.strip().rstrip("/") for span in CODE_SPAN.findall(line)}
                 found.append(Writeup(document, heading, result, files))
 
@@ -303,7 +304,7 @@ def describe_result(codes: list[str], facts: dict[str, dict], sections: list[Wri
 
         numbers = f" ({plain(fact['cisla'])})" if fact.get("cisla") else ""
         texts.append(f"{code}: {plain(fact['fakt'])}{numbers}")
-        verdicts.append("staženo" if fact.get("stazeno") else FACT_VERDICT.get(fact.get("stav", "")[:1], ""))
+        verdicts.append("withdrawn" if fact.get("stazeno") else FACT_VERDICT.get(fact.get("stav", "")[:1], ""))
         sources.append(f"docs/fakta/fakta.toml {code}")
     if not texts:
         return NOT_WRITTEN, "", ""
@@ -349,8 +350,8 @@ def family_header(
         scripts = sorted({record["skript"] for leaf in inside for record in leaf.records if record["skript"]})
         script = next((s for s in scripts if Path(s).stem == family), scripts[0] if scripts else "")
         docstring = read_docstring(script)
-        title = f"série skriptu {script}" if script else f"série {family}"
-        description, source = docstring.get("co", NOT_WRITTEN), f"série běhů téhož skriptu ({script or NOT_WRITTEN})"
+        title = f"series of the script {script}" if script else f"series {family}"
+        description, source = docstring.get("co", NOT_WRITTEN), f"a series of runs of the same script ({script or NOT_WRITTEN})"
 
     header = {
         "id": family,
@@ -371,12 +372,12 @@ def family_header(
 
 def leaf_prose(leaf: Leaf, header: dict) -> str:
     lines = [
-        f"{header['co']}" if header["co"] not in NOT_WRITTEN_FORMS else "Co to je: nezapsáno.",
+        f"{header['co']}" if header["co"] not in NOT_WRITTEN_FORMS else "What it is: not written.",
         "",
-        "Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu "
-        "skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. "
+        "Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check "
+        "from the docstring of the script, result and verdict from the FAKTA rows and the write-ups of experiments that name the files, date and commit from git. "
         + (
-            "Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není."
+            "There is no result in FAKTA nor in a write-up of an experiment that would name the files."
             if header["vysledek"] in NOT_WRITTEN_FORMS
             else ""
         ),
@@ -396,13 +397,13 @@ def files_line(folder: str, files: dict[str, bool]) -> str:
         else:
             shown[name] = in_git
     listed = [f"[{name}]({name})" if in_git else f"`{name}`" for name, in_git in list(shown.items())[:LISTED_FILES]]
-    more = f" a dalších {len(shown) - LISTED_FILES}" if len(shown) > LISTED_FILES else ""
-    return "Soubory: " + ", ".join(listed) + more + "."
+    more = f" and {len(shown) - LISTED_FILES} more" if len(shown) > LISTED_FILES else ""
+    return "Files: " + ", ".join(listed) + more + "."
 
 
 def family_prose(path: str, leaves: dict[str, Leaf]) -> str:
-    lines = ["Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.", ""]
-    lines += ["| datum | běh | verdikt | FAKTA |", "|---|---|---|---|"]
+    lines = ["Family envelope: runs of one family of jobs or a series of the same script, each in its own folder.", ""]
+    lines += ["| date | run | verdict | FAKTA |", "|---|---|---|---|"]
     for leaf in sorted(leaf for leaf in leaves if posixpath.dirname(leaf) == path):
         header = read_header(ROOT / leaf / "README.md") or {}
         day, name = DAY.match(posixpath.basename(leaf)).groups()
@@ -478,18 +479,18 @@ def write_catalog() -> None:
         by_day[day].append((folder, header))
     written = sum(1 for _, _, header in rows if header.get("vysledek", NOT_WRITTEN) not in NOT_WRITTEN_FORMS)
     lines = [
-        "# Výsledky",
+        "# Results",
         "",
         (
-            "Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem "
-            "`scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: "
-            "`YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`."
+            "Catalog of the folders of `data/results/`, generated from the headers of their README (the first `toml` block) by "
+            "`scripts/tools/refaktor/results_readme.py catalog`; not written by hand. A folder = one run: "
+            "`YYYY-MM-DD_name/`, several runs of one family in an envelope `YYYY-MM-DD_family/YYYY-MM-DD_name/`."
         ),
         "",
-        f"{len(rows)} běhů, {families} obalů rodin; výsledek zapsaný u {written}, „nezapsáno“ u {len(rows) - written}.",
+        f"{len(rows)} runs, {families} family envelopes; result written for {written}, \"not written\" for {len(rows) - written}.",
     ]
     for day in sorted(by_day, reverse=True):
-        lines += ["", f"## {day}", "", "| běh | rodina | verdikt | FAKTA | skript |", "|---|---|---|---|---|"]
+        lines += ["", f"## {day}", "", "| run | family | verdict | FAKTA | script |", "|---|---|---|---|---|"]
         for folder, header in sorted(by_day[day], key=lambda item: item[0]):
             name = header.get("jmeno", folder)
             script = header.get("skript", NOT_WRITTEN)

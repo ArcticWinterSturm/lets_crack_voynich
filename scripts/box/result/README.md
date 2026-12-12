@@ -30,7 +30,7 @@ All drawing of a battery analysis goes through `box.control.streams` (`rng(SEED,
 
 **A check holds only if it passes (or fails) with a margin, i.e. its deciding number lies at least 2 σ from the threshold (σ = the spread of that number at a new draw, one rule for all analyses in `margin.py`); a check closer to the boundary the battery repeats in 5 independent draws (a different salt of the streams) and a result that passed in most of them is "borderline", not a fact, a minority is "check failed"** (RemoteFox 30 Oct). The analysis gives `bounds` to `Check` (`result.control_bounds(run)` from `box.control`, otherwise `result.bound`); `COST = "heavy"` is not repeated and is "borderline (not repeated)"; the numbers of the result stay from the registered draw, the repetition is in the printout `<name>_draws_run.txt`.
 
-How to recognize it: in `analysis.md` ◐ and "borderline, not a fact" with the sentence "The check is on the boundary: <number> against the threshold …, margin … σ; in 5 independent draws it passed k×"; in `analysis_results.toml` `verdict = "hraniční"` (`"hraniční (neopakováno)"`), `analysis_verdict` (the word of the analysis itself) and in `check` `standing`, `margin`, `bounds`, `repeats`.
+How to recognize it: in `analysis.md` ◐ and "borderline, not a fact" with the sentence "The check is on the boundary: <number> against the threshold …, margin … σ; in 5 independent draws it passed k×"; in `analysis_results.toml` `verdict = "borderline"` (`"borderline (not repeated)"`), `analysis_verdict` (the word of the analysis itself) and in `check` `standing`, `margin`, `bounds`, `repeats`.
 
 ## Collector
 

@@ -92,13 +92,13 @@ def run(setting: sources.Sources) -> result.Result:
     follows = {"falls (a drift or sections)", "correlated, not falling within 16 pages"}
     kinds = set(words.values())
     if kinds == {"undecided"}:
-        verdict_word_ = "nerozhodnuto"
+        verdict_word_ = result.UNDECIDED
     elif kinds <= follows:
-        verdict_word_ = "platí"
+        verdict_word_ = result.HOLDS
     elif kinds == {"flat (free per page)"}:
-        verdict_word_ = "ne"
+        verdict_word_ = result.NO
     else:
-        verdict_word_ = "zčásti"
+        verdict_word_ = result.PARTLY
     czech_word = {"falls (a drift or sections)": "klesá (drift nebo oddíly)", "correlated, not falling within 16 pages": "korelovaná, do 16 stránek neklesá", "flat (free per page)": "plochá (volná po stránce)", "undecided": "nerozhodnuto"}
     said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in HANDS)  # noqa: E731
     return result.Result(
@@ -109,7 +109,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="středy stránek permutované uvnitř ruky (20 losů)",
         check=result.Check(found["passed"], "latina s e volným po stránce plochá, s driftem klesá, po slově plochá (tvar každé ruky): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict=verdict_word_ if found["passed"] else "kontrola neprošla",
+        verdict=verdict_word_ if found["passed"] else result.CHECK_FAILED,
         facts=(),
         reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem, stránky s ≥ 20 hodnotami",
         banner=found["banner"],
