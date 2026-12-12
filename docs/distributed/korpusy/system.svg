@@ -16,7 +16,7 @@ text { fill: var(--text, #22201c); font: 14px system-ui, sans-serif; }
 <text class="title" x="383.0" y="34" text-anchor="middle">2. Podoby textu</text>
 <text class="title" x="632.0" y="34" text-anchor="middle">3. Míry</text>
 <text class="title" x="878.0" y="34" text-anchor="middle">4. Srovnání</text>
-<a href="docs/distributed/korpusy/tabulky.md#jak-tabulky-cist"><rect class="box" x="12" y="64" width="214" height="50" rx="8"/><text class="link" x="119.0" y="94.0" text-anchor="middle">kusy rukopisu: A, B, ruce</text></a>
+<a href="docs/distributed/korpusy/tabulky.md#how-to-read-the-tables"><rect class="box" x="12" y="64" width="214" height="50" rx="8"/><text class="link" x="119.0" y="94.0" text-anchor="middle">kusy rukopisu: A, B, ruce</text></a>
 <a href="docs/distributed/korpusy/korpusy.md#lines-interrupted-by-a-drawing"><rect class="box" x="12" y="130" width="214" height="50" rx="8"/><text class="link" x="119.0" y="160.0" text-anchor="middle">souvislý a přerušený text</text></a>
 <a href="docs/distributed/korpusy/stroje.md"><rect class="box" x="12" y="196" width="214" height="50" rx="8"/><text class="link" x="119.0" y="226.0" text-anchor="middle">stroje a šifry</text></a>
 <a href="docs/distributed/korpusy/jazyky.md"><rect class="box" x="12" y="262" width="214" height="50" rx="8"/><text class="link" x="119.0" y="292.0" text-anchor="middle">texty jazyků</text></a>

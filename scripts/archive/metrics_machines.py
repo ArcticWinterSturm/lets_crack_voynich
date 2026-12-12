@@ -719,40 +719,40 @@ def language_gluing(every: list[dict]) -> list[str]:
 def markdown() -> None:
     DOCS.mkdir(exist_ok=True)
     tables_ = {stack: stored_table(stack) for stack in STACKS}
-    out = ["# Referenční tabulky měr", "", f"Výsledky pro čtvrtý box [systému měření](../system.md): co naměří stejná sada měr na každé z {len(STACKS)} podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.", ""]
+    out = ["# Reference tables of the measures", "", f"Results for the fourth box of the [measurement system](../system.md): what the same set of measures gives on each of the {len(STACKS)} forms of the manuscript. Machines are tested against these numbers. The page is made by `scripts/archive/metrics_machines.py markdown` from `data/metrics/tables/`; not edited by hand.", ""]
     out += how_to_read(tables_["written"])
-    out += ["## Čtyři korpusy vedle sebe", "", f"Od 6. 10. 2026 je jich {len(STACKS)}: 5. 10. přibyl rozdělený na samostatná slova a 6. 10. bucket korpus (nadpis zůstal kvůli odkazům, které na něj vedou). Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.", ""]
+    out += ["## Four corpora side by side", "", f"Since 6 Oct 2026 there are {len(STACKS)} of them: the one split into standalone words was added on 5 Oct and the bucket corpus on 6 Oct (the heading stayed because of the links that lead to it). Language B (the text of paragraphs), each column one form of the manuscript. This shows what each edit of the text does to a measure. The detailed tables with language A, the halves, the hands and the range for machines are below, for each corpus separately.", ""]
     for group in GROUPS:
-        out += [f"### {group}", "", "| míra | co říká | " + " | ".join(CZECH_STACKS[stack].lower() for stack in STACKS) + " |", "|---|---|" + "---|" * len(STACKS)]
+        out += [f"### {group}", "", "| measure | what it says | " + " | ".join(CZECH_STACKS[stack].lower() for stack in STACKS) + " |", "|---|---|" + "---|" * len(STACKS)]
         out += [f"| {czech_name} | {meaning} | " + " | ".join(told(tables_[stack][name]["B"], kind) for stack in STACKS) + " |" for name, (kind, czech_name, meaning, where) in MEASURES.items() if where == group]
         out.append("")
-    out += ["## Souvislý a kresbou přerušený text vedle sebe", "", "Za kresbou uprostřed řádku písař začíná znovu jako na začátku řádku, takže stránka s kresbami má víc začátků a konců psaní. Tři vzorky to drží zvlášť: **B souvislý** jsou řádky bez kresby na stránkách receptů, čistého textu a lázní; **A nepřerušené** a **A přerušené** jsou řádky jazyka A bez kresby a s kresbou. Řádek zůstává řádkem, vzorek je jen výběr řádků. Vzorky jsou různě dlouhé (počet slov je v tabulce) a míry slovníku na délce závisí; srovnání na stejné délce je v [krajních korpusech](../../pozorovani/krajni_korpusy.md).", ""]
+    out += ["## Continuous text and text broken by a drawing side by side", "", "After a drawing in the middle of a line the scribe starts again as at the beginning of a line, so a page with drawings has more beginnings and ends of writing. Three samples keep this apart: **B continuous** are the lines without a drawing on the pages of recipes, of text only and of the baths; **A unbroken** and **A broken** are the lines of language A without and with a drawing. A line stays a line, the sample is only a selection of lines. The samples differ in length (the number of words is in the table) and the measures of vocabulary depend on length; a comparison at the same length is in the [extreme corpora](../../pozorovani/krajni_korpusy.md).", ""]
     for stack in STACKS:
-        out += [f"### {CZECH_STACKS[stack]}", "", "| míra | A | A nepřerušené | A přerušené | B | B souvislý | půlky B souvislého | rozsah ze souvislého B |", "|---|---|---|---|---|---|---|---|"]
+        out += [f"### {CZECH_STACKS[stack]}", "", "| measure | A | A unbroken | A broken | B | B continuous | halves of continuous B | range from continuous B |", "|---|---|---|---|---|---|---|---|"]
         for name, (kind, czech_name, meaning, where) in MEASURES.items():
             row = tables_[stack][name]
-            span = "bez rozsahu" if not ranged(stack, name) else several([row[f"{CONTINUOUS} low"], row[f"{CONTINUOUS} high"]], kind, " až ", floor=True)
+            span = "no range" if not ranged(stack, name) else several([row[f"{CONTINUOUS} low"], row[f"{CONTINUOUS} high"]], kind, " to ", floor=True)
             out.append(f"| {czech_name} | {told(row['A'], kind)} | {told(row['A unbroken'], kind)} | {told(row['A broken'], kind)} | {told(row['B'], kind)} | {told(row[CONTINUOUS], kind)} | {several([row[f'{CONTINUOUS} 1'], row[f'{CONTINUOUS} 2']], kind)} | {span} |")
         out.append("")
-    out += ["## Jen hutný text", "", "Hutný text jsou řádky odstavců, které nepřerušuje kresba, na všech stránkách (souvislý B výš bere jen recepty, stránky s textem a lázně). Vzorek je výběr řádků, podoba textu se nemění; hutné A je sloupec „A nepřerušené“ v tabulkách výš. Vzorky jsou různě dlouhé (počet slov je v tabulce) a míry slovníku na délce závisí.", ""]
+    out += ["## Dense text only", "", "Dense text is the lines of paragraphs that no drawing breaks, on all pages (continuous B above takes only recipes, pages with text and baths). The sample is a selection of lines, the form of the text does not change; dense A is the column \"A unbroken\" in the tables above. The samples differ in length (the number of words is in the table) and the measures of vocabulary depend on length.", ""]
     for stack in STACKS:
-        out += [f"### {CZECH_STACKS[stack]}", "", "| míra | B | B hutný | ruce 1 / 2 / 3 | ruce 1 / 2 / 3, hutný text |", "|---|---|---|---|---|"]
+        out += [f"### {CZECH_STACKS[stack]}", "", "| measure | B | dense B | hands 1 / 2 / 3 | hands 1 / 2 / 3, dense text |", "|---|---|---|---|---|"]
         for name, (kind, czech_name, meaning, where) in MEASURES.items():
             row = tables_[stack][name]
             out.append(f"| {czech_name} | {told(row['B'], kind)} | {told(row[f'{DENSE} B'], kind)} | {several([row[f'hand {hand}'] for hand in '123'], kind)} | {several([row[f'{DENSE} hand {hand}'] for hand in '123'], kind)} |")
         out.append("")
     for stack in STACKS:
-        out += [f"## {CZECH_STACKS[stack]}", "", f"Co tahle podoba je: [korpusy](korpusy.md#{corpus_anchor(stack)}). Slov v odstavcích: jazyk A {count(tables_[stack]['words']['A'])}, jazyk B {count(tables_[stack]['words']['B'])}.", ""]
+        out += [f"## {CZECH_STACKS[stack]}", "", f"What this form is: [corpora](korpusy.md#{corpus_anchor(stack)}). Words in paragraphs: language A {count(tables_[stack]['words']['A'])}, language B {count(tables_[stack]['words']['B'])}.", ""]
         if NO_RANGE.get(stack):
-            out += ["Míry, které tahle úprava textu dělá sama, a proto v tomhle korpusu rozsah nemají a u strojů se nepočítají: " + "; ".join(f"{MEASURES[name][1]} ({CZECH_REASONS[reason]})" for name, reason in NO_RANGE[stack].items()) + ".", ""]
+            out += ["Measures that this edit of the text makes by itself, and which therefore have no range in this corpus and are not counted for machines: " + "; ".join(f"{MEASURES[name][1]} ({CZECH_REASONS[reason]})" for name, reason in NO_RANGE[stack].items()) + ".", ""]
         for group in GROUPS:
-            out += [f"### {group}", "", "| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |", "|---|---|---|---|---|---|---|"]
+            out += [f"### {group}", "", "| measure | what it says | A | B | halves of B | hands 1 / 2 / 3 | machine must be between |", "|---|---|---|---|---|---|---|"]
             for name, (kind, czech_name, meaning, where) in MEASURES.items():
                 if where != group or name not in tables_[stack]:
                     continue
 
                 row = tables_[stack][name]
-                span = "bez rozsahu" if not ranged(stack, name) else several([row["B low"], row["B high"]], kind, " až ", floor=True)
+                span = "no range" if not ranged(stack, name) else several([row["B low"], row["B high"]], kind, " to ", floor=True)
                 halves = several([row["B1"], row["B2"]], kind)
                 hands = several([row[f"hand {hand}"] for hand in "123"], kind)
                 out.append(f"| {czech_name} | {meaning} | {told(row['A'], kind)} | {told(row['B'], kind)} | {halves} | {hands} | {span} |")
@@ -762,21 +762,21 @@ def markdown() -> None:
     if not (STORE / "machines_written.tsv").exists():
         return
 
-    out = ["# Stroje proti tabulkám", "", "Vyrobeno skriptem `scripts/metrics.py markdown` z `data/metrics/machines_*.tsv`; ručně se neupravuje. Jak se stroj testuje, je v [popisu](stroje.md).", ""]
-    out += ["U každého korpusu: kolik měr má stroj v rozsahu jazyka B (medián přes jeho texty) a které jsou mimo. Text stroje prošel stejnými vrstvami jako korpus. Poslední sloupec říká, kolik měr má stroj v rozsahu vzatém jen ze souvislého textu B (řádky bez kresby v receptech, na stránkách s textem a v lázních).", ""]
+    out = ["# Machines against the tables", "", "Made by the script `scripts/archive/metrics_machines.py markdown` from `data/metrics/machines_*.tsv`; not edited by hand. How a machine is tested is in the [description](stroje.md).", ""]
+    out += ["For each corpus: how many measures a machine has inside the range of language B (median over its texts) and which are outside. The text of the machine went through the same layers as the corpus. The last column says how many measures the machine has inside the range taken only from continuous text B (lines without a drawing in recipes, on pages with text and in baths).", ""]
     for stack in STACKS:
         if not (STORE / f"machines_{stack}.tsv").exists():
             continue
 
         lines = [line.split("\t") for line in (STORE / f"machines_{stack}.tsv").read_text().splitlines()]
-        out += [f"## {CZECH_STACKS[stack]}", "", "Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack).items()) + ". První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.", ""]
-        out += ["Rozvržení stránky: " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack, LAYOUT).items()) + ".", ""]
+        out += [f"## {CZECH_STACKS[stack]}", "", "A piece of the manuscript against the range from another piece (how many measures pass): " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack).items()) + ". The first three numbers are a homogeneous sample of the same text (alternate pages), the next two another part of the manuscript (the halves follow one another and differ in hand and section), the last two another language and another hand.", ""]
+        out += ["Page layout: " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack, LAYOUT).items()) + ".", ""]
         if NO_RANGE.get(stack):
-            out += [f"Počítá se {lines[1][3]} měr: " + "; ".join(f"{MEASURES[name][1]} rozsah nemá ({CZECH_REASONS[reason]})" for name, reason in NO_RANGE[stack].items()) + ".", ""]
-        out += ["| stroj | textů | v rozsahu | mimo rozsah | v rozsahu ze souvislého B |", "|---|---|---|---|---|"]
+            out += [f"{lines[1][3]} measures are counted: " + "; ".join(f"{MEASURES[name][1]} has no range ({CZECH_REASONS[reason]})" for name, reason in NO_RANGE[stack].items()) + ".", ""]
+        out += ["| machine | texts | inside the range | outside the range | inside the range from continuous B |", "|---|---|---|---|---|"]
         for cells in lines[1:]:
             outside = ", ".join(MEASURES[name][1] if name in MEASURES else name for name in cells[4].split("; ") if name)
-            out.append(f"| {cells[0]} | {cells[1]} | {cells[2]} z {cells[3]} | {outside} | {cells[-2]} |")
+            out.append(f"| {cells[0]} | {cells[1]} | {cells[2]} of {cells[3]} | {outside} | {cells[-2]} |")
         out.append("")
     (DOCS / "vysledky_stroju.md").write_text("\n".join(out))
     language_page()
