@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_atlas_f66r"
 datum = 2026-10-26
-datum_zdroj = "git: commit 55e35e40, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 55e35e40, which added the oldest file"
 rodina = "wheel_atlas"
 co = "Atlas of the wheel of f57v: for every word, where on the wheel to take which pieces to write it, fewest pieces first (RemoteFox 26 Oct 2026, 04:25: \"take different words of the manuscript, things fro…"
 otazka = "For each word: which decompositions into pieces of the wheel's items have the fewest pieces, where does every piece stand (ring, item, angle, part of the item), and how do the pieces of one decomposition lie to each other on the wheel (same item, neighbours, same ray, degrees and places of the row apart)."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Atlas of the wheel of f57v: for every word, where on the wheel to take which pieces to write it, fewest pieces first (RemoteFox 26 Oct 2026, 04:25: "take different words of the manuscript, things fro…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [wheel_atlas_f66r.md](wheel_atlas_f66r.md).
+Files: [wheel_atlas_f66r.md](wheel_atlas_f66r.md).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_survivor_read_nulltarget"
 datum = 2026-10-24
-datum_zdroj = "git: commit 35192a88, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 35192a88, which added the oldest file"
 rodina = "sieve_survivor_read"
 co = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand?"
 otazka = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand? Every survivor is broken as hand2_survivor_read.py breaks one (FAKTA I179; its trigram, anneal and plant, imported unchanged), with a planted check of its own machine."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_survivor_read_nulltarget_run.txt](sieve_survivor_read_nulltarget_run.txt).
+Files: [sieve_survivor_read_nulltarget_run.txt](sieve_survivor_read_nulltarget_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "page_turn_jump"
 datum = 2026-10-26
-datum_zdroj = "git: commit 4e0d2a63, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4e0d2a63, which added the oldest file"
 rodina = ""
-co = "Počet `e` u vysokého znaku jako nastavení, pokus 28 (I202)"
+co = "Count of `e` at a gallows as a setting, experiment 28 (I202)"
 otazka = "Cipher setting against the scribe's habit or sitting: does the number of e at the gallows jump at the turn of a page?"
 mira = "D = the squared difference of two block means; (alpha) neighbouring blocks inside a page (first-second and penultimate-last, so that a top block and a bottom block take part as in beta), (beta) the last block of a recto against the first block of the verso of the same folio (fNr -> fNv, both pages of the hand; the folios of foldouts with numbered parts left out), (gamma) the last block of a page against the first block of another page of the hand (every ordered pair, not the verso of the same folio). Jump ratio J = (beta - alpha) / (gamma - alpha): 0 continuity, 1 a jump."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/stranka/page_turn_jump.py"
 skripty = ["scripts/analysis/stranka/page_turn_jump.py"]
 commit = "4e0d2a63"
 verdikt = ""
-vysledek = "počet `e` je vlastnost stránky, ne řádku; nastavení, nebo slovník, nerozlišeno. Platí i pro totéž slovo bez `e`, posouvá různá slova stránky spolu a má paměť jen na sousední stránku; volba `k`/`t` jde s ním, stránka tedy nastavuje jádro jako celek. Obrátka listu není skok ani spojitost nad rozlišením."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Počet `e` u vysokého znaku jako nastavení, pokus 28 (I202)"
+vysledek = "the count of `e` is a property of the page, not of the line; setting or vocabulary, not distinguished. It holds also for the same word without `e`, shifts different words of the page together and has memory only for the neighbouring page; the choice of `k`/`t` goes with it, so the page sets the core as a whole. The turn of a folio is neither a jump nor a continuity above the resolution."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Count of `e` at a gallows as a setting, experiment 28 (I202)"
 fakta = []
 soubory = ["page_turn_jump_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Počet `e` u vysokého znaku jako nastavení, pokus 28 (I202)
+Count of `e` at a gallows as a setting, experiment 28 (I202)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [page_turn_jump_run.txt](page_turn_jump_run.txt).
+Files: [page_turn_jump_run.txt](page_turn_jump_run.txt).

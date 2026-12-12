@@ -3,7 +3,7 @@
 ```toml
 jmeno = "label_readback_h1_plant_err"
 datum = 2026-10-26
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "label_readback"
 co = "The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: \"my theory is that the first letter of a label dictates the setting of the wheel ..."
 otazka = "The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: \"my theory is that the first letter of a label dictates the setting of the wheel ... it stands alone, so you set it by its first letter as if it were a line of its own; this can make the deciphering simpler\"): the machines of geo_readback read the labels of a hand back into Latin with the key read off every label's own first glyph by the same rule sign -> setting as on f66r."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: "my theory is that the first letter of a label dictates the setting of the wheel ...
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [label_readback_h1_plant_err.txt](label_readback_h1_plant_err.txt).
+Files: [label_readback_h1_plant_err.txt](label_readback_h1_plant_err.txt).

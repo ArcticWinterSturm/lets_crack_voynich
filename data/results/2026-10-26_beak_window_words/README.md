@@ -4,24 +4,24 @@
 [rodina]
 id = "beak_window_words"
 datum = 2026-10-26
-title = "série skriptu scripts/analysis/kolo/beak_window_words.py"
+title = "series of the script scripts/analysis/kolo/beak_window_words.py"
 description = "Do the beaks of ring 1 cut the wheel into output sections: does every section of the book draw its pieces from one?"
-zdroj = "série běhů téhož skriptu (scripts/analysis/kolo/beak_window_words.py)"
+zdroj = "series of runs of the same script (scripts/analysis/kolo/beak_window_words.py)"
 listy = ["2026-10-26_beak_window_items", "2026-10-26_beak_window_words_look1", "2026-10-26_beak_window_words_look2"]
 soubory = ["beak_window_words_run.txt"]
 verdikt = "nerozhodnuto / s výhradou"
-vysledek = "nerozhodnuto, kontrola neprošla v žádné podobě. Kusy: plant z 1,95 (rank 2), lázně U3 z 1,41, recepty U3 z 1,51. Celé položky: plant z 2,63, první ze 73 posunů (práh z 3); recepty U3 z 2,24 (rank 1), lázně U3 z 0,94. Vedle: slova `qo-` lázní (bez `q`) z celých položek U3 0,21 proti 0,12 ± 0,04 posunů, první ze 73 (z +2,06); ostatní slova lázní z +0,85. Sedí na RemoteFoxovo „`qo` z U3“, pod neprošlou kontrolou to ale nic neváží. · I231: Zobáčky prstence 1 jako hranice výstupních sekcí knihy: nerozhodnuto. Tři `v` (308,25°, 332,35°, 195,5°) dělí kolo na úseky U1 až U3; že sekce knihy bere kusy hlavně z jednoho úseku, test nerozliší. Slova `qo-` lázní z celých položek úseku U3 (`qokar`, `okeey`, `okal`) jsou první ze 73 posunů, pod neprošlou kontrolou. (kusy: plant z 1,95 (rank 2), lázně U3 z 1,41; celé položky: plant z 2,63 (rank 1, práh 3), recepty U3 z 2,24 (rank 1), lázně U3 z 0,94; `qo-` slova lázní 0,21 proti 0,12 ± 0,04 posunů (z +2,06), ostatní slova z +0,85)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Zobáčky prstence 1 jako výstupní sekce knihy (I231); docs/fakta/fakta.toml I231"
+vysledek = "nerozhodnuto, kontrola neprošla (in any form). Pieces: plant z 1.95 (rank 2), baths U3 z 1.41, recipes U3 z 1.51. Whole items: plant z 2.63, first of 73 shifts (threshold z 3); recipes U3 z 2.24 (rank 1), baths U3 z 0.94. Beside: words `qo-` of the baths (without `q`) from whole items U3 0.21 against 0.12 ± 0.04 of shifts, first of 73 (z +2.06); other words of the baths z +0.85. It fits RemoteFox's \"`qo` from U3\", but under a failed check that weighs nothing. · I231: Beaks of ring 1 as the boundaries of the output sections of the book: nerozhodnuto. Three `v` (308.25°, 332.35°, 195.5°) divide the wheel into sections U1 to U3; whether a section of the book takes pieces mainly from one section of the wheel, the test does not distinguish. Words `qo-` of the baths from whole items of section U3 (`qokar`, `okeey`, `okal`) are first of 73 shifts, under a failed check. (pieces: plant z 1.95 (rank 2), baths U3 z 1.41; whole items: plant z 2.63 (rank 1, threshold 3), recipes U3 z 2.24 (rank 1), baths U3 z 0.94; `qo-` words of the baths 0.21 against 0.12 ± 0.04 of shifts (z +2.06), other words z +0.85)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Beaks of ring 1 as the output sections of the book (I231); docs/fakta/fakta.toml I231"
 fakta = ["I231"]
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-26 | [beak_window_items](2026-10-26_beak_window_items/README.md) | nerozhodnuto / s výhradou | I231 |
 | 2026-10-26 | [beak_window_words_look1](2026-10-26_beak_window_words_look1/README.md) | nerozhodnuto | — |
 | 2026-10-26 | [beak_window_words_look2](2026-10-26_beak_window_words_look2/README.md) | nerozhodnuto | — |
 
-Soubory: [beak_window_words_run.txt](beak_window_words_run.txt).
+Files: [beak_window_words_run.txt](beak_window_words_run.txt).

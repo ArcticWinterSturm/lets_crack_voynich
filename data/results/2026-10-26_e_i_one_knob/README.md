@@ -3,7 +3,7 @@
 ```toml
 jmeno = "e_i_one_knob"
 datum = 2026-10-26
-datum_zdroj = "git: commit 863bcd56, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 863bcd56, which added the oldest file"
 rodina = ""
 co = "One setting of the page, or two knobs: does a page that shifts its number of e also shift its number of i?"
 otazka = "One setting of the page, or two knobs: does a page that shifts its number of e also shift its number of i?"
@@ -14,7 +14,7 @@ skript = "scripts/analysis/stranka/e_i_one_knob.py"
 skripty = ["scripts/analysis/stranka/e_i_one_knob.py"]
 commit = "863bcd56"
 verdikt = "s výhradou"
-vysledek = "I222: Posun počtu `e` a posun počtu `i` po stránkách spolu skoro nesouvisejí: jeden společný stav v síle I219 / I220 tam není, částečné sdílení test nevyloučí (slabé). (ruce 2+3 r +0,16 (z 1,38, síla 0,61), ruka 2 +0,26, ruka 3 +0,01, ruka 1 −0,02; plant jednoho stavu 0,4 r 0,64 až 0,86)"
+vysledek = "I222: The shift of the count of `e` and the shift of the count of `i` across pages are almost unrelated: one common state of the strength of I219 / I220 is not there, partial sharing the test does not exclude (slabé). (hands 2+3 r +0.16 (z 1.38, power 0.61), hand 2 +0.26, hand 3 +0.01, hand 1 −0.02; plant of one state 0.4 r 0.64 to 0.86)"
 zdroj_vysledku = "docs/fakta/fakta.toml I222"
 fakta = ["I222"]
 soubory = ["e_i_one_knob_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 One setting of the page, or two knobs: does a page that shifts its number of e also shift its number of i?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [e_i_one_knob_run.txt](e_i_one_knob_run.txt).
+Files: [e_i_one_knob_run.txt](e_i_one_knob_run.txt).

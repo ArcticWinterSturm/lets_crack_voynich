@@ -3,9 +3,9 @@
 ```toml
 jmeno = "rosette_roman_read"
 datum = 2026-10-26
-datum_zdroj = "git: commit 64be53ed, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 64be53ed, which added the oldest file"
 rodina = ""
-co = "Útok se známým textem na mapu růžic (I229)"
+co = "Known-text attack on the rosette map (I229)"
 otazka = "The map read under the settings where ddss{sh}x is a Roman numeral (RemoteFox 26 Oct 2026, after rosette_known_text's post hoc roman(): 2 of 340 (sigma, step) under the strict machine write it from ccxxxv or ccccxv). For the eyes only, no statistic: under every such setting (sigma, step, alphabet) every label of the map, the left column with his readings and the texts around the clock are read back to their plaintexts (all of them when there are several), and the same under two random settings so that the noise is visible beside."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/popisky/rosette_roman_read.py"
 skripty = ["scripts/analysis/popisky/rosette_roman_read.py"]
 commit = "64be53ed"
 verdikt = "uvnitř nul; teorii netestuje"
-vysledek = "uvnitř nul; teorii netestuje. Mapa 61 popisků proti maximu nul 62 / 68 (excess −7), s prvním znakem jako klíčem 48 proti 56 / 59 (−11); tolerance 0 −5 / −1, přísný stroj −3 / 0. `ddss{sh}x` jde napsat při 340 z 340 (σ, krok) jako každý šestijednotkový popisek; ručičky ciferníku nic nezvednou (nejlépe 56 proti nulám 63). Obrácené hledání excess −7,4 / −12,2 / −7,4, celá cesta −12,6 (z 0,77 / −0,44 / 0,86 / 0,56). Římské číslo při 2 z 340 nastavení (`ccsssu`, `ccccsu`), u šestijednotkových popisků jiných stránek 0 až 330; mapa pod nimi je kaše. Všechny tři stroje jsou záměna jednoho znaku přiloženým kolem (najdi znak, přiřaď písmeno, opiš) bez kroku přes jiný prstenec: podmínka `program_jiny_prstenec` (RemoteFox 26. 10. večer) je vyškrtává, takže „nic“ postup nezkouší."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok se známým textem na mapu růžic (I229)"
+vysledek = "within the nulls; does not test the theory. Map of 61 labels against the nulls' maximum of 62 / 68 (excess −7), with the first sign as the key 48 against 56 / 59 (−11); tolerance 0 −5 / −1, strict machine −3 / 0. `ddss{sh}x` can be written at 340 of 340 (σ, step) like every six-unit label; the dial pointers lift nothing (best 56 against nulls 63). Reversed search excess −7.4 / −12.2 / −7.4, the whole path −12.6 (from 0.77 / −0.44 / 0.86 / 0.56). Roman numeral at 2 of 340 settings (`ccsssu`, `ccccsu`), for six-unit labels of other pages 0 to 330; the map under them is mush. All three machines are a substitution of one sign by an applied wheel (find the sign, assign the letter, copy out) without a step through another ring: the condition `program_jiny_prstenec` (RemoteFox 26 Oct evening) strikes them out, so \"nothing\" does not test the procedure."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Known-text attack on the rosette map (I229)"
 fakta = []
 soubory = ["rosette_roman_read_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Útok se známým textem na mapu růžic (I229)
+Known-text attack on the rosette map (I229)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [rosette_roman_read_run.txt](rosette_roman_read_run.txt).
+Files: [rosette_roman_read_run.txt](rosette_roman_read_run.txt).

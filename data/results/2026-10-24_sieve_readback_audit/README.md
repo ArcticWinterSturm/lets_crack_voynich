@@ -4,17 +4,17 @@
 [rodina]
 id = "sieve_readback_audit"
 datum = 2026-10-24
-title = "série skriptu scripts/archive/analysis/sieve_readback_audit.py"
+title = "series of the script scripts/archive/analysis/sieve_readback_audit.py"
 description = "Is the readback cut of the sieve (sieve_axes.judge_readback, measure 2) a property of the machines or of the way the measure is built?"
-zdroj = "série běhů téhož skriptu (scripts/archive/analysis/sieve_readback_audit.py)"
+zdroj = "series of runs of the same script (scripts/archive/analysis/sieve_readback_audit.py)"
 listy = ["2026-10-24_sieve_readback_audit_control", "2026-10-24_sieve_readback_audit_control_designed", "2026-10-24_sieve_readback_audit_examples", "2026-10-24_sieve_readback_audit_measure", "2026-10-24_sieve_readback_audit_measure_designed", "2026-10-24_sieve_readback_audit_sample"]
 soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Family wrapper: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-24 | [sieve_readback_audit_control](2026-10-24_sieve_readback_audit_control/README.md) | zčásti | — |
 | 2026-10-24 | [sieve_readback_audit_control_designed](2026-10-24_sieve_readback_audit_control_designed/README.md) | zčásti | — |

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "codeword_grammar"
 datum = 2026-10-26
-datum_zdroj = "git: commit 7d74e12f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 7d74e12f, which added the oldest file"
 rodina = ""
-co = "Kódová slova z poziční gramatiky: kódový plant (I206)"
+co = "Code words from the positional grammar: code plant (I206)"
 otazka = "Can a coding of Latin built from a grammar that does NOT come out of the manuscript write text with the build of the manuscript? The words of the manuscript carry about 10 bits as types (I119, as Latin) but are spelled almost without rest by a positional grammar (spelling / H type 1.22 to 1.25, the ceiling of words drawn from the unit bigram; about 0.4 bits over H type a transition), and no letter-by-letter substitution gives that (1.2 to 1.8 bits a transition, low_entropy_substitution). Two candidates, one run, the whole profile, a pass rule fixed before the run."
 mira = "nezapsáno"
 nula = "grammar B (the same code-word machine with the wheel's geometry taken out); the hands are not compared with a null, only with the candidates."
@@ -14,16 +14,16 @@ skript = "scripts/analysis/slovo/codeword_grammar.py"
 skripty = ["scripts/analysis/slovo/codeword_grammar.py"]
 commit = "7d74e12f"
 verdikt = "ne"
-vysledek = "ne. Žádný bod mřížky nesedí ve všech 11 sloupcích (barva stránky padá z konstrukce, zapsáno předem). Gramatičnost 0,33 až 0,47 bitu nad H typu na přechod jako ruce (0,40 až 0,42; záměny po písmenech 0,86 až 1,75) dá každá poziční gramatika: rámy kola a náhodná gramatika se shodují v 7 až 10 sloupcích z 11, takže geometrie kola nic nenese. Při přiřazení Zipfem podle délky vyjdou kódová slova krátká (2,8 až 3,4 jednotky proti 4,3 až 4,5), s H uvnitř 2,8 (ruce 2,06 až 2,22) a nezávislým rámem (s-e 0,09 až 0,11 proti 0,18 až 0,23); slabika bezztrátově 3 724 typů, H typu 10,9, 9 jednotek. Rozhoduje přiřazení (délka ↔ četnost) a rám jako pár, ne skladba z kola. · I206: Kódová slova z poziční gramatiky (rámy kola / náhodná, 12 bodů) a slabika → strukturovaná jednotka (2 body): žádný bod nesedí ve všech 11 sloupcích; gramatičnost 0,33 až 0,47 bitu na přechod jako ruce dá každá poziční gramatika a rámy kola proti náhodné nic nenesou; při přiřazení Zipfem podle délky vyjdou kódová slova krátká (2,8 až 3,4) s H uvnitř 2,8 a nezávislým rámem (s-e 0,09 až 0,11); slabika bezztrátově 3 724 typů, H typu 10,9, 9 jednotek. Rozhoduje přiřazení (délka ↔ četnost) a rám jako pár, ne skladba z kola (ruce: H uvnitř 2,214 / 2,060 / 2,219, délka 4,32 / 4,49 / 4,49, typy M1 2 278 / 1 678 / 2 304, H typu 9,55 / 9,05 / 9,96, bity na přechod 0,421 / 0,411 / 0,404, s-e 0,197 / 0,225 / 0,179; A rámy kola (6 bodů, mediány latiny): H uvnitř 2,80 až 2,86 (nad), délka 2,83 až 3,39 (pod), bity na přechod 0,33 a…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Kódová slova z poziční gramatiky: kódový plant (I206); docs/fakta/fakta.toml I206"
+vysledek = "ne. No grid point fits in all 11 columns (the page colour fails by construction, written down in advance). Grammaticality of 0.33 to 0.47 bit above H of the type per transition like the hands (0.40 to 0.42; letter-by-letter substitutions 0.86 to 1.75) is given by every positional grammar: the wheel frames and a random grammar agree in 7 to 10 columns of 11, so the geometry of the wheel carries nothing. With the assignment by Zipf by length the code words come out short (2.8 to 3.4 units against 4.3 to 4.5), with H within 2.8 (hands 2.06 to 2.22) and an independent frame (s-e 0.09 to 0.11 against 0.18 to 0.23); syllable losslessly 3,724 types, H of type 10.9, 9 units. The assignment (length ↔ frequency) and the frame as a pair decide, not the composition from the wheel. · I206: Code words from a positional grammar (wheel frames / random, 12 points) and syllable → structured unit (2 points): no point fits in all 11 columns; grammaticality of 0.33 to 0.47 bit per transition like the hands is given by every positional grammar and the wheel frames carry nothing against the random one; with the assignment by Zipf by length the code words come out short (2.8 to 3.4) with H within 2.8 and an independent frame (s-e 0.09 to 0.11); syllable losslessly 3,724 types, H of type 10.9, 9 units. The assignment (length ↔ frequency) and the frame as a pair decide, not the composition from the wheel (hands: H within 2.214 / 2.060 / 2.219, length 4.32 / 4.49 / 4.49, types M1 2,278 / 1,678 / 2,304, H of type 9.55 / 9.05 / 9.96, bits per transition 0.421 / 0.411 / 0.404, s-e 0.197 / 0.225 / 0.179; A wheel frames (6 points, Latin medians): H within 2.80 to 2.86 (above), length 2.83 to 3.39 (below), bits per transition 0.33 and…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Code words from the positional grammar: code plant (I206); docs/fakta/fakta.toml I206"
 fakta = ["I206"]
 soubory = ["codeword_grammar_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Kódová slova z poziční gramatiky: kódový plant (I206)
+Code words from the positional grammar: code plant (I206)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [codeword_grammar_run.txt](codeword_grammar_run.txt).
+Files: [codeword_grammar_run.txt](codeword_grammar_run.txt).

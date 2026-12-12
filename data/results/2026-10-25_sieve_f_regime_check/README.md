@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sieve_f_regime_check"
 datum = 2026-10-25
-datum_zdroj = "git: commit 743fdb6b, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 743fdb6b, which added the oldest file"
 rodina = ""
 co = "Does the sieve's F axis reach the manuscript's regime, and does a planted machine there pass the sieve's conditions?"
 otazka = "(1) What share of a text's units is foreign at F, per null mode x unit C of the scribe? (2) A planted machine whose own 'manuscript' is written at F 0.85 (and at 0.3, the old regime): does it pass the kept conditions of the sieve (measure 3, scripts/archive/sieve_pool_check_m3.json) when the sieve scans the old grid of F and when it scans the new one, and which conditions kill it?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Does the sieve's F axis reach the manuscript's regime, and does a planted machine there pass the sieve's conditions?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [sieve_f_regime_check_run.txt](sieve_f_regime_check_run.txt).
+Files: [sieve_f_regime_check_run.txt](sieve_f_regime_check_run.txt).

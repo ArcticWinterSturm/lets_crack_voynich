@@ -3,9 +3,9 @@
 ```toml
 jmeno = "page_colour_core_echo"
 datum = 2026-10-26
-datum_zdroj = "git: commit 1932c1b1, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1932c1b1, which added the oldest file"
 rodina = ""
-co = "Kde bydlí barva stránky: rám, nebo jádro (I201)"
+co = "Where the page colour lives: frame or core (I201)"
 otazka = "Where does the page colour live when the word is cut by its frame (lamac_ramstav), and is the colour of the core an echo of the front frame (the page picks the frame, the core follows it) or does the page change the core itself?"
 mira = "word_order_operations.page_colour (imported unchanged) on the text with every word replaced by one of its parts; the null of the place of page_colour_slots (the same number of units at random places of the word): frame exc = frame - rnd frame, core exc = core - rnd core."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/stranka/page_colour_core_echo.py"
 skripty = ["scripts/analysis/stranka/page_colour_core_echo.py"]
 commit = "1932c1b1"
 verdikt = "platí"
-vysledek = "platí, stránka mění jádro mimo cestu přes rám. Barva leží v rámu i v jádru ve všech rukou; po přeházení jader mezi slovy se stejným předním rámem zůstane z barvy jádra jen 0,20 až 0,26, přesně tolik, kolik přenese kanál přední rám ↔ jádro (0,18 bitu). Stránka volí hlavně, jestli je šibenice holá, nebo s `e`, a kolik `e`. Ruce se liší: ruka 1 přední rám a jádro, ruka 2 jádro, ruka 3 zadní rám. · I201: Barva stránky leží v rámu i v jádru slova; stránka mění jádro mimo cestu přes rám; zda jako nastavení, nebo jako slovník stránky, test nerozliší (dělení `lamac_ramstav` (přední rám / vysoký znak s běhy `e` / zadní rám), nula stránky 20 losů s branou 3× rozptyl: celá barva z +27 až +43; přebytek rámu +0,042 / +0,022 / +0,034, jádra +0,047 / +0,048 / +0,019; jádra přeházená mezi slovy se stejným předním rámem napříč rukou: barva jádra 0,131 → 0,034, 0,117 → 0,026, 0,112 → 0,023 (zůstane 0,20 až 0,26, tolik, kolik přenese kanál přední rám ↔ jádro 0,18 bitu); kontroly: nastavení v rámu s jádrem závislým na rámu podrží 0,85 / 0,82, nastavení jádra 0,08 / 0,07; ruce se liší: ruka 1 přední rám + jádro (0,135 / 0,132), ruka 2 jádro (0,118), ruka 3 zadní rám (0,162 proti přednímu 0,082; I57); stránka volí hlavně holou šibenici proti šibenici s `e` a počet `e`: jádra `k` (ruka 2 0,153; f40r 0,36 / f31r 0,01), `ke`, `kee`, `eee`, `ee`)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Kde bydlí barva stránky: rám, nebo jádro (I201); docs/fakta/fakta.toml I201"
+vysledek = "platí, the page changes the core outside the path through the frame. Colour lies in the frame and in the core in all hands; after shuffling the cores between words with the same front frame only 0.20 to 0.26 of the core colour remains, exactly as much as the channel front frame ↔ core carries (0.18 bit). The page chooses mainly whether the gallows is bare or with `e`, and how many `e`. The hands differ: hand 1 front frame and core, hand 2 core, hand 3 back frame. · I201: The page colour lies in the frame and in the core of the word; the page changes the core outside the path through the frame; whether as a setting or as the vocabulary of the page, the test does not distinguish (split `lamac_ramstav` (front frame / gallows with runs of `e` / back frame), page null of 20 draws with gate 3× spread: whole colour z +27 to +43; frame excess +0.042 / +0.022 / +0.034, core +0.047 / +0.048 / +0.019; cores shuffled between words with the same front frame across hands: core colour 0.131 → 0.034, 0.117 → 0.026, 0.112 → 0.023 (0.20 to 0.26 remains, as much as the channel front frame ↔ core of 0.18 bit carries); checks: a setting in the frame with a core depending on the frame holds 0.85 / 0.82, a setting of the core 0.08 / 0.07; the hands differ: hand 1 front frame + core (0.135 / 0.132), hand 2 core (0.118), hand 3 back frame (0.162 against front 0.082; I57); the page chooses mainly bare gallows against gallows with `e` and the count of `e`: cores `k` (hand 2 0.153; f40r 0.36 / f31r 0.01), `ke`, `kee`, `eee`, `ee`)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Where the page colour lives: frame or core (I201); docs/fakta/fakta.toml I201"
 fakta = ["I201"]
 soubory = ["page_colour_core_echo_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Kde bydlí barva stránky: rám, nebo jádro (I201)
+Where the page colour lives: frame or core (I201)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [page_colour_core_echo_run.txt](page_colour_core_echo_run.txt).
+Files: [page_colour_core_echo_run.txt](page_colour_core_echo_run.txt).

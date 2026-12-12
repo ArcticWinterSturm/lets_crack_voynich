@@ -3,7 +3,7 @@
 ```toml
 jmeno = "bench_shape_page"
 datum = 2026-10-26
-datum_zdroj = "git: commit 6b88f33f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 6b88f33f, which added the oldest file"
 rodina = ""
 co = "Is the shape of a high sign (bare, written into a bench, beside a ch, beside an sh) a property of the page, and does it tell the page beyond the number of e around the sign?"
 otazka = "Is the shape of a high sign (bare, written into a bench, beside a ch, beside an sh) a property of the page, and does it tell the page beyond the number of e around the sign?"
@@ -14,7 +14,7 @@ skript = "scripts/analysis/lavice/bench_shape_page.py"
 skripty = ["scripts/analysis/lavice/bench_shape_page.py"]
 commit = "6b88f33f"
 verdikt = "s výhradou"
-vysledek = "I216: Tvar vysokého znaku je po stránkách vázaný nad počet `e` (holý / lavice / `ee` spojené či rozepsané / `sh`), nese to hlavně spojené `ch` proti rozepsanému `ee` (kresba pod kanonem). Přechod proti poloze (T1b) je tímhle měřidlem nerozlišitelný. (tvar nad počet `e` z 5,8 / 8,7 / 6,3; `ch` u znaku z 5,3 / 7,1 / 4,1; lavice ano/ne z 4,3 / 2,4 / 2,1; T1b I(lavice; stránka | jádro, počet `e`, třída pokračování) z 1,0 / 1,5 / 2,6, s prvním znakem za 1,3 / 1,3 / 2,9)"
+vysledek = "I216: The shape of a gallows is bound across pages beyond the count of `e` (bare / bench / `ee` joined or written out / `sh`), it is carried mainly by the joined `ch` against the written-out `ee` (drawing below the canon). Transition against position (T1b) is indistinguishable by this gauge. (shape beyond the count of `e` z 5.8 / 8.7 / 6.3; `ch` at the sign z 5.3 / 7.1 / 4.1; bench yes/no z 4.3 / 2.4 / 2.1; T1b I(bench; page | core, count of `e`, class of continuation) z 1.0 / 1.5 / 2.6, with the first sign behind 1.3 / 1.3 / 2.9)"
 zdroj_vysledku = "docs/fakta/fakta.toml I216"
 fakta = ["I216"]
 soubory = ["bench_shape_page_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Is the shape of a high sign (bare, written into a bench, beside a ch, beside an sh) a property of the page, and does it tell the page beyond the number of e around the sign?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [bench_shape_page_run.txt](bench_shape_page_run.txt).
+Files: [bench_shape_page_run.txt](bench_shape_page_run.txt).

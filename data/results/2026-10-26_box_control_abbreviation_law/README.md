@@ -3,9 +3,9 @@
 ```toml
 jmeno = "box_control_abbreviation_law"
 datum = 2026-10-26
-datum_zdroj = "git: commit cd618082, který přidal nejstarší soubor"
+datum_zdroj = "git: commit cd618082, which added the oldest file"
 rodina = ""
-co = "Zákon zkratky na rukopisu (I207)"
+co = "Abbreviation law on the manuscript (I207)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "nezapsáno"
 skripty = []
 commit = "cd618082"
 verdikt = "platí"
-vysledek = "platí, předpověď voynich-24 nesplněna; pro jazyk to nesvědčí. Rukopis má zákon zkratky jako latina: ρ ruce −0,308 / −0,244 / −0,273 (z −16,1 / −10,7 / −13,6), latina v písmenech −0,277 [−0,366 −0,175], ve slabikách −0,256 [−0,337 −0,140], italianmed −0,257 / −0,244. Častá slova jsou krátká a bez zadního rámu (`daiin` a `ol` po 2 jednotkách, `aiin` 1), vzácná dlouhá s plným rámem (decil 1: 0,000 / 0,167 / 0,310; decil 10: 0,49 až 0,56). Bez hapaxů je zkratka slabší (ruce −0,18 až −0,20 proti latině −0,23 až −0,42); sd / průměr délky 0,44 až 0,45 proti latině 0,49 [0,38 0,55]. S rodinou `a` po glyfech (`--a-glyphs`, `aiin` = 4, `daiin` 5) ρ zesílí na −0,335 / −0,294 / −0,334, bez hapaxů −0,230 / −0,231 / −0,217 (na hraně latiny): zákon zkratky je vlastnost textu, ne kanonu."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Zákon zkratky na rukopisu (I207)"
+vysledek = "platí, the prediction voynich-24 not met; this does not speak for a language. The manuscript has the abbreviation law like Latin: ρ of the hands −0.308 / −0.244 / −0.273 (z −16.1 / −10.7 / −13.6), Latin in letters −0.277 [−0.366 −0.175], in syllables −0.256 [−0.337 −0.140], italianmed −0.257 / −0.244. Frequent words are short and without a back frame (`daiin` and `ol` of 2 units each, `aiin` 1), rare ones long with a full frame (decile 1: 0.000 / 0.167 / 0.310; decile 10: 0.49 to 0.56). Without hapaxes the abbreviation is weaker (hands −0.18 to −0.20 against Latin −0.23 to −0.42); sd / mean of length 0.44 to 0.45 against Latin 0.49 [0.38 0.55]. With the family `a` by glyphs (`--a-glyphs`, `aiin` = 4, `daiin` 5) ρ strengthens to −0.335 / −0.294 / −0.334, without hapaxes −0.230 / −0.231 / −0.217 (at the edge of Latin): the abbreviation law is a property of the text, not of the canon."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Abbreviation law on the manuscript (I207)"
 fakta = []
 soubory = ["box_control_abbreviation_law_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Zákon zkratky na rukopisu (I207)
+Abbreviation law on the manuscript (I207)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [box_control_abbreviation_law_run.txt](box_control_abbreviation_law_run.txt).
+Files: [box_control_abbreviation_law_run.txt](box_control_abbreviation_law_run.txt).

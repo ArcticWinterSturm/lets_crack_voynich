@@ -3,9 +3,9 @@
 ```toml
 jmeno = "seam_without_state"
 datum = 2026-10-26
-datum_zdroj = "git: commit adf78dc3, který přidal nejstarší soubor"
+datum_zdroj = "git: commit adf78dc3, which added the oldest file"
 rodina = ""
-co = "Šev bez stavu (I214)"
+co = "Seam without state (I214)"
 otazka = "Is the manuscript's seam (the link of the last unit of a word to the first unit of the next word, I145 / D18) stronger than what Latin carries through a cipher WITHOUT state? (RemoteFox, 26 Oct 2026: \"the seam you get even if you do not turn, don't you? you just go on by the same rules\".) A stateless cipher (a fixed exchange letter -> unit or letter -> item of the wheel, with or without homophones, a setting fixed per page) only passes on the link of Latin \"last letter of a word -> first letter of the next\"; by the data processing inequality its seam is at most that link (the last unit is a function of the last letter and of a draw independent of the text, the first unit likewise). A seam s…"
 mira = "the edge of word_link_bound (I208), its code imported, so the same estimator: the plug-in mutual information (bits) of the last unit of a word and the first unit of the next word, pairs inside a line, on the lines WITHOUT their first and last word (the rule of measuring, I208: the line's edge words bias the word link), minus the mean of DRAWS in-line nulls (the bias correction); 10,000 tokens a row (the size of a hand). Nothing across a line break (E1)."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/sev/seam_without_state.py"
 skripty = ["scripts/analysis/sev/seam_without_state.py"]
 commit = "adf78dc3"
 verdikt = "platí"
-vysledek = "platí pro ruce 2 a 3, ruka 1 nerozhodnuto. Šev rukou 0,106 / 0,221 / 0,240 bitu. Latina 17 písmen 0,031 [0,008 0,110], záměna na místo řady 0,024, s nastavením po stránce 0,008, homofony z kola 0,024, celé položky 0,002; nejvyšší latina syrová 0,145. Ruce 2 a 3 jsou nad vším včetně veršů a glosáře (1,5× až 1,7× nejvyšší latina, 7× až 10× medián): žádná šifra bez stavu po písmenech šev nevyrobí. Ruka 1 je pod veršovaným Macerem floridem (0,111), těsně nad glosářem Alphita (0,099, z ~2), nad ostatní prózou. Kontrola prošla: stroj s polohou přenesenou přes slovo 0,282 [0,224 0,392], tentýž s resetem na slově 0,011; jeho axiom „šev = stav kola z konce předchozího slova“ v číslech. Celé položky bez stavu šev smažou (0,002): „celá slova“ žijí jen se stavem přeneseným přes hranici slova. · I214: Šev rukou 2 a 3 nevyrobí žádná šifra bez stavu po písmenech: je nad stropem všech záměn, homofonů z kola, nastavení po stránce i celých položek, nad latinou včetně veršů a glosáře; stroj s polohou přenesenou přes slovo ho dá. Ruka 1 nerozhodnuto. Šifra se slabičnou nebo kódovou jednotkou bez stavu šev unese. (šev (`edge`, bez okrajových slov řádku, 10 000 tokenů) ruce 0,106 / 0,221 / 0,240; strop registrovaný předem 0,15 (latina syrová max 0,145); latina 17 písmen 0,031 [0,008 0,110], záměna na řadu 0,024, nastavení po stránce 0,008, homofony z kola 0,024, celé položky 0,002; poloha přenesená přes slovo 0,282 [0,224 0,392], reset na slově 0,011; ruka 1 pod Macerem floridem (verše, 0,111), n…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Šev bez stavu (I214); docs/fakta/fakta.toml I214"
+vysledek = "platí for hands 2 and 3, hand 1 nerozhodnuto. Seam of the hands 0.106 / 0.221 / 0.240 bit. Latin 17 letters 0.031 [0.008 0.110], substitution to the place of the row 0.024, with the setting by page 0.008, wheel homophones 0.024, whole items 0.002; highest raw Latin 0.145. Hands 2 and 3 are above everything including the verses and the glossary (1.5× to 1.7× the highest Latin, 7× to 10× the median): no letter-by-letter cipher without state produces the seam. Hand 1 is below the verse Macer floridus (0.111), just above the glossary Alphita (0.099, z ~2), above the other prose. The check passed: a machine with the position carried over the word 0.282 [0.224 0.392], the same with a reset at the word 0.011; its axiom \"seam = state of the wheel from the end of the previous word\" in numbers. Whole items without state erase the seam (0.002): \"whole words\" live only with a state carried over the word boundary. · I214: The seam of hands 2 and 3 is not produced by any letter-by-letter cipher without state: it is above the ceiling of all substitutions, wheel homophones, setting by page and whole items, above Latin including verses and the glossary; a machine with the position carried over the word gives it. Hand 1 nerozhodnuto. A cipher with a syllabic or code unit without state can bear the seam. (seam (`edge`, without the edge words of the line, 10,000 tokens) hands 0.106 / 0.221 / 0.240; ceiling registered in advance 0.15 (raw Latin max 0.145); Latin 17 letters 0.031 [0.008 0.110], substitution to the row 0.024, setting by page 0.008, wheel homophones 0.024, whole items 0.002; position carried over the word 0.282 [0.224 0.392], reset at the word 0.011; hand 1 below Macer floridus (verses, 0.111), n…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Seam without state (I214); docs/fakta/fakta.toml I214"
 fakta = ["I214"]
 soubory = ["seam_without_state_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Šev bez stavu (I214)
+Seam without state (I214)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [seam_without_state_run.txt](seam_without_state_run.txt).
+Files: [seam_without_state_run.txt](seam_without_state_run.txt).

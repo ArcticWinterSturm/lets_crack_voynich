@@ -3,9 +3,9 @@
 ```toml
 jmeno = "bench_three_forms"
 datum = 2026-10-26
-datum_zdroj = "git: commit e0186e29, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e0186e29, which added the oldest file"
 rodina = ""
-co = "Tři grafické podoby: `ckhy`, `kchy`, `keey` (I221)"
+co = "Three graphic forms: `ckhy`, `kchy`, `keey` (I221)"
 otazka = "Three pen forms of one word, or different words? ckhy (a bench), kchy (the sign and a joined ch, in the canon kee) and keey (the sign and a written-out ee)."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/lavice/bench_three_forms.py"
 skripty = ["scripts/analysis/lavice/bench_three_forms.py"]
 commit = "e0186e29"
 verdikt = "zčásti / s výhradou"
-vysledek = "zčásti. Podle registrovaného pravidla „nejsou jedno slovo“, věcně slabší. Rozdělení podob po stránkách se liší nad nulou (korelace stránky z 25,5 / 18,2 / 25,6, kontrola prošla), nese to ale hlavně spojené `ch` proti rozepsanému `ee` (z 24,5 / 17,8 / 25,3), lavice proti `ee` jen 5,0 / 2,3 / 4,8. Stejně silně jdou po stránkách i podle kanonu opravdu různá slova (počet `e`: 17,0 / 14,8 / 28,0), takže stránka „jiné slovo“ od „téhož slova jinou podobou pera nebo nastavení“ neodliší. Sousedé se v rukách 2 a 3 neliší (síla 1,0), v ruce 1 ano (z 3,4); měřidlo sousedů ale neodliší ani známě různá slova. `sh` nerozhodnuto (kontroly neprošly, 36 / 22 / 14 slov). · I221: Podoby `ckhy` / `kchy` / `keey` téhož jádra se po stránkách rozdělují různě, nese to ale hlavně spojené `ch` proti rozepsanému `ee`; rozdíl po stránkách (konfigurace kola) jiné slovo od jiné podoby téhož slova neodliší a sousedé neodliší ani známě různá slova. Formálně sedí předpověď RemoteFoxe („nejsou jedno slovo“), věcně zčásti. (korelace stránky z 25,5 / 18,2 / 25,6; `ch`|`ee` 24,5 / 17,8 / 25,3; lavice|`ee` 5,0 / 2,3 / 4,8; reference počet `e` 17,0 / 14,8 / 28,0; sousedé (týž soused) z 3,4 / 0,85 / 0,55 (síla 1,0))"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Tři grafické podoby: `ckhy`, `kchy`, `keey` (I221); docs/fakta/fakta.toml I221"
+vysledek = "zčásti. By the registered rule \"they are not one word\", factually weaker. The distribution of forms across pages differs above the null (page correlation z 25.5 / 18.2 / 25.6, the check passed), but it is carried mainly by the joined `ch` against the written-out `ee` (z 24.5 / 17.8 / 25.3), bench against `ee` only 5.0 / 2.3 / 4.8. Truly different words by the canon go across pages equally strongly (count of `e`: 17.0 / 14.8 / 28.0), so the page cannot tell \"another word\" from \"the same word in another form of the pen or setting\". Neighbours do not differ in hands 2 and 3 (power 1.0), in hand 1 they do (z 3.4); but the neighbour gauge does not tell apart even known different words. `sh` nerozhodnuto (checks failed, 36 / 22 / 14 words). · I221: The forms `ckhy` / `kchy` / `keey` of the same core are distributed differently across pages, but it is carried mainly by the joined `ch` against the written-out `ee`; the difference across pages (configuration of the wheel) does not tell another word from another form of the same word, and the neighbours do not tell apart even known different words. Formally RemoteFox's prediction (\"they are not one word\") fits, factually only in part. (page correlation z 25.5 / 18.2 / 25.6; `ch`|`ee` 24.5 / 17.8 / 25.3; bench|`ee` 5.0 / 2.3 / 4.8; reference count of `e` 17.0 / 14.8 / 28.0; neighbours (the same neighbour) z 3.4 / 0.85 / 0.55 (power 1.0))"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Three graphic forms: `ckhy`, `kchy`, `keey` (I221); docs/fakta/fakta.toml I221"
 fakta = ["I221"]
 soubory = ["bench_three_forms_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Tři grafické podoby: `ckhy`, `kchy`, `keey` (I221)
+Three graphic forms: `ckhy`, `kchy`, `keey` (I221)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [bench_three_forms_run.txt](bench_three_forms_run.txt).
+Files: [bench_three_forms_run.txt](bench_three_forms_run.txt).

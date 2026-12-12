@@ -3,9 +3,9 @@
 ```toml
 jmeno = "bench_written_out"
 datum = 2026-10-26
-datum_zdroj = "git: commit 4bda916b, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4bda916b, which added the oldest file"
 rodina = ""
-co = "Lavice, nebo rozepsané `e` u téhož slova (I218)"
+co = "Bench or written-out `e` in the same word (I218)"
 otazka = "Bench or written-out e: why are the same e drawn once as a bench (ckhy) and elsewhere written out (keey, kedy)?"
 mira = "the machine of T1(b) (bench_shape_page.measure, I202's plug-in conditional MI and page null): (a) I(bench; page | word) over the words with both forms on >= 2 pages; null: the pages permuted among the tokens of every word (in the hand). Registered beside it on the same rows: (a') the cross-word correlation of the page (I202: two tokens of one page and different words lean the same way), its z against the same null; the MI of T1b' had no power at these token counts. (b) I(bench; continuation class | prefix, sign, number of e, page); null: the continuation classes permuted among the tokens of every (word without its continuation, page). The page sits in the key because a page binding leaks in…"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/lavice/bench_written_out.py"
 skripty = ["scripts/analysis/lavice/bench_written_out.py"]
 commit = "4bda916b"
 verdikt = "s výhradou"
-vysledek = "po stránkách slabě platí, pokračování podobu nevolí. Mezislovní korelace stránky (podoba téhož slova se na stránce posouvá spolu s jinými slovy): z +4,86 / +2,46 / +3,86, kontrola prošla (plant 0,2 z 4,2; 0,4 z 15,2), síla na polovině plantu 0,2 jen 0,19. Vzájemná informace podoby se stránkou při daném slově z +2,5 / +2,3 / +2,7, kontrola neprošla. Pokračování (bez stránky v klíči): z −0,01 / +2,37 / +1,61, kontrola prošla, ne / slabé / ne. · I218: Volba lavice proti rozepsanému `e` u téhož slova jde slabě po stránkách, pokračování (`y` / `dy`) ji nevolí. Podobu nejsilněji volí předpona: nese ji místo lavicového tahu (`ee`/`sh`) v předponě, odstupňovaně (tah na konci předpony > tah dřív > žádný); čtení „předpona = stav šifry“ se nepotvrdilo (ve skupině bez tahu `qo`/`o`/`y`/`l` předpona v rukách 1, 2 nevolí nic). Lavici na začátku slova spojení tahu nevysvětlí. (korelace stránky z +4,86 / +2,46 / +3,86 (kontrola prošla, síla 0,19 na polovině plantu 0,2); MI při slovu z +2,5 / +2,3 / +2,7 (kontrola neprošla); pokračování z −0,01 / +2,37 / +1,61; předpona z +3,5 / +20,4 / +24,5 (K1 0,6 a 0,8 prošla, K2 čistá); lavicový tah kdekoli v předponě z +3,7 / +32,9 / +35,3; podíl lavic: tah na konci 0,88 / 0,96 / 0,95, tah dřív (`cho`, `sho`) 0,81 / 0,50 / 0,49, bez tahu 0,32 / 0,08 / 0,05, začátek slova 0,91 / 0,50 / 0,28)"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Lavice, nebo rozepsané `e` u téhož slova (I218); docs/fakta/fakta.toml I218"
+vysledek = "across pages it holds weakly, the continuation does not choose the form. Interword page correlation (the form of the same word shifts on a page together with other words): z +4.86 / +2.46 / +3.86, the check passed (plant 0.2 z 4.2; 0.4 z 15.2), power at half of plant 0.2 only 0.19. Mutual information of the form with the page given the word z +2.5 / +2.3 / +2.7, the check failed. Continuation (no page in the key): z −0.01 / +2.37 / +1.61, the check passed, ne / slabé / ne. · I218: The choice of bench against written-out `e` in the same word goes weakly across pages, the continuation (`y` / `dy`) does not choose it. The form is chosen most strongly by the prefix: it is carried by the place of the bench stroke (`ee`/`sh`) in the prefix, graded (stroke at the end of the prefix > stroke earlier > none); the reading \"prefix = state of the cipher\" was not confirmed (in the group without a stroke `qo`/`o`/`y`/`l` the prefix in hands 1, 2 chooses nothing). A bench at the beginning of the word is not explained by the joining of the stroke. (page correlation z +4.86 / +2.46 / +3.86 (the check passed, power 0.19 at half of plant 0.2); MI given the word z +2.5 / +2.3 / +2.7 (the check failed); continuation z −0.01 / +2.37 / +1.61; prefix z +3.5 / +20.4 / +24.5 (K1 0.6 and 0.8 passed, K2 clean); bench stroke anywhere in the prefix z +3.7 / +32.9 / +35.3; share of benches: stroke at the end 0.88 / 0.96 / 0.95, stroke earlier (`cho`, `sho`) 0.81 / 0.50 / 0.49, no stroke 0.32 / 0.08 / 0.05, word beginning 0.91 / 0.50 / 0.28)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Bench or written-out `e` in the same word (I218); docs/fakta/fakta.toml I218"
 fakta = ["I218"]
 soubory = ["bench_written_out_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Lavice, nebo rozepsané `e` u téhož slova (I218)
+Bench or written-out `e` in the same word (I218)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [bench_written_out_run.txt](bench_written_out_run.txt).
+Files: [bench_written_out_run.txt](bench_written_out_run.txt).

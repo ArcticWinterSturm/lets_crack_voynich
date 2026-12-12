@@ -3,9 +3,9 @@
 ```toml
 jmeno = "sieve_survivor_read_probe"
 datum = 2026-10-24
-datum_zdroj = "git: commit 35192a88, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 35192a88, which added the oldest file"
 rodina = "sieve_survivor_read"
-co = "Ověření přeživších síta luštěním, verze 1 (I183)"
+co = "Verifying the sieve survivors by cracking, version 1 (I183)"
 otazka = "The survivors of the sieve l2xd2 cut under measure 2, alphabet fold (hand 1 263, hand 2 891 with M11 only a mark, hand 3 9 cores): does any of them READ its hand? Every survivor is broken as hand2_survivor_read.py breaks one (FAKTA I179; its trigram, anneal and plant, imported unchanged), with a planted check of its own machine."
 mira = "nezapsáno"
 nula = "of the hand: random machines reading the hand (null jobs: NULL_N cores of the same program, another reading, for every program x hand of the survivors, and NULL_N of any program), pooled per hand x program with the far ones."
@@ -14,16 +14,16 @@ skript = "scripts/archive/sieve_survivor_read.py"
 skripty = ["scripts/archive/sieve_survivor_read.py"]
 commit = "35192a88"
 verdikt = "slabé"
-vysledek = "slabé; žádný přeživší nečte svou ruku, většina neověřitelná. Každý přeživší řezu měření 2 (`l2xd2`, fold; ruka 1 263, ruka 2 891 s M11 jako značkou, ruka 3 9 jader; 597 skupin čtení) rozlámán na své ruce jako v I179, se zasazenou latinou a starou češtinou téhož stroje mezi blízkými a vzdálenými náhodnými stroji. Nečte 93 / 289 / 1 jader, neověřitelné 170 / 602 / 8; nejvyšší z ruky nad nulou přes 597 skupin je +2,7, maximum šumu."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Ověření přeživších síta luštěním, verze 1 (I183)"
+vysledek = "slabé; no survivor reads its hand, most unverifiable. Every survivor of the cut of measure 2 (`l2xd2`, fold; hand 1 263, hand 2 891 with M11 as a mark, hand 3 9 cores; 597 reading groups) broken on its hand as in I179, with planted Latin and Old Czech of the same machine among near and distant random machines. Does not read 93 / 289 / 1 cores, unverifiable 170 / 602 / 8; the highest gain of the hand above the null over 597 groups is +2.7, the maximum of the noise."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Verifying the sieve survivors by cracking, version 1 (I183)"
 fakta = []
 soubory = ["sieve_survivor_read_probe_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Ověření přeživších síta luštěním, verze 1 (I183)
+Verifying the sieve survivors by cracking, version 1 (I183)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [sieve_survivor_read_probe_run.txt](sieve_survivor_read_probe_run.txt).
+Files: [sieve_survivor_read_probe_run.txt](sieve_survivor_read_probe_run.txt).

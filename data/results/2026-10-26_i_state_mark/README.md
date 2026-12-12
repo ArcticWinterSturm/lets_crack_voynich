@@ -3,7 +3,7 @@
 ```toml
 jmeno = "i_state_mark"
 datum = 2026-10-26
-datum_zdroj = "git: commit 4f17fa87, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4f17fa87, which added the oldest file"
 rodina = ""
 co = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
 otazka = "Is the number of i in the a family (ain / aiin / aiiin) a property of the page?"
@@ -14,7 +14,7 @@ skript = "scripts/analysis/stranka/i_state_mark.py"
 skripty = ["scripts/analysis/stranka/i_state_mark.py"]
 commit = "4f17fa87"
 verdikt = "platí"
-vysledek = "I220: Počet `i` v rodině `a` jde po stránkách v rukou 2 a 3, relativně silněji než `e`; na sousedy se neváže. Platí u rukou 2 a 3 (test vidí nastavení od síly 0,4), ruka 1 nerozhodnuto. ZL počítá čárky `i` spolehlivě (proti jeho čtení f49v a f66r 2 rozdíly z 415 kusů, v rodině `a` 0 z 41). (korelace stránky z 3,1 / 31,8 / 49,1 (kontrola prošla); I(počet `i`; stránka | slovo) z 1,8 / 11,8 / 12,8 (K1 přesunuto na 0,4 po pohledu, prošla; 0,2 zůstává jako mez síly); normovaný efekt 0,137 / 0,119 (ruce 2, 3) proti `e` 0,036 / 0,051)"
+vysledek = "I220: The count of `i` in the family `a` goes across pages in hands 2 and 3, relatively more strongly than `e`; it is not bound to the neighbours. Platí for hands 2 and 3 (the test sees a setting from power 0.4), hand 1 nerozhodnuto. ZL counts the ticks of `i` reliably (against his reading of f49v and f66r 2 differences out of 415 pieces, in the family `a` 0 of 41). (page correlation z 3.1 / 31.8 / 49.1 (the check passed); I(count of `i`; page | word) z 1.8 / 11.8 / 12.8 (K1 moved to 0.4 after viewing, passed; 0.2 remains as the limit of power); normalised effect 0.137 / 0.119 (hands 2, 3) against `e` 0.036 / 0.051)"
 zdroj_vysledku = "docs/fakta/fakta.toml I220"
 fakta = ["I220"]
 soubory = ["i_state_mark_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Is the number of i in the a family (ain / aiin / aiiin) a property of the page?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [i_state_mark_run.txt](i_state_mark_run.txt).
+Files: [i_state_mark_run.txt](i_state_mark_run.txt).

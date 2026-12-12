@@ -3,9 +3,9 @@
 ```toml
 jmeno = "abbreviation_law_a_glyphs"
 datum = 2026-10-26
-datum_zdroj = "git: commit c3b7e8c8, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c3b7e8c8, which added the oldest file"
 rodina = ""
-co = "Zákon zkratky na rukopisu (I207)"
+co = "Abbreviation law on the manuscript (I207)"
 otazka = "Does frequency buy shortness in the manuscript (the law of abbreviation)? A code book with code words of a fixed shape gives the common words no shorter spelling; a language and every letter or syllable substitution of it does. codeword_grammar (7d74e12f): code words assigned by Zipf to the shortest come out short (2.8 to 3.4 units) with an independent frame; the hands write 4.3 to 4.5 units and choose the front and the back frame together."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/analysis/slovo/abbreviation_law.py"
 skripty = ["scripts/analysis/slovo/abbreviation_law.py"]
 commit = "c3b7e8c8"
 verdikt = "platí"
-vysledek = "platí, předpověď voynich-24 nesplněna; pro jazyk to nesvědčí. Rukopis má zákon zkratky jako latina: ρ ruce −0,308 / −0,244 / −0,273 (z −16,1 / −10,7 / −13,6), latina v písmenech −0,277 [−0,366 −0,175], ve slabikách −0,256 [−0,337 −0,140], italianmed −0,257 / −0,244. Častá slova jsou krátká a bez zadního rámu (`daiin` a `ol` po 2 jednotkách, `aiin` 1), vzácná dlouhá s plným rámem (decil 1: 0,000 / 0,167 / 0,310; decil 10: 0,49 až 0,56). Bez hapaxů je zkratka slabší (ruce −0,18 až −0,20 proti latině −0,23 až −0,42); sd / průměr délky 0,44 až 0,45 proti latině 0,49 [0,38 0,55]. S rodinou `a` po glyfech (`--a-glyphs`, `aiin` = 4, `daiin` 5) ρ zesílí na −0,335 / −0,294 / −0,334, bez hapaxů −0,230 / −0,231 / −0,217 (na hraně latiny): zákon zkratky je vlastnost textu, ne kanonu. · I207: Rukopis má zákon zkratky jako latina, jako záměna latiny i jako generátory bez obsahu: ρ(log četnosti, délka) −0,24 až −0,31, latina −0,18 až −0,37, záměna latiny (garbled) −0,29, bigram jednotek −0,42, rozdané jednotky plantu −0,35. Zákon dává každý produktový generátor (krátké řetězce jsou pravděpodobnější, proto častá slova krátká); vylučuje jen kód, kde délka kódového slova s četností nesouvisí (pevný tvar), pro jazyk nesvědčí. Co rukopis sdílí s jazykem a s opicí ne, je tvar rozdělení délek: sd / průměr délky tokenů ruce 0,44 / 0,44 / 0,45, latina 0,49 [0,38 0,55], bigram jednotek 0,82 [0,81 0,83]; rozdané jednotky délky dědí (0,48 = base). S rodinou `a` po glyfech zkratka zesílí, vlastnost tex…"
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Zákon zkratky na rukopisu (I207); docs/fakta/fakta.toml I207"
+vysledek = "platí, the prediction voynich-24 not met; this does not speak for a language. The manuscript has the abbreviation law like Latin: ρ of the hands −0.308 / −0.244 / −0.273 (z −16.1 / −10.7 / −13.6), Latin in letters −0.277 [−0.366 −0.175], in syllables −0.256 [−0.337 −0.140], italianmed −0.257 / −0.244. Frequent words are short and without a back frame (`daiin` and `ol` of 2 units each, `aiin` 1), rare ones long with a full frame (decile 1: 0.000 / 0.167 / 0.310; decile 10: 0.49 to 0.56). Without hapaxes the abbreviation is weaker (hands −0.18 to −0.20 against Latin −0.23 to −0.42); sd / mean of length 0.44 to 0.45 against Latin 0.49 [0.38 0.55]. With the family `a` by glyphs (`--a-glyphs`, `aiin` = 4, `daiin` 5) ρ strengthens to −0.335 / −0.294 / −0.334, without hapaxes −0.230 / −0.231 / −0.217 (at the edge of Latin): the abbreviation law is a property of the text, not of the canon. · I207: The manuscript has the abbreviation law like Latin, like a substitution of Latin and like generators without content: ρ(log frequency, length) −0.24 to −0.31, Latin −0.18 to −0.37, substitution of Latin (garbled) −0.29, unit bigram −0.42, dealt units of the plant −0.35. The law is given by every product generator (short strings are more probable, hence frequent words are short); it rules out only a code where the length of the code word is unrelated to frequency (fixed shape), it does not speak for a language. What the manuscript shares with a language and not with the monkey is the shape of the length distribution: sd / mean of token length of the hands 0.44 / 0.44 / 0.45, Latin 0.49 [0.38 0.55], unit bigram 0.82 [0.81 0.83]; dealt units inherit the length (0.48 = base). With the family `a` by glyphs the abbreviation strengthens, a property of the tex…"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Abbreviation law on the manuscript (I207); docs/fakta/fakta.toml I207"
 fakta = ["I207"]
 soubory = ["abbreviation_law_a_glyphs_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Zákon zkratky na rukopisu (I207)
+Abbreviation law on the manuscript (I207)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [abbreviation_law_a_glyphs_run.txt](abbreviation_law_a_glyphs_run.txt).
+Files: [abbreviation_law_a_glyphs_run.txt](abbreviation_law_a_glyphs_run.txt).

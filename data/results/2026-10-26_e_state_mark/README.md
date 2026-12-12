@@ -3,7 +3,7 @@
 ```toml
 jmeno = "e_state_mark"
 datum = 2026-10-26
-datum_zdroj = "git: commit 4f17fa87, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4f17fa87, which added the oldest file"
 rodina = ""
 co = "Is the number of e in a word a property of the page EVERYWHERE in the word, or only at the high sign?"
 otazka = "Is the number of e in a word a property of the page EVERYWHERE in the word, or only at the high sign?"
@@ -14,7 +14,7 @@ skript = "scripts/analysis/stranka/e_state_mark.py"
 skripty = ["scripts/analysis/stranka/e_state_mark.py"]
 commit = "4f17fa87"
 verdikt = "platí"
-vysledek = "I219: Počet `e` ve slově se mění se stránkou všude, nejen u vysokého znaku, nezávisle na kostře slova a bez vazby na sousedy nad stránku. Sedí to na kolo nastavené pro každou stránku jinak; odkud `e` je (z řady / prstence 4 přes algoritmus a slovo otevřeného textu, nebo psané mimo kusy), data nerozliší. (I(počet `e`; stránka | kostra) z 9,9 / 11,0 / 10,3; korelace stránky z 23,8 / 31,6 / 32,1; bez vysokého znaku 8,0 / 12,3 / 6,3; začátek slova 9,7 / 9,2 / 7,3; u vysokého znaku 3,5 / 5,8 / 6,2; sousedé −1,3 / −0,4 / −0,3 (síla 0,85–0,98))"
+vysledek = "I219: The count of `e` in a word changes with the page everywhere, not only at a gallows, independently of the skeleton of the word and without linkage to the neighbours above the page. This fits a wheel set differently for every page; where the `e` comes from (from the row / ring 4 via the algorithm and a word of the plaintext, or written outside the pieces), the data do not distinguish. (I(count of `e`; page | skeleton) z 9.9 / 11.0 / 10.3; page correlation z 23.8 / 31.6 / 32.1; without a gallows 8.0 / 12.3 / 6.3; word beginning 9.7 / 9.2 / 7.3; at a gallows 3.5 / 5.8 / 6.2; neighbours −1.3 / −0.4 / −0.3 (power 0.85–0.98))"
 zdroj_vysledku = "docs/fakta/fakta.toml I219"
 fakta = ["I219"]
 soubory = ["e_state_mark_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Is the number of e in a word a property of the page EVERYWHERE in the word, or only at the high sign?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [e_state_mark_run.txt](e_state_mark_run.txt).
+Files: [e_state_mark_run.txt](e_state_mark_run.txt).

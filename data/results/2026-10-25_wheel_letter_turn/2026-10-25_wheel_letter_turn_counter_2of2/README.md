@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_letter_turn_counter_2of2"
 datum = 2026-10-25
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "wheel_letter_turn"
 co = "The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory covers 98 to 99 % of the manuscript's units while the programs of I140 that turn o…"
 otazka = "The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory covers 98 to 99 % of the manuscript's units while the programs of I140 that turn once a page or word write only 0.11 to 0.18, so if the wheel writes the text it writes it by units, one unit a letter, the wheel turned between letters). Two machines, generators only (no breaking): does a text written by them hold the manuscript's blocks at all?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory covers 98 to 99 % of the manuscript's units while the programs of I140 that turn o…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: `wheel_letter_turn_counter_2of2.jsonl`.
+Files: `wheel_letter_turn_counter_2of2.jsonl`.
