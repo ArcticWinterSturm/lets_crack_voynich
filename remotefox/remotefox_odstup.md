@@ -1,812 +1,812 @@
-# Odstup: chybějící krok a šestnáct směrů
+# Distance: the missing step and sixteen directions
 
-Stav k 24. 11. 2026. Zadání i všechny pokusy jsou z 24. 11. 2026 (starší jeho věty mají své datum); pořadí oddílů je pořadí, v jakém věci vznikaly. Navazuje na [Loupání obálky: spoje, kusy, značky](remotefox_loupani_obalky_spoje.md) a [teorii](remotefox_teorie.md). Slova a položky v abecedě kola, prstence r1 až r4 zvenku dovnitř, r2 = řada sedmnácti `o l d r v x k m f/p 169v t s 170 171 y e 172` (místa od 1). Řádky f66r jsou lokusy jeho čtení: `f66r.50` je první řádek textu, `f66r.54` je řádek s `qokeeody qokeody qokeody qokar` (I290), `f66r.16` až `.49` je sloupec znaků. Text: jeho čtyři stránky (f49v, f58r, f66r, f85r1 v jeho čtení) a zbytek rukopisu v přepisu ZL po jazycích A a B.
+State as of 24 Nov 2026. The assignment and all the experiments are from 24 Nov 2026 (his older sentences carry their own dates); the order of the sections is the order in which things came about. Follows on from [Peeling the envelope: joints, pieces, marks](remotefox_loupani_obalky_spoje.md) and the [theory](remotefox_teorie.md). Words and items are in the wheel alphabet, rings r1 to r4 from the outside in, r2 = the row of seventeen `o l d r v x k m f/p 169v t s 170 171 y e 172` (places from 1). The f66r lines are the loci of his reading: `f66r.50` is the first line of text, `f66r.54` is the line with `qokeeody qokeody qokeody qokar` (I290), `f66r.16` to `.49` is the column of signs. Text: his four pages (f49v, f58r, f66r, f85r1 in his reading) and the rest of the manuscript in the ZL transcription by languages A and B.
 
-Co tu je čí:
+Whose is what:
 
-- **jeho slova** jsou v rámečcích doslova, s datem (chat agentky kola);
-- **úvahy** jsou u každého směru označené: jeho, agentky kola, nebo čtecí agentky (agentky, která četla bez kánonu nebo hledala zeď); on žádnou z úvah agentek nepotvrdil, kromě věty u S5;
-- **změřené** je všechno ostatní, s kontrolou nebo bez ní, jak je u směru napsáno.
+- **his words** are in boxes verbatim, with the date (wheel agent chat);
+- **reflections** are marked at each direction: his, the wheel agent's, or the reading agent's (the agent who read without the canon or looked for the wall); he confirmed none of the agents' reflections, except one sentence at S5;
+- **measured** is everything else, with a check or without, as stated at the direction.
 
-![Kolo na f57v, sken s latinkou nad každým slovem](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+![The wheel on f57v, scan with Latin letters above every word](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
-## Zadání
+## Assignment
 
-Začalo to větou, kterou vložil do chatu agentky kola z jiného chatu:
+It began with a sentence he pasted into the wheel agent's chat from another chat:
 
-> !! (RemoteFox, 24. 11. 2026) „mi chybi jedna vec. nevim jaka. jeden stupen mezitim vsim. neco strasne ocividnyho ale ja to nevidim ptze uz na tom delam tak strasne dlouho, ze to nemuzu videt“
+> !! (RemoteFox, 24 Nov 2026) "I'm missing one thing. I don't know what. one step in between everything. something terribly obvious but I can't see it because I've been working on it for so terribly long that I can't see it"
 
-Každá agentka projektu začíná kánonem a axiomy, a tak zdědí jeho vyšlapanou cestu. Tahle linie proto drží odstup (oddíl Metoda). Tvar díry popsal týž den:
+Every agent of the project starts with the canon and the axioms, and so inherits his beaten path. This line therefore keeps its distance (section Method). He described the shape of the hole the same day:
 
-> !! (RemoteFox, 24. 11. 2026) „myslim si ze vstup je nejak natoceni zobacku, pravdepodobne na kole 2. do toho jsou zamichany disky. nevim co udelas uprostred, a nevim proc ti to bud kraji slova, nebo zpusobuje ze slova vypadaj jako voynichstina i bez krajeni“
+> !! (RemoteFox, 24 Nov 2026) "I think the input is somehow a turning of the beaks, probably on wheel 2. the discs are mixed in there. I don't know what you do in the middle, and I don't know why it either cuts the word, or makes the words look like voynichese even without cutting"
 
-> !! (RemoteFox, 24. 11. 2026) „to krajeni trochu posira to ze kdyz to obkreslis, coz musis, ptze nebudes krajet knizku a i kdyz ji rozkrajis, tak potrebujex X kopii, ptze jinak mas uprostred giga diru a ne disk, a nejde s tim rotovat, tak to neobkreslis presne. takze se nejspis nekraji niti, ale pocitanim pismen. a to se afaik zkouselo“
+> !! (RemoteFox, 24 Nov 2026) "the cutting is somewhat muddied by the fact that when you trace it, which you must, because you won't be cutting up the book and even if you cut it up, you need X copies, because otherwise you've got a giga hole in the middle and not a disc, and you can't rotate with that, so you don't trace it exactly. so most likely it's not threads that get cut but letters being counted. and that was tried afaik"
 
-> !! (RemoteFox, 24. 11. 2026) „kniha je otis casti kola. … ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje. specialni znaky jako x ti urcuji kola“
+> !! (RemoteFox, 24 Nov 2026) "the book is an imprint of part of the wheel. … those items of column 66 are quite interesting, because they almost certainly are wheel settings, so they tell you something that gets set and where it gets encrypted. special signs like x determine the wheels for you"
 
-> !! (RemoteFox, 24. 11. 2026) „vstupni pismeno musi vstoupit bud na 2 nebo 4. spis na 2. znaky co tam jsou a kniha je nepise jsou velmi zajimavy; vstupni abeceda, co je vymazana z textu knihy a nikdy se nebere. ale proc je na 2 i 4?“
+> !! (RemoteFox, 24 Nov 2026) "the input letter must enter either on 2 or 4. rather on 2. the signs that are there and the book doesn't write them are very interesting; an input alphabet that is erased from the book's text and never taken. but why is it on both 2 and 4?"
 
-Na úvahu agentky kola „prstenec 2 je abeceda jako stupnice, prstenec 4 je tou abecedou zapsaná posloupnost (klíč, pořadí nastavení), stejně jako sloupec f66r“:
+On the wheel agent's reflection "ring 2 is the alphabet as a scale, ring 4 is a sequence written in that alphabet (the key, the order of settings), just like the f66r column":
 
-> !! (RemoteFox, 24. 11. 2026) „velmi zajimava uvaha. over urcite.“
+> !! (RemoteFox, 24 Nov 2026) "very interesting thought. definitely verify."
 
-Pokyn, jak s tím zacházet:
+The instruction on how to handle it:
 
-> !! (RemoteFox, 24. 11. 2026) „co od tebe potrebuju je myslet na tohle vsechno. nevydej se jen jednim smerem, _dohlidni_ at se vyzokusi vsechny“
+> !! (RemoteFox, 24 Nov 2026) "what I need from you is to think of all of this. don't go off in just one direction, _oversee_ that everything gets tried"
 
-Později týž den přidal lavice a čtenáře:
+Later the same day he added the bench and the reader:
 
-> !! (RemoteFox, 24. 11. 2026) „dalsi vec co brat v uvahu; znaky v lavici, co znamenaj a proc. e/c na kole je mozna neco uplne jinyho. dalsi vec co nechapu; pri desifrovani ctenar musi provadet reverzni operaci a _musi_ byt jasny co ma na kole kam vybrat / namapovat / udelat. a me to z toho textu proste jasny neni“
+> !! (RemoteFox, 24 Nov 2026) "another thing to take into account; the signs in the bench, what they mean and why. e/c on the wheel may be something completely different. another thing I don't get; when deciphering the reader must perform the reverse operation and it _must_ be clear what on the wheel to pick / map / do and where. and it's just not clear to me from that text"
 
-A k tomuhle dokumentu:
+And on this document:
 
-> !! (RemoteFox, 24. 11. 2026) „also tohle cely pak … zapis pak pod remotefox/ jako novej dokument, jakoze jak zadani, tak uvahy, tak co se zkouselo a jaky byly vysledky, vsechno mi to prijde velmi dobry“
+> !! (RemoteFox, 24 Nov 2026) "also all of this then … write it up under remotefox/ as a new document, so both the assignment and the reflections and what was tried and what the results were, it all seems very good to me"
 
-> !! (RemoteFox, 24. 11. 2026) „pripominam ze i zapsat ne jednu vetev, vsechny. a vsechny doresit“
+> !! (RemoteFox, 24 Nov 2026) "I remind you to write up not one branch, all of them. and finish all of them"
 
-Proto tu je všech šestnáct směrů, i ty, které padly, a každý má verdikt se silou nebo výslovné „otevřené, protože …“.
+That is why all sixteen directions are here, even the ones that failed, and each has a verdict with a strength or an explicit "open, because …".
 
-## Metoda odstupu
+## Method of distance
 
-Čtyři kroky před stavbou, všechny jen čtením a malými počty.
+Four steps before building, all by reading and small calculations.
 
-### Dvě naivní čtení
+### Two naive readings
 
-Dvě čtecí agentky dostaly jen skeny f57v a f66r a přepis ZL; žádný kánon, žádné dokumenty projektu, žádnou literaturu.
+Two reading agents were given only the scans of f57v and f66r and the ZL transcription; no canon, no project documents, no literature.
 
-- **Naivní čtení A** dostalo jedinou danost: kolo je šifrovací pomůcka a zbytek knihy je jím zašifrovaný text. Navrhlo šest postupů a vsadilo (35 až 40 %) na **radiální tabulku kusů**: písmeno najde svůj znak na r2, z vnějšího prstence po paprsku vezme začátek slova, z prostředka střed, z r4 konec. Ukázka na `f66r.54`: `qokeeody` = začátek `qok` (z `qokar`, r1) + `ee` + konec `ody` (z `oteeody`, r4). Podle agentky kola je to tatáž cesta „začátek z r1, konec z r4 po paprsku“, kterou projekt zkoušel a která padla 6. 11.
-- **Naivní čtení B** dostalo jen to, že lidé, kteří na tom dlouho pracují, mají kolo za nástroj spojený se vznikem textu a mají pocit, že jim chybí jeden zjevný krok. Vsadilo na **stupnici**: r2 je dělení ciferníku napsané vyhrazenými znaky, a proto je text nikdy nepíše; slova prstenců 1, 3 a 4 jsou ukázkový výstup, ne zdroj; sloupec f66r je záznam nastavení po řádcích. Jako „zjevnou věc“ jmenovalo, že r2 je jedna krátká posloupnost napsaná čtyřikrát doslova, a obsah se čtyřikrát nepíše, stupnice ano. A že jediné otáčení, které čtenář u knihy opravdu dělá, je otáčení knihy o čtvrt, aby přečetl prstence.
+- **Naive reading A** was given a single datum: the wheel is an encryption aid and the rest of the book is text encrypted with it. It proposed six procedures and bet (35 to 40%) on a **radial table of pieces**: the letter finds its sign on r2, from the outer ring along the ray it takes the beginning of the word, from the middle the center, from r4 the end. Illustration on `f66r.54`: `qokeeody` = beginning `qok` (from `qokar`, r1) + `ee` + end `ody` (from `oteeody`, r4). According to the wheel agent this is the same path "beginning from r1, end from r4 along the ray" that the project tried and that failed on 6 Nov.
+- **Naive reading B** was given only that people who have worked on it for a long time take the wheel to be a tool connected with the origin of the text and have a feeling that one obvious step is missing for them. It bet on a **scale**: r2 is a dial division written in reserved signs, and that is why the text never writes them; the words of rings 1, 3 and 4 are sample output, not a source; the f66r column is a record of settings by lines. As the "obvious thing" it named that r2 is one short sequence written four times literally, and the content is not written four times, while a scale is. And that the only turning a reader actually does with a book is turning the book by a quarter to read the rings.
 
-Obě čtení nezávisle viděla totéž: znaky r2 v textu nejsou, jen na kole a ve sloupci f66r; sloupec f66r má 34 znaků (2 × 17) a r4 v holém přepisu ZL, který měla, stejně (A napočítalo 34 položek, B 35; to číslo je z holého ZL, v jeho čtení má r4 36 položek, a porovnání r4 se sloupcem vyšlo ne, S5); slova kola jsou nejméně knižní slova knihy (A: 46 % víceznakových slov kola nestojí v knize jinde); řádek je jednotka (33 % prvních slov řádku je „znak navíc + mnohem běžnější slovo“, poslední slovo končí `m` v 15,6 % proti 0,9 %); `f`/`p` se chová jako jedno místo podle polohy (první řádky odstavců).
+Both readings independently saw the same: the r2 signs are not in the text, only on the wheel and in the f66r column; the f66r column has 34 signs (2 × 17) and r4 in the bare ZL transcription which it had, the same (A counted 34 items, B 35; that number is from the bare ZL, in his reading r4 has 36 items, and the comparison of r4 with the column came out no, S5); the words of the wheel are the least bookish words of the book (A: 46% of the multi-sign wheel words are not found elsewhere in the book); the line is a unit (33% of the first words of a line are "an extra sign + a much more common word", the last word ends in `m` in 15.6% against 0.9%); `f`/`p` behaves as a single place by position (the first lines of paragraphs).
 
-**Co plyne z rozdílu:** věta „je to šifrovací pomůcka“ sama vede do vyšlapané cesty. Kdo ji dostal, hledal, odkud se slovo opisuje; kdo ji nedostal, hledal, co kolo nastavuje. Z B vznikly směry S6 a S7, z obou S3 a S11.
+**What follows from the difference:** the sentence "it is an encryption aid" itself leads onto the beaten path. Whoever got it looked for where the word is copied from; whoever did not get it looked for what the wheel sets. From B came directions S6 and S7, from both S3 and S11.
 
-### Inventura nosných předpokladů
+### Inventory of load-bearing assumptions
 
-Čtecí agentka přečetla kánon jako auditorka: které předpoklady nesou všechny rodiny úloh, odkud jsou (jeho věta / rozhodnutí agentky / zvyk v kódu) a jestli je někdo zkoušel shodit. Jejím hlavním nálezem bylo, že nejnosnější netestované zdi nejsou o kole, ale o tom, co je jednotka textu.
+A reading agent read the canon as an auditor: which assumptions carry all the task families, where they come from (his sentence / the agent's decision / a habit in the code) and whether anyone tried to knock them down. Her main finding was that the most load-bearing untested walls are not about the wheel, but about what the unit of the text is.
 
-| | předpoklad | odkud | testováno předtím |
+| | assumption | from | tested before |
 |---|---|---|---|
-| P1 | mezera je hranice jednotky | zvyk v kódu | ne |
-| P2 | směr kolo → kniha | jeho věta 14. 11. | ne (sám to v teorii píše jako prior) |
-| P3 | jednotka otevřeného textu je písmeno, 17 tříd, 2 až 4 na slovo | jeho úvaha z délky knihy, kód | slabě |
-| P4 | detektor „přečteno“ pozná jen latinskou prózu po písmenech | kód baterie | ne |
-| P5 | řádek je jen zalomení, kdo píše, ten šifruje | jeho axiomy o písaři | ne |
-| P6 | řada je abeceda vstupu | jeho sázka 26. 10. | slabě |
-| P7 | kolo je fyzicky otočné a rozřezané na disky | jeho čtení kresby f66r | kladně nikdy |
-| P8 | kniha je samostatná | jeho naděje | nejde |
-| P9 | jeden postup pro A i B a všechny ruce | jeho 10. 11. | ne |
-| P10 | co je znak (čtecí vrstva) | kód kánonu | jen přepínače |
-| P11 | jen jeho stránky | jeho 11. 11. | opak (I174) |
+| P1 | the space is the boundary of a unit | habit in the code | no |
+| P2 | direction wheel → book | his sentence of 14 Nov | no (he himself writes it in the theory as a prior) |
+| P3 | the unit of plaintext is the letter, 17 classes, 2 to 4 per word | his reflection from the length of the book, code | weakly |
+| P4 | the "read" detector recognizes only Latin prose by letters | battery code | no |
+| P5 | the line is only a wrap, whoever writes, encrypts | his axioms about the scribe | no |
+| P6 | the row is the input alphabet | his bet of 26 Oct | weakly |
+| P7 | the wheel is physically rotatable and cut into discs | his reading of the f66r drawing | never positively |
+| P8 | the book is self-contained | his hope | cannot be done |
+| P9 | one procedure for A and B and all hands | his of 10 Nov | no |
+| P10 | what a sign is (reading layer) | canon code | only switches |
+| P11 | only his pages | his of 11 Nov | the opposite (I174) |
 
-P12 až P17 (bez výplně, písař nic nepřidává, slova nenavazují, směr po hodinách, dělení prstenců na položky, svázané homofony) jsou vyslovené nebo zčásti testované, a proto níž. Pro P1 až P5 navrhla pět levných testů; z nich jsou S2, S3, S10 a S11.
+P12 to P17 (no filler, the scribe adds nothing, words do not link, direction by the clock, division of the rings into items, tied homophones) are stated or partly tested, and therefore lower down. For P1 to P5 she proposed five cheap tests; of these S2, S3, S10 and S11 are.
 
-### Návrhy, které musí jmenovat zeď
+### Proposals that must name a wall
 
-Čtecí agentka („kacířka“) směla navrhnout jen postup, který jmenuje konkrétní nosný předpoklad, který porušuje, a ke každému napsat, která už zkoušená rodina úloh je nejblíž a čím se liší. Rejstřík rodin a seznam vyřešeného byl tabu, ne inspirace. Navrhla pět:
+A reading agent (the "heretic") was allowed to propose only a procedure that names the specific load-bearing assumption it violates, and for each to write which already tried task family is nearest and how it differs. The register of families and the list of what is solved were taboo, not inspiration. She proposed five:
 
-| | návrh | bouraná zeď | stal se směrem |
+| | proposal | wall broken | became direction |
 |---|---|---|---|
-| K1 | mezera je pravopis nad proudem kusů, slovo je, co zbude mezi dvěma dokončenými položkami | P1 | S2 |
-| K2 | řada je pořadí psaní, řez slova je návrat řady | P6 | S9 |
-| K3 | `e` je zástup za znaky řady, které text nepíše | jeho bod 2 postupu, P10 | S8 |
-| K4 | `-edy` je podmínka postupu v B, ne díra v kole | P9, P8 | S12 |
-| K5 | `v` je ryska počítadla, počítá se místo řady | P7 | do S1 |
+| K1 | the space is orthography over a stream of pieces, a word is what remains between two completed items | P1 | S2 |
+| K2 | the row is the order of writing, a cut of the word is a return of the row | P6 | S9 |
+| K3 | `e` is a stand-in for the row's signs that the text does not write | his point 2 of the procedure, P10 | S8 |
+| K4 | `-edy` is a condition of the procedure in B, not a hole in the wheel | P9, P8 | S12 |
+| K5 | `v` is a tally mark of a counter, the place of the row is counted | P7 | into S1 |
 
-Sama u každého napsala, kde klouže zpátky do vyšlapané cesty (K1 do „hlava + ocas“, K2 do poziční gramatiky slova, K5 do řezu počtem), a že žádný z pěti nemá recept pro text, který není próza po písmenech (P4).
+For each she herself wrote where it slides back onto the beaten path (K1 into "head + tail", K2 into the positional grammar of the word, K5 into cutting by count), and that none of the five has a recipe for a text that is not prose by letters (P4).
 
-### „Bylo to zkoušeno?“ před stavbou
+### "Was it tried?" before building
 
-Před každou stavbou prohledala čtecí agentka FAKTA, rejstřík teorií a úkoly. Tři hledání:
+Before every build the reading agent searched FAKTA, the register of theories and the tasks. Three searches:
 
-- **Opačná čtení prstence 1 a řez počtem:** slova prstenců 1 a 3 jako výstup postupu (ne zásoba) zapsána, nikdy změřena (`kolo_jako_schema`); kolo jako vzorek téhož šifrování nenalezeno; zobrazení „znak řady → slovo nad ním“ jen jako shody (I24, I63, I197), ne s nulou. Plná rodina „zobáček na kterémkoli z 68 míst vybere položku a opíše se počet jejích znaků“ nenalezena; nejblíž řez značkou v `round_trip_prefix` (I362) a pevné `first{n}` / `last{n}` v sítu programů.
-- **Sloupec f66r:** padlo „znak = nastavení jednoho disku pro jeden řádek“ (I277, I245, `column_beak`, I340, I72); nesený stav a „zvláštní znak vybírá disk“ nikdo nezkoušel. V repu jsou dvě přiřazení znak → řádek (po pořadí papírového přepisu a geometricky ze skenu) a liší se.
-- **Lavice, místo 16, čtení zpět:** lavice jako pokyn (přepni prstenec, čtvrtinu, disk) zkoušena sedmkrát, vždy ne nebo slabé ne (I287, I241, I251, I322, I333, I343, I355, I217); otvírák proti ligatuře (I250) nerozhodnuto; tabulka „slovo f66r → místa na kole → co přečte čtenář po paprsku“ neexistuje.
+- **Opposite readings of ring 1 and cutting by count:** the words of rings 1 and 3 as the output of a procedure (not a stock) written down, never measured (`kolo_jako_schema`); the wheel as a sample of the same encryption not found; the mapping "sign of the row → the word above it" only as matches (I24, I63, I197), not with a null. The full family "a beak at any of the 68 places selects an item and the count of its signs is copied" not found; the nearest are a cut by mark in `round_trip_prefix` (I362) and fixed `first{n}` / `last{n}` in the program sieve.
+- **The f66r column:** "sign = setting of one disc for one line" failed (I277, I245, `column_beak`, I340, I72); carried state and "a special sign selects the disc" nobody tried. In the repo there are two assignments sign → line (by the order of the paper transcription and geometrically from the scan) and they differ.
+- **Bench, place 16, reading back:** the bench as an instruction (switch ring, quadrant, disc) was tried seven times, always no or weak no (I287, I241, I251, I322, I333, I343, I355, I217); opener against ligature (I250) undecided; the table "f66r word → places on the wheel → what the reader reads along the ray" does not exist.
 
-Co hledání našlo jako zkoušené, se znovu nestavělo.
+What the search found as tried was not rebuilt.
 
-## Šestnáct směrů
+## Sixteen directions
 
-| # | směr | čí úvaha | verdikt | FAKTA |
+| # | direction | whose reflection | verdict | FAKTA |
 |---|---|---|---|---|
-| S1 | zobáček vybere položku, opíše se počet znaků | agentky kola, z jeho věty | slabé ne | I370, I371 |
-| S2 | mezera je pravidlo nad proudem; slovo s `l` uprostřed jsou dvě slova | kacířky (K1) | platí | I372, I374, I375, I376 |
-| S3 | kniha je otisk části kola | jeho | míry otisku směr nedokládají (platí) | I373 |
-| S4 | sloupec f66r jako nastavení s neseným stavem | jeho; nesený stav agentky kola | ne s kontrolou; výseč ±2 a „pokračuj“ slabé ne; ±4, čtvrtina a f49v nerozhodnuto (bez síly); `f`/`p` slabé | I391, I392 |
-| S5 | r4 je klíč psaný vstupní abecedou | agentky kola, „over urcite“ | ne | I393 |
-| S6 | řada je stupnice, znak = celé nastavení řádku | naivního čtení B | ne (starší měření, zopakováno) | T158, I72 |
-| S7 | kolo se netočí, točí se kniha | naivního čtení B | slabé ne | žádný |
-| S8 | `e` je zástup za nepsané znaky řady | kacířky (K3) | platí v A (i na obou půlkách a po rukách), slabé v B; rozšíření na `ch` slabé | I380 |
-| S9 | řada je pořadí psaní | kacířky (K2) | slabé | I381 |
-| S10 | jednotka není písmeno a baterie to nevidí | inventury (P3, P4) | mez platí; členové bez pootočení rukopis nečtou; kódovník bez stavu ne; se stavem jedné jednotky ne v té rodině; editace předchozího slova ne jako hlavní mechanismus | I386, I387, I389, I390, I397 |
-| S11 | řádek je plánovaná jednotka | inventury (P5) | platí zčásti | I388 |
-| S11b | co drží úsek textu; odstavec a první řádek | agentky kola a čtecí agentky | úsek textu, ne řádek, drží vysoký znak a běh `e` (platí, malý efekt); odstavec jako jednotka ne; první řádek píše `p`/`f` za `k`/`t` (platí), ale je to jiný obsah; stavy a záměna nerozhodnuto; sloupec ne | I394, I395, I396 |
-| S12 | jeden postup pro A i B; `-edy` | kacířky (K4) | ne; varování platí | I371 |
-| S13 | délka běhu `e` jako nosič | inventury (P10) | platí s mezí | I382 |
-| S14 | co znamenají lavice | jeho | platí zčásti: z větší části pravopis | I383, I384 |
-| S15 | místo 16 řady a lavice | jeho; složenina agentky kola | otvírák ne; lavice pohltí `e` vpravo všude, vlevo jen v rukách 2 a 3 | I385 |
-| S16 | čtenář musí zpětnou operaci jasně vidět | jeho; čtení po paprsku agentky kola | ne | I377, I378, I379 |
+| S1 | the beak selects an item, the count of signs is copied | wheel agent, from his sentence | weak no | I370, I371 |
+| S2 | the space is a rule over the stream; a word with `l` in the middle is two words | heretic (K1) | holds | I372, I374, I375, I376 |
+| S3 | the book is an imprint of part of the wheel | his | the imprint measures do not support the direction (holds) | I373 |
+| S4 | the f66r column as a setting with carried state | his; carried state the wheel agent's | no with a check; sector ±2 and "continue" weak no; ±4, quadrant and f49v undecided (no power); `f`/`p` weak | I391, I392 |
+| S5 | r4 is a key written in the input alphabet | wheel agent, "over urcite" | no | I393 |
+| S6 | the row is a scale, sign = the whole setting of a line | naive reading B | no (older measurement, repeated) | T158, I72 |
+| S7 | the wheel does not turn, the book turns | naive reading B | weak no | none |
+| S8 | `e` is a stand-in for unwritten signs of the row | heretic (K3) | holds in A (also on both halves and by hands), weak in B; extension to `ch` weak | I380 |
+| S9 | the row is the order of writing | heretic (K2) | weak | I381 |
+| S10 | the unit is not a letter and the battery does not see it | inventories (P3, P4) | the limit holds; members without a turn do not read the manuscript; coder without state no; with the state of one unit no in that family; edit of the previous word no as the main mechanism | I386, I387, I389, I390, I397 |
+| S11 | the line is a planned unit | inventories (P5) | partly holds | I388 |
+| S11b | what holds a stretch of text; paragraph and first line | wheel agent and reading agent | a stretch of text, not a line, is held by the gallows and the run of `e` (holds, small effect); paragraph as a unit no; the first line writes `p`/`f` for `k`/`t` (holds), but it is a different content; states and swap undecided; column no | I394, I395, I396 |
+| S12 | one procedure for A and B; `-edy` | heretic (K4) | no; the warning holds | I371 |
+| S13 | the length of the run of `e` as a carrier | inventories (P10) | holds with a limit | I382 |
+| S14 | what the benches mean | his | partly holds: for the most part orthography | I383, I384 |
+| S15 | place 16 of the row and the bench | his; compound of the wheel agent | opener no; the bench swallows `e` on the right everywhere, on the left only in hands 2 and 3 | I385 |
+| S16 | the reader must see the reverse operation clearly | his; reading along the ray by the wheel agent | no | I377, I378, I379 |
 
-### S1. Zobáček vybere položku, opíše se počet znaků
+### S1. The beak selects an item, the count of signs is copied
 
-**Úvaha** (agentky kola, z jeho „takze se nejspis nekraji niti, ale pocitanim pismen“): nepřesná kopie kola zachová, která položka leží nad kterým znakem řady a kolik má znaků, ale ne, kde ji nit řeže. Písmeno postaví zobáček na znak řady, zobáček vybere položku r1, r3 nebo r4 a opíše se z ní počet znaků (prvních n, posledních n, celá, bez prvních n, bez posledních n). Slovo jsou 2 až 4 kusy. n buď konstantní, nebo počet znaků řady pod položkou.
+**Reflection** (the wheel agent's, from his "so most likely it's not threads that get cut but letters being counted"): an imprecise copy of the wheel preserves which item lies above which sign of the row and how many signs it has, but not where the thread cuts it. The letter puts the beak on a sign of the row, the beak selects an item of r1, r3 or r4 and from it a count of signs is copied (first n, last n, whole, without the first n, without the last n). A word is 2 to 4 pieces. n is either constant, or the count of signs of the row under the item.
 
-**Co se zkoušelo:** zkouška jednoho místa (`f66r.54`, I290) a řádků kolem, jeho čtyři stránky; nula kolo rozdané `matched` (položka přistane na místě jiné položky se stejným počtem znaků) týmž kódem včetně výběru členů; nitový protějšek týmiž noži. Bez zasazeného textu, bez baterie.
+**What was tried:** a test of one place (`f66r.54`, I290) and the lines around it, his four pages; null: the wheel dealt `matched` (an item lands on the place of another item with the same count of signs) by the same code including the selection of members; the thread counterpart with the same knives. Without planted text, without battery.
 
-**Na slovech:** kotvu postup napíše. `qokeeody` = `qok` + `eeody`: zobáček na `r` čtvrté čtvrtiny, nad ním `qokar`, pod `qokar` od začátku k zobáčku tři znaky řady `l d r`, tedy 3 znaky; `eeody` = zobáček na `d`, pod čarou `oteeody`, od čáry do konce 5 znaků řady. `qokeody` totéž s druhým písmenem na `l` (4 znaky). O jedno `e` rozhodly dva sousední znaky řady `d` a `l`; nit by na týchž místech dala `qokar` a `oteeody`. V tvaru s jednou čtvrtinou na řádek `f66r.54` 7/8, ale `f66r.55` jen 2/8 a `.50` až `.53` po 1 až 3 slovech: `qokeey` a `ykeeody` stojí na jednom řádku a chtějí jinou čtvrtinu. Volnější tvar (role první / prostřední / poslední, písmeno na 68 místech) dá `.54` 8/8 a `.55` 5/8 u 205 členů; na `.55` zbývají `choekeey`, `chekeody`, `chctho`.
+**On words:** the procedure writes the anchor. `qokeeody` = `qok` + `eeody`: the beak on `r` of the fourth quadrant, above it `qokar`, under `qokar` from the beginning to the beak three signs of the row `l d r`, that is, 3 signs; `eeody` = the beak on `d`, under the line `oteeody`, from the line to the end 5 signs of the row. `qokeody` the same with the second letter on `l` (4 signs). One `e` was decided by two neighboring signs of the row `d` and `l`; the thread would give `qokar` and `oteeody` at the same places. In the one-quadrant-per-line form `f66r.54` 7/8, but `f66r.55` only 2/8 and `.50` to `.53` 1 to 3 words each: `qokeey` and `ykeeody` stand on one line and want a different quadrant. The looser form (role first / middle / last, letter at 68 places) gives `.54` 8/8 and `.55` 5/8 for 205 members; on `.55` `choekeey`, `chekeody`, `chctho` remain.
 
-| | nakreslené kolo, disk 3 / 4 | kolo rozdané `matched` |
+| | drawn wheel, disc 3 / 4 | wheel dealt `matched` |
 |---|---|---|
-| členů, kteří kotvu napíšou jedním natočením | 18 750 / 19 450 | 15 540 až 18 760 |
-| z nich `.54` 8/8 a `.55` 5/8 | 205 | 6 až 59 |
-| jeho stránky, nejlepší z 20 členů vybraných podle `.54` + `.55` | 0,458 / 0,504 | 0,502 až 0,545 (sedm losů) |
-| pevná čtvrtina 4 | 0,317 / 0,302 | 0,264 až 0,283 (jeden los ze tří bez člena) |
+| members that write the anchor with one turn | 18,750 / 19,450 | 15,540 to 18,760 |
+| of them `.54` 8/8 and `.55` 5/8 | 205 | 6 to 59 |
+| his pages, best of 20 members selected by `.54` + `.55` | 0.458 / 0.504 | 0.502 to 0.545 (seven draws) |
+| fixed quadrant 4 | 0.317 / 0.302 | 0.264 to 0.283 (one draw of three without a member) |
 
-Konstantní n píše méně než nit (0,348 až 0,368 proti 0,434), počet znaků řady pod položkou zhruba tolik (až 0,458). Řádky s `-edy`: `-eody` 23 až 24 z 34, `-edy` 28 až 38 z 99; `.50` až `.53` se lámou na prvním písmenu, protože r1 nad čtvrtou čtvrtinou dá jen `d dy k l o q qo qok s sh she shk` a slova na `ch`, `y`, `p` padají (`ch` je jen na r3).
+A constant n writes less than the thread (0.348 to 0.368 against 0.434), the count of signs of the row under the item roughly as much (up to 0.458). Lines with `-edy`: `-eody` 23 to 24 of 34, `-edy` 28 to 38 of 99; `.50` to `.53` break on the first letter, because r1 above the fourth quadrant gives only `d dy k l o q qo qok s sh she shk` and words on `ch`, `y`, `p` fail (`ch` is only on r3).
 
-**Verdikt: slabé ne**, protože kolo s rozdanými položkami píše kotvu stejně a jeho stránek stejně nebo víc: volnost tvaru převáží kolo.
+**Verdict: weak no**, because the wheel with dealt items writes the anchor the same and his pages the same or more: the freedom of form outweighs the wheel.
 
-**Opravy:** tvrzení agentky kola, že `qokar` má nad řadou znak na místo, neplatí: má 5 znaků pod 3 místy (`l d r`). Její dřívější čísla „0,48 až 0,55 proti 0,35 až 0,46“ neplatí: míchala rozsah dvacítky členů s nejlepším členem a platila jen pro disk 3; správně je nejlepší člen nakresleného kola 0,458 / 0,504 proti nejlepšímu členu rozdaných losů 0,502 až 0,545 (tabulka výš).
+**Corrections:** the wheel agent's claim that `qokar` has a sign of the row above it for a place does not hold: it has 5 signs under 3 places (`l d r`). Her earlier numbers "0.48 to 0.55 against 0.35 to 0.46" do not hold: they mixed the range of the twenty members with the best member and held only for disc 3; the right figure is the best member of the drawn wheel 0.458 / 0.504 against the best member of the dealt draws 0.502 to 0.545 (table above).
 
-**Meze:** bez zasazeného textu a baterie; natočení volné na řádek (68 míst × 68 natočení je velmi volný postup); stránky měří jen 20 členů vybraných podle kotvy; losů rozdaného kola 2 až 5; u pevné čtvrtiny 4 stojí srovnání na dvou losech.
+**Limits:** without planted text and battery; turn free per line (68 places × 68 turns is a very loose procedure); the pages are measured only by the 20 members selected by the anchor; draws of the dealt wheel 2 to 5; for the fixed quadrant 4 the comparison rests on two draws.
 
-**Z lomu:** čtvrtina jde s písmenem, ne s řádkem; první písmeno možná čte r3 na řádcích s `-edy` a r1 na řádcích `qokar` / `-eody` (předáno do S4, nepostaveno). Plná rodina by měla zhruba 23 milionů členů; nezařazuje se, dokud tvar nakreslené kolo od `matched` neodliší. Výhrada k I290 (S12): kotva stojí na řádku, který je na stránce výjimkou.
+**From the break:** the quadrant goes with the letter, not with the line; the first letter perhaps reads r3 on lines with `-edy` and r1 on lines `qokar` / `-eody` (handed on to S4, not built). The full family would have roughly 23 million members; it is not included until the form distinguishes the drawn wheel from `matched`. Reservation to I290 (S12): the anchor stands on a line that is an exception on the page.
 
-[Výsledek](../data/results/2026-11-24_count_cuts/README.md); FAKTA I370, I371.
+[Result](../data/results/2026-11-24_count_cuts/README.md); FAKTA I370, I371.
 
-### S2. Mezera je pravidlo nad proudem; slovo není jednotka opisu
+### S2. The space is a rule over the stream; the word is not a unit of copying
 
-**Úvaha** (kacířky, K1, bourá P1): z kola teče řada kusů; mezera se píše za kusem, který došel na konec položky. Samostatné „krájení slov“ by pak nebylo potřeba. Ke staré jeho větě z 8. 11. (`loupani_obalky_teorie.toml`, L20): „voynichstina se da cela slejt dohromady, a nejaky relativne primitivni model umi obnovit mezery mezi slovy se skoro 100% uspesnosti“.
+**Reflection** (heretic, K1, knocks down P1): a series of pieces flows from the wheel; the space is written after a piece that has reached the end of an item. A separate "cutting of words" would then not be needed. On his old sentence of 8 Nov (`loupani_obalky_teorie.toml`, L20): "Voynichese can be completely merged together, and some relatively primitive model can restore the spaces between words with almost 100% success".
 
-**Co se zkoušelo:** řádek slitý do proudu jednotek kánonu, pravidlo mezery naučené na půlce stránek a měřené na druhé; kontrola týž kód na latině a střední horní němčině přepsaných do 17 tříd řady; nula mezery řádku rozdané znovu při týchž délkách slov. Pak spoj proti mezeře, slovo s `l` uprostřed a `y` před vysokým znakem, každé se zasazeným textem.
+**What was tried:** a line merged into a stream of canon units, the space rule learned on half of the pages and measured on the other; check by the same code on Latin and Middle High German transcribed into the 17 classes of the row; null of line spaces dealt again at the same word lengths. Then joint against space, the word with `l` in the middle and `y` before a gallows, each with planted text.
 
-**Na slovech** (přesnost / úplnost / slov celých):
+**On words** (precision / recall / whole words):
 
-| text | pravidlo dvojic | okno 2 + 2 znaky |
+| text | pair rule | window 2 + 2 signs |
 |---|---|---|
-| ZL, dvě půlky stránek | 0,862 / 0,855 / 0,681 | 0,899 / 0,881 / 0,744 |
-| jeho f66r (papír) | 0,830 / 0,878 / 0,666 | 0,904 / 0,922 / 0,815 |
-| latina, 17 tříd | 0,735 / 0,378 / 0,177 | 0,808 / 0,649 / 0,439 |
-| MHG, 17 tříd | 0,723 / 0,544 / 0,307 | 0,848 / 0,762 / 0,588 |
-| nula | 0,283 / 0,003 / 0,008 | 0,277 / 0,022 / 0,013 |
+| ZL, two halves of pages | 0.862 / 0.855 / 0.681 | 0.899 / 0.881 / 0.744 |
+| his f66r (paper) | 0.830 / 0.878 / 0.666 | 0.904 / 0.922 / 0.815 |
+| Latin, 17 classes | 0.735 / 0.378 / 0.177 | 0.808 / 0.649 / 0.439 |
+| MHG, 17 classes | 0.723 / 0.544 / 0.307 | 0.848 / 0.762 / 0.588 |
+| null | 0.283 / 0.003 / 0.008 | 0.277 / 0.022 / 0.013 |
 
-Mezera vždy za `aiin ain n an`, vždy před `q`; nikdy za `ch sh e i k t p f d o q` a lavicemi; za `y`, `l`, `r`, `ar`, `al`, `s` rozhoduje druhá strana. `f66r.54` vrátí pravidlo celé až na `okedy kodary` → `okedykodary`. Rozsekaný na kusy: `qok.eeody|qok.eody|qok.eody|qokar|sheky|qok.eeody|oke.dy|k.odar.y` (`|` mezera, `.` spoj bez mezery); každá mezera stojí na hranici kusů. Jediná mezera uvnitř kusu na `f66r.54` až `.56` je `chcthor otaiin` (`or` je položka `tchor`).
+A space always after `aiin ain n an`, always before `q`; never after `ch sh e i k t p f d o q` and the benches; after `y`, `l`, `r`, `ar`, `al`, `s` the other side decides. `f66r.54` is returned by the rule whole except `okedy kodary` → `okedykodary`. Chopped into pieces: `qok.eeody|qok.eody|qok.eody|qokar|sheky|qok.eeody|oke.dy|k.odar.y` (`|` space, `.` joint without a space); every space stands on a boundary of pieces. The only space inside a piece on `f66r.54` to `.56` is `chcthor otaiin` (`or` is an item of `tchor`).
 
-Zbytek chyb není náhodný: falešná mezera za `l` uvnitř slova 0,187 proti 0,032 průměru, vynechaná mezi `y` a vysokým znakem, nejisté mezery přepisu (`,`) pravidlo vrátí jen v 0,52. Spoj (dvojice uvnitř slova, kterou žádná položka nemá, I344) stojí jinde přes mezeru v 0,607 výskytů, dvojice uvnitř položky v 0,053; 70 % falešných mezer pravidla padá na spoje.
+The rest of the errors is not random: a false space after `l` inside a word 0.187 against the mean 0.032, omitted between `y` and a gallows, uncertain spaces of the transcription (`,`) the rule returns only in 0.52. A joint (a pair inside a word that no item has, I344) stands elsewhere across a space in 0.607 of occurrences, a pair inside an item in 0.053; 70% of the false spaces of the rule fall on joints.
 
-**Slovo s `l` uprostřed:** na spoji po `al`, `ol`, `l` se slovo rozpadne na dvě slova knihy v 0,88 až 0,90; totéž slovo řezané jinde 0,27 až 0,40, dvě slova stránky slepená 0,65 až 0,80. `lchedy` = `l` + `chedy` 116×, `olaiin` 43×, `olchedy` 36×. Tatáž dvojice slov stojí v knize slepená 2 190× a s mezerou 771× (`l chedy` 116 : 11, `ol shedy` 22 : 24). Slepení je písařovo: poslední slovo řádku 0,848, uprostřed 0,701; ruka 1 0,644, ruka 3 0,820; i uprostřed řádku `l` mezeru vynechá ve 38 až 42 %. Zasazený text z kusů, který za `…l` mezeru vynechá v podílu rukopisu, dostane tvar selhání rukopisu (falešné `l|ch` 503, `l|o` 445, `l|d` 332 proti rukopisu 709, 496, 408). Po rozříznutí je slov o 2 214 víc (+6 %) a typů o 958 míň (−14 %).
+**The word with `l` in the middle:** at a joint after `al`, `ol`, `l` the word falls apart into two words of the book in 0.88 to 0.90; the same word cut elsewhere 0.27 to 0.40, two words of the page glued together 0.65 to 0.80. `lchedy` = `l` + `chedy` 116×, `olaiin` 43×, `olchedy` 36×. The same pair of words stands in the book glued 2,190× and with a space 771× (`l chedy` 116 : 11, `ol shedy` 22 : 24). The gluing is the scribe's: last word of the line 0.848, in the middle 0.701; hand 1 0.644, hand 3 0.820; even in the middle of the line `l` omits the space in 38 to 42%. A planted text made of pieces which omits the space after `…l` in the share of the manuscript gets the shape of the manuscript's failure (false `l|ch` 503, `l|o` 445, `l|d` 332 against the manuscript's 709, 496, 408). After the cut there are 2,214 more words (+6%) and 958 fewer types (−14%).
 
-**`y` před vysokým znakem:** není koncové `y` předchozího slova přeskočené přes mezeru: zasazený přeskok dá „chybějící `y`“ 0,538, rukopis 0,034. `ykeey`, `ykaiin`, `ytaiin`, `ykar` jsou `okeey`, `okaiin`, `otaiin`, `okar` s `y` na místě `o`; první slovo řádku začíná `y` čtyřikrát častěji (0,145 proti 0,036).
+**`y` before a gallows:** it is not the final `y` of the previous word skipped across a space: a planted skip gives "missing `y`" 0.538, the manuscript 0.034. `ykeey`, `ykaiin`, `ytaiin`, `ykar` are `okeey`, `okaiin`, `otaiin`, `okar` with `y` in place of `o`; the first word of a line begins with `y` four times more often (0.145 against 0.036).
 
-**Verdikt:** mezera jako pravidlo nad proudem **platí z velké části** (kontrola prošla); slovo s `l` uprostřed jsou dvě slova bez mezery **platí**; „mezera za dokončenou položkou“ jako vlastnost nakresleného kola **ne s kontrolou**: kolo složené z náhodných slov knihy dá totéž (0,720 / 0,859 proti 0,739 / 0,879), je to tím, že položky jsou slova; `y` jako přeskočený konec **ne s kontrolou**. Jeho „skoro 100 %“ nevyšlo, je to 0,88 až 0,90.
+**Verdict:** the space as a rule over the stream **holds for the most part** (check passed); the word with `l` in the middle being two words without a space **holds**; "a space after a completed item" as a property of the drawn wheel **no with a check**: a wheel made of random words of the book gives the same (0.720 / 0.859 against 0.739 / 0.879), it is because the items are words; `y` as a skipped end **no with a check**. His "almost 100%" did not come out, it is 0.88 to 0.90.
 
-**Meze:** jedno čtení slova, alternativy kánonu ne; jedno rozsekání na kusy ze všech možných; jeho čtení jen f66r a f49v, jinde ZL; zasazený text bere kusy z rukopisu, dědí jeho tvar (kontrola míry, ne model písaře). Vynechaná mezera `y|k` (568 míst) zůstává nevysvětlená zasazeným textem; je to hranice `-y` · `k…`, kterou pravidlo splete s častým `yk` na začátku slova.
+**Limits:** one reading of the word, canon alternatives not; one chopping into pieces out of all possible; his reading only f66r and f49v, elsewhere ZL; the planted text takes pieces from the manuscript, inherits its shape (a check of the measure, not a model of the scribe). The omitted space `y|k` (568 places) remains unexplained by the planted text; it is the boundary `-y` · `k…`, which the rule confuses with the frequent `yk` at the beginning of a word.
 
-**Z lomu:** jednotka opisu je kus, ne slovo mezi mezerami; mezera za `l` je nepovinná. Čtenáři se stavem (`state_sweep`, `last_orders`, `autokey_orders`) mají tím na asi 6 % slov špatnou hranici slova, a „konec slova před“ a šev po `l` jsou právě to, na čem stojí. Hypotéza „`o` / `y` / `qo` / nic na začátku slova je jedna pozice s volbou určenou mimo slovo“ šla do S11 a tam platí. Směr je tím dořešený; otevřený zůstává jen důsledek pro čtenáře se stavem (text rozříznutý po `l`, oddíl Otevřené).
+**From the break:** the unit of copying is a piece, not the word between spaces; the space after `l` is optional. Readers with a state (`state_sweep`, `last_orders`, `autokey_orders`) therefore have a wrong word boundary on about 6% of words, and "word ending before" and the seam after `l` are exactly what they stand on. The hypothesis "`o` / `y` / `qo` / nothing at the beginning of a word is one position with a choice determined outside the word" went to S11 and holds there. The direction is thus settled; what remains open is only the consequence for readers with a state (text cut after `l`, section What remains open).
 
-Výsledky: [mezery](../data/results/2026-11-24_spaces_rule/README.md), [spoje a mezery](../data/results/2026-11-24_joint_spaces/README.md); FAKTA I372, I374, I375, I376.
+Results: [spaces](../data/results/2026-11-24_spaces_rule/README.md), [joints and spaces](../data/results/2026-11-24_joint_spaces/README.md); FAKTA I372, I374, I375, I376.
 
-### S3. Kniha je otisk části kola
+### S3. The book is an imprint of part of the wheel
 
-**Úvaha** (jeho, „kniha je otis casti kola“; zeď P2): kolo vytváří slova knihy. Čtecí agentka v inventuře upozornila, že míry „otisku“ nikdo nepustil s jiným kruhem knihy v roli kola.
+**Reflection** (his, "the book is an imprint of part of the wheel"; wall P2): the wheel produces the words of the book. In the inventory the reading agent pointed out that nobody ran the "imprint" measures with another circle of the book in the role of the wheel.
 
-**Co se zkoušelo:** míry I327 (okna přes hranice položek) a I344 (dvojice uvnitř slova, které leží uvnitř položky) beze změny, s kolem nahrazeným kruhovými texty jiných stránek (nařezanými na úseky po 51 / 31 / 36 slovech jako prstence 1 / 3 / 4) a úseky běžného textu stočenými do kruhu. K tomu podíl slov stránky, která kniha jinde nepíše. Bez zasazeného textu; srovnávací skupiny měřené týmž kódem.
+**What was tried:** measures I327 (windows across item boundaries) and I344 (pairs inside a word that lie inside an item) unchanged, with the wheel replaced by circular texts of other pages (cut into stretches of 51 / 31 / 36 words as rings 1 / 3 / 4) and stretches of ordinary text rolled into a circle. In addition the share of words of a page that the book writes nowhere else. Without planted text; comparison groups measured by the same code.
 
-**Na kole:**
+**On the wheel:**
 
-| prstenec | míra | f57v | cizí kruhy: medián (rozsah) | text: medián (rozsah) |
+| ring | measure | f57v | foreign circles: median (range) | text: median (range) |
 |---|---|---|---|---|
-| 1 | I344 podíl | 0,78 | 0,79 (0,67 až 0,87) | 0,79 (0,69 až 0,87) |
-| 1 | okna, z | 3,00 | 0,59 (−0,76 až 2,85) | 0,22 (−1,14 až 2,52) |
-| 1 | hranice uvnitř slova, z | 3,91 | 1,16 (−0,42 až 5,01) | 1,02 (−0,78 až 5,01) |
-| 1 | hranice jako šev, z | −1,96 | 0,19 (nejnižší −1,87) | 0,06 |
-| 4 | hranice jako šev, z | 2,11 | 0,34 (nejvyšší 2,09) | 0,24 |
+| 1 | I344 share | 0.78 | 0.79 (0.67 to 0.87) | 0.79 (0.69 to 0.87) |
+| 1 | windows, z | 3.00 | 0.59 (−0.76 to 2.85) | 0.22 (−1.14 to 2.52) |
+| 1 | boundaries inside a word, z | 3.91 | 1.16 (−0.42 to 5.01) | 1.02 (−0.78 to 5.01) |
+| 1 | boundaries as a seam, z | −1.96 | 0.19 (lowest −1.87) | 0.06 |
+| 4 | boundaries as a seam, z | 2.11 | 0.34 (highest 2.09) | 0.24 |
 
-Okna na r1 jsou nejvýš ze 61 prstenců téže velikosti, ale cizí kruhy f70r2 a f72v3 mají 2,85; hranice uvnitř slova má f72r3 5,01. Zvláštní je f57v jen polaritou hranic (r1 nejméně podobný švu, r4 nejvíc), a tu nesou jednoznakové značky mezi slovy (`o`·`rkedam`, `sh`·`ofol`, `k`·`sher`, `d o l`), které jiné kruhy skoro nemají. Opakovanou řadu jednotlivých znaků nemá žádný jiný kruh knihy. Slova, která kniha jinde nepíše: f57v 27 z 62 typů (0,435), 3. z 227 stránek (medián 0,207); jeho čtení i ZL dají 19 z 51, není to artefakt přepisu; proti 67 kruhovým lokusům jiných stránek je r1 v horní desetině (7 z 67 aspoň tak cizích), ne mimo. Slova kola, která kniha nepíše: r1 `ddal defo dkals dydas ofol pchchy rkedam sher shkeal soefchees soeos vs`, r3 `aros daro deeodal dkedar okeeod vo yf`.
+The windows on r1 are the highest of 61 rings of the same size, but the foreign circles f70r2 and f72v3 have 2.85; boundary inside a word has 5.01 on f72r3. f57v is special only by the polarity of the boundaries (r1 least similar to a seam, r4 most), and that is carried by the one-sign marks between words (`o`·`rkedam`, `sh`·`ofol`, `k`·`sher`, `d o l`), which other circles almost do not have. A repeated row of single signs is not had by any other circle of the book. Words that the book writes nowhere else: f57v 27 of 62 types (0.435), 3rd of 227 pages (median 0.207); his reading and ZL both give 19 of 51, so it is not an artifact of the transcription; against 67 circular loci of other pages r1 is in the top tenth (7 of 67 at least as foreign), not outside. Words of the wheel that the book does not write: r1 `ddal defo dkals dydas ofol pchchy rkedam sher shkeal soefchees soeos vs`, r3 `aros daro deeodal dkedar okeeod vo yf`.
 
-**Verdikt:** míry, kterými se dokládá „kniha je otisk kola“, **směr nedokládají (platí)**: I344 dá každý kruh i úsek textu, I327 na r1 je nejvýš, ale cizí kruhy se blíží (slabé). Tím není řečeno, že směr neplatí; čísla ho nerozhodnou.
+**Verdict:** the measures by which "the book is an imprint of the wheel" is supported **do not support the direction (holds)**: I344 is given by every circle and stretch of text, I327 on r1 is the highest, but foreign circles come close (weak). That does not say the direction does not hold; the numbers do not decide it.
 
-**Meze:** bez zasazeného textu; cizí „prstence“ jsou úseky kruhových lokusů nařezané podle počtu položek, ne znaků (r1 má 157 znaků, cizí úseky 193 až 277), ne celé přirozené kruhy. Text míry I344 má čtyři stránky dvakrát (1 162 z 35 662 slov, 3,3 %; chyba v pomocné funkci, s podíly 0,80 až 0,88 to nepohne, platí stejně pro f57v i srovnání).
+**Limits:** without planted text; foreign "rings" are stretches of circular loci cut by the count of items, not signs (r1 has 157 signs, the foreign stretches 193 to 277), not whole natural circles. The text of measure I344 has four pages twice (1,162 of 35,662 words, 3.3%; an error in a helper function, with shares of 0.80 to 0.88 it moves nothing, holds the same for f57v and for the comparison).
 
-**Z lomu:** slova kola, která kniha nepíše, leží ve všech čtyřech čtvrtinách, žádná geometrická „část“ kola z nich nevychází (poznámka agentky kola). Jeho „otisk části kola“ je tedy třeba hledat jinak než přes celá slova; které čtvrtiny se otiskly, zkoušelo S7 a od rozdaného kola je neodlišilo.
+**From the break:** words of the wheel that the book does not write lie in all four quadrants, no geometric "part" of the wheel comes out of them (note of the wheel agent). His "imprint of part of the wheel" thus has to be looked for otherwise than through whole words; which quadrants got imprinted was tried in S7 and it did not distinguish them from the dealt wheel.
 
-**Co by rozhodlo:** míra, ve které se nakreslené kolo liší od cizích kruhů víc než polaritou hranic a řadou; na celých slovech ani čtvrtinách taková zatím není. Směr kolo → kniha zůstává **otevřený, protože** ho tyhle míry nerozliší.
+**What would decide:** a measure in which the drawn wheel differs from foreign circles by more than the polarity of the boundaries and the row; on whole words and quadrants there is none so far. The direction wheel → book stays **open, because** these measures do not distinguish it.
 
-[Výsledek](../data/results/2026-11-24_foreign_circles/README.md); FAKTA I373.
+[Result](../data/results/2026-11-24_foreign_circles/README.md); FAKTA I373.
 
-### S4. Sloupec f66r jako nastavení kola
+### S4. The f66r column as a wheel setting
 
-**Úvaha:** jeho, sloupec je nastavení kola a zvláštní znaky (`x` …) určují kola. Čtení agentky kola: sloupec nejsou nezávislá nastavení, ale ZMĚNY s neseným stavem; `x` přepne disk, další znaky ho přestaví, ostatní disky drží. Vychází z anomálie, že řádky se stejným znakem sdílejí kusy MÍŇ než náhodou (T158: 0,18 proti 0,26; I72). `x` stojí za 169, 172 a `o`.
+**Reflection:** his, the column is a wheel setting and special signs (`x` …) determine the wheels. The wheel agent's reading: the column is not independent settings but CHANGES with a carried state; `x` switches a disc, further signs readjust it, the other discs hold. It comes from the anomaly that lines with the same sign share pieces LESS than by chance (T158: 0.18 against 0.26; I72). `x` stands for 169, 172 and `o`.
 
-**Co se zkoušelo:** (A) kde na kole řádek bere (profil přes všechny rozklady obálky, 12 buněk prstenec × čtvrtina) a jestli se to mění skokem na řádcích se zvláštním znakem; první kus slova, koncovky, `f`/`p`. (B) rodina neseného stavu o 43 264 členech: přiřazení znak → řádek (po pořadí papírového přepisu a geometricky ze skenu; obě vedená jako osa), rozložení disků `12|3|4`, `1|2|34`, `1|2|3|4`, výběr disku jen `x` nebo `x` + 169 + 172 + 195 („další disk“ nebo pevný disk podle znaku), která kopie znaku řady, co dělá `o` bez textu, odstavec; „po ruce“ = položky na paprsku zobáčku každého točného disku. Kontrola: zasazený text s délkami jeho řádků; nula nejlepší člen rodiny na sloupci přeházeném přes jeho pozice.
+**What was tried:** (A) where on the wheel a line draws from (profile over all decompositions of the envelope, 12 cells ring × quadrant) and whether it changes by a jump on lines with a special sign; the first piece of the word, endings, `f`/`p`. (B) a family of carried state of 43,264 members: assignment sign → line (by the order of the paper transcription and geometrically from the scan; both carried as an axis), layout of the discs `12|3|4`, `1|2|34`, `1|2|3|4`, disc selection only `x` or `x` + 169 + 172 + 195 ("next disc" or a fixed disc by sign), which copy of the row sign, what `o` does without text, paragraph; "at hand" = items on the ray of the beak of every turning disc. Check: planted text with the lengths of his lines; null the best member of the family on the column shuffled over his positions.
 
-**Míra ze zadání neprošla kontrolou.** „Kolik slov řádku jde z položek po ruce“ odměňovala velikost množiny po ruce, ne její shodu s řádkem: text zasazený z přeházeného sloupce dal 204 slov a zasazený člen při podílu 0,5 skončil 906. Přestavěná míra: slova ze stavu vlastního řádku minus průměr ze stavů ostatních 31 řádků téhož člena. Na ní kontrola prošla:
+**The measure from the assignment failed the check.** "How many words of a line go from the items at hand" rewarded the size of the at-hand set, not its match with the line: text planted from a shuffled column gave 204 words and the planted member at a share of 0.5 ended at 906. The rebuilt measure: words from the state of the line's own row minus the average from the states of the other 31 lines of the same member. On it the check passed:
 
-| podíl zasazených slov | zasazený člen | nejlepší z rodiny na přeházených sloupcích (medián / max) |
+| share of planted words | planted member | best of the family on shuffled columns (median / max) |
 |---|---|---|
-| 1,0 | +167,6 | +37,0 / +44,2 |
-| 0,5 | +79,9 | +21,5 / +23,8 |
-| 0,3 | +46,6 | +20,9 / +25,5 |
+| 1.0 | +167.6 | +37.0 / +44.2 |
+| 0.5 | +79.9 | +21.5 / +23.8 |
+| 0.3 | +46.6 | +20.9 / +25.5 |
 
-**Na řádcích:** rukopis nejlépe +19,5; nejlepší z rodiny na 20 přeházených sloupcích medián +18,5, max +26,1, p 0,33. Nesený stav vyhrává nad neneseným (+6,4) i na přeházených sloupcích, je to tedy vlastnost rodiny, ne sloupce. U nejlepšího člena `f66r.58` (169): zobáček disku 34 na `169v` první čtvrtiny, po ruce r1 `soefchees`, `d`, r3 `daiin`, r4 `sheky`, `oteeody`, jde 7 z 10 slov; `f66r.54` až `.56` 0 slov, protože `.54` potřebuje `qokar` (r1) i `oteeody` (r4) ve čtvrté čtvrtině a jeden paprsek je nedá. (A): na řádcích se zvláštním znakem se „kde řádek bere“ nemění skokem, naopak je předchozímu řádku blíž (p 0,011 a 0,001, spočítané po prohlédnutí), ale kolo rozdané `matched` dá totéž (−0,017): vlastnost písmen těch řádků, ne kola. Prstenec prvního kusu obálka u většiny slov neurčí (jen z r3 nejde žádné z 271 slov). Řádky se stejným znakem jsou si míň podobné i v čtvrtině prvního kusu (−0,050) a v koncovkách (−0,170), také na rozdaném kole. Koncovky na znak sloupce nereagují (p 0,32).
+**On lines:** manuscript best +19.5; the best of the family on 20 shuffled columns median +18.5, max +26.1, p 0.33. The carried state wins over the non-carried (+6.4) also on shuffled columns, so it is a property of the family, not of the column. For the best member at `f66r.58` (169): beak of disc 34 on `169v` of the first quadrant, at hand r1 `soefchees`, `d`, r3 `daiin`, r4 `sheky`, `oteeody`, 7 of 10 words go; `f66r.54` to `.56` 0 words, because `.54` needs `qokar` (r1) and `oteeody` (r4) in the fourth quadrant and one ray does not give them. (A): on lines with a special sign "where the line draws from" does not change by a jump, on the contrary it is closer to the previous line (p 0.011 and 0.001, computed after looking), but the wheel dealt `matched` gives the same (−0.017): a property of the letters of those lines, not of the wheel. The ring of the first piece the envelope does not determine for most words (only from r3 none of 271 words goes). Lines with the same sign are less similar also in the quadrant of the first piece (−0.050) and in endings (−0.170), also on the dealt wheel. Endings do not react to the column sign (p 0.32).
 
-**Pokračování z lomu** (hypotézy agentky kola a čtecí agentky z anomálií výš, ne jeho):
+**Continuation from the break** (hypotheses of the wheel agent and the reading agent from the anomalies above, not his):
 
-- **H1, zvláštní znak = „nastavení se nemění, pokračuje se“** (jen text, bez kola; předpověď zapsaná před během): podobnost řádku s řádkem nad ním uvnitř odstavce (sdílené dvojice znaků); nuly přeházený sloupec a přeházené řádky. Kontrola na f66r prošla (zasazené nesení p 0,003 až 0,090, bez nesení 0,48 až 0,98); na f49v sílu nemá (jen 3 takové přechody uvnitř odstavce). Rukopis f66r: +0,055, p 0,16 (geometrické přiřazení −0,005, p 0,44); f49v předpověď nepotvrdilo (−0,044, p 0,73). Na kusech rozkladů f66r ano (p 0,006), ale to je tatáž obálka, kterou dá i rozdané kolo. **Slabé ne.**
-- **H2, obyčejný znak = relativní krok** (zobáček aktivního disku o k míst řady po směru nebo proti) a **výseč místo paprsku** (okno ±1, ±2, ±4 místa řady, celá čtvrtina); rodina rozšířená na 64 896 členů, přestavěná míra.
+- **H1, special sign = "the setting does not change, it continues"** (text only, without the wheel; prediction written before the run): the similarity of a line to the line above it inside a paragraph (shared pairs of signs); nulls the shuffled column and shuffled lines. The check passed on f66r (planted carrying p 0.003 to 0.090, without carrying 0.48 to 0.98); on f49v it has no power (only 3 such transitions inside a paragraph). Manuscript f66r: +0.055, p 0.16 (geometric assignment −0.005, p 0.44); f49v did not confirm the prediction (−0.044, p 0.73). On the pieces of the decompositions of f66r yes (p 0.006), but that is the same envelope that the dealt wheel also gives. **Weak no.**
+- **H2, ordinary sign = relative step** (the beak of the active disc by k places of the row along or against the direction) and **sector instead of ray** (window ±1, ±2, ±4 places of the row, the whole quadrant); family extended to 64,896 members, rebuilt measure.
 
-  | po ruce | kontrola | rukopis: nejlepší / nula medián, p |
+  | at hand | check | manuscript: best / null median, p |
   |---|---|---|
-  | paprsek | prošla | +19,5 / +19,4, 0,52 |
-  | ±1 | prošla pro absolutního člena, relativního nenajde (34.) | +21,8 / +18,2, 0,14 |
-  | ±2 | zčásti (zasazený člen 11. a 55.) | +16,1 / +16,6, 0,57 |
-  | ±4 | neprošla (zasazený 136. a 7 885.) | nesouzeno |
-  | čtvrtina | neprošla (755. a 20 012.) | nesouzeno |
+  | ray | passed | +19.5 / +19.4, 0.52 |
+  | ±1 | passed for the absolute member, does not find the relative one (34th) | +21.8 / +18.2, 0.14 |
+  | ±2 | partly (planted member 11th and 55th) | +16.1 / +16.6, 0.57 |
+  | ±4 | failed (planted 136th and 7,885th) | not judged |
+  | quadrant | failed (755th and 20,012th) | not judged |
 
-  Relativní krok a výseč ±1: **ne**; výseč ±2: **slabé ne**; ±4 a čtvrtina: **nerozhodnuto, protože míra nemá sílu**: množiny po ruce sousedních stavů se kryjí tolik, že „vlastní minus ostatní“ se rozplyne. Nejmenší dosažitelné p je tu 0,048 (20 zamíchání).
-- **`f66r.54` jako zkušební kámen:** rodina ho napsat umí (7 z 8 slov ze stavu u paprsku a ±1, 8 z 8 u ±2 a širších), ale **ne týmž členem, který nese stránku**: nejlepší člen na všech řádcích ho píše 0 (paprsek), 3 (±1, ±2, ±4) a 8 (čtvrtina, kde kontrola neprošla).
-- **H3, první řádek odstavce jako zvláštní třída:** míra zvlášť na řádcích, které odstavec neotvírají (27), a na prvních řádcích (5), každá proti vlastní nule: nic pod 0,05 (nejnižší p 0,095). **Ne.**
-- **Nezávislý test na f49v.** Na f66r se mezi nejlepšími opakovala úzká podrodina (relativní krok proti směru, rozložení `12|3|4`, disk vybírá jen `x`, reset na odstavci). To bylo viděné po prohlédnutí, a proto byla podrodina před testem zmrazená a test registrovaný předem (72 členů, na f49v se nic neladilo, úspěch p ≤ 0,05, kontrola ≥ 8 z 10). **Oprava předpokladu:** na f49v stojí znak u každého řádku (znaky jsou liché lokusy `f49v.1` až `.51`, řádky sudé), ne u každého druhého. Kontrola neprošla (zasazený člen nahoře v 6 z 10, nad nulou v 7 z 10). **Nerozhodnuto, protože f49v na tuto podrodinu sílu nemá** (26 řádků); číslo rukopisu (p 0,71) se nesoudí.
+  Relative step and sector ±1: **no**; sector ±2: **weak no**; ±4 and quadrant: **undecided, because the measure has no power**: the at-hand sets of neighboring states overlap so much that "own minus others" dissolves. The smallest attainable p here is 0.048 (20 shuffles).
+- **`f66r.54` as a touchstone:** the family can write it (7 of 8 words from the state at the ray and ±1, 8 of 8 at ±2 and wider), but **not by the same member that carries the page**: the best member on all lines writes it 0 (ray), 3 (±1, ±2, ±4) and 8 (quadrant, where the check failed).
+- **H3, the first line of a paragraph as a special class:** the measure separately on lines that do not open a paragraph (27), and on first lines (5), each against its own null: nothing under 0.05 (lowest p 0.095). **No.**
+- **Independent test on f49v.** On f66r a narrow subfamily repeated among the best (relative step against the direction, layout `12|3|4`, the disc selected only by `x`, reset at a paragraph). That was seen after looking, and therefore the subfamily was frozen before the test and the test registered in advance (72 members, nothing tuned on f49v, success p ≤ 0.05, check ≥ 8 of 10). **Correction of an assumption:** on f49v a sign stands at every line (the signs are the odd loci `f49v.1` to `.51`, the lines even), not at every second one. The check failed (planted member at the top in 6 of 10, above null in 7 of 10). **Undecided, because f49v has no power for this subfamily** (26 lines); the manuscript number (p 0.71) is not judged.
 
-**`f` a `p`** (z části A): položky s `f` jsou na kole jen nad čtvrtinami 1 a 2 (r1 `soefchees`, `defo`, `f`, `ofol`; r3 `ofchey`, `yf`; r4 `f`), položky s `p` jen nad čtvrtinou 3 (r1 `pchchy`, `opaiin`): 9 z 9. Viděné okem po prohlédnutí, nula dodaná potom (4 000 losů, místo položky = střed oblouku jejích změřených glyfů):
+**`f` and `p`** (from part A): items with `f` are on the wheel only above quadrants 1 and 2 (r1 `soefchees`, `defo`, `f`, `ofol`; r3 `ofchey`, `yf`; r4 `f`), items with `p` only above quadrant 3 (r1 `pchchy`, `opaiin`): 9 of 9. Seen by eye after looking, the null supplied afterwards (4,000 draws, place of an item = the center of the arc of its measured glyphs):
 
-| nula | 9 z 9 v podílu losů |
+| null | 9 of 9 in the share of draws |
 |---|---|
-| `matched` napříč prstenci | 0,0075 |
-| položky přeházené po obvodu, každý prstenec zvlášť | 0,0030 |
-| každý prstenec otočený o náhodný úhel (sousedé zůstanou sousedy) | 0,034 |
+| `matched` across rings | 0.0075 |
+| items shuffled around the circumference, each ring separately | 0.0030 |
+| each ring turned by a random angle (neighbors remain neighbors) | 0.034 |
 
-Je to vázané na půlky řady: s půlkami otočenými o čtvrtinu sedí jen 2 z 9. **Platí slabě** (p 0,003 až 0,034 podle nuly; nejpřísnější je otočení, protože položky s `f` stojí pohromadě). **Střed kola obráceně není:** to tvrzení prvního zápisu stálo na jednom úhlu nápisu. Podle změřených glyfů leží v cizí půlce jen `ocfhor` (paprsek na 196 až 212°, čtvrtina 3), `oparairdly` (oblouk 123 až 155°) leží ve své. Mapa „střed je druhá strana disku“ (zrcadlo) i „střed se čte proti řadě“ by obrátila oba nápisy a nesedí: ostatní nápisy středu jsou s položkami prstenců příbuznější v nakreslené poloze (13 sdílení proti 8 po zrcadlení, ani to nad nulou, p 0,16), obloukové nápisy mají glyfy po směru hodin jako prstence; **otevřené, spíš ne**. Úhly nápisů středu se mezi dvěma zdroji v datech kola liší o 15 až 19° (úkol T165). V textu f66r jsou slova s `f`/`p` skoro jen na prvních řádcích odstavců (`f` 8 a `p` 9 ze 48 slov, jinde 2 a 5 ze 241). Na 750 odstavcích ZL je první vysoký znak prvního řádku `p` 353×, `t` 207×, `k` 148×, `f` 39×; volba mezi `p` a `f` jde s rukou (`f`: ruka 1 21 ze 104, ruka 2 1 z 94, ruka 3 14 ze 173; 0,053 bitu, p < 0,001) a jazykem (A 21 ze 106, B 17 z 282), ne se znakem sloupce (8 odstavců, vzorek malý). Celé **slabé**, proto ve FAKTA jako ⚠. Kandidát čtecí agentky: `f`/`p` není nastavení řádku, ale vlastnost písaře nebo části knihy.
+It is tied to the halves of the row: with the halves turned by a quadrant only 2 of 9 fit. **Holds weakly** (p 0.003 to 0.034 depending on the null; the strictest is the turn, because the items with `f` stand together). **The center of the wheel is not inverted:** that claim of the first write-up stood on one angle of an inscription. According to the measured glyphs only `ocfhor` lies in the foreign half (ray at 196 to 212°, quadrant 3), `oparairdly` (arc 123 to 155°) lies in its own. The map "the center is the other side of the disc" (mirror) as well as "the center is read against the row" would invert both inscriptions and does not fit: the other inscriptions of the center are more related to the items of the rings in the drawn position (13 shared against 8 after mirroring, not even that above null, p 0.16), the arc inscriptions have glyphs clockwise like the rings; **open, rather no**. The angles of the center inscriptions differ between two sources in the wheel data by 15 to 19° (task T165). In the text of f66r the words with `f`/`p` are almost only on the first lines of paragraphs (`f` 8 and `p` 9 of 48 words, elsewhere 2 and 5 of 241). In the 750 paragraphs of ZL the first gallows of the first line is `p` 353×, `t` 207×, `k` 148×, `f` 39×; the choice between `p` and `f` goes with the hand (`f`: hand 1 21 of 104, hand 2 1 of 94, hand 3 14 of 173; 0.053 bit, p < 0.001) and the language (A 21 of 106, B 17 of 282), not with the column sign (8 paragraphs, small sample). The whole **weak**, therefore in FAKTA as ⚠. Candidate of the reading agent: `f`/`p` is not a line setting, but a property of the scribe or of a part of the book.
 
-**Verdikt S4:** sloupec jako zápis změn s neseným stavem **ne s kontrolou** (paprsek, ±1); výseč ±2 **slabé ne**; ±4 a čtvrtina **nerozhodnuto, protože míra nemá sílu**; zvláštní znak jako „pokračuj“ **slabé ne**; relativní krok **ne**; první řádek odstavce jako třída **ne**; úzká podrodina na f49v **nerozhodnuto, protože stránka nemá sílu**. Čtení „znak = celé nastavení řádku“ padlo dřív (S6).
+**Verdict S4:** the column as a record of changes with carried state **no with a check** (ray, ±1); sector ±2 **weak no**; ±4 and quadrant **undecided, because the measure has no power**; special sign as "continue" **weak no**; relative step **no**; first line of a paragraph as a class **no**; narrow subfamily on f49v **undecided, because the page has no power**. The reading "sign = the whole setting of a line" failed earlier (S6).
 
-**Meze:** řada stojí ve všech rozloženích; zobáček disku 34 je `v` prstence 3, ne r4 (otázka na něj, oddíl Otevřené); výseč bere položky na středech míst řady v okně, ne celé oblouky; relativní krok začíná z místa 0, ne ze zobáčku v nakreslené poloze; H1 na f49v bez síly; část A bez zasazeného textu.
+**Limits:** the row stands in all layouts; the beak of disc 34 is the `v` of ring 3, not r4 (a question for him, section What remains open); the sector takes items at the centers of places of the row in the window, not whole arcs; the relative step starts from place 0, not from the beak in the drawn position; H1 on f49v without power; part A without planted text.
 
-**Co by rozhodlo** obě nerozhodnutá místa: míra, která srovnává jen rozdíly mezi sousedními řádky (kusy, které má po ruce stav řádku a nemá stav řádku předchozího, a slova řádku, která jdou jen z nich), a tím ruší velikost i překryv množin; nepostavená a nevyzkoušená. Pro f49v stránka s větší silou.
+**What would decide** both undecided places: a measure that compares only differences between neighboring lines (pieces that the state of the line has at hand and the state of the previous line does not, and words of the line that go only from them), and thus cancels both the size and the overlap of the sets; not built and not tried. For f49v a page with more power.
 
-[Výsledek](../data/results/2026-11-24_column_state/README.md); FAKTA I391, I392.
+[Result](../data/results/2026-11-24_column_state/README.md); FAKTA I391, I392.
 
-### S5. Prstenec 4 je posloupnost psaná vstupní abecedou
+### S5. Ring 4 is a sequence written in the input alphabet
 
-**Úvaha** (agentky kola; on: „velmi zajimava uvaha. over urcite.“): r2 je abeceda jako stupnice, r4 je tou abecedou zapsaná posloupnost (klíč, pořadí nastavení), stejně jako sloupec f66r. Odpovídalo by to na jeho „ale proc je na 2 i 4?“. Okem to stejná posloupnost není (r4 má `l` 5×, sloupec 1×; sloupec je plný `o` a `f`), silné znění „tentýž klíč“ tedy nevypadalo; počítalo se slabé znění.
+**Reflection** (the wheel agent's; he: "very interesting thought. definitely verify."): r2 is the alphabet as a scale, r4 is a sequence written in that alphabet (the key, the order of settings), just like the f66r column. It would answer his "but why is it on both 2 and 4?". By eye it is not the same sequence (r4 has `l` 5×, the column 1×; the column is full of `o` and `f`), so the strong wording "the same key" did not look likely; the weak wording was counted.
 
-**Co se zkoušelo:** nejdelší společná podposloupnost, nejdelší společný úsek, shodné polohy, vždy nejlepší přes každý začátek a oba směry kruhu; nula r4 se zamíchanými položkami, 2 000×. Klíč v pořadí: i-tá položka r4 ↔ některé slovo i-tého řádku f66r. Bez zasazeného textu.
+**What was tried:** longest common subsequence, longest common stretch, matching positions, always the best over every start and both directions of the circle; null r4 with shuffled items, 2,000×. Key in order: the i-th item of r4 ↔ some word of the i-th line of f66r. Without planted text.
 
-**Na položkách:** proti sloupci f66r podposloupnost 13 proti 12,3 (p 0,38), úsek 3 proti 2,19 (p 0,19), shodných poloh 4 proti 5,2. Proti sloupci f49v podposloupnost 10 (p 0,66). Jako multimnožiny sdílí r4 se sloupcem f66r 17 položek ze 34. Úsek r4 `d 170 e f s y` sdílí 5 ze 6 se znaky sloupce `y o d s f e` (`f66r.32` až `.37`); zamíchaný prstenec to dá v 15 % losů, a viděné to bylo až po prohlédnutí. Klíč v pořadí 24 z 32 řádků proti 22,9 (p 0,15), nasycené jednoznakovými značkami (`o`, `l`, `d`, `y` najdou slovo skoro v každém řádku). Navíc sloupec f66r proti sloupci f49v: podposloupnost 13 proti 11,2 (p 0,026), jedno z devíti čísel tabulky, slabé.
+**On items:** against the f66r column subsequence 13 against 12.3 (p 0.38), stretch 3 against 2.19 (p 0.19), matching positions 4 against 5.2. Against the f49v column subsequence 10 (p 0.66). As multisets r4 shares with the f66r column 17 items of 34. The r4 stretch `d 170 e f s y` shares 5 of 6 with the column signs `y o d s f e` (`f66r.32` to `.37`); a shuffled ring gives this in 15% of draws, and it was seen only after looking. Key in order 24 of 32 lines against 22.9 (p 0.15), saturated by one-sign marks (`o`, `l`, `d`, `y` find a word in almost every line). In addition the f66r column against the f49v column: subsequence 13 against 11.2 (p 0.026), one of nine numbers of the table, weak.
 
-**Verdikt: ne**, bez zasazeného textu: r4 není táž posloupnost jako sloupec f66r ani f49v a klíč v pořadí nic neříká. Jeho otázka „proč je vstupní abeceda na 2 i 4“ zůstává **otevřená**.
+**Verdict: no**, without planted text: r4 is not the same sequence as the f66r or f49v column and the key in order says nothing. His question "why is the input alphabet on both 2 and 4" remains **open**.
 
-**Meze:** položka je jeden symbol, jak je zapsaný (`aiin`, `teodar`, `sh`); rozklad na znaky se nezkoušel; f49v se bral jako kruh, i když kruh není.
+**Limits:** an item is one symbol as it is written (`aiin`, `teodar`, `sh`); decomposition into signs was not tried; f49v was taken as a circle, even though it is not a circle.
 
-**Co by rozhodlo** otázku „proč na 2 i 4“: jiné čtení r4 (položky rozložené na znaky, 170 a 172 jako jeden znak), nebo role r4 v postupu, kterou by ukázal až postup, který čte.
+**What would decide** the question "why on both 2 and 4": a different reading of r4 (items decomposed into signs, 170 and 172 as one sign), or the role of r4 in a procedure, which would be shown only by a procedure that reads.
 
-[Výsledek](../data/results/2026-11-24_ring4_column/README.md); FAKTA I393.
+[Result](../data/results/2026-11-24_ring4_column/README.md); FAKTA I393.
 
-### S6. Řada je stupnice, do textu nevstupuje
+### S6. The row is a scale, it does not enter the text
 
-**Úvaha** (naivního čtení B; kryje se s jeho „vstupni abeceda, co je vymazana z textu knihy a nikdy se nebere“): znaky řady jsou jména poloh, text je nepíše; sloupec f66r je záznam nastavení po řádcích.
+**Reflection** (naive reading B; coincides with his "an input alphabet that is erased from the book's text and never taken"): the signs of the row are names of positions, the text does not write them; the f66r column is a record of settings by lines.
 
-**Co se zkoušelo:** nic nového; přímý test toho, co naivní B navrhlo (řádky se stejným znakem sloupce sdílejí víc slovníku), už existoval.
+**What was tried:** nothing new; a direct test of what naive B proposed (lines with the same sign of the column share more vocabulary) already existed.
 
-**Na řádcích:** vyšel opačně: řádky se stejným znakem sdílejí přední kusy míň (T158: 0,18 proti 0,26) a nesdílejí první slovo ani koncovku (I72). Totéž znovu v S4 a S16 (řádky se stejným znakem sdílejí půlku `f`/`p` míň, 0,48 proti 0,61) a ve středu řádku (S11b: stejný znak sloupce nedá víc shodných modů, spíš méně).
+**On lines:** it came out the opposite: lines with the same sign share front pieces less (T158: 0.18 against 0.26) and share neither the first word nor the ending (I72). The same again in S4 and S16 (lines with the same sign share the half `f`/`p` less, 0.48 against 0.61) and in the middle of the line (S11b: the same column sign does not give more matching modes, rather fewer).
 
-**Verdikt:** „znak = celé nastavení řádku“ **ne** (dřívější měření, zopakované dnes v S4 a S16); nesený stav (S4) tím nepadal, ten padl zvlášť. „Řada do textu nevstupuje“ jako celek **otevřené, protože** jediná dnešní kladná vazba mezi pořadím řady a textem (S8) drží jen v jazyce A, kde hypotéza vznikla; opakování na půlkách A ji potvrdilo, ale naslepo není a v B je slabá. Rozhodl by text jazyka A, který při vzniku hypotézy nikdo neviděl, nebo registrace laděná na jedné půlce B a souzená na druhé.
+**Verdict:** "sign = the whole setting of a line" **no** (an earlier measurement, repeated today in S4 and S16); carried state (S4) did not fall with it, that fell separately. "The row does not enter the text" as a whole **open, because** the only positive link today between the order of the row and the text (S8) holds only in language A, where the hypothesis arose; the repetition on the halves of A confirmed it, but it is not blind and in B it is weak. What would decide is text of language A that nobody saw when the hypothesis arose, or a registration tuned on one half of B and judged on the other.
 
-### S7. Kolo se netočí; otáčí se kniha
+### S7. The wheel does not turn; the book turns
 
-**Úvaha** (naivního čtení B, zeď P7; jeho 18. 11. „musí jít použít bez rotací, tak jak je na stránce“): r2 je čtyřikrát doslova, obsah se čtyřikrát nepíše, stupnice ano; „otáčení“ může být otáčení knihy o čtvrt. Čtecí agentka postavila čtyři recepty od nejmíň nových předpokladů:
+**Reflection** (naive reading B, wall P7; his of 18 Nov "it must be usable without rotations, as it is on the page"): r2 is four times literally, the content is not written four times, a scale is; "turning" may be turning the book by a quarter. The reading agent built four recipes from the fewest new assumptions:
 
-- **R1** čtvrtina platí pro úsek textu, prst ji nese dál podle sloupce (znak sloupce = posuň prst po směru na nejbližší takový znak řady);
-- **R2** konec slova přepíná čtvrtinu přes r4 (prst sjede na nejbližší značku r4 shodnou s posledním znakem slova); odpovídalo by to na „proc je na 2 i 4“ (r2 stupnice, r4 rejstřík přechodů);
-- **R3** `f`/`p` ve slově hlásí čtenáři půlku kola;
-- **R4** kniha se točí o čtvrt, slovo je jeden oběh.
+- **R1** the quadrant holds for a stretch of text, the finger carries it on according to the column (column sign = move the finger along the direction to the nearest such sign of the row);
+- **R2** the end of a word switches the quadrant via r4 (the finger slides to the nearest mark of r4 matching the last sign of the word); it would answer "why on both 2 and 4" (r2 a scale, r4 a register of transitions);
+- **R3** `f`/`p` in a word announces the half of the wheel to the reader;
+- **R4** the book turns by a quarter, a word is one revolution.
 
-**Co se zkoušelo:** hrubé měřidlo, kolik znaků slova pokryjí kusy o dvou a více znacích z položek dané čtvrtiny; text osm jeho stránek (2 698 slov); nuly přeházením. Bez zasazeného textu, takže „nevyšlo“ znamená „tímhle měřidlem není vidět“.
+**What was tried:** a coarse gauge of how many signs of a word are covered by pieces of two or more signs from the items of a given quadrant; text of eight of his pages (2,698 words); nulls by shuffling. Without planted text, so "did not come out" means "not visible with this gauge".
 
-**Na slovech a kole:**
+**On words and the wheel:**
 
-- R1: řádek žije v jedné čtvrtině jen slabě (0,880 proti 0,851 při slovech přeházených mezi řádky, 11 z 300 přeházení stejně vysoko); chůze prstu podle sloupce f66r nic (662 proti 660,6). `f66r.54` leží okem celý ve čtvrté čtvrtině (`qok|ar` nad `d`, `ot|eeody` pod `p`, `otee|ody` pod 169) a má ji nejlepší (44 proti 31, 22, 36), ale chůze ho klade do třetí.
-- R2: ne; skutečné čtvrtiny nenesou šev líp než náhodně rozdané (0,068 proti 0,088 bitu; 165 z 200 výš). Na `f66r.54` se láme po prvním slově.
-- R3: ne, vyšlo obráceně (−0,40 znaku); `f66r.50` má v jednom řádku `pdaiin`, `opchedy` i `chefchy`.
-- R4: k ničemu, je to záměna s periodou 4 pod jiným jménem (0,694 proti 0,697).
-- Řez `qok|eody` padá mezi `p` a 169, pod žádný znak řady: ani statické kolo se neobejde bez niti nebo počítání (směr S1).
+- R1: a line lives in one quadrant only weakly (0.880 against 0.851 with words shuffled between lines, 11 of 300 shuffles equally high); walking the finger by the f66r column nothing (662 against 660.6). `f66r.54` lies by eye wholly in the fourth quadrant (`qok|ar` above `d`, `ot|eeody` under `p`, `otee|ody` under 169) and has it best (44 against 31, 22, 36), but the walk puts it in the third.
+- R2: no; real quadrants do not carry the seam better than randomly dealt ones (0.068 against 0.088 bit; 165 of 200 higher). On `f66r.54` it breaks after the first word.
+- R3: no, it came out the opposite (−0.40 sign); `f66r.50` has `pdaiin`, `opchedy` and `chefchy` in one line.
+- R4: useless, it is a swap with period 4 under another name (0.694 against 0.697).
+- The cut `qok|eody` falls between `p` and 169, under no sign of the row: even a static wheel cannot do without a thread or counting (direction S1).
 
-**Nález z kresby** (okem, po prohlédnutí, v analýze kola nebyl): položky s `f` leží jen v půlce, kde má řada na místě 9 `f`, položky s `p` jen v půlce s `p`, 9 z 9 (potvrzeno z dat v S4, proti nulám platí slabě). Čtecí agentka četla střed napůl (`oparairdly` sedí, `ocfhor` ne); změřené glyfy jí dávají za pravdu (S4).
+**A finding from the drawing** (by eye, after looking, it was not in the wheel analysis): items with `f` lie only in the half where the row has `f` at place 9, items with `p` only in the half with `p`, 9 of 9 (confirmed from the data in S4, against nulls holds weakly). The reading agent read the center half-way (`oparairdly` fits, `ocfhor` does not); the measured glyphs prove her right (S4).
 
-**Která část kola se otiskla** (pro S3): slova s jedinou nejlepší čtvrtinou 20 / 8 / 31 / 41 % (čtvrtiny 1 až 4), od náhodně rozdaných položek neodlišeno; f49v 0,82 ve třetí čtvrtině, stránky B nejvíc čtvrtou (49 slov, bez kontroly; stopa pro S12).
+**Which part of the wheel got imprinted** (for S3): words with a single best quadrant 20 / 8 / 31 / 41% (quadrants 1 to 4), not distinguished from randomly dealt items; f49v 0.82 in the third quadrant, pages of B most the fourth (49 words, without a check; a trace for S12).
 
-**Verdikt: slabé ne** pro všechny čtyři recepty, protože měřidlo je hrubé a bez zasazeného textu; nejsilnější je „úsek drží čtvrtinu“ (slabé), co čtvrtinu mění, se nenašlo.
+**Verdict: weak no** for all four recipes, because the gauge is coarse and without planted text; the strongest is "a stretch holds a quadrant" (weak), what changes the quadrant was not found.
 
-**Meze:** bez zasazeného textu; měřidlo pokrytí, ne čtení; výpočty bez složky výsledku v repu (jen tento zápis).
+**Limits:** without planted text; a gauge of coverage, not reading; the calculations have no result folder in the repo (only this write-up).
 
-**Co by rozhodlo:** totéž měřidlo se zasazeným textem psaným podle R1 (aby „slabé ne“ mělo sílu), a co mění čtvrtinu úseku, když ne chůze podle sloupce; sloupec jako zápis změn to nebyl (S4), střed řádku se mění driftem a na hranici odstavce (S11b).
+**What would decide:** the same gauge with planted text written according to R1 (so that "weak no" has power), and what changes the quadrant of a stretch, if not walking by the column; the column as a record of changes it was not (S4), the middle of a line changes by drift and at a paragraph boundary (S11b).
 
-### S8. `e` je zástup za znaky řady, které text nepíše
+### S8. `e` is a stand-in for signs of the row that the text does not write
 
-**Úvaha** (kacířky, K3): `e` je zástupný tah za nepsatelný znak řady, který sousedí se znakem právě psaným. `k` čtvrté čtvrtiny má vlevo `x` a `v`, tedy `kee` = `k`, `x`, `v` a `ke` = `k`, `x`; `y` má vlevo 171 a 170: `eey`, `ey`. Vyslovená až po prohlédnutí jazyka A.
+**Reflection** (heretic, K3): `e` is a placeholder stroke for an unwritable sign of the row that neighbors the sign being written. `k` of the fourth quadrant has `x` and `v` on the left, so `kee` = `k`, `x`, `v` and `ke` = `k`, `x`; `y` has 171 and 170 on the left: `eey`, `ey`. Stated only after looking at language A.
 
-**Co se zkoušelo:** mez běhu `e` před a za psaným znakem řady = počet jeho nepsaných sousedů v řadě; V = podíl běhů delších než mez; nula 5 000 přeskládání 17 míst řady se stejným počtem psaných a nepsaných míst. Registrace předem; zasazený text = běhy skutečného textu oříznuté na mez tajné náhodné řady (p ≤ 0,01 v 9 z 10); negativy neoříznutý text a běhy přesunuté na náhodné mezery téhož slova (0 z 10).
+**What was tried:** the limit of the run of `e` before and after the written sign of the row = the count of its unwritten neighbors in the row; V = the share of runs longer than the limit; null 5,000 rearrangements of the 17 places of the row with the same count of written and unwritten places. Registration in advance; planted text = runs of the real text clipped to the limit of a secret random row (p ≤ 0.01 in 9 of 10); negatives unclipped text and runs moved to random gaps of the same word (0 of 10).
 
-**Opravované registrace:** první registrace neprošla na negativu, který míchal jen délky a nechal, kde běhy stojí (2 z 10); kontrola prošla až ve druhé, a čísla rukopisu z prvního běhu už byla vidět. Čtecí agentka měla výhradu, že se registrace opravovaly dvakrát až třikrát.
+**Corrected registrations:** the first registration failed on the negative, which mixed only lengths and left where the runs stand (2 of 10); the check passed only in the second, and the manuscript numbers from the first run had already been seen. The reading agent had a reservation that the registrations were corrected two to three times.
 
-**Na slovech:**
+**On words:**
 
-| | jeho stránky | jazyk A | jazyk B |
+| | his pages | language A | language B |
 |---|---|---|---|
-| V (místo 16 = `e`) | 0,288 | 0,104 | 0,346 |
-| nula | 0,604 | 0,623 | 0,626 |
-| p | 0,044 | 0,0016 (8. z 5 000) | 0,099 |
-| p opravené na čtyři orientace | 0,107 | 0,004 | 0,248 |
-| p, místo 16 = `c` (nepsané) | 0,068 | 0,0004 | 0,140 |
+| V (place 16 = `e`) | 0.288 | 0.104 | 0.346 |
+| null | 0.604 | 0.623 | 0.626 |
+| p | 0.044 | 0.0016 (8th of 5,000) | 0.099 |
+| p corrected for four orientations | 0.107 | 0.004 | 0.248 |
+| p, place 16 = `c` (unwritten) | 0.068 | 0.0004 | 0.140 |
 
-Ruce 1 / 2 / 3: p 0,002 / 0,19 / 0,047. `f66r.54` až `.56` v kánonu sedí celé: `qok|ee|ody`: za `k` 2 (`x`, `v`) + před `o` 1 (`172`) = 3, běh 2; `qokeey`: mez 4, běh 2. V B leží zlom skoro celý na `ch`/`sh` + jedno `e` + `d` (2 256 z 3 523 zlomů, `-edy`). `tee` nesedí (za `t` 134 / 64 / 11 běhů o 1 / 2 / 3 `e`, mez 1). „Za `p`/`f` není `e` 0 ze 406“ je jen kánon: se `ch` = `ee` tam běh stojí skoro vždy.
+Hands 1 / 2 / 3: p 0.002 / 0.19 / 0.047. `f66r.54` to `.56` fit entirely in the canon: `qok|ee|ody`: after `k` 2 (`x`, `v`) + before `o` 1 (`172`) = 3, run 2; `qokeey`: limit 4, run 2. In B the break lies almost wholly on `ch`/`sh` + one `e` + `d` (2,256 of 3,523 breaks, `-edy`). `tee` does not fit (after `t` 134 / 64 / 11 runs of 1 / 2 / 3 `e`, limit 1). "After `p`/`f` there is no `e`, 0 of 406" is only the canon: with `ch` = `ee` a run stands there almost always.
 
-**Verdikt: platí v jazyce A, slabé v B a na jeho stránkách.** Je to první kladná vazba mezi pořadím řady a textem. Přímá předpověď „žádný delší běh, než řada dovolí“ neplatí nikde (delší běh má 10 % běhů v A a 35 % v B).
+**Verdict: holds in language A, weak in B and on his pages.** It is the first positive link between the order of the row and the text. The direct prediction "no longer run than the row allows" holds nowhere (10% of runs in A and 35% in B are longer).
 
-**Meze:** hypotéza vznikla na jazyce A, B je nezávislejší zkouška a tam neprošla; síla na polovičním efektu malá, „slabé“ v B není „ne“; osy (orientace, spojení stran, místo 16) rozhodla agentka; ZL kromě jeho čtyř stránek.
+**Limits:** the hypothesis arose on language A, B is the more independent test and there it did not pass; power at half the effect is small, "weak" in B is not "no"; the axes (orientation, joining of sides, place 16) were decided by the agent; ZL except his four pages.
 
-**Z lomu a doplněk:** hypotéza „`ch` je zápis znaku místa 16 a jeho nepsaný pravý soused 172 dovolí právě jedno `e` za `ch`“ (`ch_d` 1 508 běhů o jednom `e` proti 123 o dvou, `sh_d` 748 proti 128) se změřila týmž kódem a nulou (1 000 přeskládání, kontrola prošla). **Rozšíření na `ch` nevyšlo: slabé.** Za `ch` jedno `e` sedí (V 0,034 až 0,058), ale přeskládané řady skoro stejně (p 0,13 až 0,17, opravené 0,27 až 0,39), a drží to v opačné orientaci (pravý soused) než ostatní znaky (levý); jedna řada nemůže mít obojí. Chochol `sh` jako 172: ne (za `sh` by byla mez 0, v B stojí `sh` + jedno `e` + `d` 748×, V 0,53). Zopakování pro ostatní znaky v tomtéž zápisu drží (A opravené p 0,005, B 0,055). Lavice jako „16 + X“ se součtem mezí: nerozhodnuto, protože meze jsou tak široké, že je splní každá řada; lavice jako holé X v A slabé (opravené p 0,036). Výsledek je v [doplňku 1 výsledku lavic](../data/results/2026-11-24_bench_choice/README.md).
+**From the break and an addendum:** the hypothesis "`ch` is the spelling of the sign of place 16 and its unwritten right neighbor 172 allows exactly one `e` after `ch`" (`ch_d` 1,508 runs of one `e` against 123 of two, `sh_d` 748 against 128) was measured by the same code and null (1,000 rearrangements, check passed). **The extension to `ch` did not come out: weak.** After `ch` one `e` fits (V 0.034 to 0.058), but rearranged rows almost equally (p 0.13 to 0.17, corrected 0.27 to 0.39), and it holds in the opposite orientation (right neighbor) than the other signs (left); one row cannot have both. The crest `sh` as 172: no (after `sh` the limit would be 0, in B `sh` + one `e` + `d` stands 748×, V 0.53). The repetition for the other signs in the same write-up holds (A corrected p 0.005, B 0.055). The bench as "16 + X" with the sum of limits: undecided, because the limits are so wide that every row satisfies them; the bench as a bare X in A weak (corrected p 0.036). The result is in [addendum 1 to the bench result](../data/results/2026-11-24_bench_choice/README.md).
 
-**Opakování** tou registrací beze změny:
+**Repetition** with the same registration unchanged:
 
-| sada | pořadí z 5 000 | p | opravené p |
+| set | rank of 5,000 | p | corrected p |
 |---|---|---|---|
-| liché stránky A | 9. | 0,0018 | 0,006 |
-| sudé stránky A | 4. | 0,0008 | 0,002 |
-| ruka 1 | | 0,0018 | |
-| ruka 3, stránky A (2 stránky, 167 běhů) | 3. | 0,0006 | |
-| ruka 3, stránky B | | 0,053 | |
-| ruka 2 | | 0,19 | |
+| odd pages A | 9th | 0.0018 | 0.006 |
+| even pages A | 4th | 0.0008 | 0.002 |
+| hand 1 | | 0.0018 | |
+| hand 3, pages A (2 pages, 167 runs) | 3rd | 0.0006 | |
+| hand 3, pages B | | 0.053 | |
+| hand 2 | | 0.19 | |
 
-Vazba nestojí na několika stránkách, drží na obou půlkách A. **Naslepo to ale není**: kacířka hypotézu vymyslela na celém A. Neviděná data jsou B, a tam zůstává slabé. V je na půlkách 0,10 až 0,11, předpověď V = 0 neplatí ani tady. Varianta „za `ch` jedno `e`“ jako nová registrace, laděná na lichých stránkách A a souzená na sudých: v A p 0,0010; v B sníží V z 0,35 na 0,18 a p z 0,10 na 0,019, pod 0,01 nejde (zbývá `sh_d` + `e` 748 a `t_d` + `ee` 258): slabé, oprava jednoho zlomu, ne jazyk B. S výhradou výš to v rozporu není: orientace je tu pevně smíšená (za `ch` pravý soused, jinde levý), vybraná předem; jednotná orientace vyjde hůř než I380. Po rukách, s lavicí čtenou podle ruky (S15): drží ruka 1, ruce 2 a 3 ne; uvnitř ruky 3 drží stránky A a stránky B ne. Vazba tedy jde s jazykem jako chování lavice, ale čtení lavice ji nevysvětluje (v ruce 1 ji nevytvoří, v rukách 2 a 3 nedoplní). Na `f101r` (ruka 1) je přes mez 9 ze 105 běhů, na `f76r` (ruka 2) 106 z 247, skoro všechny `ch`/`sh` + `e` + `d` (`shedy`, `chedy`).
+The link does not stand on a few pages, it holds on both halves of A. **It is not blind, though**: the heretic invented the hypothesis on the whole of A. The unseen data is B, and there it stays weak. V is 0.10 to 0.11 on the halves, the prediction V = 0 does not hold even here. The variant "one `e` after `ch`" as a new registration, tuned on odd pages of A and judged on even: in A p 0.0010; in B it lowers V from 0.35 to 0.18 and p from 0.10 to 0.019, under 0.01 it does not go (`sh_d` + `e` 748 and `t_d` + `ee` 258 remain): weak, a fix of one break, not language B. With the reservation above it is not in contradiction: the orientation here is firmly mixed (after `ch` the right neighbor, elsewhere the left), chosen in advance; a uniform orientation comes out worse than I380. By hands, with the bench read by hand (S15): hand 1 holds, hands 2 and 3 do not; within hand 3 pages A hold and pages B do not. The link thus goes with language as the behavior of the bench, but the reading of the bench does not explain it (in hand 1 it does not produce it, in hands 2 and 3 it does not supply it). On `f101r` (hand 1) 9 of 105 runs are over the limit, on `f76r` (hand 2) 106 of 247, almost all `ch`/`sh` + `e` + `d` (`shedy`, `chedy`).
 
-**Verdikt opakování:** I380 drží na obou půlkách A i po rukách v jazyce A; mimo A slabé. Jsou běhy `e` podle řady a lavice bez `e` vlevo dvě vlastnosti jazyka A, nebo jeden mechanismus (jiný způsob psaní `e` v A): **otevřené, protože** jedna druhou nevysvětluje a stránek A mimo ruku 1 jsou jen dvě. Dál: `sh` se svým místem jako nová registrace, laděná na jedné půlce B a souzená na druhé (nepostaveno). Zapsáno k I380.
+**Verdict of the repetition:** I380 holds on both halves of A and by hands in language A; outside A weak. Whether the runs of `e` by the row and the bench without `e` on the left are two properties of language A, or one mechanism (a different way of writing `e` in A): **open, because** one does not explain the other and there are only two pages of A outside hand 1. Further: `sh` with its own place as a new registration, tuned on one half of B and judged on the other (not built). Written to I380.
 
-[Opakování](../data/results/2026-11-24_e_placeholder_repeat/README.md).
+[Repetition](../data/results/2026-11-24_e_placeholder_repeat/README.md).
 
-[Výsledek](../data/results/2026-11-24_e_placeholder/README.md); FAKTA I380.
+[Result](../data/results/2026-11-24_e_placeholder/README.md); FAKTA I380.
 
-### S9. Řada jako pořadí psaní
+### S9. The row as the order of writing
 
-**Úvaha** (kacířky, K2, bourá P6): znaky slova se píšou vzestupně podle řady čtené od `e`; kde se pořadí vrátí, přešlo se do další kopie řady, a to je řez. `f66r.54`: `o k` stoupá, `k → e` je návrat, `e o d y` stoupá: dva průchody, návrat přesně na spoji `qok|eeody` (I290). Kacířka sama měla p kolem 0,05 až 0,08 po korekci na vybraný začátek.
+**Reflection** (heretic, K2, knocks down P6): the signs of a word are written ascending by the row read from `e`; where the order returns, it passed into the next copy of the row, and that is the cut. `f66r.54`: `o k` ascends, `k → e` is a return, `e o d y` ascends: two passes, the return exactly at the joint `qok|eeody` (I290). The heretic herself had p around 0.05 to 0.08 after correction for the chosen start.
 
-**Co se zkoušelo:** podíl stoupajících sousedních dvojic znaků řady ve slově; nula 4 000 náhodných pořadí 17 znaků × 17 začátků, opravená na výběr začátku. Registrace předem; zasazený text = znaky slova rozdané do průchodů seřazených podle tajného pořadí (z 3,0 až 4,0, 10 z 10); negativy 0 z 10.
+**What was tried:** the share of ascending neighboring pairs of signs of the row in a word; null 4,000 random orders of 17 signs × 17 starts, corrected for the selection of the start. Registration in advance; planted text = the signs of a word dealt into passes ordered by a secret order (z 3.0 to 4.0, 10 of 10); negatives 0 of 10.
 
-**Na slovech:**
+**On words:**
 
-| | jeho stránky | jazyk A | jazyk B |
+| | his pages | language A | language B |
 |---|---|---|---|
-| stoupajících od `e` | 0,740 | 0,726 | 0,755 |
-| nula nejlepšího začátku | 0,628 | 0,639 | 0,641 |
-| z / p opravené | 1,60 / 0,041 | 1,66 / 0,013 | 1,34 / 0,065 |
-| návrat na spoji kusů / stoupání na spoji | 0,71 / 0,25 | 0,69 / 0,23 | 0,56 / 0,27 |
+| ascending from `e` | 0.740 | 0.726 | 0.755 |
+| null of the best start | 0.628 | 0.639 | 0.641 |
+| z / p corrected | 1.60 / 0.041 | 1.66 / 0.013 | 1.34 / 0.065 |
+| return at a joint of pieces / ascent at a joint | 0.71 / 0.25 | 0.69 / 0.23 | 0.56 / 0.27 |
 
-Řada f57v mezi nejlepšími pořadími není: hledání najde v A 0,736 a v B 0,866 proti 0,726 a 0,755 řady; nalezená pořadí jsou tvar slova (předpona `o`, vysoký znak, `e`, `d`, konec `y`), ne řada. Začátek `e` je u řady f57v vždy nejlepší (při místě 16 = `c` vždy `o`); volba kacířky sedí, ale je to výběr. Položky kola samy stoupají podle řady od `e` stejně slabě (0,680 proti 0,588 ± 0,051).
+The row of f57v is not among the best orders: the search finds in A 0.736 and in B 0.866 against the row's 0.726 and 0.755; the orders found are the shape of a word (prefix `o`, gallows, `e`, `d`, ending `y`), not the row. The start `e` is always the best for the f57v row (with place 16 = `c` always `o`); the heretic's choice fits, but it is a selection. The items of the wheel themselves ascend by the row from `e` equally weakly (0.680 against 0.588 ± 0.051).
 
-**Verdikt: slabé**, protože síla na polovičním efektu je jen 0,03 až 0,14; „ne“ z toho neplyne.
+**Verdict: weak**, because the power at half the effect is only 0.03 to 0.14; "no" does not follow from it.
 
-**Meze:** zasazený text má méně průchodů (1,33) než rukopis (1,43 až 1,49), je tedy silnější; položek kola jen 100 dvojic; nula spojů bez zasazeného textu.
+**Limits:** the planted text has fewer passes (1.33) than the manuscript (1.43 to 1.49), so it is stronger; items of the wheel only 100 pairs; null of joints without planted text.
 
-**Z lomu:** stoupání není pořadí psaní, ale otisk vnitřního pořadí položek kola: kus opsaný z jedné položky stoupá, protože stoupá položka, na spoji dvou kusů se pořadí láme. Mezera je převážně návrat (přes mezeru řada pokračuje vzhůru jen v 0,11 až 0,23).
+**From the break:** the ascent is not the order of writing, but an imprint of the internal order of the wheel's items: a piece copied from one item ascends, because the item ascends, at the joint of two pieces the order breaks. The space is predominantly a return (across a space the row continues upward only in 0.11 to 0.23).
 
-**Co by rozhodlo:** stoupání uvnitř kusů proti stoupání na spojích, s nulou kola rozdaného `matched` (nepostaveno); když stoupají jen kusy, mluví to pro otisk položek, ne pro pořadí psaní.
+**What would decide:** ascent inside pieces against ascent at joints, with the null of the wheel dealt `matched` (not built); if only the pieces ascend, it speaks for an imprint of the items, not for the order of writing.
 
-[Výsledek](../data/results/2026-11-24_write_order/README.md); FAKTA I381.
+[Result](../data/results/2026-11-24_write_order/README.md); FAKTA I381.
 
-### S10. Jednotka není písmeno a baterie to nevidí
+### S10. The unit is not a letter and the battery does not see it
 
-**Úvaha** (inventury, zdi P3 a P4): všechna „ne s kontrolou“ od 13. 11. ověřují jen jedno, latinskou prózu po písmenech v 17 třídách. K čemu jsou slepá? A unese šev kódovník bez stavu, jak říká [teorie](remotefox_teorie.md) („jednotka slabiky či kódu bez stavu“)?
+**Reflection** (inventories, walls P3 and P4): all the "no with a check" since 13 Nov verify only one thing, Latin prose by letters in 17 classes. What are they blind to? And does the seam bear a coder without state, as the [theory](remotefox_teorie.md) says ("a unit of a syllable or code without state")?
 
-**S10a, meze baterie.** Texty, které nejsou próza po písmenech (latina s nerozepsanými zkratkami, stažená latina, recept s lékárnickými značkami, latina po slabikách, nomenklátor 50 a 200 slov, maďarština, staročeština, kumánština, šum), zašifrované nejjednodušším členem (prostá záměna do 17 míst řady) a protažené baterií tak, jak ji rodiny používají; kladná kontrola latinská próza, záporná šum.
+**S10a, limits of the battery.** Texts that are not prose by letters (Latin with unexpanded abbreviations, stripped Latin, a recipe with apothecary marks, Latin by syllables, a nomenclator of 50 and 200 words, Hungarian, Old Czech, Cuman, noise), encrypted by the simplest member (plain substitution into 17 places of the row) and run through the battery the way the families use it; positive check Latin prose, negative noise.
 
-| co | baterie vidí |
+| what | the battery sees |
 |---|---|
-| šifra slovo za slovo (slovo otevřeného textu = slovo šifry), nula `words` | nic: i dokonale přečtená próza je „nepřečteno“ (C z 0,2, E z 0,2), ačkoli řešič vypíše `in hoc libro contenta cui liber dicitur secretum secretorum`; čtenář `letters` beyond −0,12 při 0,986 vrácených písmen |
-| nula `dealt` | „přečteno“ i nesmyslům (slabiky po 200, staročeština, kumánština) |
-| text přes hranice slov (`round_trip`) | jazyk, ne latinu: maďarštinu a staročeštinu označí „přečteno“ (C z 8 a 34) |
-| slabika jako jednotka | nikdy (C z 0,6 až 4,6) |
-| holá hodnota E | latina 0,70 až 0,88 proti ostatnímu 0,37 až 0,50 na cestě `round_trip`; na cestě `untwist` má zasazená latina 0,56 až 0,74 |
+| word-by-word cipher (a plaintext word = a cipher word), null `words` | nothing: even perfectly read prose is "not read" (C z 0.2, E z 0.2), although the solver writes out `in hoc libro contenta cui liber dicitur secretum secretorum`; reader `letters` beyond −0.12 at 0.986 returned letters |
+| null `dealt` | "read" even to nonsense (syllables by 200, Old Czech, Cuman) |
+| text across word boundaries (`round_trip`) | language, not Latin: marks Hungarian and Old Czech "read" (C z 8 and 34) |
+| syllable as a unit | never (C z 0.6 to 4.6) |
+| bare value E | Latin 0.70 to 0.88 against the rest 0.37 to 0.50 on the `round_trip` path; on the `untwist` path planted Latin has 0.56 to 0.74 |
 
-**Verdikt S10a: platí jako mez nástroje, tvrdší, než se čekalo.** Slepí ke každé šifře slovo za slovo jsou **členové bez stavu** souzení nulou `words`: členové bez pootočení (`none`) v `untwist_sweep` a `untwist_tongues`, čtenář `letters` bez otočení a `autokey_orders` jen ve variantě s klíčem nulovaným na začátku slova. Dřívější znění, že se mez týká i `last_orders`, neplatí: stav je tam vlastnost slova před a přeházení slov ho rozbije. Hranice 0,70 u holé E je vlastnost cesty `round_trip`; na cestě `untwist` stáli nejvýš členové rukopisu `none` (holá E 0,60 až 0,62), ve spodku pásma zasazené latiny, a jejich čtení byl salát krátkých slov (`lite c ali mel u morali nam o l id`).
+**Verdict S10a: holds as a limit of the tool, harder than expected.** Blind to every word-by-word cipher are the **members without state** judged by the null `words`: members without a turn (`none`) in `untwist_sweep` and `untwist_tongues`, reader `letters` without a rotation and `autokey_orders` only in the variant with the key zeroed at the start of a word. The earlier wording that the limit also concerns `last_orders` does not hold: the state there is a property of the preceding word and shuffling the words breaks it. The 0.70 threshold of bare E is a property of the `round_trip` path; on the `untwist` path the manuscript members `none` stood at most (bare E 0.60 to 0.62), at the bottom of the band of planted Latin, and their reading was a salad of short words (`lite c ali mel u morali nam o l id`).
 
-**S10a, nula, která vidí šifru slovo za slovo.** Baterie má dvě nové nuly: `inside` (symboly uvnitř každého slova v novém pořadí) a `chain` (každý symbol losovaný podle symbolu před ním, zvlášť uvnitř slova a přes mezeru; délky slov drží); soudí se proti oběma, protože nad `inside` stojí i text losovaný z dvojic. Předpověď zapsaná před během; 20 losů každé nuly, týmž kódem i hledáním.
+**S10a, a null that sees a word-by-word cipher.** The battery has two new nulls: `inside` (symbols inside every word in a new order) and `chain` (every symbol drawn according to the symbol before it, separately inside a word and across a space; word lengths held); judged against both, because even a text drawn from pairs stands above `inside`. Prediction written before the run; 20 draws of each null, by the same code and search.
 
-| text | E (holá) | medián nuly `chain` | z | nad kolika z 20 losů |
+| text | E (bare) | median of null `chain` | z | above how many of 20 draws |
 |---|---|---|---|---|
-| latina slovo za slovo (kontrola) | 0,818 | 0,525 | +20,8 | 20 |
-| zasazená latina člena `Pbt\|Beaidy` | 0,826 | 0,588 | +6,2 | 20 |
-| rukopis `cut:Pbt\|Beaidy none` (nejvyšší v `untwist_tongues`) | 0,600 | 0,587 | +0,5 | 15 |
-| rukopis `cut:tBea\|idcy none` (nejvyšší v `untwist_sweep`) | 0,608 | 0,607 | 0,0 | 11 |
-| rukopis `cut:PbtB\|eicy none` (z mediánu) | 0,593 | 0,596 | −0,1 | 9 |
-| text z řetězu dvojic | 0,557 | 0,595 | −1,2 | 1 |
+| Latin word by word (check) | 0.818 | 0.525 | +20.8 | 20 |
+| planted Latin of member `Pbt\|Beaidy` | 0.826 | 0.588 | +6.2 | 20 |
+| manuscript `cut:Pbt\|Beaidy none` (highest in `untwist_tongues`) | 0.600 | 0.587 | +0.5 | 15 |
+| manuscript `cut:tBea\|idcy none` (highest in `untwist_sweep`) | 0.608 | 0.607 | 0.0 | 11 |
+| manuscript `cut:PbtB\|eicy none` (from the median) | 0.593 | 0.596 | −0.1 | 9 |
+| text from a chain of pairs | 0.557 | 0.595 | −1.2 | 1 |
 
-Rukopis je od svého řetězu dvojic k nerozeznání ve všech mírách i v délkách latinských tvarů (písmena v tvarech o 4 a více písmenech: rukopis 0,34 až 0,38, jeho nula 0,36 až 0,39, zasazená latina 0,70). Řešič čte z rukopisu `f66r.54` „is id id it epec is in esab“, z řetězu dvojic stejným hlasem „rise de to lana gime co lu“. Holá E se u téhož čtení jen semínkem řešiče hýbe až o 0,11, takže „šest nejvyšších členů“ byl výběr z rozptylu: **tahle stopa padá.** Texty mezí na cestě záměny: próza slovo za slovo, kterou stará nula neviděla, je teď **přečtená** (nižší z 12,7); šum, maďarština (E z 0,0) a slabiky po 200 ne.
+The manuscript is indistinguishable from its own chain of pairs in all measures and in the lengths of Latin forms (letters in forms of 4 and more letters: manuscript 0.34 to 0.38, its null 0.36 to 0.39, planted Latin 0.70). The solver reads `f66r.54` from the manuscript as "is id id it epec is in esab", from the chain of pairs in the same voice "rise de to lana gime co lu". Bare E moves by as much as 0.11 on the same reading just with the solver's seed, so "the six highest members" was a selection from scatter: **this trace falls.** Texts of the limits on the substitution path: prose word by word, which the old null did not see, is now **read** (lower z 12.7); noise, Hungarian (E z 0.0) and syllables by 200 are not.
 
-**Verdikt: členové bez pootočení ve starých rodinách rukopis nečtou** (ne; holá E 0,60 je past, dá ji každý text se stejnými dvojicemi symbolů). Zasazená latina člena stojí nad všemi losy obou nul, ale podle prahu zapsaného předem v jedné ze čtyř buněk těsně neprošla (C proti `chain` z 4,2 při prahu 5). **Mez:** tři členové místo patnácti, jedno semínko; a hlavně tyhle řezy dělají ze slova dva symboly, takže slovo rukopisu tu latinským slovem být nemůže: šifra slovo za slovo to vlastně nebyla. O šifře slovo za slovo s řezem po jednotkách test nic neříká (oddíl Rozdělané). Hypotéza čtecí agentky: co hledání u těchto členů vidí, je šev, ne text.
+**Verdict: members without a turn in the old families do not read the manuscript** (no; bare E 0.60 is a trap, every text with the same pairs of symbols gives it). The planted Latin of the member stands above all draws of both nulls, but by the threshold written in advance it narrowly failed in one of four cells (C against `chain` z 4.2 at a threshold of 5). **Limit:** three members instead of fifteen, one seed; and above all these cuts make two symbols out of a word, so a manuscript word cannot be a Latin word here: a word-by-word cipher it actually was not. About a word-by-word cipher with a cut by units the test says nothing (section Unfinished). The reading agent's hypothesis: what the search sees in these members is the seam, not text.
 
-**S10b, kódovník bez stavu.** Kódovníky rám × jádro × koncovka z rozdělení slov jeho čtyř stránek (slova, slova po pořadí četnosti, kmen + koncovka, slabiky, okrajová písmena slova nebo slabiky určují rám a koncovku), změřené týmiž měrami jako rukopis; kontrola ruka 2 se slovy zamíchanými v řádku (šev −0,004).
+**S10b, coder without state.** Coders frame × core × ending from the division of the words of his four pages (words, words by frequency rank, stem + ending, syllables, edge letters of a word or syllable determine the frame and the ending), measured by the same measures as the manuscript; check hand 2 with words shuffled within the line (seam −0.004).
 
-| text | šev | návaznost slov | bitů na slovo |
+| text | seam | word linkage | bits per word |
 |---|---|---|---|
-| ruce 1 / 2 / 3 | 0,143 / 0,262 / 0,254 | 0,044 / 0,125 / 0,074 | 9,81 / 9,22 / 10,14 |
-| kódovníky slov (pět druhů) | 0,015 až 0,051 | 0,137 až 0,144 | 9,97 až 9,98 |
-| kódovník slabik s okraji | 0,316 | 0,965 | 7,48 |
+| hands 1 / 2 / 3 | 0.143 / 0.262 / 0.254 | 0.044 / 0.125 / 0.074 | 9.81 / 9.22 / 10.14 |
+| word coders (five kinds) | 0.015 to 0.051 | 0.137 to 0.144 | 9.97 to 9.98 |
+| syllable coder with edges | 0.316 | 0.965 | 7.48 |
 
-**Verdikt S10b: ne s kontrolou.** Žádný kódovník bez stavu nedá šev a ostatní rysy knihy naráz; šev o síle rukou 2 a 3 dá jen slabičný kódovník s okrajovými písmeny, a ten má návaznost slov 7× až 20× vyšší a o 2 bity méně na slovo. Věta z teorie drží jen pro šev sám.
+**Verdict S10b: no with a check.** No coder without state gives the seam and the other features of the book at once; a seam of the strength of hands 2 and 3 is given only by the syllable coder with edge letters, and that has a word linkage 7× to 20× higher and 2 bits fewer per word. The sentence from the theory holds only for the seam itself.
 
-**Meze:** jeden text na druh, jeden klíč, 3 losy nuly; kódy slabik a nomenklátoru náhodné dvojice znaků; jeden latinský text a jedna gramatika u kódovníku.
+**Limits:** one text per kind, one key, 3 draws of the null; syllable and nomenclator codes random pairs of signs; one Latin text and one grammar for the coder.
 
-**Z lomu:** (a) slovo rukopisu je zašifrované slovo otevřeného textu; nula, která slovo za slovo vidí, už je (S10a), rozhodne s ní šifra slovo za slovo s řezem po jednotkách. (b) Silný šev při slabé návaznosti = stav jedné jednotky přes mezeru: kódovník slov, jehož rám vybírá koncovka předchozího kódového slova (měl by dát šev ~0,25 při návaznosti ~0,1 a 10 bitech na slovo); změřeno jako S10c. Slovo nese 9 až 10 bitů jako typ (I204).
+**From the break:** (a) a manuscript word is an encrypted word of the plaintext; a null that sees word-by-word already exists (S10a), a word-by-word cipher with a cut by units will be decided with it. (b) A strong seam with weak linkage = the state of one unit across a space: a word coder whose frame is selected by the ending of the preceding code word (it should give a seam of ~0.25 at a linkage of ~0.1 and 10 bits per word); measured as S10c. A word carries 9 to 10 bits as a type (I204).
 
-**S10c, kódovník se stavem jedné jednotky přes mezeru** (hypotéza (b), z I387 a I388; generátor, ne čtenář). Slovo = hlava + tělo; tělo je kódové slovo otevřeného textu (jádro × koncovka z jeho čtyř stránek), hlavu dalšího slova píše stav z konce předchozího slova podle tabulky naučené z rukou 1 až 3. Osy: stav (poslední jednotka / poslední dvě / třída konce), co stav určuje (první jednotku / i lavici každého `k`/`t` podle I330 a I384 / celou předponu před vysokým znakem), vazba (deterministická / naučená / napůl), reset na řádku; 54 členů a osa obsahu (latinské slovo / kmen / slabika). Člen sedí, když je všech sedm rysů v rozpětí rukou. Kontrola: ruka 2 se slovy zamíchanými v řádku (šev −0,003); generátor bez vazby vrátí čísla I387.
+**S10c, a coder with the state of one unit across a space** (hypothesis (b), from I387 and I388; a generator, not a reader). Word = head + body; the body is a code word of the plaintext (core × ending from his four pages), the head of the next word is written by a state from the end of the previous word according to a table learned from hands 1 to 3. Axes: state (last unit / last two / class of the ending), what the state determines (the first unit / also the bench of every `k`/`t` according to I330 and I384 / the whole prefix before the gallows), linkage (deterministic / learned / half), reset at the line; 54 members and an axis of content (Latin word / stem / syllable). A member fits when all seven features are within the span of the hands. Check: hand 2 with words shuffled within the line (seam −0.003); a generator without linkage returns the numbers of I387.
 
-| text | šev | návaznost | bitů na slovo | slova z mezer | sedí |
+| text | seam | linkage | bits per word | words from spaces | fits |
 |---|---|---|---|---|---|
-| ruce 1 / 2 / 3 | 0,144 / 0,261 / 0,253 | 0,056 / 0,127 / 0,077 | 9,81 / 9,22 / 10,14 | 0,655 / 0,678 / 0,690 | |
-| deterministická vazba | 0,64 až 1,59 | | | | 0 ze 7 |
-| nejbližší: poslední jednotka, hlava i lavice podle stavu, vazba naučená, reset, obsah slabika | 0,181 | 0,060 | 10,91 | 0,769 | 5 ze 7 |
-| totéž, obsah latinské slovo | 0,219 | 0,004 | 12,19 | 0,612 | 3 ze 7 |
+| hands 1 / 2 / 3 | 0.144 / 0.261 / 0.253 | 0.056 / 0.127 / 0.077 | 9.81 / 9.22 / 10.14 | 0.655 / 0.678 / 0.690 | |
+| deterministic linkage | 0.64 to 1.59 | | | | 0 of 7 |
+| nearest: last unit, head and bench by state, learned linkage, reset, content syllable | 0.181 | 0.060 | 10.91 | 0.769 | 5 of 7 |
+| the same, content Latin word | 0.219 | 0.004 | 12.19 | 0.612 | 3 of 7 |
 
-Deterministická vazba dá šev šestkrát silnější než kniha, napůl vazba ho ztratí (0,04 až 0,06); šev knihy dá jen vazba naučená z rukopisu. Kniha tedy píše hlavu ze stavu jen napůl: stav vysvětlí asi 0,25 z ~3,3 bitu první jednotky. Kde se generátor od rukopisu liší: nemá žvatlání (`f66r.54` `qokeeody qokeody qokeody … qokeeody`), píše `q` mimo `qo` (`qd`, `qtary`, `qal`), `aiin` uprostřed slova (`aiinoky`), a nikdy jednojednotková slova (`y`, `s`, `r`, `ar`, `aiin`).
+Deterministic linkage gives a seam six times stronger than the book, half linkage loses it (0.04 to 0.06); the seam of the book is given only by linkage learned from the manuscript. The book thus writes the head from the state only half-way: the state explains about 0.25 of the ~3.3 bits of the first unit. Where the generator differs from the manuscript: it has no babble (`f66r.54` `qokeeody qokeody qokeody … qokeeody`), it writes `q` outside `qo` (`qd`, `qtary`, `qal`), `aiin` in the middle of a word (`aiinoky`), and never one-unit words (`y`, `s`, `r`, `ar`, `aiin`).
 
-**Verdikt S10c: ne v této rodině** (kontrola prošla): žádný z 54 členů ani z 18 členů osy obsahu nedá všechny rysy naráz; nejbližší 5 ze 7, mimo jsou bity na slovo a slova nalezená z mezer; s obsahem latinské slovo nesedí bity ani návaznost nikdy. Mez: jeden latinský text, jedna gramatika těl; tabulky hlav naučené na týchž rukou, se kterými se srovnává; rozpad slov s `l` (S2) neměřen.
+**Verdict S10c: no in this family** (check passed): none of the 54 members or of the 18 members of the content axis gives all the features at once; the nearest 5 of 7, outside are bits per word and words found from spaces; with the content Latin word neither bits nor linkage ever fit. Limit: one Latin text, one grammar of bodies; the head tables are learned on the same hands against which they are compared; the breakup of words with `l` (S2) not measured.
 
-**Z lomu S10c:** stav přes mezeru není jen konec předchozího slova, ale celé předchozí slovo jako výchozí bod: další slovo je malá změna předchozího (žvatlání, I290), změnou nese obsah ~6 bitů (odhad z bitů typu minus bitů hlavy při daném stavu: 6,6 / 6,2 / 7,1 na ruce 1 / 2 / 3). Hypotéza čtecí agentky; změřená hned níž.
+**From the break of S10c:** the state across a space is not only the end of the previous word, but the whole previous word as a starting point: the next word is a small change of the previous (babble, I290), the content is carried by the change ~6 bits (an estimate from the bits of the type minus the bits of the head given the state: 6.6 / 6.2 / 7.1 for hand 1 / 2 / 3). A hypothesis of the reading agent; measured right below.
 
-**Slovo jako editace předchozího** (levný zabiják napřed, popis s nulami; generátor se pak nestavěl, protože zabiják nenechal prostor). Vzdálenost = jedna editace na jednotkách kánonu; nuly slova zamíchaná v řádku, slova rozdaná ve stránce, řádky stránky v jiném pořadí (20 losů).
+**A word as an edit of the previous one** (a cheap killer first, a description with nulls; the generator was then not built, because the killer left no room). Distance = one edit on the units of the canon; nulls words shuffled within the line, words dealt within the page, lines of the page in a different order (20 draws).
 
-| dvojice slov (ZL) | podíl lišících se nejvýš jednou jednotkou |
+| pair of words (ZL) | share differing by at most one unit |
 |---|---|
-| sousedé | 6,87 % |
-| týž řádek mimo sousedy | 5,70 % |
-| další řádek | 6,02 % |
-| o pět řádků | 5,21 % |
-| náhodná dvojice | 3,30 % |
-| sousedé po zamíchání slov v řádku | 5,95 % |
+| neighbors | 6.87% |
+| same line apart from neighbors | 5.70% |
+| next line | 6.02% |
+| five lines away | 5.21% |
+| random pair | 3.30% |
+| neighbors after shuffling the words in the line | 5.95% |
 
-Sousední slova jsou si blízká skoro jen proto, že stojí v jednom řádku: předchozí slovo řekne o slově nad to, co řekne řádek, nejvýš 0,14 bitu z devíti až deseti, a druhy změn (303 druhů) jsou rozložené jako mezi náhodnými slovy řádku. Po rozříznutí slov po `l` (S2) přebytek souseda nad řádkem zmizí (8,39 % proti 8,44 %, z −0,5). Další řádek je bližší než jiné řádky stránky (6,02 % proti 5,18 %, z 6,9) a zůstane bližší i po rozříznutí: to, co drží řádek pohromadě, se mění z řádku na řádek pomalu. Na `f66r.54` se jednou změnou spojí jen `qokeeody` → `qokeody`; `qokeeody` se vrací po třech jiných slovech: žvatlání je tam opakování v řádku, ne řetěz malých změn.
+Neighboring words are close almost only because they stand in one line: the previous word tells about the word at most 0.14 bit beyond what the line tells, out of nine to ten, and the kinds of change (303 kinds) are distributed as among random words of the line. After cutting the words after `l` (S2) the surplus of the neighbor over the line disappears (8.39% against 8.44%, z −0.5). The next line is closer than other lines of the page (6.02% against 5.18%, z 6.9) and stays closer even after the cutting: what holds a line together changes slowly from line to line. On `f66r.54` only `qokeeody` → `qokeody` joins by one change; `qokeeody` returns after three other words: the babble there is a repetition within a line, not a chain of small changes.
 
-**Verdikt: ne jako hlavní mechanismus** (popis s nulami, bez zasazeného generátoru); blízkost sousedů je slovník řádku a stránky. Z lomu: slova řádku jsou změny vůči něčemu, co drží řádek nebo úsek textu; to šlo do S11b.
+**Verdict: no as the main mechanism** (a description with nulls, without a planted generator); the closeness of neighbors is the vocabulary of the line and the page. From the break: the words of a line are changes with respect to something that holds the line or a stretch of text; that went to S11b.
 
-**Konec slova nastaví stav pro začátek dalšího: zavřeno s kontrolou v jedné podobě** (výsledek druhé linie, I369 ✖). V podobě „stav = pootočení celé tabulky podle jedné vlastnosti slova před, s pořadím abecedy ze seznamu 191 pořadí“ (7 vlastností: vysoký znak, jeho místo, místo posledního nebo prvního znaku, konec na `y`, začátek na `q`, slovo s `a`; krok 1 až 16; řezy `core` a `front`) rukopis nečte **žádný ze 42 784 členů**; žádný není ani v pásmu k opakování. Zasazený text se přečetl zpět v 671 dílech ze 672 (0,96 až 0,99 písmen) a nejslabší přečtený stojí nad ostatními pořadími třikrát až čtrnáctkrát výš než nejlepší člen rukopisu (nad nulou +0,348 proti +0,089). Na vršku jsou vlastnosti „vysoký znak slova před“ (+0,049 nad ostatními pořadími) a „místo posledního znaku“ (+0,089 nad nulou); odstup +0,05 až +0,09 nad nulou má ale rukopis pod **každým** pořadím abecedy: to je šev (I90) a to, že slova blízko sebe sdílejí vysoký znak (I394), ne čtení. Mez: jen pootočení od začátku řádku a 7 ze 13 vlastností; pořadí mimo seznam model nenajde; jedna tabulka na text; zasazený text latina; text nerozříznutý po `l` a lavice jako jedna jednotka (nezkoušené osy, tabulka „Co z toho mění“). [Výsledek druhé linie](../data/results/2026-11-24_last_orders/README.md).
+**The end of a word sets the state for the beginning of the next: closed with a check in one form** (result of the second line, I369 ✖). In the form "state = turn of the whole table by one property of the preceding word, with the alphabet order from a list of 191 orders" (7 properties: gallows, its place, place of the last or first sign, ending in `y`, beginning with `q`, a word with `a`; step 1 to 16; cuts `core` and `front`) **none of the 42,784 members** reads the manuscript; none is even in the band to repeat. Planted text was read back in 671 parts of 672 (0.96 to 0.99 letters) and the weakest read stands above the other orders three to fourteen times higher than the best manuscript member (above null +0.348 against +0.089). At the top are the properties "gallows of the preceding word" (+0.049 above the other orders) and "place of the last sign" (+0.089 above null); a gap of +0.05 to +0.09 above null the manuscript has, however, under **every** alphabet order: that is the seam (I90) and the fact that words close to each other share a gallows (I394), not reading. Limit: only turns from the start of the line and 7 of 13 properties; an order outside the list the model does not find; one table per text; planted text Latin; text not cut after `l` and the bench as one unit (untried axes, table "What this changes in how the search goes on"). [Result of the second line](../data/results/2026-11-24_last_orders/README.md).
 
-**Co by rozhodlo:** pro (a) šifra slovo za slovo s řezem po jednotkách, souzená proti oběma novým nulám (oddíl Rozdělané); pro stav přes mezeru je otázka přesunutá na to, co drží řádek nebo úsek textu (S11b), a jeho podoba „pootočení tabulky podle slova před“ je zavřená (I369).
+**What would decide:** for (a) a word-by-word cipher with a cut by units, judged against both new nulls (section Unfinished); for the state across a space the question is moved to what holds a line or stretch of text (S11b), and its form "turn of the table by the preceding word" is closed (I369).
 
-Výsledky: [meze baterie](../data/results/2026-11-24_battery_limits/README.md), [kódovník](../data/results/2026-11-24_codebook_unit/README.md), [kódovník se stavem a editace předchozího slova](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389, I390.
+Results: [limits of the battery](../data/results/2026-11-24_battery_limits/README.md), [coder](../data/results/2026-11-24_codebook_unit/README.md), [coder with state and the edit of the previous word](../data/results/2026-11-24_codebook_state/README.md); FAKTA I386, I387, I389, I390.
 
-### S11. Řádek je plánovaná jednotka
+### S11. The line is a planned unit
 
-**Úvaha** (inventury, zeď P5): „řádek je jen zalomení“ nikdo netestoval. Naivní čtení našla znak navíc na prvním slově a `-m` na posledním; I95 má drift tříd slov po řádku.
+**Reflection** (inventories, wall P5): "the line is only a wrap" nobody tested. The naive readings found an extra sign on the first word and `-m` on the last; I95 has a drift of word classes along the line.
 
-**Co se zkoušelo:** (a) drift tříd E→A a podílu `t` mezi `k`/`t` po řádku podle absolutní a poměrné polohy slova (sklon na krátkých a dlouhých řádcích; poměr ~1 = absolutní, ~1,6 = poměrná); kontrola zasazený drift po obou polohách (na ZL se pásma oddělí, na jeho stránkách ne), latina na řádcích ZL, řádky zalomené jinde. (b) znak navíc na prvním slově proti sloupci f66r. (c) volba `o` / `y` / `qo` / nic před vysokým znakem, kolik zbude po poloze a konci předchozího slova; kontroly volba daná polohou a volný bit. (d) délka běhu `e` za `k`/`t` po řádku.
+**What was tried:** (a) drift of classes E→A and of the share of `t` among `k`/`t` along the line by absolute and relative position of the word (slope on short and long lines; ratio ~1 = absolute, ~1.6 = relative); check planted drift by both positions (on ZL the bands separate, on his pages they do not), Latin on ZL lines, lines wrapped elsewhere. (b) the extra sign on the first word against the f66r column. (c) the choice of `o` / `y` / `qo` / nothing before a gallows, how much remains after the position and the end of the previous word; checks: choice given by position and a free bit. (d) length of the run of `e` after `k`/`t` along the line.
 
-**Na slovech:**
+**On words:**
 
-- (a) třída E→A jde po **absolutní** poloze (poměr sklonů 1,19; zasazené absolutní 0,81 až 1,19, poměrné 1,25 až 1,85), `k`→`t` po **poměrné** (2,05): u `k`/`t` pisatel znal délku řádku předem. Kontroly drift 0 (zamíchané −0,009, jinak zalomené −0,001, latina +0,011).
-- (b) „znak navíc + aspoň 3× běžnější slovo“: první slovo 0,380, uvnitř 0,180 (jeho stránky 0,159 / 0,071); `-m` na posledním slově 0,157 proti 0,009 (jeho 0,239). Znaky navíc na začátku jsou ze 72 % znaky řady (uvnitř 56 %) a sloupci f66r bližší než znaky navíc uvnitř (0,474 proti 0,572 ± 0,010), shoda jen částečná (`d o y` sedí, `q` a `s` navíc, `x` a `f` chybí). Ukázky: `ochor` = `o` + `chor`, `dchol` = `d` + `chol`, `pdaiin` = `p` + `daiin`; `f58r.4` začíná `dshor`.
-- (c) **volba `o` / `y` / `qo` / nic před `k`/`t` nese informaci:** z 1,128 bitu zbude po poloze a konci předchozího slova 0,988 (88 %), na jeho stránkách 0,902 z 1,027; kontroly: volba daná polohou nechá 0,013, volný bit 1,001. Před `ch`/`sh` je uvnitř řádku skoro vždy „nic“ (0,99), `y`/`o` jen na prvním slově: to je znak navíc, jiná věc.
-- (d) předpověď „první slovo je zvláštní“ nevyšla; běh `e` klesá po řádku plynule i bez prvního slova (sklon podle poměrné polohy ZL −0,102, z −9,7; B −0,115, z −8,6; A −0,060, z −4,0; jeho čtyři stránky −0,083, z −1,8) a na řádcích zalomených jinde zmizí (z −1,5); nejvyšší podíl běhu 2+ má druhé slovo; v B jde pokles po absolutní poloze. Se sloupcem f66r nic (jen 10 prvních slov má `k`/`t`, p 0,45).
+- (a) the class E→A goes by **absolute** position (ratio of slopes 1.19; planted absolute 0.81 to 1.19, relative 1.25 to 1.85), `k`→`t` by **relative** (2.05): for `k`/`t` the writer knew the length of the line in advance. Checks drift 0 (shuffled −0.009, wrapped otherwise −0.001, Latin +0.011).
+- (b) "an extra sign + a word at least 3× more common": first word 0.380, inside 0.180 (his pages 0.159 / 0.071); `-m` on the last word 0.157 against 0.009 (his 0.239). The extra signs at the beginning are 72% signs of the row (inside 56%) and closer to the f66r column than the extra signs inside (0.474 against 0.572 ± 0.010), the match only partial (`d o y` fit, `q` and `s` extra, `x` and `f` missing). Examples: `ochor` = `o` + `chor`, `dchol` = `d` + `chol`, `pdaiin` = `p` + `daiin`; `f58r.4` begins `dshor`.
+- (c) **the choice of `o` / `y` / `qo` / nothing before `k`/`t` carries information:** of 1.128 bits 0.988 remain after the position and the end of the previous word (88%), on his pages 0.902 of 1.027; checks: a choice given by position leaves 0.013, a free bit 1.001. Before `ch`/`sh` inside a line it is almost always "nothing" (0.99), `y`/`o` only on the first word: that is the extra sign, a different matter.
+- (d) the prediction "the first word is special" did not come out; the run of `e` falls along the line smoothly even without the first word (slope by relative position ZL −0.102, z −9.7; B −0.115, z −8.6; A −0.060, z −4.0; his four pages −0.083, z −1.8) and on lines wrapped elsewhere it disappears (z −1.5); the highest share of a run of 2+ has the second word; in B the fall goes by absolute position. With the f66r column nothing (only 10 first words have `k`/`t`, p 0.45).
 
-**Verdikt: platí zčásti**: drifty na dvoje hodiny a volba před `k`/`t` platí (kontroly prošly); shoda znaků navíc se sloupcem jen částečná; jeho čtyři stránky na drift sílu nemají.
+**Verdict: partly holds**: drifts on two clocks and the choice before `k`/`t` hold (checks passed); the match of extra signs with the column only partial; his four pages have no power for the drift.
 
-**Meze:** volba (c) neřeší lavice ani předpony `d`, `s`, `l`; zisky okolí po jednom; pravidlo „znak navíc“ je agentky; párování se sloupcem v (d) jen geometrické.
+**Limits:** the choice (c) does not handle benches or the prefixes `d`, `s`, `l`; gains of the surroundings one by one; the rule "extra sign" is the agent's; pairing with the column in (d) only geometric.
 
-**Z lomu:** E→A krok za slovo s návratem na začátku řádku, `k`→`t` podíl napsaného řádku. Před `k`/`t` vstupuje do slova ~1 bit na pozici, kterou nevysvětlí poloha ani konec předchozího slova: kandidát na místo, kde nese informaci první krok čtení. Pokles `e` je podle agentky nejspíš týž drift jako E→A. **Rozpor s S13, vyřešený:** S13 měla pro první slovo v B +0,146, tady +0,029. Rozdíl dělá jediná věc: slova s `k`/`t` bez `e` za ním (58 až 61 % slov), která tahle sonda počítá jako běh 0 a sonda S13 vynechává; jednotky jsou v obou stejné. Odpovídají na dvě otázky: když za vysokým znakem běh `e` je, je v prvním slově delší (B +0,10 až +0,15, z 4,7 až 5,9; A hraniční); má slovo s vysokým znakem v prvním slově častěji dva a víc `e` (B +0,029, A −0,029, skoro ne). Obojí dohromady: první slovo v B je spíš na krajích (žádné `e`, nebo dlouhý běh). Obě čísla platí, zapsáno k I382 a I388; rozbor je ve [výsledku S13](../data/results/2026-11-24_run_length/README.md).
+**From the break:** E→A a step per word with a return at the beginning of the line, `k`→`t` the share of the written line. Before `k`/`t` about 1 bit per position enters the word that neither the position nor the end of the previous word explains: a candidate for the place where the first step of reading carries information. The fall of `e` is according to the agent probably the same drift as E→A. **Contradiction with S13, resolved:** S13 had +0.146 for the first word in B, here +0.029. The difference is made by one thing: words with `k`/`t` without `e` after it (58 to 61% of words), which this probe counts as run 0 and the probe of S13 omits; the units are the same in both. They answer two questions: when a run of `e` after the gallows exists, it is longer in the first word (B +0.10 to +0.15, z 4.7 to 5.9; A borderline); does a word with a gallows in the first word more often have two or more `e` (B +0.029, A −0.029, almost no). Both together: the first word in B is more at the extremes (no `e`, or a long run). Both numbers hold, written to I382 and I388; the analysis is in the [result of S13](../data/results/2026-11-24_run_length/README.md).
 
-**Co by rozhodlo dál:** nese volba před `k`/`t` totéž co třída E/A téhož slova (vzájemná informace při dané poloze); přepíná se `k`/`t` uvnitř řádku jednou (schod), nebo plynule; zmizí pokles běhu `e` při dané třídě slova.
+**What would decide further:** whether the choice before `k`/`t` carries the same as the class E/A of the same word (mutual information at a given position); whether `k`/`t` inside a line switches once (a step), or smoothly; whether the fall of the run of `e` disappears at a given class of the word.
 
-[Výsledek](../data/results/2026-11-24_line_plan/README.md); FAKTA I388; souvisí I95, I321.
+[Result](../data/results/2026-11-24_line_plan/README.md); FAKTA I388; related I95, I321.
 
-### S11b. Co drží úsek textu
+### S11b. What holds a stretch of text
 
-**Úvaha** (agentky kola a čtecí agentky, z I390 a ze tří stran v oddílu Co z toho drží pohromadě; jeho věty k tomu 24. 11. „ty polozky sloupce 66 jsou docela zajimavy, ptze skoro urcite jsou nastaveni kola, takze ti rikaj neco co se nastavuje a kde se sifruje“ a 11. 11. „asi meni nastaveni po kazdym radku“): slova řádku jsou změny vůči něčemu, co drží řádek. Kterou pozici rámu slova řádek drží, jak se to mění od řádku k řádku a jde s tím znak sloupce? (Měření pak ukázalo, že jednotkou není řádek, ale úsek textu; první měření níž ještě řádek předpokládají.)
+**Reflection** (the wheel agent and the reading agent, from I390 and from three pages in the section What holds it together; his sentences on it of 24 Nov "those items of column 66 are quite interesting, because they almost certainly are wheel settings, so they tell you something that gets set and where it gets encrypted" and of 11 Nov "probably changes the setting after every line"): the words of a line are changes with respect to something that holds the line. Which position of the word frame does a line hold, how does it change from line to line and does the column sign go with it? (The measurement then showed that the unit is not the line but a stretch of text; the first measurements below still assume the line.)
 
-**Čím se liší od S16 (I377, I378):** tam se hledala jedna informace na řádek ve stavu kola (čtvrtina, půlka, prstenec, otočení disku) a četlo se po paprsku. Tady není kolo ani čtení po paprsku: měří se jen text, a to, kterou **pozici rámu slova** řádek drží, ne které místo kola. Nevrací se ani „znak = nastavení jednoho disku pro jeden řádek“ (I277, I245, I340), ani to, že řádky se stejným znakem sdílejí méně kusů (T158, I72). Napsáno před čísly.
+**How it differs from S16 (I377, I378):** there one piece of information per line was sought in the state of the wheel (quadrant, half, ring, turn of a disc) and read along the ray. Here there is no wheel and no reading along the ray: only the text is measured, and which **position of the word frame** a line holds, not which place of the wheel. Neither does "sign = the setting of one disc for one line" (I277, I245, I340) return, nor that lines with the same sign share fewer pieces (T158, I72). Written before the numbers.
 
-**Co se zkoušelo:** pozice slova v jednotkách kánonu: první jednotka, volba před vysokým znakem (`o`, `y`, `qo`, nic), vysoký znak (`k t p f` a lavice), počet `e` hned za ním, `ch`/`sh`, koncovka. (1) Drženo = o kolik častěji mají dvě slova téhož řádku stejnou hodnotu než slova rozdaná ve stránce. (2) Modus pozice v řádku: shoda modů na odstupu 1, 2, 3, 5 řádků proti řádkům stránky v jiném pořadí, přes hranici odstavce zvlášť. (3) Proti sloupci f66r a f49v. **Kontrola:** zasazený text, ve kterém vysoký znak `k`/`t` každého řádku nastaví skryté nastavení řádku se silou h a nastavení se mezi řádky překlopí s pravděpodobností 0,3; text bez zasazení dá drženo −0,004 až +0,001.
+**What was tried:** the position of a word in canon units: first unit, choice before a gallows (`o`, `y`, `qo`, nothing), gallows (`k t p f` and benches), the count of `e` right after it, `ch`/`sh`, ending. (1) Held = by how much more often two words of the same line have the same value than words dealt within the page. (2) Mode of the position in a line: match of modes at a distance of 1, 2, 3, 5 lines against lines of the page in a different order, across a paragraph boundary separately. (3) Against the f66r and f49v column. **Check:** planted text in which the gallows `k`/`t` of every line sets a hidden setting of the line with strength h and the setting flips between lines with probability 0.3; text without planting gives held −0.004 to +0.001.
 
-| síla h | (1) nalezeno | (2) nalezeno | drženo vysokého znaku |
+| strength h | (1) found | (2) found | held of the gallows |
 |---|---|---|---|
-| 0,1 | 2 z 10 | 0 z 10 | +0,005 |
-| 0,2 | 10 z 10 | 1 z 10 | +0,021 |
-| 0,3 | 10 z 10 | 8 z 10 | +0,046 |
-| 0,5 | 10 z 10 | 10 z 10 | +0,116 |
+| 0.1 | 2 of 10 | 0 of 10 | +0.005 |
+| 0.2 | 10 of 10 | 1 of 10 | +0.021 |
+| 0.3 | 10 of 10 | 8 of 10 | +0.046 |
+| 0.5 | 10 of 10 | 10 of 10 | +0.116 |
 
-Rukopisné držení vysokého znaku (+0,070) leží mezi silou 0,3 a 0,5, tam kontrola najde (1) 10 z 10 a (2) 8 až 10 z 10.
+The manuscript holding of the gallows (+0.070) lies between strengths 0.3 and 0.5, where the check finds (1) 10 of 10 and (2) 8 to 10 of 10.
 
-**(1) Co drží slova téhož řádku** (drženo, v závorce z proti slovům rozdaným ve stránce):
+**(1) What the words of one line hold** (held, in brackets z against words dealt within the page):
 
-| text | první jednotka | volba | vysoký znak | běh `e` | `ch`/`sh` | koncovka |
+| text | first unit | choice | gallows | run of `e` | `ch`/`sh` | ending |
 |---|---|---|---|---|---|---|
-| ZL celé | +0,008 (+9,2) | +0,022 (+9,0) | **+0,070 (+18,7)** | **+0,081 (+15,7)** | +0,021 (+9,4) | +0,009 (+9,0) |
-| ZL rozříznuté po `l` | +0,007 | +0,027 | +0,068 (+18,9) | +0,084 (+17,2) | +0,020 | +0,006 |
-| jeho čtyři stránky | +0,023 (+4,7) | +0,029 (+2,4) | +0,104 (+5,0) | +0,028 (+0,9) | +0,031 (+3,2) | +0,023 (+3,0) |
+| ZL whole | +0.008 (+9.2) | +0.022 (+9.0) | **+0.070 (+18.7)** | **+0.081 (+15.7)** | +0.021 (+9.4) | +0.009 (+9.0) |
+| ZL cut after `l` | +0.007 | +0.027 | +0.068 (+18.9) | +0.084 (+17.2) | +0.020 | +0.006 |
+| his four pages | +0.023 (+4.7) | +0.029 (+2.4) | +0.104 (+5.0) | +0.028 (+0.9) | +0.031 (+3.2) | +0.023 (+3.0) |
 
-Totéž pořadí ve všech třech rukou. Vysoký znak a délka běhu `e` za ním mají v řádku 7× až 10× víc nad stránkou než první jednotka a koncovka; volba a `ch`/`sh` drží slabě, první jednotka a koncovka skoro vůbec (ty patří obsahu a švu). **Platí** pro slova blízko sebe; že to drží právě řádek, vyvrátilo měření jednotky níž.
+The same order in all three hands. The gallows and the length of the run of `e` after it have in a line 7× to 10× more above the page than the first unit and the ending; the choice and `ch`/`sh` hold weakly, the first unit and the ending almost not at all (those belong to the content and the seam). **Holds** for words close to each other; that it is precisely the line that holds it was refuted by the measurement of the unit below.
 
-**(2) Jak se to mění:** shoda modu vysokého znaku na odstupu 1 / 2 / 3 / 5 řádků 0,509 / 0,487 / 0,486 / 0,482, řádky v jiném pořadí 0,471 (odstup 1 z +9,0; běh `e` z +5,2): drift bez návratu a bez periody. Na hranici odstavce skok: shoda 0,383, pod náhodnou úrovní; vzdálenost středů 3,07 proti 2,59 uvnitř odstavce a 2,80 náhodně; ve všech třech rukou. Středové slovo se od řádku k řádku hýbe hlavně v první jednotce a koncovce (219 a 165 z 509 jednojednotkových posunů), ne ve vysokém znaku a běhu `e` (102 a 102): to, co úsek drží, driftuje v modech, ne krokem jedné pozice. **Platí na ZL, slabě**; jeho čtyři stránky na to sílu nemají. Skok na hranici odstavce dělá první řádek odstavce (pododdíl níž).
+**(2) How it changes:** match of the mode of the gallows at a distance of 1 / 2 / 3 / 5 lines 0.509 / 0.487 / 0.486 / 0.482, lines in a different order 0.471 (distance 1 z +9.0; run of `e` z +5.2): a drift without return and without period. At a paragraph boundary a jump: match 0.383, under the random level; distance of centers 3.07 against 2.59 inside a paragraph and 2.80 randomly; in all three hands. The central word moves from line to line mainly in the first unit and the ending (219 and 165 of 509 one-unit shifts), not in the gallows and the run of `e` (102 and 102): what a stretch holds drifts in modes, not by a step of one position. **Holds on ZL, weakly**; his four pages have no power for it. The jump at the paragraph boundary is made by the first line of the paragraph (subsection below).
 
-**(3) Proti sloupci:** řádky se stejným znakem nemají podobnější střed (f66r −0,051 po pořadí, −0,076 geometricky; f49v −0,019), nemají stejnou změnu a zvláštní znaky (169, `x`, 172, 195) nejsou „pokračuj“. **Ne** pro tato tři čtení. Jedna **stopa, ne nález:** krok znaku sloupce po řadě sedmnácti jde s velikostí změny středu kladně v obou přiřazeních f66r (r +0,37 a +0,33, p 0,06 a 0,10, 30 až 32 řádků), na f49v slaběji (r +0,16, p 0,28).
+**(3) Against the column:** lines with the same sign do not have a more similar center (f66r −0.051 by order, −0.076 geometrically; f49v −0.019), do not have the same change and the special signs (169, `x`, 172, 195) are not "continue". **No** for these three readings. One **trace, not a finding:** the step of the column sign along the row goes with the size of the change of the center positively in both assignments of f66r (r +0.37 and +0.33, p 0.06 and 0.10, 30 to 32 lines), on f49v more weakly (r +0.16, p 0.28).
 
-**Ukázka `f66r.50` až `.56`:** středy `opchedy`, `okedy`, `chedy`, `chedy`, `qokeody`, `okeody`, `sheodaiin`; `f66r.54` proti `.53` mění jen `t` → `k`. Na `f66r.51` až `.55` se volba a délka běhu překlápějí spolu (`qo` s během 1, `y` s během 0); to je jen pět řádků a `y` na prvním slově řádku je podle I388 znak navíc, ne volba (změřeno níž).
+**Example `f66r.50` to `.56`:** the centers `opchedy`, `okedy`, `chedy`, `chedy`, `qokeody`, `okeody`, `sheodaiin`; `f66r.54` against `.53` changes only `t` → `k`. On `f66r.51` to `.55` the choice and the length of the run flip together (`qo` with run 1, `y` with run 0); that is only five lines and `y` on the first word of a line is according to I388 an extra sign, not a choice (measured below).
 
-**Velikost:** dvě slova téhož řádku mají stejný vysoký znak v 0,430 případů, dvě slova téže stránky v 0,387 (ZL celé). To jsou 4 body: efekt je jistý (z +18,7), ale malý.
+**Size:** two words of the same line have the same gallows in 0.430 of cases, two words of the same page in 0.387 (ZL whole). That is 4 points: the effect is certain (z +18.7), but small.
 
-**Řádek, nebo úsek textu?** Míra: dvě slova téže stránky d slov od sebe (d 1 až 10), shoda hodnoty pozice nad shodou vlastní stránky dvojice, zvlášť když stojí v jednom řádku a přes hranici řádku, při stejném d. Řádek je jednotka, když je při stejné vzdálenosti shoda v řádku vyšší než přes hranici. Kontroly na slovech ZL rozdaných ve stránce: (i) nastavení vysokého znaku `k`/`t` po řádcích, (ii) drift téhož nastavení po slovech bez ohledu na řádky (stejná délka úseku), (iii) bez zasazení.
+**A line, or a stretch of text?** The measure: two words of the same page d words apart (d 1 to 10), the match of the value of the position above the match of the pair's own page, separately when they stand in one line and across a line boundary, at the same d. The line is the unit when at the same distance the match inside a line is higher than across the boundary. Checks on ZL words dealt within the page: (i) setting of the gallows `k`/`t` by lines, (ii) drift of the same setting by words regardless of lines (the same length of stretch), (iii) without planting.
 
-| v řádku minus přes hranici řádku | všechna slova | bez prvního a posledního slova řádku |
+| in line minus across line boundary | all words | without first and last word of the line |
 |---|---|---|
-| kontrola (i) nastavení po řádcích | +0,046 (z +10,3) | +0,052 (z +7,4) |
-| kontrola (ii) drift po slovech | +0,011 (z +2,4) | +0,019 (z +2,7) |
-| kontrola (iii) bez zasazení | +0,003 (z +0,8) | +0,012 (z +1,6) |
-| ZL vysoký znak | −0,005 (z −1,1) | +0,005 (z +0,7) |
-| ZL běh `e` | +0,021 (z +4,7) | −0,006 (z −0,8) |
+| check (i) setting by lines | +0.046 (z +10.3) | +0.052 (z +7.4) |
+| check (ii) drift by words | +0.011 (z +2.4) | +0.019 (z +2.7) |
+| check (iii) without planting | +0.003 (z +0.8) | +0.012 (z +1.6) |
+| ZL gallows | −0.005 (z −1.1) | +0.005 (z +0.7) |
+| ZL run of `e` | +0.021 (z +4.7) | −0.006 (z −0.8) |
 
-Kontrola řádek od driftu rozliší (řádkové zasazení +0,05, drift +0,01 až +0,02) a rukopis leží u driftu. **Jednotkou není řádek, je to úsek textu, který se mění pomalu po slovech** bez ohledu na hranici řádku. Dvě opravy míry: (a) první srovnání proti průměrné stránce bylo zkreslené (dvojice daleko od sebe v jednom řádku pocházejí ze stránek s dlouhými řádky, i rozdaný text dal u běhu −0,033), proto se měří proti vlastní stránce dvojice; (b) dřívější „řádek drží běh `e`“ (+0,021) dělala krajní slova řádku, která mají vlastní vysoké znaky a běhy; bez nich nic. Mez: drift po slovech dává v kontrole sám +0,01 až +0,02 (rukopis +0,005), malé řádkové nastavení pod tuhle úroveň míra nevylučuje.
+The check distinguishes line from drift (line planting +0.05, drift +0.01 to +0.02) and the manuscript lies at the drift. **The unit is not the line, it is a stretch of text that changes slowly by words** regardless of the line boundary. Two corrections of the measure: (a) the first comparison against the average page was distorted (pairs far apart in one line come from pages with long lines, even dealt text gave −0.033 for the run), therefore it is measured against the pair's own page; (b) the earlier "the line holds the run of `e`" (+0.021) was made by the edge words of the line, which have their own gallows and runs; without them nothing. Limit: the drift by words gives +0.01 to +0.02 in the check by itself (manuscript +0.005), a small line setting under this level the measure does not exclude.
 
-**`qo`/`y` + běh jako jedno nastavení** (registrováno předem; vzájemná informace modů po řádcích nad mody běhu rozdanými mezi řádky stránky): ZL −0,0017 (z −0,9), bez prvních slov −0,0025 (z −1,2). **Ne na ZL**: hypotéza z pěti řádků f66r se na 1 600 řádcích nevrátila. Vazba `qo` s vysokým znakem je vazba uvnitř slova (`qo` před `k`), ne nastavení.
+**`qo`/`y` + run as one setting** (registered in advance; mutual information of modes by lines above the modes of the run dealt between the lines of the page): ZL −0.0017 (z −0.9), without first words −0.0025 (z −1.2). **No on ZL**: the hypothesis from five lines of f66r did not return on 1,600 lines. The link of `qo` with the gallows is a link inside a word (`qo` before `k`), not a setting.
 
-**Kolik stavů:** **nerozhodnuto, protože metoda nemá rozlišení**: směs rozdělení dává nejlepší počet 17 i textu bez jakýchkoli stavů, a ze zasazených 2, 4 i 17 stavů vrací 17 (2 stavy při síle 0,5 dají 8).
+**How many states:** **undecided, because the method has no resolution**: a mixture of distributions gives the best count 17 even for text without any states, and of planted 2, 4 and 17 states it returns 17 (2 states at strength 0.5 give 8).
 
-**Záměna `k`↔`t`** (každý řádek prohozením `k`↔`t` a běhů 1↔2 srovnaný na rozdělení své stránky): **nerozhodnuto, protože kontrola neprošla**: text, jehož řádky skrytým bitem prohazují `k`↔`t`, po srovnání typy neztratil. Rukopis se proto nesoudí.
+**Swap `k`↔`t`** (every line aligned to the distribution of its page by swapping `k`↔`t` and runs 1↔2): **undecided, because the check failed**: text whose lines swap `k`↔`t` by a hidden bit did not lose types after alignment. The manuscript is therefore not judged.
 
-**Stopa u sloupce se nevrátila:** s novým popisem (vzdálenost podílů sousedních řádků) jde krok znaku po řadě se změnou r +0,135 (f66r po pořadí, stejně nebo výš 0,28), −0,108 geometricky a +0,143 na f49v; dřívější r +0,33 až +0,37 se nevrátilo. Aby r 0,35 rozhodlo, je třeba 32 dvojic sousedních řádků se znakem na řadě (p 0,05), 53 (p 0,01) a 62 pro 80% sílu; f66r jich má pod 30.
+**The trace at the column did not return:** with the new description (distance of the shares of neighboring lines) the step of the column sign along the row goes with the change r +0.135 (f66r by order, the same or higher 0.28), −0.108 geometrically and +0.143 on f49v; the earlier r +0.33 to +0.37 did not return. For r 0.35 to decide, 32 pairs of neighboring lines with a sign on the row are needed (p 0.05), 53 (p 0.01) and 62 for 80% power; f66r has fewer than 30.
 
-**Verdikt S11b:** slova blízko sebe drží vysoký znak a délku běhu `e` **(platí, efekt malý)**; jednotkou je **úsek textu, ne řádek (platí s kontrolou)**; mění se pomalu po slovech a na hranici odstavce se přeruší (pododdíl níž); `qo`/`y` + běh jako jedno nastavení **ne**; počet stavů a záměna **nerozhodnuto** (metoda bez rozlišení, kontrola neprošla); se sloupcem **ne**, stopa se nevrátila.
+**Verdict S11b:** words close to each other hold the gallows and the length of the run of `e` **(holds, effect small)**; the unit is a **stretch of text, not a line (holds with a check)**; it changes slowly by words and is interrupted at a paragraph boundary (subsection below); `qo`/`y` + run as one setting **no**; the count of states and the swap **undecided** (method without resolution, check failed); with the column **no**, the trace did not return.
 
-**Meze:** držení je podíl shod, ne bity; jeho čtyři stránky drží jen vysoký znak a na změnu mezi řádky tam síla není; zda je úsek drift jednoho nastavení, nebo pomalu se měnící slovník, míra nerozliší (I394).
+**Limits:** holding is a share of matches, not bits; his four pages hold only the gallows and there is no power there for a change between lines; whether the stretch is a drift of one setting, or a slowly changing vocabulary, the measure does not distinguish (I394).
 
-**Držený vysoký znak jako stav kola:** rodina, kde pootočení tabulky plyne z vlastnosti slova před (I369, S10c), držený vysoký znak viděla jako malý odstup nad nulou pod každým pořadím abecedy; jako čtení to nevyšlo. Tím je ta možnost zavřená v podobě, ve které se zkoušela.
+**The held gallows as a wheel state:** a family where the turn of the table follows from a property of the preceding word (I369, S10c) saw the held gallows as a small gap above null under every alphabet order; as reading it did not come out. That closes the possibility in the form in which it was tried.
 
-**Co by rozhodlo dál:** počet stavů a záměnu metoda s rozlišením a kontrola, která projde; sloupec stránka s víc než 60 dvojicemi sousedních řádků se znakem na řadě.
+**What would decide further:** the count of states and the swap a method with resolution and a check that passes; the column a page with more than 60 pairs of neighboring lines with a sign on the row.
 
-[Výsledek](../data/results/2026-11-24_line_centre/README.md); FAKTA I394.
+[Result](../data/results/2026-11-24_line_centre/README.md); FAKTA I394.
 
-#### Odstavec a jeho první řádek
+#### The paragraph and its first line
 
-**Úvaha** (čtecí agentky, z předělu na hranici odstavce výš): odstavec je jednotka nastavení, daná na jeho začátku. Jeho věta k nastavení na začátku odstavce, doslova z FAKTA I340:
+**Reflection** (reading agents, from the break at the paragraph boundary above): the paragraph is a unit of setting, given at its beginning. His sentence on the setting at the beginning of a paragraph, verbatim from FAKTA I340:
 
-> !! (RemoteFox, 10. 11. 2026, o znaku přilepeném na začátek řádku) „pismeno je realne nejaky nastaveni, ktery ti rika at pretocis kola na tohle … casto byva na zacatku odstavce a kdybych to delal ja, tak si udelam nastaveni presne tam“
+> !! (RemoteFox, 10 Nov 2026, about a sign stuck to the beginning of a line) "the letter is really some kind of setting, which tells you to turn the wheels to this … it is often at the beginning of a paragraph and if I were doing it, I'd make the setting exactly there"
 
-**Co se zkoušelo:** registrováno předem. Shoda vysokého znaku dvou slov v jednom odstavci minus přes hranici odstavce při stejné vzdálenosti, s vynechanými prvními 1 až 5 slovy a s vynechaným celým prvním řádkem; jestli začátek odstavce předpovídá zbytek; jestli je hranice odstavce hranicí nastavení, nebo slovníku. Kontrola rozliší hlavičku (jen první slovo `p`/`f`, zmizí po prvním slově) od nastavení drženého celým odstavcem (zůstane i bez prvního řádku, +0,085, z +22).
+**What was tried:** registered in advance. The match of the gallows of two words in one paragraph minus across the paragraph boundary at the same distance, with the first 1 to 5 words omitted and with the whole first line omitted; whether the beginning of a paragraph predicts the rest; whether the paragraph boundary is a boundary of setting, or of vocabulary. The check distinguishes a header (only the first word `p`/`f`, disappears after the first word) from a setting held by the whole paragraph (remains even without the first line, +0.085, z +22).
 
-| v odstavci minus přes hranici, vysoký znak | všechna slova | bez 1. slova | bez 5 prvních | bez prvního řádku |
+| in paragraph minus across boundary, gallows | all words | without 1st word | without first 5 | without first line |
 |---|---|---|---|---|
-| ZL | +0,0385 (z +15,1) | +0,0289 | +0,0318 (z +9,7) | +0,0004 (z +0,1) |
-| ZL A | +0,0261 | +0,0216 | +0,0250 | +0,0145 (z +1,8) |
-| ZL B | +0,0432 | +0,0319 | +0,0341 | −0,0049 |
-| kontrola: hlavička | +0,0195 | −0,0008 | −0,0037 | −0,0098 |
-| kontrola: nastavení odstavce | +0,0992 | +0,0882 | +0,0840 | +0,0853 |
+| ZL | +0.0385 (z +15.1) | +0.0289 | +0.0318 (z +9.7) | +0.0004 (z +0.1) |
+| ZL A | +0.0261 | +0.0216 | +0.0250 | +0.0145 (z +1.8) |
+| ZL B | +0.0432 | +0.0319 | +0.0341 | −0.0049 |
+| check: header | +0.0195 | −0.0008 | −0.0037 | −0.0098 |
+| check: paragraph setting | +0.0992 | +0.0882 | +0.0840 | +0.0853 |
 
-**Na textu:** rukopis není ani hlavička, ani nastavení odstavce: prvních pět slov nestačí, ale bez celého prvního řádku předěl zmizí. **Předěl na hranici odstavce dělá celý první řádek odstavce.** Začátek odstavce zbytek nepředpovídá (první jednotka z −0,4, první slovo z +0,4, vysoký znak prvního řádku z +1,2; kontrola by držené nastavení našla 5 z 5); jen mod běhu `e` prvního řádku předpoví běh zbytku (z +5,5), a to je drift úseku. Uvnitř odstavce se první řádek zbytku nepodobá v žádné vzdálenosti. Za hlavičkou zbude jen slabá hranice slovníku (volba z +4,5, `ch`/`sh` z +5,6, celé slovo z +2,7; vysoký znak a běh nic).
+**On the text:** the manuscript is neither a header nor a paragraph setting: the first five words are not enough, but without the whole first line the break disappears. **The break at the paragraph boundary is made by the whole first line of the paragraph.** The beginning of the paragraph does not predict the rest (first unit z −0.4, first word z +0.4, gallows of the first line z +1.2; the check would find a held setting 5 of 5); only the mode of the run of `e` of the first line predicts the run of the rest (z +5.5), and that is the drift of a stretch. Inside the paragraph the first line does not resemble the rest at any distance. After the header only a weak boundary of vocabulary remains (choice z +4.5, `ch`/`sh` z +5.6, whole word z +2.7; gallows and run nothing).
 
-**Verdikt:** odstavec jako jednotka nastavení **ne s kontrolou**; v A zbývá +0,015 (z +1,8), na hranici rozhodnutí. Jeho věta o nastavení na začátku odstavce v textu oporu nedostala: první řádek je jiný, ale zbytek odstavce podle něj nastavený není.
+**Verdict:** the paragraph as a unit of setting **no with a check**; in A +0.015 remains (z +1.8), at the edge of decision. His sentence about a setting at the beginning of a paragraph received no support in the text: the first line is different, but the rest of the paragraph is not set by it.
 
-**První řádek přemapovaný** `p`→`k`, `f`→`t` (hypotéza čtecí agentky: první řádek je tentýž text psaný s `p` za `k` a `f` za `t`; registrováno předem). Kontrola: první řádek nahrazený běžným řádkem téže stránky, nebo řádkem cizí ruky, v obou `k`→`p`, `t`→`f`; po zpětném přemapování:
+**The first line remapped** `p`→`k`, `f`→`t` (hypothesis of the reading agent: the first line is the same text written with `p` for `k` and `f` for `t`; registered in advance). Check: the first line replaced by an ordinary line of the same page, or by a line of a foreign hand, in both `k`→`p`, `t`→`f`; after remapping back:
 
-| | předěl | slova zbytku stránky |
+| | break | words of the rest of the page |
 |---|---|---|
-| běžný řádek téže stránky | +0,073 → −0,002 | 0,039 → **0,967** |
-| řádek cizí ruky | +0,065 → +0,013 | 0,004 → **0,125** |
-| rukopis ZL | +0,0385 → +0,0002 | 0,015 → **0,099** |
+| ordinary line of the same page | +0.073 → −0.002 | 0.039 → **0.967** |
+| line of a foreign hand | +0.065 → +0.013 | 0.004 → **0.125** |
+| manuscript ZL | +0.0385 → +0.0002 | 0.015 → **0.099** |
 
-- **Četnosti sedí:** po přemapování předěl i rozdíl rozdělení vysokého znaku zmizí (celková vzdálenost 0,318 → 0,027); opačná mapa `p`→`t`, `f`→`k` ne (0,230, předěl +0,013).
-- **„Tentýž text“ ne:** přemapovaná slova jsou slovy vlastní stránky jen v 0,099, jako řádek cizí ruky (0,125), ne jako přemapovaný běžný řádek (0,967). Na f66r se žádné přemapované slovo nestane slovem zbytku stránky (`pdaiin` → `kdaiin`, `psheody` → `ksheody`).
-- **Co zbude po přemapování** (proti druhému řádku odstavce): delší slova (4,21 proti 3,78 jednotky), víc `ch`/`sh` (0,466 proti 0,389), první slovo začíná sám vysoký znak (`k` 0,55, `t` 0,27) místo `d o y s`.
-- **Druhá registrovaná kontrola neprošla:** totéž přemapování uprostřed odstavce zvedne podíl slov knihy skoro stejně, takže zisk slov knihy je nediagnostický a nečte se.
+- **Frequencies fit:** after remapping both the break and the difference of the gallows distribution disappear (total distance 0.318 → 0.027); the opposite map `p`→`t`, `f`→`k` does not (0.230, break +0.013).
+- **"The same text" no:** the remapped words are words of their own page only in 0.099, like a line of a foreign hand (0.125), not like a remapped ordinary line (0.967). On f66r no remapped word becomes a word of the rest of the page (`pdaiin` → `kdaiin`, `psheody` → `ksheody`).
+- **What remains after remapping** (against the second line of the paragraph): longer words (4.21 against 3.78 units), more `ch`/`sh` (0.466 against 0.389), the first word begins with the gallows itself (`k` 0.55, `t` 0.27) instead of `d o y s`.
+- **The second registered check failed:** the same remapping in the middle of a paragraph raises the share of book words almost equally, so the gain of book words is non-diagnostic and is not read.
 
-**Verdikt:** „`p`/`f` místo `k`/`t` v četnostech“ **platí**; „tentýž text s vyměněnými písmeny“ **ne s kontrolou**. První řádek je jiný obsah psaný s `p`/`f`. Mez: podíl slov stránky závisí na velikosti jejího slovníku; kontrola bere cizí ruku, ne „jiný druh textu“ obecně.
+**Verdict:** "`p`/`f` in place of `k`/`t` in frequencies" **holds**; "the same text with swapped letters" **no with a check**. The first line is a different content written with `p`/`f`. Limit: the share of words of a page depends on the size of its vocabulary; the check takes a foreign hand, not "a different kind of text" in general.
 
-**Otevřené:** první řádek odstavce jako nadpis (jméno nebo popisek věci, ne pokračování textu stránky). Rozhodlo by, jestli jsou přemapovaná slova prvních řádků častěji slovy popisků (popisky rostlin a postav) než slova běžných řádků, proti řádkům cizí ruky jako nule.
+**Open:** the first line of a paragraph as a heading (a name or label of a thing, not a continuation of the text of the page). It would be decided by whether the remapped words of first lines are more often words of labels (labels of plants and figures) than words of ordinary lines, against lines of a foreign hand as the null.
 
-[Výsledek](../data/results/2026-11-24_paragraph_unit/README.md); FAKTA I395, I396.
+[Result](../data/results/2026-11-24_paragraph_unit/README.md); FAKTA I395, I396.
 
-### S12. Jeden postup pro A i B; `-edy`
+### S12. One procedure for A and B; `-edy`
 
-**Úvaha** (kacířky, K4, bourá P9 a P8): kolo, jak je nakreslené, píše koncovky s `o` (`oteeody`, `karody`); B má pravidlo navíc nebo jiné kolo, `-edy` je podmínka postupu, ne díra v kole.
+**Reflection** (heretic, K4, knocks down P9 and P8): the wheel, as drawn, writes endings with `o` (`oteeody`, `karody`); B has an extra rule or a different wheel, `-edy` is a condition of the procedure, not a hole in the wheel.
 
-**Co se zkoušelo:** kmeny před `-edy` v B proti kmenům před `-eody` v A, `-eol`, `-eey` (kosinová podobnost), bez nuly; počet koncovek po řádcích f66r.
+**What was tried:** stems before `-edy` in B against stems before `-eody` in A, `-eol`, `-eey` (cosine similarity), without null; count of endings by lines of f66r.
 
-**Na slovech:** kmeny před `-edy` jsou stejně podobné kmenům před `-eody` (0,910) jako před `-eol` (0,907) a `-eey` (0,894); nic nevyčnívá. Kolo navíc není čisté A: píše `e` před `d` (`kedar`, `dkedar`, `rkedam`, `chedaiin`), což A skoro nedělá. Na f66r: `-eody` : `-edy` je na `f66r.50` až `.53` 0 : 9, na `.54` a `.55` 7 : 1, na celé stránce 21 : 42, na jeho čtyřech stránkách 34 : 99.
+**On words:** stems before `-edy` are as similar to stems before `-eody` (0.910) as to those before `-eol` (0.907) and `-eey` (0.894); nothing stands out. The wheel is moreover not pure A: it writes `e` before `d` (`kedar`, `dkedar`, `rkedam`, `chedaiin`), which A almost does not do. On f66r: `-eody` : `-edy` is on `f66r.50` to `.53` 0 : 9, on `.54` and `.55` 7 : 1, on the whole page 21 : 42, on his four pages 34 : 99.
 
-**Verdikt:** návrh **ne** (bez kontroly); **varování platí** (prostý počet): I290 stojí na řádku, kde text píše koncovku, kterou kolo má, a o řádcích s `-edy` nic neříká. Postup se nesmí ladit jen na `f66r.54`. Předáno do S1. Směr je tím dořešený; jestli je `-edy` rys jazyka B, nebo postupu, rozhodne až postup, který čte oba jazyky.
+**Verdict:** the proposal **no** (without check); **the warning holds** (a plain count): I290 stands on a line where the text writes an ending that the wheel has, and says nothing about lines with `-edy`. The procedure must not be tuned only on `f66r.54`. Handed on to S1. The direction is thus settled; whether `-edy` is a feature of language B, or of the procedure, will be decided only by a procedure that reads both languages.
 
 FAKTA I371.
 
-### S13. Délka běhu `e` a počet `i` jako nosič
+### S13. The length of the run of `e` and the count of `i` as a carrier
 
-**Úvaha** (inventury, zeď P10): kánon bere běh `e` jako opakovaný znak a počet `i` mimo rodinu `a` maže. I219 a I220 ukázaly, že počet `e` a `i` jde se stránkou. Kolik o délce řekne nejbližší okolí?
+**Reflection** (inventories, wall P10): the canon takes the run of `e` as a repeated sign and erases the count of `i` outside the family `a`. I219 and I220 showed that the count of `e` and `i` goes with the page. How much does the nearest surroundings say about the length?
 
-**Co se zkoušelo:** křížová entropie délky na vynechaných stránkách po znaku před, znaku za a místě ve slově (free share = kolik entropie zbude); nula délky rozdané mezi běhy téhož okolí. Registrace předem; zasazený nosič (1,03 až 1,07, 4 ze 4), pravopis (0,05 až 0,16, 0 ze 4), nastavení stránky (z 30 až 140, 4 ze 4). První sonda měla kontrolu stránky špatně postavenou, opraveno před registrací.
+**What was tried:** cross-entropy of the length on held-out pages by the sign before, the sign after and the place in the word (free share = how much entropy remains); null length dealt between runs of the same surroundings. Registration in advance; planted carrier (1.03 to 1.07, 4 of 4), orthography (0.05 to 0.16, 0 of 4), page setting (z 30 to 140, 4 of 4). The first probe had the page check built wrong, fixed before the registration.
 
-**Na slovech:** okolí ubere délce běhu `e` jen 4 až 16 % entropie (free share A 0,96, B 0,84), počtu `i` v rodině `a` polovinu (0,50 až 0,57, rozhoduje konec `n`/`r`). Za `ch`/`sh` skoro vždy jedno `e` (B `ch_d` 1 508 / 123), za `k`/`t` je délka volná (B `k_y` 202 / 592 / 81, entropie 0,9 až 1,26 bitu). V B nese délka stránku (z 8,8), předchozí běh v řádku (z 3,5) a zbytek slova (z 3,1). Běh 2+ za `k`/`t` v prvním slově řádku: B +0,146 (z 5,5), A +0,10 (z 2,0). `f66r.54`: `qokeeody` (běh 2), `qokeody` (1), `qokeody` (1), `qokeeody` (2); `f66r.55` `ykeeody` (2): okolí, stránka i řádek jsou u `qokeeody` a `qokeody` stejné, o jedničku nerozhodne nic z měřeného, ani předchozí běh.
+**On words:** the surroundings take from the length of the run of `e` only 4 to 16% of entropy (free share A 0.96, B 0.84), from the count of `i` in the family `a` half (0.50 to 0.57, decided by the ending `n`/`r`). After `ch`/`sh` almost always one `e` (B `ch_d` 1,508 / 123), after `k`/`t` the length is free (B `k_y` 202 / 592 / 81, entropy 0.9 to 1.26 bits). In B the length carries the page (z 8.8), the previous run in the line (z 3.5) and the rest of the word (z 3.1). Run 2+ after `k`/`t` in the first word of a line: B +0.146 (z 5.5), A +0.10 (z 2.0). `f66r.54`: `qokeeody` (run 2), `qokeody` (1), `qokeody` (1), `qokeeody` (2); `f66r.55` `ykeeody` (2): the surroundings, page and line are the same for `qokeeody` and `qokeody`, nothing measured decides the one, not even the previous run.
 
-**Verdikt: platí s mezí**: délka běhu `e` za vysokým znakem je volná vůči okolí, ne pravopis.
+**Verdict: holds with a limit**: the length of the run of `e` after a gallows is free with respect to the surroundings, not orthography.
 
-**Meze:** „volné vůči okolí“ není nosič otevřeného textu, náhodná volba písaře dá totéž; na jeho stránkách málo běhů (406).
+**Limits:** "free with respect to the surroundings" is not a carrier of plaintext, a random choice of the scribe gives the same; on his pages few runs (406).
 
-**Z lomu:** počet `e` za vysokým znakem je stav nesený řádkem; předáno do S11, kde se „první slovo je zvláštní“ v jiné definici nepotvrdilo. Rozdíl obou čísel je vysvětlený (u S11): +0,146 platí pro slova, kde za vysokým znakem `e` je; mezi všemi slovy s vysokým znakem je to +0,029. Směr je tím dořešený.
+**From the break:** the count of `e` after a gallows is a state carried by the line; handed on to S11, where "the first word is special" in a different definition was not confirmed. The difference of the two numbers is explained (at S11): +0.146 holds for words where `e` exists after the gallows; among all words with a gallows it is +0.029. The direction is thus settled.
 
-[Výsledek](../data/results/2026-11-24_run_length/README.md); FAKTA I382.
+[Result](../data/results/2026-11-24_run_length/README.md); FAKTA I382.
 
-### S14. Znaky v lavici: co znamenají a proč
+### S14. Signs in the bench: what they mean and why
 
-**Úvaha** (jeho; dřív 14. 11. „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant“). Hledání ukázalo, že lavice jako pokyn padla sedmkrát; agentka kola proto položila jinou otázku: nese lavice volbu, nebo je to pravopis? Drží, že lavice je tvar běhu `e` u vysokého znaku (I215), stojí na začátku běhu `e` (I173) a na začátku slova se řídí koncem předchozího (I330).
+**Reflection** (his; earlier 14 Nov "you keep ignoring cth and other benches; they tell you something. a setting, a different disc than normal, another quadrant"). The search showed that the bench as an instruction failed seven times; the wheel agent therefore asked a different question: does the bench carry a choice, or is it orthography? It holds that the bench is the shape of a run of `e` at a gallows (I215), stands at the beginning of a run of `e` (I173) and at the beginning of a word is governed by the end of the previous one (I330).
 
-**Co se zkoušelo:** (A) kolik bitů volby zbude po podmínkách (znak před, znak po, poloha ve slově, konec předchozího slova, poloha v řádku, stránka, jazyk) na odložených datech; kontrola na skutečných místech s vymyšlenými volbami (pravidlo, mince, půl na půl). **Kontrola prošla až na druhý pokus**: první statistika (podíl z H0) u `sh` neprošla, protože dno odhadce bylo 0,80 z H0; změna po pohledu (absolutní bity) zapsaná v registraci. (B) v rámcích slov psaných oběma způsoby, s čím lavice jde; nula lavice rozdané uvnitř rámce.
+**What was tried:** (A) how many bits of choice remain after the conditions (sign before, sign after, position in the word, end of the previous word, position in the line, page, language) on held-out data; check on real places with invented choices (rule, coin, half and half). **The check passed only on the second attempt**: the first statistic (share of H0) failed at `sh`, because the floor of the estimator was 0.80 of H0; the change after looking (absolute bits) is written in the registration. (B) in frames of words written both ways, what the bench goes with; null bench dealt inside the frame.
 
-**Na slovech** (bity na výskyt; dno čistého pravidla v závorce):
+**On words** (bits per occurrence; the floor of a pure rule in brackets):
 
-| volba | před podmínkami | po všech | jazyk A / B |
+| choice | before conditions | after all | language A / B |
 |---|---|---|---|
-| lavice s vysokým znakem | 0,711 | **0,391** (0,161) | 0,623 / 0,282 |
-| `ch` proti `ee` | 0,830 | **0,283** (0,145) | – |
-| chochol `sh` proti `ch` | 0,876 | **0,785** (0,161) | – |
-| který vysoký znak v lavici | 1,539 | nejlíp 1,418 | – |
+| bench with a gallows | 0.711 | **0.391** (0.161) | 0.623 / 0.282 |
+| `ch` against `ee` | 0.830 | **0.283** (0.145) | – |
+| crest `sh` against `ch` | 0.876 | **0.785** (0.161) | – |
+| which gallows in the bench | 1.539 | best 1.418 | – |
 
-Slovo samo nad sousedy nepřidá nic: totéž slovo se píše s lavicí i bez ní podle okolí. V 216 rámcích psaných oběma způsoby (7 253 míst): po předchozím slově na `-n/-r/-s` z +14,1, a to i u lavice uprostřed slova (+4,0); po `-y/-o` −6,7; první slovo řádku −11,8; ruka 1 +10,4, ruka 3 −7,4. Ukázky: `qokeey` 303× proti `qockhy` 18×; `chckhy` 136× proti `chkeey` 13×; na jedné stránce f54v.7 `aiin qotchy` proti f54v.10 `dal qocthy`, f17v `chol cthol` proti `dolcheey tchol`.
+The word itself adds nothing above the neighbors: the same word is written with a bench and without according to the surroundings. In 216 frames written both ways (7,253 places): after the previous word in `-n/-r/-s` z +14.1, even for a bench in the middle of a word (+4.0); after `-y/-o` −6.7; first word of a line −11.8; hand 1 +10.4, hand 3 −7.4. Examples: `qokeey` 303× against `qockhy` 18×; `chckhy` 136× against `chkeey` 13×; on one page f54v.7 `aiin qotchy` against f54v.10 `dal qocthy`, f17v `chol cthol` against `dolcheey tchol`.
 
-**Verdikt: platí zčásti**: lavice s vysokým znakem je z větší části pravopis okolí a švu, zbývá asi 0,2 bitu volby na výskyt (v A víc, v B málo); `ch` proti `ee` je pravopis; chochol `sh` proti `ch` je skoro volná volba; který vysoký znak, okolí neurčí: vysoký znak je obsah, lavice ho nemění. Šev řídí lavici všude ve slově (**platí**, rozšíření I330; výpis s nulou, bez zasazeného textu).
+**Verdict: partly holds**: the bench with a gallows is for the most part orthography of the surroundings and the seam, about 0.2 bit of choice per occurrence remains (more in A, little in B); `ch` against `ee` is orthography; the crest `sh` against `ch` is almost a free choice; which gallows, the surroundings do not determine: the gallows is content, the bench does not change it. The seam governs the bench everywhere in the word (**holds**, an extension of I330; a listing with a null, without planted text).
 
-**Meze:** dno odhadce asi 0,15 bitu; bity nad dnem jsou volba jen tehdy, když skutečný pravopis vypadá jako pravidlo z měřených buněk, stav kola je vysvětlit může; pro A a B zvlášť dno neměřené.
+**Limits:** the floor of the estimator about 0.15 bit; bits above the floor are a choice only if the real orthography looks like a rule from the measured cells, a state of the wheel may explain them; for A and B separately the floor not measured.
 
-**Z lomu:** (1) A a B používají lavici různě (v A stojí vlevo jako holý vysoký znak a řídí ji šev, v B pohltí `e` z obou stran; po rukách v S15); (2) lavice zapisuje stav ve chvíli psaní vysokého znaku; (3) informace vstupuje u chocholu `sh`.
+**From the break:** (1) A and B use the bench differently (in A it stands on the left as a bare gallows and is governed by the seam, in B it swallows `e` from both sides; by hands in S15); (2) the bench writes the state at the moment of writing the gallows; (3) information enters at the crest `sh`.
 
-**Co by rozhodlo dál:** `sh`/`ch` v řádku proti znaku sloupce f66r (nepostaveno); jestli je rozdíl A proti B jazyk, nebo ruka, je otevřené (S15).
+**What would decide further:** `sh`/`ch` in a line against the f66r column sign (not built); whether the difference of A against B is language, or hand, is open (S15).
 
-[Výsledek](../data/results/2026-11-24_bench_choice/README.md); FAKTA I383, I384.
+[Result](../data/results/2026-11-24_bench_choice/README.md); FAKTA I383, I384.
 
-### S15. `e`/`c` na místě 16 řady a lavice
+### S15. `e`/`c` at place 16 of the row and the bench
 
-**Úvaha:** jeho („e/c na kole je mozna neco uplne jinyho“; není nová, 1. 11. „Taky je na kole divné c/e … Vypadá to fakt jako začátek lavice“, 26. 10. „`e` na kole není, aspoň ne úplně čisté `e`; co jsem normalizoval jako `e`, je znak `c`“; čtení `e` rozhodl 11. 10.). Úvaha agentky kola: ZL tam čte `c` (tah lavice); lavice s vysokým znakem by pak byla složenina dvou znaků řady (místo 16 + vysoký znak z místa 7, 9 nebo 11), tedy jediné místo, kde text píše vymazanou vstupní abecedu. To je otvírák I250, který tehdy zůstal nerozhodnutý, protože kontrola neprošla ani na zasazeném.
+**Reflection:** his ("e/c on the wheel may be something completely different"; not new, 1 Nov "Also on the wheel there is a strange c/e … It really looks like the beginning of a bench", 26 Oct "`e` is not on the wheel, at least not a quite clean `e`; what I normalized as `e` is the sign `c`"; the reading `e` was decided on 11 Oct). The wheel agent's reflection: ZL reads `c` there (a bench stroke); a bench with a gallows would then be a compound of two signs of the row (place 16 + a gallows from place 7, 9 or 11), thus the only place where the text writes the erased input alphabet. That is the opener I250, which remained undecided then, because the check failed even on planted text.
 
-**Proč I250 neprošla:** ptala se, jestli písmena za lavicí pokračují položku kola, a vysoké znaky na kole pokračují do nejčastějších písmen, takže zasazený otvírák se od rozdaného kola nedal poznat. **Nová míra** se na kolo nedívá: kolik `e` lavice pohltí na které straně, podle sousedů rozepsaných tvarů téhož vysokého znaku. Otvírák má vpravo sousedy holého vysokého znaku, ligatura `e`+znak+`e` sousedy `ke`. Kontrola: kniha bez slov s lavicí, místa zasazeného tvaru přepsaná na lavici; vybrán 10 z 10 u `X`, `Xe`, `Xee`, `eX`, post hoc i `eXe`. Tvar míry se dvakrát změnil po pohledu (zapsáno v registraci).
+**Why I250 failed:** it asked whether the letters after the bench continue an item of the wheel, and the gallows on the wheel continue into the most frequent letters, so a planted opener could not be told from the dealt wheel. The **new measure** does not look at the wheel: how many `e` a bench swallows on which side, according to the neighbors of spelled-out forms of the same gallows. The opener has on the right the neighbors of a bare gallows, the ligature `e`+sign+`e` the neighbors of `ke`. Check: the book without words with a bench, places of the planted form rewritten to a bench; selected 10 of 10 for `X`, `Xe`, `Xee`, `eX`, post hoc also `eXe`. The shape of the measure changed twice after looking (written in the registration).
 
-**Na slovech** (průměrná logaritmická věrohodnost sousedů na lavici):
+**On words** (average log-likelihood of the neighbors at a bench):
 
-| | `X` | `eX` (otvírák) | `eXe` (ligatura) | vyhrává |
+| | `X` | `eX` (opener) | `eXe` (ligature) | wins |
 |---|---|---|---|---|
-| kniha (2 012 lavic) | −7,35 | −7,04 | **−6,60** | `eXe`, okraj +0,44 |
-| `k`/`t` | −7,14 | −6,81 | **−6,20** | `eXe`, +0,60 |
-| `p`/`f` | −8,72 | **−8,61** | −9,25 | nerozhodnuto |
-| jazyk A | **−5,94** | −7,09 | −8,15 | `X` |
-| jazyk B | −8,80 | −5,91 | **−5,69** | `eXe` |
+| book (2,012 benches) | −7.35 | −7.04 | **−6.60** | `eXe`, margin +0.44 |
+| `k`/`t` | −7.14 | −6.81 | **−6.20** | `eXe`, +0.60 |
+| `p`/`f` | −8.72 | **−8.61** | −9.25 | undecided |
+| language A | **−5.94** | −7.09 | −8.15 | `X` |
+| language B | −8.80 | −5.91 | **−5.69** | `eXe` |
 
-`chckhy` stojí, kde by stálo `chekey`. Vysoký znak v lavici nejblíž místu 16 (předpověď `t` > `f`/`p` > `k`): podíl lavic `t` 0,259, `f` 0,254, `p` 0,201, `k` 0,152; drží jen `t` > `k`. Nejblíž znaku před lavicí: ne (0,424 proti 0,474, z −3,0).
+`chckhy` stands where `chekey` would stand. The gallows in the bench nearest to place 16 (prediction `t` > `f`/`p` > `k`): share of benches `t` 0.259, `f` 0.254, `p` 0.201, `k` 0.152; only `t` > `k` holds. Nearest to the sign before the bench: no (0.424 against 0.474, z −3.0).
 
-![Místo 16 řady ve čtyřech čtvrtinách, výřezy z rozvinutých pásů](../data/results/2026-11-24_bench_choice/place16_quarters.jpg)
+![Place 16 of the row in four quadrants, crops from unrolled strips](../data/results/2026-11-24_bench_choice/place16_quarters.jpg)
 
-**Očima** (čtení nerozhoduje, je jeho): 2. čtvrtina zřetelný háček `c` s dlouhou stoupající příčkou bez druhého háčku; 1. čtvrtina bez uzavřeného háčku, šikmý tah a vodorovná příčka (šipka doleva); 3. a 4. vybledlý háček s příčkou. `e` ve slovech prstenců jsou háčky bez příčky; levá půlka lavice v `chety`, `tchor`, `sheky` je tvarem nejblíž místu 16 ve 2. až 4. čtvrtině.
+**By eye** (the reading does not decide, it is his): 2nd quadrant a clear hook `c` with a long rising bar without a second hook; 1st quadrant without a closed hook, a slanting stroke and a horizontal bar (arrow to the left); 3rd and 4th a faded hook with a bar. `e` in the words of the rings are hooks without a bar; the left half of the bench in `chety`, `tchor`, `sheky` is in shape nearest to place 16 in the 2nd to 4th quadrant.
 
-**Po rukách** (doplněk: táž míra a kontrola uvnitř každé ruky, strany zvlášť; všech 18 kontrol tvaru prošlo 10 z 10; `eXe` se v žádné ruce zasadit nedá, 8 až 16 lavic, takže uvnitř ruky rozhoduje rozklad na strany):
+**By hands** (addendum: the same measure and check inside each hand, sides separately; all 18 shape checks passed 10 of 10; `eXe` cannot be planted in any hand, 8 to 16 benches, so inside a hand the decomposition into sides decides):
 
-| ruka | lavic | vlevo žádné / jedno / dvě `e` | vpravo žádné / jedno / dvě `e` |
+| hand | benches | left none / one / two `e` | right none / one / two `e` |
 |---|---|---|---|
-| 1 (A) | 995 | **−2,40** / −3,27 / −5,45 | −3,15 / **−2,75** / −2,87 |
-| 2 (B) | 524 | −5,18 / **−2,87** / −3,75 | −3,69 / −3,10 / **−2,88** |
-| 3 | 402 | −4,64 / **−2,93** / −3,79 | −3,81 / −3,23 / **−2,82** |
-| 3, jen stránky A (bez síly) | 25 | **−2,33** / −3,66 / −5,14 | −3,34 / **−3,04** / −4,00 |
+| 1 (A) | 995 | **−2.40** / −3.27 / −5.45 | −3.15 / **−2.75** / −2.87 |
+| 2 (B) | 524 | −5.18 / **−2.87** / −3.75 | −3.69 / −3.10 / **−2.88** |
+| 3 | 402 | −4.64 / **−2.93** / −3.79 | −3.81 / −3.23 / **−2.82** |
+| 3, only pages A (without power) | 25 | **−2.33** / −3.66 / −5.14 | −3.34 / **−3.04** / −4.00 |
 
-Vpravo pohltí lavice `e` ve všech rukách. Vlevo dělí: v ruce 1 nepohltí nic (sousedé jako u holého `k`: `o`, začátek slova), v rukách 2 a 3 jedno `e` (sousedé `ch`, `sh`, `e`). Výhra `eXe` v celé knize a v B je tedy směs rukou; uvnitř ruky se `eX` od `eXe` rozlišit nedá. Stránky A ruky 3 jdou s rukou 1 a stránky B ruky 3 s rukou 2, to mluví pro jazyk, ne pro ruku 1; jenže A ruky 3 má jen 25 lavic. Stejně se uvnitř ruky 3 dělí i běhy `e` podle řady (S8, opakování): obě vlastnosti jdou s jazykem.
+On the right the bench swallows `e` in all hands. On the left it divides: in hand 1 it swallows nothing (neighbors as at a bare `k`: `o`, beginning of a word), in hands 2 and 3 one `e` (neighbors `ch`, `sh`, `e`). The win of `eXe` in the whole book and in B is therefore a mixture of hands; inside a hand `eX` cannot be told from `eXe`. Pages A of hand 3 go with hand 1 and pages B of hand 3 with hand 2, which speaks for language, not for hand 1; but A of hand 3 has only 25 benches. Likewise inside hand 3 the runs of `e` by the row divide (S8, repetition): both properties go with language.
 
-**Verdikt:** otvírák (znak místa 16 + vysoký znak) **ne**; lavice s vysokým znakem pohltí `e` vpravo ve všech rukách a vlevo jen v rukách 2 a 3 (jazyk B), v ruce 1 (jazyk A) stojí vlevo jako holý vysoký znak (**platí**). Je rozdíl jazyk, nebo ruka: **otevřené, protože** text jazyka A od jiné ruky než 1 se stovkou lavic v knize není. „Vysoký znak nejblíž místu 16“ **slabé**, bez nuly pořadí. `ch` jako zápis znaku místa 16 **slabé** a chochol `sh` jako 172 **ne** (S8). Čtení v kódu se tím nemění (lavice zůstává jedna jednotka mimo kolo, rozhodnutí z 23. 11.); je to důvod zkusit čtení `e`+znak+`e` jako osu u dalších rodin.
+**Verdict:** the opener (sign of place 16 + gallows) **no**; the bench with a gallows swallows `e` on the right in all hands and on the left only in hands 2 and 3 (language B), in hand 1 (language A) it stands on the left as a bare gallows (**holds**). Whether it is a difference of language or of hand: **open, because** text of language A by a hand other than 1 with a hundred benches is not in the book. "The gallows nearest to place 16" **weak**, without a null of the order. `ch` as the spelling of the sign of place 16 **weak** and the crest `sh` as 172 **no** (S8). The reading in the code does not change by it (the bench remains one unit outside the wheel, a decision of 23 Nov); it is a reason to try the reading `e`+sign+`e` as an axis in further families.
 
-**Meze:** míra srovnává sousedy, ne slova; `eXe` má jen 119 rozepsaných míst; `p`/`f` na hraně; ruce 4 a 5 a stránky A ruky 3 bez síly; výřezy z rozvinutých pásů, ne ze skenu v plném rozlišení.
+**Limits:** the measure compares neighbors, not words; `eXe` has only 119 spelled-out places; `p`/`f` on the edge; hands 4 and 5 and pages A of hand 3 without power; crops from unrolled strips, not from the scan in full resolution.
 
-[Výsledek s oběma doplňky](../data/results/2026-11-24_bench_choice/README.md); FAKTA I385 (rozhodnutí k I250, zúžené po rukách).
+[Result with both addenda](../data/results/2026-11-24_bench_choice/README.md); FAKTA I385 (decision on I250, narrowed by hands).
 
-### S16. Čtenář: zpětná operace musí být z textu jasná
+### S16. The reader: the reverse operation must be clear from the text
 
-**Úvaha:** jeho („pri desifrovani ctenar musi provadet reverzni operaci a _musi_ byt jasny co ma na kole kam vybrat / namapovat / udelat“). Úvaha agentky kola: čtenář má jen napsané slovo a znak sloupce; kus slova najde na r1, r3 nebo r4 a po paprsku přečte znak řady = písmeno ve vstupní abecedě (proto ji text nepíše). Kus proto musí mít na kole jediné místo, nebo ho musí zjednoznačnit nastavení řádku, a to by byla práce sloupce. Taková tabulka v repu nebyla.
+**Reflection:** his ("when deciphering the reader must perform the reverse operation and it _must_ be clear what on the wheel to pick / map / do and where"). The wheel agent's reflection: the reader has only the written word and the column sign; he finds a piece of the word on r1, r3 or r4 and reads along the ray the sign of the row = the letter in the input alphabet (hence the text does not write it). A piece must therefore have a single place on the wheel, or the setting of the line must disambiguate it, and that would be the work of the column. Such a table was not in the repo.
 
-**Co se zkoušelo:** tabulka slovo → rozklady → místa kusu → znaky řady pro f66r a jeho tři další stránky; tři čtenáři (střed kusu, hlava položky, konec položky); co by muselo říct nastavení řádku (čtvrtina, půlka, prstenec, prstenec + čtvrtina, otočení disku); proud znaků z jednoznačných kusů a baterie. Nula kolo rozdané `matched`, slova stránky rozdaná mezi řádky, znak sloupce rozdaný mezi řádky. Kontrola zasazenou latinou.
+**What was tried:** a table word → decompositions → places of the piece → signs of the row for f66r and his three other pages; three readers (middle of the piece, head of the item, end of the item); what the setting of a line would have to say (quadrant, half, ring, ring + quadrant, turn of a disc); a stream of signs from unambiguous pieces and the battery. Null the wheel dealt `matched`, words of a page dealt between lines, the column sign dealt between lines. Check with planted Latin.
 
-**Na slovech:** f66r má 289 slov, 18 mimo kolo (všechna s lavicí); jednoznačné čtení má 32 / 19 / 18 slov (podle čtenáře), ostatní jeho stránky 3 až 15 %. Kus s jediným místem: `qok` / `qo` / `q` (r1 `qokar`) → `l` čtvrté čtvrtiny; `eeody` / `eody` (r4 `oteeody`) → `169v` čtvrté; `ky` (r4 `sheky`) → `x` čtvrté; `or` (r3 `tchor`) → `170` třetí; `ched` (r3 `chedaiin`) → `170` druhé. Nejednoznačné jsou krátké kusy (`o` 23 míst pod 13 znaky, `d` 20 míst pod 14). Kus s víc místy nikdy neleží dvakrát pod stejným znakem řady, ale rozdané kolo dá skoro totéž (geometrie 51 / 31 / 36 položek proti 68 místům, ne záměr). `f66r.54` čte `l 169v | l 169v | l 169v | d | v | l 169v`. Žádná jedna informace na řádek celý řádek nepřečte (chybí medián 33,6 / 37,4 / 16,9 bitu na řádek); se sloupcem nic (p 0,25 až 0,99, obě přiřazení).
+**On words:** f66r has 289 words, 18 outside the wheel (all with a bench); an unambiguous reading has 32 / 19 / 18 words (by reader), the other pages of his 3 to 15%. A piece with a single place: `qok` / `qo` / `q` (r1 `qokar`) → `l` of the fourth quadrant; `eeody` / `eody` (r4 `oteeody`) → `169v` of the fourth; `ky` (r4 `sheky`) → `x` of the fourth; `or` (r3 `tchor`) → `170` of the third; `ched` (r3 `chedaiin`) → `170` of the second. Short pieces are ambiguous (`o` 23 places under 13 signs, `d` 20 places under 14). A piece with several places never lies twice under the same sign of the row, but the dealt wheel gives almost the same (geometry of 51 / 31 / 36 items against 68 places, not intent). `f66r.54` reads `l 169v | l 169v | l 169v | d | v | l 169v`. No single piece of information per line reads the whole line (missing median 33.6 / 37.4 / 16.9 bits per line); with the column nothing (p 0.25 to 0.99, both assignments).
 
-**Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele:** ze 17 písmen dá na jednom prstenci a čtvrtině jen 6 až 12 různých kusů u celé položky, 10 až 17 u hlavy, 9 až 17 u konce. Zasazený text takového pisatele se nepřečte ani s pravým prstencem a čtvrtinou (59 / 94 / 58 slov z 271 / 271 / 173). Číst jde jen pisatele, který bere kus jednoznačný pod svým znakem (238 z 238, 263 z 265, 169 ze 170), a to je krok výběru navíc.
+**The literal procedure "letter → sign of the row → item above it → piece" is not simple even for a writer:** of 17 letters it gives on one ring and quadrant only 6 to 12 different pieces for a whole item, 10 to 17 for the head, 9 to 17 for the end. Planted text of such a writer cannot be read even with the true ring and quadrant (59 / 94 / 58 words of 271 / 271 / 173). Only a writer who takes a piece unambiguous under his sign can be read (238 of 238, 263 of 265, 169 of 170), and that is an extra step of selection.
 
-**Pokračování z lomu:**
+**Continuation from the break:**
 
-- **H2 (otočení disku s prstenci 3 a 4 proti řadě jako nastavení řádku):** nejlepší z 68 zastávek ubere řádku ~1 bit; součet 992,7 bitu proti rozdanému kolu 965,2 až 1 022,9 a slovům přeházeným mezi řádky 989,7 až 996,7; nejlepší zastávka většinou jedna pro celou stránku; zvláštní znaky sloupce žádný skok (p 0,05 až 1,00 v 36 testech). Ze stavby kola je vidět proč: nejednoznačné kusy (`o d y l che`) mají víc míst na jednom disku a otočení je nesjednotí; kusů s místy na dvou discích je jen 7 až 10 a rozdané kolo jich má stejně. **Kontrola nemá sílu**: tajné otočení se najde samo nejlepší v 0 až 1 ze 32 řádků.
-- **H1 (slovo nese jedno písmeno v jednom jednoznačném kusu, rám je pravopis):** jednoznačný kus má jen 215 z 1 084 až 290 z 1 066 slov; kus vysvětlí rám jen o málo víc než kus rozdaný (1,82 proti 1,92 až 2,24 bitu); proud jednoznačných kusů baterie nečte (C z 0,8 / −2,5 / −0,2), zasazený text stejného tvaru čte (z 3,5 až 6,8). U čtenáře „hlava“ je 122 z 290 znaků `s`, všechno `dy` z `dydas`.
+- **H2 (turn of the disc with rings 3 and 4 against the row as the setting of a line):** the best of 68 stops takes ~1 bit from a line; the sum 992.7 bits against the dealt wheel 965.2 to 1,022.9 and words shuffled between lines 989.7 to 996.7; the best stop mostly one for the whole page; special signs of the column no jump (p 0.05 to 1.00 in 36 tests). From the construction of the wheel it is visible why: ambiguous pieces (`o d y l che`) have more places on one disc and the turn does not unify them; pieces with places on two discs are only 7 to 10 and the dealt wheel has the same number. **The check has no power**: a secret turn finds itself best in 0 to 1 of 32 lines.
+- **H1 (a word carries one letter in one unambiguous piece, the frame is orthography):** an unambiguous piece has only 215 of 1,084 to 290 of 1,066 words; the piece explains the frame only a little more than a dealt piece (1.82 against 1.92 to 2.24 bits); the stream of unambiguous pieces the battery does not read (C z 0.8 / −2.5 / −0.2), planted text of the same shape it does (z 3.5 to 6.8). For the reader "head" 122 of 290 signs are `s`, all `dy` from `dydas`.
 
-**Verdikt:** čtenář po paprsku v nakreslené poloze **ne s kontrolou**; H1 **ne s kontrolou**; H2 **nerozhodnuto, protože kontrola nemá sílu**: verdikt nezní „otočení není“, ale „otočení nemůže být to, co čtenáři chybí“.
+**Verdict:** the reader along the ray in the drawn position **no with a check**; H1 **no with a check**; H2 **undecided, because the check has no power**: the verdict does not say "there is no turn", but "the turn cannot be what the reader is missing".
 
-**Meze:** kolo bez otočení mimo H2; rozklad na nejméně kusů; lavice s vysokým znakem mimo kolo; osy čtenáře rozhodla agentka; proud pro baterii krátký (kontrola na téže délce prošla).
+**Limits:** wheel without a turn except in H2; decomposition into the fewest pieces; bench with a gallows outside the wheel; the axes of the reader decided by the agent; the stream for the battery short (the check at the same length passed).
 
-**Otevřené, co by rozhodlo dál** (nepostavené): nastavení jako „k-tý výskyt kusu po směru od zobáčku“ nebo směr čtení; písmeno nese jen skupina vysokého znaku (čtenář, který bere jen kusy s `k t p f`); `-dy` je značka konce slova, ne písmeno.
+**Open, what would decide further** (not built): the setting as "the k-th occurrence of a piece along the direction from the beak" or the direction of reading; the letter is carried only by the gallows group (a reader that takes only pieces with `k t p f`); `-dy` is a mark of the end of a word, not a letter.
 
-[Výsledek](../data/results/2026-11-24_reader_table/README.md); FAKTA I377, I378, I379.
+[Result](../data/results/2026-11-24_reader_table/README.md); FAKTA I377, I378, I379.
 
-## Co z toho drží pohromadě
+## What holds it together
 
-- **Mezera je pravidlo a slovo s `l` uprostřed jsou dvě slova** (S2): jednotka opisu je kus, ne slovo mezi mezerami. Mezera za `l` je písařova; `y` vpředu je začátek slova na místě `o`.
-- **Míry „otisku kola“ směr kolo → kniha nedokládají** (S3): kolo se v nich chová jako vzorek kruhového textu knihy. Vlastní je mu jen řada a polarita hranic nesená značkami.
-- **Mapa, kde do slova vstupuje informace, a co je pravopis:**
+- **The space is a rule and the word with `l` in the middle is two words** (S2): the unit of copying is a piece, not the word between spaces. The space after `l` is the scribe's; a `y` at the front is the beginning of a word in the place of `o`.
+- **The "imprint of the wheel" measures do not support the direction wheel → book** (S3): the wheel in them behaves as a sample of a circular text of the book. Its own is only the row and the polarity of boundaries carried by marks.
+- **A map of where information enters a word, and what is orthography:**
 
-| vstupuje (okolí neurčí) | pravopis (okolí určí) |
+| enters (the surroundings do not determine) | orthography (the surroundings determine) |
 |---|---|
-| první pozice před `k`/`t`: `o` / `y` / `qo` / nic, 0,99 z 1,13 bitu (S11) | lavice s vysokým znakem z větší části, zbývá ~0,2 bitu (S14) |
-| který vysoký znak, 1,54 bitu (S14) | `ch` proti `ee` (S14) |
-| délka běhu `e` za vysokým znakem (S13) | jedno `e` za `ch`/`sh` (S13) |
-| chochol `sh` proti `ch`, 0,78 bitu (S14) | mezera, ze 0,88 až 0,90 (S2); mezera za `l` (S2) |
+| first position before `k`/`t`: `o` / `y` / `qo` / nothing, 0.99 of 1.13 bits (S11) | the bench with a gallows for the most part, ~0.2 bit remains (S14) |
+| which gallows, 1.54 bits (S14) | `ch` against `ee` (S14) |
+| length of the run of `e` after a gallows (S13) | one `e` after `ch`/`sh` (S13) |
+| crest `sh` against `ch`, 0.78 bit (S14) | space, from 0.88 to 0.90 (S2); space after `l` (S2) |
 
-- **Mez baterie** (S10): všechna „ne“ členů bez stavu souzených nulou `words` jsou slepá ke každé šifře slovo za slovo; slabičný kód baterie nevidí nikdy.
-- **Doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele** (S16); čtenář po paprsku čte jednoznačně jen malou část slov a žádná jedna informace na řádek to nespraví.
-- **První vazba pořadí řady na text** (S8): řada f57v omezuje běhy `e` v jazyce A líp než přeskládané řady, i na obou půlkách A; s výhradou, že hypotéza vznikla na A, kontrola prošla ve druhé registraci a v B je vazba slabá.
-- **Co po měření zbylo z „nastavení“:** v textu je pomalý drift vysokého znaku a délky běhu `e` po slovech (I394, I390, I388, I382) a první řádek odstavce jako jiný režim (I395, I396, I321). **Žádná jednotka nastavení se v textu nenašla**: ani řádek (S11b), ani odstavec (S11b, pododdíl). Z kola se jako jedna informace na řádek nenašlo nic: ani čtvrtina, půlka, prstenec či otočení disku (I377, I378), ani sloupec jako zápis změn neseného stavu (I391).
+- **Limit of the battery** (S10): all the "no" of members without state judged by the null `words` are blind to every word-by-word cipher; a syllable code the battery never sees.
+- **The literal procedure "letter → sign of the row → item above it → piece" is not simple even for a writer** (S16); the reader along the ray reads unambiguously only a small part of the words and no single piece of information per line fixes that.
+- **The first link of the order of the row to the text** (S8): the row of f57v constrains the runs of `e` in language A better than rearranged rows, also on both halves of A; with the reservation that the hypothesis arose on A, the check passed in the second registration and in B the link is weak.
+- **What remained of "setting" after the measurement:** in the text there is a slow drift of the gallows and of the length of the run of `e` by words (I394, I390, I388, I382) and the first line of a paragraph as a different regime (I395, I396, I321). **No unit of setting was found in the text**: neither the line (S11b), nor the paragraph (S11b, subsection). From the wheel nothing was found as one piece of information per line: neither quadrant, half, ring nor turn of a disc (I377, I378), nor the column as a record of changes of carried state (I391).
 
-> ?? Úvaha agentky kola o „klíči řádku“ v tom znění padla, protože jednotkou není řádek. Zbývá z ní jen věta: pozice, které úsek drží (který vysoký znak, délka běhu `e`), jsou tytéž, kde do slova vstupuje informace (mapa výš).
+> ?? The wheel agent's reflection about a "line key" in that wording failed, because the unit is not the line. All that remains of it is one sentence: the positions that a stretch holds (which gallows, length of the run of `e`) are the same where information enters a word (map above).
 
-## Co z toho mění, jak se bude hledat dál
+## What this changes in how the search goes on
 
-Ne verdikty, ale důsledek pro další měření a rodiny úloh; každý řádek stojí na faktu výš.
+Not verdicts, but a consequence for further measurements and task families; every row stands on a fact above.
 
-| | změna | proč | směr |
+| | change | why | direction |
 |---|---|---|---|
-| a | text rozříznutý po `l` jako osa textu: každé měření „po slově“ a každý čtenář se stavem zkusit i na něm; v mezích I369 nezkoušená osa | slovo s `l` uprostřed jsou dvě slova bez mezery (I374) | S2 |
-| b | lavice čtená jako `e`+znak+`e` vpravo všude, vlevo jen v rukách 2 a 3 (jazyk B), jako osa čtení vedle dnešního „jedna jednotka mimo kolo“; čtení v kódu se tím nemění, rozhodnutí z 23. 11. platí; v mezích I369 nezkoušená osa | I385 | S15 |
-| c | první řádek odstavce vést zvlášť nebo ven; v mezích I369 nezkoušená osa | je to jiný režim a jiný obsah (I395, I396, I321) | S11b |
-| d | nula, která vidí šifru bez stavu slovo za slovo, existuje (`inside`, `chain`); soudit proti oběma; členové bez pootočení ve starých rodinách rukopis nečtou | I386, I397 | S10 |
-| e | volba `o` / `y` / `qo` / nic před `k`, `t` jako místo, kde vstupuje informace, spolu s vysokým znakem, délkou běhu `e` a chocholem | I388, I383, I382 | S11, S13, S14 |
-| f | obsah 6 až 7 bitů na slovo jako omezení generátorů | I389 | S10 |
-| g | míry „otisku kola“ nedokládají směr kolo → kniha; srovnávat proti `matched` a proti cizím kruhovým textům | I373 | S3 |
-| h | doslovný postup „písmeno → znak řady → položka nad ním → kus“ není prostý ani pro pisatele; postup musí mít krok výběru | I377 | S16 |
-| i | tři kontroly generátoru od začátku: `q` jen před `o`, slova o jedné jednotce, rozpad po `l`; žvatlání jako opakování v řádku, ne řetěz editací | I389, I390 | S10 |
-| j | na I380 se nic nestaví, dokud neprojde na textu, který při vzniku hypotézy nikdo neviděl | I380 | S8 |
+| a | text cut after `l` as an axis of the text: every measurement "by word" and every reader with a state to try also on it; within the limits of I369 an untried axis | the word with `l` in the middle is two words without a space (I374) | S2 |
+| b | the bench read as `e`+sign+`e` on the right everywhere, on the left only in hands 2 and 3 (language B), as a reading axis next to today's "one unit outside the wheel"; the reading in the code does not change by it, the decision of 23 Nov holds; within the limits of I369 an untried axis | I385 | S15 |
+| c | lead the first line of a paragraph separately or leave it out; within the limits of I369 an untried axis | it is a different regime and a different content (I395, I396, I321) | S11b |
+| d | a null that sees a word-by-word cipher without state exists (`inside`, `chain`); judge against both; members without a turn in the old families do not read the manuscript | I386, I397 | S10 |
+| e | the choice `o` / `y` / `qo` / nothing before `k`, `t` as the place where information enters, together with the gallows, the length of the run of `e` and the crest | I388, I383, I382 | S11, S13, S14 |
+| f | content of 6 to 7 bits per word as a constraint on generators | I389 | S10 |
+| g | the "imprint of the wheel" measures do not support the direction wheel → book; compare against `matched` and against foreign circular texts | I373 | S3 |
+| h | the literal procedure "letter → sign of the row → item above it → piece" is not simple even for a writer; the procedure must have a selection step | I377 | S16 |
+| i | three checks of a generator from the start: `q` only before `o`, one-unit words, breakup after `l`; babble as a repetition within a line, not a chain of edits | I389, I390 | S10 |
+| j | nothing is built on I380 until it passes on text that nobody saw when the hypothesis arose | I380 | S8 |
 
-## Nepostavené
+## Not built
 
-Co tahle linie pojmenovala a nikdo neudělal, s tím, co by to rozhodlo:
+What this line named and nobody did, with what it would decide:
 
-- **Kódovník „hlavička + tělo“ s prvním řádkem odstavce jako nadpisem** (S11b, I396): rozhodl by test, jestli jsou přemapovaná slova prvních řádků častěji slovy popisků než slova běžných řádků, proti řádkům cizí ruky.
-- **Míra pro široké výseče u sloupce** (S4, I391): srovnává jen rozdíly mezi stavy sousedních řádků; rozhodla by ±4 a celou čtvrtinu, pokud na ní projde kontrola.
-- **I380 na neviděném textu** (S8): v jazyce A žádný neviděný text není (hypotéza vznikla na celém A); neviděné je jen B a tam vyšla slabě (p 0,099). Na jeho čtyřech stránkách včetně f58r je změřeno (p 0,044, opravené 0,107: slabé).
-- **Počet stavů a záměna hodnot** (S11b, I394): metoda, která počet stavů na zasazeném textu vrátí, a kontrola záměny, která projde.
-- **Nastavení jako „k-tý výskyt kusu po směru od zobáčku“ nebo směr čtení** (S16, z I378): čtenář, který tak čte, proti `matched`.
-- **Písmeno nese jen skupina vysokého znaku; `-dy` jako značka konce slova** (S16, z I379): čtenář, který bere jen kusy s `k t p f`, a proud bez `-dy`.
-- **Osa „text rozříznutý po `l`“ u čtenářů se stavem** (S2, I374): tytéž rodiny na rozříznutém textu.
-- **Úhly nápisů středu v datech kola** (S4, T165): srovnání dvou zdrojů úhlu a jedna pravda v komponentě.
+- **Coder "header + body" with the first line of a paragraph as a heading** (S11b, I396): decided by a test of whether the remapped words of first lines are more often words of labels than words of ordinary lines, against lines of a foreign hand.
+- **A measure for wide sectors at the column** (S4, I391): compares only differences between the states of neighboring lines; it would decide ±4 and the whole quadrant, if the check passes on it.
+- **I380 on unseen text** (S8): in language A there is no unseen text (the hypothesis arose on the whole of A); unseen is only B and there it came out weakly (p 0.099). On his four pages including f58r it is measured (p 0.044, corrected 0.107: weak).
+- **Count of states and swap of values** (S11b, I394): a method that returns the count of states on planted text, and a swap check that passes.
+- **The setting as "the k-th occurrence of a piece along the direction from the beak" or the direction of reading** (S16, from I378): a reader that reads that way, against `matched`.
+- **The letter is carried only by the gallows group; `-dy` as a mark of the end of a word** (S16, from I379): a reader that takes only pieces with `k t p f`, and a stream without `-dy`.
+- **Axis "text cut after `l`" for readers with a state** (S2, I374): the same families on the cut text.
+- **Angles of the center inscriptions in the wheel data** (S4, T165): a comparison of two sources of the angle and one truth in a component.
 
-## Co zůstává otevřené
+## What remains open
 
-| otázka | co by ji rozhodlo |
+| question | what would decide it |
 |---|---|
-| proč je vstupní abeceda na r2 i r4 (S5) | r4 není klíč v pořadí ani sloupec; jiné čtení r4 (rozklad položek na znaky, 170/172 jako jeden znak) nezkoušené |
-| co určuje, kolik znaků z položky se vezme (S1) | tvar, který nakreslené kolo od `matched` odliší; do té doby se plná rodina nestaví |
-| `qokeeody` proti `qokeody` (S1, S13) | v S1 o tom rozhodne druhé písmeno na `d`/`l`; z okolí, stránky ani řádku nic; rozhodl by postup, který kotvu napíše a od `matched` se odliší |
-| šifra slovo za slovo, kde slovo drží tolik symbolů jako latinské slovo písmen (S10) | řez po jednotkách proti nulám `inside` a `chain` (Rozdělané) |
-| je rozdíl lavice v A proti B jazyk, nebo ruka (S14, S15) | text jazyka A od jiné ruky než 1 se stovkou lavic; v knize není |
-| jsou běhy `e` podle řady a lavice bez `e` vlevo v A jeden mechanismus (S8, S15) | jedna druhou nevysvětluje; rozhodl by postup, který v A napíše obojí |
-| drží vazba řady na `e` i v B se `sh` na jeho místě (S8) | registrace laděná na jedné půlce B a souzená na druhé |
-| drží I380 na textu, který nikdo neviděl (S8) | nečeká na nic od něj: f58r je v jeho čtení a změřené (p 0,044, opravené 0,107: slabé); neviděné je jen B (p 0,099); I380 zůstává s výhradou a nestaví se na něm |
-| sloupec s výsečí ±4 a celou čtvrtinou (S4) | míra, která srovnává jen rozdíly mezi stavy sousedních řádků a tím ruší velikost i překryv množin po ruce; nepostavená |
-| úzká podrodina z f66r na f49v (S4) | stránka se sloupcem a se silou na tuto podrodinu; f49v ji nemá (26 řádků) |
-| je krok znaku sloupce po řadě spojený se změnou mezi řádky (S11b) | stopa se s novým popisem nevrátila; rozhodlo by aspoň 53 až 62 dvojic sousedních řádků se znakem na řadě, f66r jich má pod 30 |
-| je první řádek odstavce nadpis (S11b) | jsou přemapovaná slova prvních řádků častěji slovy popisků než slova běžných řádků, proti řádkům cizí ruky jako nule |
-| kolik stavů má to, co úsek drží, a jsou stavy záměnou hodnot (S11b) | metoda, která počet stavů na zasazeném textu vrátí, a kontrola záměny, která projde |
-| úhly nápisů středu v datech kola (S4; T165) | srovnat dva zdroje úhlu, které se liší o 15 až 19°, a dát do komponenty jednu pravdu s testem |
-| co přepíná `k`/`t` po řádku (S11) | schod, nebo plynule; nese volba před `k`/`t` totéž co třída E/A |
-| proč `f`/`p` na kole leží po půlkách řady (S4, S7) | proti nulám platí slabě; v textu stojí `f`/`p` skoro jen na prvních řádcích odstavců a volba jde s rukou a jazykem; co z toho plyne pro postup, neví nikdo |
-| čím nastavení zjednoznační čtení (S16) | čtenář „k-tý výskyt kusu po směru od zobáčku“, čtenář jen kusů s vysokým znakem, `-dy` jako značka konce |
-| osa „text rozříznutý po `l`“ pro čtenáře se stavem (S2) | táž rodina jako I369 na textu rozříznutém po `l`; v mezích I369 nezkoušené |
-| jeho „otisk části kola“ (S3) | jiná míra než celá slova; čtvrtiny se v S7 od rozdaného kola neodlišily |
+| why the input alphabet is on both r2 and r4 (S5) | r4 is not a key in order nor the column; a different reading of r4 (decomposition of items into signs, 170/172 as one sign) untried |
+| what determines how many signs of an item are taken (S1) | a form that distinguishes the drawn wheel from `matched`; until then the full family is not built |
+| `qokeeody` against `qokeody` (S1, S13) | in S1 it is decided by the second letter on `d`/`l`; from the surroundings, page or line nothing; it would be decided by a procedure that writes the anchor and differs from `matched` |
+| a word-by-word cipher where a word holds as many symbols as a Latin word letters (S10) | a cut by units against nulls `inside` and `chain` (Unfinished) |
+| is the difference of the bench in A against B language, or hand (S14, S15) | text of language A by a hand other than 1 with a hundred benches; not in the book |
+| are the runs of `e` by the row and the bench without `e` on the left in A one mechanism (S8, S15) | one does not explain the other; it would be decided by a procedure that writes both in A |
+| does the link of the row to `e` hold in B too with `sh` in its place (S8) | a registration tuned on one half of B and judged on the other |
+| does I380 hold on text that nobody saw (S8) | it waits for nothing from him: f58r is in his reading and measured (p 0.044, corrected 0.107: weak); unseen is only B (p 0.099); I380 remains with a reservation and nothing is built on it |
+| the column with sector ±4 and the whole quadrant (S4) | a measure that compares only differences between the states of neighboring lines and thereby cancels both the size and the overlap of the at-hand sets; not built |
+| the narrow subfamily from f66r on f49v (S4) | a page with a column and with power for this subfamily; f49v does not have it (26 lines) |
+| is the step of the column sign along the row connected with a change between lines (S11b) | the trace did not return with the new description; at least 53 to 62 pairs of neighboring lines with a sign on the row would decide it, f66r has fewer than 30 |
+| is the first line of a paragraph a heading (S11b) | are the remapped words of first lines more often words of labels than words of ordinary lines, against lines of a foreign hand as the null |
+| how many states has what a stretch holds, and are the states a swap of values (S11b) | a method that returns the count of states on planted text, and a swap check that passes |
+| angles of the center inscriptions in the wheel data (S4; T165) | compare two sources of the angle that differ by 15 to 19°, and put one truth with a test into the component |
+| what switches `k`/`t` along a line (S11) | a step, or smoothly; does the choice before `k`/`t` carry the same as the class E/A |
+| why `f`/`p` lie on the wheel by halves of the row (S4, S7) | against nulls it holds weakly; in the text `f`/`p` stand almost only on the first lines of paragraphs and the choice goes with the hand and the language; what follows from it for the procedure, nobody knows |
+| by what the setting disambiguates the reading (S16) | reader "k-th occurrence of a piece along the direction from the beak", reader of pieces with a gallows only, `-dy` as an end mark |
+| axis "text cut after `l`" for readers with a state (S2) | the same family as I369 on text cut after `l`; within the limits of I369 untried |
+| his "imprint of part of the wheel" (S3) | a measure other than whole words; quadrants in S7 did not distinguish from the dealt wheel |
 
-Otázky na něj:
+Questions for him:
 
-> ?? Které `v` je zobáček disku s prstenci 3 a 4? Kód teď kreslí `v` prstence 3 (S4, S16).
+> ?? Which `v` is the beak of the disc with rings 3 and 4? The code now draws the `v` of ring 3 (S4, S16).
 
-> ?? `x` ve sloupci f66r: znamená „přepni na další disk“, nebo je to značka konkrétního disku? (S4; `x` stojí za 169, 172 a `o`.)
+> ?? `x` in the f66r column: does it mean "switch to the next disc", or is it a mark of a specific disc? (S4; `x` stands for 169, 172 and `o`.)
 
-> ?? Jsou glyfy nápisů ve středu kola zrcadlové (nesouměrné tahy `k`, `y`, `f`), a kterým směrem jdou paprskové nápisy (`aralarar`, `okeely`, `ocfhor`, `okear`, `arkaldy`): od středu ven, nebo dovnitř? Data kola směr paprskových nápisů nemají (S4).
+> ?? Are the glyphs of the inscriptions in the center of the wheel mirrored (asymmetric strokes `k`, `y`, `f`), and in which direction do the ray inscriptions go (`aralarar`, `okeely`, `ocfhor`, `okear`, `arkaldy`): from the center outward, or inward? The wheel data do not have the direction of the ray inscriptions (S4).
 
-## Rozdělané
+## Unfinished
 
-Tohle k 24. 11. 2026 nedoběhlo; výsledek se doplní.
+This had not finished by 24 Nov 2026; the result will be added.
 
-- **Šifra slovo za slovo s řezem po jednotkách** (S10): drží ji agentka kola; slovo drží tolik symbolů jako latinské slovo písmen, souzená proti nulám `inside` a `chain`, na čtyřech osách textu: kánon; lavice jako `e`+znak+`e`; text rozříznutý po `l`; bez prvních řádků odstavců.
+- **A word-by-word cipher with a cut by units** (S10): held by the wheel agent; a word holds as many symbols as a Latin word letters, judged against nulls `inside` and `chain`, on four axes of the text: canon; bench as `e`+sign+`e`; text cut after `l`; without the first lines of paragraphs.
 
-## Kde to je
+## Where it is
 
-- Výsledky: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [wordwise_null](../data/results/2026-11-24_wordwise_null/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
-- FAKTA I370 až I397 (řádky této linie); zvlášť I369, výsledek druhé linie: [last_orders](../data/results/2026-11-24_last_orders/README.md).
+- Results: [count_cuts](../data/results/2026-11-24_count_cuts/README.md), [spaces_rule](../data/results/2026-11-24_spaces_rule/README.md), [joint_spaces](../data/results/2026-11-24_joint_spaces/README.md), [foreign_circles](../data/results/2026-11-24_foreign_circles/README.md), [e_placeholder](../data/results/2026-11-24_e_placeholder/README.md), [e_placeholder_repeat](../data/results/2026-11-24_e_placeholder_repeat/README.md), [write_order](../data/results/2026-11-24_write_order/README.md), [run_length](../data/results/2026-11-24_run_length/README.md), [battery_limits](../data/results/2026-11-24_battery_limits/README.md), [codebook_unit](../data/results/2026-11-24_codebook_unit/README.md), [wordwise_null](../data/results/2026-11-24_wordwise_null/README.md), [codebook_state](../data/results/2026-11-24_codebook_state/README.md), [line_plan](../data/results/2026-11-24_line_plan/README.md), [line_centre](../data/results/2026-11-24_line_centre/README.md), [paragraph_unit](../data/results/2026-11-24_paragraph_unit/README.md), [column_state](../data/results/2026-11-24_column_state/README.md), [ring4_column](../data/results/2026-11-24_ring4_column/README.md), [bench_choice](../data/results/2026-11-24_bench_choice/README.md), [reader_table](../data/results/2026-11-24_reader_table/README.md).
+- FAKTA I370 to I397 (the lines of this line of work); I369 separately, the result of the second line: [last_orders](../data/results/2026-11-24_last_orders/README.md).

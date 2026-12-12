@@ -1,280 +1,280 @@
-# Loupání obálky: způsoby a škrtání
+# Peeling the envelope: ways and crossing out
 
-Stav k 10. 11. 2026 večer. Navazuje na [Loupání obálky](loupani_obalky.md). Slova a položky v abecedě kola, f66r v jeho čtení z papíru. Jeho slova jsou v rámečcích doslova s časem (chat agentky kola, 10. 11. 2026); všechno ostatní je shrnutí a čtení agentky kola (Fable 5.2), které on nepotvrdil. Nic z toho není verdikt proti nule: je to čtení toho, co kolo dovolí.
+State as of the evening of 10 Nov 2026. Continues [Peeling the envelope](loupani_obalky.md). Words and items in the wheel alphabet, f66r in his reading from paper. His words are in boxes verbatim with the time (chat of the wheel agent, 10 Nov 2026); everything else is a summary and reading of the wheel agent (Fable 5.2), which he did not confirm. None of it is a verdict against a null: it is a reading of what the wheel allows.
 
-![Kolo na f57v, sken s latinkou nad každým slovem](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+![The wheel on f57v, scan with Latin letters above every word](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
-## O co jde
+## What it is about
 
-> !! (RemoteFox, ~18:40) „samozřejmě že pokud si u každého slova otočíš všechny disky jak chceš, tak ti vždycky vyjde něco že. moje představa je něco ve stylu po každém slově otočím tenhle disk o písmeno a tenhle o dva, nebo tak něco (jasný pattern, co se bude opakovat na celou řádku), ne po každém slově otočím všechny disky náhodně.“
+> !! (RemoteFox, ~18:40) "of course if you turn all discs however you want for every word, something will always come out right. my idea is something in the style of after every word i turn this disc by a letter and this one by two, or something (a clear pattern that repeats for the whole line), not after every word i turn all discs randomly."
 
-> !! (RemoteFox, ~18:50) „ty patterny můžou být asi složitější, speciálně pokud se tam používá nějaký autokey ala nastavím disk na poslední písmeno předchozího slova, nebo tak něco. ale nemá smysl testovat úplně volné; nejde mi ani tak o to otestovat všechny možné patterny, ideálně bych chtěl nějaký constrain solver nebo nápady jak eliminovat možnosti až ti zbydou jen ty co je vidět že se v textu používají.“
+> !! (RemoteFox, ~18:50) "those patterns can probably be more complicated, especially if some autokey is used, like i set the disc to the last letter of the previous word, or something. but there is no point testing completely free ones; i am not so much after testing all possible patterns, ideally i would want some constraint solver or ideas how to eliminate possibilities until you are left only with those that are visibly used in the text."
 
-Z toho postup, který nepotřebuje předem vědět, jak se kolo mezi slovy točí:
+From this a procedure that does not need to know in advance how the wheel turns between words:
 
-1. **Každé slovo dostane všechny způsoby**, jak ho kolo napíše: z jednoho až tří kusů prstenců, všechny uříznuté při jedné poloze kola.
-2. **Slovo s jediným způsobem je kotva**: říká, kde kolo v tu chvíli stálo.
-3. **Mezi sousedy se škrtá.** Mezi dvěma slovy se smí otočit nejvýš jeden disk, ostatní stojí. Způsob, ke kterému se od sousedů takhle nedá dojít, vypadává.
-4. **Co zbyde, je stopa nastavení**, slovo za slovem. Teprve na té má smysl hledat pevný krok, autoklíč nebo otevřený text.
+1. **Every word gets all the ways** in which the wheel writes it: from one to three pieces of rings, all cut at one position of the wheel.
+2. **A word with a single way is an anchor**: it says where the wheel stood at that moment.
+3. **Between neighbours it is crossed out.** Between two words at most one disc may turn, the others stand. A way that cannot be reached from the neighbours like this drops out.
+4. **What remains is a trace of the setting**, word by word. Only on that does it make sense to look for a fixed step, an autokey or a plaintext.
 
-## Jaké kolo
+## What wheel
 
-- **Tři díly:** prstence 1 a 2 jsou základ a stojí, prstenec 3 je jeden disk, prstenec 4 druhý (`12|3|4`).
+- **Three parts:** rings 1 and 2 are the base and stand, ring 3 is one disc, ring 4 the other (`12|3|4`).
 
-> !! (RemoteFox, ~16:41) „s dvema diskama to das asi jen tezko, ta ilustrace dole na 66 naznacuje ze disky jsou 3; jeden staticky, a dva na tom. je to jen teorie, takze je ok pocitat s dvouma, ale teoreticky taky muzou byt 4 ze“
+> !! (RemoteFox, ~16:41) "with two discs you can hardly do it probably, the illustration at the bottom of 66 suggests that there are 3 discs; one static, and two on it. it is just a theory, so it is ok to count with two, but theoretically there can be 4 right"
 
-> !! (RemoteFox, ~18:30) „jo, určitě se nenastavují na uhel, ale na znak.“
+> !! (RemoteFox, ~18:30) "yeah, they are definitely not set to an angle, but to a sign."
 
-- **Řez:** značka jednoho disku leží na znaku položky jiného disku a dělí ji na kus před značkou a kus za ní; znak pod značkou se vynechá. Bere se kus před, kus za, nebo celá položka.
-- **Nit není potřeba.**
+- **Cut:** a mark of one disc lies on a sign of an item of another disc and divides it into a piece before the mark and a piece after it; the sign under the mark is left out. One takes the piece before, the piece after, or the whole item.
+- **A thread is not needed.**
 
-> !! (RemoteFox, ~16:27) „no, tohle je teorie. mozna zadna nit neni. ja nevim; jen pro poradek, neznam reseni. … mozna jak rotujes tak mas na necem zobacek a uriznes nejakou cast podle toho kde je zobacek? idk“
+> !! (RemoteFox, ~16:27) "well, this is a theory. maybe there is no thread. i dont know; just for order, i dont know the solution. … maybe as you rotate you have a beak on something and you cut off some part according to where the beak is? idk"
 
-> !! (RemoteFox, ~16:30) „hele a znova rikam ze to nemusi byt zobacek. treba je to pismeno co oznacujeme jako "x", nebo 169v; zadani neni jestli tam sedi zobacek, ale jestli tam sedi neco.“
+> !! (RemoteFox, ~16:30) "listen and i say again that it does not have to be a beak. maybe it is the letter that we denote as "x", or 169v; the question is not whether a beak sits there, but whether something sits there."
 
-- **Která značka řeže, na třech discích nerozhoduje.** Když dvě části slova řežou značky mezi různými dvojicemi disků, posun značky po jejím disku jen otočí celý obraz: napíše se totéž, jen se nastavení jinak jmenuje. Proto se „sedí tam něco“ takhle testovat nedá a proto se tu neříká, která značka to je. Volí se jen **zapojení**: který disk nese značku řezající který prstenec (šestnáct možností; čísla níž jsou pro zapojení 1,2,2,0, tedy prstenec 1 řeže značka prstence 3, prstence 2 a 3 značka prstence 4, prstenec 4 značka základu).
+- **Which mark cuts does not decide on three discs.** When two parts of a word are cut by marks between different pairs of discs, a shift of a mark along its disc only turns the whole picture: the same is written, only the setting is named differently. That is why "something sits there" cannot be tested like this and why it is not said here which mark it is. Only the **wiring** is chosen: which disc carries the mark that cuts which ring (sixteen possibilities; the numbers below are for the wiring 1,2,2,0, that is ring 1 is cut by the mark of ring 3, rings 2 and 3 by the mark of ring 4, ring 4 by the mark of the base).
 
-## Ř. 5 na f66r je pevný bod
+## L. 5 on f66r is a fixed point
 
 `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`
 
-| slovo | způsobů | po škrtání | co zbylo |
+| word | ways | after crossing out | what remained |
 |---|---|---|---|
-| `qokeeody` | 1 | 1 | `qok` z `qokar` (prstenec 1, značka na `a`) + `eeody` z `oteeody` (prstenec 4, značka na `t`) |
-| `qokeody` | 1 | 1 | `qok` z `qokar` (značka na `a`) + `eody` z `oteeody` (značka na první `e`) |
-| `qokeody` | 1 | 1 | totéž |
-| `qokar` | 22 | 7 | mezi nimi `qok` z `qokar` + `ar` z `teodar` (prstenec 4, značka na `d`) |
-| `sheky` | 23 | 1 | celá položka `sheky` prstence 4 |
-| `qokeeody` | 1 | 1 | jako první slovo |
-| `okedy` | 23 | 16 | řada se před ním trhá |
+| `qokeeody` | 1 | 1 | `qok` from `qokar` (ring 1, mark on `a`) + `eeody` from `oteeody` (ring 4, mark on `t`) |
+| `qokeody` | 1 | 1 | `qok` from `qokar` (mark on `a`) + `eody` from `oteeody` (mark on the first `e`) |
+| `qokeody` | 1 | 1 | the same |
+| `qokar` | 22 | 7 | between them `qok` from `qokar` + `ar` from `teodar` (ring 4, mark on `d`) |
+| `sheky` | 23 | 1 | the whole item `sheky` of ring 4 |
+| `qokeeody` | 1 | 1 | as the first word |
+| `okedy` | 23 | 16 | the row breaks before it |
 | `kodary` | 7 | 7 | |
 
-- `qokeeody` a `qokeody` mají na celém kole jediný způsob. Nikdo ho nevybral, jiný není.
-- Z nich škrtání určí `sheky`: z 23 způsobů zbyde ten, kde se bere celá položka `sheky`. Ta stojí na prstenci 4 mezi `teodar` a `oteeody`.
-- Značka na prstenci 1 se u pěti určených slov nehne (`qokar` uprostřed má sedm způsobů, jeden z nich ji nechá stát; stojí na `a` v `qokar`; na témž paprsku je `d` čtvrté čtvrtiny řady). Pod druhou značkou chodí prstenec 4 po sousedních položkách `oteeody`, `teodar`, `sheky`.
-- Znaky pod druhou značkou jdou po slovech `t`, `e`, `e`, `d`, (`sheky` celé), `t`. Pevný krok to není.
+- `qokeeody` and `qokeody` have a single way on the whole wheel. Nobody chose it, there is no other.
+- From them the crossing out determines `sheky`: of 23 ways the one remains where the whole item `sheky` is taken. It stands on ring 4 between `teodar` and `oteeody`.
+- The mark on ring 1 does not move for the five determined words (`qokar` in the middle has seven ways, one of them lets it stand; it stands on `a` in `qokar`; on the same ray is `d` of the fourth quadrant of the row). Under the second mark ring 4 goes along the neighbouring items `oteeody`, `teodar`, `sheky`.
+- The signs under the second mark go along the words `t`, `e`, `e`, `d`, (`sheky` whole), `t`. It is not a fixed step.
 
-> !! (RemoteFox, ~18:50) „ř 5 nebude náhoda, je to specifické chování … naopak to chce najít nastavení rotací takové, kdy ti to bude vycházet i u dalších řádků.“
+> !! (RemoteFox, ~18:50) "l 5 will not be a coincidence, it is specific behaviour … on the contrary you want to find a setting of rotations such that it also works out for other lines."
 
-> !! (RemoteFox, ~18:50) „bacha na to že je rozdíl mezi loupáním poslední vrstvy slupky (kde se to píše na kole a jak) a celým během. to kolo se musí nějak používat pro šifrování; to co popisuješ mi trochu odpovídá na to že nastavuješ zobáček třeba na kole 3 na znak kola 2 co chceš zašifrovat, nebo tak něco. tzn možná detekuješ že do toho leze ten cleartext, což způsobuje rotace kola a pak z něj leze ciphertext s těmahle skokama? jen teorie.“
+> !! (RemoteFox, ~18:50) "careful that there is a difference between peeling the last layer of the skin (where it is written on the wheel and how) and the whole run. that wheel has to be used somehow for encryption; what you describe corresponds a bit to the idea that you set a beak, say on wheel 3, to the sign of wheel 2 that you want to encrypt, or something. i.e. maybe you detect that the cleartext crawls into it, which causes rotations of the wheel and then the ciphertext crawls out of it with these jumps? just a theory."
 
-## Celé stránky
+## Whole pages
 
-Zapojení 1,2,2,0, slovo nejvýš ze tří kusů, lavice jako pokyn (níž).
+Wiring 1,2,2,0, a word of at most three pieces, a bench as an instruction (below).
 
-| stránka | slov a úseků | bez způsobu | řada se uvnitř řádků trhá | s jediným způsobem, před → po škrtání | nejdelší řada bez přetržení |
+| page | words and sections | without a way | the row breaks inside lines | with a single way, before → after crossing out | longest row without a break |
 |---|---|---|---|---|---|
-| f66r | 287 | 65 | na 128 z 255 míst | 26 → 58 | 7 |
-| f80r | 473 | 63 | na 173 z 430 míst | 32 → 80 | 11 |
-| f85r1 | 355 | 70 | na 146 z 320 míst | 36 → 64 | 11 |
-| f85r2 | 112 | 23 | na 39 z 90 míst | 8 → 13 | 6 |
+| f66r | 287 | 65 | at 128 of 255 places | 26 → 58 | 7 |
+| f80r | 473 | 63 | at 173 of 430 places | 32 → 80 | 11 |
+| f85r1 | 355 | 70 | at 146 of 320 places | 36 → 64 | 11 |
+| f85r2 | 112 | 23 | at 39 of 90 places | 8 → 13 | 6 |
 
-(f66r v tabulce běžela ještě se slovy s lavicí jako nenapsatelnými.)
+(f66r in the table was still run with words with a bench as unwritable.)
 
-- Škrtání ubere zhruba polovinu způsobů (f66r: 4 324 na 1 991).
-- Ř. 5 f66r je zvláštní tím, že tři slova tam mají jediný způsob sama od sebe. Nejdelší určený úsek to není: tři slova za sebou, pak `qokar` se sedmi způsoby, pak další dvě. Pět určených slov za sebou má f66r ř. 11 (`qopchy qoty chedaiir chees kardy`) a f85r1 ř. 23 (`yteody ypar ches aiin chol`), čtyři f80r ř. 35 (`shedy qol shedy qokain`); tam je ale určí až sousedé.
-- Čtvrtinu až pětinu slov nenapíše žádný způsob a řada se trhá na 40 až 50 % míst. Tvar „až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
-- Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 dává `q`, `qo`, `qok`, `qoka` podle toho, jestli značka stojí na `o`, `k`, `a` nebo `r`; `she` jde ze `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` a `che` z `chety` a `chedaiin` prstence 3.
+- Crossing out removes roughly half of the ways (f66r: 4,324 to 1,991).
+- L. 5 of f66r is special in that three words there have a single way by themselves. It is not the longest determined section: three words in a row, then `qokar` with seven ways, then two more. Five determined words in a row are on f66r l. 11 (`qopchy qoty chedaiir chees kardy`) and f85r1 l. 23 (`yteody ypar ches aiin chol`), four on f80r l. 35 (`shedy qol shedy qokain`); there, however, they are determined only by neighbours.
+- A quarter to a fifth of the words are written by no way and the row breaks at 40 to 50 % of places. So the shape "up to three pieces at one position, one disc between words" does not write the page.
+- The same places of the wheel return on all pages: `qokar` of ring 1 gives `q`, `qo`, `qok`, `qoka` depending on whether the mark stands on `o`, `k`, `a` or `r`; `she` goes from `shes` of ring 3, `dy` from `dshdy` of ring 1, `ch` and `che` from `chety` and `chedaiin` of ring 3.
 
-## Lavice jako pokyn
+## Bench as an instruction
 
-> !! (RemoteFox, ~20:40) „o lavici mame nekolik teorii; mozna je to oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni prstencu nekam jinam, idk“
+> !! (RemoteFox, ~20:40) "we have several theories about the bench; maybe it is a marking of a jump to another quadrant in ring 2, maybe it is a jump to another ring, maybe it is a setting of the rings somewhere else, idk"
 
-Lavice s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) na kole není. Čtení ji proto nebere jako kus, ale jako pokyn: slovo se píše z úseku před lavicí a z úseku za ní (`chckhy` = `ch` · lavice · `y`) a kolo se u lavice nastavuje znovu.
+A bench with a gallows (`ckh`, `cth`, `cph`, `cfh`) is not on the wheel. The reading therefore does not take it as a piece but as an instruction: the word is written from the section before the bench and from the section after it (`chckhy` = `ch` · bench · `y`) and the wheel is set anew at the bench.
 
-Na čtyřech stránkách (f66r, f58r, f49v, f85r1) je 53 lavic: `cth` 18, `ckh` 13, `cph` 10, `cfh` 3.
+On four pages (f66r, f58r, f49v, f85r1) there are 53 benches: `cth` 18, `ckh` 13, `cph` 10, `cfh` 3.
 
-| před lavicí | kolikrát | odkud to kolo má |
+| before the bench | how many times | where the wheel has it from |
 |---|---|---|
-| `ch` | 16 | jediný způsob: prstenec 3, značka na `e` hned za `ch` (`chety`, kde za tím `e` následuje `t`; stejná písmena dává i `chedaiin`) |
-| `sh` | 7 | víc způsobů |
-| `qo` | 6 | jediný způsob: `qokar` prstence 1, značka na `k` |
-| konec předchozího slova nebo začátek řádku | 11 | |
+| `ch` | 16 | single way: ring 3, mark on `e` right after `ch` (`chety`, where that `e` is followed by `t`; the same letters are given by `chedaiin`) |
+| `sh` | 7 | more ways |
+| `qo` | 6 | single way: `qokar` of ring 1, mark on `k` |
+| end of the previous word or start of a line | 11 | |
 
-- Za lavicí stojí `y` (18×), pak `dy`, `ey`, `edy`. To jsou konce se spoustou způsobů, takže poloha kola za lavicí určená není a jeho tři teorie se z těchhle stránek rozlišit nedají.
-- Lavice přichází po kmeni, který jde na kole jen z jednoho místa, a u značky tam stojí vysoký znak (u `qokar` pod ní, u `chety` hned za ní).
-- Dvě slova s lavicí jsou přesně položky kola, když se lavice přečte jako `e` + vysoký znak: `ch cth y` = `chety` (třikrát) a `sh ckh y` = `sheky` (jednou). `sh cth y` (třikrát) tak nevyjde.
+- After the bench stands `y` (18×), then `dy`, `ey`, `edy`. These are endings with lots of ways, so the position of the wheel after the bench is not determined and his three theories cannot be distinguished from these pages.
+- A bench comes after a stem that goes on the wheel from only one place, and at the mark there stands a gallows (for `qokar` under it, for `chety` right after it).
+- Two words with a bench are exactly items of the wheel when the bench is read as `e` + gallows: `ch cth y` = `chety` (three times) and `sh ckh y` = `sheky` (once). `sh cth y` (three times) does not come out so.
 
-## Okraj f66r popisuje místo na kole
+## The margin of f66r describes a place on the wheel
 
-Změřeno v nakreslené poloze kola:
+Measured in the drawn position of the wheel:
 
-| slovo z okraje | kde je na prstenci 1 | znak řady pod ním | znaky jeho bloku |
+| word from the margin | where it is on ring 1 | sign of the row under it | signs of its block |
 |---|---|---|---|
-| `saiin` | poslední položka před nulovým zobáčkem | 172 čtvrté čtvrtiny (2,4 z 2,7°) | 195 (= 172), `l` |
-| `saly` | první položka za nulovým zobáčkem | `l` a `d` první čtvrtiny | `d`, `sh` |
+| `saiin` | the last item before the zero beak | 172 of the fourth quadrant (2.4 of 2.7°) | 195 (= 172), `l` |
+| `saly` | the first item after the zero beak | `l` and `d` of the first quadrant | `d`, `sh` |
 
-- U obou slov, která jsou na kole celá, má blok znak řady, který leží pod slovem. `l` z bloku `saiin` je znak pod sousedním `saly`.
-- `qokal` takhle nevyjde: `okal` leží nad `v x k`, blok má `r t`.
-- `rary`, `dary`, `fary` jdou číst z jednoho výseku prstenců 3 a 4 (zhruba 50 až 100°): na trojce `dkedar yf aros s y`, pod tím na čtyřce `l r 171' ar o s y`. Mezi `ar` a `y` ale stojí `o s`. Vybráno po prohlédnutí.
+- For both words that are whole on the wheel, the block has a sign of the row that lies under the word. The `l` from the block of `saiin` is the sign under the neighbouring `saly`.
+- `qokal` does not come out like this: `okal` lies above `v x k`, the block has `r t`.
+- `rary`, `dary`, `fary` can be read from one sector of rings 3 and 4 (roughly 50 to 100°): on the three `dkedar yf aros s y`, under it on the four `l r 171' ar o s y`. Between `ar` and `y`, however, stand `o s`. Chosen after looking.
 
-> !! (RemoteFox, ~20:00) „ten druhej text ma mozna pointu ze to slovo tam muze byt slozeny z dvou veci, jako fary f+ary“
+> !! (RemoteFox, ~20:00) "the second text maybe has the point that the word there can be composed of two things, like fary f+ary"
 
-> !! (RemoteFox, ~20:05) „ja nevim jak bys nastavovala ten disk podle slov, ale chtelo by to zkusit“
+> !! (RemoteFox, ~20:05) "i dont know how you would set that disc according to words, but it would be worth trying"
 
-Zkouška (slovo říká, co na disku; znak říká, kam na řadě; nastavit znamená dát je nad sebe) na `dary`, `fary`, `rary` nic neukázala. Měřila ale dvoukusovými programy, které z řádku napíšou nejvýš dvě až tři slova, takže z ní „ne“ neplyne.
+A test (the word says what is on the disc; the sign says where in the row; setting means putting them above each other) on `dary`, `fary`, `rary` showed nothing. It measured, however, with two-piece programs that write at most two to three words out of a line, so no "no" follows from it.
 
-Test sloupce z 9. 11. (L28) přiřadil znaky sloupce řádkům podle výšky na skenu, ne podle jeho papírového přepisu: pět řádků (f66r.75 až 79) má jiný znak a dvě `o` od prázdných řádků jsou přilepená k sousedům.
+The column test of 9 Nov (L28) assigned the signs of the column to lines by height on the scan, not according to his paper transcription: five lines (f66r.75 to 79) have a different sign and two `o` from empty lines are stuck to neighbours.
 
-## Co předtím padlo (tentýž den)
+## What failed before (the same day)
 
-Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba „ne“:
+Two rigid shapes, both against a wheel with shuffled marks or items, both "no":
 
-- **Dvě pevné značky, jeden otočný disk** ([výsledek](../data/results/2026-11-10_knife_sieve/README.md)): nejlepší dvojice zvláštních znaků napíše 90 až 114 slov z 1 135, nejlepší dvojice značek na náhodných úhlech 77 až 116.
-- **Tři disky, dva nastavené jednou na řádek, třetí nese slova** ([výsledek](../data/results/2026-11-10_knife_hold/README.md)): nejlepší program drží na jednom nastavení řádku 236 až 241 slov z 1 135, kolo s přeházenými položkami 231 až 260.
+- **Two fixed marks, one rotating disc** ([result](../data/results/2026-11-10_knife_sieve/README.md)): the best pair of special signs writes 90 to 114 words of 1,135, the best pair of marks at random angles 77 to 116.
+- **Three discs, two set once per line, the third carries the words** ([result](../data/results/2026-11-10_knife_hold/README.md)): the best program holds on one setting of a line 236 to 241 words of 1,135, a wheel with shuffled items 231 to 260.
 
-## Co to neříká
+## What this does not say
 
-- Není tu žádná nula. Že se vracejí `qokar` a `shes`, může být jen tím, že `qok-` a `she-` jsou nejčastější začátky slov a kolo je má každý na jednom místě.
-- Počty závisí na pravidle pro znak pod značkou (vynechat), na nejvyšším počtu kusů (tři) a na tom, že kratší složení nemá přednost.
-- „Mezi slovy jeden disk“ je volba. Přísnější (disk se nehne celý řádek) i volnější podoba jdou pustit stejným nástrojem.
-- Kolik nastavení nese slovo, se neví.
+- There is no null here. That `qokar` and `shes` return may be just because `qok-` and `she-` are the most frequent starts of words and the wheel has each in one place.
+- The counts depend on the rule for the sign under the mark (leave out), on the highest count of pieces (three) and on shorter composition not having precedence.
+- "One disc between words" is a choice. A stricter form (the disc does not move for the whole line) and a looser one can be run with the same tool.
+- How many settings a word carries is not known.
 
-> !! (RemoteFox, ~19:45) „me se zda jeden znak hrozne malo, to by byl cely voynich realne par stranek textu. cekal bych spis 2-4“
+> !! (RemoteFox, ~19:45) "one sign seems terribly few to me, that would be the whole voynich really a few pages of text. i would rather expect 2-4"
 
-## Co dál
+## What next
 
-- Slova bez způsobu jedno po druhém: co jim chybí k nejbližšímu způsobu (přilepený znak jako `y` v `ykeeody`, vložený kus jako v `qotedy`, přehozený jako v `kodary`) a jestli se to chybějící opakuje.
-- Poloha kola za lavicí: bez ní se jeho tři teorie rozlišit nedají.
-- Jeho představa k vyzkoušení na určené stopě:
+- Words without a way one by one: what they lack for the nearest way (a glued-on sign like `y` in `ykeeody`, an inserted piece as in `qotedy`, a swapped one as in `kodary`) and whether the missing thing repeats.
+- The position of the wheel after a bench: without it his three theories cannot be distinguished.
+- His idea to try on a determined trace:
 
-> !! (RemoteFox, ~19:00) „co když prostě nastavíš něco (budu říkat zobáček, ale třeba to není zobáček, já si myslím že je, protože se nevyskytuje v textu, jen na kole, myslím písmeno "v") na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na "o" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš uříznout z kterého slova, prostě to jen opíšeš z těch prstenců a tak.“
+> !! (RemoteFox, ~19:00) "what if you simply set something (i will say beak, but maybe it is not a beak, i think it is, because it does not occur in the text, only on the wheel, i mean the letter "v") to the letter you want to encrypt. like you set a beak on 3 to "o" in 2. then some other beaks and rotations of other discs tell you what to cut off from which word, you just copy it from those rings and so on."
 
-## Dopsáno 11. 11.: slova bez způsobu a `q`
+## Added 11 Nov: words without a way and `q`
 
-- Na šesti stránkách (f66r, f80r, f85r1, f85r2, f58r, f49v) nemá způsob 338 slov a úseků. Právě jedna úprava pomůže 57 z nich: vypustit `ch` uvnitř slova 17×, první `q` 9× (`qotchdy` třikrát na třech stránkách), první `ch` 5×.
-- Zkusila jsem jedno uvolnění: `q` nebo `ch` na začátku slova smí mít vlastní polohu kola a ke zbytku slova se smí otočit jeden disk. Napíše to 86 ze 143 takových slov, ale nic to neurčí: po `q` se vždy musí pohnout disk 1 a skáče pokaždé jinam (`okal`, `oty`, `otey`, `opaiin`, `dydas`, `dal`, `saiin`).
-- Zbytek za `q` je skoro vždy obyčejné slovo prstence 1 začínající `o`. Hypotéza k vyzkoušení (agentka kola): `q` není kus opsaný z `qokar`, ale pokyn jako lavice.
+- On six pages (f66r, f80r, f85r1, f85r2, f58r, f49v) 338 words and sections have no way. Exactly one edit helps 57 of them: leaving out `ch` inside a word 17×, the first `q` 9× (`qotchdy` three times on three pages), the first `ch` 5×.
+- I tried one relaxation: `q` or `ch` at the start of a word may have its own position of the wheel and one disc may turn relative to the rest of the word. It writes 86 of 143 such words, but it determines nothing: after `q` disc 1 must always move and jumps elsewhere every time (`okal`, `oty`, `otey`, `opaiin`, `dydas`, `dal`, `saiin`).
+- The rest after `q` is almost always an ordinary word of ring 1 starting with `o`. A hypothesis to try (wheel agent): `q` is not a piece copied from `qokar`, but an instruction like a bench.
 
-- **Nula (na podnět druhého vlákna):** když se slova každé stránky rozdají znovu po jejích místech, určených slov je stejně (text 280, rozdané stránky 253 až 301). Určené úseky tedy pořadí slov nenese. Přetržení má text o něco míň (624 proti 653 až 700), což odpovídá tomu, že sousední slova si jsou podobná častěji než náhodná.
+- **Null (on a prompt from the second thread):** when the words of every page are dealt anew over its places, there are as many determined words (text 280, dealt pages 253 to 301). So the determined sections are not carried by the order of words. The text has somewhat fewer breaks (624 against 653 to 700), which corresponds to neighbouring words being similar more often than random ones.
 
-> !! (RemoteFox, 11. 11. ~06:20) „hele bacha taky na to ze q66 je hodne specialni stranka co asi meni nastaveni po kazdym radku - je dobra na rychly detekce, ale muze byt blba naopak ptze mozna mixuje nastaveni ani moc“
+> !! (RemoteFox, 11 Nov ~06:20) "listen careful also that q66 is a very special page that probably changes the setting after every line - it is good for quick detection, but can be bad the other way because it maybe does not mix the settings much"
 
-- **Blízcí sousedé:** 73 sousedních dvojic slov, která se liší málo (`qokeeody`→`qokeody`), proti 20 rozdáním. Jedním kusem kola se liší 32 dvojic textu, v rozdáních 28,2 (18 až 38). Záměna `k`↔`t` nepadá na jeden prstenec. Nic nad nulou; dvojic je málo.
+- **Close neighbours:** 73 neighbouring pairs of words that differ little (`qokeeody`→`qokeody`), against 20 dealings. By one piece of the wheel differ 32 pairs of the text, in the dealings 28.2 (18 to 38). A swap `k`↔`t` does not fall on one ring. Nothing above the null; there are few pairs.
 
-## Dopsáno 11. 11.: `q` jako pokyn na pevné místo
+## Added 11 Nov: `q` as an instruction to a fixed place
 
-- Zkoušený tvar: `q` není kus slova, ale pokyn. Postaví značku jednoho prstence na jeden znak kola a zbytek slova se napíše při tom nastavení. Jako cíl jsem zkusila každý znak kola (386).
-- **Ne pro tenhle tvar.** Na f66r, f58r, f49v a f85r1 začíná `q` 127 slov. Nejlepší cíl napíše 78 zbytků; nejlepší cíl stejně dlouhých obyčejných slov se stejným prvním znakem 78,7 (68 až 86). Bez f66r 47 proti 50,4. Pro `ch` totéž (143 proti 144,3).
-- **Cíl na `qokar`** napíše nejvýš 51 zbytků ze 127, podle znaku a zapojení 18 až 51. Skok na `qokar`, po kterém se zbytek napíše z téhož nastavení, text nepíše.
-- Neříká to nic o cíli, který se mění slovo od slova (poslední znak předchozího slova, znak otevřeného textu). To je další věc k vyzkoušení.
-- Podrobně: [`q` jako pokyn](../data/results/2026-11-11_orders/README.md).
+- The tried shape: `q` is not a piece of the word but an instruction. It places a mark of one ring on one sign of the wheel and the rest of the word is written at that setting. As the target I tried every sign of the wheel (386).
+- **No for this shape.** On f66r, f58r, f49v and f85r1 `q` starts 127 words. The best target writes 78 remainders; the best target of equally long ordinary words with the same first sign 78.7 (68 to 86). Without f66r 47 against 50.4. For `ch` the same (143 against 144.3).
+- **A target at `qokar`** writes at most 51 remainders of 127, by sign and wiring 18 to 51. A jump to `qokar`, after which the rest of the word is written from the same setting, the text does not write.
+- This says nothing about a target that changes word by word (the last sign of the previous word, a sign of the plaintext). That is another thing to try.
+- In detail: [`q` as an instruction](../data/results/2026-11-11_orders/README.md).
 
-## Dopsáno 11. 11.: autoklíč
+## Added 11 Nov: autokey
 
-> ?? (RemoteFox, 10. 11. ~18:50) „ty patterny můžou být asi složitější, speciálně pokud se tam používá nějaký autokey ala nastavím disk na poslední písmeno předchozího slova, nebo tak něco.“
+> ?? (RemoteFox, 10 Nov ~18:50) "those patterns can probably be more complicated, especially if some autokey is used, like i set the disc to the last letter of the previous word, or something."
 
-- Zkoušený tvar: značka jednoho prstence leží na znaku, kterým končí slovo před (na kterémkoli jeho výskytu na prstenci), a slovo se napíše při tom nastavení. Pro zbytek za `q`, za `ch` i pro celá slova, každý prstenec zvlášť.
-- Nula: tytéž klíče přeházené mezi tatáž slova.
-- **Ne pro tenhle tvar.** `q` na čtyřech stránkách: 67 / 71 / 61 / 81 slov ze 112 podle prstence, přeházené klíče 64,0 / 71,5 / 63,4 / 79,4. Celá slova: 489 / 473 / 437 / 565 z 988 proti 488,9 / 457,4 / 424,4 / 550,6 (200 losů, vše uvnitř rozsahu). Bez f66r stejně, s klíčem „první znak“ taky.
-- Jeden znak držený pro všechna slova napíše vždy víc než klíč.
-- Slabina: před `q` končí slovo v 80 případech ze 112 na `y`, takže přeházené klíče jsou skoro tytéž jako pravé. Test by viděl jen silnou vazbu.
-- Podrobně: [autoklíč](../data/results/2026-11-11_autokey/README.md).
+- The tried shape: a mark of one ring lies on the sign with which the previous word ends (on any of its occurrences on the ring) and the word is written at that setting. For the remainder after `q`, after `ch` and for whole words, each ring separately.
+- Null: the same keys shuffled among the same words.
+- **No for this shape.** `q` on four pages: 67 / 71 / 61 / 81 words of 112 by ring, shuffled keys 64.0 / 71.5 / 63.4 / 79.4. Whole words: 489 / 473 / 437 / 565 of 988 against 488.9 / 457.4 / 424.4 / 550.6 (200 draws, all inside the range). Without f66r the same, with the key "first sign" too.
+- One sign held for all words always writes more than the key.
+- A weakness: before `q` a word ends in 80 cases of 112 in `y`, so shuffled keys are almost the same as the true ones. The test would see only a strong link.
+- In detail: [autokey](../data/results/2026-11-11_autokey/README.md).
 
-## Dopsáno 11. 11.: stojí to na rozvržení kola?
+## Added 11 Nov: does it depend on the layout of the wheel?
 
-- Všechna záporná měření počítala s kolem `12|3|4` (prstence 1 a 2 spolu) a jedním zapojením značek. To je předpoklad solveru. Pustila jsem proto tentýž solver pod všemi třemi rozvrženími o třech discích, pěti pravidly pro znak pod značkou a 16 zapojeními: 240 kombinací.
-- **Na rozvržení to nestojí.** Nejlepší kombinace každého rozvržení nechá na čtyřech stránkách bez způsobu 223 (`1|2|34`), 230 (`1|23|4`) a 233 (`12|3|4`) slov z 1 175 a řada se trhá na 393 až 414 místech.
-- **Ř. 5 f66r rozvržení nevybírá.** Celý řádek bez přetržení napíše 6 kombinací z 240, pět z nich `1|23|4`. Čtyři z těch šesti jsou ale na stránkách mezi nejhoršími; dvě nejlepší jsou z různých rozvržení a obě s nejvolnějším pravidlem.
-- Rozdíly dělá volnost pravidla, ne to, které prstence drží spolu. Mez je v tvaru „všechny kusy slova při jedné poloze“.
-- Hypotéza dál (agentka kola): pětina slov bez způsobu je pod každým rozvržením skoro stejně velká. Jestli jsou to tatáž slova, je to seznam míst, kde písař dělá něco jiného.
-- Podrobně: [rozvržení](../data/results/2026-11-11_layouts/README.md).
+- All negative measurements counted with the wheel `12|3|4` (rings 1 and 2 together) and one wiring of the marks. That is an assumption of the solver. So I ran the same solver under all three layouts of three discs, five rules for the sign under the mark and 16 wirings: 240 combinations.
+- **It does not depend on the layout.** The best combination of each layout leaves on four pages without a way 223 (`1|2|34`), 230 (`1|23|4`) and 233 (`12|3|4`) words of 1,175 and the row breaks at 393 to 414 places.
+- **L. 5 of f66r does not select the layout.** The whole line without a break is written by 6 combinations of 240, five of them `1|23|4`. Four of those six are, however, among the worst on the pages; the two best are from different layouts and both with the loosest rule.
+- The differences are made by the looseness of the rule, not by which rings hold together. The limit is in the shape "all pieces of a word at one position".
+- A hypothesis further (wheel agent): a fifth of the words without a way is under every layout almost equally large. Whether they are the same words, it is a list of places where the scribe does something different.
+- In detail: [layouts](../data/results/2026-11-11_layouts/README.md).
 
-## Dopsáno 11. 11.: slova, která nejdou napsat nikdy, a `ch` uvnitř slova
+## Added 11 Nov: words that cannot be written ever, and `ch` inside a word
 
-> !! (RemoteFox, 11. 11. ~15:20) „cilem je nejak rozbalit tu obalku, pripominam. pokud slova nejdou napsat nikdy, neco nechapeme na zpusobu jak se to kolo pouziva a musime se nejak dostat k tomu jak to ma fungovat“
+> !! (RemoteFox, 11 Nov ~15:20) "the goal is to somehow unpack the envelope, i remind you. if words cannot be written ever, we do not understand something about the way the wheel is used and we have to somehow get to how it is supposed to work"
 
-- **Seznam:** 161 slov z 1 175 nenapíše žádná z 240 kombinací rozvržení, pravidla a zapojení. Skoro všechna jsou v textu jen jednou.
-- **Co mají společného:** `ch` nebo `sh` uvnitř slova má 58 % z nich, z ostatních slov 14 %. Nejčastější jediná úprava, která slovo napíše, je vypustit vnitřní `ch`.
-- **Kolo `ch` skoro nenabízí.** V textu čtyř stránek je to sedmý nejčastější znak (382 z 5 348), na kole stojí na 7 místech z 386 (`soefchees`, `pchchy`, `ofchey`, `chedaiin`, `chety`, `tchor`). Řada sedmnácti nemá `ch`, `sh` ani `q` vůbec.
-- **Bez `ch` je zbytek obyčejné slovo kola.** Ze 164 slov s `ch` uvnitř se celých napíše 40 %, bez `ch` 75 %. U ostatních znaků vynechání skoro nepomůže: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %. Drží to bez f66r, s jiným zapojením i pod jiným rozvržením.
-- **Staré čtení `ch` = `ee` to nevysvětlí:** s ním se napíše nejmíň slov (29 %).
-- Na slovech: `qok[ch]dy` 4×, `chot[ch]y` 3×, `chok[ch]y` 3×, `ok[ch]dy`, `ok[ch]ody`, `otal[ch]al`, `d[ch]ol`, `qot[ch]y`. Zbytek (`qokdy`, `okdy`, `okody`, `otalal`, `dol`, `qoty`) kolo píše běžně.
-- Čtu to tak (agentka kola), že `ch` uvnitř slova není kus opsaný z kola s okolím, ale něco přidaného k obyčejnému slovu, tak jako lavice. Co to je, z toho neplyne. Pevný krok jednoho disku na místě `ch` se neukázal, ale ten tvar ho ani neměl jak ukázat.
+- **A list:** 161 words of 1,175 are written by none of the 240 combinations of layout, rule and wiring. Almost all are in the text only once.
+- **What they have in common:** `ch` or `sh` inside the word is in 58 % of them, of the other words 14 %. The most frequent single edit that writes the word is to leave out the inner `ch`.
+- **The wheel hardly offers `ch`.** In the text of four pages it is the seventh most frequent sign (382 of 5,348), on the wheel it stands at 7 places of 386 (`soefchees`, `pchchy`, `ofchey`, `chedaiin`, `chety`, `tchor`). The row of seventeen has no `ch`, `sh` or `q` at all.
+- **Without `ch` the rest is an ordinary word of the wheel.** Of 164 words with `ch` inside, 40 % are written whole, without `ch` 75 %. For other signs leaving out hardly helps: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %. It holds without f66r, with another wiring and under another layout.
+- **The old reading `ch` = `ee` does not explain it:** with it the fewest words are written (29 %).
+- On words: `qok[ch]dy` 4×, `chot[ch]y` 3×, `chok[ch]y` 3×, `ok[ch]dy`, `ok[ch]ody`, `otal[ch]al`, `d[ch]ol`, `qot[ch]y`. The rest (`qokdy`, `okdy`, `okody`, `otalal`, `dol`, `qoty`) the wheel writes commonly.
+- I read it so (wheel agent) that `ch` inside a word is not a piece copied from the wheel with its surroundings, but something added to an ordinary word, like a bench. What it is does not follow from this. A fixed step of one disc at the place of `ch` did not show up, but that shape had no way to show it.
 
-> ?? Hypotéza k vyzkoušení (agentka kola): text má sedm glyfů, které kolo jako jednotlivé znaky nedá (`q`, `ch`, `sh`, čtyři lavice), a řada má šest zvláštních znaků, které text nepíše nikdy (`v`, `x`, 169v, 170, 171, 172). Písař možná zvláštní znak pod značkou nepíše jeho tvarem, ale jako `ch`, `sh` nebo `q`.
+> ?? A hypothesis to try (wheel agent): the text has seven glyphs that the wheel does not give as single signs (`q`, `ch`, `sh`, four benches), and the row has six special signs that the text never writes (`v`, `x`, 169v, 170, 171, 172). The scribe perhaps does not write a special sign under a mark in its shape, but as `ch`, `sh` or `q`.
 
-- Podrobně: [seznam slov](../data/results/2026-11-11_never/README.md), [`ch` vynechané](../data/results/2026-11-11_left_out/README.md), [pevný krok](../data/results/2026-11-11_stepped/README.md).
+- In detail: [list of words](../data/results/2026-11-11_never/README.md), [`ch` left out](../data/results/2026-11-11_left_out/README.md), [fixed step](../data/results/2026-11-11_stepped/README.md).
 
-## Dopsáno 11. 11.: `ch` braný z kola
+## Added 11 Nov: `ch` taken from the wheel
 
-> !! (RemoteFox, 11. 11. 17:13) „mno, ja nevim, jsou na kole, tak proste imho se z kola berou ne?“
+> !! (RemoteFox, 11 Nov 17:13) "well, i dont know, they are on the wheel, so simply imho they are taken from the wheel right?"
 
-Výklad „`ch` uvnitř slova je přidané“ z oddílu výš je jen jedno ze dvou čtení téhož čísla. Druhé: `ch` je z kola, ale z jiné polohy než zbytek slova. Hypotézu se zvláštními znaky řady proto odkládám a zkoušela jsem tohle.
+The interpretation "`ch` inside a word is added" from the section above is only one of two readings of the same number. The other: `ch` is from the wheel, but from a different position than the rest of the word. The hypothesis with special signs of the row I therefore put aside and tried this.
 
-- Kolo má `ch` na sedmi místech šesti položek: `soefchees`, `pchchy` (prstenec 1), `ofchey`, `chedaiin`, `chety`, `tchor` (prstenec 3).
-- **Kde se slovo napíše při jedné poloze kola (65 ze 164), jde `ch` v 60 slovech opsat i se sousedem:** `tch` z `tchor`, `pch` a `chy` z `pchchy`, `che` a `ched` z `chety` a `chedaiin`, `chey` z `ofchey`. To sedí s tím, že se z kola bere.
-- **Jedno otočení kola uvnitř slova napíše 93 z 99 zbylých slov.** Jenže totéž udělá u `k` (73 z 81), `t` (49 z 54) i `e` (106 ze 122). Dva úseky jsou volný tvar, napíšou skoro všechno, a mezi oběma výklady nerozhodnou.
-- U zbylých slov vychází `ch` skoro vždy jako holé `ch` ze začátku `chety` nebo `chedaiin`. To je mez solveru, ne nález: umí z položky jen celek, začátek po značku a konec od značky.
+- The wheel has `ch` at seven places of six items: `soefchees`, `pchchy` (ring 1), `ofchey`, `chedaiin`, `chety`, `tchor` (ring 3).
+- **Where the word is written at one position of the wheel (65 of 164), `ch` can in 60 words be copied together with a neighbour:** `tch` from `tchor`, `pch` and `chy` from `pchchy`, `che` and `ched` from `chety` and `chedaiin`, `chey` from `ofchey`. That fits with it being taken from the wheel.
+- **One turn of the wheel inside a word writes 93 of the 99 remaining words.** But the same is done for `k` (73 of 81), `t` (49 of 54) and `e` (106 of 122). Two sections are a free shape, they write almost everything, and between the two interpretations they do not decide.
+- For the remaining words `ch` comes out almost always as a bare `ch` from the start of `chety` or `chedaiin`. That is a limit of the solver, not a finding: it can take from an item only the whole, the start up to the mark and the end from the mark.
 
-> ?? Hypotéza k vyzkoušení (agentka kola): slovům jako `qokchdy`, `okchdy`, `chotchy` chybí kus z prostředka položky. Kolo o třech discích ho umí samo: každý prstenec leží mezi značkami dvou jiných disků, a co je mezi dvěma značkami, je kus z prostředka (`ch` z `tchor` mezi značkou na `t` a značkou na `o`). Poloha kola by tím byla určená celá, takže by se škrtalo víc.
+> ?? A hypothesis to try (wheel agent): words like `qokchdy`, `okchdy`, `chotchy` lack a piece from the middle of an item. A wheel of three discs can do it itself: every ring lies between the marks of two other discs, and what is between two marks is a piece from the middle (`ch` from `tchor` between the mark on `t` and the mark on `o`). The position of the wheel would thereby be determined whole, so more would be crossed out.
 
-- Podrobně: [odkud je `ch`](../data/results/2026-11-11_taken/README.md).
+- In detail: [where `ch` is from](../data/results/2026-11-11_taken/README.md).
 
-## Dopsáno 11. 11.: kus z prostředka mezi dvěma značkami
+## Added 11 Nov: a piece from the middle between two marks
 
-> !! (RemoteFox, 11. 11. ~17:30) „no tak updatuj solver ne?“
+> !! (RemoteFox, 11 Nov ~17:30) "well so update the solver right?"
 
-- Solver dostal čtvrtý druh kusu: co na prstenci leží mezi značkami obou jiných disků. Holé `ch` tak jde vzít z 11 míst místo jednoho (i z `tchor`, `pchchy`, `ofchey`, `soefchees`).
-- **Nepomohlo to.** Slova s `ch` uvnitř napsaná při jedné poloze kola: 65 → 67 ze 164. Členové řad bez způsobu: 257 → 252 z 1 175, přetržení 454 → 447. `qokchdy`, `okchdy`, `chotchy` se nenapíšou dál.
-- Proč: dva řezy na jedné položce určí kolo celé a `qok` z `qokar` ani `dy` z `oteeody` pak pod svými značkami neleží.
-- Tvar „všechny kusy slova při jedné poloze kola“ má dno kolem pětiny slov. Nepohnulo s ním rozvržení, pravidlo, zapojení ani kus z prostředka.
+- The solver got a fourth kind of piece: what lies on a ring between the marks of both other discs. A bare `ch` can thus be taken from 11 places instead of one (also from `tchor`, `pchchy`, `ofchey`, `soefchees`).
+- **It did not help.** Words with `ch` inside written at one position of the wheel: 65 → 67 of 164. Members of rows without a way: 257 → 252 of 1,175, breaks 454 → 447. `qokchdy`, `okchdy`, `chotchy` are still not written.
+- Why: two cuts on one item determine the wheel whole and `qok` from `qokar` or `dy` from `oteeody` then do not lie under their marks.
+- The shape "all pieces of a word at one position of the wheel" has a floor around a fifth of words. The layout, the rule, the wiring and the piece from the middle did not move it.
 
-> ?? Hypotéza k vyzkoušení (agentka kola): slovo se nepíše při jedné poloze, kolo se uvnitř slova pohne („cekal bych spis 2-4“). Volné pootočení napíše všechno, takže pohyb musí být svázaný: po opsání kusu se značka přesune na znak, který písař právě napsal, a z té polohy se opíše další kus. Autoklíč uvnitř slova, ne mezi slovy.
+> ?? A hypothesis to try (wheel agent): a word is not written at one position, the wheel moves inside the word ("i would rather expect 2-4"). A free turn writes everything, so the movement must be tied: after copying a piece the mark moves to the sign that the scribe has just written, and from that position the next piece is copied. An autokey inside a word, not between words.
 
-- Podrobně: [kus mezi značkami](../data/results/2026-11-11_between/README.md).
+- In detail: [piece between marks](../data/results/2026-11-11_between/README.md).
 
-## Dopsáno 11. 11.: hodina nápadů, jak se kolo hýbe uvnitř slova
+## Added 11 Nov: an hour of ideas on how the wheel moves inside a word
 
-> !! (RemoteFox, 11. 11. 17:54) „zkus proste X napadu, mas time budget ~ hodinu a pak mi dej nejaky shrnuti“
+> !! (RemoteFox, 11 Nov 17:54) "just try X ideas, you have a time budget ~ an hour and then give me some summary"
 
-Zkoušeno na 256 slovech, která kolo při jedné poloze nenapíše.
+Tried on the 256 words that the wheel does not write at one position.
 
-- **Autoklíč uvnitř slova: ne.** Další kus se značkou na znaku právě napsaném: podle prstence 109 / 67 / 97 / 77 slov proti 113,0 / 65,3 / 99,8 / 108,9 u klíče taženého náhodně z téhož rozdělení. Stejně u „znak, kterým kus začíná“ a „znak, který ležel pod značkou“.
-- **Pevné pootočení o znak, čtvrtku, půlku: ne.** Žádné z nich nenapíše víc slov než běžný úhel.
-- **`kch`, `tch` jako rozepsaná lavice: ne.** `ch` za vysokým znakem se chová stejně jako `ch` jinde.
-- **Znak pod značkou jako samostatný kus: slabá stopa.** Slova s `ch` uvnitř se napíšou v 51 % místo 40 % (ostatní znaky +4 až +6 bodů). U 11 z 18 nově napsaných je tím kusem právě `ch`, u `sh` 4 ze 4, u `k`, `t`, `e`, `o`, `d`, `l`, `a` dohromady 3 ze 110. Solver je tím ale volnější (způsobů čtyřikrát víc) a počty jsou malé.
+- **Autokey inside a word: no.** The next piece with the mark on the sign just written: by ring 109 / 67 / 97 / 77 words against 113.0 / 65.3 / 99.8 / 108.9 for a key drawn randomly from the same distribution. The same for "the sign with which the piece starts" and "the sign that lay under the mark".
+- **A fixed turn by a sign, a quarter, a half: no.** None of them writes more words than an ordinary angle.
+- **`kch`, `tch` as a written-out bench: no.** `ch` after a gallows behaves the same as `ch` elsewhere.
+- **The sign under the mark as a standalone piece: a weak trace.** Words with `ch` inside are written in 51 % instead of 40 % (other signs +4 to +6 points). For 11 of 18 newly written ones the piece is precisely `ch`, for `sh` 4 of 4, for `k`, `t`, `e`, `o`, `d`, `l`, `a` together 3 of 110. The solver is, however, freer by it (four times as many ways) and the counts are small.
 
-> ?? Hypotéza k vyzkoušení (agentka kola): pravidlo „znak pod značkou se vynechá“ neplatí vždy. Když pod značkou leží `ch` nebo `sh`, písař ho napíše; jinak vynechá. Sedí to k jeho větě z 8. 11., že co se stane u zobáčku, závisí na tom, co tam leží.
+> ?? A hypothesis to try (wheel agent): the rule "the sign under the mark is left out" does not always hold. When `ch` or `sh` lies under the mark, the scribe writes it; otherwise he leaves it out. It fits his sentence of 8 Nov that what happens at the beak depends on what lies there.
 
-- Podrobně: [čtyři nápady](../data/results/2026-11-11_inner/README.md).
+- In detail: [four ideas](../data/results/2026-11-11_inner/README.md).
 
-## Dopsáno 11. 11.: druhá hodina, na čem leží značky
+## Added 11 Nov: the second hour, what the marks lie on
 
-> !! (RemoteFox, 11. 11. 18:46) „ok, mas dalsi hodinu“
+> !! (RemoteFox, 11 Nov 18:46) "ok, you have another hour"
 
-- **Výpis, na čem leží která značka** (`line_ways.py marks`). Ř. 5 f66r: přes šest slov `qokeeody qokeody qokeody qokar sheky qokeeody` leží značka disku prstence 3 pořád na `d` řady a na `a` v `qokar`; hýbe se jen disk prstence 4, o jeden znak tam a zpět (`t`, 169v, 169v, …, `t`; v řadě sousedé).
-- **`q`-slova přišpendlí disk prstence 3:** `q` je na kole jen v `qokar`. Jenže 48 ze 112 `q`-slov kolo při jedné poloze nenapíše, a jsou to ta nejběžnější (`qokeedy`, `qotedy`, `qokchdy`).
-- **Který disk se mezi slovy točí, z toho nepoznám:** vypadá to na prostřední, ale slova rozdaná náhodně po stránce dávají stejná čísla. Vlastnost solveru.
-- **`-eedy` na kole není.** Kolo má `-eody` (`oteeody`), ne `-eedy` ani `-edy`. Vložit `o` nebo `e` dovnitř kusu napíše 32 slov (`chee[o]dy`, `shee[o]dy`, `qokee[o]dy`, `olkee[o]dy`).
-- **Přeskočený znak pod druhou značkou: ne.** Při poloze, která slovo s vloženým znakem píše, na tom znaku žádný zvláštní znak soustavně neleží (nejvýš u 4 z 38 slov).
-- **Všechny zvláštní znaky disku jako značky naráz: ne.** Napíšou 122 z 256 zbylých slov, stejný počet značek na náhodných znacích 121,8 (110–130).
+- **A printout of what each mark lies on** (`line_ways.py marks`). L. 5 of f66r: over six words `qokeeody qokeody qokeody qokar sheky qokeeody` the mark of the disc of ring 3 stays on `d` of the row and on `a` in `qokar`; only the disc of ring 4 moves, by one sign there and back (`t`, 169v, 169v, …, `t`; neighbours in the row).
+- **`q`-words pin down the disc of ring 3:** `q` is on the wheel only in `qokar`. But 48 of 112 `q`-words the wheel does not write at one position, and they are the most common ones (`qokeedy`, `qotedy`, `qokchdy`).
+- **Which disc turns between words I cannot tell from this:** it looks like the middle one, but words dealt randomly over the page give the same numbers. A property of the solver.
+- **`-eedy` is not on the wheel.** The wheel has `-eody` (`oteeody`), not `-eedy` or `-edy`. Inserting `o` or `e` inside a piece writes 32 words (`chee[o]dy`, `shee[o]dy`, `qokee[o]dy`, `olkee[o]dy`).
+- **A skipped sign under the second mark: no.** At the position that writes the word with the inserted sign, no special sign lies systematically on that sign (at most for 4 of 38 words).
+- **All special signs of a disc as marks at once: no.** They write 122 of the 256 remaining words, the same number of marks on random signs 121.8 (110–130).
 
-- **Jedno pootočení pro rodinu `-eedy`: ne.** 31 slov rozdělených před `dy`: nejlepší pootočení napíše 22, `dy` za náhodnými jinými začátky 21,1 (16–26).
-- **Vložit `o` nebo `e`** dovnitř kusu pomůže 18 a 14 slovům (v odrážce výš sečteno jako 32; slovo může být v obou).
+- **One turn for the family `-eedy`: no.** 31 words divided before `dy`: the best turn writes 22, `dy` after random other starts 21.1 (16–26).
+- **Inserting `o` or `e`** inside a piece helps 18 and 14 words (summed in the bullet above as 32; a word can be in both).
 
-> ?? Čtu to tak (agentka kola): krátké kusy (`dy`, `y`, `o`) leží na kole všude. Každý tvar, který je dovolí při druhé poloze, napíše skoro cokoli; každý, který je nedovolí, nenapíše pětinu slov. Další tvar naslepo nemá smysl; stojí za to projít se skenem v ruce místa, kde se text od kola liší nejmíň: `-eedy` proti `-eody` a `ch` uvnitř slova.
+> ?? I read it so (wheel agent): short pieces (`dy`, `y`, `o`) lie everywhere on the wheel. Every shape that allows them at the second position writes almost anything; every one that does not allow them fails to write a fifth of the words. Another shape blindly makes no sense; it is worth going through, with the scan in hand, the places where the text differs from the wheel the least: `-eedy` against `-eody` and `ch` inside a word.
 
-- Podrobně: [na čem leží značky](../data/results/2026-11-11_marks/README.md).
+- In detail: [what the marks lie on](../data/results/2026-11-11_marks/README.md).
 
-## Dopsáno 14. 11.: první řádek odstavce a lavice
+## Added 14 Nov: the first line of a paragraph and the bench
 
-> !! (RemoteFox, 14. 11. ~01:45) „mozna zobacky ze zacatku ukazuji na cely slova? a teprve po par krocich vznikne nejaka fragmentace?“
+> !! (RemoteFox, 14 Nov ~01:45) "maybe the beaks at the start point to whole words? and only after a few steps some fragmentation arises?"
 
-> !! (RemoteFox, 14. 11. ~04:00) „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“
+> !! (RemoteFox, 14 Nov ~04:00) "you keep ignoring cth and other benches; they tell you something. a setting, a different disc than normally, the next quadrant, something like that. it needs to be evaluated and taken into account"
 
-- **Celá slova na začátku odstavce a drobení potom: obráceně.** První řádek odstavce je z kola složený nejdrobněji: 0,508 kusu na znak proti 0,460 až 0,472 na dalších řádcích, slov z jednoho kusu 13 % proti 18 až 27 %. Drží v 17 odstavcích z 20 a proti 2 000 losům „stejný počet řádků stránky jako první řádky“ (z +3,7). Je to schod na konci prvního řádku, ne drobení krok za krokem.
-- **První řádky nejsou opis úseku prstence.** Sedí jen první tři slova f66r.50 (`daiin` + `p`, `otey` + `e d`, `ofchey` + `d`) a f86v5.7. „Položka kola a nejvýš dva znaky navíc“ je na prvním řádku 21 % slov, na dalších 24 až 27 %.
-- **Lavice** (53 na čtyřech stránkách): `k` proti `t` v lavici nemění, co ve slově následuje; `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38. Vysoký znak v lavici je tentýž znak jako mimo ni, lavice je příznak navíc.
-- **Lavice jako místo, kde se mění čtvrtina nebo disk: v rodině dvou otočných disků ne** (1 159 postupů z 13. 11., slova s lavicí se počítají, proti stejnému počtu změn na vylosovaných slovech). O čtvrtinu dál na lavici: medián z −0,38. Čtvrtiny nastavené znovu: −1,34, lavice jsou mezi nejhoršími dvěma procenty rozmístění. Disk přehozený na lavici: +1,41, vysvětlí to rozmístění lavic. Vynucený krok o čtvrtinu napíše míň slov než žádná změna (program z ř. 5: 101 proti 128, na vylosovaných místech 110,9). Bez zasazeného textu, slabé.
-- **Lavice jako nastavení (vysoký znak v ní je písmeno, které je vidět): v téže rodině taky ne.** Kus hned za lavicí by měl být ten, který disk opisuje se značkou na znaku z lavice (`k` místo 7 řady, `t` místo 11, `f`/`p` místo 9). Proti 4 080 přiřazením tří jiných znaků řady není vlastní čtení u žádného z 1 159 postupů a žádného disku mezi nejlepším procentem. Nejlepší postupy píšou po `k` i po `t` stejné `y`, `ey`, `dy`. Bez zasazeného textu, slabé.
+- **Whole words at the start of a paragraph and crumbling afterwards: the other way round.** The first line of a paragraph is composed of the wheel most finely: 0.508 pieces per sign against 0.460 to 0.472 on the following lines, words of one piece 13 % against 18 to 27 %. It holds in 17 paragraphs of 20 and against 2,000 draws "the same number of lines of the page as first lines" (from +3.7). It is a step at the end of the first line, not a crumbling step by step.
+- **First lines are not a copy of a section of a ring.** Only the first three words of f66r.50 fit (`daiin` + `p`, `otey` + `e d`, `ofchey` + `d`) and f86v5.7. "An item of the wheel and at most two extra signs" is on the first line 21 % of words, on the others 24 to 27 %.
+- **Bench** (53 on four pages): `k` against `t` in a bench does not change what follows in the word; `cph`/`cfh` stand on the first line of a paragraph 9× of 15, `ckh`/`cth` 1× of 38. A gallows in a bench is the same sign as outside it, a bench is an extra flag.
+- **Bench as a place where the quadrant or disc changes: not in the family of two rotating discs** (1,159 procedures of 13 Nov, words with a bench counted, against the same number of changes on drawn words). A quadrant further at a bench: median from −0.38. Quadrants set anew: −1.34, benches are among the worst two percent of placements. A disc swapped at a bench: +1.41, the placement of benches explains it. A forced step by a quadrant writes fewer words than no change (program from l. 5: 101 against 128, at drawn places 110.9). Without a planted text, weak.
+- **Bench as a setting (a gallows in it is a letter that is visible): in the same family also no.** The piece right after a bench should be the one that the disc copies with the mark on the sign from the bench (`k` place 7 of the row, `t` place 11, `f`/`p` place 9). Against 4,080 assignments of three other signs of the row the own reading is in none of 1,159 procedures and no disc among the best percent. The best procedures write after `k` and after `t` the same `y`, `ey`, `dy`. Without a planted text, weak.
 
-> ?? Čtu to tak (agentka kola): zbývají dvě praskliny. První řádek odstavce je jiný režim: vysoký znak tam bere místo 9 řady (`p`/`f`, osa čtvrtiny) místo 7 a 11 (`k`, `t`), i uvnitř lavice, a slova jsou vůči kolu nejdrobnější. A úseky mezi lavicemi drží jednu čtvrtinu hůř než úseky mezi vylosovanými místy; shluknutí lavic z toho vysvětlí asi třetinu.
+> ?? I read it so (wheel agent): two cracks remain. The first line of a paragraph is a different regime: a gallows takes there place 9 of the row (`p`/`f`, the axis of the quadrant) instead of 7 and 11 (`k`, `t`), also inside a bench, and the words are the finest against the wheel. And sections between benches hold one quadrant worse than sections between drawn places; the clustering of benches explains from it about a third.
 
-- Podrobně: [první řádek odstavce a výpis lavic](../data/results/2026-11-14_paragraph_start/README.md), [lavice v rodině dvou disků](../data/results/2026-11-14_dial_quarters/README.md), [lavice jako viditelné písmeno](../data/results/2026-11-14_bench_letter/README.md); běhy z 13. 11.: [dva disky nastavené písmeny](../data/results/2026-11-13_dial_sieve/README.md), [šev z jednoho nastavení](../data/results/2026-11-13_dial_seam/README.md).
+- In detail: [first line of a paragraph and a printout of benches](../data/results/2026-11-14_paragraph_start/README.md), [benches in the family of two discs](../data/results/2026-11-14_dial_quarters/README.md), [bench as a visible letter](../data/results/2026-11-14_bench_letter/README.md); runs of 13 Nov: [two discs set by letters](../data/results/2026-11-13_dial_sieve/README.md), [seam from one setting](../data/results/2026-11-13_dial_seam/README.md).
 
-## Kde to je
+## Where it is
 
-- Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
-- Výsledky s výpisy celých stránek: [způsoby a škrtání](../data/results/2026-11-10_line_ways/README.md), [dvě značky](../data/results/2026-11-10_knife_sieve/README.md), [tři disky](../data/results/2026-11-10_knife_hold/README.md).
-- Pustit na jiný řádek: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py read --pages f66r --wiring 1,2,2,0 --lines f66r.54,f66r.55` (z `data/`).
+- Tools: `scripts/box/wheel/knife.py` (a mark as a knife, positions of a wheel of three discs), `scripts/box/wheel/ways.py` (ways and crossing out), `scripts/analysis/kolo/line_ways.py` (reading lines, benches), `scripts/analysis/kolo/knife_sieve.py` (both sieves).
+- Results with printouts of whole pages: [ways and crossing out](../data/results/2026-11-10_line_ways/README.md), [two marks](../data/results/2026-11-10_knife_sieve/README.md), [three discs](../data/results/2026-11-10_knife_hold/README.md).
+- Run on another line: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py read --pages f66r --wiring 1,2,2,0 --lines f66r.54,f66r.55` (from `data/`).

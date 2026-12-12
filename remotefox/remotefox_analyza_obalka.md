@@ -1,100 +1,100 @@
-# Obálka: token jako vnější vrstva
+# Envelope: the token as the outer layer
 
-Rozhovor 1. 11. 2026 v noci. Pojem, jak se dnes dešifruje, jak by se dalo obráceně, a co se kvůli tomu staví. Slova a položky v abecedě kola. Nic tu není změřené; kde je číslo, je to počet na kole nebo v ZL.
+Conversation of the night of 1 Nov 2026. The concept, how decryption works today, how it could work in reverse, and what is being built for it. Words and items in the wheel alphabet. Nothing here is measured; where there is a number, it is a count on the wheel or in ZL.
 
-## Pojem
+## The concept
 
-> !! (RemoteFox, 1. 11. 2026) „Pokud bereme text jako ciphertext, tak ty tokeny, které ho tvoří, jsou obálka cleartextu -> latin dovnitř, nějaké operace, něco z kola, co tvoří obálku. Outer layer.“
+> !! (RemoteFox, 1 Nov 2026) "If we take the text as ciphertext, then the tokens that make it up are the envelope of the cleartext -> Latin goes in, some operations, something from the wheel that forms the envelope. Outer layer."
 
-Token rukopisu je vnější vrstva: dovnitř jde latina, projde postupem s kolem a ven leze slovo. Úkol je token rozebrat na to, co pochází z kola (obal), a na to, co nese otevřený text (náklad).
+The token of the manuscript is the outer layer: Latin goes in, passes through a procedure with the wheel and a word crawls out. The task is to take the token apart into what comes from the wheel (the wrapping) and what carries the plaintext (the payload).
 
-## Jak se dešifruje dnes (VM, floor 1)
+## How decryption works today (VM, floor 1)
 
 `scripts/wheel_vm.py`, `scripts/wheel_vm.c` (`vm_score`, `vm_decode`), `scripts/box/wheel/readback.py`.
 
-- **Vstupy:** slova stránky v kanonu (jeho čtení, kde je, jinde ZL); program (ruční postup písaře s kolem: `find`, `step`, `emit`, `mark`); pohled na kolo (prstenec, kus, tvar čáry); hledá se start abecedy na řadě (17), zobáček každého řádku (68) a počet ve značce na konci slova; jazyk je bigram latiny složené do 17 tříd řady.
-- **Párování slova s kolem:** předem se nic nerozsekává. Pro každý stav kurzoru (zobáček, prstenec, uzel, čítač) a každou ze 17 tříd se jednou pustí blok `letter`: `find` najde místo písmene na řadě a paprsek od zobáčku, `emit` vezme kus, který ta čára na prstenci řízne. Forward algoritmus pak sčítá přes všechna rozdělení slova na úseky, každý úsek musí být kus, který kolo pro to písmeno v tom stavu vydá; jeden úsek na písmeno, na konci značka (`a + c × i + n` nebo běh `e`). Před každou jednotkou kusu smí stát „cizí“ jednotky (chyba písaře, podíl ~0,1). Viterbi vrátí písmena.
-- **Je to analysis-by-synthesis:** hádá se program a nastavení, kolo se pouští dopředu a porovnává se, co sedí. Kolo samo neříká, odkud kus slova pochází; rozhodne to až domněnka o programu.
+- **Inputs:** the words of the page in the canon (his reading where it exists, elsewhere ZL); a program (the scribe's manual procedure with the wheel: `find`, `step`, `emit`, `mark`); a view of the wheel (ring, piece, shape of the line); the search is for the start of the alphabet on the row (17), the beak of every line (68) and the count in the mark at the end of the word; the language is a bigram of Latin folded into the 17 classes of the row.
+- **Pairing a word with the wheel:** nothing is cut up beforehand. For every state of the cursor (beak, ring, node, counter) and each of the 17 classes, the block `letter` is run once: `find` finds the place of the letter on the row and the ray from the beak, `emit` takes the piece that this line cuts on the ring. The forward algorithm then sums over all divisions of the word into sections, every section must be a piece that the wheel yields for that letter in that state; one section per letter, a mark at the end (`a + c × i + n` or a run of `e`). Before every unit of a piece "foreign" units may stand (scribe's error, share ~0.1). Viterbi returns the letters.
+- **It is analysis-by-synthesis:** a program and settings are guessed, the wheel is run forward and what fits is compared. The wheel itself does not say where a piece of a word comes from; only an assumption about the program decides it.
 
-**Kde v tom obálka chybí:** každá jednotka tokenu musí patřit kusu nějakého písmene, značce na konci, nebo být chyba písaře. Obal jinde než na konci slova (začátek `ot-`/`ok-`, rám `o…od`, `dy` a `m` na konci řádku) čtení buď vecpe do falešného písmene, nebo ho zaplatí jako chybu (asi 3,3 bitu za jednotku). Kontrola se zasazeným textem to nevidí, protože plant píše stejný program bez obálky navíc.
+**Where the envelope is missing in this:** every unit of a token must belong to a piece of some letter, to a mark at the end, or be a scribe's error. A wrapping elsewhere than at the end of the word (the start `ot-`/`ok-`, the frame `o…od`, `dy` and `m` at the end of a line) the reading either stuffs into a false letter or pays for it as an error (about 3.3 bits per unit). The check with a planted text does not see this, because the plant is written by the same program without an extra envelope.
 
-## Obráceně: nejdřív rozklad na kusy kola
+## In reverse: first a decomposition into pieces of the wheel
 
-> !! (RemoteFox) „Pokud přijmeme, že prostě když šifruješ, tak dáváš latinku na 2/4 kruh na kole, tak je to jasné, že? Uděláš nějaké operace, něco nějak. Tady opíšeš `daiin`, možná sem tam opíšeš jen jedno písmeno, když ti to algoritmus řekne. Jasné. Ale jak to děláš naopak?“
+> !! (RemoteFox) "If we accept that when you encrypt you simply put the Latin onto a 2/4 circle on the wheel, then it is clear, right? You do some operations, something somehow. Here you copy `daiin`, maybe now and then you copy just one letter when the algorithm tells you to. Clear. But how do you do it the other way round?"
 
-Inverzní cesta (návrh Claude, RemoteFox souhlasí): bez latiny a bez programu rozložit každý token na kusy, které na kole fyzicky stojí (položky, kusy před a za řezem, samostatné znaky), a u každého kusu, kde stojí (prstenec, místo, úhel). Vznikne svaz poloh na slovo; to je obálka. Písmeno otevřeného textu je až funkce polohy, program jen říká, jak se z polohy kusu dostat k místu na řadě. Hledání klíče pak běží nad polohami, ne nad písmeny.
+The inverse path (Claude's proposal, RemoteFox agrees): without Latin and without a program, decompose every token into pieces that physically stand on the wheel (items, pieces before and after a cut, standalone signs), and for each piece where it stands (ring, place, angle). A bundle of positions per word arises; that is the envelope. The letter of the plaintext is only a function of the position, the program just says how to get from the position of a piece to a place on the row. The search for the key then runs over positions, not over letters.
 
-- Rozklad je pevný a počítá se jednou; je nezávislý na programu.
-- Co na kole není ani s řezem, je vidět hned: chyba, nebo obal z operace.
-- Víceznačnost zůstane (homofony jsou v kole zabudované, `daiin` stojí na kole víckrát); úzký svaz udělá až stav kola.
-- **Kolik kusů:** „nejméně kusů“ je jen jedna volba (písař, který opíše celou položku, kde jde), ne pravidlo. Svaz drží všechny rozklady a počet opisů a řezů je jen váha (cena pro člověka). Bez ní by se s libovolnými řezy dalo z kola složit skoro cokoli; řada má každý znak čtyřikrát.
+- The decomposition is fixed and is computed once; it is independent of the program.
+- What is not on the wheel even with a cut is visible at once: an error, or a wrapping from an operation.
+- Ambiguity remains (homophones are built into the wheel, `daiin` stands on the wheel several times); a narrow bundle is made only by the state of the wheel.
+- **How many pieces:** "fewest pieces" is only one choice (a scribe who copies the whole item where possible), not a rule. The bundle keeps all decompositions and the count of copies and cuts is only a weight (the cost for a human). Without it, with arbitrary cuts almost anything could be composed from the wheel; the row has every sign four times.
 
-Blízko tomu je atlas kola z 26. 10. (I197, I198, [pokusy v2](remotefox_analyza_kola_pokusy_v2.md#atlas-kola-a-dve-pravidla-nad-nim-i197-i198)): odkud na kole vzít kusy slov f66r a 200 nejčastějších slov. Katalog obálky na něm staví.
+Close to this is the wheel atlas of 26 Oct (I197, I198, [experiments v2](remotefox_analyza_kola_pokusy_v2.md#wheel-atlas-and-two-rules-over-it-i197-i198)): from where on the wheel to take the pieces of the words of f66r and of the 200 most frequent words. The envelope catalog builds on it.
 
-## Rodina `a`: počítadlo, nebo řez
+## Family `a`: counter, or cut
 
-`daiin` má na kole tři čtení: celá položka (prstenec 3, místa 0 a 26), `d` + `aiin` (`aiin` na prstenci 3 hned vedle, místo 27, a na prstenci 4, místo 5), nebo `d` + znak rodiny `a` s počtem dvě (značka `a + c × i + n`).
+`daiin` has three readings on the wheel: the whole item (ring 3, places 0 and 26), `d` + `aiin` (`aiin` on ring 3 right next to it, place 27, and on ring 4, place 5), or `d` + the sign of the family `a` with count two (mark `a + c × i + n`).
 
-`ain` na kole není, je tam jen `aiin`; kniha přitom `dain`, `rain` a `ain` píše. Počty v ZL a které tvary stojí na kole celou položkou (počítá generátor katalogu):
+`ain` is not on the wheel, only `aiin` is there; the book, however, writes `dain`, `rain` and `ain`. Counts in ZL and which forms stand on the wheel as a whole item (computed by the catalog generator):
 
 ```{obalka}
 tabulka = ["rodina_a", "znaky_a"]
 ```
 
-> !! (RemoteFox) „Buď je to počítadlo / příznak, nebo to kolo nějak divně uřízlo.“ K `aiiin`: „by z řezu vylezl tak, že se řeže víckrát jen `i`.“ A k pravidlu „rodina `a` je jeden znak“: „řez to určitě může být, to pravidlo vzniklo předtím, než jsem zjistil, že je tam třeba `il`. To se někde vzít musí.“
+> !! (RemoteFox) "Either it is a counter / flag, or the wheel somehow cut it off weirdly." On `aiiin`: "it would come out of a cut such that only `i` is cut several times." And on the rule "the family `a` is one sign": "it can surely be a cut, that rule arose before I found out that there is e.g. `il`. That has to come from somewhere."
 
-Samostatné `i` na kole není (jen uvnitř `aiin`, `daiir`, `saiin`, `opaiin`, `chedaiin`), takže `il` řez potřebuje. Počítadlo vysvětlí řadu `ain` / `aiin` / `aiiin` jedním mechanismem, řez s víc řezy taky, jen dráž. Katalog drží obojí: rodina `a` je jeden znak, řez uvnitř ní je dovolený a označený.
+A standalone `i` is not on the wheel (only inside `aiin`, `daiir`, `saiin`, `opaiin`, `chedaiin`), so `il` needs a cut. A counter explains the series `ain` / `aiin` / `aiiin` by one mechanism, a cut with more cuts does too, only at a higher cost. The catalog holds both: the family `a` is one sign, a cut inside it is allowed and marked.
 
-## Rozhodnutí (1. 11.)
+## Decisions (1 Nov)
 
-- **Stránky:** f49v, f58r, f85r1 v jeho čtení, textové řádky f66r z papíru (bez sloupce znaků).
-- **Řez rodiny `a`:** ano, označený.
-- **Alternativy čtení** (`{r|s}` a další z jeho zápisu): rozvinout, každá varianta má vlastní rozklady.
-- **Kotouče:** žádné seskupení prstenců se nezapéká. RemoteFox: „ten řez jsme jen zkoušeli na dvě kola, ale můžou to být tři.“ Každý prstenec drží vlastní místa (na otočení nezávislé rozdíly uvnitř kotouče), úhel v nakresleném postavení je jen pomůcka; kolik je kotoučů a jaké mají posuny, je parametr hledání.
-- **Formát:** TSV jako zdroj (řádek, slovo, varianta, rozklad, kus, prstenec, místo, položka, řez, úhel, čtvrtina, ceny) a čitelný soubor na stránku: řádky rukopisu oddělené prázdným řádkem, pod slovem všechny rozklady, kusy s víc znaky s polohou u sebe, samostatné znaky v legendě nahoře.
-- **Kde:** krabička v `scripts/box/` připravená pro analýzy.
+- **Pages:** f49v, f58r, f85r1 in his reading, text lines of f66r from paper (without the column of signs).
+- **Cut of the family `a`:** yes, marked.
+- **Alternatives of the reading** (`{r|s}` and others from his notation): expand, every variant has its own decompositions.
+- **Discs:** no grouping of rings is baked in. RemoteFox: "we only tried that cut on two wheels, but there can be three." Every ring keeps its own places (differences inside a disc independent of the turn), the angle in the drawn position is only an aid; how many discs there are and what offsets they have is a search parameter.
+- **Format:** TSV as the source (line, word, variant, decomposition, piece, ring, place, item, cut, angle, quadrant, costs) and a readable file per page: lines of the manuscript separated by an empty line, under the word all decompositions, pieces with more signs with their position beside them, standalone signs in a legend at the top.
+- **Where:** a box in `scripts/box/` prepared for analyses.
 
-## Co s tím dál
+## What next
 
-> !! (RemoteFox) „Bude to něco… očividného. Jakože nebude to úplně crazy kombinace. Musíme brát v úvahu, že to používali lidi.“
+> !! (RemoteFox) "It will be something… obvious. Like it will not be a completely crazy combination. We have to take into account that people used it."
 
-Pravidla se proto hledají od nejlevnějších pro člověka (málo opisů, málo řezů, jeden pohyb, který se opakuje), ne jako nejlepší shoda přes libovolné kombinace.
+The rules are therefore sought from the cheapest for a human (few copies, few cuts, one movement that repeats), not as the best fit over arbitrary combinations.
 
-1. **Pravidla rozkladu:** v katalogu hledat, podle čeho se slova opravdu rozkládají, jedno vysvětlení pohybů, které sedí všude. RemoteFox: „rotace kol jsou v tomhle fucky“; proto polohy v souřadnicích prstence a posuny kotoučů jako neznámé.
-2. **VM2:** katalog jako další mód vstupu („tohle by měl být další mód vstupu“). VM by dostal předpočítaný svaz poloh místo generování kusů dopředu; zásah do `wheel_vm.c`, plán, ne úkol.
+1. **Rules of decomposition:** in the catalog look for what words are really decomposed by, one explanation of the movements that fits everywhere. RemoteFox: "rotations of the wheels are fucky in this"; hence positions in ring coordinates and offsets of the discs as unknowns.
+2. **VM2:** the catalog as another input mode ("this should be another input mode"). The VM would get a precomputed bundle of positions instead of generating pieces forward; an intervention in `wheel_vm.c`, a plan, not a task.
 
-## Katalog (1. 11.)
+## Catalog (1 Nov)
 
-Krabička `scripts/box/wheel/envelope.py` (`decompose(word)`, `catalog(page)`), generátor `scripts/analysis/kolo/envelope_catalog.py`, výsledky v `data/results/2026-11-01_envelope_catalog/`: čitelný soubor na stránku (`f49v_envelope.txt`, `f58r_envelope.txt`, `f85r1_envelope.txt`, `f66r_envelope.txt`), TSV rozkladů a míst. Čísla níž jdou z dat; po změně pravidel se přepočítají samy.
+The box `scripts/box/wheel/envelope.py` (`decompose(word)`, `catalog(page)`), the generator `scripts/analysis/kolo/envelope_catalog.py`, results in `data/results/2026-11-01_envelope_catalog/`: a readable file per page (`f49v_envelope.txt`, `f58r_envelope.txt`, `f85r1_envelope.txt`, `f66r_envelope.txt`), TSV of decompositions and places. The numbers below come from the data; after a change of the rules they recompute themselves.
 
 ```{obalka}
 tabulka = ["stranky", "kusy", "nerozlozena", "q", "nejvic"]
 ```
 
-- **S řezy se rozloží každé slovo.** Informace tedy není v tom, jestli slovo jde složit, ale v ceně (počet kusů, řezů, řezů rodiny `a`) a v tom, která místa se opakují.
-- `q` na kole je, jednou, v `qokar` (prstenec 1, místo 39, 222°); slova s `q` jdou přes řez.
-- Atlas kola (I197, I198) měl rodinu `a` jako jeden nedělitelný znak, vztahy v nakresleném postavení kola a jen nejlevnější rozklady. Obě jeho pravidla vyšla „ne“; katalog tyhle meze nemá.
-- `sh` a `ch` jsou znaky kola (RemoteFox 1. 11.: na kole jsou, řešit je nebudeme). Vysvětlit je potřeba jen lavice s vysokým znakem, které na kole nejsou.
+- **With cuts every word is decomposed.** So the information is not in whether a word can be composed, but in the cost (count of pieces, cuts, cuts of the family `a`) and in which places repeat.
+- `q` is on the wheel, once, in `qokar` (ring 1, place 39, 222°); words with `q` go through a cut.
+- The wheel atlas (I197, I198) had the family `a` as one indivisible sign, relations in the drawn position of the wheel and only the cheapest decompositions. Both its rules came out "no"; the catalog does not have these limits.
+- `sh` and `ch` are signs of the wheel (RemoteFox 1 Nov: they are on the wheel, we will not deal with them). Only the benches with a gallows, which are not on the wheel, need to be explained.
 
 ```{obalka}
 tabulka = ["mody", "prstenec2"]
 ```
 
-### Příklad: řádek f66r.56 ve všech rozkladech
+### Example: line f66r.56 in all decompositions
 
 ```{obalka}
 tabulka = "radek"
 lokus = "f66r.56"
 ```
 
-### Lavice s vysokým znakem: otvírák, nebo ligatura (I250)
+### Bench with a gallows: opener, or ligature (I250)
 
-> !! (RemoteFox) „Taky je na kole divné c/e. Myslím si, že by to mohlo nějak mít relevanci k lavici. Vypadá to fakt jako začátek lavice.“ K prstenci 2: „myslím, že kolo 2 je vstup, ale samozřejmě si tím jistý nejsem.“
+> !! (RemoteFox) "The c/e is also weird on the wheel. I think it could somehow be relevant to the bench. It really looks like the start of a bench." On ring 2: "I think wheel 2 is the input, but of course I am not sure about it."
 
-Dvě vysvětlení, proč na kole lavice se znakem uvnitř nejsou: (1) **otvírák**, `c` z místa 16 řady (na pásu čtvrtiny 1 při 34° otevřené `c` s tahem; bez prstence 2 jen prstenec 4, místo 8) a vysoký znak odkudkoli; (2) **ligatura**, vysoký znak stojí na kole hned před `ch`/`ee` (`okees`, `okeeod`, `lkeeol`, `oteeody`, `tchor`, `pchchy`, `ofchey`) a v rukopisu se napíšou přes sebe.
+Two explanations of why the benches with a sign inside are not on the wheel: (1) **opener**, `c` from place 16 of the row (on the band of quadrant 1 at 34° an open `c` with a stroke; without ring 2 only ring 4, place 8) and a gallows from anywhere; (2) **ligature**, the gallows stands on the wheel right before `ch`/`ee` (`okees`, `okeeod`, `lkeeol`, `oteeody`, `tchor`, `pchchy`, `ofchey`) and in the manuscript they are written over each other.
 
 ```{obalka}
 tabulka = "lavice"
 ```
 
-**Výsledek:** ligatura na čtyřech stránkách **ne**: lavice nepokračuje do písmen, která na kole stojí kolem ligatury, víc než náhoda; kontrola prošla (zasazená ligatura viděna 38 a 39 ze 40). Otvírák **nerozhodnuto**: proti rozdanému kolu se nedá poznat ani zasazený (vysoké znaky na kole pokračují do nejčastějších písmen); rukopis knihy jde proti tomu, že by lavice pokračovala zbytkem položky od vysokého znaku. Prstenec 2 jako výstup verdikty nemění. **Meze:** holou ligaturu a osamělý vysoký znak písmena nepoznají vůbec; proti kolu má test strop (9 ligatur). Čísla: [výsledek](../data/results/2026-11-01_bench_ligature_opener/README.md), FAKTA I250.
+**Result:** ligature on four pages **no**: the bench does not continue into the letters that stand on the wheel around the ligature more than chance; check passed (planted ligature seen 38 and 39 of 40). Opener **undecided**: against a dealt wheel it cannot be recognized even when planted (the gallows on the wheel continue into the most frequent letters); the manuscript of the book goes against the bench continuing with the rest of the item from the gallows. Ring 2 as the output does not change the verdicts. **Limits:** a bare ligature and a lone gallows the letters do not recognize at all; against the wheel the test has a ceiling (9 ligatures). Numbers: [result](../data/results/2026-11-01_bench_ligature_opener/README.md), FAKTA I250.

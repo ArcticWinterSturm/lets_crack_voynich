@@ -1,190 +1,190 @@
-# Loupání obálky 2: malé kroky mezi sousedy, lavice, kvadranty
+# Peeling the envelope 2: small steps between neighbours, benches, quadrants
 
-Stav k 14. 11. 2026 večer. Navazuje na [Loupání obálky](loupani_obalky.md) a na [způsoby a škrtání](remotefox_loupani_obalky_skrtani.md). Slova a položky v abecedě kola. Jeho slova jsou v rámečcích doslova (chat agentky kola, 14. 11. 2026 večer); všechno ostatní je čtení agentky kola (Fable 5.2), které on nepotvrdil. Je to zápis diskuse, ne verdikt: nic tu není změřené proti nule tak, aby z toho plynulo „platí“ nebo „ne“.
+State as of the evening of 14 Nov 2026. Continues [Peeling the envelope](loupani_obalky.md) and [methods and crossing out](remotefox_loupani_obalky_skrtani.md). Words and items in the wheel alphabet. His words are in boxes verbatim (chat of the wheel agent, evening of 14 Nov 2026); everything else is the reading of the wheel agent (Fable 5.2), which he did not confirm. It is a write-up of a discussion, not a verdict: nothing here is measured against a null in a way from which "holds" or "no" would follow.
 
-![Kolo na f57v, sken s latinkou nad každým slovem](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+![The wheel on f57v, scan with Latin letters above every word](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
-## O co jde
+## What it is about
 
-> !! (RemoteFox, 14. 11. 2026 večer) „prijde mi ze vzdycky reknu ze jdeme koumat jak kolo funguje a model se casem utrhne nekam uplne jinak.“
+> !! (RemoteFox, evening of 14 Nov 2026) "i feel like i always say we are going to figure out how the wheel works and over time the model breaks away somewhere completely different."
 
-> !! (RemoteFox, 14. 11. 2026 večer) „musi to jeste nejak vysvetlit lavice / znaky v lavici, nestaci je napsat, musime nejak odhalit co to dela, jsou tam jeste dalsi constrainy, treba to zvatlani s q nam rika ze se pouziva jediny kvadrant k vystupu“
+> !! (RemoteFox, evening of 14 Nov 2026) "it still has to somehow explain the benches / signs in the bench, it is not enough to write them out, we have to somehow uncover what it does, there are more constraints, for example that babble with q tells us that a single quadrant is used for the output"
 
-Větu o jediném kvadrantu hned potom opravil (oddíl o žvatlání níž). Stránka drží pohromadě, co z večera zbylo: žvatlání jako obecný mechanismus, znaky v lavici a jejich místa na kole, kvadranty. Má sloužit jako podklad pro programy, které to budou zkoušet hrubou silou; ty zatím nejsou.
+The sentence about the single quadrant he corrected right afterwards (section on babble below). The page holds together what remained from the evening: babble as a general mechanism, signs in the bench and their places on the wheel, quadrants. It is meant to serve as a basis for programs that will try this by brute force; those do not exist yet.
 
-> !! (RemoteFox, 14. 11. 2026 večer) „zatim stale diskuze.“
+> !! (RemoteFox, evening of 14 Nov 2026) "still just a discussion so far."
 
-## Proč postup pohromadě sám nekouše
+## Why the procedure does not bite on its own
 
-Čtení agentky kola. 13. 11. se ukázalo, že podmínka volby podle stavu kola nemá na vnější vrstvě zuby: poloha disku je daná písmenem, písmeno je bez klíče volné, takže každou podmínku jde splnit. Sonda z 13. 11. (není v repu): pravidlo „další disk podle toho, jestli pod značkou něco leží“ napíše v mediánu 965 slov z nejvýš 983 a táž podmínka pootočená proti kolu dá totéž.
+Reading of the wheel agent. On 13 Nov it turned out that a condition of choice by the state of the wheel has no teeth on the outer layer: the position of the disc is given by the letter, the letter without a key is free, so every condition can be satisfied. A probe from 13 Nov (not in the repo): the rule "the next disc according to whether something lies under the mark" writes in the median 965 words of at most 983 and the same condition turned against the wheel gives the same.
 
-Postup tedy potřebuje něco pevného navíc. Dnešní constrainty (žvatlání jako mechanismus, lavice) jsou kandidáti na to pevné.
+So the procedure needs something fixed in addition. Today's constraints (babble as a mechanism, benches) are candidates for that fixed thing.
 
-## Žvatlání jako obecný mechanismus
+## Babble as a general mechanism
 
-> !! (RemoteFox, 14. 11. 2026 večer, oprava k větě o jediném kvadrantu) „ty kvadranty vysvetli. jakoze rozhodne ne ze se ma pouzivat jen jeden kvadrant k vystupu, to byla otazka u zvatlani. jakoze hypoteza; v textu by melo byt videt zvatlani po jinych slovech, ktery clovek nepozna jako zvatlani, ptze se jinak potkaj ty slova (treba je pod tim kratsi slovo nebo tak neco), ale mel by to byt stejny mechanismus.“
+> !! (RemoteFox, evening of 14 Nov 2026, correction to the sentence about the single quadrant) "explain those quadrants. i mean it definitely does not decide that only one quadrant is to be used for the output, that was a question about babble. i mean a hypothesis; in the text one should see babble after other words, which a human does not recognize as babble, because otherwise those words meet (e.g. there is a shorter word under it or something like that), but it should be the same mechanism."
 
-> !! (RemoteFox, 14. 11. 2026 večer) „jo, to s tím "q" by mělo fungovat i na další slova. mělo by to být vidět v textu.“
+> !! (RemoteFox, evening of 14 Nov 2026) "yeah, the thing with the "q" should work for other words too. it should be visible in the text."
 
-Jak to čte agentka kola, na položkách kola:
+How the wheel agent reads it, on the items of the wheel:
 
-- Na f66r ř. 5 (`qokeeody qokeody qokeody qokar`) je žvatlání vidět, protože se nůž posunul o jeden znak uvnitř dlouhé položky prstence 4 `oteeody`: napřed zbyde `eeody`, pak `eody`.
-- Stejný malý pohyb jinde vypadá jinak. Prstenec 4 má 31 z 36 položek jednoznakových. Posun o jedno místo tam nedá kratší konec, ale záměnu konce: `l`→`r` (`l r` stojí na prstenci 4 vedle sebe dvakrát), `s`→`y`, `k`→`x`. Tedy `dal dar`, `ol or`, které jako žvatlání nikdo nečte.
-- Na prstenci 1 stojí `qokar` hned vedle `okal okal` a za nimi značky `d o l`. Posun o položku dá `qok-`→`ok-`, posun o značku `o`↔`l` na začátku slova.
+- On f66r l. 5 (`qokeeody qokeody qokeody qokar`) the babble is visible because the knife moved by one sign inside the long item of ring 4 `oteeody`: first `eeody` remains, then `eody`.
+- The same small movement looks different elsewhere. Ring 4 has 31 of 36 items of a single sign. A shift by one place does not give a shorter end there, but a swap of the end: `l`→`r` (`l r` stand next to each other twice on ring 4), `s`→`y`, `k`→`x`. So `dal dar`, `ol or`, which nobody reads as babble.
+- On ring 1 `qokar` stands right next to `okal okal` and after them the marks `d o l`. A shift by an item gives `qok-`→`ok-`, a shift by the mark `o`↔`l` at the start of a word.
 
-> ?? Hypotéza (agentka kola, ostrá podoba jeho věty): sousední slova se liší o kus, který na kole leží hned vedle, a liší se na tom konci slova, který nese pohyblivý disk.
+> ?? Hypothesis (wheel agent, a sharp form of his sentence): neighbouring words differ by a piece that lies right next to each other on the wheel, and they differ at the end of the word that is carried by the movable disc.
 
-## Výpis sousedních dvojic na kole
+## Printout of neighbouring pairs on the wheel
 
-Pohled, ne měření ([výsledek s celým výpisem](../data/results/2026-11-14_neighbour_look/README.md)). Vstup je 64 blízkých sousedních dvojic slov na šesti stránkách (f66r, f58r, f49v, f85r1 v jeho čtení; f80r a f85r2 ze ZL) z měření druhého vlákna z 10. 11.; nula je 20 rozdání týchž stránek. U každé dvojice výpis říká, jestli kus, kterým se slova liší, leží na některém prstenci vedle sebe, a kde stojí v řadě sedmnácti.
+A look, not a measurement ([result with the full printout](../data/results/2026-11-14_neighbour_look/README.md)). The input is 64 close neighbouring pairs of words on six pages (f66r, f58r, f49v, f85r1 in his reading; f80r and f85r2 from ZL) from the measurement of the second thread of 10 Nov; the null is 20 dealings of the same pages. For each pair the printout says whether the piece by which the words differ lies next to each other on some ring, and where it stands in the row of seventeen.
 
-Počtem nad nulou nic:
+By count above the null nothing:
 
-| co | text | rozdané stránky |
+| what | text | dealt pages |
 |---|---|---|
-| záměna znaku, oba znaky sousedí na prstenci přes hranici položky | 10 z 23 | 2 až 11 z 12 až 32 |
-| přidaný nebo ubraný kus jako krok řezu přes hranici položky | 5 ze 41 | 3 až 11 z 26 až 50 |
+| swap of a sign, both signs neighbour on a ring across an item boundary | 10 of 23 | 2 to 11 of 12 to 32 |
+| an added or removed piece as a step of a cut across an item boundary | 5 of 41 | 3 to 11 of 26 to 50 |
 
-Na 64 dvojicích test sílu nemá a slovník stránky dá totéž. Zajímavá jsou slova (výřez; `r4:2` je položka 2 prstence 4 počítaná od nuly, místa řady od 1):
+On 64 pairs the test has no power and the vocabulary of the page gives the same. The words are interesting (excerpt; `r4:2` is item 2 of ring 4 counted from zero, places of the row from 1):
 
-| řádek | dvojice | co výpis říká |
+| line | pair | what the printout says |
 |---|---|---|
-| f58r.2 | `ytal` → `ytar` | `l r` sousedé na prstenci 4 (položky 2–3 a 15–16), přes hranici položky; řada 2 a 4 |
-| f58r.5 | `ar` → `al` | totéž, opačným směrem |
-| f49v.50 | `chol` → `chor` | totéž |
-| f80r.12 (ZL) | `l` → `r` | totéž; slovo je jediný znak |
-| f58r.18 | `okal` → `otal` | `k` a `t` nesousedí nikde; řada 7 a 11 |
-| f85r1.29 | `okar` → `otar` | nesousedí; řada 7 a 11 |
-| f85r1.5 | `kedy` → `tedy` | nesousedí; řada 7 a 11 |
-| f85r1.5 | `tchedy` → `kchedy` | nesousedí; řada 11 a 7 |
-| f80r.12 (ZL) | `qokain` → `qotain` | nesousedí; řada 7 a 11 |
-| f66r.76 | `qocthedy` → `qokedy` | lavice proti holému znaku; nesousedí |
-| f80r.17 (ZL) | `sheckhy` → `sheky` | lavice proti holému znaku; nesousedí |
-| f58r.35 | `ckhol` → `shol` | lavice proti `sh`; nesousedí |
-| f85r1.16 | `qokar` → `okar` | `q o` za sebou jen uvnitř `qokar` (prstenec 1, položka 39) |
-| f80r.19, f80r.32 (ZL) | `qokain` → `okain` | totéž |
-| f80r.24 (ZL) | `oty` → `qoty` | totéž |
-| f58r.5 (dvakrát) | `char` → `ar` | `ch a` na kole za sebou nestojí |
-| f85r1.11 | `dal` → `chdal` | `ch d` na kole za sebou nestojí |
-| f49v.6 | `chcthy` → `cthy` | `ch` před lavicí na kole nestojí |
+| f58r.2 | `ytal` → `ytar` | `l r` neighbours on ring 4 (items 2–3 and 15–16), across an item boundary; row 2 and 4 |
+| f58r.5 | `ar` → `al` | the same, in the opposite direction |
+| f49v.50 | `chol` → `chor` | the same |
+| f80r.12 (ZL) | `l` → `r` | the same; the word is a single sign |
+| f58r.18 | `okal` → `otal` | `k` and `t` do not neighbour anywhere; row 7 and 11 |
+| f85r1.29 | `okar` → `otar` | do not neighbour; row 7 and 11 |
+| f85r1.5 | `kedy` → `tedy` | do not neighbour; row 7 and 11 |
+| f85r1.5 | `tchedy` → `kchedy` | do not neighbour; row 11 and 7 |
+| f80r.12 (ZL) | `qokain` → `qotain` | do not neighbour; row 7 and 11 |
+| f66r.76 | `qocthedy` → `qokedy` | bench against a bare sign; do not neighbour |
+| f80r.17 (ZL) | `sheckhy` → `sheky` | bench against a bare sign; do not neighbour |
+| f58r.35 | `ckhol` → `shol` | bench against `sh`; do not neighbour |
+| f85r1.16 | `qokar` → `okar` | `q o` one after the other only inside `qokar` (ring 1, item 39) |
+| f80r.19, f80r.32 (ZL) | `qokain` → `okain` | the same |
+| f80r.24 (ZL) | `oty` → `qoty` | the same |
+| f58r.5 (twice) | `char` → `ar` | `ch a` do not stand one after the other on the wheel |
+| f85r1.11 | `dal` → `chdal` | `ch d` do not stand one after the other on the wheel |
+| f49v.6 | `chcthy` → `cthy` | `ch` before a bench does not stand on the wheel |
 
-Jak to čte agentka kola:
+How the wheel agent reads it:
 
-- **`l`↔`r`:** třikrát na konci slova, jednou jako celé jednoznakové slovo. Oba znaky jsou sousedé na prstenci 4, v řadě stojí na místech 2 a 4.
-- **`k`↔`t`:** `k` a `t` nesousedí nikde na kole. V řadě stojí na místech 7 a 11, oba jsou znaky z lavic a leží souměrně kolem středu čtvrtiny. Zbytek slova se nemění.
-- **Lavice proti holému vysokému znaku:** `qocthedy`→`qokedy`, `sheckhy`→`sheky`; mění se i znak (`t`→`k`) nebo jen lavice kolem něj. `ckhol`→`shol` sem nepatří: proti lavici stojí `sh`, vysoký znak zmizel celý.
-- **`q` vpředu:** `q o` je na kole jen uvnitř `qokar`.
-- **Nesedí nikam:** `ch` vpředu přidané nebo ubrané. Na kole `ch` před `a` ani před `d` nestojí.
+- **`l`↔`r`:** three times at the end of a word, once as a whole one-sign word. Both signs are neighbours on ring 4, in the row they stand at places 2 and 4.
+- **`k`↔`t`:** `k` and `t` do not neighbour anywhere on the wheel. In the row they stand at places 7 and 11, both are signs from benches and lie symmetrically around the centre of the quadrant. The rest of the word does not change.
+- **Bench against a bare gallows:** `qocthedy`→`qokedy`, `sheckhy`→`sheky`; the sign changes too (`t`→`k`) or only the bench around it. `ckhol`→`shol` does not belong here: `sh` stands against the bench, the gallows disappeared entirely.
+- **`q` in front:** `q o` is on the wheel only inside `qokar`.
+- **Fits nowhere:** `ch` in front added or removed. On the wheel `ch` does not stand before `a` or before `d`.
 
-> ?? Hypotéza (agentka kola): malý krok mezi sousedy má dva druhy. `l`↔`r` a `q` jsou posun po prstenci. `k`↔`t` posun po prstenci není: je to stejné slovo se značkou na druhém ze dvou vysokých míst řady. Vysoký znak ve slově by pak nebyl kus opsaný z disku, ale opis toho, na čem v řadě stojí značka.
+> ?? Hypothesis (wheel agent): a small step between neighbours has two kinds. `l`↔`r` and `q` are a shift along a ring. `k`↔`t` is not a shift along a ring: it is the same word with the mark on the other of two tall places of the row. A gallows in a word would then not be a piece copied from a disc, but a copy of what the mark stands on in the row.
 
-Prstenec 2 jako zdroj výstupu neumí VM (`scripts/vm2/README.md`, „Co chybí“); solver z 10. 11. z něj celé znaky bere. I323 zkoušel jen znak uvnitř lavice.
+Ring 2 as a source of output the VM cannot do (`scripts/vm2/README.md`, "What is missing"); the solver of 10 Nov takes whole signs from it. I323 tried only a sign inside a bench.
 
-**Staženo téhož večera.** Na f66r ř. 5 (`qokeeody qokeody qokeody qokar`) jde `k` z položky `qokar` i s `qo`, ne z řady; opis z řady by tam musel platit zároveň a nemůže. On k tomu:
+**Withdrawn the same evening.** On f66r l. 5 (`qokeeody qokeody qokeody qokar`) the `k` comes from the item `qokar` together with `qo`, not from the row; a copy from the row would have to hold there at the same time and cannot. On this he said:
 
-> !! (RemoteFox, 14. 11. 2026 večer) „also ten ř 5 je co? to jsem myslel ze dava smysl jen s natocenim prstencu ze, doslova z toho muzes zpetne precist natoceni prstencu“
+> !! (RemoteFox, evening of 14 Nov 2026) "also what is that l 5? i thought that only made sense with the turn of the rings right, literally from it you can read backwards the turn of the rings"
 
-Dvojici `okal`→`otal` jde číst i bez řady: `okal` je položka prstence 1, `otal` položka prstence 3. Ostatní dvojice `k`↔`t` z výpisu (`kedy`/`tedy`, `tchedy`/`kchedy`, `okar`/`otar`, `qokain`/`qotain`) takové dvojče na kole nemají.
+The pair `okal`→`otal` can be read even without the row: `okal` is an item of ring 1, `otal` an item of ring 3. The other `k`↔`t` pairs from the printout (`kedy`/`tedy`, `tchedy`/`kchedy`, `okar`/`otar`, `qokain`/`qotain`) do not have such a twin on the wheel.
 
-## Lavice čtená skrz
+## Bench read through
 
-> !! (RemoteFox, 14. 11. 2026 večer, k tomu, že `okal` a `otal` jsou položky dvou různých prstenců) „mno, ok. tohle jsem myslel jestli nedelaj teda ty lavice, ze najednou vezmes okal.“
+> !! (RemoteFox, evening of 14 Nov 2026, on the fact that `okal` and `otal` are items of two different rings) "well, ok. i meant whether the benches do not do this, that suddenly you take okal."
 
-Natočení jde zpátky číst solverem z 10. 11. ([způsoby a škrtání](remotefox_loupani_obalky_skrtani.md)). Ten ale u lavice kolo nastavoval volně znovu, takže neříkal, jestli se tam něco pohnulo. Nově se slovo s lavicí čte celé z kola (lavice jako holý vysoký znak, nebo `e` + znak) a řada říká sama, kde drží a kde se trhá ([výsledek](../data/results/2026-11-14_bench_through/README.md); čtyři stránky v jeho čtení, 53 lavic, nula 20 rozdání týchž stránek):
+The turn can be read backwards with the solver of 10 Nov ([methods and crossing out](remotefox_loupani_obalky_skrtani.md)). But at a bench it set the wheel freely anew, so it did not say whether anything moved there. Now a word with a bench is read whole from the wheel (bench as a bare gallows, or `e` + sign) and the row says itself where it holds and where it breaks ([result](../data/results/2026-11-14_bench_through/README.md); four pages in his reading, 53 benches, null 20 dealings of the same pages):
 
-| co | text | rozdané stránky |
+| what | text | dealt pages |
 |---|---|---|
-| řada se trhá mezi slovem s lavicí a sousedem | 9 ze 46 (0,196) | 0,233 (0,132 až 0,342) |
-| řada se trhá mezi slovem s holým vysokým znakem a sousedem | 70 z 332 (0,211) | 0,219 (0,175 až 0,258) |
-| řada se trhá mezi slovy bez vysokého znaku | 10 z 220 (0,045) | 0,094 (0,052 až 0,129) |
-| vysoký znak jako samotný znak řady: slova s lavicí | 0,241 (32 slov) | |
-| vysoký znak jako samotný znak řady: slova s holým znakem | 0,148 (333 slov) | |
+| the row breaks between a word with a bench and a neighbour | 9 of 46 (0.196) | 0.233 (0.132 to 0.342) |
+| the row breaks between a word with a bare gallows and a neighbour | 70 of 332 (0.211) | 0.219 (0.175 to 0.258) |
+| the row breaks between words without a gallows | 10 of 220 (0.045) | 0.094 (0.052 to 0.129) |
+| gallows as a sign of the row itself: words with a bench | 0.241 (32 words) | |
+| gallows as a sign of the row itself: words with a bare sign | 0.148 (333 words) | |
 
-- **Na lavicích se řada netrhá víc než jinde**, ani víc než po rozdání slov. Lavice jako místo, kde se mění nastavení, v tomhle solveru vidět není.
-- **Vysoký znak z lavice nejde z jiného prstence než holý.** Rozdíl u řady jsou asi tři slova.
-- Slova s vysokým znakem (s lavicí i bez) se trhají čtyřikrát až pětkrát častěji než slova bez něj, v textu i po rozdání: je to vlastnost těch slov.
+- **At benches the row does not break more than elsewhere**, not even more than after dealing the words. A bench as a place where the setting changes is not visible in this solver.
+- **The gallows from a bench does not come from a different ring than a bare one.** The difference at the row is about three words.
+- Words with a gallows (with a bench and without) break four to five times more often than words without it, in the text and also after dealing: it is a property of those words.
 
-Slabé ne, ne vyloučení: solver smí mezi slovy otočit jeden disk o cokoli, takže drží snadno; lavic je 53 a zasazený text k tomu není.
+A weak no, not an exclusion: the solver may turn one disc by anything between words, so it holds easily; there are 53 benches and a planted text is not there.
 
-### Jak daleko se kolo mezi sousedy otočí
+### How far the wheel turns between neighbours
 
-Totéž s velikostí kroku: nejmenší otočení jednoho disku, kterým kolo přejde od psaní jednoho slova k psaní souseda (jednotka je znak řady).
+The same with the size of the step: the smallest turn of one disc by which the wheel goes from writing one word to writing the neighbour (the unit is a sign of the row).
 
-- **Přes všechny dvojice to nic nerozliší.** Slovo s mnoha způsoby jde napsat skoro při každé poloze: do jednoho znaku řady vyjde 0,39 až 0,45 dvojic se slovem s vysokým znakem v textu a 0,45 po rozdání slov. Lavice se od holého znaku neliší.
-- **U slov s málo způsoby jeden disk většinou nestačí, ale o kole to neříká nic.** Dvojic, kde obě slova mají nejvýš tři způsoby, je 31. U 23 se z jedné polohy do druhé otočením jednoho disku dojít nedá (po rozdání slov 0,89). Skoro bez otočení jsou tři a všechny jsou totéž slovo dvakrát: `qokeeody qokeody` a `qokeody qokeody` na f66r ř. 5 a `chokeey chekey` na f66r.72.
-- **Slovo s málo způsoby není slovo se známou polohou** ([výpis z 15. 11.](../data/results/2026-11-15_settings/README.md)). Ze 126 takových slov má 94 v každém způsobu kus o jediném znaku (`y`, `d`, `o`, `p`, `t`), který leží na kole na mnoha místech. `tchedy` a `kchedy` (f85r1.5, záměna `k`↔`t`) skládá solver z úplně jiných položek: `t` + `che` z `chety` + `dy` z `dydas` proti `k` + `ched` z `chedaiin` + `y`. Kolo položku s koncem `-edy` nemá.
-- **Poloha se čte jen ze slov ze dvou dlouhých kusů:** levá část jedné položky po značku a pravá část druhé od značky, jako na ř. 5. `qokeeody` = `qok` z `qokar` + `eeody` z `oteeody`, `qokeody` = `qok` + `eody`, `qokeol` = `qok` + `eol` z `lkeeol`, `qotcho` = `qo` + `tcho` z `tchor`, `chokeey` = `ch` + `okeey`. Slovo s lavicí `shckheody` se s lavicí čtenou jako `k` píše stejně jako `qokeody`: `shk` z `shkeal` + `eody` z `oteeody` při téže značce.
+- **Over all pairs this distinguishes nothing.** A word with many ways can be written at almost every position: within one sign of the row 0.39 to 0.45 of pairs with a word with a gallows come out in the text and 0.45 after dealing the words. A bench does not differ from a bare sign.
+- **For words with few ways one disc mostly does not suffice, but it says nothing about the wheel.** Pairs where both words have at most three ways number 31. In 23 of them one cannot get from one position to the other by turning one disc (after dealing the words 0.89). Almost without a turn there are three and all are the same word twice: `qokeeody qokeody` and `qokeody qokeody` on f66r l. 5 and `chokeey chekey` on f66r.72.
+- **A word with few ways is not a word with a known position** ([printout of 15 Nov](../data/results/2026-11-15_settings/README.md)). Of 126 such words 94 have in every way a piece of a single sign (`y`, `d`, `o`, `p`, `t`), which lies on the wheel in many places. `tchedy` and `kchedy` (f85r1.5, swap `k`↔`t`) the solver composes from completely different items: `t` + `che` from `chety` + `dy` from `dydas` against `k` + `ched` from `chedaiin` + `y`. The wheel has no item with the end `-edy`.
+- **The position is read only from words made of two long pieces:** the left part of one item up to the mark and the right part of another from the mark, as in l. 5. `qokeeody` = `qok` from `qokar` + `eeody` from `oteeody`, `qokeody` = `qok` + `eody`, `qokeol` = `qok` + `eol` from `lkeeol`, `qotcho` = `qo` + `tcho` from `tchor`, `chokeey` = `ch` + `okeey`. The word with a bench `shckheody` with the bench read as `k` is written the same as `qokeody`: `shk` from `shkeal` + `eody` from `oteeody` at the same mark.
 
-> ?? Čtení agentky kola (15. 11.): ř. 5 není výjimka mechanismu, je to místo, kde se opakuje totéž slovo. „Mezi sousedy se otočí nejvýš jeden disk“ je předpoklad solveru, ne RemoteFoxovo slovo, a výpis ho nepodpírá ani nevyvrací, protože solver lepí konce slov z volných krátkých kusů.
+> ?? Reading of the wheel agent (15 Nov): l. 5 is not an exception of the mechanism, it is a place where the same word repeats. "At most one disc turns between neighbours" is an assumption of the solver, not RemoteFox's word, and the printout neither supports nor refutes it, because the solver glues word ends from free short pieces.
 
-## Znaky v lavici a jejich místa na kole
+## Signs in the bench and their places on the wheel
 
-> !! (RemoteFox, 14. 11. 2026 večer) „podle mě je signifikantní že v lavici jsou specifická písmena, a ne jiná. ty písmena mají docela divné rozložení na kole, jakože prstenec 2 a tak.“
+> !! (RemoteFox, evening of 14 Nov 2026) "in my opinion it is significant that there are specific letters in the bench, and not others. those letters have quite a weird distribution on the wheel, like ring 2 and so on."
 
-Co je na kole (řada prstence 2 má 17 míst, střed je místo 9):
+What is on the wheel (the row of ring 2 has 17 places, the centre is place 9):
 
-| místo řady | 7 | 8 | 9 | 10 | 11 |
+| place of the row | 7 | 8 | 9 | 10 | 11 |
 |---|---|---|---|---|---|
-| znak | `k` | `m` | `f` (čtvrtiny 1–2), `p` (čtvrtiny 3–4) | 169v | `t` |
-| v lavici v textu | ano | ne | ano | ne | ano |
+| sign | `k` | `m` | `f` (quadrants 1–2), `p` (quadrants 3–4) | 169v | `t` |
+| in a bench in the text | yes | no | yes | no | yes |
 
-- Vysoké znaky stojí na místech 7, 9 a 11; místo 9 je přesně uprostřed. Mezi nimi leží `m` a 169v, které text v lavici nepíše.
-- Místo 9 je jediné, kterým se kopie řady liší: `f` ve čtvrtinách 1–2, `p` ve 3–4.
-- Na prvním řádku odstavce stojí lavice s `p`/`f` (místo 9) 9× z 15, lavice s `k`/`t` (místa 7 a 11) 1× z 38 (I321; pozorování bez nuly).
-- Jediná lavice na kole je `ocfhor` ve středu.
+- Gallows stand at places 7, 9 and 11; place 9 is exactly in the middle. Between them lie `m` and 169v, which the text does not write in a bench.
+- Place 9 is the only one by which the copies of the row differ: `f` in quadrants 1–2, `p` in 3–4.
+- On the first line of a paragraph stands a bench with `p`/`f` (place 9) 9× of 15, a bench with `k`/`t` (places 7 and 11) 1× of 38 (I321; an observation without a null).
+- The only bench on the wheel is `ocfhor` in the centre.
 
-> ?? Hypotéza (agentka kola): lavice jmenuje místo vůči středu čtvrtiny (střed, o dvě před, o dvě za) a `f`/`p` navíc půlku kola.
+> ?? Hypothesis (wheel agent): a bench names a place relative to the centre of the quadrant (the centre, two before, two after) and `f`/`p` in addition a half of the wheel.
 
-## Kvadranty
+## Quadrants
 
-> !! (RemoteFox, 14. 11. 2026 večer) „nevím co je kdvadrant výstupu no. na kole 2 jsou kvadranty, nevím jestli jsou i na kole 1 nebo tak. je to spekulace.“
+> !! (RemoteFox, evening of 14 Nov 2026) "i dont know what the output quadrant is well. on wheel 2 there are quadrants, i dont know whether they are on wheel 1 too or so. it is speculation."
 
-> !! (RemoteFox, 14. 11. 2026 večer) „jo, pocitam ze jeden staticky dil, dva rotujici.“
+> !! (RemoteFox, evening of 14 Nov 2026) "yeah, i figure one static part, two rotating."
 
-Kde kvadranty na kole jsou, jak to čte agentka kola:
+Where the quadrants are on the wheel, as the wheel agent reads it:
 
-- **Prstenec 2:** má je z konstrukce, tatáž řada čtyřikrát.
-- **Prstenec 1:** jen tím, že jeho slova leží nad určitými znaky řady; prstence 1 a 2 jsou nakreslené v registru (I293, z týdne 4.–9. 11.; okem dnes neověřeno).
-- **Prstence 3 a 4:** nemají je. Nic se na nich neopakuje a točí se.
-- **Střed:** má je. Čtyři postavy, nápisy jdou od růžice po začátcích čtvrtin.
+- **Ring 2:** has them by construction, the same row four times.
+- **Ring 1:** only in that its words lie above certain signs of the row; rings 1 and 2 are drawn in register (I293, from the week of 4–9 Nov; not verified by eye today).
+- **Rings 3 and 4:** do not have them. Nothing repeats on them and they turn.
+- **Centre:** has them. Four figures, the inscriptions go from the rosette by the starts of the quadrants.
 
-Mechanicky: „značka na `o`“ má čtyři řešení a každé otočí disk jinam. Co vybírá kopii řady, se neví: stav, lavice, nebo nic (pak jsou kopie homofony).
+Mechanically: "mark on `o`" has four solutions and each turns the disc elsewhere. What selects the copy of the row is not known: the state, a bench, or nothing (then the copies are homophones).
 
-## Lavice: kvadrant, nebo otočení
+## Bench: quadrant, or turn
 
-Agentka kola navrhla, že „co vybírá kopii řady“ a „co dělá lavice“ jsou možná jedna otázka. On k tomu:
+The wheel agent proposed that "what selects the copy of the row" and "what a bench does" may be one question. On this he said:
 
-> !! (RemoteFox, 14. 11. 2026 večer) „mno, tj mozna spojeny, ta 1 a 2. co potrebujes vybirat? rotace a kvadranty. takze bych cekal ze to dela jedno nebo druhy ze“
+> !! (RemoteFox, evening of 14 Nov 2026) "well, so maybe connected, that 1 and 2. what do you need to select? rotation and quadrants. so i would expect that it does one or the other right"
 
-Čtení agentky kola, co mluví pro které:
+Reading of the wheel agent, what speaks for which:
 
-| | lavice vybírá kvadrant | lavice je otočení |
+| | bench selects a quadrant | bench is a turn |
 |---|---|---|
-| počty | vysoké znaky jsou čtyři (`k`, `t`, `p`, `f`), čtvrtiny čtyři, a `f`/`p` už půlky rozlišují | tři místa ze 17 jsou divně málo cílů, leda jako relativní krok |
-| co by předpovídalo | stav: platí od lavice do další lavice, slova mezi dvěma lavicemi jdou z jedné kopie | jednorázové: změní kus hned za lavicí |
+| counts | gallows are four (`k`, `t`, `p`, `f`), quadrants four, and `f`/`p` already distinguish halves | three places of 17 are strangely few targets, unless as a relative step |
+| what it would predict | state: holds from a bench to the next bench, words between two benches go from one copy | one-off: changes the piece right after the bench |
 
-Proti kvadrantu leží na stole I322 („čtvrtina se nastaví na lavici a drží do další“): úseky mezi lavicemi držely jednu čtvrtinu hůř než úseky mezi vylosovanými místy (medián −1,34 proti +0,57; jen 4 losy z 200 stejně nízko). Je to opačný směr, ne nula. Měřilo se to ale ve stroji s jedním nožem na disk, který je sám zavřený (I314, I325).
+Against the quadrant lies on the desk I322 ("the quadrant is set at a bench and holds to the next one"): sections between benches held one quadrant worse than sections between drawn places (median −1.34 against +0.57; only 4 draws of 200 equally low). It is the opposite direction, not a null. But it was measured in a machine with one knife per disc, which is itself closed (I314, I325).
 
-Tři čtení toho výsledku:
+Three readings of that result:
 
-1. Špatný stroj.
-2. Lavice kvadrant nemění.
-3. Čtvrtina se mění i jinde a lavice je jen jedno z míst. To by sedělo s I252 (lavice přerušuje běh jednotek).
+1. A bad machine.
+2. A bench does not change the quadrant.
+3. The quadrant changes elsewhere too and a bench is just one of the places. That would fit I252 (a bench interrupts a run of units).
 
-Agentka kola se kloní ke kvadrantu a I322 bere jako anomálii k vysvětlení.
+The wheel agent leans to the quadrant and takes I322 as an anomaly to be explained.
 
-## Co padlo během diskuse
+## What fell during the discussion
 
-Agentka kola přečetla jeho větu o `q` („zvatlani s q nam rika ze se pouziva jediny kvadrant k vystupu“) jako „výstup jde jen z jedné čtvrtiny“ a navrhla pevné výstupní okno. On to opravil (rámeček v oddílu o žvatlání). Pevné okno i nula „okno v jiné čtvrtině“ jsou škrtnuté.
+The wheel agent read his sentence about `q` ("babble with q tells us that a single quadrant is used for the output") as "the output goes from one quadrant only" and proposed a fixed output window. He corrected it (the box in the section on babble). The fixed window and the null "window in another quadrant" are crossed out.
 
-## Otevřené
+## Open
 
-- Co vybírá kopii řady a co dělá lavice (možná jedna otázka).
-- Vysoký znak jako opis řady: staženo (ř. 5). Proč se při záměně `k`↔`t` nemění zbytek slova, zůstává bez vysvětlení.
-- `ch` vpředu slova: přidané nebo ubrané, na kole pro to místo není.
-- Programy pro hrubou sílu na tohle zatím nejsou; diskuse trvá.
+- What selects the copy of the row and what a bench does (maybe one question).
+- Gallows as a copy of the row: withdrawn (l. 5). Why the rest of the word does not change in a swap `k`↔`t` remains unexplained.
+- `ch` at the start of a word: added or removed, there is no place for it on the wheel.
+- Programs for brute force on this do not exist yet; the discussion continues.
 
-## Kde to je
+## Where it is
 
-- Výpis sousedních dvojic: [výsledek](../data/results/2026-11-14_neighbour_look/README.md), skript `scripts/analysis/kolo/neighbour_look.py`.
-- Dřívější zkoušky lavic: [čtvrtina a disk na lavici](../data/results/2026-11-14_dial_quarters/README.md), [lavice jako viditelné písmeno](../data/results/2026-11-14_bench_letter/README.md), [první řádek odstavce](../data/results/2026-11-14_paragraph_start/README.md).
+- Printout of neighbouring pairs: [result](../data/results/2026-11-14_neighbour_look/README.md), script `scripts/analysis/kolo/neighbour_look.py`.
+- Earlier tests of benches: [quadrant and disc at a bench](../data/results/2026-11-14_dial_quarters/README.md), [bench as a visible letter](../data/results/2026-11-14_bench_letter/README.md), [first line of a paragraph](../data/results/2026-11-14_paragraph_start/README.md).

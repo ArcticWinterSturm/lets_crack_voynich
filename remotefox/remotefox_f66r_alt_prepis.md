@@ -1,8 +1,8 @@
-# List f66r: přepis RemoteFox z papíru
+# Folio f66r: RemoteFox's transcription from paper
 
-List f66r, jak ho RemoteFox přečetl sám z papíru, znak po znaku, bez ohledu na přepis, ze kterého počítáme (ZL, `data/ZL3b-n.txt`). Dokončeno 11. 10. 2026; podle něj to nemusí být na sto procent správně. Je to druhé nezávislé čtení téhož listu, a kde se s přepisem ZL rozejde, tam je místo, na které se má jít podívat do skenu. Zdroj je soubor `papir_prepis.txt` v kořeni projektu, tady je doslova. Co o listu víme, je na stránce [Analýza kola](remotefox_analyza_kola.md) a ve [spojení kola a listu f66r](remotefox_analyza_spojeni_dokumentu.md).
+Folio f66r as RemoteFox read it himself from paper, sign by sign, regardless of the transcription we compute from (ZL, `data/ZL3b-n.txt`). Finished on 11 Oct 2026; according to him it may not be one hundred percent correct. It is a second independent reading of the same folio, and where it departs from the ZL transcription there is a place to go and look at in the scan. The source is the file `papir_prepis.txt` in the project root, here it is verbatim. What we know about the folio is on the page [Wheel analysis](remotefox_analyza_kola.md) and in the [connection of the wheel and folio f66r](remotefox_analyza_spojeni_dokumentu.md).
 
-![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)
+![Folio f66r, the second half of the sheet with the wheel](images/teorie/f66r_sken.jpg)
 
 ## Přepis
 
@@ -72,65 +72,65 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
         d     l(ch)ey      lkeedy           (ch)ety      (sh)ekaly    (sh)(ckh)ar
 ```
 
-## Jak je to zapsané
+## How it is written
 
-- **Tři sloupce jako na listu.** Vlevo slovo ze sloupce slov, vedle znak ze sloupce znaků, pak řádek textu. Slova řádku jsou zarovnaná pod sebe jen pro oko, sloupce v textu na listu nejsou.
-- **Závorka je jeden znak.** `(ch)` a `(sh)` jsou lavice, `(cth)`, `(ckh)`, `(cph)`, `(cfh)` vysoký znak v lavici.
-- **Složená závorka je nejisté čtení:** `{o/a}` je `o`, nebo `a`.
-- **Čárka je nejistá mezera,** stejně jako v přepisu ZL.
-- **`|p|` je vysoké písmeno na začátku odstavce.** Stojí u tří odstavců, které začínají znakem `p`. Dva odstavce, které začínají `t` (`to(cph)eey`, `todeeey`), ho nemají.
-- **`169`, `172` a `195` jsou znaky, které přepis ZL vede jen pod číslem** (`@169;`). První dva stojí i v [řadě na kole](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti).
-- **Řádek za `#` je poznámka RemoteFox,** ne text listu.
+- **Three columns as on the folio.** On the left the word from the column of words, next to it the sign from the column of signs, then a line of text. The words of a line are aligned under each other only for the eye, there are no columns in the text on the folio.
+- **A parenthesis is one sign.** `(ch)` and `(sh)` are benches, `(cth)`, `(ckh)`, `(cph)`, `(cfh)` a gallows in a bench.
+- **A curly bracket is an uncertain reading:** `{o/a}` is `o`, or `a`.
+- **A comma is an uncertain space,** the same as in the ZL transcription.
+- **`|p|` is a tall letter at the start of a paragraph.** It stands at three paragraphs that start with the sign `p`. The two paragraphs that start with `t` (`to(cph)eey`, `todeeey`) do not have it.
+- **`169`, `172` and `195` are signs that the ZL transcription keeps only under a number** (`@169;`). The first two also stand in the [row on the wheel](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti).
+- **A line after `#` is RemoteFox's note,** not text of the folio.
 
-## Čím se liší od přepisu ZL
+## How it differs from the ZL transcription
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 14 slov v 10 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+There are 32 lines of text and the order of words and lines is the same in both transcriptions. In letters 14 words in 10 lines differ, and two words of the left column. The rest of the differences are spaces. The lines below I number from the top, from 1 to 32.
 
-### Háček: `r` proti `s`
+### The hook: `r` against `s`
 
-Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a liší se jen tahem pod ním. Váhají na něm oba přepisy, jen každý jinde.
+The biggest group, nine places. Both signs have the same hook at the top and differ only in the stroke under it. Both transcriptions hesitate on it, only each in a different place.
 
-- **RemoteFox čte `s` tam, kde ZL čte `r`:** `(sh)olfosdaiin` proti `sholfordaiin` (řádek 14).
-- **RemoteFox se rozhodl tam, kde ZL váhá:** `sals` ve sloupci slov (ZL `r` nebo `s`, korpus počítá s `rals`), `f(ch)edys` (řádek 14, ZL `r` nebo `s`), `dard` (řádek 10) a `ry` (řádek 16), kde ZL váhá a on čte `r`.
-- **RemoteFox váhá tam, kde ZL ne:** `(ch)eta{r/s}` (řádek 10), `dai{r/s}` (řádek 18) a `{r/s}aiir` (řádek 22), u ZL `r`, `r` a `s`.
-- **`r` proti `n`:** `d(sh)oldaii{r/n}` (řádek 9), u ZL `r`. Třetí slovo sloupce čte `qor`; ZL tam váhá mezi `r` a `n`.
+- **RemoteFox reads `s` where ZL reads `r`:** `(sh)olfosdaiin` against `sholfordaiin` (line 14).
+- **RemoteFox decided where ZL hesitates:** `sals` in the column of words (ZL `r` or `s`, the corpus counts with `rals`), `f(ch)edys` (line 14, ZL `r` or `s`), `dard` (line 10) and `ry` (line 16), where ZL hesitates and he reads `r`.
+- **RemoteFox hesitates where ZL does not:** `(ch)eta{r/s}` (line 10), `dai{r/s}` (line 18) and `{r/s}aiir` (line 22), for ZL `r`, `r` and `s`.
+- **`r` against `n`:** `d(sh)oldaii{r/n}` (line 9), for ZL `r`. The third word of the column reads `qor`; ZL hesitates there between `r` and `n`.
 
-![Místa listu f66r, kde se čtení liší v háčku: r proti s a r proti n](images/teorie/f66r_papir_hacek.jpg)
+![Places of folio f66r where the readings differ in the hook: r against s and r against n](images/teorie/f66r_papir_hacek.jpg)
 
-Výřezy ze skenu, třikrát zvětšené. Pod každým modře čtení ZL a červeně čtení RemoteFox.
+Crops from the scan, enlarged three times. Under each, in blue the ZL reading and in red the RemoteFox reading.
 
-### Vysoký znak a lavice
+### Gallows and bench
 
-- **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
-- **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
-- **Vzácný znak, nebo `e`:** ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
-- **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)).
-- **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
+- **`p` against `f`:** `qo{p/f}(ch)y` against `qopchy` (line 11).
+- **Bench, or two `e`, or `a`:** `ok{ee/(ch)}y` against `okeey` (line 9) and `k{a/(ch)}ody` against `kchody` (line 8).
+- **A rare sign, or `e`:** ZL has in line 10 a rare sign `{ckhh}` in the word `ch{ckhh}y`; RemoteFox reads there an ordinary `(ckh)` and after it `e`, so `(ch)(ckh)ey`.
+- **Notes in the transcription about the whole shape:** `(cth)dy` looks to him like `etedy` and `(ch)(cph)eor` like `(ch)epeeor`. That is a reading in which the bench is a pair of `e` and the gallows stands between them ([gallows in a bench as a compound](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)).
+- **A sign in line 13 that ZL cannot write** (`{i'h}`, between `akar` and `y`), he reads as `(sh)`. Under the line there is a second possibility: `akar`, `(sh)` and `y` as three words.
 
-![Místa listu f66r, kde se čtení liší ve vysokém znaku nebo v lavici](images/teorie/f66r_papir_lavice.jpg)
+![Places of folio f66r where the readings differ in a gallows or in a bench](images/teorie/f66r_papir_lavice.jpg)
 
-### Samohlásky
+### Vowels
 
-- **`a`, `y`, nebo `o`:** `(ch)e{a/y}l` (řádek 15); ZL váhá mezi `a` a `o`.
+- **`a`, `y`, or `o`:** `(ch)e{a/y}l` (line 15); ZL hesitates between `a` and `o`.
 
-![Slovo che-a-l na konci řádku 15](images/teorie/f66r_papir_samohlasky.jpg)
+![The word che-a-l at the end of line 15](images/teorie/f66r_papir_samohlasky.jpg)
 
-### Mezery
+### Spaces
 
-- **Proti jisté mezeře ZL jdou čtyři místa.** Dvě slova spojuje (`lkarol` proti `lkar ol` v řádku 12, `dor(sh)edy` proti `dor shedy` v řádku 16), dvě dělí (`dalal (sh)edy` proti `dalalshedy` v řádku 10, `dair yko das` proti `dairykodas` v řádku 8).
-- **Všechna ostatní místa jsou nejisté mezery ZL, které rozhodl.** Dohromady čte `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (řádek 12), `dairaly`, `dolar(sh)ydor` a `rol`. Zvlášť čte `qotey` a `k{o/a}lar`, `(ch)eta{r/s}` a `(sh)eod`, `qoty` a `(ch)edaiir`, `(ch)ees` a `kardy`, `(sh)eor` a `(ch)e{a/y}l`, `qokor`, `al` a `(sh)es`, `l(sh)edy`, `(ch)eo` a `dor`, `oteey` a `ldaiin`.
-- **Zbylé nejisté mezery nechal nejisté,** například `sair,ol`, `qotol,qoky` a `lp(ch)ees,ol,ar`.
+- **Four places go against a certain space of ZL.** Two join words (`lkarol` against `lkar ol` in line 12, `dor(sh)edy` against `dor shedy` in line 16), two divide (`dalal (sh)edy` against `dalalshedy` in line 10, `dair yko das` against `dairykodas` in line 8).
+- **All the other places are uncertain spaces of ZL that he decided.** Together he reads `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (line 12), `dairaly`, `dolar(sh)ydor` and `rol`. Separately he reads `qotey` and `k{o/a}lar`, `(ch)eta{r/s}` and `(sh)eod`, `qoty` and `(ch)edaiir`, `(ch)ees` and `kardy`, `(sh)eor` and `(ch)e{a/y}l`, `qokor`, `al` and `(sh)es`, `l(sh)edy`, `(ch)eo` and `dor`, `oteey` and `ldaiin`.
+- **The remaining uncertain spaces he left uncertain,** for example `sair,ol`, `qotol,qoky` and `lp(ch)ees,ol,ar`.
 
-![Čtyři místa, kde RemoteFox dělí slova jinak než jistá mezera ZL](images/teorie/f66r_papir_mezery.jpg)
+![Four places where RemoteFox divides words differently from the certain space of ZL](images/teorie/f66r_papir_mezery.jpg)
 
-Na obrázku jsou čtyři místa z prvního bodu.
+The picture shows the four places from the first point.
 
-### Levé sloupce
+### Left columns
 
-- **Znaky jsou tytéž a ve stejném pořadí:** 34 znaků, 15 slov. Přepis ZL je vede jako dva samostatné seznamy a neříká, ke kterému řádku který znak patří. Tady to stojí: každý řádek textu má svůj znak, a dvě `o` stojí na řádku, na kterém žádný text není (za čtvrtým řádkem třetího odstavce a uprostřed pátého odstavce, pod `t`).
-- **Třetí `o` stojí u krátkého posledního řádku prvního odstavce** (`d(sh)eol okaiin (sh)eodaiin`), s poznámkou „wtf with that o“.
-- **Pod každým slovem sloupce stojí dva znaky, pod čtyřmi tři:** `qor`, `fary`, `ykaly` a `doly`. U `fary` a `doly` je ten třetí právě `o` bez textu. Jedenáctkrát dva a čtyřikrát tři je 34.
+- **The signs are the same and in the same order:** 34 signs, 15 words. The ZL transcription keeps them as two separate lists and does not say which sign belongs to which line. Here it stands: every line of text has its sign, and two `o` stand on a line on which there is no text (after the fourth line of the third paragraph and in the middle of the fifth paragraph, under `t`).
+- **The third `o` stands at the short last line of the first paragraph** (`d(sh)eol okaiin (sh)eodaiin`), with the note "wtf with that o".
+- **Under every word of the column stand two signs, under four three:** `qor`, `fary`, `ykaly` and `doly`. For `fary` and `doly` the third is precisely the `o` without text. Eleven times two and four times three is 34.
 
-### Co v přepisu z papíru není
+### What is not in the transcription from paper
 
-Popisek u kresby dole pod textem. ZL ho čte `otcheo,daiin chty ykees,chem` (poslední slovo píše `cheg`; `g` je `m`).
+The label at the drawing at the bottom under the text. ZL reads it `otcheo,daiin chty ykees,chem` (the last word it writes `cheg`; `g` is `m`).

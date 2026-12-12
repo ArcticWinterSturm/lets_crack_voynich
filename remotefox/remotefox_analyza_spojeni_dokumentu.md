@@ -1,621 +1,621 @@
-# Spojení dokumentů: kolo (f57v) a list naproti (f66r)
+# Joining the documents: the wheel (f57v) and the folio opposite (f66r)
 
-Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné znění každého zápisu je pod stejným nadpisem v [archivu](docs/archiv/remotefox_analyza_spojeni_dokumentu_2026-10-13.md).
+The write-ups are shortened to the data (result, numbers, limits, files). The full text of each write-up is under the same heading in the [archive](docs/archiv/remotefox_analyza_spojeni_dokumentu_2026-10-13.md).
 
-Kolo na f57v a list f66r jsou jeden kus pergamenu a list používá znaky, které jinde než na kole nejsou. Stránka zkouší teorie o tom, jak k sobě patří. Čísla a meze jsou ve spisu [remotefox_analyza_kola_pokusy.md](remotefox_analyza_kola_pokusy.md) a v `docs/pozorovani/`.
+The wheel on f57v and the folio f66r are one piece of parchment, and the folio uses signs that exist nowhere else than on the wheel. The page tries out theories about how the two belong together. The numbers and limits are in the file [remotefox_analyza_kola_pokusy.md](remotefox_analyza_kola_pokusy.md) and in `docs/pozorovani/`.
 
-Od 2. 11. 2026 se kolo čte jinak na dvou místech ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), řádky 12 a 14): dvanácté místo řady a znak čtvrtého prstence za `ar` `o` zkusmo `s?` místo `r?`, `dar` čtvrtého prstence jako `d` `as` (36 položek místo 35). Pokusy a teorie tady jsou z října a stojí na tehdejším čtení; nejvíc se to týká „`s` v řadě není“ (pokus 27) a `dary` jako `y` `dar` (teorie 22: `y` `d` `as` slovo `dary` nedá, celá slova sloupce na kole jsou od té doby dvě, `saiin` a `saly`).
+From 2 Nov 2026 the wheel is read differently in two places ([reading table](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), rows 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` provisionally `s?` instead of `r?`, and the `dar` of the fourth ring as `d` `as` (36 items instead of 35). The experiments and theories here are from October and stand on the reading of that time; this concerns most of all "there is no `s` in the row" (experiment 27) and `dary` as `y` `dar` (theory 22: `y` `d` `as` does not give the word `dary`, and the whole words of the column on the wheel have been two since then, `saiin` and `saly`).
 
-## Kolo je dešifrovací pomůcka: jak ji použít
+## The wheel is a decryption aid: how to use it
 
-Axiom stránky podle RemoteFox: kolo je šifrovací stroj, hledá se, jak se obsluhuje.
+The axiom of the page according to RemoteFox: the wheel is an encryption machine, and what is sought is how it is operated.
 
-> !! (RemoteFox, 9. 10. 2026) „Jakože `v` není znak `v` skoro určitě. Je to ^, zobáček, co někam ukazuje, nebo separátor švu nebo tak něco.“
+> !! (RemoteFox, 9 Oct 2026) "As in, `v` is almost certainly not the sign `v`. It's a ^, a beak that points somewhere, or a seam separator or something."
 
-Pracovní hypotéza (hypotéza, viděno okem v přepisu, na skenu neověřeno), stroj o dvou vrstvách: čtvrt otočky písmena nezmění, takže čtvrtina vybírá pravidlo, ne písmeno; páry písmen jsou Albertiho nastavení (v poloze o čtyři místa stojí `o` pod `d`, `l` pod `o`, `y` pod `f`/`p`, `v` pod `v`); slova ve středu jsou sešitá ze sousedů (pod `otardaly` stojí `otal` `daro`).
+Working hypothesis (a hypothesis, seen by eye in the transcription, not verified on the scan), a machine with two layers: a quarter turn does not change the letters, so the quadrant selects the rule, not the letter; the pairs of letters are Alberti's setting (in the position four places over, `o` stands under `d`, `l` under `o`, `y` under `f`/`p`, `v` under `v`); the words in the centre are sewn together from neighbours (under `otardaly` stand `otal` `daro`).
 
-### Albertiho šifra: jak pomůcka funguje a co o ní Alberti píše
+### Alberti's cipher: how the aid works and what Alberti writes about it
 
-Alberti (*De componendis cifris*): dva kotouče na jedné jehle, pevný s 20 velkými písmeny a čísly 1 až 4, pohyblivý s 24 rozházenými malými; po obvodu 24 políček.
+Alberti (*De componendis cifris*): two discs on one pin, a fixed one with 20 capital letters and the numbers 1 to 4, a movable one with 24 scattered small letters; 24 cells around the circumference.
 
-![Albertiho kotouč: pevný prstenec s velkými písmeny a čísly 1 až 4, pohyblivý s malými písmeny, index g nastavený pod A](images/teorie/alberti_formula.png)
+![Alberti's disc: the fixed ring with capital letters and the numbers 1 to 4, the movable one with small letters, the index g set under A](images/teorie/alberti_formula.png)
 
-#### Jak pomůcka vypadá a jak se obsluhuje
+#### What the aid looks like and how it is operated
 
-Píše se malé písmeno pod písmenem zprávy; nastavení se mění vloženým velkým písmenem.
+A small letter is written under the letter of the message; the setting is changed by an inserted capital letter.
 
-#### Čísla
+#### Numbers
 
-Písmena pod čísly 1 až 4 jsou prázdná, mění nastavení, nebo ve skupinách po 2 až 4 tvoří číslo řádku v tabulce 336 vět.
+The letters under the numbers 1 to 4 are empty, change the setting, or in groups of 2 to 4 make the number of a line in a table of 336 sentences.
 
-#### Co píše o ostatních způsobech šifrování
+#### What he writes about other ways of encryption
 
-Víc znaků pro časté písmeno, vložená „slova“ bez významu, přeházení pořadí písmen v řádku.
+More signs for a frequent letter, inserted "words" without meaning, shuffling the order of letters in a line.
 
-#### Starší otočná kola
+#### Older rotating wheels
 
-Llull (1289), *Trivia senatoria*, Fontana (kolem 1430); u Llulla jdou písmena po pořádku, u Albertiho jsou rozházená.
+Llull (1289), *Trivia senatoria*, Fontana (around 1430); with Llull the letters go in order, with Alberti they are scattered.
 
-### Co z Albertiho může být naše
+### What from Alberti may be ours
 
-Nic z toho není změřené.
+None of this is measured.
 
-- **Dva kotouče:** řada má 17 míst ve stálém pořadí, čtvrtý prstenec skoro tytéž znaky jinak; písmeno za písmeno dá jen přepis (pokusy 2 až 4).
-- **Čtyři číslované znaky řady (169 až 172):** dva znaky slova pod stejným číslem v různých čtvrtinách jsou šest slov z patnácti, všechna pod 171; po rozdání znaků 28krát z 2000 ([pokus 7](#pokus-7-pismena-pod-cisly-a-znaky-pred-radky-listu)).
-- **Znak řádku jako nastavení** nevyšel ([pokus 4](#pokus-4-albertiho-druha-metoda-krok-za-krokem-na-listu)); znak jako počet slov dál ([teorie 20](#teorie-20-znak-jako-pocet)) sedí u tří slov sloupce, u sedmi ne; čtení po paprsku přes víc kotoučů nevyšlo ([Co ukázalo točení](#co-ukazalo-toceni)).
-- **Nezkoušeno:** víc znaků pro jedno písmeno, slova bez významu na začátcích, přeházení v řádku, pády místo časů.
+- **Two discs:** the row has 17 places in a fixed order, the fourth ring almost the same signs differently; letter for letter gives only a transcription (experiments 2 to 4).
+- **Four numbered signs of the row (169 to 172):** two signs of a word under the same number in different quadrants are six words out of fifteen, all under 171; after dealing the signs 28 times out of 2000 ([experiment 7](#experiment-7-letters-under-numbers-and-signs-before-the-lines-of-the-folio)).
+- **The sign of the line as a setting** did not work out ([experiment 4](#experiment-4-albertis-second-method-step-by-step-on-the-folio)); the sign as a number of words further on ([theory 20](#theory-20-sign-as-a-count)) fits for three words of the column, for seven it does not; reading along a ray across several discs did not work out ([What the turning showed](#what-the-turning-showed)).
+- **Not tried:** more signs for one letter, words without meaning at the starts, shuffling within a line, cases instead of tenses.
 
-**Meze:** řada má abecedu čtyřikrát; `ch`, `sh`, `a`, `q` na prstencích znaků nejsou vůbec a `e` jen na šestnáctém místě řady, takže vnitřek slova z kotouče být nemůže.
+**Limits:** the row has the alphabet four times; `ch`, `sh`, `a`, `q` are not on the rings of signs at all and `e` only at the sixteenth place of the row, so the inside of a word cannot come from the disc.
 
-### Pokusy
+### Experiments
 
-Přehled pokusů 1 až 28 odpovídá nadpisům níže.
+The overview of experiments 1 to 28 corresponds to the headings below.
 
-#### Pokus 1: První řádek listu proti začátku třetího prstence
+#### Experiment 1: The first line of the folio against the start of the third ring
 
-**Výsledek:** První řádek listu (znak `y`) a třetí prstenec začínají týmiž třemi slovy `daiin`, `otey`, `ofchey` (list má navíc `p` vpředu, `f` je `p`, před koncové `y` přibylo `d`); pak se rozejdou. Jinde v knize ta tři slova za sebou nestojí.
-**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel_run.txt`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs_run.txt`
+**Result:** The first line of the folio (sign `y`) and the third ring start with the same three words `daiin`, `otey`, `ofchey` (the folio has a `p` in front in addition, `f` is `p`, a `d` was added before the final `y`); then they diverge. Elsewhere in the book those three words do not stand one after another.
+**Files:** `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel_run.txt`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs_run.txt`
 
-#### Pokus 2: Kolo srovnané na `o` a `y`
+#### Experiment 2: The wheel aligned on `o` and `y`
 
-**Výsledek:** Čtvrtý prstenec o čtyři místa po směru hodin dal u slov prvních řádků jen přepis do jiných znaků. Posun o čtyři místa je vzdálenost `k` a `t` v řadě.
+**Result:** The fourth ring four places clockwise gave for the words of the first lines only a transcription into other signs. A shift by four places is the distance of `k` and `t` in the row.
 
-#### Pokus 3: Jen konce slov přes čtvrtý prstenec
+#### Experiment 3: Only word endings through the fourth ring
 
-**Výsledek:** Z devíti slov řádku zbude devět značek pěti druhů, což text neunese.
-**Soubory (pokusy 2 a 3):** `data/kolo_pomucka_2026-10-09/hlavni/wheel_play.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play_oy.txt`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2_run.txt`
+**Result:** Of the nine words of a line nine marks of five kinds remain, which the text cannot bear.
+**Files (experiments 2 and 3):** `data/kolo_pomucka_2026-10-09/hlavni/wheel_play.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play_oy.txt`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2_run.txt`
 
-#### Pokus 4: Albertiho druhá metoda krok za krokem na listu
+#### Experiment 4: Alberti's second method step by step on the folio
 
-**Výsledek:** Neukáže nic: `y` je na čtvrtém prstenci třikrát a `l` pětkrát, takže není jasné, které místo otočit.
-**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk.py`, `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk_run.txt`
+**Result:** It shows nothing: `y` is on the fourth ring three times and `l` five times, so it is not clear which place to turn.
+**Files:** `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk.py`, `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk_run.txt`
 
-#### Pokus 5: Zvláštní znaky jako značky, podle kterých se prstenec nastavuje
+#### Experiment 5: Special signs as marks by which a ring is set
 
-**Výsledek:** Prstence otočené tak, aby jejich zvláštní znaky (`v`, 169 až 172) padly na tytéž znaky řady: čtvrtý a první o čtyři místa po směru hodin, třetí asi o jedenáct míst (naráz `vo` pod `v`, `172` pod `172`, `v` pod `169v`). Kolik by takhle padlo náhodou, nezkoušeno.
-**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/registration.py`, `data/kolo_pomucka_2026-10-09/hlavni/registration_run.txt`
+**Result:** The rings turned so that their special signs (`v`, 169 to 172) fall on the same signs of the row: the fourth and the first four places clockwise, the third about eleven places (at once `vo` under `v`, `172` under `172`, `v` under `169v`). How many would fall like this by chance, not tried.
+**Files:** `data/kolo_pomucka_2026-10-09/hlavni/registration.py`, `data/kolo_pomucka_2026-10-09/hlavni/registration_run.txt`
 
-#### Pokus 6: Pozorování RemoteFox na otočném kole
+#### Experiment 6: RemoteFox's observation on the rotating wheel
 
-**Výsledek:** RemoteFox: točí-li kruhem 3 tak, že zobáček `v` ukazuje na `y` v kruhu 2, je zobáček kruhu 1 na kruhu 3 `o`. **Sedí** jen pro `y` třetí čtvrtiny, u ostatních tří `y` ne.
-**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/beaks.py`, `data/kolo_pomucka_2026-10-09/hlavni/beaks_run.txt`
+**Result:** RemoteFox: if he turns circle 3 so that the beak `v` points at the `y` in circle 2, the beak of circle 1 is on circle 3 at `o`. **It fits** only for the `y` of the third quarter, for the other three `y` it does not.
+**Files:** `data/kolo_pomucka_2026-10-09/hlavni/beaks.py`, `data/kolo_pomucka_2026-10-09/hlavni/beaks_run.txt`
 
-#### Pokus 7: Písmena pod čísly a znaky před řádky listu
+#### Experiment 7: Letters under numbers and signs before the lines of the folio
 
-**Výsledek:** Pozorování RemoteFox (čára od `s` přes střed sahá na `sh`) **sedí**, obě stojí pod `171`. Nález o `171` drží, hypotéza „`171` je index a znak před řádkem říká čtvrtinu“ po oponentuře oporu nemá.
+**Result:** RemoteFox's observation (a line from `s` through the centre reaches `sh`) **fits**, both stand under `171`. The finding about `171` holds, the hypothesis "`171` is an index and the sign before the line tells the quadrant" has no support after the opposition review.
 
-![Čtyři paprsky přes znaky 171 řady a znaky, které pod nimi stojí](images/teorie/f57v_pod_171.jpg)
+![Four rays through the signs 171 of the row and the signs that stand under them](images/teorie/f57v_pod_171.jpg)
 
-- **Dva znaky slova pod stejným číslem v různých čtvrtinách:** šest z patnácti slov (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`), všechna pod `171`; po rozdání šest a víc 28krát z 2000, v rámci odstavce 10krát z 2000; jiné místo řady to nedá.
-- **Všechny znaky slova pod čísly jedné čtvrtiny:** čtyři z patnácti, po rozdání 343krát z 2000, tedy nic.
-- **Oponenti:** zvláštní je hlouček (pod čtyřmi `171` devět znaků sedmi druhů), ne list; f49v se schází na témže místě; znak čtvrtinu neříká (sedí u 12 z 34).
+- **Two signs of a word under the same number in different quadrants:** six of fifteen words (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`), all under `171`; after dealing six or more 28 times out of 2000, within a paragraph 10 times out of 2000; another place of the row does not give it.
+- **All signs of a word under the numbers of one quadrant:** four of fifteen, after dealing 343 times out of 2000, so nothing.
+- **Opponents:** what is odd is the cluster (under four `171` nine signs of seven kinds), not the folio; f49v meets at the same place; the sign does not tell the quadrant (fits for 12 of 34).
 
-**Meze:** míru jsem volila až po pohledu na list. Dvě chyby ve skriptu opraveny.
-**Soubory:** `scripts/archive/analysis/f66r_signs_under_numbers.py`, `data/results/2026-10-09_f66r_signs_under_numbers/f66r_signs_under_numbers_run.txt`, `scripts/archive/f57v_under_171_figure.py`, `data/results/2026-10-09_f57v_under_171_figure/f57v_under_171_figure_run.txt`
+**Limits:** I chose the measure only after looking at the folio. Two errors in the script fixed.
+**Files:** `scripts/archive/analysis/f66r_signs_under_numbers.py`, `data/results/2026-10-09_f66r_signs_under_numbers/f66r_signs_under_numbers_run.txt`, `scripts/archive/f57v_under_171_figure.py`, `data/results/2026-10-09_f57v_under_171_figure/f57v_under_171_figure_run.txt`
 
-#### Pokus 8: Zobáčky na skenu
+#### Experiment 8: Beaks on the scan
 
-**Výsledek:** Všech čtrnáct `v` kola je nakreslených stejně, špičkou ven; liší se místem: první a čtvrtý prstenec jím začínají na paprsku prvního znaku řady (`o`), třetí jím končí dvě místa před čárou začátku.
+**Result:** All fourteen `v` of the wheel are drawn the same way, tip outwards; they differ in place: the first and fourth rings start with it on the ray of the first sign of the row (`o`), the third ends with it two places before the start line.
 
-![Všechna v kola f57v vyříznutá ze skenu a narovnaná](images/teorie/f57v_zobacky.jpg)
+![All the v of the wheel f57v cut out of the scan and straightened](images/teorie/f57v_zobacky.jpg)
 
-**Soubory:** `scripts/figures/f57v_beaks_figure.py`, `data/results/2026-10-09_f57v_beaks_figure/f57v_beaks_figure_run.txt`
+**Files:** `scripts/figures/f57v_beaks_figure.py`, `data/results/2026-10-09_f57v_beaks_figure/f57v_beaks_figure_run.txt`
 
-#### Pokus 9: `f` a `p` na listu
+#### Experiment 9: `f` and `p` on the folio
 
-**Výsledek:** Na listu drží `f` a `p` po odstavcích, v knize ne: sousední `f` a `p` uvnitř odstavce jsou stejná v 64,3 % případů, po rozdání 64,9 %; odstavců se čtyřmi a více takovými znaky je 48 ze 148, po rozdání průměrně 46.
-**Soubory:** `scripts/archive/analysis/f66r_f_and_p.py`, `data/results/2026-10-09_f66r_f_and_p/f66r_f_and_p_run.txt`, `scripts/archive/analysis/f_and_p_paragraphs.py`, `data/results/2026-10-09_f_and_p_paragraphs/f_and_p_paragraphs_run.txt`
+**Result:** On the folio `f` and `p` hold by paragraphs, in the book they do not: neighbouring `f` and `p` within a paragraph are the same in 64.3 % of cases, after dealing 64.9 %; paragraphs with four or more such signs number 48 of 148, after dealing 46 on average.
+**Files:** `scripts/archive/analysis/f66r_f_and_p.py`, `data/results/2026-10-09_f66r_f_and_p/f66r_f_and_p_run.txt`, `scripts/archive/analysis/f_and_p_paragraphs.py`, `data/results/2026-10-09_f_and_p_paragraphs/f_and_p_paragraphs_run.txt`
 
-#### Pokus 10: Znak před řádkem jako adresa, od které se čte dál
+#### Experiment 10: The sign before the line as an address from which one reads on
 
-**Výsledek:** U žádného z 32 řádků nedá vlastní znak víc podobných slov než místa ostatních znaků řady; sedí jen první řádek (`y`).
-**Soubory:** `scripts/archive/analysis/f66r_sign_address.py`, `data/results/2026-10-09_f66r_sign_address/f66r_sign_address_run.txt`
+**Result:** For none of the 32 lines does its own sign give more similar words than the places of the other signs of the row; only the first line (`y`) fits.
+**Files:** `scripts/archive/analysis/f66r_sign_address.py`, `data/results/2026-10-09_f66r_sign_address/f66r_sign_address_run.txt`
 
-#### Pokus 11: Čtvrtiny říkají totéž čtyřikrát, pokaždé jinak
+#### Experiment 11: The quadrants say the same thing four times, each time differently
 
-**Výsledek:** **hypotéza.** Čtyři čtvrtiny jsou čtyři podoby téhož (`k` nebo `t`, jedno `e` nebo dvě, slovo celé nebo kostra); na paprscích přes `171` stojí v prvním prstenci `okey`, `otey`, `okeey`, `o k`. Žádná čtvrtina ale nemá svou vlastní podobu (čtvrtinu slovo neřekne: 18 až 22 slov z 55). Třetí prstenec má proti řadě dvě polohy, nakreslenou a +63°; značek pod nepsaným znakem visí ve druhé devět ze čtrnácti, v nakreslené šest.
+**Result:** **hypothesis.** The four quadrants are four forms of the same thing (`k` or `t`, one `e` or two, the word whole or a skeleton); on the rays through `171` stand in the first ring `okey`, `otey`, `okeey`, `o k`. No quadrant, however, has its own form (the word does not tell the quadrant: 18 to 22 words of 55). The third ring has two positions against the row, the drawn one and +63°; of the marks hanging under the unwritten sign, nine of fourteen are in the second, six in the drawn one.
 
-![První a třetí prstenec jako čtyři řádky jedné tabulky](images/teorie/f57v_ctyri_radky_jedne_tabulky.jpg)
+![The first and third ring as four lines of one table](images/teorie/f57v_ctyri_radky_jedne_tabulky.jpg)
 
-**Soubory:** `scripts/archive/analysis/f66r_gallows_and_e.py`, `data/results/2026-10-09_f66r_gallows_and_e/f66r_gallows_and_e_run.txt`, `scripts/figures/f57v_virtual_wheel.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/poznamky.txt`
+**Files:** `scripts/archive/analysis/f66r_gallows_and_e.py`, `data/results/2026-10-09_f66r_gallows_and_e/f66r_gallows_and_e_run.txt`, `scripts/figures/f57v_virtual_wheel.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/poznamky.txt`
 
-#### Pokus 12: Znak před řádkem jako místo na kole, ostře
+#### Experiment 12: The sign before the line as a place on the wheel, sharply
 
-**Výsledek:** **Nedrží.** Slov kola do patnácti stupňů od vlastního znaku není víc než od cizích; vlastní znak je aspoň stejně dobrý jako každý jiný u 11 řádků z 25.
-**Soubory:** `scripts/archive/analysis/f66r_lines_from_wheel.py`, `data/results/2026-10-09_f66r_lines_from_wheel/f66r_lines_from_wheel_run.txt`
+**Result:** **Does not hold.** The words of the wheel within fifteen degrees of the line's own sign are no more numerous than from foreign ones; the own sign is at least as good as any other for 11 lines of 25.
+**Files:** `scripts/archive/analysis/f66r_lines_from_wheel.py`, `data/results/2026-10-09_f66r_lines_from_wheel/f66r_lines_from_wheel_run.txt`
 
-#### Pokus 13: Znak, čára přes střed a čtení dál
+#### Experiment 13: Sign, line through the centre and reading on
 
-**Výsledek:** Čára od `y` pod `171` přes střed končí na zobáčku, kterým končí třetí prstenec, a za ním začíná `daiin otey ofchey`, tedy první řádek. Jako postup pro list **neplatí**: u 13 z 25 řádků je vlastní znak stejně dobrý jako nejlepší cizí.
+**Result:** The line from `y` under `171` through the centre ends at the beak with which the third ring ends, and after it starts `daiin otey ofchey`, that is the first line. As a procedure for the folio it **does not hold**: for 13 of 25 lines the own sign is as good as the best foreign one.
 
-![Čára od y pod 171 přes střed končí na zobáčku, kterým končí třetí prstenec](images/teorie/f57v_y_pres_stred.jpg)
+![The line from y under 171 through the centre ends at the beak with which the third ring ends](images/teorie/f57v_y_pres_stred.jpg)
 
-**Soubory:** `scripts/archive/analysis/f66r_across_the_centre.py`, `data/results/2026-10-09_f66r_across_the_centre/f66r_across_the_centre_run.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/across_figure.py`
+**Files:** `scripts/archive/analysis/f66r_across_the_centre.py`, `data/results/2026-10-09_f66r_across_the_centre/f66r_across_the_centre_run.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/across_figure.py`
 
-#### Pokus 14: Co po oponentech zbylo z nočních kol
+#### Experiment 14: What was left of the night wheels after the opponents
 
-**Výsledek:** Jako postup nepřežil žádný kandidát; zbyla pozorování:
+**Result:** As a procedure no candidate survived; observations remained:
 
-- **Znak před řádkem a první znak řádku jako konec a začátek slova:** f66r 11 řádků ze 16, po rozdání obvykle 6.
-- **Nad `171` v prvním prstenci ve všech čtvrtinách `o` a vysoký znak:** přeházené prstence jednou ze 300.
-- **Odstavce listu a položky třetího prstence:** předěly padnou na mezery u čtyř až pěti z pěti, pootočený prstenec u dvou až tří.
-- **Kolo nepíše `-edy` ani jednou, list u každého sedmého slova.**
+- **The sign before the line and the first sign of the line as the end and start of a word:** f66r 11 lines of 16, after dealing usually 6.
+- **Above `171` in the first ring in all quadrants `o` and a gallows:** shuffled rings once in 300.
+- **Paragraphs of the folio and items of the third ring:** the breaks fall on spaces for four to five of five, a turned ring for two to three.
+- **The wheel writes `-edy` not once, the folio at every seventh word.**
 
-Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes střed, postupy, které kolem jako tabulkou ženou latinu; žádné z 22 rozbalení slova na „písmena z kotouče“ se nečte v žádném z devíti jazyků.
-**Soubory:** `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/geometrie/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/sev/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/latina/oponent/oponentura.txt`
+Fell: a quadrant mark inside a word, the seam as a step along a ring or across the centre, procedures that drive Latin through the wheel as through a table; none of the 22 unfoldings of a word into "letters from a disc" reads in any of nine languages.
+**Files:** `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/geometrie/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/sev/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/latina/oponent/oponentura.txt`
 
-#### Pokus 15: Druhá poloha třetího prstence
+#### Experiment 15: The second position of the third ring
 
-**Výsledek:** Třetí prstenec o 63,5° po směru hodin nese pod `171` slova rodiny `okey` (`otey`, `dkedar`, `chety`); tři slova té rodiny pod `171` dá 37 pootočení ze 720, nakreslená poloha žádné.
-**Soubory:** `scripts/archive/analysis/f57v_ring3_second_place.py`, `data/results/2026-10-09_f57v_ring3_second_place/f57v_ring3_second_place_run.txt`
+**Result:** The third ring turned by 63.5° clockwise carries under `171` the words of the family `okey` (`otey`, `dkedar`, `chety`); three words of that family under `171` are given by 37 turns of 720, the drawn position by none.
+**Files:** `scripts/archive/analysis/f57v_ring3_second_place.py`, `data/results/2026-10-09_f57v_ring3_second_place/f57v_ring3_second_place_run.txt`
 
-#### Pokus 16: Znaky sloupce po dvojicích
+#### Experiment 16: The signs of the column in pairs
 
-**Výsledek:** RemoteFox: znaky sloupce jsou páry nastavení stroje. Dva znaky dvojice stojí na kole u sebe u 12 dvojic z 15, ale po rozdání je to obvykle 11 a dvanáct a víc vyjde 618krát z 2000: pravidlo z toho není.
-**Soubory:** `scripts/archive/analysis/f66r_sign_pairs.py`, `data/results/2026-10-09_f66r_sign_pairs/f66r_sign_pairs_run.txt`, `scripts/archive/paper_transcript_pdf.py`
+**Result:** RemoteFox: the signs of the column are pairs of machine settings. The two signs of a pair stand next to each other on the wheel for 12 pairs of 15, but after dealing it is usually 11 and twelve or more comes out 618 times of 2000: no rule comes out of it.
+**Files:** `scripts/archive/analysis/f66r_sign_pairs.py`, `data/results/2026-10-09_f66r_sign_pairs/f66r_sign_pairs_run.txt`, `scripts/archive/paper_transcript_pdf.py`
 
-#### Pokus 17: Co z písma textu kolo samostatně nemá
+#### Experiment 17: What the wheel does not have on its own from the script of the text
 
-**Výsledek:** Samostatné znaky kola dělají 72 % znaků textu; chybí `ch`, `n`, `i`, `q` a složené znaky. S `aiin` a `ar` jako jedním znakem je začátek čtvrtého prstence jedna řada bez výjimky (27 položek) a sloupec znaků listu taky (34 z 34).
-**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, `scripts/figures/f66r_compound_signs_figure.py`, `data/results/2026-10-09_f66r_compound_signs_figure/f66r_compound_signs_figure_run.txt`
+**Result:** The separate signs of the wheel make 72 % of the signs of the text; `ch`, `n`, `i`, `q` and compound signs are missing. With `aiin` and `ar` as one sign the start of the fourth ring is one row without exception (27 items) and so is the column of signs of the folio (34 of 34).
+**Files:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, `scripts/figures/f66r_compound_signs_figure.py`, `data/results/2026-10-09_f66r_compound_signs_figure/f66r_compound_signs_figure_run.txt`
 
-#### Pokus 18: Prázdné pásy mezi prstenci
+#### Experiment 18: Empty bands between the rings
 
-**Výsledek:** **hypotéza.** RemoteFox: chybí jedno kolo a mezery mezi prstenci jsou místo, kam patřilo. Vyloučit se to nedá. Sken: sedm pásů skoro stejné šířky, psaný je každý druhý (prázdné 78, 90, 97 bodů, psané 86 až 112); v prázdných pásech inkoust pod 1 % plochy, v psaných 9 až 12 %; jinde v knize takové pásy nejsou. Sloupec znaků f66r stočený do pásu nesedí (2 275 bodů proti 4 018).
+**Result:** **hypothesis.** RemoteFox: one wheel is missing and the gaps between the rings are the place where it belonged. It cannot be ruled out. Scan: seven bands of almost the same width, every second one is written (empty 78, 90, 97 points, written 86 to 112); in the empty bands ink under 1 % of the area, in the written ones 9 to 12 %; elsewhere in the book there are no such bands. The column of signs of f66r rolled into a band does not fit (2,275 points against 4,018).
 
-![Tři prázdné pásy kola f57v narovnané dokola po čtvrtinách, se zvednutým kontrastem](images/teorie/f57v_prazdne_pasy_dokola.jpg)
+![Three empty bands of the wheel f57v straightened around, by quadrants, with raised contrast](images/teorie/f57v_prazdne_pasy_dokola.jpg)
 
-**Soubory:** `scripts/archive/analysis/f57v_empty_bands.py`, `data/results/2026-10-10_f57v_empty_bands/f57v_empty_bands_run.txt`, `scripts/archive/f57v_empty_bands_figure.py`, `data/results/2026-10-10_f57v_empty_bands_figure/f57v_empty_bands_figure_run.txt`
+**Files:** `scripts/archive/analysis/f57v_empty_bands.py`, `data/results/2026-10-10_f57v_empty_bands/f57v_empty_bands_run.txt`, `scripts/archive/f57v_empty_bands_figure.py`, `data/results/2026-10-10_f57v_empty_bands_figure/f57v_empty_bands_figure_run.txt`
 
-#### Pokus 19: Dvě doložené pomůcky, které druhé kolo nepotřebují
+#### Experiment 19: Two attested aids that do not need a second wheel
 
-**Výsledek:** Dvě doložené stavby (Meister 1906) čtou řadu jinak než jako abecedu. Klíč psaný pozpátku pod sebe z 17 písmen se čte proti sobě samému a řada kola má taky 17 míst, deváté se mezi čtvrtinami mění (`f`, `f`, `p`, `p`); jinak protějšky spolu nestojí častěji než náhodou (263krát a 656krát z 2000).
+**Result:** Two attested constructions (Meister 1906) read the row other than as an alphabet. A key written backwards one under another from 17 letters is read against itself, and the row of the wheel also has 17 places, the ninth changes between the quadrants (`f`, `f`, `p`, `p`); otherwise the counterparts do not stand together more often than by chance (263 times and 656 times of 2000).
 
-![Řada sedmnácti kola f57v přeložená v devátém místě: každé místo vedle místa naproti, ve všech čtyřech čtvrtinách](images/teorie/f57v_rada_prelozena.jpg)
+![The row of seventeen of the wheel f57v folded at the ninth place: each place beside the place opposite, in all four quadrants](images/teorie/f57v_rada_prelozena.jpg)
 
-**Meze:** obě jsou mladší než pergamen a je to obdoba stavby, ne pramen.
-**Soubory:** `scripts/archive/f57v_row_folded_figure.py`, `data/results/2026-10-10_f57v_row_folded_figure/f57v_row_folded_figure_run.txt`
+**Limits:** both are younger than the parchment and it is an analogy of a construction, not a source.
+**Files:** `scripts/archive/f57v_row_folded_figure.py`, `data/results/2026-10-10_f57v_row_folded_figure/f57v_row_folded_figure_run.txt`
 
-#### Pokus 20: Dvě kola po dvou pásech
+#### Experiment 20: Two wheels of two bands each
 
-**Výsledek:** **hypotéza.** RemoteFox přečetl kresbu dole na f66r (ležící člověk a dvě kola) jako pokyn rozložit kolo na dvě po dvou pásech. Plyne z toho, že se točí jedním kusem a polohy z pokusů 5, 6 a 15 platí jinak; rozhraní kol je řada a třetí prstenec. Vnitřní kolo otáčené po půl stupni: jak je nakreslené, stojí pět položek na paprsku proti stejné vnější (obvyklá poloha tři, jedna z dvaceti šest a víc, nejlepší osm, a to o 253,5° a 309° až 310,5°); nakreslená poloha není zvláštní.
+**Result:** **hypothesis.** RemoteFox read the drawing at the bottom of f66r (a lying person and two wheels) as an instruction to split the wheel into two of two bands each. It follows that it is turned as one piece and the positions from experiments 5, 6 and 15 hold differently; the interface of the wheels is the row and the third ring. The inner wheel turned by half a degree: as it is drawn, five items stand on a ray against the same outer one (usual position three, one of twenty-six or more, best eight, and that at 253.5° and 309° to 310.5°); the drawn position is not special.
 
-**Meze:** pohled bez zasazené kontroly; co se při točení má srovnat, není jasné.
-**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/figures/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`
+**Limits:** a view without a planted check; what is to be compared while turning is not clear.
+**Files:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/figures/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`
 
-#### Pokus 21: Srovnat písmena, rozložit slova, skákat po segmentech
+#### Experiment 21: Align the letters, unfold the words, hop along segments
 
-**Výsledek:** Postup RemoteFox: vnitřní kolo otočit o 89°, až první `o` čtvrtého prstence stojí pod `y` řady, najít celé slovo na třetím prstenci a číst znak řady nad ním (`daiin` dá `x`); znak, který na kole není, složit ze značek. Něco vyleze při každém natočení (14 míst řady ze 17, jinde 12 až 17). V této poloze stojí pod vlastním počátečním znakem čtyři položky, obvyklé natočení tři, nejlepší sedm.
+**Result:** RemoteFox's procedure: turn the inner wheel by 89° until the first `o` of the fourth ring stands under the `y` of the row, find the whole word on the third ring and read the sign of the row above it (`daiin` gives `x`); a sign that is not on the wheel is composed from marks. Something comes out at every turn (14 places of the row of 17, elsewhere 12 to 17). In this position four items stand under their own starting sign, the usual turn three, best seven.
 
-![Kolo f57v s vnitřním kolem otočeným tak, že první o čtvrtého prstence stojí pod y řady; červený paprsek přes y a o, zelený přes daiin třetího prstence k x řady](images/teorie/f57v_o_pod_y.jpg)
+![The wheel f57v with the inner wheel turned so that the first o of the fourth ring stands under the y of the row; a red ray through y and o, a green one through daiin of the third ring to the x of the row](images/teorie/f57v_o_pod_y.jpg)
 
-**Meze:** jedno natočení pro všechny dvojice znaků před řádky dá nejlepší 6 ze 14 (obvyklá 2).
-**Soubory:** `scripts/archive/analysis/f57v_aligned_pair.py`, `data/results/2026-10-10_f57v_aligned_pair/f57v_aligned_pair_run.txt`
+**Limits:** one turn for all pairs of signs before the lines gives the best 6 of 14 (usual 2).
+**Files:** `scripts/archive/analysis/f57v_aligned_pair.py`, `data/results/2026-10-10_f57v_aligned_pair/f57v_aligned_pair_run.txt`
 
-#### Pokus 22: Hraní v tabulkách: znak jako nastavení a řádek jako úsek prstence
+#### Experiment 22: Play in tables: sign as a setting and line as a stretch of a ring
 
-**Výsledek:**
+**Result:**
 
-- **Znak před řádkem jako nastavení dvou kol:** 144 způsobů, výsledek **nic**; v žádném nedají pravé znaky sourodější výstup než znaky přeházené mezi řádky (u nejlepšího je to stejně dobré v 20 % případů). Zasazený list pozná zkouška ve 121 způsobech ze 144.
-- **Řádek jako úsek prstence:** úsek třetího prstence nesou dva řádky z 32 (řádek 1 a 14, oba znak `y`, oba u čáry začátku); rozdaný prstenec ho nedá ani jednou z dvou set. Ostatních třicet řádků úsek nenese.
+- **The sign before the line as a setting of two wheels:** 144 ways, the result is **nothing**; in none do the true signs give a more homogeneous output than signs shuffled between lines (for the best one it is equally good in 20 % of cases). The planted folio is recognised by the test in 121 ways of 144.
+- **The line as a stretch of a ring:** a stretch of the third ring is carried by two lines of 32 (lines 1 and 14, both sign `y`, both at the start line); a dealt ring does not give it even once in two hundred. The other thirty lines do not carry a stretch.
 
-**Meze:** `aiin` jako jeden znak nic nemění; o čtení „slovo za znak“ zkouška neříká nic.
-**Soubory:** `scripts/archive/analysis/f66r_setting_by_sign.py`, `data/results/2026-10-10_f66r_setting_by_sign/f66r_setting_by_sign_run.txt`, `scripts/archive/analysis/f66r_ring_stretch_of_line.py`, `data/results/2026-10-10_f66r_ring_stretch_of_line/f66r_ring_stretch_of_line_run.txt`
+**Limits:** `aiin` as one sign changes nothing; about the reading "word for sign" the test says nothing.
+**Files:** `scripts/archive/analysis/f66r_setting_by_sign.py`, `data/results/2026-10-10_f66r_setting_by_sign/f66r_setting_by_sign_run.txt`, `scripts/archive/analysis/f66r_ring_stretch_of_line.py`, `data/results/2026-10-10_f66r_ring_stretch_of_line/f66r_ring_stretch_of_line_run.txt`
 
-#### Pokus 23: Dešifrování posledním znakem předchozího slova, bez znalosti kola
+#### Experiment 23: Decryption by the last sign of the previous word, without knowing the wheel
 
-**Výsledek:** Po označení slova stavem (poslední znak předchozího slova) na sobě slova nezávisejí o nic víc: rukopis 0,000 až 0,002 bitu na slovo, slova rozdaná znovu 0,000 až 0,001. Kontrola prošla: jazyk zašifrovaný tímto způsobem dá 0,010 až 0,101 bitu, u každého z dvanácti textů aspoň čtyřikrát víc než rozdaný.
+**Result:** After tagging a word with a state (the last sign of the previous word) the words do not depend on each other any more than before: the manuscript 0.000 to 0.002 bits per word, words dealt again 0.000 to 0.001. The check passed: a language encrypted in this way gives 0.010 to 0.101 bits, for each of the twelve texts at least four times more than the dealt one.
 
-![Dva pruhy bodů: co říká sousední slovo v textu, jak je zapsán, a co přidá po dešifrování stavem; rukopis červeně, jazyky modře, rozdaná slova šedě](images/teorie/slova_po_desifrovani_stavem.png)
+![Two strips of points: what the neighbouring word says in the text, as it is written, and what it adds after decryption by the state; manuscript in red, languages in blue, dealt words in grey](images/teorie/slova_po_desifrovani_stavem.png)
 
-**Meze:** test nevidí stav nezapsaný v textu, víc napsaných slov za jednu věc, slova přeházená v řádku ani klíč z otevřeného slova; jazyk s vazbou několikrát slabší než latina by neviděl.
-**Soubory:** `scripts/archive/analysis/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/figures/state_tagged_words_figure.py`, `data/results/2026-10-10_state_tagged_words_figure/state_tagged_words_figure_run.txt`
+**Limits:** the test does not see a state not written in the text, several written words for one thing, words shuffled in a line, nor a key from a plaintext word; a language with a linkage several times weaker than Latin it would not see.
+**Files:** `scripts/archive/analysis/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/figures/state_tagged_words_figure.py`, `data/results/2026-10-10_state_tagged_words_figure/state_tagged_words_figure_run.txt`
 
-#### Pokus 24: Dva řádky bloku jako tentýž text přes dvě nastavení dvou kol
+#### Experiment 24: Two lines of a block as the same text through two settings of two wheels
 
-**Výsledek:** **Žádný postup nevyšel.** Z 22 154 obměn sedmi lamačů nevyšel postup, kterým z jednoho řádku bloku přes kolo vyjde druhý; zasazený list našel každý lamač, takže úplnou šifru těchto druhů by testy viděly. Dva řádky bloku nemají ve 158 sloupcích dvaceti dvojic ani jednou stejné slovo.
+**Result:** **No procedure worked out.** Of 22,154 variants of seven crackers no procedure came out by which one line of a block gives the other through the wheel; the planted folio was found by every cracker, so a complete cipher of these kinds would be seen by the tests. Two lines of a block do not have the same word even once in 158 columns of twenty pairs.
 
-- **záměna přes řadu a čtvrtý prstenec:** 11 400 obměn, 18 shod z 92 proti 12,8; 79 % přeházených listů dopadne stejně.
-- **první a třetí prstenec jako předloha:** 316 obměn; prstenec nesou jen řádky 50 a 63.
-- **kusy slov na kotoučích:** 73 obměn, 14 shod proti 9,6; přeházené stejně dobré ve 12 %.
-- **skupiny značek jako nastavení nebo pravidla:** 317 obměn, 5 shod z 50 proti 1,7; kontrolor nepotvrdil.
-- **znak zabalený do slova:** 9 482 obměn, 6 shod ze 135 proti 6,7; kontrolor nepotvrdil.
-- **kolo jako tabulka:** 394 obměn, 1 shoda z 39.
-- **volná ruka:** 172 obměn, 28 shod ze 78; přeházené stejně dobré v 55 %.
+- **swap across the row and the fourth ring:** 11,400 variants, 18 matches of 92 against 12.8; 79 % of shuffled folios come out the same.
+- **first and third ring as a template:** 316 variants; only lines 50 and 63 carry the ring.
+- **pieces of words on the discs:** 73 variants, 14 matches against 9.6; shuffled equally good in 12 %.
+- **groups of marks as a setting or rules:** 317 variants, 5 matches of 50 against 1.7; the checker did not confirm.
+- **sign wrapped into a word:** 9,482 variants, 6 matches of 135 against 6.7; the checker did not confirm.
+- **the wheel as a table:** 394 variants, 1 match of 39.
+- **free hand:** 172 variants, 28 matches of 78; shuffled equally good in 55 %.
 
-![Kolo f57v na skenu s naším čtením: každý prstenec rozříznutý tam, kde končí čtvrtina jeho položek; čtyři zelené přímky ze středu dělí první i třetí prstenec na čtvrtiny naráz](images/teorie/f57v_ctvrtiny_podle_poctu.jpg)
+![The wheel f57v on the scan with our reading: each ring cut where the quarter of its items ends; four green straight lines from the centre divide the first and the third ring into quarters at once](images/teorie/f57v_ctvrtiny_podle_poctu.jpg)
 
-- **Čtvrtky kola:** stejné je dělí jen počet položek (první, třetí a čtvrtý prstenec 51, 31 a 35); řezy prvního a třetího prstence leží na stejných paprscích, náhodou 10krát z 5000. Řádek 50 opisuje první čtvrtku třetího prstence (`daiin otey ofchey shes o d okeeod l`) pěti slovy.
-- **Sloupec znaků:** znaky bloku možná říkají jednu polohu kola (107,8°, šest bloků ze šesti, náhodou 0,4 až 17 %); kontrolor: vybráno po měření.
-- **Oprava bloků:** `salf` patří k `y` a `f`, věta o dvojím `f` s jiným textem neplatí; poloha podle opravených bloků drží u 7 z 8.
+- **Quarters of the wheel:** they are divided equally only by the number of items (first, third and fourth ring 51, 31 and 35); the cuts of the first and third ring lie on the same rays, by chance 10 times of 5000. Line 50 copies the first quarter of the third ring (`daiin otey ofchey shes o d okeeod l`) with five words.
+- **Column of signs:** the signs of a block may say one position of the wheel (107.8°, six blocks of six, by chance 0.4 to 17 %); checker: chosen after measuring.
+- **Correction of the blocks:** `salf` belongs to `y` and `f`, the sentence about the double `f` with other text does not hold; the position by the corrected blocks holds for 7 of 8.
 
-**Meze:** testy nevidí šifru, kterou se řídí míň než třetina slov, stav závislý na napsaných slovech ani jednotku jinou než slovo, kus slova nebo znak; nikdo nečetl, co z kola vyleze jako text.
+**Limits:** the tests do not see a cipher that governs less than a third of the words, a state dependent on written words, nor a unit other than a word, a piece of a word or a sign; nobody read what comes out of the wheel as text.
 
-**Soubory:** `data/results/2026-10-10_kolo_dve_nastaveni/`, `scripts/figures/f66r_blocks_figure.py`, `data/results/2026-10-10_f66r_blocks_figure/f66r_blocks_figure_run.txt`
+**Files:** `data/results/2026-10-10_kolo_dve_nastaveni/`, `scripts/figures/f66r_blocks_figure.py`, `data/results/2026-10-10_f66r_blocks_figure/f66r_blocks_figure_run.txt`
 
-#### Pokus 25: Značky jako přepisovací pravidla: co z kola vyleze jako text
+#### Experiment 25: Marks as rewrite rules: what comes out of the wheel as text
 
-**Výsledek:** Čitelného nevyšlo nic: žádná věta a žádný jazyk. Ze 17 návrhů tří čtenářů nepřežil jako čtení žádný. Řada není abeceda jazyka, takže přes ni se text přečíst nedá; dvanáct řádků šesti bloků nevyjde v jedné abecedě (podíl stejných dvojic 0,083 proti 0,092 při náhodném natočení).
+**Result:** Nothing readable came out: no sentence and no language. Of 17 proposals of three readers none survived as a reading. The row is not the alphabet of a language, so no text can be read through it; the twelve lines of six blocks do not come out in one alphabet (share of identical pairs 0.083 against 0.092 with a random turn).
 
-- **Značky jako písmena textu:** 101 znaků jedné tabulky nesedí na latinu, italštinu, němčinu ani češtinu líp než přeházené; pravý text stejné délky zkouška pozná 24krát z 24.
-- **Páry jako záměna písmen:** po stejné skupině stojí na dvou prstencích různá slova a žádný výklad neudělá ze slova kola jiné; opis na listu pravidla neukazuje (z 11 rozdílů jdou jako pár zapsat 2).
-- **Pravidlo švu (začátek slova je lepidlo):** na listu 193 z 254 slov má nejčastější začátek svého místa, přeházené 159 a ani jednou z 2000 tolik.
-- **Začátek třetího prstence třikrát:** `daiin otey ofchey` na kole, `pdaiin oteedy opchedy` na f66r.50 a `pdaiin qoteedy opchey` na f86v5.7; náhoda 0,4 až 1,7 %, dál než tři slova se řádky neshodují. Řádek 63 opis není.
+- **Marks as letters of the text:** 101 signs of one table fit Latin, Italian, German or Czech no better than shuffled ones; true text of the same length the test recognises 24 times of 24.
+- **Pairs as a swap of letters:** after the same group, different words stand on the two rings, and no interpretation makes one word of the wheel into another; the copy on the folio does not show the rule (of 11 differences 2 can be written as a pair).
+- **Seam rule (the start of a word is glue):** on the folio 193 of 254 words have the most frequent start of their place, shuffled 159 and not once in 2000 so many.
+- **The start of the third ring three times:** `daiin otey ofchey` on the wheel, `pdaiin oteedy opchedy` on f66r.50 and `pdaiin qoteedy opchey` on f86v5.7; chance 0.4 to 1.7 %, beyond three words the lines do not agree. Line 63 is not a copy.
 
-![Tři výřezy ze skenů pod sebou: začátek třetího prstence kola daiin otey ofchey shes, začátek řádku f66r.50 pdaiin oteedy opchedy chap a začátek řádku f86v5.7 pdaiin qoteedy opchey qopor](images/teorie/zacatek_trikrat.jpg)
+![Three crops from the scans one under another: the start of the third ring of the wheel daiin otey ofchey shes, the start of the line f66r.50 pdaiin oteedy opchedy chap and the start of the line f86v5.7 pdaiin qoteedy opchey qopor](images/teorie/zacatek_trikrat.jpg)
 
-**Meze:** čtenáři nezkoušeli víc znaků za písmeno, slabiky, prázdné znaky ani tabulku se stavem; bloky listu měli podle projektu, ne podle opravy z pokusu 24.
+**Limits:** the readers did not try more signs per letter, syllables, empty signs, nor a table with a state; they had the blocks of the folio according to the project, not according to the correction from experiment 24.
 
-**Soubory:** `data/results/2026-10-10_kolo_cteni/`, `scripts/archive/opening_thrice_figure.py`, `data/results/2026-10-10_opening_thrice_figure/opening_thrice_figure_run.txt`, `I90`
+**Files:** `data/results/2026-10-10_kolo_cteni/`, `scripts/archive/opening_thrice_figure.py`, `data/results/2026-10-10_opening_thrice_figure/opening_thrice_figure_run.txt`, `I90`
 
-#### Pokus 26: Pravidlo švu jako dané: jak ho kolo říká a co po něm zbude
+#### Experiment 26: The seam rule as given: how the wheel says it and what remains after it
 
-> !! **RemoteFox k pokusům 26 a 27 (11. 10. 2026):** „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“
+> !! **RemoteFox on experiments 26 and 27 (11 Oct 2026):** "We've got those substitution rules wrong, that other thread was looking for a generator again. It looked for what is in the text, we're looking for the inverse. What was substituted is therefore no longer in the text. And they're pairs, never a single sign."
 
-**Výsledek:** Čitelný text nevyšel; vyšlo šest hypotéz o tom, jak kolo pravidlo švu říká. Čtení „značka a slovo jsou příklad pravidla švu“ je podle RemoteFox špatně.
+**Result:** No readable text came out; six hypotheses came out about how the wheel says the seam rule. The reading "the mark and the word are an example of the seam rule" is wrong according to RemoteFox.
 
-![Čtyři výřezy kola pod sebou, jeden na každou kopii řady: první prstenec a pod ním značky řady 170 a 171. Nad nimi stojí sos a okey, daiir a otey, značky v r a slovo okeey, dydas a značky o k](images/teorie/f57v_spoj_ctyrikrat.jpg)
+![Four crops of the wheel one under another, one for each copy of the row: the first ring and under it the marks of the rows 170 and 171. Above them stand sos and okey, daiir and otey, marks in v r and the word okeey, dydas and marks o k](images/teorie/f57v_spoj_ctyrikrat.jpg)
 
-- **Hypotéza 1, skupina značek zastupuje kraj slova:** čtyři spoje ze čtyř mají začátek, jaký text píše po takovém konci nejčastěji; náhodou 45 z 5000. Netýká se `qo` a konce `s`, kterých tabulka kola nemá; čtvrtý prstenec a sloupec listu nefungují.
-- **Hypotéza 2, f66r.50 jde po třetím prstenci za první skupinu:** po `ypches` stojí `cholpchd` a `okedals` jako `o d` a `okeeod`; náhodou 0,08 až 0,47 %. Tři slova mezi tím prstenec nemá.
-- **Hypotéza 3, prstence 1 a 3 jsou smyčka a `dairal` ji zavírá:** f86v6.36 začíná `dairal daiin qokar`; oba začátky řádků naráz náhodou 0 z 5000. Jen náklon: podobná místa jsou i jinde a nulou vyjdou v 1,25 až 7,5 %.
-- **Hypotéza 4, začátek slova není písmeno slova:** tabulka trefí začátek u 198 slov z 260 listu proti 163 přeházeným; zbývá 1,0 až 1,2 bitu na slovo.
-- **Hypotéza 5, slovo bez začátku je hlava s řadou `e` a ocas:** 75 % zbytků knihy je jeden takový kus (dobové texty nejvýš 42 %); hlava a ocas jsou ale závislé a 27 % zbytků mimo seznamy.
-- **Hypotéza 6, kolo píše slova krátce a text je natahuje:** `otey` se v obou zápisech píše `oteedy` a `qoteedy` proti zvyku rukou; v knize jako celku se počet `e` vrací jen náhodou (58,8 % proti 59,4).
+- **Hypothesis 1, a group of marks stands in for the edge of a word:** four joins of four have the start that the text writes most often after such an ending; by chance 45 of 5000. It does not concern `qo` and an ending `s`, which the table of the wheel does not have; the fourth ring and the column of the folio do not work.
+- **Hypothesis 2, f66r.50 goes along the third ring after the first group:** after `ypches` stand `cholpchd` and `okedals` as `o d` and `okeeod`; by chance 0.08 to 0.47 %. The three words in between the ring does not have.
+- **Hypothesis 3, rings 1 and 3 are a loop and `dairal` closes it:** f86v6.36 starts `dairal daiin qokar`; both line starts at once by chance 0 of 5000. Only a lean: similar places are elsewhere too and with a null they come out in 1.25 to 7.5 %.
+- **Hypothesis 4, the start of a word is not a letter of the word:** the table hits the start for 198 words of 260 of the folio against 163 shuffled; 1.0 to 1.2 bits per word remain.
+- **Hypothesis 5, a word without a start is a head with a row of `e` and a tail:** 75 % of the remainders in the book are one such piece (period texts at most 42 %); the head and the tail are however dependent and 27 % of remainders are outside the lists.
+- **Hypothesis 6, the wheel writes words short and the text stretches them:** `otey` is written `oteedy` and `qoteedy` in both records, against the habit of the hands; in the book as a whole the number of `e` returns only by chance (58.8 % against 59.4).
 
-**Meze:** kontroloři měli zadání před tím, než RemoteFox chtěl hypotézy místo soudů; tabulka švu je spočítaná na týchž rukou, na kterých se zkouší.
+**Limits:** the checkers had the assignment before RemoteFox wanted hypotheses instead of judgements; the seam table is computed on the very hands on which it is tested.
 
-**Soubory:** `data/results/2026-10-10_kolo_cteni_sev/`, `scripts/archive/f57v_join_four_times_figure.py`, `data/results/2026-10-10_f57v_join_four_times_figure/f57v_join_four_times_figure_run.txt`, `scripts/archive/wheel_text_on_pages_figure.py`, `data/results/2026-10-10_wheel_text_on_pages_figure/wheel_text_on_pages_figure_run.txt`, `docs/FAKTA.md` `A14` a `A16`
+**Files:** `data/results/2026-10-10_kolo_cteni_sev/`, `scripts/archive/f57v_join_four_times_figure.py`, `data/results/2026-10-10_f57v_join_four_times_figure/f57v_join_four_times_figure_run.txt`, `scripts/archive/wheel_text_on_pages_figure.py`, `data/results/2026-10-10_wheel_text_on_pages_figure/wheel_text_on_pages_figure_run.txt`, `docs/FAKTA.md` `A14` and `A16`
 
-#### Pokus 27: Sedm pravidelností textu hledaných na kole a čtyři postupy, jak pomůcku použít
+#### Experiment 27: Seven regularities of the text sought on the wheel and four procedures for how to use the aid
 
-> !! **RemoteFox (11. 10. 2026):** „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“
+> !! **RemoteFox (11 Oct 2026):** "We've got those substitution rules wrong, that other thread was looking for a generator again. It looked for what is in the text, we're looking for the inverse. What was substituted is therefore no longer in the text. And they're pairs, never a single sign."
 
-**Výsledek:** Sedm agentů hledalo na kole f57v po jedné pravidelnosti textu, osmý složil čtyři postupy, devět dalších čísla přepočítalo (z 519 se 57 liší). Čitelný text nevyšel: nálezy se týkají jen krajů slov a řádků, ne toho, kudy vstupuje otevřený text.
+**Result:** Seven agents looked on the wheel f57v for one regularity of the text each, an eighth composed four procedures, nine more recomputed the numbers (of 519, 57 differ). No readable text came out: the findings concern only the edges of words and lines, not the way in which plaintext enters.
 
-![Kolo f57v na skenu s přepisem. Zeleně slova, před kterými nestojí psaná značka a která začínají na d, y, s, t nebo p; šedě slova bez značky, která začínají jinak; oranžově slova, která stojí hned za psanou značkou](images/teorie/f57v_slova_bez_znacky.jpg)
+![The wheel f57v on the scan with the transcription. In green the words before which no written mark stands and which start with d, y, s, t or p; in grey words without a mark that start otherwise; in orange words that stand right after a written mark](images/teorie/f57v_slova_bez_znacky.jpg)
 
-**Postupy použití:**
+**Procedures of use:**
 
-- **Postup 1 (prstence 1 a 3 jsou tabulka začátků):** sedí: kroky 3 a 4 u 16 394 z 22 974 slov knihy (71 %); nesedí: po `-y` a `-l` kolo nedává pokaždé totéž, zbytek slova neurčují; po přepočtu krok 4 dá 9 začátků z 10, ne 10 (`okedals`).
-- **Postup 2 (řada sedmnácti je seznam začátků a konců, ukazatel jde po řádcích):** sedí: `pdaiin`, `qokshd`; nesedí: `s` ani `sh`, `air`, 164 v řadě nejsou (7 až 14 řádků z 58), délku kroku nic neurčuje.
-- **Postup 3 (prst jde po třetím prstenci, počet `e` a smyčka se čtou z místa):** sedí: `pdaiin`, začátky na kole jdou nahoru 3 ze 3; nesedí: jde proti zadání; po přepočtu počet trefí 1 až 3 slova z 9, pravidlo drží 79 kroků z 234 (nová pořadí 78,8), drží jen krátká řada o 3 až 4 slovech.
-- **Postup 4 (znak na okraji je místo a natočení vnitřního kola):** sedí: `daiin`/`daiir`, `otey` na paprscích; nesedí: číslo přes list 7 řádků z 21 proti 6,9 potřetí; po přepočtu f66r.50 při 156,8° 3 slova z 9, ne 6, f86v5.7 3 z 9.
+- **Procedure 1 (rings 1 and 3 are a table of starts):** fits: steps 3 and 4 for 16,394 of 22,974 words of the book (71 %); does not fit: after `-y` and `-l` the wheel does not always give the same, the rest of the word is not determined; after recomputation step 4 gives 9 starts of 10, not 10 (`okedals`).
+- **Procedure 2 (the row of seventeen is a list of starts and ends, the pointer goes along the lines):** fits: `pdaiin`, `qokshd`; does not fit: neither `s` nor `sh`, `air`, 164 are in the row (7 to 14 lines of 58), nothing determines the length of the step.
+- **Procedure 3 (the finger goes along the third ring, the number of `e` and the loop are read from the place):** fits: `pdaiin`, starts on the wheel go up 3 of 3; does not fit: goes against the assignment; after recomputation the count hits 1 to 3 words of 9, the rule holds 79 steps of 234 (new orders 78.8), it holds only a short row of 3 to 4 words.
+- **Procedure 4 (the sign at the edge is a place and the turn of the inner wheel):** fits: `daiin`/`daiir`, `otey` on rays; does not fit: the number across the folio 7 lines of 21 against 6.9 for the third time; after recomputation f66r.50 at 156.8° 3 words of 9, not 6, f86v5.7 3 of 9.
 
-**Hypotézy o částech kola:**
+**Hypotheses about parts of the wheel:**
 
-- **Hypotéza 1 (slovo bez značky je psané jako první slovo řádku):** sedí: 22 slov z 37 proti 4 z 18, po čáře 6 ze 6, rozdání 95 z 20 000; nesedí: 15 slov začíná jinak, 4 slova za značkou začínají znakem řádku, `dkals` a `dkedar` kniha na začátku řádku nepíše.
-- **Hypotéza 2 (kolo píše šev jako kruhy knihy, `q` přidávají řádky):** sedí: 9 skupin z 9, 14 slov ze 14 s `o`, po přepočtu značka v 58 případech ze 73; nesedí: `daram qokar`, 10 slov bez `o`.
-- **Hypotéza 3 (řada střídá znaky začátku a konce kolem devátého místa):** sedí: 8 z 10 znaků, pořadí 1 ze 180; nesedí: `y` na lichém místě zavírá 82 až 91 % slov, `s` v řadě není, 7 míst nese znaky, kterými kniha nepíše.
-- **Hypotéza 4 (na hranicích kopií řady stojí slova z konce řádku):** sedí: `rkedam` 73 %, `daram` 71 %, `saly` 41 %, `dkals` 36 % poslední v řádku (kniha 11,7 %), kruhy knihy končí tak 19 ze 79; nesedí: `saiin` je začátek řádku, třetí prstenec nic takového nemá.
-- **Hypotéza 5 (`okeeod lkeeol dkedar rkedam` jdou pod `o l d r`):** sedí: 4 ze 4 v pořadí řady, 261 z 20 000, `okeey lkeey` v knize sedmkrát; nesedí: `d` ani `r` text před vysoký znak nedává, druhý a třetí krok 0 míst.
-- **Hypotéza 6 (třetí prstenec říká dvakrát počet `e` 3 3 2 2 1 0):** sedí: 12 slov z 12, korelace archů −0,74, −0,46, −0,72, řada v knize 2 řádky ze 4 130; nesedí: 6 slov z 18 mimo řady, bez lavice za dvě řada nevychází.
-- **Hypotéza 7 (slova s `e` za čárou, s `a` před ní):** sedí: `e` po čtvrtinách 10/13, 4/11, 4/12, 2/12, rozdání 12 z 5000 a 3 z 20 000; nesedí: `saly`, `daiin`, čtvrtý prstenec obráceně, střed; spád je to, čím slova začínají a končí.
-- **Hypotéza 8 (`f` nebo `p` podle devátého místa řady):** sedí: 9 položek z 9, před lavicí `p`/`f` 3 ze 4; nesedí: v knize se půlka nedrží (64,3 proti 64,9 %), f49v 1 z 5; po přepočtu 8 z 9 při zřetelném inkoustu.
-- **Hypotéza 9 (smyčka vysokého znaku je stav po úseku):** sedí: 39 volných znaků ze 40, první prstenec 15 z 15 (0,5 %), jiné kruhy 0 ze 43, f66r.73 až 76 `t` 8 z 8; nesedí: stojí na čtení `tedar`, `pchchy` jako `f` dá 13 % rozdání.
-- **Hypotéza 10 (vysoký znak vybírá znak před ním):** sedí: po `l` `k` 689 z 742, ruka 5 20 z 21; nesedí: po `y` `t` ne, list po `y` píše `k` 9 z 10.
-- **Hypotéza 11 (znak před řádkem na f66r je ukazatel a určuje konec řádku):** sedí: 11 řádků z 20 proti 0 z 38, z uzavíratelných 11 ze 14 proti 0 z 11; nesedí: visí na přiřazení řádků 73 a 74, mimo f66r a f49v 4 z 14.
-- **Hypotéza 12 (vnitřní kolo má polohy 64° a 157°):** sedí: čísla na paprscích znaku 171, 12 poloh ze 720; nesedí: poloha dosáhne stejného součtu při 33 rozdáních z 300, navržené polohy se vylučují.
-- **Hypotéza 13 (počet čárek ve znacích `a` je nastavení po úseku):** sedí: korelace +0,76 a +0,79, f66r.58 až 62 pět řádků s `aiir` (6 z 200); nesedí: ruka 1 −0,26, tvary s `n` se na listu nehýbou.
+- **Hypothesis 1 (a word without a mark is written as the first word of a line):** fits: 22 words of 37 against 4 of 18, after the line 6 of 6, dealing 95 of 20,000; does not fit: 15 words start otherwise, 4 words after a mark start with the sign of the line, `dkals` and `dkedar` the book does not write at the start of a line.
+- **Hypothesis 2 (the wheel writes the seam as the circles of the book, `q` is added by the lines):** fits: 9 groups of 9, 14 words of 14 with `o`, after recomputation a mark in 58 cases of 73; does not fit: `daram qokar`, 10 words without `o`.
+- **Hypothesis 3 (the row alternates signs of start and end around the ninth place):** fits: 8 of 10 signs, order 1 of 180; does not fit: `y` at an odd place closes 82 to 91 % of words, there is no `s` in the row, 7 places carry signs with which the book does not write.
+- **Hypothesis 4 (on the boundaries of the copies of the row stand words from the end of a line):** fits: `rkedam` 73 %, `daram` 71 %, `saly` 41 %, `dkals` 36 % last in the line (book 11.7 %), the circles of the book end so 19 of 79; does not fit: `saiin` is a line start, the third ring has nothing like that.
+- **Hypothesis 5 (`okeeod lkeeol dkedar rkedam` go under `o l d r`):** fits: 4 of 4 in the order of the row, 261 of 20,000, `okeey lkeey` in the book seven times; does not fit: neither `d` nor `r` gives the text before a gallows, the second and third step 0 places.
+- **Hypothesis 6 (the third ring says twice the number of `e` 3 3 2 2 1 0):** fits: 12 words of 12, correlation of sheets −0.74, −0.46, −0.72, the row in the book 2 lines of 4,130; does not fit: 6 words of 18 outside the row, without a bench counted as two the row does not come out.
+- **Hypothesis 7 (words with `e` beyond the line, with `a` before it):** fits: `e` by quadrants 10/13, 4/11, 4/12, 2/12, dealing 12 of 5000 and 3 of 20,000; does not fit: `saly`, `daiin`, the fourth ring reversed, the centre; the slope is what the words start and end with.
+- **Hypothesis 8 (`f` or `p` by the ninth place of the row):** fits: 9 items of 9, before a bench `p`/`f` 3 of 4; does not fit: in the book the half does not hold (64.3 against 64.9 %), f49v 1 of 5; after recomputation 8 of 9 with clear ink.
+- **Hypothesis 9 (the loop of a gallows is a state after a stretch):** fits: 39 free signs of 40, first ring 15 of 15 (0.5 %), other circles 0 of 43, f66r.73 to 76 `t` 8 of 8; does not fit: stands on the reading `tedar`, `pchchy` as `f` gives 13 % of dealings.
+- **Hypothesis 10 (a gallows selects the sign before it):** fits: after `l` `k` 689 of 742, hand 5 20 of 21; does not fit: after `y` `t` no, the folio after `y` writes `k` 9 of 10.
+- **Hypothesis 11 (the sign before the line on f66r is a pointer and determines the end of the line):** fits: 11 lines of 20 against 0 of 38, of the closable 11 of 14 against 0 of 11; does not fit: hangs on the assignment of lines 73 and 74, outside f66r and f49v 4 of 14.
+- **Hypothesis 12 (the inner wheel has positions 64° and 157°):** fits: the numbers on the rays of the sign 171, 12 positions of 720; does not fit: a position reaches the same sum at 33 dealings of 300, the proposed positions exclude each other.
+- **Hypothesis 13 (the number of strokes in the signs `a` is a setting by stretch):** fits: correlation +0.76 and +0.79, f66r.58 to 62 five lines with `aiir` (6 of 200); does not fit: hand 1 −0.26, forms with `n` do not move on the folio.
 
-**Další hypotézy z hlášení:**
+**Further hypotheses from the reports:**
 
-- **Čtvrtina prstence podle počtu položek je řádek:** 6 slov ze 6 za řezem začíná na `d`, `s`, `q` (náhodou 2,3 %); z osmi položek před řezem je koncem řádku jen `daram`.
-- **Dole stojí slova s holým vysokým znakem:** 5 z 5, rozdání 9 z 5000; proti: stojí tam i 4 slova s `o`.
-- **Před vysokým znakem jsou dvě třídy začátků:** na kole 17 slov z 24; po `-o` 3 ze 3, po `-y` a `-l` napůl.
-- **`d` po `-y` v prvním prstenci je znak jako `q` v řádcích:** 5 slov ze 7 (náhodou 2 %); ve třetím prstenci 0 ze 3.
-- **Slovo vrací stav, ve kterém vzniklo:** 79 % proti 59 %; po přepočtu slova s lavicí to nedělají, bez nich 70 proti 46 %.
-- **`l`, `r`, `m` stojí jako seznam:** místa 2, 4, 8; proti: za `m` čtvrtého prstence stojí `aiin`, který řádek nezačíná.
-- **Řádek je jedna otočka:** sedí pro `q` (83 proti 65,7) a `p`; pro `s` jde opačně (30 proti 43,5).
-- **Čtvrtý prstenec je zadní půlka slova:** 20 z 30 položek, žádná není `q`, `ch`, `sh`, `e`; chybí `al`, `ain`, `am`, `ody`, `os`.
-- **Vysoký znak v lavici je `e` řady:** 3 čtvrtiny ze 4 do 2°, ale některý ze 17 znaků to má v 63 polohách ze 720; prstence složený znak nepíšou na žádném z 5 míst.
-- **`t` ve sloupci otvírá úsek s `t`:** f66r.73 až 76 `t` 12krát, `k` 6krát, i kde text nutí `k`; f49v to neopakuje.
-- **`k` nebo `t` jde s položkou z kola, `f` nebo `p` s úsekem listu:** vysoký znak kola zůstal u 5 slov z 5, `f`/`p` jde za úsekem u 3 ze 3.
-- **V řádku jde `k` před `t`:** 1 379 dvojic proti 1 159; s prvním slovem 1 521 proti 1 482.
-- **Osm znaků, kterými kniha nepíše, je pro střed slova:** `x` stojí u všech tří slov sloupce s `ol`; jinak nic.
+- **A quarter of a ring by the number of items is a line:** 6 words of 6 after the cut start with `d`, `s`, `q` (by chance 2.3 %); of the eight items before the cut only `daram` is a line end.
+- **Words with a bare gallows stand at the bottom:** 5 of 5, dealing 9 of 5000; against: 4 words with `o` stand there too.
+- **Before a gallows there are two classes of starts:** on the wheel 17 words of 24; after `-o` 3 of 3, after `-y` and `-l` half and half.
+- **`d` after `-y` in the first ring is a sign like `q` in the lines:** 5 words of 7 (by chance 2 %); in the third ring 0 of 3.
+- **A word returns the state in which it arose:** 79 % against 59 %; after recomputation words with a bench do not do it, without them 70 against 46 %.
+- **`l`, `r`, `m` stand as a list:** places 2, 4, 8; against: after the `m` of the fourth ring stands `aiin`, which does not start a line.
+- **A line is one turn:** fits for `q` (83 against 65.7) and `p`; for `s` it goes the other way (30 against 43.5).
+- **The fourth ring is the back half of a word:** 20 of 30 items, none is `q`, `ch`, `sh`, `e`; missing are `al`, `ain`, `am`, `ody`, `os`.
+- **A gallows in a bench is the `e` of the row:** 3 quadrants of 4 within 2°, but some of the 17 signs has it in 63 positions of 720; the rings do not write a compound sign at any of the 5 places.
+- **`t` in the column opens a stretch with `t`:** f66r.73 to 76 `t` 12 times, `k` 6 times, even where the text forces `k`; f49v does not repeat it.
+- **`k` or `t` goes with an item from the wheel, `f` or `p` with a stretch of the folio:** the gallows of the wheel stayed with 5 words of 5, `f`/`p` goes with the stretch for 3 of 3.
+- **In a line `k` goes before `t`:** 1,379 pairs against 1,159; with the first word 1,521 against 1,482.
+- **Eight signs with which the book does not write are for the middle of a word:** `x` stands at all three words of the column with `ol`; otherwise nothing.
 
-**Meze:** Skoro vše viděno až po prohlédnutí kola o 55 slovech; hypotézy 4 až 7 čtou tatáž slova a postupy jsou čtyři složení týchž nálezů.
+**Limits:** Almost everything seen only after inspecting the wheel of 55 words; hypotheses 4 to 7 read the same words and the procedures are four compositions of the same findings.
 
-**Soubory:** `data/results/2026-10-10_kolo_jako_navod/`, `scripts/figures/wheel_as_manual_figures.py`, `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`
+**Files:** `data/results/2026-10-10_kolo_jako_navod/`, `scripts/figures/wheel_as_manual_figures.py`, `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`
 
-#### Pokus 28: List přes dvě kola se sníženou abecedou
+#### Experiment 28: The folio through two wheels with a reduced alphabet
 
-**Výsledek:** Pokus 22 s abecedou (`ch` `sh` jako `e e`, `cth` jako `e t e`, rodina `a` jeden znak): čtvrtý prstenec nese 94,0 % znaků listu (předtím 62,2 %), natočení má 12 bloků z 15. Jedna abeceda ne (index 0,0848; rozdané dají tolik nebo víc v 14,5 %), inverze ne (44,4 % proti 53,5 % rozdaných), slovo sloupce ne (1 blok z 12, rozdané 35,5 %). Kladné zbylo jen pokrytí.
+**Result:** Experiment 22 with the alphabet (`ch` `sh` as `e e`, `cth` as `e t e`, the `a` family one sign): the fourth ring carries 94.0 % of the signs of the folio (before 62.2 %), the turn has 12 blocks of 15. One alphabet no (index 0.0848; dealt ones give as much or more in 14.5 %), inversion no (44.4 % against 53.5 % of dealt), the word of the column no (1 block of 12, dealt 35.5 %). Only the coverage remained positive.
 
-**Meze:** Zasazený list dá 0,0875 a rozdané 5 %, takže „jedna abeceda: ne“ je slabé; jeden list, 1 040 znaků výstupu.
+**Limits:** The planted folio gives 0.0875 and the dealt ones 5 %, so "one alphabet: no" is weak; one folio, 1,040 signs of output.
 
-**Soubory:** `scripts/archive/analysis/f66r_reduced_alphabet.py`, `data/results/2026-10-11_f66r_reduced_alphabet/f66r_reduced_alphabet_run.txt`
+**Files:** `scripts/archive/analysis/f66r_reduced_alphabet.py`, `data/results/2026-10-11_f66r_reduced_alphabet/f66r_reduced_alphabet_run.txt`
 
-## Zadání pro další model
+## Brief for the next model
 
-### Co se hledá
+### What is sought
 
-Jak se kolo na f57v používá rukou jako pomůcka k šifrování a dešifrování (f66r je nejspíš návod nebo ukázka): postup na tři až pět kroků prstem, který dá pokaždé totéž; ne luštění ani generátor.
+How the wheel on f57v is used by hand as an aid for encryption and decryption (f66r is most likely an instruction or a demonstration): a procedure of three to five finger steps that gives the same every time; not cracking and not a generator.
 
-### Jak u toho myslet (slova RemoteFox)
+### How to think about it (RemoteFox's words)
 
-„Nehledám generátor, hledám šifrovací/dešifrovací pomůcku“; čekají se rewrite rules (začátek, jádro, koncovka) a jednoduché substituce dané geometrií; 11. 10.: pravidla jsou páry a čtou se jako inverze, točí se třetí a čtvrtý prstenec.
+"I'm not looking for a generator, I'm looking for an encryption/decryption aid"; rewrite rules (start, core, ending) and simple substitutions given by the geometry are expected; 11 Oct: the rules are pairs and are read as an inverse, the third and fourth ring turn.
 
-### Co nedělat (dělala jsem to já)
+### What not to do (I did it)
 
-Nezačínat statistikou, nehledat celé slovo na kole, nezahazovat stopu vybranou po prohlédnutí (zapsat ji jako kandidáta), nepočítat za shodu dva společné glyfy, vždy říct, z kolika případů, nevěřit přepisu víc než skenu.
+Do not start with statistics, do not look for the whole word on the wheel, do not discard a trace chosen after inspection (record it as a candidate), do not count two shared glyphs as a match, always say from how many cases, do not trust the transcription more than the scan.
 
-### Metoda, kterou chce
+### The method he wants
 
-Vzít změřenou pravidelnost textu (kódy z `docs/FAKTA.md`: šev C16 a D6, znak na začátku řádku A21 a A23, konec řádku A28, vysoký znak D18), napsat ji jako tabulku „co za čím“ a hledat ji na kole všemi způsoby čtení.
+Take a measured regularity of the text (codes from `docs/FAKTA.md`: seam C16 and D6, sign at the start of a line A21 and A23, line end A28, gallows D18), write it as a table "what after what" and look for it on the wheel with all ways of reading.
 
-### Podezření, která jsou na stole
+### Suspicions on the table
 
-Kolo jako tabulka švu; osa čtvrtiny s protějšky (`k`/`t` kolem devátého místa, `f`/`p` na ose); střed jako přechody; čtvrtý prstenec čtený ob jedno místo jako šev ruky 1; kolo jako tabulka 17 × 4.
+The wheel as a seam table; the axis of the quadrant with counterparts (`k`/`t` around the ninth place, `f`/`p` on the axis); the centre as transitions; the fourth ring read every other place as the seam of hand 1; the wheel as a 17 × 4 table.
 
-Dál: list f66r (znak jako písmeno slova, `x` s `ol`), rodiny slov ve výsecích, přepis neplatí u znaků čtených `r`, `s`, `a`, otáčí se třetí a čtvrtý prstenec, pravidla jsou páry.
+Further: the folio f66r (sign as a letter of the word, `x` with `ol`), families of words in the sectors, the transcription does not hold for signs read `r`, `s`, `a`, the third and fourth ring turn, the rules are pairs.
 
-### Čím pracovat
+### What to work with
 
-`scripts/figures/f57v_virtual_wheel.py` (kroky `align`, `ray`, `same`, `word`, `clicks`, `settings`, `show`), narovnané čtvrtiny `images/teorie/f57v_ctvrtina_1.jpg` až `4`, `scripts/archive/analysis/f66r_rewrite_rules.py`, `scripts/archive/analysis/f66r_line_decoding.py`, `scripts/archive/analysis/f57v_seam_on_wheel.py`.
+`scripts/figures/f57v_virtual_wheel.py` (steps `align`, `ray`, `same`, `word`, `clicks`, `settings`, `show`), straightened quadrants `images/teorie/f57v_ctvrtina_1.jpg` to `4`, `scripts/archive/analysis/f66r_rewrite_rules.py`, `scripts/archive/analysis/f66r_line_decoding.py`, `scripts/archive/analysis/f57v_seam_on_wheel.py`.
 
-### Jak odevzdávat
+### How to hand in
 
-Každý nález na tuhle stránku do kapitoly Hra s písmenky: jedna věta, obrázek na kole s přepisem, jeden příklad krok za krokem a hned pod tím, kde to nesedí; úspěch je postup, který sedí na dvou nezávislých věcech naráz.
+Every finding on this page into the chapter Letter play: one sentence, a picture on the wheel with the transcription, one example step by step and right under it where it does not fit; success is a procedure that fits two independent things at once.
 
-## Kde to stojí (8. 10. ráno)
+## Where it stands (8 Oct morning)
 
-Stav k 8. 10. ráno, později se změnil: pravidlo, které by f66r dělalo z kola, se nenašlo (23 teorií, osm měření od agentů, pět recenzí).
+State as of 8 Oct morning, it changed later: a rule that would make f66r from the wheel was not found (23 theories, eight measurements by agents, five reviews).
 
-Drží: list a kolo sdílejí 169, 172 a `sh`; sedm slov sloupce má jednu šablonu; `saly` a `saiin` stojí na kole u sebe; dvojice značek prstenců jsou běžné dvojice uvnitř slov, odsazené 27 bodů (I87); háčky čtvrtého prstence čtené `r` a `s` jsou jeden tvar.
+Holds: the folio and the wheel share 169, 172 and `sh`; the seven words of the column have one template; `saly` and `saiin` stand next to each other on the wheel; the pairs of marks of the rings are common pairs inside words, offset 27 points (I87); the hooks of the fourth ring read `r` and `s` are one shape.
 
-Padlo: sloupec slov na čtvrtém prstenci (4 náhodné listy ze sta), znak před řádkem jako nastavení (147 měr), šev jako krok po prstenci i řada proti čtvrtému prstenci, „sloupec je slovník kola“; na hraně I81, I82, I83, I85.
+Fell: the column of words on the fourth ring (4 random folios of a hundred), the sign before the line as a setting (147 measures), the seam as a step along a ring and the row against the fourth ring, "the column is the dictionary of the wheel"; on the edge I81, I82, I83, I85.
 
-## Hra s písmenky
+## Letter play
 
-Jiný způsob práce než měření: sbírají se místa, kde na kole něco sedí, a hypotézy o použití rukou, nic se nerozhoduje. Zadání RemoteFox z 8. 10. 2026: „Jen hledat, jestli někde něco sedí, protože strašně moc toho sedět nebude a korelaci mít nebude.“
+A different way of working than measuring: places are collected where something fits on the wheel, and hypotheses about the use by hand, nothing is decided. RemoteFox's assignment from 8 Oct 2026: "Just look for whether anything fits anywhere, because awfully little will fit and there won't be any correlation."
 
-### Přepisovací pravidla
+### Rewrite rules
 
-> !! **RemoteFox, 8. 10. večer, oprava směru:** „Nečekej, že z toho vypadne celé to slovo. Nehledám generátor, hledám šifrovací a dešifrovací pomůcku. Minimálně čekám, že tam budou ty rewrite rules, ne jen že někde na kole najdeš to slovo.“
+> !! **RemoteFox, 8 Oct evening, a correction of direction:** "Don't expect the whole word to fall out of it. I'm not looking for a generator, I'm looking for an encryption and decryption aid. At the very least I expect those rewrite rules to be there, not just that you find the word somewhere on the wheel."
 
-**Výsledek:** Patnáct dvojic listu f66r (slovo a znaky vedle něj) jako příklady použití; v osmi slovech z patnácti je aspoň jeden znak přímo písmenem slova (`y` v `rary` `saly` `fary`, `s` a `sh` v `sals` a `saly`, `f` v `salf`, `o` v `qor` a `qolsa`). Příklad `doly` = `d` + `ol` + `y` ze znaků `x` a `t`.
+**Result:** Fifteen pairs of the folio f66r (a word and the signs beside it) as examples of use; in eight words of fifteen at least one sign is directly a letter of the word (`y` in `rary` `saly` `fary`, `s` and `sh` in `sals` and `saly`, `f` in `salf`, `o` in `qor` and `qolsa`). Example `doly` = `d` + `ol` + `y` from the signs `x` and `t`.
 
-- **P1:** znak projde beze změny; osm slov.
-- **P2:** `x` dá `ol`; `ykeol`, `doly`, `qolsa`, jinde `ol` není, na kole proti sobě nestojí.
-- **P3:** `t` dá `d` v první a `y` ve druhé čtvrtině; jen `doly`, `qokal` nesedí.
-- **P4:** `169` dá `d` v první a `ar` ve druhé čtvrtině; jen `dary`.
-- **P5:** `e` dá `k` a `l` (druhá čtvrtina); jen `ykaly`.
-- **P6:** dvě souhlásky dají souhláska + `al` + souhláska; `sals`, `saly`; `salf` napůl.
+- **P1:** the sign passes unchanged; eight words.
+- **P2:** `x` gives `ol`; `ykeol`, `doly`, `qolsa`, elsewhere `ol` is not there, on the wheel they do not stand opposite each other.
+- **P3:** `t` gives `d` in the first and `y` in the second quadrant; only `doly`, `qokal` does not fit.
+- **P4:** `169` gives `d` in the first and `ar` in the second quadrant; only `dary`.
+- **P5:** `e` gives `k` and `l` (second quadrant); only `ykaly`.
+- **P6:** two consonants give consonant + `al` + consonant; `sals`, `saly`; `salf` half.
 
-**Meze:** Patnáct dvojic je málo a P3 až P5 stojí každé na jednom slově; shodu jednoho písmene dá náhoda, proto se počítají jen `doly`, `dary` a `ykaly`. Pravidla nedají hlavně `a` s `r` nebo `l` a `q`.
+**Limits:** Fifteen pairs are few and P3 to P5 each stand on one word; a match of one letter is given by chance, which is why only `doly`, `dary` and `ykaly` are counted. The rules do not give mainly `a` with `r` or `l`, and `q`.
 
-**Soubory:** `data/results/2026-10-08_f66r_rewrite_rules/f66r_rewrite_rules_run.txt`, `scripts/archive/analysis/f66r_rewrite_rules.py`
+**Files:** `data/results/2026-10-08_f66r_rewrite_rules/f66r_rewrite_rules_run.txt`, `scripts/archive/analysis/f66r_rewrite_rules.py`
 
-### Řádky listu přes kolo
+### Lines of the folio through the wheel
 
-> ?? **RemoteFox, 8. 10. večer:** „Předpokládejme, že `dary` a to písmeno vedle jsou nějaké nastavení, nebo možná ty dvě písmena jsou nastavení zároveň (srovnej dvě písmena na kruzích 2 a 4, tak něco). Zkus dekódovat ty slova ve větě za tím…“
+> ?? **RemoteFox, 8 Oct evening:** "Let's assume `dary` and the letter beside it are some setting, or maybe those two letters are a setting together (align the two letters on circles 2 and 4, something like that). Try to decode the words in the sentence after it…"
 
-**Výsledek:** Z tří postupů nevyšel jako postup žádný. Řádek písmeno po písmenu přes srovnané znaky: nic čitelného u žádného ze sedmi slov. Kolo zevnitř ven: `doly` (zbude `ol`) a `rary` (zbude `ar`), `fary` nesedí, u dvanácti slov nic. Slova řádku jako položky pod znakem řádku: 7 ze 72 proti asi 6 bez vlivu znaku; dva ukázané případy byly vybrané.
+**Result:** Of three procedures none came out as a procedure. A line letter by letter through aligned signs: nothing readable for any of the seven words. The wheel from the inside out: `doly` (`ol` remains) and `rary` (`ar` remains), `fary` does not fit, for twelve words nothing. Words of a line as items under the sign of the line: 7 of 72 against about 6 without the influence of the sign; the two cases shown were chosen.
 
-**Meze:** Řada není abeceda textu a čtvrtý prstenec nemá `i`, `n`, `ch`, `sh` ani `q`.
+**Limits:** The row is not the alphabet of the text and the fourth ring has no `i`, `n`, `ch`, `sh` nor `q`.
 
-**Soubory:** `data/results/2026-10-08_f66r_line_decoding/f66r_line_decoding_run.txt`, `scripts/archive/analysis/f66r_line_decoding.py`, I72
+**Files:** `data/results/2026-10-08_f66r_line_decoding/f66r_line_decoding_run.txt`, `scripts/archive/analysis/f66r_line_decoding.py`, I72
 
-### Je kolo tabulka švu?
+### Is the wheel a seam table?
 
-Přestěhováno na stránku analýzy kola, do částí „Značky a slovo jako příklad pravidla“ a „Sousední položky kola jako šev“; dešifrování posledním znakem předchozího slova je pokus 23.
+Moved to the page of the wheel analysis, to the parts "Marks and word as an example of the seam rule" and "Neighbouring items of the wheel as a seam"; decryption by the last sign of the previous word is experiment 23.
 
-### Geometrie kola
+### Geometry of the wheel
 
-> !! **RemoteFox, 8. 10. večer:** „Hlavně to bude všechno dané tou geometrií a grafikou. Ten prostředek definuje stav přechodu: kde tam používáme přechody ke stavu? Kde můžeš chtít přejít z jednoho stavu do druhého a bude to něco ovlivňovat?“
+> !! **RemoteFox, 8 Oct evening:** "Above all it will all be given by that geometry and graphics. The middle defines the transition state: where do we use transitions to a state there? Where can you want to pass from one state to another and it will influence something?"
 
-![Kolo f57v: hranice čtvrtin řady, osa na devátém místě, protějšky přes osu a paprsky středu](images/teorie/f57v_geometrie_ctvrtin.jpg)
+![The wheel f57v: boundaries of the quadrants of the row, the axis at the ninth place, counterparts across the axis and the rays of the centre](images/teorie/f57v_geometrie_ctvrtin.jpg)
 
-**Výsledek:** Abeceda řady je jedna, výstupy čtyři a čtvrtina říká, který platí. Nápisy středu psané obloukem leží na hranicích čtvrtin, psané paprskem míří na místo řady (`aralarar` a `ocfhor okear` na `d`). Kolem devátého místa stojí znaky souměrně (`k` a `t`, `d` a `y`, `o` a `172`), na ose `f` a `p`; `aralarar` pozpátku začíná `raral`. Dvanácté místo řady není `r`, ale „otočená dvojka“ (RemoteFox na skenu), přepis ji jinde píše `192` (f49v dvakrát, f1r, f72r3); řada má sedmnáct různých znaků. Strojové hledání tvaru přes 215 skenů nevyšlo; kudy vstupuje text, není známo.
+**Result:** The alphabet of the row is one, the outputs four, and the quadrant says which applies. The inscriptions of the centre written along an arc lie on the boundaries of the quadrants, those written along a ray point to a place of the row (`aralarar` and `ocfhor okear` at `d`). Around the ninth place the signs stand symmetrically (`k` and `t`, `d` and `y`, `o` and `172`), on the axis `f` and `p`; `aralarar` backwards starts `raral`. The twelfth place of the row is not `r`, but a "rotated two" (RemoteFox on the scan), the transcription writes it elsewhere as `192` (f49v twice, f1r, f72r3); the row has seventeen different signs. The machine search for the shape over 215 scans did not work out; the way in which text enters is not known.
 
-**Soubory:** `scripts/archive/f57v_geometry_figure.py`, `data/results/2026-10-08_f57v_geometry_figure/f57v_geometry_figure_run.txt`, `scripts/archive/analysis/f57v_sign_search.py`
+**Files:** `scripts/archive/f57v_geometry_figure.py`, `data/results/2026-10-08_f57v_geometry_figure/f57v_geometry_figure_run.txt`, `scripts/archive/analysis/f57v_sign_search.py`
 
-### Tahák
+### Cheat sheet
 
-**Výsledek:** Výpis, kde na kole stojí každý znak vedle slova sloupce f66r a co stojí na stejném paprsku.
+**Result:** A printout of where each sign beside the column words of f66r stands on the wheel and what stands on the same ray.
 
-**Soubory:** `data/results/2026-10-08_f66r_letter_play/f66r_letter_play_run.txt`, `scripts/archive/analysis/f66r_letter_play.py`, `scripts/figures/f57v_virtual_wheel.py`, `data/results/2026-10-08_f57v_virtual_wheel/f57v_virtual_wheel_run.txt`
+**Files:** `data/results/2026-10-08_f66r_letter_play/f66r_letter_play_run.txt`, `scripts/archive/analysis/f66r_letter_play.py`, `scripts/figures/f57v_virtual_wheel.py`, `data/results/2026-10-08_f57v_virtual_wheel/f57v_virtual_wheel_run.txt`
 
-### Kde něco sedí
+### Where something fits
 
-**Výsledek:** Deset míst, kde na kole něco sedí; kus toho je náhoda, protože `ar`, `d`, `o` a `y` jsou na kole hojné.
+**Result:** Ten places where something fits on the wheel; a piece of it is chance, because `ar`, `d`, `o` and `y` are abundant on the wheel.
 
-- **1:** `saiin` (znaky `o 195 l`) stojí nad švem řady, za čárou začátku `saly`.
-- **2:** `dary`, `rary`, `fary` bydlí ve výseku 80° až 106° kolem jediného `ar` čtvrtého prstence.
-- **3:** `dary` o čtvrt kola vedle: pod `f 169` stojí `d` a před ním `ar`.
-- **4:** `ykaly` (`e 172`): pod `y e 172` má čtvrtý prstenec `y l k`.
-- **5:** `doly` (`x t`): jediné `d o l` kola je v prvním prstenci.
-- **6:** dva nápisy středu (57° a 226°) míří na `d` řady a u nich stojí všechna čtyři slova se znakem `d`.
-- **7:** `ykeol`: `x`, `d` a `air` na paprsku 146°, vedle `okeely`.
-- **8:** `qotesy`: pod `d` první čtvrtiny `otey`, čtvrté `qokar`.
-- **9:** `okeely` míří na šev řady a má s `ykaly` společné `k`, `l`, `y`.
-- **10:** výsek 30° až 57° nese obě slova na `yk-`.
+- **1:** `saiin` (signs `o 195 l`) stands above the seam of the row, after the start line `saly`.
+- **2:** `dary`, `rary`, `fary` live in a sector of 80° to 106° around the only `ar` of the fourth ring.
+- **3:** `dary` a quarter of the wheel aside: under `f 169` stands `d` and before it `ar`.
+- **4:** `ykaly` (`e 172`): under `y e 172` the fourth ring has `y l k`.
+- **5:** `doly` (`x t`): the only `d o l` of the wheel is in the first ring.
+- **6:** two inscriptions of the centre (57° and 226°) point at the `d` of the row and next to them stand all four words with the sign `d`.
+- **7:** `ykeol`: `x`, `d` and `air` on the ray 146°, beside `okeely`.
+- **8:** `qotesy`: under the `d` of the first quadrant `otey`, of the fourth `qokar`.
+- **9:** `okeely` points at the seam of the row and shares with `ykaly` `k`, `l`, `y`.
+- **10:** the sector 30° to 57° carries both words on `yk-`.
 
-### Co ukázalo točení
+### What the turning showed
 
-**Výsledek:** Kolo nemá polohu, do které by zapadlo (nejvýš pět shod řady se čtvrtým prstencem); znaky jako nastavení složí celé slovo jen u `dary` (2 nastavení ze 16) a `rary` (4 ze 160), u ostatních slov nikdy. Čtvrtý prstenec o 9° po směru hodin postaví `r` + `ar` + `y` na 98°, ale to `r` řady je dvanácté místo.
+**Result:** The wheel has no position into which it would fall (at most five matches of the row with the fourth ring); signs as a setting compose a whole word only for `dary` (2 settings of 16) and `rary` (4 of 160), for the other words never. The fourth ring by 9° clockwise puts `r` + `ar` + `y` at 98°, but that `r` of the row is the twelfth place.
 
-### Kde nesedí nic
+### Where nothing fits
 
-**Výsledek:** Nesedí `salf`, `qolsa`, `sals`, `saly` ani slova na `-ary` (žádný nápis středu u výseku); u `doly` není změřeno, zda konec oblouku `otardaly` leží nad `t` a `x`.
+**Result:** `salf`, `qolsa`, `sals`, `saly` do not fit, nor do the words on `-ary` (no inscription of the centre at the sector); for `doly` it is not measured whether the end of the arc `otardaly` lies above `t` and `x`.
 
-### Hypotézy
+### Hypotheses
 
-- **H1:** znaky vedle slova jsou adresa, slovo se čte z toho, co pod nimi a nad nimi stojí; sedí `saiin`, `dary`, `rary`, `fary`; nesedí slova na `qo-`, `sal-`, `ykeol`, `raral`.
-- **H2:** čtvrt otočky mění, co pod znaky stojí; `dary`, `qotesy`.
-- **H3:** prstem po směru hodin od kusu slova ke znakům; `doly`, jinde nezkoušeno.
-- **H4:** znak vedle slova je místo řady, kam míří nápis středu; `raral`, `ykeol`, `qor`, `qotesy`; nesedí `-ary`, `doly`, `salf`, `qolsa`.
-- **H5:** znaky jsou nastavení kola; `dary` (2 ze 16), `rary` (4 ze 160), ostatní ne.
+- **H1:** the signs beside a word are an address, the word is read from what stands under and above them; fits `saiin`, `dary`, `rary`, `fary`; does not fit the words on `qo-`, `sal-`, `ykeol`, `raral`.
+- **H2:** a quarter turn changes what stands under the signs; `dary`, `qotesy`.
+- **H3:** with a finger clockwise from a piece of a word to the signs; `doly`, elsewhere not tried.
+- **H4:** the sign beside a word is a place of the row at which an inscription of the centre points; `raral`, `ykeol`, `qor`, `qotesy`; does not fit `-ary`, `doly`, `salf`, `qolsa`.
+- **H5:** the signs are a setting of the wheel; `dary` (2 of 16), `rary` (4 of 160), the others not.
 
-**Meze:** `raral` v `aralarar` stojí na čtení čtvrtého znaku jako `l`.
+**Limits:** `raral` in `aralarar` stands on the reading of the fourth sign as `l`.
 
-## Co je dané
+## What is given
 
-- **List:** vlevo 15 slov, vedle 34 znaků, vpravo 32 řádků textu.
-- **Sloupec slov na čtvrtém prstenci** dal 8 slov z 15 (I70), po kontrole to není nález (teorie 3, I79).
-- **Tři zvláštní znaky kola ve sloupci znaků:** `sh`, 169, 172; odkud je sloupec bere, nejde rozhodnout (28 z 34 znaků je v řadě, 27 mezi značkami třetího prstence; I71).
-- **Sedm slov má jednu šablonu** (souhláska, `a` nebo `o`, `r` nebo `l`, souhláska); u žádné ze 116 patnáctic popisků, u 0,07 % náhodných.
-- **Dané není:** že `rary` = `r` `ar` `y`, `fary` = `f` `ar` `y`, `salf` = `s` `al` `f`; stojí to na neobstálém zarovnání.
+- **Folio:** on the left 15 words, beside them 34 signs, on the right 32 lines of text.
+- **The column of words on the fourth ring** gave 8 words of 15 (I70), after the check it is not a finding (theory 3, I79).
+- **Three special signs of the wheel in the column of signs:** `sh`, 169, 172; where the column takes them from cannot be decided (28 of 34 signs are in the row, 27 between the marks of the third ring; I71).
+- **Seven words have one template** (consonant, `a` or `o`, `r` or `l`, consonant); for none of 116 fifteens of labels, for 0.07 % of random ones.
+- **Not given:** that `rary` = `r` `ar` `y`, `fary` = `f` `ar` `y`, `salf` = `s` `al` `f`; it stands on an alignment that did not hold up.
 
-## Teorie
+## Theories
 
-Teorie bez vlastního oddílu:
+Theories without a section of their own:
 
-- **6:** řádek je rozvinutí toho, co stojí na paprsku jeho slova; **ne** (podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75).
-- **7:** znaky vedle slova stojí nad jeho položkou po jednom pootočení; **ne** (řada nejvýš 6 znaků z 34 při rozdání 7,0).
-- **8:** řádky nesou části slova sloupce; **ne** (prostředek 25 proti 25,5, stejný začátek 24 proti 19,9; I72).
-- **13:** čtvrtiny kola a nápisy středu se liší tak, že to dává pravidla; **ne** (sedm rysů, nejvzácnější 3,7 %; I73).
-- **19:** řádky vedle slova jsou varianty jedné věty; **ne** (f66r je v podobě řádků 27. až 70. z 90 stránek; I78).
-- **21:** znak je úhel; **ne** (23 až 92 %), zůstává pozorování, že `saiin` stojí nad švem řady a ve sloupci u `o` 195 `l` (I83).
-- **23:** slova sloupce jsou slova z okrajů řádků; **ne jako nález** (slova tvaru `dary`, `saly`, `doly` jsou poslední v řádku v 51 %, ale to dělá každé slovo na `-ry`/`-ly`, 47 % mimo šablonu, A28; I86).
+- **6:** a line is an unfolding of what stands on the ray of its word; **no** (form 7.92 against 8.32, same core 1 against 2.75).
+- **7:** the signs beside a word stand above its item after one turn; **no** (row at most 6 signs of 34 at dealing 7.0).
+- **8:** lines carry parts of the column word; **no** (middle 25 against 25.5, same start 24 against 19.9; I72).
+- **13:** the quadrants of the wheel and the inscriptions of the centre differ so as to give rules; **no** (seven features, the rarest 3.7 %; I73).
+- **19:** the lines beside a word are variants of one sentence; **no** (f66r is in the form of lines 27 to 70 of 90 pages; I78).
+- **21:** the sign is an angle; **no** (23 to 92 %), what remains is the observation that `saiin` stands above the seam of the row and in the column at `o` 195 `l` (I83).
+- **23:** the words of the column are words from the edges of lines; **no as a finding** (words of the shape `dary`, `saly`, `doly` are last in the line in 51 %, but every word on `-ry`/`-ly` does that, 47 % outside the template, A28; I86).
 
-## Teorie 1: co znak dělá s řádky
+## Theory 1: what a sign does to the lines
 
-**Výsledek:** **ne jako pravidlo.** Tabulka „znak → co se stane s řádkem“ nevychází (ze 147 měr pod 5 % dvanáct, náhodou asi sedm). Řádky téhož znaku si jsou méně podobné než náhodné (50 dvojic slov se stejným jádrem proti 79,4); úbytek slov končících položkou čtvrtého prstence zůstal menší a slabší (16 proti 27,7; 7 %) a stojí na neobstálém zarovnání. U devíti znaků s jediným řádkem test nevidí nic.
+**Result:** **no as a rule.** The table "sign → what happens to the line" does not come out (of 147 measures under 5 % twelve, by chance about seven). Lines of the same sign are less similar to each other than random ones (50 pairs of words with the same core against 79.4); the loss of words ending with an item of the fourth ring stayed smaller and weaker (16 against 27.7; 7 %) and stands on an alignment that did not hold up. For nine signs with a single line the test sees nothing.
 
-**Soubory:** I72, `docs/pozorovani/spojeni_radky.md`
+**Files:** I72, `docs/pozorovani/spojeni_radky.md`
 
-## Teorie 2: šev jako pootočení prstenců
+## Theory 2: the seam as a turn of the rings
 
-**Výsledek:** **u rukou 2, 3 a 5 ne jako krok po prstenci; u ruky 1 slabá stopa.** Z 22 594 pravidel nedopadá kolo líp než kolo se znaky rozdanými znovu (61 vzácných políček z 1 050, zamíchaná 51). Krok po prstenci to u rukou 2, 3 a 5 není; řada a čtvrtý prstenec pootočené proti sobě také ne (pod 5 % dvě z 90 políček, náhodou 4,5; I80). Jediná stopa: čtvrtý prstenec čtený ob jedno místo říká šev ruky 1 (908 zásahů proti 583), ale stojí na slově `teodar` a podle čtení vychází 0,75 % až 22 % (I81).
+**Result:** **for hands 2, 3 and 5 not as a step along a ring; for hand 1 a weak trace.** Of 22,594 rules the wheel does not do better than a wheel with the signs dealt again (61 rare cells of 1,050, shuffled 51). A step along a ring it is not for hands 2, 3 and 5; the row and the fourth ring turned against each other also not (under 5 % two of 90 cells, by chance 4.5; I80). The only trace: the fourth ring read every other place says the seam of hand 1 (908 hits against 583), but it stands on the word `teodar` and by reading it comes out 0.75 % to 22 % (I81).
 
-**Meze:** Test nevidí pootočení řídící méně než desetinu až pětinu slov.
+**Limits:** The test does not see a turn governing less than a tenth to a fifth of the words.
 
-**Soubory:** I75, I80, I81, `docs/pozorovani/spojeni_otaceni.md`, `docs/pozorovani/spojeni_dva_prstence.md`
+**Files:** I75, I80, I81, `docs/pozorovani/spojeni_otaceni.md`, `docs/pozorovani/spojeni_dva_prstence.md`
 
-## Teorie 3: je shoda se čtvrtým prstencem náhoda?
+## Theory 3: is the match with the fourth ring chance?
 
-![Arch, který čtenáři dostali: 24 znaků kola v náhodném pořadí](images/teorie/f57v_hacky_naslepo.jpg)
+![The sheet that the readers received: 24 signs of the wheel in random order](images/teorie/f57v_hacky_naslepo.jpg)
 
-**Výsledek:** **ne.** Stejně vzácnou shodu najde hledání na 4,3 % náhodných listů (interval 2,5 až 7,3 %); dvě z osmi shod stojí na dvojím čtení jednoho háčku, při jednotném čtení sedí 7 slov z 15 a to je běžné. Všech šest háčků čtvrtého prstence má ocásek, jsou jeden tvar (čtyři čtenáři naslepo), ale zda `r`, nebo `s`, arch nerozhodl (I79).
+**Result:** **no.** An equally rare match is found by the search on 4.3 % of random folios (interval 2.5 to 7.3 %); two of the eight matches stand on a double reading of one hook, with a uniform reading 7 words of 15 fit and that is common. All six hooks of the fourth ring have a tail, they are one shape (four readers blind), but whether `r` or `s` the sheet did not decide (I79).
 
-**Soubory:** `scripts/archive/analysis/f66r_match_calibration.py`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, I79, `docs/pozorovani/spojeni_kalibrace.md`
+**Files:** `scripts/archive/analysis/f66r_match_calibration.py`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, I79, `docs/pozorovani/spojeni_kalibrace.md`
 
-## Teorie 4: z čeho jsou slova sloupce
+## Theory 4: what the column words are made of
 
-> !! Sloupce „položka“ a „jak slovo sedí“ v tabulkách tohohle a dalšího oddílu stojí na zarovnání sloupce slov se čtvrtým prstencem, které neobstálo (teorie 3).
+> !! The columns "item" and "how the word fits" in the tables of this and the next section stand on the alignment of the column of words with the fourth ring, which did not hold up (theory 3).
 
-**Výsledek:** **zčásti.** Platí jen šablona sedmi slov (`rary` `sals` `dary` `saly` `salf` `fary` `doly`): v odstavcích knihy ji má 0,6 % slov, mezi čtyřglyfovými popisky 7,5 %. Poslední místo šablony plní znak vedle slova (pětkrát ze sedmi), první místo je jen jiný pohled na zarovnání (4 slova z 15 začínají svou položkou; 11,6 %). `dary` nesedí vůbec.
+**Result:** **partly.** Only the template of seven words holds (`rary` `sals` `dary` `saly` `salf` `fary` `doly`): in the paragraphs of the book 0.6 % of words have it, among four-glyph labels 7.5 %. The last place of the template is filled by the sign beside the word (five times of seven), the first place is only another view of the alignment (4 words of 15 start with their item; 11.6 %). `dary` does not fit at all.
 
-**Soubory:** `scripts/archive/analysis/f66r_column_words.py`, `data/results/2026-10-08_f66r_column_words/f66r_column_words_run.txt`
+**Files:** `scripts/archive/analysis/f66r_column_words.py`, `data/results/2026-10-08_f66r_column_words/f66r_column_words_run.txt`
 
-## Teorie 5: kde na kole sloupec leží
+## Theory 5: where the column lies on the wheel
 
-**Výsledek:** **zčásti, a jen pokud platí zarovnání z teorie 3** (neobstálo). Sloupec je první čtvrtina čtvrtého prstence bez prvních dvou znaků (`o`, `v`) a čtyři položky pod nápisem středu `otodaram` (43° až 71°, poslední položka končí na 71,8°).
+**Result:** **partly, and only if the alignment from theory 3 holds** (it did not). The column is the first quadrant of the fourth ring without the first two signs (`o`, `v`) and four items under the inscription of the centre `otodaram` (43° to 71°, the last item ends at 71.8°).
 
-## Teorie 11: dvojice značek v textu
+## Theory 11: pairs of marks in the text
 
-**Výsledek:** **slabé.** Z 56 měr vyšlo, že dvojice z kola (`ol`, `ok`, `od`, `ar`, `ly`, `sy`) jsou kusy slov v obou pořadích; jestli je to věc písaře kola, test nerozliší, šev to není a záměnu test nevidí. Značky skupin jsou na skenu odsazené: medián 27 bodů, uvnitř slov 7, mezi položkami kolem 40 (I87).
+**Result:** **weak.** Of 56 measures it came out that pairs from the wheel (`ol`, `ok`, `od`, `ar`, `ly`, `sy`) are pieces of words in both orders; whether it is a matter of the scribe of the wheel the test cannot tell, it is not the seam and a swap the test does not see. The marks of groups are offset on the scan: median 27 points, inside words 7, between items around 40 (I87).
 
-**Soubory:** I76, I87, `docs/pozorovani/spojeni_dvojice.md`
+**Files:** I76, I87, `docs/pozorovani/spojeni_dvojice.md`
 
-## Teorie 12: přechody písaře vedle kola
+## Theory 12: the scribe's transitions beside the wheel
 
-![Ruka 1, šev a koncovka proti začátku dalšího slova](images/spojeni/mezi_r1_psan.png)
+![Hand 1, seam and ending against the start of the next word](images/spojeni/mezi_r1_psan.png)
 
-**Výsledek:** Podklad hotový, úhlopříčka v pořadí řady není: u ruky 1 leží na nejlepší úhlopříčce 20,5 % přebytku proti 21,7 % při náhodném pořadí, test viděl zasazený posun až od pětiny dvojic. Polovina švu se na řadu nevejde; ze 65 slov kola má 22 jádro, které ruka 1 nepíše ani jednou.
+**Result:** The groundwork is done, a diagonal in the order of the row is not there: for hand 1 20.5 % of the excess lies on the best diagonal against 21.7 % in a random order, the test saw a planted shift only from a fifth of pairs. Half of the seam does not fit on the row; of the 65 words of the wheel 22 have a core that hand 1 does not write even once.
 
-**Soubory:** I74, `docs/pozorovani/spojeni_prechody.md`
+**Files:** I74, `docs/pozorovani/spojeni_prechody.md`
 
-## Teorie 14 až 18: sloupce samy
+## Theories 14 to 18: the columns themselves
 
-**Výsledek:** Sloupec slov a sloupec znaků proti sobě, bez řádků textu (I77); z pěti zkoušek zbyla šablona sedmi slov.
+**Result:** The column of words and the column of signs against each other, without lines of text (I77); of five tests the template of seven words remained.
 
-- **14:** znaky vedle slova jsou jeho varianty; ne (19 tvarů proti 17 při rozdání).
-- **15:** sloupec je běžící text; ne, slabě (skóre švu 25 až 72 %).
-- **16:** počet znaků jde se slovem; šablona ano, na sedmi slovech: všech sedm slov šablony má právě dva znaky (0,56 %, viděno předem).
-- **17:** znaky skupiny jsou glyfy slova; poslední ano u slov se šablonou: poslední souhláska mezi znaky u 5 ze 7 slov šablony (0,4 %, viděno předem; přes všech 15 slov 5,2 %), první ne.
-- **18:** slova sloupce jsou vyhláskovaná položkami kola; stopa na hraně: `saiin`, `sa` `l` `y`, `dar` `y` jsou 3 slova tam, kde stejně vzácná slova knihy dají 0,7 (1,8 %).
+- **14:** the signs beside a word are its variants; no (19 shapes against 17 at dealing).
+- **15:** the column is running text; no, weakly (seam score 25 to 72 %).
+- **16:** the number of signs goes with the word; the template yes, on seven words: all seven words of the template have exactly two signs (0.56 %, seen in advance).
+- **17:** the signs of a group are glyphs of the word; the last yes for words with the template: the last consonant among the signs for 5 of 7 words of the template (0.4 %, seen in advance; over all 15 words 5.2 %), the first no.
+- **18:** the column words are spelled out by the items of the wheel; a trace on the edge: `saiin`, `sa` `l` `y`, `dar` `y` are 3 words where equally rare words of the book give 0.7 (1.8 %).
 
-**Soubory:** I77, I25
+**Files:** I77, I25
 
-## Teorie 22: slova sloupce a kolo
+## Theory 22: the column words and the wheel
 
-![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
+![The join of the first ring: saiin, the start line, the mark v, saly and soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
 
-**Výsledek:** **tři slova celá a jejich sourozenci, jinak nic.** Celá jsou (`saiin`, `saly` jako `sa` `l` `y`, `dary` jako `y` `dar`) a čtyři další sourozenci o písmeno vedle (`rary` `fary`, `sals` `salf`); průměrná podoba sloupce s kolem 0,757 proti 0,634 u stejně vzácných slov knihy. Osm slov mimo ně kolu blíž není (0,669 proti 0,640; 25 %). Přesnou shodu mají tři jednotky z jedenácti: tolik má 0,6 % náhodně tažených sloupců, bez `y` `dar` 6 %. Přeházení položek: přesně `saly` 6 z tisíce (asi 3 %).
+**Result:** **three whole words and their siblings, otherwise nothing.** Whole are (`saiin`, `saly` as `sa` `l` `y`, `dary` as `y` `dar`) and four more siblings by a letter beside (`rary` `fary`, `sals` `salf`); the average form of the column with the wheel 0.757 against 0.634 for equally rare words of the book. The eight words outside them are no closer to the wheel (0.669 against 0.640; 25 %). An exact match is had by three units of eleven: that many are had by 0.6 % of randomly drawn columns, without `y` `dar` 6 %. Shuffling the items: exactly `saly` 6 of a thousand (about 3 %).
 
-**Meze:** Mezery mezi `sa`, `l`, `y` jsou na hraně (asi 18 a 25 bodů, uvnitř slov 7, mezi položkami 38); `sal` jako jeden kus srazila recenze.
+**Limits:** The gaps between `sa`, `l`, `y` are on the edge (about 18 and 25 points, inside words 7, between items 38); `sal` as one piece was knocked down by the review.
 
-**Soubory:** I84, I85
+**Files:** I84, I85
 
-## Teorie 20: znak jako počet
+## Theory 20: sign as a count
 
-**Výsledek:** **stopa na hraně.** Místo znaku v řadě se odpočítá od konce prvního prstence: `saiin` u `o`, `qokal` u `r` (položka `qokar`) a `ykeol` u `x` (položka `shkeal`) sedí, `rary` a `qor` u `y` a `dary` u `f` jen písmenem, sedm slov nesedí vůbec. Po rozdání vyjdou tři takové shody v 1 až 2 %, přes všechno zkoušené 3,6 %, na f49v ne (I83).
+**Result:** **a trace on the edge.** The place of the sign in the row is counted off from the end of the first ring: `saiin` at `o`, `qokal` at `r` (item `qokar`) and `ykeol` at `x` (item `shkeal`) fit, `rary` and `qor` at `y` and `dary` at `f` only by letter, seven words do not fit at all. After dealing three such matches come out in 1 to 2 %, over everything tried 3.6 %, on f49v no (I83).
 
-**Meze:** Stojí na čtení konce prstence jako `saiin` a `dydas`; podle přepisu zmizí.
+**Limits:** It stands on the reading of the end of the ring as `saiin` and `dydas`; by the transcription it disappears.
 
-**Soubory:** I83
+**Files:** I83
 
-## Teorie 9 a 10: odstavce listu
+## Theories 9 and 10: paragraphs of the folio
 
-- **Teorie 9:** číslovaný znak je druhý znak odstavce; **slabé, po přepočtu slabší.** 169 a 172 stojí u druhých řádků odstavců na `t`, 195 ne; se všemi třemi 0,60 % (bez 195 0,20 %), bez podmínky na `t` 5,65 %, na f49v jen 164.
-- **Teorie 10:** odstavce jsou tatáž věta ve variantách; **ne** (0,223 proti 0,214; 19 %). Drží jedno: tři řádky na `sair` nebo `saiir` jsou druhé řádky odstavců (0,20 %).
+- **Theory 9:** the numbered sign is the second sign of a paragraph; **weak, after recomputation weaker.** 169 and 172 stand at the second lines of paragraphs on `t`, 195 does not; with all three 0.60 % (without 195 0.20 %), without the condition on `t` 5.65 %, on f49v only 164.
+- **Theory 10:** the paragraphs are the same sentence in variants; **no** (0.223 against 0.214; 19 %). One thing holds: three lines on `sair` or `saiir` are second lines of paragraphs (0.20 %).
 
-**Meze:** Podmínky jsou vybrané po prohlédnutí.
+**Limits:** The conditions are chosen after inspection.
 
-**Soubory:** I82
+**Files:** I82
 
-## Deník
+## Diary
 
-Deník je v archivu: `docs/archiv/remotefox_analyza_spojeni_dokumentu_2026-10-13.md`, oddíl „Deník“.
-- **04:51:** Stránka založena; tři agenti dostali teorie 1 až 3, teorie 4 až 6 dělá sama.
-- **04:58:** Teorie 4 a 5 mají první výsledek; teorie 7 nevyšla.
-- **05:00:** Teorie 6 nevyšla; čeká se na agenty.
-- **05:25:** Kalibrace opravena: shoda sloupce se čtvrtým prstencem je na úrovni náhody.
-- **05:28:** Teorie 8 nevyšla; čeká se na agenty u teorií 1 a 2.
-- **05:35:** Teorie 1 zpět: tabulka znak → co se stane nevychází, zapsáno jako I72.
-- **05:38:** Odstavce listu: tatáž věta po odstavcích nevyšla; teorie 9 a 10.
-- **05:40:** Druhé kolo agentů; čtvrtiny a nápisy středu dělá sama.
-- **05:43:** Čtvrtiny kola a nápisy středu: nic nad počet zkoušených rysů, I73.
-- **06:12:** Přechody písaře vedle kola: podklad hotový, nic, zapsáno jako I74.
-- **06:31:** Teorie 2 zpět: šev jako krok po prstenci ne; stopa se nepotvrdila, I75.
-- **06:36:** Teorie 11 zpět: dvojice značek nic, záměnu test nevidí, I76.
-- **06:42:** Třetí kolo: nezávislá recenze I67 až I76 a zúžený test dvou prstenců.
-- **06:47:** Teorie 14 až 18 na sloupcích listu nevychází; šablona sedmi slov drží, I77.
-- **07:02:** Teorie 19 nevychází; počty znaků u slova zapsány, I78.
-- **07:10:** Nezávislá recenze zpět: devět míst, kde věty říkaly víc, opraveno.
-- **07:18:** Tvar háčků čtvrtého prstence změřen naslepo; všechny `r`, zapsáno jako I79.
-- **07:22:** Zúžený test dvou prstenců zpět: šev nedělají, zapsáno jako I80.
-- **07:32:** Stopa „krok o dvě místa“ drží jen s pravidlem prvního glyfu, zapsáno jako I81.
-- **07:44:** Teorie 9, 10, 20 a 21 přepočítány skriptem, I82 a I83; stopy na hraně.
-- **07:47:** K teorii 20 přidán oddíl s tabulkou; `-r aiin` silné u všech tří rukou.
-- **07:58:** Druhá nezávislá recenze I77 až I81: jedna špatná nula, souhrn přepsán.
-- **08:05:** Teorie 22: podoba místo přesné shody; sloupec kolu blíž než slova knihy, I84.
-- **08:33:** Třetí recenze I82 až I84: teorie 22 přečtena silněji, než čísla nesou.
-- **08:35:** Poslední výpočet I85: sloupec proti 26 kruhovým textům; f57v první, drží jedno místo.
-- **08:37:** Obrázek spoje prvního prstence: mezery naznačují slovo `saly`.
-- **08:42:** Teorie 23: slova sloupce jsou slova z okrajů řádků, zapsáno jako I86.
-- **08:55:** Čtvrtá recenze: teorie 23 je známé A28; souhrn počítal jedno pozorování pětkrát.
-- **09:00:** Mezery na začátku prvního prstence změřeny v inkoustu; dělení bylo naše.
-- **09:03:** Mezery mezi značkami ve skupinách změřeny v inkoustu, zapsáno jako I87.
-- **09:16:** Pátá recenze měření mezer: `sal` není jeden kus; opraveno.
-- **17:13:** Nová kapitola Hra s písmenky: místa, kde znaky a kusy slova stojí u sebe.
-- **19:29:** Hra s písmenky, druhé kolo: virtuální kolo, střed kola, body 6 až 10, H4 a H5.
-- **19:40:** Oprava směru od RemoteFox: hledá se šifrovací pomůcka a její přepisovací pravidla.
-- **19:56:** Řádky listu přes kolo: tři pokusy, žádný nedal postup.
-- **20:07:** Je kolo tabulka švu? Čtyři nejsilnější švy stojí na kole jako sousedé.
-- **20:11:** Obrázek sousedních položek kola, které jsou silným švem textu.
-- **22:24:** Zadání pro další model nahoře; nový oddíl Geometrie kola s obrázkem.
-- **22:33:** Otázka na dvojku `r` na řadě; výřez je v oddílu Geometrie kola.
-- **22:35:** RemoteFox: dvanácté místo řady není `r`; odstavec přepsán.
-- **22:46:** Dvanácté místo řady není `r` ani `s`; přidáno deváté podezření.
-- **22:59:** Oprava čtení kola: znak čtvrtého prstence je `y`; obrázky přegenerovány.
-- **9. 10., 01:32:** Nová kapitola Kolo je dešifrovací pomůcka; pracovní hypotéza a šest pokusů.
-- **9. 10., 02:12:** Axiom stránky a popis Albertiho šifry s obrázkem; seznam, co z ní může být naše.
-- **9. 10., 16:56:** Pozorování promítnuta do námětů na články, TODO a deníku spisu.
-- **9. 10., 17:01:** Orotovaná 2 z dvanáctého místa řady je jinde: 192 na f49v, f1r, f72r3.
-- **10. 10., 00:24:** Pokusy 18 a 19: prázdné pásy mezi prstenci; pomůcky bez druhého kola.
-- **10. 10., 01:01:** Pokus 20: dvě kola po dvou pásech; řez sedí s kresbou na f66r.
-- **10. 10., 02:01:** Pokus 21: hra na dvou kolech podle snímku RemoteFox.
-- **10. 10., 02:19:** Pokus 22: znak jako nastavení nic; řádek jako úsek prstence jen dva.
-- **10. 10., 09:30:** Pokus 24: sedm lamačů nenašlo postup přes dvě kola z bloku.
-- **10. 10., 09:56:** Pokus 25: značky jako přepisovací pravidla nedají čitelný text.
-- **10. 10., 22:48:** Pokus 26: pravidlo švu jako dané; šest hypotéz, čitelný text nevyšel.
-- **11. 10., 00:25:** Pokus 27: sedm pravidelností hledaných na kole; čitelný text nevyšel.
-- **11. 10., 02:59:** Přepočet pokusu 27: 57 čísel z 519 se liší; tři věty opraveny.
-- **11. 10., 18:30:** Čtvrtý prstenec se otáčí; substituční pravidla jsou páry, hledá se inverze.
-- **11. 10., 18:37:** RemoteFox upřesnil: otáčí se třetí a čtvrtý prstenec; teorie opraveny.
-- **11. 10., 19:30:** Pokus 28: list přes kolo se sníženou abecedou; jedna abeceda nevyšla.
-- **12. 10., 03:00:** Znak `e` na kole: pokus 28 přepočítán, pokrytí 94 %, čtení nevychází.
+The diary is in the archive: `docs/archiv/remotefox_analyza_spojeni_dokumentu_2026-10-13.md`, section "Deník".
+- **04:51:** Page founded; three agents received theories 1 to 3, theories 4 to 6 she does herself.
+- **04:58:** Theories 4 and 5 have a first result; theory 7 did not work out.
+- **05:00:** Theory 6 did not work out; waiting for the agents.
+- **05:25:** Calibration fixed: the match of the column with the fourth ring is at the level of chance.
+- **05:28:** Theory 8 did not work out; waiting for the agents on theories 1 and 2.
+- **05:35:** Theory 1 back: the table sign → what happens does not come out, recorded as I72.
+- **05:38:** Paragraphs of the folio: the same sentence by paragraphs did not work out; theories 9 and 10.
+- **05:40:** Second round of agents; the quadrants and the inscriptions of the centre she does herself.
+- **05:43:** Quadrants of the wheel and inscriptions of the centre: nothing above the number of features tried, I73.
+- **06:12:** The scribe's transitions beside the wheel: groundwork done, nothing, recorded as I74.
+- **06:31:** Theory 2 back: the seam as a step along a ring no; the trace was not confirmed, I75.
+- **06:36:** Theory 11 back: pairs of marks nothing, the test does not see a swap, I76.
+- **06:42:** Third round: independent review of I67 to I76 and a narrowed test of two rings.
+- **06:47:** Theories 14 to 18 on the columns of the folio do not come out; the template of seven words holds, I77.
+- **07:02:** Theory 19 does not come out; counts of signs per word recorded, I78.
+- **07:10:** Independent review back: nine places where sentences said more, fixed.
+- **07:18:** The shape of the hooks of the fourth ring measured blind; all `r`, recorded as I79.
+- **07:22:** The narrowed test of two rings back: they do not make the seam, recorded as I80.
+- **07:32:** The trace "a step by two places" holds only with the rule of the first glyph, recorded as I81.
+- **07:44:** Theories 9, 10, 20 and 21 recomputed by script, I82 and I83; traces on the edge.
+- **07:47:** A section with a table added to theory 20; `-r aiin` strong for all three hands.
+- **07:58:** Second independent review of I77 to I81: one wrong null, summary rewritten.
+- **08:05:** Theory 22: form instead of exact match; the column closer to the wheel than words of the book, I84.
+- **08:33:** Third review of I82 to I84: theory 22 was read more strongly than the numbers carry.
+- **08:35:** Last computation I85: the column against 26 circular texts; f57v first, holds one place.
+- **08:37:** Picture of the join of the first ring: the gaps suggest the word `saly`.
+- **08:42:** Theory 23: the column words are words from the edges of lines, recorded as I86.
+- **08:55:** Fourth review: theory 23 is the known A28; the summary counted one observation five times.
+- **09:00:** Gaps at the start of the first ring measured in ink; the division was ours.
+- **09:03:** Gaps between marks in groups measured in ink, recorded as I87.
+- **09:16:** Fifth review of the gap measurement: `sal` is not one piece; fixed.
+- **17:13:** New chapter Letter play: places where signs and pieces of words stand together.
+- **19:29:** Letter play, second round: the virtual wheel, the centre of the wheel, points 6 to 10, H4 and H5.
+- **19:40:** Correction of direction from RemoteFox: an encryption aid and its rewrite rules are sought.
+- **19:56:** Lines of the folio through the wheel: three experiments, none gave a procedure.
+- **20:07:** Is the wheel a seam table? The four strongest seams stand on the wheel as neighbours.
+- **20:11:** Picture of neighbouring items of the wheel that are a strong seam of the text.
+- **22:24:** Brief for the next model above; new section Geometry of the wheel with a picture.
+- **22:33:** Question on the two `r` on the row; the crop is in the section Geometry of the wheel.
+- **22:35:** RemoteFox: the twelfth place of the row is not `r`; paragraph rewritten.
+- **22:46:** The twelfth place of the row is neither `r` nor `s`; ninth suspicion added.
+- **22:59:** Correction of the reading of the wheel: the sign of the fourth ring is `y`; pictures regenerated.
+- **9 Oct, 01:32:** New chapter The wheel is a decryption aid; working hypothesis and six experiments.
+- **9 Oct, 02:12:** Axiom of the page and a description of Alberti's cipher with a picture; list of what of it may be ours.
+- **9 Oct, 16:56:** Observations carried over into article topics, the TODO and the diary of the file.
+- **9 Oct, 17:01:** The rotated 2 from the twelfth place of the row is elsewhere: 192 on f49v, f1r, f72r3.
+- **10 Oct, 00:24:** Experiments 18 and 19: empty bands between the rings; aids without a second wheel.
+- **10 Oct, 01:01:** Experiment 20: two wheels of two bands each; the cut fits the drawing on f66r.
+- **10 Oct, 02:01:** Experiment 21: play on two wheels after RemoteFox's snapshot.
+- **10 Oct, 02:19:** Experiment 22: sign as a setting nothing; line as a stretch of a ring only two.
+- **10 Oct, 09:30:** Experiment 24: seven crackers did not find a procedure through the two wheels from a block.
+- **10 Oct, 09:56:** Experiment 25: marks as rewrite rules do not give readable text.
+- **10 Oct, 22:48:** Experiment 26: the seam rule as given; six hypotheses, no readable text.
+- **11 Oct, 00:25:** Experiment 27: seven regularities sought on the wheel; no readable text.
+- **11 Oct, 02:59:** Recomputation of experiment 27: 57 numbers of 519 differ; three sentences fixed.
+- **11 Oct, 18:30:** The fourth ring turns; the substitution rules are pairs, an inverse is sought.
+- **11 Oct, 18:37:** RemoteFox specified: the third and fourth ring turn; theories fixed.
+- **11 Oct, 19:30:** Experiment 28: the folio through the wheel with a reduced alphabet; one alphabet did not work out.
+- **12 Oct, 03:00:** The sign `e` on the wheel: experiment 28 recomputed, coverage 94 %, the reading does not come out.
