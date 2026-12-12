@@ -10,14 +10,14 @@ with errors, we just run it again, read the results and go on working with them"
 An analysis joins the battery by two names at its module level: run(sources) and COST ("light" or "heavy"; --fast
 leaves the heavy out). An analysis that reads the written EVA or the atlas in a fixed reading, so that the alphabet
 profile does not reach it, says ALPHABET_AWARE = False; under any profile but the canon the battery leaves it out
-and names it in the run (its canon numbers under another profile's name would be a silent lie). An analysis that raises is recorded as "spadla" with its traceback in its printout, the others
+and names it in the run (its canon numbers under another profile's name would be a silent lie). An analysis that raises is recorded as "crashed" with its traceback in its printout, the others
 run on, and the battery exits 1 at the end.
 
 Borderline controls (box.result.borderline; RemoteFox 30 Oct 2026): a control whose deciding number stands less than
 box.result.MARGIN sigma from its threshold is run again, the whole analysis, in the draws of salts 1 to 5
-(box.control.streams.salted; printout <name>_draws_run.txt); passed in the majority -> verdict "hraniční", else
-"kontrola neprošla"; the numbers stay those of the registered draw (salt 0). A heavy analysis is not repeated (five
-times its hours) and is marked "hraniční (neopakováno)". --only into a folder that already has results replaces those analyses
+(box.control.streams.salted; printout <name>_draws_run.txt); passed in the majority -> verdict "borderline", else
+"check failed"; the numbers stay those of the registered draw (salt 0). A heavy analysis is not repeated (five
+times its hours) and is marked "borderline (not repeated)". --only into a folder that already has results replaces those analyses
 and keeps the rest (run.only says which were run again).
 
 Run from data/:
@@ -91,7 +91,7 @@ def main() -> int:
         results = merged(result.load(folder / result.collector.TOML)[1], results)
     result.write(folder, run, results, previous)
     print(f"written {folder / result.collector.MARKDOWN}")
-    return 1 if any(r.verdict == "spadla" for r in results) else 0
+    return 1 if any(r.verdict == result.CRASHED for r in results) else 0
 
 
 def analyses(only: list[str] | None, fast: bool) -> list:
@@ -126,7 +126,7 @@ def name_of(module) -> str:
 
 
 def run_one(module, setting: sources.Sources, folder: Path) -> result.Result:
-    """One analysis with its printout into <name>_run.txt; a raise becomes the verdict "spadla"."""
+    """One analysis with its printout into <name>_run.txt; a raise becomes the verdict "crashed"."""
     name = name_of(module)
     script = f"scripts/analysis/{module.__name__.split('.', 1)[1].replace('.', '/')}.py"
     log = f"{name}_run.txt"
@@ -144,7 +144,7 @@ def run_one(module, setting: sources.Sources, folder: Path) -> result.Result:
             found = result.borderline(found, repeats)
         except Exception:
             traceback.print_exc()
-            found = result.Result(name, name, "", "", (), "", result.Check(None, ""), "spadla")
+            found = result.Result(name, name, "", "", (), "", result.Check(None, ""), result.CRASHED)
     return result.stamped(found, script, setting.transcription, setting.profile, started, time.time() - began, log)
 
 

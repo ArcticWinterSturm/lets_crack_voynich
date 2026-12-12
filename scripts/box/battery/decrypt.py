@@ -705,7 +705,7 @@ def run(reading: Reading, name: str = "decrypt", banner: str = "", **kwargs) -> 
         numbers=tuple(numbers),
         null=f"Místa odstavce rozdaná mezi jeho přečtená slova ({len(next(iter(b.measured.values())).nulls)}×), stejný kód.",
         check=result.Check(None, "popis jednoho čtení; kontrola je zasazená latina v testech baterie"),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         reads="místa řady (17 znaků kola 2) po slovech a odstavcích",
         banner=banner,
     )

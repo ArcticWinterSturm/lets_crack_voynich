@@ -124,11 +124,11 @@ def run(setting: sources.Sources) -> result.Result:
             result.Number(f"retained {h}", retained[h], "", f"barva jádra, která zůstane po přeházení jader se stejným předním rámem, ruka {h}"),
         ]
     if all(retained[h] <= 0.33 for h in cu.HANDS):
-        verdict, said = "platí", "stránka mění jádro mimo cestu přes rám"
+        verdict, said = result.HOLDS, "stránka mění jádro mimo cestu přes rám"
     elif all(retained[h] >= 0.67 for h in cu.HANDS):
-        verdict, said = "ne", "barva jádra je ozvěna předního rámu"
+        verdict, said = result.NO, "barva jádra je ozvěna předního rámu"
     else:
-        verdict, said = "zčásti", "barva jádra je zčásti ozvěna předního rámu"
+        verdict, said = result.PARTLY, "barva jádra je zčásti ozvěna předního rámu"
     said_hands = lambda values: " / ".join(result.czech(values[h]) for h in cu.HANDS)  # noqa: E731
     return result.Result(
         name="page_colour_core_echo",
@@ -138,7 +138,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="slova přeházená přes ruku (20 losů) pro barvu; jádra přeházená mezi slovy se stejným předním rámem (4 losy) pro ozvěnu",
         check=result.Check(passed, "zasazené nastavení v rámu / v jádru latiny se musí ukázat ve své části, rám se závislým jádrem barvu jádra podržet, nastavení jádra ji ztratit: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in checks.items()) + ".", bounds=tuple(found_bound for found_bound in found["bounds"] if "units2" not in found_bound.name)),
-        verdict=verdict if passed else "kontrola neprošla",
+        verdict=verdict if passed else result.CHECK_FAILED,
         facts=("I201",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky",
         banner=found["banner"],

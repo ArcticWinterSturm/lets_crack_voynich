@@ -70,7 +70,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="žádná; vedle dvě náhodná nastavení, aby byl vidět šum",
         check=result.Check(None, "žádná, popis ke čtení očima."),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         reads="popisky (lokusy L) jako zapsané EVA rozřezané rosette_known_text (profil abecedy se neuplatní), jeho čtení levého sloupce a fRos.14, fRos.112, fRos.114 pevně ze skriptu",
         banner=banner,
     )

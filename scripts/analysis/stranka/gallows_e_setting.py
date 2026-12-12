@@ -138,7 +138,7 @@ def run(setting: sources.Sources) -> result.Result:
         ]
     page = all(rows[f"hand {h}"]["page z"] >= Z_BAR for h in cu.HANDS)
     line = any(rows[f"hand {h}"]["line x"] >= LINE_BAR and rows[f"hand {h}"]["line z"] >= Z_BAR for h in cu.HANDS)
-    verdict = "platí" if page and not line else "zčásti" if page or line else "ne"
+    verdict = result.HOLDS if page and not line else result.PARTLY if page or line else result.NO
     said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in cu.HANDS)  # noqa: E731
     return result.Result(
         name="gallows_e_setting",
@@ -148,7 +148,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="slova přeházená uvnitř stránky (řádek) a přes ruku (stránka), 20 losů",
         check=result.Check(passed, "latina s počtem e nastaveným po řádku / stránce / slově musí ukázat svůj rozsah, základ a nastavení po slově nic: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict=verdict if passed else "kontrola neprošla",
+        verdict=verdict if passed else result.CHECK_FAILED,
         facts=(),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
         banner=found["banner"],

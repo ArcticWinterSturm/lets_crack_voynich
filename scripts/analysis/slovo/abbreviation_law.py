@@ -115,7 +115,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="délky permutované mezi typy (200 losů)",
         check=result.Check(found["passed"], f"POS: každý latinský text v písmenech pod nulou (nejvyšší z {result.czech(found['pos'])}); NEG: průměr nuly do 0,01 od nuly (nejvíc {result.czech(found['neg'])})" + (": prošla." if found["passed"] else ": neprošla."), bounds=found["bounds"]),
-        verdict=("platí" if law else "ne") if found["passed"] else "kontrola neprošla",
+        verdict=(result.HOLDS if law else result.NO) if found["passed"] else result.CHECK_FAILED,
         facts=("I207",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky, délka v jednotkách kanonu; vedle háček r/s",
         banner=found["banner"],

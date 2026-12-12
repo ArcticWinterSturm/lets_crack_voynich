@@ -32,7 +32,7 @@ def test_fast_leaves_the_heavy_out():
 
 def test_merged_keeps_the_earlier_and_replaces_the_fresh():
     def made(name: str, value: float) -> result.Result:
-        return result.Result(name, name, "?", "", (result.Number("x", value),), "", result.Check(None, ""), "popis")
+        return result.Result(name, name, "?", "", (result.Number("x", value),), "", result.Check(None, ""), "description")
 
     kept = run_all.merged([made("a", 1), made("b", 1)], [made("b", 2), made("c", 2)])
     assert [(r.name, r.numbers[0].value) for r in kept] == [("a", 1), ("b", 2), ("c", 2)]
@@ -69,7 +69,7 @@ def borderline_module(cost: str) -> types.ModuleType:
     def run(setting) -> result.Result:
         z = 1.5 + streams.rng(26, "random").gauss(0, 0.3)
         bound = result.bound("K2 random", z, "< 2", z=True)
-        return result.Result("edge", "Hrana", "?", "Věta.", (), "nula", result.Check(bound.holds(), "kontrola", bounds=(bound,)), "platí" if bound.holds() else "kontrola neprošla")
+        return result.Result("edge", "Hrana", "?", "Věta.", (), "nula", result.Check(bound.holds(), "kontrola", bounds=(bound,)), "holds" if bound.holds() else "check failed")
 
     module.run = run
     return module
@@ -86,10 +86,10 @@ class Setting:
 def test_a_light_analysis_near_its_threshold_runs_again_in_five_salts(tmp_path):
     found = run_all.run_one(borderline_module("light"), Setting(), tmp_path)
     assert found.check.near() and len(found.check.repeats) == result.REPEATS
-    assert found.verdict in ("hraniční", "kontrola neprošla")
+    assert found.verdict in ("borderline", "check failed")
     assert (tmp_path / f"edge{run_all.DRAWS_LOG}").read_text(encoding="utf-8").count("battery: edge again, salt") == result.REPEATS
 
 
 def test_a_heavy_analysis_near_its_threshold_is_not_run_again(tmp_path):
     found = run_all.run_one(borderline_module("heavy"), Setting(), tmp_path)
-    assert found.verdict == "hraniční (neopakováno)" and not (tmp_path / f"edge{run_all.DRAWS_LOG}").exists()
+    assert found.verdict == "borderline (not repeated)" and not (tmp_path / f"edge{run_all.DRAWS_LOG}").exists()

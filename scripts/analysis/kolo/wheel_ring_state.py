@@ -133,7 +133,7 @@ def run(setting: sources.Sources) -> result.Result:
             result.Number(f"z_graph {name}", result.row_value(graph, name, "z_graph"), "", f"z grafu postav proti zamíchaným slovům, {name}"),
         ]
     words = {result.from_control(verdicts[0].word), result.from_control(verdicts[1].word)}
-    verdict = words.pop() if len(words) == 1 else "zčásti" if "platí" in words else "nerozhodnuto"
+    verdict = words.pop() if len(words) == 1 else result.PARTLY if result.HOLDS in words else result.UNDECIDED
     best = {name: next(row.values["best"] for row in emission.rows if row.name == name) for name in texts}
     said_wheel = " / ".join(result.czech(result.row_value(emission, n, "z_wheel")) for n in texts)
     said_graph = " / ".join(result.czech(result.row_value(graph, n, "z_graph")) for n in texts)

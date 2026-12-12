@@ -157,7 +157,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="slova rozdaná v kusu psaní (a), mezi místy stránky se stejnou poslední jednotkou slova před i vlastní (b, drží šev), mezi místy se stejným místem v kusu (c); 200 losů",
         check=result.Check(passed, f"zasazený krok +1 v {result.czech(CHECK_F * 100)} % slov musí vyjít nad nulou se švem (z ≥ 3) v každé podobě a ruce (pravidlo baterie z čísel běhu 21. 10.)" + (": prošla." if passed else ": neprošla."), bounds=(result.bound("plant z b min", [z for (form, hand, f), z in plants.items() if f == CHECK_F], f">= {FINDING_Z}", label=f"nejslabší z zasazeného kroku (F {result.czech(CHECK_F)}) nad (b) přes podoby a ruce", summary="every", z=True),)),
-        verdict=("ne" if not hits else "zčásti") if passed else "kontrola neprošla",
+        verdict=(result.NO if not hits else result.PARTLY) if passed else result.CHECK_FAILED,
         facts=("I146",),
         reads="jednotky hlavní podoby slova, šest podob korpusu (metrics.STACKS), kusy řádku a znak navíc z box.sources; přímá míra, bez skryté polohy",
         banner=found["banner"],

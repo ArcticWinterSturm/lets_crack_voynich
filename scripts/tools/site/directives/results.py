@@ -18,6 +18,7 @@ from tools.site import config
 from tools.site.markdown import TOGGLE
 from tools.site.directives.rows import as_list
 from tools.refaktor.results_readme import NOT_WRITTEN
+from tools.refaktor.results_readme import NOT_WRITTEN_FORMS
 from tools.refaktor.results_readme import parse_header
 from tools.site.directives.rows import check_arguments
 
@@ -39,7 +40,7 @@ def render(args: dict, data: dict[Path, str]) -> str:
     written = defaultdict(list)
     unwritten = []
     for run in runs:
-        if run.header.get("vysledek", NOT_WRITTEN) == NOT_WRITTEN:
+        if run.header.get("vysledek", NOT_WRITTEN) in NOT_WRITTEN_FORMS:
             unwritten.append(run)
         else:
             written[run.day].append(run)
@@ -133,7 +134,7 @@ def name_of(run: Run) -> str:
 
 def what_of(run: Run) -> str:
     what = run.header.get("co", NOT_WRITTEN)
-    if what == NOT_WRITTEN:
+    if what in NOT_WRITTEN_FORMS:
         return f"`{name_of(run)}`"
 
     return brief(what)

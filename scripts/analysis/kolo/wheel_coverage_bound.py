@@ -78,7 +78,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null=f"položky kola rozdané znovu po jednotkách a položky nahrazené náhodnými slovy knihy téže délky ({DRAWS} losů)",
         check=result.Check(passed, f"vlastní text kola pod celými položkami {result.czech(found['check own text'][0])} (má být 1), ruka 2 s jednotkami zamíchanými ve slově {result.czech(found['check shuffled pieces'][0])} kusů na slovo proti {result.czech(found['check written pieces'][0])} (má být víc)" + (", prošla." if passed else ", neprošla."), bounds=(result.bound("own text", found["check own text"][0], ">= 1", label="vlastní text kola pod celými položkami (bez losu)", sigma=0.0), result.bound("shuffled over written", found["check shuffled pieces"][0] / found["check written pieces"][0], "> 1", label="kusů na slovo, ruka 2 zamíchaná / psaná"))),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         facts=("I188",),
         banner=sources.banner(setting.pages(only=frozenset(PAGES), layers=STACK)),
         reads="jednotky abecedy kola se všemi čteními jako alternativami (hlavní podoba slova), pět stránek a ruce 1, 2, 3 (vrstva noise); kolo jeho čtením",

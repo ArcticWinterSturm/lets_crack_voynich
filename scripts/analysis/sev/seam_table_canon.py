@@ -222,7 +222,7 @@ def seam_result(measured: dict[bool, tuple[dict, dict]]) -> result.Result:
         numbers=tuple(numbers),
         null=f"slova přeházená uvnitř řádku ({DEALS} losů), stejný kód a filtr; z buňky na liftu",
         check=result.Check(None, "žádná zasazená, tabulka je popis textu; proti náhodě stojí z buněk vůči přeházení slov v řádku."),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         facts=("I145", "I90"),
         reads="jednotky abecedy kola, každé čtení každé varianty slova váhou; poslední rozdělení slov (bucket) na stránkách ZL, jeho dělení na jeho stránkách",
     )

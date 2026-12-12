@@ -167,7 +167,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="žádná: atlas ke čtení, ne míra (každý znak stojí na kole pětkrát a víc, složit jde skoro cokoli)",
         check=result.Check(None, "žádná, popis; rozklady ručně ověřené v tests/test_wheel_atlas.py."),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         reads="200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)",
         banner=sources.banner(text),
     )

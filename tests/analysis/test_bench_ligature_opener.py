@@ -105,9 +105,9 @@ def test_the_battery_takes_the_ligature_on_the_four_pages_as_its_word(monkeypatc
 
     said = blo.run(None)
 
-    assert said.verdict == "platí"
+    assert said.verdict == "holds"
     assert said.check.passed
-    assert "opener four pages: undecided (kontrola neprošla)" in said.sentence
+    assert "opener four pages: undecided (check failed)" in said.sentence
     assert said.number("z rank ligature X null book").value == 3.09
 
 

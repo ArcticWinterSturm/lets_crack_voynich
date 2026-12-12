@@ -17,7 +17,7 @@ title = "Do the beaks of ring 1 divide the wheel into output stretches for the b
 question = "Does each book section take word pieces mainly from one stretch of the wheel between two beaks (`v`) of ring 1?"
 sentence = "On stretch U3 (from 195.5°, with `qokar`) of the sections against shifts of the arc: herbal A −1.90, herbal B 1.43, astro 0.283, baths 1.38, pharma −0.890, recipes 1.65; the highest is recipes on U3 with z 1.65 (pieces = runs of ≥ 2 units of an item)."
 null = "the same arc shifted by 5.00° all around (z and rank); alongside, words dealt among sections (200 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I231"]
 reads = "wheel alphabet units with all readings (initial q omitted), words of ≥ 3 units, book sections by hands and pictures; wheel f57v by his reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -28,7 +28,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:32:04 UTC"
 seconds = 34.721895694732666
 log = "beak_window_words_run.txt"
-check = { passed = false, what = "herbal B with 15% of words from pieces of U3 should be first on U3 among the shifts with z ≥ 3 and below z 2 on U1, U2 (z 1.95, rank 2.00), neprošla.", numbers = [{ name = "plant z", value = 1.954508173083482, unit = "", label = "z of the planted text on U3" }, { name = "plant rank", value = 2.0, unit = "", label = "rank of the planted text among shifts" }] }
+check = { passed = false, what = "herbal B with 15% of words from pieces of U3 should be first on U3 among the shifts with z ≥ 3 and below z 2 on U1, U2 (z 1.95, rank 2.00), failed.", numbers = [{ name = "plant z", value = 1.954508173083482, unit = "", label = "z of the planted text on U3" }, { name = "plant rank", value = 2.0, unit = "", label = "rank of the planted text among shifts" }] }
 numbers = [
   { name = "value herbal A U1", value = 0.019404561737089213, unit = "", label = "share of composed words minus other sections, herbal A, U1" },
   { name = "z herbal A U1", value = 1.0447519971926829, unit = "", label = "z against shifts, herbal A, U1" },
@@ -92,7 +92,7 @@ title = "Wheel ruler on line f76r.3"
 question = "Where must the ruler of wheel f57v stand to cut out the words `qokeey qokey qokeed okedy` (f76r.3), and how far does it move between neighbouring words?"
 sentence = "Ruler position (disc layout 12|34, at most 2 pieces of different items) for the words `qokeey`, `qokey`, `qokeed`, `okedy`: 6 / 4 / 6 / 36; smallest steps between neighbours: `qokeey` → `qokey` 4.65°; `qokey` → `qokeed` 4.65°; `qokeed` → `okedy` 23.2° (row click 5.29°)."
 null = "none; the test against a shuffled wheel is described in the printout, it is not counted"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "all readings of the words of line f76r.3 in the wheel alphabet, arcs of wheel units box.sources.wheel"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -120,7 +120,7 @@ title = "Wheel atlas: how many pieces make up common words"
 question = "How many pieces of items of wheel f57v (smallest decomposition) make up the 200 most frequent words of the book?"
 sentence = "Of the 200 most frequent words of the book (20922 occurrences), by occurrences, 0.459 are composed of one piece, 0.448 of two pieces, 0.038 of three pieces; 4 or more pieces or with a missing sign 0.055 (12 words have a sign that the wheel does not have)."
 null = "none: an atlas to read, not a measure (every sign stands on the wheel five times or more, almost anything can be composed)"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "the 200 most frequent written words of the book (all kinds of loci), readings composed by box.wheel.atlas in the fixed readings of the canon (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -151,7 +151,7 @@ title = "One turn of the wheel per page"
 question = "Are the words of one page composed of wheel pieces that lie the same number of places of the row apart, more than words dealt to pages at random?"
 sentence = "Without single letters a page shares one row step with the best share 0.630, against tokens dealt within a hand z 10.6 and against steps permuted between words z 1.84; the verdict wants both above 3, so one step per page was not confirmed."
 null = "A tokens dealt to pages anew within a hand, B sets of steps permuted between words (20 draws)"
-verdict = "ne"
+verdict = "no"
 facts = ["I198"]
 reads = "the 200 most frequent written words of the book, their readings composed by box.wheel.atlas (`sh` in nine readings, the alphabet profile does not apply); tokens in the paragraph text"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -162,7 +162,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:32:43 UTC"
 seconds = 4.08432674407959
 log = "wheel_atlas_page_turn_run.txt"
-check = { passed = true, what = "plant (half of the tokens of a page redrawn to words of one step) should be above both nulls with z > 3 in both passes, prošla.", numbers = [] }
+check = { passed = true, what = "plant (half of the tokens of a page redrawn to words of one step) should be above both nulls with z > 3 in both passes, passed.", numbers = [] }
 numbers = [
   { name = "words letters", value = 118, unit = "", label = "words admit a step (with letters)" },
   { name = "best share letters", value = 0.8108040515193198, unit = "", label = "best page share (with letters)" },
@@ -184,7 +184,7 @@ title = "Shared rule for composing words from wheel pieces"
 question = "Does one way of taking pieces from wheel f57v (neighbouring items, ray, shift along the row, frame from a pair of marks) repeat between book words more than on a wheel with randomly dealt items?"
 sentence = "200 most frequent words of the book, 176 rule tests (null a: items dealt within the ring, b: in addition the row in random order, 20 draws): words as read, with single letters, at most z 2.41 / 2.38, above 3 in both: 0; words as read, only pieces of ≥ 2 units, at most z 1.81 / 2.03, above 3 in both: 0; without manufactured signs (`e`, initial `q`), with letters, at most z 1.40 / 1.39, above 3 in both: 0; without manufactured signs, only pieces of ≥ 2 units, at most z 2.85 / 2.41, above 3 in both: 0."
 null = "wheel items dealt anew in the ring, and in addition the row in random order (20 draws each)"
-verdict = "ne"
+verdict = "no"
 facts = ["I197"]
 reads = "the 200 most frequent written words of the book (all kinds of loci), readings composed by box.wheel.atlas in the fixed readings of the canon (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -195,7 +195,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:32:47 UTC"
 seconds = 74.79320311546326
 log = "wheel_atlas_rules_run.txt"
-check = { passed = true, what = "the own words of ring 3 come out as whole items and the frame finds `okeeod` after `o d` and `lkeeol` after `l o` (otherwise the script would crash), prošla.", numbers = [] }
+check = { passed = true, what = "the own words of ring 3 come out as whole items and the frame finds `okeeod` after `o d` and `lkeeol` after `l o` (otherwise the script would crash), passed.", numbers = [] }
 numbers = [
   { name = "best z a read letters", value = 2.4095026288277377, unit = "", label = "highest z of the rule against items dealt within the ring, words as read, with single letters" },
   { name = "best z b read letters", value = 2.376299675598287, unit = "", label = "highest z of the rule against items and row dealt, words as read, with single letters" },
@@ -221,7 +221,7 @@ title = "Ceiling: how much of the manuscript the wheel can write at all"
 question = "How much of the manuscript does wheel f57v write when it may take any contiguous part of any item anew for each piece of a word?"
 sentence = "Even with full freedom the wheel writes, from five long pages, a share of units 0.989 and, from hand 2, 0.981, a share of whole words 0.952 and 0.921; pieces per whole word 1.92 in hand 2 against 1.78 for the wheel made of book words (z 4.19): it is a ceiling, not proof that the wheel writes the text."
 null = "wheel items dealt anew by units and items replaced by random book words of the same length (20 draws)"
-verdict = "popis"
+verdict = "description"
 facts = ["I188"]
 reads = "wheel alphabet units with all readings as alternatives (main form of the word), five pages and hands 1, 2, 3 (noise layer); wheel by his reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -232,7 +232,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:34:02 UTC"
 seconds = 28.195419788360596
 log = "wheel_coverage_bound_run.txt"
-check = { passed = true, what = "the wheel's own text under whole items 1.00 (should be 1), hand 2 with units shuffled within the word 2.81 pieces per word against 1.92 (should be more), prošla.", numbers = [] }
+check = { passed = true, what = "the wheel's own text under whole items 1.00 (should be 1), hand 2 with units shuffled within the word 2.81 pieces per word against 1.92 (should be more), passed.", numbers = [] }
 numbers = [
   { name = "units any five pages", value = 0.9886897511745258, unit = "", label = "share of units, five pages" },
   { name = "words any five pages", value = 0.9519230769230769, unit = "", label = "whole words, five pages" },
@@ -265,7 +265,7 @@ title = "Word start from ring 1?"
 question = "Is the start of each word (the first two units) taken from an item of ring 1?"
 sentence = "Share of words whose start is the start of an item of ring 1, minus the same for rings 3 and 4: −0.051 / −0.047 / −0.103 (hands 1 / 2 / 3, `q` as a mark; z −1.66 / −1.22 / −1.67 against randomly dealt rings); with starts taken from inside items −0.051 / −0.047 / −0.103."
 null = "items dealt among rings 1, 3, 4 with the same counts (200 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = []
 reads = "wheel alphabet units with all readings (first 64 readings of the start), paragraph text by hands; wheel f57v by his reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -276,7 +276,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:34:30 UTC"
 seconds = 73.08956098556519
 log = "word_start_ring_run.txt"
-check = { passed = false, what = "hand 2 with 30% of words starting with an item of ring 1 should come out with z ≥ 3 (z 1.16), neprošla.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z of the planted text" }] }
+check = { passed = false, what = "hand 2 with 30% of words starting with an item of ring 1 should come out with z ≥ 3 (z 1.16), failed.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z of the planted text" }] }
 numbers = [
   { name = "value sign 1", value = -0.050943205891253895, unit = "", label = "ring 1 minus 3+4, `q` as mark, hand 1" },
   { name = "z sign 1", value = -1.6555957864036535, unit = "", label = "z, `q` as mark, hand 1" },
@@ -298,7 +298,7 @@ title = "Bench as an event on the wheel"
 question = "Does the wheel turn around a word with a bench (by a sign, by a quadrant, across the centre) or move to another ring, against the same core without a bench on the same page?"
 sentence = "Hands merged, bench minus bare sign against the null: quadrant jump z 0.199, across the centre z −0.283, turn by a sign z 0.234, any turn (same) z 1.36, another ring z −0.173, neighbour similarity z 2.80."
 null = "bench flag dealt within layers (page, core), 200 draws"
-verdict = "slabé"
+verdict = "weak"
 facts = ["I217"]
 reads = "written EVA for the bench and the core, angles from the wheel atlas in the fixed reading of the written word (the alphabet profile does not apply), wheel alphabet units for neighbour similarity; 10,000 tokens per hand (noise layer)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -309,7 +309,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:35:43 UTC"
 seconds = 151.0130434036255
 log = "bench_event_run.txt"
-check = { passed = true, what = "every value has its planted machine; the check neprošla for alike, step, ring out of 6 (those are below resolution and do not enter the verdict)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "check alike prošla" }, { name = "same control", value = 1.0, unit = "", label = "check same prošla" }, { name = "step control", value = 0.0, unit = "", label = "check step prošla" }, { name = "quarter control", value = 1.0, unit = "", label = "check quarter prošla" }, { name = "half control", value = 1.0, unit = "", label = "check half prošla" }, { name = "ring control", value = 0.0, unit = "", label = "check ring prošla" }] }
+check = { passed = true, what = "every value has its planted machine; the check failed for alike, step, ring out of 6 (those are below resolution and do not enter the verdict)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "check alike passed" }, { name = "same control", value = 1.0, unit = "", label = "check same passed" }, { name = "step control", value = 0.0, unit = "", label = "check step passed" }, { name = "quarter control", value = 1.0, unit = "", label = "check quarter passed" }, { name = "half control", value = 1.0, unit = "", label = "check half passed" }, { name = "ring control", value = 0.0, unit = "", label = "check ring passed" }] }
 numbers = [
   { name = "alike z", value = 2.7954900070823023, unit = "", label = "z, alike, hands merged" },
   { name = "alike plant z", value = -3.0444075541349993, unit = "", label = "z of the planted text (turn any), alike" },
@@ -334,7 +334,7 @@ title = "Bench and its neighbours"
 question = "Does the gallows stand in a bench where the word passes from a piece to bare signs of the row, and is `sh` the same device?"
 sentence = "The share of occurrences after which only signs of the row follow in the word is higher after a gallows in a bench than after a bare one by 0.098 / 0.345 / 0.375 (hands 1 / 2 / 3, z 7.00 / 14.8 / 12.3); the same for `sh` against bare s r d z 27.2 / 29.8 / 24.3; step +4 along the row z 3.55 / 0.949 / 3.12."
 null = "bench flag dealt among occurrences of the same sign within a hand (200 draws)"
-verdict = "platí"
+verdict = "holds"
 facts = ["I215"]
 reads = "written EVA of the word (bench read as e + sign + e only for the row test; the alphabet profile does not apply), first 10,000 words of the hand"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -345,7 +345,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:38:14 UTC"
 seconds = 124.33149790763855
 log = "bench_neighbours_run.txt"
-check = { passed = true, what = "a planted bench of strength 0.2 should come out with z ≥ 3 (median z 15.6), randomly returned benches in every hand below |z| < 2 (median z 0.651, worst |z| 1.24; null 200 draws), prošla.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z of the planted bench 0.2" }, { name = "random z", value = 0.6507141094240014, unit = "", label = "z of random benches" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "worst |z| of random benches" }] }
+check = { passed = true, what = "a planted bench of strength 0.2 should come out with z ≥ 3 (median z 15.6), randomly returned benches in every hand below |z| < 2 (median z 0.651, worst |z| 1.24; null 200 draws), passed.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z of the planted bench 0.2" }, { name = "random z", value = 0.6507141094240014, unit = "", label = "z of random benches" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "worst |z| of random benches" }] }
 numbers = [
   { name = "value 1", value = 0.09848286297517594, unit = "", label = "only row signs after bench minus after bare, hand 1" },
   { name = "z 1", value = 7.001489759660445, unit = "", label = "z (only row signs after bench minus after bare), hand 1" },
@@ -379,7 +379,7 @@ title = "Shape of the gallows across pages"
 question = "Does the shape of the gallows (bare, bench, `ee` joined or spelled out, `sh`) change with the page (wheel configuration) beyond the count of `e` and the word core?"
 sentence = "I(shape; page | core, count of `e`) z 7.23 / 9.31 / 6.71 (hands 1 / 2 / 3); `ch` at the sign z 5.85 / 6.92 / 5.88; bench yes / no z 3.90 / 2.60 / 2.15; `sh` z 0.377 / 0.666 / 1.36; k–t / p–f z 0.555 / 1.57 / 1.11; share p–f against the shift of `e` z −1.81 / 0.772 / 0.427."
 null = "pages shuffled among tokens of the same core (100 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I216"]
 reads = "written EVA of the main form of the word, first gallows of the word (the alphabet profile does not apply), paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -390,7 +390,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:40:19 UTC"
 seconds = 56.54715394973755
 log = "bench_shape_page_run.txt"
-check = { passed = false, what = "a planted preferred page shape 0.2 and 0.4 should come out z ≥ 3 (T1b median z 1.51 and 7.86), dealt values and the word linkage not; neprošla in b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.5144723552439205, unit = "", label = "z of the planted page 0.200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z of the planted page 0.400 (T1b)" }] }
+check = { passed = false, what = "a planted preferred page shape 0.2 and 0.4 should come out z ≥ 3 (T1b median z 1.51 and 7.86), dealt values and the word linkage not; failed in b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.5144723552439205, unit = "", label = "z of the planted page 0.200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z of the planted page 0.400 (T1b)" }] }
 numbers = [
   { name = "T1b z 1", value = 7.234367683294393, unit = "", label = "z, shape beyond count of `e`, hand 1" },
   { name = "T1b z 2", value = 9.314516858812361, unit = "", label = "z, shape beyond count of `e`, hand 2" },
@@ -418,7 +418,7 @@ title = "Rosette map read under the settings where `ddss{sh}x` is a Roman numera
 question = "What does wheel f57v write from the other labels of the rosette map under the settings (strict machine) under which `ddss{sh}x` is a Roman numeral?"
 sentence = "`ddss{sh}x` is a Roman numeral under 2 settings (`ccsssu`, `ccccsu`); the wheel cuts 145 of 163 labels and under them a label gets on average 3.44 open texts, under two random settings 3.45 (readings in the printout, to be read by eye)."
 null = "none; alongside two random settings so that the noise is visible"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "labels (loci L) as written EVA cut by rosette_known_text (the alphabet profile does not apply), his reading of the left column and fRos.14, fRos.112, fRos.114 fixed from the script"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -444,7 +444,7 @@ title = "Where the word-initial `q` comes from"
 question = "Is `q` a free prefix, a setting mark, a trace of the item `qokar`, a transcription by place, or a seam across `q`?"
 sentence = "On five long pages (441 words in `o`, `q` at 0.336) `q` depends on the end of the preceding word (0.111 bits, p 0.002) and on the unit after `o` (0.213 bits, p 0.002); the signature is triggered by the item `qokar`, a seam across `q`; a free prefix is silent; a setting mark, a transcription by place or by page remain indistinguishable."
 null = "`q` flag permuted within the page (400 permutations), one-sided p, threshold 0.01"
-verdict = "zčásti"
+verdict = "partly"
 facts = ["I160"]
 reads = "wheel alphabet units named by the first reading (reading class), paragraph text and circle of five pages"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -486,7 +486,7 @@ title = "Is `q` a mark of the transition to the next quadrant of the row?"
 question = "Is `q` written when the beak passes from one quadrant of the row to the next?"
 sentence = "(a) after `qo` the units go forward along the row against `o` by −0.018 / −0.088 / −0.107 (z −1.53 / −6.55 / −8.46); (b) R of distances between `q`-words mod 17 in letters z 1.38 / 0.502 / 0.643, in units z 1.37 / 4.93 / 3.83; (c) `qo-` after `-y` 1.59 / 1.68 / 1.78× (z 11.7 / 28.1 / 25.6), after `-e` 0.720 / 0.496 / 0.465× (hands 1 / 2 / 3)."
 null = "(a) units after `qo` / `o` shuffled within the word, (b) and (c) words shuffled within the line (200 draws)"
-verdict = "nerozhodnuto"
+verdict = "undecided"
 facts = ["I232"]
 reads = "first reading of wheel alphabet units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -497,7 +497,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:41:39 UTC"
 seconds = 41.609347343444824
 log = "q_quarter_sign_run.txt"
-check = { passed = true, what = "hand 2 with `q` always after 17 letters should have R ≥ 0.5 and z ≥ 3 (R 0.644, z 29.0), prošla. (a) and (c) have no planted text.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R of the planted text" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z of the planted text" }] }
+check = { passed = true, what = "hand 2 with `q` always after 17 letters should have R ≥ 0.5 and z ≥ 3 (R 0.644, z 29.0), passed. (a) and (c) have no planted text.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R of the planted text" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z of the planted text" }] }
 numbers = [
   { name = "forward 1", value = -0.018155340910383733, unit = "", label = "(a) forward after `qo` minus after `o`, hand 1" },
   { name = "forward z 1", value = -1.5302152162542564, unit = "", label = "z, (a) forward after `qo` minus after `o`, hand 1" },
@@ -543,7 +543,7 @@ title = "Linkage `-y` → `qo-` across pages"
 question = "Does the strength of the linkage `-y` → `qo-` vary from page to page more than sampling alone would make it?"
 sentence = "A word in `qo-` stands after a word in `-y` 1.58 / 1.68 / 1.78× more often than elsewhere (hands 1 / 2 / 3) and the variance of that linkage between pages against sampling is z −2.18 / −0.639 / −0.175."
 null = "the same linkage on every page, k ~ Binomial(n_y, R × base), 200 draws"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I234"]
 reads = "canonical (first) readings of units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -573,7 +573,7 @@ title = "Seam table in the wheel alphabet"
 question = "What does the last unit of a word say about the first unit, the start and the ending of the next word, read in the wheel alphabet, and does the table of mark groups of rings 1 and 3 fit it?"
 sentence = "The last unit of a word tells about the first unit of the next word 0.192 bits above the null (0.213 against 0.021; hands 1 to 3, last split, 28,393 pairs); strongest seam `-s`>`aiin` 7.54× (z 16.2); the mark groups of rings 1 and 3 (I90) fit 12 of 14 (hand 1 12 of 13, with hook `r`/`s` 13 of 15)."
 null = "words shuffled within the line (100 draws), same code and filter; z of the cell on the lift"
-verdict = "popis"
+verdict = "description"
 facts = ["I145", "I90"]
 reads = "wheel alphabet units, each reading of each word variant by weight; last split of words (bucket) on ZL pages, his split on his pages"
 banner = ""
@@ -623,7 +623,7 @@ title = "Seam without state"
 question = "Is the seam of the manuscript stronger than what Latin carries through a cipher without state?"
 sentence = "The seam of hands 1 / 2 / 3 is 0.110 / 0.225 / 0.243 bits, against the ceiling of ciphers without state 0.150 bits z −10.9 / 16.1 / 29.0; a machine with position carried over the word gives 0.280 bits, the strongest raw Latin 0.145."
 null = "words permuted within the line, same code (20 draws of the null in the line)"
-verdict = "nerozhodnuto"
+verdict = "undecided"
 facts = ["I214"]
 reads = "one reading of the word type (MDL, box.control.hands), 10,000 tokens per hand; alongside hook r/s"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -634,7 +634,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:42:43 UTC"
 seconds = 27.38066601753235
 log = "seam_without_state_run.txt"
-check = { passed = true, what = "a machine with state must jump the ceiling, every machine without state and Latin stay below it, a permuted text not above it: prošla.", numbers = [] }
+check = { passed = true, what = "a machine with state must jump the ceiling, every machine without state and Latin stay below it, a permuted text not above it: passed.", numbers = [] }
 numbers = [
   { name = "edge 1", value = 0.10994459514242828, unit = "bitu", label = "seam of hand 1" },
   { name = "ceiling z 1", value = -10.928717987920743, unit = "", label = "z above the ceiling, hand 1" },
@@ -652,7 +652,7 @@ title = "One page setting, or two knobs (`e` and `i`)?"
 question = "Does the page (wheel configuration) that changes the count of `e` also shift the count of `i`?"
 sentence = "Pearson r of the shift of the count of `e` and the shift of the count of `i` by pages: hands 2+3 / hand 2 / hand 3 / hand 1 0.160 / 0.264 / 0.011 / −0.012 (hands 2+3 z 1.36); hands 2+3 decide."
 null = "shifts of `i` shuffled among pages of the hand (2000 draws)"
-verdict = "slabé"
+verdict = "weak"
 facts = ["I222"]
 reads = "written EVA of the main form of the word (count of `e` outside the `a` family, count of `i` in the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? omitted"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -663,7 +663,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:43:10 UTC"
 seconds = 27.95991015434265
 log = "e_i_one_knob_run.txt"
-check = { passed = true, what = "one planted state 0.4 should come out |z| ≥ 3 (median z 5.62), dealt values and two states 0.4 at most in a tenth of texts (median z of dealt 0.505), prošla.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z of one planted state 0.4" }, { name = "dealt z", value = 0.5048688717380889, unit = "", label = "z of dealt values" }] }
+check = { passed = true, what = "one planted state 0.4 should come out |z| ≥ 3 (median z 5.62), dealt values and two states 0.4 at most in a tenth of texts (median z of dealt 0.505), passed.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z of one planted state 0.4" }, { name = "dealt z", value = 0.5048688717380889, unit = "", label = "z of dealt values" }] }
 numbers = [
   { name = "r hands 2+3", value = 0.15971790106643813, unit = "", label = "r of shifts of `e` and `i` by pages, hands 2+3" },
   { name = "z hands 2+3", value = 1.358046548748678, unit = "", label = "z, hands 2+3" },
@@ -685,7 +685,7 @@ title = "Count of `e` and `i` in line f66r by column sign"
 question = "Is the count of `e` (and `i`) in line f66r tied to the sign of the column next to the line, the written wheel setting?"
 sentence = "F of the excess of `e` in the line between column signs of f66r z −0.400, `i` z −0.727; on f49v (alongside) `e` z 3.89; a planted column at the strength of the page effect is found by the gauge from 6.00 × σ."
 null = "column signs shuffled among lines (2000 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = []
 reads = "f66r his reading from paper (ground truth for f66r, the battery transcription does not concern it); f49v, comparison language and hands for σ from the battery transcription; written EVA of the main form of the word (the alphabet profile does not apply)"
 banner = "box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -696,7 +696,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:43:38 UTC"
 seconds = 46.35709762573242
 log = "f66r_column_e_run.txt"
-check = { passed = false, what = "a planted column at the strength of the page effect (1 × σ) should come out z ≥ 3 (median z of `e` 0.226), dealt values not; neprošla for e, i: below resolution.", numbers = [{ name = "e plant 1.0 z", value = 0.2259769383095156, unit = "", label = "z of the planted column 1 × σ (`e`)" }] }
+check = { passed = false, what = "a planted column at the strength of the page effect (1 × σ) should come out z ≥ 3 (median z of `e` 0.226), dealt values not; failed for e, i: below resolution.", numbers = [{ name = "e plant 1.0 z", value = 0.2259769383095156, unit = "", label = "z of the planted column 1 × σ (`e`)" }] }
 numbers = [
   { name = "e F f66r", value = 0.7969917318642457, unit = "", label = "F of the count of `e` between column signs, f66r" },
   { name = "e z f66r", value = -0.4001473663664121, unit = "", label = "z, `e`, f66r" },
@@ -716,7 +716,7 @@ title = "Count of `i` in the `a` family as a property of the page"
 question = "Is the count of `i` in `ain` / `aiin` / `aiiin` a property of the page (wheel configuration), or of the word?"
 sentence = "The count of `i` in the `a` family with the same rest of the word depends on the page with z 2.15 / 10.9 / 10.4 (hands 1 / 2 / 3), the page correlates across words with z 2.54 / 28.0 / 49.0 and the neighbour from the family in the line with z 0.058 / 0.687 / 2.51: it goes with the page (wheel configuration)."
 null = "pages permuted among tokens of the same key within a hand; for the neighbour, values permuted within the cell key × page × first line of the paragraph"
-verdict = "platí"
+verdict = "holds"
 facts = ["I220"]
 reads = "written EVA of the main form of the word (run of `i` within a unit of the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? omitted"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -727,7 +727,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-30 22:44:25 UTC"
 seconds = 58.92199230194092
 log = "i_state_mark_run.txt"
-check = { passed = true, what = "a planted page 0.4 (A, B) and line 0.8 (D) must come out, dealt values and the word linkage not; prošla.", numbers = [] }
+check = { passed = true, what = "a planted page 0.4 (A, B) and line 0.8 (D) must come out, dealt values and the word linkage not; passed.", numbers = [] }
 numbers = [
   { name = "A z hand 1", value = 2.149629944097291, unit = "", label = "z of the count of `i` by page (A), hand 1" },
   { name = "A z hand 2", value = 10.920946875579643, unit = "", label = "z of the count of `i` by page (A), hand 2" },
@@ -746,7 +746,7 @@ title = "Does ZL count `i` strokes as his reading does?"
 question = "Does the count of `i` in words of his readings f49v and f66r differ from ZL enough that the page effect in the count of `i` (I220) could be the transcriber's?"
 sentence = "Under the ZL transcription ZL is compared with itself: 0 differences, no statement; the measurement makes sense only over his reading."
 null = "none, description (thresholds 5% and 10% set in advance)"
-verdict = "popis"
+verdict = "description"
 facts = ["I220"]
 reads = "written EVA of the main form of the word (the alphabet does not apply), paragraph text of f49v and f66r"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"

@@ -115,7 +115,7 @@ def run(setting: sources.Sources) -> result.Result:
             result.Number(f"cross z {h}", r.cross_z, "", f"z korelace napříč slovy, ruka {h}"),
         ]
     page = [rows[f"hand {h}"].z >= 3 for h in cu.HANDS]
-    verdict = "platí" if all(page) else "zčásti" if any(page) else "ne"
+    verdict = result.HOLDS if all(page) else result.PARTLY if any(page) else result.NO
     said = lambda key: " / ".join(result.czech(getattr(rows[f"hand {h}"], key)) for h in cu.HANDS)  # noqa: E731
     return result.Result(
         name="page_e_given_skeleton",
@@ -125,7 +125,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="stránky permutované mezi tokeny každého slova bez e (20 losů)",
         check=result.Check(found["passed"], "latina s e nastaveným po stránce / odstavci musí dát přebytek, po slově ne: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict=verdict if found["passed"] else "kontrola neprošla",
+        verdict=verdict if found["passed"] else result.CHECK_FAILED,
         facts=(),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
         banner=found["banner"],

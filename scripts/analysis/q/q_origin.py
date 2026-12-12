@@ -436,7 +436,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null=f"příznak `q` permutovaný uvnitř stránky ({PERMS} permutací), p jednostranné, hranice {ALPHA}",
         check=result.Check(len(hidden) < len(said), f"šest zasazených textů velikosti každého rozsahu ({SEEDS} na hypotézu, chyby písaře {result.czech(ERRORS)}); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ {result.czech(POWER)} textů a cizí v ≤ {result.czech(FALSE)}; nerozlišitelné: {len(hidden)} z 5.", bounds=check_bounds(tables["all five"])),
-        verdict="zčásti" if fires else "slabé",
+        verdict=result.PARTLY if fires else result.WEAK,
         facts=("I160",),
         reads="jednotky abecedy kola pojmenované prvním čtením (třída čtení), text odstavců a kruhu pěti stránek",
         banner=banner,

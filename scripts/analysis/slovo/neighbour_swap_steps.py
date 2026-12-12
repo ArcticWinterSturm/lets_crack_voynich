@@ -96,15 +96,15 @@ Prediction (written before the manuscript was measured):
   NEG plant: no shift stands out, z step under 2.
   manuscript: similar neighbours above both nulls (b), as the controller's rough count; the shifts concentrated
   (t <-> k = 4 / 13 among the commonest) in the neighbours and in null (a) alike, because qot- / qok- and ot- /
-  ok- are the same families of words all over a page: z step under 2 against null (a), "ne".
+  ok- are the same families of words all over a page: z step under 2 against null (a), "no".
 Prediction for kappa (written before kappa was measured on anything; the shift table of the manuscript was known):
   POS z kappa 4 or more, NEG under 2; manuscript under 2 (its excesses over null (a) are scattered over shifts 1,
-  11 and 0 made of different letters, t -> k under null (a)): "ne"."""
+  11 and 0 made of different letters, t -> k under null (a)): "no"."""
 TOOL_CHANGES = """\
 Changes after a look at the manuscript (31 Oct 2026):
-  1. The verdict rule. The first code said "platí" from z step 2; the manuscript came out at 2.1 to 2.6 (shift 11,
-     not 4). The rule takes the battery's margin for the manuscript's deciding number as for a control's: "platí"
-     from 2 + 2 sigma = 4, "slabé" from 2 to 4, "ne" under 2.
+  1. The verdict rule. The first code said "holds" from z step 2; the manuscript came out at 2.1 to 2.6 (shift 11,
+     not 4). The rule takes the battery's margin for the manuscript's deciding number as for a control's: "holds"
+     from 2 + 2 sigma = 4, "weak" from 2 to 4, "no" under 2.
   2. The deciding number. z step passed NEG in the registered draw (1.0 to 1.4) but failed it in all five salts of
      the battery's repeat (2.15 to 8.37: random swaps weighted by the units' counts pile on a few pairs of letters,
      o -> y, l -> e, and any change of which letters are swapped shows as the excess of some shift). The control
@@ -123,7 +123,7 @@ def run(setting: sources.Sources) -> result.Result:
     found = analyse(setting)
     book, pos, neg = found["book"], found["pos"], found["neg"]
     passed = pos["top"] == STEP and pos["z kappa"] >= 2 and neg["z kappa"] < 2
-    verdict = "platí" if book["z kappa"] >= 2 + result.MARGIN else "slabé" if book["z kappa"] >= 2 else "ne"
+    verdict = result.HOLDS if book["z kappa"] >= 2 + result.MARGIN else result.WEAK if book["z kappa"] >= 2 else result.NO
     numbers = (
         result.Number("similar neighbours", book["pairs"], "", "podobných sousedních dvojic uvnitř řádku"),
         result.Number("null b similar", found["null b"]["pairs"], "", "totéž v nule (b), šev a stránka drženy, průměr"),
@@ -167,7 +167,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=numbers,
         null=f"(a) podobné nesousední dvojice téže stránky s drženým švem, {NULL_A_DRAWS} losů po stránce; (b) seam_shuffle, {NULL_B_DRAWS} losů",
         check=result.Check(passed, what, bounds=bounds),
-        verdict=verdict if passed else "kontrola neprošla",
+        verdict=verdict if passed else result.CHECK_FAILED,
         facts=(),
         reads="všechna čtení slova (dvojice čtení s nejmenší vzdáleností), text odstavců, jednotky kanonu; místa řady z box.sources.wheel",
         banner=found["banner"],

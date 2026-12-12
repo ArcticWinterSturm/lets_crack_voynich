@@ -166,7 +166,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="negativní kontrola N0 (pevná záměna písmen musí ležet nad rukama v H uvnitř); ruce se srovnávají s kandidáty",
         check=result.Check(found["passed"], "NEG, POS, MOVE a slova z bigramu jednotek rukou (poměr u rukou): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict=("platí" if hits == len(TARGETS) else "ne") if found["passed"] else "kontrola neprošla",
+        verdict=(result.HOLDS if hits == len(TARGETS) else result.NO) if found["passed"] else result.CHECK_FAILED,
         facts=("I203", "I204"),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s",
         banner=found["banner"],

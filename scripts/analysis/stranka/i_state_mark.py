@@ -128,7 +128,7 @@ def run(setting: sources.Sources) -> result.Result:
     by_page = esm.count(verdicts["A"], "holds") >= 2 and esm.count(verdicts["D"], "holds") == 0 and not verdicts["D"].failed
     failed = [key for key, verdict in verdicts.items() if verdict.failed]
     said = {key: " / ".join(result.czech(n.value) for n in numbers if n.name.startswith(f"{key} ")) for key in runs}
-    verdict = "kontrola neprošla" if failed else "platí" if by_page else "ne" if esm.count(verdicts["A"], "no") >= 2 else "nerozhodnuto"
+    verdict = result.CHECK_FAILED if failed else result.HOLDS if by_page else result.NO if esm.count(verdicts["A"], "no") >= 2 else result.UNDECIDED
     return result.Result(
         name="i_state_mark",
         title="Počet `i` v rodině `a` jako vlastnost stránky",

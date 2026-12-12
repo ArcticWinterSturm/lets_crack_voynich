@@ -183,7 +183,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="latina přeházená přes celý text (null text) a ruce přeházené přes ruku, stejný kód",
         check=result.Check(found["passed"], "C1 latina ukáže vazbu, C2 slovník, jména a přeházený text žádnou, C3 přeházení po stránce drží barvu: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
-        verdict="popis" if found["passed"] else "kontrola neprošla",
+        verdict=result.DESCRIPTION if found["passed"] else result.CHECK_FAILED,
         facts=("I200",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky",
         banner=found["banner"],

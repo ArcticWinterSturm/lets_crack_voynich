@@ -17,7 +17,7 @@ title = "Do the beaks of ring 1 divide the wheel into output stretches for the b
 question = "Does each section of the book take pieces of words mainly from one stretch of the wheel between two beaks (`v`) of ring 1?"
 sentence = "On stretch U3 (from 195.5°, with `qokar`), z of the sections against the arc shifts: herbal A −1.90, herbal B 1.43, astro 0.283, baths 1.38, pharma −0.890, recipes 1.65; the highest is recipes on U3 with z 1.65 (pieces = runs of ≥ 2 units of an item)."
 null = "the same arc shifted in steps of 5.00° all the way around (z and rank); alongside, words dealt among the sections (200 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I231"]
 reads = "wheel-alphabet units with all readings (initial q left out), words ≥ 3 units, book sections by hands and pictures; wheel f57v by his reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -28,8 +28,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:25:54 UTC"
 seconds = 30.842381477355957
 log = "beak_window_words_run.txt"
-analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "herbal B with 15 % of words made of U3 pieces should be first on U3 among the shifts with z ≥ 3 and below z 2 on U1, U2 (z 1.95, rank 2.00), failed.", numbers = [{ name = "plant z", value = 1.954508173083482, unit = "", label = "z of the planted text on U3" }, { name = "plant rank", value = 2.0, unit = "", label = "rank of the planted text among the shifts" }], standing = "s rezervou", margin = -8.0, bounds = [{ name = "plant above the shifts at its stretch", value = 1.954508173083482, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the shifts at its stretch: z >= 3 (every)", summary = "every", n = 1, group = "" }, { name = "plant's stretch first", value = 2.0, op = "<=", threshold = 1.0, sigma = 0.125, label = "plant's stretch first: rank <= 1 (every)", summary = "every", n = 1, group = "" }, { name = "plant inside the shifts elsewhere", value = -0.6701883454395334, op = "<", threshold = 2.0, sigma = 1.0, label = "plant inside the shifts elsewhere: z < 2 (every)", summary = "every", n = 2, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "check failed"
+check = { passed = false, what = "herbal B with 15 % of words made of U3 pieces should be first on U3 among the shifts with z ≥ 3 and below z 2 on U1, U2 (z 1.95, rank 2.00), failed.", numbers = [{ name = "plant z", value = 1.954508173083482, unit = "", label = "z of the planted text on U3" }, { name = "plant rank", value = 2.0, unit = "", label = "rank of the planted text among the shifts" }], standing = "with margin", margin = -8.0, bounds = [{ name = "plant above the shifts at its stretch", value = 1.954508173083482, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the shifts at its stretch: z >= 3 (every)", summary = "every", n = 1, group = "" }, { name = "plant's stretch first", value = 2.0, op = "<=", threshold = 1.0, sigma = 0.125, label = "plant's stretch first: rank <= 1 (every)", summary = "every", n = 1, group = "" }, { name = "plant inside the shifts elsewhere", value = -0.6701883454395334, op = "<", threshold = 2.0, sigma = 1.0, label = "plant inside the shifts elsewhere: z < 2 (every)", summary = "every", n = 2, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "value herbal A U1", value = 0.019404561737089213, unit = "", label = "share of composed words minus other sections, herbal A, U1" },
   { name = "z herbal A U1", value = 1.0447519971926829, unit = "", label = "z against shifts, herbal A, U1" },
@@ -93,7 +93,7 @@ title = "Wheel ruler on line f76r.3"
 question = "Where must the ruler of wheel f57v stand to cut out the words `qokeey qokey qokeed okedy` (f76r.3), and how far does it move between adjacent words?"
 sentence = "Ruler placement (disc layout 12|34, at most 2 pieces of different items) for the words `qokeey`, `qokey`, `qokeed`, `okedy`: 6 / 4 / 6 / 36; smallest steps between neighbours: `qokeey` → `qokey` 4.65°; `qokey` → `qokeed` 4.65°; `qokeed` → `okedy` 23.2° (row click 5.29°)."
 null = "none; the test against a shuffled wheel is described in the printout, it is not counted"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "all readings of the words of line f76r.3 in the wheel alphabet, arcs of the wheel units box.sources.wheel"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -104,7 +104,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:26:25 UTC"
 seconds = 1.744849681854248
 log = "f76r_ruler_line_run.txt"
-analysis_verdict = "popis"
+analysis_verdict = "description"
 check = { what = "none, description of one line.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "placements qokeey", value = 6, unit = "", label = "ruler placement for `qokeey` (at most 2 pieces)" },
@@ -122,7 +122,7 @@ title = "Wheel atlas: how many pieces make up common words"
 question = "How many pieces of wheel f57v items (smallest decomposition) make up the 200 most frequent words of the book?"
 sentence = "Of the 200 most frequent words of the book (20922 occurrences), by occurrences 0.459 are made of one piece, 0.448 of two pieces, 0.038 of three pieces; 4 or more pieces or with a missing sign 0.055 (12 words have a sign the wheel does not have)."
 null = "none: an atlas to be read, not a measure (every sign stands on the wheel five times or more, almost anything can be composed)"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "200 most frequent written words of the book (all kinds of loci), the reading is composed by box.wheel.atlas in the fixed canon readings (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -133,7 +133,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:26:27 UTC"
 seconds = 2.099107265472412
 log = "wheel_atlas_run.txt"
-analysis_verdict = "popis"
+analysis_verdict = "description"
 check = { what = "none, description; decompositions checked by hand in tests/test_wheel_atlas.py.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "words", value = 200, unit = "", label = "slov" },
@@ -154,7 +154,7 @@ title = "One turn of the wheel per page"
 question = "Are the words of one page made of wheel pieces that lie the same number of row places apart more than words dealt to pages at random?"
 sentence = "Without single letters a page shares one row step with the best share 0.630, against tokens dealt within the hand z 10.6 and against steps permuted among words z 1.84; the verdict wants both above 3, so one step per page was not confirmed."
 null = "A tokens dealt to pages again within the hand, B sets of steps permuted among words (20 draws)"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I198"]
 reads = "200 most frequent written words of the book, their reading is composed by box.wheel.atlas (`sh` in nine readings, the alphabet profile does not apply); tokens in the paragraph text"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -165,8 +165,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:26:29 UTC"
 seconds = 19.38713550567627
 log = "wheel_atlas_page_turn_run.txt"
-analysis_verdict = "ne"
-check = { passed = true, what = "plant (half of the tokens of a page redrawn to words of one step) should be above both nulls with z > 3 in both passes, passed.", numbers = [], standing = "hraniční", margin = 0.22099196063314297, bounds = [{ name = "plant z A letters", value = 71.7448292180868, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null A (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z B letters", value = 3.220991960633143, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null B (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z A pieces", value = 95.27740676186522, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule A (jen kusy)", summary = "median", n = 1, group = "" }, { name = "plant z B pieces", value = 8.99545830763236, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule B (jen kusy)", summary = "median", n = 1, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.180036046024429, 1.6663858115281212, 0.495133928084885, 1.4448019446543583, 1.6428463030600993] }
+analysis_verdict = "no"
+check = { passed = true, what = "plant (half of the tokens of a page redrawn to words of one step) should be above both nulls with z > 3 in both passes, passed.", numbers = [], standing = "borderline", margin = 0.22099196063314297, bounds = [{ name = "plant z A letters", value = 71.7448292180868, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null A (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z B letters", value = 3.220991960633143, op = ">", threshold = 3.0, sigma = 1.0, label = "z of the plant against null B (with letters)", summary = "median", n = 1, group = "" }, { name = "plant z A pieces", value = 95.27740676186522, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule A (jen kusy)", summary = "median", n = 1, group = "" }, { name = "plant z B pieces", value = 8.99545830763236, op = ">", threshold = 3.0, sigma = 1.0, label = "z plantu proti nule B (jen kusy)", summary = "median", n = 1, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.180036046024429, 1.6663858115281212, 0.495133928084885, 1.4448019446543583, 1.6428463030600993] }
 numbers = [
   { name = "words letters", value = 118, unit = "", label = "words admit the step (with letters)" },
   { name = "best share letters", value = 0.8108040515193198, unit = "", label = "best share of the page (with letters)" },
@@ -188,7 +188,7 @@ title = "Shared rule for composing words from wheel pieces"
 question = "Is there one way of taking pieces from wheel f57v (adjacent items, ray, shift along the row, frame from a pair of marks) that repeats across the words of the book more than on a wheel with items dealt at random?"
 sentence = "200 most frequent words of the book, 176 rule tests (null a: items dealt within the ring, b: plus the row in random order, 20 draws): words as read, with single letters highest z 2.41 / 2.38, in both above 3: 0; words as read, only pieces ≥ 2 units highest z 1.81 / 2.03, in both above 3: 0; without made signs (`e`, initial `q`), with letters highest z 1.40 / 1.39, in both above 3: 0; without made signs, only pieces ≥ 2 units highest z 2.85 / 2.41, in both above 3: 0."
 null = "wheel items dealt again within the ring, and in addition the row in random order (20 draws each)"
-verdict = "ne"
+verdict = "no"
 facts = ["I197"]
 reads = "200 most frequent written words of the book (all kinds of loci), the reading is composed by box.wheel.atlas in the fixed canon readings (the alphabet profile does not apply)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -199,8 +199,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:26:48 UTC"
 seconds = 65.25696039199829
 log = "wheel_atlas_rules_run.txt"
-analysis_verdict = "ne"
-check = { passed = true, what = "the own words of ring 3 come out as whole items and the frame finds `okeeod` after `o d` and `lkeeol` after `l o` (otherwise the script would crash), passed.", numbers = [], standing = "s rezervou", margin = inf, bounds = [{ name = "own words whole", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "ring 3's own words as whole items (no draw)", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "no"
+check = { passed = true, what = "the own words of ring 3 come out as whole items and the frame finds `okeeod` after `o d` and `lkeeol` after `l o` (otherwise the script would crash), passed.", numbers = [], standing = "with margin", margin = inf, bounds = [{ name = "own words whole", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "ring 3's own words as whole items (no draw)", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "best z a read letters", value = 2.4095026288277377, unit = "", label = "highest z of the rule against items dealt within the ring, words as read, with single letters" },
   { name = "best z b read letters", value = 2.376299675598287, unit = "", label = "highest z of the rule against items and row dealt, words as read, with single letters" },
@@ -226,7 +226,7 @@ title = "Ceiling: how much of the manuscript the wheel can write at all"
 question = "How much of the manuscript can wheel f57v write if it may take any contiguous part of any item anew for every piece of a word?"
 sentence = "Even with complete freedom the wheel writes from five long pages a share of units 0.989 and from hand 2 0.981, a share of whole words 0.952 and 0.921; pieces per whole word 1.92 in the hand 2 against 1.78 for a wheel made of book words (z 4.19): it is a ceiling, not proof that the wheel writes the text."
 null = "wheel items dealt again by units and items replaced by random book words of the same length (20 draws)"
-verdict = "popis"
+verdict = "description"
 facts = ["I188"]
 reads = "wheel-alphabet units with all readings as alternatives (main form of the word), five pages and hands 1, 2, 3 (noise layer); the wheel by its reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -237,8 +237,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:27:54 UTC"
 seconds = 26.59257483482361
 log = "wheel_coverage_bound_run.txt"
-analysis_verdict = "popis"
-check = { passed = true, what = "the wheel's own text under whole items 1.00 (should be 1), hand 2 with units shuffled within a word 2.81 pieces per word against 1.92 (should be more), passed.", numbers = [], standing = "s rezervou", margin = 3.6634017904160086, bounds = [{ name = "own text", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "the wheel's own text under whole items (no draw)", summary = "median", n = 1, group = "" }, { name = "shuffled over written", value = 1.457925223802001, op = ">", threshold = 1.0, sigma = 0.125, label = "pieces per word, hand 2 shuffled / written", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "description"
+check = { passed = true, what = "the wheel's own text under whole items 1.00 (should be 1), hand 2 with units shuffled within a word 2.81 pieces per word against 1.92 (should be more), passed.", numbers = [], standing = "with margin", margin = 3.6634017904160086, bounds = [{ name = "own text", value = 1.0, op = ">=", threshold = 1.0, sigma = 0.0, label = "the wheel's own text under whole items (no draw)", summary = "median", n = 1, group = "" }, { name = "shuffled over written", value = 1.457925223802001, op = ">", threshold = 1.0, sigma = 0.125, label = "pieces per word, hand 2 shuffled / written", summary = "median", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "units any five pages", value = 0.9886897511745258, unit = "", label = "share of units, five pages" },
   { name = "words any five pages", value = 0.9519230769230769, unit = "", label = "whole words, five pages" },
@@ -271,7 +271,7 @@ title = "Word beginning from ring 1?"
 question = "Is the beginning of every word (the first two units) taken from an item of ring 1?"
 sentence = "Share of words whose beginning is the beginning of an item of ring 1, minus the same for rings 3 and 4: −0.051 / −0.047 / −0.103 (hands 1 / 2 / 3, `q` as a mark; z −1.66 / −1.22 / −1.67 against rings dealt at random); with beginnings taken from inside items −0.051 / −0.047 / −0.103."
 null = "items dealt among rings 1, 3, 4 with the same counts (200 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = []
 reads = "wheel-alphabet units with all readings (first 64 readings of the beginning), paragraph text by hands; wheel f57v by its reading"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -282,8 +282,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:28:20 UTC"
 seconds = 395.5861713886261
 log = "word_start_ring_run.txt"
-analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "hand 2 with 30 % of words with the beginning of an item of ring 1 should come out with z ≥ 3 (z 1.16), failed.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z of the planted text" }], standing = "na hranici, neprošla", margin = -1.844731823476146, bounds = [{ name = "plant above the dealt rings", value = 1.155268176523854, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt rings: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [false, false, false, false, false], repeat_margins = [-1.6460522479083746, -1.8032049527213272, -1.6437808493189079, -1.7685328206019395, -1.5121968220741748] }
+analysis_verdict = "check failed"
+check = { passed = false, what = "hand 2 with 30 % of words with the beginning of an item of ring 1 should come out with z ≥ 3 (z 1.16), failed.", numbers = [{ name = "plant z", value = 1.155268176523854, unit = "", label = "z of the planted text" }], standing = "on the line (failed)", margin = -1.844731823476146, bounds = [{ name = "plant above the dealt rings", value = 1.155268176523854, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt rings: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [false, false, false, false, false], repeat_margins = [-1.6460522479083746, -1.8032049527213272, -1.6437808493189079, -1.7685328206019395, -1.5121968220741748] }
 numbers = [
   { name = "value sign 1", value = -0.050943205891253895, unit = "", label = "ring 1 minus 3+4, `q` as a mark, hand 1" },
   { name = "z sign 1", value = -1.6555957864036535, unit = "", label = "z, `q` as a mark, hand 1" },
@@ -305,7 +305,7 @@ title = "Bench as an event on the wheel"
 question = "Does the wheel turn around a word with a bench (by a sign, by a quadrant, across the centre) or move to another ring, against the same core without a bench on the same page?"
 sentence = "Hands combined, bench minus bare sign against the null: jump by a quadrant z 0.199, across the centre z −0.283, turn by a sign z 0.234, any turn at all (same) z 1.36, another ring z −0.173, similarity of neighbours z 2.80."
 null = "bench flag dealt within layers (page, core), 200 draws"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I217"]
 reads = "written EVA for the bench and the core, angles from the wheel atlas in the fixed reading of the written word (the alphabet profile does not apply), wheel-alphabet units for the similarity of neighbours; 10,000 tokens per hand (noise layer)"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -316,8 +316,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:34:56 UTC"
 seconds = 687.3133327960968
 log = "bench_event_run.txt"
-analysis_verdict = "slabé"
-check = { passed = true, what = "every value has its own planted machine; the check failed for alike, step, ring out of 6 (they are below the resolution and do not enter the verdict)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "check alike passed" }, { name = "same control", value = 1.0, unit = "", label = "check same passed" }, { name = "step control", value = 0.0, unit = "", label = "check step passed" }, { name = "quarter control", value = 1.0, unit = "", label = "check quarter passed" }, { name = "half control", value = 1.0, unit = "", label = "check half passed" }, { name = "ring control", value = 0.0, unit = "", label = "check ring passed" }], standing = "hraniční", margin = 0.2520794146659022, bounds = [{ name = "alike: K1 plant", value = -2.5557574725583256, op = "<=", threshold = -3.0, sigma = 1.0, label = "alike: K1 plant: alike z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "alike" }, { name = "alike: K2 no turn", value = 1.0155586881010992, op = "<", threshold = 3.0, sigma = 1.0, label = "alike: K2 no turn: |alike z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "alike" }, { name = "same: K1 plant", value = -5.55814908102575, op = "<=", threshold = -3.0, sigma = 1.0, label = "same: K1 plant: same z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "same" }, { name = "same: K2 no turn", value = 2.7479205853340978, op = "<", threshold = 3.0, sigma = 1.0, label = "same: K2 no turn: |same z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "same" }, { name = "step: K1 plant", value = -0.04690994795094807, op = ">=", threshold = 3.0, sigma = 1.0, label = "step: K1 plant: step z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "step" }, { name = "step: K2 no turn", value = 1.4286307606643864, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K2 no turn: |step z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "step" }, { name = "step: K3 apart", value = 2.9733577045731328, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K3 apart: step z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "step" }, { name = "quarter: K1 plant", value = 5.026008655313659, op = ">=", threshold = 3.0, sigma = 1.0, label = "quarter: K1 plant: quarter z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "quarter" }, { name = "quarter: K2 no turn", value = 1.442457113582941, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K2 no turn: |quarter z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "quarter" }, { name = "quarter: K3 apart", value = 2.1791559751156133, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K3 apart: quarter z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "quarter" }, { name = "half: K1 plant", value = 6.014355519635252, op = ">=", threshold = 3.0, sigma = 1.0, label = "half: K1 plant: half z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "half" }, { name = "half: K2 no turn", value = 1.6403535515932262, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K2 no turn: |half z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "half" }, { name = "half: K3 apart", value = 2.2003432389145856, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K3 apart: half z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "half" }, { name = "ring: K1 plant", value = 0.9950819773368015, op = ">=", threshold = 3.0, sigma = 1.0, label = "ring: K1 plant: ring z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "ring" }, { name = "ring: K2 no turn", value = 1.7288558574181159, op = "<", threshold = 3.0, sigma = 1.0, label = "ring: K2 no turn: |ring z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "ring" }], repeats = [true, true, true, true, true], repeat_margins = [-0.7663052697696067, -0.3816185154429337, 0.052020446504942974, -0.4534334668083262, 0.08433707447712147] }
+analysis_verdict = "weak"
+check = { passed = true, what = "every value has its own planted machine; the check failed for alike, step, ring out of 6 (they are below the resolution and do not enter the verdict)", numbers = [{ name = "alike control", value = 0.0, unit = "", label = "check alike passed" }, { name = "same control", value = 1.0, unit = "", label = "check same passed" }, { name = "step control", value = 0.0, unit = "", label = "check step passed" }, { name = "quarter control", value = 1.0, unit = "", label = "check quarter passed" }, { name = "half control", value = 1.0, unit = "", label = "check half passed" }, { name = "ring control", value = 0.0, unit = "", label = "check ring passed" }], standing = "borderline", margin = 0.2520794146659022, bounds = [{ name = "alike: K1 plant", value = -2.5557574725583256, op = "<=", threshold = -3.0, sigma = 1.0, label = "alike: K1 plant: alike z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "alike" }, { name = "alike: K2 no turn", value = 1.0155586881010992, op = "<", threshold = 3.0, sigma = 1.0, label = "alike: K2 no turn: |alike z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "alike" }, { name = "same: K1 plant", value = -5.55814908102575, op = "<=", threshold = -3.0, sigma = 1.0, label = "same: K1 plant: same z <= -3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "same" }, { name = "same: K2 no turn", value = 2.7479205853340978, op = "<", threshold = 3.0, sigma = 1.0, label = "same: K2 no turn: |same z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "same" }, { name = "step: K1 plant", value = -0.04690994795094807, op = ">=", threshold = 3.0, sigma = 1.0, label = "step: K1 plant: step z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "step" }, { name = "step: K2 no turn", value = 1.4286307606643864, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K2 no turn: |step z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "step" }, { name = "step: K3 apart", value = 2.9733577045731328, op = "<", threshold = 3.0, sigma = 1.0, label = "step: K3 apart: step z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "step" }, { name = "quarter: K1 plant", value = 5.026008655313659, op = ">=", threshold = 3.0, sigma = 1.0, label = "quarter: K1 plant: quarter z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "quarter" }, { name = "quarter: K2 no turn", value = 1.442457113582941, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K2 no turn: |quarter z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "quarter" }, { name = "quarter: K3 apart", value = 2.1791559751156133, op = "<", threshold = 3.0, sigma = 1.0, label = "quarter: K3 apart: quarter z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "quarter" }, { name = "half: K1 plant", value = 6.014355519635252, op = ">=", threshold = 3.0, sigma = 1.0, label = "half: K1 plant: half z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "half" }, { name = "half: K2 no turn", value = 1.6403535515932262, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K2 no turn: |half z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "half" }, { name = "half: K3 apart", value = 2.2003432389145856, op = "<", threshold = 3.0, sigma = 1.0, label = "half: K3 apart: half z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "half" }, { name = "ring: K1 plant", value = 0.9950819773368015, op = ">=", threshold = 3.0, sigma = 1.0, label = "ring: K1 plant: ring z >= 3 (at least 0.8)", summary = "at least 0.8", n = 5, group = "ring" }, { name = "ring: K2 no turn", value = 1.7288558574181159, op = "<", threshold = 3.0, sigma = 1.0, label = "ring: K2 no turn: |ring z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 5, group = "ring" }], repeats = [true, true, true, true, true], repeat_margins = [-0.7663052697696067, -0.3816185154429337, 0.052020446504942974, -0.4534334668083262, 0.08433707447712147] }
 numbers = [
   { name = "alike z", value = 2.7954900070823023, unit = "", label = "z, alike, hands combined" },
   { name = "alike plant z", value = -3.0444075541349993, unit = "", label = "z of the planted text (turn any), alike" },
@@ -342,7 +342,7 @@ title = "Bench and its neighbours"
 question = "Does the gallows in a bench stand where the word passes from a piece to bare row signs, and is `sh` the same device?"
 sentence = "Share of occurrences after which only row signs follow in the word is higher by 0.098 / 0.345 / 0.375 after a gallows in a bench than after a bare one (hands 1 / 2 / 3, z 7.00 / 14.8 / 12.3); the same for `sh` against bare s r d z 27.2 / 29.8 / 24.3; step +4 along the row z 3.55 / 0.949 / 3.12."
 null = "bench flag dealt among occurrences of the same sign within the hand (200 draws)"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I215"]
 reads = "written EVA of the word (bench read as e + sign + e only for the row test; the alphabet profile does not apply), first 10,000 words of the hand"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -353,8 +353,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:46:23 UTC"
 seconds = 696.2059273719788
 log = "bench_neighbours_run.txt"
-analysis_verdict = "platí"
-check = { passed = true, what = "planted bench of strength 0.2 should come out with z ≥ 3 (median z 15.6), randomly returned benches in each hand below |z| < 2 (median z 0.651, worst |z| 1.24; null 200 draws), passed.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z of planted bench 0.2" }, { name = "random z", value = 0.6507141094240014, unit = "", label = "z of random benches" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "worst |z| of random benches" }], standing = "hraniční", margin = 0.7598286707895792, bounds = [{ name = "K1 plant", value = 14.404734168197441, op = ">=", threshold = 3.0, sigma = 1.0, label = "K1 plant: z >= 3 (every)", summary = "every", n = 3, group = "" }, { name = "K2 random", value = 1.2401713292104208, op = "<", threshold = 2.0, sigma = 1.0, label = "K2 random: |z| < 2 (every)", summary = "every", n = 3, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.32650465109292, 0.812945202018692, 0.8268193286748822, 1.5247497255998037, 0.5627031605784218] }
+analysis_verdict = "holds"
+check = { passed = true, what = "planted bench of strength 0.2 should come out with z ≥ 3 (median z 15.6), randomly returned benches in each hand below |z| < 2 (median z 0.651, worst |z| 1.24; null 200 draws), passed.", numbers = [{ name = "plant z", value = 15.591590428405343, unit = "", label = "z of planted bench 0.2" }, { name = "random z", value = 0.6507141094240014, unit = "", label = "z of random benches" }, { name = "random worst z", value = 1.2401713292104208, unit = "", label = "worst |z| of random benches" }], standing = "borderline", margin = 0.7598286707895792, bounds = [{ name = "K1 plant", value = 14.404734168197441, op = ">=", threshold = 3.0, sigma = 1.0, label = "K1 plant: z >= 3 (every)", summary = "every", n = 3, group = "" }, { name = "K2 random", value = 1.2401713292104208, op = "<", threshold = 2.0, sigma = 1.0, label = "K2 random: |z| < 2 (every)", summary = "every", n = 3, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.32650465109292, 0.812945202018692, 0.8268193286748822, 1.5247497255998037, 0.5627031605784218] }
 numbers = [
   { name = "value 1", value = 0.09848286297517594, unit = "", label = "row signs only after a bench minus after bare, hand 1" },
   { name = "z 1", value = 7.001489759660445, unit = "", label = "z (row signs only after a bench minus after bare), hand 1" },
@@ -388,7 +388,7 @@ title = "Form of the gallows by page"
 question = "Does the form of the gallows (bare, bench, `ee` joined or spelled out, `sh`) change with the page (wheel configuration) beyond the count of `e` and the core of the word?"
 sentence = "I(form; page | core, count of `e`) z 7.23 / 9.31 / 6.71 (hands 1 / 2 / 3); `ch` at the sign z 5.85 / 6.92 / 5.88; bench yes / no z 3.90 / 2.60 / 2.15; `sh` z 0.377 / 0.666 / 1.36; k–t / p–f z 0.555 / 1.57 / 1.11; share of p–f against the shift of `e` z −1.81 / 0.772 / 0.427."
 null = "pages shuffled among tokens of the same core (100 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I216"]
 reads = "written EVA of the main form of the word, first gallows of the word (the alphabet profile does not apply), paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -399,8 +399,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:57:59 UTC"
 seconds = 60.12851619720459
 log = "bench_shape_page_run.txt"
-analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "planted preferred form of the page 0.2 and 0.4 should come out with z ≥ 3 (T1b median z 1.51 and 7.86), dealt values and the link to the word should not; failed in b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.5144723552439205, unit = "", label = "z of planted page 0.200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z of planted page 0.400 (T1b)" }], standing = "s rezervou", margin = -6.567104336515556, bounds = [{ name = "b: K1", value = 1.5144723552439205, op = ">=", threshold = 3.0, sigma = 0.6389619320168485, label = "b: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K1 0.4", value = 7.864078333274011, op = ">=", threshold = 3.0, sigma = 1.1352891587084144, label = "b: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K2", value = 2.2076582467173265, op = "<", threshold = 3.0, sigma = 1.0, label = "b: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c: K1", value = 0.6240175316411516, op = ">=", threshold = 3.0, sigma = 0.3618006272791338, label = "c: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K1 0.4", value = 2.9058826167988805, op = ">=", threshold = 3.0, sigma = 0.4474079028877898, label = "c: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K2", value = 1.0482981458911977, op = "<", threshold = 3.0, sigma = 1.0, label = "c: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c2: K1", value = 2.1393865191605865, op = ">=", threshold = 3.0, sigma = 0.3618006272791338, label = "c2: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K1 0.4", value = 3.5801013405214297, op = ">=", threshold = 3.0, sigma = 0.5695408797387354, label = "c2: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K2", value = 1.6233438143000591, op = "<", threshold = 3.0, sigma = 1.0, label = "c2: K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 12, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "check failed"
+check = { passed = false, what = "planted preferred form of the page 0.2 and 0.4 should come out with z ≥ 3 (T1b median z 1.51 and 7.86), dealt values and the link to the word should not; failed in b, c, c2.", numbers = [{ name = "T1b page 0.2 z", value = 1.5144723552439205, unit = "", label = "z of planted page 0.200 (T1b)" }, { name = "T1b page 0.4 z", value = 7.864078333274011, unit = "", label = "z of planted page 0.400 (T1b)" }], standing = "with margin", margin = -6.567104336515556, bounds = [{ name = "b: K1", value = 1.5144723552439205, op = ">=", threshold = 3.0, sigma = 0.6389619320168485, label = "b: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K1 0.4", value = 7.864078333274011, op = ">=", threshold = 3.0, sigma = 1.1352891587084144, label = "b: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "b: K2", value = 2.2076582467173265, op = "<", threshold = 3.0, sigma = 1.0, label = "b: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c: K1", value = 0.6240175316411516, op = ">=", threshold = 3.0, sigma = 0.3618006272791338, label = "c: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K1 0.4", value = 2.9058826167988805, op = ">=", threshold = 3.0, sigma = 0.4474079028877898, label = "c: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c: K2", value = 1.0482981458911977, op = "<", threshold = 3.0, sigma = 1.0, label = "c: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "c2: K1", value = 2.1393865191605865, op = ">=", threshold = 3.0, sigma = 0.3618006272791338, label = "c2: K1: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K1 0.4", value = 3.5801013405214297, op = ">=", threshold = 3.0, sigma = 0.5695408797387354, label = "c2: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "c2: K2", value = 1.6233438143000591, op = "<", threshold = 3.0, sigma = 1.0, label = "c2: K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 12, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "T1b z 1", value = 7.234367683294393, unit = "", label = "z, form beyond the count of `e`, hand 1" },
   { name = "T1b z 2", value = 9.314516858812361, unit = "", label = "z, form beyond the count of `e`, hand 2" },
@@ -428,7 +428,7 @@ title = "Rosette map read under the settings where `ddss{sh}x` is a Roman numera
 question = "What does wheel f57v write from the other labels of the rosette map under the settings (strict machine) under which `ddss{sh}x` is a Roman numeral?"
 sentence = "`ddss{sh}x` is a Roman numeral under 2 settings (`ccsssu`, `ccccsu`); the wheel cuts 145 of 163 labels and under them a label gets on average 3.44 plaintexts, under two random settings 3.45 (readings in the printout, to be read by eye)."
 null = "none; alongside two random settings, so that the noise is visible"
-verdict = "popis"
+verdict = "description"
 facts = []
 reads = "labels (loci L) as written EVA cut by rosette_known_text (the alphabet profile does not apply), his reading of the left column and fRos.14, fRos.112, fRos.114 fixed from the script"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -439,7 +439,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:58:59 UTC"
 seconds = 0.5075435638427734
 log = "rosette_roman_read_run.txt"
-analysis_verdict = "popis"
+analysis_verdict = "description"
 check = { what = "none, description to be read by eye.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "labels", value = 163, unit = "", label = "map labels" },
@@ -455,7 +455,7 @@ title = "Where the initial `q` comes from"
 question = "Is `q` a free prefix, a setting mark, a trace of the item `qokar`, a transcription by place, or a seam across `q`?"
 sentence = "On five long pages (441 words in `o`, `q` in 0.336) `q` depends on the end of the previous word (0.111 bits, p 0.002) and on the unit after `o` (0.213 bits, p 0.002); the signature triggers from the item `qokar`, the seam across `q`; the free prefix is silent; the setting mark, transcription by place or pages remain indistinguishable."
 null = "flag of `q` permuted within the page (400 permutations), p one-sided, bound 0.01"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I160"]
 reads = "wheel-alphabet units named by the first reading (reading class), paragraph text and the circle of five pages"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -466,8 +466,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 00:59:00 UTC"
 seconds = 105.33856701850891
 log = "q_origin_run.txt"
-analysis_verdict = "zčásti"
-check = { passed = true, what = "six planted texts of the size of each range (30 per hypothesis, scribe errors 0.030); a hypothesis counts only when its signature finds its own plant in ≥ 0.500 of the texts and a foreign one in ≤ 0.200; indistinguishable: 2 of 5.", numbers = [], standing = "hraniční", margin = 1.6561573424216502, bounds = [{ name = "a own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature a on its own plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "a other plants", value = 0.06666666666666667, op = "<=", threshold = 0.2, sigma = 0.05321683239352, label = "signature a on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "b own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature b on its own plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "b other plants", value = 0.9, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "signature b on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "c own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature c on its own plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "c other plants", value = 0.1, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "signature c on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "d own plant", value = 0.9333333333333333, op = ">=", threshold = 0.5, sigma = 0.05321683239352, label = "signature d on its own plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "d other plants", value = 0.36666666666666664, op = "<=", threshold = 0.2, sigma = 0.08838834764831845, label = "signature d on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "e own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature e on its own plant (share of texts)", summary = "median", n = 1, group = "e" }, { name = "e other plants", value = 0.03333333333333333, op = "<=", threshold = 0.2, sigma = 0.04419417382415922, label = "signature e on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "e" }], repeats = [true, true, true, true, true], repeat_margins = [0.0, 0.46776427696374917, 0.0, -0.4216370213557838, 0.0] }
+analysis_verdict = "partly"
+check = { passed = true, what = "six planted texts of the size of each range (30 per hypothesis, scribe errors 0.030); a hypothesis counts only when its signature finds its own plant in ≥ 0.500 of the texts and a foreign one in ≤ 0.200; indistinguishable: 2 of 5.", numbers = [], standing = "borderline", margin = 1.6561573424216502, bounds = [{ name = "a own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature a on its own plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "a other plants", value = 0.06666666666666667, op = "<=", threshold = 0.2, sigma = 0.05321683239352, label = "signature a on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "a" }, { name = "b own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature b on its own plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "b other plants", value = 0.9, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "signature b on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "b" }, { name = "c own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature c on its own plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "c other plants", value = 0.1, op = "<=", threshold = 0.2, sigma = 0.06038073644245599, label = "signature c on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "c" }, { name = "d own plant", value = 0.9333333333333333, op = ">=", threshold = 0.5, sigma = 0.05321683239352, label = "signature d on its own plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "d other plants", value = 0.36666666666666664, op = "<=", threshold = 0.2, sigma = 0.08838834764831845, label = "signature d on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "d" }, { name = "e own plant", value = 1.0, op = ">=", threshold = 0.5, sigma = 0.031766563920785224, label = "signature e on its own plant (share of texts)", summary = "median", n = 1, group = "e" }, { name = "e other plants", value = 0.03333333333333333, op = "<=", threshold = 0.2, sigma = 0.04419417382415922, label = "signature e on the worst foreign plant (share of texts)", summary = "median", n = 1, group = "e" }], repeats = [true, true, true, true, true], repeat_margins = [0.0, 0.46776427696374917, 0.0, -0.4216370213557838, 0.0] }
 numbers = [
   { name = "population", value = 441, unit = "", label = "words in `o` (core)" },
   { name = "q rate", value = 0.3356009070294785, unit = "", label = "share of `q`" },
@@ -498,7 +498,7 @@ title = "Is `q` a mark of the transition to the next quadrant of the row?"
 question = "Is `q` written when the beak passes from one quadrant of the row to the next?"
 sentence = "(a) after `qo` the units go forward along the row against `o` by −0.018 / −0.088 / −0.107 (z −1.53 / −6.55 / −8.46); (b) R of the distances between `q`-words mod 17 in letters z 1.38 / 0.502 / 0.643, in units z 1.37 / 4.93 / 3.83; (c) `qo-` after `-y` 1.59 / 1.68 / 1.78× (z 11.7 / 28.1 / 25.6), after `-e` 0.720 / 0.496 / 0.465× (hands 1 / 2 / 3)."
 null = "(a) units after `qo` / `o` shuffled within a word, (b) and (c) words shuffled within a line (200 draws)"
-verdict = "nerozhodnuto"
+verdict = "undecided"
 facts = ["I232"]
 reads = "first readings of the wheel-alphabet units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -509,8 +509,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:00:45 UTC"
 seconds = 43.903772830963135
 log = "q_quarter_sign_run.txt"
-analysis_verdict = "nerozhodnuto"
-check = { passed = true, what = "hand 2 with `q` always after 17 letters should have R ≥ 0.5 and z ≥ 3 (R 0.644, z 29.0), passed. (a) and (c) have no planted text.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R of the planted text" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z of the planted text" }], standing = "s rezervou", margin = 2.2965257473308167, bounds = [{ name = "plant's q on a phase", value = 0.643532859208176, op = ">=", threshold = 0.5, sigma = 0.0625, label = "plant's q on a phase: value >= 0.5 (every)", summary = "every", n = 1, group = "" }, { name = "plant above the dealt lines", value = 29.002104536980397, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt lines: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "undecided"
+check = { passed = true, what = "hand 2 with `q` always after 17 letters should have R ≥ 0.5 and z ≥ 3 (R 0.644, z 29.0), passed. (a) and (c) have no planted text.", numbers = [{ name = "plant R", value = 0.643532859208176, unit = "", label = "R of the planted text" }, { name = "plant z", value = 29.002104536980397, unit = "", label = "z of the planted text" }], standing = "with margin", margin = 2.2965257473308167, bounds = [{ name = "plant's q on a phase", value = 0.643532859208176, op = ">=", threshold = 0.5, sigma = 0.0625, label = "plant's q on a phase: value >= 0.5 (every)", summary = "every", n = 1, group = "" }, { name = "plant above the dealt lines", value = 29.002104536980397, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant above the dealt lines: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "forward 1", value = -0.018155340910383733, unit = "", label = "(a) forward after `qo` minus after `o`, hand 1" },
   { name = "forward z 1", value = -1.5302152162542564, unit = "", label = "z, (a) forward after `qo` minus after `o`, hand 1" },
@@ -556,7 +556,7 @@ title = "The `-y` → `qo-` link by page"
 question = "Does the strength of the `-y` → `qo-` link vary from page to page more than sampling alone would make it?"
 sentence = "A word in `qo-` stands after a word in `-y` 1.58 / 1.68 / 1.78× more often than elsewhere (hands 1 / 2 / 3) and the variance of that link between pages is z −2.18 / −0.639 / −0.175 against sampling."
 null = "link the same on every page, k ~ Binomial(n_y, R × base), 200 draws"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = ["I234"]
 reads = "canonical (first) readings of the units, paragraph text by hands"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)"
@@ -567,8 +567,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:01:29 UTC"
 seconds = 7.054517984390259
 log = "qo_after_y_pages_run.txt"
-analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "planted text (hand 2, every second page without the link) should come out above the null with z ≥ 3, came out with z 0.662.", numbers = [{ name = "plant z", value = 0.6616666514831708, unit = "", label = "z of the planted text" }], standing = "s rezervou", margin = -2.338333348516829, bounds = [{ name = "plant's spread above sampling", value = 0.6616666514831708, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant's spread above sampling: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "check failed"
+check = { passed = false, what = "planted text (hand 2, every second page without the link) should come out above the null with z ≥ 3, came out with z 0.662.", numbers = [{ name = "plant z", value = 0.6616666514831708, unit = "", label = "z of the planted text" }], standing = "with margin", margin = -2.338333348516829, bounds = [{ name = "plant's spread above sampling", value = 0.6616666514831708, op = ">=", threshold = 3.0, sigma = 1.0, label = "plant's spread above sampling: z >= 3 (every)", summary = "every", n = 1, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "R 1", value = 1.5811411765710077, unit = "×", label = "ratio of hand 1" },
   { name = "spread z 1", value = -2.184099807980836, unit = "", label = "z of page variance, hand 1" },
@@ -587,7 +587,7 @@ title = "Seam table in the wheel alphabet"
 question = "What does the last unit of a word say about the first unit, the beginning and the ending of the next word, read in the wheel alphabet, and do the groups of marks of rings 1 and 3 fit that table?"
 sentence = "The last unit of a word tells 0.192 bits about the first unit of the next word above the null (0.213 against 0.021; hands 1 to 3, last split, 28,393 pairs); strongest seam `-s`>`aiin` 7.54× (z 16.2); groups of marks of rings 1 and 3 (I90) fit 12 of 14 (hand 1 12 of 13, with the `r`/`s` hook 13 of 15)."
 null = "words shuffled within a line (100 draws), the same code and filter; z of the cell on the lift"
-verdict = "popis"
+verdict = "description"
 facts = ["I145", "I90"]
 reads = "wheel-alphabet units, every reading of every variant of a word by weight; last split of words (bucket) on ZL pages, its split on its own pages"
 banner = ""
@@ -598,7 +598,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:01:36 UTC"
 seconds = 16.25222086906433
 log = "seam_table_canon_run.txt"
-analysis_verdict = "popis"
+analysis_verdict = "description"
 check = { what = "none planted, the table is a description of the text; against chance stands the z of the cells against shuffling words within a line.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "pairs 123", value = 28393.0, unit = "", label = "word pairs (hands 1 to 3)" },
@@ -638,7 +638,7 @@ title = "Seam without state"
 question = "Is the seam of the manuscript stronger than what Latin carries through a cipher without state?"
 sentence = "Seam of hands 1 / 2 / 3 is 0.110 / 0.225 / 0.243 bits, against the ceiling of ciphers without state 0.150 bits, z −10.9 / 16.1 / 29.0; a machine with position carried across the word gives 0.280 bits, strongest raw Latin 0.145."
 null = "words permuted within a line, the same code (20 null draws within a line)"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I214"]
 reads = "one reading of the word type (MDL, box.control.hands), 10,000 tokens per hand; alongside the r/s hook"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -649,8 +649,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:01:52 UTC"
 seconds = 165.63432502746582
 log = "seam_without_state_run.txt"
-analysis_verdict = "nerozhodnuto"
-check = { passed = true, what = "a machine with state must jump the ceiling, every machine without state and Latin must stay below it, the permuted text above it must not: passed.", numbers = [], standing = "hraniční", margin = 0.19830745448718576, bounds = [{ name = "K d", value = 29.342444846866506, op = ">=", threshold = 3.0, sigma = 1.0, label = "K d: ceiling z >= 3 (at least 0.9)", summary = "at least 0.9", n = 20, group = "" }, { name = "K ceiling", value = 0.1445506938613087, op = "<=", threshold = 0.15, sigma = 0.02747907864978126, label = "K ceiling: edge <= 0.15 (every)", summary = "every", n = 160, group = "" }, { name = "K null", value = 1.6588867034962043, op = "<", threshold = 3.0, sigma = 1.0, label = "K null: edge z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.2148919799256984, 0.1591317267526204, 0.2025796772751383, 0.23255193909585642, 0.1771174607468349] }
+analysis_verdict = "undecided"
+check = { passed = true, what = "a machine with state must jump the ceiling, every machine without state and Latin must stay below it, the permuted text above it must not: passed.", numbers = [], standing = "borderline", margin = 0.19830745448718576, bounds = [{ name = "K d", value = 29.342444846866506, op = ">=", threshold = 3.0, sigma = 1.0, label = "K d: ceiling z >= 3 (at least 0.9)", summary = "at least 0.9", n = 20, group = "" }, { name = "K ceiling", value = 0.1445506938613087, op = "<=", threshold = 0.15, sigma = 0.02747907864978126, label = "K ceiling: edge <= 0.15 (every)", summary = "every", n = 160, group = "" }, { name = "K null", value = 1.6588867034962043, op = "<", threshold = 3.0, sigma = 1.0, label = "K null: edge z >= 3 (at most 0.1)", summary = "at most 0.1", n = 20, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [0.2148919799256984, 0.1591317267526204, 0.2025796772751383, 0.23255193909585642, 0.1771174607468349] }
 numbers = [
   { name = "edge 1", value = 0.10994459514242828, unit = "bitu", label = "seam of hand 1" },
   { name = "ceiling z 1", value = -10.928717987920743, unit = "", label = "z nad stropem, ruka 1" },
@@ -668,7 +668,7 @@ title = "Law of abbreviation"
 question = "Does word frequency buy brevity (law of abbreviation), as in language, or not, as in a code with fixed word shapes?"
 sentence = "Spearman log type frequency × length in units of hand 1 / 2 / 3 −0.308 / −0.246 / −0.274 (z −16.0 / −11.2 / −13.8), Latin in letters −0.277 (−0.366 to −0.175); sd / mean of the length of hand 0.437 / 0.444 / 0.449, Latin 0.492 (0.383 to 0.545)."
 null = "lengths permuted among types (200 draws)"
-verdict = "platí"
+verdict = "holds"
 facts = ["I207"]
 reads = "one reading of the word type (MDL), first 10,000 tokens of the hand, length in canon units; alongside the r/s hook"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -679,8 +679,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:04:38 UTC"
 seconds = 25.594179153442383
 log = "abbreviation_law_run.txt"
-analysis_verdict = "platí"
-check = { passed = true, what = "POS: every Latin text in letters below the null (highest z −8.91); NEG: the mean of the null within 0.01 of zero (at most 0.005): passed.", numbers = [], standing = "s rezervou", margin = 4.459261544800929, bounds = [{ name = "POS", value = -8.910301500478067, op = "<", threshold = -3.0, sigma = 1.0, label = "highest z of a Latin text in letters", summary = "every", n = 20, group = "" }, { name = "NEG", value = 0.005269976351159129, op = "<=", threshold = 0.01, sigma = 0.0010607190453665192, label = "largest |mean rho of the null| across texts", summary = "every", n = 58, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "holds"
+check = { passed = true, what = "POS: every Latin text in letters below the null (highest z −8.91); NEG: the mean of the null within 0.01 of zero (at most 0.005): passed.", numbers = [], standing = "with margin", margin = 4.459261544800929, bounds = [{ name = "POS", value = -8.910301500478067, op = "<", threshold = -3.0, sigma = 1.0, label = "highest z of a Latin text in letters", summary = "every", n = 20, group = "" }, { name = "NEG", value = 0.005269976351159129, op = "<=", threshold = 0.01, sigma = 0.0010607190453665192, label = "largest |mean rho of the null| across texts", summary = "every", n = 58, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "rho 1", value = -0.30848848745980895, unit = "", label = "Spearman log type frequency × length, hand 1" },
   { name = "z 1", value = -16.03407234275725, unit = "", label = "z against lengths permuted among types, hand 1" },
@@ -701,7 +701,7 @@ title = "One page setting, or two knobs (`e` and `i`)?"
 question = "Does a page (wheel configuration) that changes the count of `e` also shift the count of `i`?"
 sentence = "Pearson r of the shift of the count of `e` and the shift of the count of `i` by page: hands 2+3 / hand 2 / hand 3 / hand 1 0.160 / 0.264 / 0.011 / −0.012 (hands 2+3 z 1.36); hands 2+3 decide."
 null = "shifts of `i` shuffled among the pages of the hand (2000 draws)"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I222"]
 reads = "written EVA of the main form of the word (count of `e` outside the `a` family, count of `i` in the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? left out"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -712,8 +712,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:05:04 UTC"
 seconds = 175.62935090065002
 log = "e_i_one_knob_run.txt"
-analysis_verdict = "slabé"
-check = { passed = true, what = "planted one state 0.4 should come out |z| ≥ 3 (median z 5.62), dealt values and two states 0.4 at most in a tenth of the texts (median z of the dealt 0.505), passed.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z of planted one state 0.4" }, { name = "dealt z", value = 0.5048688717380889, unit = "", label = "z of dealt values" }], standing = "hraniční", margin = 1.3671080910542777, bounds = [{ name = "K1", value = 5.621050357950601, op = ">=", threshold = 3.0, sigma = 0.35934393181934793, label = "K1: |z| >= 3 (median)", summary = "median", n = 16, group = "" }, { name = "K2", value = 1.6328919089457223, op = "<", threshold = 3.0, sigma = 1.0, label = "K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 32, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.36705854156041, 1.4039368602503135, 1.7901138944758141, 1.2892476516789833, 1.4891079951900796] }
+analysis_verdict = "weak"
+check = { passed = true, what = "planted one state 0.4 should come out |z| ≥ 3 (median z 5.62), dealt values and two states 0.4 at most in a tenth of the texts (median z of the dealt 0.505), passed.", numbers = [{ name = "one state z", value = 5.621050357950601, unit = "", label = "z of planted one state 0.4" }, { name = "dealt z", value = 0.5048688717380889, unit = "", label = "z of dealt values" }], standing = "borderline", margin = 1.3671080910542777, bounds = [{ name = "K1", value = 5.621050357950601, op = ">=", threshold = 3.0, sigma = 0.35934393181934793, label = "K1: |z| >= 3 (median)", summary = "median", n = 16, group = "" }, { name = "K2", value = 1.6328919089457223, op = "<", threshold = 3.0, sigma = 1.0, label = "K2: |z| >= 3 (at most 0.1)", summary = "at most 0.1", n = 32, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.36705854156041, 1.4039368602503135, 1.7901138944758141, 1.2892476516789833, 1.4891079951900796] }
 numbers = [
   { name = "r hands 2+3", value = 0.15971790106643813, unit = "", label = "r of the shifts of `e` and `i` by page, hands 2+3" },
   { name = "z hands 2+3", value = 1.358046548748678, unit = "", label = "z, ruce 2+3" },
@@ -735,7 +735,7 @@ title = "Count of `e` and `i` in the line of f66r by column sign"
 question = "Is the count of `e` (and `i`) in a line of f66r tied to the column sign beside the line, the written wheel setting?"
 sentence = "F of the excess of `e` in a line between column signs of f66r z −0.400, `i` z −0.727; on f49v (alongside) `e` z 3.89; a planted column at the strength of the page effect is found by the gauge from 6.00 × σ."
 null = "column signs shuffled among lines (2000 draws)"
-verdict = "kontrola neprošla"
+verdict = "check failed"
 facts = []
 reads = "f66r by his reading from paper (true for f66r, the battery transcription does not concern it); f49v, comparison language and hands for σ from the battery transcription; written EVA of the main form of the word (the alphabet profile does not apply)"
 banner = "box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -746,8 +746,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:07:59 UTC"
 seconds = 48.302494525909424
 log = "f66r_column_e_run.txt"
-analysis_verdict = "kontrola neprošla"
-check = { passed = false, what = "planted column at the strength of the page effect (1 × σ) should come out with z ≥ 3 (median z of `e` 0.226), dealt values should not; failed for e, i: below the resolution.", numbers = [{ name = "e plant 1.0 z", value = 0.2259769383095156, unit = "", label = "z of planted column 1 × σ (`e`)" }], standing = "s rezervou", margin = -18.350233556546527, bounds = [{ name = "e: K1", value = 0.2259769383095156, op = ">=", threshold = 3.0, sigma = 0.2537341675770075, label = "e: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "e: K2", value = 1.5795226863551806, op = "<", threshold = 3.0, sigma = 1.0, label = "e: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }, { name = "i: K1", value = -0.6363990786053335, op = ">=", threshold = 3.0, sigma = 0.1981663648803005, label = "i: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "i: K2", value = 1.1798467888008028, op = "<", threshold = 3.0, sigma = 1.0, label = "i: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }], repeats = [], repeat_margins = [] }
+analysis_verdict = "check failed"
+check = { passed = false, what = "planted column at the strength of the page effect (1 × σ) should come out with z ≥ 3 (median z of `e` 0.226), dealt values should not; failed for e, i: below the resolution.", numbers = [{ name = "e plant 1.0 z", value = 0.2259769383095156, unit = "", label = "z of planted column 1 × σ (`e`)" }], standing = "with margin", margin = -18.350233556546527, bounds = [{ name = "e: K1", value = 0.2259769383095156, op = ">=", threshold = 3.0, sigma = 0.2537341675770075, label = "e: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "e: K2", value = 1.5795226863551806, op = "<", threshold = 3.0, sigma = 1.0, label = "e: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }, { name = "i: K1", value = -0.6363990786053335, op = ">=", threshold = 3.0, sigma = 0.1981663648803005, label = "i: K1: z >= 3 (median)", summary = "median", n = 40, group = "" }, { name = "i: K2", value = 1.1798467888008028, op = "<", threshold = 3.0, sigma = 1.0, label = "i: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 40, group = "" }], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "e F f66r", value = 0.7969917318642457, unit = "", label = "F of the count of `e` between column signs, f66r" },
   { name = "e z f66r", value = -0.4001473663664121, unit = "", label = "z, `e`, f66r" },
@@ -767,7 +767,7 @@ title = "Count of `i` in the `a` family as a property of the page"
 question = "Is the count of `i` in `ain` / `aiin` / `aiiin` a property of the page (wheel configuration), or of the word?"
 sentence = "The count of `i` in the `a` family, with the same rest of the word, depends on the page with z 2.15 / 10.9 / 10.4 (hands 1 / 2 / 3), the page correlates across words with z 2.54 / 28.0 / 49.0 and the neighbour from the family in the line with z 0.058 / 0.687 / 2.51: it goes with the page (wheel configuration)."
 null = "pages permuted among tokens of the same key in the hand; for the neighbour, values permuted within the cell key × page × first line of the paragraph"
-verdict = "hraniční"
+verdict = "borderline"
 facts = ["I220"]
 reads = "written EVA of the main form of the word (run of `i` inside a unit of the `a` family; the alphabet profile does not apply), paragraph text by hands, words with ? left out"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -778,8 +778,8 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:08:48 UTC"
 seconds = 381.51577377319336
 log = "i_state_mark_run.txt"
-analysis_verdict = "platí"
-check = { passed = true, what = "planted page 0.4 (A, B) and line 0.8 (D) must come out, dealt values and the link to the word must not; passed.", numbers = [], standing = "hraniční", margin = 0.7654530285457329, bounds = [{ name = "A: K1 0.4", value = 7.267500550638874, op = ">=", threshold = 3.0, sigma = 0.5720278400990403, label = "A: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "A: K2", value = 0.6301872433784964, op = "<", threshold = 3.0, sigma = 1.0, label = "A: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "B: K1", value = 4.128976227147334, op = ">=", threshold = 3.0, sigma = 1.4749124832548512, label = "B: K1: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K1 0.4", value = 13.84308248392831, op = ">=", threshold = 3.0, sigma = 4.520230680053567, label = "B: K1 0.4: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K2", value = 1.5907128140750082, op = "<", threshold = 3.0, sigma = 1.0, label = "B: K2: cross_z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "D: K1 0.8", value = 6.3321847081860145, op = ">=", threshold = 3.0, sigma = 0.9951674933309833, label = "D: K1 0.8: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "D: K2", value = 1.067667972197964, op = "<", threshold = 3.0, sigma = 1.0, label = "D: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 36, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.1101022719432323, 1.4835823910698993, 0.9084617109200926, 1.1242802308315234, 1.1407959580190843] }
+analysis_verdict = "holds"
+check = { passed = true, what = "planted page 0.4 (A, B) and line 0.8 (D) must come out, dealt values and the link to the word must not; passed.", numbers = [], standing = "borderline", margin = 0.7654530285457329, bounds = [{ name = "A: K1 0.4", value = 7.267500550638874, op = ">=", threshold = 3.0, sigma = 0.5720278400990403, label = "A: K1 0.4: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "A: K2", value = 0.6301872433784964, op = "<", threshold = 3.0, sigma = 1.0, label = "A: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "B: K1", value = 4.128976227147334, op = ">=", threshold = 3.0, sigma = 1.4749124832548512, label = "B: K1: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K1 0.4", value = 13.84308248392831, op = ">=", threshold = 3.0, sigma = 4.520230680053567, label = "B: K1 0.4: cross_z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "B: K2", value = 1.5907128140750082, op = "<", threshold = 3.0, sigma = 1.0, label = "B: K2: cross_z >= 3 (at most 0.1)", summary = "at most 0.1", n = 24, group = "" }, { name = "D: K1 0.8", value = 6.3321847081860145, op = ">=", threshold = 3.0, sigma = 0.9951674933309833, label = "D: K1 0.8: z >= 3 (median)", summary = "median", n = 12, group = "" }, { name = "D: K2", value = 1.067667972197964, op = "<", threshold = 3.0, sigma = 1.0, label = "D: K2: z >= 3 (at most 0.1)", summary = "at most 0.1", n = 36, group = "" }], repeats = [true, true, true, true, true], repeat_margins = [1.1101022719432323, 1.4835823910698993, 0.9084617109200926, 1.1242802308315234, 1.1407959580190843] }
 numbers = [
   { name = "A z hand 1", value = 2.149629944097291, unit = "", label = "z of the count of `i` by page (A), hand 1" },
   { name = "A z hand 2", value = 10.920946875579643, unit = "", label = "z of the count of `i` by page (A), hand 2" },
@@ -798,7 +798,7 @@ title = "Does ZL count the strokes of `i` as his reading does?"
 question = "Does the count of `i` in the words of his reading of f49v and f66r differ from ZL so much that the page effect in the count of `i` (I220) could be the transcriber's?"
 sentence = "Under the ZL transcription ZL is compared with itself: 0 differences, no statement; the measurement makes sense only over his reading."
 null = "none, description (thresholds 5 % and 10 % set in advance)"
-verdict = "popis"
+verdict = "description"
 facts = ["I220"]
 reads = "written EVA of the main form of the word (the alphabet does not apply), paragraph text of f49v and f66r"
 banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
@@ -809,7 +809,7 @@ alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b
 started = "2026-10-31 01:15:09 UTC"
 seconds = 0.09602952003479004
 log = "minim_agreement_run.txt"
-analysis_verdict = "popis"
+analysis_verdict = "description"
 check = { what = "none, description of two transcriptions word by word.", numbers = [], standing = "", margin = nan, bounds = [], repeats = [], repeat_margins = [] }
 numbers = [
   { name = "units", value = 437, unit = "", label = "dvojic slov" },

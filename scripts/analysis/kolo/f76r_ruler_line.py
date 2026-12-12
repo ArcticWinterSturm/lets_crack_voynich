@@ -79,7 +79,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="žádná; test proti zamíchanému kolu je popsaný ve výpisu, nepočítá se",
         check=result.Check(None, "žádná, popis jednoho řádku."),
-        verdict="popis",
+        verdict=result.DESCRIPTION,
         reads="všechna čtení slov řádku f76r.3 v abecedě kola, oblouky jednotek kola box.sources.wheel",
         banner=banner,
     )

@@ -133,7 +133,7 @@ def run(setting: sources.Sources) -> result.Result:
     page, hand_c = a23["page"], a23["hand x C"]
     nulls = (page, hand_c, seam)
     along = all(row["S3"]["p"] < 0.01 for row in nulls)
-    verdict = "platí" if along else "ne" if seam["S"]["p"] > 0.05 else "slabé"
+    verdict = result.HOLDS if along else result.NO if seam["S"]["p"] > 0.05 else result.WEAK
     numbers = []
     for null, row in (("page", page), ("hand x C", hand_c), ("page x last", seam)):
         for stat in ("S", "S3"):
@@ -141,7 +141,7 @@ def run(setting: sources.Sources) -> result.Result:
             numbers.append(result.Number(f"{stat} z {null}", row[stat]["z"], "", f"z {stat} nad nulou {null}"))
     numbers += [result.Number(f"labels {key}", value, "", f"popisky v o, {label}") for key, label, value in labels]
     said = lambda row: f"S +{result.czech(row['S']['excess'])} bitu (z {result.czech(row['S']['z'])}), S3 z {result.czech(row['S3']['z'])}"  # noqa: E731
-    word = {"platí": "znak nese slova řádku i od 3. slova", "ne": "znak o dalších slovech řádku za švem nic neřekne", "slabé": "nadbytek nese 2. slovo (šev), od 3. slova ne"}[verdict]
+    word = {result.HOLDS: "znak nese slova řádku i od 3. slova", result.NO: "znak o dalších slovech řádku za švem nic neřekne", result.WEAK: "nadbytek nese 2. slovo (šev), od 3. slova ne"}[verdict]
     return result.Result(
         name="column_char_line_info",
         title="Znak před řádkem a slova řádku",
@@ -150,7 +150,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="znaky permutované mezi řádky téže stránky (1), téže ruky se stejnou třídou prvního slova (3), téže stránky se stejnou poslední jednotkou prvního slova (4); 1000 losů",
         check=result.Check(passed, "zasazené nastavení síly 0,10 (přední rám / jádro) musí dát S s p < 0,01 proti nulám (1) a (3): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in plants.items()) + ".", bounds=found["bounds"]),
-        verdict=verdict if passed else "kontrola neprošla",
+        verdict=verdict if passed else result.CHECK_FAILED,
         facts=("I210", "A23"),
         reads="znak před řádkem a slova řádku z box.sources (Word.sign), jednotky hlavní podoby; f66r a f49v popisně; popisky v o",
         banner=found["banner"],

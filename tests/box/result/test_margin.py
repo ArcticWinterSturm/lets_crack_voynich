@@ -117,35 +117,35 @@ def test_control_bounds_read_the_checks_as_the_verdict_does():
     assert check.passed and check.near() and check.nearest().name == "K2 random"
 
 
-def analysed(z: float, verdict: str = "platí") -> result.Result:
+def analysed(z: float, verdict: str = "holds") -> result.Result:
     bound = result.bound("K2 random", z, "< 2", z=True)
-    return result.Result("bench_neighbours", "Lavice", "?", "Věta.", (), "nula", checked(bound), verdict if bound.holds() else "kontrola neprošla")
+    return result.Result("bench_neighbours", "Lavice", "?", "Věta.", (), "nula", checked(bound), verdict if bound.holds() else "check failed")
 
 
 def test_a_control_with_a_margin_keeps_its_verdict():
     found = result.borderline(analysed(-0.2), None)
-    assert found.verdict == "platí" and found.check.standing == "s rezervou" and found.analysis_verdict == "platí"
+    assert found.verdict == "holds" and found.check.standing == "with margin" and found.analysis_verdict == "holds"
 
 
 def test_near_and_passed_in_the_majority_of_draws_is_borderline():
     found = result.borderline(analysed(1.24), [analysed(z) for z in (0.4, 2.08, 1.9, -0.3, 2.5)])
-    assert found.verdict == "hraniční" and found.analysis_verdict == "platí"
-    assert found.check.repeats == (True, False, True, True, False) and found.check.standing == "hraniční"
+    assert found.verdict == "borderline" and found.analysis_verdict == "holds"
+    assert found.check.repeats == (True, False, True, True, False) and found.check.standing == "borderline"
 
 
 def test_near_and_passed_in_the_minority_of_draws_is_a_failed_control():
     found = result.borderline(analysed(1.9), [analysed(z) for z in (2.4, 2.08, 1.5, 2.3, 2.6)])
-    assert found.verdict == "kontrola neprošla" and found.check.standing == "na hranici, neprošla"
+    assert found.verdict == "check failed" and found.check.standing == "on the line (failed)"
 
 
 def test_failed_near_the_threshold_and_passed_in_the_majority_is_borderline_too():
     found = result.borderline(analysed(2.08), [analysed(z) for z in (0.4, 1.0, 1.9, 2.3, 2.6)])
-    assert found.verdict == "hraniční" and found.analysis_verdict == "kontrola neprošla"
+    assert found.verdict == "borderline" and found.analysis_verdict == "check failed"
 
 
 def test_a_heavy_analysis_near_its_threshold_is_borderline_unrepeated():
     found = result.borderline(analysed(1.24), None)
-    assert found.verdict == "hraniční (neopakováno)" and found.check.repeats == ()
+    assert found.verdict == "borderline (not repeated)" and found.check.repeats == ()
 
 
 def test_draws_that_did_not_move_the_control_fail_loudly():
@@ -154,9 +154,9 @@ def test_draws_that_did_not_move_the_control_fail_loudly():
 
 
 def test_no_bounds_and_no_control():
-    plain = result.Result("x", "X", "?", "", (), "", result.Check(True, "prošla"), "platí")
-    assert result.borderline(plain, None).check.standing == "bez rozhodujícího čísla"
-    description = dataclasses.replace(plain, check=result.Check(None, "žádná"), verdict="popis")
+    plain = result.Result("x", "X", "?", "", (), "", result.Check(True, "prošla"), "holds")
+    assert result.borderline(plain, None).check.standing == "no deciding number"
+    description = dataclasses.replace(plain, check=result.Check(None, "žádná"), verdict="description")
     assert result.borderline(description, None).check.standing == ""
 
 

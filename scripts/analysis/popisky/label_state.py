@@ -119,7 +119,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="slova přeházená mezi místy popisků (1000 losů; měřítko přizpůsobení)",
         check=result.Check(passed, "zasazená sada každého stroje se musí zařadit ke svému stroji častěji než k jinému" + (": prošla." if passed else ": neprošla."), bounds=tuple(result.bound(f"{m} right over other", right[m] - max(found["confusion"][m][other] / found["texts"] for other in MACHINES if other != m), "> 0", label=f"zasazený stroj {CZECH[m]}: podíl poznání minus nejčastější záměna", sigma=math.hypot(result.share_sigma(right[m], found["texts"]), result.share_sigma(max(found["confusion"][m][other] / found["texts"] for other in MACHINES if other != m), found["texts"]))) for m in MACHINES)),
-        verdict=("ne" if nearest == "stateless" else "platí") if passed else "kontrola neprošla",
+        verdict=(result.NO if nearest == "stateless" else result.HOLDS) if passed else result.CHECK_FAILED,
         facts=("I161",),
         reads="slova popisků o třech glyfech a víc (box.sources, druh L), druh věci z typu lokusu, oddíl z obrázku stránky",
         banner=found["banner"],
