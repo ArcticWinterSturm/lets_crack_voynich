@@ -3,9 +3,9 @@
 ```toml
 jmeno = "hidden_space"
 datum = 2026-10-12
-datum_zdroj = "git: commit 3d3e3150, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3d3e3150, which added the oldest file"
 rodina = ""
-co = "Chová se některý glyf jako mezera?"
+co = "Does some glyph behave like a space?"
 otazka = "Is there a glyph that behaves like a space, so that the visible spaces could be steps of the device and the boundaries of the plaintext words lie inside the written words? (RemoteFox, 12 Oct 2026: a sign on the wheel that is never written could be the space; then the visible spaces are not the spaces of the plaintext.)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/hidden_space.py"
 skripty = ["scripts/archive/analysis/hidden_space.py"]
 commit = "3d3e3150"
 verdikt = "předpověď nevyšla"
-vysledek = "předpověď nevyšla. Předpověď, že mezera přeruší paměť nejvíc, nevyšla. Přes mezeru si glyf za ní drží 5,8 % své entropie, přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %, `p` 5,4 %, `ch` 5,6 %; `o`, `d`, `y`, `s`, `e` paměť nesou (10 až 37 %)."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Chová se některý glyf jako mezera?"
+vysledek = "the prediction did not come out. The prediction that a space interrupts memory the most did not come out. Across a space the glyph after it keeps 5.8 % of its entropy, across `a` 2.2 %, `sh` 3.4 %, `t` 3.7 %, `k` 4.3 %, `p` 5.4 %, `ch` 5.6 %; `o`, `d`, `y`, `s`, `e` carry memory (10 to 37 %)."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Does some glyph behave like a space?"
 fakta = []
 soubory = ["hidden_space_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Chová se některý glyf jako mezera?
+Does some glyph behave like a space?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [hidden_space_run.txt](hidden_space_run.txt).
+Files: [hidden_space_run.txt](hidden_space_run.txt).

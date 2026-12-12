@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f66r_column_latin"
 datum = 2026-10-12
-datum_zdroj = "git: commit 2fde68b8, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 2fde68b8, which added the oldest file"
 rodina = ""
-co = "Je sloupec slov na f66r latina přepsaná znak za písmeno?"
+co = "Is the column of words on f66r Latin transcribed sign for letter?"
 otazka = "is there a one-to-one mapping sign -> Latin letter under which the column words become words of a medieval Latin lexicon, and is such a mapping rarer for the column than for fifteen words of the book taken at random (null) and as common as for fifteen real Latin words enciphered by a random substitution (control)?"
 mira = "the largest number of the fifteen words that one mapping turns into lexicon words (coverage), and how many mappings reach it. Signs are the glyphs of lines.GLYPHS (ch, sh, ckh, a run of i as one glyph); the word `y` may optionally stand for the abbreviation \"us\" (variant). Lexicon: the 25 Latin texts of data/period, letters only, u=v, i=j, frequency >= 2, length 2..8. Free variants are not merged (the column is read as written)."
 nula = "30 sets of fifteen distinct words of the paragraph text with the same lengths as the column words."
@@ -14,16 +14,16 @@ skript = "scripts/archive/f66r_column_latin.py"
 skripty = ["scripts/archive/f66r_column_latin.py"]
 commit = "2fde68b8"
 verdikt = "ne"
-vysledek = "ne. V sedmnácti jazycích nedá žádná záměna 13 a víc slov z 15; v kastilštině a aragonštině (největší slovníky, 51 a 33 tisíc slov) sloupec 13 z 15 dá (`dado tant ved fado orien tano gado vesito feno talc veran venta dadan`), dvěma záměnami, které se neshodují skoro v ničem. Nula: 0 z 19 ve všech jazycích, u kastilštiny 1 ze 150 a u aragonštiny 0 ze 150. Kontrola: 15 z 15."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je sloupec slov na f66r latina přepsaná znak za písmeno?"
+vysledek = "ne. In seventeen languages no substitution gives 13 or more words of 15; in Castilian and Aragonese (the largest dictionaries, 51 and 33 thousand words) the column gives 13 of 15 (`dado tant ved fado orien tano gado vesito feno talc veran venta dadan`), by two substitutions that agree in almost nothing. Null: 0 of 19 in all languages, for Castilian 1 of 150 and for Aragonese 0 of 150. Check: 15 of 15."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is the column of words on f66r Latin transcribed sign for letter?"
 fakta = []
 soubory = ["f66r_column_latin_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je sloupec slov na f66r latina přepsaná znak za písmeno?
+Is the column of words on f66r Latin transcribed sign for letter?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [f66r_column_latin_run.txt](f66r_column_latin_run.txt).
+Files: [f66r_column_latin_run.txt](f66r_column_latin_run.txt).

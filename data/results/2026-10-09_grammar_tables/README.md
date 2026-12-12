@@ -3,10 +3,10 @@
 ```toml
 jmeno = "grammar_tables"
 datum = 2026-10-09
-datum_zdroj = "git: commit 788f2621, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 788f2621, which added the oldest file"
 rodina = ""
 co = "Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9."
-otazka = "Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9. 10. 2026: \"give me grammar tables ... I want to see what the prefixes are, what the roots, what the endings; at those seams what can follow what. First give me an ascii version\"; and: \"can it be done from the hand that wrote the wheel and the leaf opposite?\")"
+otazka = "Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9 Oct 2026: \"give me grammar tables ... I want to see what the prefixes are, what the roots, what the endings; at those seams what can follow what. First give me an ascii version\"; and: \"can it be done from the hand that wrote the wheel and the leaf opposite?\")"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Tables of the grammar of the words of two hands, as plain text: what the starts, the cores and the endings are, and what follows what at the seam (RemoteFox, 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [grammar_tables_run.txt](grammar_tables_run.txt).
+Files: [grammar_tables_run.txt](grammar_tables_run.txt).

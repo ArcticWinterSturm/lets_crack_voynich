@@ -3,10 +3,10 @@
 ```toml
 jmeno = "normalized_transliteration"
 datum = 2026-10-12
-datum_zdroj = "git: commit cca3efe8, který přidal nejstarší soubor"
+datum_zdroj = "git: commit cca3efe8, which added the oldest file"
 rodina = ""
 co = "The transliteration without the signs RemoteFox read off the scans as other signs (12."
-otazka = "The transliteration without the signs RemoteFox read off the scans as other signs (12. 10. 2026, page remotefox_abeceda.md): a copy of ZL3b-n.txt in the same format, with those signs written as what they are."
+otazka = "The transliteration without the signs RemoteFox read off the scans as other signs (12 Oct 2026, page remotefox_abeceda.md): a copy of ZL3b-n.txt in the same format, with those signs written as what they are."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The transliteration without the signs RemoteFox read off the scans as other signs (12.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [normalized_transliteration_run.txt](normalized_transliteration_run.txt).
+Files: [normalized_transliteration_run.txt](normalized_transliteration_run.txt).

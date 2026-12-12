@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_across_the_centre"
 datum = 2026-10-09
-datum_zdroj = "git: commit f5946e62, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f5946e62, which added the oldest file"
 rodina = ""
-co = "The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojen…"
-otazka = "The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md, trial 13). RemoteFox drew the line from the s of ring 4 and it ended on sh; a finder of the night drew it from the y of ring 4 and it ended on the v that closes ring 3, after which stand daiin otey ofchey, the first words of the line whose sign is y."
+co = "The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojen…"
+otazka = "The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 13). RemoteFox drew the line from the s of ring 4 and it ended on sh; a finder of the night drew it from the y of ring 4 and it ended on the v that closes ring 3, after which stand daiin otey ofchey, the first words of the line whose sign is y."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter "Kolo je dešifrovací pomůcka" of remotefox_analyza_spojen…
+The sign before a line of f66r, a line from it through the centre of the wheel of f57v, and reading on from where the line lands (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojen…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f66r_across_the_centre_run.txt](f66r_across_the_centre_run.txt).
+Files: [f66r_across_the_centre_run.txt](f66r_across_the_centre_run.txt).

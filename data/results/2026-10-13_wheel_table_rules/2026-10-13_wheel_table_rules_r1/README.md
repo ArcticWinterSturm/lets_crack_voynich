@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_table_rules_r1"
 datum = 2026-10-13
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "wheel_table_rules"
 co = "The wheel as a table of rules read by angle (RemoteFox, 13 Oct 2026, looking at the first quarter: \"ol = daiin, dr = otey, vx = ofchey, km = shes, f169v = od ..."
 otazka = "The wheel as a table of rules read by angle (RemoteFox, 13 Oct 2026, looking at the first quarter: \"ol = daiin, dr = otey, vx = ofchey, km = shes, f169v = od ... tohle testujeme?\"): every item of ring 3 (and of ring 1) with the places of the row of seventeen that stand over it, taken as a rewrite rule in both directions."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The wheel as a table of rules read by angle (RemoteFox, 13 Oct 2026, looking at the first quarter: "ol = daiin, dr = otey, vx = ofchey, km = shes, f169v = od ...
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: `wheel_table_rules_r1.err`, [wheel_table_rules_r1_run.txt](wheel_table_rules_r1_run.txt).
+Files: `wheel_table_rules_r1.err`, [wheel_table_rules_r1_run.txt](wheel_table_rules_r1_run.txt).

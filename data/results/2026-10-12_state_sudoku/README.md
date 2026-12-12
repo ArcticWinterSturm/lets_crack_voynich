@@ -4,9 +4,9 @@
 [rodina]
 id = "state_sudoku"
 datum = 2026-10-12
-title = "série skriptu scripts/archive/state_sudoku.py"
-description = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"a co ten pořádnej bruteforce\")."
-zdroj = "série běhů téhož skriptu (scripts/archive/state_sudoku.py)"
+title = "series of the script scripts/archive/state_sudoku.py"
+description = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"and what about that proper bruteforce\")."
+zdroj = "a series of runs of the same script (scripts/archive/state_sudoku.py)"
 listy = ["2026-10-12_state_sudoku_frm", "2026-10-12_state_sudoku_latin", "2026-10-12_state_sudoku_mhg", "2026-10-12_state_sudoku_ofr", "2026-10-12_state_sudoku_oldczech", "2026-10-13_state_sudoku_position_latin", "2026-10-13_state_sudoku_position_ofr", "2026-10-13_state_sudoku_position_oldczech"]
 soubory = ["state_sudoku_run.txt"]
 verdikt = ""
@@ -16,9 +16,9 @@ fakta = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Envelope of a family: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-12 | [state_sudoku_frm](2026-10-12_state_sudoku_frm/README.md) | — | — |
 | 2026-10-12 | [state_sudoku_latin](2026-10-12_state_sudoku_latin/README.md) | — | — |
@@ -29,4 +29,4 @@ Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve v
 | 2026-10-13 | [state_sudoku_position_ofr](2026-10-13_state_sudoku_position_ofr/README.md) | — | — |
 | 2026-10-13 | [state_sudoku_position_oldczech](2026-10-13_state_sudoku_position_oldczech/README.md) | — | — |
 
-Soubory: [state_sudoku_run.txt](state_sudoku_run.txt).
+Files: [state_sudoku_run.txt](state_sudoku_run.txt).

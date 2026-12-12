@@ -3,10 +3,10 @@
 ```toml
 jmeno = "substitution_climb"
 datum = 2026-10-12
-datum_zdroj = "git: commit e48dacac, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e48dacac, which added the oldest file"
 rodina = ""
-co = "Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?"
-otazka = "Is any text that stands apart in the manuscript (a ring, a radial text, the labels of a page, f66r, the wheel of f57v) a European language written sign for letter, with no cipher at all? (RemoteFox, 12 Oct 2026: \"naděje, že nějaký random nápis nezašifrovali, jen přepsali latinku do voynichštiny\".)"
+co = "Is any text that stands apart only a language transcribed sign for letter, without a cipher?"
+otazka = "Is any text that stands apart in the manuscript (a ring, a radial text, the labels of a page, f66r, the wheel of f57v) a European language written sign for letter, with no cipher at all? (RemoteFox, 12 Oct 2026: \"hope that some random inscription was not encrypted, they just transcribed Latin into Voynichese\".)"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/substitution_climb.py"
 skripty = ["scripts/archive/substitution_climb.py"]
 commit = "e48dacac"
 verdikt = "ne"
-vysledek = "ne. Ze 126 jednotek s 60 a více glyfy má rozdíl podílu proti přeházené jednotce medián 0,20 (kontrola s jazykem pod klíčem 0,42); 5 jednotek má 0,35 a víc, všechny do 181 glyfů, všech 22 nad 300 glyfů do 0,29. Vítězný jazyk je největší slovník, ne jazyk."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?"
+vysledek = "ne. Of 126 units with 60 or more glyphs the difference of the share against a shuffled unit has a median of 0.20 (the check with a language under a key 0.42); 5 units have 0.35 or more, all up to 181 glyphs, all 22 above 300 glyphs up to 0.29. The winning language is the largest dictionary, not a language."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is any text that stands apart only a language transcribed sign for letter, without a cipher?"
 fakta = []
 soubory = ["substitution_climb_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?
+Is any text that stands apart only a language transcribed sign for letter, without a cipher?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [substitution_climb_run.txt](substitution_climb_run.txt).
+Files: [substitution_climb_run.txt](substitution_climb_run.txt).

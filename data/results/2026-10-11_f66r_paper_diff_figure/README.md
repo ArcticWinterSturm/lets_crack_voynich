@@ -3,7 +3,7 @@
 ```toml
 jmeno = "f66r_paper_diff_figure"
 datum = 2026-10-11
-datum_zdroj = "git: commit b3c284e4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b3c284e4, which added the oldest file"
 rodina = ""
 co = "The places of the leaf f66r where the transliteration RemoteFox made himself from paper (papir_prepis.txt, the page remotefox_f66r_alt_prepis.md) parts from the ZL transliteration, cut from the scan…"
 otazka = "The places of the leaf f66r where the transliteration RemoteFox made himself from paper (papir_prepis.txt, the page remotefox_f66r_alt_prepis.md) parts from the ZL transliteration, cut from the scan and enlarged, one picture for each group of differences on the page; under every cut both readings."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The places of the leaf f66r where the transliteration RemoteFox made himself from paper (papir_prepis.txt, the page remotefox_f66r_alt_prepis.md) parts from the ZL transliteration, cut from the scan…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f66r_paper_diff_figure_run.txt](f66r_paper_diff_figure_run.txt).
+Files: [f66r_paper_diff_figure_run.txt](f66r_paper_diff_figure_run.txt).

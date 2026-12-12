@@ -3,10 +3,10 @@
 ```toml
 jmeno = "state_sudoku_oldczech"
 datum = 2026-10-12
-datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
+datum_zdroj = "mtime of the oldest file (not versioned)"
 rodina = "state_sudoku"
-co = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"a co ten pořádnej bruteforce\")."
-otazka = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"a co ten pořádnej bruteforce\"). The last of the three parts of the breaker: I109 tried the row as an alphabet with turning (no free key), I108 a free key with one symbol per word (no state); this is a free key at the glyph level with the state partition measured today."
+co = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"and what about that proper bruteforce\")."
+otazka = "Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: \"and what about that proper bruteforce\"). The last of the three parts of the breaker: I109 tried the row as an alphabet with turning (no free key), I108 a free key with one symbol per word (no state); this is a free key at the glyph level with the state partition measured today."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: "a co ten pořádnej bruteforce").
+Sudoku by states: a free key glyph -> letter for every state of the device, one language score over all of them (RemoteFox, 12 Oct 2026: "and what about that proper bruteforce").
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [state_sudoku_oldczech_run.txt](state_sudoku_oldczech_run.txt).
+Files: [state_sudoku_oldczech_run.txt](state_sudoku_oldczech_run.txt).

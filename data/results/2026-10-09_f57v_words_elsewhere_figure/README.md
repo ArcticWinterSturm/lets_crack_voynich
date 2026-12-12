@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_words_elsewhere_figure"
 datum = 2026-10-09
-datum_zdroj = "git: commit c54c91a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c54c91a4, which added the oldest file"
 rodina = ""
 co = "The words of the wheel of f57v coloured by how often the book writes them elsewhere, drawn into the scan with our readings (remotefox_analyza_kola.md; the question of RemoteFox of 9."
-otazka = "The words of the wheel of f57v coloured by how often the book writes them elsewhere, drawn into the scan with our readings (remotefox_analyza_kola.md; the question of RemoteFox of 9. 10. 2026: if the whole text is enciphered, what is the cipher aid itself written in)."
+otazka = "The words of the wheel of f57v coloured by how often the book writes them elsewhere, drawn into the scan with our readings (remotefox_analyza_kola.md; the question of RemoteFox of 9 Oct 2026: if the whole text is enciphered, what is the cipher aid itself written in)."
 mira = "As f57v_words.py counts for the tables of the page: every locus of the transliteration but those of f57v, the words as written, nothing merged."
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The words of the wheel of f57v coloured by how often the book writes them elsewhere, drawn into the scan with our readings (remotefox_analyza_kola.md; the question of RemoteFox of 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f57v_words_elsewhere_figure_run.txt](f57v_words_elsewhere_figure_run.txt).
+Files: [f57v_words_elsewhere_figure_run.txt](f57v_words_elsewhere_figure_run.txt).

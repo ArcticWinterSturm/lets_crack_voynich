@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p3v4"
 datum = 2026-10-21
-datum_zdroj = "git: commit 642696ed, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 642696ed, which added the oldest file"
 rodina = "kostra_alphabet"
 co = "Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row."
 otazka = "Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row. The key is not searched: the Latin letters stand on the row of seventeen of ring 2 in alphabetical order (remotefox_teorie.md, \"Latin on the row\": `a b c d e f g i l m n o p r s t v`, place k = the k-th letter), so a configuration that floors 1 and 2 left standing either decodes the manuscript into a language or it does not. Exhaustive: every alphabet variant, both orientations, every offset of the page settings."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 3 of the stateful breaker with the skeleton of the wheel (kostra.py): the alphabet on the row.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p3v4_jobs.txt](kostra_p3v4_jobs.txt).
+Files: [kostra_p3v4_jobs.txt](kostra_p3v4_jobs.txt).

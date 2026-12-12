@@ -3,7 +3,7 @@
 ```toml
 jmeno = "f57v_join_four_times_figure"
 datum = 2026-10-10
-datum_zdroj = "git: commit 84ad5af7, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 84ad5af7, which added the oldest file"
 rodina = ""
 co = "The join that ring 1 of the wheel of f57v shows over the signs 170 and 171 of every copy of the row (images/teorie/f57v_spoj_ctyrikrat.jpg) and the count behind it."
 otazka = "Over 171 ring 1 has okey, otey, okeey and the marks o k (trials 11 and 14 of the working page). What stands right before them, and is the pair the end of a word followed by the start the text gives after such an end?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The join that ring 1 of the wheel of f57v shows over the signs 170 and 171 of every copy of the row (images/teorie/f57v_spoj_ctyrikrat.jpg) and the count behind it.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f57v_join_four_times_figure_run.txt](f57v_join_four_times_figure_run.txt).
+Files: [f57v_join_four_times_figure_run.txt](f57v_join_four_times_figure_run.txt).

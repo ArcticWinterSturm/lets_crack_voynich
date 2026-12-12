@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p5"
 datum = 2026-10-16
-datum_zdroj = "git: commit 5b336548, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5b336548, which added the oldest file"
 rodina = ""
 co = "WORK IN PROGRESS, NOT QUEUED (17 Oct 2026): floor 5 on the aligned settings with the key annealed on the even pages and scored on the odd pages and per hand."
 otazka = "WORK IN PROGRESS, NOT QUEUED (17 Oct 2026): floor 5 on the aligned settings with the key annealed on the even pages and scored on the odd pages and per hand. Its control FAILED (k2c23copy4whole reach nearest, vword): a symbol is the set of candidate items, which gives hundreds of symbols; with CAP 4 no key is found (even 3.83 vs nulls 3.82 / 3.97), with CAP 60 every side overfits (even 3.28 for all, odd 3.94 vs nulls 3.87 / 3.62). Next: a key over the items (68 / 59) and the decoding through the candidates. Runs from scripts/dev only with scripts/ on the path and kostra_alphabet (the live floor 3) imported first."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 WORK IN PROGRESS, NOT QUEUED (17 Oct 2026): floor 5 on the aligned settings with the key annealed on the even pages and scored on the odd pages and per hand.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: `kostra_p5_jobs.txt`.
+Files: `kostra_p5_jobs.txt`.

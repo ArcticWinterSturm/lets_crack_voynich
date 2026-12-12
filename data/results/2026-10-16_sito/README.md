@@ -12,9 +12,9 @@ soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Envelope of a family: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-16 | [sito_check](2026-10-16_sito_check/README.md) | platí | I127 |
 | 2026-10-16 | [sito_lavice_check](2026-10-16_sito_lavice_check/README.md) | — | — |

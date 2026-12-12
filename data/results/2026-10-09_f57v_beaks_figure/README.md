@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_beaks_figure"
 datum = 2026-10-09
-datum_zdroj = "git: commit 856af14e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 856af14e, which added the oldest file"
 rodina = ""
-co = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9."
-otazka = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9. 10. 2026: \"the v may really be beaks that point at something, maybe that is why they stand differently in different rings\")."
+co = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9."
+otazka = "Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9 Oct 2026: \"the v may really be beaks that point at something, maybe that is why they stand differently in different rings\")."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter "Kolo je dešifrovací pomůcka" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9.
+Every v of the wheel of f57v cut large from the scan, to see which way the beak points (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f57v_beaks_figure_run.txt](f57v_beaks_figure_run.txt).
+Files: [f57v_beaks_figure_run.txt](f57v_beaks_figure_run.txt).

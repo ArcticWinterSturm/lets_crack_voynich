@@ -3,7 +3,7 @@
 ```toml
 jmeno = "opening_thrice_figure"
 datum = 2026-10-10
-datum_zdroj = "git: commit 26bccd25, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 26bccd25, which added the oldest file"
 rodina = ""
 co = "The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg)."
 otazka = "Ring 3 begins daiin otey ofchey after its start bar. Line f66r.50 opens a paragraph with pdaiin oteedy opchedy and line f86v5.7 with pdaiin qoteedy opchey. How do the three writings look next to each other?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The opening of ring 3 of the wheel of f57v and the two paragraphs of the book that open with the same three words, cut from the scans one under the other (images/teorie/zacatek_trikrat.jpg).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [opening_thrice_figure_run.txt](opening_thrice_figure_run.txt).
+Files: [opening_thrice_figure_run.txt](opening_thrice_figure_run.txt).

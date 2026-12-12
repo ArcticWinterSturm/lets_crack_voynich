@@ -3,10 +3,10 @@
 ```toml
 jmeno = "wheel_brute_ruka1"
 datum = 2026-10-12
-datum_zdroj = "git: commit f7e10bf5, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f7e10bf5, which added the oldest file"
 rodina = ""
-co = "Čte řada jako abeceda po pořádku s některým otáčením list f66r?"
-otazka = "The brute force over the wheel as a machine (RemoteFox, 12 Oct 2026: \"vzít jednu větu a projebat to všema iteracema kola s detektorama v latince ... funkce co orotuje kolo podle posledního písmene předchozího slova, funkce co vyzkouší všechny kombinace staticky, ... a na konec narvat detektory všech jazyků\")."
+co = "Does the leaf f66r read as the row being an alphabet in order with some turning?"
+otazka = "The brute force over the wheel as a machine (RemoteFox, 12 Oct 2026: \"take one sentence and fuck through it with all iterations of the wheel with detectors in Latin ... a function that rotates the wheel by the last letter of the previous word, a function that tries all combinations statically, ... and stuff detectors of all languages in at the end\")."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/wheel_brute.py"
 skripty = ["scripts/archive/wheel_brute.py"]
 commit = "f7e10bf5"
 verdikt = "ne"
-vysledek = "ne. Ze 7040 hypotéz je na f66r nejlepší 3,80 bitu (+6,4 sd nad mediánem pole 5,41), „staticky, jen koncovka, italská abeceda od 18 pozpátku“; všech 15 nejlepších je statických a z koncovek, žádné otáčení. Ruka 1 3,76 bitu. Jazyk by měl 3,0 až 3,3 bitu; je to přejmenování koncovek `y`/`dy`."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Čte řada jako abeceda po pořádku s některým otáčením list f66r?"
+vysledek = "ne. Of 7040 hypotheses the best on f66r is 3.80 bits (+6.4 sd above the median of the field 5.41), \"static, only the ending, the Italian alphabet from 18 backwards\"; all 15 best are static and from endings, no turning. Hand 1 3.76 bits. A language would have 3.0 to 3.3 bits; it is a renaming of the endings `y`/`dy`."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Does the leaf f66r read as the row being an alphabet in order with some turning?"
 fakta = []
 soubory = ["wheel_brute_ruka1_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Čte řada jako abeceda po pořádku s některým otáčením list f66r?
+Does the leaf f66r read as the row being an alphabet in order with some turning?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [wheel_brute_ruka1_run.txt](wheel_brute_ruka1_run.txt).
+Files: [wheel_brute_ruka1_run.txt](wheel_brute_ruka1_run.txt).

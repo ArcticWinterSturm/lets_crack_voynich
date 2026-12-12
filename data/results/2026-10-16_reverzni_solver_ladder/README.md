@@ -3,9 +3,9 @@
 ```toml
 jmeno = "reverzni_solver_ladder"
 datum = 2026-10-16
-datum_zdroj = "git: commit dc5b6ffb, který přidal nejstarší soubor"
+datum_zdroj = "git: commit dc5b6ffb, which added the oldest file"
 rodina = ""
-co = "The gate of the reverse solver of the wheel cipher (RemoteFox, 16 Oct 2026, 03:40: \"prvně ten test\")."
+co = "The gate of the reverse solver of the wheel cipher (RemoteFox, 16 Oct 2026, 03:40: \"first that test\")."
 otazka = "Does the manuscript's line structure carry the sharing of a turn: do the lines of the book survive the intersection more (or less) often than lines whose words were never written together?"
 mira = "per line, the number of surviving turns; per recipe and text: the share of lines with at least one reading, the median, and the distribution 0 / 1 / 2-5 / >5."
 nula = "(words) the same lines, the words shuffled across the whole text (keeps the words and the line lengths, breaks which words stand together); (rings) the manuscript against the wheel with the text of every ring shuffled among its arcs (lamac_sito.shuffled_wheel, the sieve's null)."
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-The gate of the reverse solver of the wheel cipher (RemoteFox, 16 Oct 2026, 03:40: "prvně ten test").
+The gate of the reverse solver of the wheel cipher (RemoteFox, 16 Oct 2026, 03:40: "first that test").
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [reverzni_solver_ladder_run.txt](reverzni_solver_ladder_run.txt).
+Files: [reverzni_solver_ladder_run.txt](reverzni_solver_ladder_run.txt).

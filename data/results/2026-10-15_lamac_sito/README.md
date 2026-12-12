@@ -4,17 +4,17 @@
 [rodina]
 id = "lamac_sito"
 datum = 2026-10-15
-title = "série skriptu scripts/archive/lamac_sito.py"
-description = "The sieve of wheel procedures run forwards (RemoteFox, 14 Oct 2026 evening: \"zkusit to opačně; generovat tím šifry a podívat se na jejich statistické properties; pokud nedělají voynichštinu, tak víme…"
-zdroj = "série běhů téhož skriptu (scripts/archive/lamac_sito.py)"
+title = "series of the script scripts/archive/lamac_sito.py"
+description = "The sieve of wheel procedures run forwards (RemoteFox, 14 Oct 2026 evening: \"try it the other way round; generate ciphers with it and look at their statistical properties; if they do not make Voynichese, then we know…"
+zdroj = "a series of runs of the same script (scripts/archive/lamac_sito.py)"
 listy = ["2026-10-15_lamac_sito_plant", "2026-10-15_lamac_sito_summary"]
 soubory = []
 vyplneno = "auto"
 ```
 
-Obal rodiny: běhy jedné rodiny úloh nebo série téhož skriptu, každý ve vlastní složce.
+Envelope of a family: runs of one family of tasks or a series of the same script, each in its own folder.
 
-| datum | běh | verdikt | FAKTA |
+| date | run | verdict | FAKTA |
 |---|---|---|---|
 | 2026-10-15 | [lamac_sito_plant](2026-10-15_lamac_sito_plant/README.md) | ne | I122 |
 | 2026-10-15 | [lamac_sito_summary](2026-10-15_lamac_sito_summary/README.md) | ne | I122 |

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "a_family"
 datum = 2026-10-09
-datum_zdroj = "git: commit c337d8fa, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c337d8fa, which added the oldest file"
 rodina = ""
 co = "Is `a` with its strokes and its closing sign one sign?"
 otazka = "Is `a` with its strokes and its closing sign one sign? (RemoteFox, 9 Oct 2026: \"aiin and ain are most likely signs of their own, and so are air and aiir\"; on ring 4 of the wheel of f57v `ar` and `aiin` stand among the single signs.)"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/a_family.py"
 skripty = ["scripts/archive/analysis/a_family.py"]
 commit = "c337d8fa"
 verdikt = ""
-vysledek = "P52: `a` s čárkami a koncem jako jedna rodina znaků (teorie RemoteFox): za `a` stojí žádná až tři čárky `i` a jeden z konců `n`, `r`, `l`, `m`; ta tabulka drží skoro všechna `a` knihy"
+vysledek = "P52: `a` with strokes and an end as one family of signs (theory of RemoteFox): after `a` stand none to three strokes `i` and one of the ends `n`, `r`, `l`, `m`; that table holds almost all the `a` of the book"
 zdroj_vysledku = "docs/fakta/fakta.toml P52"
 fakta = ["P52"]
 soubory = ["a_family_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Is `a` with its strokes and its closing sign one sign?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [a_family_run.txt](a_family_run.txt).
+Files: [a_family_run.txt](a_family_run.txt).

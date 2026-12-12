@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p1null"
 datum = 2026-10-16
-datum_zdroj = "git: commit 867eeb41, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 867eeb41, which added the oldest file"
 rodina = ""
 co = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search."
 otazka = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search. Which configurations of the skeleton write a text whose fingerprints lie as close to the manuscript as the manuscript lies to itself?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p1null_jobs.txt](kostra_p1null_jobs.txt).
+Files: [kostra_p1null_jobs.txt](kostra_p1null_jobs.txt).

@@ -3,10 +3,10 @@
 ```toml
 jmeno = "language_model"
 datum = 2026-10-12
-datum_zdroj = "git: commit 8a4d2c30, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 8a4d2c30, which added the oldest file"
 rodina = ""
 co = "Does a stream of letters look like a language?"
-otazka = "Does a stream of letters look like a language? A detector for the breakers of the wheel (RemoteFox, 12 Oct 2026: \"narvat na konec nějaké detektory všech jazyků\"), usable from any script."
+otazka = "Does a stream of letters look like a language? A detector for the breakers of the wheel (RemoteFox, 12 Oct 2026: \"stuff some detectors of all languages in at the end\"), usable from any script."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Does a stream of letters look like a language?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [language_model_run.txt](language_model_run.txt).
+Files: [language_model_run.txt](language_model_run.txt).

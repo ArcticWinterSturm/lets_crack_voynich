@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_setting_figure"
 datum = 2026-10-10
-datum_zdroj = "git: commit b2666a2e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit b2666a2e, which added the oldest file"
 rodina = ""
-co = "Je v textu nastavení řádku, které není nikde zapsané?"
+co = "Is there a line setting in the text that is written nowhere?"
 otazka = "The picture to line_setting.py: does a word agree with its own line more than with the line next to it?"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/line_setting_figure.py"
 skripty = ["scripts/archive/line_setting_figure.py"]
 commit = "b2666a2e"
 verdikt = ""
-vysledek = "U rukou 2 a 3 padá nastavení vlastní každému řádku, které by řídilo polovinu slov a víc: slovo se s vlastním řádkem neshoduje víc než se sousedním (−2,4 až +1,5 odchylky), zasazené nastavení v polovině slov dá u začátku +10,3 až +17,0 a u prvního znaku +6,9 až +10,2. Šev po řádcích nastavený není. Čtvrtinu slov test nevidí. U ruky 1 je u začátků slov stopa +1,6 až +2,1; ruka 5 (78 řádků) +0,6 a −0,4 proti +6 až +9."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je v textu nastavení řádku, které není nikde zapsané?"
+vysledek = "For hands 2 and 3 a setting of its own for every line, which would govern half of the words and more, falls: a word does not agree with its own line more than with a neighbouring one (−2.4 to +1.5 deviations), a planted setting in half of the words gives +10.3 to +17.0 at the start and +6.9 to +10.2 at the first sign. A seam set per line is not there. A quarter of the words the test does not see. For hand 1 there is a trace at the word starts +1.6 to +2.1; hand 5 (78 lines) +0.6 and −0.4 against +6 to +9."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is there a line setting in the text that is written nowhere?"
 fakta = []
 soubory = ["line_setting_figure_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je v textu nastavení řádku, které není nikde zapsané?
+Is there a line setting in the text that is written nowhere?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [line_setting_figure_run.txt](line_setting_figure_run.txt).
+Files: [line_setting_figure_run.txt](line_setting_figure_run.txt).

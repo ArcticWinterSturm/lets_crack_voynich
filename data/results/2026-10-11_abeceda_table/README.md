@@ -3,10 +3,10 @@
 ```toml
 jmeno = "abeceda_table"
 datum = 2026-10-11
-datum_zdroj = "git: commit 252bb35a, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 252bb35a, which added the oldest file"
 rodina = ""
 co = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11."
-otazka = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11. 10. 2026): how often the book writes the sign, where it stands on the wheel of f57v and whether it stands in the column of signs on f66r."
+otazka = "One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11 Oct 2026): how often the book writes the sign, where it stands on the wheel of f57v and whether it stands in the column of signs on f66r."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 One row per sign of the EVA alphabet for the page remotefox_abeceda.md (RemoteFox, 11.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [abeceda_table_run.txt](abeceda_table_run.txt).
+Files: [abeceda_table_run.txt](abeceda_table_run.txt).

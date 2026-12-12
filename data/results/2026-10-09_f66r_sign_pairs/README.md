@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_sign_pairs"
 datum = 2026-10-09
-datum_zdroj = "git: commit d0c2e78e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit d0c2e78e, which added the oldest file"
 rodina = ""
-co = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9."
-otazka = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9. 10. 2026, over a colour print of the leaf: \"they are pairs of settings of the cipher machine, and for that you need pairs\")."
+co = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9."
+otazka = "The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9 Oct 2026, over a colour print of the leaf: \"they are pairs of settings of the cipher machine, and for that you need pairs\")."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = true
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter "Kolo je dešifrovací pomůcka" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9.
+The signs before the lines of f66r taken two by two, as pairs of a setting (the chapter "The wheel is a deciphering aid" of remotefox_analyza_spojeni_dokumentu.md, trial 16; RemoteFox, 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f66r_sign_pairs_run.txt](f66r_sign_pairs_run.txt).
+Files: [f66r_sign_pairs_run.txt](f66r_sign_pairs_run.txt).

@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_signs_under_numbers"
 datum = 2026-10-09
-datum_zdroj = "git: commit 856af14e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 856af14e, which added the oldest file"
 rodina = ""
 co = "Are the signs before the lines of f66r the letters that stand under the numbered signs of the row of f57v?"
-otazka = "Are the signs before the lines of f66r the letters that stand under the numbered signs of the row of f57v? (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; RemoteFox, 9. 10. 2026: a line from the s of ring 4 through the centre ends on sh. Both stand under 171 of the row, in the first quarter and in the third.)"
+otazka = "Are the signs before the lines of f66r the letters that stand under the numbered signs of the row of f57v? (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 7; RemoteFox, 9 Oct 2026: a line from the s of ring 4 through the centre ends on sh. Both stand under 171 of the row, in the first quarter and in the third.)"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Are the signs before the lines of f66r the letters that stand under the numbered signs of the row of f57v?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f66r_signs_under_numbers_run.txt](f66r_signs_under_numbers_run.txt).
+Files: [f66r_signs_under_numbers_run.txt](f66r_signs_under_numbers_run.txt).

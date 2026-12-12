@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_row_folded_figure"
 datum = 2026-10-10
-datum_zdroj = "git: commit f3b5499e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f3b5499e, which added the oldest file"
 rodina = ""
 co = "The row of seventeen of the wheel of f57v folded at its ninth place: every place beside the place that mirrors it (1 and 17, 2 and 16, up to 8 and 10), cut from the scan in all four quarters (the cha…"
-otazka = "The row of seventeen of the wheel of f57v folded at its ninth place: every place beside the place that mirrors it (1 and 17, 2 and 16, up to 8 and 10), cut from the scan in all four quarters (the chapter \"Kolo je dešifrovací pomůcka\" of remotefox_analyza_spojeni_dokumentu.md, trial 19). An instruction of the papal chancery of the 15th century writes the seventeen consonants backwards under themselves and gives the middle, ninth one a sign of its own (Meister 1906, p. 18): a key that needs one row and no second wheel."
+otazka = "The row of seventeen of the wheel of f57v folded at its ninth place: every place beside the place that mirrors it (1 and 17, 2 and 16, up to 8 and 10), cut from the scan in all four quarters (the chapter \"The wheel is a deciphering aid\" of remotefox_analyza_spojeni_dokumentu.md, trial 19). An instruction of the papal chancery of the 15th century writes the seventeen consonants backwards under themselves and gives the middle, ninth one a sign of its own (Meister 1906, p. 18): a key that needs one row and no second wheel."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 The row of seventeen of the wheel of f57v folded at its ninth place: every place beside the place that mirrors it (1 and 17, 2 and 16, up to 8 and 10), cut from the scan in all four quarters (the cha…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f57v_row_folded_figure_run.txt](f57v_row_folded_figure_run.txt).
+Files: [f57v_row_folded_figure_run.txt](f57v_row_folded_figure_run.txt).

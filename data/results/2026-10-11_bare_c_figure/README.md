@@ -3,10 +3,10 @@
 ```toml
 jmeno = "bare_c_figure"
 datum = 2026-10-11
-datum_zdroj = "git: commit 1b18be95, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1b18be95, which added the oldest file"
 rodina = ""
 co = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11."
-otazka = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11. 10. 2026: \"dej mi 10 náhodných výskytů\"). Only loci of paragraph text (P); labels and ring texts are left out, because a c on an illustrated page beside a drawing says something else than a c inside a line of text."
+otazka = "Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11 Oct 2026: \"give me 10 random occurrences\"). Only loci of paragraph text (P); labels and ring texts are left out, because a c on an illustrated page beside a drawing says something else than a c inside a line of text."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Where the book writes a bare c (a c that is not part of ch, sh, cth, ckh, cph, cfh): ten random places in the paragraph text, cut from the scans with their neighbours, for the eye (RemoteFox, 11.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [bare_c_figure_run.txt](bare_c_figure_run.txt).
+Files: [bare_c_figure_run.txt](bare_c_figure_run.txt).

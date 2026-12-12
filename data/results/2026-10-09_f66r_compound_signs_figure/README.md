@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_compound_signs_figure"
 datum = 2026-10-09
-datum_zdroj = "git: commit d2a63e20, který přidal nejstarší soubor"
+datum_zdroj = "git: commit d2a63e20, which added the oldest file"
 rodina = ""
 co = "Two pictures for two hypotheses of RemoteFox about the signs of the text (remotefox_analyza_kola.md, the section on the leaf f66r; 9."
-otazka = "Two pictures for two hypotheses of RemoteFox about the signs of the text (remotefox_analyza_kola.md, the section on the leaf f66r; 9. 10. 2026): the gallows written into a bench (cth, ckh, cph, cfh) is not on the wheel, so it is a compound of other signs; and ain, air, aiin, aiir is one sign each, which is why aiin stands on the wheel."
+otazka = "Two pictures for two hypotheses of RemoteFox about the signs of the text (remotefox_analyza_kola.md, the section on the leaf f66r; 9 Oct 2026): the gallows written into a bench (cth, ckh, cph, cfh) is not on the wheel, so it is a compound of other signs; and ain, air, aiin, aiir is one sign each, which is why aiin stands on the wheel."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Two pictures for two hypotheses of RemoteFox about the signs of the text (remotefox_analyza_kola.md, the section on the leaf f66r; 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f66r_compound_signs_figure_run.txt](f66r_compound_signs_figure_run.txt).
+Files: [f66r_compound_signs_figure_run.txt](f66r_compound_signs_figure_run.txt).

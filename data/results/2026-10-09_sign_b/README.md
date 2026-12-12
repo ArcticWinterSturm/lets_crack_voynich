@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sign_b"
 datum = 2026-10-09
-datum_zdroj = "git: commit 50abaa14, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 50abaa14, which added the oldest file"
 rodina = ""
 co = "Where does the transliteration write `b`, and is it a sign of its own?"
 otazka = "Where does the transliteration write `b`, and is it a sign of its own? (RemoteFox, 9 Oct 2026: on f4v the `b` of line 8 is the stroke that ends `otaiin` and `shtaiin` a few lines lower, that is `n`.)"
@@ -14,7 +14,7 @@ skript = "scripts/archive/analysis/sign_b.py"
 skripty = ["scripts/archive/analysis/sign_b.py"]
 commit = "50abaa14"
 verdikt = ""
-vysledek = "P50: Znak `b` přepisu a `n` se nepotkají ve stejném okolí: `b` stojí jen na konci slova za během `e`, `n` za během `i` · P51: Tři konce slova ve dvou podobách: na čárce `n`, `r`, `m`, na obloučku `b`, `s`, `g`; podobu určuje znak před koncem, jen za `o` stojí obojí"
+vysledek = "P50: The sign `b` of the transcription and `n` do not meet in the same surroundings: `b` stands only at the end of a word after a run of `e`, `n` after a run of `i` · P51: Three word endings in two forms: with a stroke `n`, `r`, `m`, with a small arch `b`, `s`, `g`; the form is determined by the sign before the ending, only after `o` both stand"
 zdroj_vysledku = "docs/fakta/fakta.toml P50; docs/fakta/fakta.toml P51"
 fakta = ["P50", "P51"]
 soubory = ["sign_b_run.txt"]
@@ -24,6 +24,6 @@ vyplneno = "auto"
 
 Where does the transliteration write `b`, and is it a sign of its own?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [sign_b_run.txt](sign_b_run.txt).
+Files: [sign_b_run.txt](sign_b_run.txt).

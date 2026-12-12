@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kostra_p4"
 datum = 2026-10-16
-datum_zdroj = "git: commit 5b336548, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5b336548, which added the oldest file"
 rodina = ""
 co = "Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here)."
 otazka = "Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here). Under which configurations of the skeleton does a reading of the Latin words under the arrow encipher to the Voynich inscription above it, and do as many configurations do so on shuffled wheels and for random targets?"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [kostra_p4_jobs.txt](kostra_p4_jobs.txt).
+Files: [kostra_p4_jobs.txt](kostra_p4_jobs.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_inscription"
 datum = 2026-10-16
-datum_zdroj = "git: commit 5b336548, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5b336548, which added the oldest file"
 rodina = ""
-co = "Nápis latinkou na f66r kostrou kola se stavem (I130)"
+co = "The inscription in Latin alphabet on f66r by the skeleton of the wheel with a state (I130)"
 otazka = "Floor 4 of the stateful breaker with the skeleton of the wheel (kostra.py): the inscription of f66r as a TEST of the hypothesis, not a filter (nothing is ruled out here). Under which configurations of the skeleton does a reading of the Latin words under the arrow encipher to the Voynich inscription above it, and do as many configurations do so on shuffled wheels and for random targets?"
 mira = "nezapsáno"
 nula = "the same on NULL_WHEELS shuffled wheels, and NULL_TARGETS random targets: manuscript words with the glyph lengths of `otcheo daiin chty ykees chem`, grouped 2 + 1 + 2."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_inscription.py"
 skripty = ["scripts/archive/kostra_inscription.py"]
 commit = "5b336548"
 verdikt = "ne"
-vysledek = "ne. 0 z 2 950 272 konfigurací nápis nesloží z žádného čtení pro žádný cíl, 0 hledání nedokončených; u 64 524 konfigurací se část čtení nevejde (víc různých písmen než položek, které píšou). Kontrola: zasazený nápis nalezen 14 011×, minut 0×, v 1 004 větvích zasadit nešlo. Patro 0 kostry (tabulka švu, `seam_constraints.py`, 30 výpisů × 4 způsoby nastavení): celé slovo jako jednotka odříznuté ve všech 120 rodinách aspoň v 1 z 5 rozdělení (81 v 5 z 5), kontrola prošla 115 ze 120; písmeno 0 ze 120 při slepé kontrole."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nápis latinkou na f66r kostrou kola se stavem (I130)"
+vysledek = "ne. 0 of 2,950,272 configurations compose the inscription from any reading for any target, 0 searches unfinished; for 64,524 configurations part of the readings does not fit (more different letters than items that write them). Check: the planted inscription found 14,011×, missed 0×, in 1,004 branches planting was not possible. Tier 0 of the skeleton (the seam table, `seam_constraints.py`, 30 listings × 4 ways of setting): the whole word as a unit cut off in all 120 families in at least 1 of 5 splits (81 in 5 of 5), the check passed in 115 of 120; the letter 0 of 120 in a blind check."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: The inscription in Latin alphabet on f66r by the skeleton of the wheel with a state (I130)"
 fakta = []
 soubory = ["kostra_inscription_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Nápis latinkou na f66r kostrou kola se stavem (I130)
+The inscription in Latin alphabet on f66r by the skeleton of the wheel with a state (I130)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_inscription_run.txt](kostra_inscription_run.txt).
+Files: [kostra_inscription_run.txt](kostra_inscription_run.txt).

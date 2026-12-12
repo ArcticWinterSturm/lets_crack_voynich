@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f57v_centre_languages"
 datum = 2026-10-12
-datum_zdroj = "git: commit f51b8b9c, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f51b8b9c, which added the oldest file"
 rodina = ""
-co = "Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?"
+co = "Are the eight inscriptions in the centre of the wheel a language transcribed sign for letter?"
 otazka = "Are the eight inscriptions in the centre of the wheel on f57v words of a European language written sign for letter? (RemoteFox, 12 Oct 2026: the words on the rings may be cipher words without meaning, but the centre may be the instruction; test it on its own.)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f57v_centre_languages.py"
 skripty = ["scripts/archive/analysis/f57v_centre_languages.py"]
 commit = "f51b8b9c"
 verdikt = "ne"
-vysledek = "ne. V žádné z 60 kombinací jazyk × čtení nedá záměna 6 z 8; nula 0 ze 100 ve 49 kombinacích, nejvýš 15 ze 100; kontrola 10 z 10 všude. Sloupec f66r pod čtením „rodina `a` jeden znak“ dá 12 z 15 ve všech jazycích, ale sedí jen krátká slova z krajů, ne slova s `k`, `t`, `e`: není to jazyk, je to délka slov po tom čtení."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?"
+vysledek = "ne. In none of the 60 combinations of language × reading does a substitution give 6 of 8; null 0 of 100 in 49 combinations, at most 15 of 100; check 10 of 10 everywhere. The column of f66r under the reading \"family `a` one sign\" gives 12 of 15 in all languages, but only short words from the edges fit, not words with `k`, `t`, `e`: it is not a language, it is the length of the words after that reading."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Are the eight inscriptions in the centre of the wheel a language transcribed sign for letter?"
 fakta = []
 soubory = ["f57v_centre_languages_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?
+Are the eight inscriptions in the centre of the wheel a language transcribed sign for letter?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [f57v_centre_languages_run.txt](f57v_centre_languages_run.txt).
+Files: [f57v_centre_languages_run.txt](f57v_centre_languages_run.txt).

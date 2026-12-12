@@ -3,7 +3,7 @@
 ```toml
 jmeno = "kolo_dve_nastaveni"
 datum = 2026-10-10
-datum_zdroj = "git: commit 38dd37bb, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 38dd37bb, which added the oldest file"
 rodina = ""
 co = "nezapsáno"
 otazka = "nezapsáno"
@@ -22,8 +22,8 @@ data_v_gitu = false
 vyplneno = "auto, výsledek nezapsán"
 ```
 
-Co to je: nezapsáno.
+What it is: not recorded.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: `baleni/`, `hlaseni/`, `hlavni/`, `kusy/`, `otoceni/`, `overeni_baleni/`, `overeni_pary/`, `pary/`, `tabulka/`, `uzivatel/`, `zadani_workflow.js`, `zdroj/`.
+Files: `baleni/`, `hlaseni/`, `hlavni/`, `kusy/`, `otoceni/`, `overeni_baleni/`, `overeni_pary/`, `pary/`, `tabulka/`, `uzivatel/`, `zadani_workflow.js`, `zdroj/`.

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "state_tagged_words_figure"
 datum = 2026-10-10
-datum_zdroj = "git: commit f01cd976, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f01cd976, which added the oldest file"
 rodina = ""
 co = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
 otazka = "Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering."
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 Picture to scripts/state_tagged_words.py: what the neighbouring word says, as written and after deciphering.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [state_tagged_words_figure_run.txt](state_tagged_words_figure_run.txt).
+Files: [state_tagged_words_figure_run.txt](state_tagged_words_figure_run.txt).

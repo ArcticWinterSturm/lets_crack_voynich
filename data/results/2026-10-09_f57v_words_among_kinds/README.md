@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_words_among_kinds"
 datum = 2026-10-09
-datum_zdroj = "git: commit c54c91a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit c54c91a4, which added the oldest file"
 rodina = ""
 co = "A first look at the question of RemoteFox of 9."
-otazka = "A first look at the question of RemoteFox of 9. 10. 2026 (remotefox_analyza_kola.md, the chapter of semantic theories): if the whole text is enciphered, what is the cipher aid itself written in? Are the words on the wheel of f57v written like the text of paragraphs, like the labels by drawings, like the texts written in circles, or like none of them?"
+otazka = "A first look at the question of RemoteFox of 9 Oct 2026 (remotefox_analyza_kola.md, the chapter of semantic theories): if the whole text is enciphered, what is the cipher aid itself written in? Are the words on the wheel of f57v written like the text of paragraphs, like the labels by drawings, like the texts written in circles, or like none of them?"
 mira = "For a list of words: the share that stands nowhere else in the book, the share that stands elsewhere more than FEW times, the share that is one word of the pattern (unglued.fits on the word with the free forms merged), the share that starts with o and with q, and the glyphs a word."
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -24,6 +24,6 @@ vyplneno = "auto, výsledek nezapsán"
 
 A first look at the question of RemoteFox of 9.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git. There is no result in FAKTA or in an experiment record that would name the files.
 
-Soubory: [f57v_words_among_kinds_run.txt](f57v_words_among_kinds_run.txt).
+Files: [f57v_words_among_kinds_run.txt](f57v_words_among_kinds_run.txt).

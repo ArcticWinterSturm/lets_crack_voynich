@@ -3,9 +3,9 @@
 ```toml
 jmeno = "kostra_p1"
 datum = 2026-10-16
-datum_zdroj = "git: commit e807ec09, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e807ec09, which added the oldest file"
 rodina = ""
-co = "Kontroly pater kostry v abecedě jednotek (I139)"
+co = "Checks of the skeleton tiers in the alphabet of units (I139)"
 otazka = "Floor 1 of the stateful breaker with the skeleton of the wheel (kostra.py): the fingerprints of the mechanism, without a key search. Which configurations of the skeleton write a text whose fingerprints lie as close to the manuscript as the manuscript lies to itself?"
 mira = "fingerprints.measure, eight of the ten: seam bits, tall after -y -n vs -l, seam across line end, A drift (e -> a along the line), t drift (k -> t), t by run of a class (I101), colour by paragraph A and e; without `q after -y` (the wheel writes no q) and `t drift inside a class` (the planted cipher cannot have it, fingerprints_report_run.txt). Distance = root mean square of the z over the eight, in units of the reference's spread (|z| = NAN_Z where a text cannot have a fingerprint). Reference the pages of the form (B: hands 2 and 3, A: hand 1; kostra.manuscript, q, pf and rs applied) in GROUPS groups by stride; mean and spread over the groups. Threshold: the manuscript against itself, the la…"
 nula = "the same configuration on the shuffled wheel (lamac_sito.shuffled_wheel, same key and settings) and the same branch at k = 0; printed beside, they rule nothing out."
@@ -14,16 +14,16 @@ skript = "scripts/archive/kostra_fingerprints.py"
 skripty = ["scripts/archive/kostra_fingerprints.py"]
 commit = "e807ec09"
 verdikt = "platí"
-vysledek = "platí. Patro 1 (otisky) prošlo ve všech 13 větvích pro otočení po slově i po písmenu (síla 11 až 12 %, stejná jako ve starém čtení). Patro 2 (rozvinutí na místa kola, míra v2 bez pokuty) prošlo ve 13 ze 13: zasazený text 3,23 až 3,93 bitu na písmeno proti nulám 4,02 až 4,54, síla 100 % (jedna větev 75 %). Patro 3 (latinka na řadě, Viterbi) prošlo v 10 ze 13: zasazený text čte 44 až 57 % písmen správně a bity leží pod všemi nulami; neprošly tři větve (7 %, 33 %, a 44 % nad jednou nulou). Ve starém čtení prošlo patro 3 v 7 až 8 ze 13 (I132). Patro 1 odřízne jen 11 až 12 % špatných kroků (to je ta síla), takže se jako síto vynechává; do fronty jdou za hrubou sílu patro 2 nad všemi konfiguracemi (`--all`, 3 072 úloh, přípona `_sb`) a za ním patro 3 (1 776 úloh, bez tří větví švu, jejichž kontrola neprošla)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Kontroly pater kostry v abecedě jednotek (I139)"
+vysledek = "platí. Tier 1 (fingerprints) passed in all 13 branches for a turn per word and per letter (power 11 to 12 %, the same as in the old reading). Tier 2 (unrolling onto places of the wheel, measure v2 without a penalty) passed in 13 of 13: the planted text 3.23 to 3.93 bits per letter against nulls of 4.02 to 4.54, power 100 % (one branch 75 %). Tier 3 (Latin alphabet on the row, Viterbi) passed in 10 of 13: the planted text reads 44 to 57 % of letters correctly and the bits lie below all nulls; three branches did not pass (7 %, 33 %, and 44 % above one null). In the old reading tier 3 passed in 7 to 8 of 13 (I132). Tier 1 cuts off only 11 to 12 % of bad steps (that is its power), so it is left out as a sieve; into the queue go, after the brute force, tier 2 over all configurations (`--all`, 3,072 jobs, suffix `_sb`) and after it tier 3 (1,776 jobs, without the three seam branches whose check did not pass)."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Checks of the skeleton tiers in the alphabet of units (I139)"
 fakta = []
 soubory = ["kostra_p1_jobs.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Kontroly pater kostry v abecedě jednotek (I139)
+Checks of the skeleton tiers in the alphabet of units (I139)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data was moved (29 Oct 2026, phase D1): question, measure, null and check from the script docstring, result and verdict from the FAKTA lines and experiment records that the files name, date and commit from git.
 
-Soubory: [kostra_p1_jobs.txt](kostra_p1_jobs.txt).
+Files: [kostra_p1_jobs.txt](kostra_p1_jobs.txt).
