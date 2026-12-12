@@ -18,7 +18,7 @@
 
 The hypothesis of the wheel theory says that the aid gives out one bucket per unit of input: beginning, core, ending. None of the five existing [forms of the text](../distributed/korpusy/korpusy.md) has such a unit. The text as written has merged words of two buckets (`chedyqokal`) and the cuts on the contrary produce units that are not buckets (`l`, `ol` cut off from a word). The bucket corpus is the sixth form. It has one rule with two directions:
 
-- **A word of two buckets is split.** The finished [cut into standalone words](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova) (layer `standing`) is taken: a word outside the pattern is split only when it is wholly a chain of words that the manuscript writes standalone at least ten times. No new cut was written.
+- **A word of two buckets is split.** The finished [cut into standalone words](../distributed/korpusy/korpusy.md#split-into-standalone-words) (layer `standing`) is taken: a word outside the pattern is split only when it is wholly a chain of words that the manuscript writes standalone at least ten times. No new cut was written.
 - **A piece that is not a bucket is glued to its neighbour.** A piece is a word without a core that the manuscript writes mostly together with the next word.
 
 On top of this a sample of **dense text only**: lines of paragraphs that are not interrupted by a drawing. It is not a layer, it is a selection of lines; the form can be measured on the whole text and on the dense one only.

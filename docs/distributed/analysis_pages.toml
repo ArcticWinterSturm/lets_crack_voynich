@@ -22,7 +22,7 @@ poznamka = "source of truth for FAKTA; docs/FAKTA.md is rendered from it"
 
 [[stranka]]
 soubor = "remotefox/remotefox_sifra_zjisteni.md"
-kotva = "ram-sev-a-krok-v-abecede-kola-21-10"
+kotva = "frame-seam-and-step-in-the-wheel-alphabet-21-oct"
 druh = "wiki"
 vysledky = ["seam_table_canon"]
 fakta = ["I145", "I90"]
@@ -30,7 +30,7 @@ poznamka = "his page; it also carries the image images/teorie/sev_jako_tabulka_k
 
 [[stranka]]
 soubor = "VLASTNOSTI.md"
-kotva = "sev-mezi-slovy"
+kotva = "seam-between-words"
 druh = "wiki"
 vysledky = ["seam_table_canon", "seam_without_state"]
 fakta = ["I145", "I214"]
@@ -38,7 +38,7 @@ poznamka = "the controller changes it in batches (voynich-provoz, Decision-makin
 
 [[stranka]]
 soubor = "docs/smer.md"
-kotva = "kde-jsme"
+kotva = "where-we-are"
 druh = "wiki"
 vysledky = ["seam_table_canon", "wheel_coverage_bound", "i_state_mark"]
 fakta = ["I145", "I188", "I220"]
@@ -46,7 +46,7 @@ poznamka = ""
 
 [[stranka]]
 soubor = "remotefox/remotefox_analyza_kola_pokusy.md"
-kotva = "je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte"
+kotva = "is-a-group-of-marks-with-a-word-an-example-of-the-seam-rule-and-how-is-the-group-read"
 druh = "log"
 vysledky = ["seam_table_canon"]
 fakta = ["I90"]

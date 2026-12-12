@@ -4,7 +4,7 @@ Basis: `VLASTNOSTI.md`, `docs/FAKTA.md` (all of it), `docs/distributed/korpusy/j
 
 ## 0. What I say beforehand
 
-No language construction by itself gives constraint 3 (zero word linkage). The reason is general: any spelling that converts a text in the order of speech unit by unit and always in the same way preserves the linkage, whether the unit is a word, a syllable, a sound or a morpheme. Smaller units even have it stronger (syllables 0.45–0.59, letters 0.58; [FAKTA L](../FAKTA.md#l-sifry-a-generatory-co-se-zkouselo), F9). The direction "units smaller than a word" therefore worsens constraint 3, it does not improve it.
+No language construction by itself gives constraint 3 (zero word linkage). The reason is general: any spelling that converts a text in the order of speech unit by unit and always in the same way preserves the linkage, whether the unit is a word, a syllable, a sound or a morpheme. Smaller units even have it stronger (syllables 0.45–0.59, letters 0.58; [FAKTA L](../FAKTA.md#l-ciphers-and-generators-what-was-tried), F9). The direction "units smaller than a word" therefore worsens constraint 3, it does not improve it.
 
 Five ways remain in which there can be a language under the text and the linkage still not come out. Every candidate below uses one of them and I write which.
 
@@ -73,7 +73,7 @@ rgyal  [ ][r][g][y][a][l]
 
 Against the Voynich: `[q][o][l][k][ch][e][d][y]`; `k` → `ok` → `qok` according to the last sign of the previous word (D2) is the same kind of rule as `gi/kyi/gyi`.
 
-**Constraints.** 1 yes. 2 yes (Tibetan in Wylie transcription has a high positional rigidity in the corpus and a seam of 0.25, [FAKTA M](../FAKTA.md#m-sito-faktu-scripts-archive-facts-py-tests-archive-test-facts-py)). A seam governed by a sign and a forward direction yes (D5, D6). 7 yes. **3 no**: Tibetan passes only 6 of 18 and has a strong syllable linkage. **4 no**: translated literature is full of formulae. In Tibetan the seam is carried by ten particles; in the Voynich it is carried even by words that occur once (D7), and that excludes the "particle" type and leaves only the "consonant jump" type as in Korean.
+**Constraints.** 1 yes. 2 yes (Tibetan in Wylie transcription has a high positional rigidity in the corpus and a seam of 0.25, [FAKTA M](../FAKTA.md#m-fact-sieve-scripts-archive-facts-py-tests-archive-test-facts-py)). A seam governed by a sign and a forward direction yes (D5, D6). 7 yes. **3 no**: Tibetan passes only 6 of 18 and has a strong syllable linkage. **4 no**: translated literature is full of formulae. In Tibetan the seam is carried by ten particles; in the Voynich it is carried even by words that occur once (D7), and that excludes the "particle" type and leaves only the "consonant jump" type as in Korean.
 
 **Language and route.** Neither Tibetan nor Korean is in Europe. The principle of a syllable block with bins could have been seen by a Franciscan or a merchant on the way to the khans ('Phags-pa is on Mongol seals and paizas). The language under it would have to be monosyllabic, or the scribe would divide a European language into syllables.
 

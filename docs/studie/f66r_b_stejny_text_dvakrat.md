@@ -7,7 +7,7 @@ A feasibility study, 16 Oct 2026 05:00. An idea of RemoteFox (`TODO.md`, f66r, p
 - Block = a word of the left column + its lines ([transcription from paper](../../remotefox/remotefox_f66r_alt_prepis.md)): 15 blocks, 13 pairs + 2 triples (`qor` f66r.54–56, `ykaly` f66r.69–71) = 32 lines (ZL f66r.50–81), **19 pairs of lines**.
 - Words per line 3 to 12 (average 9.2), 293 words, 4.61 glyphs per word (merged). **Only 3 pairs of 19 have the same number of words**; columns (word k against word k) 152.
 - f66r is hand 5 (`$H=5`): it is not in the corpus of the reverse solver (hands 2 and 3).
-- Already measured: [experiment 24](../../remotefox/remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) (22,154 variations of seven crackers, a line of a block → the second line: nothing; in 158 columns not once the same word; the check passed).
+- Already measured: [experiment 24](../../remotefox/remotefox_analyza_spojeni_dokumentu.md#experiment-24-two-lines-of-a-block-as-the-same-text-through-two-settings-of-two-wheels) (22,154 variations of seven crackers, a line of a block → the second line: nothing; in 158 columns not once the same word; the check passed).
 
 ## 2. The space of configurations and tests
 

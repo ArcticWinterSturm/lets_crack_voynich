@@ -5,7 +5,7 @@ Written 2 Oct 2026. Three things that cannot be computed from the transcription 
 In brief:
 
 1. **Plant pieces with the same label are not similar.** Of 19 pairs with the same word 3 are similar, of 19 random pairs 4.
-2. **[The signs in the column on f66r](rada_znacek.md#f66r-stejne-znaky-poradi-neprukazne) stand by lines of text, almost one per line, but have nothing to do with the line.** They are neither the first letters of lines nor letters from the lines.
+2. **[The signs in the column on f66r](rada_znacek.md#f66r-the-same-signs-the-order-inconclusive) stand by lines of text, almost one per line, but have nothing to do with the line.** They are neither the first letters of lines nor letters from the lines.
 3. **Of the ten strongest [parallel places](../gramatika/PARALELY.md) none looks like a copy.** Three are "maybe", seven nothing.
 
 ## 1. Are plant pieces with the same label similar?
@@ -165,7 +165,7 @@ In the lower half (lines 18–32) there are 17 signs for 15 lines, that is, two 
 
 From line 23 down the signs stand somewhat higher than the line and the assignment may be shifted by one line.
 
-[The words in the left column](rada_znacek.md#sloupec-slov-na-f66r) have a step of their own, roughly one per two lines (spacing 130–180 points of the scan, lines 60–80). They do not keep to the lines exactly: five of fifteen stand between two lines. They pay no regard to the gaps between paragraphs.
+[The words in the left column](rada_znacek.md#the-column-of-words-on-f66r) have a step of their own, roughly one per two lines (spacing 130–180 points of the scan, lines 60–80). They do not keep to the lines exactly: five of fifteen stand between two lines. They pay no regard to the gaps between paragraphs.
 
 ### Table
 

@@ -4,7 +4,7 @@ The write-ups are shortened to the data (result, numbers, limits, files). The fu
 
 The wheel on f57v and the folio f66r are one piece of parchment, and the folio uses signs that exist nowhere else than on the wheel. The page tries out theories about how the two belong together. The numbers and limits are in the file [remotefox_analyza_kola_pokusy.md](remotefox_analyza_kola_pokusy.md) and in `docs/pozorovani/`.
 
-From 2 Nov 2026 the wheel is read differently in two places ([reading table](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), rows 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` provisionally `s?` instead of `r?`, and the `dar` of the fourth ring as `d` `as` (36 items instead of 35). The experiments and theories here are from October and stand on the reading of that time; this concerns most of all "there is no `s` in the row" (experiment 27) and `dary` as `y` `dar` (theory 22: `y` `d` `as` does not give the word `dary`, and the whole words of the column on the wheel have been two since then, `saiin` and `saly`).
+From 2 Nov 2026 the wheel is read differently in two places ([reading table](remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription), rows 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` provisionally `s?` instead of `r?`, and the `dar` of the fourth ring as `d` `as` (36 items instead of 35). The experiments and theories here are from October and stand on the reading of that time; this concerns most of all "there is no `s` in the row" (experiment 27) and `dary` as `y` `dar` (theory 22: `y` `d` `as` does not give the word `dary`, and the whole words of the column on the wheel have been two since then, `saiin` and `saly`).
 
 ## The wheel is a decryption aid: how to use it
 
@@ -42,7 +42,7 @@ None of this is measured.
 
 - **Two discs:** the row has 17 places in a fixed order, the fourth ring almost the same signs differently; letter for letter gives only a transcription (experiments 2 to 4).
 - **Four numbered signs of the row (169 to 172):** two signs of a word under the same number in different quadrants are six words out of fifteen, all under 171; after dealing the signs 28 times out of 2000 ([experiment 7](#experiment-7-letters-under-numbers-and-signs-before-the-lines-of-the-folio)).
-- **The sign of the line as a setting** did not work out ([experiment 4](#experiment-4-albertis-second-method-step-by-step-on-the-folio)); the sign as a number of words further on ([theory 20](#theory-20-sign-as-a-count)) fits for three words of the column, for seven it does not; reading along a ray across several discs did not work out ([What the turning showed](#what-the-turning-showed)).
+- **The sign of the line as a setting** did not work out ([experiment 4](#experiment-4-alberti-s-second-method-step-by-step-on-the-folio)); the sign as a number of words further on ([theory 20](#theory-20-sign-as-a-count)) fits for three words of the column, for seven it does not; reading along a ray across several discs did not work out ([What the turning showed](#what-the-turning-showed)).
 - **Not tried:** more signs for one letter, words without meaning at the starts, shuffling within a line, cases instead of tenses.
 
 **Limits:** the row has the alphabet four times; `ch`, `sh`, `a`, `q` are not on the rings of signs at all and `e` only at the sixteenth place of the row, so the inside of a word cannot come from the disc.

@@ -71,7 +71,7 @@ Struck out against the text as it is written; after the splitting of merged word
 - **A letter or a small unit per word, the rest chosen by the scribe** ○ (F24, F25, F27, F28): fits the preference of the sheet; against it the capacity and the fact that parts of the word do not carry order. What remains is a table with more than half nulls, changed by sheets.
 - **Sparse cipher with fixed spacing (kralyk)** ○ narrowed: what remains is a skip by the whole word, a constant skip.
 - **Script with three or more forms per letter** ○; **grid changed by sheets, wheel only by sheets** ○ (E24, E25): the test has no power; **fixed prescription at hand 2** ○ weak (F18, P41); **weak message in a small part of words** ○.
-- **Latin script on the row of seventeen** ○ (RemoteFox, 13 and 26 Oct 2026; not measured as a whole, the first test is wave 1; step +1 along the row I146 and the inscription on f66r I164 tried a different form): a letter on the row (input, never output) → counter-sign on the second alphabet → the whole item, half (thread, ruler) or a sign of ring 1 or 3 by a rule (graph of figures); setting from the signs before the lines, different on each page; during a line at most a quarter turn. The seam after `-o` goes to three places of the row right after `o` (3.91 / 3.39 / 5.60 times, 460 pairs); `-y` → `qo` and `-s`, `-r` → `a` the row does not explain. [Theory page](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
+- **Latin script on the row of seventeen** ○ (RemoteFox, 13 and 26 Oct 2026; not measured as a whole, the first test is wave 1; step +1 along the row I146 and the inscription on f66r I164 tried a different form): a letter on the row (input, never output) → counter-sign on the second alphabet → the whole item, half (thread, ruler) or a sign of ring 1 or 3 by a rule (graph of figures); setting from the signs before the lines, different on each page; during a line at most a quarter turn. The seam after `-o` goes to three places of the row right after `o` (3.91 / 3.39 / 5.60 times, 460 pairs); `-y` → `qo` and `-s`, `-r` → `a` the row does not explain. [Theory page](remotefox_teorie.md#latin-script-on-the-row-the-encryption-procedure).
 
 ### Procedure without readable content
 
@@ -107,7 +107,7 @@ A foothold from outside: [a plant drawn twice](docs/reserse/pharma_herbal_matche
 
 ## Appendix: overview of hypotheses with their state
 
-The overview is in the sections above: ✖ in What it is not, ▽ in What failed only weakly, ○ and ▲ in What stays in play. The counts "N measures of 36" are read with the caveat A46: a text from a chain of manuscript signs has 17 to 23 by itself, the scale measures to a large extent the shape of the word ([which measures hold in which form](docs/distributed/korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe)). Full table: [archive](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
+The overview is in the sections above: ✖ in What it is not, ▽ in What failed only weakly, ○ and ▲ in What stays in play. The counts "N measures of 36" are read with the caveat A46: a text from a chain of manuscript signs has 17 to 23 by itself, the scale measures to a large extent the shape of the word ([which measures hold in which form](docs/distributed/korpusy/miry.md#which-measures-hold-in-which-form)). Full table: [archive](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
 
 ## Rules for working with hypotheses
 

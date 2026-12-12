@@ -20,8 +20,8 @@ The corpus is the first box of the [measurement system](../distributed/system.md
 | `letters` | strips the sign before the first word of a line or paragraph when the rest stands inside lines at least five times and ten times more often than the whole word | 1,125 words | the same rule on the second word of a line: 2.1% |
 | `careful` | splits a fused word, only pieces that the manuscript also writes separately | 6,929 words | `docs/pozorovani/odlity_korpus.md`: 85 to 90% of boundaries correct |
 | `loose` | splits every word that can be split into two words of the pattern | 9,297 words | ibid.: 82 to 95%, also cuts beside |
-| `standing` | from 5 Oct: splits a word outside the pattern only when it is wholly a chain of words that the manuscript writes standalone at least ten times; does not stop at two pieces. The form "into standalone words" in the measurement system | 4,522 words | [corpora](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova): glued pairs of words of the pattern it returns correctly in 74.0%, otherwise splits 9.3%, leaves whole 12.0% |
-| `pieces` | from 5 Oct: splits every word outside the pattern into words of the pattern to the end. Study only, does not belong to the measurement: after it the vocabulary of the manuscript comes out the same as the vocabulary of its shuffled signs | 10,668 words | [corpora](../distributed/korpusy/korpusy.md#rozdeleny-do-konce-jen-studie): glued pairs it returns correctly in 93.7%; it failed the check with text without words (`docs/FAKTA.md` A45) |
+| `standing` | from 5 Oct: splits a word outside the pattern only when it is wholly a chain of words that the manuscript writes standalone at least ten times; does not stop at two pieces. The form "into standalone words" in the measurement system | 4,522 words | [corpora](../distributed/korpusy/korpusy.md#split-into-standalone-words): glued pairs of words of the pattern it returns correctly in 74.0%, otherwise splits 9.3%, leaves whole 12.0% |
+| `pieces` | from 5 Oct: splits every word outside the pattern into words of the pattern to the end. Study only, does not belong to the measurement: after it the vocabulary of the manuscript comes out the same as the vocabulary of its shuffled signs | 10,668 words | [corpora](../distributed/korpusy/korpusy.md#split-to-the-end-study-only): glued pairs it returns correctly in 93.7%; it failed the check with text without words (`docs/FAKTA.md` A45) |
 | `merged` | merges free variants (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`) | on reading | section 2 in `EXPERIMENTY.md` |
 
 The signs of a line are taken by how many times more often they begin the first word of a line than a word inside: `s` 4.9 times, `y` 4.8 times, `t` 3.6 times, `p` 2.7 times, `d` 2.2 times. For a paragraph `p` 93 times, `f` 18 times, `t` 13 times, `k` 3 times. Examples: `yshey` → `shey`, `dchar` → `char`, `schey` → `chey`; `pcheol` → `cheol`, `tchor` → `chor`.
@@ -63,7 +63,7 @@ The whole manuscript, as transcribed (without merging): 8,291 different words an
 | `pieces`, `standing` | the word after the cut to the end and after the cut into standalone words, pieces separated by a space |
 | `pieces_stem`, `standing_stem` | the same on the word without the extra sign |
 
-The old 26 columns are byte for byte the same after adding the new ones. Description of the new columns and of the samples of continuous and interrupted text: [corpora, lines interrupted by a drawing](../distributed/korpusy/korpusy.md#radky-prerusene-kresbou).
+The old 26 columns are byte for byte the same after adding the new ones. Description of the new columns and of the samples of continuous and interrupted text: [corpora, lines interrupted by a drawing](../distributed/korpusy/korpusy.md#lines-interrupted-by-a-drawing).
 
 ## How to read
 

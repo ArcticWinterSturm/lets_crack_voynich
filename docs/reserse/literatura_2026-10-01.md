@@ -112,7 +112,7 @@ I found nothing by Emma May Smith, Marco Ponzi, Koen Gheuens or Feaster directly
 - **Reddy & Knight 2011** [V]: binomial lengths are also had by Arabic (Buckwalter) and English without vowels → an abjad; the predictability of letters "similarly to Pinyin". Zandbergen (a4_word.html) [V]: texts without vowels have a much higher entropy than Voynich.
 
 ### Verdict
-**Known.** "A word = a syllable with slots" is Stolfi 1997–2002, "like Roman numerals / a codebook" Tiltman 1967 and Stolfi 2000, slots Zattera 2022. Our G5 and [section M](../FAKTA.md#m-sito-faktu-scripts-archive-facts-py-tests-archive-test-facts-py) ("only classical Chinese in pinyin gets into the range") is a quantitative **replication of Stolfi 2002 by a different measure** and must be stated together with the counterargument of R&T (a closed inventory, the order); that, by the way, our section M confirms ("Chinese … no seam and a strong linkage"). **New in our work:** the breadth of the comparison (503 texts, 84 groups) and the measures of endings; the thesis itself not.
+**Known.** "A word = a syllable with slots" is Stolfi 1997–2002, "like Roman numerals / a codebook" Tiltman 1967 and Stolfi 2000, slots Zattera 2022. Our G5 and [section M](../FAKTA.md#m-fact-sieve-scripts-archive-facts-py-tests-archive-test-facts-py) ("only classical Chinese in pinyin gets into the range") is a quantitative **replication of Stolfi 2002 by a different measure** and must be stated together with the counterargument of R&T (a closed inventory, the order); that, by the way, our section M confirms ("Chinese … no seam and a strong linkage"). **New in our work:** the breadth of the comparison (503 texts, 84 groups) and the measures of endings; the thesis itself not.
 
 ---
 

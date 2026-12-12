@@ -2,7 +2,7 @@
 
 ## The idea
 
-The [theory page](../../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) describes a concrete machine: Latin lies on a row of seventeen places (the plaintext side), a letter is converted through the wheel into the script of the book on ring 1, or on rings 1 and 3, and the wheel is turned to the page, possibly also to the line. If this is it, the manuscript must look like a language under the right key and turn.
+The [theory page](../../../remotefox/remotefox_teorie.md#latin-script-on-the-row-the-encryption-procedure) describes a concrete machine: Latin lies on a row of seventeen places (the plaintext side), a letter is converted through the wheel into the script of the book on ring 1, or on rings 1 and 3, and the wheel is turned to the page, possibly also to the line. If this is it, the manuscript must look like a language under the right key and turn.
 
 ## How
 
@@ -42,6 +42,6 @@ In this form (letter = item, turn only with the page and line) the wheel does no
 - Script: `scripts/archive/lamac_teorie.py`.
 - Printouts: `data/pool/lamac_teorie_*_run.txt`.
 - FAKTA: I123 in the [measurement tables](../../FAKTA.md).
-- Write-ups: [machine by the theory](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), table by runs on the [cracker page](../bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
+- Write-ups: [machine by the theory](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), table by runs on the [cracker page](../bruteforcer.md#machine-by-the-theory-first-verdicts-with-a-passed-check).
 
 Status: **done** (14 to 16 Oct; the runs after the cracker fix of 15 Oct hold).

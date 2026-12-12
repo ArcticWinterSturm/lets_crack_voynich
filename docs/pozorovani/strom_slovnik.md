@@ -89,6 +89,6 @@ A note on the check: dealing prefixes "by the rule" is only one of the possible 
 ## Where it is in the project
 
 - A similar idea ("a code from coordinates", "a codebook with tables by sheets") is discussed by `HYPOTEZY.md`, the section "Many tables that alternate by sheets".
-- Why writing in the order of speech does not work: `VLASTNOSTI.md`, the section ["Word order"](../../VLASTNOSTI.md#poradi-slov), and `docs/pozorovani/poradi_slov.md`.
+- Why writing in the order of speech does not work: `VLASTNOSTI.md`, the section ["Word order"](../../VLASTNOSTI.md#word-order), and `docs/pozorovani/poradi_slov.md`.
 - How the start of a word is governed by its neighbour: `docs/pozorovani/hranice_slov.md`.
 - The numbers are in `docs/FAKTA.md`, section L.

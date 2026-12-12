@@ -41,7 +41,7 @@ The words come from the transcription as it is written; nothing is cut or merged
 
 Readings with an illegible sign are left out. Rare signs keep their code (`@169;`).
 
-An example from the wheel on f57v: the transcription has `sal,y` at the beginning of the first ring, so on that page `sal`, `y` and `saly` are only possible. [On the wheel we read `saly`](../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis); in the tool `saly` has five pages, four for certain and f57v possibly.
+An example from the wheel on f57v: the transcription has `sal,y` at the beginning of the first ring, so on that page `sal`, `y` and `saly` are only possible. [On the wheel we read `saly`](../remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription); in the tool `saly` has five pages, four for certain and f57v possibly.
 
 ## Numbers
 

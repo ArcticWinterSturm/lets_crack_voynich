@@ -42,6 +42,6 @@ A sign next to a word is not a setting of the wheel from which the word is read,
 - Scripts: `scripts/archive/wheel_pair_solver.py`, `scripts/archive/wheel_pair_solver_null.py`.
 - Dumps: `data/results/2026-10-12_wheel_pair_solver/wheel_pair_solver_run.txt`, `data/results/2026-10-12_wheel_pair_solver_null/wheel_pair_solver_null_run.txt`.
 - FAKTA: I100 in the [measurement tables](../../FAKTA.md).
-- Write-up: [setting the wheel by a sign](../../../remotefox/remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej).
+- Write-up: [setting the wheel by a sign](../../../remotefox/remotefox_analyza_kola_pokusy.md#does-some-setting-of-the-wheel-make-the-word-next-to-a-sign-by-that-sign).
 
 State: **done** (12 Oct).

@@ -28,8 +28,8 @@ The whole line lives in one sector of the wheel, roughly 183-269°, on rings 1 a
 ## The sector, the quadrants and the centre of the wheel
 
 - The sector lies across the boundary of quadrants 3 and 4 (quadrant 4 starts at 219.85°): `karody` 183°, `okeey` 202° in quadrant 3; `qokar`, `sheky`, `oteeody` in quadrant 4. `qokar` is 2.5° past the boundary.
-- According to RemoteFox's reading of the centre ([wheel analysis, transition graph](../../remotefox/remotefox_analyza_kola.md#prechodovy-graf-stredu), [hands and views of the figures](../../remotefox/remotefox_analyza_kola.md#ruce-a-pohledy-postav)), the views of the figures give the chain 1 → 2 → 3 → 4 → 3, ending in a loop 3 ↔ 4; the arc between 3 and 4 is the inscription `olkeedal`. Line 5 keeps right to this boundary.
-- Rays of the inscriptions ([lines from the centre through the inscriptions](../../remotefox/remotefox_analyza_kola.md#cary-ze-stredu-skrz-napisy)): `ocfhor okear` (the only inscription with a bench, transition 4 → 2) points along the line from the centre at `qokar` (225.5°), by the axis of the word at `okal` and `sheky` (236°). `aralarar` → `sh` (57°), `arkaldy` → `soeos` (327°), `okeely` → `dkals` / `oty`, `pchchy`.
+- According to RemoteFox's reading of the centre ([wheel analysis, transition graph](../../remotefox/remotefox_analyza_kola.md#transition-graph-of-the-centre), [hands and views of the figures](../../remotefox/remotefox_analyza_kola.md#hands-and-gazes-of-the-figures)), the views of the figures give the chain 1 → 2 → 3 → 4 → 3, ending in a loop 3 ↔ 4; the arc between 3 and 4 is the inscription `olkeedal`. Line 5 keeps right to this boundary.
+- Rays of the inscriptions ([lines from the centre through the inscriptions](../../remotefox/remotefox_analyza_kola.md#lines-from-the-centre-through-the-inscriptions)): `ocfhor okear` (the only inscription with a bench, transition 4 → 2) points along the line from the centre at `qokar` (225.5°), by the axis of the word at `okal` and `sheky` (236°). `aralarar` → `sh` (57°), `arkaldy` → `soeos` (327°), `okeely` → `dkals` / `oty`, `pchchy`.
 
 ## Repetition and trigger
 

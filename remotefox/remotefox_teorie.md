@@ -10,7 +10,7 @@ This page states the theory in full and in a way that it can be measured by: wha
 
 ![The wheel on f57v, scan with Latin script above every word](images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
-(Since 2 Nov 2026 the wheel is read differently in two places ([table of readings](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), lines 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` tentatively `s?` instead of `r?`, `dar` of the fourth ring as `d` `as` (36 items instead of 35).)
+(Since 2 Nov 2026 the wheel is read differently in two places ([table of readings](remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription), lines 12 and 14): the twelfth place of the row and the sign of the fourth ring after `ar` `o` tentatively `s?` instead of `r?`, `dar` of the fourth ring as `d` `as` (36 items instead of 35).)
 
 Four rings around the center with four figures, read clockwise. Ring 2 is the row of seventeen signs four times around (68 places), ring 4 has the same signs once in a different order, rings 1 and 3 are words and groups of marks. The beak `v` stands on every ring, on the row four times (place 5). Outside the circle at the top left is `dairal`, it begins directly above the beak of ring 1 (309.5°). The beak of ring 1 (308.25°), the beak of ring 4 (305 to 309°) and the beginning of quadrant 1 (308.55°) lie on one ray: **the drawn position is the zero one**, the pointers of the inner and the outer disc aim at each other. The quadrants are not equal (97.7 / 89.0 / 84.7 / 88.7°), the boundaries of three of four pass through a word of ring 1; so one counts by places of the row, not by degrees, with a tolerance of one place (5.3°).
 
@@ -21,7 +21,7 @@ For agents the canonical view of the wheel is the scan unrolled by angle, by qua
 ![The wheel f57v unrolled by angle, quadrant 3 (135.20° to 219.85°)](images/teorie/f57v_strips_q3.jpg)
 ![The wheel f57v unrolled by angle, quadrant 4 (219.85° to 308.55°)](images/teorie/f57v_strips_q4.jpg)
 
-> !! In detail: [where we read the wheel differently than the transcription](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [the row of seventeen](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [rings 1 and 3](remotefox_analyza_kola.md#prstence-1-a-3-rewrite-rules) · [center](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r) · [transcription of f66r from paper](remotefox_f66r_alt_prepis.md). The angles of all signs from the scan: `box.sources.wheel`.
+> !! In detail: [where we read the wheel differently than the transcription](remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription) · [the row of seventeen](remotefox_analyza_kola.md#rings-2-and-4-signs) · [rings 1 and 3](remotefox_analyza_kola.md#rings-1-and-3-rewrite-rules) · [center](remotefox_analyza_kola.md#centre-four-figures-and-eight-inscriptions) · [f66r](remotefox_analyza_kola.md#folio-opposite-the-wheel-f66r) · [transcription of f66r from paper](remotefox_f66r_alt_prepis.md). The angles of all signs from the scan: `box.sources.wheel`.
 
 ## Latin script on the row: the encryption procedure
 

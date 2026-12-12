@@ -6,7 +6,7 @@ Idea (a) of RemoteFox, 16 Oct 2026 ~05:00 (`TODO.md`, "Three RemoteFox ideas on 
 
 | | text | locus / source | length |
 |---|---|---|---|
-| inscription in Latin letters | `u en mue clef` (provisionally); forum `den mus del` | scan only, in ZL it is not a locus; [chapter](../../remotefox/remotefox_analyza_kola.md#napis-latinkou-u-kresby-dvou-kol-na-f66r-u-en-mue-clef) | 3 words under the arrow, 10 letters, 7 distinct (`e` 3×, `u` 2×) |
+| inscription in Latin letters | `u en mue clef` (provisionally); forum `den mus del` | scan only, in ZL it is not a locus; [chapter](../../remotefox/remotefox_analyza_kola.md#inscription-in-latin-letters-by-the-drawing-of-two-wheels-on-f66r-u-en-mue-clef) | 3 words under the arrow, 10 letters, 7 distinct (`e` 3×, `u` 2×) |
 | reading of letters | 1. `jen aen alen uen clen aien dan len` (+ `-u`), 2. `mvo muo mus mua mue`, 3. `glep glef clef clep del` | table in the chapter | 15 × 4 × 5 = 300 readings (`v` = `u`, added `den`) |
 | inscription above it | `otcheo,daiin.chty.ykees,cheg` (`g` = `m`) | `<f66r.82,@Lx>` in `data/ZL3b-n.txt`, "text above female figure" | 5 words, 20 glyphs (`GLYPHS`) |
 | piece above the Latin letters | `otcheo daiin chty` (the left part above the circles, under `otcheo` an arrow) | ibid. | 3 words, 5 + 4 + 3 = 12 glyphs |
@@ -16,7 +16,7 @@ Three words in Latin letters under three words on the left: the word-to-word ali
 ## 2. What the theory itself says about it
 
 - `remotefox_analyza_kola.md`, the chapter above: a hypothesis (12 Oct), "where the key changes in it"; only `m` and `mue clef` are certain; the sentence stands on three disputed letters; point 4 "what would decide" is exactly this test ("the only place of the book where the cipher and its reading stand together").
-- [`remotefox_analyza_kola.md`, "Inscription in Latin letters at the drawing of two wheels on f66r"](../../remotefox/remotefox_analyza_kola.md#napis-latinkou-u-kresby-dvou-kol-na-f66r-u-en-mue-clef): the same, state "hypothesis"; `remotefox_analyza_spojeni_dokumentu.md`, the experiment on the drawing below: the wheel as two wheels in two bands, the drawn position is not special.
+- [`remotefox_analyza_kola.md`, "Inscription in Latin letters at the drawing of two wheels on f66r"](../../remotefox/remotefox_analyza_kola.md#inscription-in-latin-letters-by-the-drawing-of-two-wheels-on-f66r-u-en-mue-clef): the same, state "hypothesis"; `remotefox_analyza_spojeni_dokumentu.md`, the experiment on the drawing below: the wheel as two wheels in two bands, the drawn position is not special.
 - `remotefox_teorie.md`, "Latin letters on the row": Latin letters 17 places (`a b c d e f g i l m n o p r s t v`), a word carries 2 to 3 letters. Here 10 letters in 3 words = 3.3 letters per word, 1.2 glyphs per letter.
 
 ## 3. The space

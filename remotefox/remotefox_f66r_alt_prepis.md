@@ -79,7 +79,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 - **A curly bracket is an uncertain reading:** `{o/a}` is `o`, or `a`.
 - **A comma is an uncertain space,** the same as in the ZL transcription.
 - **`|p|` is a tall letter at the start of a paragraph.** It stands at three paragraphs that start with the sign `p`. The two paragraphs that start with `t` (`to(cph)eey`, `todeeey`) do not have it.
-- **`169`, `172` and `195` are signs that the ZL transcription keeps only under a number** (`@169;`). The first two also stand in the [row on the wheel](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti).
+- **`169`, `172` and `195` are signs that the ZL transcription keeps only under a number** (`@169;`). The first two also stand in the [row on the wheel](remotefox_analyza_kola.md#second-ring-the-row-of-seventeen).
 - **A line after `#` is RemoteFox's note,** not text of the folio.
 
 ## How it differs from the ZL transcription
@@ -104,7 +104,7 @@ Crops from the scan, enlarged three times. Under each, in blue the ZL reading an
 - **`p` against `f`:** `qo{p/f}(ch)y` against `qopchy` (line 11).
 - **Bench, or two `e`, or `a`:** `ok{ee/(ch)}y` against `okeey` (line 9) and `k{a/(ch)}ody` against `kchody` (line 8).
 - **A rare sign, or `e`:** ZL has in line 10 a rare sign `{ckhh}` in the word `ch{ckhh}y`; RemoteFox reads there an ordinary `(ckh)` and after it `e`, so `(ch)(ckh)ey`.
-- **Notes in the transcription about the whole shape:** `(cth)dy` looks to him like `etedy` and `(ch)(cph)eor` like `(ch)epeeor`. That is a reading in which the bench is a pair of `e` and the gallows stands between them ([gallows in a bench as a compound](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)).
+- **Notes in the transcription about the whole shape:** `(cth)dy` looks to him like `etedy` and `(ch)(cph)eor` like `(ch)epeeor`. That is a reading in which the bench is a pair of `e` and the gallows stands between them ([gallows in a bench as a compound](remotefox_abeceda.md#gallows-in-a-bench-as-a-compound)).
 - **A sign in line 13 that ZL cannot write** (`{i'h}`, between `akar` and `y`), he reads as `(sh)`. Under the line there is a second possibility: `akar`, `(sh)` and `y` as three words.
 
 ![Places of folio f66r where the readings differ in a gallows or in a bench](images/teorie/f66r_papir_lavice.jpg)

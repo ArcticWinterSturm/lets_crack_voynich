@@ -876,9 +876,9 @@ kontrola = "listing from the transcription, log of 2 Oct"
 kod = "E18"
 stav = "✔"
 sekce = "E"
-fakt = "There are no special signs for digits in the text; three places behave like a [row of signs](pozorovani/rada_znacek.md#tri-mista)"
+fakt = "There are no special signs for digits in the text; three places behave like a [row of signs](pozorovani/rada_znacek.md#three-places)"
 cisla = "rare signs fewest in the recipes and baths (1.1 and 0.7 per 1000; cosmology 8.7). f57v: 17 signs four times around (49 of 51 positions). f49v: [a column of 26 signs](../images/cisla/f49v_sloupec_26.jpg), the sextet `p o r y e` three times (never in 2000 shufflings), next to it Arabic 1–5 (shapes like the foliation, shade like the column; who wrote them is undecided, see E22). f66r: 34 signs without order. The strokes `i/ii/iii` are not numbers (three strokes 2%; Roman `iii` has 83% of the frequency of `ii` in texts). **Specification on the evening of 2 Oct (T5):** with the merger `f` = `p` and `@192;` = `r` the f49v column is the row `p o r y e ɔ` exactly three times, with the insertions `k s` and `@164;` between the cycles and the remainder `d y e k y`; the cycles do not regard paragraphs; the digits 1–5 stand at the second to sixth sign, that is, the mark `p` and five numbered signs. The mark says nothing measurable about the content of the line: the profile of endings under the same sign 0.537 against 0.463 (p 0.07), cores p 0.25, first word p 0.62; the best common group of signs (`oke` in 4 of 5 lines under `y`) comes out equally strong with shuffled marks in 600 of 5,000; lines at the same place of the cycle are not more similar to each other. Lines of f49v begin with `y`, `d`, `s` only in 12% (pages of the hand median 38%, equal or lower 5 of 88)"
-kontrola = "`numerals_hunt.py`, `column_f49v.py`, `margin_key.py`, `todo_mechanism.py`, `pozorovani/cisla.md`, `hypotezy_agenti/mechanismus.md` (T5); [numerals written as words](pozorovani/cisla.md#3-cislovky-jako-slova) the search does not see (power 6–13%); test T5 would see with certainty only an influence on half of the words of the line"
+kontrola = "`numerals_hunt.py`, `column_f49v.py`, `margin_key.py`, `todo_mechanism.py`, `pozorovani/cisla.md`, `hypotezy_agenti/mechanismus.md` (T5); [numerals written as words](pozorovani/cisla.md#3-number-words) the search does not see (power 6–13%); test T5 would see with certainty only an influence on half of the words of the line"
 
 [[fakt]]
 kod = "E19"
@@ -1672,21 +1672,21 @@ kontrola = "`label_first_glyph.py`; rule as for A21; it does not see a sign befo
 [[fakt]]
 kod = "I35"
 sekce = "I"
-fakt = "Skeletons of words from the signs of the f57v wheel or from signs outside the wheel [do not carry speech order](../remotefox_analyza_kola_pokusy.md#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku): reduction to a skeleton lowers the linkage to the next word"
+fakt = "Skeletons of words from the signs of the f57v wheel or from signs outside the wheel [do not carry speech order](../remotefox_analyza_kola_pokusy.md#does-the-wheel-say-which-signs-are-letters-word-skeletons-from-the-signs-of-the-wheel-and-from-the-rest): reduction to a skeleton lowers the linkage to the next word"
 cisla = "linkage of the 150 most frequent reduced forms to the next, thousandths of a bit per occurrence, null holds the seam of whole words within the paragraph. Hands 2 and 3: whole words 37.3; wheel signs 23.5; without `o` and `y` 15.8; gallows only 5.6; signs outside the wheel 11.4; their counts 5.6. Hand 1: 19.4 → 14.6 / 3.1 / 3.1 / 9.7 / 6.4. After the cautious cut 40.7 → 23.7 / 13.5 / 3.9 / 13.5 / 5.2"
 kontrola = "`wheel_skeleton.py`, `data/results/2026-10-06_wheel_skeleton/wheel_skeleton_run.txt`; planted cipher where the skeleton carries the letter: after reduction 125 to 168 (63 to 199 deviations), gallows 28 (90; it has only 10 classes and the check in it writes a fifth of the alphabet); it tests only the reading one word = one unit given by the skeleton; checks without null words; the null does not hold the place in the line (F23), which raises the manuscript's numbers; passed the sixth review"
 
 [[fakt]]
 kod = "I36"
 sekce = "I"
-fakt = "[A table turned by the seam](../remotefox_analyza_kola_pokusy.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu) (a word read by a table determined by the last sign of the word before it) is not in the text of hands 2 and 3; for hand 1 undecided"
+fakt = "[A table turned by the seam](../remotefox_analyza_kola_pokusy.md#does-the-last-sign-of-the-previous-word-turn-the-table-state-from-the-seam) (a word read by a table determined by the last sign of the word before it) is not in the text of hands 2 and 3; for hand 1 undecided"
 cisla = "what the last sign of word a says about word c given the known word b between them, thousandths of a bit per triple of inner words of the line above a null that swaps states between triples with the same b (deviations): hands 2 and 3 8.7 (1.4), after cleaning 10.6 (1.7); hand 2 13.1 (1.5); hand 3 4.7 (0.6); hand 1 16.3 (1.7), in five forms of the text 16.3 to 19.7 (1.7 to 2.6). Mirrored (first sign of c about word a): 9.6 (1.8) / 17.3 (2.1) / 10.4 (1.5) / 18.9 (2.0). After the cut of glued words hands 2 and 3 19.9 to 22.7 (3.8 to 4.9), mirrored 14.7 to 22.6"
 kontrola = "`state_from_seam.py`, `data/results/2026-10-06_state_from_seam/state_from_seam_run.txt`; planted table with a state in lines of hands 2 and 3 66.1 (10.1), with a quarter nulls 41.8 (7.5), with a half 21.8 (3.5), with eight states 73.9 (13.1), mirrored −2.3 to 8.2; one table 3.6 (0.6); Latin word by word 42.7 and mirrored 46.7; in lines of hand 2 / 3 / 1 without nulls 37.4 (4.5) / 42.9 (5.3) / 13.6 (1.6); the state hides the linkage of neighbouring forms (30.9 against 90.1 thousandths of a bit per pair); the cracker over words with a state (`table_solver.py --unit state`, `data/results/2026-10-06_table_solver/2026-10-06_table_solver_state_bench/table_solver_state_bench.txt`, `data/results/2026-10-06_table_solver/2026-10-06_table_solver_state/table_solver_state_run.txt`) finds only a table without nulls for hands 2 and 3 (88% of the key, gain 5,396) and on the manuscript gains 3,355 to 3,705 against 3,195 to 3,805 on the shuffled; state only as a class of the last sign; passed the seventh review"
 
 [[fakt]]
 kod = "I37"
 sekce = "I"
-fakt = "Pairs of single signs in the rings of f57v (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k`, `l o`) [are not signs only from word starts and do not come out as a swap at the word edge](../remotefox_analyza_kola_pokusy.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)"
+fakt = "Pairs of single signs in the rings of f57v (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k`, `l o`) [are not signs only from word starts and do not come out as a swap at the word edge](../remotefox_analyza_kola_pokusy.md#are-the-pairs-of-marks-a-substitution-and-are-they-signs-from-word-beginnings)"
 cisla = "the second sign of the pair is for 5 of 9 a word-end sign (`g` 84% of occurrences at the end, `y` 87 to 90%, `r` 77 to 87%, `l` 56 to 77%), the first more often a word-start sign (`o` 31 to 39%, `f` 28 to 44%, `s` 33 to 39%, `d` 26 to 38%); `ar` 331 times and `ol` 531 times as a word (after the cuts 528 to 815 and 946 to 1,760). Share of word kinds with a twin after the swap against all pairs of common signs: at the start at most `l` → `o` (19th to 32nd of 323 to 513), at the end `s` → `y` (8th to 15th of 190 to 324) and `o` ↔ `d` (14th to 38th)"
 kontrola = "`f57v_mark_pairs.py`, `data/results/2026-10-06_f57v_mark_pairs/f57v_mark_pairs_run.txt`, `images/znacky/f57v_dvojice.jpg`; five forms of the text, paragraph text without f57v; only a swap of one sign at the word edge, `o-` and `-y` are the most common start and end; `g`, `v`, `x` too rare; without a planted check; eighth review"
 
@@ -1694,49 +1694,49 @@ kontrola = "`f57v_mark_pairs.py`, `data/results/2026-10-06_f57v_mark_pairs/f57v_
 kod = "I38"
 stav = "⚠"
 sekce = "I"
-fakt = "Items \"marks, then a word\" in the rings of f57v: [the last mark of the group belongs to the first sign of the word after it](../remotefox_analyza_kola_pokusy.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri) as neighbouring signs; whether across a space (seam, mark as a setting) or inside the word (the first sign written separately), the test does not distinguish"
+fakt = "Items \"marks, then a word\" in the rings of f57v: [the last mark of the group belongs to the first sign of the word after it](../remotefox_analyza_kola_pokusy.md#the-last-mark-and-the-first-sign-of-the-word-after-it-belong-together) as neighbouring signs; whether across a space (seam, mark as a setting) or inside the word (the first sign written separately), the test does not distinguish"
 cisla = "mean of log2 of the ratio to the common one for 13 items: +0.85 (as written), +0.85 (cleaned), +0.53 (cautious cut), +0.61 (loose cut), +0.61 (into separate words); in the direction of the seam 9 to 10 of 13; largest `k` → `e-` 8.5×, `s` → `a-` 5.0×, `o` → `r-` 4.6×, `o` → `l-` 3.4×"
 kontrola = "`f57v_marks_seam.py`, `data/results/2026-10-06_f57v_marks_seam/f57v_marks_seam_run.txt`; words dealt again among groups (5,000×) equal or more 0 to 1.0%; first mark of the group −0.41 to −0.78 (74 to 88%); last sign of the word before the group in place of the mark +0.01 to +0.21 (2.4 to 12.5%); only items where the mark differs from that sign +0.43 to +0.84 (0 to 4.7%); seam counted also only over words of three and more signs; 13 items on one page, four cannot be counted; without the four largest items +0.18 to −0.12 (2.6 to 9%); against the neighbourhood of signs inside a word +0.41 to +0.84 (below 0.1%); only across certain spaces +0.65 (0.06%); eighth review of 6 Oct 2026"
 
 [[fakt]]
 kod = "I39"
 sekce = "I"
-fakt = "[An aid by the wheel theory](../remotefox_analyza_kola_pokusy.md#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus) (a wheel of words, a quadrant per page, an inner wheel by the last sign of the written word) brings word linkage down to the manuscript's level only with the word as the unit in Latin (0.004; Italian 0.011), with the syllable 0.017 to 0.038 remains, that is, 3 to 8 times above the manuscript; it can be read back; it makes neither the seam nor the linkage of the word ending to the core of the next"
+fakt = "[An aid by the wheel theory](../remotefox_analyza_kola_pokusy.md#an-aid-after-the-wheel-theory-on-a-short-text-quick-experiment) (a wheel of words, a quadrant per page, an inner wheel by the last sign of the written word) brings word linkage down to the manuscript's level only with the word as the unit in Latin (0.004; Italian 0.011), with the syllable 0.017 to 0.038 remains, that is, 3 to 8 times above the manuscript; it can be read back; it makes neither the seam nor the linkage of the word ending to the core of the next"
 cisla = "text as written, 12,000 words, Latin / Italian. Word linkage: wheels stand 0.496 / 0.395 (syllable) and 0.100 / 0.049 (word); wheels turn 0.038 / 0.017 and 0.004 / 0.011; turn little 0.031 / 0.015; manuscript B 0.005, a piece of the same size 0.002. Seam 0.001 to 0.011 (B 0.244). Word end → core of the next −0.071 to +0.016 (B 0.082). Ten most frequent words 9 to 16% (turning fully), 21 to 24% (little), 35% (68 cells); B 23%. Reading back 99.0 to 99.7% by reading the written word (100% in the listing is given by the construction of the computation), with 68 cells 34 to 59%. Measures within the range of B: 10 to 21 of 36 (with 68 cells 5 to 10), a piece of the manuscript 34 to 36"
 kontrola = "`wheel_device_trial.py`, `data/results/2026-10-06_wheel_device_trial/wheel_device_trial_run.txt`; seven variants, two sizes (3,500 and 12,000 words), five forms of the text; check with standing wheels; after the cuts of glued words the seam of the machines 0.06 to 0.23 even with standing wheels (made by the cut); one construction of the wheel of many (a wheel by frequency, a sign outside the row does not move the wheel), rough division into syllables; a quick trial; eighth review"
 
 [[fakt]]
 kod = "I40"
 sekce = "I"
-fakt = "[An aid with step 2](../remotefox_analyza_kola_pokusy.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) (the wheel carries words without a start, the start by the last sign of the written word and the first sign of the remainder, a table from form B) has a seam (inserted from the manuscript) and can be read back; word linkage stays low, partly through a fragmented vocabulary"
+fakt = "[An aid with step 2](../remotefox_analyza_kola_pokusy.md#an-aid-with-step-2-the-start-of-a-word-by-setting) (the wheel carries words without a start, the start by the last sign of the written word and the first sign of the remainder, a table from form B) has a seam (inserted from the manuscript) and can be read back; word linkage stays low, partly through a fragmented vocabulary"
 cisla = "text as written, 12,000 words, Latin / Italian. Syllable, step 2 free: linkage 0.014 / 0.008, seam 0.137 / 0.136, end → core −0.034 / −0.037, ten most frequent 11 / 12%, bits per word 9.20 / 9.25. Fixed rule: linkage 0.061 / 0.041, seam 0.426. Wheels little, free: 0.018 / 0.010, seam 0.145 / 0.152. Wheels stand, free: linkage 0.291 / 0.173, end → core 0.075 / 0.033. Word, free: linkage 0.001 / 0.000, seam 0.143, bits 10.8 / 10.7. Manuscript B 0.005 / 0.244 / 0.082 / 23% / 8.91. Reading back 98 to 99%"
 kontrola = "`wheel_device_step2.py`, `data/results/2026-10-06_wheel_device_step2/wheel_device_step2_run.txt`; eight variants, five forms of the text; measures within the range of B at most 16 to 18 (as written), 20 to 25 (after the cuts), a piece of the manuscript 34 to 36; the seam is inserted from the manuscript, so its presence is not a finding; the table sees only the first sign of the remainder; the check with standing wheels has equal or more measures (17 to 25), so the increment is made by the table of starts; the fixed rule gives a linkage higher than the aid without step 2; in form B the remainder of the word carries 0.11 of 0.26 bits of the seam, not the start; eighth review"
 
 [[fakt]]
 kod = "I41"
 sekce = "I"
-fakt = "[The first cracker](../remotefox_analyza_kola_pokusy.md#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac) (places words on the wheel so that the units of the text collide into the least frequent ones) does not crack its own aid from its output"
+fakt = "[The first cracker](../remotefox_analyza_kola_pokusy.md#can-the-aid-be-cracked-from-its-own-output-the-first-cracker) (places words on the wheel so that the units of the text collide into the least frequent ones) does not crack its own aid from its output"
 cisla = "linkage of neighbouring units, thousandths of a bit above a random pairing (plaintext / words without a start / after the cracker; correctly read): Latin syllable fully 1,067 / 208 / 190; 6%. Quadrant unknown 202; 2%. Wrong turning rule 204; 3%. Wheels little 1,067 / 277 / 280; 13%. Word 207 / 31 / 23; 7%. Italian 850 / 175 / 135; 6%"
 kontrola = "`wheel_device_solver.py`, `data/results/2026-10-06_wheel_device_solver/wheel_device_solver_run.txt`; the cracker on a text with remainders dealt again −2 to 10; the true wheel has in the cracker's measure 8.005 bits, the false one found 7.91; per remainder a median of 9 different turns (elsewhere 5 to 7), 55% of them seen once (27 to 71%); in Italian the one found 7.821 against the true 7.823; the cracker's measure distinguishes the right and the wrong turning rule (7.91 / 8.06 / 8.25 on the shuffled); remainders written at least four times are placed (71 to 96% of the text); one cracker and one measure; eighth review"
 
 [[fakt]]
 kod = "I42"
 sekce = "I"
-fakt = "[The layers of the wheel theory individually](../remotefox_analyza_kola_pokusy.md#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) are not there as a table for hands 2 and 3 (the sign at the line start reliably; the place in the line and the sheet weakly); a table by sheet and seam at once is open"
+fakt = "[The layers of the wheel theory individually](../remotefox_analyza_kola_pokusy.md#does-a-state-change-what-follows-a-word-layers-of-the-theory-singly-and-inside-a-sheet) are not there as a table for hands 2 and 3 (the sign at the line start reliably; the place in the line and the sheet weakly); a table by sheet and seam at once is open"
 cisla = "difference against the same lines with scrambled inner words, deviations, hands 2 and 3 (as written / cleaned / cautious / loose / separate words): line start −1.4 / −0.6 / −0.7 / +0.8 / −1.2; place +4.7 / +3.8 / +1.4 / +1.6 / +2.8 (hand 2 alone +2.3, hand 3 +0.4; with the hand held fixed +3.4 / +2.9 according to the review, so mixing the hands makes only part); sheet +1.3 / +2.1 / +3.0 / +5.8 / +2.6; seam +0.3 / +0.7 / +2.2 / +3.3 / +2.9; seam within the sheet +0.3 / +0.1 / +1.3 / +2.1 / +1.4. Hand 1: line start +3.6 / +1.1 / +2.0 / +1.5 / +2.2, sheet +3.2 / +2.2 / +2.4 / +2.8 / +1.7"
 kontrola = "`state_kinds.py`, `data/results/2026-10-06_state_kinds/state_kinds_run.txt`; planted tables in lines of hands 2 and 3 without nulls / with a quarter nulls: seam +12.9 / +4.2; line start +9.9 / +7.6; place +13.9 / +7.9; sheet +5.8 / +4.7; sheet and seam at once measured by the seam across the hand −1.2 / −0.4, within the sheet +2.2 / +3.7 (with 20 to 1,000 most frequent words at most +5.1 without nulls and +2.1 with a quarter; a test outside the script); in lines of hand 1 +2.9 to +4.6 without nulls, −0.1 to +3.8 with a quarter, sheet and seam +1.9 / 0.0; after the cuts the seam grows too (C13); after the review of 7 Oct"
 
 [[fakt]]
 kod = "I43"
 sekce = "I"
-fakt = "The seam [is not one distribution of starts shifted around a circle](../remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu)"
+fakt = "The seam [is not one distribution of starts shifted around a circle](../remotefox_analyza_kola_pokusy.md#is-the-seam-a-turn-of-the-wheel-one-division-of-starts-shifted-along-a-circle)"
 cisla = "entropy of the first sign of the next word after a word end, hands 2 and 3, as written: `-n` 2.21, `-s` 2.29, `-r` 2.39, `-l` 2.77, `-y` 2.78, `-d` 2.83, `-o` 3.19 (spread from ±0.03 at `-y` to −0.20 / +0.11 at `-d`); range in the other forms and for other hands 0.28 to 1.32 bits. `-y` and `-l`: distance of the sorted shares 0.03 to 0.09 for hands 2 and 3, the mildest rejection in the text into separate words and in the bucket corpus (1.5 to 3%), it is one distribution not even there; for hand 1 0.18 to 0.21"
 kontrola = "`seam_as_shift.py`, `data/results/2026-10-06_seam_as_shift/seam_as_shift_run.txt`; planted shift around a circle: entropy 2.83 to 2.97, none of the 21 pairs of ends differs from one distribution (share 21 to 94%); six forms of the text; only a pure shift across all starts; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I44"
 sekce = "I"
-fakt = "The set of signs on the sign rings of f57v [is the same as the set of signs that stand at the margin in the book](../remotefox_analyza_kola_pokusy.md#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji) (before a line, before a paragraph, first in a label, last in a word); whether it is a setting of the aid or full letters against strokes and ligatures, the test does not distinguish"
+fakt = "The set of signs on the sign rings of f57v [is the same as the set of signs that stand at the margin in the book](../remotefox_analyza_kola_pokusy.md#is-the-set-of-signs-on-the-wheel-the-same-as-the-set-of-signs-that-stand-at-the-margin-in-the-book) (before a line, before a paragraph, first in a label, last in a word); whether it is a setting of the aid or full letters against strokes and ligatures, the test does not distinguish"
 cisla = "stock of 23 kinds of glyphs with at least 100 occurrences; on the wheel (single signs of the 2nd and 4th ring) 12: `o y a d l k r t s p m f`; setting 12: `o y d l k r n t s p m f`; classified identically T = 21 of 23, `a` and `n` do not agree. Column f49v T 18, column f66r T 19; lone signs of other circular texts T 15, labels without f49v, f66r and f57v T 16; with the threshold \"sign at least twice\" f49v T 14, f66r T 16, circular texts T 16, labels T 17 (0.92%), all labels T 18 and T 19: the columns do not stand out above other lists (review of 7 Oct)"
 kontrola = "`wheel_alphabet.py`, `data/results/2026-10-06_wheel_alphabet/wheel_alphabet_run.txt`, `docs/pozorovani/kolo_abeceda_nastaveni.md`; a random subset of the same size 0.0098% (exact enumeration), by frequency 0.0035%; the twelve most frequent signs in place of the wheel T 15 (15%); below 1% in 432 threshold combinations of 432, worst 0.17%; only single signs of the transcription (16 kinds) 2.7%; without the set word end or before a paragraph T 19 (0.10 and 0.22%), the other two sets add nothing; with the marks of the 1st and 3rd ring including `sh` and `ch'` T 19 (0.25%); f49v 0.69%, f66r 0.22%, circular texts 14%, labels 6%; the division \"full letters against strokes\" T 22; without a planted check; after the review of 7 Oct"
 
@@ -1744,21 +1744,21 @@ kontrola = "`wheel_alphabet.py`, `data/results/2026-10-06_wheel_alphabet/wheel_a
 kod = "I45"
 stav = "⚠"
 sekce = "I"
-fakt = "Lone signs in ordinary text: [two thirds hang on the scans on the neighbouring word, a third stands separately as a word](../remotefox_analyza_kola_pokusy.md#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole) (narrowed after the review from \"do not stand separately as marks on the wheel\"); the uncertain space of the transcription is on the parchment as narrow as a space inside a word"
+fakt = "Lone signs in ordinary text: [two thirds hang on the scans on the neighbouring word, a third stands separately as a word](../remotefox_analyza_kola_pokusy.md#do-lone-signs-in-ordinary-text-stand-apart-like-the-marks-on-the-wheel) (narrowed after the review from \"do not stand separately as marks on the wheel\"); the uncertain space of the transcription is on the parchment as narrow as a space inside a word"
 cisla = "width of the space in line spacings, median: certain between words 0.411 (7,876), certain next to a lone sign 0.340 (341), uncertain between words 0.127 (535), uncertain next to a lone sign 0.109 (228), the widest space inside a word 0.111 (8,346). Lone sign inside the line (263): separate on both sides 9%, only from the word before 24%, only from the word after 18%, from neither 49%; words of two and more signs (7,556): 25 / 27 / 27 / 21%. Hands 1 / 2 / 3: separate on both sides 10 / 4 / 10% against 25 / 26 / 24%. The difference 9 against 25% is mainly the marking of the transcription: both spaces certain are had by 33% of lone signs inside the line (311 of 934) and 83% of longer words (21,528 of 25,907). Only with both spaces certain: signs (107) separate on both sides 21%, words (7,171) 29%; the narrower of the two spaces in units of the middle certain space of the line 0.75 against 0.82 (lower quartile 0.62 and 0.65): a lone sign stands somewhat tighter than a word and 3.1 times farther than signs inside a word (0.340 against 0.111), that is, in the range that the write-up gives for marks on the wheel; marks on the wheel stand from words as far as words from each other (I60), so the distance does not distinguish a mark from a short word; the assignment of spaces is uncertain for half of the signs (review of the morning of 7 Oct)"
 kontrola = "`glyph_gaps.py`, `data/results/2026-10-07_glyph_gaps/glyph_gaps_run.txt`; 68 pages with line outlines (`data/line_boxes`), 1,256 lines without a drawing; the line is aligned only by certain spaces, an uncertain space is taken as the widest remaining space of the section and cannot come out wider than the narrowest certain one; only in lines where certain spaces clearly stand out: certain 0.458, uncertain 0.118; the threshold \"separate\" is met by definition by about half of the certain spaces and the uncertain never; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I46"
 sekce = "I"
-fakt = "The first sign of a line [avoids the first sign of the line above it](../remotefox_analyza_kola_pokusy.md#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast) for all three hands; it belongs to the first sign of the line as such, not to an added extra sign"
+fakt = "The first sign of a line [avoids the first sign of the line above it](../remotefox_analyza_kola_pokusy.md#does-a-line-start-avoid-the-start-of-the-line-above-it-and-which-part-of-it) for all three hands; it belongs to the first sign of the line as such, not to an added extra sign"
 cisla = "pairs of lines one under another, excluded only those where the paragraph is opened by the lower line (711 of 3,150 pairs have the first line of a paragraph as the upper line; without them according to the review 215 of 2,495, expected 412, −12.1 deviations), all hands: the whole first sign the same 230 of 3,150 (expected 434 ± 18; −11.4 deviations); after removing the extra sign 309 (445; −7.7); only lines without an extra sign 125 of 1,717 (264; −10.5); extra sign for pairs that both have it 38 of 204 (50; −2.1); does the line have an extra sign: 1,921 (1,917; +0.2). Hands 1 / 2 / 3, whole first sign: −8.2 / −6.8 / −4.5; hand 1 the same in 5.0% of pairs. Two lines lower 393 against 345 (+3.1)"
 kontrola = "`line_start_under.py`, `data/results/2026-10-07_line_start_under/line_start_under_run.txt`; null: values dealt again among the lines of the page, 1,000×; plain dealing +0.7, planted avoidance −23.0; with merged free forms −12.2; re-measures E20 on the corpus; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I47"
 sekce = "I"
-fakt = "A word start [is omitted where it would double the sign before it](../remotefox_analyza_kola_pokusy.md#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou), for `o` and `s`; for `y` only for hand 1, for `d` unsteadily; the seam also has equally strong avoidances without doubling"
+fakt = "A word start [is omitted where it would double the sign before it](../remotefox_analyza_kola_pokusy.md#is-a-word-start-missing-where-it-would-double-the-sign-before-it), for `o` and `s`; for `y` only for hand 1, for `d` unsteadily; the seam also has equally strong avoidances without doubling"
 cisla = "pooled odds ratio \"remainder with a start p against bare\" after the end x against other ends, text as written, hands 2 and 3 / hand 1: `o` after `-o` 0.10 (0.05 to 0.14) / 0.09, in counts 28 of 227 instead of the expected 117 / 29 of 229 instead of 126, that is, four times rarer; `s` after `-s` 0.03 / 0.00; `y` after `-y` 0.70 (0.55 to 0.89) / 0.27; `d` after `-d` 0.34 (0.06 to 0.67) / 0.73. Six forms: `o` 0.08 to 0.14 and always the lowest of its row. Without doubling: `d` after `-r` 0.07, after `-s` 0.01, after `-y` 11.7; `o` after `-n` 7.2; `qo` after `-l` 0.18; `y` after `-l` 0.19"
 kontrola = "`doubled_start.py`, `data/results/2026-10-07_doubled_start/doubled_start_run.txt`; spread from 200 resamplings of lines; starts dealt again among words with the same remainder 0.85 to 1.42 (hands 2 and 3, text as written; across all four control runs according to the review 0.55 to 2.54, for sparse pairs the spread does not hold); with a planted rule (omit in half the cases) 0.26 / 0.46 / 0.38 / 0.80; only remainders written both ways; without a review"
 
@@ -1766,77 +1766,77 @@ kontrola = "`doubled_start.py`, `data/results/2026-10-07_doubled_start/doubled_s
 kod = "I48"
 stav = "⚠"
 sekce = "I"
-fakt = "[A one-word line has an extra sign like longer lines; the first sign of a label is not a key to the word end](../remotefox_analyza_kola_pokusy.md#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku)"
+fakt = "[A one-word line has an extra sign like longer lines; the first sign of a label is not a key to the word end](../remotefox_analyza_kola_pokusy.md#short-lines-and-label-remnants-two-measurements-on-the-sign-at-the-start)"
 cisla = "lines inside a paragraph with an extra sign by number of words: 1 word 10 of 29 (34%) by the corpus rule applied by hand (the corpus column marks 1 of 29, because it does not assign an extra sign to one-word loci; the first conclusion \"does not have\" withdrawn, N18); 2 words 27.1% of 59; 3 words 23.6% of 140; 4 to 6 words 22.7% of 831; 7 and more 24.1% of 2,330. Labels (966 on 42 pages), pairs on a page with the same minus with a different first sign: similarity of remainders +0.077 (+7.8 deviations), agreement of the last two signs +0.010 (+0.1)"
 kontrola = "`label_first_glyph_key.py`, `data/results/2026-10-07_label_first_glyph_key/label_first_glyph_key_run.txt`; null: first signs dealt again among the labels of the page; ordinary words from inside lines in place of labels: similarity of remainders +0.136 (+0.116 to +0.159; +18 to +29 deviations), without word repetition on the page +0.088 (+0.076 to +0.101; review), that is, like labels; it is word construction; planted rule \"last sign given by the first\" in half of the labels: +6.0 deviations at the agreement of ends; a key changing the whole remainder the test does not see; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I49"
 sekce = "I"
-fakt = "More text [will not help the first cracker](../remotefox_analyza_kola_pokusy.md#stacilo-by-prvnimu-lamaci-vic-textu) with wheels turning fully; with wheels turning little it helps slowly (11 → 21% at eight times the text); one deal per length"
+fakt = "More text [will not help the first cracker](../remotefox_analyza_kola_pokusy.md#would-more-text-be-enough-for-the-first-cracker) with wheels turning fully; with wheels turning little it helps slowly (11 → 21% at eight times the text); one deal per length"
 cisla = "Italian by syllables, aid with step 2, 12 / 24 / 48 / 96 thousand written words: wheels fully correctly read 6 / 5 / 5 / 4%, cracker entropy against the true wheel 7.82 / 7.82, 7.95 / 7.95, 8.25 / 8.12, 8.56 / 8.27; wheels little 11 / 11 / 20 / 21%, 7.62 / 7.70 to 8.15 / 8.18"
 kontrola = "`wheel_device_solver_scale.py`, `data/results/2026-10-07_wheel_device_solver_scale/wheel_device_solver_scale_run.txt`; distinct units 1,257 to 3,530, median turn per remainder 7 to 8 at every length; with longer texts the greedy search does not reach the value of the true wheel; one cracker and one deal; without a review"
 
 [[fakt]]
 kod = "I50"
 sekce = "I"
-fakt = "A wheel of the page as a [simple division of pages into groups](../remotefox_analyza_kola_pokusy.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek) does not stand out above random divisions for hands 2 and 3"
+fakt = "A wheel of the page as a [simple division of pages into groups](../remotefox_analyza_kola_pokusy.md#is-the-page-wheel-some-simple-division-of-pages) does not stand out above random divisions for hands 2 and 3"
 cisla = "seam within the group, hands 2 and 3, text as written / cleaned: page in twos −0.2 / +0.3, in fours +0.3 / +0.5, recto and verso +0.9 / +0.6, sheet in twos +0.3 / +0.9, in fours +1.7 / +0.8, quire +0.4 / +0.4, page type +0.3 / +0.2, hand +1.0 / +1.4, sheet +0.3 / −0.3 deviations; 16 random divisions of sheets into four −1.6 to +1.9 (centre +0.6); after the cuts +0.7 to +4.6 for all divisions, random ones in separate words +0.9 to +6.3; first sign of the line within the group −1.6 to +1.9"
 kontrola = "planted wheel (table by group and last sign, Latin): by the true division +5.0 / +4.9 (page in fours, 0 / 25% nulls) and +4.1 / +2.9 (random), by a wrong division up to +3.9; in lines of hand 1 only +1.2 / −0.5 and +2.5 / −0.3, there the test does not decide; second power check (`state_groups_power2.py`, `data/results/2026-10-07_state_groups_power2/state_groups_power2_run.txt`), two deals, true division / highest of 16 random: recto and verso (2) without nulls +9.1 / +6.6 and +7.6 / +6.2, with a quarter +6.8 / +6.6 and +1.6 / +3.8; page type (5) +5.3 / +3.7 and +3.6 / +1.9, with a quarter +2.5 / +2.2 and +1.6 / +2.0; quire (9) +7.8 / +4.1 and +7.4 / +3.7, with a quarter +0.9 / +2.5 and +1.2 / +1.9; manuscript against random divisions of pages: no named division above all sixteen; true division against 16 random on a planted text, three deals: without nulls +5.4 to +8.1 and no random one as high (6 deals of 6), with a quarter nulls +2.0 to +5.5 and above all random ones in 4 deals of 6; with the deals of the first run and I53 together without nulls +2.8 to +8.1 (ten deals, one below +4) and with a quarter +1.3 to +5.5; fails weakly; `scripts/archive/analysis/state_groups.py`, `data/results/2026-10-07_state_groups/state_groups_run.txt`, `scripts/archive/analysis/state_groups_power.py`, `data/results/2026-10-07_state_groups_power/state_groups_power_run.txt`"
 
 [[fakt]]
 kod = "I51"
 sekce = "I"
-fakt = "[A schedule of settings by lines](../remotefox_analyza_kola_pokusy.md#je-v-textu-rozvrh-nastaveni-po-radcich), in which the place in the cycle itself changes the whole table, is not there for hands 2 and 3 (a cycle with a seam at once fails weakly, with a quarter nulls the test does not distinguish it); for hand 1 a trace of a cycle of three that the test does not decide"
+fakt = "[A schedule of settings by lines](../remotefox_analyza_kola_pokusy.md#is-there-in-the-text-a-schedule-of-settings-by-lines), in which the place in the cycle itself changes the whole table, is not there for hands 2 and 3 (a cycle with a seam at once fails weakly, with a quarter nulls the test does not distinguish it); for hand 1 a trace of a cycle of three that the test does not decide"
 cisla = "line number on the page modulo 2 to 7 as the state, hands 2 and 3, five forms: −0.8 to +2.3 deviations (length 6: +1.2 / +0.8 / −0.8 / +0.3 / +0.6; length 2: −0.8 to +0.6); 8 random numberings −1.6 to +3.0; seam within the cycle −0.9 to +4.0, first sign of the line within the cycle −1.8 to +0.9. Hand 1, length 3: +2.5 / +2.9 / +3.3 / +2.5 / +3.8, random numberings at most +2.1 / +1.3 / +1.6 / +2.4 / +1.4; length 6 +1.4 to +3.5, length 7 +1.1 to +3.3"
 kontrola = "planted cycle of six (Latin, table by place in the cycle), lines of hands 2 and 3: true length +13.4 / +4.1 (0 / 25% nulls), divisors 2 and 3 +4.0 and +5.3 / +1.8 and +5.1, wrong ones 4, 5, 7 at most +2.3 / +3.8; with cycle and seam at once +5.1 / +3.0; lines of hand 1: +1.8 / +2.1, there the test has no power; follow-up on the cycle of three for hand 1: 60 random numberings at most +3.0 / +3.1 / +2.4 / +2.4 / +2.8 and as high as the cycle of three 2 / 1 / 0 / 6 / 0 of 60, halves of pages separately +0.1 to +1.6, from the paragraph start +1.3 to +2.4, third of a page +0.5 to +2.2, blocks of three −0.2 to +1.3: neither confirmed nor refuted (on half the text half is expected; a third of a page gives in two forms almost the same as the cycle; \"6 of 60\" is against one low measurement); `scripts/archive/analysis/state_line_cycle.py`, `data/results/2026-10-07_state_line_cycle/state_line_cycle_run.txt`, `scripts/archive/analysis/state_line_cycle_hand1.py`, `data/results/2026-10-07_state_line_cycle_hand1/state_line_cycle_hand1_run.txt`; power check (`state_line_cycle_power.py`, `data/results/2026-10-07_state_line_cycle_power/state_line_cycle_power_run.txt`), true numbering against 16 random on a planted text, three deals: cycle alone +13.3 / +11.3 / +13.4 without nulls and +7.7 / +5.3 / +3.0 with a quarter, no random one as high; cycle and seam +4.5 / +3.2 / +2.8 without nulls (none as high), +0.4 / +5.7 / +2.0 with a quarter (as high 7 / 0 / 2)"
 
 [[fakt]]
 kod = "I52"
 sekce = "I"
-fakt = "Searching for a division of sheets into groups [without guessing did not succeed](../remotefox_analyza_kola_pokusy.md#da-se-deleni-archu-najit-hledanim-bez-hadani); undecided, the experiment says nothing about the manuscript"
+fakt = "Searching for a division of sheets into groups [without guessing did not succeed](../remotefox_analyza_kola_pokusy.md#can-the-division-of-sheets-be-found-by-search-without-guessing); undecided, the experiment says nothing about the manuscript"
 cisla = "manuscript, 4 groups, measure of the found division in the half of lines where it was not searched, against groups dealt again: hands 2 and 3 −1.9 to +0.7 deviations, hand 1 −1.2 to +0.7 (five forms); agreement of the divisions of the two halves −0.08 to 0.00 and −0.05 to +0.02; 2 groups −1.2 to +1.9 and −1.2 to +2.0"
 kontrola = "planted wheel of four (table by group and seam), lines of hands 2 and 3, without nulls / quarter nulls: true division in the whole text 33.5 against 17.9 ± 4.4 (+3.6) / 20.4 against 9.7 ± 4.1 (+2.6), in the halves only +1.8 and +1.2 / +1.7 and +1.0, so the test on a half does not confirm even the truth; found division: measure 41.1, agreement with the truth +0.22 / −0.09 (chance ±0.07), in the second half 0.0 and −0.6 / +0.4 and −0.5; without a wheel −0.3 and +1.0; in lines of hand 1 true division +0.1; `scripts/archive/analysis/state_groups_search.py`, `data/results/2026-10-07_state_groups_search/state_groups_search_run.txt`; after the review of 7 Oct (second run, a different deal from the first)"
 
 [[fakt]]
 kod = "I53"
 sekce = "I"
-fakt = "A test of both wheels at once (table by sheet and seam) [would need two to four times more words per sheet](../remotefox_analyza_kola_pokusy.md#kolik-textu-by-test-obou-kol-naraz-potreboval); more sheets will not help, the manuscript cannot be decided by this measure"
+fakt = "A test of both wheels at once (table by sheet and seam) [would need two to four times more words per sheet](../remotefox_analyza_kola_pokusy.md#how-much-text-would-a-test-of-both-wheels-at-once-need); more sheets will not help, the manuscript cannot be decided by this measure"
 cisla = "planted table in lines of hands 2 and 3 taken 1× / 2× / 4× / 8× (17,959 words), seam within the group, two deals: 19 sheets without nulls +2.6 +0.7 / +7.1 +6.7 / +12.6 +14.1 / +18.6 +28.7; with a quarter nulls +1.1 +0.1 / +1.6 +2.1 / +5.4 +4.3 / +10.6 +14.5. Wheel of four positions (page in fours) without nulls +5.1 +2.8 / +11.7 +11.4 / +27.4 +20.3 / +51.4 +45.8; with a quarter nulls +1.3 +3.1 / +6.7 +4.4 / +8.8 +17.7 / +19.0 +31.4. Seam across the whole hand at 19 sheets and eight times +7.6 +5.1 and +2.5 +4.5"
 kontrola = "`state_kinds_size.py`, `data/results/2026-10-07_state_kinds_size/state_kinds_size_run.txt`; the longer text is the same schedule of lines and sheets several times with new text; the table changes all words except null ones; without a review"
 
 [[fakt]]
 kod = "I54"
 sekce = "I"
-fakt = "The second cracker (by linkage) [partly cracks](../remotefox_analyza_kola_pokusy.md#druhy-lamac-jde-pomucka-rozlousknout-z-navaznosti) its own aid: with a known quadrant of the page and 48 thousand words; without knowing the quadrant not"
+fakt = "The second cracker (by linkage) [partly cracks](../remotefox_analyza_kola_pokusy.md#the-second-cracker-can-the-aid-be-cracked-from-linkage) its own aid: with a known quadrant of the page and 48 thousand words; without knowing the quadrant not"
 cisla = "correctly read words on odd lines, quadrant known, 12 / 24 / 48 thousand words: Latin wheels little 16.8 / 26.9 / 64.8%, fully 0.0 / 2.3 / 90.4%; Italian little 7.9 / 47.5 / 35.4%, fully 0.0 / 1.2 / 80.1%; linkage at 48 thousand read / remainders / plaintext 1,083 / 339 / 1,292, 1,183 / 285 / 1,292, 808 / 256 / 1,073, 809 / 257 / 1,073 thousandths of a bit. Quadrant unknown: 0.0 to 5.5% in all twelve cases"
 kontrola = "`wheel_device_solver2.py`, `data/results/2026-10-07_wheel_device_solver2/wheel_device_solver2_run.txt`, `docs/pozorovani/lamac_kola_2.md`; remainders dealt again: linkage of the read −11.1 to +12.1; the row backwards 2.3 to 3.4% on the longest texts; the whole true wheel always has the best value of the measure (the search stalls); fragile: one deal, parameters chosen with a look at the truth; the numbers of one split of lines fluctuate by tens of points (I58), so differences between rows mean nothing; in a comparison of the same remainders the found wheel wins over the true places in 6 cases of 24; not run on the manuscript; without a review"
 
 [[fakt]]
 kod = "I55"
 sekce = "I"
-fakt = "The word start [is not fully given by the end of the preceding word and the remainder of the word](../remotefox_analyza_kola_pokusy.md#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova); for hands 2 and 3 the end of the preceding word decides partly, for hand 1 more weakly (+2 to +6 points above a text with parts dealt again against +7 to +15; I57)"
+fakt = "The word start [is not fully given by the end of the preceding word and the remainder of the word](../remotefox_analyza_kola_pokusy.md#is-the-start-of-a-word-fully-given-by-the-end-of-the-previous-word-and-the-rest-of-the-word); for hands 2 and 3 the end of the preceding word decides partly, for hand 1 more weakly (+2 to +6 points above a text with parts dealt again against +7 to +15; I57)"
 cisla = "share of correctly guessed starts (`word_parts`) on lines not learned from: most frequent start / by remainder / by remainder and the last sign of the preceding word. Hands 2 and 3, as written 47.5 / 62.7 / 68.7%; cleaned 62.6 → 68.6, cautious cut 62.6 → 72.2, loose cut 60.4 → 71.4, separate words 63.1 → 70.3, bucket 64.0 → 69.7%. Hand 1: 53.5 / 68.5 / 68.8%; other forms 68.3 → 68.5, 69.8 → 72.1, 69.2 → 70.0, 70.8 → 70.7, 67.5 → 67.0%"
 kontrola = "`start_given_state.py`, `data/results/2026-10-07_start_given_state/start_given_state_run.txt`; hands 2 and 3: starts dealt again among words with the same remainder 62.7 → 61.2%; planted rule (one start for the remainder and last sign) in all words 78.0 → 94.0%, in half of the words 66.7 → 72.7%; hand 1: 68.3 → 67.3, 75.7 → 90.5, 72.0 → 75.5%; the most frequent start is guessed; the state only the last sign; without a review"
 
 [[fakt]]
 kod = "I56"
 sekce = "I"
-fakt = "The word ending [is determined neither by the remainder of the word nor by the end of the preceding word](../remotefox_analyza_kola_pokusy.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem)"
+fakt = "The word ending [is determined neither by the remainder of the word nor by the end of the preceding word](../remotefox_analyza_kola_pokusy.md#is-the-word-ending-given-by-the-rest-of-the-word-and-the-state)"
 cisla = "share of correctly guessed endings on lines not learned from: most frequent / by the word without ending / plus the last sign of the preceding word. Hands 2 and 3, as written 14.4 / 35.3 / 33.7%; cleaned 35.2 → 33.6, cautious cut 40.7 → 40.0, loose cut 41.1 → 41.3, separate words 37.3 → 35.9, bucket 36.3 → 34.6%. Hand 1: 18.4 / 40.3 / 38.3%; others 40.3 → 38.5, 44.6 → 43.2, 42.5 → 41.5, 42.2 → 40.5, 40.5 → 38.5%"
 kontrola = "`ending_given_state.py`, `data/results/2026-10-07_ending_given_state/ending_given_state_run.txt`; hands 2 and 3: endings dealt again 34.9 → 33.5%; planted rule in all words 57.7 → 90.4%, in half of the words 42.5 → 55.5%; hand 1: 41.1 → 38.5, 50.9 → 83.8, 46.3 → 56.4%; agrees with G2 and G10; without a review"
 
 [[fakt]]
 kod = "I57"
 sekce = "I"
-fakt = "Of the states readable from the text, [the preceding word says something about the word start, the page about the ending](../remotefox_analyza_kola_pokusy.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova); the first sign of the line nothing for hands 2 and 3, for hand 1 a weak trace"
+fakt = "Of the states readable from the text, [the preceding word says something about the word start, the page about the ending](../remotefox_analyza_kola_pokusy.md#which-state-says-something-about-the-start-and-the-ending-of-a-word); the first sign of the line nothing for hands 2 and 3, for hand 1 a weak trace"
 cisla = "difference of guessing a word part with a state against the same guessing on a text with parts dealt again, in points (it is not a gain of guessing: with the page it is guessed 63.6 → 63.7% and 35.8 → 33.9%); hands 2 and 3, as written, start / ending: last sign of the preceding word +7.2 / −0.3; ending of the preceding word +7.1 / +0.4; start of the preceding word +1.1 / +0.4; place in the line +0.3 / +0.1; first sign of the line +0.6 / +0.2; recto or verso +0.2 / +0.4; page +3.5 / +3.9; sheet +3.2 / +1.7; quire +3.3 / +1.2. Hand 1: last sign +2.9 / +0.4; first sign of the line +0.8 / +0.9; page +1.1 / +3.1. First sign of the line over five forms and both groups of hands −0.3 to +0.9. Hand as a state (hands 2 and 3) for the start +2.2 / +2.0 / +2.0 / +2.1 / +2.3. With parts dealt only within the page (keeps the page's preference), start: last sign of the preceding word +5.3 / +5.4 / +10.6 / +13.7 / +7.6 (hand 1 +1.8 / +1.6 / +4.1 / +4.2 / +2.4); first sign of the line −0.1 / −0.2 / +0.1 / −0.5 / +0.1 (hand 1 +0.8 / +0.5 / +0.7 / +0.7 / +1.1); place in the line +0.1 to +0.4"
 kontrola = "`parts_given_states.py`, `data/results/2026-10-07_parts_given_states/parts_given_states_run.txt`; from the remainder of the word alone 63.6% of starts and 35.8% of endings (hand 1 68.0 and 41.0%); five deals again; five forms of the text; the first word of the line is not measured; planted rule by the first sign of the line in 10 / 25 / 50% of words: start +0.1 / +2.2 / +9.1, ending 0.0 / +4.2 / +18.7; by the last sign of the preceding word +0.2 / +1.5 / +4.8 and +0.3 / +3.7 / +16.0; by the page +0.3 / +2.3 / +8.3 and +0.5 / +3.5 / +18.8: the measure does not see a rule in a tenth of the words, \"nothing\" is a weak exclusion; without a review"
 
 [[fakt]]
 kod = "I58"
 sekce = "I"
-fakt = "The third cracker [finds the settings of pages only sometimes](../remotefox_analyza_kola_pokusy.md#treti-lamac-posun-stranky-jako-dalsi-neznama); the numbers of one run fluctuate by tens of points"
+fakt = "The third cracker [finds the settings of pages only sometimes](../remotefox_analyza_kola_pokusy.md#the-third-cracker-the-page-shift-as-another-unknown); the numbers of one run fluctuate by tens of points"
 cisla = "quadrant unknown, correctly read words on held-out lines (share of pages with the true setting) at 12 / 24 / 48 thousand words: Latin wheels little 0.5 (26.7) / 26.9 (100) / 64.8 (100)%; fully 0.0 (51.1) / 1.1 (50.6) / 5.6 (25.4)%; Italian little 1.2 (26.7) / 3.9 (50.6) / 35.4 (100)%; fully 0.0 (26.7) / 0.4 (25.8) / 80.1 (100)%. Three splits of the same lines: Latin little 48 thousand 64.8 / 8.1 / 2.4%; Italian fully 48 thousand 80.1 / 83.6 / 53.1%; second cracker, Italian little, quadrant known 35.4 / 27.9 / 65.9%. Measure weighted by frequency, quadrant known: Latin little 6.3 / 44.0 / 22.3%, fully 2.1 / 4.4 / 7.7%; Italian little 3.5 / 4.0 / 13.2%, fully 2.6 / 3.9 / 9.5%"
 kontrola = "`wheel_device_solver3.py`, `data/results/2026-10-07_wheel_device_solver3/wheel_device_solver3_run.txt`, `docs/pozorovani/lamac_kola_3.md`; shuffled remainders at page shift −6.5 to +12.1, correct at most 0.6%; for the weighted measure and wheels fully the row backwards did not pass (391 against 404); parameters of the weighted measure tuned on one case; variance only over splits of lines; not run on the manuscript; without a review"
 
@@ -1844,21 +1844,21 @@ kontrola = "`wheel_device_solver3.py`, `data/results/2026-10-07_wheel_device_sol
 kod = "I59"
 stav = "⚠"
 sekce = "I"
-fakt = "The first sign of the line and the word starts of the line: [open for hand 1, nothing for hands 2 and 3](../remotefox_analyza_kola_pokusy.md#saha-prvni-znak-radku-pres-cely-radek-nebo-jen-k-sousednimu-slovu); the first conclusion \"chain across the first word\" withdrawn"
+fakt = "The first sign of the line and the word starts of the line: [open for hand 1, nothing for hands 2 and 3](../remotefox_analyza_kola_pokusy.md#does-the-first-sign-of-a-line-reach-across-the-whole-line-or-only-to-the-neighbouring-word); the first conclusion \"chain across the first word\" withdrawn"
 cisla = "word start guessed with the state \"first sign of the line\", points above starts dealt again (40 deals), five forms. Hand 1, the page held: +0.65 / +0.51 / +0.68 / +0.72 / +0.94 (2.4 to 3.2 deviations; none of 40 as high); page and last sign of the preceding word held: +0.42 / +0.37 / +0.43 / +0.15 / +0.54 (as high 0 / 0 / 3 / 10 / 0). By places, page and place held: second word +0.08 / +0.29 / +0.06 / +0.09 / −0.41; fourth and further +0.02 / +0.28 / −0.16 / +0.51 / −0.02. Hands 2 and 3: −0.06 / −0.11 / −0.42 / −0.53 / +0.09"
 kontrola = "`line_glyph_reach.py`, `data/results/2026-10-07_line_glyph_reach/line_glyph_reach_run.txt` (first run `_run_first.txt`: the null dealt across all places, \"second word +1.3 to +2.0\" was its artifact); planted line rule in a quarter of words: hand 1 +0.27 and +0.89, hands 2 and 3 +2.12 and +3.23; for hand 1 there is a trace of the size of that rule, for hands 2 and 3 it fails reliably; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I60"
 sekce = "I"
-fakt = "Marks on the wheel of f57v [do not stand farther from their neighbours than words on the wheel](../remotefox_analyza_kola_pokusy.md#stoji-znacky-na-kole-f57v-dal-od-sousedu-nez-slova-na-kole) and stand like short words; the distance does not distinguish a mark from a short word"
+fakt = "Marks on the wheel of f57v [do not stand farther from their neighbours than words on the wheel](../remotefox_analyza_kola_pokusy.md#do-the-marks-on-the-wheel-of-f57v-stand-farther-from-their-neighbours-than-the-words-on-the-wheel) and stand like short words; the distance does not distinguish a mark from a short word"
 cisla = "gaps between neighbouring items of a ring, median in degrees (in widths of the ring's sign): ring 1 word and word 2.00 (1.22; 21 gaps), mark and word 2.07 (1.26; 24), mark and mark 1.40 (0.85; 9); ring 3 2.83 (1.07; 12), 3.37 (1.27; 16), 2.25 (0.85; 3); ring 4 4.85 (1.34; 4), 3.68 (1.01; 6), 2.95 (0.81; 25); ring 2 mark and mark 2.10 (0.65; 68). The narrower of the two gaps of an item above the middle gap between words: ring 1 marks 0.68 (21), words of 2 and 3 signs 0.70 (12), of 4 and more 0.95 (21); ring 3 marks 0.90 (11), words 0.88 and 0.88; in ordinary text 0.75 and 0.82 (I45)"
 kontrola = "`f57v_mark_gaps.py`, `data/results/2026-10-07_f57v_mark_gaps/f57v_mark_gaps_run.txt`; angles from `data/f57v_prstence.tsv`, one measurement of the scan; comparison only within a ring; few marks; averages of the same already in `docs/pozorovani/f57v_kotouc.md` (2 Oct); the first run counted `@169;v` and `ch'` as words; after the review of 7 Oct"
 
 [[fakt]]
 kod = "I61"
 sekce = "I"
-fakt = "The sign `v` [stands almost only on the wheel of f57v](../remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole); with signs 169 to 172 it is the fifth sign of the row with which the book does not write"
+fakt = "The sign `v` [stands almost only on the wheel of f57v](../remotefox_analyza_kola_pokusy.md#does-the-sign-v-stand-anywhere-other-than-on-the-wheel); with signs 169 to 172 it is the fifth sign of the row with which the book does not write"
 cisla = "in the transcription 15×: f57v 14× (row 4, at sign 169 4, mark in rings 1 / 3 / 4: 3 / 2 / 1), f3r.9 once (`vor`). Words of the same template in form A, total / right after a word in `-o` (expected): `vor` 1 / 1 (0.1), `ror` 1 / 1 (0.1), `lor` 4 / 0 (0.2), `sor` 20 / 0 (1.2). The single `ror` (f90v1.6) stands in the surroundings `shctheo ror sheol ol`, `vor` in `sho vor sheoldam otchody ol`. Wheel signs with at most 5 occurrences elsewhere: 169, 170, 171, 172, `v`"
 kontrola = "count from the transcription, without a check; the shape on f3r on one crop, undecided; corrects I7 (\"twelve times and always on f57v\"); `theory_page_figures.py`, `data/results/2026-10-07_theory_page_figures/theory_page_figures_run.txt`"
 
@@ -1866,7 +1866,7 @@ kontrola = "count from the transcription, without a check; the shape on f3r on o
 kod = "I62"
 stav = "⚠"
 sekce = "I"
-fakt = "At the start of the rings of f57v [a line is drawn](../remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): three strokes on one straight line that does not point to the centre; the boundaries of the quadrants of the row go elsewhere through words"
+fakt = "At the start of the rings of f57v [a line is drawn](../remotefox_analyza_kola_pokusy.md#is-there-a-line-drawn-at-the-start-of-the-rings-and-where-does-the-boundary-of-the-quadrants-lie): three strokes on one straight line that does not point to the centre; the boundaries of the quadrants of the row go elsewhere through words"
 cisla = "strokes: ring 1 about 307°, ring 2 two strokes about 304°, ring 3 from about 303° to 301°, ring 4 nothing. The straight line through the six ends: misses the centre by 179 scan points, direction 135.9°, ends from it 4, 10, 20, 2, 3, 5 points; it intersects the centres of the bands at 306.7° / 304.7° / 301.6° / 297.4° and the first item of each ring begins 1.5° / 3.8° / 4.1° / 1.4° after it. Boundaries of the quadrants (centres of the gaps of the row) 304.3° / 44.7° / 134.1° / 219.1°, gaps 8.6° / 3.1° / 2.2° / 1.4°, widths of the quadrants 100.4° / 89.4° / 85.0° / 85.1°. Boundaries 2 to 4 cut through words in rings 1 and 3 (`rkedam`, `lkeeol`, `dkals`, `eeety`, `daram`, `kedar`)"
 kontrola = "ends of the strokes read by eye to about half a degree; three short strokes; other boundaries inspected without a finding; `f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`"
 
@@ -1874,14 +1874,14 @@ kontrola = "ends of the strokes read by eye to about half a degree; three short 
 kod = "I63"
 stav = "⚠"
 sekce = "I"
-fakt = "The rings of f57v [are not aligned against the row; lines from the sign `d` of the row through the inscriptions of the centre meet at one point](../remotefox_analyza_kola_pokusy.md#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu)"
+fakt = "The rings of f57v [are not aligned against the row; lines from the sign `d` of the row through the inscriptions of the centre meet at one point](../remotefox_analyza_kola_pokusy.md#what-lies-on-one-spoke-with-the-signs-of-the-row-and-where-do-the-inscriptions-of-the-centre-point)"
 cisla = "a spoke through each of the 68 signs of the row falls on a mark / of that on the same sign / on a word / into a gap: ring 1 9 / 0 / 40 / 19, ring 3 9 / 0 / 37 / 22, ring 4 24 / 3 (`l`, `r`, `d`) / 21 / 23; the same item under the same place of the row in two quadrants 0×. Line from the centre through the middle of an inscription: `aralarar` 57.2°, `okeely` 134.6°, `ocfhor okear` 225.5°, `arkaldy` 327.2°; the axes of the inscriptions miss the centre by 5 / 23 / 45 / 45 points. Four lines from a place of the row through the inscription of the same quadrant: for the 3rd place (`d`) they miss each other by 1, 1, 1, 2 points (common point 40 points from the centre, 57°; angles 100°, 92°, 78°, 90°), for places 2 and 4 by 19 to 24, further 34 to 229. Straight lines through a pair of opposite inscriptions enclose 89.8°. Straight lines through opposite identical signs of the row enclose 85.8° to 89.8° and cross 55 to 108 points below the centre. Inscriptions written along an arc each have one quadrant boundary inside them, inscriptions written along a ray lie 0.5° to 22.9° beyond the boundary of their quadrant"
 kontrola = "without a null and a planted check; agreement exactly to the sign about one in five (estimate); axis of a short word to a few degrees; reading of the centre as a graph of transitions (RemoteFox) not measured; `f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`"
 
 [[fakt]]
 kod = "I64"
 sekce = "I"
-fakt = "Of the 60 distinct words of the f57v wheel [24 stand only here](../remotefox_analyza_kola_pokusy.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal), 11 elsewhere at most five times, 25 are common"
+fakt = "Of the 60 distinct words of the f57v wheel [24 stand only here](../remotefox_analyza_kola_pokusy.md#which-wheel-words-stand-elsewhere-in-the-book-and-where-does-dairal-stand), 11 elsewhere at most five times, 25 are common"
 cisla = "only on the wheel: ring 1 11 words, ring 3 6, centre 7 of 9, ring 4 none. On the wheel 6 words repeat, each twice (`ar`, `otey`, `dal`, `okal`, `daiin`, `aiin`); 8 words also lie inside longer words of the wheel, 37 pairs, of that 16 on `ar`. Common words first in the line (all words 12%): `tchor` 57%, `saiin` 46%, `sar` 43%, `daiir` 41%; `daram` last in 71%"
 kontrola = "looked up in the transcription outside f57v, nothing merges; reading of the wheel by RemoteFox; `f57v_words.py`, `data/results/2026-10-08_f57v_words/f57v_words_run.txt`, `f57v_contained_words.py`"
 
@@ -1889,7 +1889,7 @@ kontrola = "looked up in the transcription outside f57v, nothing merges; reading
 kod = "I65"
 stav = "⚠"
 sekce = "I"
-fakt = "`dairal`, a word outside the wheel, [does not open a paragraph or a page; it has the shape of a word from a line start](../remotefox_analyza_kola_pokusy.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal)"
+fakt = "`dairal`, a word outside the wheel, [does not open a paragraph or a page; it has the shape of a word from a line start](../remotefox_analyza_kola_pokusy.md#which-wheel-words-stand-elsewhere-in-the-book-and-where-does-dairal-stand)"
 cisla = "5 occurrences: f57v outside the wheel, f66r.68 (10th word of 12), f67v1.27 (last on a ray), f86v6.36 and f115v.39 (first in a line); no line begins a paragraph. In ordinary text first in the line: `air` 0 of 64, `dair` 26 of 93 (28%), `sair` 12 of 26 (46%), `airal` 0 of 2, `dairal` 2 of 3"
 kontrola = "three occurrences in ordinary text, without a check; hypothesis 2 on the analysis page undecided; `f57v_words.py`, `data/results/2026-10-08_f57v_words/f57v_words_run.txt`"
 
@@ -1897,7 +1897,7 @@ kontrola = "three occurrences in ordinary text, without a check; hypothesis 2 on
 kod = "I66"
 stav = "⚠"
 sekce = "I"
-fakt = "Rare words of the wheel [gather on pages with circles](../remotefox_analyza_kola_pokusy.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal), not on pages where `dairal` stands"
+fakt = "Rare words of the wheel [gather on pages with circles](../remotefox_analyza_kola_pokusy.md#which-wheel-words-stand-elsewhere-in-the-book-and-where-does-dairal-stand), not on pages where `dairal` stands"
 cisla = "17 words of the wheel with at most 20 occurrences elsewhere (0.26% of the words of the text); occurrences on the page / expected / by chance: f68v1 5 / 0.3 / 0.0% (`shes` 5×), f85r2 4 / 0.4 / 0.1%, f70v1 3 / 0.2 / 0.2%, f73r 3 / 0.3 / 0.2%, f70v2 3 / 0.3 / 0.5%, f68r1 2 / 0.2 / 1.3%; pages with `dairal`: f66r 3 / 0.9 / 6.5%, f67v1, f115v and f86v6 only `dairal` itself"
 kontrola = "Poisson count, repetition of a word is counted every time, over 200 pages; without a planted check; the null \"another circular text in place of the wheel\" not measured, the cluster may be a matter of the kind of text; `f57v_words.py`, `data/results/2026-10-08_f57v_words/f57v_words_run.txt`"
 
@@ -1905,7 +1905,7 @@ kontrola = "Poisson count, repetition of a word is counted every time, over 200 
 kod = "I67"
 stav = "⚠"
 sekce = "I"
-fakt = "Rings 1 and 3 of the f57v wheel [are bound at the start by repetition; that the text did not fit into the third does not fit](../remotefox_analyza_kola_pokusy.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho)"
+fakt = "Rings 1 and 3 of the f57v wheel [are bound at the start by repetition; that the text did not fit into the third does not fit](../remotefox_analyza_kola_pokusy.md#are-rings-1-and-3-one-text-read-from-the-third)"
 cisla = "junction: the 3rd ring ends `daro` `v`, the 1st begins `v` `sa`; the 1st ends `sher` `saiin`, the 3rd begins `daiin` `otey`. Of all starts of both rings (1,643): the same item at the junction 3 → 1 in 1.3%, words differing by one letter at the junction 1 → 3 in 0.9%, both at once 1× (0.1%; in the family \"the same item or a word differing by a letter at both junctions\" 3 of 1,643, 0.18%: review). `v` at the junction in rings 1 / 3 / 4: first item / last / second; `v` at the end of the 3rd and at the start of the 1st is the same observation as the junction, new is only `v` in the 4th ring (11.4%); \"at once 0.06%\" is a product of three shares, natural measures give 0.11 to 0.22% (review). Place: gap at the junction of rings 1 / 2 / 3 / 4: 2.1° / 8.6° / 10.1° / 10.5° (middle gap elsewhere 2.0° / 2.0° / 3.0° / 3.2°); width of a letter by quarters from the start, scan points: 1st ring 25.5 / 29.5 / 29.3 / 33.2 (rank correlation with place 0.50; 0.4%), 3rd ring 26.3 / 29.8 / 30.3 / 29.3 (0.34; 8.2%); the row of seventeen narrows 94.6° / 86.8° / 83.2° / 80.2°. Common things on one ray: `s y` 4.2° and `o d` 6.4° next to each other, the other four 15° to 156°; within 10° 2 of 6 (with a turn 5.1% of positions; the threshold is the best of four, the others 16.7 / 8.3 / 5.1%)"
 kontrola = "one folio; pairs at the junction seen before counting; check of narrowing only the row of seventeen; direction of reading undecided; other circular pages not measured; review of 8 Oct (`docs/pozorovani/spojeni_recenze.md`, finding 7); `f57v_ring_order.py`, `data/results/2026-10-08_f57v_ring_order/f57v_ring_order_run.txt`"
 
@@ -1913,14 +1913,14 @@ kontrola = "one folio; pairs at the junction seen before counting; check of narr
 kod = "I68"
 stav = "⚠"
 sekce = "I"
-fakt = "On the f57v wheel [only two groups of marks clothe the word after them, `o d` `okeeod` and `l o` `lkeeol`](../remotefox_analyza_kola_pokusy.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady); in the book these two frames share cores more than others only after merging `k`/`t`; it is not a general rule"
+fakt = "On the f57v wheel [only two groups of marks clothe the word after them, `o d` `okeeod` and `l o` `lkeeol`](../remotefox_analyza_kola_pokusy.md#is-the-first-quadrant-of-the-third-ring-a-write-up-of-a-rewriting-rule-with-two-examples); in the book these two frames share cores more than others only after merging `k`/`t`; it is not a general rule"
 cisla = "wheel, 22 groups of marks, 15 of two and more marks: whole frame (the word begins with the first mark and ends with both) 2 of 15, on a new deal of words the average 0.14, two and more in 0.51% (the frame takes both orders of the marks at the end, because one example is in order and the other reversed; with one order there is one example: 25.17% and 9.29%); begins with the first mark 2 of 22 (deal 1.64); the word before the group ends with its last mark 3 of 22 (1.32; 13.4%). Book, paragraphs, words of 4+ glyphs, six forms: the first glyph is one of the last two in 7.2 to 9.2% of words, by 1.9 to 4.1 deviations less than when first glyphs are dealt among words with the same middle; `o…od` 21 (deal 28.8), `l…ol` 37 (80.1) in the text as written. Common cores of both frames: as written 3 of 16 and 20 (`k`, `ke`, `kche`; so many or more 22% of pairs of frames), after merging free forms 6 of 12 and 18 (`k`, `ke`, `kee`, `kche`, `kal`, `p`; 2%); in forms with a cut 0 to 1. Two free signs before a word in the text: 12 to 251 pairs by form, whole frame 0 to 1 (deal 0.0 to 2.3)"
 kontrola = "one folio, two examples; a frame tailored to both examples; the null on the wheel takes the words of the wheel as given; merging `k`/`t` added after the first run, 2% is not a test with a null; the prediction came out in 3 points of 4; review of 8 Oct (finding 6); `f57v_rewrite_rule.py`, `data/results/2026-10-08_f57v_rewrite_rule/f57v_rewrite_rule_run.txt`"
 
 [[fakt]]
 kod = "I69"
 sekce = "I"
-fakt = "Rings 1 and 3 of the f57v wheel [are not read from right to left](../remotefox_analyza_kola_pokusy.md#ctou-se-prstence-1-a-3-zprava-doleva): neither the letters in words nor the items one after another"
+fakt = "Rings 1 and 3 of the f57v wheel [are not read from right to left](../remotefox_analyza_kola_pokusy.md#are-rings-1-and-3-read-right-to-left): neither the letters in words nor the items one after another"
 cisla = "letters: 48 words, forwards / backwards in the text as written: stand in paragraphs 35 / 4, have an ending 36 / 3, a valid form 31 / 1; the model of neighbouring glyphs for forward reading in 42 to 43 words of 48, by +18.36 to +20.56 bits per word (six forms); the check (equally long words from other circles and from labels, 2,000 samples) recognizes the direction in 100.0%. Items: seam between words with the direction / against the direction, both rings, six forms: words next to each other −0.20 to −0.02 / −0.37 to −0.27 (difference at a new deal of words 27.0 to 55.1%), all pairs of words −0.07 to +0.06 / −0.55 to −0.34 (1.4 to 3.5%); the check with the same number of seams recognizes the direction in 86.5 to 99.2% of samples, a text read backwards gives a difference like the wheel or larger in 0.0 to 1.6%, a shuffled text \"recognizes the direction\" in 45.1 to 58.3%"
 kontrola = "\"it is not a text read backwards\" holds; \"has order along the direction\" weak (for words next to each other it does not differ from the dealt ones); one folio; reversal by glyphs; measured by the agent, without a review; `f57v_reading_direction.py`, `data/results/2026-10-08_f57v_reading_direction/f57v_reading_direction_run.txt`"
 
@@ -1928,7 +1928,7 @@ kontrola = "\"it is not a text read backwards\" holds; \"has order along the dir
 kod = "I70"
 stav = "▽"
 sekce = "I"
-fakt = "The column of words on f66r [laid on the fourth ring of the wheel counterclockwise](../remotefox_analyza_kola_pokusy.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): it is not a finding: the hooks of the fourth ring on which the two matches stand are one shape (I79), and with one reading a match is common"
+fakt = "The column of words on f66r [laid on the fourth ring of the wheel counterclockwise](../remotefox_analyza_kola_pokusy.md#do-the-columns-of-folio-f66r-follow-some-ring-of-the-wheel): it is not a finding: the hooks of the fourth ring on which the two matches stand are one shape (I79), and with one reading a match is common"
 cisla = "15 words against 15 items from 70° to 315°: 8 begin or end with their item (`rary` `r`, `ykeol` `l`, `saly` `y`, `salf` `s`, `fary` `f`, `doly` `d`, `saiin` `aiin`, `raral` `l`), with words scrambled 4.5, equal or more 0.03%; the rarest of 388 comparisons of fields from the wheel and from the folio. Calibration: the same search on 300 random folios gives a best comparison at least as rare in 13 (4.3%; 2.5 to 7.3%), median of the rarest 0.49%; a planted match is found from 8 words of 15 (94%), and a planted 8 of 15 gives a median 0.020%, that is, the same as the folio. The items at 70° and 24° have the same shape (like another three hooks of the ring and like `r` in the row): with one reading 7 of 15 and 0.48% (`r`) or 0.77% (`s`), with `r`≡`s` on the wheel and on the folio 8 of 15 and 0.23%. Only starts 4 of 15 (11.6%), only ends 4 of 15 (34.6%). Words beginning with an item and ending with a sign next to each other: 3 of 4 (4.0% without multiplying, chosen after inspection; `rary` and `salf` share a disputed hook). The column of signs against the 4th ring: 8 of 34 (0.8%, one of 388 comparisons, without multiplying), common piece exactly `s f c` (14.1%)"
 kontrola = "narrowed after calibration and a review of the same night from \"trace, about 10%\"; second review of 8 Oct (finding 4): \"at the level of chance\" was firmer than the calibration bears, the shape of the hooks measured beforehand would decide; error in the code not found; tests outside the script are not in the calibration; `f66r_wheel_match.py`, `f66r_match_calibration.py`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, `docs/pozorovani/spojeni_kalibrace.md`"
 
@@ -1936,7 +1936,7 @@ kontrola = "narrowed after calibration and a review of the same night from \"tra
 kod = "I71"
 stav = "⚠"
 sekce = "I"
-fakt = "The column of signs on f66r [has `sh`, 169 and 172; where from the wheel it takes them cannot be decided; `169v` are two signs](../remotefox_analyza_kola_pokusy.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je)"
+fakt = "The column of signs on f66r [has `sh`, 169 and 172; where from the wheel it takes them cannot be decided; `169v` are two signs](../remotefox_analyza_kola_pokusy.md#what-stands-in-the-column-of-signs-on-f66r-and-where-on-the-wheel-does-it-come-from)"
 cisla = "169 outside the row: 3rd ring at 173° to 179° (transcription `vo`; `v` and a loop from 169, mirrored and without a foot, under the `169v` of the row at 178° to 183°) and the column of f66r (without `v`, with a dot like 170); 172: 3rd ring and the column of f66r (195 on the folio is according to RemoteFox the same sign); 170 and 171: 4th ring. `sh` separately: 1st ring 55°, 3rd ring 199°, column of f66r 2× (at `sals` and `saly`). Motif `f 169 x` and `f c 172 x`; `v` in the column 0×. 34 signs = 2 × 17, the first 17 one each at 17 lines. 169 and 172 also stand in the row (four times each) and in the column right after their neighbour from the row; of the 34 signs of the column 28 stand as a single sign in the row, between the marks of the 3rd ring 27, in the 4th ring 27, between the marks of the 1st ring 23; neighbouring pairs of the column that are neighbours also in the row, 2 of 33 (scrambling 0.9; 22%) (review, own count). The quick counts are recomputed by scripts: I72, I77, I78"
 kontrola = "reading of shapes of a size of a few points from crops; the original heading \"takes from the marks of rings 1 and 3\" withdrawn after the review of 8 Oct (finding 1); 169 in the 3rd ring is a reading of the same night, not a datum of the transcription; the reading of the wheel in `f57v_reading.py` unchanged; picture `f57v_f66r_znak_169.jpg`"
 
@@ -1944,14 +1944,14 @@ kontrola = "reading of shapes of a size of a few points from crops; the original
 kod = "I72"
 stav = "⚠"
 sekce = "I"
-fakt = "The sign before a line on f66r and f49v [does nothing with the words of the line that could be read off](../remotefox_analyza_kola_pokusy.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v)"
+fakt = "The sign before a line on f66r and f49v [does nothing with the words of the line that could be read off](../remotefox_analyza_kola_pokusy.md#what-does-the-sign-before-a-line-do-with-the-text-of-the-line-on-f66r-and-f49v)"
 cisla = "147 measures on the text as written (whole tables sign × word part, swaps, shared words, the sign itself in words, blocks, agreement between folios, candidates on lines of the book): below 5% 12 (by chance about 7.4), below 1% 1 (about 1.5), rarest 0.96%. Words ending with an item of the 4th ring of their block 16 against 27.7 (3.7% from one side, 7.4% from both; without the item `y` 12 against 17.4). Pairs of words with the same core in lines of the same sign: f66r 50 against 79.4 (1.3% from below), f49v 70 against 42.8 (0.96% from above). Words in the line under the sign beginning with it: f66r 25 against 15.6 (3.4% from one side, 6.8% from both), f49v 0 against 3.5 (1.7% from below). Words ending with the sign of their line: f66r 18 against 25.2 (6.6%), f49v 11 against 11.7"
 kontrola = "check: the full rule at a sign with four lines found in 97 to 100% of runs, half in 24 to 74%, at a sign with one line never; empty runs 1 to 8%; 32 and 26 lines; the count \"below 5%\" is from two-sided shares, the numbers of individual measures from the nearer end; measured by the agent; review of 8 Oct (finding 8); `f66r_line_parts.py`, `data/results/2026-10-08_f66r_line_parts/f66r_line_parts_run.txt`, `docs/pozorovani/spojeni_radky.md`"
 
 [[fakt]]
 kod = "I73"
 sekce = "I"
-fakt = "The quadrants of the f57v wheel [do not differ in content more than the number of tested features bears; the inscriptions of the centre do not go with the quadrants they connect](../remotefox_analyza_kola_pokusy.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji)"
+fakt = "The quadrants of the f57v wheel [do not differ in content more than the number of tested features bears; the inscriptions of the centre do not go with the quadrants they connect](../remotefox_analyza_kola_pokusy.md#do-the-quadrants-of-the-wheel-differ-and-do-the-inscriptions-of-the-centre-go-with-the-quadrants-they-join)"
 cisla = "119 items of rings 1, 3 and 4 (55 words, 64 marks), seven features against quadrants, inequality of the table and the share of deals with equal or larger: word or mark 15.6%, first glyph 8.4%, last glyph 34.8%, start 48.8%, ending 3.7% (1st quadrant, words without ending 8 of 12), length 84.4%, which sign is a mark 73.1%. Inscriptions of the centre: opposite inscriptions around the circle the most similar of three pairings (0.75 against 0.68 and 0.57), along the ray the middle one (0.51 against 0.60 and 0.11); more similar to the words of their quadrants 3 of 8"
 kontrola = "without a check with a known answer; 55 words and 8 inscriptions; quadrants of inscriptions by the reading of RemoteFox; `f57v_quarter_words.py`, `data/results/2026-10-08_f57v_quarter_words/f57v_quarter_words_run.txt`"
 
@@ -1959,7 +1959,7 @@ kontrola = "without a check with a known answer; 55 words and 8 inscriptions; qu
 kod = "I74"
 stav = "⚠"
 sekce = "I"
-fakt = "Transitions in the text of one scribe [do not arrange themselves into a diagonal in the order of the wheel's row (weak); for the fourth ring the test does not see (open)](../remotefox_analyza_kola_pokusy.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole); the material for looking is in `docs/pozorovani/spojeni_prechody.md`"
+fakt = "Transitions in the text of one scribe [do not arrange themselves into a diagonal in the order of the wheel's row (weak); for the fourth ring the test does not see (open)](../remotefox_analyza_kola_pokusy.md#can-the-transitions-in-the-text-of-the-same-scribe-be-found-on-the-wheel); the material for looking is in `docs/pozorovani/spojeni_prechody.md`"
 cisla = "seam of hand 1 in the order of the row: on the best shifted diagonal 20.5% of the excess, with random order of signs along the row 21.7%, equal or more 54.6%; in the order of the 4th ring 7.7% against 8.6% (64.8%); the rarest of 64 combinations 11.8%. Between the signs of the row lies 46% of the seam excess of hand 1 (hands 2 and 3: 22 and 28%). A band of one place around the diagonal in the 4th ring: hand 2 14.7% against 7.2% (3.5%; carried by `r`→`a` 37.9%, `y`→`l` 16.3%, `l`→`k` 10.8%), hand 1 not (45%). Pairs of marks inside words of hand 1 (without the first lines of paragraphs, hence different counts than in I76): `od` 712 (expected 231), `ol` 1,586 (460), `ar` 400 (146), `ok` 1,080 (349); at the seam `o`→`l` 39 (4.1), `o`→`k` 70 (23.8). Of the 65 words of the wheel 22 have a core that hand 1 does not write even once"
 kontrola = "weak exclusion: a planted \"by four places further\" is visible for the row from a fifth of the pairs, for the 4th ring not even at a half (14.3%); measured by the agent; review of 8 Oct (finding 5); `scribe_transitions.py`, `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt`"
 
@@ -1967,7 +1967,7 @@ kontrola = "weak exclusion: a planted \"by four places further\" is visible for 
 kod = "I75"
 stav = "⚠"
 sekce = "I"
-fakt = "The seam [is not a step along a ring of the real f57v wheel for hands 2, 3 and 5](../remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-prstencu-skutecneho-kola) (up to 7 to 13% of words); for hand 1 a weak trace on the fourth ring, dependent on how the word of the ring is read; as two rings against each other weak (narrowed test: I80)"
+fakt = "The seam [is not a step along a ring of the real f57v wheel for hands 2, 3 and 5](../remotefox_analyza_kola_pokusy.md#is-the-seam-a-turn-of-the-rings-of-a-real-wheel) (up to 7 to 13% of words); for hand 1 a weak trace on the fourth ring, dependent on how the word of the ring is read; as two rings against each other weak (narrowed test: I80)"
 cisla = "22,594 rules times relations on 30 texts (hands 1, 2, 3, 5 and together × six forms): 35 rows, 1,050 cells; below 5% there are 61, for wheels with signs dealt again on average 51.4 (25.5%). Check: a planted step along the row found from 13% of replaced words (7% on the edge), two rings against each other only from 37%, a state from the first sign of the line from 1.4%. Traces: word start from the row through the difference of places of the ends of the two preceding words 0.10 to 0.15% (times 35 rows 3.5 to 5.3%; the shift is different in each hand); 4th ring every other place and the seam of hand 1: 908 hits against 582.8 in 7,396 seams (1.7 to 2.4%; outside the text the search not confirmed: 1st ring of the wheel 11 of 51 against 7.2, f66r 19 of 219 against 19.3). Step along a ring for hand 1 in six forms 1.20 / 2.25 / 11.50 / 27.95 / 0.95 / 0.50%, row 1.65%, that is, where the check reports a planted step in 7 to 13% of words (hands 2 and 3: 52.50 to 81.30%); read only from single signs, without the rule \"the word of the ring gives its first glyph\", 17.7 to 35.7%, row 17.0% (review, own count; I74 for the same step 64.8%). Sign of the column of f66r and f49v as input or state: 3 rows of 56 below 5% (by chance 2.8)"
 kontrola = "follows I43 and I36 with the actual order of signs; traces chosen after inspection; the wheel is one; the check is one realization per share, only hand 3 and a step along the row; both ends of the seam on the row are had by 34 to 39% of seams; measured by the agent; review of 8 Oct (finding 2; the null is balanced: 60 shuffled texts 0.51 / 0.46 / 0.46); `wheel_rotation_search.py`, `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt`, `docs/pozorovani/spojeni_otaceni.md`"
 
@@ -1975,7 +1975,7 @@ kontrola = "follows I43 and I36 with the actual order of signs; traces chosen af
 kod = "I76"
 stav = "⚠"
 sekce = "I"
-fakt = "Pairs of marks from the f57v wheel [are neighbours inside words in the text](../remotefox_analyza_kola_pokusy.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare), in both orders; whether more for hand 1, the test does not distinguish; as a swap, seam or clothing they do not stand out (weak)"
+fakt = "Pairs of marks from the f57v wheel [are neighbours inside words in the text](../remotefox_analyza_kola_pokusy.md#does-anything-happen-in-the-text-of-the-same-scribe-with-the-pairs-of-marks-from-the-wheel), in both orders; whether more for hand 1, the test does not distinguish; as a swap, seam or clothing they do not stand out (weak)"
 cisla = "56 measures × 2 sets (wheel, f66r) × 5 texts × 6 forms, 5,951 cells, 1,288 families; against pairs of similarly frequent signs. Next to each other in a word in written order: level 0.74 to 0.79 for hand 1 (p 0.004 to 0.036), 0.74 to 0.77 for hand 2, 0.70 to 0.75 for hand 3, 0.68 to 0.76 in the whole text; the only measure that holds in six forms; it was named in the prediction, so it is not multiplied (among all 1,288 families it would not survive); against false wheels from similar signs only 0.0 to 0.7% for hands 1 and 2; written minus reversed order p 0.17 to 0.85 (both review, own count). Hand 1: `ol` 1,970 against 572.1, `ok` 1,169 against 384.5, `od` 886 against 300.8, `ar` 504 against 177.4. Hand 1 minus hand 2: −0.02 to +0.05 (p 0.598 to 0.814; without power: a rule planted in a fifth of the lines of hand 1 gives +0.10, p 0.231). Seam 0.66 to 0.73 (p 0.077 to 0.183). Trace: groups from f66r substitute for each other in words (swap anywhere 0.68 to 0.77 in the whole text, hand 3 median p 0.025; not predicted)"
 kontrola = "false wheels 4.7% and 6.4% of cells below 0.05; a planted rule in a fifth of the lines is seen at the seam, neighbouring words and twins (for neighbourhood only at a false wheel, the wheel itself is there above the middle already without a hit), it does **not** see at swap, clothing, measures by place and difference of hands, so those negative results are weak; instrument modified after the check; measured by the agent; review of 8 Oct (finding 3); `mark_pairs_in_text.py`, `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt`, `docs/pozorovani/spojeni_dvojice.md`"
 
@@ -1983,7 +1983,7 @@ kontrola = "false wheels 4.7% and 6.4% of cells below 0.05; a planted rule in a 
 kod = "I77"
 stav = "⚠"
 sekce = "I"
-fakt = "[The columns of f66r among themselves](../remotefox_analyza_kola_pokusy.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu): the signs are not variants of a word, the column is not running text (weak); three traces seen beforehand: seven words with the template have exactly two signs, five of them have their last consonant among them, and three words of the column are written with items of the wheel"
+fakt = "[The columns of f66r among themselves](../remotefox_analyza_kola_pokusy.md#what-do-the-columns-of-f66r-say-about-each-other-without-the-lines-of-text): the signs are not variants of a word, the column is not running text (weak); three traces seen beforehand: seven words with the template have exactly two signs, five of them have their last consonant among them, and three words of the column are written with items of the wheel"
 cisla = "variants: 19 forms that are a word of the book, with groups dealt among words 17.1 (31.9%); seam between words of the column −2.27 against −1.02 (71.8%), four further scores 24.9 to 60.1%; all 7 words with the template have exactly two signs (two signs have 9 of 15; 0.56% exactly; as a difference of means 19.0%); last glyph among the signs of the word 5 of 15 (2.5; 5.2%), all 5 with the template (1.7; 0.4%); first glyph 1 (2.0); written with items of the wheel 3 words (`saiin`, `sa` `l` `y`, `dar` `y`), against equally frequent words of the book expected 0.68 (1.76%; with two to four items 2 against 0.17, 1.10%); the first version with a null from running text had 2.5 (47.8%)"
 kontrola = "null: groups of signs dealt again among words, 20,000 times; there is no check with a known answer; the statistic \"exactly two signs\" chosen after the table (there are 34 signs, 32 lines, it is not by the layout of the lines); template and last glyph chosen after inspection; four of the five words with the last glyph among the signs are I25; running text the test would recognize in 51% of cases (review); the first version of the seam score gave an artifact of 0.5% (smoothing); second review of 8 Oct (findings 3 and 5: null of theory 18 corrected); `f66r_column_alone.py`, `data/results/2026-10-08_f66r_column_alone/f66r_column_alone_run.txt`"
 
@@ -1991,7 +1991,7 @@ kontrola = "null: groups of signs dealt again among words, 20,000 times; there i
 kod = "I78"
 stav = "⚠"
 sekce = "I"
-fakt = "The lines of f66r [are not variants of one sentence](../remotefox_analyza_kola_pokusy.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov) more than the lines of other pages; the same number of words is given by the line width (weak)"
+fakt = "The lines of f66r [are not variants of one sentence](../remotefox_analyza_kola_pokusy.md#are-the-lines-of-f66r-variants-of-one-sentence-and-why-do-they-have-the-same-number-of-words) more than the lines of other pages; the same number of words is given by the line width (weak)"
 cisla = "words at the same place in two lines: 0.221 against 0.214 in scrambled lines (0.9%; in six forms 0.2 to 11.0%), f66r 27th to 70th of 90 pages; lines one under another 7.4 to 18.2%; variance of the number of words in 27 full lines 0.73 to 1.00 of the variance after refilling (16.5 to 55.7%), among pages 20th to 56th of 90; lines of the same word of the column against neighbours of different words: difference −0.052 to +0.011 (38.8 to 91.6%)"
 kontrola = "recomputation of the quick counts from I71; there is no check with a known answer; the prediction came out except for the ratio of variances (expected 0.8 to 1.2, in three forms 0.73 to 0.77); without a review; `f66r_lines_alike.py`, `data/results/2026-10-08_f66r_lines_alike/f66r_lines_alike_run.txt`"
 
@@ -1999,7 +1999,7 @@ kontrola = "recomputation of the quick counts from I71; there is no check with a
 kod = "I79"
 stav = "⚠"
 sekce = "I"
-fakt = "The hooks of the fourth ring of the f57v wheel that the transcription reads `r` and `s`, [are one shape; whether `r` or `s`, the sheet did not decide](../remotefox_analyza_kola_pokusy.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar)"
+fakt = "The hooks of the fourth ring of the f57v wheel that the transcription reads `r` and `s`, [are one shape; whether `r` or `s`, the sheet did not decide](../remotefox_analyza_kola_pokusy.md#are-the-hooks-of-the-fourth-ring-which-the-transcription-reads-r-and-s-one-form)"
 cisla = "sheet of 24 signs in random order, four blind readers, question on the bottom of the sign (tail to the left, or bowl open to the right): hooks of the 4th ring (323°, 24°, 70°, 106°, 137°, 282°; transcription reading `r s r r s s`) 6 of 6 tail; `r` with a known reading (8 from the row, 2 marks of the 1st ring) 9 tail, 1 cannot say; `s` with a known reading (marks of the 1st and 3rd ring, first glyph of 6 words of the 1st ring) 7 bowl, 1 tail (mark of the 3rd ring at 92°); agreement of readers 24 of 24. Standalone `s` with a known reading are two on the sheet and one has a tail. For I70: with a uniform reading 7 words of 15 (as `r` 0.28%, as `s` 0.76%; review, own count)"
 kontrola = "the readers are runs of one model, the feature was given to them by the main session; 6 of 7 bowls stand at a word start next to the following sign; the prediction was not written down; the reading of the wheel in the script unchanged; the original heading \"and that `r`\" withdrawn after the second review of 8 Oct (finding 2); `f57v_hook_shapes.py`, `data/f57v_hook_shapes_raters.tsv`, `data/results/2026-10-08_f57v_hook_shapes/f57v_hook_shapes_run.txt`"
 
@@ -2007,7 +2007,7 @@ kontrola = "the readers are runs of one model, the feature was given to them by 
 kod = "I80"
 stav = "⚠"
 sekce = "I"
-fakt = "The seam [is not the row and the fourth ring of the f57v wheel turned against each other](../remotefox_analyza_kola_pokusy.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe): from 10 to 20% of words it holds, below that open"
+fakt = "The seam [is not the row and the fourth ring of the f57v wheel turned against each other](../remotefox_analyza_kola_pokusy.md#are-the-seam-row-and-the-fourth-ring-turned-against-each-other): from 10 to 20% of words it holds, below that open"
 cisla = "five forms of the rule (φ fixed, free per page, free per line, step per word, φ from the first sign of the line) × hands 1, 2, 3 × six forms: 90 cells, two below 5% (by chance 4.5), the smallest 3.0%. Fixed φ, share of shuffled wheels equal or better: hand 1 8.5 to 38.6%, hand 2 37.6 to 94.5%, hand 3 6.4 to 92.1%. Check (hand 1, rule kept in 80% of opportunities): a fixed turn named correctly from 10% of words for 6 rules of 7, from the held-out ones (on which the measure was not selected) for 3 of 4 (all 4 from 20%), at 5% none; step per word from 10%, state from the first sign of the line from 5%; shuffled text 8.8 to 85.0%. Trace: step for hand 2 in two forms 3.0 and 4.0% (over six forms 10.3%)"
 kontrola = "closes the hole of I75 (there only from 37% of words); below 10% of words it does not see; check only on hand 1; the rule concerns at most 35 to 50% of seams; wheel read by the transcription (three hooks of the 4th ring as `s`; with the hooks uniformly as `r` 7 cells of 90 below 5%, the smallest 1.33%, so the same: `wheel_two_rings_hooks.py`); measure for fixed φ chosen of 14 on planted texts; one planted text per row of the check; measured by the agent; second review of 8 Oct (code partly); `wheel_two_rings.py`, `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt`, `docs/pozorovani/spojeni_dva_prstence.md`"
 
@@ -2015,7 +2015,7 @@ kontrola = "closes the hole of I75 (there only from 37% of words); below 10% of 
 kod = "I81"
 stav = "⚠"
 sekce = "I"
-fakt = "A step of two places along the fourth ring of the f57v wheel [is told by the seam of hand 1 only thanks to one word of the ring, `teodar` two places after `y`](../remotefox_analyza_kola_pokusy.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte); a weak trace, one cell of the family I75"
+fakt = "A step of two places along the fourth ring of the f57v wheel [is told by the seam of hand 1 only thanks to one word of the ring, `teodar` two places after `y`](../remotefox_analyza_kola_pokusy.md#does-a-step-along-the-fourth-ring-say-the-seam-of-hand-1-and-does-it-stand-on-how-the-ring-is-read); a weak trace, one cell of the family I75"
 cisla = "the largest score over steps ±1 to ±17, mean over six forms, against 2,000 rings with items dealt again: word read by the first glyph 0.75% (hooks as in the transcription) and 2.25% (hooks as `r`, I79); without the output of the word `teodar` 7.35 and 14.15%; all hooks as `s` 0.30%; only among single signs 15.30 and 22.45%; hands 2 and 3 15.7 to 63.0%. It is carried by `l`→`d` 388 against 271.8, `y`→`k` 233 against 124.9, `y`→`t` 126 against 61.3, `o`→`l` 45 against 4.8. Check: a planted step visible for 6 wheels of 10 when it governs 8.4% of all seams (median 2.1%), for 10 of 10 at 16.8%, for 1 of 10 at 4.2%; the excess for hand 1 is 364 seams of 9,004 (4.0%)"
 kontrola = "recomputation of the trace from I75 after the review; the reading rule was justified by no one beforehand; the wheel is one; in the family I75 chance at this level gives two to three rows; the first run had an error in the null (false 0.00%); the prediction came out in 2 points of 3; `y`→`k` and `y`→`t` are D18; second review of 8 Oct (code without error; finding 4); `wheel_ring4_step.py`, `data/results/2026-10-08_wheel_ring4_step/wheel_ring4_step_run.txt`"
 
@@ -2023,7 +2023,7 @@ kontrola = "recomputation of the trace from I75 after the review; the reading ru
 kod = "I82"
 stav = "⚠"
 sekce = "I"
-fakt = "The numbered signs of the f66r column [stand at the second lines of paragraphs on `t` two of three](../remotefox_analyza_kola_pokusy.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku); lines in `sair` are on the folio the second lines of paragraphs, in the book not (weak)"
+fakt = "The numbered signs of the f66r column [stand at the second lines of paragraphs on `t` two of three](../remotefox_analyza_kola_pokusy.md#where-in-the-paragraphs-of-f66r-and-f49v-do-the-numbered-signs-stand-and-what-stands-at-the-second-lines); lines in `sair` are on the folio the second lines of paragraphs, in the book not (weak)"
 cisla = "169 at the 2nd line of the 2nd paragraph, 172 at the 2nd line of the 5th paragraph, 195 at the 5th line of the 5th paragraph; at second lines 2 of 3 (5.65% exactly; at paragraphs in `t` 0.60%), without 195 2 of 2 (2.02% and 0.20%). f49v: 164 at the 2nd line of the 2nd paragraph, 140 three times elsewhere; 1 of 4 (40.77%). Lines beginning with `sair` or `saiir`: 3 of 3 at second lines (5 of 32; 0.20%); book without f66r: 1 second line of 735, 13 others of 3,363. Equally situated lines of paragraphs: form 0.223 against 0.214 (19.2%)"
 kontrola = "recomputation of the quick counts of theories 9 and 10; the quick count did not take 195 and had \"once of 665\"; features chosen after inspection; three signs, five paragraphs; third review of 8 Oct (by reading, without a finding); `f66r_paragraphs.py`, `data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt`"
 
@@ -2031,7 +2031,7 @@ kontrola = "recomputation of the quick counts of theories 9 and 10; the quick co
 kod = "I83"
 stav = "⚠"
 sekce = "I"
-fakt = "The sign of the f66r column [as a count reckoned from the end of the first ring](../remotefox_analyza_kola_pokusy.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole): a trace on the edge (3.6% over all measures), not repeated on f49v; as an angle in the row nothing"
+fakt = "The sign of the f66r column [as a count reckoned from the end of the first ring](../remotefox_analyza_kola_pokusy.md#is-the-sign-of-the-f66r-column-a-count-or-an-angle-on-the-wheel): a trace on the edge (3.6% over all measures), not repeated on f49v; as an angle in the row nothing"
 cisla = "place of the sign in the row reckoned from the end of the 1st ring: the word of the column similar to the item by at least 60% in 3 of 13 (`saiin`–`saiin`, `qokal`–`qokar`, `ykeol`–`shkeal`; deal 0.54; 0.97%); begins or ends with the first glyph of the item 5 of 13 (1.2; 0.3%); first word of the line 5 of 27 (2.1; 4.1%); other rings and directions 23.7 to 100%; at least one equally rare of the 27 numbers is had by 3.6% of deals. f49v: 1 of 17 (1.5; 85.9%). Angle: form 0.368 against 0.345 (23.4%), all signs 0.442 against 0.447 (56.5%)"
 kontrola = "null: counts (groups) dealt again; there is no check; second table and theory 21 added after inspection; the same sign stands at different words; the prediction (nothing below 5% after counting the measures) failed by a little; with other nulls (counts among different signs; random order of the row) 0.6 and 4.2%; the named pairs stand on reading `saiin` and `dydas` as one item (with the transcription's items other pairs, 2.5%); third review of 8 Oct; `f66r_counting.py`, `data/results/2026-10-08_f66r_counting/f66r_counting_run.txt`"
 
@@ -2039,7 +2039,7 @@ kontrola = "null: counts (groups) dealt again; there is no check; second table a
 kod = "I84"
 stav = "⚠"
 sekce = "I"
-fakt = "Words of the f66r column [three are written whole on the f57v wheel and have in the column a sibling one glyph away; hence the column is closer to the wheel than equally rare words of the book](../remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy); the eight words outside them are not closer; the same thing as theory 18 in I77, power 1 : 15 to 1 : 170"
+fakt = "Words of the f66r column [three are written whole on the f57v wheel and have in the column a sibling one glyph away; hence the column is closer to the wheel than equally rare words of the book](../remotefox_analyza_kola_pokusy.md#are-the-words-of-the-f66r-column-closer-to-what-is-written-on-the-wheel-than-equally-rare-words-of-the-book); the eight words outside them are not closer; the same thing as theory 18 in I77, power 1 : 15 to 1 : 170"
 cisla = "similarity to the most similar item or to a run of 2 to 4 items of a ring: 0.757 against 0.634 for 20,000 drawn columns (0.03%); 1st ring 0.713 against 0.584 (0.01%), 4th ring 0.594 against 0.519 (1.23%), 3rd ring 0.556 against 0.539 (29.98%); words similar by at least 75% 9 against 4.14 (0.52%); without the three words written exactly 0.696 against 0.625 (2.34%). Only with forms along the direction of writing 0.711 against 0.625 (0.41%); only whole items 0.672 against 0.597 (1.46%); 8 words outside both families and `saiin` 0.669 against 0.640 (26.00%). By units (two families, nine words) three exact matches are had by 0.58% of drawn columns, only along the direction of writing two and 6.4% (review). With families built also in the drawn columns (3,000): 0.757 against 0.626 (none as high), 1st ring none, 4th ring 2.17%, 3rd ring 27.33%. With one, less similar word from each family (11 words): 0.714 against 0.642 (3.02%), 1st ring 0.94%, 4th ring 16.64%. Calibration: f66r 0.122 above its words for comparison, 54 fifteens of labels from 30 pages on average 0.038, as high or higher two (f75v 0.135 and 0.127). Numbers from the recomputation of 12 Oct 2026 with today's reading of the wheel"
 kontrola = "null: words of the book equally frequent (half to double) and differing by at most a glyph in length; families `rary` `dary` `fary` and `sals` `saly` `salf` treated in two ways, both added after the first table; labels are near the wheel in general; distinct forms of the wheel 696; `dary` is on the wheel only as `y` `dar` with items in the opposite order, not in any direction of reading; \"none of 3,000\" for families is overshot (fairer 0.07 to 0.33%); there is no check with a known answer; the test arose after the matches; third review of 8 Oct (code without error, null fair); `f66r_words_from_wheel.py`, `data/results/2026-10-08_f66r_words_from_wheel/f66r_words_from_wheel_run.txt`"
 
@@ -2047,7 +2047,7 @@ kontrola = "null: words of the book equally frequent (half to double) and differ
 kod = "I85"
 stav = "⚠"
 sekce = "I"
-fakt = "The word column of f66r [is of the 26 circular texts of the book the nearest to the f57v wheel, but only thanks to marks written next to each other; the order of items matters and it is carried by `sa` `l` `y`, if that place is read as three items (the transcription has `sal,y`)](../remotefox_analyza_kola_pokusy.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole)"
+fakt = "The word column of f66r [is of the 26 circular texts of the book the nearest to the f57v wheel, but only thanks to marks written next to each other; the order of items matters and it is carried by `sa` `l` `y`, if that place is read as three items (the transcription has `sal,y`)](../remotefox_analyza_kola_pokusy.md#is-the-word-column-of-f66r-close-precisely-to-the-wheel-of-f57v-and-does-the-order-of-the-items-on-the-wheel-matter)"
 cisla = "f57v 0.122 above words for comparison, second f73v 0.074, the other 25 mean 0.004 and variance 0.041 (f57v 2.9 variances above); only whole items: f57v 9th of 26 (0.017); f57v from words alone 0.019 (29.72%). Items of the rings scrambled, 1,000 times: 0.683 against the real 0.757 (equal or more 0.2%); words written exactly 3 against 1.17 (0.5%); exactly `saly` 0.6% of scramblings, `dary` 12.9%, `saiin` 100%. Gaps `sa`–`l` 16.7 and `l`–`y` 20.6 points, 4th and 6th smallest of 53 gaps between items of the 1st ring (median 37.3); after `y` 49.1. In ink across the whole height of the band `sa`–`l` 9.0 and `l`–`y` 21.6 (inside words median 7.1, between items 32.2), but 9.0 is the distance to the tip of the stroke of `l`; at the height of the letter bodies 18.5 and 25.5 (fifth review): both gaps on the same edge, they do not decide the reading of that place"
 kontrola = "one place of the wheel and one word; other circular texts do not have standalone marks; stricter variants and order added after the first run; the prediction (f57v among the top three) came out; `sa` `l` `y` and `saiin` are our division and joining of the transcription's items (`sal,y`, `s,aiin`): if `saly` is one word, the order test says nothing about it; 0.6% is the smallest of fifteen words (after counting about 2.7%; only along the direction of writing 1.7%); the gaps do not decide the reading; fourth review of 8 Oct; `f66r_words_from_circles.py`, `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt`"
 
@@ -2055,7 +2055,7 @@ kontrola = "one place of the wheel and one word; other circular texts do not hav
 kod = "I86"
 stav = "⚠"
 sekce = "I"
-fakt = "The template of seven words of the f66r column [ends for the most part in `-ry`/`-ly`, which in the book is a word end from the line end (A28 otherwise)](../remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-slova-z-okraju-radku); that the column carries words from line margins does not follow from the numbers; words of the wheel do not stand at line margins"
+fakt = "The template of seven words of the f66r column [ends for the most part in `-ry`/`-ly`, which in the book is a word end from the line end (A28 otherwise)](../remotefox_analyza_kola_pokusy.md#are-the-words-of-the-f66r-column-words-from-the-edges-of-lines); that the column carries words from line margins does not follow from the numbers; words of the wheel do not stand at line margins"
 cisla = "words of the form consonant, `a`/`o`, `r`/`l`, consonant (64 distinct, 182 occurrences) last in the line 51.1% (six forms 49.4 to 54.4%), four-glyph words in general 12.0%. `dary` 10 of 14 last; `saiin` 54 of 118 first, `ykeol` 5 of 14, `qor` 6 of 20. Rare words of the column together (8 words, 60 occurrences): last 25.0% against 13.8% for equally rare words (14.51%), first 20.0% against 14.5% (26.16%). Words of the wheel (18 words, 143 occurrences): last 9.1% against 12.8%, first 17.5% against 14.2%. Fourth review, own counts: other words in `-ry`/`-ly` outside the template last in the line 47.1% (192 of 408); template against words outside it with the same last two glyphs 51.4% against 51.7%; words of the column without `dary` 10.9%; 69% of occurrences of words of the column mid-line; `saiin` first in the line like other words in `s` (34.8%)"
 kontrola = "it is A28 and A33 said differently, the template adds nothing; the column as a whole weak; \"consonant\" in the script is anything except `a`, `o`; there is no check; fourth review of 8 Oct; `f66r_column_line_edges.py`, `data/results/2026-10-08_f66r_column_line_edges/f66r_column_line_edges_run.txt`"
 
@@ -2063,7 +2063,7 @@ kontrola = "it is A28 and A33 said differently, the template adds nothing; the c
 kod = "I87"
 stav = "⚠"
 sekce = "I"
-fakt = "Marks in groups on the f57v wheel [stand apart from each other more than the letters of a word and less than other items](../remotefox_analyza_kola_pokusy.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova): the groups are groups on the scan"
+fakt = "Marks in groups on the f57v wheel [stand apart from each other more than the letters of a word and less than other items](../remotefox_analyza_kola_pokusy.md#do-the-marks-in-groups-stand-apart-as-items-or-as-letters-of-a-word): the groups are groups on the scan"
 cisla = "gaps in ink by ring, scan points, median: 1st ring inside words 7.1 (63 gaps), two marks 26.9 (10), mark and word 41.4 (22), two words 38.9 (21); 3rd ring 7.1 (30), 25.2 (3), 32.5 (16), 30.7 (12). Pairs: `l g` 3.9, `f o` 6.3, `d o` 13.4, `l o` 15.8, `l y` 21.6, `o d` 27.5 and 25.2, `v r` 26.3, `s y` 29.1 and 29.0, `o l` 30.6, `o k` 31.4, `a r` 45.2"
 kontrola = "a measure of the scan, no test; 4th ring not measured (circles and faded signs in the band); a slanted sign hides the gap; kind of item by our reading; the prediction came out in direction; fifth review of 8 Oct: `l g` and `f o` are not written tightly (overlapping strokes; between bodies 19.2 and 36.5, all ten pairs 19 to 48), nine pairs of ten below the median of pairs of words, 3rd ring without power, the measure almost repeats the table of angles; `f57v_mark_gaps.py`, `data/results/2026-10-07_f57v_mark_gaps/f57v_mark_gaps_run.txt`"
 
@@ -2071,7 +2071,7 @@ kontrola = "a measure of the scan, no test; 4th ring not measured (circles and f
 kod = "I88"
 stav = "⚠"
 sekce = "I"
-fakt = "Words of the f57v wheel [are built like words of the book and are not written like paragraphs of hands 1, 2, 3 and 5; from texts of hand 4 (pages with circles) they cannot be told apart](../remotefox_analyza_kola_pokusy.md#jsou-slova-kola-psana-jako-odstavce-jako-popisky-nebo-jako-texty-stranek-s-kruhy); \"like labels\" holds only for the nine inscriptions of the centre"
+fakt = "Words of the f57v wheel [are built like words of the book and are not written like paragraphs of hands 1, 2, 3 and 5; from texts of hand 4 (pages with circles) they cannot be told apart](../remotefox_analyza_kola_pokusy.md#are-the-wheel-words-written-like-paragraphs-like-labels-or-like-the-texts-of-pages-with-circles); \"like labels\" holds only for the nine inscriptions of the centre"
 cisla = "41 of 65 words of the wheel are directly words of the book; the 24 that stand nowhere else: pairs of signs −3.322 against −3.286 (words of paragraphs of hand 1 written once), −3.337 and −3.191 (labels of hands 1 and 4), shuffled −5.7 to −6.3, foreign −7.125; six shuffled of 24 recognized in 61 to 100%. Reader over all features: the wheel 1.06 to 1.72 bits per word from paragraphs, so far 0 of 300 pieces of hands 1, 2, 3 in five forms; with equally rare words 0.0% (three rings without the centre at most 1.0%), hand 5 0.0%; kind recognized for 65 words in 90 to 95%. With paragraphs of hand 4 (544 words on 10 pages): three rings called like them in 3 / 4 / 5 forms of 5 (reader of all features / shape / pairs of signs), the whole wheel lies as far as 22.3 / 12.0 / 0.0 / 20.0 / 21.3% of their pieces. Centre: 7 words of 9 in `o`, none with a bench, paragraphs 0.0 to 3.7%, circles 0.0 to 9.7%; 4 of 9 inscriptions chains (nines of equally long labels 17 to 31%, of paragraphs and circles 0 to 4%). The extra-sign rule works for 4 words of 65"
 kontrola = "65 words, one folio, our reading; the test sees the shape of the word, not its role; hand 4 and a \"page with circles\" cannot be separated (of pieces called \"paragraphs of hand 4\" 51 to 73% are paragraphs); hand 1 at the wheel is from the header of the transcription; failed \"the hand does not carry across kinds\" (reader of shape 72 to 81%) and \"shape of the last word of the line\"; side note: the piece `d` of the cautious cut only thanks to f57v (118 lines of 38,540); searcher and opponent (agents), nine scripts identical to the sign on repetition; `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/druh/`, `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/vysledek.json`"
 
@@ -2079,7 +2079,7 @@ kontrola = "65 words, one folio, our reading; the test sees the shape of the wor
 kod = "I89"
 stav = "⚠"
 sekce = "I"
-fakt = "Words that stand only on the f57v wheel [do not differ in the order of glyphs from words the book writes once; they stand at groups of marks (weak) and neighbouring words have no fixed relation](../remotefox_analyza_kola_pokusy.md#z-ceho-jsou-slova-ktera-stoji-jen-na-kole-a-kde-na-kole-stoji)"
+fakt = "Words that stand only on the f57v wheel [do not differ in the order of glyphs from words the book writes once; they stand at groups of marks (weak) and neighbouring words have no fixed relation](../remotefox_analyza_kola_pokusy.md#what-are-the-words-that-stand-only-on-the-wheel-made-of-and-where-on-the-wheel-do-they-stand)"
 cisla = "24 of 60 distinct words. Model of neighbouring glyphs 3.390 bits per step; equal or higher 11.9% of draws of paragraphs, 66.9% of labels, 32.2% of circles, 39.9% of paragraphs of hand 1; a quarter admixture of words with shuffled glyphs recognized in 91 to 95%, Latin sign by sign (7.26 bits) at a tenth of words in 62 to 66%, at a quarter in 96 to 98%. From the row of seventeen 58.9% of glyphs (circles 57.6%, hand 1 58.0%, labels 66.4%). Words that stand nowhere else are had by the rings 34.0% (paragraphs 14.6%, circles 24.0 to 25.5%, labels 38.5%). Before a group of marks 12 of 21 (deal 7.35; 0.5%; after correction to 16 views 3.5%), after it 9 of 21 (24.6%), at least from one side 15 of 17 (2.7%); with `vs`, `ar`, `yf`, `vo` as words 9 of 18 (17.4%). Pairs of neighbours (31 next to each other, 21 across marks, 9 above each other): the same order of sign classes only `okal` `okal`, a fixed shift along the row 0; a planted quarter of the pairs recognized in 79 to 100%. Similarity of neighbours 11.34 against 8.73 (2.0%, after correction 4.3%)"
 kontrola = "24 words; the reading of the wheel enters the measures (`aralarar`, `saly`, `saiin`, marks); \"before the marks and not after them\" the test does not distinguish (15.1%); only three forms of the relation failed and only from a quarter of the pairs up; 7 of 17 non-composable forms stand on the threshold \"at least twice\" (otherwise 3 of 17); withdrawn: the section between marks as a line of the book; the cautious cut without f57v has 101 pieces instead of 102 and cuts 115 lines of 37,975 differently; searcher and opponent (agents); `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/stavba/`"
 
@@ -2087,7 +2087,7 @@ kontrola = "24 words; the reading of the wheel enters the measures (`aralarar`, 
 kod = "I90"
 stav = "✔"
 sekce = "I"
-fakt = "A group of marks of rings 1 and 3 of the f57v wheel with a word after it [is read as an example of a seam rule: the last mark is the end of the preceding word and the word has the start that the text writes most often after that end](../remotefox_analyza_kola_pokusy.md#je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte)"
+fakt = "A group of marks of rings 1 and 3 of the f57v wheel with a word after it [is read as an example of a seam rule: the last mark is the end of the preceding word and the word has the start that the text writes most often after that end](../remotefox_analyza_kola_pokusy.md#is-a-group-of-marks-with-a-word-an-example-of-the-seam-rule-and-how-is-the-group-read)"
 cisla = "12 groups of 14 (hand 1: 11 of 13). In the first ring after a mark 8 of 8, after a word 8 of 19; third 4 of 6 and 6 of 9. The first mark as an end 4 of 9; marks as the frame of the word before them 0 of 12, after them 1 of 12; end of the word before the group 12 of 18. Six pairs are a seam in themselves: `o d` 2.4 times, `s y` 1.9 times, `o k` 2.0 times in order; `o` → `l` 3.0 times, `r` → `a` 3.1 times, `o` → `p` 2.0 times reversed. From text to wheel: 35 rules, 14 have a place on the wheel, 22 places of 27 carry the start of a rule. f66r, sign before a line: 8 of 21; in the wheel alphabet I145. [Null of 26 Oct](archiv/EXPERIMENTY_do_2026-10-29.md#inverze-substituci-a-tabulka-svu-na-kole-i90-i192-az-i195) (marks stand, words dealt again, 1,000 draws): 12 of 14 against a mean of 6.2, p 0.004 (all items dealt p 0.001, marks and words among their places p 0.002; with the hook `r`/`s` 13 of 15, p 0.007; hand 1 12 of 13)"
 kontrola = "reservations: (a) the reading \"last mark = end of the word before\" chosen of three after a look, multiplicity ×3 to 4, p ≈ 0.015, holds; (b) the test does not distinguish \"mark = end of the word before (a setting)\" from \"first sign of the word after it written separately\" (I38): I90 documents \"the mark and the word after it are a seam pair\", not \"a setting\"; (c) `-s` → `aiin` (the strongest seam) depends on `saiin` as one word (reading by RemoteFox of 8 Oct); check with a planted wheel 17 of 17; the wheel as a whole does not carry the seam table (I192); 18 groups; the start \"nothing\" fits easily, of the difficult cases (`o`, `d`) there are six and five fit; the wheel is our reading, rings copied in the script; `f57v_mark_readings.py`, `scripts/analysis/kolo/wheel_inversion_seam.py`, `data/results/2026-10-26_wheel_inversion_seam/wheel_inversion_seam_run.txt`"
 
@@ -2095,7 +2095,7 @@ kontrola = "reservations: (a) the reading \"last mark = end of the word before\"
 kod = "I91"
 stav = "⚠"
 sekce = "I"
-fakt = "A setting own to each line and written nowhere [is not there for hands 2 and 3 if it governed half the words or more; a seam set by lines is not there; for hand 1 a trace at word starts](../remotefox_analyza_kola_pokusy.md#je-v-textu-nastaveni-radku-ktere-neni-nikde-zapsane)"
+fakt = "A setting own to each line and written nowhere [is not there for hands 2 and 3 if it governed half the words or more; a seam set by lines is not there; for hand 1 a trace at word starts](../remotefox_analyza_kola_pokusy.md#is-there-in-the-text-a-setting-of-a-line-that-is-written-nowhere)"
 cisla = "agreement within the line minus agreement with the neighbouring line at 4 to 8 places, in deviations of dealt texts, six forms: hands 2 and 3 −2.4 to +1.5 for all seven features; a planted setting in half the words +3.9 to +17.0 for start, core and first sign, +1.4 to +4.7 for ending; in a quarter of words −0.3 to +4.1. Neighbouring line minus other lines of the page +4.1 to +6.1 for word and ending. Hand 1: start +1.6 to +2.1, start after the same last sign +1.5 to +2.5 (planted half +1.1 to +3.2)"
 kontrola = "null: words of the place dealt among lines of the page, 300 times; planted shift around a circle, five deals; a quarter of words and a setting dependent between neighbouring lines the test does not see; review stopped, without a review; `line_setting.py`"
 
@@ -2103,14 +2103,14 @@ kontrola = "null: words of the place dealt among lines of the page, 300 times; p
 kod = "I92"
 stav = "⚠"
 sekce = "I"
-fakt = "The word column of f66r [is not a word of any of 19 European languages transcribed sign by letter; a language under a substitution the test would recognize](../remotefox_analyza_kola_pokusy.md#je-sloupec-slov-na-f66r-latina-prepsana-znak-za-pismeno)"
+fakt = "The word column of f66r [is not a word of any of 19 European languages transcribed sign by letter; a language under a substitution the test would recognize](../remotefox_analyza_kola_pokusy.md#is-the-word-column-of-f66r-latin-transcribed-sign-for-letter)"
 cisla = "one-to-one substitution, at most two words outside the dictionary: in 17 languages the column does not give 13 of 15, in Castilian and Aragonese 13 of 15 (two different substitutions); null of 19 fifteens of words of the book: 0 of 13 in all languages (Castilian 1 of 150, Aragonese 0 of 150); check of 9 to 10 fifteens of a language under a substitution: 15 of 15 everywhere"
 kontrola = "only a one-to-one substitution, Old French (`ofr`, 12 Oct afternoon) does not give 13 of 15, null 0 of 19, check 10 of 10; `scripts/archive/f66r_column_latin.py`, `scripts/archive/f66r_column_languages.py`"
 
 [[fakt]]
 kod = "I93"
 sekce = "I"
-fakt = "The f57v row as an alphabet in order and the beak `v` of ring 4 as a setting [do not read the text](../remotefox_analyza_kola_pokusy.md#je-rada-abeceda-po-poradku-a-zobacek-prstence-4-nastaveni): neither with any rotation and start of the alphabet, nor with a setting by words, nor with `vo` pointing to ring 1"
+fakt = "The f57v row as an alphabet in order and the beak `v` of ring 4 as a setting [do not read the text](../remotefox_analyza_kola_pokusy.md#is-the-row-an-alphabet-in-order-and-is-the-beak-of-ring-4-a-setting): neither with any rotation and start of the alphabet, nor with a setting by words, nor with `vo` pointing to ring 1"
 cisla = "alphabet: column at most 5 to 6 of 15 (null 1 to 6, check 11 to 15); setting by words: index of coincidence f66r 0.090 to 0.124 against null 0.086 to 0.135, hand 1 0.079 to 0.114 against 0.078 to 0.121, check 0.15 to 0.24; `vo` to ring 1: coverage of words of the folio 3.4% and 37% against the median of other circles 5.4% and 41%"
 kontrola = "9 words of the column of 15 have no sign on ring 4; `scripts/archive/f66r_wheel_alphabet.py`, `scripts/archive/analysis/f57v_index_setting.py`"
 
@@ -2118,7 +2118,7 @@ kontrola = "9 words of the column of 15 have no sign on ring 4; `scripts/archive
 kod = "I94"
 stav = "⚠"
 sekce = "I"
-fakt = "Pairs of marks of the wheel [are of two kinds at word edges](../remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-zamena-kterou-je-videt-ve-slovniku): `o d`, `o k` at the front do not meet on the same remainders, `l o` at the front and `l m`, `o d` at the back alternate on them"
+fakt = "Pairs of marks of the wheel [are of two kinds at word edges](../remotefox_analyza_kola_pokusy.md#are-the-pairs-of-marks-a-substitution-that-can-be-seen-in-the-vocabulary): `o d`, `o k` at the front do not meet on the same remainders, `l o` at the front and `l m`, `o d` at the back alternate on them"
 cisla = "overlap of remainders against independence, 153 pairs of 18 edge signs: `o d` at the front from −7.0 (3rd of 153), `o k` −4.8, `l o` +5.5, `y f` +5.8; at the back `l m` +15.9 (143rd), `o d` +15.0; the most complementary of all `o`/`q` at the front −17.7 and `y`/`n`, `y`/`r` at the back −32, −31"
 kontrola = "the measure does not distinguish a substitution from word construction; `scripts/archive/analysis/mark_pairs_inverse.py`"
 
@@ -2126,7 +2126,7 @@ kontrola = "the measure does not distinguish a substitution from word constructi
 kod = "I95"
 stav = "⚠"
 sekce = "I"
-fakt = "Word classes by quadrants of the wheel (`e` without family `a` → both → family `a` without `e`) [go forward along the line, but only as a place in the line, not as a state drawn by the words before](../remotefox_analyza_kola_pokusy.md#jde-ctvrtina-kola-po-radku-dopredu)"
+fakt = "Word classes by quadrants of the wheel (`e` without family `a` → both → family `a` without `e`) [go forward along the line, but only as a place in the line, not as a state drawn by the words before](../remotefox_analyza_kola_pokusy.md#does-a-quadrant-of-the-wheel-go-forward-along-the-line)"
 cisla = "forward from changing steps 53.4% against 50.0 ± 0.3 (z +11; hands 1/2/3 56/52.5/53%), also against a null holding the seam (z +13.5); share of A from place 1 to the second-to-last 33 → 52%; with a null holding the place in the line z −2.0 to +0.9"
 kontrola = "check (a walk with a fifth noise) 92%; `scripts/archive/analysis/quarter_walk.py`, `scripts/archive/analysis/quarter_walk_position.py`"
 
@@ -2134,7 +2134,7 @@ kontrola = "check (a walk with a fifth noise) 92%; `scripts/archive/analysis/qua
 kod = "I96"
 stav = "⚠"
 sekce = "I"
-fakt = "The choice `k`/`t` [goes with the place of the word in the line](../remotefox_analyza_kola_pokusy.md#jde-s-mistem-v-radku-i-pocet-e-a-smycka-vysokeho-znaku): `t` increases from the start to the end of the line, for all hands, inside words with `e` and inside words with `a`; the count of `e` does not go with the place"
+fakt = "The choice `k`/`t` [goes with the place of the word in the line](../remotefox_analyza_kola_pokusy.md#does-the-count-of-e-and-the-loop-of-the-gallows-also-go-with-the-place-in-the-line): `t` increases from the start to the end of the line, for all hands, inside words with `e` and inside words with `a`; the count of `e` does not go with the place"
 cisla = "share of the two loops among words with a gallows 30% at the second word, 44 to 45% near the end (slope z −9.9 / +8.3; hands −3.7, −3.9, −10.3); only `k`/`t` without `p`, `f`, without first lines: 27 → 38% (z −8.9), inside E 24 → 34% (−6.5), inside A 25 → 38% (−5.3); count of `e` 1.42 → 1.37 (z +2.2)"
 kontrola = "null words scrambled within the line; B2 (free forms predict nothing) did not test the place in the line; `scripts/archive/analysis/line_position_profile.py`"
 
@@ -2142,7 +2142,7 @@ kontrola = "null words scrambled within the line; B2 (free forms predict nothing
 kod = "I97"
 stav = "✔"
 sekce = "I"
-fakt = "The eight inscriptions of the wheel centre [are not a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#je-osm-napisu-ve-stredu-kola-jazyk-prepsany-znak-za-pismeno) in 10 languages and 6 readings of signs"
+fakt = "The eight inscriptions of the wheel centre [are not a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#are-the-eight-inscriptions-in-the-centre-of-the-wheel-a-language-transcribed-sign-for-letter) in 10 languages and 6 readings of signs"
 cisla = "no substitution gives 6 of 8 in any of 60 combinations; null of 100 eights of words of the book of the same lengths after reading 0 of 100 in 49 combinations, at most 15"
 kontrola = "check 10 of 10 everywhere; only a one-to-one substitution; `scripts/archive/analysis/f57v_centre_languages.py`"
 
@@ -2150,7 +2150,7 @@ kontrola = "check 10 of 10 everywhere; only a one-to-one substitution; `scripts/
 kod = "I98"
 stav = "⚠"
 sekce = "I"
-fakt = "Words of the wheel rings [are not a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#jsou-slova-na-prstencich-kola-jazyk-prepsany-znak-za-pismeno): rings 3 and 4 with the centre in 10 languages and 4 readings never, ring 1 only the second half and only where even the null reaches"
+fakt = "Words of the wheel rings [are not a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#are-the-words-on-the-rings-of-the-wheel-a-language-transcribed-sign-for-letter): rings 3 and 4 with the centre in 10 languages and 4 readings never, ring 1 only the second half and only where even the null reaches"
 cisla = "rings 3, 4: no substitution gives 14 of 17 in 80 combinations; ring 1 second half 11 to 13 of 14 in 7 languages, null 2 to 8 of 10 (`frm` 0, Castilian 1)"
 kontrola = "null of 10 sets of words of the book of the same lengths in glyphs; without a check (the column has it); `scripts/archive/f66r_wheel_languages.py`"
 
@@ -2158,7 +2158,7 @@ kontrola = "null of 10 sets of words of the book of the same lengths in glyphs; 
 kod = "I99"
 stav = "⚠"
 sekce = "I"
-fakt = "The extra letter at the line start [sets the first word in the same direction as the seam, but more sharply and never before `q`](../remotefox_analyza_kola_pokusy.md#je-pismeno-navic-na-zacatku-radku-totez-co-posledni-znak-slova-pred); the sign before a line on f49v does not predict the first word; **undecided** (24 Oct): the first sign of the line on five pages carries only the remainder of the first word (I165), so it may be just word construction"
+fakt = "The extra letter at the line start [sets the first word in the same direction as the seam, but more sharply and never before `q`](../remotefox_analyza_kola_pokusy.md#is-the-extra-letter-at-the-start-of-a-line-the-same-as-the-last-sign-of-the-word-before); the sign before a line on f49v does not predict the first word; **undecided** (24 Oct): the first sign of the line on five pages carries only the remainder of the first word (I165), so it may be just word construction"
 cisla = "seam → extra letters 0.24 bits (A), 0.36 (B); null −0.11, −0.09; ceiling 0.51, 0.62; f49v −0.13 (20 pairs), f76r 0.08 (9)"
 kontrola = "null letters scrambled 200×; `scripts/archive/analysis/line_start_seam.py`"
 
@@ -2166,7 +2166,7 @@ kontrola = "null letters scrambled 200×; `scripts/archive/analysis/line_start_s
 kod = "I100"
 stav = "✔"
 sekce = "I"
-fakt = "No theory \"set the wheel by the sign and read\" [produces the word next to the sign](../remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej): 825 theories (where A, against what B, what is read, geometry, word feature) over f49v, f76r, f66r, the wheel and the book"
+fakt = "No theory \"set the wheel by the sign and read\" [produces the word next to the sign](../remotefox_analyza_kola_pokusy.md#does-some-setting-of-the-wheel-make-the-word-next-to-a-sign-by-that-sign): 825 theories (where A, against what B, what is read, geometry, word feature) over f49v, f76r, f66r, the wheel and the book"
 cisla = "folios and wheel best z +3.2 to +3.8 at 825 theories; the book z up to +12 from the table of the extra letter, against a scrambled wheel z +1.3 to +3.0"
 kontrola = "check of a planted theory 60/60, z +14 (76 equivalent, the space degenerate); `scripts/archive/wheel_pair_solver.py`"
 
@@ -2174,7 +2174,7 @@ kontrola = "check of a planted theory 60/60, z +14 (76 equivalent, the space deg
 kod = "I101"
 stav = "✔"
 sekce = "I"
-fakt = "The transition graph of the centre [is not a step along the line](../remotefox_analyza_kola_pokusy.md#je-prechodovy-graf-stredu-krokem-stroje-a-je-slovo-vystup-prechodu-nebo-stavu): kinds of jumps between classes as in the null; the class of the word before adds nothing about the word start above the seam (Moore + seam, not Mealy); the shift `k` → `t` goes with the place in the line, not with the run of the class"
+fakt = "The transition graph of the centre [is not a step along the line](../remotefox_analyza_kola_pokusy.md#is-the-transition-graph-of-the-centre-a-step-of-a-machine-and-is-the-word-an-output-of-the-transition-or-of-the-state): kinds of jumps between classes as in the null; the class of the word before adds nothing about the word start above the seam (Moore + seam, not Mealy); the shift `k` → `t` goes with the place in the line, not with the run of the class"
 cisla = "steps from to ±6 at 22,000 steps, difference 1–2 points; bits class 0.19–0.24, seam 0.11–0.23, class+seam 0.28–0.46, +class before 0.27–0.44; `t` 0.29 → 0.39 along the line, 0.35 → 0.38 along the run"
 kontrola = "null lines scrambled 100×; halves of lines; `scripts/archive/analysis/quarter_graph_walk.py`"
 
@@ -2182,7 +2182,7 @@ kontrola = "null lines scrambled 100×; halves of lines; `scripts/archive/analys
 kod = "I102"
 stav = "✔"
 sekce = "I"
-fakt = "No text set aside (126 circles, rays, labels, f66r, f57v) [is a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#je-nektery-text-stranou-jen-jazyk-prepsany-znak-za-pismeno-bez-sifry) in 20 languages"
+fakt = "No text set aside (126 circles, rays, labels, f66r, f57v) [is a language transcribed sign by letter](../remotefox_analyza_kola_pokusy.md#is-some-text-on-the-side-only-a-language-transcribed-sign-for-letter-without-a-cipher) in 20 languages"
 cisla = "difference of the vocabulary share against a scrambled unit median 0.20, above 300 glyphs up to 0.29, longest 0.14–0.24; check (a language under a key) median 0.42, 19/19 letters back; winner in 58/126 Old Czech = the largest vocabulary"
 kontrola = "annealing 6000 × 2, null 3 scramblings, 20 languages, `scripts/archive/substitution_climb.py`"
 
@@ -2190,7 +2190,7 @@ kontrola = "annealing 6000 × 2, null 3 scramblings, 20 languages, `scripts/arch
 kod = "I103"
 stav = "⚠"
 sekce = "I"
-fakt = "Repeated words [hold a state (quadrant × end before) almost only through the seam](../remotefox_analyza_kola_pokusy.md#drzi-se-opakovana-slova-stavu-a-ktere-rysy-slova-jsou-klic-a-ktere-obsah); the key of a word is the start and the gallows (tied to the seam and place), the least tied are the last glyph, the count of `e` and the ending"
+fakt = "Repeated words [hold a state (quadrant × end before) almost only through the seam](../remotefox_analyza_kola_pokusy.md#do-the-repeated-words-of-a-state-hold-and-which-features-of-a-word-are-the-key-and-which-the-content); the key of a word is the start and the gallows (tied to the seam and place), the least tied are the last glyph, the count of `e` and the ending"
 cisla = "share in the most frequent state 0.193 / null 0.172 (z +11.6); only end before 0.464 / 0.420 (z +16.4); only quadrant 0.385 / 0.371; bits with the seam: first glyph 0.194, start 0.081, length 0.051, loop 0.037, ending 0.023, last glyph 0.009, count of e 0.006; with the place at most 0.016"
 kontrola = "null lines scrambled 50×; the same over the corrected transcription; `scripts/archive/analysis/state_key_content.py`"
 
@@ -2198,7 +2198,7 @@ kontrola = "null lines scrambled 50×; the same over the corrected transcription
 kod = "I104"
 stav = "✔"
 sekce = "I"
-fakt = "The sign before a line on f49v, f76r, f66r [says nothing about the whole line](../remotefox_analyza_kola_pokusy.md#rika-znak-pred-radkem-na-f49v-f76r-a-f66r-neco-o-celem-radku) (first glyphs, endings, share of `e`, share of `t`)"
+fakt = "The sign before a line on f49v, f76r, f66r [says nothing about the whole line](../remotefox_analyza_kola_pokusy.md#does-the-sign-before-a-line-on-f49v-f76r-and-f66r-say-anything-about-the-whole-line) (first glyphs, endings, share of `e`, share of `t`)"
 cisla = "12 tests, two p below 0.05 (0.014, 0.028), the rest nothing, f66r first glyphs z −1.8"
 kontrola = "null signs scrambled 1000×; `scripts/archive/analysis/leaf_sign_line.py`"
 
@@ -2206,7 +2206,7 @@ kontrola = "null signs scrambled 1000×; `scripts/archive/analysis/leaf_sign_lin
 kod = "I105"
 stav = "⚠"
 sekce = "I"
-fakt = "Gallows and benches [interrupt the memory of the text more than a visible space](../remotefox_analyza_kola_pokusy.md#chova-se-nektery-glyf-jako-mezera): share of the entropy of the glyph after g explained by the glyph before g"
+fakt = "Gallows and benches [interrupt the memory of the text more than a visible space](../remotefox_analyza_kola_pokusy.md#does-some-glyph-behave-like-a-space): share of the entropy of the glyph after g explained by the glyph before g"
 cisla = "space 5.8% (0.20 bits = seam); `a` 2.2, `sh` 3.4, `t` 3.7, `k` 4.3, `p` 5.4, `ch` 5.6%; `o`, `d`, `y`, `s`, `e` 10–37%; by hands `a`, `sh`, `t`, `k` always below the space"
 kontrola = "null glyphs after g scrambled 30×; does not distinguish a hidden boundary from word construction; the same over the corrected transcription; `scripts/archive/analysis/hidden_space.py`"
 
@@ -2214,7 +2214,7 @@ kontrola = "null glyphs after g scrambled 30×; does not distinguish a hidden bo
 kod = "I106"
 stav = "⚠"
 sekce = "I"
-fakt = "A gallows in a bench [behaves like a gallows carrying an `e` with it](../remotefox_analyza_kola_pokusy.md#je-vysoky-znak-v-lavici-e-vysoky-znak-e): words with it stand in the line between words with `e` and words with a bare gallows, the seam after them is a mixture of both, and they have the drift of two loops along the line like the bare ones"
+fakt = "A gallows in a bench [behaves like a gallows carrying an `e` with it](../remotefox_analyza_kola_pokusy.md#is-the-gallows-in-a-bench-e-gallows-e): words with it stand in the line between words with `e` and words with a bare gallows, the seam after them is a mixture of both, and they have the drift of two loops along the line like the bare ones"
 cisla = "place E 0.459 / G 0.532 / B 0.489; seam B–E 0.22, B–G 0.22, E–G 0.32; drift in the bench 0.42 → 0.53, bare 0.30 → 0.42"
 kontrola = "null lines scrambled 100×; `scripts/archive/analysis/bench_gallows_as_e.py`"
 
@@ -2222,7 +2222,7 @@ kontrola = "null lines scrambled 100×; `scripts/archive/analysis/bench_gallows_
 kod = "I107"
 stav = "⚠"
 sekce = "I"
-fakt = "Benches [behave like runs of `e`](../remotefox_analyza_kola_pokusy.md#jsou-lavice-ch-a-sh-behy-e): `ch` → `ee`/`e` has a twin in 41–42% of occurrences, `sh` → `eye` never (`eye` is not written), `sh` → `ee`/`e` 45–49%; words with `sh` stand at the front of the line"
+fakt = "Benches [behave like runs of `e`](../remotefox_analyza_kola_pokusy.md#are-the-benches-ch-and-sh-runs-of-e): `ch` → `ee`/`e` has a twin in 41–42% of occurrences, `sh` → `eye` never (`eye` is not written), `sh` → `ee`/`e` 45–49%; words with `sh` stand at the front of the line"
 cisla = "place E 0.489, C 0.506, S 0.431 (z −9); seam E–C 0.22, E–S 0.22, C–S 0.17"
 kontrola = "null lines scrambled 50×; `scripts/archive/analysis/benches_as_e.py` Addendum of 26 Oct (Fable, description): spelled-out twins `ede` 22, `ese` 17, `ere` 0, `eye` 0; after `sh` the word end 1% (bare `s` 50%, `r` 79%, `y` 88%, `d` 5%) (only a note, not a selection: RemoteFox on 26 Oct wants all readings of `d`, `s`, `r`, `y` in the canon as alternatives; `e` does not belong to `sh`)."
 
@@ -2230,7 +2230,7 @@ kontrola = "null lines scrambled 50×; `scripts/archive/analysis/benches_as_e.py
 kod = "I108"
 stav = "✔"
 sekce = "I"
-fakt = "The unbound part of the word [does not carry a language as one letter per word](../remotefox_analyza_kola_pokusy.md#nese-nevazana-cast-slova-jazyk-jedno-pismeno-na-slovo): the stream of last glyphs, endings, count of `e` and core has no construction in the word order, not even by groups of lines with the same first sign"
+fakt = "The unbound part of the word [does not carry a language as one letter per word](../remotefox_analyza_kola_pokusy.md#does-the-unbound-part-of-a-word-carry-a-language-one-letter-per-word): the stream of last glyphs, endings, count of `e` and core has no construction in the word order, not even by groups of lines with the same first sign"
 cisla = "bits after the best substitution = the scrambled stream (difference up to 0.05) in all 16 streams and up to 0.08 in 30 groups, vocabulary +2 to 8 points; check a language under a key back to the bits of the plain text"
 kontrola = "annealing, 8 languages, null 2 scramblings; `scripts/archive/content_stream_climb.py`"
 
@@ -2238,7 +2238,7 @@ kontrola = "annealing, 8 languages, null 2 scramblings; `scripts/archive/content
 kod = "I109"
 stav = "✔"
 sekce = "I"
-fakt = "The row as an alphabet in order with rotation [f66r does not read](../remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r): 7040 hypotheses (alphabet × start × direction × rotation × unit × reading), the best static and only from endings, 3.8 bits and a salad"
+fakt = "The row as an alphabet in order with rotation [f66r does not read](../remotefox_analyza_kola_pokusy.md#does-the-row-as-an-alphabet-in-order-with-some-turning-read-folio-f66r): 7040 hypotheses (alphabet × start × direction × rotation × unit × reading), the best static and only from endings, 3.8 bits and a salad"
 cisla = "f66r peak 3.80 (+6.4 sd above the field), hand 1 3.76; no rotation in the top 15"
 kontrola = "check a planted hypothesis 4th of 5280; `scripts/archive/wheel_brute.py`"
 
@@ -2246,7 +2246,7 @@ kontrola = "check a planted hypothesis 4th of 5280; `scripts/archive/wheel_brute
 kod = "I110"
 stav = "⚠"
 sekce = "I"
-fakt = "The content of words [has in the order along the line a small construction above the seam and the drift](../remotefox_analyza_kola_pokusy.md#ma-obsah-slov-v-poradi-po-radku-stavbu-bez-jazyka): the core as a number (loops × count of `e`), the ending and the core hold a linkage between neighbours up to about four words; the \"colour of the line\" is according to I112 the colour of the page"
+fakt = "The content of words [has in the order along the line a small construction above the seam and the drift](../remotefox_analyza_kola_pokusy.md#does-the-content-of-words-in-order-along-the-line-have-a-construction-without-a-language): the core as a number (loops × count of `e`), the ending and the core hold a linkage between neighbours up to about four words; the \"colour of the line\" is according to I112 the colour of the page"
 cisla = "above a null holding the seam and the place: loops × e 0.042/0.038/0.050 bits (hands 1/2/3), ending 0.029/0.051/0.038; distance 2 0.02–0.03; profile: hand 1 flat to 4 words, hands 2 and 3 two words; variance of loops between lines 0.188/0.194/0.174 / null 0.140/0.126/0.117 (z +7/+11/+13)"
 kontrola = "three nulls 40×; `scripts/archive/analysis/content_sequence_mi.py`"
 
@@ -2254,7 +2254,7 @@ kontrola = "three nulls 40×; `scripts/archive/analysis/content_sequence_mi.py`"
 kod = "I111"
 stav = "✔"
 sekce = "I"
-fakt = "The bare `c` of the transcription [is not `e`, it is a begun bench around a gallows](../remotefox_analyza_kola_pokusy.md#je-hole-c-prepisu-e): 48% at the word start, 64% before `t`/`k`, profile nearest to `cth`"
+fakt = "The bare `c` of the transcription [is not `e`, it is a begun bench around a gallows](../remotefox_analyza_kola_pokusy.md#is-bare-c-a-transcription-of-e): 48% at the word start, 64% before `t`/`k`, profile nearest to `cth`"
 cisla = "distance of the profile of c from cth 0.32, from e 0.65 (sample of e from e 0.07 ± 0.02, z +39); 110 occurrences in paragraphs"
 kontrola = "null a sample of e of the same size 200×; `scripts/archive/analysis/bare_c_as_e.py`"
 
@@ -2262,7 +2262,7 @@ kontrola = "null a sample of e of the same size 200×; `scripts/archive/analysis
 kod = "I112"
 stav = "✔"
 sekce = "I"
-fakt = "The colour of the line (share of the two loops, count of `e`, share of words A) [is the colour of the page](../remotefox_analyza_kola_pokusy.md#odkud-se-bere-barva-radku-z-radku-nebo-ze-stranky): the page and the paragraph explain 22–28% of the variance (null 6%), the linkage to the line above it disappears after subtracting the page"
+fakt = "The colour of the line (share of the two loops, count of `e`, share of words A) [is the colour of the page](../remotefox_analyza_kola_pokusy.md#where-does-the-colour-of-a-line-come-from-from-the-line-or-from-the-page): the page and the paragraph explain 22–28% of the variance (null 6%), the linkage to the line above it disappears after subtracting the page"
 cisla = "page R² 0.22/0.26/0.27, paragraph 0.23/0.27/0.28, section up to 0.07, first glyph up to 0.05, length 0.02; the line above it r +0.25–0.30, without the page +0.04/+0.05 (hand 1 nothing)"
 kontrola = "null values scrambled 200×; corrects the reading of I110; `scripts/archive/analysis/line_colour_sources.py`"
 
@@ -2278,7 +2278,7 @@ kontrola = "250 lines of hands 2 and 3, 2,000,000 steps, null random states only
 kod = "I114"
 stav = "✔"
 sekce = "I"
-fakt = "Primitive rewriting rules from pairs of wheel marks (`o d` = `o` → `d` in the start and the core of the word, both sides, alone and with pairs up to ±6 cells) [do not give words of the book more often than random pairs](../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla)"
+fakt = "Primitive rewriting rules from pairs of wheel marks (`o d` = `o` → `d` in the start and the core of the word, both sides, alone and with pairs up to ±6 cells) [do not give words of the book more often than random pairs](../remotefox/remotefox_analyza_kola_pokusy.md#are-the-pairs-of-marks-of-the-wheel-primitive-rewrite-rules)"
 cisla = "share of rewritten words that are words of the book: `d` → `o` 0.50 (20th of 200 random pairs), `s` → `y` 0.55 (12th), `m` → `l` 0.61 (6th, only 105 words), the others 0.01 to 0.28 in the middle of the null; windows of ±6 cells add nothing (−0.41 to +0.23, without order)"
 kontrola = "null 200 random pairs of the 15 most frequent glyphs, mean 0.19, median 0.10; 24 tests; `scripts/archive/analysis/wheel_pair_rules.py`"
 
@@ -2310,7 +2310,7 @@ kontrola = "checks passed (place in the word latin 18%, oldczech 17% of letters;
 kod = "I118"
 stav = "✔"
 sekce = "I"
-fakt = "The frame of the word (start × ending) and the core: [the frame is not an independent mark of setting and cycling through quadrants by words is not in it](../remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci)"
+fakt = "The frame of the word (start × ending) and the core: [the frame is not an independent mark of setting and cycling through quadrants by words is not in it](../remotefox/remotefox_teorie.md#what-i-derive-from-this-claude-night-of-13-oct)"
 cisla = "hands 2 and 3, 2,277 lines, 22,064 words: 123 frames (5.85 bits), 1,904 cores (6.2 bits); I(frame; core) 2.29 bits against 0.97 ± 0.005 with scrambled cores; the same frame at a distance of 4 words 3.83% against 3.72% ± 0.14 (z +0.7), at a distance of 2 4.26% against 3.76% (z +5), 7 and 8 below chance; I(frame; order of the line on the page) 0.207 against 0.196 ± 0.003"
 kontrola = "20 scramblings; `scripts/archive/analysis/frame_core_counts.py`, `data/results/2026-10-13_frame_core_counts/frame_core_counts_run.txt`"
 
@@ -2318,7 +2318,7 @@ kontrola = "20 scramblings; `scripts/archive/analysis/frame_core_counts.py`, `da
 kod = "I119"
 stav = "✔"
 sekce = "I"
-fakt = "Information budget of the word: [the word carries 10 bits, the size of a language's word, and neighbours take almost nothing off it](../remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci)"
+fakt = "Information budget of the word: [the word carries 10 bits, the size of a language's word, and neighbours take almost nothing off it](../remotefox/remotefox_teorie.md#what-i-derive-from-this-claude-night-of-13-oct)"
 cisla = "hands 2 and 3, 22,064 words, estimate on every fifth word (Witten-Bell): H(word) 9.99; frame 5.85, core | frame 5.07; the seam gives the frame 0.17 bits, the place in the line 0.11, the frame of the word before 0.07; the core gets nothing from the context (core | core before 6.51 against 6.30); free content 10.75 bits per word. Languages (held-out text): letter alone 4.0, in text 3.0 to 3.3; syllable alone 7.8 to 9.3, in text 6.1 to 7.7; word alone 9.5 to 12.0, in text 8.2 to 11.2"
 kontrola = "`scripts/archive/analysis/information_budget.py`, `data/results/2026-10-14_information_budget/information_budget_run.txt`"
 
@@ -2350,7 +2350,7 @@ kontrola = "20 of 20 runs (10 languages × letter, syllable; added 15 Oct: itali
 kod = "I123"
 stav = "✔"
 sekce = "I"
-fakt = "A machine by the theory with a passed check [does not read the text](../docs/distributed/bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou): four runs (`o2_v1_page`, `o2_v13_page` ofr and Latin, `o2_v13_pageline`; 6 pages, 75,000 steps, 8 phases × 4 seeds) — the check passed for all (gain +0.39 to +0.50, key back 13 to 17 of 17 letters, turn 6 of 6 and 248 of 248), the manuscript gain −0.01 / +0.02 / +0.01 / +0.04 above the null (pageline with 12 seeds, range of nulls 0.02): all four no. 16 Oct: `o2_v13_page` and `pageline` for mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 runs) — the check passed for 14 (+0.16 to +0.67, turn 6 of 6 / 248 of 248), me failed in both (weak); the manuscript 13× no (−0.02 to +0.04; `page` italianmed with 12 seeds +0.00, range 0.01), undecided `page` frm +0.06 (range 0.03, 12 seeds), below the threshold 0.10; the wheel everywhere worse than a key without a wheel ([write-up](archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123))"
+fakt = "A machine by the theory with a passed check [does not read the text](../docs/distributed/bruteforcer.md#machine-by-the-theory-first-verdicts-with-a-passed-check): four runs (`o2_v1_page`, `o2_v13_page` ofr and Latin, `o2_v13_pageline`; 6 pages, 75,000 steps, 8 phases × 4 seeds) — the check passed for all (gain +0.39 to +0.50, key back 13 to 17 of 17 letters, turn 6 of 6 and 248 of 248), the manuscript gain −0.01 / +0.02 / +0.01 / +0.04 above the null (pageline with 12 seeds, range of nulls 0.02): all four no. 16 Oct: `o2_v13_page` and `pageline` for mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 runs) — the check passed for 14 (+0.16 to +0.67, turn 6 of 6 / 248 of 248), me failed in both (weak); the manuscript 13× no (−0.02 to +0.04; `page` italianmed with 12 seeds +0.00, range 0.01), undecided `page` frm +0.06 (range 0.03, 12 seeds), below the threshold 0.10; the wheel everywhere worse than a key without a wheel ([write-up](archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123))"
 cisla = "cracker with a fixed search (commits 71548582, 7abc7bee); verdict = gain above the null of the same code, threshold 0.10"
 kontrola = "`scripts/archive/lamac_teorie.py`, `data/pool/lamac_teorie_*_run.txt`, overview \"by pieces\""
 

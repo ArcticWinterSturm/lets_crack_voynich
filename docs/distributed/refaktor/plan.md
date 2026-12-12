@@ -98,6 +98,6 @@ RemoteFox 29 Oct on synced blocks and data in markdown: "ideal would be somethin
 | 2 | box: language, plaintext, score (three floors → one, parity test on finished checkpoints), memory, job, native, alphabet profile | after the reset of 30 Oct |
 | 3 | `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`; runner map; deploy | between waves |
 | 3a | unify the analyses on `box.sources` (his readings where they exist; RemoteFox: "this probably wants to be unified and the analyses gone through again and then the documents with the measurements updated"): 23 of 55 read text outside the box (21 only `canon_alphabet` / `corpus` / `cipher_units` / `core_vocabulary`, 2 mixed; estimate from imports of 29 Oct) → rewrite; then all 55 again, outputs into `data/results/`, a table old number → new, changes into FAKTA, documents and measurements on his pages | after phase 2 (box.language) |
-| 4 | cracker template, README everywhere (the section "How it works in code" of the [Bruteforcer](../bruteforcer.md#jak-to-funguje-v-kodu) moves into the READMEs of the boxes), skills | last |
+| 4 | cracker template, README everywhere (the section "How it works in code" of the [Bruteforcer](../bruteforcer.md#how-it-works-in-code) moves into the READMEs of the boxes), skills | last |
 
 Every phase in a worktree; the controller merges, after the merge a build in the main checkout, the whole test suite, a check of closure 0.

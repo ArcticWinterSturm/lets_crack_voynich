@@ -2,7 +2,7 @@
 
 ## Idea
 
-RemoteFox's procedure of 26 Oct ([theory page](../../../remotefox/remotefox_teorie.md#postup-psani), theory `postup_kolo_2026_10_26`): the wheel of f57v cut into discs, a Latin letter stands on the row of seventeen, the inner disc is set by a beak according to the sign before the line (f66r), to the letter a counter-sign and a copy of the whole item or half (thread, ruler) from ring 3 or 1, sometimes a slight turn. A machine that writes this way has to read the page back into Latin. The key is not searched freely, it is read from the column by one rule: a free key makes the test against a shuffled wheel blind (I140, I199).
+RemoteFox's procedure of 26 Oct ([theory page](../../../remotefox/remotefox_teorie.md#writing-procedure), theory `postup_kolo_2026_10_26`): the wheel of f57v cut into discs, a Latin letter stands on the row of seventeen, the inner disc is set by a beak according to the sign before the line (f66r), to the letter a counter-sign and a copy of the whole item or half (thread, ruler) from ring 3 or 1, sometimes a slight turn. A machine that writes this way has to read the page back into Latin. The key is not searched freely, it is read from the column by one rule: a free key makes the test against a shuffled wheel blind (I140, I199).
 
 ## How
 

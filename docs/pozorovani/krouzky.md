@@ -267,7 +267,7 @@ What this description holds and what it does not:
 
 What remains of it as an honest claim: the order of magnitude fits (a disc with 15 to 25 positions is what would fit on a page of the size of f57v and what the shape of a word asks for), the exact number 17 proves nothing.
 
-**A test by cipher.** A cipher built exactly on this (a syllable per word, the beginning of the syllable chosen by the front piece, the rest of the syllable by the count of `e` and the back piece) is measured in `docs/hypotezy_agenti/mechanismus.md`, section "[M7. Two discs of seventeen and the e counter](../hypotezy_agenti/mechanismus.md#m7-dva-kotouce-po-sedmnacti-a-pocitadlo-e)". The result on 50 texts (`data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, medians):
+**A test by cipher.** A cipher built exactly on this (a syllable per word, the beginning of the syllable chosen by the front piece, the rest of the syllable by the count of `e` and the back piece) is measured in `docs/hypotezy_agenti/mechanismus.md`, section "[M7. Two discs of seventeen and the e counter](../hypotezy_agenti/mechanismus.md#m7-two-discs-of-seventeen-and-a-counter-of-e)". The result on 50 texts (`data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, medians):
 
 | | disc turned once per sheet | both discs turn after every word | manuscript |
 |---|---|---|---|

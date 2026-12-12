@@ -211,7 +211,7 @@ Odd endings: a lone `g` (.6), `lchedr` (.7), `olpchesd` (.8), `qopchsd` (.18), `
 
 ## What changes and when
 
-- **Hand 1/A → [hand 3/B](../../PISARI.md#kdo-co-napsal) (f93v → f94r)**: the change is visible from the first line (`chdy`, `-edy`, `olk-`, `-air`; `chol/sheol/cheor` disappear). **B → A (f95v1 → f96r)**: just as sharp, in the opposite direction. **A pharmacy → B recipes (f102v1 → f103r)**: the sharpest (`shedy`, `qokeey`, `qokain`, words on `l-`, no labels).
+- **Hand 1/A → [hand 3/B](../../PISARI.md#who-wrote-what) (f93v → f94r)**: the change is visible from the first line (`chdy`, `-edy`, `olk-`, `-air`; `chol/sheol/cheor` disappear). **B → A (f95v1 → f96r)**: just as sharp, in the opposite direction. **A pharmacy → B recipes (f102v1 → f103r)**: the sharpest (`shedy`, `qokeey`, `qokain`, words on `l-`, no labels).
 - **A change of section without a change of hand (pharmacy → herbal, f89v1 → f90r1)**: the vocabulary is similar, but `daiin` and labels disappear, lines shorten, bare `-d` increases.
 - **A change without a change of header**: f103r → f104r → f105v is one hand, one language, one section, and yet `shedy/qokeey/qokain` (f103r.27, .36) give way to `chedy/qot-/cheo-` (f104v.7, .15) and then to `-air/otaiin/ar/al` (f105v.12, .30). f104r moreover carries A forms (`yteeody`, `cheody`, `chodaiin`, f104r.2, .13, .15).
 - **Labels**: on f89 and f99 mostly `o-`; on f100r `s-`/`ch-` (f100r.1–.11); on f100v `-chdy` and `-sy` (f100v.4–.9); on f101v `or/ar` (f101v.6–.12).

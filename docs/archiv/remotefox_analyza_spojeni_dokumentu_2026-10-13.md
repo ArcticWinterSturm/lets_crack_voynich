@@ -429,7 +429,7 @@ Vlastní optický přepis listu od RemoteFox je v `papir_prepis.txt` (zatím prv
 
 #### Pokus 17: Co z písma textu kolo samostatně nemá
 
-RemoteFox, 9. 10.: znaky `cth`, `ckh`, `cph`, `cfh` na kole nejsou, takže jsou to složeniny; a `ain`, `air`, `aiin`, `aiir` je pokaždé jeden znak, proto je `aiin` na kole. Obě hypotézy stojí i s obrázky u [listu f66r](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina). Pro kolo jako stroj z nich plyne tohle:
+RemoteFox, 9. 10.: znaky `cth`, `ckh`, `cph`, `cfh` na kole nejsou, takže jsou to složeniny; a `ain`, `air`, `aiin`, `aiir` je pokaždé jeden znak, proto je `aiin` na kole. Obě hypotézy stojí i s obrázky u [listu f66r](remotefox_abeceda.md#gallows-in-a-bench-as-a-compound). Pro kolo jako stroj z nich plyne tohle:
 
 - **Samostatné znaky kola dělají 72 % znaků textu.** Chybí `ch`, `n`, čárky `i`, `q` a složené znaky. Jestli kolo text vyrábí, nevycházejí z něj tyhle kusy po jednom, ale jako části něčeho většího: `aiin` a `ar` má čtvrtý prstenec mezi samotnými znaky. `e` má kolo samostatně na šestnáctém místě řady a jednou ve čtvrtém prstenci, a čtvrtiny se liší jeho počtem ve slovech (`o k`, `okey`, `okeey`).
 - **S `aiin` a `ar` jako jedním znakem je začátek čtvrtého prstence jedna řada znaků bez výjimky** (27 položek) a sloupec znaků listu taky (34 z 34, s `air`).
@@ -443,11 +443,11 @@ RemoteFox, 10. 10. 2026: „Je možné, že nám jedno dešifrovací kolo chybí
 
 > ?? **RemoteFox, hypotéza (10. 10. 2026):** Jedno kolo pomůcky nám chybí. Mezery mezi prstenci se znaky jsou místo, kam patřilo.
 
-Co je na skenu (obrázek pásů a jejich šířek je na stránce analýzy, [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech)):
+Co je na skenu (obrázek pásů a jejich šířek je na stránce analýzy, [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#the-wheel-as-two-wheels-of-two-bands-each)):
 
 - **Kolo je sedm pásů skoro stejné šířky a psaný je každý druhý.** Osm kružnic má jeden střed (na šest bodů skenu). Prázdné pásy jsou široké 78, 90 a 97 bodů, psané 86, 100, 103 a 112: do každého prázdného by se vešel další řádek písma.
 - **Řada sedmnácti má prázdný pás z obou stran.** Třetí prázdný pás leží mezi třetím a čtvrtým prstencem.
-- **Každý psaný pás je uzavřený sám pro sebe.** Má vlastní dvě kružnice a vlastní čáru začátku; čáry začátku přes prázdné pásy nepokračují ([výřez](remotefox_analyza_kola.md#ctyri-ctvrtiny-a-cara-na-zacatku)).
+- **Každý psaný pás je uzavřený sám pro sebe.** Má vlastní dvě kružnice a vlastní čáru začátku; čáry začátku přes prázdné pásy nepokračují ([výřez](remotefox_analyza_kola.md#four-quadrants-and-the-line-at-the-start)).
 - **V prázdných pásech není nic.** Písmo do nich nesahá shora ani zdola: inkoust v nich leží na necelém procentu plochy, v psaných pásech na 9 až 12 %.
 
 ![Tři prázdné pásy kola f57v narovnané dokola po čtvrtinách, se zvednutým kontrastem](images/teorie/f57v_prazdne_pasy_dokola.jpg)
@@ -475,7 +475,7 @@ Co jsem zkusila:
 
 Co mluví pro chybějící kolo:
 
-- **Druhá řada, políčko proti políčku, na kole není.** Kotouč Albertiho druhu ji potřebuje. Čtvrtý prstenec nese zásobu znaků řady (z jejích 17 míst má mezi svými 28 samostatnými znaky znak patnácti, chybí jen 169 a 172), ale má 35 položek proti 68 a jdou v jiném pořadí ([jak leží proti sobě](remotefox_analyza_kola.md#jak-lezi-proti-sobe)).
+- **Druhá řada, políčko proti políčku, na kole není.** Kotouč Albertiho druhu ji potřebuje. Čtvrtý prstenec nese zásobu znaků řady (z jejích 17 míst má mezi svými 28 samostatnými znaky znak patnácti, chybí jen 169 a 172), ale má 35 položek proti 68 a jdou v jiném pořadí ([jak leží proti sobě](remotefox_analyza_kola.md#how-they-lie-against-each-other)).
 - **Samostatné znaky kola dělají 72 % znaků textu** ([pokus 17](#pokus-17-co-z-pisma-textu-kolo-samostatne-nema)). Zbytek by musel přijít odjinud.
 - **Ze složky s kolem se ztratilo šest listů.** Arch s kolem je vnější arch osmé složky a tři archy, které ležely uvnitř něj (listy f59 až f64), chybějí. Druhé kolo nebo tabulka mohly být na nich.
 - **Kresba na listu naproti ukazuje kruhy dva** (RemoteFox; [pokus 20](#pokus-20-dve-kola-po-dvou-pasech)).
@@ -539,7 +539,7 @@ Zdroj: Aloys Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie von i
 
 #### Pokus 20: Dvě kola po dvou pásech
 
-RemoteFox, 10. 10. 2026, nad kresbou dole na listu f66r: „Pro chybějící kolo mluví ten obrázek dole naproti. Je to ležící člověk a u něj dvě kola a nějaký hrnec nebo něco.“ Hned potom ji přečetl jako pokyn, že se kolo má rozložit na dvě kola po dvou pásech. Hypotéza jeho slovy, kresba, obrázek řezu, velikosti kruhů a co na kole sedí, jsou na stránce analýzy: [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech). Tady zůstává, co z toho plyne pro pokusy a co jsem zkusila.
+RemoteFox, 10. 10. 2026, nad kresbou dole na listu f66r: „Pro chybějící kolo mluví ten obrázek dole naproti. Je to ležící člověk a u něj dvě kola a nějaký hrnec nebo něco.“ Hned potom ji přečetl jako pokyn, že se kolo má rozložit na dvě kola po dvou pásech. Hypotéza jeho slovy, kresba, obrázek řezu, velikosti kruhů a co na kole sedí, jsou na stránce analýzy: [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#the-wheel-as-two-wheels-of-two-bands-each). Tady zůstává, co z toho plyne pro pokusy a co jsem zkusila.
 
 Co z toho plyne:
 
@@ -829,9 +829,9 @@ Celý řádek 50 dá podle čtenáře `e r? 169 | o r . . r? l | o e . . r? l | 
 
 - **Záměna písmen to není.** Po stejné skupině stojí na dvou prstencích různá slova (`o d`: `okeeod` a `soefchees`; `s y`: `chedaiin` a `daiir`; `sh`: `kedar` a `ofol`) a žádný výklad páru neudělá ze slova kola jiné slovo kola.
 - **Opis na listu pravidla neukazuje.** Z jedenácti rozdílů mezi slovy třetího prstence a jejich opisem na listu jdou jako pár zapsat dva.
-- Čtení „pár je spoj: `o` nebo háček (`r`, `s`) a znak, který přijde po něm přes hranici slova“ kontrolor nepotvrdil. Množina znaků je vybraná po prohlédnutí (při volné volbě ji dá 7 až 30 % rozdaných kol) a skutečné spoje textu nesou jiné znaky (`l`, `r`, `y`). Výsledek o značkách jako příkladech švu ([Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla), I90) tím neposiluje ani neoslabuje.
+- Čtení „pár je spoj: `o` nebo háček (`r`, `s`) a znak, který přijde po něm přes hranici slova“ kontrolor nepotvrdil. Množina znaků je vybraná po prohlédnutí (při volné volbě ji dá 7 až 30 % rozdaných kol) a skutečné spoje textu nesou jiné znaky (`l`, `r`, `y`). Výsledek o značkách jako příkladech švu ([Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#marks-and-a-word-as-an-example-of-the-rule), I90) tím neposiluje ani neoslabuje.
 
-**Pravidlo švu jako přepisovací pravidlo.** Čtení z oddílu [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla) čtenáři nedostali, oddíl vznikl až po jejich spuštění. Říká: poslední značka skupiny je konec toho, co už stojí, slovo za ní má začátek, jaký text po takovém konci dává nejčastěji, a začátek slova (`o`, `d`, `qo`, nic) je lepidlo mezi dvěma slovy, ne část zprávy. Zkusila jsem ho sama, stejnou tabulkou, na třech zápisech začátku a na řádcích 50 a 51: u každého slova, které stojí za jiným slovem, jestli má nejčastější začátek svého místa, a co ze slova zbude bez začátku.
+**Pravidlo švu jako přepisovací pravidlo.** Čtení z oddílu [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#marks-and-a-word-as-an-example-of-the-rule) čtenáři nedostali, oddíl vznikl až po jejich spuštění. Říká: poslední značka skupiny je konec toho, co už stojí, slovo za ní má začátek, jaký text po takovém konci dává nejčastěji, a začátek slova (`o`, `d`, `qo`, nic) je lepidlo mezi dvěma slovy, ne část zprávy. Zkusila jsem ho sama, stejnou tabulkou, na třech zápisech začátku a na řádcích 50 a 51: u každého slova, které stojí za jiným slovem, jestli má nejčastější začátek svého místa, a co ze slova zbude bez začátku.
 
 | kde | začátek podle pravidla | bez začátků |
 |---|---|---|
@@ -866,9 +866,9 @@ Celý řádek 50 dá podle čtenáře `e r? 169 | o r . . r? l | o e . . r? l | 
 
 > !! **RemoteFox k pokusům 26 a 27 (11. 10. 2026):** „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“
 >
-> Oba pokusy vzaly čtení značek ze stránky analýzy kola (poslední značka skupiny je konec toho, co už stojí) jako dané a hledaly na kole to, co text dělá. To je směr generátoru, a ze skupiny značek bere jen jednu. Nálezy o tom, kde co na kole stojí, platí dál; čtení „značka a slovo jsou příklad pravidla švu“ je podle RemoteFox špatně. Teorie je na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni).
+> Oba pokusy vzaly čtení značek ze stránky analýzy kola (poslední značka skupiny je konec toho, co už stojí) jako dané a hledaly na kole to, co text dělá. To je směr generátoru, a ze skupiny značek bere jen jednu. Nálezy o tom, kde co na kole stojí, platí dál; čtení „značka a slovo jsou příklad pravidla švu“ je podle RemoteFox špatně. Teorie je na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitution-rules-as-an-inversion-what-was-replaced-is-not-in-the-text).
 
-Čtenáři z [pokusu 25](#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text) četli značky jako pravidla na záměnu písmen. RemoteFox pak poslal odkaz na oddíl [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla): tohle jsou přepisovací pravidla, která myslel. Tři noví čtenáři je proto dostali jako dané: poslední značka skupiny je konec toho, co už stojí, a začátek dalšího slova (`o`, `qo`, `d`, `y`, `s`, nic) je lepidlo mezi dvěma slovy. První začátky sundal ze všeho (kolo, tři zápisy začátku, celý list f66r, tři běžné stránky) a díval se, co zbylo. Druhý četl prstence 1 a 3 jako tabulku příkladů. Třetí hledal, co kniha píše dvakrát a co se mezi dvěma zápisy mění. Každé čtení přepočítali dva kontroloři vlastním kódem. Co se týká kola a jmenovaných řádků, jsem ověřila sama na poloze položek kola a v přepisu.
+Čtenáři z [pokusu 25](#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text) četli značky jako pravidla na záměnu písmen. RemoteFox pak poslal odkaz na oddíl [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#marks-and-a-word-as-an-example-of-the-rule): tohle jsou přepisovací pravidla, která myslel. Tři noví čtenáři je proto dostali jako dané: poslední značka skupiny je konec toho, co už stojí, a začátek dalšího slova (`o`, `qo`, `d`, `y`, `s`, nic) je lepidlo mezi dvěma slovy. První začátky sundal ze všeho (kolo, tři zápisy začátku, celý list f66r, tři běžné stránky) a díval se, co zbylo. Druhý četl prstence 1 a 3 jako tabulku příkladů. Třetí hledal, co kniha píše dvakrát a co se mezi dvěma zápisy mění. Každé čtení přepočítali dva kontroloři vlastním kódem. Co se týká kola a jmenovaných řádků, jsem ověřila sama na poloze položek kola a v přepisu.
 
 **Čitelný text nevyšel.** Vyšlo šest hypotéz o tom, jak kolo pravidlo říká a co pravidlo nechává otevřené. U každé je účet: co sedí, co nesedí a nejlevnější další pohled.
 
@@ -886,7 +886,7 @@ kopie řady   co končí   co začíná
 4            dydas      o k
 ```
 
-Pokaždé je to konec háčkem (`s` nebo `r`) a za ním `o` s vysokým znakem. Tabulka švu po takovém konci před vysokým znakem dává právě `o`: po `-s` v 51 % (121 dvojic), po `-r` v 58 % (941 dvojic). Je to jedno políčko tabulky napsané čtyřikrát. Ve třetí kopii stojí místo slova na konci jen značky `v r`, ve čtvrté místo slova na začátku jen značky `o k`. Značky `v r` tedy stojí přesně tam, kde ostatní kopie mají slovo končící na `s` nebo `r`. To je čtení RemoteFox, že `v` je proměnná a `v` `r` znamená „cokoliv a potom `r`“ ([`v` jako proměnná](remotefox_analyza_kola.md#v-jako-promenna)): tři kopie dávají příklad, jedna vzorec.
+Pokaždé je to konec háčkem (`s` nebo `r`) a za ním `o` s vysokým znakem. Tabulka švu po takovém konci před vysokým znakem dává právě `o`: po `-s` v 51 % (121 dvojic), po `-r` v 58 % (941 dvojic). Je to jedno políčko tabulky napsané čtyřikrát. Ve třetí kopii stojí místo slova na konci jen značky `v r`, ve čtvrté místo slova na začátku jen značky `o k`. Značky `v r` tedy stojí přesně tam, kde ostatní kopie mají slovo končící na `s` nebo `r`. To je čtení RemoteFox, že `v` je proměnná a `v` `r` znamená „cokoliv a potom `r`“ ([`v` jako proměnná](remotefox_analyza_kola.md#v-as-a-variable)): tři kopie dávají příklad, jedna vzorec.
 
 Sedí:
 
@@ -938,7 +938,7 @@ Další pohled: jak čte konec `cholpchd` RemoteFox ve svém přepisu řádku 50
 
 ![Nahoře výřez kola kolem čáry začátku s přepisem: venku dairal, první prstenec končí sher saiin a začíná v saly, třetí prstenec končí daro v a začíná daiin otey. Dole levá část řádků f86v6.36 až 42 ze skenu s čísly řádků 36, 40 a 42 na okraji](images/teorie/sev_kola_na_f86v6.jpg)
 
-Na kole končí první prstenec slovy `sher saiin`, venku nad čárou začátku stojí `dairal` a třetí prstenec za čárou začíná `daiin otey ofchey`. Čteno dokola je to `… sher saiin | dairal | daiin otey ofchey …`. Oba spoje jsou podle tabulky švu: po `-n` před `a` píše text `d` ve 49 %, po `-l` před `a` v 61 %. Třetí prstenec končí značkou `v` a první prstenec značkou `v` začíná. Na stránce analýzy kola k tomu stojí dvě teorie RemoteFox: `v` jako skok mezi prstenci ([`v` jako šipka](remotefox_analyza_kola.md#v-jako-sipka)) a [`dairal` jako vsuvka](remotefox_analyza_kola.md#dairal-jako-vsuvka), kde se první prstenec čte `saiin`, `dairal`, `saly`. Tady se liší jen to, kam vsuvka vede: kniha má za `dairal` jednou `daiin`, tedy začátek třetího prstence, a `saly` nikdy.
+Na kole končí první prstenec slovy `sher saiin`, venku nad čárou začátku stojí `dairal` a třetí prstenec za čárou začíná `daiin otey ofchey`. Čteno dokola je to `… sher saiin | dairal | daiin otey ofchey …`. Oba spoje jsou podle tabulky švu: po `-n` před `a` píše text `d` ve 49 %, po `-l` před `a` v 61 %. Třetí prstenec končí značkou `v` a první prstenec značkou `v` začíná. Na stránce analýzy kola k tomu stojí dvě teorie RemoteFox: `v` jako skok mezi prstenci ([`v` jako šipka](remotefox_analyza_kola.md#v-as-an-arrow)) a [`dairal` jako vsuvka](remotefox_analyza_kola.md#dairal-as-an-insertion), kde se první prstenec čte `saiin`, `dairal`, `saly`. Tady se liší jen to, kam vsuvka vede: kniha má za `dairal` jednou `daiin`, tedy začátek třetího prstence, a `saly` nikdy.
 
 Sedí:
 
@@ -1058,9 +1058,9 @@ Další pohled: na listu spočítat `-edy` proti `-ey` podle znaku bloku, až bu
 
 > !! **RemoteFox k pokusům 26 a 27 (11. 10. 2026):** „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“
 >
-> Oba pokusy vzaly čtení značek ze stránky analýzy kola (poslední značka skupiny je konec toho, co už stojí) jako dané a hledaly na kole to, co text dělá. To je směr generátoru, a ze skupiny značek bere jen jednu. Nálezy o tom, kde co na kole stojí, platí dál; čtení „značka a slovo jsou příklad pravidla švu“ je podle RemoteFox špatně. Teorie je na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni).
+> Oba pokusy vzaly čtení značek ze stránky analýzy kola (poslední značka skupiny je konec toho, co už stojí) jako dané a hledaly na kole to, co text dělá. To je směr generátoru, a ze skupiny značek bere jen jednu. Nálezy o tom, kde co na kole stojí, platí dál; čtení „značka a slovo jsou příklad pravidla švu“ je podle RemoteFox špatně. Teorie je na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitution-rules-as-an-inversion-what-was-replaced-is-not-in-the-text).
 
-RemoteFox: „Já chtěl, aby to zkusila nějaká AI, podívala se, co na tom sedí a nesedí, a zkusila zformovat hypotézy.“ Tenhle běh je postavený podle kapitoly [Zadání pro další model](#zadani-pro-dalsi-model): list f57v se čte jako popis šifrovací pomůcky a nikdo to neověřuje. Sedm agentů dostalo po jedné změřené pravidelnosti textu: znak navíc na začátku řádku, první řádek odstavce, konec řádku, vysoké znaky, počty `e` a čárek, stavba slova a to, co ze švu na kole chybí. Každý ji napsal jako tabulku „co po čem“ nebo „co kde“ a hledal ji na kole všemi způsoby čtení: sousedé po směru hodin, ob jednu položku, po paprsku přes prstence, přes osu čtvrtiny, stejné místo v další čtvrtině, po paprscích středu, pozpátku a jako dvě kola točená proti sobě. Vzorem byl oddíl [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla). Osmý agent z jejich hypotéz složil postupy, jak se pomůcka používá, a každý prošel rukou na začátku řádku f66r.50 a na řádku f66r.51.
+RemoteFox: „Já chtěl, aby to zkusila nějaká AI, podívala se, co na tom sedí a nesedí, a zkusila zformovat hypotézy.“ Tenhle běh je postavený podle kapitoly [Zadání pro další model](#zadani-pro-dalsi-model): list f57v se čte jako popis šifrovací pomůcky a nikdo to neověřuje. Sedm agentů dostalo po jedné změřené pravidelnosti textu: znak navíc na začátku řádku, první řádek odstavce, konec řádku, vysoké znaky, počty `e` a čárek, stavba slova a to, co ze švu na kole chybí. Každý ji napsal jako tabulku „co po čem“ nebo „co kde“ a hledal ji na kole všemi způsoby čtení: sousedé po směru hodin, ob jednu položku, po paprsku přes prstence, přes osu čtvrtiny, stejné místo v další čtvrtině, po paprscích středu, pozpátku a jako dvě kola točená proti sobě. Vzorem byl oddíl [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#marks-and-a-word-as-an-example-of-the-rule). Osmý agent z jejich hypotéz složil postupy, jak se pomůcka používá, a každý prošel rukou na začátku řádku f66r.50 a na řádku f66r.51.
 
 Vyšlo 45 hypotéz a čtyři postupy. Níž jsou nejdřív postupy, potom třináct hypotéz o částech kola s účtem (co sedí, co nesedí, nejlevnější další pohled) a pod nimi krátce ostatní, aby se nic neztratilo.
 
@@ -1251,7 +1251,7 @@ Nesedí:
 - Stojí to na našem čtení položek. S dělením podle přepisu (`sal y`, `dy das`, `s aiin`; `vs`, `ar`, `yf`, `vo` jako slova) je to 22 ze 43 proti 5 z 18 a rozdaná slova to dají v 8,6 %.
 - Jiné texty psané do kruhu to nedělají: jejich první slovo začíná znakem řádku v 15 případech ze 76.
 - Nejčastější políčko tabulky textu, `y` nebo `d` před `ch`, nemá na kole jediný příklad; kolo má jedno slovo na `ch` (`chedaiin`).
-- Přísné pravidlo korpusu (znak navíc a za ním slovo, které kniha zná) zabírá na kole jen u 4 slov z 65, stejně jako u slov zevnitř řádků. Proto stojí „kolo jako sbírka začátků řádků“ na stránce analýzy kola mezi tím, co padlo ([Čím je psané kolo samo](remotefox_analyza_kola.md#cim-je-psane-kolo-samo)). Tam se brala všechna slova kola naráz a měřilo se pravidlem; tady se měří prvním znakem a slova se dělí podle toho, co stojí před nimi.
+- Přísné pravidlo korpusu (znak navíc a za ním slovo, které kniha zná) zabírá na kole jen u 4 slov z 65, stejně jako u slov zevnitř řádků. Proto stojí „kolo jako sbírka začátků řádků“ na stránce analýzy kola mezi tím, co padlo ([Čím je psané kolo samo](remotefox_analyza_kola.md#what-the-written-wheel-itself-is)). Tam se brala všechna slova kola naráz a měřilo se pravidlem; tady se měří prvním znakem a slova se dělí podle toho, co stojí před nimi.
 
 Přepočet (druhý agent, vlastní skript):
 
@@ -1267,7 +1267,7 @@ Další pohled: okem projít 22 zelených slov na obrázku. Stojí před každý
 
 > ?? **Hypotéza 2: kolo píše šev tak, jak ho kniha píše v kruzích a popiscích. `q` je vrstva, kterou přidávají až řádky.**
 
-V [pokusu 26](#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude) chybělo na kole `qo`, a s ním nejčastější spoj knihy. Tady je proč: `q` se do kruhu ani do popisku nepíše nikde v knize, v žádné ruce. Že jsou slova prstenců psaná jako texty stránek s kruhy, je na stránce analýzy kola ([Čím je psané kolo samo](remotefox_analyza_kola.md#cim-je-psane-kolo-samo), I88); tady je k tomu šev.
+V [pokusu 26](#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude) chybělo na kole `qo`, a s ním nejčastější spoj knihy. Tady je proč: `q` se do kruhu ani do popisku nepíše nikde v knize, v žádné ruce. Že jsou slova prstenců psaná jako texty stránek s kruhy, je na stránce analýzy kola ([Čím je psané kolo samo](remotefox_analyza_kola.md#what-the-written-wheel-itself-is), I88); tady je k tomu šev.
 
 ```
 co stojí před vysokým znakem po -y       o      qo     nic    y
@@ -1316,7 +1316,7 @@ znak    o   l   d   r   v   x   k   m   f/p   169   t    r?   170   171   y    e
 
 Na lichých místech stojí `o`, `d`, `k`, `f` nebo `p`, `t`, `y` a tři znaky, kterými kniha nepíše (`v`, 170, 172). Na sudých `l`, `r`, `m`, `e` a čtyři takové znaky (`x`, 169, „dvojka“, 171).
 
-Že řada není abeceda běžného textu, ale spíš zásoba znaků, kterými se začíná řádek, stojí na stránce analýzy kola ([Druhý prstenec: řada sedmnácti](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti)). Jako výjimka tam zůstalo, že `o`, `l`, `r` a `m` v řadě jsou a před řádek se nepíšou. Tady je, kde ty čtyři stojí: `l`, `r` a `m` na sudých místech jako znaky, kterými se končí, a `o` na prvním jako znak, kterým začíná popisek a text v kruhu.
+Že řada není abeceda běžného textu, ale spíš zásoba znaků, kterými se začíná řádek, stojí na stránce analýzy kola ([Druhý prstenec: řada sedmnácti](remotefox_analyza_kola.md#second-ring-the-row-of-seventeen)). Jako výjimka tam zůstalo, že `o`, `l`, `r` a `m` v řadě jsou a před řádek se nepíšou. Tady je, kde ty čtyři stojí: `l`, `r` a `m` na sudých místech jako znaky, kterými se končí, a `o` na prvním jako znak, kterým začíná popisek a text v kruhu.
 
 Čím začíná která jednotka textu (podíl prvních znaků; v závorce, kolik míst řady od devátého ten znak stojí):
 
@@ -1386,7 +1386,7 @@ Sedí:
 Nesedí:
 
 - `saiin`, slovo přímo na hranici u čáry, je slovo ze začátku řádku (první 54krát ze 118, poslední 7krát).
-- Všechna slova kola naráz jako slova z kraje řádku nevycházejí; to stojí na stránce analýzy kola mezi tím, co padlo ([Čím je psané kolo samo](remotefox_analyza_kola.md#cim-je-psane-kolo-samo)). Tady jde o čtyři slova na čtyřech místech.
+- Všechna slova kola naráz jako slova z kraje řádku nevycházejí; to stojí na stránce analýzy kola mezi tím, co padlo ([Čím je psané kolo samo](remotefox_analyza_kola.md#what-the-written-wheel-itself-is)). Tady jde o čtyři slova na čtyřech místech.
 - Třetí prstenec nic takového nemá: jeho slova na hranicích (`lkeeol`, `chety`, `kedar`) mají 5,5 %, 19,8 % a 7,9 %.
 - `rkedam` a `dkals` kniha nepíše, takže jejich podíl je podíl jejich koncovek. A pořadí slov bylo sestaveno až poté, co bylo `rkedam` a `daram` na hranicích vidět.
 - `d` a `r` před vysokým znakem kniha na začátku řádku nepíše (tam stojí `qo`, `y`, nic nebo `o`); v knize stojí skoro vždy uvnitř řádku po `-y`.
@@ -1412,7 +1412,7 @@ Další pohled: na skenech kruhů se čtyřmi postavami (f85r2, f86v4) najít, k
 
 ![Výřez kola od 355° do 66°: první prstenec se slovem rkedam, pod ním řada s koncem první kopie a začátkem druhé (o l d r) a třetí prstenec se značkami o d, slovem okeeod, značkami l o a slovy lkeeol a dkedar](images/teorie/f57v_o_l_d_r.jpg)
 
-RemoteFox čte `o d` `okeeod` a `l o` `lkeeol` jako dva příklady jednoho pravidla: stejný střed, jiný kraj ([Dva příklady pravidla](remotefox_analyza_kola.md#dva-priklady-pravidla)). Tady jsou k nim další dva. Třetí prstenec má za sebou `okeeod`, `lkeeol` a `dkedar` a první prstenec má nad `dkedar` slovo `rkedam`. Řada začíná `o l d r`, a začátek její druhé kopie stojí právě mezi nimi.
+RemoteFox čte `o d` `okeeod` a `l o` `lkeeol` jako dva příklady jednoho pravidla: stejný střed, jiný kraj ([Dva příklady pravidla](remotefox_analyza_kola.md#two-examples-of-the-rule)). Tady jsou k nim další dva. Třetí prstenec má za sebou `okeeod`, `lkeeol` a `dkedar` a první prstenec má nad `dkedar` slovo `rkedam`. Řada začíná `o l d r`, a začátek její druhé kopie stojí právě mezi nimi.
 
 Sedí:
 
@@ -1587,7 +1587,7 @@ Další pohled: oko RemoteFox na `kedar` (výřez u hypotézy 6) a na vysoký zn
 
 > ?? **Hypotéza 10: který vysoký znak se napíše, vybírá znak těsně před ním: po `l` `k`, po `y` `t`. Čtvrtý prstenec to má jako dvě dvojice sousedů.**
 
-Že `l` a `k` stojí na kole jako sousedé, je v oddílu [Sousední položky kola jako šev](remotefox_analyza_kola.md#sousedni-polozky-kola-jako-sev). Tady je to čtené jako výběr vysokého znaku.
+Že `l` a `k` stojí na kole jako sousedé, je v oddílu [Sousední položky kola jako šev](remotefox_analyza_kola.md#neighbouring-items-of-the-wheel-as-a-seam). Tady je to čtené jako výběr vysokého znaku.
 
 Sedí:
 
@@ -1741,7 +1741,7 @@ Sedí:
 
 - Podíl `aiin` mezi `ain` a `aiin` a podíl `air` a `aiir` mezi tvary s `r` jdou po arších spolu: korelace +0,76 (ruka 2, 11 archů) a +0,79 (ruka 3, 8 archů), po stránkách +0,55 (63 stránek).
 - Na f66r má druhý odstavec v každém z pěti řádků 58 až 62 jedno `aiir` (`dsholdaiir`, `shokaiir`, `chedaiir`, `qokaiir`, `daiir`), a znak sloupce u prostředního z nich, řádku 60, je ten, který se čte `air`. Odstavce tři a čtyři píšou k `ar` ještě `air` a žádné `aiir`, odstavce jedna a pět skoro jen `ar`.
-- Položky o víc znacích, které stojí mezi samostatnými znaky, jsou konce s `a` ve 3 případech ze 3: `aiin` a `ar` ve čtvrtém prstenci, `air` ve sloupci f66r. To sedí s hypotézou RemoteFox, že [`aiin` je jeden znak](remotefox_abeceda.md#ain-air-aiin-aiir-jako-jeden-znak).
+- Položky o víc znacích, které stojí mezi samostatnými znaky, jsou konce s `a` ve 3 případech ze 3: `aiin` a `ar` ve čtvrtém prstenci, `air` ve sloupci f66r. To sedí s hypotézou RemoteFox, že [`aiin` je jeden znak](remotefox_abeceda.md#ain-air-aiin-aiir-as-one-sign).
 
 Nesedí:
 
@@ -1769,7 +1769,7 @@ Další pohled: oko RemoteFox na znak sloupce u řádku 60: kolik má čárek, a
 - **`l`, `r`, `m` stojí na kole vedle sebe jako seznam.** Čtvrtý prstenec má na začátku `l r m` v pořadí řady, první prstenec značky `l m`; v řadě jsou to místa 2, 4, 8. Za `l m` stojí `sos`, slovo z kraje řádku; za `m` čtvrtého prstence ale `aiin`, které řádek nezačíná.
 - **Řádek je jedna otočka: co ho začíná, stojí hned za tím, co ho zavírá.** `daram` a `qokar`; `m` a `f`/`p` v řadě; `l m` a `sos`. V textu sedí pro `q` (řádek, který začíná na `q`, končí na `-m` nebo `-g` 83krát proti 65,7; tolik ve 4 rozdáních z 1000) a pro `p`, pro `s` u rukou 2 a 3 jde opačně (30 řádků proti 43,5). U šesti slov kola, kterými kniha začíná řádky nejčastěji, zavřené slovo před nimi nestojí ani jednou.
 - **Čtvrtý prstenec je zadní půlka slova.** 20 z 30 jeho samostatných položek jsou znaky ze zadních míst slova, žádná není `q`, `ch`, `sh` ani `e`. Chybí `al`, `ain`, `am`, `ody`, `os`.
-- **Vysoký znak v lavici je `e` řady s vysokým znakem pod ním.** Ve 3 čtvrtinách ze 4 stojí pod `e` řady do 2° vysoký znak třetího prstence (při otáčení 7 až 10 poloh ze 720; `e` ale bylo vybráno po prohlédnutí, a některý ze 17 znaků řady to má v 63 polohách ze 720). Prstence samy složený znak nepíšou ani na jednom z 5 míst, kde se vysoký znak a lavice potkají, ačkoli ruka 1 ho píše v 995 z 2 396 takových míst. Ve čtvrté čtvrtině stojí pod `e` zobáček. K hypotéze RemoteFox o [vysokém znaku v lavici](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina).
+- **Vysoký znak v lavici je `e` řady s vysokým znakem pod ním.** Ve 3 čtvrtinách ze 4 stojí pod `e` řady do 2° vysoký znak třetího prstence (při otáčení 7 až 10 poloh ze 720; `e` ale bylo vybráno po prohlédnutí, a některý ze 17 znaků řady to má v 63 polohách ze 720). Prstence samy složený znak nepíšou ani na jednom z 5 míst, kde se vysoký znak a lavice potkají, ačkoli ruka 1 ho píše v 995 z 2 396 takových míst. Ve čtvrté čtvrtině stojí pod `e` zobáček. K hypotéze RemoteFox o [vysokém znaku v lavici](remotefox_abeceda.md#gallows-in-a-bench-as-a-compound).
 - **`t` ve sloupci znaků otvírá úsek psaný s `t`.** Řádky 73 až 76 mají `t` 12krát a `k` 6krát, i tam, kde text nutí `k` (`qoteeod`, `qotol`, `qotal`, `ltsholy`); před nimi stojí ve sloupci `t` bez řádku a u řádku 77, který má `k` šestkrát, zase `t`. Jeden úsek z jednoho; f49v to neopakuje.
 - **`k` nebo `t` přichází s položkou vzatou z kola, `f` nebo `p` dává úsek listu.** V opsaných slovech zůstal vysoký znak kola u 5 slov z 5 (`oteedy`, `qoteedy`, `okedals`, `otalor`, `kaody`), `f` nebo `p` jde za úsekem u 3 ze 3.
 - **V řádku jde `k` před `t`.** 1 379 dvojic proti 1 159 v obyčejných řádcích, ve všech třech rukách, když se první slovo řádku vynechá; s ním 1 521 proti 1 482, protože první slovo řádku má nejvíc `t`.
@@ -1822,7 +1822,7 @@ List f49v:
 
 #### Pokus 28: List přes dvě kola se sníženou abecedou
 
-Z [červeného rámečku](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina) na stránce abecedy (11. 10. 2026): lavice jsou dvě `e` spojená čárkou, `cth` je `e t e`, rodina `a` je jeden znak, a znak, který přepis na kole čte `c`, je `e`. Pokusy 2 až 4, 22 a 24 umřely na tom, že velká část znaků listu na prstencích znaků nestojí; s tou abecedou se to mění, tak jsem je pustila znovu, se znaky bloku jako natočením vnitřního kola (prstence 3 a 4 vcelku, podle teorie RemoteFox z 11. 10.).
+Z [červeného rámečku](remotefox_abeceda.md#gallows-in-a-bench-as-a-compound) na stránce abecedy (11. 10. 2026): lavice jsou dvě `e` spojená čárkou, `cth` je `e t e`, rodina `a` je jeden znak, a znak, který přepis na kole čte `c`, je `e`. Pokusy 2 až 4, 22 a 24 umřely na tom, že velká část znaků listu na prstencích znaků nestojí; s tou abecedou se to mění, tak jsem je pustila znovu, se znaky bloku jako natočením vnitřního kola (prstence 3 a 4 vcelku, podle teorie RemoteFox z 11. 10.).
 
 - **Abeceda.** `ch` a `sh` jako `e e` (háček `sh` zahozen), `cth` `ckh` `cph` `cfh` jako `e t e`, `e k e`, `e p e`, `e f e`; `a` s čárkami a koncem jako jeden znak, čtený `aiin` (konec `n`) nebo `ar` (konec `r`), protože ty dva stojí na čtvrtém prstenci jako položky; `al` a `am` zůstávají; `p` jako `f`; `q` zůstává. `e` je znak; čtvrtý prstenec ho má jednou a řada na šestnáctém místě.
 - **Bloky.** Celé z [přepisu RemoteFox z papíru](remotefox_f66r_alt_prepis.md): slova, znaky i to, který znak patří ke kterému řádku. Znak bez řádku (`o` pod `fary` a pod `doly`) do nastavení nejde. Znak sloupce, který přepis píše `c`, se čte `e`, a 195 se čte 172.
@@ -1864,8 +1864,8 @@ Jak se kolo na f57v používá **rukou jako pomůcka k šifrování a dešifrov�
 - „To, co popisuješ [šev], je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka.“
 - „Spousta těch tabulek a pravidel se dá vzít tak, že se podíváš na to, co vychází ve statistice, a pak to budeš hledat na kole.“
 - „Jen hledat, jestli někde něco sedí, protože strašně moc toho sedět nebude a korelaci mít nebude.“
-- (11. 10.) „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“ Rozvedené na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni).
-- (11. 10.) „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“ Rozvedené tamtéž: [Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná](remotefox_analyza_kola.md#zacina-se-zespodu-vnitrnim-kolem-se-toci-na-vnejsim-se-cte-a-proto-je-rada-ctyrikrat).
+- (11. 10.) „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“ Rozvedené na stránce analýzy kola: [Substituční pravidla jako inverze](remotefox_analyza_kola.md#substitution-rules-as-an-inversion-what-was-replaced-is-not-in-the-text).
+- (11. 10.) „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“ Rozvedené tamtéž: [Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná](remotefox_analyza_kola.md#it-starts-from-below-the-inner-wheel-is-turned-the-outer-is-read-and-hence-the-row-is-four-times).
 - (11. 10.) „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“
 - (11. 10.) „Otáčí se imho třetí a čtvrtej.“
 
@@ -1909,9 +1909,9 @@ Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
 6. **List f66r:** v osmi slovech z patnácti je znak přímo písmenem slova; `x` jde s `ol` ve všech třech svých slovech a jinde `ol` není; u `sals` a `saly` jsou znaky obě souhlásky kolem `al`. Nedá se `a` s `r` nebo `l` a `q`.
 7. **Rodiny slov bydlí ve výsecích:** `-ary` na 80° až 106°, `yk-` na 30° až 57°, `qo-` na 221° až 233° ([body 2, 6 a 10](#kde-neco-sedi)).
 8. **Kudy vstupuje text.** Nevím. Řada má 17 míst a latinská abeceda 17 souhlásek ([Geometrie kola](#geometrie-kola)); je to hádání.
-9. **Přepis kola neplatí u samostatných znaků čtených `r`, `s` a `a`.** RemoteFox na skenu: dvanácté místo řady není `r` ani `s`, je to „otočená dvojka“; ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a další čtený `a` vypadá jako `y` ([obrázky](#geometrie-kola)). Od téhož večera se to `a` čte `y` a pět znaků čtených `r` nese na obrázcích zelený otazník (`r?` ve virtuálním kole). Tvar dvanáctého místa píše přepis jinde číslem `192` (f49v dvakrát, f1r, f72r3) a E22 ho vede jako „dvojku“. Od 11. 10. večer se navíc šestnácté místo řady (přepis `I` a `c`) a `c` čtvrtého prstence čtou `e`, a stejně znak sloupce f66r u řádku 70 ([rámeček](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)). Úkol: projít okem všechny samostatné znaky kola a sloupce f66r, roztřídit je podle tvaru, ne podle přepisu, a najít ty tvary jinde v knize. Hledání tvarem strojem mi nevyšlo.
-10. **Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná** (RemoteFox, 11. 10.). Čtvrtý je proto na kole jednou a řada čtyřikrát. Jestli se u něj začíná při šifrování, nebo při dešifrování, neví. Co k tomu stojí na stránkách: [stránka analýzy kola](remotefox_analyza_kola.md#zacina-se-zespodu-vnitrnim-kolem-se-toci-na-vnejsim-se-cte-a-proto-je-rada-ctyrikrat).
-11. **Substituční pravidla jsou páry a čtou se jako inverze** (RemoteFox, 11. 10.). Jedna strana pravidla v textu není. Na kole stojí a v knize ne: znaky `v`, 169, 170, 171, 172, slova, která kniha jinde nemá (stojí u skupin značek), a tvary s `d` a `r` před vysokým znakem ([stránka analýzy kola](remotefox_analyza_kola.md#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni)).
+9. **Přepis kola neplatí u samostatných znaků čtených `r`, `s` a `a`.** RemoteFox na skenu: dvanácté místo řady není `r` ani `s`, je to „otočená dvojka“; ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a další čtený `a` vypadá jako `y` ([obrázky](#geometrie-kola)). Od téhož večera se to `a` čte `y` a pět znaků čtených `r` nese na obrázcích zelený otazník (`r?` ve virtuálním kole). Tvar dvanáctého místa píše přepis jinde číslem `192` (f49v dvakrát, f1r, f72r3) a E22 ho vede jako „dvojku“. Od 11. 10. večer se navíc šestnácté místo řady (přepis `I` a `c`) a `c` čtvrtého prstence čtou `e`, a stejně znak sloupce f66r u řádku 70 ([rámeček](remotefox_abeceda.md#gallows-in-a-bench-as-a-compound)). Úkol: projít okem všechny samostatné znaky kola a sloupce f66r, roztřídit je podle tvaru, ne podle přepisu, a najít ty tvary jinde v knize. Hledání tvarem strojem mi nevyšlo.
+10. **Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná** (RemoteFox, 11. 10.). Čtvrtý je proto na kole jednou a řada čtyřikrát. Jestli se u něj začíná při šifrování, nebo při dešifrování, neví. Co k tomu stojí na stránkách: [stránka analýzy kola](remotefox_analyza_kola.md#it-starts-from-below-the-inner-wheel-is-turned-the-outer-is-read-and-hence-the-row-is-four-times).
+11. **Substituční pravidla jsou páry a čtou se jako inverze** (RemoteFox, 11. 10.). Jedna strana pravidla v textu není. Na kole stojí a v knize ne: znaky `v`, 169, 170, 171, 172, slova, která kniha jinde nemá (stojí u skupin značek), a tvary s `d` a `r` před vysokým znakem ([stránka analýzy kola](remotefox_analyza_kola.md#substitution-rules-as-an-inversion-what-was-replaced-is-not-in-the-text)).
 
 Co už nevyšlo a nemá smysl opakovat stejně: znaky jako nastavení kola a slovo na jednom paprsku; převod řádku písmeno po písmenu přes čtvrtý prstenec; znak řádku jako výběr položek kola v řádku ([Řádky listu přes kolo](#radky-listu-pres-kolo)); poloha, do které by kolo zapadlo ([Co ukázalo točení](#co-ukazalo-toceni)).
 
@@ -1937,7 +1937,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě; ve třetím prstenci podle našeho čtení z téhle noci) a `sh` jako samostatný znak (na kole v prstencích 1 a 3, taky podle našeho čtení). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `e 172`.
 - **Ve sloupci slov jsou dvě trojice slov o písmeno vedle** (`rary` `dary` `fary`; `sals` `saly` `salf`) **a k nim `doly`:** sedm slov jedné šablony. Na patnáct slov je to nezvyklé i proti jiným patnácticím slov z knihy. Všechno další, co o těch sedmi slovech stojí níž (právě dva znaky, konec svým znakem, konec na `-ry`/`-ly` jako slova z konců řádků, sourozenci u kola), je totéž pozorování viděné z jiné strany, ne další doklady.
 - **`saly` a `saiin` má sloupec i kolo, a stojí tam u sebe:** první prstenec končí `saiin`, pak je nakreslená čára začátku, značka `v` a `saly` (tvůj postřeh „v kruhu máme totiž taky `sa l y`“). `saly` je v knize vzácné slovo, jinak stojí třikrát. `dary` je na kole jen jako `y` a `dar` za sebou.
-- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov. **Na kole jsou značky skupiny od sebe odsazené:** mezi nimi je 27 bodů, uvnitř slov 7, mezi jinými položkami kolem 40; tedy mezi obojím, blíž k položkám ([zápis](remotefox_analyza_kola_pokusy.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova), I87).
+- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov. **Na kole jsou značky skupiny od sebe odsazené:** mezi nimi je 27 bodů, uvnitř slov 7, mezi jinými položkami kolem 40; tedy mezi obojím, blíž k položkám ([zápis](remotefox_analyza_kola_pokusy.md#do-the-marks-in-groups-stand-apart-as-items-or-as-letters-of-a-word), I87).
 - **Háčky čtvrtého prstence, které přepis čte třikrát `r` a třikrát `s`, jsou jeden tvar** ([arch](images/teorie/f57v_hacky_naslepo.jpg)). Jestli je to `r`, nebo `s`, arch nerozhodl.
 
 **Co padlo:**
@@ -1950,7 +1950,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 
 **Stopy na hraně** (každá někde mezi jednou ku dvaceti a jednou ku dvěma stům, a každá je jedna z mnoha zkoušených věcí, takže dohromady je jich asi tolik, kolik dá náhoda):
 
-- **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Stojí na jednom slově prstence: `teodar` je dvě místa za `y`, a v textu ruky 1 jde po `-y` často `t`. S ním 1 až 2 %, bez něj 7 až 14 %; u rukou 2 a 3 nic ([zápis](remotefox_analyza_kola_pokusy.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81).
+- **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Stojí na jednom slově prstence: `teodar` je dvě místa za `y`, a v textu ruky 1 jde po `-y` často `t`. S ním 1 až 2 %, bez něj 7 až 14 %; u rukou 2 a 3 nic ([zápis](remotefox_analyza_kola_pokusy.md#does-a-step-along-the-fourth-ring-say-the-seam-of-hand-1-and-does-it-stand-on-how-the-ring-is-read), I81).
 - **`sa` `l` `y` a pořadí na kole:** čteme-li začátek prvního prstence jako tři položky, dá přesně `saly` 6 přeházení pořadí z tisíce (po započtení patnácti slov asi 3 %). Přepis to místo čte `sal,y`; je-li to jedno slovo, zkouška nic neříká. Mezery na skenu to nerozhodly: ve výšce těl písmen je mezi `sa` a `l` asi 18 bodů a mezi `l` a `y` 25, obojí na hraně (uvnitř slov bývá 7, mezi položkami kolem 38) ([obrázek a čísla níž](#teorie-22-slova-sloupce-a-kolo), I85).
 - **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne; a stojí to na tom, že konec prstence čteme `saiin` a `dydas` jako celé položky ([tabulka níž](#teorie-20-znak-jako-pocet), I83).
 - **Číslované znaky 169 a 172 stojí u druhých řádků odstavců;** třetí číslovaný znak, 195, tam nestojí (dva ze tří: 5,65 %; u odstavců začínajících na `t` 0,60 %, ale ta podmínka je vybraná po prohlédnutí). **Tři řádky na `sair` jsou druhé řádky odstavců** (0,20 %, taky vybráno po prohlédnutí); jinde v knize to tak není ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu), I82).
@@ -2068,7 +2068,7 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 ### Je kolo tabulka švu?
 
-Přestěhováno na stránku analýzy kola a sloučeno s tím, jak se čtou skupiny značek: [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla), část [Sousední položky kola jako šev](remotefox_analyza_kola.md#sousedni-polozky-kola-jako-sev). Co se stane, když se poslední znak předchozího slova vezme jako klíč a text se jím dešifruje, je [pokus 23](#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola).
+Přestěhováno na stránku analýzy kola a sloučeno s tím, jak se čtou skupiny značek: [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#marks-and-a-word-as-an-example-of-the-rule), část [Sousední položky kola jako šev](remotefox_analyza_kola.md#neighbouring-items-of-the-wheel-as-a-seam). Co se stane, když se poslední znak předchozího slova vezme jako klíč a text se jím dešifruje, je [pokus 23](#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola).
 
 ### Geometrie kola
 
@@ -2200,7 +2200,7 @@ Stejné dva znaky řady, o čtvrtinu otočené: jednou pod nimi `d`, jednou `ar`
 4. prstenec                              x
 ```
 
-**6. Dva nápisy středu míří na znak `d` řady a u nich stojí všechna čtyři slova se znakem `d`.** Ve středu kola jsou čtyři nápisy psané paprskem ([čáry ze středu skrz nápisy](remotefox_analyza_kola.md#cary-ze-stredu-skrz-napisy)). `aralarar` míří na 57° a `ocfhor okear` na 226°, oba na třetí místo čtvrtiny řady, znak `d`.
+**6. Dva nápisy středu míří na znak `d` řady a u nich stojí všechna čtyři slova se znakem `d`.** Ve středu kola jsou čtyři nápisy psané paprskem ([čáry ze středu skrz nápisy](remotefox_analyza_kola.md#lines-from-the-centre-through-the-inscriptions)). `aralarar` míří na 57° a `ocfhor okear` na 226°, oba na třetí místo čtvrtiny řady, znak `d`.
 
 ```
               paprsek 57°     paprsek 226°
@@ -2275,9 +2275,9 @@ K čemu to přihlíží: `ar`, `d`, `o` a `y` jsou na kole hojné, takže kus to
 
 ## Co je dané
 
-- **List:** vlevo sloupec 15 slov, vedle něj sloupec 34 znaků (jeden u každého řádku), vpravo 32 řádků textu. Obrázek se čtením a přepis jsou v [analýze kola](remotefox_analyza_kola.md#list-naproti-kolu-f66r).
-- **Sloupec slov položený na čtvrtý prstenec kola proti směru hodin dá 8 slov z 15, která začínají nebo končí svou položkou** ([obrázek a čísla](remotefox_analyza_kola.md#sloupec-slov-jde-po-ctvrtem-prstenci), I70). **Po kontrole to není nález** (teorie 3 níž): rozhodovalo čtení dvou háčků, a čtyři slepí čtenáři je čtou jako jeden tvar (I79). Dané to není; teorie 1, 4 a 5 na tom stojí a platí jen s tím.
-- **Sloupec znaků má tři zvláštní znaky kola:** `sh` (na kole jen v prstencích 1 a 3), 169 a 172 (v řadě čtyřikrát každý a ve třetím prstenci). Oba číslované stojí ve sloupci hned za svým sousedem z řady (`f 169`, `e 172`). Odkud z kola sloupec bere, nejde rozhodnout: v řadě stojí 28 z jeho 34 znaků, mezi značkami třetího prstence 27 ([čísla](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole), I71). Do rána tu stálo „bere ze značek prstenců 1 a 3“; [recenze](docs/pozorovani/spojeni_recenze.md) ukázala, že to neplatí.
+- **List:** vlevo sloupec 15 slov, vedle něj sloupec 34 znaků (jeden u každého řádku), vpravo 32 řádků textu. Obrázek se čtením a přepis jsou v [analýze kola](remotefox_analyza_kola.md#folio-opposite-the-wheel-f66r).
+- **Sloupec slov položený na čtvrtý prstenec kola proti směru hodin dá 8 slov z 15, která začínají nebo končí svou položkou** ([obrázek a čísla](remotefox_analyza_kola.md#the-column-of-words-follows-the-fourth-ring), I70). **Po kontrole to není nález** (teorie 3 níž): rozhodovalo čtení dvou háčků, a čtyři slepí čtenáři je čtou jako jeden tvar (I79). Dané to není; teorie 1, 4 a 5 na tom stojí a platí jen s tím.
+- **Sloupec znaků má tři zvláštní znaky kola:** `sh` (na kole jen v prstencích 1 a 3), 169 a 172 (v řadě čtyřikrát každý a ve třetím prstenci). Oba číslované stojí ve sloupci hned za svým sousedem z řady (`f 169`, `e 172`). Odkud z kola sloupec bere, nejde rozhodnout: v řadě stojí 28 z jeho 34 znaků, mezi značkami třetího prstence 27 ([čísla](remotefox_analyza_kola.md#numbered-signs-on-the-folio-and-on-the-wheel), I71). Do rána tu stálo „bere ze značek prstenců 1 a 3“; [recenze](docs/pozorovani/spojeni_recenze.md) ukázala, že to neplatí.
 - **Sedm slov sloupce má jednu šablonu** (souhláska, `a` nebo `o`, `r` nebo `l`, souhláska): `rary`, `sals`, `dary`, `saly`, `salf`, `fary`, `doly`. Na zarovnání s kolem to nestojí a recenze to ověřila proti jiným patnácticím slov: stejně volná šablona pokryje sedm a víc slov u žádné ze 116 patnáctic popisků jdoucích po sobě a u 0,07 % náhodných.
 - **Co dané není:** že tři slova jsou složená ze znaku čtvrtého prstence, středu a znaku vedle slova (`rary` = `r` `ar` `y`, `fary` = `f` `ar` `y`, `salf` = `s` `al` `f`). Stojí to na zarovnání z první odrážky, bylo to vybráno po prohlédnutí a `rary` a `salf` se dělí o jeden háček, takže naráz platit nemůžou.
 
@@ -2293,25 +2293,25 @@ K čemu to přihlíží: `ar`, `d`, `o` a `y` jsou na kole hojné, takže kus to
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet bez skriptu; stojí na zarovnání z teorie 3. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet bez skriptu; stojí na zarovnání z teorie 3. |
 | 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet; skriptem to pak změřil agent k teorii 1 (stejný poslední glyf 72 proti 86,6; stejný začátek 40 proti 50,6; I72). |
-| 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `e`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **slabé, po přepočtu slabší:** 169 a 172 ano, třetí číslovaný znak 195 ne; se všemi třemi u odstavců na `t` 0,60 % (bez 195 0,20 %), bez podmínky na `t` 5,65 %; na f49v u druhého řádku jen 164, třikrát 140 jinde ([zápis](remotefox_analyza_kola_pokusy.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku), I82); [níž](#teorie-9-a-10-odstavce-listu) |
+| 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `e`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **slabé, po přepočtu slabší:** 169 a 172 ano, třetí číslovaný znak 195 ne; se všemi třemi u odstavců na `t` 0,60 % (bez 195 0,20 %), bez podmínky na `t` 5,65 %; na f49v u druhého řádku jen 164, třikrát 140 jinde ([zápis](remotefox_analyza_kola_pokusy.md#where-in-the-paragraphs-of-f66r-and-f49v-do-the-numbered-signs-stand-and-what-stands-at-the-second-lines), I82); [níž](#teorie-9-a-10-odstavce-listu) |
 | 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** podoba stejnolehlých řádků 0,223 proti 0,214 (19 %). Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,20 %; v knize jinde ne, 1 ze 735) (I82); [níž](#teorie-9-a-10-odstavce-listu) |
 | 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | **slabé:** jsou to sousedé uvnitř slov, v obou pořadích; jestli víc u ruky 1, test nerozliší; záměnu test nevidí; stopa u skupin z f66r; [níž](#teorie-11-dvojice-znacek-v-textu) |
 | 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | **podklad hotový**, úhlopříčka v pořadí řady není; u čtvrtého prstence test nevidí; [níž](#teorie-12-prechody-pisare-vedle-kola) |
-| 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](remotefox_analyza_kola_pokusy.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
+| 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](remotefox_analyza_kola_pokusy.md#do-the-quadrants-of-the-wheel-differ-and-do-the-inscriptions-of-the-centre-go-with-the-quadrants-they-join), I73 |
 | 14 | **Znaky vedle slova jsou jeho varianty** („nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty“): znak dosazený před slovo, za něj nebo místo jeho kraje dá jiné slovo knihy. | Počet takových tvarů, které v knize jsou, proti skupinám znaků rozdaným mezi slova znovu. | **ne:** 19 tvarů proti 17 při rozdání; [níž](#teorie-14-az-18-sloupce-samy) |
 | 15 | **Sloupec je běžící text:** slova pod sebou na sebe navazují švem jako slova v řádku, znaky pod sebou dávají slovo. | Skóre švu knihy v pořadí listu proti přeházenému sloupci. | **ne, slabě** (pět skóre, 25 až 72 %; skutečný běžící text by test poznal asi v polovině případů) |
 | 16 | **Počet znaků u slova jde se slovem.** | Počet znaků proti šabloně, začátku `qo`, délce a počtu částí. | **šablona ano, na sedmi slovech:** všech sedm má právě dva znaky (0,56 %; viděno předem a statistika zvolená podle tabulky; rozvržením řádků to není) |
 | 17 | **Znaky skupiny jsou glyfy slova.** | Poslední a první glyf slova mezi jeho znaky, proti rozdání skupin. | **poslední ano u slov se šablonou:** 5 ze 7 (0,4 %; viděno předem; čtyři z pěti jsou známé od 6. 10., I25; přes všech 15 slov 5,2 %); první ne |
 | 18 | **Slova sloupce jsou vyhláskovaná položkami kola** („v kruhu máme totiž taky `sa l y`“). | Slova, která jsou položky jednoho prstence vedle sebe, proti četnosti takových slov v knize. | **stopa na hraně:** `saiin`, `sa` `l` `y`, `dar` `y`; 3 slova tam, kde stejně vzácná slova knihy dají 0,7 (1,8 %); dvě z nich viděná předem. První verze měla špatnou nulu (3 proti 2,5) |
-| 19 | **Řádky vedle slova jsou varianty jedné věty** a mají stejný počet slov z nějakého důvodu („napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“). | Podoba slov na stejném místě dvou řádků proti přeházeným řádkům a proti 90 stránkám knihy; rozptyl počtu slov proti naplnění stejně širokých řádků; řádky téhož slova sloupce proti sousedům. | **ne:** f66r je v podobě řádků 27. až 70. z 90 stránek, počet slov dává šířka řádku, řádky téhož slova si podobnější nejsou. [Zápis](remotefox_analyza_kola_pokusy.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov), I78 |
+| 19 | **Řádky vedle slova jsou varianty jedné věty** a mají stejný počet slov z nějakého důvodu („napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“). | Podoba slov na stejném místě dvou řádků proti přeházeným řádkům a proti 90 stránkám knihy; rozptyl počtu slov proti naplnění stejně širokých řádků; řádky téhož slova sloupce proti sousedům. | **ne:** f66r je v podobě řádků 27. až 70. z 90 stránek, počet slov dává šířka řádku, řádky téhož slova si podobnější nejsou. [Zápis](remotefox_analyza_kola_pokusy.md#are-the-lines-of-f66r-variants-of-one-sentence-and-why-do-they-have-the-same-number-of-words), I78 |
 | 20 | **Znak je počet** („možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku“): místo znaku v řadě sedmnácti se odpočítá po prstenci nebo po řádku. | Položka, na kterou počet padne, proti slovu sloupce a prvnímu slovu řádku; tři prstence, oba směry; proti počtům rozdaným znovu. | **stopa na hraně:** od konce prvního prstence padne `o` na `saiin`, `r` na `qokar` (slovo `qokal`), `x` na `shkeal` (slovo `ykeol`); 1 %, přes všechna zkoušená čísla 3,6 %; na f49v ne; [níž](#teorie-20-znak-jako-pocet) |
 | 21 | **Znak je úhel:** slovo sloupce stojí na kole na úhlu, kde jeho znak stojí v řadě. | Položky prstenců 1, 3 a 4 do 5° od čtyř úhlů znaku proti slovu; proti skupinám rozdaným znovu. | **ne** (23 až 92 %); zůstává jedno pozorování: `saiin` stojí nad švem řady a ve sloupci u `o` 195 `l` (I83) |
 | 22 | **Slova sloupce jsou z kola** („v kruhu máme totiž taky `sa l y`“, „mi neříkej, že to tam není“): každé slovo sloupce je blízko něčemu, co je na kole psáno, jako položka nebo jako pár položek vedle sebe. | Podoba slova s nejpodobnější položkou nebo během položek prstence, proti sloupcům ze stejně vzácných a stejně dlouhých slov knihy; a proti patnácticím popisků z jiných stránek. | **tři slova celá a jejich sourozenci, jinak nic:** `saiin`, `sa` `l` `y` a `y` `dar` se sourozenci (po jednotkách 0,6 % tažených sloupců, bez `y` `dar` 6 %); osm slov mimo ně kolu blíž není (25 %); je to táž věc jako teorie 18, ne nová; proti kolu s přeházenými položkami drží jen `sa` `l` `y` (0,6 %; I85); [níž](#teorie-22-slova-sloupce-a-kolo) |
-| 23 | **Slova sloupce jsou slova z okrajů řádků.** | Jak často slovo sloupce a slova jeho tvaru stojí v knize poslední a první v řádku; proti stejně vzácným slovům a proti čtyřglyfovým slovům obecně; šest podob. | **ne jako nález:** slova tvaru `dary`, `saly`, `doly` stojí poslední v řádku v 51 % výskytů, ale to dělá každé slovo na `-ry`/`-ly` (47 % i mimo šablonu; známé jako A28); sloupec jako celek ne (14,5 %; bez `dary` 10,9 %), slova kola ne. [Zápis](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-slova-z-okraju-radku), I86 |
+| 23 | **Slova sloupce jsou slova z okrajů řádků.** | Jak často slovo sloupce a slova jeho tvaru stojí v knize poslední a první v řádku; proti stejně vzácným slovům a proti čtyřglyfovým slovům obecně; šest podob. | **ne jako nález:** slova tvaru `dary`, `saly`, `doly` stojí poslední v řádku v 51 % výskytů, ale to dělá každé slovo na `-ry`/`-ly` (47 % i mimo šablonu; známé jako A28); sloupec jako celek ne (14,5 %; bez `dary` 10,9 %), slova kola ne. [Zápis](remotefox_analyza_kola_pokusy.md#are-the-words-of-the-f66r-column-words-from-the-edges-of-lines), I86 |
 
 ## Teorie 1: co znak dělá s řádky
 
-Agent rozložil slova všech řádků na f66r a f49v na části a hledal, co se u kterého znaku mění ([poznámky](docs/pozorovani/spojeni_radky.md), [zápis](remotefox_analyza_kola_pokusy.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v), I72).
+Agent rozložil slova všech řádků na f66r a f49v na části a hledal, co se u kterého znaku mění ([poznámky](docs/pozorovani/spojeni_radky.md), [zápis](remotefox_analyza_kola_pokusy.md#what-does-the-sign-before-a-line-do-with-the-text-of-the-line-on-f66r-and-f49v), I72).
 
 - **Tabulka „znak → co se stane“ nevychází.** Ze 147 měr vyšlo pod 5 % dvanáct, náhodou by jich bylo asi sedm.
 - **Kdyby tam plné pravidlo bylo, vidět by bylo:** u znaku se čtyřmi řádky v 97 až 100 % kontrolních běhů. U znaku s jediným řádkem (devět ze šestnácti znaků f66r, všechny číslované) nejde poznat nic.
@@ -2321,12 +2321,12 @@ Agent rozložil slova všech řádků na f66r a f49v na části a hledal, co se 
 
 ## Teorie 2: šev jako pootočení prstenců
 
-Agent prošel 22 594 pravidel („najdi znak na prstenci, výstup je o tolik míst dál“, „pootoč druhý prstenec tak, aby stálo tohle proti tomuhle“, se stavem i bez) na textu čtyř rukou v šesti podobách a na obou listech se sloupcem znaků ([poznámky](docs/pozorovani/spojeni_otaceni.md), [zápis](remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-prstencu-skutecneho-kola), I75).
+Agent prošel 22 594 pravidel („najdi znak na prstenci, výstup je o tolik míst dál“, „pootoč druhý prstenec tak, aby stálo tohle proti tomuhle“, se stavem i bez) na textu čtyř rukou v šesti podobách a na obou listech se sloupcem znaků ([poznámky](docs/pozorovani/spojeni_otaceni.md), [zápis](remotefox_analyza_kola_pokusy.md#is-the-seam-a-turn-of-the-rings-of-a-real-wheel), I75).
 
 - **Skutečné kolo nedopadá líp než kolo se znaky rozdanými znovu:** vzácných políček je 61 z 1 050, u zamíchaných kol 51.
 - **Krok po prstenci to u rukou 2, 3 a 5 není:** zasazený by hledání vidělo, kdyby řídil aspoň desetinu slov (měřeno jedním zasazeným textem).
-- **Dva prstence pootočené proti sobě tohle hledání vyloučit neumělo** (zasazené pravidlo vidělo až od třetiny slov). **Zúžený test to dotáhl** ([poznámky](docs/pozorovani/spojeni_dva_prstence.md), [zápis](remotefox_analyza_kola_pokusy.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe), I80): jen řada proti čtvrtému prstenci, pootočení stálé, po stránkách, po řádcích, krok po každém slově a pootočení nastavené prvním znakem řádku. Rukopis nic: z 90 políček jsou pod 5 % dvě, náhodou by jich bylo 4,5, a ruka 1 nevyčnívá nikde. Zasazené pootočení by test viděl, kdyby řídilo aspoň desetinu až pětinu slov; pod desetinou slov nevidí.
-- **Stopa, která je k věci:** čtvrtý prstenec čtený ob jedno místo říká šev ruky 1, která kolo psala (po `y` přijde `k` nebo `t`, po `l` `d`, po `o` `l`, po `r` `a`, po `s` `o`; 908 zásahů proti 583 čekaným). Zamíchané kolo to umí stejně ve 2 % případů, bylo to vybráno po prohlédnutí, a na prstencích kola samých ani na řádcích f66r se to nepotvrdilo. [Recenze](docs/pozorovani/spojeni_recenze.md) našla, na čem to stojí: skript bere u slova prstence jako výstup jeho první glyf (`y` → `t` přes `teodar`, `r` → `a` přes `aiin` a `ar`). Čteno jen z jednotlivých znaků to není (17 %). U ruky 1 je to tedy slabá stopa závislá na způsobu čtení; „ne“ to není. Dopočítala jsem ji ve čtyřech čteních ([zápis](remotefox_analyza_kola_pokusy.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81): se slovem čteným prvním glyfem 0,75 %, s háčky čtenými jako `r` 2,25 %, jen mezi znaky 15 a 22 %, ruce 2 a 3 nic. Druhá recenze to zúžila: stojí to na jediném slově prstence, `teodar` dvě místa za `y`; když jen ono nedává výstup, je to 7 a 14 %. Přebytek u ruky 1 jsou 4 % švů.
+- **Dva prstence pootočené proti sobě tohle hledání vyloučit neumělo** (zasazené pravidlo vidělo až od třetiny slov). **Zúžený test to dotáhl** ([poznámky](docs/pozorovani/spojeni_dva_prstence.md), [zápis](remotefox_analyza_kola_pokusy.md#are-the-seam-row-and-the-fourth-ring-turned-against-each-other), I80): jen řada proti čtvrtému prstenci, pootočení stálé, po stránkách, po řádcích, krok po každém slově a pootočení nastavené prvním znakem řádku. Rukopis nic: z 90 políček jsou pod 5 % dvě, náhodou by jich bylo 4,5, a ruka 1 nevyčnívá nikde. Zasazené pootočení by test viděl, kdyby řídilo aspoň desetinu až pětinu slov; pod desetinou slov nevidí.
+- **Stopa, která je k věci:** čtvrtý prstenec čtený ob jedno místo říká šev ruky 1, která kolo psala (po `y` přijde `k` nebo `t`, po `l` `d`, po `o` `l`, po `r` `a`, po `s` `o`; 908 zásahů proti 583 čekaným). Zamíchané kolo to umí stejně ve 2 % případů, bylo to vybráno po prohlédnutí, a na prstencích kola samých ani na řádcích f66r se to nepotvrdilo. [Recenze](docs/pozorovani/spojeni_recenze.md) našla, na čem to stojí: skript bere u slova prstence jako výstup jeho první glyf (`y` → `t` přes `teodar`, `r` → `a` přes `aiin` a `ar`). Čteno jen z jednotlivých znaků to není (17 %). U ruky 1 je to tedy slabá stopa závislá na způsobu čtení; „ne“ to není. Dopočítala jsem ji ve čtyřech čteních ([zápis](remotefox_analyza_kola_pokusy.md#does-a-step-along-the-fourth-ring-say-the-seam-of-hand-1-and-does-it-stand-on-how-the-ring-is-read), I81): se slovem čteným prvním glyfem 0,75 %, s háčky čtenými jako `r` 2,25 %, jen mezi znaky 15 a 22 %, ruce 2 a 3 nic. Druhá recenze to zúžila: stojí to na jediném slově prstence, `teodar` dvě místa za `y`; když jen ono nedává výstup, je to 7 a 14 %. Přebytek u ruky 1 jsou 4 % švů.
 - **Tvoje „nastav kolo tak, aby dva znaky vedle slova stály proti sobě“:** po takovém natočení stojí proti položce slova znak z jeho kraje u 7 slov ze 14 (náhodou 4,2; asi 3 %). Stojí to ale na zarovnání sloupce slov s čtvrtým prstencem, které neobstálo (I79).
 
 ## Teorie 3: je shoda se čtvrtým prstencem náhoda?
@@ -2344,14 +2344,14 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **Na náhodném listu najde hledání stejně vzácnou shodu ve 4,3 % případů** (2,5 až 7,3 %). To nahrazuje můj odhad „asi jedna ku deseti“.
 - **Dvě z osmi shod stojí na dvojím čtení jednoho tvaru.** Položky čtvrtého prstence na 70° (čtu `r`, sedí na `rary`) a na 24° (čtu `s`, sedí na `salf`) jsou na skenu týž háček. Při jednom čtení sedí 7 slov z 15 a vzácnost je 0,5 až 0,8 %; nejlepší shoda náhodného listu má medián 0,49 %.
 
-Výřezy všech těch háčků vedle sebe jsou na stránce analýzy: [Sloupec slov jde po čtvrtém prstenci](remotefox_analyza_kola.md#sloupec-slov-jde-po-ctvrtem-prstenci).
+Výřezy všech těch háčků vedle sebe jsou na stránce analýzy: [Sloupec slov jde po čtvrtém prstenci](remotefox_analyza_kola.md#the-column-of-words-follows-the-fourth-ring).
 
 - **Chyba v kódu není,** zasazenou shodu hledání najde od osmi slov z patnácti.
 - **Co pro nález mluví dál:** náhodné listy mají svou nejlepší shodu v řádcích nebo ve sloupci znaků, ve sloupci slov žádný. Kdyby sloupec slov byl řečen předem, bylo by to 0,3 až 0,5 %; řečen předem nebyl.
 
 Čísla: `scripts/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`.
 
-**Tvar háčků změřený naslepo** ([zápis](remotefox_analyza_kola_pokusy.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar), I79). Arch 24 znaků kola v náhodném pořadí; čtyři čtenáři nevěděli, odkud který je, a posuzovali jen spodek znaku.
+**Tvar háčků změřený naslepo** ([zápis](remotefox_analyza_kola_pokusy.md#are-the-hooks-of-the-fourth-ring-which-the-transcription-reads-r-and-s-one-form), I79). Arch 24 znaků kola v náhodném pořadí; čtyři čtenáři nevěděli, odkud který je, a posuzovali jen spodek znaku.
 
 ![Arch, který čtenáři dostali: 24 znaků kola v náhodném pořadí](images/teorie/f57v_hacky_naslepo.jpg)
 
@@ -2428,7 +2428,7 @@ Platí jen tehdy, kdyby platilo zarovnání z teorie 3, a to neobstálo.
 
 ## Teorie 11: dvojice značek v textu
 
-Agent vzal dvojice značek z prstenců 1 a 3 a sousední dvojice skupin znaků ze sloupce f66r a změřil 56 věcí, které by s nimi text mohl dělat, u každé ruky zvlášť ([poznámky](docs/pozorovani/spojeni_dvojice.md), [zápis](remotefox_analyza_kola_pokusy.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare), I76).
+Agent vzal dvojice značek z prstenců 1 a 3 a sousední dvojice skupin znaků ze sloupce f66r a změřil 56 věcí, které by s nimi text mohl dělat, u každé ruky zvlášť ([poznámky](docs/pozorovani/spojeni_dvojice.md), [zápis](remotefox_analyza_kola_pokusy.md#does-anything-happen-in-the-text-of-the-same-scribe-with-the-pairs-of-marks-from-the-wheel), I76).
 
 - **Dvojice z kola jsou kusy slov:** `ol`, `ok`, `od`, `ar`, `ly`, `sy` stojí ve slovech vedle sebe víc než jiné dvojice podobných znaků, a to v obou pořadích (psané se od obráceného neliší).
 - **Jestli je to věc písaře kola, test nerozliší:** rozdíl mezi rukou 1 a rukama 2 a 3 vidět není, ale pravidlo zasazené do pětiny řádků ruky 1 by v tom rozdílu vidět taky nebylo.
@@ -2448,11 +2448,11 @@ Agent udělal to, co jsi chtěl mít před očima: všechny začátky, jádra a 
 - **Dvojice značek z prstenců (`od`, `ol`, `ar`, `ok`) jsou uvnitř slov ruky 1 asi třikrát častější, než dá náhoda;** vypadají jako kusy běžného písma.
 - **Ze 65 slov kola má 22 jádro, které ruka 1 jinak nepíše ani jednou.**
 
-[Zápis](remotefox_analyza_kola_pokusy.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole), I74.
+[Zápis](remotefox_analyza_kola_pokusy.md#can-the-transitions-in-the-text-of-the-same-scribe-be-found-on-the-wheel), I74.
 
 ## Teorie 14 až 18: sloupce samy
 
-Sloupec slov a sloupec znaků proti sobě, bez řádků textu ([zápis](remotefox_analyza_kola_pokusy.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu), I77). Z pěti zkoušek zbyla tahle tabulka sedmi slov se šablonou:
+Sloupec slov a sloupec znaků proti sobě, bez řádků textu ([zápis](remotefox_analyza_kola_pokusy.md#what-do-the-columns-of-f66r-say-about-each-other-without-the-lines-of-text), I77). Z pěti zkoušek zbyla tahle tabulka sedmi slov se šablonou:
 
 | slovo | střed | poslední souhláska | znaky vedle slova | poslední souhláska mezi znaky | zbylý znak |
 |---|---|---|---|---|---|
@@ -2472,7 +2472,7 @@ Sloupec slov a sloupec znaků proti sobě, bez řádků textu ([zápis](remotefo
 
 ## Teorie 22: slova sloupce a kolo
 
-Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech patnáct slov: co je každému slovu sloupce na kole nejblíž, když se berou položky prstenců a dvě až čtyři položky vedle sebe ([zápis](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84).
+Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech patnáct slov: co je každému slovu sloupce na kole nejblíž, když se berou položky prstenců a dvě až čtyři položky vedle sebe ([zápis](remotefox_analyza_kola_pokusy.md#are-the-words-of-the-f66r-column-closer-to-what-is-written-on-the-wheel-than-equally-rare-words-of-the-book), I84).
 
 | slovo sloupce | na kole | kde |
 |---|---|---|
@@ -2490,7 +2490,7 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 - **Osm slov mimo ty dvě rodiny a `saiin` kolu blíž není** (0,669 proti 0,640; 25 %). „Sloupec je slovník téhož druhu jako kolo“, jak jsem to napsala poprvé, tedy neplatí.
 - **`dary` na kole není v žádném směru čtení:** stojí tam `y` a za ním `dar`. Bez téhle volby je to 0,6 % místo 0,02 %; jen s celými položkami, bez značek vedle sebe, nic (31 %).
 - **Kolik to váží:** dvě rodiny a devět slov je jedenáct jednotek; přesnou shodu na kole mají tři. Tolik má 0,6 % náhodně tažených sloupců, a když se `y` `dar` nepočítá, 6 %. Třetí recenze to shrnula jako 1 : 15 až 1 : 170.
-- **Je to o tomhle kole:** proti 26 kruhovým textům knihy je f57v první (sloupec leží 0,122 nad svými slovy k porovnání, druhý f73v 0,074). Jen díky značkám vedle sebe: s celými položkami je f57v deváté ([zápis](remotefox_analyza_kola_pokusy.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole), I85).
+- **Je to o tomhle kole:** proti 26 kruhovým textům knihy je f57v první (sloupec leží 0,122 nad svými slovy k porovnání, druhý f73v 0,074). Jen díky značkám vedle sebe: s celými položkami je f57v deváté ([zápis](remotefox_analyza_kola_pokusy.md#is-the-word-column-of-f66r-close-precisely-to-the-wheel-of-f57v-and-does-the-order-of-the-items-on-the-wheel-matter), I85).
 - **A o pořadí na něm, v jednom místě, pokud ho čteme jako tři položky:** když položky každého prstence přeházím, sloupec vyjde na 0,683 místo 0,757. Přesně `saly` dá 6 přeházení z tisíce (po započtení patnácti slov asi 3 %); `dary` 129, `saiin` každé.
 - **Co z toho plyne:** je to tvůj postřeh doslova. První prstenec začíná `sa` `l` `y`, `saly` je slovo sloupce a ve sloupci stojí i jeho sourozenci `sals` a `salf`. Jak by slovo sloupce z kola vzniklo, to neříká.
 
@@ -2505,7 +2505,7 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 
 ## Teorie 20: znak jako počet
 
-Tvůj nápad s indexy, doslova: znak sloupce má v řadě sedmnácti své místo, a to místo se odpočítá po prstenci. Vyšel jeden směr, od konce prvního prstence ([zápis](remotefox_analyza_kola_pokusy.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83):
+Tvůj nápad s indexy, doslova: znak sloupce má v řadě sedmnácti své místo, a to místo se odpočítá po prstenci. Vyšel jeden směr, od konce prvního prstence ([zápis](remotefox_analyza_kola_pokusy.md#is-the-sign-of-the-f66r-column-a-count-or-an-angle-on-the-wheel), I83):
 
 ```
 místo v řadě          1      2     3       4  5      6       7  8  9     10    11    12     13     14     15    16     17
@@ -2543,7 +2543,7 @@ List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a m�
 - **Tři řádky listu začínají na `sair` nebo `saiir` a jsou to druhé řádky odstavců 1, 4 a 5.** Aby tři takové řádky z 32 padly právě na pět druhých řádků, vyjde náhodou ve 0,20 %. V celé knize takhle druhý řádek odstavce jinak začíná jednou ze 735, jiné řádky 13krát z 3 363: jinde to s druhým řádkem nejde.
 - **Odstavce nejsou tatáž věta ve variantách:** stejnolehlé řádky dvou odstavců si nejsou podobnější, než když se řádky uvnitř odstavců přehází (0,223 proti 0,214; 19 %). Podoba, kterou jsem viděla mezi odstavci 2 a 5 (`tocpheey` a `todeeey`, `shcthy` a `sheocthy`), je mezi dvojicemi řádků běžná (26 %).
 
-Přepočítáno skriptem ráno ([zápis](remotefox_analyza_kola_pokusy.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku), I82); jedna věta výš o podobě odstavců 2 a 5 zůstává rychlý počet.
+Přepočítáno skriptem ráno ([zápis](remotefox_analyza_kola_pokusy.md#where-in-the-paragraphs-of-f66r-and-f49v-do-the-numbered-signs-stand-and-what-stands-at-the-second-lines), I82); jedna věta výš o podobě odstavců 2 a 5 zůstává rychlý počet.
 
 ## Deník
 

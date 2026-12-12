@@ -6,7 +6,7 @@
 
 A language model trained on half of the text and tested on the other: when to the class of the previous word (its last sign and the first sign after the prefix) we add also **which** word it was, the prediction of the next word improves for the Voynich by 0.003–0.005 bit. For 412 period texts it is 0.031–0.67 bit, median 0.24. The Voynich is thus ten times below the lowest real text.
 
-It is not a new discovery: similar measurements were made by [Reddy & Knight (2011)](../reserse/word_order_literature.md#reddy-knight-2011-v) and [Rozanova & Temerev (2026)](../reserse/word_order_literature.md#rozanova-temerev-2026-nejblizsi-prakticky-totozny-nalez-v). We add a stricter execution and above all calibrations that say **what follows from it and what does not**.
+It is not a new discovery: similar measurements were made by [Reddy & Knight (2011)](../reserse/word_order_literature.md#reddy-knight-2011-v) and [Rozanova & Temerev (2026)](../reserse/word_order_literature.md#rozanova-temerev-2026-the-closest-a-practically-identical-finding-v). We add a stricter execution and above all calibrations that say **what follows from it and what does not**.
 
 ## 1. Decomposition of neighbour coupling
 
@@ -65,7 +65,7 @@ Voynich B [repeats a word every other word](../archiv/EXPERIMENTY_do_2026-10-29.
 
 ## Impact on the hypothesis so far
 
-[The Italian analogue of phonetic joining](hranice_slov.md#6-italska-obdoba) (`writeup_sandhi.md`) assumed that the Voynich words are words. This result excludes it. The rule at the word boundary is thus either a convention of the spelling (of a cipher or a generator), or joining across the boundaries of units that are not words of a language. As evidence for a specific language it loses weight.
+[The Italian analogue of phonetic joining](hranice_slov.md#6-the-italian-counterpart) (`writeup_sandhi.md`) assumed that the Voynich words are words. This result excludes it. The rule at the word boundary is thus either a convention of the spelling (of a cipher or a generator), or joining across the boundaries of units that are not words of a language. As evidence for a specific language it loses weight.
 
 ## Literature
 

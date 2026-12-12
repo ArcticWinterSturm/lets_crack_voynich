@@ -44,7 +44,7 @@ Běh teorie by na jednom jádru trval dny. Proto je rozřezaný: každá fáze �
 
 ## Stroj podle teorie: první verdikty s prošlou kontrolou
 
-Čtyři běhy [stroje podle stránky teorie](../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`, 6 stránek): otevřená strana = číslo místa řady (`o2`), psaný prstenec 1 (`v1`) nebo oba 1 a 3 (`v13`), otočení na stránku (`page`) nebo posun stránky + pořadí řádku (`pageline`). Bity na kus, nejlepší seed fáze; „bez kola“ = jeden klíč na kusech bez kola.
+Čtyři běhy [stroje podle stránky teorie](../../remotefox/remotefox_teorie.md#latin-script-on-the-row-the-encryption-procedure) (`lamac_teorie.py`, 6 stránek): otevřená strana = číslo místa řady (`o2`), psaný prstenec 1 (`v1`) nebo oba 1 a 3 (`v13`), otočení na stránku (`page`) nebo posun stránky + pořadí řádku (`pageline`). Bity na kus, nejlepší seed fáze; „bez kola“ = jeden klíč na kusech bez kola.
 
 | běh | kontrola: kolo / nula / zisk | klíč zpět | rukopis: bez kola / kolo / nula / zisk | verdikt |
 |---|---|---|---|---|

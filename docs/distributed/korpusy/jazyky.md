@@ -1,6 +1,6 @@
 # Languages: real texts as a source
 
-One of the text sources in the [measurement system](../system.md). Until 5 Oct 2026 the comparison with languages was always done against the manuscript as written, and the language texts did not go through the system at all. Now they take the same route as the machines: the same lines, the same set of measures, the same comparison. The results are in the [language results](vysledky_jazyku.md), the analysis in the [extreme corpora](../../pozorovani/krajni_korpusy.md#jazyky-stejnou-cestou).
+One of the text sources in the [measurement system](../system.md). Until 5 Oct 2026 the comparison with languages was always done against the manuscript as written, and the language texts did not go through the system at all. Now they take the same route as the machines: the same lines, the same set of measures, the same comparison. The results are in the [language results](vysledky_jazyku.md), the analysis in the [extreme corpora](../../pozorovani/krajni_korpusy.md#languages-by-the-same-route).
 
 ## Which texts
 

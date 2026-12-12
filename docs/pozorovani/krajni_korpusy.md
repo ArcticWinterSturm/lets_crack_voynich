@@ -308,7 +308,7 @@ Against what: 83 texts (one from each group), range B.
 - The machines S1, S5a and Naibbe are closer to language A than B, though their tables are read off B.
 - The table is in the output `data/metrics/compare_run.txt`.
 
-The ruler between real texts and what follows from it for A and B is in the [comparison](../distributed/korpusy/srovnani.md#pravitko-mezi-jazyky): A and B have 24 and 25, two works in the same tongue 18 to 25, related languages 13 to 21, unrelated 8 to 12. A and B thus differ like two texts in one tongue by two authors about two things, not like two languages. Six pairs and measures tailored to the manuscript are a weak ruler; I read no more from it.
+The ruler between real texts and what follows from it for A and B is in the [comparison](../distributed/korpusy/srovnani.md#a-ruler-between-languages): A and B have 24 and 25, two works in the same tongue 18 to 25, related languages 13 to 21, unrelated 8 to 12. A and B thus differ like two texts in one tongue by two authors about two things, not like two languages. Six pairs and measures tailored to the manuscript are a weak ruler; I read no more from it.
 
 ## Exclusion of ciphers in the new form
 

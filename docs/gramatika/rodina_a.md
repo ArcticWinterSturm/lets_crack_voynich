@@ -44,7 +44,7 @@ The shapes with `n` and `m` almost always end the word. `ar`, `al` and `air` als
 
 ![The fourth ring of the wheel around aiin and around ar, the third ring around aiin and the column of signs of folio f66r around air](../../images/teorie/f66r_aiin_jeden_znak.jpg)
 
-In the fourth ring of the wheel on f57v, `aiin` and `ar` stand among the individual signs, in the third `aiin` stands alone, and in the column of signs on folio f66r `air` stands ([wheel analysis](../../remotefox_abeceda.md#ain-air-aiin-aiir-jako-jeden-znak)). So the scribe put them three times in a place where otherwise one sign stands. `al` and `am` do not stand on the wheel themselves.
+In the fourth ring of the wheel on f57v, `aiin` and `ar` stand among the individual signs, in the third `aiin` stands alone, and in the column of signs on folio f66r `air` stands ([wheel analysis](../../remotefox_abeceda.md#ain-air-aiin-aiir-as-one-sign)). So the scribe put them three times in a place where otherwise one sign stands. `al` and `am` do not stand on the wheel themselves.
 
 ## What is open
 
@@ -52,7 +52,7 @@ In the fourth ring of the wheel on f57v, `aiin` and `ar` stand among the individ
 - **Is it a sign, or a fixed ending?** The counts say how firmly `a` with strokes and an ending holds together. Whether the scribe took it as one sign does not follow from them; only the wheel speaks to that.
 - **`o` is bound almost as tightly.** The four most frequent continuations hold 83.5% for `a` and 72.2% for `o`. They differ in kind: after `a` stand only endings, after `o` mostly `k`, `l`, `t`, `r` and `d`, and a word ends in `o` 1,342 times (5.3%).
 - **The interior set page by page (wheel configuration).** The number of `i` (I220) and the ending `n`/`r` (I239, weak) change with the page; in hands 2+3 rather by one setting (undecided).
-- **An analogue after `e`.** The ending strokes `n`, `r`, `m` have a second form `b`, `s`, `g` after a run of `e` ([write-up](../../remotefox_abeceda.md#znak-b-je-nejspis-n-za-behem-e), P51). Whether a run of `e` with an ending makes up the same family has not been counted.
+- **An analogue after `e`.** The ending strokes `n`, `r`, `m` have a second form `b`, `s`, `g` after a run of `e` ([write-up](../../remotefox_abeceda.md#the-sign-b-is-probably-n-after-a-run-of-e), P51). Whether a run of `e` with an ending makes up the same family has not been counted.
 - **The word decomposition the project measures with** takes `ain`, `aiin` and `ar` as a whole ending, but splits `air` and `aiir` into strokes and `r`. By this theory they should not be split.
 
 ## By hand

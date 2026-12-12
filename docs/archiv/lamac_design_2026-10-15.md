@@ -96,7 +96,7 @@ Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --s
 - Výstup (b) jsou kusy prstence 3 (10 znaků, 20 slov na půlky): slova knihy z nich jdou beze zbytku poskládat ve 43,5 %, ale půlky dvaceti **náhodných slov knihy** stejných délek dají 27 až 74 %, medián 41,5 %. Slova knihy nejsou ze slov prstence 3 poskládaná o nic víc než z kterýchkoli dvaceti slov.
 - (a) zůstává u 8, 9, 2, 2 samostatných položek pod místy řady ve čtyřech čtvrtinách.
 
-Dešifrovač k (b) běží jako `lamac_prstenec3.py` (kus slova → položka 3 → znak kola 4 pod ní při otočení → jeden klíč). Otáčí ale prstenec 3 proti prstenci 4; podle [stránky teorie](../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) jsou 3 a 4 jedno vnitřní kolo a točí se proti řadě. Měří tedy jiný stroj, než stránka popisuje.
+Dešifrovač k (b) běží jako `lamac_prstenec3.py` (kus slova → položka 3 → znak kola 4 pod ní při otočení → jeden klíč). Otáčí ale prstenec 3 proti prstenci 4; podle [stránky teorie](../../remotefox/remotefox_teorie.md#latin-script-on-the-row-the-encryption-procedure) jsou 3 a 4 jedno vnitřní kolo a točí se proti řadě. Měří tedy jiný stroj, než stránka popisuje.
 
 **Lamač teorie, 13. 10. 22:00 (`lamac_teorie.py`): stroj přesně podle stránky teorie, s jejími otevřenými místy jako volbami.** Vnější kolo = prstenec 1 a řada, vnitřní = prstence 3 a 4; jediné otočení je mezi nimi, o celá místa řady (0 až 16). Čtení: kus slova → položka psaného prstence → co pod ní leží napevno → co nad tím leží při otočení → písmeno jedním klíčem.
 

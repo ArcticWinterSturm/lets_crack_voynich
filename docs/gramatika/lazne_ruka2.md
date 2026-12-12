@@ -485,7 +485,7 @@ This is [the strongest structure above the word](../archiv/EXPERIMENTY_do_2026-1
 - **Against:** labels are from the same small stock for all drawings. Twelve figures on f82r get `okor`, `darol`, `okal`, `okaldy`, `darary`… — if these are names, they are names differing by one ending.
 
 ![Page f82r with labels of figures in the baths](../../images/popisky/f82r.jpg)
-- **[Single-letter labels](../../remotefox_analyza_kola_pokusy.md#sloupce-pismen-na-okraji-stranek)** in the column at f75v and f76r (`s l l o r s`; `s d q o l k r s`) are exactly the letters that serve as prefixes (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). They stand at the left edge beside the lines. A possible reading: they are detached line prefixes.
+- **[Single-letter labels](../../remotefox_analyza_kola_pokusy.md#columns-of-letters-at-the-page-margins)** in the column at f75v and f76r (`s l l o r s`; `s d q o l k r s`) are exactly the letters that serve as prefixes (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). They stand at the left edge beside the lines. A possible reading: they are detached line prefixes.
 
 ![Column of single-letter marks behind the lines on f75v](../../images/znacky/f75v_znaky_za_radky.jpg)
 

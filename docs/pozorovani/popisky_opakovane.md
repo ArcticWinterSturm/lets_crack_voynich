@@ -1,6 +1,6 @@
 # Repeated labels by eye: does the same word stand at the same thing?
 
-Written 4 Oct 2026. Question from RemoteFox: the same word stands as a label at drawings on different pages ([`SIFRA.md`, section Popisky](../archiv/SIFRA_2026-10-13.md#popisky)). Either those words are general, or the cipher gives the same spelling to different things depending on the page. Earlier I compared by eye only plant pieces ([19 pairs](ocima_kontroly.md#1-jsou-si-kusy-rostlin-se-stejnym-popiskem-podobne)). Here is a pass through all 121 words that are a label more than once. The pictures are in `images/popisky_opakovane/`, made by `scripts/figures/label_crops.py`.
+Written 4 Oct 2026. Question from RemoteFox: the same word stands as a label at drawings on different pages ([`SIFRA.md`, section Popisky](../archiv/SIFRA_2026-10-13.md#popisky)). Either those words are general, or the cipher gives the same spelling to different things depending on the page. Earlier I compared by eye only plant pieces ([19 pairs](ocima_kontroly.md#1-are-plant-pieces-with-the-same-label-similar)). Here is a pass through all 121 words that are a label more than once. The pictures are in `images/popisky_opakovane/`, made by `scripts/figures/label_crops.py`.
 
 ## In brief
 

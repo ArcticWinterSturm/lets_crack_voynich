@@ -103,7 +103,7 @@ A careful bound on what the writing of spaces may hide. A word that does not fit
 
 ## Bucket corpus
 
-A proposal by RemoteFox from 6 Oct 2026 ([wheel theory file](../../pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)): a form where every unit is exactly one bucket beginning, core, ending. One rule, two directions. A word of two buckets is split: the finished cut into standalone words is taken, a new one was not written. A piece that is not a bucket is attached to the neighbour.
+A proposal by RemoteFox from 6 Oct 2026 ([wheel theory file](../../pozorovani/bucket_korpus.md#bucket-corpus-the-assignment-and-what-came-out)): a form where every unit is exactly one bucket beginning, core, ending. One rule, two directions. A word of two buckets is split: the finished cut into standalone words is taken, a new one was not written. A piece that is not a bucket is attached to the neighbour.
 
 - **What a piece is:** a word without a core (only an ending, only a beginning, or both) that the manuscript mostly writes together with the next word: at least 20 places where it can be told, and more than 50 % of them fused. It is measured as in `docs/FAKTA.md` A17, but for every word. 12 pieces come out: `d` 98 %, `o` 95 %, `l` 89 %, `qo` 87 %, `r` 71 %, `s` 70 %, `ol` 68 %, `sol` 64 %, `sal` 55 %, `al` 55 %, `y` 52 %, `sor` 52 %. Staying words are `dal` 49 %, `qol` 47 %, `dy` 35 %, `or` 32 %, `ar` 29 %, `daiin` 2 %.
 - **Where they attach:** forward, to the next unit of the same [stretch of writing](#lines-interrupted-by-a-drawing); several pieces in a row to the same word; at the end of a line or before a drawing backward.

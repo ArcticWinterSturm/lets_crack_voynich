@@ -12,7 +12,7 @@ Krátce, co si RemoteFox myslí (stav k 7. 10. 2026; postup šifrování z 13. 1
 
 Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně každého prstence, nad slovem, ke kterému patří, a u nápisů ve středu vedle nich (značky červeně, slova modře, čtyři znaky, které přepis vede jen pod číslem, fialově). Čtyři prstence kolem středu se čtyřmi postavami, čte se po směru hodinových ručiček. V tabulkách níž je číslo (169v, 170, 171, 172) vzácný znak, který v latinkovém přepisu nemá písmeno. Vlevo nahoře stojí vně kruhu jediné slovo, `dairal`.
 
-> !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [pět znaků, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-rewrite-rules) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
+> !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#where-we-read-the-wheel-differently-from-the-transcription) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#rings-2-and-4-signs) · [šestnáctý znak řady](remotefox_analyza_kola.md#the-sixteenth-sign-of-the-row-in-all-four-quadrants) · [pět znaků, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#five-signs-that-are-only-here-in-the-whole-manuscript) · [prstence 1 a 3](remotefox_analyza_kola.md#rings-1-and-3-rewrite-rules) · [nápisy ve středu](remotefox_analyza_kola.md#centre-four-figures-and-eight-inscriptions) · [list naproti, f66r](remotefox_analyza_kola.md#folio-opposite-the-wheel-f66r)
 
 > !! **List naproti kolu, f66r, přečetl RemoteFox znovu sám z papíru:** [přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md).
 
@@ -24,7 +24,7 @@ Hypotéza z 13. 10. 2026, proti náhodě neměřená. Čísla o švu jsou přeč
 
 ![Kolo f57v rozdělené na dvě kola: vnější s prvním prstencem a řadou, vnitřní se třetím a čtvrtým prstencem a středem; vedle kresba z listu f66r](images/teorie/f57v_dve_kola.jpg)
 
-Kroky 1 a 3 přes první prstenec leží na vnějším kole (modře), krok 2 a krok 3 přes třetí prstenec na vnitřním (oranžově). Otáčení mění jen to, co stojí pod čím mezi řadou a čtvrtým prstencem ([dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech)).
+Kroky 1 a 3 přes první prstenec leží na vnějším kole (modře), krok 2 a krok 3 přes třetí prstenec na vnitřním (oranžově). Otáčení mění jen to, co stojí pod čím mezi řadou a čtvrtým prstencem ([dvě kola po dvou pásech](remotefox_analyza_kola.md#the-wheel-as-two-wheels-of-two-bands-each)).
 
 ### Postup
 
@@ -37,7 +37,7 @@ Kroky 1 a 3 přes první prstenec leží na vnějším kole (modře), krok 2 a k
 | obcházení | celé kolo po směru hodin | po řádku se jde čtvrtinu za čtvrtinou, s novým řádkem znovu od čáry začátku | slova s `e` za čarou, slova s `a` před ní |
 
 - **Dělba práce:** písmeno vybírá místo v řadě, obcházení čtvrtinu, natočení to, co pod místem na vnitřním kole leží.
-- **Znaky řady se neopisují,** jsou to popisky míst. Proto `v`, 169, 170, 171 a 172 kniha nepíše ([pět znaků](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)).
+- **Znaky řady se neopisují,** jsou to popisky míst. Proto `v`, 169, 170, 171 a 172 kniha nepíše ([pět znaků](remotefox_analyza_kola.md#five-signs-that-are-only-here-in-the-whole-manuscript)).
 
 ### Proč latinka
 
@@ -54,28 +54,28 @@ Kroky 1 a 3 přes první prstenec leží na vnějším kole (modře), krok 2 a k
 
 - **Do 17 míst řady se vejde latinka se samohláskami:** `a b c d e f g i l m n o p r s t v`. `k` a `q` jdou do `c`, `z` do `s`, bez `h` a `x`, `u` = `v`. Slévat znělost není potřeba.
 - **Do 13 znaků se vejde jen latinka se čtyřmi samohláskami a slitou znělostí:** `a e i o` a `p/b`, `t/d`, `c/g`, `f/v`, `l`, `m`, `n`, `r`, `s`. Stejně slévá mladší futhark (`k/g`, `t/d`, `p/b` jednou runou, čtyři samohláskové runy).
-- **Doložený vzor:** Fontana má abecedu šifry jako holou řadu znaků po pořádku, bez latinského písmene; otevřenou stranu dává jen pořadí ([čím je psané kolo samo](remotefox_analyza_kola.md#cim-je-psane-kolo-samo)).
+- **Doložený vzor:** Fontana má abecedu šifry jako holou řadu znaků po pořádku, bez latinského písmene; otevřenou stranu dává jen pořadí ([čím je psané kolo samo](remotefox_analyza_kola.md#what-the-written-wheel-itself-is)).
 - **Abecední pořadí** (konstrukce, na kole pro ni nic není): místo k je k-té písmeno; pět míst, kterými kniha nepíše (5, 10, 13, 14, 17), by byla `e`, `m`, `p`, `r`, `v`.
 
 ### Co s tím sedí
 
 - **Abeceda textu v řadě chybí:** `q`, `ch`, `sh`, `n`, `i`, `s` a rodina `a` v řadě nejsou. Výstup z řady nejde.
-- **Řada je čtyřikrát:** otevřená strana je po ruce v každé čtvrtině; vnitřní kolo má s čím lícovat, ať dojede kamkoli ([začíná se zespodu](remotefox_analyza_kola.md#zacina-se-zespodu-vnitrnim-kolem-se-toci-na-vnejsim-se-cte-a-proto-je-rada-ctyrikrat)).
+- **Řada je čtyřikrát:** otevřená strana je po ruce v každé čtvrtině; vnitřní kolo má s čím lícovat, ať dojede kamkoli ([začíná se zespodu](remotefox_analyza_kola.md#it-starts-from-below-the-inner-wheel-is-turned-the-outer-is-read-and-hence-the-row-is-four-times)).
 - **Obcházení po řádku je vidět v písmu:** slova s `e` u začátku řádku, slova s `a` u konce, `k` před `t`, na každém řádku znovu (I95, I96). Na prstencích 1 a 3 leží za čarou začátku slova s `e` (10 ze 13) a před ní slova s `a` (11 z 12).
 
 ![Kolo f57v na skenu s přepisem; slova s e jsou modře, slova s a červeně, slova s obojím fialově. Čtyři paprsky ukazují hranice kopií řady](images/teorie/f57v_slova_s_e_a_s_a.jpg)
 
-- **Cestu říkají postavy:** pohledy 1 → 2 → 3 → 4 → 3; do čtvrtiny 1 neukazuje nikdo ([ruce a pohledy](remotefox_analyza_kola.md#ruce-a-pohledy-postav)).
+- **Cestu říkají postavy:** pohledy 1 → 2 → 3 → 4 → 3; do čtvrtiny 1 neukazuje nikdo ([ruce a pohledy](remotefox_analyza_kola.md#hands-and-gazes-of-the-figures)).
 - **Klíč na řádek, ne na stránku:** na f66r chce `rary` vnitřní kolo o 157°, `dary`, `qotesy` a `ykaly` ho čtou nakreslené.
 
 ### Co z toho plyne
 
 - **Prstence 1 a 3 nejsou zaměnitelné.** Slovo prvního stojí nad místem řady napevno a natočení na něj nesáhne. Slovo třetího stojí napevno nad položkou čtvrtého a k písmenu se dostane až přes natočení. Zamíchaný je jen výstup přes třetí prstenec.
 - **Čtvrtý prstenec slévá.** `l` v něm stojí pětkrát, `y` a `s` třikrát (`s` v řadě není), a má 35 položek proti 68 místům řady. Víc písmen padne na totéž: časté tvary a stejný popisek u různých věcí.
-- **Čtyři kopie řady dávají čtyři převody.** Pod týmž místem leží v každé čtvrtině jiná položka čtvrtého prstence ([loukotě](remotefox_analyza_kola.md#loukote-co-lezi-pod-kterym-znakem-rady)).
+- **Čtyři kopie řady dávají čtyři převody.** Pod týmž místem leží v každé čtvrtině jiná položka čtvrtého prstence ([loukotě](remotefox_analyza_kola.md#spokes-what-lies-under-which-sign-of-the-row)).
 - **Uvnitř řádku se střídají čtyři převody podle místa,** ne podle předchozího slova. Totéž písmeno dá na začátku řádku jiný výstup než na konci; na stejném místě dvou řádků se stejným znakem před sebou stejný.
 - **Psané slovo unese dvě až tři latinská písmena:** 4,4 znaku po 1,9 bitu proti 2,7 až 3,5 bitu na písmeno (A6, A2). Vychází slabika na slovo; jednoslovný popisek je slabika nebo zkratka.
-- **Šev přestává být klíč.** Konec slova nic nenastavuje. Dešifrování posledním znakem jako klíčem slova neprovázalo ([pokus 23](remotefox_analyza_spojeni_dokumentu.md#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola)).
+- **Šev přestává být klíč.** Konec slova nic nenastavuje. Dešifrování posledním znakem jako klíčem slova neprovázalo ([pokus 23](remotefox_analyza_spojeni_dokumentu.md#experiment-23-decryption-by-the-last-sign-of-the-previous-word-without-knowing-the-wheel)).
 
 ### Šev jako krok po řadě
 
@@ -93,7 +93,7 @@ Kolikrát častěji než jinde začíná další slovo daným znakem, pro první
 - **Po `-o` jdou `l`, `d`, `r`:** tři místa řady hned za `o`. 460 dvojic.
 - **Dozadu po řadě nic nad 1,3; tentýž znak všude pod 1.**
 - **Od `-l` a `-d` dopředu nic:** 1,17, 0,81, 0,74. Krok po řadě vysvětlí jeden řádek tabulky.
-- **Hypotéza k tomu: kraje slova nesou polohu, jádro zprávu.** Na třetím prstenci stojí jedno jádro v rámech po řadě `o`, `l`, `d`, `r` (`okeeod`, `lkeeol`, `dkedar`, `rkedam`), a kniha píše totéž slovo pod `o` a hned za ním pod `l` sedmkrát ([rámy](remotefox_analyza_kola.md#hypoteza-prstence-ukazuji-ramy-kolem-jednoho-jadra-a-dvojice-znacek-je-ram-napsany-zvlast)).
+- **Hypotéza k tomu: kraje slova nesou polohu, jádro zprávu.** Na třetím prstenci stojí jedno jádro v rámech po řadě `o`, `l`, `d`, `r` (`okeeod`, `lkeeol`, `dkedar`, `rkedam`), a kniha píše totéž slovo pod `o` a hned za ním pod `l` sedmkrát ([rámy](remotefox_analyza_kola.md#hypothesis-the-rings-show-frames-around-one-core-and-the-pair-of-marks-is-a-frame-written-separately)).
 - **Hlavní objem švu z řady není:** po `-y` jde `qo` (8 778 dvojic), po `-n` jde `ch` a `o`, po `-s`, `-r` a `-d` jde `a` (4,72, 3,28, 2,34). `q`, `ch`, `n` a `a` v řadě nejsou; tenhle šev by vznikal až v kroku 3.
 
 ### Kde je v řadě `a` a které `r` je `s`
@@ -249,7 +249,7 @@ V tvarech slov mají stopu dva kroky: konec slova nastavuje začátek dalšího 
 | řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
 | začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` čtyřikrát řidčeji (28 z 227 místo 117), `s` po `-s` skoro nikdy (1 ze 157); u všech rukou | I47 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
-| čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) |
+| čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](remotefox_analyza_kola.md#the-sixteenth-sign-of-the-row-in-all-four-quadrants) |
 
 ## Co to nepodporuje
 

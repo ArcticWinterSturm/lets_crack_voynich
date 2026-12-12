@@ -8,7 +8,7 @@
 
 There are 213 scans in the folder. I inspected 207 of them: 187 single pages whole, reduced to a width of 1500 px (the script then has a height of about 15 to 25 px, a single sign is legible), and 18 foldouts cut into 59 tiles of height 2000 px (rosettes 4000 px). In addition the inside of the front boards and the back flyleaf. Six scans of the binding (boards from outside, spine, edges) I did not inspect.
 
-The original plan was to compose only the marginal strips. It turned out that a whole page at a width of 1500 px can be read at once, so I saw also the interior of the pages, not only the margins. This matters for the point on [aids in drawings](skeny_dluhy.md#c-stupnice-v-kresbach).
+The original plan was to compose only the marginal strips. It turned out that a whole page at a width of 1500 px can be read at once, so I saw also the interior of the pages, not only the margins. This matters for the point on [aids in drawings](skeny_dluhy.md#c-scales-in-the-drawings).
 
 Procedure: a first pass over whole pages, noting everything that is neither ordinary text nor a drawing. A second pass: 70 crops from the original scans in full resolution at the places that looked like a mark in the first pass. Most of them turned out under magnification to be a stain, woodworm, show-through text or the script of the neighbouring folio.
 

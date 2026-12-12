@@ -79,7 +79,7 @@ The intersection: **the Romagnol/Emilian-Romagnol borderland** (holds F3, F4 [V]
 
 **Top 3 (by the best profile for your problem):**
 
-1. **Tuscan (14th c., Florentine/Pisan/Lucchese).** F1 Y, F3 Y, F6 Y, F4 P (only troncamento), F2 P, F5 N. The only one where sandhi is attested **in the spelling** of period texts (*in iscuola*, *a llui*). Weakness: endings in n/l/r are not as numerous as in Voynich (17 % vs. 50-60 %, see [write-up, section 7](../pozorovani/hranice_slov.md#7-koncove-hlasky)).
+1. **Tuscan (14th c., Florentine/Pisan/Lucchese).** F1 Y, F3 Y, F6 Y, F4 P (only troncamento), F2 P, F5 N. The only one where sandhi is attested **in the spelling** of period texts (*in iscuola*, *a llui*). Weakness: endings in n/l/r are not as numerous as in Voynich (17 % vs. 50-60 %, see [write-up, section 7](../pozorovani/hranice_slov.md#7-final-sounds)).
 2. **Romagnol (and the Emilian-Romagnol borderland).** F3 Y, F4 Y (Bafile 2001 [V]), F6 P (on the line, [U]), F1 N (paragoge instead of prosthesis [V snippet]), F2 P, F5 ?. The best candidate for "endings" + a weak trace of sandhi. Weakness: F1 is missing in the verified sources; it is not attested that prosthesis by the neighbor exists in Romagnol at all.
 3. **Campidanese Sardinian.** F1 Y (the most exact match of the mechanism: insertion of a vowel **only** after a consonant and **only** before sC/geminate, a copy of the vowel [V]), F6 Y (lenition [V]), F3 N, F4 N. It fits the "mechanism", does not fit the "endings" (keeps `-s`, paragogic vowels). Weakness: for 1350-1500 written evidence of sandhi is missing.
 

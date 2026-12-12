@@ -239,7 +239,7 @@ Works on Romance dialects (Repetti 2012, Cossu 2019, Angelini 2020 and others) a
 
 ## What of this the project uses
 
-The row labels are from `docs/FAKTA.md`; [section O](../FAKTA.md#o-co-z-toho-je-zname-z-literatury-reserse-1-10-2026-reserse-literatura-2026-10-01-md) there summarizes what of our findings is known from the literature.
+The row labels are from `docs/FAKTA.md`; [section O](../FAKTA.md#o-what-of-this-is-known-from-the-literature-research-of-1-oct-2026-reserse-literatura-2026-10-01-md) there summarizes what of our findings is known from the literature.
 
 - **Currier 1976; Smith and Ponzi 2019; Rozanova and Temerev 2026; Parisel 2026a**: the beginning of a word depends on the end of the previous one: row D1. In detail `docs/reserse/anchors.md` (section 6) and `docs/pozorovani/hranice_slov.md`.
 - **Rozanova and Temerev 2026; Greshko 2025; Timm and Schinner 2020**: no published generator produces the coupling across a space: row D13.
