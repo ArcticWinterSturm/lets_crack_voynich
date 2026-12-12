@@ -3,163 +3,163 @@
 ```toml
 jmeno = "undecided_views_staged_search"
 datum = 2026-12-08
-co = "Nerozhodnuté pohledy čteček z 5. a 7. 12. (I419, I421, I422, I423, I428: plant nepřečten) znovu, s vyměněným hledáním klíče (nález I431): tentýž plant, táž čtečka, tytéž nuly a baterie, jen hledání z horkého startu. Inventura, vzorek se skóre nalezeného proti zasazenému klíči, brána odemčených pohledů, vlastní registrace, rukopis jednou"
-otazka = "Byly ty buňky nerozhodnuté kvůli slabému hledání, nebo kvůli mezi (málo textu, příliš tříd)? A čte rukopis pod pohledy, které se novým hledáním stanou rozhodnutelnými, hlavně na úseku f57r + f66r (+ f88v)?"
-mira = "plant: písmen zpět na odložené části, skóre nalezeného klíče proti skóre zasazeného na učicí části (bity na písmeno; záporný rozdíl = hledání klíč nenašlo, kladný = mez textu nebo skóre); plant i rukopis: C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložené části"
-nula = "nuly os hotových čteček týmž kódem, 20 losů každá, každý los s vlastním hledáním (týmž, vyměněným): `line`, `adjust`, `r2_order`, u prstenců `matched`"
-kontrola = "plant téhož pohledu v každé jednotce pod dvěma semínky hledání; staré hledání se semínkem 1 vrací uložený podíl písmen zpět hotového výsledku ve 33 buňkách vzorku z 35 (tentýž plant; dvě buňky I422 ruky 3 se liší); zkušební díl na poolu = lokální řádek; registrace před rukopisem jako vlastní soubory s otisky"
-skript = "workbench/b0/2026-12-08_hledani/staged_gate.py (výměna hledání staged_common.py, adaptéry čteček staged_readers.py, inventura inventory.py, vzorek staged_sample.py, úsek s f66r staged_special.py a staged_stretch.py, registrace po částech staged_scope.py, díly pro pool staged_pool.py)"
-commit = "viz git log"
+co = "The undecided views of the readers from 5 and 7 Dec (I419, I421, I422, I423, I428: plant not read) again, with the key search replaced (finding I431): the same plant, the same reader, the same nulls and batteries, only the search from a hot start. Inventory, a sample with the score of the found key against the planted one, the gate of unlocked views, own registration, the manuscript once"
+otazka = "Were those cells undecided because of a weak search, or because of the limit (too little text, too many classes)? And does the manuscript read under the views that become decidable with the new search, above all on the section f57r + f66r (+ f88v)?"
+mira = "plant: letters read back on the held-out part, score of the found key against the score of the planted one on the training part (bits per letter; negative difference = the search did not find the key, positive = limit of the text or of the score); plant and manuscript: C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on the held-out part"
+nula = "nulls of the axes of the ready-made readers by the same code, 20 draws each, every draw with its own search (the same, replaced): `line`, `adjust`, `r2_order`, for rings `matched`"
+kontrola = "plant of the same view in every unit under two search seeds; the old search with seed 1 returns the stored share of letters read back of the ready-made result in 33 cells of the sample out of 35 (the same plant; two cells of I422 of hand 3 differ); trial part on the pool = local row; registration before the manuscript as own files with fingerprints"
+skript = "workbench/b0/2026-12-08_hledani/staged_gate.py (replacement of the search staged_common.py, reader adapters staged_readers.py, inventory inventory.py, sample staged_sample.py, section with f66r staged_special.py and staged_stretch.py, registration by parts staged_scope.py, parts for the pool staged_pool.py)"
+commit = "see git log"
 verdikt = "ne: ze 125 nerozhodnutých pohledů I422 / I423 / I428 je po výměně hledání rozhodnutelných 36 (všechny I428: A 3, B 14, C 6, Q 2, R 9, S 2; 12, 6 a 3 strany ruky 2 a ruky 3) a žádný nečte; úsek s f66r je poprvé rozhodnutý (čtečka I422 s kotvou z kola, učit f57r + f88v, číst f66r: 3 buňky) a nečte. 89 pohledů zůstává nerozhodnuto: 61 klíč nevrací (volná kotva I422 a B `k2s8` hledáním, ostatní mezí textu nebo neurčeno), 11 klíč vrací a plant neprojde nulami (z toho 6 na 87 písmenech f57r), 17 jsou pohledy I423, které se nehnuly. I419, I421 a I423 jsou podle vzorku mez, ne hledání"
-vysledek = "rukopis, 36 pohledů, 144 buněk (jednotka × semínko): C i E nad všemi 20 losy všech nul v 0 ze 144; C rukopisu −4,07 až −5,16, E 0,33 až 0,51 (nuly C −3,95 až −5,18, E 0,31 až 0,63; planty týchž pohledů C −3,11 až −3,58, E 0,67 až 0,85, zpět 0,91 až 1,00). Úsek s f66r: C −4,22 až −4,69, E 0,39 až 0,52, nad `line` nejvýš 19 z 20 v C a 19 v E, nikdy obojí (plant C −3,18 až −3,30). Hledání: dva stupně z I431 odemykají klíče mnoho-na-jedno nad znaky kola, sčítací klíč odemyká přímé horké žíhání, na krátkém úseku dva stupně škodí"
+vysledek = "manuscript, 36 views, 144 cells (unit × seed): C and E above all 20 draws of all nulls in 0 of 144; C of the manuscript −4.07 to −5.16, E 0.33 to 0.51 (nulls C −3.95 to −5.18, E 0.31 to 0.63; plants of the same views C −3.11 to −3.58, E 0.67 to 0.85, read back 0.91 to 1.00). Section with f66r: C −4.22 to −4.69, E 0.39 to 0.52, above `line` at most 19 of 20 in C and 19 in E, never both (plant C −3.18 to −3.30). Search: the two stages from I431 unlock many-to-one keys over the wheel signs, the additive key unlocks direct hot annealing, on a short section the two stages do harm"
 fakta = ["I432", "I433", "I434"]
 soubory = ["inventory_run.txt", "sample_I419_run.txt", "sample_I421_run.txt", "sample_I422_run.txt", "sample_I423_run.txt", "sample_I428_run.txt", "sample_I428_addition_run.txt", "plant.jsonl", "gate_run.txt", "registration.json", "registration_b_s.json", "manuscript.jsonl", "verdict_run.txt", "verdict_b_s_run.txt", "stretch_run.txt", "special_plant_run.txt", "registration_special.json", "special_manuscript_run.txt", "special_show_tall_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev hledani_1208), 8. 12. 2026"
+vyplneno = "builder (branch hledani_1208), 8 Dec 2026"
 ```
 
-**Odkud zadání.** Otázka navazující na nález I431 (hledání se startem žíhání 6 bitů nenajde zasazený klíč, ač má lepší skóre): týká se to nerozhodnutých buněk starších čteček? Není to teze RemoteFoxe. Čtečky samy jsou hypotézy vnější čtenářky a obrázek z `remotefox/remotefox_otoceni_a_uprava.md`, oddíl 7; jejich původ je v jejich výsledcích.
+**Where the assignment came from.** A question following from finding I431 (a search with an annealing start of 6 bits does not find the planted key although it has a better score): does this concern the undecided cells of older readers? It is not RemoteFox's thesis. The readers themselves are hypotheses of the outer reader and a picture from `remotefox/remotefox_otoceni_a_uprava.md`, section 7; their origin is in their results.
 
-**Výsledek:** ne, a rozdělené podle příčiny. Ze 125 nerozhodnutých pohledů I422, I423 a I428 se výměnou hledání stalo rozhodnutelnými 36 (plant přečten v obou rukou pod oběma semínky proti všem nulám osy), všechny u I428, a rukopis nečte pod žádným (0 ze 144 buněk). Úsek s f66r, o kterém dosud žádná čtečka nic neřekla, je rozhodnutý v dělení „učit f57r + f88v, číst f66r“: plant téhož tvaru čtečka přečte, rukopis ne (0 ze 3 buněk). Zbylé nerozhodnuté buňky nejsou jedna věc: u I419, I421, I423 a na krátkých úsecích je to mez textu nebo měřidla (nalezený klíč má lepší skóre než zasazený, nebo se klíč vrací celý a baterii nestačí délka), u volné kotvy I422 a B `k2s8` je to hledání, které neodemkne ani jedna ze tří variant.
+**Result:** no, and divided by cause. Of the 125 undecided views of I422, I423 and I428, 36 became decidable by replacing the search (the plant read in both hands under both seeds against all nulls of the axis), all of them in I428, and the manuscript does not read under any (0 of 144 cells). The section with f66r, about which no reader has said anything so far, is decided in the split "train on f57r + f88v, read f66r": the reader reads a plant of the same shape, the manuscript not (0 of 3 cells). The remaining undecided cells are not one thing: for I419, I421, I423 and on short sections it is a limit of the text or of the measure (the found key has a better score than the planted one, or the key returns whole and the battery lacks length), for the free anchor of I422 and B `k2s8` it is a search that none of the three variants unlocks.
 
-**Meze:** jen pohledy, které byly nerozhodnuté; pohledy, které brány z 5. a 7. 12. poznaly, se nepouštěly znovu (jejich „ne“ stojí na hledání, které plant našlo). Jen latina. Čtečky, planty, nuly a baterie jsou hotové moduly beze změny, takže jejich meze platí dál (jeden klíč na úsek, kmen N4, první čtení slova z `box.sources`). Skóre zasazeného klíče sonda nemá u I421 a I423 (proud se mění s fází a s nastavením úseku) a u rodiny Q je jen přibližné (zasazená tabulka není vždy mezi hledanými: `consistent` 0,74). Vzorek je 35 plantů z 353 nepřečtených; I419, I421, I423 a volná kotva I422 stojí jen na něm a na prvním kole brány. Druhé semínko mění jen hledání, ne plant ani losy nul. Odhad potřebné délky úseku je z jedné čtečky (sčítací klíč s kotvou z kola). Řádky brány počítal pool, krátké úseky tento stroj.
+**Limits:** only views that were undecided; the views that the gates of 5 and 7 Dec recognized were not run again (their "no" stands on a search that found the plant). Latin only. The readers, plants, nulls and batteries are ready-made modules without change, so their limits still hold (one key per section, stem N4, first reading of the word from `box.sources`). The probe does not have the score of the planted key for I421 and I423 (the stream changes with the phase and with the setting of the section) and for family Q it is only approximate (the planted table is not always among the searched ones: `consistent` 0.74). The sample is 35 plants of 353 unread; I419, I421, I423 and the free anchor of I422 stand only on it and on the first round of the gate. The second seed changes only the search, not the plant or the draws of the nulls. The estimate of the needed length of the section is from one reader (additive key with an anchor from the wheel). The rows of the gate were computed by the pool, the short sections by this machine.
 
-## Inventura: co bylo nepřečteno a čím se hledalo
+## Inventory: what was unread and what it was searched with
 
-`inventory_run.txt` (`inventory.py`), z `plant*.jsonl`, `gate.jsonl` a `probe.jsonl` pěti výsledků; plant je přečtený, když C i E stojí nad všemi 20 losy každé nuly, která u něj běžela. „Zpět“ je podíl odložených písmen čtených jako zasazená; klíč nalezen = zpět ≥ 0,9.
+`inventory_run.txt` (`inventory.py`), from `plant*.jsonl`, `gate.jsonl` and `probe.jsonl` of five results; a plant is read when C and E stand above all 20 draws of every null that ran for it. "Read back" is the share of held-out letters read as the planted ones; key found = read back ≥ 0.9.
 
-| výsledek | hledání | nepřečtených plantů | z toho klíč nalezen | kde |
+| result | search | unread plants | of which key found | where |
 |---|---|---|---|---|
-| I419 homofonní třídy | `many_to_one.search`, 48 a 64 symbolů | 97 ze 157 | 6 | osa `class` na všech délkách (zpět 0,00 až 0,34); osa `drop` na 6 a 3 stranách (0,17 až 0,92; učení 399 až 778 písmen); f57r + f66r (0,00 až 0,35; učení 119 až 289, odloženo 20 až 87) |
-| I421 úpravy ve skupinách | `many_to_one.search`, 16 až 64 symbolů, jednou na fázi | 53 z 645 | 31 | jazyky: 24, všechny zpět 1,00 (nečte je latinská baterie); `k4ending` 10 (číslice daná kmenem); osa s přeskakovanými slovy 18 (zpět 0,00 až 0,97); plant s 5 % chyb 1 |
-| I422 kotva + posun | `additive_key.search` (první stupeň `many_to_one.search` nad všemi třídami) | 37 ze 114 | 4 | volná kotva: 12 stran 16 (429 až 802 hledaných čísel, 811 až 1 380 tříd, zpět 0,32 až 0,69), 6 a 3 strany 12 (zpět 0,19 až 0,59); kotva z kola na 12 stranách 3 (jiný jazyk, jedna osa); f57r + f66r s kotvou z kola 6 (24 až 55 čísel, 175 až 192 tříd na 289 slov, zpět 0,21 až 1,00) |
-| I423 nastavení po úseku | `additive_key.search` uvnitř hledání nastavení | 33 ze 75 | 5 | posun po odstavcích / řádcích 12 (zpět 0,05 až 0,09), režimy 5, f57r + f66r + f88v 9 (zpět 0,04 až 0,22), křížené planty 7 |
-| I428 kotva přes slova | B, S, A: `additive_key.search`; C, Q, R: `many_to_one.search` nad znaky kola pro 96 tabulek | 133 ze 422 | 7 | B / S se součtem kotev 28 na 12 stranách (zpět 0,05 až 0,48); B / S s první kotvou 12; A 3, C 10, Q 24, R 9 na 12 stranách (zpět 0,01 až 0,97); kratší úseky 31; f57r + f66r 16 (odloženo 24 až 87 jednotek) |
+| I419 homophonic classes | `many_to_one.search`, 48 and 64 symbols | 97 of 157 | 6 | axis `class` at all lengths (read back 0.00 to 0.34); axis `drop` on 6 and 3 pages (0.17 to 0.92; training 399 to 778 letters); f57r + f66r (0.00 to 0.35; training 119 to 289, held out 20 to 87) |
+| I421 edits in groups | `many_to_one.search`, 16 to 64 symbols, once per phase | 53 of 645 | 31 | languages: 24, all read back 1.00 (the Latin battery does not read them); `k4ending` 10 (digit given by the stem); axis with skipped words 18 (read back 0.00 to 0.97); plant with 5 % errors 1 |
+| I422 anchor + shift | `additive_key.search` (first stage `many_to_one.search` over all classes) | 37 of 114 | 4 | free anchor: 12 pages 16 (429 to 802 searched numbers, 811 to 1,380 classes, read back 0.32 to 0.69), 6 and 3 pages 12 (read back 0.19 to 0.59); anchor from the wheel on 12 pages 3 (another language, one axis); f57r + f66r with an anchor from the wheel 6 (24 to 55 numbers, 175 to 192 classes on 289 words, read back 0.21 to 1.00) |
+| I423 setting per section | `additive_key.search` inside the search for the setting | 33 of 75 | 5 | shift per paragraphs / lines 12 (read back 0.05 to 0.09), regimes 5, f57r + f66r + f88v 9 (read back 0.04 to 0.22), crossed plants 7 |
+| I428 anchor across words | B, S, A: `additive_key.search`; C, Q, R: `many_to_one.search` over the wheel signs for 96 tables | 133 of 422 | 7 | B / S with the anchor sum 28 on 12 pages (read back 0.05 to 0.48); B / S with the first anchor 12; A 3, C 10, Q 24, R 9 on 12 pages (read back 0.01 to 0.97); shorter sections 31; f57r + f66r 16 (held out 24 to 87 units) |
 
-Nerozhodnutých pohledů (délka × osa, plant nepřečten aspoň v jedné jednotce) je u I422, I423 a I428 dohromady 125 (17 + 17 + 91); u I428 to sedí na registrace (41 + 50).
+The undecided views (length × axis, plant unread in at least one unit) of I422, I423 and I428 together number 125 (17 + 17 + 91); for I428 this matches the registrations (41 + 50).
 
-## Tři hledání a co která umí (nález o měřidle, vedle I431)
+## Three searches and what each can do (a finding about the measure, next to I431)
 
-`staged_common.py` dá pod jména `many_to_one.search` a `additive_key.search` jinou funkci na dobu jednoho čtení; staré zdroje se nemění.
+`staged_common.py` puts a different function under the names `many_to_one.search` and `additive_key.search` for the duration of one reading; the old sources do not change.
 
-- **`old`**: hledání hotových čteček (start žíhání 6 bitů). Se semínkem 1 vrací uložený podíl písmen zpět ve 33 buňkách vzorku z 35; dvě buňky I422 ruky 3 se liší (12 stran `sum free` 0,384 proti uloženým 0,438, 6 stran `sum near` 0,242 proti 0,186).
-- **`staged`** (I431): `many_to_one_groups.staged_search` s jednou skupinou, start 300 bitů, konec 0,1, trojnásobek teplot; u sčítacího klíče jako první stupeň (volná písmena tříd), pak `fitted` a výstup, jak je skládá `wheel_search` z I430.
-- **`direct`** (nové tady): sčítací klíč žíhaný přímo z náhodného klíče z 300 bitů (`Stream.climb`), bez stupně volných písmen; klíč mnoho-na-jedno jako `staged`.
+- **`old`**: the search of the ready-made readers (annealing start 6 bits). With seed 1 it returns the stored share of letters read back in 33 cells of the sample of 35; two cells of I422 of hand 3 differ (12 pages `sum free` 0.384 against the stored 0.438, 6 pages `sum near` 0.242 against 0.186).
+- **`staged`** (I431): `many_to_one_groups.staged_search` with one group, start 300 bits, end 0.1, triple the temperatures; for the additive key as the first stage (free letters of the classes), then `fitted` and the output, as `wheel_search` from I430 composes them.
+- **`direct`** (new here): the additive key annealed directly from a random key from 300 bits (`Stream.climb`), without the stage of free letters; the many-to-one key as `staged`.
 
-Kdy která pomáhá (`sample_*_run.txt`; písmen zpět staré / dva stupně / přímé; v závorce skóre nalezeného minus zasazeného v bitech na písmeno):
+When which one helps (`sample_*_run.txt`; letters read back old / two stages / direct; in parentheses the score of the found minus the planted one in bits per letter):
 
-| klíč | příklad | zpět | co to říká |
+| key | example | read back | what it says |
 |---|---|---|---|
-| mnoho-na-jedno nad znaky kola, desítky symbolů viděných stokrát (I428 C, R) | C podle `e`, ruka 3, 12 stran | 0,54 / 1,00 / 1,00 (−0,84 → 0,00) | staré hledání zamrzlo; dva stupně najdou zasazený klíč přesně |
-| sčítací klíč s danou kotvou, málo čísel (28 až 65), tisíc tříd viděných jednou až dvakrát (I428 B, S se součtem kotev) | B `k3sum` součet, ruka 2 | 0,11 / 0,09 / 0,98 (−1,28 → +0,01) | volná písmena tříd tu nic neřeknou, takže dva stupně nepomohou; přímé žíhání klíč najde |
-| totéž, rodina A (běhy na kotvě) | A `digits_e`, ruka 2 | 0,06 / 0,98 / 0,98 (−0,92 → +0,02) | pomáhají obě |
-| sčítací klíč na krátkém úseku (289 slov, 190 tříd) | I422 `sum near tall`, f57r + f66r | 1,00 / 0,00 až 0,14 / 0,92 až 1,00 | dva stupně tu **škodí** (první stupeň dá náhodná písmena a `fitted` na ně klíč napasuje); `sum near first` 0,48 / 0,22 až 0,33 / 0,98 |
-| sčítací klíč s volnou kotvou, stovky čísel (I422) | ruka 2 `whole near`, 12 stran | 0,67 / 0,69 / 0,37 až 0,45 (−0,10 až −0,14) | nalezený klíč je pod zasazeným u všech tří: hledání, a žádné z nich ho neodemkne |
-| mnoho-na-jedno, 48 a 64 tříd slov (I419) | ruka 3, 3 strany | 0,18 / 0,13 až 0,14 (+0,39 až +0,49) | nalezený klíč je NAD zasazeným už se starým hledáním: mez textu, ne hledání |
+| many-to-one over the wheel signs, tens of symbols seen a hundred times (I428 C, R) | C by `e`, hand 3, 12 pages | 0.54 / 1.00 / 1.00 (−0.84 → 0.00) | the old search froze; two stages find the planted key exactly |
+| additive key with a given anchor, few numbers (28 to 65), a thousand classes seen once or twice (I428 B, S with the anchor sum) | B `k3sum` sum, hand 2 | 0.11 / 0.09 / 0.98 (−1.28 → +0.01) | the free letters of the classes say nothing here, so two stages do not help; direct annealing finds the key |
+| the same, family A (runs on the anchor) | A `digits_e`, hand 2 | 0.06 / 0.98 / 0.98 (−0.92 → +0.02) | both help |
+| additive key on a short section (289 words, 190 classes) | I422 `sum near tall`, f57r + f66r | 1.00 / 0.00 to 0.14 / 0.92 to 1.00 | two stages **do harm** here (the first stage gives random letters and `fitted` fits the key to them); `sum near first` 0.48 / 0.22 to 0.33 / 0.98 |
+| additive key with a free anchor, hundreds of numbers (I422) | hand 2 `whole near`, 12 pages | 0.67 / 0.69 / 0.37 to 0.45 (−0.10 to −0.14) | the found key is below the planted one in all three: a search, and none of them unlocks it |
+| many-to-one, 48 and 64 word classes (I419) | hand 3, 3 pages | 0.18 / 0.13 to 0.14 (+0.39 to +0.49) | the found key is ABOVE the planted one already with the old search: a limit of the text, not the search |
 
-Pravidlo, které z toho plyne: stupeň volných písmen má smysl, jen když je třída v učení vidět mnohokrát; kde je čísel klíče málo a tříd mnoho, hledá se rovnou v číslech klíče. Hrubý start (300 bitů) potřebují obě cesty.
+The rule that follows: the stage of free letters makes sense only when the class is seen many times in the training; where there are few key numbers and many classes, the search goes straight in the key numbers. A hot start (300 bits) is needed by both paths.
 
-## Vzorek: hledání, nebo mez
+## Sample: search, or limit
 
-35 nepřečtených plantů (`staged_sample.py`), pod třemi hledáními a dvěma semínky. Čtení skóre: nalezený klíč pod zasazeným = klíč v textu je a hledání ho nenašlo; nad zasazeným = text zasazený klíč neurčuje (jiný klíč mu vyhovuje líp) a žádné hledání ho nevrátí.
+35 unread plants (`staged_sample.py`), under three searches and two seeds. Reading the score: found key below the planted one = the key is in the text and the search did not find it; above the planted one = the text does not determine the planted key (another key fits it better) and no search will return it.
 
-| výsledek | buněk | co se stalo |
+| result | cells | what happened |
 |---|---|---|
-| I419 | 7 | nic: ve všech sedmi je nalezený klíč nad zasazeným už se starým hledáním (+0,08 až +2,0). Osa `class`, 3 a 6 stran, f57r + f66r jsou mez. Ruka 2 na 3 stranách vrací klíč z 0,92 a nečte baterie (149 písmen) |
-| I421 | 3 | nic: osa s přeskakovanými slovy 0,42 → 0,36 až 0,49; 0,24 → 0,29 až 0,31; 0,00 → 0,00. Jazyky se vracely z 1,00 už dřív (mez latinské baterie) |
-| I422 | 8 | volná kotva se neodemkne: na 12 stranách hledání (nalezený pod zasazeným, −0,05 až −0,29; u ruky 3 `whole free` přímé žíhání najde lepší skóre s jiným klíčem, +0,04), na 6 a 3 stranách mez (+0,03 až +0,27). f57r + f66r s kotvou z kola: klíč se přímým žíháním najde |
-| I423 | 6 | nic: zpět 0,05 až 0,17 pod všemi třemi hledáními (posun po řádcích, `whole near`, režim M = 4, 6 stran, f57r + f66r + f88v). Skóre zasazeného tu sonda nemá; hledání klíče to není, zamyká se hledání nastavení úseků |
-| I428 | 11 | odemyká se: C a R dvěma stupni (0,54 → 1,00; 0,31 → 1,00), A (0,06 → 0,98), B a S se součtem kotev přímým žíháním (0,11 → 0,98; 0,10 → 0,98), Q zčásti (0,06 → 0,57 až 0,60). Neodemyká se B `k2s8` (64 symbolů, −0,9) a B na 6 stranách (−0,5): hledání, které ani přímé žíhání nezvládne. B, S, A na f57r + f66r: mez (nalezený nad zasazeným, 24 až 81 jednotek) |
+| I419 | 7 | nothing: in all seven the found key is above the planted one already with the old search (+0.08 to +2.0). Axis `class`, 3 and 6 pages, f57r + f66r are a limit. Hand 2 on 3 pages returns the key from 0.92 and the battery does not read it (149 letters) |
+| I421 | 3 | nothing: axis with skipped words 0.42 → 0.36 to 0.49; 0.24 → 0.29 to 0.31; 0.00 → 0.00. The languages returned from 1.00 already before (limit of the Latin battery) |
+| I422 | 8 | the free anchor does not unlock: on 12 pages a search (found below planted, −0.05 to −0.29; for hand 3 `whole free` direct annealing finds a better score with a different key, +0.04), on 6 and 3 pages a limit (+0.03 to +0.27). f57r + f66r with an anchor from the wheel: the key is found by direct annealing |
+| I423 | 6 | nothing: read back 0.05 to 0.17 under all three searches (shift per lines, `whole near`, regime M = 4, 6 pages, f57r + f66r + f88v). The probe does not have the score of the planted one here; it is not the search for the key, it is the search for the setting of sections that locks up |
+| I428 | 11 | unlocks: C and R by two stages (0.54 → 1.00; 0.31 → 1.00), A (0.06 → 0.98), B and S with the anchor sum by direct annealing (0.11 → 0.98; 0.10 → 0.98), Q partly (0.06 → 0.57 to 0.60). Does not unlock B `k2s8` (64 symbols, −0.9) and B on 6 pages (−0.5): a search that even direct annealing cannot handle. B, S, A on f57r + f66r: a limit (found above planted, 24 to 81 units) |
 
-## Brána: co je po výměně hledání rozhodnutelné
+## Gate: what is decidable after the replacement of the search
 
-`gate_run.txt` (`staged_gate.py table`), hledání `direct`, semínka 1 a 2. Kola: text; `line`, když se klíč vrátil (zpět ≥ 0,9) v každé buňce pohledu pod oběma semínky; ostatní nuly osy, když každá buňka stojí nad všemi losy `line`. Odemčený pohled = každá buňka přečtena (C i E nad všemi 20 losy každé nuly) pod oběma semínky.
+`gate_run.txt` (`staged_gate.py table`), search `direct`, seeds 1 and 2. Rounds: text; `line` when the key returned (read back ≥ 0.9) in every cell of the view under both seeds; the other nulls of the axis when every cell stands above all draws of `line`. Unlocked view = every cell read (C and E above all 20 draws of every null) under both seeds.
 
-| čtečka, rodina | nerozhodnutých pohledů | odemčeno | klíč se vrací, plant pod nulou | klíč se nevrací |
+| reader, family | undecided views | unlocked | key returns, plant below a null | key does not return |
 |---|---|---|---|---|
-| I428 A (běh na kotvě) | 12 | 3 | 1 (3 strany, pod `line`) | 8 |
-| I428 B (kotva + skupina) | 29 | 14 | 1 (3 strany, pod `line`) | 14 |
-| I428 C (prstenec) | 12 | 6 | 3 (12 stran `ending last` a 3 strany `prefix` pod další nulou; f57r + f66r pod `line`) | 3 |
-| I428 Q (prstenec + čtvrť) | 17 | 2 | 1 (3 strany, pod další nulou) | 14 |
-| I428 R (prstenec, opravený plant) | 12 | 9 | 2 (f57r + f66r, pod `line`) | 1 |
-| I428 S (dvojice ob slovo) | 9 | 2 | 0 | 7 |
-| I422 | 17 | 0 | 3 (f57r + f66r, pod `line`) | 14 (12, 6 a 3 strany 11, `whole near` na f57r + f66r 3) |
-| I423 | 17 | 0 | (1: `regime2` na 6 stranách vrací klíč z 0,94 až 1,00, nuly neběžely) | 12; 4 pohledy první kolo nedoběhly |
+| I428 A (run on the anchor) | 12 | 3 | 1 (3 pages, below `line`) | 8 |
+| I428 B (anchor + group) | 29 | 14 | 1 (3 pages, below `line`) | 14 |
+| I428 C (ring) | 12 | 6 | 3 (12 pages `ending last` and 3 pages `prefix` below another null; f57r + f66r below `line`) | 3 |
+| I428 Q (ring + quarter) | 17 | 2 | 1 (3 pages, below another null) | 14 |
+| I428 R (ring, corrected plant) | 12 | 9 | 2 (f57r + f66r, below `line`) | 1 |
+| I428 S (pairs every other word) | 9 | 2 | 0 | 7 |
+| I422 | 17 | 0 | 3 (f57r + f66r, below `line`) | 14 (12, 6 and 3 pages 11, `whole near` on f57r + f66r 3) |
+| I423 | 17 | 0 | (1: `regime2` on 6 pages returns the key from 0.94 to 1.00, the nulls did not run) | 12; 4 views did not finish the first round |
 
-Odemčené pohledy mají planty se zpět 0,91 až 1,00, C −3,11 až −3,58 a E 0,67 až 0,85. I422 a I423 po prvním kole dál neběžely (podle vzorku mez nebo hledání, které výměna neřeší); čtyři pohledy I423 a jeden s nalezeným klíčem jsou proto vedeny, jak zůstaly. Pohledy, kde se klíč nevrací, nejsou tím rozhodnuté: u Q (14) a u B / S s první kotvou a `k2s8` je nalezený klíč dílem pod zasazeným (hledání), dílem nad ním (mez), po buňkách v `gate_run.txt` (`key` / `planted`).
+The unlocked views have plants with read back 0.91 to 1.00, C −3.11 to −3.58 and E 0.67 to 0.85. I422 and I423 did not run further after the first round (by the sample a limit or a search that the replacement does not solve); four views of I423 and one with a found key are therefore kept as they were left. The views where the key does not return are not decided by that: for Q (14) and for B / S with the first anchor and `k2s8` the found key is partly below the planted one (search), partly above it (limit), by cells in `gate_run.txt` (`key` / `planted`).
 
-**Registrace.** Dvě, obě po bráně a před prvním během na rukopisu, vlastní soubory s otisky 31 souborů a čtecí vrstvy: `registration.json` (sha256 `5ad3ebf4…`, rodiny A, C, Q, R: 20 pohledů) a `registration_b_s.json` (sha256 `620c75fb…`, rodiny B, S: 16 pohledů). Pravidlo čtení jako u původních výsledků a navíc obě semínka: C i E nad všemi 20 losy každé nuly osy, v každé jednotce pohledu. Předpověď stavitelky před oběma běhy: žádný pohled nečte (v registračních souborech zapsaná není).
+**Registration.** Two, both after the gate and before the first run on the manuscript, own files with fingerprints of 31 files and of the reading layer: `registration.json` (sha256 `5ad3ebf4…`, families A, C, Q, R: 20 views) and `registration_b_s.json` (sha256 `620c75fb…`, families B, S: 16 views). The reading rule as for the original results and in addition both seeds: C and E above all 20 draws of every null of the axis, in every unit of the view. The builder's prediction before both runs: no view reads (it is not written in the registration files).
 
-**Rukopis** (`verdict_run.txt`, `verdict_b_s_run.txt`, `manuscript.jsonl`): **ne, 0 z 20 a 0 ze 16 pohledů.** Žádná ze 144 buněk (jednotka × semínko) není přečtena.
+**Manuscript** (`verdict_run.txt`, `verdict_b_s_run.txt`, `manuscript.jsonl`): **no, 0 of 20 and 0 of 16 views.** None of the 144 cells (unit × seed) is read.
 
-| rodina | buněk | C rukopisu | E rukopisu | C nuly | buněk s C nad všemi 20 losy `line` | horní medián losů `line` pod C / E |
+| family | cells | C of the manuscript | E of the manuscript | C of the null | cells with C above all 20 draws of `line` | upper median of the draws of `line` below C / E |
 |---|---|---|---|---|---|---|
-| A | 12 | −4,20 až −4,79 | 0,38 až 0,50 | −4,04 až −4,90 | 1 | 14 / 10 |
-| B | 56 | −4,71 až −5,16 | 0,34 až 0,47 | −4,53 až −5,18 | 1 | 7 / 9 |
-| C | 24 | −4,07 až −4,81 | 0,35 až 0,51 | −3,99 až −4,91 | 2 | 15 / 11 |
-| Q | 8 | −4,46 až −4,80 | 0,33 až 0,44 | −4,39 až −4,97 | 1 | 14 / 15 |
-| R | 36 | −4,13 až −4,79 | 0,35 až 0,51 | −3,95 až −4,89 | 8 | 15 / 12 |
-| S | 8 | −4,78 až −5,06 | 0,37 až 0,43 | −4,77 až −5,18 | 1 | 5 / 9 |
+| A | 12 | −4.20 to −4.79 | 0.38 to 0.50 | −4.04 to −4.90 | 1 | 14 / 10 |
+| B | 56 | −4.71 to −5.16 | 0.34 to 0.47 | −4.53 to −5.18 | 1 | 7 / 9 |
+| C | 24 | −4.07 to −4.81 | 0.35 to 0.51 | −3.99 to −4.91 | 2 | 15 / 11 |
+| Q | 8 | −4.46 to −4.80 | 0.33 to 0.44 | −4.39 to −4.97 | 1 | 14 / 15 |
+| R | 36 | −4.13 to −4.79 | 0.35 to 0.51 | −3.95 to −4.89 | 8 | 15 / 12 |
+| S | 8 | −4.78 to −5.06 | 0.37 to 0.43 | −4.77 to −5.18 | 1 | 5 / 9 |
 
-Rukopis leží v nulách a o bit a víc pod planty týchž pohledů. R stojí v C nad všemi losy `line` v 8 z 36 buněk, ale proti `adjust` jen ve 2 a proti `matched` v 1 (horní medián 9 a 8 losů): co tam je, nese pořadí slov v řádku spolu s úpravou na kmeni, ne kolo.
+The manuscript lies within the nulls and a bit and more below the plants of the same views. R stands in C above all draws of `line` in 8 of 36 cells, but against `adjust` only in 2 and against `matched` in 1 (upper median 9 and 8 draws): what is there is carried by the word order in the line together with the edit on the stem, not by the wheel.
 
-**Cena:** řádky brány a rukopisu dohromady 210 jádro-hodin (plant 112, rukopis 98, x86 i aarch64), k tomu asi 15 jádro-hodin dílů, jejichž výstup se uřízl nebo zdvojil; krátké úseky a úsek s f66r lokálně asi 4 hodiny jednoho jádra.
+**Cost:** the rows of the gate and of the manuscript together 210 core-hours (plant 112, manuscript 98, x86 and aarch64), plus about 15 core-hours of parts whose output was cut off or doubled; the short sections and the section with f66r locally about 4 hours of one core.
 
-## f57r + f66r (+ f88v): klíč se najde, text nestačí; s obráceným dělením plant čte a rukopis ne
+## f57r + f66r (+ f88v): the key is found, the text is not enough; with the reversed split the plant reads and the manuscript does not
 
-**Dělení jako dosud (učit f66r, číst f57r), 22 nerozhodnutých pohledů.** Klíč se nově vrátí celý (zpět 0,92 až 1,00 pod oběma semínky) v šesti: I422 `sum near` s kotvou `first`, `last`, `tall`; I428 C podle konce; R podle `e` a podle konce. Žádný z nich plant nepřečte: 87 odložených písmen dá C nad 16 až 20 z 20 losů `line` a E jen nad 6 až 18 (C −3,56 až −3,66, E 0,51 až 0,60). Zbylých 16 klíč nevrací a nalezený klíč má skóre nad zasazeným nebo u něj (B, S: 24 až 41 jednotek; A: 69 až 81; `whole near`: 80 až 87): mez textu. Síla sondy na 87 písmenech tedy nestačí a žádný z těch pohledů na rukopis nešel.
+**Split as so far (train on f66r, read f57r), 22 undecided views.** The key now returns whole (read back 0.92 to 1.00 under both seeds) in six: I422 `sum near` with anchor `first`, `last`, `tall`; I428 C by ending; R by `e` and by ending. None of them reads the plant: 87 held-out letters give C above 16 to 20 of 20 draws of `line` and E only above 6 to 18 (C −3.56 to −3.66, E 0.51 to 0.60). The remaining 16 do not return the key and the found key has a score above the planted one or at it (B, S: 24 to 41 units; A: 69 to 81; `whole near`: 80 to 87): a limit of the text. The power of the probe on 87 letters is therefore not enough and none of those views went to the manuscript.
 
-**Kolik textu by stačilo** (`stretch_run.txt`, `staged_stretch.py`): týž plant na úseku položeném k-krát za sebou (stejné strany, stejná slova jako zásoba, delší latinský text), osy `sum near tall` a `sum near first`, jen nula `line` (u 6× běželo `first` jen semínkem 1, u 8× jen `tall`):
+**How much text would be enough** (`stretch_run.txt`, `staged_stretch.py`): the same plant on a section placed k times in a row (same pages, same words as the stock, a longer Latin text), axes `sum near tall` and `sum near first`, only the null `line` (at 6× `first` ran only with seed 1, at 8× only `tall`):
 
-| úsek | odložených písmen | C | E | nad `line` (C / E z 20), semínka 1 a 2 |
+| section | held-out letters | C | E | above `line` (C / E of 20), seeds 1 and 2 |
 |---|---|---|---|---|
-| 1× | 87 | −3,57 | 0,56 | 19 až 20 / 11 až 14 |
-| 2× | 174 | −3,24 | 0,71 | 20 / 20 |
-| 3× | 261 | −3,18 | 0,82 | 20 / 20 |
-| 4× | 348 | −3,20 až −3,23 | 0,79 | 20 / 20 |
-| 6× | 522 | −3,26 | 0,78 | 20 / 20 |
-| 8× | 696 | −3,22 | 0,81 | 20 / 20 |
+| 1× | 87 | −3.57 | 0.56 | 19 to 20 / 11 to 14 |
+| 2× | 174 | −3.24 | 0.71 | 20 / 20 |
+| 3× | 261 | −3.18 | 0.82 | 20 / 20 |
+| 4× | 348 | −3.20 to −3.23 | 0.79 | 20 / 20 |
+| 6× | 522 | −3.26 | 0.78 | 20 / 20 |
+| 8× | 696 | −3.22 | 0.81 | 20 / 20 |
 
-Stačí dvojnásobek: mezi 87 a 174 odloženými písmeny.
+Double is enough: between 87 and 174 held-out letters.
 
-**Jiná dělení téhož úseku s f88v** (`special_plant_run.txt`, `staged_special.py`; čtečka I422 `sum near`, kotva z kola; čtečka učí 1. a 3. stranu jednotky a čte 2.):
+**Other splits of the same section with f88v** (`special_plant_run.txt`, `staged_special.py`; reader I422 `sum near`, anchor from the wheel; the reader trains on the 1st and 3rd page of the unit and reads the 2nd):
 
-| dělení | učení / odloženo (písmen) | plant: zpět | plant: C, E | plant nad nulami (C / E z 20) | plant |
+| split | training / held out (letters) | plant: read back | plant: C, E | plant above the nulls (C / E of 20) | plant |
 |---|---|---|---|---|---|
-| učit f57r + f88v, číst f66r | 218 / 286 až 289 | 0,84 (`tall`), 0,97 (`first`, `last`) | −3,18 až −3,30; 0,83 až 0,92 | `line` 20 / 20, `adjust` 20 / 20, `r2_order` 20 / 20, obě semínka, všechny tři kotvy | přečten |
-| učit f66r, číst f88v | 289 / 131 | 0,20 až 1,00 | −3,65 až −3,92; 0,51 až 0,59 | `line` 17 až 20 / 14 až 20; `adjust` 19 / 10 | nepřečten |
-| učit f66r + f57r, číst f88v | 376 / 131 | 1,00 | −3,65; 0,59 | `line` 20 / 16 až 20; `adjust` 13 až 18 / 12 | nepřečten |
-| učit f66r + f88v, číst f57r | 420 / 86 až 87 | 1,00 | −3,35 až −3,57; 0,56 až 0,69 | `line` 18 až 20 / 12 až 20; `adjust` 20 / 18 (`last`) | nepřečten |
+| train on f57r + f88v, read f66r | 218 / 286 to 289 | 0.84 (`tall`), 0.97 (`first`, `last`) | −3.18 to −3.30; 0.83 to 0.92 | `line` 20 / 20, `adjust` 20 / 20, `r2_order` 20 / 20, both seeds, all three anchors | read |
+| train on f66r, read f88v | 289 / 131 | 0.20 to 1.00 | −3.65 to −3.92; 0.51 to 0.59 | `line` 17 to 20 / 14 to 20; `adjust` 19 / 10 | unread |
+| train on f66r + f57r, read f88v | 376 / 131 | 1.00 | −3.65; 0.59 | `line` 20 / 16 to 20; `adjust` 13 to 18 / 12 | unread |
+| train on f66r + f88v, read f57r | 420 / 86 to 87 | 1.00 | −3.35 to −3.57; 0.56 to 0.69 | `line` 18 to 20 / 12 to 20; `adjust` 20 / 18 (`last`) | unread |
 
-Klíč naučený a čtený na týchž stranách tu není (není to odložené čtení). Dělení s 131 odloženými písmeny (f88v) je ještě pod hranou, s 286 (f66r) nad ní s rezervou: plant stojí nad všemi 20 losy všech tří nul pod oběma semínky u všech tří kotev.
+A key learned and read on the same pages is not here (it is not a held-out reading). The split with 131 held-out letters (f88v) is still below the edge, with 286 (f66r) above it with a margin: the plant stands above all 20 draws of all three nulls under both seeds for all three anchors.
 
-**Registrace a rukopis.** `registration_special.json` (sha256 `86128134…`), zapsaná po plantech a před rukopisem, s otisky souborů a čtecí vrstvy: buňka = dělení × pravidlo kotvy, na rukopis jde jen buňka s plantem přečteným pod oběma semínky, tedy tři (učit f57r + f88v, číst f66r; `first`, `last`, `tall`). Dělení stojí místo dvou rukou delších úseků; je to jiná volba učicích stran, ne jiný text. Předpověď stavitelky před během: ne (v registraci zapsaná není).
+**Registration and manuscript.** `registration_special.json` (sha256 `86128134…`), written after the plants and before the manuscript, with fingerprints of the files and of the reading layer: cell = split × anchor rule, and only a cell with a plant read under both seeds goes to the manuscript, so three (train on f57r + f88v, read f66r; `first`, `last`, `tall`). The split stands in place of two hands of longer sections; it is a different choice of training pages, not a different text. The builder's prediction before the run: no (it is not written in the registration).
 
-`special_manuscript_run.txt`, 287 odložených písmen f66r, klíč z 218 slov f57r + f88v:
+`special_manuscript_run.txt`, 287 held-out letters of f66r, key from 218 words of f57r + f88v:
 
-| kotva | semínko | C | E | nad `line` (C / E z 20) |
+| anchor | seed | C | E | above `line` (C / E of 20) |
 |---|---|---|---|---|
-| `first` | 1 / 2 | −4,69 / −4,48 | 0,43 / 0,39 | 1 / 7; 11 / 3 |
-| `last` | 1 / 2 | −4,24 / −4,22 | 0,47 / 0,47 | 16 / 13; 18 / 16 |
-| `tall` | 1 / 2 | −4,40 / −4,60 | 0,40 / 0,52 | 19 / 1; 4 / 19 |
+| `first` | 1 / 2 | −4.69 / −4.48 | 0.43 / 0.39 | 1 / 7; 11 / 3 |
+| `last` | 1 / 2 | −4.24 / −4.22 | 0.47 / 0.47 | 16 / 13; 18 / 16 |
+| `tall` | 1 / 2 | −4.40 / −4.60 | 0.40 / 0.52 | 19 / 1; 4 / 19 |
 
-**Verdikt podle registrace: ne, 0 ze 3 buněk.** Žádná neprojde ani nulou `line` (další nuly se proto nepouštěly); C rukopisu −4,22 až −4,69 leží o bit pod plantem téhož tvaru (−3,18 až −3,30) a mezi losy vlastní nuly. Těsné to není nikde: nejlepší buňka (`last`) má C nad 16 a 18 losy z 20 a E nad 13 a 16. Je to první čtení úseku s f66r, které je rozhodnuté: plant téhož tvaru a délky čtečka přečte, rukopis ne. Platí pro pravidlo „slovo = jedno písmeno na místě řady (místo kotvy kmene + součet posunů předpony, počtu `e` a konce v dosahu ±1)“, jeden klíč pro f57r + f88v i f66r.
+**Verdict by the registration: no, 0 of 3 cells.** None passes even the null `line` (the other nulls were therefore not run); C of the manuscript −4.22 to −4.69 lies a bit below a plant of the same shape (−3.18 to −3.30) and among the draws of its own null. It is not close anywhere: the best cell (`last`) has C above 16 and 18 draws of 20 and E above 13 and 16. It is the first reading of the section with f66r that is decided: the reader reads a plant of the same shape and length, the manuscript not. It holds for the rule "word = one letter at a place of the row (place of the stem anchor + sum of the shifts of the prefix, the count of `e` and the ending within ±1)", one key for f57r + f88v and f66r.
 
-**Ukázka** (`special_show_tall_run.txt`): každý řádek f66r (odložená strana) a f57r (učicí strana, čtená klíčem, který se na ní hledal) slovo po slovu: kmen, úprava, místo na řadě, písmeno klíče, písmeno řešiče, vedle písmeno klíče z losu 0 nuly `line`. Přes hranici odstavce na f57r (ř. 5 / 6) dá klíč `soc` / `usetirost` (řešič `icn` / `sieoilcio`; nula `oca` / `uolisopin`), stejně bez tvaru jako sloupec nuly. Okrajová slova f66r (`qor` a ostatní) v řádcích nejsou, čtečka čte jen text odstavců; hranice bloků leží mezi vypsanými řádky.
+**Demonstration** (`special_show_tall_run.txt`): every line of f66r (held-out page) and f57r (training page, read with the key that was searched on it) word by word: stem, edit, place on the row, letter of the key, letter of the solver, next to it the letter of the key from draw 0 of the null `line`. Across the paragraph boundary on f57r (l. 5 / 6) the key gives `soc` / `usetirost` (solver `icn` / `sieoilcio`; null `oca` / `uolisopin`), just as formless as the column of the null. The marginal words of f66r (`qor` and others) are not in the lines, the reader reads only the text of the paragraphs; the block boundaries lie between the listed lines.
 
-## Kde se to láme
+## Where it breaks
 
-- **Délka, ne hledání, drží f57r + f66r.** S klíčem nalezeným celým je hrana baterie mezi 87 a 174 odloženými písmeny (131 nestačí, 286 stačí). f66r jako odložená strana (289 slov) hranu překročí; f57r (87) a f88v (131) jako odložené ne.
-- **Volná písmena tříd jsou slabé místo sčítacího klíče.** `additive_key.search` začíná volným klíčem mnoho-na-jedno nad všemi třídami; kde je tříd tisíc a každá je vidět jednou až dvakrát, ten stupeň nese šum a zbytek ho jen napasuje. Proto B / S se součtem kotev (17 × víc tříd než s první kotvou) byly celé nerozhodnuté a přímé žíhání je odemkne.
-- **Volná kotva (I422) zůstává zamčená hledáním** na 12 stranách (nalezený klíč pod zasazeným pod všemi třemi hledáními) a mezí na kratších úsecích.
-- **I419 a I423 nejsou věc hledání klíče**: u I419 text zasazený klíč neurčuje (48 až 64 tříd ze stovek, zbytek slov vypadne nebo splyne), u I423 se zamyká hledání nastavení úseků.
+- **Length, not the search, holds f57r + f66r.** With the key found whole, the edge of the battery is between 87 and 174 held-out letters (131 is not enough, 286 is). f66r as the held-out page (289 words) crosses the edge; f57r (87) and f88v (131) as held-out do not.
+- **The free letters of the classes are the weak point of the additive key.** `additive_key.search` begins with a free many-to-one key over all classes; where there are a thousand classes and each is seen once or twice, that stage carries noise and the rest only fits to it. Hence B / S with the anchor sum (17 × more classes than with the first anchor) were wholly undecided and direct annealing unlocks them.
+- **The free anchor (I422) stays locked by the search** on 12 pages (found key below the planted one under all three searches) and by the limit on shorter sections.
+- **I419 and I423 are not a matter of the key search**: for I419 the text does not determine the planted key (48 to 64 classes out of hundreds, the rest of the words drop out or merge), for I423 it is the search for the setting of sections that locks up.
 
-> ?? Hypotéza stavitelky, neměřená: hrana baterie (mezi 87 a 174 odloženými písmeny u latinského plantu) je vlastnost měřidla, ne úseku, a dá se obejít bez dalšího textu jen tím, že se odložená strana vymění za delší. Pak je f66r jediná strana úseku, na které se dá cokoli rozhodnout, a každá čtečka s klíčem o desítkách čísel (kotva z kola) má jít na dělení „učit f57r + f88v, číst f66r“; čtečky s klíčem o stovkách čísel se z 218 slov nenaučí a úsek pro ně zůstane mezí.
+> ?? The builder's hypothesis, not measured: the edge of the battery (between 87 and 174 held-out letters for a Latin plant) is a property of the measure, not of the section, and can be bypassed without more text just by replacing the held-out page with a longer one. Then f66r is the only page of the section on which anything can be decided, and every reader with a key of tens of numbers (anchor from the wheel) should go to the split "train on f57r + f88v, read f66r"; readers with a key of hundreds of numbers do not learn from 218 words and the section stays a limit for them.
 
-## Co čeká na rozhodnutí
+## What awaits a decision
 
-- Jestli se dělení „učit f57r + f88v, číst f66r“ má stát standardním tvarem úseku pro další čtečky (C, R podle prstence a čtečky I430 ho nemají; tady běžela jen čtečka I422 s kotvou z kola).
-- Jestli `direct` (přímé žíhání sčítacího klíče z horkého startu) má jít do `box.battery.additive_key` jako komponenta s testem; tady je složené v sondě z jeho veřejných funkcí.
-- Jestli se má hledat silnější hledání pro volnou kotvu I422 a B `k2s8` (jediné třídy, kde je nalezený klíč pod zasazeným i po výměně).
+- Whether the split "train on f57r + f88v, read f66r" should become the standard shape of the section for further readers (C, R by ring and the readers of I430 do not have it; here only the reader I422 with an anchor from the wheel ran).
+- Whether `direct` (direct annealing of the additive key from a hot start) should go into `box.battery.additive_key` as a component with a test; here it is composed in the probe from its public functions.
+- Whether a stronger search should be looked for the free anchor of I422 and B `k2s8` (the only classes where the found key is below the planted one even after the replacement).
 
-**Soubory:** `inventory_run.txt` (nepřečtené planty pěti výsledků), `sample_*_run.txt` (vzorek pod třemi hledáními), `plant.jsonl` a `gate_run.txt` (brána), `registration.json`, `registration_b_s.json` (registrace před rukopisem s otisky), `manuscript.jsonl`, `verdict_run.txt`, `verdict_b_s_run.txt`, `stretch_run.txt` (úsek k-krát), `special_plant_run.txt`, `registration_special.json`, `special_manuscript_run.txt`, `special_show_tall_run.txt` (úsek s f88v).
+**Files:** `inventory_run.txt` (unread plants of five results), `sample_*_run.txt` (sample under three searches), `plant.jsonl` and `gate_run.txt` (gate), `registration.json`, `registration_b_s.json` (registration before the manuscript with fingerprints), `manuscript.jsonl`, `verdict_run.txt`, `verdict_b_s_run.txt`, `stretch_run.txt` (section k times), `special_plant_run.txt`, `registration_special.json`, `special_manuscript_run.txt`, `special_show_tall_run.txt` (section with f88v).

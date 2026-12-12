@@ -1,117 +1,117 @@
-# Co to není a co to může být
+# What it is not and what it may be
 
-Plné znění (postupy, všechna čísla, recenze) je v [archivu](docs/archiv/HYPOTEZY_2026-10-13.md). Tady: jedna hypotéza = jeden řádek, kód je řádek v `docs/FAKTA.md`. Obraz šifry: `remotefox_sifra_zjisteni.md`. Axiomy: kolo na f57v je šifrovací pomůcka, text nese obsah, není to generátor; že na sebe slova nenavazují, je výchozí bod. Stavy: ⊘ mimo axiom, nepracuje se s tím · ○ otevřené · ▽ oslabeno (test má malou sílu) · ✖ vyloučeno v uvedeném rozsahu.
+The full text (procedures, all numbers, reviews) is in the [archive](docs/archiv/HYPOTEZY_2026-10-13.md). Here: one hypothesis = one line, the code is a row in `docs/FAKTA.md`. Picture of the cipher: `remotefox_sifra_zjisteni.md`. Axioms: the wheel on f57v is an encryption aid, the text carries content, it is not a generator; that the words do not link to each other is the starting point. States: ⊘ outside the axiom, not worked with · ○ open · ▽ weakened (the test has little power) · ✖ excluded within the stated scope.
 
-## Jak se rozhoduje
+## How it is decided
 
-- Vyškrtáváme. Test: (1) vyrobit text, který hypotéze odpovídá, a ověřit, že ho test pozná; (2) pustit ho na zamíchaný text, kde nesmí nic ukázat; (3) až pak Voynich.
-- Váhy: padlo spolehlivě · padlo slabě (test by věc neviděl vždycky) · otevřené (test na vyloučení nestačí). Stažená tvrzení: `docs/FAKTA.md`, oddíl N.
+- We strike out. Test: (1) make a text that corresponds to the hypothesis and verify that the test recognizes it; (2) run it on a shuffled text, where it must show nothing; (3) only then Voynich.
+- Weights: failed reliably · failed weakly (the test would not always see the thing) · open (the test is not enough to exclude). Withdrawn claims: `docs/FAKTA.md`, section N.
 
-## Co musí umět každé vysvětlení
+## What every explanation must be able to do
 
-1. Slova v řádku jsou až na [šev](VLASTNOSTI.md#sev-mezi-slovy) zaměnitelná (mezi plnými slovy 0,006, A19).
-2. Začátek slova se řídí posledním znakem slova před, jen uvnitř řádku; stejně vysoký znak.
-3. Řádek je celek; značka na začátku je znak navíc před běžným slovem (A21), `-am` jen na konci (A30), `-ol`/`-or` se mu vyhýbají (A33).
-4. Slovo = začátek + jádro + koncovka.
-5. Slovník bohatý a otevřený; slovo losované znak po znaku má podíl jednou skoro stejný (69,2 % proti 65,3 %), sám jazyk nedokládá (C14, A46).
-6. Obliba tvarů drží přes arch; nejsilnější je [přechod A→B](VLASTNOSTI.md#stranka-arch-podoby-a-a-b).
-7. [Popisky](VLASTNOSTI.md#popisky-a-obrazky) jsou vzácná slova v základní podobě `ok-`.
-8. Žádné formule, vzácné slovo se nevrací; nic se mezi archy a řádky nepřepíná, mění se četnost tvarů, ne význam.
-9. [Pět písařů](PISARI.md) píše plynule skoro bez chyb.
+1. The words in a line are interchangeable except for the [seam](VLASTNOSTI.md#seam-between-words) (between full words 0.006, A19).
+2. The beginning of a word follows the last sign of the preceding word, only within a line; the same gallows.
+3. The line is a whole; the mark at the beginning is an extra sign before an ordinary word (A21), `-am` only at the end (A30), `-ol`/`-or` avoid it (A33).
+4. Word = beginning + core + ending.
+5. The vocabulary is rich and open; a word drawn sign by sign has a share of words occurring once almost the same (69.2 % against 65.3 %), it does not by itself demonstrate language (C14, A46).
+6. The preference for forms holds across the sheet; the strongest is the [transition A→B](VLASTNOSTI.md#page-sheet-forms-a-and-b).
+7. The [labels](VLASTNOSTI.md#labels-and-pictures) are rare words in the basic form `ok-`.
+8. No formulas, a rare word does not return; nothing switches between sheets and lines, the frequency of forms changes, not the meaning.
+9. The [five scribes](PISARI.md) write fluently with almost no errors.
 
-Čísla jsou pro text, jak je psán; po [rozdělení slitých slov](docs/pozorovani/odlity_korpus.md) stoupne návaznost v B na 0,033, z části dílem řezu (C13).
+The numbers are for the text as it is written; after the [splitting of merged words](docs/pozorovani/odlity_korpus.md) the word linkage in B rises to 0.033, partly thanks to the cut (C13).
 
-## Co to není
+## What it is not
 
-Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde není psáno jinak.
+Struck out against the text as it is written; after the splitting of merged words it holds, unless stated otherwise.
 
-- **Záměna písmen 1:1** ✖ (A1, A2): znaky nesou 1,9 bitu; [lamač](archiv/EXPERIMENTY_do_2026-10-29.md#lamac-prisne-zameny-proti-463-textum) rozlomil všech 463 textů, Voynich žádný.
-- **Jazyk vlastním písmem slovo za slovo** ✖ (F1, G1, G5, C13, C14): v 503 textech nejméně 0,020 bitu návaznosti, Voynich 0,005; po řezu mezi plnými slovy 0,006, dvojice 1,13 až 1,15krát proti nejméně 1,35krát (A19, C10).
-- **Kódová kniha, záměna celých slov** ✖ pro ruce 1 a 3 (F1, F18): čtveřice slov se nevrací (0 až 1 z tisíce, texty typicky 87).
-- **Kolo otočené jednou na stránku** ✖ (I143; písmeno = položka, bez homofonů, programy s pokrytím ≥ 0,4, skóre s3b): 27 016 programů v 9 jazycích, nejvýš +0,145 pod prahem +0,15. Starší „kolo bez stavu“ ze síta nad francouzštinou (I122, I124, I127) četlo rukopis před kanonem, je jen ▽.
-- **Otočení z posledního znaku předchozího slova na řadě (prevword)** ✖ (I148): žádný program nečte, ani podle ranku, ani podle zisku. **Krok +1 po řadě sedmnácti mezi začátky slov** ✖ (I146). **Krok k po slově pod měkkým solverem** ✖ (I147).
-- **Rám je stav, jádro je jedno písmeno pevným klíčem** (`cap1`) ✖ v 9 jazycích (I149).
-- **Nápis latinkou na f66r z kola (Rosetta)** ✖ v kanonu s jednou lokální chybou písaře: 0 z 5 900 544 konfigurací bez uklouznutého stavu (I164).
-- **Šev jen z geometrie kola** (paprsek, sousední položka) ✖ (I167): žádné ze 102 pravidel; pravidla čtvrtiny jen ▽ (kontrola čtvrtinu nenašla).
-- **Slabika = slovo** ✖ (C2, I1, C10): po řezu drží jen pořadí (dvojice 1,13 až 1,15krát, slabiky nejméně 1,57krát), velikost slovníku už ne.
-- **Přeskládání, svisle, šikmo, trasa přes mřížku 4 × 17** ✖ (A2, E8, E15, F26); přeházení slov v řádku je otevřené (F25).
-- **`q` nebo vysoký znak jako skrytá mezera** ✖ (I9, D10, D19).
-- **Výplň la/ma, rozvláčná záměna po znacích** ✖ (A10): skoro prázdných znaků 8 %, musela by 40 %.
-- **Písmeno → slovo z jedné tabulky** ✖ (C3, H3, F25, F27): častá slova se shlukují 1,33 až 1,35krát (tabulka 0,9 až 1,0); v pořadí řeči bez nul padá; lamač tabulky nezíská nic nad zamíchaný text.
-- **Klíč po slovech, běžící, po řádcích** ✖ (F20): žádná perioda 2 až 40.
-- **Klíč nebo kotouč po řádcích, stránkách, arších pro koncovky a jádra** ✖ (H17): mění se jen počet čárek `ain`/`aiin`. Nevidí klíč nad celými slovy a kolo po arších. **Kolo po slově / po řádku** ✖ jen při řízení aspoň poloviny slov / prvního slova řádku (`docs/pozorovani/periody_kol.md`).
-- **Kolo se skrytou polohou** ✖ (F22); **znaky řady jako písmena s výplní** ✖ (I35); **zprávu nese jeden kus slova** ✖ u rukou 2 a 3 (F24).
-- **Šifra v pořadí řeči (M6)** ✖: návaznost 0,07 až 0,94, rukopis 0,005 (C13). **Stav po každém slově** ✖: stopa 0,2 proti 0,03 až 0,08, nebo jádra 9 až 34 % proti 45 až 53 %. **Kotouče po sedmnácti (M7)** ✖: umí 867 slov, rukopis 3 290.
-- **Naibbe s Greshkovými tabulkami** ✖ pro ně: šev 0,005 proti 0,245, slov jednou 41 % místo 65 % (`docs/hypotezy_agenti/kralyk.md`).
-- **Řídká zpráva ve výplni** ✖ (B9, G9, F19, F13): kód v bitech, proud koncovek (0,03 bitu), slovo jako číslo, vzácná slova.
-- **Verš, seznam, tabulka** ✖ (E6, F11, F15); **opisování s obměnou, mřížky** ✖ (F6, F8, D13, F21); **vymyšlená slova** ✖ (C9); **bez samohlásek** (F1, N10); **jazyk s příponami** (F1, N3); **víc zápisů slova** (F12).
-- **Popisky jako čísla, názvy, jména věcí** ✖ (I18, I20, P15, P16, I3, I16, E9): názvy v 11 jazycích přečtou 4 až 7 z 380; stejná slova stojí u různých věcí (I28); převodní pravidlo mezi stránkami nenalezeno (I29).
-- **Slovo jako index, číslo položky** ✖ (F19, G10, `docs/pozorovani/strom_slovnik.md`); **téma stránky nebo odstavce** ✖ (P39, P14, P43).
-- **Nuly poznatelné podle jednoho nebo dvou rysů** ✖ v 1 256 čteních (`null_readings.py`); **písmo s jedním volným druhým tvarem** ✖ (35 z 35 jazyků nejméně 0,05, rukopis 0,001 až 0,002); **šev jako klíč** ✖ (T3).
-- **Podvrh pro Rudolfa II.** ✖: pergamen z let 1404 až 1438.
+- **Letter substitution 1:1** ✖ (A1, A2): the signs carry 1.9 bits; the [cracker](archiv/EXPERIMENTY_do_2026-10-29.md#lamac-prisne-zameny-proti-463-textum) broke all 463 texts, Voynich none.
+- **Language in its own script word for word** ✖ (F1, G1, G5, C13, C14): in 503 texts at least 0.020 bits of linkage, Voynich 0.005; after the cut between full words 0.006, pairs 1.13 to 1.15 times against at least 1.35 times (A19, C10).
+- **Codebook, substitution of whole words** ✖ for hands 1 and 3 (F1, F18): quadruples of words do not return (0 to 1 per thousand, texts typically 87).
+- **Wheel turned once per page** ✖ (I143; letter = item, no homophones, programs with coverage ≥ 0.4, score s3b): 27,016 programs in 9 languages, at most +0.145 below the threshold +0.15. The older "wheel without state" from the sieve over French (I122, I124, I127) read the manuscript before the canon, it is only ▽.
+- **Turn from the last sign of the preceding word on the row (prevword)** ✖ (I148): no program reads, neither by rank nor by gain. **Step +1 along the row of seventeen between word beginnings** ✖ (I146). **Step k per word under a soft solver** ✖ (I147).
+- **The frame is the state, the core is one letter with a fixed key** (`cap1`) ✖ in 9 languages (I149).
+- **Latin-script inscription on f66r from the wheel (Rosetta)** ✖ in the canon with one local scribal error: 0 of 5,900,544 configurations without a slipped state (I164).
+- **Seam from the wheel geometry alone** (ray, neighboring item) ✖ (I167): none of the 102 rules; the quadrant rules only ▽ (the check did not find the quadrant).
+- **Syllable = word** ✖ (C2, I1, C10): after the cut only the order holds (pairs 1.13 to 1.15 times, syllables at least 1.57 times), the vocabulary size no longer.
+- **Rearrangement, vertically, diagonally, route across a 4 × 17 grid** ✖ (A2, E8, E15, F26); shuffling of words in a line is open (F25).
+- **`q` or a gallows as a hidden space** ✖ (I9, D10, D19).
+- **La/ma filler, verbose substitution by signs** ✖ (A10): almost empty signs 8 %, it would have to be 40 %.
+- **Letter → word from one table** ✖ (C3, H3, F25, F27): frequent words cluster 1.33 to 1.35 times (table 0.9 to 1.0); in speech order without nulls it fails; the cracker gains nothing for the table over the shuffled text.
+- **Key per word, running, per line** ✖ (F20): no period 2 to 40.
+- **Key or disc per line, page, sheet for endings and cores** ✖ (H17): only the count of strokes `ain`/`aiin` changes. It does not see a key over whole words and the wheel per sheet. **Wheel per word / per line** ✖ only when it drives at least half of the words / the first word of the line (`docs/pozorovani/periody_kol.md`).
+- **Wheel with a hidden position** ✖ (F22); **signs of the row as letters with filler** ✖ (I35); **the message is carried by one piece of the word** ✖ for hands 2 and 3 (F24).
+- **Cipher in speech order (M6)** ✖: linkage 0.07 to 0.94, manuscript 0.005 (C13). **State after every word** ✖: trace 0.2 against 0.03 to 0.08, or cores 9 to 34 % against 45 to 53 %. **Discs of seventeen (M7)** ✖: they can make 867 words, the manuscript 3,290.
+- **Naibbe with Greshko's tables** ✖ for them: seam 0.005 against 0.245, words occurring once 41 % instead of 65 % (`docs/hypotezy_agenti/kralyk.md`).
+- **Sparse message in filler** ✖ (B9, G9, F19, F13): code in bits, stream of endings (0.03 bits), word as a number, rare words.
+- **Verse, list, table** ✖ (E6, F11, F15); **copying with variation, grids** ✖ (F6, F8, D13, F21); **invented words** ✖ (C9); **without vowels** (F1, N10); **language with suffixes** (F1, N3); **multiple spellings of a word** (F12).
+- **Labels as numbers, names, names of things** ✖ (I18, I20, P15, P16, I3, I16, E9): names in 11 languages read 4 to 7 out of 380; the same words stand at different things (I28); a conversion rule between pages was not found (I29).
+- **Word as an index, item number** ✖ (F19, G10, `docs/pozorovani/strom_slovnik.md`); **topic of the page or paragraph** ✖ (P39, P14, P43).
+- **Nulls recognizable by one or two features** ✖ in 1,256 readings (`null_readings.py`); **script with one free second form** ✖ (35 of 35 languages at least 0.05, manuscript 0.001 to 0.002); **seam as a key** ✖ (T3).
+- **Forgery for Rudolf II** ✖: parchment from the years 1404 to 1438.
 
-## Co padlo jen slabě
+## What failed only weakly
 
-- **Exotický jazyk** ▽ (C14, C16 až C18): nejlepší ze 503 textů projde 9 z 18; šev šesti textů je jiného druhu.
-- **Srovnání kazí jen slévání slov (RemoteFox)** ▽ (C12, C13, P46): z 83 slepených textů v rozsahu návaznosti žádný.
-- **Slabičné písmo jako zdroj švu** ▽ (C17): šev přestřelí, slovo zkrátí na 1,8 znaku.
-- **Hesla ve zkratce** ✖ slabě (oddíl L): skóre dá i šum (18 z 21), v jádrech zůstává pořadí (medián 0,047, rukopis 0,000 až 0,003).
-- **První znak popisku je klíč (RemoteFox)** ▽ (I34): běžné slovo zbyde u 7,9 % popisků proti 33,1 % prvních slov řádku.
-- **Akrostich** (E16); **bit na slovo ve volných tvarech** (B8, B9); **číslovky slovy**; **slovo jako jméno rostliny** (I17, I19); **text popisuje obrázek** (H5, H6) ▽.
-- **Slova jednou jako překlepy** ✖ jen pro rovnoměrné, jinak ▽ (A20). **Otočná mřížka pevné velikosti** ▽ (G1 až G4, E23). **Řada značek jako klíč** ▽ (I31, I32, I36, E18, E22).
+- **Exotic language** ▽ (C14, C16 to C18): the best of 503 texts passes 9 of 18; the seam of six texts is of a different kind.
+- **The comparison is spoiled only by merging of words (RemoteFox)** ▽ (C12, C13, P46): of 83 glued texts none in the range of linkage.
+- **Syllabic script as the source of the seam** ▽ (C17): it overshoots the seam, shortens the word to 1.8 signs.
+- **Headwords in shorthand** ✖ weakly (section L): the score is also given by noise (18 of 21), in the cores the order remains (median 0.047, manuscript 0.000 to 0.003).
+- **The first sign of a label is the key (RemoteFox)** ▽ (I34): an ordinary word is left in 7.9 % of labels against 33.1 % of first words of lines.
+- **Acrostic** (E16); **a bit per word in free forms** (B8, B9); **numerals as words**; **word as a plant name** (I17, I19); **the text describes the picture** (H5, H6) ▽.
+- **Words occurring once as typos** ✖ only for the even ones, otherwise ▽ (A20). **Rotating grid of fixed size** ▽ (G1 to G4, E23). **Row of marks as a key** ▽ (I31, I32, I36, E18, E22).
 
-## Co zůstává ve hře
+## What stays in play
 
-- **Postup bez čitelného obsahu** ⊘ a **zápis se stavem** ○: viz níže.
-- **Indikátor řádku + krok** ○ (I140, I141, I159): skórem s2 slabé, se skórem s3c běží; první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě. **Otočení podle poslední jednotky předchozího slova na prstencích 1, 3, 4 (prevring)** ○ (I153): kontrola prošla, skóre s3c ho na rukopisu nezměří. **Řídká šifra** (program píše pod 0,4 kusů) a **homofony** ○ (I143): neprohledáno, plant s homofony těsně pod prahem.
-- **Stroj z gramatiky lidských operací** ○ (I152, I158, I168): síto strojů v poolu se všemi osami (buňka, automat čtvrtin, písař, značka nastavení) po rukách běží; patro 3 vyřadilo stroje bez `q` na začátku slova a s jiným podílem hapaxů, proto přibyly osy `q` a cizích kusů. Přeživší měření 2 svou ruku nečtou (I184); měření 3 (čtenář s jazykem, abeceda na počet buněk, výstup od vstupní jednotky) běží (I185 až I187).
-- **Automat čtvrtin středu** ▽ (I166) a **značka nastavení** ▽ (I165): na pěti stránkách ne nebo nerozlišitelné; zůstávají osami síta.
-- **[RemoteFoxova teorie kola](remotefox_teorie.md)** ○: jako celek neměřeno; první test, který postup 26. 10. vidí, je vlna 1 (čtení zpět na f66r, tři nuly, plant). Dosavadní „ne“ (vrstvy zvlášť I36, F27, F29, A24 a další) zkoušela jiný tvar, nebo byla k nastavení po stránkách slepá (stavová fakta přes knihu). Předtesty: znak před řádkem: nerozlišitelné za švem, s náznakem u první jednotky 2. slova (+3,2 sd); popisky od čáry začátku nepodporuje, slabé (I210).
-- **Přeházení slov v řádku, střed kola jako návod k přeskládání** ○ (F25, F28): u ruky 3 se pořadí od přeházeného neliší víc, než test rozliší.
-- **Písmeno nebo malá jednotka na slovo, zbytek volí písař** ○ (F24, F25, F27, F28): sedí na oblibu archu; proti kapacita a to, že části slova pořadí nenesou. Zbývá tabulka s víc než polovinou nul, měněná po arších.
-- **Řídká šifra s pevným odstupem (kralyk)** ○ zúženo: zbývá přeskok podle celého slova, stálý přeskok.
-- **Písmo se třemi a více tvary na písmeno** ○; **mřížka měněná po arších, kolo jen po arších** ○ (E24, E25): test nemá sílu; **pevný předpis u ruky 2** ○ slabé (F18, P41); **slabá zpráva v malé části slov** ○.
-- **Latinka na řadě sedmnácti** ○ (RemoteFox, 13. a 26. 10. 2026; jako celek neměřeno, první test je vlna 1; krok +1 po řadě I146 a nápis na f66r I164 zkoušely jiný tvar): písmeno na řadě (vstup, nikdy výstup) → protiznak na druhé abecedě → celá položka, půlka (nit, pravítko) nebo znak prstence 1 nebo 3 podle pravidla (graf postav); nastavení ze znaků před řádky, jiné na každé stránce; během řádku nejvýš čtvrt otočky. Šev po `-o` jde na tři místa řady hned za `o` (3,91 / 3,39 / 5,60krát, 460 dvojic); `-y` → `qo` a `-s`, `-r` → `a` řada nevysvětlí. [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
+- **Procedure without readable content** ⊘ and **writing with a state** ○: see below.
+- **Line indicator + step** ○ (I140, I141, I159): with score s2 weak, with score s3c it runs; the first sign of the line carries the state for the rest of the line in hands 1 and 2 weakly. **Turn by the last unit of the preceding word on rings 1, 3, 4 (prevring)** ○ (I153): the check passed, the score s3c does not measure it on the manuscript. **Sparse cipher** (the program writes below 0.4 pieces) and **homophones** ○ (I143): not searched, plant with homophones just below the threshold.
+- **Machine from the grammar of human operations** ○ (I152, I158, I168): the sieve of machines in the pool with all axes (cell, quadrant automaton, scribe, setting mark) runs by hands; tier 3 eliminated machines without `q` at the beginning of the word and with a different share of hapaxes, hence the axes of `q` and foreign pieces were added. The surviving measurements 2 do not read their hand (I184); measurements 3 (reader with a language, alphabet by the count of cells, output from the input unit) are running (I185 to I187).
+- **Quadrant automaton of the center** ▽ (I166) and **setting mark** ▽ (I165): on five pages no or indistinguishable; they remain axes of the sieve.
+- **[RemoteFox's theory of the wheel](remotefox_teorie.md)** ○: not measured as a whole; the first test that sees the procedure of 26 Oct is wave 1 (reading back on f66r, three nulls, plant). The previous "no" (layers separately I36, F27, F29, A24 and others) tried a different form, or was blind to the setting by pages (state facts across the book). Pretests: sign before the line: indistinguishable behind the seam, with a hint at the first unit of the 2nd word (+3.2 sd); labels from the line of the beginning not supported, weak (I210).
+- **Shuffling of words in a line, the center of the wheel as instructions for rearrangement** ○ (F25, F28): for hand 3 the order does not differ from the shuffled one more than the test can distinguish.
+- **A letter or a small unit per word, the rest chosen by the scribe** ○ (F24, F25, F27, F28): fits the preference of the sheet; against it the capacity and the fact that parts of the word do not carry order. What remains is a table with more than half nulls, changed by sheets.
+- **Sparse cipher with fixed spacing (kralyk)** ○ narrowed: what remains is a skip by the whole word, a constant skip.
+- **Script with three or more forms per letter** ○; **grid changed by sheets, wheel only by sheets** ○ (E24, E25): the test has no power; **fixed prescription at hand 2** ○ weak (F18, P41); **weak message in a small part of words** ○.
+- **Latin script on the row of seventeen** ○ (RemoteFox, 13 and 26 Oct 2026; not measured as a whole, the first test is wave 1; step +1 along the row I146 and the inscription on f66r I164 tried a different form): a letter on the row (input, never output) → counter-sign on the second alphabet → the whole item, half (thread, ruler) or a sign of ring 1 or 3 by a rule (graph of figures); setting from the signs before the lines, different on each page; during a line at most a quarter turn. The seam after `-o` goes to three places of the row right after `o` (3.91 / 3.39 / 5.60 times, 460 pairs); `-y` → `qo` and `-s`, `-r` → `a` the row does not explain. [Theory page](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
 
-### Postup bez čitelného obsahu
+### Procedure without readable content
 
-⊘ Mimo axiom (text nese obsah, kolo není generátor), nepracuje se s tím. Hypotéza: text vzniká postupem (zásoba jader, koncovek, pravidla polohy, obliba po arších), ne zápisem řeči. Změřeno:
+⊘ Outside the axiom (the text carries content, the wheel is not a generator), not worked with. Hypothesis: the text arises by a procedure (a stock of cores, endings, position rules, preference by sheets), not by writing down speech. Measured:
 
-- [Návod pro písaře](docs/gramatika/navod_pisare.md) splní 19 až 21 z 21 faktů, ale skóre je z větší části kruh (N16); osm z devíti čtenářů ho rozezná.
-- Lokalita slov (P43): vlastní opakované slovo 0,31 až 0,37 proti 0,01 až 0,07, vázaná 1,5krát proti 1,08 až 1,15.
-- Škála strojů: návod 25 až 30 měr z 36, jiná část rukopisu 21 až 28, nejlepší šifry 16 až 20. Z měr odlišujících od nesmyslu návod 69 %, žádný jiný stroj víc než třetinu ([zápis](archiv/EXPERIMENTY_do_2026-10-29.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu)).
+- The [scribe's manual](docs/gramatika/navod_pisare.md) meets 19 to 21 of 21 facts, but the score is to a large extent circular (N16); eight of nine readers recognize it.
+- Locality of words (P43): own repeated word 0.31 to 0.37 against 0.01 to 0.07, linked 1.5 times against 1.08 to 1.15.
+- Scale of machines: the manual 25 to 30 measures of 36, another part of the manuscript 21 to 28, the best ciphers 16 to 20. Of the measures distinguishing from nonsense the manual 69 %, no other machine more than a third ([write-up](archiv/EXPERIMENTY_do_2026-10-29.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu)).
 
-### Zápis se stavem
+### Writing with a state
 
-○ Stejná věc vychází podle místa jinak (55 z 85 popiskových slov u více druhů věcí, I28); sedí tabulky po arších nebo otočné kruhy. Popisky samy stav nedokazují: rukopis je nejblíž stroji bez stavu, stav po stránce a volba po výskytu vyvráceny, stav nulovaný na řádku vyvrátit nemůžou (I161).
-![f57v: soustředné kruhy se znaky a čtyřmi postavami uprostřed](images/cisla/f57v_kruhy.jpg)
+○ The same thing comes out differently depending on the place (55 of 85 label words at several kinds of things, I28); tables by sheets or rotating circles fit. The labels themselves do not prove a state: the manuscript is closest to a machine without a state, state per page and choice per occurrence refuted, state reset on the line they cannot refute (I161).
+![f57v: concentric circles with signs and four figures in the middle](images/cisla/f57v_kruhy.jpg)
 
-Stroje (`docs/hypotezy_agenti/mechanismus.md`; 74, žádný nevyrobí rukopis celý):
+Machines (`docs/hypotezy_agenti/mechanismus.md`; 74, none produces the whole manuscript):
 
-- **Úsporné šifry** (`scripts/archive/cipher_family.py`): v pořadí řeči návaznost 0,07 až 0,64 bitu; stav po slově nechá stopu nebo srovná jádra. Rukopis má nerovná jádra a žádné pořadí zároveň.
-- **Dva kotouče po sedmnácti (M7)**: návaznost 0,003, jádra 51 %, ale slov jednou 2 % proti 65 %. Slovník by dalo slovo textu jako jednotka (3 425 slov, 57 %); W1 až W8 padají na délce slova nebo jádrech (23 %).
-- **Podíl slov jednou** (A45): nevylučuje stroj skládající slova z dílů, proti celým slovům platí.
-- **Samosrovnávací šifra**: šev vznikne sám (0,34 až 0,36 bitu), pořadí řeči zůstává (1,19 bitu). **S1 až S8** ○: S1 šev nesplní (0,105 proti 0,24 až 0,26).
+- **Economical ciphers** (`scripts/archive/cipher_family.py`): in speech order linkage 0.07 to 0.64 bits; a state after the word leaves a trace or levels the cores. The manuscript has uneven cores and no order at the same time.
+- **Two discs of seventeen (M7)**: linkage 0.003, cores 51 %, but words occurring once 2 % against 65 %. The vocabulary would be given by a word of the text as a unit (3,425 words, 57 %); W1 to W8 fail on word length or cores (23 %).
+- **Share of words occurring once** (A45): does not exclude a machine composing words from parts, against whole words it holds.
+- **Self-aligning cipher**: the seam arises by itself (0.34 to 0.36 bits), the speech order remains (1.19 bits). **S1 to S8** ○: S1 does not meet the seam (0.105 against 0.24 to 0.26).
 
-## Úvahy mimo měření
+## Considerations outside measurement
 
-- **Cena:** pergamen, měsíce práce více lidí; tlačí k tomu, že kniha něco nese.
-- **Obsah podle kreseb:** lékařská příručka, neměřeno; text jde za archem (I30).
-- **Kapacita:** slovo ≈ slovo 35 tisíc slov; část slova s výplní pár desítek stran.
-- **Z hlavy:** mechanismus brkem z hlavy, naučitelný pěti lidem.
-- **Kdo to psal:** [pět písařů](PISARI.md), chyb skoro není (`q` jinde než na začátku 0,6 %, [jistý zásah](docs/pozorovani/opravy.md) 3 z 38 tisíc slov).
+- **Cost:** parchment, months of work of several people; pushes toward the book carrying something.
+- **Content by the drawings:** a medical handbook, not measured; the text goes by the sheet (I30).
+- **Capacity:** word ≈ word 35 thousand words; part of a word with filler a few dozen pages.
+- **From memory:** a mechanism with a quill from memory, learnable by five people.
+- **Who wrote it:** [five scribes](PISARI.md), there are almost no errors (`q` elsewhere than at the beginning 0.6 %, [certain hit](docs/pozorovani/opravy.md) 3 of 38 thousand words).
 
-## Co by rozhodlo
+## What would decide
 
-Záchytný bod zvenku: [rostlina nakreslená dvakrát](docs/reserse/pharma_herbal_matches.md) a slovo u obou, nebo [písařské opravy](docs/pozorovani/opravy.md). Kroky v `TODO.md`.
+A foothold from outside: [a plant drawn twice](docs/reserse/pharma_herbal_matches.md) and the word at both, or [scribal corrections](docs/pozorovani/opravy.md). Steps in `TODO.md`.
 
-## Příloha: přehled hypotéz se stavem
+## Appendix: overview of hypotheses with their state
 
-Přehled je v oddílech výše: ✖ v Co to není, ▽ v Co padlo jen slabě, ○ a ▲ v Co zůstává ve hře. Počty „N měr z 36“ se čtou s výhradou A46: text z řetězu znaků rukopisu má sám 17 až 23, škála měří z velké části tvar slova ([které míry platí](docs/distributed/korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe)). Plná tabulka: [archiv](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
+The overview is in the sections above: ✖ in What it is not, ▽ in What failed only weakly, ○ and ▲ in What stays in play. The counts "N measures of 36" are read with the caveat A46: a text from a chain of manuscript signs has 17 to 23 by itself, the scale measures to a large extent the shape of the word ([which measures hold in which form](docs/distributed/korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe)). Full table: [archive](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
 
-## Pravidla práce s hypotézami
+## Rules for working with hypotheses
 
-- Nová míra hned přes všechny texty v `data/period`.
-- Před „vyloučeno“ zasadit signál do dat a ověřit, že ho test najde, v realistické síle a s chybami.
-- Generátor laděný proti faktům se hodnotí na rysech, podle kterých laděn nebyl.
-- Souhrn po delší práci jde před čtením do nezávislé recenze; opravy taky.
+- A new measure immediately over all texts in `data/period`.
+- Before "excluded", plant the signal in the data and verify that the test finds it, at realistic strength and with errors.
+- A generator tuned against the facts is evaluated on features it was not tuned against.
+- A summary after longer work goes to independent review before reading; so do corrections.

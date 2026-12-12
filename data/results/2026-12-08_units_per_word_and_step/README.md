@@ -3,206 +3,206 @@
 ```toml
 jmeno = "units_per_word_and_step"
 datum = 2026-12-08
-co = "Dvě čtečky hypotéz vnější čtenářky. Rodina U: slovo nese 2 až 4 písmena téže abecedy sedmnácti, jedno na JEDNOTKU slova, otevřený text je proud jednotek přes hranice slov; pět členění slova na jednotky, mapa společná nebo po pozici jednotky, klíč na úsek, na stránku, posun nebo jedna z M map po úseku. Rodina K: písmeno je KROK kotvy slova na řadě prstence 2 proti slovu před (nebo ob jedno)"
-otazka = "Dá se souvislý úsek jedné ruky přečíst jako jazyk, když písmeno nese každá jednotka slova (U), nebo když ho nese krok kotvy mezi sousedními slovy (K)?"
-mira = "C (bity latiny na písmeno po řešiči baterie) a E (podíl písmen v latinských tvarech o 3 a více písmenech) na odložené části; vedle podíl nepřečtených písmen, u plantů písmena zpět a skóre nalezeného proti zasazenému klíči"
-nula = "týmž kódem, 20 losů každá, každý los s vlastním hledáním a vlastním během řešiče: `line`, `adjust`, `slots`, u klíče po úseku `sections`, u položek kola `items`, u rodiny K `r2_order`"
-kontrola = "sonda síly a brána se zasazenou latinou před rukopisem, dvě semínka hledání: plant přečten v každé jednotce délky pod oběma semínky ve 100 z 332 pohledů (K 81 z 204 bez osy s posunem úpravy, U 19 ze 110); plant rodiny U psaný po jednotkách musí držet jednotky na slovo do desetiny rukopisu; křížová kontrola: plant po jednotkách nepřečtou čtečky jednoho a dvou písmen na slovo a naopak; zkušební díl na poolu = lokální řádek na číslici"
-skript = "workbench/b0/2026-12-08_jednotky/unit_run.py (společné unit_common.py; díly pro pool unit_pool.py, ukázka unit_show.py)"
-commit = "viz git log"
+co = "Two readers of hypotheses of the outer reader. Family U: a word carries 2 to 4 letters of the same alphabet of seventeen, one per UNIT of the word, the plaintext is a stream of units across word boundaries; five divisions of the word into units, a common map or one per unit position, a key per section, per page, a shift or one of M maps per section. Family K: the letter is the STEP of the word's anchor on the row of ring 2 against the preceding word (or the one before that)"
+otazka = "Can a continuous section of one hand be read as a language when every unit of a word carries a letter (U), or when the step of the anchor between neighboring words carries it (K)?"
+mira = "C (bits of Latin per letter after the battery solver) and E (share of letters in Latin forms of 3 or more letters) on the held-out part; alongside the share of unread letters, for plants letters read back and the score of the found key against the planted one"
+nula = "by the same code, 20 draws each, every draw with its own search and its own solver run: `line`, `adjust`, `slots`, for a key per section `sections`, for wheel items `items`, for family K `r2_order`"
+kontrola = "power probe and gate with planted Latin before the manuscript, two search seeds: plant read in every length unit under both seeds in 100 of 332 views (K 81 of 204 without the axis with the shift of the edit, U 19 of 110); a plant of family U written by units must keep the units per word within a tenth of the manuscript; cross check: a plant by units is not read by readers of one and two letters per word and the other way round; trial part on the pool = local row per digit"
+skript = "workbench/b0/2026-12-08_jednotky/unit_run.py (common unit_common.py; parts for the pool unit_pool.py, demonstration unit_show.py)"
+commit = "see git log"
 verdikt = "ne (100 registrovaných pohledů, latina, dvě semínka): žádný pohled nečte, žádná z 374 buněk nestojí nad všemi losy všech svých nul. 232 pohledů nerozhodnuto nebo mimo rozsah (plant nepřečten, plant nedrží tvar, krok s posunem úpravy nepuštěn kvůli stropu). Vedle: slovy úseku „jednotka = písmeno“ jazyk napsat nejde; přebytek „stejná kotva ob jedno“ je střídání tříd slov a po rozříznutí `l`-slov zesílí"
-vysledek = "rukopis: K (298 buněk) C −3,84 až −5,01, E 0,13 až 0,55; nad všemi 20 losy `line` v C v 61 buňkách, nad `r2_order` v 6, v C i E nad oběma v žádné (planty C −3,16 až −3,51). U (76 buněk) C −3,42 až −4,45, E 0,39 až 0,62; nad `slots` v C ve všech 76 (medián z +11,4), nad `items` v žádné z 52 (medián z −1,2), nad `adjust` v 6 (planty C −3,14 až −3,98)"
+vysledek = "manuscript: K (298 cells) C −3.84 to −5.01, E 0.13 to 0.55; above all 20 draws of `line` in C in 61 cells, above `r2_order` in 6, in C and E above both in none (plants C −3.16 to −3.51). U (76 cells) C −3.42 to −4.45, E 0.39 to 0.62; above `slots` in C in all 76 (median z +11.4), above `items` in none of 52 (median z −1.2), above `adjust` in 6 (plants C −3.14 to −3.98)"
 fakta = ["I442", "I443", "I444"]
 soubory = ["registration.json", "plant.jsonl", "plant_own_words.jsonl", "manuscript.jsonl", "word_stock_run.txt", "anchors_run.txt", "shapes_run.txt", "gate_run.txt", "plant_summary_run.txt", "profiles_run.txt", "manuscript_run.txt", "verdict_run.txt", "show_f66r_units_greedy_run.txt", "show_f66r_step_two_words_run.txt", "show_hand2_units_greedy_run.txt", "show_hand2_step_two_words_run.txt"]
 data_v_gitu = true
-vyplneno = "stavitelka (větev jednotky_1208), 8. 12. 2026"
+vyplneno = "builder (branch jednotky_1208), 8 Dec 2026"
 ```
 
-**Odkud zadání.** Dvě starší sondy vnější čtenářky (`per_page_unit_decoder.py`, `positional_slot_decoder.py`, kód mimo `main`, popis v `remotefox/remotefox_otoceni_a_uprava.md`), které se s dnešním nářadím neměřily, a doplněné zadání; není to teze RemoteFoxe. Jeho je jen věta o počtu znaků na slovo (`remotefox/remotefox_loupani_obalky_skrtani.md`, 10. 11. 2026, ~19:45): „me se zda jeden znak hrozne malo, to by byl cely voynich realne par stranek textu. cekal bych spis 2-4“; a k plantu (6. 11. 2026): „šifra neobsahuje výplň … písmeno expanduje náhodně na 1-10 písmen“. Kde ta písmena ve slově jsou (jednotky, sloty, položky kola, krok kotvy), dodává hypotéza.
+**Where the assignment came from.** Two older probes of the outer reader (`per_page_unit_decoder.py`, `positional_slot_decoder.py`, code outside `main`, described in `remotefox/remotefox_otoceni_a_uprava.md`) that were not measured with today's tools, and a supplemented assignment; it is not RemoteFox's thesis. Only the sentence about the number of signs per word is his (`remotefox/remotefox_loupani_obalky_skrtani.md`, 10 Nov 2026, ~19:45): "one sign per word seems terribly little to me, that would be the whole voynich really just a couple of pages of text. i would rather expect 2-4"; and about the plant (6 Nov 2026): "the cipher contains no filler … a letter expands randomly into 1-10 letters". Where those letters are in the word (units, slots, wheel items, step of the anchor) is supplied by the hypothesis.
 
-**Výsledek:** ne. Žádný ze 100 pohledů, které brána poznala, na rukopisu nečte, a nečte ani jediná z 374 buněk. Tři věci vedle verdiktu:
+**Result:** no. None of the 100 views that the gate recognized reads on the manuscript, and not a single one of the 374 cells does. Three things next to the verdict:
 
-1. **Jednotka = písmeno:** latinu (a italštinu, okcitánštinu, středohornoněmčinu) slovy úseku tak napsat nejde; úsek by musel mít 1,2× až 3,0× víc různých slov (první oddíl).
-2. **Krok mezi slovy:** rukopis často stojí nad zamíchaným řádkem (C v 61 z 298 buněk), ale nikdy nad řadou kola v náhodném pořadí (6 z 298, žádná v C i E). Pořadí slov čtečka vidí, řadu kola ne.
-3. **Přebytek „stejná kotva ob jedno slovo“** (I429) se reprodukuje, po rozříznutí `l`-slov zesílí a je to střídání tříd slov, ne místo na řadě (druhý oddíl).
+1. **Unit = letter:** Latin (and Italian, Occitan, Middle High German) cannot be written like that with the words of the section; the section would have to have 1.2× to 3.0× more distinct words (first section).
+2. **Step between words:** the manuscript often stands above a shuffled line (C in 61 of 298 cells), but never above a row of the wheel in random order (6 of 298, none in C and E). The reader sees the order of words, not the row of the wheel.
+3. **The excess "the same anchor every other word"** (I429) is reproduced, after cutting the `l`-words it strengthens, and it is an alternation of word classes, not a place on the row (second section).
 
-**Meze:**
+**Limits:**
 
-- Jen latina (slovník i ve třech dalších jazycích, čtečka ne); první čtení slova z `box.sources`; kmen N4.
-- Plant rodiny U nemá slovník rukopisu (třetinu až devět desetin slov skládá), přísné pravidlo profilu nesplní žádné členění; brána proto říká „čtečka přečte latinu psanou po jednotkách na délky slov rukopisu“, ne „přečte text, který vypadá jako rukopis“.
-- Nerozhodnuté: sloty (plant tvar nedrží), posun po úseku až na jeden pohled (hledání klíč nenajde), jednotky na úseku s f66r (mez textu), krok s posunem z úpravy (plant přečten ve 3 pohledech, rukopis nepuštěn kvůli stropu jádro-hodin).
-- Dvoutakt s vlastním klíčem pro sudá a lichá slova a dvojice sousedních slov jako symbol se nestavěly (jiné čtečky, další stavba).
-- Kotva čteček je z kmene bez `y`; kmeny `ch…`, `sh…` jsou holé a mají buď hledané místo (po prvním znaku), nebo lámou řetěz. Třída slova, ve které přebytek ob jedno je, vstupuje do čtečky jen přes ta hledaná místa.
-- Sekce = odstavec `box.sources` (bloky f66r podle okrajových slov ne).
-- Sebrané výstupy dílů jsou useknuté kolem 7,6 kB; části, které tím vypadly, se počítaly znovu, výsledné soubory jsou úplné (kontrola: žádná část rukopisu nechybí).
+- Latin only (the vocabulary also in three other languages, the reader not); first reading of the word from `box.sources`; stem N4.
+- The plant of family U does not have the vocabulary of the manuscript (it composes a third to nine tenths of the words), no division meets the strict profile rule; the gate therefore says "the reader reads Latin written by units at the word lengths of the manuscript", not "reads a text that looks like the manuscript".
+- Undecided: slots (the plant does not keep the shape), shift per section except for one view (the search does not find the key), units on the section with f66r (limit of the text), step with the shift from the edit (plant read in 3 views, manuscript not run because of the core-hours ceiling).
+- A two-beat scheme with its own key for even and odd words and pairs of neighboring words as a symbol were not built (other readers, further construction).
+- The anchor of the readers is from the stem without `y`; stems `ch…`, `sh…` are bare and have either a searched place (after the first sign) or break the chain. The word class in which the every-other-word excess is enters the reader only through those searched places.
+- Section = paragraph of `box.sources` (blocks of f66r by marginal words not).
+- The collected outputs of the parts are cut off around 7.6 kB; the parts that fell out because of that were computed again, the resulting files are complete (check: no part of the manuscript is missing).
 
-## Nález před čtečkou: slovy rukopisu „jednotka = písmeno“ jazyk napsat nejde
+## A finding before the reader: with the words of the manuscript "unit = letter" cannot write a language
 
-`word_stock_run.txt` (`unit_run.py stock`; jen pisatel plantu, žádná čtečka; 12 stran, mapa `one`, klíč náhodný s písmeny rozdanými podle četností jazyka). Pisatel píše každé slovo úseku znovu s tolika jednotkami, kolik jich má v rukopise, n jednotek nese n dalších písmen otevřeného textu; když úsek má slovo, které ta písmena napíše, vezme ho, jinak slovo složí po jednotkách.
+`word_stock_run.txt` (`unit_run.py stock`; only the plant writer, no reader; 12 pages, map `one`, key random with the letters dealt by the frequencies of the language). The writer writes every word of the section again with as many units as it has in the manuscript, n units carry n further letters of the plaintext; when the section has a word that writes those letters, it takes it, otherwise it composes the word by units.
 
-| členění | ruka | jednotek na slovo, rukopis / plant | typů slov, rukopis / plant | entropie jednotek (bity), rukopis / plant | slov, která úsek nemá a musí se složit (latina; italština, okcitánština, středohornoněmčina) |
+| division | hand | units per word, manuscript / plant | word types, manuscript / plant | entropy of units (bits), manuscript / plant | words that the section does not have and must be composed (Latin; Italian, Occitan, Middle High German) |
 |---|---|---|---|---|---|
-| `canon` | 2 | 3,97 / 3,91 | 1 129 / 3 396 | 4,44 / 5,75 | 89 %; 91, (text krátký), 90 |
-| `canon` | 3 | 4,01 / 4,01 | 1 925 / 4 240 | 4,60 / 5,77 | 88 %; 83, (text krátký), 79 |
-| `fewest` | 2 | 2,26 / 2,24 | 1 129 / 1 715 | 6,14 / 6,76 | 42 %; 44, 42, 40 |
-| `fewest` | 3 | 2,29 / 2,29 | 1 925 / 2 314 | 6,66 / 7,26 | 34 %; 37, 35, 33 |
-| `greedy` | 2 | 2,26 / 2,25 | 1 129 / 1 798 | 6,00 / 6,80 | 41 %; 39, 41, 37 |
-| `greedy` | 3 | 2,29 / 2,29 | 1 925 / 2 231 | 6,57 / 7,16 | 34 %; 35, 35, 34 |
-| `pairs` | 2 | 2,20 / 2,12 | 1 129 / 1 712 | 5,96 / 7,20 | 34 %; 42, 41, 40 |
-| `pairs` | 3 | 2,26 / 2,17 | 1 925 / 2 457 | 6,49 / 7,59 | 41 %; 31, 30, 34 |
-| `slots` | 2 | 1,96 / 1,44 | 1 129 / 798 | 5,93 / 6,96 | 7 % složeno, ale 43 % slov změnilo vzor slotů a 5 % písmen vynecháno |
-| `slots` | 3 | 1,92 / 1,38 | 1 925 / 1 133 | 6,62 / 7,62 | 6 % složeno, 43 % slov změnilo vzor |
+| `canon` | 2 | 3.97 / 3.91 | 1,129 / 3,396 | 4.44 / 5.75 | 89 %; 91, (text short), 90 |
+| `canon` | 3 | 4.01 / 4.01 | 1,925 / 4,240 | 4.60 / 5.77 | 88 %; 83, (text short), 79 |
+| `fewest` | 2 | 2.26 / 2.24 | 1,129 / 1,715 | 6.14 / 6.76 | 42 %; 44, 42, 40 |
+| `fewest` | 3 | 2.29 / 2.29 | 1,925 / 2,314 | 6.66 / 7.26 | 34 %; 37, 35, 33 |
+| `greedy` | 2 | 2.26 / 2.25 | 1,129 / 1,798 | 6.00 / 6.80 | 41 %; 39, 41, 37 |
+| `greedy` | 3 | 2.29 / 2.29 | 1,925 / 2,231 | 6.57 / 7.16 | 34 %; 35, 35, 34 |
+| `pairs` | 2 | 2.20 / 2.12 | 1,129 / 1,712 | 5.96 / 7.20 | 34 %; 42, 41, 40 |
+| `pairs` | 3 | 2.26 / 2.17 | 1,925 / 2,457 | 6.49 / 7.59 | 41 %; 31, 30, 34 |
+| `slots` | 2 | 1.96 / 1.44 | 1,129 / 798 | 5.93 / 6.96 | 7 % composed, but 43 % of words changed the slot pattern and 5 % of letters left out |
+| `slots` | 3 | 1.92 / 1.38 | 1,925 / 1,133 | 6.62 / 7.62 | 6 % composed, 43 % of words changed the pattern |
 
-- **Co číslo říká.** Kdyby jednotka byla písmeno a text jazyk psaný náhodným vyváženým klíčem, musel by úsek mít 1,2× až 3,0× víc různých slov (ruka 2: 1,5× až 3,0×; ruka 3: 1,2× až 2,2×) a o 9 až 29 % vyšší entropii jednotek (ruka 2: 10 až 29 %; ruka 3: 9 až 25 %), než má. Třetinu až devět desetin slov, která by latina (a stejně italština, okcitánština, středohornoněmčina) potřebovala, úsek nemá.
-- **Sloty.** Slot předpony má hrstku tříd, většinu písmen nenapíše; dvě pětiny slov by musely mít jiný vzor slotů, než mají, a slova vyjdou o čtvrtinu kratší.
-- **Opačný směr** (písař smí jen slova úseku, bere nejdelší, které napíše další písmena; latina, `plant_own_words.jsonl`): zapíše skoro všechno, vynechá 0 až 1,7 % písmen (sloty do 4,8 %, kánon 6 až 15 %), ale použije jen 16 až 51 % typů slov úseku (kánon 176 a 192 z 1 129, 302 a 316 z 1 925; položky kola 457 až 541 z 1 129 a 843 až 871 z 1 925) a slova mu vyjdou kratší (kánon 1,5 až 1,8 jednotky na slovo proti 4,0; položky kola 1,9 až 2,2 proti 2,26 až 2,29). Latina se tedy slovy úseku napsat dá, jen ne tak, aby vyšel úsek: většina jeho slov zůstane nepoužitá.
-- **Co číslo neříká.** Je to jeden náhodný vyvážený klíč na jazyk, ne nejlepší možný: klíč vybraný tak, aby slova úseku psala co nejvíc jazyka, sonda nehledala (hledá ho čtečka na rukopisu samém, oddíl Rukopis). K větě o počtu písmen na slovo a k „žádné výplni“: homofony na úrovni jednotek slovník nezmenší (každá n-tice písmen potřebuje své slovo), kdežto pevný seznam výstupních slov, ze kterého písař vybírá, ano; číslo říká jen to, že mezi těmito dvěma rukopis vypadá jako to druhé, ne kolik písmen slovo nese.
-- **Pravidlo tvaru plantu.** Do brány jde plant rodiny U, který drží jednotky na slovo do desetiny rukopisu, vynechá nejvýš 1 % písmen a zlomí nejvýš 5 % slov (`shape_fits`, v registraci předem). Přísné pravidlo (jednotky na slovo, typy slov i entropie jednotek do desetiny, `profile_fits`) se zapisuje vedle a v latině ho nesplní žádné členění (ze 76 napsaných buněk čtyř jazyků jedna: ruka 3, chamtivý rozklad po pozici, okcitánština). Sloty neprojdou ani slabším: nerozhodnuté kvůli plantu.
-- Planty do 8. 12. 18:40 psal pisatel jen slovy úseku; jejich sonda síly leží vedle v `plant_own_words.jsonl` a do verdiktu nejde.
+- **What the number says.** If the unit were a letter and the text a language written with a random balanced key, the section would have to have 1.2× to 3.0× more distinct words (hand 2: 1.5× to 3.0×; hand 3: 1.2× to 2.2×) and a 9 to 29 % higher entropy of units (hand 2: 10 to 29 %; hand 3: 9 to 25 %) than it has. A third to nine tenths of the words that Latin (and likewise Italian, Occitan, Middle High German) would need, the section does not have.
+- **Slots.** The prefix slot has a handful of classes and cannot write most letters; two fifths of the words would have to have a different slot pattern than they have, and the words come out a quarter shorter.
+- **The opposite direction** (the scribe may use only the words of the section, takes the longest one that writes the next letters; Latin, `plant_own_words.jsonl`): it writes almost everything, leaves out 0 to 1.7 % of letters (slots up to 4.8 %, canon 6 to 15 %), but uses only 16 to 51 % of the word types of the section (canon 176 and 192 of 1,129, 302 and 316 of 1,925; wheel items 457 to 541 of 1,129 and 843 to 871 of 1,925) and the words come out shorter (canon 1.5 to 1.8 units per word against 4.0; wheel items 1.9 to 2.2 against 2.26 to 2.29). So Latin can be written with the words of the section, just not so that the section comes out: most of its words stay unused.
+- **What the number does not say.** It is one random balanced key per language, not the best possible one: a key chosen so that the words of the section write as much language as possible was not searched by the probe (the reader searches for it on the manuscript itself, section Manuscript). On the sentence about the number of letters per word and "no filler": homophones at the level of units do not shrink the vocabulary (every n-tuple of letters needs its own word), whereas a fixed list of output words from which the scribe chooses does; the number says only that between these two the manuscript looks like the latter, not how many letters a word carries.
+- **Rule for the shape of the plant.** The gate takes a plant of family U that keeps the units per word within a tenth of the manuscript, leaves out at most 1 % of letters and breaks at most 5 % of words (`shape_fits`, in the registration beforehand). The strict rule (units per word, word types and entropy of units within a tenth, `profile_fits`) is written alongside and no division meets it in Latin (of 76 written cells of four languages one: hand 3, greedy decomposition by position, Occitan). Slots do not pass even the weaker one: undecided because of the plant.
+- The plants until 8 Dec 18:40 were written by a writer using only the words of the section; their power probe lies alongside in `plant_own_words.jsonl` and does not go into the verdict.
 
-## Popis bez čtečky: přebytek „ob jedno slovo“ je střídání tříd slov a po rozříznutí `l`-slov zesílí
+## Description without a reader: the every-other-word excess is an alternation of word classes and after cutting the `l`-words it strengthens
 
-`anchors_run.txt` (`unit_run.py anchors`): podíl dvojic slov řádku ve vzdálenosti 1, 2, 3 se stejnou kotvou nebo třídou, proti 500 losům vnitřního pořadí řádku (první a poslední slovo na místě). Pět podob textu (osa `clean`), čtyři míry stejným kódem. V buňce: podíl ob jedno slovo / průměr nuly, z; za středníkem z přímých sousedů. Počet slov (ruka 2: 4481 → 5004 → 3919 → 4367 → 4181 | ruka 3: 5589 → 6022 → 3884 → 4179 → 4062 | f57r + f88v + f66r: 507 → 545 → 418 → 448 → 414); 5 004 u ruky 2 po rozříznutí sedí s počtem vnější čtenářky, řeže se totéž.
+`anchors_run.txt` (`unit_run.py anchors`): the share of pairs of words of a line at distance 1, 2, 3 with the same anchor or class, against 500 draws of the inner order of the line (first and last word in place). Five forms of the text (axis `clean`), four measures by the same code. In a cell: share every other word / mean of the null, z; after the semicolon z of direct neighbors. Word counts (hand 2: 4481 → 5004 → 3919 → 4367 → 4181 | hand 3: 5589 → 6022 → 3884 → 4179 → 4062 | f57r + f88v + f66r: 507 → 545 → 418 → 448 → 414); 5,004 for hand 2 after cutting matches the count of the outer reader, the same cut.
 
-| úsek | míra | jak je | `l` rozříznutá | bez prvních řádků | obojí | obojí, bez slov s lavicí |
+| section | measure | as is | `l` cut | without first lines | both | both, without words with a bench |
 |---|---|---|---|---|---|---|
-| ruka 2 | kotva I429 (kmen N4 i s `y`) | 0,198 / 0,179, z +3,6; sousedé z −2,8 | 0,193 / 0,169, z +4,6; sousedé z −4,7 | 0,196 / 0,179, z +3,1; sousedé z −3,6 | 0,194 / 0,171, z +4,2; sousedé z −4,9 | 0,194 / 0,175, z +3,5; sousedé z −3,4 |
-| ruka 2 | třída, dvě (vysoký znak / `ch`, `sh`) | 0,220 / 0,203, z +3,4; sousedé z −7,8 | 0,219 / 0,195, z +4,8; sousedé z −8,3 | 0,213 / 0,193, z +3,9; sousedé z −7,9 | 0,215 / 0,187, z +5,4; sousedé z −8,1 | 0,205 / 0,185, z +4,1; sousedé z −6,0 |
-| ruka 2 | třída, tři (I429) | 0,372 / 0,353, z +2,8; sousedé z −5,1 | 0,366 / 0,346, z +2,9; sousedé z −6,4 | 0,371 / 0,347, z +3,2; sousedé z −5,5 | 0,369 / 0,343, z +3,7; sousedé z −6,7 | 0,370 / 0,351, z +2,5; sousedé z −4,5 |
-| ruka 2 | kotva čteček (kmen bez `y`) | 0,161 / 0,151, z +2,1; sousedé z +0,2 | 0,140 / 0,131, z +2,3; sousedé z +0,6 | 0,157 / 0,148, z +1,8; sousedé z −0,6 | 0,137 / 0,130, z +1,8; sousedé z −0,0 | 0,145 / 0,140, z +0,9; sousedé z +1,1 |
-| ruka 3 | kotva I429 (kmen N4 i s `y`) | 0,203 / 0,187, z +3,7; sousedé z +2,5 | 0,190 / 0,171, z +4,5; sousedé z +2,6 | 0,200 / 0,181, z +3,6; sousedé z +2,0 | 0,191 / 0,168, z +4,5; sousedé z +1,9 | 0,190 / 0,171, z +3,6; sousedé z +2,6 |
-| ruka 3 | třída, dvě (vysoký znak / `ch`, `sh`) | 0,270 / 0,253, z +3,9; sousedé z −2,1 | 0,260 / 0,241, z +4,2; sousedé z −2,5 | 0,238 / 0,221, z +3,3; sousedé z −1,0 | 0,231 / 0,212, z +3,5; sousedé z −1,4 | 0,231 / 0,214, z +3,0; sousedé z −0,9 |
-| ruka 3 | třída, tři (I429) | 0,393 / 0,372, z +3,1; sousedé z +0,3 | 0,389 / 0,367, z +3,6; sousedé z −0,1 | 0,379 / 0,357, z +2,9; sousedé z +0,8 | 0,382 / 0,356, z +3,6; sousedé z +0,6 | 0,384 / 0,360, z +3,4; sousedé z +0,9 |
-| ruka 3 | kotva čteček (kmen bez `y`) | 0,190 / 0,175, z +3,5; sousedé z +3,9 | 0,171 / 0,155, z +4,1; sousedé z +4,8 | 0,182 / 0,167, z +3,0; sousedé z +3,3 | 0,166 / 0,149, z +3,5; sousedé z +3,9 | 0,169 / 0,155, z +2,8; sousedé z +4,5 |
-| f57r + f88v + f66r | kotva I429 (kmen N4 i s `y`) | 0,227 / 0,219, z +0,5; sousedé z −0,9 | 0,214 / 0,199, z +1,0; sousedé z −1,1 | 0,233 / 0,226, z +0,4; sousedé z −0,2 | 0,216 / 0,205, z +0,6; sousedé z −0,1 | 0,223 / 0,212, z +0,6; sousedé z −0,6 |
-| f57r + f88v + f66r | třída, dvě (vysoký znak / `ch`, `sh`) | 0,284 / 0,263, z +1,3; sousedé z −2,2 | 0,273 / 0,247, z +1,7; sousedé z −2,2 | 0,267 / 0,248, z +1,1; sousedé z −2,5 | 0,261 / 0,238, z +1,4; sousedé z −2,5 | 0,258 / 0,229, z +1,6; sousedé z −2,1 |
-| f57r + f88v + f66r | třída, tři (I429) | 0,403 / 0,375, z +1,4; sousedé z −2,7 | 0,393 / 0,369, z +1,2; sousedé z −2,2 | 0,393 / 0,372, z +0,9; sousedé z −2,7 | 0,391 / 0,363, z +1,3; sousedé z −2,3 | 0,392 / 0,357, z +1,4; sousedé z −1,6 |
-| f57r + f88v + f66r | kotva čteček (kmen bez `y`) | 0,212 / 0,202, z +0,6; sousedé z −1,4 | 0,198 / 0,180, z +1,3; sousedé z −1,6 | 0,220 / 0,208, z +0,8; sousedé z −0,6 | 0,201 / 0,184, z +1,2; sousedé z −0,6 | 0,213 / 0,200, z +0,8; sousedé z −0,8 |
+| hand 2 | anchor I429 (stem N4 also with `y`) | 0.198 / 0.179, z +3.6; neighbors z −2.8 | 0.193 / 0.169, z +4.6; neighbors z −4.7 | 0.196 / 0.179, z +3.1; neighbors z −3.6 | 0.194 / 0.171, z +4.2; neighbors z −4.9 | 0.194 / 0.175, z +3.5; neighbors z −3.4 |
+| hand 2 | class, two (gallows / `ch`, `sh`) | 0.220 / 0.203, z +3.4; neighbors z −7.8 | 0.219 / 0.195, z +4.8; neighbors z −8.3 | 0.213 / 0.193, z +3.9; neighbors z −7.9 | 0.215 / 0.187, z +5.4; neighbors z −8.1 | 0.205 / 0.185, z +4.1; neighbors z −6.0 |
+| hand 2 | class, three (I429) | 0.372 / 0.353, z +2.8; neighbors z −5.1 | 0.366 / 0.346, z +2.9; neighbors z −6.4 | 0.371 / 0.347, z +3.2; neighbors z −5.5 | 0.369 / 0.343, z +3.7; neighbors z −6.7 | 0.370 / 0.351, z +2.5; neighbors z −4.5 |
+| hand 2 | anchor of the readers (stem without `y`) | 0.161 / 0.151, z +2.1; neighbors z +0.2 | 0.140 / 0.131, z +2.3; neighbors z +0.6 | 0.157 / 0.148, z +1.8; neighbors z −0.6 | 0.137 / 0.130, z +1.8; neighbors z −0.0 | 0.145 / 0.140, z +0.9; neighbors z +1.1 |
+| hand 3 | anchor I429 (stem N4 also with `y`) | 0.203 / 0.187, z +3.7; neighbors z +2.5 | 0.190 / 0.171, z +4.5; neighbors z +2.6 | 0.200 / 0.181, z +3.6; neighbors z +2.0 | 0.191 / 0.168, z +4.5; neighbors z +1.9 | 0.190 / 0.171, z +3.6; neighbors z +2.6 |
+| hand 3 | class, two (gallows / `ch`, `sh`) | 0.270 / 0.253, z +3.9; neighbors z −2.1 | 0.260 / 0.241, z +4.2; neighbors z −2.5 | 0.238 / 0.221, z +3.3; neighbors z −1.0 | 0.231 / 0.212, z +3.5; neighbors z −1.4 | 0.231 / 0.214, z +3.0; neighbors z −0.9 |
+| hand 3 | class, three (I429) | 0.393 / 0.372, z +3.1; neighbors z +0.3 | 0.389 / 0.367, z +3.6; neighbors z −0.1 | 0.379 / 0.357, z +2.9; neighbors z +0.8 | 0.382 / 0.356, z +3.6; neighbors z +0.6 | 0.384 / 0.360, z +3.4; neighbors z +0.9 |
+| hand 3 | anchor of the readers (stem without `y`) | 0.190 / 0.175, z +3.5; neighbors z +3.9 | 0.171 / 0.155, z +4.1; neighbors z +4.8 | 0.182 / 0.167, z +3.0; neighbors z +3.3 | 0.166 / 0.149, z +3.5; neighbors z +3.9 | 0.169 / 0.155, z +2.8; neighbors z +4.5 |
+| f57r + f88v + f66r | anchor I429 (stem N4 also with `y`) | 0.227 / 0.219, z +0.5; neighbors z −0.9 | 0.214 / 0.199, z +1.0; neighbors z −1.1 | 0.233 / 0.226, z +0.4; neighbors z −0.2 | 0.216 / 0.205, z +0.6; neighbors z −0.1 | 0.223 / 0.212, z +0.6; neighbors z −0.6 |
+| f57r + f88v + f66r | class, two (gallows / `ch`, `sh`) | 0.284 / 0.263, z +1.3; neighbors z −2.2 | 0.273 / 0.247, z +1.7; neighbors z −2.2 | 0.267 / 0.248, z +1.1; neighbors z −2.5 | 0.261 / 0.238, z +1.4; neighbors z −2.5 | 0.258 / 0.229, z +1.6; neighbors z −2.1 |
+| f57r + f88v + f66r | class, three (I429) | 0.403 / 0.375, z +1.4; neighbors z −2.7 | 0.393 / 0.369, z +1.2; neighbors z −2.2 | 0.393 / 0.372, z +0.9; neighbors z −2.7 | 0.391 / 0.363, z +1.3; neighbors z −2.3 | 0.392 / 0.357, z +1.4; neighbors z −1.6 |
+| f57r + f88v + f66r | anchor of the readers (stem without `y`) | 0.212 / 0.202, z +0.6; neighbors z −1.4 | 0.198 / 0.180, z +1.3; neighbors z −1.6 | 0.220 / 0.208, z +0.8; neighbors z −0.6 | 0.201 / 0.184, z +1.2; neighbors z −0.6 | 0.213 / 0.200, z +0.8; neighbors z −0.8 |
 
-- **Kotva I429 se reprodukuje** (ruka 2 ob jedno 0,198 proti 0,179, z +3,6; sousedé 0,166 proti 0,181) **a předpověď vnější čtenářky platí:** po rozříznutí `l`-slov přebytek ob jedno zesílí (ruka 2 +3,6 → +4,6, dvě třídy +3,4 → +4,8; ruka 3 +3,7 → +4,5 a +3,9 → +4,2) a úbytek u sousedů v ruce 2 také (−2,8 → −4,7). Vyhození prvních řádků odstavců samo nepřidá nic.
-- **Kde přebytek je:** ve střídání tříd slov (kmen s vysokým znakem proti kmeni `ch` / `sh`), ne v místě vysokého znaku na řadě. Kotva I429 dává všem kmenům `ch…y` a `sh…y` totéž místo `y`, chová se tedy jako třída. S kotvou, jak ji berou čtečky této sondy (z kmene bez `y`, holý kmen kotvu nesdílí), zbude u ruky 2 polovina (+2,1) a rozříznutí s ní nehne (+2,3).
-- Ruka 3 má u přímých sousedů přebytek kotvy (kotva I429 z +1,9 až +2,6, kotva čteček +3,3 až +4,8), ne úbytek jako ruka 2. Úsek s f66r: nic nad z +1,7.
-- Do 8. 12. 21:10 stálo v hlášení této sondy, že přebytek po očištění nezesílí; platilo to jen pro kotvu čteček a je to tímto opraveno.
-- **Osa `clean` pro další stavbu:** `unit_common.manuscript(unit, pages, clean)`, `clean` je libovolná sada slov `ljoint` (řez po `l`, pravidlo I374), `nofirst` (první řádek odstavce ven), `nobench` (slova s lavicí ven); vrací text ve tvaru `pair_common.Text`.
+- **The anchor I429 is reproduced** (hand 2 every other word 0.198 against 0.179, z +3.6; neighbors 0.166 against 0.181) **and the prediction of the outer reader holds:** after cutting the `l`-words the every-other-word excess strengthens (hand 2 +3.6 → +4.6, two classes +3.4 → +4.8; hand 3 +3.7 → +4.5 and +3.9 → +4.2) and so does the deficit at neighbors in hand 2 (−2.8 → −4.7). Throwing out the first lines of paragraphs adds nothing by itself.
+- **Where the excess is:** in the alternation of word classes (a stem with a gallows against a stem `ch` / `sh`), not in the place of the gallows on the row. The anchor I429 gives all stems `ch…y` and `sh…y` the same place `y`, so it behaves as a class. With the anchor as the readers of this probe take it (from the stem without `y`, a bare stem does not share an anchor), half is left for hand 2 (+2.1) and the cut does not move it (+2.3).
+- Hand 3 has an excess of the anchor at direct neighbors (anchor I429 from z +1.9 to +2.6, anchor of the readers +3.3 to +4.8), not a deficit as hand 2. Section with f66r: nothing above z +1.7.
+- Until 8 Dec 21:10 the report of this probe said that the excess does not strengthen after cleaning; that held only for the anchor of the readers and is corrected by this.
+- **Axis `clean` for further construction:** `unit_common.manuscript(unit, pages, clean)`, `clean` is an arbitrary set of the words `ljoint` (cut after `l`, rule I374), `nofirst` (first line of the paragraph out), `nobench` (words with a bench out); it returns the text in the shape `pair_common.Text`.
 
-## Čím se to liší od změřeného
+## How it differs from what was measured
 
-| co | co četlo | čím se liší |
+| what | what it read | how it differs |
 |---|---|---|
-| I398, `2026-11-24_wordwise_units` | každá jednotka kánonu = písmeno, JEDNA společná mapa, 8 stran (2 866 slov), nuly `inside` a `chain`, jedno semínko | bez mapy po pozici, bez klíče po úseku, hledání se startem 6 bitů, jiné nuly; brána C + E tam je |
-| I430, `2026-12-08_two_letters_per_word` | dvě půlky slova (kmen \| úprava), dvě mapy | dvě písmena, ne jednotky; tři sloty ani položky kola nemá |
-| I423, `2026-12-07_section_setting_reader` | posun nebo režim po úseku | jedno písmeno na slovo (kotva + posun úpravy) |
-| I419, I421, I422 | třída slova, úpravy k slov, kotva + posun → 1 písmeno | jedno písmeno na slovo nebo na víc slov |
-| I366, I367 | autoklíč na otevřené písmeno před, pořadí abecedy ze seznamu | skrytý stav (písmeno před), ne krok pozorovatelné kotvy slova |
-| I428 (rodiny A, B, S), I429 | běh slov na téže kotvě = písmeno; kotva + posun z úprav k slov; popis „stejná kotva ob jedno“ | běh je jen krok 0; hodnotu kroku mezi slovy nečte žádná |
-| A15, I412 | popis: počty `e` a `i` mezi sousedy nekrokují; úprava unese 1,8 až 1,9 bitu | o kroku kotvy kmene neříkají nic |
-| I146 | pevný krok +1 po řadě mezi PRVNÍMI JEDNOTKAMI sousedních slov; podíl dvojic s d = 1 proti nulám | ptá se, jestli je jedna hodnota kroku častější; tady je každá ze 17 hodnot kroku písmeno, kotva je z kmene (ne první jednotka) a soudí se čtení (C, E) |
-| I338, `2026-11-18_move_reader` | symbol textu (řez slova) značí posun po řadě, otevřené písmeno je SKRYTÉ místo, kam se došlo; tabulka [posun][symbol] učená EM, 8 stran | tam je krok skrytý a učí se tabulkou; tady je krok vidět (rozdíl dvou kotev na řadě) a písmeno je krok sám |
-| I404, `2026-11-25_ring1_word_order` | začátky sousedních slov jako chůze po sousedních položkách PRSTENCE 1 (stojí nebo o jednu); brána před stavbou | prstenec 1 a jen kroky 0 a 1; tady řada prstence 2 a libovolný krok mod 17 jako písmeno |
-| I411, `2026-12-04_carrier_stem_walk` | kmeny sousedních slov jako chůze po sousedních položkách kteréhokoli prstence (stojí nebo o jednu); brána před stavbou | položky prstenců a jen kroky 0 a 1, bez čtení; tady místo znaku na řadě sedmnácti, každý krok písmeno, plant a brána C + E |
-| `positional_slot_decoder.py` (mimo `main`) | tři poziční abecedy (začátek, střed, konec), abeceda 20 znaků, vlastní skóre čtyřgramu jako z, 10 losů, f66r, f76r a ~1 000 slov | bez C + E, bez 17 písmen, bez registrace |
-| `per_page_unit_decoder.py` (mimo `main`) | jednotky kánonu nebo kusy (`qo`, běh `e`, koncové `dy`), nejvýš 28 druhů (vzácné v jednom koši), VLASTNÍ KLÍČ NA STRÁNKU: liché řádky učení, sudé čtení; a krok po jednotkách po prstenci 2 | viz níž |
-| `disc_offset_unrotator.py` (mimo `main`) | krok `(pos_t − pos_t−1) mod 17` mezi celými slovy, vlastní pravidlo kotvy, vlastní skóre jako z, 12 losů, 289 až 1 000 slov | bez C + E, bez kotev `tall` / `first` / `last`, bez kroku ob jedno, bez holého kmene s hledaným místem |
+| I398, `2026-11-24_wordwise_units` | every unit of the canon = letter, ONE common map, 8 pages (2,866 words), nulls `inside` and `chain`, one seed | without a map per position, without a key per section, search with a start of 6 bits, other nulls; the gate C + E is there |
+| I430, `2026-12-08_two_letters_per_word` | two halves of the word (stem \| edit), two maps | two letters, not units; it has neither three slots nor wheel items |
+| I423, `2026-12-07_section_setting_reader` | shift or regime per section | one letter per word (anchor + shift of the edit) |
+| I419, I421, I422 | word class, edits of k words, anchor + shift → 1 letter | one letter per word or per several words |
+| I366, I367 | autokey on the open letter before, order of the alphabet from a list | a hidden state (the letter before), not a step of the observable anchor of the word |
+| I428 (families A, B, S), I429 | run of words on the same anchor = letter; anchor + shift from the edits of k words; description "the same anchor every other word" | the run is only step 0; the value of the step between words is read by none |
+| A15, I412 | description: counts of `e` and `i` between neighbors do not step; the edit carries 1.8 to 1.9 bits | they say nothing about the step of the stem anchor |
+| I146 | fixed step +1 along the row between the FIRST UNITS of neighboring words; share of pairs with d = 1 against nulls | asks whether one value of the step is more frequent; here every one of the 17 values of the step is a letter, the anchor is from the stem (not the first unit) and the reading (C, E) is judged |
+| I338, `2026-11-18_move_reader` | a symbol of the text (cut of the word) marks a shift along the row, the open letter is the HIDDEN place reached; a table [shift][symbol] learned by EM, 8 pages | there the step is hidden and learned by a table; here the step is visible (the difference of two anchors on the row) and the letter is the step itself |
+| I404, `2026-11-25_ring1_word_order` | beginnings of neighboring words as a walk along neighboring items of RING 1 (stands or one step); gate before construction | ring 1 and only steps 0 and 1; here the row of ring 2 and an arbitrary step mod 17 as a letter |
+| I411, `2026-12-04_carrier_stem_walk` | stems of neighboring words as a walk along neighboring items of any ring (stands or one step); gate before construction | items of the rings and only steps 0 and 1, without reading; here the place of the sign on the row of seventeen, every step a letter, plant and gate C + E |
+| `positional_slot_decoder.py` (outside `main`) | three positional alphabets (beginning, middle, end), alphabet of 20 signs, own score of the four-gram as z, 10 draws, f66r, f76r and ~1,000 words | without C + E, without 17 letters, without registration |
+| `per_page_unit_decoder.py` (outside `main`) | units of the canon or pieces (`qo`, run of `e`, final `dy`), at most 28 kinds (rare ones in one bin), OWN KEY PER PAGE: odd lines training, even reading; and a step by units along ring 2 | see below |
+| `disc_offset_unrotator.py` (outside `main`) | step `(pos_t − pos_t−1) mod 17` between whole words, own anchor rule, own score as z, 12 draws, 289 to 1,000 words | without C + E, without anchors `tall` / `first` / `last`, without the every-other-word step, without a bare stem with a searched place |
 
-**Co přesně počítá `per_page_unit_decoder.py`** (čteno z kódu): mapu mnoho-na-jedno hledá `many_to_one.search` se startem žíhání 6 bitů na lichých řádcích jedné strany, sudé řádky čte a u latiny je pouští přes `decrypt.Reading`, `decrypt.solve(shifts=False)` a `decrypt.segment`, tedy C i E přes baterii počítá. Nuly jsou `line` (vnitřní slova řádku zamíchaná) a Markovův řetěz dvojic jednotek, výchozích 12 losů, soud přes z (počet losů pod textem tiskne jen u plantu). Registraci, pravidlo „nad všemi losy“ ani uložený výpis nemá; čísla jsou jen v `remotefox/remotefox_otoceni_a_uprava.md`: rukopis z −2,25 až +1,0, jednostránkový plant z +5 až +17,8. Věta v README výsledku I430 „bez brány C + E“ tedy přesná není: C a E tam jsou, chybí pravidlo brány, 20 losů a registrace.
+**What exactly `per_page_unit_decoder.py` computes** (read from the code): the many-to-one map is searched by `many_to_one.search` with an annealing start of 6 bits on the odd lines of one page, the even lines it reads and for Latin runs them through `decrypt.Reading`, `decrypt.solve(shifts=False)` and `decrypt.segment`, so it does compute C and E through the battery. The nulls are `line` (inner words of the line shuffled) and a Markov chain of pairs of units, default 12 draws, judged by z (the count of draws below the text it prints only for the plant). It has no registration, no "above all draws" rule and no stored printout; the numbers are only in `remotefox/remotefox_otoceni_a_uprava.md`: manuscript from −2.25 to +1.0, a one-page plant from +5 to +17.8. The sentence in the README of result I430 "without the gate C + E" is therefore not exact: C and E are there, what is missing is the gate rule, 20 draws and the registration.
 
-## Jak se čte
+## How it is read
 
-- **Text** z `box.sources`, první čtení slova. Ruka 2 f75r až f80v, ruka 3 f103r až f108v (12 a 6 stran, liché strany učení, sudé odložené); úsek f57r + f88v → f66r (učí se f57r a f88v, čte f66r) a obráceně.
-- **Členění slova na jednotky (U).** `canon`: jednotky kánonu, jak jsou. `slots`: předpona \| hlava \| běh `e` a konec (`edit_digits.split_prefix`, `split_ending`), prázdný slot nenese nic. `fewest`: nejméně kusů, každý běh znaků uvnitř jedné položky prstenců 1, 3, 4 (pravidlo `box.wheel.windows.fewest`; znak, který v žádné položce není, je kus sám). `greedy`: tytéž kusy zleva, vždy nejdelší. `pairs`: jednotky kánonu po dvou zleva, lichá poslední sama. Každá jednotka má pozici: první / vnitřní / poslední (u slotů slot).
-- **Mapy.** `one`: jedna mapa jednotka → písmeno; `position`: vlastní mapa pro každou pozici do téže abecedy (kanál homofonů zvlášť pro pozici, `many_to_one_groups`).
-- **Klíč.** `text`: jeden na úsek, dvoustupňové hledání s horkým startem. `page`: vlastní klíč pro každou stránku, liché řádky učení, sudé čtení (tvar její sondy). `shift`: písmeno = abeceda[(místo(jednotka) + s(úsek)) mod 17], úsek je stránka nebo odstavec; sčítací klíč (`additive_key`) ze dvou startů, lepší podle skóre učicí části (přímé žíhání z 300 bitů; volná písmena tříd, napasování a dožíhání); s odloženého úseku se hledá z úseku samého při zmrazeném klíči (`section_key.settled`). `modes`: M = 2 nebo 3 mapy, úsek psaný jednou; největší úsek dá mapu, úseky, které pod ní čtou nejlíp, si ji vezmou, pak mapy a módy střídavě.
-- **Rodina K.** Kotva kmene N4 na řadě (`stem_runs`: `tall` / `first` / `last`), L_i = abeceda[(pos(w_i) − pos(w_i−lag)) mod 17], lag 1 nebo 2; krok přes konec řádku ano / ne (přes konec stránky nikdy). Kmen bez znaku řady: `own` = hledané místo pro každý první znak takových kmenů (`ch`, `sh`, znak rodiny `a`, lavice), `break` = slovo nenese nic a řetěz láme. `edit`: navíc hledaný posun pro každou úpravu slova i. Klíč je sčítací nad řádky [místo slova i, šestnáctkrát místo slova i − lag, úprava]: šestnáctkrát místo je minus to místo mod 17, takže místo holého kmene je JEDNO číslo na obou stranách kroku. Když není co hledat (`break`, bez úpravy), čtečka klíč nemá a čte všechny stránky.
-- **Konec je baterie** (`spoj_common.judged`): přečtená písmena jako `decrypt.Reading` (úsek = stránka, nepřečtená jednotka je skluz), `decrypt.solve(shifts=False)`, `decrypt.segment`.
-- **Přečteno** = C i E nad všemi 20 losy každé nuly osy; pohled jde na rukopis, jen když plant projde v každé jednotce délky pod oběma semínky hledání.
-- **Nula `items` místo `matched`.** `box.wheel.dealt_items` s `matched` rozdává celé položky mezi místa prstence; rozklad slova na kusy položek na místě položky nezávisí, takže by nula byla text sám. Tady se znaky položek prstenců 1, 3, 4 rozdají mezi položky a každá položka drží délku.
+- **Text** from `box.sources`, first reading of the word. Hand 2 f75r to f80v, hand 3 f103r to f108v (12 and 6 pages, odd pages training, even held out); section f57r + f88v → f66r (f57r and f88v are learned, f66r read) and the other way round.
+- **Division of the word into units (U).** `canon`: the units of the canon as they are. `slots`: prefix \| head \| run of `e` and ending (`edit_digits.split_prefix`, `split_ending`), an empty slot carries nothing. `fewest`: fewest pieces, each run of signs inside one item of rings 1, 3, 4 (rule `box.wheel.windows.fewest`; a sign that is in no item is a piece by itself). `greedy`: the same pieces from the left, always the longest. `pairs`: units of the canon by twos from the left, an odd last one alone. Every unit has a position: first / inner / last (for slots the slot).
+- **Maps.** `one`: one map unit → letter; `position`: own map for every position into the same alphabet (channel of homophones separately per position, `many_to_one_groups`).
+- **Key.** `text`: one per section, two-stage search with a hot start. `page`: own key for every page, odd lines training, even reading (the shape of its probe). `shift`: letter = alphabet[(place(unit) + s(section)) mod 17], the section is a page or a paragraph; additive key (`additive_key`) from two starts, the better by the score of the training part (direct annealing from 300 bits; free letters of the classes, fitting and finishing annealing); for a held-out section it is searched from the section itself with the key frozen (`section_key.settled`). `modes`: M = 2 or 3 maps, a section written once; the largest section gives a map, the sections that read best under it take it, then maps and modes alternately.
+- **Family K.** Anchor of stem N4 on the row (`stem_runs`: `tall` / `first` / `last`), L_i = alphabet[(pos(w_i) − pos(w_i−lag)) mod 17], lag 1 or 2; step across the end of the line yes / no (across the end of the page never). A stem without a sign of the row: `own` = a searched place for every first sign of such stems (`ch`, `sh`, sign of the family `a`, bench), `break` = the word carries nothing and breaks the chain. `edit`: in addition a searched shift for every edit of word i. The key is additive over the rows [place of word i, sixteen times the place of word i − lag, edit]: sixteen times the place is minus that place mod 17, so the place of a bare stem is ONE number on both sides of the step. When there is nothing to search (`break`, without the edit) the reader has no key and reads all pages.
+- **The end is the battery** (`spoj_common.judged`): the letters read as `decrypt.Reading` (section = page, an unread unit is a slip), `decrypt.solve(shifts=False)`, `decrypt.segment`.
+- **Read** = C and E above all 20 draws of every null of the axis; a view goes to the manuscript only when the plant passes in every length unit under both search seeds.
+- **Null `items` instead of `matched`.** `box.wheel.dealt_items` with `matched` deals whole items among the places of a ring; the decomposition of a word into pieces of items does not depend on the place of the item, so the null would be the text itself. Here the signs of the items of rings 1, 3, 4 are dealt among the items and every item keeps its length.
 
 
-## Plant a brána
+## Plant and gate
 
-Plant: latina psaná týmž pravidlem na tvar úseku, bez výplně, bez chyb písaře. Rodina U po jednotkách (oddíl o slovníku výš), rodina K slovy úseku: písař bere slovo, jehož kotva udělá krok, který písmeno žádá; písmeno, které z daného místa žádné slovo nenapíše, se vynechá.
+Plant: Latin written by the same rule to the shape of the section, without filler, without scribal errors. Family U by units (section on the vocabulary above), family K with the words of the section: the scribe takes the word whose anchor makes the step that the letter asks for; a letter that no word can write from the given place is left out.
 
-**Profil plantu rodiny K proti rukopisu** (`profiles_run.txt`, ruka 2, 12 stran, `tall`): nejčastější kotva má v rukopise 35 % slov s kotvou (`k`), v plantu 12 %; kotvy stojí na 10 ze 17 míst řady. S holým kmenem jako zlomem nejde napsat 24 až 39 % písmen otevřeného textu (plant je děravá latina: C −3,8 až −4,4 proti −3,2 až −3,5 s holým kmenem jako hledaným místem, kde se vynechá 0 až 6 %). Krok jako písmeno tedy žádá, aby kotvy byly po řadě rozložené zhruba rovnoměrně (náhodná procházka po 17 místech), a rukopis je má na `k` nahuštěné: plant to dohání slovy, která rukopis používá zřídka.
+**Profile of the plant of family K against the manuscript** (`profiles_run.txt`, hand 2, 12 pages, `tall`): the most frequent anchor has in the manuscript 35 % of the words with an anchor (`k`), in the plant 12 %; the anchors stand on 10 of 17 places of the row. With a bare stem as a break, 24 to 39 % of the letters of the plaintext cannot be written (the plant is a gappy Latin: C −3.8 to −4.4 against −3.2 to −3.5 with a bare stem as a searched place, where 0 to 6 % are left out). A step as a letter therefore requires the anchors to be spread along the row roughly evenly (a random walk over 17 places), and the manuscript has them concentrated on `k`: the plant makes up for it with words that the manuscript uses rarely.
 
-Brána (`gate_run.txt`, `plant_summary_run.txt`; pohled = osa × délka; přečten = C i E nad všemi 20 losy každé nuly, v každé jednotce délky, pod oběma semínky):
+Gate (`gate_run.txt`, `plant_summary_run.txt`; view = axis × length; read = C and E above all 20 draws of every null, in every length unit, under both seeds):
 
-| | pohledů | plant drží tvar | prošlo sondou síly (`line`) | přečteno, semínko 1 | přečteno oběma | na rukopis |
+| | views | plant keeps the shape | passed the power probe (`line`) | read, seed 1 | read by both | to the manuscript |
 |---|---|---|---|---|---|---|
-| K, 12 stran, holý kmen = hledané místo | 12 | | 12 | 12 | 12 | 12 |
-| K, 12 stran, holý kmen = zlom | 12 | | 12 | 9 | 8 | 8 |
-| K, 12 stran, očištěný text (krok ob slovo 30, od slova před 6) | 36 | | 33 | 32 | 31 | 31 |
-| K, 12 stran, s posunem z úpravy | 6 | | 3 | 3 | 3 | 0 (strop jádro-hodin) |
-| K, 6 stran | 24 | | 22 | 19 | 17 | 17 |
-| K, úsek s f66r, oba směry (i očištěný) | 132 | | 33 | 26 | 13 | 13 |
-| U, 12 stran | 45 | 26 | 29 | 15 | 14 | 13 (kánon s jedním klíčem mimo rozsah) |
-| U, 6 stran | 15 | 9 | 10 | 6 | 6 | 6 |
-| U, úsek s f66r, oba směry | 50 | 31 | 13 | 3 | 0 | 0 |
+| K, 12 pages, bare stem = searched place | 12 | | 12 | 12 | 12 | 12 |
+| K, 12 pages, bare stem = break | 12 | | 12 | 9 | 8 | 8 |
+| K, 12 pages, cleaned text (every-other-word step 30, from the word before 6) | 36 | | 33 | 32 | 31 | 31 |
+| K, 12 pages, with the shift from the edit | 6 | | 3 | 3 | 3 | 0 (core-hours ceiling) |
+| K, 6 pages | 24 | | 22 | 19 | 17 | 17 |
+| K, section with f66r, both directions (also cleaned) | 132 | | 33 | 26 | 13 | 13 |
+| U, 12 pages | 45 | 26 | 29 | 15 | 14 | 13 (canon with one key out of range) |
+| U, 6 pages | 15 | 9 | 10 | 6 | 6 | 6 |
+| U, section with f66r, both directions | 50 | 31 | 13 | 3 | 0 | 0 |
 
-- **Přečtené planty:** K s hledaným místem holého kmene C −3,16 až −3,51, E 0,48 až 0,82, klíč zpět 0,99 až 1,00; U položky kola, dvojznaky po pozici a kánon s módy na 12 stranách C −3,14 až −3,39, E 0,72 až 0,83, zpět 0,94 až 1,00 (na 6 stranách C −3,25 až −3,49, E 0,65 až 0,79, zpět 0,90 až 0,98); vlastní klíč na stránku (tvar její sondy) projde u kánonu (C −3,27 až −3,31, zpět 0,99) a u nejlevnějšího rozkladu jen těsně (C −3,84 až −3,98, zpět 0,58 až 0,71).
-- **Nerozhodnuté, hledání** (nalezený klíč má na učicí části horší skóre než zasazený): posun po úseku u slotů, dvojznaků, nejlevnějšího rozkladu (kromě ruky 2 po stránce) a chamtivého rozkladu po odstavci (13 z 20 buněk na 12 stranách, rozdíl 0,3 až 1,0 bitu na písmeno; u kánonu se klíč vrátí a pohled je nerozhodnutý kvůli plantu ruky 2, který vynechá přes 1 % písmen); módy po odstavci a M = 3 u dvojznaků a slotů; polovina buněk kroku s posunem z úpravy.
-- **Nerozhodnuté, mez** (nalezený klíč má skóre stejné nebo lepší než zasazený, a plant se nečte): jednotky na úseku s f66r (text klíč o stovkách tříd neurčí), klíč na stránku na 6 stranách a u dvojznaků.
-- **Nerozhodnuté, plant:** sloty (tvar nedrží, oddíl o slovníku), u kánonu a dvojznaků ty osy, kde plant vynechá přes 1 % písmen nebo zlomí přes 5 % slov.
-- Druhé semínko odstavilo 2 pohledy K na 12 stranách, 2 na 6 stranách, 13 na úseku s f66r a 1 pohled U na 12 stranách a 3 na úseku s f66r. Sloupce „přečteno“ u rodiny U počítají jen pohledy, jejichž plant drží tvar.
+- **Read plants:** K with a searched place of the bare stem C −3.16 to −3.51, E 0.48 to 0.82, key read back 0.99 to 1.00; U wheel items, digraphs by position and canon with modes on 12 pages C −3.14 to −3.39, E 0.72 to 0.83, read back 0.94 to 1.00 (on 6 pages C −3.25 to −3.49, E 0.65 to 0.79, read back 0.90 to 0.98); own key per page (the shape of its probe) passes for the canon (C −3.27 to −3.31, read back 0.99) and for the cheapest decomposition only barely (C −3.84 to −3.98, read back 0.58 to 0.71).
+- **Undecided, search** (the found key has a worse score on the training part than the planted one): shift per section for slots, digraphs, the cheapest decomposition (except hand 2 per page) and the greedy decomposition per paragraph (13 of 20 cells on 12 pages, difference 0.3 to 1.0 bits per letter; for the canon the key returns and the view is undecided because of the plant of hand 2, which leaves out over 1 % of letters); modes per paragraph and M = 3 for digraphs and slots; half of the cells of the step with the shift from the edit.
+- **Undecided, limit** (the found key has the same or a better score than the planted one, and the plant is not read): units on the section with f66r (the text does not determine a key of hundreds of classes), key per page on 6 pages and for digraphs.
+- **Undecided, plant:** slots (the shape does not hold, section on the vocabulary), for the canon and digraphs those axes where the plant leaves out over 1 % of letters or breaks over 5 % of words.
+- The second seed knocked out 2 views of K on 12 pages, 2 on 6 pages, 13 on the section with f66r and 1 view of U on 12 pages and 3 on the section with f66r. The columns "read" for family U count only the views whose plant keeps the shape.
 
-## Křížová kontrola slepé skvrny
+## Cross check of the blind spot
 
-12 stran, proti nule `line` (`plant_summary_run.txt`); C textu / medián C nuly, v závorce kolik z 20 losů je pod textem v C a v E. Přečteno = 20 a 20.
+12 pages, against the null `line` (`plant_summary_run.txt`); C of the text / median C of the null, in parentheses how many of 20 draws are below the text in C and in E. Read = 20 and 20.
 
-| plant psaný | čtečka | ruka 2 | ruka 3 | |
+| plant written | reader | hand 2 | hand 3 | |
 |---|---|---|---|---|
-| po jednotkách, kánon | táž | −3,15 / −3,67 (20, 20) | −3,16 / −3,72 (20, 20) | přečteno |
-| po jednotkách, položky kola | táž | −3,23 / −4,08 (20, 20) | −3,20 / −4,20 (20, 20) | přečteno |
-| po jednotkách, sloty | táž | −3,48 / −4,54 (20, 20) | −3,50 / −4,41 (20, 20) | přečteno (plant tvar nedrží) |
-| po jednotkách, kánon | kmen → písmeno / kotva + posun / dvě písmena (I430) | −3,94 (15, 5) / −4,67 (16, 5) / −3,40 (4, 16) | −4,02 (3, 19) / −4,80 (14, 15) / −3,47 (4, 13) | nepřečteno |
-| po jednotkách, položky kola | kmen → písmeno / kotva + posun / dvě písmena | −4,47 (1, 16) / −4,96 (2, 4) / −3,73 (16, 7) | −4,44 (5, 16) / −4,96 (3, 8) / −3,92 (0, 9) | nepřečteno |
-| po jednotkách, sloty | kmen → písmeno / kotva + posun / dvě písmena | −4,64 (20, 12) / −4,76 (20, 18) / −3,85 (5, 4) | −4,69 (10, 20) / −4,89 (15, 0) / −3,82 (19, 9) | nepřečteno |
-| jedním písmenem (kotva + posun) | kánon / sloty / položky kola | −3,42 (19, 13) / −4,03 (0, 18) / −3,91 (5, 4) | −3,93 (4, 1) / −3,94 (13, 1) / −4,00 (16, 19) | nepřečteno |
-| dvěma písmeny (kmen, úprava) | kánon / sloty / položky kola | −3,72 (4, 17) / −3,82 (4, 5) / −3,69 (20, 19) | −3,67 (16, 13) / −3,84 (7, 15) / −3,90 (16, 14) | nepřečteno (nejtěsněji položky kola, ruka 2: E nad 19 z 20) |
+| by units, canon | the same | −3.15 / −3.67 (20, 20) | −3.16 / −3.72 (20, 20) | read |
+| by units, wheel items | the same | −3.23 / −4.08 (20, 20) | −3.20 / −4.20 (20, 20) | read |
+| by units, slots | the same | −3.48 / −4.54 (20, 20) | −3.50 / −4.41 (20, 20) | read (plant does not keep the shape) |
+| by units, canon | stem → letter / anchor + shift / two letters (I430) | −3.94 (15, 5) / −4.67 (16, 5) / −3.40 (4, 16) | −4.02 (3, 19) / −4.80 (14, 15) / −3.47 (4, 13) | unread |
+| by units, wheel items | stem → letter / anchor + shift / two letters | −4.47 (1, 16) / −4.96 (2, 4) / −3.73 (16, 7) | −4.44 (5, 16) / −4.96 (3, 8) / −3.92 (0, 9) | unread |
+| by units, slots | stem → letter / anchor + shift / two letters | −4.64 (20, 12) / −4.76 (20, 18) / −3.85 (5, 4) | −4.69 (10, 20) / −4.89 (15, 0) / −3.82 (19, 9) | unread |
+| by one letter (anchor + shift) | canon / slots / wheel items | −3.42 (19, 13) / −4.03 (0, 18) / −3.91 (5, 4) | −3.93 (4, 1) / −3.94 (13, 1) / −4.00 (16, 19) | unread |
+| by two letters (stem, edit) | canon / slots / wheel items | −3.72 (4, 17) / −3.82 (4, 5) / −3.69 (20, 19) | −3.67 (16, 13) / −3.84 (7, 15) / −3.90 (16, 14) | unread (closest wheel items, hand 2: E above 19 of 20) |
 
-Text psaný po jednotkách čtečky jednoho ani dvou písmen na slovo nevidí a naopak; žádná křížená buňka nestojí nad všemi 20 losy v C i v E.
+A text written by units is not seen by the readers of one or two letters per word, and the other way round; no crossed cell stands above all 20 draws in C and in E.
 
-## Rukopis
+## Manuscript
 
-`verdict_run.txt`, `manuscript_run.txt`. Registrace `f20728e1…` (`registration.json`) před prvním čtením rukopisu, s pravidlem tvaru plantu, rozsahem a předpovědí „nečte žádný pohled“. 100 pohledů, 374 buněk (pohled × jednotka délky × 2 semínka), každá se všemi nulami osy po 20 losech.
+`verdict_run.txt`, `manuscript_run.txt`. Registration `f20728e1…` (`registration.json`) before the first reading of the manuscript, with the rule for the shape of the plant, the range and the prediction "no view reads". 100 views, 374 cells (view × length unit × 2 seeds), each with all nulls of the axis at 20 draws.
 
-| | pohledů | buněk | C rukopisu | E rukopisu | C nad všemi 20 losy (buněk) | C i E nad všemi 20 losy | medián z (C) |
+| | views | cells | C of the manuscript | E of the manuscript | C above all 20 draws (cells) | C and E above all 20 draws | median z (C) |
 |---|---|---|---|---|---|---|---|
-| K, text jak je (12 a 6 stran, úsek s f66r) | 42 | 158 | −3,84 až −4,95 | 0,13 až 0,55 | `line` 23, `r2_order` 4 | `line` 0, `r2_order` 0 | +0,4 a −0,1 |
-| K, očištěný text, krok ob slovo | 34 | 122 | −3,94 až −5,01 | 0,15 až 0,53 | `line` 33, `r2_order` 2 | `line` 3, `r2_order` 0 | +1,0 a −0,2 |
-| K, očištěný text, krok od slova před | 5 | 18 | −3,98 až −4,66 | 0,29 až 0,53 | `line` 5, `r2_order` 0 | 0 | +0,6 a −0,1 |
-| U (položky kola, dvojznaky, kánon s klíčem po úseku) | 19 | 76 | −3,42 až −4,45 | 0,39 až 0,62 | `line` 21, `adjust` 6, `slots` 76, `sections` 1 z 24, `items` 0 z 52 | `line` 4, `adjust` 1, `slots` 67, `sections` 1, `items` 0 | `line` +1,1; `adjust` +0,4; `slots` +11,4; `items` −1,2 |
+| K, text as is (12 and 6 pages, section with f66r) | 42 | 158 | −3.84 to −4.95 | 0.13 to 0.55 | `line` 23, `r2_order` 4 | `line` 0, `r2_order` 0 | +0.4 and −0.1 |
+| K, cleaned text, every-other-word step | 34 | 122 | −3.94 to −5.01 | 0.15 to 0.53 | `line` 33, `r2_order` 2 | `line` 3, `r2_order` 0 | +1.0 and −0.2 |
+| K, cleaned text, step from the word before | 5 | 18 | −3.98 to −4.66 | 0.29 to 0.53 | `line` 5, `r2_order` 0 | 0 | +0.6 and −0.1 |
+| U (wheel items, digraphs, canon with a key per section) | 19 | 76 | −3.42 to −4.45 | 0.39 to 0.62 | `line` 21, `adjust` 6, `slots` 76, `sections` 1 of 24, `items` 0 of 52 | `line` 4, `adjust` 1, `slots` 67, `sections` 1, `items` 0 | `line` +1.1; `adjust` +0.4; `slots` +11.4; `items` −1.2 |
 
-- **Přečteno 0 ze 100 pohledů, 0 z 374 buněk.** Nejblíž: ruka 2, krok ob slovo, `tall`, holý kmen = místo, `l`-slova rozříznutá, semínko 2: C nad 20 losy `line` a 18 `r2_order`, E nad 20 a 19 (C −4,67; planty kroku s hledaným místem −3,1 až −3,5); pod semínkem 1 a v ruce 3 pravidlo nesplní.
-- **Očištění nepomohlo čtení.** Krok ob slovo přes řádky, 12 stran, C nad všemi 20 losy `line` / `r2_order` (buněk): text jak je 5 / 2 z 20; `l` rozříznutá 10 / 0 z 24; bez prvních řádků 3 / 1 z 16; obojí 7 / 0 z 20; obojí bez slov s lavicí (přepnutí taktu) 3 / 0 z 24; obojí s lavicí jako resetem 10 / 0 z 24. Medián z v C proti `line` +0,5 až +1,5, proti `r2_order` −0,5 až +0,1 ve všech šesti podobách; v E kolem nuly. Rozříznutí `l`-slov tedy přidá proti zamíchanému řádku (stejně jako v popisu bez čtečky), proti přeházené řadě nic.
-- Planty týchž pohledů: K s hledaným místem C −3,16 až −3,51, U na 12 stranách −3,14 až −3,39; rukopis leží pod plantem téhož pohledu o 0,17 až 1,09 bitu na písmeno (U) a o −0,06 až 1,88 (K; planty s holým kmenem jako zlomem jsou děravá latina), mezi svými nulami.
+- **Read 0 of 100 views, 0 of 374 cells.** Closest: hand 2, every-other-word step, `tall`, bare stem = place, `l`-words cut, seed 2: C above 20 draws of `line` and 18 of `r2_order`, E above 20 and 19 (C −4.67; plants of the step with a searched place −3.1 to −3.5); under seed 1 and in hand 3 it does not meet the rule.
+- **Cleaning did not help the reading.** Every-other-word step across lines, 12 pages, C above all 20 draws of `line` / `r2_order` (cells): text as is 5 / 2 of 20; `l` cut 10 / 0 of 24; without first lines 3 / 1 of 16; both 7 / 0 of 20; both without words with a bench (switch of the beat) 3 / 0 of 24; both with a bench as a reset 10 / 0 of 24. Median z in C against `line` +0.5 to +1.5, against `r2_order` −0.5 to +0.1 in all six forms; in E around zero. Cutting the `l`-words therefore adds against a shuffled line (just as in the description without a reader), against a shuffled row nothing.
+- Plants of the same views: K with a searched place C −3.16 to −3.51, U on 12 pages −3.14 to −3.39; the manuscript lies below the plant of the same view by 0.17 to 1.09 bits per letter (U) and by −0.06 to 1.88 (K; plants with a bare stem as a break are a gappy Latin), among its nulls.
 
-## Ukázka
+## Demonstration
 
-`show_f66r_step_two_words_run.txt`: krok ob slovo, `tall`, holý kmen = místo, text očištěný (`ljoint nofirst`), klíč hledaný na f57r a f88v, čtená f66r. Místa řady od 1.
+`show_f66r_step_two_words_run.txt`: every-other-word step, `tall`, bare stem = place, cleaned text (`ljoint nofirst`), key searched on f57r and f88v, f66r read. Places of the row from 1.
 
 ```
-f66r.54 (odložená strana)
-   qokeeody     místo 7     -> a
-   qokeody      místo 7     -> f
-   qokeody      místo 7     -> a
-   qokar        místo 7     -> a
-   sheky        místo 7     -> a
-   qokeeody     místo 7     -> a
-   okedy        místo 7     -> a
-   kodary       místo 7     -> a
+f66r.54 (held-out page)
+   qokeeody     place 7     -> a
+   qokeody      place 7     -> f
+   qokeody      place 7     -> a
+   qokar        place 7     -> a
+   sheky        place 7     -> a
+   qokeeody     place 7     -> a
+   okedy        place 7     -> a
+   kodary       place 7     -> a
 
-f57r.3 až f57r.5 (učicí strana; f57r.6 je první řádek druhého odstavce a osa `nofirst` ho bere jako nastavení, takže v úseku není)
-   f57r.3  qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody   místa 7 7 7 - 7 16 16 7    t l a m a b u c
-   f57r.4  dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s  místa 3 16 16 11 1 7 11 16 12   i u s p o s m u n
-   f57r.5  qokcho daiin cheeodam                                            místa 7 3 16               c c u
+f57r.3 to f57r.5 (training page; f57r.6 is the first line of the second paragraph and the axis `nofirst` takes it as a setting, so it is not in the section)
+   f57r.3  qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody   places 7 7 7 - 7 16 16 7    t l a m a b u c
+   f57r.4  dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s  places 3 16 16 11 1 7 11 16 12   i u s p o s m u n
+   f57r.5  qokcho daiin cheeodam                                            places 7 3 16               c c u
 
-co řešič píše z odložené strany (prvních ~130 písmen)
-   rukopis   ??uiiiiiiiueosituulatraaesssliciiiiiiiiiiiiusneeesssiiseeciraecccleneieisoosrettiieeicarouinimiutmeseeteimulcastcioemeeesuntscdantniieis
-   plant     ??eadrstiunusmiiauitasastteaarodolisudeisaruinimniususrimetiiueeelraremuticcl?e?atotucelcrtieeaiacidedeuolanupercerriemutiperuiealilctua
-   r2_order  ??siiiiiiiaceuiraautortlauelliuiiiiiiiiiiiinesaemulliiemasisemusluammeeiuutelerriimmistsenisiciacellemreiuscorursiemueaepsselutotesiieiu
+what the solver writes from the held-out page (first ~130 letters)
+   manuscript   ??uiiiiiiiueosituulatraaesssliciiiiiiiiiiiiusneeesssiiseeciraecccleneieisoosrettiieeicarouinimiutmeseeteimulcastcioemeeesuntscdantniieis
+   plant        ??eadrstiunusmiiauitasastteaarodolisudeisaruinimniususrimetiiueeelraremuticcl?e?atotucelcrtieeaiacidedeuolanupercerriemutiperuiealilctua
+   r2_order     ??siiiiiiiaceuiraautortlauelliuiiiiiiiiiiiinesaemulliiemasisemusluammeeiuutelerriimmistsenisiciacellemreiuscorursiemueaepsselutotesiieiu
 ```
 
-Jednotky, `show_f66r_units_greedy_run.txt` (chamtivý rozklad na kusy položek prstenců 1, 3, 4; pohled je na tomhle úseku nerozhodnutý, plant se z 218 slov nevrací):
+Units, `show_f66r_units_greedy_run.txt` (greedy decomposition into pieces of items of rings 1, 3, 4; the view is undecided on this section, the plant does not return from 218 words):
 
 ```
 f66r.54
@@ -216,42 +216,42 @@ f66r.54
    kodary       k | o d | ar | y             -> tsie
 ```
 
-Ruka 2, 12 stran, odložené strany, jak je píše řešič, vedle plantu téhož pohledu a prvního losu nuly (`show_hand2_units_greedy_run.txt`, `show_hand2_step_two_words_run.txt`):
+Hand 2, 12 pages, held-out pages, as the solver writes them, next to the plant of the same view and the first draw of the null (`show_hand2_units_greedy_run.txt`, `show_hand2_step_two_words_run.txt`):
 
 ```
-U greedy, jeden klíč
-  rukopis  fuendicuindintoredmneantaustcemereadirentisentiuarsstiteaacereisrrstonhouuisaicnocereaosnotodrondomecprdiuposdireurdireadirocicuistinsaaalrusmolicereaitsetocere
-  plant    utaristotilesauicennaptolomeusetomnesaliiueraciterpilosopantessettameniiueriiudica?oresdicunturmatematiciamatesimediaproductacueetiamperaspiracionemscribiturecm
-  items    rstiarstemantearstemartetisudorumarugislemalialitiustetiocedioceiao?nceliusemaliti?t?stemantettexamalotemalitiuscctestestantemantearimantsteleantectetibetstetiu
+U greedy, one key
+  manuscript  fuendicuindintoredmneantaustcemereadirentisentiuarsstiteaacereisrrstonhouuisaicnocereaosnotodrondomecprdiuposdireurdireadirocicuistinsaaalrusmolicereaitsetocere
+  plant       utaristotilesauicennaptolomeusetomnesaliiueraciterpilosopantessettameniiueriiudica?oresdicunturmatematiciamatesimediaproductacueetiamperaspiracionemscribiturecm
+  items       rstiarstemantearstemartetisudorumarugislemalialitiustetiocedioceiao?nceliusemaliti?t?stemantettexamalotemalitiuscctestestantemantearimantsteleantectetibetstetiu
 
-K ob slovo, tall, holý kmen = místo, `l`-slova rozříznutá
-  rukopis   ??uieaesiuerieaseisiuepseiteeencnluteanpelmtrieeiiripaieuscieualiituiniseaetneisusdiioutniuirastpatstemtniisradeisteuaiiettauurnmrscaonmaesiuitaitieisiautiieita
-  plant     ??rabicotranstuleruntsicutistetranslatoretpluresaliidefeceruntproptercuodalicuadeoclibrouolocuibusdamesposicionibusillustraremanciauerogreceestdiuinaciolatinecu
-  r2_order  ??ciomaaimtoitualieianneiesntraeetnstuacioumsitiitaeauilramttauliismidietuamlnieceuiiuusliceouesmusssursleiiauoiiissuueiissuceolraasiurtetairisuesttieiuusiiiesu
+K every other word, tall, bare stem = place, `l`-words cut
+  manuscript  ??uieaesiuerieaseisiuepseiteeencnluteanpelmtrieeiiripaieuscieualiituiniseaetneisusdiioutniuirastpatstemtniisradeisteuaiiettauurnmrscaonmaesiuitaitieisiautiieita
+  plant       ??rabicotranstuleruntsicutistetranslatoretpluresaliidefeceruntproptercuodalicuadeoclibrouolocuibusdamesposicionibusillustraremanciauerogreceestdiuinaciolatinecu
+  r2_order    ??ciomaaimtoitualieianneiesntraeetnstuacioumsitiitaeauilramttauliismidietuamlnieceuiiuusliceouesmusssursleiiauoiiissuueiissuceolraasiurtetairisuesttieiuusiiiesu
 ```
 
-V plantech je latina vidět (`…aristotiles auicenna ptolomeus et omnes alii ueraciter…`, `…arabico transtulerunt sicut iste translator et plures alii defecerunt…`). Z rukopisu řešič u jednotek skládá slabiky latiny z opakovaných kusů (`…cere…dire…direadiro…cere`), a nula s rozdanými znaky položek dává totéž (`…stemante…stemarte…malitiu…`).
+In the plants Latin is visible (`…aristotiles auicenna ptolomeus et omnes alii ueraciter…`, `…arabico transtulerunt sicut iste translator et plures alii defecerunt…`). From the manuscript the solver composes Latin syllables from repeated pieces for the units (`…cere…dire…direadiro…cere`), and the null with dealt signs of items gives the same (`…stemante…stemarte…malitiu…`).
 
-## Kde se to láme
+## Where it breaks
 
-- **Krok je na dlouhých bězích nula.** Na `f66r.54` stojí všech osm slov na `k`; krok ob slovo je sedmkrát nula a klíč píše jedno písmeno dokola. Z odložené strany leze běh `iiiiiii` o 7 a pak o 12 písmenech, a s řadou v náhodném pořadí tentýž (běh nuly je nula v každém pořadí řady). Jazyk tak dlouhé běhy jednoho písmene nemá; pisatel plantu se jim vyhýbá jen tím, že bere slova, která rukopis používá zřídka (nejčastější kotva 12 % místo 35 %).
-- **Proti řadě v náhodném pořadí rukopis nestojí** (6 z 298 buněk v C, žádná v C i E), ač nad zamíchaným řádkem stojí v pětině buněk. Co čtečka vidí, je pořadí slov podle tříd (druhý oddíl), a to na místech řady nezávisí.
-- **Jednotky: nad `slots` vždy, nad `items` nikdy.** Které jednotky stojí spolu v jednom slově, text nese silně (z +11); ale rozklad podle pravých položek kola nečte líp než podle položek s rozdanými znaky (medián z −1,2; klíč na stránku −3,2) a proti `adjust` (slova rozdaná mezi výskyty téhož kmene) rukopis nestojí. Je to tuhá stavba slova, ne písmena: stejný obraz jako u I398 a I430.
-- **Slovník** (první oddíl): psát latinu po jednotkách znamená psát slova, která úsek nemá. Čtečka na rukopisu hledá právě ten klíč, pod kterým by to šlo, a nenajde ho.
-- **Posun po úseku se hledat nedá** (nalezený klíč je o 0,3 až 1,0 bitu na písmeno pod zasazeným i se dvěma starty); jediný pohled, kde plant prošel (chamtivý rozklad, posun po stránce), na rukopisu nečte a nad nulou `sections` nestojí (klíč po úseku celkem: 1 z 24 buněk).
+- **The step is zero on long runs.** On `f66r.54` all eight words stand on `k`; the every-other-word step is zero seven times and the key writes one letter over and over. A run `iiiiiii` of 7 and then of 12 letters crawls out of the held-out page, and with the row in random order the same (a run of zero is zero in any order of the row). A language does not have runs of one letter that long; the plant writer avoids them only by taking words that the manuscript uses rarely (the most frequent anchor 12 % instead of 35 %).
+- **Against a row in random order the manuscript does not stand** (6 of 298 cells in C, none in C and E), although above a shuffled line it stands in a fifth of the cells. What the reader sees is the order of words by classes (second section), and that does not depend on the places of the row.
+- **Units: always above `slots`, never above `items`.** Which units stand together in one word, the text carries strongly (z +11); but the decomposition by the true items of the wheel is not read better than by items with dealt signs (median z −1.2; key per page −3.2) and against `adjust` (words dealt among occurrences of the same stem) the manuscript does not stand. It is a rigid structure of the word, not of letters: the same picture as for I398 and I430.
+- **Vocabulary** (first section): to write Latin by units means to write words that the section does not have. The reader on the manuscript searches for exactly the key under which it would work, and does not find it.
+- **A shift per section cannot be searched** (the found key is 0.3 to 1.0 bits per letter below the planted one even with two starts); the only view where the plant passed (greedy decomposition, shift per page) does not read on the manuscript and does not stand above the null `sections` (key per section overall: 1 of 24 cells).
 
-> ?? Hypotéza z lomu (stavitelka, neměřená): na `f66r.54` se osm slov na téže kotvě liší jen úpravou (`qokeeody qokeody qokeody qokar …`). Krok kotvy tam nenese nic; nese-li řádek text, je v tom, jak se úprava změní proti slovu před UVNITŘ běhu téže kotvy, a změna kotvy je hranice jednotky zprávy, ne písmeno. Zkouška týmiž komponentami: sčítací klíč nad řádky [úprava slova i, šestnáctkrát úprava slova i − 1] jen uvnitř běhů stejné kotvy, běh jako řetěz, nula `adjust` uvnitř běhu. A15 a I412 mluví proti kroku v počtu `e` přes všechny sousedy; uvnitř běhů téže kotvy to změřeno není.
+> ?? A hypothesis from the break (builder, not measured): on `f66r.54` eight words on the same anchor differ only in the edit (`qokeeody qokeody qokeody qokar …`). The step of the anchor carries nothing there; if the line carries text, it is in how the edit changes against the word before INSIDE a run of the same anchor, and a change of the anchor is the boundary of a unit of the message, not a letter. A test with the same components: an additive key over the rows [edit of word i, sixteen times the edit of word i − 1] only inside runs of the same anchor, the run as a chain, the null `adjust` inside a run. A15 and I412 speak against a step in the count of `e` across all neighbors; inside runs of the same anchor it was not measured.
 
-## Shoda poolu s lokálním během
+## Agreement of the pool with the local run
 
-Zkušební díl pod vlastním jménem, týž zabalený skript lokálně a na stroji: plant `fewest`, ruka 2, 6 stran (2 345 slov), text i všech 20 losů `line` sedí na číslici (C −3,30, E 0,71, zpět 0,94); stroj 327 s proti 240 s lokálně.
+A trial part under its own name, the same packed script locally and on the machine: plant `fewest`, hand 2, 6 pages (2,345 words), the text and all 20 draws of `line` agree to the digit (C −3.30, E 0.71, read back 0.94); machine 327 s against 240 s locally.
 
-## Rozhodnutí, která nejsou moje
+## Decisions that are not mine
 
-- Jestli pustit na rukopis krok s posunem z úpravy (3 pohledy s přečteným plantem, ~26 jádro-hodin; registrace by byla nová).
-- Jestli stavět dvoutakt s vlastním klíčem pro sudá a lichá slova a dvojice slov jako symbol na očištěném textu (osa `clean` je hotová).
-- Jestli se má plant rodiny U napříště psát klíčem hledaným tak, aby slova úseku psala co nejvíc jazyka (jediná cesta k plantu se slovníkem rukopisu), nebo jestli nález o slovníku rodinu „jednotka = písmeno“ zavírá.
-- Jestli jít po hypotéze z lomu (krok v úpravě uvnitř běhu téže kotvy).
-- Věta v README výsledku I430 „bez brány C + E“ o `per_page_unit_decoder.py` není přesná (oddíl výš); oprava patří zápisu.
+- Whether to run the step with the shift from the edit on the manuscript (3 views with a read plant, ~26 core-hours; the registration would be new).
+- Whether to build a two-beat scheme with its own key for even and odd words and pairs of words as a symbol on the cleaned text (the axis `clean` is done).
+- Whether the plant of family U should henceforth be written with a key searched so that the words of the section write as much language as possible (the only path to a plant with the vocabulary of the manuscript), or whether the finding about the vocabulary closes the family "unit = letter".
+- Whether to follow the hypothesis from the break (step in the edit inside a run of the same anchor).
+- The sentence in the README of result I430 "without the gate C + E" about `per_page_unit_decoder.py` is not exact (section above); the correction belongs to the write-up.
 
-**Soubory:** `registration.json` (registrace před rukopisem s otisky), `plant.jsonl` a `manuscript.jsonl` (řádek na text a na nulu buňky), `plant_own_words.jsonl` (planty psané jen slovy úseku, do 8. 12. 18:40; do verdiktu nejdou), `word_stock_run.txt`, `anchors_run.txt`, `shapes_run.txt`, `gate_run.txt`, `plant_summary_run.txt`, `profiles_run.txt`, `manuscript_run.txt`, `verdict_run.txt`, `show_*_run.txt`. Cena v uložených řádcích: planty 167,0, planty starého pisatele 19,1, rukopis 79,8, dohromady 266 jádro-hodin (x86_64 a aarch64); k tomu části počítané dvakrát kvůli useknutým výstupům (odhad do 10) a necelé dvě jádro-hodiny lokálně. Z výpisů nebylo nic odstraněno (žádné varování interpretu ani místní cesta v nich není).
+**Files:** `registration.json` (registration before the manuscript with fingerprints), `plant.jsonl` and `manuscript.jsonl` (a row per text and per null of a cell), `plant_own_words.jsonl` (plants written only with the words of the section, until 8 Dec 18:40; not in the verdict), `word_stock_run.txt`, `anchors_run.txt`, `shapes_run.txt`, `gate_run.txt`, `plant_summary_run.txt`, `profiles_run.txt`, `manuscript_run.txt`, `verdict_run.txt`, `show_*_run.txt`. Cost in the stored rows: plants 167.0, plants of the old writer 19.1, manuscript 79.8, together 266 core-hours (x86_64 and aarch64); plus parts computed twice because of cut-off outputs (estimate up to 10) and just under two core-hours locally. Nothing was removed from the printouts (no interpreter warning or local path is in them).
