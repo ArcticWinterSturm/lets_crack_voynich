@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f66r_words_from_circles"
 datum = 2026-10-08
-datum_zdroj = "git: commit 36829607, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 36829607, which added the oldest file"
 rodina = ""
-co = "Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?"
+co = "Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?"
 otazka = "Is the column of words of f66r near the wheel of f57v, or near any circular text of the book? (theory 22 of remotefox_analyza_spojeni_dokumentu.md, the question f66r_words_from_wheel.py leaves: lists of labels of other pages are near the wheel too)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f66r_words_from_circles.py"
 skripty = ["scripts/archive/analysis/f66r_words_from_circles.py"]
 commit = "36829607"
 verdikt = "s výhradou"
-vysledek = "Kolo f57v je první z 26 kruhových textů (0,122 nad slovy k porovnání; druhý f73v 0,074), ale s celými položkami deváté a z vlastních slov kola nic (0,019; 29,72 %). Na pořadí záleží (přeházené prstence 0,683 proti 0,757; 0,2 %), nese to `sa` `l` `y` na začátku prvního prstence (`saly` 0,6 %, po započtení patnácti slov asi 2,7 %). Mezery mezi `sa`, `l`, `y` čtení toho místa nerozhodnou. · I85: Sloupec slov f66r je ze 26 kruhových textů knihy nejblíž kolu f57v, ale jen díky značkám psaným vedle sebe; na pořadí položek záleží a nese to `sa` `l` `y`, pokud se to místo čte jako tři položky (přepis má `sal,y`) (f57v 0,122 nad slovy k porovnání, druhý f73v 0,074, ostatních 25 průměr 0,004 a rozptyl 0,041 (f57v 2,9 rozptylu nad); jen celé položky: f57v 9. z 26 (0,017); f57v jen ze slov 0,019 (29,72 %). Položky prstenců přeházené, 1 000krát: 0,683 proti skutečným 0,757 (stejně nebo víc 0,2 %); slov psaných přesně 3 proti 1,17 (0,5 %); přesně `saly` 0,6 % přeházení, `dary` 12,9 %, `saiin` 100 %. Mezery `sa`–`l` 16,7 a `l`–`y` 20,6 bodu, 4. a 6. nejmenší z 53 mezer mezi položkami 1. prstence (medián 37,3); za `y` 49,1. V inkoustu přes celou výšku pásu `sa`–`l` 9,0 a `l`–`y` 21,6 (uvnitř slov medián 7,1, mezi položkami 32,2), ale 9,0 je vzdálenost ke špičce tahu `l`; ve výšce těl písmen 18,5 a 25,5 (pátá recenze): obě mezery na stejné hraně, čtení toho místa nerozhodnou)"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?; docs/fakta/fakta.toml I85"
+vysledek = "The wheel f57v is the first of 26 circular texts (0.122 above the words for comparison; the second f73v 0.074), but with whole items ninth and with the wheel's own words nothing (0.019; 29.72 %). The order matters (shuffled rings 0.683 against 0.757; 0.2 %), it is carried by `sa` `l` `y` at the start of the first ring (`saly` 0.6 %, after counting fifteen words about 2.7 %). The gaps between `sa`, `l`, `y` do not decide the reading of that place. · I85: The word column of f66r is of the 26 circular texts of the book closest to the wheel f57v, but only thanks to marks written side by side; the order of items matters and it is carried by `sa` `l` `y`, if that place is read as three items (the transcription has `sal,y`) (f57v 0.122 above the words for comparison, second f73v 0.074, the other 25 mean 0.004 and variance 0.041 (f57v 2.9 variances above); whole items only: f57v 9th of 26 (0.017); f57v from words only 0.019 (29.72 %). Items of the rings shuffled, 1,000 times: 0.683 against the actual 0.757 (equal or more 0.2 %); words written exactly 3 against 1.17 (0.5 %); exactly `saly` 0.6 % of shufflings, `dary` 12.9 %, `saiin` 100 %. Gaps `sa`–`l` 16.7 and `l`–`y` 20.6 points, the 4th and 6th smallest of 53 gaps between items of ring 1 (median 37.3); after `y` 49.1. In ink across the whole height of the band `sa`–`l` 9.0 and `l`–`y` 21.6 (inside words median 7.1, between items 32.2), but 9.0 is the distance to the tip of the stroke of `l`; at the height of the bodies of letters 18.5 and 25.5 (fifth review): both gaps on the same edge, they do not decide the reading of that place)"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?; docs/fakta/fakta.toml I85"
 fakta = ["I85"]
 soubory = ["f66r_words_from_circles_run.txt", "f66r_words_from_circles_run_first.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?
+Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f66r_words_from_circles_run.txt](f66r_words_from_circles_run.txt), [f66r_words_from_circles_run_first.txt](f66r_words_from_circles_run_first.txt).
+Files: [f66r_words_from_circles_run.txt](f66r_words_from_circles_run.txt), [f66r_words_from_circles_run_first.txt](f66r_words_from_circles_run_first.txt).

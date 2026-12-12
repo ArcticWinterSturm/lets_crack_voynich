@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_device_solver2"
 datum = 2026-10-07
-datum_zdroj = "git: commit 0684fd55, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 0684fd55, which added the oldest file"
 rodina = ""
-co = "Druhý lamač: jde pomůcka rozlousknout z návaznosti?"
+co = "The second cracker: can the device be cracked from linkage?"
 otazka = "Can the wheel device be broken from its own output by the order of the units? (second breaker, 7 Oct 2026)"
 mira = "The likelihood of the pairs of neighbouring units in a line: every unit has its own distribution of the unit that follows, with a Dirichlet prior (BETA for every unit), and the measure is the logarithm of the marginal likelihood of the text, in nats. A rest not placed has each of its atoms as a unit of its own. Putting two atoms on one unit pays when they are followed and preceded by the same units."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/wheel_device_solver2.py"
 skripty = ["scripts/archive/wheel_device_solver2.py"]
 commit = "0684fd55"
 verdikt = "zčásti"
-vysledek = "zčásti. Lamač s mírou na návaznosti sousedních jednotek přečte na neviděných řádcích 35 až 90 % slov (latina málo 64,8 %, naplno 90,4 %; italština málo 35,4 %, naplno 80,1 %), ale jen se známou čtvrtinou stránky a kolem 48 tisíc slov; na 12 tisících a bez čtvrtiny 0,0 až 5,5 %. Míra je v pořádku (z návaznosti se kolo poznat dá, z četností ne), vázne hledání; kontroly prošly. Výsledek je křehký. Pro rukopis při 24 tisících slov: 27 a 48 % u kol málo, 1 až 2 % u kol naplno, bez čtvrtiny 2 %; pouštět nemá smysl. · I54: Druhý lamač (podle návaznosti) vlastní pomůcku zčásti rozlouskne: se známou čtvrtinou stránky a 48 tisíci slov; bez znalosti čtvrtiny ne (správně přečtených slov na lichých řádcích, čtvrtina známá, 12 / 24 / 48 tisíc slov: latina kola málo 16,8 / 26,9 / 64,8 %, naplno 0,0 / 2,3 / 90,4 %; italština málo 7,9 / 47,5 / 35,4 %, naplno 0,0 / 1,2 / 80,1 %; návaznost při 48 tisících přečtené / zbytky / otevřený text 1 083 / 339 / 1 292, 1 183 / 285 / 1 292, 808 / 256 / 1 073, 809 / 257 / 1 073 tisícin bitu. Čtvrtina neznámá: 0,0 až 5,5 % ve všech dvanácti případech)"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Druhý lamač: jde pomůcka rozlousknout z návaznosti?; docs/fakta/fakta.toml I54"
+vysledek = "zčásti. A cracker with a measure on the linkage of neighbouring units reads on unseen lines 35 to 90 % of words (Latin few 64.8 %, full 90.4 %; Italian few 35.4 %, full 80.1 %), but only with a known quadrant of the page and around 48 thousand words; at 12 thousand and without the quadrant 0.0 to 5.5 %. The measure is fine (the wheel can be recognized from linkage, not from frequencies), the search is what sticks; the checks passed. The result is fragile. For the manuscript at 24 thousand words: 27 and 48 % for wheels few, 1 to 2 % for wheels full, without the quadrant 2 %; there is no point in running it. · I54: The second cracker (by linkage) cracks the device in part: with a known quadrant of the page and 48 thousand words; without knowing the quadrant it does not (correctly read words on odd lines, quadrant known, 12 / 24 / 48 thousand words: Latin wheels few 16.8 / 26.9 / 64.8 %, full 0.0 / 2.3 / 90.4 %; Italian few 7.9 / 47.5 / 35.4 %, full 0.0 / 1.2 / 80.1 %; linkage at 48 thousand read / remainders / plaintext 1,083 / 339 / 1,292, 1,183 / 285 / 1,292, 808 / 256 / 1,073, 809 / 257 / 1,073 thousandths of a bit. Quadrant unknown: 0.0 to 5.5 % in all twelve cases)"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: The second cracker: can the device be cracked from linkage?; docs/fakta/fakta.toml I54"
 fakta = ["I54"]
 soubory = ["wheel_device_solver2_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Druhý lamač: jde pomůcka rozlousknout z návaznosti?
+The second cracker: can the device be cracked from linkage?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [wheel_device_solver2_run.txt](wheel_device_solver2_run.txt).
+Files: [wheel_device_solver2_run.txt](wheel_device_solver2_run.txt).

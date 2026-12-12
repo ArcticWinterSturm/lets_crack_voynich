@@ -3,9 +3,9 @@
 ```toml
 jmeno = "naibbe_tests"
 datum = 2026-10-03
-datum_zdroj = "git: commit ee39eee4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit ee39eee4, which added the oldest file"
 rodina = ""
-co = "Obstojí šifra Naibbe v mírách projektu a pomůže jí opisování tabulek od sousedů?"
+co = "Does the Naibbe cipher hold up under the measures of the project, and does copying tables from neighbours help it?"
 otazka = "The Naibbe cipher of Greshko (2025) under the measures of the project, with and without table choices copied from the neighbours, and the manuscript cut by the Naibbe tables. (tests K1, K1b and K2 of docs/hypotezy_agenti/kralyk.md, 3 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/naibbe_tests.py"
 skripty = ["scripts/archive/analysis/naibbe_tests.py"]
 commit = "ee39eee4"
 verdikt = ""
-vysledek = "základní Naibbe padá na švu a slovníku, ne na pořadí; opis šev nevyrobí (platí pro pravidlo S1; S2 a S3 neměřeno). Medián 50 textů proti B: fakta 12 z 21; návaznost slov 0,006 (0,005); šev 0,005 (0,245); psaných jednou 41 % (65 %); koncovka → další jádro 0,029 (0,082). Opis p = 0,5 a 0,9: šev 0,005 a 0,007. · s Greshkovými tabulkami sled písmen v rukopisu není a tabulka se v síle p ≥ 0,5 neopisuje (platí; kontrola prošla). Sled písmen nad nulou: B +0,012 bitu, ruka 1 +0,002; šifra +0,588, text Plinia +0,452. Tabulka → tabulka: B +0,006, ruka 1 +0,012; šifra s opisem p = 0,5 +0,175."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Obstojí šifra Naibbe v mírách projektu a pomůže jí opisování tabulek od sousedů?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Nese rukopis rozložený tabulkami Naibbe sled písmen a opisuje se v něm tabulka?"
+vysledek = "basic Naibbe falls on the seam and the vocabulary, not on the order; copying does not produce a seam (holds for rule S1; S2 and S3 not measured). Median of 50 texts against B: facts 12 of 21; word linkage 0.006 (0.005); seam 0.005 (0.245); written once 41 % (65 %); ending → next core 0.029 (0.082). Copying p = 0.5 and 0.9: seam 0.005 and 0.007. · with Greshko's tables there is no sequence of letters in the manuscript and a table is not copied at strength p ≥ 0.5 (platí; kontrola prošla). Sequence of letters above the null: B +0.012 bit, hand 1 +0.002; cipher +0.588, Pliny text +0.452. Table → table: B +0.006, hand 1 +0.012; cipher with copying p = 0.5 +0.175."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does the Naibbe cipher hold up under the measures of the project, and does copying tables from neighbours help it?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does the manuscript decomposed by Naibbe tables carry a sequence of letters, and is a table copied in it?"
 fakta = []
 soubory = ["manuscript.json", "naibbe_tests_run.txt", "rows.jsonl", "run.err"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Obstojí šifra Naibbe v mírách projektu a pomůže jí opisování tabulek od sousedů?
+Does the Naibbe cipher hold up under the measures of the project, and does copying tables from neighbours help it?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [manuscript.json](manuscript.json), [naibbe_tests_run.txt](naibbe_tests_run.txt), [rows.jsonl](rows.jsonl), [run.err](run.err).
+Files: [manuscript.json](manuscript.json), [naibbe_tests_run.txt](naibbe_tests_run.txt), [rows.jsonl](rows.jsonl), [run.err](run.err).

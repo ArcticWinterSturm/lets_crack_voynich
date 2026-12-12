@@ -3,9 +3,9 @@
 ```toml
 jmeno = "word_joints"
 datum = 2026-10-04
-datum_zdroj = "git: commit 900af4fc, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 900af4fc, which added the oldest file"
 rodina = ""
-co = "Je skutečná mezera až před jádrem dalšího slova?"
+co = "Is the real space only before the core of the next word?"
 otazka = "Is the real space in front of the core of the next word? (RemoteFox, 4 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/word_joints.py"
 skripty = ["scripts/archive/analysis/word_joints.py"]
 commit = "900af4fc"
 verdikt = "ne"
-vysledek = "ne. Začátek patří ke svému slovu. Začátek ~ vlastní jádro 0,571 (B), začátek ~ koncovka předchozího slova 0,116 (B), tedy třikrát až patnáctkrát slabší; koncovka říká o jádru dalšího slova stejně nebo víc než o jeho začátku."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je skutečná mezera až před jádrem dalšího slova?"
+vysledek = "ne. The start belongs to its word. Start ~ own core 0.571 (B), start ~ ending of the preceding word 0.116 (B), so three to fifteen times weaker; the ending says about the core of the next word the same or more than about its start."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the real space only before the core of the next word?"
 fakta = []
 soubory = ["word_joints_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je skutečná mezera až před jádrem dalšího slova?
+Is the real space only before the core of the next word?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [word_joints_run.txt](word_joints_run.txt).
+Files: [word_joints_run.txt](word_joints_run.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "alphabet_figure"
 datum = 2026-10-07
-datum_zdroj = "git: commit f24286d5, který přidal nejstarší soubor"
+datum_zdroj = "git: commit f24286d5, which added the oldest file"
 rodina = ""
 co = "One picture of every sign of the transliteration, cut from the scans, to be used as a reference."
 otazka = "One picture of every sign of the transliteration, cut from the scans, to be used as a reference."
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["alphabet_figure_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 One picture of every sign of the transliteration, cut from the scans, to be used as a reference.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [alphabet_figure_run.txt](alphabet_figure_run.txt).
+Files: [alphabet_figure_run.txt](alphabet_figure_run.txt).

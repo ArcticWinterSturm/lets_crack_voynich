@@ -3,9 +3,9 @@
 ```toml
 jmeno = "rare_words"
 datum = 2026-10-04
-datum_zdroj = "git: commit cac78dfc, který přidal nejstarší soubor"
+datum_zdroj = "git: commit cac78dfc, which added the oldest file"
 rodina = ""
-co = "Jsou slova psaná jednou překlepy, slitá slova, nebo výjimky?"
+co = "Are words written once typos, merged words, or exceptions?"
 otazka = "Are the words written once slips of the pen, glued words, exceptions, or words of their own? (RemoteFox, 4 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/rare_words.py"
 skripty = ["scripts/archive/analysis/rare_words.py"]
 commit = "cac78dfc"
 verdikt = ""
-vysledek = "překlepy to nejsou; z větší části jsou to dál slitá slova a šum přepisu a hromadí se na okrajích řádku. Z 3 765 slov jednou (z 5 464 různých) jde 45 % rozdělit na dvě slova vzorce, 10 % na tři, 16 % má vzácný znak. Jeden znak od běžného slova leží 51 % (zasazené překlepy 92 %). První slovo řádku 14,8 %, uvnitř 5,7 %."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Jsou slova psaná jednou překlepy, slitá slova, nebo výjimky?"
+vysledek = "they are not typos; for the most part they are still merged words and transcription noise, and they pile up at the edges of the line. Of 3,765 words once (of 5,464 different) 45 % can be split into two words of the pattern, 10 % into three, 16 % have a rare sign. One sign from a common word lies 51 % (planted typos 92 %). First word of a line 14.8 %, inside 5.7 %."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Are words written once typos, merged words, or exceptions?"
 fakta = []
 soubory = ["rare_words_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Jsou slova psaná jednou překlepy, slitá slova, nebo výjimky?
+Are words written once typos, merged words, or exceptions?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [rare_words_run.txt](rare_words_run.txt).
+Files: [rare_words_run.txt](rare_words_run.txt).

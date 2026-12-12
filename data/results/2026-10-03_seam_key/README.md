@@ -3,9 +3,9 @@
 ```toml
 jmeno = "seam_key"
 datum = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
 rodina = ""
-co = "Je poslední znak slova klíč, kterým se čte další slovo?"
+co = "Is the last sign of a word a key by which the next word is read?"
 otazka = "Is the last glyph of a word a key for reading the next word? (RemoteFox, 3 Oct 2026; second version)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/seam_key.py"
 skripty = ["scripts/archive/analysis/seam_key.py"]
 commit = "3c3488a4"
 verdikt = "platí"
-vysledek = "platí (klíč, který přepíná abecedy, to není). Zasazený klíč najdou všechny tři pohledy (zostření +24–34 %, +40 až +60 odchylek). Rukopis: zostření +1,5 / +3,1 / +4,2 %, desetina až pětina toho; konec prvního slova o třetím +1,7 / +2,1 / +1,7 odchylky (0,012–0,013 bitu proti 0,083 u klíče)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je poslední znak slova klíč, kterým se čte další slovo?"
+vysledek = "platí (it is not a key that switches alphabets). A planted key is found by all three views (sharpening +24–34 %, +40 to +60 deviations). Manuscript: sharpening +1.5 / +3.1 / +4.2 %, a tenth to a fifth of that; the ending of the first word about the third +1.7 / +2.1 / +1.7 deviations (0.012–0.013 bit against 0.083 for a key)."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the last sign of a word a key by which the next word is read?"
 fakta = []
 soubory = ["seam_key_run.txt", "seam_key_run_first.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je poslední znak slova klíč, kterým se čte další slovo?
+Is the last sign of a word a key by which the next word is read?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [seam_key_run.txt](seam_key_run.txt), [seam_key_run_first.txt](seam_key_run_first.txt).
+Files: [seam_key_run.txt](seam_key_run.txt), [seam_key_run_first.txt](seam_key_run_first.txt).

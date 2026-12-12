@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_virtual_wheel"
 datum = 2026-10-08
-datum_zdroj = "git: commit 87ef1ab0, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 87ef1ab0, which added the oldest file"
 rodina = ""
 co = "The wheel of f57v to turn by hand in code (RemoteFox, 8."
-otazka = "The wheel of f57v to turn by hand in code (RemoteFox, 8. 10. 2026: \"make yourself some virtual version of the wheel so that you can use it and think and do things on it like 'I line up y and f on ring 4'\"; the chapter \"Hra s písmenky\" of remotefox_analyza_spojeni_dokumentu.md)"
+otazka = "The wheel of f57v to turn by hand in code (RemoteFox, 8 Oct 2026: \"make yourself some virtual version of the wheel so that you can use it and think and do things on it like 'I line up y and f on ring 4'\"; the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md)"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["f57v_virtual_wheel_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 The wheel of f57v to turn by hand in code (RemoteFox, 8.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [f57v_virtual_wheel_run.txt](f57v_virtual_wheel_run.txt).
+Files: [f57v_virtual_wheel_run.txt](f57v_virtual_wheel_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f57v_mark_pairs"
 datum = 2026-10-06
-datum_zdroj = "git: commit 580f5065, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 580f5065, which added the oldest file"
 rodina = ""
-co = "Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?"
+co = "Are the pairs of marks a substitution, and are they signs from the starts of words?"
 otazka = "Are the pairs of marks in the rings of f57v a substitution? (RemoteFox, 6 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f57v_mark_pairs.py"
 skripty = ["scripts/archive/analysis/f57v_mark_pairs.py"]
 commit = "580f5065"
 verdikt = ""
-vysledek = "nejsou to jen znaky ze začátků slov. Druhý znak dvojice je znak konce slova u pěti dvojic z osmi, první častěji znak začátku, ale ne vždy. Jako záměna jednoho znaku na okraji slova dvojice nevycházejí: nejvýš `l` → `o` na začátku (19. až 32. z 323 až 513) a `s` → `y` na konci (8. až 15. z 190 až 324), a to proto, že `o-` a `-y` jsou nejběžnější okraje. `ar` stojí v textu 331krát, `ol` 531krát. · I37: Dvojice jednotlivých znaků v prstencích f57v (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k`, `l o`) nejsou znaky jen ze začátků slov a jako záměna na okraji slova nevycházejí (druhý znak dvojice je u 5 z 9 znak konce slova (`g` 84 % výskytů na konci, `y` 87 až 90 %, `r` 77 až 87 %, `l` 56 až 77 %), první častěji znak začátku (`o` 31 až 39 %, `f` 28 až 44 %, `s` 33 až 39 %, `d` 26 až 38 %); `ar` 331krát a `ol` 531krát jako slovo (po řezech 528 až 815 a 946 až 1 760). Podíl druhů slov s dvojčetem po záměně proti všem dvojicím běžných znaků: na začátku nejvýš `l` → `o` (19. až 32. z 323 až 513), na konci `s` → `y` (8. až 15. z 190 až 324) a `o` ↔ `d` (14. až 38.))"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?; docs/fakta/fakta.toml I37"
+vysledek = "they are not only signs from the starts of words. The second sign of a pair is a word-ending sign in five pairs of eight, the first more often a word-start sign, but not always. As a substitution of one sign at the edge of a word the pairs do not come out: at most `l` → `o` at the start (19th to 32nd of 323 to 513) and `s` → `y` at the end (8th to 15th of 190 to 324), and that is because `o-` and `-y` are the most common edges. `ar` stands in the text 331 times, `ol` 531 times. · I37: Pairs of single signs in the rings of f57v (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k`, `l o`) are not signs only from word starts and do not come out as a substitution at the word edge (the second sign of a pair is a word-ending sign in 5 of 9 (`g` 84 % of occurrences at the end, `y` 87 to 90 %, `r` 77 to 87 %, `l` 56 to 77 %), the first more often a word-start sign (`o` 31 to 39 %, `f` 28 to 44 %, `s` 33 to 39 %, `d` 26 to 38 %); `ar` 331 times and `ol` 531 times as a word (after cuts 528 to 815 and 946 to 1,760). Share of word kinds with a twin after substitution against all pairs of common signs: at the start at most `l` → `o` (19th to 32nd of 323 to 513), at the end `s` → `y` (8th to 15th of 190 to 324) and `o` ↔ `d` (14th to 38th))"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Are the pairs of marks a substitution, and are they signs from the starts of words?; docs/fakta/fakta.toml I37"
 fakta = ["I37"]
 soubory = ["f57v_mark_pairs_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?
+Are the pairs of marks a substitution, and are they signs from the starts of words?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f57v_mark_pairs_run.txt](f57v_mark_pairs_run.txt).
+Files: [f57v_mark_pairs_run.txt](f57v_mark_pairs_run.txt).

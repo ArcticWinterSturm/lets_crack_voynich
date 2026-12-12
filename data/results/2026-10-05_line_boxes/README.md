@@ -3,7 +3,7 @@
 ```toml
 jmeno = "line_boxes"
 datum = 2026-10-05
-datum_zdroj = "git: commit 31bc533d, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 31bc533d, which added the oldest file"
 rodina = ""
 co = "Where on the scan does every line of the transliteration stand?"
 otazka = "Where on the scan does every line of the transliteration stand? (RemoteFox, 5 Oct 2026)"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["line_boxes_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Where on the scan does every line of the transliteration stand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [line_boxes_run.txt](line_boxes_run.txt).
+Files: [line_boxes_run.txt](line_boxes_run.txt).

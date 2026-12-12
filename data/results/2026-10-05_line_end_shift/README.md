@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_end_shift"
 datum = 2026-10-05
-datum_zdroj = "git: commit e1b6dbbc, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e1b6dbbc, which added the oldest file"
 rodina = ""
-co = "Přidává se na konci řádku znak, nebo tam stojí jiná slova?"
+co = "Is a sign added at the end of a line, or do other words stand there?"
 otazka = "Is a glyph added or swapped at the end of a line, or do other words stand there? (RemoteFox, 5 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/line_end_shift.py"
 skripty = ["scripts/archive/analysis/line_end_shift.py"]
 commit = "e1b6dbbc"
 verdikt = ""
-vysledek = "součet rodiny na konci řádku sedí, ale záměnu `m` za `r` nebo `l` to nedokazuje (opraveno týž den, viz další zápis). Rodina 270 proti 275 uvnitř; tvar na `-m` 114 proti 6."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Přidává se na konci řádku znak, nebo tam stojí jiná slova?"
+vysledek = "the total of the family at the end of the line fits, but it does not prove the substitution of `m` for `r` or `l` (corrected the same day, see the next write-up). Family 270 against 275 inside; the form on `-m` 114 against 6."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is a sign added at the end of a line, or do other words stand there?"
 fakta = []
 soubory = ["line_end_shift_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Přidává se na konci řádku znak, nebo tam stojí jiná slova?
+Is a sign added at the end of a line, or do other words stand there?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [line_end_shift_run.txt](line_end_shift_run.txt).
+Files: [line_end_shift_run.txt](line_end_shift_run.txt).

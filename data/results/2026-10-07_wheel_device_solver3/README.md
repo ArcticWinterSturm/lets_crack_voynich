@@ -3,9 +3,9 @@
 ```toml
 jmeno = "wheel_device_solver3"
 datum = 2026-10-07
-datum_zdroj = "git: commit 2f2856db, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 2f2856db, which added the oldest file"
 rodina = ""
-co = "Třetí lamač: posun stránky jako další neznámá"
+co = "The third cracker: the shift of the page as another unknown"
 otazka = "The second breaker of the wheel device with the page as one more unknown and a measure weighed against chance (7 Oct 2026, follows wheel_device_solver2.py and docs/pozorovani/lamac_kola_2.md)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/wheel_device_solver3.py"
 skripty = ["scripts/archive/wheel_device_solver3.py"]
 commit = "2f2856db"
 verdikt = "zčásti"
-vysledek = "zčásti, a nespolehlivě. Nastavení stránek se najít dá a pak lamač čte bez znalosti čtvrtiny stejně jako s ní (64,8 %, 80,1 %, 35,4 % při 48 tisících slov), ale jen ve 4 případech z 12 a při náhodném dělení řádků v jednom běhu ze čtyř. Tentýž případ dá při třech rozděleních řádků 64,8 %, 8,1 % a 2,4 %; rozpětí 21 až 62 bodů (platí zpětně i pro druhého lamače). Vážená míra nepomohla. Pro rukopis při 24 tisících slov jen latina málo, 27 %; pouštět nemá smysl. · I58: Třetí lamač najde nastavení stránek jen někdy; čísla jednoho běhu kolísají o desítky bodů (čtvrtina neznámá, správně přečtených slov na odložených řádcích (podíl stránek s pravým nastavením) při 12 / 24 / 48 tisících slov: latina kola málo 0,5 (26,7) / 26,9 (100) / 64,8 (100) %; naplno 0,0 (51,1) / 1,1 (50,6) / 5,6 (25,4) %; italština málo 1,2 (26,7) / 3,9 (50,6) / 35,4 (100) %; naplno 0,0 (26,7) / 0,4 (25,8) / 80,1 (100) %. Tři rozdělení týchž řádků: latina málo 48 tisíc 64,8 / 8,1 / 2,4 %; italština naplno 48 tisíc 80,1 / 83,6 / 53,1 %; druhý lamač, italština málo, čtvrtina známá 35,4 / 27,9 / 65,9 %. Míra vážená četností, čtvrtina známá: latina málo 6,3 / 44,0 / 22,3 %, naplno 2,1 / 4,4 / 7,7 %; italština málo 3,5 / 4,0 / 13,2 %, naplno 2,6 / 3,9 / 9,5 %)"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Třetí lamač: posun stránky jako další neznámá; docs/fakta/fakta.toml I58"
+vysledek = "zčásti, and unreliably. The settings of pages can be found and then the cracker reads without knowing the quadrant as with it (64.8 %, 80.1 %, 35.4 % at 48 thousand words), but only in 4 cases of 12 and, with a random division of lines, in one run of four. The same case gives with three divisions of lines 64.8 %, 8.1 % and 2.4 %; a span of 21 to 62 points (holds retroactively for the second cracker too). The weighted measure did not help. For the manuscript at 24 thousand words only Latin few, 27 %; there is no point in running it. · I58: The third cracker finds the settings of pages only sometimes; the numbers of one run fluctuate by tens of points (quadrant unknown, correctly read words on held-out lines (share of pages with the true setting) at 12 / 24 / 48 thousand words: Latin wheels few 0.5 (26.7) / 26.9 (100) / 64.8 (100) %; full 0.0 (51.1) / 1.1 (50.6) / 5.6 (25.4) %; Italian few 1.2 (26.7) / 3.9 (50.6) / 35.4 (100) %; full 0.0 (26.7) / 0.4 (25.8) / 80.1 (100) %. Three divisions of the same lines: Latin few 48 thousand 64.8 / 8.1 / 2.4 %; Italian full 48 thousand 80.1 / 83.6 / 53.1 %; second cracker, Italian few, quadrant known 35.4 / 27.9 / 65.9 %. Measure weighted by frequency, quadrant known: Latin few 6.3 / 44.0 / 22.3 %, full 2.1 / 4.4 / 7.7 %; Italian few 3.5 / 4.0 / 13.2 %, full 2.6 / 3.9 / 9.5 %)"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: The third cracker: the shift of the page as another unknown; docs/fakta/fakta.toml I58"
 fakta = ["I58"]
 soubory = ["wheel_device_solver3_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Třetí lamač: posun stránky jako další neznámá
+The third cracker: the shift of the page as another unknown
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [wheel_device_solver3_run.txt](wheel_device_solver3_run.txt).
+Files: [wheel_device_solver3_run.txt](wheel_device_solver3_run.txt).

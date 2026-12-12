@@ -3,7 +3,7 @@
 ```toml
 jmeno = "audit_korpusu"
 datum = 2026-10-06
-datum_zdroj = "git: commit bf736773, který přidal nejstarší soubor"
+datum_zdroj = "git: commit bf736773, which added the oldest file"
 rodina = ""
 co = "nezapsáno"
 otazka = "nezapsáno"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["F1_A_az_E.txt", "F2_F_az_I.txt", "F3_J_az_P_N.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
-Co to je: nezapsáno.
+What it is: not recorded.
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [F1_A_az_E.txt](F1_A_az_E.txt), [F2_F_az_I.txt](F2_F_az_I.txt), [F3_J_az_P_N.txt](F3_J_az_P_N.txt).
+Files: [F1_A_az_E.txt](F1_A_az_E.txt), [F2_F_az_I.txt](F2_F_az_I.txt), [F3_J_az_P_N.txt](F3_J_az_P_N.txt).

@@ -3,7 +3,7 @@
 ```toml
 jmeno = "f66r_wheel_lines"
 datum = 2026-10-08
-datum_zdroj = "git: commit e61882e1, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e61882e1, which added the oldest file"
 rodina = ""
 co = "The words of the column of words of f66r joined by lines to the places of the wheel of f57v that stand nearest to them, for remotefox_analyza_kola.md (images/teorie/f66r_slova_cary_na_kolo.jpg)."
 otazka = "The words of the column of words of f66r joined by lines to the places of the wheel of f57v that stand nearest to them, for remotefox_analyza_kola.md (images/teorie/f66r_slova_cary_na_kolo.jpg). The wheel with its reading stands on the left and the leaf with its reading on the right, as the two halves of the sheet lie, so the column of words faces the wheel."
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["f66r_wheel_lines_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 The words of the column of words of f66r joined by lines to the places of the wheel of f57v that stand nearest to them, for remotefox_analyza_kola.md (images/teorie/f66r_slova_cary_na_kolo.jpg).
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [f66r_wheel_lines_run.txt](f66r_wheel_lines_run.txt).
+Files: [f66r_wheel_lines_run.txt](f66r_wheel_lines_run.txt).

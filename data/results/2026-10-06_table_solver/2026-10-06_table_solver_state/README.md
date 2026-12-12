@@ -3,9 +3,9 @@
 ```toml
 jmeno = "table_solver_state"
 datum = 2026-10-06
-datum_zdroj = "git: commit 400b0e80, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 400b0e80, which added the oldest file"
 rodina = "table_solver"
-co = "Otáčí tabulku poslední znak předchozího slova? (stav ze švu)"
+co = "Does the last sign of the preceding word turn the table? (state from the seam)"
 otazka = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
 mira = "nezapsáno"
 nula = "The solver fits whatever a text has (the seam too), so the manuscript is compared with itself with the words permuted inside the page among places with the same first and last glyph (\"edges\"), and with the same frame (\"frame\", table_cipher_bench.seam_shuffled). Whole words are permuted and the units made after. Only what the true order adds counts."
@@ -14,16 +14,16 @@ skript = "scripts/archive/table_solver.py"
 skripty = ["scripts/archive/table_solver.py"]
 commit = "400b0e80"
 verdikt = ""
-vysledek = "U rukou 2 a 3 padá pro tabulku s nejvýš čtvrtinou nulových slov (rukopis 8,7 tisíciny bitu na trojici, 1,4 odchylky, proti zasazené tabulce 66,1 a 10,1; se čtvrtinou nul 41,8 a 7,5), s polovinou nul padá slabě (21,8 a 3,5). Ruka 3 zvlášť 4,7 (0,6), ruka 2 13,1 (1,5); u ruky 1 test nerozhodne (16,3 až 19,7, 1,7 až 2,6 odchylky, zasazená tabulka tam 13,4 až 40,4). Tabulka se stavem vazbu sousedů schová, takže měření pořadí slov (F25) by ji neviděla; toto počítání ji vidí. Lamač potvrzuje počítání jen pro tabulku bez nul u rukou 2 a 3. · I36: Tabulka otáčená švem (slovo čtené tabulkou, kterou určí poslední znak slova před ním) v textu rukou 2 a 3 není; u ruky 1 nerozhodnuto (co říká poslední znak slova a o slově c při známém slově b mezi nimi, tisíciny bitu na trojici vnitřních slov řádku nad nulou, která stavy prohazuje mezi trojicemi se stejným b (odchylky): ruce 2 a 3 8,7 (1,4), po vyčištění 10,6 (1,7); ruka 2 13,1 (1,5); ruka 3 4,7 (0,6); ruka 1 16,3 (1,7), v pěti podobách textu 16,3 až 19,7 (1,7 až 2,6). Zrcadlově (první znak c o slově a): 9,6 (1,8) / 17,3 (2,1) / 10,4 (1,5) / 18,9 (2,0). Po řezu slitých slov ruce 2 a 3 19,9 až 22,7 (3,8 až 4,9), zrcadlově 14,7 až 22,6)"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Otáčí tabulku poslední znak předchozího slova? (stav ze švu); docs/fakta/fakta.toml I36"
+vysledek = "For hands 2 and 3 it falls for a table with at most a quarter of null words (manuscript 8.7 thousandths of a bit per triple, 1.4 deviations, against a planted table 66.1 and 10.1; with a quarter of nulls 41.8 and 7.5), with half nulls it falls weakly (21.8 and 3.5). Hand 3 separately 4.7 (0.6), hand 2 13.1 (1.5); for hand 1 the test does not decide (16.3 to 19.7, 1.7 to 2.6 deviations, planted table there 13.4 to 40.4). A table with a state hides the linkage of neighbours, so the measurement of word order (F25) would not see it; this counting sees it. The cracker confirms the counting only for a table without nulls for hands 2 and 3. · I36: A table turned by the seam (a word read with a table determined by the last sign of the word before it) is not in the text of hands 2 and 3; for hand 1 undecided (what the last sign of word a says about word c given the known word b between them, thousandths of a bit per triple of inner words of a line above the null that swaps states between triples with the same b (deviations): hands 2 and 3 8.7 (1.4), after cleaning 10.6 (1.7); hand 2 13.1 (1.5); hand 3 4.7 (0.6); hand 1 16.3 (1.7), in five forms of the text 16.3 to 19.7 (1.7 to 2.6). Mirrored (the first sign of c about word a): 9.6 (1.8) / 17.3 (2.1) / 10.4 (1.5) / 18.9 (2.0). After cutting merged words hands 2 and 3 19.9 to 22.7 (3.8 to 4.9), mirrored 14.7 to 22.6)"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Does the last sign of the preceding word turn the table? (state from the seam); docs/fakta/fakta.toml I36"
 fakta = ["I36"]
 soubory = ["table_solver_state_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Otáčí tabulku poslední znak předchozího slova? (stav ze švu)
+Does the last sign of the preceding word turn the table? (state from the seam)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [table_solver_state_run.txt](table_solver_state_run.txt).
+Files: [table_solver_state_run.txt](table_solver_state_run.txt).

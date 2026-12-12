@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_lines_alike"
 datum = 2026-10-08
-datum_zdroj = "git: commit 1ac15913, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 1ac15913, which added the oldest file"
 rodina = ""
-co = "Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?"
-otazka = "Are the lines of f66r variants of one sentence, and do they hold the same count of words for a reason? (RemoteFox, 8. 10. 2026: \"on the left there is a word, to the right of it two or three variants. then there are sentences with the same count of words?\"; the quick counts of FAKTA I71 done over as a script)"
+co = "Are the lines of f66r variants of one sentence, and why do they have the same number of words?"
+otazka = "Are the lines of f66r variants of one sentence, and do they hold the same count of words for a reason? (RemoteFox, 8 Oct 2026: \"on the left there is a word, to the right of it two or three variants. then there are sentences with the same count of words?\"; the quick counts of FAKTA I71 done over as a script)"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f66r_lines_alike.py"
 skripty = ["scripts/archive/analysis/f66r_lines_alike.py"]
 commit = "1ac15913"
 verdikt = "slabé / s výhradou"
-vysledek = "slabé. Slova na stejném místě dvou řádků jsou si podobnější než v přeházených řádcích o 0,2 až 1,2 % (opatrný řez 11,0 %), ale f66r je v tom mezi stránkami 27. až 70. z 90. Rozptyl počtu slov v 27 plných řádcích je 0,73 až 1,00 toho, co dá nové naplnění (tolik nebo míň v 16,5 až 55,7 %): stejný počet slov dává šířka řádku. Řádky u téhož slova sloupce nejsou podobnější než u různých slov (rozdíl −0,052 až +0,011). · I78: Řádky f66r nejsou varianty jedné věty víc než řádky jiných stránek; stejný počet slov dává šířka řádku (slabé) (slova na stejném místě dvou řádků: 0,221 proti 0,214 v přeházených řádcích (0,9 %; v šesti podobách 0,2 až 11,0 %), f66r 27. až 70. z 90 stránek; řádky pod sebou 7,4 až 18,2 %; rozptyl počtu slov v 27 plných řádcích 0,73 až 1,00 rozptylu po novém naplnění (16,5 až 55,7 %), mezi stránkami 20. až 56. z 90; řádky téhož slova sloupce proti sousedům různých slov: rozdíl −0,052 až +0,011 (38,8 až 91,6 %))"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?; docs/fakta/fakta.toml I78"
+vysledek = "slabé. Words at the same place in two lines are more similar than in shuffled lines by 0.2 to 1.2 % (careful cut 11.0 %), but f66r is in that between pages 27th to 70th of 90. The variance of the number of words in 27 full lines is 0.73 to 1.00 of what a new filling gives (that low or lower in 16.5 to 55.7 %): the same number of words is given by the width of the line. Lines at the same word of the column are not more similar than at different words (difference −0.052 to +0.011). · I78: The lines of f66r are not variants of one sentence more than lines of other pages; the same number of words is given by the width of the line (slabé) (words at the same place in two lines: 0.221 against 0.214 in shuffled lines (0.9 %; in six forms 0.2 to 11.0 %), f66r 27th to 70th of 90 pages; lines one below another 7.4 to 18.2 %; variance of the number of words in 27 full lines 0.73 to 1.00 of the variance after a new filling (16.5 to 55.7 %), among pages 20th to 56th of 90; lines of the same word of the column against neighbours of different words: difference −0.052 to +0.011 (38.8 to 91.6 %))"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Are the lines of f66r variants of one sentence, and why do they have the same number of words?; docs/fakta/fakta.toml I78"
 fakta = ["I78"]
 soubory = ["f66r_lines_alike_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?
+Are the lines of f66r variants of one sentence, and why do they have the same number of words?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f66r_lines_alike_run.txt](f66r_lines_alike_run.txt).
+Files: [f66r_lines_alike_run.txt](f66r_lines_alike_run.txt).

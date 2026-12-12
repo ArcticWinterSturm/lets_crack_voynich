@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_unit"
 datum = 2026-10-05
-datum_zdroj = "git: commit 5f2a549b, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5f2a549b, which added the oldest file"
 rodina = ""
-co = "Co říká místo slova v řádku o slově?"
+co = "What does the place of a word in a line say about the word?"
 otazka = "The line as a unit: what the place of a word in its line says about the word, what is done to the last word of a line, and whether the period of the grille test is anything more than the place in the line (RemoteFox, 4 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/line_unit.py"
 skripty = ["scripts/archive/analysis/line_unit.py"]
 commit = "5f2a549b"
 verdikt = ""
-vysledek = "zvláštní jsou okraje řádku, vnitřek skoro ne. Místo říká o jádru 0,067 / 0,067 / 0,089 bitu (ruce 1 / 2 / 3), bez prvního a posledního slova 0,016 / 0,008 / 0,023; poslední slovo je psané jednou v 16,1 / 11,4 / 18,9 %. · Na konci řádku stojí víc slov s určitými konci (`am`, `m`, `ry`, `ly`; označený konec má 30,8 % posledních a 8,6 % předposledních slov); že se tam znak přidává nebo zaměňuje, je čtení, které test neprokázal. Zkrácení vidět není, přebytek slov psaných jednou nezmizí. · signál je místo slova v řádku. Vyloučení mřížky tím ale nezesílilo. Proti zamíchané stránce až +11,8, proti nule držící místo −0,3 až +5,3, s posledním slovem −1,2 až +1,0."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Co říká místo slova v řádku o slově?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Dělá se na konci řádku se slovem něco jako na začátku?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je signál testu mřížky po řezu něco víc než místo slova v řádku?"
+vysledek = "the edges of the line are peculiar, the interior hardly. The place says about the core 0.067 / 0.067 / 0.089 bit (hands 1 / 2 / 3), without the first and last word 0.016 / 0.008 / 0.023; the last word is written once in 16.1 / 11.4 / 18.9 %. · At the end of a line stand more words with certain endings (`am`, `m`, `ry`, `ly`; the marked ending has 30.8 % of the last and 8.6 % of the second-to-last words); that a sign is added or substituted there is a reading that the test did not prove. Shortening is not seen, the surplus of words written once does not vanish. · the signal is the place of a word in a line. The exclusion of the grid did not get stronger by it, however. Against a shuffled page up to +11.8, against a null holding the place −0.3 to +5.3, with the last word −1.2 to +1.0."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: What does the place of a word in a line say about the word?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is something done to a word at the end of a line as at the start?; docs/archiv/EXPERIMENTY_do_2026-10-29.md: Is the signal of the grid test after the cut anything more than the place of a word in a line?"
 fakta = []
 soubory = ["line_unit_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Co říká místo slova v řádku o slově?
+What does the place of a word in a line say about the word?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [line_unit_run.txt](line_unit_run.txt).
+Files: [line_unit_run.txt](line_unit_run.txt).

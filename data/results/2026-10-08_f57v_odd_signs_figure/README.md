@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_odd_signs_figure"
 datum = 2026-10-08
-datum_zdroj = "git: commit 32690a6e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 32690a6e, which added the oldest file"
 rodina = ""
-co = "Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter \"Hra s písmenky\" of remotefox_analyza_spojeni_dokumentu.m…"
-otazka = "Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter \"Hra s písmenky\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometrie kola\"; RemoteFox, 8. 10. 2026, of the quarter of the wheel straightened: \"at the bottom right there is o r a t l and that r is certainly not r ... it is almost like c, and the one beside it looks like y ... you see 171 ar there, there is a beautiful r, then o, and then something that under no circumstances is r, and it is not s either\")"
+co = "Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.m…"
+otazka = "Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026, of the quarter of the wheel straightened: \"at the bottom right there is o r a t l and that r is certainly not r ... it is almost like c, and the one beside it looks like y ... you see 171 ar there, there is a beautiful r, then o, and then something that under no circumstances is r, and it is not s either\")"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["f57v_odd_signs_figure_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
-Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter "Hra s písmenky" of remotefox_analyza_spojeni_dokumentu.m…
+Signs of the wheel of f57v that the transliteration reads r, s or a and RemoteFox does not, cut large from the scans for the eye (the chapter "Playing with letters" of remotefox_analyza_spojeni_dokumentu.m…
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [f57v_odd_signs_figure_run.txt](f57v_odd_signs_figure_run.txt).
+Files: [f57v_odd_signs_figure_run.txt](f57v_odd_signs_figure_run.txt).

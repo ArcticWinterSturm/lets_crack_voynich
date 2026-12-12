@@ -3,7 +3,7 @@
 ```toml
 jmeno = "sheet_period_look"
 datum = 2026-10-06
-datum_zdroj = "git: commit cdd94227, který přidal nejstarší soubor"
+datum_zdroj = "git: commit cdd94227, which added the oldest file"
 rodina = "sheet_period"
 co = "Is there a turning grille whose size changes by sheet?"
 otazka = "Is there a turning grille whose size changes by sheet? The period test folded from the start of every unit. (RemoteFox, 5 Oct 2026; the test the review docs/pozorovani/recenze_2026-10-06.md, finding 1, asked for)"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["sheet_period_look_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Is there a turning grille whose size changes by sheet?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [sheet_period_look_run.txt](sheet_period_look_run.txt).
+Files: [sheet_period_look_run.txt](sheet_period_look_run.txt).

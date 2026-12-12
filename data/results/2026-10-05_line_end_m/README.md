@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_end_m"
 datum = 2026-10-05
-datum_zdroj = "git: commit 070caa88, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 070caa88, which added the oldest file"
 rodina = ""
-co = "Stojí `m` na konci řádku opravdu místo `r` nebo `l`? (po kmenech)"
+co = "Does `m` at the end of a line really stand in place of `r` or `l`? (by stems)"
 otazka = "The m at the end of a line: does it stand for r or l, can the glyph be guessed, and what would the layer change? (RemoteFox, 5 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/line_end_m.py"
 skripty = ["scripts/archive/analysis/line_end_m.py"]
 commit = "070caa88"
 verdikt = ""
-vysledek = "rovnováha 270 proti 275 je součet dvou opačných posunů. Záměna z počtů neplyne a vyloučená není; u `y` vychází totéž. Po kmenech chí kvadrát 401 (zamíchaný text 48 ± 12); uhodnout `r`, nebo `l`: 58 až 60 % proti 56 %."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Stojí `m` na konci řádku opravdu místo `r` nebo `l`? (po kmenech)"
+vysledek = "the balance 270 against 275 is the sum of two opposite shifts. A substitution does not follow from the counts and is not excluded; the same comes out for `y`. By stems chi-squared 401 (shuffled text 48 ± 12); guessing `r` or `l`: 58 to 60 % against 56 %."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Does `m` at the end of a line really stand in place of `r` or `l`? (by stems)"
 fakta = []
 soubory = ["line_end_m_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Stojí `m` na konci řádku opravdu místo `r` nebo `l`? (po kmenech)
+Does `m` at the end of a line really stand in place of `r` or `l`? (by stems)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [line_end_m_run.txt](line_end_m_run.txt).
+Files: [line_end_m_run.txt](line_end_m_run.txt).

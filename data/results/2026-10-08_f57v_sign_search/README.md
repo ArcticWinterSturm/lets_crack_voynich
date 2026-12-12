@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_sign_search"
 datum = 2026-10-08
-datum_zdroj = "git: commit 32690a6e, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 32690a6e, which added the oldest file"
 rodina = ""
 co = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?"
-otazka = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand? (the chapter \"Hra s písmenky\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometrie kola\"; RemoteFox, 8. 10. 2026, of the sign the transliteration reads r: \"it is neither s nor r ... find it anywhere else in the text ... it is something like a bloody rotated 2\")"
+otazka = "Where else in the manuscript does the sign of the twelfth place of the row of f57v stand? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md, section \"Geometry of the wheel\"; RemoteFox, 8 Oct 2026, of the sign the transliteration reads r: \"it is neither s nor r ... find it anywhere else in the text ... it is something like a bloody rotated 2\")"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["f57v_sign_search_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Where else in the manuscript does the sign of the twelfth place of the row of f57v stand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [f57v_sign_search_run.txt](f57v_sign_search_run.txt).
+Files: [f57v_sign_search_run.txt](f57v_sign_search_run.txt).

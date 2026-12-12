@@ -3,7 +3,7 @@
 ```toml
 jmeno = "table_solver_loose_bench"
 datum = 2026-10-06
-datum_zdroj = "git: commit 5fe61afd, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 5fe61afd, which added the oldest file"
 rodina = "table_solver"
 co = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
 otazka = "Solver of a table cipher: is the manuscript \"one letter per word, read from a table\", written in the order of speech?"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["table_solver_loose_bench.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Solver of a table cipher: is the manuscript "one letter per word, read from a table", written in the order of speech?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [table_solver_loose_bench.txt](table_solver_loose_bench.txt).
+Files: [table_solver_loose_bench.txt](table_solver_loose_bench.txt).

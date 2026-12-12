@@ -3,7 +3,7 @@
 ```toml
 jmeno = "cut_classes"
 datum = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
 rodina = ""
 co = "Word classes and the order of classes after the cut: do the short pieces behave like function words?"
 otazka = "(docs/gramatika/SYNTEZA.md said \"five classes by shape, no order of classes\" on the words as written): a. Classes. When classes are found from the company a word keeps, do the same words fall together before and after the cut, and do they follow the classes by shape (K C X D P)? Are the short pieces that the cut makes into words (ol, ar, l, r...) a class like the function words of a language: frequent, short, standing between other words, saying what kind of word comes next? b. Order. Does the class of a word say something about the class of the next word beyond the seam (the last glyph of a word steers the first glyph of the next)? Is the tie that appears after the cut (docs/FAKTA.md A19:…"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["cut_classes_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Word classes and the order of classes after the cut: do the short pieces behave like function words?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [cut_classes_run.txt](cut_classes_run.txt).
+Files: [cut_classes_run.txt](cut_classes_run.txt).

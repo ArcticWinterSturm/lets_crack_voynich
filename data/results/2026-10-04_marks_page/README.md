@@ -3,9 +3,9 @@
 ```toml
 jmeno = "marks_page"
 datum = 2026-10-04
-datum_zdroj = "git: commit 37b34347, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 37b34347, which added the oldest file"
 rodina = ""
-co = "Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?"
+co = "Two keys at once: does the sign of a line mean something within its page?"
 otazka = "Two keys at once: does the extra glyph of a line mean something inside its page? (RemoteFox, 4 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/marks_page.py"
 skripty = ["scripts/archive/analysis/marks_page.py"]
 commit = "37b34347"
 verdikt = ""
-vysledek = "klíč „znak × stránka“ v textu není, aspoň ne takový, který by měnil četnosti. Znak navíc na stránce −0,6 / +1,4 / +1,1 odchylky; zasazený klíč u pětiny slov by dal +10,7 a víc."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?"
+vysledek = "the key \"sign × page\" is not in the text, at least not one that would change frequencies. Extra sign per page −0.6 / +1.4 / +1.1 deviations; a planted key in a fifth of the words would give +10.7 and more."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Two keys at once: does the sign of a line mean something within its page?"
 fakta = []
 soubory = ["marks_page_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?
+Two keys at once: does the sign of a line mean something within its page?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [marks_page_run.txt](marks_page_run.txt).
+Files: [marks_page_run.txt](marks_page_run.txt).

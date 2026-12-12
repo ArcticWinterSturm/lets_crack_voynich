@@ -3,9 +3,9 @@
 ```toml
 jmeno = "sanskrit_check"
 datum = 2026-10-04
-datum_zdroj = "git: commit 900af4fc, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 900af4fc, which added the oldest file"
 rodina = ""
-co = "Sanskrt jako kandidát, po slovech a po slabikách"
+co = "Sanskrit as a candidate, by words and by syllables"
 otazka = "Sanskrit as a candidate: the same measures on Sanskrit, Pali and Tibetan texts by words and by syllables (RemoteFox, 4 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/sanskrit_check.py"
 skripty = ["scripts/archive/analysis/sanskrit_check.py"]
 commit = "900af4fc"
 verdikt = ""
-vysledek = "nesedí ani po slovech, ani po slabikách, a padá na tomtéž co ostatní jazyky: sousedé se opakují. Sanskrt po slovech: slovník 5 301–6 667 různých v 10 000 (B 1 807), jednou 81–85 %; po slabikách 1 308–1 820, jednou 42–46 % (B 62–65 %). Opakované dvojice 2,46–4,37krát proti 1,13–1,24krát u B; tibetština po slabikách nejblíž (1,75krát)."
-zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sanskrt jako kandidát, po slovech a po slabikách"
+vysledek = "it does not fit either by words or by syllables, and it falls on the same thing as the other languages: neighbours repeat. Sanskrit by words: vocabulary 5,301–6,667 different in 10,000 (B 1,807), once 81–85 %; by syllables 1,308–1,820, once 42–46 % (B 62–65 %). Repeated pairs 2.46–4.37 times against 1.13–1.24 times for B; Tibetan by syllables is closest (1.75 times)."
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Sanskrit as a candidate, by words and by syllables"
 fakta = []
 soubory = ["sanskrit_check_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Sanskrt jako kandidát, po slovech a po slabikách
+Sanskrit as a candidate, by words and by syllables
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [sanskrit_check_run.txt](sanskrit_check_run.txt).
+Files: [sanskrit_check_run.txt](sanskrit_check_run.txt).

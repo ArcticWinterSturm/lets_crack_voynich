@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f66r_rewrite_rules"
 datum = 2026-10-08
-datum_zdroj = "git: commit 3cba6927, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3cba6927, which added the oldest file"
 rodina = ""
 co = "The fifteen pairs of f66r, a word of the column and the signs beside it, taken as worked examples of an aid for enciphering and deciphering: which rewrite rules would they show?"
-otazka = "The fifteen pairs of f66r, a word of the column and the signs beside it, taken as worked examples of an aid for enciphering and deciphering: which rewrite rules would they show? (the chapter \"Hra s písmenky\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 8. 10. 2026: \"I am not looking for a generator, I am looking for an aid for enciphering and deciphering\", \"at the least I expect the rewrite rules to be there\", \"split it by the parts of words, prefix, root, suffix, and check whether a pair of prefix and suffix does not answer to some rewrite rule something points at\", \"count on the clear text getting in everywhere, or falling out of the cipher text\")"
+otazka = "The fifteen pairs of f66r, a word of the column and the signs beside it, taken as worked examples of an aid for enciphering and deciphering: which rewrite rules would they show? (the chapter \"Playing with letters\" of remotefox_analyza_spojeni_dokumentu.md; RemoteFox, 8 Oct 2026: \"I am not looking for a generator, I am looking for an aid for enciphering and deciphering\", \"at the least I expect the rewrite rules to be there\", \"split it by the parts of words, prefix, root, suffix, and check whether a pair of prefix and suffix does not answer to some rewrite rule something points at\", \"count on the clear text getting in everywhere, or falling out of the cipher text\")"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["f66r_rewrite_rules_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 The fifteen pairs of f66r, a word of the column and the signs beside it, taken as worked examples of an aid for enciphering and deciphering: which rewrite rules would they show?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [f66r_rewrite_rules_run.txt](f66r_rewrite_rules_run.txt).
+Files: [f66r_rewrite_rules_run.txt](f66r_rewrite_rules_run.txt).

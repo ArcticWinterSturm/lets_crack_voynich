@@ -3,9 +3,9 @@
 ```toml
 jmeno = "line_start_under"
 datum = 2026-10-07
-datum_zdroj = "git: commit 3a34ce24, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3a34ce24, which added the oldest file"
 rodina = ""
-co = "Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?"
+co = "Does the start of a line avoid the start of the line above it, and which part of it?"
 otazka = "Does the start of a line avoid the start of the line above, and which part of it does?"
 mira = "Pairs of lines one under the other inside a paragraph (the opening line of a paragraph left out). The number of pairs with the same value, against the values dealt anew among the lines of the page (SHUFFLES times): awaited number, its spread, z. The same two lines apart."
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/line_start_under.py"
 skripty = ["scripts/archive/analysis/line_start_under.py"]
 commit = "3a34ce24"
 verdikt = "platí"
-vysledek = "platí. Řádek nezačíná stejným znakem jako řádek nad ním, u všech tří rukou a silně: 230 stejných dvojic ze 3 150 (7,3 %) proti čekaným 434, tedy −11,4 odchylky; po rukou −8,2 / −6,8 / −4,5 (ruce 1 / 2 / 3). Vyhýbání patří prvnímu znaku řádku jako takovému, ne znaku navíc: ten sám se vyhýbá jen slabě (38 proti 50) a to, zda řádek znak navíc má, se pod sebou nestřídá (+0,2). O dva řádky níž se znak vrací častěji (393 proti 345, +3,1). Kontroly prošly (prosté rozdání +0,7, zasazené vyhýbání −23,0). · I46: První znak řádku se vyhýbá prvnímu znaku řádku nad sebou u všech tří rukou; patří to prvnímu znaku řádku jako takovému, ne znaku přidanému navíc (dvojice řádků pod sebou, vyřazeny jen ty, kde odstavec otvírá spodní řádek (711 z 3 150 dvojic má jako horní řádek první řádek odstavce; bez nich podle recenze 215 z 2 495, čekáno 412, −12,1 odchylky), všechny ruce: celý první znak stejný 230 z 3 150 (čekáno 434 ± 18; −11,4 odchylky); po sejmutí znaku navíc 309 (445; −7,7); jen řádky bez znaku navíc 125 z 1 717 (264; −10,5); znak navíc u dvojic, které ho mají oba, 38 z 204 (50; −2,1); má řádek znak navíc: 1 921 (1 917; +0,2). Ruce 1 / 2 / 3, celý první znak: −8,2 / −6,8 / −4,5; ruka 1 stejný v 5,0 % dvojic. O dva řádky níž 393 proti 345 (+3,1))"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?; docs/fakta/fakta.toml I46"
+vysledek = "platí. A line does not begin with the same sign as the line above it, in all three hands and strongly: 230 identical pairs of 3,150 (7.3 %) against the expected 434, so −11.4 deviations; by hands −8.2 / −6.8 / −4.5 (hands 1 / 2 / 3). The avoidance belongs to the first sign of the line as such, not to the extra sign: that one avoids only weakly (38 against 50) and whether a line has an extra sign does not alternate one below another (+0.2). Two lines lower the sign returns more often (393 against 345, +3.1). The checks passed (plain dealing +0.7, planted avoidance −23.0). · I46: The first sign of a line avoids the first sign of the line above it in all three hands; this belongs to the first sign of the line as such, not to a sign added extra (pairs of lines one below another, excluded only those where the lower line opens a paragraph (711 of 3,150 pairs have as the upper line the first line of a paragraph; without them by the review 215 of 2,495, expected 412, −12.1 deviations), all hands: whole first sign the same 230 of 3,150 (expected 434 ± 18; −11.4 deviations); after removing the extra sign 309 (445; −7.7); only lines without an extra sign 125 of 1,717 (264; −10.5); extra sign for pairs that both have it, 38 of 204 (50; −2.1); whether the line has an extra sign: 1,921 (1,917; +0.2). Hands 1 / 2 / 3, whole first sign: −8.2 / −6.8 / −4.5; hand 1 the same in 5.0 % of pairs. Two lines lower 393 against 345 (+3.1))"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Does the start of a line avoid the start of the line above it, and which part of it?; docs/fakta/fakta.toml I46"
 fakta = ["I46"]
 soubory = ["line_start_under_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?
+Does the start of a line avoid the start of the line above it, and which part of it?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [line_start_under_run.txt](line_start_under_run.txt).
+Files: [line_start_under_run.txt](line_start_under_run.txt).

@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f57v_words"
 datum = 2026-10-08
-datum_zdroj = "git: commit e7f1ac02, který přidal nejstarší soubor"
+datum_zdroj = "git: commit e7f1ac02, which added the oldest file"
 rodina = ""
-co = "Která slova kola stojí i jinde v knize, a kde stojí `dairal`?"
+co = "Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?"
 otazka = "The words of the wheel of f57v in the rest of the manuscript, for remotefox_analyza_kola.md: which stand only on the wheel, which stand elsewhere and where, how often those stand first or last in a line, where the word outside the wheel (dairal) stands, and on which pages the rare words of the wheel gather."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f57v_words.py"
 skripty = ["scripts/archive/analysis/f57v_words.py"]
 commit = "e7f1ac02"
 verdikt = "s výhradou"
-vysledek = "Z 60 různých slov kola stojí 24 jen tady, 11 jinde nejvýš pětkrát a 25 je běžných. `dairal` odstavec ani stránku neotvírá; na začátku řádku je to nejspíš `airal` se znakem navíc. Vzácná slova kola se scházejí na stránkách s kruhy, ne tam, kde stojí `dairal`. · I64: Ze 60 různých slov kola f57v stojí 24 jen tady, 11 jinde nejvýš pětkrát, 25 je běžných (jen na kole: prstenec 1 11 slov, prstenec 3 6, střed 7 z 9, prstenec 4 žádné. Na kole se opakuje 6 slov, každé dvakrát (`ar`, `otey`, `dal`, `okal`, `daiin`, `aiin`); 8 slov leží i uvnitř delších slov kola, 37 dvojic, z toho 16 na `ar`. Běžná slova první v řádku (všechna slova 12 %): `tchor` 57 %, `saiin` 46 %, `sar` 43 %, `daiir` 41 %; `daram` poslední v 71 %) · I65: `dairal`, slovo vně kola, odstavec ani stránku neotvírá; má podobu slova ze začátku řádku (5 výskytů: f57v vně kola, f66r.68 (10. slovo z 12), f67v1.27 (poslední na paprsku), f86v6.36 a f115v.39 (první v řádku); žádný řádek nezačíná odstavec. V běžném textu první v řádku: `air` 0 z 64, `dair` 26 z 93 (28 %), `sair` 12 z 26 (46 %), `airal` 0 z 2, `dairal` 2 ze 3) · I66: Vzácná slova kola se scházejí na stránkách s kruhy, ne na stránkách, kde stojí `dairal` (17 slov kola s nejvýš 20 výskyty jinde (0,26 % slov textu); výskytů na stránce / čekáno / náhodou: f68v1 5 / 0,3 / 0,0 % (`shes` 5×), f85r2 4 / 0,4 / 0,1 %, f70v1 3 / 0,2 / 0,2 %, f73r 3 / 0,3 / 0,2 %, f70v2 3 / 0,3 / 0,5 %, f68r1 2 / 0,2 / 1,3 %; stránky s `dairal`: f66r 3 / 0,9 / 6,5 %, f67v1, f115v a f86v6 je…"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Která slova kola stojí i jinde v knize, a kde stojí `dairal`?; docs/fakta/fakta.toml I64; docs/fakta/fakta.toml I65; docs/fakta/fakta.toml I66"
+vysledek = "Of 60 different words of the wheel 24 stand only here, 11 elsewhere at most five times and 25 are common. `dairal` does not open a paragraph or a page; at the start of a line it is most likely `airal` with an extra sign. The rare words of the wheel gather on pages with circles, not where `dairal` stands. · I64: Of 60 different words of the wheel of f57v 24 stand only here, 11 elsewhere at most five times, 25 are common (only on the wheel: ring 1 11 words, ring 3 6, centre 7 of 9, ring 4 none. On the wheel 6 words repeat, each twice (`ar`, `otey`, `dal`, `okal`, `daiin`, `aiin`); 8 words lie also inside longer words of the wheel, 37 pairs, of them 16 on `ar`. Common words first in a line (all words 12 %): `tchor` 57 %, `saiin` 46 %, `sar` 43 %, `daiir` 41 %; `daram` last in 71 %) · I65: `dairal`, a word outside the wheel, does not open a paragraph or a page; it has the form of a word from the start of a line (5 occurrences: f57v outside the wheel, f66r.68 (10th word of 12), f67v1.27 (last on a ray), f86v6.36 and f115v.39 (first in a line); no line opens a paragraph. In ordinary text first in a line: `air` 0 of 64, `dair` 26 of 93 (28 %), `sair` 12 of 26 (46 %), `airal` 0 of 2, `dairal` 2 of 3) · I66: Rare words of the wheel gather on pages with circles, not on pages where `dairal` stands (17 words of the wheel with at most 20 occurrences elsewhere (0.26 % of the words of the text); occurrences on the page / expected / by chance: f68v1 5 / 0.3 / 0.0 % (`shes` 5×), f85r2 4 / 0.4 / 0.1 %, f70v1 3 / 0.2 / 0.2 %, f73r 3 / 0.3 / 0.2 %, f70v2 3 / 0.3 / 0.5 %, f68r1 2 / 0.2 / 1.3 %; pages with `dairal`: f66r 3 / 0.9 / 6.5 %, f67v1, f115v and f86v6 is…"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?; docs/fakta/fakta.toml I64; docs/fakta/fakta.toml I65; docs/fakta/fakta.toml I66"
 fakta = ["I64", "I65", "I66"]
 soubory = ["f57v_words_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Která slova kola stojí i jinde v knize, a kde stojí `dairal`?
+Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f57v_words_run.txt](f57v_words_run.txt).
+Files: [f57v_words_run.txt](f57v_words_run.txt).

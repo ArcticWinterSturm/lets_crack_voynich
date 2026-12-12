@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f57v_contained_words"
 datum = 2026-10-08
-datum_zdroj = "git: commit 823e42ad, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 823e42ad, which added the oldest file"
 rodina = ""
-co = "Která slova kola stojí i jinde v knize, a kde stojí `dairal`?"
+co = "Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?"
 otazka = "The words of the wheel of f57v that stand inside longer words of the wheel: the scan with the transliteration written over it (as in theory_page_figures.py), and over the ink every place where a word that stands by itself on the wheel lies inside a longer word, as a run of whole glyphs (`ch`, `sh`, `ckh`, a run of `i` are one glyph)."
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/figures/f57v_contained_words.py"
 skripty = ["scripts/figures/f57v_contained_words.py"]
 commit = "823e42ad"
 verdikt = ""
-vysledek = "Z 60 různých slov kola stojí 24 jen tady, 11 jinde nejvýš pětkrát a 25 je běžných. `dairal` odstavec ani stránku neotvírá; na začátku řádku je to nejspíš `airal` se znakem navíc. Vzácná slova kola se scházejí na stránkách s kruhy, ne tam, kde stojí `dairal`."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Která slova kola stojí i jinde v knize, a kde stojí `dairal`?"
+vysledek = "Of 60 different words of the wheel 24 stand only here, 11 elsewhere at most five times and 25 are common. `dairal` does not open a paragraph or a page; at the start of a line it is most likely `airal` with an extra sign. The rare words of the wheel gather on pages with circles, not where `dairal` stands."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?; docs/fakta/fakta.toml I61"
 fakta = []
 soubory = ["f57v_contained_words_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Která slova kola stojí i jinde v knize, a kde stojí `dairal`?
+Which words of the wheel stand elsewhere in the book too, and where does `dairal` stand?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f57v_contained_words_run.txt](f57v_contained_words_run.txt).
+Files: [f57v_contained_words_run.txt](f57v_contained_words_run.txt).

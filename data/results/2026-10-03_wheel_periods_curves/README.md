@@ -3,7 +3,7 @@
 ```toml
 jmeno = "wheel_periods_curves"
 datum = 2026-10-03
-datum_zdroj = "git: commit 3c3488a4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 3c3488a4, which added the oldest file"
 rodina = ""
 co = "Is a turning wheel seen in the text?"
 otazka = "Is a turning wheel seen in the text? A search for the period of a wheel. (RemoteFox, 3 Oct 2026)"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["wheel_periods_curves.json"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Is a turning wheel seen in the text?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [wheel_periods_curves.json](wheel_periods_curves.json).
+Files: [wheel_periods_curves.json](wheel_periods_curves.json).

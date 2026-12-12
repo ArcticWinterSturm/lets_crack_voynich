@@ -3,7 +3,7 @@
 ```toml
 jmeno = "cut_texts"
 datum = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
 rodina = ""
 co = "The texts for the grammar tests after the cut: the manuscript in four forms, real languages glued and cut again (RemoteFox, 5 Oct 2026)"
 otazka = "the grammar attempts (docs/gramatika/SYNTEZA.md) read the words as written. A fifth of the written words may be two words (docs/FAKTA.md A17, A18). The scripts cut_grammar_tests.py, cut_classes.py, cut_endings.py and cut_parallels.py ask whether the verdicts hold on the text with the glued words cut apart. This module gives them the texts, the controls and the nulls, so that every script cuts and shuffles the same way."
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["cut_texts_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 The texts for the grammar tests after the cut: the manuscript in four forms, real languages glued and cut again (RemoteFox, 5 Oct 2026)
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [cut_texts_run.txt](cut_texts_run.txt).
+Files: [cut_texts_run.txt](cut_texts_run.txt).

@@ -3,10 +3,10 @@
 ```toml
 jmeno = "f57v_ring1_gaps"
 datum = 2026-10-08
-datum_zdroj = "git: commit 9ded30c0, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 9ded30c0, which added the oldest file"
 rodina = ""
-co = "Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?"
-otazka = "Is sal,y at the start of ring 1 of the wheel of f57v one word or three items, by the gaps in the ink? (the fourth review of FAKTA I85: the gaps between sa, l and y, 16,7 and 20,6 points, lie between the gap inside a word, which was only guessed, and the gap between items)"
+co = "Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?"
+otazka = "Is sal,y at the start of ring 1 of the wheel of f57v one word or three items, by the gaps in the ink? (the fourth review of FAKTA I85: the gaps between sa, l and y, 16.7 and 20.6 points, lie between the gap inside a word, which was only guessed, and the gap between items)"
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f57v_ring1_gaps.py"
 skripty = ["scripts/archive/analysis/f57v_ring1_gaps.py"]
 commit = "9ded30c0"
 verdikt = ""
-vysledek = "Kolo f57v je první z 26 kruhových textů (0,122 nad slovy k porovnání; druhý f73v 0,074), ale s celými položkami deváté a z vlastních slov kola nic (0,019; 29,72 %). Na pořadí záleží (přeházené prstence 0,683 proti 0,757; 0,2 %), nese to `sa` `l` `y` na začátku prvního prstence (`saly` 0,6 %, po započtení patnácti slov asi 2,7 %). Mezery mezi `sa`, `l`, `y` čtení toho místa nerozhodnou."
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?"
+vysledek = "The wheel f57v is the first of 26 circular texts (0.122 above the words for comparison; the second f73v 0.074), but with whole items ninth and with the wheel's own words nothing (0.019; 29.72 %). The order matters (shuffled rings 0.683 against 0.757; 0.2 %), it is carried by `sa` `l` `y` at the start of the first ring (`saly` 0.6 %, after counting fifteen words about 2.7 %). The gaps between `sa`, `l`, `y` do not decide the reading of that place."
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?"
 fakta = []
 soubory = ["f57v_ring1_gaps_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?
+Is the column of words of f66r close precisely to the wheel f57v, and does the order of items on the wheel matter?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f57v_ring1_gaps_run.txt](f57v_ring1_gaps_run.txt).
+Files: [f57v_ring1_gaps_run.txt](f57v_ring1_gaps_run.txt).

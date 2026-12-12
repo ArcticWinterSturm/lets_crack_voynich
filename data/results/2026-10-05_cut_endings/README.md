@@ -3,7 +3,7 @@
 ```toml
 jmeno = "cut_endings"
 datum = 2026-10-05
-datum_zdroj = "git: commit 4571bc5f, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 4571bc5f, which added the oldest file"
 rodina = ""
 co = "Does the ending, or the beginning, sort a word into a class after the cut?"
 otazka = "docs/FAKTA.md P12 (scripts/archive/analysis/grammar_tests2.py, T4) said on the words as written: words with the same ending keep similar company mainly on the right, which is the seam; real languages have it on the left; the ending does not sort a word into a class. A fifth of the written words may be two words, and the cut takes many endings off as words of their own. Does P12 hold on the cut text, and what do real languages show after the same damage?"
@@ -19,11 +19,11 @@ zdroj_vysledku = ""
 fakta = []
 soubory = ["cut_endings_run.txt"]
 data_v_gitu = true
-vyplneno = "auto, výsledek nezapsán"
+vyplneno = "auto, result not written"
 ```
 
 Does the ending, or the beginning, sort a word into a class after the cut?
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git. There is no result in FACT or in an experiment write-up that would name the files.
 
-Soubory: [cut_endings_run.txt](cut_endings_run.txt).
+Files: [cut_endings_run.txt](cut_endings_run.txt).

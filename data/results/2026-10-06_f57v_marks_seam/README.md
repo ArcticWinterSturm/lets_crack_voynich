@@ -3,9 +3,9 @@
 ```toml
 jmeno = "f57v_marks_seam"
 datum = 2026-10-06
-datum_zdroj = "git: commit 2320ece4, který přidal nejstarší soubor"
+datum_zdroj = "git: commit 2320ece4, which added the oldest file"
 rodina = ""
-co = "Poslední značka a první znak slova za ní k sobě patří"
+co = "The last mark and the first sign of the word after it belong together"
 otazka = "Are the items \"marks, then a word\" in the rings of f57v examples of the seam? (RemoteFox, 6 Oct 2026)"
 mira = "nezapsáno"
 nula = "nezapsáno"
@@ -14,16 +14,16 @@ skript = "scripts/archive/analysis/f57v_marks_seam.py"
 skripty = ["scripts/archive/analysis/f57v_marks_seam.py"]
 commit = "2320ece4"
 verdikt = "platí / s výhradou"
-vysledek = "platí, ale: poslední značka skupiny a první znak slova za ní k sobě patří, ale nesou to čtyři položky ze třinácti (`k eeety`, `s aiin`, `f o rkedam`, `l o lkeeol`) a míra nerozliší, jestli je značka konec předchozího slova, nebo odtržený první znak téhož slova. Proti švu textu +0,49 až +0,87 bitu, přeházení pod 1 %; bez těch čtyř zbývá +0,18 až −0,12. Deset položek ze třinácti jde po směru švu (`f o rkedam` 4,6×, `s aiin` 5,0×). První značka dvojice roli nehraje (74 až 88 %); obyčejný šev bez značky vychází slaběji (2 až 12 %). · I38: Položky „značky, potom slovo“ v prstencích f57v patří poslední značka skupiny k prvnímu znaku slova za ní jako sousední znaky; jestli přes mezeru (šev, značka jako nastavení), nebo uvnitř slova (první znak psaný zvlášť), test nerozliší (průměr log2 poměru k běžnému u 13 položek: +0,85 (jak je psán), +0,85 (očištěný), +0,53 (opatrný řez), +0,61 (volný řez), +0,61 (na samostatná slova); po směru švu 9 až 10 ze 13; největší `k` → `e-` 8,5×, `s` → `a-` 5,0×, `o` → `r-` 4,6×, `o` → `l-` 3,4×)"
-zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: Poslední značka a první znak slova za ní k sobě patří; docs/fakta/fakta.toml I38"
+vysledek = "platí, but: the last mark of a group and the first sign of the word after it belong together, but it is carried by four items of thirteen (`k eeety`, `s aiin`, `f o rkedam`, `l o lkeeol`) and the measure does not tell whether the mark is the end of the preceding word or a detached first sign of the same word. Against the seam of the text +0.49 to +0.87 bit, shuffling under 1 %; without those four +0.18 to −0.12 remains. Ten items of thirteen go in the direction of the seam (`f o rkedam` 4.6×, `s aiin` 5.0×). The first mark of the pair plays no role (74 to 88 %); an ordinary seam without a mark comes out weaker (2 to 12 %). · I38: In the items \"marks, then a word\" in the rings of f57v the last mark of a group belongs to the first sign of the word after it as neighbouring signs; whether across a space (seam, mark as a setting) or inside the word (first sign written separately), the test does not distinguish (mean of log2 of the ratio to the usual for 13 items: +0.85 (as written), +0.85 (cleaned), +0.53 (careful cut), +0.61 (free cut), +0.61 (into separate words); in the direction of the seam 9 to 10 of 13; largest `k` → `e-` 8.5×, `s` → `a-` 5.0×, `o` → `r-` 4.6×, `o` → `l-` 3.4×)"
+zdroj_vysledku = "remotefox/remotefox_analyza_kola_pokusy.md: The last mark and the first sign of the word after it belong together; docs/fakta/fakta.toml I38"
 fakta = ["I38"]
 soubory = ["f57v_marks_seam_run.txt"]
 data_v_gitu = true
 vyplneno = "auto"
 ```
 
-Poslední značka a první znak slova za ní k sobě patří
+The last mark and the first sign of the word after it belong together
 
-Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+Header filled in by machine when the data were moved (29 Oct 2026, phase D1): question, measure, null and check from the docstring of the script, result and verdict from the FACT lines and the write-ups of experiments that name the files, date and commit from git.
 
-Soubory: [f57v_marks_seam_run.txt](f57v_marks_seam_run.txt).
+Files: [f57v_marks_seam_run.txt](f57v_marks_seam_run.txt).
