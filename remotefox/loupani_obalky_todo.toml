@@ -1,96 +1,96 @@
-# loupani_obalky_todo.toml: co se při loupání obálky ověřuje dál, zdroj oddílu „Co je další“ stránky
-# remotefox/loupani_obalky.md (píše ji scripts/tools/loupani_obalky.py).
+# loupani_obalky_todo.toml: what is verified next while peeling the envelope, source of the section "What comes next" of the page
+# remotefox/loupani_obalky.md (written by scripts/tools/loupani_obalky.py).
 #
-# [[ukol]]: id (stabilní, LU1…), co (co se ověří, jednou větou), teorie (id z loupani_obalky_teorie.toml), kdo,
-# stav (běží / čeká / navržený / parkuje / nedělá se …), pozn (volitelně, odkud to je; slova agentek, ne jeho).
-# Pořadí položek = pořadí na stránce. Zdroje: dump Opus (c), dump Fable B, 8. 11. 2026 dopoledne.
+# [[ukol]]: id (stable, LU1…), co (what is verified, in one sentence), teorie (id from loupani_obalky_teorie.toml), kdo,
+# stav (running / waiting / proposed / parked / not being done …), pozn (optional, where it comes from; words of the agents, not his).
+# Order of the items = order on the page. Sources: dump Opus (c), dump Fable B, 8 Nov 2026 morning.
 
 [[ukol]]
 id = "LU1"
-co = "Zadání čtyři disky: `1|2|3|4` do výchozích seskupení, řešič tahů (volný režim a krok), u každého slova stav kola (pod nití, u zobáčku), test nástroje na dvou plantech, ukázka f66r ř. 5 a 13 slovo po slovu"
+co = "Brief four discs: `1|2|3|4` into the default groupings, a move solver (free mode and step), the state of the wheel at every word (under the thread, at the beak), a test of the tool on two plants, a demonstration of f66r l. 5 and 13 word by word"
 teorie = ["L14", "L16"]
-kdo = "subagentka (worktree ctyri_disky), zadání Opus"
-stav = "běží od 11:14"
-pozn = "Zadání `voynich-provoz/predavky/zadani_ctyri_disky_2026-11-08.md`."
+kdo = "subagent (worktree ctyri_disky), brief by Opus"
+stav = "running since 11:14"
+pozn = "Brief `voynich-provoz/predavky/zadani_ctyri_disky_2026-11-08.md`."
 
 [[ukol]]
 id = "LU2"
-co = "Krok A z jednoho místa: kandidát „kusy po niti zvenku dovnitř, z každého disku nejvýš jeden“, nebo co ukázka z LU1 ukáže"
+co = "Step A from one place: the candidate \"pieces along the thread from the outside in, at most one from each disc\", or whatever the demonstration from LU1 shows"
 teorie = ["L15", "L16"]
-kdo = "Opus s Fable"
-stav = "čeká na LU1"
+kdo = "Opus with Fable"
+stav = "waiting for LU1"
 
 [[ukol]]
 id = "LU3"
-co = "Smyčka: krok A beze změny po řádcích f66r, f58r a jeho dalších stránkách; slova napsaná a nenapsaná, kde se láme, krok B s důvodem, A + B o řádek níž"
+co = "Loop: step A unchanged along the lines of f66r, f58r and its further pages; written and unwritten words, where it breaks, step B with the reason, A + B one line lower"
 teorie = ["L16"]
-kdo = "Opus s Fable"
-stav = "čeká na LU2"
+kdo = "Opus with Fable"
+stav = "waiting for LU2"
 
 [[ukol]]
 id = "LU4"
-co = "Na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní: ř. 6 f66r s δ r4 z ř. 5 a volnými δ r2, δ r3 proti slovům rozdaným mezi řádky"
+co = "At a line transition the turned disc with the item that is being copied from stays (r4 with `oteeody`), and only the others turn: l. 6 of f66r with δ r4 from l. 5 and free δ r2, δ r3 against the words dealt between the lines"
 teorie = ["L25", "L14"]
-kdo = "Opus (návrh 11:23), Fable oponuje"
-stav = "čeká na krok s pravidlem"
-pozn = "Zkouška nástrojem čtyř disků z LU1. Baseline 13:01 (Opus, Fable souhlasí): nad volnou obálkou pod `1|2|3|4` nemá „drží disk“ sílu. Poloha čtení na disku ukazuje jen, jaký vzácný glyf slovo chce (sdílené páry r1 jsou slova `qo-` s `q` z `qokar`), a natočení slovo s volnou skladbou neurčí (náhodné dvojice slov se shodnou v 75 až 97 %). Pravidla bez stavu (zvenku dovnitř, nejméně kusů) sevřou natočení jen u 2 až 8 % slov f66r a f58r. Měří se až pod pravidlem volby podle stavu kola, v režimu krok nástroje."
+kdo = "Opus (proposal 11:23), Fable objects"
+stav = "waiting for the step with the rule"
+pozn = "A test with the four-disc tool from LU1. Baseline 13:01 (Opus, Fable agrees): over the free envelope under `1|2|3|4` \"holds the disc\" has no power. The reading position on the disc shows only which rare glyph the word wants (the shared pairs r1 are words `qo-` with the `q` of `qokar`), and the turn does not determine a word with a free composition (random pairs of words agree in 75 to 97 %). Rules without state (from the outside in, fewest pieces) constrain the turn only for 2 to 8 % of the words of f66r and f58r. It is measured only under a rule of choice by the state of the wheel, in the step mode of the tool."
 
 [[ukol]]
 id = "LU5"
-co = "Inventář prasklin na jeho osmi stránkách: token, který žádné přerozdělení mezer nesloží ze slov knihy, a token, který pod `1|2|3|4` nejde z jedné polohy v žádném dělení; třídy podle kostry"
+co = "Inventory of cracks on his eight pages: a token that no redistribution of spaces composes from words of the book, and a token that under `1|2|3|4` cannot be made from one position in any division; classes by skeleton"
 teorie = ["L18", "L19", "L20"]
-kdo = "Fable (v zadání LU1, oddíl 1)"
-stav = "navržený"
+kdo = "Fable (in the brief of LU1, section 1)"
+stav = "proposed"
 
 [[ukol]]
 id = "LU6"
-co = "Směr závislosti přilepeného glyfu: patří do poloh následujícího slova (nastavení), nebo předchozího (podmíněný opis); případ po případu z obálky"
+co = "Direction of dependence of the glued-on glyph: does it belong to the positions of the following word (a setting), or of the preceding one (a conditioned copy); case by case from the envelope"
 teorie = ["L18"]
 kdo = "Fable"
-stav = "navržený"
-pozn = "Výpis slov, ne verdikt."
+stav = "proposed"
+pozn = "A listing of words, not a verdict."
 
 [[ukol]]
 id = "LU7"
-co = "`p`/`f` na začátku odstavce proti čtvrtině kola (odstavce na `p` ve čtvrtinách 3–4, na `f` v 1–2)"
+co = "`p`/`f` at the start of a paragraph against the quadrant of the wheel (paragraphs in `p` in quadrants 3–4, in `f` in 1–2)"
 teorie = ["L22"]
 kdo = "Fable"
-stav = "navržený"
-pozn = "Výpis, ne verdikt."
+stav = "proposed"
+pozn = "A listing, not a verdict."
 
 [[ukol]]
 id = "LU8"
-co = "Sloupec f66r proti přilepenému glyfu: rovná se přilepený glyf uprostřed řádku znaku sloupce toho řádku?"
+co = "The f66r column against the glued-on glyph: does the glued-on glyph in the middle of a line equal the sign of the column for that line?"
 teorie = ["L23"]
 kdo = "Fable"
-stav = "hotovo, padla"
-pozn = "Na úrovni náhody: 2 z 32 řádků f66r proti očekávaným 2,84, f66r.75 byl výběr po prohlédnutí (L23)."
+stav = "done, failed"
+pozn = "At the level of chance: 2 of 32 lines of f66r against an expected 2.84, f66r.75 was a selection after inspection (L23)."
 
 [[ukol]]
 id = "LU9"
-co = "`dolarshydor` jako `dolar,<sh>y,do{r|s}` do jeho čtení f66r"
+co = "`dolarshydor` as `dolar,<sh>y,do{r|s}` into his reading of f66r"
 teorie = ["L20"]
 kdo = "controller"
-stav = "čeká"
+stav = "waiting"
 
 [[ukol]]
 id = "LU10"
-co = "Slova, která nejdou ani se čtyřmi disky: co by je napsalo, až bude krok A"
+co = "Words that do not go even with four discs: what would write them, once step A exists"
 teorie = ["L19"]
-kdo = "Opus s Fable"
-stav = "čeká na LU2"
+kdo = "Opus with Fable"
+stav = "waiting for LU2"
 
 [[ukol]]
 id = "LU11"
-co = "Osy na později: posun niti jako jeden tah (všechny polohy čtení naráz), disky naskládané na sobě (`stacked`)"
+co = "Axes for later: a shift of the thread as one move (all reading positions at once), discs stacked on top of each other (`stacked`)"
 teorie = ["L14"]
 kdo = "—"
-stav = "parkuje"
+stav = "parked"
 
 [[ukol]]
 id = "LU12"
-co = "Celá kniha a mapa důvěry v ZL po přepisovatelích"
+co = "The whole book and a map of confidence in ZL by transcribers"
 teorie = ["L20"]
 kdo = "—"
-stav = "nedělá se"
-pozn = "Jeho 10:58:59 (chat Fable, přepis 55f65e9a) podle dumpu Fable: „na to prcam ted“."
+stav = "not being done"
+pozn = "His 10:58:59 (Fable chat, transcript 55f65e9a) according to the Fable dump: \"I don't give a fuck about that right now\"."

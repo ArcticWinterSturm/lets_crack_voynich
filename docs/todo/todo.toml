@@ -1,601 +1,601 @@
-# todo.toml: rejstřík položek TODO, zdroj pravdy. TODO.md nese úvod, prózu oddílů a direktivy {todo}, které
-# z tohohle souboru vykreslí seznamy; ručně se píše jen sem.
-# Pole: id (stabilní), priorita (P0/P1/P2; chybí-li, vynecháno), oddil (nadpis oddílu bez závorky), cislo (číslo
-# položky číslovaného seznamu), nazev (tučný název doslova, bez předpony priority), remotefox = true (oddíl
-# „Od RemoteFoxe“ nebo jeho slova s datem v položce), uvod (odstavec, který na stránce stojí před položkou),
-# co (text za tučným názvem doslova), pohled a stav (konec položky „ · <pohled>: <stav>“; chybí-li, platí řádek
-# „Pohled …“ oddílu), fakta (kódy FAKTA zmíněné v položce). Pořadí položek = pořadí na stránce.
+# todo.toml: registry of TODO items, the source of truth. TODO.md carries the introduction, the prose of the sections and the {todo} directives that
+# render lists from this file; it is written by hand only here.
+# Fields: id (stable), priorita (P0/P1/P2; if missing, omitted), oddil (section heading without the bracket), cislo (number
+# of the item of a numbered list), nazev (bold name verbatim, without the priority prefix), remotefox = true (the section
+# "Od RemoteFoxe" or his words with a date in the item), uvod (a paragraph that stands before the item on the page),
+# co (text after the bold name verbatim), pohled and stav (the end of the item " · <pohled>: <stav>"; if missing, the line
+# "Pohled …" of the section applies), fakta (FAKTA codes mentioned in the item). Order of items = order on the page.
 
 [[ukol]]
 id = "T142"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 1: kus mezi dvěma nitěmi"
+nazev = "Wheel plan 1: the piece between two threads"
 remotefox = true
-co = "(RemoteFox 6. 11.: „máš vymyslet jak by se to prakticky používalo, napsat programy co to ověří a naházet je do poolu“, „postarej se, že věci, co považuješ za podstatné, budou prozkoumané“; jeho předpoklad: písmeno expanduje na kus 1–10 znaků, žádná výplň.) Výstup = souvislý běh znaků výstupního prstence (3, 4, 1; přes hranice položek) od niti písmena po niť dalšího písmena, po směru hodin, délka 1–10; konec slova podle délky slova v textu; z konce kusu plyne místo dalšího písmena. Nad programy vstupu (čtvrtiny, kroky do jiného prstence, vstup na prstenci 2 nebo 4). Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "hotovo 6. 11.: ne (I283), kontrola prošla, programy napíšou 3–13 % slov rukopisu (plant 95–100 %), žvatlání 38–46 % proti 4,9 / 3,6 %."
+co = "(RemoteFox 6 Nov: \"you are to figure out how it would be used in practice, write programs that verify it and throw them into the pool\", \"make sure that the things you consider essential get explored\"; his assumption: a letter expands into a piece of 1–10 signs, no filler.) Output = a continuous run of signs of the output ring (3, 4, 1; across item boundaries) from the thread of a letter to the thread of the next letter, clockwise, length 1–10; the end of the word by the length of the word in the text; the end of the piece determines the place of the next letter. Over input programs (quadrants, steps into another ring, input on ring 2 or 4). Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "6 Nov"
+stav = "done 6 Nov: no (I283), check passed, the programs write 3–13 % of the words of the manuscript (plant 95–100 %), babble 38–46 % against 4.9 / 3.6 %."
 fakta = ["I281", "I283"]
 
 [[ukol]]
 id = "T143"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 2: kus do zobáčku"
+nazev = "Wheel plan 2: the piece into the beak"
 remotefox = true
-co = "(RemoteFox 4. 11.: „chci prostě opisovat kam míří který zobáček, protože u toho nemusím myslet a dělat chyby. prostě to vidím opticky.“) Výstup = běh od niti po nejbližší `v` téhož prstence po směru hodin; totéž jako T142, jiné ukončení. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "spočítáno 6. 11.: ne (I285), programy napíšou nanejvýš 4,8 % slov f58r a f66r, plant ani pool nebyly potřeba (hotovo, nechané kvůli odkazům z T144 a T148)."
+co = "(RemoteFox 4 Nov: \"i simply want to copy where each beak points, because with that i don't have to think and make mistakes. i simply see it optically.\") Output = a run from the thread to the nearest `v` of the same ring clockwise; the same as T142, a different ending. Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "6 Nov"
+stav = "computed 6 Nov: no (I285), the programs write at most 4.8 % of the words of f58r and f66r, neither plant nor pool were needed (done, kept because of the references from T144 and T148)."
 fakta = ["I281", "I285"]
 
 [[ukol]]
 id = "T144"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 3: rám a šev pod otočením"
+nazev = "Wheel plan 3: frame and seam under a turn"
 remotefox = true
-co = "(RemoteFox 6. 11.: „něco to říká o geometrii a použití. to že to nevychází u jiných rámů znamená že něco mezitím nechápeme. nějakou rotaci nebo tak něco“.) Slovo oblékají na kole jen dvě skupiny značek (`o d` + `okeeod`, `l o` + `lkeeol`, I68), skupina značek se čte jako pravidlo švu ve 12 ze 14 skupin (I90, I145), dvojice značek po směru hodin jsou dvojice švu v 5 z 9 (I193). Napřed geometrie bez jazyka: pro každé otočení prstence 3 proti 1 (68 míst) a čtvrtinu spočítat, kolik skupin rám a šev vysvětlí; nula přeházené kolo a losovaná otočení, plant, kde rám vzniká mechanicky. Otočení, které sjednotí víc skupin než nula, jde do T142 a T143 jako pevná poloha."
-pohled = "6. 11."
-stav = "dělá agentka kola sama; nezačato."
+co = "(RemoteFox 6 Nov: \"it says something about the geometry and the use. that it doesn't come out for other frames means that we are not understanding something in between. some rotation or something\".) A word is dressed on the wheel by only two groups of marks (`o d` + `okeeod`, `l o` + `lkeeol`, I68), a group of marks reads as a rule of the seam in 12 of 14 groups (I90, I145), pairs of marks clockwise are pairs of the seam in 5 of 9 (I193). First geometry without language: for every turn of ring 3 against 1 (68 places) and every quadrant count how many groups the frame and the seam explain; null a shuffled wheel and drawn turns, a plant where the frame arises mechanically. A turn that unites more groups than the null goes into T142 and T143 as a fixed position."
+pohled = "6 Nov"
+stav = "the wheel agent does it herself; not started."
 fakta = ["I68", "I90", "I145", "I193"]
 
 [[ukol]]
 id = "T145"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 4: číslovaný znak pod nití jako pokyn"
+nazev = "Wheel plan 4: the numbered sign under the thread as an instruction"
 remotefox = true
-co = "(RemoteFox 6. 11.: „něco ti říká otoč … lavice … změň kvadrant … změň prstenec“.) Znaky `169v`, `170`, `171`, `172` stojí jen v řadě a kniha je nepíše; pod nití jsou pokyn. I278 zkusil jen otočení a čtvrtinu; nezkoušené: přepni výstupní prstenec, napiš lavici se znakem řady. Rozšíření `sign_ops` ve `wheel_rules`, spolu s T146. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "spočítáno 6. 11.: ne (I287), krok 0: přepnutí prstence u pokynu (pro písmeno i jako stav) a lavice u pokynu napíšou nanejvýš 0,815 / 0,735 slov f58r / f66r, pravý program i se šumem čtenáře ≥ 0,90; pool nebyl potřeba."
+co = "(RemoteFox 6 Nov: \"something tells you turn … bench … change quadrant … change ring\".) The signs `169v`, `170`, `171`, `172` stand only in the row and the book does not write them; under the thread they are an instruction. I278 tried only a turn and a quadrant; untried: switch the output ring, write a bench with a sign of the row. An extension of `sign_ops` in `wheel_rules`, together with T146. Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "6 Nov"
+stav = "computed 6 Nov: no (I287), step 0: switching a ring at an instruction (for a letter also as a state) and a bench at an instruction write at most 0.815 / 0.735 of the words of f58r / f66r, the true program even with reader noise ≥ 0.90; the pool was not needed."
 fakta = ["I278", "I281", "I287"]
 
 [[ukol]]
 id = "T146"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 5: lavice s vysokým znakem jako pokyn"
+nazev = "Wheel plan 5: a bench with a gallows as an instruction"
 remotefox = true
-co = "(RemoteFox 6. 11.: „něco ti říká otoč … lavice … změň kvadrant … změň prstenec“.) Při lavici (`ckh`, `cth`, `cph`, `cfh`, na kole není) přejde výstup na jiný prstenec, nebo se do lavice opíše znak řady (`bench2`). Spojit s T145; otevřené z T003: proč lavice na začátku slova. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "spočítáno 6. 11.: ne (I287), lavice jako opsaný znak řady přidá nanejvýš +0,035 pokrytí, lavice jako přepínač prstence (stav) jen strop holé rodiny 0,65; otevřené zůstává T003 (proč lavice na začátku slova)."
+co = "(RemoteFox 6 Nov: \"something tells you turn … bench … change quadrant … change ring\".) At a bench (`ckh`, `cth`, `cph`, `cfh`, not on the wheel) the output goes to another ring, or a sign of the row is copied into the bench (`bench2`). Join with T145; open from T003: why a bench at the start of a word. Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "6 Nov"
+stav = "computed 6 Nov: no (I287), a bench as a copied sign of the row adds at most +0.035 coverage, a bench as a ring switch (state) only the ceiling of the bare family 0.65; T003 stays open (why a bench at the start of a word)."
 fakta = ["I215", "I218", "I241", "I281", "I287"]
 
 [[ukol]]
 id = "T147"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 7: šev jako otisk autoklíče"
+nazev = "Wheel plan 7: the seam as a fingerprint of an autokey"
 remotefox = true
-co = "(RemoteFox 4. 11.: „otoč kolo po každém znaku co zapíšeš … znak by mi řekl o kolik mám otočit, takže proměnlivý step“; „zobáček na to, co jsem napsala“.) Krok = funkce posledního napsaného kusu (`wheel_rules`, `autokey=piece`); s plantem bez výplně porovnat tabulku švu plantu s rukopisem (I145). Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "23. 11."
-stav = "spočítáno: zobáček po každém písmenu na napsaný kus ne (I288, 6. 11.); roh se stavem, zobáček otočného dílu na znak právě zašifrovaného písmene (`plain.q1` až `plain.q4`, `plain.same`), ne (I300, 13. 11.): nejlepší program nejvýš 0,71 slov stránky, bez kroku 0,55 až 0,64, plant 1,00. Roh má jeden otočný díl a jeden výstupní prstenec; kus pod pevnou značkou, slovo ze dvou prstenců, jiné značky a dva střídající se disky v něm nejsou. Autoklíč nad solverem způsobů (značka jednoho prstence na znaku, kolo `12|3|4`, kusy při jedné poloze): mezi slovy na posledním nebo prvním znaku slova před ne pro tenhle tvar, slabé (I306, 11. 11.); uvnitř slova na znaku právě napsaném, začátku úseku nebo znaku pod předchozí značkou ne pro tyhle tři klíče, slabé (I311, 11. 11.); obojí bez plantu. Dva střídající se disky nastavené písmeny (kolo `12|3|4`, jeden nůž a jeden druh kusu na disk, písmeno na kterékoli kopii znaku, druhý disk stojí, kde ho nechalo písmeno předtím): ne, s nulou značek (I314, 13. 11.): z 107 753 postupů, které napíšou začátek ř. 5 f66r, žádný nemá zároveň ≥ 0,7 slov a ≥ 0,5 rozeznatelných písmen, a pět losů celého tvaru se značkami na vylosovaných úhlech dá totéž (kolo v žádném řádku nad losy). U postupů kotvených na ř. 5 poloha z předchozího slova nic neomezuje, protože `q` stojí na prstenci 1, který se netočí; o tvaru obecně to neříká nic (I316). Část tvaru, kterou kotva vyřadila (první kus slova řeže nůž mezi oběma disky, takže závisí na poloze z předchozího slova), spočítaná bez kotvy (13. 11.): z 933 120 postupů zakazuje poloha aspoň jedno slovo u 11 071, nejvýš 12 z 1 082; text nad všemi pěti rozdáními řádků u 46, pod všemi u 3 840; šev tenhle tvar nedělá, ne (I319). 20. až 22. 11.: okruh latina → šifra → latina → rukopis přes 1 045 580 krátkých programů se stavem, nahoře autoklíč na otevřené písmeno, ne (I361); s předponou z prstence 1 nebo 3 a zbytkem z jednoho nebo dvou kusů ne, strop 0,34 (I362); autoklíč na otevřené písmeno s neznámým pořadím abecedy nepokrytý (T161)."
+co = "(RemoteFox 4 Nov: \"turn the wheel after every sign you write … the sign would tell me by how much to turn, so a variable step\"; \"beak at what i wrote\".) Step = a function of the last written piece (`wheel_rules`, `autokey=piece`); with a plant without filler compare the seam table of the plant with the manuscript (I145). Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "23 Nov"
+stav = "computed: the beak after every letter at the written piece no (I288, 6 Nov); a corner with a state, the beak of a rotating part at the sign of the letter just enciphered (`plain.q1` to `plain.q4`, `plain.same`), no (I300, 13 Nov): the best program at most 0.71 of the words of a page, without a step 0.55 to 0.64, plant 1.00. The corner has one rotating part and one output ring; a piece under a fixed mark, a word from two rings, other marks and two alternating discs are not in it. An autokey over the ways solver (the mark of one ring at a sign, wheel `12|3|4`, pieces at one position): between words at the last or first sign of the preceding word no for this form, weak (I306, 11 Nov); inside a word at the sign just written, the start of a section or the sign under the previous mark no for these three keys, weak (I311, 11 Nov); both without a plant. Two alternating discs set by letters (wheel `12|3|4`, one knife and one kind of piece per disc, the letter at any copy of the sign, the second disc stands where the letter before left it): no, with a null of marks (I314, 13 Nov): of 107,753 procedures that write the start of l. 5 of f66r none has at once ≥ 0.7 of the words and ≥ 0.5 of recognizable letters, and five draws of the whole form with marks at drawn angles give the same (the wheel in no line above the draws). For procedures anchored at l. 5 the position from the previous word constrains nothing, because `q` stands on ring 1, which does not turn; about the form in general this says nothing (I316). The part of the form that the anchor ruled out (the first piece of a word is cut by a knife between both discs, so it depends on the position from the previous word), computed without the anchor (13 Nov): of 933,120 procedures the position forbids at least one word for 11,071, at most 12 of 1,082; the text over all five dealings of the lines 46, under all 3,840; the seam does not make this form, no (I319). 20 to 22 Nov: the circuit Latin → cipher → Latin → manuscript over 1,045,580 short programs with a state, at the top an autokey on the plaintext letter, no (I361); with a prefix from ring 1 or 3 and the rest from one or two pieces no, ceiling 0.34 (I362); an autokey on the plaintext letter with an unknown order of the alphabet not covered (T161)."
 fakta = ["I90", "I145", "I281", "I288", "I300", "I306", "I311", "I314", "I316", "I319", "I361", "I362"]
 
 [[ukol]]
 id = "T148"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Plán kola 8: skladba slova po krocích"
+nazev = "Wheel plan 8: composing a word by steps"
 remotefox = true
-co = "(RemoteFox 6. 11.: první písmeno opíše jedna operace, druhé znak pod nití, třetí půlku…; „tyhle hypotézy potřebuju, abys formovala ty a ověřila je“.) Gramatika `A:B:Z`: první, prostřední a poslední písmeno slova každé jinou operací, viditelnou hranicí slova; navazuje na `state_cuts` `first:A:B`. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
-pohled = "6. 11."
-stav = "běží (subagentka pod dohledem agentky kola); inventář bez výplně: začátky nejlíp první znak položky prstence 3 (f58r 0,90), konce celá položka prstence 4 (0,99); žádná pevná operace s celými kusy nepokryje všechny začátky."
+co = "(RemoteFox 6 Nov: the first letter is copied by one operation, the second the sign under the thread, the third a half…; \"i need these hypotheses, for you to form them and verify them\".) Grammar `A:B:Z`: the first, middle and last letter of a word each by a different operation, with a visible word boundary; follows up on `state_cuts` `first:A:B`. Procedure as for every item of the plan: a VM operation in `scripts/bruteforcers/short_programs/` (one implementation), a plant without filler by the same operation, a check of dV/dW against the nulls `atoms` and `words` (I281), then f58r and f66r locally, a wave into the pool, floor with dV/dW, write-up."
+pohled = "6 Nov"
+stav = "running (a subagent under the oversight of the wheel agent); inventory without filler: starts best the first sign of an item of ring 3 (f58r 0.90), ends a whole item of ring 4 (0.99); no fixed operation with whole pieces covers all starts."
 fakta = ["I281"]
 
 [[ukol]]
 id = "T149"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Šifra bez výplně jako pravidlo plantu a míry"
+nazev = "The cipher without filler as a rule of the plant and the measure"
 remotefox = true
-co = "(RemoteFox 6. 11.: „šifra neobsahuje výplň … písmeno expanduje náhodně na 1-10 písmen“, „už teď to má nízkou informační hustotu a ještě tam cpát výplň“.) Každý znak textu vysvětlí kolo: plant píše každé písmeno kusem 1–10 jednotek bez cizích kusů a bez chyb písaře, míra je dV/dW proti nule `atoms` (I281). Cizí kusy (`insert`, F) jen jako vědomě odlišná osa, nikdy jako standard."
-pohled = "23. 11."
-stav = "hotovo pro výchozí cestu (23. 11.): výchozí cesta plantu má F 0 v `plant.py` i ve `practical.py`, `gate.py`, `unit_test.py`, `ei_practical.py`; `FOREIGN = 0.1` jde jen do výslovné varianty „slips“ a v `page_power.py` jsou F 0,3 a 0,5 sama otázka skriptu. Konstanty variant se nemění, nová kontrola se z nich staví s F 0. Chyby písaře v plantu ne (RemoteFox 13. 11.: „hele zadny 4% chyb pisare. nevim kde tohle jsi vzala.“; 4 % byl model agentek)."
+co = "(RemoteFox 6 Nov: \"the cipher contains no filler … a letter expands randomly into 1-10 letters\", \"it already has a low information density and on top of that to stuff filler into it\".) Every sign of the text is explained by the wheel: the plant writes every letter by a piece of 1–10 units without foreign pieces and without scribal errors, the measure is dV/dW against the null `atoms` (I281). Foreign pieces (`insert`, F) only as a consciously distinct axis, never as the standard."
+pohled = "23 Nov"
+stav = "done for the default path (23 Nov): the default path of the plant has F 0 in `plant.py` and in `practical.py`, `gate.py`, `unit_test.py`, `ei_practical.py`; `FOREIGN = 0.1` goes only into the explicit variant \"slips\" and in `page_power.py` F 0.3 and 0.5 are the question of the script itself. Constants of the variants do not change, a new check is built from them with F 0. Scribal errors in the plant no (RemoteFox 13 Nov: \"look no 4% of scribal errors. i don't know where you got that.\"; 4 % was a model of the agents)."
 fakta = ["I281"]
 
 [[ukol]]
 id = "T150"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Oprava floor: kandidát podle dV/dW proti `atoms`"
+nazev = "Fix of floor: a candidate by dV/dW against `atoms`"
 remotefox = true
-co = "(slib RemoteFoxovi 5. 11.; I281: pravidlo floor `gain_words` / `gain_order` nevidí ani pravý program, pravdu vidí jen dV/dW proti nule `atoms`.) `short_programs_floor.py` a varianty (`short_programs_ei_floor.py`, `short_programs_eiclock_floor.py`, `short_programs_statecut_floor.py`, `short_programs_tworot_floor.py`): kandidát = dV/dW proti `atoms` (a `words`) nad pásmem nuly; floor vlny 4 odděluje `any` jako vlny 1–3."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá; postaví se s první novou vlnou plánu (T142)."
+co = "(a promise to RemoteFox 5 Nov; I281: the floor rule `gain_words` / `gain_order` does not see even the true program, the truth is seen only by dV/dW against the null `atoms`.) `short_programs_floor.py` and variants (`short_programs_ei_floor.py`, `short_programs_eiclock_floor.py`, `short_programs_statecut_floor.py`, `short_programs_tworot_floor.py`): candidate = dV/dW against `atoms` (and `words`) above the null band; the floor of wave 4 separates `any` as waves 1–3."
+pohled = "6 Nov"
+stav = "nobody is working on it; it will be built with the first new wave of the plan (T142)."
 fakta = ["I281"]
 
 [[ukol]]
 id = "T119"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Značka u řádku jako míření zobáčku nad programy plánu"
+nazev = "A mark at a line as aiming the beak over the programs of the plan"
 remotefox = true
-co = "(go RemoteFox 14. 10.; 4. 11.: „chci prostě opisovat kam míří který zobáček … prostě to vidím opticky“.) Značka u řádku (f66r sloupec, A23) jako míření zobáčku (`o` = nula) nad novými programy plánu (T142, T143, T148): přidat jako osu nastavení po řádku; dosud jen nad programy vln (I275, I277, I278), tam nic."
-pohled = "6. 11."
-stav = "čeká na T142, T143 a T148."
+co = "(go RemoteFox 14 Oct; 4 Nov: \"i simply want to copy where each beak points … i simply see it optically\".) A mark at a line (f66r column, A23) as aiming the beak (`o` = null) over the new programs of the plan (T142, T143, T148): add as an axis of setting per line; so far only over the programs of the waves (I275, I277, I278), nothing there."
+pohled = "6 Nov"
+stav = "waiting for T142, T143 and T148."
 fakta = ["I275", "I277", "I278", "A23"]
 
 [[ukol]]
 id = "T121"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Střed kola a prstenec 4 jako disk operací"
+nazev = "The center of the wheel and ring 4 as a disc of operations"
 remotefox = true
-co = "(RemoteFox 28. 10.: „tak tohle určitě do todo na ověření“; 6. 11.: „třetí disk není disk abecedy ale operací“.) Střed kola (nápisy psané paprskem a obloukem, postavy) a prstenec 4 jako disk operací: operace se vezme z toho, co v dané poloze stojí, ne ze znaku v textu; zkoušet nad programy plánu jako rozšíření T145."
-pohled = "6. 11."
-stav = "čeká na T145; I243 měřil jen skoky pro `q` (slabé)."
+co = "(RemoteFox 28 Oct: \"so this definitely goes into the todo for verification\"; 6 Nov: \"the third disc is not a disc of the alphabet but of operations\".) The center of the wheel (inscriptions written by a ray and an arc, figures) and ring 4 as a disc of operations: the operation is taken from what stands in the given position, not from a sign in the text; to be tried over the programs of the plan as an extension of T145."
+pohled = "6 Nov"
+stav = "waiting for T145; I243 measured only jumps for `q` (weak)."
 fakta = ["I243"]
 
 [[ukol]]
 id = "T069"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "Sken f57v a f66r ve vyšším rozlišení"
+nazev = "A scan of f57v and f66r in higher resolution"
 remotefox = true
-co = "(RemoteFox 7. 10.: list f66r proti kolu v plném rozlišení.) Sken ve vyšším rozlišení (Beinecke) pro f57v a f66r: zalitá miska 171 ve čtvrtinách 1–2, přetažený tah 172 ve čtvrtině 2, bledá 195, nápis latinkou v rohu f66r."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá."
+co = "(RemoteFox 7 Oct: folio f66r against the wheel in full resolution.) A scan in higher resolution (Beinecke) for f57v and f66r: the flooded bowl 171 in quadrants 1–2, the overdrawn stroke 172 in quadrant 2, the pale 195, the inscription in Latin letters in the corner of f66r."
+pohled = "6 Nov"
+stav = "nobody is working on it."
 fakta = ["I236"]
 
 [[ukol]]
 id = "T141"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "Popisky mapy růžic: volná záměna znaků řady pod každým nastavením kola"
+nazev = "Labels of the rosette map: a free substitution of the signs of the row under every setting of the wheel"
 remotefox = true
-co = "(RemoteFox 26. 10.: pod nastaveními kola vycházejí popisky mapy jako náhodné řetězce, `oteoly` -> `engedh`, `ydekam` -> `hcgtus`, ale stroj předpokládá místo -> písmeno jako abecedu v pořadí od jednoho ze 17 startů.) Pro každé nastavení vyřešit volnou záměnu 17 tříd řady nad všemi popisky fRos naráz a podívat se, jestli se čtou jako jazyk. Stroj nejpřísnější z `rosette_known_text`: prstence 3 a 4 otočené o sigma kliků a krok po každém kusu (340 nastavení), všechna rozřezání popisku na kusy kola. Skript `rosette_subst_after_wheel.py` z 26. 10. běžel jen kouřově (FAKTA I229, zastaveno) a větev `subst_wheel` je 2. 11. smazaná; jde o nový skript nad VM2, až bude unittest záměny procházet."
-pohled = "2. 11."
-stav = "2. 11.: nikdo na tom nedělá; přesunuto sem z větve subst_wheel (RemoteFox: „to asi vyhoď úplně a přesuň do todo“)."
+co = "(RemoteFox 26 Oct: under the settings of the wheel the labels of the map come out as random strings, `oteoly` -> `engedh`, `ydekam` -> `hcgtus`, but the machine assumes place -> letter as the alphabet in order from one of 17 starts.) For every setting solve a free substitution of the 17 classes of the row over all fRos labels at once and see whether they read as a language. The strictest machine from `rosette_known_text`: rings 3 and 4 turned by sigma of clicks and a step after every piece (340 settings), all cuttings of a label into pieces of the wheel. The script `rosette_subst_after_wheel.py` of 26 Oct ran only as a smoke test (FAKTA I229, stopped) and the branch `subst_wheel` was deleted on 2 Nov; it is a matter of a new script over VM2, once the unit test of the substitution passes."
+pohled = "2 Nov"
+stav = "2 Nov: nobody is working on it; moved here from the branch subst_wheel (RemoteFox: \"throw that away completely and move it to the todo\")."
 fakta = ["I229"]
 
 [[ukol]]
 id = "T124"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Připomenout: prstencové rozložení slov, sloupávání vnější slupky"
+nazev = "Remind: ring decomposition of words, peeling the outer shell"
 remotefox = true
-co = "(RemoteFox 28. 10.: „napiš si do todo, co mi dneska připomeň; udělat prstencové rozložení slov, sloupávání vnější slupky. prostě mi to takhle napiš později“ — rozložit slova (napřed q-řádky f66r) podle prstenců a úhlů kusů, odkud je bere, a tím loupat vnější slupku šifry (výseč, napříč, zobáček).)"
-pohled = "6. 11."
-stav = "připomenout jemu; nikdo na tom nedělá. Rozklad slov na kusy po prstencích a úhlech dává katalog obálky (T138); úhly kusů prstenců 3 a 4 v nakreslené poloze nic neznamenají, když se disk točí, takže slupka jde loupat jen s nastavením disků (T142, T144)."
+co = "(RemoteFox 28 Oct: \"write into the todo, what remind me today; do the ring decomposition of words, peeling the outer shell. just write it to me like that later\" — decompose the words (first the q-lines of f66r) by rings and angles of the pieces, where it takes them from, and thereby peel the outer shell of the cipher (sector, across, beak).)"
+pohled = "6 Nov"
+stav = "remind him; nobody is working on it. The decomposition of words into pieces by rings and angles is given by the envelope catalog (T138); the angles of the pieces of rings 3 and 4 in the drawn position mean nothing when the disc turns, so the shell can be peeled only with the settings of the discs (T142, T144)."
 fakta = []
 
 [[ukol]]
 id = "T139"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Kanon: `sh` a `ch` jako znaky kola i v kódu (s VM2)"
+nazev = "Canon: `sh` and `ch` as signs of the wheel in the code too (with VM2)"
 remotefox = true
-co = "(RemoteFox 1. 11.: „bral bych to teď chvíli jakože na kole jsou tak je řešit nebudeme a nebudou to ee a tak“; „ne jen tady ale i pro bruteforce a tak“.) `canon_alphabet` a `box.sources` čtou `ch` = `ee` a `sh` jako lavici (12 čtení); přepnout výchozí čtení na `sh` a `ch` jako znaky (staré jako mód), u VM2 rovnou takhle. Dosavadní výsledky platí jako „při starém čtení“; co z baterie přepočítat, rozhodnout s ním. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
-pohled = "1. 11."
-stav = "hotovo 7. 11. (`bd04dc89`): `box.sources` a `canon_alphabet` čtou `ch` a `sh` jako jeden znak kola, totéž jako mód `wheel` obálky a profil `wheel` VM2 (test slovo po slovu na f49v, f58r, f85r1, f66r); staré čtení je profil `sources.BENCH_BEFORE_7NOV`; otisk čtecí vrstvy `924b366a`. Krátké programy a 10a četly `wheel` už předtím, pokrytí se nemění. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
+co = "(RemoteFox 1 Nov: \"i would take it for a while now as that they are on the wheel so we won't deal with them and they won't be ee and so on\"; \"not just here but also for bruteforce and so on\".) `canon_alphabet` and `box.sources` read `ch` = `ee` and `sh` as a bench (12 readings); switch the default reading to `sh` and `ch` as signs (the old one as a mode), with VM2 directly like this. The results so far hold as \"under the old reading\"; what of the battery to recompute, to be decided with him. His alphabet page `remotefox/remotefox_abeceda.md` does not say this yet."
+pohled = "1 Nov"
+stav = "done 7 Nov (`bd04dc89`): `box.sources` and `canon_alphabet` read `ch` and `sh` as one sign of the wheel, the same as the mode `wheel` of the envelope and the profile `wheel` of VM2 (a word-by-word test on f49v, f58r, f85r1, f66r); the old reading is the profile `sources.BENCH_BEFORE_7NOV`; fingerprint of the reading layer `924b366a`. Short programs and 10a read `wheel` already before, coverage does not change. His alphabet page `remotefox/remotefox_abeceda.md` does not say this yet."
 fakta = []
 
 [[ukol]]
 id = "T138"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Obálka: katalog rozkladů tokenů na kusy kola, pak pravidla rozkladu a mód vstupu VM2"
+nazev = "Envelope: a catalog of decompositions of tokens into pieces of the wheel, then rules of decomposition and the input mode of VM2"
 remotefox = true
-co = "(RemoteFox 1. 11.: tokeny jsou „obálka cleartextu“; „převést těch pár přepsaných stránek … na všechny-varianty-katalog“; „a) zkusit v tom nějak najít ty pravidla podle kterých se to fakt rozkládá. b) jako vstupy pro vm“; b) „ber zatím jako plán na vm 2. tohle by měl být další mód vstupu“.) Krabička `box.wheel.envelope` + katalog f49v, f58r, f85r1 (jeho čtení) a text f66r (papír): všechny varianty čtení × všechny rozklady na kusy kola s polohami (prstenec, místo, úhel, čtvrtina), řez rodiny `a` označený, žádné seskupení prstenců do kotoučů. Pak (a) pravidla rozkladu nad TSV, kotouče a posuny jako neznámé; (b) VM2 mód vstupu. Stránka [obálka](remotefox/remotefox_analyza_obalka.md)."
-pohled = "6. 11."
-stav = "katalog hotový (1. 11. 02:49, `data/results/2026-11-01_envelope_catalog/`); katalog má mód kola (`sh`, `ch` znaky kola, výchozí) a lavicový v datech; test lavice hotový (I250: ligatura ne, otvírák nerozhodnuto); lavice jako příznak (I251, I252: skok kola ne, přerušení vazby platí); (a) pravidla rozkladu jdou přes skladbu slova po krocích (T148: začátky nejlíp první znak položky prstence 3, konce celá položka prstence 4); (b) hotové: obálka jako mód vstupu VM2 (2. 11.)."
+co = "(RemoteFox 1 Nov: tokens are the \"envelope of the cleartext\"; \"convert those few transcribed pages … to an all-variants-catalog\"; \"and a) try to somehow find in it the rules by which it really decomposes. b) as inputs for the vm\"; b) \"take it for now as a plan for vm 2. this should be another input mode\".) The box `box.wheel.envelope` + the catalog of f49v, f58r, f85r1 (his reading) and the text of f66r (paper): all variants of reading × all decompositions into pieces of the wheel with positions (ring, place, angle, quadrant), the cut of the `a` family marked, no grouping of rings into discs. Then (a) rules of decomposition over a TSV, discs and shifts as unknowns; (b) the VM2 input mode. Page [envelope](remotefox/remotefox_analyza_obalka.md)."
+pohled = "6 Nov"
+stav = "catalog done (1 Nov 02:49, `data/results/2026-11-01_envelope_catalog/`); the catalog has the wheel mode (`sh`, `ch` signs of the wheel, default) and a bench mode in the data; the bench test done (I250: ligature no, opener undecided); the bench as a signal (I251, I252: a jump of the wheel no, interruption of linkage holds); (a) rules of decomposition go through the composition of a word by steps (T148: starts best the first sign of an item of ring 3, ends a whole item of ring 4); (b) done: the envelope as an input mode of VM2 (2 Nov)."
 fakta = ["I197", "I198"]
 
 [[ukol]]
 id = "T137"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "Divná slova: jak by je kolo složilo"
+nazev = "Weird words: how the wheel would compose them"
 remotefox = true
-co = "(RemoteFox 31. 10.: „ytaipom je fakt extremně divné slovo, přidej ho na seznam slov kde je dobré se podívat na to jak by je kolo složilo“.) Seznam `data/words_to_compose_on_wheel.tsv` (zatím `ytaipom`, f58r.34, v ZL jen jednou, `aip` pětkrát v knize). Pro každé slovo: složit ho z kroků kola podle kanonu (alternativy po výskytu), ukázat na položkách kola, kolik cest a kolik kroků to stojí, proti běžným slovům stejné délky."
-pohled = "13. 11."
-stav = "seznam založen; rozklady slov z f49v, f58r, f85r1 dá katalog obálky (T138), ostatní slova seznamu čekají na něj. Seznam 153 slov, která tvar solveru (kusy při jedné poloze) nenapíše pod žádnou z 240 kombinací rozvržení, pravidla a zapojení, s tím, co by je napsalo: `data/results/2026-11-11_never/` (I307)."
+co = "(RemoteFox 31 Oct: \"ytaipom is a really extremely weird word, add it to the list of words where it is good to look at how the wheel would compose them\".) The list `data/words_to_compose_on_wheel.tsv` (so far `ytaipom`, f58r.34, in ZL only once, `aip` five times in the book). For every word: compose it from the steps of the wheel by the canon (alternatives per occurrence), show on the items of the wheel how many paths and how many steps it costs, against ordinary words of the same length."
+pohled = "13 Nov"
+stav = "list founded; decompositions of the words from f49v, f58r, f85r1 will be given by the envelope catalog (T138), the other words of the list wait for it. A list of 153 words that the form of the solver (pieces at one position) does not write under any of the 240 combinations of layout, rule and wiring, with what would write them: `data/results/2026-11-11_never/` (I307)."
 fakta = ["I307"]
 
 [[ukol]]
 id = "T136"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Prodloužená lavice: `e` za lavicí kreslené jako její pokračování (trojlavice)"
+nazev = "An extended bench: `e` after a bench drawn as its continuation (triple bench)"
 remotefox = true
-co = "(RemoteFox 31. 10. u f49v.2 `{ch}{cfh}ey`: „to e je tam zapsané jako lavice. je to jako trojlavice - podpora myšlenky že dvě e za sebou jsou lavice“; „jen tohle chce nezapomenout. ať to nezapadne“.) ZL totéž místo píše `ch{cfhh}y`; prodloužených lavic s `hh` je v ZL 86 (`cthh` 28, `ckhh` 28, `cphh` 11, `cfhh` 7, `chh` 7, `ckhhh` 3, `cthhh` 2), na jeho stránkách f58r.33, f85r1.17. Dál: projít je na skenech (je `e` vždy kreslené jako pokračování lavice?), ověřit, jak je čte kanon (`hh` → lavice + `e`?), a co z toho plyne pro `ch` = `ee` (teorie `lavice_ee_e`). Záznam: `data/remotefox_scan_observations.tsv`."
-pohled = "6. 11."
-stav = "zapsáno; nikdo na tom nedělá. Od 1. 11. je `ch` znak kola, ne `ee`: otázka je, jak kanon čte `hh` za lavicí."
+co = "(RemoteFox 31 Oct at f49v.2 `{ch}{cfh}ey`: \"that e is written there as a bench. it's like a triple bench - support for the idea that two e in a row are a bench\"; \"just this needs not to be forgotten. so that it doesn't get lost\".) ZL writes the same place `ch{cfhh}y`; extended benches with `hh` in ZL number 86 (`cthh` 28, `ckhh` 28, `cphh` 11, `cfhh` 7, `chh` 7, `ckhhh` 3, `cthhh` 2), on his pages f58r.33, f85r1.17. Next: go through them on the scans (is `e` always drawn as a continuation of the bench?), verify how the canon reads them (`hh` → bench + `e`?), and what follows from it for `ch` = `ee` (theory `lavice_ee_e`). Record: `data/remotefox_scan_observations.tsv`."
+pohled = "6 Nov"
+stav = "written down; nobody is working on it. Since 1 Nov `ch` is a sign of the wheel, not `ee`: the question is how the canon reads `hh` after a bench."
 fakta = []
 
 [[ukol]]
 id = "T125"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Uklidit skripty: struktura `scripts/`, knihovna `box`, archiv"
+nazev = "Tidy up the scripts: structure of `scripts/`, library `box`, archive"
 remotefox = true
-co = "(RemoteFox 28. 10.: „uklidit scripty“; 29. 10.: „ve scripts je nablito na toplevelu stovky scriptu“, „aby se v tom i ja vyznal a aby to i pro subagenty bylo jasne strukturovany“, „zadny agent nemusel vymyslet standardni komponenty a mohl je proste importovat“, „to ze archiv prestane jit spustit je ok“, „chci aby agenti mohli pridat kod a spustit jen relativne maly subset testu co skonci pod pet minut“) — plán `docs/distributed/refaktor/`: fáze 0 manifest (každý skript → cíl), 1 `archive/` + `archive/analysis/` s README, 2 `box` (language, plaintext, score, memory, job, native, profil abecedy) s README a testy po částech (agent pouští jen testy svého nového kódu, pod 5 min; RemoteFox: „nema smysl pri pridani bruteforceru testovat znova nacitace abecedy … uz odladeny komponenty“, celý framework smí běžet déle), 3 `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`, 4 šablona lamače a skilly; `wheel_vm*` se nedotýká (VM2)."
-pohled = "3. 11."
-stav = "fáze 0, 1a, 1b, přesun dat D1, 2 a 3 hotové a slité (29. a 30. 10.); zbývá 3a (analýzy přes `box.sources`: na výjimkách rohatky `tests/box/door_allowlist.txt` stojí 87 čtení mimo box, pak všech 55 znovu a čísla do dokumentů; T135 podle jeho pořadí refaktor, VM2, analýzy, hypotézy) a 4 (šablona lamače, README, skilly)."
+co = "(RemoteFox 28 Oct: \"tidy up the scripts\"; 29 Oct: \"in scripts there are hundreds of scripts stuffed at the top level\", \"so that i can find my way around it and so that it is clearly structured for subagents too\", \"no agent would have to invent standard components and could simply import them\", \"it's ok that the archive stops being runnable\", \"i want agents to be able to add code and run only a relatively small subset of tests that finishes under five minutes\") — plan `docs/distributed/refaktor/`: phase 0 manifest (every script → target), 1 `archive/` + `archive/analysis/` with README, 2 `box` (language, plaintext, score, memory, job, native, alphabet profile) with README and tests in parts (an agent runs only the tests of her new code, under 5 min; RemoteFox: \"it makes no sense when adding a bruteforcer to test the alphabet loaders again … already debugged components\", the whole framework may run longer), 3 `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`, 4 cracker template and skills; `wheel_vm*` is not touched (VM2)."
+pohled = "3 Nov"
+stav = "phases 0, 1a, 1b, move of data D1, 2 and 3 done and merged (29 and 30 Oct); remaining 3a (analyses via `box.sources`: on the exceptions of the ratchet `tests/box/door_allowlist.txt` stand 87 readings outside box, then all 55 again and the numbers into documents; T135 by his order refactor, VM2, analyses, hypotheses) and 4 (cracker template, README, skills)."
 fakta = []
 
 [[ukol]]
 id = "T127"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Grafický tool na kontrolu přepisu"
+nazev = "A graphical tool for checking the transcription"
 remotefox = true
-co = "(RemoteFox 28. 10.: „grafický tool na usnadnění kontroly přepisu“ — sken vedle přepisu (ZL / jeho čtení) po slovech, rychlé značení oprav do `remotefox/cteni/*.txt` / datových souborů čtení.)"
-pohled = "29. 10."
-stav = "nikdo na tom nedělá."
+co = "(RemoteFox 28 Oct: \"a graphical tool to ease checking the transcription\" — a scan next to the transcription (ZL / his reading) word by word, quick marking of corrections into `remotefox/cteni/*.txt` / the data files of the reading.)"
+pohled = "29 Oct"
+stav = "nobody is working on it."
 fakta = []
 
 [[ukol]]
 id = "T128"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Toggle na interpretaci znaku v lavici"
+nazev = "A toggle for the interpretation of the sign in a bench"
 remotefox = true
-co = "(RemoteFox 28. 10.: „toggle na interpretaci znaku v lavici“ (navazuje na jeho „možná by to chtělo vyhodit z kanonu ten explanation pro lavice, to ete … dost možná to má jiný vysvětlení“) — čtení lavice jako přepínač v `box.sources`: `e`+znak+`e` (tee/ete/eet, dnešní kanon) / lavice jako samostatná jednotka / lavice jako značka; kanon v `voynich` přepsat z pravidla na osu.) RemoteFox 29. 10.: „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“; co pak písař z kola bere, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ → profil abecedy (jméno + sha v registraci) pro text i položky kola, zástrčka pro hypotézy o lavici na kole; VM dostane tabulky z profilu (doplněk v [zadání VM2](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md))."
-pohled = "30. 10."
-stav = "zčásti: fáze 2 (30. 10.) — `Alphabet.profile()` (jméno + sha v registraci) a přepínač `bench` = canon / unit / mark v `box.sources.alphabet` (jen text); kolo a VM čekají na VM2 (otázky slib 35). Rozhodnutí agentky kola 23. 11. (na jeho pokyn téhož dne „nekdo to musi rozhodnout“): lavice s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) zůstává jeden znak mimo kolo, jak čte kód od 9. 11.; na jeho potvrzení se nečeká."
+co = "(RemoteFox 28 Oct: \"a toggle for the interpretation of the sign in a bench\" (following up on his \"maybe it would be good to throw out of the canon that explanation for benches, that ete … quite possibly it has a different explanation\") — the reading of a bench as a switch in `box.sources`: `e`+sign+`e` (tee/ete/eet, today's canon) / a bench as a separate unit / a bench as a mark; the canon in `voynich` to be rewritten from a rule into an axis.) RemoteFox 29 Oct: \"the vm must then be able to switch + all sources according to how we interpret the alphabet, specifically ee / ch, and whether there is an 'e' on the wheel or it is the 'c' from ch that marks that the sign goes into a bench\"; what the scribe then takes from the wheel, \"is so far an open question … just there should be an option for that so that when we find out, something fits in. or an option to test various hypotheses\" → an alphabet profile (name + sha in the registration) for the text and for the items of the wheel, a plug for hypotheses about the bench on the wheel; the VM gets the tables from the profile (a supplement in the [brief of VM2](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md))."
+pohled = "30 Oct"
+stav = "partly: phase 2 (30 Oct) — `Alphabet.profile()` (name + sha in the registration) and the switch `bench` = canon / unit / mark in `box.sources.alphabet` (text only); the wheel and VM wait for VM2 (questions promise 35). A decision of the wheel agent of 23 Nov (at his instruction of the same day \"somebody has to decide it\"): a bench with a gallows (`ckh`, `cth`, `cph`, `cfh`) stays one sign outside the wheel, as the code has read it since 9 Nov; his confirmation is not waited for."
 fakta = []
 
 [[ukol]]
 id = "T130"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Review deployment systému s RemoteFoxem"
+nazev = "A review of the deployment system with RemoteFox"
 remotefox = true
-co = "(RemoteFox 29. 10.: „chci asi udelat review jak to cely funguje zitra nebo o vikendu“; refactoring s ním „musí počítat“) — runner, API, kv, deploy, bootstrap, try, collect, paměť; controller připraví mapu, jak to funguje, s odkazy do kódu."
-pohled = "29. 10."
-stav = "čeká na termín (30. 10. nebo víkend)."
+co = "(RemoteFox 29 Oct: \"i want to probably do a review of how it all works tomorrow or on the weekend\"; a refactoring \"must count\" with him) — runner, API, kv, deploy, bootstrap, try, collect, memory; the controller prepares a map of how it works, with links into the code."
+pohled = "29 Oct"
+stav = "waiting for a date (30 Oct or the weekend)."
 fakta = []
 
 [[ukol]]
 id = "T129"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Nová VM kola: přepis `scripts/wheel_vm.c`, zpětný chod"
+nazev = "A new wheel VM: a rewrite of `scripts/wheel_vm.c`, reverse run"
 remotefox = true
-co = "([zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
-pohled = "1. 11."
-stav = "vrstvy 1–4 hotové (1.–2. 11.; vrstvy 3 a 4: planty každé funkce vráceny, vzorek brány 0 rozdílů, `data/results/2026-11-02_vm2_l34/`); `scripts/vm2/` v balíku poolu; plná brána přes try po deployi; Program 0 při kresbě nečte (I256). Chybí: čtení s otevřeným textem na kole 4 (RemoteFox 2. 11.: „výstup přes kolo 4 je něco co chci, mělo to být afaik v designu, pokud není tak dodělat, ale teď to nepotřebujeme“), 169v jako uřízni a vlož, první řádek odstavce jako nastavení, prstenec 2 jako výstup, rodina a jako počitadlo, řídké W, hledání děr jako rodina pro pool."
+co = "([brief](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), a handover from another session; RemoteFox 29 Oct: \"it should go into the todo with my other points, we'll get into it on friday, when the token reset comes\"): peel backwards — a hypothesis = a program with holes, compiled into a finite transducer, Viterbi backwards over the text; a general instruction set (today's FIND/MARK as macros), a state budget, scoring outside the VM, trace as data. First session: read wheel_vm.c/.py and write out the opcodes and the hidden holes, propose a minimal set."
+pohled = "1 Nov"
+stav = "layers 1–4 done (1–2 Nov; layers 3 and 4: plants of every function returned, a gate sample 0 differences, `data/results/2026-11-02_vm2_l34/`); `scripts/vm2/` in the pool package; full gate via try after deploy; Program 0 does not read at a drawing (I256). Missing: reading with plaintext on wheel 4 (RemoteFox 2 Nov: \"the output via wheel 4 is something i want, it should have been afaik in the design, if not then finish it, but we don't need it now\"), 169v as cut and insert, the first line of a paragraph as a setting, ring 2 as an output, the `a` family as a counter, sparse W, searching for holes as a family for the pool."
 fakta = []
 
 [[ukol]]
 id = "T122"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "f66r ř. 5 a paprsek `qokar`"
+nazev = "f66r l. 5 and the ray `qokar`"
 remotefox = true
-uvod = "Pravidlo jeho [stránky teorie](remotefox/remotefox_teorie.md#jak-se-to-ma-vyzkouset): teorie `postup_kolo_2026_10_26` je vyloučená až po všech hodnotách všech os s prošlou kontrolou, když nic nepřečte nad maximum tří nul; „ne“ u osy jen z testu, který postup vidí (čtení zpět, nula přeházené kolo se svázaným klíčem)."
-co = "([celé pozorování](docs/pozorovani/f66r_radek5_qokar.md); RemoteFox 28. 10.: „tohle chce dát celý na todo … abys to na mě mohla vybalit“): řádek `y qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` celý z výseče 183–269° prstenců 1 a 4 přes hranici čtvrtin 3/4, `sheky` napříč od `qokar`, nápis `ocfhor okear` míří na `qokar`. Gramatika tahů na 8 q-řádcích slabé ([I242](docs/archiv/EXPERIMENTY_do_2026-10-29.md#gramatika-tahu-na-q-radcich-f66r-i242); z +1,9, síla 0,17), „napříč = nit“ kandidát. Další krok (jeho očekávání): „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak“ → otočení disku podle znaku u řádku; úsek začíná za zobáčkem 195° (`v r okeey daram qokar`, RemoteFox: „velmi podezřelé“), jeho hypotéza: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova“ (1. `okeey`, 2. `daram`, 3. `qokar` → `q`). · 28. 10. večer: otočení disku podle znaku u řádku změřeno (`scripts/analysis/f66r/line_sign_turn.py`, `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`): slabé, v praxi ne — kontrola prošla (plant 10/10, negativ 0/10), f66r z −0,23; čtyři řádky se znakem `y` nemají společné otočení (δ 49 / 64 / 58 / 0); řádek 5 sedí nejlíp při −21° (artefakt skórování: `oteeody` pod `qokar`). Mapa „stejný znak → stejné δ“ bez modelu na jedné stránce nemá sílu; chce víc stránek se znaky u řádků. Zapsáno ([I245](docs/archiv/EXPERIMENTY_do_2026-10-29.md#otoceni-disku-podle-znaku-u-radku-f66r-i245)). Další krok (RemoteFox 29. 10.: „čtyři řádky se znakem y chtějí čtyři různá otočení; tohle jsou data … velmi zajímavý je, co jsou ty slova na 66 před těma znakama“): slovo sloupce jako nastavení bloku — čtyři řádky s `y` leží ve čtyřech blocích (`qor`, `rary`, `salf`, `fary`); natočení uvnitř bloku blíž než náhodně jen náznakem (průměrná vzdálenost 10,9 vs 12,8 ± 2,0 míst, z −0,95, controller z `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`); souhlasí bloky `qokal`, `qolsa`, `raral`, `fary`, `dary`, `saiin`, `doly`; míra je stažená k δ 60–67 (oteeody pod qokar) → test s mírou bez toho artefaktu. A (RemoteFox 29. 10.): „pozor, máme taky víc prstenců. pořád je možný, že jeden nastavuje řádek a druhej stránku“ → T122 otáčel jen vnitřní disk; osa: který disk nese klíč řádku a který klíč stránky (rozdělení disků z vlny 2: 1|2|34, 12|34, 1|23|4, 123|4 …; viz `voynich-provoz/predavky/model_stavu_tri_urovne_2026-10-26.md`), na f66r stránková část konstantní."
-pohled = "13. 11."
-stav = "otočení disku podle znaku zapsáno (I245); sloupec f66r jako operace (H3/H4) ne (I277); jedno natočení vnitřního disku na řádek f58r nepřečte nad nulami (`line_turn`, `data/results/2026-11-06_ring1_splice/`, kontrola prošla). Slovo sloupce jako nastavení bloku a osa „který disk nese klíč řádku a který stránky“ nikdo na tom nedělá. Ř. 5 pod solverem způsobů (10. a 11. 11.): `qokeeody` a `qokeody` mají na kole jediný způsob, značka disku prstence 3 stojí šest slov na `d` řady a točí se prstenec 4 o znak (I303, I313); jako pevný bod nic nevybírá: pět slov při jednom nastavení napodobí kolo s přeházenými položkami (I302), slova s jediným způsobem ho mají i na rozdané stránce (I303), rozvržení disků ř. 5 nevybírá (I307). Ř. 5 jako kotva dvou disků nastavených písmeny (13. 11.): první čtyři slova napíše 107 753 ze 4 198 400 postupů, žádný z nich nepíše zároveň ≥ 0,7 slov čtyř stránek a ≥ 0,5 rozeznatelných písmen, losované značky dají totéž (I314); kotvou ř. 5 se do várky dostanou jen postupy, jejichž první kus slova závisí na jednom disku (`q` na stojícím prstenci 1, I316); část vyřazená kotvou, spočítaná bez ní, pořadí slov ve směru textu nevidí, ne (I319)."
+uvod = "A rule of his [theory page](remotefox/remotefox_teorie.md#jak-se-to-ma-vyzkouset): the theory `postup_kolo_2026_10_26` is excluded only after all values of all axes with a passed check, when it reads nothing above the maximum of three nulls; \"no\" for an axis only from a test that the procedure sees (readback, null a shuffled wheel with a tied key)."
+co = "([the whole observation](docs/pozorovani/f66r_radek5_qokar.md); RemoteFox 28 Oct: \"this wants to be put on the todo whole … so that you can unpack it on me\"): the line `y qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` entirely from the sector 183–269° of rings 1 and 4 across the boundary of quadrants 3/4, `sheky` across from `qokar`, the inscription `ocfhor okear` points at `qokar`. Grammar of moves on 8 q-lines weak ([I242](docs/archiv/EXPERIMENTY_do_2026-10-29.md#gramatika-tahu-na-q-radcich-f66r-i242); from +1.9, power 0.17), \"across = thread\" a candidate. Next step (his expectation): \"for other lines it may not come out, because another letter before the line turns the wheel differently\" → a turn of the disc by the sign at the line; the section starts after the beak at 195° (`v r okeey daram qokar`, RemoteFox: \"very suspicious\"), his hypothesis: \"maybe somehow that beak r gets you here, and then somehow you choose the start of the third word\" (1. `okeey`, 2. `daram`, 3. `qokar` → `q`). · 28 Oct evening: the turn of the disc by the sign at the line measured (`scripts/analysis/f66r/line_sign_turn.py`, `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`): weak, in practice no — check passed (plant 10/10, negative 0/10), f66r from −0.23; four lines with the sign `y` do not have a common turn (δ 49 / 64 / 58 / 0); line 5 fits best at −21° (an artifact of scoring: `oteeody` under `qokar`). The map \"the same sign → the same δ\" without a model on one page has no power; it wants more pages with signs at lines. Written down ([I245](docs/archiv/EXPERIMENTY_do_2026-10-29.md#otoceni-disku-podle-znaku-u-radku-f66r-i245)). Next step (RemoteFox 29 Oct: \"four lines with the sign y want four different turns; this is data … very interesting is what those words on 66 before those signs are\"): the word of the column as a setting of the block — four lines with `y` lie in four blocks (`qor`, `rary`, `salf`, `fary`); the turn inside a block closer than random only as a hint (mean distance 10.9 vs 12.8 ± 2.0 places, from −0.95, controller from `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`); the blocks `qokal`, `qolsa`, `raral`, `fary`, `dary`, `saiin`, `doly` agree; the measure is pulled toward δ 60–67 (oteeody under qokar) → a test with a measure without that artifact. And (RemoteFox 29 Oct): \"watch out, we also have more rings. it is still possible that one sets the line and another the page\" → T122 turned only the inner disc; an axis: which disc carries the key of the line and which the key of the page (divisions of the discs from wave 2: 1|2|34, 12|34, 1|23|4, 123|4 …; see `voynich-provoz/predavky/model_stavu_tri_urovne_2026-10-26.md`), on f66r the page part constant."
+pohled = "13 Nov"
+stav = "turn of the disc by the sign written down (I245); the f66r column as an operation (H3/H4) no (I277); one turn of the inner disc per line of f58r does not read above the nulls (`line_turn`, `data/results/2026-11-06_ring1_splice/`, check passed). The word of the column as a setting of the block and the axis \"which disc carries the key of the line and which of the page\" nobody is working on. L. 5 under the ways solver (10 and 11 Nov): `qokeeody` and `qokeody` have a single way on the wheel, the mark of the disc of ring 3 stands six words at `d` of the row and ring 4 turns by a sign (I303, I313); as a fixed point it selects nothing: five words at one setting imitate a wheel with shuffled items (I302), words with a single way have it even on a dealt page (I303), the layout of the discs of l. 5 does not select (I307). L. 5 as an anchor of two discs set by letters (13 Nov): the first four words are written by 107,753 of 4,198,400 procedures, none of them writes at once ≥ 0.7 of the words of four pages and ≥ 0.5 of recognizable letters, drawn marks give the same (I314); through the anchor of l. 5 only procedures whose first piece of a word depends on one disc get into the batch (`q` on the standing ring 1, I316); the part ruled out by the anchor, computed without it, does not see the order of words in the direction of the text, no (I319)."
 fakta = ["I242", "I245", "I302", "I303", "I307", "I313", "I314", "I316", "I319"]
 
 [[ukol]]
 id = "T003"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
+nazev = "Bench: what in the procedure produces a gallows in a bench"
 remotefox = true
-co = "(26. 10.: „tohle prostě potřebujeme ověřit … má jít do todo a na testování“; „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“). Hotovo: T1 (pravopis padá, `ch` proti `ee` po stránkách je kresba pod kanonem), T1b nerozlišitelné (I216), T2 slabé, skok kolem lavice není (I217), T3 a T4 ✔ (I215: lavice = tvar běhu `e` za vysokým znakem; `sh` je táž lavice), lavice proti rozepsanému `e` slabě po stránkách (I218), předponu volí místo lavicového tahu (I218), lavice jako značka přechodu mezi kruhy ne (I241: na přepnutí prstence nestojí častěji než nula, ani varianta 2/4; kanon `e X e` slabé). Otevřené: proč lavice na začátku slova."
-pohled = "20. 11."
-stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova se řídí koncem předchozího slova, pravidlo se stavem přes šev (I330); rodina krátkých programů se stavem ho jako celek nepíše častěji než náhodné míření, jediný člen, který ho držel i při jiných losech, byl artefakt chyby ve `steps.py` opravené 17. 11. (I331 staženo; jeho čtení baterií I332 o kole nic neříká); lavice s vysokým znakem jako pokyn je v plánu (T146). Lavice jako pokyn (nové nastavení kola u lavice) nad solverem způsobů: tři teorie (skok kvadrantu, skok prstence, nové nastavení) se nerozliší, poloha za lavicí určená není (I303); `ch` za vysokým znakem jako rozepsaná lavice ne (I311); lavice jako změna čtvrtiny nebo disku, kterým slovo začíná, v rodině dvou otočných disků slabé ne (I322); vysoký znak v lavici jako písmeno, na které se staví značka disku, v téže rodině slabé ne (I323); slova kolem slova s lavicí: vliv sahá jen o jedno slovo, `p`/`f` se přes lavici nepřepíná, slabé ne (I343). Rozhodnutí agentky kola 23. 11. (na jeho pokyn téhož dne „nekdo to musi rozhodnout“): lavice s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) zůstává jeden znak mimo kolo, jak čte kód od 9. 11.; na jeho potvrzení se nečeká."
+co = "(26 Oct: \"this we simply need to verify … it should go into the todo and to testing\"; \"the first letter that i copy at once from circle 2/4, i put into a bench, to emphasize it\"). Done: T1 (spelling fails, `ch` against `ee` by pages is a drawing under the canon), T1b indistinguishable (I216), T2 weak, a jump around the bench is not there (I217), T3 and T4 ✔ (I215: bench = a form of a run of `e` after a gallows; `sh` is the same bench), bench against spelled-out `e` weakly by pages (I218), the prefix is chosen in place of the bench move (I218), a bench as a mark of a transition between circles no (I241: it does not stand at a ring switch more often than the null, nor the variant 2/4; the canon `e X e` weak). Open: why a bench at the start of a word."
+pohled = "20 Nov"
+stav = "I241 recomputed under the canon `sh`+`y` (no further, `e X e` from undecided to weak); a bench at the start of a word is governed by the end of the preceding word, a rule with a state across the seam (I330); the family of short programs with a state does not write it as a whole more often than random aiming, the only member that held it even with other draws was an artifact of an error in `steps.py` fixed on 17 Nov (I331 withdrawn; his reading of the batteries I332 says nothing about the wheel); a bench with a gallows as an instruction is in the plan (T146). A bench as an instruction (a new setting of the wheel at a bench) over the ways solver: three theories (a jump of quadrant, a jump of ring, a new setting) are not distinguished, the position after the bench is not determined (I303); `ch` after a gallows as a spelled-out bench no (I311); a bench as a change of quadrant or of the disc with which the word begins, in the family of two rotating discs a weak no (I322); a gallows in a bench as a letter at which the mark of the disc is set, in the same family a weak no (I323); words around a word with a bench: the effect reaches only one word, `p`/`f` does not switch across a bench, a weak no (I343). A decision of the wheel agent of 23 Nov (at his instruction of the same day \"somebody has to decide it\"): a bench with a gallows (`ckh`, `cth`, `cph`, `cfh`) stays one sign outside the wheel, as the code has read it since 9 Nov; his confirmation is not waited for."
 fakta = ["I216", "I217", "I215", "I218", "I241", "I303", "I311", "I322", "I323", "I330", "I331", "I332", "I343"]
 
 [[ukol]]
 id = "T005"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Obrácený test: nastavení kola z počtu `e` a `i` na stránce"
+nazev = "A reversed test: the setting of the wheel from the count of `e` and `i` on a page"
 remotefox = true
-co = "(26. 10.: „jak by muselo být kolo nastaveno či používáno, aby se tohle objevovalo“): pro stroje vlny 1 pod rozlišením (I224: opis kusů počet `i` měnit nemůže); ve vlně 2 dává σ_i v pásmu rukopisu jen prostor 2b (805 z 8 520 pisatelů, `e` + `i` + šev 12), který `q` nenapíše; mezi q-pisateli 2aq σ_i v pásmu 0 z 3 564, σ_e 92. Počet `i` ze stavu tedy chybí strojům, které smí psát `q`."
-pohled = "6. 11."
-stav = "krok e/i po odstavci, slově a řádku (I269, I279) je v modelu bez výplně vyloučený (I281); otázka zůstává pro operace plánu, kde kus mění délku (T142, T143, T148)."
+co = "(26 Oct: \"how would the wheel have to be set or used for this to appear\"): for the machines of wave 1 under resolution (I224: copying pieces cannot change the count of `i`); in wave 2 σ_i in the band of the manuscript is given only by space 2b (805 of 8,520 writers, `e` + `i` + seam 12), which does not write `q`; among q-writers 2aq σ_i in the band 0 of 3,564, σ_e 92. The count of `i` from a state is thus missing for the machines that may write `q`."
+pohled = "6 Nov"
+stav = "an e/i step after a paragraph, word and line (I269, I279) is excluded in the model without filler (I281); the question stays for the operations of the plan where a piece changes the length (T142, T143, T148)."
 fakta = ["I224"]
 
 [[ukol]]
 id = "T006"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Počet `i` a koncovka `n` / `r` jako instrukce"
+nazev = "The count of `i` and the ending `n` / `r` as an instruction"
 remotefox = true
-co = "(26. 10.: „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co následuje za i? … musí se měřit per stránku“). Hotovo (`scripts/analysis/slovo/icount_instruction.py`): koncovka po stránkách slabé, ruce 2+3 spíš jedno nastavení, nerozhodnuto (I239); prstenec dalšího slova v rukou 1 a 2 ne, ruka 3 slabé (I240). Zbývá: směr `n`/`r` (doprava / doleva) s plantem; krok kola o počet `i` statistika nerozliší (žije ve švu, nula ho drží), jen stroj (osa níž)."
-pohled = "6. 11."
-stav = "I240 přepočteno pod kanonem `sh`+`y` (verdikt stejný); směr `n`/`r` s plantem nikdo nedělá; koncovka jako pokyn patří k T145."
+co = "(26 Oct: \"the number of steps of the wheel, when you turn right/left, or from which wheel you read\"; \"what follows after i? … it must be measured per page\"). Done (`scripts/analysis/slovo/icount_instruction.py`): the ending by pages weak, hands 2+3 rather one setting, undecided (I239); the ring of the next word in hands 1 and 2 no, hand 3 weak (I240). Remaining: the direction `n`/`r` (right / left) with a plant; a step of the wheel by the count of `i` is not distinguished by statistics (it lives in the seam, the null holds it), only a machine (axis below)."
+pohled = "6 Nov"
+stav = "I240 recomputed under the canon `sh`+`y` (same verdict); the direction `n`/`r` with a plant nobody is doing; the ending as an instruction belongs to T145."
 fakta = ["I239", "I240"]
 
 [[ukol]]
 id = "T008"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Kanon: `chckhy` / `chcthy` na skenu"
+nazev = "Canon: `chckhy` / `chcthy` on the scan"
 remotefox = true
-co = "(z I218): když tah `ee`/`sh` končí předponu, je vysoký znak v lavici v 88–96 %. Výřezy pár desítek slov (vzor `label_crops.py`) pro jeho oči: dvě lavice za sebou, nebo jedna lavice s vysokým znakem? Pokud jedna, má kanonické čtení o dvě `e` víc než pergamen a I202 se u těch slov posune."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá (výřezy nevznikly); od 1. 11. jsou `ch` a `sh` znaky kola, otázka zní: `ch` + lavice s vysokým znakem, nebo jedna lavice."
+co = "(from I218): when the stroke `ee`/`sh` ends a prefix, a gallows in a bench is in 88–96 %. Cut-outs of a few dozen words (pattern `label_crops.py`) for his eyes: two benches in a row, or one bench with a gallows? If one, the canonical reading has two `e` more than the parchment and I202 shifts for those words."
+pohled = "6 Nov"
+stav = "nobody is working on it (the cut-outs were not made); since 1 Nov `ch` and `sh` are signs of the wheel, the question is: `ch` + a bench with a gallows, or one bench."
 fakta = ["I218", "I202"]
 
 [[ukol]]
 id = "T011"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Ruka 5 jako druhé svědectví f66r"
+nazev = "Hand 5 as a second witness of f66r"
 remotefox = true
-co = "(26. 10.: „kolo a 66 napsal ten samej člověk“ → kolo f57v jako ruka 5, I228): ruka 5 má 929 slov na f41r, f41v, f48r, f48v, f57r (druhá strana listu s kolem), f66r, f66v. Stroj, který přečte f66r, musí číst i f57r a f66v. Rozšířeno („vem i ty další stránky, kde se vyskytuje x“): všech 17 stránek s `x` (ZL): fRos 9, f57v 7, f66r 5, f46r 3, f55r / f105v / f111r / f115v po 2, f94r, f104r, f105r, f106v, f107r, f108r, f108v, f113v, f114v po 1. Po sondě přeřazení (níž, P1 dvojčata) je víc stránek téže ruky nutnost, ne doplněk."
-pohled = "6. 11."
-stav = "platí jako druhé svědectví pro každého kandidáta plánu (T142 až T148): co přečte f66r, musí číst i f57r a f66v; zvlášť na tom nikdo nedělá."
+co = "(26 Oct: \"the wheel and 66 were written by the same person\" → the wheel f57v as hand 5, I228): hand 5 has 929 words on f41r, f41v, f48r, f48v, f57r (the other side of the folio with the wheel), f66r, f66v. A machine that reads f66r must also read f57r and f66v. Extended (\"take also those other pages where x occurs\"): all 17 pages with `x` (ZL): fRos 9, f57v 7, f66r 5, f46r 3, f55r / f105v / f111r / f115v 2 each, f94r, f104r, f105r, f106v, f107r, f108r, f108v, f113v, f114v 1 each. After the reassignment probe (below, P1 twins) more pages of the same hand is a necessity, not a supplement."
+pohled = "6 Nov"
+stav = "holds as a second witness for every candidate of the plan (T142 to T148): what reads f66r must also read f57r and f66v; nobody is working on it separately."
 fakta = ["I228"]
 
 [[ukol]]
 id = "T014"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "`q` ze slova sloupce f66r"
+nazev = "`q` from the word of the f66r column"
 remotefox = true
-co = "(RemoteFox 27. 10.: „je to zajímavá hypotéza, moc jí nevěřím, ale dej ji na todo k prověření“; nápad controllera): na kole je `q` jen v `qokar` (prstenec 1, 222,30 až 231,45°), ve sloupci f66r začínají na `q` čtyři slova (`qor`, `qotesy`, `qokal`, `qolsa`; `qokal` se od `qokar` liší posledním znakem). Bere-li se klíč ze sloupce, `q` v textu může jít ze slova sloupce, ne z kola; dnes nic nečte slova sloupce jako zdroj znaků (vlna 2 bere ze sloupce jen znak u řádku). Druhá podoba (controller): slovo sloupce nastaví start kola pro svůj blok. Kde se dívat napřed: f66r ř. 5, první řádek bloku `qor` (RemoteFox 27. 10.: „to, že ciphertext najednou napíše řádku plnou q, je fakt divný“): `q o k ee o d y · q o k e o d y · q o k e o d y · q o k ar · sh e k y · q o k ee o d y · o k e d y · k o d ar y`, kusy z okna prstence 1 kolem `qokar` (místa 34 až 45), `kodary` = přesmyčka `karody` (34); ř. 6 a 7 téhož bloku tak plné `q` nejsou."
-pohled = "29. 10."
-stav = "nikdo na tom nedělá; ř. 5 rozebrán zvlášť (T122, I242)."
+co = "(RemoteFox 27 Oct: \"it is an interesting hypothesis, i don't believe it much, but put it on the todo to be checked\"; an idea of the controller): on the wheel `q` is only in `qokar` (ring 1, 222.30 to 231.45°), in the f66r column four words start with `q` (`qor`, `qotesy`, `qokal`, `qolsa`; `qokal` differs from `qokar` by the last sign). If the key is taken from the column, `q` in the text may come from the word of the column, not from the wheel; today nothing reads the words of the column as a source of signs (wave 2 takes from the column only the sign at the line). Second form (controller): the word of the column sets the start of the wheel for its block. Where to look first: f66r l. 5, the first line of the block `qor` (RemoteFox 27 Oct: \"that the ciphertext suddenly writes a line full of q is really weird\"): `q o k ee o d y · q o k e o d y · q o k e o d y · q o k ar · sh e k y · q o k ee o d y · o k e d y · k o d ar y`, pieces from the window of ring 1 around `qokar` (places 34 to 45), `kodary` = an anagram of `karody` (34); l. 6 and 7 of the same block are thus not full of `q`."
+pohled = "29 Oct"
+stav = "nobody is working on it; l. 5 taken apart separately (T122, I242)."
 fakta = ["I242"]
 
 [[ukol]]
 id = "T123"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Co se kdy opisuje a proč"
+nazev = "What is copied when and why"
 remotefox = true
-co = "(RemoteFox 28. 10.: „já právě nevím, jak rozhodnout, co se kdy opisuje a proč, to chce další výzkum“): kdy písař opíše celou položku, kus, jeden znak, nebo jen `q` (okrajový případ: kus, který je jen `q`; „buď opíše q, nebo opíše kus“ → osa `qonly` q / piece, prázdné slovo zrušeno). Dnes je to osa strojů (tvar, kus, verbose / letter), ne pravidlo; hledat, co volbu řídí (stav, písmeno, poloha čáry). K `q` (RemoteFox 28. 10.): „nechápu pořádně, proč se opisuje q. nevím ani jistě, že se opisuje q, prostě jen pozoruji, že kolo nějak generuje slova na q … resp. ne kolo, ale písař, co zapisuje ciphertext; třeba se tam dostávají úplně jinak“ → kotva q (úkon „vyber qokar“, I238) je pracovní volba, ne zjištění; porovnat mechanismy proti sobě: q opsané z kusu qokar / q jako úkon / q jako značka písaře (začátek slova latinky, číslo, pravidlo po -y) / qokar na kole jen ukázka."
-pohled = "13. 11."
-stav = "jde přes plán (T142 kus mezi nitěmi, T143 kus do zobáčku, T148 skladba slova po krocích): co se opisuje, je operace VM bez výplně; osa `qonly` vln 2 a 3 přežitá (I281); kotva `q` dál pracovní volba. `q` jako pokyn na pevné místo kola (i na `qokar`), po kterém se zbytek napíše z téhož nastavení, ne pro tvar solveru, slabé (I305); `q` jako kus s vlastní polohou je volnost, ne pravidlo (I303)."
+co = "(RemoteFox 28 Oct: \"i really don't know how to decide what is copied when and why, that needs more research\"): when the scribe copies a whole item, a piece, one sign, or only `q` (a marginal case: a piece that is only `q`; \"either he copies q, or he copies a piece\" → the axis `qonly` q / piece, the empty word dropped). Today it is an axis of machines (form, piece, verbose / letter), not a rule; search for what governs the choice (state, letter, position of the line). On `q` (RemoteFox 28 Oct): \"i don't really understand why q is copied. i'm not even sure that q is copied, i just observe that the wheel somehow generates words in q … or rather not the wheel, but the scribe who writes the ciphertext; maybe they get there completely differently\" → the anchor q (the act \"pick qokar\", I238) is a working choice, not a finding; compare the mechanisms against each other: q copied from the piece qokar / q as an act / q as a mark of the scribe (the start of a Latin word, a number, a rule after -y) / qokar on the wheel only a demonstration."
+pohled = "13 Nov"
+stav = "goes through the plan (T142 the piece between the threads, T143 the piece into the beak, T148 composing a word by steps): what is copied is a VM operation without filler; the axis `qonly` of waves 2 and 3 outlived (I281); the anchor `q` still a working choice. `q` as an instruction to a fixed place of the wheel (even at `qokar`), after which the rest is written from the same setting, no for the form of the solver, weak (I305); `q` as a piece with its own position is freedom, not a rule (I303)."
 fakta = ["I238", "I244", "I303", "I305"]
 
 [[ukol]]
 id = "T108"
 oddil = "Od RemoteFoxe"
-nazev = "Sloupec f49v jako nastavení stroje"
+nazev = "The f49v column as a setting of the machine"
 remotefox = true
-co = "(RemoteFox 23. 10.: znaky nalevo od řádků mohou být napsané nastavení, nebo číslování; viz Albertiho indexové písmeno): každý řádek f49v dešifrovat se znakem sloupce jako nastavením proti řádkům s přeházenými znaky sloupce. Dnes nejblíž vlna 2 geometrického hledání (klíč ze sloupce f66r); dosavadní „ne“ (I72, I99, I100) je z EVA a jednoduchých modelů kola."
-pohled = "6. 11."
-stav = "f66r: sloupec jako operace (H3/H4) ne (I277), znak u řádku jako otočení slabé (I245); f49v nikdo na tom nedělá."
+co = "(RemoteFox 23 Oct: the signs to the left of the lines may be a written setting, or numbering; see Alberti's index letter): decipher every line of f49v with the sign of the column as a setting against lines with shuffled signs of the column. Today closest is wave 2 of the geometric search (a key from the f66r column); the \"no\" so far (I72, I99, I100) is from EVA and simple models of the wheel."
+pohled = "6 Nov"
+stav = "f66r: the column as an operation (H3/H4) no (I277), the sign at a line as a turn weak (I245); f49v nobody is working on it."
 fakta = ["I72", "I99", "I100"]
 
 [[ukol]]
 id = "T132"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Slova končící holým `i`: zkontrolovat na skenu a zanalyzovat"
+nazev = "Words ending in a bare `i`: check on the scan and analyze"
 remotefox = true
-co = "(RemoteFox 29. 10.: „to ze to konci na samotny i imho znamena neco o tom jak kolo kraji pismena“.) V ZL končí běh čárek `i` slovo jen 10× ze 7 175 (0,14 %; 8× za `a`): f3v.3 `okai`, f8r.19 `dai`, f39v.3 `okaii`, f53r.6 `ocki`, f67v1.27 `saii`, f70r2.15 `otai`, f82v.17 `okai`, f100r.24 `sai`, f107v.40 `qokaiii`, f115r.35 `chsi`. Za 96,4 % běhů stojí `n`, `r`, `m`, `l`; zbylé ~3,5 % (`k` 53, `s` 42, `t` 28, `d` 25…) do téže kontroly. Napřed sken (chyba přepisu, zakrytý konec, mezera, nebo skutečné holé `i`), pak co z toho plyne pro řez slova na kole (kde kus z kola končí uvnitř rodiny `a`)."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá; kde kus končí uvnitř rodiny `a`, řeší konec kusu v T142."
+co = "(RemoteFox 29 Oct: \"that it ends in a lone i imho means something about how the wheel cuts letters\".) In ZL a run of strokes `i` ends a word only 10× of 7,175 (0.14 %; 8× after `a`): f3v.3 `okai`, f8r.19 `dai`, f39v.3 `okaii`, f53r.6 `ocki`, f67v1.27 `saii`, f70r2.15 `otai`, f82v.17 `okai`, f100r.24 `sai`, f107v.40 `qokaiii`, f115r.35 `chsi`. After 96.4 % of runs stand `n`, `r`, `m`, `l`; the remaining ~3.5 % (`k` 53, `s` 42, `t` 28, `d` 25…) into the same check. First the scan (a transcription error, a covered end, a space, or a real bare `i`), then what follows from it for the cut of a word on the wheel (where a piece from the wheel ends inside the `a` family)."
+pohled = "6 Nov"
+stav = "nobody is working on it; where a piece ends inside the `a` family is handled by the end of a piece in T142."
 fakta = []
 
 [[ukol]]
 id = "T054"
 oddil = "1. Korpusy a systém měření"
-nazev = "Oko RemoteFox na skenu:"
-co = "f66r: `t`,`o`,195 u řádků 73/74; .65 `ry`/`sy`; `pchchy`; řádek 60 (`air`); 9. znak sloupce (169/170); .58 `okeey`/`okchy`; `cholpchd` .50; háčky `r`/`s` (I79); f49v.38 (`g`/`d`). Kolo: `ar` za 171; `lkeeol`; `oty`+`pchchy`; 3. slovo 3. prstence; „dvojka“ `@192` (f1r.19, f72r3, 4. prstenec 104° až 108°; zatím `r?`); `saii` f67v1.27; f86v6.36/40/42. (T5, T6)"
-pohled = "6. 11."
-stav = "čeká na RemoteFoxe."
+nazev = "RemoteFox's eye on the scan:"
+co = "f66r: `t`,`o`,195 at lines 73/74; .65 `ry`/`sy`; `pchchy`; line 60 (`air`); the 9th sign of the column (169/170); .58 `okeey`/`okchy`; `cholpchd` .50; hooks `r`/`s` (I79); f49v.38 (`g`/`d`). Wheel: `ar` after 171; `lkeeol`; `oty`+`pchchy`; the 3rd word of the 3rd ring; the \"two\" `@192` (f1r.19, f72r3, ring 4 104° to 108°; so far `r?`); `saii` f67v1.27; f86v6.36/40/42. (T5, T6)"
+pohled = "6 Nov"
+stav = "waiting for RemoteFox."
 fakta = ["I79"]
 
 [[ukol]]
 id = "T133"
 priorita = "P1"
 oddil = "1. Korpusy a systém měření"
-nazev = "Přečíst f58r, f85r1 a f85r2"
-co = "(RemoteFox ze skenu): šablony čekají ([f58r](remotefox/cteni/f58r.txt) a [sken](data/scans/f58r.jpg); [f85r1](remotefox/cteni/f85r1.txt) a [sken](data/scans/c_85r_part_part_of_85_86_foldout.jpg); [f85r2](remotefox/cteni/f85r2.txt) a [sken](data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg)). Jeho čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL."
-pohled = "6. 11."
-stav = "f58r a f85r1 přečtené (31. 10.), čtou se jako výchozí; f85r2 čeká na RemoteFoxe."
+nazev = "Read f58r, f85r1 and f85r2"
+co = "(RemoteFox from the scan): templates wait ([f58r](remotefox/cteni/f58r.txt) and [scan](data/scans/f58r.jpg); [f85r1](remotefox/cteni/f85r1.txt) and [scan](data/scans/c_85r_part_part_of_85_86_foldout.jpg); [f85r2](remotefox/cteni/f85r2.txt) and [scan](data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg)). His reading is the gold standard; until we have it, a machine conversion of the ZL transcription is measured there."
+pohled = "6 Nov"
+stav = "f58r and f85r1 read (31 Oct), read as the default; f85r2 waits for RemoteFox."
 fakta = []
 
 [[ukol]]
 id = "T154"
 priorita = "P1"
 oddil = "1. Korpusy a systém měření"
-nazev = "Síto lavice: dolní mez podílu po `-n`, `-r`, `-s`"
-co = "(I331): podmínky síta `box.language.bench_seam.passes` jsou jen poměry, takže projde i program, který lavici skoro nepíše (0,02 / 0,00 / 0,00); z 21 členů rodiny `bench_sieve`, které prošly se ztrátou písmen do 0,30, má 15 po `-n`, `-r`, `-s` podíl pod 0,35. Před další rodinou dát sítu dolní mez."
-pohled = "17. 11."
-stav = "nikdo na tom nedělá."
+nazev = "Bench sieve: a lower bound of the share after `-n`, `-r`, `-s`"
+co = "(I331): the conditions of the sieve `box.language.bench_seam.passes` are only ratios, so even a program that hardly writes a bench passes (0.02 / 0.00 / 0.00); of 21 members of the family `bench_sieve` that passed with a loss of letters up to 0.30, 15 have after `-n`, `-r`, `-s` a share under 0.35. Before the next family give the sieve a lower bound."
+pohled = "17 Nov"
+stav = "nobody is working on it."
 fakta = ["I331"]
 
 [[ukol]]
 id = "T035"
 priorita = "P1"
 oddil = "4. Záchytné body zvenku"
-nazev = "Vnější kotvy"
-co = ": roh f66r ve vyšším rozlišení, `u en mue clef` čtené naslepo, paleograf na číslice f49v."
-pohled = "6. 11."
-stav = "čeká (lidé zvenku); paleograf viz T134."
+nazev = "Outer anchors"
+co = ": the corner of f66r in higher resolution, `u en mue clef` read blind, a paleographer for the digits of f49v."
+pohled = "6 Nov"
+stav = "waiting (people from outside); paleographer see T134."
 fakta = []
 
 [[ukol]]
 id = "T078"
 oddil = "4. Záchytné body zvenku"
-nazev = "Sloupec f49v a kruh 17 znaků na f57v:"
+nazev = "The f49v column and the circle of 17 signs on f57v:"
 remotefox = true
-co = "proč místa 1, 4, 9, 12, 15; kde řada začíná vůči postavám; číslice 1 až 5 u sloupce f49v mají tvar jako foliace (RemoteFox 24. 10., okem: pravděpodobně pozdější ruka foliátora, nerozhodnuto; inkoust měřen stejně sytý jako sloupec, `cisla.md`), jistotu dá jen paleograf (`docs/pozorovani/rada_znacek.md`, `skeny_dluhy.md`, `cisla.md`)."
+co = "why places 1, 4, 9, 12, 15; where the row starts against the figures; the digits 1 to 5 at the f49v column have a shape like foliation (RemoteFox 24 Oct, by eye: probably a later hand of the foliator, undecided; ink measured equally saturated as the column, `cisla.md`), certainty can be given only by a paleographer (`docs/pozorovani/rada_znacek.md`, `skeny_dluhy.md`, `cisla.md`)."
 fakta = []
 
 [[ukol]]
 id = "T134"
 priorita = "P1"
 oddil = "4. Záchytné body zvenku"
-nazev = "Paleograf na číslice 1 až 5 u sloupce f49v: shánět?"
-co = "Psal je písař, nebo pozdější foliátor? RemoteFoxovo oko říká foliátor (24. 10.), rozhodnuté to není ([čísla](docs/pozorovani/cisla.md); T078). Jde o to, jestli někoho shánět."
-pohled = "23. 11."
-stav = "zaparkováno, neshání se (rozhodnutí agentky kola 23. 11.)."
+nazev = "A paleographer for the digits 1 to 5 at the f49v column: to look for one?"
+co = "Did the scribe write them, or a later foliator? RemoteFox's eye says foliator (24 Oct), it is not decided ([numbers](docs/pozorovani/cisla.md); T078). The question is whether to look for someone."
+pohled = "23 Nov"
+stav = "parked, not being looked for (decision of the wheel agent 23 Nov)."
 fakta = []
 
 [[ukol]]
 id = "T087"
 oddil = "8. Prezentace"
-nazev = "Přepis nad skenem:"
-co = "řádky má 194 z 227 listů (`scripts/archive/line_boxes.py`); chybí f75r, 6 listů se sloupci, 4 v kruhu, 20 bez odstavců; hledač zahazuje krátká slova (`SHORTEST`, `without_margin`), oprava bez délek lokusů; zkouška konců (`line_box_ends.py`) nevidí vybledlá slova (f58r.9, f104v.11, f105r.36); ověřit na telefonu."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá."
+nazev = "Transcription over the scan:"
+co = "194 of 227 folios have lines (`scripts/archive/line_boxes.py`); missing are f75r, 6 folios with columns, 4 in a circle, 20 without paragraphs; the finder discards short words (`SHORTEST`, `without_margin`), fix without the lengths of loci; the test of ends (`line_box_ends.py`) does not see faded words (f58r.9, f104v.11, f105r.36); verify on a phone."
+pohled = "6 Nov"
+stav = "nobody is working on it."
 fakta = []
 
 [[ukol]]
 id = "T037"
 priorita = "P1"
 oddil = "9. Údržba"
-nazev = "Runner: `make_room` nekontroluje `failed_at` čekající úlohy"
-co = "(`lamac_queue.py`, `make_room`) → přeskočit úlohu ve `failed_at`, test."
-pohled = "6. 11."
-stav = "nikdo na tom nedělá; `make_room` `failed_at` čekající úlohy dál nekontroluje."
+nazev = "Runner: `make_room` does not check `failed_at` of a waiting job"
+co = "(`lamac_queue.py`, `make_room`) → skip a job in `failed_at`, a test."
+pohled = "6 Nov"
+stav = "nobody is working on it; `make_room` still does not check `failed_at` of a waiting job."
 fakta = []
 
 [[ukol]]
 id = "T089"
 oddil = "9. Údržba"
 nazev = "`ruff`/`black`"
-co = "nejsou."
-pohled = "23. 11."
-stav = "hotovo 23. 11. (`13be39de`): konfigurace `black` a `ruff` v `pyproject.toml` (délka řádku 120), nic nepřeformátováno."
+co = "are not there."
+pohled = "23 Nov"
+stav = "done 23 Nov (`13be39de`): configuration of `black` and `ruff` in `pyproject.toml` (line length 120), nothing reformatted."
 fakta = []
 
 [[ukol]]
 id = "T151"
 priorita = "P2"
 oddil = "9. Údržba"
-nazev = "Úklid dat po přežitých rodinách"
-co = "(úklid nanečisto 26. 10. a úklid TODO 6. 11.): `data/lamac_ramstav_shift_parts/`, `ramstav_*`, `data/surv_c/s_0227.txt`, díly `wheel_letter_turn_*`; `data/sieve_pool_survivors.txt` commitnout jako data, nebo vrátit; nezařazené job soubory rodin, které se už nepustí (`data/geo_readback2f_*_jobs.txt`, `data/geo_readback3e_*_jobs.txt`, `data/sieve_pool_l2u3*_cut_jobs.txt`, `data/sieve_pool_l2uo3*_cut_jobs.txt`, hrubá síla s3b v `data/results/2026-10-19_hruba_old/`, kostra `kostra_p2v2_rest_jobs.txt`) do archivu, nebo smazat."
-pohled = "23. 11."
-stav = "seznam nanečisto hotový 23. 11. (na stole), nic nesmazáno."
+nazev = "Cleanup of data after outlived families"
+co = "(a rough tidy-up of 26 Oct and a TODO cleanup of 6 Nov): `data/lamac_ramstav_shift_parts/`, `ramstav_*`, `data/surv_c/s_0227.txt`, parts `wheel_letter_turn_*`; `data/sieve_pool_survivors.txt` commit as data, or return; unassigned job files of families that will no longer be run (`data/geo_readback2f_*_jobs.txt`, `data/geo_readback3e_*_jobs.txt`, `data/sieve_pool_l2u3*_cut_jobs.txt`, `data/sieve_pool_l2uo3*_cut_jobs.txt`, brute force s3b in `data/results/2026-10-19_hruba_old/`, skeleton `kostra_p2v2_rest_jobs.txt`) into the archive, or delete."
+pohled = "23 Nov"
+stav = "the rough list done 23 Nov (on the desk), nothing deleted."
 fakta = []
 
 [[ukol]]
 id = "T152"
 priorita = "P2"
 oddil = "9. Údržba"
-nazev = "Audit stránek `remotefox/` proti tomu, co platí"
-co = "(26. 10.): po 2 až 3 dnech projít jeho stránky proti stolu, FAKTA a rejstříku teorií; opravit odkazy a doplnit měření, jeho hypotézy a závěry jen s jeho potvrzením."
-pohled = "6. 11."
-stav = "kdy běžel naposled, není zapsané; nikdo na tom nedělá."
+nazev = "An audit of the `remotefox/` pages against what holds"
+co = "(26 Oct): after 2 to 3 days go through his pages against the desk, FAKTA and the registry of theories; fix links and add measurements, his hypotheses and conclusions only with his confirmation."
+pohled = "6 Nov"
+stav = "when it last ran is not recorded; nobody is working on it."
 fakta = []
 
 [[ukol]]
 id = "T153"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "Slova o dvou polohách niti: jaké pravidlo pohybu niti zkoušet"
-remotefox = "8. 11.: „kdyz navrhnes algoritmus ze to nejak otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni layer“"
-co = "(8. 11., I296): u slov o dvou polohách niti (`qo-` = `qo` nebo `qok` z `qokar` + zbytek jinde) nejde natočení disku z dat vyčíst, dokud druhou polohu neváže na první nějaké pravidlo (plant s natočením na odstavec a dvěma polohami na slovo: pravé natočení na 5 z 32 řádků). Pravidlo pohybu niti je osa rodiny, ne otázka na RemoteFoxe (jeho 18. 11.: „přestaň se mě ptát na rozhodnutí o blbostech; odpověď je vždycky \"ano, zkus obojí\" a \"nevím, zkus obojí\" a \"nevím, zkus všechny varianty\"“)."
-stav = "osa rodiny, zkoušet obě varianty (rozhodnutí agentky kola 23. 11.). Nad solverem způsobů (10. a 11. 11., kolo `12|3|4`, slovo jako dva úseky, každý z kusů při jedné poloze) zkoušeno: volné otočení ve slově napíše skoro všechno (I308); pevný krok na `ch` tvar nevidí, nerozhodnuto (I309); autoklíč uvnitř slova a pevné lidské pootočení ne (I311); jedno pootočení pro `-eedy` ne (I313). Dva disky nastavené písmeny (jeho návrh z 10. 11. v podobě agentky: jeden nůž a jeden druh kusu na disk) ne, s nulou značek (I314, 13. 11.); jeho abecedy s rozeznatelnými písmeny jsou obsah prstenců, ne značky (I315); kusy z prstenců `ch` nedodají, ať značky leží kdekoli (I317, s výhradou); s druhou částí na disku zbývá `ch` uprostřed slova a konce `-edy` / `-eedy` (I318, popis)."
-pohled = "23. 11."
+nazev = "Words with two positions of the thread: what rule of movement of the thread to try"
+remotefox = "8 Nov: \"if you propose an algorithm that you somehow turn it, put the thread somewhere, then simply the same must hold one line lower too; it is not the whole algorithm, it is the last layer\""
+co = "(8 Nov, I296): for words with two positions of the thread (`qo-` = `qo` or `qok` from `qokar` + the rest elsewhere) the turn of the disc cannot be read from the data until the second position is bound to the first by some rule (a plant with a turn per paragraph and two positions per word: the true turn on 5 of 32 lines). The rule of movement of the thread is an axis of the family, not a question to RemoteFox (his 18 Nov: \"stop asking me about decisions on stupid things; the answer is always 'yes, try both' and 'i don't know, try both' and 'i don't know, try all variants'\")."
+stav = "an axis of the family, try both variants (decision of the wheel agent 23 Nov). Over the ways solver (10 and 11 Nov, wheel `12|3|4`, a word as two sections, each of pieces at one position) tried: a free turn within a word writes almost everything (I308); a fixed step does not see the form of `ch`, undecided (I309); an autokey inside a word and a fixed human turn no (I311); one turn for `-eedy` no (I313). Two discs set by letters (his proposal of 10 Nov in the form of the agent: one knife and one kind of piece per disc) no, with a null of marks (I314, 13 Nov); his alphabets with recognizable letters are the content of the rings, not marks (I315); pieces from the rings do not supply `ch`, wherever the marks lie (I317, with a caveat); with the second part on the disc remain `ch` in the middle of a word and the endings `-edy` / `-eedy` (I318, description)."
+pohled = "23 Nov"
 fakta = ["I296", "I308", "I309", "I311", "I313", "I314", "I315", "I317", "I318"]
 
 [[ukol]]
 id = "T155"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Čtyři písmena najednou, každé ve své kopii řady: přísná podoba paprsku"
-remotefox = "17. 11.: „co kdyz se to sifruje tak ze se z kazdy abecedy na kole 2 vezme jedno pismeno, takze budeme delat 4 pismena najednou kazdy ve svym kvadrantu“; „proste pri nejaky rotaci kol se podivas co je pod / nad tema pismenama a to pak opisujes“; „jo, a pak proste otocis necim“"
-co = "(17. 11.): zkoušeno ve dvou podobách, obě ne (`data/results/2026-11-17_dial_foursome/`, `data/results/2026-11-17_foursome_rays/`). Nepostavená zůstává podoba, kde paprsek písmene dává pevný výstup ze všech prstenců naráz (68 výstupů na natočení); co se z paprsku opisuje (všechno nad i pod písmenem, nebo jeden prstenec), je osa rodiny, ne otázka na něj (jeho 18. 11.: „nevím, zkus obojí“): zkoušet obě varianty. Pak kombinace otočných prstenců 1,3 a 1,4 (`foursome_rays.py --turning`)."
-stav = "osa rodiny, zkoušet obě varianty (rozhodnutí agentky kola 23. 11.); nepostaveno."
-pohled = "23. 11."
+nazev = "Four letters at once, each in its copy of the row: the strict form of the ray"
+remotefox = "17 Nov: \"what if it is enciphered so that from each alphabet on wheel 2 one letter is taken, so we'll do 4 letters at once each in its quadrant\"; \"simply at some rotation of the wheels you look at what is under / above those letters and then you copy that\"; \"yes, and then you simply turn it by something\""
+co = "(17 Nov): tried in two forms, both no (`data/results/2026-11-17_dial_foursome/`, `data/results/2026-11-17_foursome_rays/`). Unbuilt stays the form where the ray of a letter gives a fixed output from all rings at once (68 outputs per turn); what is copied from the ray (everything above and below the letter, or one ring) is an axis of the family, not a question to him (his 18 Nov: \"i don't know, try both\"): try both variants. Then the combinations of rotating rings 1,3 and 1,4 (`foursome_rays.py --turning`)."
+stav = "an axis of the family, try both variants (decision of the wheel agent 23 Nov); not built."
+pohled = "23 Nov"
 fakta = ["I336", "I337"]
 
 [[ukol]]
 id = "T156"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Luštit z jednotek textu, bez postupu s kolem"
-remotefox = "17. 11.: „a nevidim proc proste nemuzeme zkusit lustit“"
-co = "(17. 11.): slovo převést na písmena rovnou z textu (jádro s počtem `e`, koncovka, předpona jako režim; víc podob převodu) a pustit dešifrovací baterii `box.battery` s řešičem volné záměny proti nule `words`. Na jeho čtyřech stránkách (1 135 slov) a na větším kusu ZL (další čtyři stránky, které má číst, a dál) jako pokus, ne měření. Výstup: která podoba převodu čte nad nulou, nebo žádná."
-stav = "zkoušeno 18. 11., nic nečte: bez stavu (jedno i dvě písmena na jednotku, 17 jazyků; sondy mimo repo) i se stavem (`scripts/analysis/slovo/move_reader.py`, `data/results/2026-11-18_move_reader/`: symbol jako posun, podle švu, 27 jazyků); zasazená latina se čte z 0,95 až 0,98. 18. a 19. 11. dál se stavem, se zasazenou latinou a nulou z řetězu symbolů textu, nic nečte: dva disky stavěné písmeny střídavě (I339), skryté pootočení podle prvního znaku řádku nebo stránky (I340, značky jen třídí řádky), každé rozdělení slova na dva symboly pod pěti čtenáři jako rodina pro pool (I341), pevný krok kola po slově (I342); slovo jako posun I338. 20. 11.: krok po slově o násobek jedné viditelné vlastnosti slov před (13 vlastností, ze slova před nebo sečtené přes řádek či stránku, násobky 1 až 16) i s autoklíčem na písmeno před jako rodina pro pool `state_sweep` nic nečte, pravidla jen třídí slova (I358); dva disky, dvě vlastnosti, odstavce a jiné řezy slova jsou v rodině `state_more`. Otevřené: tvar stavu, který mění každé slovo a v napsaném není vidět, jiný než pevný krok; každý znak jako krok (učení neprošlo kontrolou); jiné pořadí abecedy na řadě než popořadě; víc jeho čtení. 20. až 23. 11.: pravidla s viditelným pootočením a řezy slova bez předpokladu o pořadí abecedy, souzené baterií, nic nečtou (I359); totéž trojicemi písmen a ve 27 jazycích nic, nejvyšší kusy poolu jsou šum hledání (I360)."
-pohled = "23. 11."
+nazev = "Crack from the units of the text, without a procedure with the wheel"
+remotefox = "17 Nov: \"and i don't see why we simply can't try to crack it\""
+co = "(17 Nov): convert a word into letters directly from the text (a core with the count of `e`, an ending, a prefix as a regime; several forms of conversion) and run the decryption battery `box.battery` with a free-substitution solver against the null `words`. On his four pages (1,135 words) and on a larger piece of ZL (the next four pages that he is to read, and further) as an attempt, not a measurement. Output: which form of conversion reads above the null, or none."
+stav = "tried 18 Nov, nothing reads: without a state (one and two letters per unit, 17 languages; probes outside the repo) and with a state (`scripts/analysis/slovo/move_reader.py`, `data/results/2026-11-18_move_reader/`: a symbol as a shift, by the seam, 27 languages); planted Latin is read from 0.95 to 0.98. 18 and 19 Nov further with a state, with planted Latin and a null from a chain of symbols of the text, nothing reads: two discs built by letters alternately (I339), a hidden turn by the first sign of a line or page (I340, the marks only sort lines), every division of a word into two symbols under five readers as a family for the pool (I341), a fixed step of the wheel after a word (I342); a word as a shift I338. 20 Nov: a step after a word by a multiple of one visible property of the words before (13 properties, from the word before or summed over a line or page, multiples 1 to 16) also with an autokey on the letter before as a family for the pool `state_sweep` nothing reads, the rules only sort words (I358); two discs, two properties, paragraphs and other cuts of a word are in the family `state_more`. Open: a form of state that changes at every word and is not visible in what is written, other than a fixed step; every sign as a step (learning did not pass the check); another order of the alphabet on the row than in sequence; more of his readings. 20 to 23 Nov: rules with a visible turn and cuts of a word without an assumption about the order of the alphabet, judged by the battery, read nothing (I359); the same with triples of letters and in 27 languages nothing, the highest pieces of the pool are search noise (I360)."
+pohled = "23 Nov"
 fakta = ["I338", "I339", "I340", "I341", "I342", "I358", "I359", "I360"]
 
 [[ukol]]
 id = "T157"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Co ve slově je stav a co je volné"
-remotefox = "17. 11.: „idealne nejaky hypotezy o tom jak to funguje a nebo jak dostat z textu data o tom jak to funguje“"
-co = "(17. 11.): slovo jako předpona (nic, `o`, `qo`, `y`), jádro (lavice, vysoký znak nebo `d` / `s`), počet `e`, koncovka. Sondy na čtyřech stránkách: `e` stojí jen po `k`, `t`, `ch`, `sh`; `k` a `t` jsou vůči zbytku slova zaměnitelné; koncovku určuje počet `e`; předpona se mezi sousedy slabě drží; lavice na začátku slova závisí na konci předchozího (I330). Udělat z toho úplnou tabulku: které místo slova jde předpovědět z ostatních míst, z konce předchozího slova a z místa v řádku, a co zbyde jako volné (kandidát na otevřený text). Pravidla stavu jsou síto pro pool, volná místa jednotky pro T156."
-stav = "tabulka je jako sonda mimo repo (osm stránek, 18 pravidel s nulou, všechna drží směr na ZL B): šev je přepínač o dvou polohách a určuje jen přední kus dalšího slova; počet `e` a zadní kus zvenku nic; slovo v řezu 7,9 až 8,2 bitu, nejvýš dvě písmena; po `y` a `n` slovo končí. Do repa s testem a fakty nezapsáno; jako síto pro pool nepostaveno. Která místa jednotky nesou písmeno pod čtenáři se stavem, zkoušela rodina `reader_sweep` (106 rozdělení deseti míst jednotky na dva symboly × pět čtenářů): žádné nečte (I341). 19. a 20. 11.: úvodní `q`, `ch` kdekoli a koncové `dy` se chovají jako značky mimo kus kola, slabé ano (I354), prstenec ani čtvrtinu neříkají (I355); vysoké místo má čtyři hlavní hodnoty `ok`, `ot`, `ch`, `sh` a rámy jsou položky kola (I356); volná místa (vysoký znak, `ch`/`sh`, počet `e`, `i`) z textu slovo kola nedělají, trojice jen asi 0,6 (I346). Řezy slova s úvodním `q` a koncovým `dy` jako značkami jsou v rodině `state_more` (`start`, `start,end`, `high`, `high,end`), čekají na pool."
-pohled = "20. 11."
+nazev = "What in a word is state and what is free"
+remotefox = "17 Nov: \"ideally some hypotheses about how it works or how to get from the text data about how it works\""
+co = "(17 Nov): a word as a prefix (nothing, `o`, `qo`, `y`), a core (a bench, a gallows or `d` / `s`), the count of `e`, an ending. Probes on four pages: `e` stands only after `k`, `t`, `ch`, `sh`; `k` and `t` are interchangeable with respect to the rest of the word; the ending is determined by the count of `e`; the prefix holds weakly between neighbors; a bench at the start of a word depends on the end of the preceding one (I330). Make of it a complete table: which place of a word can be predicted from the other places, from the end of the preceding word and from the place in the line, and what remains as free (a candidate for plaintext). The rules of state are a sieve for the pool, the free places units for T156."
+stav = "the table exists as a probe outside the repo (eight pages, 18 rules with a null, all hold direction on ZL B): the seam is a switch with two positions and determines only the front piece of the next word; the count of `e` and the rear piece from outside nothing; a word in the cut 7.9 to 8.2 bits, at most two letters; after `y` and `n` a word ends. Not written into the repo with a test and facts; not built as a sieve for the pool. Which places of a unit carry a letter under readers with a state was tried by the family `reader_sweep` (106 divisions of ten places of a unit into two symbols × five readers): none reads (I341). 19 and 20 Nov: the initial `q`, `ch` anywhere and the final `dy` behave as marks outside a piece of the wheel, weak yes (I354), they do not say the ring or the quadrant (I355); the high place has four main values `ok`, `ot`, `ch`, `sh` and the frames are items of the wheel (I356); free places (a gallows, `ch`/`sh`, the count of `e`, `i`) do not make a word of the wheel from the text, triples only about 0.6 (I346). Cuts of a word with the initial `q` and the final `dy` as marks are in the family `state_more` (`start`, `start,end`, `high`, `high,end`), waiting for the pool."
+pohled = "20 Nov"
 fakta = ["I341", "I346", "I354", "I355", "I356"]
 
 [[ukol]]
 id = "T158"
 priorita = "P2"
 oddil = "Od RemoteFoxe"
-nazev = "Okraj a sloupec f66r proti kusům slov"
-co = "(17. 11., sonda `margin_key.py`): řádky f66r se stejným znakem sloupce sdílejí přední kusy slov míň než stejně vzdálené dvojice řádků (0,18 proti 0,26, 40 z 2 000 tak málo); okrajová slova tabulku kus → znak nedají (drží jen `-ary` → `f` a `ol` → `x`). Slabá anomálie opačným směrem, než by dalo „znak = nastavení řádku“; do repa s nulou a zasazenou kontrolou, nebo zahodit."
-stav = "nikdo na tom nedělá."
-pohled = "17. 11."
+nazev = "The margin and the f66r column against pieces of words"
+co = "(17 Nov, probe `margin_key.py`): lines of f66r with the same sign of the column share front pieces of words less than equally distant pairs of lines (0.18 against 0.26, 40 of 2,000 that low); marginal words do not give the table piece → sign (only `-ary` → `f` and `ol` → `x` hold). A weak anomaly in the opposite direction than \"sign = setting of the line\" would give; into the repo with a null and a planted check, or discard."
+stav = "nobody is working on it."
+pohled = "17 Nov"
 fakta = []
 
 [[ukol]]
 id = "T159"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Co písaři říká, kolik znaků z položky vezme"
-remotefox = "18. 11.: „co by mohlo fungovat je že podle nečeho bereš pevný počet znaků?“; 19. 11.: „jo, spis jakoze by ti neco reklo kde to mas rozriznout, ala treti znak zleva“; 19. 11. 19:32: „nejak se to musi pouzivat zpusobem co dovoluje priblizny prekresleni“"
-co = "(19. 11.): kopie kola není přesná, takže jednotka je znak nebo položka, ne úhel; po úhlech kusy nic nečtou (I349) a v jednotkách položek a 68 poloh taky ne (I350). Položka se řeže na převládajícím místě (hlava 3 znaky v 0,51 až 0,54, I351), ale místo řezu neurčuje konec předchozího slova (I351), čtvrtina ani prstenec (I352) a jeden pevný šev na položku text nepíše (I353). Zbývá najít, co písař při opisu počítá, nebo podle čeho volí, kolik znaků z položky vezme; nenapsaná slova jsou pořád `ch` + konec, `-edy` a `qot-`."
-stav = "otevřené; skripty `scripts/analysis/kolo/joint_pieces.py` (rozsekání, počty), výsledek `data/results/2026-11-19_joint_pieces/`."
-pohled = "20. 11."
+nazev = "What tells the scribe how many signs of an item to take"
+remotefox = "18 Nov: \"what could work is that by something you take a fixed number of signs?\"; 19 Nov: \"yes, more like something would tell you where you are to cut it, like the third sign from the left\"; 19 Nov 19:32: \"somehow it must be used in a way that allows an approximate redrawing\""
+co = "(19 Nov): the copy of the wheel is not exact, so the unit is a sign or an item, not an angle; by angles the pieces read nothing (I349) and in units of items and 68 positions neither (I350). An item is cut at a dominant place (the head 3 signs in 0.51 to 0.54, I351), but the place of the cut is not determined by the end of the preceding word (I351), the quadrant or the ring (I352) and one fixed seam per item is not written by the text (I353). Remaining is to find what the scribe counts while copying, or by what he chooses how many signs of an item to take; the unwritten words are still `ch` + an ending, `-edy` and `qot-`."
+stav = "open; scripts `scripts/analysis/kolo/joint_pieces.py` (chopping, counts), result `data/results/2026-11-19_joint_pieces/`."
+pohled = "20 Nov"
 fakta = ["I349", "I350", "I351", "I352", "I353"]
 
 [[ukol]]
 id = "T160"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Zobáček je skutečné `v`, ne čára začátku disku"
-remotefox = "23. 11. ~10:00 (chat agentky kola): „cara na zacatku disku je pravdepodobne pozdejsi, skutecny v“"
-co = "(23. 11.): platí skutečné `v` (prstenec 3 na 292 až 296°, prstenec 4 na 305 až 309°), ne čára začátku disku na 308,55°. Obrázky a komponenty, které kreslí nebo používají čáru začátku jako zobáček, najít a přepnout na skutečné `v`."
-stav = "hotovo 23. 11. (89e8e1d8): zobáček v obrázcích i ve jménech polohy (`thread.beak`, `turn_of`, `thread_word_figure`, vstup `zobacek`) je hrot holého `v` otáčeného disku (`thread.beak_tip`; u disku 34 `v` prstence 3, osa: `\"r4 170 q4\"` vezme `v` prstence 4), čára začátku disku zůstává jen souřadnicí natočení a v obrázku tenkou čarou bez jména; natočení uložených obrázků se nepohnulo, obrázky loupání přegenerované. Slovní „zobáček na …“ v textech `remotefox/` znamená čáru začátku (u disku 34 o ~2,75 znaku řady jinde), nepřepsané."
-pohled = "23. 11."
+nazev = "The beak is the real `v`, not the start line of the disc"
+remotefox = "23 Nov ~10:00 (wheel agent chat): \"the line at the start of the disc is probably later, the real v\""
+co = "(23 Nov): the real `v` holds (ring 3 at 292 to 296°, ring 4 at 305 to 309°), not the start line of the disc at 308.55°. Find the pictures and components that draw or use the start line as a beak and switch them to the real `v`."
+stav = "done 23 Nov (89e8e1d8): the beak in the pictures and in the names of the position (`thread.beak`, `turn_of`, `thread_word_figure`, input `zobacek`) is the tip of the bare `v` of the rotating disc (`thread.beak_tip`; for disc 34 the `v` of ring 3, the axis: `\"r4 170 q4\"` takes the `v` of ring 4), the start line of the disc stays only a coordinate of the turn and in the picture a thin line without a name; the turns of the saved pictures did not move, the peeling pictures regenerated. The verbal \"beak at …\" in the texts of `remotefox/` means the start line (for disc 34 elsewhere by ~2.75 signs of the row), not rewritten."
+pohled = "23 Nov"
 fakta = []
 
 [[ukol]]
 id = "T161"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Autoklíč na otevřené písmeno: tabulku symbol → místo řady vzít z kresby"
-co = "(návrh agentky kola, po I359 až I362): autoklíč na otevřené písmeno s neznámým pořadím abecedy je nepokrytý, hledání tabulky symbol → místo řady zasazenou latinu nenašlo, i když ji míra pozná. Tabulku nevybírat hledáním, ale vzít z kresby (registr prstence 1 s řadou, I293); pořadí abecedy nechat baterii (`box.battery`)."
-stav = "spočítáno, ne (agentka kola, 24. 11.): podoba s tabulkou z kresby padla dřív (I300, `aim:plain.*` v I361). Podoba s učenou tabulkou: pořadí abecedy a tabulku naráz hledat nejde (I367), s pořadím daným ze seznamu 191 lidských pořadí nečte žádný z 12 224 členů na osmi stránkách ani na jeho čtyřech (I366; na čtyřech stránkách slabé). Nepostaveno: stránka jako úsek s vlastní tabulkou, klíčové slovo před abecedou, ZL A a B."
-pohled = "24. 11."
+nazev = "An autokey on the plaintext letter: take the table symbol → place of the row from the drawing"
+co = "(a proposal of the wheel agent, after I359 to I362): an autokey on the plaintext letter with an unknown order of the alphabet is not covered, the search for the table symbol → place of the row did not find planted Latin, even though the measure recognizes it. Do not select the table by search, but take it from the drawing (the register of ring 1 with the row, I293); leave the order of the alphabet to the battery (`box.battery`)."
+stav = "computed, no (wheel agent, 24 Nov): the form with a table from the drawing failed earlier (I300, `aim:plain.*` in I361). The form with a learned table: the order of the alphabet and the table cannot be searched at once (I367), with the order given from a list of 191 human orders none of 12,224 members reads on eight pages nor on his four (I366; on four pages weak). Not built: a page as a section with its own table, a keyword before the alphabet, ZL A and B."
+pohled = "24 Nov"
 fakta = ["I293", "I359", "I361", "I366", "I367"]
 
 [[ukol]]
 id = "T162"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Začátek slova jako konec předchozího kroku"
-co = "(návrh agentky kola): šev, lavice na začátku slova a `q` jako tři podoby jednoho výstupu: začátek slova je konec kroku, který začal slovem před. Jednotka od vysokého místa k vysokému místu jako řez pro čtenáře."
-stav = "spočítáno, ne (agentka kola, 24. 11.): řez přes mezeru (`across`) rukopis nečte bez kroku ani s pevným krokem po stránce nebo řádku, kontrola se zasazenou latinou prošla při 68 druzích symbolů (I368); krok po řádku souzený u 10 ze 16 kroků."
-pohled = "24. 11."
+nazev = "The start of a word as the end of the previous step"
+co = "(a proposal of the wheel agent): the seam, a bench at the start of a word and `q` as three forms of one output: the start of a word is the end of a step that began with the word before. A unit from a high place to a high place as a cut for the reader."
+stav = "computed, no (wheel agent, 24 Nov): a cut across a space (`across`) is not read from the manuscript without a step nor with a fixed step per page or line, the check with planted Latin passed at 68 kinds of symbols (I368); a step per line judged for 10 of 16 steps."
+pohled = "24 Nov"
 fakta = ["I330", "I354", "I363", "I368"]
 
 [[ukol]]
 id = "T163"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Stránky s `-edy` proti stránkám bez něj jako dvě nastavení téhož kola"
-co = "(návrh agentky kola): f66r a f85r1 proti f58r a f49v: co stojí na místě `-edy` na stránkách, kde `-edy` skoro není, a jaké nastavení kola dá jedno i druhé."
-stav = "agentka kola, 23. 11.: z velké části změřeno v říjnu, nepouštět znovu bez nového tvaru: mezi skupinami textu se nepřejmenuje žádná koncovka ani jádro a zasazený rotor test najde (H17, `group_keys.py`); `-edy` v B je z větší části nová koncovka, ne přilepené `d` z A (P13). Mez obou: počty nad ZL a nad starým čtením, ne nad jeho čtyřmi stránkami."
-pohled = "23. 11."
+nazev = "Pages with `-edy` against pages without it as two settings of the same wheel"
+co = "(a proposal of the wheel agent): f66r and f85r1 against f58r and f49v: what stands in the place of `-edy` on the pages where `-edy` is almost absent, and what setting of the wheel gives the one and the other."
+stav = "wheel agent, 23 Nov: to a large extent measured in October, not to be run again without a new form: between groups of text no ending nor core is renamed and a planted rotor test finds it (H17, `group_keys.py`); `-edy` in B is for the most part a new ending, not a glued-on `d` from A (P13). A limit of both: the counts are over ZL and over the old reading, not over his four pages."
+pohled = "23 Nov"
 fakta = ["I365"]
 
 [[ukol]]
 id = "T164"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Koncovka pod koncem položky prstence 1"
-co = "Hypotéza subagentky z 22. 11. (I365), neměřená: koncovka slova stojí při poloze, kde nad místem řady leží konec položky prstence 1 (`-dy` pod `saly`, `-ey` pod `yty`, `-ol` pod `l`, `-aiin` pod `opaiin`), takže koncovka určuje předposlední písmeno otevřeného textu."
-stav = "agentka kola, 23. 11.: neměřeno jako takové, ale obě čtení už mají blízký výsledek: koncovka jako písmeno bez stavu je řez slova v I359 a I360 (nečte), znak řady pod koncem slova jako stav pro další slovo je jeden z deseti vztahů švu na kole z 18. 11. (nic nad rozdané kolo, bez zasazené kontroly). Pouštět jen s novým tvarem."
-pohled = "23. 11."
+nazev = "An ending under the end of an item of ring 1"
+co = "A hypothesis of the subagent of 22 Nov (I365), not measured: the ending of a word stands at the position where above the place of the row lies the end of an item of ring 1 (`-dy` under `saly`, `-ey` under `yty`, `-ol` under `l`, `-aiin` under `opaiin`), so the ending determines the penultimate letter of the plaintext."
+stav = "wheel agent, 23 Nov: not measured as such, but both readings already have a near result: an ending as a letter without a state is a cut of a word in I359 and I360 (does not read), a sign of the row under the end of a word as a state for the next word is one of ten seam relations on the wheel of 18 Nov (nothing above the dealt wheel, without a planted check). To be run only with a new form."
+pohled = "23 Nov"
 fakta = ["I365"]
 
 [[ukol]]
 id = "T165"
 priorita = "P2"
 oddil = "9. Údržba"
-nazev = "Úhly nápisů středu kola: jeden úhel proti změřeným glyfům"
-co = "`box.sources.wheel.centre()` dává u nápisů středu jeden úhel, který se od úhlů změřených glyfů liší o 15 až 19° (`oparairdly` 124° proti 140,4°, `ocfhor` 224° proti 205,6°, `otardaly` 255° proti 282,6°); kvůli tomu padl nápis do jiné čtvrtiny a vznikla věta „střed je obráceně“ (I392, opravená). Srovnat zdroje, říct, co který úhel znamená (začátek nápisu, střed oblouku), a dát do komponenty jednu pravdu s testem."
-stav = "agentka kola, 24. 11.: nalezeno subagentkou linie „odstup“ (`data/results/2026-11-24_column_state/fp_centre_run.txt`); neopraveno."
-pohled = "24. 11."
+nazev = "Angles of the inscriptions of the center of the wheel: one angle against the measured glyphs"
+co = "`box.sources.wheel.centre()` gives for the inscriptions of the center one angle that differs from the angles of the measured glyphs by 15 to 19° (`oparairdly` 124° against 140.4°, `ocfhor` 224° against 205.6°, `otardaly` 255° against 282.6°); because of that an inscription fell into another quadrant and the sentence \"the center is reversed\" arose (I392, corrected). Compare the sources, say what each angle means (the start of the inscription, the middle of the arc), and put one truth with a test into the component."
+stav = "wheel agent, 24 Nov: found by a subagent of the line \"gap\" (`data/results/2026-11-24_column_state/fp_centre_run.txt`); not fixed."
+pohled = "24 Nov"
 fakta = ["I392"]
