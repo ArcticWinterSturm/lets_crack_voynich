@@ -1,83 +1,83 @@
-# Hláskové spojování slov ve Voynichově rukopisu a jeho italská obdoba
+# Phonemic joining of words in the Voynich manuscript and its Italian counterpart
 
-*Writeup, 30. 9. 2026. Přepis: ZL3b (Zandbergen), EVA, sloučené volné varianty (t→k, f→p, sh→ch, cth→ckh, i-řady). Skripty v `scripts/`, čísla v `log.md`.*
+*Write-up, 30 Sep 2026. Transcription: ZL3b (Zandbergen), EVA, free variants merged (t→k, f→p, sh→ch, cth→ckh, i-rows). Scripts in `scripts/`, numbers in `log.md`.*
 
-## Shrnutí
+## Summary
 
-Uvnitř řádku Voynichova rukopisu se **začátek slova mění podle posledního znaku předchozího slova**. Střídají se jen slova, jejichž jádro začíná určitou třídou znaků (hlavně gallows `k`); ta mají tři podoby — `k…`, `ok…`, `qok…` — a podobu určuje konec předchozího slova. Přes konec řádku pravidlo neplatí. [Samostatně stojící slova (popisky)](../archiv/EXPERIMENTY_do_2026-10-29.md#jaky-tvar-ma-slovo-o-samote-popisky) mají stálý výchozí tvar `ok…`. Chování odpovídá vkládání pomocné samohlásky na hranici slov v souvislé řeči. Ze 14 porovnaných dobových jazyků takové vkládání **podle souseda** zapisuje jen italština (toskánská *prostesi*: *in iscuola*, ale *la scuola*).
+Within a line of the Voynich manuscript, **the beginning of a word changes according to the last sign of the previous word**. Only words whose core starts with a certain class of signs alternate (mainly the gallows `k`); these have three forms — `k…`, `ok…`, `qok…` — and the form is determined by the end of the previous word. Across the end of a line the rule does not hold. [Words standing alone (labels)](../archiv/EXPERIMENTY_do_2026-10-29.md#jaky-tvar-ma-slovo-o-samote-popisky) have a stable default shape `ok…`. The behaviour corresponds to the insertion of an auxiliary vowel at a word boundary in connected speech. Of 14 compared period languages, such insertion **depending on the neighbour** is written down only by Italian (Tuscan *prostesi*: *in iscuola*, but *la scuola*).
 
-Jev sám (preference `y|qo` na hranici slov) je znám od Curriera (1976) a detailně ho popsali Smith & Ponzi (2019), kteří navrhli analogii s velšskou mutací. Nové je tady: měření **uvnitř téhož jádra**, kalibrace směru, test popisků, třídy jader a srovnání s dobovými jazyky.
+The phenomenon itself (the preference for `y|qo` at a word boundary) has been known since Currier (1976) and was described in detail by Smith & Ponzi (2019), who proposed an analogy with Welsh mutation. What is new here: the measurement **within the same core**, the calibration of direction, the label test, the classes of cores and the comparison with period languages.
 
-## 1. Tabulka uvnitř téhož jádra
+## 1. The table within the same core
 
-Vezmou se jádra (slovo bez předpony `qo-/o-`), která se v textu vyskytují ve více podobách, a sleduje se, jak slovo začíná podle posledního znaku předchozího slova (jen dvojice uvnitř řádku). Jádra na `k`, [jazyk B](../../RUKOPIS.md#dve-podoby-textu-a-a-b), slova dělená jen na jistých mezerách:
+Take the cores (the word without the prefix `qo-/o-`) that occur in the text in several forms, and watch how the word starts depending on the last sign of the previous word (only pairs within a line). Cores on `k`, [language B](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), words split only at certain spaces:
 
-| předchozí slovo končí | `k…` | `ok…` | `qok…` | n |
+| previous word ends | `k…` | `ok…` | `qok…` | n |
 |---|---|---|---|---|
-| `-y` | 10 % | 30 % | **60 %** | 4005 |
-| `-n` | 3 % | **74 %** | 22 % | 938 |
-| `-r` | 9 % | **71 %** | 21 % | 568 |
-| `-s` | 8 % | **64 %** | 28 % | 50 |
-| `-l` | 31 % | 40 % | 29 % | 721 |
-| `-o` | 36 % | 23 % | 41 % | 66 |
+| `-y` | 10% | 30% | **60%** | 4005 |
+| `-n` | 3% | **74%** | 22% | 938 |
+| `-r` | 9% | **71%** | 21% | 568 |
+| `-s` | 8% | **64%** | 28% | 50 |
+| `-l` | 31% | 40% | 29% | 721 |
+| `-o` | 36% | 23% | 41% | 66 |
 
-Jazyk A: po `-s` `ok` 86 %, po `-r` 67 %, po `-o` holé `k` 56 %, po `-y` bez výrazné preference.
+Language A: after `-s` `ok` 86%, after `-r` 67%, after `-o` bare `k` 56%, after `-y` no marked preference.
 
-Jádra na `ch` [se nestřídají vůbec](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-podoby-jader-na-k-jadra-na-ch-bez-predpony) (99–100 % holé `ch…` po jakémkoli konci). Předponu dostávají jádra na `k` (B 83 %), `e`, `l`, `p`, `r`; jádra na `ch`, `d`, `s`, `a`, `y` skoro nikdy (1–12 %).
+Cores on `ch` [do not alternate at all](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-podoby-jader-na-k-jadra-na-ch-bez-predpony) (99-100% bare `ch…` after any ending). Prefixes are taken by cores on `k` (B 83%), `e`, `l`, `p`, `r`; cores on `ch`, `d`, `s`, `a`, `y` almost never (1-12%).
 
-**Co to není:** 97 % výskytů s `qo-` má jádro, které se vyskytuje i bez něj (B) — `qo-` tedy není pevná součást slova. A mění se začátek slova, ne volba slova: totéž jádro nese různé předpony podle souseda (odpověď na otázku z voynich.ninja, thread 6034).
+**What it is not:** 97% of occurrences with `qo-` have a core that also occurs without it (B) — so `qo-` is not a fixed part of the word. And it is the beginning of the word that changes, not the choice of word: the same core carries different prefixes depending on the neighbour (an answer to the question from voynich.ninja, thread 6034).
 
-## 2. Směr a spouštěč
+## 2. Direction and trigger
 
-- **[Směr je dopředný](../archiv/EXPERIMENTY_do_2026-10-29.md#ktery-smer-meni-se-zacatek-dalsiho-slova-nebo-konec-predchoziho):** u téhož slova se `qo-` po `-y` objeví 3,15× častěji než jinak; opačně (konec slova podle začátku dalšího) jen 1,5×. Kalibrace: řečtina (pohyblivé ν, elize) vychází správně zpětně.
-- **[Spouští tvar posledního znaku, ne konkrétní slovo](../archiv/EXPERIMENTY_do_2026-10-29.md#rozhoduje-posledni-znak-nebo-to-jake-slovo-predchazi):** poslední znak předchozího slova předpoví začátek dalšího 1,3–1,5× lépe než identita celého slova. V evropských jazycích je to naopak (0,28–0,58); jen řečtina s pravopisnými pravidly na hranici slov má 1,37. Zdvojení souhlásky ve staré římské italštině (*a llui*) spouštějí konkrétní slova (poměr 0,36) — to Voynich není.
+- **[The direction is forward](../archiv/EXPERIMENTY_do_2026-10-29.md#ktery-smer-meni-se-zacatek-dalsiho-slova-nebo-konec-predchoziho):** for the same word, `qo-` appears 3.15× more often after `-y` than otherwise; the other way round (the end of the word according to the beginning of the next) only 1.5×. Calibration: Greek (movable ν, elision) comes out correctly backwards.
+- **[The shape of the last sign triggers it, not a specific word](../archiv/EXPERIMENTY_do_2026-10-29.md#rozhoduje-posledni-znak-nebo-to-jake-slovo-predchazi):** the last sign of the previous word predicts the beginning of the next 1.3-1.5× better than the identity of the whole word. In European languages it is the other way round (0.28-0.58); only Greek with orthographic rules at the word boundary has 1.37. The doubling of a consonant in Old Roman Italian (*a llui*) is triggered by specific words (ratio 0.36) — that is not Voynich.
 
-## 3. Jen uvnitř řádku
+## 3. Only within a line
 
-Přes konec řádku je celá tabulka plochá a vazba mezi slovy mizí (znak→znak 247 → 5 mbit u B). Italská próza zalomená do řádků si vazbu drží (44–67 mbit); italština s celým úsekem věty na řádek ji ztratí jako Voynich. Řádek se chová jako úsek řeči, na jehož hranici se spojování přeruší.
+Across the end of a line the whole table is flat and the linkage between words disappears (sign→sign 247 → 5 mbit for B). Italian prose wrapped into lines keeps the linkage (44-67 mbit); Italian with a whole sentence section per line loses it like Voynich. The line behaves like a section of speech, at whose boundary the joining is interrupted.
 
-## 4. Popisky: výchozí tvar
+## 4. Labels: the default shape
 
-Jednoslovné [popisky](../archiv/SIFRA_2026-10-13.md#popisky) u obrázků nemají souseda. Jádra na `k` mají v popiscích tvar `ok-` v 92 % (zodiak 99 %, farmacie 88 %, lázně 92 %). A `o-` v popiscích dostávají zase jen jádra třídy `k/l/r/p/e` (69–100 %), ne jádra na `ch/d/s/a/y` (3–20 %). Je to tedy hláskové pravidlo třídy začátků, ne obecná značka jména.
+Single-word [labels](../archiv/SIFRA_2026-10-13.md#popisky) at pictures have no neighbour. Cores on `k` have the shape `ok-` in labels in 92% (zodiac 99%, pharmacy 88%, baths 92%). And `o-` in labels is again received only by cores of the class `k/l/r/p/e` (69-100%), not by cores on `ch/d/s/a/y` (3-20%). So it is a phonemic rule of the class of beginnings, not a general mark of a name.
 
-## 5. Robustnost
+## 5. Robustness
 
-- **Nejisté mezery** přepisu (`,`) se chovají jako spoje uvnitř slova (vazba 489–559 mbit), jak ukázali Rozanova & Temerev (2026). [Po rozdělení slov jen na jistých mezerách](../archiv/EXPERIMENTY_do_2026-10-29.md#drzi-sev-i-na-jistych-mezerach-a-v-syrovem-prepisu) pravidlo platí stejně (`qo` po `-y` 3,88×).
-- **Krátké kousky** (`s ain` / `sain`, `r ain` / `rain`) [mají mezeru nepovinnou](../archiv/EXPERIMENTY_do_2026-10-29.md#nepovinne-mezery-u-kratkych-kousku) a tvoří asi polovinu vazby přes mezeru. Mezi slovy o 5+ glyfech zůstává vazba 0,12 bitu, v jazycích 0,006–0,059.
-- **Písaři:** [písaři 2 a 3 (různé ruce, lázně a recepty) mají tabulku skoro totožnou](../archiv/EXPERIMENTY_do_2026-10-29.md#je-sev-stejny-u-vsech-pisaru). A a B se liší v řádku po `-n`: v B po `-ain` přichází `o-`/`ch-` a `qo-` je potlačené, v A je `-n` neutrální (tento rozdíl zmiňují i Smith & Ponzi).
-- **Generátory:** [žádný známý generátor nesmyslného textu](../archiv/EXPERIMENTY_do_2026-10-29.md#vyrobi-sev-nektery-publikovany-generator) (Naibbe, Timm–Schinner, slotové generátory) vazbu přes mezeru nevyrobí (0,006–0,009 bitu vs. 0,197; Rozanova & Temerev, Parisel).
+- **Uncertain spaces** of the transcription (`,`) behave like joins within a word (linkage 489-559 mbit), as shown by Rozanova & Temerev (2026). [After splitting words only at certain spaces](../archiv/EXPERIMENTY_do_2026-10-29.md#drzi-sev-i-na-jistych-mezerach-a-v-syrovem-prepisu) the rule holds the same (`qo` after `-y` 3.88×).
+- **Short bits** (`s ain` / `sain`, `r ain` / `rain`) [have an optional space](../archiv/EXPERIMENTY_do_2026-10-29.md#nepovinne-mezery-u-kratkych-kousku) and make up about half of the linkage across a space. Between words of 5+ glyphs the linkage stays at 0.12 bit, in languages 0.006-0.059.
+- **Scribes:** [scribes 2 and 3 (different hands, baths and recipes) have an almost identical table](../archiv/EXPERIMENTY_do_2026-10-29.md#je-sev-stejny-u-vsech-pisaru). A and B differ in the line after `-n`: in B after `-ain` come `o-`/`ch-` and `qo-` is suppressed, in A `-n` is neutral (this difference is also mentioned by Smith & Ponzi).
+- **Generators:** [no known generator of nonsense text](../archiv/EXPERIMENTY_do_2026-10-29.md#vyrobi-sev-nektery-publikovany-generator) (Naibbe, Timm–Schinner, slot generators) produces the linkage across a space (0.006-0.009 bit vs. 0.197; Rozanova & Temerev, Parisel).
 
-## 6. Italská obdoba
+## 6. The Italian counterpart
 
-Stará toskánština píše pomocné *i-* před slova začínající *s* + souhláskou jen po souhlásce. V dobových toskánských textech (1,28 mil. slov, 749 výskytů): po samohlásce 5 %, po *-n* 50 %, po *-r* 51 %, po *-d* 91 %. [Stejný test v dalších jazycích](../archiv/EXPERIMENTY_do_2026-10-29.md#italska-obdoba-pomocna-samohlaska-podle-souseda):
+Old Tuscan writes the auxiliary *i-* before words starting with *s* + consonant only after a consonant. In period Tuscan texts (1.28 million words, 749 occurrences): after a vowel 5%, after *-n* 50%, after *-r* 51%, after *-d* 91%. [The same test in other languages](../archiv/EXPERIMENTY_do_2026-10-29.md#italska-obdoba-pomocna-samohlaska-podle-souseda):
 
-| jazyk | po souhlásce | po samohlásce |
+| language | after a consonant | after a vowel |
 |---|---|---|
-| **italština** | 55 % | 10 % |
-| okcitánština | 91 % | 78 % |
-| aragonština | 73 % | 72 % |
-| katalánština | 30 % | 28 % |
-| portugalština | 94 % | 92 % |
-| kastilština | 97 % | 97 % |
-| latina | 93 % | 85 % |
+| **Italian** | 55% | 10% |
+| Occitan | 91% | 78% |
+| Aragonese | 73% | 72% |
+| Catalan | 30% | 28% |
+| Portuguese | 94% | 92% |
+| Castilian | 97% | 97% |
+| Latin | 93% | 85% |
 
-V iberských jazycích je *e-* trvalou součástí slova (*escuela*); podle souseda ho vkládá jen italština. Voynichovo `o-` před jádry na `k`: po souhlásce 62–74 %, po `-o` 16–23 %.
+In the Iberian languages *e-* is a permanent part of the word (*escuela*); only Italian inserts it depending on the neighbour. Voynich `o-` before cores on `k`: after a consonant 62-74%, after `-o` 16-23%.
 
-**Rozdíly:** Voynich uplatňuje pravidlo na mnohem větší třídu slov (~40 % výskytů, italské *s*+souhláska je okrajové); v italštině ho z třetiny spouštějí čtyři předložky (*per, in, con, non*), ve Voynichu jakékoli slovo se správnou koncovkou; a Voynich má navíc `qo-` po `-y`, které italština nemá.
+**Differences:** Voynich applies the rule to a much larger class of words (~40% of occurrences, Italian *s*+consonant is marginal); in Italian a third of it is triggered by four prepositions (*per, in, con, non*), in Voynich by any word with the right ending; and Voynich also has `qo-` after `-y`, which Italian does not have.
 
-## 7. Koncové hlásky
+## 7. Final sounds
 
-[Mezi souhláskovými konci má Voynich 94–95 %](../archiv/EXPERIMENTY_do_2026-10-29.md#profil-koncu-slov-chybi-s-a-t) `n/l/r/s/m` a skoro žádné `-s` (2–5 %) ani `-t`. Jazyky s množným číslem na *-s* (iberské, okcitánština, katalánština, francouzština, latina) mají *-s* v 14–23 % slov; germánské *-t* v 12–17 %. Souhláskové konce jen *n/l/r* má italorománština. Podíl souhláskových konců (50–60 %) je ale mnohem vyšší než v toskánském pravopisu (17 %) — sedělo by to na [severoitalská nářečí, která odhazují koncové samohlásky](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-konce-n-l-r-odpadle-samohlasky-severoitalskeho-nareci) po *n/l/r* (*can, mal, mar*). (Platí, jen pokud koncové glyfy odrážejí koncové hlásky.)
+[Among consonant endings Voynich has 94-95%](../archiv/EXPERIMENTY_do_2026-10-29.md#profil-koncu-slov-chybi-s-a-t) `n/l/r/s/m` and almost no `-s` (2-5%) or `-t`. Languages with a plural in *-s* (Iberian, Occitan, Catalan, French, Latin) have *-s* in 14-23% of words; Germanic *-t* in 12-17%. Consonant endings only *n/l/r* are had by Italo-Romance. The share of consonant endings (50-60%) is, however, much higher than in Tuscan orthography (17%) — it would fit [North Italian dialects, which drop final vowels](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-konce-n-l-r-odpadle-samohlasky-severoitalskeho-nareci) after *n/l/r* (*can, mal, mar*). (It holds only if the final glyphs reflect final sounds.)
 
-## Závěr
+## Conclusion
 
-Voynich zapisuje souvislou řeč po úsecích (řádcích) včetně hláskového spojování slov, a to obecně, jako fonetický zápis. Pravidlo vkládání samohlásky podle souseda má psanou obdobu jen v italštině; profil koncových hlásek ukazuje na italorománštinu bez *-s* v množném čísle, s mnoha konci na *n/l/r*. Nejpravděpodobnější prostor podle těchto rysů: **severoitalské nářečí zapsané foneticky vlastním písmem.** To je hypotéza, ne rozluštění — slova sama jsou zapsaná tak úsporně, že je nelze jednoznačně přečíst.
+Voynich writes down connected speech in sections (lines) including the phonemic joining of words, and does so generally, as a phonetic transcription. The rule of vowel insertion depending on the neighbour has a written counterpart only in Italian; the profile of final sounds points to Italo-Romance without *-s* in the plural, with many endings on *n/l/r*. The most probable area according to these features: **a North Italian dialect written phonetically in its own script.** That is a hypothesis, not a decipherment — the words themselves are written so economically that they cannot be read unambiguously.
 
-## Literatura (ověřeno agentem, viz `anchors.md`)
+## Literature (verified by an agent, see `anchors.md`)
 
-- Currier, P. (1976): Papers on the Voynich Manuscript — y/qo na hranici slov, jazyky A/B.
+- Currier, P. (1976): Papers on the Voynich Manuscript — y/qo at the word boundary, languages A/B.
 - Smith, E. M. & Ponzi, M. (2019): Glyph combinations across word breaks in the Voynich manuscript. *Cryptologia*.
 - Rozanova, L. & Temerev, A. (2026): A Glyph Is Not a Letter, a Token Is Not a Word, a Space Is Not a Space. arXiv 2608.17096.
 - Parisel (2026): arXiv 2604.19762.
-- Bowern, C. & Lindemann, L.: The linguistics of the Voynich Manuscript. *Annual Review of Linguistics* 7 (2021), s. 285–308.
+- Bowern, C. & Lindemann, L.: The linguistics of the Voynich Manuscript. *Annual Review of Linguistics* 7 (2021), pp. 285-308.
 - Zandbergen, R.: voynich.nu.

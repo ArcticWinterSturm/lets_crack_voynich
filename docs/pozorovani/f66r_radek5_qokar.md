@@ -1,54 +1,54 @@
-# f66r řádek 5: celý řádek z paprsku `qokar` (27.–28. 10. 2026)
+# f66r line 5: the whole line from the `qokar` ray (27-28 Oct 2026)
 
-Pozorování z rozhovoru RemoteFoxe s controllerem a dvě měření k němu. Stav: **otevřené, k prověření** (TODO P0 „f66r ř. 5 a paprsek `qokar`“). Čtení f66r je RemoteFoxovo z papíru (`papir_prepis.txt`, `box.sources.f66r.blocks(by="paper")`), kolo `box.sources.wheel`, kanon `sh` = lavice s `d`/`s`/`r`/`y`.
+An observation from a conversation between RemoteFox and the controller, and two measurements on it. Status: **open, to be checked** (TODO P0 "f66r l. 5 and the `qokar` ray"). The reading of f66r is RemoteFox's from paper (`papir_prepis.txt`, `box.sources.f66r.blocks(by="paper")`), the wheel is `box.sources.wheel`, the canon `sh` = bench with `d`/`s`/`r`/`y`.
 
-## Řádek
+## The line
 
 ```
 y   qokeeody  qokeody  qokeody  qokar  sheky  qokeeody  okedy  kodary
 ```
 
-`y` je znak u řádku (blok `qor`, první řádek bloku; slovo sloupce `qor` je samo na `q`). Šest slov z osmi začíná `q`. RemoteFox: „to, že ciphertext najednou napíše řádku plnou q, je fakt divný“.
+`y` is the sign at the line (block `qor`, first line of the block; the word of column `qor` stands alone on `q`). Six words of eight start with `q`. RemoteFox: "the fact that the ciphertext suddenly writes a line full of q is really weird".
 
-## Odkud řádek bere kusy
+## Where the line takes its pieces from
 
-Rozpis z `scripts/analysis/f66r/qline_moves.py` (gramatika „both, skip 2“; `r1.39` = prstenec 1, místo 39; úhly písmen kusu ze skenu):
+Breakdown from `scripts/analysis/f66r/qline_moves.py` (grammar "both, skip 2"; `r1.39` = ring 1, place 39; letter angles of the piece from the scan):
 
-| slovo | tahy a kusy |
+| word | moves and pieces |
 |---|---|
-| `qokeeody` | `qok` z r1.39 `qokar` [222,3–226,2°] → nit na r4.29 `otodal` → skok +2 na r4.31 `oteeody` → `eeody` [256,1–269,0°] |
-| `qokeody` (2×) | totéž, z `oteeody` jen `eody` [257,2–269,0°] |
-| `qokar` | celá položka r1.39 |
-| `sheky` | z `qokar` nit na r4.30 `sheky` [228,8–243,8°], celá položka |
-| `okedy` | `ok` z `qokar` + `ed`, `y` ze `sheky` |
-| `kodary` | `k` ze `sheky`, `odar` z r4.28 `teodar` [182,2–197,8°], `y` z r1.34 `karody` |
+| `qokeeody` | `qok` from r1.39 `qokar` [222.3-226.2°] → thread to r4.29 `otodal` → jump +2 to r4.31 `oteeody` → `eeody` [256.1-269.0°] |
+| `qokeody` (2×) | the same, from `oteeody` only `eody` [257.2-269.0°] |
+| `qokar` | the whole item r1.39 |
+| `sheky` | from `qokar` thread to r4.30 `sheky` [228.8-243.8°], whole item |
+| `okedy` | `ok` from `qokar` + `ed`, `y` from `sheky` |
+| `kodary` | `k` from `sheky`, `odar` from r4.28 `teodar` [182.2-197.8°], `y` from r1.34 `karody` |
 
-Celý řádek žije v jedné výseči kola, zhruba 183–269°, na prstencích 1 a 4. `sheky` (r4, 228,8–243,8°) leží přesně napříč od `qokar` (r1, 222,3–231,45°), na téže čáře ze středu.
+The whole line lives in one sector of the wheel, roughly 183-269°, on rings 1 and 4. `sheky` (r4, 228.8-243.8°) lies exactly across from `qokar` (r1, 222.3-231.45°), on the same line from the centre.
 
-## Výseč, čtvrtiny a střed kola
+## The sector, the quadrants and the centre of the wheel
 
-- Výseč leží přes hranici čtvrtin 3 a 4 (čtvrtina 4 začíná na 219,85°): `karody` 183°, `okeey` 202° ve čtvrtině 3; `qokar`, `sheky`, `oteeody` ve čtvrtině 4. `qokar` je 2,5° za hranicí.
-- Podle RemoteFoxova čtení středu ([analýza kola, přechodový graf](../../remotefox/remotefox_analyza_kola.md#prechodovy-graf-stredu), [ruce a pohledy](../../remotefox/remotefox_analyza_kola.md#ruce-a-pohledy-postav)) dávají pohledy postav řetěz 1 → 2 → 3 → 4 → 3, na konci smyčku 3 ↔ 4; oblouk mezi 3 a 4 je nápis `olkeedal`. Řádek 5 se drží právě této hranice.
-- Paprsky nápisů ([čáry ze středu skrz nápisy](../../remotefox/remotefox_analyza_kola.md#cary-ze-stredu-skrz-napisy)): `ocfhor okear` (jediný nápis s lavicí, přechod 4 → 2) míří čárou ze středu na `qokar` (225,5°), osou slova na `okal` a `sheky` (236°). `aralarar` → `sh` (57°), `arkaldy` → `soeos` (327°), `okeely` → `dkals` / `oty`, `pchchy`.
+- The sector lies across the boundary of quadrants 3 and 4 (quadrant 4 starts at 219.85°): `karody` 183°, `okeey` 202° in quadrant 3; `qokar`, `sheky`, `oteeody` in quadrant 4. `qokar` is 2.5° past the boundary.
+- According to RemoteFox's reading of the centre ([wheel analysis, transition graph](../../remotefox/remotefox_analyza_kola.md#prechodovy-graf-stredu), [hands and views of the figures](../../remotefox/remotefox_analyza_kola.md#ruce-a-pohledy-postav)), the views of the figures give the chain 1 → 2 → 3 → 4 → 3, ending in a loop 3 ↔ 4; the arc between 3 and 4 is the inscription `olkeedal`. Line 5 keeps right to this boundary.
+- Rays of the inscriptions ([lines from the centre through the inscriptions](../../remotefox/remotefox_analyza_kola.md#cary-ze-stredu-skrz-napisy)): `ocfhor okear` (the only inscription with a bench, transition 4 → 2) points along the line from the centre at `qokar` (225.5°), by the axis of the word at `okal` and `sheky` (236°). `aralarar` → `sh` (57°), `arkaldy` → `soeos` (327°), `okeely` → `dkals` / `oty`, `pchchy`.
 
-## Opakování a spouštěč
+## Repetition and trigger
 
-- `qokeody qokeody`: dvakrát totéž slovo. Při kotvě `q` (každé q-slovo začíná od `qokar`) = dvakrát tatáž jednotka otevřeného textu, nebo (RemoteFox) při postupu z jednoho dvou tahů je výstupů kolem `qokar` málo a různá písmena se o slovo dělí. Celá kniha má 876 různých slov na `q` (ZL).
-- Konec předchozího slova (ZL, celá kniha): po `-y` je další slovo na `q` ve 26,5 %, po `-d` 20 %, po ostatních 3–8 %. V řádku 5 vedou přechody po `-y` čtyřikrát ze šesti do `q`, po `-r` (`qokar` → `sheky`) ne.
+- `qokeody qokeody`: the same word twice. With the anchor `q` (every q-word starts from `qokar`) = the same unit of plaintext twice, or (RemoteFox), when proceeding from one two-move step, there are few outputs around `qokar` and different letters share a word. The whole book has 876 different words on `q` (ZL).
+- The end of the previous word (ZL, whole book): after `-y` the next word is on `q` in 26.5%, after `-d` 20%, after the others 3-8%. In line 5 the transitions after `-y` lead into `q` four times out of six, after `-r` (`qokar` → `sheky`) they do not.
 
-## Co změřily agentky (28. 10.)
+## What the agents measured (28 Oct)
 
-- **Gramatika tahů na 8 q-řádcích** (`scripts/analysis/f66r/qline_moves.py`, `data/results/2026-10-28_qline_moves/qline_moves_run.txt`): **slabé**. Zisk pravého `qokar` proti negativním textům z +1,9, proti přesunutému `qokar` z +1,6; síla na 8 řádcích jen 0,17. Kontrola prošla (plant 10/10, negativní 1/10). „Napříč = nit“ (týž úhel, jiný prstenec) je jediná osa nad negativy (z +3,2), pravítko nerozliší nic; 6 gramatik bez korekce na víc srovnání → kandidát na zúžení, ne nález. „`y` = skok na `qokar`“ na třech řádcích bez `q` se znakem `y` nesedí (start z `qokar` horší než volný).
-- **Střed jako mapa skoků** (`scripts/analysis/kolo/jump_map.py`, `data/results/2026-10-28_jump_map/jump_map_run.txt`): předpověď „slova na `sh` se chovají jako slova na `q`“ **neplatí** v žádné ze tří měr (opakování, kusy u cíle 57°, spouštěč; `sh` má spouštěč opačný: nahoru po `-n`, `-r`, `-l`). Opakování q-slov za sebou je s nulou, která drží stránku a šev, jen ~1,2× (hrubých 3,8× bez stránky bylo skoro celé stránka). Kotvou zůstává `q` jako výběr kusu, ne posun stavu.
+- **Move grammar on 8 q-lines** (`scripts/analysis/f66r/qline_moves.py`, `data/results/2026-10-28_qline_moves/qline_moves_run.txt`): **weak**. The gain of the true `qokar` against negative texts from +1.9, against a shifted `qokar` from +1.6; power on 8 lines only 0.17. The check passed (plant 10/10, negative 1/10). "Across = thread" (the same angle, a different ring) is the only axis above the negatives (z +3.2), the ruler distinguishes nothing; 6 grammars without a correction for multiple comparisons → a candidate for narrowing, not a finding. "`y` = jump to `qokar`" does not fit on three lines without `q` with the sign `y` (a start from `qokar` is worse than a free one).
+- **The centre as a map of jumps** (`scripts/analysis/kolo/jump_map.py`, `data/results/2026-10-28_jump_map/jump_map_run.txt`): the prediction "words on `sh` behave like words on `q`" **does not hold** in any of the three measures (repetition, pieces at the target 57°, trigger; `sh` has the opposite trigger: upward after `-n`, `-r`, `-l`). Repetition of q-words in a row is only ~1.2× with a null that holds the page and the seam (the crude 3.8× without the page was almost entirely the page). The anchor remains `q` as a choice of piece, not a shift of state.
 
-## Co čeká RemoteFox
+## What RemoteFox is waiting for
 
-> RemoteFox 28. 10.: „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak.“
+> RemoteFox 28 Oct: "on other lines it maybe doesn't work out, because a different letter before the line turns the wheel differently."
 
-Obě měření braly kolo tak, jak je nakreslené, bez otočení disků. Řádek 5 má znak `y` a sedí na kolo v nakresleném postavení. Pokud znak u řádku nastavuje otočení disků (vnitřní 3+4 proti vnějším), u jiných řádků leží `qokar` proti jiným položkám prstence 4 a „napříč“ dává jiné kusy. Test: pro každý řádek otočení disku podle znaku u řádku (osa: kolik míst a kterým směrem znak znamená) a týž rozpis „kde vezme“; předpověď je, že řádky s jiným znakem sednou až po svém otočení.
+Both measurements took the wheel as it is drawn, without turning the discs. Line 5 has the sign `y` and fits the wheel in its drawn position. If the sign at the line sets the turn of the discs (inner 3+4 against the outer ones), then on other lines `qokar` lies against other items of ring 4 and "across" gives different pieces. Test: for each line, turn the disc according to the sign at the line (axis: by how many places and in which direction the sign means) and the same breakdown "where it takes from"; the prediction is that lines with a different sign fit only after their own turn.
 
-## Zobáček před úsekem
+## Beak before the section
 
-RemoteFox 28. 10.: „velmi podezřelé je, že před tím je zobáček r okeey daram qokar“. Prstenec 1: 35 `v` (zobáček, 195,5°), 36 `r` (198,5°), 37 `okeey` (202,3°), 38 `daram` (211,6°), hranice čtvrtin 3/4 (219,85°), 39 `qokar` (222,3°). Řádek 5 bere z úseku hned za třetím zobáčkem prvního prstence. Vlna 2 má osu `r1beak 195` (zobáček jako ukazatel a začátek; plant A1), zvlášť nevyhodnocená. Otázka: začínají i ostatní q-řádky od zobáčku (a od které značky za ním)?
+RemoteFox 28 Oct: "it is very suspicious that before it there is the beak r okeey daram qokar". Ring 1: 35 `v` (beak, 195.5°), 36 `r` (198.5°), 37 `okeey` (202.3°), 38 `daram` (211.6°), quadrant boundary 3/4 (219.85°), 39 `qokar` (222.3°). Line 5 takes from the section right after the third beak of the first ring. Wave 2 has the axis `r1beak 195` (beak as a pointer and a start; plant A1), not evaluated separately. Question: do the other q-lines also start from a beak (and from which mark after it)?
 
-RemoteFox dál: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova?“ — za `v r` jsou slova `okeey` (1.), `daram` (2.), `qokar` (3.); začátek třetího slova je `q`. Hypotéza: `q` nevzniká opisem odkudkoli, ale instrukcí „zobáček + značka `r` → začátek třetího slova za nimi“; ověřit, jestli u ostatních zobáčků prvního prstence (`v` 308°, `vs` 332°) dává totéž pravidlo začátek, který se v knize chová podobně.
+RemoteFox further: "maybe somehow the beak r gets you here, and then somehow you pick the start of the third word?" — after `v r` come the words `okeey` (1st), `daram` (2nd), `qokar` (3rd); the start of the third word is `q`. Hypothesis: `q` does not arise by copying from anywhere, but by the instruction "beak + mark `r` → start of the third word after them"; check whether the other beaks of the first ring (`v` 308°, `vs` 332°) give the same rule a start that behaves similarly in the book.

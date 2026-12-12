@@ -1,186 +1,186 @@
-# Kola podle f57v: stránka postavená jako pomůcka a rodina jejích čtení
+# Wheels after f57v: a page built as an aid and a family of its readings
 
-> !! **Stav: pilot, 5. 10. 2026.** Kolo je postavené jako přesná kopie stránky a nad ním rodina 66 milionů způsobů, jak ho číst. Pilot zkusil 240 z nich na třech textech a totéž na dvanácti kontrolních kolech se stejným rozvržením a jiným obsahem. Dvě věci vyšly: (1) skoro žádné čtení nejde přečíst zpět, protože proti sedmnácti značkám jedné čtvrtiny stojí v prstencích jen 6 až 13 různých položek; (2) skutečné kolo nedopadlo líp než kontrolní. Zkouška na položkách „značky + slovo“ ani zkouška sloupce z f49v jako rozvrhu nastavení nenašly nic nad kontrolu. Z pilotu tedy o f57v neplyne nic; je to 240 čtení z 66 milionů a tři ze čtyř vlastností čtení středu jsou odhad jedné čtenářky.
+> !! **Status: pilot, 5 Oct 2026.** The wheel is built as an exact copy of the page, and above it a family of 66 million ways to read it. The pilot tried 240 of them on three texts, and the same on twelve control wheels with the same layout and different content. Two things came out: (1) almost no reading can be read back, because against the seventeen marks of one quadrant there stand in the rings only 6 to 13 different items; (2) the real wheel did not do better than the control ones. The test on the items "marks + word" and the test of the column from f49v as a schedule of settings found nothing above the control. So nothing follows from the pilot about f57v; it is 240 readings of 66 million and three of the four properties of the reading of the centre are the estimate of one reader.
 
-*Zadání RemoteFox, 5. 10. 2026: „Nemůžeme prostě postavit skutečné prstence, které budou přesná kopie těch na stránce? A k tomu permutace odhadů kombinací, třeba prohoď tyhle čtvrtiny, když vyjde tohle.“ Domněnka: f57v je klíč, střed říká „udělej kolo a k tomu ještě jednu permutaci“, kříž uprostřed říká, co dělat, když vyjde která čtvrtina, a proto čtyři postavy stojí v tak zvláštních pózách a ukazují na sebe. Skripty `scripts/archive/f57v_wheel.py` (kolo) a `scripts/archive/analysis/f57v_wheels.py` (rodina, zkoušky, hledání), výpis `data/results/2026-10-05_f57v_wheels/f57v_wheels_run.txt`, tabulka `data/results/2026-10-05_f57v_wheels/f57v_wheels.tsv` (řádek za každého člena, kolo a text). Měření stránky, ze kterého se vychází, je v `docs/pozorovani/f57v_kotouc.md`; čtení položek „značky + slovo“ ze strany stavby slova v `docs/pozorovani/f57v_polozky_cteni.md`.*
+*The assignment from RemoteFox, 5 Oct 2026: "Can't we just build the real rings that will be an exact copy of those on the page? And on top of that permutations of guesses of combinations, say swap these quadrants when this comes out." The conjecture: f57v is a key, the centre says "make a wheel and on top of that one more permutation", the cross in the middle says what to do when which quadrant comes out, and that is why the four figures stand in such peculiar poses and point at each other. Scripts `scripts/archive/f57v_wheel.py` (the wheel) and `scripts/archive/analysis/f57v_wheels.py` (the family, tests, search), output `data/results/2026-10-05_f57v_wheels/f57v_wheels_run.txt`, table `data/results/2026-10-05_f57v_wheels/f57v_wheels.tsv` (a line for each member, wheel and text). The measurement of the page that this starts from is in `docs/pozorovani/f57v_kotouc.md`; the reading of the items "marks + word" from the side of word construction in `docs/pozorovani/f57v_polozky_cteni.md`.*
 
-## 1. Co je postavené
+## 1. What is built
 
-![Kolo postavené podle f57v: čtyři prstence s položkami na změřených úhlech, čtyři čtvrtiny řady, půlky A a B, postavy, ruce a pořadí čtvrtin](../../images/znacky/f57v_kolo.svg)
+![A wheel built after f57v: four rings with items at measured angles, four quadrants of the row, halves A and B, figures, hands and the order of quadrants](../../images/znacky/f57v_kolo.svg)
 
-Kolo je objekt v počítači, který drží všechno, co je na stránce změřené, a nic navíc:
+The wheel is an object in a computer that holds everything that is measured on the page, and nothing more:
 
-- **Čtyři prstence** s každou položkou na úhlu, kde stojí na skenu (`data/f57v_prstence.tsv`): první prstenec 54 položek, druhý 68 značek, třetí 31, čtvrtý 35. Nic není srovnané do pravidelné mřížky.
-- **Řada.** Druhý prstenec je sedmnáct značek čtyřikrát dokola. Jeden průchod je jedna čtvrtina; čtvrtiny nejsou po 90°, ale 97,7°, 88,9°, 84,7° a 88,7°, jak je písař napsal.
-- **Rozdíly mezi průchody** si kolo najde samo z tabulky: deváté místo je `f` / `f` / `p` / `p` a šestnácté `I` / `c` / `c` / `c`. Deváté místo dělí kolo na dvě půlky (A s `f`, B s `p`).
-- **Střed:** osm slov (čtyři do kříže, čtyři podél kružnice), čtyři postavy s tím, z které strany je která vidět, a dvě ruce, které sahají k vnitřní kružnici (na 37° a 215°, skoro přesně proti sobě).
-- **Otáčení.** Kterýkoli prstenec jde pootočit o libovolný úhel. Pootočení „o k míst“ znamená úhel, který přenese začátek řady na její k-tou značku; je to tedy úhel, který stránka opravdu má, ne násobek 5,3°.
-- **Čtení.** Na úhlu stojí položka, která ho překrývá; v mezeře ta s bližším okrajem. „Co stojí proti značce“ bere k tomu toleranci půl běžné mezery čteného prstence (0,95° v prvním, 1,48° ve třetím, 1,55° ve čtvrtém): značka mířící do mezery tak vezme oba sousedy, značka mířící do slova jen to slovo.
+- **Four rings** with every item at the angle where it stands on the scan (`data/f57v_prstence.tsv`): the first ring 54 items, the second 68 marks, the third 31, the fourth 35. Nothing is aligned to a regular grid.
+- **The row.** The second ring is seventeen marks four times around. One pass is one quadrant; the quadrants are not 90° each, but 97.7°, 88.9°, 84.7° and 88.7°, as the scribe wrote them.
+- **The differences between the passes** the wheel finds itself from the table: the ninth place is `f` / `f` / `p` / `p` and the sixteenth `I` / `c` / `c` / `c`. The ninth place divides the wheel into two halves (A with `f`, B with `p`).
+- **The centre:** eight words (four in a cross, four along the circle), four figures with the side from which each is seen, and two hands that reach to the inner circle (at 37° and 215°, almost exactly opposite each other).
+- **Turning.** Any ring can be turned by any angle. A turn "by k places" means the angle that carries the beginning of the row to its k-th mark; so it is an angle that the page really has, not a multiple of 5.3°.
+- **Reading.** At an angle stands the item that overlaps it; in a gap the one with the nearer edge. "What stands against a mark" takes to this a tolerance of half the usual gap of the ring being read (0.95° in the first, 1.48° in the third, 1.55° in the fourth): a mark pointing into a gap thus takes both neighbours, a mark pointing into a word only that word.
 
-Kontrola stavby: pravidlo, kterým kolo hledá položky „jedna až tři značky a slovo za nimi“, najde 19 z 20 položek změřených ručně (`data/f57v_polozky.tsv`); dvacátá se liší jen tím, že přepis píše `saly` a sken `sal` + `y`.
+A check of the construction: the rule by which the wheel looks for the items "one to three marks and a word after them" finds 19 of the 20 items measured by hand (`data/f57v_polozky.tsv`); the twentieth differs only in that the transcription writes `saly` and the scan `sal` + `y`.
 
-**Kolik místa na kole je.** Proti sedmnácti značkám jedné čtvrtiny nestojí sedmnáct různých věcí:
+**How much room there is on the wheel.** Against the seventeen marks of one quadrant there do not stand seventeen different things:
 
-| co se čte proti značce | 1. čtvrtina | 2. | 3. | 4. | všech 68 značek |
+| what is read against a mark | 1st quadrant | 2nd | 3rd | 4th | all 68 marks |
 |---|---|---|---|---|---|
-| celá položka prvního prstence | 13 | 10 | 11 | 11 | 42 |
-| celá položka třetího prstence | 9 | 9 | 7 | 8 | 29 |
-| celá položka čtvrtého prstence | 11 | 9 | 6 | 6 | 23 |
-| začátek z 1., jádro ze 3., koncovka ze 4. prstence | 16 | 13 | 12 | 11 | 50 |
-| značka řady sama | 16 | 16 | 16 | 16 | 18 |
+| the whole item of the first ring | 13 | 10 | 11 | 11 | 42 |
+| the whole item of the third ring | 9 | 9 | 7 | 8 | 29 |
+| the whole item of the fourth ring | 11 | 9 | 6 | 6 | 23 |
+| the beginning from the 1st, the core from the 3rd, the ending from the 4th ring | 16 | 13 | 12 | 11 | 50 |
+| the mark of the row itself | 16 | 16 | 16 | 16 | 18 |
 
-Slova jsou širší než značky, takže pod dvěma až čtyřmi značkami stojí totéž slovo. A řada sama má `r` na dvou místech (4. a 12.), takže sedmnáct míst dává jen šestnáct různých značek. Tohle číslo rozhoduje o všem dalším.
+Words are wider than marks, so under two to four marks stands the same word. And the row itself has `r` in two places (4th and 12th), so seventeen places give only sixteen different marks. This number decides everything that follows.
 
-## 2. Rodina strojů
+## 2. The family of machines
 
-Obsah je daný stránkou. Mění se jen to, jak se čte. Každý člen rodiny má krátký kód z deseti polí, ze kterého se dá kdykoli postavit znovu, například `l-P134-m-g-b-l-0321-v-0-0`.
+The content is given by the page. Only the way of reading changes. Every member of the family has a short code of ten fields from which it can be built again at any time, for example `l-P134-m-g-b-l-0321-v-0-0`.
 
-| pole | co určuje | možnosti |
+| field | what it determines | options |
 |---|---|---|
-| jednotka | co je jeden kus vstupu | `l` písmeno (17 nejčastějších písmen textu dostane 17 míst řady v abecedním pořadí), `s` slabika, `w` slovo (68 nejčastějších dostane 68 značek); co místo nemá, se nezapíše |
-| výběr | co místo vybírá | `M` značku řady samu; `W` celou položku jednoho prstence; `J` totéž, položky jednoho slova textu psané dohromady; `P` začátek, jádro a koncovku ze tří prstenců u téže značky; `T` tři jednotky po sobě: první dá začátek, druhá jádro, třetí koncovku; `X` dvě jednotky jako souřadnice: první kolo pootočí, druhá se čte. S volbou prstenců 22 možností |
-| ukazatel | kde se čte | `m` pod značkou; `x` zrcadlově přes osu dvou rukou, které sahají k prstencům |
-| krok | čím se kolo posouvá | `n` ničím; `p` každým napsaným kusem; `w` každým slovem textu; `l` každým řádkem; `g` posledním napsaným znakem (jeho místo v řadě: šifra, která se srovnává sama); `u` právě zapsanou jednotkou |
-| pohyb | co se posouvá | `q` čtvrtina (podle pořadí); `t` čtený prstenec; `b` obojí |
-| klid | kdy se vrací na začátek | `l` řádek, `p` odstavec, `g` stránka, `n` nikdy |
-| pořadí | pořadí čtyř čtvrtin | všech 24; `0321` je to, které dnes čteme z rukou postav |
-| program | co se stane, když vyjde která čtvrtina | `n` nic; `c` čte se ve čtvrtině, na kterou postava ukazuje; `w` čtvrtiny se prohodí po dvojicích; `o` každá druhá se čte z opačné strany kola; `b` každá druhá pozpátku; `r` každá druhá z dalšího prstence; `v` podle toho, jak je postava nakreslená: zepředu jak stojí, zezadu z opačné strany kola, z profilu o čtvrtinu vedle |
-| půlka | co dělá půlka s `p` na devátém místě | `0` nic; `b` řada pozpátku; `o` opačná strana; `r` další prstenec; `x` kus napsaný pozpátku |
-| rozvrh | sloupec z f49v jako nastavení po řádcích | `0` vypnuto; jinak dvě písmena, viz oddíl 5 |
+| unit | what one piece of input is | `l` letter (the 17 most frequent letters of the text get the 17 places of the row in alphabetical order), `s` syllable, `w` word (the 68 most frequent get the 68 marks); what has no place is not written |
+| selection | what the place selects | `M` the mark of the row itself; `W` the whole item of one ring; `J` the same, the items of one word of the text written together; `P` the beginning, core and ending from three rings at the same mark; `T` three units in a row: the first gives the beginning, the second the core, the third the ending; `X` two units as coordinates: the first turns the wheel, the second is read. With the choice of rings 22 options |
+| pointer | where it is read | `m` under the mark; `x` mirrored across the axis of the two hands that reach to the rings |
+| step | by what the wheel is moved | `n` by nothing; `p` by every written piece; `w` by every word of the text; `l` by every line; `g` by the last written sign (its place in the row: a cipher that aligns itself); `u` by the unit just written |
+| movement | what moves | `q` quadrant (by order); `t` the ring being read; `b` both |
+| rest | when it returns to the beginning | `l` line, `p` paragraph, `g` page, `n` never |
+| order | the order of the four quadrants | all 24; `0321` is the one we read today from the hands of the figures |
+| program | what happens when which quadrant comes out | `n` nothing; `c` it is read in the quadrant that the figure points to; `w` the quadrants are swapped in pairs; `o` every second one is read from the opposite side of the wheel; `b` every second one backwards; `r` every second one from the next ring; `v` by how the figure is drawn: from the front as it stands, from behind from the opposite side of the wheel, in profile by a quadrant to the side |
+| half | what the half with `p` at the ninth place does | `0` nothing; `b` the row backwards; `o` the opposite side; `r` the next ring; `x` a piece written backwards |
+| schedule | the column from f49v as a setting by lines | `0` off; otherwise two letters, see section 5 |
 
-Dohromady 66 306 240 kódů (po vyřazení kombinací, které se nemůžou lišit). Nedají se projít všechny; berou se losem se zapsaným semínkem, polovina s pořadím čteným z rukou a polovina s jiným.
+Altogether 66,306,240 codes (after discarding the combinations that cannot differ). They cannot all be walked through; they are taken by a draw with a recorded seed, half with the order read from the hands and half with another.
 
-**Co rodina bere z rukopisu.** Jedinou tabulku: zvyk ve slévání, tedy jak často se kus o jednom nebo dvou znacích píše dohromady s dalším slovem podle jeho prvního znaku (z lichých stránek podoby B: před `y` 94 %, `d` 93 %, `k` 87 %, `ch` 70 %, `q` nikdy; v průměru 80 %). A seznam znaků rukopisu podle četnosti. Žádnou tabulku toho, co po čem následuje.
+**What the family takes from the manuscript.** A single table: the habit in merging, that is how often a piece of one or two signs is written together with the next word depending on its first sign (from the odd pages of form B: before `y` 94%, `d` 93%, `k` 87%, `ch` 70%, `q` never; on average 80%). And the list of signs of the manuscript by frequency. No table of what follows what.
 
-## 3. Dvě podmínky před měřením
+## 3. Two conditions before measuring
 
-**(a) Jde to přečíst zpět.** Napsaný text (už slitý podle zvyku) se čte jen s kolem v ruce; čtenář sleduje stav podle týchž pravidel. Jednotka se počítá, když ji dají všechna čtení, která zbydou. Měří se podíl přečtených jednotek, podíl písmen celého vstupu, která se vrátí, a kolik jednotek stojí jeden poškozený znak. Stroj, který přečíst nejde, není šifra. Práh je 80 % přečtených jednotek.
+**(a) It can be read back.** The written text (already merged according to the habit) is read only with the wheel in hand; the reader follows the state by the same rules. A unit is counted when all the readings that remain give it. Measured: the share of units read, the share of the letters of the whole input that come back, and how many units one damaged sign costs. A machine that cannot be read back is not a cipher. The threshold is 80% of units read.
 
-**(b) Píše z materiálu stránky.** Každý napsaný kus je značka řady, položka prstence nebo složenina začátku, jádra a koncovky položek; kód člena říká které. Kontroluje se to na napsaných kusech a vyšlo to u všech členů na 100 %.
+**(b) It writes from the material of the page.** Every written piece is a mark of the row, an item of a ring or a compound of the beginning, core and ending of items; the code of the member says which. This is checked on the written pieces and came out 100% for all members.
 
-## 4. Síto a kontrolní kola
+## 4. The sieve and the control wheels
 
-**Síto** je osm čísel spočítaných vlastním lehkým kódem na prvních 2 000 napsaných slovech: šev (kolik říká poslední znak slova o prvním znaku dalšího), podíl čtyř nejčastějších jader, návaznost slov (proti slovům zamíchaným uvnitř řádku; první a poslední slovo řádku zůstává na místě, jinak vyjde záporně i rukopis), délka slova a její rozptyl, počet různých slov, podíl slov psaných jednou a podíl slov se znakem, který je v rukopisu vzácnější než 0,1 %. Vzdálenost textu od rukopisu je průměr odchylek v násobcích kolísání mezi okny rukopisu. Členové se vybírají na lichých stránkách podoby B a hodnotí na sudých.
+**The sieve** is eight numbers computed by its own light code on the first 2,000 written words: the seam (how much the last sign of a word says about the first sign of the next), the share of the four most frequent cores, word linkage (against words shuffled inside a line; the first and last word of a line stay in place, otherwise even the manuscript comes out negative), the length of a word and its variance, the number of different words, the share of words written once and the share of words with a sign rarer in the manuscript than 0.1%. The distance of a text from the manuscript is the average of the deviations in multiples of the fluctuation between windows of the manuscript. Members are selected on the odd pages of form B and evaluated on the even ones.
 
-Aby bylo jasné, co vzdálenost znamená: lichá půlka B je od sudé 0,45; podoba A od podoby B 3,46.
+To make clear what the distance means: the odd half of B is 0.45 from the even one; form A from form B 3.46.
 
-**Kontrolní kola** mají stejné úhly, stejné čtvrtiny a jiný obsah. Jsou tři druhy, od každého čtyři:
+**The control wheels** have the same angles, the same quadrants and different content. There are three kinds, four of each:
 
-- *přeházené*: položky prvního, třetího a čtvrtého prstence rozdané znovu mezi jejich místa;
-- *nahrazené*: každá položka nahrazená slovem rukopisu o stejném počtu znaků (jednotlivý znak znakem, který rukopis píše samostatně);
-- *obyčejná řada*: sedmnáct značek nahrazeno sedmnácti nejčastějšími znaky rukopisu.
+- *shuffled*: the items of the first, third and fourth ring dealt anew among their places;
+- *replaced*: every item replaced by a word of the manuscript with the same number of signs (a single sign by a sign that the manuscript writes separately);
+- *plain row*: the seventeen marks replaced by the seventeen most frequent signs of the manuscript.
 
-Jestli kontrolní kola dopadnou stejně jako skutečné, hledání o f57v nic neříká.
+If the control wheels come out the same as the real one, the search says nothing about f57v.
 
-## 5. Tři zkoušky ještě před měřením
+## 5. Three tests before measuring
 
-### Položky „značky + slovo“ jako vypracované příklady
+### The items "marks + word" as worked examples
 
-V prvním a třetím prstenci stojí dvacet skupin: jedna až tři značky a za nimi slovo. Čtení jako souřadnice: poslední značka je místo v řadě, značky před ní nastavení kola; člen rodiny má na těch souřadnicích najít slovo, které za nimi stojí. Zkusilo se 2 735 členů, každý v jedné poloze pro všechny skupiny (nejlepší ze čtyř). Kontrolní kola si skupiny hledají stejným pravidlem.
+In the first and third ring there stand twenty groups: one to three marks and a word after them. Reading as coordinates: the last mark is the place in the row, the marks before it the setting of the wheel; a member of the family is to find at those coordinates the word that stands after them. 2,735 members were tried, each in one position for all groups (the best of four). The control wheels look for their groups by the same rule.
 
-| kolo | členů, kteří najdou aspoň jedno slovo | nejvíc slov | nalezené části slov, průměr na člena |
+| wheel | members that find at least one word | most words | parts of words found, average per member |
 |---|---|---|---|
-| stránka | 496 | 3 | 2,35 |
-| přeházená (4) | 125 až 559 | 1 až 3 | 1,76 až 2,42 |
-| nahrazená (4) | 180 až 494 | 1 až 2 | 1,37 až 1,96 |
-| obyčejná řada (4) | 475 až 673 | 3 až 4 | 1,93 až 2,10 |
+| page | 496 | 3 | 2.35 |
+| shuffled (4) | 125 to 559 | 1 to 3 | 1.76 to 2.42 |
+| replaced (4) | 180 to 494 | 1 to 2 | 1.37 to 1.96 |
+| plain row (4) | 475 to 673 | 3 to 4 | 1.93 to 2.10 |
 
-Tři z dvanácti kontrolních kol mají členů s nálezem stejně nebo víc, jedno má víc nalezených částí. Nejlepší člen stránky z 2 735 našel tři slova z dvaceti. Je to počet, jaký dává i kolo s přeházenými slovy: nálezy dělá to, že slovo stojí hned vedle svých značek a krátká čtení se k němu dostanou zeměpisem. **Souřadnice se nepotvrdily.** Shoduje se to se čtením položek z druhé strany (`docs/pozorovani/f57v_polozky_cteni.md`: stejná značka na stejném místě nedává stejný okraj slova).
+Three of the twelve control wheels have the same number of members with a find or more, one has more parts found. The best member of the page out of 2,735 found three words out of twenty. This is the number that a wheel with shuffled words gives as well: the finds are made by the word standing right next to its marks and short readings getting to it by geography. **The coordinates were not confirmed.** This agrees with the reading of the items from the other side (`docs/pozorovani/f57v_polozky_cteni.md`: the same mark in the same place does not give the same word edge).
 
-Druhé čtení, podle téhož dokumentu: značky nejsou souřadnice slova za nimi, ale **záznam stavu po slově před nimi**. U šifry, která se srovnává sama, určuje stav poslední napsaný znak. Poslední znak slova před skupinou je poslední značkou skupiny ve 3 skupinách z 20 (kontrolní kola 1 až 3). Se čtením „na kterou značku kolo po tom slově ukazuje“ (1 491 čtení ukazatele) je to některá ze značek skupiny v průměru 2,02krát z 20; kontrolní kola 0,57 až 2,44, tři z dvanácti stejně nebo víc. **Ani tohle nad kontrolu nevyšlo.**
+The second reading, according to the same document: the marks are not the coordinates of the word after them but **a record of the state after the word before them**. In a cipher that aligns itself, the state is determined by the last written sign. The last sign of the word before a group is the last mark of the group in 3 groups of 20 (control wheels 1 to 3). With the reading "which mark the wheel points to after that word" (1,491 readings of the pointer) it is one of the marks of the group on average 2.02 times of 20; the control wheels 0.57 to 2.44, three of twelve the same or more. **This did not come out above the control either.**
 
-### Sloupec z f49v jako rozvrh nastavení
+### The column from f49v as a schedule of settings
 
-Námět z 5. 10.: sloupec `p o r y e ɔ` před řádky f49v, zapsaný třikrát pod sebou, je rozvrh, jak kolo nastavit na kterém řádku. Čtyři z šesti znaků jsou místa řady (`p` 9, `o` 1, `r` 4 nebo 12 podle tvaru, `y` 15); `e` a oblouček místo nemají. Cyklus běží přes hranice odstavců. První cyklus začíná `f` a má první tvar `r`, další dva `p` a druhý tvar, stejně jako půlky kola.
+A suggestion from 5 Oct: the column `p o r y e ɔ` before the lines of f49v, written three times under one another, is a schedule of how to set the wheel on which line. Four of the six signs are places of the row (`p` 9, `o` 1, `r` 4 or 12 depending on the shape, `y` 15); `e` and the small arc have no place. The cycle runs across paragraph boundaries. The first cycle starts with `f` and has the first shape of `r`, the other two `p` and the second shape, just like the halves of the wheel.
 
-V rodině je to pole „rozvrh“: řádek k stránky nastaví kolo na místo k-tého znaku cyklu. Co dělají `e` a oblouček, je parametr se třemi čteními: `k` nechají poslední nastavení, `r` vrátí kolo do klidu, `q` posunou o čtvrtinu (oblouček o dvě). Druhé písmeno říká, která podoba cyklu platí: `a` podoba s `f` a `r` na čtvrtém místě (vynutí půlku A), `b` podoba s `p` a `r` na dvanáctém (půlka B), `c` první cyklus stránky `a` a další `b`, jak je to na f49v. Přerušení cyklu na f49v (`k`, `d`, `y`) jsou také místa řady a ve zkoušce se tak berou; `s` a `@164` nenastavují nic a jejich řádky se vynechávají.
+In the family this is the field "schedule": line k of the page sets the wheel at the place of the k-th sign of the cycle. What `e` and the small arc do is a parameter with three readings: `k` they leave the last setting, `r` they return the wheel to rest, `q` they move it by a quadrant (the small arc by two). The second letter says which form of the cycle holds: `a` the form with `f` and `r` in the fourth place (forces half A), `b` the form with `p` and `r` in the twelfth (half B), `c` the first cycle of the page `a` and the others `b`, as it is on f49v. The interruptions of the cycle on f49v (`k`, `d`, `y`) are also places of the row and are taken so in the test; `s` and `@164` set nothing and their lines are left out.
 
-Přímá zkouška na f49v: umí člen v nastavení, které dává znak řádku, napsat části slov, která na tom řádku opravdu stojí, častěji než se znaky sloupce zamíchanými mezi řádky? (Stejná kontrola jako u dřívějšího testu T5.)
+A direct test on f49v: can a member, in the setting given by the sign of the line, write the parts of words that really stand on that line more often than with the signs of the column shuffled among the lines? (The same check as for the earlier test T5.)
 
-| čtení `e` a obloučku / podoba | členů | s p ≤ 0,05 | čekáno náhodou | nejnižší p |
+| reading of `e` and the small arc / form | members | with p ≤ 0.05 | expected by chance | lowest p |
 |---|---|---|---|---|
-| nechají nastavení / a, b, c | 240, 208, 234 | 3, 9, 14 | 12,0; 10,4; 11,7 | 0,028; 0,012; 0,002 |
-| klid / a, b, c | 210, 197, 223 | 10, 6, 10 | 10,5; 9,9; 11,2 | 0,002; 0,006; 0,002 |
-| další čtvrtina / a, b, c | 191, 233, 234 | 23, 23, 15 | 9,6; 11,7; 11,7 | 0,006; 0,002; 0,002 |
-| všechna | 1 970 | 113 | 98,5 | 0,002 |
+| they leave the setting / a, b, c | 240, 208, 234 | 3, 9, 14 | 12.0; 10.4; 11.7 | 0.028; 0.012; 0.002 |
+| rest / a, b, c | 210, 197, 223 | 10, 6, 10 | 10.5; 9.9; 11.2 | 0.002; 0.006; 0.002 |
+| the next quadrant / a, b, c | 191, 233, 234 | 23, 23, 15 | 9.6; 11.7; 11.7 | 0.006; 0.002; 0.002 |
+| all | 1,970 | 113 | 98.5 | 0.002 |
 
-Sto třináct členů z 1 970 pod pěti procenty je tolik, kolik dá náhoda (98,5), a nejnižší hodnota 0,002 je nejmenší, jakou 500 zamíchání umí dát. Čtení „další čtvrtina“ má členů pod pěti procenty dvakrát víc, než se čeká (23 a 23 proti deseti a dvanácti); členové ale nejsou nezávislí (liší se často jen jedním polem), takže to beru jako místo, kam se v plném hledání podívat, ne jako nález. Kontrola zasazeným signálem: když se polovina slov každého řádku nahradí kusy, které člen v daném nastavení píše, test to najde u 60 členů z 60. Slabší vliv (na čtvrtinu slov a méně) zkoušený nebyl. **Sloupec jako rozvrh nastavení se na f49v nepotvrdil.**
+A hundred and thirteen members of 1,970 under five percent is as many as chance gives (98.5), and the lowest value of 0.002 is the smallest that 500 shufflings can give. The reading "the next quadrant" has twice as many members under five percent as expected (23 and 23 against ten and twelve); the members are, however, not independent (they often differ in just one field), so I take it as a place to look at in the full search, not as a finding. A check with a planted signal: when half of the words of every line are replaced by pieces that the member writes in the given setting, the test finds it in 60 members of 60. A weaker influence (on a quarter of the words and less) was not tested. **The column as a schedule of settings was not confirmed on f49v.**
 
-## 6. Co ukázal pilot
+## 6. What the pilot showed
 
-240 členů, tři texty (francouzský, nizozemský a okcitánský z deseti textů, na kterých se měří rodina šifer), třináct kol, 9 912 běhů.
+240 members, three texts (French, Dutch and Occitan from the ten texts on which the family of ciphers is measured), thirteen wheels, 9,912 runs.
 
-**Čtení zpět.** Kolik členů z 240 přečte zpět aspoň daný podíl toho, co napsali:
+**Reading back.** How many members of 240 read back at least the given share of what they wrote:
 
-| kolo | aspoň 30 % | aspoň 50 % | aspoň 80 % | aspoň 95 % | nejlepší |
+| wheel | at least 30% | at least 50% | at least 80% | at least 95% | best |
 |---|---|---|---|---|---|
-| stránka | 32 | 5 | 1 | 0 | 85 % |
-| přeházená (4) | 22 až 28 | 3 až 6 | 1 | 0 | 85 % |
-| nahrazená (4) | 25 až 34 | 5 až 11 | 1 až 2 | 0 | 85 až 89 % |
-| obyčejná řada (4) | 31 až 33 | 5 | 1 | 1 | 100 % |
+| page | 32 | 5 | 1 | 0 | 85% |
+| shuffled (4) | 22 to 28 | 3 to 6 | 1 | 0 | 85% |
+| replaced (4) | 25 to 34 | 5 to 11 | 1 to 2 | 0 | 85 to 89% |
+| plain row (4) | 31 to 33 | 5 | 1 | 1 | 100% |
 
-Polovina členů přečte zpět nejvýš 5 % jednotek. Jediný člen, který na stránce projde prahem 80 %, čte jen řadu značek (písmeno → značka), takže na obsahu ostatních prstenců vůbec nezávisí, a 90 % jeho slov obsahuje znak, který rukopis skoro nepíše. Kolo s obyčejnou řadou ho přečte na 100 %, stránka jen na 85 %, protože řada má `r` dvakrát. Jeden poškozený znak stojí tohoto člena 2,4 jednotky.
+Half of the members read back at most 5% of units. The single member that passes the 80% threshold on the page reads only the row of marks (letter → mark), so it does not depend at all on the content of the other rings, and 90% of its words contain a sign that the manuscript hardly writes. The wheel with a plain row reads it at 100%, the page only at 85%, because the row has `r` twice. One damaged sign costs this member 2.4 units.
 
-Důvod je tabulka z oddílu 1: sedmnáct značek ukazuje na 6 až 13 různých položek. Kolo, na kterém se proti značce čte slovo ze sousedního prstence, tedy nejde číst zpět, ať se k němu přidá jakákoli permutace čtvrtin, protože permutace počet různých položek nezvětší. Čtení zpět by šlo, jen kdyby čtenář znal ještě něco, co na stránce není vidět (například kterou ze značek nad dlouhým slovem písař myslel).
+The reason is the table from section 1: seventeen marks point to 6 to 13 different items. A wheel on which a word of the neighbouring ring is read against a mark thus cannot be read back, whatever permutation of quadrants is added to it, because a permutation does not increase the number of different items. Reading back would work only if the reader knew something more that cannot be seen on the page (for example which of the marks above a long word the scribe meant).
 
-**Síto: stránka proti kontrolním kolům.** Nižší vzdálenost znamená blíž k rukopisu.
+**The sieve: page against control wheels.** A lower distance means closer to the manuscript.
 
-| mezi členy | kolo | nejlepší člen | průměr pěti nejlepších | medián |
+| among members | wheel | best member | average of the five best | median |
 |---|---|---|---|---|
-| všichni (bez podmínky čtení) | stránka | 2,64 | 3,27 | 4,83 |
-| | přeházená | 2,53 až 4,02 | 3,51 až 3,85 | 4,69 až 4,81 |
-| | nahrazená | 2,44 až 3,40 | 2,61 až 3,36 | 4,80 až 4,99 |
-| | obyčejná řada | 3,04 | 3,32 až 3,54 | 4,83 |
-| přečtou aspoň 30 % | stránka (32 členů) | 3,64 | 4,14 | 4,98 |
-| | přeházená | 3,76 až 4,44 | 4,14 až 4,41 | 4,83 až 5,37 |
-| | nahrazená | 2,29 až 4,12 | 3,85 až 4,51 | 5,43 až 5,58 |
-| | obyčejná řada | 3,64 až 4,32 | 4,04 až 4,08 | 5,03 až 5,40 |
+| all (without the reading condition) | page | 2.64 | 3.27 | 4.83 |
+| | shuffled | 2.53 to 4.02 | 3.51 to 3.85 | 4.69 to 4.81 |
+| | replaced | 2.44 to 3.40 | 2.61 to 3.36 | 4.80 to 4.99 |
+| | plain row | 3.04 | 3.32 to 3.54 | 4.83 |
+| read at least 30% | page (32 members) | 3.64 | 4.14 | 4.98 |
+| | shuffled | 3.76 to 4.44 | 4.14 to 4.41 | 4.83 to 5.37 |
+| | replaced | 2.29 to 4.12 | 3.85 to 4.51 | 5.43 to 5.58 |
+| | plain row | 3.64 to 4.32 | 4.04 to 4.08 | 5.03 to 5.40 |
 
-- Bez podmínky čtení jsou stejně blízko nebo blíž než stránka 2 kontrolní kola z 12 podle nejlepšího člena, 3 podle pěti nejlepších a 8 podle mediánu. Mezi členy, kteří přečtou aspoň 30 %, jsou to 4, 8 a 2 z 12.
-- **Stránka leží uprostřed kontrolních kol.** Nejblíž rukopisu se ze všeho dostalo kolo s nahrazenými slovy (2,29 a 2,44), ne stránka.
-- Nejlepší člen stránky (`w-T431-m-g-t-g-0321-c-b-0`, vzdálenost 2,64) má šev 0,243 (rukopis 0,252) a 649 různých slov (rukopis 658), ale přečte zpět 15 % toho, co napsal, a 14 % jeho slov má vzácný znak. Šifra to není. Pro srovnání: podoba A je od podoby B 3,46.
-- Vzdálenosti jsou hrubé: nejlepší členové jsou od rukopisu šestkrát dál než jedna jeho půlka od druhé.
+- Without the reading condition, 2 control wheels of 12 are as close or closer than the page by the best member, 3 by the five best and 8 by the median. Among the members that read at least 30% it is 4, 8 and 2 of 12.
+- **The page lies in the middle of the control wheels.** Closest to the manuscript of all came the wheel with replaced words (2.29 and 2.44), not the page.
+- The best member of the page (`w-T431-m-g-t-g-0321-c-b-0`, distance 2.64) has a seam of 0.243 (manuscript 0.252) and 649 different words (manuscript 658), but reads back 15% of what it wrote, and 14% of its words have a rare sign. It is not a cipher. For comparison: form A is 3.46 from form B.
+- The distances are crude: the best members are six times farther from the manuscript than one of its halves from the other.
 
-**Pořadí čtvrtin čtené z rukou.** Osm členů, u kterých na pořadí záleží, prošlo všech 24 pořadí. Pořadí čtené z rukou (1 → 4 → 3 → 2) mezi nimi skončilo na 1., 13., 22., 5., 23., 12., 7. a 6. místě. To je rozložení, jaké dá náhoda. Ve zkoušce položek má pořadí z rukou 2,38 nalezených částí na člena, ostatní pořadí 2,33.
+**The order of quadrants read from the hands.** Eight members for which the order matters went through all 24 orders. The order read from the hands (1 → 4 → 3 → 2) ended among them in 1st, 13th, 22nd, 5th, 23rd, 12th, 7th and 6th place. That is the distribution that chance gives. In the test of items the order from the hands has 2.38 parts found per member, the other orders 2.33.
 
-## 7. Co udělá plné hledání a kolik to stojí
+## 7. What the full search will do and how much it costs
 
-Jeden příkaz, jeden proces, obnovitelný (přeskočí, co už je v tabulce):
+One command, one process, resumable (it skips what is already in the table):
 
 ```
 cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/f57v_wheels.py full members=20000 > f57v_wheels_full_run.txt
 ```
 
-Jeden běh trvá 136 ms (Raspberry Pi, vedle tří jiných úloh). Člen se měří na dvou textech a třinácti kolech, tedy 26 běhů: **tisíc členů je asi hodina, dvacet tisíc asi dvacet hodin**. Dá se rozdělit mezi procesy volbou `part=1/3`, `part=2/3`, `part=3/3` (každý píše do vlastní tabulky, výpis pak `report full`). Co projde čtením zpět a sítem, půjde plným měřením 36 měr přes `scripts/metrics.py`, až bude přestavěný.
+One run takes 136 ms (Raspberry Pi, alongside three other jobs). A member is measured on two texts and thirteen wheels, that is 26 runs: **a thousand members is about an hour, twenty thousand about twenty hours**. It can be split among processes with the option `part=1/3`, `part=2/3`, `part=3/3` (each writes to its own table, then the output `report full`). What passes reading back and the sieve will go through the full measurement of 36 measures via `scripts/metrics.py`, once it is rebuilt.
 
-Podle pilotu se ale nevyplatí pouštět rodinu tak, jak je. Devět členů z deseti nejde přečíst a u těch zbylých nerozhoduje obsah prstenců. Smysl má plné hledání až po tom, co se rozhodne jedna ze dvou věcí: buď se od čtení zpět ustoupí (pak se hledá jen „stroj, který píše podobně“, a to umí i kolo s jinými slovy), nebo se najde čtení, které místa na kole přidá. Kandidáti na takové čtení: slovo se neurčuje jednou značkou, ale dvojicí (značka, čtvrtina) přes všech 68 míst; položky se čtou po znacích, ne po slovech; čtvrtý prstenec je sám druhá stupnice.
+According to the pilot, however, it does not pay to run the family as it is. Nine members of ten cannot be read back and in the remaining ones the content of the rings does not decide. The full search makes sense only after one of two things is decided: either reading back is given up (then only "a machine that writes similarly" is searched for, and a wheel with other words can do that too), or a reading is found that adds places to the wheel. Candidates for such a reading: a word is determined not by one mark but by a pair (mark, quadrant) over all 68 places; items are read by signs, not by words; the fourth ring is itself a second scale.
 
-## 8. Co to ukázat nemůže
+## 8. What this cannot show
 
-- **Pilot je 240 čtení z 66 milionů.** Že mezi nimi nic není, neříká, že nic není v rodině. Říká, že skutečné kolo jako celek nevyčnívá, a to je tvrzení o průměru, ne o každém členu.
-- **Rodina je moje volba.** Jiné rozumné čtení (jiné pořadí písmen na řadě, jiná jednotka, jiný způsob skládání slova) v ní být nemusí.
-- **Síto je osm hrubých čísel** na 2 000 slovech. Plné měření má 36 měr a rozsahy z půlek rukopisu.
-- **Zvyk ve slévání** je spočítaný hrubě (z dvojic, kde krátký kus není jedním ze začátků slova); přesnější míra je v `docs/FAKTA.md` P48 a počítá se z korpusu, který se právě přestavuje.
-- **Texty bez kreseb.** Nový začátek po každém přerušení (A35) je tu jen začátek řádku; text přerušovaný kresbou se nemodeluje.
-- **Zkouška položek** má dvacet položek a u přeházeného kola se skupiny hledají znovu, takže jich je 20 až 23. Nastavení, které slovo změní k nepoznání, se z dvaceti položek poznat nedá.
-- **Zkouška f49v** vidí jen vliv na polovinu slov řádku, stejně jako T5.
+- **The pilot is 240 readings of 66 million.** That there is nothing among them does not say that there is nothing in the family. It says that the real wheel as a whole does not stand out, and that is a claim about the average, not about every member.
+- **The family is my choice.** Another reasonable reading (another order of letters on the row, another unit, another way of composing a word) need not be in it.
+- **The sieve is eight crude numbers** on 2,000 words. The full measurement has 36 measures and ranges from halves of the manuscript.
+- **The habit in merging** is computed crudely (from pairs where the short piece is not one of the beginnings of a word); a more exact measure is in `docs/FAKTA.md` P48 and is computed from the corpus, which is being rebuilt right now.
+- **Texts without drawings.** A new start after every interruption (A35) is here only the beginning of a line; a text interrupted by a drawing is not modelled.
+- **The test of items** has twenty items and for the shuffled wheel the groups are searched for anew, so there are 20 to 23. A setting that changes a word beyond recognition cannot be recognized from twenty items.
+- **The f49v test** sees only the influence on half of the words of a line, like T5.
 
-## 9. Kde jsem hádala
+## 9. Where I guessed
 
-Tohle jsou místa, kde je potřeba oko na skenu nebo rozhodnutí:
+These are the places where an eye on the scan or a decision is needed:
 
-1. **Z které strany je která postava nakreslená** (horní zezadu, pravá zepředu, dolní z profilu tváří vlevo, levá z profilu tváří vpravo): jedna čtenářka, neověřeno (`remotefox_analyza_kola_pokusy.md`, deník 5. 10.). Na tom stojí program `v`.
-2. **Pořadí čtvrtin z rukou** (1 → 4 → 3 → 2): levá postava sahá k dolní a dolní k pravé; že pravá navazuje na horní a horní na levou, je doplněk, aby se kruh zavřel. Začátek u horní postavy jsem zvolila proto, že její ruka sahá k prstenci.
-3. **Co znamená „z profilu“**: tváří vpravo čtu jako o čtvrtinu po směru hodin, tváří vlevo proti směru. Mohlo by to být obráceně.
-4. **Osa zrcadlení** vede přes dvě ruce na 37° a 215° (úhly z `docs/pozorovani/f57v_kotouc.md`, bledá ruka má chybu asi 3°).
-5. **Písmena na řadě**: sedmnáct nejčastějších písmen textu v abecedním pořadí na sedmnáct míst. Stránka o tom neříká nic.
-6. **Která čtvrtina je první** a že se čtvrtiny počítají od začátku řady (308,6°).
-7. **Značka `@169;v`** na desátém místě beru jako jednu značku ze dvou znaků; jako poslední znak slova se proto nikdy „nenajde“.
-8. **`f` a `p` na devátém místě a `I` na šestnáctém** jsou z přepisu; na skenu to ověřené není.
-9. **Co dělají `e` a oblouček** ve sloupci f49v: tři čtení, která jsem zkusila, jsou má; „změna počtu `e`“ zkoušená nebyla.
-10. **Dělení prstenců na položky** je podle skenu (`f` + `o` před `rkedam` může být slovo `fo`, `s` + `aiin` slovo `saiin`).
-11. **Práh čtení zpět** 80 % a vedlejší práh 30 % jsou zvolené, ne odvozené.
+1. **From which side each figure is drawn** (the upper one from behind, the right one from the front, the lower one in profile facing left, the left one in profile facing right): one reader, unverified (`remotefox_analyza_kola_pokusy.md`, diary of 5 Oct). The program `v` stands on this.
+2. **The order of quadrants from the hands** (1 → 4 → 3 → 2): the left figure reaches to the lower one and the lower one to the right; that the right one continues to the upper one and the upper one to the left is a supplement so that the circle closes. I chose the start at the upper figure because its hand reaches to the ring.
+3. **What "in profile" means**: facing right I read as a quadrant clockwise, facing left counterclockwise. It could be the other way round.
+4. **The axis of mirroring** runs through the two hands at 37° and 215° (angles from `docs/pozorovani/f57v_kotouc.md`, the pale hand has an error of about 3°).
+5. **Letters on the row**: the seventeen most frequent letters of the text in alphabetical order on seventeen places. The page says nothing about this.
+6. **Which quadrant is first** and that the quadrants are counted from the beginning of the row (308.6°).
+7. **The mark `@169;v`** at the tenth place I take as one mark of two signs; so it is never "found" as the last sign of a word.
+8. **`f` and `p` at the ninth place and `I` at the sixteenth** are from the transcription; on the scan this is not verified.
+9. **What `e` and the small arc do** in the column of f49v: the three readings that I tried are mine; "a change in the number of `e`" was not tested.
+10. **The division of the rings into items** is by the scan (`f` + `o` before `rkedam` may be the word `fo`, `s` + `aiin` the word `saiin`).
+11. **The reading-back threshold** of 80% and the secondary threshold of 30% are chosen, not derived.
 
-## Soubory
+## Files
 
-`scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `data/results/2026-10-05_f57v_wheels/f57v_wheels_run.txt`, `data/results/2026-10-05_f57v_wheels/f57v_wheels.tsv`, `images/znacky/f57v_kolo.svg`. Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/f57v_wheels.py pilot > f57v_wheels_run.txt` (první běh asi 25 minut, další jen přepíše výpis z uložené tabulky).
+`scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `data/results/2026-10-05_f57v_wheels/f57v_wheels_run.txt`, `data/results/2026-10-05_f57v_wheels/f57v_wheels.tsv`, `images/znacky/f57v_kolo.svg`. Run from `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/f57v_wheels.py pilot > f57v_wheels_run.txt` (the first run about 25 minutes, the next only rewrites the output from the saved table).

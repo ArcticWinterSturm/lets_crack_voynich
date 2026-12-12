@@ -1,472 +1,472 @@
-# Dlužné testy z textu: sedm věcí, které byly navržené a nikdo je nespočítal
+# Owed tests from the text: seven things that were proposed and nobody computed
 
-*Pozorování, 3. 10. 2026. Zadání RemoteFox: spočítat testy, které v projektu zůstaly jen jako návrh, a u každého říct, co plyne pro pomůcku. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/owed_tests.py` (jedna funkce na test, `t1` až `t7`), výpis `data/results/2026-10-03_owed_tests/owed_tests_run.txt`.*
+*Observation, 3 Oct 2026. The assignment from RemoteFox: compute the tests that remained in the project only as a proposal, and for each say what follows for the aid. Transcription `data/ZL3b-n.txt`. Script `scripts/archive/analysis/owed_tests.py` (one function per test, `t1` to `t7`), output `data/results/2026-10-03_owed_tests/owed_tests_run.txt`.*
 
-Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/owed_tests.py` (celé asi 15 minut; jednotlivý test: přidat `t1` až `t7`).
+Run from the directory `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/owed_tests.py` (the whole thing about 15 minutes; a single test: add `t1` to `t7`).
 
-## Shrnutí
+## Summary
 
-- **Okraj f49v nehraje roli konce předchozího slova.** Řádek tabulky švu pro značku nepředpoví začátek řádku pod ní líp než řádek pro jinou značku (p 0,80 až 0,91). Zasazený signál by test poznal v 59 až 93 % běhů. Na f76r a f66r je to nerozhodnuto (7 až 8 řádků, resp. neznámé párování).
-- **[Písmeno navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
-- **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je opravdu přerušený a písmeno navíc ho nenahrazuje.** Poslední znak řádku říká o začátku dalšího řádku 0 ± 0,01 bitu ve všech podobách cíle; uvnitř řádku 0,09 až 0,26 bitu.
-- **Směr ve střídání prvního znaku řádku je skutečný, ale cyklus to není.** Přežije kontrolu, která drží složení podle polohy v odstavci (131 proti 74 ± 10), je u rukou 1 a 2 a hluboko v odstavci. O dva řádky níž ale krok nepokračuje, žádná délka cyklu nevyčnívá a směr nepatří zvlášť základu ani písmenu navíc, jen tomu, co je na začátku řádku vidět.
-- **Kontroly T2 a T4 selhaly kvůli šifře, ne kvůli testům.** Šifra M2 v `scripts/archive/keyword_cipher.py` nemá pevné značky (jedna značka má průměrně 9,6 podoby) ani vzácná jádra (14 a 41 kusů). Po opravě: T4 pozná třídy tam, kde vzácné jádro je jedno heslo (shoda 0,57 a 0,87), a závěr T4 se zužuje: vyloučená je jen tahle podoba M2. T2 najde jen 13 ze 48 pevných značek, takže zůstává nerozhodnutý.
-- **Sousední řádky se neliší hlavně v jedné části slova.** Liší se málo a tam, kde se liší, se části mění spolu, ne jedna na úkor druhých. Nejvíc se mezi řádky mění vysoký znak (ruce 2 a 3), nejmíň začátek slova.
-- **Jednotlivý znak mezi slovy není šev napsaný zvlášť.** Většinou je to odtržený první znak dalšího slova (`s aiin` = `saiin`, `l chedy` = `lchedy`). Po osamělém `y` přijde `q-` ve 12 až 13 %, po slově na `-y` ve 32 až 34 %. Znak `n`, druhý nejčastější konec slova, samostatně nestojí nikde: 3 z 1086 v textu a 0 ze 197 ve sloupcích a prstencích.
-- **Pro pomůcku z toho plyne:** nic z testovaného neukazuje stav, který by se přenášel z konce řádku, z okraje nebo z osamělého znaku na další slovo. Přenáší se jen uvnitř řádku, ze slova na slovo. Začátek řádku se řídí tím, co je vidět nad ním, a písmeno před slovem je odnímatelný přední kus slova, ne nastavení.
+- **The margin of f49v does not play the role of the end of the previous word.** The row of the seam table for a mark does not predict the beginning of the line under it better than the row for another mark (p 0.80 to 0.91). A planted signal would be recognized by the test in 59 to 93% of runs. On f76r and f66r it is undecided (7 to 8 lines, or an unknown pairing).
+- **The [extra letter](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) at the beginning of a line behaves as the end of the previous word only for `s` and `o`.** For `y` and `d`, which make 51 to 65% of cases, it does not hold: after a word on `-y` comes `q-` (33%), after the letter `y` stand `k`, `t`, `ch` and `q` never.
+- **The [seam](../../VLASTNOSTI.md#seam-between-words) across the end of a line is really interrupted and the extra letter does not replace it.** The last sign of a line says about the beginning of the next line 0 ± 0.01 bit in all forms of the target; inside a line 0.09 to 0.26 bit.
+- **The direction in the alternation of the first sign of a line is real, but it is not a cycle.** It survives the control that holds the composition by position in the paragraph (131 against 74 ± 10), is there for hands 1 and 2 and deep in the paragraph. Two lines lower, however, the step does not continue, no length of cycle stands out and the direction does not belong separately to the base or to the extra letter, only to what is visible at the beginning of the line.
+- **The checks of T2 and T4 failed because of the cipher, not because of the tests.** The cipher M2 in `scripts/archive/keyword_cipher.py` has no fixed marks (one mark has on average 9.6 forms) and no rare cores (14 and 41 pieces). After the correction: T4 recognizes the classes where a rare core is one keyword (agreement 0.57 and 0.87), and the conclusion of T4 narrows: only this form of M2 is excluded. T2 finds only 13 of 48 fixed marks, so it remains undecided.
+- **Neighbouring lines do not differ mainly in one part of a word.** They differ little and where they differ, the parts change together, not one at the expense of the others. The gallows changes most between lines (hands 2 and 3), the beginning of a word least.
+- **A single sign between words is not a seam written separately.** Mostly it is a torn-off first sign of the next word (`s aiin` = `saiin`, `l chedy` = `lchedy`). After a lone `y` comes `q-` in 12 to 13%, after a word on `-y` in 32 to 34%. The sign `n`, the second most frequent word ending, stands alone nowhere: 3 of 1086 in the text and 0 of 197 in columns and rings.
+- **For the aid it follows:** nothing of what was tested shows a state that would be carried from the end of a line, from the margin or from a lone sign to the next word. It is carried only inside a line, from word to word. The beginning of a line is governed by what is visible above it, and a letter before a word is a detachable front piece of the word, not a setting.
 
-## Společné pojmy
+## Common terms
 
-**[Tabulka švu](../../VLASTNOSTI.md#sev-mezi-slovy).** Pro každou dvojici sousedních slov uvnitř řádku: poslední znak prvního slova a začátek druhého. Začátek se bere dvakrát: první znak a první dva znaky. Řádek tabulky pro znak `y` je rozložení začátků po slovech končících na `y`. Řádek se počítá jen pro znaky, kterými končí aspoň 30 slov.
+**[The seam table](../../VLASTNOSTI.md#seam-between-words).** For every pair of neighbouring words inside a line: the last sign of the first word and the beginning of the second. The beginning is taken twice: the first sign and the first two signs. The row of the table for the sign `y` is the distribution of beginnings after words ending in `y`. A row is computed only for signs with which at least 30 words end.
 
-**Bity z řádku tabulky.** O kolik líp řádek tabulky předpoví daný začátek než rozložení všech začátků dohromady (dvojkový logaritmus poměru, řádek přitažený ke společnému rozložení). Kladné číslo znamená, že řádek sedí, záporné, že sedí hůř než nevědět nic.
+**Bits from a row of the table.** By how much a row of the table predicts a given beginning better than the distribution of all beginnings together (the binary logarithm of the ratio, the row drawn toward the common distribution). A positive number means that the row fits, a negative one that it fits worse than knowing nothing.
 
-**Písmeno navíc.** Kritérium ze `scripts/archive/analysis/extra_letter.py`: první slovo řádku se čte jako písmeno a základ, když je základ uvnitř řádků častější než celé slovo a stojí tam aspoň třikrát. Tady jen písmena `y`, `d`, `s`, `o`.
+**The extra letter.** The criterion from `scripts/archive/analysis/extra_letter.py`: the first word of a line is read as a letter and a base when the base is more frequent inside lines than the whole word and stands there at least three times. Here only the letters `y`, `d`, `s`, `o`.
 
-**Zamíchání a zasazený signál.** U každého testu je vedle rukopisu kontrola, kde má vyjít nula (zamíchané značky, písmena nebo řádky), a text se zasazeným signálem, kde má vyjít jasně. Bez druhého se nedá říct, jestli nula znamená „není“, nebo „test by to neviděl“.
+**Shuffling and a planted signal.** For each test there is next to the manuscript a control where zero should come out (shuffled marks, letters or lines), and a text with a planted signal, where it should come out clearly. Without the second it cannot be said whether zero means "it is not there" or "the test would not see it".
 
-## 1. Okraj f49v jako předchozí slovo
+## 1. The margin of f49v as the previous word
 
-**Otázka.** Nastavuje značka před řádkem začátek prvního slova řádku tak, jak by ho nastavil poslední znak slova před ním?
+**The question.** Does a mark before a line set the beginning of the first word of the line as the last sign of the word before it would set it?
 
-**Jak se měřilo.** Sloupec a řádky čte `scripts/archive/analysis/column_f49v.py`. Tabulka švu je z odstavcového textu [ruky 1](../../PISARI.md#kdo-co-napsal) a podruhé z celé [podoby A](../../RUKOPIS.md#dve-podoby-textu-a-a-b), pokaždé bez stránky f49v. Pro každý řádek pod značkou, která má v tabulce řádek, se spočítají bity z řádku vlastní značky a sečtou se. Kontroly: značky zamíchané mezi řádky (5000krát) a každá značka čtená řádkem náhodné jiné značky (5000krát). Síla: do řádků se zasadí začátky vylosované z řádku tabulky pro jejich značku a spočítá se, v kolika z 300 běhů vyjde p pod 0,05. Na f76r stojí značka před blokem řádků, bere se řádek hned pod ní a podruhé celý blok; tabulka z ruky 2 a z podoby B. Na f66r přepis značky s řádky nepáruje (34 značek, 32 řádků), hledá se tedy nejlepší párování, které drží pořadí, a stejné hledání běží i na zamíchaných značkách.
+**How it was measured.** The column and lines are read by `scripts/archive/analysis/column_f49v.py`. The seam table is from the paragraph text of [hand 1](../../PISARI.md#kdo-co-napsal) and the second time from the whole [form A](../../RUKOPIS.md#two-forms-of-the-text-a-and-b), each time without the page f49v. For each line under a mark that has a row in the table, the bits from the row of its own mark are computed and summed. Controls: the marks shuffled among the lines (5000 times) and each mark read by the row of a random other mark (5000 times). Power: into the lines beginnings drawn from the row of the table for their mark are planted and it is counted in how many of 300 runs p comes out below 0.05. On f76r the mark stands before a block of lines; the line right under it is taken and the second time the whole block; the table from hand 2 and from form B. On f66r the transcription does not pair marks with lines (34 marks, 32 lines), so the best pairing that holds the order is searched for, and the same search runs on shuffled marks.
 
-![f76r, sloupec značek vlevo od řádků](../../images/cisla/f76r_okraj.jpg)
+![f76r, a column of marks to the left of the lines](../../images/cisla/f76r_okraj.jpg)
 
-![f66r, levý okraj: sloupec slov, sloupec znaků, text](../../images/cisla/f66r_sloupec.jpg)
+![f66r, the left margin: a column of words, a column of signs, text](../../images/cisla/f66r_sloupec.jpg)
 
-Ze 26 značek sloupce f49v má řádek tabulky šest: `y`, `e`, `o`, `r`, `s`, `d` (17 řádků). Na `p` a `k` končí v ruce 1 méně než 30 slov, takže tyhle značky test neumí posoudit.
+Of the 26 marks of the column of f49v six have a row of the table: `y`, `e`, `o`, `r`, `s`, `d` (17 lines). On `p` and `k` fewer than 30 words end in hand 1, so the test cannot judge these marks.
 
-![f49v, 26 značek sloupce na okraji, výřezy ze skenu](../../images/cisla/f49v_sloupec_26.jpg)
+![f49v, 26 marks of the column at the margin, cutouts from the scan](../../images/cisla/f49v_sloupec_26.jpg)
 
-**Čísla.** Součet bitů přes řádky.
+**Numbers.** The sum of bits over lines.
 
-| stránka, tabulka, začátek | řádků | vlastní značka | značky zamíchané | p | jiný řádek tabulky | zasazený signál | poznáno v |
+| page, table, beginning | lines | own mark | marks shuffled | p | another row of the table | planted signal | recognized in |
 |---|---|---|---|---|---|---|---|
-| f49v, ruka 1, první znak | 17 | −5,59 | −2,65 ± 3,33 | 0,81 | −2,03 ± 3,05 | +4,91 ± 3,93 | 61 % |
-| f49v, ruka 1, první dva znaky | 17 | −7,98 | −3,71 ± 3,17 | 0,91 | −3,65 ± 3,19 | +8,56 ± 4,05 | 93 % |
-| f49v, podoba A, první znak | 17 | −5,94 | −3,10 ± 3,30 | 0,80 | −2,14 ± 2,93 | +4,84 ± 3,78 | 59 % |
-| f49v, podoba A, první dva znaky | 17 | −8,10 | −4,06 ± 3,24 | 0,89 | −3,33 ± 3,05 | +7,91 ± 3,83 | 92 % |
-| f76r, řádek pod značkou, ruka 2, první znak | 7 | −0,93 | −5,93 ± 2,04 | 0,005 | | +5,50 ± 3,84 | 81 % |
-| f76r, řádek pod značkou, ruka 2, první dva znaky | 7 | −2,06 | −4,50 ± 1,84 | 0,085 | | +6,42 ± 3,27 | 94 % |
-| f76r, řádek pod značkou, podoba B, první znak | 8 | −0,71 | −5,88 ± 2,07 | 0,008 | | +4,77 ± 3,74 | 76 % |
-| f76r, řádek pod značkou, podoba B, první dva znaky | 8 | −1,06 | −5,48 ± 1,72 | 0,003 | | +6,53 ± 3,45 | 85 % |
-| f76r, celý blok, ruka 2, první znak | 20 | −11,38 | −19,86 ± 3,65 | 0,013 | | +14,00 ± 5,53 | 100 % |
-| f76r, celý blok, ruka 2, první dva znaky | 20 | −11,24 | −14,68 ± 3,09 | 0,143 | | +17,31 ± 5,17 | 100 % |
-| f76r, celý blok, podoba B, první znak | 23 | −12,55 | −19,23 ± 3,87 | 0,049 | | +12,98 ± 5,95 | 98 % |
-| f76r, celý blok, podoba B, první dva znaky | 23 | −13,74 | −17,98 ± 3,41 | 0,117 | | +17,27 ± 5,59 | 100 % |
-| f66r, nejlepší párování, podoba B, první znak | 32 | +6,16 | +1,20 ± 2,84 | 0,040 | | +10,05 ± 3,75 | 82 % |
-| f66r, nejlepší párování, podoba B, první dva znaky | 32 | +0,27 | −1,27 ± 3,37 | 0,326 | | +12,73 ± 4,30 | 93 % |
+| f49v, hand 1, first sign | 17 | −5.59 | −2.65 ± 3.33 | 0.81 | −2.03 ± 3.05 | +4.91 ± 3.93 | 61% |
+| f49v, hand 1, first two signs | 17 | −7.98 | −3.71 ± 3.17 | 0.91 | −3.65 ± 3.19 | +8.56 ± 4.05 | 93% |
+| f49v, form A, first sign | 17 | −5.94 | −3.10 ± 3.30 | 0.80 | −2.14 ± 2.93 | +4.84 ± 3.78 | 59% |
+| f49v, form A, first two signs | 17 | −8.10 | −4.06 ± 3.24 | 0.89 | −3.33 ± 3.05 | +7.91 ± 3.83 | 92% |
+| f76r, line under a mark, hand 2, first sign | 7 | −0.93 | −5.93 ± 2.04 | 0.005 | | +5.50 ± 3.84 | 81% |
+| f76r, line under a mark, hand 2, first two signs | 7 | −2.06 | −4.50 ± 1.84 | 0.085 | | +6.42 ± 3.27 | 94% |
+| f76r, line under a mark, form B, first sign | 8 | −0.71 | −5.88 ± 2.07 | 0.008 | | +4.77 ± 3.74 | 76% |
+| f76r, line under a mark, form B, first two signs | 8 | −1.06 | −5.48 ± 1.72 | 0.003 | | +6.53 ± 3.45 | 85% |
+| f76r, whole block, hand 2, first sign | 20 | −11.38 | −19.86 ± 3.65 | 0.013 | | +14.00 ± 5.53 | 100% |
+| f76r, whole block, hand 2, first two signs | 20 | −11.24 | −14.68 ± 3.09 | 0.143 | | +17.31 ± 5.17 | 100% |
+| f76r, whole block, form B, first sign | 23 | −12.55 | −19.23 ± 3.87 | 0.049 | | +12.98 ± 5.95 | 98% |
+| f76r, whole block, form B, first two signs | 23 | −13.74 | −17.98 ± 3.41 | 0.117 | | +17.27 ± 5.59 | 100% |
+| f66r, best pairing, form B, first sign | 32 | +6.16 | +1.20 ± 2.84 | 0.040 | | +10.05 ± 3.75 | 82% |
+| f66r, best pairing, form B, first two signs | 32 | +0.27 | −1.27 ± 3.37 | 0.326 | | +12.73 ± 4.30 | 93% |
 
-Na f49v po značkách (ruka 1, první znak): pod `y` začíná pět řádků na `o o ch o y`, součet −1,41 a vlastní řádek tabulky je osmý nejlepší z devíti; pod `o` tři řádky na `q q sh` (−1,10, sedmý); pod `r` tři řádky na `ch d q` (−1,11, sedmý); pod `e` čtyři řádky na `sh q o q` (−0,08, pátý); pod `s` jeden řádek na `q` (−1,84, devátý).
+On f49v by marks (hand 1, first sign): under `y` five lines start with `o o ch o y`, the sum −1.41 and the own row of the table is the eighth best of nine; under `o` three lines on `q q sh` (−1.10, seventh); under `r` three lines on `ch d q` (−1.11, seventh); under `e` four lines on `sh q o q` (−0.08, fifth); under `s` one line on `q` (−1.84, ninth).
 
-**Výsledek: na f49v neplatí; na f76r a f66r nerozhodnuto.**
+**Result: does not hold on f49v; undecided on f76r and f66r.**
 
-- Na f49v vychází vlastní řádek tabulky hůř než zamíchání i než cizí řádky, ve všech čtyřech podobách. Test přitom zasazený signál vidí v 59 až 93 % běhů, takže to není nula z nedostatku dat.
-- Na f76r je p pro řádek hned pod značkou nízké (0,003 až 0,008, jen ruka 2 s prvními dvěma znaky 0,085), pro celý blok slabší (0,013 až 0,143). Součet je ale záporný všude: řádek tabulky začátky nepředpovídá, jen je zamíchání ještě horší. Dělají to dva řádky začínající na `q`, které stojí pod značkami `d` a `q`. Sedm až osm řádků víc neunese.
-- Na f66r vyjde 0,040 pro první znak a 0,33 pro první dva znaky, při párování, které není známé a hledá se.
-- Ze 14 p, která tenhle test spočítal, je šest pod 0,05, všechna na f76r a f66r. V obou podobách začátku zároveň jen f76r s tabulkou podoby B (0,008 a 0,003), a to se záporným součtem.
+- On f49v the own row of the table comes out worse than shuffling and than foreign rows, in all four forms. The test at the same time sees a planted signal in 59 to 93% of runs, so it is not a zero from lack of data.
+- On f76r p is low for the line right under a mark (0.003 to 0.008, only hand 2 with the first two signs 0.085), weaker for the whole block (0.013 to 0.143). The sum is, however, negative everywhere: the row of the table does not predict the beginnings, shuffling is just still worse. That is done by two lines starting with `q`, which stand under the marks `d` and `q`. Seven to eight lines cannot bear more.
+- On f66r 0.040 comes out for the first sign and 0.33 for the first two signs, with a pairing that is not known and is searched for.
+- Of the 14 p computed by this test six are below 0.05, all on f76r and f66r. In both forms of the beginning at once only f76r with the table of form B (0.008 and 0.003), and that with a negative sum.
 
-**Co to říká o pomůcce.** Sloupec na f49v není zapsaný konec předchozího slova a šev se jím přes začátek řádku nepřenáší. Je to [řada](rada_znacek.md#tri-mista) s vlastním pořadím (šestice třikrát), která se na začátku řádku pod ní neprojeví žádným z dosud zkoušených způsobů: ani obsahem řádku (`docs/hypotezy_agenti/mechanismus.md`, T5), ani švem.
+**What this says about the aid.** The column on f49v is not a written-down end of the previous word and the seam is not carried by it across the beginning of a line. It is a [row](rada_znacek.md#tri-mista) with its own order (the six three times), which does not show at the beginning of the line under it in any of the ways tried so far: neither by the content of the line (`docs/hypotezy_agenti/mechanismus.md`, T5), nor by the seam.
 
-## 2. Písmeno před řádkem jako předchozí slovo v celém rukopisu
+## 2. The letter before a line as the previous word in the whole manuscript
 
-**Otázka.** Chová se základ prvního slova řádku (bez [písmena navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic)) jako slovo, které následuje po slově končícím tímhle písmenem?
+**The question.** Does the base of the first word of a line (without the [extra letter](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic)) behave like a word that follows a word ending in this letter?
 
-**Jak se měřilo.** Řádky od druhého v odstavci, jejichž první slovo se čte jako písmeno `y`, `d`, `s` nebo `o` a základ. Tabulka švu z dvojic uvnitř řádků téže ruky. Míra: bity z řádku tabulky pro písmeno, na začátek základu, průměr na řádek. Kontroly: písmena zamíchaná mezi řádky (1000krát) a všech 24 způsobů, jak čtyřem písmenům přidělit čtyři řádky tabulky (vlastní přiřazení má být nejlepší). Zasazený signál: začátek základu vylosovaný z řádku tabulky pro jeho písmeno. Dvě obměny tabulky: bez začátků na `q` (písmeno navíc před `q` nikdy nestojí, takže by řádek `-y` prohrával už z tohohle důvodu) a jen ze slov o třech a víc znacích (osamělé `s` nebo `o` uvnitř řádku může být samo odtržené písmeno, viz test 7).
+**How it was measured.** Lines from the second in a paragraph whose first word is read as a letter `y`, `d`, `s` or `o` and a base. The seam table from pairs inside lines of the same hand. The measure: bits from the row of the table for the letter, on the beginning of the base, average per line. Controls: the letters shuffled among the lines (1000 times) and all 24 ways to assign four rows of the table to four letters (the own assignment should be the best). A planted signal: the beginning of a base drawn from the row of the table for its letter. Two variations of the table: without beginnings on `q` (an extra letter never stands before `q`, so the row `-y` would lose already for that reason) and only from words of three or more signs (a lone `s` or `o` inside a line may itself be a torn-off letter, see test 7).
 
-**Čísla.** První znak základu, bity na řádek.
+**Numbers.** The first sign of the base, bits per line.
 
-| | ruka 1 | ruka 2 | ruka 3 |
+| | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| řádků s písmenem (`y` / `d` / `s` / `o`) | 434 (161 / 123 / 75 / 75) | 377 (96 / 97 / 146 / 38) | 344 (118 / 74 / 111 / 41) |
-| vlastní řádek tabulky | +0,296 | +0,334 | +0,371 |
-| písmena zamíchaná | −0,249 ± 0,056 | −0,425 ± 0,073 | −0,487 ± 0,064 |
-| aspoň tak vysoko při zamíchání | 0 z 1000 | 0 z 1000 | 0 z 1000 |
-| zasazený signál | +0,302 ± 0,045 | +0,678 ± 0,069 | +0,430 ± 0,057 |
-| pořadí vlastního přiřazení z 24 | 1. | 2. (líp vyjde `y` a `o` prohozené) | 1. |
-| týž šev uvnitř řádku, na odložené polovině | +0,166 | +0,201 | +0,228 |
+| lines with a letter (`y` / `d` / `s` / `o`) | 434 (161 / 123 / 75 / 75) | 377 (96 / 97 / 146 / 38) | 344 (118 / 74 / 111 / 41) |
+| own row of the table | +0.296 | +0.334 | +0.371 |
+| letters shuffled | −0.249 ± 0.056 | −0.425 ± 0.073 | −0.487 ± 0.064 |
+| at least as high when shuffled | 0 of 1000 | 0 of 1000 | 0 of 1000 |
+| planted signal | +0.302 ± 0.045 | +0.678 ± 0.069 | +0.430 ± 0.057 |
+| rank of the own assignment of 24 | 1st | 2nd (better comes out with `y` and `o` swapped) | 1st |
+| the same seam inside a line, on the held-out half | +0.166 | +0.201 | +0.228 |
 
-Po písmenech: bity z vlastního řádku, v závorce kolik by dal zasazený signál, za středníkem řádek tabulky, který sedí nejlíp.
+By letters: bits from the own row, in brackets how much a planted signal would give, after a semicolon the row of the table that fits best.
 
-| písmeno | ruka 1 | ruka 2 | ruka 3 |
+| letter | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|
-| `y` | +0,04 (+0,10); vlastní | −0,27 (+0,17); `-l` +0,60 | −0,43 (+0,17); `-l` +0,56 |
-| `d` | +0,25 (+0,33); `-s` +0,53 | −0,38 (+0,36); `-r` +0,73 | −0,20 (+0,12); `-n` +0,42 |
-| `s` | +0,98 (+0,45); vlastní | +1,12 (+1,18); vlastní | +1,46 (+0,77); vlastní |
-| `o` | +0,23 (+0,58); vlastní | +0,68 (+0,86); vlastní | +0,77 (+0,90); vlastní |
+| `y` | +0.04 (+0.10); own | −0.27 (+0.17); `-l` +0.60 | −0.43 (+0.17); `-l` +0.56 |
+| `d` | +0.25 (+0.33); `-s` +0.53 | −0.38 (+0.36); `-r` +0.73 | −0.20 (+0.12); `-n` +0.42 |
+| `s` | +0.98 (+0.45); own | +1.12 (+1.18); own | +1.46 (+0.77); own |
+| `o` | +0.23 (+0.58); own | +0.68 (+0.86); own | +0.77 (+0.90); own |
 
-- Bez začátků na `q` v tabulce: `y` +0,13 / −0,01 / −0,17. Písmeno `y` tedy nesedí ani tehdy, když se mu `q` odpustí.
-- Tabulka jen ze slov o třech a víc znacích: `s` +0,79 / +1,25 / +1,47; `o` −0,01 / +0,41 / +0,82. Shoda u `s` drží, u `o` v ruce 1 mizí.
-- Co stojí kde (ruka 2): po slově na `-y` začíná další slovo na `q` 33 %, `o` 19 %, `d` 10 %; za písmenem `y` začíná základ na `k` 29 %, `t` 24 %, `ch` 20 %, `sh` 19 %. Po slově na `-s`: `a` 46 %, `o` 23 %; za písmenem `s`: `o` 51 %, `a` 40 %. Po slově na `-o`: `l` 22 %; za písmenem `o`: `l` 37 %. Po slově na `-d`: `q` 26 %, `o` 24 %; za písmenem `d`: `sh` 38 %, `ch` 30 %, `a` 23 %.
-- Slova uvnitř řádku, která končí na `s`, jsou z 38 / 27 / 13 % samotný znak `s`; u `o` z 11 / 31 / 13 %; u `y` z 1 až 2 %.
+- Without beginnings on `q` in the table: `y` +0.13 / −0.01 / −0.17. The letter `y` thus does not fit even when `q` is forgiven it.
+- A table only from words of three or more signs: `s` +0.79 / +1.25 / +1.47; `o` −0.01 / +0.41 / +0.82. The agreement holds for `s`, for `o` in hand 1 it disappears.
+- What stands where (hand 2): after a word on `-y` the next word starts with `q` 33%, `o` 19%, `d` 10%; after the letter `y` the base starts with `k` 29%, `t` 24%, `ch` 20%, `sh` 19%. After a word on `-s`: `a` 46%, `o` 23%; after the letter `s`: `o` 51%, `a` 40%. After a word on `-o`: `l` 22%; after the letter `o`: `l` 37%. After a word on `-d`: `q` 26%, `o` 24%; after the letter `d`: `sh` 38%, `ch` 30%, `a` 23%.
+- Words inside a line that end in `s` are 38 / 27 / 13% the sign `s` alone; for `o` 11 / 31 / 13%; for `y` 1 to 2%.
 
-**Výsledek: platí pro `s` a `o`, neplatí pro `y` a `d`; jako celek neplatí.**
+**Result: holds for `s` and `o`, does not hold for `y` and `d`; as a whole it does not hold.**
 
-- Souhrnné číslo vychází (vlastní řádek nad zamícháním, 0 z 1000) a mate. Drží ho `s` a `o`. U `y` a `d`, která dělají 65, 51 a 56 % řádků, je vlastní řádek tabulky v rukách 2 a 3 záporný a líp sedí řádky jiných znaků.
-- Zasazený signál test vidí ve 100 ze 100 běhů. Kdyby se `y` chovalo jako konec slova, dalo by +0,10 až +0,17 bitu a kladné znaménko; dává −0,27 a −0,43.
-- Hlavní pravidlo švu (po `-y` přijde `qo-`) se na začátek řádku nepřenáší vůbec.
+- The summary number comes out (the own row above shuffling, 0 of 1000) and misleads. It is held up by `s` and `o`. For `y` and `d`, which make 65, 51 and 56% of lines, the own row of the table is negative in hands 2 and 3 and rows of other signs fit better.
+- The test sees a planted signal in 100 of 100 runs. If `y` behaved like a word end, it would give +0.10 to +0.17 bit and a positive sign; it gives −0.27 and −0.43.
+- The main rule of the seam (after `-y` comes `qo-`) does not carry to the beginning of a line at all.
 
-**Co to říká o pomůcce.** Písmeno před prvním slovem řádku není „poslední znak neexistujícího slova“. Shoda u `s` a `o` se dá číst opačně: dvojice jako `s` + `aiin` a `o` + `l…` jsou jeden kus (slovo s odnímatelným prvním znakem) a v tabulce švu se objevují proto, že se tentýž první znak občas napíše s mezerou i uvnitř řádku. Test 7 to potvrzuje. Pomůcka tedy potřebuje přední kus slova, který jde napsat zvlášť, ne stav přenesený z konce řádku.
+**What this says about the aid.** The letter before the first word of a line is not "the last sign of a non-existent word". The agreement for `s` and `o` can be read the other way round: pairs such as `s` + `aiin` and `o` + `l…` are one piece (a word with a detachable first sign) and appear in the seam table because the same first sign is occasionally written with a space also inside a line. Test 7 confirms this. The aid thus needs a front piece of a word that can be written separately, not a state carried from the end of a line.
 
-## 3. Konec řádku a začátek dalšího řádku
+## 3. The end of a line and the beginning of the next line
 
-**Otázka.** Je [šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku opravdu přerušený (`docs/FAKTA.md`, D5 až D7 a E1), nebo ho nahrazuje písmeno navíc?
+**The question.** Is the [seam](../../VLASTNOSTI.md#seam-between-words) across the end of a line really interrupted (`docs/FAKTA.md`, D5 to D7 and E1), or does the extra letter replace it?
 
-**Jak se měřilo.** Dvojice „poslední slovo řádku, první slovo dalšího řádku téhož odstavce“. Kolik bitů říká poslední znak prvního slova o čtyřech věcech u druhého: o písmenu navíc (nebo o tom, že žádné není), o prvním znaku základu, o prvních dvou znacích základu a o prvním znaku celého slova. Míra je vzájemná informace nad průměrem téhož po zamíchání cílů uvnitř stránky (40krát; odchylka zamíchání je za znakem ±). Totéž pro dvojice sousedních slov uvnitř řádku, se stejným kritériem písmena navíc, a podruhé zmenšené na stejný počet dvojic. Zasazený signál: první slovo dalšího řádku nahrazené slovem, které uvnitř řádku následuje po stejném posledním znaku.
+**How it was measured.** Pairs "the last word of a line, the first word of the next line of the same paragraph". How many bits the last sign of the first word says about four things at the second: about the extra letter (or about there being none), about the first sign of the base, about the first two signs of the base and about the first sign of the whole word. The measure is the mutual information above the average of the same after shuffling the targets inside a page (40 times; the deviation of the shuffling is after the sign ±). The same for pairs of neighbouring words inside a line, with the same criterion of the extra letter, and the second time reduced to the same number of pairs. A planted signal: the first word of the next line replaced by a word that follows inside a line after the same last sign.
 
-**Čísla.** V tisícinách bitu.
+**Numbers.** In thousandths of a bit.
 
-| ruka, cíl | přes konec řádku | uvnitř řádku | uvnitř, stejný počet dvojic |
+| hand, target | across the line end | inside a line | inside, the same number of pairs |
 |---|---|---|---|
-| ruka 1 (1250 konců řádků), písmeno navíc | −2 ± 7 | +8 | +10 ± 5 |
-| ruka 1, první znak základu | +1 ± 10 | +91 | +88 ± 10 |
-| ruka 1, první dva znaky základu | −27 ± 14 | +116 | +94 ± 15 |
-| ruka 1, první znak celého slova | −13 ± 9 | +135 | +130 ± 9 |
-| ruka 2 (1067), písmeno navíc | −7 ± 6 | +8 | +3 ± 5 |
-| ruka 2, první znak základu | −5 ± 12 | +185 | +185 ± 10 |
-| ruka 2, první dva znaky základu | −2 ± 16 | +215 | +210 ± 14 |
-| ruka 2, první znak celého slova | −6 ± 12 | +261 | +250 ± 10 |
-| ruka 3 (892), písmeno navíc | −2 ± 7 | +4 | +2 ± 5 |
-| ruka 3, první znak základu | +10 ± 12 | +201 | +201 ± 11 |
-| ruka 3, první dva znaky základu | −26 ± 18 | +227 | +210 ± 18 |
-| ruka 3, první znak celého slova | +0 ± 13 | +241 | +231 ± 10 |
+| hand 1 (1250 line ends), extra letter | −2 ± 7 | +8 | +10 ± 5 |
+| hand 1, first sign of the base | +1 ± 10 | +91 | +88 ± 10 |
+| hand 1, first two signs of the base | −27 ± 14 | +116 | +94 ± 15 |
+| hand 1, first sign of the whole word | −13 ± 9 | +135 | +130 ± 9 |
+| hand 2 (1067), extra letter | −7 ± 6 | +8 | +3 ± 5 |
+| hand 2, first sign of the base | −5 ± 12 | +185 | +185 ± 10 |
+| hand 2, first two signs of the base | −2 ± 16 | +215 | +210 ± 14 |
+| hand 2, first sign of the whole word | −6 ± 12 | +261 | +250 ± 10 |
+| hand 3 (892), extra letter | −2 ± 7 | +4 | +2 ± 5 |
+| hand 3, first sign of the base | +10 ± 12 | +201 | +201 ± 11 |
+| hand 3, first two signs of the base | −26 ± 18 | +227 | +210 ± 18 |
+| hand 3, first sign of the whole word | +0 ± 13 | +241 | +231 ± 10 |
 
-- Zasazený šev přes konec řádku by dal +123 ± 10, +263 ± 11 a +303 ± 10 (ruce 1, 2, 3). Test by ho tedy viděl se stejnou silou jako uvnitř řádku.
-- Totéž na jednom čísle: další slovo začíná na `q` po slově na `-y` uvnitř řádku ve 14 / 33 / 31 % a po jiném znaku v 7 / 7 / 8 %; přes konec řádku v 15 / 22 / 8 % proti 16 / 20 / 7 %.
-- Písmeno navíc má první slovo dalšího řádku po `-y` ve 33 / 36 / 37 %, po jiném znaku ve 36 / 35 / 39 %.
+- A planted seam across the end of a line would give +123 ± 10, +263 ± 11 and +303 ± 10 (hands 1, 2, 3). So the test would see it with the same power as inside a line.
+- The same on one number: the next word starts with `q` after a word on `-y` inside a line in 14 / 33 / 31% and after another sign in 7 / 7 / 8%; across the line end in 15 / 22 / 8% against 16 / 20 / 7%.
+- The first word of the next line has an extra letter after `-y` in 33 / 36 / 37%, after another sign in 36 / 35 / 39%.
 
-**Výsledek: šev přes konec řádku je přerušený úplně a písmeno navíc ho nenahrazuje.**
+**Result: the seam across the end of a line is interrupted completely and the extra letter does not replace it.**
 
-Všech dvanáct čísel přes konec řádku leží do dvou odchylek od nuly, většina do jedné. Poslední znak řádku neříká nic o tom, jestli další řádek dostane písmeno navíc, ani které, ani jak začíná základ pod ním.
+All twelve numbers across the line end lie within two deviations of zero, most within one. The last sign of a line says nothing about whether the next line will get an extra letter, or which, or how the base under it starts.
 
-**Co to říká o pomůcce.** Na konci řádku se stav švu zahazuje a první slovo řádku se nastavuje odjinud: podle slova, ke kterému se písmeno lepí (E14), a podle začátku řádku nad ním (test 4). Stroj, který by poslední znak řádku nesl přes okraj v jakékoli podobě, tomuhle měření neodpovídá.
+**What this says about the aid.** At the end of a line the state of the seam is discarded and the first word of a line is set from elsewhere: by the word to which the letter sticks (E14) and by the beginning of the line above it (test 4). A machine that carried the last sign of a line across the margin in any form does not correspond to this measurement.
 
-## 4. Krokování prvního znaku řádku podrobně
+## 4. Stepping of the first sign of a line in detail
 
-**Otázka.** Je směr ve střídání prvního znaku řádku (`docs/pozorovani/znacky_nastaveni.md`: `q` nad `ch` 37:12) cyklus, kterým se krokuje, a komu patří: celému prvnímu znaku, základu, nebo písmenu navíc?
+**The question.** Is the direction in the alternation of the first sign of a line (`docs/pozorovani/znacky_nastaveni.md`: `q` above `ch` 37:12) a cycle by which one steps, and to whom does it belong: the whole first sign, the base, or the extra letter?
 
-**Jak se měřilo.** Kroky jsou dvojice řádků pod sebou v jednom odstavci s různou hodnotou. Čtyři míry:
+**How it was measured.** The steps are pairs of lines one under another in one paragraph with a different value. Four measures:
 
-1. *Jednostrannost:* součet (a nad b − b nad a)² / oba přes všechny dvojice hodnot. Proti dvěma kontrolám: každá dvojice otočená náhodně (1000krát) a hodnoty zamíchané jen mezi řádky téže ruky, téže polohy v odstavci (první až šestý řádek, dál dohromady) a stejné povahy „poslední řádek odstavce“ (300krát). Druhá kontrola drží složení podle polohy, takže směr, který dělá jen poloha, v ní zůstane.
-2. *Kruh:* osm nejčastějších hodnot, všech 5040 pořadí na kruhu. Nejlepší pořadí se najde na každé druhé stránce a na ostatních se změří podíl kroků, které jdou o jedno místo dopředu; pak obráceně a průměr. Proti všem ostatním pořadím na týchž stránkách a proti zamíchání podle polohy. Zasazený signál: kotouč, který krokuje v 15 a ve 30 % řádků.
-3. *Pokračování:* jde krok o dva řádky níž o dvě místa dopředu po témž kruhu? Kotouč to dělá, oblíbené dvojice ne.
-4. *Délka cyklu:* nejlepší cyklus ze 3 až 8 hodnot, na odložených stránkách (dopředu − zpět) / (dopředu + zpět). A návrat: jak často stojí o 1 až 8 řádků níž stejná hodnota.
+1. *One-sidedness:* the sum of (a above b − b above a)² / both over all pairs of values. Against two controls: each pair turned randomly (1000 times) and the values shuffled only among lines of the same hand, the same position in the paragraph (first to sixth line, further together) and the same nature "last line of a paragraph" (300 times). The second control holds the composition by position, so a direction that is made only by position remains in it.
+2. *Circle:* the eight most frequent values, all 5040 orders on a circle. The best order is found on every second page and on the others the share of steps that go one place forward is measured; then the other way round and the average. Against all other orders on the same pages and against shuffling by position. A planted signal: a disc that steps in 15 and in 30% of lines.
+3. *Continuation:* does a step two lines lower go two places forward on the same circle? A disc does so, favourite pairs do not.
+4. *Length of the cycle:* the best cycle of 3 to 8 values, on held-out pages (forward − back) / (forward + back). And return: how often the same value stands 1 to 8 lines lower.
 
-Všechno třikrát: pro první znak řádku (`f` se čte jako `p`), pro první znak základu po odtržení písmena navíc a pro písmeno navíc samotné (včetně hodnoty „žádné“).
+All three times: for the first sign of a line (`f` is read as `p`), for the first sign of the base after the extra letter is torn off and for the extra letter itself (including the value "none").
 
-**Čísla: směr prvního znaku řádku.**
+**Numbers: the direction of the first sign of a line.**
 
-| výběr | kroků | jednostrannost | dvojice otočené | poloha v odstavci držená | `q` nad `ch` | `q` nad `y` | `y` nad `d` |
+| selection | steps | one-sidedness | pairs turned | position in the paragraph held | `q` above `ch` | `q` above `y` | `y` above `d` |
 |---|---|---|---|---|---|---|---|
-| vše, řádky 4+ | 1366 | 131 | 78 ± 10 (0 z 1000) | 74 ± 10 (0 z 300) | 37:12 | 40:18 | 58:33 |
-| ruka 1, řádky 4+ | 565 | 72 | 50 ± 7 (2) | 50 ± 7 (1) | 16:3 | 21:6 | 17:14 |
-| ruka 2, řádky 4+ | 553 | 73 | 57 ± 8 (27) | 51 ± 7 (2) | 17:8 | 14:9 | 26:13 |
-| ruka 3, řádky 4+ | 200 | 45 | 44 ± 7 (409) | 38 ± 6 (36) | 3:0 | 3:3 | 10:4 |
-| ruka 3, řádky 2+ | 524 | 72 | 53 ± 8 (21) | 56 ± 7 (4) | 6:1 | 8:6 | 35:27 |
-| herbář, řádky 2+ | 1050 | 102 | 64 ± 9 (2) | 66 ± 9 (0) | 30:14 | 28:15 | 42:27 |
-| recepty, řádky 2+ | 504 | 74 | 52 ± 8 (5) | 56 ± 7 (3) | 7:1 | 8:6 | 34:28 |
-| lázně, řádky 2+ | 520 | 59 | 49 ± 7 (104) | 47 ± 7 (14) | 15:8 | 23:12 | 14:5 |
-| první řádek nad druhým | 720 | 614 | 60 ± 8 (0) | 620 ± 8 (231) | 7:0 | 4:0 | 4:4 |
-| druhý nad třetím | 600 | 155 | 57 ± 8 (0) | 154 ± 8 (130) | 8:7 | 7:13 | 35:29 |
-| třetí nad čtvrtým | 459 | 65 | 54 ± 8 (96) | 61 ± 7 (77) | 12:6 | 24:4 | 23:16 |
-| čtvrtý až šestý nad dalším | 726 | 89 | 67 ± 8 (5) | 64 ± 8 (1) | 18:6 | 24:15 | 34:18 |
-| sedmý a další nad dalším | 640 | 90 | 58 ± 9 (1) | 54 ± 8 (0) | 19:6 | 16:3 | 24:15 |
+| all, lines 4+ | 1366 | 131 | 78 ± 10 (0 of 1000) | 74 ± 10 (0 of 300) | 37:12 | 40:18 | 58:33 |
+| hand 1, lines 4+ | 565 | 72 | 50 ± 7 (2) | 50 ± 7 (1) | 16:3 | 21:6 | 17:14 |
+| hand 2, lines 4+ | 553 | 73 | 57 ± 8 (27) | 51 ± 7 (2) | 17:8 | 14:9 | 26:13 |
+| hand 3, lines 4+ | 200 | 45 | 44 ± 7 (409) | 38 ± 6 (36) | 3:0 | 3:3 | 10:4 |
+| hand 3, lines 2+ | 524 | 72 | 53 ± 8 (21) | 56 ± 7 (4) | 6:1 | 8:6 | 35:27 |
+| herbal, lines 2+ | 1050 | 102 | 64 ± 9 (2) | 66 ± 9 (0) | 30:14 | 28:15 | 42:27 |
+| recipes, lines 2+ | 504 | 74 | 52 ± 8 (5) | 56 ± 7 (3) | 7:1 | 8:6 | 34:28 |
+| baths, lines 2+ | 520 | 59 | 49 ± 7 (104) | 47 ± 7 (14) | 15:8 | 23:12 | 14:5 |
+| first line above the second | 720 | 614 | 60 ± 8 (0) | 620 ± 8 (231) | 7:0 | 4:0 | 4:4 |
+| second above the third | 600 | 155 | 57 ± 8 (0) | 154 ± 8 (130) | 8:7 | 7:13 | 35:29 |
+| third above the fourth | 459 | 65 | 54 ± 8 (96) | 61 ± 7 (77) | 12:6 | 24:4 | 23:16 |
+| fourth to sixth above the next | 726 | 89 | 67 ± 8 (5) | 64 ± 8 (1) | 18:6 | 24:15 | 34:18 |
+| seventh and further above the next | 640 | 90 | 58 ± 9 (1) | 54 ± 8 (0) | 19:6 | 16:3 | 24:15 |
 
-V závorce je, kolikrát kontrola dala aspoň tolik co rukopis. Ostatní oddíly mají pod 150 kroků.
+In brackets is how many times the control gave at least as much as the manuscript. The other sections have under 150 steps.
 
-**Čísla: kruh, pokračování, délka (první znak řádku, řádky 2+).**
+**Numbers: the circle, continuation, length (the first sign of a line, lines 2+).**
 
-| | vše | ruka 1 | ruka 2 | ruka 3 |
+| | all | hand 1 | hand 2 | hand 3 |
 |---|---|---|---|---|
-| kroků o místo dopředu, odložené stránky | 0,192 | 0,252 | 0,217 | 0,234 |
-| o místo zpět na témž kruhu | 0,166 | 0,145 | 0,162 | 0,182 |
-| průměr všech pořadí | 0,143 | 0,143 | 0,143 | 0,167 |
-| pořadí stejně dobrých nebo lepších | 373 z 10 080 | 5 z 10 080 | 262 z 10 080 | 159 z 1440 |
-| poloha v odstavci držená | 0,161 ± 0,013 | 0,164 ± 0,016 | 0,173 ± 0,018 | 0,185 ± 0,021 |
-| zasazený kotouč, krok v 15 % řádků | 0,299 ± 0,011 | 0,288 ± 0,022 | 0,293 ± 0,029 | 0,311 ± 0,036 |
-| zasazený kotouč, krok ve 30 % řádků | 0,440 ± 0,009 | 0,434 ± 0,013 | 0,441 ± 0,021 | 0,458 ± 0,029 |
-| o dva řádky níž o dvě místa dopředu | 0,143 | 0,148 | 0,157 | 0,173 |
-| totéž při držené poloze | 0,143 ± 0,008 | 0,145 ± 0,015 | 0,148 ± 0,016 | 0,171 ± 0,026 |
-| totéž u zasazeného kotouče 15 % / 30 % | 0,160 / 0,234 | 0,165 / 0,236 | 0,164 / 0,234 | 0,184 / 0,261 |
+| steps one place forward, held-out pages | 0.192 | 0.252 | 0.217 | 0.234 |
+| one place back on the same circle | 0.166 | 0.145 | 0.162 | 0.182 |
+| average of all orders | 0.143 | 0.143 | 0.143 | 0.167 |
+| orders equally good or better | 373 of 10,080 | 5 of 10,080 | 262 of 10,080 | 159 of 1440 |
+| position in the paragraph held | 0.161 ± 0.013 | 0.164 ± 0.016 | 0.173 ± 0.018 | 0.185 ± 0.021 |
+| planted disc, a step in 15% of lines | 0.299 ± 0.011 | 0.288 ± 0.022 | 0.293 ± 0.029 | 0.311 ± 0.036 |
+| planted disc, a step in 30% of lines | 0.440 ± 0.009 | 0.434 ± 0.013 | 0.441 ± 0.021 | 0.458 ± 0.029 |
+| two lines lower two places forward | 0.143 | 0.148 | 0.157 | 0.173 |
+| the same with the position held | 0.143 ± 0.008 | 0.145 ± 0.015 | 0.148 ± 0.016 | 0.171 ± 0.026 |
+| the same for a planted disc 15% / 30% | 0.160 / 0.234 | 0.165 / 0.236 | 0.164 / 0.234 | 0.184 / 0.261 |
 
-- Nalezené pořadí: ruka 1 na obou polovinách stránek stejné, `o q ch d sh s t y`. U všech rukou dohromady se poloviny neshodnou (`q s y d t ch sh o` a `q ch sh t s d y o`), u ruky 2 taky ne.
-- Délka cyklu, vše: (dopředu − zpět) / (dopředu + zpět) je pro 3 až 8 hodnot +0,27, +0,20, +0,21, +0,24, +0,22, +0,21; při držené poloze 0,00 až +0,02 ± 0,05 až 0,08. Žádná délka nevyčnívá. Nejlepší trojice je `q y d`.
-- Návrat stejné hodnoty o 1 až 8 řádků níž, vše: 0,085, 0,193, 0,170, 0,176, 0,160, 0,183, 0,164, 0,143; při držené poloze 0,140 až 0,143. V odchylkách: −8,8, +6,6, +3,3, +3,9, +2,0, +3,1, +1,6, +0,2.
+- The order found: hand 1 on both halves of pages the same, `o q ch d sh s t y`. For all hands together the halves do not agree (`q s y d t ch sh o` and `q ch sh t s d y o`), for hand 2 neither.
+- The length of the cycle, all: (forward − back) / (forward + back) is for 3 to 8 values +0.27, +0.20, +0.21, +0.24, +0.22, +0.21; with the position held 0.00 to +0.02 ± 0.05 to 0.08. No length stands out. The best triple is `q y d`.
+- The return of the same value 1 to 8 lines lower, all: 0.085, 0.193, 0.170, 0.176, 0.160, 0.183, 0.164, 0.143; with the position held 0.140 to 0.143. In deviations: −8.8, +6.6, +3.3, +3.9, +2.0, +3.1, +1.6, +0.2.
 
-**Čísla: základ a písmeno navíc.**
+**Numbers: the base and the extra letter.**
 
-| | první znak řádku | první znak základu | písmeno navíc |
+| | first sign of the line | first sign of the base | extra letter |
 |---|---|---|---|
-| jednostrannost, řádky 4+ | 131 | 101 | 10 |
-| dvojice otočené | 78 ± 10 (0 z 1000) | 90 ± 11 (141) | 10 ± 4 (406) |
-| poloha v odstavci držená | 74 ± 10 (0 z 300) | 86 ± 10 (27) | 7 ± 3 (46) |
-| po rukách 1 / 2 / 3, aspoň tak vysoko z 300 | 1 / 2 / 36 | 66 / 145 / 270 | 64 / 66 / málo kroků |
-| kruh, o místo dopředu | 0,192 | 0,202 | 0,278 |
-| kruh při držené poloze | 0,161 ± 0,013 (0 z 60) | 0,152 ± 0,011 (0 z 60) | 0,286 ± 0,012 (44 z 60) |
-| o dva řádky níž o dvě místa | 0,143 (0,143 ± 0,008) | 0,141 (0,144 ± 0,011) | 0,220 (0,218 ± 0,012) |
-| stejná hodnota o řádek níž | 0,085 proti 0,140 | 0,084 proti 0,117 | 0,450 proti 0,463 |
+| one-sidedness, lines 4+ | 131 | 101 | 10 |
+| pairs turned | 78 ± 10 (0 of 1000) | 90 ± 11 (141) | 10 ± 4 (406) |
+| position in the paragraph held | 74 ± 10 (0 of 300) | 86 ± 10 (27) | 7 ± 3 (46) |
+| by hands 1 / 2 / 3, at least as high of 300 | 1 / 2 / 36 | 66 / 145 / 270 | 64 / 66 / few steps |
+| circle, one place forward | 0.192 | 0.202 | 0.278 |
+| circle with the position held | 0.161 ± 0.013 (0 of 60) | 0.152 ± 0.011 (0 of 60) | 0.286 ± 0.012 (44 of 60) |
+| two lines lower two places | 0.143 (0.143 ± 0.008) | 0.141 (0.144 ± 0.011) | 0.220 (0.218 ± 0.012) |
+| the same value one line lower | 0.085 against 0.140 | 0.084 against 0.117 | 0.450 against 0.463 |
 
-`q` nad `ch` je u základu 59:39 (u prvního znaku řádku 37:12): po odtržení písmen přibudou řádky, kde `ch` stojí až za písmenem, a poměr se rozředí.
+`q` above `ch` is for the base 59:39 (for the first sign of a line 37:12): after tearing off the letters, lines are added where `ch` stands only after the letter, and the ratio is diluted.
 
-**Výsledek: směr platí, cyklus neplatí.**
+**Result: the direction holds, the cycle does not hold.**
 
-- **Směr není stín polohy v odstavci.** Kontrola, která složení podle polohy drží, dává 74 ± 10 proti 131 v rukopisu, 0 z 300. V prvních třech řádcích odstavce je naopak celý směr dílem polohy (614 proti 620, 155 proti 154, 65 proti 61); směr, který poloha nevysvětlí, začíná u čtvrtého řádku a drží i od sedmého dál (90 proti 54 ± 8).
-- **Po rukách a oddílech:** ruka 1 a ruka 2 ano (1 a 2 z 300), ruka 3 slabě (36 z 300 od čtvrtého řádku, 4 z 300 od druhého). Herbář ano (0 z 300), recepty ano (3 z 300), lázně slabě (14 z 300).
-- **Kruh se najde, ale nekrokuje.** Podíl kroků o místo dopředu je nad kontrolou (0,192 proti 0,161 ± 0,013; ruka 1 0,252 proti 0,164 ± 0,016), ovšem hluboko pod kotoučem s krokem v 15 % řádků (0,29 až 0,31). Přímou úměrou mezi kontrolou a kotoučem to dělá krok asi ve 3 % řádků u všech rukou a asi v 11 % u ruky 1. A o dva řádky níž krok nepokračuje: 0,143 proti 0,143 ± 0,008, kotouč by dal 0,160 až 0,234.
-- **Délka cyklu žádná.** Převaha „dopředu“ je stejná pro tři i osm hodnot a stejná hodnota se nevrací po určitém počtu řádků, ale o dva až šest řádků níž pořád trochu častěji a nejvíc hned ob řádek. To je střídání dvou tří oblíbených začátků v odstavci, ne otáčení.
-- **Směr patří hlavně tomu, co je vidět.** Od čtvrtého řádku dál po odtržení písmena navíc směr u základu zmizí (27 z 300, po rukách 66 až 270 z 300) a u písmena samotného taky (46 z 300). U základu zbude slabý směr mezi třetím a čtvrtým řádkem (93 proti 78 ± 8, 12 z 300) a kruh nad kontrolou jen u všech rukou dohromady (0,202 proti 0,152 ± 0,011), po rukách ne (433, 1130 a 3244 pořadí z 10 080 stejně dobrých). Hluboko v odstavci směr nesou dvojice, kde jeden člen je základ bez písmena a druhý písmeno (`q` nad `y`, `q` nad `ch`, `y` nad `d`). Sedí to s E14: svislé vyhýbání se týká toho, co je na začátku řádku vidět.
+- **The direction is not a shadow of position in the paragraph.** The control that holds the composition by position gives 74 ± 10 against 131 in the manuscript, 0 of 300. In the first three lines of a paragraph, on the contrary, the whole direction is the work of position (614 against 620, 155 against 154, 65 against 61); the direction that position does not explain starts at the fourth line and holds from the seventh on (90 against 54 ± 8).
+- **By hands and sections:** hand 1 and hand 2 yes (1 and 2 of 300), hand 3 weakly (36 of 300 from the fourth line, 4 of 300 from the second). The herbal yes (0 of 300), recipes yes (3 of 300), baths weakly (14 of 300).
+- **The circle is found, but it does not step.** The share of steps one place forward is above the control (0.192 against 0.161 ± 0.013; hand 1 0.252 against 0.164 ± 0.016), but deep below a disc with a step in 15% of lines (0.29 to 0.31). By direct proportion between the control and the disc that makes a step in about 3% of lines for all hands and in about 11% for hand 1. And two lines lower the step does not continue: 0.143 against 0.143 ± 0.008, a disc would give 0.160 to 0.234.
+- **No length of cycle.** The predominance of "forward" is the same for three and for eight values and the same value does not return after a certain number of lines, but two to six lines lower still slightly more often and most right every other line. That is an alternation of two or three favourite beginnings in a paragraph, not rotation.
+- **The direction belongs mainly to what is visible.** From the fourth line on, after tearing off the extra letter, the direction for the base disappears (27 of 300, by hands 66 to 270 of 300) and for the letter itself too (46 of 300). For the base a weak direction remains between the third and fourth line (93 against 78 ± 8, 12 of 300) and the circle above the control only for all hands together (0.202 against 0.152 ± 0.011), not by hands (433, 1130 and 3244 orders of 10,080 equally good). Deep in a paragraph the direction is carried by pairs where one member is a base without a letter and the other a letter (`q` above `y`, `q` above `ch`, `y` above `d`). That agrees with E14: the vertical avoidance concerns what is visible at the beginning of a line.
 
-**Co to říká o pomůcce.** Kotouč pootáčený po řádku, který by určoval první znak, textu neodpovídá: krok by musel být v jednotkách procent řádků a nepokračuje. Odpovídá mu písař, který se při volbě začátku řádku dívá na začátek řádku nad sebou, stejný znak nezopakuje a po některých znacích sáhne raději po určitém jiném (`q` → `ch` nebo `y`, `y` → `d`, u ruky 1 `o` → `q`). Je to pravidlo oka na hotové stránce, ne stav pomůcky. Výsledek T6 v `docs/hypotezy_agenti/mechanismus.md` (stejný krok dají náhodné obliby dvojic) se tím potvrzuje z druhé strany.
+**What this says about the aid.** A disc turned by a line that would determine the first sign does not correspond to the text: the step would have to be in units of percent of lines and it does not continue. What corresponds to it is a scribe who, in choosing the beginning of a line, looks at the beginning of the line above, does not repeat the same sign and after some signs reaches rather for a certain other (`q` → `ch` or `y`, `y` → `d`, for hand 1 `o` → `q`). It is a rule of the eye on a finished page, not a state of the aid. The result of T6 in `docs/hypotezy_agenti/mechanismus.md` (the same step is given by random favourites of pairs) is thereby confirmed from the other side.
 
-## 5. Kontroly, které neprošly u testů mechanismů (T2 a T4)
+## 5. Checks that failed for the mechanism tests (T2 and T4)
 
-**Otázka.** Proč testy T2 a T4 nenašly zasazené značky a třídy ve zkratce M2, a mění se po opravě kontroly jejich závěr?
+**The question.** Why did the tests T2 and T4 not find the planted marks and classes in the shortcut M2, and does their conclusion change after the check is corrected?
 
-**Jak se měřilo.** Jádro `write` ze `scripts/archive/keyword_cipher.py` je v `scripts/archive/analysis/owed_tests.py` okopírované tak, aby u každého napsaného slova vracelo, z čeho vzniklo (slovo vstupu, zvolené jádro, zvolená koncovka, třída, jestli je to značka). Kopie píše stejný text jako originál, slovo od slova (ověřeno u latiny i italštiny). Funkce testů (`uneven`, `class_test`, `kappa`) jsou importované ze `scripts/archive/analysis/todo_mechanism.py` beze změny.
+**How it was measured.** The core `write` from `scripts/archive/keyword_cipher.py` is copied in `scripts/archive/analysis/owed_tests.py` so that for each written word it returns what it arose from (the input word, the chosen core, the chosen ending, the class, whether it is a mark). The copy writes the same text as the original, word by word (verified for Latin and Italian). The functions of the tests (`uneven`, `class_test`, `kappa`) are imported from `scripts/archive/analysis/todo_mechanism.py` unchanged.
 
-### T4: třídy koncovek
+### T4: classes of endings
 
-**Proč kontrola selhala.** Podezření, že si `t4` dopočítává „známé“ třídy jinak, než je šifra používá, se nepotvrdilo: obojí je pořadí koncovek v šabloně B modulo 5 a třídy vyjdou stejné (`ain dy ol`, `edy al l`, `y ey r`, `ar eey or`, žádná + `eedy am`). Příčiny jsou dvě jiné.
+**Why the check failed.** The suspicion that `t4` computes the "known" classes differently from how the cipher uses them was not confirmed: both are the order of endings in template B modulo 5 and the classes come out the same (`ain dy ol`, `edy al l`, `y ey r`, `ar eey or`, none + `eedy am`). The causes are two other ones.
 
-| | latina | italština |
+| | Latin | Italian |
 |---|---|---|
-| vzácných jader (2 až 6 výskytů), jak je vidí `t4` | 14 | 41 |
-| dvojic na různých arších | 111 | 171 |
-| slov vstupu na jedno vzácné jádro | 2,43 | 2,76 |
-| dvojic se stejnou skutečnou třídou | 77 % | 39 % |
-| znovu rozříznuté slovo má jádro / koncovku tak, jak je šifra zvolila | 88 % / 90 % | 92 % / 94 % |
-| totéž hledání, když se místo jádra vezme slovo vstupu: dvojic | 5314 | 3312 |
-| shoda známých tříd / nalezených tříd na odložené polovině | 1,00 / 1,00 | 1,00 / 1,00 |
+| rare cores (2 to 6 occurrences), as `t4` sees them | 14 | 41 |
+| pairs on different sheets | 111 | 171 |
+| input words per rare core | 2.43 | 2.76 |
+| pairs with the same real class | 77% | 39% |
+| a re-cut word has the core / ending as the cipher chose it | 88% / 90% | 92% / 94% |
+| the same search when instead of the core the input word is taken: pairs | 5314 | 3312 |
+| agreement of known classes / found classes on the held-out half | 1.00 / 1.00 | 1.00 / 1.00 |
 
-1. **Šifra skoro nemá vzácná jádra.** Jádro je v ní první dvě písmena slova přes zásobu 60 jader, takže každé jádro je časté. T4 pracuje jen s jádry o 2 až 6 výskytech a těch je 14 a 41; rukopis jich má na 317 až 768 dvojic.
-2. **Vzácné jádro tam není jedno heslo.** Stojí za 2,4 až 2,8 různými slovy vstupu, která mají různé poslední písmeno, tedy různou třídu. Předpoklad T4 („totéž jádro na jiném archu má stejnou třídu“) v téhle šifře neplatí, i když třídy má.
+1. **The cipher almost has no rare cores.** The core in it is the first two letters of the word over a stock of 60 cores, so every core is frequent. T4 works only with cores of 2 to 6 occurrences and there are 14 and 41 of those; the manuscript has them in 317 to 768 pairs.
+2. **A rare core there is not one keyword.** It stands for 2.4 to 2.8 different input words, which have a different last letter, so a different class. The assumption of T4 ("the same core on another sheet has the same class") does not hold in this cipher, even though it has classes.
 
-Hledání samo funguje: když se mu místo jádra dá slovo vstupu, vrátí třídy šifry přesně až na dvě sloučené (šifra jich má pět a koncovku `n` nepíše nikdy, takže hledání pěti tříd jednu spotřebuje na `n`).
+The search itself works: when it is given the input word instead of the core, it returns the classes of the cipher exactly except for two merged (the cipher has five and never writes the ending `n`, so a search for five classes uses one on `n`).
 
-**Opravená kontrola.** Tři šifry, ve kterých vzácné jádro vzniká poctivě, bez značek, a napsané slovo se řeže znovu stejně jako u rukopisu: „mixed“ a „skeleton+vowel“ z `scripts/archive/keyword_cipher.py` (jádro ze souhlásek slova, třída z poslední samohlásky) a nová „keyword“ (každé slovo vstupu má vlastní jádro, třída z posledního písmene). Čteno v režimu (b) jako v původním T4: 12 plných koncovek, třídy aspoň po dvou, čtyři třídy.
+**The corrected check.** Three ciphers in which a rare core arises honestly, without marks, and the written word is cut again in the same way as for the manuscript: "mixed" and "skeleton+vowel" from `scripts/archive/keyword_cipher.py` (the core from the consonants of the word, the class from the last vowel) and a new "keyword" (every input word has its own core, the class from the last letter). Read in mode (b) as in the original T4: 12 full endings, classes of at least two, four classes.
 
-| | dvojic | bez slučování | 4 třídy, odložená polovina | 95 % náhodných rozdělení | známé třídy | nalezené proti známým |
+| | pairs | without merging | 4 classes, held-out half | 95% of random divisions | known classes | found against known |
 |---|---|---|---|---|---|---|
-| ruka 1 | 454 | 0,30 | 0,49 | 0,38 | | |
-| ruka 2 | 317 | 0,23 | 0,38 | 0,29 | | |
-| ruka 3 | 436 | 0,23 | 0,43 | 0,30 | | |
-| keyword, latina | 5058 | 0,23 | 0,57 | 0,31 | 0,57 | 0,78 |
-| keyword, italština | 2495 | 0,35 | 0,86 | 0,47 | 0,87 | 0,78 |
-| skeleton+vowel, latina | 1292 | 0,17 | 0,32 | 0,22 | 0,34 | 0,67 |
-| skeleton+vowel, italština | 1132 | 0,13 | 0,23 | 0,18 | 0,25 | 0,24 |
-| mixed, latina | 1628 | 0,05 | 0,12 | 0,10 | 0,12 | 0,20 |
-| mixed, italština | 1520 | 0,06 | 0,13 | 0,10 | 0,13 | 0,24 |
+| hand 1 | 454 | 0.30 | 0.49 | 0.38 | | |
+| hand 2 | 317 | 0.23 | 0.38 | 0.29 | | |
+| hand 3 | 436 | 0.23 | 0.43 | 0.30 | | |
+| keyword, Latin | 5058 | 0.23 | 0.57 | 0.31 | 0.57 | 0.78 |
+| keyword, Italian | 2495 | 0.35 | 0.86 | 0.47 | 0.87 | 0.78 |
+| skeleton+vowel, Latin | 1292 | 0.17 | 0.32 | 0.22 | 0.34 | 0.67 |
+| skeleton+vowel, Italian | 1132 | 0.13 | 0.23 | 0.18 | 0.25 | 0.24 |
+| mixed, Latin | 1628 | 0.05 | 0.12 | 0.10 | 0.12 | 0.20 |
+| mixed, Italian | 1520 | 0.06 | 0.13 | 0.10 | 0.13 | 0.24 |
 
-Poslední sloupec je upravený Randův index (1 = stejné rozdělení). V režimu (a) se všemi 16 koncovkami vrátí hledání u šifry „keyword“ nad latinou třídy přesně (index 1,00).
+The last column is the adjusted Rand index (1 = the same partition). In mode (a) with all 16 endings the search returns for the cipher "keyword" over Latin the classes exactly (index 1.00).
 
-**Výsledek T4: kontrola po opravě prochází a závěr se zužuje.**
+**Result of T4: the check passes after the correction and the conclusion narrows.**
 
-- Kde je vzácné jádro jedno heslo, hledání třídy najde a shoda vyskočí z 0,23 a 0,35 na 0,57 a 0,86, tedy přesně na to, co dávají známé třídy. Rukopis má 0,38 až 0,49. Skok téhle velikosti v něm není. To původní závěr potvrzuje, teď s kontrolou, která drží.
-- Nové je, že šifra, kde jádro nese jen souhlásky ohýbaného slova, třídy má a test z nich uvidí málo: 0,23 až 0,32 proti 0,13 až 0,17 bez slučování. Stejná hesla v různých pádech mají stejné jádro a jinou poslední samohlásku. Rukopis s 0,38 až 0,49 proti 0,23 až 0,30 leží mezi touhle šifrou a šifrou „keyword“.
-- Původní věta „koncovka nenese o hesle nic a M2 se scvrkne na jádro“ je tedy silnější, než čísla unesou. Platí jen: **vyloučená je podoba M2, kde jádro je celé heslo v jednom tvaru a koncovka jeho třída.** Podobu, kde jádro je začátek ohýbaného slova a koncovka třída jeho konce, T4 nerozhodne.
-- Druhý argument původního závěru zůstává: nalezené třídy rukopisu (`al ar am ain`, `ey edy`, `eey eedy`) sdružují koncovky se stejným začátkem, ne zaměnitelné podoby jedné třídy, jak je kreslí M2.
+- Where a rare core is one keyword, the search finds the classes and the agreement jumps from 0.23 and 0.35 to 0.57 and 0.86, so exactly to what the known classes give. The manuscript has 0.38 to 0.49. A jump of this size is not in it. That confirms the original conclusion, now with a check that holds.
+- What is new is that a cipher where the core carries only the consonants of an inflected word has classes and the test sees little of them: 0.23 to 0.32 against 0.13 to 0.17 without merging. The same keywords in different cases have the same core and a different last vowel. The manuscript with 0.38 to 0.49 against 0.23 to 0.30 lies between this cipher and the cipher "keyword".
+- The original sentence "the ending carries nothing about the keyword and M2 shrinks to the core" is thus stronger than the numbers can bear. It holds only: **the form of M2 where the core is the whole keyword in one form and the ending its class is excluded.** The form where the core is the beginning of an inflected word and the ending the class of its end T4 does not decide.
+- The second argument of the original conclusion remains: the found classes of the manuscript (`al ar am ain`, `ey edy`, `eey eedy`) group endings with the same beginning, not interchangeable forms of one class, as M2 draws them.
 
-### T2: značky za běžná slova
+### T2: marks for ordinary words
 
-**Proč kontrola selhala.** T2 hledá slova, která se neřídí módou své koncovky. Značky v `scripts/archive/keyword_cipher.py` ale nejsou pevná slova: značka projde šifrou jako každé jiné slovo a koncovku jí vybere móda archu a šev.
+**Why the check failed.** T2 looks for words that do not follow the fashion of their ending. The marks in `scripts/archive/keyword_cipher.py`, however, are not fixed words: a mark goes through the cipher like any other word and its ending is chosen by the fashion of the sheet and the seam.
 
-| | latina | italština |
+| | Latin | Italian |
 |---|---|---|
-| podíl značek ve slovech | 48 % | 64 % |
-| různých napsaných podob jedné značky | 9,6 | 9,5 |
-| nejčastější podoba pokryje | 24 % | 23 % |
-| podob ze značek mezi 60 nejčastějšími slovy | 55 | 59 |
-| korelace podoby s ostatními slovy téže koncovky, značky / ostatní | +0,29 / +0,12 | +0,29 / +0,23 |
-| označeno testem | 3 | 3 |
+| share of marks in words | 48% | 64% |
+| different written forms of one mark | 9.6 | 9.5 |
+| the most frequent form covers | 24% | 23% |
+| forms from marks among the 60 most frequent words | 55 | 59 |
+| correlation of the form with the other words of the same ending, marks / others | +0.29 / +0.12 | +0.29 / +0.23 |
+| marked by the test | 3 | 3 |
 
-Značka `§a` se v latině píše `qokkdy` 502krát, `okkdy` 332krát, `qokkol` 329krát, `qokkain` 242krát. Podoby jdou s módou své koncovky víc než ostatní slova. Test je tedy najít nemůže, a to z konstrukce šifry: zadání kontroly („test musí najít právě značky“) chtělo po T2 něco, co tahle šifra neobsahuje.
+The mark `§a` is written in Latin `qokkdy` 502 times, `okkdy` 332 times, `qokkol` 329 times, `qokkain` 242 times. The forms go with the fashion of their ending more than other words. The test thus cannot find them, and that from the construction of the cipher: the assignment of the check ("the test must find exactly the marks") asked of T2 something that this cipher does not contain.
 
-**Opravená kontrola.** Každá značka je jedno pevné slovo (nejčastější slova šablony podle pořadí: `chedy`, `ain`, `qokain`, `okain`…), zbytek jde šifrou jako předtím, text zůstává v pořadí řeči. Čtyři hustoty značek nad latinou a italštinou.
+**The corrected check.** Each mark is one fixed word (the most frequent words of the template by order: `chedy`, `ain`, `qokain`, `okain`…), the rest goes through the cipher as before, the text stays in the order of speech. Four densities of marks over Latin and Italian.
 
-| značky | latina: nalezeno / pevných slov | italština | falešně označeno |
+| marks | Latin: found / fixed words | Italian | falsely marked |
 |---|---|---|---|
-| 200 nejčastějších slov jako 8 značek (47 a 61 % slov) | 3 / 8 | 2 / 8 | 0, 0 |
-| 50 nejčastějších jako 4 značky (32 a 42 %) | 0 / 4 | 2 / 4 | 0, 0 |
-| 8 nejčastějších jako 8 značek (19 a 22 %) | 1 / 8 | 1 / 8 | 0, 0 |
-| 4 nejčastější jako 4 značky (14 a 16 %) | 2 / 4 | 2 / 4 | 0, 0 |
-| žádné značky | 0 | 0 | 0, 0 |
+| the 200 most frequent words as 8 marks (47 and 61% of words) | 3 / 8 | 2 / 8 | 0, 0 |
+| the 50 most frequent as 4 marks (32 and 42%) | 0 / 4 | 2 / 4 | 0, 0 |
+| the 8 most frequent as 8 marks (19 and 22%) | 1 / 8 | 1 / 8 | 0, 0 |
+| the 4 most frequent as 4 marks (14 and 16%) | 2 / 4 | 2 / 4 | 0, 0 |
+| no marks | 0 | 0 | 0, 0 |
 
-Dohromady test najde 13 ze 48 pevných značek (27 %). Rovnoměrných je z nich 25 ze 48: běžná slova řeči, ze kterých značky vznikají, sama rovnoměrně nestojí.
+Altogether the test finds 13 of 48 fixed marks (27%). Of them 25 of 48 are even: the ordinary words of speech from which the marks arise do not themselves stand evenly.
 
-**Výsledek T2: závěr se nemění, zůstává nerozhodnuto; je ale známo proč.**
+**Result of T2: the conclusion does not change, it remains undecided; it is known why, however.**
 
-- Test má malou sílu i pro značky v té nejpříznivější podobě: pevné slovo najde v jednom případě ze čtyř. Že ruka 2 nemá žádné označené slovo, tedy proti značkám nemluví.
-- Falešně test skoro neoznačuje: 0 slov v deseti šifrových textech. Pět označených slov v ruce 3 (`chedy`, `ol`, `chckhy`, `air`, `okair`) je počet, jaký dá text se čtyřmi až osmi pevnými značkami (0 až 3 nalezené). Proti tomu stojí původní zjištění, že `gen_d` bez obsahu označí dvě slova, z toho `ol` a `chckhy`.
-- Značky, které se píšou s proměnnou koncovkou jako v `scripts/archive/keyword_cipher.py`, T2 nevidí vůbec. Tahle podoba M2 zůstává tímhle testem neověřitelná.
+- The test has low power even for marks in the most favourable form: it finds a fixed word in one case of four. That hand 2 has no marked word thus does not speak against marks.
+- It marks falsely almost never: 0 words in ten cipher texts. The five marked words in hand 3 (`chedy`, `ol`, `chckhy`, `air`, `okair`) are a number that a text with four to eight fixed marks gives (0 to 3 found). Against that stands the original finding that `gen_d` without content marks two words, of them `ol` and `chckhy`.
+- Marks that are written with a variable ending as in `scripts/archive/keyword_cipher.py` T2 does not see at all. This form of M2 remains unverifiable by this test.
 
-**Co to říká o pomůcce.** T4: pomůcka, kde jádro slova je celé heslo a koncovka jeho třída, je vyloučená; pomůcka, která z hesla bere začátek a z konce třídu, vyloučená není. T2: otázku, jestli `chedy` a `ol` v ruce 3 jsou značky za běžná slova, tenhle test neumí zavřít. Potřebovala by míru, která pevné značky najde aspoň ve třech případech ze čtyř.
+**What this says about the aid.** T4: an aid where the core of a word is the whole keyword and the ending its class is excluded; an aid that takes the beginning from the keyword and the class from the end is not excluded. T2: the question whether `chedy` and `ol` in hand 3 are marks for ordinary words this test cannot close. It would need a measure that finds fixed marks in at least three cases of four.
 
-## 6. Místo ve slově jmenované značkou, v celém rukopisu
+## 6. A place in a word named by a mark, in the whole manuscript
 
-**Otázka.** Liší se sousední řádky téhož odstavce hlavně v jedné části slova, tedy mezi řádky se změní rozložení jedné části a ostatní zůstanou?
+**The question.** Do neighbouring lines of the same paragraph differ mainly in one part of a word, that is, does the distribution of one part change between lines while the others stay?
 
-**Jak se měřilo.** Pět částí, odečtených u každého slova: začátek (`qo`, `o`, `q`, `d`, `y`, `s` nebo nic), koncový znak (`n`, `r`, `l`, `m`, `s` nebo nic, před případným posledním `y`), poslední místo (`y` nebo nic), počet `e` (0 až 3) a vysoký znak (první z `k`, `t`, `p`, `f` a jejich podob s lavicí, nebo nic). Berou se jen slova uvnitř řádku, bez prvního a posledního, a řádky, které jich mají aspoň tři. Pro každou dvojici sousedních řádků a každou část: vzdálenost rozložení části mezi oběma řádky (polovina součtu rozdílů podílů) proti téže vzdálenosti, když se slova obou řádků rozdají znovu (200krát). Z toho tři čísla:
+**How it was measured.** Five parts, read off each word: the beginning (`qo`, `o`, `q`, `d`, `y`, `s` or nothing), the final sign (`n`, `r`, `l`, `m`, `s` or nothing, before a possible last `y`), the last place (`y` or nothing), the number of `e` (0 to 3) and the gallows (the first of `k`, `t`, `p`, `f` and their forms with a bench, or nothing). Only words inside a line are taken, without the first and last, and lines that have at least three of them. For each pair of neighbouring lines and each part: the distance of the distribution of the part between the two lines (half the sum of the differences of shares) against the same distance when the words of both lines are dealt anew (200 times). From that three numbers:
 
-- kolik je vzdálenost dané části přes všechny dvojice nad rozdáním, v odchylkách;
-- u každé dvojice řádků část, která se změnila nejvíc, a druhá v pořadí, v odchylkách vlastního rozdání: když se hýbe jedna část, roste jen první číslo, když celý řádek, rostou obě;
-- korelace změn dvou různých částí přes dvojice řádků: když se hýbe vždy jen jedna část, klesá, když celý řádek, stoupá.
+- how many the distance of the given part over all pairs is above dealing, in deviations;
+- for each pair of lines the part that changed most, and the second in order, in deviations of its own dealing: when one part moves, only the first number grows, when the whole line, both grow;
+- the correlation of the changes of two different parts over pairs of lines: when always only one part moves, it falls, when the whole line, it rises.
 
-Kontrola: slova dvou řádků rozdaná znovu a změřená jako rukopis (10krát). Zasazené signály: JEDNA náhodně vybraná část horního řádku přepsaná hodnotami z jiného řádku téže ruky, v polovině slov a ve všech slovech (po 5 bězích); a CELÝ horní řádek vzatý odjinud z téže ruky (5 běhů).
+Control: the words of two lines dealt anew and measured like the manuscript (10 times). Planted signals: ONE randomly selected part of the upper line rewritten with values from another line of the same hand, in half of the words and in all words (5 runs each); and the WHOLE upper line taken from elsewhere of the same hand (5 runs).
 
-**Čísla.** Vzdálenost nad rozdáním, v odchylkách.
+**Numbers.** The distance above dealing, in deviations.
 
-| | začátek | koncový znak | poslední `y` | počet `e` | vysoký znak |
+| | beginning | final sign | last `y` | number of `e` | gallows |
 |---|---|---|---|---|---|
-| ruka 1, sousední řádky (935 dvojic) | +1,2 | +2,6 | +1,7 | +3,1 | +2,3 |
-| ruka 1, řádky ob jeden (719) | 0,0 | +4,3 | +3,0 | +2,8 | +3,6 |
-| ruka 2, sousední (970) | −1,6 | −0,6 | +0,7 | −0,8 | +3,2 |
-| ruka 2, ob jeden (819) | −2,3 | −0,2 | −0,6 | +1,2 | +2,9 |
-| ruka 3, sousední (843) | +1,4 | −0,4 | +2,6 | +1,4 | +7,7 |
-| ruka 3, ob jeden (554) | +0,3 | +0,8 | +2,2 | +2,9 | +5,8 |
-| kontrola, rozdáno znovu | 0 ± 1 | 0 ± 1 | 0 ± 1 | 0 ± 1 | 0 ± 1 |
-| jedna část ve všech slovech | +4,5 až +5,9 | +5,1 až +5,7 | +3,1 až +3,8 | +4,5 až +5,8 | +4,4 až +5,5 |
-| celý řádek odjinud | +7,4 až +9,8 | +7,7 až +10,1 | +6,0 až +8,1 | +10,4 až +14,4 | +7,1 až +10,9 |
+| hand 1, neighbouring lines (935 pairs) | +1.2 | +2.6 | +1.7 | +3.1 | +2.3 |
+| hand 1, every other line (719) | 0.0 | +4.3 | +3.0 | +2.8 | +3.6 |
+| hand 2, neighbouring (970) | −1.6 | −0.6 | +0.7 | −0.8 | +3.2 |
+| hand 2, every other (819) | −2.3 | −0.2 | −0.6 | +1.2 | +2.9 |
+| hand 3, neighbouring (843) | +1.4 | −0.4 | +2.6 | +1.4 | +7.7 |
+| hand 3, every other (554) | +0.3 | +0.8 | +2.2 | +2.9 | +5.8 |
+| control, dealt anew | 0 ± 1 | 0 ± 1 | 0 ± 1 | 0 ± 1 | 0 ± 1 |
+| one part in all words | +4.5 to +5.9 | +5.1 to +5.7 | +3.1 to +3.8 | +4.5 to +5.8 | +4.4 to +5.5 |
+| the whole line from elsewhere | +7.4 to +9.8 | +7.7 to +10.1 | +6.0 to +8.1 | +10.4 to +14.4 | +7.1 to +10.9 |
 
-Na dvojici řádků, v odchylkách vlastního rozdání.
+Per pair of lines, in deviations of its own dealing.
 
-| | nejvíc změněná část | druhá | průměr všech částí | korelace změn dvou částí |
+| | the most changed part | the second | average of all parts | correlation of the changes of two parts |
 |---|---|---|---|---|
-| ruka 1, rukopis | +1,251 | +0,516 | +0,070 | +0,078 |
-| ruka 1, kontrola | +1,143 ± 0,024 | +0,418 ± 0,015 | −0,003 ± 0,012 | +0,075 ± 0,015 |
-| ruka 1, jedna část v polovině slov | +1,220 ± 0,032 | +0,456 ± 0,025 | +0,032 ± 0,013 | +0,055 ± 0,007 |
-| ruka 1, jedna část ve všech slovech | +1,540 ± 0,033 | +0,614 ± 0,029 | +0,169 ± 0,017 | +0,017 ± 0,015 |
-| ruka 1, celý řádek odjinud | +1,654 ± 0,026 | +0,822 ± 0,021 | +0,312 ± 0,020 | +0,088 ± 0,016 |
-| ruka 2, rukopis | +1,134 | +0,420 | +0,018 | +0,179 |
-| ruka 2, kontrola | +1,106 ± 0,033 | +0,429 ± 0,022 | −0,001 ± 0,014 | +0,162 ± 0,014 |
-| ruka 2, jedna část v polovině slov | +1,210 ± 0,042 | +0,475 ± 0,023 | +0,038 ± 0,022 | +0,122 ± 0,011 |
-| ruka 2, jedna část ve všech slovech | +1,502 ± 0,016 | +0,597 ± 0,030 | +0,150 ± 0,011 | +0,073 ± 0,012 |
-| ruka 2, celý řádek odjinud | +1,513 ± 0,041 | +0,747 ± 0,031 | +0,273 ± 0,026 | +0,176 ± 0,020 |
-| ruka 3, rukopis | +1,281 | +0,547 | +0,092 | +0,179 |
-| ruka 3, kontrola | +1,143 ± 0,034 | +0,445 ± 0,023 | +0,002 ± 0,018 | +0,128 ± 0,014 |
-| ruka 3, jedna část v polovině slov | +1,270 ± 0,035 | +0,504 ± 0,035 | +0,055 ± 0,020 | +0,089 ± 0,020 |
-| ruka 3, jedna část ve všech slovech | +1,587 ± 0,019 | +0,633 ± 0,033 | +0,176 ± 0,017 | +0,046 ± 0,008 |
-| ruka 3, celý řádek odjinud | +1,651 ± 0,029 | +0,858 ± 0,018 | +0,345 ± 0,013 | +0,161 ± 0,016 |
+| hand 1, manuscript | +1.251 | +0.516 | +0.070 | +0.078 |
+| hand 1, control | +1.143 ± 0.024 | +0.418 ± 0.015 | −0.003 ± 0.012 | +0.075 ± 0.015 |
+| hand 1, one part in half of the words | +1.220 ± 0.032 | +0.456 ± 0.025 | +0.032 ± 0.013 | +0.055 ± 0.007 |
+| hand 1, one part in all words | +1.540 ± 0.033 | +0.614 ± 0.029 | +0.169 ± 0.017 | +0.017 ± 0.015 |
+| hand 1, the whole line from elsewhere | +1.654 ± 0.026 | +0.822 ± 0.021 | +0.312 ± 0.020 | +0.088 ± 0.016 |
+| hand 2, manuscript | +1.134 | +0.420 | +0.018 | +0.179 |
+| hand 2, control | +1.106 ± 0.033 | +0.429 ± 0.022 | −0.001 ± 0.014 | +0.162 ± 0.014 |
+| hand 2, one part in half of the words | +1.210 ± 0.042 | +0.475 ± 0.023 | +0.038 ± 0.022 | +0.122 ± 0.011 |
+| hand 2, one part in all words | +1.502 ± 0.016 | +0.597 ± 0.030 | +0.150 ± 0.011 | +0.073 ± 0.012 |
+| hand 2, the whole line from elsewhere | +1.513 ± 0.041 | +0.747 ± 0.031 | +0.273 ± 0.026 | +0.176 ± 0.020 |
+| hand 3, manuscript | +1.281 | +0.547 | +0.092 | +0.179 |
+| hand 3, control | +1.143 ± 0.034 | +0.445 ± 0.023 | +0.002 ± 0.018 | +0.128 ± 0.014 |
+| hand 3, one part in half of the words | +1.270 ± 0.035 | +0.504 ± 0.035 | +0.055 ± 0.020 | +0.089 ± 0.020 |
+| hand 3, one part in all words | +1.587 ± 0.019 | +0.633 ± 0.033 | +0.176 ± 0.017 | +0.046 ± 0.008 |
+| hand 3, the whole line from elsewhere | +1.651 ± 0.029 | +0.858 ± 0.018 | +0.345 ± 0.013 | +0.161 ± 0.016 |
 
-**Výsledek: neplatí.**
+**Result: does not hold.**
 
-- **Řádky se mezi sebou liší málo.** Průměrná změna části je +0,07, +0,02 a +0,09 odchylky; přepsání jedné části ve všech slovech dá +0,15 až +0,18 a cizí řádek +0,27 až +0,35. Ruka 2 se od rozdaného textu skoro neliší.
-- **Kde se liší, nehýbe se jedna část.** U ruky 1 stoupla nejvíc změněná část o 0,108 a druhá o 0,098 nad kontrolu; u ruky 3 o 0,138 a 0,102. Při změně jedné části stoupá první asi dvakrát víc než druhá (o 0,40 a 0,20), při výměně celého řádku skoro stejně (o 0,51 a 0,40). Rukopis se chová jako druhý případ. Korelace změn dvou částí je v ruce 1 stejná jako v kontrole (0,078 proti 0,075 ± 0,015), v ruce 3 vyšší (0,179 proti 0,128 ± 0,014); zasazená jedna část ji snižuje (na 0,017 a 0,046).
-- **Která část se mění nejvíc a nejmíň.** Nejvíc vysoký znak: +7,7 odchylky v ruce 3, +3,2 v ruce 2, +2,3 v ruce 1. V ruce 1 ještě počet `e` (+3,1) a koncový znak (+2,6). Nejmíň začátek slova (+1,2, −1,6, +1,4) a v rukách 2 a 3 koncový znak (−0,6 a −0,4).
-- **Síla.** Jedna část přepsaná ve všech slovech řádku je vidět jasně (průměr +0,15 až +0,18, korelace o 4 až 6 odchylek níž). Přepsaná v polovině slov je vidět jen napůl (korelace o 1 až 3 odchylky níž). Slabší jev tohoto druhu test nevyloučí.
+- **Lines differ little from each other.** The average change of a part is +0.07, +0.02 and +0.09 deviations; rewriting one part in all words gives +0.15 to +0.18 and a foreign line +0.27 to +0.35. Hand 2 hardly differs from the dealt text.
+- **Where they differ, one part does not move.** For hand 1 the most changed part rose by 0.108 and the second by 0.098 above the control; for hand 3 by 0.138 and 0.102. When one part changes, the first rises about twice as much as the second (by 0.40 and 0.20), when the whole line is exchanged, almost equally (by 0.51 and 0.40). The manuscript behaves as the second case. The correlation of the changes of two parts is in hand 1 the same as in the control (0.078 against 0.075 ± 0.015), in hand 3 higher (0.179 against 0.128 ± 0.014); a planted one part lowers it (to 0.017 and 0.046).
+- **Which part changes most and least.** Most the gallows: +7.7 deviations in hand 3, +3.2 in hand 2, +2.3 in hand 1. In hand 1 also the number of `e` (+3.1) and the final sign (+2.6). Least the beginning of a word (+1.2, −1.6, +1.4) and in hands 2 and 3 the final sign (−0.6 and −0.4).
+- **Power.** One part rewritten in all words of a line is clearly visible (average +0.15 to +0.18, the correlation 4 to 6 deviations lower). Rewritten in half of the words it is visible only by half (the correlation 1 to 3 deviations lower). A weaker phenomenon of this kind the test does not exclude.
 
-**Co to říká o pomůcce.** Mezi řádky se nepřestavuje jedno místo pomůcky. Řádek má drobnou vlastní barvu, která jde přes víc částí naráz a nejvíc sedí na vysokém znaku (v jednom řádku převládá `k`, v dalším `t`). To je známá [ozvěna](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) (stejné jádro se vrací do tří čtyř slov), ne značka, která říká, kterou částí se pohnulo. Pět značek `o r y e p` jako jména pěti částí slova nemá v běžném textu oporu.
+**What this says about the aid.** Between lines one place of the aid is not rebuilt. A line has a small colour of its own that goes through several parts at once and sits most on the gallows (in one line `k` predominates, in the next `t`). That is the known [echo](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) (the same core returns in three or four words), not a mark that says which part moved. The five marks `o r y e p` as names of five parts of a word have no support in ordinary text.
 
-## 7. Jednotlivý znak mezi slovy jako šev napsaný zvlášť
+## 7. A single sign between words as a seam written separately
 
-**Otázka.** Hraje jednotlivý znak stojící mezi slovy (v textu, ve sloupcích, v prstencích f57v) roli posledního znaku předchozího slova, tedy konce nebo nastavení bez slova?
+**The question.** Does a single sign standing between words (in the text, in columns, in the rings of f57v) play the role of the last sign of the previous word, so an end or a setting without a word?
 
-### (a) Slovo po jednoznakovém slově, v celém textu
+### (a) The word after a one-sign word, in the whole text
 
-**Jak se měřilo.** Místa, kde uvnitř řádku stojí slovo z jednoho znaku X mezi dvěma delšími slovy. Tři čtení, každé dostane bity proti běžným začátkům a koncům slov:
+**How it was measured.** Places where inside a line a word of a single sign X stands between two longer words. Three readings, each gets bits against ordinary beginnings and ends of words:
 
-- **konec bez slova:** další slovo začíná jako po slově končícím na X (řádek tabulky švu);
-- **první znak dalšího slova:** další slovo začíná tak, jak pokračují slova začínající na X (druhý znak), a X je po slově před ním pravděpodobný začátek;
-- **poslední znak slova před ním:** slovo před X končí tak, jak končí slova těsně před koncovým X (předposlední znak), a další slovo začíná jako po X.
+- **an end without a word:** the next word starts as after a word ending in X (a row of the seam table);
+- **the first sign of the next:** the next word starts as words starting with X continue (the second sign), and X is after the word before it a probable beginning;
+- **the last sign of the word before it:** the word before X ends as words end just before a final X (the penultimate sign), and the next word starts as after X.
 
-Tabulky jsou z dvojic delších slov téže ruky, jednoznaková slova v nich nejsou. Kontrola: nálepka X dána náhodným místům (200krát). Zasazené signály: stejný počet míst vyrobený podle každého čtení (slovo roztržené za prvním znakem; slovo roztržené před posledním znakem; slovo vylosované z těch, která po `-X` stojí). K tomu prostý počet: jak často je X + další slovo, nebo slovo před + X, slovo doložené v textu aspoň dvakrát, proti náhodné dvojici.
+The tables are from pairs of longer words of the same hand, one-sign words are not in them. Control: the tag X given to random places (200 times). Planted signals: the same number of places made by each reading (a word torn after the first sign; a word torn before the last sign; a word drawn from those that stand after `-X`). In addition a plain count: how often X + the next word, or the word before + X, is a word attested in the text at least twice, against a random pair.
 
-**Čísla.** Bity na místo.
+**Numbers.** Bits per place.
 
-| ruka, znak | míst | konec | první znak dalšího | poslední znak předchozího | nejlepší čtení (náskok v chybách průměru) | X + další je slovo (náhoda) | předchozí + X je slovo (náhoda) |
+| hand, sign | places | end | first sign of the next | last sign of the previous | best reading (lead in standard errors) | X + next is a word (chance) | previous + X is a word (chance) |
 |---|---|---|---|---|---|---|---|
-| 1, `s` | 146 | +0,63 | +0,47 | −2,13 | konec (0,8) | 51 % (13 %) | 12 % (11 %) |
-| 1, `y` | 51 | +0,22 | +1,20 | −2,64 | první znak (3,2) | 61 % (32 %) | 35 % (29 %) |
-| 1, `r` | 46 | +0,39 | +2,27 | +1,55 | první znak (1,8) | 30 % (7 %) | 57 % (7 %) |
-| 1, `o` | 35 | +0,90 | +1,60 | −2,47 | první znak (1,9) | 66 % (32 %) | 3 % (7 %) |
-| 1, `d` | 21 | +0,25 | +0,99 | −1,43 | první znak (1,0) | 67 % (24 %) | 10 % (7 %) |
-| 1, `l` | 16 | +0,03 | +1,47 | +1,54 | poslední znak (0,1) | 38 % (32 %) | 75 % (6 %) |
-| 2, `s` | 49 | +2,31 | +2,12 | +0,69 | konec (0,7) | 84 % (22 %) | 18 % (7 %) |
-| 2, `y` | 45 | +0,01 | −0,30 | −3,46 | konec (0,6) | 49 % (28 %) | 56 % (23 %) |
-| 2, `r` | 34 | +1,22 | +1,87 | −3,26 | první znak (2,6) | 74 % (18 %) | 18 % (5 %) |
-| 2, `o` | 27 | +0,83 | +0,05 | −0,21 | konec (1,2) | 67 % (31 %) | 7 % (6 %) |
-| 2, `l` | 22 | +0,50 | +1,58 | −3,17 | první znak (5,0) | 77 % (31 %) | 18 % (5 %) |
-| 3, `l` | 86 | +0,70 | +1,93 | −1,31 | první znak (5,4) | 60 % (26 %) | 33 % (5 %) |
-| 3, `y` | 43 | −0,03 | −1,07 | −4,94 | konec (2,2) | 42 % (23 %) | 30 % (19 %) |
-| 3, `r` | 29 | +1,20 | +2,75 | −1,21 | první znak (5,7) | 66 % (14 %) | 31 % (4 %) |
-| 3, `o` | 26 | +0,20 | +0,37 | −2,95 | první znak (0,3) | 62 % (27 %) | 0 % (4 %) |
-| 3, `s` | 25 | +1,53 | +1,80 | +0,10 | první znak (1,2) | 80 % (20 %) | 20 % (8 %) |
+| 1, `s` | 146 | +0.63 | +0.47 | −2.13 | end (0.8) | 51% (13%) | 12% (11%) |
+| 1, `y` | 51 | +0.22 | +1.20 | −2.64 | first sign (3.2) | 61% (32%) | 35% (29%) |
+| 1, `r` | 46 | +0.39 | +2.27 | +1.55 | first sign (1.8) | 30% (7%) | 57% (7%) |
+| 1, `o` | 35 | +0.90 | +1.60 | −2.47 | first sign (1.9) | 66% (32%) | 3% (7%) |
+| 1, `d` | 21 | +0.25 | +0.99 | −1.43 | first sign (1.0) | 67% (24%) | 10% (7%) |
+| 1, `l` | 16 | +0.03 | +1.47 | +1.54 | last sign (0.1) | 38% (32%) | 75% (6%) |
+| 2, `s` | 49 | +2.31 | +2.12 | +0.69 | end (0.7) | 84% (22%) | 18% (7%) |
+| 2, `y` | 45 | +0.01 | −0.30 | −3.46 | end (0.6) | 49% (28%) | 56% (23%) |
+| 2, `r` | 34 | +1.22 | +1.87 | −3.26 | first sign (2.6) | 74% (18%) | 18% (5%) |
+| 2, `o` | 27 | +0.83 | +0.05 | −0.21 | end (1.2) | 67% (31%) | 7% (6%) |
+| 2, `l` | 22 | +0.50 | +1.58 | −3.17 | first sign (5.0) | 77% (31%) | 18% (5%) |
+| 3, `l` | 86 | +0.70 | +1.93 | −1.31 | first sign (5.4) | 60% (26%) | 33% (5%) |
+| 3, `y` | 43 | −0.03 | −1.07 | −4.94 | end (2.2) | 42% (23%) | 30% (19%) |
+| 3, `r` | 29 | +1.20 | +2.75 | −1.21 | first sign (5.7) | 66% (14%) | 31% (4%) |
+| 3, `o` | 26 | +0.20 | +0.37 | −2.95 | first sign (0.3) | 62% (27%) | 0% (4%) |
+| 3, `s` | 25 | +1.53 | +1.80 | +0.10 | first sign (1.2) | 80% (20%) | 20% (8%) |
 
-- Nálepka na náhodných místech dá čísla kolem nuly nebo záporná (konec −1,0 až +0,2; první znak −2,8 až +0,1; poslední znak −6,2 až −1,2).
-- Zasazené signály: každé ze tří čtení se u každého znaku pozná v 98 až 100 bězích ze 100. Jak vypadá jejich trojice čísel (ruka 2, `s`): zasazený konec +0,87 / +0,07 / −1,96; zasazený první znak +1,65 / +2,39 / −1,15; zasazený poslední znak +0,85 / −3,34 / +7,02. Rukopis má +2,31 / +2,12 / +0,69.
-- Po osamělém `y` začíná další slovo: ruka 1 `k` 47 %, `t` 18 %, `ch` 14 %; ruka 2 `k` 18 %, `ch` 13 %, `t` 13 %, `q` 13 %; ruka 3 `ch` 21 %, `o` 14 %, `q` 12 %. Po delším slově na `-y`: `q` 15 % (ruka 1), 34 % (ruka 2), 32 % (ruka 3). Druhý znak slov začínajících na `y`: `k` 33 až 38 %, `t` 27 až 36 %.
-- Po osamělém `s` začíná další slovo na `a` v 86 % (ruka 2) a 76 % (ruka 3); po delším slově na `-s` ve 35 a 41 %; druhý znak slov na `s-` je `a` v 52 a 66 %.
+- The tag on random places gives numbers around zero or negative (end −1.0 to +0.2; first sign −2.8 to +0.1; last sign −6.2 to −1.2).
+- Planted signals: each of the three readings is recognized for every sign in 98 to 100 runs of 100. What their triple of numbers looks like (hand 2, `s`): a planted end +0.87 / +0.07 / −1.96; a planted first sign +1.65 / +2.39 / −1.15; a planted last sign +0.85 / −3.34 / +7.02. The manuscript has +2.31 / +2.12 / +0.69.
+- After a lone `y` the next word starts: hand 1 `k` 47%, `t` 18%, `ch` 14%; hand 2 `k` 18%, `ch` 13%, `t` 13%, `q` 13%; hand 3 `ch` 21%, `o` 14%, `q` 12%. After a longer word on `-y`: `q` 15% (hand 1), 34% (hand 2), 32% (hand 3). The second sign of words starting with `y`: `k` 33 to 38%, `t` 27 to 36%.
+- After a lone `s` the next word starts with `a` in 86% (hand 2) and 76% (hand 3); after a longer word on `-s` in 35 and 41%; the second sign of words on `s-` is `a` in 52 and 66%.
 
-### (b) Které znaky stojí samostatně
+### (b) Which signs stand alone
 
-**Jak se měřilo.** Rozložení znaků na devíti místech proti rozložení posledních znaků, prvních znaků a všech znaků delších slov odstavcového textu (ruce 1 až 3) a proti rozložení osamělých znaků v textu. Vzdálenost je polovina součtu rozdílů podílů (0 = stejné, 1 = nic společného). U malého počtu znaků vyjde vzdálenost velká i tehdy, když jsou z daného rozložení opravdu losované; ta hodnota je v závorce.
+**How it was measured.** The distribution of signs in nine places against the distribution of last signs, first signs and all signs of longer words of paragraph text (hands 1 to 3) and against the distribution of lone signs in the text. The distance is half the sum of the differences of shares (0 = the same, 1 = nothing in common). With a small number of signs the distance comes out large even when they are really drawn from the given distribution; that value is in brackets.
 
-Poslední znak delšího slova: `y` 41 %, `n` 17 %, `l` 16 %, `r` 15 %, `o` 3 %, `m` 3 %, `s` 2 %, `d` 2 %. První znak: `o` 21 %, `ch` 17 %, `q` 16 %, `d` 10 %, `sh` 9 %.
+The last sign of a longer word: `y` 41%, `n` 17%, `l` 16%, `r` 15%, `o` 3%, `m` 3%, `s` 2%, `d` 2%. The first sign: `o` 21%, `ch` 17%, `q` 16%, `d` 10%, `sh` 9%.
 
-| místo | znaků | k posledním znakům | k prvním znakům | ke všem znakům | k osamělým v textu | `n`: je (čekáno z konců) | `q`: je (čekáno ze začátků) | nejčastější |
+| place | signs | to last signs | to first signs | to all signs | to the lone in the text | `n`: is (expected from the ends) | `q`: is (expected from the beginnings) | most frequent |
 |---|---|---|---|---|---|---|---|---|
-| jednoznaková slova v textu | 1086 | 0,42 (0,03) | 0,66 (0,04) | 0,55 (0,05) | | 3 (188,5) | 0 (172,2) | `s` 27 %, `y` 22 %, `l` 15 %, `o` 13 %, `r` 12 %, `d` 4 % |
-| písmeno navíc prvního slova řádku | 1735 | 0,67 (0,02) | 0,49 (0,03) | 0,52 (0,04) | 0,39 (0,03) | 0 (301,2) | 137 (275,1) | `y` 22 %, `s` 19 %, `d` 17 %, `t` 9 %, `o` 9 %, `q` 8 % |
-| sloupec f49v | 26 | 0,62 (0,19) | 0,71 (0,27) | 0,50 (0,31) | 0,49 (0,22) | 0 (4,5) | 0 (4,1) | `y`, `e`, `p`, `o`, `r`, `@140;` |
-| sloupec f66r | 34 | 0,75 (0,17) | 0,54 (0,23) | 0,53 (0,27) | 0,57 (0,20) | 0 (5,9) | 0 (5,4) | `o`, `p`, `y`, `d`, `x` |
-| sloupec f76r | 9 | 0,71 (0,30) | 0,57 (0,45) | 0,60 (0,52) | 0,35 (0,33) | 0 (1,6) | 1 (1,4) | `s` třikrát, `d`, `q`, `o`, `l`, `k`, `r` |
-| f57v, prstenec 1 | 21 | 0,64 (0,21) | 0,45 (0,30) | 0,43 (0,35) | 0,41 (0,24) | 0 (3,6) | 0 (3,3) | `o` 4, `v`, `y`, `d`, `l`, `s`, `r` po 2 |
-| f57v, prstenec 3 | 11 | 0,75 (0,28) | 0,49 (0,40) | 0,48 (0,48) | 0,54 (0,31) | 0 (1,9) | 0 (1,7) | `o` 2, ostatní po 1 |
-| f57v, prstenec 4 | 28 | 0,56 (0,18) | 0,62 (0,27) | 0,55 (0,29) | 0,43 (0,21) | 0 (4,9) | 0 (4,4) | `l` 5, `r`, `s` po 3 |
-| f57v, prstenec 2 (řada) | 68 | 0,69 (0,12) | 0,71 (0,17) | 0,61 (0,20) | 0,65 (0,14) | 0 (11,8) | 0 (10,8) | 17 značek po čtyřech |
+| one-sign words in the text | 1086 | 0.42 (0.03) | 0.66 (0.04) | 0.55 (0.05) | | 3 (188.5) | 0 (172.2) | `s` 27%, `y` 22%, `l` 15%, `o` 13%, `r` 12%, `d` 4% |
+| the extra letter of the first word of a line | 1735 | 0.67 (0.02) | 0.49 (0.03) | 0.52 (0.04) | 0.39 (0.03) | 0 (301.2) | 137 (275.1) | `y` 22%, `s` 19%, `d` 17%, `t` 9%, `o` 9%, `q` 8% |
+| the column of f49v | 26 | 0.62 (0.19) | 0.71 (0.27) | 0.50 (0.31) | 0.49 (0.22) | 0 (4.5) | 0 (4.1) | `y`, `e`, `p`, `o`, `r`, `@140;` |
+| the column of f66r | 34 | 0.75 (0.17) | 0.54 (0.23) | 0.53 (0.27) | 0.57 (0.20) | 0 (5.9) | 0 (5.4) | `o`, `p`, `y`, `d`, `x` |
+| the column of f76r | 9 | 0.71 (0.30) | 0.57 (0.45) | 0.60 (0.52) | 0.35 (0.33) | 0 (1.6) | 1 (1.4) | `s` three times, `d`, `q`, `o`, `l`, `k`, `r` |
+| f57v, ring 1 | 21 | 0.64 (0.21) | 0.45 (0.30) | 0.43 (0.35) | 0.41 (0.24) | 0 (3.6) | 0 (3.3) | `o` 4, `v`, `y`, `d`, `l`, `s`, `r` 2 each |
+| f57v, ring 3 | 11 | 0.75 (0.28) | 0.49 (0.40) | 0.48 (0.48) | 0.54 (0.31) | 0 (1.9) | 0 (1.7) | `o` 2, the others 1 each |
+| f57v, ring 4 | 28 | 0.56 (0.18) | 0.62 (0.27) | 0.55 (0.29) | 0.43 (0.21) | 0 (4.9) | 0 (4.4) | `l` 5, `r`, `s` 3 each |
+| f57v, ring 2 (row) | 68 | 0.69 (0.12) | 0.71 (0.17) | 0.61 (0.20) | 0.65 (0.14) | 0 (11.8) | 0 (10.8) | 17 marks four times each |
 
-V řádku „písmeno navíc“ je kritérium bez omezení na čtyři písmena, proto je v něm i `t` a `q`.
+In the row "the extra letter" the criterion is without the limitation to four letters, which is why `t` and `q` are in it too.
 
-### (c) f57v: skupina znaků a slovo
+### (c) f57v: a group of signs and a word
 
-**Jak se měřilo.** Dvacet položek z `data/f57v_polozky.tsv` (jeden až tři znaky a za nimi slovo). Poslední znak skupiny proti prvnímu znaku slova, stejným postupem jako v testu 1: bity z řádku tabulky švu, slova zamíchaná mezi položkami, zasazený signál. Řádek tabulky má jen 11 položek (tabulka z ruky 1) nebo 13 (ruce 1 až 3); zbylé končí vzácným znakem (`v`, `x`, `g`, `@172;`).
+**How it was measured.** Twenty items from `data/f57v_polozky.tsv` (one to three signs and a word after them). The last sign of the group against the first sign of the word, by the same procedure as in test 1: bits from the row of the seam table, words shuffled among the items, a planted signal. A row of the table is available for only 11 items (the table from hand 1) or 13 (hands 1 to 3); the rest end in a rare sign (`v`, `x`, `g`, `@172;`).
 
-![f57v, kruhy; druhý prstenec zvenku je řada jednotlivých znaků](../../images/cisla/f57v_kruhy.jpg)
+![f57v, circles; the second ring from the outside is a row of single signs](../../images/cisla/f57v_kruhy.jpg)
 
-| tabulka | položek | vlastní znak | zamícháno | p | jiný řádek tabulky | zasazený signál | poznáno v |
+| table | items | own sign | shuffled | p | another row of the table | planted signal | recognized in |
 |---|---|---|---|---|---|---|---|
-| ruka 1 | 11 | +6,07 | −3,68 ± 3,75 | 0,004 | −5,09 ± 2,92 (0 z 5000) | +2,11 ± 2,50 | 47 % |
-| ruce 1 až 3 | 13 | +9,23 | −3,84 ± 3,44 | 0,0002 | −4,64 ± 3,95 (0 z 5000) | +3,82 ± 3,20 | 81 % |
+| hand 1 | 11 | +6.07 | −3.68 ± 3.75 | 0.004 | −5.09 ± 2.92 (0 of 5000) | +2.11 ± 2.50 | 47% |
+| hands 1 to 3 | 13 | +9.23 | −3.84 ± 3.44 | 0.0002 | −4.64 ± 3.95 (0 of 5000) | +3.82 ± 3.20 | 81% |
 
-Po znacích (ruka 1): `o` před `rkedam` a `lkeeol` +6,29; `s` před `aiin` +2,12; `r` před `opaiin` a `okeey` +0,65; `y` před `daiir`, `chedaiin`, `soeos` +0,22; `l` před `shkeal` +0,11; `d` před `soefchees` a `okeeod` −3,33. V tabulce z rukou 1 až 3 k tomu `k` před `eeety` a `sher` +2,79.
+By signs (hand 1): `o` before `rkedam` and `lkeeol` +6.29; `s` before `aiin` +2.12; `r` before `opaiin` and `okeey` +0.65; `y` before `daiir`, `chedaiin`, `soeos` +0.22; `l` before `shkeal` +0.11; `d` before `soefchees` and `okeeod` −3.33. In the table from hands 1 to 3 in addition `k` before `eeety` and `sher` +2.79.
 
-### (d) f57v: dvojice znaků před slovem
+### (d) f57v: a pair of signs before a word
 
-**Jak se měřilo.** Sousední znaky ve skupinách (`o d` dvakrát, `s y` dvakrát, `d o`, `o l`, `o k`, `l o`; `p o`, `a r`, `l g`, `v r` mají první znak, kterým končí méně než 100 slov, a nepočítají se). U každé dvojice: kolikrát stojí jako poslední znak slova a první znak dalšího (hranice), kolikrát jako sousedé uvnitř slova, a zdvih (kolikrát víc, než kdyby se oba znaky potkávaly náhodně). Kontrola: druhé znaky zamíchané mezi dvojicemi (2000krát).
+**How it was measured.** Neighbouring signs in groups (`o d` twice, `s y` twice, `d o`, `o l`, `o k`, `l o`; `p o`, `a r`, `l g`, `v r` have a first sign with which fewer than 100 words end and are not counted). For each pair: how many times it stands as the last sign of a word and the first sign of the next (a boundary), how many times as neighbours inside a word, and the lift (how many times more than if the two signs met randomly). Control: the second signs shuffled among the pairs (2000 times).
 
-| dvojice | jako hranice slov | zdvih | pořadí mezi 268 druhy hranic | podíl všech hranic | uvnitř slova | zdvih | slov začíná touhle dvojicí | slov jí končí |
+| pair | as a word boundary | lift | rank among 268 kinds of boundary | share of all boundaries | inside a word | lift | words starting with this pair | words ending with it |
 |---|---|---|---|---|---|---|---|---|
-| `o d` | 108 ze 761 slov na `-o` | 1,61 | 38. | 0,40 % | 1802 | 1,24 | 0,69 % | 0,57 % |
-| `s y` | 33 z 623 | 1,74 | 68. | 0,12 % | 92 | 0,70 | 0,02 % | 0,18 % |
-| `d o` | 77 z 374 | 0,93 | 47. | 0,28 % | 417 | 0,30 | 0,94 % | 0,04 % |
-| `o l` | 102 ze 761 | 3,34 | 40. | 0,37 % | 4926 | 3,51 | 3,23 % | 9,01 % |
-| `o k` | 76 ze 761 | 3,01 | 48. | 0,28 % | 5298 | 3,83 | 6,65 % | 0,09 % |
-| `l o` | 870 ze 4446 | 0,88 | 10. | 3,20 % | 476 | 0,95 | 0,50 % | 0,09 % |
+| `o d` | 108 of 761 words on `-o` | 1.61 | 38th | 0.40% | 1802 | 1.24 | 0.69% | 0.57% |
+| `s y` | 33 of 623 | 1.74 | 68th | 0.12% | 92 | 0.70 | 0.02% | 0.18% |
+| `d o` | 77 of 374 | 0.93 | 47th | 0.28% | 417 | 0.30 | 0.94% | 0.04% |
+| `o l` | 102 of 761 | 3.34 | 40th | 0.37% | 4926 | 3.51 | 3.23% | 9.01% |
+| `o k` | 76 of 761 | 3.01 | 48th | 0.28% | 5298 | 3.83 | 6.65% | 0.09% |
+| `l o` | 870 of 4446 | 0.88 | 10th | 3.20% | 476 | 0.95 | 0.50% | 0.09% |
 
-- Průměrný dvojkový logaritmus zdvihu osmi dvojic jako hranice: +0,75; druhé znaky zamíchané −0,04 ± 0,36; aspoň tolik ve 13 z 2000. Uvnitř slova: +0,19 proti −1,54 ± 0,95; v 76 z 2000.
-- Šest různých dvojic dohromady dělá 4,7 % všech hranic mezi delšími slovy. Šest nejčastějších druhů hranic dělá 39,3 %; šest náhodně vybraných druhů 2,2 % ± 2,9 %.
-- Mezi 32 znaky všech skupin není žádné `n`; kdyby to byly konce slov, čekalo by se 5,6.
+- The average binary logarithm of the lift of the eight pairs as a boundary: +0.75; second signs shuffled −0.04 ± 0.36; at least as much in 13 of 2000. Inside a word: +0.19 against −1.54 ± 0.95; in 76 of 2000.
+- Six different pairs together make 4.7% of all boundaries between longer words. The six most frequent kinds of boundary make 39.3%; six randomly selected kinds 2.2% ± 2.9%.
+- Among the 32 signs of all groups there is no `n`; if they were word ends, 5.6 would be expected.
 
-**Výsledek: neplatí. Jednotlivý znak není konec bez slova; většinou je to odtržený první znak dalšího slova.**
+**Result: does not hold. A single sign is not an end without a word; mostly it is a torn-off first sign of the next word.**
 
-- **(a) Po znacích.** `r` a `l` v rukách 2 a 3: první znak dalšího slova, s náskokem 2,6 až 5,7 chyby průměru (`l chedy` = `lchedy`, `r aiin` = `raiin`); spojení s dalším slovem dá doložené slovo v 60 až 77 % proti 14 až 31 % u náhodné dvojice. `y`, `o`, `d` v ruce 1: první znak dalšího slova (náskok 3,2, 1,9 a 1,0). `r` a `l` v ruce 1: spíš odtržený konec slova před ním (`cho l` = `chol`); slovo vznikne v 57 a 75 % proti 7 a 6 %. `s`: čtení „konec“ a „první znak“ od sebe nejdou oddělit (náskok 0,7 až 1,2), protože po `s` přijde `a` nebo `o` v obou tabulkách; spojení `s` s dalším slovem ale dá slovo v 51, 84 a 80 % proti 13 až 22 %, což mluví pro první znak. `y` v rukách 2 a 3: nesedí žádné čtení (všechna čísla kolem nuly nebo záporná).
-- **Rozhodující číslo pro hypotézu:** po osamělém `y` přijde `q-` ve 12 až 13 % (ruce 2 a 3), po slově končícím na `-y` ve 32 až 34 %. Osamělé `y` tedy šev nespouští.
-- **(b) Které znaky.** Samostatně stojí `s`, `y`, `l`, `o`, `r`, `d`. Není to vzorek konců slov: `y` má 22 % místo 41 % a `n` chybí (3 z 1086, čekalo by se 188). Není to ani vzorek začátků: chybí `q` a `ch`. Všechna místa (písmeno navíc, sloupce, prstence) jsou blíž osamělým znakům v textu nebo všem znakům než koncům slov; sloupec f76r je od osamělých znaků v textu k nerozeznání (0,35 proti 0,33 čekaným). `n` nestojí ve sloupcích a prstencích ani jednou ze 197 znaků.
-- **(c) [Položky f57v](rada_znacek.md#f57v-znacky-po-dvou-a-za-nimi-slovo).** Vazba mezi posledním znakem skupiny a začátkem slova je (p 0,004 a 0,0002), ale je silnější, než by dal šev sám (+6,07 proti +2,11 ± 2,50), a nesou ji `o` před `l…` a `r…`, `s` před `aiin`, `k` před `eeety`: znak a slovo se čtou jako jedno slovo. `y`, hlavní znak švu, dává +0,22 ze tří položek a `q-` po něm nestojí ani jednou. Síla testu je jen 47 a 81 %.
-- **(d) Dvojice.** Jsou to znaky, které se k sobě hodí (zdvih nad zamíchání, 13 z 2000), ovšem stejně tak uvnitř slova (`ol`, `ok`, `od`) jako přes mezeru. Jako hranice slov jsou řídké: kromě `l o` (desátý nejčastější druh hranice) stojí na 38. až 68. místě a nejčastější švy textu (`-y` a `q-`, `-n` a `o-`) mezi nimi nejsou vůbec.
+- **(a) By signs.** `r` and `l` in hands 2 and 3: the first sign of the next word, with a lead of 2.6 to 5.7 standard errors (`l chedy` = `lchedy`, `r aiin` = `raiin`); joining with the next word gives an attested word in 60 to 77% against 14 to 31% for a random pair. `y`, `o`, `d` in hand 1: the first sign of the next word (lead 3.2, 1.9 and 1.0). `r` and `l` in hand 1: rather a torn-off end of the word before it (`cho l` = `chol`); a word arises in 57 and 75% against 7 and 6%. `s`: the readings "end" and "first sign" cannot be separated (lead 0.7 to 1.2), because after `s` comes `a` or `o` in both tables; joining `s` with the next word, however, gives a word in 51, 84 and 80% against 13 to 22%, which speaks for the first sign. `y` in hands 2 and 3: no reading fits (all numbers around zero or negative).
+- **The decisive number for the hypothesis:** after a lone `y` comes `q-` in 12 to 13% (hands 2 and 3), after a word ending in `-y` in 32 to 34%. So a lone `y` does not trigger the seam.
+- **(b) Which signs.** `s`, `y`, `l`, `o`, `r`, `d` stand alone. It is not a sample of word ends: `y` has 22% instead of 41% and `n` is missing (3 of 1086, 188 would be expected). Nor is it a sample of beginnings: `q` and `ch` are missing. All places (the extra letter, columns, rings) are closer to the lone signs in the text or to all signs than to word ends; the column of f76r is indistinguishable from the lone signs in the text (0.35 against 0.33 expected). `n` does not stand in columns and rings even once of 197 signs.
+- **(c) [The items of f57v](rada_znacek.md#f57v-znacky-po-dvou-a-za-nimi-slovo).** There is a link between the last sign of a group and the beginning of a word (p 0.004 and 0.0002), but it is stronger than the seam alone would give (+6.07 against +2.11 ± 2.50), and it is carried by `o` before `l…` and `r…`, `s` before `aiin`, `k` before `eeety`: the sign and the word are read as one word. `y`, the main sign of the seam, gives +0.22 from three items and `q-` does not stand after it even once. The power of the test is only 47 and 81%.
+- **(d) Pairs.** They are signs that go together (lift above shuffling, 13 of 2000), but just as much inside a word (`ol`, `ok`, `od`) as across a space. As word boundaries they are sparse: except `l o` (the tenth most frequent kind of boundary) they stand at the 38th to 68th place and the most frequent seams of the text (`-y` and `q-`, `-n` and `o-`) are not among them at all.
 
-**Co to říká o pomůcce.** Jednotlivý znak není nastavení, které by řídilo další slovo jako konec slova před ním. Je to kus slova napsaný s mezerou, nejčastěji jeho první znak. Sada znaků, které takhle stojí (`s`, `y`, `l`, `o`, `r`, `d`), je stejná v textu, na začátku řádku i na okrajích a není to sada konců slov, protože v ní chybí `n`. Pro konstrukci stroje z toho plyne jedna věc: slovo má vpředu odnímatelný kus o jednom znaku, který se dá napsat zvlášť, vynechat nebo vyměnit, a zbytek je pořád běžné slovo. Stroj, který by šev zapisoval jako samostatnou značku, by musel občas zapsat i `n`, a to rukopis nedělá.
+**What this says about the aid.** A single sign is not a setting that would govern the next word as the end of the word before it. It is a piece of a word written with a space, most often its first sign. The set of signs that stand so (`s`, `y`, `l`, `o`, `r`, `d`) is the same in the text, at the beginning of a line and at the margins and it is not a set of word ends, because `n` is missing in it. For the construction of a machine one thing follows: a word has at the front a detachable piece of one sign that can be written separately, omitted or exchanged, and the rest is still an ordinary word. A machine that wrote the seam as a separate mark would have to occasionally write `n` too, and the manuscript does not do that.
 
-## Čím si nejsem jistý
+## What I am not sure about
 
-- **Test 1, f76r.** Nízké p (0,003 až 0,049) stojí na sedmi až osmi řádcích a na tom, kam padly tři řádky začínající na `q`. Počítám to jako nerozhodnuto, ne jako nic. Při čtení skenu by stálo za to ověřit, ke kterému řádku značky na f76r patří.
-- **Test 1, značky `p` a `k`.** Devět z 26 řádků f49v test neposoudí, protože na `p`, `k` a oblouček slova nekončí. Hypotéza „značka jako konec slova“ je pro ně bezobsažná, ne vyvrácená.
-- **Test 2.** Rozdělení na „`s` a `o` sedí, `y` a `d` ne“ čtu jako odtržený první znak, ne jako šev. Rozhodl to až test 7; z testu 2 samotného to neplyne.
-- **Test 3.** Míra je vzájemná informace nad zamícháním uvnitř stránky, ne odložený zisk jako ve `docs/FAKTA.md`. Čísla uvnitř řádku (0,09 až 0,26 bitu) proto nejsou přímo srovnatelná s řádky D a E; u ruky 1 vychází víc než „skoro nic“.
-- **Test 4.** Přepočet na „krok ve 3 % a 11 % řádků“ je přímá úměra mezi dvěma kontrolami, ne měření. U ruky 1 se na obou polovinách stránek našlo stejné pořadí `o q ch d sh s t y` a 5 z 10 080 pořadí je stejně dobrých; to je nejsilnější číslo pro kruh v celém testu a vyvrací ho jen to, že o dva řádky níž krok nepokračuje (0,148 proti 0,145 ± 0,015).
-- **Test 4, kontrola podle polohy.** Míchá mezi řádky téže ruky, ne téže stránky. Obliba určitého začátku na stránce nebo v odstavci v ní není držená; proto je návrat stejné hodnoty o dva až šest řádků níž nad kontrolou.
-- **Test 5, T4.** Šifra „keyword“ je moje, ne z projektu, a její jádra se po slepení dvou kusů občas shodnou u různých slov (proto známé třídy dávají u latiny 0,57, ne 1). Jako strop pro „jádro = heslo“ je tedy spíš nízká. Šifry nad ohýbaným textem jsem zkoušel jen dvě a jen nad dvěma texty.
-- **Test 5, T2.** Síla 13 ze 48 je z osmi textů. Značky jsem vzal jako nejčastější slova šablony; s jinými pevnými slovy může vyjít jinak.
-- **Test 6.** Části jsou odečtené jednoduchým pravidlem u každého slova, ne řezem ze `scripts/archive/analysis/slot_rings.py`, který na část slov nesedí. V první verzi skriptu s tím řezem vyšlo totéž (vysoký znak v ruce 3 nejvíc), jen na méně dvojicích; ta verze ve výpisu není. Slabou změnu jedné části (v polovině slov řádku) test spolehlivě nevidí.
-- **Test 7 (a).** Čtení „první znak“ a „poslední znak“ si u `r` a `l` v ruce 1 půjčují stejný doklad (slovo před končí na `o`). U `s` čtení neoddělím vůbec. Mezery beru jisté i nejisté stejně; velká část osamělých znaků stojí právě u nejistých mezer, a tam je „odtržený kus slova“ skoro totéž co „přepisovatel si nebyl jistý mezerou“.
-- **Test 7 (c), (d).** Dvacet položek a osm dvojic. Výsledek (c) je průkazný, jeho výklad jako „znak a slovo je jedno slovo“ stojí na pěti položkách.
+- **Test 1, f76r.** The low p (0.003 to 0.049) stands on seven to eight lines and on where three lines starting with `q` fell. I count it as undecided, not as nothing. When reading the scan it would be worth verifying to which line the marks on f76r belong.
+- **Test 1, the marks `p` and `k`.** Nine of 26 lines of f49v the test cannot judge, because no words end in `p`, `k` and the small arc. The hypothesis "a mark as a word end" is empty for them, not refuted.
+- **Test 2.** The division into "`s` and `o` fit, `y` and `d` do not" I read as a torn-off first sign, not as a seam. It was decided only by test 7; from test 2 alone it does not follow.
+- **Test 3.** The measure is mutual information above shuffling inside a page, not a held-out gain as in `docs/FAKTA.md`. The numbers inside a line (0.09 to 0.26 bit) are therefore not directly comparable with the lines D and E; for hand 1 it comes out more than "almost nothing".
+- **Test 4.** The conversion to "a step in 3% and 11% of lines" is a direct proportion between two controls, not a measurement. For hand 1 the same order `o q ch d sh s t y` was found on both halves of pages and 5 of 10,080 orders are equally good; that is the strongest number for the circle in the whole test and it is refuted only by the fact that two lines lower the step does not continue (0.148 against 0.145 ± 0.015).
+- **Test 4, the control by position.** It shuffles among lines of the same hand, not the same page. A favourite of a certain beginning on a page or in a paragraph is not held in it; that is why the return of the same value two to six lines lower is above the control.
+- **Test 5, T4.** The cipher "keyword" is mine, not from the project, and its cores after gluing two pieces occasionally coincide for different words (that is why the known classes give for Latin 0.57, not 1). As a ceiling for "core = keyword" it is thus rather low. Ciphers over inflected text I tried only two and only over two texts.
+- **Test 5, T2.** The power of 13 of 48 is from eight texts. I took the marks as the most frequent words of the template; with other fixed words it may come out differently.
+- **Test 6.** The parts are read off by a simple rule at each word, not by the cut from `scripts/archive/analysis/slot_rings.py`, which does not fit a part of the words. In the first version of the script with that cut the same came out (the gallows in hand 3 most), only on fewer pairs; that version is not in the output. A weak change of one part (in half of the words of a line) the test does not see reliably.
+- **Test 7 (a).** The readings "first sign" and "last sign" borrow the same evidence for `r` and `l` in hand 1 (the word before ends in `o`). For `s` I do not separate the readings at all. I take certain and uncertain spaces equally; a large part of the lone signs stands exactly at uncertain spaces, and there "a torn-off piece of a word" is almost the same as "the transcriber was not sure about the space".
+- **Test 7 (c), (d).** Twenty items and eight pairs. The result of (c) is conclusive, its interpretation as "the sign and the word are one word" stands on five items.
