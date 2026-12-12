@@ -1,275 +1,275 @@
-# Je to sanskrt zapsaný zvláštním písmem? Srovnání tvarů očima
+# Is it Sanskrit written in a special script? A comparison of shapes by eye
 
-*Pozorování, 4. 10. 2026. Otázka RemoteFox: „Nemůže to být sanskrt zapsaný zvláštním písmem? Stáhni si sanskrtské texty z té doby a vizuálně porovnej abecedy; ne skriptem, ale že se na to fakt podíváš. Některé věci mi přijdou trochu podobné.“*
+*Observation, 4 Oct 2026. RemoteFox's question: "Couldn't it be Sanskrit written in a special script? Download Sanskrit texts from that period and compare the alphabets visually; not with a script, but really look at them. Some things look a bit similar to me."*
 
-Tohle je čtení očima, ne měření. Stáhla jsem tabulky znaků a snímky rukopisných listů pro písma, kterými se ve 14. a 15. století psal sanskrt a příbuzné jazyky, vyřízla jsem si znaky rukopisu ze skenů `data/scans/f1r.jpg` a `data/scans/f103r.jpg` a prošla jsem je znak po znaku. Každý obrázek jsem si prohlédla. Dokument se týká **jen tvarů a stavby písma**; statistika jazyka (šev, pořadí slov) je jinde.
+This is a reading by eye, not a measurement. I downloaded character tables and images of manuscript folios for the scripts in which Sanskrit and related languages were written in the 14th and 15th centuries, cut the signs of the manuscript out of the scans `data/scans/f1r.jpg` and `data/scans/f103r.jpg`, and went through them sign by sign. I looked at every image. The document concerns **only shapes and the construction of the script**; the statistics of the language (seam, word order) are elsewhere.
 
-## Krátce
+## In brief
 
-- **Žádné z indických písem, která jsem viděla, není předlohou písma rukopisu.** Shodu ve stavbě u víc znaků naráz jsem nenašla u žádného. Síla závěru: je to pohled očima na patnáct písem v tabulkách a třináct listů (jedenáct rukopisů a dva tisky), ne vyloučení měřením.
-- **Co je podobné:** jen jednoduché tvary, které se najdou skoro v každém písmu. Kroužek `o` (ṭha v granthě, malajálamu, šáradě, brahmi), devítka s ocáskem `y` (tibetské kurzivní „na“, indická číslice 1), osmička `d` (indická číslice 4), oblouk s pérkem `r`/`s` (siddham ḷ, gudžarátí ra), vlnka z krátkých tahů `iin` (tibetské kurzivní a, ya, ma).
-- **Co podobné není:** to, co je na rukopisu nejzvláštnější. Vysoké znaky se dvěma smyčkami `k t p f`, lavice `ch` a lavice s vysokým znakem uvnitř `ckh cth` nemají protějšek v žádném písmu, které jsem viděla.
-- **Stavba písma je proti:** indická písma mají vodorovnou linku nahoře (kromě jižních a tibetské kurzivy), samohlásky jako značky nad a pod znakem, spřežky souhlásek pod sebou, přes čtyřicet základních znaků a text psaný souvisle bez mezer. Rukopis má znaky v řadě, nic nad a pod, 20 až 25 znaků a mezery.
-- **Nejblíž celkovým dojmem** jsou grantha na palmovém listu (oblé znaky bez horní linky) a tibetská kurziva dbu-med (bez linky, jednoduché tahy, 30 písmen a 4 samohláskové značky). Ani u jedné to není víc než dojem.
+- **None of the Indic scripts I saw is the model of the manuscript's script.** An agreement in construction across several signs at once I found in none. Strength of the conclusion: it is a look by eye at fifteen scripts in tables and thirteen folios (eleven manuscripts and two prints), not an exclusion by measurement.
+- **What is similar:** only simple shapes that turn up in almost every script. The ring `o` (ṭha in Grantha, Malayalam, Sharada, Brahmi), the nine with a tail `y` (Tibetan cursive "na", Indic numeral 1), the eight `d` (Indic numeral 4), the arc with a flourish `r`/`s` (Siddham ḷ, Gujarati ra), the wave of short strokes `iin` (Tibetan cursive a, ya, ma).
+- **What is not similar:** what is most peculiar about the manuscript. The gallows with two loops `k t p f`, the bench `ch` and the bench gallows with a tall sign inside `ckh cth` have no counterpart in any script I saw.
+- **The construction of the script is against it:** Indic scripts have a horizontal line at the top (except the southern ones and Tibetan cursive), vowels as marks above and below the sign, conjunct consonants one under another, over forty basic signs and text written continuously without spaces. The manuscript has signs in a row, nothing above and below, 20 to 25 signs and spaces.
+- **Closest in overall impression** are Grantha on a palm leaf (rounded signs without a top line) and Tibetan dbu-med cursive (no line, simple strokes, 30 letters and 4 vowel marks). In neither case is it more than an impression.
 
-To neříká nic o tom, jestli jazyk pod písmem může být sanskrt. Říká to jen, že písmo samo z indických písem odvozené nevypadá. Sanskrt přepsaný do vymyšlené abecedy by tímhle srovnáním nešel poznat ani vyloučit.
+This says nothing about whether the language under the script might be Sanskrit. It says only that the script itself does not look derived from the Indic scripts. Sanskrit transcribed into an invented alphabet could be neither recognized nor excluded by this comparison.
 
-## Znaky rukopisu, se kterými srovnávám
+## The signs of the manuscript that I compare
 
-![Dvacet nejběžnějších znaků rukopisu vyříznutých ze skenů f1r a f103r, s jejich EVA jménem](../../images/sanskrt/voynich_znaky.jpg)
+![The twenty most common signs of the manuscript cut out of the scans f1r and f103r, with their EVA names](../../images/sanskrt/voynich_znaky.jpg)
 
-Výřezy jsou ze skenů ve velikosti, jakou mají v `data/scans/` (znak má na výšku 25 až 110 bodů), proto jsou malé znaky rozmazané. `iin` je řada krátkých tahů zakončená ocáskem (`i`, `i`, `n`). `m` je vyříznuté ze slova `am` na konci řádku f103r.6, leží ve skvrně. `f` je první znak f1r a je vybledlý.
+The crops are from scans in the size they have in `data/scans/` (a sign is 25 to 110 pixels tall), so small signs are blurred. `iin` is a row of short strokes ending with a tail (`i`, `i`, `n`). `m` is cut out of the word `am` at the end of line f103r.6, it lies in a stain. `f` is the first sign of f1r and it is faded.
 
-Na co se u znaku dívám:
+What I look at in a sign:
 
-- `o`, `a`, `y`, `d`: smyčka, k ní nic / krátký tah / ocásek dolů / druhá smyčka nahoře,
-- `e`, `ch`, `sh`: oblouk `c`; dva oblouky spojené vodorovnou příčkou („lavice“); lavice s pérkem nad příčkou,
-- `i`, `ii`, `iii`, `n`, `m`, `r`, `l`: krátký šikmý tah, sám nebo v řadě, s různým zakončením,
-- `k`, `t`, `p`, `f`: dva (nebo jeden) svislé dříky přes dvě řádky výšky, nahoře jedna nebo dvě smyčky,
-- `ckh`, `cth`: lavice, kterou prochází vysoký znak,
-- `q`: svislý dřík s trojúhelníkovou hlavou, jako číslice 4.
+- `o`, `a`, `y`, `d`: a loop, with nothing attached / a short stroke / a tail downward / a second loop above,
+- `e`, `ch`, `sh`: an arc `c`; two arcs joined by a horizontal bar (the "bench"); a bench with a small flourish above the bar,
+- `i`, `ii`, `iii`, `n`, `m`, `r`, `l`: a short slanting stroke, alone or in a row, with various endings,
+- `k`, `t`, `p`, `f`: two (or one) vertical shafts across two lines of height, with one or two loops at the top,
+- `ckh`, `cth`: a bench through which a gallows passes,
+- `q`: a vertical shaft with a triangular head, like the numeral 4.
 
-## Po písmech
+## Script by script
 
-### Dévanágarí (nágarí 15. století)
+### Devanagari (Nagari of the 15th century)
 
-![Kalpasútra, džinistický rukopis z Džaunpuru, asi 1465: zlaté písmo na červeném podkladu](../../images/sanskrt/ruk_devanagari_kalpasutra_1465.jpg)
+![Kalpasútra, a Jain manuscript from Jaunpur, about 1465: gold script on a red ground](../../images/sanskrt/ruk_devanagari_kalpasutra_1465.jpg)
 
-![Srovnávací tabulka pěti severoindických písem, Beames 1872: dévanágarí, pandžábské, gudžarátské, bengálské, urijské](../../images/sanskrt/tab_beames_1872.jpg)
+![Comparison table of five North Indian scripts, Beames 1872: Devanagari, Punjabi, Gujarati, Bengali, Odia](../../images/sanskrt/tab_beames_1872.jpg)
 
-- List Kalpasútry (asi 1465) je doba rukopisu skoro přesně. Každý znak visí pod vodorovnou linkou, linky sousedů se spojují do pásu. Samohlásky jsou háčky nad linkou a pod znakem. Text běží bez mezer, oddělují ho jen svislé čárky.
-- Podobné: nic ve stavbě. Jednotlivě: `ṭha` (ठ) má dole kroužek; číslice 1 (१) je devítka s ocáskem jako `y`; číslice 4 (४) připomíná `d`.
-- Nepodobné: linka nahoře, svislý dřík vpravo u většiny znaků (rukopis má dříky jen u vysokých znaků a ty jsou dvakrát vyšší než řádek), značky nad a pod.
-- V Beamesově tabulce má gudžarátské písmo tvary bez horní linky a pár z nich se rukopisu podobá (viz oddíl „Oblouk s pérkem“ níž). Je to ale tisk z roku 1872 a gudžarátské písmo bez linky je mladší než rukopis; do 15. století to přenést nejde.
+- The folio of the Kalpasútra (about 1465) is almost exactly the date of the manuscript. Each sign hangs under a horizontal line, the lines of neighbors join into a band. Vowels are hooks above the line and under the sign. The text runs without spaces, separated only by vertical strokes.
+- Similar: nothing in construction. Individually: `ṭha` (ठ) has a ring at the bottom; the numeral 1 (१) is a nine with a tail like `y`; the numeral 4 (४) recalls `d`.
+- Dissimilar: the line at the top, a vertical shaft on the right in most signs (the manuscript has shafts only in the gallows and those are twice as tall as the line), marks above and below.
+- In Beames's table the Gujarati script has shapes without the top line and a few of them resemble the manuscript (see the section "Arc with a flourish" below). But it is a print of 1872 and Gujarati without the line is younger than the manuscript; it cannot be carried back into the 15th century.
 
-### Šáradá (Kašmír)
+### Sharada (Kashmir)
 
-![Šáradá, kašmírský rukopis na papíře, bez data](../../images/sanskrt/ruk_sarada_kasmir.jpg)
+![Sharada, a Kashmiri manuscript on paper, undated](../../images/sanskrt/ruk_sarada_kasmir.jpg)
 
-![Šáradá: souhlásky](../../images/sanskrt/tab_sarada_souhlasky.jpg) ![Šáradá: samohlásky](../../images/sanskrt/tab_sarada_samohlasky.jpg)
+![Sharada: consonants](../../images/sanskrt/tab_sarada_souhlasky.jpg) ![Sharada: vowels](../../images/sanskrt/tab_sarada_samohlasky.jpg)
 
-![Šáradá, list s malbou a textem kolem ní, bez data](../../images/sanskrt/ruk_sarada_s_malbou.jpg)
+![Sharada, a folio with a painting and text around it, undated](../../images/sanskrt/ruk_sarada_s_malbou.jpg)
 
-- Silné, hranaté tahy, krátká linka nad každým znakem, dlouhé šikmé tahy dolů pod řádek (konec slova bez samohlásky). Mezi verši jsou mezery, mezi slovy ne.
-- Podobné: `ṭha` je čistý kroužek (jako `o`). List s malbou má text obtékající obrázek, což rukopis dělá taky, ale to dělá každá ilustrovaná kniha.
-- Nepodobné: všechno ostatní. Šáradá je z písem, která jsem viděla, rukopisu nejvzdálenější dojmem.
+- Strong, angular strokes, a short line above each sign, long slanting strokes downward below the line (the end of a word without a vowel). There are spaces between verses, none between words.
+- Similar: `ṭha` is a pure ring (like `o`). The folio with a painting has text flowing around the picture, which the manuscript does too, but every illustrated book does that.
+- Dissimilar: everything else. Of the scripts I saw, Sharada is by impression the farthest from the manuscript.
 
-### Grantha, malajálamské a telugské písmo (jih)
+### Grantha, Malayalam and Telugu script (south)
 
-![Grantha, palmový list s Arthašástrou, asi 16. století](../../images/sanskrt/ruk_grantha_16st.jpg)
+![Grantha, a palm leaf with the Arthashastra, about the 16th century](../../images/sanskrt/ruk_grantha_16st.jpg)
 
-![Grantha, palmové listy s védami, Tamilnádu, bez data](../../images/sanskrt/ruk_grantha_vedy.jpg)
+![Grantha, palm leaves with the Vedas, Tamil Nadu, undated](../../images/sanskrt/ruk_grantha_vedy.jpg)
 
-![Grantha: tabulka znaků](../../images/sanskrt/tab_grantha.jpg)
+![Grantha: table of signs](../../images/sanskrt/tab_grantha.jpg)
 
-![Malajálamské písmo: tabulka znaků](../../images/sanskrt/tab_malajalam.jpg) ![Telugské písmo: tabulka znaků](../../images/sanskrt/tab_telugu.jpg)
+![Malayalam script: table of signs](../../images/sanskrt/tab_malajalam.jpg) ![Telugu script: table of signs](../../images/sanskrt/tab_telugu.jpg)
 
-- Tady je dojem nejblíž. Znaky jsou oblé, ze smyček a oblouků, bez horní linky, stejně vysoké, v jedné řadě. Je to dané nástrojem: ryje se rydlem do palmového listu a rovná čára by list rozštípla.
-- Podobné: `ṭha` je kroužek (`o`). Samohláskové značky `e` a `ā` stojí **v řádku** před znakem a za ním, ne nad ním, takže řádek vypadá jako řada samostatných znaků. Značka `e` je smyčka podobná `e` nebo `o` rukopisu.
-- Nepodobné: žádný znak nepřesahuje řádek nahoru dvěma dříky se smyčkou. Znaky jsou široké a spletité (dvě až tři smyčky vedle sebe), rukopis má znaky úzké a jednoduché. Lavice chybí. Text je souvislý. Na listu s védami jsou mezi skupinami krátké svislé čárky, ne mezery.
-- Telugské písmo má nad každým znakem háček („fajfku“), tedy zase značku nahoře.
+- Here the impression is closest. The signs are rounded, made of loops and arcs, without a top line, of equal height, in one row. This is given by the tool: it is incised with a stylus into a palm leaf and a straight line would split the leaf.
+- Similar: `ṭha` is a ring (`o`). The vowel marks `e` and `ā` stand **in the line** before the sign and after it, not above it, so the line looks like a row of separate signs. The mark `e` is a loop similar to the `e` or `o` of the manuscript.
+- Dissimilar: no sign rises above the line with two shafts and a loop. The signs are wide and intricate (two to three loops side by side), the manuscript has narrow and simple signs. The bench is missing. The text is continuous. On the folio with the Vedas there are short vertical strokes between groups, not spaces.
+- Telugu script has a hook ("check mark") above each sign, thus again a mark at the top.
 
-### Nandinágarí
+### Nandinagari
 
-![Nandinágarí, palmový list, bez data](../../images/sanskrt/ruk_nandinagari.jpg)
+![Nandinágarí, a palm leaf, undated](../../images/sanskrt/ruk_nandinagari.jpg)
 
-![Nandinágarí: tabulka znaků](../../images/sanskrt/tab_nandinagari.jpg)
+![Nandinágarí: table of signs](../../images/sanskrt/tab_nandinagari.jpg)
 
-- Na listu má každý znak vlastní krátký horní tah, nespojený se sousedem. Mezi skupinami jsou kroužky jako oddělovače.
-- Podobné: `ṇa` jsou tři svislé tahy spojené nahoře (hřeben); vzdáleně to připomíná řadu `iii`, ale v rukopisu jsou tahy šikmé, spojené dole a jejich počet se mění. Na listu je několikrát znak jako devítka (číslice nebo značka oddílu).
-- Nepodobné: stavba znaků (svislý dřík vpravo, horní tah).
+- On the folio each sign has its own short top stroke, not joined to its neighbor. Between groups there are rings as separators.
+- Similar: `ṇa` is three vertical strokes joined at the top (a comb); distantly it recalls a row `iii`, but in the manuscript the strokes are slanting, joined at the bottom and their number varies. On the folio there is several times a sign like a nine (a numeral or a section mark).
+- Dissimilar: the construction of the signs (a vertical shaft on the right, a top stroke).
 
 ### Siddham
 
-![Siddham: tabulka znaků](../../images/sanskrt/tab_siddham.jpg)
+![Siddham: table of signs](../../images/sanskrt/tab_siddham.jpg)
 
-![Dháraní Pratisará, čínský tisk z roku 927: text v siddhamu v soustředných kruzích kolem postavy](../../images/sanskrt/ruk_siddham_927.jpg)
+![Dharani Pratisara, a Chinese print of 927: text in Siddham in concentric circles around a figure](../../images/sanskrt/ruk_siddham_927.jpg)
 
-- Písmo štětce: klínové hlavy, tahy sílí a slábnou. V 15. století živé už jen v Japonsku.
-- Podobné: samohlásky `ḷ` a `ḹ` jsou hák s obloukem nahoře, tvarem blízko `r` a `s`. Tisk z roku 927 má text v soustředných kruzích kolem obrázku, což připomíná kruhové stránky rukopisu; je to ale uspořádání stránky, ne písmo, a text v kruhu znají i evropské kalendáře.
-- Nepodobné: všechno ostatní. Tisk není rukopis a je o pět set let starší.
+- A brush script: wedge-shaped heads, strokes that thicken and thin. In the 15th century alive only in Japan.
+- Similar: the vowels `ḷ` and `ḹ` are a hook with an arc at the top, close in shape to `r` and `s`. The print of 927 has text in concentric circles around an image, which recalls the circular pages of the manuscript; but that is a layout of the page, not a script, and text in a circle is known also from European calendars.
+- Dissimilar: everything else. A print is not a manuscript and it is five hundred years older.
 
-### Névárská písma: randžaná a bhudžimol
+### Newar scripts: Ranjana and Bhujimol
 
-![Bhudžimol, Náradasmrti, Nepál 1407](../../images/sanskrt/ruk_bhudzimol_1407.jpg)
+![Bhujimol, Naradasmrti, Nepal 1407](../../images/sanskrt/ruk_bhudzimol_1407.jpg)
 
-![Névárský rukopis na palmovém listu, bhudžimol a névárské písmo, 1408](../../images/sanskrt/ruk_nevarske_1408.jpg)
+![A Newar manuscript on a palm leaf, Bhujimol and Newar script, 1408](../../images/sanskrt/ruk_nevarske_1408.jpg)
 
-![Bhudžimol: znaky a číslice](../../images/sanskrt/tab_bhudzimol.jpg)
+![Bhujimol: signs and numerals](../../images/sanskrt/tab_bhudzimol.jpg)
 
-![Randžaná: tabulka znaků](../../images/sanskrt/tab_randzana.jpg)
+![Ranjana: table of signs](../../images/sanskrt/tab_randzana.jpg)
 
-- Dva listy přesně z doby rukopisu (1407 a 1408). Hustý souvislý text, u bhudžimolu háčkovitá („muší hlava“) horní linka, u randžany tlustá linka a silné tahy.
-- Podobné: číslice. V řadě číslic bhudžimolu je 1 devítka s ocáskem (`y`) a 4 otevřená osmička (`d`). To jsou číslice, ne písmena, a stejné tvary má dévanágarí.
-- Nepodobné: písmena. Stavbou je to dévanágarí s jinou linkou.
+- Two folios exactly from the time of the manuscript (1407 and 1408). Dense continuous text, in Bhujimol a hooked ("fly head") top line, in Ranjana a thick line and strong strokes.
+- Similar: the numerals. In the row of Bhujimol numerals 1 is a nine with a tail (`y`) and 4 an open eight (`d`). These are numerals, not letters, and Devanagari has the same shapes.
+- Dissimilar: the letters. In construction it is Devanagari with a different line.
 
-### Bengálské (gaudí) a tirhuta
+### Bengali (Gaudi) and Tirhuta
 
-![Čikitsásárasangraha, lékařský text, palmový list, 13. století, protobengálské písmo](../../images/sanskrt/ruk_bengalske_13st.jpg)
+![Cikitsasarasangraha, a medical text, palm leaf, 13th century, proto-Bengali script](../../images/sanskrt/ruk_bengalske_13st.jpg)
 
-![Varna Ratnákara, maithilský text, písmo tirhuta, opis z roku 1507 (snímek je negativ)](../../images/sanskrt/ruk_tirhuta_varnaratnakara.jpg)
+![Varna Ratnakara, a Maithili text, Tirhuta script, copy of 1507 (the image is a negative)](../../images/sanskrt/ruk_tirhuta_varnaratnakara.jpg)
 
-![Tirhuta: tabulka znaků](../../images/sanskrt/tab_tirhuta.jpg)
+![Tirhuta: table of signs](../../images/sanskrt/tab_tirhuta.jpg)
 
-- Linka nahoře, trojúhelníkové tvary. Lékařský text ze 13. století je souvislý.
-- Podobné: značka samohlásky `e` stojí před znakem v řádku a je to oblouk jako `e` rukopisu. Jeden oblouk nic neznamená.
-- **Zajímavé k mezerám:** na horním listu Varna Ratnákary jsou mezi skupinami znaků zřetelné mezery. Je to text v lidovém jazyce (maithilština), ne sanskrt, a mezery nejspíš oddělují slovní celky nebo položky výčtu. Nečtu to písmo, takže nevím, jestli jsou to slova.
+- A line at the top, triangular shapes. The medical text of the 13th century is continuous.
+- Similar: the vowel mark `e` stands before the sign in the line and is an arc like the `e` of the manuscript. A single arc means nothing.
+- **Interesting regarding spaces:** on the upper folio of the Varna Ratnakara there are distinct spaces between groups of signs. It is a text in a vernacular language (Maithili), not Sanskrit, and the spaces probably separate word units or items of a list. I do not read the script, so I do not know whether they are words.
 
-### Tibetské: dbu-čan a kurziva dbu-med
+### Tibetan: dbu-can and dbu-med cursive
 
-![Tibetské písmo: tiskové dbu-čan vedle kurzivního dbu-med](../../images/sanskrt/tab_tibetske_ucan_ume.jpg)
+![Tibetan script: printed dbu-can next to cursive dbu-med](../../images/sanskrt/tab_tibetske_ucan_ume.jpg)
 
-![Tibetské dbu-med psané rukou, moderní tabulka](../../images/sanskrt/tab_tibetske_ume_rukou.jpg)
+![Tibetan dbu-med written by hand, a modern table](../../images/sanskrt/tab_tibetske_ume_rukou.jpg)
 
-![Tibetské dbu-čan: tabulka](../../images/sanskrt/tab_tibetske_ucan.jpg) ![Tibetská kurziva drutsa: tabulka](../../images/sanskrt/tab_tibetske_drutsa.jpg)
+![Tibetan dbu-can: table](../../images/sanskrt/tab_tibetske_ucan.jpg) ![Tibetan drutsa cursive: table](../../images/sanskrt/tab_tibetske_drutsa.jpg)
 
-![Stará tibetská kronika z Tun-chuangu, 11. století, kurzivní písmo](../../images/sanskrt/ruk_tibetske_kronika_dunhuang.jpg)
+![An Old Tibetan chronicle from Dunhuang, 11th century, cursive script](../../images/sanskrt/ruk_tibetske_kronika_dunhuang.jpg)
 
-![Tibetský list ze 14. až 15. století: malba a po straně pár řádků dbu-čan](../../images/sanskrt/ruk_tibetske_14_15st.jpg)
+![A Tibetan folio of the 14th to 15th century: a painting and a few lines of dbu-can at the side](../../images/sanskrt/ruk_tibetske_14_15st.jpg)
 
-![Moderní tibetský dřevotisk, dbu-čan, sanskrtský text](../../images/sanskrt/tisk_tibetske_ucan_moderni.jpg)
+![A modern Tibetan woodblock print, dbu-can, a Sanskrit text](../../images/sanskrt/tisk_tibetske_ucan_moderni.jpg)
 
-- Dbu-čan má linku nahoře. Dbu-med („bez hlavy“) ji nemá a je to ze všech písem tady to, které má nejvíc jednotlivých tvarů blízkých rukopisu:
-  - `na` je devítka s ocáskem dolů (`y`),
-  - `a`, `ya`, `ma`, `la` jsou vlnky ze dvou tří krátkých tahů spojených dole (jako `ii`, `iin`),
-  - `ba` je malý kroužek nebo čtvereček (`o`),
-  - `da` a `nga` jsou jeden krátký oblý tah (`i`),
-  - `sha` je dřík se smyčkou nahoře a dlouhým vodorovným tahem; je to jediný tvar, který vzdáleně připomíná vysoké znaky.
-- Počet znaků sedí líp než u indických písem: 30 písmen a 4 samohláskové značky.
-- Nepodobné: samohláskové značky jsou nad a pod znakem, souhlásky se staví na sebe do sloupců, slabiky odděluje tečka a slova mezery nemají. Vysoký znak se dvěma dříky a lavice chybí. A podobné tvary jsou právě ty nejjednodušší.
-- Tabulky dbu-med jsou moderní. Jediný starý kurzivní rukopis, který jsem sehnala (kronika z Tun-chuangu), je o čtyři sta let starší a mám ho jen v malém rozlišení.
+- Dbu-can has a line at the top. Dbu-med ("headless") does not, and of all the scripts here it is the one with the most individual shapes close to the manuscript:
+  - `na` is a nine with a tail downward (`y`),
+  - `a`, `ya`, `ma`, `la` are waves of two or three short strokes joined at the bottom (like `ii`, `iin`),
+  - `ba` is a small ring or square (`o`),
+  - `da` and `nga` are one short rounded stroke (`i`),
+  - `sha` is a shaft with a loop at the top and a long horizontal stroke; it is the only shape that distantly recalls the gallows.
+- The number of signs fits better than for the Indic scripts: 30 letters and 4 vowel marks.
+- Dissimilar: the vowel marks are above and below the sign, consonants are stacked into columns, syllables are separated by a dot and words have no spaces. The gallows with two shafts and the bench are missing. And the similar shapes are precisely the simplest ones.
+- The dbu-med tables are modern. The only old cursive manuscript I found (the chronicle from Dunhuang) is four hundred years older and I have it only in low resolution.
 
-### Brahmi a kharóšthí (předkové)
+### Brahmi and Kharosthi (ancestors)
 
-![Brahmi: tabulka znaků](../../images/sanskrt/tab_brahmi.jpg) ![Kharóšthí: znaky na řecko-indických mincích, Head 1910](../../images/sanskrt/tab_kharosthi.jpg)
+![Brahmi: table of signs](../../images/sanskrt/tab_brahmi.jpg) ![Kharosthi: signs on Greco-Indian coins, Head 1910](../../images/sanskrt/tab_kharosthi.jpg)
 
-- Brahmi je geometrické (křížek, kroužek, čtverec, úhel). Shoda jen `ṭha` = kroužek.
-- Kharóšthí jsou jednoduché háky a úhly, psané zprava doleva, zaniklé ve 3. až 4. století. `ha` vypadá jako dvojka (`s`), `na` jako hák. Žádná smyčka, žádný vysoký znak. Časově i stavbou mimo.
+- Brahmi is geometric (a cross, a ring, a square, an angle). The only agreement is `ṭha` = a ring.
+- Kharosthi is simple hooks and angles, written from right to left, extinct in the 3rd to 4th century. `ha` looks like a two (`s`), `na` like a hook. No loop, no gallows. Out in time and in construction.
 
-## Nejbližší dvojice vedle sebe
+## The nearest pairs side by side
 
-### Kroužek: `o`
+### Ring: `o`
 
-![Vlevo o z rukopisu, vpravo ṭha v granthě, malajálamu a brahmi](../../images/sanskrt/par_o.jpg)
+![Left: o from the manuscript, right: ṭha in Grantha, Malayalam and Brahmi](../../images/sanskrt/par_o.jpg)
 
-Tvar je stejný. Kroužek je ale nejjednodušší uzavřený tvar a má ho latinka, řečtina i arabské číslice. Nic to neříká.
+The shape is the same. But a ring is the simplest closed shape and the Latin script, Greek and Arabic numerals have it too. It says nothing.
 
-### Devítka s ocáskem a osmička: `y`, `d`
+### Nine with a tail and eight: `y`, `d`
 
-![Vlevo y a d z rukopisu, vpravo tibetské dbu-med na a číslice bhudžimolu](../../images/sanskrt/par_y.jpg)
+![Left: y and d from the manuscript, right: Tibetan dbu-med na and the numerals of Bhujimol](../../images/sanskrt/par_y.jpg)
 
-`y` a tibetské kurzivní `na` jsou stejný tah: smyčka a ocásek dolů. Indická číslice 1 (druhá v řadě) taky a číslice 4 (pátá v řadě) je blízko `d`. Stejný tvar má ale latinská zkratka pro *-us* a *con-* (devítka) a evropská číslice 8, obojí běžné v knihách 15. století.
+`y` and the Tibetan cursive `na` are the same stroke: a loop and a tail downward. The Indic numeral 1 (second in the row) too, and the numeral 4 (fifth in the row) is close to `d`. But the Latin abbreviation for *-us* and *con-* (a nine) and the European numeral 8 have the same shape, both common in books of the 15th century.
 
-### Řada krátkých tahů: `iin`, `m`
+### Row of short strokes: `iin`, `m`
 
-![Vlevo iin a m z rukopisu, vpravo tibetské dbu-med a, ya a nandinágarí ṇa](../../images/sanskrt/par_iin.jpg)
+![Left: iin and m from the manuscript, right: Tibetan dbu-med a, ya and Nandinágarí ṇa](../../images/sanskrt/par_iin.jpg)
 
-Tibetské vlnky jsou stejný druh tahu. Rozdíl je v tom, jak se chovají: v rukopisu se počet tahů mění (jeden až tři) a řada končí ocáskem nahoru (`n`) nebo dolů (`m`); v tibetštině je vlnka pevný tvar jednoho písmene. Řadu krátkých tahů má i latinské gotické písmo (`i n m u`). Nandinágarí `ṇa` je hřeben spojený nahoře, to je jiná stavba.
+The Tibetan waves are the same kind of stroke. The difference is in how they behave: in the manuscript the number of strokes varies (one to three) and the row ends with a tail upward (`n`) or downward (`m`); in Tibetan the wave is a fixed shape of a single letter. A row of short strokes is also in the Latin Gothic script (`i n m u`). Nandinagari `ṇa` is a comb joined at the top, that is a different construction.
 
-### Oblouk s pérkem: `r`, `s`, `sh`
+### Arc with a flourish: `r`, `s`, `sh`
 
-![Vlevo r, s a sh z rukopisu, vpravo siddham ḷ a gudžarátské ra a ṭa z tisku 1872](../../images/sanskrt/par_rs.jpg)
+![Left: r, s and sh from the manuscript, right: Siddham ḷ and Gujarati ra and ṭa from the print of 1872](../../images/sanskrt/par_rs.jpg)
 
-Siddham `ḷ` je hák s obloukem nahoře, gudžarátské `ra` a `ṭa` jsou dvojky. Jsou to jednotlivé znaky ze dvou písem, která se v 15. století v Evropě ani v jedné oblasti Indie nepotkávala; a gudžarátské tvary jsou z tisku o čtyři sta let mladšího.
+Siddham `ḷ` is a hook with an arc at the top, Gujarati `ra` and `ṭa` are twos. They are individual signs from two scripts that in the 15th century did not meet in Europe or in any one region of India; and the Gujarati shapes are from a print four hundred years younger.
 
-### Vysoké znaky: `k`, `t`, `p`, `f`
+### Gallows: `k`, `t`, `p`, `f`
 
-![Vlevo k, t, p, f z rukopisu, vpravo nejbližší tvary, které jsem našla: tibetské dbu-med sha a šáradá ka](../../images/sanskrt/par_vysoke.jpg)
+![Left: k, t, p, f from the manuscript, right: the nearest shapes I found: Tibetan dbu-med sha and Sharada ka](../../images/sanskrt/par_vysoke.jpg)
 
-Tady podoba není. Tibetské `sha` má jeden dřík se smyčkou a šáradá `ka` má smyčku na dříku, ale žádné písmo tu nemá znak ze dvou rovnoběžných dříků přes dvě výšky řádku se smyčkou nahoře, natož čtyři takové znaky lišící se jen počtem smyček a dříků.
+Here there is no resemblance. Tibetan `sha` has one shaft with a loop and Sharada `ka` has a loop on a shaft, but no script has here a sign of two parallel shafts across two heights of the line with a loop at the top, let alone four such signs differing only in the number of loops and shafts.
 
-### Řádek vedle řádku
+### Line next to line
 
-![Řádek rukopisu f103r nad řádky granthy, Kalpasútry, bhudžimolu a nandinágarí](../../images/sanskrt/par_radky.jpg)
+![A line of the manuscript f103r above lines of Grantha, Kalpasútra, Bhujimol and Nandinagari](../../images/sanskrt/par_radky.jpg)
 
-Na celém řádku je rozdíl vidět nejlíp: rukopis má krátká slova oddělená mezerami a nic nad řádkem. Grantha je nejblíž tím, že nemá linku, ale běží souvisle.
+On a whole line the difference is seen best: the manuscript has short words separated by spaces and nothing above the line. Grantha is nearest by having no line, but it runs continuously.
 
-## Znak po znaku
+## Sign by sign
 
-| znak rukopisu | nejbližší tvar | písmo | jak moc | proč |
+| sign of the manuscript | nearest shape | script | how much | why |
 |---|---|---|---|---|
-| `o` | ṭha (kroužek) | grantha, malajálam, šáradá, brahmi | slabá | tvar stejný, ale kroužek má každé písmo |
-| `a` | nic určitého | | žádná | smyčka s krátkým tahem vpravo; v indických písmech je vpravo vždy celý dřík |
-| `y` | na; číslice 1 | tibetské dbu-med; nágarí, bhudžimol | slabá | stejný tah; stejný je i latinský znak zkratky *-us* |
-| `d` | číslice 4 | nágarí, bhudžimol | slabá | osmička; je to číslice, ne písmeno |
-| `l` | nic | | žádná | |
-| `r`, `s` | ḷ, ḹ; ra, ṭa | siddham; gudžarátí (tisk 1872) | slabá | oblouk s hákem; jednotlivé znaky ze dvou nesouvisejících písem |
-| `e` | značka samohlásky e před znakem | grantha, malajálam, bengálské | slabá | jediný oblouk |
-| `i`, `ii`, `iii`, `n`, `m` | a, ya, ma (vlnka) | tibetské dbu-med | slabá | stejný druh tahu, ale tam pevný tvar, tady měnící se počet |
-| `ch` | nic | | žádná | dva oblouky spojené příčkou nahoře jsem neviděla nikde |
-| `sh` | nic | | žádná | značka nad znakem je sice indický princip, tady je ale jen u jednoho znaku |
-| `q` | nic | | žádná | |
-| `k`, `t`, `p`, `f` | sha (jeden dřík se smyčkou) | tibetské dbu-med | žádná | stavba jiná: chybí druhý dřík a výška přes dva řádky |
-| `ckh`, `cth` | nic tvarem | | žádná (tvar), slabá (princip) | dva znaky slité do jednoho je princip indických spřežek; tam se ale skládají pod sebe, tady vysoký znak prochází lavicí |
+| `o` | ṭha (ring) | Grantha, Malayalam, Sharada, Brahmi | weak | the shape is the same, but every script has a ring |
+| `a` | nothing definite | | none | a loop with a short stroke on the right; in Indic scripts there is always a whole shaft on the right |
+| `y` | na; numeral 1 | Tibetan dbu-med; Nagari, Bhujimol | weak | the same stroke; the Latin abbreviation sign for *-us* is the same too |
+| `d` | numeral 4 | Nagari, Bhujimol | weak | an eight; it is a numeral, not a letter |
+| `l` | nothing | | none | |
+| `r`, `s` | ḷ, ḹ; ra, ṭa | Siddham; Gujarati (print of 1872) | weak | an arc with a hook; individual signs from two unrelated scripts |
+| `e` | vowel mark e before the sign | Grantha, Malayalam, Bengali | weak | a single arc |
+| `i`, `ii`, `iii`, `n`, `m` | a, ya, ma (wave) | Tibetan dbu-med | weak | the same kind of stroke, but there a fixed shape, here a varying number |
+| `ch` | nothing | | none | two arcs joined by a bar at the top I saw nowhere |
+| `sh` | nothing | | none | a mark above the sign is indeed an Indic principle, but here it is on a single sign only |
+| `q` | nothing | | none | |
+| `k`, `t`, `p`, `f` | sha (one shaft with a loop) | Tibetan dbu-med | none | a different construction: the second shaft and the height across two lines are missing |
+| `ckh`, `cth` | nothing in shape | | none (shape), weak (principle) | two signs fused into one is the principle of Indic conjuncts; but there they are stacked under each other, here the gallows passes through the bench |
 
-Součet: **žádná silná podoba, osm slabých, zbytek nic.** Slabé podoby jsou rozházené mezi šest různých písem; žádné jedno písmo jich nemá víc než čtyři a to nejlepší (tibetské dbu-med) je má u nejjednodušších tvarů.
+Total: **no strong resemblance, eight weak, the rest nothing.** The weak resemblances are scattered among six different scripts; no single script has more than four of them and the best (Tibetan dbu-med) has them for the simplest shapes.
 
-## Stavba písma
+## The construction of the script
 
-Tohle rozhoduje víc než tvary. Jednotlivý tvar se může shodnout náhodou, způsob, jak písmo skládá slabiku, ne.
+This decides more than the shapes. An individual shape can agree by chance, the way a script composes a syllable cannot.
 
-| vlastnost | indická písma, jak jsem je viděla | rukopis |
+| property | Indic scripts as I saw them | manuscript |
 |---|---|---|
-| vodorovná linka nad znaky | ano: nágarí, šáradá, nandinágarí, bhudžimol, randžaná, bengálské, tirhuta, dbu-čan. Ne: grantha, malajálam, dbu-med, brahmi (telugské má háček nad každým znakem) | není |
-| samohlásky | značky nad, pod, před a za souhláskou; samostatný znak jen na začátku slova | znaky v řadě, nic nad a pod (jediná výjimka: pérko u `sh` a `s`) |
-| spřežky souhlásek | souhlásky slité nebo postavené pod sebe; v sanskrtu stovky tvarů | jen `ckh`, `cth`, `cph`, `cfh` |
-| počet znaků | 13 až 16 samohlásek, 33 až 35 souhlásek, k tomu 10 až 15 značek a spřežky; tibetské 30 + 4 | 20 až 25 běžných |
-| mezery mezi slovy | text souvisle; dělí ho svislé čárky (danda), kroužky, v tibetštině tečka za každou slabikou. Mezery jsem viděla jen na jednom listu v lidovém jazyce (Varna Ratnákara) | mezery za každým slovem |
-| tvar knihy | úzké vodorovné listy (palmový list, pothí) s dírkou na šňůru, i u papíru | kodex z pergamenových složek, evropská vazba |
-| číslice | 1 jako devítka, 4 jako osmička, vlastní tvary | na f49v evropské arabské `1 2 3 4 5` |
+| horizontal line above the signs | yes: Nagari, Sharada, Nandinagari, Bhujimol, Ranjana, Bengali, Tirhuta, dbu-can. No: Grantha, Malayalam, dbu-med, Brahmi (Telugu has a hook above each sign) | none |
+| vowels | marks above, below, before and after the consonant; a separate sign only at the beginning of a word | signs in a row, nothing above and below (the only exception: the flourish of `sh` and `s`) |
+| consonant conjuncts | consonants fused or stacked under each other; in Sanskrit hundreds of shapes | only `ckh`, `cth`, `cph`, `cfh` |
+| number of signs | 13 to 16 vowels, 33 to 35 consonants, plus 10 to 15 marks and conjuncts; Tibetan 30 + 4 | 20 to 25 common |
+| spaces between words | continuous text; divided by vertical strokes (danda), rings, in Tibetan a dot after every syllable. Spaces I saw only on one folio in a vernacular language (Varna Ratnakara) | spaces after every word |
+| shape of the book | narrow horizontal leaves (palm leaf, pothi) with a hole for a cord, even for paper | a codex of parchment quires, European binding |
+| numerals | 1 as a nine, 4 as an eight, their own shapes | on f49v European Arabic `1 2 3 4 5` |
 
-K jednotlivým bodům:
+On the individual points:
 
-- **Počet znaků je nejtvrdší rozpor.** Sanskrt má asi 48 hlásek. Abeceda o 20 až 25 znacích by pro něj musela být vymyšlená úplně jinak (jeden znak pro víc hlásek, nebo hlásky skládané ze dvou znaků). To už není „sanskrt zvláštním písmem“ v tom smyslu, že by se písmo dalo poznat podle tvarů; je to šifra nebo vlastní pravopis a tu z tvarů nepoznám.
-- **Mezery:** sanskrt se sandhi mezery nemá proto, že slova na sebe hláskově navazují a hranice často padne doprostřed slabiky. Rukopis mezery má a jeho slova mají pevný začátek a konec. To sedí na zjištěnou vazbu konce slova na začátek dalšího (šev) jen napůl: vazba tu je, ale souvislý zápis ne. Že se indické rukopisy psaly souvisle, vím z literatury; na listech, které jsem viděla, to sedí všude kromě Varna Ratnákary (šáradá má mezery jen mezi verši).
-- **Číslice:** tvary indických číslic 1 a 4 jsou jediná věc, kde se něco shoduje s běžnými znaky rukopisu (`y`, `d`). V rukopisu ale `y` a `d` číslice nejsou (jsou to nejčastější koncové znaky slov, viz `docs/pozorovani/cisla.md`) a číslice na f49v jsou evropské. Na f49v jsem se teď znovu nedívala, beru popis z `docs/pozorovani/cisla.md`.
-- **Směr a nástroj:** zleva doprava sedí (všechna indická písma kromě kharóšthí). Rukopis je psaný brkem na pergamenu, tahy jsou tenké a stejně silné; nágarí a šáradá se píšou seříznutým rákosem a mají silné a slabé tahy, jižní písma se ryjí.
+- **The number of signs is the hardest contradiction.** Sanskrit has about 48 sounds. An alphabet of 20 to 25 signs would have to be invented for it completely differently (one sign for several sounds, or sounds composed of two signs). That is no longer "Sanskrit in a special script" in the sense that the script could be recognized by its shapes; it is a cipher or an own orthography and that I cannot recognize from shapes.
+- **Spaces:** Sanskrit has no spaces because of sandhi: words join each other phonetically and the boundary often falls in the middle of a syllable. The manuscript has spaces and its words have a fixed beginning and end. That fits the found coupling of the end of a word to the beginning of the next (the seam) only by half: the coupling is there, but not continuous writing. That Indic manuscripts were written continuously I know from the literature; on the folios I saw it fits everywhere except the Varna Ratnakara (Sharada has spaces only between verses).
+- **Numerals:** the shapes of the Indic numerals 1 and 4 are the only thing where something agrees with the common signs of the manuscript (`y`, `d`). In the manuscript, however, `y` and `d` are not numerals (they are the most common final signs of words, see `docs/pozorovani/cisla.md`) and the numerals on f49v are European. I did not look at f49v again now, I take the description from `docs/pozorovani/cisla.md`.
+- **Direction and tool:** left to right fits (all Indic scripts except Kharosthi). The manuscript is written with a quill on parchment, the strokes are thin and equally thick; Nagari and Sharada are written with a cut reed and have thick and thin strokes, the southern scripts are incised.
 
-## Čím si nejsem jistá
+## What I am unsure about
 
-- **Tabulky znaků jsou moderní.** Tabulky granthy, nandinágarí, siddhamu, randžany, tibetských písem, tirhuty, malajálamu, telugu a brahmi jsou počítačová písma z roku 2026, Beamesova tabulka je tisk z roku 1872. Ruka 15. století vypadá jinak; proto jsem u každého písma hledala i list. U tibetské kurzivy, kde je podob nejvíc, mám starý list jen jeden a v malém rozlišení (500 bodů na šířku), takže jednotlivé znaky na něm nerozeznám.
-- **Data listů:** přesně z doby rukopisu jsou jen Kalpasútra (asi 1465), bhudžimol (1407) a névárský list (1408). Grantha je asi ze 16. století, tirhuta z roku 1507, bengálský list ze 13. století, tibetská kronika z 11. století, siddham je tisk z roku 927. Šáradá, nandinágarí a grantha s védami datum nemají.
-- **Tibetský list ze 14. až 15. století** je hlavně malba; písma je na něm pár řádků po straně a v malém rozlišení.
-- **Nesehnala jsem:** sinhálské a khmerské písmo (hledání na Commons nic použitelného nevrátilo), skutečný rukopis v siddhamu, v randžaně a v malajálamském písmu, tibetský kurzivní rukopis z 15. století, tabulku bengálského písma (mám jen příbuznou tirhutu a sloupec v Beamesově tabulce). Kannadské písmo jsem vynechala, je blízké telugskému.
-- **Nečtu žádné z těch písem.** Názvy znaků beru z tabulek. U listů jsem posuzovala, jak text vypadá, ne co v něm je; u Varna Ratnákary proto nevím, jestli mezery oddělují slova.
-- **Výřezy z rukopisu jsou malé** (sken má znak 25 až 40 bodů vysoký) a jsou od dvou rukou (f1r ruka 1, f103r ruka 3). Jemné rozdíly tahu na nich vidět nejsou.
-- **Dívala jsem se jen na indická a tibetská písma.** Jestli se rukopis víc podobá jiné rodině (latinské zkratky, řecké, arménské, gruzínské, etiopské, syrské), tady neřeším; bez toho srovnání nejde říct, jestli je osm slabých podob hodně, nebo málo. Čekala bych, že stejně jednoduché tvary (`o`, `9`, `8`, `2`, vlnka) se najdou v každém písmu, ale neověřovala jsem to.
-- **Commons při stahování omezoval počet požadavků,** takže některé listy mám v menší velikosti, než v jaké existují.
+- **The tables of signs are modern.** The tables of Grantha, Nandinagari, Siddham, Ranjana, the Tibetan scripts, Tirhuta, Malayalam, Telugu and Brahmi are computer fonts of 2026, the Beames table is a print of 1872. A hand of the 15th century looks different; that is why I looked for a folio for every script. For Tibetan cursive, where there are the most resemblances, I have only one old folio and in low resolution (500 pixels wide), so I cannot tell individual signs on it.
+- **Dates of the folios:** exactly from the time of the manuscript are only the Kalpasútra (about 1465), Bhujimol (1407) and the Newar folio (1408). Grantha is from about the 16th century, Tirhuta from 1507, the Bengali folio from the 13th century, the Tibetan chronicle from the 11th century, Siddham is a print of 927. Sharada, Nandinagari and Grantha with the Vedas have no date.
+- **The Tibetan folio of the 14th to 15th century** is mainly a painting; there are a few lines of script at the side and in low resolution.
+- **What I did not get:** Sinhala and Khmer script (a search on Commons returned nothing usable), a real manuscript in Siddham, in Ranjana and in Malayalam script, a Tibetan cursive manuscript of the 15th century, a table of the Bengali script (I have only the related Tirhuta and a column in the Beames table). I left out the Kannada script, it is close to Telugu.
+- **I do not read any of those scripts.** I take the names of signs from the tables. For the folios I judged how the text looks, not what is in it; for the Varna Ratnakara I therefore do not know whether the spaces separate words.
+- **The crops from the manuscript are small** (in the scan a sign is 25 to 40 pixels tall) and are from two hands (f1r hand 1, f103r hand 3). Fine differences of stroke cannot be seen on them.
+- **I looked only at Indic and Tibetan scripts.** Whether the manuscript resembles more another family (Latin abbreviations, Greek, Armenian, Georgian, Ethiopic, Syriac) I do not address here; without that comparison it cannot be said whether eight weak resemblances are many or few. I would expect equally simple shapes (`o`, `9`, `8`, `2`, a wave) to be found in every script, but I did not verify it.
+- **Commons limited the number of requests during download,** so I have some folios in a smaller size than they exist in.
 
-## Zdroje obrázků
+## Sources of the images
 
-Všechno je z Wikimedia Commons, staženo 4. 10. 2026 a zmenšeno pod 400 kB. Složené obrázky `par_*.jpg` a `voynich_znaky.jpg` jsou moje výřezy z těchto souborů a ze skenů rukopisu v `data/scans/`.
+Everything is from Wikimedia Commons, downloaded on 4 Oct 2026 and reduced under 400 kB. The composite images `par_*.jpg` and `voynich_znaky.jpg` are my crops from these files and from the scans of the manuscript in `data/scans/`.
 
-| soubor v `images/sanskrt/` | co to je | zdroj | licence |
+| file in `images/sanskrt/` | what it is | source | license |
 |---|---|---|---|
-| `tab_beames_1872.jpg` | srovnávací tabulka pěti písem, J. Beames 1872 | https://commons.wikimedia.org/wiki/File:Table_of_Indian_alphabets_-_Beames_1872.png | volné dílo |
-| `ruk_devanagari_kalpasutra_1465.jpg` | list Kalpasútry, Džaunpur, asi 1465, Metropolitan Museum | https://commons.wikimedia.org/wiki/File:MET_DP164512.jpg | CC0 |
-| `ruk_sarada_kasmir.jpg` | šáradá, kašmírský rukopis | https://commons.wikimedia.org/wiki/File:Sharada_script_manuscript,_Kashmir.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
-| `ruk_sarada_s_malbou.jpg` | šáradá, list s malbou | https://commons.wikimedia.org/wiki/File:Sarada_Script_of_Kashmir.jpg | volné dílo |
-| `tab_sarada_souhlasky.jpg` | šáradá, souhlásky | https://commons.wikimedia.org/wiki/File:Sharada-Consonants.jpg | CC BY-SA 3.0 |
-| `tab_sarada_samohlasky.jpg` | šáradá, samohlásky | https://commons.wikimedia.org/wiki/File:Sharada-Vowels.jpg | CC BY-SA 3.0 |
-| `ruk_grantha_16st.jpg` | grantha, Arthašástra, asi 16. stol. | https://commons.wikimedia.org/wiki/File:Rediscovered_circa_16th_century_Arthashastra_manuscript_in_Grantha_script_from_the_Oriental_Research_Institute_(ORI)_which_was_found_in_1905_03.jpg | volné dílo |
-| `ruk_grantha_vedy.jpg` | grantha, védy na palmových listech | https://commons.wikimedia.org/wiki/File:Vedas_palm_leaf_manuscript,_Tamil_Grantha_Script,_Sanskrit,_Tamil_Nadu.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
-| `tab_grantha.jpg` | grantha, tabulka | https://commons.wikimedia.org/wiki/File:Grantha_aksharamala.png | CC0 |
-| `tab_malajalam.jpg` | malajálamské písmo, tabulka | https://commons.wikimedia.org/wiki/File:Malayalam_Aksharamala.png | CC0 |
-| `tab_telugu.jpg` | telugské písmo, tabulka | https://commons.wikimedia.org/wiki/File:Telugu_Aksharamala.png | CC0 |
-| `ruk_nandinagari.jpg` | nandinágarí, palmový list | https://commons.wikimedia.org/wiki/File:Nandinagari_Manuscript.jpg | CC BY-SA 3.0 |
-| `tab_nandinagari.jpg` | nandinágarí, tabulka | https://commons.wikimedia.org/wiki/File:Nandin%C4%81gar%C4%AB_Aksharamala.png | CC0 |
-| `tab_siddham.jpg` | siddham, tabulka | https://commons.wikimedia.org/wiki/File:Siddha%E1%B9%83_aksharamala.png | CC0 |
-| `ruk_siddham_927.jpg` | dháraní Pratisará, tisk 927 | https://commons.wikimedia.org/wiki/File:Pratisara_Mantra1.png | volné dílo |
-| `ruk_bhudzimol_1407.jpg` | Náradasmrti, bhudžimol, 1407 | https://commons.wikimedia.org/wiki/File:1407_CE,_Naradasmriti_Hindu_law_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
-| `ruk_nevarske_1408.jpg` | névárský rukopis, 1408 | https://commons.wikimedia.org/wiki/File:A_Newar-language_palm-leaf_manuscript_written_in_Bhujimol_and_Newar_script,_1408_CE.jpg | volné dílo |
-| `tab_bhudzimol.jpg` | bhudžimol, znaky a číslice | https://commons.wikimedia.org/wiki/File:Bhujimol_script_characters_(Unicode).svg | CC0 |
-| `tab_randzana.jpg` | randžaná, tabulka | https://commons.wikimedia.org/wiki/File:Ranjana_Varnamala.png | CC0 |
-| `ruk_bengalske_13st.jpg` | Čikitsásárasangraha, 13. stol. | https://commons.wikimedia.org/wiki/File:13th-century_Cikitsa-sara-sangraha,_Vangasena,_medical_text,_Sanskrit,_palm_leaf_manuscript.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
-| `ruk_tirhuta_varnaratnakara.jpg` | Varna Ratnákara, tirhuta, opis 1507 (snímek z vydání 1940) | https://commons.wikimedia.org/wiki/File:Manuscript_of_Varna_Ratnakara,_Tirhuta_script.jpg | volné dílo |
-| `tab_tirhuta.jpg` | tirhuta, tabulka | https://commons.wikimedia.org/wiki/File:Tirhuta_aksharamala.png | CC0 |
-| `tab_tibetske_ucan_ume.jpg` | dbu-čan vedle dbu-med | https://commons.wikimedia.org/wiki/File:Uchen_and_Um%C3%AA_scripts.svg | CC BY-SA 4.0 (Goran tek-en) |
-| `tab_tibetske_ume_rukou.jpg` | dbu-med psané rukou | https://commons.wikimedia.org/wiki/File:Tibetan_Ume_script.png | CC BY-SA 4.0 |
-| `tab_tibetske_ucan.jpg` | dbu-čan, tabulka | https://commons.wikimedia.org/wiki/File:Tibetan_Varnamala_(Uchen).png | CC0 |
-| `tab_tibetske_drutsa.jpg` | kurziva drutsa, tabulka | https://commons.wikimedia.org/wiki/File:Tibetan_Varnamala_(Drutsa).png | CC0 |
-| `ruk_tibetske_kronika_dunhuang.jpg` | Stará tibetská kronika, Pelliot tibétain 1287, 11. stol. | https://commons.wikimedia.org/wiki/File:1st_page_detail_of_Old_Tibetan_Chronicle,_Pelliot_tib%C3%A9tain_1287_at_Biblioth%C3%A8que_nationale_de_France_(cropped).jpeg | volné dílo |
-| `ruk_tibetske_14_15st.jpg` | tibetský list, 14. až 15. stol., Metropolitan Museum | https://commons.wikimedia.org/wiki/File:MET_1986_509_1b_d1.jpeg | CC0 |
-| `tisk_tibetske_ucan_moderni.jpg` | moderní tibetský dřevotisk | https://commons.wikimedia.org/wiki/File:Unknown_Tibetan_Sanskrit_Text.jpg | CC0 |
-| `tab_brahmi.jpg` | brahmi, tabulka | https://commons.wikimedia.org/wiki/File:Brahmi_Varnamala.png | CC0 |
-| `tab_kharosthi.jpg` | kharóšthí na mincích, B. Head 1910 | https://commons.wikimedia.org/wiki/File:Kharoshthi_letters.jpg | volné dílo |
+| `tab_beames_1872.jpg` | comparison table of five scripts, J. Beames 1872 | https://commons.wikimedia.org/wiki/File:Table_of_Indian_alphabets_-_Beames_1872.png | public domain |
+| `ruk_devanagari_kalpasutra_1465.jpg` | folio of the Kalpasútra, Jaunpur, about 1465, Metropolitan Museum | https://commons.wikimedia.org/wiki/File:MET_DP164512.jpg | CC0 |
+| `ruk_sarada_kasmir.jpg` | Sharada, a Kashmiri manuscript | https://commons.wikimedia.org/wiki/File:Sharada_script_manuscript,_Kashmir.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
+| `ruk_sarada_s_malbou.jpg` | Sharada, a folio with a painting | https://commons.wikimedia.org/wiki/File:Sarada_Script_of_Kashmir.jpg | public domain |
+| `tab_sarada_souhlasky.jpg` | Sharada, consonants | https://commons.wikimedia.org/wiki/File:Sharada-Consonants.jpg | CC BY-SA 3.0 |
+| `tab_sarada_samohlasky.jpg` | Sharada, vowels | https://commons.wikimedia.org/wiki/File:Sharada-Vowels.jpg | CC BY-SA 3.0 |
+| `ruk_grantha_16st.jpg` | Grantha, Arthashastra, about the 16th c. | https://commons.wikimedia.org/wiki/File:Rediscovered_circa_16th_century_Arthashastra_manuscript_in_Grantha_script_from_the_Oriental_Research_Institute_(ORI)_which_was_found_in_1905_03.jpg | public domain |
+| `ruk_grantha_vedy.jpg` | Grantha, Vedas on palm leaves | https://commons.wikimedia.org/wiki/File:Vedas_palm_leaf_manuscript,_Tamil_Grantha_Script,_Sanskrit,_Tamil_Nadu.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
+| `tab_grantha.jpg` | Grantha, table | https://commons.wikimedia.org/wiki/File:Grantha_aksharamala.png | CC0 |
+| `tab_malajalam.jpg` | Malayalam script, table | https://commons.wikimedia.org/wiki/File:Malayalam_Aksharamala.png | CC0 |
+| `tab_telugu.jpg` | Telugu script, table | https://commons.wikimedia.org/wiki/File:Telugu_Aksharamala.png | CC0 |
+| `ruk_nandinagari.jpg` | Nandinagari, palm leaf | https://commons.wikimedia.org/wiki/File:Nandinagari_Manuscript.jpg | CC BY-SA 3.0 |
+| `tab_nandinagari.jpg` | Nandinagari, table | https://commons.wikimedia.org/wiki/File:Nandin%C4%81gar%C4%AB_Aksharamala.png | CC0 |
+| `tab_siddham.jpg` | Siddham, table | https://commons.wikimedia.org/wiki/File:Siddha%E1%B9%83_aksharamala.png | CC0 |
+| `ruk_siddham_927.jpg` | Dharani Pratisara, print of 927 | https://commons.wikimedia.org/wiki/File:Pratisara_Mantra1.png | public domain |
+| `ruk_bhudzimol_1407.jpg` | Naradasmrti, Bhujimol, 1407 | https://commons.wikimedia.org/wiki/File:1407_CE,_Naradasmriti_Hindu_law_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
+| `ruk_nevarske_1408.jpg` | Newar manuscript, 1408 | https://commons.wikimedia.org/wiki/File:A_Newar-language_palm-leaf_manuscript_written_in_Bhujimol_and_Newar_script,_1408_CE.jpg | public domain |
+| `tab_bhudzimol.jpg` | Bhujimol, signs and numerals | https://commons.wikimedia.org/wiki/File:Bhujimol_script_characters_(Unicode).svg | CC0 |
+| `tab_randzana.jpg` | Ranjana, table | https://commons.wikimedia.org/wiki/File:Ranjana_Varnamala.png | CC0 |
+| `ruk_bengalske_13st.jpg` | Cikitsasarasangraha, 13th c. | https://commons.wikimedia.org/wiki/File:13th-century_Cikitsa-sara-sangraha,_Vangasena,_medical_text,_Sanskrit,_palm_leaf_manuscript.jpg | CC BY-SA 4.0 (Ms Sarah Welch) |
+| `ruk_tirhuta_varnaratnakara.jpg` | Varna Ratnakara, Tirhuta, copy 1507 (image from the 1940 edition) | https://commons.wikimedia.org/wiki/File:Manuscript_of_Varna_Ratnakara,_Tirhuta_script.jpg | public domain |
+| `tab_tirhuta.jpg` | Tirhuta, table | https://commons.wikimedia.org/wiki/File:Tirhuta_aksharamala.png | CC0 |
+| `tab_tibetske_ucan_ume.jpg` | dbu-can next to dbu-med | https://commons.wikimedia.org/wiki/File:Uchen_and_Um%C3%AA_scripts.svg | CC BY-SA 4.0 (Goran tek-en) |
+| `tab_tibetske_ume_rukou.jpg` | dbu-med written by hand | https://commons.wikimedia.org/wiki/File:Tibetan_Ume_script.png | CC BY-SA 4.0 |
+| `tab_tibetske_ucan.jpg` | dbu-can, table | https://commons.wikimedia.org/wiki/File:Tibetan_Varnamala_(Uchen).png | CC0 |
+| `tab_tibetske_drutsa.jpg` | drutsa cursive, table | https://commons.wikimedia.org/wiki/File:Tibetan_Varnamala_(Drutsa).png | CC0 |
+| `ruk_tibetske_kronika_dunhuang.jpg` | Old Tibetan Chronicle, Pelliot tibétain 1287, 11th c. | https://commons.wikimedia.org/wiki/File:1st_page_detail_of_Old_Tibetan_Chronicle,_Pelliot_tib%C3%A9tain_1287_at_Biblioth%C3%A8que_nationale_de_France_(cropped).jpeg | public domain |
+| `ruk_tibetske_14_15st.jpg` | Tibetan folio, 14th to 15th c., Metropolitan Museum | https://commons.wikimedia.org/wiki/File:MET_1986_509_1b_d1.jpeg | CC0 |
+| `tisk_tibetske_ucan_moderni.jpg` | modern Tibetan woodblock print | https://commons.wikimedia.org/wiki/File:Unknown_Tibetan_Sanskrit_Text.jpg | CC0 |
+| `tab_brahmi.jpg` | Brahmi, table | https://commons.wikimedia.org/wiki/File:Brahmi_Varnamala.png | CC0 |
+| `tab_kharosthi.jpg` | Kharosthi on coins, B. Head 1910 | https://commons.wikimedia.org/wiki/File:Kharoshthi_letters.jpg | public domain |

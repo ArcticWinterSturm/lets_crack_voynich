@@ -1,271 +1,271 @@
-# Dluhy na skenech: f49v a f66r v plném rozlišení, stupnice v kresbách
+# Debts on the scans: f49v and f66r at full resolution, scales in the drawings
 
-*Pozorování, 2. až 3. 10. 2026. Zadání RemoteFox: sehnat lepší skeny f49v a f66r, rozhodnout na nich tři otevřené otázky z `docs/pozorovani/cisla.md` a `docs/pozorovani/rada_znacek.md`, a spočítat značky ve „stupnicích“ uvnitř kreseb, které `docs/pozorovani/okraje_skenu.md` jen popsal. Je to popis toho, co je vidět, ne výklad.*
+*Observation, 2 to 3 Oct 2026. Assignment from RemoteFox: get better scans of f49v and f66r, decide on them three open questions from `docs/pozorovani/cisla.md` and `docs/pozorovani/rada_znacek.md`, and count the marks in the "scales" inside the drawings that `docs/pozorovani/okraje_skenu.md` only described. It is a description of what is visible, not an interpretation.*
 
-## Shrnutí
+## Summary
 
-- **Sken f49v existuje ve dvojnásobném rozlišení** (2935 × 3769 bodů místo 1500 × 1926) a je stažený v `data/scans/f49v_full.jpg`. Znak ve sloupci má teď 20 až 45 bodů místo deseti. Pro f66r služba víc nedá: 2793 × 3707 jsme už měli.
-- **Rozhodnuto: `e` ze sloupce f49v není znak z 16. místa [řady](rada_znacek.md) na f57v.** Ve třech čitelných výskytech je to malé kulaté `c` bez dlouhého rovného horního tahu. Čtvrtý výskyt (řádek 5) je drobná značka poloviční velikosti a poznat nejde.
-- **Rozhodnuto: oblouček ze sloupce f49v nemá v řadě na f57v partnera.** Tři výskyty jsou navíc tři různé tvary (čistý oblouk, oblouk se zoubkem jako trojka, skoro zavřený kroužek).
-- **Rozhodnuto zčásti: číslice 1 až 5 na f49v mají tvary foliace, ne tvary značek složek.** Čtyřka je vzpřímená a otevřená, pětka je vlnovka s praporkem, trojka má rovný vršek, dvojka je ležaté „z“. Přesně tak vypadají číslice v číslech listů. Značky složek na týchž listech píší čtyřku smyčkou a pětku jako háček, tedy starším způsobem. Odstín je hnědý jako u sloupce, tah je o něco tenčí. Další číslice na okraji nejsou.
-- **Potvrzeno: přiřazení slov ke znakům na f66r.** Dvanáct slov z patnácti sedí jednoznačně, tři jsou na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Konstanta `PLACE` zůstává, jak byla. [Čísla testu se nemění](rada_znacek.md#sloupec-slov-na-f66r) ani při žádné ze sousedních variant: 4 z 15, při novém rozdání 1,7, stejně nebo víc ve 3 %.
-- **Stupnice v kresbách spočítané.** f67r2: 12 dlouhých „hřebenů“ a nejméně 23 krátkých skupin po 2 až 4 čárkách, počty nerostou a neopakují se pravidelně. f67v: 24 viditelných rámečků, v každém čtyři značky do kříže, žádná písmena. [Rozety](../popisky/fRos.md): malý kruh má 8 skupin po třech čárkách, řada kroužků na stopkách má 8 až 9 kroužků (ne 6). f70r1: 9 kroužků. f69r: 6 znaků v 6 polích a navíc pruh se šesti skupinami čárek, který dosud nikdo nepopsal.
-- **Nerozhodnuto:** kdo a kdy psal číslice na f49v (tvar ukazuje na ruku foliace, inkoust ne); počty zoubků v hřebenech f67r2 jsou s nejistotou o jeden; úsek 250° až 283° prstence f67r2 je nečitelný; dva rámečky f67v jsou schované v přehybu.
+- **The scan of f49v exists in double resolution** (2935 × 3769 pixels instead of 1500 × 1926) and is downloaded as `data/scans/f49v_full.jpg`. A sign in the column is now 20 to 45 pixels instead of ten. For f66r the service offers nothing more: we already had 2793 × 3707.
+- **Decided: the `e` from the column of f49v is not the sign from the 16th place of the [row](rada_znacek.md) on f57v.** In the three legible occurrences it is a small round `c` without a long straight top stroke. The fourth occurrence (line 5) is a tiny mark of half size and cannot be recognized.
+- **Decided: the little arc from the column of f49v has no partner in the row on f57v.** The three occurrences are moreover three different shapes (a pure arc, an arc with a notch like a three, an almost closed ring).
+- **Decided partly: the numerals 1 to 5 on f49v have the shapes of the foliation, not the shapes of the quire marks.** The four is upright and open, the five is a wavy line with a flag, the three has a straight top, the two is a lying "z". That is exactly what the numerals in the folio numbers look like. The quire marks on the same folios write the four as a loop and the five as a hook, that is in the older way. The shade is brown as in the column, the stroke is somewhat thinner. There are no further numerals in the margin.
+- **Confirmed: the assignment of words to signs on f66r.** Twelve words of fifteen fit unambiguously, three are on the edge between two signs (`saiin`, `qolsa`, `raral`). The constant `PLACE` stays as it was. [The numbers of the test do not change](rada_znacek.md#sloupec-slov-na-f66r) with any of the neighboring variants either: 4 of 15, 1.7 with a new deal, the same or more in 3%.
+- **The scales in the drawings counted.** f67r2: 12 long "combs" and at least 23 short groups of 2 to 4 strokes, the counts neither grow nor repeat regularly. f67v: 24 visible boxes, in each four marks in a cross, no letters. [Rosettes](../popisky/fRos.md): the small circle has 8 groups of three strokes, the row of small rings on stalks has 8 to 9 rings (not 6). f70r1: 9 small rings. f69r: 6 signs in 6 fields and in addition a strip with six groups of strokes that nobody has described so far.
+- **Undecided:** who wrote the numerals on f49v and when (the shape points to the hand of the foliation, the ink does not); the counts of teeth in the combs of f67r2 are uncertain by one; the section 250° to 283° of the ring f67r2 is illegible; two boxes of f67v are hidden in a fold.
 
-## A. Lepší skeny
+## A. Better scans
 
-Služba Yale (IIIF Image API, adresa manifestu je v `scripts/glyphs/fetch_scans.py`) vrací pro každý list soubor `info.json` s rozměry.
+The Yale service (IIIF Image API, the address of the manifest is in `scripts/glyphs/fetch_scans.py`) returns for each folio a file `info.json` with dimensions.
 
-| list | číslo obrázku ve službě | největší rozměr ve službě | co bylo v projektu | co je teď |
+| folio | image number in the service | largest dimension in the service | what was in the project | what is there now |
 |---|---|---|---|---|
 | f49v | 1006171 | 2935 × 3769 | 1500 × 1926 (`data/scans/f49v.jpg`) | 2935 × 3769 (`data/scans/f49v_full.jpg`) |
-| f66r | 1006192 | 2793 × 3707 | 2793 × 3707 (`data/scans/f66r.jpg`) | totéž, kopie v `data/scans/f66r_full.jpg` |
+| f66r | 1006192 | 2793 × 3707 | 2793 × 3707 (`data/scans/f66r.jpg`) | the same, a copy in `data/scans/f66r_full.jpg` |
 
-- f49v byla v projektu v polovičním rozlišení. Proč, nevím; `fetch_all.py` žádá `full/full`, a ten dnes vrátil 2935 × 3769. Stejně malých (šířka 1500) je v `data/scans/` většina herbáře, takže stejný dluh nejspíš platí pro další listy.
-- f66r je bajt po bajtu stejný soubor jako dřív. Větší služba nenabízí (nejvyšší stupeň v `info.json` je 2793 × 3707).
-- Staženo po jednom požadavku s pauzou 4 sekundy: manifest, dvakrát `info.json`, dva obrázky.
+- f49v was in the project in half resolution. Why, I do not know; `fetch_all.py` asks for `full/full`, and that returned 2935 × 3769 today. Equally small ones (width 1500) are most of the herbal in `data/scans/`, so the same debt probably holds for other folios.
+- f66r is byte for byte the same file as before. The service offers no larger one (the highest level in `info.json` is 2793 × 3707).
+- Downloaded one request at a time with a pause of 4 seconds: the manifest, twice `info.json`, two images.
 
-![f49v, sloupec před řádky v plném rozlišení; vlevo řádky 1 až 13 s číslicemi, vpravo řádky 14 až 26](../../images/znacky/f49v_sloupec_plne_rozliseni.jpg)
+![f49v, the column before the lines at full resolution; on the left lines 1 to 13 with numerals, on the right lines 14 to 26](../../images/znacky/f49v_sloupec_plne_rozliseni.jpg)
 
-## B. Tři otázky
+## B. Three questions
 
-### B1. f49v: `e` a oblouček proti řadě na f57v
+### B1. f49v: `e` and the little arc against the row on f57v
 
-Všechny výřezy jsou ve stejném měřítku (bod skenu f49v a bod skenu f57v jsou zvětšené stejně, obě stránky mají skoro stejnou šířku v bodech).
+All crops are at the same scale (a pixel of the scan of f49v and a pixel of the scan of f57v are enlarged equally, both pages have almost the same width in pixels).
 
-![Nahoře e ze sloupce f49v v řádcích 5, 13, 20 a 24; uprostřed 16. místo řady na f57v ve čtyřech opakováních; dole 22. znak sloupce na f66r](../../images/znacky/f49v_e_proti_f57v.jpg)
+![Top: e from the column of f49v in lines 5, 13, 20 and 24; middle: the 16th place of the row on f57v in four repetitions; bottom: the 22nd sign of the column on f66r](../../images/znacky/f49v_e_proti_f57v.jpg)
 
-Znak na 16. místě řady f57v je háček dolů vlevo, ze kterého vede dlouhý rovný tah doprava. Je asi 45 bodů široký a 25 vysoký, tedy skoro dvakrát širší než vyšší. V prvním opakování je tah oddělený od háčku. Na f66r je to přesně týž tvar.
+The sign at the 16th place of the row of f57v is a hook downward on the left from which a long straight stroke leads to the right. It is about 45 pixels wide and 25 tall, thus almost twice as wide as tall. In the first repetition the stroke is separated from the hook. On f66r it is exactly the same shape.
 
-| výskyt na f49v | co je vidět | týž tvar jako 16. místo f57v? |
+| occurrence on f49v | what is visible | same shape as the 16th place of f57v? |
 |---|---|---|
-| řádek 5 | drobná značka, asi 12 bodů, poloviční proti ostatním; háček s krátkým zobáčkem | **nejde poznat**; dlouhý tah tam není |
-| řádek 13 | kulaté `c`, asi 18 bodů široké a 22 vysoké, bez horního tahu | **ne** |
-| řádek 20 | kulaté `c` s vrškem zahnutým dovnitř | **ne** |
-| řádek 24 (zbytek na konci sloupce) | úzké vysoké `c`, skoro závorka; nad ním tečka | **ne** |
+| line 5 | a tiny mark, about 12 pixels, half against the others; a hook with a short beak | **cannot be recognized**; the long stroke is not there |
+| line 13 | a round `c`, about 18 pixels wide and 22 tall, without a top stroke | **no** |
+| line 20 | a round `c` with the top bent inward | **no** |
+| line 24 (the remainder at the end of the column) | a narrow tall `c`, almost a parenthesis; a dot above it | **no** |
 
-Znak ve sloupci f49v je obyčejné `e` textu, jen stojí samo. Znak řady f57v je jiný znak. Dosavadní „nejde poznat, spíš ne“ se mění na „ne“.
+The sign in the column of f49v is the ordinary `e` of the text, it just stands alone. The sign of the row of f57v is a different sign. The previous "cannot be recognized, rather no" changes to "no".
 
-![Nahoře oblouček ze sloupce f49v v řádcích 6, 14 a 21; pod ním místa 4, 12, 13, 17, 14, 15, 1 a 16 řady na f57v](../../images/znacky/f49v_obloucek_proti_f57v.jpg)
+![Top: the little arc from the column of f49v in lines 6, 14 and 21; below it places 4, 12, 13, 17, 14, 15, 1 and 16 of the row on f57v](../../images/znacky/f49v_obloucek_proti_f57v.jpg)
 
-| výskyt na f49v | co je vidět | týž tvar jako některý znak řady f57v? |
+| occurrence on f49v | what is visible | same shape as some sign of the row of f57v? |
 |---|---|---|
-| řádek 6 | čistý srpek otevřený doleva, jako pravá závorka | **ne**; žádné místo řady není samotný oblouk |
-| řádek 14 | oblouk otevřený doleva se zoubkem uprostřed, tvar malé trojky | **ne** |
-| řádek 21 | skoro zavřený kroužek s mezerou vlevo dole, větší a tlustší než `o` ve sloupci | **ne**; nejblíž je kroužku z 1. místa, ale není zavřený |
+| line 6 | a pure crescent open to the left, like a right parenthesis | **no**; no place of the row is a bare arc |
+| line 14 | an arc open to the left with a notch in the middle, the shape of a small three | **no** |
+| line 21 | an almost closed ring with a gap at the bottom left, larger and thicker than the `o` in the column | **no**; nearest is the ring from the 1st place, but it is not closed |
 
-- Nejbližší tvary řady jsou horní oblouky „otazníku“ (4. místo) a „dvojky“ (12. místo), ale oba mají dole patku nebo čárku, kterou oblouček nemá.
-- Tři výskyty obloučku nejsou jeden tvar. Že jde o týž znak, plyne jen z jeho místa v opakované šestici, ne z toho, jak vypadá.
+- The nearest shapes of the row are the top arcs of the "question mark" (4th place) and of the "two" (12th place), but both have a foot or a stroke at the bottom that the little arc does not have.
+- The three occurrences of the little arc are not one shape. That it is the same sign follows only from its place in the repeated six, not from how it looks.
 
-Pro úplnost celá řada sedmnácti ve čtyřech opakováních:
+For completeness the whole row of seventeen in four repetitions:
 
-![f57v, druhý prstenec: 17 míst řady ve čtyřech opakováních, každý znak postavený svisle](../../images/znacky/f57v_rada_17x4.jpg)
+![f57v, second ring: 17 places of the row in four repetitions, each sign set upright](../../images/znacky/f57v_rada_17x4.jpg)
 
-### B2. f49v: číslice 1 až 5
+### B2. f49v: numerals 1 to 5
 
-![Nahoře číslice z okraje f49v; uprostřed čísla listů (foliace) na f15r, f23r, f34r, f45r a f54r; dole značky složek 1 až 5 na f8v, f16v, f24v, f32v a f40v](../../images/znacky/f49v_cislice_proti_foliaci.jpg)
+![Top: numerals from the margin of f49v; middle: folio numbers (foliation) on f15r, f23r, f34r, f45r and f54r; bottom: quire marks 1 to 5 on f8v, f16v, f24v, f32v and f40v](../../images/znacky/f49v_cislice_proti_foliaci.jpg)
 
-**Tvary.**
+**Shapes.**
 
-| číslice | na okraji f49v | ve foliaci | ve značkách složek |
+| numeral | in the margin of f49v | in the foliation | in the quire marks |
 |---|---|---|---|
-| 1 | krátký tlustý svislý tah, tmavší než ostatní, v narůžovělé skvrně | svislý tah s patkou | slovem (`pm9`) |
-| 2 | ležaté „z“: rovný vršek, šikmý tah, rovná základna | stejné ležaté „z“ | kulatá dvojka se smyčkou |
-| 3 | rovný vršek, pod ním vlnovka | stejné: rovný vršek a vlnovka | dva oblouky nad sebou |
-| 4 | vzpřímená, otevřená, jako dnešní | stejná vzpřímená | smyčka (starý tvar, podobný „8“ s nožkami) |
-| 5 | vlnovka jako „S“ s praporkem doprava | stejná vlnovka s praporkem | háček podobný „y“ nebo „7“ |
+| 1 | a short thick vertical stroke, darker than the others, in a pinkish stain | a vertical stroke with a foot | in words (`pm9`) |
+| 2 | a lying "z": a straight top, a slanting stroke, a straight base | the same lying "z" | a round two with a loop |
+| 3 | a straight top, a wavy line under it | the same: a straight top and a wavy line | two arcs one above another |
+| 4 | upright, open, like today's | the same upright | a loop (an old shape, similar to an "8" with little legs) |
+| 5 | a wavy line like an "S" with a flag to the right | the same wavy line with a flag | a hook similar to "y" or "7" |
 
-- Číslice na okraji mají ve všech čtyřech srovnatelných případech tvar foliace a ve dvou případech (4 a 5) se zřetelně liší od tvarů ve značkách složek. Značky složek píší čtyřku smyčkou a pětku háčkem, tedy způsobem 15. století. Vzpřímená čtyřka a pětka jako „S“ s praporkem jsou tvary pozdější, od konce 15. století dál.
-- To je srovnání uvnitř rukopisu, ne datování. Říká jen, že číslice na okraji f49v patří tvarem k foliaci, ne ke značkám složek.
+- The numerals in the margin have in all four comparable cases the shape of the foliation and in two cases (4 and 5) clearly differ from the shapes in the quire marks. The quire marks write the four as a loop and the five as a hook, that is in the manner of the 15th century. The upright four and the five as an "S" with a flag are later shapes, from the end of the 15th century on.
+- This is a comparison within the manuscript, not dating. It says only that the numerals in the margin of f49v belong by shape to the foliation, not to the quire marks.
 
-**Hrot a odstín.** Měřeno na nejtmavších bodech tahu proti pergamenu kolem (`f49v_full.jpg`):
+**Stroke and shade.** Measured on the darkest pixels of the stroke against the parchment around (`f49v_full.jpg`):
 
-| co | šířka tahu (body) | o kolik je tah tmavší než pergamen | nahnědlost tahu proti pergamenu (červená minus modrá) |
+| what | width of the stroke (pixels) | how much darker the stroke is than the parchment | brownness of the stroke against the parchment (red minus blue) |
 |---|---|---|---|
-| číslice 1 až 5 | 2,6 až 3,7; střed 2,9 | 62 až 83 | 3 až 12 |
-| znaky sloupce vedle nich (řádky 2 až 4) | 3,4 až 4,5 | 57 až 99 | 10 až 16 |
-| text vedle (řádky 2 až 4) | 3,5 až 4,5 | 73 až 88 | 13 až 16 |
+| numerals 1 to 5 | 2.6 to 3.7; center 2.9 | 62 to 83 | 3 to 12 |
+| signs of the column next to them (lines 2 to 4) | 3.4 to 4.5 | 57 to 99 | 10 to 16 |
+| text next to them (lines 2 to 4) | 3.5 to 4.5 | 73 to 88 | 13 to 16 |
 
-- Tah číslic je asi o čtvrtinu tenčí a o něco méně hnědý než tah sloupce a textu. Rozdíl je malý, na hranici toho, co sken unese.
-- Jednička je jiná než ostatní čtyři: tmavší, skoro šedočerná, a stojí v narůžovělé skvrně. Číslice 2 až 5 jsou bledě hnědé.
-- Inkoust foliace je na skenech tmavý, šedohnědý. Číslice 2 až 5 na okraji jsou bledší než foliace. Tvar tedy mluví pro ruku foliace, odstín to nepotvrzuje.
+- The stroke of the numerals is about a quarter thinner and somewhat less brown than the stroke of the column and the text. The difference is small, at the limit of what the scan can bear.
+- The one is different from the other four: darker, almost gray-black, and it stands in a pinkish stain. The numerals 2 to 5 are pale brown.
+- The ink of the foliation is dark, gray-brown on the scans. The numerals 2 to 5 in the margin are paler than the foliation. The shape thus speaks for the hand of the foliation, the shade does not confirm it.
 
-**Další číslice níž na okraji: nejsou.** Okraj vlevo od sloupce jsem prošel v celé výšce stránky ve výřezech s vyrovnaným pozadím a silným kontrastem. U druhé a třetí šestice číslice nejsou. Vlevo od řádku 19 jsou tři tmavé tečky vedle sebe, u řádku 14 jedna tečka; tvar číslice nemá žádná. Vpravo od čtyřky je bledý šmouh, snad otisk.
+**Further numerals lower in the margin: there are none.** I went through the margin to the left of the column over the whole height of the page in crops with an equalized background and strong contrast. In the second and third six there are no numerals. To the left of line 19 there are three dark dots side by side, at line 14 one dot; none has the shape of a numeral. To the right of the four there is a pale smudge, perhaps an offset.
 
-![f49v, okraj u řádků 1 až 7: vlevo sken, vpravo totéž s vyrovnaným pozadím](../../images/znacky/f49v_okraj_kontrast_0.jpg)
+![f49v, margin at lines 1 to 7: on the left the scan, on the right the same with an equalized background](../../images/znacky/f49v_okraj_kontrast_0.jpg)
 
-![f49v, okraj u řádků 14 až 22; u řádku 19 tři tečky](../../images/znacky/f49v_okraj_kontrast_1.jpg)
+![f49v, margin at lines 14 to 22; at line 19 three dots](../../images/znacky/f49v_okraj_kontrast_1.jpg)
 
-![f49v, okraj u řádků 22 až 26 a pod textem](../../images/znacky/f49v_okraj_kontrast_2.jpg)
+![f49v, margin at lines 22 to 26 and under the text](../../images/znacky/f49v_okraj_kontrast_2.jpg)
 
-### B3. f66r: slova proti znakům a řádkům
+### B3. f66r: words against signs and lines
 
-Tabulka je v `data/f66r_sloupce.tsv`: 15 slov, 34 znaků a 32 řádků, u každého svislá souřadnice středu v bodech skenu, horní a dolní okraj, u slov nejbližší a druhý nejbližší znak se vzdáleností. Střed slova je střed pásu malých písmen (bez horních a dolních dotahů), střed znaku je střed jeho inkoustu, u řádku je `y_dolni` účaří. Polohy jsem nejdřív odečetl od oka a pak přeměřil výpočtem; liší se nejvýš o 8 bodů.
+The table is in `data/f66r_sloupce.tsv`: 15 words, 34 signs and 32 lines, for each the vertical coordinate of the center in scan pixels, the top and bottom edge, for words the nearest and second nearest sign with the distance. The center of a word is the center of the band of small letters (without ascenders and descenders), the center of a sign is the center of its ink, for a line `y_dolni` is the baseline. I first read the positions off by eye and then re-measured them by computation; they differ by at most 8 pixels.
 
-![f66r, levý okraj ve dvou půlkách: červeně středy slov, modře středy znaků s pořadím, zeleně účaří řádků textu](../../images/znacky/f66r_sloupce_polohy.jpg)
+![f66r, left margin in two halves: in red the centers of words, in blue the centers of signs with their order, in green the baselines of the lines of text](../../images/znacky/f66r_sloupce_polohy.jpg)
 
-| slovo | střed (y) | nejbližší znak | vzdálenost | druhý nejbližší | vzdálenost | dosavadní přiřazení | verdikt |
+| word | center (y) | nearest sign | distance | second nearest | distance | assignment so far | verdict |
 |---|---|---|---|---|---|---|---|
-| `rary` | 349 | 1 (`y`) | 24 | 2 | 83 | 1 | sedí |
-| `sals` | 497 | 3 (`s`) | 7 | 4 | 54 | 3 | sedí |
-| `qor` | 637 | 5 (`y`) | 11 | 6 | 40 | 5 | sedí |
-| `dary` | 797 | 8 (`f`) | 17 | 7 | 55 | 8 | sedí |
-| `ykeol` | 936 | 10 (`x`) | 21 | 11 | 51 | 10 | sedí |
-| `saly` | 1117 | 13 (`sh`) | 14 | 12 | 51 | 13 | sedí |
-| `salf` | 1284 | 15 (`f`) | 21 | 14 | 52 | 15 | sedí |
-| `fary` | 1453 | 17 (`y`) | 13 | 16 | 73 | 17 | sedí |
-| `qotesy` | 1630 | 19 (`d`) | 21 | 20 | 46 | 19 | sedí |
-| `ykaly` | 1792 | 22 (`c`) | 11 | 21 | 60 | 22 | sedí |
-| `doly` | 1960 | 24 (`x`) | 18 | 25 | 40 | 24 | sedí |
-| `saiin` | 2093 | 26 (`o`) | 23 | 27 | 36 | 26 | sedí, ale těsně |
-| `qokal` | 2245 | 29 (`r`) | 10 | 30 | 60 | 29 | sedí |
-| `qolsa` | 2406 | 31 (`o`) | 20 | 32 | 27 | 31 | na hraně mezi 31 a 32 |
-| `raral` | 2559 | 34 (`d`) | 21 | 33 | 47 | mezi 33 a 34 | na hraně; středem blíž 34, účařím blíž 33 |
+| `rary` | 349 | 1 (`y`) | 24 | 2 | 83 | 1 | fits |
+| `sals` | 497 | 3 (`s`) | 7 | 4 | 54 | 3 | fits |
+| `qor` | 637 | 5 (`y`) | 11 | 6 | 40 | 5 | fits |
+| `dary` | 797 | 8 (`f`) | 17 | 7 | 55 | 8 | fits |
+| `ykeol` | 936 | 10 (`x`) | 21 | 11 | 51 | 10 | fits |
+| `saly` | 1117 | 13 (`sh`) | 14 | 12 | 51 | 13 | fits |
+| `salf` | 1284 | 15 (`f`) | 21 | 14 | 52 | 15 | fits |
+| `fary` | 1453 | 17 (`y`) | 13 | 16 | 73 | 17 | fits |
+| `qotesy` | 1630 | 19 (`d`) | 21 | 20 | 46 | 19 | fits |
+| `ykaly` | 1792 | 22 (`c`) | 11 | 21 | 60 | 22 | fits |
+| `doly` | 1960 | 24 (`x`) | 18 | 25 | 40 | 24 | fits |
+| `saiin` | 2093 | 26 (`o`) | 23 | 27 | 36 | 26 | fits, but narrowly |
+| `qokal` | 2245 | 29 (`r`) | 10 | 30 | 60 | 29 | fits |
+| `qolsa` | 2406 | 31 (`o`) | 20 | 32 | 27 | 31 | on the edge between 31 and 32 |
+| `raral` | 2559 | 34 (`d`) | 21 | 33 | 47 | between 33 and 34 | on the edge; by the center nearer 34, by the baseline nearer 33 |
 
-- Řádek textu je vysoký 60 až 75 bodů, takže vzdálenost do 25 bodů znamená „ve výšce toho znaku“ a vzdálenost kolem 50 znamená „o půl řádku vedle“.
-- **Dvanáct slov sedí jednoznačně** (druhý nejbližší znak je aspoň dvakrát dál).
-- **`saiin`** stojí mezi 26. a 27. znakem, blíž 26.
-- **`qolsa`** stojí skoro přesně mezi 31. a 32. znakem (20 a 27 bodů).
-- **`raral`** stojí u dolního konce vysokého znaku `p` (33.) a u horního konce `d` (34.). Měřeno středy je blíž 34., měřeno účařím (dolní konec nohy `p` je na 2545, účaří slova 2573, účaří `d` 2620) je blíž 33. „Mezi 33. a 34.“ tedy platí.
-- Rozestupy slov ve znacích zůstávají 2, 2, 3, 2, 3, 2, 2, 2, 3, 2, 2, 3, 2, 2.
+- A line of text is 60 to 75 pixels tall, so a distance up to 25 pixels means "at the height of that sign" and a distance around 50 means "half a line aside".
+- **Twelve words fit unambiguously** (the second nearest sign is at least twice as far).
+- **`saiin`** stands between the 26th and 27th sign, nearer 26.
+- **`qolsa`** stands almost exactly between the 31st and 32nd sign (20 and 27 pixels).
+- **`raral`** stands at the lower end of the gallows `p` (33rd) and at the upper end of `d` (34th). Measured by centers it is nearer 34th, measured by baseline (the lower end of the leg of `p` is at 2545, the baseline of the word 2573, the baseline of `d` 2620) it is nearer 33rd. "Between the 33rd and 34th" thus holds.
+- The spacings of the words in signs stay 2, 2, 3, 2, 3, 2, 2, 2, 3, 2, 2, 3, 2, 2.
 
-**Konstanta `PLACE` v `scripts/archive/analysis/glossary_f66r.py` se nemění.** Tři hraniční slova jsem zkusil posunout na sousední znak v pracovní kopii skriptu (projektový skript jsem nespouštěl znovu, protože se v něm nic nezměnilo):
+**The constant `PLACE` in `scripts/archive/analysis/glossary_f66r.py` does not change.** I tried to move the three borderline words to a neighboring sign in a working copy of the script (I did not run the project script again, because nothing in it changed):
 
-| přiřazení | slovo končí znakem u sebe | při novém rozdání | stejně nebo víc | končí tím znakem nebo znakem pod ním | při novém rozdání | stejně nebo víc |
+| assignment | the word ends with the sign next to it | with a new deal | the same or more | ends with that sign or the sign under it | with a new deal | the same or more |
 |---|---|---|---|---|---|---|
-| dosavadní | 4 z 15 | 1,66 | 3,3 % | 5 z 15 | 2,19 | 2,0 % |
-| `raral` u 34. | 4 z 15 | 1,66 | 3,3 % | 5 z 15 | 2,19 | 2,0 % |
-| `saiin` u 27. | 4 z 15 | 1,66 | 3,3 % | 5 z 15 | 2,39 | 4,2 % |
-| `qolsa` u 32. | 4 z 15 | 1,66 | 3,3 % | 5 z 15 | 2,19 | 2,0 % |
-| všechny tři posunuté | 4 z 15 | 1,66 | 3,3 % | 5 z 15 | 2,39 | 4,2 % |
+| so far | 4 of 15 | 1.66 | 3.3% | 5 of 15 | 2.19 | 2.0% |
+| `raral` at 34th | 4 of 15 | 1.66 | 3.3% | 5 of 15 | 2.19 | 2.0% |
+| `saiin` at 27th | 4 of 15 | 1.66 | 3.3% | 5 of 15 | 2.39 | 4.2% |
+| `qolsa` at 32nd | 4 of 15 | 1.66 | 3.3% | 5 of 15 | 2.19 | 2.0% |
+| all three moved | 4 of 15 | 1.66 | 3.3% | 5 of 15 | 2.39 | 4.2% |
 
-Hlavní číslo (4 z 15, 1,7, 3 %) na nejistotě poloh nestojí: čtyři shody (`rary`·`y`, `sals`·`s`, `salf`·`f`, `fary`·`y`) jsou všechny u slov, která sedí jednoznačně.
+The main number (4 of 15, 1.7, 3%) does not stand on the uncertainty of positions: the four agreements (`rary`·`y`, `sals`·`s`, `salf`·`f`, `fary`·`y`) are all at words that fit unambiguously.
 
-**Znaky proti řádkům textu.** Řádků je 32. V horní polovině stojí znak u každého řádku (znaky 1 až 17 u řádků 1 až 17, s odchylkou do 33 bodů). Osmnáctý znak (`o`, 1537) nemá vlastní řádek: stojí ve výšce horní smyčky velkého prvního znaku odstavce, mezi řádky 17 a 18. Dole jsou znaky hustší než řádky a několik jich stojí mezi dvěma řádky:
+**Signs against the lines of text.** There are 32 lines. In the upper half a sign stands at every line (signs 1 to 17 at lines 1 to 17, with a deviation up to 33 pixels). The eighteenth sign (`o`, 1537) has no line of its own: it stands at the height of the upper loop of the large first sign of the paragraph, between lines 17 and 18. Lower down the signs are denser than the lines and several of them stand between two lines:
 
-| znak | střed (y) | nejbližší řádek | vzdálenost | co předpokládá skript (`LINE`) |
+| sign | center (y) | nearest line | distance | what the script assumes (`LINE`) |
 |---|---|---|---|---|
 | 26 (`o`) | 2067 | 24 | 32 | 25 |
 | 27 (`@195;`) | 2129 | 25 | 16 | 25 |
-| 29 (`r`) | 2235 | 26 | 36 (k řádku 27 je to 37) | 27 |
+| 29 (`r`) | 2235 | 26 | 36 (to line 27 it is 37) | 27 |
 | 32 (`x`) | 2433 | 29 | 17 | 30 |
-| 33 (`p`) | 2509 | 31 | 35 (k řádku 30 je to 33) | 31 |
+| 33 (`p`) | 2509 | 31 | 35 (to line 30 it is 33) | 31 |
 
-Tabulka `LINE` ve skriptu se tedy u znaků 26 a 32 liší od měření o jeden řádek. Neměnil jsem ji (zadání dovoluje jen `PLACE`). Na testy „slovo stojí v řádku ve své výšce“ to má vliv jen u slov `saiin` a `qolsa`; výsledek těch testů byl nula z patnácti.
+The table `LINE` in the script thus differs from the measurement by one line for signs 26 and 32. I did not change it (the assignment allows only `PLACE`). For the tests "a word stands in a line at its height" this has an influence only for the words `saiin` and `qolsa`; the result of those tests was zero of fifteen.
 
-## C. Stupnice v kresbách
+## C. Scales in the drawings
 
-Úhly u prstenců se měří od svislice ve směru hodin, jako v `docs/pozorovani/f57v_kotouc.md`.
+Angles at rings are measured from the vertical clockwise, as in `docs/pozorovani/f57v_kotouc.md`.
 
-### f67r2: vnější prstenec
+### f67r2: the outer ring
 
-![f67r2, vnější prstenec narovnaný do šesti pásů po 60°; červená čísla jsou úhly](../../images/znacky/f67r2_prstenec_narovnany.jpg)
+![f67r2, the outer ring straightened into six bands of 60°; the red numbers are angles](../../images/znacky/f67r2_prstenec_narovnany.jpg)
 
-Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci střídavě s [červenými slovy](../popisky/f67r2.md); červená slova tvoří vlastní prstenec uvnitř a pás se značkami běží souvisle vně. V pásu jsou čtyři druhy prvků:
+The description in `okraje_skenu.md` was imprecise. The strokes do not stand in one ring alternating with the [red words](../popisky/f67r2.md); the red words form a ring of their own inside and the band with marks runs continuously outside. In the band there are four kinds of elements:
 
-- **krátká skupina:** vodorovná čárka, přes ni 2 až 4 svislé čárky;
-- **hřeben:** dlouhý blok, na obou koncích 2 až 5 svislých čárek, mezi nimi dvě řady drobných šikmých zoubků nebo kroužků nad sebou;
-- **dvojtečka:** dvě tečky nebo dva kroužky nad sebou;
-- **žlutý úsek:** kus pásu vyplněný žlutou barvou.
+- **short group:** a horizontal stroke with 2 to 4 vertical strokes across it;
+- **comb:** a long block, at both ends 2 to 5 vertical strokes, between them two rows of tiny slanting teeth or small rings one above the other;
+- **colon:** two dots or two small rings one above the other;
+- **yellow section:** a piece of the band filled with yellow color.
 
-Řada po obvodu (K s číslem je krátká skupina a počet svislých čárek, H s číslem je hřeben a počet zoubků v horní řadě, `:` dvojtečka, Ž žlutý úsek):
+The row along the circumference (K with a number is a short group and the count of vertical strokes, H with a number is a comb and the count of teeth in the upper row, `:` a colon, Y a yellow section):
 
-| úhel | prvky |
+| angle | elements |
 |---|---|
-| 350° až 60° | K2, H8, Ž, K3, `:`, K4, Ž, H6, H6 (kroužky), Ž |
-| 60° až 120° | H7, `:`, K2, H6 (kroužky, bledý), `:`, K2 nebo K3, Ž, H8 |
-| 120° až 180° | K3, `:`, K3, `:`, Ž, H8, H se 4 páry teček, K2, Ž, H8 |
-| 180° až 250° | K2, Ž, K3, `:`, K2, Ž, K2, `:`, K2, Ž, K3, `:`, K2, Ž, K2, `:`, K1 nebo K2, Ž, K?, K3, K2 nebo K3 |
-| 250° až 283° | nečitelné (skvrna a zlom pergamenu) |
-| 283° až 350° | K3, `:`, K2, H7, K3, `:`, H5 nebo H6 (kroužky), H7, Ž |
+| 350° to 60° | K2, H8, Y, K3, `:`, K4, Y, H6, H6 (small rings), Y |
+| 60° to 120° | H7, `:`, K2, H6 (small rings, pale), `:`, K2 or K3, Y, H8 |
+| 120° to 180° | K3, `:`, K3, `:`, Y, H8, H with 4 pairs of dots, K2, Y, H8 |
+| 180° to 250° | K2, Y, K3, `:`, K2, Y, K2, `:`, K2, Y, K3, `:`, K2, Y, K2, `:`, K1 or K2, Y, K?, K3, K2 or K3 |
+| 250° to 283° | illegible (a stain and a break of the parchment) |
+| 283° to 350° | K3, `:`, K2, H7, K3, `:`, H5 or H6 (small rings), H7, Y |
 
-- **Hřebenů je 12** a všechny stojí v horní a pravé části kruhu (300° přes 0° do 177°). Zoubků mají postupně 7, 5 až 6, 7, 8, 6, 6, 7, 6, 8, 8, 4 a 8. Tři hřebeny mají místo zoubků kroužky. Počty se neopakují pravidelně a nerostou.
-- **Krátkých skupin je čitelných 23**, v nečitelném úseku je místo na dalších pět nebo šest. Mají 2, 3 nebo 4 svislé čárky: dvojka nejméně 10krát, trojka nejméně 8krát, čtyřka jednou, čtyři skupiny nerozhodnu. Pětka ani šestka se nevyskytuje.
-- **Dvojteček je čitelných 11.**
-- **Dolní levá část (180° až 250°) je pravidelná:** krátká skupina, žlutý úsek, krátká skupina, dvojtečka, a tak dál, s krokem asi 5,8° na skupinu. Tady hřebeny nejsou vůbec.
-- Dvanáct hřebenů a dvanáct červených slov je stejný počet, ale nestojí proti sobě: slova jsou rozložená po celém obvodu, hřebeny jen po dvou třetinách.
-- Z čísel 4, 5, 6, 12, 17: dvanáct je počet hřebenů; čtyřka a šestka se objevují jen jako jednotlivé počty čárek nebo zoubků, sedmnáctka nikde.
+- **There are 12 combs** and all stand in the upper and right part of the circle (300° over 0° to 177°). They have in order 7, 5 to 6, 7, 8, 6, 6, 7, 6, 8, 8, 4 and 8 teeth. Three combs have small rings instead of teeth. The counts neither repeat regularly nor grow.
+- **Short groups legible are 23**, in the illegible section there is room for another five or six. They have 2, 3 or 4 vertical strokes: a two at least 10 times, a three at least 8 times, a four once, four groups I cannot decide. A five or a six does not occur.
+- **Colons legible are 11.**
+- **The lower left part (180° to 250°) is regular:** a short group, a yellow section, a short group, a colon, and so on, with a step of about 5.8° per group. Combs are not there at all.
+- Twelve combs and twelve red words are the same number, but they do not stand against each other: the words are spread over the whole circumference, the combs only over two thirds.
+- Of the numbers 4, 5, 6, 12, 17: twelve is the number of combs; four and six appear only as individual counts of strokes or teeth, seventeen nowhere.
 
-### f67v: rámečky ve vnějším prstenci
+### f67v: boxes in the outer ring
 
-![f67v, vnější prstenec narovnaný do šesti pásů po 60°](../../images/znacky/f67v_prstenec_narovnany.jpg)
+![f67v, the outer ring straightened into six bands of 60°](../../images/znacky/f67v_prstenec_narovnany.jpg)
 
-- Prstenec se skládá z jednotek **rámeček, slovo, rámeček**, mezi jednotkami je mezera. Každé slovo má tedy rámeček před sebou i za sebou.
-- **Viditelných jednotek je 12, rámečků 24.** Mezi 71° a 113° je prstenec schovaný v přehybu listu; podle rozteče (jednotka zabírá asi 20,5°) se tam vejdou ještě dvě jednotky, tedy celkem nejspíš 14 jednotek a 28 rámečků. Mezi 248° a 305° prstenec není vůbec, kruh je tam otevřený.
+- The ring is composed of units **box, word, box**, between the units there is a gap. Each word thus has a box before it and after it.
+- **Visible units are 12, boxes 24.** Between 71° and 113° the ring is hidden in a fold of the folio; by the spacing (a unit takes about 20.5°) two more units fit there, so altogether probably 14 units and 28 boxes. Between 248° and 305° the ring is absent altogether, the circle is open there.
 
-![f67v, všech 24 viditelných rámečků zvětšených, s úhlem začátku](../../images/znacky/f67v_ramecky_24.jpg)
+![f67v, all 24 visible boxes enlarged, with the angle of the beginning](../../images/znacky/f67v_ramecky_24.jpg)
 
-**Co je v rámečcích.** Nejsou to znaky ve dvou řadách. V každém rámečku stojí **čtyři značky do kříže**: jedna u horní strany, jedna u levé, jedna u pravé a jedna u dolní, všechny míří dovnitř, střed je prázdný.
+**What is in the boxes.** They are not signs in two rows. In each box there stand **four marks in a cross**: one at the top side, one at the left, one at the right and one at the bottom, all point inward, the center is empty.
 
-| rámečky | podoba značek | počet značek |
+| boxes | form of the marks | count of marks |
 |---|---|---|
-| 1 až 10 (306° až 46°) | malé smyčky na stopce: vlevo jako „p“, vpravo jako „q“, nahoře visící „u“, dole „n“ | 4 v každém |
-| 11 (49,5°) | čárky; pravá je zdvojená | 5 |
-| 12 až 20 (67° až 200°) | krátké rovné čárky | 4 v každém |
-| 21 (204,5°) | čárky; dolní zdvojená | 5 |
-| 22 (220,5°) | čárky; pravá i dolní zdvojená | 6 |
-| 23 (227,5°) | čárky; dolní zdvojená | 5 |
-| 24 (243°) | čárky; dolní okraj uříznutý | 3 viditelné |
+| 1 to 10 (306° to 46°) | small loops on a stalk: on the left like a "p", on the right like a "q", at the top a hanging "u", at the bottom an "n" | 4 in each |
+| 11 (49.5°) | strokes; the right one doubled | 5 |
+| 12 to 20 (67° to 200°) | short straight strokes | 4 in each |
+| 21 (204.5°) | strokes; the bottom one doubled | 5 |
+| 22 (220.5°) | strokes; the right and bottom one doubled | 6 |
+| 23 (227.5°) | strokes; the bottom one doubled | 5 |
+| 24 (243°) | strokes; the bottom edge cut off | 3 visible |
 
-- Řada počtů po obvodu: 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, (přehyb), 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 5, 3+. Počet je stálý, čtyři; odchylky jsou zdvojené čárky ve čtyřech rámečcích.
-- **Proti [řadě sedmnácti](rada_znacek.md) z f57v: nic společného.** Značky v rámečcích nejsou písmena. Smyčky v prvních deseti rámečcích připomínají `o` nebo `y` jen tím, že mají očko; v dalších čtrnácti je táž figura nakreslená čtyřmi čárkami. Je to opakovaný obrázek (čtverec se čtyřmi výstupky dovnitř), ne zápis.
+- The row of counts along the circumference: 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, (fold), 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 5, 3+. The count is steady, four; deviations are doubled strokes in four boxes.
+- **Against the [row of seventeen](rada_znacek.md) from f57v: nothing in common.** The marks in the boxes are not letters. The loops in the first ten boxes recall `o` or `y` only by having an eye; in the next fourteen the same figure is drawn by four strokes. It is a repeated picture (a square with four projections inward), not writing.
 
-### Rozety, levá dolní čtvrtina: malý kruh
+### Rosettes, lower left quarter: the small circle
 
-![Rozety, malý kruh s dvojitým obvodem](../../images/znacky/fRos_kruh_s_dilky_zvetseny.jpg)
+![Rosettes, a small circle with a double circumference](../../images/znacky/fRos_kruh_s_dilky_zvetseny.jpg)
 
-- Mezi dvěma kružnicemi obvodu je **8 skupin** po 45°: nahoře, vpravo nahoře, vpravo, vpravo dole, dole, vlevo dole, vlevo, vlevo nahoře.
-- Řada počtů od horní skupiny ve směru hodin: **3, 3, 3, 3 nebo 4, 3, 3, 3, 3.** Skupina vpravo dole je slitá a čtvrtou čárku nevyloučím. Celkem 24, nebo 25 čárek.
-- Uvnitř je značka ze dvou tahů do pravého úhlu se smyčkou nahoře a kroužkem na konci vodorovného tahu. Kolem kruhu stojí [krátká slova](../popisky/fRos.md).
+- Between the two circles of the circumference there are **8 groups** at 45°: top, top right, right, bottom right, bottom, bottom left, left, top left.
+- The row of counts from the top group clockwise: **3, 3, 3, 3 or 4, 3, 3, 3, 3.** The group at the bottom right is fused and I cannot exclude a fourth stroke. Altogether 24, or 25 strokes.
+- Inside there is a mark of two strokes at a right angle with a loop at the top and a small ring at the end of the horizontal stroke. Around the circle stand [short words](../popisky/fRos.md).
 
-### Rozety, pravý horní roh: řada kroužků na stopkách
+### Rosettes, upper right corner: the row of small rings on stalks
 
-![Rozety, řada kroužků na stopkách](../../images/znacky/fRos_rada_krouzku_zvetsena.jpg)
+![Rosettes, a row of small rings on stalks](../../images/znacky/fRos_rada_krouzku_zvetsena.jpg)
 
-- Kroužků je **8 jistých a devátý nejistý** (první zleva je spíš malý rámeček než kroužek). Dřívější údaj 6 neplatí. Nad posledním kroužkem vpravo je ještě tečka.
-- Každý kroužek visí pod dvojicí obloučků. Řada jde po oblouku zleva dole doprava nahoru. Druhá řada bez kroužků je řada obloučků nad nimi.
+- There are **8 certain small rings and a ninth uncertain** (the first from the left is rather a small box than a ring). The earlier figure 6 does not hold. Above the last ring on the right there is a dot too.
+- Each small ring hangs under a pair of little arcs. The row goes along an arc from bottom left to top right. The second row without rings is the row of little arcs above them.
 
-### f70r1: řada kroužků na začátku vnějšího prstence
+### f70r1: the row of small rings at the beginning of the outer ring
 
-![f70r1, řada kroužků na začátku vnějšího prstence](../../images/znacky/f70r_rada_krouzku_zvetsena.jpg)
+![f70r1, the row of small rings at the beginning of the outer ring](../../images/znacky/f70r_rada_krouzku_zvetsena.jpg)
 
-- **9 kroužků** těsně za sebou, první dva jsou spojené. Před nimi dvě nebo tři tečky, za nimi jeden znak, krátké slovo a řídká řada asi deseti teček.
+- **9 small rings** closely one after another, the first two are joined. Before them two or three dots, after them one sign, a short word and a sparse row of about ten dots.
 
-### f69r: znaky mezi cípy hvězdy a pruh s čárkami
+### f69r: signs between the points of the star and the strip with strokes
 
-![f69r, střed kruhu s šesticípou hvězdou](../../images/znacky/f69r_stred_zvetseny.jpg)
+![f69r, the center of the circle with a six-pointed star](../../images/znacky/f69r_stred_zvetseny.jpg)
 
-- Hvězda má 6 cípů a mezi nimi 6 polí; v každém poli stojí jedna značka: vlevo nahoře `y`, nahoře `d`, vpravo nahoře `o`, vpravo malý znak se smyčkou a ocáskem, dole znak podobný `s`, vlevo dole dvojznak (přepis `ed`). Počet 6, žádný se neopakuje.
-- Každý cíp hvězdy končí úsekem ze **3 tmavých dílků** (u horního cípu možná 4). Řada: 3 nebo 4, 3, 3, 3, 3, 3.
+- The star has 6 points and between them 6 fields; in each field stands one mark: at the top left `y`, at the top `d`, at the top right `o`, on the right a small sign with a loop and a tail, at the bottom a sign similar to `s`, at the bottom left a double sign (transcription `ed`). The count is 6, none repeats.
+- Each point of the star ends with a section of **3 dark segments** (at the top point perhaps 4). The row: 3 or 4, 3, 3, 3, 3, 3.
 
-![f69r, pruh se skupinami čárek v jednom poli kruhu, otočený do vodorovné polohy; střed kruhu je vlevo](../../images/znacky/f69r_pruh_s_carkami.jpg)
+![f69r, a strip with groups of strokes in one field of the circle, rotated to horizontal; the center of the circle is on the left](../../images/znacky/f69r_pruh_s_carkami.jpg)
 
-- **Nový nález:** v jednom z polí mezi paprsky (vpravo nahoře od středu) není slovo, ale úzký pruh rozdělený na **6 skupin svislých čárek oddělených jednotlivými tečkami**. Od středu ven mají skupiny asi 3, 3 až 4, 4, 5, 5 a 4 čárky (poslední je vybledlá). Pruh se ven rozšiřuje a čárek přibývá s šířkou. V `okraje_skenu.md` tenhle pruh není.
+- **A new finding:** in one of the fields between the rays (to the upper right from the center) there is no word, but a narrow strip divided into **6 groups of vertical strokes separated by single dots**. From the center outward the groups have about 3, 3 to 4, 4, 5, 5 and 4 strokes (the last is faded). The strip widens outward and strokes increase with the width. In `okraje_skenu.md` this strip is not.
 
-### Souhrn počtů
+### Summary of counts
 
-| místo | co se počítá | řada počtů | stálé, roste, opakuje se? |
+| place | what is counted | row of counts | steady, growing, repeating? |
 |---|---|---|---|
-| f67r2, hřebeny | zoubky v hřebenu | 7, 5 až 6, 7, 8, 6, 6, 7, 6, 8, 8, 4, 8 | 12 hřebenů; počty kolísají mezi 6 a 8 |
-| f67r2, krátké skupiny | svislé čárky | 2 a 3, jednou 4 | střídají se bez pravidla |
-| f67v | značky v rámečku | 4, výjimečně 5 nebo 6 | stálé |
-| rozety, malý kruh | čárky ve skupině | 3, 3, 3, 3 nebo 4, 3, 3, 3, 3 | stálé; 8 skupin |
-| rozety, kroužky na stopkách | kroužky | 8 nebo 9 | jedna řada |
-| f70r1 | kroužky | 9 | jedna řada |
-| f69r, pole hvězdy | znaky | 6 | jedna řada, každý jiný |
-| f69r, cípy hvězdy | dílky | 3 (jednou možná 4) | stálé |
-| f69r, pruh | čárky ve skupině | 3, 3 až 4, 4, 5, 5, 4 | 6 skupin; roste s šířkou pruhu |
+| f67r2, combs | teeth in a comb | 7, 5 to 6, 7, 8, 6, 6, 7, 6, 8, 8, 4, 8 | 12 combs; counts fluctuate between 6 and 8 |
+| f67r2, short groups | vertical strokes | 2 and 3, once 4 | alternate without a rule |
+| f67v | marks in a box | 4, exceptionally 5 or 6 | steady |
+| rosettes, small circle | strokes in a group | 3, 3, 3, 3 or 4, 3, 3, 3, 3 | steady; 8 groups |
+| rosettes, small rings on stalks | small rings | 8 or 9 | one row |
+| f70r1 | small rings | 9 | one row |
+| f69r, fields of the star | signs | 6 | one row, each different |
+| f69r, points of the star | segments | 3 (once perhaps 4) | steady |
+| f69r, strip | strokes in a group | 3, 3 to 4, 4, 5, 5, 4 | 6 groups; grows with the width of the strip |
 
-Čísla, na která se zadání ptá: **4** je počet značek v každém rámečku f67v. **6** je počet polí a znaků na f69r a počet skupin v pruhu tamtéž. **12** je počet hřebenů na f67r2 (a červených slov) a počet viditelných jednotek na f67v. **5** se objevuje jen jako jednotlivý počet čárek. **17** se neobjevuje nikde. Žádná řada počtů neroste po jedné jako počítadlo.
+The numbers that the assignment asks about: **4** is the number of marks in each box of f67v. **6** is the number of fields and signs on f69r and the number of groups in the strip there. **12** is the number of combs on f67r2 (and of red words) and the number of visible units on f67v. **5** appears only as an individual count of strokes. **17** does not appear anywhere. No row of counts grows by one like a counter.
 
-## Čím si nejsem jistý
+## What I am unsure about
 
-- **Zoubky v hřebenech f67r2.** Zoubek má 3 až 4 body a dvě řady se slévají. Počty beru s nejistotou o jeden, u dvou bledých hřebenů (82° až 95° a 320° až 330°) o dva. Počet hřebenů (12) a to, že v úseku 180° až 250° žádný není, je jisté.
-- **Úsek 250° až 283° na f67r2** nečtu. Jestli tam je třináctý hřeben, nevím; podle okolí tam čekám krátké skupiny.
-- **Počty čárek v krátkých skupinách f67r2.** U některých nerozhodnu, jestli první svislý tah patří ke skupině, nebo je to konec vodorovné čárky. Dvojka proti trojce je proto u čtyř až pěti skupin nejistá.
-- **Přehyb na f67v.** Dvě jednotky pod přehybem jsou odhad z rozteče, ne pozorování.
-- **Stáří číslic na f49v.** Tvar říká „jako foliace“, odstín je bledší než foliace a blíž sloupci. Foliaci jsem srovnával jen na pěti listech a ve skenech polovičního rozlišení. Datování tvarů číslic (kdy se která podoba čtyřky a pětky používala) uvádím z obecné znalosti, neověřoval jsem ho v literatuře.
-- **`e` v řádku 5 na f49v.** Je poloviční proti ostatním a tvar se nedá přečíst ani v plném rozlišení. Může to být nedopsaný nebo setřený znak.
-- **Kopie f49v v polovičním rozlišení.** Nevím, proč ji projekt měl malou. Jestli se ve stejném stavu nacházejí další listy herbáře (šířka 1500), tvrzení dřívějších dokumentů o tom, co „na skenu nejde poznat“, se u nich mohou změnit.
-- **Tabulka `LINE` ve `scripts/archive/analysis/glossary_f66r.py`** se u znaků 26 a 32 liší od měření o jeden řádek. Na hlavní výsledek to vliv nemá, ale tabulka by se měla opravit podle `data/f66r_sloupce.tsv`.
-- **Pruh na f69r.** Počty čárek ve skupinách jsou s nejistotou o jednu, vnitřní konec pruhu u středu je slitý.
+- **Teeth in the combs of f67r2.** A tooth is 3 to 4 pixels and the two rows merge. I take the counts with an uncertainty of one, for two pale combs (82° to 95° and 320° to 330°) of two. The number of combs (12) and the fact that in the section 180° to 250° there is none is certain.
+- **The section 250° to 283° on f67r2** I cannot read. Whether there is a thirteenth comb there I do not know; from the surroundings I expect short groups there.
+- **Counts of strokes in the short groups of f67r2.** For some I cannot decide whether the first vertical stroke belongs to the group or is the end of the horizontal stroke. A two against a three is therefore uncertain for four to five groups.
+- **The fold on f67v.** The two units under the fold are an estimate from the spacing, not an observation.
+- **The age of the numerals on f49v.** The shape says "like the foliation", the shade is paler than the foliation and nearer the column. I compared the foliation only on five folios and in scans of half resolution. The dating of the shapes of numerals (when which form of the four and five was used) I give from general knowledge, I did not verify it in the literature.
+- **`e` in line 5 on f49v.** It is half-size against the others and the shape cannot be read even at full resolution. It may be an unfinished or rubbed-off sign.
+- **The copy of f49v in half resolution.** I do not know why the project had it small. If other folios of the herbal are in the same state (width 1500), the claims of earlier documents about what "cannot be recognized on the scan" may change for them.
+- **The table `LINE` in `scripts/archive/analysis/glossary_f66r.py`** differs from the measurement by one line for signs 26 and 32. It has no influence on the main result, but the table should be corrected according to `data/f66r_sloupce.tsv`.
+- **The strip on f69r.** The counts of strokes in the groups are uncertain by one, the inner end of the strip at the center is fused.
