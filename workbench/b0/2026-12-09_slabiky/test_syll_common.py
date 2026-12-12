@@ -193,6 +193,7 @@ def test_a_cell_is_read_only_above_every_draw_of_every_null() -> None:
 
 
 def test_the_cells_have_names_of_their_own() -> None:
-    cells = [*syll_run.plant_cells(), *syll_run.i386_cells()]
+    cells = [*syll_run.plant_cells(), *syll_run.i386_cells(), *syll_run.cross_cells()]
+    assert syll_run.parts_of(syll_run.cross_cells()[0], "gate") == ("text", "line:0", "line:5", "line:10", "line:15")
     assert len({cell.name for cell in cells}) == len(cells)
     assert syll_run.cell_of(syll_run.fields_of(cells[0])) == cells[0]

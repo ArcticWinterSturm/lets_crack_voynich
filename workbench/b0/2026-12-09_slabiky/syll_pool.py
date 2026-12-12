@@ -179,6 +179,8 @@ def work_of(cell: syll_run.Cell, part: str) -> float:
     readings = 1 if part == "text" else syll_run.CHUNK
     if cell.kind == "i386":
         return 60.0 + readings * int(cell.stretch.split("@")[1]) / 4000 * 15.0
+    if cell.kind.startswith(("in ", "out ")):
+        return 60.0 + readings * 60.0
 
     words = learning_words(cell.stretch, cell.view.clean)
     share = 0.5 if cell.view.top else 1.0

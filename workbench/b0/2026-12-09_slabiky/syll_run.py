@@ -34,8 +34,11 @@ import numpy as np
 
 import syll_text
 import syll_i386
+import pair_common as pair
 import syll_common as syll
+import anchor_common as anchor
 from box.control import streams
+from box.plaintext import folded17
 
 REPO = Path(__file__).resolve().parents[3]
 OUT = REPO / "data" / "results" / "2026-12-09_syllable_reader"
@@ -98,6 +101,21 @@ def i386_cells() -> list[Cell]:
     return [Cell(name, I386_VIEW, "i386", seed) for seed in SEEDS for name in I386_STRETCHES]
 
 
+FOREIGN = {"two letters": pair.Axis("A", "stem", "12"), "anchor letter": pair.Axis("K", rule="tall")}
+CROSS_STRETCHES = ("hand 2 all", "hand 3 all")
+CROSS_VIEWS = (syll.View("K", share=0.9, top=128), syll.View("S", share=0.9))
+
+
+def cross_cells() -> list[Cell]:
+    """
+    The cross check: `in <writer>` a plant of a reader of one or two letters per word (I430 family A: the stem a
+    letter and the edit a letter; I422: one letter by the anchor of the stem) read by a syllable view;
+    `out <reader>` the syllable plant of a view read by that reader. Neither may be read.
+    """
+    kinds = [f"{way} {name}" for way in ("in", "out") for name in FOREIGN]
+    return [Cell(name, view, kind, SEEDS[0]) for name in CROSS_STRETCHES for view in CROSS_VIEWS for kind in kinds]
+
+
 def plant_cells() -> list[Cell]:
     cells = [Cell(name, view, "plant", seed) for seed in SEEDS for name in STRETCHES for view in views()]
     short = [syll.View("K", share=0.9, top=128), syll.View("K"), syll.View("S"), syll.View("S", share=0.9)]
@@ -110,15 +128,26 @@ def cells_of(path: Path) -> list[Cell]:
         return plant_cells()
     if path.name == "i386.jsonl":
         return i386_cells()
+    if path.name == "cross.jsonl":
+        return cross_cells()
     return [cell_of(parts["text"]["fields"]) for parts in stored(path).values() if "text" in parts]
 
 
 def parts_of(cell: Cell, stage: str) -> tuple[str, ...]:
     """The parts of a cell: `text`, and `<null>:<first draw>` for every CHUNK draws; the probe is the text and five draws of `line` of the first seed."""
-    if stage == "probe" and cell.kind != "i386":
+    if stage == "probe" and cell.kind == "plant":
         return ("text", "line:0") if cell.seed == SEEDS[0] else ()
-    kinds = syll_i386.NULLS if cell.kind == "i386" else syll.NULLS[cell.view.form]
-    return ("text", *(f"{kind}:{first}" for kind in kinds for first in range(0, syll.DRAWS, CHUNK)))
+    return (
+        "text",
+        *(f"{kind}:{first}" for kind in nulls_for(cell.kind, cell.view.form) for first in range(0, syll.DRAWS, CHUNK)),
+    )
+
+
+def nulls_for(kind: str, form: str) -> tuple[str, ...]:
+    """The nulls of a cell: those of the form; of I386 its own; a cross check only `line`."""
+    if kind == "i386":
+        return syll_i386.NULLS
+    return ("line",) if kind.startswith(("in ", "out ")) else syll.NULLS[form]
 
 
 def run(cells: list[Cell], path: Path, stage: str) -> None:
@@ -141,6 +170,8 @@ def part_row(cell: Cell, part: str, tick: Callable[[], None] | None = None) -> d
     """One part of a cell as a row of the result file (module)."""
     if cell.kind == "i386":
         return i386_row(cell, part, tick)
+    if cell.kind.startswith(("in ", "out ")):
+        return cross_row(cell, part, tick)
 
     shape = syll_text.manuscript(cell.stretch, cell.view.clean)
     plant = syll.planted(shape, cell.view, cell.seed) if cell.kind == "plant" else None
@@ -196,6 +227,47 @@ def i386_row(cell: Cell, part: str, tick: Callable[[], None] | None = None) -> d
         null = syll_i386.null_text(text, kind, streams.np_rng(syll.SEED, "null", cell.name, kind, draw))
         found = syll_i386.read(null, streams.np_rng(syll.SEED, "search", cell.name, kind, draw))
         draws.append(measures(found, syll.judged(found, learned)))
+        if tick:
+            tick()
+    return row | {"draws": draws}
+
+
+def cross_row(cell: Cell, part: str, tick: Callable[[], None] | None = None) -> dict:
+    """
+    A part of a cross check (cross_cells). `in`: the measures of the syllable view on the foreign plant. `out`: the
+    foreign reader on the syllable plant gives C and E only; they stand in the row as c and e3, and again as gain
+    and e5, so that the rule of the cell is "C and E above every draw".
+    """
+    way, name = cell.kind.split(" ", 1)
+    foreign = FOREIGN[name]
+    shape = syll_text.manuscript(cell.stretch, cell.view.clean)
+    if way == "in":
+        text = pair.planted(shape, foreign, cell.view.language, 0.0, cell.seed).text
+    else:
+        text = syll.planted(shape, cell.view, cell.seed).text
+
+    def measured(found_text, rng) -> dict:
+        if way == "in":
+            found = syll.read(syll.columns(found_text, cell.view), cell.view, rng)
+            return measures(found, syll.judged(found, syll.models(cell.view)[1]))
+        letters = folded17.trained(cell.view.language, folded17.held_out_text(cell.view.language))
+        found = pair.read(pair.halved(found_text, foreign.split), foreign, letters, rng)
+        judged = anchor.judged(found)
+        both = {"c": round(judged.c, 4), "e3": round(judged.e, 4), "e5": round(judged.e, 4), "gain": round(judged.c, 4)}
+        return both | {"unread": round(found.unread, 4), "letters": judged.letters}
+
+    row: dict = {"cell": cell.name, "part": part, "fields": fields_of(cell)}
+    if part == "text":
+        row |= measured(text, streams.np_rng(syll.SEED, "search", cell.name))
+        if tick:
+            tick()
+        return row
+
+    kind, first = part.split(":")
+    draws = []
+    for draw in range(int(first), int(first) + CHUNK):
+        null = syll.null_text(text, kind, streams.np_rng(syll.SEED, "null", cell.name, kind, draw))
+        draws.append(measured(null, streams.np_rng(syll.SEED, "search", cell.name, kind, draw)))
         if tick:
             tick()
     return row | {"draws": draws}
@@ -258,7 +330,7 @@ def verdict_of(parts: dict[str, dict]) -> dict:
     stands above every draw of every null of the form (all DRAWS of each), `probe` when above the draws there are.
     """
     text = parts["text"]
-    kinds = syll_i386.NULLS if text["fields"]["kind"] == "i386" else syll.NULLS[text["fields"]["view"]["form"]]
+    kinds = nulls_for(text["fields"]["kind"], text["fields"]["view"]["form"])
     nulls = nulls_of(parts)
     under = {
         key: min((sum(text[key] > draw[key] for draw in draws) for draws in nulls.values()), default=0)
