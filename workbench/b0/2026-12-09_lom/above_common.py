@@ -39,13 +39,17 @@ Nulls     the same code and the same search of the turn on, DRAWS draws each:
             table      the book's seams as they are, the keys of the ends dealt among each other: every end is
                        given the items of another end (whether some table fits whatever lies under what)
 Merged    nothing; a word and a piece compare as the EVA they spell, in the signs of the wheel (joints.signs_of).
+          Axis `merged` (the addendum, above_more.py): a word that begins with `ch` and so has no start takes the
+          start of the same word with `sh` for its `ch` (`che-` = `sher`, `cho-` = `sh`, `sher`, `shkeal`).
 """
 
 from __future__ import annotations
 
 import functools
 import collections
+import dataclasses
 from dataclasses import dataclass
+from collections.abc import Callable
 
 import numpy as np
 
@@ -190,11 +194,20 @@ class Seams:
         return (self.end != NO_KEY) & (self.start != NO_KEY)
 
 
-def word_keys(text: pair.Text, discs: two_discs.Discs) -> tuple[list[str], list[str]]:
-    """Per word of a text the key of its end and of its start on the drawn stock of items ("" for none)."""
+def word_keys(text: pair.Text, discs: two_discs.Discs, merged: bool = False) -> tuple[list[str], list[str]]:
+    """
+    Per word of a text the key of its end and of its start on the drawn stock of items ("" for none); with
+    `merged` a word on `ch` is given the start of the word on `sh` (module, Merged).
+    """
     tails, heads = tails_of(discs), heads_of(discs)
     signs = [word_signs(units) for units in text.units]
-    return [end_key(word, tails) for word in signs], [start_key(word, heads) for word in signs]
+    starts = [start_key(word, heads) for word in signs]
+    if merged:
+        starts = [
+            start_key(("sh", *word[1:]), heads) if not key and word[0] == "ch" else key
+            for word, key in zip(signs, starts)
+        ]
+    return [end_key(word, tails) for word in signs], starts
 
 
 @dataclass(frozen=True)
@@ -208,8 +221,8 @@ class Worded:
     first_q: np.ndarray
 
 
-def worded(text: pair.Text, discs: two_discs.Discs) -> Worded:
-    ends, starts = word_keys(text, discs)
+def worded(text: pair.Text, discs: two_discs.Discs, merged: bool = False) -> Worded:
+    ends, starts = word_keys(text, discs, merged)
     keys = Keys(tuple(sorted(set(ends) - {""})), tuple(sorted(set(starts) - {""})))
     end_number = {key: at for at, key in enumerate(keys.ends)} | {"": NO_KEY}
     start_number = {key: at for at, key in enumerate(keys.starts)} | {"": NO_KEY}
@@ -231,6 +244,14 @@ def seams_of(text: pair.Text, words: Worded, order: np.ndarray | None = None) ->
         first + 1, words.end[order][first], words.start[order][first + 1],
         words.last_y[order][first] & words.first_q[order][first + 1], held[first + 1], text.paragraph[first + 1],
     )  # fmt: skip
+
+
+def without(seams: Seams, keys: Keys, end_suffix: str, start_prefix: str) -> Seams:
+    """The seams with those of an end key on `end_suffix` before a start key on `start_prefix` left out of the keyed."""
+    ends = np.array([key.endswith(end_suffix) for key in keys.ends])
+    starts = np.array([key.startswith(start_prefix) for key in keys.starts])
+    gone = seams.keyed & ends[seams.end] & starts[seams.start]
+    return dataclasses.replace(seams, start=np.where(gone, NO_KEY, seams.start))
 
 
 def kept_table(discs: two_discs.Discs, keys: Keys, tolerance: float = TOLERANCE) -> np.ndarray:
@@ -304,6 +325,26 @@ def bound_stretch(found: np.ndarray, yq: np.ndarray, paragraph: np.ndarray) -> t
     if not count:
         return float("nan"), 0
     return (at_turns - everywhere) / count, int(count)
+
+
+def bound_by_turn(found: np.ndarray, yq: np.ndarray, paragraph: np.ndarray) -> tuple[np.ndarray, np.ndarray, int]:
+    """
+    Measure `bound` per paragraph laid out by turn: per turn the seams of `rest` kept at it over the mean of all
+    turns, summed over the paragraphs that take it (a paragraph with several best turns gives each its share), and
+    how many paragraphs take it; and the count of `rest` the sum is over. The lifts add up to bound_stretch.
+    """
+    lift, taken, count = np.zeros(found.shape[0]), np.zeros(found.shape[0]), 0
+    for number in np.unique(paragraph[yq]):
+        mine = paragraph == number
+        turns = best_turns(found[:, mine & yq])
+        rest = found[:, mine & ~yq]
+        if not len(turns) or not rest.shape[1]:
+            continue
+
+        lift[turns] += (rest[turns].sum(axis=1) - rest.mean(axis=0).sum()) / len(turns)
+        taken[turns] += 1 / len(turns)
+        count += rest.shape[1]
+    return lift / max(count, 1), taken, count
 
 
 @dataclass(frozen=True)
@@ -380,30 +421,40 @@ def dealt_ends(table: np.ndarray, rng: np.random.Generator) -> np.ndarray:
     return table[:, :, rng.permutation(table.shape[2])]
 
 
-@functools.lru_cache(maxsize=512)
+@functools.lru_cache(maxsize=1024)
 def wheel_table(kind: str, draw: int, keys: Keys) -> np.ndarray:
     """The table of the wheel of a draw of a null of wheels (beat_common.wheel)."""
     return kept_table(beat.wheel(kind, draw), keys)
 
 
 def null_measured(
-    kind: str, draw: int, text: pair.Text, words: Worded, form: str, drawn: np.ndarray, excess: Excess | None
+    kind: str,
+    draw: int,
+    text: pair.Text,
+    words: Worded,
+    form: str,
+    drawn: np.ndarray,
+    excess: Excess | None,
+    change: Callable[[Seams], Seams] | None = None,
 ) -> dict[str, float]:
     """
     The measures of one draw of a null (module, Nulls), the turn searched anew; `drawn` is the table of the drawn
-    wheel.
+    wheel, `change` is done to the seams before they are measured (without()).
 
     Raises:
         ValueError: An unknown null.
     """
-    if kind in WHEEL_NULLS:
-        return measured(wheel_table(kind, draw, words.keys), form, seams_of(text, words), excess)
-    if kind == "order":
-        order = seam.inner_order(text.line, null_rng(kind, draw, text.name))
-        return measured(drawn, form, seams_of(text, words, order))
-    if kind != "table":
+    if kind not in NULLS:
         raise ValueError(f"a null is one of {NULLS}, not {kind!r}")
-    return measured(dealt_ends(drawn, null_rng(kind, draw, text.name)), form, seams_of(text, words), excess)
+
+    order = seam.inner_order(text.line, null_rng(kind, draw, text.name)) if kind == "order" else None
+    seams = seams_of(text, words, order)
+    seams = seams if change is None else change(seams)
+    if kind in WHEEL_NULLS:
+        return measured(wheel_table(kind, draw, words.keys), form, seams, excess)
+    if kind == "order":
+        return measured(drawn, form, seams)
+    return measured(dealt_ends(drawn, null_rng(kind, draw, text.name)), form, seams, excess)
 
 
 def item_numbers(discs: two_discs.Discs, spelled: str, inner: bool) -> list[int]:

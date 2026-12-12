@@ -175,3 +175,41 @@ def test_null_measures_have_every_measure() -> None:
         assert 0 <= found["hand"] <= 1, kind
     with pytest.raises(ValueError):
         above.null_measured("nothing", 0, text, words, "end", table, None)
+
+
+def test_merged_gives_a_word_on_ch_the_start_of_the_word_on_sh() -> None:
+    text, words, seams, _ = hand()
+    merged = above.worded(text, drawn(), merged=True)
+    plain_keys, merged_keys = above.word_keys(text, drawn())[1], above.word_keys(text, drawn(), merged=True)[1]
+    changed = [at for at, (one, two) in enumerate(zip(plain_keys, merged_keys)) if one != two]
+    assert changed
+    assert all(text.units[at][0] == "ch" and not plain_keys[at] and merged_keys[at].startswith("sh") for at in changed)
+    assert all(merged_keys[at] for at, units in enumerate(text.units) if units[0] == "ch")
+    assert (merged.end == words.end).all()
+    assert above.seams_of(text, merged).keyed.sum() > seams.keyed.sum()
+
+
+def test_without_leaves_out_the_named_seams_only() -> None:
+    _, words, seams, _ = hand()
+    left = above.without(seams, words.keys, "n", "sh")
+    gone = seams.keyed & ~left.keyed
+    assert gone.any()
+    assert all(words.keys.ends[end].endswith("n") for end in seams.end[gone])
+    assert all(words.keys.starts[start].startswith("sh") for start in seams.start[gone])
+    still = left.keyed
+    assert not any(
+        words.keys.ends[end].endswith("n") and words.keys.starts[start].startswith("sh")
+        for end, start in zip(left.end[still], left.start[still])
+    )
+    assert (left.end == seams.end).all()
+
+
+def test_bound_by_turn_adds_up_to_bound_stretch() -> None:
+    _, _, seams, table = hand()
+    found = above.kept(table, "start", seams)
+    keyed = seams.keyed
+    lift, taken, count = above.bound_by_turn(found, seams.yq[keyed], seams.paragraph[keyed])
+    share, counted = above.bound_stretch(found, seams.yq[keyed], seams.paragraph[keyed])
+    assert count == counted
+    assert lift.sum() == pytest.approx(share)
+    assert taken.sum() == pytest.approx(round(taken.sum()))

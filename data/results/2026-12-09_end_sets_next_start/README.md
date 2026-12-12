@@ -8,12 +8,12 @@ otazka = "Když se natočení zvolí tak, aby `oteeody` leželo pod `qokar` (po 
 mira = "šev = dvojice sousedních slov řádku, kde konec slova i − 1 je konec položky vnitřního disku (nejdelší, `o` ponechané nebo vynechané) a začátek slova i je začátek položky prstence 1 (nejdelší); DRŽÍ, když položka začátku leží nad položkou konce (bod položky: začátek / střed / konec, ± půl místa řady). (a) podíl držících švů při jednom natočení pro ruku, naučeném na lichých stranách a hlášeném na sudých; (b) při nejlepším natočení každého odstavce; (c) totéž jen na švech bez `-y` → `q-`, a `bound`: natočení nalezené JEN na `-y` → `q-`, podíl ostatních švů držících při něm nad průměrem všech 68 natočení téhož kola; (d) podíl kladného přebytku tabulky poslední jednotka → první jednotka nad zamíchanými řádky, který leží na držících švech, minus podíl všech sousedů, kteří drží"
 nula = "týmž kódem, každý los s vlastním hledáním natočení: kola `matched`, `slip`, `inner matched`, `inner slip` po 20 losech (u reprodukce čtenářky `slip` a `inner slip` po 50); `order` (vnitřní slova řádku v novém pořadí, okraje na místě) a `table` (švy knihy, klíče konců rozdané mezi sebou: každý konec dostane položky jiného konce) po 50 losech"
 kontrola = "bez registrace, bez čtečky a bez zasazeného textu: popis s nulami. Testy `test_above_common.py` (12): natočení proti `box.wheel.two_discs`, „nad“ bez tolerance proti průsečíku `box.wheel.cut`, `oteeody` pod `qokar` při 63 až 65, klíče konců a začátků na slovech, míry na umělé tabulce, dva losy každé nuly se liší a týž los se opakuje"
-skript = "workbench/b0/2026-12-09_lom/above_run.py (společné above_common.py, testy test_above_common.py; kolo box.wheel.two_discs a two_beats, nuly kol workbench/b0/2026-12-08_slozeni/beat_common.py, text a osa `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, zamíchání řádků workbench/b0/2026-12-09_sev/seam_common.py)"
+skript = "workbench/b0/2026-12-09_lom/above_run.py, dodatek above_more.py (společné above_common.py, testy test_above_common.py; kolo box.wheel.two_discs a two_beats, nuly kol workbench/b0/2026-12-08_slozeni/beat_common.py, text a osa `clean` workbench/b0/2026-12-08_jednotky/unit_common.py, zamíchání řádků workbench/b0/2026-12-09_sev/seam_common.py)"
 commit = "viz git log"
 verdikt = "slabé: v podobě, jak byla hypotéza vyslovena (ukazatel na KONCI dopsané položky), ne; ostatní konce při natočení, které klade `y` pod `q`, drží stejně nebo hůř než na rozdaných kolech. S bodem na ZAČÁTKU položky (natočení 64 až 66) drží ostatní konce častěji než na rozdaných kolech v ruce 3 a po odstavcích i v ruce 2; rozdíl je malý (3 až 6 švů ze sta) a nesou ho hlavně `-n` / `-l` → `she-`. Je to jedna ze tří zkoušených podob bodu; čtečka se nestavěla"
 vysledek = "očištěný text, 12 stran. Podoba „konec“ (vlastní): ruka 2 (a) 0,329, proti `matched` −0,053 (nad 2 z 20), `inner slip` −0,041 (0 z 20); `bound` po ruce −0,052 (−0,031, nad 2 z 20), po odstavcích −0,017 (−0,001, 9 z 20); ruka 3 (a) 0,292 (−0,027, 2 z 20), `bound` po odstavcích +0,011 (+0,017, 17 z 20). Podoba „začátek“: `bound` po odstavcích ruka 2 +0,031 (`matched` +0,038, 17 z 20; `slip` 18; `inner matched` +0,018, 17; `inner slip` +0,038, 20), ruka 3 +0,048 (+0,049, 19; 20; +0,038, 20; +0,054, 20); `bound` po ruce ruka 2 +0,006 (nad 8 až 16 z 20), ruka 3 +0,045 (16 až 20). Reprodukce čtenářky: 3 928 a 3 775 přechodů, po `-n` `ch-` 164 a `sh-` 132, po `-l` 284 a 214 (ruka 2): shodné"
 fakta = []
-soubory = ["table_run.txt", "table_all_run.txt", "measure_run.txt", "carriers_run.txt", "pairs_run.txt", "show_run.txt", "reader_run.txt"]
+soubory = ["table_run.txt", "table_all_run.txt", "measure_run.txt", "carriers_run.txt", "pairs_run.txt", "show_run.txt", "reader_run.txt", "more_run.txt"]
 data_v_gitu = true
 vyplneno = "stavitelka (větev lom_1209), 12. 12. 2026"
 ```
@@ -193,4 +193,60 @@ Odstavec f66r s řádky 50 až 56 si v podobě „začátek“ bere natočení 6
 
 **Stojí to za čtečku?** Ne: vazba dvou párů při jednom natočení je vidět jen v jedné ze tří podob bodu, o 3 až 6 švech ze sta a mimo pětinu textu, takže čtečka na ní stát nemůže; třetí čisté „ne“ pro „co leží nad čím“ to ale není, protože právě ta jedna podoba stojí nad nulami kol ve dvou rukou a v návodu a dá se jedním měřením (`ch-` jako `sh-`) potvrdit nebo shodit.
 
-**Soubory:** `table_run.txt` (předpovědi pro natočení 63 až 65), `table_all_run.txt` (všech 68 natočení), `measure_run.txt` (míry (a) až (d) proti šesti nulám, 6 textů, syrový a očištěný, 3 podoby), `carriers_run.txt` (které dvojice konec → začátek drží na nakresleném kole a na nulách), `pairs_run.txt` (čtyři dvojice I441 při natočeních 60 až 66 a přes všech 68), `show_run.txt` (ukázka slovo po slovu), `reader_run.txt` (reprodukce předpovědi čtenářky, 50 losů). Celý běh `above_run.py all` 4 minuty na jednom jádře (x86), asi 0,07 jádro-hodiny.
+## Dodatek 12. 12. 2026: hypotéza z lomu, cena výběru, kde přebytek leží
+
+`more_run.txt` (`above_more.py`), očištěný text, míra `bound`, tytéž nuly. Zadala koordinátorka po prvním hlášení; předpověď k (1) stojí v bloku `> ??` výš a byla zapsaná před během.
+
+**(1) `ch-` jako kmen na `sh`** (slovo na `ch-` dostane začátek téhož slova se `sh`: `che-` = `sher`, `cho-` = `sh`, `sher`, `shkeal`; švů s koncem i začátkem je pak 97 % sousedů místo 77 až 81 %). Předpověď vyšla ve směru: v podobě „začátek“ `bound` na nakresleném kole vzroste a na rozdaných kolech vzroste míň; v podobách „střed“ a „konec“ klesne.
+
+| text | míra | bez sloučení | se sloučením | nad nulami kol po sloučení (`matched` / `slip` / `inner matched` / `inner slip`) | vzrůst, a nad vzrůstem kolika losů |
+|---|---|---|---|---|---|
+| ruka 2 | po ruce | +0,006 | +0,025 | +0,025 (16) / +0,032 (15) / +0,016 (14) / +0,026 (15) | +0,019 (14 / 17 / 20 / 17) |
+| ruka 2 | po odstavcích | +0,031 | +0,053 | +0,053 (18) / +0,056 (19) / +0,037 (19) / +0,055 (20) | +0,021 (16 / 17 / 19 / 18) |
+| ruka 3 | po ruce | +0,045 | +0,079 | +0,070 (19) / +0,076 (20) / +0,063 (20) / +0,085 (20) | +0,035 (18 / 19 / 19 / 19) |
+| ruka 3 | po odstavcích | +0,048 | +0,058 | +0,058 (19) / +0,061 (20) / +0,045 (20) / +0,061 (20) | +0,011 (15 / 17 / 15 / 17) |
+| f57r + f88v + f66r | po odstavcích | +0,038 | +0,046 | +0,049 (19) / +0,055 (19) / +0,035 (20) / +0,051 (20) | +0,008 (14 / 18 / 18 / 17) |
+| celá ruka 2 | po odstavcích | +0,021 | +0,037 | +0,041 (18) / +0,045 (19) / +0,029 (19) / +0,045 (20) | +0,016 (14 / 17 / 20 / 17) |
+| celá ruka 3 | po ruce | +0,045 | +0,069 | +0,064 (19) / +0,069 (20) / +0,054 (19) / +0,078 (20) | +0,024 (14 / 16 / 18 / 19) |
+| celá ruka 1 | po odstavcích | −0,008 | −0,007 | −0,001 (12) / 0,000 (9) / −0,006 (7) / −0,001 (10) | +0,002 (10 / 10 / 6 / 7) |
+
+Podoby „střed“ a „konec“ sloučením klesnou ve všech textech jazyka B (ruka 2 po ruce: střed −0,057 → −0,071, konec −0,052 → −0,060; ruka 3: −0,025 → −0,041, −0,007 → −0,015). Slabé místo zůstává: v ruce 2 po ruce stojí nakreslené kolo i po sloučení jen nad 14 až 16 z 20 losů. Hypotéza tedy nepadla, ale ruku 2 po ruce nezvedla tam, kde jsem čekala.
+
+**(2) Cena výběru jedné podoby ze tří.** 50 losů každé nuly kol; každý los vzatý jako „nakreslené kolo“ proti zbylým 49, jeho nejlepší podoba ze tří, a totéž nakreslené kolo. „V obou rukou“ = táž podoba musí stát v ruce 2 i 3 a bere se nižší z obou podílů.
+
+| míra | nula | podíl losů, nad kterými nakreslené kolo stojí (nejlepší podoba = začátek) | rozdaných kol, která stojí aspoň tak vysoko |
+|---|---|---|---|
+| po odstavcích, v obou rukou | `matched` / `slip` / `inner matched` / `inner slip` | 0,94 / 0,96 / 0,86 / 0,98 | 2 / 1 / 8 / 1 z 50 |
+| po odstavcích, jen ruka 2 | | 0,94 / 0,96 / 0,86 / 0,98 | 7 / 4 / 14 / 1 z 50 |
+| po odstavcích, jen ruka 3 | | 0,98 / 1,00 / 0,98 / 0,98 | 2 / 3 / 3 / 2 z 50 |
+| po ruce, v obou rukou | | 0,84 / 0,74 / 0,52 / 0,68 | 5 / 16 / 32 / 23 z 50 |
+| po ruce, jen ruka 3 | | 0,90 / 0,98 / 0,92 / 0,96 | 9 / 3 / 9 / 5 z 50 |
+
+Po zaplacení výběru zbývá: po odstavcích v obou rukou naráz je nakreslené kolo výš než 42 až 49 z 50 rozdaných kol, která si také směla vybrat nejlepší ze tří podob (2 až 16 %; nejslabší proti `inner matched`, 8 z 50). Po ruce v obou rukou nezbývá nic (5 až 32 z 50). Nad všemi losy naráz s nejlepší podobou stojí v jedné ruce 1 až 3 rozdaná kola z 50, v obou rukou 0 až 2.
+
+**(3a) Kde přebytek podoby „začátek“ leží.** Rozklad `bound` po odstavcích podle natočení, které si odstavec vzal na `-y` → `q-`:
+
+| text | celkem | při 64 až 66 | jinde | odstavců při 64 až 66 |
+|---|---|---|---|---|
+| ruka 2 | +0,0313 | +0,0187 | +0,0125 | 42,1 z 55 |
+| ruka 3 | +0,0479 | +0,0328 | +0,0151 | 78,4 z 129 |
+| celá ruka 2 | +0,0213 | +0,0151 | +0,0062 | 116,3 z 145 |
+| celá ruka 3 | +0,0428 | +0,0328 | +0,0100 | 148,7 z 239 |
+
+Šedesát až osmdesát procent přebytku leží při 65 a 66 (64 nese v ruce 2 −0,007 a v ruce 3 +0,003); zbytek při 47 až 49, kde pod `qokar` leží jiná položka na `-y`. Přes celý text bez hledání po odstavcích je natočení 65 mezi 68 natočeními podle podílu držících ostatních švů 7. v ruce 2 a 2. v ruce 3 (66: 12. a 4.; 64: 52. a 25.). V ruce 2 je nad ním 60, 67, 48, 7, 25 a 61, v ruce 3 jen 25.
+
+**(3b) Bez `she-` po `-in` / `-aiin`** (švy s koncem na `n` před začátkem na `sh` vyňaté z míry; a přísněji všechny švy před začátkem na `sh`). Podoba „začátek“, `bound` po odstavcích, v závorce nad kolika z 20 losů (`matched` / `slip` / `inner matched` / `inner slip`):
+
+| text | všechny švy | bez `-n` → `sh-` | bez všech `sh-` |
+|---|---|---|---|
+| ruka 2 | +0,031 (17 / 18 / 17 / 20) | +0,014 (17 / 19 / 16 / 16) | +0,001 (13 / 15 / 6 / 16) |
+| ruka 3 | +0,048 (19 / 20 / 20 / 20) | +0,044 (19 / 20 / 20 / 19) | +0,040 (18 / 20 / 20 / 19) |
+| f57r + f88v + f66r | +0,038 (19 / 19 / 18 / 20) | +0,017 (17 / 18 / 16 / 18) | +0,019 (19 / 19 / 17 / 20) |
+| celá ruka 2 | +0,021 (18 / 18 / 18 / 20) | +0,009 (15 / 18 / 16 / 18) | +0,003 (16 / 15 / 9 / 17) |
+| celá ruka 3 | +0,043 (19 / 20 / 19 / 20) | +0,039 (18 / 20 / 19 / 19) | +0,037 (18 / 20 / 19 / 19) |
+
+V ruce 2 je to jedna dvojice položek: `daiin` a `l` pod `sher`. Bez `-n` → `sh-` zbude necelá polovina přebytku (+0,014 z +0,031), bez všech `sh-` nic (+0,001, proti `inner matched` nad 6 z 20). V ruce 3 ne: bez `-n` → `sh-` zůstává +0,044 z +0,048 a bez všech `sh-` +0,040, stále nad 18 až 20 z 20 losů; po ruce +0,045 → +0,030 → +0,025 (nad 12 až 20). V ruce 3 přebytek nesou jiné dvojice položek při témž natočení (`-ar` → `a-`: `teodar` pod `pchchy a`; `-o` → `l-`; `-aiin` → `oka-`: `aiin` pod `okal`).
+
+**Co z dodatku plyne.** Vazba při natočení 65 a 66 s ukazatelem na začátku položky po zaplacení výběru podoby stojí po odstavcích (2 až 16 % rozdaných kol dosáhne téhož) a po ruce ne. V ruce 2 je to jediná dvojice položek (`daiin` / `l` pod `sher`) vedle `oteeody` pod `qokar`, tedy dvě shody, ne tabulka. V ruce 3 přebytek drží i bez ní a nese ho víc položek; tam je to nejbližší věc „tabulce při jednom natočení“, kterou linie „co leží nad čím“ zatím dala, o velikosti 4 až 8 švů ze sta. Verdikt „slabé“ zůstává, čtečka dál ne.
+
+**Soubory:** `more_run.txt` (dodatek: sloučení `ch-` se `sh-`, cena výběru, rozklad po natočeních, míra bez `sh-`; běh 7 minut na jednom jádře), `table_run.txt` (předpovědi pro natočení 63 až 65), `table_all_run.txt` (všech 68 natočení), `measure_run.txt` (míry (a) až (d) proti šesti nulám, 6 textů, syrový a očištěný, 3 podoby), `carriers_run.txt` (které dvojice konec → začátek drží na nakresleném kole a na nulách), `pairs_run.txt` (čtyři dvojice I441 při natočeních 60 až 66 a přes všech 68), `show_run.txt` (ukázka slovo po slovu), `reader_run.txt` (reprodukce předpovědi čtenářky, 50 losů). Celý běh `above_run.py all` 4 minuty na jednom jádře (x86), asi 0,07 jádro-hodiny.

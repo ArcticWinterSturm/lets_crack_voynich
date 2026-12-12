@@ -1,0 +1,468 @@
+(1) `ch-` given the items of ring 1 on `sh`: the measure `bound`, cleaned text
+per null: the drawn wheel minus the mean of the null (above how many draws); rise = merged minus plain, against the rise of every draw
+
+== hand 2 | seams with an end and a start: plain 3183, merged 3816 of 3928 neighbours
+  form start  bound hand    plain +0.006 | merged +0.025 | rise +0.019
+      matched        plain +0.014 (16 of 20)    merged +0.025 (16 of 20)    rise +0.011 (14 of 20)
+      slip           plain +0.014 (14 of 20)    merged +0.032 (15 of 20)    rise +0.018 (17 of 20)
+      inner matched  plain -0.005 (8 of 20)     merged +0.016 (14 of 20)    rise +0.021 (20 of 20)
+      inner slip     plain +0.012 (13 of 20)    merged +0.026 (15 of 20)    rise +0.014 (17 of 20)
+      order          plain -0.005 (13 of 50)    merged -0.003 (17 of 50)    rise +0.001 (35 of 50)
+      table          plain +0.010 (30 of 50)    merged +0.031 (42 of 50)    rise +0.021 (45 of 50)
+  form start  bound stretch plain +0.031 | merged +0.053 | rise +0.021
+      matched        plain +0.038 (17 of 20)    merged +0.053 (18 of 20)    rise +0.015 (16 of 20)
+      slip           plain +0.038 (18 of 20)    merged +0.056 (19 of 20)    rise +0.018 (17 of 20)
+      inner matched  plain +0.018 (17 of 20)    merged +0.037 (19 of 20)    rise +0.019 (19 of 20)
+      inner slip     plain +0.038 (20 of 20)    merged +0.055 (20 of 20)    rise +0.017 (18 of 20)
+      order          plain +0.011 (50 of 50)    merged +0.016 (50 of 50)    rise +0.006 (50 of 50)
+      table          plain +0.035 (49 of 50)    merged +0.057 (48 of 50)    rise +0.022 (48 of 50)
+  form middle bound hand    plain -0.057 | merged -0.071 | rise -0.013
+      matched        plain -0.044 (1 of 20)     merged -0.063 (0 of 20)     rise -0.018 (0 of 20)
+      slip           plain -0.050 (2 of 20)     merged -0.061 (1 of 20)     rise -0.011 (2 of 20)
+      inner matched  plain -0.024 (2 of 20)     merged -0.028 (2 of 20)     rise -0.004 (10 of 20)
+      inner slip     plain -0.042 (1 of 20)     merged -0.060 (1 of 20)     rise -0.018 (4 of 20)
+      order          plain -0.023 (0 of 50)     merged -0.035 (0 of 50)     rise -0.012 (0 of 50)
+      table          plain -0.039 (5 of 50)     merged -0.053 (2 of 50)     rise -0.014 (10 of 50)
+  form middle bound stretch plain -0.026 | merged -0.041 | rise -0.016
+      matched        plain -0.014 (5 of 20)     merged -0.034 (4 of 20)     rise -0.020 (1 of 20)
+      slip           plain -0.020 (6 of 20)     merged -0.036 (4 of 20)     rise -0.015 (1 of 20)
+      inner matched  plain -0.000 (10 of 20)    merged -0.004 (11 of 20)    rise -0.004 (10 of 20)
+      inner slip     plain -0.013 (4 of 20)     merged -0.031 (2 of 20)     rise -0.018 (4 of 20)
+      order          plain -0.011 (0 of 50)     merged -0.021 (0 of 50)     rise -0.011 (0 of 50)
+      table          plain -0.015 (10 of 50)    merged -0.030 (4 of 50)     rise -0.015 (1 of 50)
+  form end    bound hand    plain -0.052 | merged -0.060 | rise -0.008
+      matched        plain -0.036 (4 of 20)     merged -0.051 (3 of 20)     rise -0.015 (5 of 20)
+      slip           plain -0.037 (2 of 20)     merged -0.042 (3 of 20)     rise -0.005 (8 of 20)
+      inner matched  plain -0.024 (1 of 20)     merged -0.028 (1 of 20)     rise -0.004 (6 of 20)
+      inner slip     plain -0.031 (2 of 20)     merged -0.038 (2 of 20)     rise -0.007 (6 of 20)
+      order          plain -0.035 (0 of 50)     merged -0.046 (0 of 50)     rise -0.011 (0 of 50)
+      table          plain -0.044 (2 of 50)     merged -0.055 (1 of 50)     rise -0.011 (12 of 50)
+  form end    bound stretch plain -0.017 | merged -0.022 | rise -0.005
+      matched        plain -0.005 (8 of 20)     merged -0.015 (5 of 20)     rise -0.010 (6 of 20)
+      slip           plain -0.005 (9 of 20)     merged -0.008 (8 of 20)     rise -0.004 (11 of 20)
+      inner matched  plain +0.002 (12 of 20)    merged -0.001 (12 of 20)    rise -0.003 (7 of 20)
+      inner slip     plain -0.001 (9 of 20)     merged -0.005 (10 of 20)    rise -0.004 (10 of 20)
+      order          plain -0.012 (0 of 50)     merged -0.019 (0 of 50)     rise -0.007 (0 of 50)
+      table          plain -0.011 (12 of 50)    merged -0.017 (8 of 50)     rise -0.006 (17 of 50)
+
+== hand 3 | seams with an end and a start: plain 2912, merged 3673 of 3775 neighbours
+  form start  bound hand    plain +0.045 | merged +0.079 | rise +0.035
+      matched        plain +0.038 (16 of 20)    merged +0.070 (19 of 20)    rise +0.031 (18 of 20)
+      slip           plain +0.045 (19 of 20)    merged +0.076 (20 of 20)    rise +0.031 (19 of 20)
+      inner matched  plain +0.033 (18 of 20)    merged +0.063 (20 of 20)    rise +0.030 (19 of 20)
+      inner slip     plain +0.052 (20 of 20)    merged +0.085 (20 of 20)    rise +0.033 (19 of 20)
+      order          plain +0.021 (50 of 50)    merged +0.026 (50 of 50)    rise +0.005 (45 of 50)
+      table          plain +0.045 (46 of 50)    merged +0.083 (50 of 50)    rise +0.038 (48 of 50)
+  form start  bound stretch plain +0.048 | merged +0.058 | rise +0.011
+      matched        plain +0.049 (19 of 20)    merged +0.058 (19 of 20)    rise +0.009 (15 of 20)
+      slip           plain +0.052 (20 of 20)    merged +0.061 (20 of 20)    rise +0.009 (17 of 20)
+      inner matched  plain +0.038 (20 of 20)    merged +0.045 (20 of 20)    rise +0.007 (15 of 20)
+      inner slip     plain +0.054 (20 of 20)    merged +0.061 (20 of 20)    rise +0.008 (17 of 20)
+      order          plain +0.032 (50 of 50)    merged +0.034 (50 of 50)    rise +0.002 (37 of 50)
+      table          plain +0.047 (50 of 50)    merged +0.058 (50 of 50)    rise +0.012 (47 of 50)
+  form middle bound hand    plain -0.025 | merged -0.041 | rise -0.017
+      matched        plain -0.015 (8 of 20)     merged -0.036 (3 of 20)     rise -0.020 (2 of 20)
+      slip           plain -0.030 (2 of 20)     merged -0.045 (4 of 20)     rise -0.015 (5 of 20)
+      inner matched  plain +0.004 (11 of 20)    merged +0.005 (11 of 20)    rise +0.001 (11 of 20)
+      inner slip     plain -0.011 (6 of 20)     merged -0.028 (6 of 20)     rise -0.016 (6 of 20)
+      order          plain -0.002 (17 of 50)    merged -0.015 (0 of 50)     rise -0.012 (0 of 50)
+      table          plain -0.017 (11 of 50)    merged -0.031 (6 of 50)     rise -0.014 (7 of 50)
+  form middle bound stretch plain +0.006 | merged -0.012 | rise -0.018
+      matched        plain +0.014 (15 of 20)    merged -0.005 (11 of 20)    rise -0.019 (0 of 20)
+      slip           plain +0.004 (13 of 20)    merged -0.010 (9 of 20)     rise -0.014 (2 of 20)
+      inner matched  plain +0.029 (20 of 20)    merged +0.022 (19 of 20)    rise -0.008 (4 of 20)
+      inner slip     plain +0.014 (16 of 20)    merged -0.004 (8 of 20)     rise -0.018 (2 of 20)
+      order          plain +0.010 (48 of 50)    merged +0.002 (37 of 50)    rise -0.009 (0 of 50)
+      table          plain +0.013 (46 of 50)    merged -0.003 (15 of 50)    rise -0.016 (0 of 50)
+  form end    bound hand    plain -0.007 | merged -0.015 | rise -0.008
+      matched        plain -0.001 (8 of 20)     merged -0.010 (8 of 20)     rise -0.009 (6 of 20)
+      slip           plain -0.007 (7 of 20)     merged -0.010 (7 of 20)     rise -0.002 (12 of 20)
+      inner matched  plain +0.009 (11 of 20)    merged -0.002 (8 of 20)     rise -0.011 (5 of 20)
+      inner slip     plain +0.004 (11 of 20)    merged -0.000 (12 of 20)    rise -0.004 (11 of 20)
+      order          plain +0.000 (25 of 50)    merged -0.011 (0 of 50)     rise -0.012 (0 of 50)
+      table          plain -0.002 (27 of 50)    merged -0.008 (19 of 50)    rise -0.006 (19 of 50)
+  form end    bound stretch plain +0.011 | merged +0.004 | rise -0.007
+      matched        plain +0.015 (14 of 20)    merged +0.007 (13 of 20)    rise -0.008 (6 of 20)
+      slip           plain +0.013 (15 of 20)    merged +0.009 (14 of 20)    rise -0.003 (10 of 20)
+      inner matched  plain +0.024 (19 of 20)    merged +0.018 (18 of 20)    rise -0.007 (5 of 20)
+      inner slip     plain +0.017 (17 of 20)    merged +0.012 (12 of 20)    rise -0.006 (9 of 20)
+      order          plain +0.011 (50 of 50)    merged +0.005 (45 of 50)    rise -0.006 (1 of 50)
+      table          plain +0.016 (48 of 50)    merged +0.010 (49 of 50)    rise -0.005 (7 of 50)
+
+== f57r+f88v>f66r | seams with an end and a start: plain 293, merged 385 of 398 neighbours
+  form start  bound hand    plain +0.019 | merged +0.025 | rise +0.007
+      matched        plain +0.017 (17 of 20)    merged +0.022 (14 of 20)    rise +0.004 (12 of 20)
+      slip           plain +0.019 (16 of 20)    merged +0.032 (17 of 20)    rise +0.013 (18 of 20)
+      inner matched  plain +0.020 (17 of 20)    merged +0.032 (18 of 20)    rise +0.012 (17 of 20)
+      inner slip     plain +0.029 (19 of 20)    merged +0.037 (19 of 20)    rise +0.008 (13 of 20)
+      order          plain +0.003 (30 of 50)    merged +0.002 (25 of 50)    rise -0.002 (20 of 50)
+      table          plain +0.017 (39 of 50)    merged +0.030 (46 of 50)    rise +0.013 (41 of 50)
+  form start  bound stretch plain +0.038 | merged +0.046 | rise +0.008
+      matched        plain +0.044 (19 of 20)    merged +0.049 (19 of 20)    rise +0.005 (14 of 20)
+      slip           plain +0.045 (19 of 20)    merged +0.055 (19 of 20)    rise +0.010 (18 of 20)
+      inner matched  plain +0.026 (18 of 20)    merged +0.035 (20 of 20)    rise +0.009 (18 of 20)
+      inner slip     plain +0.042 (20 of 20)    merged +0.051 (20 of 20)    rise +0.008 (17 of 20)
+      order          plain +0.030 (49 of 50)    merged +0.025 (48 of 50)    rise -0.005 (17 of 50)
+      table          plain +0.035 (49 of 50)    merged +0.046 (49 of 50)    rise +0.012 (43 of 50)
+  form middle bound hand    plain -0.027 | merged -0.016 | rise +0.011
+      matched        plain -0.018 (3 of 20)     merged -0.010 (6 of 20)     rise +0.008 (17 of 20)
+      slip           plain -0.022 (4 of 20)     merged -0.002 (8 of 20)     rise +0.020 (19 of 20)
+      inner matched  plain +0.001 (11 of 20)    merged +0.014 (15 of 20)    rise +0.013 (19 of 20)
+      inner slip     plain -0.018 (6 of 20)     merged -0.006 (7 of 20)     rise +0.012 (18 of 20)
+      order          plain -0.005 (21 of 50)    merged +0.003 (32 of 50)    rise +0.009 (43 of 50)
+      table          plain -0.025 (8 of 50)     merged -0.010 (15 of 50)    rise +0.015 (43 of 50)
+  form middle bound stretch plain -0.019 | merged -0.021 | rise -0.003
+      matched        plain -0.005 (7 of 20)     merged -0.011 (7 of 20)     rise -0.006 (9 of 20)
+      slip           plain -0.008 (10 of 20)    merged -0.008 (9 of 20)     rise -0.001 (10 of 20)
+      inner matched  plain +0.011 (13 of 20)    merged +0.014 (18 of 20)    rise +0.003 (14 of 20)
+      inner slip     plain -0.010 (8 of 20)     merged -0.013 (5 of 20)     rise -0.003 (7 of 20)
+      order          plain +0.004 (32 of 50)    merged -0.003 (23 of 50)    rise -0.007 (5 of 50)
+      table          plain -0.016 (6 of 50)     merged -0.015 (7 of 50)     rise +0.001 (31 of 50)
+  form end    bound hand    plain -0.005 | merged -0.010 | rise -0.006
+      matched        plain -0.002 (9 of 20)     merged -0.007 (9 of 20)     rise -0.005 (9 of 20)
+      slip           plain +0.006 (11 of 20)    merged +0.007 (11 of 20)    rise +0.002 (12 of 20)
+      inner matched  plain +0.025 (18 of 20)    merged +0.024 (19 of 20)    rise -0.002 (7 of 20)
+      inner slip     plain +0.008 (12 of 20)    merged +0.010 (12 of 20)    rise +0.002 (10 of 20)
+      order          plain +0.000 (23 of 50)    merged -0.005 (19 of 50)    rise -0.005 (12 of 50)
+      table          plain -0.004 (22 of 50)    merged -0.008 (19 of 50)    rise -0.004 (22 of 50)
+  form end    bound stretch plain +0.002 | merged -0.006 | rise -0.008
+      matched        plain +0.015 (17 of 20)    merged +0.005 (13 of 20)    rise -0.011 (5 of 20)
+      slip           plain +0.015 (15 of 20)    merged +0.009 (15 of 20)    rise -0.006 (3 of 20)
+      inner matched  plain +0.025 (18 of 20)    merged +0.019 (18 of 20)    rise -0.006 (3 of 20)
+      inner slip     plain +0.015 (14 of 20)    merged +0.012 (14 of 20)    rise -0.003 (7 of 20)
+      order          plain +0.010 (40 of 50)    merged -0.005 (20 of 50)    rise -0.015 (0 of 50)
+      table          plain +0.002 (28 of 50)    merged -0.004 (21 of 50)    rise -0.005 (16 of 50)
+
+== book hand 1 | seams with an end and a start: plain 5126, merged 6888 of 7767 neighbours
+  form start  bound hand    plain -0.002 | merged +0.016 | rise +0.018
+      matched        plain +0.011 (14 of 20)    merged +0.020 (15 of 20)    rise +0.009 (14 of 20)
+      slip           plain +0.014 (14 of 20)    merged +0.026 (16 of 20)    rise +0.012 (15 of 20)
+      inner matched  plain +0.009 (12 of 20)    merged +0.024 (17 of 20)    rise +0.015 (16 of 20)
+      inner slip     plain +0.006 (12 of 20)    merged +0.016 (14 of 20)    rise +0.010 (14 of 20)
+      order          plain +0.008 (48 of 50)    merged +0.012 (49 of 50)    rise +0.004 (45 of 50)
+      table          plain +0.003 (30 of 50)    merged +0.023 (42 of 50)    rise +0.020 (41 of 50)
+  form start  bound stretch plain -0.008 | merged -0.007 | rise +0.002
+      matched        plain +0.001 (10 of 20)    merged -0.001 (12 of 20)    rise -0.002 (10 of 20)
+      slip           plain +0.002 (11 of 20)    merged +0.000 (9 of 20)     rise -0.001 (10 of 20)
+      inner matched  plain -0.004 (8 of 20)     merged -0.006 (7 of 20)     rise -0.002 (6 of 20)
+      inner slip     plain +0.002 (16 of 20)    merged -0.001 (10 of 20)    rise -0.003 (7 of 20)
+      order          plain +0.001 (33 of 50)    merged +0.003 (38 of 50)    rise +0.001 (37 of 50)
+      table          plain -0.005 (19 of 50)    merged -0.002 (22 of 50)    rise +0.003 (37 of 50)
+  form middle bound hand    plain -0.011 | merged +0.001 | rise +0.012
+      matched        plain -0.001 (10 of 20)    merged +0.008 (14 of 20)    rise +0.010 (15 of 20)
+      slip           plain +0.005 (13 of 20)    merged +0.014 (16 of 20)    rise +0.008 (17 of 20)
+      inner matched  plain +0.002 (11 of 20)    merged +0.008 (11 of 20)    rise +0.006 (12 of 20)
+      inner slip     plain +0.000 (11 of 20)    merged +0.002 (11 of 20)    rise +0.002 (11 of 20)
+      order          plain +0.004 (43 of 50)    merged +0.015 (50 of 50)    rise +0.011 (50 of 50)
+      table          plain +0.001 (26 of 50)    merged +0.020 (38 of 50)    rise +0.019 (43 of 50)
+  form middle bound stretch plain -0.007 | merged -0.012 | rise -0.005
+      matched        plain +0.001 (11 of 20)    merged -0.006 (3 of 20)     rise -0.008 (0 of 20)
+      slip           plain -0.000 (9 of 20)     merged -0.007 (4 of 20)     rise -0.007 (2 of 20)
+      inner matched  plain +0.006 (15 of 20)    merged +0.001 (12 of 20)    rise -0.005 (4 of 20)
+      inner slip     plain +0.004 (12 of 20)    merged -0.005 (6 of 20)     rise -0.009 (3 of 20)
+      order          plain +0.004 (42 of 50)    merged +0.005 (45 of 50)    rise +0.001 (34 of 50)
+      table          plain +0.002 (26 of 50)    merged +0.001 (28 of 50)    rise -0.001 (20 of 50)
+  form end    bound hand    plain -0.032 | merged +0.006 | rise +0.038
+      matched        plain -0.019 (6 of 20)     merged +0.013 (12 of 20)    rise +0.032 (19 of 20)
+      slip           plain -0.018 (6 of 20)     merged +0.015 (14 of 20)    rise +0.033 (19 of 20)
+      inner matched  plain -0.004 (10 of 20)    merged +0.016 (15 of 20)    rise +0.020 (16 of 20)
+      inner slip     plain -0.016 (5 of 20)     merged +0.005 (14 of 20)    rise +0.021 (17 of 20)
+      order          plain -0.000 (26 of 50)    merged +0.016 (50 of 50)    rise +0.016 (50 of 50)
+      table          plain -0.024 (5 of 50)     merged +0.016 (37 of 50)    rise +0.040 (48 of 50)
+  form end    bound stretch plain -0.010 | merged -0.005 | rise +0.006
+      matched        plain -0.001 (9 of 20)     merged +0.002 (12 of 20)    rise +0.003 (15 of 20)
+      slip           plain -0.003 (8 of 20)     merged +0.001 (9 of 20)     rise +0.003 (14 of 20)
+      inner matched  plain +0.006 (14 of 20)    merged +0.007 (16 of 20)    rise +0.001 (12 of 20)
+      inner slip     plain +0.002 (11 of 20)    merged +0.001 (14 of 20)    rise -0.000 (11 of 20)
+      order          plain +0.001 (32 of 50)    merged +0.002 (34 of 50)    rise +0.001 (33 of 50)
+      table          plain -0.004 (16 of 50)    merged +0.004 (29 of 50)    rise +0.009 (46 of 50)
+
+== book hand 2 | seams with an end and a start: plain 7273, merged 8809 of 9103 neighbours
+  form start  bound hand    plain +0.013 | merged +0.028 | rise +0.014
+      matched        plain +0.021 (16 of 20)    merged +0.030 (18 of 20)    rise +0.009 (12 of 20)
+      slip           plain +0.025 (17 of 20)    merged +0.038 (17 of 20)    rise +0.013 (18 of 20)
+      inner matched  plain +0.009 (12 of 20)    merged +0.023 (16 of 20)    rise +0.015 (20 of 20)
+      inner slip     plain +0.026 (18 of 20)    merged +0.039 (20 of 20)    rise +0.013 (15 of 20)
+      order          plain +0.007 (49 of 50)    merged +0.006 (49 of 50)    rise -0.001 (17 of 50)
+      table          plain +0.014 (34 of 50)    merged +0.030 (45 of 50)    rise +0.016 (47 of 50)
+  form start  bound stretch plain +0.021 | merged +0.037 | rise +0.016
+      matched        plain +0.030 (18 of 20)    merged +0.041 (18 of 20)    rise +0.011 (14 of 20)
+      slip           plain +0.032 (18 of 20)    merged +0.045 (19 of 20)    rise +0.014 (17 of 20)
+      inner matched  plain +0.015 (18 of 20)    merged +0.029 (19 of 20)    rise +0.014 (20 of 20)
+      inner slip     plain +0.033 (20 of 20)    merged +0.045 (20 of 20)    rise +0.011 (17 of 20)
+      order          plain +0.012 (50 of 50)    merged +0.015 (50 of 50)    rise +0.003 (50 of 50)
+      table          plain +0.022 (48 of 50)    merged +0.038 (49 of 50)    rise +0.016 (49 of 50)
+  form middle bound hand    plain -0.047 | merged -0.056 | rise -0.009
+      matched        plain -0.034 (2 of 20)     merged -0.046 (0 of 20)     rise -0.012 (4 of 20)
+      slip           plain -0.041 (1 of 20)     merged -0.047 (1 of 20)     rise -0.007 (4 of 20)
+      inner matched  plain -0.013 (5 of 20)     merged -0.012 (8 of 20)     rise +0.001 (12 of 20)
+      inner slip     plain -0.030 (2 of 20)     merged -0.040 (1 of 20)     rise -0.010 (6 of 20)
+      order          plain -0.014 (0 of 50)     merged -0.020 (0 of 50)     rise -0.006 (0 of 50)
+      table          plain -0.044 (2 of 50)     merged -0.052 (1 of 50)     rise -0.009 (14 of 50)
+  form middle bound stretch plain -0.027 | merged -0.040 | rise -0.012
+      matched        plain -0.015 (4 of 20)     merged -0.031 (3 of 20)     rise -0.016 (2 of 20)
+      slip           plain -0.021 (5 of 20)     merged -0.032 (3 of 20)     rise -0.011 (1 of 20)
+      inner matched  plain +0.003 (11 of 20)    merged -0.000 (11 of 20)    rise -0.003 (8 of 20)
+      inner slip     plain -0.012 (4 of 20)     merged -0.027 (1 of 20)     rise -0.015 (2 of 20)
+      order          plain -0.006 (1 of 50)     merged -0.014 (0 of 50)     rise -0.008 (0 of 50)
+      table          plain -0.020 (6 of 50)     merged -0.031 (0 of 50)     rise -0.012 (0 of 50)
+  form end    bound hand    plain -0.032 | merged -0.039 | rise -0.007
+      matched        plain -0.015 (5 of 20)     merged -0.026 (4 of 20)     rise -0.012 (4 of 20)
+      slip           plain -0.020 (5 of 20)     merged -0.023 (4 of 20)     rise -0.003 (9 of 20)
+      inner matched  plain -0.010 (6 of 20)     merged -0.015 (5 of 20)     rise -0.005 (7 of 20)
+      inner slip     plain -0.012 (7 of 20)     merged -0.017 (7 of 20)     rise -0.004 (8 of 20)
+      order          plain -0.020 (0 of 50)     merged -0.027 (0 of 50)     rise -0.007 (0 of 50)
+      table          plain -0.025 (4 of 50)     merged -0.031 (4 of 50)     rise -0.006 (19 of 50)
+  form end    bound stretch plain -0.013 | merged -0.020 | rise -0.007
+      matched        plain +0.000 (8 of 20)     merged -0.011 (6 of 20)     rise -0.011 (5 of 20)
+      slip           plain +0.000 (11 of 20)    merged -0.005 (9 of 20)     rise -0.005 (8 of 20)
+      inner matched  plain +0.007 (13 of 20)    merged +0.003 (11 of 20)    rise -0.004 (5 of 20)
+      inner slip     plain +0.005 (10 of 20)    merged -0.001 (10 of 20)    rise -0.006 (6 of 20)
+      order          plain -0.005 (1 of 50)     merged -0.013 (0 of 50)     rise -0.008 (0 of 50)
+      table          plain -0.008 (16 of 50)    merged -0.013 (6 of 50)     rise -0.005 (14 of 50)
+
+== book hand 3 | seams with an end and a start: plain 6438, merged 8196 of 8451 neighbours
+  form start  bound hand    plain +0.045 | merged +0.069 | rise +0.024
+      matched        plain +0.045 (18 of 20)    merged +0.064 (19 of 20)    rise +0.019 (14 of 20)
+      slip           plain +0.048 (20 of 20)    merged +0.069 (20 of 20)    rise +0.021 (16 of 20)
+      inner matched  plain +0.031 (18 of 20)    merged +0.054 (19 of 20)    rise +0.023 (18 of 20)
+      inner slip     plain +0.053 (20 of 20)    merged +0.078 (20 of 20)    rise +0.025 (19 of 20)
+      order          plain +0.036 (50 of 50)    merged +0.047 (50 of 50)    rise +0.011 (31 of 50)
+      table          plain +0.045 (49 of 50)    merged +0.067 (50 of 50)    rise +0.022 (42 of 50)
+  form start  bound stretch plain +0.043 | merged +0.053 | rise +0.010
+      matched        plain +0.044 (19 of 20)    merged +0.052 (19 of 20)    rise +0.008 (14 of 20)
+      slip           plain +0.048 (20 of 20)    merged +0.055 (20 of 20)    rise +0.008 (15 of 20)
+      inner matched  plain +0.032 (19 of 20)    merged +0.039 (19 of 20)    rise +0.007 (14 of 20)
+      inner slip     plain +0.049 (20 of 20)    merged +0.057 (20 of 20)    rise +0.008 (15 of 20)
+      order          plain +0.031 (50 of 50)    merged +0.034 (50 of 50)    rise +0.003 (43 of 50)
+      table          plain +0.042 (50 of 50)    merged +0.053 (50 of 50)    rise +0.011 (46 of 50)
+  form middle bound hand    plain -0.026 | merged -0.040 | rise -0.014
+      matched        plain -0.013 (7 of 20)     merged -0.032 (3 of 20)     rise -0.019 (2 of 20)
+      slip           plain -0.030 (2 of 20)     merged -0.042 (2 of 20)     rise -0.012 (5 of 20)
+      inner matched  plain +0.004 (11 of 20)    merged +0.008 (11 of 20)    rise +0.004 (14 of 20)
+      inner slip     plain -0.015 (5 of 20)     merged -0.026 (5 of 20)     rise -0.011 (6 of 20)
+      order          plain -0.015 (10 of 50)    merged -0.020 (0 of 50)     rise -0.005 (7 of 50)
+      table          plain -0.018 (8 of 50)     merged -0.030 (4 of 50)     rise -0.013 (11 of 50)
+  form middle bound stretch plain -0.003 | merged -0.021 | rise -0.018
+      matched        plain +0.006 (13 of 20)    merged -0.014 (8 of 20)     rise -0.020 (1 of 20)
+      slip           plain -0.004 (12 of 20)    merged -0.020 (3 of 20)     rise -0.015 (2 of 20)
+      inner matched  plain +0.020 (17 of 20)    merged +0.014 (14 of 20)    rise -0.006 (5 of 20)
+      inner slip     plain +0.006 (13 of 20)    merged -0.012 (7 of 20)     rise -0.018 (2 of 20)
+      order          plain +0.002 (38 of 50)    merged -0.004 (4 of 50)     rise -0.007 (0 of 50)
+      table          plain +0.002 (29 of 50)    merged -0.014 (3 of 50)     rise -0.016 (0 of 50)
+  form end    bound hand    plain +0.004 | merged -0.007 | rise -0.011
+      matched        plain +0.014 (14 of 20)    merged +0.001 (9 of 20)     rise -0.013 (5 of 20)
+      slip           plain +0.004 (11 of 20)    merged -0.001 (8 of 20)     rise -0.005 (9 of 20)
+      inner matched  plain +0.016 (16 of 20)    merged +0.005 (10 of 20)    rise -0.011 (7 of 20)
+      inner slip     plain +0.012 (12 of 20)    merged +0.007 (13 of 20)    rise -0.005 (11 of 20)
+      order          plain +0.007 (49 of 50)    merged -0.002 (12 of 50)    rise -0.009 (0 of 50)
+      table          plain +0.010 (34 of 50)    merged +0.001 (25 of 50)    rise -0.009 (16 of 50)
+  form end    bound stretch plain +0.006 | merged -0.003 | rise -0.009
+      matched        plain +0.011 (12 of 20)    merged +0.001 (11 of 20)    rise -0.010 (6 of 20)
+      slip           plain +0.008 (12 of 20)    merged +0.002 (7 of 20)     rise -0.006 (9 of 20)
+      inner matched  plain +0.017 (16 of 20)    merged +0.010 (14 of 20)    rise -0.007 (5 of 20)
+      inner slip     plain +0.013 (14 of 20)    merged +0.005 (11 of 20)    rise -0.008 (7 of 20)
+      order          plain +0.008 (50 of 50)    merged +0.002 (39 of 50)    rise -0.006 (0 of 50)
+      table          plain +0.010 (42 of 50)    merged +0.003 (31 of 50)    rise -0.007 (6 of 50)
+
+(2) the price of choosing one form of three: 50 draws of every null of wheels, cleaned text, plain starts
+standing = share of the reference draws a wheel stands above; over the forms the highest; `both` = the lower of hand 2 and hand 3 under the same form
+as high = the share of draws that, taken as the drawn wheel against the other draws, have a standing at least the drawn wheel's
+
+== matched
+  bound hand    both   drawn standing 0.84 (start 0.84 middle 0.08 end 0.18) | dealt as high: 5 of 50 | dealt standing 1.00: 0 of 50
+  bound hand    hand 2 drawn standing 0.84 (start 0.84 middle 0.08 end 0.18) | dealt as high: 16 of 50 | dealt standing 1.00: 3 of 50
+  bound hand    hand 3 drawn standing 0.90 (start 0.90 middle 0.38 end 0.54) | dealt as high: 9 of 50 | dealt standing 1.00: 2 of 50
+  bound stretch both   drawn standing 0.94 (start 0.94 middle 0.32 end 0.46) | dealt as high: 2 of 50 | dealt standing 1.00: 1 of 50
+  bound stretch hand 2 drawn standing 0.94 (start 0.94 middle 0.32 end 0.46) | dealt as high: 7 of 50 | dealt standing 1.00: 3 of 50
+  bound stretch hand 3 drawn standing 0.98 (start 0.98 middle 0.80 end 0.80) | dealt as high: 2 of 50 | dealt standing 1.00: 2 of 50
+
+== slip
+  bound hand    both   drawn standing 0.74 (start 0.74 middle 0.04 end 0.16) | dealt as high: 16 of 50 | dealt standing 1.00: 0 of 50
+  bound hand    hand 2 drawn standing 0.74 (start 0.74 middle 0.04 end 0.16) | dealt as high: 23 of 50 | dealt standing 1.00: 2 of 50
+  bound hand    hand 3 drawn standing 0.98 (start 0.98 middle 0.24 end 0.48) | dealt as high: 3 of 50 | dealt standing 1.00: 3 of 50
+  bound stretch both   drawn standing 0.96 (start 0.96 middle 0.20 end 0.42) | dealt as high: 1 of 50 | dealt standing 1.00: 0 of 50
+  bound stretch hand 2 drawn standing 0.96 (start 0.96 middle 0.20 end 0.42) | dealt as high: 4 of 50 | dealt standing 1.00: 2 of 50
+  bound stretch hand 3 drawn standing 1.00 (start 1.00 middle 0.78 end 0.84) | dealt as high: 3 of 50 | dealt standing 1.00: 3 of 50
+
+== inner matched
+  bound hand    both   drawn standing 0.52 (start 0.52 middle 0.22 end 0.12) | dealt as high: 32 of 50 | dealt standing 1.00: 2 of 50
+  bound hand    hand 2 drawn standing 0.52 (start 0.52 middle 0.22 end 0.12) | dealt as high: 36 of 50 | dealt standing 1.00: 3 of 50
+  bound hand    hand 3 drawn standing 0.92 (start 0.92 middle 0.62 end 0.64) | dealt as high: 9 of 50 | dealt standing 1.00: 3 of 50
+  bound stretch both   drawn standing 0.86 (start 0.86 middle 0.58 end 0.58) | dealt as high: 8 of 50 | dealt standing 1.00: 1 of 50
+  bound stretch hand 2 drawn standing 0.86 (start 0.86 middle 0.58 end 0.58) | dealt as high: 14 of 50 | dealt standing 1.00: 3 of 50
+  bound stretch hand 3 drawn standing 0.98 (start 0.98 middle 0.96 end 0.96) | dealt as high: 3 of 50 | dealt standing 1.00: 3 of 50
+
+== inner slip
+  bound hand    both   drawn standing 0.68 (start 0.68 middle 0.04 end 0.10) | dealt as high: 23 of 50 | dealt standing 1.00: 1 of 50
+  bound hand    hand 2 drawn standing 0.68 (start 0.68 middle 0.04 end 0.10) | dealt as high: 30 of 50 | dealt standing 1.00: 2 of 50
+  bound hand    hand 3 drawn standing 0.96 (start 0.96 middle 0.30 end 0.52) | dealt as high: 5 of 50 | dealt standing 1.00: 2 of 50
+  bound stretch both   drawn standing 0.98 (start 0.98 middle 0.20 end 0.44) | dealt as high: 1 of 50 | dealt standing 1.00: 1 of 50
+  bound stretch hand 2 drawn standing 0.98 (start 0.98 middle 0.20 end 0.44) | dealt as high: 1 of 50 | dealt standing 1.00: 1 of 50
+  bound stretch hand 3 drawn standing 0.98 (start 0.98 middle 0.72 end 0.88) | dealt as high: 2 of 50 | dealt standing 1.00: 2 of 50
+
+(3a) form start: where the excess sits | turns that lay the start of oteeody under qokar: 64 65 66
+paragraphs: `bound` per paragraph by the turn the paragraphs take (their best turn for `-y` > `q-`); the lifts add up to the measure
+text: the share of `rest` kept at a turn minus the mean of all turns, over the whole text
+
+== hand 2 | bound stretch +0.0313 over 2411 seams of rest | at turns 64-66: +0.0187 (42.1 of 55.0 paragraphs) | elsewhere: +0.0125
+  paragraphs, the turns with most: turn 65* 14.0 par. +0.0153; turn 66* 14.0 par. +0.0108; turn 64* 14.0 par. -0.0073; turn 48 3.8 par. +0.0049; turn 47 3.8 par. +0.0032; turn 49 3.8 par. +0.0046; turn 52 0.3 par. -0.0001; turn 50 0.3 par. +0.0000
+  text, the turns with the highest lift of rest: turn 60 +0.092; turn 67 +0.075; turn 48 +0.075; turn 7 +0.069; turn 25 +0.064; turn 61 +0.063; turn 65* +0.055; turn 2 +0.047
+  text, the rank of the turns 64-66 among 68: 64: 52. 65: 7. 66: 12.
+
+== hand 3 | bound stretch +0.0479 over 2139 seams of rest | at turns 64-66: +0.0328 (78.4 of 129.0 paragraphs) | elsewhere: +0.0151
+  paragraphs, the turns with most: turn 65* 26.1 par. +0.0158; turn 66* 26.1 par. +0.0138; turn 64* 26.1 par. +0.0031; turn 48 11.0 par. +0.0035; turn 47 11.0 par. +0.0057; turn 49 11.0 par. +0.0047; turn 52 3.8 par. +0.0008; turn 50 3.8 par. -0.0002
+  text, the turns with the highest lift of rest: turn 25 +0.083; turn 65* +0.075; turn 60 +0.067; turn 66* +0.059; turn 61 +0.054; turn 48 +0.049; turn 7 +0.047; turn 67 +0.047
+  text, the rank of the turns 64-66 among 68: 64: 25. 65: 2. 66: 4.
+
+== book hand 2 | bound stretch +0.0213 over 5640 seams of rest | at turns 64-66: +0.0151 (116.3 of 145.0 paragraphs) | elsewhere: +0.0062
+  paragraphs, the turns with most: turn 65* 38.8 par. +0.0112; turn 66* 38.8 par. +0.0098; turn 64* 38.8 par. -0.0060; turn 48 7.1 par. +0.0026; turn 47 7.1 par. +0.0023; turn 49 7.1 par. +0.0022; turn 52 1.5 par. -0.0003; turn 50 1.5 par. -0.0002
+  text, the turns with the highest lift of rest: turn 25 +0.078; turn 60 +0.077; turn 67 +0.073; turn 61 +0.053; turn 48 +0.050; turn 7 +0.045; turn 65* +0.042; turn 66* +0.040
+  text, the rank of the turns 64-66 among 68: 64: 49. 65: 7. 66: 8.
+
+== book hand 3 | bound stretch +0.0428 over 4952 seams of rest | at turns 64-66: +0.0328 (148.7 of 239.0 paragraphs) | elsewhere: +0.0100
+  paragraphs, the turns with most: turn 65* 49.6 par. +0.0166; turn 66* 49.6 par. +0.0152; turn 64* 49.6 par. +0.0010; turn 48 18.6 par. +0.0022; turn 47 18.6 par. +0.0040; turn 49 18.6 par. +0.0035; turn 52 7.3 par. +0.0005; turn 50 7.3 par. -0.0001
+  text, the turns with the highest lift of rest: turn 25 +0.086; turn 65* +0.073; turn 60 +0.064; turn 66* +0.064; turn 67 +0.050; turn 61 +0.049; turn 48 +0.044; turn 3 +0.042
+  text, the rank of the turns 64-66 among 68: 64: 33. 65: 2. 66: 4.
+
+(3b) `bound` with seams left out of the measure, cleaned text, plain starts
+per null: the drawn wheel minus the mean of the null (above how many draws)
+
+== hand 2
+  all seams: 3183 seams, rest 2433
+    form start  bound hand    +0.006 | matched +0.014 (16 of 20)  slip +0.014 (14 of 20)  inner matched -0.005 (8 of 20)  inner slip +0.012 (13 of 20)  order -0.005 (13 of 50)  table +0.010 (30 of 50)
+    form start  bound stretch +0.031 | matched +0.038 (17 of 20)  slip +0.038 (18 of 20)  inner matched +0.018 (17 of 20)  inner slip +0.038 (20 of 20)  order +0.011 (50 of 50)  table +0.035 (49 of 50)
+    form middle bound hand    -0.057 | matched -0.044 (1 of 20)  slip -0.050 (2 of 20)  inner matched -0.024 (2 of 20)  inner slip -0.042 (1 of 20)  order -0.023 (0 of 50)  table -0.039 (5 of 50)
+    form middle bound stretch -0.026 | matched -0.014 (5 of 20)  slip -0.020 (6 of 20)  inner matched -0.000 (10 of 20)  inner slip -0.013 (4 of 20)  order -0.011 (0 of 50)  table -0.015 (10 of 50)
+    form end    bound hand    -0.052 | matched -0.036 (4 of 20)  slip -0.037 (2 of 20)  inner matched -0.024 (1 of 20)  inner slip -0.031 (2 of 20)  order -0.035 (0 of 50)  table -0.044 (2 of 50)
+    form end    bound stretch -0.017 | matched -0.005 (8 of 20)  slip -0.005 (9 of 20)  inner matched +0.002 (12 of 20)  inner slip -0.001 (9 of 20)  order -0.012 (0 of 50)  table -0.011 (12 of 50)
+  -n > sh-: 3051 seams, rest 2301
+    form start  bound hand    -0.019 | matched -0.012 (7 of 20)  slip -0.006 (8 of 20)  inner matched -0.017 (4 of 20)  inner slip -0.013 (5 of 20)  order -0.016 (0 of 50)  table -0.015 (18 of 50)
+    form start  bound stretch +0.014 | matched +0.018 (17 of 20)  slip +0.024 (19 of 20)  inner matched +0.012 (16 of 20)  inner slip +0.021 (16 of 20)  order +0.002 (35 of 50)  table +0.019 (42 of 50)
+    form middle bound hand    -0.049 | matched -0.037 (2 of 20)  slip -0.037 (2 of 20)  inner matched -0.023 (3 of 20)  inner slip -0.036 (3 of 20)  order -0.020 (0 of 50)  table -0.030 (11 of 50)
+    form middle bound stretch -0.016 | matched -0.006 (7 of 20)  slip -0.007 (8 of 20)  inner matched +0.003 (11 of 20)  inner slip -0.005 (9 of 20)  order -0.006 (4 of 50)  table -0.004 (24 of 50)
+    form end    bound hand    -0.048 | matched -0.033 (5 of 20)  slip -0.031 (3 of 20)  inner matched -0.015 (5 of 20)  inner slip -0.028 (4 of 20)  order -0.034 (0 of 50)  table -0.040 (2 of 50)
+    form end    bound stretch -0.010 | matched +0.000 (10 of 20)  slip +0.005 (13 of 20)  inner matched +0.011 (14 of 20)  inner slip +0.006 (12 of 20)  order -0.010 (0 of 50)  table -0.004 (24 of 50)
+  any > sh-: 2659 seams, rest 1909
+    form start  bound hand    -0.030 | matched -0.013 (8 of 20)  slip -0.019 (5 of 20)  inner matched -0.034 (2 of 20)  inner slip -0.017 (6 of 20)  order -0.014 (0 of 50)  table -0.027 (12 of 50)
+    form start  bound stretch +0.001 | matched +0.013 (13 of 20)  slip +0.011 (15 of 20)  inner matched -0.005 (6 of 20)  inner slip +0.013 (16 of 20)  order -0.000 (26 of 50)  table +0.005 (30 of 50)
+    form middle bound hand    -0.048 | matched -0.030 (4 of 20)  slip -0.042 (2 of 20)  inner matched -0.024 (2 of 20)  inner slip -0.027 (4 of 20)  order -0.013 (3 of 50)  table -0.030 (13 of 50)
+    form middle bound stretch -0.021 | matched -0.007 (10 of 20)  slip -0.016 (4 of 20)  inner matched -0.005 (7 of 20)  inner slip -0.006 (7 of 20)  order -0.008 (0 of 50)  table -0.010 (17 of 50)
+    form end    bound hand    -0.045 | matched -0.020 (7 of 20)  slip -0.033 (4 of 20)  inner matched -0.017 (5 of 20)  inner slip -0.026 (5 of 20)  order -0.025 (0 of 50)  table -0.033 (10 of 50)
+    form end    bound stretch -0.021 | matched -0.004 (9 of 20)  slip -0.009 (8 of 20)  inner matched -0.003 (10 of 20)  inner slip -0.005 (8 of 20)  order -0.012 (0 of 50)  table -0.014 (12 of 50)
+
+== hand 3
+  all seams: 2912 seams, rest 2443
+    form start  bound hand    +0.045 | matched +0.038 (16 of 20)  slip +0.045 (19 of 20)  inner matched +0.033 (18 of 20)  inner slip +0.052 (20 of 20)  order +0.021 (50 of 50)  table +0.045 (46 of 50)
+    form start  bound stretch +0.048 | matched +0.049 (19 of 20)  slip +0.052 (20 of 20)  inner matched +0.038 (20 of 20)  inner slip +0.054 (20 of 20)  order +0.032 (50 of 50)  table +0.047 (50 of 50)
+    form middle bound hand    -0.025 | matched -0.015 (8 of 20)  slip -0.030 (2 of 20)  inner matched +0.004 (11 of 20)  inner slip -0.011 (6 of 20)  order -0.002 (17 of 50)  table -0.017 (11 of 50)
+    form middle bound stretch +0.006 | matched +0.014 (15 of 20)  slip +0.004 (13 of 20)  inner matched +0.029 (20 of 20)  inner slip +0.014 (16 of 20)  order +0.010 (48 of 50)  table +0.013 (46 of 50)
+    form end    bound hand    -0.007 | matched -0.001 (8 of 20)  slip -0.007 (7 of 20)  inner matched +0.009 (11 of 20)  inner slip +0.004 (11 of 20)  order +0.000 (25 of 50)  table -0.002 (27 of 50)
+    form end    bound stretch +0.011 | matched +0.015 (14 of 20)  slip +0.013 (15 of 20)  inner matched +0.024 (19 of 20)  inner slip +0.017 (17 of 20)  order +0.011 (50 of 50)  table +0.016 (48 of 50)
+  -n > sh-: 2819 seams, rest 2350
+    form start  bound hand    +0.030 | matched +0.023 (13 of 20)  slip +0.033 (19 of 20)  inner matched +0.026 (16 of 20)  inner slip +0.037 (19 of 20)  order +0.016 (46 of 50)  table +0.030 (42 of 50)
+    form start  bound stretch +0.044 | matched +0.044 (19 of 20)  slip +0.049 (20 of 20)  inner matched +0.039 (20 of 20)  inner slip +0.051 (19 of 20)  order +0.031 (50 of 50)  table +0.043 (50 of 50)
+    form middle bound hand    -0.017 | matched -0.007 (10 of 20)  slip -0.019 (5 of 20)  inner matched +0.005 (11 of 20)  inner slip -0.005 (8 of 20)  order +0.001 (29 of 50)  table -0.009 (21 of 50)
+    form middle bound stretch +0.015 | matched +0.022 (18 of 20)  slip +0.014 (15 of 20)  inner matched +0.035 (20 of 20)  inner slip +0.023 (18 of 20)  order +0.015 (50 of 50)  table +0.023 (50 of 50)
+    form end    bound hand    -0.004 | matched +0.001 (8 of 20)  slip -0.004 (8 of 20)  inner matched +0.016 (14 of 20)  inner slip +0.007 (13 of 20)  order +0.001 (29 of 50)  table +0.001 (26 of 50)
+    form end    bound stretch +0.017 | matched +0.020 (16 of 20)  slip +0.019 (17 of 20)  inner matched +0.031 (20 of 20)  inner slip +0.023 (18 of 20)  order +0.013 (50 of 50)  table +0.021 (50 of 50)
+  any > sh-: 2617 seams, rest 2148
+    form start  bound hand    +0.025 | matched +0.019 (13 of 20)  slip +0.027 (18 of 20)  inner matched +0.018 (12 of 20)  inner slip +0.033 (17 of 20)  order +0.021 (50 of 50)  table +0.023 (38 of 50)
+    form start  bound stretch +0.040 | matched +0.041 (18 of 20)  slip +0.045 (20 of 20)  inner matched +0.034 (20 of 20)  inner slip +0.048 (19 of 20)  order +0.032 (50 of 50)  table +0.038 (50 of 50)
+    form middle bound hand    -0.019 | matched -0.008 (10 of 20)  slip -0.025 (2 of 20)  inner matched +0.001 (9 of 20)  inner slip -0.006 (8 of 20)  order +0.005 (38 of 50)  table -0.013 (16 of 50)
+    form middle bound stretch +0.014 | matched +0.023 (19 of 20)  slip +0.011 (14 of 20)  inner matched +0.032 (20 of 20)  inner slip +0.023 (18 of 20)  order +0.016 (50 of 50)  table +0.021 (48 of 50)
+    form end    bound hand    -0.007 | matched -0.000 (8 of 20)  slip -0.009 (7 of 20)  inner matched +0.014 (14 of 20)  inner slip +0.002 (10 of 20)  order +0.006 (42 of 50)  table -0.003 (25 of 50)
+    form end    bound stretch +0.011 | matched +0.016 (14 of 20)  slip +0.012 (14 of 20)  inner matched +0.026 (18 of 20)  inner slip +0.018 (16 of 20)  order +0.013 (50 of 50)  table +0.014 (44 of 50)
+
+== f57r+f88v>f66r
+  all seams: 293 seams, rest 251
+    form start  bound hand    +0.019 | matched +0.017 (17 of 20)  slip +0.019 (16 of 20)  inner matched +0.020 (17 of 20)  inner slip +0.029 (19 of 20)  order +0.003 (30 of 50)  table +0.017 (39 of 50)
+    form start  bound stretch +0.038 | matched +0.044 (19 of 20)  slip +0.045 (19 of 20)  inner matched +0.026 (18 of 20)  inner slip +0.042 (20 of 20)  order +0.030 (49 of 50)  table +0.035 (49 of 50)
+    form middle bound hand    -0.027 | matched -0.018 (3 of 20)  slip -0.022 (4 of 20)  inner matched +0.001 (11 of 20)  inner slip -0.018 (6 of 20)  order -0.005 (21 of 50)  table -0.025 (8 of 50)
+    form middle bound stretch -0.019 | matched -0.005 (7 of 20)  slip -0.008 (10 of 20)  inner matched +0.011 (13 of 20)  inner slip -0.010 (8 of 20)  order +0.004 (32 of 50)  table -0.016 (6 of 50)
+    form end    bound hand    -0.005 | matched -0.002 (9 of 20)  slip +0.006 (11 of 20)  inner matched +0.025 (18 of 20)  inner slip +0.008 (12 of 20)  order +0.000 (23 of 50)  table -0.004 (22 of 50)
+    form end    bound stretch +0.002 | matched +0.015 (17 of 20)  slip +0.015 (15 of 20)  inner matched +0.025 (18 of 20)  inner slip +0.015 (14 of 20)  order +0.010 (40 of 50)  table +0.002 (28 of 50)
+  -n > sh-: 282 seams, rest 240
+    form start  bound hand    -0.001 | matched -0.005 (7 of 20)  slip +0.002 (12 of 20)  inner matched +0.012 (14 of 20)  inner slip +0.012 (12 of 20)  order -0.008 (16 of 50)  table -0.002 (27 of 50)
+    form start  bound stretch +0.017 | matched +0.020 (17 of 20)  slip +0.027 (18 of 20)  inner matched +0.018 (16 of 20)  inner slip +0.024 (18 of 20)  order +0.016 (47 of 50)  table +0.015 (42 of 50)
+    form middle bound hand    -0.023 | matched -0.017 (4 of 20)  slip -0.015 (6 of 20)  inner matched +0.002 (12 of 20)  inner slip -0.014 (6 of 20)  order -0.004 (22 of 50)  table -0.021 (8 of 50)
+    form middle bound stretch -0.014 | matched -0.003 (7 of 20)  slip -0.000 (10 of 20)  inner matched +0.011 (14 of 20)  inner slip -0.006 (10 of 20)  order +0.006 (32 of 50)  table -0.011 (11 of 50)
+    form end    bound hand    -0.000 | matched +0.001 (10 of 20)  slip +0.012 (16 of 20)  inner matched +0.032 (19 of 20)  inner slip +0.013 (13 of 20)  order +0.003 (29 of 50)  table -0.000 (25 of 50)
+    form end    bound stretch +0.006 | matched +0.018 (18 of 20)  slip +0.021 (17 of 20)  inner matched +0.032 (20 of 20)  inner slip +0.020 (17 of 20)  order +0.012 (40 of 50)  table +0.006 (33 of 50)
+  any > sh-: 232 seams, rest 190
+    form start  bound hand    -0.004 | matched -0.003 (9 of 20)  slip -0.004 (10 of 20)  inner matched +0.003 (10 of 20)  inner slip +0.009 (13 of 20)  order -0.002 (23 of 50)  table -0.010 (20 of 50)
+    form start  bound stretch +0.019 | matched +0.027 (19 of 20)  slip +0.028 (19 of 20)  inner matched +0.021 (17 of 20)  inner slip +0.030 (20 of 20)  order +0.027 (49 of 50)  table +0.016 (39 of 50)
+    form middle bound hand    -0.020 | matched -0.011 (8 of 20)  slip -0.016 (4 of 20)  inner matched -0.005 (7 of 20)  inner slip -0.011 (3 of 20)  order -0.001 (25 of 50)  table -0.023 (8 of 50)
+    form middle bound stretch -0.015 | matched -0.000 (11 of 20)  slip -0.003 (9 of 20)  inner matched +0.007 (13 of 20)  inner slip -0.003 (11 of 20)  order +0.009 (37 of 50)  table -0.016 (8 of 50)
+    form end    bound hand    +0.009 | matched +0.012 (12 of 20)  slip +0.018 (16 of 20)  inner matched +0.035 (19 of 20)  inner slip +0.016 (16 of 20)  order +0.009 (28 of 50)  table +0.013 (36 of 50)
+    form end    bound stretch +0.012 | matched +0.027 (17 of 20)  slip +0.026 (18 of 20)  inner matched +0.035 (20 of 20)  inner slip +0.022 (18 of 20)  order +0.021 (47 of 50)  table +0.011 (39 of 50)
+
+== book hand 1
+  all seams: 5126 seams, rest 4805
+    form start  bound hand    -0.002 | matched +0.011 (14 of 20)  slip +0.014 (14 of 20)  inner matched +0.009 (12 of 20)  inner slip +0.006 (12 of 20)  order +0.008 (48 of 50)  table +0.003 (30 of 50)
+    form start  bound stretch -0.008 | matched +0.001 (10 of 20)  slip +0.002 (11 of 20)  inner matched -0.004 (8 of 20)  inner slip +0.002 (16 of 20)  order +0.001 (33 of 50)  table -0.005 (19 of 50)
+    form middle bound hand    -0.011 | matched -0.001 (10 of 20)  slip +0.005 (13 of 20)  inner matched +0.002 (11 of 20)  inner slip +0.000 (11 of 20)  order +0.004 (43 of 50)  table +0.001 (26 of 50)
+    form middle bound stretch -0.007 | matched +0.001 (11 of 20)  slip -0.000 (9 of 20)  inner matched +0.006 (15 of 20)  inner slip +0.004 (12 of 20)  order +0.004 (42 of 50)  table +0.002 (26 of 50)
+    form end    bound hand    -0.032 | matched -0.019 (6 of 20)  slip -0.018 (6 of 20)  inner matched -0.004 (10 of 20)  inner slip -0.016 (5 of 20)  order -0.000 (26 of 50)  table -0.024 (5 of 50)
+    form end    bound stretch -0.010 | matched -0.001 (9 of 20)  slip -0.003 (8 of 20)  inner matched +0.006 (14 of 20)  inner slip +0.002 (11 of 20)  order +0.001 (32 of 50)  table -0.004 (16 of 50)
+  -n > sh-: 5031 seams, rest 4710
+    form start  bound hand    +0.003 | matched +0.017 (16 of 20)  slip +0.020 (15 of 20)  inner matched +0.014 (13 of 20)  inner slip +0.012 (15 of 20)  order +0.010 (49 of 50)  table +0.009 (33 of 50)
+    form start  bound stretch -0.008 | matched +0.000 (8 of 20)  slip +0.002 (11 of 20)  inner matched -0.003 (9 of 20)  inner slip +0.003 (15 of 20)  order +0.001 (32 of 50)  table -0.005 (19 of 50)
+    form middle bound hand    -0.005 | matched +0.002 (11 of 20)  slip +0.010 (14 of 20)  inner matched +0.007 (12 of 20)  inner slip +0.006 (13 of 20)  order +0.005 (43 of 50)  table +0.006 (32 of 50)
+    form middle bound stretch -0.004 | matched +0.004 (13 of 20)  slip +0.003 (13 of 20)  inner matched +0.008 (16 of 20)  inner slip +0.007 (13 of 20)  order +0.004 (41 of 50)  table +0.005 (30 of 50)
+    form end    bound hand    -0.027 | matched -0.015 (6 of 20)  slip -0.013 (6 of 20)  inner matched +0.002 (12 of 20)  inner slip -0.010 (6 of 20)  order +0.001 (29 of 50)  table -0.019 (8 of 50)
+    form end    bound stretch -0.008 | matched +0.002 (10 of 20)  slip +0.001 (10 of 20)  inner matched +0.009 (16 of 20)  inner slip +0.005 (14 of 20)  order +0.001 (34 of 50)  table -0.002 (20 of 50)
+  any > sh-: 4531 seams, rest 4210
+    form start  bound hand    -0.005 | matched +0.012 (15 of 20)  slip +0.015 (15 of 20)  inner matched +0.006 (10 of 20)  inner slip +0.006 (14 of 20)  order +0.010 (50 of 50)  table -0.000 (23 of 50)
+    form start  bound stretch -0.009 | matched +0.001 (10 of 20)  slip +0.002 (10 of 20)  inner matched -0.003 (8 of 20)  inner slip +0.003 (14 of 20)  order +0.002 (32 of 50)  table -0.006 (17 of 50)
+    form middle bound hand    -0.010 | matched +0.000 (12 of 20)  slip +0.008 (14 of 20)  inner matched +0.005 (12 of 20)  inner slip +0.005 (14 of 20)  order +0.003 (37 of 50)  table -0.001 (23 of 50)
+    form middle bound stretch -0.004 | matched +0.006 (14 of 20)  slip +0.004 (12 of 20)  inner matched +0.009 (16 of 20)  inner slip +0.009 (16 of 20)  order +0.005 (43 of 50)  table +0.004 (27 of 50)
+    form end    bound hand    -0.041 | matched -0.026 (4 of 20)  slip -0.025 (4 of 20)  inner matched -0.006 (10 of 20)  inner slip -0.017 (3 of 20)  order -0.003 (18 of 50)  table -0.034 (4 of 50)
+    form end    bound stretch -0.011 | matched -0.000 (8 of 20)  slip -0.002 (9 of 20)  inner matched +0.007 (12 of 20)  inner slip +0.003 (13 of 20)  order +0.003 (40 of 50)  table -0.007 (15 of 50)
+
+== book hand 2
+  all seams: 7273 seams, rest 5929
+    form start  bound hand    +0.013 | matched +0.021 (16 of 20)  slip +0.025 (17 of 20)  inner matched +0.009 (12 of 20)  inner slip +0.026 (18 of 20)  order +0.007 (49 of 50)  table +0.014 (34 of 50)
+    form start  bound stretch +0.021 | matched +0.030 (18 of 20)  slip +0.032 (18 of 20)  inner matched +0.015 (18 of 20)  inner slip +0.033 (20 of 20)  order +0.012 (50 of 50)  table +0.022 (48 of 50)
+    form middle bound hand    -0.047 | matched -0.034 (2 of 20)  slip -0.041 (1 of 20)  inner matched -0.013 (5 of 20)  inner slip -0.030 (2 of 20)  order -0.014 (0 of 50)  table -0.044 (2 of 50)
+    form middle bound stretch -0.027 | matched -0.015 (4 of 20)  slip -0.021 (5 of 20)  inner matched +0.003 (11 of 20)  inner slip -0.012 (4 of 20)  order -0.006 (1 of 50)  table -0.020 (6 of 50)
+    form end    bound hand    -0.032 | matched -0.015 (5 of 20)  slip -0.020 (5 of 20)  inner matched -0.010 (6 of 20)  inner slip -0.012 (7 of 20)  order -0.020 (0 of 50)  table -0.025 (4 of 50)
+    form end    bound stretch -0.013 | matched +0.000 (8 of 20)  slip +0.000 (11 of 20)  inner matched +0.007 (13 of 20)  inner slip +0.005 (10 of 20)  order -0.005 (1 of 50)  table -0.008 (16 of 50)
+  -n > sh-: 7050 seams, rest 5706
+    form start  bound hand    -0.001 | matched +0.006 (14 of 20)  slip +0.013 (15 of 20)  inner matched +0.002 (9 of 20)  inner slip +0.011 (15 of 20)  order +0.001 (29 of 50)  table -0.000 (30 of 50)
+    form start  bound stretch +0.009 | matched +0.016 (15 of 20)  slip +0.022 (18 of 20)  inner matched +0.011 (16 of 20)  inner slip +0.021 (18 of 20)  order +0.005 (50 of 50)  table +0.009 (35 of 50)
+    form middle bound hand    -0.042 | matched -0.029 (2 of 20)  slip -0.032 (2 of 20)  inner matched -0.012 (5 of 20)  inner slip -0.026 (4 of 20)  order -0.012 (0 of 50)  table -0.038 (6 of 50)
+    form middle bound stretch -0.020 | matched -0.009 (6 of 20)  slip -0.011 (6 of 20)  inner matched +0.005 (13 of 20)  inner slip -0.006 (6 of 20)  order -0.003 (4 of 50)  table -0.013 (11 of 50)
+    form end    bound hand    -0.029 | matched -0.012 (7 of 20)  slip -0.015 (7 of 20)  inner matched -0.004 (9 of 20)  inner slip -0.009 (8 of 20)  order -0.020 (0 of 50)  table -0.022 (6 of 50)
+    form end    bound stretch -0.008 | matched +0.004 (11 of 20)  slip +0.006 (12 of 20)  inner matched +0.013 (15 of 20)  inner slip +0.009 (12 of 20)  order -0.004 (4 of 50)  table -0.004 (20 of 50)
+  any > sh-: 6280 seams, rest 4936
+    form start  bound hand    -0.003 | matched +0.010 (15 of 20)  slip +0.011 (14 of 20)  inner matched -0.004 (7 of 20)  inner slip +0.013 (15 of 20)  order +0.007 (49 of 50)  table -0.003 (26 of 50)
+    form start  bound stretch +0.003 | matched +0.016 (16 of 20)  slip +0.016 (15 of 20)  inner matched +0.003 (9 of 20)  inner slip +0.019 (17 of 20)  order +0.007 (50 of 50)  table +0.003 (32 of 50)
+    form middle bound hand    -0.040 | matched -0.024 (3 of 20)  slip -0.034 (2 of 20)  inner matched -0.013 (5 of 20)  inner slip -0.020 (4 of 20)  order -0.007 (4 of 50)  table -0.035 (7 of 50)
+    form middle bound stretch -0.022 | matched -0.007 (9 of 20)  slip -0.015 (5 of 20)  inner matched +0.001 (8 of 20)  inner slip -0.004 (6 of 20)  order -0.002 (17 of 50)  table -0.015 (10 of 50)
+    form end    bound hand    -0.023 | matched -0.001 (11 of 20)  slip -0.013 (7 of 20)  inner matched -0.003 (8 of 20)  inner slip -0.006 (8 of 20)  order -0.012 (0 of 50)  table -0.016 (13 of 50)
+    form end    bound stretch -0.010 | matched +0.006 (14 of 20)  slip +0.003 (11 of 20)  inner matched +0.008 (15 of 20)  inner slip +0.007 (13 of 20)  order -0.000 (23 of 50)  table -0.007 (16 of 50)
+
+== book hand 3
+  all seams: 6438 seams, rest 5516
+    form start  bound hand    +0.045 | matched +0.045 (18 of 20)  slip +0.048 (20 of 20)  inner matched +0.031 (18 of 20)  inner slip +0.053 (20 of 20)  order +0.036 (50 of 50)  table +0.045 (49 of 50)
+    form start  bound stretch +0.043 | matched +0.044 (19 of 20)  slip +0.048 (20 of 20)  inner matched +0.032 (19 of 20)  inner slip +0.049 (20 of 20)  order +0.031 (50 of 50)  table +0.042 (50 of 50)
+    form middle bound hand    -0.026 | matched -0.013 (7 of 20)  slip -0.030 (2 of 20)  inner matched +0.004 (11 of 20)  inner slip -0.015 (5 of 20)  order -0.015 (10 of 50)  table -0.018 (8 of 50)
+    form middle bound stretch -0.003 | matched +0.006 (13 of 20)  slip -0.004 (12 of 20)  inner matched +0.020 (17 of 20)  inner slip +0.006 (13 of 20)  order +0.002 (38 of 50)  table +0.002 (29 of 50)
+    form end    bound hand    +0.004 | matched +0.014 (14 of 20)  slip +0.004 (11 of 20)  inner matched +0.016 (16 of 20)  inner slip +0.012 (12 of 20)  order +0.007 (49 of 50)  table +0.010 (34 of 50)
+    form end    bound stretch +0.006 | matched +0.011 (12 of 20)  slip +0.008 (12 of 20)  inner matched +0.017 (16 of 20)  inner slip +0.013 (14 of 20)  order +0.008 (50 of 50)  table +0.010 (42 of 50)
+  -n > sh-: 6236 seams, rest 5314
+    form start  bound hand    +0.035 | matched +0.034 (17 of 20)  slip +0.040 (19 of 20)  inner matched +0.026 (16 of 20)  inner slip +0.042 (19 of 20)  order +0.028 (50 of 50)  table +0.035 (48 of 50)
+    form start  bound stretch +0.039 | matched +0.039 (18 of 20)  slip +0.045 (20 of 20)  inner matched +0.033 (19 of 20)  inner slip +0.046 (19 of 20)  order +0.028 (50 of 50)  table +0.037 (50 of 50)
+    form middle bound hand    -0.020 | matched -0.007 (8 of 20)  slip -0.022 (3 of 20)  inner matched +0.005 (11 of 20)  inner slip -0.010 (7 of 20)  order -0.013 (15 of 50)  table -0.011 (15 of 50)
+    form middle bound stretch +0.006 | matched +0.014 (16 of 20)  slip +0.005 (14 of 20)  inner matched +0.024 (18 of 20)  inner slip +0.014 (15 of 20)  order +0.007 (49 of 50)  table +0.011 (46 of 50)
+    form end    bound hand    +0.007 | matched +0.016 (14 of 20)  slip +0.007 (13 of 20)  inner matched +0.022 (17 of 20)  inner slip +0.015 (14 of 20)  order +0.008 (50 of 50)  table +0.013 (34 of 50)
+    form end    bound stretch +0.011 | matched +0.016 (14 of 20)  slip +0.014 (16 of 20)  inner matched +0.024 (19 of 20)  inner slip +0.019 (17 of 20)  order +0.010 (50 of 50)  table +0.015 (45 of 50)
+  any > sh-: 5812 seams, rest 4890
+    form start  bound hand    +0.032 | matched +0.033 (15 of 20)  slip +0.037 (20 of 20)  inner matched +0.020 (14 of 20)  inner slip +0.039 (19 of 20)  order +0.030 (50 of 50)  table +0.032 (43 of 50)
+    form start  bound stretch +0.037 | matched +0.038 (18 of 20)  slip +0.043 (20 of 20)  inner matched +0.030 (19 of 20)  inner slip +0.046 (19 of 20)  order +0.030 (50 of 50)  table +0.035 (50 of 50)
+    form middle bound hand    -0.022 | matched -0.007 (8 of 20)  slip -0.026 (2 of 20)  inner matched +0.001 (10 of 20)  inner slip -0.012 (7 of 20)  order -0.012 (23 of 50)  table -0.014 (13 of 50)
+    form middle bound stretch +0.006 | matched +0.016 (16 of 20)  slip +0.004 (14 of 20)  inner matched +0.023 (18 of 20)  inner slip +0.016 (16 of 20)  order +0.007 (49 of 50)  table +0.011 (44 of 50)
+    form end    bound hand    +0.005 | matched +0.016 (14 of 20)  slip +0.004 (11 of 20)  inner matched +0.020 (17 of 20)  inner slip +0.011 (14 of 20)  order +0.010 (50 of 50)  table +0.011 (31 of 50)
+    form end    bound stretch +0.009 | matched +0.015 (14 of 20)  slip +0.010 (13 of 20)  inner matched +0.021 (17 of 20)  inner slip +0.016 (15 of 20)  order +0.011 (50 of 50)  table +0.012 (43 of 50)
+
