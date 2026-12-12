@@ -101,7 +101,7 @@ class Cell:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("what", choices=("run", "cells", "summary", "profiles", "register", "verdict"))
-    parser.add_argument("--stage", choices=("probe", "gate"), default="probe")
+    parser.add_argument("--stage", choices=("probe", "gate", "text"), default="probe")
     parser.add_argument("--only", default="", help="only the cells whose name holds this text")
     parser.add_argument("--file", default="plant.jsonl")
     args = parser.parse_args()
@@ -185,6 +185,12 @@ def structured_cells() -> list[Cell]:
     return [Cell(name, view, "plant", SEEDS[0]) for name in STRETCHES for view in views]
 
 
+def structured_gate_cells() -> list[Cell]:
+    """The structured views on the whole hands, both seeds (the stage `text` first: the nulls only where the plant comes back)."""
+    views = [syll.View("S", share=share) for share in (0.9, 0.99)]
+    return [Cell(name, view, "plant", seed) for seed in SEEDS for name in CROSS_STRETCHES for view in views]
+
+
 def plant_cells() -> list[Cell]:
     cells = [Cell(name, view, "plant", seed) for seed in SEEDS for name in STRETCHES for view in views()]
     short = [syll.View("K", share=0.9, top=128), syll.View("K"), syll.View("S"), syll.View("S", share=0.9)]
@@ -207,11 +213,15 @@ def cells_of(path: Path) -> list[Cell]:
         return manuscript_cells(registered())
     if path.name == "structured.jsonl":
         return structured_cells()
+    if path.name == "structured_gate.jsonl":
+        return structured_gate_cells()
     return [cell_of(parts["text"]["fields"]) for parts in stored(path).values() if "text" in parts]
 
 
 def parts_of(cell: Cell, stage: str) -> tuple[str, ...]:
     """The parts of a cell: `text`, and `<null>:<first draw>` for every CHUNK draws; the probe is the text and five draws of `line` of the first seed."""
+    if stage == "text":
+        return ("text",)
     if stage == "probe" and cell.kind == "plant":
         return ("text", "line:0") if cell.seed == SEEDS[0] else ()
     return (
@@ -464,35 +474,38 @@ def summary(path: Path) -> None:
 
 
 def passed_views() -> tuple[list[dict], list[str]]:
-    """The views of the gate whose plant is READ on a stretch under both seeds, and every other view that was tried."""
-    gate = stored(OUT / "gate.jsonl")
+    """
+    The views of the gates whose plant is READ on BOTH whole hands under both seeds (a line per hand), and every
+    other view that was tried.
+    """
+    gate = stored(OUT / "gate.jsonl") | stored(OUT / "structured_gate.jsonl")
+    gated = [*GATE_VIEWS, *dict.fromkeys(cell.view for cell in structured_gate_cells())]
     entries, undecided = [], []
-    for name in CROSS_STRETCHES:
-        for view in GATE_VIEWS:
-            cells = [Cell(name, view, "plant", seed).name for seed in SEEDS]
-            if all("text" in gate.get(cell, {}) and verdict_of(gate[cell])["read"] for cell in cells):
-                entries.append({"stretch": name, "view": dataclasses.asdict(view)})
-            else:
-                undecided.append(f"{name} | {view}")
-    gated = {(cell.stretch, cell.view) for cell in gate_cells()}
+    for view in gated:
+        cells = [Cell(name, view, "plant", seed).name for name in CROSS_STRETCHES for seed in SEEDS]
+        if all("text" in gate.get(cell, {}) and verdict_of(gate[cell])["read"] for cell in cells):
+            entries += [{"stretch": name, "view": dataclasses.asdict(view)} for name in CROSS_STRETCHES]
+        else:
+            undecided += [f"{name} | {view}" for name in CROSS_STRETCHES]
+    known = {(name, view) for name in CROSS_STRETCHES for view in gated}
     tried = [*plant_cells(), *structured_cells()]
-    undecided += sorted({f"{cell.stretch} | {cell.view}" for cell in tried if (cell.stretch, cell.view) not in gated})
+    undecided += sorted({f"{cell.stretch} | {cell.view}" for cell in tried if (cell.stretch, cell.view) not in known})
     return entries, undecided
 
 
 def g_floor() -> dict[str, float]:
     """The floor of G (G_FLOOR_RULE) and what it is taken from: the gate's nulls, the unread plants, the read plants."""
-    gate = stored(OUT / "gate.jsonl")
+    gate = stored(OUT / "gate.jsonl") | stored(OUT / "structured_gate.jsonl")
     draws = [draw["gain"] for parts in gate.values() for found in nulls_of(parts).values() for draw in found]
     unread, read = [], []
-    for name in ("plant.jsonl", "structured.jsonl", "gate.jsonl"):
+    for name in ("plant.jsonl", "structured.jsonl", "gate.jsonl", "structured_gate.jsonl"):
         for parts in stored(OUT / name).values():
             if "text" not in parts or "back" not in parts["text"]:
                 continue
             back = verdict_of(parts)["back_of_read"]
             if back < 0.25:
                 unread.append(parts["text"]["gain"])
-            elif back >= BACK and name == "gate.jsonl":
+            elif back >= BACK and name.endswith("gate.jsonl"):
                 read.append(parts["text"]["gain"])
     return {
         "g_floor": round(max(0.0, *draws, *unread), 4),
@@ -576,7 +589,8 @@ def manuscript_cells(registration: dict) -> list[Cell]:
 def verdict() -> None:
     """The verdict by the registration, view by view, the plant of the gate beside the manuscript."""
     registration = registered()
-    manuscript, gate = stored(OUT / "manuscript.jsonl"), stored(OUT / "gate.jsonl")
+    manuscript = stored(OUT / "manuscript.jsonl")
+    gate = stored(OUT / "gate.jsonl") | stored(OUT / "structured_gate.jsonl")
     print(
         f"registration {rule.registration_sha(registration)}; {len(registration['manuscript'])} views; rule: {registration['read']}"
     )

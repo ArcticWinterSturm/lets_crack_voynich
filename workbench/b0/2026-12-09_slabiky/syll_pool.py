@@ -112,7 +112,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("what", choices=("bundle", "submit", "wait", "collect"))
     parser.add_argument("files", nargs="*", type=Path)
-    parser.add_argument("--stage", choices=("probe", "gate"), default="probe")
+    parser.add_argument("--stage", choices=("probe", "gate", "text"), default="probe")
     parser.add_argument("--file", default="plant.jsonl")
     parser.add_argument("--minutes", type=float, default=30.0, help="the work of one shard, by the estimate")
     parser.add_argument("--only", default="", help="only the cells whose name holds this text")
