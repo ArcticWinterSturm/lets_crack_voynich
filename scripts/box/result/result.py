@@ -20,8 +20,27 @@ from box.result.margin import MARGIN
 
 BORDERLINE = "hraniční"
 UNREPEATED = "hraniční (neopakováno)"
-VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "popis", "kontrola neprošla", BORDERLINE, UNREPEATED, "spadla")
-STANDINGS = ("", "s rezervou", BORDERLINE, UNREPEATED, "na hranici, neprošla", "bez rozhodujícího čísla")
+LEGACY = {
+    "platí": "holds",
+    "ne": "no",
+    "slabé": "weak",
+    "zčásti": "partly",
+    "nerozhodnuto": "undecided",
+    "popis": "description",
+    "kontrola neprošla": "check failed",
+    "hraniční": "borderline",
+    "hraniční (neopakováno)": "borderline (not repeated)",
+    "spadla": "crashed",
+    "s rezervou": "with margin",
+    "na hranici, neprošla": "on the line (failed)",
+    "bez rozhodujícího čísla": "no deciding number",
+}
+VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "popis", "kontrola neprošla", BORDERLINE, UNREPEATED, "spadla") + (
+    "holds", "no", "weak", "partly", "undecided", "description", "check failed", "borderline", "borderline (not repeated)", "crashed"
+)
+STANDINGS = ("", "s rezervou", BORDERLINE, UNREPEATED, "na hranici, neprošla", "bez rozhodujícího čísla") + (
+    "with margin", "borderline", "borderline (not repeated)", "on the line (failed)", "no deciding number"
+)
 REPEATS = 5
 CONTROL_VERDICTS = {
     "holds": "platí",

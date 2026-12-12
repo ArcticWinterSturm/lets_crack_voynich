@@ -44,7 +44,7 @@ PAPER_TEXT = 14
 PAPER_NOTE = "11 Oct 2026, read into the notation of remotefox/cteni"
 WORD_LOCI = range(1, 16)
 SIGN_LOCI = range(16, 50)
-PAPER_BLOCK = re.compile(r"## Přepis\n\n```\n(.*?)\n```", re.DOTALL)
+PAPER_BLOCK = re.compile(r"## (?:Přepis|Transcription)\n\n```\n(.*?)\n```", re.DOTALL)
 BENCH_GALLOWS = re.compile(r"\(c([ktpf])h\)")
 NUMBER = re.compile(r"^(\d+)$")
 
@@ -239,7 +239,7 @@ def page_differences() -> list[Difference]:
     paper = [raw.rstrip() for raw in text.splitlines()]
     block = PAPER_BLOCK.search(paths.PAPER_PAGE.read_text(encoding="utf-8"))
     if block is None:
-        raise ValueError(f"{paths.relative(paths.PAPER_PAGE)}: no block under ## Přepis")
+        raise ValueError(f"{paths.relative(paths.PAPER_PAGE)}: no block under ## Transcription")
 
     page = [raw.rstrip() for raw in block.group(1).splitlines()]
     out = []

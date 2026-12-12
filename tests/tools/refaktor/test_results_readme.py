@@ -43,3 +43,20 @@ def test_nothing_found_is_written_as_not_written() -> None:
     fact = {"kod": "I1", "stav": "✖", "fakt": "**Ne**", "cisla": "z 0,1"}
     result, verdict, source = results_readme.describe_result(["I1"], {"I1": fact}, [])
     assert (result, verdict, source) == ("I1: Ne (z 0,1)", "ne", "docs/fakta/fakta.toml I1")
+
+
+@pytest.mark.parametrize("label", ["**Výsledek:**", "**Result:**"])
+def test_writeup_sections_are_read_under_either_label(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, label: str) -> None:
+    monkeypatch.setattr(results_readme, "ROOT", tmp_path)
+    (tmp_path / "w.md").write_text(f"## Section\n\n{label} **weak**, a note.\n\n**Soubory:** `data/x.tsv`\n")
+    monkeypatch.setattr(results_readme, "WRITEUPS", ("w.md",))
+
+    (section,) = results_readme.load_writeups()
+
+    assert section.heading == "Section"
+    assert results_readme.writeup_verdict(section.result) == "weak"
+    assert section.files == {"data/x.tsv"}
+
+
+def test_both_not_written_forms_are_known() -> None:
+    assert {"nezapsáno", "not written"} <= results_readme.NOT_WRITTEN_FORMS

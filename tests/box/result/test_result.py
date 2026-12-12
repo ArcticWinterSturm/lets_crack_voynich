@@ -23,7 +23,7 @@ def a_result(**changes) -> result.Result:
 
 def test_a_verdict_outside_the_words_of_the_documents_is_refused():
     with pytest.raises(ValueError, match="verdict"):
-        a_result(verdict="holds")
+        a_result(verdict="maybe")
 
 
 def test_two_numbers_of_one_name_are_refused():
@@ -93,3 +93,4 @@ def test_numpy_numbers_become_plain_ones():
 
     assert type(result.Number("x", np.float64(0.5)).value) is float
     assert type(result.Number("n", np.int64(3)).value) is int
+

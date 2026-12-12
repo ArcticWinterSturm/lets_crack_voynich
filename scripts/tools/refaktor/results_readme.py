@@ -42,8 +42,11 @@ log = logging.getLogger("results_readme")
 ROOT = Path(__file__).resolve().parents[3]
 RESULTS = ROOT / "data/results"
 NOT_WRITTEN = "nezapsáno"
-VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo")
+NOT_WRITTEN_FORMS = frozenset({"nezapsáno", "not written"})
+VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo", "holds", "no", "weak", "partly", "undecided", "withdrawn")
 FACT_VERDICT = {"✔": "platí", "✖": "ne", "⚠": "s výhradou"}
+RESULT_LABELS = ("**Výsledek:**", "**Result:**")
+RESULT_BOLD_LABELS = ("**Výsledek: ", "**Result: ")
 WRITEUPS = ("docs/archiv/EXPERIMENTY_do_2026-10-29.md", "remotefox/remotefox_analyza_kola_pokusy.md")
 LABELS = {
     "otazka": r"Questions?",
@@ -92,7 +95,7 @@ def fill_readmes() -> None:
         header = leaf_header(leaf, facts, writeups)
         if write_readme(path, header, leaf_prose(leaf, header)):
             written += 1
-            with_result += header["vysledek"] != NOT_WRITTEN
+            with_result += header["vysledek"] not in NOT_WRITTEN_FORMS
         else:
             skipped += 1
     for path in sorted(families):
@@ -159,7 +162,7 @@ def leaf_header(leaf: Leaf, facts: dict[str, dict], writeups: list[Writeup]) -> 
         "fakta": codes,
         "soubory": sorted(path[len(leaf.path) + 1 :] for path in leaf.files)[:200],
         "data_v_gitu": all(record["git"] == "ano" for record in leaf.records),
-        "vyplneno": "auto" if result != NOT_WRITTEN else "auto, výsledek nezapsán",
+        "vyplneno": "auto" if result not in NOT_WRITTEN_FORMS else "auto, výsledek nezapsán",
     }
 
 
@@ -240,10 +243,12 @@ def load_writeups() -> list[Writeup]:
         for line in (ROOT / document).read_text(encoding="utf-8").splitlines():
             if line.startswith("#"):
                 heading, result = line.lstrip("#").strip(), ""
-            elif line.startswith("**Výsledek:**"):
-                result = line[len("**Výsledek:**") :].strip()
-            elif line.startswith("**Výsledek: "):
-                result = "**" + line[len("**Výsledek: ") :].strip()
+            elif line.startswith(RESULT_LABELS):
+                label = next(label for label in RESULT_LABELS if line.startswith(label))
+                result = line[len(label) :].strip()
+            elif line.startswith(RESULT_BOLD_LABELS):
+                label = next(label for label in RESULT_BOLD_LABELS if line.startswith(label))
+                result = "**" + line[len(label) :].strip()
             elif line.startswith("**Soubory:**") and result:
                 files = {span.strip().rstrip("/") for span in CODE_SPAN.findall(line)}
                 found.append(Writeup(document, heading, result, files))
@@ -366,13 +371,13 @@ def family_header(
 
 def leaf_prose(leaf: Leaf, header: dict) -> str:
     lines = [
-        f"{header['co']}" if header["co"] != NOT_WRITTEN else "Co to je: nezapsáno.",
+        f"{header['co']}" if header["co"] not in NOT_WRITTEN_FORMS else "Co to je: nezapsáno.",
         "",
         "Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu "
         "skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. "
         + (
             "Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není."
-            if header["vysledek"] == NOT_WRITTEN
+            if header["vysledek"] in NOT_WRITTEN_FORMS
             else ""
         ),
         "",
@@ -471,7 +476,7 @@ def write_catalog() -> None:
     by_day = defaultdict(list)
     for day, folder, header in rows:
         by_day[day].append((folder, header))
-    written = sum(1 for _, _, header in rows if header.get("vysledek", NOT_WRITTEN) != NOT_WRITTEN)
+    written = sum(1 for _, _, header in rows if header.get("vysledek", NOT_WRITTEN) not in NOT_WRITTEN_FORMS)
     lines = [
         "# Výsledky",
         "",
@@ -490,7 +495,7 @@ def write_catalog() -> None:
             script = header.get("skript", NOT_WRITTEN)
             lines.append(
                 f"| [{name}]({folder}/README.md) | {header.get('rodina') or '—'} | {header.get('verdikt') or '—'} "
-                f"| {', '.join(header.get('fakta', [])) or '—'} | {f'`{script}`' if script != NOT_WRITTEN else script} |"
+                f"| {', '.join(header.get('fakta', [])) or '—'} | {f'`{script}`' if script not in NOT_WRITTEN_FORMS else script} |"
             )
     (RESULTS / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     log.info("catalog: %d runs, %d families, with a result %d", len(rows), families, written)
