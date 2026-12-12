@@ -1,135 +1,135 @@
-# Směr ČTVRTINY JAKO ČTYŘI SADY PRAVIDEL: poznámky
+# Direction QUARTERS AS FOUR RULE SETS: notes
 
-Noc na 9. 10. 2026. Kolo f57v čtené jako tabulka: sloupec je místo řady sedmnácti, řádek je čtvrtina. Dívala jsem se na čtvrtiny narovnané pod sebou, točila třetím prstencem po čtvrtinách a zkoušela postupy na sadě T1 až T6. Proti knize se neměřilo nic; čísla jsou „sedí u k z n“ a u dvou her tentýž počet pro posunuté místo nebo jiné otočení, aby bylo vidět, jak je shoda laciná. Do repozitáře jsem nezapsala nic.
+Night of 9 Oct 2026. The wheel of f57v read as a table: a column is a place of the row of seventeen, a line is a quarter. I looked at the quarters straightened under each other, turned the third ring by quarters and tried procedures on the set T1 to T6. Nothing was measured against the book; the numbers are "fits at k out of n" and in two games the same count for a shifted place or another turn, so that it is visible how cheap a match is. I wrote nothing into the repository.
 
-**Jednou větou:** jedna operace, kterou by čtvrtina dělala se znakem řady, na kole není; co se opakuje, je, že první a třetí prstenec jsou čtyři řádky jedné tabulky (totéž už má směr zobáčky), a že poloha „třetí prstenec o čtvrt kola zpět“ je na kole vyznačená dvakrát a doplní na listu tři drobnosti, které nakreslené kolo nedá.
+**In one sentence:** there is no single operation that a quarter would perform on a sign of the row on the wheel; what repeats is that the first and third ring are four lines of one table (the beak direction already has the same), and that the position "third ring a quarter wheel back" is marked twice on the wheel and adds three small things on the folio that the drawn wheel does not give.
 
-## Co je vidět na obrázcích
+## What can be seen in the figures
 
-- `obr_ctyri_radky.jpg`: čtyři čtvrtiny prvního a třetího prstence pod sebou, každé místo řady má svůj sloupec.
-- `obr_ctvrt_zpet.jpg`: třetí prstenec otočený o −86,5° (zobáček pod `y` třetí čtvrtiny), narovnaný výsek nad čtvrtou čtvrtinou řady.
-- `tabulka_prstenec1.jpg`, `tabulka_prstenec3.jpg`, `tabulka_prstenec4.jpg`: tytéž tabulky bez rámečků, i pro čtvrtý prstenec.
+- `obr_ctyri_radky.jpg`: the four quarters of the first and third ring under each other, every place of the row has its column.
+- `obr_ctvrt_zpet.jpg`: the third ring turned by -86.5° (beak under the `y` of the third quarter), a straightened cut over the fourth quarter of the row.
+- `tabulka_prstenec1.jpg`, `tabulka_prstenec3.jpg`, `tabulka_prstenec4.jpg`: the same tables without boxes, also for the fourth ring.
 
-Bez výkladu:
+Without interpretation:
 
-1. **První prstenec má v každé čtvrtině asi osm položek na stejných místech řady, třetí sedm.** Třetí prstenec první čtvrtiny dává na 17 míst právě osm položek, tedy jednu na dvojici sousedních znaků řady: `daiin` (`o l`), `otey` (`d r`), `ofchey` (`v x k`), `shes` (`m f`), `o d` (`169 t`), `okeeod` (`r? 170`), `l o` (`171 y`), `lkeeol` (`c 172`).
-2. **Ve třech sloupcích nesou čtvrtiny podoby téhož:** nad 171 v prvním prstenci `okey` / `otey` / `okeey` / `o k` (4 ze 4), nad `x` a `k` `vs ar` / `sar` / `a r` (3 ze 4), pod `c 172` ve třetím `lkeeol` / `k eeety` / `kedar` (3 ze 4). Pod 169 stojí ve třetím třikrát dvojice značek (`o d`, `s y`, `vo`).
-3. **V prvním prstenci si odpovídají i protější čtvrtiny:** `okees` (1.) a `opaiin` (3.) nad `m` a `f`/`p`; `ofol` (2.) a `okal` (4.) nad `v`; `ddal` (2.) a `d o l` (4.) nad `m` a `f`/`p`. Tři místa z osmi.
-4. **Čtvrtý prstenec má v první a druhé čtvrtině dvě půlky jedné abecedy:** každý znak řady kromě 169 a 172 stojí v nich právě jednou (jen `l`, `r`, `y` v obou), první čtvrtina má `v m d 170 c f`, druhá `k x 171 o r? t`. Ve třetí a čtvrté jsou slova.
-5. **`okeeod` je `o k` + `ee` + `o d`:** pár, který stojí před slovem ve třetím prstenci, a pár prvního prstence, který při čtvrt otočce stojí nad jeho začátkem.
+1. **The first ring has in every quarter about eight items at the same places of the row, the third seven.** The third ring of the first quarter gives on 17 places exactly eight items, that is one per pair of neighbouring signs of the row: `daiin` (`o l`), `otey` (`d r`), `ofchey` (`v x k`), `shes` (`m f`), `o d` (`169 t`), `okeeod` (`r? 170`), `l o` (`171 y`), `lkeeol` (`c 172`).
+2. **In three columns the quarters carry forms of the same thing:** over 171 in the first ring `okey` / `otey` / `okeey` / `o k` (4 out of 4), over `x` and `k` `vs ar` / `sar` / `a r` (3 out of 4), under `c 172` in the third `lkeeol` / `k eeety` / `kedar` (3 out of 4). Under 169 there stands in the third three times a pair of marks (`o d`, `s y`, `vo`).
+3. **In the first ring the opposite quarters also correspond:** `okees` (1st) and `opaiin` (3rd) over `m` and `f`/`p`; `ofol` (2nd) and `okal` (4th) over `v`; `ddal` (2nd) and `d o l` (4th) over `m` and `f`/`p`. Three places out of eight.
+4. **The fourth ring has in the first and second quarter two halves of one alphabet:** every sign of the row except 169 and 172 stands in them exactly once (only `l`, `r`, `y` in both), the first quarter has `v m d 170 c f`, the second `k x 171 o r? t`. In the third and fourth there are words.
+5. **`okeeod` is `o k` + `ee` + `o d`:** the pair that stands before the word in the third ring, and the pair of the first ring that at a quarter turn stands over its start.
 
-## Kandidáti
+## Candidates
 
-### K1. Třetí prstenec o čtvrt kola zpět (obrázek `obr_ctvrt_zpet.jpg`)
+### K1. The third ring a quarter wheel back (figure `obr_ctvrt_zpet.jpg`)
 
-Kroky:
+Steps:
 
-1. Vezmi třetí prstenec za zobáček (poslední znak před čarou) a posuň ho pod `y` třetí čtvrtiny řady, tedy čtvrt kola proti směru hodin.
-2. Zkontroluj: `o k` prvního prstence stojí nad `ok` slova `okeeod`, `o` čtvrtého prstence pod `o` páru `l o`, zobáčky prvního a čtvrtého prstence na začátku `lkeeol`.
-3. Začátek třetího prstence teď leží pod čtvrtou čtvrtinou, kde má řada na ose `p`; piš `p` za `f`.
-4. U znaku najdi jeho místo v řadě a přečti paprsek: první prstenec, třetí, čtvrtý.
+1. Take the third ring by the beak (the last sign before the line) and shift it under the `y` of the third quarter of the row, that is a quarter wheel counterclockwise.
+2. Check: `o k` of the first ring stands over the `ok` of `okeeod`, the `o` of the fourth ring under the `o` of the pair `l o`, the beaks of the first and fourth ring at the start of `lkeeol`.
+3. The start of the third ring now lies under the fourth quarter, where the row has `p` on the axis; write `p` after `f`.
+4. For a sign find its place in the row and read the ray: first ring, third, fourth.
 
-Příklad: znak `f` před osmým řádkem listu. Deváté místo čtvrté čtvrtiny (`p`): nad ním `d o l`, pod ním `ofchey` a `oteeody`. Řádek začíná `tocpheey dol kchody qokeody`. O čtvrtinu dřív, na `p` třetí čtvrtiny, stojí `opaiin` nad `aiin`; řádek pokračuje `qopaiin`. (`tocpheey` čtu jako `ofchey` s `t` vpředu a s `p` vepsaným do `ch`; přísné srovnání ta dvě slova nespojí, je to moje čtení.)
+Example: the sign `f` before the eighth line of the folio. The ninth place of the fourth quarter (`p`): over it `d o l`, under it `ofchey` and `oteeody`. The line starts `tocpheey dol kchody qokeody`. A quarter earlier, on the `p` of the third quarter, `opaiin` stands over `aiin`; the line continues `qopaiin`. (I read `tocpheey` as `ofchey` with `t` in front and with `p` written into `ch`; a strict comparison does not link the two words, it is my reading.)
 
-Kde sedí:
+Where it fits:
 
-- **Kolo, dvojí vyznačení téže polohy.** Zobáčky (pozorování RemoteFox, pokus 6). A značky prvního prstence nad týmž písmenem slova třetího: při −86° čtyři (`o` a `k` nad `okeeod`, `a` nad `daiin`, `r` nad `daro`), jak je kolo nakreslené žádná. Při toleranci jednoho stupně víc nedá žádné ze 720 otočení (čtyři dají ještě −149,5° a −150°).
-- **T3:** `p` vpředu a `p` za `f`, 2 změny ze 3 (už jako zobáčky K4).
-- **T1, slova sloupce:** `saiin` se znaky `o 172 l`: na paprsku 172 stojí `saiin` (1. prstenec), 172 (řada), `l o` (3. prstenec), `o` (4. prstenec). Slovo i všechny tři znaky na jednom paprsku; nakreslené kolo tam `l` nemá. 1 z 15.
-- **T1, řádky:** osmý řádek (znak `f`) má na dvou paprscích `p` čtyři slova z osmi (`ofchey`, `d o l`, `oteeody`, `opaiin`); bez otočení tři, chybí `ofchey`. První a pátý řádek (oba znak `y`) berou z téhož výseku: první třetí prstenec (`daiin otey ofchey`), pátý první a čtvrtý (`qokar sheky qokeeody`, v pořadí, jak tam stojí).
+- **The wheel, double marking of the same position.** The beaks (RemoteFox's observation, experiment 6). And the marks of the first ring over the same letter of a word of the third: at -86° four (`o` and `k` over `okeeod`, `a` over `daiin`, `r` over `daro`), as the wheel is drawn none. At a tolerance of one degree none of the 720 turns gives more (four are still given by -149.5° and -150°).
+- **T3:** `p` in front and `p` after `f`, 2 changes out of 3 (already as the beaks of K4).
+- **T1, words of the column:** `saiin` with the signs `o 172 l`: on the ray 172 stand `saiin` (1st ring), 172 (row), `l o` (3rd ring), `o` (4th ring). The word and all three signs on one ray; the drawn wheel does not have `l` there. 1 out of 15.
+- **T1, lines:** the eighth line (sign `f`) has on two rays of `p` four words out of eight (`ofchey`, `d o l`, `oteeody`, `opaiin`); without the turn three, `ofchey` is missing. The first and fifth line (both sign `y`) take from the same cut: the first the third ring (`daiin otey ofchey`), the fifth the first and fourth (`qokar sheky qokeeody`, in the order as they stand there).
 
-Kde ne:
+Where it does not:
 
-- **Znak řádku jako paprsek obecně neplatí:** vzácnou položku kola, kterou řádek má, najdu na paprsku jeho vlastního znaku u 5 řádků z 27, a to při kterékoli čtvrt otočce i bez ní (zásahy jsou z prvního a čtvrtého prstence).
-- **14 slov sloupce z 15.** Písmena slova na paprscích jeho znaků vyjdou skoro vždy a v kterékoli čtvrtině (`rary` celé ve 2 čtvrtinách ze 4, `ykaly` ve 3), takže `dary` a `ykaly` nepočítám.
-- **Při volnější toleranci není čtvrt kola zpět samo:** od 1,5° dá čtvrt kola dopředu 4 až 5 shod a stejně nebo víc dá 16 až 33 otočení ze 720.
-- Druhý řádek se znakem `y` v bloku psaném `f` (řádek 14) má `daiin`, `fchedyr` a `odair` jen volně; řádky 15 a 16 (znak `f`) z paprsku neberou nic určitého.
-- T4, T5, T6 nic. Neříká, co se značkami dělat, jen kde stojí.
+- **The sign of a line as a ray does not hold in general:** a rare item of the wheel that the line has I find on the ray of its own sign at 5 lines out of 27, and that at any quarter turn and without it (the hits are from the first and fourth ring).
+- **14 words of the column out of 15.** The letters of the word on the rays of its signs come out almost always and in any quarter (`rary` whole in 2 quarters out of 4, `ykaly` in 3), so I do not count `dary` and `ykaly`.
+- **With a looser tolerance the quarter wheel back is not alone:** from 1.5° the quarter wheel forward gives 4 to 5 matches and the same or more is given by 16 to 33 turns out of 720.
+- The second line with the sign `y` in the block written `f` (line 14) has `daiin`, `fchedyr` and `odair` only loosely; lines 15 and 16 (sign `f`) take nothing definite from the ray.
+- T4, T5, T6 nothing. It does not say what to do with the marks, only where they stand.
 
-Co by ho zabilo: polohy `o`, `k` a `okeeod` přeměřené na skenu o víc než stupeň jinak (polohy písmen uvnitř položky počítám rovnoměrně, ne z inkoustu); jiný kruhový text knihy, kde by čtvrt otočky dala stejné maximum; čtení znaku u osmého řádku jinak (na výřezu `f66r_znaky_f_p.jpg` má jednu smyčku, je to `f`; u 31. řádku dvě, `p`).
+What would kill it: the positions of `o`, `k` and `okeeod` remeasured on the scan by more than a degree differently (I count the positions of letters inside an item evenly, not from the ink); another circular text of the book where a quarter turn would give the same maximum; reading the sign at the eighth line differently (on the cut `f66r_znaky_f_p.jpg` it has one loop, it is `f`; at the 31st line two, `p`).
 
-Síla: opakuje se. Na dvou nezávislých věcech sady naráz nesedí; na listu doplní po jedné věci na třech místech.
+Strength: it repeats. On two independent things of the set it does not fit at once; on the folio it adds one thing each at three places.
 
-### K2. Čtyři řádky jedné tabulky (obrázek `obr_ctyri_radky.jpg`)
+### K2. Four lines of one table (figure `obr_ctyri_radky.jpg`)
 
-Kroky:
+Steps:
 
-1. Najdi slovo v prvním nebo třetím prstenci.
-2. Jdi rovně k řadě a přečti znak, u kterého stojí.
-3. Podívej se na totéž místo v další čtvrtině: stojí tam jiná podoba téhož (holé značky, slovo s `k`, s `t`, s `ee`).
-4. V protější čtvrtině je třetí podoba.
+1. Find a word in the first or third ring.
+2. Go straight to the row and read the sign it stands by.
+3. Look at the same place in the next quarter: there stands another form of the same thing (bare marks, a word with `k`, with `t`, with `ee`).
+4. In the opposite quarter there is a third form.
 
-Příklad: `otey` v prvním prstenci stojí nad 171 druhé čtvrtiny. Nad 171 první čtvrtiny je `okey`, třetí `okeey`, čtvrté dvojice značek `o k`.
+Example: `otey` in the first ring stands over 171 of the second quarter. Over 171 of the first quarter is `okey`, of the third `okeey`, of the fourth the pair of marks `o k`.
 
-Kde sedí: kolo, 3 sloupce z 15 skupin míst (8 v prvním a 7 ve třetím prstenci) mají aspoň ve třech čtvrtinách podobu téhož; k tomu 3 dvojice protějších čtvrtin z 8 míst prvního prstence. T4 jen v druhu: `k`/`t` a `e`/`ee` jsou tu podoby téhož místa.
+Where it fits: the wheel, 3 columns out of 15 groups of places (8 in the first and 7 in the third ring) have forms of the same thing in at least three quarters; in addition 3 pairs of opposite quarters out of 8 places of the first ring. T4 only in kind: `k`/`t` and `e`/`ee` are here forms of the same place.
 
-Kde ne:
+Where it does not:
 
-- **Jedna operace na čtvrtinu není.** Z první čtvrtiny do druhé se jednou změní `k` na `t` (`okey`, `otey`), jednou se značky slijí (`vs ar`, `sar`), jednou se slovo rozpadne (`lkeeol`, `k eeety`): 0 ze 3 sloupců dělá totéž.
-- Ostatních 12 skupin míst nic takového nemá.
-- T1, T3, T5, T6 nic.
-- Není to nezávislé potvrzení: směr zobáčky má totéž jako svého prvního kandidáta (značky pod nepsanými znaky řady, `../zobacky/poznamky.md`). Moje je navíc jen dvojení protějších čtvrtin a to, že operace není.
+- **There is no single operation per quarter.** From the first quarter to the second `k` changes once into `t` (`okey`, `otey`), once the marks merge (`vs ar`, `sar`), once the word falls apart (`lkeeol`, `k eeety`): 0 out of 3 columns do the same.
+- The other 12 groups of places have nothing like it.
+- T1, T3, T5, T6 nothing.
+- It is not an independent confirmation: the beak direction has the same as its first candidate (marks under unwritten signs of the row, `../zobacky/poznamky.md`). Mine is only the doubling of opposite quarters and the fact that the operation is absent.
 
-Co by ho zabilo: čtyři úseky jiného kruhového textu knihy položené pod sebe se stejně podobnými sloupci.
+What would kill it: four sections of another circular text of the book laid under each other with equally similar columns.
 
-Síla: opakuje se.
+Strength: it repeats.
 
-### K3. První písmeno slova sloupce říká čtvrtinu
+### K3. The first letter of the column word says the quarter
 
-Kroky:
+Steps:
 
-1. První slova čtvrtin prvního prstence jsou `saly`, `rkedam`, `dkals`, `qokar`.
-2. Slovo sloupce na `s` patří první čtvrtině, na `r` druhé, na `d` třetí, na `q` čtvrté.
-3. Řádky vedle něj berou slova z té čtvrtiny.
+1. The first words of the quarters of the first ring are `saly`, `rkedam`, `dkals`, `qokar`.
+2. A column word in `s` belongs to the first quarter, in `r` to the second, in `d` to the third, in `q` to the fourth.
+3. The lines beside it take words from that quarter.
 
-Příklad: `qor`, čtvrtá čtvrtina. Pátý řádek listu: `qokar sheky qokeeody`, na kole `qokar` (1. prstenec), `sheky` a `oteeody` (4. prstenec), všechno čtvrtá čtvrtina a ve stejném pořadí.
+Example: `qor`, fourth quarter. The fifth line of the folio: `qokar sheky qokeeody`, on the wheel `qokar` (1st ring), `sheky` and `oteeody` (4th ring), all the fourth quarter and in the same order.
 
-Kde sedí: 12 slov sloupce z 15 začíná jedním z těch čtyř písmen. Nejvíc vzácných položek ze „své“ čtvrtiny mají 3 bloky z 12 (`qor` 5 proti nejvýš 3, `dary` 3 proti 2, `sals` 3 proti 2), u dvou je to nerozhodně (`saiin`, `doly`); `saly` stojí na začátku první čtvrtiny samo.
+Where it fits: 12 words of the column out of 15 start with one of those four letters. The most rare items from "its own" quarter are had by 3 blocks out of 12 (`qor` 5 against at most 3, `dary` 3 against 2, `sals` 3 against 2), for two it is undecided (`saiin`, `doly`); `saly` stands at the start of the first quarter alone.
 
-Kde ne: `rary` (první řádek jde po třetím prstenci první čtvrtiny, ne druhé), `qotesy`, `saly`, `salf`, `qokal`, `qolsa`, `raral`; `ykeol`, `ykaly` a `fary` klíč nemají. Běžná slova (`okal`, `daiin`, `otal`) nepočítám: stojí na kole ve čtvrté čtvrtině a `q` → 4 by s nimi vyšlo skoro kterémukoli řádku. Jasný je jen `qor`.
+Where it does not: `rary` (the first line goes along the third ring of the first quarter, not the second), `qotesy`, `saly`, `salf`, `qokal`, `qolsa`, `raral`; `ykeol`, `ykaly` and `fary` do not have the key. I do not count common words (`okal`, `daiin`, `otal`): they stand on the wheel in the fourth quarter and `q` → 4 would come out with them for almost any line. Only `qor` is clear.
 
-Co by ho zabilo: už skoro padl; stačí, aby pátý řádek byl jediný.
+What would kill it: it has almost fallen already; it is enough that the fifth line is the only one.
 
-Síla: jedno místo.
+Strength: one place.
 
-### K4. Páry jako prohození v abecedě
+### K4. Pairs as a swap in the alphabet
 
-Kroky:
+Steps:
 
-1. Řada začíná `o l d`.
-2. Páry třetího prstence první čtvrtiny čti jako „prohoď“: nejdřív `o d`, potom `l o`.
-3. Vyjde `d o l`.
+1. The row starts `o l d`.
+2. Read the pairs of the third ring of the first quarter as "swap": first `o d`, then `l o`.
+3. `d o l` comes out.
 
-Příklad: `o l d` → `d l o` → `d o l`; `d o l` stojí jako jediná trojice značek v prvním prstenci čtvrté čtvrtiny.
+Example: `o l d` → `d l o` → `d o l`; `d o l` stands as the only triple of marks in the first ring of the fourth quarter.
 
-Kde sedí: 1 místo. Kde ne: další páry (`f o`, `v r`, `o k`, `yf`) nedají nic, co na kole stojí; T1 až T6 nic. Šance, že to vyjde samo, je jedna ku šesti.
+Where it fits: 1 place. Where it does not: other pairs (`f o`, `v r`, `o k`, `yf`) give nothing that stands on the wheel; T1 to T6 nothing. The chance that it comes out by itself is one in six.
 
-Síla: jedno místo.
+Strength: one place.
 
-## Slepé uličky
+## Dead ends
 
-- **Slova druhé půlky kola složená ze značek a holých koncovek první půlky na témže místě řady:** blok dvou a více znaků má 6 slov z 27 (`opaiin`, `daiin`, `teodar`, `oteeody`, `karody`, `tchor`), posunuté místo dá 2 až 7 z 27.
-- **Znak řádku jako paprsek při každé čtvrt otočce třetího prstence:** 5 řádků z 27, vždy týchž.
-- **Řádek jako jeden průchod řadou, čtvrtina libovolná:** místa řady rostou u 4 řádků z 8, které mají aspoň dvě vzácné položky, klesají u 2 (počítáno ručně z `hra2_radky_run.txt`).
-- **Slovo sloupce říká čtvrtinu, ze které jdou jeho řádky:** 3 bloky z 12 (K3).
-- **Všechna písmena prvního prstence nad stejnými písmeny třetího:** nakreslená poloha je skoro nejhorší (1 shoda, 711. místo ze 720), nejvíc dá −8,5° (15); je to známý posun `saiin` a `daiin`, `rkedam` a `dkedar`, ne nastavení.
-- **Páry značek jako přední a zadní pár slova:** `od`, `ar`, `ok`, `ol` má jako blok 22 slov kola z 55; jsou to běžné dvojice písma.
-- **`k` proti `t` jako stav řádku:** rodina `okeeod` je na listu s `t` jen v řádcích 24 a 26, jinde s `k`, ale řádek se znakem `t` je samé `k`.
-- **T5 a T6:** postup žádný. K T5 jedno místo: `k s` mezi skupinami sloupce jsou první znaky druhé a třetí čtvrtiny čtvrtého prstence.
+- **Words of the second half of the wheel composed of marks and bare endings of the first half at the same place of the row:** a block of two and more signs has 6 words out of 27 (`opaiin`, `daiin`, `teodar`, `oteeody`, `karody`, `tchor`), a shifted place gives 2 to 7 out of 27.
+- **The sign of a line as a ray at every quarter turn of the third ring:** 5 lines out of 27, always the same.
+- **A line as one pass through the row, any quarter:** the places of the row increase at 4 lines out of 8 that have at least two rare items, decrease at 2 (counted by hand from `hra2_radky_run.txt`).
+- **The column word says the quarter its lines come from:** 3 blocks out of 12 (K3).
+- **All letters of the first ring over the same letters of the third:** the drawn position is almost the worst (1 match, 711th place out of 720), the most is given by -8.5° (15); it is the known shift of `saiin` and `daiin`, `rkedam` and `dkedar`, not a setting.
+- **Pairs of marks as the front and back pair of a word:** `od`, `ar`, `ok`, `ol` as a block has 22 words of the wheel out of 55; they are common pairs of the script.
+- **`k` against `t` as the state of a line:** the family `okeeod` is on the folio with `t` only in lines 24 and 26, elsewhere with `k`, but the line with the sign `t` is all `k`.
+- **T5 and T6:** no procedure. For T5 one place: `k s` between the groups of the column are the first signs of the second and third quarter of the fourth ring.
 
-## Co jsem viděla cestou
+## What I saw on the way
 
-- **Začátky odstavců listu jdou po první čtvrtině třetího prstence:** `pdaiin` (1. položka), `tocpheey` (3., `ofchey`), `ysheeod qoteeod` (6., `okeeod`); čtvrtý odstavec začíná `cfhol shofol`, tedy `sh ofol` prvního prstence. 3 odstavce ze 6.
-- **Řádek 21 (znak `c`) jde volně po jedné čtvrtině třetího prstence:** začíná `todeeey keody` (`k eeety` stojí pod `c` druhé čtvrtiny), končí `kedy daly` (`kedar dal` pod `c 172` třetí). Další řádek má znak 172 a na třetím prstenci hned za `dal` stojí značka 172.
-- **Řádek 11 (znak `air`) jde proti směru hodin:** `shor sheodal … qopchy qoty chedaiir` proti `tchor` (189°), `deeodal` (162°), `pchchy` (152°), `oty` (146°), `chedaiin` (111°). Přesně sedí jen `qoty`.
-- **První slova čtvrtin mají znak navíc jako začátky řádků:** `dkedar` proti `kedar`, `daiin` proti `aiin`; 5 z 8 začíná `d` nebo `s` (`saly`, `dkals`, `daiin`, `dkedar`, `dal`). Čtvrtý prstenec začíná třetí čtvrtinu znaky `s d y`.
+- **The starts of the paragraphs of the folio go along the first quarter of the third ring:** `pdaiin` (1st item), `tocpheey` (3rd, `ofchey`), `ysheeod qoteeod` (6th, `okeeod`); the fourth paragraph starts `cfhol shofol`, that is `sh ofol` of the first ring. 3 paragraphs out of 6.
+- **Line 21 (sign `c`) goes loosely along one quarter of the third ring:** it starts `todeeey keody` (`k eeety` stands under the `c` of the second quarter), ends `kedy daly` (`kedar dal` under the `c 172` of the third). The next line has the sign 172 and on the third ring right after `dal` stands the mark 172.
+- **Line 11 (sign `air`) goes counterclockwise:** `shor sheodal ... qopchy qoty chedaiir` against `tchor` (189°), `deeodal` (162°), `pchchy` (152°), `oty` (146°), `chedaiin` (111°). Only `qoty` fits exactly.
+- **The first words of the quarters have an extra sign like line starts:** `dkedar` against `kedar`, `daiin` against `aiin`; 5 out of 8 start with `d` or `s` (`saly`, `dkals`, `daiin`, `dkedar`, `dal`). The fourth ring starts the third quarter with the signs `s d y`.
 
-## Soubory
+## Files
 
-Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts`.
+Everything in this folder; the scripts are run from `data/` with `PYTHONPATH=../scripts`.
 
-- `kvlib.py` (kolo, čtvrtiny, místa řady), `dump.py`, `dump_run.txt` (celé kolo a tabulka 17 × 4).
-- `tabulka.py`, `obrazek_ctyri_radky.py`, `obrazek_ctvrt_zpet.py` (obrázky).
-- `hra1_soucastky.py` (součástky na témže místě), `hra2_radky.py` (řádky listu proti položkám kola), `hra3_ctvrt_otocky.py` a `hra3b_tolerance.py` (písmeno nad písmenem při každém otočení), `hra4_paprsek_znaku.py` (znak řádku jako paprsek), `hra5_sloupec_na_paprsku.py` (slova sloupce); ke každému `*_run.txt`.
-- Obrázky: `obr_ctvrt_zpet.jpg`, `obr_ctyri_radky.jpg`, `tabulka_prstenec1.jpg`, `tabulka_prstenec3.jpg`, `tabulka_prstenec4.jpg`.
-- Výřezy listu: `f66r_znaky_f_p.jpg` (znaky s jednou nohou u řádků 8, 15, 16, 20, 31), `f66r_levy_pruh.jpg`, `f66r_sken_horni.jpg`, `f66r_nahled.jpg`.
+- `kvlib.py` (wheel, quarters, places of the row), `dump.py`, `dump_run.txt` (the whole wheel and the table 17 × 4).
+- `tabulka.py`, `obrazek_ctyri_radky.py`, `obrazek_ctvrt_zpet.py` (figures).
+- `hra1_soucastky.py` (components at the same place), `hra2_radky.py` (lines of the folio against items of the wheel), `hra3_ctvrt_otocky.py` and `hra3b_tolerance.py` (letter over letter at every turn), `hra4_paprsek_znaku.py` (sign of a line as a ray), `hra5_sloupec_na_paprsku.py` (words of the column); an `*_run.txt` for each.
+- Figures: `obr_ctvrt_zpet.jpg`, `obr_ctyri_radky.jpg`, `tabulka_prstenec1.jpg`, `tabulka_prstenec3.jpg`, `tabulka_prstenec4.jpg`.
+- Cut-outs of the folio: `f66r_znaky_f_p.jpg` (signs with one leg at lines 8, 15, 16, 20, 31), `f66r_levy_pruh.jpg`, `f66r_sken_horni.jpg`, `f66r_nahled.jpg`.

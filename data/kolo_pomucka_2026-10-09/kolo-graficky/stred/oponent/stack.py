@@ -20,10 +20,10 @@ HERE = Path(__file__).parent
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 PER_DEGREE = 34
 TALL = 150
-BANDS = (("1. prstenec", (1085, 1215)), ("řada", (890, 1010)), ("3. prstenec", (690, 790)), ("4. prstenec", (525, 635)))
+BANDS = (("ring 1", (1085, 1215)), ("row", (890, 1010)), ("ring 3", (690, 790)), ("ring 4", (525, 635)))
 SPANS = {
-    "hranice_3_4": (190, 232, ("oblouk", (345, 440))),
-    "hranice_1_2": (30, 78, ("oblouk", (410, 505))),
+    "hranice_3_4": (190, 232, ("arc", (345, 440))),
+    "hranice_1_2": (30, 78, ("arc", (410, 505))),
 }
 
 

@@ -25,19 +25,19 @@ PLAIN = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 BLUE, RED, VIOLET, GREEN = (10, 47, 156), (192, 0, 0), (123, 31, 162), (0, 130, 60)
 PANELS = (
     {
-        "title": ("Hranice 1. a 2. čtvrtiny. Oblouk otodaram; pod jeho středem dkedar (3. prstenec), vedle rkedam (1.).", "Pruhy: t nad k; d pod d řady, nad x; r pod r řady a pod r slova dkedar, nad l; m nad háčkem."),
+        "title": ("Bound of the 1st and 2nd quarter. Arc otodaram; under its centre dkedar (3rd ring), next to it rkedam (1st).", "Bands: t over k; d under the d of the row, over x; r under the r of the row and under the r of the word dkedar, over l; m over the hook."),
         "span": (40, 76), "inner": 340,
         "letters": (("o", 43.0, 455), ("t", 47.7, 455), ("o", 51.5, 455), ("d", 54.7, 455), ("a", 58.0, 458), ("r", 61.5, 460), ("a", 65.2, 462), ("m", 69.5, 464)),
         "bands": ((47.2, 400, 660), (55.6, 400, 1010), (61.7, 400, 1010), (69.5, 400, 660)),
     },
     {
-        "title": ("Hranice 3. a 4. čtvrtiny. Oblouk olkeedal stojí písmeno nad písmenem nad otodal (4. prstenec);", "nad tím kedar (3.) a daram (1.). Pruhy: k / t / k;  ee / o / e;  d / d;  a / a;  l / l."),
+        "title": ("Bound of the 3rd and 4th quarter. The arc olkeedal stands letter over letter over otodal (4th ring);", "above that kedar (3rd) and daram (1st). Bands: k / t / k;  ee / o / e;  d / d;  a / a;  l / l."),
         "span": (194, 233), "inner": 270,
         "letters": (("o", 197.2, 398), ("l", 201.0, 397), ("k", 207.2, 394), ("e", 211.5, 392), ("e", 214.0, 391), ("d", 217.0, 389), ("a", 220.2, 387), ("l", 223.5, 385)),
         "bands": ((207.8, 330, 830), (211.6, 330, 830), (215.6, 330, 660), (219.0, 330, 660), (222.8, 330, 660)),
     },
     {
-        "title": ("Hranice 4. a 1. čtvrtiny. Oblouk otardaly (dole, u středu roztažený) nad otal | daro (3. prstenec).", "Pruh: spoj r|d oblouku stojí nad spojem l|d; prstence 1, 3 a 4 tam mají mezeru naráz."),
+        "title": ("Bound of the 4th and 1st quarter. Arc otardaly (below, stretched at the centre) over otal | daro (3rd ring).", "Band: the junction r|d of the arc stands over the junction l|d; rings 1, 3 and 4 have a gap there at once."),
         "span": (246, 312), "inner": 105,
         "letters": (("o", 251.0, 273), ("t", 258.0, 266), ("a", 265.5, 258), ("r", 276.0, 247), ("d", 284.0, 238), ("a", 291.0, 230), ("l", 297.0, 224), ("y", 303.7, 217)),
         "bands": ((279.8, 180, 1215),),

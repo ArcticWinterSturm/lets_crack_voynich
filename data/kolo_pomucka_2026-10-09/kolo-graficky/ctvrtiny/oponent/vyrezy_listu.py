@@ -31,19 +31,19 @@ def main() -> None:
     font = ImageFont.truetype(oplib.MONO, 20)
 
     one_leg = [(number, text, middle) for kind, number, text, middle in rows if kind == "znak" and text in ("f", "p", "t")]
-    tiles = [(f"znak {number}: {text}", leaf.crop((SIGNS[0], middle - 55, SIGNS[1], middle + 55))) for number, text, middle in one_leg]
+    tiles = [(f"sign {number}: {text}", leaf.crop((SIGNS[0], middle - 55, SIGNS[1], middle + 55))) for number, text, middle in one_leg]
     sheet(tiles, font, "f66r_znaky_f_p_t.jpg")
 
     forks = [(number, text, middle) for kind, number, text, middle in rows if kind == "znak" and text in ("172", "195", "169", "c", "x")]
-    tiles = [(f"znak {number}: {text}", leaf.crop((SIGNS[0], middle - 50, SIGNS[1], middle + 50))) for number, text, middle in forks]
+    tiles = [(f"sign {number}: {text}", leaf.crop((SIGNS[0], middle - 50, SIGNS[1], middle + 50))) for number, text, middle in forks]
     sheet(tiles, font, "f66r_znaky_172_195.jpg")
 
     heights = {number: middle for kind, number, text, middle in rows if kind == "radek"}
-    lines = [(f"řádek {number}", leaf.crop((60, heights[number] - 62, 1500, heights[number] + 45))) for number in (1, 5, 8, 24, 25, 26)]
+    lines = [(f"line {number}", leaf.crop((60, heights[number] - 62, 1500, heights[number] + 45))) for number in (1, 5, 8, 24, 25, 26)]
     sheet(lines, font, "f66r_radky_1_5_8_24.jpg", zoom=2, across=1)
 
     pixels = oplib.scan_pixels()
-    oplib.sector(pixels, 300, 60, {}, "f57v: začátek třetího prstence (daiin otey ofchey) pod první čtvrtinou řady", oplib.HERE / "f57v_zacatek_prstence3.jpg", per_degree=30)
+    oplib.sector(pixels, 300, 60, {}, "f57v: start of the third ring (daiin otey ofchey) under the first quarter of the row", oplib.HERE / "f57v_zacatek_prstence3.jpg", per_degree=30)
 
     made = oplib.wheel()
     ninth = [item for item in made.standing("prstenec2")][8::17]

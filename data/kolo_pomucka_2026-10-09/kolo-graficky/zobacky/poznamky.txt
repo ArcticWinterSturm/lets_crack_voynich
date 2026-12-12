@@ -1,129 +1,129 @@
-# Směr ZOBÁČKY A ZNAČKY: poznámky
+# Direction BEAKS AND MARKS: notes
 
-Kolo f57v, znaky, kterými kniha nepíše (`v` = zobáček `^`, 169, 170, 171, 172, `x`, `c`), brané jako grafické značky pomůcky. Nic se neměřilo proti knize. Dívala jsem se na výřezy ze skenu a na narovnané pásy, točila virtuálním kolem a zkoušela postupy na sadě T1 až T6. Skripty `h01` až `h07` a `zob.py` jsou v téhle složce, výpisy `*_run.txt` vedle nich.
+The wheel f57v, the signs with which the book does not write (`v` = beak `^`, 169, 170, 171, 172, `x`, `c`), taken as graphical marks of the aid. Nothing was measured against the book. I looked at cut-outs of the scan and at straightened strips, turned the virtual wheel and tried procedures on the set T1 to T6. The scripts `h01` to `h07` and `zob.py` are in this folder, the printouts `*_run.txt` next to them.
 
-Jedna věta: **značky třetího prstence visí pod nepsanými znaky řady a nakreslená poloha je z všech otočení ta nejlepší, takže kolo se má číst, jak stojí; otáčení zobáčků na znaky sloupce listu nedalo nic.**
+One sentence: **the marks of the third ring hang under the unwritten signs of the row and the drawn position is the best of all turns, so the wheel is to be read as it stands; turning the beaks onto the signs of the column of the folio gave nothing.**
 
-## Co je na skenu vidět (bez výkladu)
+## What can be seen on the scan (without interpretation)
 
-1. **Všech čtrnáct zobáčků je stříška špičkou ven** (k vnějšímu prstenci), levé rameno delší. Výřezy: `h01_beaks_sheet_1.jpg` až `4`.
-2. **Na začátku stojí zobáčky v řetězu od středu ven:** zobáček 4. prstence ukazuje na `d` slova `daiin` (první slovo 3. prstence), nad ním `o` řady, nad ním zobáček 1. prstence a ten ukazuje na `d` slova `dairal` vně kruhu.
-3. **Tři značky 3. prstence (`^o`, `172`, `^`) jsou od sebe 58,9° a 58,8°, tedy dvě třetiny čtvrtiny.** Jak je kolo nakreslené, stojí pod `p·169^` (3. čtvrtina), pod zobáčkem řady (4. čtvrtina) a pod `c` (4. čtvrtina), každá do půl stupně. `^o` je `169^` řady zrcadlově a stojí přímo pod ním.
-4. **Pod zobáčkem řady (5. místo) začíná ve 3. prstenci položka ve všech čtyřech čtvrtinách** (do jednoho stupně): `ofchey`, `yf`, `deeodal`, `172`. Zobáček řady je tam oddělovač. V 1. prstenci (kam špička míří) to tak je jen ve dvou čtvrtinách.
-5. **Na vnitřních prstencích stojí v každé čtvrtině právě jeden číslovaný znak:** 170 (4. prstenec, 1. čtvrtina), 171 (4. prstenec, 2.), 169 jako `^o` (3. prstenec, 3.), 172 (3. prstenec, 4.). 170 a 171 stojí hned vedle `169^` na ose.
-6. **Oprava pracovní hypotézy, bod 2:** když stojí zobáček 4. prstence přesně pod zobáčkem řady (+22,6°), stojí jeho `o` pod `r` (1,5° vedle), ne pod `d` (4° vedle). `l` pod `o`, `y` pod `p` a `o`/`y` křížem drží do jednoho stupně. `o d` vychází jen při čtyřech jmenovitých místech, kdy `o` padne do mezery mezi `d` a `r`.
+1. **All fourteen beaks are a little roof with the tip outward** (toward the outer ring), the left arm longer. Cut-outs: `h01_beaks_sheet_1.jpg` to `4`.
+2. **At the start the beaks stand in a chain from the centre outward:** the beak of the 4th ring points at the `d` of the word `daiin` (the first word of the 3rd ring), above it the `o` of the row, above it the beak of the 1st ring and that points at the `d` of the word `dairal` outside the circle.
+3. **Three marks of the 3rd ring (`^o`, `172`, `^`) are 58.9° and 58.8° apart, that is two thirds of a quarter.** As the wheel is drawn they stand under `p·169^` (3rd quarter), under the beak of the row (4th quarter) and under `c` (4th quarter), each within half a degree. `^o` is the `169^` of the row mirror-wise and stands directly under it.
+4. **Under the beak of the row (5th place) an item starts in the 3rd ring in all four quarters** (within one degree): `ofchey`, `yf`, `deeodal`, `172`. The beak of the row is a separator there. In the 1st ring (where the tip points) this is so only in two quarters.
+5. **On the inner rings there stands in every quarter exactly one numbered sign:** 170 (4th ring, 1st quarter), 171 (4th ring, 2nd), 169 as `^o` (3rd ring, 3rd), 172 (3rd ring, 4th). 170 and 171 stand right next to `169^` on the axis.
+6. **Correction of the working hypothesis, point 2:** when the beak of the 4th ring stands exactly under the beak of the row (+22.6°), its `o` stands under `r` (1.5° aside), not under `d` (4° aside). `l` under `o`, `y` under `p` and `o`/`y` crosswise hold within one degree. `o d` comes out only at four nominal places, where `o` falls into the gap between `d` and `r`.
 
-## Kandidáti
+## Candidates
 
-### K1. Vysvětlivky k nepsaným znakům řady (kolo se netočí)
+### K1. Explanations for the unwritten signs of the row (the wheel does not turn)
 
-Obrázky: `h05_four_copies.jpg` (čtyři čtvrtiny pod sebou, stejné místo řady v jednom sloupci), `h03_hang.jpg` (značky a znaky, na kterých visí).
+Figures: `h05_four_copies.jpg` (four quarters one under the other, the same place of the row in one column), `h03_hang.jpg` (marks and the signs they hang on).
 
-Postup:
-1. Jdi prstem po řadě ve své čtvrtině.
-2. Na znaku, kterým kniha nepíše (`x`, 169, 171, `c`, 172), nic nepiš.
-3. Podívej se rovně pod něj do 3. prstence a nad něj do 1. prstence: stojí tam značka nebo kus slova. To se píše.
-4. Slovo hned za značkou je ukázka hotového tvaru.
-5. V další čtvrtině stojí u téhož znaku obměna (`k` za `t`, `f` za `p`).
+Procedure:
+1. Go with a finger along the row in your quarter.
+2. At a sign with which the book does not write (`x`, 169, 171, `c`, 172), write nothing.
+3. Look straight under it into the 3rd ring and above it into the 1st ring: there stands a mark or a piece of a word. That is written.
+4. The word right after the mark is an example of a finished shape.
+5. In the next quarter at the same sign stands a variation (`k` for `t`, `f` for `p`).
 
-Příklad, znak 171 (14. místo): nad ním v 1. prstenci `okey` (1. čtvrtina), `otey` (2.), `okeey` (3., o místo dál, před ním značka `r`), `o k` (4.). Jsou to všechna tři slova tvaru `o` + hradba + `ey`, která první prstenec má, a jediná dvojice `o k`.
+Example, sign 171 (14th place): above it in the 1st ring `okey` (1st quarter), `otey` (2nd), `okeey` (3rd, one place further, before it the mark `r`), `o k` (4th). These are all three words of the shape `o` + gallows + `ey` that the first ring has, and the single pair `o k`.
 
-Kde sedí:
-- **Značky 3. prstence pod nepsaným znakem řady: 8 z 10 skupin do půl místa, 7 do jednoho stupně** (`o d` pod 169, `l o` pod 171, `yf` pod `x`, `s y` pod 169, `k` pod `c`, `sh` pod 171, `172` pod `^`, `^` pod `c`; mimo `x` a `^o`, to stojí pod `p` těsně u 169). Z 720 otočení prstence po půl stupni dá 6 a víc jen nakreslená poloha (7) a jedna další (+108,5°: 6).
-- **Nad `x` (6. místo) stojí v 1. prstenci `^s ar`, `sar`, `a r`** (čtvrtiny 1 až 3): 3 ze 4 čtvrtin; ve čtvrté je nad `x` jen spoj dvou `okal`.
-- **Nad 171:** 4 ze 4 čtvrtin (výš).
-- **Pod `c 172` stojí ve 3. prstenci `lkeeol`, `k eeety`, `kedar`:** 3 ze 4 čtvrtin, čtvrtá má zobáček.
-- **Pod 169 stojí ve 3. prstenci dvojice značek:** `o d`, `s y`, `^o`: 3 ze 4.
-- **T1:** všech šest slov sloupce, která mají vedle sebe nepsaný znak, nese kus, který u toho znaku na kole stojí: `ykeol`, `doly`, `qolsa` (znak `x`) mají `ol`, tedy totéž co `ar` nad `x`, samohláska a `r`/`l`; `dary` (169) je `d` (1. čtvrtina) a `ar` (2. čtvrtina) pod 169; `ykaly` (`c 172`) má `k` a `l` zpod `c`; `saiin` (172) stojí nad 172 celé. Řádek u znaku `c` začíná `todeeey keody` (pod `c` je `k eeety`), řádek u 195 začíná `ydaiin` (za značkou 172 je `daiin`).
+Where it fits:
+- **Marks of the 3rd ring under an unwritten sign of the row: 8 out of 10 groups within half a place, 7 within one degree** (`o d` under 169, `l o` under 171, `yf` under `x`, `s y` under 169, `k` under `c`, `sh` under 171, `172` under `^`, `^` under `c`; except `x` and `^o`, which stands under `p` right at 169). Of 720 turns of the ring by half degrees, 6 and more is given only by the drawn position (7) and one other (+108.5°: 6).
+- **Over `x` (6th place) there stand in the 1st ring `^s ar`, `sar`, `a r`** (quarters 1 to 3): 3 out of 4 quarters; in the fourth there is over `x` only the junction of two `okal`.
+- **Over 171:** 4 out of 4 quarters (above).
+- **Under `c 172` there stand in the 3rd ring `lkeeol`, `k eeety`, `kedar`:** 3 out of 4 quarters, the fourth has a beak.
+- **Under 169 there stands in the 3rd ring a pair of marks:** `o d`, `s y`, `^o`: 3 out of 4.
+- **T1:** all six words of the column that have an unwritten sign next to them carry a piece that stands at that sign on the wheel: `ykeol`, `doly`, `qolsa` (sign `x`) have `ol`, that is the same as `ar` over `x`, a vowel and `r`/`l`; `dary` (169) is `d` (1st quarter) and `ar` (2nd quarter) under 169; `ykaly` (`c 172`) has `k` and `l` from under `c`; `saiin` (172) stands over 172 whole. The line at the sign `c` starts `todeeey keody` (under `c` is `k eeety`), the line at 195 starts `ydaiin` (after the mark 172 is `daiin`).
 
-Kde ne:
-- **Značky 1. prstence na nepsaných znacích nevisí:** 4 z 11 skupin, a 173 otočení ze 720 dá víc.
-- U `x` má kolo `ar` a list `ol`: sedí třída, ne tvar.
-- Nic neříká, která čtvrtina platí. 170 a 171 na listu nejsou, tam se to vyzkoušet nedá.
-- Dává kusy slov, celé slovo jen `saiin`. Řádky u `x` (3) a u 169 (1) nic určitého nenesou.
-- Že `dary`, `doly`, `saiin`, `ykaly` jdou takhle složit, už na pracovní stránce stojí (tabulka 17 × 4); nové je, že značky visí právě na nepsaných znacích a že se totéž opakuje po čtvrtinách.
+Where it does not:
+- **Marks of the 1st ring do not hang on unwritten signs:** 4 out of 11 groups, and 173 turns out of 720 give more.
+- At `x` the wheel has `ar` and the folio `ol`: the class fits, not the shape.
+- It does not say which quarter holds. 170 and 171 are not on the folio, there it cannot be tried.
+- It gives pieces of words, a whole word only `saiin`. Lines at `x` (3) and at 169 (1) carry nothing definite.
+- That `dary`, `doly`, `saiin`, `ykaly` can be composed like this already stands on the working page (table 17 × 4); new is that the marks hang exactly on the unwritten signs and that the same repeats by quarters.
 
-Síla: opakuje se (na kole u čtyř znaků ve 3 až 4 čtvrtinách; na listu jen `x` a `ol`, 3 ze 3).
+Strength: it repeats (on the wheel at four signs in 3 to 4 quarters; on the folio only `x` and `ol`, 3 out of 3).
 
-Co by ho zabilo: přeměření poloh značek na skenu, které je posune o víc než stupeň; slovo sloupce vedle `x` bez `a`/`o` + `r`/`l`; kdyby čtyři řádky jakéhokoli jiného kruhového textu knihy položené pod sebe dávaly stejné sloupce.
+What would kill it: a remeasurement of the positions of the marks on the scan that shifts them by more than a degree; a word of the column next to `x` without `a`/`o` + `r`/`l`; if four lines of any other circular text of the book laid under each other gave the same columns.
 
-### K2. Zobáček s písmenem je šev
+### K2. A beak with a letter is a seam
 
-Postup:
-1. Slovo skončilo písmenem X.
-2. Najdi na prstenci zobáček, u kterého X stojí (`^s`, `^r` v 1. prstenci, `o ^` ve 4.).
-3. Položka hned za ním říká, čím začne další slovo.
+Procedure:
+1. The word ended with the letter X.
+2. Find on the ring the beak at which X stands (`^s`, `^r` in the 1st ring, `o ^` in the 4th).
+3. The item right after it says with what the next word begins.
 
-Příklad: `^s ar okees`: po slově na `-s` začni `a`.
+Example: `^s ar okees`: after a word in `-s` begin with `a`.
 
-Kde sedí: 3 ze 4 zobáčků s písmenem: `^s ar` (po `s` je `a`), `^ r okeey` (po `r` je `o`), 4. prstenec `o ^ l` (po `o` je `l`). Ze švů v T4 to jsou `s`→`a` a `o`→`l`.
+Where it fits: 3 out of 4 beaks with a letter: `^s ar` (after `s` is `a`), `^ r okeey` (after `r` is `o`), 4th ring `o ^ l` (after `o` is `l`). Of the seams in T4 these are `s`→`a` and `o`→`l`.
 
-Kde ne: `^o tchor` ve 3. prstenci (po `o` by bylo `t`). T4 říká po `-r` `a`, kolo má `o`. Pro `y`→`qo` a `n`→`o`/`ch` zobáček není. Že sousedé po směru hodin jsou silné švy, na pracovní stránce už stojí; nové je jen to, že zobáček stojí právě u nich.
+Where it does not: `^o tchor` in the 3rd ring (after `o` there would be `t`). T4 says after `-r` `a`, the wheel has `o`. For `y`→`qo` and `n`→`o`/`ch` there is no beak. That neighbours clockwise are strong seams already stands on the working page; new is only that the beak stands exactly at them.
 
-Síla: opakuje se (tři značky).
+Strength: it repeats (three marks).
 
-Co by ho zabilo: čtení `^s` a `^ r` jako téhož znaku (háček je jeden tvar), pak jsou to dvě různá pravidla pro jedno písmeno.
+What would kill it: reading `^s` and `^ r` as the same sign (the hook is one shape), then they are two different rules for one letter.
 
-### K3. Druhý začátek třetího prstence: 172 pod 172
+### K3. The second start of the third ring: 172 under 172
 
-Obrázek: `h04_second_start.jpg`.
+Figure: `h04_second_start.jpg`.
 
-Postup:
-1. U řádku stojí znak 172.
-2. Otoč 3. prstenec, až jeho 172 stojí pod posledním znakem řady, 172 před čarou začátku (+63,5°).
-3. Zobáček 4. prstence teď ukazuje na druhé `daiin`; to padne přesně tam, kde stálo první (začátek na 305,7° proti 305,6°). Koncový zobáček 3. prstence stojí pod `169^` nahoře.
-4. Čti 3. prstenec od čáry: `daiin aiin otal daro ^ daiin otey ofchey`.
-5. Oblékni slova jako list (znak navíc vpředu, `-ey` na `-edy`, na konci řádku `l` na `m`).
+Procedure:
+1. At the line stands the sign 172.
+2. Turn the 3rd ring until its 172 stands under the last sign of the row, the 172 before the start line (+63.5°).
+3. The beak of the 4th ring now points at the second `daiin`; that falls exactly where the first stood (start at 305.7° against 305.6°). The final beak of the 3rd ring stands under `169^` at the top.
+4. Read the 3rd ring from the line: `daiin aiin otal daro ^ daiin otey ofchey`.
+5. Dress the words like the folio (an extra sign in front, `-ey` to `-edy`, at the end of a line `l` to `m`).
 
-Příklad: řádek u znaku 195 (podle RemoteFox 172): `ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam`. Začíná `daiin`, má `otchedy` (`ofchey` s `t`, jako `opchedy` v prvním řádku) a končí `daiin otam` (`daiin`, `aiin` vypadlo, `otal`).
+Example: the line at the sign 195 (per RemoteFox 172): `ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam`. It starts with `daiin`, has `otchedy` (`ofchey` with `t`, like `opchedy` in the first line) and ends `daiin otam` (`daiin`, `aiin` dropped, `otal`).
 
-Kde sedí: 1 ze 2 řádků se znakem 172 nebo 195. Stejným způsobem sedí první řádek listu na první začátek (T3, tři slova).
+Where it fits: 1 out of 2 lines with the sign 172 or 195. In the same way the first line of the folio fits the first start (T3, three words).
 
-Kde ne: řádek u 172 (`saiir cheol kal …`) má z toho jen `saiir` a `dal`; řádek před ním končí `kedy daly` (před značkou 172 stojí `kedar dal`), dál nic. Ostatní řádky ne.
+Where it does not: the line at 172 (`saiir cheol kal …`) has from it only `saiir` and `dal`; the line before it ends `kedy daly` (before the mark 172 stands `kedar dal`), further nothing. The other lines no.
 
-Síla: jedno místo (s T3 dvě místa téhož druhu).
+Strength: one place (with T3 two places of the same kind).
 
-Co by ho zabilo: 195 není 172; nebo `daiin … otam` v jednom řádku je na listu běžné.
+What would kill it: 195 is not 172; or `daiin … otam` in one line is common on the folio.
 
-### K4. Čtvrt kola zpět: začátek třetího prstence pod čtvrtinou s `p`
+### K4. A quarter wheel back: the start of the third ring under the quarter with `p`
 
-Postup:
-1. Znak řádku `y`: otoč 3. prstenec zpět, až jeho koncový zobáček stojí pod `y` třetí čtvrtiny (pozorování RemoteFox; `^o` pak stojí pod `169^` vpravo).
-2. Začátek 3. prstence teď leží pod čtvrtou čtvrtinou, kde má řada na ose `p`.
-3. Čti 3. prstenec od začátku a znak osy piš dopředu a za každé `f`.
+Procedure:
+1. Sign of a line `y`: turn the 3rd ring back until its final beak stands under the `y` of the third quarter (RemoteFox's observation; `^o` then stands under `169^` on the right).
+2. The start of the 3rd ring now lies under the fourth quarter, where the row has `p` on the axis.
+3. Read the 3rd ring from the start and write the sign of the axis forward and after every `f`.
 
-Příklad: `p·daiin`, `oteedy`, `o·p·chedy` (první řádek listu, znak `y`).
+Example: `p·daiin`, `oteedy`, `o·p·chedy` (the first line of the folio, sign `y`).
 
-Kde sedí: T3 (dvě ze tří změn: `p` vpředu, `f` je `p`) a znak prvního řádku. Na kole samém stojí `f` jen v 1. a 2. čtvrtině a `p` jen ve 3. a 4., v řadě i v položkách prstenců (9 z 9: sedmkrát `f` v první půlce, dvakrát `p` ve 3. čtvrtině, ve 4. žádná; u `pchchy` je druhá smyčka na výřezu nejistá).
+Where it fits: T3 (two of three changes: `p` in front, `f` is `p`) and the sign of the first line. On the wheel itself `f` stands only in the 1st and 2nd quarter and `p` only in the 3rd and 4th, in the row and also in the items of the rings (9 out of 9: seven times `f` in the first half, twice `p` in the 3rd quarter, in the 4th none; at `pchchy` the second loop is uncertain on the cut-out).
 
-Kde ne: `d` před koncovým `y` nevysvětlí. Druhý řádek (znak `o`) už ze 3. prstence nejde.
+Where it does not: it does not explain `d` before a final `y`. The second line (sign `o`) already does not go from the 3rd ring.
 
-Síla: jedno místo.
+Strength: one place.
 
-Co by ho zabilo: další řádek odstavce se znakem `y`, který ze 3. prstence nejde (řádky 5, 14, 17 nejdou).
+What would kill it: another line of the paragraph with the sign `y` that does not go from the 3rd ring (lines 5, 14, 17 do not go).
 
-## Slepé uličky
+## Dead ends
 
-- **Sloupec znaků jako pokyny „ukaž zobáčkem na znak“** (všech 15 slov, tři prstence, všechny zobáčky a čtvrtiny, čtení pod zobáčky řady, u prvního `o` a na začátku): slovo sloupce nevyjde nikde; vychází jen `aiin` a `daiin`, které má 3. prstenec čtyřikrát (`h06_run.txt`).
-- **Vidlička** (tři značky jednoho prstence naráz na znacích skupiny): 0 z 5 trojic; sedí jen dvojice `x t` a `r t`, a dvojici trefí skoro každý prstenec.
-- **Zastávky zobáčku 4. prstence** (`o`, zobáček řady, zobáček u 169) a páry značek jako poloha: `o k` v první, `l o` a `yf` ve druhé, `f o` ve třetí, ale pořadí v páru se mezi zastávkami obrací a `s y`, `a r`, `l g` nestojí nikde.
-- **Číslovaný znak 4. prstence pod týmž znakem řady** (170: +14,8°, 171: +34,5°): společná poloha není a nic se při nich nečte.
-- **`^o` pod každým `169^`** (čtyři polohy 3. prstence): jen při čtvrt kola vpřed stojí `aiin` nad `aiin`; jinak nic.
-- **Skupiny řady podle oddělovačů** (`o l d r`, `x k m f`, `t r?`, `y c`) jako jednotky: pod nimi nic pravidelného; jen pod `t r?` druhé čtvrtiny stojí `s y` v obou prstencích.
-- **`k` vlevo od osy čtvrtiny, `t` vpravo:** ve 4. prstenci 6 ze 6, v prstencích 1 a 3 napůl.
-- **Znak řádku je značka a řádek nese slovo, které za ní na prstenci stojí:** jasně 4 z 28 řádků (`qokees` u `s`, `qoteeod` u `o`, `ydaiin` u 195, `shekaly` u `d`).
-- **Řádek jde po položkách kola v pořadí:** jen pátý řádek (`qokar sheky qokeeody` jsou tři sousedé na kole a končí `kodary`, na kole `karody`); jinde ne (`h07_run.txt`).
-- **Zobáček řady ukazuje ven na konec slova 1. prstence:** 2 ze 4.
+- **The column of signs as instructions "point with the beak at a sign"** (all 15 words, three rings, all beaks and quarters, reading under the beaks of the row, at the first `o` and at the start): a word of the column comes out nowhere; only `aiin` and `daiin` come out, which the 3rd ring has four times (`h06_run.txt`).
+- **The fork** (three marks of one ring at once on the signs of a group): 0 out of 5 triples; only the pair `x t` and `r t` fit, and a pair is hit by almost every ring.
+- **Stops of the beak of the 4th ring** (`o`, beak of the row, beak at 169) and pairs of marks as a position: `o k` in the first, `l o` and `yf` in the second, `f o` in the third, but the order in the pair reverses between stops and `s y`, `a r`, `l g` stand nowhere.
+- **The numbered sign of the 4th ring under the same sign of the row** (170: +14.8°, 171: +34.5°): there is no common position and nothing is read at them.
+- **`^o` under every `169^`** (four positions of the 3rd ring): only at a quarter wheel forward does `aiin` stand over `aiin`; otherwise nothing.
+- **Groups of the row by separators** (`o l d r`, `x k m f`, `t r?`, `y c`) as units: nothing regular under them; only under `t r?` of the second quarter stands `s y` in both rings.
+- **`k` to the left of the axis of the quarter, `t` to the right:** in the 4th ring 6 out of 6, in rings 1 and 3 half.
+- **The sign of a line is a mark and the line carries the word that stands after it on the ring:** clearly 4 out of 28 lines (`qokees` at `s`, `qoteeod` at `o`, `ydaiin` at 195, `shekaly` at `d`).
+- **A line goes along the items of the wheel in order:** only the fifth line (`qokar sheky qokeeody` are three neighbours on the wheel and it ends `kodary`, on the wheel `karody`); elsewhere not (`h07_run.txt`).
+- **The beak of the row points outward at the end of a word of the 1st ring:** 2 out of 4.
 
-## Stopy mimo můj směr
+## Traces outside my direction
 
-- **T5:** 4. prstenec má ve druhé čtvrtině `o r? y` za sebou, pod znaky `r?`, 170, 171 řady. Je to jediné místo kola, kde „otočená dvojka“ stojí mimo řadu, a sloupec f49v jde `o 2 y`. Jedno místo, dál to nesedí (`e ɔ` na kole nejsou).
-- **T6** jsem nezkoušela.
-- U začátku druhé čtvrtiny stojí na jednom paprsku `rkedam` (1. prstenec), `dkedar` (3.) a oblouk `otodaram` středu; na konci třetí `daram` nad `kedar`. Patří ke středu.
+- **T5:** the 4th ring has in the second quarter `o r? y` one after another, under the signs `r?`, 170, 171 of the row. It is the only place of the wheel where a "turned two" stands outside the row, and the column of f49v goes `o 2 y`. One place, further it does not fit (`e ɔ` are not on the wheel).
+- **T6** I did not try.
+- At the start of the second quarter there stand on one ray `rkedam` (1st ring), `dkedar` (3rd) and the arc `otodaram` of the centre; at the end of the third `daram` over `kedar`. They belong to the centre.
 
-## Soubory
+## Files
 
-- `zob.py`: narovnaný pás ze skenu s každým prstencem otočeným zvlášť, rámečky, čáry.
-- `h01_beaks_cut.py`: výřezy zobáčků. `h02_stops.py`: zastávky zobáčku. `h03_hang.py`, `h03b_turns.py`: značky na nepsaných znacích a všechna otočení. `h04_ring3_positions.py`: polohy 3. prstence. `h05_four_copies.py`: čtvrtiny pod sebou. `h06_column_beaks.py`: sloupec jako pokyny. `h07_lines_in_order.py`: řádky listu vedle položek kola.
-- Obrázky: `h05_four_copies.jpg`, `h03_hang.jpg` (a `h03_hang_q1.jpg` až `q4`), `h04_second_start.jpg`, `h01_beaks_sheet_1.jpg` až `4`, `v_f66r_lines_21_26.jpg`.
-- Do repozitáře jsem nezapsala nic. Nesledované soubory, které v něm při odevzdání byly (`scripts/f57v_beaks_figure.py`, `scripts/f66r_along_rings.py`, `scripts/f66r_sign_address.py`, jejich výpisy v `data/` a `images/teorie/f57v_zobacky.jpg`), nejsou moje.
+- `zob.py`: a straightened strip from the scan with every ring turned separately, boxes, lines.
+- `h01_beaks_cut.py`: cut-outs of beaks. `h02_stops.py`: stops of the beak. `h03_hang.py`, `h03b_turns.py`: marks on unwritten signs and all turns. `h04_ring3_positions.py`: positions of the 3rd ring. `h05_four_copies.py`: quarters one under the other. `h06_column_beaks.py`: the column as instructions. `h07_lines_in_order.py`: lines of the folio next to the items of the wheel.
+- Figures: `h05_four_copies.jpg`, `h03_hang.jpg` (and `h03_hang_q1.jpg` to `q4`), `h04_second_start.jpg`, `h01_beaks_sheet_1.jpg` to `4`, `v_f66r_lines_21_26.jpg`.
+- I wrote nothing into the repository. The untracked files that were in it when I handed in (`scripts/f57v_beaks_figure.py`, `scripts/f66r_along_rings.py`, `scripts/f66r_sign_address.py`, their printouts in `data/` and `images/teorie/f57v_zobacky.jpg`) are not mine.

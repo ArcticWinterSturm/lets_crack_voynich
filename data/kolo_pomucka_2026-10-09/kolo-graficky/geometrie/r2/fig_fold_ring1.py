@@ -33,7 +33,7 @@ for quarter, axis in AXES.items():
     panel.paste(strip, (0, 44))
     panel.paste(folded, (0, height + 70))
     draw = ImageDraw.Draw(panel)
-    draw.text((6, 4), f"{quarter}. čtvrtina, 1. prstenec, osa na {axis:.1f}°: nahoře jak stojí, dole přeložený přes osu", fill="black", font=font(20))
+    draw.text((6, 4), f"quarter {quarter}, ring 1, axis at {axis:.1f}°: as it stands at the top, folded over the axis below", fill="black", font=font(20))
     middle = width / 2
     draw.line([(middle, 30), (middle, panel.height)], fill=(220, 0, 0), width=3)
     for item in made.standing("prstenec1"):

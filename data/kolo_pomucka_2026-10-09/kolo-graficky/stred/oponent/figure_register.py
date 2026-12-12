@@ -29,21 +29,21 @@ SAME, TWIN, PLACE = (0, 140, 60), (225, 110, 0), (120, 120, 120)
 MARK, WORD, ARC = (192, 0, 0), (10, 47, 156), (150, 60, 10)
 PANELS = (
     (
-        "otodaram: čtyři znaky čtvrtého prstence a pod každým souhláska oblouku, do půldruhého stupně (k nad t, l nad r)",
+        "otodaram: four signs of the fourth ring and under each a consonant of the arc, within a degree and a half (k over t, l over r)",
         28, (410, 505),
         (("y", 31.7, MARK), ("l", 38.2, MARK), ("k", 46.6, MARK), ("x", 54.9, MARK), ("l", 62.2, MARK), ("r?", 69.6, MARK)),
         (("o", 43.2), ("t", 48.0), ("o", 50.9), ("d", 54.9), ("a", 58.5), ("r", 62.3), ("a", 66.0), ("m", 70.0)),
         ((46.6, 48.0, TWIN), (54.9, 54.9, PLACE), (62.2, 62.3, TWIN), (69.6, 70.0, PLACE)),
     ),
     (
-        "oparairdly: r u háčku, d u d a y u y, ale o půl znaku (asi dva stupně) vedle; háček čte přepis r nebo s",
+        "oparairdly: r at the hook, d at d and y at y, but half a sign (about two degrees) aside; the transcription reads the hook as r or s",
         112, (415, 505),
         (("y", 113.0, MARK), ("t", 121.7, MARK), ("l", 128.3, MARK), ("s", 137.4, MARK), ("d", 146.4, MARK), ("y", 153.0, MARK)),
         (("o", 124.5), ("p", 127.5), ("a", 130.5), ("r", 135.5), ("a", 138.2), ("i", 142.0), ("r", 144.2), ("d", 148.4), ("l", 151.5), ("y", 154.3)),
         ((137.4, 135.5, TWIN), (146.4, 148.4, SAME), (153.0, 154.3, SAME)),
     ),
     (
-        "olkeedal: pod slovem otodal písmeno pod písmenem, do půldruhého stupně (t nad k, o nad ee, d, a, l)",
+        "olkeedal: under the word otodal letter under letter, within a degree and a half (t over k, o over ee, d, a, l)",
         184, (345, 440),
         (("r", 196.0, WORD), ("o", 203.9, WORD), ("t", 209.0, WORD), ("o", 212.1, WORD), ("d", 215.5, WORD), ("a", 219.4, WORD), ("l", 222.8, WORD), ("sh", 230.0, WORD)),
         (("o", 197.6), ("l", 201.8), ("k", 207.6), ("e", 210.5), ("e", 212.3), ("d", 216.3), ("a", 218.4), ("l", 224.1)),
@@ -71,10 +71,10 @@ def main() -> None:
     top = 150
     sheet = Image.new("RGB", (WIDE * PER_DEGREE + 190, top + panel_tall * len(PANELS) + 20), "white")
     pen = ImageDraw.Draw(sheet)
-    pen.text((16, 12), "Kolo f57v: tři oblouky středu narovnané pod čtvrtým prstencem (co je na jednom paprsku, stojí pod sebou)", font=bold, fill=(0, 0, 0))
-    pen.text((16, 46), "Zeleně: znak oblouku pod týmž znakem čtvrtého prstence. Oranžově: pod jeho dvojčetem (k a t, l a r). Šedě: souhláska pod znakem, který není ani jedno.", font=small, fill=(0, 0, 0))
-    pen.text((16, 72), "Středem otáčeno proti čtvrtému prstenci po půl stupni: nakreslená poloha dá 6 až 8 takových souhlásek (podle toho, jak daleko smějí stát), kterékoli jiné natočení nejvýš 5 až 6.", font=small, fill=(0, 0, 0))
-    pen.text((16, 98), "Když se počítá jen týž znak, nakreslená poloha nevyčnívá (3 až 4 proti 3 až 4). Čtvrtý oblouk (otardaly) takhle nestojí; stojí středem nad spojem slov otal daro třetího prstence.", font=small, fill=(0, 0, 0))
+    pen.text((16, 12), "Wheel f57v: three arcs of the centre straightened under the fourth ring (what is on one ray stands one under the other)", font=bold, fill=(0, 0, 0))
+    pen.text((16, 46), "Green: a sign of the arc under the same sign of the fourth ring. Orange: under its twin (k and t, l and r). Grey: a consonant under a sign that is neither.", font=small, fill=(0, 0, 0))
+    pen.text((16, 72), "Turned about the centre against the fourth ring by half degrees: the drawn position gives 6 to 8 such consonants (depending on how far they may stand), any other turn at most 5 to 6.", font=small, fill=(0, 0, 0))
+    pen.text((16, 98), "When only the same sign is counted, the drawn position does not stand out (3 to 4 against 3 to 4). The fourth arc (otardaly) does not stand like this; its centre stands over the junction of the words otal daro of the third ring.", font=small, fill=(0, 0, 0))
     for place, (said, start, band, ring, arc, pairs) in enumerate(PANELS):
         y = top + place * panel_tall
         pen.text((16, y + 8), said, font=bold, fill=(0, 0, 0))
@@ -83,8 +83,8 @@ def main() -> None:
         sheet.paste(unrolled(pixels, start, *RING_4), (left, ring_top))
         sheet.paste(unrolled(pixels, start, *band), (left, arc_top))
         pen.line((left, arc_top, left + WIDE * PER_DEGREE, arc_top), fill=(0, 0, 0), width=2)
-        pen.text((12, ring_top + TALL // 2 - 12), "4. prstenec", font=small, fill=(0, 0, 0))
-        pen.text((12, arc_top + TALL // 2 - 12), "oblouk středu", font=small, fill=(0, 0, 0))
+        pen.text((12, ring_top + TALL // 2 - 12), "ring 4", font=small, fill=(0, 0, 0))
+        pen.text((12, arc_top + TALL // 2 - 12), "arc of the centre", font=small, fill=(0, 0, 0))
         for text, angle, colour in ring:
             if start <= angle <= start + WIDE:
                 x = left + (angle - start) * PER_DEGREE

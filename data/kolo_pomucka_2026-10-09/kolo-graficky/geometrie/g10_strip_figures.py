@@ -55,9 +55,9 @@ def across() -> None:
     scale = near.image.width / leaf.width
     leaf = leaf.resize((near.image.width, int(leaf.height * scale)), Image.LANCZOS)
     parts = [
-        titled(near.image, ["Začátek třetího prstence (první čtvrtina, řada má na ose f): daiin otey ofchey"]),
-        titled(far.image, ["Přesně o půl kola dál, první prstenec (třetí čtvrtina, řada má na ose p): dkals oty pchchy"]),
-        titled(leaf, ["První řádek listu f66r: pdaiin oteedy opchedy …"]),
+        titled(near.image, ["Start of the third ring (first quarter, the row has f on the axis): daiin otey ofchey"]),
+        titled(far.image, ["Exactly half a wheel further, first ring (third quarter, the row has p on the axis): dkals oty pchchy"]),
+        titled(leaf, ["First line of folio f66r: pdaiin oteedy opchedy …"]),
     ]
     path = geo.HERE / "obr_naproti_trojice.jpg"
     stack(parts).save(path, quality=88)
@@ -67,7 +67,7 @@ def across() -> None:
 def axis() -> None:
     made = geo.wheel()
     parts = []
-    for quarter, note in ((3, "Třetí čtvrtina: p řady stojí nad t slova teodar"), (4, "Čtvrtá čtvrtina: p řady stojí nad t slova oteeody"), (1, "První čtvrtina: pod f řady je ve čtvrtém prstenci mezera"), (2, "Druhá čtvrtina: pod f řady končí 171 a začíná ar")):
+    for quarter, note in ((3, "Third quarter: the p of the row stands over the t of the word teodar"), (4, "Fourth quarter: the p of the row stands over the t of the word oteeody"), (1, "First quarter: under the f of the row there is a gap in the fourth ring"), (2, "Second quarter: under the f of the row 171 ends and ar begins")):
         middle = geo.cell(made, quarter, 9)
         sheet = zob.Sheet(made, middle.start - 17, 40, per_degree=36, zoom=1.0, rings=("prstenec2", "prstenec4"))
         sheet.box("prstenec2", middle.start, middle.end, RED if quarter > 2 else GREEN, 4)
@@ -102,9 +102,9 @@ def mirror() -> None:
     nine = geo.cell(made, 2, 9)
     sheet.ray(nine.middle, VIOLET, 3)
     image = titled(sheet.image, [
-        "Řada sedmnácti, druhá čtvrtina. Fialově osa (deváté místo). Oblouky spojují místa stejně daleko od osy.",
-        "Zeleně: znaky, které kniha píše navíc před první slovo řádku (d, y, k, t, f/p). Červeně: znaky řady, které před řádek nepíše (o, l, r, m).",
-        "Šedě: znaky, kterými kniha nepíše, a sporné dvanácté místo. Zelený oblouk: oba konce jsou psané znaky (d a y, k a t).",
+        "Row of seventeen, second quarter. Violet: the axis (ninth place). Arcs join places equally far from the axis.",
+        "Green: signs that the book writes extra before the first word of a line (d, y, k, t, f/p). Red: signs of the row that it does not write before a line (o, l, r, m).",
+        "Grey: signs that the book does not write with, and the disputed twelfth place. Green arc: both ends are written signs (d and y, k and t).",
     ], 20)
     path = geo.HERE / "obr_zrcadlo_rada.jpg"
     image.save(path, quality=88)

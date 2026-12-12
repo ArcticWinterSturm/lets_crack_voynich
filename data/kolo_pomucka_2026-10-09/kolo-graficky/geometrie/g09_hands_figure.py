@@ -17,14 +17,14 @@ from PIL import ImageDraw
 
 # fingertips in points of the scan from the centre of the wheel (x right, y down), read by eye
 HANDS = {
-    "horní, levá": (-185, -143),
-    "horní, pravá": (290, -350),
-    "pravá postava, pěst": (225, 125),
-    "dolní, zdvižená": (190, 197),
-    "dolní, bledá": (-305, 360),
-    "levá postava": (-285, 222),
+    "upper, left": (-185, -143),
+    "upper, right": (290, -350),
+    "right figure, fist": (225, 125),
+    "lower, raised": (190, 197),
+    "lower, pale": (-305, 360),
+    "left figure": (-285, 222),
 }
-ENDS = {"arkaldy (konec)": (-150, -215), "otardaly (y)": (-183, -128), "otodaram (o)": (305, -325), "okeely (y)": (150, 165), "okear (r)": (-265, 230), "olkeedal (l)": (-245, 265), "aralarar (konec)": (285, -183)}
+ENDS = {"arkaldy (end)": (-150, -215), "otardaly (y)": (-183, -128), "otodaram (o)": (305, -325), "okeely (y)": (150, 165), "okear (r)": (-265, 230), "olkeedal (l)": (-245, 265), "aralarar (end)": (285, -183)}
 REACH = 660
 SCALE = 1.35
 INNER, OUTER = 255, 464
@@ -66,8 +66,8 @@ def main() -> None:
         x, y = spot(point)
         pen.rectangle([x - 9, y - 9, x + 9, y + 9], outline=(200, 0, 0, 255), width=4)
         print(f"  {name:18s} {angle:6.1f} deg, {radius:4.0f} points")
-    pen.text((16, 12), "modrý kroužek: ruka uvnitř, u konce nápisu (modrá kružnice); oranžový: ruka u čtvrtého prstence (oranžová kružnice); fialový: ruka levé postavy", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
-    pen.text((16, 42), "červený čtvereček: konec (začátek) nápisu; černě hranice čtvrtin; číslo je vzdálenost ruky od středu", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
+    pen.text((16, 12), "blue circle: hand inside, at the end of an inscription (blue ring); orange: hand at the fourth ring (orange ring); violet: hand of the left figure", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
+    pen.text((16, 42), "red square: end (start) of an inscription; black: bounds of the quarters; the number is the distance of the hand from the centre", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
     path = geo.HERE / "obr_ruce.jpg"
     cut.convert("RGB").save(path, quality=88)
     print(path, cut.size)

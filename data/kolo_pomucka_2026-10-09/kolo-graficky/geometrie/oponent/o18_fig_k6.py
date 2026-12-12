@@ -55,9 +55,9 @@ sheet = Image.new("RGB", (width, TOP + height + BOTTOM), (255, 255, 255))
 sheet.paste(strip, (0, TOP))
 pen = ImageDraw.Draw(sheet)
 at = lambda angle: (angle - LOW) * PER_DEGREE
-pen.text((10, 8), "K6: řada druhé čtvrtiny rozvinutá ze skenu; pod ní nitě patnácti slov sloupce f66r ze středu kola", fill=(0, 0, 0), font=font(30))
-pen.text((10, 46), "černě: hřbet, jak je vidět na obou fotkách; oranžově: o 40 bodů (2,5 mm) pergamenu víc v ohybu; červeně: o 80 bodů víc", fill=(0, 0, 0), font=font(26))
-pen.text((10, 112), "fialové svorky: inkoust znaku podle tabulky kola; číslo je místo řady", fill=(110, 0, 140), font=font(26))
+pen.text((10, 8), "K6: the row of the second quarter unrolled from the scan; under it the threads of the fifteen words of the column of f66r from the centre of the wheel", fill=(0, 0, 0), font=font(30))
+pen.text((10, 46), "black: the spine as seen on both photographs; orange: 40 points (2.5 mm) more parchment in the fold; red: 80 points more", fill=(0, 0, 0), font=font(26))
+pen.text((10, 112), "violet brackets: the ink of the sign according to the table of the wheel; the number is the place of the row", fill=(110, 0, 140), font=font(26))
 for place, item in enumerate(ROW, start=1):
     pen.line((at(item.start), TOP - 8, at(item.end), TOP - 8), fill=(110, 0, 140), width=5)
     pen.line((at(item.start), TOP - 16, at(item.start), TOP), fill=(110, 0, 140), width=2)

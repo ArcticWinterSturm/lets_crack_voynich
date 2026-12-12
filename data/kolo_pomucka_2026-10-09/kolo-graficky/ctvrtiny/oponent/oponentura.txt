@@ -1,84 +1,84 @@
-# Oponentura směru „čtvrtiny jako čtyři sady pravidel“
+# Opponent review of the direction "quarters as four rule sets"
 
-Noc na 9. 10. 2026. Oponovala jsem čtyři kandidáty z `../poznamky.md`. Každý příklad jsem zopakovala na virtuálním kole vlastním kódem a na vlastních výřezech ze skenu (třetí prstenec otočený zvlášť, narovnaný pod ostatní). Z kódu hledající jsem nevzala nic, jen jsem ho četla. Do repozitáře ani do jejích souborů jsem nezapsala nic.
+Night of 9 Oct 2026. I opposed the four candidates from `../poznamky.md`. I repeated every example on the virtual wheel with my own code and on my own cut-outs from the scan (the third ring turned separately, straightened under the others). I took nothing from the finder's code, I only read it. I wrote nothing into the repository or into her files.
 
-**Jednou větou:** jako postup použití nepřežil žádný ze čtyř; z K2 drží vzor v prvním prstenci (totéž slovo na témže místě řady ve třech až čtyřech čtvrtinách), ale to je pokus 11 pracovní stránky, ne nový nález, a nic se z něj nečte; „čtvrt kola zpět“ z K1 je jedna shoda (`o k` nad `okeeod`) a ta padá z téhož vzoru.
+**In one sentence:** none of the four survived as a procedure of use; of K2 the pattern in the first ring holds (the same word at the same place of the row in three to four quarters), but that is experiment 11 of the working page, not a new finding, and nothing is read from it; the "quarter wheel back" of K1 is one match (`o k` over `okeeod`) and that one fails from the same pattern.
 
-Obrázky: `obr_k1_presne.jpg` (poloha K1 na skenu, co sedí a co ne), `obr_ctvrtiny_delka.jpg` (čtyři opakování řady v jednom měřítku).
+Figures: `obr_k1_presne.jpg` (position of K1 on the scan, what fits and what does not), `obr_ctvrtiny_delka.jpg` (the four repetitions of the row at one scale).
 
-## K1. Třetí prstenec o čtvrt kola zpět: nepřežil
+## K1. The third ring a quarter wheel back: did not survive
 
-1. **Polohy na skenu sedí, až na dvě.** Se zobáčkem třetího prstence přesně pod `y` třetí čtvrtiny stojí `o k` prvního prstence nad `ok` slova `okeeod`, `a` nad `a` slova `daiin`, `r` nad `r` slova `daro`, `o` čtvrtého prstence pod `o` z páru `l o`, zobáček čtvrtého prstence pod prvním písmenem `lkeeol`. Nesedí: `f` slova `ofchey` nestojí pod `p` řady, stojí o místo dřív, pod mezerou mezi `k` a `m`; pod `p` dosáhne jen konec slova. A pod zobáčkem prvního prstence nestojí `o` třetího prstence, jak říká pozorování RemoteFox, ale levá noha `k` slova `lkeeol`; značka `o` je o 7° dřív.
-2. **„Poloha vyznačená dvakrát“ je jedna shoda.** `o k`, `otey`, `okey` a `okeey` stojí v prvním prstenci nad 171 ve všech čtyřech čtvrtinách (K2). `okeeod` stojí ve třetím prstenci místo a půl před 171. Čtvrtá čtvrtina řady je kratší než první, takže otočený prstenec proti řadě ujíždí, a `okeeod` dojede právě pod 171, kde stojí `o k`. Je to sloupec nad 171 viděný podruhé, ne druhé vyznačení. `a` a `r` jsou každé jedno písmeno z dvojice (`a r`, `v r`); druhé písmeno dvojice nesedí.
-3. **Přeházené kolo.** Písmena značek prvního prstence nad týmž písmenem slova třetího, jejím vlastním počítáním: skutečné kolo 3 (v přesné poloze zobáčku; 4 hlásila při −86,0°, kde dvě písmena drží na hraně tolerance; na skenu stojí v přesné poloze všechna čtyři). Třetí prstenec s položkami rozdanými znovu obvykle 1; tři a víc v téže poloze ve 3 případech ze 40, a když se smí vybrat nejlepší ze čtyř `y`, jak to udělala ona, v 6 ze 40.
-4. **Značky třetího prstence v té poloze nevisí.** Pod znakem řady, kterým kniha nepíše, stojí v poloze K1 2 značky ze 13; jak je kolo nakreslené, 7 ze 13.
-5. **Všechny řádky se znakem z řady, ne jen osmý.** Vzácné slovo kola na paprsku vlastního znaku má 3 řádky z 27 (8, 18, 20), stejně s otočením i bez něj: všechny tři shody jsou z prvního a čtvrtého prstence, otočení třetího nepřidá nic. Znaky rozdané mezi řádky znovu: obvykle 3 až 4. Její „5 z 27“ počítá dvakrát běžné `otal` (řádky 27 a 28), které jinde sama vyřazuje.
-6. **Příklad s osmým řádkem čte špatný paprsek.** Znak u osmého řádku je `f` (jedna smyčka; sloupec listu má `f` čtyřikrát a `p` jednou, se dvěma smyčkami). Příklad bere paprsky `p` třetí a čtvrté čtvrtiny. Na paprscích `f` (první a druhá čtvrtina) řádek nemá nic. Když se `f` a `p` drží zvlášť, jak to K1 sám chce v kroku 3, sedí 2 řádky z 27. `tocpheey` = `ofchey` je její čtení. Tentýž řádek stojí na pracovní stránce dvakrát jako vybraný případ, který přes všechny řádky nedrží („Řádky listu přes kolo“, bod 3, a pokus 12).
-7. **Řádky se znakem `y`:** ze začátku třetího prstence jde 1 ze 4 (první, a to je T3 samo). Pátý bere `qokar sheky qokeeody` z prvního a čtvrtého prstence, k tomu se třetím točit nemusí. Řádky 14 a 17 nic.
-8. **`saiin` se znaky `o` 195 `l`: 1 slovo z 15, a otočení k němu není potřeba.** `172 | o l` jsou tři sousední znaky řady přes čáru začátku a `saiin` stojí nad prvním z nich; na pracovní stránce to je („Kde něco sedí“, bod 1). Otočení jen přisune `l` o dvě místa blíž. Skupiny znaků rozdané mezi slova znovu dají aspoň jedno takové slovo v 8 případech ze 40. Na kole stojí jako položka jen dvě slova sloupce (`saiin`, `saly`), `saly` nesedí.
-9. **T3: 1 změna ze 3, ne 2.** „Piš `p` za `f`“ dá jen `ofchey` → `opchedy`. `p` před `daiin` z polohy neplyne (`daiin` leží pod `o l d`) a první řádek odstavce ho má vždy (T4). Řada má `y` čtyřikrát a pod čtvrtinu s `p` dají začátek třetího prstence dvě z nich; kterou vzít, říká až výsledek. A první řádek sám drží `f` o dvě slova dál, v `chefchy` (na skenu jedna smyčka).
-10. **Je to věc ze seznamu „co už nevyšlo“:** krok 4 je „znak řádku jako výběr položek kola v řádku“ a „kolo jako tabulka čtená po paprsku“, jen s otočeným třetím prstencem. Poloha je pokus 6, `p` za `f` pokus 9, řádky se znakem `y` pokus 13.
-11. **K dešifrování se použít nedá.** Krok 3 dá jeden bit (půlka kola). Krok 4 dá na každém ze čtyř paprsků tři až šest položek a neříká, kterou vzít ani co s ní.
-12. **Zabijáky, které si napsala sama:** polohy `o`, `k` a `okeeod` na skenu drží, ten nezabral. Znak u osmého řádku je `f`, taky drží, jen se obrací proti příkladu (bod 6).
+1. **The positions on the scan fit, except for two.** With the beak of the third ring exactly under the `y` of the third quarter, `o k` of the first ring stands over the `ok` of `okeeod`, `a` over the `a` of `daiin`, `r` over the `r` of `daro`, the `o` of the fourth ring under the `o` of the pair `l o`, the beak of the fourth ring under the first letter of `lkeeol`. Not fitting: the `f` of `ofchey` does not stand under the `p` of the row, it stands one place earlier, under the gap between `k` and `m`; only the word ending reaches under the `p`. And under the beak of the first ring there is no `o` of the third ring, as RemoteFox's observation says, but the left leg of the `k` of `lkeeol`; the mark `o` is 7° earlier.
+2. **The "position marked twice" is one match.** `o k`, `otey`, `okey` and `okeey` stand in the first ring over 171 in all four quarters (K2). `okeeod` stands in the third ring a place and a half before 171. The fourth quarter of the row is shorter than the first, so the turned ring drifts against the row, and `okeeod` arrives exactly under 171, where `o k` stands. It is the column over 171 seen a second time, not a second marking. `a` and `r` are each one letter of a pair (`a r`, `v r`); the second letter of the pair does not fit.
+3. **The shuffled wheel.** The letters of the marks of the first ring over the same letter of a word of the third, by her own counting: real wheel 3 (at the exact position of the beak; she reported 4 at -86.0°, where two letters hold at the edge of the tolerance; on the scan all four stand at the exact position). The third ring with the items dealt again usually 1; three and more at the same position in 3 cases out of 40, and when the best of four `y` may be chosen, as she did, in 6 out of 40.
+4. **The marks of the third ring do not hang at that position.** Under a sign of the row that the book does not write, 2 marks out of 13 stand at the K1 position; as the wheel is drawn, 7 out of 13.
+5. **All lines with a sign from the row, not just the eighth.** The rare word of the wheel on the ray of its own sign has 3 lines out of 27 (8, 18, 20), the same with and without the turn: all three matches are from the first and fourth ring, the turn of the third adds nothing. Signs dealt among the lines again: usually 3 to 4. Her "5 out of 27" counts twice the common `otal` (lines 27 and 28), which she herself excludes elsewhere.
+6. **The example with the eighth line reads the wrong ray.** The sign at the eighth line is `f` (one loop; the column of the folio has `f` four times and `p` once, with two loops). The example takes the rays of `p` of the third and fourth quarter. On the rays of `f` (first and second quarter) the line has nothing. When `f` and `p` are kept apart, as K1 itself wants in step 3, 2 lines out of 27 fit. `tocpheey` = `ofchey` is her reading. The same line stands on the working page twice as a chosen case that does not hold across all lines ("Lines of the folio across the wheel", point 3, and experiment 12).
+7. **Lines with the sign `y`:** from the start of the third ring 1 out of 4 goes (the first, and that is T3 itself). The fifth takes `qokar sheky qokeeody` from the first and fourth ring, for which the third need not be turned. Lines 14 and 17 nothing.
+8. **`saiin` with the signs `o` 195 `l`: 1 word out of 15, and the turn is not needed for it.** `172 | o l` are three neighbouring signs of the row across the start line and `saiin` stands over the first of them; on the working page that is there ("Where something fits", point 1). The turn only shifts `l` two places closer. Groups of signs dealt among the words again give at least one such word in 8 cases out of 40. On the wheel only two words of the column stand as an item (`saiin`, `saly`), `saly` does not fit.
+9. **T3: 1 change out of 3, not 2.** "Write `p` after `f`" gives only `ofchey` → `opchedy`. `p` before `daiin` does not follow from the position (`daiin` lies under `o l d`) and the first line of the paragraph always has it (T4). The row has `y` four times and two of them put the start of the third ring under the quarter with `p`; which to take is said only by the result. And the first line itself holds `f` two words further, in `chefchy` (on the scan one loop).
+10. **It is a thing from the list of "what already did not work out":** step 4 is "the sign of a line as a selection of wheel items in the line" and "the wheel as a table read along the ray", only with the third ring turned. The position is experiment 6, `p` after `f` experiment 9, lines with the sign `y` experiment 13.
+11. **It cannot be used for deciphering.** Step 3 gives one bit (half of the wheel). Step 4 gives on each of the four rays three to six items and does not say which to take or what to do with it.
+12. **The killers she wrote herself:** the positions of `o`, `k` and `okeeod` on the scan hold, that one did not bite. The sign at the eighth line is `f`, that also holds, it just turns against the example (point 6).
 
-Co zbylo: `o k` prvního prstence a `ok` slova `okeeod` leží po tom otočení přesně nad sebou, a `okeeod` je tím pátý člen rodiny nad 171 (`okey`, `otey`, `okeey`, `o k`), jen ve třetím prstenci a o místo a půl vedle. Poloha sama jako nastavení oporu nemá.
+What remained: `o k` of the first ring and the `ok` of `okeeod` lie exactly over each other after that turn, and `okeeod` is thereby the fifth member of the family over 171 (`okey`, `otey`, `okeey`, `o k`), only in the third ring and a place and a half off to the side. The position itself has no support as a setting.
 
-## K2. Čtyři řádky jedné tabulky: nepřežil jako postup, vzor v prvním prstenci drží
+## K2. Four rows of one table: did not survive as a procedure, the pattern in the first ring holds
 
-1. **Na skenu to stojí, kde říká** (`k2_sloupec_171.jpg`, `k2_sloupec_x_k.jpg`, `k2_sloupec_m_169.jpg`). Nad 171: `okey`, půlka `otey`, `o k`; `okeey` začíná až na pravém okraji 171 a nad znakem samým stojí `v r`. Nad `x`: `s` z `vs` a `ar` nad `k`, `sar`, `a r`.
-2. **Přes všechna místa:** přísně (o jeden znak vedle, nebo kratší uvnitř delšího) drží v prvním prstenci 2 sloupce z jejích 15 skupin míst, nad 171 (4 čtvrtiny) a nad `x`, `k` (3). Třetí se přidá, když se místo pustí o čtvrt místa: `ddal`, `dal`, `d o l` u `m` až 169. Ve třetím prstenci přísně žádný.
-3. **Přeházené kolo:** první prstenec skutečný 2 (volněji 3), s položkami rozdanými znovu obvykle 0; dva a víc ve 4 případech z 200.
-4. **Co přidala ona, kontrolu neunese.** Sloupec třetího prstence (`lkeeol`, `k eeety`, `kedar`) mají společné jen `k` a `e`; takové sloupce má třetí prstenec 2 a přeházený obvykle 1 až 2. Z „protějších čtvrtin“ `okees` a `opaiin` ani `ofol` a `okal` podobou téhož nejsou; `ddal` a `d o l` jsou sloupec u `m` až 169 s `dal` mezi nimi, ne protějšky.
-5. **Není to nové.** Je to pokus 11 pracovní stránky i s obrázkem z prvního kola; sloupec nad 171 má vlastní oponenty. Totéž má směr zobáčky jako K1.
-6. **Postup nemá výstup.** Krok „podívej se na totéž místo v další čtvrtině“ dá jinou podobu téhož na 3 skupinách míst z 15, na ostatních něco nesouvisejícího. Která podoba platí, neříká nic; operaci na čtvrtinu sama nenašla. T1, T3, T5, T6: 0.
+1. **On the scan it stands where she says** (`k2_sloupec_171.jpg`, `k2_sloupec_x_k.jpg`, `k2_sloupec_m_169.jpg`). Over 171: `okey`, half of `otey`, `o k`; `okeey` starts only at the right edge of 171 and over the sign itself stands `v r`. Over `x`: `s` of `vs` and `ar` over `k`, `sar`, `a r`.
+2. **Across all places:** strictly (one sign off, or shorter inside a longer) 2 columns out of her 15 groups of places hold in the first ring, over 171 (4 quarters) and over `x`, `k` (3). A third is added when the place is let go by a quarter of a place: `ddal`, `dal`, `d o l` at `m` up to 169. In the third ring strictly none.
+3. **The shuffled wheel:** first ring real 2 (more loosely 3), with the items dealt again usually 0; two and more in 4 cases out of 200.
+4. **What she added herself does not bear the check.** The column of the third ring (`lkeeol`, `k eeety`, `kedar`) has only `k` and `e` in common; the third ring has 2 such columns and the shuffled one usually 1 to 2. Of the "opposite quarters", `okees` and `opaiin`, nor `ofol` and `okal`, are forms of the same thing; `ddal` and `d o l` are the column at `m` up to 169 with `dal` between them, not counterparts.
+5. **It is not new.** It is experiment 11 of the working page, including the picture from the first round; the column over 171 has its own opponents. The beak direction has the same as K1.
+6. **The procedure has no output.** The step "look at the same place in the next quarter" gives another form of the same thing on 3 groups of places out of 15, on the others something unrelated. Which form is valid, it does not say; she did not find the operation per quarter. T1, T3, T5, T6: 0.
 
-Co zbylo: čtyři skupiny značek prvního prstence z jedenácti (`o k`, `a r`, `vs ar`, `d o l`) stojí tam, kde jiné čtvrtiny mají totéž napsané dohromady (`okey`, `sar`, `ddal`). To je jiné čtení T2 než „pár je nastavení a za ním stojí, co se napíše“: značky jako slovo rozepsané po znacích. Druhá čtvrtina má ve všech třech sloupcích slovo psané dohromady (`otey`, `sar`, `ddal`), čtvrtá ve dvou holé značky (`o k`, `d o l`).
+What remained: four groups of marks of the first ring out of eleven (`o k`, `a r`, `vs ar`, `d o l`) stand where other quarters have the same written together (`okey`, `sar`, `ddal`). That is a different reading of T2 than "the pair is a setting and what is written stands behind it": marks as a word spelled out by signs. The second quarter has in all three columns the word written together (`otey`, `sar`, `ddal`), the fourth in two bare marks (`o k`, `d o l`).
 
-## K3. První písmeno slova sloupce říká čtvrtinu: nepřežil
+## K3. The first letter of the column word says the quarter: did not survive
 
-1. **Příklad sedí:** `qokar`, `sheky`, `oteeody` stojí ve čtvrté čtvrtině za sebou a pátý řádek je má jako čtvrté až šesté slovo.
-2. **Přes všechna slova:** 3 bloky z 12, jak hlásí.
-3. **Kontrola:** čtyři písmena rozdaná čtyřem čtvrtinám všemi 24 způsoby dají 3 a víc v 7 případech z 24. Klíč `s`, `r`, `d`, `q` není lepší než kterýkoli jiný.
-4. **Stojí na háčku.** Šest slov z dvanácti dělí klíč podle `r` a `s`, a přepis sám u `sals` neví, které to je.
-5. Je to „znak říká čtvrtinu“ z pokusu 7, jen s písmenem slova; neříká, co se v té čtvrtině s řádkem dělá.
+1. **The example fits:** `qokar`, `sheky`, `oteeody` stand in the fourth quarter one after another and the fifth line has them as the fourth to sixth word.
+2. **Across all words:** 3 blocks out of 12, as she reports.
+3. **Check:** four letters dealt to four quarters in all 24 ways give 3 and more in 7 cases out of 24. The key `s`, `r`, `d`, `q` is no better than any other.
+4. **It stands on a hook.** Six words out of twelve are divided by the key according to `r` and `s`, and the transcription itself does not know for `sals` which it is.
+5. It is the "sign says the quarter" of experiment 7, only with the letter of the word; it does not say what is done with the line in that quarter.
 
-Co zbylo: pátý řádek a tři sousedé čtvrté čtvrtiny; na stránce to je.
+What remained: the fifth line and three neighbours of the fourth quarter; that is on the page.
 
-## K4. Páry jako prohození v abecedě: nepřežil
+## K4. Pairs as a swap in the alphabet: did not survive
 
-1. **Sedí, jak říká:** `o l d`, prohodit `o d`, pak `l o`, vyjde `d o l`; na skenu jsou to tři samostatné značky.
-2. **Nemohlo skoro nevyjít.** S dvojicemi `o d` a `l o` dá jedno nebo dvě prohození čtyři z pěti jiných pořadí tří znaků. „Jednou ze šesti“ neplatí.
-3. **Jednodušší čtení:** `d o l` je `o l d` čtené dokola od třetího znaku. Prohazovat netřeba.
-4. Ostatní páry (`f o`, `v r`, `o k`) nedají nic; 1 místo, T1 až T6 nic. Kde by se nová abeceda použila, neříká; řada je ve všech čtvrtinách stejná.
+1. **It fits as she says:** `o l d`, swap `o d`, then `l o`, `d o l` comes out; on the scan these are three separate marks.
+2. **It could hardly have failed to come out.** With the pairs `o d` and `l o`, one or two swaps give four of five other orders of three signs. "One in six" does not hold.
+3. **A simpler reading:** `d o l` is `o l d` read around from the third sign. No swapping is needed.
+4. The other pairs (`f o`, `v r`, `o k`) give nothing; 1 place, T1 to T6 nothing. Where the new alphabet would be used, she does not say; the row is the same in all quarters.
 
-Co zbylo: jediná trojice značek kola jsou první tři znaky řady.
+What remained: the only triple of marks of the wheel is the first three signs of the row.
 
-## Co vyšlo navíc
+## What came out in addition
 
-- **Čtyři opakování řady nejsou stejně dlouhá** (`obr_ctvrtiny_delka.jpg`): 94,6°, 86,8°, 83,2° a 80,2°; první je o tři místa delší než čtvrté. Řada otočená o čtvrt kola sama na sebe trefí týž znak nejvýš u 21 znaků ze 68 (do stupně a půl; do půl místa u 24), a při úhlu K1 u 2. Tuhá čtvrt otočka tedy místa nezachová: položky první čtvrtiny třetího prstence stojí v poloze K1 o 0,7 až 2,5 místa dál než nakreslené a `lkeeol` vyjede do další čtvrtiny. Věta pracovní hypotézy „po čtvrt otočce stojí pod každým znakem řady zase tentýž znak“ platí jen zhruba.
-- **Pozorování RemoteFox o zobáčcích v poloze K1 doslova neplatí.** Doslova (zobáček třetího prstence pod `y` řady, zobáček prvního prstence na `o` třetího) sedí ve dvou jiných polohách, obě na skenu ověřené: půl kola zpět (zobáček pod `y` druhé čtvrtiny; `v` z `v r` stojí na prvním `o` slova `okeeod`), a o 53,8° zpět se `v` z `vo` pod týmž `y` (`v` z `vs` stojí na `o` z `l o` a první zobáček na `d` z `o d`). Kterou myslel, nevím; je třeba se zeptat. Výřezy: `zobacek_doslova_m173.jpg`, `zobacek_doslova_m54_a.jpg`, `k1_zobacek_detail.jpg`.
+- **The four repetitions of the row are not equally long** (`obr_ctvrtiny_delka.jpg`): 94.6°, 86.8°, 83.2° and 80.2°; the first is three places longer than the fourth. The row turned by a quarter wheel hits the same sign on itself at most at 21 signs out of 68 (within a degree and a half; within half a place at 24), and at the angle of K1 at 2. A rigid quarter turn therefore does not preserve places: the items of the first quarter of the third ring stand at the K1 position 0.7 to 2.5 places further than drawn and `lkeeol` runs out into the next quarter. The sentence of the working hypothesis "after a quarter turn the same sign stands again under every sign of the row" holds only roughly.
+- **RemoteFox's observation about the beaks at the K1 position does not hold literally.** Literally (the beak of the third ring under the `y` of the row, the beak of the first ring on the `o` of the third) it fits at two other positions, both verified on the scan: half a wheel back (the beak under the `y` of the second quarter; the `v` of `v r` stands on the first `o` of `okeeod`), and 53.8° back with the `v` of `vo` under the same `y` (the `v` of `vs` stands on the `o` of `l o` and the first beak on the `d` of `o d`). Which one he meant, I do not know; he needs to be asked. Cut-outs: `zobacek_doslova_m173.jpg`, `zobacek_doslova_m54_a.jpg`, `k1_zobacek_detail.jpg`.
 
-## Chyby v kódu, ve čtení a v počítání
+## Errors in the code, in the reading and in the counting
 
-- K1: „4 shody při −86°“. V přesné poloze zobáčku (−86,9°) dá její výpočet 3; 4 až po posunutí na −86,0°; obrázek je kreslený při −86,5°. Tři různé úhly pro jednu polohu. (Na skenu čtyři stojí; chyba je v rovnoměrném dělení slova na písmena, ne v poloze.)
-- K1: `hra4_paprsek_znaku.py` srovnává běžná slova nepřepsaná, takže `otal` projde jako vzácné; „5 řádků z 27“ je 3 z 27.
-- K1: znak `f` osmého řádku čtený na paprscích `p`.
-- K1: „`p` vpředu a `p` za `f`, 2 změny ze 3“: z polohy plyne jedna, a `f` slova `ofchey` nestojí pod `p`.
-- K1: „nakreslené kolo tam `l` nemá“: má ho v řadě o dvě místa dál, hned za `o`.
-- K1: pozorování RemoteFox vzaté jako splněné; pod zobáčkem prvního prstence je `k`, ne `o` (stejně to čte pokus 6 pracovní stránky).
-- K2: třetí sloupec a dvě ze tří dvojic protějších čtvrtin nejsou podoby téhož žádnou mírou, kterou jsem zkusila.
-- K4: šance „jedna ku šesti“ je čtyři z pěti.
-- Poznámky, „Co jsem viděla cestou“: „3 odstavce ze 6“. List má odstavců pět a `ysheeod qoteeod` (řádek 24) začátek odstavce není; před ním stojí znak `t` bez řádku.
-- Zadání: bod 1 hypotézy (čtvrt otočky písmena nezmění) počítá se stejně dlouhými čtvrtinami; nejsou.
-- Moje chyba cestou, opravená: syrové položky prstenců mají číslované znaky jako `@172;`, první běh proto nespároval řádky se znaky 169, 172 a 195 (24 řádků místo 27). Čísla výš jsou po opravě.
+- K1: "4 matches at -86°". At the exact position of the beak (-86.9°) her computation gives 3; 4 only after a shift to -86.0°; the picture is drawn at -86.5°. Three different angles for one position. (On the scan four stand; the error is in the even division of the word into letters, not in the position.)
+- K1: `hra4_paprsek_znaku.py` compares common words untranscribed, so `otal` passes as rare; "5 lines out of 27" is 3 out of 27.
+- K1: the sign `f` of the eighth line read on the rays of `p`.
+- K1: "`p` in front and `p` after `f`, 2 changes out of 3": from the position one follows, and the `f` of `ofchey` does not stand under `p`.
+- K1: "the drawn wheel does not have `l` there": it has it in the row two places further, right after `o`.
+- K1: RemoteFox's observation taken as fulfilled; under the beak of the first ring there is `k`, not `o` (experiment 6 of the working page reads it the same way).
+- K2: the third column and two of the three pairs of opposite quarters are not forms of the same thing by any measure I tried.
+- K4: the chance "one in six" is four in five.
+- Notes, "What I saw on the way": "3 paragraphs out of 6". The folio has five paragraphs and `ysheeod qoteeod` (line 24) is not a paragraph start; before it stands the sign `t` without a line.
+- Assignment: point 1 of the hypothesis (a quarter turn does not change the letters) counts with equally long quarters; they are not.
+- My own error on the way, corrected: the raw items of the rings have numbered signs like `@172;`, so the first run did not pair the lines with the signs 169, 172 and 195 (24 lines instead of 27). The numbers above are after the correction.
 
-## Soubory
+## Files
 
-Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts`.
+Everything in this folder; the scripts are run from `data/` with `PYTHONPATH=../scripts`.
 
-- `oplib.py`: narovnaný výsek skenu, každý prstenec otočený zvlášť, rámečky a čáry.
-- `kontroly.py`, `kontroly_run.txt`: přepočet všech čtyř kandidátů a kola s položkami rozdanými znovu. `k2_jednotky_run.txt`: kontrola K2 se skupinami značek pohromadě.
-- `geometrie.py`, `geometrie_run.txt`: délky čtvrtin, kam položky v poloze K1 sjedou, značky pod nepsanými znaky, pozorování o zobáčcích doslova.
-- `k1_poloha.py`, `vyrezy_listu.py`, `obrazky.py`: výřezy a obrázky.
-- Obrázky: `obr_k1_presne.jpg`, `obr_ctvrtiny_delka.jpg`.
-- Výřezy: `k1_ok_okeeod_presne.jpg`, `k1_a_r_presne.jpg`, `k1_zobacek_detail.jpg`, `k2_sloupec_171.jpg`, `k2_sloupec_x_k.jpg`, `k2_sloupec_m_169.jpg`, `f66r_znaky_f_p_t.jpg`, `f66r_znaky_172_195.jpg`, `f66r_radek1_a.jpg`, `f66r_radek1_b.jpg`, `f66r_radky_1_5_8_24.jpg`, `f66r_slova_sloupce.jpg`, `f57v_zacatek_prstence3.jpg`, `f57v_devate_misto.jpg`, `zobacek_doslova_m173.jpg`, `zobacek_doslova_m54_a.jpg`.
+- `oplib.py`: a straightened cut of the scan, every ring turned separately, boxes and lines.
+- `kontroly.py`, `kontroly_run.txt`: recomputation of all four candidates and of the wheel with items dealt again. `k2_jednotky_run.txt`: check of K2 with groups of marks together.
+- `geometrie.py`, `geometrie_run.txt`: lengths of the quarters, where the items at the K1 position slide to, marks under unwritten signs, the observation about the beaks literally.
+- `k1_poloha.py`, `vyrezy_listu.py`, `obrazky.py`: cut-outs and pictures.
+- Figures: `obr_k1_presne.jpg`, `obr_ctvrtiny_delka.jpg`.
+- Cut-outs: `k1_ok_okeeod_presne.jpg`, `k1_a_r_presne.jpg`, `k1_zobacek_detail.jpg`, `k2_sloupec_171.jpg`, `k2_sloupec_x_k.jpg`, `k2_sloupec_m_169.jpg`, `f66r_znaky_f_p_t.jpg`, `f66r_znaky_172_195.jpg`, `f66r_radek1_a.jpg`, `f66r_radek1_b.jpg`, `f66r_radky_1_5_8_24.jpg`, `f66r_slova_sloupce.jpg`, `f57v_zacatek_prstence3.jpg`, `f57v_devate_misto.jpg`, `zobacek_doslova_m173.jpg`, `zobacek_doslova_m54_a.jpg`.

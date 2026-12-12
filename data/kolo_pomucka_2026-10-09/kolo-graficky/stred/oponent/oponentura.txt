@@ -1,88 +1,88 @@
-# Oponentura směru „střed jako sešívání“ (druhé kolo)
+# Opponent review of the direction "the centre as stitching" (second round)
 
-Z pěti kandidátů přežil jeden, a jen zúžený: **K4**. Tři oblouky středu ze čtyř stojí pod čtvrtým prstencem znak pod znakem, týmž znakem nebo jeho dvojčetem (`k` a `t`, `l` a `r`); dva těsně, třetí o půl znaku vedle. Sešívání dvou sousedů (K1, K2) drží na jediném místě: `otal` `daro` pod `otardaly`. K3 stojí na řádcích, u kterých je jiný znak než `d`. K5 je rozvržení, ne postup.
+Of five candidates one survived, and only narrowed: **K4**. Three arcs of the centre out of four stand under the fourth ring sign under sign, with the same sign or its twin (`k` and `t`, `l` and `r`); two closely, the third half a sign aside. The stitching of two neighbours (K1, K2) holds in a single place: `otal` `daro` under `otardaly`. K3 stands on lines that have a sign other than `d`. K5 is a layout, not a procedure.
 
-Všechno jsem zopakovala vlastním kódem na virtuálním kole a na vlastních výřezech skenu (`v_*.jpg`), na pásech narovnaných ze skenu (`pas_*.jpg`) a na všech vrstvách kola pod sebou (`vrstvy_*.jpg`). Čtení položek, na kterých kandidáti stojí, na skenu drží: `otal` (jasné `l`), `daro` (jasné `r`, na konci `o`), `otardaly`, `okeey`, `daram`, `otodaram`, `rkedam`, `otodal`, `olkeedal`, `dal`, `karody`. Slabé je jen čtení `arkaldy`.
+I repeated everything with my own code on the virtual wheel and on my own cut-outs of the scan (`v_*.jpg`), on strips straightened from the scan (`pas_*.jpg`) and on all layers of the wheel one under the other (`vrstvy_*.jpg`). The readings of the items the candidates stand on hold on the scan: `otal` (clear `l`), `daro` (clear `r`, `o` at the end), `otardaly`, `okeey`, `daram`, `otodaram`, `rkedam`, `otodal`, `olkeedal`, `dal`, `karody`. Only the reading of `arkaldy` is weak.
 
-## K1. Sešij dva sousedy u hranice a přepiš dvojčaty: nepřežil
+## K1. Stitch two neighbours at a bound and rewrite with twins: did not survive
 
-- **Stojí věci tam, kde říká?** Ano: `otal` `daro` pod středem oblouku `otardaly`, `okeey` `daram` a `o` `rkedam` zrcadlově proti obloukům `otodaram` a `olkeedal`. „U hranice čtvrtin“ ale platí jen u dvou dvojic ze čtyř. `otal` `daro` stojí 15° až 37° před hranicí a je mezi nimi a hranicí ještě `v`. `dal` `karody` stojí uprostřed třetí čtvrtiny (177° až 192°) a `arkaldy` (327°) není nad nimi ani naproti.
-- **Dopředu, prstem.** U osmi hranic (první a třetí prstenec) jsem vzala dvojici před hranicí, přes ni a za ní, sešila ji a slila dvojčata stejně jako hledající. Nápis do jednoho znaku dají **2 dvojice z 24** (`o` + `rkedam`, `okeey` + `daram`). Hledající šel obráceně: ke každému nápisu našel nejbližší dvojici na celém kole.
-- **Přeházené kolo** (200 kol, položky rozdané znovu uvnitř svého prstence). Dvojici sousedů do jednoho znaku od nápisu, která stojí pod ním nebo zrcadlově naproti, mají na skutečném kole **3 nápisy**, na přeházených obvykle žádný (tři dalo 0 až 1 kolo z 200). To náhoda nedává. Jenže:
-  - Stojí to na slití, které bylo zvoleno podle těch případů (`e`, `ee` a `o` jeden znak; `l` a `r` jeden znak). Bez slití jsou ty tři dvojice o 3, 4 a 3 znaky vedle. Se slitím, jaké projekt používá jinde (`k`/`t`, `p`/`f`, počet `e`), nestojí do jednoho znaku nic a do dvou znaků 3 nápisy; tolik dá 16 přeházených kol z 200.
-  - Totéž dají samotná slova, bez sešívání: slovo do dvou znaků od nápisu (se slitím projektu), pod ním nebo naproti, mají 4 nápisy z 9 (`otodal` pod `olkeedal`, `qokar` na paprsku pod `ocfhor` i `okear`, `otey` naproti `okeely`); přeházená kola obvykle 1 a čtyři nedalo žádné z 200.
-  - Oba nápisy „naproti“ mají těsnější vysvětlení přímo nad sebou, ve čtvrtém prstenci (K4). Vlastní doklad sešívání je tak jen `otardaly`.
-- **Dá se tím dešifrovat?** Ne. Krok 3 neříká, která dvojčata se mění, a u každého nápisu jsou jiná: `otal daro` → výměna `l` a `r`, `o` → `y`; `okeey daram` → `k` → `t`, `ee` → `o`, `y` pryč; `o rkedam` → `r` → `l`, `e` → `ee`, `m` → `l`. Z dvojice nejde říct, co vyjde, a ze slova nejde říct, z čeho je.
-- **Na listu (T1).** Doslovný slepenec dvou sousedů kola je mezi 233 různými slovy listu jeden: `shofol` = `sh` + `ofol` (řádek 67). Přeházená kola dají obvykle taky jeden.
-- **Co zbylo.** Nápisy středu se podobají tomu, co stojí na jejich paprsku nebo zrcadlově naproti; to kontrolou prošlo, ale sešívání k tomu není potřeba. A rodina `kedar` / `daram` / `otodal` stojí u obou protilehlých hranic 1|2 a 3|4 ve všech vrstvách ve stejných sloupcích: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`.
+- **Do things stand where she says?** Yes: `otal` `daro` under the centre of the arc `otardaly`, `okeey` `daram` and `o` `rkedam` mirror-wise against the arcs `otodaram` and `olkeedal`. But "at the bound of the quarters" holds only for two pairs out of four. `otal` `daro` stand 15° to 37° before the bound and between them and the bound there is still `v`. `dal` `karody` stand in the middle of the third quarter (177° to 192°) and `arkaldy` (327°) is neither above them nor opposite.
+- **Forward, with a finger.** At eight bounds (first and third ring) I took the pair before the bound, across it and after it, stitched it and merged the twins the same way as the finder. Within one sign of the inscription there are **2 pairs out of 24** (`o` + `rkedam`, `okeey` + `daram`). The finder went the other way: for every inscription she found the nearest pair on the whole wheel.
+- **The shuffled wheel** (200 wheels, items dealt again inside their ring). A pair of neighbours within one sign of an inscription, standing under it or mirror-wise opposite, is had on the real wheel by **3 inscriptions**, on the shuffled ones usually none (three was given by 0 to 1 wheel out of 200). Chance does not give that. But:
+  - It stands on a merge that was chosen according to those cases (`e`, `ee` and `o` one sign; `l` and `r` one sign). Without the merge those three pairs are 3, 4 and 3 signs aside. With a merge as the project uses elsewhere (`k`/`t`, `p`/`f`, number of `e`) nothing stands within one sign and within two signs 3 inscriptions; that much is given by 16 shuffled wheels out of 200.
+  - The same is given by the words alone, without stitching: a word within two signs of an inscription (with the project's merge), under it or opposite, is had by 4 inscriptions out of 9 (`otodal` under `olkeedal`, `qokar` on the ray under `ocfhor` and `okear`, `otey` opposite `okeely`); shuffled wheels usually 1 and four was not given by any of 200.
+  - Both "opposite" inscriptions have a tighter explanation directly above each other, in the fourth ring (K4). The only proof of stitching of its own is thus `otardaly`.
+- **Can it be used to decipher?** No. Step 3 does not say which twins change, and for every inscription they are different: `otal daro` → swap of `l` and `r`, `o` → `y`; `okeey daram` → `k` → `t`, `ee` → `o`, `y` gone; `o rkedam` → `r` → `l`, `e` → `ee`, `m` → `l`. From a pair one cannot say what comes out, and from a word one cannot say what it is made of.
+- **On the folio (T1).** A literal gluing of two neighbours of the wheel is among the 233 different words of the folio one: `shofol` = `sh` + `ofol` (line 67). Shuffled wheels usually give one as well.
+- **What remained.** The inscriptions of the centre resemble what stands on their ray or mirror-wise opposite; that passed the check, but stitching is not needed for it. And the family `kedar` / `daram` / `otodal` stands at both opposite bounds 1|2 and 3|4 in all layers in the same columns: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`.
 
-## K2. Prohoď `l` a `r` mezi dvěma sešitými slovy: nepřežil
+## K2. Swap `l` and `r` between two stitched words: did not survive
 
-- **Dvě položky, ne víc než dvě, a druhá je slabá.**
-- **Všechny dvojice toho tvaru.** Sousedů „první má `l`, druhé `r`“ je na kole 4. Po výměně: `otal daro` → `otardalo`, od `otardaly` 1 znak; `dal karody` → `darkalody`, od `arkaldy` 2 znaky (vypadne `d` a `o`); `ofol sar` 4 znaky od čehokoli; `lkeeol dkedar` 6. V opačném pořadí (`r`, pak `l`) jsou další 4 dvojice a žádná nikam nevede. Sedí tedy u 1 z 8 přesně, u 2 z 8 s vypouštěním.
-- **Přeházené kolo** (200 kol, bez jakéhokoli slití, jen výměna jednoho `l` za jedno `r`). Aspoň jeden nápis do jednoho znaku: 10 kol z 200. Dva nápisy do dvou znaků jako na skutečném kole: 1 kolo z 200.
-- **Stojí na jednom znaku?** Druhý případ ano. `arkaldy` má druhý znak drobný a bledý (`v_arkaldy_a.jpg`) a čtvrtý vede přepis jako `a` nebo `o`. A nestojí nad svou dvojicí ani naproti ní.
-- **První případ na skenu drží celý.** `otal` má jasné `l`, `daro` jasné `r`, oblouk má `r` a `l` v opačném pořadí, a spoj `r|d` oblouku stojí do stupně nad mezerou `otal|daro` (`v_otardaly_sektor.jpg`, `v_l_nebo_r_1.jpg`, `v_l_nebo_r_2.jpg`).
-- **Na listu:** 0 z 1 (hledající, `chxar daly`).
-- **Co zbylo.** Jedno místo, přesné: `otal` + `daro` s prohozeným `l` a `r` a s `y` za `o` je `otardaly`, a stojí to nad sebou. Přeházené kolo dá dvojici, která dá některý nápis celý, asi v jednom případě z deseti až dvaceti.
+- **Two items, no more than two, and the second is weak.**
+- **All pairs of that shape.** Neighbours "the first has `l`, the second `r`" number 4 on the wheel. After the swap: `otal daro` → `otardalo`, 1 sign from `otardaly`; `dal karody` → `darkalody`, 2 signs from `arkaldy` (`d` and `o` drop out); `ofol sar` 4 signs from anything; `lkeeol dkedar` 6. In the opposite order (`r`, then `l`) there are another 4 pairs and none leads anywhere. It fits thus at 1 out of 8 exactly, at 2 out of 8 with dropping.
+- **The shuffled wheel** (200 wheels, without any merge, only the swap of one `l` for one `r`). At least one inscription within one sign: 10 wheels out of 200. Two inscriptions within two signs as on the real wheel: 1 wheel out of 200.
+- **Does it stand on a single sign?** The second case yes. `arkaldy` has the second sign small and faded (`v_arkaldy_a.jpg`) and the transcription leads the fourth as `a` or `o`. And it stands neither above its pair nor opposite it.
+- **The first case holds entirely on the scan.** `otal` has a clear `l`, `daro` a clear `r`, the arc has `r` and `l` in the opposite order, and the junction `r|d` of the arc stands within a degree over the gap `otal|daro` (`v_otardaly_sektor.jpg`, `v_l_nebo_r_1.jpg`, `v_l_nebo_r_2.jpg`).
+- **On the folio:** 0 out of 1 (the finder, `chxar daly`).
+- **What remained.** One place, exact: `otal` + `daro` with `l` and `r` swapped and with `y` for `o` is `otardaly`, and it stands one over the other. A shuffled wheel gives a pair that gives some whole inscription in about one case out of ten to twenty.
 
-## K3. Kříž na `d`: nepřežil
+## K3. Cross on `d`: did not survive
 
-- **Řádky, o které se opírá, mají jiný znak.** Znak `d` stojí u řádků 55, 61, 67 a 81 (na skenu ověřeno u 55, 61 a 67: `v_f66r_a.jpg`, `v_f66r_b.jpg`). `qokar` je v řádku 54 se znakem `y`, `qopchy qoty` v řádku 60 se znakem `air`, `dairal` v řádku 68 se znakem `s`. Po řádcích: slovo kola na paprsku `d` má **1 řádek ze 4** se znakem `d` (řádek 61, `dal`) a 7 řádků z 28 s jiným znakem. Stejný podíl.
-- **Po blocích** (jak to bral hledající) mají slovo na paprsku `d` 3 bloky ze 4 se znakem `d` a 4 z 11 ostatních. Když se `d` rozdá čtyřem slovům sloupce jinak, vyjdou tři a víc asi v jednom případě ze čtyř.
-- **„Všechna čtyři ramena míří na `d`“ neplatí ze středu kola.** Na `d` míří 2 paprsky ze 4 (`aralarar`, `ocfhor okear`). `okeely` míří na hranici čtvrtin, `d` je o dvě místa dál; `arkaldy` mezi `r` a `v`. Všechny čtyři se na `d` sejdou jen z bodu 40 bodů mimo střed, a to je konstrukce, která už na stránce stojí i s výhradou.
-- **Čtyři slova, čtyři druhy dokladu:** `raral` je kus nápisu pozpátku, `ykeol` přesmyčka jiného nápisu, `qor` má slovo v sousedním řádku, `qotesy` má `dairal` v sousedním řádku. Takhle se „4 ze 4“ najde skoro vždy.
-- **Je to adresa, ne převod,** a polovina je H4 ze stránky (říká to i hledající).
-- **Co zbylo.** `raral` jako začátek `aralarar` pozpátku a `ykeol` jako přesmyčka `okeely`, obě slova se znakem `d`; jiné slovo sloupce se žádnému paprsku nepodobá (2 z 2 podobných mají `d`; náhodou asi jednou z osmnácti; už na stránce). A řádek 67, který znak `d` opravdu má a je první v odstavci: `cfhol`, `shofol`, `qokaldy`, `ytarody` jsou čtyři slova z devíti blízká vzácným slovům kola (`ocfhor`, `sh` `ofol`, `arkaldy`, `karody`). Jeden řádek.
+- **The lines it relies on have another sign.** The sign `d` stands at lines 55, 61, 67 and 81 (verified on the scan for 55, 61 and 67: `v_f66r_a.jpg`, `v_f66r_b.jpg`). `qokar` is in line 54 with the sign `y`, `qopchy qoty` in line 60 with the sign `air`, `dairal` in line 68 with the sign `s`. By lines: a word of the wheel on the ray `d` has **1 line out of 4** with the sign `d` (line 61, `dal`) and 7 lines out of 28 with another sign. The same share.
+- **By blocks** (as the finder took it) a word on the ray `d` has 3 blocks out of 4 with the sign `d` and 4 out of 11 others. When `d` is dealt to four words of the column differently, three and more come out in about one case out of four.
+- **"All four arms point at `d`" does not hold from the centre of the wheel.** 2 rays out of 4 point at `d` (`aralarar`, `ocfhor okear`). `okeely` points at the bound of the quarters, `d` is two places further; `arkaldy` between `r` and `v`. All four meet at `d` only from a point 40 points off the centre, and that is a construction that already stands on the page even with a caveat.
+- **Four words, four kinds of proof:** `raral` is a piece of an inscription backwards, `ykeol` an anagram of another inscription, `qor` has the word in the neighbouring line, `qotesy` has `dairal` in the neighbouring line. In this way "4 out of 4" is found almost always.
+- **It is an address, not a conversion,** and a half of it is H4 from the page (the finder says so too).
+- **What remained.** `raral` as the start of `aralarar` backwards and `ykeol` as an anagram of `okeely`, both words with the sign `d`; another word of the column does not resemble any ray (2 out of 2 similar ones have `d`; by chance about once in eighteen; already on the page). And line 67, which really has the sign `d` and is first in the paragraph: `cfhol`, `shofol`, `qokaldy`, `ytarody` are four words out of nine close to rare words of the wheel (`ocfhor`, `sh` `ofol`, `arkaldy`, `karody`). One line.
 
-## K4. Oblouk je úsek čtvrtého prstence zabalený do slova: přežil, zúžený
+## K4. The arc is a section of the fourth ring wrapped into a word: survived, narrowed
 
-Hledající ho dal jako „jedno místo“. Na skenu toho drží víc, než napsal, ale jinak, než napsal.
+The finder gave it as "one place". On the scan more of it holds than she wrote, but differently from what she wrote.
 
-- **Polohy změřené z inkoustu** (`ink_profile_run.txt`, obrázek `obr_rejstrik_stred_prstenec4.jpg`):
-  - `otodaram`: všechny 4 souhlásky stojí do půldruhého stupně pod 4 znaky čtvrtého prstence: `t` pod `k`, `d` pod `x`, `r` pod `l`, `m` pod háčkem. Samohlásky padnou do mezer.
-  - `olkeedal`: pod slovem `otodal` písmeno pod písmenem, do půldruhého stupně: `k` pod `t`, `ee` pod `o`, `d` pod `d`, `a` pod `a`, `l` pod `l`.
-  - `oparairdly`: `r` u háčku, `d` u `d`, `y` u `y`, ale o půl znaku (asi dva stupně) vedle; `l` čtvrtého prstence má pod sebou `p`.
-  - `otardaly`: nic (ten sedí na třetí prstenec, K2).
-  - Tedy **3 oblouky ze 4**; u čtyř paprsků se to zkoušet nedá.
-- **Otáčení** (střed otáčen proti čtvrtému prstenci po půl stupni, 720 poloh; počítají se souhlásky oblouků, které stojí do 1,5° / 2° / 2,5° od téhož znaku nebo dvojčete: vysoké znaky spolu, `l`, `r` a háček spolu). Nakreslená poloha **6 / 7 / 8**, nejlepší jiná 5 / 6 / 6, obvykle 1 až 2. Nakreslená poloha je nejlepší, o jednu až dvě shody.
-- **Jen týž znak, bez dvojčat:** 3 / 3 / 4 proti 3 / 4 / 4. Tady nakreslená poloha nevyčnívá.
-- **Přeházené položky čtvrtého prstence** (300 kol, střed jak je): s dvojčaty tolik co skutečné 0, 1 a 2 kola; jen týž znak 9, 31 a 4 kola.
-- **Proti třetímu prstenci a proti řadě** střed takhle srovnaný není (měřeno hruběji). `otodaram` má `d` a `r` do dvou stupňů i pod `d` a `r` řady.
-- **Co nepřežilo:** tabulka „znak → slabika“. Háček dá jednou `m`, jednou `r`; samotné `l` dá jednou `r`, podruhé má pod sebou `p`; `x` dá `d`; `t` dá `k` ve slově a `p` v pořadí. Funkce to není. Pořadí znaků ale sedí i u `oparairdly`: `t l` háček `d y` proti `op ar air d (l) y`.
-- **Mimo kolo nic.** T2: značka nebo její dvojče jako první souhláska slova za ní u 2 až 3 položek z 20 (`k` → `eeety`, `l o` → `lkeeol`, a `x` → `deeodal`, když se `x` bere za `d`). Použít to na text by znamenalo převod přes čtvrtý prstenec znak po znaku, a ten už nevyšel.
-- **Meze.** Dvojčata `k`/`t` a `l`/`r` jsem brala podle toho, co hledající viděl u `otodaram`; bez nich vztah není vidět. Náskok nakreslené polohy je malý. Moje první verze kontroly (znaky v oblouku rozložené rovnoměrně) dala 8 proti 5 a přeháněla; výpisy `k4_turn_run.txt`, `k4_turn_tail_run.txt` a `register_layers_run.txt` jsou z ní.
-- **Co zbylo, a je to nejvíc z celého směru.** Střed je nakreslený proti čtvrtému prstenci, ne proti jiné vrstvě: oblouk opakuje to, co stojí hned nad ním, týmž znakem nebo dvojčetem. U protilehlých hranic je to obráceně: u 1|2 stojí `k` nad `t`, u 3|4 `t` nad `k`. Jestli se něčím otáčí, střed a čtvrtý prstenec jdou spolu.
+- **Positions measured from the ink** (`ink_profile_run.txt`, figure `obr_rejstrik_stred_prstenec4.jpg`):
+  - `otodaram`: all 4 consonants stand within a degree and a half under 4 signs of the fourth ring: `t` under `k`, `d` under `x`, `r` under `l`, `m` under the hook. The vowels fall into the gaps.
+  - `olkeedal`: under the word `otodal` letter under letter, within a degree and a half: `k` under `t`, `ee` under `o`, `d` under `d`, `a` under `a`, `l` under `l`.
+  - `oparairdly`: `r` at the hook, `d` at `d`, `y` at `y`, but half a sign (about two degrees) aside; the `l` of the fourth ring has `p` under it.
+  - `otardaly`: nothing (that one sits on the third ring, K2).
+  - So **3 arcs out of 4**; with four rays this cannot be tried.
+- **Turning** (the centre turned against the fourth ring by half degrees, 720 positions; counted are the consonants of the arcs that stand within 1.5° / 2° / 2.5° of the same sign or twin: gallows together, `l`, `r` and the hook together). The drawn position **6 / 7 / 8**, the best other 5 / 6 / 6, usually 1 to 2. The drawn position is the best, by one to two matches.
+- **Only the same sign, without twins:** 3 / 3 / 4 against 3 / 4 / 4. Here the drawn position does not stand out.
+- **Shuffled items of the fourth ring** (300 wheels, centre as it is): with twins as many as the real one 0, 1 and 2 wheels; only the same sign 9, 31 and 4 wheels.
+- **Against the third ring and against the row** the centre aligned like this is not (measured more coarsely). `otodaram` has `d` and `r` within two degrees also under the `d` and `r` of the row.
+- **What did not survive:** the table "sign → syllable". The hook gives once `m`, once `r`; `l` alone gives once `r`, the second time has `p` under it; `x` gives `d`; `t` gives `k` in the word and `p` in the order. It is not a function. But the order of signs fits also for `oparairdly`: `t l` hook `d y` against `op ar air d (l) y`.
+- **Nothing outside the wheel.** T2: a mark or its twin as the first consonant of the word after it at 2 to 3 items out of 20 (`k` → `eeety`, `l o` → `lkeeol`, and `x` → `deeodal` when `x` is taken for `d`). Using it on text would mean a sign-by-sign conversion through the fourth ring, and that one already did not work out.
+- **Limits.** I took the twins `k`/`t` and `l`/`r` according to what the finder saw at `otodaram`; without them the relation is not visible. The lead of the drawn position is small. My first version of the check (signs in the arc spread evenly) gave 8 against 5 and exaggerated; the printouts `k4_turn_run.txt`, `k4_turn_tail_run.txt` and `register_layers_run.txt` are from it.
+- **What remained, and it is the most of the whole direction.** The centre is drawn against the fourth ring, not against another layer: the arc repeats what stands right above it, with the same sign or a twin. At the opposite bounds it is the other way round: at 1|2 `k` stands over `t`, at 3|4 `t` over `k`. If anything turns, the centre and the fourth ring go together.
 
-## K5. Čára čtvrtiny odřízne krajní znak slova: nepřežil
+## K5. The line of a quarter cuts off the extreme sign of a word: did not survive
 
-- **Není to postup,** neříká, co se má udělat (píše to i hledající).
-- **Podmínka nic neváží.** „Čára na prvním znaku nebo na posledních dvou“ splní 63 % položek, které čára kříží, ať leží kdekoli (hranice posouvané po půl stupni). 10 z 12 je v tom.
-- **Položky nejsou odříznuté, končí tam.** 8 z těch 10 začíná nebo končí v mezeře mezi `172` a `o` nebo do půl stupně od ní; čára je střed té mezery.
-- **Co zbylo.** Slabý rys rozvržení: slovo prvního nebo třetího prstence začíná nebo končí do 1,5° od hranice u 6 míst z 8; hranice posunuté jinam dají obvykle 3 a šest nebo víc u 20 posunů ze 179. A čtvrtý prstenec končí tři čtvrtiny znakem `l`, čtvrtou `l` `o`.
+- **It is not a procedure,** it does not say what is to be done (the finder writes that too).
+- **The condition weighs nothing.** "The line on the first sign or on the last two" is met by 63% of the items that the line crosses, wherever it lies (bounds shifted by half degrees). 10 out of 12 are in that.
+- **The items are not cut off, they end there.** 8 of those 10 start or end in the gap between `172` and `o` or within half a degree of it; the line is the centre of that gap.
+- **What remained.** A weak feature of the layout: a word of the first or third ring starts or ends within 1.5° of the bound at 6 places out of 8; bounds shifted elsewhere give usually 3 and six or more at 20 shifts out of 179. And the fourth ring ends three quarters with the sign `l`, the fourth with `l` `o`.
 
-## Chyby (kód, čtení, počítání)
+## Errors (code, reading, counting)
 
-1. K3 bere řádky 54, 60 a 68 jako doklad pro znak `d`; ty řádky mají znaky `y`, `air` a `s`.
-2. K3: ze středu kola míří na `d` dva paprsky ze čtyř, ne všechny.
-3. K1: „u hranice čtvrtin“ platí u dvou dvojic ze čtyř; `arkaldy` nestojí nad svou dvojicí ani naproti.
-4. K1: vzdálenosti 0, 1, 1, 2 stojí na slití `e`/`ee`/`o` a `l`/`r`, zvoleném podle těch případů. Bez něj 3, 4, 3 a 4.
-5. Ve skriptech jsou dvě různá „slití dvojčat“: `twin_rank.py` (`t`, `p`, `f` → `k`; běh `e` → `o`) a `trials.py` (`t` → `k`, `f` → `p`, `ee` → `e`, `e` před `d` → `o`). „4 z 15 slov sloupce“ a „4 z 9 nápisů“ nejsou měřené týmž pravidlem.
-6. K4: polohy bral okem. Z inkoustu stojí `otodaram` a `olkeedal` těsně, `oparairdly` o půl znaku vedle; `olkeedal` nad `otodal` patří k témuž vztahu a v K4 ho nepočítal.
-7. K5: 8 z 10 „odříznutých“ položek končí nebo začíná v mezeře, kterou čára půlí, nebo těsně u ní; podmínku splní 63 % položek u kterékoli čáry.
-8. Zadání směru: „každý z osmi nápisů je v knize jen jednou“ neplatí pro `olkeedal` (ještě f77v.3) a `okear` (osmkrát jinde); `okeedal`, `qokeedal`, `ykeedal` jsou běžné tvary.
-9. Čtení: `arkaldy` má druhý znak drobný a bledý a čtvrtý `a`/`o`. Poslední znak `otodaram` vede přepis jako `g`/`m`; tvarem je to týž znak jako poslední znak `daram`, čtení `m` drží. Poslední znaky `otodal` a `olkeedal` jsou bledé, ale velký oblouk jistého `r` nemají; čtení `l` drží.
-10. Chyba v kódu, která by měnila jeho počty, tam není; vzdálenosti z `twin_rank_run.txt` mi vyšly stejně.
+1. K3 takes lines 54, 60 and 68 as proof for the sign `d`; those lines have the signs `y`, `air` and `s`.
+2. K3: from the centre of the wheel 2 rays out of four point at `d`, not all.
+3. K1: "at the bound of the quarters" holds for two pairs out of four; `arkaldy` stands neither above its pair nor opposite.
+4. K1: the distances 0, 1, 1, 2 stand on a merge of `e`/`ee`/`o` and `l`/`r`, chosen according to those cases. Without it 3, 4, 3 and 4.
+5. In the scripts there are two different "merges of twins": `twin_rank.py` (`t`, `p`, `f` → `k`; a run `e` → `o`) and `trials.py` (`t` → `k`, `f` → `p`, `ee` → `e`, `e` before `d` → `o`). "4 out of 15 words of the column" and "4 out of 9 inscriptions" are not measured by the same rule.
+6. K4: she took the positions by eye. From the ink `otodaram` and `olkeedal` stand closely, `oparairdly` half a sign aside; `olkeedal` over `otodal` belongs to the same relation and in K4 she did not count it.
+7. K5: 8 out of 10 "cut off" items end or start in a gap that the line halves, or right next to it; the condition is met by 63% of items at any line.
+8. Assignment of the direction: "each of the eight inscriptions is in the book only once" does not hold for `olkeedal` (also f77v.3) and `okear` (eight times elsewhere); `okeedal`, `qokeedal`, `ykeedal` are common forms.
+9. Reading: `arkaldy` has the second sign small and faded and the fourth `a`/`o`. The last sign of `otodaram` is led by the transcription as `g`/`m`; by shape it is the same sign as the last sign of `daram`, the reading `m` holds. The last signs of `otodal` and `olkeedal` are faded, but they do not have the big arc of a certain `r`; the reading `l` holds.
+10. An error in the code that would change her counts is not there; the distances from `twin_rank_run.txt` came out the same for me.
 
-## Soubory
+## Files
 
-Složka `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/stred/oponent/`.
+Folder `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/stred/oponent/`.
 
-- Obrázek: `obr_rejstrik_stred_prstenec4.jpg` (K4: tři oblouky narovnané pod čtvrtým prstencem, se čtením a rámečky).
-- Vrstvy kola pod sebou: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`. Pásy oblouk a čtvrtý prstenec: `pas_otodaram.jpg`, `pas_oparairdly.jpg`, `pas_olkeedal.jpg`, `pas_otardaly.jpg`.
-- Výřezy skenu: `v_*.jpg` (nápisy, dvojice, sektory s paprsky po pěti stupních, list f66r, arch `v_l_nebo_r_*.jpg`).
+- Figure: `obr_rejstrik_stred_prstenec4.jpg` (K4: three arcs straightened under the fourth ring, with the reading and boxes).
+- Layers of the wheel one under the other: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`. Strips of the arc and the fourth ring: `pas_otodaram.jpg`, `pas_oparairdly.jpg`, `pas_olkeedal.jpg`, `pas_otardaly.jpg`.
+- Cut-outs of the scan: `v_*.jpg` (inscriptions, pairs, sectors with rays every five degrees, folio f66r, the sheet `v_l_nebo_r_*.jpg`).
 - K1: `k1_control.py`, `k1_control_run.txt`, `k1_robust.py`, `k1_robust_run.txt`, `sewn_literal.py`, `sewn_literal_run.txt`.
-- K1 dopředu a K2: `k2_forward.py`, `k2_forward_run.txt`.
-- K4: `ink_profile.py`, `ink_profile_run.txt`, `k4_turn_measured.py`, `k4_turn_measured_run.txt`, `k4_shuffle_measured_run.txt`; první, přehánějící verze `k4_turn.py`, `k4_turn_tail.py`, `register_layers.py` s výpisy, a `k4_own_spans_run.txt`, kde se to ukázalo.
+- K1 forward and K2: `k2_forward.py`, `k2_forward_run.txt`.
+- K4: `ink_profile.py`, `ink_profile_run.txt`, `k4_turn_measured.py`, `k4_turn_measured_run.txt`, `k4_shuffle_measured_run.txt`; the first, exaggerating version `k4_turn.py`, `k4_turn_tail.py`, `register_layers.py` with printouts, and `k4_own_spans_run.txt`, where it showed.
 - K5: `k5_shift.py`, `k5_shift_run.txt`.
-- Kolo, jak ho čte virtuální kolo: `dump_wheel.py`, `dump_wheel_run.txt`. Výřezy a pásy: `cut.py`, `strips.py`, `stack.py`, `figure_register.py`.
+- The wheel as the virtual wheel reads it: `dump_wheel.py`, `dump_wheel_run.txt`. Cut-outs and strips: `cut.py`, `strips.py`, `stack.py`, `figure_register.py`.

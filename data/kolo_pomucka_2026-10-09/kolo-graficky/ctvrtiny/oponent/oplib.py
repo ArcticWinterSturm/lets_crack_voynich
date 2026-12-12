@@ -20,7 +20,7 @@ SCAN = Path("scans/f57v.jpg")
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 RINGS = ("prstenec1", "prstenec2", "prstenec3", "prstenec4")
 BANDS = {"prstenec1": (1040, 1215), "prstenec2": (850, 1000), "prstenec3": (648, 805), "prstenec4": (495, 625)}
-SAID = {"prstenec1": "1. prstenec", "prstenec2": "řada", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec"}
+SAID = {"prstenec1": "ring 1", "prstenec2": "row", "prstenec3": "ring 3", "prstenec4": "ring 4"}
 LABEL = 26
 LEFT = 10
 
@@ -95,7 +95,7 @@ def sector(
         inner, outer = BANDS[name]
         turn = turns.get(name, 0.0)
         sheet.paste(straightened(pixels, first, span, inner, outer, turn, per_degree), (LEFT, tops[name]))
-        said = SAID[name] + (f", otočený o {turn:+.1f}°" if turn else "")
+        said = SAID[name] + (f", turned by {turn:+.1f}°" if turn else "")
         pen.text((LEFT + 4, tops[name] - LABEL + 1), said, fill="#777777", font=small)
         for item in made.standing(name):
             where = (item.middle - first) % 360

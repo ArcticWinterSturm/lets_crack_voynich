@@ -22,7 +22,7 @@ import zob
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 PARAGRAPHS = {1: range(1, 8), 2: range(8, 14), 3: range(14, 18), 0: range(18, 19), 4: range(19, 22), 5: range(22, 35)}
 COLOURS = {1: (214, 39, 40), 2: (31, 119, 180), 3: (44, 160, 44), 0: (0, 0, 0), 4: (148, 103, 189), 5: (230, 110, 0)}
-NAMES = {1: "1. odstavec", 2: "2. odstavec", 3: "3. odstavec", 0: "znak bez řádku", 4: "4. odstavec", 5: "5. odstavec"}
+NAMES = {1: "1st paragraph", 2: "2nd paragraph", 3: "3rd paragraph", 0: "sign without a line", 4: "4th paragraph", 5: "5th paragraph"}
 
 
 def font(size: int) -> ImageFont.FreeTypeFont:
@@ -72,7 +72,7 @@ def threads_by_paragraph() -> None:
         ys = [sheet.SIGNS[number - 1][2] for number in members]
         draw.text((sheet.SPINE_WHEEL + 1010, sum(ys) / len(ys)), NAMES[name], fill=COLOURS[name] + (255,), font=font(52), anchor="lm", stroke_width=7, stroke_fill=(255, 255, 255, 255))
     cut = page.crop((cx - 60, 170, sheet.SPINE_WHEEL + 1500, 2790))
-    title = "Nit ze středu kola na znak před každým řádkem listu f66r (barva = odstavec).\nČerně orámované: položky třetího prstence ve čtvrtině obrácené k listu. Šedá čára: vodorovná osa kola."
+    title = "Thread from the centre of the wheel to the sign before every line of folio f66r (colour = paragraph).\nFramed in black: items of the third ring in the quarter turned toward the folio. Grey line: horizontal axis of the wheel."
     head = Image.new("RGB", (cut.width, 150), "white")
     ImageDraw.Draw(head).multiline_text((14, 10), title, fill="black", font=font(46), spacing=10)
     whole = Image.new("RGB", (cut.width, cut.height + head.height), "white")
@@ -102,8 +102,8 @@ def threads_to_words() -> None:
         page.ray(angle, colour=colour, width=3)
         page.draw.text((page.x(angle), 34), word, fill=colour, font=font(19), anchor="mm", stroke_width=3, stroke_fill="white")
     axis = made.standing("prstenec2")[17 + 8]
-    page.draw.text((page.x(axis.middle), 52), "osa (9. místo)", fill=(0, 0, 0), font=font(13), anchor="mm", stroke_width=2, stroke_fill="white")
-    page.save("../obr2_nit_slova.jpg", "Druhá čtvrtina narovnaná (1. prstenec nahoře, pak řada, 3. a 4. prstenec). Svislé čáry: nitě ze středu kola na 15 slov sloupce listu f66r.\nStejná barva = slova na místech řady souměrných kolem devátého znaku (f). Černě salf (na ose), šedě fary.")
+    page.draw.text((page.x(axis.middle), 52), "axis (9th place)", fill=(0, 0, 0), font=font(13), anchor="mm", stroke_width=2, stroke_fill="white")
+    page.save("../obr2_nit_slova.jpg", "Second quarter straightened (ring 1 at the top, then the row, rings 3 and 4). Vertical lines: threads from the centre of the wheel to the 15 words of the column of folio f66r.\nSame colour = words at places of the row symmetric around the ninth sign (f). Black salf (on the axis), grey fary.")
 
 
 def word_cut(word: str) -> Image.Image:
@@ -131,7 +131,7 @@ def mirror_table() -> None:
     row_height, width = 250, 1560
     page = Image.new("RGB", (width, 9 * row_height + 110), "white")
     draw = ImageDraw.Draw(page)
-    draw.multiline_text((14, 8), "Slova sloupce listu f66r na místech řady druhé čtvrtiny, kam míří nit ze středu kola.\nVlevo místo před osou, vpravo jeho protějšek přes devátý znak (f). Výřezy ze skenů; v hranatých závorkách znaky vedle slova.", fill="black", font=font(23), spacing=6)
+    draw.multiline_text((14, 8), "Words of the column of folio f66r at the places of the row of the second quarter where the thread from the centre of the wheel points.\nOn the left a place before the axis, on the right its counterpart across the ninth sign (f). Cut-outs from the scans; in square brackets the signs next to the word.", fill="black", font=font(23), spacing=6)
     for index, place in enumerate(range(1, 10)):
         top = 100 + index * row_height
         twin = 18 - place
@@ -140,7 +140,7 @@ def mirror_table() -> None:
         for which, sign_x, words_x in sides:
             cut = sign_cut(which)
             page.paste(cut, (sign_x, top + 2))
-            draw.text((sign_x, top + cut.height + 6), f"{which}. místo: {quarter[which - 1].shown}", fill=(120, 0, 120), font=font(19))
+            draw.text((sign_x, top + cut.height + 6), f"place {which}: {quarter[which - 1].shown}", fill=(120, 0, 120), font=font(19))
             at = words_x
             for word in placed.get(which, []):
                 piece = word_cut(word).resize((300, 180), Image.LANCZOS)
@@ -149,9 +149,9 @@ def mirror_table() -> None:
                 draw.text((at + 4, top + piece.height + 6), f"{word}  [{signs}]", fill=(10, 47, 156), font=font(22))
                 at += piece.width + 14
             if not placed.get(which):
-                draw.text((words_x + 20, top + 80), "žádné slovo", fill=(150, 150, 150), font=font(22))
+                draw.text((words_x + 20, top + 80), "no word", fill=(150, 150, 150), font=font(22))
         if place == 9:
-            draw.text((800, top + 80), "osa čtvrtiny", fill=(0, 0, 0), font=font(24))
+            draw.text((800, top + 80), "axis of the quarter", fill=(0, 0, 0), font=font(24))
         else:
             draw.line([(735, top + 92), (775, top + 92)], fill=(0, 0, 0), width=4)
     page.save(OUT / "obr2_sloupec_zrcadlo.jpg", quality=90)
@@ -173,15 +173,15 @@ def sheet_axis() -> None:
     for y in (top, bottom):
         draw.line([(left.width + 150, y), (x + 40, y)], fill=(0, 90, 220, 200), width=4)
     draw.line([(x, top), (x, bottom)], fill=(0, 90, 220, 230), width=6)
-    draw.text((x - 20, (top + cy) / 2), f"{cy - top} bodů\n17 znaků", fill=(0, 60, 200, 255), font=font(54), anchor="rm", stroke_width=8, stroke_fill=(255, 255, 255, 255))
-    draw.text((x - 20, (bottom + cy) / 2), f"{bottom - cy} bodů\n17 znaků", fill=(0, 60, 200, 255), font=font(54), anchor="rm", stroke_width=8, stroke_fill=(255, 255, 255, 255))
-    draw.text((left.width + 1250, cy - 40), "vodorovná osa kola (169 řady, hlava pravé postavy)", fill=(200, 0, 0, 255), font=font(50), anchor="mb", stroke_width=8, stroke_fill=(255, 255, 255, 255))
+    draw.text((x - 20, (top + cy) / 2), f"{cy - top} points\n17 signs", fill=(0, 60, 200, 255), font=font(54), anchor="rm", stroke_width=8, stroke_fill=(255, 255, 255, 255))
+    draw.text((x - 20, (bottom + cy) / 2), f"{bottom - cy} points\n17 signs", fill=(0, 60, 200, 255), font=font(54), anchor="rm", stroke_width=8, stroke_fill=(255, 255, 255, 255))
+    draw.text((left.width + 1250, cy - 40), "horizontal axis of the wheel (169 of the row, head of the right figure)", fill=(200, 0, 0, 255), font=font(50), anchor="mb", stroke_width=8, stroke_fill=(255, 255, 255, 255))
     for number in (17, 18):
         sign, sx, sy = sheet.SIGNS[number - 1]
         px, py = sheet.on_sheet(sx, sy)
         draw.ellipse([px + shift - 250 + 250 - 42, py - 42, px + shift + 42, py + 42], outline=(0, 90, 220, 255), width=6)
     small = page.resize((page.width * 4 // 10, page.height * 4 // 10), Image.LANCZOS)
-    title = "Kolo (f57v) a list f66r, dvě půlky jedné strany archu, srovnané podle horní hrany u hřbetu.\nBlok textu listu sahá stejně daleko nad vodorovnou osu kola jako pod ni; 34 znaků sloupce se u ní půlí (kroužky: 17. a 18. znak)."
+    title = "Wheel (f57v) and folio f66r, two halves of one side of the sheet, aligned by the upper edge at the spine.\nThe block of text of the folio reaches as far above the horizontal axis of the wheel as below it; the 34 signs of the column are halved at it (circles: 17th and 18th sign)."
     head = Image.new("RGB", (small.width, 84), "white")
     ImageDraw.Draw(head).multiline_text((10, 8), title, fill="black", font=font(26), spacing=8)
     whole = Image.new("RGB", (small.width, small.height + head.height), "white")

@@ -1,134 +1,134 @@
-# Geometrie a kresba (druhé kolo, směr „geometrie“)
+# Geometry and drawing (second round, direction "geometry")
 
-Kolo f57v brané jako kresba: co leží na jedné přímce, co stojí naproti, co je souměrné, kam sahají ruce. Proti náhodě jsem neměřila nic; čísla jsou „sedí u k z n“. Kde závěr stojí na poloze, je to odečtené ze skenu (`g02`, `g03`, `g07`, `g08`). Do repozitáře jsem nezapsala nic.
+The wheel f57v taken as a drawing: what lies on one straight line, what stands opposite, what is symmetric, where the hands reach. I measured nothing against chance; the numbers are "fits at k out of n". Where a conclusion stands on a position, it is read off the scan (`g02`, `g03`, `g07`, `g08`). I wrote nothing into the repository.
 
-**Jedna věta:** nakreslená čára začátku položená jako pravítko přes celé kolo vyjde na druhé straně na `d` řady, `x` třetího prstence a `y` čtvrtého a dělí kolo na stranu jednotlivých znaků (osa `f`) a stranu slov (osa `p`); znaky, které text střídá volně nebo dává před řádek (`k`/`t`, `d`/`y`, `f`/`p`), jsou právě osa čtvrtiny a její dvě psané zrcadlové dvojice. Postup, který by z toho dělal slova, nemám.
+**One sentence:** the drawn start line laid as a ruler across the whole wheel comes out on the other side at the `d` of the row, the `x` of the third ring and the `y` of the fourth and divides the wheel into the side of single signs (axis `f`) and the side of words (axis `p`); the signs that the text alternates freely or puts before a line (`k`/`t`, `d`/`y`, `f`/`p`) are exactly the axis of the quarter and its two written mirror pairs. A procedure that would make words of this I do not have.
 
-## Co je na skenu vidět (bez výkladu)
+## What can be seen on the scan (without interpretation)
 
-1. **Čára začátku protažená přes kolo** (`obr_cara_zacatku.jpg`). Přímka třemi nakreslenými tahy míjí střed o 179 bodů a na vzdálené straně protne první prstenec ve slově `oty`, řadu ve znaku `d` třetí čtvrtiny, třetí prstenec ve značce `x` a čtvrtý prstenec na konci znaku `y`, těsně před slovem `dar`. Je to sloupec, kde stojí nad sebou `d` řady, `x`, `d` čtvrtého prstence a `d` oblouku `oparairdly`. Nejistota vzdáleného konce je asi dva stupně (tahy jsou krátké; tah třetího prstence sám dá tutéž přímku).
-2. **Čtvrtý prstenec má dva úseky a dělí je právě ta přímka.** Od blízkého konce po směru hodin: `o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y` (27 položek, 25 jednotlivých znaků, začíná `o`, končí `y`). Od vzdáleného konce dál: `dar teodar otodal sheky oteeody x s l`. Hranice půlek podle řady (134°) by `s d y` nechala u slov.
-3. **Všechna `f` stojí na straně znaků, všechna `p` na straně slov:** 13 ze 13 položek prstenců a řady. První slovo prvního prstence za pravítkem je `pchchy`. Ve středu 1 ze 2: `ocfhor` leží na straně `f` (sedí), `oparairdly` se svým `p` taky (nesedí).
-4. **Kolmo na přímku jde přes střed nápis `ocfhor okear`** a přímka ho protíná mezi oběma slovy, v místě, kde je středu nejblíž. Na téže kolmici leží ve čtvrtém prstenci znak `k` (prostřední z 27 znaků, 13 před ním a 13 za ním) a naproti mezera mezi `otodal` a `sheky`; v řadě `o` druhé čtvrtiny a `d` čtvrté, v prvním prstenci `qokar`. Úsek slov je kolem ní rozložený souměrně: `otodal` proti `sheky`, `teodar` proti `oteeody`, `dar` proti `s l`.
-5. **Na blízkém konci dělí přímka `saiin | v saly` (první prstenec), `172 | o l` (řada), `v | daiin` (třetí) a `l | o v` (čtvrtý).** Stopu pravítka dál přes kolo na skenu nevidím (`g08_band_*.jpg`); slabá ryska pokračuje jen pásem čtvrtého prstence u začátku.
-6. **Ruce** (`obr_ruce.jpg`). Šest rukou, čtyři do pěti stupňů od hranice čtvrtin. Obě dvouruké postavy dělají totéž: jedna ruka uvnitř u konce nápisu na začátku své čtvrtiny (234 a 274 bodů od středu), druhá venku u čtvrtého prstence na jejím konci (455 a 472 bodů). Rozpětí paží je šířka čtvrtiny: horní 92° (čtvrtina 100°), dolní 84° (čtvrtina 85°). Jednoruké postavy sahají obě k dolní: pěst pravé ke konci `okeely`, ruka levé ke konci `okear` a `olkeedal`.
-7. **Oblouky středu jdou po směru hodin dovnitř:** `otodaram` 462 bodů od středu, `oparairdly` 450, `olkeedal` 390, `otardaly` 245. Horní postava drží oba konce té řady: levou rukou poslední znak `otardaly` (`y`), pravou první znak `otodaram` (`o`).
-8. **Zrcadlo přes deváté místo** (`obr_zrcadlo_rada.jpg`). Osm dvojic míst; oba členy psané knihou mají jen dvě: `d` a `y` (třetí a patnácté místo), `k` a `t` (sedmé a jedenácté). `o`, `l`, `r`, `m` mají naproti znak, kterým kniha nepíše (`172`, `c`, `171`, `169`).
-9. **`p` řady stojí nad `t` slova čtvrtého prstence** v obou čtvrtinách, které `p` mají (`teodar`, `oteeody`; `obr_osa_p_nad_t.jpg`). Pod `f` je v první čtvrtině mezera, ve druhé spoj `171` a `ar`.
-10. **Naproti přes střed** (`obr_naproti_trojice.jpg`). Proti začátku třetího prstence `daiin otey ofchey` stojí v prvním prstenci `dshdy`/`dkals`, `oty`, `pchchy`.
+1. **The start line extended across the wheel** (`obr_cara_zacatku.jpg`). A line through the three drawn strokes misses the centre by 179 points and on the far side crosses the first ring in the word `oty`, the row in the sign `d` of the third quarter, the third ring in the mark `x` and the fourth ring at the end of the sign `y`, right before the word `dar`. It is a column where there stand one above another the `d` of the row, `x`, the `d` of the fourth ring and the `d` of the arc `oparairdly`. The uncertainty of the far end is about two degrees (the strokes are short; the stroke of the third ring alone gives the same line).
+2. **The fourth ring has two sections and exactly that line divides them.** From the near end clockwise: `o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y` (27 items, 25 single signs, starts with `o`, ends with `y`). From the far end on: `dar teodar otodal sheky oteeody x s l`. The bound of the halves by the row (134°) would leave `s d y` with the words.
+3. **All `f` stand on the side of signs, all `p` on the side of words:** 13 out of 13 items of the rings and the row. The first word of the first ring behind the ruler is `pchchy`. In the centre 1 out of 2: `ocfhor` lies on the side of `f` (fits), `oparairdly` with its `p` also (does not fit).
+4. **Perpendicular to the line there goes through the centre the inscription `ocfhor okear`** and the line cuts it between the two words, at the place nearest the centre. On the same perpendicular there lies in the fourth ring the sign `k` (the middle of the 27 signs, 13 before it and 13 after it) and opposite the gap between `otodal` and `sheky`; in the row the `o` of the second quarter and the `d` of the fourth, in the first ring `qokar`. The section of words is laid out symmetrically around it: `otodal` against `sheky`, `teodar` against `oteeody`, `dar` against `s l`.
+5. **At the near end the line divides `saiin | v saly` (first ring), `172 | o l` (row), `v | daiin` (third) and `l | o v` (fourth).** I do not see a trace of the ruler further across the wheel on the scan (`g08_band_*.jpg`); a faint line continues only along the band of the fourth ring at the start.
+6. **Hands** (`obr_ruce.jpg`). Six hands, four within five degrees of a bound of the quarters. Both two-handed figures do the same: one hand inside at the end of the inscription at the start of their quarter (234 and 274 points from the centre), the other outside at the fourth ring at its end (455 and 472 points). The span of the arms is the width of the quarter: upper 92° (quarter 100°), lower 84° (quarter 85°). The one-handed figures both reach to the lower: the fist of the right to the end of `okeely`, the hand of the left to the end of `okear` and `olkeedal`.
+7. **The arcs of the centre go clockwise inward:** `otodaram` 462 points from the centre, `oparairdly` 450, `olkeedal` 390, `otardaly` 245. The upper figure holds both ends of that row: with the left hand the last sign of `otardaly` (`y`), with the right the first sign of `otodaram` (`o`).
+8. **Mirror across the ninth place** (`obr_zrcadlo_rada.jpg`). Eight pairs of places; both members written by the book are had by only two: `d` and `y` (third and fifteenth place), `k` and `t` (seventh and eleventh). `o`, `l`, `r`, `m` have opposite a sign with which the book does not write (`172`, `c`, `171`, `169`).
+9. **The `p` of the row stands over the `t` of a word of the fourth ring** in both quarters that have `p` (`teodar`, `oteeody`; `obr_osa_p_nad_t.jpg`). Under `f` there is in the first quarter a gap, in the second the junction of `171` and `ar`.
+10. **Across the centre** (`obr_naproti_trojice.jpg`). Opposite the start of the third ring `daiin otey ofchey` there stand in the first ring `dshdy`/`dkals`, `oty`, `pchchy`.
 
-## Kandidáti
+## Candidates
 
-### K1. Pravítko na čáru začátku: strana znaků a strana slov
+### K1. A ruler on the start line: the side of signs and the side of words
 
-Obrázek: `obr_cara_zacatku.jpg`. Výpisy: `g02_run.txt`, `g06_run.txt`.
+Figure: `obr_cara_zacatku.jpg`. Printouts: `g02_run.txt`, `g06_run.txt`.
 
-1. Přilož pravítko na tři tahy nakreslené na začátku prstenců a veď ho přes celé kolo.
-2. Strana s horní a pravou postavou: řada má na ose `f`, čtvrtý prstenec nese jednotlivé znaky od `o` hned za pravítkem po `y` těsně před ním.
-3. Strana s dolní a levou postavou: řada má na ose `p`, čtvrtý prstenec nese slova.
-4. Vzdálený konec pravítka je druhý začátek: leží na `d` řady a `x` třetího prstence; první slovo za ním je `pchchy`, `deeodal`, `dar`.
-5. Nápis `ocfhor okear` je kolmice; pravítko ho dělí na slovo strany `f` a slovo strany `p`.
+1. Lay the ruler on the three strokes drawn at the start of the rings and lead it across the whole wheel.
+2. The side with the upper and right figure: the row has `f` on the axis, the fourth ring carries single signs from `o` right after the ruler to `y` right before it.
+3. The side with the lower and left figure: the row has `p` on the axis, the fourth ring carries words.
+4. The far end of the ruler is the second start: it lies on the `d` of the row and the `x` of the third ring; the first word behind it is `pchchy`, `deeodal`, `dar`.
+5. The inscription `ocfhor okear` is the perpendicular; the ruler divides it into a word of the `f` side and a word of the `p` side.
 
-**Příklad.** Slovo `saiin` na listu má znaky `o 172 l`. Blízký konec pravítka: v řadě leží mezi `172` a `o l`, v prvním prstenci mezi `saiin` a `v saly`. Slovo `ykeol` má znaky `x air d`: vzdálený konec leží na `x` a na `d`, `air` je v oblouku `oparairdly` nad nimi.
+**Example.** The word `saiin` on the folio has the signs `o 172 l`. Near end of the ruler: in the row it lies between `172` and `o l`, in the first ring between `saiin` and `v saly`. The word `ykeol` has the signs `x air d`: the far end lies on `x` and on `d`, `air` is in the arc `oparairdly` above them.
 
-- **Sedí.** Kolo: `f` a `p` 13 ze 13 položek prstenců a řady; dlouhá slova čtvrtého prstence 5 z 5 na straně slov; 25 z 27 položek strany znaků jsou jednotlivé znaky. T1: celé 1 z 15 (`saiin`: slovo i všechny tři znaky u pravítka), `ykeol` 2 ze 3 znaků; skupin jen ze znaků, které stojí u konců pravítka (`o`, `l`, `172`, `d`, `x`, `y`), je 5 z 15 (`rary`, `qor`, `fary`, `saiin`, `raral`), ale `o`, `y`, `d` jsou nejčastější znaky sloupce, takže je to laciné. T3: řádek listu začíná třemi slovy hned za pravítkem.
-- **Nesedí.** Neříká, co se se znakem dělá, jen kde jsou dvě tabulky. T2 (značky a slovo) nic, T4 jen `f`/`p`, T5 a T6 nic. `oparairdly` má `p` na straně `f`. Pravítko je moje protažení: na skenu jsou jen tři krátké tahy.
-- **Zabilo by ho:** nové odečtení konců tahů, které vzdálený konec posune o víc než asi tři stupně (mezera mezi `y` a `dar` je šest stupňů, `d` řady necelé dva).
-- Síla: opakuje se (na kole na čtyřech prstencích; na listu jedno slovo).
+- **It fits.** The wheel: `f` and `p` 13 out of 13 items of the rings and the row; long words of the fourth ring 5 out of 5 on the side of words; 25 out of 27 items of the side of signs are single signs. T1: the whole 1 out of 15 (`saiin`: the word and all three signs at the ruler), `ykeol` 2 out of 3 signs; groups only of signs that stand at the ends of the ruler (`o`, `l`, `172`, `d`, `x`, `y`) are 5 out of 15 (`rary`, `qor`, `fary`, `saiin`, `raral`), but `o`, `y`, `d` are the most frequent signs of the column, so it is cheap. T3: a line of the folio starts with three words right behind the ruler.
+- **It does not fit.** It does not say what is done with a sign, only where the two tables are. T2 (marks and word) nothing, T4 only `f`/`p`, T5 and T6 nothing. `oparairdly` has `p` on the `f` side. The ruler is my extension: on the scan there are only three short strokes.
+- **What would kill it:** a new reading of the ends of the strokes that shifts the far end by more than about three degrees (the gap between `y` and `dar` is six degrees, the `d` of the row barely two).
+- Strength: it repeats (on the wheel on four rings; on the folio one word).
 
-### K2. Osa a dvojčata: na ose se začíná, co je souměrné kolem osy, je volné
+### K2. Axis and twins: one starts at the axis, what is symmetric around the axis is free
 
-Obrázky: `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`. Výpis: `g05_run.txt`.
+Figures: `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`. Printout: `g05_run.txt`.
 
-1. Ve čtvrtině řady najdi deváté místo, osu: na straně znaků `f`, na straně slov `p`.
-2. Novou jednotku (odstavec, skupinu sloupce) začni znakem z osy.
-3. Kolem osy stojí dvojčata: `k` a `t` dvě místa vlevo a vpravo, `d` a `y` šest míst. Dvojče smíš vzít místo druhého; `d` a `y` se dávají před řádek.
-4. `o`, `l`, `r`, `m` dvojče nemají (naproti stojí znak, který se nepíše): nezaměňují se a před řádek se nedávají.
+1. In a quarter of the row find the ninth place, the axis: on the side of signs `f`, on the side of words `p`.
+2. Start a new unit (paragraph, group of the column) with the sign of the axis.
+3. Around the axis stand the twins: `k` and `t` two places to the left and right, `d` and `y` six places. You may take the twin in place of the other; `d` and `y` are put before a line.
+4. `o`, `l`, `r`, `m` have no twin (opposite them stands a sign that is not written): they are not interchanged and are not put before a line.
 
-**Příklad.** Druhá čtvrtina řady: `d` 57°, `k` 76°, `f` 85°, `t` 95°, `y` 121°. První řádek listu f66r proti začátku třetího prstence: před `daiin` přišlo `p` (osa, začátek odstavce), `ofchey` se píše `opchedy` (osa strany slov). Sloupec f49v: skupiny `f o r y e ɔ`, `p o 2 y e ɔ`, `p o 2 y e ɔ` začínají znakem osy a číslice 1 až 5 jdou až od druhého znaku.
+**Example.** The second quarter of the row: `d` 57°, `k` 76°, `f` 85°, `t` 95°, `y` 121°. The first line of the folio f66r against the start of the third ring: before `daiin` came `p` (axis, start of a paragraph), `ofchey` is written `opchedy` (axis of the side of words). The column of f49v: the groups `f o r y e ɔ`, `p o 2 y e ɔ`, `p o 2 y e ɔ` start with a sign of the axis and the digits 1 to 5 go only from the second sign.
 
-- **Sedí.** T4: ze znaků řady se před řádek píše 6 ze 6 těch, které jsou osa nebo psané dvojče (`d`, `y`, `k`, `t`, `f`, `p`), a 0 ze 4 ostatních (`o`, `l`, `r`, `m`); volné dvojice `k`/`t` a `p`/`f` jsou dvojčata a osa; první řádek odstavce píše znak osy místo jejích nejbližších dvojčat. T5: hlavy skupin 3 ze 3; vsuvky `k s` a `d y e k y` jsou ze znaků začátku řádku (6 z 8). T3: 2 ze 3 změn (`p` vpředu, `f` je `p`). T1: první slova pěti odstavců listu začínají `p t p p t` (5 z 5), znaky sloupce u prvních řádků odstavců `y f y d c` (4 z 5). Kolo: `p` nad `t` ve čtvrtém prstenci 2 ze 2.
-- **Nesedí.** Říká, které znaky jsou volné, ne kdy se který píše. Jako přepínač podle znaku řádku to na listu nefunguje: řádky se znakem `d` mají víc `k` ve 4 ze 4, řádky se znakem `y` víc `t` v 1 ze 4, řádek se znakem `t` nemá `t` žádné. `s` před řádkem a `ch`/`sh` v řadě nejsou. Sloupec listu f66r se kostry nedrží (15 z 34 znaků). `d` před koncovým `y` (T3) nedá. Čísla o začátcích řádků beru ze stránky, sama jsem je nepočítala.
-- **Zabilo by ho:** `o`, `l`, `r` nebo `m` jako znak navíc před řádkem v knize; další sloupec znaků, jehož skupiny nezačínají znakem osy; čtení dvanáctého místa jako `s`.
-- Síla: dvě nezávislé věci (T4 a T5; T3 je s T4 táž věc), ale jen na úrovni „který znak smí kde stát“.
+- **It fits.** T4: of the signs of the row 6 out of 6 of those that are the axis or a written twin are written before a line (`d`, `y`, `k`, `t`, `f`, `p`), and 0 out of 4 others (`o`, `l`, `r`, `m`); the free pairs `k`/`t` and `p`/`f` are twins and the axis; the first line of a paragraph writes the sign of the axis instead of its nearest twins. T5: heads of groups 3 out of 3; the insertions `k s` and `d y e k y` are of signs of the line start (6 out of 8). T3: 2 out of 3 changes (`p` in front, `f` is `p`). T1: the first words of the five paragraphs of the folio start `p t p p t` (5 out of 5), the signs of the column at the first lines of the paragraphs `y f y d c` (4 out of 5). The wheel: `p` over `t` in the fourth ring 2 out of 2.
+- **It does not fit.** It says which signs are free, not when which is written. As a switch by the sign of the line it does not work on the folio: lines with the sign `d` have more `k` in 4 out of 4, lines with the sign `y` more `t` in 1 out of 4, the line with the sign `t` has no `t` at all. `s` before a line and `ch`/`sh` in the row are not there. The column of the folio f66r does not keep to the skeleton (15 out of 34 signs). `d` before a final `y` (T3) it does not give. The numbers about line starts I take from the page, I did not count them myself.
+- **What would kill it:** `o`, `l`, `r` or `m` as an extra sign before a line in the book; another column of signs whose groups do not start with a sign of the axis; reading the twelfth place as `s`.
+- Strength: two independent things (T4 and T5; T3 is the same thing as T4), but only at the level of "which sign may stand where".
 
-### K3. Naproti přes střed stojí totéž slovo v pravopisu druhé strany
+### K3. Across the centre stands the same word in the spelling of the other side
 
-Obrázek: `obr_naproti_trojice.jpg`. Výpis: `g01_run.txt`.
+Figure: `obr_naproti_trojice.jpg`. Printout: `g01_run.txt`.
 
-1. Najdi slovo na straně `f`.
-2. Jdi prstem přes střed kola na druhou stranu, ze třetího prstence do prvního.
-3. Tam stojí totéž slovo, jak se píše na straně `p`.
+1. Find a word on the `f` side.
+2. Go with a finger across the centre of the wheel to the other side, from the third ring to the first.
+3. There stands the same word as it is written on the `p` side.
 
-**Příklad.** `otey` (třetí prstenec, 317° až 326°) má naproti `oty` (první prstenec, 144° až 148°); `ofchey` (329° až 342°) má naproti `pchchy` (148° až 156°). List píše `oteedy` a `opchedy`.
+**Example.** `otey` (third ring, 317° to 326°) has opposite `oty` (first ring, 144° to 148°); `ofchey` (329° to 342°) has opposite `pchchy` (148° to 156°). The folio writes `oteedy` and `opchedy`.
 
-- **Sedí.** 2 ze 3 prvních slov třetího prstence (naproti `daiin` stojí jen slova na `d-`); T3: `p` ve slově `opchedy`. V prvním prstenci stojí naproti sobě `ofol` a `okal`, `sar` a `d o l`.
-- **Nesedí.** Z položek s `f` má dvojče s `p` naproti 1 ze 7. `okey` proti `okeey` a `ar` proti `a r` nejsou tohle: stojí na stejném místě řady ve všech čtyřech čtvrtinách (směr zobáčky). Přes střed neleží ani v řadě totéž místo (viz níž).
-- **Zabilo by ho:** jiné čtení vybledlého `pchchy` nebo `oty`.
-- Síla: jedno místo.
+- **It fits.** 2 out of the first 3 words of the third ring (opposite `daiin` stand only words in `d-`); T3: `p` in the word `opchedy`. In the first ring there stand facing each other `ofol` and `okal`, `sar` and `d o l`.
+- **It does not fit.** Of the items with `f` 1 out of 7 has a twin with `p` opposite. `okey` against `okeey` and `ar` against `a r` are not this: they stand at the same place of the row in all four quarters (beak direction). Across the centre the same place of the row does not lie either (see below).
+- **What would kill it:** another reading of the faded `pchchy` or `oty`.
+- Strength: one place.
 
-### K4. Postavy podávají po směru hodin; horní spojuje konec `y` se začátkem `o`
+### K4. The figures hand clockwise; the upper one joins the end `y` with the start `o`
 
-Obrázek: `obr_ruce.jpg`. Výpis: `g09_run.txt`.
+Figure: `obr_ruce.jpg`. Printout: `g09_run.txt`.
 
-1. Čti oblouky po směru hodin od čtvrtého prstence dovnitř: `otodaram`, `oparairdly`, `olkeedal`, `otardaly`.
-2. Na konci posledního (`y`) stojí levá ruka horní postavy; pravou drží první znak prvního (`o`). Po konci přijde začátek.
-3. Dolní postava dělá totéž o půl kola dál: ruka uvnitř u `y` slova `okeely`, ruka venku na hranici třetí a čtvrté čtvrtiny.
-4. Jednoruké postavy drží konec nápisu vedle dolní postavy; mezi čtvrtou a první čtvrtinou, kde je nakreslený začátek, se nepodává nic.
+1. Read the arcs clockwise from the fourth ring inward: `otodaram`, `oparairdly`, `olkeedal`, `otardaly`.
+2. At the end of the last (`y`) stands the left hand of the upper figure; the right holds the first sign of the first (`o`). After the end comes the start.
+3. The lower figure does the same half a wheel further: the hand inside at the `y` of the word `okeely`, the hand outside at the bound of the third and fourth quarter.
+4. The one-handed figures hold the end of an inscription next to the lower figure; between the fourth and the first quarter, where the start is drawn, nothing is handed.
 
-**Příklad.** Horní postava: levá ruka na 308°, 234 bodů od středu, prsty na `y` slova `otardaly`; pravá na 40°, 455 bodů, u `o` slova `otodaram`. Stejně končí úsek znaků čtvrtého prstence (`… s d y`, pravítko, `o v l …`) a čtvrtina řady (`y c 172`, hranice, `o`).
+**Example.** The upper figure: left hand at 308°, 234 points from the centre, fingers on the `y` of the word `otardaly`; right at 40°, 455 points, at the `o` of the word `otodaram`. The section of signs of the fourth ring ends the same way (`… s d y`, ruler, `o v l …`) and so does the quarter of the row (`y c 172`, bound, `o`).
 
-- **Sedí.** Totéž gesto 2 ze 2 dvourukých postav; 4 ze 6 rukou do pěti stupňů od hranice; oblouky jdou dovnitř 4 ze 4. T4: ze čtyř švů jen `y` → `qo`. T1: první dva znaky sloupce jsou `y`, `o`; oba má skupina u 3 slov z 15.
-- **Nesedí.** Jednoruké postavy sahají 13° a 15° od hranice. `aralarar` nemá u konce ruku. Neříká, co se na hranici s textem udělá. Pořadí čtvrtin z rukou neplyne jinak než „po směru hodin“.
-- **Zabilo by ho:** bledá paže dolní postavy není paže; pěst patří jiné postavě.
-- Síla: opakuje se (jen v kresbě).
+- **It fits.** The same gesture 2 out of 2 two-handed figures; 4 out of 6 hands within five degrees of the bound; the arcs go inward 4 out of 4. T4: of four seams only `y` → `qo`. T1: the first two signs of the column are `y`, `o`; both are had by the group at 3 words out of 15.
+- **It does not fit.** The one-handed figures reach 13° and 15° from the bound. `aralarar` has no hand at its end. It does not say what is done with the text at the bound. The order of the quarters does not follow from the hands except as "clockwise".
+- **What would kill it:** the pale arm of the lower figure is not an arm; the fist belongs to another figure.
+- Strength: it repeats (only in the drawing).
 
-### K5. Adresa čtvrtiny: strana čáry a počet rukou
+### K5. Address of a quarter: the side of the line and the number of hands
 
-1. Strana nakreslené čáry říká půlku: znaky a `f`, nebo slova a `p`.
-2. Na každé straně je jedna dvouruká a jedna jednoruká postava: počet rukou říká, která čtvrtina půlky to je.
+1. The side of the drawn line says the half: signs and `f`, or words and `p`.
+2. On each side there is one two-handed and one one-handed figure: the number of hands says which quarter of the half it is.
 
-**Příklad.** První čtvrtina: strana `f`, dvě ruce. Druhá: strana `f`, jedna ruka. Třetí: `p`, dvě. Čtvrtá: `p`, jedna.
+**Example.** First quarter: side `f`, two hands. Second: side `f`, one hand. Third: `p`, two. Fourth: `p`, one.
 
-- **Sedí.** 4 ze 4 čtvrtin mají jinou dvojici.
-- **Nesedí.** V textu jsem nenašla nic, co by hrálo roli počtu rukou (první kolo hledalo druhý bit v `k`/`t`, `ch`/`sh` a počtu `e` a nenašlo).
-- **Zabilo by ho:** nic na kole; je to popis kresby.
-- Síla: jedno místo.
+- **It fits.** 4 out of 4 quarters have a different pair.
+- **It does not fit.** In the text I found nothing that would play the role of the number of hands (the first round looked for a second bit in `k`/`t`, `ch`/`sh` and the number of `e` and found nothing).
+- **What would kill it:** nothing on the wheel; it is a description of the drawing.
+- Strength: one place.
 
-## Zrcadlo doslova na textu (bod 2 zadání)
+## A mirror literally on the text (point 2 of the assignment)
 
-Slova textu listu f66r (220 různých), každý znak nahrazený protějškem přes osu, jen psané dvojice (`g05_run.txt`):
+The words of the text of the folio f66r (220 different), every sign replaced by its counterpart across the axis, only written pairs (`g05_run.txt`):
 
-- `k` a `t`: slovo knihy vyjde u 77 ze 108 slov (`okedy` a `otedy`, `qokal` a `qotal`). To je známá volná dvojice.
-- `d` a `y`: 41 ze 155, a jen na kraji slova: první znak (`daiin` a `yaiin`, `dar` a `yar`, `dol` a `yol`) nebo poslední (`chey` a `ched`, `oly` a `old`, `qokey` a `qoked`). Uvnitř (`-dy` na `-yd`) ne.
-- Obojí naráz 58 ze 184; `f` a `p` 6 z 18.
-- Přepínač, který by určoval znak řádku, to není (viz K2).
+- `k` and `t`: a word of the book comes out at 77 out of 108 words (`okedy` and `otedy`, `qokal` and `qotal`). That is the known free pair.
+- `d` and `y`: 41 out of 155, and only at the edge of a word: the first sign (`daiin` and `yaiin`, `dar` and `yar`, `dol` and `yol`) or the last (`chey` and `ched`, `oly` and `old`, `qokey` and `qoked`). Inside (`-dy` to `-yd`) no.
+- Both at once 58 out of 184; `f` and `p` 6 out of 18.
+- A switch that would determine the sign of a line it is not (see K2).
 
-## Slepé uličky
+## Dead ends
 
-- **Zrcadlový protějšek značky nebo znaku jako písmeno slova:** T2 3 z 20, T1 4 z 15, vždy `d`/`y` nebo `k`/`t`, které jsou ve slovech skoro všude.
-- **Čáry z očka růžice místo ze středu kružnic:** očko leží 20 bodů od středu směrem 41°; čtyři čáry od `d` se scházejí 21 bodů od jeho tečky, takže z očka `d` netrefí.
-- **Znak ze strany znaků, slovo naproti na straně slov** (čtvrtý prstenec přes střed): `d 170 c f` proti `teodar`, `s y l` proti `otodal`, `r 171 ar` proti `oteeody`; celý kus slova sloupce tak vyjde u 1 z 15 (`dary`).
-- **Pravítko posouvané rovnoběžně s čárou začátku:** páruje první čtvrtinu s druhou; ve čtvrtém prstenci padne stejný znak na stejný jen jednou (háček na háček).
-- **Totéž místo řady naproti přes střed:** platí jen mezi první a třetí čtvrtinou a jen od jedenáctého místa dál; jinde je to o jedno až dvě místa vedle (naproti `k` druhé čtvrtiny stojí `p` čtvrté, naproti `f` stojí `t`).
-- **Kam ukazují ruce v řadě:** `o`, `172`, `y`, `o`, `o`, `r`; se znaky sloupce listu to nesouvisí víc, než dá jejich četnost.
-- **Pořadí čtvrtého prstence jako pořadí znaků ve slově** (cesta od `o` k `y`): `aiin` stojí před `k` i `t`.
-- **`e ɔ` sloupce f49v jako `c 172` řady:** sken f49v je na to malý; tvarem spíš ne (`g04_*.jpg`).
-- **Stopa pravítka přes celé kolo:** na skenu není.
-- **T6:** žádný z mých postupů nic nezapisuje, `aqua` jsem nezkoušela.
+- **The mirror counterpart of a mark or sign as a letter of a word:** T2 3 out of 20, T1 4 out of 15, always `d`/`y` or `k`/`t`, which are almost everywhere in words.
+- **Lines from the eye of the rosette instead of from the centre of the circles:** the eye lies 20 points from the centre in direction 41°; four lines from `d` meet 21 points from its dot, so from the eye they do not hit `d`.
+- **A sign from the side of signs, a word opposite on the side of words** (the fourth ring across the centre): `d 170 c f` against `teodar`, `s y l` against `otodal`, `r 171 ar` against `oteeody`; a whole piece of a word of the column thereby comes out at 1 out of 15 (`dary`).
+- **A ruler moved parallel to the start line:** it pairs the first quarter with the second; in the fourth ring the same sign falls on the same only once (hook on hook).
+- **The same place of the row across the centre:** it holds only between the first and the third quarter and only from the eleventh place on; elsewhere it is one to two places aside (opposite the `k` of the second quarter stands the `p` of the fourth, opposite `f` stands `t`).
+- **Where the hands point in the row:** `o`, `172`, `y`, `o`, `o`, `r`; it is no more related to the signs of the column of the folio than their frequency gives.
+- **The order of the fourth ring as the order of signs in a word** (a path from `o` to `y`): `aiin` stands before `k` and `t`.
+- **`e ɔ` of the column of f49v as `c 172` of the row:** the scan of f49v is too small for that; by shape rather not (`g04_*.jpg`).
+- **The trace of the ruler across the whole wheel:** it is not on the scan.
+- **T6:** none of my procedures writes anything, I did not try `aqua`.
 
-## Co jsem viděla cestou
+## What I saw on the way
 
-- **Úsek znaků čtvrtého prstence má 17 různých položek,** když se háčky čtené `r` a `s` berou jako jeden tvar: patnáct znaků řady (chybí `169` a `172`) a k nim `aiin` a `ar`. Řada má taky 17.
-- **Sloupec f49v jde pořadím řady:** `o`, `r` nebo dvojka, `y` jsou první, čtvrté nebo dvanácté a patnácté místo. Čtvrtý prstenec má `f s y` na konci první čtvrtiny a `o r? y` ve druhé.
-- **Třetí prstenec začíná čtvrtiny slovem na `d-` pod `l d r` řady a končí je slovem s `k` pod `c 172`.**
-- **Pokus 7 hlavní relace** (dva znaky pod stejným číslem naproti sobě): čára přes střed vede na totéž místo řady jen mezi první a třetí čtvrtinou; naproti `171` druhé čtvrtiny stojí `c` čtvrté a naproti `171` čtvrté `170` druhé.
-- **Na přímce začátku leží hlava levé i dolní postavy.**
+- **The section of signs of the fourth ring has 17 different items** when the hooks read `r` and `s` are taken as one shape: fifteen signs of the row (`169` and `172` are missing) and with them `aiin` and `ar`. The row also has 17.
+- **The column of f49v goes in the order of the row:** `o`, `r` or a two, `y` are the first, fourth or twelfth and fifteenth place. The fourth ring has `f s y` at the end of the first quarter and `o r? y` in the second.
+- **The third ring starts the quarters with a word in `d-` under `l d r` of the row and ends them with a word with `k` under `c 172`.**
+- **Experiment 7 of the main thread** (two signs under the same number facing each other): a line across the centre leads to the same place of the row only between the first and the third quarter; opposite `171` of the second quarter stands `c` of the fourth and opposite `171` of the fourth `170` of the second.
+- **On the line of the start lie the heads of the left and the lower figure.**
 
-## Soubory
+## Files
 
-Složka `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/`. Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<složka zobacky>:<tahle složka>`.
+Folder `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/`. The scripts are run from `data/` with `PYTHONPATH=../scripts:<folder zobacky>:<this folder>`.
 
-- Obrázky k postupům: `obr_cara_zacatku.jpg`, `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`, `obr_naproti_trojice.jpg`, `obr_ruce.jpg`.
-- Výřezy a pracovní obrázky: `g02_line_*.jpg` (přímka přes list, oba konce, střed), `g03_centre_*.jpg` (střed s mřížkou, očko růžice), `g04_f49v_column.jpg`, `g04_row_ends.jpg`, `g07_stroke_*.jpg` (tři tahy zvětšené), `g08_band_*.jpg` (pás skenu podél přímky).
-- Skripty a výpisy: `geo.py`; `g01_across.py` (`g01_run.txt`), `g02_start_line.py` (`g02_run.txt`), `g03_centre_grid.py`, `g04_f49v_against_row.py`, `g05_mirror.py` (`g05_run.txt`), `g06_chord_figure.py` (`g06_run.txt`), `g07_strokes_zoom.py`, `g08_trace_along_line.py`, `g09_hands_figure.py` (`g09_run.txt`), `g10_strip_figures.py`.
+- Figures for the procedures: `obr_cara_zacatku.jpg`, `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`, `obr_naproti_trojice.jpg`, `obr_ruce.jpg`.
+- Cut-outs and working figures: `g02_line_*.jpg` (line across the folio, both ends, centre), `g03_centre_*.jpg` (centre with a grid, eye of the rosette), `g04_f49v_column.jpg`, `g04_row_ends.jpg`, `g07_stroke_*.jpg` (three strokes enlarged), `g08_band_*.jpg` (band of the scan along the line).
+- Scripts and printouts: `geo.py`; `g01_across.py` (`g01_run.txt`), `g02_start_line.py` (`g02_run.txt`), `g03_centre_grid.py`, `g04_f49v_against_row.py`, `g05_mirror.py` (`g05_run.txt`), `g06_chord_figure.py` (`g06_run.txt`), `g07_strokes_zoom.py`, `g08_trace_along_line.py`, `g09_hands_figure.py` (`g09_run.txt`), `g10_strip_figures.py`.

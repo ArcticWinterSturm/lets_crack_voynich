@@ -37,9 +37,9 @@ sheet = Image.new("RGB", (width, TOP + height + BOTTOM), (255, 255, 255))
 sheet.paste(strip, (0, TOP))
 pen = ImageDraw.Draw(sheet)
 at = lambda angle: (angle - LOW) * PER_DEGREE
-pen.text((10, 8), "K7: třetí prstenec druhé čtvrtiny rozvinutý ze skenu; pod ním odstavce listu f66r podle nití na znaky před řádky", fill=(0, 0, 0), font=font(30))
-pen.text((10, 46), "fialové svorky: inkoust položky; modré pruhy: odstavec od nitě prvního po nit posledního řádku; svislé čárky: nitě řádků", fill=(0, 0, 0), font=font(26))
-pen.text((10, 80), "červeně: o kolik stupňů se předěl odstavců kryje s mezerou prstence (první dva předěly drží na čtvrt a půl stupni)", fill=(190, 0, 0), font=font(26))
+pen.text((10, 8), "K7: the third ring of the second quarter unrolled from the scan; under it the paragraphs of folio f66r according to the threads to the signs before the lines", fill=(0, 0, 0), font=font(30))
+pen.text((10, 46), "violet brackets: ink of the item; blue bars: a paragraph from the thread of the first to the thread of the last line; vertical ticks: threads of the lines", fill=(0, 0, 0), font=font(26))
+pen.text((10, 80), "red: by how many degrees the break between paragraphs coincides with a gap of the ring (the first two breaks hold within a quarter and half a degree)", fill=(190, 0, 0), font=font(26))
 for item in made.standing("prstenec3"):
     if not (LOW <= item.middle <= HIGH):
         continue
@@ -55,7 +55,7 @@ for name, members in arch.PARAGRAPHS.items():
     pen.rectangle((at(low), base, max(at(high), at(low) + 3), base + 40), fill=(40, 110, 220))
     for number in members:
         pen.line((at(angles[number - 1]), base - 12, at(angles[number - 1]), base + 52), fill=(0, 0, 0), width=2)
-    said = {"P1": "1. odstavec (7 řádků)", "P2": "2. odstavec (6)", "P3": "3. (4)", "o": "znak bez řádku", "P4": "4. (3)", "P5": "5. odstavec (12 řádků)"}[name]
+    said = {"P1": "1st paragraph (7 lines)", "P2": "2nd paragraph (6)", "P3": "3rd (4)", "o": "sign without a line", "P4": "4th (3)", "P5": "5th paragraph (12 lines)"}[name]
     pen.text(((at(low) + at(high)) / 2, base + 74 + (26 if name == "o" else 0)), said, fill=(20, 60, 160), font=font(22), anchor="mm")
 gaps = []
 items = made.standing("prstenec3")
@@ -64,6 +64,6 @@ for one, other in zip(items, items[1:]):
 for before, after in zip(names, names[1:]):
     low, high = angles[arch.PARAGRAPHS[before][-1] - 1], angles[arch.PARAGRAPHS[after][0] - 1]
     best = max((min(high, gap_high) - max(low, gap_low) for gap_low, gap_high in gaps), default=-1)
-    pen.text(((at(low) + at(high)) / 2, base + 150), f"{best:.2f}°".replace(".", ","), fill=(190, 0, 0), font=font(22), anchor="mm")
+    pen.text(((at(low) + at(high)) / 2, base + 150), f"{best:.2f}°", fill=(190, 0, 0), font=font(22), anchor="mm")
 sheet.save(OUT / "obr_k7_odstavce_na_prstenci.jpg", quality=90)
 print(sheet.size)

@@ -1,87 +1,87 @@
-# Oponentura směru „zobáčky a značky“
+# Opponent review of the direction "beaks and marks"
 
-Oponovala jsem čtyři kandidáty z `../poznamky.md`. Všechno jsem přepočítala vlastním kódem (`opp.py` a `o01` až `o13` v téhle složce; z kódu hledající jsem nevzala nic) a na vlastních výřezech ze skenu. Do repozitáře ani do souborů hledající jsem nezapsala nic.
+I opposed four candidates from `../poznamky.md`. I recomputed everything with my own code (`opp.py` and `o01` to `o13` in this folder; I took nothing from the finder's code) and on my own cut-outs from the scan. I wrote nothing into the repository or into the finder's files.
 
-Jedna věta: **jako postup použití nepřežil žádný ze čtyř kandidátů. Z K1 a K3 ale zbylo pozorování, které kontrolu unese: třetí prstenec má proti řadě dvě polohy, nakreslenou a o necelých dvanáct míst po směru hodin (+63°, jeho 172 pod posledním 172 řady), a v jedné z nich stojí pod znakem, kterým kniha nepíše, 13 z jeho 14 značek. Věta „kolo se má číst, jak stojí“ z toho neplyne, spíš opak.**
+One sentence: **none of the four candidates survived as a procedure of use. From K1 and K3, however, an observation remained that bears the check: the third ring has against the row two positions, the drawn one and one a little under twelve places clockwise (+63°, its 172 under the last 172 of the row), and in one of them 13 of its 14 marks stand under a sign with which the book does not write. The sentence "the wheel is to be read as it stands" does not follow from this, rather the opposite.**
 
-## K1. Vysvětlivky k nepsaným znakům řady (kolo se netočí): nepřežil
+## K1. Explanations for the unwritten signs of the row (the wheel does not turn): did not survive
 
-Postup použití to není a závěr „kolo se netočí“ padl vlastní mírou kandidáta. Geometrické jádro drží, oslabené.
+It is not a procedure of use and the conclusion "the wheel does not turn" failed by the candidate's own measure. The geometric core holds, weakened.
 
-1. **Polohy na skenu sedí.** Inkoust značek třetího prstence a znaků řady jsem změřila znovu z narovnaného skenu; s tabulkou úhlů se shoduje na desetiny stupně a střed kola sedí na pár bodů. Čistě pod nepsaným znakem řady stojí šest značek: `o` pod 169 (1. čtvrtina), `l` pod 171 (1.), `k` pod `c` (2.), `sh` pod 171 (3.), `172` pod zobáčkem řady (4.), koncový zobáček pod `c` (4.). Obrázek: `o10_ring3_turned_plus0.0.jpg`.
-2. **Sedm skupin z deseti je šest.** `yf` jsou na skenu dva znaky s mezerou a pod `x` padne jen střed dvojice: `y` stojí před `x`, `f` za ním. Ostatní páry (`o d`, `l o`, `s y`) kandidát počítá prvním znakem; stejně počítané `yf` nevisí. `s` z páru `s y` stojí u pravého okraje 169, ne pod ním. `x` a `vo` nevisí.
-3. **Přeházené kolo to nedá.** Skutečný prstenec 6 až 7 skupin z 10; prstence s položkami nebo mezerami rozdanými znovu (tři způsoby, 400 až 1000 prstenců) obvykle 1 až 2 a stejně nebo víc nejvýš ve 13 z 1000.
-4. **Stojí to na tom, že `x` a `c` patří mezi nepsané znaky.** Jen s číslovanými znaky a zobáčkem visí 4 skupiny z 10 a tolik dá každá sedmá náhodná pětice míst řady.
-5. **Nakreslená poloha není jediná a není nejlepší.** „Jen nakreslená poloha dá 6 a víc“ platí jen ve znění „první značka skupiny, `yf` jako jeden znak“. Když se počítá každá značka zvlášť, je nejlepší poloha +62,5° až +63°: 9 značek ze 14, nakreslená 6. Viz oddíl „Co vyšlo navíc“.
-6. **Opačným směrem to pravidlo není.** Řada má nepsaných znaků 28 (sedm v každé čtvrtině). Pod 7 stojí značka, pod 15 slovo, pod 6 nic. Pod 170 a 172 značka nestojí v žádné čtvrtině; pod 169 stojí po čtvrtinách `o`, okraj `s`, okraj `vo` a `aiin`, pod 171 `l`, `chedaiin`, `sh` a `daro`. Čtenář, který na nepsaný znak narazí, nedostane jednu věc.
-7. **Na listu (T1) je to základní četnost.** Pravidlem, kterým kandidát dostal 6 slov ze 6 („třída, ne tvar“, kus o dvou znacích, dvě písmena zpod znaku), sedí 14 až 15 slov sloupce z 15 na kterýkoli ze čtyř nepsaných znaků. Znaky rozdané mezi slova znovu dají 6 ze 6 obvykle taky. Zbývá jediné celé slovo, `saiin` nad 172, a to na stránce už stojí.
-8. **Opakování po čtvrtinách:** vyčnívá jen sloupec nad 171 (`o` + hradba 4 ze 4; přeházené prstence 1 z 300), a ten je starší nález s vlastními oponenty. Nad `x` stojí `ar` přesně vzato ve 2 čtvrtinách ze 4 (`ar` první čtvrtiny stojí nad `k`). Pod `c 172` a pod 169 je to 3 ze 4 a přeházené prstence to dají ve 4 až 5 % případů. Volné hledání přes všech 17 míst a osm druhů položek najde na skutečných prstencích 3 a 2 sloupce „3 ze 4“, na přeházených obvykle 2.
-9. **Je to táž věc jako „kolo jako tabulka čtená po paprsku“** ze seznamu toho, co nevyšlo, jen zúžená na nepsané znaky. Shody s listem (`x` a `ol`, `dary` pod 169, `ykaly` pod `c`, `saiin` nad 172) jsou tytéž, které na pracovní stránce stojí jako P2 až P5.
-10. **K dešifrování se použít nedá.** Nepsané znaky v textu knihy nejsou, takže prst na ně při čtení nedojde; na listu jich je 7 z 34. Postup neříká, která čtvrtina platí, ani co je výstup.
+1. **The positions on the scan fit.** I measured the ink of the marks of the third ring and of the signs of the row again from the straightened scan; it agrees with the table of angles to tenths of a degree and the centre of the wheel fits to a few points. Cleanly under an unwritten sign of the row there stand six marks: `o` under 169 (1st quarter), `l` under 171 (1st), `k` under `c` (2nd), `sh` under 171 (3rd), `172` under the beak of the row (4th), the final beak under `c` (4th). Figure: `o10_ring3_turned_plus0.0.jpg`.
+2. **Seven groups out of ten is six.** `yf` are on the scan two signs with a gap and under `x` falls only the middle of the pair: `y` stands before `x`, `f` after it. The other pairs (`o d`, `l o`, `s y`) the candidate counts by the first sign; `yf` counted the same way does not hang. The `s` of the pair `s y` stands at the right edge of 169, not under it. `x` and `vo` do not hang.
+3. **The shuffled wheel does not give it.** The real ring 6 to 7 groups out of 10; rings with items or gaps dealt again (three ways, 400 to 1,000 rings) usually 1 to 2 and the same or more at most in 13 out of 1,000.
+4. **It stands on `x` and `c` belonging among the unwritten signs.** With only numbered signs and the beak 4 groups out of 10 hang and that much is given by every seventh random five of places of the row.
+5. **The drawn position is not the only one and not the best.** "Only the drawn position gives 6 and more" holds only in the wording "first mark of a group, `yf` as one sign". When every mark is counted separately, the best position is +62.5° to +63°: 9 marks out of 14, the drawn 6. See the section "What came out in addition".
+6. **In the opposite direction the rule is not there.** The row has 28 unwritten signs (seven in each quarter). Under 7 stands a mark, under 15 a word, under 6 nothing. Under 170 and 172 a mark stands in no quarter; under 169 there stand by quarters `o`, the edge `s`, the edge `vo` and `aiin`, under 171 `l`, `chedaiin`, `sh` and `daro`. A reader who comes upon an unwritten sign does not get one thing.
+7. **On the folio (T1) it is a base frequency.** By the rule by which the candidate got 6 words out of 6 ("class, not shape", a piece of two signs, two letters from under a sign), 14 to 15 words of the column out of 15 fit any of the four unwritten signs. Signs dealt among the words again usually also give 6 out of 6. What remains is a single whole word, `saiin` over 172, and that already stands on the page.
+8. **Repetition by quarters:** only the column over 171 stands out (`o` + gallows 4 out of 4; shuffled rings 1 out of 300), and that is an older finding with its own opponents. Over `x` stands `ar` strictly in 2 quarters out of 4 (the `ar` of the first quarter stands over `k`). Under `c 172` and under 169 it is 3 out of 4 and shuffled rings give it in 4 to 5% of cases. A free search over all 17 places and eight kinds of items finds on the real rings 3 and 2 columns "3 out of 4", on shuffled ones usually 2.
+9. **It is the same thing as "the wheel as a table read along the ray"** from the list of what did not work out, only narrowed to unwritten signs. The matches with the folio (`x` and `ol`, `dary` under 169, `ykaly` under `c`, `saiin` over 172) are the same ones that stand on the working page as P2 to P5.
+10. **It cannot be used for deciphering.** Unwritten signs are not in the text of the book, so a finger does not reach them when reading; on the folio there are 7 of 34. The procedure does not say which quarter holds, nor what the output is.
 
-Co zbylo: značky třetího prstence opravdu stojí pod nepsanými znaky řady (6 čistých z 10, přeházená kola 1 až 2). Je to vlastnost kresby, ne návod.
+What remained: the marks of the third ring really stand under unwritten signs of the row (6 clean out of 10, shuffled wheels 1 to 2). It is a property of the drawing, not an instruction.
 
-## K2. Zobáček s písmenem je šev: nepřežil
+## K2. A beak with a letter is a seam: did not survive
 
-1. **Háček za zobáčkem není ve `vs` a ve `v r` stejný.** Na výřezu (`o03_hooks.jpg`) má první tělo se stočenou patkou jako `s` ve `sos`, druhý rovnou nožku jako `r` v `a r`. Čtení přepisu držím; vlastní zabiják kandidáta tedy nezabral.
-2. **„3 ze 4“ jsou tři různá pravidla.** Písmeno se jednou bere z položky zobáčku (`vs`), jednou za zobáčkem (`v r`), jednou před ním (`o ^`). Jedním pravidlem pro všech šest zobáčků mimo řadu to dá nejvýš 2 ze 6 (přes zobáček: `s`→`a`, `o`→`l`). `r`→`o` šev z T4 není.
-3. **Pro `o` dávají tři zobáčky tři odpovědi:** `o ^ l` (4. prstenec), `^o tchor` (3.), `daro ^ daiin` (konec 3.). Pro `y`, `n`, `l` a `d` zobáček není.
-4. **Kontrola:** šev z T4 stojí přes zobáček u 2 zobáčků ze 6; mezi ostatními sousedy prstenců u 4 ze 105. Prstence s položkami rozdanými znovu dají dva a víc ve 3 případech ze 400, obvykle žádný. Je to tedy víc než náhoda, ale jsou to dvě místa.
-5. **Obě místa mají obyčejnější čtení.** `^s ar` stojí nad `x` první čtvrtiny a nad `x` druhé čtvrtiny stojí slovo `sar`: může to být `sar` psané s mezerou, před ním zobáček, jako `^ saly` na začátku prstence. `o ^ l` je začátek čtvrtého prstence a řada sama začíná `o l`.
-6. **Je to známá věc.** Že `vs` `ar` a `o` `l` jsou sousedé a silné švy, stojí na pracovní stránce („Je kolo tabulka švu?“). Šev `o`→`l` je na prstencích třikrát a zobáček má jednou.
+1. **The hook after the beak is not the same in `vs` and in `v r`.** On the cut-out (`o03_hooks.jpg`) the first has a body with a curled foot like the `s` in `sos`, the second a straight leg like the `r` in `a r`. I hold the reading of the transcription; the candidate's own killer thus did not bite.
+2. **"3 out of 4" are three different rules.** The letter is taken once from the item of the beak (`vs`), once after the beak (`v r`), once before it (`o ^`). With one rule for all six beaks outside the row this gives at most 2 out of 6 (across the beak: `s`→`a`, `o`→`l`). `r`→`o` is not the seam from T4.
+3. **For `o` three beaks give three answers:** `o ^ l` (4th ring), `^o tchor` (3rd), `daro ^ daiin` (end of the 3rd). For `y`, `n`, `l` and `d` there is no beak.
+4. **Check:** the seam from T4 stands across a beak at 2 beaks out of 6; among the other neighbours of the rings at 4 out of 105. Rings with items dealt again give two and more in 3 cases out of 400, usually none. It is thus more than chance, but they are two places.
+5. **Both places have a more ordinary reading.** `^s ar` stands over the `x` of the first quarter and over the `x` of the second quarter stands the word `sar`: it can be `sar` written with a gap, a beak before it, like `^ saly` at the start of a ring. `o ^ l` is the start of the fourth ring and the row itself starts `o l`.
+6. **It is a known thing.** That `vs` `ar` and `o` `l` are neighbours and strong seams stands on the working page ("Is the wheel a table of the seam?"). The seam `o`→`l` is on the rings three times and the beak has it once.
 
-Co zbylo: oba švy, které T4 jmenuje pro `s` a `o`, stojí na kole jednou přes zobáček. Jako materiál k „zobáček odděluje šev“ dvě místa.
+What remained: both seams that T4 names for `s` and `o` stand on the wheel once across a beak. As material for "the beak separates a seam" two places.
 
-## K3. Druhý začátek třetího prstence, 172 pod 172: nepřežil jako čtení řádků, poloha zbyla
+## K3. The second start of the third ring, 172 under 172: did not survive as a reading of lines, the position remained
 
-1. **Znak 195 je 172.** Na výřezu z listu (`o09_sign_195.jpg`) je to tatáž vidlička, bledší.
-2. **Poloha sedí líp, než kandidát hlásil.** Přesně zapadá +63°, ne +63,5°. Viz „Co vyšlo navíc“.
-3. **Řádek u 195 není vybraný znakem.** Stejným „oblečením“ pro všech 32 řádků (hradby jako jeden znak, `-edy` jako `-ey`, koncové `m` jako `l`, znak navíc před prvním slovem) má ze sedmi slov druhého začátku tři (`daiin`, `otchedy`, `otam`), dvě v pořadí. Stejně tolik má řádek 12 se znakem `d`. Řádek se znakem 172 nemá nic. Je to 1 ze 2 a znaky rozdané mezi řádky znovu dají 1 ze 2 v necelé pětině případů.
-4. **Pořadí nesedí na druhý začátek.** Slova stojí v řádku jako `daiin`, `otchedy`, …, `daiin`, `otam`. To je pořadí nakresleného prstence (začátek `daiin … ofchey`, konec `daiin aiin otal`), ne druhého začátku, kde by `ofchey` přišlo až za `otal`. Řádek tedy otočení nepotřebuje.
-5. **`daiin` začíná na listu čtyři řádky z 32** (1, 25, 27, 31).
+1. **The sign 195 is 172.** On the cut-out from the folio (`o09_sign_195.jpg`) it is the same fork, paler.
+2. **The position fits better than the candidate reported.** +63° fits exactly, not +63.5°. See "What came out in addition".
+3. **The line at 195 is not selected by the sign.** With the same "dressing" for all 32 lines (gallows as one sign, `-edy` as `-ey`, final `m` as `l`, an extra sign before the first word), of the seven words of the second start it has three (`daiin`, `otchedy`, `otam`), two in order. The same number is had by line 12 with the sign `d`. A line with the sign 172 has nothing. It is 1 out of 2 and signs dealt among the lines again give 1 out of 2 in less than a fifth of cases.
+4. **The order does not fit the second start.** The words stand in the line as `daiin`, `otchedy`, …, `daiin`, `otam`. That is the order of the drawn ring (start `daiin … ofchey`, end `daiin aiin otal`), not of the second start, where `ofchey` would come only after `otal`. The line thus does not need the turn.
+5. **`daiin` starts on the folio four lines out of 32** (1, 25, 27, 31).
 
-Co zbylo: poloha sama (níž). Čtení řádků z ní ne.
+What remained: the position itself (below). The reading of the lines from it, no.
 
-## K4. Čtvrt kola zpět, začátek třetího prstence pod čtvrtinou s `p`: nepřežil
+## K4. A quarter wheel back, start of the third ring under the quarter with `p`: did not survive
 
-1. **Geometrie sedí:** po otočení o 86,9° zpět leží `daiin otey ofchey` pod čtvrtou čtvrtinou a `vo` pod 169 vpravo.
-2. **Řada má `y` čtyřikrát a `p` na ose dají dvě z nich.** Která platí, vybralo pozorování na jednom řádku.
-3. **Další řádky se znakem `y` nejdou:** 1 ze 4 (řádky 5, 14 a 17 ne). Řádek 14 má týž znak `y` a je psaný s `f` (`pchof`, `sholfordaiin`, `fchedyr`, `ofaram`), první řádek s `p`. Znak tedy půlku kola neříká.
-4. **`p` vpředu a `f` za `p` kolo nepotřebují.** Je to první řádek odstavce, a tam to T4 říká o každém.
-5. **„9 z 9“ stojí na jednom znaku.** `pchchy` nemá na výřezu levou smyčku jako `opaiin` a `p` řady; tvarem je bližší `f` (`o08b_pchchy.jpg`). Pak je to 8 z 9 s jedním `f` v půlce, kde má řada `p`. Přeházené prstence dají 9 z 9 jednou ze 400, 8 z 9 dvanáctkrát ze 400. Nápis středu `ocfhor` míří do čtvrté čtvrtiny. Na pracovní stránce to stojí jako pokus 9.
+1. **The geometry fits:** after a turn by 86.9° back `daiin otey ofchey` lie under the fourth quarter and `vo` under 169 on the right.
+2. **The row has `y` four times and two of them give `p` on the axis.** Which holds was chosen by an observation on one line.
+3. **Other lines with the sign `y` do not go:** 1 out of 4 (lines 5, 14 and 17 not). Line 14 has the same sign `y` and is written with `f` (`pchof`, `sholfordaiin`, `fchedyr`, `ofaram`), the first line with `p`. The sign thus does not say the half of the wheel.
+4. **`p` in front and `f` after `p` do not need the wheel.** It is the first line of a paragraph, and there T4 says it about every one.
+5. **"9 out of 9" stands on one sign.** `pchchy` does not have on the cut-out the left loop like `opaiin` and the `p` of the row; by shape it is closer to `f` (`o08b_pchchy.jpg`). Then it is 8 out of 9 with one `f` in the half where the row has `p`. Shuffled rings give 9 out of 9 once in 400, 8 out of 9 twelve times in 400. The inscription of the centre `ocfhor` points into the fourth quarter. On the working page this stands as experiment 9.
 
-Co zbylo: `f` stojí v položkách prstenců jen v půlce, kde má `f` řada (7 ze 7). Opačně je jisté jen `opaiin`.
+What remained: `f` stands in the items of the rings only in the half where the row has `f` (7 out of 7). The other way round only `opaiin` is certain.
 
-## Co vyšlo navíc: druhá poloha třetího prstence
+## What came out in addition: the second position of the third ring
 
-Tohle je můj nález z oponentury a oponenta neměl.
+This is my finding from the opponent review and the opponent did not have it.
 
-- **+63° po směru hodin** (necelých dvanáct míst): 172 třetího prstence stojí pod posledním 172 řady, jeho koncový zobáček pod 169 na horní ose, `vo` pod `x`, `s y` pod zobáčkem a `x` třetí čtvrtiny, `x` pod `c`, `d` pod zobáčkem a `o` pod 169 druhé čtvrtiny, `y` pod 172. Je to 9 značek ze 14, všechny do šesti desetin stupně. Obrázek: `o10_ring3_turned_plus63.0.jpg`.
-- **Obě polohy se doplňují.** Nakreslená: `o l k sh 172 ^`. Otočená: `d o y s y x vo 172 ^`. Aspoň v jedné visí 13 značek ze 14; nevisí jen `f`. Přeházené prstence, každý se svou nejlepší druhou polohou, obvykle 8 až 9, nejvíc 11 z 300. V méně příznivých zněních (`vo` jako dva znaky, přísnější tolerance) 12 z 15 nebo 13 ze 13 a přeházené stejně nebo víc nejvýš v 6 případech z 200.
-- **Ze čtyř poloh „172 pod 172“ sedí jen tahle,** ta před čarou začátku (ostatní tři 1 až 4 značky ze 14).
-- **Sama o sobě je slabší než nakreslená.** Prstenec přeházený znovu má nějakou polohu s 9 značkami ve 2 % případů, a když se `vo` rozdělí jako `yf`, má jich +63° jen 8 z 15 a tolik má přeházený prstenec běžně. Drží až dohromady s nakreslenou.
-- **V pokusu 5 pracovní stránky je ta poloha jako +60,5°** (hledaná s volností tří stupňů). Tam žádná značka do stupně nesedí a `vo` stojí pod `x`, ne pod zobáčkem řady.
-- V poloze +63° začíná třetí prstenec pod začátkem řady slovy `daiin aiin otal daro`, pak zobáček pod 169, čára začátku a `daiin otey ofchey` pod `r? 170 171 y c 172`.
+- **+63° clockwise** (a little under twelve places): the 172 of the third ring stands under the last 172 of the row, its final beak under 169 on the upper axis, `vo` under `x`, `s y` under the beak and `x` of the third quarter, `x` under `c`, `d` under the beak and `o` under 169 of the second quarter, `y` under 172. It is 9 marks out of 14, all within six tenths of a degree. Figure: `o10_ring3_turned_plus63.0.jpg`.
+- **The two positions complement each other.** The drawn one: `o l k sh 172 ^`. The turned one: `d o y s y x vo 172 ^`. In at least one 13 marks out of 14 hang; only `f` does not hang. Shuffled rings, each with its best second position, usually 8 to 9, at most 11 out of 300. In less favourable wordings (`vo` as two signs, a stricter tolerance) 12 out of 15 or 13 out of 13 and shuffled the same or more at most in 6 cases out of 200.
+- **Of the four positions "172 under 172" only this one fits,** the one before the start line (the other three 1 to 4 marks out of 14).
+- **By itself it is weaker than the drawn one.** A ring shuffled again has some position with 9 marks in 2% of cases, and when `vo` is divided like `yf`, +63° has only 8 out of 15 and that much a shuffled ring commonly has. It holds only together with the drawn one.
+- **In experiment 5 of the working page that position is as +60.5°** (searched with a freedom of three degrees). There no mark fits within a degree and `vo` stands under `x`, not under the beak of the row.
+- In the position +63° the third ring starts under the start of the row with the words `daiin aiin otal daro`, then a beak under 169, the start line and `daiin otey ofchey` under `r? 170 171 y c 172`.
 
-Co z toho neplyne: jak se ty dvě polohy používají. Na sadě jsem to nezkoušela.
+What does not follow from this: how those two positions are used. I did not try it on the set.
 
-## Chyby v kódu, ve čtení a v počítání
+## Errors in the code, in the reading and in the counting
 
-- `yf` se v `h03_hang.py` počítá jako jedna značka, páry `o d`, `l o`, `s y` prvním znakem; odtud 7 místo 6 a „jediná nejlepší poloha“.
-- „Nakreslená poloha je ze všech otočení nejlepší“ platí v jednom znění ze čtyř, která jsem zkusila.
-- „Tři značky (`^o`, 172, `^`) stojí pod `p·169^`, pod zobáčkem a pod `c`, každá do půl stupně“: `vo` stojí 1,1° od středu `p` a 4,4° od středu 169; pod 169 dosáhne jen koncem smyčky.
-- „Pod zobáčkem řady začíná ve třetím prstenci položka ve všech čtyřech čtvrtinách do jednoho stupně“: do stupně začínají `ofchey` a `deeodal`; `yf` začíná 1,5° za ním a `172` 2,3° před ním (pod zobáčkem je jeho střed).
-- „Nad `x` stojí `^s ar`, `sar`, `a r`“: `ar` první čtvrtiny stojí nad `k`.
-- K3: pořadí slov v řádku u 195 je pořadí nakresleného prstence, ne druhého začátku.
-- K4: `pchchy` čtené `p` není na skenu jisté.
-- Zadání: čtvrtý prstenec nezačíná zobáčkem. Za největší mezerou prstence stojí `o`, zobáček je druhý (`o ^ l`); čára začátku je nakreslená v prstencích 1 až 3, ve čtvrtém ji nevidím (`o04_start.jpg`).
-- Potvrzuji opravu pracovní hypotézy: se zobáčkem čtvrtého prstence přesně pod zobáčkem řady stojí jeho `o` pod `r` (1,5° vedle), ne pod `d`.
+- `yf` is counted in `h03_hang.py` as one mark, the pairs `o d`, `l o`, `s y` by the first sign; hence 7 instead of 6 and the "single best position".
+- "The drawn position is the best of all turns" holds in one wording out of the four I tried.
+- "Three marks (`^o`, 172, `^`) stand under `p·169^`, under the beak and under `c`, each within half a degree": `vo` stands 1.1° from the middle of `p` and 4.4° from the middle of 169; under 169 it reaches only with the end of the loop.
+- "Under the beak of the row an item starts in the third ring in all four quarters within one degree": within a degree start `ofchey` and `deeodal`; `yf` starts 1.5° after it and `172` 2.3° before it (under the beak is its middle).
+- "Over `x` stand `^s ar`, `sar`, `a r`": the `ar` of the first quarter stands over `k`.
+- K3: the order of words in the line at 195 is the order of the drawn ring, not of the second start.
+- K4: the `pchchy` read as `p` is not certain on the scan.
+- Assignment: the fourth ring does not start with a beak. After the largest gap of the ring stands `o`, the beak is second (`o ^ l`); the start line is drawn in rings 1 to 3, in the fourth I do not see it (`o04_start.jpg`).
+- I confirm the correction of the working hypothesis: with the beak of the fourth ring exactly under the beak of the row, its `o` stands under `r` (1.5° aside), not under `d`.
 
-## Soubory
+## Files
 
-- Nástroje: `opp.py` (vlastní narovnání prstenců ze skenu, měření inkoustu).
-- K1: `o01_measure.py`, `o02_k1_nulls.py`, `o02b_other_turns.py`, `o02c_best_turn.py`, `o02d_sensitivity.py`, `o02f_other_deals.py`, `o05_k1_leaf.py`, `o11_k1_columns.py`, `o13_example_171.py` a výpisy `*_run.txt`.
+- Tools: `opp.py` (own straightening of the rings from the scan, measuring ink).
+- K1: `o01_measure.py`, `o02_k1_nulls.py`, `o02b_other_turns.py`, `o02c_best_turn.py`, `o02d_sensitivity.py`, `o02f_other_deals.py`, `o05_k1_leaf.py`, `o11_k1_columns.py`, `o13_example_171.py` and printouts `*_run.txt`.
 - K2: `o03_hooks.py`, `o04_start.py`, `o06_k2_beaks.py`, `o06b_seams_listed.py`.
-- K3 a K4: `o02e_172_under_172.py`, `o07_k3_lines.py`, `o08_f_and_p.py`, `o08b_pchchy.py`, `o09_sign_195.py`, `o12_k4_halves.py`.
-- Dvě polohy: `o02g_two_positions.py`, `o02h_two_positions_variants.py`, `o10_turned_picture.py`.
-- Obrázky: `o10_ring3_turned_plus0.0.jpg`, `o10_ring3_turned_plus63.0.jpg`, `o03_hooks.jpg`, `o04_start.jpg`, `o08_f_and_p.jpg`, `o08b_pchchy.jpg`, `o09_sign_195.jpg`, `o13_example_171.jpg`.
+- K3 and K4: `o02e_172_under_172.py`, `o07_k3_lines.py`, `o08_f_and_p.py`, `o08b_pchchy.py`, `o09_sign_195.py`, `o12_k4_halves.py`.
+- Two positions: `o02g_two_positions.py`, `o02h_two_positions_variants.py`, `o10_turned_picture.py`.
+- Figures: `o10_ring3_turned_plus0.0.jpg`, `o10_ring3_turned_plus63.0.jpg`, `o03_hooks.jpg`, `o04_start.jpg`, `o08_f_and_p.jpg`, `o08b_pchchy.jpg`, `o09_sign_195.jpg`, `o13_example_171.jpg`.

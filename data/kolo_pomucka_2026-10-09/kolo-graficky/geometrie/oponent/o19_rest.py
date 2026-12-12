@@ -102,11 +102,11 @@ REACH = 1260
 cut = scan.crop((CX - REACH, CY - REACH, CX + REACH, CY + REACH))
 pen = ImageDraw.Draw(cut)
 drawn = [
-    ("všech šest konců (hledající)", [point for stroke in SEEKER.values() for point in stroke], (230, 0, 126)),
-    ("tah prvního prstence sám", list(SEEKER["ring 1"]), (0, 140, 255)),
-    ("tah řady sám (míří do středu)", list(SEEKER["row"]), (0, 170, 60)),
-    ("tah třetího prstence sám", list(SEEKER["ring 3"]), (255, 140, 0)),
-    ("všech šest konců (oponent)", [point for stroke in OWN.values() for point in stroke], (120, 0, 200)),
+    ("all six ends (finder)", [point for stroke in SEEKER.values() for point in stroke], (230, 0, 126)),
+    ("stroke of the first ring alone", list(SEEKER["ring 1"]), (0, 140, 255)),
+    ("stroke of the row alone (points to the centre)", list(SEEKER["row"]), (0, 170, 60)),
+    ("stroke of the third ring alone", list(SEEKER["ring 3"]), (255, 140, 0)),
+    ("all six ends (opponent)", [point for stroke in OWN.values() for point in stroke], (120, 0, 200)),
 ]
 for label, points, ink in drawn:
     nearest, direction = line_of(points)
@@ -120,8 +120,8 @@ for stroke in SEEKER.values():
 small = cut.resize((1500, 1500), Image.LANCZOS)
 pen = ImageDraw.Draw(small)
 pen.rectangle((0, 0, 1500, 150), fill=(255, 255, 255))
-pen.text((10, 6), "K1: přímka „čárou začátku“ podle toho, které tahy se vezmou. Tři tahy míří každý jinam,", fill=(0, 0, 0), font=font(24))
-pen.text((10, 36), "vzdálený konec v řadě vyjde od 124° do 149° (znaky y až r); f a p rozdělí každá z nich.", fill=(0, 0, 0), font=font(24))
+pen.text((10, 6), "K1: the line \"line of the start\" depending on which strokes are taken. The three strokes each point elsewhere,", fill=(0, 0, 0), font=font(24))
+pen.text((10, 36), "the far end in the row comes out from 124° to 149° (signs y to r); f and p divide each of them.", fill=(0, 0, 0), font=font(24))
 for index, (label, _, ink) in enumerate(drawn):
     pen.line((20 + (index % 3) * 500, 86 + (index // 3) * 30, 70 + (index % 3) * 500, 86 + (index // 3) * 30), fill=ink, width=5)
     pen.text((80 + (index % 3) * 500, 73 + (index // 3) * 30), label, fill=(0, 0, 0), font=font(21))

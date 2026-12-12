@@ -21,7 +21,7 @@ for word, (start, span) in WORDS.items():
     panel.paste(cut, (0, 34))
     panel.paste(mirrored, (cut.width + 30, 34))
     draw = ImageDraw.Draw(panel)
-    draw.text((6, 4), f"{word}  (vlevo jak stojí, vpravo zrcadlově)", fill="black", font=FONT)
+    draw.text((6, 4), f"{word}  (on the left as it stands, on the right mirrored)", fill="black", font=FONT)
     cuts.append(panel)
 page = Image.new("RGB", (max(cut.width for cut in cuts), sum(cut.height for cut in cuts) + 10 * len(cuts)), "white")
 at = 0

@@ -12,10 +12,10 @@ from PIL import ImageFont
 
 PLAIN = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 PLACES = (
-    (312, 250, 150, ("Horní postava, levá ruka: prsty na posledním znaku", "nápisu otardaly (y), zápěstí u konce arkaldy.")),
-    (41, 440, 150, ("Horní postava, pravá ruka: prsty u prvního znaku", "nápisu otodaram (o).")),
-    (128, 250, 160, ("Pravá postava (pěst zprava) a dolní postava (prsty zdola):", "obě ruce u konce nápisu okeely.")),
-    (226, 400, 170, ("Levá postava: ruka u konce okear. Dolní postava (bledě):", "ruka mezi obloukem olkeedal a slovem otodal.")),
+    (312, 250, 150, ("Upper figure, left hand: fingers on the last sign", "of the inscription otardaly (y), wrist at the end of arkaldy.")),
+    (41, 440, 150, ("Upper figure, right hand: fingers at the first sign", "of the inscription otodaram (o).")),
+    (128, 250, 160, ("Right figure (fist from the right) and lower figure (fingers from below):", "both hands at the end of the inscription okeely.")),
+    (226, 400, 170, ("Left figure: hand at the end of okear. Lower figure (pale):", "hand between the arc olkeedal and the word otodal.")),
 )
 SIDE = 780
 
