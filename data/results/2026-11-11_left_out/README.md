@@ -1,29 +1,29 @@
-# `ch` uvnitř slova: slovo se napíše, až když se vynechá (11. 11. 2026)
+# `ch` inside a word: the word is written only when it is left out (11 Nov 2026)
 
 ```toml
 jmeno = "left_out"
 datum = 2026-11-11
-co = "Pro každý znak zvlášť slova, která ho mají uvnitř (ne první, ne poslední, bez lavice): kolik se napíše celých, kolik s tím znakem vynechaným (zbytek jako jedno slovo), kolik jako dva úseky při jedné poloze, kolik s tím znakem přečteným jako něco jiného."
-otazka = "Je `ch` (a `sh`) uvnitř slova kus opsaný z kola jako ostatní znaky, nebo něco přidaného k obyčejnému slovu kola?"
-mira = "Podíl napsaných slov před vynecháním znaku a po něm; `ch` a `sh` proti ostatním znakům týmž kódem."
-nula = "Žádná losovaná. Měřítkem jsou ostatní znaky (`k`, `t`, `e`, `o`, `d`, `l`, `a`, `r`) počítané stejně: kratší slovo se píše snáz u každého znaku."
-kontrola = "Zasazený text ne. `tests/analysis/test_line_ways.py` (`describe_left_out`)."
+co = "For each sign separately, the words that have it inside (not first, not last, without bench): how many are written whole, how many with that sign left out (the rest as one word), how many as two sections at one position, how many with that sign read as something else."
+otazka = "Is `ch` (and `sh`) inside a word a piece copied from the wheel like the other signs, or something added to an ordinary word of the wheel?"
+mira = "Share of written words before the sign is left out and after it; `ch` and `sh` against the other signs by the same code."
+nula = "None drawn. The yardstick is the other signs (`k`, `t`, `e`, `o`, `d`, `l`, `a`, `r`) counted the same way: a shorter word is written more easily for every sign."
+kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (`describe_left_out`)."
 skript = "scripts/analysis/kolo/line_ways.py left_out"
 commit = "4e17b3f2"
 verdikt = "`ch` a `sh` uvnitř slova se nechovají jako opsaný znak: bez nich je zbytek obyčejné slovo kola (čtení se srovnáním, bez losované nuly a bez zasazené kontroly)"
-vysledek = "Čtyři stránky, `12|3|4`, zapojení 1,2,2,0: ze 164 slov s `ch` uvnitř se celých napíše 65 (40 %), bez `ch` 123 (75 %). `sh`: 23 z 58 (40 %) a 39 (67 %). Ostatní znaky: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %, `l` 56 → 67 %, `a` 79 → 72 %. `ch` přečtené jako `ee` napíše 29 %, jako `e` 59 %. Stejný obraz bez f66r, se zapojením 2,2,2,0 a pod `1|23|4`."
+vysledek = "Four pages, `12|3|4`, wiring 1,2,2,0: of 164 words with `ch` inside, 65 (40 %) are written whole, 123 (75 %) without `ch`. `sh`: 23 of 58 (40 %) and 39 (67 %). Other signs: `k` 66 → 70 %, `t` 67 → 69 %, `e` 66 → 72 %, `o` 62 → 60 %, `d` 64 → 72 %, `l` 56 → 67 %, `a` 79 → 72 %. `ch` read as `ee` writes 29 %, as `e` 59 %. The same picture without f66r, with the wiring 2,2,2,0 and under `1|23|4`."
 fakta = ["I308"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
+Only the pages in his reading: f66r, f58r, f49v, f85r1.
 
-## Výsledek
+## Result
 
-Podíl napsaných slov: celé slovo → s tím znakem vynechaným.
+Share of written words: whole word → with that sign left out.
 
-| znak uvnitř | slov | `12|3|4` 1,2,2,0 | bez f66r | zapojení 2,2,2,0 | `1|23|4` 2,2,0,1, obě strany |
+| sign inside | words | `12|3|4` 1,2,2,0 | without f66r | wiring 2,2,2,0 | `1|23|4` 2,2,0,1, both sides |
 |---|---|---|---|---|---|
 | `ch` | 164 | 40 → 75 % | 38 → 75 % | 33 → 66 % | 49 → 79 % |
 | `sh` | 58 | 40 → 67 % | 41 → 66 % | 28 → 69 % | 43 → 71 % |
@@ -35,32 +35,32 @@ Podíl napsaných slov: celé slovo → s tím znakem vynechaným.
 | `l` | 174 | 56 → 67 % | 54 → 66 % | 45 → 56 % | 55 → 72 % |
 | `a` | 441 | 79 → 72 % | 78 → 72 % | 72 → 69 % | 81 → 75 % |
 
-- U `ch` a `sh` přibude 25 až 41 procentních bodů, u ostatních znaků nejvýš 17 a u `o` a `a` nic nebo ubude.
-- Po vynechání `ch` je zbytek stejně dobře napsatelný jako slova bez `k`, `e` nebo `d` (kolem 70 %): je to obyčejné slovo kola.
+- For `ch` and `sh` the gain is 25 to 41 percentage points, for the other signs at most 17, and for `o` and `a` nothing or a loss.
+- After `ch` is left out, the rest is as well writable as words without `k`, `e` or `d` (around 70 %): it is an ordinary word of the wheel.
 
-Vnitřní `ch` přečtené jinak (`12|3|4`, 1,2,2,0, 164 slov): vynecháno 75 %, jako `e` 59 %, jako `o` 45 %, jako `k` 43 %, jako `y` 40 %, jako samo sebe 40 %, jako `ee` 29 %.
+Inner `ch` read otherwise (`12|3|4`, 1,2,2,0, 164 words): left out 75 %, as `e` 59 %, as `o` 45 %, as `k` 43 %, as `y` 40 %, as itself 40 %, as `ee` 29 %.
 
-## Ukázka na slovech
+## Illustration on words
 
-Slova, která se napíšou až bez `ch` (56 různých, 66 v textu): `qok[ch]dy` 4×, `chot[ch]y` 3×, `chok[ch]y` 3×, `chek[ch]y` 2×, `d[ch]eol` 2×, `ok[ch]dy` 2×, dál `ok[ch]ody`, `ke[ch]ody`, `yk[ch]dy`, `otal[ch]al`, `d[ch]ol`, `qot[ch]y`, `op[ch]dy`, `dor[ch]dy`, `lk[ch]edy`. Zbytek je pokaždé slovo, jaké kolo píše běžně: `qokdy`, `okdy`, `okody`, `otalal`, `dol`, `qoty`, `opdy`.
+Words that are written only without `ch` (56 distinct, 66 in the text): `qok[ch]dy` 4×, `chot[ch]y` 3×, `chok[ch]y` 3×, `chek[ch]y` 2×, `d[ch]eol` 2×, `ok[ch]dy` 2×, further `ok[ch]ody`, `ke[ch]ody`, `yk[ch]dy`, `otal[ch]al`, `d[ch]ol`, `qot[ch]y`, `op[ch]dy`, `dor[ch]dy`, `lk[ch]edy`. The rest is each time a word of the kind the wheel writes commonly: `qokdy`, `okdy`, `okody`, `otalal`, `dol`, `qoty`, `opdy`.
 
-## Co to říká (čtení agentky kola)
+## What it says (the wheel agent's reading)
 
-- `ch` uvnitř slova není kus opsaný z kola spolu s okolím. Je to něco přidaného k obyčejnému slovu kola, tak jako lavice s vysokým znakem (`ckh`, `cth`), která je tentýž glyf s vloženým znakem.
-- Staré čtení `ch` = `ee` to nevysvětlí: s ním se napíše nejmíň slov.
-- Dohromady: `ch`, `sh`, `q` a lavice jsou znaky, které text píše často a kolo je jako jednotlivé znaky nenabízí. Řada sedmnácti má naopak šest zvláštních znaků (`v`, `x`, 169v, 170, 171, 172), které text nepíše nikdy.
+- `ch` inside a word is not a piece copied from the wheel together with its surroundings. It is something added to an ordinary word of the wheel, just like the bench gallows (`ckh`, `cth`), which is the same glyph with an inserted sign.
+- The old reading `ch` = `ee` does not explain it: with it the fewest words are written.
+- Taken together: `ch`, `sh`, `q` and the bench are signs that the text writes often and the wheel does not offer them as single signs. The row of seventeen, conversely, has six special signs (`v`, `x`, 169v, 170, 171, 172) that the text never writes.
 
-## Co to neříká
+## What it does not say
 
-- Že je `ch` pokyn. Říká to jen, že slovo kolem něj je obyčejné; co `ch` znamená, z toho neplyne.
-- Zčásti je to totéž jako „kolo má `ch` na sedmi místech“: znak, který je na kole vzácný, se píše hůř a jeho vynechání pomůže víc. Nové je, že zbytek po vynechání je obyčejné slovo a že `ee` ani jiný znak ho nenahradí.
-- Kam se při `ch` kolo pohne: `../2026-11-11_stepped/` pevný krok neukázalo.
-- Rozhodnutí z 1. 11. (`ch` a `sh` jsou znaky kola) tím neměním; čtení textu zůstává.
+- That `ch` is an instruction. It says only that the word around it is ordinary; what `ch` means does not follow from it.
+- In part it is the same as "the wheel has `ch` in seven places": a sign that is rare on the wheel is written worse and leaving it out helps more. New is that the rest after leaving it out is an ordinary word and that neither `ee` nor another sign replaces it.
+- Where the wheel moves at `ch`: `../2026-11-11_stepped/` did not show a fixed step.
+- I do not change the decision of 1 Nov (`ch` and `sh` are signs of the wheel); the reading of the text stands.
 
-## Hypotéza dál (agentka kola)
+## Hypothesis onward (the wheel agent)
 
-Text má sedm glyfů, které kolo jako jednotlivé znaky nedá (`q`, `ch`, `sh`, čtyři lavice), a řada má šest zvláštních znaků, které text nepíše. Jestli písař zvláštní znak pod značkou nepíše jeho tvarem, ale jako `ch`, `sh` nebo `q`, pak se slovo s `ch` napíše při poloze, kde značka leží na zvláštním znaku. Dá se zkusit geometricky: zvláštní znak řady číst jako `ch` a podívat se, která z nikdy nenapsaných slov se napíšou a jestli pokaždé týž zvláštní znak.
+The text has seven glyphs that the wheel does not give as single signs (`q`, `ch`, `sh`, four benches), and the row has six special signs that the text does not write. If the scribe does not write a special sign under the mark in its shape but as `ch`, `sh` or `q`, then a word with `ch` is written at the position where the mark lies on a special sign. It can be tried geometrically: read a special sign of the row as `ch` and see which of the never-written words get written and whether it is always the same special sign.
 
-## Výpisy
+## Printouts
 
 - `left_out_four_pages_run.txt`, `left_out_without_f66r_run.txt`, `left_out_four_pages_wiring_2220_run.txt`, `left_out_four_pages_1_23_4_both_run.txt`

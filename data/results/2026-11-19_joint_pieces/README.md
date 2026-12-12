@@ -3,105 +3,105 @@
 ```toml
 jmeno = "joint_pieces"
 datum = 2026-11-19
-co = "Text rozsekaný na kusy kola (kus = běh znaků jedné položky prstenců 1 až 4, slovo na nejméně kusů) a hypotézy o použití kola zkoušené po kusech: na úhlech, v jednotkách, které přežijí překreslení kola, a jako počet znaků, po kterém se položka řeže."
-otazka = "RemoteFox 19. 11. 2026 (chat agentky kola): „dobre, tak to rozsekej a zkus znova hypotezy“; uprostřed práce: „ted jsme zkouseli s vedlejsim threadem pocitat ze slova nemusi byt presne napsany; pokud to opises, coz musis, ptze nebudes rozrezavat knizku (a nikdo ji nerozrezal), tak to musi fungovat nejak bez presny zavislosti na uhlech“; k počtu: „jo, spis jakoze by ti neco reklo kde to mas rozriznout, ala treti znak zleva“; k čtvrtině: „nemohlo by ho urcovat ve ktery ctvrtine je kolo natoceno? jakoze pokud to dava 1-4 tak to koreluje s kvadrantama a prstencema a tak podobne ne?“; „velmi zajimavy, over a tak dal“"
-mira = "`cut`: kusů na slovo, délky kusů, v kolika položkách kus stojí, nejčastější první, prostřední a poslední kusy. Na úhlech: `thread` (kus končí na paprsku, kde další začíná, nejlepší 1 / 2 / 4 / 8 natočení po 0,5°), `row_marks` a `row_marks_turned` (znak řady pod řezem uvnitř položky prstence 1), `row_piece` (znak řady + kus z jeho paprsku). V jednotkách: `items` (chůze o k položek po prstenci; položka pod položkou při pootočení o celé znaky řady, 68 poloh). Počet: `counts` (po kolikátém znaku se položka řeže, co mimo slovo počet určuje, v bitech), `count_quarters` a `count_purity` (řez proti čtvrtině a prstenci položky), `fixed_seam` (jeden pevný šev na položku, slovo = předek + konec)."
-nula = "`thread`, `row_piece`, `items`: otáčený prstenec s položkami v novém pořadí (30 / 30 a 12 / 120 a 40 kol); `row_marks_turned`: prstenec 1 pootočený o každý jiný 0,5°; `counts`: tentýž sloupec rozdaný znovu uvnitř položky (200); `count_quarters`: čtvrtiny (prstence) rozdané mezi položky (2 000); `count_purity`: čtvrtiny rozdané mezi položky (4 000); `fixed_seam`: jeden šev na položku na náhodném místě (300, u tří dílů 60)."
-kontrola = "Bez zasazeného textu: každé „ne“ je slabé."
+co = "The text chopped into pieces of the wheel (a piece = a run of signs of one item of rings 1 to 4, a word into the fewest pieces) and hypotheses about the use of the wheel tried by pieces: on angles, in units that survive a redrawing of the wheel, and as the number of signs after which an item is cut."
+otazka = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"good, so chop it up and try the hypotheses again\"; in the middle of the work: \"now we tried with the neighbouring thread to count on the words not having to be written exactly; if you copy it, which you must, because you will not be cutting up a book (and nobody cut it up), then it must work somehow without exact dependence on angles\"; about the count: \"yeah, more like something would tell you where you have to cut it, like the third sign from the left\"; about the quarter: \"couldnt it be determined by which quarter the wheel is turned in? like if it gives 1-4 then it correlates with quadrants and rings and so on no?\"; \"very interesting, verify and so on\""
+mira = "`cut`: pieces per word, lengths of pieces, in how many items a piece stands, the most frequent first, middle and last pieces. On angles: `thread` (a piece ends on the ray where the next begins, the best 1 / 2 / 4 / 8 turns by 0.5°), `row_marks` and `row_marks_turned` (the sign of the row under the cut inside an item of ring 1), `row_piece` (a sign of the row + a piece from its ray). In units: `items` (a walk by k items along a ring; item under item at a turn by whole signs of the row, 68 positions). Count: `counts` (after which sign an item is cut, what outside the word determines the count, in bits), `count_quarters` and `count_purity` (the cut against the quarter and ring of the item), `fixed_seam` (one fixed seam per item, word = front + end)."
+nula = "`thread`, `row_piece`, `items`: a rotated ring with the items in a new order (30 / 30 and 12 / 120 and 40 wheels); `row_marks_turned`: ring 1 turned by every other 0.5°; `counts`: the same column dealt anew within an item (200); `count_quarters`: quarters (rings) dealt among items (2,000); `count_purity`: quarters dealt among items (4,000); `fixed_seam`: one seam per item at a random place (300, for three parts 60)."
+kontrola = "Without a planted text: every \"ne\" is weak."
 skript = "scripts/analysis/kolo/joint_pieces.py cut | thread | row_marks | row_marks_turned | row_piece | items | counts | count_quarters | count_purity | fixed_seam"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "rozsekání a místo řezu platí jako popis (slovo 2,07 až 2,25 kusu; hlava položky 3 znaky v 0,51 až 0,54); hypotézy na úhlech ne a podle jeho věty na přesných úhlech postup stát nemůže; v jednotkách položek a 68 poloh ne (slabé); místo řezu neurčuje nic mimo slovo, ani čtvrtina, ani prstenec (slabé ne); jeden pevný šev na položku nepíše víc než náhodné švy, takže „šev je vlastnost položky“ jako postup neobstálo"
-vysledek = "2,25 / 2,07 / 2,15 kusu na slovo (čtyři stránky / A / B), třetina kusů je jeden znak, kusy o 2+ znacích stojí z 0,41 až 0,48 v jediné položce. Nit, řez nad řadou, znak řady + kus: nic nad nulu. Chůze a položka pod položkou: 36 zkoušek, nejlíp dvě 1 ze 40. Hlava položky 3 znaky v 0,53 / 0,51 / 0,54 (všechny řezy stejně 0,22 až 0,24). Čtvrtina = počet 8 z 33 / 7 z 35 / 8 z 37 (rozdané 8,5 až 9,6); čistota 15 z 33 / 17 z 35 / 15 z 37 (rozdané 15,3 / 16,8 / 16,0). Pevný šev: náhodné 0,37 / 0,44 / 0,41 slov, „po 2. znaku“ 0,42 / 0,51 / 0,47, „po 3. znaku“ 0,33 / 0,36 / 0,37."
+vysledek = "2.25 / 2.07 / 2.15 pieces per word (four pages / A / B), a third of the pieces is one sign, pieces of 2+ signs stand in a single item in 0.41 to 0.48. Thread, a cut over the row, a sign of the row + a piece: nothing above the null. Walk and item under item: 36 tests, the best two 1 of 40. The head of an item 3 signs in 0.53 / 0.51 / 0.54 (all cuts equally 0.22 to 0.24). Quarter = count 8 of 33 / 7 of 35 / 8 of 37 (dealt 8.5 to 9.6); purity 15 of 33 / 17 of 35 / 15 of 37 (dealt 15.3 / 16.8 / 16.0). A fixed seam: random 0.37 / 0.44 / 0.41 of words, \"after the 2nd sign\" 0.42 / 0.51 / 0.47, \"after the 3rd sign\" 0.33 / 0.36 / 0.37."
 fakta = ["I348", "I349", "I350", "I351", "I352", "I353"]
 soubory = ["cut_run.txt", "thread_pages_run.txt", "thread_A_run.txt", "row_marks_run.txt", "row_marks_turned_run.txt", "row_piece_pages_run.txt", "items_run.txt", "counts_run.txt", "count_quarters_run.txt", "count_purity_run.txt", "fixed_seam_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 20. 11. 2026)"
+vyplneno = "by hand (write-up, 20 Nov 2026)"
 ```
 
-## Proč
+## Why
 
-Písař opisuje kusy kola. Když se slovo rozseká na co nejméně kusů, z nichž každý je běh znaků uvnitř jedné položky, dají se hypotézy o tom, jak se kolo používá, zkoušet na sousedních kusech: kde na kole leží, jak daleko od sebe, po kolikátém znaku se položka uřízla. Napřed na úhlech, pak (po jeho větě, že kolo si čtenář překreslí a přesné úhly mít nebude) v jednotkách, které kopie zachová: pořadí položek a pootočení o celé znaky řady, a nakonec jako počet znaků. Text: jeho čtyři stránky (f66r, f58r, f49v, f85r1 v jeho čtení), zbytek rukopisu v přepisu ZL po jazycích A a B. Lavice s vysokým znakem je čtená jako holý vysoký znak.
+The scribe copies pieces of the wheel. When a word is chopped into the fewest pieces, each of which is a run of signs inside one item, hypotheses about how the wheel is used can be tested on neighbouring pieces: where on the wheel they lie, how far apart, after which sign an item was cut. First on angles, then (after his sentence that the reader redraws the wheel and will not have exact angles) in units that a copy preserves: the order of items and a turn by whole signs of the row, and finally as a count of signs. Text: his four pages (f66r, f58r, f49v, f85r1 in his reading), the rest of the manuscript in the ZL transcription by languages A and B. A bench gallows is read as a bare gallows.
 
-> !! (RemoteFox, 19. 11. 2026 19:32, chat agentky kola) „neni to chyba, jen vec co je takova prakticka a musime ji brat v uvahu, kola imho porad rotuji, ale nejak se to musi pouzivat zpusobem co dovoluje priblizny prekresleni“
+> !! (RemoteFox, 19 Nov 2026 19:32, the wheel agent's chat) "it is not a bug, just a thing that is practical and we have to take it into account, wheels imho still rotate, but it must somehow be used in a way that allows approximate redrawing"
 
-## Co vyšlo
+## What came out
 
-**Výsledek:** rozsekání a místo řezu platí jako popis; všechny hypotézy, kde na kole kusy leží (úhly, pořadí položek, 68 poloh), ne (slabé, bez zasazeného textu); místo řezu je ve slově vidět, ale nic mimo slovo ho neurčuje a pevný šev na položku text nepíše.
+**Result:** the chopping and the place of the cut hold as a description; all hypotheses about where on the wheel the pieces lie (angles, order of items, 68 positions) ne (weak, without a planted text); the place of the cut is visible in a word, but nothing outside the word determines it, and a fixed seam per item the text does not write.
 
-### Rozsekání (`cut_run.txt`)
+### Chopping (`cut_run.txt`)
 
-| | čtyři stránky | jazyk A | jazyk B |
+| | four pages | language A | language B |
 |---|---|---|---|
-| slov | 1 137 | 11 337 | 23 188 |
-| kusů na slovo | 2,25 | 2,07 | 2,15 |
-| slov o 1 / 2 / 3 / 4 kusech | 0,20 / 0,43 / 0,29 / 0,06 | 0,27 / 0,47 / 0,20 / 0,05 | 0,21 / 0,49 / 0,25 / 0,04 |
-| kusů o 1 / 2 / 3 / 4 znacích | 0,36 / 0,33 / 0,19 / 0,08 | 0,41 / 0,32 / 0,17 / 0,06 | 0,35 / 0,33 / 0,18 / 0,10 |
-| kusy o 2+ znacích v jediné položce | 0,44 | 0,48 | 0,41 |
+| words | 1,137 | 11,337 | 23,188 |
+| pieces per word | 2.25 | 2.07 | 2.15 |
+| words of 1 / 2 / 3 / 4 pieces | 0.20 / 0.43 / 0.29 / 0.06 | 0.27 / 0.47 / 0.20 / 0.05 | 0.21 / 0.49 / 0.25 / 0.04 |
+| pieces of 1 / 2 / 3 / 4 signs | 0.36 / 0.33 / 0.19 / 0.08 | 0.41 / 0.32 / 0.17 / 0.06 | 0.35 / 0.33 / 0.18 / 0.10 |
+| pieces of 2+ signs in a single item | 0.44 | 0.48 | 0.41 |
 
-První kus slova je nejčastěji jeden znak (čtyři stránky `ch` 142, `sh` 100, `q` 68, `o` 50, `y` 47, pak `qok` 37, `d` 33), poslední krátký konec (`dy` 128, `y` 79, `ol` 48, `ar` 40, `aiin` 38, `or` 37). Příklady rozsekání: `qok·eeody` (f66r ř. 5), `ot·ched·y`, `q·oke·dy`, `ch·eol`.
+The first piece of a word is most often one sign (four pages `ch` 142, `sh` 100, `q` 68, `o` 50, `y` 47, then `qok` 37, `d` 33), the last a short ending (`dy` 128, `y` 79, `ol` 48, `ar` 40, `aiin` 38, `or` 37). Examples of chopping: `qok·eeody` (f66r line 5), `ot·ched·y`, `q·oke·dy`, `ch·eol`.
 
-### Na úhlech
+### On angles
 
-- **Nit** (`thread_pages_run.txt`, `thread_A_run.txt`): sousední kusy o 2+ znacích uvnitř slova a přes mezeru, první končí na paprsku, kde druhý začíná, na prstencích 1, 3, 4 (i týž prstenec), 1 až 8 nejlepších natočení. Čtyři stránky: nejlíp 2 ze 30 kol s položkami v novém pořadí (`3 > 1` uvnitř slova a `4 > 3` při čtyřech natočeních, `4 > 1` přes mezeru 3 ze 30); jazyk A nejlíp 8 ze 30. Jazyk B se nepouštěl.
-- **Řez nad znakem řady** (`row_marks_run.txt`, `row_marks_turned_run.txt`): řezy uvnitř položky prstence 1 (čtyři stránky 328 řezů na 47 místech, A 2 700 na 57, B 5 451 na 65). Nad zobáčky `v`, `x` řez nikdy (čtyři stránky 0 z 328, A 17 z 2 700, B 11 z 5 451), ale při jiném pootočení prstence 1 je to tak u 68 ze 719 pootočení. Nad zvláštním znakem řady vůbec (`v`, `x`, 169v až 172) 0,14 / 0,13 / 0,16 řezů proti 0,25 všech míst, kde jde položka prstence 1 říznout; číslované znaky samy 45 řezů proti 63,7 u jiných pootočení (250 ze 719 stejně málo). Nad `d` 39 řezů proti 7,8 (31 ze 719 pootočení stejně), nese to jediný řez `qok|ar`.
-- **Znak řady + kus z jeho paprsku** (`row_piece_pages_run.txt`, čtyři stránky): slovo začíná jedním znakem řady a další kus začíná na paprsku kopie toho znaku (nebo kus končí na paprsku znaku za ním). Prstenec 1 v nakreslené poloze 9 ze 149 (pootočený v průměru 8), 6 z 96 (5); prstenec 3 nejlíp 1 ze 30 jen u „kus + znak“ (51 ze 117 proti 42).
+- **Thread** (`thread_pages_run.txt`, `thread_A_run.txt`): neighbouring pieces of 2+ signs inside a word and across a space, the first ends on the ray where the second begins, on rings 1, 3, 4 (also the same ring), 1 to 8 best turns. Four pages: the best 2 of 30 wheels with items in a new order (`3 > 1` inside a word and `4 > 3` with four turns, `4 > 1` across a space 3 of 30); language A the best 8 of 30. Language B was not run.
+- **A cut over a sign of the row** (`row_marks_run.txt`, `row_marks_turned_run.txt`): cuts inside an item of ring 1 (four pages 328 cuts in 47 places, A 2,700 in 57, B 5,451 in 65). Over the beaks `v`, `x` a cut never (four pages 0 of 328, A 17 of 2,700, B 11 of 5,451), but at another turn of ring 1 it is so for 68 of 719 turns. Over a special sign of the row at all (`v`, `x`, 169v to 172) 0.14 / 0.13 / 0.16 of cuts against 0.25 of all places where an item of ring 1 can be cut; numbered signs alone 45 cuts against 63.7 for other turns (250 of 719 equally few). Over `d` 39 cuts against 7.8 (31 of 719 turns equally), it is carried by the single cut `qok|ar`.
+- **A sign of the row + a piece from its ray** (`row_piece_pages_run.txt`, four pages): a word begins with one sign of the row and the next piece begins on the ray of a copy of that sign (or a piece ends on the ray of the sign after it). Ring 1 in the drawn position 9 of 149 (turned on average 8), 6 of 96 (5); ring 3 the best 1 of 30 only for "piece + sign" (51 of 117 against 42).
 
-Podle jeho věty (rámeček nahoře) postup na přesných úhlech stát nemůže; „ne“ tady je hlavně potvrzení, že úhly nečtou nic.
+By his sentence (the box above) a procedure cannot stand on exact angles; the "ne" here is mainly a confirmation that angles read nothing.
 
-### V jednotkách položek a 68 poloh (`items_run.txt`)
+### In units of items and 68 positions (`items_run.txt`)
 
-Sousední kusy o 2+ znacích stojící nejvýš ve třech položkách (čtyři stránky 172 dvojic uvnitř slova a 180 přes mezeru, A 1 275 a 2 272, B 2 420 a 3 643).
+Neighbouring pieces of 2+ signs standing in at most three items (four pages 172 pairs inside a word and 180 across a space, A 1,275 and 2,272, B 2,420 and 3,643).
 
-- **Chůze:** další kus je z položky o k dál po témž prstenci (k = −3 až +3): nad 120 pořadími jen prstenec 4 o jednu položku (A přes mezeru k −1: 11 proti 0, B uvnitř slova k +1: 8 proti 0), pár kusů; sousední položky prstence 4 přes šev jsou známé z I327 a I328.
-- **Položka pod položkou:** další kus z položky jiného prstence, která leží nad týmiž znaky řady při některém z 68 pootočení (o celé znaky řady); 36 zkoušek (6 dvojic prstenců × uvnitř slova a přes mezeru × 3 texty), nejlíp dvakrát 1 ze 40 (B `3 > 4` uvnitř slova i přes mezeru).
+- **Walk:** the next piece is from an item k further along the same ring (k = −3 to +3): over 120 orders only ring 4 by one item (A across a space k −1: 11 against 0, B inside a word k +1: 8 against 0), a few pieces; neighbouring items of ring 4 across a seam are known from I327 and I328.
+- **Item under item:** the next piece from an item of another ring that lies over the same signs of the row at some of the 68 turns (by whole signs of the row); 36 tests (6 pairs of rings × inside a word and across a space × 3 texts), the best twice 1 of 40 (B `3 > 4` inside a word and across a space).
 
-### Počet: kde se položka řeže (`counts_run.txt`)
+### Count: where an item is cut (`counts_run.txt`)
 
-Kusy o 2+ znacích stojící v jediné položce: hlava = prvních n znaků položky, ocas = položka od n-tého znaku.
+Pieces of 2+ signs standing in a single item: the head = the first n signs of an item, the tail = the item from the n-th sign.
 
-| | čtyři stránky | jazyk A | jazyk B |
+| | four pages | language A | language B |
 |---|---|---|---|
-| hlav / ocasů | 238 / 359 | 1 655 / 3 739 | 5 644 / 5 429 |
-| hlava má 3 znaky | 0,53 (všechny řezy stejně 0,24) | 0,51 (0,24) | 0,54 (0,22) |
-| hlava má 2 nebo 3 znaky | 0,89 | 0,91 | 0,80 |
-| ocas má 2 nebo 3 znaky | 0,79 | 0,88 | 0,82 |
+| heads / tails | 238 / 359 | 1,655 / 3,739 | 5,644 / 5,429 |
+| the head has 3 signs | 0.53 (all cuts equally 0.24) | 0.51 (0.24) | 0.54 (0.22) |
+| the head has 2 or 3 signs | 0.89 | 0.91 | 0.80 |
+| the tail has 2 or 3 signs | 0.79 | 0.88 | 0.82 |
 
-Položka má jedno převládající místo řezu a platí pro hlavu i ocas: `qok|ar`, `pch|chy`, `ok|eey`, `op|aiin`, `dai|ir`, `yt|y` (výjimky v B `qo|kar` 348 a `qoka|r` 350 vedle `qok|ar` 749). Co ubere nejistotu počtu (bity, v závorce týž sloupec rozdaný uvnitř položky):
+An item has one prevailing place of the cut and it holds for the head and the tail: `qok|ar`, `pch|chy`, `ok|eey`, `op|aiin`, `dai|ir`, `yt|y` (exceptions in B `qo|kar` 348 and `qoka|r` 350 beside `qok|ar` 749). What reduces the uncertainty of the count (bits, in brackets the same column dealt within an item):
 
-- konec předchozího slova: A 0,050 a 0,038 (0,050 a 0,033), B 0,025 a 0,028 (0,022 a 0,023; 9 a 5 z 200 stejně vysoko), hlava a ocas; prakticky nic;
-- první slovo řádku, místo v řádku: nic;
-- kus vedle ve slově (za hlavou 0,39 až 0,50 bitu, před ocasem 0,26 až 0,30) a první znak slova u ocasu: hodně, ale je to pravopis téhož slova (kruh), ne nastavení.
+- the end of the previous word: A 0.050 and 0.038 (0.050 and 0.033), B 0.025 and 0.028 (0.022 and 0.023; 9 and 5 of 200 equally high), head and tail; practically nothing;
+- the first word of a line, the place in a line: nothing;
+- the piece beside in the word (after the head 0.39 to 0.50 bit, before the tail 0.26 to 0.30) and the first sign of the word for the tail: a lot, but it is the spelling of the same word (a circle), not a setting.
 
-### Řez proti čtvrtině a prstenci (`count_quarters_run.txt`, `count_purity_run.txt`)
+### The cut against the quarter and the ring (`count_quarters_run.txt`, `count_purity_run.txt`)
 
-- „Řez po n-tém znaku = číslo čtvrtiny položky“: 8 z 33 / 7 z 35 / 8 z 37 položek, čtvrtiny rozdané mezi položky 8,5 / 8,9 / 9,6. Ne.
-- „n = číslo prstence“: čtyři stránky 13 z 33 (rozdané 8,9; 75 z 2 000 stejně), A 8 z 35 (7,3), B 11 z 37 (8,8). Ne.
-- Čistota (pro každou čtvrtinu nejčastější počet, při jakémkoli přiřazení čtvrtina → počet, tedy nic vybraného po prohlédnutí): po položkách 15 z 33 / 17 z 35 / 15 z 37, rozdané 15,3 / 16,8 / 16,0. Po řezech jen v B s půlkami 13|24 47 ze 4 000, a s `ch`/`sh` jako dvěma tahy 4 000 ze 4 000: nese to pár častých položek. Vzor 2–3–2–3 po čtvrtinách, který byl vidět po prohlédnutí, tím padá.
-- Volba řezu u položek s víc řezy (`qokar`, `lkeeol`, `tchor`, `oteeody`, `sheky`) na `p`/`f` v řádku nezávisí.
+- "A cut after the n-th sign = the number of the quarter of the item": 8 of 33 / 7 of 35 / 8 of 37 items, quarters dealt among items 8.5 / 8.9 / 9.6. Ne.
+- "n = the number of the ring": four pages 13 of 33 (dealt 8.9; 75 of 2,000 equally), A 8 of 35 (7.3), B 11 of 37 (8.8). Ne.
+- Purity (for each quarter the most frequent count, under any assignment quarter → count, i.e. nothing selected after looking): by items 15 of 33 / 17 of 35 / 15 of 37, dealt 15.3 / 16.8 / 16.0. By cuts only in B with halves 13|24 47 of 4,000, and with `ch`/`sh` as two strokes 4,000 of 4,000: carried by a few frequent items. The pattern 2–3–2–3 by quarters, which was seen after looking, falls with it.
+- The choice of a cut for items with more cuts (`qokar`, `lkeeol`, `tchor`, `oteeody`, `sheky`) does not depend on `p`/`f` in the line.
 
-### Jeden pevný šev na položku (`fixed_seam_run.txt`)
+### One fixed seam per item (`fixed_seam_run.txt`)
 
-Každá položka kola je předek a konec s jedním pevným švem; slovo je položka, předek, konec, nebo předek + konec. Podíl napsaných slov:
+Every item of the wheel is a front and an end with one fixed seam; a word is an item, a front, an end, or a front + an end. The share of written words:
 
-| šev | čtyři stránky | jazyk A | jazyk B |
+| seam | four pages | language A | language B |
 |---|---|---|---|
-| bez švu (jen celé položky) | 0,194 | 0,248 | 0,201 |
-| náhodný šev na položku (průměr) | 0,369 | 0,441 | 0,412 |
-| po 2. znaku | 0,416 (30 z 300 náhodných stejně) | 0,505 (35) | 0,468 (18) |
-| po 3. znaku | 0,325 (265) | 0,358 (296) | 0,368 (278) |
-| uprostřed (delší předek) | 0,451 (0) | 0,520 (17) | 0,487 (5) |
-| šev, který text ukazuje nejčastěji | 0,358 | 0,492 | 0,442 |
-| se třemi díly: po 2. znaku / náhodné | 0,688 / 0,603 | 0,707 / 0,643 | 0,759 / 0,637 |
+| without a seam (only whole items) | 0.194 | 0.248 | 0.201 |
+| a random seam per item (mean) | 0.369 | 0.441 | 0.412 |
+| after the 2nd sign | 0.416 (30 of 300 random equally) | 0.505 (35) | 0.468 (18) |
+| after the 3rd sign | 0.325 (265) | 0.358 (296) | 0.368 (278) |
+| in the middle (a longer front) | 0.451 (0) | 0.520 (17) | 0.487 (5) |
+| the seam that the text shows most often | 0.358 | 0.492 | 0.442 |
+| with three parts: after the 2nd sign / random | 0.688 / 0.603 | 0.707 / 0.643 | 0.759 / 0.637 |
 
-Žádné jednoduché pravidlo švu nepíše o moc víc než švy položené náhodně a „po 3. znaku“ píše méně. Čtení agentky kola z 19. 11. 20:19, že místo řezu je vlastnost položky (předek | konec) a proměnné je jen to, který předek se spojí s kterým koncem, tím jako postup neobstálo: „3 znaky zleva“ popisuje kusy po rozsekání, text to dopředu nepíše. Nenapsaná slova jsou pořád tatáž: `ch` + konec (`chol`, `chor`, `chy`, `chey`), `-edy` (`qokeedy`, `qokedy`), `qot-`.
+No simple rule of the seam writes much more than seams placed randomly, and "after the 3rd sign" writes less. The wheel agent's reading of 19 Nov 20:19, that the place of the cut is a property of the item (front | end) and only which front joins which end is variable, thereby did not hold as a procedure: "3 signs from the left" describes the pieces after chopping, the text does not write it forward. The unwritten words are still the same: `ch` + an end (`chol`, `chor`, `chy`, `chey`), `-edy` (`qokeedy`, `qokedy`), `qot-`.
 
-**Meze:** bez zasazeného textu; rozsekání je jedno (nejméně kusů, pak nejdelší kusy) a kus může stát na víc místech kola, u měr se berou jen kusy s jediným nebo nejvýš třemi místy; nit a řez nad řadou na úhlech po 0,5° (přesnost, kterou překreslená kopie nemá); `thread` na jazyku B nepuštěný; počty v bitech jsou malé a rozdání uvnitř položky je jediná nula.
+**Limits:** without a planted text; the chopping is one (the fewest pieces, then the longest pieces) and a piece can stand in more places of the wheel, for the measures only pieces with a single or at most three places are taken; thread and a cut over the row on angles by 0.5° (a precision that a redrawn copy does not have); `thread` not run on language B; the counts in bits are small and dealing within an item is the only null.
 
-**Soubory:** `cut_run.txt`, `thread_pages_run.txt`, `thread_A_run.txt`, `row_marks_run.txt`, `row_marks_turned_run.txt`, `row_piece_pages_run.txt`, `items_run.txt`, `counts_run.txt`, `count_quarters_run.txt`, `count_purity_run.txt`, `fixed_seam_run.txt`.
+**Files:** `cut_run.txt`, `thread_pages_run.txt`, `thread_A_run.txt`, `row_marks_run.txt`, `row_marks_turned_run.txt`, `row_piece_pages_run.txt`, `items_run.txt`, `counts_run.txt`, `count_quarters_run.txt`, `count_purity_run.txt`, `fixed_seam_run.txt`.
 
-Sondy proběhly 19. 11. mimo repo (`pieces.py`, `pieces_marks_turn.py`, `pieces_row.py`, `pieces_items.py`, `counts.py`, `counts_quarters.py`, `counts_verify.py`, `seams.py`); skript v repu dává tatáž čísla, výpisy jsou shodné do znaku s jednou výjimkou: řádek „over a special sign of the row“ v `row_marks_run.txt` sonda počítala jen z `v` a `x`, protože číslované znaky řady jmenovala `169v`…`172`, kdežto kolo je má jako `@169;v`…`@172;`; v repu je opravené (0,14 / 0,13 / 0,16 řezů proti 0,25 míst místo 0,00 / 0,01 / 0,00 proti 0,08).
+The probes were run on 19 Nov outside the repo (`pieces.py`, `pieces_marks_turn.py`, `pieces_row.py`, `pieces_items.py`, `counts.py`, `counts_quarters.py`, `counts_verify.py`, `seams.py`); the script in the repo gives the same numbers, the printouts are identical to the character with one exception: the row "over a special sign of the row" in `row_marks_run.txt` the probe counted only from `v` and `x`, because it named the numbered signs of the row `169v`…`172`, whereas the wheel has them as `@169;v`…`@172;`; in the repo it is fixed (0.14 / 0.13 / 0.16 of cuts against 0.25 of places instead of 0.00 / 0.01 / 0.00 against 0.08).
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/joint_pieces.py cut

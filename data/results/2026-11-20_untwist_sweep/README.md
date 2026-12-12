@@ -3,51 +3,51 @@
 ```toml
 jmeno = "untwist_sweep"
 datum = 2026-11-20
-co = "Každé pravidlo otočného kola s viditelným pootočením a každý řez slova bez pravidla, odtočené na místa řady bez předpokladu o pořadí abecedy a souzené baterií testů (rodina pro pool)"
-otazka = "Rodiny reader_sweep, state_sweep a state_more soudily pravidlo věrohodností učené tabulky s abecedou na řadě popořadě: zamíchanou abecedu neviděly a žádný text nevydaly. Vypadne z rukopisu pod některým pravidlem latina, když se pořadí abecedy nepředpokládá a čtení soudí baterie?"
-mira = "Pod pravidlem, jehož pootočení je vidět v napsaném (state_sweep, state_more, skryté 0), stojí symbol na jednom řádku tabulky a místo řady = řádek symbolu − pootočení. Hledá se řádek každého symbolu (šplhání z 20 startů, míra bigram latiny přes písmena míst + kanál homofonů; untwist.py). Co stojí aspoň 0,15 bitu na symbol nad lepší ze dvou nul, a první kus každého dílu vždy, jde přes box.battery.decrypt.measure (testy A, C, d1, d2, E) a ukládá se přečtená latinka."
-nula = "Slova každého řádku v jiném pořadí (pootočení přepočítané z přeházených slov), dvakrát; v baterii slova řádku v jiném pořadí (`words`, tři nuly, v kontrole kandidátů šest)."
-kontrola = "Každý kus má vlastní latinu položenou na řadu v tajném náhodném pořadí a zapsanou týmž pravidlem; soudí se jen kusy, kde se vrátilo aspoň 0,9 písmen. V každém dílu jde první kus i se zasazenou latinou celou cestou přes baterii; ověřovací běh na čtyřech strojích dal stejná čísla i text. tests/analysis/test_untwist.py, test_untwist_sweep.py"
+co = "Every rule of the rotating wheel with a visible turn and every cut of a word without a rule, untwisted to places of the row without an assumption about the order of the alphabet and judged by a battery of tests (a family for the pool)"
+otazka = "The families reader_sweep, state_sweep and state_more judged a rule by the likelihood of a learned table with the alphabet on the row in order: a shuffled alphabet they did not see and they put out no text. Does Latin come out of the manuscript under some rule when the order of the alphabet is not assumed and the reading is judged by a battery?"
+mira = "Under a rule whose turn is visible in what is written (state_sweep, state_more, hidden 0) a symbol stands on one row of the table and the place of the row = the row of the symbol − the turn. The row of each symbol is searched (climbing from 20 starts, the measure a Latin bigram over the letters of the places + a channel of homophones; untwist.py). What stands at least 0.15 bit per symbol over the better of two nulls, and the first piece of each part always, goes through box.battery.decrypt.measure (tests A, C, d1, d2, E) and the read Latin text is saved."
+nula = "The words of each line in another order (the turn recomputed from the shuffled words), twice; in the battery the words of a line in another order (`words`, three nulls, six in the check of the candidates)."
+kontrola = "Every piece has its own Latin laid on the row in a secret random order and written by the same rule; only pieces where at least 0.9 of letters came back are judged. In every part the first piece goes with its planted Latin the whole way through the battery; a verification run on four machines gave the same numbers and text. tests/analysis/test_untwist.py, test_untwist_sweep.py"
 skript = "scripts/analysis/slovo/untwist_sweep.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: žádné pravidlo s viditelným pootočením nedá z rukopisu latinu, ani když se pořadí abecedy na řadě nepředpokládá; u kusů, které prošly baterií, leží ve slovech latinského slovníku nejvýš 0,49 písmen (medián 0,33), u zasazené latiny 0,56 až 0,74"
-vysledek = "33 652 kusů, zasazená latina zpátky u 21 466; baterií prošlo 799, z toho 313 souzených: písmena ve slovech slovníku medián 0,334, nejvíc 0,487; text nad lepší z nul nejvíc +0,263 bitu na symbol, medián +0,003."
+vysledek = "33,652 pieces, planted Latin back for 21,466; 799 passed the battery, of them 313 judged: letters in words of the dictionary median 0.334, the most 0.487; the text over the better of the nulls the most +0.263 bit per symbol, median +0.003."
 fakta = ["I359"]
 soubory = ["untwist_sweep_run.txt", "candidates_run.txt", "probe_run.txt", "probe.json"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 20. 11. 2026)"
+vyplneno = "by hand (write-up, 20 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 20. 11. 2026 (chat agentky kola): „mno ale od toho mame nejaky ty gradient descent baterie testu a dalsi veci co umi vystupy odprehazet ne?“; „jak doprdele poznate ze jste neco nasly nebo ne?“; „jakoze k cemu je teda cely beh toho co ted resi pool?“; „tohle zapis do skillu jakoze se ma pouzivat pokazdy kdyz zkousime neco bruteforcovat tve. napis controlleru at vsechno z poolu vyhodi a pak se zkoordinuj s controllerem a druhou agentkou at se ty veci ze vcera a dneska daj do poolu znova s timhle“.
+**Question.** RemoteFox 20 Nov 2026 (the wheel agent's chat): "well but that's what we have those gradient descent batteries of tests and other things that can shuffle the outputs back, no?"; "how the fuck do you tell that you have found something or not?"; "like what is the whole run of what the pool is solving now even for?"; "write this into the skill, like that it should be used every time we try to brute force something of yours. write to the controller to throw everything out of the pool and then coordinate with the controller and the other agent so that the things from yesterday and today go into the pool again with this".
 
-**Verdikt: ne.** Osm stránek (čtyři jeho čtení, čtyři ZL), latina, 601 dílů, 297 jádro-hodin.
+**Verdict: ne.** Eight pages (four his reading, four ZL), Latin, 601 parts, 297 core-hours.
 
-| řez slova | kusů | zasazená latina zpátky (≥ 0,9) |
+| cut of a word | pieces | planted Latin back (≥ 0.9) |
 |---|---|---|
-| `core` | 9 761 | 8 453 |
-| `front` | 9 761 | 8 433 |
-| `start,end` | 3 457 | 1 021 |
-| `high,end` | 3 457 | 1 013 |
-| `front,ending` | 2 305 | 739 |
-| `core,ending` | 2 305 | 765 |
+| `core` | 9,761 | 8,453 |
+| `front` | 9,761 | 8,433 |
+| `start,end` | 3,457 | 1,021 |
+| `high,end` | 3,457 | 1,013 |
+| `front,ending` | 2,305 | 739 |
+| `core,ending` | 2,305 | 765 |
 | `start` | 833 | 376 |
 | `high` | 833 | 355 |
 | `piece` | 833 | 310 |
-| 106 schémat `reader_sweep` bez pravidla (`cut:`) | 106 | 0 |
-| `unit` bez pravidla | 1 | 1 |
+| 106 schemes of `reader_sweep` without a rule (`cut:`) | 106 | 0 |
+| `unit` without a rule | 1 | 1 |
 
-- **Pravidla.** Text stojí nad lepší ze svých dvou nul nejvíc o +0,263 bitu na symbol (`start,end one.sum.line.8@a+one.sum.line.8@b`), 81 kusů o 0,15 a víc; zasazená latina stojí o 0,3 až 0,4. Baterie z těch kusů čte směs písmen: písmena ve slovech slovníku (test E) nejvýš 0,487, medián 0,334, stejně jako u nul.
-- **Kontrola kandidáta** (`candidates_run.txt`, šest nul, hodnoty nul vypsané): `front,ending one.sum.page.6@a+one.sum.page.6@b`: test C (bity latiny na písmeno) text −4,469, nuly −4,74 až −4,77, tedy pořadí slov pod pravidlem něco nese; ale test E text 0,418, nuly 0,39 až 0,45, slova z toho nejsou („ter ii uocem as un c a te lu a ui caue do n i de…“). Zasazená latina v témž řezu a pravidle: písmena zpátky 1,000, E 0,737 proti nulám 0,45, čte „in hoc libro contenta cui liber dici tur secretum secretorum…“.
-- **Past dvou symbolů.** U 106 schémat `cut:` bez pravidla dává baterie 0,55 až 0,61 písmen ve slovech slovníku a čte řady krátkých latinských slov („p et usi com ope mel o di rum…“). Není to čtení: slova řádku v jiném pořadí dají totéž (`cut:Pbt|Baicy none`: text 0,560, nuly 0,528 až 0,576), zasazená latina se v těch řezech nevrátí vůbec (0,006 až 0,19 písmen) a její „čtení“ vypadá stejně (0,546). Dva symboly na slovo se přiřadí souhlásce a samohlásce a slovník v té řadě najde krátká slova vždy. Test E je u řezů o dvou symbolech bez nul k ničemu.
+- **Rules.** The text stands over the better of its two nulls the most by +0.263 bit per symbol (`start,end one.sum.line.8@a+one.sum.line.8@b`), 81 pieces by 0.15 and more; planted Latin stands by 0.3 to 0.4. The battery reads from those pieces a mixture of letters: letters in words of the dictionary (test E) at most 0.487, median 0.334, the same as for the nulls.
+- **A check of a candidate** (`candidates_run.txt`, six nulls, the values of the nulls printed): `front,ending one.sum.page.6@a+one.sum.page.6@b`: test C (bits of Latin per letter) text −4.469, nulls −4.74 to −4.77, so the order of words under the rule carries something; but test E text 0.418, nulls 0.39 to 0.45, the words are not from it ("ter ii uocem as un c a te lu a ui caue do n i de…"). Planted Latin in the same cut and rule: letters back 1.000, E 0.737 against nulls 0.45, it reads "in hoc libro contenta cui liber dici tur secretum secretorum…".
+- **The trap of two symbols.** For 106 schemes `cut:` without a rule the battery gives 0.55 to 0.61 of letters in words of the dictionary and reads rows of short Latin words ("p et usi com ope mel o di rum…"). It is not a reading: words of a line in another order give the same (`cut:Pbt|Baicy none`: text 0.560, nulls 0.528 to 0.576), the planted Latin does not come back at all in those cuts (0.006 to 0.19 of letters) and its "reading" looks the same (0.546). Two symbols per word are assigned to a consonant and a vowel and the dictionary finds short words in that row always. The test E is useless for cuts of two symbols without nulls.
 
-**Meze.**
-- Třetina kusů se nesoudí: zasazená latina se nevrátila (hlavně řezy o dvou symbolech a pravidla s málo polohami pootočení; všech 106 schémat `cut:`). O těch výsledek neříká nic.
-- Jen pravidla s pootočením viditelným v napsaném. Autoklíč na otevřené písmeno (skryté ≠ 0) pokrytý není: pět hledání druhé relace vlákna zasazenou latinu nenašlo, i když míra pravdu pozná.
-- Hledání potřebuje text kolem 4 000 symbolů; latina; řešič a slovník baterie jsou latinské.
-- Odchylky v checkpointech jsou ze tří nul a u testu E skáčou (některé nuly vyjdou stejně); kandidáta soudit podle `candidates`-ového tvaru s hodnotami nul.
-- Čtyři z osmi stránek jsou ZL.
+**Limits.**
+- A third of the pieces are not judged: the planted Latin did not come back (mainly cuts of two symbols and rules with few positions of the turn; all 106 schemes `cut:`). About those the result says nothing.
+- Only rules with a turn visible in what is written. An autokey on the plaintext letter (hidden ≠ 0) is not covered: five searches of the second relation of the thread did not find planted Latin, even though the measure recognises the truth.
+- The search needs a text of around 4,000 symbols; Latin; the solver and the dictionary of the battery are Latin.
+- The deviations in the checkpoints are from three nulls and for test E they jump (some nulls come out the same); judge a candidate by the `candidates` form with the values of the nulls.
+- Four of eight pages are ZL.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/untwist.py control --scheme core --rule one.sum.line.5 --battery

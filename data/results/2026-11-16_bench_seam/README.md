@@ -3,103 +3,103 @@
 ```toml
 jmeno = "bench_seam"
 datum = 2026-11-16
-co = "Slova, která v holém čtení začínají vysokým znakem (`k`, `t`, `p`, `f`), jsou psaná buď holá (`ty`, `tol`), nebo s vysokým znakem v lavici (`cthy`, `cthol`). Měří se, jestli volbu určuje šev: poslední znak předchozího slova v řádku."
-otazka = "Závisí lavice na začátku slova na tom, čím skončilo předchozí slovo?"
-mira = "Podíl slov s lavicí na začátku podle posledního znaku předchozího slova (`^` = první slovo řádku). Uvnitř vrstev (totéž holé slovo, táž stránka, obojí): počet slov s lavicí po daném znaku proti tomu, co dává vrstva, když lavice na šev nehledí (Mantel-Haenszel, z)."
-nula = "Podíl vrstvy samé. Záporné kontroly: totéž podle prvního znaku NÁSLEDUJÍCÍHO slova; totéž po zamíchání slov uvnitř každé stránky (200krát; šev zmizí, stránka zůstane)."
-kontrola = "Záporné kontroly výš jsou tiché. Opakování: jazyk A, jazyk B a čtyři stránky v RemoteFoxově čtení zvlášť. Testy `tests/analysis/test_bench_seam.py`. Zasazený text není: neměří se postup, ale vlastnost šifrového textu."
+co = "Words that in the bare reading begin with a gallows (`k`, `t`, `p`, `f`) are written either bare (`ty`, `tol`) or with the gallows in a bench (`cthy`, `cthol`). It is measured whether the choice is determined by the seam: the last sign of the previous word in the line."
+otazka = "Does a bench at the start of a word depend on how the previous word ended?"
+mira = "The share of words with a bench at the start by the last sign of the previous word (`^` = the first word of a line). Within layers (the same bare word, the same page, both): the number of words with a bench after the given sign against what the layer gives when a bench ignores the seam (Mantel-Haenszel, z)."
+nula = "The share of the layer itself. Negative checks: the same by the first sign of the FOLLOWING word; the same after shuffling the words inside each page (200 times; the seam disappears, the page stays)."
+kontrola = "The negative checks above are silent. Repetition: language A, language B and four pages in RemoteFox's reading separately. Tests `tests/analysis/test_bench_seam.py`. There is no planted text: what is measured is not a procedure but a property of the ciphertext."
 skript = "scripts/analysis/kolo/bench_seam.py shares | within | sieve"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "platí: lavice na začátku slova se řídí koncem předchozího slova. Po `-n`, `-r`, `-s` je skoro vždy, po `-y` a `-o` zřídka, první slovo řádku ji nemá. Drží uvnitř téhož slova i uvnitř téže stránky, v jazyce A i B."
-vysledek = "Jazyk A (1 623 slov začínajících vysokým znakem, 655 s lavicí): po `-n` 0,85, po `-s` 0,87, po `-r` 0,80, po `-l` 0,56, po `-y` 0,32, po `-o` 0,22, první v řádku 0,02 (5 z 294). Uvnitř téhož holého slova: první v řádku 3 proti 33,8 (z −9,5), po `-n` 132 proti 97,5 (z 7,9), po `-r` z 5,9, po `-y` z −6,0. Jazyk B (1 914, 130 s lavicí): po `-n` 0,45, po `-y` 0,08, první v řádku 0,01; uvnitř stránky po `-n` z 10,8, první v řádku z −6,3."
+vysledek = "Language A (1,623 words beginning with a gallows, 655 with a bench): after `-n` 0.85, after `-s` 0.87, after `-r` 0.80, after `-l` 0.56, after `-y` 0.32, after `-o` 0.22, first in a line 0.02 (5 of 294). Within the same bare word: first in a line 3 against 33.8 (z −9.5), after `-n` 132 against 97.5 (z 7.9), after `-r` z 5.9, after `-y` z −6.0. Language B (1,914, 130 with a bench): after `-n` 0.45, after `-y` 0.08, first in a line 0.01; within a page after `-n` z 10.8, first in a line z −6.3."
 fakta = ["I330"]
 soubory = ["shares_run.txt", "within_run.txt", "sieve_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 16. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 16 Nov 2026)"
 ```
 
-## Proč
+## Why
 
-RemoteFox 14. 11.: „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“. Text píše táž slova obojím způsobem (`cthy` 94krát a `ty` 12krát, `cthol` 52 a `tol` 18, `ckhy` 27 a `ky` 19 v jazyce A). Kdyby lavice nesla stav, mělo by být vidět, na čem její volba závisí.
+RemoteFox 14 Nov: "you keep ignoring cth and other benches; they tell you something. setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account". The text writes the same words in both ways (`cthy` 94 times and `ty` 12 times, `cthol` 52 and `tol` 18, `ckhy` 27 and `ky` 19 in language A). If a bench carried a state, it should be visible what its choice depends on.
 
-## Co vyšlo
+## What came out
 
-Jazyk A, slova, která v holém čtení začínají vysokým znakem (`shares_run.txt`):
+Language A, words that in the bare reading begin with a gallows (`shares_run.txt`):
 
-| předchozí slovo končí na | s lavicí | holé | podíl s lavicí |
+| the previous word ends in | with a bench | bare | share with a bench |
 |---|---|---|---|
-| `-s` | 27 | 4 | 0,87 |
-| `-n` | 165 | 29 | 0,85 |
-| `-r` | 117 | 29 | 0,80 |
-| `-l` | 97 | 76 | 0,56 |
-| `-y` | 193 | 404 | 0,32 |
-| `-o` | 34 | 119 | 0,22 |
-| nic (první slovo řádku) | 5 | 289 | 0,02 |
+| `-s` | 27 | 4 | 0.87 |
+| `-n` | 165 | 29 | 0.85 |
+| `-r` | 117 | 29 | 0.80 |
+| `-l` | 97 | 76 | 0.56 |
+| `-y` | 193 | 404 | 0.32 |
+| `-o` | 34 | 119 | 0.22 |
+| nothing (first word of a line) | 5 | 289 | 0.02 |
 
-Jazyk B má lavic na začátku slova málo (130 z 1 914), ale stejný směr: po `-n` 0,45 (30 z 67), po `-o` 0,17, po `-r` 0,15, po `-y` 0,08, po `-l` 0,03, první v řádku 0,01 (7 z 596). Čtyři stránky v RemoteFoxově čtení: 97 slov, 13 s lavicí; první v řádku 0 z 32, po `-y` 6 z 37, po `-l` 4 z 16, po `-r` 2 z 6.
+Language B has few benches at the start of a word (130 of 1,914), but the same direction: after `-n` 0.45 (30 of 67), after `-o` 0.17, after `-r` 0.15, after `-y` 0.08, after `-l` 0.03, first in a line 0.01 (7 of 596). Four pages in RemoteFox's reading: 97 words, 13 with a bench; first in a line 0 of 32, after `-y` 6 of 37, after `-l` 4 of 16, after `-r` 2 of 6.
 
-Uvnitř vrstev (`within_run.txt`; z, v závorce počet slov s lavicí proti očekávání vrstvy):
+Within layers (`within_run.txt`; z, in brackets the number of words with a bench against the expectation of the layer):
 
-| | jazyk A, totéž holé slovo | jazyk A, táž stránka | jazyk B, totéž holé slovo | jazyk B, táž stránka |
+| | language A, the same bare word | language A, the same page | language B, the same bare word | language B, the same page |
 |---|---|---|---|---|
-| první v řádku | −9,5 (3 proti 33,8) | −15,1 (5 proti 110,1) | −2,5 | −6,3 (7 proti 36,8) |
-| po `-n` | 7,9 (132 proti 97,5) | 11,8 (165 proti 93,3) | 6,0 | 10,8 (30 proti 6,2) |
-| po `-r` | 5,9 | 8,7 | 3,2 | 3,3 |
-| po `-s` | 3,8 | 4,1 | 2,2 | 1,5 |
-| po `-y` | −6,0 | −3,5 | −1,9 | 1,1 |
-| po `-o` | −2,4 | −3,7 | 3,5 | 2,9 |
+| first in a line | −9.5 (3 against 33.8) | −15.1 (5 against 110.1) | −2.5 | −6.3 (7 against 36.8) |
+| after `-n` | 7.9 (132 against 97.5) | 11.8 (165 against 93.3) | 6.0 | 10.8 (30 against 6.2) |
+| after `-r` | 5.9 | 8.7 | 3.2 | 3.3 |
+| after `-s` | 3.8 | 4.1 | 2.2 | 1.5 |
+| after `-y` | −6.0 | −3.5 | −1.9 | 1.1 |
+| after `-o` | −2.4 | −3.7 | 3.5 | 2.9 |
 
-Uvnitř téhož slova a téže stránky zároveň je dat málo, směr drží (jazyk A: první v řádku −2,5, po `-n` 3,7, po `-y` −3,0).
+Within the same word and the same page at once there is little data, the direction holds (language A: first in a line −2.5, after `-n` 3.7, after `-y` −3.0).
 
-Záporné kontroly: podle prvního znaku následujícího slova je z většinou do 2 (nejvíc 3,8 u posledního slova řádku uvnitř stránky); po zamíchání slov na stránce je průměr z kolem nuly u všech znaků.
+Negative checks: by the first sign of the following word z is mostly within 2 (the most 3.8 for the last word of a line within a page); after shuffling the words on a page the mean z is around zero for all signs.
 
-## Co to říká
+## What it says
 
-Lavice na začátku slova není vlastnost slova ani stránky: totéž slovo na téže stránce je s lavicí po `-n` a holé po `-y`. Písař (postup) ji píše podle toho, čím skončil předtím, a první slovo řádku, které před sebou nic nemá, ji nedostane. Je to pravidlo se stavem přes šev, a silné: 85 % proti 2 %.
+A bench at the start of a word is not a property of the word or of the page: the same word on the same page is with a bench after `-n` and bare after `-y`. The scribe (the procedure) writes it by what it ended with before, and the first word of a line, which has nothing before it, does not get it. It is a rule with a state across the seam, and a strong one: 85 % against 2 %.
 
-> ?? Hypotéza agentky kola, RemoteFox ji neschválil: tohle je tvrdá podmínka pro každý postup se stavem. Po slově na `n`, `r`, `s` musí postup vydat vysoký znak v lavici, po `y`, `o` a na začátku řádku holý; dá se zadat jako síto před baterií jazyka.
+> ?? A hypothesis of the wheel agent, RemoteFox did not approve it: this is a hard condition for every procedure with a state. After a word in `n`, `r`, `s` the procedure must emit a gallows in a bench, after `y`, `o` and at the start of a line a bare one; it can be set as a sieve before the language battery.
 
-## Na čem ještě záleží
+## What else it depends on
 
-Sonda mimo repo (agentka kola, 16. 11.), jazyk A, s lavicí / všech:
+A probe outside the repo (the wheel agent, 16 Nov), language A, with a bench / all:
 
 | | `t` | `k` | `p` |
 |---|---|---|---|
-| po `-n` | 111 / 120 | 33 / 48 | 19 / 22 |
-| po `-r` | 72 / 80 | 28 / 43 | |
-| po `-l` | 59 / 82 | 16 / 63 | 14 / 18 |
-| po `-y` | 121 / 252 | 40 / 281 | 26 / 49 |
-| po `-o` | 20 / 54 | 10 / 86 | |
+| after `-n` | 111 / 120 | 33 / 48 | 19 / 22 |
+| after `-r` | 72 / 80 | 28 / 43 | |
+| after `-l` | 59 / 82 | 16 / 63 | 14 / 18 |
+| after `-y` | 121 / 252 | 40 / 281 | 26 / 49 |
+| after `-o` | 20 / 54 | 10 / 86 | |
 
-- **Druh vysokého znaku:** `t` jde do lavice při stejném konci předchozího slova mnohem častěji než `k`.
-- **Délka předchozího slova:** po slově o jednom znaku lavice skoro není (5 ze 76; po slově `y` 0 z 37, po `o` 1 z 30), stejně jako na začátku řádku. Po dvou znacích 29 ze 71, po třech 69 z 203, po čtyřech 159 z 323, po pěti 194 z 314, po šesti a víc 194 z 342.
-- **Předchozí slovo:** po `daiin` 68 ze 73, po `chor` 20 z 25, po `chol` 24 z 39, po `chy` 7 ze 40, po `chey` 8 z 37, po `sho` 8 z 33.
-- **Poslední dva znaky:** `-in` 163 z 191, `-or` 79 ze 102, `-ar` 30 z 36, `-os` 14 z 16, `-ol` 82 ze 152, `-dy` 31 z 64, `-ey` 71 z 230, `-hy` 42 ze 155.
+- **The kind of gallows:** `t` goes into a bench at the same end of the previous word much more often than `k`.
+- **The length of the previous word:** after a word of one sign there is almost no bench (5 of 76; after the word `y` 0 of 37, after `o` 1 of 30), as at the start of a line. After two signs 29 of 71, after three 69 of 203, after four 159 of 323, after five 194 of 314, after six and more 194 of 342.
+- **The previous word:** after `daiin` 68 of 73, after `chor` 20 of 25, after `chol` 24 of 39, after `chy` 7 of 40, after `chey` 8 of 37, after `sho` 8 of 33.
+- **The last two signs:** `-in` 163 of 191, `-or` 79 of 102, `-ar` 30 of 36, `-os` 14 of 16, `-ol` 82 of 152, `-dy` 31 of 64, `-ey` 71 of 230, `-hy` 42 of 155.
 
-> ?? Hypotéza agentky kola, RemoteFox ji neschválil: v řadě prstence 2 (`o l d r v x k m f/p 169v t s 170 171 y e 172`) stojí za `r` hned zobáček `v` a za `s` hned znak 170, tedy znaky, které text nepíše; za `y` stojí `e` a za `o` stojí `l`. Proti: `n` v řadě není a lavice po něm je nejčastější; po `-e` (za ním 172) jen 3 z 9. V rodině `bench_sieve` je to jeden pojmenovaný člen (míření na poslední napsaný znak a o místo dál); v lokálním vzorku neprošel.
+> ?? A hypothesis of the wheel agent, RemoteFox did not approve it: in the row of ring 2 (`o l d r v x k m f/p 169v t s 170 171 y e 172`) after `r` stands right away the beak `v` and after `s` right away the sign 170, i.e. signs that the text does not write; after `y` stands `e` and after `o` stands `l`. Against: `n` is not in the row and a bench after it is the most frequent; after `-e` (followed by 172) only 3 of 9. In the family `bench_sieve` it is one named member (aiming at the last written sign and one place further); in the local sample it did not pass.
 
-## Síto
+## Sieve
 
-Pravidlo je jako síto v `box.language.bench_seam` (`profile_of`, `passes`): text projde, když má dost začátků obou druhů (aspoň 20 s lavicí, 20 holých a 20 v každé ze tří skupin), lavice je po `n`, `r`, `s` aspoň dvakrát častější než po `y`, `o`, a na začátku řádku je pod 0,4 jejího podílu po `y`, `o`.
+The rule is like the sieve in `box.language.bench_seam` (`profile_of`, `passes`): the text passes when it has enough starts of both kinds (at least 20 with a bench, 20 bare and 20 in each of three groups), a bench after `n`, `r`, `s` is at least twice as frequent as after `y`, `o`, and at the start of a line it is under 0.4 of its share after `y`, `o`.
 
-Kontrola síta (`sieve_run.txt`, 200krát):
+A check of the sieve (`sieve_run.txt`, 200 times):
 
-| text | po `n`, `r`, `s` | po `y`, `o` | první v řádku | projde |
+| text | after `n`, `r`, `s` | after `y`, `o` | first in a line | passes |
 |---|---|---|---|---|
-| jazyk A | 0,83 (309 z 371) | 0,30 (227 z 750) | 0,02 (5 z 294) | ano |
-| jazyk B | 0,29 (44 z 154) | 0,09 (66 z 724) | 0,01 (7 z 596) | ano |
-| A i B s lavicemi losovanými podle pravidla | 0,84 | 0,30 | 0,02 | 200 z 200 |
-| A, slova stránky zamíchaná | 0,42 | 0,38 | 0,41 | 0 z 200 |
-| B, slova stránky zamíchaná | 0,07 | 0,07 | 0,07 | 0 z 200 |
-| losované podle pravidla, pak zamíchané | 0,31 až 0,41 | 0,30 až 0,39 | 0,30 až 0,40 | 0 z 200 |
+| language A | 0.83 (309 of 371) | 0.30 (227 of 750) | 0.02 (5 of 294) | yes |
+| language B | 0.29 (44 of 154) | 0.09 (66 of 724) | 0.01 (7 of 596) | yes |
+| A and B with benches drawn by the rule | 0.84 | 0.30 | 0.02 | 200 of 200 |
+| A, the words of a page shuffled | 0.42 | 0.38 | 0.41 | 0 of 200 |
+| B, the words of a page shuffled | 0.07 | 0.07 | 0.07 | 0 of 200 |
+| drawn by the rule, then shuffled | 0.31 to 0.41 | 0.30 to 0.39 | 0.30 to 0.40 | 0 of 200 |
 
-Čtyři stránky jsou na síto malé (po `n`, `r`, `s` jen 9 začátků) a neprojdou ani s lavicemi podle pravidla; síto potřebuje text aspoň o velikosti oddílu knihy.
+Four pages are small for the sieve (after `n`, `r`, `s` only 9 starts) and do not pass even with benches by the rule; the sieve needs a text at least the size of a section of the book.
 
-**Meze:**
+**Limits:**
 
-- Jen lavice na začátku slova. Lavice uprostřed slova (`chckhy`, `shckhy`, hlavně jazyk B) na okolí slova uvnitř dvojic nezávisí (sonda mimo repo, agentka kola 16. 11.) a tohle je nevysvětluje.
-- Jazyk A je přepis ZL; RemoteFoxovo čtení má jen 13 lavic na začátku slova, sedí směrem, na sílu nestačí.
-- Po `-l` je to půl na půl (0,56) a v jazyce B se `-l` a `-o` chovají jinak než v A; pravidlo „třída konce slova“ tedy není celé.
-- Neříká, co na kole odděluje `n`, `r`, `s` od `y`, `o`.
+- Only a bench at the start of a word. A bench in the middle of a word (`chckhy`, `shckhy`, mainly language B) does not depend on the surroundings of the word within pairs (a probe outside the repo, the wheel agent 16 Nov) and this does not explain them.
+- Language A is the ZL transcription; RemoteFox's reading has only 13 benches at the start of a word, it fits in direction, for strength it is not enough.
+- After `-l` it is half and half (0.56) and in language B `-l` and `-o` behave differently than in A; the rule "class of the word ending" is therefore not complete.
+- It does not say what on the wheel separates `n`, `r`, `s` from `y`, `o`.
 
-**Soubory:** `shares_run.txt` (podíly po textech), `within_run.txt` (uvnitř vrstev, záporné kontroly).
+**Files:** `shares_run.txt` (shares by texts), `within_run.txt` (within layers, negative checks).

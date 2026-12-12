@@ -3,53 +3,53 @@
 ```toml
 jmeno = "bench_sides"
 datum = 2026-11-19
-co = "Slova kolem slova s lavicí (`ckh`, `cth`, `cph`, `cfh`) proti slovům kolem slova s týmž vysokým znakem holým: je v textu vidět, že lavice mění čtvrtinu nebo nastavení kola?"
-otazka = "RemoteFox 19. 11. 2026 (chat agentky kola): „jsme schopni videt v textu ze cth znaky v lavici meni nejak kvadranty? … zkouseli jsme to na vic strankach a vidime nejaky patterny?“"
-mira = "Slovo s jedním vysokým znakem je čep; čep s lavicí proti holému čepu téže stránky, téhož vysokého znaku a téhož posledního znaku (`same_start` navíc téhož prvního znaku). Vzdálenost (polovina součtu rozdílů podílů) začátku slova za čepem a ob jedno, konce slova před čepem a ob jedno; začátky všech slov řádku před čepem proti všem za ním; `p` proti `f` po obou stranách lavice `ckh` / `cth`; po stránkách."
-nula = "Štítek lavice rozdaný znovu uvnitř skupin (500 rozdání), z a počet rozdání stejně daleko."
-kontrola = "Bez zasazeného textu: každé „ne“ je slabé."
+co = "Words around a word with a bench (`ckh`, `cth`, `cph`, `cfh`) against words around a word with the same gallows bare: is it visible in the text that a bench changes the quarter or the setting of the wheel?"
+otazka = "RemoteFox 19 Nov 2026 (the wheel agent's chat): \"are we able to see in the text whether the cth signs in a bench somehow change quadrants? … have we tried it on more pages and do we see some patterns?\""
+mira = "A word with one gallows is a pivot; a pivot with a bench against a bare pivot of the same page, the same gallows and the same last sign (`same_start` additionally the same first sign). The distance (half of the sum of differences of shares) of the start of the word after the pivot and one further, of the end of the word before the pivot and one further; the starts of all words of a line before the pivot against all after it; `p` against `f` on both sides of a bench `ckh` / `cth`; by pages."
+nula = "The label of a bench dealt anew within groups (500 dealings), z and the number of dealings as far."
+kontrola = "Without a planted text: every \"ne\" is weak."
 skript = "scripts/analysis/kolo/bench_sides.py sides | split | same_start"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "slabé ne: vliv lavice sahá jen o jedno slovo, řádek před a za lavicí se neliší, `p`/`f` se přes lavici nepřepíná; co se mění na sousedním slově, je známý šev (I330) nebo pravopis slova; jediná nová stopa (po slově s lavicí uvnitř nezačíná `ch`) je jen v jazyce A a na čtyřech stránkách a je vybraná po prohlédnutí"
-vysledek = "Slovo ob jedno před i za čepem nic (A z −0,5 a +1,2, B z −0,2 a −0,4), řádek před proti řádku za nic (A z 0,0, B z +1,7). `p`/`f` přes lavici `ckh`/`cth` stejné písmeno A 13 z 16, B 19 z 25 (bez lavice mezi 0,64 a 0,67). Po `-n` lavice jen na začátku slova (A z +12,5, B z +5,3); u lavice uvnitř slova po srovnání prvního znaku slova B z +1,1. Po slově s lavicí uvnitř začíná další slovo na `ch` v A 0,09 proti 0,32 (5 z 500), na čtyřech stránkách 1 z 27 proti 17 z 69, v B ne (0,15 proti 0,13)."
+vysledek = "The word one further before and after the pivot nothing (A z −0.5 and +1.2, B z −0.2 and −0.4), the line before against the line after nothing (A z 0.0, B z +1.7). `p`/`f` across a bench `ckh`/`cth` the same letter A 13 of 16, B 19 of 25 (without a bench between 0.64 and 0.67). After `-n` a bench only at the start of a word (A z +12.5, B z +5.3); for a bench inside a word after matching the first sign of the word B z +1.1. After a word with a bench inside the next word begins with `ch` in A 0.09 against 0.32 (5 of 500), on four pages 1 of 27 against 17 of 69, in B not (0.15 against 0.13)."
 fakta = ["I343"]
 soubory = ["sides_run.txt", "split_run.txt", "same_start_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 20. 11. 2026)"
+vyplneno = "by hand (write-up, 20 Nov 2026)"
 ```
 
-## Proč
+## Why
 
-Lavice s vysokým znakem je podle něj příznak (L33): nastavení, jiný disk než normálně, další kvadrant. Kdyby lavice měnila čtvrtinu nebo nastavení kola, slova po ní (nebo celý zbytek řádku) by měla vypadat jinak než po slově s týmž vysokým znakem bez lavice. Měřeno na jeho čtyřech stránkách (f66r, f58r, f49v, f85r1 v jeho čtení) a na zbytku rukopisu v přepisu ZL po jazycích A (114 stránek) a B (83 stránek).
+A bench gallows is according to him a flag (L33): a setting, a different disc than normal, another quadrant. If a bench changed the quarter or the setting of the wheel, the words after it (or the whole rest of the line) should look different than after a word with the same gallows without a bench. Measured on his four pages (f66r, f58r, f49v, f85r1 in his reading) and on the rest of the manuscript in the ZL transcription by languages A (114 pages) and B (83 pages).
 
-## Co vyšlo
+## What came out
 
-**Výsledek:** slabé ne. Vliv lavice sahá jen na sousední slovo a i tam je to známý šev nebo pravopis slova.
+**Result:** slabé ne. The influence of a bench reaches only the neighbouring word and even there it is a known seam or the spelling of the word.
 
-`sides_run.txt`, vzdálenost čepů s lavicí a holých, v závorce rozdané (z; rozdání stejně daleko z 500):
+`sides_run.txt`, the distance of pivots with a bench and bare ones, in brackets the dealt (z; dealings as far of 500):
 
-| co | čtyři stránky | jazyk A | jazyk B |
+| what | four pages | language A | language B |
 |---|---|---|---|
-| začátek slova za čepem | 0,246 (z +0,8; 109) | 0,126 (z +3,5; 0) | 0,094 (z +3,7; 0) |
-| začátek slova ob jedno za | 0,189 (z −0,7) | 0,102 (z +1,2; 54) | 0,050 (z −0,4) |
-| konec slova před čepem | 0,080 (z −1,1) | 0,157 (z +5,8; 0) | 0,243 (z +19,4; 0) |
-| konec slova ob jedno před | 0,143 (z −0,3) | 0,049 (z −0,5) | 0,035 (z −0,2) |
-| řádek před proti řádku za (rozdíl lavice − holý) | −0,002 (z −1,5) | +0,011 (z 0,0) | +0,015 (z +1,7; 21) |
+| start of the word after the pivot | 0.246 (z +0.8; 109) | 0.126 (z +3.5; 0) | 0.094 (z +3.7; 0) |
+| start of the word one further after | 0.189 (z −0.7) | 0.102 (z +1.2; 54) | 0.050 (z −0.4) |
+| end of the word before the pivot | 0.080 (z −1.1) | 0.157 (z +5.8; 0) | 0.243 (z +19.4; 0) |
+| end of the word one further before | 0.143 (z −0.3) | 0.049 (z −0.5) | 0.035 (z −0.2) |
+| line before against line after (difference bench − bare) | −0.002 (z −1.5) | +0.011 (z 0.0) | +0.015 (z +1.7; 21) |
 
-Čepů s lavicí: čtyři stránky 51 (`t` 23, `k` 15, `p` 10, `f` 3), A 989, B 928.
+Pivots with a bench: four pages 51 (`t` 23, `k` 15, `p` 10, `f` 3), A 989, B 928.
 
-- **Jen o jedno slovo.** Ob jedno slovo před ani za se nic neliší a řádek před lavicí se od řádku za ní neliší víc než u holého vysokého znaku.
-- **`p` a `f` se přes lavici nepřepínají.** Dvě nejbližší slova s `p` nebo `f` v řádku, mezi kterými stojí lavice `ckh` nebo `cth`, mají stejné písmeno v A 13 z 16 a v B 19 z 25; bez lavice mezi nimi A 156 z 243 (0,64), B 447 z 668 (0,67).
-- **Konec slova před je šev z I330.** Rozdělené podle místa vysokého znaku ve slově (`split_run.txt`): lavice na začátku slova A z +12,5, B z +5,3 (po `-n` skoro vždy, I330); za `o` / `qo` / `y` A z +0,2, B z +1,8; uvnitř slova A z −0,1, B z +8,7. U lavice uvnitř slova v B to nese první znak slova: když se skupiny dělí i podle něj (`same_start_run.txt`), zbude z +1,1 (slova na `ch` po `-n`: s lavicí 129 z 332, holá 85 z 278).
-- **Jediná nová stopa, vybraná po prohlédnutí.** Po slově s lavicí uvnitř začíná další slovo na `ch` zřídka: A 0,09 proti 0,32 (`same_start`, z +2,3, 5 z 500), čtyři stránky 1 z 27 proti 17 z 69 (`split`), po stránkách (všechny čepy, aspoň 8 s lavicí i bez) v A po slově s lavicí míň `ch` na 39 stránkách a víc na 14. V B ne: 0,15 proti 0,13.
+- **Only one word.** One word further before or after nothing differs, and the line before a bench does not differ from the line after it more than for a bare gallows.
+- **`p` and `f` do not switch across a bench.** The two nearest words with `p` or `f` in a line, between which stands a bench `ckh` or `cth`, have the same letter in A 13 of 16 and in B 19 of 25; without a bench between them A 156 of 243 (0.64), B 447 of 668 (0.67).
+- **The end of the word before is the seam from I330.** Split by the place of the gallows in the word (`split_run.txt`): a bench at the start of a word A z +12.5, B z +5.3 (after `-n` almost always, I330); after `o` / `qo` / `y` A z +0.2, B z +1.8; inside a word A z −0.1, B z +8.7. For a bench inside a word in B it is carried by the first sign of the word: when the groups are also split by it (`same_start_run.txt`), z +1.1 remains (words in `ch` after `-n`: with a bench 129 of 332, bare 85 of 278).
+- **The only new trace, selected after looking.** After a word with a bench inside the next word begins with `ch` rarely: A 0.09 against 0.32 (`same_start`, z +2.3, 5 of 500), four pages 1 of 27 against 17 of 69 (`split`), by pages (all pivots, at least 8 with and without a bench) in A after a word with a bench less `ch` on 39 pages and more on 14. In B not: 0.15 against 0.13.
 
-**Meze:** bez zasazeného textu, takže „ne“ je slabé; vzdálenost rozdělení je hrubá míra, která sečte všechny začátky slov; stopa s `ch` byla vybraná z výpisu po prohlédnutí a v B se nezopakovala; čep je slovo s právě jedním vysokým znakem, slova se dvěma se nepočítají; lavice se nečte jako holý vysoký znak, je to měřená věc.
+**Limits:** without a planted text, so the "ne" is weak; the distance of distributions is a coarse measure that sums all starts of words; the trace with `ch` was selected from the printout after looking and did not repeat in B; a pivot is a word with exactly one gallows, words with two are not counted; a bench is not read as a bare gallows, it is the measured thing.
 
-**Soubory:** `sides_run.txt` (sousední slova, řádek před a za, `p`/`f`, po stránkách), `split_run.txt` (podle místa vysokého znaku ve slově a po stránkách), `same_start_run.txt` (A a B, lavice uvnitř slova, skupiny i podle prvního znaku).
+**Files:** `sides_run.txt` (neighbouring words, the line before and after, `p`/`f`, by pages), `split_run.txt` (by the place of the gallows in the word and by pages), `same_start_run.txt` (A and B, a bench inside a word, groups also by the first sign).
 
-Sonda proběhla 19. 11. mimo repo; skript v repu dává tatáž čísla (rozdíl je jen v pořadí položek se stejným podílem ve výpisu podílů).
+The probe was run on 19 Nov outside the repo; the script in the repo gives the same numbers (the difference is only in the order of items with the same share in the printout of shares).
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/bench_sides.py sides

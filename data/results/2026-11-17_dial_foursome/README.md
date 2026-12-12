@@ -3,46 +3,46 @@
 ```toml
 jmeno = "dial_foursome"
 datum = 2026-11-17
-co = "Čtyři písmena najednou, každé ve své kopii řady: je kopie znaku, na kterou se písmeno staví, daná pořadím písmene ve čtveřici?"
-otazka = "Napíše rodina dvou otočných disků víc slov, když čtvrtiny řady jdou po písmenech dokola (1234, 1432), než když jdou v jiném pořadí?"
-mira = "Postup `dial_sweep.py` (písmeno otočí disk značkou na svůj znak řady a opíše se jeden kus); k-té písmeno čtveřice smí stát jen v k-té čtvrtině pořadí. Slova napsaná v řadě od polohy a místa ve čtveřici, kde skončilo slovo před; počet písmen běží přes slova (`on`), nebo začíná s každým slovem (`word`). Lavice čtená jako svůj vysoký znak."
-nula = "Ostatní pořadí čtyř různých čtvrtin (stejný počet, stejná volnost): s `on` 6 pořadí, z toho 2 dokola; s `word` 24, z toho 8 dokola. Vedle toho písmeno na kterékoli kopii (strop) a pořadí, která drží jednu čtvrtinu."
-kontrola = "Zasazený text psaný jedním postupem pod pořadím 1234, bez chyb: `dial_foursome_plant_*_run.txt`; tests/analysis/test_dial_foursome.py"
+co = "Four letters at once, each in its own copy of the row: is the copy of the sign on which a letter is placed given by the order of the letter in the foursome?"
+otazka = "Does the family of two rotating discs write more words when the quarters of the row go by letters round and round (1234, 1432) than when they go in another order?"
+mira = "A `dial_sweep.py` procedure (a letter turns a disc with the mark onto its sign of the row and one piece is copied); the k-th letter of a foursome may stand only in the k-th quarter of the order. Words written in a row from the position and place in the foursome where the previous word ended; the count of letters runs across words (`on`), or begins with every word (`word`). A bench read as its gallows."
+nula = "Other orders of four different quarters (the same number, the same freedom): with `on` 6 orders, of them 2 round and round; with `word` 24, of them 8 round and round. Beside it a letter on any copy (the ceiling) and orders that hold one quarter."
+kontrola = "A planted text written by one procedure under the order 1234, without errors: `dial_foursome_plant_*_run.txt`; tests/analysis/test_dial_foursome.py"
 skript = "scripts/analysis/kolo/dial_foursome.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne (jen pro rodinu jednoho nože na disk): pořadí dokola nepíše víc než pořadí křížem, v žádném ze tří rozvržení a při žádném z obou počítání"
-vysledek = "Pořadí čtvrtin dokola minus křížem, medián na postup, počet přes slova: `12|3|4` −5,2 slova (výš u 426 z 1 159), `1|2|34` −6,9 (156 z 436), `1|23|4` −9,4 (92 z 268); počet od začátku slova +1,1 / −0,1 / −1,9. Písmeno na kterékoli kopii 559 / 569 / 567,5 slov z 1 135. Zasazený text: pravé pořadí 400 ze 400, nejlepší jiné 223 / 209 / 329."
+vysledek = "The order of quarters round and round minus crosswise, median per procedure, count across words: `12|3|4` −5.2 words (higher for 426 of 1,159), `1|2|34` −6.9 (156 of 436), `1|23|4` −9.4 (92 of 268); count from the start of a word +1.1 / −0.1 / −1.9. A letter on any copy 559 / 569 / 567.5 words of 1,135. Planted text: the true order 400 of 400, the best other 223 / 209 / 329."
 fakta = ["I336"]
 soubory = ["dial_foursome_summary_run.txt", "dial_foursome_plant_12_3_4_run.txt", "dial_foursome_plant_1_2_34_run.txt", "dial_foursome_plant_1_23_4_run.txt", "dial_foursome_on_run.txt", "dial_foursome_word_run.txt", "dial_foursome_1_2_34_on_run.txt", "dial_foursome_1_2_34_word_run.txt", "dial_foursome_1_23_4_on_run.txt", "dial_foursome_1_23_4_word_run.txt", "dial_foursome_sample_1_2_34_run.txt", "dial_foursome_sample_1_23_4_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 17. 11. 2026)"
+vyplneno = "by hand (write-up, 17 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 17. 11. 2026: „co kdyz se to sifruje tak ze se z kazdy abecedy na kole 2 vezme jedno pismeno, takze budeme delat 4 pismena najednou kazdy ve svym kvadrantu“. Rodina dvou otočných disků z 13. 11. nechávala písmeno stát na kterékoli ze čtyř kopií znaku a slovo pak četla desítkami způsobů. Tady kopii určuje pořadí písmene ve čtveřici, takže písař nemá volbu a čtenář, který počítá, kopii zná. K jeho „nebo s rotacema“ (slova na `q` stojí vedle sebe, `qokar` leží jen nad čtvrtou čtvrtinou) jsou vedle nakresleného rozvržení `12|3|4` dvě, kde se prstenec 1 točí proti řadě: `1|2|34` a `1|23|4`.
+**Question.** RemoteFox 17 Nov 2026: "what if it is enciphered so that from each alphabet on wheel 2 one letter is taken, so we will be doing 4 letters at once each in its own quadrant". The family of two rotating discs of 13 Nov let a letter stand on any of the four copies of a sign and then read a word in dozens of ways. Here the copy is determined by the order of the letter in the foursome, so the scribe has no choice and a reader who counts knows the copy. To his "or with rotations" (words in `q` stand next to each other, `qokar` lies only over the fourth quarter) there are, beside the drawn layout `12|3|4`, two where ring 1 turns against the row: `1|2|34` and `1|23|4`.
 
-**Verdikt: ne, a jen pro tuhle rodinu.** Pořadí dokola píše stejně nebo o pár slov míň než pořadí, která řadu kříží. Rodina má strop známý z I325 (ve čtvrtině nemá každé písmeno vlastní kus; zasazené texty ztratily 14 až 32 % písmen), takže o nápadu mimo ni výsledek neříká nic.
+**Verdict: ne, and only for this family.** The order round and round writes the same or a few words less than orders that cross the row. The family has a ceiling known from I325 (in a quarter not every letter has an own piece; planted texts lost 14 to 32 % of letters), so about the idea outside it the result says nothing.
 
-**Čísla** (`dial_foursome_summary_run.txt`; čtyři stránky jeho čtení, 1 135 slov, mediány slov napsaných v řadě přes postupy):
+**Numbers** (`dial_foursome_summary_run.txt`; four pages of his reading, 1,135 words, medians of words written in a row over procedures):
 
-| rozvržení | postupů | kterákoli kopie | dokola, `on` | křížem, `on` | dokola − křížem, `on` | dokola − křížem, `word` |
+| layout | procedures | any copy | round and round, `on` | crosswise, `on` | round − crosswise, `on` | round − crosswise, `word` |
 |---|---|---|---|---|---|---|
-| `12|3|4` | 1 159 semínek z 13. 11. | 559 | 281 a 282 | 284 až 285 | −5,2 slova, lepší u 426 | +1,1 slova, lepší u 630 |
-| `1|2|34` | 436 vylosovaných | 569 | 304 a 308 | 315 až 321 | −6,9 slova, lepší u 156 | −0,1 slova, lepší u 217 |
-| `1|23|4` | 268 vylosovaných | 568 | 301 a 303 | 310 až 311 | −9,4 slova, lepší u 92 | −1,9 slova, lepší u 105 |
+| `12|3|4` | 1,159 seeds of 13 Nov | 559 | 281 and 282 | 284 to 285 | −5.2 words, better for 426 | +1.1 words, better for 630 |
+| `1|2|34` | 436 drawn | 569 | 304 and 308 | 315 to 321 | −6.9 words, better for 156 | −0.1 words, better for 217 |
+| `1|23|4` | 268 drawn | 568 | 301 and 303 | 310 to 311 | −9.4 words, better for 92 | −1.9 words, better for 105 |
 
-- Pevná kopie stojí zhruba polovinu slov při počítání přes slova a tři čtvrtiny při počítání od začátku slova (130 až 153 z 1 135 v `12|3|4`).
-- S počtem `word` píšou v `12|3|4` nejvíc pořadí začínající čtvrtou čtvrtinou, dokola i křížem stejně (4123 nejlepší u 98 postupů, 4132 u 103,5): je to `qokar` nad čtvrtou čtvrtinou, ne čtveřice.
-- Pořadí dokola je při počtu `on` ve všech třech rozvrženích o 5 až 9 slov pod ostatními. Při dvou střídajících se discích dá pořadí dokola každému disku dvě protilehlé čtvrtiny a pořadí křížem dvě sousední; rozdíl čtu jako tuhle vlastnost stavby, ne jako nález.
+- A fixed copy costs about half of the words when counting across words and three quarters when counting from the start of a word (130 to 153 of 1,135 in `12|3|4`).
+- With the count `word` in `12|3|4` the most is written by orders beginning with the fourth quarter, round and round and crosswise equally (4123 best for 98 procedures, 4132 for 103.5): it is `qokar` over the fourth quarter, not the foursome.
+- The order round and round with the count `on` is in all three layouts 5 to 9 words below the others. With two alternating discs the order round and round gives each disc two opposite quarters and the order crosswise two neighbouring ones; I read the difference as this property of the construction, not as a finding.
 
-**Kontrola.** Text psaný postupem pod pořadím 1234 napíše týž postup pod pravým pořadím celý (400 ze 400) a pod jiným míň: `12|3|4` nejvýš 223 (cizí postupy nejvýš 190), `1|2|34` 209 (cizí 263), `1|23|4` 329 (cizí 331; tady je odstup nejmenší). Písmen bez kusu ve své čtvrtině: 19 %, 32 %, 14 %.
+**Check.** A text written by a procedure under the order 1234 is written entirely (400 of 400) by the same procedure under the true order and by less under another: `12|3|4` at most 223 (foreign procedures at most 190), `1|2|34` 209 (foreign 263), `1|23|4` 329 (foreign 331; here the gap is the smallest). Letters without a piece in their quarter: 19 %, 32 %, 14 %.
 
-**Meze.**
-- Jeden nůž na disk, disky se po písmenu střídají, jeden kus po písmenu: stavba rodiny z 13. 11., ne jeho slovo.
-- Pro `1|2|34` a `1|23|4` nejsou semínka z poolu; postupy jsou vylosované (2 000 losů, ponechané ty, které s písmenem na kterékoli kopii napíšou aspoň 0,4 slov v řadě). Práh je volba agentky.
-- Poslední řádek výpisů `dial_foursome_on_run.txt` a `dial_foursome_word_run.txt` (nejlepší pořadí dokola proti mediánu všech) je zaujatá míra z první verze skriptu; platí `dial_foursome_summary_run.txt`.
-- On téhož dne upřesnil, že písmena kolem netočí („napad byl spis ze proste priradis pismeno, ne ze na nej jedes zobackem“): to zkouší `data/results/2026-11-17_foursome_rays/`.
+**Limits.**
+- One knife per disc, the discs alternate after a letter, one piece per letter: the construction of the family of 13 Nov, not his word.
+- For `1|2|34` and `1|23|4` there are no seeds from the pool; the procedures are drawn (2,000 draws, kept are those that with a letter on any copy write at least 0.4 words in a row). The threshold is the wheel agent's choice.
+- The last row of the printouts `dial_foursome_on_run.txt` and `dial_foursome_word_run.txt` (the best order round and round against the median of all) is a biased measure from the first version of the script; `dial_foursome_summary_run.txt` applies.
+- On the same day he specified that the letters do not turn the wheel ("the idea was rather that you simply assign a letter, not that you ride the beak onto it"): that is tried by `data/results/2026-11-17_foursome_rays/`.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_foursome.py run --seeds ../scripts/dial_sweep_seeds.json --count on --out results/2026-11-17_dial_foursome/dial_foursome_on.json

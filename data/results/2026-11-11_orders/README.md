@@ -1,72 +1,72 @@
-# `q` jako pokyn na pevné místo kola (11. 11. 2026)
+# `q` as an instruction to a fixed place of the wheel (11 Nov 2026)
 
 ```toml
 jmeno = "orders"
 datum = 2026-11-11
-co = "Znak na začátku slova (`q`, `ch`) jako pokyn, ne kus: postaví značku jednoho prstence na jeden znak kola `12|3|4` a zbytek slova po první lavici se musí napsat při tom nastavení (jeden až tři kusy, znak pod značkou se vynechá). Jako cíl se zkouší každý znak každého prstence (386)."
-otazka = "Mají zbytky slov za `q` společné místo kola, které jiná slova nemají? Je to `qokar`?"
-mira = "Pro každý cíl počet slov, jejichž zbytek se při něm napíše; nejlepší cíl a cíle na `qokar`."
-nula = "Stejným kódem: za každý zbytek jiné slovo stránek se stejným prvním znakem a stejnou délkou, 20 losů, každý los se svým nejlepším cílem."
-kontrola = "Zasazený text ne. `tests/box/wheel/test_ways.py` (cíl proti skutečnému kolu), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py orders, modul scripts/box/wheel/ways.py"
+co = "A sign at the start of a word (`q`, `ch`) as an instruction, not a piece: it sets the mark of one ring on one sign of the wheel `12|3|4` and the rest of the word up to the first bench gallows must be written at that setting (one to three pieces, the sign under the mark is skipped). Every sign of every ring (386) is tried as the target."
+otazka = "Do the remainders of words after `q` have a place of the wheel in common that other words do not have? Is it `qokar`?"
+mira = "For each target the number of words whose remainder is written at it; the best target and the targets on `qokar`."
+nula = "By the same code: for each remainder another word of the pages with the same first sign and the same length, 20 draws, each draw with its best target."
+kontrola = "Planted text no. `tests/box/wheel/test_ways.py` (target against the real wheel), `tests/analysis/test_line_ways.py`."
+skript = "scripts/analysis/kolo/line_ways.py orders, module scripts/box/wheel/ways.py"
 commit = "3aa0fae6"
 verdikt = "ne pro pevný cíl (slabé: bez zasazené kontroly, 127 slov)"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení: `q` začíná 127 slov, nejlepší cíl napíše 78 zbytků, nejlepší cíl losů 78,7 (68 až 86); bez f66r 47 proti 50,4 (46 až 56). `ch`: 143 proti 144,3 (134 až 149). Cíl na `qokar` napíše 18 až 51 zbytků ze 127 podle znaku a zapojení."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading: `q` begins 127 words, the best target writes 78 remainders, the best target of the draws 78.7 (68 to 86); without f66r 47 against 50.4 (46 to 56). `ch`: 143 against 144.3 (134 to 149). A target on `qokar` writes 18 to 51 remainders of 127 depending on the sign and the wiring."
 fakta = ["I305"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-Skript `scripts/analysis/kolo/line_ways.py orders`, nad `box.wheel.ways` (`Wired.dials`, `set_at`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
+Script `scripts/analysis/kolo/line_ways.py orders`, over `box.wheel.ways` (`Wired.dials`, `set_at`). Only the pages in his reading: f66r, f58r, f49v, f85r1.
 
-## Otázka
+## Question
 
-RemoteFox 28. 10.: `q` je skok na `qokar`. 10. 11.: „jo, určitě se nenastavují na uhel, ale na znak.“ Včerejší uvolnění (`q` jako kus s vlastní polohou, ke zbytku slova se smí otočit jeden disk) napsalo 86 slov navíc, ale nic neurčilo. Tady je `q` pokyn, ne kus: postaví značku jednoho prstence na jeden znak kola a zbytek slova (po první lavici) se musí napsat při tom nastavení. Jako cíl se zkouší každý znak každého prstence (386 cílů).
+RemoteFox 28 Oct: `q` is a jump to `qokar`. 10 Nov: "yeah, they are definitely not set to an angle, but to a sign." Yesterday's loosening (`q` as a piece with its own position, one disc may turn to the rest of the word) wrote 86 words more, but determined nothing. Here `q` is an instruction, not a piece: it sets the mark of one ring on one sign of the wheel and the rest of the word (up to the first bench gallows) must be written at that setting. Every sign of every ring is tried as the target (386 targets).
 
-## Míra a nula
+## Measure and null
 
-- Pro každý cíl počet slov začínajících `q`, jejichž zbytek se při něm napíše (jeden až tři kusy, znak pod značkou se vynechává, kolo `12|3|4`).
-- Nula stejným kódem: za každý zbytek jiné slovo stránek se stejným prvním znakem a stejnou délkou (když takové není, se stejnou délkou), 20 losů, každý los se svým nejlepším cílem.
-- Pokyn na jedno místo by dal zbytkům cíl, který jiná slova nemají.
-- První podoba nuly hlídala jen první znak a u `ch` dala falešný přebytek (143 proti 116 až 130): zbytky za `ch` jsou krátké a krátké slovo napíše skoro každé nastavení. Proto se losuje i podle délky.
+- For each target the number of words beginning with `q` whose remainder is written at it (one to three pieces, the sign under the mark is skipped, wheel `12|3|4`).
+- The null by the same code: for each remainder another word of the pages with the same first sign and the same length (when there is none, with the same length), 20 draws, each draw with its best target.
+- An instruction to one place would give the remainders a target that other words do not have.
+- The first form of the null watched only the first sign and gave a false excess for `ch` (143 against 116 to 130): the remainders after `ch` are short and almost every setting writes a short word. That is why the draw is also by length.
 
-## Výsledek: ne pro tenhle tvar
+## Result: ne for this shape
 
-| | slov | zbytek jde napsat někde | nejlepší cíl | nejlepší cíl losů |
+| | words | the remainder can be written somewhere | best target | best target of the draws |
 |---|---|---|---|---|
-| `q`, čtyři stránky | 127 | 114 | 78 (`e` v `teodar`, r4) | 78,7 (68 až 86) |
-| `q`, bez f66r | 83 | 70 | 47 (`k` řady) | 50,4 (46 až 56) |
-| `ch`, čtyři stránky | 191 | 170 | 143 (`k` r4) | 144,3 (134 až 149) |
-| `ch`, bez f66r | 153 | 137 | 113 (`k` r4) | 111,9 (106 až 118) |
-| `q`, zapojení 2,2,2,0 | 127 | 108 | 71 (171 řady) | 72,4 (60 až 82) |
+| `q`, four pages | 127 | 114 | 78 (`e` in `teodar`, r4) | 78.7 (68 to 86) |
+| `q`, without f66r | 83 | 70 | 47 (`k` of the row) | 50.4 (46 to 56) |
+| `ch`, four pages | 191 | 170 | 143 (`k` r4) | 144.3 (134 to 149) |
+| `ch`, without f66r | 153 | 137 | 113 (`k` r4) | 111.9 (106 to 118) |
+| `q`, wiring 2,2,2,0 | 127 | 108 | 71 (171 of the row) | 72.4 (60 to 82) |
 
-Zbytky za `q` ani za `ch` nemají společné místo: jejich nejlepší cíl je stejně dobrý jako nejlepší cíl stejně dlouhých obyčejných slov.
+The remainders after `q` and after `ch` have no place in common: their best target is as good as the best target of ordinary words of the same length.
 
-**Cíl na `qokar`** (značka prstence 1 na jednom z jeho znaků; zbytky | losy):
+**Target on `qokar`** (the mark of ring 1 on one of its signs; remainders | draws):
 
-| znak | zapojení 1,2,2,0 | bez f66r | zapojení 2,2,2,0 |
+| sign | wiring 1,2,2,0 | without f66r | wiring 2,2,2,0 |
 |---|---|---|---|
-| `q` | 26 \| 33,9 (26 až 43) | 18 \| 22,3 (13 až 28) | 39 \| 30,5 (25 až 36) |
-| `o` | 23 \| 30,5 (26 až 39) | 15 \| 19,2 (14 až 26) | 39 \| 30,4 (24 až 36) |
-| `k` | 31 \| 44,2 (38 až 55) | 21 \| 29,4 (24 až 37) | 51 \| 53,7 (47 až 59) |
-| `a` | 22 \| 40,5 (31 až 49) | 14 \| 25,8 (23 až 31) | 19 \| 25,4 (20 až 33) |
-| `r` | 25 \| 39,6 (31 až 48) | 14 \| 24,9 (21 až 30) | 18 \| 27,4 (21 až 33) |
+| `q` | 26 \| 33.9 (26 to 43) | 18 \| 22.3 (13 to 28) | 39 \| 30.5 (25 to 36) |
+| `o` | 23 \| 30.5 (26 to 39) | 15 \| 19.2 (14 to 26) | 39 \| 30.4 (24 to 36) |
+| `k` | 31 \| 44.2 (38 to 55) | 21 \| 29.4 (24 to 37) | 51 \| 53.7 (47 to 59) |
+| `a` | 22 \| 40.5 (31 to 49) | 14 \| 25.8 (23 to 31) | 19 \| 25.4 (20 to 33) |
+| `r` | 25 \| 39.6 (31 to 48) | 14 \| 24.9 (21 to 30) | 18 \| 27.4 (21 to 33) |
 
-S kolem nastaveným na `qokar` se napíše nejvýš 51 zbytků ze 127. Když značku nese disk 1, je to míň než u obyčejných slov; když disk 2, je to na `q` a `o` těsně nad losy a na `a` a `r` pod nimi. Skok na `qokar`, po kterém se zbytek napíše z téhož nastavení, text nepíše.
+With the wheel set on `qokar`, at most 51 remainders of 127 are written. When the mark is carried by disc 1, it is fewer than for ordinary words; when by disc 2, it is just above the draws on `q` and `o` and below them on `a` and `r`. A jump to `qokar` after which the rest of the word is written from the same setting is not what the text writes.
 
-## Co to neříká
+## What it does not say
 
-- Zkoušel se cíl, který drží jednu vzájemnou polohu dvou disků; třetí disk je volný. Pokyn, který nastaví celé kolo, je přísnější a vyjde hůř.
-- Cíl je pro všechna `q` týž. Cíl, který závisí na tom, co stálo před `q` (jeho autoklíč: „nastavím disk na poslední písmeno předchozího slova“), zkoušený není.
-- Platí pro rozvržení `12|3|4`, dvě zapojení a tvar „zbytek z jednoho až tří kusů při jedné poloze“.
-- 127 slov, z toho 44 na f66r. Rozdíl několika slov tu nic neznamená.
+- A target was tried that holds one mutual position of two discs; the third disc is free. An instruction that sets the whole wheel is stricter and comes out worse.
+- The target is the same for all `q`. A target that depends on what stood before `q` (its autokey: "I set the disc to the last letter of the previous word") has not been tried.
+- It holds for the layout `12|3|4`, two wirings and the shape "the remainder of one to three pieces at one position".
+- 127 words, of which 44 on f66r. A difference of a few words means nothing here.
 
-## Hypotéza dál (agentka kola)
+## Hypothesis onward (the wheel agent)
 
-`q` nestaví kolo na místo dané předem. Jestli je pokyn, pak cíl určuje něco, co se mění slovo od slova: poslední znak slova před ním, nebo znak otevřeného textu. První se dá zkusit týmž příkazem (cíl = znak, kterým končí předchozí slovo, nula = znak, kterým končí jiné slovo).
+`q` does not set the wheel to a place given in advance. If it is an instruction, then the target is determined by something that changes from word to word: the last sign of the word before it, or a sign of the plaintext. The first can be tried with the same command (target = the sign with which the previous word ends, null = the sign with which another word ends).
 
-## Soubory
+## Files
 
 - `orders_q_four_pages_run.txt`, `orders_q_without_f66r_run.txt`, `orders_q_four_pages_wiring_2220_run.txt`
 - `orders_ch_four_pages_run.txt`, `orders_ch_without_f66r_run.txt`
-- Pustit (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py orders --order q --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0`
+- Run (from `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py orders --order q --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0`

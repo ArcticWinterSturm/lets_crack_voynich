@@ -3,44 +3,44 @@
 ```toml
 jmeno = "round_trip"
 datum = 2026-11-20
-co = "Každý krátký program se stavem (1 až 3 kroky × operace × rodina zobáčku × pravidlo stavu × úsek) jako šifra: zašifruje latinu, přečte ji zpátky, pak čte rukopis a co projde, jde baterií testů (rodina pro pool)"
-otazka = "Které postupy s kolem čtenář se stejným kolem přečte zpátky jednoznačně, kolik slov rukopisu každý z nich umí napsat a čte některý rukopis jako jazyk?"
-mira = "Síto 1: podíl písmen latiny, která se po zašifrování a přečtení týmž programem vrátí na místo (`back`, práh 0,95). Síto 2: podíl slov jeho čtyř stránek (a vzorků jazyka A a B, ZL), které program přečte (`parsed`, Viterbi přes 68 poloh startu). Síto 3 nad 0,5 jeho stránek: baterie `untwist.judged_by_battery` (`decrypt.measure`, nula `words`, pořadí abecedy se nepředpokládá)."
-nula = "V baterii slova řádku v jiném pořadí (`words`); u zasazeného textu tentýž text se slovy každé stránky přeházenými."
-kontrola = "Zasazený člen `q4+thread4+thread2+item|none|f0|aim:plain.q1|page` (autoklíč na otevřené písmeno): back 1,000, rozebere 1,000 slov, baterie C z +560, E pokrytí 0,759 z +73,9, latina čitelná; tentýž text se slovy přeházenými C z +0,8. Zasazený text jde v každém dílu celou cestou: drží v 50 z 50 a 300 z 300 dílů. `control_run.txt`"
+co = "Every short program with a state (1 to 3 steps × operation × family of the beak × rule of the state × section) as a cipher: it enciphers Latin, reads it back, then reads the manuscript and what passes goes through the battery of tests (a family for the pool)"
+otazka = "Which procedures with a wheel does a reader with the same wheel read back unambiguously, how many words of the manuscript can each of them write, and does any read the manuscript as a language?"
+mira = "Sieve 1: the share of letters of Latin that after enciphering and reading by the same program come back to their place (`back`, threshold 0.95). Sieve 2: the share of words of his four pages (and of samples of language A and B, ZL) that the program reads (`parsed`, Viterbi over 68 start positions). Sieve 3 over 0.5 of his pages: the battery `untwist.judged_by_battery` (`decrypt.measure`, null `words`, the order of the alphabet is not assumed)."
+nula = "In the battery the words of a line in another order (`words`); for the planted text the same text with the words of each page shuffled."
+kontrola = "The planted member `q4+thread4+thread2+item|none|f0|aim:plain.q1|page` (an autokey on the plaintext letter): back 1.000, parses 1,000 words, the battery C z +560, E coverage 0.759 z +73.9, Latin readable; the same text with the words shuffled C z +0.8. The planted text goes the whole way in every part: it holds in 50 of 50 and 300 of 300 parts. `control_run.txt`"
 skript = "scripts/bruteforcers/short_programs/round_trip.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: z 1 045 580 členů baterií prošli 3 a žádný nestojí (C z 0,5 až 2,7, E z −0,8 až 1,0, latina nečitelná); strop okolo poloviny slov jeho stránek (nejlíp 0,514), slova `qo-` + cokoli jiného než `k` a lavice s vysokým znakem nečte skoro nikdo"
-vysledek = "Várka 1 a 2 kroky: 202 032 členů, latinu vrátí 41 218, aspoň 0,3 jeho stránek rozebere 132, aspoň 0,5 tři, baterií 3, žádný nestojí. Várka 3 kroky: 843 548 členů, latinu vrátí 248 436, aspoň 0,3 rozebere 653, aspoň 0,5 nikdo (nejlíp 0,491). Nejlepší všude autoklíč na otevřené písmeno, ztrácí 0,30 až 0,55 latiny."
+vysledek = "Batch 1 and 2 steps: 202,032 members, 41,218 return Latin, at least 0.3 of his pages is parsed by 132, at least 0.5 by three, through the battery 3, none stands. Batch of 3 steps: 843,548 members, 248,436 return Latin, at least 0.3 is parsed by 653, at least 0.5 by nobody (the best 0.491). The best everywhere an autokey on the plaintext letter, it loses 0.30 to 0.55 of Latin."
 fakta = ["I361"]
 soubory = ["control_run.txt", "probe_run.txt", "probe.json", "summary_s12_run.txt", "summary_s3_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 23. 11. 2026)"
+vyplneno = "by hand (write-up, 23 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 20. 11. 2026 (chat agentky kola, ~13:40): „hele takovej napad - co takhle zkusit vzit vsechny predstavitelny zpusoby pouziti iterativne, zasifrovat jimi latinu, hned ji zkusit desifrovat a pokud vyleze, zkusit to na voynichstine s baterii testu?“; na plán agentky kola o třech sítech: „ok“.
+**Question.** RemoteFox 20 Nov 2026 (the wheel agent's chat, ~13:40): "hey, such an idea - what about trying to take all imaginable ways of use iteratively, encipher Latin with them, immediately try to decipher it and if it comes out, try it on Voynichese with a battery of tests?"; to the wheel agent's plan of three sieves: "ok".
 
-**Verdikt: ne.** Dvě várky, 50 dílů (1 a 2 kroky) a 300 dílů (3 kroky); odhad při stavbě várek ~23 a ~160 jádro-hodin.
+**Verdict: ne.** Two batches, 50 parts (1 and 2 steps) and 300 parts (3 steps); the estimate when building the batches ~23 and ~160 core-hours.
 
-| | 1 a 2 kroky (`summary_s12_run.txt`) | 3 kroky (`summary_s3_run.txt`) |
+| | 1 and 2 steps (`summary_s12_run.txt`) | 3 steps (`summary_s3_run.txt`) |
 |---|---|---|
-| členů | 202 032 | 843 548 |
-| vrátí latinu (back ≥ 0,95) | 41 218 | 248 436 |
-| rozebere aspoň 0,1 / 0,3 / 0,5 jeho stránek | 30 555 / 132 / 3 | 81 379 / 653 / 0 |
-| baterií | 3 | 0 |
-| nejlepší (stránky / A / B) | 0,514 / 0,495 / 0,480 | 0,491 / 0,472 / 0,453 |
+| members | 202,032 | 843,548 |
+| return Latin (back ≥ 0.95) | 41,218 | 248,436 |
+| parse at least 0.1 / 0.3 / 0.5 of his pages | 30,555 / 132 / 3 | 81,379 / 653 / 0 |
+| through the battery | 3 | 0 |
+| the best (pages / A / B) | 0.514 / 0.495 / 0.480 | 0.491 / 0.472 / 0.453 |
 
-- **Baterie.** Tři členové (`q2+find4+above+sign|sign_bench|f3|turn:word:67,aim:plain.same|page`, `q3+find4+thread1+sign|none|f0|turn:word:67,aim:plain.same|page`, `q2+find4+above+sign|none|f3|…`): C z +0,5 / +2,7 / +1,3, E pokrytí 0,322 / 0,326 / 0,291 (z +1,0 / +0,4 / −0,8); čtou směs krátkých kusů („a e ci me e r sen o t iu eo c e cere…“).
-- **Kdo je nahoře.** Všichni nejlepší jsou autoklíč na otevřené písmeno (`find` + `thread`/`above` + `sign`, `aim:plain.*`) a ztrácejí 0,30 až 0,55 své latiny (`lost`): okruhem projdou jen proto, že práh `back` se počítá z napsaných písmen.
-- **Co nečte nikdo.** Po várce 1 nerozebere žádný člen, který vrací latinu, 226 z 3 269 slov (170 tvarů): skoro samá `qo-` (`qokaiin` 15, `qodaiin` 6, `qockhy` 5, `qotchy` 5, `qotaiin` 4) a lavice s vysokým znakem (`chckhey`, `checkhy`); `qokedy` (32 slov) čtou 2 členové z 41 218, `qokeedy` 1. Se třemi kroky zbývá 64 slov (53 tvarů): `qodaiin` 6, `qotaiin` 4, pak nejistá čtení s `?`; `qokaiin` čte 5 členů z 248 436. Na kole je `q` jen v `qokar`; odtud osa `q` jako značka mimo kolo v `round_trip_prefix`.
+- **The battery.** Three members (`q2+find4+above+sign|sign_bench|f3|turn:word:67,aim:plain.same|page`, `q3+find4+thread1+sign|none|f0|turn:word:67,aim:plain.same|page`, `q2+find4+above+sign|none|f3|…`): C z +0.5 / +2.7 / +1.3, E coverage 0.322 / 0.326 / 0.291 (z +1.0 / +0.4 / −0.8); they read a mixture of short pieces ("a e ci me e r sen o t iu eo c e cere…").
+- **Who is at the top.** All the best are an autokey on the plaintext letter (`find` + `thread`/`above` + `sign`, `aim:plain.*`) and lose 0.30 to 0.55 of their Latin (`lost`): they pass the round trip only because the threshold `back` is counted from the written letters.
+- **What nobody reads.** After batch 1 no member that returns Latin parses 226 of 3,269 words (170 shapes): almost all `qo-` (`qokaiin` 15, `qodaiin` 6, `qockhy` 5, `qotchy` 5, `qotaiin` 4) and benches with a gallows (`chckhey`, `checkhy`); `qokedy` (32 words) is read by 2 members of 41,218, `qokeedy` by 1. With three steps 64 words (53 shapes) remain: `qodaiin` 6, `qotaiin` 4, then uncertain readings with `?`; `qokaiin` is read by 5 members of 248,436. On the wheel `q` is only in `qokar`; hence the axis `q` as a mark outside the wheel in `round_trip_prefix`.
 
-**Meze.**
-- Jen krátké programy z `steps.py` (1 až 3 kroky, jedna pevná čtvrtina), operace a pravidla stavu `bench_sieve`; úseky `page` a `line`. Prahy 0,95 (back) a 0,5 (rozebraná slova) jsou volba agentky.
-- Okruh je latina v tvaru tří stránek jazyka A; baterie jen nad 0,5 jeho stránek, tedy u tří členů.
-- Člen, který okruhem neprojde, se nesoudí: písmena, která týž kus píše týmž natočením, čtenář nerozliší.
-- `lost` se nefiltruje; autoklíč na otevřené písmeno s neznámým pořadím abecedy se tu nehledá (abeceda na řadě je klíč zasazeného textu, rukopis čte Viterbi přes polohy, pořadí řeší až baterie).
+**Limits.**
+- Only short programs from `steps.py` (1 to 3 steps, one fixed quarter), operations and state rules of `bench_sieve`; sections `page` and `line`. The thresholds 0.95 (back) and 0.5 (parsed words) are the wheel agent's choice.
+- The round trip is Latin in the shape of three pages of language A; the battery only over 0.5 of his pages, i.e. for three members.
+- A member that does not pass the round trip is not judged: letters that the same piece writes with the same turn the reader does not distinguish.
+- `lost` is not filtered; an autokey on the plaintext letter with an unknown order of the alphabet is not searched here (the alphabet on the row is the key of the planted text, the manuscript is read by Viterbi over positions, the order is solved only by the battery).
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip.py control > results/2026-11-20_round_trip/control_run.txt
@@ -48,4 +48,4 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_p
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip.py summary pool/round_trip_*.json
 ```
 
-Souhrny obou várek jsou `summary` nad checkpointy dílů každé várky zvlášť (`summary_s12_run.txt`, `summary_s3_run.txt`).
+The summaries of both batches are `summary` over the checkpoints of the parts of each batch separately (`summary_s12_run.txt`, `summary_s3_run.txt`).

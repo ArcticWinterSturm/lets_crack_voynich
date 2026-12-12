@@ -3,43 +3,43 @@
 ```toml
 jmeno = "reader_sweep"
 datum = 2026-11-19
-co = "Která místa slova nesou písmeno a jak se drží stav: každé rozdělení slova na dva symboly pod každým čtenářem (rodina pro pool)"
-otazka = "Čtenáři pro šifru se stavem čtou text symbolů, ale řez slova na symboly byl dosud volba agentek (čtyři schémata). Dá některé jiné rozdělení deseti míst jednotky slova na symboly pod některým čtenářem čtení?"
-mira = "Jednotka slova má deset míst (předpona, lavice, vysoký znak, druhá lavice, počet `e`, `a`/`o`, tahy `i`, `d`, koncový znak, `y`; A13). Schéma bere místa v pořadí, nejvýš dvě vynechá a zbytek rozřízne na dva symboly; jen schémata se 17 až 60 symboly na druh (106 ze 460). Čtenáři: `letters`, `one disc`, `two discs`, `first:letters`, `page:letters` (move_reader, disc_reader, setting_reader). Log2 věrohodnost na symbol, text nad svou nulou, minus totéž u textu z vlastního řetězu symbolů."
-nula = "Slova řádku v jiném pořadí; u čtenářů s pootočením značky rozdané mezi řádky znovu. Text vylosovaný z řetězu symbolů rukopisu samého a jeho nula. Jednotka se soudí proti všem jednotkám svého čtenáře (medián a rozptyl)."
-kontrola = "Každá jednotka má vlastní latinu zapsanou tak, jak její čtenář čte; soudí se jen jednotky, kde se vrátilo aspoň 0,9 písmen. Před zařazením ověřeno na každém stroji poolu."
+co = "Which places of a word carry a letter and how the state is held: every split of a word into two symbols under every reader (a family for the pool)"
+otazka = "Readers for a cipher with a state read a text of symbols, but the cut of a word into symbols has so far been the agents' choice (four schemes). Does some other split of the ten places of a word unit into symbols give a reading under some reader?"
+mira = "A word unit has ten places (prefix, bench, gallows, second bench, number of `e`, `a`/`o`, strokes `i`, `d`, final sign, `y`; A13). A scheme takes the places in order, drops at most two and cuts the rest into two symbols; only schemes with 17 to 60 symbols per kind (106 of 460). Readers: `letters`, `one disc`, `two discs`, `first:letters`, `page:letters` (move_reader, disc_reader, setting_reader). Log2 likelihood per symbol, the text over its null, minus the same for a text from its own chain of symbols."
+nula = "The words of a line in another order; for readers with a turn of the label dealt among lines anew. A text drawn from the chain of symbols of the manuscript itself and its null. A unit is judged against all units of its reader (median and spread)."
+kontrola = "Every unit has its own Latin written as its reader reads; only units where at least 0.9 of letters came back are judged. Verified before inclusion on every machine of the pool."
 skript = "scripts/analysis/slovo/reader_sweep.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: žádné rozdělení slova na dva symboly pod žádným z pěti čtenářů nedá víc než pár setin bitu na symbol nad textem z vlastního řetězu; zasazená latina dává 0,3 až 0,5"
-vysledek = "530 jednotek (106 schémat × 5 čtenářů); text nad svou nulou minus totéž u textu z řetězu, nejvíc: `letters` +0,0074, `one disc` +0,0247 (25 schémat s prošlou kontrolou), `two discs` +0,0150, `first:letters` +0,0564, `page:letters` +0,0378; mediány −0,027 až +0,001."
+vysledek = "530 units (106 schemes × 5 readers); the text over its null minus the same for a text from the chain, the most: `letters` +0.0074, `one disc` +0.0247 (25 schemes with a passed check), `two discs` +0.0150, `first:letters` +0.0564, `page:letters` +0.0378; medians −0.027 to +0.001."
 fakta = ["I341"]
 soubory = ["reader_sweep_run.txt", "probe_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 19. 11. 2026)"
+vyplneno = "by hand (write-up, 19 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 18. 11. 2026 (chat agentky kola): „mame nejakou hypotezu co jde hledat bruteforcem?“; na odpověď agentky (rozdělení slova na symboly × čtenář): „no ok“, pak „no, ok, dej to pak do poolu“.
+**Question.** RemoteFox 18 Nov 2026 (the wheel agent's chat): "do we have some hypothesis that can be searched by brute force?"; to the agent's answer (a split of a word into symbols × a reader): "well ok", then "well, ok, then put it in the pool".
 
-**Verdikt: ne.** Osm stránek (čtyři jeho čtení, čtyři ZL), 7 638 symbolů na schéma, latina. 530 jednotek, 263 dílů, 198 jádro-hodin. Sloupec „nejvíc“ je text nad svou nulou minus totéž u textu z řetězu, v bitech na symbol:
+**Verdict: ne.** Eight pages (four of his reading, four ZL), 7,638 symbols per scheme, Latin. 530 units, 263 parts, 198 core-hours. The column "the most" is the text over its null minus the same for a text from the chain, in bits per symbol:
 
-| čtenář | jednotek s prošlou kontrolou | medián | rozptyl | nejvíc | schéma |
+| reader | units with a passed check | median | spread | the most | scheme |
 |---|---|---|---|---|---|
-| `letters` | 102 ze 106 | −0,027 | 0,015 | +0,007 | |
-| `one disc` | 25 ze 106 | −0,003 | 0,015 | +0,025 | `btB\|eaidc` |
-| `two discs` | 93 ze 106 | +0,001 | 0,008 | +0,015 | |
-| `first:letters` | 77 ze 106 | −0,005 | 0,017 | +0,056 | `Pt\|Baidcy` |
-| `page:letters` | 68 ze 106 | −0,020 | 0,017 | +0,038 | `PtB\|eaicy` |
+| `letters` | 102 of 106 | −0.027 | 0.015 | +0.007 | |
+| `one disc` | 25 of 106 | −0.003 | 0.015 | +0.025 | `btB\|eaidc` |
+| `two discs` | 93 of 106 | +0.001 | 0.008 | +0.015 | |
+| `first:letters` | 77 of 106 | −0.005 | 0.017 | +0.056 | `Pt\|Baidcy` |
+| `page:letters` | 68 of 106 | −0.020 | 0.017 | +0.038 | `PtB\|eaicy` |
 
-- Zasazená latina má pod svým čtenářem +0,3 až +0,5. Nejlepší jednotka rukopisu je devítina toho a je u čtenáře s pootočením, kde učení skáče mezi starty o ~0,04 (zkušební díl: pravé značky pod rozdanými) a kde zisk pravých značek je třídění řádků podle slovníku, ne pootočení (`2026-11-18_setting_reader`, rozdaná pořadí řádků tabulky dají totéž).
-- U čtenářů bez pootočení není nad textem z řetězu nic.
+- Planted Latin has under its reader +0.3 to +0.5. The best unit of the manuscript is a ninth of that and is at a reader with a turn, where learning jumps between starts by ~0.04 (a test part: true labels under dealt ones) and where the gain of true labels is a sorting of lines by vocabulary, not a turn (`2026-11-18_setting_reader`, dealt orders of the rows of the table give the same).
+- For readers without a turn there is nothing over a text from the chain.
 
-**Meze.**
-- Všech 106 schémat má dva symboly na jednotku a drží aspoň osm míst z deseti: schéma s jedním symbolem a nejvýš dvěma vynechanými místy má vždy přes 60 druhů symbolů. Jednosymbolová schémata s víc vynechanými místy (`core`, `front`) jsou v `2026-11-18_move_reader` a `2026-11-18_disc_reader`.
-- `one disc` se soudí jen na čtvrtině schémat: jinde se zasazená latina se šesti starty nenašla.
-- Symbol tvoří sousední místa; abeceda na řadě popořadě (posunutá, zrcadlená a krokovaná pořadí jsou pro tyhle čtenáře totéž, zamíchané se nehledá); latina; čtyři z osmi stránek ZL.
-- Řez slova na jednotky o deseti místech je předpoklad všech schémat.
+**Limits.**
+- All 106 schemes have two symbols per unit and hold at least eight places of ten: a scheme with one symbol and at most two dropped places always has over 60 kinds of symbols. One-symbol schemes with more dropped places (`core`, `front`) are in `2026-11-18_move_reader` and `2026-11-18_disc_reader`.
+- `one disc` is judged only on a quarter of the schemes: elsewhere the planted Latin was not found with six starts.
+- A symbol is formed by neighbouring places; the alphabet on the row in order (shifted, mirrored and stepped orders are the same for these readers, a shuffled one is not searched); Latin; four of eight pages ZL.
+- The cut of a word into units of ten places is an assumption of all schemes.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/reader_sweep.py schemes

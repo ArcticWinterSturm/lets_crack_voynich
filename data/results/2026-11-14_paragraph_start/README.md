@@ -3,60 +3,60 @@
 ```toml
 jmeno = "paragraph_start"
 datum = 2026-11-14
-co = "První řádek odstavce proti kolu: skládá se z celých slov kola a drobí se text až potom (RemoteFox 14. 11.), nebo ne? A výpis všech lavic s okolím."
-otazka = "Jsou slova u začátku odstavce z kola složená z míň, větších kusů než slova dál?"
-mira = "Na slovo (box.wheel.envelope, výstupní prstence 1, 3, 4): nejmenší počet kusů kola, ze kterých jde složit, na znak; slovo z jednoho kusu; slovo jako celá položka; slovo, které nese celou položku (3+ znaky) a nejvýš dva znaky navíc (`f` čteno jako `p`); slovo s úsekem 3+ znaků, který má na kole jediné místo. Podle řádku odstavce a podle pořadí slova od jeho začátku."
-nula = "Tolik řádků každé stránky, kolik má odstavců, vylosovaných jako první řádky (2 000 losů): rozdíl první řádky minus ostatní proti losům. Slova řádku zůstávají spolu."
-kontrola = "tests/analysis/test_paragraph_start.py; zasazený text ne (počty nad textem proti losům jeho vlastních řádků)"
+co = "The first line of a paragraph against the wheel: is it composed of whole words of the wheel and the text crumbles only afterwards (RemoteFox 14 Nov), or not? And a printout of all benches with their surroundings."
+otazka = "Are the words at the start of a paragraph composed from the wheel from fewer, larger pieces than the words further on?"
+mira = "Per word (box.wheel.envelope, output rings 1, 3, 4): the smallest number of pieces of the wheel from which it can be composed, per sign; a word of one piece; a word as a whole item; a word that carries a whole item (3+ signs) and at most two signs extra (`f` read as `p`); a word with a section of 3+ signs that has a single place on the wheel. By the line of the paragraph and by the order of the word from its start."
+nula = "As many lines of each page as it has paragraphs, drawn as first lines (2,000 draws): the difference first lines minus other lines against the draws. The words of a line stay together."
+kontrola = "tests/analysis/test_paragraph_start.py; planted text no (counts over the text against draws of its own lines)"
 skript = "scripts/analysis/kolo/paragraph_start.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne, obráceně: první řádek odstavce je vůči kolu nejdrobnější; celá slova kola na něm nepřevažují ani s vloženým znakem"
-vysledek = "První řádky berou o 0,042 kusu na znak víc než ostatní řádky (losy −0,003 ± 0,012, z +3,7, 0 z 2 000 losů tak daleko), v 17 odstavcích z 20. Slov z jednoho kusu 13 % proti 18 až 27 % (z −2,5), celých položek 6 % proti 9 až 14 % (z −2,3). Položka + nejvýš dva znaky navíc 21 % proti 24 až 27 % (z −1,6, od losů se neliší). Lavic je 53; `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38; co ve slově následuje po lavici, nezávisí na tom, je-li v ní `k`, nebo `t`."
+vysledek = "First lines take 0.042 pieces per sign more than other lines (draws −0.003 ± 0.012, z +3.7, 0 of 2,000 draws that far), in 17 paragraphs of 20. Words of one piece 13 % against 18 to 27 % (z −2.5), whole items 6 % against 9 to 14 % (z −2.3). Item + at most two signs extra 21 % against 24 to 27 % (z −1.6, does not differ from draws). There are 53 benches; `cph`/`cfh` stand on the first line of a paragraph 9× of 15, `ckh`/`cth` 1× of 38; what follows in the word after a bench does not depend on whether `k` or `t` is in it."
 fakta = ["I321"]
 soubory = ["paragraph_start_run.txt", "paragraph_start_benches_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 14. 11. 2026)"
+vyplneno = "by hand (write-up, 14 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 14. 11. 2026 (~01:45, chat agentky kola): „mozna zobacky ze zacatku ukazuji na cely slova? a teprve po par krocich vznikne nejaka fragmentace?“ S kresbou to sedí: v nakreslené poloze míří zobáček prstence 4 (305 až 309°) na začátek `daiin` prstence 3 (305,6°), na mezeru před začátkem prstence 1 a na první `o` řady, takže kus uříznutý tam je celá položka. Vedle toho věta agentky kola z téže noci, že první řádky odstavců f66r „jdou po úseku prstence“ (f66r.50 po `daiin otey ofchey`): viděná ve třech řádcích, tady změřená přes všechny.
+**Question.** RemoteFox 14 Nov 2026 (~01:45, the wheel agent's chat): "maybe the beaks at the start point to whole words? and only after a few steps some fragmentation arises?" It fits the drawing: in the drawn position the beak of ring 4 points (305 to 309°) at the start of `daiin` of ring 3 (305.6°), at the gap before the start of ring 1 and at the first `o` of the row, so the piece cut there is a whole item. Beside it the wheel agent's sentence of the same night that the first lines of the paragraphs of f66r "go along a section of the ring" (f66r.50 along `daiin otey ofchey`): seen in three lines, here measured over all of them.
 
-**Verdikt: ne, obráceně.** První řádek odstavce je z kola složený nejdrobněji a celá slova kola přibývají až od druhého řádku. Věta agentky kola o prvních řádcích neplatí: sedí pro první tři slova f66r.50 (`daiin` + `p`, `otey` + `e d`, `ofchey` + `d`), ne pro první řádky.
+**Verdict: ne, the other way round.** The first line of a paragraph is composed from the wheel most finely and whole words of the wheel increase only from the second line. The wheel agent's sentence about the first lines does not hold: it fits the first three words of f66r.50 (`daiin` + `p`, `otey` + `e d`, `ofchey` + `d`), not the first lines.
 
-**Čísla** (`paragraph_start_run.txt`; jeho čtyři stránky f66r, f58r, f49v, f85r1, 1 137 slov, 20 odstavců):
+**Numbers** (`paragraph_start_run.txt`; his four pages f66r, f58r, f49v, f85r1, 1,137 words, 20 paragraphs):
 
-| řádek odstavce | slov | kusů na znak | slovo z jednoho kusu | celá položka | položka | + 1 znak | + 2 znaky | úsek s jediným místem |
+| line of the paragraph | words | pieces per sign | word of one piece | whole item | item | + 1 sign | + 2 signs | section with a single place |
 |---|---|---|---|---|---|---|---|---|
-| první | 188 | 0,508 | 0,13 | 0,06 | 0,04 | 0,07 | 0,10 | 0,38 |
-| druhý | 198 | 0,460 | 0,27 | 0,14 | 0,10 | 0,09 | 0,07 | 0,42 |
-| třetí | 161 | 0,472 | 0,18 | 0,09 | 0,06 | 0,12 | 0,10 | 0,41 |
-| 4. až 6. | 296 | 0,465 | 0,24 | 0,14 | 0,08 | 0,06 | 0,13 | 0,43 |
-| další | 294 | 0,466 | 0,20 | 0,13 | 0,09 | 0,05 | 0,10 | 0,41 |
+| first | 188 | 0.508 | 0.13 | 0.06 | 0.04 | 0.07 | 0.10 | 0.38 |
+| second | 198 | 0.460 | 0.27 | 0.14 | 0.10 | 0.09 | 0.07 | 0.42 |
+| third | 161 | 0.472 | 0.18 | 0.09 | 0.06 | 0.12 | 0.10 | 0.41 |
+| 4th to 6th | 296 | 0.465 | 0.24 | 0.14 | 0.08 | 0.06 | 0.13 | 0.43 |
+| further | 294 | 0.466 | 0.20 | 0.13 | 0.09 | 0.05 | 0.10 | 0.41 |
 
-Bez slov s `p` nebo `f` má první řádek 0,505 kusu na znak (ostatní 0,458 až 0,472). Není to drobení krok za krokem: slova 1 až 9 od začátku odstavce mají 0,505 až 0,531 kusu na znak, od desátého 0,455 až 0,477; je to schod na konci prvního řádku.
+Without words with `p` or `f` the first line has 0.505 pieces per sign (the others 0.458 to 0.472). It is not crumbling step by step: words 1 to 9 from the start of a paragraph have 0.505 to 0.531 pieces per sign, from the tenth 0.455 to 0.477; it is a step at the end of the first line.
 
-První řádky minus ostatní řádky proti 2 000 losům (tolik vylosovaných řádků stránky, kolik má odstavců):
+First lines minus other lines against 2,000 draws (as many drawn lines of a page as it has paragraphs):
 
-| míra | text | losy | ± | z | losů stejně daleko |
+| measure | text | draws | ± | z | draws as far |
 |---|---|---|---|---|---|
-| kusů na znak | +0,042 | −0,003 | 0,012 | +3,74 | 0 |
-| slovo z jednoho kusu | −0,089 | +0,001 | 0,037 | −2,45 | 31 |
-| celá položka | −0,067 | −0,009 | 0,026 | −2,27 | 45 |
-| položka a nejvýš dva znaky navíc | −0,048 | +0,011 | 0,036 | −1,63 | 210 |
-| úsek s jediným místem na kole | −0,034 | +0,003 | 0,042 | −0,89 | 785 |
+| pieces per sign | +0.042 | −0.003 | 0.012 | +3.74 | 0 |
+| word of one piece | −0.089 | +0.001 | 0.037 | −2.45 | 31 |
+| whole item | −0.067 | −0.009 | 0.026 | −2.27 | 45 |
+| item and at most two signs extra | −0.048 | +0.011 | 0.036 | −1.63 | 210 |
+| section with a single place on the wheel | −0.034 | +0.003 | 0.042 | −0.89 | 785 |
 
-První řádek bere víc kusů na znak než zbytek svého odstavce v 17 odstavcích z 20.
+The first line takes more pieces per sign than the rest of its paragraph in 17 paragraphs of 20.
 
-**Na slovech.** f66r.50: `pdaiin` = `p` + `daiin`, `oteedy` = `otee` + `dy`, `opchedy` = `op` + `ched` + `y`, `chap` = `ch` + `a` + `p`, `chefchy` = `ch` + `efch` + `y`, `ypches` = `y` + `pch` + `es`, `cholpchd` = `cho` + `l` + `pch` + `d`. f58r.1: `cholfy` = `cho` + `l` + `f` + `y`, `shofchy` = `sh` + `ofch` + `y`, `chofchol` = `ch` + `ofch` + `ol`. f85r1.26: `qopchedy` = `q` + `op` + `ched` + `y`, `opchdy` = `o` + `pch` + `dy`, `qofchdy` = `q` + `ofch` + `dy`. Celý výpis prvních řádků slovo po slově (kusy a položka se znaky navíc) je na konci `paragraph_start_run.txt`.
+**On words.** f66r.50: `pdaiin` = `p` + `daiin`, `oteedy` = `otee` + `dy`, `opchedy` = `op` + `ched` + `y`, `chap` = `ch` + `a` + `p`, `chefchy` = `ch` + `efch` + `y`, `ypches` = `y` + `pch` + `es`, `cholpchd` = `cho` + `l` + `pch` + `d`. f58r.1: `cholfy` = `cho` + `l` + `f` + `y`, `shofchy` = `sh` + `ofch` + `y`, `chofchol` = `ch` + `ofch` + `ol`. f85r1.26: `qopchedy` = `q` + `op` + `ched` + `y`, `opchdy` = `o` + `pch` + `dy`, `qofchdy` = `q` + `ofch` + `dy`. The complete printout of the first lines word by word (pieces and an item with extra signs) is at the end of `paragraph_start_run.txt`.
 
-**Lavice** (`paragraph_start_benches_run.txt`; 53 na čtyřech stránkách: `ckh` 15, `cth` 23, `cph` 12, `cfh` 3; výpis každé s tím, co stojí před ní a za ní ve slově a v řádku). RemoteFox 14. 11. 2026: „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“.
+**Benches** (`paragraph_start_benches_run.txt`; 53 on four pages: `ckh` 15, `cth` 23, `cph` 12, `cfh` 3; a printout of each with what stands before and after it in the word and in the line). RemoteFox 14 Nov 2026: "you keep ignoring cth and other benches; they tell you something. setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account".
 
-Nové to není, je to totéž na jeho čtyřech stránkách v dnešním čtení (`ch` a `sh` znaky kola, lavice jeden znak): I215 (vysoký znak v lavici se chová jako vysoký znak s `e` za sebou, za lavicí chybí rodina `a` a `q`), I217 a I251 (u lavice kolo neskočí o čtvrtinu: „další kvadrant“ ani „přenastavení“ ne nad nakresleným kolem a obálkou), I241 (lavice nestojí na přepnutí prstence častěji než nula), I252 (lavice přerušuje běh jednotek) stojí od 26. 10. a 1. 11. nad celou knihou v ZL a ve čtení `ch` = `ee`.
+It is not new, it is the same on his four pages in today's reading (`ch` and `sh` signs of the wheel, a bench one sign): I215 (a gallows in a bench behaves like a gallows with `e` after it, after the bench the family `a` and `q` is missing), I217 and I251 (at a bench the wheel does not jump by a quarter: "another quadrant" nor "resetting" no over the drawn wheel and the envelope), I241 (benches do not stand on a switch of a ring more often than the null), I252 (a bench interrupts a run of units) stand from 26 Oct and 1 Nov over the whole book in ZL and in the reading `ch` = `ee`.
 
-- Před lavicí ve slově stojí `ch` 16×, `sh` 7×, `qo` 6×, nic 13×, zbytek jsou `ch`/`sh` s `e` nebo `o`. Za ní skoro vždy konec slova: `y` 18×, `ey` 8×, `dy` 7×, `edy` 6×, `ol` 4×.
-- `k` proti `t` v lavici nemění, co ve slově následuje: po `ckh` je `y` v 7 z 15, po `cth` v 10 z 23; `dy` 2 a 3, `ey` 2 a 3.
-- `cph`/`cfh` stojí na prvním řádku odstavce 9× z 15, `ckh`/`cth` 1× z 38 (na prvním řádku odstavce stojí 16,5 % slov). Vysoký znak v lavici se řídí stejným zákonem jako holý (`p`/`f` nese celý první řádek odstavce).
-**Čtení agentky kola (hypotéza, RemoteFox ji nepotvrdil).** Vysoký znak je v lavici tentýž znak jako mimo ni a zbytek slova na něm nezávisí; lavice je příznak navíc na kroku s vysokým znakem, a co říká, může být vidět až na tom, co se píše potom (zkouška: `data/results/2026-11-14_dial_quarters/`). První řádek odstavce je jiný režim: vysoký znak tam bere místo 9 řady (`p`/`f`, osa čtvrtiny) místo 7 a 11 (`k`, `t`) a slova jsou vůči kolu nejdrobnější.
+- Before a bench in a word stand `ch` 16×, `sh` 7×, `qo` 6×, nothing 13×, the rest are `ch`/`sh` with `e` or `o`. After it almost always the end of the word: `y` 18×, `ey` 8×, `dy` 7×, `edy` 6×, `ol` 4×.
+- `k` against `t` in a bench does not change what follows in the word: after `ckh` there is `y` in 7 of 15, after `cth` in 10 of 23; `dy` 2 and 3, `ey` 2 and 3.
+- `cph`/`cfh` stand on the first line of a paragraph 9× of 15, `ckh`/`cth` 1× of 38 (on the first line of a paragraph stand 16.5 % of words). A gallows in a bench follows the same law as a bare one (`p`/`f` carries the whole first line of a paragraph).
+**The wheel agent's reading (a hypothesis, RemoteFox did not confirm it).** The gallows in a bench is the same sign as outside it and the rest of the word does not depend on it; a bench is an extra flag on a step with a gallows, and what it says may be visible only in what is written afterwards (test: `data/results/2026-11-14_dial_quarters/`). The first line of a paragraph is a different regime: the gallows there takes place 9 of the row (`p`/`f`, the axis of the quarter) instead of 7 and 11 (`k`, `t`) and the words are the finest against the wheel.
 
-**Meze.** Čtyři stránky, 20 odstavců (z toho dva „odstavce“ f66r jsou předěly sloupce bez `p` na začátku). „Kusy“ jsou přesné kusy výstupních prstenců: slovo kola s vloženým znakem míra počítá jako řezané, proto vedle ní sloupce „položka a znaky navíc“. Slova knihy vznikají z položek kola (kniha nese otisk kola, I295), takže „míň celých položek“ může říkat jen, že první řádky mají jiný slovník; že ho mají, je známé. Výpis lavic nemá nulu.
+**Limits.** Four pages, 20 paragraphs (of which two "paragraphs" of f66r are column breaks without `p` at the start). "Pieces" are exact pieces of the output rings: a word of the wheel with an inserted sign the measure counts as cut, which is why beside it the columns "item and extra signs". The words of the book arise from the items of the wheel (the book carries the fingerprint of the wheel, I295), so "fewer whole items" may say only that first lines have a different vocabulary; that they have is known. The printout of benches has no null.
 
-**Příkazy** (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/paragraph_start.py run --show > results/2026-11-14_paragraph_start/paragraph_start_run.txt`; `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/paragraph_start.py benches > results/2026-11-14_paragraph_start/paragraph_start_benches_run.txt`.
+**Commands** (from `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/paragraph_start.py run --show > results/2026-11-14_paragraph_start/paragraph_start_run.txt`; `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/paragraph_start.py benches > results/2026-11-14_paragraph_start/paragraph_start_benches_run.txt`.

@@ -3,39 +3,39 @@
 ```toml
 jmeno = "round_trip_prefix"
 datum = 2026-11-21
-co = "Druhá generace round_trip: první písmeno slova píše předpona z prstence 1, zbytek slova druhý program, `q` jako značka, skok nebo kus prstence 1; větev `mark` bez niti (řez značkou otočného disku) a větev `thread` (rodina pro pool, várka `marknear2`)"
-otazka = "Napíše postup s předponou z prstence 1 slova `qo-`, na kterých se první generace lámala (`qodaiin`, `qotaiin`, `qokaiin`; `q` stojí na kole jen v `qokar` prstence 1), vrátí svou latinu, přečte jeho čtyři stránky a čte se jako jazyk?"
-mira = "Jako round_trip: síto 1 `back` ≥ 0,95, síto 2 podíl rozebraných slov jeho čtyř stránek (a vzorků A, B), zvlášť pro slova na `q`; baterie nad 0,5 jeho stránek. Větev `mark`: kolo 12|3|4, písmeno nastaví svůj disk značkou na znak písmene v řadě, druhý disk drží stav (místo T), předponu řeže z prstence 1 značka disku písmene, zbytek z druhého otočného prstence; řezy po znacích (`whole`, `head`, `tail`), čára v mezeře bere bližší položku (`near`)."
-nula = "V baterii slova řádku v jiném pořadí (`words`, 10 losů); u zasazeného textu tentýž text se slovy každé stránky přeházenými."
-kontrola = "Větev `mark` drží: zasazený člen `mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page` back 0,962, ztracená písmena 0,000, rozebere 0,997 slov, q-slova 1,000, baterie C z +12,1, E z +7,8, latina čitelná; přeházený C z +0,4. Větev `thread` NEPROŠLA (E z +3,5, ztrácí 0,132 písmen) a do poolu nešla. Zasazený text drží ve 41 dílech ze 41. `control_run.txt`"
+co = "The second generation of round_trip: the first letter of a word is written by a prefix from ring 1, the rest of the word by a second program, `q` as a mark, a jump or a piece of ring 1; a branch `mark` without a thread (a cut by the mark of a rotating disc) and a branch `thread` (a family for the pool, batch `marknear2`)"
+otazka = "Does a procedure with a prefix from ring 1 write the words `qo-` on which the first generation broke (`qodaiin`, `qotaiin`, `qokaiin`; `q` stands on the wheel only in `qokar` of ring 1), return its Latin, parse his four pages and read as a language?"
+mira = "As round_trip: sieve 1 `back` ≥ 0.95, sieve 2 the share of parsed words of his four pages (and of samples A, B), separately for words in `q`; the battery over 0.5 of his pages. Branch `mark`: wheel 12|3|4, a letter sets its disc by a mark onto a sign of the letter in the row, the second disc holds the state (place T), the prefix is cut from ring 1 by the mark of the disc of the letter, the rest from the second rotating ring; cuts by signs (`whole`, `head`, `tail`), a line in a gap takes the nearer item (`near`)."
+nula = "In the battery the words of a line in another order (`words`, 10 draws); for the planted text the same text with the words of each page shuffled."
+kontrola = "The branch `mark` holds: the planted member `mark.near|q1|dr4.17|hr3.30|pr4.14.tail|rr4.33.tail|aim:plain.q1,q:qo@|page` back 0.962, lost letters 0.000, parses 0.997 of words, q-words 1.000, the battery C z +12.1, E z +7.8, Latin readable; shuffled C z +0.4. The branch `thread` did NOT pass (E z +3.5, loses 0.132 of letters) and did not go to the pool. The planted text holds in 41 parts of 41. `control_run.txt`"
 skript = "scripts/bruteforcers/short_programs/round_trip_prefix.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: z 390 096 členů várky `marknear2` vrátí latinu 61, aspoň 0,3 jeho stránek nerozebere nikdo, baterií nikdo; nejlepší 0,228 slov (q-slova 0,307); předpona z prstence 1 + jeden kus nenapíše `-edy` ani začátek `ch`/`sh`"
-vysledek = "marknear2 (41 dílů, odhad ~30 jádro-hodin): 390 096 členů, latinu vrátí 61 (všichni se vstupem `q3`), aspoň 0,1 stránek rozebere 22, aspoň 0,3 nikdo. Nikdo nečte 2 131 z 3 269 slov (1 233 z 1 548 tvarů)."
+vysledek = "marknear2 (41 parts, estimate ~30 core-hours): 390,096 members, 61 return Latin (all with the input `q3`), at least 0.1 of the pages is parsed by 22, at least 0.3 by nobody. Nobody reads 2,131 of 3,269 words (1,233 of 1,548 shapes)."
 fakta = ["I362"]
 soubory = ["control_run.txt", "list_run.txt", "probe_run.txt", "probe_base_run.txt", "probe_base_summary_run.txt", "summary_marknear2_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 23. 11. 2026)"
+vyplneno = "by hand (write-up, 23 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 21. 11. 2026 (chat agentky kola, ~02:30), po popisu tří členů první generace, kteří došli k baterii: „ok, musime tam jeste nejak zapracovat hypotezu co zpusobuje ze se berou slova po q z kola. podle me je nejak dany ze prstenec 1 nejak dela predpony“; ~02:50: „also myslel jsem ze zkousime ted programy bez nite?“.
+**Question.** RemoteFox 21 Nov 2026 (the wheel agent's chat, ~02:30), after a description of three members of the first generation that reached the battery: "ok, we still have to somehow work in a hypothesis of what causes the words after q to be taken from the wheel. i think it is somehow given that ring 1 somehow makes prefixes"; ~02:50: "also i thought we are trying programs without a thread now?".
 
-**Verdikt: ne.** Várka `marknear2` (648 bází × 602 členů), 41 dílů.
+**Verdict: ne.** The batch `marknear2` (648 bases × 602 members), 41 parts.
 
-- **Trychtýř** (`summary_marknear2_run.txt`): 390 096 členů, latinu vrátí 61, aspoň 0,1 jeho stránek rozebere 22, aspoň 0,3 nikdo, baterií nikdo (práh 0,5). Všech 61 má vstup ve čtvrtině 3.
-- **Nejlepší** `mark.near|q3|dr4.1|hr3.18|pr4.1.head|rr4.1.tail|aim:lastrow.near,q:q|page`: 0,228 / 0,166 / 0,246 slov (stránky / A / B), q-slova 0,307, ostatní 0,218.
-- **Osa `q`.** Holé `q` jako značka čte q-slova z 0,29 až 0,32; `qo` jen 0,09; `qok` 0,28; bez `q` (off) 0. `daiin` a `qodaiin` se čtou, q-slova ale padají na `-edy` stejně jako ostatní.
-- **Co nečte nikdo** (2 131 z 3 269 slov): v šedesáti nejčastějších tvarech začíná většina na `ch`/`sh` (`chol` 38, `shedy` 37, `chedy` 34, `shol` 34, `chor` 26) a hodně končí na `-edy` (`qokedy` 32, `otedy`, `okedy`, `qotedy`). Předpona z prstence 1 + jeden kus nenapíše `-edy` (na kole není) ani začátek `ch`/`sh` (prstenec 1 má jen `sh`, `sher`, `shkeal`). Odtud větev `two` (`2026-11-21_round_trip_prefix_two/`).
-- **Zkušební základ** (`probe_base_summary_run.txt`, jedna báze, 602 členů): latinu vrátí 42, aspoň 0,3 nikdo; láme se na `daiin` (90×), `dal`, `ol`, `chol`, `shedy`.
-- **Nález při stavbě:** prstenec 1 dá předponu pro všech 17 písmen jen s pravidlem „čára v mezeře bere bližší položku“ (`near`); bez něj nejvýš 14.
+- **Funnel** (`summary_marknear2_run.txt`): 390,096 members, 61 return Latin, at least 0.1 of his pages is parsed by 22, at least 0.3 by nobody, through the battery nobody (threshold 0.5). All 61 have the input in quarter 3.
+- **The best** `mark.near|q3|dr4.1|hr3.18|pr4.1.head|rr4.1.tail|aim:lastrow.near,q:q|page`: 0.228 / 0.166 / 0.246 of words (pages / A / B), q-words 0.307, others 0.218.
+- **The axis `q`.** A bare `q` as a mark reads q-words from 0.29 to 0.32; `qo` only 0.09; `qok` 0.28; without `q` (off) 0. `daiin` and `qodaiin` are read, but q-words fail on `-edy` just like the others.
+- **What nobody reads** (2,131 of 3,269 words): among the sixty most frequent shapes most begin with `ch`/`sh` (`chol` 38, `shedy` 37, `chedy` 34, `shol` 34, `chor` 26) and many end in `-edy` (`qokedy` 32, `otedy`, `okedy`, `qotedy`). A prefix from ring 1 + one piece does not write `-edy` (it is not on the wheel) nor the start `ch`/`sh` (ring 1 has only `sh`, `sher`, `shkeal`). Hence the branch `two` (`2026-11-21_round_trip_prefix_two/`).
+- **A test base** (`probe_base_summary_run.txt`, one base, 602 members): 42 return Latin, at least 0.3 nobody; it breaks on `daiin` (90×), `dal`, `ol`, `chol`, `shedy`.
+- **A finding at the build:** ring 1 gives a prefix for all 17 letters only with the rule "a line in a gap takes the nearer item" (`near`); without it at most 14.
 
-**Meze.**
-- Puštěná jen várka `marknear2` (dvě různé značky). `marknear3`, `marknear4` (3 222 dílů, ~31 mil. členů, odhad ~2 250 jádro-hodin) a celá větev `thread` nepuštěné; `thread` má díru v kontrole (prstence 3 a 4 dají v jedné čtvrtině jen 8 až 9 položek na 17 písmen).
-- Role slova jen dvě (první písmeno, zbytek); poslední písmeno (Z) nepostavené.
-- Z baterie proti 3 losům nuly je šum (první generace), proto 10 losů; verdikt se tím nemění.
-- Autoklíč na otevřené písmeno s neznámým pořadím abecedy nepokrytý (jako `round_trip`).
+**Limits.**
+- Only the batch `marknear2` was run (two different marks). `marknear3`, `marknear4` (3,222 parts, ~31 million members, estimate ~2,250 core-hours) and the whole branch `thread` were not run; `thread` has a hole in the check (rings 3 and 4 give in one quarter only 8 to 9 items for 17 letters).
+- Only two roles of a word (the first letter, the rest); the last letter (Z) not built.
+- The battery against 3 draws of the null is noise (the first generation), hence 10 draws; the verdict does not change by it.
+- An autokey on the plaintext letter with an unknown order of the alphabet is not covered (as in `round_trip`).
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/round_trip_prefix.py list

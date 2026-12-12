@@ -1,71 +1,71 @@
-# Odkud se bere `ch` uvnitř slova, když je z kola (11. 11. 2026)
+# Where `ch` inside a word comes from, when it is from the wheel (11 Nov 2026)
 
 ```toml
 jmeno = "taken"
 datum = 2026-11-11
-co = "Znak uvnitř slova se bere z kola jako každý jiný. U slov, která kolo `12|3|4` (zapojení 1,2,2,0, znak pod značkou se vynechá) nenapíše při jedné poloze, se zkouší dva úseky, každý při vlastní poloze, kolo otočené těsně před znakem nebo těsně za ním. U každého způsobu se čte, ze které položky kola je kus se znakem opsaný."
-otazka = "Když se `ch` bere z kola, ze kterých míst a pohne se kolo uvnitř slova právě u něj?"
-mira = "Pro každý znak zvlášť: slova napsaná při jedné poloze, jen s otočením před znakem, jen za ním, obojím, ničím; položky, ze kterých je kus se znakem; disky, které otočení samy udělají."
-nula = "Žádná losovaná. Měřítkem jsou ostatní znaky (`sh`, `k`, `t`, `e`, `o`, `d`, `l`, `a`) týmž kódem."
-kontrola = "Zasazený text ne. `tests/box/wheel/test_ways.py` (`sources` proti kolu: `tch` je z `tchor`, holé `ch` jen z `chedaiin` a `chety`), `tests/analysis/test_line_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py taken, moduly scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)"
+co = "A sign inside a word is taken from the wheel like any other. For the words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position, two sections are tried, each at its own position, with the wheel turned just before the sign or just after it. For each way it is read from which item of the wheel the piece with the sign is copied."
+otazka = "When `ch` is taken from the wheel, from which places, and does the wheel move inside the word precisely at it?"
+mira = "For each sign separately: words written at one position, with a turn only before the sign, only after it, both, neither; the items from which the piece with the sign is; the discs that make the turns themselves."
+nula = "None drawn. The yardstick is the other signs (`sh`, `k`, `t`, `e`, `o`, `d`, `l`, `a`) by the same code."
+kontrola = "Planted text no. `tests/box/wheel/test_ways.py` (`sources` against the wheel: `tch` is from `tchor`, a bare `ch` only from `chedaiin` and `chety`), `tests/analysis/test_line_ways.py`."
+skript = "scripts/analysis/kolo/line_ways.py taken, modules scripts/box/wheel/ways.py (sources, item), scripts/box/wheel/knife.py (cuts)"
 commit = "ce507757"
 verdikt = "nerozhoduje (čtení, bez nuly): dva úseky napíšou skoro každé slovo u každého znaku; místo holého `ch` určuje mez solveru, ne písař"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. `ch` uvnitř: 164 slov, při jedné poloze 65 (40 %), s jedním otočením ve slově dalších 93, nic 6. Stejně u měřítek: `k` 73 z 81 zbylých, `t` 49 z 54, `e` 106 ze 122. Kde se slovo píše při jedné poloze, jde `ch` v 60 z 65 slov opsat i se sousedem (`tch` z `tchor`, `pch` a `chy` z `pchchy`, `che`/`ched` z `chety` a `chedaiin`, `chey` z `ofchey`)."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading. `ch` inside: 164 words, at one position 65 (40 %), with one turn in the word another 93, none 6. The same for the yardsticks: `k` 73 of the remaining 81, `t` 49 of 54, `e` 106 of 122. Where the word is written at one position, `ch` can be copied in 60 of 65 words also with its neighbour (`tch` from `tchor`, `pch` and `chy` from `pchchy`, `che`/`ched` from `chety` and `chedaiin`, `chey` from `ofchey`)."
 fakta = ["I308"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-Skript `scripts/analysis/kolo/line_ways.py taken`, nad `box.wheel.ways` (`Wired.sources`, `Wired.item`, `steps`). Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
+Script `scripts/analysis/kolo/line_ways.py taken`, over `box.wheel.ways` (`Wired.sources`, `Wired.item`, `steps`). Only the pages in his reading: f66r, f58r, f49v, f85r1.
 
-## Otázka
+## Question
 
-`../2026-11-11_left_out/` ukázalo, že slovo s `ch` uvnitř se celé napíše ve 40 %, bez `ch` v 75 %. Agentka kola to četla jako „`ch` je přidané, ne opsané“. RemoteFox 11. 11. 17:13: „mno, ja nevim, jsou na kole, tak proste imho se z kola berou ne?“ Druhý výklad téhož čísla: `ch` je z kola, ale z jiné polohy než zbytek slova, kolo se uvnitř slova pohne. Kolo má `ch` na sedmi místech šesti položek: `soefchees` a `pchchy` (prstenec 1), `ofchey`, `chedaiin`, `chety`, `tchor` (prstenec 3).
+`../2026-11-11_left_out/` showed that a word with `ch` inside is written whole in 40 %, without `ch` in 75 %. The wheel agent read it as "`ch` is added, not copied". RemoteFox 11 Nov 17:13: "well, i dont know, they are on the wheel, so imho they are simply taken from the wheel no?" A second reading of the same number: `ch` is from the wheel, but from a different position than the rest of the word, the wheel moves inside the word. The wheel has `ch` in seven places of six items: `soefchees` and `pchchy` (ring 1), `ofchey`, `chedaiin`, `chety`, `tchor` (ring 3).
 
-## Výsledek
+## Result
 
-Slova se znakem uvnitř (ne první, ne poslední, bez lavice). Při jedné poloze | ze zbylých: otočení jen před znakem | jen za ním | obojí jde | nic:
+Words with the sign inside (not first, not last, without bench). At one position | of the remaining: turn only before the sign | only after it | both work | none:
 
-| znak | slov | jedna poloha | jen před | jen za | obojí | nic | zbylých napsaných s otočením |
+| sign | words | one position | only before | only after | both | none | remaining written with a turn |
 |---|---|---|---|---|---|---|---|
-| `ch` | 164 | 65 (40 %) | 22 | 8 | 63 | 6 | 93 z 99 |
-| `sh` | 58 | 23 (40 %) | 5 | 1 | 26 | 3 | 32 z 35 |
-| `k` | 237 | 156 (66 %) | 10 | 20 | 43 | 8 | 73 z 81 |
-| `t` | 162 | 108 (67 %) | 4 | 6 | 39 | 5 | 49 z 54 |
-| `e` | 355 | 233 (66 %) | 9 | 20 | 77 | 16 | 106 ze 122 |
-| `o` | 420 | 260 (62 %) | 15 | 13 | 105 | 27 | 133 ze 160 |
-| `d` | 289 | 184 (64 %) | 35 | 2 | 48 | 20 | 85 ze 105 |
-| `l` | 174 | 97 (56 %) | 8 | 12 | 50 | 7 | 70 ze 77 |
-| `a` | 441 | 349 (79 %) | 25 | 3 | 42 | 22 | 70 z 92 |
+| `ch` | 164 | 65 (40 %) | 22 | 8 | 63 | 6 | 93 of 99 |
+| `sh` | 58 | 23 (40 %) | 5 | 1 | 26 | 3 | 32 of 35 |
+| `k` | 237 | 156 (66 %) | 10 | 20 | 43 | 8 | 73 of 81 |
+| `t` | 162 | 108 (67 %) | 4 | 6 | 39 | 5 | 49 of 54 |
+| `e` | 355 | 233 (66 %) | 9 | 20 | 77 | 16 | 106 of 122 |
+| `o` | 420 | 260 (62 %) | 15 | 13 | 105 | 27 | 133 of 160 |
+| `d` | 289 | 184 (64 %) | 35 | 2 | 48 | 20 | 85 of 105 |
+| `l` | 174 | 97 (56 %) | 8 | 12 | 50 | 7 | 70 of 77 |
+| `a` | 441 | 349 (79 %) | 25 | 3 | 42 | 22 | 70 of 92 |
 
-Bez f66r `ch`: 133 slov, 51 (38 %) | 18 | 8 | 52 | 4.
+Without f66r `ch`: 133 words, 51 (38 %) | 18 | 8 | 52 | 4.
 
-Disky, které otočení před `ch` samy udělají: disk 0 u 75 slov, disk 1 u 82, disk 2 u 65 z 85. Žádný se nevyděluje.
+Discs that make the turns before `ch` themselves: disc 0 for 75 words, disc 1 for 82, disc 2 for 65 of 85. None stands out.
 
-## Odkud je `ch`
+## Where `ch` is from
 
-- **Slova psaná při jedné poloze (65):** `che` z `chety` 17, `tch` z `tchor` 17, holé `ch` z `chety` 17, `ched` z `chedaiin` 12, holé `ch` z `chedaiin` 12, `pch` z `pchchy` 10, `chey` z `ofchey` 9, `che` z `chedaiin` 7, `chy` z `pchchy` 7, `tcho` z `tchor` 5, `chor` z `tchor` 3, `ofch` z `ofchey` 2 (slovo se počítá u každé možnosti). Jen holé `ch` má 5 slov z 65. `soefchees` nedá nic.
-- **Slova psaná s otočením před `ch` (85):** holé `ch` z `chety` 66 a z `chedaiin` 65, `che` 26, `chy` z `pchchy` 17, `ched` 9. U 41 slov je holé `ch` jediná možnost.
-- Na slovech: `qok|chdy` 4×, `chot|chy` 3×, `chok|chy` 3×, `chek|chy` 2×, `d|cheol` 2×, `qot|chedy` 2×, `qot|chdy` 2×, `ok|chdy` 2×.
+- **Words written at one position (65):** `che` from `chety` 17, `tch` from `tchor` 17, bare `ch` from `chety` 17, `ched` from `chedaiin` 12, bare `ch` from `chedaiin` 12, `pch` from `pchchy` 10, `chey` from `ofchey` 9, `che` from `chedaiin` 7, `chy` from `pchchy` 7, `tcho` from `tchor` 5, `chor` from `tchor` 3, `ofch` from `ofchey` 2 (a word is counted for every possibility). Only a bare `ch` has 5 words of 65. `soefchees` gives nothing.
+- **Words written with a turn before `ch` (85):** bare `ch` from `chety` 66 and from `chedaiin` 65, `che` 26, `chy` from `pchchy` 17, `ched` 9. For 41 words a bare `ch` is the only possibility.
+- On words: `qok|chdy` 4×, `chot|chy` 3×, `chok|chy` 3×, `chek|chy` 2×, `d|cheol` 2×, `qot|chedy` 2×, `qot|chdy` 2×, `ok|chdy` 2×.
 
-## Co to říká
+## What it says
 
-- **Kde kolo napíše slovo při jedné poloze, jde `ch` skoro vždy opsat i s okolím** z pěti položek (`tchor`, `pchchy`, `chety`, `chedaiin`, `ofchey`). To sedí s tím, že se `ch` z kola bere.
-- **Mezi dvěma výklady to nerozhodne.** Jedno otočení ve slově napíše 94 % zbylých slov s `ch`, ale i 90 % s `k`, 91 % s `t` a 87 % s `e`. Dva úseky po třech kusech jsou volný tvar: napíšou skoro všechno a nic neurčí.
-- **„Holé `ch` je z `chety` nebo `chedaiin`“ je mez solveru, ne nález.** Solver umí z položky celek, začátek po značku a konec od značky. Kus z prostředka položky neumí, takže `ch` z `tchor`, `pchchy`, `ofchey` a `soefchees` dostane jen i se sousedem. Holé `ch` mu zbývá jen tam, kde položka na `ch` začíná.
+- **Where the wheel writes a word at one position, `ch` can almost always be copied together with its surroundings** from five items (`tchor`, `pchchy`, `chety`, `chedaiin`, `ofchey`). That fits with `ch` being taken from the wheel.
+- **It does not decide between the two readings.** One turn in the word writes 94 % of the remaining words with `ch`, but also 90 % with `k`, 91 % with `t` and 87 % with `e`. Two sections of three pieces each are a free shape: they write almost everything and determine nothing.
+- **"A bare `ch` is from `chety` or `chedaiin`" is a limit of the solver, not a finding.** The solver can do the whole item, the start up to the mark and the end from the mark. A piece from the middle of an item it cannot, so it gets `ch` from `tchor`, `pchchy`, `ofchey` and `soefchees` only together with a neighbour. A bare `ch` is left to it only where an item begins with `ch`.
 
-## Hypotéza dál (agentka kola)
+## Hypothesis onward (the wheel agent)
 
-Slovům jako `qokchdy`, `okchdy`, `chotchy` chybí kus z prostředka položky. Kolo o třech discích ho umí samo: každý prstenec leží mezi značkami dvou jiných disků, a co je mezi dvěma značkami, je kus z prostředka (`ch` z `tchor` mezi značkou na `t` a značkou na `o`). Solver dnes dává každému prstenci značku jednoho disku. Se dvěma značkami na prstenec by poloha kola byla určená celá (všechny tři vzájemné polohy), takže by se škrtalo víc, ne míň. K ověření: dřívější běhy s kusem mezi dvěma nitěmi (do 9. 11.) jsou z doby, které se nevěří, a nůž tenhle druh kusu nemá.
+Words like `qokchdy`, `okchdy`, `chotchy` lack a piece from the middle of an item. A wheel of three discs can do it by itself: each ring lies between the marks of two other discs, and what is between two marks is a piece from the middle (`ch` from `tchor` between the mark on `t` and the mark on `o`). The solver today gives each ring a mark of one disc. With two marks per ring the position of the wheel would be determined fully (all three mutual positions), so more would be struck out, not fewer. To verify: earlier runs with a piece between two threads (up to 9 Nov) are from a time that is not trusted, and the knife does not have this kind of piece.
 
-## Co to neříká
+## What it does not say
 
-- Losovaná nula ani zasazená kontrola není.
-- Řez je jen těsně před znakem nebo těsně za ním; kus, který znak drží uprostřed úseku jinak rozděleného, tu není.
-- Počty „odkud“ sčítají všechny možné způsoby, ne ten, který písař použil.
-- Jedno zapojení (1,2,2,0), jedno rozvržení, pravidlo „vynechat“.
+- There is neither a drawn null nor a planted check.
+- The cut is only just before the sign or just after it; a piece that holds the sign in the middle of an otherwise split section is not here.
+- The "where from" counts add up all possible ways, not the one the scribe used.
+- One wiring (1,2,2,0), one layout, the rule "skip".
 
-## Výpisy
+## Printouts
 
 - `taken_four_pages_run.txt`, `taken_without_f66r_run.txt`

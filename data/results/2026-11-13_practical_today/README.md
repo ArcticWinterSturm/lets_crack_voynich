@@ -3,31 +3,31 @@
 ```toml
 jmeno = "practical_today"
 datum = 2026-11-13
-co = "Praktický test lamače krátkých programů (practical.py, beze změny skriptu) na čtyřech plantech z 3. 11., puštěný nad dnešním kódem: čtení po 7. a 9. 11. (`sh` a `ch` znaky kola, lavice s vysokým znakem jeden znak) a jádro řezu z 10. 11."
-otazka = "Drží slepá kontrola z 3. 11. i na dnešním kódu? Najde lamač bez znalosti programu, klíče a nastavení zasazený text čitelně?"
-mira = "Práh practical.py beze změny: čitelně = až na duplikáty >= 0,85 a přesně >= 0,70 zapsaných písmen; místo prvního čitelného programu na obrazovce podle V."
-nula = "Žádná, je to kontrola nástroje."
-kontrola = "Toto je kontrola: planty `fixed fav:1`, `fixed fav+slips:41`, `cut thread fav:1`, `walk val:11`, tytéž losy a semena jako 3. 11. (data/results/2026-11-03_short_programs_walks), latina vynechaná z modelů, tvar f58r. Planty s chybami nesou i 10 % cizích kusů (F 0,1), což je proti modelu bez výplně (RemoteFox 6. 11.); druhý stupeň s tolerancí (retolerant.py, I272) tu puštěný není."
+co = "The practical test of the short-programs cracker (practical.py, script unchanged) on four plants of 3 Nov, run over today's code: the reading after 7 and 9 Nov (`sh` and `ch` signs of the wheel, a bench gallows one sign) and the cut core of 10 Nov."
+otazka = "Does the blind check of 3 Nov hold on today's code too? Does the cracker, without knowing the program, key and setting, find the planted text readably?"
+mira = "The threshold of practical.py unchanged: readably = up to duplicates >= 0.85 and exactly >= 0.70 of the written letters; the place of the first readable program on the screen by V."
+nula = "None, it is a check of the tool."
+kontrola = "This is a check: plants `fixed fav:1`, `fixed fav+slips:41`, `cut thread fav:1`, `walk val:11`, the same draws and seeds as 3 Nov (data/results/2026-11-03_short_programs_walks), Latin left out of the models, the shape of f58r. The plants with errors also carry 10 % of foreign pieces (F 0.1), which is against the model without filler (RemoteFox 6 Nov); the second stage with tolerance (retolerant.py, I272) is not run here."
 skript = "scripts/bruteforcers/short_programs/practical.py"
 commit = "589a0490"
 verdikt = "beze změny proti 3. 11."
-vysledek = "Pevný kvadrant čistě: čitelně, místo 1. Cesta po kvadrantech, platný los: čitelně, místo 1. Řez přes niť: nečitelně, program daný vrátí 0,224 písmen, pravý klíč 0,791. Pevný s chybami písaře přesným čtením: nečitelně, pravý klíč 0,753 / 0,701, přečteno 0,76 slov. Čísla se od 3. 11. liší nejvýš ve třetím desetinném místě; pravý program je teď na obrazovce pevného prostoru vidět (místo 1, u řezu 23, u chyb 2), v hlavním běhu 3. 11. tam nebyl."
+vysledek = "Fixed quadrant cleanly: readable, place 1. Path by quadrants, valid draw: readable, place 1. Cut through a thread: unreadable, the program given returns 0.224 of letters, the true key 0.791. Fixed with scribe errors by exact reading: unreadable, true key 0.753 / 0.701, read 0.76 of words. The numbers differ from 3 Nov by at most the third decimal place; the true program is now visible on the screen of the fixed space (place 1, for the cut 23, for errors 2), in the main run of 3 Nov it was not there."
 fakta = []
 soubory = ["practical_run.txt", "practical_rows.jsonl"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 13. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 13 Nov 2026)"
 ```
 
-**Proč.** RemoteFox 13. 11.: běhy dopředu se mají zopakovat na nové VM přes pool, ale napřed chce „mit potvrzene ze to budeme schopni najit kdyz to najdeme, tzn ze tooly fakt funguji a k necemu jsou“. Tohle je první krok: kde slepá kontrola stojí dnes.
+**Why.** RemoteFox 13 Nov: the runs forward are to be repeated on the new VM through the pool, but first he wants "to have confirmed that we will be able to find it when we find it, i.e. that the tools really work and are good for something". This is the first step: where the blind check stands today.
 
-**Co to říká.** Změna čtení a jádra řezu praktický test nerozbila ani nezlepšila. Co platilo 3. a 4. 11., platí dál:
+**What it says.** The change of the reading and of the cut core neither broke nor improved the practical test. What held on 3 and 4 Nov holds still:
 
-| druh plantu | stav |
+| kind of plant | state |
 |---|---|
-| pevný kus na písmeno, příznivý los, čistě | najde (3. 11.: 5 z 5) |
-| pevný kus, příznivý los, chyby písaře | přesným čtením ne; s druhým stupněm 5 z 5 (4. 11., I272) |
-| pevný kus, platný los | čistě 2 z 5, s chybami 0 z 5 ani s pravým klíčem (text ztratí písmena do mezer kola) |
-| kus proměnné délky (řez přes niť) | ne, 0 z 3; falešný klíč má víc bitů než pravý |
-| cesta po kvadrantech | 6 z 15 čistě |
+| a fixed piece per letter, favourable draw, cleanly | finds (3 Nov: 5 of 5) |
+| a fixed piece, favourable draw, scribe errors | by exact reading no; with the second stage 5 of 5 (4 Nov, I272) |
+| a fixed piece, valid draw | cleanly 2 of 5, with errors 0 of 5 even with the true key (the text loses letters into the spaces of the wheel) |
+| a piece of variable length (cut through a thread) | no, 0 of 3; the false key has more bits than the true one |
+| path by quadrants | 6 of 15 cleanly |
 
-**Meze.** Čtyři planty, jeden los na druh. Prostor je prostor krátkých programů z 3. 11. (`steps.py`); programy nad jádrem řezu z 10. 11. (tři disky, značka na znak, znak pod značkou jako volba) v něm nejsou a slepou kontrolu nemají žádnou.
+**Limits.** Four plants, one draw per kind. The space is the space of short programs of 3 Nov (`steps.py`); programs over the cut core of 10 Nov (three discs, a mark on a sign, the sign under the mark as a choice) are not in it and have no blind check at all.

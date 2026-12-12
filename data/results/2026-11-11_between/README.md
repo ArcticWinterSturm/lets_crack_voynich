@@ -1,37 +1,37 @@
-# Kus z prostředka položky mezi dvěma značkami (11. 11. 2026)
+# A piece from the middle of an item between two marks (11 Nov 2026)
 
 ```toml
 jmeno = "between"
 datum = 2026-11-11
-co = "Solver způsobů (slovo z jednoho až tří kusů při jedné poloze kola `12|3|4`) dostal čtvrtý druh kusu: co na prstenci leží mezi značkami obou jiných disků, tedy kus z prostředka položky. Znak pod značkou se vynechá. Vedle toho zůstává celek, začátek po značku a konec od značky podle zapojení."
-otazka = "Chybí slovům, která kolo při jedné poloze nenapíše (hlavně s `ch` uvnitř), kus z prostředka položky?"
-mira = "Členové řad bez způsobu a přetržení uvnitř řádků pro každé ze 16 zapojení, s kusem mezi značkami a bez něj; slova s `ch`, `sh`, `k`, `t`, `e` uvnitř napsaná při jedné poloze."
-nula = "Žádná losovaná. Srovnává se týž solver s kusem a bez něj."
-kontrola = "Zasazený text ne. `tests/box/wheel/test_ways.py`: při poloze způsobu leží kus mezi oběma čarami skutečného kola a poloha je určená celá."
-skript = "scripts/analysis/kolo/line_ways.py wirings|taken --between, moduly scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)"
+co = "The ways solver (a word of one to three pieces at one position of the wheel `12|3|4`) got a fourth kind of piece: what lies on the ring between the marks of the two other discs, i.e. a piece from the middle of an item. The sign under the mark is skipped. Alongside it stay the whole item, the start up to the mark and the end from the mark, according to the wiring."
+otazka = "Do the words that the wheel cannot write at one position (mainly those with `ch` inside) lack a piece from the middle of an item?"
+mira = "Row members without a way and breaks inside lines for each of the 16 wirings, with and without the piece between the marks; words with `ch`, `sh`, `k`, `t`, `e` inside written at one position."
+nula = "None drawn. The same solver is compared with and without the piece."
+kontrola = "Planted text no. `tests/box/wheel/test_ways.py`: at the position of a way the piece lies between both lines of the real wheel and the position is fully determined."
+skript = "scripts/analysis/kolo/line_ways.py wirings|taken --between, modules scripts/box/wheel/knife.py (spans, middles, Between), scripts/box/wheel/ways.py (Wired between)"
 commit = "06804647"
 verdikt = "ne pro tenhle tvar (bez nuly a plantu): kus z prostředka při jedné poloze skoro nic nepřidá"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení, 1 175 členů řad. Zapojení 1,2,2,0: bez způsobu 257 → 252, přetržení 454 → 447. Slova s `ch` uvnitř napsaná při jedné poloze: 65 → 67 ze 164. Holé `ch` jde vzít z 11 míst místo jednoho, ale kus mezi dvěma značkami drží kolo celé a zbytek slova se k té poloze nevejde."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading, 1,175 row members. Wiring 1,2,2,0: without a way 257 → 252, breaks 454 → 447. Words with `ch` inside written at one position: 65 → 67 of 164. A bare `ch` can be taken from 11 places instead of one, but a piece between two marks holds the whole wheel and the rest of the word does not fit that position."
 fakta = ["I310"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-Skript `scripts/analysis/kolo/line_ways.py` s přepínačem `--between`. Jen stránky v jeho čtení: f66r, f58r, f49v, f85r1.
+Script `scripts/analysis/kolo/line_ways.py` with the switch `--between`. Only the pages in his reading: f66r, f58r, f49v, f85r1.
 
-## Otázka
+## Question
 
-`../2026-11-11_taken/` ukázalo mez solveru: z položky umí celek, začátek po značku a konec od značky. Samotné `ch` z prostředka `tchor`, `pchchy`, `ofchey`, `soefchees` neumí. Kolo o třech discích má přes každý prstenec značky dvou jiných disků; co leží mezi nimi, je kus z prostředka. Napíšou se s ním `qokchdy`, `okchdy`, `chotchy`?
+`../2026-11-11_taken/` showed the limit of the solver: from an item it can do the whole item, the start up to the mark and the end from the mark. A `ch` alone from the middle of `tchor`, `pchchy`, `ofchey`, `soefchees` it cannot. A wheel of three discs has over every ring the marks of two other discs; what lies between them is a piece from the middle. Are `qokchdy`, `okchdy`, `chotchy` written with it?
 
-## Výsledek: ne
+## Result: ne
 
-- `qokchdy`, `okchdy`, `chotchy`, `chokchy`, `dchol`, `otalchal` se při jedné poloze nenapíšou ani s kusem z prostředka.
-- Slova se znakem uvnitř napsaná při jedné poloze, bez kusu → s kusem: `ch` 65 → 67 ze 164, `sh` 23 → 23 z 58, `k` 156 → 156 z 237, `t` 108 → 109 ze 162, `e` 233 → 236 z 355.
-- Ř. 5 f66r se nemění: `qokeeody` a `qokeody` mají dál jediný způsob.
+- `qokchdy`, `okchdy`, `chotchy`, `chokchy`, `dchol`, `otalchal` are not written at one position even with a piece from the middle.
+- Words with a sign inside written at one position, without the piece → with the piece: `ch` 65 → 67 of 164, `sh` 23 → 23 of 58, `k` 156 → 156 of 237, `t` 108 → 109 of 162, `e` 233 → 236 of 355.
+- Line 5 of f66r does not change: `qokeeody` and `qokeody` still have a single way.
 
-Členové řad bez způsobu a přetržení uvnitř řádků, bez kusu → s kusem (1 175 členů, pravidlo „vynechat“):
+Row members without a way and breaks inside lines, without the piece → with the piece (1,175 members, rule "skip"):
 
-| zapojení | bez způsobu | přetržení |
+| wiring | without a way | break |
 |---|---|---|
 | 1,1,0,0 | 377 → 345 | 592 → 560 |
 | 1,1,0,1 | 377 → 352 | 572 → 550 |
@@ -50,22 +50,22 @@ Skript `scripts/analysis/kolo/line_ways.py` s přepínačem `--between`. Jen str
 | 2,2,2,0 | 306 → 306 | 501 → 497 |
 | 2,2,2,1 | 294 → 290 | 485 → 481 |
 
-## Co to říká
+## What it says
 
-- **Kus z prostředka není to, co chybí.** Dva řezy na jedné položce určí obě vzájemné polohy prstence, tedy kolo celé. Ostatní kusy slova pak musí ležet pod svými značkami právě v té jedné poloze, a to skoro nikdy nevyjde.
-- **Tvar „všechny kusy slova při jedné poloze kola“ má dno kolem pětiny slov** a nepohne s ním rozvržení, pravidlo, zapojení (`../2026-11-11_layouts/`) ani další druh kusu. Slova s `ch` uvnitř pod ním leží nejčastěji.
+- **A piece from the middle is not what is missing.** Two cuts on one item determine both mutual positions of the ring, i.e. the whole wheel. The other pieces of the word must then lie under their marks in exactly that one position, and that almost never works out.
+- **The shape "all pieces of the word at one position of the wheel" has a floor at around a fifth of the words** and neither the layout, the rule, the wiring (`../2026-11-11_layouts/`) nor another kind of piece moves it. Words with `ch` inside lie under it most often.
 
-## Hypotéza dál (agentka kola)
+## Hypothesis onward (the wheel agent)
 
-Slovo se nepíše při jedné poloze: kolo se uvnitř slova pohne (RemoteFox 10. 11.: „cekal bych spis 2-4“ nastavení na slovo). Volné pootočení napíše všechno (`../2026-11-11_taken/`), takže pohyb musí být něčím svázaný. Nejbližší lidský tvar: po opsání kusu se značka přesune na znak, který písař právě napsal (nebo který má napsat), a z té polohy se opíše další kus. To je autoklíč uvnitř slova; mezi slovy nevyšel (`../2026-11-11_autokey/`), uvnitř slova zkoušený není.
+The word is not written at one position: the wheel moves inside the word (RemoteFox 10 Nov: "i would rather expect 2-4" settings per word). A free turn writes everything (`../2026-11-11_taken/`), so the movement must be tied to something. The nearest human shape: after copying a piece, the mark moves to the sign the scribe has just written (or is about to write), and the next piece is copied from that position. That is an autokey inside the word; between words it did not work out (`../2026-11-11_autokey/`), inside the word it has not been tried.
 
-## Co to neříká
+## What it does not say
 
-- Losovaná nula ani zasazená kontrola není.
-- Jedno rozvržení a pravidlo „vynechat“; značka je jedna na disk (kde na disku stojí, je pro jeden kus jedno, pro kus mezi dvěma značkami ne).
-- Kus mezi značkami na dvou různých položkách (přes mezeru) tu není.
+- There is neither a drawn null nor a planted check.
+- One layout and the rule "skip"; there is one mark per disc (where it stands on the disc does not matter for one piece, but it does for a piece between two marks).
+- A piece between marks on two different items (across a space) is not here.
 
-## Výpisy
+## Printouts
 
 - `wirings_skip_four_pages_run.txt`, `wirings_between_skip_four_pages_run.txt`
 - `taken_between_four_pages_run.txt`

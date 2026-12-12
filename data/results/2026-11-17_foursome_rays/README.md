@@ -3,49 +3,49 @@
 ```toml
 jmeno = "foursome_rays"
 datum = 2026-11-17
-co = "Čtyři písmena, každé ve své kopii řady, a co leží nad nimi a pod nimi, když kolo stojí; po slově se něčím pootočí"
-otazka = "Když kolo stojí v jednom natočení a k-té písmeno čtveřice je znak k-té čtvrtiny řady, jehož paprsek uřízne kus na prstenci 1, 3 nebo 4: píše pořadí čtvrtin dokola víc slov než jiná pořadí?"
-mira = "Prstence 3 a 4 otočené holým zobáčkem `v` na znak řady (68 × 68 natočení), prstenec 1 jak je nakreslený. Slova napsaná v řadě: každý řádek při svém nejlepším natočení, každá stránka při svém nejlepším, a každý řádek pod nejlepším pravidlem kroku (po každém slově každý otočný prstenec o 0, 1 nebo 2 znaky řady, jedno pravidlo pro všechny stránky)."
-nula = "Ostatní pořadí čtyř různých čtvrtin a pořadí, která drží jednu čtvrtinu: totéž hledání, táž volnost."
-kontrola = "Zasazený text: 30 řádků psaných pod pořadím 1234, natočení losované na řádek, bez chyb: `foursome_rays_plant_whole_run.txt` (prošla), `foursome_rays_plant_cut_run.txt` (neprošla); tests/analysis/test_foursome_rays.py"
+co = "Four letters, each in its own copy of the row, and what lies above and below them when the wheel stands; after a word it is turned by something"
+otazka = "When the wheel stands in one turn and the k-th letter of a foursome is the sign of the k-th quarter of the row whose ray cuts a piece on ring 1, 3 or 4: does the order of quarters round and round write more words than other orders?"
+mira = "Rings 3 and 4 turned by a bare beak `v` onto a sign of the row (68 × 68 turns), ring 1 as drawn. Words written in a row: each line at its best turn, each page at its best, and each line under the best rule of a step (after every word every rotating ring by 0, 1 or 2 signs of the row, one rule for all pages)."
+nula = "Other orders of four different quarters and orders that hold one quarter: the same search, the same freedom."
+kontrola = "A planted text: 30 lines written under the order 1234, the turn drawn per line, without errors: `foursome_rays_plant_whole_run.txt` (passed), `foursome_rays_plant_cut_run.txt` (did not pass); tests/analysis/test_foursome_rays.py"
 skript = "scripts/analysis/kolo/foursome_rays.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne pro kusy `whole` (celá položka), kde má míra sílu (se slovem jako čtveřicí slabý náskok pořadí dokola, 14 slov z 1 135); s řezanými kusy (`cut`) míra pořadí čtvrtin nevidí a rukopis se na ní nepouštěl"
-vysledek = "Kusy `whole`, natočení držené na řádek, z 1 135 slov: přes slova dokola 461 a 473, křížem 461 až 474, jedna čtvrtina 395 až 471; slovo jako čtveřice dokola v průměru 362,0, křížem 348,3. Kontrola: `whole` pravé pořadí 270 z 270, ostatní nejvýš 167 (prošla); `cut` ostatní 266 až 270 (neprošla)."
+vysledek = "Pieces `whole`, the turn held per line, of 1,135 words: across words round and round 461 and 473, crosswise 461 to 474, one quarter 395 to 471; word as a foursome round and round on average 362.0, crosswise 348.3. Check: `whole` the true order 270 of 270, the others at most 167 (passed); `cut` the others 266 to 270 (did not pass)."
 fakta = ["I337"]
 soubory = ["foursome_rays_plant_whole_run.txt", "foursome_rays_plant_cut_run.txt", "foursome_rays_whole_34_on_run.txt", "foursome_rays_whole_34_word_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 17. 11. 2026)"
+vyplneno = "by hand (write-up, 17 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 17. 11. 2026, k první zkoušce (`data/results/2026-11-17_dial_foursome/`): „napad byl spis ze proste priradis pismeno, ne ze na nej jedes zobackem, proste pri nejaky rotaci kol se podivas co je pod / nad tema pismenama a to pak opisujes“ a „jo, a pak proste otocis necim“. Písmena tedy kolem netočí: kolo stojí, písmeno je znak řady ve své čtvrtině a opisuje se, co jeho paprsek protíná na prstencích nad ním a pod ním; po opsání se něčím pootočí.
+**Question.** RemoteFox 17 Nov 2026, on the first test (`data/results/2026-11-17_dial_foursome/`): "the idea was rather that you simply assign a letter, not that you ride the beak onto it, you simply look, at some rotation of the wheels, at what is below / above those letters and then you copy that" and "yes, and then you simply turn it by something". The letters therefore do not turn the wheel: the wheel stands, a letter is a sign of the row in its quarter and what is copied is what its ray crosses on the rings above and below it; after copying it is turned by something.
 
-**Kontrola rozhodla, co jde měřit.**
-- Kusy `cut` (celá položka nebo část před či za paprskem): text psaný pořadím 1234 napíše pravé pořadí celý (270 z 270 slov), ale ostatních pět pořadí taky skoro celý (266 až 270) a jedna držená čtvrtina 244 až 255; jedno natočení držené přes všech 30 řádků, z nichž každý byl psaný jiným, 239 až 250. Dokud písmeno není určené (kterýkoli ze 17 znaků čtvrtiny, kterýkoli prstenec, kterýkoli řez), na pořadí čtvrtin ani na natočení skoro nezáleží. Neprošla, rukopis se nepouštěl.
-- Kusy `whole` (jen celá položka): pravé pořadí 270 z 270, ostatní pořadí 158 až 167, držená čtvrtina 101 až 122, jedno natočení přes všechny řádky 145. Prošla.
+**The check decided what can be measured.**
+- Pieces `cut` (a whole item or a part before or after the ray): a text written by the order 1234 writes the true order entirely (270 of 270 words), but the other five orders almost entirely too (266 to 270) and one held quarter 244 to 255; one turn held across all 30 lines, each of which was written with a different one, 239 to 250. As long as the letter is not determined (any of the 17 signs of a quarter, any ring, any cut), the order of quarters and the turn hardly matter. It did not pass, the manuscript was not run.
+- Pieces `whole` (only a whole item): the true order 270 of 270, the other orders 158 to 167, a held quarter 101 to 122, one turn across all lines 145. It passed.
 
-**Verdikt pro `whole`: ne.** Čtyři stránky jeho čtení, 1 135 slov (`foursome_rays_whole_34_on_run.txt`, `foursome_rays_whole_34_word_run.txt`):
+**Verdict for `whole`: ne.** Four pages of his reading, 1,135 words (`foursome_rays_whole_34_on_run.txt`, `foursome_rays_whole_34_word_run.txt`):
 
-| počítání | pořadí | natočení držené na řádek | držené na stránku | nejlepší krok po slově |
+| count | order | turn held per line | held per page | best step after a word |
 |---|---|---|---|---|
-| přes slova | dokola (1234, 1432) | 461, 473 | 365, 382 | 458, 473 |
-| přes slova | křížem (4 pořadí) | 461 až 474 | 354 až 383 | 460 až 472 |
-| přes slova | jedna čtvrtina | 395 až 471 | 356 až 429 | 390 až 461 |
-| slovo je čtveřice | dokola (8 pořadí) | 345 až 384 | 237 až 309 | 343 až 377 |
-| slovo je čtveřice | křížem (16 pořadí) | 325 až 378 | 220 až 280 | 322 až 378 |
-| slovo je čtveřice | jedna čtvrtina | 395 až 471 | 356 až 429 | 390 až 461 |
+| across words | round and round (1234, 1432) | 461, 473 | 365, 382 | 458, 473 |
+| across words | crosswise (4 orders) | 461 to 474 | 354 to 383 | 460 to 472 |
+| across words | one quarter | 395 to 471 | 356 to 429 | 390 to 461 |
+| word is a foursome | round and round (8 orders) | 345 to 384 | 237 to 309 | 343 to 377 |
+| word is a foursome | crosswise (16 orders) | 325 to 378 | 220 to 280 | 322 to 378 |
+| word is a foursome | one quarter | 395 to 471 | 356 to 429 | 390 to 461 |
 
-- S počtem přes slova pořadí dokola nepíše víc než pořadí křížem; na zasazeném textu byl rozdíl 270 proti nejvýš 167.
-- Se slovem jako čtveřicí je pořadí dokola v průměru o 14 slov výš (362 proti 348 na řádek, 260 proti 241 na stránku, 359 proti 348 s krokem), rozsahy se překrývají, na směru nezáleží (po směru řady 345 až 371, proti 345 až 384) a jedna držená čtvrtina píše víc než obojí. Slabé, bez nuly, která by řekla, kolik takový rozdíl dá náhoda; nestavět na tom.
-- Krok po slově nepřidá nic proti natočení drženému na řádek.
-- 580 až 661 slov z 1 135 se nenapíše při žádném natočení: celé položky kola text většinou nepíše.
+- With the count across words the order round and round does not write more than the order crosswise; on the planted text the difference was 270 against at most 167.
+- With a word as a foursome the order round and round is on average 14 words higher (362 against 348 per line, 260 against 241 per page, 359 against 348 with a step), the ranges overlap, the direction does not matter (along the direction of the row 345 to 371, against it 345 to 384) and one held quarter writes more than either. Weak, without a null that would say how much such a difference gives by chance; do not build on it.
+- A step after a word adds nothing against the turn held per line.
+- 580 to 661 words of 1,135 are not written at any turn: the text mostly does not write whole items of the wheel.
 
-**Meze.**
-- Natočení jen „holý zobáček prstence na středu znaku řady“ (68 na prstenec), otočné jen prstence 3 a 4; která značka se staví a že prstenec 1 stojí, je volba agentky. Kombinace 1,3 a 1,4 skript umí (`--turning`), nepuštěné.
-- Krok přichází po slově, ne po čtveřici uvnitř slova; s počtem `word` je to totéž.
-- Písmeno opíše jeden kus z jednoho prstence. Přísnější podoba, kde paprsek dává pevný výstup ze všech prstenců naráz (68 výstupů na natočení), není postavená; on na otázku, jestli se opisuje všechno, nebo jeden prstenec, zatím neodpověděl.
+**Limits.**
+- The turn is only "a bare beak of a ring on the middle of a sign of the row" (68 per ring), only rings 3 and 4 rotate; which mark is placed and that ring 1 stands is the wheel agent's choice. The combinations 1,3 and 1,4 the script can do (`--turning`), not run.
+- The step comes after a word, not after a foursome inside a word; with the count `word` it is the same.
+- A letter copies one piece from one ring. A stricter form, where the ray gives a fixed output from all rings at once (68 outputs per turn), is not built; he has not yet answered the question whether everything is copied or one ring.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/foursome_rays.py plant --pieces whole --lines 30

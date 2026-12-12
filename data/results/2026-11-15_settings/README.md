@@ -3,75 +3,75 @@
 ```toml
 jmeno = "settings"
 datum = 2026-11-15
-co = "Natočení kola přečtené zpátky z každého slova zvlášť, bez vazby na sousedy: slova s nejvýš třemi způsoby v solveru bez programu (`box.wheel.ways`, kolo `12|3|4`, zapojení 1,2,2,0, až tři kusy při jedné poloze, lavice čtená jako holý vysoký znak), každý způsob s položkou, ze které je kus řezaný, a znaky, na kterých leží značky."
-otazka = "Je stejný konec slov s různým začátkem (`tchedy`, `kchedy`, `pchedy`, `olchedy`) řezaný z jedné položky při jednom nastavení? Jsou slova s málo způsoby místa, kde polohu kola opravdu známe?"
-mira = "Výpis slov seřazený podle konců; u každého způsobu kusy, položky a znak pod řezem."
-nula = "žádná; výpis"
-kontrola = "žádná; zasazený text ne. Test `tests/analysis/test_line_ways.py` (ř. 5 f66r: `qokeeody` a `qokeody` se liší jedním znakem `oteeody`)."
+co = "The turn of the wheel read back from each word separately, without a link to neighbours: words with at most three ways in the solver without a program (`box.wheel.ways`, wheel `12|3|4`, wiring 1,2,2,0, up to three pieces at one position, a bench read as a bare gallows), each way with the item from which the piece is cut and the signs on which the marks lie."
+otazka = "Is the same end of words with a different start (`tchedy`, `kchedy`, `pchedy`, `olchedy`) cut from one item at one setting? Are words with few ways places where we really know the position of the wheel?"
+mira = "A printout of words ordered by ends; for each way the pieces, items and the sign under the cut."
+nula = "none; a printout"
+kontrola = "none; planted text no. Test `tests/analysis/test_line_ways.py` (line 5 of f66r: `qokeeody` and `qokeody` differ by one sign of `oteeody`)."
 skript = "scripts/analysis/kolo/line_ways.py settings"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne na obě otázky: stejný konec není jedno nastavení a slovo s málo způsoby většinou drží volný kus o jednom znaku, ne poloha kola"
-vysledek = "126 slov s jedním až třemi způsoby (223 způsobů). 93 z nich má v každém způsobu kus o jediném znaku. Rodina `-chedy`: pět slov bere `ched` z `chedaiin` (prstenec 3) a `y` odkudkoli, dvě (`tchedy`, `pchedy`) `che` z `chety` a `dy` z `dydas` nebo `karody`."
+vysledek = "126 words with one to three ways (223 ways). 93 of them have a piece of a single sign in every way. The family `-chedy`: five words take `ched` from `chedaiin` (ring 3) and `y` from anywhere, two (`tchedy`, `pchedy`) `che` from `chety` and `dy` from `dydas` or `karody`."
 fakta = ["I335"]
 soubory = ["settings_four_pages_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 15. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 15 Nov 2026)"
 ```
 
-## Proč
+## Why
 
-Výpis `steps` ze 14. 11. ([lavice čtená skrz](../2026-11-14_bench_through/README.md)) říkal, že u 23 z 31 sousedních dvojic slov s nejvýš třemi způsoby jeden disk nestačí, a bez otočení vyšly jen tři dvojice. RemoteFox 15. 11. 2026 (chat agentky kola): „spravna otazka je proc je tenhle kus vyjimka, nebo jestli mame spravnou teorii ze“.
+The printout `steps` of 14 Nov ([a bench read through](../2026-11-14_bench_through/README.md)) said that for 23 of 31 neighbouring pairs of words with at most three ways one disc is not enough, and without a turn came out only three pairs. RemoteFox 15 Nov 2026 (the wheel agent's chat): "the right question is why this piece is an exception, or whether we have the right theory right".
 
-Ty tři dvojice jsou totéž slovo dvakrát (`qokeeody qokeody`, `qokeody qokeody`, `chokeey chekey`). Zbývalo se podívat, z čeho solver skládá slova, která mají stejný konec a jiný začátek, a jestli „málo způsobů“ znamená „známá poloha“.
+Those three pairs are the same word twice (`qokeeody qokeody`, `qokeody qokeody`, `chokeey chekey`). What remained was to look at what the solver assembles words from that have the same end and a different start, and whether "few ways" means "a known position".
 
-## Co je vidět
+## What is visible
 
-Čtyři stránky v jeho čtení (f66r, f58r, f49v, f85r1). Zápis způsobu: `ched = before r3 chedaiin[a]` je kus `ched` z položky `chedaiin` prstence 3 před značkou, značka leží na `a`.
+Four pages in his reading (f66r, f58r, f49v, f85r1). The notation of a way: `ched = before r3 chedaiin[a]` is the piece `ched` from the item `chedaiin` of ring 3 before the mark, the mark lies on `a`.
 
-**Stejný konec není jedno nastavení.** Kolo položku s koncem `-edy` nemá, takže solver konec lepí:
+**The same end is not one setting.** The wheel has no item with the end `-edy`, so the solver glues the end:
 
-| slovo | způsob |
+| word | way |
 |---|---|
-| `kchedy` | `k` + `ched` z `chedaiin` + `y` (prstenec 4, řada nebo `okeey`) |
-| `okchedy` | `ok` z `okey` nebo `okal` + `ched` z `chedaiin` + `y` |
-| `okalchedy` | `okal` + `ched` z `chedaiin` + `y` z řady |
-| `olchedy` | `ol` z `ofol` + `ched` z `chedaiin` + `y` z řady |
-| `otchedy` (4×) | `ot` z `otey` + `ched` z `chedaiin` + `y` z `otey` |
-| `tchedy` | `t` z řady + `che` z `chety` + `dy` z `dydas` |
-| `pchedy` (2×) | `p` z řady + `che` z `chety` + `dy` z `karody` |
+| `kchedy` | `k` + `ched` from `chedaiin` + `y` (ring 4, the row or `okeey`) |
+| `okchedy` | `ok` from `okey` or `okal` + `ched` from `chedaiin` + `y` |
+| `okalchedy` | `okal` + `ched` from `chedaiin` + `y` from the row |
+| `olchedy` | `ol` from `ofol` + `ched` from `chedaiin` + `y` from the row |
+| `otchedy` (4×) | `ot` from `otey` + `ched` from `chedaiin` + `y` from `otey` |
+| `tchedy` | `t` from the row + `che` from `chety` + `dy` from `dydas` |
+| `pchedy` (2×) | `p` from the row + `che` from `chety` + `dy` from `karody` |
 
-`tchedy` a `kchedy`, v textu sousedé lišící se jedním znakem, tedy solver skládá z úplně jiných položek. Proto mezi nimi „jeden disk nestačí“. O kole to neříká nic.
+`tchedy` and `kchedy`, neighbours in the text differing by one sign, are therefore assembled by the solver from completely different items. That is why "one disc is not enough" between them. About the wheel it says nothing.
 
-**Slovo s málo způsoby většinou není slovo se známou polohou.** 93 ze 126 slov má v každém způsobu kus o jediném znaku (`y`, `d`, `o`, `e`, `p`, `t` z řady nebo z prstence 4). Takový kus leží na kole na mnoha místech a slovo přišpendlí jen to, že zrovna jedno z nich sedí s ostatními dvěma kusy. Výběr „obě slova mají nejvýš tři způsoby“ ve `steps` tak nevybíral místa, kde polohu známe.
+**A word with few ways is mostly not a word with a known position.** 93 of 126 words have in every way a piece of a single sign (`y`, `d`, `o`, `e`, `p`, `t` from the row or from ring 4). Such a piece lies on the wheel in many places and the word is pinned only by the fact that exactly one of them fits with the other two pieces. The selection "both words have at most three ways" in `steps` thus did not select places where we know the position.
 
-**Kde se poloha opravdu čte**, jsou slova ze dvou dlouhých kusů: začátek položky před značkou a konec jiné položky za značkou.
+**Where the position is really read** are words of two long pieces: the start of an item before the mark and the end of another item after the mark.
 
-| slovo | začátek | konec |
+| word | start | end |
 |---|---|---|
-| `qokeeody` (2×) | `qok` z `qokar` | `eeody` z `oteeody` |
-| `qokeody` (4×) | `qok` z `qokar` | `eody` z `oteeody` |
-| `shckheody` | `shk` z `shkeal` | `eody` z `oteeody` |
-| `qoteeod` | `q` z `qokar` | `oteeod` z `oteeody` |
-| `qokeol` | `qok` z `qokar` | `eol` z `lkeeol` |
-| `qokchey` | `qok` z `qokar` | `chey` z `ofchey` |
-| `qotcho` | `qo` z `qokar` | `tcho` z `tchor` |
-| `chokeey` | `ch` z `chedaiin` | `okeey` celé |
-| `cheeky` | `che` z `chety` | `eky` z `sheky` |
-| `pchof` | `pch` z `pchchy` | `of` z `ofchey` |
-| `sharam`, `ofaram` | `sh`, `of` | `aram` z `daram` |
-| `odalaly`, `shekaly` | `odal`, `shek` | `aly` z `saly` |
+| `qokeeody` (2×) | `qok` from `qokar` | `eeody` from `oteeody` |
+| `qokeody` (4×) | `qok` from `qokar` | `eody` from `oteeody` |
+| `shckheody` | `shk` from `shkeal` | `eody` from `oteeody` |
+| `qoteeod` | `q` from `qokar` | `oteeod` from `oteeody` |
+| `qokeol` | `qok` from `qokar` | `eol` from `lkeeol` |
+| `qokchey` | `qok` from `qokar` | `chey` from `ofchey` |
+| `qotcho` | `qo` from `qokar` | `tcho` from `tchor` |
+| `chokeey` | `ch` from `chedaiin` | `okeey` whole |
+| `cheeky` | `che` from `chety` | `eky` from `sheky` |
+| `pchof` | `pch` from `pchchy` | `of` from `ofchey` |
+| `sharam`, `ofaram` | `sh`, `of` | `aram` from `daram` |
+| `odalaly`, `shekaly` | `odal`, `shek` | `aly` from `saly` |
 
-Je to tvar ř. 5 (FAKTA I290): levá část jedné položky po značku a pravá část druhé od značky. `shckheody` je slovo s lavicí, které se s lavicí čtenou jako `k` píše stejně jako `qokeody`: jiný začátek (`shk` z `shkeal`), týž konec při téže značce.
+It is the shape of line 5 (FAKTA I290): the left part of one item up to the mark and the right part of another from the mark. `shckheody` is a word with a bench that, with a bench read as `k`, is written the same as `qokeody`: a different start (`shk` from `shkeal`), the same end at the same mark.
 
-## Co z toho plyne
+## What follows from it
 
-- Výsledek `steps` na 31 dvojicích (14. 11.) neříká, že se kolo mezi sousedy hýbe víc disky. Říká, že solver skládá slova z volných krátkých kusů a každé jinak.
-- „Slovo = dvě nastavení“ je v tomhle solveru totéž co „slovo ze dvou kusů“: kus z položky, která je na kole jednou, je nastavení (značka na jednom znaku té položky). Samo o sobě to není nový test; kolik slov dva dlouhé kusy napíšou, se měřilo 10. 11. (málo).
-- Zůstává místo, kde se text od kola liší nejmíň, známé od 11. 11.: konec `-edy` / `-eedy` proti `-eody` / `-eeody` položky `oteeody`.
+- The result of `steps` on 31 pairs (14 Nov) does not say that the wheel moves between neighbours by several discs. It says that the solver assembles words from free short pieces and each differently.
+- "A word = two settings" is in this solver the same as "a word of two pieces": a piece from an item that is on the wheel once is a setting (a mark on one sign of that item). By itself it is not a new test; how many words two long pieces write was measured on 10 Nov (few).
+- What remains is the place where the text differs from the wheel least, known from 11 Nov: the end `-edy` / `-eedy` against `-eody` / `-eeody` of the item `oteeody`.
 
-## Meze
+## Limits
 
-- Jedno rozvržení, jedno zapojení, jedno pravidlo znaku pod značkou; všechno předpoklady solveru.
-- Počet 93 ze 126 je spočítaný z výpisu (kus o jednom znaku kola v každém způsobu, `ch` a `sh` jako jeden znak), bez nuly; do 19. 11. tu stálo 94, přepočet při zápisu I335.
+- One layout, one wiring, one rule for the sign under the mark; all assumptions of the solver.
+- The number 93 of 126 is computed from the printout (a piece of one sign of the wheel in every way, `ch` and `sh` as one sign), without a null; until 19 Nov it said 94 here, recomputed when I335 was written.
 
-Spuštění (z `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py settings --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0 --bench-as bare > results/2026-11-15_settings/settings_four_pages_run.txt`
+Run (from `data/`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py settings --pages f66r,f58r,f49v,f85r1 --wiring 1,2,2,0 --bench-as bare > results/2026-11-15_settings/settings_four_pages_run.txt`

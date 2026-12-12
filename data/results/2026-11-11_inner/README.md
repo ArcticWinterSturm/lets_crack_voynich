@@ -1,77 +1,77 @@
-# Kolo se hýbe uvnitř slova? Čtyři nápady za hodinu (11. 11. 2026)
+# Does the wheel move inside the word? Four ideas in an hour (11 Nov 2026)
 
 ```toml
 jmeno = "inner"
 datum = 2026-11-11
-co = "Slova, která kolo `12|3|4` (zapojení 1,2,2,0, znak pod značkou se vynechá) nenapíše při jedné poloze (256 z 1 082 bez lavice), zkoušená čtyřmi tvary: řetěz úseků s autoklíčem uvnitř slova (tři klíče), dva úseky s pevným pootočením jednoho disku, `ch` za vysokým znakem jako rozepsaná lavice, a znak pod značkou jako samostatný kus."
-otazka = "Čím je svázaný pohyb kola uvnitř slova, když volné pootočení napíše všechno?"
-mira = "Počet slov napsaných daným tvarem vedle nuly týmž kódem (klíč tažený z téhož rozdělení; přeházená abeceda; ostatní úhly; ostatní znaky)."
-nula = "Řetěz: klíč změněný slovo od slova na znak tažený tak často, jak klíče přicházejí (20 losů), vedle toho přeházená abeceda a nejlepší jeden držený znak. Pootočení: ostatní úhly mřížky; nula se slepenými slovy je vychýlená a nečte se. Znak pod značkou: ostatní znaky týmž kódem."
-kontrola = "Zasazený text ne. `tests/analysis/test_line_ways.py` (řetěz proti ručnímu rozpisu), `tests/box/wheel/test_ways.py` (znak pod značkou proti skutečnému kolu)."
-skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, přepínače --on a --on-signs; moduly scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
+co = "The words that the wheel `12|3|4` (wiring 1,2,2,0, the sign under the mark is skipped) does not write at one position (256 of 1,082 without bench), tried with four shapes: a chain of sections with an autokey inside the word (three keys), two sections with a fixed turn of one disc, `ch` after a gallows as a spelled-out bench, and the sign under the mark as a separate piece."
+otazka = "What ties the movement of the wheel inside the word, when a free turn writes everything?"
+mira = "The number of words written by the given shape next to a null by the same code (key drawn from the same distribution; shuffled alphabet; other angles; other signs)."
+nula = "Chain: a key changed from word to word to a sign drawn as often as the keys come (20 draws), next to it a shuffled alphabet and the best single held sign. Turn: other angles of the grid; the null with spliced words is biased and is not read. Sign under the mark: other signs by the same code."
+kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (chain against a manual breakdown), `tests/box/wheel/test_ways.py` (sign under the mark against the real wheel)."
+skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, switches --on and --on-signs; modules scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
 commit = "322a50dd"
 verdikt = "autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu)"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení. Řetěz, 256 slov, podle prstence: klíč znak právě napsaný 109 / 67 / 97 / 77 proti 113,0 / 65,3 / 99,8 / 108,9. Pootočení o 1–4 znaky řady, čtvrtku, půlku nevyčnívá nad ostatní úhly. Znak pod značkou jako kus: slova s `ch` uvnitř celá 40 → 51 %, ostatní znaky +4 až +6 bodů; u 11 z 18 nově napsaných je tím kusem `ch`, u `sh` 4 ze 4, u sedmi dalších znaků 3 ze 110."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading. Chain, 256 words, by ring: key = the sign just written 109 / 67 / 97 / 77 against 113.0 / 65.3 / 99.8 / 108.9. Turn by 1–4 signs of the row, a quarter, a half does not stand out above the other angles. Sign under the mark as a piece: words with `ch` inside whole 40 → 51 %, other signs +4 to +6 points; for 11 of 18 newly written the piece is `ch`, for `sh` 4 of 4, for the seven other signs 3 of 110."
 fakta = ["I311", "I312"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-RemoteFox 11. 11. 17:54: „zkus proste X napadu, mas time budget ~ hodinu a pak mi dej nejaky shrnuti“. Východisko: tvar „všechny kusy slova při jedné poloze kola“ má dno kolem pětiny slov (`../2026-11-11_between/`), volné pootočení uvnitř slova napíše všechno (`../2026-11-11_taken/`).
+RemoteFox 11 Nov 17:54: "just try X ideas, you have a time budget of ~ an hour and then give me some summary". Starting point: the shape "all pieces of the word at one position of the wheel" has a floor at around a fifth of the words (`../2026-11-11_between/`), a free turn inside the word writes everything (`../2026-11-11_taken/`).
 
-## 1. Autoklíč uvnitř slova (`chain`): ne
+## 1. Autokey inside the word (`chain`): ne
 
-Slovo je dva až tři úseky po jednom kusu. První stojí kdekoli, každý další se píše se značkou jednoho prstence na znaku určeném klíčem. 256 slov, která se při jedné poloze nenapíšou. Napsáno | klíč tažený z téhož rozdělení (rozsah 20 losů) | nejlepší jeden držený znak:
+A word is two to three sections of one piece each. The first stands anywhere, each further one is written with the mark of one ring on the sign determined by the key. 256 words that are not written at one position. Written | key drawn from the same distribution (range of 20 draws) | best single held sign:
 
-| klíč | prstenec 1 | prstenec 2 | prstenec 3 | prstenec 4 |
+| key | ring 1 | ring 2 | ring 3 | ring 4 |
 |---|---|---|---|---|
-| znak právě napsaný | 109 \| 113,0 (110–120) \| 123 | 67 \| 65,3 (59–72) \| 141 | 97 \| 99,8 (94–106) \| 130 | 77 \| 108,9 (101–117) \| 145 |
-| znak, kterým úsek začíná | 125 \| 112,1 (109–117) \| 123 | 71 \| 81,5 (72–98) \| 141 | 92 \| 101,5 (95–106) \| 130 | 90 \| 125,5 (122–131) \| 145 |
-| znak, který ležel pod značkou předchozího kusu | 98 \| 94,0 (87–103) \| 114 | 102 \| 105,6 (99–112) \| 131 | 105 \| 92,0 (85–98) \| 116 | 118 \| 121,2 (116–126) \| 131 |
+| the sign just written | 109 \| 113.0 (110–120) \| 123 | 67 \| 65.3 (59–72) \| 141 | 97 \| 99.8 (94–106) \| 130 | 77 \| 108.9 (101–117) \| 145 |
+| the sign with which the section begins | 125 \| 112.1 (109–117) \| 123 | 71 \| 81.5 (72–98) \| 141 | 92 \| 101.5 (95–106) \| 130 | 90 \| 125.5 (122–131) \| 145 |
+| the sign that lay under the mark of the previous piece | 98 \| 94.0 (87–103) \| 114 | 102 \| 105.6 (99–112) \| 131 | 105 \| 92.0 (85–98) \| 116 | 118 \| 121.2 (116–126) \| 131 |
 
-- Odchylky jdou oběma směry. Dvě kladné (125 na prstenci 1, 105 na prstenci 3) mají triviální výklad: když je předchozí kus z téhož prstence, značka na jeho znaku už leží a kolo se nehne.
-- Jeden držený znak píše skoro vždy víc než klíč.
-- Značka jednoho prstence drží jen jednu vzájemnou polohu dvou disků; kusy z ostatních prstenců jsou volné. Test je proto slabý.
+- The deviations go both ways. The two positive ones (125 on ring 1, 105 on ring 3) have a trivial explanation: when the previous piece is from the same ring, the mark on its sign already lies there and the wheel does not move.
+- One held sign writes almost always more than the key.
+- The mark of one ring holds only one mutual position of two discs; the pieces from the other rings are free. The test is therefore weak.
 
-## 2. Pevné lidské pootočení (`turns`): ne
+## 2. Fixed human turn (`turns`): ne
 
-Slovo na dva úseky řezané kdekoli, mezi nimi jeden disk pootočený. Kolik z 256 slov napíše každé pootočení (mřížka půl stupně): nejlepší 144 až 147, medián 118 až 123. Pootočení o 1 až 4 znaky řady na obě strany, čtvrtka a půlka leží uprostřed rozložení (ze 33 hodnot dvě v horních 6 %: disk 1 o dva znaky a o čtvrtku). Nula se slepenými slovy (druhý úsek z jiného stejně dlouhého slova) vychází výš než text (166 až 173) a je vychýlená: slepenec může těžké místo slova ztratit. Nečtu ji.
+A word in two sections cut anywhere, with one disc turned between them. How many of the 256 words each turn writes (grid of half a degree): best 144 to 147, median 118 to 123. A turn by 1 to 4 signs of the row in both directions, a quarter and a half lie in the middle of the distribution (of 33 values two in the top 6 %: disc 1 by two signs and by a quarter). The null with spliced words (second section from another word of the same length) comes out higher than the text (166 to 173) and is biased: a splice can lose the hard place of the word. I do not read it.
 
-## 3. `kch`, `tch` jako rozepsaná lavice: ne (sonda)
+## 3. `kch`, `tch` as a spelled-out bench: ne (probe)
 
-`ch` za vysokým znakem čtené jako `e`: celých 44 → 66 ze 109 slov (61 %). `ch` za jiným znakem: 21 → 31 z 57 (54 %). Vynechání `ch` dává v obou případech asi 75 %. Sousedství vysokého znaku nic nemění. Sonda nad `ways.Wired` a `line_ways.unbenched`, příkaz v repu není.
+`ch` after a gallows read as `e`: whole 44 → 66 of 109 words (61 %). `ch` after another sign: 21 → 31 of 57 (54 %). Skipping `ch` gives about 75 % in both cases. Adjacency of a gallows changes nothing. A probe over `ways.Wired` and `line_ways.unbenched`, there is no command in the repo.
 
-## 4. Znak pod značkou jako kus (`--on`): slabá stopa u `ch` a `sh`
+## 4. Sign under the mark as a piece (`--on`): weak trace at `ch` and `sh`
 
-Solver znak, na kterém leží značka, zahazuje. Tady je to samostatný kus o jednom znaku (`ways.Wired(on=True)`). Slova se znakem uvnitř napsaná celá při jedné poloze, bez toho kusu → s ním; a u kolika nově napsaných je tím kusem právě ten znak:
+The solver discards the sign on which the mark lies. Here it is a separate piece of one sign (`ways.Wired(on=True)`). Words with the sign inside written whole at one position, without that piece → with it; and for how many of the newly written the piece is exactly that sign:
 
-| znak | slov | bez | s kusem | nově napsaných, kde kusem je ten znak |
+| sign | words | without | with the piece | newly written where the piece is that sign |
 |---|---|---|---|---|
-| `ch` | 164 | 65 (40 %) | 83 (51 %) | 11 z 18 |
-| `sh` | 58 | 23 (40 %) | 27 (47 %) | 4 ze 4 |
-| `k` | 237 | 156 (66 %) | 166 (70 %) | 1 z 10 |
-| `t` | 162 | 108 (67 %) | 117 (72 %) | 0 z 9 |
-| `e` | 355 | 233 (66 %) | 254 (72 %) | 0 z 21 |
-| `o` | 420 | 260 (62 %) | 286 (68 %) | 1 z 26 |
-| `d` | 289 | 184 (64 %) | 203 (70 %) | 0 z 19 |
-| `l` | 174 | 97 (56 %) | 105 (60 %) | 0 z 8 |
-| `a` | 441 | 349 (79 %) | 366 (83 %) | 1 ze 17 |
+| `ch` | 164 | 65 (40 %) | 83 (51 %) | 11 of 18 |
+| `sh` | 58 | 23 (40 %) | 27 (47 %) | 4 of 4 |
+| `k` | 237 | 156 (66 %) | 166 (70 %) | 1 of 10 |
+| `t` | 162 | 108 (67 %) | 117 (72 %) | 0 of 9 |
+| `e` | 355 | 233 (66 %) | 254 (72 %) | 0 of 21 |
+| `o` | 420 | 260 (62 %) | 286 (68 %) | 1 of 26 |
+| `d` | 289 | 184 (64 %) | 203 (70 %) | 0 of 19 |
+| `l` | 174 | 97 (56 %) | 105 (60 %) | 0 of 8 |
+| `a` | 441 | 349 (79 %) | 366 (83 %) | 1 of 17 |
 
-- Na stránkách (`wirings --on`, 1,2,2,0): členů bez způsobu 257 → 209, přetržení 454 → 371. Způsobů je ale čtyřikrát víc (17 779 → 69 487) a slov s jediným způsobem míň (92 → 27): je to volnější solver.
-- Rozdíl mezi `ch`/`sh` a ostatními je v posledním sloupci. Střízlivý výklad: `k`, `t`, `e`, `o`, `d`, `l`, `a` stojí na kole i jako samostatné položky, takže je nový kus nepotřebuje; `ch` a `sh` samostatně skoro nestojí. Kus z prostředka mezi dvěma značkami dal holé `ch` také a přidal jen dvě slova; tenhle přidal osmnáct, protože drží jednu vzájemnou polohu místo dvou.
-- Počty jsou malé. Čísla jsou z `line_ways.py gain --on` (`gain_on_four_pages_run.txt`); `taken --on` v limitu nedoběhl.
+- On the pages (`wirings --on`, 1,2,2,0): members without a way 257 → 209, breaks 454 → 371. But there are four times more ways (17,779 → 69,487) and fewer words with a single way (92 → 27): it is a looser solver.
+- The difference between `ch`/`sh` and the others is in the last column. A sober explanation: `k`, `t`, `e`, `o`, `d`, `l`, `a` stand on the wheel also as separate items, so they do not need the new piece; `ch` and `sh` hardly stand alone. A piece from the middle between two marks gave a bare `ch` too and added only two words; this one added eighteen, because it holds one mutual position instead of two.
+- The counts are small. The numbers are from `line_ways.py gain --on` (`gain_on_four_pages_run.txt`); `taken --on` did not finish within the limit.
 
-## 5. Pod značkou se píše jen `ch` a `sh`: slabé
+## 5. Only `ch` and `sh` are written under the mark: slabé
 
-Užší podoba bodu 4 (`line_ways.py gain --on --on-signs ch,sh`). U `ch` je novým kusem samo `ch` v 5 z 11 nově napsaných slov, u `sh` ve 3 ze 3, u ostatních znaků v žádném. Členů bez způsobu 257 → 230, přetržení 454 → 420, způsobů jen o osminu víc (17 779 → 19 933). Slova s `ch` uvnitř celá 40 → 46 %, se `sh` 40 → 45 %; ale i `k` 66 → 69 % a `t` 67 → 71 %, takže rozdíl proti ostatním znakům je malý. `qokchdy` a `okchdy` se nenapíšou dál.
+A narrower form of point 4 (`line_ways.py gain --on --on-signs ch,sh`). For `ch` the new piece is `ch` itself in 5 of 11 newly written words, for `sh` in 3 of 3, for the other signs in none. Members without a way 257 → 230, breaks 454 → 420, ways only an eighth more (17,779 → 19,933). Words with `ch` inside whole 40 → 46 %, with `sh` 40 → 45 %; but also `k` 66 → 69 % and `t` 67 → 71 %, so the difference against the other signs is small. `qokchdy` and `okchdy` are still not written.
 
-Na slovech: `chotchy` a `chokchy` (po 3×) jdou napsat při jedné poloze jako `ch` pod značkou na `pchchy` + `ot` / `ok` z prstence 3 + `chy`, konec téhož `pchchy` od téže značky. Výpis `gain_on_ch_sh_four_pages_run.txt`.
+On words: `chotchy` and `chokchy` (3× each) can be written at one position as `ch` under the mark on `pchchy` + `ot` / `ok` from ring 3 + `chy`, the end of the same `pchchy` from the same mark. Printout `gain_on_ch_sh_four_pages_run.txt`.
 
-## Hypotéza dál (agentka kola)
+## Hypothesis onward (the wheel agent)
 
-Pravidlo „znak pod značkou se vynechá“ nemusí platit vždy. Jeho věta z 8. 11. („pokud je tady v tomhle kruhu u zobacku neco, tak beres jednotlivy znaky. pokud ne, tak opisujes pravou cast. pokud jo, tak vynechas znak“) říká, že co se stane se znakem u značky, závisí na tom, co tam leží. K vyzkoušení: znak pod značkou se píše, jen když je to `ch` nebo `sh` (nebo jen na prstenci 3), jinak se vynechá. To je užší než `--on` a dá se měřit proti týmž slovům.
+The rule "the sign under the mark is skipped" need not hold always. His sentence of 8 Nov ("if there is something here in this circle at the beak, then you take single signs. if not, then you copy the right part. if so, then you skip the sign") says that what happens to the sign at the mark depends on what lies there. To try: the sign under the mark is written only when it is `ch` or `sh` (or only on ring 3), otherwise it is skipped. That is narrower than `--on` and can be measured against the same words.
 
-## Výpisy
+## Printouts
 
 - `chain_last_one_piece_run.txt`, `chain_first_one_piece_run.txt`, `chain_under_run.txt`
 - `turns_four_pages_run.txt`

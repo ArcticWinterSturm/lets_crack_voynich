@@ -3,46 +3,46 @@
 ```toml
 jmeno = "disc_reader"
 datum = 2026-11-18
-co = "Dva disky stavěné písmeny střídavě: čtenář pro takovou šifru, zkoušený na textu"
-otazka = "Když písmena staví střídavě dva disky a disk zůstane, kde ho nechalo jeho minulé písmeno, závisí kus slova na rozdílu písmene a písmene ob jedno. Nese pořadí slov v řádku pod takovým čtením jazyk?"
-mira = "Slovo rozřezané na jednotky a symboly jako v move_reader (schémata `core`, `front,ending`). Skrytý řetěz písmen v 17 třídách s bigramem latiny, tabulka [posun][symbol] učená EM ze šesti náhodných startů, posun = rozdíl písmene a písmene ob jedno. Log2 věrohodnost textu na symbol, vedle čtenář jednoho disku a čtenář písmen z move_reader na týchž řádcích."
-nula = "Slova každého řádku v jiném pořadí (tři losy), učeno znovu stejným kódem. K tomu dva texty vylosované z řetězu symbolů rukopisu samého."
-kontrola = "Latina mimo model zapsaná dvěma disky a jedním diskem, stejné řádky a druhy symbolů jako text. tests/analysis/test_disc_reader.py"
+co = "Two discs set by letters alternately: a reader for such a cipher, tried on the text"
+otazka = "When letters are set alternately by two discs and a disc stays where its previous letter left it, a piece of a word depends on the difference between the letter and the letter one before last. Does the order of words in a line carry a language under such a reading?"
+mira = "A word cut into units and symbols as in move_reader (schemes `core`, `front,ending`). A hidden chain of letters in 17 classes with a Latin bigram, a table [shift][symbol] learned by EM from six random starts, shift = the difference between the letter and the letter one before last. Log2 likelihood of the text per symbol, beside it the one-disc reader and the letter reader from move_reader on the same lines."
+nula = "The words of each line in another order (three draws), learned anew by the same code. Plus two texts drawn from the chain of symbols of the manuscript itself."
+kontrola = "Latin outside the model written by two discs and by one disc, the same lines and kinds of symbols as the text. tests/analysis/test_disc_reader.py"
 skript = "scripts/analysis/slovo/disc_reader.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: rukopis má pod čtenářem dvou disků +0,021 a +0,022 bitu na symbol, text vylosovaný jen z jeho vlastního řetězu symbolů +0,018 až +0,034; zasazená latina +0,50 a +0,54"
-vysledek = "Bity na symbol nad slovy řádku v jiném pořadí, čtenář dvou disků: rukopis +0,021 (`core`) a +0,022 (`front,ending`), text z řetězu jeho symbolů +0,018 až +0,034, zasazená latina +0,501 a +0,540 (písmena zpátky 0,984 a 0,993)."
+vysledek = "Bits per symbol over words of a line in another order, two-disc reader: the manuscript +0.021 (`core`) and +0.022 (`front,ending`), a text from the chain of its symbols +0.018 to +0.034, planted Latin +0.501 and +0.540 (letters back 0.984 and 0.993)."
 fakta = ["I339"]
 soubory = ["disc_reader_core_run.txt", "disc_reader_front_ending_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 18. 11. 2026)"
+vyplneno = "by hand (write-up, 18 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 18. 11. 2026 (chat agentky kola): „taky musíš počítat že tam nějak leze cleartext pořád, takže nějaká rotace se musí dělat co písmeno“; 10. 11.: „nastavíš něco … na písmeno co chceš zašifrovat“; kresba dole na f66r má dva disky na stojícím dílu. Čtenář posunů z `2026-11-18_move_reader` čte jeden disk (symbol = rozdíl písmene a písmene před ním). Tady dva: písmena staví disky střídavě, takže symbol = rozdíl písmene a písmene ob jedno. Že se disky střídají přísně a že řádek začíná s oběma na nule, doplnila agentka.
+**Question.** RemoteFox 18 Nov 2026 (the wheel agent's chat): "you also have to take into account that cleartext is still somehow creeping in there, so some rotation has to be done per letter"; 10 Nov: "you set something … to the letter you want to encipher"; the drawing at the bottom of f66r has two discs on a standing part. The reader of shifts from `2026-11-18_move_reader` reads one disc (symbol = the difference between the letter and the letter before it). Here two: letters set the discs alternately, so symbol = the difference between the letter and the letter one before last. That the discs alternate strictly and that a line begins with both at zero was added by the agent.
 
-**Verdikt: ne.** Osm stránek (čtyři jeho čtení: f66r, f58r, f49v, f85r1; čtyři ZL: f111r, f76r, f80r, f85r2), latina. Bity na symbol nad slovy řádku v jiném pořadí:
+**Verdict: ne.** Eight pages (four of his reading: f66r, f58r, f49v, f85r1; four ZL: f111r, f76r, f80r, f85r2), Latin. Bits per symbol over words of a line in another order:
 
-| schéma | text | dva disky | jeden disk | písmena |
+| scheme | text | two discs | one disc | letters |
 |---|---|---|---|---|
-| `core` (3 815 symbolů, 46 druhů) | latina zapsaná dvěma disky | +0,501 (písmena zpátky 0,98) | +0,015 (0,08) | +0,021 (0,09) |
-| | latina zapsaná jedním diskem | +0,007 (0,08) | +0,489 (0,98) | +0,026 (0,08) |
-| | rukopis | +0,021 | +0,049 | +0,030 |
-| | text z řetězu rukopisu, dva losy | +0,019, +0,020 | +0,053, +0,067 | +0,055, +0,054 |
-| `front,ending` (7 638 symbolů, 49 + 53 druhů) | latina zapsaná dvěma disky | +0,540 (0,99) | +0,014 (0,08) | +0,004 (0,09) |
-| | latina zapsaná jedním diskem | +0,005 (0,08) | +0,499 (0,99) | +0,005 (0,07) |
-| | rukopis | +0,022 | +0,034 | +0,037 |
-| | text z řetězu rukopisu, dva losy | +0,018, +0,034 | +0,022, +0,035 | +0,066, +0,061 |
+| `core` (3,815 symbols, 46 kinds) | Latin written by two discs | +0.501 (letters back 0.98) | +0.015 (0.08) | +0.021 (0.09) |
+| | Latin written by one disc | +0.007 (0.08) | +0.489 (0.98) | +0.026 (0.08) |
+| | manuscript | +0.021 | +0.049 | +0.030 |
+| | text from the chain of the manuscript, two draws | +0.019, +0.020 | +0.053, +0.067 | +0.055, +0.054 |
+| `front,ending` (7,638 symbols, 49 + 53 kinds) | Latin written by two discs | +0.540 (0.99) | +0.014 (0.08) | +0.004 (0.09) |
+| | Latin written by one disc | +0.005 (0.08) | +0.499 (0.99) | +0.005 (0.07) |
+| | manuscript | +0.022 | +0.034 | +0.037 |
+| | text from the chain of the manuscript, two draws | +0.018, +0.034 | +0.022, +0.035 | +0.066, +0.061 |
 
-- Kontrola prošla oběma směry: šifru o dvou discích čte jen čtenář dvou disků, šifru o jednom jen čtenář jednoho.
-- Rukopis má pod čtenářem dvou disků pětadvacetinu toho, co zasazený text, a totéž dá text, ve kterém je jen vazba symbolu na předchozí symbol. Šifra tohohle tvaru to není.
-- `front,ending` jsou dvě písmena na slovo: předek z jednoho disku, konec z druhého.
+- The check passed in both directions: a cipher of two discs is read only by the two-disc reader, a cipher of one only by the one-disc reader.
+- The manuscript has under the two-disc reader a twenty-fifth of what a planted text has, and the same is given by a text in which there is only a link of a symbol to the previous symbol. A cipher of this shape it is not.
+- `front,ending` are two letters per word: the front from one disc, the end from the other.
 
-**Meze.**
-- Abeceda leží na řadě popořadě (`abcdefghilmnorstu`, 17 tříd `box.plaintext.latin17`; posun a zrcadlo jsou totéž). Jiné pořadí se nehledá a hledat šplháním nejde: sonda téhož dne (mimo repo) na latině s tajným pořadím: jedna prohozená dvojice písmen 0,94 až 0,96 písmen zpátky, dvě dvojice 0,08 až 0,12.
-- Jen latina; tři disky, nepřísné střídání a řádek navazující na předchozí nezkoušeno.
-- Čtyři z osmi stránek jsou ZL.
+**Limits.**
+- The alphabet lies on the row in order (`abcdefghilmnorstu`, 17 classes `box.plaintext.latin17`; a shift and a mirror are the same). Another order is not searched and cannot be searched by climbing: a probe of the same day (outside the repo) on Latin with a secret order: one swapped pair of letters 0.94 to 0.96 letters back, two pairs 0.08 to 0.12.
+- Only Latin; three discs, non-strict alternation and a line continuing from the previous one not tried.
+- Four of the eight pages are ZL.
 
-**Příkazy** (z `data/`):
+**Commands** (from `data/`):
 
 ```
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/disc_reader.py run --scheme core

@@ -3,56 +3,56 @@
 ```toml
 jmeno = "dial_quarters"
 datum = 2026-11-14
-co = "Lavice jako příznak v rodině dvou otočných disků z 13. 11. (kolo `12|3|4`, písmeno staví značku svého disku na znak řady, značka řeže kus): mění se na lavici čtvrtina řady, ve které značka stojí, nebo disk, kterým slovo začíná?"
-otazka = "Píše postup víc slov, když se jeho stav mění právě na lavicích, než když se mění na stejném počtu vylosovaných slov?"
-mira = "Na slovo tabulka stavů, ve kterých ho postup napíše. Stav čtvrtiny: čtvrtina řady značky disku 3 a disku 4 (4 × 4), obě značky v ní zůstanou. Změna čtená dvakrát: `next` (jedno pravidlo pro všechny stránky: která značka jde o čtvrtinu dál a kterým směrem; začátek po stránce; slovo na změně před ní nebo po ní) a `set` (na změně se čtvrtiny nastaví znovu, kamkoli; úsek mezi změnami v nejlepších čtvrtinách). Stav disku (`--state first`): disk, kterým slovo začíná, čtvrtiny volné; změna ho přehodí. Počítají se napsaná slova, i slova s lavicí (lavice čtená jako příznak, vysoký znak v ní jako znak řady)."
-nula = "Stejný počet změn na stránku na vylosovaných slovech (200 losů). Vedle: žádná změna, změna na každém odstavci, na každém řádku, strop (stav volný u každého slova). Výběr přes postupy: medián z přes postupy pro každý los čtený jako text."
-kontrola = "tests/analysis/test_dial_quarters.py; zasazený text ne"
+co = "A bench as a flag in the family of two rotating discs of 13 Nov (wheel `12|3|4`, a letter sets the mark of its disc on a sign of the row, the mark cuts a piece): does the quarter of the row in which the mark stands change at a bench, or the disc with which the word begins?"
+otazka = "Does a procedure write more words when its state changes exactly at benches than when it changes at the same number of drawn words?"
+mira = "Per word a table of the states in which the procedure writes it. State of the quarter: the quarter of the row of the mark of disc 3 and disc 4 (4 × 4), both marks stay in it. A change read twice: `next` (one rule for all pages: which mark goes one quarter further and in which direction; the start by page; the word at the change before it or after it) and `set` (at the change the quarters are set anew, anywhere; the section between changes in the best quarters). State of the disc (`--state first`): the disc with which the word begins, quarters free; a change switches it. Written words are counted, also words with a bench (the bench read as a flag, the gallows in it as a sign of the row)."
+nula = "The same number of changes per page on drawn words (200 draws). Beside it: no change, a change at every paragraph, at every line, the ceiling (state free for every word). Selection over procedures: the median of z over procedures for each draw read as text."
+kontrola = "tests/analysis/test_dial_quarters.py; planted text no"
 skript = "scripts/analysis/kolo/dial_quarters.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "slabé ne: lavice jako místa změny čtvrtiny ani disku nepíšou víc slov než stejný počet změn kdekoli; bez zasazeného textu, platí pro rodinu dvou disků z 13. 11. a 1 159 jejích postupů"
-vysledek = "Čtvrtina o jednu dál na lavici: medián z −0,38, 47 z 200 losů čtených jako text stejně nebo hůř; z ≥ 2 mají 2 postupy z 1 159 (los 6). Čtvrtiny nastavené znovu na lavici: medián z −1,34, jen 4 z 200 losů stejně nízko; shluknutí lavic vysvětlí asi třetinu, zbytek je otevřená anomálie. Disk přehozený na lavici: medián z +1,41, 20 z 200 losů stejně nebo líp; vysvětlí to rozmístění lavic (ve většinovém stavu 65,6 % slov proti 61,1 % u losů). Vynucený krok o čtvrtinu (`next`) napíše míň slov než žádná změna, na lavicích i na vylosovaných slovech; při nastavení znovu (`set`) změny volnost přidávají a píšou víc než žádná změna."
+vysledek = "A quarter one further at a bench: median z −0.38, 47 of 200 draws read as text the same or worse; z ≥ 2 is had by 2 procedures of 1,159 (draw 6). Quarters set anew at a bench: median z −1.34, only 4 of 200 draws as low; the clustering of benches explains about a third, the rest is an open anomaly. A disc switched at a bench: median z +1.41, 20 of 200 draws the same or better; it is explained by the placement of the benches (in the majority state 65.6 % of words against 61.1 % for draws). A forced step by a quarter (`next`) writes fewer words than no change, at benches and at drawn words; with setting anew (`set`) changes add freedom and write more than no change."
 fakta = ["I322"]
 soubory = ["dial_quarters_seeds_run.txt", "dial_quarters_seeds_part0_run.txt", "dial_quarters_seeds_part1_run.txt", "dial_quarters_seeds_part0.json", "dial_quarters_seeds_part1.json", "dial_quarters_seeds_placing_run.txt", "dial_quarters_first_run.txt", "dial_quarters_first.json", "dial_quarters_first_placing_run.txt", "dial_quarters_keys_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (zápis, 14. 11. 2026)"
+vyplneno = "by hand (write-up, 14 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 14. 11. 2026 (chat agentky kola): „porad ignoujes cth a dalsi lavice; ty ti neco rikaj. nastaveni, jiny disk nez normalne, dalsi kvadrant, neco takovyho. chce to evalnout a pocitat s tim“; „pokud by se to dalo zkusit dopredne, nebo bruteforcovat, tak jsem pro, ale chci se nekam dostat“. Běhy z 13. 11. (`2026-11-13_dial_sieve`) počítaly jen přes slova bez lavice a lavice jen uvolnila polohu; písmeno smělo stát na kterékoli ze čtyř kopií svého znaku, a proto mělo slovo desítky čtení. Tady je čtvrtina stav, který drží od slova ke slovu a mění se jen tam, kde to text řekne: na lavici. Čtenář, který stav drží, ví, o kterou kopii jde.
+**Question.** RemoteFox 14 Nov 2026 (the wheel agent's chat): "you keep ignoring cth and other benches; they tell you something. setting, a different disc than normal, another quadrant, something like that. it needs to be evaluated and taken into account"; "if it could be tried forward, or brute-forced, then i am for it, but i want to get somewhere". The runs of 13 Nov (`2026-11-13_dial_sieve`) counted only over words without a bench and a bench only freed the position; a letter could stand on any of the four copies of its sign, and therefore a word had dozens of readings. Here the quarter is a state that holds from word to word and changes only where the text says so: at a bench. A reader who holds the state knows which copy is meant.
 
-**Co už stálo.** Lavice jako příznak se měřila 1. 11. nad nakresleným kolem a obálkou (`scripts/analysis/kolo/bench_flag.py`, `data/results/2026-11-01_bench_flag/`): I251 (u lavice kolo neskočí; „další kvadrant“ ani „přenastavení“ ne, „jiný kruh“ a „cleartext“ otevřené), I252 (lavice přerušuje běh jednotek), dřív I215, I217, I241. Celá kniha v ZL a čtení `ch` = `ee`. Tady je totéž zkoušeno dopředu s otočnými disky, na jeho čtyřech stránkách a v dnešním čtení.
+**What already stood.** A bench as a flag was measured on 1 Nov over the drawn wheel and the envelope (`scripts/analysis/kolo/bench_flag.py`, `data/results/2026-11-01_bench_flag/`): I251 (at a bench the wheel does not jump; "another quadrant" nor "resetting" no, "another circle" and "cleartext" open), I252 (a bench interrupts a run of units), earlier I215, I217, I241. The whole book in ZL and the reading `ch` = `ee`. Here the same is tried forward with rotating discs, on his four pages and in today's reading.
 
-**Verdikt: slabé ne.** Ani jedno ze tří čtení lavice nepíše na lavicích víc slov než na vylosovaných místech. Zasazený text zkouška nemá, takže neříká, že by pravý příznak viděla; a platí jen pro tuhle rodinu postupů, která 13. 11. sama neprošla (I314 až I320).
+**Verdict: slabé ne.** Not one of the three readings of a bench writes more words at benches than at drawn places. The test has no planted text, so it does not say that it would see a true flag; and it holds only for this family of procedures, which itself did not pass on 13 Nov (I314 to I320).
 
-**Čísla** (1 159 postupů = semínka z 13. 11., slov ≥ 0,5 a rozeznatelných písmen ≥ 0,7; 1 135 slov, 53 lavic: f66r 18, f58r 11, f49v 10, f85r1 14; 200 losů). „Los“ = první los čtený, jako by byl text, proti ostatním.
+**Numbers** (1,159 procedures = seeds of 13 Nov, words ≥ 0.5 and distinguishable letters ≥ 0.7; 1,135 words, 53 benches: f66r 18, f58r 11, f49v 10, f85r1 14; 200 draws). "Draw" = the first draw read as if it were text, against the others.
 
-Stav čtvrtiny (`dial_quarters_seeds_run.txt`):
+State of the quarter (`dial_quarters_seeds_run.txt`):
 
-| změna | z ≥ 1 | z ≥ 2 | z ≤ −1 | z ≤ −2 | z ≤ −3 | medián z | losů čtených jako text s mediánem stejným nebo nižším |
+| change | z ≥ 1 | z ≥ 2 | z ≤ −1 | z ≤ −2 | z ≤ −3 | median z | draws read as text with a median the same or lower |
 |---|---|---|---|---|---|---|---|
-| `next`, lavice | 77 | 2 | 243 | 9 | 0 | −0,38 | 47 z 200 |
-| `next`, los | 105 | 6 | 143 | 10 | 0 | −0,13 | |
-| `set`, lavice | 4 | 0 | 795 | 229 | 16 | −1,34 | 4 z 200 |
-| `set`, los | 313 | 11 | 14 | 0 | 0 | +0,57 | |
+| `next`, benches | 77 | 2 | 243 | 9 | 0 | −0.38 | 47 of 200 |
+| `next`, draw | 105 | 6 | 143 | 10 | 0 | −0.13 | |
+| `set`, benches | 4 | 0 | 795 | 229 | 16 | −1.34 | 4 of 200 |
+| `set`, draw | 313 | 11 | 14 | 0 | 0 | +0.57 | |
 
-Stav disku (`dial_quarters_first_run.txt`): přehození na lavici (`next`) medián z +1,41, z ≥ 1 má 1 151 postupů, z ≥ 2 žádný; 180 z 200 losů čtených jako text má medián stejný nebo nižší, 20 stejný nebo vyšší. `set` medián +0,83, 56 z 200 losů stejně nebo líp.
+State of the disc (`dial_quarters_first_run.txt`): switching at a bench (`next`) median z +1.41, z ≥ 1 is had by 1,151 procedures, z ≥ 2 none; 180 of 200 draws read as text have a median the same or lower, 20 the same or higher. `set` median +0.83, 56 of 200 draws the same or better.
 
-**Odkud jsou posuny** (`dial_quarters.py placing`, `dial_quarters_seeds_placing_run.txt`, `dial_quarters_first_placing_run.txt`). Jedno rozmístění změn hýbe všemi postupy naráz, proto se medián lavic čte proti mediánům losů, ne proti nule.
+**Where the shifts come from** (`dial_quarters.py placing`, `dial_quarters_seeds_placing_run.txt`, `dial_quarters_first_placing_run.txt`). One placement of changes moves all the procedures at once, so the median of benches is read against the medians of draws, not against zero.
 
-- `set` u čtvrtin: lavice se shlukují (nerovnost úseků 0,154 proti 0,131 u losů, jen 19 z 200 losů aspoň tak nerovných; I251 má totéž z knihy) a nerovné úseky napíšou míň (korelace nerovnosti s mediánem z losu −0,41). Los rozmístěný jako lavice by měl medián −0,39; lavice mají −1,34. Zbytek je otevřená anomálie: úseky mezi lavicemi drží jednu čtvrtinu hůř než úseky mezi vylosovanými místy.
-- `next` u disku: při přehazování zůstane s lavicemi ve většinovém stavu stránky 65,6 % slov, u losů 61,1 % (23 z 200 aspoň tolik); korelace s mediánem z losu +0,68. Los rozmístěný jako lavice by měl +0,86; lavice mají +1,41, rozdíl je v šumu. Samo slovo s lavicí to nenese: jen od opačného disku se píše 5,8 % slov s lavicí, 5,2 % slov s holým vysokým znakem, 5,6 % všech slov (145 postupů).
+- `set` for quarters: benches cluster (inequality of sections 0.154 against 0.131 for draws, only 19 of 200 draws at least as unequal; I251 has the same from the book) and unequal sections write less (correlation of inequality with the median z of a draw −0.41). A draw placed like the benches would have a median −0.39; the benches have −1.34. The rest is an open anomaly: sections between benches hold one quarter worse than sections between drawn places.
+- `next` for the disc: with switching, the benches leave in the majority state of the page 65.6 % of words, draws 61.1 % (23 of 200 at least that many); correlation with the median z of a draw +0.68. A draw placed like the benches would have +0.86; the benches have +1.41, the difference is within noise. The word with a bench itself does not carry it: only from the opposite disc are written 5.8 % of words with a bench, 5.2 % of words with a bare gallows, 5.6 % of all words (145 procedures).
 
-**Na postupech** (`dial_quarters_keys_run.txt`, 200 losů; strop = stav volný u každého slova, „bez změny“ = jedna dvojice čtvrtin na stránku):
+**On procedures** (`dial_quarters_keys_run.txt`, 200 draws; ceiling = state free for every word, "no change" = one pair of quarters per page):
 
-| postup | strop | bez změny | `next` lavice | `next` losy | `set` lavice | `set` losy | `set` na každém řádku |
+| procedure | ceiling | no change | `next` benches | `next` draws | `set` benches | `set` draws | `set` at every line |
 |---|---|---|---|---|---|---|---|
-| program z ř. 5 `5.3.19.86` | 327 | 128 | 101 | 110,9 ± 4,0 | 164 | 166,3 ± 3,3 | 209 |
-| `15.4.183.66` | 460 | 189 | 181 | 181,9 ± 4,0 | 236 | 243,9 ± 4,3 | 307 |
-| po růstu `1.4.110.35+60` | 722 | 437 | 385 | 391,1 ± 7,2 | 471 | 480,1 ± 4,6 | 546 |
-| po jednom znaku `5.4.9.65` | 951 | 792 | 690 | 701,6 ± 8,8 | 826 | 818,2 ± 3,7 | 864 |
+| program from line 5 `5.3.19.86` | 327 | 128 | 101 | 110.9 ± 4.0 | 164 | 166.3 ± 3.3 | 209 |
+| `15.4.183.66` | 460 | 189 | 181 | 181.9 ± 4.0 | 236 | 243.9 ± 4.3 | 307 |
+| after growth `1.4.110.35+60` | 722 | 437 | 385 | 391.1 ± 7.2 | 471 | 480.1 ± 4.6 | 546 |
+| by one sign `5.4.9.65` | 951 | 792 | 690 | 701.6 ± 8.8 | 826 | 818.2 ± 3.7 | 864 |
 
-Držet čtvrtinu vůbec stojí většinu slov: program z ř. 5 napíše s volnou čtvrtinou 327 slov z 1 135, s jednou dvojicí čtvrtin na stránku 128. Vynucený krok o čtvrtinu na lavici (`next`) napíše míň než žádná změna (101 proti 128); totéž dělá krok na vylosovaných místech (110,9). Při nastavení znovu (`set`) je to obráceně, změna volnost přidává: 164 na lavicích a 166,3 na vylosovaných místech proti 128 bez změny.
+Holding a quarter at all costs most words: the program from line 5 writes with a free quarter 327 words of 1,135, with one pair of quarters per page 128. A forced step by a quarter at a bench (`next`) writes fewer than no change (101 against 128); a step at drawn places does the same (110.9). With setting anew (`set`) it is the other way round, a change adds freedom: 164 at benches and 166.3 at drawn places against 128 without a change.
 
-**Meze.** Zasazený text ne: nevím, jak silný příznak by zkouška viděla. Rodina dvou disků s jedním až dvěma noži na disk; semínka vybraná při volné čtvrtině. Lavice čtená jako příznak s vysokým znakem jako znakem řady je volba agentky kola (`--bench drop`, lavice bez vysokého znaku, nepuštěno). Třetí význam, „nastavení“ na znak, který je v lavici, zkoušený není: podle výpisu lavic (`2026-11-14_paragraph_start`) zbytek slova nezávisí na tom, je-li v lavici `k`, nebo `t`. Stav „čtvrtina i disk naráz“ nezkoušen. Uložené řádky (`*.json`, 4 MB) jsou vstup pro `summary` a `placing`.
+**Limits.** Planted text no: I do not know how strong a flag the test would see. A family of two discs with one to two knives per disc; seeds selected with a free quarter. A bench read as a flag with the gallows as a sign of the row is the wheel agent's choice (`--bench drop`, a bench without the gallows, not run). A third meaning, "a setting" on the sign that is in the bench, has not been tried: according to the bench printout (`2026-11-14_paragraph_start`) the rest of the word does not depend on whether the bench has `k` or `t`. The state "quarter and disc at once" not tried. The saved rows (`*.json`, 4 MB) are the input for `summary` and `placing`.
 
-**Příkazy** (z `data/`, `D=results/2026-11-14_dial_quarters`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_quarters.py run --seeds ../scripts/dial_sweep_seeds.json --part 0 --parts 2 --out $D/dial_quarters_seeds_part0.json > $D/dial_quarters_seeds_part0_run.txt` (a `--part 1`); `… dial_quarters.py summary $D/dial_quarters_seeds_part0.json $D/dial_quarters_seeds_part1.json > $D/dial_quarters_seeds_run.txt`; `… dial_quarters.py placing $D/dial_quarters_seeds_part0.json $D/dial_quarters_seeds_part1.json > $D/dial_quarters_seeds_placing_run.txt`; `… dial_quarters.py run --state first --seeds ../scripts/dial_sweep_seeds.json --out $D/dial_quarters_first.json > $D/dial_quarters_first_run.txt`; `… dial_quarters.py placing $D/dial_quarters_first.json > $D/dial_quarters_first_placing_run.txt`; `… dial_quarters.py run --keys 5.3.19.86,15.4.183.66,1.4.110.35+60,5.4.9.65 > $D/dial_quarters_keys_run.txt`.
+**Commands** (from `data/`, `D=results/2026-11-14_dial_quarters`): `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/dial_quarters.py run --seeds ../scripts/dial_sweep_seeds.json --part 0 --parts 2 --out $D/dial_quarters_seeds_part0.json > $D/dial_quarters_seeds_part0_run.txt` (and `--part 1`); `… dial_quarters.py summary $D/dial_quarters_seeds_part0.json $D/dial_quarters_seeds_part1.json > $D/dial_quarters_seeds_run.txt`; `… dial_quarters.py placing $D/dial_quarters_seeds_part0.json $D/dial_quarters_seeds_part1.json > $D/dial_quarters_seeds_placing_run.txt`; `… dial_quarters.py run --state first --seeds ../scripts/dial_sweep_seeds.json --out $D/dial_quarters_first.json > $D/dial_quarters_first_run.txt`; `… dial_quarters.py placing $D/dial_quarters_first.json > $D/dial_quarters_first_placing_run.txt`; `… dial_quarters.py run --keys 5.3.19.86,15.4.183.66,1.4.110.35+60,5.4.9.65 > $D/dial_quarters_keys_run.txt`.

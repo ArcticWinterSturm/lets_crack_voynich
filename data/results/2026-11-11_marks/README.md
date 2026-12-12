@@ -1,90 +1,90 @@
-# Na čem leží značky, když se slovo píše (11. 11. 2026)
+# What the marks lie on when a word is written (11 Nov 2026)
 
 ```toml
 jmeno = "marks"
 datum = 2026-11-11
-co = "Druhá hodina nápadů. U každého slova, kterému po škrtání zbyl způsob, se čte, na kterém znaku leží značka každého disku na každém prstenci jiného disku (kolo `12|3|4`, zapojení 1,2,2,0, znak pod značkou se vynechá). K tomu tři sondy: `q`-slova podle polohy disku prstence 4, jeden znak vložený do slova, které se nenapíše, a druhá značka na tom vloženém znaku."
-otazka = "Dá se z napsaného slova přečíst, kde značky stály? Který disk se mezi slovy točí? Je `-eedy` konec `oteeody` s `o` přeskočeným pod druhou značkou?"
-mira = "Členové přečtení na jeden znak pro každou značku a prstenec; podíl sousedů v řádku, kteří čtou týž znak; počet slov, kterým pomůže vložený znak, a kde při té poloze leží ostatní značky."
-nula = "Pro sousedy: tatáž slova rozdaná znovu po stránce, stejným kódem (20 losů). Pro vložený znak: tatáž značka na jiném znaku téhož kusu. Pro víc značek: stejný počet značek na jiných znacích týchž disků (20 losů)."
-kontrola = "Zasazený text ne. `tests/analysis/test_line_ways.py` (ř. 5 f66r: `x` na `d` řady u šesti slov), `tests/box/wheel/test_ways.py`."
-skript = "scripts/analysis/kolo/line_ways.py marks|beaks, modul scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); sondy v `put_in_probe_run.txt` příkaz nemají"
+co = "The second hour of ideas. For each word that has a way left after striking, it reads on which sign the mark of each disc lies on each ring of another disc (wheel `12|3|4`, wiring 1,2,2,0, the sign under the mark is skipped). Plus three probes: `q`-words by the position of the disc of ring 4, one sign inserted into a word that is not written, and a second mark on that inserted sign."
+otazka = "Can one read from a written word where the marks stood? Which disc turns between words? Is `-eedy` the end of `oteeody` with the `o` skipped under a second mark?"
+mira = "Members of readings to one sign for each mark and ring; share of neighbours in the line that read the same sign; number of words helped by an inserted sign, and where the other marks lie at that position."
+nula = "For neighbours: the same words dealt anew by page, by the same code (20 draws). For the inserted sign: the same mark on another sign of the same piece. For more marks: the same number of marks on other signs of the same discs (20 draws)."
+kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (line 5 f66r: `x` on `d` of the row for six words), `tests/box/wheel/test_ways.py`."
+skript = "scripts/analysis/kolo/line_ways.py marks|beaks, module scripts/box/wheel/ways.py (Wired.pointing, Wired.lies, Wired more, writes); the probes in `put_in_probe_run.txt` have no command"
 commit = "2211032a"
 verdikt = "který disk se točí, je vlastnost solveru, ne textu; přeskočený znak pod druhou značkou: ne; všechny zvláštní znaky jako značky naráz: ne; `-eedy` na kole není (pozorování)"
-vysledek = "f66r, f58r, f49v, f85r1 v jeho čtení, 918 členů se způsobem. Jednu značku na jednom prstenci přečte na jeden znak 75 až 228 členů. Sousedé čtoucí týž znak: text 8 až 91 % podle značky, rozdaná slova totéž (např. 78 % proti 78 %, rozsah 72–86). Vložený znak napíše 96 z 256 nenapsaných slov; uvnitř kusu je to `o` (18 slov) a `e` (14), hlavně `-ee[o]dy`. Žádný zvláštní znak třetího disku na vloženém znaku soustavně neleží (nejvýš 4 z 38 slov). Všechny zvláštní znaky disků jako značky naráz: 122 z 256 proti 121,8 (110–130) u značek kdekoli."
+vysledek = "f66r, f58r, f49v, f85r1 in his reading, 918 members with a way. One mark on one ring is read to one sign by 75 to 228 members. Neighbours reading the same sign: text 8 to 91 % by mark, dealt words the same (e.g. 78 % against 78 %, range 72–86). An inserted sign writes 96 of 256 unwritten words; inside a piece it is `o` (18 words) and `e` (14), mainly `-ee[o]dy`. No special sign of the third disc systematically lies on the inserted sign (at most 4 of 38 words). All special signs of the discs as marks at once: 122 of 256 against 121.8 (110–130) for marks anywhere."
 fakta = ["I313"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 11. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 11 Nov 2026)"
 ```
 
-RemoteFox 11. 11. 18:46: „ok, mas dalsi hodinu“. Navazuje na `../2026-11-11_inner/`.
+RemoteFox 11 Nov 18:46: "ok, you have another hour". Follows `../2026-11-11_inner/`.
 
-## 1. Na čem leží značky (`marks`)
+## 1. What the marks lie on (`marks`)
 
-Výpis říká pro každé slovo, na kterém znaku leží značka kterého disku (`d1>r2:d` = značka disku 1 na `d` prstence 2), když se na tom shodnou všechny polohy, které po škrtání zbyly. Disk 0 nese prstence 1 a 2, disk 1 prstenec 3, disk 2 prstenec 4.
+For each word the printout says on which sign the mark of which disc lies (`d1>r2:d` = mark of disc 1 on `d` of ring 2), when all the positions that remained after striking agree on it. Disc 0 carries rings 1 and 2, disc 1 ring 3, disc 2 ring 4.
 
-Ř. 5 f66r:
+Line 5 of f66r:
 
-| slovo | disk 1 na prstenci 1 | disk 1 na řadě | disk 0 na prstenci 4 | disk 2 na řadě |
+| word | disc 1 on ring 1 | disc 1 on the row | disc 0 on ring 4 | disc 2 on the row |
 |---|---|---|---|---|
 | `qokeeody` | `a` (`qokar`) | `d` | `t` (`oteeody`) | `t` |
 | `qokeody` | `a` | `d` | `e` | 169v |
 | `qokeody` | `a` | `d` | `e` | 169v |
-| `qokar` | `a` | `d` | neurčeno | neurčeno |
-| `sheky` | `a` | `d` | neurčeno | neurčeno |
+| `qokar` | `a` | `d` | undetermined | undetermined |
+| `sheky` | `a` | `d` | undetermined | undetermined |
 | `qokeeody` | `a` | `d` | `t` | `t` |
 
-Šest slov po sobě má značku disku prstence 3 na `d` řady; hýbe se disk prstence 4 o jeden znak tam a zpět (`t` a 169v jsou v řadě sousedé).
+Six words in a row have the mark of the disc of ring 3 on `d` of the row; the disc of ring 4 moves by one sign there and back (`t` and 169v are neighbours in the row).
 
-Přes čtyři stránky:
+Over four pages:
 
-- **`q`-slova přišpendlí disk prstence 3.** `q` je na kole jen v `qokar`, takže značka, která `qo` nebo `qok` řeže, leží vždy na `k` nebo `a` z `qokar`, tedy nad `d` řady: `d` čte na řadě 66 z 218 přečtených členů. Zbytek `q`-slova pak určuje jen disk prstence 4.
-- **Který disk se mezi slovy točí, z toho nepoznám.** Sousedé čtou týž znak u značky disku 0 na prstenci 4 v 54 ze 69 dvojic (78 %) a u značky disku 1 na prstenci 4 ve 3 z 37 (8 %). Rozdaná slova dávají totéž: 78 % (72–86) a 14 % (5–24). Je to vlastnost solveru. Jediná odchylka: značka disku 2 na řadě 70 % proti 80 % (73–86), bez f66r 64 % proti 78 % (69–83); malé počty, nečtu to.
+- **`q`-words pin the disc of ring 3.** `q` is on the wheel only in `qokar`, so the mark that cuts `qo` or `qok` always lies on `k` or `a` of `qokar`, i.e. above `d` of the row: `d` is read on the row by 66 of 218 read members. The rest of the `q`-word is then determined only by the disc of ring 4.
+- **Which disc turns between words, I cannot tell from this.** Neighbours read the same sign at the mark of disc 0 on ring 4 in 54 of 69 pairs (78 %) and at the mark of disc 1 on ring 4 in 3 of 37 (8 %). Dealt words give the same: 78 % (72–86) and 14 % (5–24). It is a property of the solver. The only deviation: the mark of disc 2 on the row 70 % against 80 % (73–86), without f66r 64 % against 78 % (69–83); small counts, I do not read it.
 
-## 2. `q`-slova podle polohy disku prstence 4 (sonda)
+## 2. `q`-words by the position of the disc of ring 4 (probe)
 
-Ze 112 `q`-slov kolo při jedné poloze nenapíše 48, mezi nimi ta nejběžnější (`qokchdy` 4×, `qokeedy` 2×, `qotedy` 2×). Dalších 41 nechává polohu volnou. Zbylá leží po celém kruhu; sousední polohy s podobnými slovy jsou vidět jen u `oteeody`: `qokeeody` (značka na `t`), `qokeody` (na `e`), `qokaldy` (na `o`).
+Of 112 `q`-words the wheel does not write 48 at one position, among them the most common ones (`qokchdy` 4×, `qokeedy` 2×, `qotedy` 2×). Another 41 leave the position free. The rest lie all around the circle; neighbouring positions with similar words are visible only for `oteeody`: `qokeeody` (mark on `t`), `qokeody` (on `e`), `qokaldy` (on `o`).
 
-## 3. Vložený znak (sonda)
+## 3. Inserted sign (probe)
 
-Kolo nemá položku končící na `-edy` ani `-eedy`; má `-eody` (`oteeody`), `-ody` (`karody`), `-dy` (`dshdy`). Vložení jednoho znaku napíše 96 z 256 nenapsaných slov. Když vložený znak stojí uvnitř kusu, je to `o` (18 slov) nebo `e` (14): `chee[o]dy` 3×, `shee[o]dy` 3×, `qokee[o]dy` 2×, `olkee[o]dy` 2×, `opche[o]dy`, `qokee[o]dar`.
+The wheel has no item ending in `-edy` or `-eedy`; it has `-eody` (`oteeody`), `-ody` (`karody`), `-dy` (`dshdy`). Inserting one sign writes 96 of the 256 unwritten words. When the inserted sign stands inside a piece, it is `o` (18 words) or `e` (14): `chee[o]dy` 3×, `shee[o]dy` 3×, `qokee[o]dy` 2×, `olkee[o]dy` 2×, `opche[o]dy`, `qokee[o]dar`.
 
-RemoteFox 8. 11.: „pokud je tady v tomhle kruhu u zobacku neco, tak beres jednotlivy znaky. pokud ne, tak opisujes pravou cast. pokud jo, tak vynechas znak“. Zkouška: leží při poloze, která slovo s vloženým znakem píše, na tom znaku značka třetího disku? Se značkami solveru ne (0 ze 46 slov, značka neleží na té položce vůbec). S každým zvláštním znakem třetího disku jako značkou: nejlepší leží na vloženém znaku u 4 z 38 slov a u 3 až 4 na jiném znaku téhož kusu. **Ne.**
+RemoteFox 8 Nov: "if there is something here in this circle at the beak, then you take single signs. if not, then you copy the right part. if so, then you skip the sign". Test: at the position that writes the word with the inserted sign, does a mark of the third disc lie on that sign? With the marks of the solver no (0 of 46 words, the mark does not lie on that item at all). With every special sign of the third disc as a mark: the best lies on the inserted sign for 4 of 38 words and for 3 to 4 on another sign of the same piece. **No.**
 
-## 4. Všechny zvláštní znaky disku jako značky naráz (`beaks`): ne
+## 4. All special signs of a disc as marks at once (`beaks`): ne
 
-`qokeedy` jde složit z kusů, které na kole jsou: `q` + `okee` (začátek `okeey` nebo `okees` na prstenci 1) + `dy`. Solver to nepustí, protože `q` i `okee` jsou z prstence 1 a jedna značka nemůže řezat dvě položky téhož prstence naráz. Disk ale nese víc zvláštních znaků (disk 0 27, disk 1 4, disk 2 5). Když jsou značkami všechny naráz, řeže se prstenec na několika místech současně a rozestupy jsou pevné, dané kresbou.
+`qokeedy` can be assembled from pieces that are on the wheel: `q` + `okee` (the start of `okeey` or `okees` on ring 1) + `dy`. The solver does not allow it, because `q` and `okee` are both from ring 1 and one mark cannot cut two items of the same ring at once. But a disc carries more special signs (disc 0 27, disc 1 4, disc 2 5). When all are marks at once, the ring is cut in several places simultaneously and the spacings are fixed, given by the drawing.
 
-Z 256 slov, která jedna značka na disk nenapíše, napíšou všechny zvláštní znaky jako značky | stejný počet značek na jiných znacích týchž disků (20 losů):
+Of the 256 words that one mark per disc does not write, all special signs as marks write | the same number of marks on other signs of the same discs (20 draws):
 
-| značky | napsáno | nula |
+| marks | written | null |
 |---|---|---|
-| disky 1 a 2 | 122 | 121,8 (110–130) |
-| disky 0, 1 a 2 | 131 | 129,2 (123–135) |
-| disky 1 a 2, bez f66r (209 slov) | 94 | 92,6 (84–101) |
+| discs 1 and 2 | 122 | 121.8 (110–130) |
+| discs 0, 1 and 2 | 131 | 129.2 (123–135) |
+| discs 1 and 2, without f66r (209 words) | 94 | 92.6 (84–101) |
 
-Víc značek napíše asi polovinu zbylých slov, ale značky kdekoli stejně. Rozestupy zvláštních znaků tedy nic nenesou. Totéž v tužším tvaru vyšlo 10. 11. (`../2026-11-10_knife_sieve/`).
+More marks write about half of the remaining words, but marks anywhere do the same. The spacings of the special signs therefore carry nothing. The same in a tighter form came out on 10 Nov (`../2026-11-10_knife_sieve/`).
 
-## Co to říká
+## What it says
 
-- Výpis `marks` je nástroj na dívání: „kolo stálo takhle“ jde říct znakem pod každou značkou.
-- Přeskočení znaku pod druhou značkou ani víc značek naráz tenhle model kola nepotvrzuje. `-eedy` zůstává jako místo, kde se text od kola liší o jeden znak.
-- Za dvě hodiny padlo osm tvarů, jak se kolo hýbe nebo řeže uvnitř slova. Co drží, je jen dno: pětinu slov kolo při jedné poloze nenapíše, a hlavně ta nejběžnější (`qokeedy`, `qokchdy`, `chedy` s `ch` uvnitř, `-eedy`).
+- The `marks` printout is a tool for looking: "the wheel stood like this" can be said by the sign under each mark.
+- Skipping the sign under a second mark or more marks at once is not confirmed by this model of the wheel. `-eedy` remains as a place where the text differs from the wheel by one sign.
+- In two hours eight shapes fell for how the wheel moves or cuts inside a word. What holds is only the floor: a fifth of the words the wheel does not write at one position, and mainly the most common ones (`qokeedy`, `qokchdy`, `chedy` with `ch` inside, `-eedy`).
 
-## 5. Jedno pootočení pro rodinu `-eedy` / `-edy` (sonda): ne
+## 5. One turn for the family `-eedy` / `-edy` (probe): ne
 
-31 nenapsaných slov končí na `-edy` nebo `-eedy` (`cheedy` 3×, `sheedy` 3×, `qokeedy` 2×, `qotedy` 2×, `qotchedy` 2×, `olkeedy` 2×). Rozdělená před `dy`, začátek při jedné poloze, `dy` po pootočení jednoho disku. Nejlepší pootočení napíše 22 (disk 0), 19 (disk 1), 19 (disk 2) slov z 31. Táž `dy` za náhodnými začátky jiných nenapsaných slov: 21,1 (16–26), 20,3 (16–25), 20,8 (16–24). `dy` je na kole na tolika místech, že pevné pootočení nic neurčí.
+31 unwritten words end in `-edy` or `-eedy` (`cheedy` 3×, `sheedy` 3×, `qokeedy` 2×, `qotedy` 2×, `qotchedy` 2×, `olkeedy` 2×). Split before `dy`, the start at one position, `dy` after a turn of one disc. The best turn writes 22 (disc 0), 19 (disc 1), 19 (disc 2) words of 31. The same `dy` behind random starts of other unwritten words: 21.1 (16–26), 20.3 (16–25), 20.8 (16–24). `dy` is on the wheel in so many places that a fixed turn determines nothing.
 
-## Kam dál (agentka kola)
+## Where next (the wheel agent)
 
-Krátké kusy (`dy`, `y`, `o`, `ch` pod značkou) leží na kole všude, takže každý tvar, který je povolí při druhé poloze, napíše skoro cokoli, a každý, který je nepovolí, nenapíše pětinu slov. Mezi těmi dvěma zdmi jsem za dvě hodiny zkusila osm tvarů a žádný nedrží. Další tvar naslepo bych nezkoušela. Co mám, je výpis `marks`, kterým jde říct „kolo stálo takhle“ u každého slova, a seznam míst, kde se text od kola liší nejmíň: `-eedy` proti `-eody`, `ch` uvnitř slova. Ta místa stojí za to projít se skenem v ruce.
+Short pieces (`dy`, `y`, `o`, `ch` under a mark) lie everywhere on the wheel, so every shape that allows them at a second position writes almost anything, and every one that does not allow them leaves a fifth of the words unwritten. Between those two walls I tried eight shapes in two hours and none holds. I would not try another shape blindly. What I have is the `marks` printout, with which one can say "the wheel stood like this" for each word, and a list of places where the text differs least from the wheel: `-eedy` against `-eody`, `ch` inside a word. Those places are worth going through with the scan in hand.
 
-## Co to neříká
+## What it does not say
 
-- Sondy 2, 3 a 5 nemají příkaz v repu; čísla jsou z `put_in_probe_run.txt`.
-- Jedno zapojení a jedno pravidlo. Zasazená kontrola není.
+- Probes 2, 3 and 5 have no command in the repo; the numbers are from `put_in_probe_run.txt`.
+- One wiring and one rule. There is no planted check.
 
-## Výpisy
+## Printouts
 
 - `marks_four_pages_run.txt`, `marks_without_f66r_run.txt`
 - `put_in_probe_run.txt`

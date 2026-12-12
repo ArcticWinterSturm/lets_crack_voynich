@@ -4,31 +4,31 @@
 jmeno = "state_sweep"
 datum = 2026-11-19
 rodina = "state_sweep"
-co = "Každý jednoduchý stav kola hrubou silou: tabulka čtenáře pootočená podle toho, co říkají slova před, a podle písmene před"
-otazka = "Čte se rukopis, když se tabulka pro každé slovo pootočí o násobek některé viditelné vlastnosti slov před ním (pevný krok, počet `e`, `i`, znaků, lavice, vysoký znak a jeho místo v řadě, místo posledního a prvního znaku v řadě, konec na `y` nebo `d`, `q`, `a`, opakované slovo), ze slova před nebo sečtené přes řádek či stránku, a zároveň o skrytý násobek písmene před (0 až 16)?"
-mira = "Čtenář z move_reader: skrytý řetěz latinských písmen v 17 třídách, tabulka [místo][symbol] učená EM; pro symbol se pootočí o skryté × (písmeno před) + násobek × (co říkají slova před). Schémata `core` a `front`, osm stránek (čtyři jeho čtení, čtyři ZL). 28 322 kusů; log2 věrohodnost na symbol. Čte se špička: pravidlo, které točí kolem, má jeden násobek, který čte, a ostatní ne; pravidlo, které slova jen třídí, získá pod každým násobkem stejně."
-nula = "Ostatní násobky téhož pravidla (souhrn); u potvrzení slova řádku v jiném pořadí a řádky tabulky rozdané pro každé pootočení náhodně místo pootočení kola."
-kontrola = "Každý kus nese vlastní latinu mimo model zapsanou týmž pravidlem v řádcích textu; kus, jehož latina se nevrátí aspoň z 0,9 písmen, se nesoudí. Vrátila se v 27 657 kusech z 28 322. tests/analysis/test_state_sweep.py"
+co = "Every simple state of the wheel by brute force: the table of the reader turned by what the words before say and by the letter before"
+otazka = "Is the manuscript read when the table for each word is turned by a multiple of some visible property of the words before it (a fixed step, the number of `e`, `i`, signs, a bench, a gallows and its place in the row, the place of the last and first sign in the row, an ending in `y` or `d`, `q`, `a`, a repeated word), from the word before or summed over a line or a page, and at the same time by a hidden multiple of the letter before (0 to 16)?"
+mira = "The reader from move_reader: a hidden chain of Latin letters in 17 classes, a table [place][symbol] learned by EM; for a symbol it is turned by hidden × (the letter before) + a multiple × (what the words before say). Schemes `core` and `front`, eight pages (four of his reading, four ZL). 28,322 pieces; log2 likelihood per symbol. A peak is read: a rule that turns the wheel has one multiple that reads and the others not; a rule that only sorts words gains the same under every multiple."
+nula = "Other multiples of the same rule (the summary); for the confirmation the words of a line in another order and the rows of the table dealt randomly for each turn instead of the turn of the wheel."
+kontrola = "Every piece carries its own Latin outside the model written by the same rule in the lines of the text; a piece whose Latin does not come back from at least 0.9 of letters is not judged. It came back in 27,657 pieces of 28,322. tests/analysis/test_state_sweep.py"
 skript = "scripts/analysis/slovo/state_sweep.py"
-commit = "viz git log"
+commit = "see git log"
 verdikt = "ne: žádné pravidlo nemá ostrou špičku jednoho násobku; největší je +0,029 bitu na symbol, zasazené pravidlo dává +0,3 až +0,5. Co získá nad žádné pravidlo (nejvýš +0,048), získá pod každým násobkem stejně, tedy třídí slova. Platí pro abecedu položenou na řadu popořadě."
-vysledek = "Špička jednoho násobku proti ostatním nejvýš +0,029 (`front 15 signs.last.page.13`, 3,9 rozptylu), +0,022 (`core 15 same.sum.page.4`, 9,6 rozptylu). Nad žádné pravidlo nejvíc `front 0 one.last.line.*` +0,036 až +0,048 pod každým z násobků 1 až 16 (u násobku 9, +0,047, se latina nevrátila z 0,9 a kus se nesoudí) a `core 0 same.sum.page.*` +0,024 až +0,043 pod každým ze 16; stejně `front 0 ends_y.last.line.*` +0,025 až +0,039 a `front 0 last_place.last.line.*` +0,024 až +0,040 (spočítáno ze všech kusů v checkpointech, výpis ukazuje jen prvních 40 řádků). Potvrzení (6 losů): první kandidát je s pootočením o 0,020 horší než bez něj; druhý +0,024 nad žádné pootočení, z toho +0,014 nad řádky tabulky rozdané náhodně."
+vysledek = "The peak of one multiple against the others at most +0.029 (`front 15 signs.last.page.13`, 3.9 spreads), +0.022 (`core 15 same.sum.page.4`, 9.6 spreads). Over no rule the most `front 0 one.last.line.*` +0.036 to +0.048 under each of the multiples 1 to 16 (for the multiple 9, +0.047, the Latin did not come back from 0.9 and the piece is not judged) and `core 0 same.sum.page.*` +0.024 to +0.043 under each of 16; likewise `front 0 ends_y.last.line.*` +0.025 to +0.039 and `front 0 last_place.last.line.*` +0.024 to +0.040 (computed from all pieces in the checkpoints, the printout shows only the first 40 rows). Confirmation (6 draws): the first candidate is with the turn worse by 0.020 than without it; the second +0.024 over no turn, of that +0.014 over rows of the table dealt randomly."
 fakta = ["I358"]
 soubory = ["state_sweep_run.txt", "state_sweep_confirm_run.txt"]
 data_v_gitu = true
-vyplneno = "ručně (agentka kola, 20. 11. 2026)"
+vyplneno = "by hand (the wheel agent, 20 Nov 2026)"
 ```
 
-**Otázka.** RemoteFox 19. 11. 2026 (chat agentky kola): „ugh, hele tohle je cool a tak, ale nevim proc proste neudelame bruteforce pres vsechny stavy. jakoze jeden krok, dva kroky, n kroku. pak bruteforce po autoklicich na X ruznych variant, posledni pismeno, jen nektery znaky skacou a tak“. Rodina je první várka: jeden krok a jedna vlastnost naráz, s autoklíčem na písmeno před. Druhá várka (`state_more`: dva disky, dvě vlastnosti, úseky po odstavcích, autoklíč jen některých písmen, jiné řezy slova) běží zvlášť.
+**Question.** RemoteFox 19 Nov 2026 (the wheel agent's chat): "ugh, look, this is cool and all, but i dont know why we simply dont brute force over all states. like one step, two steps, n steps. then brute force over autokeys on X different variants, last letter, only some signs jump and so on". The family is the first batch: one step and one property at a time, with an autokey on the letter before. The second batch (`state_more`: two discs, two properties, sections by paragraphs, an autokey of only some letters, other cuts of the word) runs separately.
 
-**Zdroj textu.** Osm stránek čtenáře (f66r, f58r, f49v, f85r1 jeho čtení; f111r, f76r, f80r, f85r2 předvyplněné ze ZL), lavice čtená jako vysoký znak.
+**Source of the text.** Eight pages of the reader (f66r, f58r, f49v, f85r1 his reading; f111r, f76r, f80r, f85r2 prefilled from ZL), a bench read as a gallows.
 
-**Jak číst výpis.** `state_sweep_run.txt` má dvě tabulky. První: pro každé pravidlo (schéma, skrytý násobek, vlastnost, způsob, úsek) nejlepší násobek proti ostatním patnácti; „in spreads“ je odstup v rozptylech ostatních. Druhá: kusy podle zisku nad „žádné pravidlo“ téhož schématu a skrytého násobku. `state_sweep_confirm_run.txt`: dva nejvyšší kandidáti první tabulky znovu, proti textu bez pootočení, se slovy řádku v jiném pořadí a s řádky tabulky rozdanými náhodně.
+**How to read the printout.** `state_sweep_run.txt` has two tables. The first: for each rule (scheme, hidden multiple, property, way, section) the best multiple against the other fifteen; "in spreads" is the distance in the spreads of the others. The second: pieces by the gain over "no rule" of the same scheme and hidden multiple. `state_sweep_confirm_run.txt`: the two highest candidates of the first table again, against a text without a turn, with the words of a line in another order and with the rows of the table dealt randomly.
 
-**Výsledek.** Ostrá špička není nikde. Pravidla s nejvyšším ziskem nad žádné pravidlo získají pod každým z 16 násobků podobně (rozpětí v hlavičce, žádný násobek nevyčnívá): `one.last.line` rozlišuje jen první slovo řádku od ostatních, `same.sum.page` počítá opakovaná slova. To je třídění slov do skupin s jinou tabulkou, ne kolo otočené o krok. U druhého potvrzovaného kandidáta zbyde po rozdání řádků tabulky +0,014 bitu, dvacetina toho, co dá zasazené pravidlo.
+**Result.** There is a sharp peak nowhere. The rules with the highest gain over no rule gain similarly under each of the 16 multiples (the range in the header, no multiple stands out): `one.last.line` distinguishes only the first word of a line from the others, `same.sum.page` counts repeated words. That is a sorting of words into groups with a different table, not a wheel turned by a step. For the second confirmed candidate +0.014 bit remains after dealing the rows of the table, a twentieth of what the planted rule gives.
 
-**Meze.**
-- Abeceda leží na řadě popořadě (`abcdefghilmnorstu`); změny pořadí, které jsou posunem nebo násobkem, tabulka pohltí, jiné ne. Pro jiné pořadí abecedy výsledek nic neříká.
-- Jen schémata `core` a `front`, jeden symbol na jednotku slova; jedna vlastnost naráz.
-- Polovina textu je ZL, ne jeho čtení.
-- Cena běhu: řádově 400 jádro-hodin.
+**Limits.**
+- The alphabet lies on the row in order (`abcdefghilmnorstu`); changes of order that are a shift or a multiple the table absorbs, others not. For another order of the alphabet the result says nothing.
+- Only schemes `core` and `front`, one symbol per word unit; one property at a time.
+- Half of the text is ZL, not his reading.
+- The cost of the run: of the order of 400 core-hours.
