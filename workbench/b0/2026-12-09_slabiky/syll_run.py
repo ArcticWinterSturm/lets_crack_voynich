@@ -11,7 +11,10 @@ Measure   syll_common.judged: C, E3, E5 and G of the held-out pages read with th
           find it; found above planted with few syllables back: the TEXT does not hold the key).
 Null      syll_common.NULLS of the form, DRAWS draws each, every draw searched anew.
 Control   the plant of the same view on the same stretch; a view whose plant is not READ under both seeds on a
-          hand is undecided there and is not run on the manuscript.
+          hand is undecided there and is not run on the manuscript. A plant is READ when its four measures stand
+          above every draw of every null AND at least BACK of the held-out words the key reads are read as the
+          syllable written there: the first alone also holds for plants the reader gives nothing back of (a
+          search finds something in any text with an order and nothing in a shuffled one).
 Merged    what syll_common says.
 
 Run from data/ (X = the path of syll_capacity.py with $W/2026-12-08_hledani and $W/2026-12-08_stav added):
@@ -43,6 +46,7 @@ from box.plaintext import folded17
 REPO = Path(__file__).resolve().parents[3]
 OUT = REPO / "data" / "results" / "2026-12-09_syllable_reader"
 CHUNK = 5
+BACK = 0.75
 SEEDS = (1, 2)
 STRETCHES = ("hand 2", "hand 3", "hand 2 all", "hand 3 all")
 LATIN_SLATE = "abcdefgilmnoprstu"
@@ -341,7 +345,15 @@ def verdict_of(parts: dict[str, dict]) -> dict:
         all(text[key] > draw[key] for draw in draws) for draws in nulls.values() for key in syll.MEASURES
     )
     complete = set(nulls) == set(kinds) and fewest == syll.DRAWS
-    return {"under": under, "draws": fewest, "probe": above_all, "read": above_all and complete}
+    back = text["back"] / max(1e-9, 1.0 - text["unread"]) if "back" in text else None
+    given_back = back is None or back >= BACK
+    return {
+        "under": under,
+        "draws": fewest,
+        "back_of_read": back,
+        "probe": above_all and given_back,
+        "read": above_all and complete and given_back,
+    }
 
 
 def line_of(row: dict) -> str:
@@ -367,12 +379,12 @@ def summary(path: Path) -> None:
         text, found = parts["text"], verdict_of(parts)
         values = " ".join(f"{text[key]:.3f}" for key in syll.MEASURES)
         under = " ".join(str(found["under"][key]) for key in syll.MEASURES)
-        says = "READ" if found["read"] else "above the draws there are" if found["probe"] else "not read"
+        says = "READ" if found["read"] else "stands on the draws there are" if found["probe"] else "not read"
         plant = ""
         if "back" in text:
             gap = text["found_bits"] - text["planted_bits"]
             why = "" if found["probe"] else " (search)" if gap < 0 else " (text)"
-            plant = f" | {text['back']:.3f} | {gap:+.3f}{why}"
+            plant = f" | {text['back']:.3f} ({found['back_of_read']:.2f} of the read) | {gap:+.3f}{why}"
         print(f"{name} | {values} | {under} of {found['draws']} | {text['unread']:.3f}{plant} | {says}")
 
 
