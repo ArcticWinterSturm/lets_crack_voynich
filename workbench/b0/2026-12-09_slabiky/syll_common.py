@@ -16,6 +16,10 @@ View      form, language (latin, italian), across (syllables cut over the spaces
           breaks the chain; 0 = every word), clean (`ljoint nofirst`, or the text as it is).
 Text      syll_text: 12 pages of hand 2 and of hand 3, every page of the hand, the stretch with f66r; the 1st, 3rd,
           ... page learning, the others held out and read with the key frozen.
+Search    box.battery.syllable_key.search with RESTARTS starts, the best by its score kept: one start finds a
+          planted catalogue about every other time (3 of 6 on the whole hand 2, the failed ones half a bit a word
+          lower). The first probe (plant.jsonl) ran with PROBE_RESTARTS; the gate and the manuscript run with
+          RESTARTS, text and nulls alike. S: through a catalogue of the 128 commonest pairs (BUDGET_S).
 Judged    the held-out pages read by the key, a read word the letters of its syllable:
             C     bits per letter of Latin of the battery's solver (decrypt.solve, shifts=False) on the letters
             E3 E5 the share of the letters in Latin forms of 3 and more / 5 and more letters (decrypt.segment)
@@ -72,8 +76,10 @@ SEED = 20261209
 DRAWS = 20
 NULLS = {"K": ("line", "seam", "band"), "S": ("line", "seam", "adjust")}
 MEASURES = ("c", "e3", "e5", "gain")
-BUDGET = syllable_key.Budget(restarts=2)
-BUDGET_S = syllable_key.Budget(restarts=2, top=128)
+PROBE_RESTARTS = 2
+RESTARTS = 8
+BUDGET = syllable_key.Budget(restarts=RESTARTS)
+BUDGET_S = syllable_key.Budget(restarts=RESTARTS, top=128)
 LONG_FORM = 5
 COMPOSE_TRIES = 20
 SKIP = 1000

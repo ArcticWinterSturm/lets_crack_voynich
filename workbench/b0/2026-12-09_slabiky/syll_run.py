@@ -120,6 +120,35 @@ def cross_cells() -> list[Cell]:
     return [Cell(name, view, kind, SEEDS[0]) for name in CROSS_STRETCHES for view in CROSS_VIEWS for kind in kinds]
 
 
+GATE_VIEWS = (
+    syll.View("K", share=0.9, top=128),
+    syll.View("K", share=0.99, top=128),
+    syll.View("K", share=0.9, top=256),
+    syll.View("K", across=False, top=128),
+    syll.View("K", share=0.9, top=128, clean=""),
+)
+
+
+def gate_cells() -> list[Cell]:
+    """
+    The gate: views whose plant stood on the draws of the probe and gave back what was written (the small
+    catalogues: 128 words into the syllables that cover 0.9 or 0.99, 256 words, syllables cut word by word, and the
+    first of them on the text as it is), on the whole hands; both seeds, every null.
+    """
+    return [Cell(name, view, "plant", seed) for seed in SEEDS for name in CROSS_STRETCHES for view in GATE_VIEWS]
+
+
+def i386_gate_cells() -> list[Cell]:
+    """The texts of I386 at 40 000 places again with RESTARTS starts and the null that is one (`units`)."""
+    return [Cell(name, I386_VIEW, "i386 units", seed) for seed in SEEDS for name in I386_STRETCHES[2:]]
+
+
+def structured_cells() -> list[Cell]:
+    """The structured views probed again with RESTARTS starts (the first probe read one of them once)."""
+    views = [syll.View("S", share=share) for share in (0.9, 0.99)]
+    return [Cell(name, view, "plant", SEEDS[0]) for name in STRETCHES for view in views]
+
+
 def plant_cells() -> list[Cell]:
     cells = [Cell(name, view, "plant", seed) for seed in SEEDS for name in STRETCHES for view in views()]
     short = [syll.View("K", share=0.9, top=128), syll.View("K"), syll.View("S"), syll.View("S", share=0.9)]
@@ -134,6 +163,12 @@ def cells_of(path: Path) -> list[Cell]:
         return i386_cells()
     if path.name == "cross.jsonl":
         return cross_cells()
+    if path.name == "gate.jsonl":
+        return gate_cells()
+    if path.name == "i386_gate.jsonl":
+        return i386_gate_cells()
+    if path.name == "structured.jsonl":
+        return structured_cells()
     return [cell_of(parts["text"]["fields"]) for parts in stored(path).values() if "text" in parts]
 
 
@@ -151,6 +186,8 @@ def nulls_for(kind: str, form: str) -> tuple[str, ...]:
     """The nulls of a cell: those of the form; of I386 its own; a cross check only `line`."""
     if kind == "i386":
         return syll_i386.NULLS
+    if kind == "i386 units":
+        return ("units",)
     return ("line",) if kind.startswith(("in ", "out ")) else syll.NULLS[form]
 
 
@@ -172,7 +209,7 @@ def run(cells: list[Cell], path: Path, stage: str) -> None:
 
 def part_row(cell: Cell, part: str, tick: Callable[[], None] | None = None) -> dict:
     """One part of a cell as a row of the result file (module)."""
-    if cell.kind == "i386":
+    if cell.kind.startswith("i386"):
         return i386_row(cell, part, tick)
     if cell.kind.startswith(("in ", "out ")):
         return cross_row(cell, part, tick)

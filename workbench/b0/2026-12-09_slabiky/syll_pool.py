@@ -55,7 +55,7 @@ MODULES = (
 COMPONENTS = {"box.battery": (Path(syllable_key.__file__),)}
 ROW_MARK = "ROW "
 WORDS_OF_THAT = 2400
-SECONDS_OF_READING = {"K": 100.0, "S": 60.0}
+SECONDS_OF_READING = {"K": 60.0 * syll.RESTARTS, "S": 30.0 * syll.RESTARTS}
 PACKED = '''"""
 Parts of the syllable reader of workbench/b0/2026-12-09_slabiky/syll_run.py, packed by syll_pool.py: the modules of
 the probe travel inside this file, the parts to compute are in SHARDS. Usage: <this script> <shard>.
@@ -160,7 +160,7 @@ def missing(target: Path, stage: str) -> list[tuple[syll_run.Cell, str]]:
     have = syll_run.stored(target)
     out = []
     for cell in syll_run.cells_of(target):
-        if stage == "gate" and not probed(cell, have):
+        if stage == "gate" and target.name == "plant.jsonl" and not probed(cell, have):
             continue
         out += [(cell, part) for part in syll_run.parts_of(cell, stage) if part not in have.get(cell.name, {})]
     return out
@@ -177,13 +177,13 @@ def probed(cell: syll_run.Cell, have: dict[str, dict[str, dict]]) -> bool:
 def work_of(cell: syll_run.Cell, part: str) -> float:
     """The seconds a part takes, by the estimate: a search over WORDS_OF_THAT learning words takes SECONDS_OF_READING."""
     readings = 1 if part == "text" else syll_run.CHUNK
-    if cell.kind == "i386":
-        return 60.0 + readings * int(cell.stretch.split("@")[1]) / 4000 * 15.0
+    if cell.kind.startswith("i386"):
+        return 60.0 + readings * int(cell.stretch.split("@")[1]) / 4000 * 4.0 * syll.RESTARTS
     if cell.kind.startswith(("in ", "out ")):
         return 60.0 + readings * 60.0
 
     words = learning_words(cell.stretch, cell.view.clean)
-    share = 0.5 if cell.view.top else 1.0
+    share = 0.2 if cell.view.top else 1.0
     return 20.0 + readings * (15.0 + words / WORDS_OF_THAT * SECONDS_OF_READING[cell.view.form] * share)
 
 
