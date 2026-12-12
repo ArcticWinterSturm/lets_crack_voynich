@@ -1,70 +1,70 @@
-# Studie (d): bytecode stroj kola a Kolo-assembly
+# Study (d): a bytecode machine of the wheel and Wheel assembly
 
-Nápad RemoteFox 16. 10. 2026 ~05:00 (TODO, bod d). Jen studie, nic se nepouští. Profil `cProfile` na aarch64 16. 10. ráno při zátěži 1,7× nad počtem jader: wall 2,4 až 5× nad CPU, proto **podíly z profilu, absolutní časy ze záznamů fronty** (613 811 záznamů síta v `data/checkpoints/sito*.json`).
+An idea of RemoteFox, 16 Oct 2026 ~05:00 (TODO, point d). A study only, nothing is run. A `cProfile` profile on aarch64 on the morning of 16 Oct under a load of 1.7× over the number of cores: wall 2.4 to 5× over CPU, hence **shares from the profile, absolute times from the queue records** (613,811 sieve records in `data/checkpoints/sito*.json`).
 
-## 1. Kam jde čas dnes
+## 1. Where the time goes today
 
-| script, jednotka | funkce | podíl |
+| script, unit | function | share |
 |---|---|---|
-| `lamac_sito.py`, program s mírami (61 % programů, medián 4,1 s) | `metrics.measured` ×2 (program + nula) | 68 % |
+| `lamac_sito.py`, program with measures (61 % of programs, median 4.1 s) | `metrics.measured` ×2 (program + null) | 68 % |
 | | ↳ `lm_gain.evaluate` (`word_bigram_gain` + `core_gain.gain`) | 30 % |
-| | ↳ `topic_locality.locality` / `cipher_family.traces` / ostatních ~30 měr | 11 / 7 / 20 % |
-| | `encipher` ×4 (3 klíče + nula), z toho `Wheel.run` | 30 %, 27 % |
-| | `count_kinds`, `keys_for`, ukládání (push 1× za minutu) | 2 %, 0,5 %, ~0 |
-| `lamac_sito.py`, program vyřazený branou (39 %, medián 1,4 s) | `encipher` ×3 → `Wheel.run` | ~90 % |
-| **síto vážené, 3,05 s / program** | kolo (`Wheel.run`) / míry / zbytek | **39 / 56 / 5 %** |
-| `lamac_hruba.py`, 1 program (392 s, 3 žíhání × 20 000 tahů; profil `--moves 3000`) | `Scorer.term` (`before` 125 s, `logp`) | 62 % |
+| | ↳ `topic_locality.locality` / `cipher_family.traces` / the other ~30 measures | 11 / 7 / 20 % |
+| | `encipher` ×4 (3 keys + null), of which `Wheel.run` | 30 %, 27 % |
+| | `count_kinds`, `keys_for`, saving (push 1× per minute) | 2 %, 0.5 %, ~0 |
+| `lamac_sito.py`, program eliminated by the gate (39 %, median 1.4 s) | `encipher` ×3 → `Wheel.run` | ~90 % |
+| **sieve weighted, 3.05 s / program** | wheel (`Wheel.run`) / measures / rest | **39 / 56 / 5 %** |
+| `lamac_hruba.py`, 1 program (392 s, 3 annealings × 20,000 moves; profile `--moves 3000`) | `Scorer.term` (`before` 125 s, `logp`) | 62 % |
 | | `Scorer.touched` | 21 % |
-| | ostatní `try_changes`/`try_positions` (sum, genexpr) | 7 % |
-| | návrhy tahů, `render`, evidence | 6 % |
-| | `Language.__init__` (1× na proces) / kolo (`table_key`, `map`) | 3 % / **0,2 %** |
-| `lamac_teorie.py`, `lamac.py` (~300 tahů/s) | stejný `lamac.Scorer` přes `kolo.WheelJob`; neprofilováno zvlášť | jako hruba |
-| `reverzni_solver.py --ladder` (323 až 970 s / běh) | stavba poolu receptů (`Wheel.run` přes seznam) 69 až 108 s, větve 43 až 58 s, `decompose` už na big-int bitsetech | kolo ~35 až 55 % |
+| | other `try_changes`/`try_positions` (sum, genexpr) | 7 % |
+| | move proposals, `render`, evidence | 6 % |
+| | `Language.__init__` (1× per process) / wheel (`table_key`, `map`) | 3 % / **0.2 %** |
+| `lamac_teorie.py`, `lamac.py` (~300 moves/s) | the same `lamac.Scorer` via `kolo.WheelJob`; not profiled separately | as hruba |
+| `reverzni_solver.py --ladder` (323 to 970 s / run) | building the pool of recipes (`Wheel.run` over a list) 69 to 108 s, branches 43 to 58 s, `decompose` already on big-int bitsets | wheel ~35 to 55 % |
 
-Cena jednoho `Wheel.run` (CPU, bez profileru): `k2 · whole` 0,6 µs, `k4 facing prev whole` 12,5 µs (`nearest` je lineární `min`), `k2 below proj_below` 25,8 µs, `k1 below proj_above` 49,3 µs (proj prochází celý prstenec glyf po glyfu). Různých výsledků na program je jen položky × otočení: ≤ 68 × 17 = 1 156 (řez 2/3), ≤ 68 × 289 = 19 652 (dva řezy); `encipher` jich volá ~12 700 na text, síto ~51 000 na program.
+The cost of one `Wheel.run` (CPU, without profiler): `k2 · whole` 0.6 µs, `k4 facing prev whole` 12.5 µs (`nearest` is a linear `min`), `k2 below proj_below` 25.8 µs, `k1 below proj_above` 49.3 µs (proj walks the whole ring glyph by glyph). The number of distinct results per program is only items × turns: ≤ 68 × 17 = 1,156 (cut 2/3), ≤ 68 × 289 = 19,652 (two cuts); `encipher` calls ~12,700 of them per text, the sieve ~51,000 per program.
 
-Žíhání: tah = přepočet ~650 trigramových termů (`touched` × 2), každý ~7 µs CPU v Pythonu (procházení `out[j]` zpět v `before`).
+Annealing: a move = recomputation of ~650 trigram terms (`touched` × 2), each ~7 µs CPU in Python (walking `out[j]` back in `before`).
 
-## 2. Co by kompilované jádro pokrylo
+## 2. What a compiled core would cover
 
-- **Geometrie kola** (`wheel_programs.Wheel`): všechno je předpočitatelné do tabulek `move[tah][prstenec][položka][otočení] → položka` a `emit[výpis][prstenec][položka][otočení] → glyfy` (prstence 51 / 68 / 31 / 35 položek, 17 nebo 289 otočení, 8 tahů, 10 výpisů: desítky kB). „Bytecode stroj“ je pak tabulkový interpret, `nearest`, `at_angle`, proj se nepočítají za běhu.
-- Aplikace klíče, volba homofonu (`choose_item`: cycle / prev / pos), přepisy (`rewrite`: glyf, reverse, swap, začátek/koncovka), stavové instrukce assembly (`rotate_after`, `rotate_by`, `counter`): všechno O(1) nad tabulkami a polem glyf-id.
-- **Skóre žíhání** (`lamac.Scorer`, `kolo.WheelScorer`, smyčka `anneal_wheel`): ploché pole písmen + tabulka `logp` z `Language.prob` (~30³ floatů); samostatné, ~400 řádků Pythonu. Tady je 90 % času hruby/teorie.
-- **Ne**: 36 měr síta. Leží v ~5 000 řádcích (`facts` 255, `lm_gain` 128, `topic_locality` 208, `cipher_family` 281, `core_gain` 85, `machines_synthesis` 769, `machines_grille` 550, `machines_labels` 1 882, `machines_appended` 715) a každá potřebuje vlastní orákulum.
-- V Pythonu zůstává: míry, nuly (stavba zamíchaného kola), `Language` (trénink, export tabulky), fronta, checkpointy, výpisy.
+- **Wheel geometry** (`wheel_programs.Wheel`): everything is precomputable into tables `move[move][ring][item][turn] → item` and `emit[output][ring][item][turn] → glyphs` (rings of 51 / 68 / 31 / 35 items, 17 or 289 turns, 8 moves, 10 outputs: tens of kB). A "bytecode machine" is then a table interpreter, `nearest`, `at_angle`, proj are not computed at run time.
+- Application of the key, choice of a homophone (`choose_item`: cycle / prev / pos), rewrites (`rewrite`: glyph, reverse, swap, beginning/ending), state instructions of the assembly (`rotate_after`, `rotate_by`, `counter`): everything O(1) over the tables and the array of glyph ids.
+- **Annealing score** (`lamac.Scorer`, `kolo.WheelScorer`, the loop `anneal_wheel`): a flat array of letters + a `logp` table from `Language.prob` (~30³ floats); self-contained, ~400 lines of Python. Here is 90 % of the time of hruba/teorie.
+- **Not**: the 36 measures of the sieve. They lie in ~5,000 lines (`facts` 255, `lm_gain` 128, `topic_locality` 208, `cipher_family` 281, `core_gain` 85, `machines_synthesis` 769, `machines_grille` 550, `machines_labels` 1,882, `machines_appended` 715) and each needs its own oracle.
+- Staying in Python: the measures, nulls (building the shuffled wheel), `Language` (training, table export), the queue, checkpoints, listings.
 
-## 3. Varianty a cena
+## 3. Variants and cost
 
-| varianta | na co | zrychlení (Amdahl z profilu) | build / deploy na 8 strojů | riziko |
+| variant | for what | speedup (Amdahl from the profile) | build / deploy to 8 machines | risk |
 |---|---|---|---|---|
-| (0) Python: memo `Wheel.run` + `findall` per (položka, otočení) v `encipher`/`keys_for` | síto, solver | kolo 39 % → ~1 %: síto **1,6×**; solver pool ~10× | nic, bundle `.py` | žádné, táž funkce |
-| (i) NumPy: mřížka μ/λ v `lm_gain.evaluate` jako matice (dnes 49 Python průchodů přes události) | síto | s (0): 3,05 → ~1,25 s, **2,4×** | nic, numpy 2.5.3 už je | argmin μ může při shodě přeskočit: diferenciální test hodnot |
-| (ii) C přes `ctypes` (cffi netřeba, volání ~1 µs, proto celé žíhání v jednom volání) | žíhání, interpret asm | scorer sám: 1/(0,10 + 0,90/100) ≈ **9×**; celá smyčka `anneal_wheel`: odhad **50 až 100×** (392 → 4 až 8 s/program) | bundle nese jen `scripts/*.py`: C zdroj jako řetězec v `.py`, kompilace `cc -O3 -shared` při prvním běhu do cache podle sha256; gcc 14 na aarch64 je, **na x86 ověřit** | ruční paměť; jiný float pořadí sčítání (tolerance 1e-9) |
-| (iii) Rust, PyO3 + maturin | totéž | jako (ii) | na Pi není `cargo`/`rustc`; wheel per arch (aarch64 + x86_64), instalace přes `uv sync` z path/git závislosti, mimo `lamac_api.py deploy` | nejdražší build, nejbezpečnější kód |
-| (iv) Numba | totéž | ~jako (ii), JIT ~s na proces (`cache=True`) | deploy jako dnes (čistý `.py`), závislost přes `uv sync`; numba v venv není | **numba drží horní mez numpy; projekt chce `numpy>=2.5.3`: ověřit `uv add numba` (hypotéza: dnes nejde)**; llvmlite aarch64 + py3.13 ověřit |
+| (0) Python: memo `Wheel.run` + `findall` per (item, turn) in `encipher`/`keys_for` | sieve, solver | wheel 39 % → ~1 %: sieve **1.6×**; solver pool ~10× | nothing, bundle `.py` | none, the same function |
+| (i) NumPy: the μ/λ grid in `lm_gain.evaluate` as a matrix (today 49 Python passes over events) | sieve | with (0): 3.05 → ~1.25 s, **2.4×** | nothing, numpy 2.5.3 is already there | argmin μ may skip on a tie: differential test of values |
+| (ii) C via `ctypes` (cffi not needed, a call ~1 µs, hence the whole annealing in one call) | annealing, asm interpreter | the scorer itself: 1/(0.10 + 0.90/100) ≈ **9×**; the whole loop `anneal_wheel`: estimate **50 to 100×** (392 → 4 to 8 s/program) | the bundle carries only `scripts/*.py`: the C source as a string in `.py`, compilation `cc -O3 -shared` on first run into a cache by sha256; gcc 14 is on aarch64, **verify on x86** | manual memory; a different float summation order (tolerance 1e-9) |
+| (iii) Rust, PyO3 + maturin | the same | as (ii) | there is no `cargo`/`rustc` on the Pi; a wheel per arch (aarch64 + x86_64), installation via `uv sync` from a path/git dependency, outside `lamac_api.py deploy` | the most expensive build, the safest code |
+| (iv) Numba | the same | ~as (ii), JIT ~s per process (`cache=True`) | deploy as today (pure `.py`), dependency via `uv sync`; numba is not in the venv | **numba holds an upper bound on numpy; the project wants `numpy>=2.5.3`: verify `uv add numba` (hypothesis: it does not work today)**; verify llvmlite aarch64 + py3.13 |
 
-Kompilace jen kola (doslova nápad d) dá na sítu nejvýš 1/(1 − 0,39) = 1,6×, tolik co (0) zadarmo; na hrubě 0,2 % = nic.
+Compiling only the wheel (literally idea d) gives the sieve at most 1/(1 − 0.39) = 1.6×, as much as (0) for free; on hruba 0.2 % = nothing.
 
-Testy: Python zůstává orákulem. Kolo: vyčerpávající porovnání `move`/`emit` pro všechny prstence × položky × 17 i 289 otočení × 8 tahů × 10 výpisů (~250 tisíc případů, sekundy) a tabulek `Wheel.table` pro vzorek 10 000 programů z `wheel_programs_list_v2.jsonl`. Scorer: náhodné klíče a sekvence změn, `total_bits` a delta proti `Scorer.set_keys` (1e-9). Žíhání (jiné RNG): kontrola musí vrátit 13 až 15 ze 17 písmen jako Python; konečný klíč přepočítat Pythonem. Asm: programy přeložené z rodiny `Program` musí dát bit po bitu tytéž tabulky.
+Tests: Python stays the oracle. Wheel: an exhaustive comparison of `move`/`emit` for all rings × items × 17 and 289 turns × 8 moves × 10 outputs (~250 thousand cases, seconds) and of the `Wheel.table` tables for a sample of 10,000 programs from `wheel_programs_list_v2.jsonl`. Scorer: random keys and sequences of changes, `total_bits` and the delta against `Scorer.set_keys` (1e-9). Annealing (a different RNG): the check must return 13 to 15 of 17 letters like Python; the final key recomputed by Python. Asm: programs translated from the `Program` family must give the same tables bit by bit.
 
 ## 4. Assembly
 
-- Jedna sada nad tabulkami z bodu 2 (~15 instrukcí z položky TODO „Kolo-assembly“), program ≤ 10 řádků, interpret: na písmeno ≤ 10 instrukcí. Python nad tabulkami ~0,3 µs/instrukci → `encipher` ~45 ms; C ~10 ns → ~1,5 ms.
-- Hodnocení = dopředná míra síta (36 měr, Python): po (0)+(i) ~1,2 s / text; brána druhů v C ~1 ms. **Strop je míra, ne kolo.**
-- Pool-den = 1 300 jádro-hodin = 4,68 M jádro-s.
+- One set over the tables from point 2 (~15 instructions from the TODO item "Wheel assembly"), a program ≤ 10 lines, an interpreter: ≤ 10 instructions per letter. Python over tables ~0.3 µs/instruction → `encipher` ~45 ms; C ~10 ns → ~1.5 ms.
+- Evaluation = the forward measure of the sieve (36 measures, Python): after (0)+(i) ~1.2 s / text; a gate of kinds in C ~1 ms. **The ceiling is the measure, not the wheel.**
+- Pool-day = 1,300 core-hours = 4.68 M core-s.
 
-| hodnocení | s / program | programů za pool-den |
+| evaluation | s / program | programs per pool-day |
 |---|---|---|
-| síto dnes | 3,05 | 1,5 M (celá rodina v1 + v2, 743 tisíc, = 0,5 pool-dne) |
-| asm, Python míry po (0)+(i) | ~1,3 | ~3,6 M |
-| asm, C brána + Python míry jen na přeživší | ~0,8 | ~6 M |
-| asm, celé hodnocení v C (podmnožina měr + trigramové bity) | ~0,01 | ~470 M |
-| hruba dnes / se žíháním v C | 392 / 4 až 8 | 12 tisíc / 0,6 až 1,2 M |
+| sieve today | 3.05 | 1.5 M (the whole family v1 + v2, 743 thousand, = 0.5 pool-day) |
+| asm, Python measures after (0)+(i) | ~1.3 | ~3.6 M |
+| asm, C gate + Python measures only on survivors | ~0.8 | ~6 M |
+| asm, the whole evaluation in C (a subset of measures + trigram bits) | ~0.01 | ~470 M |
+| hruba today / with annealing in C | 392 / 4 to 8 | 12 thousand / 0.6 to 1.2 M |
 
-Prostor (předpoklad ~60 voleb na řádek = 15 instrukcí × ~4 operandy, před slučováním podle tabulky, které dnes dává 2 až 10×): 3 řádky 2,2e5, 4 řádky 1,3e7, 5 řádků 7,8e8, 10 řádků 6e17. S Python mírami: vyčerpávající do 3 řádků za hodiny, 4 řádky ~2 až 4 pool-dny; 5 řádků jen s hodnocením v C (~1,7 pool-dne). Delší programy jen žíhání/mutace: řetěz 1e5 hodnocení = ~36 řetězů za pool-den s Python mírami, ~4 700 s C hodnocením. Každé hledání nejdřív musí najít zasazený asm program (brána), dokud síto nemá bránu proti rukopisu (TODO, oprava 2), verdikt asm nad dopřednou mírou říká jen „žádný program z N“.
+The space (assumption ~60 choices per line = 15 instructions × ~4 operands, before merging by table, which today gives 2 to 10×): 3 lines 2.2e5, 4 lines 1.3e7, 5 lines 7.8e8, 10 lines 6e17. With Python measures: exhaustive up to 3 lines in hours, 4 lines ~2 to 4 pool-days; 5 lines only with evaluation in C (~1.7 pool-days). Longer programs only annealing/mutation: a chain of 1e5 evaluations = ~36 chains per pool-day with Python measures, ~4,700 with C evaluation. Every search must first find a planted asm program (gate), until the sieve has a gate against the manuscript (TODO, fix 2), the verdict of asm over the forward measure says only "no program out of N".
 
-## 5. Verdikt
+## 5. Verdict
 
-Stojí za to, ale **ne kolo**: kolo je 39 % síta (memo to srazí na ~1 % v Pythonu) a 0,2 % hruby. Hot spot je trigramové skóre žíhání (90 % hruby, teorie, jádra) a v sítu míra `lm_gain` (25 %).
-Pořadí: (1) memo `Wheel.run` + NumPy `lm_gain` (síto 2,4×, žádný deploy); (2) žíhání v C přes `ctypes` (nebo Numba, když projde numpy 2.5), hruba 50 až 100×: 29 298 programů nad nulou z 3 190 jádro-h na 30 až 65; (3) tabulky geometrie + interpret asm v Pythonu, C až když hodnocení přestane být Python.
-Minimální PoC: `WheelScorer.try_positions` + key/turn tahy `anneal_wheel` v C, diferenciální test `total_bits` proti `lamac.Scorer`, kontrola 13 až 15/17, změřit tahy/s na programu `k1 below proj_above` (`--shards 29298 --shard 7`, dnes ~140 tahů/s CPU).
+Worth it, but **not the wheel**: the wheel is 39 % of the sieve (a memo cuts it to ~1 % in Python) and 0.2 % of hruba. The hot spot is the trigram score of annealing (90 % of hruba, teorie, cores) and in the sieve the measure `lm_gain` (25 %).
+Order: (1) memo `Wheel.run` + NumPy `lm_gain` (sieve 2.4×, no deploy); (2) annealing in C via `ctypes` (or Numba, if it passes with numpy 2.5), hruba 50 to 100×: 29,298 programs above null from 3,190 core-h to 30 to 65; (3) geometry tables + asm interpreter in Python, C only when the evaluation stops being Python.
+Minimal PoC: `WheelScorer.try_positions` + the key/turn moves of `anneal_wheel` in C, a differential test of `total_bits` against `lamac.Scorer`, check 13 to 15/17, measure moves/s on the program `k1 below proj_above` (`--shards 29298 --shard 7`, today ~140 moves/s CPU).

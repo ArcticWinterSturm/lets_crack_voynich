@@ -1,56 +1,56 @@
-# Studie: f66r, „stejný text dvakrát“ (nápad b)
+# Study: f66r, "the same text twice" (idea b)
 
-Studie proveditelnosti, 16. 10. 2026 05:00. Nápad RemoteFox (`TODO.md`, f66r, bod b): dva řádky téhož bloku jsou tatáž věta zašifrovaná dvakrát, pokaždé jiným znakem sloupce; (b1) jedna konfigurace pro obě, na konci detektor jazyka; (b2) francouzský seznam slov, konfigurace, pod kterou z voynichského slova vyjde slovo seznamu, tatáž konfigurace na druhou verzi.
+A feasibility study, 16 Oct 2026 05:00. An idea of RemoteFox (`TODO.md`, f66r, point b): two lines of the same block are the same sentence enciphered twice, each time with a different sign of the column; (b1) one configuration for both, a language detector at the end; (b2) a French word list, a configuration under which a word of the list comes out of a Voynich word, the same configuration on the second version.
 
-## 1. Dva texty
+## 1. Two texts
 
-- Blok = slovo levého sloupce + jeho řádky ([přepis z papíru](../../remotefox/remotefox_f66r_alt_prepis.md)): 15 bloků, 13 dvojic + 2 trojice (`qor` f66r.54–56, `ykaly` f66r.69–71) = 32 řádků (ZL f66r.50–81), **19 párů řádků**.
-- Slov na řádek 3 až 12 (průměr 9,2), 293 slov, 4,61 glyfu na slovo (sloučeno). **Stejný počet slov má jen 3 páry z 19**; sloupců (slovo k proti slovu k) 152.
-- f66r je ruka 5 (`$H=5`): v korpusu reverzního solveru (ruce 2 a 3) není.
-- Už měřeno: [pokus 24](../../remotefox/remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) (22 154 obměn sedmi lamačů, řádek bloku → druhý řádek: nic; ve 158 sloupcích ani jednou stejné slovo; kontrola prošla).
+- Block = a word of the left column + its lines ([transcription from paper](../../remotefox/remotefox_f66r_alt_prepis.md)): 15 blocks, 13 pairs + 2 triples (`qor` f66r.54–56, `ykaly` f66r.69–71) = 32 lines (ZL f66r.50–81), **19 pairs of lines**.
+- Words per line 3 to 12 (average 9.2), 293 words, 4.61 glyphs per word (merged). **Only 3 pairs of 19 have the same number of words**; columns (word k against word k) 152.
+- f66r is hand 5 (`$H=5`): it is not in the corpus of the reverse solver (hands 2 and 3).
+- Already measured: [experiment 24](../../remotefox/remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) (22,154 variations of seven crackers, a line of a block → the second line: nothing; in 158 columns not once the same word; the check passed).
 
-## 2. Prostor konfigurací a testy
+## 2. The space of configurations and tests
 
-- Konfigurace = program kola (`wheel_programs`, seznam v2: 631 256 tabulek) × tah řádku A × tah řádku B (řez 2/3: 17 × 17; řezy 2/3+1/2, 2/3+3/4: 289 × 289) × klíč písmeno → položka (prostý, ~20 písmen na 35 až 51 položek: log2 ≈ 92 až 108 bitů).
-- **Klíč z testu vypadne:** „tatáž věta“ při prostém klíči = tatáž posloupnost položek. Pár slov projde, jen když existuje posloupnost položek, která za tahu A píše slovo A a za tahu B slovo B. Bez klíče a bez jazyka; jazyk až nad přeživšími.
-- b1: `Language("frm").bits` na spojeném výstupu; b2: členství v seznamu slov.
-- Francouzský seznam ~20 tisíc slov v repu není: lexikon `Language` (výskyt ≥ 2) `frm` 10 757, `ofr` 4 665 slov.
+- Configuration = a wheel program (`wheel_programs`, list v2: 631,256 tables) × move of line A × move of line B (cut 2/3: 17 × 17; cuts 2/3+1/2, 2/3+3/4: 289 × 289) × key letter → item (a plain one, ~20 letters into 35 to 51 items: log2 ≈ 92 to 108 bits).
+- **The key drops out of the test:** "the same sentence" with a plain key = the same sequence of items. A pair of words passes only if there exists a sequence of items that under move A writes word A and under move B word B. Without a key and without a language; the language only over the survivors.
+- b1: `Language("frm").bits` on the joined output; b2: membership in the word list.
+- A French list of ~20 thousand words is not in the repo: the lexicon of `Language` (occurrence ≥ 2) `frm` 10,757, `ofr` 4,665 words.
 
-## 3. Měření na Pi (16. 10., jednorázové scripty mimo repo, kontrola se zasazeným textem neběžela)
+## 3. Measurement on the Pi (16 Oct, one-off scripts outside the repo, the check with a planted text did not run)
 
-| co | rukopis (19 párů) | nula (páry řádků z různých bloků) |
+| what | manuscript (19 pairs) | null (pairs of lines from different blocks) |
 |---|---|---|
-| sloupec: obě slova rozložitelná na kusy (16 receptů síta, řez 2/3, tA ≠ tB) | 5,41 % | 5,45 % |
-| sloupec: společná posloupnost položek (přísné b) | 26 z 661 504 (0,004 %) | 15 z 670 208 (0,002 %) |
-| konfigurace (recept, tA, tB, pár), kde projde aspoň půlka sloupců | 0 z 82 688 | 0 z 82 688 |
+| column: both words decomposable into pieces (16 recipes of the sieve, cut 2/3, tA ≠ tB) | 5.41 % | 5.45 % |
+| column: a common sequence of items (strict b) | 26 of 661,504 (0.004 %) | 15 of 670,208 (0.002 %) |
+| configurations (recipe, tA, tB, pair) where at least half of the columns pass | 0 of 82,688 | 0 of 82,688 |
 
-| b1, n písmen | francouzština medián / 95. percentil | zamíchaná písmena medián | FP pevné konfigurace |
+| b1, n letters | French median / 95th percentile | shuffled letters median | FP of a fixed configuration |
 |---|---|---|---|
-| 25 | 3,17 / 3,59 bitu | 4,58 | 0 z 300 |
-| 50 | 3,13 / 3,52 | 4,69 | 0 z 300 |
-| 100 | 3,10 / 3,39 | 4,68 | 0 z 300 |
+| 25 | 3.17 / 3.59 bit | 4.58 | 0 of 300 |
+| 50 | 3.13 / 3.52 | 4.69 | 0 of 300 |
+| 100 | 3.10 / 3.39 | 4.68 | 0 of 300 |
 
-| b2 | délka 2 | 3 | 4 | 5 |
+| b2 | length 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
-| náhodný řetězec (četnosti písmen `frm`) je v seznamu | 30,2 % | 8,0 % | 1,4 % | 0,26 % |
-| slovo 1: klíč, pod kterým je ve seznamu, existuje (35 položek) | 100 % | 100 % | 100 % | |
-| slovo 2 trefí seznam, klíč částečně daný slovem 1 (35 / 51 položek, délky 2+2, 3+3, 4+4) | 96,5 / 98,0 % | 87,3 / 90,5 % | 77,2 / 84,8 % | |
+| a random string (letter frequencies of `frm`) is in the list | 30.2 % | 8.0 % | 1.4 % | 0.26 % |
+| word 1: a key under which it is in the list exists (35 items) | 100 % | 100 % | 100 % | |
+| word 2 hits the list, key partly given by word 1 (35 / 51 items, lengths 2+2, 3+3, 4+4) | 96.5 / 98.0 % | 87.3 / 90.5 % | 77.2 / 84.8 % | |
 
-## 4. Kolik párů je potřeba
+## 4. How many pairs are needed
 
-- b1 s pevnou konfigurací: FP 0 už na 25 písmenech. Ale klíč se hledá: jednotnost (klíč 92 až 108 bitů + recept ~20 + tahy 8; francouzština 4,7 − 3,1 = 1,6 bitu redundance na písmeno) ≈ **75 až 85 písmen otevřeného textu**. Pár řádků nese ~9 slov × 2 až 3 písmena ≈ 22 písmen (obě verze téhož textu jsou jedna informace): **pod jednotností, sedí cokoli**. Celý list (16 textů ≈ 350 písmen) nad ní, jen když klíč platí pro celou stránku a mění se jen tah.
-- b2, jak je napsané (obě slova v seznamu, ne nutně stejná): sloupec nese −log2(0,77 až 0,98) = 0,03 až 0,38 bitu. Na přebití klíče (~92 bitů) **245 až 3 000 sloupců; f66r má 152.** Hledač najde falešná čtení vždy.
-- Přísné b (tatáž věta): sloupec nese ~15 bitů (0,004 %), pár řádků s 9 sloupci ~135 bitů: bez klíče rozhodne už jeden pár; z 82 688 konfigurací nepřežila žádná ani do půlky řádku, rukopis = nula.
+- b1 with a fixed configuration: FP 0 already at 25 letters. But the key is being searched: unicity (key 92 to 108 bits + recipe ~20 + moves 8; French 4.7 − 3.1 = 1.6 bit of redundancy per letter) ≈ **75 to 85 letters of plaintext**. A pair of lines carries ~9 words × 2 to 3 letters ≈ 22 letters (both versions of the same text are one piece of information): **below unicity, anything fits**. The whole folio (16 texts ≈ 350 letters) is above it, only if the key holds for the whole page and only the move changes.
+- b2, as written (both words in the list, not necessarily the same): a column carries −log2(0.77 to 0.98) = 0.03 to 0.38 bit. To outweigh the key (~92 bits) **245 to 3,000 columns; f66r has 152.** The searcher always finds false readings.
+- Strict b (the same sentence): a column carries ~15 bits (0.004 %), a pair of lines with 9 columns ~135 bits: without a key a single pair decides; of 82,688 configurations none survived even to half a line, manuscript = null.
 
-## 5. Cena a co prořezává
+## 5. Cost and what it prunes
 
-- Stavba tabulky programu (17 tahů): 37 ms; kontrola sloupce 61 µs.
-- Přísné b, celý seznam v2, řez 2/3: tabulky 631 256 × 37 ms ≈ 6,5 h jádra; páry naivně 631 256 × 272 × 19 × 61 µs ≈ 60 h, s maskou tahů na slovo (`reverzni_solver.word_turns`, projde 5,4 %) ≈ 3 h. **≈ 10 hodin jádra.** Řezy 2/3+1/2 a 2/3+3/4: tabulka ×17, páry tahů ×289 → stovky hodin, jen pro přeživší programy z řezu 2/3.
-- b2 s klíčem: větvení na sloupec stovky slov seznamu, prohledávání klíče = žíhání (`substitution_climb`), ne výčet; per (program, tA, tB) minuty → 10⁸ konfigurací nesmyslných. Prořezat jde jen přísným b napřed.
+- Building the table of a program (17 moves): 37 ms; checking a column 61 µs.
+- Strict b, the whole list v2, cut 2/3: tables 631,256 × 37 ms ≈ 6.5 h of core; pairs naively 631,256 × 272 × 19 × 61 µs ≈ 60 h, with a mask of moves per word (`reverzni_solver.word_turns`, passes 5.4 %) ≈ 3 h. **≈ 10 core-hours.** Cuts 2/3+1/2 and 2/3+3/4: table ×17, pairs of moves ×289 → hundreds of hours, only for programs surviving from cut 2/3.
+- b2 with a key: branching per column of hundreds of words of the list, searching for the key = annealing (`substitution_climb`), not enumeration; per (program, tA, tB) minutes → 10⁸ configurations nonsensical. Pruning is possible only by strict b first.
 
-## Verdikt
+## Verdict
 
-- **b1 a b2 tak, jak jsou napsané: nedělat.** b2 je na f66r pod jednotností (152 sloupců proti 245 až 3 000 potřebným), b1 na páru řádků taky; hledač najde čtení u rukopisu i u nuly.
-- **Přísné b (stejná posloupnost položek, klíč vypadne) je levné a ostré**, ale vzorek 16 receptů dal rukopis = nula a 16 párů z 19 nemá stejný počet slov; pokus 24 je záporný. Očekávání: záporné.
-- **Minimální PoC, kdyby se dělalo:** přísné b nad celým seznamem v2, řez 2/3, 19 párů proti párům z různých bloků, **s kontrolou**: francouzská věta zašifrovaná dvakrát (`lamac_sito.encipher`, týž klíč, dva tahy) musí projít u svého programu a tahů. Zarovnání sloupců s vložením slova (slovo prázdné po zahozených písmenech). ~10 h jádra, hodinové střípky. Jazyk (b1 přes celý list, sdílený klíč) až nad přeživšími.
-- Mimo: druhá verze jiným prstencem (klíč podle polohy, ne položky), homofony, stav z textu.
+- **b1 and b2 as written: do not do.** b2 is below unicity on f66r (152 columns against 245 to 3,000 needed), b1 on a pair of lines too; the searcher finds a reading for the manuscript and for the null alike.
+- **Strict b (the same sequence of items, the key drops out) is cheap and sharp**, but the sample of 16 recipes gave manuscript = null and 16 pairs of 19 do not have the same number of words; experiment 24 is negative. Expectation: negative.
+- **Minimal PoC, if it were done:** strict b over the whole list v2, cut 2/3, 19 pairs against pairs from different blocks, **with a check**: a French sentence enciphered twice (`lamac_sito.encipher`, the same key, two moves) must pass at its program and moves. Alignment of columns with word insertion (a word empty after dropped letters). ~10 core-hours, hourly fragments. The language (b1 over the whole folio, a shared key) only over the survivors.
+- Out: the second version with a different ring (key by position, not by item), homophones, state from the text.

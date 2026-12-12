@@ -1,69 +1,69 @@
-# (e) Audit testů lamačů, sít a solverů
+# (e) Audit of the tests of crackers, sieves and solvers
 
-Otázka RemoteFox 16. 10. 2026 ~05:00: máme dost testů, že lamače, síta a solvery opravdu fungují a něco vracejí?
-Stav: 126 testů z dotčených souborů zelených (jádra lamačů 64 za 14 s, síto/programy/jazyk 35 za 34 s, solvery 27 za 253 s; zátěž 9,9 od runnerů).
-Třídy: **A** běží, výstup neprázdný · **B** zasazený signál se vrátí · **C** nula drží · **D** rukopis → zdokumentovaný verdikt · **E** determinismus / regrese.
+A question from RemoteFox, 16 Oct 2026 ~05:00: do we have enough tests that the crackers, sieves and solvers really work and return something?
+State: 126 tests from the affected files green (cracker cores 64 in 14 s, sieve/programs/language 35 in 34 s, solvers 27 in 253 s; load 9.9 from the runners).
+Classes: **A** runs, output non-empty · **B** a planted signal comes back · **C** the null holds · **D** manuscript → a documented verdict · **E** determinism / regression.
 
-## Nástroj × test
+## Tool × test
 
-| nástroj | testy (soubor: počet) | A | B | C | D | E |
+| tool | tests (file: count) | A | B | C | D | E |
 |---|---|---|---|---|---|---|
-| `lamac.py` | `test_lamac.py`: 23 | ✔ malé žíhání | ½ zasazený klíč inverzi dá (`planted_share` = 1,0), žíhání ho nehledá | ½ nula `class`/`classpart` zachová skupiny | ✖ | ✔ checkpoint → stejné bity a klíč; přírůstek = přepočet |
-| `lamac_kolo.py` (`WheelJob`) | `test_lamac_kolo.py`: 16 | ✔ `bits < 6` | ½ kontrola dekódovatelná zasazeným nastavením (šum < 0,1), žíhání ji nehledá | ½ zamíchané kolo drží znaky | ✖ | ✔ checkpoint; přírůstek = přepočet |
-| `lamac_teorie.py` (+ `--phase` kusy) | `test_lamac_teorie.py`: 12 | ✔ | ½ kontrola dekódovatelná (≥ 12 znaků, šum < 0,5); `initial_turns` vrací otočení až na posun (90 řádků, 3 stavy) — heuristika, ne žíhání | ½ `shuffled` mění geometrii, drží kusy | ✖ | ✖ |
-| `lamac_slozeny.py` | žádný | ✖ | ✖ | ✖ | ✖ | ✖ |
-| `lamac_prstenec3.py` | žádný | ✖ | ✖ | ✖ | ✖ | ✖ |
-| `lamac_jadro.py` | `test_lamac_jadro.py`: 5 | ✖ | ½ stavba kontroly (≥ 15 homofonů, plain < 3,5 b) | ½ zamíchání drží četnosti | ✖ | ✖ |
-| `lamac_jednotky.py` | `test_lamac_jednotky.py`: 5 | ✖ | ½ kontrola bez předpon a dekódovatelná | ½ zamíchání drží délky a glyfy | ✖ | ✖ |
-| `lamac_hruba.py` | `test_lamac_hruba_resplit.py`: 5 (jen střípky), `test_wheel_programs.py`: 1 (jméno úlohy) | ✖ | ✖ | ½ nula = program na zamíchaném kole (`test_wheel_programs`) | ✖ | ✖ |
-| `lamac_sito.py` (+ `--homophones`) | `test_lamac_sito.py`: 14 (+1 param.), `test_sito_lavice_check.py`: 5 | ✖ | ½ známý program projde bránou na 5 seedech (nejnižší poměr druhů ≥ 0,25); `plant_verdict` jen formát na vymyšlených záznamech | ✖ | ✖ | ✔ hash zašifrovaného textu (`713da538…`); homofonní sloty deterministické |
-| `reverzni_solver.py` (žebřík) | `test_reverzni_solver.py`: 12 (+ param.) | ✔ | ✔ žíhání najde zasazenou tabulku přesně (30 programů, 15 řádků, 1500 tahů, skóre = 15/15); zasazené řádky drží pravé otočení (3 programy × 400 slov); 3a/3b ≥ 95 % řádků | ✔ náhodné řetězce 8 glyfů: < 30/300 se rozloží; nula slov drží délky řádků | ✖ | ✖ |
-| `lamac_solver.py` | `test_lamac_solver.py`: 6 | ✔ malý běh, checkpoint `finished` | ½ `plant_holds` = zasazená tabulka vysvětlí vlastní řádky; že ji žíhání najde, se nekontroluje | ✖ | ✖ | ✔ jména úloh |
-| `kolo.py` | soubor neexistuje; geometrie kola v `lamac_kolo.py` (`TURNS`, `CLICK`), viz výše | | | | | |
-| `metrics.py` (36 měr, `held_out`, rozsahy) | žádný (`test_lamac_metrics.py` testuje `lamac_metrics.py` = jádrohodiny runnerů, ne míry) | ✖ | ✖ | ✖ | ✖ | ✖ |
-| `language_model.py` | `test_language_model.py`: 2 (+ nepřímo 7 souborů) | ✔ | ✔ latina: vlastní < 3,5 b, zamíchaná > 4,0 b, podíl slov > 0,5 proti < 0,1 | ✔ zamíchání = stejný IoC | ✖ | ✖ |
-| `null_readings.py`, `order_beyond_seam.py` | žádný | ✖ | ✖ | ✖ | ✖ | ✖ |
+| `lamac.py` | `test_lamac.py`: 23 | ✔ small annealing | ½ the planted key gives the inversion (`planted_share` = 1.0), annealing does not search for it | ½ the null `class`/`classpart` preserves groups | ✖ | ✔ checkpoint → the same bits and key; increment = recomputation |
+| `lamac_kolo.py` (`WheelJob`) | `test_lamac_kolo.py`: 16 | ✔ `bits < 6` | ½ the check is decodable with the planted setting (noise < 0.1), annealing does not search for it | ½ the shuffled wheel preserves signs | ✖ | ✔ checkpoint; increment = recomputation |
+| `lamac_teorie.py` (+ `--phase` pieces) | `test_lamac_teorie.py`: 12 | ✔ | ½ the check is decodable (≥ 12 signs, noise < 0.5); `initial_turns` returns the turns up to a shift (90 lines, 3 states): a heuristic, not annealing | ½ `shuffled` changes the geometry, preserves pieces | ✖ | ✖ |
+| `lamac_slozeny.py` | none | ✖ | ✖ | ✖ | ✖ | ✖ |
+| `lamac_prstenec3.py` | none | ✖ | ✖ | ✖ | ✖ | ✖ |
+| `lamac_jadro.py` | `test_lamac_jadro.py`: 5 | ✖ | ½ construction of the check (≥ 15 homophones, plain < 3.5 b) | ½ shuffling preserves frequencies | ✖ | ✖ |
+| `lamac_jednotky.py` | `test_lamac_jednotky.py`: 5 | ✖ | ½ the check without prefixes and decodable | ½ shuffling preserves lengths and glyphs | ✖ | ✖ |
+| `lamac_hruba.py` | `test_lamac_hruba_resplit.py`: 5 (fragments only), `test_wheel_programs.py`: 1 (the name of a task) | ✖ | ✖ | ½ null = a program on the shuffled wheel (`test_wheel_programs`) | ✖ | ✖ |
+| `lamac_sito.py` (+ `--homophones`) | `test_lamac_sito.py`: 14 (+1 param.), `test_sito_lavice_check.py`: 5 | ✖ | ½ a known program passes the gate on 5 seeds (lowest ratio of kinds ≥ 0.25); `plant_verdict` only the format on made-up records | ✖ | ✖ | ✔ hash of the enciphered text (`713da538…`); homophone slots deterministic |
+| `reverzni_solver.py` (ladder) | `test_reverzni_solver.py`: 12 (+ param.) | ✔ | ✔ annealing finds the planted table exactly (30 programs, 15 lines, 1500 moves, score = 15/15); planted lines hold the true turn (3 programs × 400 words); 3a/3b ≥ 95 % of lines | ✔ random strings of 8 glyphs: < 30/300 decompose; the null of words preserves line lengths | ✖ | ✖ |
+| `lamac_solver.py` | `test_lamac_solver.py`: 6 | ✔ small run, checkpoint `finished` | ½ `plant_holds` = the planted table explains its own lines; that annealing finds it is not checked | ✖ | ✖ | ✔ task names |
+| `kolo.py` | the file does not exist; wheel geometry in `lamac_kolo.py` (`TURNS`, `CLICK`), see above | | | | | |
+| `metrics.py` (36 measures, `held_out`, ranges) | none (`test_lamac_metrics.py` tests `lamac_metrics.py` = core-hours of the runners, not the measures) | ✖ | ✖ | ✖ | ✖ | ✖ |
+| `language_model.py` | `test_language_model.py`: 2 (+ indirectly 7 files) | ✔ | ✔ Latin: own < 3.5 b, shuffled > 4.0 b, share of words > 0.5 against < 0.1 | ✔ shuffling = the same IoC | ✖ | ✖ |
+| `null_readings.py`, `order_beyond_seam.py` | none | ✖ | ✖ | ✖ | ✖ | ✖ |
 
-½ = kontrola je postavená a dekódovatelná zasazeným klíčem (konstrukce, inverze), ale nástroj sám ji v testu nehledá.
+½ = the check is built and decodable with the planted key (construction, inversion), but the tool itself does not search for it in the test.
 
-## Mezery
+## Gaps
 
-- **Žádný test nespustí lamač na kontrole a nechce klíč zpět.** Výsledek „kontrola vrací 13 až 15 ze 17 písmen“ (skill, commity 71548582, 7abc7bee) existuje jen z běhů fronty, ne jako test. Chyba z 15. 10. (kvóta zahazování ze všech položek, chybějící prohození) by testy prošla.
-- **Žádný test nechce, aby žíhání zlepšilo start.** `test_tiny_anneal_keeps_the_constraints_and_checkpoints` a `test_tiny_wheel_anneal_runs_and_checkpoints` chtějí `bits < 6`; start z náhodného klíče je 5,3 až 5,4 b (`test_lamac_prehled.py` ř. 26, 588) → projde i žíhání, které nic neudělá.
-- **Triviální assert:** `tests/archive/test_lamac.py:115` `assert d_drop * sc.n > 0 or True` — vždy pravda; cena za zahozený znak se netestuje.
-- **Mrtvé testy:** `tests/archive/test_wheel_programs.py` definuje `test_tables_round_trip_through_the_file` a `test_queue_names_brute_jobs` dvakrát (ř. 66/94, 80/108), sebráno 8 z 10 definic; obsah shodný, nic se neztrácí, jen šum.
-- **Prahy kontroly v kódu ≠ v dokumentech:**
-  - `lamac.py:125` `ok = bs <= control_bits + 0.25 and gain >= 0.1`; podíl zasazených políček (`planted_share`) se jen vypíše. Docstring `lamac_prehled.py:18` slibuje „≥ 15 % zasazených políček“, `piece_verdict` (ř. 651–658) bez `units_right`/`turns_right` dá `key_ok = True`.
-  - `lamac_slozeny.py:76` `ok` bez vrácených otočení (vypíše je, nevyžaduje).
-  - `lamac_jadro.py:71` práh `right >= 0.3` (ne 60 %); `lamac_kolo.py:115`, `lamac_prstenec3.py:84`, `lamac_teorie.py:129`, `lamac_jednotky.py:69` 60 % + zisk 0,1.
-  - `lamac_hruba.py`: kontrola žádná; program jen proti jedné nule (zisk = nula − program), „výherci pak dostanou celý běh s kontrolou“ (ř. 15).
-  - Testy prahy 0,1 / 15 % / 60 % vidí jen na vymyšlených číslech (`test_verdict_in_words`, `test_lamac_prehled.py` ř. 260–265); síla zasazeného signálu v testech (šum < 0,1 / < 0,35 / < 0,5) se k prahům nevztahuje.
-- **Sebereferenční kontrola síta:** `--plant` bere za knihu text šifrovaný zasazeným programem a měří proti jeho vlastním třetinám (`planted_reference`, `lamac_sito.py:176`); 27/36 proti vlastní referenci, proti rozsahům rukopisu 3 až 5/36 jako nula (FAKTA I122, `sito_lavice_check.py`). Kontrola tak dokazuje, že program je podobný sám sobě, ne že síto rozezná pravý program na referenci tvaru rukopisu.
-  - Správná kontrola: reference z textu A (plain seed 1, klíč 1), síto běží na plain seed 2 s jiným klíčem a jiném řezu otočení; zasazený program mezi ≥ 200 náhodnými musí být 1. s odstupem od 2. ≥ 3 míry a nad svou nulou; negativ: reference ze zamíchaného textu → žádný program nad nulou.
-  - Druhá kontrola: reference z rukopisu, zasazený program „jakoby rukopis“ — rozsahy z poloviny A rukopisu, ne z rukopisu celého (held-out přes `metrics.held_out`).
-- **Nuly bez testu:** `null_readings.py`, `order_beyond_seam.py` — nikde se nechce, aby nula držela šev (tabulka konec → začátek, 0,26 b) ani známou stavbu slova; `metrics.py` bez testu, že rukopis padne 36/36 do vlastních rozsahů a zamíchaný ne.
-- **D chybí všude:** žádný golden-file běh na rukopisu (verdikt + čísla z FAKTA).
+- **No test runs a cracker on a check and demands the key back.** The result "the check returns 13 to 15 of 17 letters" (skill, commits 71548582, 7abc7bee) exists only from queue runs, not as a test. The bug from 15 Oct (the quota of dropping from all items, a missing swap) would have passed the tests.
+- **No test demands that annealing improve the start.** `test_tiny_anneal_keeps_the_constraints_and_checkpoints` and `test_tiny_wheel_anneal_runs_and_checkpoints` demand `bits < 6`; the start from a random key is 5.3 to 5.4 b (`test_lamac_prehled.py` l. 26, 588) → even an annealing that does nothing passes.
+- **A trivial assert:** `tests/archive/test_lamac.py:115` `assert d_drop * sc.n > 0 or True` is always true; the cost of a dropped sign is not tested.
+- **Dead tests:** `tests/archive/test_wheel_programs.py` defines `test_tables_round_trip_through_the_file` and `test_queue_names_brute_jobs` twice (l. 66/94, 80/108), 8 of 10 definitions collected; the content is identical, nothing is lost, only noise.
+- **Check thresholds in code ≠ in documents:**
+  - `lamac.py:125` `ok = bs <= control_bits + 0.25 and gain >= 0.1`; the share of planted cells (`planted_share`) is only printed. The docstring of `lamac_prehled.py:18` promises "≥ 15 % of planted cells", `piece_verdict` (l. 651–658) without `units_right`/`turns_right` gives `key_ok = True`.
+  - `lamac_slozeny.py:76` `ok` without the returned turns (prints them, does not require them).
+  - `lamac_jadro.py:71` threshold `right >= 0.3` (not 60 %); `lamac_kolo.py:115`, `lamac_prstenec3.py:84`, `lamac_teorie.py:129`, `lamac_jednotky.py:69` 60 % + gain 0.1.
+  - `lamac_hruba.py`: no check; the program only against a single null (gain = null − program), "the winners then get a whole run with a check" (l. 15).
+  - The tests see the thresholds 0.1 / 15 % / 60 % only on made-up numbers (`test_verdict_in_words`, `test_lamac_prehled.py` l. 260–265); the strength of the planted signal in the tests (noise < 0.1 / < 0.35 / < 0.5) is not related to the thresholds.
+- **Self-referential check of the sieve:** `--plant` takes as the book a text enciphered by the planted program and measures against its own thirds (`planted_reference`, `lamac_sito.py:176`); 27/36 against its own reference, against the manuscript's ranges 3 to 5/36 as a null (FAKTA I122, `sito_lavice_check.py`). The check thus proves that a program is similar to itself, not that the sieve recognizes the true program on a reference of the manuscript's shape.
+  - The right check: a reference from text A (plain seed 1, key 1), the sieve runs on plain seed 2 with a different key and a different cut of turns; the planted program among ≥ 200 random ones must be 1st with a margin from the 2nd of ≥ 3 measures and above its null; negative: a reference from a shuffled text → no program above null.
+  - The second check: a reference from the manuscript, a planted program "as if the manuscript": ranges from half A of the manuscript, not from the whole manuscript (held-out via `metrics.held_out`).
+- **Nulls without a test:** `null_readings.py`, `order_beyond_seam.py`: nowhere is it required that the null hold the seam (table end → beginning, 0.26 b) or the known word structure; `metrics.py` has no test that the manuscript falls 36/36 into its own ranges and a shuffled one does not.
+- **D is missing everywhere:** no golden-file run on the manuscript (verdict + numbers from FAKTA).
 
-## 5 chybějících testů, podle váhy
+## 5 missing tests, by weight
 
-| # | test | spec na řádek | náklad |
+| # | test | spec per line | cost |
 |---|---|---|---|
-| 1 | `test_wheel_control_gives_the_key_back` (`lamac_kolo` / `lamac_teorie`) | kontrola `--sample 6 --lang ofr`, seed 5, plné žíhání (~20 000 tahů), 1 nula: `turns_right ≥ 0,6·stavů`, `letters_right ≥ 0,6·17`, zisk ≥ 0,1, `bits ≤ floor + 0,25`; marker `slow` | ½ dne, běh 2 až 5 min |
-| 2 | `test_sieve_finds_a_planted_program_on_unseen_text` | reference z šifry P (plain seed 1), síto na plain seed 2 + jiný klíč, P mezi 200 náhodnými programy → P 1. s odstupem ≥ 3 míry a nad nulou; negativ: reference ze zamíchaného textu → nikdo nad nulou | 1 den, běh ~5 min |
-| 3 | `test_anneal_improves_over_its_start` (všechny `Job.anneal*`, jádro, jednotky) | na kontrole `best ≤ start_bits − 0,5` a `best ≤ floor + 0,25`; nahradit `bits < 6`; zároveň opravit `test_lamac.py:115` | 2 h |
-| 4 | `test_lamac_control_returns_planted_cells` (+ `ok` v `lamac.py` s `planted_share ≥ 0,15`) | kontrola `states64 ofr`, seed 5: `planted_share(planted, ks, enc) ≥ 0,15` a zisk ≥ 0,1; stejné pro `lamac_slozeny` (otočení ≥ 60 %) | ½ dne |
-| 5 | `test_brute_force_ranks_the_planted_program_first` (`lamac_hruba`) | šifra `k2 below proj_below` na ofr, shard s tímto programem + 20 náhodných: pravý program nejvyšší zisk nad nulou, ≥ 0,1 | ½ až 1 den, běh ~10 min |
+| 1 | `test_wheel_control_gives_the_key_back` (`lamac_kolo` / `lamac_teorie`) | check `--sample 6 --lang ofr`, seed 5, full annealing (~20,000 moves), 1 null: `turns_right ≥ 0.6·states`, `letters_right ≥ 0.6·17`, gain ≥ 0.1, `bits ≤ floor + 0.25`; marker `slow` | ½ day, run 2 to 5 min |
+| 2 | `test_sieve_finds_a_planted_program_on_unseen_text` | reference from cipher P (plain seed 1), sieve on plain seed 2 + a different key, P among 200 random programs → P 1st with a margin ≥ 3 measures and above null; negative: a reference from a shuffled text → nobody above null | 1 day, run ~5 min |
+| 3 | `test_anneal_improves_over_its_start` (all `Job.anneal*`, core, units) | on the check `best ≤ start_bits − 0.5` and `best ≤ floor + 0.25`; replace `bits < 6`; at the same time fix `test_lamac.py:115` | 2 h |
+| 4 | `test_lamac_control_returns_planted_cells` (+ `ok` in `lamac.py` with `planted_share ≥ 0.15`) | check `states64 ofr`, seed 5: `planted_share(planted, ks, enc) ≥ 0.15` and gain ≥ 0.1; the same for `lamac_slozeny` (turns ≥ 60 %) | ½ day |
+| 5 | `test_brute_force_ranks_the_planted_program_first` (`lamac_hruba`) | cipher `k2 below proj_below` on ofr, a shard with this program + 20 random ones: the true program has the highest gain above null, ≥ 0.1 | ½ to 1 day, run ~10 min |
 
-Další v pořadí: `metrics.py` (rukopis 36/36 ve vlastních rozsazích, zamíchaný < 10/36, `held_out` neprosakuje); `null_readings`/`order_beyond_seam` (nula drží tabulku švu ± 0,02 b); golden běh `reverzni_solver` na rukopisu (rozhodnutí 3a).
+Next in order: `metrics.py` (manuscript 36/36 in its own ranges, shuffled < 10/36, `held_out` does not leak); `null_readings`/`order_beyond_seam` (the null holds the seam table ± 0.02 b); a golden run of `reverzni_solver` on the manuscript (decision 3a).
 
-## Verdikt: nástroj prokazatelně vrací zasazený signál?
+## Verdict: does the tool demonstrably return a planted signal?
 
-| nástroj | ano/ne | čím |
+| tool | yes/no | by what |
 |---|---|---|
-| `reverzni_solver.py` | **ano** | žíhání najde zasazenou tabulku 15/15 (malý pool) |
-| `language_model.py` | **ano** | latina proti zamíchané (detektor, ne lamač) |
-| `lamac_solver.py` | ne | jen že zasazená tabulka drží sama sebe |
-| `lamac.py`, `lamac_kolo.py`, `lamac_teorie.py`, `lamac_prstenec3.py`, `lamac_slozeny.py`, `lamac_jadro.py`, `lamac_jednotky.py` | **ne** (testy) | kontrola jen postavená; návrat klíče jen z běhů fronty (13 až 15 ze 17 u kola), testem nehlídaný |
-| `lamac_hruba.py` | **ne** | kontrolu nemá vůbec |
-| `lamac_sito.py` | **ne** | `--plant` sebereferenční, test jen brány a hashe |
-| `metrics.py`, `null_readings.py`, `order_beyond_seam.py` | **ne** | bez testu |
+| `reverzni_solver.py` | **yes** | annealing finds the planted table 15/15 (small pool) |
+| `language_model.py` | **yes** | Latin against shuffled (a detector, not a cracker) |
+| `lamac_solver.py` | no | only that the planted table holds itself |
+| `lamac.py`, `lamac_kolo.py`, `lamac_teorie.py`, `lamac_prstenec3.py`, `lamac_slozeny.py`, `lamac_jadro.py`, `lamac_jednotky.py` | **no** (tests) | the check is only built; the return of the key only from queue runs (13 to 15 of 17 for the wheel), not guarded by a test |
+| `lamac_hruba.py` | **no** | has no check at all |
+| `lamac_sito.py` | **no** | `--plant` self-referential, the test only of the gate and the hashes |
+| `metrics.py`, `null_readings.py`, `order_beyond_seam.py` | **no** | without a test |

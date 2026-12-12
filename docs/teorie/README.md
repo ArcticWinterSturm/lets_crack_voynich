@@ -1,20 +1,20 @@
-# Rejstřík teorií
+# Theory register
 
-[`teorie.toml`](teorie.toml) drží teorie o šifře, kole a čtení rukopisu jako data: co kdo tvrdí, jestli se to zkoušelo pořádně, s jakým verdiktem a kde je to změřené. Je to výzkumný rejstřík, ne plán práce; plán je v [TODO](../../TODO.md), rodiny úloh v [rejstříku rodin](../distributed/rodiny/README.md).
+[`teorie.toml`](teorie.toml) holds theories about the cipher, the wheel and the reading of the manuscript as data: who claims what, whether it was tested properly, with what verdict and where it was measured. It is a research register, not a work plan; the plan is in [TODO](../../TODO.md), the task families in the [family register](../distributed/rodiny/README.md).
 
-Řádek `[[teorie]]` = jedna teorie. Pole:
+A `[[teorie]]` row = one theory. Fields:
 
-| pole | co v něm je |
+| field | what it holds |
 |---|---|
-| `id` | krátký unikátní klíč |
-| `text` | co teorie tvrdí, jednou větou, v abecedě kola |
-| `kdo` | `RemoteFox` (jeho nápad), `agent` (nápad agenta), `oba` (myšlenka jeho, tvar nebo pevné volby doplnil agent nebo kód; co doplnil agent, je osa hledání, ne pevná volba) |
-| `stav` | `nezkouseno`; `zkouseno_blbe` (běželo, ale vadou: čtení před kanonem 19. 10., skóre s2 slepé na částečnou šifru, lamač před opravou 15. 10., kontrola neprošla nebo skóre na rukopisu neměří; takový verdikt nic nevylučuje); `zkouseno` (verdikt stojí na prošlé kontrole a čtení podle kanonu); `bezi` |
-| `verdikt` | slovem a s čísly, prázdné, dokud není |
-| `fakta` | kódy řádků [FAKTA](../FAKTA.md), oddělené čárkou |
-| `osa` | osy gramatiky strojů, kterých se teorie týká: A vstup stavu, B výstup, C jednotka otevřeného textu, D kdy se kolo točí, E počet nezávislých nastavení, F přepis po výstupu, G rám a jádro, H klíč, I čtení kola, J písař (cizí kusy, chyby), K jazyk, L směr obcházení a start |
-| `remotefox` | volitelné: co k teorii řekl RemoteFox, s datem |
-| `agent` | volitelné: co doplnil agent, vynutil kód nebo předepsal controller; osa hledání, ne pevná volba |
-| `poznamka` | odkud teorie je (s datem), co ji drží zpátky, jestli rovnou čte nebo zúží prostor hrubé síly |
+| `id` | short unique key |
+| `text` | what the theory claims, in one sentence, in the wheel alphabet |
+| `kdo` | `RemoteFox` (his idea), `agent` (the agent's idea), `oba` (the idea is his, the shape or fixed choices were added by the agent or the code; what the agent added is a search axis, not a fixed choice) |
+| `stav` | `nezkouseno`; `zkouseno_blbe` (it ran, but with a flaw: reading before the canon of 19 Oct, the s2 score blind to a partial cipher, the cracker before the fix of 15 Oct, a check failed or the score does not measure on the manuscript; such a verdict excludes nothing); `zkouseno` (the verdict stands on a passed check and a reading by the canon); `bezi` |
+| `verdikt` | in words and with numbers, empty until there is one |
+| `fakta` | codes of [FAKTA](../FAKTA.md) rows, separated by commas |
+| `osa` | axes of the machine grammar the theory touches: A state input, B output, C plaintext unit, D when the wheel turns, E number of independent settings, F transcription after output, G frame and core, H key, I reading of the wheel, J scribe (foreign pieces, errors), K language, L direction of traversal and start |
+| `remotefox` | optional: what RemoteFox said about the theory, with the date |
+| `agent` | optional: what the agent added, what the code forced or what the controller prescribed; a search axis, not a fixed choice |
+| `poznamka` | where the theory comes from (with the date), what holds it back, whether it reads directly or narrows the brute-force space |
 
-Pořadí v souboru: nahoře otevřené (co rovnou čte nebo zúží prostor první), pak zkoušené, nakonec parametry čtení. Po každém zápisu výsledku se řádek aktualizuje.
+Order in the file: open ones at the top (what reads directly or narrows the space first), then the tested ones, parameters of reading last. After every result write-up the row is updated.
