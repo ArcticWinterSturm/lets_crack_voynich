@@ -10,7 +10,7 @@ nula = "The items of rings 1, 3, 4 dealt among the places of their ring (the len
 kontrola = "On a dealt wheel 4 / 6 / 8 / 12 words planted in one position (frame: the first and the last sign = the marks above them; seam: a word of the wheel that forms a strong seam with the mark), 5 base wheels, nulls 100 and 40 draws. It passes when the planted position is the only first one and above the 95th percentile of both nulls. 12|34: frame from 6 words, strong seam from 8; 1|2|34: frame from 12, strong seam 12 only 4 of 5. The seam by I90 does not pass even with 12."
 skript = "scripts/analysis/kolo/frame_seam_turn.py"
 commit = "aef2ddf8"
-verdikt = "ne pro 12|34 (efekt ≥ 6 rámů / ≥ 8 silných švů); slabé pro 1|2|34 a pro menší efekt"
+verdikt = "no for 12|34 (effect ≥ 6 frames / ≥ 8 strong seams); weak for 1|2|34 and for a smaller effect"
 vysledek = "No turn unites frames or seams across rings. 12|34: at best 2 frames (null mean 2.0 / 2.1, p 0.88 / 0.94) and 3 strong seams (nulls 3.9 / 3.9, p 1.0). 1|2|34: at best 5 frames (nulls 3.9 / 4.2, p 0.15 / 0.22) and 5 strong seams (p 0.99 / 1.0). In the drawn position there are across rings 0 frames and 0 strong seams across discs; inside a ring I68 (2 frames) and I90 (13 of 14) hold."
 fakta = ["I286"]
 soubory = ["frame_seam_turn_control.txt", "frame_seam_turn_run.txt"]

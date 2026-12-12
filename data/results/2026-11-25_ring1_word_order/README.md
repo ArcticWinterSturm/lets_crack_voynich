@@ -10,7 +10,7 @@ nula = "With the same code: N1 the wheel dealt as `matched` (`box.wheel.dealt_it
 kontrola = "`box.control`, registration before measuring the manuscript (sha256 of the rule in the output `walk_run.txt`). Planted texts of the shape of f66r, 20 of each: P1 the finger walks along ring 1 by a step of −2 to +2 items per word, word = beginning of an item (2 to 4 units) + ending of an item of ring 4; P2 the finger jumps randomly; the walk only in half, a third and a fifth of the words. PASSED: P1 found in 20 of 20, P2 in 0 of 20. Sensitivity threshold: walk in half of the words 18 of 20, in a third 6 of 20, in a fifth 3 of 20."
 skript = "workbench/b0/2026-11-25_poradi/order_common.py (measure, nulls, planted text), order_walk.py (registration, check, manuscript, axes, steps, lines), order_break.py (post hoc view of the break), test_order_common.py"
 commit = "see git log"
-verdikt = "Ne (kontrola prošla): začátky slov po prstenci 1 nechodí. „Ne“ sahá po chůzi u poloviny slov; chůzi u třetiny slov a slabší míra nevidí."
+verdikt = "No (check passed): word starts do not walk along ring 1. The \"no\" reaches walking at half the words; walking at a third of the words and a weaker measure it does not see."
 vysledek = "f66r: 0.225 (16 steps of 1 or 2 out of 71 pairs that move; 27 pairs stand on the same item), N1 0.160 ± 0.090 (p 0.279), N2 0.172 ± 0.097 (p 0.331), N3 0.222 (p 0.458). With the direction 7, against the direction 9. Planted walk P1 0.64 to 0.86. Other pages: f80r 0.119, f85r1 0.152, f85r2 0.053, f58r 0.045, f49v 0.000 (only 2 pairs), none above the mean of both nulls. Ring 3 on f66r: 0.206 (N1 0.175, p 0.257; N2 0.220, p 0.545)."
 fakta = ["I404"]
 soubory = ["walk_run.txt", "break_run.txt"]

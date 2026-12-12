@@ -13,7 +13,7 @@ kontrola = "reader: tests/test_mdl_reader_parity.py (under ZL with sh = s, r, d 
 skript = "scripts/analysis/run_all.py"
 skripty = ["scripts/analysis/run_all.py", "scripts/cipher_units_slots.py", "scripts/analysis/stranka/gallows_e_setting.py", "scripts/analysis/stranka/page_autocorrelation.py", "scripts/analysis/stranka/page_turn_jump.py", "scripts/analysis/stranka/page_colour_core_echo.py", "scripts/analysis/stranka/page_colour_slots.py", "scripts/analysis/stranka/page_e_given_skeleton.py", "scripts/analysis/slovo/abbreviation_law.py", "scripts/analysis/slovo/codeword_grammar.py", "scripts/analysis/slovo/low_entropy_substitution.py", "scripts/analysis/sev/word_order_operations.py", "scripts/analysis/sev/seam_row_step.py", "scripts/analysis/f66r/column_char_line_info.py", "scripts/analysis/popisky/label_state.py"]
 commit = "f68562fa"
-verdikt = "popis"
+verdikt = "description"
 vysledek = "Under ZL the reader is exactly the old one (under his reading too the old corpus remotefox). The numbers of the hands hold to the 2nd to 3rd decimal place; what moves comes from the canon (sh also with y, 12 readings instead of 9) and from the per-unit draws, not from the reader. Under his reading only hand 1 (f49v) and label_state (+9 labels from his f66r and f49v) move against ZL. The check failed for page_turn_jump (before too), page_colour_slots (before too), page_colour_core_echo (by a hair, K2r) and word_order_operations (C1 by a hair)."
 zdroj_vysledku = "README.md"
 fakta = ["I146", "I161", "I200", "I201", "I203", "I204", "I206", "I207", "I210"]

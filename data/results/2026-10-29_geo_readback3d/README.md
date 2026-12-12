@@ -12,7 +12,7 @@ kontrola = "box.control geo_readback3_floor 3aq4 (rule bd3ea022): plantC1-C4 abo
 skript = "scripts/bruteforcers/geo_readback/geo_readback3_floor.py"
 skripty = ["scripts/bruteforcers/geo_readback/geo_readback3.py", "scripts/bruteforcers/geo_readback/geo_readback3_floor.py"]
 commit = "4b0d4f5d"
-verdikt = "slabé"
+verdikt = "weak"
 vysledek = "weak, page not read; \"no\" for a nearly complete cipher in 67 of 224 classes (qonly `q` and `piece`), 157 below resolution. Check 5 of 5: plants C1–C4 above the floor + 50 +1,444.6 / +1,413.7 / +1,628.6 / +1,645.5, read back at worst 0.729, Timm left out at most −408.9. f66r 3aq4: G wheel 307.3 against max of nulls 805.9, signs 200.8 / 288.2, lines 214.5 / 336.5; excess −498.6, above the floor −548.6, last of 21, candidate 0; the prediction \"f66r inside the nulls in most classes\" holds. Power 2,240 plants, T + 50 = 1,280.1; distinguished from input 2 224 of 224; ruler weak power (x1 after / before / whole 0.12 / 0.07 / 0.69); read back median 0.74; verdict of the box weak."
 fakta = ["I247"]
 soubory = ["geo_readback3d_run.txt"]

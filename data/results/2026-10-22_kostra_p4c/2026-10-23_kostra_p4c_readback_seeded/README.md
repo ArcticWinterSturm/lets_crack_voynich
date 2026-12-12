@@ -13,7 +13,7 @@ kontrola = "a Latin text of period/ (held-out part of the Latin model) enciphere
 skript = "scripts/archive/analysis/kostra_p4c_readback.py"
 skripty = ["scripts/archive/analysis/kostra_p4c_readback.py"]
 commit = "1cf09888"
-verdikt = "ne"
+verdikt = "no"
 vysledek = "I164: Rosetta of f66r in the canon with one scribe's error (`kostra_p4c`), whole: an inscription without a slipped state composes no device; not even the 104 hits without empty items have a key with zero errors (all need a slipped turn) and read back mush (4,005 of 4,005 parts, 5,900,544 configurations; 9,252 compose, all `k2c34`/`k4c34copy4proj_above*` (7,410 merged, 1,738 by words); 104 without empty items = 8 configurations × 13 seam variants, keys at 0 errors 0; deciphering f66r, f58r, f49v, f85r1, f85r2: read 0.646 against null tables 0.606 and random keys 0.611 (RemoteFox's reading 0.646 / 0.607 / 0.611; planted Latin with the full key from −0.37 / −0.40); checks 73,293 found, 1 missed, 30,836 without a plant)"
 zdroj_vysledku = "docs/fakta/fakta.toml I164"
 fakta = ["I164"]

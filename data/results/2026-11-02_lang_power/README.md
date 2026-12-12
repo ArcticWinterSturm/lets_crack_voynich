@@ -10,7 +10,7 @@ nula = "Letters of the window dealt among the words, word lengths held (analogue
 kontrola = "The held-out text itself (q = 1). Broken would be: the true language leads also on a dealt text; the held-out text is in the model; small corpora win the floor because they are looser. All three listed below."
 skript = "scripts/analysis/lang_power.py"
 commit = "21e29986"
-verdikt = "platí"
+verdikt = "holds"
 vysledek = "The measure the cracker ranks by (bare lift, search.lift) does not find the true language at any N or q: Latin is not first even on 20,000 clean letters, sharp models win (Zulu, Tibetan, Swahili). Per-language z finds it: Latin at q 1.0 / 0.8 / 0.6 / 0.4 from 500 / 2,000 / 5,000 / 20,000 letters with the bigram and from 200 / 1,000 / 1,000 / 2,000 with the trigram (K = 34 and 10⁴). At q around 0.4 to 0.6 (the true setting of the plants returned 0.38 and 0.59) neither f58r (~450 to 530 letters) nor his pages (~1,350 to 1,620) suffice with the bigram; with the trigram his pages are on the edge, with the bigram only the book (~42,000 to 50,000)."
 fakta = []
 soubory = ["lang_power_run.txt", "lang_power_cells.tsv"]

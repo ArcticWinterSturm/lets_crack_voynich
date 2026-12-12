@@ -10,7 +10,7 @@ nula = "5,000 rearrangements of the 17 places of the row on a circle per line (t
 kontrola = "registration box.control beforehand (sha c0867ff3…, 04:38:51Z), rule p <= 0.01 for the canon, 16=e, left, sum; plant: words of ZL A / B, each run cut to the limit of a SECRET random row (cutting to 0 deletes the run): p <= 0.01 in 9 of 10; negatives: unplanted text 0 of 10, runs moved to random gaps of the same word 0 of 10; passed. The first registration (377178ba) failed on the negative `garbled` (2 of 10), which shuffled only lengths and left where the runs stand; listing in the file v1"
 skript = "workbench/b0/2026-11-24_znak/e_placeholder.py (common.py), description of the breaks e_breaks.py"
 commit = "see git log"
-verdikt = "zčásti: v jazyce A platí proti nule (p 0,0016, opraveno 0,004), v B a na jeho stránkách slabé (p 0,10 a 0,044); přímá předpověď V = 0 neplatí nikde (A 0,10, B 0,35); v B se láme na `ch`/`sh` + `e` + `d`"
+verdikt = "partly: in language A it holds against the null (p 0.0016, corrected 0.004), in B and on its pages weak (p 0.10 and 0.044); the direct prediction V = 0 does not hold anywhere (A 0.10, B 0.35); in B it breaks on `ch`/`sh` + `e` + `d`"
 vysledek = "canon, 16=e, left, sum: V his pages / A / B 0.288 / 0.104 / 0.346, null 0.604 / 0.623 / 0.626, p 0.044 / 0.0016 / 0.099 (f57v row 8th of 5,000 in A), corrected p 0.107 / 0.004 / 0.248; hands 1 / 2 / 3: p 0.002 / 0.19 / 0.047; 16=c: V 0.270 / 0.072 / 0.327, p 0.068 / 0.0004 / 0.140; reading ee: V 0.531 / 0.431 / 0.498 (16=e), 0.367 / 0.197 / 0.443 (16=c)"
 fakta = ["I380"]
 soubory = ["e_placeholder_run.txt", "e_placeholder_v1_run.txt", "e_breaks_run.txt"]

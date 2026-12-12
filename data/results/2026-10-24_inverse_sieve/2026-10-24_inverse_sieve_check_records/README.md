@@ -12,9 +12,9 @@ nula = "(1) machines: the same text read by many machines of the space; a deciph
 kontrola = "(check) planted machines of sieve_pool.plants() (readable, every axis value) encipher Latin and Old Czech in the shape of hand 2's even pages with the scribe of the model (nulls inside F = 0.3, local errors 4 %); the true machine is read among RANDOM machines of l2x and its CLOSE ones (same program, cell rule and automaton, another rule); the rank of the true machine among them by the excess. Manuscript (manuscript) every hand 1, 2, 3 (ZL through the canon, RemoteFox's readings of f49v and f66r in place of ZL: corpus.use_reading(\"remotefox\")) read by the survivors of l2x cut and a random sample of l2x."
 skript = "scripts/archive/analysis/inverse_sieve.py"
 skripty = ["scripts/archive/analysis/inverse_sieve.py"]
-commit = "nezapsáno"
+commit = "not written"
 verdikt = ""
-vysledek = "nezapsáno"
+vysledek = "not written"
 zdroj_vysledku = ""
 fakta = []
 soubory = ["inverse_sieve_check_records.jsonl"]

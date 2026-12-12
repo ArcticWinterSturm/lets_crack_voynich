@@ -9,7 +9,7 @@ mira = "none: an observation. First printout: runs of consecutive words whose pl
 nula = "none (an observation); the mirror shape by the same code on all words of the page stands in place of a null of the shape; the shuffled wheel is missing"
 kontrola = "none; the composition of pieces from the wheel is tested by the tests box.wheel; ch and sh signs of the wheel (WheelSigns), benches in the canon"
 skript = "scripts/analysis/kolo/thread_path.py"
-verdikt = "pozorování"
+verdikt = "observation"
 vysledek = "f66r, paragraph 1, line 4: the first four words `qokeeody qokeody qokeody qokar` are composed by one position of the wheel, thread 224.6 to 231.4°, the inner disc turned by −32.7 to −24.6°; word = at the top `qok` (`qokar` to the thread) + at the bottom `eeody` (`oteeody` from the thread), `qokeody` the same with the glyph under the thread left at the top (common box 1.1°), `qokar` the whole item; the sixth word `qokeeody` the same position, `sheky` (the whole item of ring 4) interrupts it. The same shape at the two-piece placements `okedy`, `okeody`, `qokaldy`, `shedy`; `psheody` is not composed in up to three pieces. As a rule of the page no: with the turn free per word the rule f66r 126 of 287 (0.439), f58r 113 of 373 (0.303), the mirror 112 (0.390) and 130 (0.349), the other two-piece shapes 0.15 to 0.26; with one turn per paragraph the rule 57 (0.199) and 54 (0.145), the mirror 45 (0.157) and 58 (0.155), deep under 0.90; `ch` and `sh` as signs of the wheel"
 fakta = ["I290"]
 soubory = ["thread_path_run.txt"]

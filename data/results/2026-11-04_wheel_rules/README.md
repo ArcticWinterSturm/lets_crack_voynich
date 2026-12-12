@@ -10,7 +10,7 @@ nula = "By the same search, the same code: atoms = units dealt among the words o
 kontrola = "A plant written by the SAME VM2 program in the mode write (core.forward), the shape of f58r (f66r for the column), Latin outside the models, scribe errors 0.04, without foreign pieces; program q1+below+bench2+item, family 12|34 beak in r3:30 (65 different tables of 68); it must win by 50 bits over atoms, words and a plant without the rule."
 skript = "scripts/bruteforcers/short_programs/wheel_rules_probe.py"
 commit = "see git log (the rules branch)"
-verdikt = "kontrola prošla (16 ze 16 plantů, words nula 3 ze 3); rukopis f58r a f66r na dvou programech nic nad nulou (slabé)"
+verdikt = "check passed (16 of 16 plants, words null 3 of 3); the manuscript f58r and f66r on two programs nothing above the null (weak)"
 vysledek = "The check recognizes all eight kinds of rules: a planted rule gain 330 to 6,600 bits, null atoms −52 to 222, a plant without the rule −5,460 to 60; turn, q, col:aim and the autokey by piece are found exactly by the search (the gain of the truth), the others 0.68 to 0.96 of the gain of the truth. On f58r the autokey by letter reads from a program that reads 50 % of the words, 66 %, gain 1,549 bits, but shuffled whole words give 1,480 and 1,478: the state across words is not to be seen. The other rules on the manuscript under the null or in it."
 fakta = ["I278"]
 soubory = ["control_rows.jsonl", "control_final.jsonl", "control_words_null.jsonl", "page_rows.jsonl", "page_nulls.jsonl", "page_words_null.jsonl", "sensitive_programs.json"]

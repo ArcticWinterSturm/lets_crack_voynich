@@ -10,7 +10,7 @@ nula = "Chain: a key changed from word to word to a sign drawn as often as the k
 kontrola = "Planted text no. `tests/analysis/test_line_ways.py` (chain against a manual breakdown), `tests/box/wheel/test_ways.py` (sign under the mark against the real wheel)."
 skript = "scripts/analysis/kolo/line_ways.py chain|turns|gain, switches --on and --on-signs; modules scripts/box/wheel/ways.py (Wired on), scripts/box/wheel/knife.py (On, lain)"
 commit = "322a50dd"
-verdikt = "autoklíč uvnitř slova: ne pro tyhle tři klíče (slabé); pevné lidské pootočení: ne; rozepsaná lavice: ne; znak pod značkou jako kus: slabá stopa u `ch` a `sh` (čtení, malé počty, bez plantu)"
+verdikt = "autokey inside the word: no for these three keys (weak); a fixed human turn: no; the bench written out: no; the sign under a mark as a piece: a weak trace for `ch` and `sh` (reading, small counts, without plant)"
 vysledek = "f66r, f58r, f49v, f85r1 in his reading. Chain, 256 words, by ring: key = the sign just written 109 / 67 / 97 / 77 against 113.0 / 65.3 / 99.8 / 108.9. Turn by 1–4 signs of the row, a quarter, a half does not stand out above the other angles. Sign under the mark as a piece: words with `ch` inside whole 40 → 51 %, other signs +4 to +6 points; for 11 of 18 newly written the piece is `ch`, for `sh` 4 of 4, for the seven other signs 3 of 110."
 fakta = ["I311", "I312"]
 data_v_gitu = true

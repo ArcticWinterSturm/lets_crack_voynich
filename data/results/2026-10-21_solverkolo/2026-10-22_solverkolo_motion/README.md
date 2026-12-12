@@ -12,9 +12,9 @@ nula = "solver_kolo's: (d) 19 shuffled wheels (the 17 places permuted alike in e
 kontrola = "(check) the lines of the manuscript, the first unit of a share F of the words (0.3, 0.5) rewritten by the sign of the row at the position of the machine, with slips of the scribe (shift - 1 or + 1, SLIP each; a word left out, OMIT; a wrong unit, COPY); the line starts at PLANT_START for START_SHARE of the lines. Mechanisms: step (k = 1 a word), table (the shift a random function of the last unit of the word before), stand (k = 0). M1 and M2 must read the planted motion off their table, the real wheel must beat the shuffled ones (not possible for stand, see Nulls). The prediction is printed before any number."
 skript = "scripts/archive/solver_kolo_motion.py"
 skripty = ["scripts/archive/solver_kolo_motion.py"]
-commit = "nezapsáno"
+commit = "not written"
 verdikt = ""
-vysledek = "nezapsáno"
+vysledek = "not written"
 zdroj_vysledku = ""
 fakta = []
 soubory = ["solverkolo_motion_jobs.txt"]

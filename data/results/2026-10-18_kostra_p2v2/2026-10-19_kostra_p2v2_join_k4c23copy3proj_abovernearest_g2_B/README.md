@@ -12,9 +12,9 @@ nula = "the NULL_WHEELS_V2 = 19 shuffled wheels of the parts (smallest p 0.05)."
 kontrola = "the per-seam controls of kostra_unwind.control_v2 stored in the parts (plant at a random k0 on 20 pages, coverage 1.0): passed (plant below every null), margin = lowest null - plant, power = share of 4 wrong steps the true step beats."
 skript = "scripts/archive/kostra_p2v2_join.py"
 skripty = ["scripts/archive/kostra_p2v2_join.py"]
-commit = "nezapsáno"
+commit = "not written"
 verdikt = ""
-vysledek = "nezapsáno"
+vysledek = "not written"
 zdroj_vysledku = ""
 fakta = []
 soubory = ["kostra_p2v2_join_k4c23copy3proj_abovernearest_g2_B_run.txt"]

@@ -10,7 +10,7 @@ nula = "none: without filler the coverage is a necessary condition (I283, I287);
 kontrola = "a plant written by the VM under a table (Latin in 17 classes, without filler) by the same coverage measure 1.000 and the VM reads it whole (test); the table \"keep the position\" everywhere = a program without a step; the check of the search for the shape of the seam (a planted table, a null from dealt words) is written but did not run: under the coverage condition the search has no feasible point"
 skript = "scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operation scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)"
 commit = "728a29a0"
-verdikt = "ne v prostoru (mez pro 19 097 knih, hledání pro 6 ze 124 knih z prstence 1): q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy"
+verdikt = "no in the space (a limit for 19,097 books, a search for 6 of 124 books from ring 1): q1–q4, 1–3 steps, outputs `item`, `sign` and fixed cuts"
 vysledek = "In the space of short programs no table of the step wrote f58r above 0.90: 19,097 of 19,221 books have a coverage ceiling below 0.90 for any step; the remaining 124 (all `…+thread1+sign` or `unit`, output from ring 1) the bounds do not exclude, for the 6 with the highest bare coverage the search found a table of at most 0.59–0.67 (without a step 0.55–0.64), 118 not searched. The search for the shape of the seam was therefore not run."
 fakta = ["I289"]
 soubory = ["bound_run.txt"]

@@ -10,7 +10,7 @@ nula = "Signs of the column dealt among the 32 lines of text (empty lines `o` ho
 kontrola = "box.control, registration before the measurement: a plant from Latin written by a program per lines of f66r with the setting driven by the column (`o` = start, an empty line `o` too, another sign a fixed step; search with return, every line loses at most 0.2 letters; only the family of settings where the tables differ between places) against a plant with a random setting per line; plant p <= 0.05 in >= 90 %, negative in <= 10 %; programs q1+below+bench2+unit and q1+below+bench2+item, two draws."
 skript = "scripts/analysis/f66r/colops.py"
 commit = "5859902f"
-verdikt = "slabé (kontrola prošla; f66r nic nad náhodu, programy stránku nečtou)"
+verdikt = "weak (check passed; f66r nothing above chance, the programs do not read the page)"
 vysledek = "Check passed: plant 4 of 4 (p 0.0005 to 0.011, median rel+o 3.5 against the null 0.20, back 17 to 26 of 32 settings), negative 0 of 4 (p 0.24 to 1.0). f66r, 121 programs (parts 0 and 13 of 26 of the list of 1,563, quick straightener): rel+o p <= 0.05 for 4 (expected ~6), p <= 0.01 for 3, and those three are one reading under three names (find4, 0.19 words); by the full straightener under other draws the same V and other settings (abs p 0.28, rel+o 0.21): a tie. Median of words read 0.18, at most 0.59."
 fakta = ["I277"]
 soubory = ["colops_control_run.txt", "colops_control_failed_run.txt", "colops_page_part00_run.txt", "colops_page_part13_run.txt"]

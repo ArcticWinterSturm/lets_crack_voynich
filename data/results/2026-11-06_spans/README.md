@@ -10,7 +10,7 @@ nula = "atoms (the units of the paragraph dealt among its words, the same code a
 kontrola = "A plant without filler (F = 0) written by the true program `q3+thread4+arc_one`, shape of f58r, Latin in 17 classes, draws favourable (1) and valid (11), clean and with 4 % of scribe errors, loss of letters ≤ 0.2 per paragraph; the truth 1st of 5 by dW and dV on all 4 plants."
 skript = "scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operation steps.py (span_book), reading reading.py (read_walking)"
 commit = "d5c9a435, 0e82764b, e4cd8c9c"
-verdikt = "ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4"
+verdikt = "no in the space: by the shorter path and only clockwise, input q1–q4, 0–2 steps, output ring 1/3/4"
 vysledek = "Without filler the true program must write almost every word (plant 95–100 %); the programs of the shorter way (`arc_one`, `arc_item`, `arc_next`, 285 each) write on f58r and f66r only 3–13 % of the words, so none is the true one. Independently: the shorter way predicts 38–46 % of neighbouring words differing by a unit, f58r has 4.9 %, f66r 3.6 %. Only clockwise does not hold the loss bound (at best 0.23 to 0.46 in the worst paragraph) and a word would be a contiguous stretch of the ring, which only ~15 % of the words of the manuscript are, the same as for a shuffled wheel; the same holds for `any`."
 fakta = ["I283"]
 soubory = ["spans_check_run.txt", "spans_loss_probe_run.txt", "spans_page_f58r_run.txt", "spans_page_f66r_run.txt", "spans_page_f58r_arc_item_run.txt", "spans_page_f58r_arc_next_run.txt"]

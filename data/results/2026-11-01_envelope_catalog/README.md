@@ -12,7 +12,7 @@ kontrola = "tests/box/wheel/test_envelope.py on real wheel items: ytaipom = yt f
 skript = "scripts/analysis/kolo/envelope_catalog.py"
 skripty = ["scripts/analysis/kolo/envelope_catalog.py", "scripts/box/wheel/envelope.py"]
 commit = "032ad8db"
-verdikt = "popis"
+verdikt = "description"
 vysledek = "Wheel mode (default): all 1,135 words decompose (1,579 variants, 17,469 decompositions), fewest pieces per word 1 / 2 / 3 / 4 / 5 / 6 for 230 / 492 / 328 / 67 / 15 / 3 words; bench mode (canon) 4,300 variants, 408,258 decompositions, 270 / 583 / 244 / 31 / 6 / 1. Without ring 2 all words still decompose and neither the number of pieces nor of decompositions changes; only 27 words with p are dearer (a cut instead of a whole item; a whole p stands only on the row). Of the 53 words with a bench gallows the cheapest decomposition is reached by the canon for 46, by the ligature (X before ch / ee) for 42, by the opener for 7; the ligature with X after ch / ee goes nowhere."
 fakta = []
 soubory = ["envelope_catalog_run.txt", "envelope_summary.json", "envelope_locations.tsv", "f49v_envelope.txt", "f58r_envelope.txt", "f85r1_envelope.txt", "f66r_envelope.txt", "bench/envelope_summary.json", "bench/envelope_locations.tsv", "bench/f49v_envelope.txt", "bench/f58r_envelope.txt", "bench/f85r1_envelope.txt", "bench/f66r_envelope.txt"]

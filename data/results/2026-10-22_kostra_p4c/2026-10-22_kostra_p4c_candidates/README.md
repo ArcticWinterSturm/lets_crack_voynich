@@ -13,7 +13,7 @@ kontrola = "part 4's planted inscription (it composes at its own configuration, 
 skript = "scripts/archive/kostra_p4c_candidates.py"
 skripty = ["scripts/archive/kostra_p4c_candidates.py"]
 commit = "efc3c828"
-verdikt = "ne"
+verdikt = "no"
 vysledek = "for the device `copy4proj_above` on cut 34 no, the whole is running. Done 2,082 of 4,005 parts (782 merged), 3,774,773 configurations. The inscription is composed by 2,778, all on `k2c34copy4proj_above*` (176 + 484 + 484) and `k4c34copy4proj_above*` (718 + 718 + 198); with zero scribe errors none and with one local error (a wrong or omitted piece) also none. Every hit thus needs a slipped turn, a disturbed state, which the scribe must not make (errors only local). The device is a sliding window over ring 3: 317 to 340 different pieces against ~10 for the others; 30 fresh null tables compose the same or more with p 0.26 to 0.58 per combination, sum of p 0.77. · I155: Rosetta of f66r in the canon with one scribe's error (`kostra_p4c`), running: the device `copy4proj_above` on cut 34 does not compose the inscription without a slipped state; the whole is running (2,082 of 4,005 parts (782 merged), 3,774,773 configurations (the whole: I164); 2,778 compose, all on `k2c34`/`k4c34copy4proj_above*`; with zero errors 0, with one local error (a wrong or omitted piece) 0, every hit stands on a slipped turn; the device = a sliding window over ring 3 (317 to 340 pieces), 30 null tables p 0.26 to 0.58 per combination, sum 0.77)"
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta of f66r in the canon with one scribe's error, running (I155); docs/fakta/fakta.toml I155"
 fakta = ["I155"]

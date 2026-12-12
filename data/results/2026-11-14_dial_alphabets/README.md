@@ -10,7 +10,7 @@ nula = "All special signs as marks at drawn angles (`--marks-draw N`, 3 draws)."
 kontrola = "tests/analysis/test_dial_alphabets.py; no text, the wheel is counted"
 skript = "scripts/analysis/kolo/dial_alphabets.py"
 commit = "see git log"
-verdikt = "ne: žádný postup tvaru nedá každému písmenu vlastní kus; nejvýš 12 ze 17, a značky na vylosovaných úhlech dají aspoň tolik (kolo je na nich nebo pod nimi)"
+verdikt = "no: no procedure of the form gives every letter its own piece; at most 12 of 17, and marks at drawn angles give at least as much (the wheel is on them or below them)"
 vysledek = "Of 2,099,200 procedures a share of letters with an own piece (the smaller of the two discs, the best pair of quarters) of at least 0.8 is had by none, at least 0.7 by 18 (the most 0.706 = 12 of 17), at least 0.5 by 180,877. By discs: ring 3 at most 0.706 (5 parts and marks of 6,400 have ≥ 0.7), ring 4 at most 0.706 (72 of 6,560). Marks at drawn angles: ≥ 0.8 none, ≥ 0.7 is had by 84, 87 and 21, ≥ 0.5 by 185,044, 179,170 and 179,745; the most 0.765, 0.706 and 0.765."
 fakta = ["I325", "I326"]
 soubory = ["dial_alphabets_run.txt", "dial_alphabets_marks1_run.txt", "dial_alphabets_marks2_run.txt", "dial_alphabets_marks3_run.txt", "dial_alphabets_pairs_run.txt", "dial_alphabets_pairs_marks1_run.txt", "dial_alphabets_pairs_marks2_run.txt", "dial_alphabets_pairs_marks3_run.txt", "dial_alphabets_pairs_whole.json", "dial_alphabets_pairs_whole_run.txt"]

@@ -10,7 +10,7 @@ nula = "atoms inside the same record (the same code, the same program, the same 
 kontrola = "This is a check of the gauge, not of the manuscript: the true programs `q1+next2+thread4+item`, `q1+opposite+find4+thread1+item`, `q1+opposite+find4+thread1+unit`, `q1+below+bench2+sign`, favourable and valid draws (`practical.py`), clean and with 4 % of scribe errors at F 0.1 / 0.3 / 0.5. Without registration (a probe)."
 skript = "scripts/bruteforcers/short_programs/null_power.py, atoms_fit_scan.py"
 commit = "3519cf8b"
-verdikt = "platí: v modelu bez výplně (F = 0) jsou programy vln 1–4 vyloučené, kandidáti floor byli šum; pravidlo floor je slepé vždy"
+verdikt = "holds: in the model without filler (F = 0) the programs of waves 1–4 are excluded, the floor candidates were noise; the floor rule is always blind"
 vysledek = "In RemoteFox's model without filler the programs of waves 1–4 are excluded: a true program (a fixed piece per letter, with errors and without) has against `atoms` dW +0.25 to +0.60, the manuscript in none of the 57,978 records more than +0.158. A true program has against the nulls `words` and `dealt` only +6 to +525 bits (z of the family ~1.5), floor would not select it; against `atoms` at F ≤ 0.1 dW +0.25 to +0.60 and dV +3,092 to +8,685, the manuscript (57,978 records of waves 1–4 without `any`) at most +0.158 and +2,217, in the band of the truth 0. At F 0.3 the truth is at the edge of the tail of the manuscript, at F 0.5 in it; waves 1–4 are thus a \"no\" only for a cipher with little filler (F ≤ ~0.2)."
 fakta = ["I281"]
 soubory = ["plant_shape_run.txt", "null_power_run.txt", "null_power_f03_run.txt", "null_power_f05_run.txt", "atoms_fit_scan_run.txt"]

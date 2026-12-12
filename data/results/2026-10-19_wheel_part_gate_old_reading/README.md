@@ -13,7 +13,7 @@ kontrola = "a plant: the manuscript's own parts re-enciphered by a machine that 
 skript = "scripts/archive/analysis/wheel_part_gate.py"
 skripty = ["scripts/archive/analysis/wheel_part_gate.py"]
 commit = "e3111cad"
-verdikt = "ne"
+verdikt = "no"
 vysledek = "no. The whole wheel covers words A 0.334 / 0.336 / 0.485 (exact / canon / pairs) at null 0.359 / 0.365 / 0.523 (±0.05 to 0.08), B 0.363 / 0.363 / 0.433 at null 0.402 / 0.406 / 0.477, that is under the null; check 1.000, with 5% noised glyphs 0.857 to 0.910. By bins (wheel, canon): starts 4 of 6 types (`q`, `qo` missing), tokens 0.812 A / 0.673 B; cores types 0.032 / 0.026, tokens 0.431 / 0.601 only thanks to the one-sign `k`, `ch`=`sh` (null 0.448 / 0.615); endings types 0.333, tokens 0.512 / 0.527 (pairs 0.880 / 0.689); the wheel does not carry `kee` (`ckh`, `kch`; 1,206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, endings `edy`, `eey`, `ey`. The only ring above the null is 3 (A 0.277 against 0.151, z 2.2; pairs 0.345, z 2.8; B z 1.6), weak."
 zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Word parts from the items of the wheel: the wheel does not write more than a shuffled wheel (I137)"
 fakta = []

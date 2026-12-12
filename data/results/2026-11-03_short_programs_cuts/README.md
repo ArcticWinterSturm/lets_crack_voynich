@@ -10,7 +10,7 @@ nula = "None: a count of what the rule can write; free cuts (thread, free) along
 kontrola = "Whole items over all pieces of the wheel 0.614 = 61.4 % from the README of the cracker (agrees). Practical test: 12 plants of the program of the gate with a fixed cut unit, afterx, last2, favourable and valid draw, without scribe errors."
 skript = "scripts/bruteforcers/short_programs/cut_families.py"
 commit = "5617b356"
-verdikt = "platí jako počet; zčásti jako čtení"
+verdikt = "holds as a count; partly as a reading"
 vysledek = "No fixed rule alone writes oil next to okain/qokain except the sign under the thread (sign), which composes a word sign by sign. Rules by the thread write many words: unit 95 %, wprev2 93 %, before 83 %; whole items 42 %. A cut driven by state 'first piece of the word from the beginning of the item to the thread, the rest sign under the thread' writes 97 % of words and with one setting oil, okain, qokain and qokaiin. Practical test: legible on the screen 10 of 12 plants (unit 4/4, afterx 4/4, last2 favourable 2/2, valid 0/2 with a legible true key). f58r has 2 pairs of neighbouring words differing only in e/i (ar/air, chal/cheal), 5 up to a distance of 3."
 fakta = ["I263", "I264"]
 soubory = ["coverage_run.txt", "list_run.txt", "cost_run.txt", "practical_cuts_run.txt", "practical_cuts_rows.jsonl", "ei_neighbours.tsv"]

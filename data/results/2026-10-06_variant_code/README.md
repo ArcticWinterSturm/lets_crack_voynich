@@ -9,7 +9,7 @@ co = "Is there a message in free forms when read without alignment?"
 otazka = "Is there a message in the free variants (k/t, ch/sh, ain/aiin, e/ee), read without any alignment?"
 mira = "The stream of a variant over the words that have it, in reading order inside the page; plug-in H(bit | k bits before) for k up to ORDER; gain(k) = H(bit | 1 before) - H(bit | k before)."
 nula = "(a) chains of the first order (the inertia of the hand, FAKTA B3) with the transitions of each page; pages with few bits use the transitions of the hand. (b) The bits of every line in random order: what the make-up of the line gives (a line has its own share of t, of aiin) without any order."
-kontrola = "nezapsáno"
+kontrola = "not written"
 skript = "scripts/archive/analysis/variant_code.py"
 skripty = ["scripts/archive/analysis/variant_code.py"]
 commit = "bf736773"

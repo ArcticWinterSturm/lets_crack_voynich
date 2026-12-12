@@ -9,7 +9,7 @@ co = "Is the class of a word a step on a wheel whose position on the page is not
 otazka = "Is a class of the word a step on a wheel whose position (the last letter written) stays hidden?"
 mira = "Plug-in entropies of the stream of classes inside lines, the first and the last word of the line left out, all on the same places: I1 = H0 - H1, I2 = H1 - H2."
 nula = "(a) chains of the first order with the transitions of the stream and the lengths of its lines: what I2 the plug-in shows when nothing of the second order is there; the excess of the text over them is the measure. (b) The words of every line in random order: the same excess when only the make-up of the line is left (the colour of the line, the echo), no order."
-kontrola = "nezapsáno"
+kontrola = "not written"
 skript = "scripts/archive/analysis/hidden_wheel.py"
 skripty = ["scripts/archive/analysis/hidden_wheel.py"]
 commit = "bf736773"

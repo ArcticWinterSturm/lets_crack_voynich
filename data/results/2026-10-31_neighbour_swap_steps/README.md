@@ -12,7 +12,7 @@ kontrola = "Plant on manuscript words shuffled by seam_shuffle per page, in 1.2 
 skript = "scripts/analysis/slovo/neighbour_swap_steps.py"
 skripty = ["scripts/analysis/slovo/neighbour_swap_steps.py"]
 commit = "3083e78f"
-verdikt = "ne"
+verdikt = "no"
 vysledek = "no: swaps between similar neighbours do not sit on a fixed step along the row of the wheel. The coherence along the row is LOWER for neighbours than for non-neighbouring similar pairs of the same page (κ 0.028 against 0.046, z −2.12, in the salts −1.41 to −2.05; rs_hook −2.03, bench=unit −2.61, ZL −2.17), t → k 71 against 88.6 in the null (a); the check passed with margin (POS z of κ +11.4, quarter strength +4.9; NEG −1.93). There are more similar neighbours than after shuffling the page (1,899 against 1,609, z +10.1), but only a little more than after shuffling within a line (1,849, z +1.7): similarity is a matter of the line, not of neighbourhood."
 fakta = []
 soubory = ["neighbour_swap_steps_run.txt", "neighbour_swap_steps_rs_hook_run.txt", "neighbour_swap_steps_bench_unit_run.txt", "neighbour_swap_steps_zl_run.txt", "neighbour_swap_steps_salts.txt"]
