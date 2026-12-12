@@ -1,0 +1,59 @@
+hand 2 all | K latin across pairs share 0.9 top 128 ljoint nofirst | seed 1 | read elsewhere: f57r+f88v>f66r
+
+== manuscript, the key of hand 2 all on f57r+f88v>f66r
+f57r.3  qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+        · · · cu · · · ·
+        ???cu????
+f57r.4  dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+        · · · · · · · · pe
+        ????????pe
+f57r.5  qokcho daiin cheeodam
+        · ta ·
+        ?ta?
+f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+         · · · pi de i mi de ·
+         ???pideimide?
+f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+         · · · · · · · ri ne
+         ???????rine
+f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+         rum mu re ri · · · ca · · me
+         rummureri???ca??me
+f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+         · · · ci cum · de ·
+         ???cicum?de?
+f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+         · · · · te · · ·
+         ????te???
+f66r.56  dsheol okaiin sheodaiin
+         · mo ·
+         ?mo?
+
+== null seam, draw 0: its key on f57r+f88v>f66r
+f57r.3  qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+        · · · ra · · · ·
+        ???ra????
+f57r.4  dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+        · · · · · · · · mi
+        ????????mi
+f57r.5  qokcho daiin cheeodam
+        · tu ·
+        ?tu?
+f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+         · · · po so li de so ·
+         ???posolideso?
+f66r.52  ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+         · · · · · · · i a
+         ???????ia
+f66r.53  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+         su ta te i · · · ri · · o
+         sutatei???ri??o
+f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+         · · · te os · so ·
+         ???teos?so?
+f66r.55  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+         · · · · no · · ·
+         ????no???
+f66r.56  dsheol okaiin sheodaiin
+         · su ·
+         ?su?

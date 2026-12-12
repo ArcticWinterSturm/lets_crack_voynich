@@ -1,0 +1,137 @@
+hand 2 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 1
+
+== manuscript
+f26v.2  saraiir chekedy qokedy otedy sar y etedy qokedy or aihe alys chedy
+        · · si to do ti · si a · · i
+        ??sitodoti?sia??i
+f26v.3  pchdar opar dar cheeol ofchdy otedy c?hdy odar chedy ytedy okchdy g
+        · · ci · · to · · i dis · ·
+        ??ci??to??idis??
+f26v.4  yckheody qokedy deey sal dy okedor or cheos oraiin okeo chekaiin
+        · si · me se · a · gra · ·
+        ?si?mese?a?gra??
+f26v.5  deeol cheody qoteedy qokody qotedy qotedy opchedy ofchy chs ar
+        · o di · si si · · · re
+        ?odi?sisi???re
+f76v.2  sshedy keedy cholkeeey otedor okor shedy chedy qokeedy oly shey qoyky
+        · set · · · a i ta e e ·
+        ?set???aitaee?
+f76v.3  dchedy qokeedy oteedy chedaiin chey qokeedy olkedy ror oteedy okal
+        con ta ba du o ta tin · ba ca
+        contabaduotatin?baca
+f76v.4  salkeey sor shecthy daiin okor chpchedy cpchy oty ol or otchy r al chl
+        · pi mus ti · · · tes u a li ru mo an
+        ?pimusti???tesualirumoan
+f76v.5  s otain okain chcthedy qoteed y kedy okedy chedy otedy teyteg
+        tu pe re · · ti sa la i to ·
+        tupere??tisalaito?
+f86v3.2  rain ychedy qoeeey otair cheody ytain qy kaiin
+         su so · · o cer · sis
+         suso??ocer?sis
+f86v3.3  taiin ytaiin ytaiin ytaiin or ar ytas am
+         nes tis tis tis a re · mes
+         nestististisare?mes
+f86v3.4  ykaiin qoeedy qar aiin yteeey ar aiin ar am
+         sunt · · e · re e re mes
+         sunt??e?reeremes
+f86v3.5  ycheey qotaiin chdy ypcheor ytain otain ytam
+         · le sa · cer pe ·
+         ?lesa?cerpe?
+f86v3.6  daiinls aiin chcthy ykaiin ykaiin chdar ar aiin
+         · e in sunt sunt gu re e
+         ?einsuntsuntguree
+
+== null seam, draw 0
+f26v.2  saraiir sar etedy qokedy or aihe alys qokedy otedy chekedy chedy y
+        · do · di ta · · di to · a se
+        ?do?dita??dito?ase
+f26v.6  chey cheeky dar keody shedy cheky or dar chedy sches yteedy toeedy
+        o tus sa · i pi ta sa a · · ·
+        otussa?ipitasaa???
+f26v.5  qokody opchedy ofchy qoteedy chs deeol cheody qotedy qotedy ar
+        · · · tur · · mis no no ti
+        ???tur??misnonoti
+f26v.3  ytedy pchdar odar cheeol ofchdy c?hdy opar chedy g dar okchdy otedy
+        mi · · · · · · a · sa · to
+        mi??????a?sa?to
+f76v.4  salkeey or sor daiin cpchy otchy oty okor ol r al chpchedy chl shecthy
+        · ta u ri · cis sin · e ma bi · os set
+        ?tauri?cissin?emabi?osset
+f76v.28  keedy sheckhy cheol sheckhy qokedy chedy saiin l l chey sair
+         met o la o di a ru cu cu o ad
+         metolaodiarucucuoad
+f76v.9  chey sheor r ral cheey cheedy al
+        o it ma non li i bi
+        oitmanonliibi
+f76v.35  or chedy saiin chedy ol qoky qokeedy l chedy ychees al tol shedy l
+         ta a ru a e cum si cu a · bi ca i cu
+         taaruaecumsicua?bicaicu
+f86v3.2  rain otair kaiin ytain cheody qy qoeeey ychedy
+         pu · le mag mis · · et
+         pu?lemagmis??et
+f86v3.30  ytchey yteey daiin chdal cheey cheokaii? or
+          · mi ri ar li · ta
+          ?miriarli?ta
+f86v3.10  qotchedy qokedy qokaiin qotaiior ychey qokeey sheedy ykaiin qotchedar am olkeeey
+          · di u · at ne in et · i ·
+          ?diu?atneinet?i?
+f86v3.34  chedy yteey qokar am yteeo dy qokal
+          a mi ni i · re tu
+          aminii?retu
+f86v3.5  ytain ypcheor otain ytam ycheey chdy qotaiin
+         mag · le · · me ci
+         mag?le??meci
+
+== plant
+f26v.2  dy okar otain tchedy daiin chy qokol sheey checkhy qokchdy qoky daiin
+        te et per fa tu met cum so lu min na tu
+        teetperfatumetcumsoluminnatu
+        written: te et per fa tu met non so lu min na tu
+f26v.3  dal aiin cheedy qokal solkes otar aikeedy ytar chey qokaiin or olkeedy
+        ra li bus se · nu · coc ta ri i sun
+        ralibusse?nu?coctariisun
+        written: ra li bus se ti nu o lun ta ri i sun
+f26v.4  dar qokey okaiin ol qokchy chedy aiirchar sho chotal qoky daiin
+        de po su e rit cu · · · na tu
+        deposueritcu???natu
+        written: de po su e runt cu o din fans na tu
+f26v.5  otaiin kol oky o shedy qokedy qokar chey aiin qokain
+        sin min tel la ci o ne ta li u
+        sinmintellacionetaliu
+        written: sin cons tel la ci o ne ta li u
+f76v.2  okal qokar shedal ykain oty cthar qolkary ol o shedy shokain
+        mo ne go il tis · · e la ci ·
+        monegoiltis??elaci?
+        written: mo ne soc cul tis re u e la ci o
+f76v.3  ar sheol sshedy checkhy cthy dy or qokal daiin or
+        ni bu · lu · te i se tu i
+        nibu?lu?teisetui
+        written: ni bu sil lu dun te i se tu i
+f76v.4  sal okal al chetey checkhy qol qokedy sar okedy qotol chey chckhey kchdy dy
+        us mo di · lu si o nes di un ta ut sis te
+        usmodi?lusionesdiuntautsiste
+        written: us mo di il lu si o nes fi un ta ut prop te
+f76v.5  dchedy okedy dar aiin chey shdy chey ykchey l chedy ol
+        rin di de li ta tem ta · a cu e
+        rindidelitatemta?acue
+        written: rin fi de li ta tem ta li a cu e
+f86v3.2  chey aiin chedy qotar shol shy okaiin sheo
+         ta li cu an do sit su ·
+         talicuandositsu?
+         written: ta li cu an do sunt su bil
+f86v3.3  o shear oky o tar otedy aiiin okal
+         la pis tel la tum ce lum mo
+         lapistellatumcelummo
+         written: la ets tel la tum ce lum mo
+f86v3.4  qokain ol otal keey otey al cheedy oteeodam qoteeol
+         u e tur con gra di bus · ser
+         ueturcongradibus?ser
+         written: u e tur sub gra di bus so di
+f86v3.5  l shedy otedy aiin ain dym saraiir
+         a ci ce li to · ·
+         acicelito??
+         written: a ci ce li no ni i
+f86v3.6  ol l chedy ol or chdy qokol ar
+         e a cu e i set cum ni
+         eacueisetcumni
+         written: e a cu e i set non ni

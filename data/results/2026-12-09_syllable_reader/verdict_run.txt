@@ -1,0 +1,25 @@
+registration bab8c29005311fe48dcc2fde7686537294c35239a1140cd44e288775f5c17f27; 10 views; rule: a view READS a hand when, under both seeds, C, E3, E5 and G of the held-out pages stand above every one of the 20 draws of every null of its form (line, seam, band) and G is above g_floor; cleaned and raw text are views of their own
+g_floor 0.1252 (highest null draw of the gate -0.2646, highest unread plant 0.1252, lowest read plant 0.3249)
+view | seed | manuscript C E3 E5 G | draws under (C E3 E5 G), lowest over the nulls, of 20 | unread | plant C E3 E5 G | says
+hand 2 all | K latin across pairs share 0.9 top 128 ljoint nofirst | seed 1 | -3.591 0.442 0.036 -0.361 | 19 17 0 20 of 20 | 0.311 | -3.195 0.615 0.296 0.866 | does not read
+hand 2 all | K latin across pairs share 0.9 top 128 ljoint nofirst | seed 2 | -3.851 0.375 0.027 -0.390 | 0 1 0 20 of 20 | 0.311 | -3.234 0.615 0.297 0.858 | does not read
+hand 3 all | K latin across pairs share 0.9 top 128 ljoint nofirst | seed 1 | -3.596 0.383 0.036 -0.429 | 11 14 9 13 of 20 | 0.435 | -3.214 0.586 0.237 0.791 | does not read
+hand 3 all | K latin across pairs share 0.9 top 128 ljoint nofirst | seed 2 | -3.696 0.378 0.022 -0.421 | 1 12 0 16 of 20 | 0.435 | -3.233 0.589 0.236 0.790 | does not read
+hand 2 all | K latin across pairs share 0.99 top 128 ljoint nofirst | seed 1 | -3.734 0.434 0.042 -0.359 | 0 12 0 20 of 20 | 0.311 | -3.204 0.617 0.258 0.804 | does not read
+hand 2 all | K latin across pairs share 0.99 top 128 ljoint nofirst | seed 2 | -3.664 0.404 0.053 -0.373 | 5 1 8 19 of 20 | 0.311 | -3.225 0.629 0.282 0.853 | does not read
+hand 3 all | K latin across pairs share 0.99 top 128 ljoint nofirst | seed 1 | -3.587 0.395 0.043 -0.395 | 9 16 12 16 of 20 | 0.435 | -3.224 0.577 0.226 0.811 | does not read
+hand 3 all | K latin across pairs share 0.99 top 128 ljoint nofirst | seed 2 | -3.603 0.398 0.053 -0.365 | 9 16 19 19 of 20 | 0.435 | -3.244 0.591 0.231 0.798 | does not read
+hand 2 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 1 | -3.687 0.479 0.062 -0.565 | 12 19 11 18 of 20 | 0.225 | -3.192 0.684 0.352 0.884 | does not read
+hand 2 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 2 | -3.684 0.435 0.049 -0.546 | 6 2 1 20 of 20 | 0.225 | -3.208 0.667 0.332 0.922 | does not read
+hand 3 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 1 | -3.592 0.429 0.047 -0.633 | 20 11 5 16 of 20 | 0.332 | -3.214 0.602 0.248 0.735 | does not read
+hand 3 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 2 | -3.608 0.462 0.068 -0.722 | 11 19 20 3 of 20 | 0.332 | -3.235 0.613 0.258 0.794 | does not read
+hand 2 all | K latin words pairs share 0.99 top 128 ljoint nofirst | seed 1 | -3.637 0.468 0.042 -0.436 | 6 18 1 17 of 20 | 0.311 | -3.186 0.635 0.286 0.862 | does not read
+hand 2 all | K latin words pairs share 0.99 top 128 ljoint nofirst | seed 2 | -3.631 0.471 0.061 -0.396 | 6 14 17 20 of 20 | 0.311 | -3.197 0.646 0.295 0.748 | does not read
+hand 3 all | K latin words pairs share 0.99 top 128 ljoint nofirst | seed 1 | -3.542 0.415 0.042 -0.416 | 14 8 12 15 of 20 | 0.435 | -3.206 0.626 0.256 0.828 | does not read
+hand 3 all | K latin words pairs share 0.99 top 128 ljoint nofirst | seed 2 | -3.559 0.434 0.058 -0.387 | 9 16 19 20 of 20 | 0.435 | -3.209 0.596 0.240 0.752 | does not read
+hand 2 all | K latin across pairs share 0.9 top 128 raw | seed 1 | -3.511 0.417 0.052 -0.450 | 19 19 18 7 of 20 | 0.424 | -3.242 0.556 0.201 0.766 | does not read
+hand 2 all | K latin across pairs share 0.9 top 128 raw | seed 2 | -3.558 0.406 0.059 -0.407 | 16 16 20 17 of 20 | 0.424 | -3.227 0.574 0.234 0.753 | does not read
+hand 3 all | K latin across pairs share 0.9 top 128 raw | seed 1 | -3.679 0.294 0.034 -0.371 | 0 0 13 18 of 20 | 0.546 | -3.244 0.548 0.196 0.565 | does not read
+hand 3 all | K latin across pairs share 0.9 top 128 raw | seed 2 | -3.535 0.368 0.039 -0.384 | 17 17 17 16 of 20 | 0.546 | -3.251 0.516 0.167 0.575 | does not read
+views that read under both seeds: 0 of 10
+undecided (plant not read, not run on the manuscript): 84

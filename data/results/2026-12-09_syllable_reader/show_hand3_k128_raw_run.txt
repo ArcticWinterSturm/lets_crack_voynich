@@ -1,0 +1,140 @@
+hand 3 all | K latin across pairs share 0.9 top 128 raw | seed 1
+
+== manuscript
+f58v.1  tol shokchy opaiin opaiin chofaly ypar ypal opal opaldaiin
+        · · · · · · · · ·
+        ?????????
+f58v.2  dair or chhaiin tair y qotalody s aiin okeody qotair ar alor orky
+        pi di · · i · pe ci · · ti · ·
+        pidi??i?peci??ti??
+f58v.3  todal qotain sho?k??hy qokeol okey qokalchal daly ar aim
+        · te · · gi · · ti ·
+        ?te??gi??ti?
+f58v.4  or aiin okair y dair al qokal qokaiin qokaly okar olkaly okal
+        di ci · i pi e tin su · na · mi
+        dici?ipietinsu?na?mi
+f106r.1  pshdar shoefy yteedy shal korchy sheky otchedy okshed qotedy qoted yteeody
+         · · · · · · · · ris · ·
+         ????????ris??
+f106r.2  shedchy ytchedy chees otshes okcho chdy qokeedy ched chedy chedy qotar rod
+         · · · · · ce re · a a da ·
+         ?????cere?aada?
+f106r.3  dshes lchedy lkchedy ytchdy or cheos
+         · te · · di ·
+         ?te??di?
+f106r.4  pcheodair okchedy olkeeedy or arojy qopchdy sholfchdy cheeky lchedy qokam
+         · · · di · · · · te ·
+         ???di????te?
+f106r.5  ysheor aiin char okaiin qokeechy checkhy qokeod ar qokeo lkeo lchorom
+         · ci na ta · mo · ti · · ·
+         ?cinata?mo?ti???
+f115v.1  tchedor otchedy qotees ytain qoty qotar opolaiin qotdain ol raiin om
+         · · · · lu da · · si mi ·
+         ????luda??simi?
+f115v.2  ykeeochody qokeedy yteedy qokar qor chodaiin qokchdy chdar okchdy qokam
+         · re · re · · po · · ·
+         ?re?re??po???
+f115v.3  dsheol qokchedy qokshedy qotchey otaiin qotedy lkedain dalchdy okchedam
+         · non · · tu ris · · ·
+         ?non??turis???
+f115v.4  ykcheodain lkchedy otechdy qotar or al ytchedy lched otchd chokeedy
+         · · · da di e · · · ·
+         ???dadie????
+
+== null seam, draw 0
+f58v.34  tol okaly ar shockhy opchal sheo qofcheal keo aiphey dar
+         · · re · · · · · · le
+         ??re??????le
+f58v.1  shokchy opaiin ypar opaiin tol ypal chofaly opaldaiin opal
+        · · · · · · · · ·
+        ?????????
+f58v.21  odaiin dair otal qokal otam olalor qetair oi?y olain
+         tri ga a no fu · · · ·
+         trigaanofu????
+f58v.20  chhty ar qokeey okal otal tolain ykeain chkalarol ar chol
+         · re si na a · · · re sa
+         ?resinaa???resa
+f58v.25  ykal qokair or okeoly sheey qotain qokeol okeor tas qokaly
+         · · ta · ni nu · · · ·
+         ??ta?ninu????
+f106r.1  pshdar korchy okshed qoted yteedy sheky qotedy otchedy yteeody shal shoefy
+         · · · · · · no · · · ·
+         ??????no????
+f106r.33  sheody chody okaly ycheol qokaiin ar chokaiin akair aiir
+          mor men · · ne re · · ·
+          mormen??nere???
+f106r.2  ytchedy okcho ched rod chees qotar otshes shedchy chdy qokeedy chedy chedy
+         · · · · · na · · sa ci e e
+         ?????na??saciee
+f106r.36  sheodal shdy psheodalo qotedy dar okalal otaiin qotes shedy aiin
+          · · · no le · a · i ti
+          ???nole?a?iti
+f115v.1  tchedor qotees ytain ol raiin om qotar opolaiin qotdain otchedy qoty
+         · · · se li · na · · · do
+         ???seli?na???do
+f115v.2  okchdy qokchdy ykeeochody chodaiin qokar qor yteedy qokeedy qokam chdar
+         · co · · te · · ci · ·
+         ?co??te??ci??
+f115v.26  qokar qolkeedy chokedy dcheedy ar kchedy lcheey qokeeeos al ror dol
+          te · · · re · · · a · ·
+          te???re???a??
+f115v.10  okaiin chedy sho dalchedy saiin sheody oteeo
+          u e tem · pu mor ·
+          uetem?pumor?
+f115v.15  qotain r chl saiin rcheey lr ar chol rodam qokain chdain qoteey
+          nu ra · pu · · re sa · u · ·
+          nura?pu??resa?u??
+
+== plant
+f58v.1  y al qokeey cheam chedy polor lkeey air pychdar
+        re i a · cu · bus con ·
+        reia?cu?buscon?
+        written: re i a li cu i us con tin
+f58v.2  chkaiin airaly lkain oteey cheoteey cheey ocheey tchedol fchocthor okcheeo qokaiin qokey daiin
+        · · sin na · ra · · · · li nu o
+        ??sinna?ra????linuo
+        written: gen ti sin na tu ra li bu su e li nu o
+f58v.3  otor qokeedy shoor qotar sheol dychy shkaiin chedy qokeeey
+        · ta · um non · · cu ·
+        ?ta?umnon??cu?
+        written: lun ta ri is non di cunt cu od
+f58v.4  okeey shey cheor dalshy otees pdal air r okor otar oteeylshedy qokeeey
+        de ne ces · · · con tin · set · ·
+        deneces???contin?set??
+        written: de ne ces si ta te con tin get set cu od
+f106r.1  lcheam otal ol aloal sar chcthy oteey olchdy qokolky okal yteeeody
+         · mi u · an tem na · · me ·
+         ?miu?antemna??me?
+         written: te mi u u an tem na tu ra me tu
+f106r.2  okam chckhy otchedy chey otar olkain chal shody chal otar sheol aly
+         · tur dic ti set · la · la set non ·
+         ?turdictiset?la?lasetnon?
+         written: tun tur dic ti set fac tis cer tis set non car
+f106r.3  otal okolchy am dalchedy okedy ycheey
+         mi · am · gi ·
+         mi?am?gi?
+         written: mi ni bus ma gi cis
+f106r.4  shey pokeey chlar ytshedy qotaiin o otar qokain dair qodaiin
+         ne · · · po rum set se cun ·
+         ne???porumsetsecun?
+         written: ne cu e tu la rum set se cun dum
+f106r.5  otair ar chody qoteedy sheos dain okeedy qokal oteeey okey qokedy
+         gra ci as da · pi lo so · mus ca
+         graciasda?piloso?musca
+         written: gra ci am da tam pi lo so pis cir ca
+f115v.1  kain otairos o shedy kairy chedy cheot o okar tchedaiin oikey
+         sig · rum si · cu · rum no · ·
+         sig?rumsi?cu?rumno??
+         written: sig no rum si ne cu o rum no ti ci
+f115v.2  keodky sheol shdy qotedy yteedy oteey qokaiin qokeey lkaiin cheody
+         · non pra in · na li a i cor
+         ?nonprain?naliaicor
+         written: a non pos sunt mag na li a in tel
+f115v.3  alody okedy chedy opchedy shed lkeeody okeey qoky sheekeey
+         · gi cu ri · · de lu ·
+         ?gicuri??delu?
+         written: li gi cu es cri bit de lu na
+f115v.4  chckhaiin tchdaiin lchy qodaiin aifeey chalal cholkaiin dairal qokchdy ky
+         · · · · · · · · · ·
+         ??????????
+         written: ests ci en dum cu o dlu na est fri

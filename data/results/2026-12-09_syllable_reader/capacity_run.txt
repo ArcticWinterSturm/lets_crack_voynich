@@ -1,0 +1,44 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+
+LANGUAGES (17 letters of box.plaintext.folded17; training text of about 3 000 000 letters, the held-out text read)
+language cut      kinds  cover0.9 cover0.99 kept  letters/syll  unigram  bigram  order bits/syll  other
+latin    across    2122      210       640   640         2.15     7.38    6.04            1.35  0.011
+latin    words     1529      199       547   547         2.15     7.36    5.91            1.45  0.009
+italian  across    1345      125       428   428         2.01     6.79    6.14            0.65  0.012
+italian  words     1636      126       469   469         1.99     6.82    6.16            0.66  0.014
+
+MANUSCRIPT (learning = the 1st, 3rd, ... page; f57r+f88v>f66r: learning f57r and f88v)
+stretch                         clean           pages words kinds  H(word) once  stems edits | learn held  held seen>=1 >=3  stem>=3 edit>=3 | catalogue bits  order bits (latin across)
+hand 2                          raw                12  4481  1129     8.40  0.17   762    55 |  2409  2072        0.79 0.67     0.78    0.99 |           6926        3243
+hand 2                          ljoint nofirst     12  4367   759     7.51  0.10   498    54 |  2433  1934        0.87 0.76     0.85    0.98 |           4978        3275
+hand 3                          raw                12  5589  1925     9.47  0.24  1346    70 |  2772  2817        0.71 0.56     0.69    0.99 |          11382        3732
+hand 3                          ljoint nofirst     12  4179  1165     8.56  0.18   780    69 |  1999  2180        0.78 0.63     0.75    0.99 |           7019        2691
+f57r+f88v>f66r                  raw                 3   507   357     8.16  0.57   274    45 |   218   289        0.28 0.06     0.24    0.81 |           1594         293
+f57r+f88v>f66r                  ljoint nofirst      3   448   278     7.66  0.48   205    42 |   183   265        0.40 0.08     0.25    0.82 |           1286         246
+hand 2 all                      raw                46 10843  2447     9.13  0.15  1652    65 |  5583  5260        0.81 0.70     0.81    1.00 |          14570        7516
+hand 2 all                      ljoint nofirst     46 10162  1621     8.24  0.10  1048    64 |  5242  4920        0.87 0.78     0.87    1.00 |           9844        7057
+hand 3 all                      raw                31 11760  3330     9.88  0.20  2260    74 |  5948  5812        0.73 0.59     0.72    0.99 |          18457        8007
+hand 3 all                      ljoint nofirst     31  9343  2017     8.89  0.14  1313    74 |  4826  4517        0.79 0.68     0.80    0.99 |          11503        6497
+
+WORD BITS (plug-in entropy; a syllable sample as long as the cleaned stretch)
+stretch | as it is | ljoint | nofirst | ljoint nofirst | random cut of as many words (mean, low, high) | latin syllables | italian syllables
+hand 2 | 8.40 (4481 words) | 7.70 (523 cuts) | 8.22 | 7.51 (4367 words) | 8.45, 8.42, 8.47 | 7.06 | 6.49
+hand 3 | 9.47 (5589 words) | 9.00 (433 cuts) | 9.02 | 8.56 (4179 words) | 9.44, 9.42, 9.45 | 7.06 | 6.49
+hand 2 all | 9.13 (10843 words) | 8.49 (1004 cuts) | 8.88 | 8.24 (10162 words) | 9.10, 9.10, 9.12 | 7.17 | 6.54
+hand 3 all | 9.88 (11760 words) | 9.31 (960 cuts) | 9.45 | 8.89 (9343 words) | 9.80, 9.79, 9.81 | 7.15 | 6.54
+
+THE SAME NEIGHBOUR (share of the pairs of neighbours that are the same; the manuscript inside lines)
+latin syllables across: 0.0048 of 1293553
+latin syllables words: 0.0038 of 1293910
+italian syllables across: 0.0062 of 1087851
+italian syllables words: 0.0058 of 1099887
+hand 2 | raw: 0.0133 of 3980
+hand 2 | ljoint nofirst: 0.0183 of 3928
+hand 3 | raw: 0.0105 of 5028
+hand 3 | ljoint nofirst: 0.0130 of 3775
+f57r+f88v>f66r | raw: 0.0067 of 447
+f57r+f88v>f66r | ljoint nofirst: 0.0075 of 398
+hand 2 all | raw: 0.0103 of 9615
+hand 2 all | ljoint nofirst: 0.0138 of 9103
+hand 3 all | raw: 0.0078 of 10574
+hand 3 all | ljoint nofirst: 0.0111 of 8451

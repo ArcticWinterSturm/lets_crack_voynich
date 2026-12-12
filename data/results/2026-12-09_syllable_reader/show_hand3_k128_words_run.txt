@@ -1,0 +1,137 @@
+hand 3 all | K latin words pairs share 0.99 top 128 ljoint nofirst | seed 1
+
+== manuscript
+f58v.2  dair or chhaiin tair y qotal ody s aiin okeody qotair ar al or orky
+        tem et · · na so con cu i · · si re et ·
+        temet??nasoconcui??sireet?
+f58v.3  todal qotain sho?k??hy qokeol okey qokal chal daly ar aim
+        · it · · ga bi ut · si ·
+        ?it??gabiut?si?
+f58v.4  or aiin okair y dair al qokal qokaiin qokaly okar olkaly okal
+        et i · na tem re bi o · po · ne
+        eti?natemrebio?po?ne
+f58v.5  faiir ofas ar qotaiin sholy qotaiin yqokaly okal qokaly okaly
+        · · si is · is · ne · ·
+        ??siis?is?ne??
+f106r.2  shedchy ytchedy chees otshes okcho chdy qokeedy ched chedy chedy qotar rod
+         · · · · · tu e · u u dis ·
+         ?????tue?uudis?
+f106r.3  dshes l chedy lkchedy ytchdy or cheos
+         · a u · · et al
+         ?au??etal
+f106r.5  ysheor aiin char okaiin qokeechy checkhy qokeod ar qokeo lkeo l chorom
+         · i est ci · sis · si · · a ·
+         ?iestci?sis?si??a?
+f106r.6  shor sheor orkchsd otair or qokeeo raiin qokeeol chedy ol chedy qokeol qoky
+         · · · · et · mi · u e u · um
+         ????et?mi?ueu?um
+f115v.2  ykeeochody qokeedy yteedy qokar qor chodaiin qokchdy chdar okchdy qokam
+         · e · ra · · dum · · ·
+         ?e?ra??dum???
+f115v.3  dsheol qokchedy qokshedy qotchey otaiin qotedy lkedain dal chdy okchedam
+         · · · · ta · · sa tu ·
+         ????ta??satu?
+f115v.4  ykcheodain lkchedy otechdy qotar or al ytchedy l ched otchd chokeedy
+         · · · dis et re · a · · ·
+         ???disetre?a???
+f115v.5  dair cheky qoteey otar chl ol eed
+         tem · · ma cre e ·
+         tem??macree?
+f115v.7  dchedy tedy qokeey roiin shedy okor air cheoor olkchedy chotam
+         · · i · li · be · · ·
+         ??i?li?be???
+
+== null seam, draw 0
+f58v.21  dair oi?y al qetair or odaiin otal otam ain qokal ol ol
+         tan · ta · li gra ni sit us sa u u
+         tan?ta?ligranisitussauu
+f58v.25  okeor ykal or qokair qokeol tas qokaly sheey okeoly qotain
+         · · li · · · · tis · po
+         ??li????tis?po
+f58v.2  chhaiin tair y dair orky qotair aiin okeody ody s or or al qotal ar
+        · · de tan · · o · pi si li li ta id ti
+        ??detan??o?pisililitaidti
+f58v.24  qokal okor air ar ain daiin cham als daly qokal qokal cheal okam
+         sa · me ti us e · · · sa sa dam ·
+         sa?metiuse???sasadam?
+f106r.23  shecphy ychedy qokchy otedy qokedy qckhedy dar aror dair al
+          · · · ris ad · men · tan ta
+          ???risad?men?tanta
+f106r.25  chees chey l qokaiin o l shedy shear ykarain cheeo okain qokain soraiin
+          · i a e du a ne · · be te re ·
+          ?iaeduane??betere?
+f106r.2  otshes okcho rod chees ched ytchedy qotar chedy chdy chedy shedchy qokeedy
+         · · · · · · or cu co cu · e
+         ??????orcucocu?e
+f106r.19  cholkeeey ol cheey tal y okain qokeey qotchoraiin l shosaiin otchedy qokaiin
+          · u i · de te et · a · · e
+          ?ui?deteet?a??e
+f115v.4  ytchedy ykcheodain qotar ched or chokeedy l otchd otechdy al lkchedy
+         · · or · li · a · · ta ·
+         ??or?li?a??ta?
+f115v.33  qotchy l chcthy chdal chedy ychedal
+          · a fu · cu ·
+          ?afu?cu?
+f115v.2  ykeeochody qor chdar qokam okchdy chodaiin qokeedy qokchdy yteedy qokar
+         · · · · · · e oc · no
+         ??????eoc?no
+f115v.43  qokar lkshedy lkchdy ysheokaiin cheos qotchdal aky qokaiin
+          no · · · mor · · e
+          no???mor??e
+f115v.9  chdaiin l qotchy ychees chey cholkeedy lkchey chody ror chotain qotain
+         at a · · i · · rem · · po
+         ata??i??rem??po
+
+== plant
+f58v.2  qokedy okaiin aiin al dal olkeeol qotain shey dchedshey l chectham ol ar chear chedy
+        est de u i ca · sa rum · a · et cu od e
+        estdeuica?sarum?a?etcuode
+        written: est de u i ca u sa rum su a rum et cu od e
+f58v.3  chos otaiin or okaiin oeain rain sheal sheo okain ain
+        nim ni si de · · · · di na
+        nimniside????dina
+        written: rit ni si de us mu tet or di na
+f58v.4  otech chey qotar ain qocheo okeey aiin lkar aiin shety teey shedy
+        · o nem na · re u el u · · ta
+        ?onemna?reuelu??ta
+        written: ci o nem na tu re u el u o lun ta
+f58v.5  o okol dal chedy okeal aiin chey teey shedy chol
+        tis es ca e · u o · ta ri
+        tisescae?uo?tari
+        written: tis cir ca e nim u o lun ta ri
+f106r.2  chol chdaiin sykar or opary ytam yshor eey keody chockhy sheeod qotchkeey
+         ri fa · si · · · · · · · ·
+         rifa?si????????
+         written: ri fa mo si in stu di o in fec ti sunt
+f106r.3  okeol chs keechey s chol qotai? qokaiin
+         · · · po ri · in
+         ???pori?in
+         written: nos tris tem po ri bus in
+f106r.5  al chdy ol or otaraiin daiin sheey l daiin chedy qokeeedy shol
+         i is et si · li ter a li e · gi
+         iisetsi?literalie?gi
+         written: i is et si mi li ter a li e ma gi
+f106r.6  okar okchey chedar sheotal al oral otair qokeey l qoted chedy shaiin qokaiin
+         ce · tes · i · ac ci a · e · in
+         ce?tes?i?accia?e?in
+         written: ce ar tes ut i dro man ci a cu e fit in
+f115v.2  ysheey ycheo otain oteey dy lkair shsy kain rodam or
+         · · tur fi se · · nu · si
+         ??turfise??nu?si
+         written: o can tur fi se et co nu e si
+f115v.3  okey aiin al dain okar daiin ckhedy daiin taiin cheal
+         ru u i us ce li · li mus il
+         ruuiusceli?limusil
+         written: tas u i us ce li sci li cet stel
+f115v.4  dar sshey oteey qotain ykarain al l taiin qokeeal oteedy dal
+         la · fi sa · i a mus · con ca
+         la?fisa?iamus?conca
+         written: la rum fi sa rum i a cet in con ca
+f115v.5  aiin al chekaiiin y okar aror l
+         u i · te ce · a
+         ui?tece?a
+         written: u i ta te ce li a
+f115v.7  ar chedy keorain chodain chal okeorl chedy qokeedar okey keedal
+         cu e · · co · e · ru ·
+         cue??co?e?ru?
+         written: cu e i et co nu e si tas e

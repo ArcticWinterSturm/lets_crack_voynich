@@ -1,0 +1,91 @@
+plant.jsonl: 92 cells; read = C, E3, E5 and G above every draw of every null
+cell | C E3 E5 G | draws under (C E3 E5 G) of n | unread | back | found - planted bits/word | says
+hand 2 all | K latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.331 0.666 0.278 0.401 | 5 5 5 5 of 5 | 0.095 | 0.590 (0.65 of the read) | +1.079 (text) | not read
+hand 3 | S latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.731 0.482 0.067 -1.072 | 2 1 1 2 of 5 | 0.127 | 0.001 (0.00 of the read) | +0.499 (text) | not read
+hand 3 all | K latin across letters share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.458 0.436 0.051 -0.633 | 5 5 5 5 of 5 | 0.342 | 0.042 (0.06 of the read) | +0.303 (text) | not read
+hand 3 | S italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -4.027 0.456 0.080 -0.433 | 0 0 5 5 of 5 | 0.083 | 0.137 (0.15 of the read) | +0.506 (text) | not read
+hand 2 all | K latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.544 0.550 0.139 -0.207 | 5 5 5 5 of 5 | 0.096 | 0.185 (0.20 of the read) | +0.097 (text) | not read
+hand 3 | S latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.569 0.535 0.084 -0.951 | 5 5 5 5 of 5 | 0.089 | 0.127 (0.14 of the read) | +0.412 (text) | not read
+hand 3 all | K latin across letters share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.484 0.456 0.071 -0.755 | 5 5 5 5 of 5 | 0.265 | 0.141 (0.19 of the read) | +0.607 (text) | not read
+hand 3 | S latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.559 0.577 0.126 -0.837 | 5 5 5 5 of 5 | 0.083 | 0.008 (0.01 of the read) | -0.733 (search) | not read
+hand 2 all | K latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.579 0.530 0.104 -0.729 | 5 5 5 5 of 5 | 0.091 | 0.214 (0.24 of the read) | +1.128 (text) | not read
+hand 3 all | K latin across letters share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.471 0.419 0.042 -0.792 | 5 5 5 5 of 5 | 0.332 | 0.000 (0.00 of the read) | +0.326 (text) | not read
+hand 3 | K latin across pairs share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.494 0.489 0.082 -0.044 | 5 5 5 5 of 5 | 0.362 | 0.093 (0.15 of the read) | -0.059 (search) | not read
+hand 2 all | K italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.912 0.465 0.069 -0.266 | 5 3 5 5 of 5 | 0.103 | 0.189 (0.21 of the read) | +0.822 (text) | not read
+hand 3 all | S latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.580 0.552 0.097 -0.686 | 4 3 5 5 of 5 | 0.088 | 0.047 (0.05 of the read) | -0.873 (search) | not read
+hand 2 | K italian across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.805 0.432 0.043 0.125 | 5 3 1 5 of 5 | 0.213 | 0.134 (0.17 of the read) | +0.344 (text) | not read
+f57r+f88v>f66r | K latin across pairs share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.366 0.376 0.021 -0.418 | 5 5 3 5 of 5 | 0.562 | 0.000 (0.00 of the read) | +2.270 (text) | not read
+hand 2 all | K latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.320 0.674 0.319 0.564 | 5 5 5 5 of 5 | 0.090 | 0.663 (0.73 of the read) | +0.466 (text) | not read
+hand 3 | K latin across pairs share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.641 0.446 0.070 -0.282 | 2 4 4 5 of 5 | 0.286 | 0.179 (0.25 of the read) | +0.326 (text) | not read
+hand 2 all | K latin across pairs share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.212 0.599 0.270 0.763 | 5 5 5 5 of 5 | 0.274 | 0.640 (0.88 of the read) | +0.020 | stands on the draws there are
+hand 2 | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.658 0.582 0.135 -0.434 | 4 5 5 5 of 5 | 0.054 | 0.317 (0.34 of the read) | -0.461 (search) | not read
+f57r+f88v>f66r | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.508 0.429 0.034 -0.386 | 5 4 2 5 of 5 | 0.381 | 0.147 (0.24 of the read) | +0.982 (text) | not read
+hand 3 all | K latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.493 0.552 0.134 -0.264 | 5 5 5 5 of 5 | 0.137 | 0.251 (0.29 of the read) | +0.996 (text) | not read
+hand 2 | K latin across pairs share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.258 0.598 0.190 0.357 | 5 5 5 5 of 5 | 0.239 | 0.476 (0.63 of the read) | +0.121 (text) | not read
+hand 3 all | K latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.370 0.625 0.239 0.153 | 5 5 5 5 of 5 | 0.124 | 0.534 (0.61 of the read) | +0.640 (text) | not read
+hand 3 | K latin across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.491 0.485 0.096 -0.073 | 5 5 5 5 of 5 | 0.351 | 0.084 (0.13 of the read) | -0.177 (search) | not read
+hand 3 all | K latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.623 0.520 0.124 -0.504 | 5 5 5 5 of 5 | 0.131 | 0.030 (0.03 of the read) | +0.288 (text) | not read
+hand 2 | K latin across pairs share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.305 0.619 0.213 0.252 | 5 5 5 5 of 5 | 0.175 | 0.434 (0.53 of the read) | +0.463 (text) | not read
+hand 2 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.649 0.503 0.080 -0.564 | 3 1 2 5 of 5 | 0.129 | 0.018 (0.02 of the read) | -0.321 (search) | not read
+hand 3 all | K italian across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.838 0.352 0.034 0.258 | 2 4 4 5 of 5 | 0.355 | 0.245 (0.38 of the read) | +0.185 (text) | not read
+hand 2 | K latin across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.204 0.638 0.295 0.777 | 5 5 5 5 of 5 | 0.233 | 0.700 (0.91 of the read) | +0.067 | stands on the draws there are
+hand 2 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.538 0.560 0.110 -0.579 | 5 5 5 5 of 5 | 0.066 | 0.001 (0.00 of the read) | -0.673 (search) | not read
+hand 3 all | K latin words pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.206 0.626 0.256 0.828 | 5 5 5 5 of 5 | 0.355 | 0.608 (0.94 of the read) | +0.126 | stands on the draws there are
+hand 3 all | K italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.973 0.447 0.054 -0.451 | 1 1 1 5 of 5 | 0.137 | 0.228 (0.26 of the read) | +1.078 (text) | not read
+hand 2 | K latin across letters share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.458 0.494 0.074 -0.688 | 5 5 5 5 of 5 | 0.240 | 0.010 (0.01 of the read) | +0.464 (text) | not read
+hand 2 all | S latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.475 0.568 0.098 -1.013 | 5 5 4 5 of 5 | 0.054 | 0.083 (0.09 of the read) | +0.323 (text) | not read
+hand 3 | K latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.574 0.500 0.096 -0.640 | 5 5 5 5 of 5 | 0.180 | 0.053 (0.06 of the read) | +1.087 (text) | not read
+hand 2 | K latin across letters share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.488 0.519 0.100 -0.908 | 5 5 5 5 of 5 | 0.177 | 0.021 (0.03 of the read) | +0.782 (text) | not read
+hand 2 all | S italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.926 0.474 0.083 -0.314 | 1 0 1 5 of 5 | 0.044 | 0.018 (0.02 of the read) | -0.152 (search) | not read
+hand 3 | K latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.616 0.534 0.084 -0.647 | 5 5 4 5 of 5 | 0.179 | 0.054 (0.07 of the read) | +0.548 (text) | not read
+hand 2 | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.261 0.635 0.235 0.257 | 5 5 5 5 of 5 | 0.073 | 0.739 (0.80 of the read) | +0.364 | stands on the draws there are
+hand 2 | K latin across letters share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.539 0.434 0.085 -0.763 | 5 5 5 5 of 5 | 0.241 | 0.003 (0.00 of the read) | +0.444 (text) | not read
+hand 2 all | K italian across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.781 0.414 0.053 0.177 | 5 5 5 5 of 5 | 0.262 | 0.246 (0.33 of the read) | +0.074 (text) | not read
+hand 2 | K latin across pairs share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.213 0.650 0.331 0.704 | 5 5 5 5 of 5 | 0.167 | 0.707 (0.85 of the read) | +0.266 | stands on the draws there are
+hand 3 | K latin across letters share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.518 0.402 0.038 -0.577 | 5 5 4 5 of 5 | 0.368 | 0.007 (0.01 of the read) | +0.615 (text) | not read
+hand 2 all | S latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.524 0.553 0.076 -0.989 | 5 4 1 5 of 5 | 0.080 | 0.000 (0.00 of the read) | +0.257 (text) | not read
+hand 2 | S latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.625 0.536 0.082 -0.830 | 5 5 4 5 of 5 | 0.070 | 0.118 (0.13 of the read) | +0.311 (text) | not read
+hand 2 | K latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.372 0.638 0.197 0.081 | 5 5 5 5 of 5 | 0.101 | 0.478 (0.53 of the read) | +1.067 (text) | not read
+hand 2 all | S latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.927 0.472 0.090 -0.524 | 0 0 2 5 of 5 | 0.058 | 0.234 (0.25 of the read) | -0.557 (search) | not read
+hand 2 | S latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.624 0.598 0.136 -0.669 | 2 5 5 5 of 5 | 0.086 | 0.029 (0.03 of the read) | -0.540 (search) | not read
+hand 3 | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.612 0.570 0.110 -0.607 | 5 5 5 5 of 5 | 0.081 | 0.007 (0.01 of the read) | -0.430 (search) | not read
+hand 2 all | K latin across letters share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.546 0.489 0.071 -0.908 | 0 0 0 0 of 0 | 0.189 | 0.139 (0.17 of the read) | +0.393 (text) | not read
+hand 3 | K latin across letters share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.594 0.447 0.049 -0.969 | 5 5 3 5 of 5 | 0.279 | 0.028 (0.04 of the read) | +0.884 (text) | not read
+hand 3 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.688 0.497 0.071 -0.543 | 1 1 2 5 of 5 | 0.123 | 0.037 (0.04 of the read) | -0.265 (search) | not read
+hand 2 | K latin words pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.335 0.632 0.232 0.365 | 5 5 5 5 of 5 | 0.093 | 0.537 (0.59 of the read) | +0.448 (text) | not read
+hand 3 all | S italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.879 0.482 0.082 -0.374 | 2 0 2 5 of 5 | 0.066 | 0.038 (0.04 of the read) | +0.245 (text) | not read
+hand 3 | K italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.946 0.394 0.050 -0.588 | 1 1 1 5 of 5 | 0.198 | 0.118 (0.15 of the read) | +1.369 (text) | not read
+hand 3 | K latin words pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.433 0.432 0.055 0.064 | 5 4 4 5 of 5 | 0.386 | 0.167 (0.27 of the read) | -0.061 (search) | not read
+hand 3 all | K latin across pairs share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.223 0.614 0.291 0.892 | 5 5 5 5 of 5 | 0.275 | 0.663 (0.91 of the read) | +0.139 | stands on the draws there are
+hand 3 | K latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.673 0.480 0.073 -1.019 | 5 5 5 5 of 5 | 0.176 | 0.063 (0.08 of the read) | +1.331 (text) | not read
+hand 3 all | K latin across pairs share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.277 0.585 0.210 0.645 | 5 5 5 5 of 5 | 0.341 | 0.539 (0.82 of the read) | +0.016 | stands on the draws there are
+hand 2 all | K latin across pairs share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.240 0.664 0.314 0.838 | 5 5 5 5 of 5 | 0.183 | 0.674 (0.82 of the read) | +0.405 | stands on the draws there are
+hand 3 all | K latin across pairs share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.224 0.606 0.249 0.709 | 5 5 5 5 of 5 | 0.270 | 0.616 (0.84 of the read) | +0.408 | stands on the draws there are
+hand 2 all | K latin across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.482 0.495 0.099 0.052 | 5 5 5 5 of 5 | 0.271 | 0.099 (0.14 of the read) | -0.502 (search) | not read
+hand 2 | S latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.708 0.552 0.081 -1.042 | 4 3 3 4 of 5 | 0.052 | 0.008 (0.01 of the read) | +0.167 (text) | not read
+hand 3 all | K latin across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.228 0.572 0.214 0.756 | 5 5 5 5 of 5 | 0.351 | 0.605 (0.93 of the read) | +0.041 | stands on the draws there are
+hand 2 all | K latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.570 0.517 0.086 -1.056 | 5 5 5 5 of 5 | 0.096 | 0.137 (0.15 of the read) | +0.798 (text) | not read
+hand 2 all | K latin across pairs share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.518 0.516 0.113 -0.043 | 5 5 5 5 of 5 | 0.190 | 0.058 (0.07 of the read) | -0.543 (search) | not read
+hand 2 | S italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.918 0.495 0.078 -0.500 | 1 1 0 5 of 5 | 0.051 | 0.145 (0.15 of the read) | +0.137 (text) | not read
+hand 2 all | K latin across letters share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.454 0.488 0.063 -0.541 | 5 5 5 5 of 5 | 0.271 | 0.055 (0.08 of the read) | +0.160 (text) | not read
+hand 2 all | K latin across letters share 0.9 top 256 ljoint nofirst | plant | seed 1 | -3.467 0.499 0.082 -0.853 | 5 5 5 5 of 5 | 0.182 | 0.142 (0.17 of the read) | +0.513 (text) | not read
+hand 3 | K latin across pairs share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.543 0.491 0.094 -0.255 | 5 5 5 5 of 5 | 0.275 | 0.136 (0.19 of the read) | -0.013 (search) | not read
+hand 3 | K latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.699 0.473 0.079 -1.242 | 5 5 5 4 of 5 | 0.175 | 0.041 (0.05 of the read) | +1.142 (text) | not read
+hand 2 all | K latin across letters share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.513 0.452 0.065 -0.730 | 5 5 5 5 of 5 | 0.267 | 0.014 (0.02 of the read) | +0.212 (text) | not read
+hand 3 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.751 0.572 0.099 -0.729 | 3 5 5 5 of 5 | 0.077 | 0.015 (0.02 of the read) | -0.669 (search) | not read
+hand 3 all | K latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.630 0.501 0.087 -1.124 | 5 5 5 5 of 5 | 0.140 | 0.035 (0.04 of the read) | +0.946 (text) | not read
+hand 3 all | S latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.648 0.524 0.076 -1.023 | 5 5 1 5 of 5 | 0.070 | 0.005 (0.01 of the read) | +0.226 (text) | not read
+f57r+f88v>f66r | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.617 0.276 0.031 -0.365 | 2 0 1 5 of 5 | 0.374 | 0.087 (0.14 of the read) | +0.408 (text) | not read
+hand 2 all | K latin words pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.186 0.635 0.286 0.862 | 5 5 5 5 of 5 | 0.289 | 0.680 (0.96 of the read) | +0.067 | stands on the draws there are
+hand 3 all | K latin across letters share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.520 0.471 0.070 -0.793 | 0 0 0 0 of 0 | 0.274 | 0.122 (0.17 of the read) | +0.447 (text) | not read
+f57r+f88v>f66r | K latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.567 0.516 0.064 -0.271 | 2 5 3 5 of 5 | 0.472 | 0.000 (0.00 of the read) | +1.572 (text) | not read
+hand 2 | K latin across letters share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.564 0.488 0.075 -0.938 | 5 5 5 5 of 5 | 0.168 | 0.093 (0.11 of the read) | +0.621 (text) | not read
+hand 3 | K latin across letters share 0.99 top 256 ljoint nofirst | plant | seed 1 | -3.589 0.426 0.062 -0.946 | 5 5 5 5 of 5 | 0.283 | 0.017 (0.02 of the read) | +0.749 (text) | not read
+hand 2 | K latin words pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.275 0.599 0.193 0.522 | 5 5 5 5 of 5 | 0.238 | 0.393 (0.51 of the read) | -0.054 (search) | not read
+hand 2 | K latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.410 0.566 0.196 0.008 | 5 5 5 5 of 5 | 0.101 | 0.441 (0.49 of the read) | +0.396 (text) | not read
+hand 3 | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.526 0.553 0.082 -0.393 | 5 5 4 5 of 5 | 0.145 | 0.101 (0.12 of the read) | -0.013 (search) | not read
+hand 3 | K latin across letters share 0.9 top 128 ljoint nofirst | plant | seed 1 | -3.519 0.392 0.045 -0.633 | 5 2 4 5 of 5 | 0.373 | 0.000 (0.00 of the read) | +0.562 (text) | not read
+hand 3 | K italian across pairs share 0.99 top 128 ljoint nofirst | plant | seed 1 | -3.820 0.340 0.049 0.001 | 2 1 5 5 of 5 | 0.359 | 0.165 (0.26 of the read) | +0.455 (text) | not read
+hand 2 | K latin across letters share 0.99 ljoint nofirst | plant | seed 1 | -3.676 0.491 0.072 -1.406 | 5 5 5 3 of 5 | 0.109 | 0.017 (0.02 of the read) | +0.848 (text) | not read
+hand 2 | K latin across letters share 0.9 ljoint nofirst | plant | seed 1 | -3.602 0.561 0.097 -1.170 | 5 5 5 5 of 5 | 0.095 | 0.009 (0.01 of the read) | +1.206 (text) | not read
+hand 2 | K italian across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.986 0.452 0.048 -0.089 | 0 3 0 5 of 5 | 0.110 | 0.289 (0.32 of the read) | +0.985 (text) | not read

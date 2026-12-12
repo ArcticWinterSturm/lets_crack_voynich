@@ -1,0 +1,137 @@
+hand 3 all | K latin across pairs share 0.9 top 256 ljoint nofirst | seed 1
+
+== manuscript
+f58v.2  dair or chhaiin tair y qotal ody s aiin okeody qotair ar al or orky
+        lu ni · gi li rum tem ri o · · de a ni ·
+        luni?gilirumtemrio??deani?
+f58v.3  todal qotain sho?k??hy qokeol okey qokal chal daly ar aim
+        · ra · tan pro mo di · de ·
+        ?ra?tanpromodi?de?
+f58v.4  or aiin okair y dair al qokal qokaiin qokaly okar olkaly okal
+        ni o pri li lu a mo tu cis pe · su
+        nioprililuamotucispe?su
+f58v.5  faiir ofas ar qotaiin sholy qotaiin yqokaly okal qokaly okaly
+        · · de tur · tur · su cis rin
+        ??detur?tur?sucisrin
+f106r.2  shedchy ytchedy chees otshes okcho chdy qokeedy ched chedy chedy qotar rod
+         · · al · · e te mo e e pu ·
+         ??al??etemoeepu?
+f106r.3  dshes l chedy lkchedy ytchdy or cheos
+         · u e · · ni lo
+         ?ue??nilo
+f106r.5  ysheor aiin char okaiin qokeechy checkhy qokeod ar qokeo lkeo l chorom
+         · o ce na · mor · de · · u ·
+         ?ocena?mor?de??u?
+f106r.6  shor sheor orkchsd otair or qokeeo raiin qokeeol chedy ol chedy qokeol qoky
+         · nem · res ni fo ma · e ti e tan us
+         ?nem?resnifoma?etietanus
+f115v.2  ykeeochody qokeedy yteedy qokar qor chodaiin qokchdy chdar okchdy qokam
+         · te · ro cun be tra · · tas
+         ?te?rocunbetra??tas
+f115v.3  dsheol qokchedy qokshedy qotchey otaiin qotedy lkedain dal chdy okchedam
+         · ten · · ne ut · no e ·
+         ?ten??neut?noe?
+f115v.4  ykcheodain lkchedy otechdy qotar or al ytchedy l ched otchd chokeedy
+         · · · pu ni a · u mo · ·
+         ???punia?umo??
+f115v.5  dair cheky qoteey otar chl ol eed
+         lu san cen to i ti ·
+         lusancentoiti?
+f115v.7  dchedy tedy qokeey roiin shedy okor air cheoor olkchedy chotam
+         · tre ta · si · re · · ·
+         ?treta?si?re???
+
+== null seam, draw 0
+f58v.4  dair or aiin okair qokaiin okar olkaly y al qokaly qokal okal
+        fi ma e sed sa mo · cu te sun ce pi
+        fimaesedsamo?cutesuncepi
+f58v.11  chodaiin qokair y ykaiin tor okaiir otals shol dory tchol or
+         tus sic cu mes · · · li · · ma
+         tussiccumes???li??ma
+f58v.2  tair okeody ar chhaiin ody or s qotair dair or y aiin al qotal orky
+        po · i · en ma cu · fi ma cu e te po ·
+        po?i?enmacu?fimacuetepo?
+f58v.30  ykey sheky qokal dam okain okar daiin ol sheoikhy qokeey
+         · · ce man li mo o u · na
+         ??cemanlimoou?na
+f106r.40  shedy dy chey sheedy shaiin okaiin aiin ar lkaiin sheey qokal chdal
+          de tu ri tes · si e i am ne ce er
+          deturites?sieiamneceer
+f106r.7  ychedy ched cheees qoiin qokam qokor ol sheol
+         · les · · ci bus u lu
+         ?les??cibusulu
+f106r.3  cheos dshes or chedy ytchdy lkchedy l
+         ga · ma ti · · a
+         ga?mati??a
+f106r.43  otaras sheol daiin otedy al taiin chekal daiiral cheor okar qokain
+          · lu o i te e · · ru mo se
+          ?luoitee??rumose
+f106r.25  o l qokain chey cheeo shear chees ykarain soraiin okain l shedy qokaiin
+          cu a se ri lu fa cu · · li a de sa
+          cuaserilufacu??liadesa
+f115v.28  y chedy l chey or chdy cho chedy l chol
+          cu ti a ri ma tur dam ti a i
+          cutiarimaturdamtiai
+f115v.44  qokchey qokchey l sheey chedy oty ototar qokey ral rchos
+          en en a ne ti bi · ta · ·
+          enenanetibi?ta??
+f115v.2  yteedy qor chdar qokam qokar ykeeochody chodaiin qokchdy qokeedy okchdy
+         · nu · ci no · tus od di ·
+         ?nu?cino?tusoddi?
+f115v.16  qokar sheo rokeedy ar qoteol kar lkechdy lko d dain l y qokey oteey
+          no cu · i · bi · · · me a cu ta ni
+          nocu?i?bi???meacutani
+
+== plant
+f58v.2  soin chol ctholy al oteey qokaiin dy r otain ol dain saiin chckhal or dchedshey
+        · de · i ne u sa rum su a ru met · o ·
+        ?de?ineusarumsuarumet?o?
+        written: mest de u i ca u sa rum su a ru met cu o de
+f58v.3  qokaly okain qokeey shokeey okedy lkeey yky ykeedy otal cheol
+        tus ni si · us mu · san di na
+        tusnisi?usmu?sandina
+        written: rit ni si de us mu te tor di na
+f58v.4  chedy or olkeey cheol yk cheodchy shecthey l qol or odar ar
+        ci o at na · · · e lu o nes ta
+        cioatna???eluonesta
+        written: ci o nem na tu re u e lu o lun ta
+f58v.5  qotain qokchedy oteey l okain lkeey or odar ar chalkar
+        tis sed ne e ni mu o nes ta ·
+        tissedneenimuonesta?
+        written: tis cir ca e ni mu o lun ta ri
+f106r.2  odaiin oteedy qokeey oram shedy otal lkeed oty lkeeey otcheey kain lkl
+         fa mo si · tu di · in · · cum nos
+         famosi?tudi?in??cumnos
+         written: fa mo si ins tu di o in fec ti sunt nos
+f106r.3  otol oin chckhy kechdy qokar cheytain okain
+         · tem po · bu · ni
+         ?tempo?bu?ni
+         written: tris tem po ri bu si ni
+f106r.5  al kcheedy qokeey ain daiin qokeedy okeey daidy l cheey raiin chdy
+         i · si mi li te ra li e ma gi ce
+         i?similiteraliemagice
+         written: i set si mi li te ra li e ma gi ce
+f106r.6  qokeeody qokeeal otain chey oral chedal chedy ol aiin l opchsd chey cheol
+         · · su ti · fi ci a cu e · ti na
+         ??suti?ficiacue?tina
+         written: ar te su ti dro man ci a cu e fi ti na
+f115v.2  teey air qokal okaiin okar am qokey l qokeey ar
+         ar tur ca se et co nu e si ta
+         arturcaseetconuesita
+         written: can tur fi se et co nu e si ta
+f115v.3  otain al okedy sheekeey qoteey chedy daiin yshedy kaiin chal
+         su i us · lis ci li · tel la
+         suius?liscili?tella
+         written: su i us ce lis ci li cets tel la
+f115v.4  r qokal dy dain ckhedy ol chdy dar otedy oteey ch
+         rum ca sa ru · a ce tes po ne ·
+         rumcasaru?acetespone?
+         written: rum fi sa ru mi a ce tin con ca u
+f115v.5  chea? ar kaiedy chdy daiin ol chckhal
+         · ta · ce li a ·
+         ?ta?celia?
+         written: i ta te ce li a cu
+f115v.7  l al okar okeshos qokey l aidy ar okaiin al
+         e i et · nu e · ta se i
+         eiet?nue?tasei
+         written: e i et co nu e si ta se i

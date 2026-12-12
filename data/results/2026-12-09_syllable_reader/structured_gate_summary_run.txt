@@ -1,0 +1,10 @@
+structured_gate.jsonl: 8 cells; read = C, E3, E5 and G above every draw of every null
+cell | C E3 E5 G | draws under (C E3 E5 G) of n | unread | back | found - planted bits/word | says
+hand 2 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.471 0.547 0.104 -0.212 | 0 0 0 0 of 0 | 0.128 | 0.315 (0.36 of the read) | -0.034 (search) | not read
+hand 3 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.326 0.629 0.251 0.395 | 0 0 0 0 of 0 | 0.107 | 0.728 (0.82 of the read) | +0.466 (text) | not read
+hand 2 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.313 0.672 0.292 0.462 | 0 0 0 0 of 0 | 0.058 | 0.776 (0.82 of the read) | +0.164 (text) | not read
+hand 3 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.613 0.521 0.090 -0.639 | 0 0 0 0 of 0 | 0.075 | 0.055 (0.06 of the read) | -0.582 (search) | not read
+hand 2 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 2 | -3.274 0.654 0.264 0.325 | 0 0 0 0 of 0 | 0.102 | 0.728 (0.81 of the read) | +0.288 (text) | not read
+hand 3 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 2 | -3.621 0.574 0.119 -0.302 | 0 0 0 0 of 0 | 0.134 | 0.163 (0.19 of the read) | -0.063 (search) | not read
+hand 2 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 2 | -3.321 0.666 0.307 0.426 | 0 0 0 0 of 0 | 0.050 | 0.817 (0.86 of the read) | +0.220 (text) | not read
+hand 3 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 2 | -3.575 0.557 0.104 -0.293 | 0 0 0 0 of 0 | 0.071 | 0.210 (0.23 of the read) | -0.459 (search) | not read

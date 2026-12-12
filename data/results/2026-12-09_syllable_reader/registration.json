@@ -1,0 +1,250 @@
+{
+ "sha256": "bab8c29005311fe48dcc2fde7686537294c35239a1140cd44e288775f5c17f27",
+ "registration": {
+  "origin": "hypothesis of an outside reader, 9 Dec 2026; not a thesis of RemoteFox",
+  "registered": "2026-12-12T17:34:53+01:00",
+  "read": "a view READS a hand when, under both seeds, C, E3, E5 and G of the held-out pages stand above every one of the 20 draws of every null of its form (line, seam, band) and G is above g_floor; cleaned and raw text are views of their own",
+  "g": "G = (log2 P by the bigram of syllables - log2 P by their unigram) of the syllables read on the HELD-OUT pages (the 2nd, 4th, ... page of the stretch), summed over the runs of neighbouring read words (a word the key does not read and the end of a page break a run), divided by the number of read held-out words; the model is box.battery.syllable_key.trained(language, across, share) of the view (period texts but the held-out one); the key is the ONE of the eight starts with the highest score on the learning pages, no mean over starts",
+  "g_floor_rule": "g_floor = the highest of: zero, G of any draw of any null of any plant of the gate, G of the text of any plant of the probes of which the key gave back under 0.25 of the words it reads; fixed from plants and their nulls alone, before the manuscript is read",
+  "g_floor": 0.1252,
+  "highest_null_draw": -0.2646,
+  "null_draws": 1200,
+  "highest_unread_plant": 0.1252,
+  "unread_plants": 65,
+  "lowest_read_plant": 0.3249,
+  "read_plants": 24,
+  "plant_read": "the four measures above every draw of every null under both seeds and at least 0.75 of the held-out words the key reads given back",
+  "seeds": [
+   1,
+   2
+  ],
+  "draws": 20,
+  "restarts": 8,
+  "manuscript": [
+   {
+    "stretch": "hand 2 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 3 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 2 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.99,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 3 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.99,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 2 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 256,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 3 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 256,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 2 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": false,
+     "model": "pairs",
+     "share": 0.99,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 3 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": false,
+     "model": "pairs",
+     "share": 0.99,
+     "top": 128,
+     "clean": "ljoint nofirst"
+    }
+   },
+   {
+    "stretch": "hand 2 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 128,
+     "clean": ""
+    }
+   },
+   {
+    "stretch": "hand 3 all",
+    "view": {
+     "form": "K",
+     "language": "latin",
+     "across": true,
+     "model": "pairs",
+     "share": 0.9,
+     "top": 128,
+     "clean": ""
+    }
+   }
+  ],
+  "undecided": [
+   "hand 2 all | S latin across pairs share 0.9 ljoint nofirst",
+   "hand 3 all | S latin across pairs share 0.9 ljoint nofirst",
+   "hand 2 all | S latin across pairs share 0.99 ljoint nofirst",
+   "hand 3 all | S latin across pairs share 0.99 ljoint nofirst",
+   "f57r+f88v>f66r | K latin across pairs share 0.9 top 128 ljoint nofirst",
+   "f57r+f88v>f66r | K latin across pairs share 0.99 ljoint nofirst",
+   "f57r+f88v>f66r | S latin across pairs share 0.9 ljoint nofirst",
+   "f57r+f88v>f66r | S latin across pairs share 0.99 ljoint nofirst",
+   "hand 2 all | K italian across pairs share 0.99 ljoint nofirst",
+   "hand 2 all | K italian across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.9 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.9 top 128 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.9 top 256 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.99 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.99 top 128 ljoint nofirst",
+   "hand 2 all | K latin across letters share 0.99 top 256 ljoint nofirst",
+   "hand 2 all | K latin across pairs share 0.9 ljoint nofirst",
+   "hand 2 all | K latin across pairs share 0.99 ljoint nofirst",
+   "hand 2 all | K latin across pairs share 0.99 top 256 ljoint nofirst",
+   "hand 2 all | K latin words pairs share 0.99 ljoint nofirst",
+   "hand 2 all | S italian across pairs share 0.99 ljoint nofirst",
+   "hand 2 all | S latin across letters share 0.9 ljoint nofirst",
+   "hand 2 all | S latin across letters share 0.99 ljoint nofirst",
+   "hand 2 all | S latin words pairs share 0.99 ljoint nofirst",
+   "hand 2 | K italian across pairs share 0.99 ljoint nofirst",
+   "hand 2 | K italian across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.9 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.9 top 128 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.9 top 256 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.99 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.99 top 128 ljoint nofirst",
+   "hand 2 | K latin across letters share 0.99 top 256 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.9 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.9 top 128 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.9 top 256 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.99 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 2 | K latin across pairs share 0.99 top 256 ljoint nofirst",
+   "hand 2 | K latin words pairs share 0.99 ljoint nofirst",
+   "hand 2 | K latin words pairs share 0.99 top 128 ljoint nofirst",
+   "hand 2 | S italian across pairs share 0.99 ljoint nofirst",
+   "hand 2 | S latin across letters share 0.9 ljoint nofirst",
+   "hand 2 | S latin across letters share 0.99 ljoint nofirst",
+   "hand 2 | S latin across pairs share 0.9 ljoint nofirst",
+   "hand 2 | S latin across pairs share 0.99 ljoint nofirst",
+   "hand 2 | S latin words pairs share 0.99 ljoint nofirst",
+   "hand 3 all | K italian across pairs share 0.99 ljoint nofirst",
+   "hand 3 all | K italian across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.9 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.9 top 128 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.9 top 256 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.99 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.99 top 128 ljoint nofirst",
+   "hand 3 all | K latin across letters share 0.99 top 256 ljoint nofirst",
+   "hand 3 all | K latin across pairs share 0.9 ljoint nofirst",
+   "hand 3 all | K latin across pairs share 0.99 ljoint nofirst",
+   "hand 3 all | K latin across pairs share 0.99 top 256 ljoint nofirst",
+   "hand 3 all | K latin words pairs share 0.99 ljoint nofirst",
+   "hand 3 all | S italian across pairs share 0.99 ljoint nofirst",
+   "hand 3 all | S latin across letters share 0.9 ljoint nofirst",
+   "hand 3 all | S latin across letters share 0.99 ljoint nofirst",
+   "hand 3 all | S latin words pairs share 0.99 ljoint nofirst",
+   "hand 3 | K italian across pairs share 0.99 ljoint nofirst",
+   "hand 3 | K italian across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.9 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.9 top 128 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.9 top 256 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.99 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.99 top 128 ljoint nofirst",
+   "hand 3 | K latin across letters share 0.99 top 256 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.9 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.9 top 128 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.9 top 256 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.99 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.99 top 128 ljoint nofirst",
+   "hand 3 | K latin across pairs share 0.99 top 256 ljoint nofirst",
+   "hand 3 | K latin words pairs share 0.99 ljoint nofirst",
+   "hand 3 | K latin words pairs share 0.99 top 128 ljoint nofirst",
+   "hand 3 | S italian across pairs share 0.99 ljoint nofirst",
+   "hand 3 | S latin across letters share 0.9 ljoint nofirst",
+   "hand 3 | S latin across letters share 0.99 ljoint nofirst",
+   "hand 3 | S latin across pairs share 0.9 ljoint nofirst",
+   "hand 3 | S latin across pairs share 0.99 ljoint nofirst",
+   "hand 3 | S latin words pairs share 0.99 ljoint nofirst"
+  ],
+  "files": {
+   "scripts/box/battery/syllable_key.py": "7e0bdeca4c849a8f9630bab3fe166a84861847e23a33dac4bc57c6efabcca41e",
+   "workbench/b0/2026-12-09_slabiky/syll_text.py": "57afb175c1f7b156457c525d5ac184481645cee57b664c1c0a8c052aeaa75800",
+   "workbench/b0/2026-12-09_slabiky/syll_common.py": "8b8816ac487811d853caf321dcc5f293063d3d47eb4aceafcce3ff95218eb4b6",
+   "workbench/b0/2026-12-09_slabiky/syll_run.py": "98ace4394d4bb93469f4876811ad947eece512d01d850c2e29fbea8adee32c39",
+   "workbench/b0/2026-12-08_jednotky/unit_common.py": "d3c22c8da91e1530fe47ca960e6da5f475c2bdec1fa440f4e227daf482520f62",
+   "workbench/b0/2026-12-08_dvojice/pair_common.py": "51c131613ff2aa606190e4e01d70fbd32bf15344aaa0b4c241208e25f0b729ae",
+   "workbench/b0/2026-12-08_stav/state_common.py": "c9aef02181a8dda8232901193511ddd80b1cbd5bad1b9d2da345baf6acc6fe31"
+  },
+  "sources": {
+   "alphabet": "units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel",
+   "profile": {
+    "name": "canon",
+    "sha": "57224620a3bec58b8200d7035e2dec5de6590849ef094e58025a94f6d5385ecc"
+   },
+   "files": 22,
+   "sha256": "1a8dcd2acb4476651a1aae0c42b7a4801774a48f9bca2a49c52f0d204d5b1426"
+  }
+ }
+}
