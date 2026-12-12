@@ -1,0 +1,10 @@
+i386.jsonl: 8 cells; read = C, E3, E5 and G above every draw of every null
+cell | C E3 E5 G | draws under (C E3 E5 G) of n | unread | back | found - planted bits/word | says
+syll60@40000 | K latin words pairs share 0.99 raw | i386 | seed 1 | -3.241 0.793 0.528 0.666 | 20 19 20 20 of 20 | 0.000 | 0.965 (0.96 of the read) | +0.084 (text) | not read
+syll60@40000 | K latin words pairs share 0.99 raw | i386 | seed 2 | -3.853 0.504 0.097 -0.077 | 8 4 5 7 of 20 | 0.000 | 0.293 (0.29 of the read) | -0.570 (search) | not read
+syll60@4000 | K latin words pairs share 0.99 raw | i386 | seed 2 | -3.572 0.604 0.232 -0.006 | 13 10 10 0 of 20 | 0.008 | 0.645 (0.65 of the read) | +0.150 (text) | not read
+syll200@4000 | K latin words pairs share 0.99 raw | i386 | seed 2 | -3.753 0.544 0.102 -0.331 | 7 9 1 2 of 20 | 0.072 | 0.029 (0.03 of the read) | +0.307 (text) | not read
+syll200@40000 | K latin words pairs share 0.99 raw | i386 | seed 2 | -3.656 0.603 0.145 -0.089 | 7 10 6 5 of 20 | 0.000 | 0.072 (0.07 of the read) | -0.708 (search) | not read
+syll200@40000 | K latin words pairs share 0.99 raw | i386 | seed 1 | -3.252 0.795 0.518 1.101 | 19 16 16 20 of 20 | 0.000 | 0.916 (0.92 of the read) | +0.174 (text) | not read
+syll60@4000 | K latin words pairs share 0.99 raw | i386 | seed 1 | -3.627 0.587 0.210 0.155 | 11 5 11 14 of 20 | 0.008 | 0.661 (0.67 of the read) | +0.168 (text) | not read
+syll200@4000 | K latin words pairs share 0.99 raw | i386 | seed 1 | -3.612 0.508 0.149 -0.012 | 15 2 18 20 of 20 | 0.072 | 0.331 (0.36 of the read) | +0.329 (text) | not read

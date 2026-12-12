@@ -1,0 +1,10 @@
+structured.jsonl: 8 cells; read = C, E3, E5 and G above every draw of every null
+cell | C E3 E5 G | draws under (C E3 E5 G) of n | unread | back | found - planted bits/word | says
+hand 2 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.471 0.547 0.104 -0.212 | 5 4 5 5 of 5 | 0.128 | 0.315 (0.36 of the read) | -0.034 (search) | not read
+hand 2 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.313 0.672 0.292 0.462 | 5 5 5 5 of 5 | 0.058 | 0.776 (0.82 of the read) | +0.164 | stands on the draws there are
+hand 3 all | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.326 0.629 0.251 0.395 | 5 5 5 5 of 5 | 0.107 | 0.728 (0.82 of the read) | +0.466 | stands on the draws there are
+hand 3 all | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.613 0.521 0.090 -0.639 | 5 1 4 5 of 5 | 0.075 | 0.055 (0.06 of the read) | -0.582 (search) | not read
+hand 2 | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.261 0.635 0.235 0.257 | 5 5 5 5 of 5 | 0.073 | 0.739 (0.80 of the read) | +0.364 | stands on the draws there are
+hand 2 | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.347 0.643 0.242 0.200 | 5 5 5 5 of 5 | 0.062 | 0.757 (0.81 of the read) | +0.107 | stands on the draws there are
+hand 3 | S latin across pairs share 0.9 ljoint nofirst | plant | seed 1 | -3.526 0.560 0.097 -0.255 | 5 5 5 5 of 5 | 0.151 | 0.223 (0.26 of the read) | +0.049 (text) | not read
+hand 3 | S latin across pairs share 0.99 ljoint nofirst | plant | seed 1 | -3.607 0.555 0.118 -0.360 | 5 5 5 5 of 5 | 0.093 | 0.187 (0.21 of the read) | -0.287 (search) | not read
