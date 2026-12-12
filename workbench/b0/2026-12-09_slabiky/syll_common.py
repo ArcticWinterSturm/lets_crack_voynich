@@ -120,6 +120,7 @@ class Read:
     learned: int
     score: float
     symbols: int
+    key: tuple[np.ndarray, ...] = ()
 
     @property
     def unread(self) -> float:
@@ -183,7 +184,26 @@ def read(found: Columns, view: View, rng: np.random.Generator, budget: syllable_
     key = syllable_key.search(stream, searched, layout, budget, rng)
     every = syllable_key.apply(key.key, found.tokens, searched, layout)
     symbols = int(sum((counts > 0).sum() for counts in stream.counts))
-    return Read(every, ~learning, text.page, len(stream.tokens), key.score, symbols)
+    return Read(every, ~learning, text.page, len(stream.tokens), key.score, symbols, key.key)
+
+
+def read_elsewhere(found: Columns, key: Sequence[np.ndarray], other: pair.Text, view: View) -> np.ndarray:
+    """
+    The words of another text read by a key found on `found`: per word its syllable id, -1 where the key has no
+    value for its symbol (the word, or its stem or edit, is not among the learned ones).
+    """
+    searched, _, layout = models(view)
+    theirs = columns(other, view)
+    tokens = np.zeros_like(theirs.tokens)
+    known = np.ones(len(other), dtype=bool)
+    for g, (mine, labels) in enumerate(zip(found.labels, theirs.labels)):
+        number = {label: at for at, label in enumerate(mine)}
+        of_label = np.array([number.get(label, -1) for label in labels], dtype=np.int64)
+        tokens[:, g] = of_label[theirs.tokens[:, g]]
+        known &= tokens[:, g] >= 0
+    out = np.full(len(other), -1, dtype=np.int64)
+    out[known] = syllable_key.apply(key, tokens[known], searched, layout)
+    return out
 
 
 def learning_stream(found: Columns, view: View) -> syllable_key.Stream:
